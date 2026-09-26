@@ -10,6 +10,10 @@ This repository is the versioned source for selected locally maintained Agent Sk
 - Treat the runtime Skill root as a checked projection. Before changing it, verify its exact preimage, preserve rollback bytes, evaluate a representative task, and check a fresh consumer.
 - No automatic host write, credential handling, or remote publication is authorized by this repository.
 
+## Historical-only captures
+
+The `provenance/` directory also retains first successful local Add captures for 46 Codex user Skills that were still short on 2026-09-26. These are **not** admitted `skills/` source packages. Each `lineage.json` binds the archived Add record, captured file hashes, and then-current short-card hash while explicitly leaving upstream originality and later revisions unresolved. Do not install from this queue without package-specific source review, real-task comparison, rollback, and consumer acceptance.
+
 ## Current packages
 
 - `automation-governance` is sourced from the first successful local Add capture. One isolated decision simulation showed safe parity; no live scheduler or broad benefit is asserted.
