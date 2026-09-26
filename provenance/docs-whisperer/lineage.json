@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-historical-capture-v1",
   "package": "docs-whisperer",
-  "admission_status": "historical evidence only; not source-approved or installed from this repository",
+  "admission_status": "best-known full local Add capture selected as personal source on 2026-09-26; Codex runtime promotion pending; independent originality unproven",
   "source_class": "successful local Add of this package version observed",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
@@ -23,9 +23,22 @@
     "short_entrypoint": true,
     "preserved_capture": "provenance/docs-whisperer/active-at-2026-09-26-SKILL.md"
   },
+  "selected_personal_source": {
+    "status": "source selected; Codex runtime promotion and fresh consumer readback pending",
+    "relative_path": "skills/docs-whisperer",
+    "files_sha256": {
+      "SKILL.md": "57fb6a84b4e4e76dce2f0f62f74ba45074f7b3223120c4480168c23421aae7e8",
+      "agents/openai.yaml": "293bb01916be6792529e99499ac1b39d68a7963495839b2c24658aab272812ab"
+    },
+    "source": "exact first observed local Add at the archived call ID; not proof of first-ever or independent intellectual authorship",
+    "upstream_search": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/docs-whisperer-source-recovery-2026-09-26/upstream-search.json",
+    "task_comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/docs-whisperer-source-recovery-2026-09-26/comparison/comparison.json",
+    "selection_reason": "repair short-card content loss with bounded real-document task parity; no general net benefit claimed"
+  },
   "limits": [
     "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
     "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
-    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
+    "Two GitHub legacy code-search queries returned no results on 2026-09-26; that does not prove no upstream source.",
+    "The real-document task comparison establishes only bounded parity; runtime promotion and installed-consumer acceptance are pending."
   ]
 }
