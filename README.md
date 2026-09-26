@@ -30,6 +30,12 @@ The current `openai/skills` publisher counterparts for `playwright-interactive` 
 
 `define-goal` and `jupyter-notebook` are current Codex user packages that match complete pinned `openai/skills` packages at `49f948f` file-for-file. Their [define-goal](provenance/define-goal/lineage.json) and [jupyter-notebook](provenance/jupyter-notebook/lineage.json) records bind the publisher commit, package manifests, guarded promotions, rollback preimages, task comparisons, and consumer evidence. The publisher repository remains the content source; this repository stores provenance metadata only, not a second copy under `skills/`. Both host projections remain provisional: the bounded tasks did not prove general model-output gain or current Desktop UI loading. Future publisher updates require a new pinned stage, package comparison, guarded projection, and fresh consumer check.
 
+## Active publisher host adaptations
+
+The current [`playwright`](provenance/playwright/lineage.json), [`cli-creator`](provenance/cli-creator/lineage.json), and [`ui-ux-pro-max`](provenance/ui-ux-pro-max/lineage.json) Codex packages retain the complete file sets of pinned publisher packages, with four, one, and one explicitly mapped host-adapted files respectively. The lineage records bind every publisher and installed file hash, the adaptation manifests, task comparisons, rollback preimages, and fresh CLI consumer evidence. The pinned publishers remain the content authorities; this repository stores provenance metadata only and does not duplicate their packages under `skills/`.
+
+These records establish current source traceability, not historical derivation of each former short card, broad model-task superiority, Desktop reload, or a safe automatic updater. Any later publisher revision requires a new complete-package comparison and guarded consumer acceptance. SkillsGate remains read-only while its installed writer cannot preserve the active v3 lock.
+
 ## Kernel-overlap preservation
 
 Eight nonshort active Codex packages had exact entrypoint or full-package overlap with the archived `agentic-skill-kernel` checkout. Their active bytes, repository source snapshots, and candidate variants are retained under `provenance/<name>/` before any Kernel retirement. This is evidence transfer, **not** a claim that Kernel authored or admitted them, or that the personal repository's `skills/` directory now owns their runtime behavior. Package-specific value, original publisher identity, consumer use of `KERNEL.md`, and supported ETHOS de-adoption remain separate decisions.
