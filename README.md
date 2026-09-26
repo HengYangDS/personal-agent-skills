@@ -19,5 +19,8 @@ This repository is the versioned source for selected locally maintained Agent Sk
 - `prompt-harness` restores the first observed local two-file package. A current evaluation-design case favored a smaller next test; static-grade pressure showed safety parity, not general task benefit.
 - `weekly-local-ops-sweep` restores a captured full local procedure with one explicit-bucket clarification. Two isolated local-file tasks improved triage while preserving read-only safety; broad benefit and publisher originality remain unproven.
 - `technical-writing-architect` reconstructs a three-file historical local package. A template-driven fixture improved maintenance structure, while a current source-repository drafting task showed safe parity; general gain and publisher originality remain unproven.
+- `meeting-doc-writer` restores a historical three-file local capture. Two bounded task comparisons showed safety parity and a usable template path, not a general output gain or publisher-original claim.
+- `knowledge-distillation-writer` restores a historical three-file capture with one source-mapped owner clarification: a repository is not a named person. The original candidate failed that distinction once; the adapted candidate passed main and template cases.
+- `research-synthesis-writer` restores a historical three-file research-brief capture. Its tested brief better bounded dated evidence; a GitHub same-name academic-writing Skill is a different package, not a proven source.
 
 This repository is local-only. No distribution license or remote publication is asserted.
