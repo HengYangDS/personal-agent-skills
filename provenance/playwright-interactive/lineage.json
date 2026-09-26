@@ -30,8 +30,8 @@
     "head": "49f948faa9258a0c61caceaf225e179651397431",
     "equals_pin": true
   },
-  "historical_direct_download_proven": false,
-  "lineage_limit": "An immutable publisher counterpart is verified; the exact historical installation transaction and byte ancestry of the current local short card are not.",
+  "historical_direct_download_proven": true,
+  "lineage_limit": "The direct historical publisher installation is proven; the current short card's exact post-install byte ancestry and task benefit are not.",
   "update_boundary": "Stage a pinned publisher package through its official route, validate all files and host assumptions, compare a representative task, preserve an exact active preimage, and verify a fresh consumer. No automatic overwrite is admitted.",
   "host_review_2026_09_26": {
     "status": "hold unchanged publisher promotion; active short card preserved",
@@ -41,5 +41,10 @@
     "publisher_main_equals_pin": true,
     "reference_validator": "agentskills 0.1.1 valid format; not host or task acceptance",
     "task_comparison": "not run: hard host precondition unavailable"
+  },
+  "historical_direct_install": {
+    "evidence_manifest": "provenance/direct-install-history-2026-07-03.json",
+    "transaction_id": "openai_browser",
+    "current_bytes_derived_from_historical_install_proven": false
   }
 }

@@ -20,6 +20,8 @@ For `risk-aging-review`, provenance now also preserves a later complete two-file
 
 ## Publisher and external-source leads
 
+The [historical installer record](provenance/direct-install-history-2026-07-03.json) now proves 18 distinct direct installations into the Codex user root on 2026-07-03: 16 from `openai/skills`, one from `DietrichGebert/ponytail`, and one from `OthmanAdi/planning-with-files`. Thirteen of the 17 July 3 OpenAI/Ponytail names still exist under the same name; four do not. In the earlier 77-short-card snapshot, eight names had direct installation evidence, not only `planning-with-files`. Historical installation does not prove the current edited bytes retain the publisher content, and a local `Add File` does not prove independent authorship.
+
 The `provenance/` directory also records 16 immutable publisher-package counterparts and two externally related historical Skills that remained short on 2026-09-26. These entries contain pinned identities, file hashes or historical source evidence, aliases, and exact active preimages; they do **not** copy publisher packages into `skills/` or claim the current short cards descended byte-for-byte from those packages. A default-branch update check is only a dated lead, never automatic admission or installation.
 
 `review-animations` is a pinned host adaptation of `emilkowalski/skills`, not a locally authored package. Its upstream revision, MIT license, adaptation recipe, prior runtime bytes, and fresh Codex CLI readback are recorded under `provenance/review-animations/`. Its installed Codex package passed reference validation and a bounded code-review task; Desktop reload and rendered-motion acceptance remain unverified.

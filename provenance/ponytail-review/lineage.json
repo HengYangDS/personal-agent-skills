@@ -1,8 +1,8 @@
 {
   "schema_version": "personal-agent-skill-kernel-overlap-capture-v1",
   "package": "ponytail-review",
-  "admission_status": "Personal source selected and byte-matched to Codex and Claude Code CLI projections on 2026-09-26; this is not Kernel catalog admission; original publisher and general task benefit unproven.",
-  "source_class": "exact active-byte overlap with Kernel checkout; original author and publisher unresolved",
+  "admission_status": "Current modified source is byte-matched to fresh Codex and Claude Code CLI projections on 2026-09-26; historical DietrichGebert/ponytail installation proven, but exact current ancestry and general task benefit unproven.",
+  "source_class": "historical direct install from DietrichGebert/ponytail; current locally modified package and Kernel overlap; exact post-install byte ancestry unresolved",
   "kernel_checkout_commit": "99165f88adbcd6d0ca9294543989f53d80402cfd",
   "kernel_checkout_tree": "ef7b75c8c19d6ab49106a6665de55e7a34d250c7",
   "kernel_candidates_total": 126,
@@ -37,6 +37,7 @@
   "active_contains_kernel_overlay": true,
   "original_authorship_proven": false,
   "limits": [
+    "The 2026-07-03 direct install from DietrichGebert/ponytail is proven; the current modified entrypoint is not byte-identical to the publisher entrypoint at its last pre-install change (bd6176a9).",
     "The Kernel snapshot/candidate is a retained byte source, not proof that Kernel first authored or admitted this Skill.",
     "No KERNEL.md read was observed in bounded Claude Code CLI traces before or after removal; nonstandard and already-running consumers remain unverified.",
     "This projection does not de-adopt the Kernel repository, remove either required worktree, or establish Forge acceptance."
@@ -57,5 +58,11 @@
     "claude_runtime": "two-file source-matched projection; KERNEL.md overlay removed after exact rollback capture and fresh Claude Code 2.1.283 read-only consumer check",
     "claude_promotion": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/kernel-claude-overlay-consumer-2026-09-26/promotion.json",
     "claude_consumer_verdict": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/kernel-claude-overlay-consumer-2026-09-26/verdict.json"
+  },
+  "historical_direct_download_proven": true,
+  "historical_direct_install": {
+    "evidence_manifest": "provenance/direct-install-history-2026-07-03.json",
+    "transaction_id": "ponytail",
+    "current_bytes_derived_from_historical_install_proven": false
   }
 }

@@ -1,0 +1,223 @@
+{
+  "schema_version": "historical-direct-skill-install-v1",
+  "verified_at_utc": "2026-09-26T14:23:05.814972+00:00",
+  "scope": "Historical successful skill-installer transactions into the Codex user root. This is not a current installation or byte-ancestry claim.",
+  "source_archives": [
+    {
+      "path": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/02/rollout-2026-07-02T12-22-15-019f2110-2920-75f0-bc03-e70ddc6d7f4f.jsonl",
+      "sha256": "024b34075803d5a54f1c16ffbdf21a52338c7497afd05c4f70ce12fefdc33b6c"
+    },
+    {
+      "path": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/03/rollout-2026-07-03T20-12-56-019f27e5-7251-7cd1-85ca-5c7d190ffa80.jsonl",
+      "sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "planning",
+      "source_repository": "https://github.com/OthmanAdi/planning-with-files",
+      "installer_ref_argument": "master",
+      "archive": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/02/rollout-2026-07-02T12-22-15-019f2110-2920-75f0-bc03-e70ddc6d7f4f.jsonl",
+      "command_line": 18323,
+      "success_output_line": 18329,
+      "command_at_utc": "2026-07-03T12:20:09.644Z",
+      "install_command": "python3 /Users/yheng/.codex/skills/skill-installer/scripts/install-skill-from-github.py --repo OthmanAdi/planning-with-files --ref master --path .codex/skills/planning-with-files",
+      "installed_names": [
+        "planning-with-files"
+      ],
+      "successful_output": [
+        "Installed planning-with-files to /Users/yheng/.codex/skills/planning-with-files"
+      ]
+    },
+    {
+      "id": "openai_browser",
+      "source_repository": "https://github.com/openai/skills",
+      "installer_ref_argument": "omitted; installer default was main",
+      "archive": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/03/rollout-2026-07-03T20-12-56-019f27e5-7251-7cd1-85ca-5c7d190ffa80.jsonl",
+      "command_line": 107,
+      "success_output_line": 117,
+      "command_at_utc": "2026-07-03T12:30:20.749Z",
+      "install_command": "python /Users/yheng/.codex/skills/skill-installer/scripts/install-skill-from-github.py --repo openai/skills --path skills/.curated/playwright skills/.curated/playwright-interactive",
+      "installed_names": [
+        "playwright",
+        "playwright-interactive"
+      ],
+      "successful_output": [
+        "Installed playwright to /Users/yheng/.codex/skills/playwright",
+        "Installed playwright-interactive to /Users/yheng/.codex/skills/playwright-interactive"
+      ]
+    },
+    {
+      "id": "openai_core",
+      "source_repository": "https://github.com/openai/skills",
+      "installer_ref_argument": "omitted; installer default was main",
+      "archive": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/03/rollout-2026-07-03T20-12-56-019f27e5-7251-7cd1-85ca-5c7d190ffa80.jsonl",
+      "command_line": 174,
+      "success_output_line": 184,
+      "command_at_utc": "2026-07-03T12:37:48.264Z",
+      "install_command": "python /Users/yheng/.codex/skills/skill-installer/scripts/install-skill-from-github.py --repo openai/skills --path skills/.curated/define-goal skills/.curated/migrate-to-codex skills/.curated/pdf skills/.curated/screenshot skills/.curated/gh-fix-ci skills/.curated/gh-address-comments skills/.curated/security-best-practices skills/.curated/security-threat-model skills/.curated/security-ownership-map skills/.curated/notion-knowledge-capture skills/.curated/notion-spec-to-implementation",
+      "installed_names": [
+        "define-goal",
+        "migrate-to-codex",
+        "pdf",
+        "screenshot",
+        "gh-fix-ci",
+        "gh-address-comments",
+        "security-best-practices",
+        "security-threat-model",
+        "security-ownership-map",
+        "notion-knowledge-capture",
+        "notion-spec-to-implementation"
+      ],
+      "successful_output": [
+        "Installed define-goal to /Users/yheng/.codex/skills/define-goal",
+        "Installed migrate-to-codex to /Users/yheng/.codex/skills/migrate-to-codex",
+        "Installed pdf to /Users/yheng/.codex/skills/pdf",
+        "Installed screenshot to /Users/yheng/.codex/skills/screenshot",
+        "Installed gh-fix-ci to /Users/yheng/.codex/skills/gh-fix-ci",
+        "Installed gh-address-comments to /Users/yheng/.codex/skills/gh-address-comments",
+        "Installed security-best-practices to /Users/yheng/.codex/skills/security-best-practices",
+        "Installed security-threat-model to /Users/yheng/.codex/skills/security-threat-model",
+        "Installed security-ownership-map to /Users/yheng/.codex/skills/security-ownership-map",
+        "Installed notion-knowledge-capture to /Users/yheng/.codex/skills/notion-knowledge-capture",
+        "Installed notion-spec-to-implementation to /Users/yheng/.codex/skills/notion-spec-to-implementation"
+      ]
+    },
+    {
+      "id": "ponytail",
+      "source_repository": "https://github.com/DietrichGebert/ponytail",
+      "installer_ref_argument": "omitted; installer default was main",
+      "archive": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/03/rollout-2026-07-03T20-12-56-019f27e5-7251-7cd1-85ca-5c7d190ffa80.jsonl",
+      "command_line": 175,
+      "success_output_line": 178,
+      "command_at_utc": "2026-07-03T12:37:48.299Z",
+      "install_command": "python /Users/yheng/.codex/skills/skill-installer/scripts/install-skill-from-github.py --repo DietrichGebert/ponytail --path skills/ponytail-review",
+      "installed_names": [
+        "ponytail-review"
+      ],
+      "successful_output": [
+        "Installed ponytail-review to /Users/yheng/.codex/skills/ponytail-review"
+      ]
+    },
+    {
+      "id": "openai_cli_notion",
+      "source_repository": "https://github.com/openai/skills",
+      "installer_ref_argument": "omitted; installer default was main",
+      "archive": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/03/rollout-2026-07-03T20-12-56-019f27e5-7251-7cd1-85ca-5c7d190ffa80.jsonl",
+      "command_line": 485,
+      "success_output_line": 501,
+      "command_at_utc": "2026-07-03T13:23:36.615Z",
+      "install_command": "python3 /Users/yheng/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py --repo openai/skills --path skills/.curated/cli-creator skills/.curated/notion-research-documentation skills/.curated/notion-meeting-intelligence --dest /Users/yheng/.codex/skills",
+      "installed_names": [
+        "cli-creator",
+        "notion-research-documentation",
+        "notion-meeting-intelligence"
+      ],
+      "successful_output": [
+        "Installed cli-creator to /Users/yheng/.codex/skills/cli-creator",
+        "Installed notion-research-documentation to /Users/yheng/.codex/skills/notion-research-documentation",
+        "Installed notion-meeting-intelligence to /Users/yheng/.codex/skills/notion-meeting-intelligence"
+      ]
+    }
+  ],
+  "distinct_installed_names": [
+    "cli-creator",
+    "define-goal",
+    "gh-address-comments",
+    "gh-fix-ci",
+    "migrate-to-codex",
+    "notion-knowledge-capture",
+    "notion-meeting-intelligence",
+    "notion-research-documentation",
+    "notion-spec-to-implementation",
+    "pdf",
+    "planning-with-files",
+    "playwright",
+    "playwright-interactive",
+    "ponytail-review",
+    "screenshot",
+    "security-best-practices",
+    "security-ownership-map",
+    "security-threat-model"
+  ],
+  "distinct_installed_count": 18,
+  "current_same_name_status": {
+    "cli-creator": {
+      "same_name_current_package_exists": true,
+      "current_entry_sha256": "c200c40aff5cbcee5e28f93300a9e8f74cfa0a6ba41047c15968618d7e7c6277"
+    },
+    "define-goal": {
+      "same_name_current_package_exists": true,
+      "current_entry_sha256": "708df89ff19cbae82a762efae036735d1914b5c7e44df1832e0b723f6cd9ee30"
+    },
+    "gh-address-comments": {
+      "same_name_current_package_exists": true,
+      "current_entry_sha256": "ffc0fb354a6103abbb94a84cc6855ac6dc2941e29e95c88c6794305a0d6fe593"
+    },
+    "gh-fix-ci": {
+      "same_name_current_package_exists": false,
+      "current_entry_sha256": null
+    },
+    "migrate-to-codex": {
+      "same_name_current_package_exists": true,
+      "current_entry_sha256": "b22864266c17ba85488eb52e7611677b05bf1fd0db4685b1d1bbbe9900a287b7"
+    },
+    "notion-knowledge-capture": {
+      "same_name_current_package_exists": true,
+      "current_entry_sha256": "d35a090934098f3856598b2e08092f712d36723affd3bd77a9a07f0410e240bb"
+    },
+    "notion-meeting-intelligence": {
+      "same_name_current_package_exists": true,
+      "current_entry_sha256": "92990ef86cdd0021d62e9f7adb8bb188f1600fa0bdd83fa8826d74ac071b2a9a"
+    },
+    "notion-research-documentation": {
+      "same_name_current_package_exists": false,
+      "current_entry_sha256": null
+    },
+    "notion-spec-to-implementation": {
+      "same_name_current_package_exists": false,
+      "current_entry_sha256": null
+    },
+    "pdf": {
+      "same_name_current_package_exists": false,
+      "current_entry_sha256": null
+    },
+    "planning-with-files": {
+      "same_name_current_package_exists": true,
+      "current_entry_sha256": "e965189135b54d2d6c345cddfa3937861fa85f8b1b84949ce79b442b05645944"
+    },
+    "playwright": {
+      "same_name_current_package_exists": true,
+      "current_entry_sha256": "c6798e45e167c5448b528190a37d13bfc248225c125fbae9d52924586c73501b"
+    },
+    "playwright-interactive": {
+      "same_name_current_package_exists": true,
+      "current_entry_sha256": "98d90e0c09804081564ead28241fe9859f39fbdd7bf29fb36faff7b63605871f"
+    },
+    "ponytail-review": {
+      "same_name_current_package_exists": true,
+      "current_entry_sha256": "dd9c80333dcb4892407e6cb492f252e3487e1e6ecb133ae383f1d34c9a153561"
+    },
+    "screenshot": {
+      "same_name_current_package_exists": true,
+      "current_entry_sha256": "edac37666fc3fc046668b11385309a57addd6a4bde95ae89d6a08172755b2a17"
+    },
+    "security-best-practices": {
+      "same_name_current_package_exists": true,
+      "current_entry_sha256": "7b3dae1ffc5434d890f3c65c8f552af52d0307fab3b35dec13013c9ca3844c4f"
+    },
+    "security-ownership-map": {
+      "same_name_current_package_exists": true,
+      "current_entry_sha256": "1e4b83846a0b3555094d0d8f2c7b6136a83d700840dd7256861209e2635238c4"
+    },
+    "security-threat-model": {
+      "same_name_current_package_exists": true,
+      "current_entry_sha256": "e1b2ed366a22ddd32e2796c344255e89c25f2a8f3987ce86214b09da66dd06be"
+    }
+  },
+  "limits": [
+    "The installer commands did not pin immutable commits, except for an explicit branch name on planning-with-files; do not infer the exact downloaded commit from a later repository HEAD.",
+    "A successful historical installation proves those package names entered the destination then. It does not prove that current rewritten or renamed packages are byte-descendants of the original files.",
+    "The former JetBrains profile was also written in the archive, but its current existence and consumer loading are not asserted here."
+  ]
+}
