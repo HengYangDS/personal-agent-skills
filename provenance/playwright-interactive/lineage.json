@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-publisher-lead-v1",
   "package": "playwright-interactive",
-  "admission_status": "publisher package current and format-valid; unchanged host promotion held because required js_repl is removed; active short card unchanged",
+  "admission_status": "runtime short card retired; publisher original remains a pinned source lead, not host-admitted",
   "source_class": "immutable publisher counterpart; historical host byte ancestry unresolved except where separately recorded",
   "publisher_original_proven_for_stage": true,
   "publisher_original_proven_for_active": false,
@@ -46,5 +46,22 @@
     "evidence_manifest": "provenance/direct-install-history-2026-07-03.json",
     "transaction_id": "openai_browser",
     "current_bytes_derived_from_historical_install_proven": false
+  },
+  "runtime_retirement_2026_09_27": {
+    "status": "retired from Codex user Skill root; exact one-file card retained for rollback",
+    "reason": "Pinned OpenAI package requires removed js_repl; managed Playwright covers the tested CLI interaction and reconnaissance paths.",
+    "scope": "Cutover targeted only the three named Codex user-Skill directories; publisher source, manager package, lock, config, and other host profiles were not deliberate targets.",
+    "preflight": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/browser-capability-consolidation-2026-09-27/preflight.json",
+    "cutover": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/browser-capability-consolidation-2026-09-27/cutover.json",
+    "baseline_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/browser-capability-consolidation-2026-09-27/baseline.run.json",
+    "installed_consumers": [
+      "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/browser-capability-consolidation-2026-09-27/post-interaction.run.json",
+      "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/browser-capability-consolidation-2026-09-27/post-scout.run.json"
+    ],
+    "rollback_package": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/browser-capability-consolidation-2026-09-27/retired-active/playwright-interactive",
+    "limits": [
+      "Baseline also selected managed Playwright, so retirement is not proven to improve this task.",
+      "Fresh Codex CLI task evidence does not prove Desktop hot reload, every browser workflow, or an unchanged existing session."
+    ]
   }
 }
