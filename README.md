@@ -16,5 +16,6 @@ This repository is the versioned source for selected locally maintained Agent Sk
 - `capability-admission` is restored from a captured pre-optimizer local version. Its historical files and source classification are under `provenance/capability-admission/`. Format and one same-task comparison were checked; broader task benefit remains unproven.
 - `local-provenance-index` is sourced from a later full local capture following an earlier local Add. The captured versions are under `provenance/local-provenance-index/`. Two isolated tasks showed mixed outcomes; no broad net benefit is asserted.
 - `quant-data-lineage` restores a captured local entrypoint with a task-grounded lineage guard. One metadata-only repository case showed mixed detail quality; no general net benefit or publisher-original claim is asserted.
+- `prompt-harness` restores the first observed local two-file package. A current evaluation-design case favored a smaller next test; static-grade pressure showed safety parity, not general task benefit.
 
 This repository is local-only. No distribution license or remote publication is asserted.
