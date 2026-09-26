@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-kernel-overlap-capture-v1",
   "package": "review-animations",
-  "admission_status": "publisher source and a local host-adaptation recipe selected on 2026-09-26; Codex runtime update pending; no personal source-package admission",
+  "admission_status": "Publisher-derived current-upstream host adaptation installed in Codex user Skills on 2026-09-26; reference validation and fresh CLI consumer readback passed; no personal source-package admission or Desktop reload proof.",
   "source_class": "publisher-derived host adaptation from emilkowalski/skills; historical Kernel overlap is evidence, not authorship",
   "kernel_checkout_commit": "99165f88adbcd6d0ca9294543989f53d80402cfd",
   "kernel_checkout_tree": "ef7b75c8c19d6ab49106a6665de55e7a34d250c7",
@@ -53,7 +53,7 @@
     "license_readback": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/review-animations-source-boundary-2026-09-26/license-source.json"
   },
   "selected_host_adaptation": {
-    "status": "versioned recipe selected; Codex projection and fresh consumer readback pending",
+    "status": "Reconstructed from pinned publisher commit, installed in Codex user root, and directly read by a fresh Codex CLI task; Desktop reload unverified.",
     "relative_path": "provenance/review-animations/host-adaptation-d16e",
     "source_commit": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
     "candidate_files_sha256": {
@@ -68,7 +68,25 @@
   "limits": [
     "The Kernel snapshot/candidate is a retained byte source, not proof that Kernel first authored or admitted this Skill; the explicit upstream and MIT blob were separately verified.",
     "No active consumer of KERNEL.md has been established or excluded solely by this copy.",
-    "The selected current-upstream adaptation passed format and two bounded task cases, but it is not yet an installed runtime package or general task-benefit claim.",
+    "Two bounded task comparisons and one fresh Codex CLI consumer showed no observed regression and correct code-level review, not general task benefit, Desktop reload, or rendered-animation acceptance.",
+    "SkillsGate 0.7.3 remains held as a writer because its v1 reader is incompatible with the active v3 universal lock; this installation did not use SkillsGate or change that lock.",
     "This provenance capture does not de-adopt a repository or remove worktrees."
-  ]
+  ],
+  "installed_runtime": {
+    "target": "/Users/yheng/.codex/skills/review-animations",
+    "promotion": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/review-animations-source-boundary-2026-09-26/runtime-promotion.json",
+    "postcheck": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/review-animations-source-boundary-2026-09-26/postcheck.json",
+    "reference_validator": "uvx --offline --from skills-ref==0.1.1 agentskills validate /Users/yheng/.codex/skills/review-animations",
+    "reference_validator_result": "Valid skill; agentskills 0.1.1",
+    "fresh_consumer": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/review-animations-source-boundary-2026-09-26/installed-consumer/run.jsonl",
+    "fresh_consumer_result": "Codex CLI directly read the installed SKILL.md and STANDARDS.md, cited CSS source lines, issued a code-level Block verdict, and explicitly disclaimed rendered-UI inspection.",
+    "installed_files_sha256": {
+      "SKILL.md": "b19131a853c3d371bbf3eb6184a8644cd3dc24997387bc6fa5f43ac9e0dfdaf2",
+      "references/UPSTREAM.md": "9f9b5d5da170173cf8eaa7383bd67f79fc56bf8a57ea6ea7d7d51fdf795d18e5",
+      "references/LICENSE": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+      "references/STANDARDS.md": "e7d3605034acda54ca13e43aec9e64d65b53de20f75b11b8d694e373012fbe07"
+    },
+    "sibling_entrypoints_unchanged": true,
+    "universal_lock_sha256": "12591c07c8a0adb55cf5fa06c4751d4bedd1f9d8a6a88a55e927ffae38d2722c"
+  }
 }
