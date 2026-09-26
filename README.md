@@ -35,4 +35,6 @@ Eight nonshort active Codex packages had exact entrypoint or full-package overla
 - `knowledge-distillation-writer` restores a historical three-file capture with one source-mapped owner clarification: a repository is not a named person. The original candidate failed that distinction once; the adapted candidate passed main and template cases.
 - `research-synthesis-writer` restores a historical three-file research-brief capture. Its tested brief better bounded dated evidence; a GitHub same-name academic-writing Skill is a different package, not a proven source.
 
+- `decision-log`, `ponytail-review`, and `spec-aligner` are source-selected from active full packages after isolated with/without-`KERNEL.md` task comparisons. Their nonstandard overlay bytes remain in provenance. Codex runtime promotion and fresh consumer readback are separate pending actions; Claude Code copies are unchanged.
+
 This repository is local-only. No distribution license or remote publication is asserted.

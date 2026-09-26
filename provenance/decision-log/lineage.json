@@ -40,5 +40,18 @@
     "The Kernel snapshot/candidate is a retained byte source, not proof that Kernel first authored or admitted this Skill.",
     "No active consumer of KERNEL.md has been established or excluded solely by this copy.",
     "This provenance capture does not de-adopt a repository, remove worktrees, or validate a new runtime package."
-  ]
+  ],
+  "selected_personal_source": {
+    "status": "source selected; Codex runtime promotion and fresh consumer readback pending",
+    "relative_path": "skills/decision-log",
+    "files_sha256": {
+      "SKILL.md": "c5360165962af0eb6d1bdad0f9a16049bbf8bed216b9eb0f33661bda09799f52",
+      "references/operating-contract.md": "e57c2c5cf94b26f89ddc39d953c8370ebf1a89a3359adc91c68d071c19d60610"
+    },
+    "source": "exact current Codex/Claude package and Kernel candidate at 99165f8, omitting only unreferenced KERNEL.md",
+    "removed_file": "KERNEL.md",
+    "removed_file_reason": "Nonstandard canary runtime overlay; its bytes and the full prior package remain in provenance. No tested CLI task read it.",
+    "task_comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/kernel-overlay-strip-poc-2026-09-26/comparison.json",
+    "claude_runtime": "unchanged and unverified"
+  }
 }
