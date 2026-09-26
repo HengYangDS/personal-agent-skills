@@ -46,7 +46,15 @@
     "decision": "hold active runtime; both arms made correct bounded decisions with mixed time and no demonstrated net gain",
     "limits": [
       "Guided cases supplied part of the output rubric in the task prompt.",
-      "Natural-trigger selection and current Desktop loading were not tested."
-    ]
+      "One unprompted CLI request did read the installed short card, but this is not reliable automatic-selection or Desktop evidence."
+    ],
+    "natural_trigger_baseline": {
+      "evidence": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/risk-aging-review-task-poc-2026-09-26/natural-trigger-verdict.json",
+      "observed_at_utc": "2026-09-26T13:27:21.539540+00:00",
+      "active_skill_sha256": "a0e7690d9580e19357ed5dd67660dd40a54773a4bb71a3f341c9af2b2e65cb3c",
+      "installed_skill_read": true,
+      "also_loaded_capability_admission": true,
+      "scope": "one ownerless/no-review-date CLI case, not Desktop or broad trigger reliability"
+    }
   }
 }
