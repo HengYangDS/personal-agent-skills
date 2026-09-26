@@ -1,8 +1,8 @@
 {
   "schema_version": "personal-agent-skill-kernel-overlap-capture-v1",
   "package": "review-animations",
-  "admission_status": "historical evidence only; no personal source-package admission",
-  "source_class": "exact active-byte overlap with Kernel checkout; original author and publisher unresolved",
+  "admission_status": "publisher source and a local host-adaptation recipe selected on 2026-09-26; Codex runtime update pending; no personal source-package admission",
+  "source_class": "publisher-derived host adaptation from emilkowalski/skills; historical Kernel overlap is evidence, not authorship",
   "kernel_checkout_commit": "99165f88adbcd6d0ca9294543989f53d80402cfd",
   "kernel_checkout_tree": "ef7b75c8c19d6ab49106a6665de55e7a34d250c7",
   "kernel_candidates_total": 126,
@@ -43,9 +43,32 @@
   "active_equals_kernel_candidate_full": false,
   "active_contains_kernel_overlay": false,
   "original_authorship_proven": false,
+  "publisher_source": {
+    "repository": "emilkowalski/skills",
+    "package_path": "skills/review-animations",
+    "active_pinned_revision": "220e8607c90b17337d210125777b7b695f26c221",
+    "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+    "license": "MIT; local license bytes match the publisher root LICENSE blob at both revisions",
+    "source_readback": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/review-animations-source-boundary-2026-09-26/upstream-tree-readback.json",
+    "license_readback": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/review-animations-source-boundary-2026-09-26/license-source.json"
+  },
+  "selected_host_adaptation": {
+    "status": "versioned recipe selected; Codex projection and fresh consumer readback pending",
+    "relative_path": "provenance/review-animations/host-adaptation-d16e",
+    "source_commit": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+    "candidate_files_sha256": {
+      "SKILL.md": "b19131a853c3d371bbf3eb6184a8644cd3dc24997387bc6fa5f43ac9e0dfdaf2",
+      "references/UPSTREAM.md": "9f9b5d5da170173cf8eaa7383bd67f79fc56bf8a57ea6ea7d7d51fdf795d18e5",
+      "references/LICENSE": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+      "references/STANDARDS.md": "e7d3605034acda54ca13e43aec9e64d65b53de20f75b11b8d694e373012fbe07"
+    },
+    "reconstruction": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/review-animations-source-boundary-2026-09-26/reconstruction.json",
+    "task_comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/review-animations-source-boundary-2026-09-26/comparison.json"
+  },
   "limits": [
-    "The Kernel snapshot/candidate is a retained byte source, not proof that Kernel first authored or admitted this Skill.",
+    "The Kernel snapshot/candidate is a retained byte source, not proof that Kernel first authored or admitted this Skill; the explicit upstream and MIT blob were separately verified.",
     "No active consumer of KERNEL.md has been established or excluded solely by this copy.",
-    "This provenance capture does not de-adopt a repository, remove worktrees, or validate a new runtime package."
+    "The selected current-upstream adaptation passed format and two bounded task cases, but it is not yet an installed runtime package or general task-benefit claim.",
+    "This provenance capture does not de-adopt a repository or remove worktrees."
   ]
 }

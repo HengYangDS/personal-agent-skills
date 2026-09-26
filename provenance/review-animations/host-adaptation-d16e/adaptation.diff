@@ -1,0 +1,20 @@
+--- upstream-d16e/SKILL.md
++++ host-candidate/SKILL.md
+@@ -3,2 +3 @@
+-description: Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.
+-disable-model-invocation: true
++description: Use only for explicit animation or motion code review; approval is earned.
+@@ -25 +24 @@
+-For the full rule catalog (easing curves, duration tables, spring config, gestures, clip-path, performance, a11y), see [STANDARDS.md](STANDARDS.md). Load it whenever a finding needs a precise value or citation.
++For the full rule catalog (easing curves, duration tables, spring config, gestures, clip-path, performance, a11y), see [STANDARDS.md](references/STANDARDS.md). Load it whenever a finding needs a precise value or citation.
+@@ -37 +36 @@
+-4. **Sub-300ms UI.** UI animations stay under 300ms; anything slower on a UI element needs justification or it's a finding. Per-element budgets live in [STANDARDS.md](STANDARDS.md).
++4. **Sub-300ms UI.** UI animations stay under 300ms; anything slower on a UI element needs justification or it's a finding. Per-element budgets live in [STANDARDS.md](references/STANDARDS.md).
+@@ -115 +114 @@
+-Be specific and cite `file:line`. When a value is needed (a curve, a duration, a spring config), pull the exact one from [STANDARDS.md](STANDARDS.md) rather than approximating.
++Be specific and cite `file:line`. When a value is needed (a curve, a duration, a spring config), pull the exact one from [STANDARDS.md](references/STANDARDS.md) rather than approximating.
+@@ -120,0 +120,4 @@
++
++## Provenance
++
++This is a curated local import. See [upstream provenance](references/UPSTREAM.md) and the [MIT license](references/LICENSE).
