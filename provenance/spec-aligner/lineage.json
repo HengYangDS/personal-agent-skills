@@ -1,0 +1,44 @@
+{
+  "schema_version": "personal-agent-skill-kernel-overlap-capture-v1",
+  "package": "spec-aligner",
+  "admission_status": "historical evidence only; no personal source-package admission",
+  "source_class": "exact active-byte overlap with Kernel checkout; original author and publisher unresolved",
+  "kernel_checkout_commit": "99165f88adbcd6d0ca9294543989f53d80402cfd",
+  "kernel_checkout_tree": "ef7b75c8c19d6ab49106a6665de55e7a34d250c7",
+  "kernel_candidates_total": 126,
+  "kernel_admitted_total": 0,
+  "active_at_capture": {
+    "source": "/Users/yheng/.codex/skills/spec-aligner",
+    "files_sha256": {
+      "KERNEL.md": "656d968b2a765e832f72f2d374f28429c6a4acf651b053067e06537d42c4571e",
+      "SKILL.md": "21e50612a4ee1c6277737326434013762762e1bd2845d0c5672ee0f487240e46",
+      "references/operating-contract.md": "b37ad34292f6308226f1c3447e366c6b00d5ced0bbdf564896f99016cf0ca998"
+    },
+    "preserved_capture": "provenance/spec-aligner/active-at-2026-09-26"
+  },
+  "kernel_source_snapshot": {
+    "source": "/Users/yheng/projects/agentic-skill-kernel/provenance/source-snapshots/local-sources/spec-aligner",
+    "files_sha256": {
+      "SKILL.md": "21e50612a4ee1c6277737326434013762762e1bd2845d0c5672ee0f487240e46"
+    },
+    "preserved_capture": "provenance/spec-aligner/kernel-source-snapshot-99165f8"
+  },
+  "kernel_candidate": {
+    "source": "/Users/yheng/projects/agentic-skill-kernel/candidates/spec-aligner",
+    "files_sha256": {
+      "KERNEL.md": "656d968b2a765e832f72f2d374f28429c6a4acf651b053067e06537d42c4571e",
+      "SKILL.md": "21e50612a4ee1c6277737326434013762762e1bd2845d0c5672ee0f487240e46",
+      "references/operating-contract.md": "b37ad34292f6308226f1c3447e366c6b00d5ced0bbdf564896f99016cf0ca998"
+    },
+    "preserved_capture": "provenance/spec-aligner/kernel-candidate-99165f8"
+  },
+  "active_equals_kernel_snapshot_full": false,
+  "active_equals_kernel_candidate_full": true,
+  "active_contains_kernel_overlay": true,
+  "original_authorship_proven": false,
+  "limits": [
+    "The Kernel snapshot/candidate is a retained byte source, not proof that Kernel first authored or admitted this Skill.",
+    "No active consumer of KERNEL.md has been established or excluded solely by this copy.",
+    "This provenance capture does not de-adopt a repository, remove worktrees, or validate a new runtime package."
+  ]
+}

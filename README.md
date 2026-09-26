@@ -18,6 +18,10 @@ The `provenance/` directory also retains first successful local Add captures for
 
 The `provenance/` directory also records 16 immutable publisher-package counterparts and two externally related historical Skills that remained short on 2026-09-26. These entries contain pinned identities, file hashes or historical source evidence, aliases, and exact active preimages; they do **not** copy publisher packages into `skills/` or claim the current short cards descended byte-for-byte from those packages. A default-branch update check is only a dated lead, never automatic admission or installation.
 
+## Kernel-overlap preservation
+
+Eight nonshort active Codex packages had exact entrypoint or full-package overlap with the archived `agentic-skill-kernel` checkout. Their active bytes, repository source snapshots, and candidate variants are retained under `provenance/<name>/` before any Kernel retirement. This is evidence transfer, **not** a claim that Kernel authored or admitted them, or that the personal repository's `skills/` directory now owns their runtime behavior. Package-specific value, original publisher identity, consumer use of `KERNEL.md`, and supported ETHOS de-adoption remain separate decisions.
+
 ## Current packages
 
 - `automation-governance` is sourced from the first successful local Add capture. One isolated decision simulation showed safe parity; no live scheduler or broad benefit is asserted.

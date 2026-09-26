@@ -1,0 +1,44 @@
+{
+  "schema_version": "personal-agent-skill-kernel-overlap-capture-v1",
+  "package": "ponytail-review",
+  "admission_status": "historical evidence only; no personal source-package admission",
+  "source_class": "exact active-byte overlap with Kernel checkout; original author and publisher unresolved",
+  "kernel_checkout_commit": "99165f88adbcd6d0ca9294543989f53d80402cfd",
+  "kernel_checkout_tree": "ef7b75c8c19d6ab49106a6665de55e7a34d250c7",
+  "kernel_candidates_total": 126,
+  "kernel_admitted_total": 0,
+  "active_at_capture": {
+    "source": "/Users/yheng/.codex/skills/ponytail-review",
+    "files_sha256": {
+      "KERNEL.md": "755a533075e5dbc7cad71ef5d4ad4baa5fc780a356ae35d58a8251a857694fef",
+      "SKILL.md": "dd9c80333dcb4892407e6cb492f252e3487e1e6ecb133ae383f1d34c9a153561",
+      "references/operating-contract.md": "75a60459b16c0fb72f835604969a061c74c556cdfb14f8c0ca15c3594cd74ad2"
+    },
+    "preserved_capture": "provenance/ponytail-review/active-at-2026-09-26"
+  },
+  "kernel_source_snapshot": {
+    "source": "/Users/yheng/projects/agentic-skill-kernel/provenance/source-snapshots/local-sources/ponytail-review",
+    "files_sha256": {
+      "SKILL.md": "dd9c80333dcb4892407e6cb492f252e3487e1e6ecb133ae383f1d34c9a153561"
+    },
+    "preserved_capture": "provenance/ponytail-review/kernel-source-snapshot-99165f8"
+  },
+  "kernel_candidate": {
+    "source": "/Users/yheng/projects/agentic-skill-kernel/candidates/ponytail-review",
+    "files_sha256": {
+      "KERNEL.md": "755a533075e5dbc7cad71ef5d4ad4baa5fc780a356ae35d58a8251a857694fef",
+      "SKILL.md": "dd9c80333dcb4892407e6cb492f252e3487e1e6ecb133ae383f1d34c9a153561",
+      "references/operating-contract.md": "75a60459b16c0fb72f835604969a061c74c556cdfb14f8c0ca15c3594cd74ad2"
+    },
+    "preserved_capture": "provenance/ponytail-review/kernel-candidate-99165f8"
+  },
+  "active_equals_kernel_snapshot_full": false,
+  "active_equals_kernel_candidate_full": true,
+  "active_contains_kernel_overlay": true,
+  "original_authorship_proven": false,
+  "limits": [
+    "The Kernel snapshot/candidate is a retained byte source, not proof that Kernel first authored or admitted this Skill.",
+    "No active consumer of KERNEL.md has been established or excluded solely by this copy.",
+    "This provenance capture does not de-adopt a repository, remove worktrees, or validate a new runtime package."
+  ]
+}
