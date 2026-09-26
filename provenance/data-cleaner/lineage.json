@@ -1,8 +1,8 @@
 {
   "schema_version": "personal-agent-skill-historical-capture-v1",
   "package": "data-cleaner",
-  "admission_status": "historical evidence only; not source-approved or installed from this repository",
-  "source_class": "successful local Add of this package version observed",
+  "admission_status": "historical package restored as a versioned local-maintained source and manager-deployed to Codex; bounded CLI task accepted, broad gain and Desktop reload unverified",
+  "source_class": "successful local Add capture selected for maintenance; independent intellectual originality and upstream ancestry unproven",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
   "first_observed_add": {
@@ -25,7 +25,48 @@
   },
   "limits": [
     "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
-    "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
-    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
-  ]
+    "Later successful revisions or pre-optimizer backups may supersede this first capture as a future repair candidate.",
+    "Two synthetic comparisons and one fresh Codex CLI consumer support bounded source-fidelity and reproducibility claims, not general productivity gain, natural triggering, or Desktop reload.",
+    "This source is locally maintained without a proven external license or ancestry; no remote publication is asserted."
+  ],
+  "selected_source": {
+    "path": "skills/data-cleaner",
+    "git_commit": "9607035ffa7e7a2a477d5e5114aa9be04dc1d095",
+    "file_count": 2,
+    "files_sha256": {
+      "SKILL.md": "2eefbfa82ea9f634e1d56b3e4eb29ccc100ebcf628020965b35d6224dc0341d8",
+      "agents/openai.yaml": "e32374783217bed4c9606d219f2badfdfd50d82e0c16c72b754d9dcce8ec508c"
+    },
+    "matches_first_observed_add_bytes": true,
+    "external_name_search": {
+      "observed_date_utc": "2026-09-26",
+      "catalog": "skills.sh via the installed Homebrew-owned skills CLI",
+      "exact_name_leads": [
+        "https://github.com/inbharatai/claude-skills/tree/02077f8b2c05946a71fa087dee6d614c0b4e4e0d/skills/data-cleaner",
+        "https://github.com/xcrrr/claude-skills/tree/145342ceff6318d2f5ffe8f95473fecc8b27d1e9/skills/data/data-cleaner"
+      ],
+      "decision": "Neither same-name package establishes ancestry. The first is a generic pandas-dependent guide; the second includes example drop, fill, and coercion defaults that need separate task validation. Neither was installed or copied."
+    }
+  },
+  "managed_projection": {
+    "manager": "Skills Manager CLI 1.40.1 with explicit --skills-root",
+    "library_path": "/Users/yheng/.local/share/skills-manager/library/data-cleaner",
+    "library_git_head_at_import": "46aa79907d4a35efe4f267674277b558ff02179e",
+    "target_path": "/Users/yheng/.codex/skills/data-cleaner",
+    "target_kind": "symlink to manager library",
+    "source_type": "local",
+    "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/data-cleaner",
+    "file_count": 2,
+    "files_sha256": {
+      "SKILL.md": "2eefbfa82ea9f634e1d56b3e4eb29ccc100ebcf628020965b35d6224dc0341d8",
+      "agents/openai.yaml": "e32374783217bed4c9606d219f2badfdfd50d82e0c16c72b754d9dcce8ec508c"
+    },
+    "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/data-cleaner-recovery-2026-09-27/retired-active/data-cleaner"
+  },
+  "admission_evidence": {
+    "staging_manifest": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/data-cleaner-recovery-2026-09-27/staging-manifest.json",
+    "comparison": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/data-cleaner-recovery-2026-09-27/decision.md",
+    "cutover": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/data-cleaner-recovery-2026-09-27/cutover.json",
+    "fresh_cli_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/data-cleaner-recovery-2026-09-27/acceptance.json"
+  }
 }
