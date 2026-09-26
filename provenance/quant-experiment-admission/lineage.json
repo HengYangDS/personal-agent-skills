@@ -1,8 +1,8 @@
 {
   "schema_version": "personal-agent-skill-historical-capture-v1",
   "package": "quant-experiment-admission",
-  "admission_status": "historical evidence only; not source-approved or installed from this repository",
-  "source_class": "successful local Add of this package version observed",
+  "admission_status": "exact first-observed local Add selected as versioned source; managed runtime cutover pending",
+  "source_class": "successful local Add capture selected for local maintenance; publisher ancestry and independent originality unproven",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
   "first_observed_add": {
@@ -25,17 +25,36 @@
   "limits": [
     "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
     "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
-    "One synthetic active-versus-historical task comparison reached the same safe no-promotion decision, with an explicit sample_only label only in the historical arm; real-task benefit and source ancestry remain unverified."
+    "One synthetic active-versus-historical task comparison reached the same safe no-promotion decision, with an explicit sample_only label only in the historical arm; real-task benefit and source ancestry remain unverified.",
+    "Natural invocation failed in the normal 205-Skill CLI roster even with the historical description, and in a 20-Skill domain subset; explicit invocation remains required for high-stakes admission until a fresh normal-roster task proves otherwise."
   ],
   "source_review_2026_09_27": {
     "status": "hold active seven-line card; longer historical capture did not establish net task gain in the bounded case",
     "exact_name_search": {
-      "routes": ["skills.sh", "GitHub code and repository search", "Exa web search"],
+      "routes": [
+        "skills.sh",
+        "GitHub code and repository search",
+        "Exa web search"
+      ],
       "exact_publisher_original_proven": false,
       "scope_limit": "Search misses do not prove upstream nonexistence; adjacent experiment skills are not automatically ancestors."
     },
     "comparison": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/quant-experiment-admission-recovery-2026-09-27/comparison.json",
     "decision": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/quant-experiment-admission-recovery-2026-09-27/decision.md",
     "next_action": "Use real backtest code or data lineage to test a concrete missed admission decision before changing the active package."
+  },
+  "source_selection_2026_09_27": {
+    "status": "source selected; managed projection pending",
+    "path": "skills/quant-experiment-admission",
+    "files_sha256": {
+      "SKILL.md": "48c0947834d45bb427dd2d3aa18265d33bdc9134a81d9bebb16433ddf9fc977b"
+    },
+    "matches_first_observed_add_bytes": true,
+    "format_validation": "official skill-creator quick_validate.py passed under cached Python 3.12.14 and PyYAML 6.0.3",
+    "task_evidence": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/quant-experiment-admission-recovery-2026-09-27/trigger-routing-decision.md",
+    "prior_hold_superseded_reason": "The natural-trigger matrix exposed a model-visible routing gap and showed a substantive sample_only classification difference when the longer package was actually loaded. The prior explicit-read advice-only comparison did not test activation.",
+    "publisher_original_proven": false,
+    "independent_originality_proven": false,
+    "consumer_boundary": "Explicit invocation only until normal-roster natural activation is accepted."
   }
 }
