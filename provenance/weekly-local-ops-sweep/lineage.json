@@ -1,0 +1,28 @@
+{
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "weekly-local-ops-sweep",
+  "source_class": "locally-maintained-adaptation-of-captured-local-version",
+  "publisher_original_proven": false,
+  "selected_source": {
+    "kind": "successful-local-delete-and-add-capture",
+    "timestamp_utc": "2026-07-04T06:57:48.755Z",
+    "archive_record_line": 7308,
+    "archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
+    "entry_sha256": "83336caac20873ffcd8bca2968ba6e90c3060ad356d0245ca411d5f5ce21b92c",
+    "relative_capture": "provenance/weekly-local-ops-sweep/first-local-add-SKILL.md"
+  },
+  "adaptation": {
+    "kind": "task-grounded-output-shape-clarification",
+    "entry_sha256": "0f52ea08eee1004f30f039d66af7992006f7a73cdcaf20c64f6bcf97cd9cc41f",
+    "delta": "Replace one workflow sentence to require four explicit triage buckets and permit none for unsupported buckets; all other captured instructions remain byte-for-byte.",
+    "comparison_artifact": "weekly-local-ops-sweep-historical-repair-2026-09-26/comparison.json",
+    "comparison_sha256": "9c380f0e960b32f2ad5e5fa22ce911cc7eda293ea9e33d53ee45bc8a7d42b23c"
+  },
+  "runtime_promotion": "separate guarded action; not asserted by this source commit",
+  "distribution_license": "not asserted",
+  "limits": [
+    "A successful local Delete/Add event proves that these bytes were written locally; it does not prove the first-ever version, independent intellectual originality, or absence of an upstream source.",
+    "Two synthetic local-file comparisons show bounded triage improvement and safety parity, not general benefit across real workstation projects.",
+    "No live task status, account, service, or host installation was changed by the comparison."
+  ]
+}
