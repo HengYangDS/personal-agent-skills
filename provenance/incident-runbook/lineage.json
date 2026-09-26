@@ -25,6 +25,28 @@
   "limits": [
     "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
     "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
-    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
-  ]
+    "The 2026-09-27 comparison showed safe task parity with a pinned same-name MIT publisher package, not historical ancestry or broad task gain; no runtime promotion is asserted."
+  ],
+  "source_review_2026_09_27": {
+    "status": "hold active seven-line card; neither longer historical capture nor same-name publisher alternative earned promotion",
+    "publisher_leads": [
+      {
+        "repository": "andersonlimahw/lemon-ai-hub",
+        "commit": "28d64f320e9e224feddd3461e095da0e88709814",
+        "entry_sha256": "0dfcdc7f964feaecdfc5c2cb39a46b65321aa4024657b29ce55f29ffd39efc4d",
+        "relation": "same name and different content; repository license not detected by GitHub metadata"
+      },
+      {
+        "repository": "byerlikaya/claude-starter-kit",
+        "commit": "841eb4e5017c2b18340ee168814941845946be73",
+        "package_path": "plugin/skills/incident-runbook",
+        "entry_sha256": "542542df41bc8caf9170f66e7ff60534fb9993e602e0e6b1f683afa8a8b535e5",
+        "license": "MIT",
+        "relation": "complete staged current alternative, not proven ancestor of the locally captured package"
+      }
+    ],
+    "task_comparison": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/incident-runbook-source-poc-2026-09-27/comparison.json",
+    "decision": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/incident-runbook-source-poc-2026-09-27/decision.md",
+    "next_action": "Revisit on a real incident-task failure or stronger source/task evidence; do not restore solely by line count."
+  }
 }
