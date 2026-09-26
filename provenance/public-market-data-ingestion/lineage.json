@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-historical-capture-v1",
   "package": "public-market-data-ingestion",
-  "admission_status": "historical evidence only; not source-approved or installed from this repository",
+  "admission_status": "selected versioned local source from complete pre-optimizer capture; runtime projection pending separate guarded promotion",
   "source_class": "successful local Add of this package version observed",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
@@ -25,6 +25,24 @@
   "limits": [
     "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
     "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
-    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
-  ]
+    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry.",
+    "The selected later backup differs from the first Add only in description and includes generic UI metadata that is preserved but intentionally omitted from the source projection."
+  ],
+  "selected_source": {
+    "class": "captured local pre-optimizer backup, intellectual originality and upstream lineage unresolved",
+    "captured_path": "/Users/yheng/Documents/Codex/2026-07-03/ni/work/skill-stack-optimization/backups/skills-phase2-20260707T115851/global/public-market-data-ingestion",
+    "source_SKILL_md_sha256": "620e3f6f6e243067ea0ef80ef36d8845ac8104b88b89fb26d788fa72829d5cee",
+    "source_UI_metadata_sha256": "5a8e173cfc89b8619b69d6c0e9bfffcc93fa9536c5b11a3acf514fa82524cb59",
+    "preserved_capture": "provenance/public-market-data-ingestion/pre-optimizer-capture",
+    "versioned_source": "skills/public-market-data-ingestion",
+    "installed_file_map": {
+      "SKILL.md": "identical to captured source"
+    },
+    "omitted_files": {
+      "agents/openai.yaml": "historical generic short_description is not useful for current Codex UI; preserved as evidence, not projected"
+    },
+    "task_evidence": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/public-market-data-fallback-pressure-2026-09-27/decision.md",
+    "task_claim": "Both active and captured-workflow arms withheld synthetic fixture prices; no net model-task gain proved. Restoring the scoped trigger, complete source/failure rules, and explicit metadata fields is a content-fidelity repair only.",
+    "observed_at_utc": "2026-09-26T17:47:09.878318+00:00"
+  }
 }
