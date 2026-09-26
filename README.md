@@ -12,6 +12,7 @@ This repository is the versioned source for selected locally maintained Agent Sk
 
 ## Current packages
 
+- `automation-governance` is sourced from the first successful local Add capture. One isolated decision simulation showed safe parity; no live scheduler or broad benefit is asserted.
 - `capability-admission` is restored from a captured pre-optimizer local version. Its historical files and source classification are under `provenance/capability-admission/`. Format and one same-task comparison were checked; broader task benefit remains unproven.
 - `local-provenance-index` is sourced from a later full local capture following an earlier local Add. The captured versions are under `provenance/local-provenance-index/`. Two isolated tasks showed mixed outcomes; no broad net benefit is asserted.
 
