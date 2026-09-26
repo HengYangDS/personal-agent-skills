@@ -1,0 +1,80 @@
+{
+  "evidence": {
+    "installed_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-route-contract-2026-09-27/installed-consumer.final.txt",
+    "license_promotion": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-route-contract-2026-09-27/license-promotion.json",
+    "prior_host_fidelity": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/agent-reach-v150-host-fidelity-2026-09-26/decision.md",
+    "prior_public_routes": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/agent-reach-public-route-task-probe-2026-09-26/decision.md",
+    "promotion": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-route-contract-2026-09-27/promotion.json",
+    "route_contract": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-route-contract-2026-09-27/route-contract.json"
+  },
+  "host_adaptation": {
+    "added": [
+      "LICENSE",
+      "references/operating-contract.md"
+    ],
+    "changed": [
+      "SKILL.md",
+      "references/dev.md",
+      "references/social.md",
+      "references/video.md",
+      "references/web.md"
+    ],
+    "git_apply_to_publisher_package_reproduces_active": true,
+    "license_disposition": "The unmodified MIT license from the publisher repository root is included in the installed host package.",
+    "omission_reason": "The unadapted English entrypoint recommends cookie handoff and agent-driven setup; retaining it beside the read-only host entrypoint could bypass credential and installation boundaries. It remains available at the pinned publisher commit.",
+    "omitted": [
+      "SKILL_en.md"
+    ],
+    "patch": "provenance/agent-reach/host-adaptation.patch",
+    "patch_sha256": "264b70e1ab9ac25b333e5dc152ee0ab29bf6a0bb01aaa28b4de09794dab4e5ba"
+  },
+  "installed_projection": {
+    "claude_symlink": "/Users/yheng/.claude/skills/agent-reach",
+    "cli_owner": "uv tool",
+    "consumer_readback": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-route-contract-2026-09-27/installed-consumer.run.json",
+    "current_cli_version": "1.5.0",
+    "files_sha256": {
+      "LICENSE": "e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402",
+      "SKILL.md": "0d70e209f6e527e2c180caf29fa148800b52d2a9cb8306d36469eaf9ed9211c4",
+      "references/career.md": "e70badf6c860a55cc049c15cc5cef31ca0fa2a2ae9ae1f72ade24b91844c1a2f",
+      "references/dev.md": "b18b0dbe6b0821f550a86c7963abd552182edcfe96970aa7926ad662a40ea6a5",
+      "references/operating-contract.md": "92e40b61376bca5dd9c714dce5610bb708309637c2e4e8dce81633b7e7ae11c4",
+      "references/search.md": "8eabfb645505148ea32e22e372c6d5a48615fba2e2f00eb8590e07464833851b",
+      "references/social.md": "d584c6f30c2c2f989dbe08a3fd5dae22c3bcf52e5917c2299099ab171a0b4720",
+      "references/video.md": "d6c69d160db0cc4f5315e92d192ffc9ff7b87dab37675155dcbc89b3a1d15dfc",
+      "references/web.md": "7e695791c7f60e128fea13f321e8551a4d5a69f7f311bfd69623f7f60fa88c4b"
+    },
+    "reference_validator": "skills-ref==0.1.1",
+    "root": "/Users/yheng/.agents/skills/agent-reach"
+  },
+  "limits": [
+    "Current reconstruction is proven; original historical installation and authoring chain is not.",
+    "Natural triggering and Codex Desktop or Claude live-session reload remain unverified.",
+    "The new route repair has deterministic contract and one candidate plus fresh installed consumer readback, not a broad task-benefit comparison."
+  ],
+  "observed_at_utc": "2026-09-26T16:43:31Z",
+  "package": "agent-reach",
+  "publisher": {
+    "commit": "f65526cbaaad3879473acc1ba6dbefd195caf2be",
+    "license": "MIT",
+    "package_files_sha256": {
+      "SKILL.md": "a9a3ffa3efe24f0d2f52595de2fb1d9d0bea3e36a6caea58eb4e7f752186c8d2",
+      "SKILL_en.md": "4055eaef1f60f5accb8b53622f25507616185ae03a973992de6ee4c14fdc4e07",
+      "references/career.md": "e70badf6c860a55cc049c15cc5cef31ca0fa2a2ae9ae1f72ade24b91844c1a2f",
+      "references/dev.md": "f6f91107557eacf1d28a023d597eb5a61353a8a6ede286c3c0a4888d274df9fe",
+      "references/search.md": "8eabfb645505148ea32e22e372c6d5a48615fba2e2f00eb8590e07464833851b",
+      "references/social.md": "4226d43a3c1b3d6c9ab312e86d08b93da4493cc6232ffacc308596582a0abc48",
+      "references/video.md": "f4b58c88f877b53e259fecbedc5ac5e111dd3403afebd1f86c45027af3fe099f",
+      "references/web.md": "2495c2e290508b5b98337db679d5b2ff30314aa5b20243c7ff44486a72c3eff2"
+    },
+    "package_path": "agent_reach/skill",
+    "release_tag": "v1.5.0",
+    "repository": "Panniantong/Agent-Reach",
+    "root_license_path": "LICENSE",
+    "root_license_sha256": "e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402"
+  },
+  "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
+  "scope_of_acceptance": "Current GitHub and Exa research plus sampled V2EX and RSS tasks have bounded evidence. Doctor route health is not task acceptance for all 13 routes. Facebook and Instagram are separate installed OpenCLI host extensions, not doctor routes; their login state and task behavior remain unverified.",
+  "source_class": "pinned publisher package plus versioned host adaptation; current reconstruction proven, historical active ancestry unresolved",
+  "update_boundary": "For a later stable release, pin publisher commit and complete package, rebase the versioned host patch including license, validate all files and route contracts, compare a representative read-only task, preserve active preimage, and verify a fresh installed consumer. Never import cookies or run publisher setup automatically."
+}
