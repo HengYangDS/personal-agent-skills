@@ -26,5 +26,13 @@
     "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
     "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
     "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
-  ]
+  ],
+  "source_review": {
+    "observed_at_utc": "2026-09-26T12:21:35.348621+00:00",
+    "status": "hold active bytes; first Add was also short, but content delta and task benefit are unverified",
+    "category": "short first Add; no known long local version or supporting-file loss",
+    "evidence": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/originally-short-local-source-audit-2026-09-26/decision.md",
+    "matrix": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/originally-short-local-source-audit-2026-09-26/source-matrix.json",
+    "next_action": "Do not restore the historical both-profiles instruction unchanged; resolve the current exact MCP consumer/config and credential boundary on a real auth failure."
+  }
 }

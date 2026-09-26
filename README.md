@@ -14,6 +14,8 @@ This repository is the versioned source for selected locally maintained Agent Sk
 
 The `provenance/` directory also retains first successful local Add captures for 46 Codex user Skills that were still short on 2026-09-26. These are **not** admitted `skills/` source packages. Each `lineage.json` binds the archived Add record, captured file hashes, and then-current short-card hash while explicitly leaving upstream originality and later revisions unresolved. Do not install from this queue without package-specific source review, real-task comparison, rollback, and consumer acceptance.
 
+A [dated review](/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/originally-short-local-source-audit-2026-09-26/decision.md) found 12 first Add packages that were already short and single-file; no version longer than 10 lines appeared in the selected optimizer backups. The current seven-line cards differ from those captures, so task impact and source selection remain open; none was automatically replaced.
+
 ## Publisher and external-source leads
 
 The `provenance/` directory also records 16 immutable publisher-package counterparts and two externally related historical Skills that remained short on 2026-09-26. These entries contain pinned identities, file hashes or historical source evidence, aliases, and exact active preimages; they do **not** copy publisher packages into `skills/` or claim the current short cards descended byte-for-byte from those packages. A default-branch update check is only a dated lead, never automatic admission or installation.
