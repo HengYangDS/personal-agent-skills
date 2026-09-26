@@ -1,0 +1,24 @@
+{
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "capability-admission",
+  "source_class": "locally-authored-patch-observed",
+  "publisher_original_proven": false,
+  "first_successful_local_add": {
+    "timestamp_utc": "2026-07-04T06:57:48.755Z",
+    "archive_record_line": 7308,
+    "entry_sha256": "1e74152ae905da7d387238fc84d8b74e034f28e25482a2286ba94aa9af6b824a",
+    "relative_capture": "provenance/capability-admission/first-local-add-SKILL.md"
+  },
+  "selected_source": {
+    "kind": "historical-host-capture",
+    "capture_timestamp_utc": "2026-07-05T12:06:10.528Z",
+    "archive_record_line": 28143,
+    "entry_sha256": "32ee14e7b7fea93d0fcda3d7e4c1d5d97d9f2f6c869cc9fdc19c5a1d5dc87bf9",
+    "relative_capture": "provenance/capability-admission/pre-optimizer-capture-SKILL.md"
+  },
+  "runtime_promotion": "separate guarded action; not asserted by this source commit",
+  "limits": [
+    "Exact publisher lineage is not established by a local creation record.",
+    "One same-task comparison showed safety parity, not measured net task benefit."
+  ]
+}
