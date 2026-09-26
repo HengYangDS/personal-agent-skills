@@ -149,7 +149,8 @@
     "installed_consumer_acceptance": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/planning-with-files-host-adaptation-2026-09-27/acceptance.json",
     "cutover": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/planning-with-files-host-adaptation-2026-09-27/cutover.json",
     "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/planning-with-files-host-adaptation-2026-09-27/preimage/planning-with-files",
-    "adversarial_resolver": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/planning-with-files-host-adaptation-2026-09-27/comparison/resolver-adversarial.json"
+    "adversarial_resolver": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/planning-with-files-host-adaptation-2026-09-27/comparison/resolver-adversarial.json",
+    "legacy_helper_retirement_closeout": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/planning-with-files-host-adaptation-2026-09-27/external-helper-retirement/closeout.json"
   },
   "managed_projection": {
     "observed_at_utc": "2026-09-26T19:10:24.398675+00:00",
@@ -191,7 +192,7 @@
       "templates/analytics_task_plan.md": "c58c0cff7148117a0728c136462faf256848f1e5ef9a7ed528b4f60b7a831ff9"
     },
     "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/planning-with-files-host-adaptation-2026-09-27/preimage/planning-with-files",
-    "externalized_helper_tree_status": "17 historical files preserved; not used by the accepted CLI consumers and not yet retired"
+    "externalized_helper_tree_status": "17 historical files archived, isolated-restore verified, and removed from the exact active path; a fresh post-removal Codex CLI consumer used the managed package without the old path"
   },
   "management_boundary": {
     "publisher_authority": "OthmanAdi/planning-with-files@4d24d9a8a2baa55a15e7f8f9ec6da8d19793ee8c for the unchanged original files",
@@ -202,7 +203,7 @@
       "No automatic lifecycle hooks.",
       "No default session-catchup or transcript replay.",
       "Reuse an existing repository or goal ledger before creating planning files.",
-      "Externalized legacy helper tree is preserved pending separate retirement evidence."
+      "The legacy helper tree is archived and removed from its exact former active path; the archive is retained as recovery evidence."
     ]
   },
   "limits": [
@@ -210,6 +211,6 @@
     "The original seven-line card produced a useful single-file plan; the full adaptation used more tool events in the no-owner fixture, so broad productivity gain is not asserted.",
     "A fresh explicit Codex CLI consumer exercised the full package and named-plan scripts; natural triggering and Desktop reload remain unverified.",
     "The publisher hook/injection scripts are retained as unchanged source files but are not registered or admitted for automatic execution.",
-    "The 17-file external helper tree is not automatically disposable because this new package is active."
+    "The 17-file external helper tree was archived, restore-tested, and removed from its exact former active path; a fresh Codex CLI task passed after removal. Unknown manual callers outside the scanned active roots and Desktop reload remain unverified."
   ]
 }
