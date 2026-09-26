@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-historical-capture-v1",
   "package": "ship-checklist",
-  "admission_status": "historical evidence only; not source-approved or installed from this repository",
+  "admission_status": "best-known full local Add capture selected as personal source on 2026-09-26; Codex runtime promotion pending; independent originality unproven",
   "source_class": "successful local Add of this package version observed",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
@@ -23,9 +23,22 @@
     "short_entrypoint": true,
     "preserved_capture": "provenance/ship-checklist/active-at-2026-09-26-SKILL.md"
   },
+  "selected_personal_source": {
+    "status": "source selected; Codex runtime promotion and fresh consumer readback pending",
+    "relative_path": "skills/ship-checklist",
+    "files_sha256": {
+      "SKILL.md": "0008d99b48a0a263a9cd8f84763fd9412a697a7ac2b9b464783dd45f8524f3db",
+      "agents/openai.yaml": "e78c959f8f6bf60733531d7ea7f397576399d84e41823a3bdb18bd18b65f3bc8"
+    },
+    "source": "exact first observed local Add at the archived call ID; not proof of first-ever or independent intellectual authorship",
+    "upstream_phrase_search": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/ship-checklist-source-recovery-2026-09-26/upstream-phrase-search.json",
+    "task_comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/debug-ship-batch-2026-09-26/comparison.json",
+    "selection_reason": "repair known short-card content loss with bounded task parity and no safety regression; do not claim net task benefit"
+  },
   "limits": [
     "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
     "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
-    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
+    "Two GitHub legacy code-search phrases returned no results on 2026-09-26; that does not prove no upstream source.",
+    "Existing task comparisons establish only bounded parity; runtime promotion and installed-consumer acceptance are pending."
   ]
 }
