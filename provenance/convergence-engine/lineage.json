@@ -1,0 +1,40 @@
+{
+  "schema_version": "personal-agent-skill-active-provenance-capture-v1",
+  "package": "convergence-engine",
+  "observed_at_utc": "2026-09-26T19:58:33.402865+00:00",
+  "admission_status": "provenance inventory only; not source-approved or manager-deployed from this repository",
+  "source_class": "current installed package bytes captured; historical authorship and publisher ancestry unresolved",
+  "publisher_original_proven": false,
+  "independent_intellectual_originality_proven": false,
+  "active_capture": {
+    "path": "/Users/yheng/.codex/skills/convergence-engine",
+    "preserved_capture": "provenance/convergence-engine/active-at-2026-09-27",
+    "file_count": 2,
+    "files_sha256": {
+      "SKILL.md": "7528d1fb00c26e5c02f8fd689a36b82510997124b491798c9f5d7eac1e9212ff",
+      "agents/openai.yaml": "ce1dad37e1ebbb1b6471737207f09d52ed2aa526028900b823beaba086f7aa6e"
+    }
+  },
+  "name_search": {
+    "observed_date_utc": "2026-09-26",
+    "routes": [
+      "installed skills CLI skills.sh catalog search",
+      "authenticated GitHub code search",
+      "pinned primary-source readback for exact-name leads"
+    ],
+    "exact_name_leads": [
+      {
+        "url": "https://github.com/ekson73/multi-agent-os/blob/7c80afeab28763fc717ff3476788949f6873ddec/skills/convergence-engine/SKILL.md",
+        "entry_sha256": "ee678d770e53751b940068c2f61584a6005aba84248ec32326256b6cb4d8530e",
+        "relation": "same name, different quality-convergence regime; active byte ancestry not established"
+      }
+    ],
+    "decision": "Name matches are candidate leads, not proof of derivation. No current active package was replaced.",
+    "coverage_limit": "Catalog and GitHub code search do not exhaust publisher sites, private repositories, plugin markets, or historical installations."
+  },
+  "limits": [
+    "This records current bytes and selected historical evidence only; it does not establish the original publisher or a new content authority.",
+    "No task comparison, manager cutover, or fresh consumer acceptance is asserted.",
+    "Keep the active package unchanged until a source- and task-grounded decision selects its owner."
+  ]
+}

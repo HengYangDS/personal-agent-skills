@@ -1,0 +1,46 @@
+{
+  "schema_version": "personal-agent-skill-active-provenance-capture-v1",
+  "package": "agent-workstation-status",
+  "observed_at_utc": "2026-09-26T19:58:33.402865+00:00",
+  "admission_status": "provenance inventory only; not source-approved or manager-deployed from this repository",
+  "source_class": "current installed package bytes captured; historical authorship and publisher ancestry unresolved",
+  "publisher_original_proven": false,
+  "independent_intellectual_originality_proven": false,
+  "active_capture": {
+    "path": "/Users/yheng/.codex/skills/agent-workstation-status",
+    "preserved_capture": "provenance/agent-workstation-status/active-at-2026-09-27",
+    "file_count": 1,
+    "files_sha256": {
+      "SKILL.md": "ea50d7f30d059144ad9cb056849c6923af5e6bc74a69b4b69bc26d685c4ca428"
+    }
+  },
+  "name_search": {
+    "observed_date_utc": "2026-09-26",
+    "routes": [
+      "installed skills CLI skills.sh catalog search",
+      "authenticated GitHub code search",
+      "pinned primary-source readback for exact-name leads"
+    ],
+    "exact_name_leads": [],
+    "decision": "Name matches are candidate leads, not proof of derivation. No current active package was replaced.",
+    "coverage_limit": "Catalog and GitHub code search do not exhaust publisher sites, private repositories, plugin markets, or historical installations."
+  },
+  "limits": [
+    "This records current bytes and selected historical evidence only; it does not establish the original publisher or a new content authority.",
+    "No task comparison, manager cutover, or fresh consumer acceptance is asserted.",
+    "Keep the active package unchanged until a source- and task-grounded decision selects its owner."
+  ],
+  "kernel_historical_evidence": {
+    "kernel_commit": "99165f88adbcd6d0ca9294543989f53d80402cfd",
+    "source_record": "provenance/content-fidelity.json",
+    "kernel_snapshot_path": "provenance/source-snapshots/local-sources/agent-workstation-status",
+    "preserved_snapshot": "provenance/agent-workstation-status/kernel-captured-source",
+    "captured_source_entry_sha256": "386757fb6bbf4d3939424c9768a9813fc58b39933ff928e9ddbc87e01e933616",
+    "preserved_files_sha256": {
+      "SKILL.md": "386757fb6bbf4d3939424c9768a9813fc58b39933ff928e9ddbc87e01e933616"
+    },
+    "candidate_entry_sha256": "e9b8740366a1b389eb1998a7abd63270650daa0fa0638a801cf88b64d347867c",
+    "candidate_is_current_source": false,
+    "relation_limit": "The Kernel source snapshot is a historical captured-local entrypoint; the candidate is a later Kernel completion. Neither proves ancestry of the currently installed bytes."
+  }
+}

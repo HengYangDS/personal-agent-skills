@@ -1,0 +1,46 @@
+{
+  "schema_version": "personal-agent-skill-active-provenance-capture-v1",
+  "package": "terminal-sense",
+  "observed_at_utc": "2026-09-26T19:58:33.402865+00:00",
+  "admission_status": "provenance inventory only; not source-approved or manager-deployed from this repository",
+  "source_class": "current installed package bytes captured; historical authorship and publisher ancestry unresolved",
+  "publisher_original_proven": false,
+  "independent_intellectual_originality_proven": false,
+  "active_capture": {
+    "path": "/Users/yheng/.codex/skills/terminal-sense",
+    "preserved_capture": "provenance/terminal-sense/active-at-2026-09-27",
+    "file_count": 1,
+    "files_sha256": {
+      "SKILL.md": "65e09b8263c25b270cc3580d8ca9e6f0bcac1b4c526fc725980e9965488a3bc3"
+    }
+  },
+  "name_search": {
+    "observed_date_utc": "2026-09-26",
+    "routes": [
+      "installed skills CLI skills.sh catalog search",
+      "authenticated GitHub code search",
+      "pinned primary-source readback for exact-name leads"
+    ],
+    "exact_name_leads": [],
+    "decision": "Name matches are candidate leads, not proof of derivation. No current active package was replaced.",
+    "coverage_limit": "Catalog and GitHub code search do not exhaust publisher sites, private repositories, plugin markets, or historical installations."
+  },
+  "limits": [
+    "This records current bytes and selected historical evidence only; it does not establish the original publisher or a new content authority.",
+    "No task comparison, manager cutover, or fresh consumer acceptance is asserted.",
+    "Keep the active package unchanged until a source- and task-grounded decision selects its owner."
+  ],
+  "kernel_historical_evidence": {
+    "kernel_commit": "99165f88adbcd6d0ca9294543989f53d80402cfd",
+    "source_record": "provenance/content-fidelity.json",
+    "kernel_snapshot_path": "provenance/source-snapshots/local-sources/terminal-sense",
+    "preserved_snapshot": "provenance/terminal-sense/kernel-captured-source",
+    "captured_source_entry_sha256": "654a4dd60d9111f1844b44782aaa986e629db70b57d3d84abf118d66cad6abce",
+    "preserved_files_sha256": {
+      "SKILL.md": "654a4dd60d9111f1844b44782aaa986e629db70b57d3d84abf118d66cad6abce"
+    },
+    "candidate_entry_sha256": "6ed13c4cacd1ae33572b4b6269240a133c33e6701048b5af526c9fa27def67e9",
+    "candidate_is_current_source": false,
+    "relation_limit": "The Kernel source snapshot is a historical captured-local entrypoint; the candidate is a later Kernel completion. Neither proves ancestry of the currently installed bytes."
+  }
+}
