@@ -16,6 +16,8 @@ The `provenance/` directory also retains first successful local Add captures for
 
 A [dated review](/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/originally-short-local-source-audit-2026-09-26/decision.md) found 12 first Add packages that were already short and single-file; no version longer than 10 lines appeared in the selected optimizer backups. The current seven-line cards differ from those captures, so task impact and source selection remain open; none was automatically replaced.
 
+For `risk-aging-review`, provenance now also preserves a later complete two-file pre-optimizer backup. Three bounded active-versus-historical task comparisons reached safe decisions in both arms with mixed cost and no demonstrated net benefit. The current seven-line projection remains a content-fidelity gap and a restoration hold, not a claimed publisher original or a proven optimal Skill.
+
 ## Publisher and external-source leads
 
 The `provenance/` directory also records 16 immutable publisher-package counterparts and two externally related historical Skills that remained short on 2026-09-26. These entries contain pinned identities, file hashes or historical source evidence, aliases, and exact active preimages; they do **not** copy publisher packages into `skills/` or claim the current short cards descended byte-for-byte from those packages. A default-branch update check is only a dated lead, never automatic admission or installation.

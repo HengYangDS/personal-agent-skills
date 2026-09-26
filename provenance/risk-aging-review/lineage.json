@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-historical-capture-v1",
   "package": "risk-aging-review",
-  "admission_status": "historical evidence only; not source-approved or installed from this repository",
+  "admission_status": "historical complete package preserved; active restoration and source selection held after bounded task comparison",
   "source_class": "successful local Add of this package version observed",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
@@ -25,6 +25,28 @@
   "limits": [
     "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
     "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
-    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
-  ]
+    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry.",
+    "Preserved full backup and task-safe parity do not authorize an automatic runtime overwrite; the active short card remains a content-fidelity gap until a package-specific source and consumer decision is made."
+  ],
+  "later_full_backup": {
+    "observed_at_utc": "2026-09-26T13:22:49.811181+00:00",
+    "original_path": "/Users/yheng/Documents/Codex/2026-07-03/ni/work/skill-stack-optimization/backups/skills-phase2-20260707T115851/global/risk-aging-review",
+    "preserved_capture": "provenance/risk-aging-review/later-full-2026-07-07",
+    "file_count": 2,
+    "files_sha256": {
+      "SKILL.md": "72da8549b76eec6b64490d39ed825f00f2ec43092567e13c6ae5a295059b0e51",
+      "agents/openai.yaml": "2d0f24ec4714e5e95fed1000c511f9456cf24124944e20377b0a8c607c9bda18"
+    },
+    "entry_body_matches_first_observed_add": true,
+    "entry_delta": "Trigger description only; body unchanged. The generic agents/openai.yaml short_description requires host review.",
+    "source_class": "pre-optimizer local backup, not proven publisher original"
+  },
+  "task_comparison": {
+    "evidence": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/risk-aging-review-task-poc-2026-09-26/comparison.json",
+    "decision": "hold active runtime; both arms made correct bounded decisions with mixed time and no demonstrated net gain",
+    "limits": [
+      "Guided cases supplied part of the output rubric in the task prompt.",
+      "Natural-trigger selection and current Desktop loading were not tested."
+    ]
+  }
 }
