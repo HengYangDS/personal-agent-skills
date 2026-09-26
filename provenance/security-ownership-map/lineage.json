@@ -1,0 +1,38 @@
+{
+  "schema_version": "personal-agent-skill-publisher-lead-v1",
+  "package": "security-ownership-map",
+  "admission_status": "publisher counterpart verified; active short card not source-approved or replaced",
+  "source_class": "immutable publisher counterpart; historical host byte ancestry unresolved except where separately recorded",
+  "publisher_original_proven_for_stage": true,
+  "publisher_original_proven_for_active": false,
+  "publisher": {
+    "repository": "openai/skills",
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "package_path": "skills/.curated/security-ownership-map",
+    "stage_manifest": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/publisher-packages-complete-stage-2026-09-26/manifest.json",
+    "stage_manifest_sha256": "dc8c7f00eda03738153e8a561bccabe8bb0f9ed531dc5a6670cf92235cb71626",
+    "file_count": 8,
+    "files_sha256": {
+      "LICENSE.txt": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
+      "SKILL.md": "f06c1a59247569326702c945f397af163ea96cf2ecfdf2dde280605bf89a3ec8",
+      "agents/openai.yaml": "40877a3cdb1753aa187fc85a83bc138a866a1edb74165e009c885cfb6a16e433",
+      "references/neo4j-import.md": "176d0ef2ed3588530ed65ccda7cb30ae322e4cbec5c374dba5d1685e2bb9dd02",
+      "scripts/build_ownership_map.py": "c0454c47c7eb001b6e247cd7e473df1b28a3a148a2dca6b2fe88a74a7602cc9b",
+      "scripts/community_maintainers.py": "95adec5458cc85b41d0ae7965b0a17e4e8eaa6aaab274459324580d9a91cc3cc",
+      "scripts/query_ownership.py": "0f8d1a1ac3ef807a9b66939a8cdfd02564f4cda018489a3664d37f8c3a7b1b93",
+      "scripts/run_ownership_map.py": "362b547d6133659eb5c4fe889b8b930bea790f31e412f3198671baae09eec692"
+    }
+  },
+  "active_at_capture": {
+    "sha256": "1e4b83846a0b3555094d0d8f2c7b6136a83d700840dd7256861209e2635238c4",
+    "preserved_capture": "provenance/security-ownership-map/active-at-2026-09-26-SKILL.md"
+  },
+  "default_branch_recheck": {
+    "observed_at_utc": "2026-09-26T08:57:50Z",
+    "head": "49f948faa9258a0c61caceaf225e179651397431",
+    "equals_pin": true
+  },
+  "historical_direct_download_proven": false,
+  "lineage_limit": "An immutable publisher counterpart is verified; the exact historical installation transaction and byte ancestry of the current local short card are not.",
+  "update_boundary": "Stage a pinned publisher package through its official route, validate all files and host assumptions, compare a representative task, preserve an exact active preimage, and verify a fresh consumer. No automatic overwrite is admitted."
+}
