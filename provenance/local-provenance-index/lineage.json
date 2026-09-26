@@ -1,0 +1,24 @@
+{
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "local-provenance-index",
+  "source_class": "locally-authored-patch-observed",
+  "publisher_original_proven": false,
+  "first_successful_local_add": {
+    "timestamp_utc": "2026-07-04T06:57:48.755Z",
+    "archive_record_line": 7308,
+    "entry_sha256": "94b18f6f7dad67c9d4a638e1606356d26b8ed7bf3e6dae3a3f6a3e545249af12",
+    "relative_capture": "provenance/local-provenance-index/first-local-add-SKILL.md"
+  },
+  "selected_source": {
+    "kind": "historical-host-capture",
+    "capture_timestamp_utc": "2026-07-04T13:16:31.161Z",
+    "archive_record_line": 10614,
+    "entry_sha256": "3294ba8c2f1f2a1e6039604241d58348cec8d725bcb84af745d8ba6d0ff31815",
+    "relative_capture": "provenance/local-provenance-index/pre-optimizer-capture-SKILL.md"
+  },
+  "runtime_promotion": "separate guarded action; not asserted by this source commit",
+  "limits": [
+    "Exact publisher lineage is not established by a local creation record.",
+    "Two isolated task comparisons showed mixed outcomes; no broad net task benefit is asserted."
+  ]
+}
