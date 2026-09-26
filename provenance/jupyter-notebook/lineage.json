@@ -2,7 +2,7 @@
   "schema_version": "personal-agent-skill-publisher-projection-v1",
   "package": "jupyter-notebook",
   "source_class": "exact active package match to immutable publisher package",
-  "admission_status": "provisional Codex user projection; provenance record only, not a new installation or broad task-benefit claim",
+  "admission_status": "bounded live Codex user projection through Skills Manager v1.40.1; complete publisher package and fresh explicit CLI consumer accepted, broader task benefit and Desktop reload unverified",
   "publisher": {
     "repository": "openai/skills",
     "commit": "49f948faa9258a0c61caceaf225e179651397431",
@@ -54,18 +54,56 @@
     "promotion": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/jupyter-notebook-official-admission/promotion-result.json",
     "task_comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/jupyter-notebook-official-admission/model-comparison.json",
     "consumer_readback": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/jupyter-notebook-official-admission/installed-consumer-verification.json",
-    "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/jupyter-notebook-official-admission/live-preimage-jupyter-notebook"
+    "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/jupyter-notebook-official-admission/live-preimage-jupyter-notebook",
+    "managed_consumer_acceptance": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/skills-manager-live-pilot-2026-09-27/acceptance.json"
   },
   "management_boundary": {
     "publisher_authority": "pinned openai/skills package",
     "personal_repository_role": "provenance metadata only; no copied publisher package under skills/",
     "current_lock": "not listed in the two-entry SkillsGate v3 universal lock at this readback",
-    "updates": "recheck publisher revision, stage with official pinned installer, compare complete package and real task, guard target preimage, verify installed consumer; never auto-update"
+    "updates": "Do not run unattended Skills Manager update. Verify an exact publisher revision and complete-package diff, retain a committed Git preimage, then run a bounded real task and fresh consumer before accepting any changed bytes.",
+    "current_deployment_owner": "Skills Manager CLI 1.40.1 for this one Codex user package only; native plugins and other user Skills unchanged"
   },
   "limits": [
     "The short-card historical ancestry before the pinned official promotion is unresolved.",
     "One bounded comparison did not prove general model-output gain.",
     "Current Codex Desktop UI reload and already-running session loading are not verified by this record.",
-    "This metadata record does not authorize a future runtime overwrite or SkillsGate write."
-  ]
+    "This metadata record does not authorize a future runtime overwrite or SkillsGate write.",
+    "The new managed projection was explicitly invoked in a fresh Codex CLI task; natural triggering remains unverified.",
+    "The Skills Manager GUI, automatic backup, and Desktop reload were not accepted by this CLI pilot."
+  ],
+  "managed_projection": {
+    "observed_at_utc": "2026-09-26T18:48:45.074414+00:00",
+    "manager": "Skills Manager CLI 1.40.1 official signed standalone release",
+    "manager_binary_sha256": "cc9d0999990bf84b4b28788b3b7314002fa302c3ad0304b71c45dbf3f4af1097",
+    "library_path": "/Users/yheng/.local/share/skills-manager/library/jupyter-notebook",
+    "library_git_head": "fa3cd7c0dcbb62872aff9f249ed83c924046cf2d",
+    "consumer": "Codex user Skill root",
+    "target_path": "/Users/yheng/.codex/skills/jupyter-notebook",
+    "target_kind": "symlink to manager library",
+    "package_file_count": 12,
+    "files_sha256": {
+      "LICENSE.txt": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
+      "SKILL.md": "62f102e8554b25716dccef0ffab4572d4e3eaf05ccc76562d33a065bc9c521fb",
+      "agents/openai.yaml": "3a2d6a8f9ed10e18f6caa66aeb26a02305bc61f36fc4b333c904e02f9988fb9c",
+      "assets/experiment-template.ipynb": "25f85914103cd84244e20ef378f59097479c72481cd18d3a931354d107c3f300",
+      "assets/jupyter-small.svg": "a36bd27bef3775f111309241754b386db81e7d356f07672190e2fcb24478a250",
+      "assets/jupyter.png": "852fd5468885bb176d266d547e61684792332e44a88cfbc8cd07323937040ccb",
+      "assets/tutorial-template.ipynb": "704a809c09c7c9e6e5c437860df95524412b50c58571a14204610d73e0744765",
+      "references/experiment-patterns.md": "1ff9c04281c01e8e2209bde9f1fd910b8e4b620dd1f1f040e2101f1d88513a91",
+      "references/notebook-structure.md": "a85051a2e88fd3424bbed2636e952ec5f858e7efa4e076c28d62a8cc2cc9dc06",
+      "references/quality-checklist.md": "ed01afe6ff47714d85935d11053b64c414772f02250fdc604e3fca65e5139136",
+      "references/tutorial-patterns.md": "8c194bb640de2fb7747e3db87006ecec5219252d301f53670975dbb5310ff659",
+      "scripts/new_notebook.py": "a004e2ea3115edb24313928be0be6d1dc07e571d7ca6c1b24375f0569c616d2f"
+    },
+    "source_binding": {
+      "repository": "openai/skills",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "manager_source_ref": "https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook",
+      "exact_package_match": true
+    },
+    "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/skills-manager-live-pilot-2026-09-27/preimage/jupyter-notebook",
+    "acceptance_receipt": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/skills-manager-live-pilot-2026-09-27/acceptance.json",
+    "unattended_update_admitted": false
+  }
 }
