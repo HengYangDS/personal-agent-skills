@@ -20,6 +20,8 @@ The `provenance/` directory also records 16 immutable publisher-package counterp
 
 `review-animations` is a pinned host adaptation of `emilkowalski/skills`, not a locally authored package. Its upstream revision, MIT license, adaptation recipe, prior runtime bytes, and fresh Codex CLI readback are recorded under `provenance/review-animations/`. Its installed Codex package passed reference validation and a bounded code-review task; Desktop reload and rendered-motion acceptance remain unverified.
 
+The current `openai/skills` publisher counterparts for `playwright-interactive` and `screenshot` are retained as immutable source leads, not copied unchanged into Codex. The former requires removed `js_repl`; the latter has macOS permission/escalation guidance that needs host review. Their current short cards remain untouched while package-specific host and task acceptance is held.
+
 ## Kernel-overlap preservation
 
 Eight nonshort active Codex packages had exact entrypoint or full-package overlap with the archived `agentic-skill-kernel` checkout. Their active bytes, repository source snapshots, and candidate variants are retained under `provenance/<name>/` before any Kernel retirement. This is evidence transfer, **not** a claim that Kernel authored or admitted them, or that the personal repository's `skills/` directory now owns their runtime behavior. Package-specific value, original publisher identity, consumer use of `KERNEL.md`, and supported ETHOS de-adoption remain separate decisions.
