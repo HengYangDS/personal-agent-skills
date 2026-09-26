@@ -24,6 +24,10 @@ The `provenance/` directory also records 16 immutable publisher-package counterp
 
 The current `openai/skills` publisher counterparts for `playwright-interactive` and `screenshot` are retained as immutable source leads, not copied unchanged into Codex. The former requires removed `js_repl`; the latter has macOS permission/escalation guidance that needs host review. Their current short cards remain untouched while package-specific host and task acceptance is held.
 
+## Exact publisher projections
+
+`define-goal` and `jupyter-notebook` are current Codex user packages that match complete pinned `openai/skills` packages at `49f948f` file-for-file. Their [define-goal](provenance/define-goal/lineage.json) and [jupyter-notebook](provenance/jupyter-notebook/lineage.json) records bind the publisher commit, package manifests, guarded promotions, rollback preimages, task comparisons, and consumer evidence. The publisher repository remains the content source; this repository stores provenance metadata only, not a second copy under `skills/`. Both host projections remain provisional: the bounded tasks did not prove general model-output gain or current Desktop UI loading. Future publisher updates require a new pinned stage, package comparison, guarded projection, and fresh consumer check.
+
 ## Kernel-overlap preservation
 
 Eight nonshort active Codex packages had exact entrypoint or full-package overlap with the archived `agentic-skill-kernel` checkout. Their active bytes, repository source snapshots, and candidate variants are retained under `provenance/<name>/` before any Kernel retirement. This is evidence transfer, **not** a claim that Kernel authored or admitted them, or that the personal repository's `skills/` directory now owns their runtime behavior. Package-specific value, original publisher identity, consumer use of `KERNEL.md`, and supported ETHOS de-adoption remain separate decisions.
