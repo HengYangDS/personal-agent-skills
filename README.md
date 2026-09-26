@@ -12,6 +12,12 @@ This repository is the versioned source for selected locally maintained Agent Sk
 - Treat the runtime Skill root as a checked projection. Before changing it, verify its exact preimage, preserve rollback bytes, evaluate a representative task, and check a fresh consumer.
 - No automatic host write, credential handling, or remote publication is authorized by this repository.
 
+## Acquisition and maintenance boundary
+
+The Homebrew-owned `skills` CLI is retained for discovery and staged remote-package acquisition, not as the source of truth for all installed Skills: its current v3 lock owns only `archify` and `find-skills`, and does not record an immutable publisher commit. Codex native plugins own plugin packages; this repository owns only selected local source packages and provenance. SkillsGate 0.7.3 remains read-only because its writer cannot preserve the v3 lock; SkillAlchemy v1.0.0 is not admitted. Do not bulk-import the existing Codex root or run an unattended live `skills update`.
+
+For an upstream revision, first compare the complete pinned source package and any host adaptation, then stage through the appropriate native route, verify format and task behavior, preserve the active preimage, and confirm installed bytes and a fresh consumer. For a genuinely local package, use the versioned `skills/` source and the same guarded projection; a local Add event is not evidence of original authorship. Historical ancestry may remain unresolved while a better current capability is selected, but must never be invented to justify it.
+
 ## Historical-only captures
 
 The `provenance/` directory also retains first successful local Add captures for 46 Codex user Skills that were still short on 2026-09-26. These are **not** admitted `skills/` source packages. Each `lineage.json` binds the archived Add record, captured file hashes, and then-current short-card hash while explicitly leaving upstream originality and later revisions unresolved. Do not install from this queue without package-specific source review, real-task comparison, rollback, and consumer acceptance.
