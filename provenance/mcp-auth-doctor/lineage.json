@@ -8,13 +8,14 @@
   "first_observed_add": {
     "archive": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/03/rollout-2026-07-03T20-12-56-019f27e5-7251-7cd1-85ca-5c7d190ffa80.jsonl",
     "archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
-    "record_line": 5551,
-    "timestamp": "2026-07-04T03:54:30.258Z",
-    "call_id": "call_f8AGCGT6KxRlAQrgildPjUOG",
+    "record_line": 5566,
+    "timestamp": "2026-07-04T03:55:25.050Z",
+    "call_id": "call_Og3mz8VeoBeWuTx4xktBT1IZ",
     "files_sha256": {
-      "SKILL.md": "576e0c526321d909590d76e4a8a9e7a0097ae4439cde815e8da10082918265d5"
+      "SKILL.md": "02586fd870221c60838671995f38e64f196ba5e68dd21eb6fc6e54ce99001ca3"
     },
-    "preserved_capture": "provenance/mcp-auth-doctor/first-observed"
+    "preserved_capture": "provenance/mcp-auth-doctor/first-observed",
+    "output_line": 5568
   },
   "active_at_capture": {
     "path": "/Users/yheng/.codex/skills/mcp-auth-doctor/SKILL.md",
@@ -23,6 +24,7 @@
     "preserved_capture": "provenance/mcp-auth-doctor/active-at-2026-09-26-SKILL.md"
   },
   "limits": [
+    "The earlier record at line 5551 was an unsuccessful Skill Add despite an exit-zero multi-file patch; the first successful Add is line 5566.",
     "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
     "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
     "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
@@ -34,5 +36,15 @@
     "evidence": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/originally-short-local-source-audit-2026-09-26/decision.md",
     "matrix": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/originally-short-local-source-audit-2026-09-26/source-matrix.json",
     "next_action": "Do not restore the historical both-profiles instruction unchanged; resolve the current exact MCP consumer/config and credential boundary on a real auth failure."
+  },
+  "failed_attempt": {
+    "archive": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/03/rollout-2026-07-03T20-12-56-019f27e5-7251-7cd1-85ca-5c7d190ffa80.jsonl",
+    "record_line": 5551,
+    "output_line": 5553,
+    "timestamp": "2026-07-04T03:54:30.258Z",
+    "call_id": "call_f8AGCGT6KxRlAQrgildPjUOG",
+    "attempted_entry_sha256": "576e0c526321d909590d76e4a8a9e7a0097ae4439cde815e8da10082918265d5",
+    "preserved_capture": "provenance/mcp-auth-doctor/failed-attempt/SKILL.md",
+    "reason": "The multi-file patch exited zero but did not create this Skill; the attempted Add text was appended to the LaunchAgent plist and later removed."
   }
 }
