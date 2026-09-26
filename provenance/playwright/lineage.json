@@ -2,7 +2,7 @@
   "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
   "package": "playwright",
   "source_class": "documented host adaptation of immutable publisher package",
-  "admission_status": "complete publisher-derived host adaptation selected as versioned source; manager cutover pending; bounded prior browser task and consumer accepted",
+  "admission_status": "complete publisher-derived host adaptation versioned and manager-deployed to Codex; fresh CLI browser consumer accepted; Desktop and broad task gain unverified",
   "observed_at_utc": "2026-09-26T13:48:16.951137+00:00",
   "publisher": {
     "repository": "openai/skills",
@@ -55,7 +55,9 @@
     "promotion": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/playwright-official-admission/admission.json",
     "task_comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/playwright-official-admission/three-arm-model-comparison.json",
     "fresh_cli_consumer": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/playwright-official-admission/admission.json",
-    "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/playwright-official-admission/host-preimage-playwright"
+    "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/playwright-official-admission/host-preimage-playwright",
+    "managed_cutover": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/playwright-managed-convergence-2026-09-27/cutover.json",
+    "managed_fresh_browser_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/playwright-managed-convergence-2026-09-27/acceptance.json"
   },
   "management_boundary": {
     "publisher_authority": "pinned publisher repository and package path",
@@ -75,7 +77,7 @@
     "current_bytes_derived_from_historical_install_proven": false
   },
   "source_selection_2026_09_27": {
-    "status": "source selected; manager projection pending",
+    "status": "source selected and manager-deployed with fresh CLI browser consumer",
     "path": "skills/playwright",
     "publisher_commit": "49f948faa9258a0c61caceaf225e179651397431",
     "host_adaptation_map": "provenance/playwright/host-adaptation.json",
@@ -97,6 +99,31 @@
     "patch_dry_run": "patch --dry-run -p1 against the pinned publisher stage passed",
     "prior_task_comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/playwright-official-admission/three-arm-model-comparison.json",
     "preflight": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/playwright-managed-convergence-2026-09-27/preflight.json",
-    "source_identity_limit": "Pinned publisher original plus local host delta; the present local package is not a byte-identical publisher release."
+    "source_identity_limit": "Pinned publisher original plus local host delta; the present local package is not a byte-identical publisher release.",
+    "source_git_commit": "17f31c47306e044a49e21734bc3e36919f0a7610",
+    "whitespace_waiver": "Git whitespace check used core.whitespace=-blank-at-eol,-blank-at-eof for unchanged publisher CRLF LICENSE bytes and replayable diff context; source files were not normalized."
+  },
+  "managed_projection_2026_09_27": {
+    "manager": "Skills Manager CLI 1.40.1 with explicit --skills-root",
+    "manager_git_commit": "b7609f6818034da158a335a5c5f3d53771d7c344",
+    "library_path": "/Users/yheng/.local/share/skills-manager/library/playwright",
+    "target_path": "/Users/yheng/.codex/skills/playwright",
+    "target_kind": "symlink to manager library",
+    "source_type": "local host adaptation of pinned publisher original",
+    "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/playwright",
+    "file_count": 9,
+    "files_sha256": {
+      "NOTICE.txt": "417d5d3372914ecfd9fe102ac1d7dc2119253209f9718d6c222f616876c1904b",
+      "SKILL.md": "c6798e45e167c5448b528190a37d13bfc248225c125fbae9d52924586c73501b",
+      "LICENSE.txt": "9a7110fc2d2f964038e5dc49128f908f29f47a574c961cba16085914e879cbda",
+      "references/workflows.md": "ab370b413817d8fdb99f6ea5b5eda7c29ac1bef2097ab919f925ae8748609356",
+      "references/cli.md": "743b35267d4baf368e61023c087c50d444360a76fba95ff85280fdfdf5619737",
+      "agents/openai.yaml": "ddda43720fc566fffa45264be8f17f7745a3cee28d5245d41d3b963bc9967230",
+      "scripts/playwright_cli.sh": "2af399b5a40446f8174aafe3430ae65d9522acbe4236e94738aaeb16d11d11e8",
+      "assets/playwright-small.svg": "f1d213c0f76735d8272c3d3e9fbf71fe7b894e2d1588907044c780f2c33a9732",
+      "assets/playwright.png": "521669f088c838196c6c852ccc9abdd7234d8f37fc9a8a7a9af7db2d50193381"
+    },
+    "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/playwright-managed-convergence-2026-09-27/retired-active/playwright",
+    "consumer_receipt": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/playwright-managed-convergence-2026-09-27/acceptance.json"
   }
 }
