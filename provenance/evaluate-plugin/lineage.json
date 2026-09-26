@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-publisher-lead-v1",
   "package": "evaluate-plugin",
-  "admission_status": "publisher counterpart verified; active short card not source-approved or replaced",
+  "admission_status": "publisher counterpart verified; native plugin drop-in admission held; active short card unchanged",
   "source_class": "immutable publisher counterpart; historical host byte ancestry unresolved except where separately recorded",
   "publisher_original_proven_for_stage": true,
   "publisher_original_proven_for_active": false,
@@ -28,5 +28,14 @@
   },
   "historical_direct_download_proven": false,
   "lineage_limit": "An immutable publisher counterpart is verified; the exact historical installation transaction and byte ancestry of the current local short card are not.",
-  "update_boundary": "Stage a pinned publisher package through its official route, validate all files and host assumptions, compare a representative task, preserve an exact active preimage, and verify a fresh consumer. No automatic overwrite is admitted."
+  "update_boundary": "Stage a pinned publisher package through its official route, validate all files and host assumptions, compare a representative task, preserve an exact active preimage, and verify a fresh consumer. No automatic overwrite is admitted.",
+  "native_plugin_candidate": {
+    "plugin_id": "plugin-eval@openai-api-curated",
+    "version": "0.1.2",
+    "product_source_commit": "1dc195897af4161d039b80d8471ec0a10c9bbc89",
+    "isolated_poc_decision": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/plugin-eval-native-poc-2026-09-27/decision.json",
+    "publisher_tree_verification": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/plugin-eval-native-poc-2026-09-27/publisher-tree-verification.json",
+    "status": "hold",
+    "blocking_contract": "Published Skill instructions invoke bare plugin-eval, but the isolated native plugin install did not expose that executable on the standard PATH; fresh model consumer unverified."
+  }
 }

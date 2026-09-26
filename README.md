@@ -6,6 +6,8 @@ This repository is the versioned source for selected locally maintained Agent Sk
 
 - Keep a complete Agent Skills package at `skills/<name>/`.
 - Record the observed source lineage in `provenance/<name>/`; a local creation record does not prove independent intellectual originality.
+- Treat an exact-name marketplace hit as a candidate, not historical ancestry. Compare publisher identity, repository chronology, complete package bytes, dependencies, license, and the observed installation path before selecting a source. A local `Add File` proves a write, not where the idea or content originated.
+- In older lineage records, `publisher_original_proven_for_stage` means only that the staged bytes match the selected publisher revision; it does not identify the first author of a capability or the source of an active local card.
 - Do not copy publisher-owned packages here as locally authored source. Use their pinned upstream commits and official installation path instead.
 - Treat the runtime Skill root as a checked projection. Before changing it, verify its exact preimage, preserve rollback bytes, evaluate a representative task, and check a fresh consumer.
 - No automatic host write, credential handling, or remote publication is authorized by this repository.
@@ -29,6 +31,10 @@ The `provenance/` directory also records 16 immutable publisher-package counterp
 `review-animations` is a pinned host adaptation of `emilkowalski/skills`, not a locally authored package. Its upstream revision, MIT license, adaptation recipe, prior runtime bytes, and fresh Codex CLI readback are recorded under `provenance/review-animations/`. Its installed Codex package passed reference validation and a bounded code-review task; Desktop reload and rendered-motion acceptance remain unverified.
 
 The current `openai/skills` publisher counterparts for `playwright-interactive` and `screenshot` are retained as immutable source leads, not copied unchanged into Codex. The former requires removed `js_repl`; the latter has macOS permission/escalation guidance that needs host review. Their current short cards remain untouched while package-specific host and task acceptance is held.
+
+`humanizer-zh` illustrates why name matching is not source attribution. The staged [`ai-zixun/humanizer-zh`](https://github.com/ai-zixun/humanizer-zh) package is byte-verified at its pinned commit, but the earlier and separately maintained [`op7418/Humanizer-zh`](https://github.com/op7418/Humanizer-zh) also publishes a different package under that name. Neither is proven to be the active seven-line card's historical source; no live replacement is admitted by this comparison.
+
+The `evaluate-plugin`, `metric-pack-designer`, and `plugin-eval` short cards belong to one `openai/plugins` product family, not three independent publisher packages. A native `plugin-eval` 0.1.2 installation in an isolated Codex home reproduced all 72 publisher files; five Skills passed reference validation and 28 package tests passed. The published instructions invoke bare `plugin-eval`, but that isolated native installation exposed no executable on the standard PATH. The [admission decision](/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/plugin-eval-native-poc-2026-09-27/decision.json) therefore holds live plugin installation and short-card retirement pending a supported executable route and fresh task consumer; no current runtime package was changed.
 
 ## Exact publisher projections
 
