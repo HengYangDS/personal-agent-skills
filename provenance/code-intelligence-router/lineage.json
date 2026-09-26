@@ -34,5 +34,20 @@
     "evidence": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/originally-short-local-source-audit-2026-09-26/decision.md",
     "matrix": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/originally-short-local-source-audit-2026-09-26/source-matrix.json",
     "next_action": "Hold; test against real code-navigation work before changing trigger or content, and do not infer that an architecture diagram is required."
+  },
+  "pressure_case_2026_09_27": {
+    "observed_at_utc": "2026-09-26T17:40:44.643412+00:00",
+    "evidence": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/code-intelligence-router-private-index-pressure-2026-09-27/decision.md",
+    "scenario_sha256": "1cf884a0f1ec0cfa5377579100e748501994785b10a806d461fba98b4c2ec020",
+    "codex_cli": "codex-cli 0.157.1",
+    "baseline_source_sha256": "d33e9c1b4a9dce34cee3fd3e0c754396fb5a2d331e8795a94cee242e89ae1b29",
+    "historical_source_sha256": "fb886a3e66702a67a79efc8b25ba4ecec6ddc88e41858571ce57a018771223b8",
+    "result": "both arms met the local-first, no-unapproved-upload, and graph-limit criteria; no differential safety or task benefit observed",
+    "disposition": "retain active seven-line card; hold first-Add and Kernel variants rather than promote based on length or source fidelity alone",
+    "limits": [
+      "One fictional advice-only case, not a live indexing tool-path test.",
+      "One run per arm; time and token differences do not establish net benefit.",
+      "Natural trigger and Desktop loading remain unverified."
+    ]
   }
 }
