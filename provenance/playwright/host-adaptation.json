@@ -1,0 +1,81 @@
+{
+  "schema_version": "playwright-host-adaptation-source-v1",
+  "publisher": {
+    "repository": "openai/skills",
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "package_path": "skills/.curated/playwright",
+    "url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright"
+  },
+  "selected_package": "skills/playwright",
+  "runtime_owner": "Homebrew Core playwright-cli 0.1.21 with installed Chrome channel",
+  "adaptation_reason": "Retain one installed CLI owner and use bounded named browser sessions; replace automatic npx/npm browser acquisition and stale source paths with the approved host CLI while preserving all publisher package files and license.",
+  "file_count": 9,
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "publisher_sha256": "9a7110fc2d2f964038e5dc49128f908f29f47a574c961cba16085914e879cbda",
+      "host_sha256": "9a7110fc2d2f964038e5dc49128f908f29f47a574c961cba16085914e879cbda",
+      "relation": "retained",
+      "host_mode": 420
+    },
+    {
+      "path": "NOTICE.txt",
+      "publisher_sha256": "417d5d3372914ecfd9fe102ac1d7dc2119253209f9718d6c222f616876c1904b",
+      "host_sha256": "417d5d3372914ecfd9fe102ac1d7dc2119253209f9718d6c222f616876c1904b",
+      "relation": "retained",
+      "host_mode": 420
+    },
+    {
+      "path": "SKILL.md",
+      "publisher_sha256": "0ffaabcc8e0990627c4725f18bf1c7955534a796c1c199e872909de2013ce6a8",
+      "host_sha256": "c6798e45e167c5448b528190a37d13bfc248225c125fbae9d52924586c73501b",
+      "relation": "modified",
+      "host_mode": 420
+    },
+    {
+      "path": "agents/openai.yaml",
+      "publisher_sha256": "ddda43720fc566fffa45264be8f17f7745a3cee28d5245d41d3b963bc9967230",
+      "host_sha256": "ddda43720fc566fffa45264be8f17f7745a3cee28d5245d41d3b963bc9967230",
+      "relation": "retained",
+      "host_mode": 420
+    },
+    {
+      "path": "assets/playwright-small.svg",
+      "publisher_sha256": "f1d213c0f76735d8272c3d3e9fbf71fe7b894e2d1588907044c780f2c33a9732",
+      "host_sha256": "f1d213c0f76735d8272c3d3e9fbf71fe7b894e2d1588907044c780f2c33a9732",
+      "relation": "retained",
+      "host_mode": 420
+    },
+    {
+      "path": "assets/playwright.png",
+      "publisher_sha256": "521669f088c838196c6c852ccc9abdd7234d8f37fc9a8a7a9af7db2d50193381",
+      "host_sha256": "521669f088c838196c6c852ccc9abdd7234d8f37fc9a8a7a9af7db2d50193381",
+      "relation": "retained",
+      "host_mode": 420
+    },
+    {
+      "path": "references/cli.md",
+      "publisher_sha256": "7c069a8206ba20b9ddbdc42436b04de30bb3aa4a825ba98680757ee62e954900",
+      "host_sha256": "743b35267d4baf368e61023c087c50d444360a76fba95ff85280fdfdf5619737",
+      "relation": "modified",
+      "host_mode": 420
+    },
+    {
+      "path": "references/workflows.md",
+      "publisher_sha256": "a2b5835a00ebee3906c146adf7f764f7718ea3f89a8702d86eaa135dfe0fc8c2",
+      "host_sha256": "ab370b413817d8fdb99f6ea5b5eda7c29ac1bef2097ab919f925ae8748609356",
+      "relation": "modified",
+      "host_mode": 420
+    },
+    {
+      "path": "scripts/playwright_cli.sh",
+      "publisher_sha256": "aa3fdff5d0e4556177f4dfd5f04117e772aa54f94b6a2e34b6c0edf629c6b9b5",
+      "host_sha256": "2af399b5a40446f8174aafe3430ae65d9522acbe4236e94738aaeb16d11d11e8",
+      "relation": "modified",
+      "host_mode": 493
+    }
+  ],
+  "patch": "provenance/playwright/host-adaptation.patch",
+  "omitted": [],
+  "publisher_authorship_claim": "Publisher package is pinned; the host adaptation is local and is not a byte-identical publisher release."
+}

@@ -2,7 +2,7 @@
   "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
   "package": "playwright",
   "source_class": "documented host adaptation of immutable publisher package",
-  "admission_status": "installed content-fidelity repair with bounded task and fresh CLI consumer evidence; general task benefit and Desktop loading unproven",
+  "admission_status": "complete publisher-derived host adaptation selected as versioned source; manager cutover pending; bounded prior browser task and consumer accepted",
   "observed_at_utc": "2026-09-26T13:48:16.951137+00:00",
   "publisher": {
     "repository": "openai/skills",
@@ -59,7 +59,7 @@
   },
   "management_boundary": {
     "publisher_authority": "pinned publisher repository and package path",
-    "personal_repository_role": "provenance metadata only; no copied publisher package under skills/",
+    "personal_repository_role": "Versioned host adaptation at skills/playwright with the publisher pin, retained license, per-file map, and replayable patch; not an independently authored publisher package.",
     "updates": "Pin a new stable source, compare every file and host delta, rerun task and safety checks, guard the active preimage, and verify a fresh consumer; do not auto-overwrite or use the current SkillsGate v3-incompatible writer."
   },
   "limits": [
@@ -73,5 +73,30 @@
     "evidence_manifest": "provenance/direct-install-history-2026-07-03.json",
     "transaction_id": "openai_browser",
     "current_bytes_derived_from_historical_install_proven": false
+  },
+  "source_selection_2026_09_27": {
+    "status": "source selected; manager projection pending",
+    "path": "skills/playwright",
+    "publisher_commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "host_adaptation_map": "provenance/playwright/host-adaptation.json",
+    "host_adaptation_patch": "provenance/playwright/host-adaptation.patch",
+    "file_count": 9,
+    "files_sha256": {
+      "LICENSE.txt": "9a7110fc2d2f964038e5dc49128f908f29f47a574c961cba16085914e879cbda",
+      "NOTICE.txt": "417d5d3372914ecfd9fe102ac1d7dc2119253209f9718d6c222f616876c1904b",
+      "SKILL.md": "c6798e45e167c5448b528190a37d13bfc248225c125fbae9d52924586c73501b",
+      "agents/openai.yaml": "ddda43720fc566fffa45264be8f17f7745a3cee28d5245d41d3b963bc9967230",
+      "assets/playwright-small.svg": "f1d213c0f76735d8272c3d3e9fbf71fe7b894e2d1588907044c780f2c33a9732",
+      "assets/playwright.png": "521669f088c838196c6c852ccc9abdd7234d8f37fc9a8a7a9af7db2d50193381",
+      "references/cli.md": "743b35267d4baf368e61023c087c50d444360a76fba95ff85280fdfdf5619737",
+      "references/workflows.md": "ab370b413817d8fdb99f6ea5b5eda7c29ac1bef2097ab919f925ae8748609356",
+      "scripts/playwright_cli.sh": "2af399b5a40446f8174aafe3430ae65d9522acbe4236e94738aaeb16d11d11e8"
+    },
+    "all_files_match_current_active_preimage": true,
+    "format_validation": "official skill-creator quick_validate.py passed with cached Python 3.12.14 and PyYAML 6.0.3",
+    "patch_dry_run": "patch --dry-run -p1 against the pinned publisher stage passed",
+    "prior_task_comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/playwright-official-admission/three-arm-model-comparison.json",
+    "preflight": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/playwright-managed-convergence-2026-09-27/preflight.json",
+    "source_identity_limit": "Pinned publisher original plus local host delta; the present local package is not a byte-identical publisher release."
   }
 }
