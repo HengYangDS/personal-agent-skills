@@ -18,5 +18,6 @@ This repository is the versioned source for selected locally maintained Agent Sk
 - `quant-data-lineage` restores a captured local entrypoint with a task-grounded lineage guard. One metadata-only repository case showed mixed detail quality; no general net benefit or publisher-original claim is asserted.
 - `prompt-harness` restores the first observed local two-file package. A current evaluation-design case favored a smaller next test; static-grade pressure showed safety parity, not general task benefit.
 - `weekly-local-ops-sweep` restores a captured full local procedure with one explicit-bucket clarification. Two isolated local-file tasks improved triage while preserving read-only safety; broad benefit and publisher originality remain unproven.
+- `technical-writing-architect` reconstructs a three-file historical local package. A template-driven fixture improved maintenance structure, while a current source-repository drafting task showed safe parity; general gain and publisher originality remain unproven.
 
 This repository is local-only. No distribution license or remote publication is asserted.

@@ -1,0 +1,52 @@
+{
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "technical-writing-architect",
+  "source_class": "locally-maintained-historical-package-reconstruction",
+  "publisher_original_proven": false,
+  "selected_source": {
+    "kind": "July 7 pre-phase2 backup plus successful local Add capture",
+    "archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
+    "files": {
+      "SKILL.md": {
+        "sha256": "4376bef016fe5050110f9f88ac39921abe4597b28fd1cb9ecd94718e0f3b72ef",
+        "source": "pre-phase2 backup and archived July 6 readback",
+        "archive_readback_line": 45107,
+        "preserved_capture": "provenance/technical-writing-architect/pre-optimizer-SKILL.md"
+      },
+      "agents/openai.yaml": {
+        "sha256": "203548994bfb7f00934a4c908b37aafb9b53ba20924d7c66590c33a9fde33ec4",
+        "source": "successful July 4 Delete/Add patch; backup file currently times out on read",
+        "archive_record_line": 11559,
+        "preserved_capture": "provenance/technical-writing-architect/first-local-add-openai.yaml"
+      },
+      "assets/technical-doc.md": {
+        "sha256": "407feb938e188d9945c44a0b6816d5e1148e7214c1e695f4673924e6f526668b",
+        "source": "pre-phase2 backup and successful July 4 Add patch",
+        "archive_record_line": 11943,
+        "preserved_capture": "provenance/technical-writing-architect/initial-template.md"
+      }
+    }
+  },
+  "earlier_entrypoint": {
+    "archive_record_line": 11559,
+    "relative_capture": "provenance/technical-writing-architect/first-local-add-SKILL.md",
+    "sha256": "fac259f945c605062f7544922a31d020988b313d948c29a9affe2244a4a465c8"
+  },
+  "reconstruction": {
+    "changed_files": [],
+    "omitted_files": [],
+    "source_manifest": "technical-writing-architect-full-source-2026-09-26/source-manifest.json",
+    "source_readback_sha256": "56f1cd3f12b9c4f0e6e285ef04e867ef27d1330db87cf5c19d744cc297a90316",
+    "comparison_artifact": "technical-writing-architect-full-source-2026-09-26/comparison.json",
+    "comparison_sha256": "0b0e4a000e5f127247045cd26969d103437ef8494f436066f4ec08255f7154f3"
+  },
+  "runtime_promotion": "separate guarded action; not asserted by this source commit",
+  "distribution_license": "not asserted",
+  "limits": [
+    "The captured Add and local backup do not prove independent intellectual originality or the absence of a publisher source.",
+    "The backup UI metadata currently cannot be byte-read; its selected bytes come from a successful historical Add capture, and the backup has the same recorded size only.",
+    "One template-driven synthetic task showed bounded structure benefit; a current real-repository draft showed safe parity, not general task gain.",
+    "CLI comparisons consulted global memory in some arms, so observed behavior is not a pure isolated Skill effect.",
+    "No Desktop UI loading, publisher update path, or remote publication follows from this source commit."
+  ]
+}
