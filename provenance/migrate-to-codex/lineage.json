@@ -1,0 +1,54 @@
+{
+  "schema_version": "personal-agent-skill-host-adaptation-lineage-v1",
+  "package": "migrate-to-codex",
+  "source_class": "locally maintained native-Import host adaptation; pinned OpenAI package is a separate older scripted source",
+  "publisher_original_proven_for_active": false,
+  "independent_intellectual_originality_proven": false,
+  "source_selection": "exact active one-file host adaptation captured without a behavior change",
+  "source_package": {
+    "path": "skills/migrate-to-codex",
+    "file_count": 1,
+    "files_sha256": {
+      "SKILL.md": "b22864266c17ba85488eb52e7611677b05bf1fd0db4685b1d1bbbe9900a287b7"
+    }
+  },
+  "active_at_capture": {
+    "observed_at_utc": "2026-09-26T13:11:51.893410+00:00",
+    "consumer": "Codex user Skill root",
+    "path": "/Users/yheng/.codex/skills/migrate-to-codex",
+    "files_sha256": {
+      "SKILL.md": "b22864266c17ba85488eb52e7611677b05bf1fd0db4685b1d1bbbe9900a287b7"
+    },
+    "preserved_preimage": "provenance/migrate-to-codex/active-at-2026-09-26"
+  },
+  "prior_short_projection": {
+    "path": "provenance/migrate-to-codex/prior-short/SKILL.md",
+    "sha256": "89a4144a73e5804a5b34c783d3af2d8656d73a7b4610c3747b9d676396252c08",
+    "original_evidence": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/migrate-to-codex-official-review-2026-09-26/live-preimage/SKILL.md"
+  },
+  "publisher_counterpart": {
+    "repository": "openai/skills",
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "package_path": "skills/.curated/migrate-to-codex",
+    "package_copied_into_personal_source": false,
+    "active_bytes_equal_publisher_original": false,
+    "stage_manifest": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/migrate-to-codex-official-review-2026-09-26/package-manifest.json",
+    "stage_manifest_sha256": "9adf58f757e5480355d0ccc90fa4adb6461768c171af2d972c274144c37adefc"
+  },
+  "task_evidence": {
+    "promotion": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/migrate-to-codex-official-review-2026-09-26/promotion.json",
+    "comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/migrate-to-codex-official-review-2026-09-26/model-comparison.json",
+    "decision": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/migrate-to-codex-official-review-2026-09-26/decision.md",
+    "natural_and_explicit_consumer": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/migrate-to-codex-official-review-2026-09-26/promotion.json",
+    "native_import_poc": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/migrate-to-codex-official-review-2026-09-26/native-import-result.json"
+  },
+  "admission_status": "versioned current host adaptation; bounded task and CLI consumer evidence retained, broad task benefit and Desktop loading unverified",
+  "limits": [
+    "Source registration does not prove the active wording originated independently of publisher material.",
+    "The source copy does not expand the prior bounded task or consumer claims.",
+    "No live import or persistent repository threat-model operation was performed by this capture.",
+    "Current Desktop UI loading and already-running agent visibility remain unverified."
+  ],
+  "update_boundary": "For future changes, preserve pinned publisher source and local historical bytes, compare the exact task and safety case, guard the runtime preimage, and verify the installed consumer. Do not silently copy the publisher package or use SkillsGate while its v3 lock writer is held.",
+  "host_role": "Route requested Claude Code, Claude Cowork, or Cursor setup import to current native Codex Import; retained legacy helper is not default execution."
+}
