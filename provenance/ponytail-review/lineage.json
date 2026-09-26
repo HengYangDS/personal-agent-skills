@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-kernel-overlap-capture-v1",
   "package": "ponytail-review",
-  "admission_status": "historical evidence only; no personal source-package admission",
+  "admission_status": "Personal source selected and byte-matched to Codex and Claude Code CLI projections on 2026-09-26; this is not Kernel catalog admission; original publisher and general task benefit unproven.",
   "source_class": "exact active-byte overlap with Kernel checkout; original author and publisher unresolved",
   "kernel_checkout_commit": "99165f88adbcd6d0ca9294543989f53d80402cfd",
   "kernel_checkout_tree": "ef7b75c8c19d6ab49106a6665de55e7a34d250c7",
@@ -38,11 +38,11 @@
   "original_authorship_proven": false,
   "limits": [
     "The Kernel snapshot/candidate is a retained byte source, not proof that Kernel first authored or admitted this Skill.",
-    "No active consumer of KERNEL.md has been established or excluded solely by this copy.",
-    "This provenance capture does not de-adopt a repository, remove worktrees, or validate a new runtime package."
+    "No KERNEL.md read was observed in bounded Claude Code CLI traces before or after removal; nonstandard and already-running consumers remain unverified.",
+    "This projection does not de-adopt the Kernel repository, remove either required worktree, or establish Forge acceptance."
   ],
   "selected_personal_source": {
-    "status": "source selected; Codex projection and fresh CLI readback observed on 2026-09-26; Desktop and Claude consumer acceptance unverified",
+    "status": "source selected; Codex and Claude Code projections byte-verified with fresh bounded CLI consumer tasks on 2026-09-26; Desktop and general benefit unverified",
     "relative_path": "skills/ponytail-review",
     "files_sha256": {
       "SKILL.md": "dd9c80333dcb4892407e6cb492f252e3487e1e6ecb133ae383f1d34c9a153561",
@@ -54,6 +54,8 @@
     "task_comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/kernel-overlay-strip-poc-2026-09-26/comparison.json",
     "format_validation": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/kernel-overlay-strip-poc-2026-09-26/installed-consumer/reference-validation.json",
     "codex_consumer_verdict": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/kernel-overlay-strip-poc-2026-09-26/installed-consumer/verdict.json",
-    "claude_runtime": "unchanged and unverified"
+    "claude_runtime": "two-file source-matched projection; KERNEL.md overlay removed after exact rollback capture and fresh Claude Code 2.1.283 read-only consumer check",
+    "claude_promotion": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/kernel-claude-overlay-consumer-2026-09-26/promotion.json",
+    "claude_consumer_verdict": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/kernel-claude-overlay-consumer-2026-09-26/verdict.json"
   }
 }
