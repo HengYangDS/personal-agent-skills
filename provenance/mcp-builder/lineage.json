@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-publisher-lead-v1",
   "package": "mcp-builder",
-  "admission_status": "Ten-file Anthropic source-mapped Codex host adaptation installed on 2026-09-26; reference format, bounded same-task safety comparison, exact runtime hashes, and fresh Codex CLI readback passed. General task benefit, real MCP client loop, and Desktop reload unverified.",
+  "admission_status": "Ten-file pinned Anthropic Codex host adaptation is versioned in personal-agent-skills and deployed through the explicit Skills Manager library; original file and patch replay, package parity, and a fresh CLI task passed. General task benefit, real MCP client loop, and Desktop reload remain unverified.",
   "source_class": "pinned anthropics/skills package with one explicit Codex host-adapted entrypoint; historical pre-optimization installed ancestry unresolved",
   "publisher_original_proven_for_stage": true,
   "publisher_original_proven_for_active": false,
@@ -86,6 +86,47 @@
       "The design-only fixture did not implement or exercise an MCP server or live credential.",
       "No broad model-task superiority or Codex Desktop reload is established.",
       "The bundled Claude/Anthropic evaluator remains publisher reference material, not the Codex default evaluator."
+    ]
+  },
+  "managed_source_selection": {
+    "observed_at_utc": "2026-09-27T02:42:48.021672+00:00",
+    "classification": "pinned publisher-derived Codex host adaptation, not independently authored",
+    "source_path": "skills/mcp-builder",
+    "publisher_repository": "anthropics/skills",
+    "publisher_commit": "33375500bcea98d610eb30ce10ac4e59b89c390d",
+    "publisher_package_path": "skills/mcp-builder",
+    "license": "Apache-2.0; original LICENSE.txt retained in full",
+    "package_source_commit": "bc86453d0ceefc85ccce8703a6d88cd4df95388c",
+    "manager_library_commit": "9b090681af6484c48fa2fe628155ac8e4c72e79a",
+    "manager_skill_id": "8b553f25-8b23-44b0-b129-a0181c52cfe9",
+    "manager_source_type": "local",
+    "adaptation_patch": "provenance/mcp-builder/host-adaptation.patch",
+    "original_file_count": 10,
+    "byte_identical_publisher_files": [
+      "LICENSE.txt",
+      "scripts/requirements.txt",
+      "scripts/evaluation.py",
+      "scripts/connections.py",
+      "scripts/example_evaluation.xml",
+      "reference/mcp_best_practices.md",
+      "reference/python_mcp_server.md",
+      "reference/node_mcp_server.md",
+      "reference/evaluation.md"
+    ],
+    "modified_from_publisher": [
+      "SKILL.md"
+    ],
+    "added": [],
+    "removed": [],
+    "source_replay_evidence": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/mcp-builder-source-owner-2026-09-27/source-replay.json",
+    "managed_cutover_evidence": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/mcp-builder-source-owner-2026-09-27/cutover.json",
+    "retained_original_physical_package": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/mcp-builder-source-owner-2026-09-27/retired-active/mcp-builder",
+    "fresh_cli_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/mcp-builder-source-owner-2026-09-27/consumer.run.json",
+    "limits": [
+      "Existing Desktop sessions were not reloaded or observed.",
+      "No real MCP server or client tool loop was exercised.",
+      "The source is an adaptation of a pinned publisher package; historical pre-optimization ancestry and general task benefit remain unresolved.",
+      "Manager branch updates and upstream rebases require reviewed full-package diffs; unattended update is not admitted."
     ]
   }
 }
