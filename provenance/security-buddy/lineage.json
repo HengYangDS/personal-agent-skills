@@ -27,5 +27,27 @@
     "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
     "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
     "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
-  ]
+  ],
+  "source_discovery_2026_09_27": {
+    "scope": "bounded exact-name and semantic discovery; no publisher ancestry or replacement admitted",
+    "github_code_search": {
+      "query": "security-buddy filename:SKILL.md",
+      "limit": 50,
+      "completed": true,
+      "exact_path_hits": 0
+    },
+    "skills_sh_search": {
+      "command": "skills find security-buddy",
+      "result": "No skills found"
+    },
+    "exa_search": {
+      "queries": [
+        "\"security-buddy\" \"SKILL.md\" agent skill",
+        "agent skill security workflow router threat model dependency audit finding triage"
+      ],
+      "result": "No qualifying same-package source in the returned top-five results for either query; unrelated results were not admitted"
+    },
+    "decision": "Retain active bytes and first-observed complete package separately; no current evidence establishes a publisher original or a superior host-safe replacement",
+    "limit": "Index scope and ranking cannot prove that an upstream package does not exist. Reopen on a concrete security-routing task or a stronger source lead."
+  }
 }
