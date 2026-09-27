@@ -46,8 +46,8 @@
   },
   "management_boundary": {
     "publisher_authority": "pinned publisher repository and package path",
-    "personal_repository_role": "provenance metadata only; no copied publisher package under skills/",
-    "updates": "Pin a new stable source, compare every file and host delta, rerun task and safety checks, guard the active preimage, and verify a fresh consumer; do not auto-overwrite or use the current SkillsGate v3-incompatible writer."
+    "personal_repository_role": "versioned source of the pinned Codex host adaptation; publisher remains authority for its original content",
+    "updates": "Review a pinned publisher revision and replayable host delta before source changes; no blind Manager or SkillsGate update."
   },
   "limits": [
     "The former compressed card is preserved in task evidence; historical derivation from this publisher is unproven.",
@@ -62,7 +62,7 @@
     "current_bytes_derived_from_historical_install_proven": false
   },
   "source_selection_2026_09_27": {
-    "status": "versioned current host adaptation source; Manager cutover pending",
+    "status": "source-committed and Manager-deployed; fresh installed CLI consumer accepted",
     "source_package": "skills/cli-creator",
     "file_count": 4,
     "file_manifest_field": "host_projection.files_sha256",
@@ -74,5 +74,18 @@
     "active_content_delta": "none in controlled package files",
     "task_evidence": "existing package-specific comparison and fresh CLI consumer; broad gain unverified",
     "update_boundary": "Pin and compare full publisher package and host patch; do not run unattended Manager update."
+  },
+  "managed_distribution_2026_09_27": {
+    "source_type": "local",
+    "selected_publisher_commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "source_commit": "0136446878e1a6945abeeb8df4b0f33e63217aab",
+    "manager_library_commit": "06390145c6f24278929c4763491a931b1a438aee",
+    "native_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/cli-creator",
+    "active_target": "/Users/yheng/.codex/skills/cli-creator",
+    "retained_exact_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-source-managed-next-2026-09-27/retired-active/cli-creator",
+    "cutover": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-source-managed-next-2026-09-27/cutover.json",
+    "fresh_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-source-managed-next-2026-09-27/cli-creator.consumer.json",
+    "distribution_claim": "complete selected package bytes and modes match library and active Codex symlink; locally maintained adaptations also match versioned source",
+    "limits": "Explicit fresh CLI task only; broad task gain, existing Desktop reload, and unattended updates are unverified."
   }
 }

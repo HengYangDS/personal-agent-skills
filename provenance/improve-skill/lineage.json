@@ -42,8 +42,8 @@
   },
   "management_boundary": {
     "publisher_authority": "pinned openai/plugins package",
-    "personal_repository_role": "versioned provenance and host delta only; no copied publisher package under skills/",
-    "updates": "Revisit source commit, license, omitted metadata, host assumptions, task benefit, rollback, and fresh consumer before any runtime change."
+    "personal_repository_role": "versioned source of the pinned Codex host adaptation; publisher remains authority for its original content",
+    "updates": "Review a pinned publisher revision and replayable host delta before source changes; no blind Manager or SkillsGate update."
   },
   "limits": [
     "The former seven-line card is preserved separately; exact historical derivation from this publisher is unproven.",
@@ -52,7 +52,7 @@
     "Codex Desktop and existing sessions have not been shown to reload this adaptation."
   ],
   "source_selection_2026_09_27": {
-    "status": "versioned current host adaptation source; Manager cutover pending",
+    "status": "source-committed and Manager-deployed; fresh installed CLI consumer accepted",
     "source_package": "skills/improve-skill",
     "file_count": 1,
     "file_manifest_field": "host_projection.files_sha256",
@@ -64,5 +64,19 @@
     "active_content_delta": "none in controlled package files",
     "task_evidence": "existing package-specific comparison and fresh CLI consumer; broad gain unverified",
     "update_boundary": "Pin and compare full publisher package and host patch; do not run unattended Manager update."
+  },
+  "managed_distribution_2026_09_27": {
+    "source_type": "local",
+    "selected_publisher_commit": "1dc195897af4161d039b80d8471ec0a10c9bbc89",
+    "source_commit": "0136446878e1a6945abeeb8df4b0f33e63217aab",
+    "manager_library_commit": "06390145c6f24278929c4763491a931b1a438aee",
+    "native_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/improve-skill",
+    "active_target": "/Users/yheng/.codex/skills/improve-skill",
+    "retained_exact_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-source-managed-next-2026-09-27/retired-active/improve-skill",
+    "cutover": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-source-managed-next-2026-09-27/cutover.json",
+    "fresh_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-source-managed-next-2026-09-27/improve-skill.consumer.json",
+    "distribution_claim": "complete selected package bytes and modes match library and active Codex symlink; locally maintained adaptations also match versioned source",
+    "limits": "Explicit fresh CLI task only; broad task gain, existing Desktop reload, and unattended updates are unverified.",
+    "publisher_license_boundary": "plugin.json declares MIT, but the plugin-eval tree has no bundled license text; no remote distribution is asserted"
   }
 }
