@@ -73,5 +73,19 @@
       "narrative_line": 3240,
       "finding": "The assistant explicitly chose a local Codex routing Skill instead of installing the Claude Ralph plugin."
     }
+  },
+  "static_score_compression_2026_07_03": {
+    "successful_patch_lines": [
+      3891,
+      4366,
+      4657
+    ],
+    "final_patch_success_line": 4658,
+    "assistant_rationale_lines": [
+      4634,
+      4656
+    ],
+    "observed_effect": "The first-observed 23-line entrypoint lost its workflow and guardrail sections through these local updates; the active entrypoint is eight lines. The final update shortened the trigger and instruction to the current wording.",
+    "cause_boundary": "The assistant explicitly optimized static plugin-eval budget scores; no automated truncation service or measured task regression is proven by these records."
   }
 }
