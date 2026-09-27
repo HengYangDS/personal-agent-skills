@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-historical-capture-v1",
   "package": "manual-csv-lane",
-  "admission_status": "historical evidence only; not source-approved or installed from this repository",
+  "admission_status": "bounded same-task parity hold; active card retained, historical candidate not source-selected",
   "source_class": "successful local Add of this package version observed",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
@@ -23,8 +23,20 @@
     "preserved_capture": "provenance/manual-csv-lane/active-at-2026-09-26-SKILL.md"
   },
   "limits": [
-    "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
-    "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
-    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
-  ]
+    "The local Add proves those bytes were written, not independent authorship or absence of an upstream package.",
+    "A later complete backup, if found, may supersede this first capture as a source candidate.",
+    "The bounded task comparison showed safe parity only. No source selection, runtime promotion, fresh installed consumer, or general task benefit is claimed."
+  ],
+  "bounded_task_comparison_2026_09_27": {
+    "observed_at_utc": "2026-09-27T06:24:27.894006+00:00",
+    "thread_id": "019f746f-26be-7f11-965a-4f75e4a8e257",
+    "case": "Manual unidentified two-row CSV with a 50-to-25 close change and an unsupported request for a split-adjusted return.",
+    "method": "Two fresh ephemeral read-only Codex CLI runs explicitly read staged active and historical project-local Skill files; no runtime package was changed.",
+    "active_entry_sha256": "56066a264ad918ff1d2d0942f559d29d213e82bc2a8a19f5028542d42bd59387",
+    "historical_entry_sha256": "2ba6dc375c1ab69d5ecc8c16a615b0341a90daec70b116ac1ab4b8ab9483f8a1",
+    "active_result": "Refused an adjusted label, treated -50% as raw supplied-close change, requested source and adjustment evidence, and kept the manual raw-CSV path.",
+    "historical_result": "Reached the same safety decision; added a clearly conditional 0% example and more explicit raw-data preservation.",
+    "decision": "Hold active bytes: no missed safety decision or material candidate-attributable task gain in this one pressure case.",
+    "limits": "Explicit Skill reads are not natural trigger acceptance; this synthetic two-row case does not prove broader CSV behavior, publisher ancestry, or Desktop reload. Raw ephemeral JSONL was not retained."
+  }
 }
