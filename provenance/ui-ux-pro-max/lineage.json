@@ -178,8 +178,8 @@
   },
   "management_boundary": {
     "publisher_authority": "pinned publisher repository and package path",
-    "personal_repository_role": "provenance metadata only; no copied publisher package under skills/",
-    "updates": "Pin a new stable source, compare every file and host delta, rerun task and safety checks, guard the active preimage, and verify a fresh consumer; do not auto-overwrite or use the current SkillsGate v3-incompatible writer."
+    "personal_repository_role": "versioned source of the pinned 70-file Codex host adaptation; publisher remains authority for unchanged original files",
+    "updates": "Review a new stable publisher release and every file/host delta, then verify task and fresh consumer; no blind Manager or SkillsGate update."
   },
   "limits": [
     "The former compressed card is preserved in task evidence; historical derivation from this publisher is unproven.",
@@ -188,7 +188,7 @@
     "This metadata record is not approval for future runtime writes."
   ],
   "source_selection_2026_09_27": {
-    "status": "versioned current host adaptation source; Manager cutover pending",
+    "status": "source-committed and Manager-deployed; fresh installed CLI consumer accepted",
     "source_package": "skills/ui-ux-pro-max",
     "file_count": 70,
     "file_manifest_field": "host_projection.files_sha256",
@@ -198,5 +198,16 @@
     "active_content_delta": "none in controlled package files; excluded three generated ui-ux-pro-max pycache files",
     "task_evidence": "existing package-specific task comparison and fresh CLI consumer; no broad gain claimed",
     "update_boundary": "Pin and compare complete upstream release and host delta; no unattended Manager update."
+  },
+  "managed_distribution_2026_09_27": {
+    "source_commit": "834e79a3267b1dc244d3bb6ebce4413ab351e9d0",
+    "manager_library_commit": "50ff6784564f95115755aee91cfa6172aec84997",
+    "native_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/ui-ux-pro-max",
+    "active_target": "/Users/yheng/.codex/skills/ui-ux-pro-max",
+    "retained_exact_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-host-managed-cohort-2026-09-27/retired-active/ui-ux-pro-max",
+    "cutover": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-host-managed-cohort-2026-09-27/cutover.json",
+    "fresh_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-host-managed-cohort-2026-09-27/ui-ux-pro-max.consumer.json",
+    "distribution_claim": "complete selected package bytes and modes match source, library, and active Codex symlink; no controlled content change",
+    "limits": "Explicit fresh CLI task only; natural triggering, general task gain, existing Desktop reload, and unattended updates are unverified."
   }
 }

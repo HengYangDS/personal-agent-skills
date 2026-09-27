@@ -90,7 +90,7 @@
     "universal_lock_sha256": "12591c07c8a0adb55cf5fa06c4751d4bedd1f9d8a6a88a55e927ffae38d2722c"
   },
   "source_selection_2026_09_27": {
-    "status": "versioned current host adaptation source; Manager cutover pending",
+    "status": "source-committed and Manager-deployed; fresh installed CLI consumer accepted",
     "source_package": "skills/review-animations",
     "file_count": 4,
     "file_manifest_field": "installed_runtime.installed_files_sha256",
@@ -100,5 +100,16 @@
     "active_content_delta": "none",
     "task_evidence": "existing package-specific task comparison and fresh CLI consumer; no broad gain claimed",
     "update_boundary": "Pin and compare complete upstream release and host delta; no unattended Manager update."
+  },
+  "managed_distribution_2026_09_27": {
+    "source_commit": "834e79a3267b1dc244d3bb6ebce4413ab351e9d0",
+    "manager_library_commit": "50ff6784564f95115755aee91cfa6172aec84997",
+    "native_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/review-animations",
+    "active_target": "/Users/yheng/.codex/skills/review-animations",
+    "retained_exact_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-host-managed-cohort-2026-09-27/retired-active/review-animations",
+    "cutover": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-host-managed-cohort-2026-09-27/cutover.json",
+    "fresh_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-host-managed-cohort-2026-09-27/review-animations.consumer.json",
+    "distribution_claim": "complete selected package bytes and modes match source, library, and active Codex symlink; no controlled content change",
+    "limits": "Explicit fresh CLI task only; natural triggering, general task gain, existing Desktop reload, and unattended updates are unverified."
   }
 }
