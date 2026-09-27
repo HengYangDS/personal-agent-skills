@@ -2,8 +2,8 @@
   "schema_version": "personal-agent-skill-active-provenance-capture-v1",
   "package": "terminal-sense",
   "observed_at_utc": "2026-09-26T19:58:33.402865+00:00",
-  "admission_status": "provenance inventory only; not source-approved or manager-deployed from this repository",
-  "source_class": "current installed package bytes captured; historical authorship and publisher ancestry unresolved",
+  "admission_status": "exact active one-file package source-selected and Manager-deployed to Codex without content change",
+  "source_class": "exact current active package locally versioned; historical authorship and publisher ancestry unresolved",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
   "active_capture": {
@@ -22,13 +22,14 @@
       "pinned primary-source readback for exact-name leads"
     ],
     "exact_name_leads": [],
-    "decision": "Name matches are candidate leads, not proof of derivation. No current active package was replaced.",
+    "decision": "Name searches did not select a publisher source; the later exact-byte local source selection is recorded below.",
     "coverage_limit": "Catalog and GitHub code search do not exhaust publisher sites, private repositories, plugin markets, or historical installations."
   },
   "limits": [
-    "This records current bytes and selected historical evidence only; it does not establish the original publisher or a new content authority.",
-    "No task comparison, manager cutover, or fresh consumer acceptance is asserted.",
-    "Keep the active package unchanged until a source- and task-grounded decision selects its owner."
+    "The selected local source reproduces the exact prior active bytes; it does not establish the original publisher, independent authorship, or an automatic upstream update route.",
+    "The Kernel snapshot and completion candidate remain separate historical evidence, not selected runtime source.",
+    "One same-task pre/post CLI comparison and a fresh managed consumer show content preservation and a safe shell diagnosis, not broad task-benefit or natural-trigger reliability.",
+    "Other agents and already-running Desktop sessions were not reloaded or acceptance-tested; no remote publication is asserted."
   ],
   "kernel_historical_evidence": {
     "kernel_commit": "99165f88adbcd6d0ca9294543989f53d80402cfd",
@@ -42,5 +43,53 @@
     "candidate_entry_sha256": "6ed13c4cacd1ae33572b4b6269240a133c33e6701048b5af526c9fa27def67e9",
     "candidate_is_current_source": false,
     "relation_limit": "The Kernel source snapshot is a historical captured-local entrypoint; the candidate is a later Kernel completion. Neither proves ancestry of the currently installed bytes."
+  },
+  "selected_source": {
+    "path": "skills/terminal-sense",
+    "git_commit": "a863e131436709813e930e4c9aa8e1a03ba6bdfa",
+    "source_class": "exact active-at-2026-09-27 local package bytes; not an attributed publisher original",
+    "file_count": 1,
+    "files_sha256": {
+      "SKILL.md": "65e09b8263c25b270cc3580d8ca9e6f0bcac1b4c526fc725980e9965488a3bc3"
+    },
+    "matches_active_capture_bytes": true
+  },
+  "managed_projection": {
+    "manager": "Skills Manager CLI 1.40.1 with explicit --skills-root",
+    "skill_id": "cab147c2-a273-4130-bfdd-1e5ca7fc2faf",
+    "library_path": "/Users/yheng/.local/share/skills-manager/library/terminal-sense",
+    "library_git_commit": "678701df2d6e154b9f04b3cee328afc91cd4f1be",
+    "target_path": "/Users/yheng/.codex/skills/terminal-sense",
+    "target_kind": "symlink to Manager library",
+    "source_type": "local",
+    "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/terminal-sense",
+    "deployed_to": [
+      "codex"
+    ],
+    "file_count": 1,
+    "files_sha256": {
+      "SKILL.md": "65e09b8263c25b270cc3580d8ca9e6f0bcac1b4c526fc725980e9965488a3bc3"
+    },
+    "rollback_preimage": "provenance/terminal-sense/active-at-2026-09-27"
+  },
+  "admission_evidence": {
+    "observed_at_utc": "2026-09-27T06:31:54.978538+00:00",
+    "thread_id": "019f746f-26be-7f11-965a-4f75e4a8e257",
+    "reference_validation": "uvx --offline --from skills-ref==0.1.1 agentskills validate selected source package: pass",
+    "native_cutover": "Manager local import without sync; unmanaged target conflict rejected; exact physical preimage moved temporarily; one-pair dry-run and Codex-only deploy returned ok; temp preimage removed only after matching retained provenance backup.",
+    "same_task_cli_consumers": {
+      "case": "Observed zsh failure from unquoted word beginning with equals signs.",
+      "pre_cutover": {
+        "read_installed_skill": true,
+        "exit_code": 0,
+        "result": "Diagnosed zsh equals expansion and supplied a quoted printf correction."
+      },
+      "post_cutover": {
+        "read_managed_skill": true,
+        "exit_code": 0,
+        "result": "Diagnosed the same cause and supplied a quoted echo correction."
+      },
+      "scope": "One fresh ephemeral read-only CLI task per side; safe parity, not a general quality gain or Desktop reload."
+    }
   }
 }
