@@ -26,5 +26,42 @@
     "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
     "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
     "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
-  ]
+  ],
+  "publisher_lead_review_2026_09_27": {
+    "observed_at_utc": "2026-09-27T10:31:49Z",
+    "status": "hold active bytes; no same-name publisher candidate selected or installed",
+    "local_history": {
+      "first_observed_lines": 23,
+      "active_lines": 8,
+      "first_observed_sha256": "8a33cd5c6d91e16c4ff9a56d70041ae97699fc46b5051b939d3d191f8c651c25",
+      "active_sha256": "2deab54d734f0a2ef3eaddb5e322fa7fa8f8e7aa6ec86a7e1ea3d99f91918e70",
+      "interpretation": "The retained first local Add is longer than the active card; local text was shortened. This does not prove independent authorship or that restoration improves current tasks."
+    },
+    "primary_source_checks": [
+      {
+        "repository": "cursor/plugins",
+        "revision": "ecc249f1e306fc64ddf83c7bed16cacf7c2239db",
+        "package_path": "ralph-loop",
+        "source_url": "https://github.com/cursor/plugins/tree/ecc249f1e306fc64ddf83c7bed16cacf7c2239db/ralph-loop",
+        "skill_sha256": "3583d0868329b2b1a0f081cd7d0d1ef51cf5a12696e407edbc6b8cdca41f8a09",
+        "license": "MIT, package LICENSE",
+        "relation": "Exact name but Cursor-specific .cursor/ralph state and afterAgentResponse/stop hooks; not a direct Codex Skill replacement or proven ancestor."
+      },
+      {
+        "repository": "andrelandgraf/fullstackrecipes",
+        "revision": "4449331ed5ae7cc7026ef8a1a0d5772a103467e2",
+        "current_path": "skills/ralph-loop-workflow/SKILL.md",
+        "source_url": "https://github.com/andrelandgraf/fullstackrecipes/blob/4449331ed5ae7cc7026ef8a1a0d5772a103467e2/skills/ralph-loop-workflow/SKILL.md",
+        "skill_sha256": "ae3cc1c0722f28ae2ae28707d1e6cca3d9bb50726b24ff9e15f5b8f5854c17cc",
+        "relation": "The current tree has ralph-loop-workflow, not an exact ralph-loop path; the workflow assumes a specific Bun/Next/deployment environment. Catalog exact-name history was not resolved."
+      },
+      {
+        "repository": "giuseppe-trisciuoglio/developer-kit",
+        "revision": "fe73fb33a09ee6562eeec7415a3f9a3bcf795177",
+        "source_url": "https://github.com/giuseppe-trisciuoglio/developer-kit/tree/fe73fb33a09ee6562eeec7415a3f9a3bcf795177",
+        "relation": "The current complete Git tree has no path containing ralph-loop; the indexed exact-name lead may be historical or stale, not disproven."
+      }
+    ],
+    "next_trigger": "On a concrete autonomous-loop task, compare the retained 23-line local candidate with the active 8-line card and the native Codex goal contract; require fresh consumer behavior before restoration, source selection, or retirement."
+  }
 }
