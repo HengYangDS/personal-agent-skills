@@ -1,0 +1,103 @@
+{
+  "purpose": "Preserve ten previously unreachable historical Git blobs before automatic Git pruning. These are provenance and adaptation drafts, not publisher-original Skill packages or active runtime files.",
+  "observed_at_utc": "2026-09-27T23:05:51.132787+00:00",
+  "repository_head_before_capture": "b963aef35db6a19c4095cc15fc9981a3068c5af6",
+  "objects": [
+    {
+      "git_blob": "40295eac2566153aab45535338fe4bbf5abc6a4f",
+      "path": "provenance/review-animations/unreachable-40295eac2566153aab45535338fe4bbf5abc6a4f.json",
+      "bytes": 1930,
+      "sha256": "04d0e222e6e8131a521bc9ac1d7026af5eacaaef38a43b46e0ba3a97d1bec588",
+      "owner_hint": "review-animations",
+      "owner_hint_basis": "embedded package field",
+      "kind": "historical provenance JSON"
+    },
+    {
+      "git_blob": "f5ef09c35c7fd46c1b1b5dec41675cef52668688",
+      "path": "provenance/review-animations/unreachable-f5ef09c35c7fd46c1b1b5dec41675cef52668688.patch",
+      "bytes": 3288,
+      "sha256": "0ebfad6ca283750f8db84b25013b4e0f1b4be0f53b1dd344f55334ddafa843a2",
+      "owner_hint": "review-animations",
+      "owner_hint_basis": "closest existing adaptation diff",
+      "kind": "historical host-adaptation patch"
+    },
+    {
+      "git_blob": "1bf492fc6c0b882a480f38ca2608747750a16775",
+      "path": "provenance/gh-address-comments/unreachable-1bf492fc6c0b882a480f38ca2608747750a16775.json",
+      "bytes": 5706,
+      "sha256": "fd6beb697f0bb2e7fd2a53e1813ee4dfc6ffed9dab90908b13eef5b691a3bd32",
+      "owner_hint": "gh-address-comments",
+      "owner_hint_basis": "embedded package field",
+      "kind": "historical provenance JSON"
+    },
+    {
+      "git_blob": "da707085f08ceb214f4093f97515249d057729b2",
+      "path": "provenance/gh-address-comments/unreachable-da707085f08ceb214f4093f97515249d057729b2.patch",
+      "bytes": 13806,
+      "sha256": "efc7787a707b36edb6068fcb3d3faeb5e3935ecb44b99d1a0bfdfc7cfba538eb",
+      "owner_hint": "gh-address-comments",
+      "owner_hint_basis": "closest existing adaptation patch",
+      "kind": "historical host-adaptation patch"
+    },
+    {
+      "git_blob": "e030a8620ea7b3c0c3cff3ff206b5d112f51790d",
+      "path": "provenance/improve-skill/unreachable-e030a8620ea7b3c0c3cff3ff206b5d112f51790d.json",
+      "bytes": 3509,
+      "sha256": "6e08935ef1850291d0c5f1430dd5d855aa54767946485eedf9466e115546e157",
+      "owner_hint": "improve-skill",
+      "owner_hint_basis": "embedded package field",
+      "kind": "historical provenance JSON"
+    },
+    {
+      "git_blob": "1ef34f89ff33b6635004240fe79568d4199dd41d",
+      "path": "provenance/improve-skill/unreachable-1ef34f89ff33b6635004240fe79568d4199dd41d.patch",
+      "bytes": 4062,
+      "sha256": "473d10080023a8229e5f1682ab546f268c2a49dd5c1a7bc7e381c0ae06920ca0",
+      "owner_hint": "improve-skill",
+      "owner_hint_basis": "closest existing host delta",
+      "kind": "historical host-adaptation patch"
+    },
+    {
+      "git_blob": "f43f65868e5b72be5440a9b2354ddf72a7a4e1d6",
+      "path": "provenance/mcp-builder/unreachable-f43f65868e5b72be5440a9b2354ddf72a7a4e1d6.json",
+      "bytes": 6609,
+      "sha256": "7fa814bb5ecf702e94e76aed636caf1abfca8f39b627b3da79c0ad1dad3ccbf5",
+      "owner_hint": "mcp-builder",
+      "owner_hint_basis": "embedded package field",
+      "kind": "historical provenance JSON"
+    },
+    {
+      "git_blob": "0ad80102aa1caa91a37063ed1b9fcbc95b1cb9ff",
+      "path": "provenance/mcp-builder/unreachable-0ad80102aa1caa91a37063ed1b9fcbc95b1cb9ff.patch",
+      "bytes": 3443,
+      "sha256": "b011b1ccb48d31dcc63f4561a165ce1b06bcc18bc042aed1a73c5ff4bbdec5f3",
+      "owner_hint": "mcp-builder",
+      "owner_hint_basis": "closest existing adaptation patch",
+      "kind": "historical host-adaptation patch"
+    },
+    {
+      "git_blob": "db1952b7c33fa736c6132d2b0d3eec3d43d4e6a3",
+      "path": "provenance/find-skills/unreachable-db1952b7c33fa736c6132d2b0d3eec3d43d4e6a3.json",
+      "bytes": 2552,
+      "sha256": "a2de5811f82a34ac1158e6a49a50a02d6d60255917bb9fcfbc97d1ecc5124e4a",
+      "owner_hint": "find-skills",
+      "owner_hint_basis": "embedded package field",
+      "kind": "historical provenance JSON"
+    },
+    {
+      "git_blob": "5ffbcea73f57d8c4800142a1d527899deae661b3",
+      "path": "provenance/find-skills/unreachable-5ffbcea73f57d8c4800142a1d527899deae661b3.patch",
+      "bytes": 7631,
+      "sha256": "3831e7db3613abaee56defe0f3f0cd1731f3218a35a06d3723a3b3cc5a3bd4ef",
+      "owner_hint": "find-skills",
+      "owner_hint_basis": "closest existing adaptation patch",
+      "kind": "historical host-adaptation patch"
+    }
+  ],
+  "other_local_copy": {
+    "git_blob": "f5ef09c35c7fd46c1b1b5dec41675cef52668688",
+    "path": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/review-animations-source-boundary-2026-09-26/adaptation.diff"
+  },
+  "safety_scan": "Each raw blob was scanned through gitleaks stdin with no findings; bounded token/key/JWT/URL-userinfo patterns were also absent. This is not a universal secret-free guarantee.",
+  "scope_limit": "No active Skill or Manager package content is selected from these drafts; original author and publisher ancestry are not inferred."
+}

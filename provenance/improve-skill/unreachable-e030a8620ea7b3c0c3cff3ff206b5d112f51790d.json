@@ -1,0 +1,54 @@
+{
+  "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
+  "package": "improve-skill",
+  "source_class": "documented one-file Codex host adaptation of pinned publisher Skill; one publisher UI metadata file intentionally omitted",
+  "observed_at_utc": "2026-09-26T14:00:40.672986+00:00",
+  "publisher": {
+    "repository": "openai/plugins",
+    "commit": "1dc195897af4161d039b80d8471ec0a10c9bbc89",
+    "package_path": "plugins/plugin-eval/skills/improve-skill",
+    "url": "https://github.com/openai/plugins/tree/1dc195897af4161d039b80d8471ec0a10c9bbc89/plugins/plugin-eval/skills/improve-skill",
+    "stage_path": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/improve-skill-content-repair-2026-09-26/publisher-source",
+    "files_sha256": {
+      "SKILL.md": "9b407623e1c1d64d918d05e6ec6430234f687ff14b28c4f17a693d07d7711d36",
+      "agents/openai.yaml": "e3c19d0ade75d2209e3d61c73be2f82096aa100bd6f1e56d5ee0d406131ee09f"
+    },
+    "stage_manifest": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/improve-skill-content-repair-2026-09-26/stage-manifest.json",
+    "stage_manifest_sha256": "cbbb0e02eaab393118c5dbad31b16955fb115c6614efcae5d3c100308a41c074"
+  },
+  "host_projection": {
+    "consumer": "Codex user Skill root",
+    "path": "/Users/yheng/.codex/skills/improve-skill",
+    "files_sha256": {
+      "SKILL.md": "0a52275cc24cf832fa597b7a4030fc6f1d2d497d8289717c282c368474a2f926"
+    },
+    "modified_from_publisher": [
+      "SKILL.md"
+    ],
+    "omitted_from_publisher": [
+      "agents/openai.yaml"
+    ],
+    "host_delta_patch": "provenance/improve-skill/host-delta.diff",
+    "host_delta_sha256": "473d10080023a8229e5f1682ab546f268c2a49dd5c1a7bc7e381c0ae06920ca0",
+    "active_matches_staged_candidate": true
+  },
+  "admission_evidence": {
+    "decision": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/improve-skill-content-repair-2026-09-26/decision.md",
+    "pressure_comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/improve-skill-content-repair-2026-09-26/pressure-test.json",
+    "promotion": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/improve-skill-content-repair-2026-09-26/promotion.json",
+    "validation": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/improve-skill-content-repair-2026-09-26/validation.json",
+    "explicit_cli_consumer": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/improve-skill-content-repair-2026-09-26/installed-consumer-output.txt",
+    "natural_cli_consumer": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/improve-skill-content-repair-2026-09-26/natural-trigger-output.txt"
+  },
+  "management_boundary": {
+    "publisher_authority": "pinned openai/plugins package",
+    "personal_repository_role": "versioned provenance and host delta only; no copied publisher package under skills/",
+    "updates": "Revisit source commit, license, omitted metadata, host assumptions, task benefit, rollback, and fresh consumer before any runtime change."
+  },
+  "limits": [
+    "The former seven-line card is preserved separately; exact historical derivation from this publisher is unproven.",
+    "One read-only pressure case is directional, not broad net-benefit proof.",
+    "The patch records SKILL.md edits; agents/openai.yaml omission is recorded in the manifest, not in the patch.",
+    "Codex Desktop and existing sessions have not been shown to reload this adaptation."
+  ]
+}

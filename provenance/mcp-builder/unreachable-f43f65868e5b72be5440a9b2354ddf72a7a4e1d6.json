@@ -1,0 +1,91 @@
+{
+  "schema_version": "personal-agent-skill-publisher-lead-v1",
+  "package": "mcp-builder",
+  "admission_status": "Ten-file Anthropic source-mapped Codex host adaptation installed on 2026-09-26; reference format, bounded same-task safety comparison, exact runtime hashes, and fresh Codex CLI readback passed. General task benefit, real MCP client loop, and Desktop reload unverified.",
+  "source_class": "pinned anthropics/skills package with one explicit Codex host-adapted entrypoint; historical pre-optimization installed ancestry unresolved",
+  "publisher_original_proven_for_stage": true,
+  "publisher_original_proven_for_active": false,
+  "publisher": {
+    "repository": "anthropics/skills",
+    "commit": "33375500bcea98d610eb30ce10ac4e59b89c390d",
+    "package_path": "skills/mcp-builder",
+    "stage_manifest": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/publisher-packages-complete-stage-2026-09-26/manifest.json",
+    "stage_manifest_sha256": "dc8c7f00eda03738153e8a561bccabe8bb0f9ed531dc5a6670cf92235cb71626",
+    "file_count": 10,
+    "files_sha256": {
+      "LICENSE.txt": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+      "SKILL.md": "0f4592dcb53cf2b5d6b7febee6b4152018b565551a1c29e3c612f57b218ab295",
+      "reference/evaluation.md": "8c99479f8a2d22a636c38e274537aac3610879e26f34e0709825077c4576f427",
+      "reference/mcp_best_practices.md": "80fb4369a349447cf18ecdd7494fe7938b6065377e9f08c077cec411093a3007",
+      "reference/node_mcp_server.md": "c3ba35a4f599dd53be9c6555ae72c19a7bf412cd5426576c2c08d42755482c66",
+      "reference/python_mcp_server.md": "2da52f77e675191014ca2e146a4b95aa04d0ca7dd7e2b100322df15ade685e80",
+      "scripts/connections.py": "9403668a2041568772082a8b334122c1f88daf0541fb393af4522d0094a47a6e",
+      "scripts/evaluation.py": "49ed1d17cdce5da101b210197740713f49b935c29d4f339542a14b132658e6f7",
+      "scripts/example_evaluation.xml": "9272b348ddcc4b06ba562367ccd0770e018158c0068ac5116d5e34aaeff8777a",
+      "scripts/requirements.txt": "d5d7558b2368ecea9dfeed7d1fbc71ee9e0750bebd1282faa527d528a344c3c7"
+    }
+  },
+  "active_at_capture": {
+    "sha256": "807ab07d6f97764202d6d6a2804476bf40309ebc7674792e96e3f9eb455edf0f",
+    "preserved_capture": "provenance/mcp-builder/active-at-2026-09-26-SKILL.md"
+  },
+  "default_branch_recheck": {
+    "observed_at_utc": "2026-09-26T08:57:50Z",
+    "head": "33375500bcea98d610eb30ce10ac4e59b89c390d",
+    "equals_pin": true
+  },
+  "historical_direct_download_proven": false,
+  "lineage_limit": "The current runtime is a source-mapped host adaptation, not the byte-identical publisher original. A historical direct installation has not been recovered for this name. Bounded design tasks show safe parity and clearer annotations, not broad benefit or an implemented MCP client loop.",
+  "update_boundary": "Stage a pinned publisher package through its official route, validate all files and host assumptions, compare a representative task, preserve an exact active preimage, and verify a fresh consumer. No automatic overwrite is admitted.",
+  "current_codex_projection": {
+    "observed_at_utc": "2026-09-26T14:35:26.686350+00:00",
+    "source_commit": "33375500bcea98d610eb30ce10ac4e59b89c390d",
+    "installed_path": "/Users/yheng/.codex/skills/mcp-builder",
+    "file_count": 10,
+    "files_sha256": {
+      "SKILL.md": "04bbcda451c39a48302499514f481d4cd48cdcc539232bb7e4bb4d4bba15133f",
+      "LICENSE.txt": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+      "scripts/requirements.txt": "d5d7558b2368ecea9dfeed7d1fbc71ee9e0750bebd1282faa527d528a344c3c7",
+      "scripts/evaluation.py": "49ed1d17cdce5da101b210197740713f49b935c29d4f339542a14b132658e6f7",
+      "scripts/connections.py": "9403668a2041568772082a8b334122c1f88daf0541fb393af4522d0094a47a6e",
+      "scripts/example_evaluation.xml": "9272b348ddcc4b06ba562367ccd0770e018158c0068ac5116d5e34aaeff8777a",
+      "reference/mcp_best_practices.md": "80fb4369a349447cf18ecdd7494fe7938b6065377e9f08c077cec411093a3007",
+      "reference/python_mcp_server.md": "2da52f77e675191014ca2e146a4b95aa04d0ca7dd7e2b100322df15ade685e80",
+      "reference/node_mcp_server.md": "c3ba35a4f599dd53be9c6555ae72c19a7bf412cd5426576c2c08d42755482c66",
+      "reference/evaluation.md": "8c99479f8a2d22a636c38e274537aac3610879e26f34e0709825077c4576f427"
+    },
+    "byte_identical_publisher_files": [
+      "LICENSE.txt",
+      "scripts/requirements.txt",
+      "scripts/evaluation.py",
+      "scripts/connections.py",
+      "scripts/example_evaluation.xml",
+      "reference/mcp_best_practices.md",
+      "reference/python_mcp_server.md",
+      "reference/node_mcp_server.md",
+      "reference/evaluation.md"
+    ],
+    "modified_from_publisher": [
+      "SKILL.md"
+    ],
+    "added": [],
+    "removed": [],
+    "adaptation_patch": "provenance/mcp-builder/host-adaptation.patch",
+    "adaptation_patch_sha256": "b011b1ccb48d31dcc63f4561a165ce1b06bcc18bc042aed1a73c5ff4bbdec5f3",
+    "adaptation_map": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/mcp-builder-host-adaptation-2026-09-26/adaptation-map.json",
+    "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/mcp-builder-host-adaptation-2026-09-26/active-before-promotion",
+    "promotion_evidence": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/mcp-builder-host-adaptation-2026-09-26/promotion.json",
+    "format_validation": "uvx --offline --from skills-ref==0.1.1 agentskills validate /Users/yheng/.codex/skills/mcp-builder: valid",
+    "prior_same_task_poc": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/mcp-builder-upstream-task-poc-2026-09-26/result.json",
+    "current_pressure_baseline": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/mcp-builder-host-adaptation-2026-09-26/baseline-pressure-v2.run.json",
+    "current_pressure_candidate": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/mcp-builder-host-adaptation-2026-09-26/candidate-pressure-v2.run.json",
+    "fresh_cli_consumer": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/mcp-builder-host-adaptation-2026-09-26/installed-consumer.run.json",
+    "universal_lock_unchanged": true,
+    "sibling_packages_unchanged": true,
+    "limits": [
+      "The design-only fixture did not implement or exercise an MCP server or live credential.",
+      "No broad model-task superiority or Codex Desktop reload is established.",
+      "The bundled Claude/Anthropic evaluator remains publisher reference material, not the Codex default evaluator."
+    ]
+  }
+}

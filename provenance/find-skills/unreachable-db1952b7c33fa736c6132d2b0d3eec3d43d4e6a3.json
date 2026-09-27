@@ -1,0 +1,39 @@
+{
+  "active_projection": {
+    "SKILL_md_sha256": "c09f722ebb897203889e688b042e16f52f57c6cec6690b0419e4330b7442b330",
+    "file_count": 1,
+    "immutable_ref_in_manager_lock": false,
+    "manager_lock_path": "/Users/yheng/.agents/.skill-lock.json",
+    "manager_lock_sha256_at_observation": "1c27762a08cef6edcde84bcbf5a1372218beb04847ad099efd37e1218bc3e675",
+    "manager_lock_version": 3,
+    "manager_source": "vercel-labs/skills",
+    "path": "/Users/yheng/.agents/skills/find-skills/SKILL.md"
+  },
+  "admission_status": "existing universal package documented, not newly installed or promoted; broad task benefit and Desktop hot reload unverified",
+  "host_adaptation": {
+    "git_apply_to_pinned_publisher_reproduces_active": true,
+    "patch": "provenance/find-skills/host-adaptation.patch",
+    "patch_sha256": "3831e7db3613abaee56defe0f3f0cd1731f3218a35a06d3723a3b3cc5a3bd4ef",
+    "reason": "Keep discovery and installation separate, use the existing Homebrew-owned skills CLI read-only, and require package-level provenance, host safety, dry-run, and consumer acceptance before installation or update."
+  },
+  "limits": [
+    "The v3 lock identifies an installer source but lacks a publisher commit; it does not prove the active bytes match any installed release.",
+    "The generated patch proves reconstruction from the selected pinned release, not the historical way this adaptation was created.",
+    "No runtime package, lock, credential, or other consumer was changed by this provenance-only batch."
+  ],
+  "observed_at_utc": "2026-09-26T17:28:08.088408+00:00",
+  "package": "find-skills",
+  "publisher": {
+    "SKILL_md_sha256": "c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f",
+    "commit": "7407f3893ad4dceab546ac002c3ef806e4000c73",
+    "file_count": 1,
+    "license": "MIT",
+    "package_path": "skills/find-skills",
+    "repository": "vercel-labs/skills",
+    "tag": "v1.7.0",
+    "url": "https://github.com/vercel-labs/skills/blob/7407f3893ad4dceab546ac002c3ef806e4000c73/skills/find-skills/SKILL.md"
+  },
+  "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
+  "source_class": "publisher-linked current host adaptation; historical active-byte ancestry unverified",
+  "update_boundary": "Do not run a live skills update for find-skills as a blind update. Stage a pinned stable publisher package, compare the complete package and this host adaptation, evaluate a real discovery task and safety case, preserve the active preimage and unrelated v3 lock entries, then verify a fresh consumer."
+}

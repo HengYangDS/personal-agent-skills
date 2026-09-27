@@ -1,0 +1,36 @@
+{
+  "schema_version": "publisher-host-adaptation-recipe-v1",
+  "observed_at_utc": "2026-09-26T10:14:39.417564+00:00",
+  "package": "review-animations",
+  "publisher": {
+    "repository": "emilkowalski/skills",
+    "url": "https://github.com/emilkowalski/skills",
+    "commit": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+    "package_path": "skills/review-animations",
+    "package_git_blobs": {
+      "SKILL.md": "577a64397267ce20960de2202950594d5bd6f9b6",
+      "STANDARDS.md": "863ea12ea94c1f7a47b5f7e1019e976aa82bd4cd"
+    },
+    "root_license_git_blob": "57b46f1fd11dc62351ea548104a88aa3f659c11b"
+  },
+  "adaptation": {
+    "patch_file": "adaptation.diff",
+    "patch_strip": 1,
+    "standards_move": "STANDARDS.md -> references/STANDARDS.md (unchanged bytes)",
+    "license_copy": "LICENSE -> references/LICENSE (unchanged MIT bytes)",
+    "upstream_note": "UPSTREAM.md -> references/UPSTREAM.md",
+    "reason": "remove nonstandard frontmatter, retain explicit host trigger and valid on-demand links, preserve publisher content and source/license identity"
+  },
+  "output_files_sha256": {
+    "SKILL.md": "b19131a853c3d371bbf3eb6184a8644cd3dc24997387bc6fa5f43ac9e0dfdaf2",
+    "references/UPSTREAM.md": "9f9b5d5da170173cf8eaa7383bd67f79fc56bf8a57ea6ea7d7d51fdf795d18e5",
+    "references/LICENSE": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "references/STANDARDS.md": "e7d3605034acda54ca13e43aec9e64d65b53de20f75b11b8d694e373012fbe07"
+  },
+  "reconstruction_proven_by": "review-animations-source-boundary-2026-09-26/reconstruction.json",
+  "task_evidence": "review-animations-source-boundary-2026-09-26/comparison.json",
+  "claims": [
+    "This recipe is a local host adaptation of a pinned publisher package, not a publisher-original or independently authored package.",
+    "Current upstream source changed; two bounded task cases showed no observed regression, not general net benefit."
+  ]
+}
