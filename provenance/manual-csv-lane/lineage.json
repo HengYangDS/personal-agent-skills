@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-historical-capture-v1",
   "package": "manual-csv-lane",
-  "admission_status": "bounded same-task parity hold; active card retained, historical candidate not source-selected",
+  "admission_status": "Historical local version restored as a Codex-only Skills Manager deployment; one isolated installed-consumer task passed, while upstream ancestry and comparative task benefit remain unproven.",
   "source_class": "successful local Add of this package version observed",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
@@ -25,7 +25,8 @@
   "limits": [
     "The local Add proves those bytes were written, not independent authorship or absence of an upstream package.",
     "A later complete backup, if found, may supersede this first capture as a source candidate.",
-    "The bounded task comparison showed safe parity only. No source selection, runtime promotion, fresh installed consumer, or general task benefit is claimed."
+    "The prior bounded same-task comparison showed safe parity, not incremental task gain. The installed-consumer run proves one synthetic CSV intake result, not broad task benefit or Desktop hot reload.",
+    "Skills Manager tracks a local source and reports local_only; future source changes require deliberate managed re-import and consumer verification."
   ],
   "bounded_task_comparison_2026_09_27": {
     "observed_at_utc": "2026-09-27T06:24:27.894006+00:00",
@@ -56,5 +57,86 @@
       "exact_pre_replacement_bytes_recovered": false,
       "interpretation": "The archived initializer output explicitly reports creating SKILL.md for this package before the local Delete+Add patch. The predecessor was a local scaffold, not evidence of an upstream publisher package."
     }
+  },
+  "restoration_2026_09_28": {
+    "decision": "Restore the complete first-observed historical package to correct short-card content loss, without representing it as an official upstream version or as a proven task-quality improvement over the short card.",
+    "selected_source": {
+      "repository": "/Users/yheng/projects/personal-agent-skills",
+      "package_path": "skills/manual-csv-lane",
+      "package_sha256": "2ba6dc375c1ab69d5ecc8c16a615b0341a90daec70b116ac1ab4b8ab9483f8a1",
+      "repository_remote_present": false
+    },
+    "format_validation": {
+      "command": "uvx --offline --from skills-ref==0.1.1 agentskills validate /Users/yheng/projects/personal-agent-skills/skills/manual-csv-lane",
+      "result": "Valid skill",
+      "exit_code": 0,
+      "validated_package_sha256": "2ba6dc375c1ab69d5ecc8c16a615b0341a90daec70b116ac1ab4b8ab9483f8a1"
+    },
+    "managed_deployment": {
+      "manager_library": "/Users/yheng/.local/share/skills-manager/library",
+      "skill_id": "93a316b5-1acf-4cdd-b51c-4f33c5821f54",
+      "source_type": "local",
+      "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/manual-csv-lane",
+      "deployed_to": [
+        "codex"
+      ],
+      "codex_link": "/Users/yheng/.codex/skills/manual-csv-lane",
+      "retained_preimage": "/Users/yheng/.codex/visualizations/2026/09/28/skills-convergence/manual-csv-lane-restoration-2026-09-28/retired-active/manual-csv-lane",
+      "unchanged_sibling_count": 93
+    },
+    "installed_consumer_case": {
+      "receipt": "/Users/yheng/.codex/visualizations/2026/09/28/skills-convergence/manual-csv-lane-restoration-2026-09-28/consumer-run-2.json",
+      "consumer": "Codex CLI 0.157.1",
+      "isolated_mcp_and_plugins_disabled_for_one_run": true,
+      "installed_skill_read": true,
+      "rubric_read": false,
+      "fixture_unchanged": true,
+      "auth_required": false,
+      "reviewer_assessment": "8 of 8 stated synthetic intake criteria met; this is not evidence of superiority over the short-card baseline or of behavior in every host."
+    }
+  },
+  "upstream_discovery_2026_09_28": {
+    "method": "Read-only exact-name and distinctive-text searches through the installed skills CLI, Hermes multi-registry search, GitHub CLI, Exa, and local plugin/Hermes inventories.",
+    "results": [
+      {
+        "route": "skills find",
+        "query": "manual-csv-lane",
+        "exact_hits": 0
+      },
+      {
+        "route": "Hermes skills search --source all",
+        "query": "manual-csv-lane",
+        "exact_hits": 0,
+        "similar_query": "manual csv import",
+        "similar_hits": 7
+      },
+      {
+        "route": "GitHub code search",
+        "queries": [
+          "manual-csv-lane filename:SKILL.md",
+          "\"Manual CSV Lane\" filename:SKILL.md",
+          "\"Manual CSV import is a legitimate low-friction path\"",
+          "\"Do not infer licensing, adjustment policy, or symbol semantics\""
+        ],
+        "exact_hits": 0
+      },
+      {
+        "route": "GitHub repository search",
+        "query": "manual-csv-lane",
+        "exact_hits": 0
+      },
+      {
+        "route": "Exa web search",
+        "query": "\"manual-csv-lane\"",
+        "result_cards": 8,
+        "exact_term_occurrences": 0
+      },
+      {
+        "route": "local native inventory",
+        "plugin_cache_exact_name_dirs": 0,
+        "hermes_exact_name_dirs": 0
+      }
+    ],
+    "boundary": "A bounded search miss does not prove an upstream publisher is absent; private, unindexed, renamed, and marketplace-only packages remain possible. No similar-name package was treated as the historical publisher original."
   }
 }
