@@ -72,5 +72,23 @@
     "The fresh CLI consumer was prompted to read the installed Skill; natural triggering and current Desktop reload are unverified.",
     "The helper intentionally fails closed when a thread contains more than 100 comments rather than silently truncating.",
     "Historical byte ancestry of the former short card remains unresolved."
-  ]
+  ],
+  "host_patch_replay_correction": {
+    "observed_at_utc": "2026-09-27T02:45:46.066894+00:00",
+    "historical_patch": "provenance/gh-address-comments/host-adaptation.patch",
+    "historical_patch_sha256": "53096eb7c157fd0897e3b9f681391c9a63e04e82488cfb306f5a9fe300fbc755",
+    "historical_patch_forward_replays_current_package": true,
+    "historical_patch_reverse_fuzz0_failed": true,
+    "selected_replayable_patch": "provenance/gh-address-comments/host-adaptation-replayable.patch",
+    "selected_replayable_patch_sha256": "ed6e1ae85690c5d697f3024d9130e3a010bf34ce50452ad8b2d155041eea4fe6",
+    "changed_files": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "scripts/fetch_comments.py"
+    ],
+    "publisher_to_installed_and_installed_to_publisher_exact": true,
+    "publisher_commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "replay_evidence": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/gh-address-comments-source-owner-2026-09-27/source-replay.json",
+    "scope": "provenance delta repair only; installed package bytes unchanged"
+  }
 }
