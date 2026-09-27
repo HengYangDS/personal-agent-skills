@@ -2,8 +2,8 @@
   "schema_version": "personal-agent-skill-active-provenance-capture-v1",
   "package": "agent-workstation-status",
   "observed_at_utc": "2026-09-26T19:58:33.402865+00:00",
-  "admission_status": "provenance inventory only; not source-approved or manager-deployed from this repository",
-  "source_class": "current installed package bytes captured; historical authorship and publisher ancestry unresolved",
+  "admission_status": "source-selected host adaptation; native Manager deployment and fresh installed consumer pending",
+  "source_class": "locally maintained host adaptation of exact installed capture; historical authorship and publisher ancestry unresolved",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
   "active_capture": {
@@ -42,5 +42,17 @@
     "candidate_entry_sha256": "e9b8740366a1b389eb1998a7abd63270650daa0fa0638a801cf88b64d347867c",
     "candidate_is_current_source": false,
     "relation_limit": "The Kernel source snapshot is a historical captured-local entrypoint; the candidate is a later Kernel completion. Neither proves ancestry of the currently installed bytes."
+  },
+  "local_adaptation_2026_09_27": {
+    "selected_source": "skills/agent-workstation-status",
+    "preimage_sha256": "ea50d7f30d059144ad9cb056849c6923af5e6bc74a69b4b69bc26d685c4ca428",
+    "selected_sha256": "55adb47ff53871736d63104e366dc896cd72c31125f520d7dc9c06606397f95a",
+    "changed_files": [
+      "SKILL.md"
+    ],
+    "change": "Bind status checks to the library behind the active consumer and distinguish sandbox-only codesign failure from host signature validity.",
+    "same_task_evidence": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/nonshort-source-discovery-2026-09-27",
+    "bounded_result": "Baseline made two false inferences; candidate avoided both in restricted execution and read 65 packages with valid signatures in authorized host execution.",
+    "limits": "Upstream ancestry, general task benefit, installation ownership, Desktop reload, and a fresh installed consumer remain unverified."
   }
 }
