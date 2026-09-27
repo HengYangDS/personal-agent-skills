@@ -47,6 +47,14 @@
     "patch_success_line": 7309,
     "same_patch_delete_and_add": true,
     "finding": "The successful patch deleted and re-added the same active Skill path. This proves a local replacement of a pre-existing file, not first local creation.",
-    "boundary": "The earlier package source and independent intellectual originality remain unproven unless separately established; the replacement does not establish current task benefit."
+    "boundary": "The earlier package source and independent intellectual originality remain unproven unless separately established; the replacement does not establish current task benefit.",
+    "predecessor": {
+      "kind": "skill-creator-generated TODO scaffold",
+      "init_call_line": 7269,
+      "init_output_line": 7270,
+      "exact_name_created_skill_md": true,
+      "exact_pre_replacement_bytes_recovered": false,
+      "interpretation": "The archived initializer output explicitly reports creating SKILL.md for this package before the local Delete+Add patch. The predecessor was a local scaffold, not evidence of an upstream publisher package."
+    }
   }
 }
