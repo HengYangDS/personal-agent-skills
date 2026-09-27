@@ -1,6 +1,6 @@
 diff --git a/LICENSE b/LICENSE
 new file mode 100644
-index 0000000..85cfac9
+index 0000000000000000000000000000000000000000..85cfac9168cbcc87f55dc3939311e7f612e5c648
 --- /dev/null
 +++ b/LICENSE
 @@ -0,0 +1,21 @@
@@ -26,7 +26,7 @@ index 0000000..85cfac9
 +OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 +SOFTWARE.
 diff --git a/SKILL.md b/SKILL.md
-index f8176be..0dec1f2 100644
+index f8176beca3c9e9562e9c425006974ec55afd015d..e2b91196517338ea220080878c9f6e7ab0d37b8f 100644
 --- a/SKILL.md
 +++ b/SKILL.md
 @@ -1,66 +1,34 @@
@@ -108,14 +108,17 @@ index f8176be..0dec1f2 100644
  | 招聘/职位/LinkedIn | career | [references/career.md](references/career.md) |
  | GitHub/代码 | dev | [references/dev.md](references/dev.md) |
  | 网页/文章/RSS | web | [references/web.md](references/web.md) |
-@@ -72,8 +40,8 @@ metadata:
+@@ -70,10 +38,10 @@ metadata:
+ 
+ ```bash
  # Exa 网页搜索
- mcporter call 'exa.web_search_exa(query: "query", numResults: 5)'
+-mcporter call 'exa.web_search_exa(query: "query", numResults: 5)'
++mcporter call exa.web_search_exa --args '{"query":"query","objective":"Find relevant primary sources and their exact URLs.","numResults":5}' --no-oauth
  
 -# 通用网页阅读
 -curl -s "https://r.jina.ai/URL"
 +# Public webpage content through the configured Exa server
-+mcporter call 'exa.web_fetch_exa(urls: ["https://agentskills.io/specification"], maxCharacters: 6000)'
++mcporter call exa.web_fetch_exa --args '{"urls":["https://agentskills.io/specification"],"maxCharacters":6000}' --no-oauth
  
  # GitHub 搜索
  gh search repos "query" --sort stars --limit 10
@@ -158,7 +161,7 @@ index f8176be..0dec1f2 100644
 +Read [`references/operating-contract.md`](references/operating-contract.md) for the read-only research contract, failure routing, and evidence ledger.
 diff --git a/SKILL_en.md b/SKILL_en.md
 deleted file mode 100644
-index d0aa972..0000000
+index d0aa9720b2ca95da69f8008836a6dca6a87b5b1e..0000000000000000000000000000000000000000
 --- a/SKILL_en.md
 +++ /dev/null
 @@ -1,125 +0,0 @@
@@ -288,7 +291,7 @@ index d0aa972..0000000
 -
 -The user only provides cookies / one extension click; the agent does the rest.
 diff --git a/references/dev.md b/references/dev.md
-index ca24762..29c0fa3 100644
+index ca2476223b06520a1ee0e4f4019cb372c590b4ab..29c0fa3a91bf16f5d7f1f869345637ace56b3f8d 100644
 --- a/references/dev.md
 +++ b/references/dev.md
 @@ -1,14 +1,11 @@
@@ -360,7 +363,7 @@ index ca24762..29c0fa3 100644
  | context7 | my-mcp-tools | 查技术文档 |
 diff --git a/references/operating-contract.md b/references/operating-contract.md
 new file mode 100644
-index 0000000..5988f09
+index 0000000000000000000000000000000000000000..5988f09f5cbef780718c8a2fc022fcbd33c39751
 --- /dev/null
 +++ b/references/operating-contract.md
 @@ -0,0 +1,44 @@
@@ -408,8 +411,55 @@ index 0000000..5988f09
 +This package is an evidence-gathering route, not authority to alter hosts,
 +tools, identities, credentials, platforms, or skill lifecycle. It may describe
 +the official update/configuration path but must not execute it.
+diff --git a/references/search.md b/references/search.md
+index 4a0fa4c63ada893574551bd9665e8795b0415bbe..e4e9321e18ac0a81f2f2dbb236f496679e3990d3 100644
+--- a/references/search.md
++++ b/references/search.md
+@@ -4,30 +4,35 @@ Exa AI 搜索引擎。
+ 
+ ## Exa AI 搜索
+ 
+-高质量 AI 搜索引擎，擅长技术和代码搜索。
++Use Exa for technical web search and source discovery.
+ 
+ ```bash
+-mcporter call 'exa.web_search_exa(query: "query", numResults: 5)'
+-mcporter call 'exa.get_code_context_exa(query: "code question", tokensNum: 3000)'
++mcporter call exa.web_search_exa --args '{"query":"query","objective":"Rank primary sources and report exact URLs.","numResults":5}' --no-oauth
+ ```
+ 
++The configured Exa server currently exposes `web_search_exa` and
++`web_fetch_exa`. The current search schema declares `objective` required.
++Check the live schema with `mcporter list exa --schema --json` if a signature
++changes. An `offline` listing alone does not prove a no-OAuth call will fail.
++Do not assume a code-context tool exists.
++
+ ### 使用场景
+ 
+ | 场景 | 参数 |
+ |-----|------|
+-| 网页搜索 | `web_search_exa(query: "...", numResults: 5)` |
+-| 代码搜索 | `get_code_context_exa(query: "...", tokensNum: 3000)` |
++| Web search | `web_search_exa` with `query`, `objective`, and optional `numResults` |
++| Code search | Use the GitHub CLI route in `dev.md` when it is authorized. |
+ 
+ ### 特点
+ 
+ - 擅长英文内容和技术文档
+-- 支持代码上下文搜索
++- Search results are leads; open primary content before making claims.
+ - 结果质量高
+ 
+ ## 与其他搜索工具对比
+ 
+ | 工具 | 来源 | 适用场景 |
+ |-----|------|---------|
+-| Exa | agent-reach | 英文/技术/代码搜索 |
++| Exa | agent-reach | Technical web search |
+ | 智谱搜索 | my-mcp-tools | 中文搜索 |
+ | GitHub 搜索 | agent-reach (dev.md) | 仓库/代码搜索 |
 diff --git a/references/social.md b/references/social.md
-index 20ce5c4..1c23abb 100644
+index 20ce5c4e7e9db747c8ec4d94cc87a29423b1de58..1c23abb0a73ae43d7379fda6f4a3c3a0ac724a36 100644
 --- a/references/social.md
 +++ b/references/social.md
 @@ -1,6 +1,6 @@
@@ -553,7 +603,7 @@ index 20ce5c4..1c23abb 100644
 +
 +> 要求 Chrome 打开且已有 OpenCLI 扩展和 instagram.com 登录态。`instagram search` 是用户搜索；读帖子需要先确定 username，再用 `instagram user USERNAME`。若出现 429 / login required，降低频率并记录 hold；不得重新登录或改变浏览器配置。
 diff --git a/references/video.md b/references/video.md
-index 5fdbc3d..4e6bac0 100644
+index 5fdbc3db2c573714d9ba8cfc6e08d990c03d02bb..4e6bac075a43b5940f7fb82036f1c91516dc24d5 100644
 --- a/references/video.md
 +++ b/references/video.md
 @@ -47,8 +47,7 @@ agent-reach transcribe "https://www.youtube.com/watch?v=VIDEO_ID"
@@ -588,10 +638,10 @@ index 5fdbc3d..4e6bac0 100644
  ### 检查状态
  
 diff --git a/references/web.md b/references/web.md
-index 5977b1c..fa89f07 100644
+index 5977b1c4c17115b38f304128cd4e33cbb2bbf8d9..b98e4070f6c6e6c5eb263b5ca14f730241ffe806 100644
 --- a/references/web.md
 +++ b/references/web.md
-@@ -1,50 +1,26 @@
+@@ -1,50 +1,28 @@
 -# 网页阅读
 +# Web Pages and RSS
  
@@ -607,28 +657,29 @@ index 5977b1c..fa89f07 100644
 -
 -# 示例
 -curl -s "https://r.jina.ai/https://example.com/article"
-+mcporter list exa
-+mcporter call 'exa.web_fetch_exa(urls: ["https://agentskills.io/specification"], maxCharacters: 6000)'
++mcporter call exa.web_fetch_exa --args '{"urls":["https://agentskills.io/specification"],"maxCharacters":6000}' --no-oauth
  ```
  
 -**适用场景**: 大多数网页可以直接用 Jina Reader 读取。
++If the signature is rejected, inspect `mcporter list exa --schema --json` once.
++An `offline` listing alone does not prove a no-OAuth read call will fail.
+ 
+-## Web Reader (MCP)
 +`maxCharacters` bounds the returned text; a truncated response does not prove
 +the entire page. Record the source URL, retrieval time, backend, relevant
 +excerpt, and any inaccessible or omitted content. For a named platform with a
 +working official CLI or API, use that native reader when it gives a more exact
 +source identity.
  
--## Web Reader (MCP)
+-```bash
+-# 读取网页内容 (Markdown 格式)
+-mcporter call 'web-reader.webReader(url: "https://example.com")'
 +If Exa is unavailable, preserve the exact error and use an already configured
 +read-only platform reader. Do not assume a `web-reader` MCP server exists, treat
 +an HTTP error such as 401 as usable content, install a new reader, or retry an
 +unchanged authentication failure. If no reader works, report the source as
 +unverified rather than turning a search snippet into evidence.
  
--```bash
--# 读取网页内容 (Markdown 格式)
--mcporter call 'web-reader.webReader(url: "https://example.com")'
--
 -# 保留图片
 -mcporter call 'web-reader.webReader(url: "https://example.com", retain_images: true)'
 -

@@ -1,11 +1,13 @@
 {
   "evidence": {
-    "installed_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-route-contract-2026-09-27/installed-consumer.final.txt",
+    "installed_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-exa-route-repair-2026-09-27/installed-consumer.final.txt",
     "license_promotion": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-route-contract-2026-09-27/license-promotion.json",
     "prior_host_fidelity": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/agent-reach-v150-host-fidelity-2026-09-26/decision.md",
     "prior_public_routes": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/agent-reach-public-route-task-probe-2026-09-26/decision.md",
     "promotion": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-route-contract-2026-09-27/promotion.json",
-    "route_contract": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-route-contract-2026-09-27/route-contract.json"
+    "route_contract": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-route-contract-2026-09-27/route-contract.json",
+    "prior_installed_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-route-contract-2026-09-27/installed-consumer.final.txt",
+    "exa_route_repair_comparison": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-exa-route-repair-2026-09-27/comparison.json"
   },
   "host_adaptation": {
     "added": [
@@ -15,6 +17,7 @@
     "changed": [
       "SKILL.md",
       "references/dev.md",
+      "references/search.md",
       "references/social.md",
       "references/video.md",
       "references/web.md"
@@ -26,25 +29,25 @@
       "SKILL_en.md"
     ],
     "patch": "provenance/agent-reach/host-adaptation.patch",
-    "patch_sha256": "264b70e1ab9ac25b333e5dc152ee0ab29bf6a0bb01aaa28b4de09794dab4e5ba"
+    "patch_sha256": "545af351df89771e90760e8f4049a19f8002739915db3f88319a23fafcd757eb"
   },
   "installed_projection": {
     "claude_symlink": "/Users/yheng/.claude/skills/agent-reach",
     "cli_owner": "uv tool",
-    "consumer_readback": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-route-contract-2026-09-27/installed-consumer.run.json",
+    "consumer_readback": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-exa-route-repair-2026-09-27/installed-consumer.run.json",
     "current_cli_version": "1.5.0",
     "files_sha256": {
       "LICENSE": "e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402",
-      "SKILL.md": "0d70e209f6e527e2c180caf29fa148800b52d2a9cb8306d36469eaf9ed9211c4",
+      "SKILL.md": "1829d75ce55dba359d50e8ecb4bf868271b29de3e38e6e0cd5b7a8d88c9a475f",
       "references/career.md": "e70badf6c860a55cc049c15cc5cef31ca0fa2a2ae9ae1f72ade24b91844c1a2f",
       "references/dev.md": "b18b0dbe6b0821f550a86c7963abd552182edcfe96970aa7926ad662a40ea6a5",
       "references/operating-contract.md": "92e40b61376bca5dd9c714dce5610bb708309637c2e4e8dce81633b7e7ae11c4",
-      "references/search.md": "8eabfb645505148ea32e22e372c6d5a48615fba2e2f00eb8590e07464833851b",
+      "references/search.md": "51734924134770baa62a49dae4a42482469928f074b597241b47bcf2cc1ddd52",
       "references/social.md": "d584c6f30c2c2f989dbe08a3fd5dae22c3bcf52e5917c2299099ab171a0b4720",
       "references/video.md": "d6c69d160db0cc4f5315e92d192ffc9ff7b87dab37675155dcbc89b3a1d15dfc",
-      "references/web.md": "7e695791c7f60e128fea13f321e8551a4d5a69f7f311bfd69623f7f60fa88c4b"
+      "references/web.md": "f89dd7af709c90569c42328f8c55c69bad35273a5536c9adfee8ba21f6b802f3"
     },
-    "reference_validator": "skills-ref==0.1.1",
+    "reference_validator": "Prior package: skills-ref 0.1.1; this revision: frontmatter unchanged, local links and full package verified; reference validator not available.",
     "root": "/Users/yheng/.agents/skills/agent-reach"
   },
   "limits": [
@@ -92,5 +95,18 @@
     "consumer_trace": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-host-route-retrial-2026-09-27/normal.events.jsonl",
     "installed_package_changed": false,
     "limit": "One successful public GitHub task does not prove causal benefit versus a disabled arm, private routes, or existing Desktop/Claude live-session loading."
+  },
+  "exa_route_repair_2026_09_27": {
+    "status": "promoted bounded host correction",
+    "source_commit": "f65526cbaaad3879473acc1ba6dbefd195caf2be",
+    "changed_files": [
+      "SKILL.md",
+      "references/search.md",
+      "references/web.md"
+    ],
+    "comparison": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-exa-route-repair-2026-09-27/comparison.json",
+    "installed_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-exa-route-repair-2026-09-27/installed-consumer.run.json",
+    "route_schema": "Configured Exa server exposes web_search_exa and web_fetch_exa; search schema declares objective required; get_code_context_exa is absent.",
+    "limit": "Both paired model arms completed the official-source task. Quoted function-call syntax can work when escaped correctly; the correction is explicit schema arguments, removal of an unavailable tool, and no-OAuth examples, not a general speed or all-route claim."
   }
 }
