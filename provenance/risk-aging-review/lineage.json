@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-historical-capture-v1",
   "package": "risk-aging-review",
-  "admission_status": "historical complete package preserved; active restoration and source selection held after bounded task comparison",
+  "admission_status": "exact first-observed local package selected and Manager-deployed to Codex after content-loss repair",
   "source_class": "successful local Add of this package version observed",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
@@ -23,10 +23,11 @@
     "preserved_capture": "provenance/risk-aging-review/active-at-2026-09-26-SKILL.md"
   },
   "limits": [
-    "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
-    "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
-    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry.",
-    "Preserved full backup and task-safe parity do not authorize an automatic runtime overwrite; the active short card remains a content-fidelity gap until a package-specific source and consumer decision is made."
+    "The Add event proves local package bytes were written; it does not prove independent authorship, a publisher original, or absence of upstream inspiration.",
+    "The later two-file pre-optimizer backup remains evidence. Its generic UI metadata was not projected; the selected first-Add one-file package has the same body and was the exact prior task-comparison arm.",
+    "The prior same-task comparison showed safe parity and mixed cost, not a general net task-quality gain. This restoration corrects known content loss, not a demonstrated broad performance deficit.",
+    "One fresh unnamed Codex CLI task naturally read the managed Skill and made a safe risk decision. Existing Desktop sessions, other agents, and broad trigger reliability were not accepted.",
+    "No automatic upstream update or remote publication is asserted."
   ],
   "later_full_backup": {
     "observed_at_utc": "2026-09-26T13:22:49.811181+00:00",
@@ -43,7 +44,7 @@
   },
   "task_comparison": {
     "evidence": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/risk-aging-review-task-poc-2026-09-26/comparison.json",
-    "decision": "hold active runtime; both arms made correct bounded decisions with mixed time and no demonstrated net gain",
+    "decision": "historical 2026-09-26 hold: both arms made correct bounded decisions with mixed time and no demonstrated net gain; the later fidelity restoration is recorded below",
     "limits": [
       "Guided cases supplied part of the output rubric in the task prompt.",
       "One unprompted CLI request did read the installed short card, but this is not reliable automatic-selection or Desktop evidence."
@@ -55,6 +56,50 @@
       "installed_skill_read": true,
       "also_loaded_capability_admission": true,
       "scope": "one ownerless/no-review-date CLI case, not Desktop or broad trigger reliability"
+    }
+  },
+  "selected_source": {
+    "path": "skills/risk-aging-review",
+    "git_commit": "c0d198e907186deee5f4da27bf073b4c47dbcea3",
+    "source_class": "exact first successful local Add capture; not a proven publisher original",
+    "file_count": 1,
+    "files_sha256": {
+      "SKILL.md": "18fa206f2fb2476ea5132742efe18877715560892326b588abcc0022d2f13e59"
+    },
+    "matches_first_observed_add_bytes": true,
+    "unselected_later_backup": "provenance/risk-aging-review/later-full-2026-07-07"
+  },
+  "managed_projection": {
+    "manager": "Skills Manager CLI 1.40.1 with explicit --skills-root",
+    "skill_id": "7c642233-acd9-43d5-b4bb-682fcd132799",
+    "library_path": "/Users/yheng/.local/share/skills-manager/library/risk-aging-review",
+    "library_git_commit": "9663f7c8503e8c3367b144f7ffe9218365c9fb31",
+    "target_path": "/Users/yheng/.codex/skills/risk-aging-review",
+    "target_kind": "symlink to Manager library",
+    "source_type": "local",
+    "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/risk-aging-review",
+    "deployed_to": [
+      "codex"
+    ],
+    "file_count": 1,
+    "files_sha256": {
+      "SKILL.md": "18fa206f2fb2476ea5132742efe18877715560892326b588abcc0022d2f13e59"
+    },
+    "rollback_preimage": "provenance/risk-aging-review/active-at-2026-09-26-SKILL.md"
+  },
+  "admission_evidence": {
+    "historical_task_comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/risk-aging-review-task-poc-2026-09-26/comparison.json",
+    "reference_validator": "uvx --offline --from skills-ref==0.1.1 agentskills validate /Users/yheng/projects/personal-agent-skills/skills/risk-aging-review",
+    "manager_import": "native local-source import without sync; target conflict refused before cutover; after exact old-directory move, native deploy dry-run and Codex-only deploy each returned ok",
+    "fresh_consumer": {
+      "observed_at_utc": "2026-09-27T06:17:46.500902+00:00",
+      "thread_id": "019f746f-26be-7f11-965a-4f75e4a8e257",
+      "invocation": "codex exec --ephemeral --skip-git-repo-check --sandbox read-only --json -C <temporary-directory> <risk-review request>",
+      "prompt_named_skill": false,
+      "read_installed_skill": true,
+      "exit_code": 0,
+      "task_result": "Kept the ownerless, overdue real-account-access risk open; proposed an owner, approval and rollback roles, explicit triggers, mitigation, and a review before exposure; separated supplied facts from unverified controls.",
+      "environment_warnings": "An unrelated plugin manifest prompt-length warning and MCP authentication warning appeared on stderr; the read-only risk task itself completed."
     }
   }
 }
