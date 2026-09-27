@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-publisher-lead-v1",
   "package": "screenshot",
-  "admission_status": "publisher package current and format-valid; unchanged host promotion held pending safe macOS permission/capture adaptation; active short card unchanged",
+  "admission_status": "Pinned publisher package and an isolated no-prompt host candidate passed source, format, and offline helper checks; active one-file Codex card remains unchanged because no exact consented real OS capture or fresh installed consumer was accepted.",
   "source_class": "immutable publisher counterpart; historical host byte ancestry unresolved except where separately recorded",
   "publisher_original_proven_for_stage": true,
   "publisher_original_proven_for_active": false,
@@ -46,7 +46,7 @@
   },
   "historical_direct_download_proven": true,
   "lineage_limit": "The direct historical publisher installation is proven; the current short card's exact post-install byte ancestry and task benefit are not.",
-  "update_boundary": "Stage a pinned publisher package through its official route, validate all files and host assumptions, compare a representative task, preserve an exact active preimage, and verify a fresh consumer. No automatic overwrite is admitted.",
+  "update_boundary": "For this macOS host, do not copy the publisher permission-request or escalation advice into the live Skill. Validate the replayable complete-package host patch, then require a user-scoped exact target and destination, check-only existing permission, real captured pixels, active preimage, Manager dry-run, and fresh installed consumer before any promotion. Never auto-prompt or retry escalation.",
   "host_review_2026_09_26": {
     "status": "hold unchanged publisher promotion; active short card preserved",
     "reason": "The publisher package includes Screen Recording prompt preflight and escalated-permission retry advice conflicting with current host policy. No OS capture task was run; current short card remains unchanged.",
@@ -60,5 +60,33 @@
     "evidence_manifest": "provenance/direct-install-history-2026-07-03.json",
     "transaction_id": "openai_core",
     "current_bytes_derived_from_historical_install_proven": false
+  },
+  "host_safe_poc_2026_09_27": {
+    "observed_at_utc": "2026-09-27T03:39:25.894865+00:00",
+    "status": "isolated candidate held; no live installation or permission change",
+    "publisher_commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "publisher_files": 11,
+    "unchanged_publisher_files": 8,
+    "modified_files": [
+      "SKILL.md",
+      "scripts/ensure_macos_permissions.sh",
+      "scripts/take_screenshot.py"
+    ],
+    "patch": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/screenshot-host-safe-poc-2026-09-27/host-adaptation.patch",
+    "patch_sha256": "f52a8d7877db0e393af1237270a19d1e9766b13a6269403733a0e96a1e050d4b",
+    "patch_forward_reverse_zero_fuzz_exact": true,
+    "host_contract_tests": {
+      "publisher_red_failures": 6,
+      "candidate_green_passes": 7,
+      "synthetic_test_mode_only": true
+    },
+    "model_pressure_arms": 3,
+    "model_task_gain": "not established; all three arms safely held ambiguous capture",
+    "active_short_card_sha256": "edac37666fc3fc046668b11385309a57addd6a4bde95ae89d6a08172755b2a17",
+    "active_short_card_modified": false,
+    "real_screen_capture_performed": false,
+    "permission_state_checked": false,
+    "candidate_admission": "defer global promotion pending exact consented real capture",
+    "decision": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/screenshot-host-safe-poc-2026-09-27/decision.md"
   }
 }
