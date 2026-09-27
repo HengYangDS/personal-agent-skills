@@ -26,7 +26,7 @@
   "limits": [
     "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
     "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
-    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
+    "A bounded task comparison and failed fresh installed-consumer acceptance are recorded in source_review; the active short-card preimage was restored and candidate source selection withdrawn."
   ],
   "source_review": {
     "observed_at_utc": "2026-09-27T01:00:10.302360+00:00",
