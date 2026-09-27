@@ -50,5 +50,19 @@
     "One read-only pressure case is directional, not broad net-benefit proof.",
     "The patch records SKILL.md edits; agents/openai.yaml omission is recorded in the manifest, not in the patch.",
     "Codex Desktop and existing sessions have not been shown to reload this adaptation."
-  ]
+  ],
+  "source_selection_2026_09_27": {
+    "status": "versioned current host adaptation source; Manager cutover pending",
+    "source_package": "skills/improve-skill",
+    "file_count": 1,
+    "file_manifest_field": "host_projection.files_sha256",
+    "file_manifest_sha256": "81d2234a562b12612c2612440042df9c5b3241909e61f2c82b2f6e868bbe60c3",
+    "pinned_publisher_field": "publisher",
+    "host_delta": "provenance/improve-skill/host-delta.diff",
+    "host_delta_forward_reverse_zero_fuzz": true,
+    "license_evidence": "provenance/improve-skill/publisher-license-declaration.json (publisher plugin metadata declares MIT; no license text in plugin-eval tree)",
+    "active_content_delta": "none in controlled package files",
+    "task_evidence": "existing package-specific comparison and fresh CLI consumer; broad gain unverified",
+    "update_boundary": "Pin and compare full publisher package and host patch; do not run unattended Manager update."
+  }
 }

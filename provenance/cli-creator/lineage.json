@@ -60,5 +60,19 @@
     "evidence_manifest": "provenance/direct-install-history-2026-07-03.json",
     "transaction_id": "openai_cli_notion",
     "current_bytes_derived_from_historical_install_proven": false
+  },
+  "source_selection_2026_09_27": {
+    "status": "versioned current host adaptation source; Manager cutover pending",
+    "source_package": "skills/cli-creator",
+    "file_count": 4,
+    "file_manifest_field": "host_projection.files_sha256",
+    "file_manifest_sha256": "963da6bae55352f5c100689e5ec2f1733b5d139b5e1e8d332e4de8c3fa202688",
+    "pinned_publisher_field": "publisher",
+    "host_delta": "provenance/cli-creator/host-delta.patch",
+    "host_delta_forward_reverse_zero_fuzz": true,
+    "license_evidence": "skills/cli-creator/LICENSE.txt (Apache-2.0, pinned publisher package)",
+    "active_content_delta": "none in controlled package files",
+    "task_evidence": "existing package-specific comparison and fresh CLI consumer; broad gain unverified",
+    "update_boundary": "Pin and compare full publisher package and host patch; do not run unattended Manager update."
   }
 }
