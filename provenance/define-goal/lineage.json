@@ -2,7 +2,7 @@
   "schema_version": "personal-agent-skill-publisher-projection-v1",
   "package": "define-goal",
   "source_class": "exact active package match to immutable publisher package",
-  "admission_status": "provisional Codex user projection; provenance record only, not a new installation or broad task-benefit claim",
+  "admission_status": "Complete pinned publisher package manager-deployed to Codex without content change; bounded CLI consumer accepted, broad task benefit and Desktop reload unverified.",
   "publisher": {
     "repository": "openai/skills",
     "commit": "49f948faa9258a0c61caceaf225e179651397431",
@@ -55,5 +55,30 @@
     "evidence_manifest": "provenance/direct-install-history-2026-07-03.json",
     "transaction_id": "openai_core",
     "current_bytes_derived_from_historical_install_proven": false
+  },
+  "managed_distribution_2026_09_27": {
+    "observed_at_utc": "2026-09-27T01:52:03.864104+00:00",
+    "manager": "Skills Manager CLI 1.40.1",
+    "manager_library_commit": "df106ed86d9dd592dc87396562746cbe6c44c6d8",
+    "source_type": "git",
+    "source_url": "https://github.com/openai/skills.git",
+    "source_subpath": "skills/.curated/define-goal",
+    "tracked_branch": "main",
+    "selected_immutable_commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "active_path": "/Users/yheng/.codex/skills/define-goal",
+    "active_kind": "symlink to explicit manager library",
+    "library_path": "/Users/yheng/.local/share/skills-manager/library/define-goal",
+    "retained_physical_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/retired-active/define-goal",
+    "file_count": 3,
+    "content_and_mode_unchanged": true,
+    "decision": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/decision.md",
+    "preflight": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/preflight.json",
+    "cutover": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/cutover.json",
+    "fresh_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/fresh-consumers.json",
+    "final_readback": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/final-readback.json",
+    "limits": [
+      "Manager follows a branch; provenance pins the selected commit and package manifest.",
+      "No unattended upstream update, broad task-quality gain, existing Desktop-session reload, or other-host projection is proven."
+    ]
   }
 }

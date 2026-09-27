@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-publisher-lead-v1",
   "package": "security-best-practices",
-  "admission_status": "official publisher package restored to the Codex user Skill root on 2026-09-26 for source fidelity; bounded CLI task non-regression observed; net task benefit and Desktop reload unverified",
+  "admission_status": "Complete pinned publisher package manager-deployed to Codex without content change; bounded CLI consumer accepted, broad task benefit and Desktop reload unverified.",
   "source_class": "immutable publisher counterpart; historical host byte ancestry unresolved except where separately recorded",
   "publisher_original_proven_for_stage": true,
   "publisher_original_proven_for_active": true,
@@ -56,5 +56,30 @@
     "evidence_manifest": "provenance/direct-install-history-2026-07-03.json",
     "transaction_id": "openai_core",
     "current_bytes_derived_from_historical_install_proven": false
+  },
+  "managed_distribution_2026_09_27": {
+    "observed_at_utc": "2026-09-27T01:52:03.865042+00:00",
+    "manager": "Skills Manager CLI 1.40.1",
+    "manager_library_commit": "df106ed86d9dd592dc87396562746cbe6c44c6d8",
+    "source_type": "git",
+    "source_url": "https://github.com/openai/skills.git",
+    "source_subpath": "skills/.curated/security-best-practices",
+    "tracked_branch": "main",
+    "selected_immutable_commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "active_path": "/Users/yheng/.codex/skills/security-best-practices",
+    "active_kind": "symlink to explicit manager library",
+    "library_path": "/Users/yheng/.local/share/skills-manager/library/security-best-practices",
+    "retained_physical_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/retired-active/security-best-practices",
+    "file_count": 13,
+    "content_and_mode_unchanged": true,
+    "decision": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/decision.md",
+    "preflight": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/preflight.json",
+    "cutover": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/cutover.json",
+    "fresh_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/fresh-consumers.json",
+    "final_readback": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/final-readback.json",
+    "limits": [
+      "Manager follows a branch; provenance pins the selected commit and package manifest.",
+      "No unattended upstream update, broad task-quality gain, existing Desktop-session reload, or other-host projection is proven."
+    ]
   }
 }
