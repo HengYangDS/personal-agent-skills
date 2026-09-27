@@ -39,5 +39,16 @@
   },
   "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
   "source_class": "publisher-linked current host adaptation; historical active-byte ancestry unverified",
-  "update_boundary": "Do not run a live skills update for find-skills as a blind update. Stage a pinned stable publisher package, compare the complete package and this host adaptation, evaluate a real discovery task and safety case, preserve the active preimage and unrelated v3 lock entries, then verify a fresh consumer."
+  "update_boundary": "Do not run a live skills update for find-skills as a blind update. Stage a pinned stable publisher package, compare the complete package and this host adaptation, evaluate a real discovery task and safety case, preserve the active preimage and unrelated v3 lock entries, then verify a fresh consumer.",
+  "upstream_recheck_2026_09_27": {
+    "observed_at_utc": "2026-09-27T06:26:19.826310+00:00",
+    "route": "Agent Reach GitHub CLI, bounded read-only official release and pinned package-content API",
+    "latest_stable_release": "v1.7.0",
+    "latest_stable_commit": "7407f3893ad4dceab546ac002c3ef806e4000c73",
+    "latest_stable_entry_sha256": "c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f",
+    "matches_selected_publisher_package": true,
+    "active_host_adaptation_sha256": "c09f722ebb897203889e688b042e16f52f57c6cec6690b0419e4330b7442b330",
+    "host_adaptation_patch_sha256": "f6e927ad829f6f665b1282532413b97b7f314ed9f6c899388b51313d09de8c08",
+    "decision": "No upstream package update. Retain the admitted host adaptation; do not run a blind live skills update."
+  }
 }
