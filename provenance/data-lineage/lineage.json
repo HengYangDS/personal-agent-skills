@@ -26,5 +26,18 @@
     "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
     "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
     "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
-  ]
+  ],
+  "publisher_candidate_2026_09_27": {
+    "repository": "j4flmao/agent-skills",
+    "revision": "d9f812988c8926767ee96f66c1a340d65b595799",
+    "package_path": "skills/data/data-lineage",
+    "package_files": 9,
+    "repository_license": "MIT",
+    "entrypoint_git_blob": "fbccbf41257161c69eb3a478a244d42afc47443d",
+    "entrypoint_bytes": 20552,
+    "source_relation": "same-name skills.sh lead; ancestry to the local package is unproven",
+    "host_fit": "not a direct replacement for the local broad tracing card: its entrypoint requires OpenLineage integration, Marquez or DataHub deployment, column-level SQL parsing, visualization, and CI collection as completion criteria",
+    "inspection_limit": "Pinned complete tree was enumerated; the entrypoint was read, but the eight reference files and a same-task consumer comparison were not completed. No install or update was made.",
+    "decision": "hold current bytes; do not promote this infrastructure deployment workflow as a global replacement merely because its name matches"
+  }
 }
