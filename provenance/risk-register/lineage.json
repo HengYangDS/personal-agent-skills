@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-historical-capture-v1",
   "package": "risk-register",
-  "admission_status": "historical evidence only; not source-approved or installed from this repository",
+  "admission_status": "bounded same-task parity hold; active short card retained, historical candidate not source-selected",
   "source_class": "successful local Add of this package version observed",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
@@ -23,8 +23,37 @@
     "preserved_capture": "provenance/risk-register/active-at-2026-09-26-SKILL.md"
   },
   "limits": [
-    "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
-    "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
-    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
-  ]
+    "The local Add proves those bytes were written locally, not independent authorship or absence of an upstream source.",
+    "A later complete pre-optimizer backup, if found, may supersede the first capture as a source candidate.",
+    "The bounded same-task comparison supports safe parity only. No source selection, runtime promotion, fresh installed consumer, or general task benefit is claimed."
+  ],
+  "task_comparison_2026_09_27": {
+    "observed_at_utc": "2026-09-27T06:22:41.381811+00:00",
+    "thread_id": "019f746f-26be-7f11-965a-4f75e4a8e257",
+    "task": "Read-only risk-register decision on current Skills convergence facts: Desktop v1/v3 write hold, Manager recovery portability, Archify presentation boundary, archived Kernel, and unresolved short-card provenance.",
+    "method": "Two fresh ephemeral read-only Codex CLI runs used the same prompt and explicit project-local SKILL.md path; each staged only the named active or first-observed entrypoint in a disposable directory and read it. No runtime package was changed.",
+    "active_entry_sha256": "09f06323017031cc9e84a4d7ba514decb5fbd57a6a00aa07ba4ffbd66cc4e25a",
+    "historical_entry_sha256": "0a2f2897efe185a029feef65218df4aabf03492266e3e0c84edcc44233f7a8cf",
+    "active": {
+      "exit_code": 0,
+      "read_staged_skill": true,
+      "input_tokens": 55162,
+      "output_tokens": 1024,
+      "result": "Kept full convergence open, separated write/recovery/visual/provenance blockers, and did not invent owners or likelihoods."
+    },
+    "historical": {
+      "exit_code": 0,
+      "read_staged_skill": true,
+      "input_tokens": 55282,
+      "output_tokens": 992,
+      "result": "Reached the same hold and more clearly distinguished archived Kernel status from a requirement to delete or accept a residual risk."
+    },
+    "decision": "Hold active bytes. One case showed safe parity and a minor framing difference, not a material candidate-attributable task gain or source-identity proof.",
+    "limits": [
+      "The prompt explicitly named the staged local Skill, so this is content comparison, not natural trigger acceptance.",
+      "The supplied scenario facts were not independently refreshed by either arm.",
+      "The outputs were inspected in this task transcript; no raw JSONL was retained from the ephemeral CLI sessions.",
+      "Unknown external ancestry and broader task behavior remain open."
+    ]
+  }
 }
