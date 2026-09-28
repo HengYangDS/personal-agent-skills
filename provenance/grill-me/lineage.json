@@ -2,7 +2,7 @@
   "schema_version": "personal-agent-skill-runtime-capture-v1",
   "package": "grill-me",
   "source_class": "exact capture of a preexisting host-local package; original publisher and authorship unresolved",
-  "admission_status": "source preservation only; runtime remains an unmanaged shared-root package",
+  "admission_status": "native Git-source installation tracked for the shared package and Claude copy; task benefit and live model-session reload unverified",
   "observed_at_utc": "2026-09-28T00:05:33Z",
   "captured_runtime": {
     "root": "/Users/yheng/.agents/skills/grill-me",
@@ -31,16 +31,28 @@
     "relation": "Same name and interview concept, but the 147-byte publisher entry only invokes /grilling and has no agents/openai.yaml; direct byte ancestry or adaptation history is unproven."
   },
   "consumer_and_manager_boundary": {
-    "claude_link": "/Users/yheng/.claude/skills/grill-me",
-    "universal_skills_lock_record": false,
+    "claude_projection_path": "/Users/yheng/.claude/skills/grill-me",
+    "claude_projection_type": "native-managed directory copy",
+    "universal_skills_lock_record": true,
     "skills_manager_library_record": false,
-    "runtime_change": "none",
+    "runtime_change": "Claude symlink replaced by a byte-identical native-managed copy; shared canonical package content unchanged",
     "task_benefit": "not evaluated",
     "desktop_or_running_agent_reload": "not evaluated"
   },
   "limits": [
     "A local file birth time does not prove original authorship or how the package was installed.",
     "The inspected same-name publisher source is a lead, not an approved replacement or automatic update source.",
-    "This commit preserves bytes off-host after publication but does not transfer installation ownership or prove task benefit."
-  ]
+    "The initial capture commit preserved bytes off-host; native installation now owns the shared/Claude distribution but does not prove original publisher, task benefit, or a fresh model-session reload."
+  ],
+  "native_distribution_2026_09_28": {
+    "status": "installed through Homebrew-owned skills CLI 1.7.0 using the exact private Git repository source; one package only",
+    "source_commit_at_cutover": "b8d6b492c05e3e260a94f0208dade7a40baf8aac",
+    "native_lock_source": "git@github.com:HengYangDS/personal-agent-skills.git",
+    "native_lock_ref": null,
+    "native_lock_folder_hash": "b18ef2884132427fbdebdac20028f42c2c43ffc0193906c3708c2cab18237076",
+    "acceptance": "/Users/yheng/.codex/visualizations/2026/09/28/skills-convergence/grill-me-native-cutover-2026-09-28/acceptance.json",
+    "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/28/skills-convergence/grill-me-native-cutover-2026-09-28/preimage",
+    "file_and_mode_parity": "source, shared canonical package, and Claude managed copy match for both files",
+    "update_boundary": "A no-op native update passed in isolation. Do not run unattended updates; review the exact future source commit and complete package before a changed-byte update."
+  }
 }
