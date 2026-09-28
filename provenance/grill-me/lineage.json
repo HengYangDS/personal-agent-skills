@@ -1,0 +1,46 @@
+{
+  "schema_version": "personal-agent-skill-runtime-capture-v1",
+  "package": "grill-me",
+  "source_class": "exact capture of a preexisting host-local package; original publisher and authorship unresolved",
+  "admission_status": "source preservation only; runtime remains an unmanaged shared-root package",
+  "observed_at_utc": "2026-09-28T00:05:33Z",
+  "captured_runtime": {
+    "root": "/Users/yheng/.agents/skills/grill-me",
+    "files_sha256": {
+      "SKILL.md": "a77e0f46ad437b5092f820c1a8e0cb70562af45c2a612841a6d66ad739a774f1",
+      "agents/openai.yaml": "55f0c22fc565a2f4a3fcd82f74df740d224961ef4bd44bd1e2abe00256b896c9"
+    },
+    "file_modes": {
+      "SKILL.md": "0644",
+      "agents/openai.yaml": "0644"
+    },
+    "first_observed_file_birth_local": "2026-07-15 10:11 Asia/Shanghai",
+    "historical_install_transaction_proven": false
+  },
+  "preserved_source": {
+    "path": "skills/grill-me",
+    "content_relation": "byte-for-byte and mode-for-mode copy of the two current runtime files",
+    "format_check": "skills-ref==0.1.1 agentskills validate: valid"
+  },
+  "publisher_lead": {
+    "repository": "mattpocock/skills",
+    "commit_before_local_file_birth": "cbf6db4233c7e4202abaf79643f7ab395c75a2df",
+    "entry_path": "skills/productivity/grill-me/SKILL.md",
+    "entry_sha256": "6189dfceb7304a6e5558f75d87e68fa3bc7fcf7ba120e44f21f8a61fe01eba54",
+    "repository_license": "MIT",
+    "relation": "Same name and interview concept, but the 147-byte publisher entry only invokes /grilling and has no agents/openai.yaml; direct byte ancestry or adaptation history is unproven."
+  },
+  "consumer_and_manager_boundary": {
+    "claude_link": "/Users/yheng/.claude/skills/grill-me",
+    "universal_skills_lock_record": false,
+    "skills_manager_library_record": false,
+    "runtime_change": "none",
+    "task_benefit": "not evaluated",
+    "desktop_or_running_agent_reload": "not evaluated"
+  },
+  "limits": [
+    "A local file birth time does not prove original authorship or how the package was installed.",
+    "The inspected same-name publisher source is a lead, not an approved replacement or automatic update source.",
+    "This commit preserves bytes off-host after publication but does not transfer installation ownership or prove task benefit."
+  ]
+}
