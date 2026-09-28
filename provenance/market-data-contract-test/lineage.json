@@ -54,5 +54,36 @@
       "exact_pre_replacement_bytes_recovered": false,
       "interpretation": "The archived initializer output explicitly reports creating SKILL.md for this package before the local Delete+Add patch. The predecessor was a local scaffold, not evidence of an upstream publisher package."
     }
+  },
+  "related_ohlcv_processing_lead_2026_09_28": {
+    "observed_at_utc": "2026-09-28T02:24:53.047985+00:00",
+    "discovery": "Agent Reach Exa exact-phrase query returned a related OHLCV package; the queried local phrase is absent from the pinned source entrypoint.",
+    "query": "\"Check symbols, dates, OHLCV, timezone, gaps, duplicates, sorting\" SKILL.md",
+    "publisher_repository": "https://github.com/agiprolabs/claude-trading-skills",
+    "publisher_commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+    "package_path": "skills/ohlcv-processing",
+    "entrypoint_url": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/ohlcv-processing/SKILL.md",
+    "package_files_sha256": {
+      "SKILL.md": "cca4aecdeb88b2326e99501afd537ab800bd468d431890b7b21f409761c58696",
+      "references/data_quality.md": "1fc950da0741fc81b6bd2a3aac46428f4fb6731f9eb847d45a7f3c9a47093135",
+      "references/resampling_guide.md": "9a42446d586af285f5fd572f6de8dd35ed08111f3f9e58de44d29f2afa36d6c8",
+      "scripts/merge_sources.py": "c684555bf1e68116005f84a3422d485470b96cc65745b56c1a292dc8b88cd11d",
+      "scripts/process_ohlcv.py": "974c7044d366d278ffe4e8d46704ddbd5d5d06879fe09595fac6897a629e3fbb"
+    },
+    "package_file_count": 5,
+    "root_license": "MIT from LICENSE.md at pinned commit",
+    "root_license_sha256": "41c5c4c5e8df2b67fb1d3dc288fad6cb584fab7b50333546d29e8dc6ae941408",
+    "first_path_commit": "6746b569171256ce06515cee328f3c7b5c230b73",
+    "first_path_author_date": "2026-03-10T17:52:56-08:00",
+    "whole_text_similarity_ratio_to_active": 0.006,
+    "whole_text_similarity_ratio_to_first_observed": 0.006,
+    "fit": "The upstream package is crypto-oriented OHLCV preparation and transformation with two executable scripts and a dependency-install quick start, not the local read-only market-data source/contract check. It is not a drop-in replacement.",
+    "source_relation": "Earlier publication and overlapping OHLCV terms do not prove that the local card was copied or summarized from this differently named package.",
+    "decision": "Do not replace or install from this lead; consider it separately only for a real crypto data-processing task after script, dependency, and task evaluation.",
+    "limits": [
+      "No task-level comparison was run because source role and host side effects differ.",
+      "A semantic web-search result is not an exact-phrase or publisher-original match for the local card.",
+      "Other publishers and historical installations remain unresolved."
+    ]
   }
 }
