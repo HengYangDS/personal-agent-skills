@@ -54,5 +54,35 @@
       "exact_pre_replacement_bytes_recovered": false,
       "interpretation": "The archived initializer output explicitly reports creating SKILL.md for this package before the local Delete+Add patch. The predecessor was a local scaffold, not evidence of an upstream publisher package."
     }
+  },
+  "same_name_skills_sh_lead_2026_09_28": {
+    "observed_at_utc": "2026-09-28T01:30:53.419415+00:00",
+    "discovery": "skills find experiment-closeout using installed skills CLI 1.7.0 against live skills.sh search",
+    "catalog_url": "https://skills.sh/shunyangliu/superpowers_dl/experiment-closeout",
+    "repository": "shunyangliu/superpowers_dl",
+    "repository_url": "https://github.com/shunyangliu/superpowers_dl",
+    "head_at_readback": "4d2921304d5a49f4aee0b201cc0870ba441dbc73",
+    "skill_path": "skills/experiment-closeout/SKILL.md",
+    "skill_sha256_at_head": "e53d846b3dbb93143cdbaf890508d03a0a70f0fec559760f67030089a572c58b",
+    "skill_lines_at_head": 69,
+    "first_path_commit": "4d14f53d013a43fdd364183bcc92e60c16422d1c",
+    "first_path_commit_date": "2026-03-17T16:16:01+08:00",
+    "root_license": "MIT",
+    "referenced_companion_skills": [
+      "finishing-experiment-branch",
+      "reproducibility-check"
+    ],
+    "exact_active_bytes_match": false,
+    "exact_first_observed_bytes_match": false,
+    "whole_text_similarity_ratio_to_active": 0.069,
+    "whole_text_similarity_ratio_to_first_observed": 0.099,
+    "admission": "lead only; no installed change or task-benefit claim",
+    "limits": [
+      "Earlier creation and identical name do not prove this workstation downloaded or summarized the package.",
+      "Only the named SKILL.md and root license were inspected; all companion package resources and real-task fit require separate review before admission.",
+      "The local first Add is independently recorded in the July conversation archive; source influence remains unresolved."
+    ],
+    "publisher_path_predates_first_observed_local_add": true,
+    "first_path_commit_date_type": "author date from local full-history Git clone"
   }
 }
