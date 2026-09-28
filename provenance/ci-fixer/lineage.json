@@ -56,5 +56,52 @@
     "first_add_line": 2848,
     "finding": "The assistant planned a batch of lightweight local gap-filling Skills and immediately added this package.",
     "boundary": "This proves local assembly of the first observed file in that session, not independent intellectual originality, absence of external inspiration, historical first-ever creation, or current package task benefit."
+  },
+  "same_name_skills_sh_leads_2026_09_28": {
+    "observed_at_utc": "2026-09-28T01:51:05.249391+00:00",
+    "discovery_evidence": "/Users/yheng/.codex/visualizations/2026/09/28/skills-convergence/marketplace-name-audit-2026-09-28/skills-sh-direct-managed.json",
+    "verification_route": "Unauthenticated public Git read at immutable commits; no credential or Keychain access and no installation.",
+    "local_first_observed_add_utc": "2026-07-03T16:50:15.783Z",
+    "candidates": [
+      {
+        "catalog_url": "https://skills.sh/adamsilverstein/my-skills/ci-fixer",
+        "repository": "adamsilverstein/my-skills",
+        "repository_commit": "fcc77036e95916f97bea6c1b9b32a7e2be6c56fa",
+        "package_path": "claude-code-skills/ci-fixer/SKILL.md",
+        "package_files_at_commit": [
+          "SKILL.md"
+        ],
+        "entrypoint_sha256": "40d53bd009ddd0a46787cdb10b78242ef3e308f1436dc249ab39525ace34e627",
+        "entrypoint_lines": 54,
+        "first_observed_original_path": "claude-skills/ci-fixer/SKILL.md",
+        "first_original_path_commit": "31d2239a397aa880b6abbc6d2b9cf17740eefa51",
+        "first_original_path_author_date": "2026-02-03T12:33:16-08:00",
+        "root_license": "not established: no root LICENSE/COPYING file or README license statement at the inspected commit",
+        "whole_text_similarity_ratio_to_active": 0.091,
+        "fit": "Claude Code and GitHub PR-specific; directs commit, push, and repeated three-minute CI monitoring, unlike the local multi-provider diagnosis-first card.",
+        "source_relation": "Earlier same name is a candidate clue, not proof that the local package was copied or summarized from it.",
+        "decision": "Do not replace the active package with this candidate."
+      },
+      {
+        "catalog_url": "https://skills.sh/sipyourdrink-ltd/bernstein/ci-fixer",
+        "repository": "sipyourdrink-ltd/bernstein",
+        "repository_commit": "fad3288763d431e6b5efb081033766bf1f87e95d",
+        "package_path": "templates/skills/ci-fixer/SKILL.md",
+        "entrypoint_sha256": "f1874c10e6adc65a028936ee941ac725ef45c73fbb9cd9ca7aa75cce2c0c93b4",
+        "entrypoint_lines": 46,
+        "root_license": "Apache-2.0 from root LICENSE at the inspected commit",
+        "whole_text_similarity_ratio_to_active": 0.101,
+        "fit": "A Bernstein project template with Python 3.12, Pyright, Ruff, and scripts/run_tests.py requirements; not a general CI repair Skill.",
+        "history_limit": "Only the fixed head was shallow-fetched after a full-history fetch timed out; first package appearance and ancestry remain unverified.",
+        "source_relation": "Same name and generic CI concepts do not establish ancestry to the local package.",
+        "decision": "Do not replace the active package with this candidate."
+      }
+    ],
+    "admission": "hold existing local source; neither named marketplace package is a proven ancestor or host-fit replacement. No active Skill bytes changed, no task-benefit claim.",
+    "limits": [
+      "The July local Add proves workstation assembly of that selected package version, not independent intellectual originality.",
+      "The two inspected catalog hits do not exhaust other publishers or differently named sources.",
+      "No real-task A/B was run because both candidates fail source/host-fit preflight; the existing local synthetic comparison remains narrow."
+    ]
   }
 }
