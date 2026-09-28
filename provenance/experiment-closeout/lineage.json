@@ -57,7 +57,7 @@
   },
   "same_name_skills_sh_lead_2026_09_28": {
     "observed_at_utc": "2026-09-28T01:30:53.419415+00:00",
-    "discovery": "skills find experiment-closeout using installed skills CLI 1.7.0 against live skills.sh search",
+    "discovery": "Direct skills.sh search corroborated the same-name candidate already reported by the prior Hermes multi-registry sweep; this was not its first local discovery.",
     "catalog_url": "https://skills.sh/shunyangliu/superpowers_dl/experiment-closeout",
     "repository": "shunyangliu/superpowers_dl",
     "repository_url": "https://github.com/shunyangliu/superpowers_dl",
@@ -76,13 +76,19 @@
     "exact_first_observed_bytes_match": false,
     "whole_text_similarity_ratio_to_active": 0.069,
     "whole_text_similarity_ratio_to_first_observed": 0.099,
-    "admission": "lead only; no installed change or task-benefit claim",
+    "admission": "hold; same-name publisher candidate is not proven ancestor or host-fit replacement; no installed change or task-benefit claim",
     "limits": [
       "Earlier creation and identical name do not prove this workstation downloaded or summarized the package.",
       "Only the named SKILL.md and root license were inspected; all companion package resources and real-task fit require separate review before admission.",
       "The local first Add is independently recorded in the July conversation archive; source influence remains unresolved."
     ],
     "publisher_path_predates_first_observed_local_add": true,
-    "first_path_commit_date_type": "author date from local full-history Git clone"
+    "first_path_commit_date_type": "author date from local full-history Git clone",
+    "prior_search_evidence": {
+      "results": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/hermes-multiregistry-short-name-sweep-2026-09-27/results.json",
+      "inspect": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/hermes-multiregistry-short-name-sweep-2026-09-27/inspect-results.json",
+      "prior_decision": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/hermes-multiregistry-short-name-sweep-2026-09-27/decision.md"
+    },
+    "new_evidence_this_batch": "Immutable full-history Git readback fixed current package bytes, first-path author date, and MIT root license; direct skills.sh search confirmed current visibility. The prior Hermes preview had already found and held this candidate."
   }
 }
