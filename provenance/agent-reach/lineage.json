@@ -32,7 +32,8 @@
     "patch_sha256": "545af351df89771e90760e8f4049a19f8002739915db3f88319a23fafcd757eb"
   },
   "installed_projection": {
-    "claude_symlink": "/Users/yheng/.claude/skills/agent-reach",
+    "claude_projection_path": "/Users/yheng/.claude/skills/agent-reach",
+    "claude_projection_type": "native-managed directory copy",
     "cli_owner": "uv tool",
     "consumer_readback": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-exa-route-repair-2026-09-27/installed-consumer.run.json",
     "current_cli_version": "1.5.0",
@@ -47,7 +48,7 @@
       "references/video.md": "d6c69d160db0cc4f5315e92d192ffc9ff7b87dab37675155dcbc89b3a1d15dfc",
       "references/web.md": "f89dd7af709c90569c42328f8c55c69bad35273a5536c9adfee8ba21f6b802f3"
     },
-    "reference_validator": "Prior package: skills-ref 0.1.1; this revision: frontmatter unchanged, local links and full package verified; reference validator not available.",
+    "reference_validator": "skills-ref 0.1.1 validated the exact source, shared runtime, and Claude copy at the native cutover.",
     "root": "/Users/yheng/.agents/skills/agent-reach"
   },
   "limits": [
@@ -116,6 +117,18 @@
     "file_manifest_field": "installed_projection.files_sha256",
     "source_recipe": "Panniantong/Agent-Reach v1.5.0 at f65526cbaaad3879473acc1ba6dbefd195caf2be plus provenance/agent-reach/host-adaptation.patch",
     "format_check": "skills-ref==0.1.1 agentskills validate: valid",
-    "boundary": "The complete package is versioned for the native installer, but a source commit alone does not prove installation, model task benefit, upstream originality, or automatic updates."
+    "boundary": "The complete package was versioned before native installation; that source-only commit did not itself prove installation, model task benefit, upstream originality, or automatic updates."
+  },
+  "native_distribution_2026_09_28": {
+    "status": "installed through Homebrew-owned skills CLI 1.7.0 using exact private Git source; one package only",
+    "source_commit_at_cutover": "45dfd96e63319db43a01b8f475df66b3f6351528",
+    "native_lock_source": "git@github.com:HengYangDS/personal-agent-skills.git",
+    "native_lock_ref": null,
+    "native_lock_folder_hash": "27dae38048b7ec4491fe5175684fb4d9340a569c231ae298a4c497d55d58e159",
+    "acceptance": "/Users/yheng/.codex/visualizations/2026/09/28/skills-convergence/agent-reach-native-cutover-2026-09-28/acceptance.json",
+    "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/28/skills-convergence/agent-reach-native-cutover-2026-09-28/preimage",
+    "file_and_mode_parity": "versioned host package, shared canonical package, and Claude managed copy match for all nine files",
+    "update_boundary": "No unattended update. Rebuild and review publisher plus host patch, then verify the complete selected package and consumer before updating the private Git source or native installation.",
+    "consumer_limit": "Fresh Codex prompt roster saw the package; post-cutover model task and Claude new-session reload were not tested."
   }
 }
