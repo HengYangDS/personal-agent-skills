@@ -102,5 +102,15 @@
     ],
     "evidence": "provenance/agents-installed-2026-09-30.json",
     "acceptance_boundary": "Complete central package preserved. Native discovery confirmed for Qwen, OMP, JetBrains Codex, Muse Code and Kilo; other runtime/task holds are explicit. No all-agent or natural-trigger benefit claim."
+  },
+  "prime_runtime_acceptance_2026_09_30": {
+    "entry_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+    "kernel_repair": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/prime-kernel-abi-repair-2026-09-30/repair.json",
+    "explicit_task": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/prime-kernel-abi-repair-2026-09-30/native-acceptance.json",
+    "full_skill_and_reference_tool_task": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/prime-kernel-abi-repair-2026-09-30/natural-tool-task.json",
+    "bounded_full_read_tool_smoke": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/prime-kernel-abi-repair-2026-09-30/bounded-tool-smoke.json",
+    "verdict": "pilot",
+    "accepted": "Native discovery, one explicit local-model answer and bounded ipython full read passed.",
+    "not_accepted": "Broader task convergence timed out; causal improvement and natural triggering remain unproven."
   }
 }
