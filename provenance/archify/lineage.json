@@ -1,17 +1,17 @@
 {
   "schema_version": "personal-agent-skill-lineage-v1",
   "package": "archify",
-  "observed_at_utc": "2026-09-30T07:47:03Z",
+  "observed_at_utc": "2026-09-30T11:43:40Z",
   "source_class": "unmodified publisher Git package selected by Skills Manager",
   "publisher_original_proven": true,
   "runtime_owner": "Skills Manager",
   "installed_source": {
     "repository": "https://github.com/tt-a1i/archify",
-    "tag": "v2.16.0",
-    "commit": "c826e6c3a7abad19c0f3cd1ca57207d54b1ad8de",
+    "tag": "v3.0.1",
+    "commit": "2ab3cae7ac2c2a55d7386ca789d03c4fcd31816c",
     "package_path": "archify",
-    "manager_source_ref": "https://github.com/tt-a1i/archify/tree/v2.16.0/archify",
-    "file_count": 190,
+    "manager_source_ref": "https://github.com/tt-a1i/archify/tree/v3.0.1/archify",
+    "file_count": 312,
     "all_paths_bytes_and_executable_modes_match_publisher_tree": true
   },
   "stable_update_review": {
@@ -44,13 +44,8 @@
       "generated_html_contains_guided_view_ui": false
     },
     "publisher_migration_note": "Archify 3.0 accepts existing schema-v1 inputs but ignores meta.views; guided/story views and ordinary share-card exports were removed.",
-    "manager_check_limit": "Manager reported up_to_date for the pinned v2.16.0 source; this does not search for newer stable releases."
-  },
-  "decision": {
-    "status": "defer_global_update",
-    "reason": "The current complete package is publisher-faithful. The latest stable release requires an output metadata migration for this real input and removes a reader capability it uses. Do not silently trade away authored views or overwrite the working installation.",
-    "next_probe": "Compare v3.0.1 against the current package on representative new diagrams and the actual Atlas consumer, then decide whether a scoped new-version projection and a retained legacy runtime have net benefit. Preserve the Atlas work lane and its own locked toolchain.",
-    "limits": "One architecture input and isolated CLI delivery do not qualify all diagram types, visual quality, running agents, or the Atlas publication pipeline. No live package or consumer link was changed."
+    "manager_check_limit": "Manager reported up_to_date for the pinned v2.16.0 source; this does not search for newer stable releases.",
+    "phase": "Historical pre-cutover compatibility review of v2.16.0 versus v3.0.1"
   },
   "runtime_risk": {
     "level": "medium",
@@ -58,6 +53,57 @@
     "controls": "Write only to the chosen task output, inspect the rendered result, and avoid publishing private diagrams without authorization.",
     "reviewed_entry_sha256": "8496cd821557d86916b814ac128b5cf70d4c6ae6d73af349b1de78dcb60f4dea",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
-    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+    "scope": "The prior instruction review covered v2.16.0; the current v3.0.1 entry was read and exercised, but a full executable security review and other-Agent task acceptance are not claimed.",
+    "reviewed_version": "v2.16.0",
+    "current_entry_sha256": "66dfe99b35d7ceff95bcbdb00f138b8b3ec8094629acf69efba1eeda1013aaf3"
+  },
+  "pre_upgrade_decision": {
+    "status": "defer_global_update",
+    "reason": "The current complete package is publisher-faithful. The latest stable release requires an output metadata migration for this real input and removes a reader capability it uses. Do not silently trade away authored views or overwrite the working installation.",
+    "next_probe": "Compare v3.0.1 against the current package on representative new diagrams and the actual Atlas consumer, then decide whether a scoped new-version projection and a retained legacy runtime have net benefit. Preserve the Atlas work lane and its own locked toolchain.",
+    "limits": "One architecture input and isolated CLI delivery do not qualify all diagram types, visual quality, running agents, or the Atlas publication pipeline. No live package or consumer link was changed."
+  },
+  "global_upgrade": {
+    "status": "installed",
+    "admission": "admit",
+    "recorded_at_utc": "2026-09-30T11:43:40Z",
+    "reason": "User requested latest-stable global Archify after the isolated publisher-faithful package comparison; the Atlas guided-view loss is an explicit project migration hold, not a hidden compatibility claim.",
+    "manager_cli": "skills-manager-cli 1.40.1",
+    "skill_id_preserved": "8e457245-adb8-46fc-9d1a-7f32136804dc",
+    "previous_library_commit": "01ba335ba380c1c780c938d90a00baa07c444050",
+    "installed_library_commit": "0a144bd",
+    "publisher_tree_parity": "312/312 installed files match the publisher tree by path, SHA-256, and mode",
+    "manager_targets_and_actual_links": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "kimi",
+      "opencode"
+    ],
+    "installed_doctor": "pass: all reported checks ok",
+    "installed_example_finalize": "pass: validate, deliver, check, and browser-check; see acceptance-web-app under evidence_root",
+    "fresh_codex_task": {
+      "scope": "Normal-roster Codex CLI in an isolated task directory read the installed Archify Skill and generated a source-grounded Architecture Publisher HTML artifact.",
+      "candidate_sha256": "fe70f0f593ff8781fe2ed8cbcfa9162fc16b0fe8d96605e7f01ad8bf1b9e490f",
+      "artifact_sha256": "849ccc7969f12e0cfb572feb8781d24b4e29c3f94b03966d6232c9ad61d90708",
+      "validate_deliver_strict_check": "pass",
+      "nested_cli_browser_check": "fail before inspection: Chromium sandbox launch failure",
+      "host_browser_check_same_artifact": "pass: strict provenance, light and dark states, viewport containment and readability",
+      "perceptual_visual_review": "not done"
+    },
+    "evidence_root": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/archify-global-v3-2026-09-30",
+    "preflight_sha256": "51025490eedc0f7c72937dd39a89a19e0be1cd983e43cbadf2a5c095aac51e9c",
+    "codex_task_result_sha256": "3a5bae1f46d7d096841ea112304fd77635ff027fee937059bff8e3f34bfe1e08",
+    "host_browser_receipt_sha256": "c1195a559f898854ac459b1b0e3838436a091660347a48fd4336a14c2a5f9f7d",
+    "rollback": "Restore the recorded v2.16.0 preimage and previous library revision with native Skills Manager set-source; verify the same eight links, package bytes, and consumer before declaring a rollback.",
+    "limits": "Atlas meta.views is ignored by v3 and its older input requires portable meta.output. Claude and other running Agent sessions have not been freshly task-accepted; link presence does not prove loading. No publication or Atlas migration is claimed."
+  },
+  "decision": {
+    "status": "global_v3.0.1_installed_with_atlas_hold",
+    "next_action": "Migrate the actual Atlas input or retain a project-pinned legacy runtime only if the owned project accepts the tradeoff; do not silently restore removed guided views or alter publisher files.",
+    "remaining_limits": "Verify fresh task behavior in other Agent consumers when available and inspect rendered design perceptually before making a visual-quality claim."
   }
 }
