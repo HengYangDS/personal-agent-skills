@@ -184,6 +184,19 @@ The current central library still has 98 packages and 356 exact native Manager/r
 - [Native clean/rebuild and permission preflight](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-relocated-cache-native-acceptance-20261001.json)
 - [Current central source/cache/link parity](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-cache-final-central-parity-20261001.json)
 
+## Hermes matched native source/evidence audit
+
+The exact installed Hermes CLI completed one real audit of the current-root mac-computer-use source, maintenance, helper and publication records in two owned temporary profiles. Both used the same immutable inputs, natural prompt, `gpt-6.1-sol`, configured provider/endpoint, medium reasoning, seven native file/Skills tools and frozen budgets. Baseline retained the native Hermes manual only. Candidate added native references to the existing complete `code-review`, `evidence-auditor` and `skill-stack-doctor` packages, without copying or deploying them.
+
+Both answers correctly separated full upstream identity, generated-cache accounting, diagnostic versus desktop acceptance, faithful helper bytes versus pre-main launch failure, narrow publication evidence and the unfinished full goal. Baseline: 55.739 seconds, 18 tool calls; candidate: 57.569 seconds, 17 calls. All three candidate names were present in its actual system prompt, but no `skill_view` or full candidate entry read occurred. This proves a working isolated native audit, **not natural full-package use, candidate-attributable benefit, stable triggering, an independent blind review or broad reliability**. Native cost remains unknown; a zero estimate is not free inference.
+
+Native file tools include write/patch and Skills mutation functions; this was not an OS-enforced read-only sandbox. Exact full own-session traces show only supplied input reads/searches. All 1,182 central regular files and internal links, source bytes/modes, 98 native Manager records and 356 explicit actual links were unchanged. Live memory/configuration and package/deployment choices were preserved. Both own sessions were exported in full, deleted natively and independently read back absent; all own process groups ended, and the exact temporary 84-file/1,381,238-byte fixture was removed. Durable inputs, full results and negative evidence remain.
+
+This is a same-model execution-recipe comparison, not model upgrading, training or quantization and not acceptance of the full harness self-improvement loop. Keep the existing complete packages; do not force-load merely to make a natural-trigger test pass or patch a shared Skill without a measured failure. Continue independent exact consumer/task and upstream-update work.
+
+- [Frozen comparison and full native result evidence](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/hermes-native-task-comparison/comparison-verdict.json)
+- [Exact own-session and fixture housekeeping](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/hermes-native-task-comparison/housekeeping-acceptance.json)
+
 ## Evidence
 
 - [orbstack linux consumer inventory](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/orbstack-linux-consumer-inventory-20261001.json)

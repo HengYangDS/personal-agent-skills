@@ -121,7 +121,7 @@
       "consumer": "Hermes CLI",
       "installation": "Official existing shim ~/.local/bin/hermes",
       "root": "~/.hermes/skills plus native hub/bundled roots",
-      "acceptance": "Fresh exact live native index and Dashboard lookup read all 78 selected central complete entries; 139 previously enabled names are unchanged. Native config repair fixes the Dashboard link-walk failure without vendor code, model, credential or deployment edits. Existing task receipts keep their original scope; no new model or memory-provider claim. All 51 native physical packages now match official immutable Hermes distribution package trees, not local-original guesses. Four packages had 17 supporting-file formatting/spelling changes; complete originals restored through the installed native helper with rollback and 109 matched deterministic tests. Three historical package commits lack a root LICENSE; existing native installations retained and new redistribution held pending source-specific license basis.",
+      "acceptance": "Fresh exact live native index and Dashboard lookup read all 78 selected central complete entries; 139 previously enabled names are unchanged. Native config repair fixes the Dashboard link-walk failure without vendor code, model, credential or deployment edits. Earlier receipts keep their original scope. A later exact native same-model audit in two owned profiles completed correctly in both arms (55.739 s/18 calls baseline; 57.569 s/17 calls candidate). The candidate index exposed three complete existing central packages but no full entry was naturally read; no unique benefit, reliable triggering, running Desktop/ACP or memory-provider acceptance is inferred. Exact own-session exports and cleanup are retained. All 51 native physical packages now match official immutable Hermes distribution package trees, not local-original guesses. Four packages had 17 supporting-file formatting/spelling changes; complete originals restored through the installed native helper with rollback and 109 matched deterministic tests. Three historical package commits lack a root LICENSE; existing native installations retained and new redistribution held pending source-specific license basis.",
       "manager_target_refs": [
         "hermes"
       ],
@@ -6960,6 +6960,63 @@
     "new_model_tasks": 0,
     "runtime_model_credential_or_security_modifications": 0,
     "decision": "Current Homebrew/Multica model execution stays held. Use exact installed-version protocol; no App helper overwrite, quarantine removal, identical-byte reinstall or workaround host daemon.",
+    "full_goal_complete": false
+  },
+  "hermes_real_task_comparison_2026_10_01": {
+    "observed_at_utc": "2026-09-30T21:29:46.864241+00:00",
+    "source_head_before_record": "c22395086856ad9e581d0b112e1526e052301bd1",
+    "runtime_head": "be9a74daeba71a16573b96c1b4589acd1c8ebffc",
+    "library_head": "c2cd0250f973e4721d65193e4e81dc66c3707830",
+    "consumer": "Exact installed Hermes CLI, owned temporary profiles; not running Desktop or ACP",
+    "same_model": "gpt-6.1-sol",
+    "requested_provider": "aigw-ucloud-openai-responses",
+    "native_resolved_billing_provider": "custom",
+    "endpoint": "https://api.modelverse.cn/v1",
+    "reasoning_effort": "medium",
+    "task": "Real audit of unchanged current-root mac-computer-use source, maintenance, helper and publication records",
+    "same_input_prompt_sha256": "0a89bd6b6d5d12f4fbb92cd202e06f9ccd7ffc74721d724132b95effd785623f",
+    "baseline": {
+      "native_manual_only": true,
+      "session_id": "20261001_052358_05dfe7",
+      "seconds": 55.739,
+      "tool_calls": 18,
+      "model_api_calls": 8
+    },
+    "candidate": {
+      "full_existing_packages": [
+        "code-review",
+        "evidence-auditor",
+        "skill-stack-doctor"
+      ],
+      "canonical_packages_referenced_not_copied": true,
+      "native_index_and_actual_system_prompt_visible": true,
+      "session_id": "20261001_052527_60ad29",
+      "seconds": 57.569,
+      "tool_calls": 17,
+      "model_api_calls": 8,
+      "skill_view_calls": 0,
+      "full_candidate_entry_reads": 0
+    },
+    "task_result": "Both correctly completed the six fixed evidence checks and retained the full-goal limits. The known native helper failure and documentation/parser mismatch are not newly seeded defects.",
+    "natural_full_read_accepted": false,
+    "candidate_attributable_benefit_accepted": false,
+    "independent_blind_review": false,
+    "general_reliability_or_holdout_accepted": false,
+    "cost_status": "unknown; actual native cost null, not free",
+    "side_effects": "Only supplied input read/search calls; no model write/patch/skill_manage, fallback, unrelated read, MCP startup, GUI action or live memory update. File tools are not an OS-enforced read-only boundary.",
+    "preservation": "1,182 central regular files and internal links, complete bytes/modes, 98 native Manager records, source bindings, deployment selection and all 356 actual explicit links unchanged. Live Hermes/Codex configuration preserved.",
+    "housekeeping": "Two exact own sessions exported with full tool results, deleted through native CLI and independently read back absent. All own process groups terminal; exact temporary 84-file/1,381,238-byte fixture removed. Original inputs, both native exports and negative acceptance remain durable evidence.",
+    "harness_rsi_boundary": "Same-model execution-recipe comparison only; no model upgrade, training or quantization and no full recursive-improvement-loop acceptance.",
+    "decision": "Keep existing complete packages and native deployment choices. Do not force-load to claim natural triggering, modify a shared Skill without a failed behavior reproducer, or add a router/daemon. Continue independent exact consumer/task and source-update gaps.",
+    "evidence": {
+      "frozen_inputs": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/hermes-native-task-comparison/freeze.json",
+      "dry_run": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/hermes-native-task-comparison/dryrun-final-acceptance.json",
+      "comparison": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/hermes-native-task-comparison/comparison-verdict.json",
+      "baseline_full_session": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/hermes-native-task-comparison/baseline-native-session.jsonl",
+      "candidate_full_session": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/hermes-native-task-comparison/candidate-native-session.jsonl",
+      "cleanup": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/hermes-native-task-comparison/housekeeping-acceptance.json"
+    },
+    "full_goal_status": "active",
     "full_goal_complete": false
   }
 }
