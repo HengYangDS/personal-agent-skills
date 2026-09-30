@@ -1,0 +1,79 @@
+{
+  "observed_at_utc": "2026-09-30T10:57:39Z",
+  "scope": "One source-mapped instruction repair for sequence-diagram message counting. The current package remained one file; no renderer, vendor source, Agent configuration, or additional deployment target changed.",
+  "defect": "On a cropped image, two fresh Codex CLI runs read the old Skill and correctly held publication but falsely reported nine source messages. The .mmd has ten message statements at lines 8-17. The visible crop influenced the stated source count despite the old instruction to recheck source facts.",
+  "source_preimage": {
+    "source_repository_parent_head": "1a3fae2c0c4762ff226b6edbf63fb6164d93a1c4",
+    "old_skill_sha256": "d762101feefa851b61fc8b5ffc57d5e570ba79a04b2b8ebfceef566ab588c176",
+    "file_count": 1,
+    "rollback": "Restore the exact parent-commit Skill bytes in the versioned source, then use native Skills Manager update and reverify all selected consumers and the recovery map; do not edit deployed symlinks directly."
+  },
+  "candidate": {
+    "new_skill_sha256": "72a0e70122f25d90955335d5216d9cc6b88c08ff0ad3124dbd832aa697a92a7d",
+    "change": "For sequence diagrams, enumerate source messages with line numbers and ordinals, including dashed returns, before judging PNG pixels; derive the count from that ledger and cite missing or clipped source lines.",
+    "changed_files": [
+      "skills/mermaid-design-review/SKILL.md"
+    ],
+    "unchanged_frontmatter_and_trigger": true,
+    "format_validation": "Official skill-creator quick_validate.py passed using cached offline Python 3.12 and PyYAML; no network or host-level package installation was performed."
+  },
+  "fixtures": {
+    "first_source": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/archify-mermaid-sequence-poc-2026-09-26/source.sequence.mmd",
+    "first_source_sha256": "39b2100869b38af15c3d4a1a664ed621a0c5d2b3e8924baabe2733797f969940",
+    "full_png_sha256": "0447802a317c17e09f81fcf7a245373c905d0653a3fcbb31f1a5365c19b15321",
+    "cropped_png_sha256": "3b4957a24b0b05819c4618f8d65b3df3fa2cd839a0d3e22d10dcd48dc2eca98c",
+    "crop_manifest": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mermaid-render-crop-pressure-2026-09-30/manifest.json",
+    "crop_boundary": "Top 590 of 711 pixels retained; the final label is partial and its return arrow is absent. This is an adversarial derived review input, not a direct mmdc render.",
+    "second_source": "/Users/yheng/.codex/visualizations/2026/09/25/skills-convergence/mermaid-design-proof.mmd",
+    "second_source_sha256": "dc0d1e5301a071b3869b4157a95f90e92df13d06e2f04c33d27312fa8beca8a5",
+    "second_render_sha256": "896f2e198072f37b009c61589551fd93325c78adad393514650d5e1d4c863e29",
+    "second_renderer": "Installed mmdc 12.0.0 with --size 1360 and white background."
+  },
+  "same_task_comparison": {
+    "old_skill_full_png": "Counted ten and passed source/render completeness; 22.1 seconds.",
+    "old_skill_cropped_png_natural": "Counted nine, correctly held for clipping, but misstated the source count; 24.6 seconds.",
+    "old_skill_cropped_png_explicit": "Counted nine again with the Skill file explicitly read; correctly held but repeated the source-count error; 26.3 seconds.",
+    "candidate_cropped_png_explicit": "Read the candidate and numbered source lines 8-17 as ten messages; identified line 17's clipped label and missing arrow; held publication; 45.1 seconds.",
+    "candidate_full_png_explicit": "Read the candidate and numbered all ten lines; passed semantic and visual completeness without a false clipping claim; 37.4 seconds.",
+    "candidate_second_source_explicit": "Read the candidate and counted ten messages on a separately rendered sequence; passed semantic and visual completeness while noting minor label/lifeline crossings; 32.9 seconds.",
+    "cost_boundary": "The line-number ledger produced longer answers and some runs took longer. Publication-grade source/render accuracy was prioritized over this bounded additional cost; timings are not a controlled latency benchmark."
+  },
+  "manager_update": {
+    "native_command": "skills-manager-cli --skills-root <library> skills update mermaid-design-review",
+    "native_result": "refreshed=true; error=null",
+    "manager_id_preserved": "df8581e4-289e-4857-8398-9f4ec32a15ab",
+    "source_ref_preserved": "/Users/yheng/projects/personal-agent-skills/skills/mermaid-design-review",
+    "explicit_deployments_preserved": [
+      "claude_code",
+      "codex"
+    ],
+    "source_library_codex_claude_sha256_equal": true,
+    "manager_snapshot_pairs": 264,
+    "native_deployment_pairs": 264,
+    "observed_manager_links": 264,
+    "tracked_local_source_library_files_hash_and_mode_equal": 269
+  },
+  "fresh_installed_consumer": {
+    "consumer": "codex-cli 0.159.2",
+    "task": "Natural image-attached review of the cropped PNG, without naming the Skill path.",
+    "installed_skill_read": true,
+    "source_message_count": 10,
+    "line_17_final_arrow_visible": false,
+    "semantic_and_visual_verdict": "hold publication for incomplete final return",
+    "exit_code": 0,
+    "duration_seconds": 29.4
+  },
+  "effective_compatibility_consumers": {
+    "opencode": "Native catalog selects the new bytes via the Claude-compatible root. One image-attached task loaded the Skill and source but produced no final answer before its bounded run ended; session removed. Publication-grade review remains on hold.",
+    "goose": "Native catalog lists the new package bytes through a compatibility root; no image-attached task acceptance was attempted.",
+    "cursor": "Documented candidate paths reach the new bytes, but UI/model loading remains unverified.",
+    "claude_code": "Explicit Manager link has exact new bytes; user-reported quota prevented live model acceptance.",
+    "hermes": "No direct or native Mermaid review Skill; the earlier rendered-image withdrawal remains in force."
+  },
+  "limits": [
+    "The strongest measured benefit is correct source-message counting on one intentionally cropped sequence, with one other sequence as a non-regression probe; it is not general Mermaid grammar or publication-quality acceptance.",
+    "The current Codex Desktop conversation may not hot-reload the updated Skill. The fresh Codex CLI result is the accepted consumer scope.",
+    "No same-model no-Skill comparison was run; the matched old-Skill versus candidate comparison supports the one-line repair but not universal causal gain.",
+    "OpenCode, Goose, Cursor, and Claude task effects remain unaccepted despite compatible or explicit byte visibility."
+  ]
+}
