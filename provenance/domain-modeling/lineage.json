@@ -137,5 +137,28 @@
     ],
     "evidence": "provenance/agents-installed-2026-09-30.json",
     "limits": "Discovery accepted, not running UI reload or general natural-task gain."
+  },
+  "hermes_native_glossary_task_2026_10_01": {
+    "consumer": "Exact existing Hermes CLI in owned profiles; not running Desktop/ACP",
+    "project_source_head": "04a0511ece552efd8cbda64a6eae94cb2f5e05db",
+    "selected_entry_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+    "same_model_provider_medium_effort": true,
+    "baseline_seconds": 36.5,
+    "candidate_seconds": 37.095,
+    "tool_calls_each": 8,
+    "full_source_snapshots_read_each": 6,
+    "actual_candidate_index_visible": true,
+    "complete_candidate_entry_reads": 0,
+    "semantic_checks_passed_each": 8,
+    "verdict": "Bounded native task correctness accepted; no natural complete Skill use or attributable benefit demonstrated.",
+    "reviewer": "Primary agent, unblinded; no independent or holdout claim",
+    "effects_and_cleanup": "Each arm read exactly seven allowed inputs and wrote only its own temporary CONTEXT.md; native file/skills tools are not a security-enforced read-only sandbox. Original Publisher source, live configuration and complete package/deployment selection unchanged. Both exact terminal own sessions exported fully, deleted natively and independently read back absent; exact temporary tree removed after manifest and holder checks. Complete drafts, native exports and inputs retained.",
+    "evidence": {
+      "comparison": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/hermes-publisher-domain-task/comparison-verdict.json",
+      "candidate_full_reads": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/hermes-publisher-domain-task/candidate-full-read-proof.json",
+      "integrity": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/hermes-publisher-domain-task/post-task-integrity-acceptance.json",
+      "cleanup": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/hermes-publisher-domain-task/housekeeping-acceptance.json"
+    },
+    "decision": "Keep the complete selected package, source identity and deployment unchanged. No further arm under this exhausted two-task budget."
   }
 }
