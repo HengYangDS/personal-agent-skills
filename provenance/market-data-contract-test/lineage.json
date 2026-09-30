@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-historical-capture-v1",
   "package": "market-data-contract-test",
-  "admission_status": "Exact current-byte package is versioned as a local maintenance source. Skills Manager currently links the same bytes to Codex, Claude, and Hermes. Codex prompt-roster visibility, two bounded natural-trigger cases, and explicit-read comparisons on two synthetic contract cases reached safe rejection with the current card; the first-observed longer card showed no decision-quality gain. A bounded Hermes task also rejected the synthetic package but did not load this Skill, so Hermes Skill-specific benefit remains unaccepted. Broad task benefit, publisher ancestry, Claude task behavior, and Desktop reload remain unverified.",
+  "admission_status": "Exact current-byte package is versioned as a local maintenance source. Skills Manager currently links the same bytes to Codex, Claude, and Hermes. Codex prompt-roster visibility, two bounded natural-trigger cases, and explicit-read comparisons on two synthetic contract cases reached safe rejection with the current card; the first-observed longer card showed no decision-quality gain. A bounded Hermes natural task rejected the synthetic package without loading this Skill; an explicit Hermes skill_view read the exact installed bytes and reached the same decision. Hermes Skill-specific task gain remains unproven. Broad task benefit, publisher ancestry, Claude task behavior, and Desktop reload remain unverified.",
   "source_class": "selected exact current-byte local package for maintenance; publisher ancestry and independent authorship unresolved",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
@@ -69,7 +69,17 @@
     "observed_result": "The model independently rejected the package, identified the masked MSFT gap, unexpected IBM row, and raw-versus-adjusted conflict, but made no Skill tool call.",
     "decision": "Keep the deployment unchanged pending a representative task that demonstrates Hermes Skill-specific benefit or a measured routing defect. Do not call this task a Hermes Skill acceptance or withdraw solely from one non-use observation.",
     "cleanup": "The exact owned Hermes source=tool session was deleted with the native CLI and absent in a post-delete list; the isolated workspace was removed.",
-    "limits": "Inline synthetic data and a skills-only toolset differ from ordinary file-based work. A correct no-Skill answer is a task baseline, not evidence of installed Skill use or general redundancy."
+    "limits": "Inline synthetic data and a skills-only toolset differ from ordinary file-based work. A correct no-Skill answer is a task baseline, not evidence of installed Skill use or general redundancy.",
+    "explicit_load_followup": {
+      "evidence": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/market-data-multisymbol-pressure-2026-09-30/ab-result-2026-09-30/hermes-explicit-2026-09-30.json",
+      "evidence_sha256": "f5787fa3972dad4ec2e99519e7e3d6dc8fe26f17045cc5f751dee4071f651472",
+      "installed_skill_view_success": true,
+      "served_path": "/Users/yheng/.hermes/skills/market-data-contract-test/SKILL.md",
+      "served_content_sha256": "5f400e6493f401af49089fcd12f8bbabd131963910a0aec8f59d501bdf60b187",
+      "result": "The explicit-read arm also rejected the package for the same three material defects. No decision-quality gain over the natural no-Skill arm was demonstrated on this one synthetic case.",
+      "cleanup": "The exact owned Hermes session was deleted through the native CLI, with an empty exact-ID postcheck; the isolated workspace was removed.",
+      "limit": "Different prompt wording and a single case do not establish general equivalence or quantify model-cost effects."
+    }
   },
   "observed_replacement_context": {
     "archive_path": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/03/rollout-2026-07-03T20-12-56-019f27e5-7251-7cd1-85ca-5c7d190ffa80.jsonl",
