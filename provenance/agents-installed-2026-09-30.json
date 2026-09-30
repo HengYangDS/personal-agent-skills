@@ -7090,5 +7090,51 @@
     "new_vendor_source_changes": 0,
     "model_or_memory_changes": 0,
     "full_goal_complete": false
+  },
+  "full_current_native_recovery_2026_10_01": {
+    "observed_at_utc": "2026-09-30T22:02:55.358025+00:00",
+    "source_snapshot": "4a4ff58ffa1b14a6025bc23b65354b5208c4b877",
+    "library_snapshot_before_recovery_map": "c2cd0250f973e4721d65193e4e81dc66c3707830",
+    "current_library_map_head": "7a74abd2ea8589ae0d4d26e1eecfff25e6d9c1af",
+    "official_manager_version": "1.40.2",
+    "original_recovery_gap": "Existing deployment map recorded IDs/names/targets only; cloned metadata had 82 null local source refs and no selected Git revisions. One local source came from official npm, not the versioned personal source checkout.",
+    "repair": "Extend existing deployment-targets.json with per-package source data, exact Git selected revisions, npm version/integrity and the 0600 package mode exception. Shared restore instructions recorded once; no new manager/installer/ledger.",
+    "remote_clone_scope": "Actual source/library remote clones into caller-owned isolated HOME on the same Mac; no credentials, live DB or whole config copied",
+    "full_native_recovery": {
+      "package_ids": 98,
+      "local_maintenance_refs": 82,
+      "versioned_local_refs": 81,
+      "official_npm_source_refs": 1,
+      "git_selected_revisions": 16,
+      "complete_tracked_package_files": 781,
+      "native_agent_keys": 16,
+      "explicit_links": 356,
+      "native_integrity_check": "ok",
+      "primary_withdraw_restore": 3,
+      "Codex_native_selected_paths": 93,
+      "Hermes_native_full_reads": 78,
+      "Claude_native_SDK_user_catalog": 79
+    },
+    "native_custom_targets": "Existing JetBrains Codex ACP and Muse definitions restored via the documented custom_tools setting in the disposable DB only. Stock CLI owned all deployment/rebind effects; no direct source/revision database write.",
+    "upstream_version_review": "All 16 configured Git source revisions matched live native tracking refs; current published stable tags remain Archify v3.0.1, mac-computer-use v0.2.0 and OCR v1.12.11. Untagged publishers have exact same default heads. Archify main contains 29 later commits, not a new stable release. No mass upgrade.",
+    "preservation": "Live 98 Manager records, source refs/selections, all 356 actual links and all 781 tracked package file bytes/modes unchanged. Only recovery map changed. Four native Swift generated cache files changed concurrently; owner unproved, preserved and not called unchanged.",
+    "housekeeping": "Exact 2,483-file/78,926,438-byte fixture and 356 owned links removed after terminal process and active-path checks. Durable originals, no-prompt native operations, full file/mode records and negative traces retained.",
+    "limits": [
+      "Same physical host rehearsal, not offsite/cross-machine disaster recovery",
+      "Original active preset ID not reconstructed; replay uses explicit targets, not a transplanted live preset/database",
+      "Original UI/runtime settings, credentials, hook state and memory providers intentionally not copied",
+      "Selected Git refs recovered only while exact current resolution equals recorded revision; moved upstream must remain held, not force-updated",
+      "Native reader/catalog success is not model task benefit or already-running App/IDE reload"
+    ],
+    "evidence": {
+      "full_recovery": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/manager-full-current-recovery/full-current-recovery-acceptance.json",
+      "minimal_map_validation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/manager-full-current-recovery/minimal-recovery-map-final-validation.json",
+      "upstream_versions": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/manager-full-current-recovery/upstream-selected-version-review.json",
+      "published_map": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/manager-full-current-recovery/library-map-publication-final-acceptance.json",
+      "housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/manager-full-current-recovery/final-housekeeping-acceptance.json",
+      "cache_delta": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/manager-full-current-recovery/concurrent-native-cache-delta.json"
+    },
+    "full_goal_status": "active",
+    "full_goal_complete": false
   }
 }

@@ -212,6 +212,21 @@ The runtime itself has an inherited exception: `be9a74daeba71a16573b96c1b4589acd
 - [Native metadata update and rollback acceptance](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/hermes-native-source-license-review/minecraft-native-maintenance-acceptance.json)
 - [Exact preservation and housekeeping](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/hermes-native-source-license-review/final-preservation-and-housekeeping-acceptance.json)
 
+## Complete current native recovery rehearsal
+
+Fresh remote clones of the current source and library exposed a real recovery gap: 82 local maintenance references were null after native reindex; selected revisions for 16 Git-source packages live outside Git metadata; the one official npm-source package is not part of the versioned personal source checkout. The existing library `deployment-targets.json` now retains these source references, immutable selected revisions, exact npm version/integrity, destination-relative source paths and the one non-executable `0600` package exception. Common restore rules are recorded once. Native Manager remains the sole deployment owner; no second installer, catalog or lifecycle was created.
+
+Using official Manager 1.40.2 in an owned isolated HOME, the rehearsal restored all 98 package IDs, 82 local bindings (81 versioned + one exact official Hindsight npm 0.8.0), 16 Git selected revisions, 781 full package source files/modes and 356 explicit links across all 16 targets. Every Git rebind passed native dry-run with matching revision and unchanged content before no-force application. The two existing custom target definitions were entered into the documented native setting in the disposable DB only; no live/source/revision DB was copied or edited. Exact Codex, Claude and Hermes withdrawal/restore preserved siblings. Fresh installed native readers confirmed Codex's 93 selected full paths, Hermes's 78 complete entries and Claude SDK's 79 selected user commands without a model or foreground action.
+
+Independent publisher checks found no newer published stable version for the selected Git packages. Archify main is 29 commits ahead, but latest stable remains v3.0.1; unselected main is not an upgrade requirement. Live source bindings, all 98 records/356 links and 781 tracked file bytes/modes remain unchanged. Four generated Swift cache files changed concurrently without a proved owner; those native caches were preserved, not restored or falsely called unchanged.
+
+This is same-Mac source/deployment recovery, not offsite or cross-machine disaster recovery, original active-preset recovery, authenticated model/task benefit or running App/IDE reload. Credentials, native Agent settings, hooks and memory providers were not copied. A moved Git ref must remain unrecovered unless native supported recovery resolves the exact revision; no force update. The published map has full remote byte/blob/mode readback. After acceptance, the exact 2,483-file/78,926,438-byte fixture and 356 owned links were removed; durable source, operation and negative evidence remain.
+
+- [Full native source/deployment recovery](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/manager-full-current-recovery/full-current-recovery-acceptance.json)
+- [Minimal existing recovery map validation](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/manager-full-current-recovery/minimal-recovery-map-final-validation.json)
+- [Published recovery map readback](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/manager-full-current-recovery/library-map-publication-final-acceptance.json)
+- [Exact rehearsal housekeeping](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/manager-full-current-recovery/final-housekeeping-acceptance.json)
+
 ## Evidence
 
 - [orbstack linux consumer inventory](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/orbstack-linux-consumer-inventory-20261001.json)
