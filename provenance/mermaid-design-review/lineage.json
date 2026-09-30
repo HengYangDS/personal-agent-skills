@@ -31,7 +31,7 @@
     "prior_same_session_image_poc": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/mermaid-same-session-image-poc-2026-09-26/decision.md",
     "prior_one_turn_failure": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/mermaid-autonomous-architecture-cli-poc-2026-09-26/decision.md"
   },
-  "admission_status": "Versioned current source; Codex has bounded rendered-review evidence, Claude has a byte-verified projection but no current live task acceptance, and the Hermes projection is withdrawn after two incorrect rendered-image judgments. Autonomous publication-grade Mermaid design remains unaccepted.",
+  "admission_status": "Versioned current source; Codex has bounded rendered-review evidence, Claude has a byte-verified projection but no current live task acceptance, Hermes is withdrawn after incorrect rendered-image judgments, and OpenCode's naturally routed image task has not completed correctly within a bounded budget. Autonomous publication-grade Mermaid design remains unaccepted.",
   "limits": [
     "An exact same-name publisher ancestor was not established by bounded GitHub/Exa search; absence of a result is not authorship proof.",
     "The observed host package predates this capture; its first creation and intermediate revisions were not reconstructed.",
@@ -69,5 +69,12 @@
     "source_sha256_unchanged": "d762101feefa851b61fc8b5ffc57d5e570ba79a04b2b8ebfceef566ab588c176",
     "rollback": "Use Skills Manager native deploy dry-run and exact deploy to Hermes, then recheck source/link bytes, native skill_view, and a vision-capable real task. Do not restore a manual symlink.",
     "readmission_bar": "At least one fresh Hermes review of a correctly bound Mermaid source/render pair must load the Skill, inspect pixels, preserve exact edge targets and labels without a false semantic defect, give separate semantic and visual verdicts, and exit cleanly within a bounded budget; a single case remains bounded evidence, not general reliability."
+  },
+  "opencode_task_probe_2026_09_30": {
+    "evidence": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mermaid-opencode-trigger-poc-2026-09-30.json",
+    "consumer_visibility": "OpenCode's native catalog finds this Skill through its global Claude-compatible root, even without an explicit Manager link to OpenCode.",
+    "installed_source_sha256_unchanged": "d762101feefa851b61fc8b5ffc57d5e570ba79a04b2b8ebfceef566ab588c176",
+    "task_status": "hold: in the fair isolated pair the current description triggered the native Skill tool but the image-review task timed out; the description-only candidate did not trigger and returned a false arrow endpoint.",
+    "decision": "Reject the description-only change, retain the current source and Codex/Claude deployments, and do not call OpenCode rendered-image review accepted. The candidate was never deployed."
   }
 }
