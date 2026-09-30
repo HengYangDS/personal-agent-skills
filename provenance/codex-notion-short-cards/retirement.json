@@ -1,12 +1,12 @@
 {
   "schema_version": "personal-agent-skills-retirement-v1",
   "observed_at_utc": "2026-09-30T11:52:02Z",
-  "decision": "Retire only the four untracked Codex Notion short cards from active Skill discovery; do not install the official package or configure Notion automatically.",
+  "decision": "Retire four incomplete Codex Notion short cards and replace them with the corresponding unmodified full openai/skills packages under Skills Manager; deploy only to Codex.",
   "basis": "A byte-level comparison with openai/skills at the pinned commit found four 8-line local single-file cards versus 56-60-line publisher entries with supporting package resources. Codex MCP inventory has no Notion server, and the publisher entries instruct the agent to add Notion MCP and run OAuth login, which is outside this unattended change.",
   "publisher_repository": "https://github.com/openai/skills",
   "publisher_commit": "49f948faa9258a0c61caceaf225e179651397431",
-  "other_agents": "No Manager Notion deployment exists. This decision does not remove native/bundled skills from other agents or claim running sessions unloaded them.",
-  "rollback": "Use each embedded preimage_text and preimage_mode to restore the exact former Codex directory after a task-specific decision; do not call it the publisher original.",
+  "other_agents": "The four full packages are explicitly deployed only to Codex. No Notion MCP server, OAuth login, or external Notion write was configured or performed.",
+  "rollback": "The embedded preimage_text and mode can restore the former short cards if the full packages are intentionally withdrawn; never call those short cards publisher originals. Prefer native Manager undeploy/remove for the full packages.",
   "entries": [
     {
       "local_name": "notion-knowledge-capture",
@@ -68,5 +68,38 @@
   "retirement_status": "verified_removed_from_codex_user_skill_root",
   "retired_at_utc": "2026-09-30T11:52:30Z",
   "post_removal_entry_count": 91,
-  "post_removal_limits": "This checks filesystem discovery only. Existing running Agent sessions may still retain previously loaded instructions; no Notion account or connector was changed."
+  "post_removal_limits": "This checks filesystem discovery only. Existing running Agent sessions may still retain previously loaded instructions; no Notion account or connector was changed.",
+  "replacement": {
+    "status": "installed_and_codex_discovered",
+    "verified_at_utc": "2026-09-30T11:57:05Z",
+    "manager_cli": "skills-manager-cli 1.40.1",
+    "library": "$HOME/.local/share/skills-manager/library",
+    "publisher_selected_revision": "49f948faa9258a0c61caceaf225e179651397431",
+    "revision_evidence": "Live Manager SQLite source_revision for all four packages; source branch is main and updating requires an explicit Manager operation. External database revision is not recovered from a library Git clone.",
+    "package_parity": "Every installed path, Git blob, and executable bit matches the selected publisher commit.",
+    "codex_discovery": "Fresh codex debug prompt-input includes all four full package names and excludes the former two abbreviated aliases.",
+    "packages": [
+      {
+        "name": "notion-knowledge-capture",
+        "manager_id": "7754d731-8853-4846-bed7-5be52fbba44c",
+        "files": 18
+      },
+      {
+        "name": "notion-meeting-intelligence",
+        "manager_id": "eaae0cca-57ae-49a9-9a09-bf61396354ca",
+        "files": 19
+      },
+      {
+        "name": "notion-research-documentation",
+        "manager_id": "26b6aa3b-7a8b-4e21-ad65-bef317390aca",
+        "files": 23
+      },
+      {
+        "name": "notion-spec-to-implementation",
+        "manager_id": "2ac886a6-4438-45ba-bccc-b8029fb88c56",
+        "files": 19
+      }
+    ],
+    "functional_limit": "No Notion MCP is installed. Discovery and content fidelity are verified; real Notion read/write task success is not. Publisher instructions mention MCP setup and OAuth, but workstation policy forbids automatic credential setup or repeated prompts."
+  }
 }
