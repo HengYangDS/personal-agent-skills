@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-lineage-v1",
   "package": "mac-computer-use",
-  "observed_at_utc": "2026-09-30T09:08:32.777819+00:00",
+  "observed_at_utc": "2026-09-30T21:04:55.630739+00:00",
   "source_class": "Publisher Git tag package: 56 tracked source files and modes matched the v0.2.0 release at admission. Generated Swift build cache is not publisher source. Original intellectual authorship beyond the publisher repository is not inferred.",
   "publisher_original_proven": "Package correspondence to the recorded publisher tag is supported by the admission comparison; the tag is unsigned and does not independently prove authorship.",
   "publisher": {
@@ -19,10 +19,15 @@
     "source_type": "git",
     "source_ref": "https://github.com/To3akaRin/mac-computer-use.git",
     "manager_id": "47ffdcdc-ee41-420d-8891-1bc3b758f27c",
-    "library_package": "/Users/yheng/.local/share/skills-manager/library/mac-computer-use",
-    "library_git_head": "180b1ba950d94a244819c3dcb9cf3523ffffbce8",
+    "library_package": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/mac-computer-use",
+    "library_git_head": "c2cd0250f973e4721d65193e4e81dc66c3707830",
     "tracked_source_file_count": 56,
-    "entry_sha256": "b058058c3fed84f01124fb357a1fea3834b4086315d25a7122925fda820640ed"
+    "entry_sha256": "b058058c3fed84f01124fb357a1fea3834b4086315d25a7122925fda820640ed",
+    "observed_at_utc": "2026-09-30T21:04:55.630739+00:00",
+    "selected_official_commit": "f0351844eb43c2f211fd87a80d4d0d5e742a7b9c",
+    "active_root_resolution": "Actual Codex link resolved first, then original native Manager show accepted the same ID/source/deployment. No old-root alias.",
+    "full_official_source_file_count": 56,
+    "current_fidelity_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-current-official-source-acceptance-20261001.json"
   },
   "consumers": {
     "selected_manager_deployment": [
@@ -42,15 +47,22 @@
     "scope": "Current installed 56-line entrypoint and previously recorded acceptance boundary; this is not a fresh full-package security review or pointer-click acceptance."
   },
   "generated_build_cache": {
-    "path": "/Users/yheng/.local/share/skills-manager/library/mac-computer-use/.build",
-    "classification": "Ignored active Swift incremental build cache required for fast native launcher use, not publisher source or a duplicate Skill package.",
-    "size_kib_at_review": 142744,
-    "disposition": "Retain; launcher invokes swift build on every native run and deleting the cache would force recompilation. Do not include it in publisher file-fidelity claims."
+    "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/mac-computer-use/.build",
+    "classification": "Ignored active native Swift incremental build cache, not publisher source. Relocated stale output removed through original SwiftPM clean and rebuilt by original run.sh.",
+    "bytes_at_review": 131870465,
+    "regular_files_at_review": 398,
+    "previous_relocated_cache_files": 814,
+    "previous_relocated_cache_bytes": 249637118,
+    "net_bytes_reduced_from_relocated_cache": 117766653,
+    "disposition": "Retain the verified current-root incremental cache for the original launcher. Do not recreate the retired library path or count generated files as source.",
+    "native_maintenance_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-relocated-cache-native-acceptance-20261001.json"
   },
   "evidence": {
     "admission": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mac-computer-use-admission-2026-09-30/acceptance.json",
     "doctor": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mac-computer-use-doctor-2026-09-30.json",
-    "isolated_cdp": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mac-computer-use-cdp-isolated-2026-09-30.json"
+    "isolated_cdp": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mac-computer-use-cdp-isolated-2026-09-30.json",
+    "current_full_source": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-current-official-source-acceptance-20261001.json",
+    "current_native_launch_and_cache_maintenance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-relocated-cache-native-acceptance-20261001.json"
   },
   "limits": [
     "Release tag was unsigned.",
@@ -61,5 +73,44 @@
   "rollback": {
     "owner": "Skills Manager native undeploy or pinned Git source restoration; preserve publisher package and provenance.",
     "avoid": "Do not manually remove the Codex link, patch the vendor launcher, or treat generated build files as part of the 56-file publisher package."
+  },
+  "maintenance_snapshot_before_physical_library_relocation": {
+    "recorded_at_utc": "2026-09-30T09:08:32.777819+00:00",
+    "maintenance": {
+      "owner": "Skills Manager",
+      "source_type": "git",
+      "source_ref": "https://github.com/To3akaRin/mac-computer-use.git",
+      "manager_id": "47ffdcdc-ee41-420d-8891-1bc3b758f27c",
+      "library_package": "/Users/yheng/.local/share/skills-manager/library/mac-computer-use",
+      "library_git_head": "180b1ba950d94a244819c3dcb9cf3523ffffbce8",
+      "tracked_source_file_count": 56,
+      "entry_sha256": "b058058c3fed84f01124fb357a1fea3834b4086315d25a7122925fda820640ed"
+    },
+    "generated_build_cache": {
+      "path": "/Users/yheng/.local/share/skills-manager/library/mac-computer-use/.build",
+      "classification": "Ignored active Swift incremental build cache required for fast native launcher use, not publisher source or a duplicate Skill package.",
+      "size_kib_at_review": 142744,
+      "disposition": "Retain; launcher invokes swift build on every native run and deleting the cache would force recompilation. Do not include it in publisher file-fidelity claims."
+    },
+    "scope": "Historical installation snapshot retained. These absolute paths are not the current root."
+  },
+  "native_current_root_acceptance_2026_10_01": {
+    "observed_at_utc": "2026-09-30T21:04:55.630739+00:00",
+    "full_56_source_files_match_immutable_official_blobs_and_modes": true,
+    "native_original_launcher_from_codex_link": "success",
+    "permissions": {
+      "accessibility": true,
+      "screenRecording": true,
+      "architecture": "arm64",
+      "os": "Version 27.0 (Build 26A428)"
+    },
+    "old_root_stale_warnings_absent": true,
+    "new_Agent_model_task": false,
+    "foreground_actions_requested": 0,
+    "general_pointer_click_accepted": false,
+    "existing_cross_Agent_or_App_reload_accepted": false,
+    "current_manager_id_and_codex_selection_unchanged": true,
+    "source_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-current-official-source-acceptance-20261001.json",
+    "native_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-relocated-cache-native-acceptance-20261001.json"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-09-30T20:45:45.582397+00:00",
+  "observed_at_utc": "2026-09-30T21:04:55.630739+00:00",
   "facts": {
     "manager_packages": 98,
     "source_types": {
@@ -68,14 +68,21 @@
     "native_muse_physical_packages": 27,
     "native_muse_catalog_bundled_packages": 22,
     "central_file_count_boundary": {
-      "physical_regular_files": 1301,
+      "physical_regular_files": 1182,
       "tracked_package_source_files": 781,
-      "generated_regular_cache_files": 520,
-      "active_swift_build_cache_files": 517,
+      "generated_regular_cache_files": 401,
+      "active_swift_build_cache_files": 398,
       "existing_python_bytecode_files": 3,
       "generated_directory_symlinks": 1,
-      "interpretation": "Physical files are not publisher source counts. Active native build cache and prior-owner bytecode stay separately classified; they are not missing packages or new task residue.",
-      "current_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-final-central-preservation-20261001.json"
+      "interpretation": "Physical regular files include generated build/cache material. Complete source fidelity is the tracked package tree; current native cache is retained separately after exact original clean/rebuild.",
+      "current_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-cache-final-central-parity-20261001.json",
+      "previous_snapshot": {
+        "physical_regular_files": 1301,
+        "tracked_package_source_files": 781,
+        "generated_regular_cache_files": 520,
+        "current_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-final-central-preservation-20261001.json",
+        "scope": "Before current-root native Swift build-cache maintenance."
+      }
     }
   },
   "consumer_inventory": [
@@ -93,7 +100,7 @@
       "consumer": "Codex standalone CLI",
       "installation": "Homebrew Codex 0.159.2; /opt/homebrew/bin/codex",
       "root": "~/.codex/skills",
-      "acceptance": "Exact installed native Codex 0.159.2 performed a real read-only audit of the current published installed-Agent correction in the original Multica task-prepared environment. Matched baseline/candidate used identical input files, prompt and native model/provider; both completed without edits, MCP startup or authentication retries. The candidate naturally read complete code-review and evidence-auditor entries and found the actual Orca deployment-field ambiguity; direct baseline found it too. Candidate 93.708 s/20 calls versus baseline 65.469 s/14 calls: no unique quality/speed gain or general routing claim. Later real Multica dispatch/termination was exercised, but the model execution envelope failed before audit/token/Skill reads; platform task acceptance remains held separately.",
+      "acceptance": "Earlier exact installed native Codex 0.159.2 performed a real read-only audit of the current published installed-Agent correction in the original Multica task-prepared environment. Matched baseline/candidate used identical input files, prompt and native model/provider; both completed without edits, MCP startup or authentication retries. The candidate naturally read complete code-review and evidence-auditor entries and found the actual Orca deployment-field ambiguity; direct baseline found it too. Candidate 93.708 s/20 calls versus baseline 65.469 s/14 calls: no unique quality/speed gain or general routing claim. Later real Multica dispatch/termination was exercised, but the model execution envelope failed before audit/token/Skill reads; platform task acceptance remains held separately. Current no-model native diagnosis additionally proves the same-version Homebrew helper hangs before main despite full official archive-byte and notarized-signature parity. Existing App helper runs; no package corruption, current notarization failure, or model authentication cause is inferred.",
       "classification": "Native consumer; task acceptance remains scoped",
       "manager_target_refs": [
         "codex"
@@ -332,7 +339,7 @@
       "consumer": "Multica",
       "installation": "App/Homebrew CLI 0.6.0; exact native App daemon PID 67163; official commit ea94c7cd5bbce9c8e1f28c5fa049c47ee7651d02; native backend/frontend OCI digests at the same commit",
       "root": "Actual native desktop-127.0.0.1-8080 profile and local API workspace; seven macOS daemon runtimes, not container Agent engines",
-      "acceptance": "Original 0.6.0 live daemon discovery previously passed for seven local runtime engines, with Kimi Skill-only alias withdrawal/restoration and complete Archify import-size limits recorded. The later exact native platform audit created one private Codex test Agent and two owned issues using the unchanged native runtime/model/provider. Both runs reached completed, but neither performed its assigned audit or task-token API call. First model tools returned timed out negotiating with the code-mode host (110.549 s); the changed final envelope returned code-mode host is disabled (15.128 s). A no-model command/exec RPC passed but cannot establish the model tool route. Saved empty Agent MCP was merged with runtime servers; explicit disabled test-Agent entries removed that startup on the second run. Both own issues were deleted with exact 404 readback, test Agent archived, first generated marketplace cache removed (5,987 files / 110,366,467 bytes), and raw failure evidence retained. Same daemon and existing Claude assistant unchanged. Native dispatch/termination/cleanup are proved; audit, injected task-token API, complete natural Skill reads, A/B benefit, running App and all-agent acceptance remain held. No workspace imports or vendor patch.",
+      "acceptance": "Original 0.6.0 live daemon discovery previously passed for seven local runtime engines, with Kimi Skill-only alias withdrawal/restoration and complete Archify import-size limits recorded. The later exact native platform audit created one private Codex test Agent and two owned issues using the unchanged native runtime/model/provider. Both runs reached completed, but neither performed its assigned audit or task-token API call. First model tools returned timed out negotiating with the code-mode host (110.549 s); the changed final envelope returned code-mode host is disabled (15.128 s). A no-model command/exec RPC passed but cannot establish the model tool route. Saved empty Agent MCP was merged with runtime servers; explicit disabled test-Agent entries removed that startup on the second run. Both own issues were deleted with exact 404 readback, test Agent archived, first generated marketplace cache removed (5,987 files / 110,366,467 bytes), and raw failure evidence retained. Same daemon and existing Claude assistant unchanged. Native dispatch/termination/cleanup are proved; audit, injected task-token API, complete natural Skill reads, A/B benefit, running App and all-agent acceptance remain held. No workspace imports or vendor patch. Later no-model diagnosis narrows the first failure to the exact Homebrew helper launch before main, not missing Skill files. Existing same-version App helper success is a control, not a platform repair or executable replacement.",
       "manager_target_refs": []
     },
     {
@@ -854,7 +861,11 @@
     "native-task-owned-fixture-housekeeping-20261001": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-owned-fixture-housekeeping-20261001.json",
     "multica-actual-platform-task-negative": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-corrected-baseline-negative-acceptance-20261001.json",
     "multica-actual-platform-task-cleanup": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-platform-housekeeping-acceptance-20261001.json",
-    "native-platform-final-central-preservation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-final-central-preservation-20261001.json"
+    "native-platform-final-central-preservation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-final-central-preservation-20261001.json",
+    "mac-computer-use-current-root-original-source": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-current-official-source-acceptance-20261001.json",
+    "mac-computer-use-native-cache-clean-rebuild": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-relocated-cache-native-acceptance-20261001.json",
+    "codex-native-helper-launch-diagnosis": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-code-mode-host-diagnosis-20261001.json",
+    "current-central-full-source-cache-boundary": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-cache-final-central-parity-20261001.json"
   },
   "limits": [
     "No claim that all installed agents are task-accepted.",
@@ -886,12 +897,13 @@
     "Exact consumer rows are reconciled only to enumerated native installation/runtime roots; uninspected runtime contexts and blocked guest channels remain unverified.",
     "Original Multica helper and standalone Codex audit passed within their isolated scope. Actual platform dispatch and terminal closure now occurred, but two model execution envelopes failed before audit/token/Skill consumption. No valid A/B benefit, platform task or running App acceptance; frozen two-task batch stopped with hold.",
     "Exact Qoder/Muse engine/helper/plugin classifications and MCP declarations do not finish App/IDE task acceptance. Effective included plugin IDs, not root filename fallbacks, determine disabled state. MPS native Info.plist metadata remains unverified.",
-    "Multica 0.6.0 merges native runtime MCP servers into a saved empty Agent map. First actual task initialized these servers and generated marketplace caches despite individual plugin controls. Final explicit disabled entries and global plugins=false removed those startups for that test Agent, not a full model execution repair or host policy change."
+    "Multica 0.6.0 merges native runtime MCP servers into a saved empty Agent map. First actual task initialized these servers and generated marketplace caches despite individual plugin controls. Final explicit disabled entries and global plugins=false removed those startups for that test Agent, not a full model execution repair or host policy change.",
+    "Current Homebrew code-mode helper fully matches the official stable 0.159.2 asset and passes strict/notarized checks but still hangs before main; same-version App helper succeeds. The historical Intel 0.156 Gatekeeper issue and generic spctl non-App rejection do not establish this ARM64 cause. No model-task improvement or executable repair is claimed."
   ],
   "next_actions": [
     "Prioritize exact running native App/IDE tasks with an existing quiet authorized interface. Reuse prior auth/quota holds; do not retry unchanged failures or create fallbacks.",
     "For Orca, resolve a genuinely configured account/workspace/runtime home before any App task or deployment. The absent native state home is not fixed by copying Skills.",
-    "Hold the failed exact Multica/Codex model-tool and injected task-token audit. Resolve original code-mode host startup and runtime MCP merge before a newly bounded real task; do not retry the exhausted two-task batch or mistake direct command/exec RPC success for model-tool acceptance.",
+    "Keep exact Homebrew/Multica model-task audit held on the proved pre-main helper launch failure. Investigate an official distribution/native macOS recovery without weakening security or replacing the selected runtime with the App payload; no unchanged model retry, workaround daemon or vendor patch. Continue other exact consumer acceptance.",
     "Resolve Air/Xcode active configured engine ownership and Linux/Windows guest execution only through documented no-prompt paths, preserving disabled/stopped/foreign state.",
     "Maintain this existing installed-owner inventory and native recovery map; no new manager, parallel ledger or scheduler."
   ],
@@ -6911,5 +6923,43 @@
       "generated_cache_files": 520,
       "native_mac_build_cache_retained": true
     }
+  },
+  "mac_computer_use_current_root_2026_10_01": {
+    "observed_at_utc": "2026-09-30T21:04:55.630739+00:00",
+    "package_id": "47ffdcdc-ee41-420d-8891-1bc3b758f27c",
+    "current_central_package": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/mac-computer-use",
+    "codex_link": "/Users/yheng/.codex/skills/mac-computer-use",
+    "old_current_maintenance_path_was_absent": true,
+    "full_source_fidelity": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-current-official-source-acceptance-20261001.json",
+    "current_original_launcher_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-relocated-cache-native-acceptance-20261001.json",
+    "native_Doctor_pass": true,
+    "no_foreground_or_pointer_claim": true,
+    "native_generated_cache_maintenance": {
+      "owner": "Original SwiftPM clean and publisher run.sh",
+      "old_relocated_files": 814,
+      "old_relocated_bytes": 249637118,
+      "current_files": 398,
+      "current_bytes": 131870465,
+      "old_root_warning_absent": true
+    },
+    "selected_deployment_and_manager_id_unchanged": true,
+    "full_goal_complete": false
+  },
+  "native_codex_helper_launch_health_2026_10_01": {
+    "observed_at_utc": "2026-09-30T21:04:55.630739+00:00",
+    "diagnosis": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-code-mode-host-diagnosis-20261001.json",
+    "official_current_release": "0.159.2",
+    "exact_homebrew_distribution_bytes_match_release": true,
+    "native_signature_and_notarized_requirement_pass": true,
+    "exact_homebrew_helper_pre_main_launch_hangs": true,
+    "existing_App_same_version_helper_help_pass": true,
+    "same_CodeDirectory_CDHash_different_signed_distribution_bytes": true,
+    "related_Intel_0_156_issue": "https://github.com/openai/codex/issues/47521",
+    "related_issue_not_current_ARM64_cause_proof": true,
+    "deeper_macos_launch_policy_cause_proved": false,
+    "new_model_tasks": 0,
+    "runtime_model_credential_or_security_modifications": 0,
+    "decision": "Current Homebrew/Multica model execution stays held. Use exact installed-version protocol; no App helper overwrite, quarantine removal, identical-byte reinstall or workaround host daemon.",
+    "full_goal_complete": false
   }
 }
