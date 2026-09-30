@@ -1,12 +1,12 @@
 {
-  "observed_at_utc": "2026-09-30T15:05:57.195235+00:00",
+  "observed_at_utc": "2026-09-30T15:24:35.374324+00:00",
   "facts": {
-    "manager_packages": 92,
+    "manager_packages": 94,
     "source_types": {
       "local": 78,
-      "git": 14
+      "git": 16
     },
-    "explicit_deployments": 309,
+    "explicit_deployments": 341,
     "explicit_agent_keys": [
       "claude_code",
       "codex",
@@ -36,24 +36,24 @@
       "Concurrent i-have-adhd 16 deployments preserved, not evaluated here"
     ],
     "explicit_counts": {
-      "claude_code": 76,
-      "codex": 91,
-      "cursor": 7,
-      "gemini_cli": 7,
-      "github_copilot": 7,
-      "hermes": 75,
-      "jetbrains_codex": 4,
-      "junie": 4,
-      "kimi": 7,
-      "muse_code": 4,
-      "omp_agent": 4,
-      "opencode": 7,
-      "qoder": 4,
-      "qwen_code": 4,
-      "trae_cn": 4,
-      "workbuddy": 4
+      "claude_code": 78,
+      "codex": 93,
+      "cursor": 9,
+      "gemini_cli": 9,
+      "github_copilot": 9,
+      "hermes": 77,
+      "jetbrains_codex": 6,
+      "junie": 6,
+      "kimi": 9,
+      "muse_code": 6,
+      "omp_agent": 6,
+      "opencode": 9,
+      "qoder": 6,
+      "qwen_code": 6,
+      "trae_cn": 6,
+      "workbuddy": 6
     },
-    "count_boundary": "92 packages / 309 explicit links includes one concurrently introduced source and 16 deployments. Original 91 packages and 290 links plus 3 owned Trae links are byte/identity verified in this batch."
+    "count_boundary": "Migration snapshot 92 packages / 309 links accepted. Foreign source arrivals/deployments preserved and counted, not evaluated or owned here."
   },
   "consumer_inventory": [
     {
@@ -117,7 +117,7 @@
       "installation": "Official existing release 0.9.6",
       "root": "Native settings skills[] references exact Manager packages",
       "manager_links": 0,
-      "acceptance": "Broken kernel interpreter repaired with native uv same-ABI metadata rebind; 6,321 dependency files unchanged. Fresh native 15-Skill catalog, explicit no-tool local task and single-ipython full-Skill-read task passed. A broader domain task loaded full Skill and references but timed out; natural task convergence/benefit remains unaccepted."
+      "acceptance": "Broken kernel interpreter repaired with native uv same-ABI metadata rebind; 6,321 dependency files unchanged. Fresh native 15-Skill catalog, explicit no-tool local task and single-ipython full-Skill-read task passed. A broader domain task loaded full Skill and references but timed out; natural task convergence/benefit remains unaccepted. Current native catalog also verified after central physical-directory migration."
     },
     {
       "consumer": "WorkBuddy App and embedded CodeBuddy CLI",
@@ -138,7 +138,7 @@
       "installation": "ACP 1.1.4 with Codex 0.144.6 payload",
       "root": "~/Library/Application Support/JetBrains/Codex/skills",
       "manager_links": 4,
-      "acceptance": "Native app-server skills/list: 3 selected enabled user + 5 original system, no errors. No model/IDE task."
+      "acceptance": "Native app-server skills/list: 3 selected enabled user + 5 original system, no errors. No model/IDE task. Fresh forceReload at /Users/yheng passed after migration; 99 discoverable entries include workspace-compatible roots, not 99 explicitly projected or task-admitted Skills."
     },
     {
       "consumer": "Muse Code CLI",
@@ -152,7 +152,7 @@
       "installation": "JetBrains plugin 7.1.6; cached CLI 7.5.15",
       "root": "Native ~/.config/kilo/kilo.jsonc skills.paths",
       "manager_links": 0,
-      "acceptance": "Isolated overlay and actual native CLI list point to all 3 central packages. 76 physically discoverable entries, not an access filter; IDE/model held."
+      "acceptance": "Isolated overlay and actual native CLI list point to all 3 central packages. 76 physically discoverable entries, not an access filter; IDE/model held. Current native catalog also verified after central physical-directory migration."
     },
     {
       "consumer": "Kimi Code CLI",
@@ -324,7 +324,16 @@
     "goose-domain-native-task-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/goose-domain-native-task-2026-09-30.json",
     "additional-consumer-risk-inventory-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/additional-consumer-risk-inventory-2026-09-30.json",
     "concurrent-library-owner-boundary-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/concurrent-library-owner-boundary-2026-09-30.json",
-    "manager-default-library-bind-2026-09-30/host-rollback-acceptance.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/host-rollback-acceptance.json"
+    "manager-default-library-bind-2026-09-30/host-rollback-acceptance.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/host-rollback-acceptance.json",
+    "manager-default-library-bind-2026-09-30/canonical-default-retained-state-poc.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/canonical-default-retained-state-poc.json",
+    "manager-default-library-bind-2026-09-30/canonical-unified-default-explicit-poc.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/canonical-unified-default-explicit-poc.json",
+    "manager-default-library-bind-2026-09-30/canonical-host-acceptance.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/canonical-host-acceptance.json",
+    "manager-default-library-bind-2026-09-30/canonical-kilo-native-discovery.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/canonical-kilo-native-discovery.json",
+    "manager-default-library-bind-2026-09-30/canonical-prime-native-discovery.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/canonical-prime-native-discovery.json",
+    "manager-default-library-bind-2026-09-30/canonical-codex-native-discovery.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/canonical-codex-native-discovery.json",
+    "manager-default-library-bind-2026-09-30/official-cli-1.40.2-installed-acceptance.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/official-cli-1.40.2-installed-acceptance.json",
+    "manager-default-library-bind-2026-09-30/canonical-final-acceptance.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/canonical-final-acceptance.json",
+    "manager-default-library-bind-2026-09-30/concurrent-old-path-recreation.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/concurrent-old-path-recreation.json"
   },
   "limits": [
     "No claim that all installed agents are task-accepted.",
@@ -332,13 +341,14 @@
     "A narrow selected deployment is not permission filtering in compatibility readers.",
     "Prime current 0.9.6 runtime now works; official stable manifest offers 0.9.8, not yet upgraded in this repair batch.",
     "Two vendor packages have strict YAML parser warnings (WorkBuddy cloud-service, Muse threejs). Vendor bytes preserved; warning does not prove native loader failure.",
-    "Central default remains a separate empty library; do not use the rejected symlink binding.",
     "Shared library changed concurrently. i-have-adhd source and 16 deployments preserved, but its admission/risk is not part of this task.",
-    "The developer-only Goose probe lacked native Skills extension and timed out; native integration evidence remains the earlier skills-extension receipt."
+    "The developer-only Goose probe lacked native Skills extension and timed out; native integration evidence remains the earlier skills-extension receipt.",
+    "Native default library accepted; running UI sessions and all-consumer natural task benefit remain unverified.",
+    "Another writer recreated a partial old library root after cutover; it is foreign/unknown state, not the canonical default. Preserved pending owner closure, not claimed cleaned."
   ],
   "next_actions": [
     "Maintain one writer per Skills Manager state change; resolve concurrent sources/targets before any relocation.",
-    "Run native canonical default-library relocation only in isolation, with repeated retained-state reindex/source/deployment checks before host cutover.",
+    "Keep native default/canonical-explicit state parity through future source updates; no old path alias, second library or custom wrapper.",
     "Accept actual App/IDE tasks only through native quiet authorized interfaces; no foreground takeover or repeated login.",
     "Measure natural Skill invocation and result quality before changing full-package triggers or adding redundant links."
   ],
@@ -420,10 +430,34 @@
     "receipt_sha256": "ac531b7c40b1b1a1c78e85bd8091300e15bcd0153337041a580fcdb13db23a89"
   },
   "manager_default_boundary": {
-    "decision": "Expected-child symlink default binding rejected after retained-state reindex lost metadata associations. Exact SQLite preimage restored; three fresh explicit lists matched original state.",
-    "current_config": "Absent, native default remains empty",
-    "owner": "Existing populated external DB and physical library remain authoritative under explicit --skills-root",
-    "evidence": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/host-rollback-acceptance.json",
-    "next": "A later single-writer native canonical relocation PoC must preserve all sources/revisions/IDs/targets through repeated fresh starts; no alias patch or custom wrapper."
-  }
+    "decision": "Accepted canonical physical library relocation after isolated repeated starts and exact rollback. Native default and canonical explicit commands share the same retained DB.",
+    "native_cli": "1.40.2 official signed stable standalone release; one PATH entry",
+    "native_config": "/Users/yheng/Library/Application Support/skills-manager/repo-config.json",
+    "base_dir": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f",
+    "physical_library": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+    "state_namespace_alias": "/Users/yheng/.skills-manager/external/skills-f329e13aba",
+    "package_ids_refs_revisions_modes_and_309_links_preserved": true,
+    "evidence": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/canonical-host-acceptance.json",
+    "limits": "Current native Codex, JetBrains Codex, Prime, Kilo and Goose discovery verified; already-running Desktop/IDE sessions and natural task benefit are separate.",
+    "old_library_path_absent_at_cutover": true,
+    "old_path_recreated_foreign_hold": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/concurrent-old-path-recreation.json"
+  },
+  "concurrent_source_arrivals_after_cutover": [
+    {
+      "id": "36f8c297-51ff-4e0b-84a7-f443dbacdfff",
+      "name": "open-code-review-delegate",
+      "source_type": "git",
+      "source_ref": "https://github.com/alibaba/open-code-review/tree/v1.12.11/plugins/open-code-review/skills/open-code-review-delegate",
+      "source_revision": "a758d9cbfb689937c7857ad64b2dd66adb58c0c2",
+      "admission": "outside this task; retained untouched"
+    },
+    {
+      "id": "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
+      "name": "open-code-review",
+      "source_type": "git",
+      "source_ref": "https://github.com/alibaba/open-code-review/tree/v1.12.11/plugins/open-code-review/skills/open-code-review",
+      "source_revision": "a758d9cbfb689937c7857ad64b2dd66adb58c0c2",
+      "admission": "outside this task; retained untouched"
+    }
+  ]
 }
