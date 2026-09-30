@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-09-30T18:59:29.041765+00:00",
+  "observed_at_utc": "2026-09-30T19:25:56.650713+00:00",
   "facts": {
     "manager_packages": 98,
     "source_types": {
@@ -54,7 +54,7 @@
       "trae_cn": 7,
       "workbuddy": 7
     },
-    "count_boundary": "98 central complete packages and 356 explicit Manager links across 16 keys. Three derived native GitLab exports and four unique known Hindsight native projections are separate. Discovery count is not task acceptance.",
+    "count_boundary": "98 central complete packages and 356 unique explicit Manager links across 16 native target keys. Consumer rows reference existing keys/reader roots; they have no additive link count. Native exports and unique Hindsight projections remain separate.",
     "native_manager_detection_entries": 56,
     "native_gitlab_export_packages": 3,
     "native_export_files": 12,
@@ -62,502 +62,602 @@
     "codex_physical_user_packages": 0,
     "source_type_boundary": "82 local-source records include official npm-source Hindsight and captured/adapted versioned packages; local installation type does not establish original authorship.",
     "consumer_classification_rows": 67,
-    "consumer_count_boundary": "Classification rows include exact CLI/App/SDK/IDE/native packs, tools, disabled and unconfigured consumers, cache payloads and guest substrate; not independent task-accepted Agent count."
+    "consumer_count_boundary": "Classification rows include exact CLI/App/SDK/IDE/native packs, tools, disabled and unconfigured consumers, cache payloads and guest substrate; not independent task-accepted Agent count.",
+    "consumer_deployment_reference_boundary": "manager_target_refs identifies the existing deployment key/root, not a unique per-consumer deployment. native_reader_reference describes inherited or isolated discovery. facts.explicit_counts plus native Manager deployed_to and exact links remain the unique deployment accounting."
   },
   "consumer_inventory": [
     {
       "consumer": "Codex Desktop packaged runtime",
       "installation": "Homebrew ChatGPT/Codex App 26.928.21956; exact App-packaged Codex 0.159.2 executable, distinct from standalone CLI",
       "root": "~/.codex/skills",
-      "manager_links": 93,
-      "acceptance": "93 central user links resolve; no physical user package. Exact App packaged native catalog reads 177 entries, no errors/warnings. One fresh explicit OCR delegate same-input matched task read the full 8,239-byte central entry, ran native preview/rules and found all 3 defects with no file/mode/set changes; direct baseline also found all 3. No unique quality/speed or normal natural-router/visible-session reload claim."
+      "acceptance": "93 central user links resolve; no physical user package. Exact App packaged native catalog reads 177 entries, no errors/warnings. One fresh explicit OCR delegate same-input matched task read the full 8,239-byte central entry, ran native preview/rules and found all 3 defects with no file/mode/set changes; direct baseline also found all 3. No unique quality/speed or normal natural-router/visible-session reload claim.",
+      "manager_target_refs": [
+        "codex"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "Codex standalone CLI",
       "installation": "Homebrew Codex 0.159.2; /opt/homebrew/bin/codex",
       "root": "~/.codex/skills",
-      "manager_links": 93,
-      "acceptance": "Existing native user catalog/deployment retained. Same version is not the App executable identity. The separate App OCR delegate comparison does not accept this CLI task or natural route; no CLI prompt sent in this batch.",
-      "classification": "Native consumer; task acceptance remains scoped"
+      "acceptance": "Exact installed native Codex 0.159.2 performed a real read-only audit of the current published installed-Agent correction in the original Multica task-prepared environment. Matched baseline/candidate used identical input files, prompt and native model/provider; both completed without edits, MCP startup or authentication retries. The candidate naturally read complete code-review and evidence-auditor entries and found the actual Orca deployment-field ambiguity; direct baseline found it too. Candidate 93.708 s/20 calls versus baseline 65.469 s/14 calls: no unique quality/speed gain or general routing claim. Running Multica platform dispatch/App task remains unverified.",
+      "classification": "Native consumer; task acceptance remains scoped",
+      "manager_target_refs": [
+        "codex"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "Claude Code CLI",
       "installation": "Homebrew claude-code@latest 2.1.285",
       "root": "~/.claude/skills",
-      "manager_links": 79,
-      "acceptance": "Prior native listing; current authenticated task held, no repeated login or quota probes."
+      "acceptance": "Prior native listing; current authenticated task held, no repeated login or quota probes.",
+      "manager_target_refs": [
+        "claude_code"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "Hermes CLI",
       "installation": "Official existing shim ~/.local/bin/hermes",
       "root": "~/.hermes/skills plus native hub/bundled roots",
-      "manager_links": 78,
-      "acceptance": "Fresh exact live native index and Dashboard lookup read all 78 selected central complete entries; 139 previously enabled names are unchanged. Native config repair fixes the Dashboard link-walk failure without vendor code, model, credential or deployment edits. Existing task receipts keep their original scope; no new model or memory-provider claim. All 51 native physical packages now match official immutable Hermes distribution package trees, not local-original guesses. Four packages had 17 supporting-file formatting/spelling changes; complete originals restored through the installed native helper with rollback and 109 matched deterministic tests. Three historical package commits lack a root LICENSE; existing native installations retained and new redistribution held pending source-specific license basis."
+      "acceptance": "Fresh exact live native index and Dashboard lookup read all 78 selected central complete entries; 139 previously enabled names are unchanged. Native config repair fixes the Dashboard link-walk failure without vendor code, model, credential or deployment edits. Existing task receipts keep their original scope; no new model or memory-provider claim. All 51 native physical packages now match official immutable Hermes distribution package trees, not local-original guesses. Four packages had 17 supporting-file formatting/spelling changes; complete originals restored through the installed native helper with rollback and 109 matched deterministic tests. Three historical package commits lack a root LICENSE; existing native installations retained and new redistribution held pending source-specific license basis.",
+      "manager_target_refs": [
+        "hermes"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "OpenCode CLI",
       "installation": "npm opencode-ai 1.18.33",
       "root": "~/.config/opencode/skills plus compatibility roots",
-      "manager_links": 10,
-      "acceptance": "Prior native allow/deny task test. Permissions, discovery and task behavior are separate."
+      "acceptance": "Prior native allow/deny task test. Permissions, discovery and task behavior are separate.",
+      "manager_target_refs": [
+        "opencode"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "Cursor IDE",
       "installation": "/Applications/Cursor.app 3.22.12",
       "root": "~/.cursor/skills plus Claude/Codex compatibility",
-      "manager_links": 10,
-      "acceptance": "Existing links preserved. Additional actual IDE Agent Worker now separately listed and original native reader tested offline; active UI/model task and actual third-party import selection remain unverified."
+      "acceptance": "Existing links preserved. Additional actual IDE Agent Worker now separately listed and original native reader tested offline; active UI/model task and actual third-party import selection remain unverified.",
+      "manager_target_refs": [
+        "cursor"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "Qwen Code",
       "installation": "Homebrew qwen-code 0.24.6",
       "root": "~/.qwen/skills",
-      "manager_links": 7,
-      "acceptance": "Fresh original SkillManager reads 25 unique entries: 18 bundled + 7 user, not the stale 3-user count. All seven selected full bodies resolve to the central entrypoints and match exactly; no parse/discovery errors, no watchers or model startup. ADHD manual-only flag retained. Authenticated task and natural triggering remain unverified."
+      "acceptance": "Fresh original SkillManager reads 25 unique entries: 18 bundled + 7 user, not the stale 3-user count. All seven selected full bodies resolve to the central entrypoints and match exactly; no parse/discovery errors, no watchers or model startup. ADHD manual-only flag retained. Authenticated task and natural triggering remain unverified.",
+      "manager_target_refs": [
+        "qwen_code"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "OMP",
       "installation": "Homebrew omp 18.4.4",
       "root": "~/.omp/agent/skills",
-      "manager_links": 7,
-      "acceptance": "Fresh exact 18.4.4 native RPC get_available_commands reports all seven selected skill commands. Original binary runs offline against an isolated credential-free keyless model fixture, no session/extensions/LSP/UI/model prompt. This corrects the stale 3-Skill catalog claim, not live-profile model selection, full-content invocation or natural triggering acceptance."
+      "acceptance": "Fresh exact 18.4.4 native RPC get_available_commands reports all seven selected skill commands. Original binary runs offline against an isolated credential-free keyless model fixture, no session/extensions/LSP/UI/model prompt. This corrects the stale 3-Skill catalog claim, not live-profile model selection, full-content invocation or natural triggering acceptance.",
+      "manager_target_refs": [
+        "omp_agent"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "Junie CLI",
       "installation": "Official shim; 26.9.22 (3419.7)",
       "root": "~/.junie/skills",
-      "manager_links": 7,
-      "acceptance": "Native loader contract and links. Earlier authorization error despite exit 0; model task held."
+      "acceptance": "Native loader contract and links. Earlier authorization error despite exit 0; model task held.",
+      "manager_target_refs": [
+        "junie"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "Prime Agent",
       "installation": "Official existing release 0.9.6",
       "root": "Native settings skills[] references exact Manager packages",
-      "manager_links": 0,
-      "acceptance": "Broken kernel interpreter repaired with native uv same-ABI metadata rebind; 6,321 dependency files unchanged. Fresh native 15-Skill catalog, explicit no-tool local task and single-ipython full-Skill-read task passed. A broader domain task loaded full Skill and references but timed out; natural task convergence/benefit remains unaccepted. Current native catalog also verified after central physical-directory migration."
+      "acceptance": "Broken kernel interpreter repaired with native uv same-ABI metadata rebind; 6,321 dependency files unchanged. Fresh native 15-Skill catalog, explicit no-tool local task and single-ipython full-Skill-read task passed. A broader domain task loaded full Skill and references but timed out; natural task convergence/benefit remains unaccepted. Current native catalog also verified after central physical-directory migration.",
+      "manager_target_refs": []
     },
     {
       "consumer": "WorkBuddy Desktop App",
       "installation": "/Applications/WorkBuddy.app 5.6.2",
       "root": "~/.workbuddy/skills; project .codebuddy/skills",
-      "manager_links": 7,
-      "acceptance": "Current installed App and native Skill-root contract preserved. Exact embedded CLI is a separate consumer below. Running App task, UI reload and natural trigger remain unverified."
+      "acceptance": "Current installed App and native Skill-root contract preserved. Exact embedded CLI is a separate consumer below. Running App task, UI reload and natural trigger remain unverified.",
+      "manager_target_refs": [
+        "workbuddy"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "WorkBuddy embedded CodeBuddy CLI",
       "installation": "/Applications/WorkBuddy.app/Contents/Resources/app.asar.unpacked/cli/bin/codebuddy; App 5.6.2",
       "root": "~/.workbuddy/skills; native project .codebuddy/skills",
-      "manager_links": 7,
       "acceptance": "Prior original CLI /skills returned authentication required. Executable metadata is currently verified; no unchanged authentication retry, new login, model override or separate installation.",
-      "classification": "Native consumer; task acceptance remains scoped"
+      "classification": "Native consumer; task acceptance remains scoped",
+      "manager_target_refs": [
+        "workbuddy"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "Qoder IDE",
       "installation": "/Applications/Qoder IDE.app 1.32.2",
       "root": "~/.qoder/skills",
-      "manager_links": 7,
-      "acceptance": "Complete files and official IDE path checked. No restart or foreground UI; loaded state/task held."
+      "acceptance": "Complete files and official IDE path checked. No restart or foreground UI; loaded state/task held.",
+      "manager_target_refs": [
+        "qoder"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "JetBrains Codex ACP",
       "installation": "ACP 1.1.4 with Codex 0.144.6 payload",
       "root": "~/Library/Application Support/JetBrains/Codex/skills",
-      "manager_links": 7,
-      "acceptance": "Native app-server skills/list: 3 selected enabled user + 5 original system, no errors. No model/IDE task. Fresh forceReload at /Users/yheng passed after migration; 99 discoverable entries include workspace-compatible roots, not 99 explicitly projected or task-admitted Skills."
+      "acceptance": "Native app-server skills/list: 3 selected enabled user + 5 original system, no errors. No model/IDE task. Fresh forceReload at /Users/yheng passed after migration; 99 discoverable entries include workspace-compatible roots, not 99 explicitly projected or task-admitted Skills.",
+      "manager_target_refs": [
+        "jetbrains_codex"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "Muse Code CLI",
       "installation": "Homebrew muse-code 1.4.1-R4503.1",
       "root": "~/.config/muse/skills",
-      "manager_links": 7,
-      "acceptance": "Fresh native all-source catalog has 116 entries and finds all seven current selected central packages, not the stale three. ADHD is user-invocable-only. Compatibility and vendor entries remain separate; model task/natural triggering unverified."
+      "acceptance": "Fresh native all-source catalog has 116 entries and finds all seven current selected central packages, not the stale three. ADHD is user-invocable-only. Compatibility and vendor entries remain separate; model task/natural triggering unverified.",
+      "manager_target_refs": [
+        "muse_code"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "DataSpell Kilo Code",
       "installation": "JetBrains plugin 7.1.6; cached CLI 7.5.15",
       "root": "Native ~/.config/kilo/kilo.jsonc skills.paths",
-      "manager_links": 0,
-      "acceptance": "Isolated overlay and actual native CLI list point to all 3 central packages. 76 physically discoverable entries, not an access filter; IDE/model held. Current native catalog also verified after central physical-directory migration."
+      "acceptance": "Isolated overlay and actual native CLI list point to all 3 central packages. 76 physically discoverable entries, not an access filter; IDE/model held. Current native catalog also verified after central physical-directory migration.",
+      "manager_target_refs": []
     },
     {
       "consumer": "Kimi Code CLI",
       "installation": "Homebrew kimi-code 2.1.1",
       "root": "~/.kimi-code/skills",
-      "manager_links": 10,
-      "acceptance": "Existing links retained; current model authentication/task not accepted. Additional live Multica reader used obsolete ~/.kimi/skills while native Kimi Code reads ~/.kimi-code/skills. An exact Skill-only alias now serves both without copying credentials/config or packages; native discovery increased from 1 to 9 and exact withdrawal/restoration passed. Full ten central packages retained; Archify import limit is explicit."
+      "acceptance": "Existing links retained; current model authentication/task not accepted. Additional live Multica reader used obsolete ~/.kimi/skills while native Kimi Code reads ~/.kimi-code/skills. An exact Skill-only alias now serves both without copying credentials/config or packages; native discovery increased from 1 to 9 and exact withdrawal/restoration passed. Full ten central packages retained; Archify import limit is explicit.",
+      "manager_target_refs": [
+        "kimi"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "JetBrains cached Cursor Agent",
       "installation": "Actual cursor-agent payload 2026.03.30, not in PATH",
       "root": "Exact cached loader reads ~/.cursor/skills and ~/.agents/skills; optional compatibility reads ~/.claude/skills and ~/.codex/skills.",
-      "manager_links": 0,
-      "acceptance": "Executable help and installed loader source verified. Native status printed Starting login process and Not logged in, then failed to exit by the 12-second caller deadline; exact process terminated. No separate login command, credential read or repeated attempt. Authenticated Agent/IDE task held."
+      "acceptance": "Executable help and installed loader source verified. Native status printed Starting login process and Not logged in, then failed to exit by the 12-second caller deadline; exact process terminated. No separate login command, credential read or repeated attempt. Authenticated Agent/IDE task held.",
+      "manager_target_refs": [],
+      "native_reader_reference": {
+        "existing_manager_target_key": "cursor",
+        "execution_context": "Cache-owned native parser references existing root; task held."
+      }
     },
     {
       "consumer": "PyCharm JetBrains AI Assistant",
       "installation": "PyCharm 2026.2 user plugin com.intellij.ml.llm 262.10315.187, not disabled",
       "root": "Native AI Assistant Skill caches and configured ACP engines",
-      "manager_links": 0,
       "acceptance": "Current exact plugin descriptor and enabled selection confirmed. Native python-tools/code-search/jupyter remain publisher-owned. Running IDE task and full user-Skill routing unverified.",
-      "classification": "Native consumer; task acceptance remains scoped"
+      "classification": "Native consumer; task acceptance remains scoped",
+      "manager_target_refs": []
     },
     {
       "consumer": "PyCharm Junie IDE",
       "installation": "PyCharm 2026.2 plugin org.jetbrains.junie 262.2144.120, not disabled",
       "root": "Native Junie IDE profile; separate from Junie CLI",
-      "manager_links": 0,
       "acceptance": "Current descriptor/selection confirmed; not inherited task acceptance from standalone Junie CLI. No IDE launch or account probe.",
-      "classification": "Native consumer; task acceptance remains scoped"
+      "classification": "Native consumer; task acceptance remains scoped",
+      "manager_target_refs": []
     },
     {
       "consumer": "DataSpell Junie IDE",
       "installation": "DataSpell 2026.1 plugin org.jetbrains.junie 261.1218.182, not disabled",
       "root": "Native DataSpell Junie profile",
-      "manager_links": 0,
       "acceptance": "Current descriptor/selection confirmed. No authenticated IDE task, full package invocation or natural routing claim.",
-      "classification": "Native consumer; task acceptance remains scoped"
+      "classification": "Native consumer; task acceptance remains scoped",
+      "manager_target_refs": []
     },
     {
       "consumer": "Air App",
       "installation": "~/Applications/Air.app 262.834.50",
       "root": "Native Air .codex/skills and .junie/skills links point to selected roots; original Claude collector reads source filesystem ~/.claude; Gemini adapter includes native skills/commands resources",
-      "manager_links": 0,
-      "acceptance": "Existing two aliases checked. Four installed native engine adapters (Codex, Claude, Gemini, Junie) are separately distinguished from installed engine binaries and active sessions. Air-local Claude/Gemini roots are absent, while exact host-runtime resolution remains unverified; do not invent folders or assume CLI inheritance. No current Air task acceptance."
+      "acceptance": "Existing two aliases checked. Four installed native engine adapters (Codex, Claude, Gemini, Junie) are separately distinguished from installed engine binaries and active sessions. Air-local Claude/Gemini roots are absent, while exact host-runtime resolution remains unverified; do not invent folders or assume CLI inheritance. No current Air task acceptance.",
+      "manager_target_refs": [],
+      "native_reader_reference": {
+        "existing_manager_target_keys": [
+          "codex",
+          "junie"
+        ],
+        "execution_context": "Existing Air-native aliases preserved; active configured engine and task not proven."
+      }
     },
     {
       "consumer": "Claude Desktop/Cowork",
       "installation": "Claude App 2.16120.0; actual separate Claude-3p packaged host runtime 2.1.284 and VM payload 2.1.280",
       "root": "Native local-agent-mode-sessions/skills-plugin",
-      "manager_links": 0,
-      "acceptance": "App 2.16120.0 and session-native publisher bundles remain separately owned. Host and VM native executables are independently enumerated below; no Claude CLI global-root inheritance, UI/session task or hot-reload claim."
+      "acceptance": "App 2.16120.0 and session-native publisher bundles remain separately owned. Host and VM native executables are independently enumerated below; no Claude CLI global-root inheritance, UI/session task or hot-reload claim.",
+      "manager_target_refs": []
     },
     {
       "consumer": "Claude Desktop/Cowork host runtime",
       "installation": "~/Library/Application Support/Claude-3p/claude-code/2.1.284/claude.app/Contents/MacOS/claude",
       "root": "Native selected Claude account/session home",
-      "manager_links": 0,
       "acceptance": "Exact host executable metadata currently rechecked; native Skill-root selection depends on the App account/session. Global Claude Code links are not proof of this host runtime task. No account state read or changed.",
-      "classification": "Native consumer; task acceptance remains scoped"
+      "classification": "Native consumer; task acceptance remains scoped",
+      "manager_target_refs": []
     },
     {
       "consumer": "Claude Desktop/Cowork guest runtime payload",
       "installation": "~/Library/Application Support/Claude-3p/claude-code-vm/2.1.280/claude",
       "root": "Desktop-managed VM/session context, not Parallels CI VM",
-      "manager_links": 0,
       "acceptance": "Exact vendor VM payload metadata rechecked on the host. Payload existence does not establish guest mount/HOME, user Skill availability or running Cowork task.",
-      "classification": "Native consumer; task acceptance remains scoped"
+      "classification": "Native consumer; task acceptance remains scoped",
+      "manager_target_refs": []
     },
     {
       "consumer": "Hermes Desktop",
       "installation": "Installed runtime App 0.17.6; Homebrew cask labels a different Hermes-Setup bootstrap package, not the runtime version.",
       "root": "Native local connection resolves ~/.hermes/hermes-agent; ~/.hermes/skills plus exactly the 78 selected canonical package directories in native skills.external_dirs. Original disabled selection unchanged.",
-      "manager_links": 0,
-      "acceptance": "Actual original GET /api/skills and /api/skills/content handlers reproduced the fault: 78 selected symlinked entries were indexed, but none could be opened. Native configuration repaired all 78 full-content reads. Current Dashboard catalog retains exactly 139 enabled entries; 78 exact selected native references restore content without exposing unselected packages or adding disabled choices. Native comment/mode and unrelated config parity plus isolated rollback passed. Exact live lookup helpers and credential-free original API handlers passed; App was not launched. Running UI/authentication, hot reload, memory wiring and model tasks remain unverified. The same native physical package source/fidelity correction applies; no Desktop application launch or hot reload is claimed."
+      "acceptance": "Actual original GET /api/skills and /api/skills/content handlers reproduced the fault: 78 selected symlinked entries were indexed, but none could be opened. Native configuration repaired all 78 full-content reads. Current Dashboard catalog retains exactly 139 enabled entries; 78 exact selected native references restore content without exposing unselected packages or adding disabled choices. Native comment/mode and unrelated config parity plus isolated rollback passed. Exact live lookup helpers and credential-free original API handlers passed; App was not launched. Running UI/authentication, hot reload, memory wiring and model tasks remain unverified. The same native physical package source/fidelity correction applies; no Desktop application launch or hot reload is claimed.",
+      "manager_target_refs": [],
+      "native_reader_reference": {
+        "existing_manager_target_key": "hermes",
+        "execution_context": "Native selected Hermes home plus external_dirs; not an extra deployment."
+      }
     },
     {
       "consumer": "Multica",
       "installation": "App/Homebrew CLI 0.6.0; exact native App daemon PID 67163; official commit ea94c7cd5bbce9c8e1f28c5fa049c47ee7651d02; native backend/frontend OCI digests at the same commit",
       "root": "Actual native desktop-127.0.0.1-8080 profile and local API workspace; seven macOS daemon runtimes, not container Agent engines",
-      "manager_links": 0,
-      "acceptance": "Fresh original native CLI/API and running daemon report seven online local runtimes: Claude, Codex, Hermes, OpenCode, Qwen, Kimi and OMP. Native live local-Skill discovery passed for all seven. Counts: Claude 104, Codex 92, Hermes 128, OpenCode 9, Qwen 7, Kimi 9 after alias repair, OMP 7. Native Kimi alias withdraw/restore passed; Archify is omitted by original 256-support-file/8-MiB full-bundle import caps, not a broken Skill. Existing workspace has zero imported Skills and one idle native Claude assistant; no new Agent, model task, import, assignment or scheduler created. Daemon/runtime IDs and existing account/model state retained. Native discovered inventory is not authenticated task/natural-route proof."
+      "acceptance": "Fresh original native CLI/API and running daemon report seven online local runtimes: Claude, Codex, Hermes, OpenCode, Qwen, Kimi and OMP. Native live local-Skill discovery passed for all seven. Counts: Claude 104, Codex 92, Hermes 128, OpenCode 9, Qwen 7, Kimi 9 after alias repair, OMP 7. Native Kimi alias withdraw/restore passed; Archify is omitted by original 256-support-file/8-MiB full-bundle import caps, not a broken Skill. Existing workspace has zero imported Skills and one idle native Claude assistant; no new Agent, model task, import, assignment or scheduler created. Daemon/runtime IDs and existing account/model state retained. Native discovered inventory is not authenticated task/natural-route proof. New original shipped __multica_execenv_prepare checks prove 93 complete selected Codex package links in isolated per-task homes with model/provider retained and no package copies. A real standalone Codex audit in those prepared homes naturally loaded two full task-fit Skills. This does not accept the live platform scheduler, task-token boundary or running App task.",
+      "manager_target_refs": []
     },
     {
       "consumer": "Muse Desktop App",
       "installation": "/Applications/Muse.app 4.0, bundle com.meta.endo",
       "root": "/Applications/Muse.app/Contents/MacOS/Muse; native App Skills contract not established",
-      "manager_links": 0,
-      "acceptance": "Exact installed App executable exists, separate from Muse Code CLI. Missing CFBundleExecutable plist metadata is not absence of the executable. No CLI-root inheritance, full-Skill discovery or model task claim."
+      "acceptance": "Exact installed App executable exists, separate from Muse Code CLI. Missing CFBundleExecutable plist metadata is not absence of the executable. No CLI-root inheritance, full-Skill discovery or model task claim.",
+      "manager_target_refs": []
     },
     {
       "consumer": "Otty",
       "installation": "Homebrew /Applications/Otty.app 1.5.4",
       "root": "Native terminal agent-integration resources",
-      "manager_links": 0,
-      "acceptance": "Integration directories for 11 external agents; they are not 11 installed independent skill runtimes."
+      "acceptance": "Integration directories for 11 external agents; they are not 11 installed independent skill runtimes.",
+      "manager_target_refs": []
     },
     {
       "consumer": "tiny-agents",
       "installation": "Homebrew hf 2.0.0",
       "root": "Native agent JSON/MCP configuration",
-      "manager_links": 0,
-      "acceptance": "CLI installed. No demonstrated generic Agent Skills reader or configured runtime; no fabricated projection."
+      "acceptance": "CLI installed. No demonstrated generic Agent Skills reader or configured runtime; no fabricated projection.",
+      "manager_target_refs": []
     },
     {
       "consumer": "browser-use, agent-browser, Serena and MCP tools",
       "installation": "Existing Homebrew/uv tools",
       "root": "Tool-specific capability interfaces",
-      "manager_links": 0,
-      "acceptance": "Tool-specific execution interfaces, not interchangeable general Agent Skills consumers. LLM and LM Studio CLI are model utilities; no fabricated global Skill root."
+      "acceptance": "Tool-specific execution interfaces, not interchangeable general Agent Skills consumers. LLM and LM Studio CLI are model utilities; no fabricated global Skill root.",
+      "manager_target_refs": []
     },
     {
       "consumer": "Gemini/Copilot/pi ACP registry entries",
       "installation": "JetBrains registry metadata found; corresponding payload not located in inspected caches",
       "root": "Existing Gemini/Copilot Manager links preserved",
-      "manager_links": 20,
-      "acceptance": "Registry metadata and retained links, not native executable proof. CC GUI optional SDK packages are separate actual installations. No npx download or auth probe."
+      "acceptance": "Registry metadata and retained links, not native executable proof. CC GUI optional SDK packages are separate actual installations. No npx download or auth probe.",
+      "manager_target_refs": [
+        "gemini_cli",
+        "github_copilot"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "Disabled JetBrains plugins",
       "installation": "Qoder CN, Augment, AgentBridge, Agent Workbench, Multi and experimental AI payloads",
       "root": "Vendor-owned plugin profiles",
-      "manager_links": 0,
-      "acceptance": "Disabled selection preserved. Not automatically enabled or considered an active consumer."
+      "acceptance": "Disabled selection preserved. Not automatically enabled or considered an active consumer.",
+      "manager_target_refs": []
     },
     {
       "consumer": "Gemini/Kimi/Qianwen/文心/智谱 chat Apps and third-party Codex Xcode App",
       "installation": "Actual App packages enumerated",
       "root": "No confirmed shared local Agent Skills contract",
-      "manager_links": 0,
-      "acceptance": "Separate app identities; not equivalent to same-name CLIs or OpenAI Codex. No invented folder writes."
+      "acceptance": "Separate app identities; not equivalent to same-name CLIs or OpenAI Codex. No invented folder writes.",
+      "manager_target_refs": []
     },
     {
       "consumer": "Goose CLI",
       "installation": "Homebrew block-goose-cli 1.52.0",
       "root": "Native compatibility roots; ~/.config/goose/skills requires no redundant links",
-      "manager_links": 0,
-      "acceptance": "Fresh native list finds all seven current selected complete packages through compatibility roots; no redundant direct links added. Earlier native skills-extension explicit load passed, but matched natural-task benefit was not demonstrated. A developer-only task timeout remains negative envelope evidence, not proof that Skills failed."
+      "acceptance": "Fresh native list finds all seven current selected complete packages through compatibility roots; no redundant direct links added. Earlier native skills-extension explicit load passed, but matched natural-task benefit was not demonstrated. A developer-only task timeout remains negative envelope evidence, not proof that Skills failed.",
+      "manager_target_refs": []
     },
     {
       "consumer": "Trae CN IDE",
       "installation": "Homebrew /Applications/Trae CN.app 3.3.83",
       "root": "~/.trae-cn/skills plus native optional peer-product/.agents roots",
-      "manager_links": 7,
-      "acceptance": "Seven current explicit full-package links checked; the three architecture packages have earlier native installed-loader acceptance. Additional arrivals do not inherit that task acceptance. Native compatibility paths are not an access filter; UI/model task remains unverified."
+      "acceptance": "Seven current explicit full-package links checked; the three architecture packages have earlier native installed-loader acceptance. Additional arrivals do not inherit that task acceptance. Native compatibility paths are not an access filter; UI/model task remains unverified.",
+      "manager_target_refs": [
+        "trae_cn"
+      ],
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
     },
     {
       "consumer": "JetBrains cached Goose ACP",
       "installation": "Actual non-PATH cache binary 1.30.0",
       "root": "Embedded SKILL.md / .agents / Claude-compatible reader strings; no native skills list command",
-      "manager_links": 0,
-      "acceptance": "Exact version/hash/help verified. Current Homebrew Goose is a different payload. Old binary is preserved; no invented CLI subcommand or claimed task acceptance."
+      "acceptance": "Exact version/hash/help verified. Current Homebrew Goose is a different payload. Old binary is preserved; no invented CLI subcommand or claimed task acceptance.",
+      "manager_target_refs": []
     },
     {
       "consumer": "JetBrains cached OpenCode ACP",
       "installation": "Actual non-PATH cache binary 1.4.1",
       "root": "Native debug skill catalog: 75 entries through compatibility and OpenCode roots",
-      "manager_links": 0,
-      "acceptance": "Native list points all 3 selected Skills to central package entrypoints. Different from current npm OpenCode and registry metadata. No running IDE task acceptance."
+      "acceptance": "Native list points all 3 selected Skills to central package entrypoints. Different from current npm OpenCode and registry metadata. No running IDE task acceptance.",
+      "manager_target_refs": [],
+      "native_reader_reference": {
+        "existing_manager_target_key": "opencode",
+        "execution_context": "Cache-owned native parser references existing roots; task held."
+      }
     },
     {
       "consumer": "All current JetBrains IDE profiles",
       "installation": "CLion, DataGrip, DataSpell, Gateway, GoLand, IntelliJ IDEA, MPS, PyCharm, RustRover and WebStorm payloads/profiles",
       "root": "Actual plugin.xml IDs across bundled and current user profiles",
-      "manager_links": 0,
-      "acceptance": "Fresh complete parse of 1,045 bundled/current/historical user plugin descriptors before semantic classification, including all ten IDE bundles and disabled selections. ACP, Ijent, MCP tools and specialized integrations are not additional independently task-accepted Agents. WebStorm integrations have separate rows below."
+      "acceptance": "Fresh complete parse of 1,045 bundled/current/historical user plugin descriptors before semantic classification, including all ten IDE bundles and disabled selections. ACP, Ijent, MCP tools and specialized integrations are not additional independently task-accepted Agents. WebStorm integrations have separate rows below.",
+      "manager_target_refs": []
     },
     {
       "consumer": "Directory-only or historical Agent profiles",
       "installation": "OpenClaw, OpenHands, Grok, Kiro, AiderDesk, CodeMaker, CodeStudio and similar directories lack a corresponding executable/payload in this inventory",
       "root": "Empty skill folders or historical settings remain",
-      "manager_links": 0,
-      "acceptance": "Only audited directory detections are classified here. Qoder CN and CC GUI are actual installed payloads and are listed separately; no absence claim derived from PATH alone. Unknown/historical settings preserved."
+      "acceptance": "Only audited directory detections are classified here. Qoder CN and CC GUI are actual installed payloads and are listed separately; no absence claim derived from PATH alone. Unknown/historical settings preserved.",
+      "manager_target_refs": []
     },
     {
       "consumer": "Notion native Codex plugin",
       "installation": "notion@openai-api-curated 5fd93af4, plugin manifest 0.1.7",
       "root": "Native plugin cache; all four full packages verified against openai/plugins commit 5fd93af4cd0c623e020d0cc7e9ce178b4ac1f70f",
-      "manager_links": 0,
-      "acceptance": "79 full native package Git blobs verified. Four duplicate older user links removed with isolated native withdrawal/restore. Actual fresh Codex task read native knowledge-capture entry and delivered a truthful no-save decision draft. Online Notion account/read/write and other natural workflows held."
+      "acceptance": "79 full native package Git blobs verified. Four duplicate older user links removed with isolated native withdrawal/restore. Actual fresh Codex task read native knowledge-capture entry and delivered a truthful no-save decision draft. Online Notion account/read/write and other natural workflows held.",
+      "manager_target_refs": []
     },
     {
       "consumer": "DataSpell GitLab Duo",
       "installation": "JetBrains plugin com.gitlab.plugin 3.47.0; actual LSP 9.15.0",
       "root": "~/.gitlab/duo/skills; optional ~/.agents compatibility; native trust policy preserved",
-      "manager_links": 0,
       "native_exports": 3,
-      "acceptance": "Central symlink negative arm skipped outside trusted roots; 12 full original files exported through native Manager, exact file/mode parity and withdrawal/restore passed. Actual installed LSP loads all 3 host paths with isolated non-auth settings. Live IDE/model and natural trigger unverified."
+      "acceptance": "Central symlink negative arm skipped outside trusted roots; 12 full original files exported through native Manager, exact file/mode parity and withdrawal/restore passed. Actual installed LSP loads all 3 host paths with isolated non-auth settings. Live IDE/model and natural trigger unverified.",
+      "manager_target_refs": []
     },
     {
       "consumer": "PyCharm CC GUI Claude runtime",
       "installation": "CC GUI 0.5.5-fix1; optional official Claude Agent SDK upgraded 0.3.197 -> 0.3.285",
       "root": "Native bridge ~/.codemoss/dependencies/claude-sdk; normal user/project/local Skill roots",
-      "manager_links": 0,
-      "acceptance": "Actual original Java scanner reads 79 full central Claude user packages. Native upgraded SDK/control API through unmodified bridge retains all 79; no user/model turn, no account fields. Original SDK complete preimage and exact rollback retained; upstream builtin review command change disclosed."
+      "acceptance": "Actual original Java scanner reads 79 full central Claude user packages. Native upgraded SDK/control API through unmodified bridge retains all 79; no user/model turn, no account fields. Original SDK complete preimage and exact rollback retained; upstream builtin review command change disclosed.",
+      "manager_target_refs": [],
+      "native_reader_reference": {
+        "existing_manager_target_key": "claude_code",
+        "execution_context": "Original installed SDK user Skill reader; not another physical deployment."
+      }
     },
     {
       "consumer": "PyCharm CC GUI Codex runtime",
       "installation": "CC GUI 0.5.5-fix1; optional official Codex SDK/native payload upgraded 0.142.5 -> 0.159.2",
       "root": "Native bridge ~/.codemoss/dependencies/codex-sdk; current ~/.codex/skills",
-      "manager_links": 0,
-      "acceptance": "Old actual bundled CLI rejected current feature-map config. Current official native payload loads 177 catalog entries including all selected central packages with no config warning. Original bridge resolves exact new bundled binary; no config/model/credential/source edits. UI/model task unverified."
+      "acceptance": "Old actual bundled CLI rejected current feature-map config. Current official native payload loads 177 catalog entries including all selected central packages with no config warning. Original bridge resolves exact new bundled binary; no config/model/credential/source edits. UI/model task unverified.",
+      "manager_target_refs": [],
+      "native_reader_reference": {
+        "existing_manager_target_key": "codex",
+        "execution_context": "Original installed SDK/native payload reads selected user Skills; not another physical deployment."
+      }
     },
     {
       "consumer": "DataSpell Codex Launcher",
       "installation": "Not-disabled com.github.x0x0b.codex-launcher 1.1.17",
       "root": "Native terminal wrapper uses installed Codex CLI at project root",
-      "manager_links": 0,
-      "acceptance": "Descriptor and bytecode bind separately installed PATH Codex and project cwd. Reuse central Codex Skills; no extra library, runtime or source patch. Actual IDE launch/session remains unverified."
+      "acceptance": "Descriptor and bytecode bind separately installed PATH Codex and project cwd. Reuse central Codex Skills; no extra library, runtime or source patch. Actual IDE launch/session remains unverified.",
+      "manager_target_refs": [],
+      "native_reader_reference": {
+        "existing_manager_target_key": "codex",
+        "execution_context": "Terminal wrapper resolves standalone CLI; not a new deployment or model-task acceptance."
+      }
     },
     {
       "consumer": "Qoder CN cached shared runtime",
       "installation": "Actual QoderCN and QoderCNLocal 3.2.3 cached executables; PyCharm Qoder CN plugin disabled",
       "root": "Native ~/.qoder-cn shared-client state and user Skill profile",
-      "manager_links": 0,
-      "acceptance": "Executable hashes/loader strings verified; not merely a directory. Disabled parent selection preserved; no cross-product projection, activation or model task claim."
+      "acceptance": "Executable hashes/loader strings verified; not merely a directory. Disabled parent selection preserved; no cross-product projection, activation or model task claim.",
+      "manager_target_refs": []
     },
     {
       "consumer": "CC GUI Kimi/OpenCode/OMP and unlocated adapters",
       "installation": "Original multi-engine adapters; Kimi/OpenCode/OMP executable owners already separately verified",
       "root": "Each native configured CLI/runtime; adapters are not independent installed agents",
-      "manager_links": 0,
-      "acceptance": "Adapter code exists, but Grok/pi/DeepSeek Harness executable payload not found in audited installation owners. No manufactured install, auth fallback or duplicated Skill package."
+      "acceptance": "Adapter code exists, but Grok/pi/DeepSeek Harness executable payload not found in audited installation owners. No manufactured install, auth fallback or duplicated Skill package.",
+      "manager_target_refs": []
     },
     {
       "consumer": "Git AI and Git Commit Message Helper",
       "installation": "PyCharm not-disabled Git AI 0.1.12 and Commit Message Helper 1.6.4",
       "root": "Native attribution/LLM commit-template interfaces",
-      "manager_links": 0,
-      "acceptance": "Descriptors classify specialized AI integrations, not generic Agent Skills loaders. Do not bulk-project coding Skills or treat plugin presence as a general-agent runtime."
+      "acceptance": "Descriptors classify specialized AI integrations, not generic Agent Skills loaders. Do not bulk-project coding Skills or treat plugin presence as a general-agent runtime.",
+      "manager_target_refs": []
     },
     {
       "consumer": "Cursor IDE native Agent Worker",
       "installation": "Cursor builtin cursor-agent-worker 0.0.1; exact downloaded native runtime 2026.07.09-a3815c0, not the JetBrains cached Cursor ACP",
       "root": "~/Library/Application Support/Cursor/User/globalStorage/anysphere.cursor-agent-worker/agent-cli/.local/share/cursor-agent/versions/2026.07.09-a3815c0; native ~/.cursor/skills and ~/.agents/skills, optional Claude/Codex compatibility",
-      "manager_links": 0,
       "acceptance": "Native --version/--help with auto-update disabled passed. Exact original native Skill reader loaded 36 entries without third-party imports (10 unique central packages) and 209 with third-party imports (93 unique central packages), with no parse errors; manual-only ADHD bit preserved. No active IDE/model task or configured import flag claim. Reuses existing central links; no new deployment.",
-      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/source-and-real-task-admission/cursor-native-offline-reader-acceptance.json"
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/source-and-real-task-admission/cursor-native-offline-reader-acceptance.json",
+      "manager_target_refs": [],
+      "native_reader_reference": {
+        "existing_manager_target_key": "cursor",
+        "execution_context": "Native selected and optional compatibility reader; no independent link count or active IDE task claim."
+      }
     },
     {
       "consumer": "Xcode native intelligence Agents and ACP",
       "installation": "Xcode 27.0 build 25183.107.5; installed IDEIntelligenceAgents, ACP and Antigravity frameworks",
       "root": "Original installed framework resolves Library/Xcode/Agents; ~/Library/Xcode/Agents absent in current host inspection",
-      "manager_links": 0,
-      "acceptance": "Original installed native contracts include distinct Claude, Codex, ACP and Antigravity integrations and Xcode MCP binaries. Adapter installation is verified; no corresponding configured/downloaded engine in the exact native home was found. Preserve that bounded absence, do not invent an Agent folder, install engines or infer shared CLI Skills/UI/model acceptance. Third-party Codexa App is a different product."
+      "acceptance": "Original installed native contracts include distinct Claude, Codex, ACP and Antigravity integrations and Xcode MCP binaries. Adapter installation is verified; no corresponding configured/downloaded engine in the exact native home was found. Preserve that bounded absence, do not invent an Agent folder, install engines or infer shared CLI Skills/UI/model acceptance. Third-party Codexa App is a different product.",
+      "manager_target_refs": []
     },
     {
       "consumer": "Cursor/Multica Chrome Apps and Claude URL handler",
       "installation": "~/Applications/Chrome Apps.localized and Claude Code URL Handler.app native plist identities",
       "root": "Chrome app_mode_loader wrappers and claude-cli URL registration",
-      "manager_links": 0,
-      "acceptance": "Existing browser/URL launchers classified separately, not additional independent local coding engines. No copied packages, foreground launch or inherited Skills acceptance."
+      "acceptance": "Existing browser/URL launchers classified separately, not additional independent local coding engines. No copied packages, foreground launch or inherited Skills acceptance.",
+      "manager_target_refs": []
     },
     {
       "consumer": "Multica Docker platform services",
       "installation": "OrbStack Docker; current multica-frontend-1, multica-backend-1 and multica-postgres-1",
       "root": "Original platform container context",
-      "manager_links": 0,
       "acceptance": "Fresh native context/ps identifies only these platform services. The seven Agent runtimes execute on the Desktop Mac daemon, not inside these containers. No fabricated container Skill roots.",
-      "classification": "Platform substrate, not independent Agent engine"
+      "classification": "Platform substrate, not independent Agent engine",
+      "manager_target_refs": []
     },
     {
       "consumer": "CI macOS ARM64 guest",
       "installation": "Running Parallels VM a19f299c-8ad8-4619-ad5a-933f3b3ef050",
       "root": "Directory-service /Users/ci-* and /Users/parallels; root /var/root",
-      "manager_links": 0,
       "acceptance": "Bounded original guest commands resolved actual native homes, global installation receipts, user bins and common Skills roots. No Agent executable/native Skill root found in this stated finite scope. PROCESS_HOME=/ is not a user HOME. No software/deployment/guest change.",
-      "classification": "Guest metadata only; no global absence claim"
+      "classification": "Guest metadata only; no global absence claim",
+      "manager_target_refs": []
     },
     {
       "consumer": "CI Linux ARM64 guest",
       "installation": "Running Parallels VM b5784cc6-7771-47e7-bc9a-3e871a15bc93",
       "root": "Guest account/HOME/Agent paths unverified",
-      "manager_links": 0,
       "acceptance": "One bounded read-only exec returned Unable to open new session. Running metadata is not execution/Skills proof. No unchanged retry, Tools upgrade, password prompt, disk mount or VM restart.",
-      "classification": "Unavailable guest execution channel"
+      "classification": "Unavailable guest execution channel",
+      "manager_target_refs": []
     },
     {
       "consumer": "CI Windows ARM64 guest",
       "installation": "Running Parallels VM 06ff9ef2-3ca7-4164-a77a-236f8606a1d9",
       "root": "Guest account/HOME/Agent paths unverified",
-      "manager_links": 0,
       "acceptance": "One bounded read-only noninteractive PowerShell exec returned Unable to open new session. Native installed Agent/Skills inventory remains unverified. No password, scope, service or VM mutation.",
-      "classification": "Unavailable guest execution channel"
+      "classification": "Unavailable guest execution channel",
+      "manager_target_refs": []
     },
     {
       "consumer": "CI Ubuntu ARM64 Rosetta guest",
       "installation": "Stopped Parallels VM 5bdd598f-c03e-49ce-ac31-0efb94376f76",
       "root": "Not inspected",
-      "manager_links": 0,
       "acceptance": "Stopped state retained. Not started or mounted merely to increase coverage.",
-      "classification": "Preserved stopped substrate"
+      "classification": "Preserved stopped substrate",
+      "manager_target_refs": []
     },
     {
       "consumer": "OrbStack lightxtreme-egress-lab guest",
       "installation": "Existing isolated running Debian x86_64 machine; native configured user vpnlab",
       "root": "/home/vpnlab, distinct from host and Parallels CI guests",
-      "manager_links": 0,
       "acceptance": "Exact native orbctl read-only user/HOME/executable/common-Skill-root inventory passed. No Agent command or selected Skill root found in that finite current-user scope. Isolation, SSH forwarding, VPN/network and foreign work remain unchanged.",
-      "classification": "Guest metadata only; no machine-wide absence claim"
+      "classification": "Guest metadata only; no machine-wide absence claim",
+      "manager_target_refs": []
     },
     {
       "consumer": "Orca Desktop App",
       "installation": "Homebrew Orca 1.4.217; /Applications/Orca.app; installed commit a5c7dd9671e9f3675ac36c2e99f1c5cecddda853",
       "root": "Native ~/Library/Application Support/orca, currently absent; provider account/session roots",
-      "manager_links": 0,
       "acceptance": "Previously present in raw receipts but missing from consumer table. Current original CLI reads all eight complete bundled guides without creating runtime state. Immutable official commit tree independently resolved. No App launch, workspace, model task or package install.",
-      "classification": "Native consumer; task acceptance remains scoped"
+      "classification": "Native consumer; task acceptance remains scoped",
+      "manager_target_refs": []
     },
     {
       "consumer": "Orca packaged Claude Agent SDK",
       "installation": "/Applications/Orca.app/Contents/Resources/node_modules/@anthropic-ai/claude-agent-sdk/sdk.mjs 0.3.251; native resolver selects existing Homebrew Claude Code executable",
       "root": "Original user/project/local setting sources and exact selected Claude account home",
-      "manager_links": 79,
-      "acceptance": "Exact original App-packaged SDK supportedCommands found all 79 selected complete user packages in a credential-free isolated home; 121 commands total, no prompt/inference, process terminal. Native account-specific App selection and real task remain unverified.",
-      "classification": "Native consumer; task acceptance remains scoped"
+      "acceptance": "Exact original App-packaged SDK supportedCommands found all 79 selected complete user packages in a credential-free isolated home; 121 commands total, no prompt/inference, process terminal. Native account-specific App selection and real task remain unverified. The former manager_links=79 field was wrong in scope: it described the isolated Claude-root selection. Current native_reader_reference names the inherited fixture explicitly; no Orca Manager target or active home was fabricated.",
+      "classification": "Native consumer; task acceptance remains scoped",
+      "manager_target_refs": [],
+      "native_reader_reference": {
+        "existing_manager_target_key": "claude_code",
+        "complete_packages_read": 79,
+        "execution_context": "Isolated original SDK/reader checks, not separate Manager deployment.",
+        "live_consumer_uses_exact_selected_home": "Unverified for Orca account selection; native Hermes home reference verified separately"
+      }
     },
     {
       "consumer": "Orca managed Codex runtime adapter",
       "installation": "Orca 1.4.217 original managed-home resource mirror and existing native Codex resolver",
       "root": "Native orca/codex-runtime-home/home; publisher mirrors existing ~/.codex resources on actual runtime creation",
-      "manager_links": 0,
       "acceptance": "Installed source contract verified; native default Orca state home absent. No speculative directory, whole-home link, config/credential copy or re-install created. Same standalone Codex does not accept Orca-managed task behavior.",
-      "classification": "Native consumer; task acceptance remains scoped"
+      "classification": "Native consumer; task acceptance remains scoped",
+      "manager_target_refs": []
     },
     {
       "consumer": "Hermes ACP native entrypoint",
       "installation": "~/.local/bin/hermes-acp; original ~/.hermes/hermes-agent ACP 0.21.5",
       "root": "Hermes profile skills and native skills.external_dirs; original hermes-acp toolset",
-      "manager_links": 78,
       "acceptance": "Exact installed shim initialized through real ACP stdio, exit 0. Original ACP dependency check and full native parser read all 78 selected complete entries with byte parity; skill_manage/skill_view/skills_list are native tools, not 78 ACP slash commands. No session/new, model prompt or IDE task.",
-      "classification": "Native consumer; task acceptance remains scoped"
+      "classification": "Native consumer; task acceptance remains scoped",
+      "manager_target_refs": [],
+      "native_reader_reference": {
+        "existing_manager_target_key": "hermes",
+        "complete_packages_read": 78,
+        "execution_context": "Isolated original SDK/reader checks, not separate Manager deployment.",
+        "live_consumer_uses_exact_selected_home": "Native Hermes root/settings already selected; exact ACP task not implied by parser checks."
+      }
     },
     {
       "consumer": "AIChat native Agent mode",
       "installation": "Homebrew aichat 0.30.0; /opt/homebrew/bin/aichat",
       "root": "~/Library/Application Support/aichat; native Agent/role/RAG configuration",
-      "manager_links": 0,
       "acceptance": "Native --list-agents is empty and native agents directory absent. Installed Agent-capable LLM utility, not configured standardized Skills consumer. Config/history/credentials untouched; no fabricated SKILL.md root.",
-      "classification": "Native LLM tool; configured Agent/Skills contract unproven"
+      "classification": "Native LLM tool; configured Agent/Skills contract unproven",
+      "manager_target_refs": []
     },
     {
       "consumer": "Oh My Hermes native Skill pack",
       "installation": "Homebrew oh-my-hermes 3.0.0; /opt/homebrew/bin/omh; exact ~/.omh/manifest.json",
       "root": "~/.omh/skills; already referenced by Hermes skills.external_dirs",
-      "manager_links": 0,
       "acceptance": "Ten complete native packages match manifest entry hashes and are readable through original Hermes by their actual omh-prefixed frontmatter names. Logical selector oh-my-hermes maps to omh-routing. Initial wrong-selector/parser negative traces retained. Native owner retained, no renaming, copying, update or task-benefit claim.",
-      "classification": "Official native capability pack, not another Agent engine"
+      "classification": "Official native capability pack, not another Agent engine",
+      "manager_target_refs": []
     },
     {
       "consumer": "WebStorm Chrome Connect",
       "installation": "WebStorm 2026.2.3 bundled com.intellij.chromeConnect 262.10968.77",
       "root": "Original AI Assistant chrome-devtools-cli Skill/tool injection",
-      "manager_links": 0,
       "acceptance": "Complete native plugin descriptor explicitly promises a chrome-devtools-cli Skill for AI Assistant. Specialized publisher-owned integration, not standalone Agent; current IDE usage/task unverified.",
-      "classification": "Native tool/Skill integration"
+      "classification": "Native tool/Skill integration",
+      "manager_target_refs": []
     },
     {
       "consumer": "WebStorm Figma Connect",
       "installation": "WebStorm 2026.2.3 bundled com.intellij.figma 262.10968.77",
       "root": "Original Figma-to-IDE AI Assistant integration",
-      "manager_links": 0,
       "acceptance": "Current native descriptor and bundled config resource inspected. No generic central Skill reader or authenticated Figma/IDE task established; no account, design or plugin choice change.",
-      "classification": "Native tool integration"
+      "classification": "Native tool integration",
+      "manager_target_refs": []
     },
     {
       "consumer": "PyCharm GitLab Duo disabled consumer",
       "installation": "PyCharm 2026.2 installed com.gitlab.plugin 3.47.0, explicitly disabled",
       "root": "Native ~/.gitlab/duo/skills; original plugin LSP",
-      "manager_links": 0,
       "acceptance": "Current disabled file and descriptor verified. DataSpell native export/parser acceptance does not activate this PyCharm plugin. Preserve disabled selection; no duplicate export or IDE task.",
-      "classification": "Installed disabled native consumer"
+      "classification": "Installed disabled native consumer",
+      "manager_target_refs": []
     },
     {
       "consumer": "Cached Python Claude Agent SDK payload",
       "installation": "~/Library/Caches/uv/archive-v0/It6ko5wPRDqbIuCC/claude_agent_sdk/_bundled/claude; official package metadata 0.2.162",
       "root": "Cache-owned SDK payload; no active consumer installation identified",
-      "manager_links": 0,
       "acceptance": "Executable and dist-info metadata observed. Cached distribution is not configured Agent runtime or permission to update/download/project. Existing cache preserved; no task or Skill-root inference.",
-      "classification": "Cached payload; active owner unverified"
+      "classification": "Cached payload; active owner unverified",
+      "manager_target_refs": []
     }
   ],
   "evidence": {
@@ -666,7 +766,14 @@
     "installed-owner-gap/omh-native-complete-reader-final-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/omh-native-complete-reader-final-20261001.json",
     "installed-owner-gap/ci-guest-installed-agent-inventory-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/ci-guest-installed-agent-inventory-20261001.json",
     "installed-owner-gap/orbstack-linux-consumer-inventory-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/orbstack-linux-consumer-inventory-20261001.json",
-    "installed-owner-gap/installed-agent-gap-package-preservation-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/installed-agent-gap-package-preservation-20261001.json"
+    "installed-owner-gap/installed-agent-gap-package-preservation-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/installed-agent-gap-package-preservation-20261001.json",
+    "native-task/task-acceptance-real-native-comparison-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-real-native-comparison-20261001.json",
+    "native-task/task-acceptance-original-helper-results-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-original-helper-results-20261001.json",
+    "native-task/task-acceptance-independent-deployment-field-finding-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-independent-deployment-field-finding-20261001.json",
+    "native-task/task-acceptance-native-controls-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-native-controls-20261001.json",
+    "native-task/task-acceptance-frozen-rubric-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-frozen-rubric-20261001.json",
+    "native-task/task-acceptance-official-all-source-fidelity-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-official-all-source-fidelity-20261001.json",
+    "native-task/additional-native-effect-risk": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-additional-native-effect-risk-20261001.json"
   },
   "limits": [
     "No claim that all installed agents are task-accepted.",
@@ -695,12 +802,13 @@
     "Exact selected commits for minecraft-modpack-server, subagent-driven-development and writing-plans lack a root LICENSE; no new redistribution grant inferred from later MIT history.",
     "Orca was in raw installed receipts but omitted from the prior consumer table; current original SDK catalog and full guides are accepted only in their stated offline scope.",
     "AIChat has no configured native Agent list; Oh My Hermes is a native capability pack, not a new Agent engine.",
-    "Exact consumer rows are reconciled only to enumerated native installation/runtime roots; uninspected runtime contexts and blocked guest channels remain unverified."
+    "Exact consumer rows are reconciled only to enumerated native installation/runtime roots; uninspected runtime contexts and blocked guest channels remain unverified.",
+    "Original Multica native helper and standalone Codex audit now passed in an isolated task context; running platform scheduler/task token and App session remain unaccepted. One natural audit route is not universal reliable triggering or proof of unique benefit."
   ],
   "next_actions": [
     "Prioritize exact running native App/IDE tasks with an existing quiet authorized interface. Reuse prior auth/quota holds; do not retry unchanged failures or create fallbacks.",
     "For Orca, resolve a genuinely configured account/workspace/runtime home before any App task or deployment. The absent native state home is not fixed by copying Skills.",
-    "Accept Multica per-task runtime environments and normal Skill routing separately from its seven native discovery catalogs. Preserve complete Archify and native importer limits.",
+    "Accept live Multica platform per-task dispatch and native task-token/routing separately from original helper plus standalone CLI audit. No bulk workspace imports: original helper already links the full selected native packages. Keep complete Archify and explicit importer limits.",
     "Resolve Air/Xcode active configured engine ownership and Linux/Windows guest execution only through documented no-prompt paths, preserving disabled/stopped/foreign state.",
     "Maintain this existing installed-owner inventory and native recovery map; no new manager, parallel ledger or scheduler."
   ],
@@ -6461,5 +6569,99 @@
       "No unchanged auth/guest retries, speculative installations, vendor patches, recurring jobs or second manager."
     ],
     "overall_goal_complete": false
+  },
+  "natural_native_task_acceptance_2026_10_01": {
+    "observed_at_utc": "2026-09-30T19:24:09.064422+00:00",
+    "admission": "on-demand",
+    "actual_task": "Read-only audit of current published installed-Agent inventory using complete exact current/parent source and existing evidence, not seeded fake defects.",
+    "source_commit": "fd30d81a1cf53a877f6818f59032c17dd4555ae5",
+    "execution_owner": "Installed Codex 0.159.2 exact standalone CLI in two original shipped Multica 0.6.0 prepared task environments.",
+    "publisher_helper_commit": "ea94c7cd5bbce9c8e1f28c5fa049c47ee7651d02",
+    "shared_packages_linked_by_original_helper": 93,
+    "copied_packages": 0,
+    "baseline_native_enabled_skills": 0,
+    "candidate_native_enabled_task_fit_skills": 4,
+    "same_exact_inputs_prompt_and_native_model_provider": true,
+    "natural_prompt_skill_names_or_paths": false,
+    "natural_full_entry_reads": [
+      {
+        "name": "code-review",
+        "consumer_path": "/private/var/folders/sq/_3r9tn5n579fvx8x1y_r9wfr0000gn/T/skills-native-task-envelope-20261001-q2k5o0ag/workspaces/skills-acce-08aa204077f4/skills-nati-17f48e9108f0/codex-home/skills/code-review/SKILL.md",
+        "resolved_current_publisher_or_local_owner_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/code-review/SKILL.md",
+        "entry_sha256": "71df515120a53b936a027b1a494c1fe37dcdea54abe8bcc1c89eb785005a29a8",
+        "entry_bytes": 879,
+        "complete_native_tool_result_contains_full_entry": true,
+        "command_returncode": 0
+      },
+      {
+        "name": "evidence-auditor",
+        "consumer_path": "/private/var/folders/sq/_3r9tn5n579fvx8x1y_r9wfr0000gn/T/skills-native-task-envelope-20261001-q2k5o0ag/workspaces/skills-acce-08aa204077f4/skills-nati-17f48e9108f0/codex-home/skills/evidence-auditor/SKILL.md",
+        "resolved_current_publisher_or_local_owner_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/evidence-auditor/SKILL.md",
+        "entry_sha256": "f918a14a6f8a50a62c98d0f1c24766a0fe2184f02ded9b6faacac588ae7b5bab",
+        "entry_bytes": 563,
+        "complete_native_tool_result_contains_full_entry": true,
+        "command_returncode": 0
+      }
+    ],
+    "baseline_actual_skill_reads": 0,
+    "all_actual_task_inputs_hashes_modes_and_sets_unchanged": true,
+    "both_arms_found_actual_orca_deployment_field_defect": true,
+    "defect_independently_reproduced_native_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-independent-deployment-field-finding-20261001.json",
+    "candidate_extra_evidence_scope_note": "Correct within supplied snapshot scope: original receipts remained referenced on the host but only four aggregates were passed. Not a missing-host-file or failed-test claim; no new evidence copy/framework needed.",
+    "elapsed_seconds": {
+      "baseline": 65.469,
+      "candidate": 93.708
+    },
+    "native_command_calls": {
+      "baseline": 14,
+      "candidate": 20
+    },
+    "selected_model": "gpt-6.1-sol",
+    "selected_model_provider": "aigw",
+    "all_owned_model_processes_terminal": true,
+    "no_model_override_auth_retries_or_foreground": true,
+    "native_natural_route_accepted_for_this_one_task": true,
+    "unique_benefit_demonstrated": false,
+    "general_trigger_reliability_accepted": false,
+    "native_Platform_App_scheduler_accepted": false,
+    "native_platform_agent_issue_import_created": false,
+    "decision": "Original task-local linked packages and natural local review route work for this named operator audit. Both arms found same defect; candidate took more time/calls. Keep on-demand and no extra manager/deployment/source modifications.",
+    "goal_complete": false,
+    "evidence": {
+      "baseline": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-baseline-model-result-20261001.json",
+      "candidate": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-native_skills-model-result-20261001.json",
+      "rubric": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-frozen-rubric-20261001.json"
+    },
+    "limits": [
+      "One realistic same-input task cannot establish reliable all-agent natural triggers or causal quality benefit.",
+      "Exact standalone CLI and native preparer exercised; running Desktop daemon dispatch and platform task token/issue cleanup remain untested.",
+      "No actual global/native Skill package was changed."
+    ]
+  },
+  "deployment_field_correction_2026_10_01": {
+    "cause": "Duplicated per-consumer manager_links field hid native target identity and mislabeled Orca isolated SDK package count.",
+    "prior_published_commit": "fd30d81a1cf53a877f6818f59032c17dd4555ae5",
+    "actual_native_finding": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-independent-deployment-field-finding-20261001.json",
+    "repair": "Keep unique global/native target-key accounting; per-consumer references only. No new Manager keys, native roots, package copies or vendor patch.",
+    "preserved_task_limits": "Original per-task helper plus standalone CLI real task, not live Desktop scheduler or App session.",
+    "regression": "Require all rows to omit additive manager_links and every referenced target key to resolve to existing explicit_counts/native Manager recovery identity.",
+    "baseline_and_candidate": "Both found actual Orca field ambiguity. Natural full Skill read passed only in candidate; equal defect outcome and slower candidate are not unique benefit.",
+    "scope_evidence_note": "Detailed receipts exist on host; passing four aggregate snapshots did not independently expose all referenced raw traces to either arm. Retain that task-input limit, do not call host evidence missing."
+  },
+  "additional_native_effect_risk_2026_10_01": {
+    "scope": "Close native full-guide/full-package source/owner/consumer/effect-risk classification gaps from prior installed-owner reconciliation; no runtime or package mutation.",
+    "entries": 18,
+    "counts": {
+      "entries": 18,
+      "risk": {
+        "low": 0,
+        "medium": 6,
+        "high": 12
+      }
+    },
+    "receipt": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-additional-native-effect-risk-20261001.json",
+    "receipt_sha256": "60b0c387b6f47a8e799eba65aa1d5f3f7e4d7ee4bbfcf57c15d33bcc126f7b23",
+    "native_authority_retained": true,
+    "boundary": "Complete guide/native package effect classification is not a new Skill installation, effective permission or all-task acceptance."
   }
 }
