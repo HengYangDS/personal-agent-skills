@@ -1,12 +1,12 @@
 {
-  "observed_at_utc": "2026-09-30T15:24:35.374324+00:00",
+  "observed_at_utc": "2026-09-30T15:39:58.061677+00:00",
   "facts": {
     "manager_packages": 94,
     "source_types": {
       "local": 78,
       "git": 16
     },
-    "explicit_deployments": 341,
+    "explicit_deployments": 337,
     "explicit_agent_keys": [
       "claude_code",
       "codex",
@@ -37,7 +37,7 @@
     ],
     "explicit_counts": {
       "claude_code": 78,
-      "codex": 93,
+      "codex": 89,
       "cursor": 9,
       "gemini_cli": 9,
       "github_copilot": 9,
@@ -53,15 +53,15 @@
       "trae_cn": 6,
       "workbuddy": 6
     },
-    "count_boundary": "Migration snapshot 92 packages / 309 links accepted. Foreign source arrivals/deployments preserved and counted, not evaluated or owned here."
+    "count_boundary": "94 central packages include 4 retained undeployed upstream Notion packages. 337 current explicit links after native withdrawal of 4 duplicate Codex pairs; native plugin visibility is not counted as Manager deployment."
   },
   "consumer_inventory": [
     {
       "consumer": "Codex Desktop and CLI",
       "installation": "Homebrew + current App payload 0.159.2",
       "root": "~/.codex/skills",
-      "manager_links": 91,
-      "acceptance": "Prior task receipts remain bounded to their exact scenarios; current conversation exposes this root."
+      "manager_links": 89,
+      "acceptance": "Prior task receipts remain bounded to their exact scenarios; current conversation exposes this root. Four duplicate standalone Notion projections withdrawn; current native full plugin owner and one actual offline task accepted."
     },
     {
       "consumer": "Claude Code CLI",
@@ -293,6 +293,13 @@
       "root": "Empty skill folders or historical settings remain",
       "manager_links": 0,
       "acceptance": "Directories do not prove installed software. Preserve unknown/historical state; no projection, reinstall or deletion justified."
+    },
+    {
+      "consumer": "Notion native Codex plugin",
+      "installation": "notion@openai-api-curated 5fd93af4, plugin manifest 0.1.7",
+      "root": "Native plugin cache; all four full packages verified against openai/plugins commit 5fd93af4cd0c623e020d0cc7e9ce178b4ac1f70f",
+      "manager_links": 0,
+      "acceptance": "79 full native package Git blobs verified. Four duplicate older user links removed with isolated native withdrawal/restore. Actual fresh Codex task read native knowledge-capture entry and delivered a truthful no-save decision draft. Online Notion account/read/write and other natural workflows held."
     }
   ],
   "evidence": {
@@ -333,7 +340,13 @@
     "manager-default-library-bind-2026-09-30/canonical-codex-native-discovery.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/canonical-codex-native-discovery.json",
     "manager-default-library-bind-2026-09-30/official-cli-1.40.2-installed-acceptance.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/official-cli-1.40.2-installed-acceptance.json",
     "manager-default-library-bind-2026-09-30/canonical-final-acceptance.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/canonical-final-acceptance.json",
-    "manager-default-library-bind-2026-09-30/concurrent-old-path-recreation.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/concurrent-old-path-recreation.json"
+    "manager-default-library-bind-2026-09-30/concurrent-old-path-recreation.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/concurrent-old-path-recreation.json",
+    "notion-native-owner-convergence-2026-09-30/source-and-native-contract.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/notion-native-owner-convergence-2026-09-30/source-and-native-contract.json",
+    "notion-native-owner-convergence-2026-09-30/isolated-native-withdrawal-restore.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/notion-native-owner-convergence-2026-09-30/isolated-native-withdrawal-restore.json",
+    "notion-native-owner-convergence-2026-09-30/matched-native-task-comparison.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/notion-native-owner-convergence-2026-09-30/matched-native-task-comparison.json",
+    "notion-native-owner-convergence-2026-09-30/host-native-withdrawal.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/notion-native-owner-convergence-2026-09-30/host-native-withdrawal.json",
+    "notion-native-owner-convergence-2026-09-30/actual-native-only-task.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/notion-native-owner-convergence-2026-09-30/actual-native-only-task.json",
+    "notion-native-owner-convergence-2026-09-30/final-acceptance.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/notion-native-owner-convergence-2026-09-30/final-acceptance.json"
   },
   "limits": [
     "No claim that all installed agents are task-accepted.",
@@ -459,5 +472,19 @@
       "source_revision": "a758d9cbfb689937c7857ad64b2dd66adb58c0c2",
       "admission": "outside this task; retained untouched"
     }
-  ]
+  ],
+  "notion_native_owner": {
+    "decision": "on-demand native owner; no parallel user projections",
+    "plugin_id": "notion@openai-api-curated",
+    "source_commit": "5fd93af4cd0c623e020d0cc7e9ce178b4ac1f70f",
+    "withdrawn_user_pairs": [
+      "notion-knowledge-capture",
+      "notion-meeting-intelligence",
+      "notion-research-documentation",
+      "notion-spec-to-implementation"
+    ],
+    "central_full_packages_retained": true,
+    "task_claim": "One no-connector draft task passed actual native read; no online login/read/write.",
+    "comparison_limit": "Per-run catalog hiding did not prevent reading physical user path; only actual native withdrawal produced a true native task. No speed/causal quality gain asserted."
+  }
 }

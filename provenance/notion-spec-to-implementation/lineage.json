@@ -42,5 +42,33 @@
   "limits": [
     "Selected publisher repository and matching installed bytes do not prove authorship beyond that repository or the origin of the former short card.",
     "No Notion MCP, OAuth, real Notion read/write task, or current Desktop session reload was accepted."
-  ]
+  ],
+  "current_owner_decision_2026_09_30": {
+    "observed_at_utc": "2026-09-30T15:39:58.061677+00:00",
+    "status": "native_plugin_owner",
+    "decision": "on-demand",
+    "consumer": "codex",
+    "runtime_owner": "Enabled notion@openai-api-curated native plugin",
+    "native_plugin_commit": "5fd93af4cd0c623e020d0cc7e9ce178b4ac1f70f",
+    "native_runtime_path": "/Users/yheng/.codex/plugins/cache/openai-api-curated/notion/5fd93af4/skills/notion-spec-to-implementation",
+    "standalone_manager_package": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/notion-spec-to-implementation",
+    "standalone_deployment": "none; exact former Codex link withdrawn, complete upstream package retained",
+    "reason": "Already installed native full package supersedes duplicate standalone workflow with obsolete tool names and automatic MCP/OAuth bootstrap instructions.",
+    "risk": "high: private Notion reads/writes remain exact-account/target gated",
+    "revisit": "Authorized real Notion read/write through native connector; no unattended login or repeated prompts.",
+    "cross_agent_projection": "not admitted",
+    "limit": "One native offline knowledge-capture task passed; other workflows, account authentication and online writes remain unverified."
+  },
+  "native_owner_convergence_2026_09_30": {
+    "observed_at_utc": "2026-09-30T15:39:58.061677+00:00",
+    "complete_native_source": "openai/plugins@5fd93af4cd0c623e020d0cc7e9ce178b4ac1f70f",
+    "native_full_package_manifest": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/notion-native-owner-convergence-2026-09-30/source-and-native-contract.json",
+    "all_source_package_files_retained": true,
+    "former_user_projection_removed": true,
+    "native_undeploy_restore_poc": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/notion-native-owner-convergence-2026-09-30/isolated-native-withdrawal-restore.json",
+    "current_native_catalog_only": true,
+    "task_receipt": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/notion-native-owner-convergence-2026-09-30/actual-native-only-task.json",
+    "task_boundary": "Actual native knowledge-capture entry read, correct Markdown decision draft and explicit no-save/no-login behavior. No general causal task-quality gain, stable four-workflow triggering or online account acceptance claim.",
+    "rollback": "skills-manager-cli skills deploy --agent codex notion-spec-to-implementation"
+  }
 }
