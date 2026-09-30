@@ -105,5 +105,13 @@
     "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/skills-manager-live-pilot-2026-09-27/preimage/jupyter-notebook",
     "acceptance_receipt": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/skills-manager-live-pilot-2026-09-27/acceptance.json",
     "unattended_update_admitted": false
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "The installed instructions may run local code, tests, notebooks, model evaluations, or diagnostic commands with compute cost and generated output.",
+    "controls": "Use a bounded owned process and exact working directory; inspect effects and remove only proved disposable output.",
+    "reviewed_entry_sha256": "62f102e8554b25716dccef0ffab4572d4e3eaf05ccc76562d33a065bc9c521fb",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

@@ -138,5 +138,13 @@
       }
     ],
     "boundary": "A bounded search miss does not prove an upstream publisher is absent; private, unindexed, renamed, and marketplace-only packages remain possible. No similar-name package was treated as the historical publisher original."
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "The installed instructions may create or edit task-owned local files, code, configuration, or derived artifacts.",
+    "controls": "Resolve the exact owner and target before writing; use focused tests, content checks, and a reversible local change.",
+    "reviewed_entry_sha256": "2ba6dc375c1ab69d5ecc8c16a615b0341a90daec70b116ac1ab4b8ab9483f8a1",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

@@ -147,5 +147,13 @@
     },
     "acceptance": "All nine package files and modes match source, Manager, and three installed links; Manager ID and other deployments are preserved; Hermes discovers and naturally selects the Skill; the installed Hermes link completed a headless about:blank open/snapshot/close in an isolated HOME without --headed.",
     "limits": "The natural Hermes request asked for a plan and did not itself execute the browser helper. Claude model use remains on hold because the account quota is exhausted. No claim of rendered UI quality, general task gain, or existing-session reload."
+  },
+  "runtime_risk": {
+    "level": "high",
+    "basis": "Browser automation can inspect account pages, submit forms, and create screenshots or other private artifacts.",
+    "controls": "Use a task-owned browser session, bounded actions and screenshots, verify target state, and close only that session.",
+    "reviewed_entry_sha256": "261d0cea7179638fc3b8968413bc1c1eaa3147cbb73b708ab4c88bfcb4ffdd0b",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

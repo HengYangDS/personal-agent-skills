@@ -248,5 +248,13 @@
     "accepted_at_utc": "2026-09-30T05:05:31.069152+00:00",
     "source_content_commit": "709b351",
     "manager_library_commit": "8896bd16fd133fa69aed2c571554f4438b77fe72"
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "The installed instructions may create or edit task-owned local files, code, configuration, or derived artifacts.",
+    "controls": "Resolve the exact owner and target before writing; use focused tests, content checks, and a reversible local change.",
+    "reviewed_entry_sha256": "eb4ad52a4628e31d987557a10c2bca422e8f5fefedd7f83cc6963bffb6f90f29",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

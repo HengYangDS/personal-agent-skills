@@ -90,5 +90,13 @@
       "exact_pre_replacement_bytes_recovered": false,
       "interpretation": "The archived initializer output explicitly reports creating SKILL.md for this package before the local Delete+Add patch. The predecessor was a local scaffold, not evidence of an upstream publisher package."
     }
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "Public market-data fetching and normalization can create misleading downstream claims if source and fallback flags are lost.",
+    "controls": "Record source, fetch time and fallback status; never label sample or synthetic data as real market data.",
+    "reviewed_entry_sha256": "620e3f6f6e243067ea0ef80ef36d8845ac8104b88b89fb26d788fa72829d5cee",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

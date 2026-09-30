@@ -32,5 +32,13 @@
     "patch_success_line": 3776,
     "finding": "The preceding assistant statement planned a local Skill addition, and the following successful patch added this package without deleting an existing same-path package in that patch.",
     "boundary": "This establishes local assembly of the first observed file, not independent intellectual originality, absence of external inspiration or older installations, or task benefit of the current version."
+  },
+  "runtime_risk": {
+    "level": "high",
+    "basis": "Creating or changing recurring jobs can wake agents or send notifications indefinitely if the schedule or stop rule is wrong.",
+    "controls": "Create or update only on an explicit scheduling request; use native automation tools and verify the stop condition.",
+    "reviewed_entry_sha256": "8e229a3fc153722f9bdc214fa8a54e573435cd83b44c96dc358f166b57cf7fa1",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

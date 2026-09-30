@@ -51,5 +51,13 @@
     "reason": "The current complete package is publisher-faithful. The latest stable release requires an output metadata migration for this real input and removes a reader capability it uses. Do not silently trade away authored views or overwrite the working installation.",
     "next_probe": "Compare v3.0.1 against the current package on representative new diagrams and the actual Atlas consumer, then decide whether a scoped new-version projection and a retained legacy runtime have net benefit. Preserve the Atlas work lane and its own locked toolchain.",
     "limits": "One architecture input and isolated CLI delivery do not qualify all diagram types, visual quality, running agents, or the Atlas publication pipeline. No live package or consumer link was changed."
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "The renderer writes self-contained HTML and export artifacts that may contain private architecture details.",
+    "controls": "Write only to the chosen task output, inspect the rendered result, and avoid publishing private diagrams without authorization.",
+    "reviewed_entry_sha256": "8496cd821557d86916b814ac128b5cf70d4c6ae6d73af349b1de78dcb60f4dea",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

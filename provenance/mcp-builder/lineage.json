@@ -128,5 +128,13 @@
       "The source is an adaptation of a pinned publisher package; historical pre-optimization ancestry and general task benefit remain unresolved.",
       "Manager branch updates and upstream rebases require reviewed full-package diffs; unattended update is not admitted."
     ]
+  },
+  "runtime_risk": {
+    "level": "high",
+    "basis": "An MCP server can grant agents API and local-tool access; authentication, transport, and tool effects are security boundaries.",
+    "controls": "Keep read/write tools and auth explicit, use pinned SDKs, and test real client tool loops before deployment.",
+    "reviewed_entry_sha256": "04bbcda451c39a48302499514f481d4cd48cdcc539232bb7e4bb4d4bba15133f",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

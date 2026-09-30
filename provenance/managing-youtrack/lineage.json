@@ -117,5 +117,13 @@
     "Reference snippets use yt_get, yt_post, and yt_delete shorthand without bundled executable definitions; one candidate run checked that boundary and used direct curl.",
     "No live YouTrack identity, credential, project, read/write API loop, existing Desktop session reload, or broad task improvement has been accepted.",
     "The publisher declares Apache 2.0 in README but has no separate license file; this local projection is not a remote publication."
-  ]
+  ],
+  "runtime_risk": {
+    "level": "high",
+    "basis": "The package uses a YouTrack bearer token and supports create, update, delete, comments, tags, and work-item writes.",
+    "controls": "Use the exact authorized account and endpoint; never log bearer tokens; verify affected items after writes.",
+    "reviewed_entry_sha256": "cfeb250d69c38ecdebf78bbbc93cf9066f8d6766f40ac35a6a3f205630fea597",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  }
 }

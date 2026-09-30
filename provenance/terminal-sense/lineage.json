@@ -100,5 +100,13 @@
     "patch_success_line": 2235,
     "finding": "The preceding assistant statement planned a local Skill addition, and the following successful patch added this package without deleting an existing same-path package in that patch.",
     "boundary": "This establishes local assembly of the first observed file, not independent intellectual originality, absence of external inspiration or older installations, or task benefit of the current version."
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "The installed instructions may run local code, tests, notebooks, model evaluations, or diagnostic commands with compute cost and generated output.",
+    "controls": "Use a bounded owned process and exact working directory; inspect effects and remove only proved disposable output.",
+    "reviewed_entry_sha256": "65e09b8263c25b270cc3580d8ca9e6f0bcac1b4c526fc725980e9965488a3bc3",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

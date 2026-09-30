@@ -50,5 +50,13 @@
     "deployed_agents": [],
     "acceptance": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mattpocock-migration-2026-09-30/acceptance.json",
     "task_evidence": null
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "The installed instructions may create or edit task-owned local files, code, configuration, or derived artifacts.",
+    "controls": "Resolve the exact owner and target before writing; use focused tests, content checks, and a reversible local change.",
+    "reviewed_entry_sha256": "d1ac25511a936ff4250a48dbcefda363837d6bb9321b3cba73df99fa37270a75",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

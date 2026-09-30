@@ -76,5 +76,13 @@
     "installed_source_sha256_unchanged": "d762101feefa851b61fc8b5ffc57d5e570ba79a04b2b8ebfceef566ab588c176",
     "task_status": "hold: in the fair isolated pair the current description triggered the native Skill tool but the image-review task timed out; the description-only candidate did not trigger and returned a false arrow endpoint.",
     "decision": "Reject the description-only change, retain the current source and Codex/Claude deployments, and do not call OpenCode rendered-image review accepted. The candidate was never deployed."
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "The installed instructions may create or edit task-owned local files, code, configuration, or derived artifacts.",
+    "controls": "Resolve the exact owner and target before writing; use focused tests, content checks, and a reversible local change.",
+    "reviewed_entry_sha256": "d762101feefa851b61fc8b5ffc57d5e570ba79a04b2b8ebfceef566ab588c176",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

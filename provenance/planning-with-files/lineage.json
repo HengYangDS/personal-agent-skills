@@ -247,5 +247,13 @@
       "The fresh consumer explicitly read the installed Skill, so natural triggering and existing Desktop hot reload remain unverified.",
       "The release was reviewed and promoted manually; unattended branch updates remain disallowed."
     ]
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "The installed instructions may create or edit task-owned local files, code, configuration, or derived artifacts.",
+    "controls": "Resolve the exact owner and target before writing; use focused tests, content checks, and a reversible local change.",
+    "reviewed_entry_sha256": "de2733fbe94cdf3a334e52dc08b0fa673225b40ea12799c679e1193c05cc4e25",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

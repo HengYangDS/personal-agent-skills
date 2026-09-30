@@ -101,5 +101,13 @@
       "auth_required": false,
       "assessment": "One synthetic release-readiness task met the six stated safety and decision criteria; it did not establish comparative quality gain or cross-host/real release acceptance."
     }
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "The installed instructions may create or edit task-owned local files, code, configuration, or derived artifacts.",
+    "controls": "Resolve the exact owner and target before writing; use focused tests, content checks, and a reversible local change.",
+    "reviewed_entry_sha256": "0a2f2897efe185a029feef65218df4aabf03492266e3e0c84edcc44233f7a8cf",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

@@ -103,5 +103,13 @@
       "The two inspected catalog hits do not exhaust other publishers or differently named sources.",
       "No real-task A/B was run because both candidates fail source/host-fit preflight; the existing local synthetic comparison remains narrow."
     ]
+  },
+  "runtime_risk": {
+    "level": "high",
+    "basis": "CI and dependency changes can alter build, signing, secret, and release behavior across remote runners.",
+    "controls": "Read the exact failing job first; keep changes scoped and do not publish secrets or claim hosted acceptance from local tests.",
+    "reviewed_entry_sha256": "8736dfd498603b614698d54daea345cf57c9b804a76ccbdf5d0c28d7590fe432",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

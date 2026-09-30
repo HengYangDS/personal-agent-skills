@@ -131,5 +131,13 @@
       "The former short card's exact edit ancestry and broad task gain remain unresolved.",
       "Manager branch updates and upstream rebases require reviewed complete-package diffs and task acceptance."
     ]
+  },
+  "runtime_risk": {
+    "level": "high",
+    "basis": "PR comment handling reads account-bound review data and may lead to code changes or remote replies.",
+    "controls": "Use no-prompt read-only discovery; require the selected comment and separate approval for remote replies or pushes.",
+    "reviewed_entry_sha256": "a0a95423096d8241d2e48b1dc619764b83ed7ffb481eaba3c6a95e1163cda7a7",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }

@@ -82,5 +82,13 @@
     "manager_id": "f13af336-95bf-4127-8916-5085b9a4e086",
     "decision": "/Users/yheng/.codex/visualizations/2026/09/28/skills-convergence/legacy-skill-stack-doctor-retirement-2026-09-28/decision.md",
     "consumer_boundary": "Fresh read-only Codex CLI read the updated Skill, counted current roots correctly, attempted exact native Manager root, and explicitly labeled a metadata fallback after child CLI database-open failure. The parent host CLI succeeded. Desktop reload and general task gain remain unverified."
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "A Skill audit can read full package contents, local installation paths, and host policy before any installation decision.",
+    "controls": "Inspect the actual consumer and complete package; do not install or replace from a name or static score.",
+    "reviewed_entry_sha256": "c225f4bf01844b2d74d0ca7c05b8dfe19e2d0ae889f2ac5103f67cbe6619b8e3",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   }
 }
