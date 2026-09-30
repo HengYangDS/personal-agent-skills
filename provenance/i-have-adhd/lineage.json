@@ -1,0 +1,104 @@
+{
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "i-have-adhd",
+  "observed_at_utc": "2026-09-30T17:03:07.387756+00:00",
+  "source_class": "Publisher Git package at native selected immutable revision; no original authorship inference beyond publisher correspondence.",
+  "publisher_original_proven": "Full selected package file set and Git blob bytes match immutable publisher source; original intellectual authorship and all-agent task usefulness are not inferred.",
+  "publisher": {
+    "repository": "ayghri/i-have-adhd",
+    "commit": "839872f9d1cd634fed642b4589ce7226199cc15f",
+    "selected_release_or_version": null,
+    "package_path": "skills/i-have-adhd",
+    "url": "https://github.com/ayghri/i-have-adhd/tree/839872f9d1cd634fed642b4589ce7226199cc15f/skills/i-have-adhd",
+    "license": "MIT",
+    "license_notice_path": "provenance/i-have-adhd/LICENSE",
+    "license_notice_sha256": "8acbb618089b738404f76ac60fca1aaa995d9a87995eddf95f0b777acd7f7d2c",
+    "original_capture_path": "provenance/i-have-adhd/publisher-original",
+    "complete_manifest": {
+      "SKILL.md": {
+        "sha256": "3170b16ace00aecb0dd7feb54c0b5aa642e7502acda06ecd24fd89a11c7127e9",
+        "bytes": 7207,
+        "mode": 420
+      },
+      "agents/openai.yaml": {
+        "sha256": "2c51291283dcefdca43ca6b0c08172f225c7c26a9783ec444d6bdfa51ca96f8f",
+        "bytes": 238,
+        "mode": 420
+      },
+      "agents/gemini.toml": {
+        "sha256": "5108a6123beb9df24846e0dd3f902c652d18522dfbc56e5762032ea383041c62",
+        "bytes": 2157,
+        "mode": 420
+      }
+    },
+    "complete_publisher_tree_proof": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/source-and-real-task-admission/final-pinned-package-tree-proof.json"
+  },
+  "current_maintenance": {
+    "owner": "Existing official Skills Manager",
+    "native_manager_version": "1.40.2",
+    "manager_id": "58e3f1c3-750e-46f2-a4da-4f5c9d82623d",
+    "source_type": "git",
+    "source_ref": "https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd",
+    "selected_revision": "839872f9d1cd634fed642b4589ce7226199cc15f",
+    "library_package": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/i-have-adhd",
+    "library_head_before_audit": "4d0842445d1766c2901f51e124dc45a99209cf98",
+    "native_list_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/source-and-real-task-admission/native-manager-before-continuation.json",
+    "external_revision_metadata_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/source-and-real-task-admission/four-source-selected-revision-metadata.json",
+    "content_or_deployment_changed_by_this_batch": false,
+    "introduction_owner": "Concurrent foreign installer/agent; preserved, not installed by this batch"
+  },
+  "consumers": {
+    "explicit_manager_deployments": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "jetbrains_codex",
+      "junie",
+      "kimi",
+      "muse_code",
+      "omp_agent",
+      "opencode",
+      "qoder",
+      "qwen_code",
+      "trae_cn",
+      "workbuddy"
+    ],
+    "count_boundary": "Explicit links are not loaded/model-task acceptance and compatibility roots expose additional entries.",
+    "offline_native_codex_catalog": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/source-and-real-task-admission/native-full-catalog-preflight.json",
+    "offline_native_cursor_reader": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/source-and-real-task-admission/cursor-native-offline-reader-acceptance.json",
+    "task_boundary": "No user invocation occurred in this task; reading for provenance is not activation. Native Cursor reader preserves disableModelInvocation=true."
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "Session-persistent output style includes a medical reader assumption, time estimates and presentation defaults. Native metadata requires manual invocation.",
+    "controls": "Manual opt-in only. Do not infer a medical diagnosis or enable the style automatically. Preserve completeness and safety/uncertainty; explicitly stop when requested. Gemini custom command is an additional optional native adapter, not installed merely by projecting the package.",
+    "reviewed_entry_sha256": "3170b16ace00aecb0dd7feb54c0b5aa642e7502acda06ecd24fd89a11c7127e9",
+    "reviewed_at_utc": "2026-09-30T17:03:07.387756+00:00",
+    "scope": "Potential effects of full current instructions; not a runtime script security audit or current account authorization."
+  },
+  "admission": {
+    "decision": "on-demand",
+    "reason": "Retain existing manual-only complete package and publisher agent metadata. Codex/Cursor offline manual-routing metadata verified; no style task or all-agent behavioral adoption claimed.",
+    "revisit": "Next task explicitly requesting this capability, or an upstream/consumer effect-contract change; no scheduled check."
+  },
+  "update_boundary": "Keep one native Manager package ID and current deployment choices. Stage complete immutable publisher updates, compare all files/modes and effect changes, preserve preimage and a rollback rehearsal, then test the exact consumer. No shortening, blind latest update, vendor patch or parallel manager.",
+  "rollback": {
+    "scope": "This batch changes only source/provenance and inventory records; native package/config/deployment state is unchanged.",
+    "native_future_changes": "Use official Manager exact-package dry-run/export/undeploy/restore after consumer preflight. Preserve original packages, foreign state and disabled choices."
+  },
+  "limits": [
+    "Current installation does not prove every agent is configured, authenticated, running or has loaded the package.",
+    "Offline reader/parser success does not prove an IDE model task or reliable natural triggering.",
+    "No runtime configuration, credentials, sessions, model selection, scheduler or vendor source changed."
+  ],
+  "manual_invocation_metadata": {
+    "disable-model-invocation": true,
+    "openai_allow_implicit_invocation": false,
+    "cursor_native_disableModelInvocation": true,
+    "gemini_command_file": "publisher-original/agents/gemini.toml",
+    "gemini_command_projection_installed_by_this_batch": false
+  }
+}
