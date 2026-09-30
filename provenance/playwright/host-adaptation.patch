@@ -1,6 +1,6 @@
 --- a/SKILL.md
 +++ b/SKILL.md
-@@ -1,35 +1,24 @@
+@@ -1,65 +1,52 @@
  ---
  name: "playwright"
 -description: "Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrapper script."
@@ -27,7 +27,8 @@
  ```
  
 -If it is not available, pause and ask the user to install Node.js/npm (which provides `npx`). Provide these steps verbatim:
--
++On this workstation Homebrew Core owns stable `playwright-cli`. If it is absent, stop and report the missing host capability; do not invoke `npx`, install an npm-global copy, or install a browser as a task fallback. Use an already installed browser channel; `--browser chrome` selects this workstation's Chrome without fetching a new browser.
+ 
 -```bash
 -# Verify Node/npm are installed
 -node --version
@@ -39,14 +40,18 @@
 -```
 -
 -Once `npx` is present, proceed with the wrapper script. A global install of `playwright-cli` is optional.
-+On this workstation Homebrew Core owns stable `playwright-cli`. If it is absent, stop and report the missing host capability; do not invoke `npx`, install an npm-global copy, or install a browser as a task fallback. Use an already installed browser channel; `--browser chrome` selects this workstation's Chrome without fetching a new browser.
- 
+-
  ## Skill path (set once)
  
-@@ -39,26 +28,24 @@
++Resolve `SKILL_DIR` from the current agent's installed `playwright/SKILL.md` entry. Set it to the directory containing that file; do not infer another agent's Skill root or the project directory.
++
+ ```bash
+-export CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
+-export PWCLI="$CODEX_HOME/skills/playwright/scripts/playwright_cli.sh"
++export PWCLI="${SKILL_DIR:?Set SKILL_DIR to this installed Skill directory}/scripts/playwright_cli.sh"
  ```
  
- User-scoped skills install under `$CODEX_HOME/skills` (default: `~/.codex/skills`).
+-User-scoped skills install under `$CODEX_HOME/skills` (default: `~/.codex/skills`).
 +Choose a unique task-owned session name and pass `-s=<name>` on every command. If one caller-owned shell runs the entire loop, `PLAYWRIGHT_CLI_SESSION=<name>` can instead be exported for the wrapper. Do not reuse or close another task's session, and close only the exact owned session at the end.
  
  ## Quick start
@@ -72,15 +77,16 @@
  ```
  
 -If the user prefers a global install, this is also valid:
--
++For the snippets below, keep using the same task-owned `-s=<name>` or the wrapper's `PLAYWRIGHT_CLI_SESSION`; the examples show only task-specific arguments.
+ 
 -```bash
 -npm install -g @playwright/cli@latest
 -playwright-cli --help
 -```
-+For the snippets below, keep using the same task-owned `-s=<name>` or the wrapper's `PLAYWRIGHT_CLI_SESSION`; the examples show only task-specific arguments.
- 
+-
  ## Core workflow
  
+ 1. Open the page.
 @@ -121,13 +108,13 @@
  
  ## Wrapper script
@@ -107,18 +113,20 @@
  - Default to CLI commands and workflows, not Playwright test specs.
 --- a/references/cli.md
 +++ b/references/cli.md
-@@ -1,6 +1,9 @@
+@@ -1,14 +1,18 @@
  # Playwright CLI Reference
  
 -Use the wrapper script unless the CLI is already installed globally:
 +Use the already installed `playwright-cli` on PATH. On this workstation its
 +installation owner is Homebrew Core; do not use `npx` or npm as an automatic
-+fallback. This package's wrapper under `$CODEX_HOME/skills/playwright/scripts/`
-+delegates to that same executable without downloading another copy.
++fallback. Resolve `SKILL_DIR` from the current agent's installed
++`playwright/SKILL.md` entry. The wrapper in that package delegates to the same
++executable without downloading another copy.
  
  ```bash
- export CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
-@@ -8,7 +11,8 @@
+-export CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
+-export PWCLI="$CODEX_HOME/skills/playwright/scripts/playwright_cli.sh"
++export PWCLI="${SKILL_DIR:?Set SKILL_DIR to this installed Skill directory}/scripts/playwright_cli.sh"
  "$PWCLI" --help
  ```
  

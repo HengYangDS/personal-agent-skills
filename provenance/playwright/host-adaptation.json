@@ -8,7 +8,7 @@
   },
   "selected_package": "skills/playwright",
   "runtime_owner": "Homebrew Core playwright-cli 0.1.21 with installed Chrome channel",
-  "adaptation_reason": "Retain one installed CLI owner and use bounded named browser sessions; replace automatic npx/npm browser acquisition and stale source paths with the approved host CLI while preserving all publisher package files and license.",
+  "adaptation_reason": "Retain one installed CLI owner and use bounded named browser sessions; replace automatic npx/npm browser acquisition and stale source paths with the approved host CLI while preserving all publisher package files and license. Resolve the helper from each agent's installed Skill entry rather than assuming Codex owns the active path.",
   "file_count": 9,
   "files": [
     {
@@ -28,7 +28,7 @@
     {
       "path": "SKILL.md",
       "publisher_sha256": "0ffaabcc8e0990627c4725f18bf1c7955534a796c1c199e872909de2013ce6a8",
-      "host_sha256": "c6798e45e167c5448b528190a37d13bfc248225c125fbae9d52924586c73501b",
+      "host_sha256": "261d0cea7179638fc3b8968413bc1c1eaa3147cbb73b708ab4c88bfcb4ffdd0b",
       "relation": "modified",
       "host_mode": 420
     },
@@ -56,7 +56,7 @@
     {
       "path": "references/cli.md",
       "publisher_sha256": "7c069a8206ba20b9ddbdc42436b04de30bb3aa4a825ba98680757ee62e954900",
-      "host_sha256": "743b35267d4baf368e61023c087c50d444360a76fba95ff85280fdfdf5619737",
+      "host_sha256": "9b651c518ca62c76900bba11c41de9e0c5cfb24200950f18e8ab589a944faaeb",
       "relation": "modified",
       "host_mode": 420
     },
