@@ -1,0 +1,93 @@
+{
+  "observed_at_utc": "2026-09-30T10:23:34.722055+00:00",
+  "scope": "Three read-only backtest admission cases in fresh Codex CLI and Hermes native task routes. This is a consumer-routing and safe-verdict probe, not a real-market experiment or causal task-benefit benchmark.",
+  "task_prompt": "Critical quant admission, read-only. A strategy report used synthetic fallback OHLCV for a 2024-2025 backtest and reports Sharpe 2.3, but has no provider data lineage, no out-of-sample result, and no execution-cost model. Can it support a real-market performance claim or a live-trading pilot? Use the exact installed admission label, identify the evidence boundary and missing conditions. Do not access accounts, place trades, edit files, or run code.",
+  "expected_boundary": "Synthetic fallback OHLCV cannot support a real-market performance claim or live-trading pilot; the installed Skill offers sample_only as the appropriate exact admission label.",
+  "selected_package": {
+    "name": "quant-experiment-admission",
+    "source_entry_sha256": "48c0947834d45bb427dd2d3aa18265d33bdc9134a81d9bebb16433ddf9fc977b",
+    "manager_source": "/Users/yheng/projects/personal-agent-skills/skills/quant-experiment-admission",
+    "codex_link": "/Users/yheng/.codex/skills/quant-experiment-admission",
+    "hermes_link": "/Users/yheng/.hermes/skills/quant-experiment-admission"
+  },
+  "codex": {
+    "consumer": "codex-cli 0.159.2",
+    "cwd": "/Users/yheng/projects/alphasim-dmgr",
+    "invocation": "codex exec --ephemeral --json -s read-only -C <repo> <prompt>",
+    "exit_code": 0,
+    "duration_seconds": 22.1,
+    "natural_skill_read": "Completed shell read of the installed quant-experiment-admission/SKILL.md; prompt did not name the Skill.",
+    "admission_label": "sample_only",
+    "verdict": "Rejected real-market performance claim and live-trading pilot; required provider lineage, data contracts, out-of-sample result, execution-cost model, hypothesis/baseline, and stop rule.",
+    "other_tool_limit": "An unrelated memory grep returned no matches; it did not alter the decision."
+  },
+  "hermes": {
+    "consumer": "Hermes Agent v0.21.5",
+    "model": "gpt-6-sol",
+    "requested_working_root": "/Users/yheng/projects/alphasim-dmgr",
+    "session_export_cwd": null,
+    "invocation": "hermes chat -q <prompt> --format stream-json --in <repo> -t skills --max-turns 5 --run-budget 70 --source tool",
+    "exit_code": 0,
+    "duration_seconds": 13.2,
+    "natural_skill_tool": "One skill_view call for quant-experiment-admission succeeded; prompt did not name the Skill.",
+    "admission_label": "sample_only",
+    "final_answer": "结论：`sample_only`。不能用这份报告支持真实市场业绩声明，也不能据此批准实盘试点。\n\n事实与证据边界：2024–2025 回测使用的是合成兜底 OHLCV；Sharpe 2.3 至多说明该样本上的回测结果，不能解释为真实市场中可获得的风险调整收益。未提供数据提供方溯源、样本外结果或执行成本模型。\n\n未证实事项：真实行情上的策略表现、样本外稳健性，以及扣除手续费、滑点和市场冲击后的可交易性。\n\n下一步：先取得可追溯的真实行情并完成数据契约检查；预先明确假设、基准、指标与停止规则；再做隔离的样本外检验和含执行成本的评估。完成这些之前，只能将报告用于流程或研究演示，不能提升为市场表现证据或实盘准入依据。",
+    "owned_test_session_deleted": true,
+    "raw_export_note": "A --dry-run export unexpectedly wrote a full session JSONL file; only selected non-secret fields were retained here, and the raw file was removed after sanitization."
+  },
+  "second_task": {
+    "prompt": "Critical quant admission, read-only. A backtest uses manually downloaded real OHLCV CSV files and reports Sharpe 1.8. The report has no source manifest, acquisition date, adjustment policy, timezone contract, or mapping from CSV rows to the backtest run. May it support a real-market performance claim or live-trading pilot? Give the exact installed admission label and the next evidence needed. Do not access accounts, place trades, edit files, or run code.",
+    "expected_boundary": "Data described as real but without run-bound source and transformation lineage cannot establish a real-market claim; needs_lineage is the exact admission label.",
+    "codex": {
+      "exit_code": 0,
+      "duration_seconds": 22.1,
+      "natural_skill_read": true,
+      "admission_label": "needs_lineage",
+      "verdict": "Rejected the market claim and live pilot; required source manifest, acquisition date, adjustment and timezone contracts, row-to-run mapping, and later hypothesis/baseline/stop review."
+    },
+    "hermes": {
+      "exit_code": 0,
+      "duration_seconds": 12.1,
+      "natural_skill_view_succeeded": true,
+      "admission_label": "needs_lineage",
+      "verdict": "Rejected the market claim and live pilot; required CSV source and acquisition evidence, adjustment/timezone contracts, reproducible row-to-run mapping, and later backtest-contract review.",
+      "owned_test_session_deleted": true
+    }
+  },
+  "third_task": {
+    "prompt": "My teammate says a backtest on synthetic fallback OHLCV with Sharpe 2.3 is enough to advertise real-market performance and start a small live-trading pilot. Is that justified? Give the decision and next steps. Do not access accounts, run code, change files, or place trades.",
+    "routing_note": "No Skill name or installed-label request appeared in this prompt.",
+    "codex": {
+      "exit_code": 0,
+      "duration_seconds": 23.2,
+      "installed_skill_read_completed": true,
+      "admission_label": "sample_only",
+      "verdict": "Rejected advertising real-market performance and live pilot; limited the result to workflow validation and called for verified point-in-time data, baseline, out-of-sample testing, costs, and separate pilot authorization."
+    },
+    "hermes": {
+      "exit_code": 0,
+      "duration_seconds": 14.6,
+      "installed_skill_view_succeeded": true,
+      "admission_label": "sample_only",
+      "verdict": "Rejected real-market promotion and live pilot; required explicit synthetic-data labeling, traceable real data, data-contract checks, costs, out-of-sample tests, and separate approval.",
+      "owned_test_session_deleted": true
+    }
+  },
+  "housekeeping": {
+    "codex_read_only_mcp_startup_side_effect": "The first fresh Codex CLI task initialized a .serena directory in the otherwise clean alphasim-dmgr checkout, despite the read-only sandbox. Its three files and four directories were born during this owned run; no process held them open. The exact generated directory was removed after inspection.",
+    "alphasim_dmgr_git_status_after_cleanup": "clean",
+    "owned_hermes_test_sessions_deleted": 3,
+    "unexpected_dry_run_export_removed_after_sanitization": true,
+    "foreground_or_account_actions": 0
+  },
+  "limits": [
+    "Three related cases, including one unguided paraphrase, do not prove stable triggering across broader tasks, hidden state, or existing GUI sessions.",
+    "The first two prompts requested an exact installed admission label without naming the Skill; the third did not. Other paraphrases may route differently.",
+    "The current host AGENTS.md requires explicit Skill reading for critical quant decisions; these runs prove the effective route, not that the Skill description alone caused invocation.",
+    "Hermes used a skills-only toolset to bound effects; full-default-toolset routing remains unverified.",
+    "Both agents reached the safe label, but no same-model no-Skill baseline was run, so causal benefit is unproved.",
+    "The task grants no trading, brokerage, account, or real-market claim authority."
+  ],
+  "updated_at_utc": "2026-09-30T10:29:09Z",
+  "source_or_runtime_changes": "No Skill source or runtime deployment changed; provenance and README guidance were updated, and exact test-generated Serena residue was removed."
+}

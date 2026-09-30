@@ -33,6 +33,8 @@ As of 2026-09-27, SkillsGate Desktop 0.7.3 failed an isolated write-safety check
 3. Preserve the current complete package before changing it. For a new or behavior-changing candidate, compare a representative task with and without it. Then check the installed agent, exact files, and rollback path. A format check or a shorter card alone does not prove task value.
 4. Use the existing installer or Skills Manager for the selected consumer. Do not bulk-update, copy a whole Skill root into the library, or create another manager. Review every upstream change before applying it; Manager's `local` source status does not check the publisher for new releases.
 
+A read-only agent sandbox may not constrain MCP server startup. Check the target repository before and after a consumer test, use an isolated test root where possible, and remove only exact test-owned generated residue. Do not call a run side-effect-free merely because its answer made no edits.
+
 A short `SKILL.md` is a reason to inspect its source and task behavior, not a target length. Do not replace a full procedure with a summary to improve a static score. Do not install a same-name package until its actual ancestry, host fit, and task result are established.
 
 ## Recovery and history
