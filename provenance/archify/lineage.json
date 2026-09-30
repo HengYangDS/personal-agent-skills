@@ -49,13 +49,12 @@
   },
   "runtime_risk": {
     "level": "medium",
-    "basis": "The renderer writes self-contained HTML and export artifacts that may contain private architecture details.",
-    "controls": "Write only to the chosen task output, inspect the rendered result, and avoid publishing private diagrams without authorization.",
-    "reviewed_entry_sha256": "8496cd821557d86916b814ac128b5cf70d4c6ae6d73af349b1de78dcb60f4dea",
-    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
-    "scope": "The prior instruction review covered v2.16.0; the current v3.0.1 entry was read and exercised, but a full executable security review and other-Agent task acceptance are not claimed.",
-    "reviewed_version": "v2.16.0",
-    "current_entry_sha256": "66dfe99b35d7ceff95bcbdb00f138b8b3ec8094629acf69efba1eeda1013aaf3"
+    "basis": "The v3.0.1 instructions write diagram HTML and local export or browser-capture evidence, inspect selected repository files, and run a bounded upstream update check during delivery. Diagrams may contain private architecture details.",
+    "controls": "Use the task-selected source and output directory, preserve source meaning, inspect requested visual evidence, and authorize any external publication separately. The update notice is informational; installation and active desktop opening need their own requested task.",
+    "reviewed_entry_sha256": "66dfe99b35d7ceff95bcbdb00f138b8b3ec8094629acf69efba1eeda1013aaf3",
+    "reviewed_at_utc": "2026-09-30T13:21:44+00:00",
+    "scope": "Current installed Skill instructions and referenced delivery/update contracts reviewed. This is instruction-level risk classification; full executable security review, broad task reliability, and other-Agent acceptance remain unproved.",
+    "reviewed_version": "v3.0.1"
   },
   "pre_upgrade_decision": {
     "status": "defer_global_update",
@@ -125,5 +124,30 @@
     },
     "decision": "Do not mutate the historical Atlas input or roll back the global Skill to clear an apparent current migration task. A new request to republish that old input must choose a source-owned edition or an explicit project-pinned legacy renderer and qualify the result separately.",
     "limits": "The old repository README successor link points to a path not present at its historical name; this check identifies the current canonical Architecture Publisher checkout but does not repair the foreign historical lane or prove its current publication acceptance."
+  },
+  "runtime_risk_previous_review_2026_09_30": {
+    "reviewed_version": "v2.16.0",
+    "reviewed_entry_sha256": "8496cd821557d86916b814ac128b5cf70d4c6ae6d73af349b1de78dcb60f4dea",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00"
+  },
+  "perceptual_layout_review_2026_09_30": {
+    "observed_at_utc": "2026-09-30T13:26:46+00:00",
+    "scope": "One preserved Architecture Publisher task artifact; background capture and one placement-only repair using installed Archify 3.0.1.",
+    "original_candidate_sha256": "fe70f0f593ff8781fe2ed8cbcfa9162fc16b0fe8d96605e7f01ad8bf1b9e490f",
+    "original_artifact_sha256": "849ccc7969f12e0cfb572feb8781d24b4e29c3f94b03966d6232c9ad61d90708",
+    "selected_candidate_sha256": "f839307972d32f60fa6a8eb744862687a21405ceb31cd5cd9f2b195eda2ed491",
+    "selected_artifact_sha256": "f79248715b168cb5e4f1a2e051600ccebe8d63b38c25830c5e6d3d5928add222",
+    "selected_artifact": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/archify-global-v3-2026-09-30/codex-task/.archify/architecture-publisher-authority-20260930-193910/layout-review/architecture-publisher.html",
+    "automated_gates": "validate, deliver, strict provenance check, browser-check, and visual-check passed.",
+    "perceptual_review": "The primary agent inspected light and dark PNGs at 1440x900 and 2048x1320. The selected layout shows the same 10 nodes and 9 directed labeled relationships with no overlap, clipping, or ambiguous arrowhead; the Edition editing branch joins Publisher build, and the main path continues through Qualification, acceptance, and publication.",
+    "semantic_delta": "Only component positions and the output path changed. All node types, labels, sublabels, sizes, directed connections, and four supporting cards are identical.",
+    "baseline_visual_gap": "At 1440x900 the former layout had excessive blank area, a scattered editorial branch, and 6.90px minimum projected relationship text.",
+    "selected_visual_result": "Accepted for this bounded architecture explanation after one coherent reflow. Minimum projected relationship text increased to 7.52px; default viewport is contained. Larger-display rendering is readable; small secondary labels may still need zoom.",
+    "source_scope": "The input describes the selected README and product-contract evidence. No actual product publication or external adopter acceptance is asserted.",
+    "captures_receipt": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/archify-global-v3-2026-09-30/codex-task/.archify/architecture-publisher-authority-20260930-193910/layout-review/visual-check/architecture-publisher.visual-check.json",
+    "all_sidecar_hashes_verified": true,
+    "preimage_retained": true,
+    "foreground_actions": 0,
+    "limitations": "This demonstrates the primary agent using the installed Skill workflow. It does not estimate independent agent task benefit, repeated natural triggering, or other-consumer visual quality."
   }
 }
