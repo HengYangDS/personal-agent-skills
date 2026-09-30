@@ -1,0 +1,49 @@
+{
+  "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
+  "package": "domain-modeling",
+  "observed_at_utc": "2026-09-30T04:35:44.823444+00:00",
+  "source_class": "Publisher-linked host terminology adaptation; first author and historical edit chain not inferred.",
+  "publisher": {
+    "repository": "https://github.com/mattpocock/skills",
+    "commit": "d81f3a183412e71a5b1e84ca21bc1a35eea03a60",
+    "package_path": "skills/engineering/domain-modeling",
+    "license": "MIT",
+    "root_license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "file_git_blobs": {
+      "ADR-FORMAT.md": "d7e61f30a9fd8ca70d9ee68f019c2a9ebf2d13f7",
+      "GLOSSARY-FORMAT.md": "9c0b4c7a2e8507c23cbb5e0baa66d81699321cc6",
+      "SKILL.md": "a4438c6879c517d1a08e2b5fbca049b632688dfe",
+      "agents/openai.yaml": "7f1522d2f11506ee205275ab7c282aa52366ecf6"
+    }
+  },
+  "host_adaptation": {
+    "selected_package_path": "skills/domain-modeling",
+    "original_file_for_local": {
+      "SKILL.md": "SKILL.md",
+      "CONTEXT-FORMAT.md": "GLOSSARY-FORMAT.md",
+      "ADR-FORMAT.md": "ADR-FORMAT.md",
+      "agents/openai.yaml": "agents/openai.yaml"
+    },
+    "changed_local_paths": [
+      "CONTEXT-FORMAT.md",
+      "SKILL.md"
+    ],
+    "description": "The selected package retains the installed CONTEXT.md vocabulary where the publisher package uses GLOSSARY.md. This is not represented as a publisher original.",
+    "complete_current_package_preserved": true
+  },
+  "selected_package": {
+    "files_sha256": {
+      "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+      "SKILL.md": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+      "CONTEXT-FORMAT.md": "17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13",
+      "ADR-FORMAT.md": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0",
+      "agents/openai.yaml": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b"
+    },
+    "file_count": 5,
+    "publisher_license_included": true
+  },
+  "task_baseline": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mattpocock-migration-2026-09-30/before-task.json",
+  "deployment_plan": "Preserve existing seven-agent exposure",
+  "acceptance_limit": "Source staged only. Installed consumer, general task benefit, Claude task, and other agent task acceptance pending.",
+  "update_boundary": "Review upstream changes against this exact commit and the complete selected package. Never blindly overwrite the host adaptation."
+}

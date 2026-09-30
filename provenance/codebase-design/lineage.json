@@ -1,0 +1,48 @@
+{
+  "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
+  "package": "codebase-design",
+  "observed_at_utc": "2026-09-30T04:35:44.821160+00:00",
+  "source_class": "Publisher-linked host terminology adaptation; first author and historical edit chain not inferred.",
+  "publisher": {
+    "repository": "https://github.com/mattpocock/skills",
+    "commit": "d81f3a183412e71a5b1e84ca21bc1a35eea03a60",
+    "package_path": "skills/engineering/codebase-design",
+    "license": "MIT",
+    "root_license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "file_git_blobs": {
+      "DEEPENING.md": "cd94075cfd754d147555c5d747a16431ed4c7dd8",
+      "DESIGN-IT-TWICE.md": "d0990138c35c800bd821289a73115e52680c1620",
+      "SKILL.md": "3f63c8146dd2604b419c929e9876b90c30d410e9",
+      "agents/openai.yaml": "3180715edb37f6e96bec42f92f00169faa8886ef"
+    }
+  },
+  "host_adaptation": {
+    "selected_package_path": "skills/codebase-design",
+    "original_file_for_local": {
+      "DESIGN-IT-TWICE.md": "DESIGN-IT-TWICE.md",
+      "SKILL.md": "SKILL.md",
+      "DEEPENING.md": "DEEPENING.md",
+      "agents/openai.yaml": "agents/openai.yaml"
+    },
+    "changed_local_paths": [
+      "DESIGN-IT-TWICE.md"
+    ],
+    "description": "The selected package retains the installed CONTEXT.md vocabulary where the publisher package uses GLOSSARY.md. This is not represented as a publisher original.",
+    "complete_current_package_preserved": true
+  },
+  "selected_package": {
+    "files_sha256": {
+      "DESIGN-IT-TWICE.md": "8e740bf98446dbd4dfdc132ac4346d9a7eedaf93de6a495889171cf7f99f16bd",
+      "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+      "SKILL.md": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
+      "DEEPENING.md": "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1",
+      "agents/openai.yaml": "edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f"
+    },
+    "file_count": 5,
+    "publisher_license_included": true
+  },
+  "task_baseline": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mattpocock-migration-2026-09-30/before-task.json",
+  "deployment_plan": "Preserve existing seven-agent exposure",
+  "acceptance_limit": "Source staged only. Installed consumer, general task benefit, Claude task, and other agent task acceptance pending.",
+  "update_boundary": "Review upstream changes against this exact commit and the complete selected package. Never blindly overwrite the host adaptation."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
+  "package": "improve-codebase-architecture",
+  "observed_at_utc": "2026-09-30T04:35:44.825389+00:00",
+  "source_class": "Publisher-linked host terminology adaptation; first author and historical edit chain not inferred.",
+  "publisher": {
+    "repository": "https://github.com/mattpocock/skills",
+    "commit": "d81f3a183412e71a5b1e84ca21bc1a35eea03a60",
+    "package_path": "skills/engineering/improve-codebase-architecture",
+    "license": "MIT",
+    "root_license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "file_git_blobs": {
+      "HTML-REPORT.md": "e39e8255b8797cf8257d014fb6658fb533f3a399",
+      "SKILL.md": "44cc7d3136c44534d68ac523fa6cd37e759d2846",
+      "agents/openai.yaml": "706fdca096da5937fe57875a9154017d50668c42"
+    }
+  },
+  "host_adaptation": {
+    "selected_package_path": "skills/improve-codebase-architecture",
+    "original_file_for_local": {
+      "SKILL.md": "SKILL.md",
+      "HTML-REPORT.md": "HTML-REPORT.md",
+      "agents/openai.yaml": "agents/openai.yaml"
+    },
+    "changed_local_paths": [
+      "SKILL.md"
+    ],
+    "description": "The selected package retains the installed CONTEXT.md vocabulary where the publisher package uses GLOSSARY.md. This is not represented as a publisher original.",
+    "complete_current_package_preserved": true
+  },
+  "selected_package": {
+    "files_sha256": {
+      "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+      "SKILL.md": "d1ac25511a936ff4250a48dbcefda363837d6bb9321b3cba73df99fa37270a75",
+      "HTML-REPORT.md": "581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528",
+      "agents/openai.yaml": "c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1"
+    },
+    "file_count": 4,
+    "publisher_license_included": true
+  },
+  "task_baseline": null,
+  "deployment_plan": "Retain in Manager library on demand; do not open a frontend window during this migration.",
+  "acceptance_limit": "Source staged only. Installed consumer, general task benefit, Claude task, and other agent task acceptance pending.",
+  "update_boundary": "Review upstream changes against this exact commit and the complete selected package. Never blindly overwrite the host adaptation."
+}
