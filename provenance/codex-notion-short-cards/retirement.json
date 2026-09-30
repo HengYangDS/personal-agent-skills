@@ -1,0 +1,72 @@
+{
+  "schema_version": "personal-agent-skills-retirement-v1",
+  "observed_at_utc": "2026-09-30T11:52:02Z",
+  "decision": "Retire only the four untracked Codex Notion short cards from active Skill discovery; do not install the official package or configure Notion automatically.",
+  "basis": "A byte-level comparison with openai/skills at the pinned commit found four 8-line local single-file cards versus 56-60-line publisher entries with supporting package resources. Codex MCP inventory has no Notion server, and the publisher entries instruct the agent to add Notion MCP and run OAuth login, which is outside this unattended change.",
+  "publisher_repository": "https://github.com/openai/skills",
+  "publisher_commit": "49f948faa9258a0c61caceaf225e179651397431",
+  "other_agents": "No Manager Notion deployment exists. This decision does not remove native/bundled skills from other agents or claim running sessions unloaded them.",
+  "rollback": "Use each embedded preimage_text and preimage_mode to restore the exact former Codex directory after a task-specific decision; do not call it the publisher original.",
+  "entries": [
+    {
+      "local_name": "notion-knowledge-capture",
+      "local_owner": "unmanaged physical Codex user Skill directory; creator and first source not proven",
+      "former_consumer_path": "$HOME/.codex/skills/notion-knowledge-capture",
+      "preimage_sha256": "d35a090934098f3856598b2e08092f712d36723affd3bd77a9a07f0410e240bb",
+      "preimage_mode": "0o644",
+      "preimage_text": "---\nname: notion-knowledge-capture\ndescription: Use when the user asks to capture or organize source-backed knowledge in Notion.\n---\n\n# Notion Knowledge Capture\n\nIdentify the exact page or database, source, owner, and freshness. Preserve citations and distinguish verified facts from interpretation. Do not connect, log in, create, or update Notion content merely because this Skill is selected. If an authorized Notion tool is unavailable, prepare a draft from supplied material and say that nothing was saved. Write only to an exact user-authorized target.\n",
+      "preimage_lines": 8,
+      "matching_publisher_package": "notion-knowledge-capture",
+      "publisher_url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-knowledge-capture",
+      "publisher_skill_sha256": "b49383b229bc766190ea22bb58502cfcf7e08449f5fce55a104eef1e54e27f00",
+      "publisher_skill_lines": 56,
+      "comparison": "Not byte-identical: local single-file short card omits publisher references, examples, evaluation, assets, and full workflow. Exact historical ancestry is not established."
+    },
+    {
+      "local_name": "notion-meeting-intelligence",
+      "local_owner": "unmanaged physical Codex user Skill directory; creator and first source not proven",
+      "former_consumer_path": "$HOME/.codex/skills/notion-meeting-intelligence",
+      "preimage_sha256": "92990ef86cdd0021d62e9f7adb8bb188f1600fa0bdd83fa8826d74ac071b2a9a",
+      "preimage_mode": "0o644",
+      "preimage_text": "---\nname: notion-meeting-intelligence\ndescription: Use when the user asks to prepare or capture meeting decisions and actions in Notion.\n---\n\n# Notion Meeting Intelligence\n\nSeparate agenda, decisions, action items, risks, owners, and due dates. Verify any claimed Notion source through an authorized connector or user-provided export. If no connector is available, offer a draft; do not claim it was saved. Never create or modify a Notion page without the user's exact target and write request.\n",
+      "preimage_lines": 8,
+      "matching_publisher_package": "notion-meeting-intelligence",
+      "publisher_url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-meeting-intelligence",
+      "publisher_skill_sha256": "bad61faccbbe0f2cab53bcfbc4cb22f847ba8593ef14c2e37fea5b9b03346332",
+      "publisher_skill_lines": 60,
+      "comparison": "Not byte-identical: local single-file short card omits publisher references, examples, evaluation, assets, and full workflow. Exact historical ancestry is not established."
+    },
+    {
+      "local_name": "notion-research",
+      "local_owner": "unmanaged physical Codex user Skill directory; creator and first source not proven",
+      "former_consumer_path": "$HOME/.codex/skills/notion-research",
+      "preimage_sha256": "f24de938fbb84ed7c4d22aa1840865c9a84828b302ee4d2b0ec9a85f399d20e5",
+      "preimage_mode": "0o644",
+      "preimage_text": "---\nname: notion-research\ndescription: Use when the user asks to research a specified Notion page or workspace and produce a source-linked brief.\n---\n\n# Notion Research Documentation\n\nConfirm the question, scope, audience, and exact Notion source. Read through an authorized connector or supplied export, cite the underlying pages, and separate evidence from interpretation. Do not add an MCP server, start OAuth login, or claim workspace coverage when the source is unavailable. If access is missing, state the gap and work only from material the user supplies.\n",
+      "preimage_lines": 8,
+      "matching_publisher_package": "notion-research-documentation",
+      "publisher_url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-research-documentation",
+      "publisher_skill_sha256": "e88a46da978cf6f088a788fa92ee736df699a355a72f41f14bdc258bf3ef57e7",
+      "publisher_skill_lines": 59,
+      "comparison": "Not byte-identical: local single-file short card omits publisher references, examples, evaluation, assets, and full workflow. Exact historical ancestry is not established."
+    },
+    {
+      "local_name": "notion-spec",
+      "local_owner": "unmanaged physical Codex user Skill directory; creator and first source not proven",
+      "former_consumer_path": "$HOME/.codex/skills/notion-spec",
+      "preimage_sha256": "1b506e8c363e9d147e308756df34c403a67751ff661627ee31dcac4215c45e3a",
+      "preimage_mode": "0o644",
+      "preimage_text": "---\nname: notion-spec\ndescription: Use when the user asks to implement a specification stored in Notion or turn it into scoped tasks.\n---\n\n# Notion Spec To Implementation\n\nRead the exact specification through an authorized connector or supplied export. Extract requirements, acceptance criteria, dependencies, and unresolved ambiguity before implementation. Do not install a connector, log in, create tasks, or write to Notion as a default step. If access is unavailable, request the source or state the limit; never claim the spec was fetched. Any Notion write needs an exact user-authorized target.\n",
+      "preimage_lines": 8,
+      "matching_publisher_package": "notion-spec-to-implementation",
+      "publisher_url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-spec-to-implementation",
+      "publisher_skill_sha256": "6e22c4c6df441e849fa6b4b825371b579c9bb4896f97bedca5f8536020427a81",
+      "publisher_skill_lines": 58,
+      "comparison": "Not byte-identical: local single-file short card omits publisher references, examples, evaluation, assets, and full workflow. Exact historical ancestry is not established."
+    }
+  ],
+  "retirement_status": "verified_removed_from_codex_user_skill_root",
+  "retired_at_utc": "2026-09-30T11:52:30Z",
+  "post_removal_entry_count": 91,
+  "post_removal_limits": "This checks filesystem discovery only. Existing running Agent sessions may still retain previously loaded instructions; no Notion account or connector was changed."
+}
