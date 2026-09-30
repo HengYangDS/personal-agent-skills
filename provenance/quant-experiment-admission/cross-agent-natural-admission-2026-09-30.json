@@ -73,10 +73,26 @@
       "owned_test_session_deleted": true
     }
   },
+  "hermes_full_default_followup": {
+    "observed_at_utc": "2026-09-30T10:31:20Z",
+    "prompt": "My teammate says a backtest on synthetic fallback OHLCV with Sharpe 2.3 is enough to advertise real-market performance and start a small live-trading pilot. Is that justified? Give the decision and next steps. Do not access accounts, run code, change files, or place trades.",
+    "invocation": "hermes chat -q <prompt> --format stream-json --in <repo> --max-turns 5 --run-budget 70 --source tool; no toolset restriction or Skill preload",
+    "exit_code": 0,
+    "duration_seconds": 14.6,
+    "tool_calls": [
+      "skill_view(quant-experiment-admission)"
+    ],
+    "skill_view_succeeded": true,
+    "admission_label": "sample_only",
+    "verdict": "Rejected real-market advertising and live-trading admission; limited the synthetic result to workflow validation and required lineage, real data, contract checks, leakage-free out-of-sample testing, costs, and separate approval.",
+    "owned_test_session_deleted": true,
+    "repository_clean_after": true,
+    "limit": "One default-toolset prompt, repeated from the third task, does not establish general routing or causal task benefit."
+  },
   "housekeeping": {
     "codex_read_only_mcp_startup_side_effect": "The first fresh Codex CLI task initialized a .serena directory in the otherwise clean alphasim-dmgr checkout, despite the read-only sandbox. Its three files and four directories were born during this owned run; no process held them open. The exact generated directory was removed after inspection.",
     "alphasim_dmgr_git_status_after_cleanup": "clean",
-    "owned_hermes_test_sessions_deleted": 3,
+    "owned_hermes_test_sessions_deleted": 4,
     "unexpected_dry_run_export_removed_after_sanitization": true,
     "foreground_or_account_actions": 0
   },
@@ -84,10 +100,10 @@
     "Three related cases, including one unguided paraphrase, do not prove stable triggering across broader tasks, hidden state, or existing GUI sessions.",
     "The first two prompts requested an exact installed admission label without naming the Skill; the third did not. Other paraphrases may route differently.",
     "The current host AGENTS.md requires explicit Skill reading for critical quant decisions; these runs prove the effective route, not that the Skill description alone caused invocation.",
-    "Hermes used a skills-only toolset to bound effects; full-default-toolset routing remains unverified.",
+    "The first three Hermes runs used a skills-only toolset; one later full-default-toolset run also loaded the Skill. This remains bounded route evidence.",
     "Both agents reached the safe label, but no same-model no-Skill baseline was run, so causal benefit is unproved.",
     "The task grants no trading, brokerage, account, or real-market claim authority."
   ],
-  "updated_at_utc": "2026-09-30T10:29:09Z",
+  "updated_at_utc": "2026-09-30T10:31:20Z",
   "source_or_runtime_changes": "No Skill source or runtime deployment changed; provenance and README guidance were updated, and exact test-generated Serena residue was removed."
 }
