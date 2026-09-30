@@ -33,7 +33,13 @@ A local file-creation record does not prove that its ideas or content were origi
 - The four newer OCR, Hindsight and ADHD arrivals have immutable full publisher captures and license/risk records under `provenance/<name>/`. Preserve their foreign installer/deployment owner. OCR delegate passed one matched explicit local review, but the direct baseline found the same defects; no default all-task advantage follows. ADHD is manual opt-in. Hindsight's upstream claim that an agent is already wired must be checked against actual tools; never infer automatic retention or authorize memory/configuration writes from package presence.
 - The retired `agentic-skill-kernel` is historical recovery evidence, not an active Skills manager.
 
-As of 2026-09-27, SkillsGate Desktop 0.7.3 failed an isolated write-safety check against this host's existing `$HOME/.agents/.skill-lock.json` installation record ([upstream issue](https://github.com/skillsgate/skillsgate/issues/30)). Do not let it install, update, or remove Skills here until an official release passes the same check. SkillAlchemy has not passed the local admission test. Neither problem calls for a local fork or patch.
+Current ecosystem decisions (official-source recheck 2026-10-01):
+
+- **SkillsGate:** latest stable Desktop 0.7.3 still has the [open write-safety issue](https://github.com/skillsgate/skillsgate/issues/30) reproduced against this host's existing installation record. Keep installation, update and removal held until an official release passes the same isolated test. Do not create a vendor fork.
+- **SkillAlchemy:** latest stable remains v1.0.0; the paper-aligned master is unreleased. All three complete core entrypoints are byte-identical to the earlier failed format/prerequisite PoC. Keep it uninstalled. No native creator-versus-creator task benefit was proved by that format test.
+- **SkillOpt:** latest stable remains v0.2.0. It optimizes a strategy document through scored tasks; it is not the central package manager or proof of natural Skill discovery. Its official Codex integration can use a reviewed explicit task file instead of harvesting private archives. Keep it deferred until a recurring, measured Skill-body failure justifies a bounded same-model experiment with untouched holdout and complete resource/source/rollback preservation. The earlier host routing comparisons were not an installed SkillOpt PoC. Do not run nightly harvesting or replace full publisher packages with compact generated summaries.
+
+Use the [current official-source decision evidence](/Users/yheng/.codex/visualizations/2026/09/28/skills-convergence/deep-optimization-2026-09-28/ecosystem-decision-20261001.json) before reconsidering these tools. Apply useful evaluation practices through the existing native creator and review owners; a promising paper or benchmark is not local task acceptance.
 
 ## Add, update, or retire one package
 
