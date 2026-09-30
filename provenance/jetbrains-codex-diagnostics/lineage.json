@@ -69,5 +69,30 @@
     "remaining_route": "Use current Codex/JetBrains native diagnostics and the existing config-doctor or agent-workstation-status Skill for an actual failure; admit a dedicated full package only after a real consumer task proves it helps.",
     "runtime_risk_before_retirement": "medium",
     "limits": "Filesystem removal does not revoke instructions already loaded by running sessions. No replacement Skill task acceptance is claimed."
+  },
+  "expanded_upstream_search_2026_09_30": {
+    "observed_at_utc": "2026-09-30T12:26:31Z",
+    "scope": "Read-only exact-name, preserved-body, alias, and task-match search across public GitHub code, Exa, installed skills.sh search, Hermes registries, SkillsMP/LobeHub leads, and the SkillsGate public catalog boundary.",
+    "result": "No verified same-name publisher original was found. The first observed local Add is a 22-line procedure; the retired 7-line card did lose diagnostic content, but local assembly does not prove independent originality.",
+    "primary_source_candidates": [
+      {
+        "repository": "JetBrains/intellij-community",
+        "revision": "66bbf297af7ec3c93c58378c816cfd3c3ccec068",
+        "package_path": ".agents/skills/ide-diagnostics-mcp",
+        "entry_sha256": "fc93e29446bd7b760674ca2588cbf7534ef69957b29116db5200a80ef3c61323",
+        "package_files": 1,
+        "task_mismatch": "Diagnoses live IntelliJ process CPU, freezes, and blocked threads through get_ide_diagnostics; not the JetBrains-managed Codex profile, proxy, state, or Skill visibility."
+      },
+      {
+        "repository": "Latias94/codex-helper",
+        "revision": "d74a22e2841de8bcd6f3299ffcc0c5304a97c600",
+        "package_path": ".agents/skills/codex-session-diagnostics",
+        "entry_sha256": "2957e0c88caa57547a11639c7135c326e686a7ea91613362607e86e1e065ce04",
+        "package_files": 2,
+        "task_mismatch": "Correlates codex-helper-specific logs and session IDs; requires its own helper state and script, not an original for JetBrains AI Chat Codex diagnostics."
+      }
+    ],
+    "coverage_limits": "Public code/catalog search is not exhaustive. Hermes ClawHub and GitHub source-specific searches timed out; web-index leads were inspected instead. SkillGate Discover uses the skills.sh catalog, not an independent publisher source. No live IDE task or candidate runtime PoC was run.",
+    "runtime_decision": "Remain retired; do not install an unrelated package under the old name. Reassess against a real JetBrains Codex failure and exact consumer path."
   }
 }
