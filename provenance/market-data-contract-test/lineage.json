@@ -162,11 +162,11 @@
   },
   "runtime_risk": {
     "level": "medium",
-    "basis": "The installed instructions may inspect repository, workstation, meeting, screenshot, or dataset context whose scope or contents can be sensitive.",
-    "controls": "Read only the exact task scope; avoid exporting private inputs and verify any derived claim against current evidence.",
-    "reviewed_entry_sha256": "5f400e6493f401af49089fcd12f8bbabd131963910a0aec8f59d501bdf60b187",
-    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
-    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+    "basis": "The Skill inspects potentially private or licensed market-data files and source manifests; an incorrect pass could admit incomplete or adjustment-mismatched data into research.",
+    "controls": "Read only exact task files, never export private data, fail closed or return needs_evidence on unresolved coverage/source/adjustment gaps, and keep quant experiment admission separate.",
+    "reviewed_entry_sha256": "1f95842d91665f95e7798464fe8410af5b02cfe346f221126657f3e3a2807a18",
+    "reviewed_at_utc": "2026-09-30T12:35:11Z",
+    "scope": "Instruction-level risk reviewed after the complete contract-procedure repair; this does not prove task benefit, publisher ancestry, or real market-data validity."
   },
   "content_repair_2026_09_30": {
     "status": "source_and_manager_updated",

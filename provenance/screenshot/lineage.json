@@ -130,5 +130,13 @@
     "codex_link_resolves_to_manager_library": true,
     "rollback": "Use native Skills Manager undeploy/remove to withdraw the full package. The exact previous eight-line card remains in active_at_capture preserved_capture but is not recommended as a functional fallback.",
     "limits": "No real screen pixels, browser/window selection, macOS Screen Recording permission, or already-running Codex session reload was tested. No helper script was executed."
+  },
+  "runtime_risk": {
+    "level": "high",
+    "basis": "The complete publisher package can capture full displays or private app windows and its macOS permission helper can request Screen Recording access.",
+    "controls": "Use only for an explicit, exact screenshot task when a tool-specific capture is unsuitable. Do not run the permission helper or capture user windows as an unattended probe; avoid foreground disruption and verify the actual output file and pixels before claiming success.",
+    "reviewed_entry_sha256": "081935a6a163277537d46365f49d6b4a3cb40b4748347e7e88759c5927fa8cf5",
+    "reviewed_at_utc": "2026-09-30T12:35:11Z",
+    "scope": "Instruction-level privacy and permission risk; no helper execution, real capture, or current-session reload is claimed."
   }
 }

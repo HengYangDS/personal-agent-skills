@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-publisher-lead-v1",
   "package": "notion-knowledge-capture",
-  "admission_status": "Retained as a Codex-local physical exception with explicit risk/consumer hold; not Manager-deployed or cross-agent accepted.",
+  "admission_status": "Complete 18-file pinned OpenAI publisher package installed through Skills Manager for Codex only; source fidelity and fresh discovery verified, Notion account task held.",
   "source_class": "immutable publisher counterpart; historical host byte ancestry unresolved except where separately recorded",
   "publisher_original_proven_for_stage": true,
   "publisher_original_proven_for_active": false,
@@ -77,5 +77,27 @@
     "revisit": "Admit a native plugin only with exact account/connector authorization and one read/write task acceptance.",
     "cross_agent_projection": "not admitted",
     "limit": "Physical package visibility is not a fresh model task acceptance."
+  },
+  "full_original_install_2026_09_30": {
+    "observed_at_utc": "2026-09-30T12:35:11Z",
+    "manager_skill_id": "7754d731-8853-4846-bed7-5be52fbba44c",
+    "publisher_repository": "openai/skills",
+    "publisher_commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "publisher_package_path": "skills/.curated/notion-knowledge-capture",
+    "file_count": 18,
+    "entry_sha256": "b49383b229bc766190ea22bb58502cfcf7e08449f5fce55a104eef1e54e27f00",
+    "file_fidelity": "All installed package paths, Git blobs, and executable modes matched the pinned publisher tree in a read-only current-host comparison.",
+    "consumer": "codex",
+    "deployment": "Manager link resolves to the exact library package; fresh Codex prompt roster lists the full package.",
+    "functional_hold": "Codex native MCP list has no Notion server; no OAuth, real Notion read/write, or existing-session reload is claimed.",
+    "historical_short_card_record": "provenance/codex-notion-short-cards/retirement.json"
+  },
+  "runtime_risk": {
+    "level": "high",
+    "basis": "The complete publisher Skill can read private Notion pages, create or update pages and tasks, and suggests adding Notion MCP and starting OAuth when absent.",
+    "controls": "Do not add MCP, change config, or start OAuth merely because the Skill says to. Require the exact authorized account, workspace, source, and write target; if the connector is absent, use supplied material only and state that nothing was saved. Never request repeated credential prompts.",
+    "reviewed_entry_sha256": "b49383b229bc766190ea22bb58502cfcf7e08449f5fce55a104eef1e54e27f00",
+    "reviewed_at_utc": "2026-09-30T12:35:11Z",
+    "scope": "Instruction-level operational risk and current connector hold; not live Notion task acceptance or executable security review."
   }
 }

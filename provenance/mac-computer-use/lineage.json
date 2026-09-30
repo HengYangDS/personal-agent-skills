@@ -36,7 +36,10 @@
     "level": "high",
     "basis": "Accessibility and Screen Recording access, window/AX content, local screenshot and CDP inspection, and potential mouse/keyboard writes can affect private or external state.",
     "controls": "Do not take user foreground focus; inspect target and run doctor first; use bounded actions and verify postconditions. Do not treat pointer dispatch as confirmed click or bypass system authentication.",
-    "accepted_scope": "Codex background/native read and isolated headless CDP paths; general native pointer click remains unaccepted."
+    "accepted_scope": "Codex background/native read and isolated headless CDP paths; general native pointer click remains unaccepted.",
+    "reviewed_entry_sha256": "b058058c3fed84f01124fb357a1fea3834b4086315d25a7122925fda820640ed",
+    "reviewed_at_utc": "2026-09-30T12:35:11Z",
+    "scope": "Current installed 56-line entrypoint and previously recorded acceptance boundary; this is not a fresh full-package security review or pointer-click acceptance."
   },
   "generated_build_cache": {
     "path": "/Users/yheng/.local/share/skills-manager/library/mac-computer-use/.build",

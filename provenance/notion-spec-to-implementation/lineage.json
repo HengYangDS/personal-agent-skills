@@ -1,0 +1,46 @@
+{
+  "schema_version": "personal-agent-skill-historical-capture-v1",
+  "package": "notion-spec-to-implementation",
+  "admission_status": "Complete 19-file pinned OpenAI publisher package installed through Skills Manager for Codex only; source fidelity and fresh discovery verified, Notion account task held.",
+  "source_class": "Exact complete openai/skills publisher package at pinned commit; historical short-card alias ancestry remains unproven.",
+  "publisher_package_correspondence_proven": true,
+  "publisher": {
+    "repository": "openai/skills",
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "package_path": "skills/.curated/notion-spec-to-implementation",
+    "file_count": 19,
+    "entry_sha256": "6e22c4c6df441e849fa6b4b825371b579c9bb4896f97bedca5f8536020427a81",
+    "full_file_manifest_record": "provenance/notion-spec/lineage.json#publisher.files_sha256"
+  },
+  "historical_short_card": {
+    "name": "notion-spec",
+    "lineage_record": "provenance/notion-spec/lineage.json",
+    "retirement_record": "provenance/codex-notion-short-cards/retirement.json"
+  },
+  "full_original_install_2026_09_30": {
+    "observed_at_utc": "2026-09-30T12:35:11Z",
+    "manager_skill_id": "2ac886a6-4438-45ba-bccc-b8029fb88c56",
+    "publisher_repository": "openai/skills",
+    "publisher_commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "publisher_package_path": "skills/.curated/notion-spec-to-implementation",
+    "file_count": 19,
+    "entry_sha256": "6e22c4c6df441e849fa6b4b825371b579c9bb4896f97bedca5f8536020427a81",
+    "file_fidelity": "All installed package paths, Git blobs, and executable modes matched the pinned publisher tree in a read-only current-host comparison.",
+    "consumer": "codex",
+    "deployment": "Manager link resolves to the exact library package; fresh Codex prompt roster lists the full package.",
+    "functional_hold": "Codex native MCP list has no Notion server; no OAuth, real Notion read/write, or existing-session reload is claimed.",
+    "historical_short_card_record": "provenance/codex-notion-short-cards/retirement.json"
+  },
+  "runtime_risk": {
+    "level": "high",
+    "basis": "The complete publisher Skill can read private Notion pages, create or update pages and tasks, and suggests adding Notion MCP and starting OAuth when absent.",
+    "controls": "Do not add MCP, change config, or start OAuth merely because the Skill says to. Require the exact authorized account, workspace, source, and write target; if the connector is absent, use supplied material only and state that nothing was saved. Never request repeated credential prompts.",
+    "reviewed_entry_sha256": "6e22c4c6df441e849fa6b4b825371b579c9bb4896f97bedca5f8536020427a81",
+    "reviewed_at_utc": "2026-09-30T12:35:11Z",
+    "scope": "Instruction-level operational risk and current connector hold; not live Notion task acceptance or executable security review."
+  },
+  "limits": [
+    "Selected publisher repository and matching installed bytes do not prove authorship beyond that repository or the origin of the former short card.",
+    "No Notion MCP, OAuth, real Notion read/write task, or current Desktop session reload was accepted."
+  ]
+}
