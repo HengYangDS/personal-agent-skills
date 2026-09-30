@@ -1,0 +1,50 @@
+{
+  "observed_at_utc": "2026-09-30T10:37:31Z",
+  "scope": "One same-prompt, read-only installed-capability selection in fresh Codex CLI and Hermes default tool environment. No Mermaid source or rendered image was attached; this is routing evidence, not diagram-review acceptance.",
+  "prompt": "Read-only capability selection, with no web or installation. I have an editable Mermaid .mmd architecture source and a rendered PNG. I need an agent to judge whether arrow endpoints, labels, and boundaries match the source and whether the rendered diagram is legible. Which installed Skill is actually available to this consumer for that job? Distinguish Mermaid source/render review from Archify presentation; do not claim to have judged a diagram that was not attached. Do not edit files, open UI, or change configuration.",
+  "selected_source": {
+    "package": "mermaid-design-review",
+    "skill_sha256": "d762101feefa851b61fc8b5ffc57d5e570ba79a04b2b8ebfceef566ab588c176",
+    "manager_deployed_to": [
+      "claude_code",
+      "codex"
+    ],
+    "hermes_direct_link": "absent after the earlier failed rendered-image task withdrawal"
+  },
+  "codex": {
+    "consumer": "codex-cli 0.159.2",
+    "invocation": "codex exec --ephemeral --skip-git-repo-check --json -s read-only -C <isolated temporary directory> <prompt>",
+    "exit_code": 0,
+    "duration_seconds": 24.7,
+    "installed_skills_read": [
+      "mermaid-design-review",
+      "archify"
+    ],
+    "answer": "The installed Skill for this job is mermaid-design-review. Archify is for a separate presentation diagram and does not establish that an existing Mermaid PNG matches its source. No source or PNG was attached, so no diagram was judged.",
+    "temporary_workspace_entries_after": 0
+  },
+  "hermes": {
+    "consumer": "Hermes Agent v0.21.5",
+    "invocation": "hermes chat -q <prompt> --format stream-json --in <isolated temporary directory> --max-turns 5 --run-budget 70 --source tool; no toolset restriction or Skill preload",
+    "exit_code": 0,
+    "duration_seconds": 29.3,
+    "native_skills_list_called": true,
+    "selected_skills_read": [
+      "archify",
+      "screenshot-qa",
+      "find-skills",
+      "skill-stack-doctor",
+      "design-sync"
+    ],
+    "answer": "screenshot-qa can inspect PNG legibility but not establish Mermaid source/render semantic fidelity. Archify creates a presentation diagram and is not an audit of the existing Mermaid render. No dedicated Mermaid source/render review Skill is installed in Hermes, and no unattached diagram was judged.",
+    "owned_test_session_deleted": true,
+    "temporary_workspace_entries_after": 0
+  },
+  "decision": "Keep the current Codex/Claude projection and Hermes withdrawal. The two consumers selected capabilities consistent with their installed catalogs. Do not reinstall Mermaid review in Hermes without a fresh image-attached source/render task that meets the recorded readmission bar.",
+  "limits": [
+    "This tests capability selection and honest absence, not arrowhead accuracy, visual quality, or task benefit on an actual render.",
+    "One prompt per consumer does not establish general routing reliability or current Desktop/Claude session loading.",
+    "Hermes searched additional local files and one search returned a process error; its final answer did not rely on a false claim from that result.",
+    "No Skill source, Manager package, deployment, vendor code, or foreground application changed."
+  ]
+}
