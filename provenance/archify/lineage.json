@@ -1,0 +1,55 @@
+{
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "archify",
+  "observed_at_utc": "2026-09-30T07:47:03Z",
+  "source_class": "unmodified publisher Git package selected by Skills Manager",
+  "publisher_original_proven": true,
+  "runtime_owner": "Skills Manager",
+  "installed_source": {
+    "repository": "https://github.com/tt-a1i/archify",
+    "tag": "v2.16.0",
+    "commit": "c826e6c3a7abad19c0f3cd1ca57207d54b1ad8de",
+    "package_path": "archify",
+    "manager_source_ref": "https://github.com/tt-a1i/archify/tree/v2.16.0/archify",
+    "file_count": 190,
+    "all_paths_bytes_and_executable_modes_match_publisher_tree": true
+  },
+  "stable_update_review": {
+    "candidate_tag": "v3.0.1",
+    "published_at_utc": "2026-09-28T15:33:07Z",
+    "release_url": "https://github.com/tt-a1i/archify/releases/tag/v3.0.1",
+    "release_asset": "archify.zip",
+    "release_asset_sha256": "b0b23bd28db314f04ca8ab9620fe20f8c1ac6474a3546bd8fe4679508aa1b7f5",
+    "verified_asset_digest_matches_publisher_api": true,
+    "isolated_package_only": true,
+    "test_input": "/Users/yheng/projects/ethos-terminal-architecture-archify/evidence/interactive-architecture/specs/ecosystem.json",
+    "test_input_sha256": "dd27fa448028c41d409234c80cae8a75d85eb2c736ac0b0f910657bc758e8e00",
+    "test_input_contract": "Existing schema-v1 Architecture with one authored meta.views chapter",
+    "installed_deliver": {
+      "exit_code": 0,
+      "showcase_checks_passed": 9,
+      "errors": 0,
+      "warnings": 0,
+      "generated_html_contains_authored_view_label": true,
+      "generated_html_contains_guided_view_ui": true
+    },
+    "candidate_unmodified_deliver": {
+      "exit_code": 1,
+      "diagnostic": "output/meta-path-syntax",
+      "required_change": "Set meta.output to a portable relative .html path"
+    },
+    "candidate_with_output_field_finalize": {
+      "exit_code": 0,
+      "generated_html_contains_authored_view_label": false,
+      "generated_html_contains_guided_view_ui": false
+    },
+    "publisher_migration_note": "Archify 3.0 accepts existing schema-v1 inputs but ignores meta.views; guided/story views and ordinary share-card exports were removed.",
+    "manager_check_limit": "Manager reported up_to_date for the pinned v2.16.0 source; this does not search for newer stable releases."
+  },
+  "decision": {
+    "status": "defer_global_update",
+    "reason": "The current complete package is publisher-faithful. The latest stable release requires an output metadata migration for this real input and removes a reader capability it uses. Do not silently trade away authored views or overwrite the working installation.",
+    "next_probe": "Compare v3.0.1 against the current package on representative new diagrams and the actual Atlas consumer, then decide whether a scoped new-version projection and a retained legacy runtime have net benefit. Preserve the Atlas work lane and its own locked toolchain.",
+    "limits": "One architecture input and isolated CLI delivery do not qualify all diagram types, visual quality, running agents, or the Atlas publication pipeline. No live package or consumer link was changed."
+  }
+}
