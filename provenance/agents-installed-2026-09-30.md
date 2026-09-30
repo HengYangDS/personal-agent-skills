@@ -98,11 +98,12 @@ The previous table missed Qoder's native Agent engine, Computer Use helper and f
 - **Muse Code:** All 27 complete entry bodies match the exact shipped binary. Native catalog exposes 22; five source-only packages and 35 cached versions are not active counts. Native Three.js validation accepts all 11 full files, not a model/visual task. Meta Muse Desktop is separate.
 - **Disabled identity:** Toolbox Enterprise uses xi:include to declare org.jetbrains.toolbox-enterprise-client. The actual ID is explicitly disabled; prior filename fallback falsely labelled it not disabled. Native choice is preserved.
 - **MCP:** Twelve exact configuration maps are inventoried as declaration-only names/transport/flags, excluding arguments, environment/URL values and credentials. They do not prove exact Agent tool-call acceptance.
-- **Preservation:** Native packages/binaries, central 1,301 files/356 links, models, credentials, sessions and disabled choices unchanged. No runtime fixture, model task, scheduler, new deployment or foreground operation. The prior named task fixture remains a separate cleanup step.
+- **Preservation:** Native packages/binaries, central 1,301 files/356 links, models, credentials, sessions and disabled choices unchanged. No runtime fixture, model task, scheduler, new deployment or foreground operation. The exact prior owned task fixture is now removed: 12,149 files and 229,903,817 bytes, without following its 190 symlinks. Thirteen original task inputs are retained in a hash/mode-verified archive; all 95 external native targets, complete packages, traces and immutable captures remain preserved.
 
 This correction does not finish the full Skills goal. Running Air/Xcode/Orca/Multica/Cursor and other exact App/IDE tasks, configured engines and repeated useful natural routes remain unproved.
 
 - [Exact native coverage evidence](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/all-agent-native-coverage-correction-20261001.json)
+- [Exact owned fixture housekeeping and retained input acceptance](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-owned-fixture-housekeeping-20261001.json)
 
 ## This correction
 
