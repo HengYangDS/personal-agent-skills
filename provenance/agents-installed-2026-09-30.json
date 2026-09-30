@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-09-30T20:41:52.049692+00:00",
+  "observed_at_utc": "2026-09-30T20:45:45.582397+00:00",
   "facts": {
     "manager_packages": 98,
     "source_types": {
@@ -66,7 +66,17 @@
     "consumer_deployment_reference_boundary": "manager_target_refs identifies the existing deployment key/root, not a unique per-consumer deployment. native_reader_reference describes inherited or isolated discovery. facts.explicit_counts plus native Manager deployed_to and exact links remain the unique deployment accounting.",
     "native_qoder_enabled_plugin_packages": 4,
     "native_muse_physical_packages": 27,
-    "native_muse_catalog_bundled_packages": 22
+    "native_muse_catalog_bundled_packages": 22,
+    "central_file_count_boundary": {
+      "physical_regular_files": 1301,
+      "tracked_package_source_files": 781,
+      "generated_regular_cache_files": 520,
+      "active_swift_build_cache_files": 517,
+      "existing_python_bytecode_files": 3,
+      "generated_directory_symlinks": 1,
+      "interpretation": "Physical files are not publisher source counts. Active native build cache and prior-owner bytecode stay separately classified; they are not missing packages or new task residue.",
+      "current_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-final-central-preservation-20261001.json"
+    }
   },
   "consumer_inventory": [
     {
@@ -843,7 +853,8 @@
     "all-agent-native-coverage-correction-20261001": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/all-agent-native-coverage-correction-20261001.json",
     "native-task-owned-fixture-housekeeping-20261001": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-owned-fixture-housekeeping-20261001.json",
     "multica-actual-platform-task-negative": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-corrected-baseline-negative-acceptance-20261001.json",
-    "multica-actual-platform-task-cleanup": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-platform-housekeeping-acceptance-20261001.json"
+    "multica-actual-platform-task-cleanup": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-platform-housekeeping-acceptance-20261001.json",
+    "native-platform-final-central-preservation": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-final-central-preservation-20261001.json"
   },
   "limits": [
     "No claim that all installed agents are task-accepted.",
@@ -6888,6 +6899,17 @@
       "changed_envelope": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-changed-envelope-dry-run-20261001.json",
       "final_baseline": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-corrected-baseline-task-evidence-20261001.json",
       "cleanup": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-platform-housekeeping-acceptance-20261001.json"
+    },
+    "final_central_preservation": {
+      "receipt": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-final-central-preservation-20261001.json",
+      "manager_packages": 98,
+      "explicit_links": 356,
+      "all_356_links_match_native_manager_and_recovery_map": true,
+      "source_binding_and_selected_complete_package_hash_mode_unchanged": true,
+      "physical_files": 1301,
+      "tracked_package_source_files": 781,
+      "generated_cache_files": 520,
+      "native_mac_build_cache_retained": true
     }
   }
 }

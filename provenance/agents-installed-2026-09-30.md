@@ -1,6 +1,6 @@
 # Installed Agent consumers and Skills coverage
 
-Observed at 2026-09-30T20:41:52.049692+00:00. This is the existing consumer inventory, not a count of task-accepted Agents.
+Observed at 2026-09-30T20:45:45.582397+00:00. This is the existing consumer inventory, not a count of task-accepted Agents.
 
 ## Facts
 
@@ -167,6 +167,9 @@ Both exact owned audit issues were deleted and independently returned HTTP 404. 
 - [Changed final native task failure](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-corrected-baseline-negative-acceptance-20261001.json)
 - [Original MCP merge contract](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-runtime-mcp-original-20261001.json)
 - [Exact native platform cleanup](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-platform-housekeeping-acceptance-20261001.json)
+- [Exact final central preservation and file-count boundary](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-final-central-preservation-20261001.json)
+
+Final native Manager/recovery verification still matches all 98 packages and 356 actual links. The 1,301 physical regular-file count includes 781 tracked package source files, 517 retained Swift build-cache files and three existing Python bytecode files. Generated files and the Swift cache alias are not publisher source or new test residue; source fidelity and cache ownership are separate claims.
 
 ## Evidence
 
