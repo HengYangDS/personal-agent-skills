@@ -77,6 +77,14 @@
     "task_status": "hold: in the fair isolated pair the current description triggered the native Skill tool but the image-review task timed out; the description-only candidate did not trigger and returned a false arrow endpoint.",
     "decision": "Reject the description-only change, retain the current source and Codex/Claude deployments, and do not call OpenCode rendered-image review accepted. The candidate was never deployed."
   },
+  "opencode_rendered_review_followup_2026_09_30": {
+    "evidence": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mermaid-opencode-arrowhead-pressure-2026-09-30.json",
+    "same_input": "The verified source.mmd and attached architecture.png were used in a full-catalog OpenCode run, an isolated original-Skill run, and a fresh Codex CLI comparison.",
+    "full_catalog_opencode": "Explicit Skill load completed and the source endpoint was correct, but the model falsely said the visible revise arrowhead ended on the subgraph border and approved the render with caveats.",
+    "isolated_original": "With only the original Mermaid Skill and OpenCode's built-in Skill visible, OpenCode loaded the original, reported the revise target correctly, and did not repeat the false border claim; it still approved a render independently held for visual defects.",
+    "codex_comparator": "Fresh Codex CLI identified the visible revise target and held the render for the long top-left validate-package route. Its tool trace did not prove Skill-specific causal benefit.",
+    "decision": "Do not change the shared Skill body: the proposed arrowhead-rule candidate was not run because the isolated original did not reproduce that targeted error. Keep OpenCode publication-grade rendered review on hold; prefer the currently better-evidenced Codex route for this task without claiming general reliability."
+  },
   "runtime_risk": {
     "level": "medium",
     "basis": "The installed instructions may create or edit task-owned local files, code, configuration, or derived artifacts.",
