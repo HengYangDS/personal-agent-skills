@@ -40,6 +40,15 @@
   },
   "task_baseline": null,
   "deployment_plan": "Retain in Manager library on demand; do not open a frontend window during this migration.",
-  "acceptance_limit": "Source staged only. Installed consumer, general task benefit, Claude task, and other agent task acceptance pending.",
-  "update_boundary": "Review upstream changes against this exact commit and the complete selected package. Never blindly overwrite the host adaptation."
+  "acceptance_limit": "Source and Manager-library ownership accepted; intentionally not deployed. No consumer task or foreground GUI acceptance is claimed.",
+  "update_boundary": "Review upstream changes against this exact commit and the complete selected package. Never blindly overwrite the host adaptation.",
+  "manager_migration_2026_09_30": {
+    "accepted_at_utc": "2026-09-30T04:38:48.076878+00:00",
+    "versioned_source_commit": "f0c43c4",
+    "manager_id": "ab975519-debc-4602-8db5-2a124d4630c6",
+    "manager_library_commit": "53b075bf4ffcca051e82cbc466f65f70b10ca06e",
+    "deployed_agents": [],
+    "acceptance": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mattpocock-migration-2026-09-30/acceptance.json",
+    "task_evidence": null
+  }
 }

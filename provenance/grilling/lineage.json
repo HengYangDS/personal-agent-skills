@@ -1,0 +1,37 @@
+{
+  "schema_version": "personal-agent-skill-retirement-v1",
+  "package": "grilling",
+  "observed_at_utc": "2026-09-30T04:38:48.076878+00:00",
+  "source_class": "Exact complete publisher package at the selected upstream commit, not locally authored.",
+  "publisher": {
+    "repository": "https://github.com/mattpocock/skills",
+    "commit": "d81f3a183412e71a5b1e84ca21bc1a35eea03a60",
+    "package_path": "skills/productivity/grilling",
+    "license": "MIT"
+  },
+  "former_global_install": {
+    "path": "/Users/yheng/.agents/skills/grilling",
+    "files": {
+      "SKILL.md": {
+        "mode": "0o644",
+        "sha256": "10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2"
+      },
+      "agents/openai.yaml": {
+        "mode": "0o644",
+        "sha256": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b"
+      }
+    },
+    "consumer_scope": "Native skills CLI listed seven agents; listing is not model-task proof."
+  },
+  "decision": "Withdraw from default exposure; managed grill-me remains active. The packages have overlapping triggers and contradictory one-question vs whole-frontier behavior. This is not a defect claim about the publisher package.",
+  "evidence": {
+    "preflight": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/shared-deployment-narrowing-2026-09-30/grilling-preflight.json",
+    "exact_local_preimage": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/shared-deployment-narrowing-2026-09-30/preimage/grilling",
+    "post_grill_me_task": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/shared-deployment-narrowing-2026-09-30/grill-me-post-task.json"
+  },
+  "revisit": "Re-admit only for a distinct task not served by grill-me; test natural routing and interaction cost first.",
+  "limits": [
+    "One post-withdrawal Codex task read grill-me and asked one question; no matched pre/post causal proof that this withdrawal alone improved triggering.",
+    "The local preimage is not verified offsite; exact original upstream source is identified."
+  ]
+}
