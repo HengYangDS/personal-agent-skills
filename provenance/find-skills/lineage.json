@@ -9,7 +9,7 @@
     "manager_source": "vercel-labs/skills",
     "path": "/Users/yheng/.agents/skills/find-skills/SKILL.md"
   },
-  "admission_status": "existing universal package documented, not newly installed or promoted; broad task benefit and Desktop hot reload unverified",
+  "admission_status": "Versioned current host-adapted package staged; live Manager cutover and new consumer acceptance pending.",
   "distribution_boundary": "Publisher MIT notice is preserved with this local adaptation record. The active universal one-file package was not changed; redistribution or any future packaged projection must include the notice and undergo separate host admission.",
   "host_adaptation": {
     "apply_mode": "git apply --unidiff-zero against exact publisher SKILL.md SHA-256 only",
@@ -50,5 +50,18 @@
     "active_host_adaptation_sha256": "c09f722ebb897203889e688b042e16f52f57c6cec6690b0419e4330b7442b330",
     "host_adaptation_patch_sha256": "f6e927ad829f6f665b1282532413b97b7f314ed9f6c899388b51313d09de8c08",
     "decision": "No upstream package update. Retain the admitted host adaptation; do not run a blind live skills update."
+  },
+  "versioned_host_package_2026_09_30": {
+    "observed_at_utc": "2026-09-30T04:27:42.362477+00:00",
+    "path": "skills/find-skills",
+    "publisher_commit": "7407f3893ad4dceab546ac002c3ef806e4000c73",
+    "publisher_tag": "v1.7.0",
+    "host_adaptation_patch": "provenance/find-skills/host-adaptation.patch",
+    "files_sha256": {
+      "LICENSE": "661142e53c313d2bb5e1b055f5c0a39001450ff1b5e27b89dc4bc7de9a6352ca",
+      "SKILL.md": "c09f722ebb897203889e688b042e16f52f57c6cec6690b0419e4330b7442b330"
+    },
+    "task_baseline": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/find-skills-manager-migration-2026-09-30/before-task.json",
+    "status": "Source-only staging; active package unchanged until Manager cutover."
   }
 }
