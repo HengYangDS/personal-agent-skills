@@ -1,0 +1,62 @@
+{
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "mac-computer-use",
+  "observed_at_utc": "2026-09-30T09:08:32.777819+00:00",
+  "source_class": "Publisher Git tag package: 56 tracked source files and modes matched the v0.2.0 release at admission. Generated Swift build cache is not publisher source. Original intellectual authorship beyond the publisher repository is not inferred.",
+  "publisher_original_proven": "Package correspondence to the recorded publisher tag is supported by the admission comparison; the tag is unsigned and does not independently prove authorship.",
+  "publisher": {
+    "repository": "https://github.com/To3akaRin/mac-computer-use",
+    "tag": "v0.2.0",
+    "tag_object_sha": "9f3cef89295580ef38c1e99e6beddb26cd63ab1c",
+    "tag_target_commit": "f0351844eb43c2f211fd87a80d4d0d5e742a7b9c",
+    "tag_ref_rechecked_at": "2026-09-30",
+    "tag_verified_signature": false,
+    "release_zip_sha256_at_admission": "74edda5a9cd6d9448b90f29820bbfd4adf8d425a94084db9ffb8108d0cd5a5df",
+    "license": "MIT"
+  },
+  "current_maintenance": {
+    "owner": "Skills Manager",
+    "source_type": "git",
+    "source_ref": "https://github.com/To3akaRin/mac-computer-use.git",
+    "manager_id": "47ffdcdc-ee41-420d-8891-1bc3b758f27c",
+    "library_package": "/Users/yheng/.local/share/skills-manager/library/mac-computer-use",
+    "library_git_head": "180b1ba950d94a244819c3dcb9cf3523ffffbce8",
+    "tracked_source_file_count": 56,
+    "entry_sha256": "b058058c3fed84f01124fb357a1fea3834b4086315d25a7122925fda820640ed"
+  },
+  "consumers": {
+    "selected_manager_deployment": [
+      "codex"
+    ],
+    "codex_link": "/Users/yheng/.codex/skills/mac-computer-use",
+    "cursor_documented_compatibility_visibility": "Cursor documents discovery of the global Codex Skill root; the file is therefore a potential Cursor entry, but Cursor UI discovery and task loading were not tested.",
+    "other_agents": "not explicitly deployed; each native resolver must be checked before claiming invisibility"
+  },
+  "runtime_risk": {
+    "level": "high",
+    "basis": "Accessibility and Screen Recording access, window/AX content, local screenshot and CDP inspection, and potential mouse/keyboard writes can affect private or external state.",
+    "controls": "Do not take user foreground focus; inspect target and run doctor first; use bounded actions and verify postconditions. Do not treat pointer dispatch as confirmed click or bypass system authentication.",
+    "accepted_scope": "Codex background/native read and isolated headless CDP paths; general native pointer click remains unaccepted."
+  },
+  "generated_build_cache": {
+    "path": "/Users/yheng/.local/share/skills-manager/library/mac-computer-use/.build",
+    "classification": "Ignored active Swift incremental build cache required for fast native launcher use, not publisher source or a duplicate Skill package.",
+    "size_kib_at_review": 142744,
+    "disposition": "Retain; launcher invokes swift build on every native run and deleting the cache would force recompilation. Do not include it in publisher file-fidelity claims."
+  },
+  "evidence": {
+    "admission": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mac-computer-use-admission-2026-09-30/acceptance.json",
+    "doctor": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mac-computer-use-doctor-2026-09-30.json",
+    "isolated_cdp": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mac-computer-use-cdp-isolated-2026-09-30.json"
+  },
+  "limits": [
+    "Release tag was unsigned.",
+    "No broad click/type acceptance or existing-user-browser CDP attachment is claimed.",
+    "Fresh Codex CLI success does not prove already-running Desktop session reload.",
+    "Manager check up_to_date is not a new stable-release search."
+  ],
+  "rollback": {
+    "owner": "Skills Manager native undeploy or pinned Git source restoration; preserve publisher package and provenance.",
+    "avoid": "Do not manually remove the Codex link, patch the vendor launcher, or treat generated build files as part of the 56-file publisher package."
+  }
+}
