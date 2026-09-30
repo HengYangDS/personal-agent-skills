@@ -131,5 +131,12 @@
       "No new direct deployment to other agents.",
       "Earlier source-admission and no-unique-benefit history retained, superseded for unchanged maintenance only."
     ]
+  },
+  "runtime_risk": {
+    "level": "high",
+    "basis": "May spawn multiple agents, manage/interrupt their execution and merge results across source/work lanes. Current no-delegation constraints and native ownership still govern.",
+    "controls": "Delegate only when explicitly allowed by the current user/instructions, immutable input and independent ownership are proven; no foreign edits, provider retry loop, service/lifecycle mutation or unbounded processes. Preserve primary critical path and exact evidence.",
+    "scope": "Current complete instruction effects, not new deployment or task admission.",
+    "observed_at_utc": "2026-09-30T18:22:41.123251+00:00"
   }
 }

@@ -125,5 +125,12 @@
       "No new direct deployment to other agents.",
       "Earlier source-admission and no-unique-benefit history retained, superseded for unchanged maintenance only."
     ]
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "Retrieves private code/documents/conversations and may propose collection changes; exposure and provenance error are principal risks.",
+    "controls": "Use exact existing source/URI/identity; no credential/internal-reasoning import, new index/collector, unapproved deletion or current-state inference from old records. Collection/deletion requires scoped native preview/readback.",
+    "scope": "Current full instruction privacy/effect assessment, not proof of memory/service authorization.",
+    "observed_at_utc": "2026-09-30T18:22:41.124430+00:00"
   }
 }

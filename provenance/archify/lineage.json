@@ -149,5 +149,15 @@
     "preimage_retained": true,
     "foreground_actions": 0,
     "limitations": "This demonstrates the primary agent using the installed Skill workflow. It does not estimate independent agent task benefit, repeated natural triggering, or other-consumer visual quality."
+  },
+  "multica_native_consumer_limit": {
+    "observed_at_utc": "2026-09-30T18:20:51.711629+00:00",
+    "native_owner": "Multica official 0.6.0 complete-bundle importer",
+    "full_package_files": 312,
+    "full_package_bytes": 10580151,
+    "limit": "Full support bundle exceeds original 256-file/8-MiB caps; live daemon importable catalog omits it.",
+    "decision": "Retain complete publisher-native package and current Manager sources. No truncated Skill, split package, vendor patch or duplicate source.",
+    "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/archify-native-import-limit-acceptance.json",
+    "native_runtime_and_model_task_boundary": "Underlying runtime can discover a full native package independently; no new Multica model task or workspace import claimed."
   }
 }
