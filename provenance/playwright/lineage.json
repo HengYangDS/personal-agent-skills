@@ -2,7 +2,7 @@
   "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
   "package": "playwright",
   "source_class": "documented host adaptation of immutable publisher package",
-  "admission_status": "complete publisher-derived host adaptation versioned and manager-deployed to Codex; fresh CLI browser consumer accepted; Desktop and broad task gain unverified",
+  "admission_status": "Complete pinned-publisher host adaptation deployed through Skills Manager to Codex, Claude, and Hermes; exact package files and installed helpers verified. Hermes natural selection and a separate installed headless browser task passed; Claude model use, existing Desktop reload, and general task gain remain unverified.",
   "observed_at_utc": "2026-09-26T13:48:16.951137+00:00",
   "publisher": {
     "repository": "openai/skills",
@@ -67,7 +67,7 @@
   "limits": [
     "The former compressed card is preserved in task evidence; historical derivation from this publisher is unproven.",
     "Bounded tasks do not prove general model-task superiority.",
-    "Codex Desktop, existing sessions, and other host consumers have not been shown to reload these exact bytes.",
+    "Existing Codex Desktop sessions and the quota-exhausted Claude model have not been shown to reload or use these exact bytes.",
     "This metadata record is not approval for future runtime writes."
   ],
   "historical_direct_download_proven": true,
@@ -125,5 +125,27 @@
     },
     "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/playwright-managed-convergence-2026-09-27/retired-active/playwright",
     "consumer_receipt": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/playwright-managed-convergence-2026-09-27/acceptance.json"
+  },
+  "cross_agent_portability_2026_09_30": {
+    "observed_at_utc": "2026-09-30T05:18:00.353079+00:00",
+    "source_content_commit": "1272cfe05f7e546f629a803ffb84d34df63ab55b",
+    "manager_library_commit": "f3e20b7cb8e46842367dd4c26c2fe54121e8e9b7",
+    "defect": "The documented helper path assumed CODEX_HOME, so the same package failed in a Claude-only or Hermes-only environment with no Codex Skill root.",
+    "repair": "SKILL.md and references/cli.md resolve the helper from the current agent's loaded Skill directory. All other package files and the publisher pin are retained.",
+    "manager_id": "352e0129-fda1-420b-b32c-0268a367be26",
+    "deployed_to": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "evidence": {
+      "isolated_update_and_rollback": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/playwright-cross-agent-portability-2026-09-30/isolated-manager-rehearsal.json",
+      "live_preflight": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/playwright-cross-agent-portability-2026-09-30/live-preflight.json",
+      "file_and_helper_acceptance": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/playwright-cross-agent-portability-2026-09-30/live-acceptance-file-level.json",
+      "hermes_natural_selection": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/playwright-cross-agent-portability-2026-09-30/hermes-natural-routing-rerun.json",
+      "installed_headless_browser": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/playwright-cross-agent-portability-2026-09-30/installed-hermes-headless-browser.json"
+    },
+    "acceptance": "All nine package files and modes match source, Manager, and three installed links; Manager ID and other deployments are preserved; Hermes discovers and naturally selects the Skill; the installed Hermes link completed a headless about:blank open/snapshot/close in an isolated HOME without --headed.",
+    "limits": "The natural Hermes request asked for a plan and did not itself execute the browser helper. Claude model use remains on hold because the account quota is exhausted. No claim of rendered UI quality, general task gain, or existing-session reload."
   }
 }
