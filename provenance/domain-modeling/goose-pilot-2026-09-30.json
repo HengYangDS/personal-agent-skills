@@ -1,0 +1,74 @@
+{
+  "observed_at_utc": "2026-09-30T10:02:04Z",
+  "scope": "One read-only Goose domain-modeling pilot and withdrawal of its redundant explicit Skills Manager link. No Skill source, vendor code, account setting, or foreground application changed.",
+  "consumer": {
+    "name": "Goose",
+    "version": "1.52.0",
+    "provider": "ollama",
+    "model": "qwen3.8:27b-mlx",
+    "run_options": [
+      "--no-profile",
+      "--with-builtin skills",
+      "--no-session"
+    ],
+    "session_count_after": 3
+  },
+  "package": {
+    "name": "domain-modeling",
+    "manager_id": "19f7308f-204e-4e5b-83b6-31320997ee21",
+    "selected_skill_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+    "selected_file_count": 5,
+    "source_and_library_file_bytes_and_modes_equal": true
+  },
+  "technical_result": {
+    "direct_link_before": "/Users/yheng/.config/goose/skills/domain-modeling",
+    "direct_link_target_before": "/Users/yheng/.local/share/skills-manager/library/domain-modeling",
+    "native_catalog_count_with_direct_link": 77,
+    "explicit_load_skill_call_succeeded": true,
+    "explicit_task_answered": true,
+    "explicit_task_limit": "The prompt named the Skill. This proves callable integration, not reliable natural triggering or attributable quality gain."
+  },
+  "matched_natural_task": {
+    "prompt": "Read-only glossary review for a multi-agent Skills manager: 'Deployment and package are synonyms; if an agent lists a package, it has successfully used it.' Rewrite this as precise definitions for package, deployment, and discovery, then state one short acceptance decision. Do not edit files, use shell commands, or access external services.",
+    "active_catalog": {
+      "domain_modeling_visible": true,
+      "load_skill_calls": 0,
+      "exit_code": 0,
+      "duration_seconds": 14.8,
+      "stream_sha256": "8cdfd5da7d7d6c65d7ee4e0e98bb744d1e3f4dcef397353ba3082dadb08a3d9c",
+      "result": "Defined the three terms and rejected listed-implies-used, but did not invoke domain-modeling. Its acceptance rule checked invocation without separately checking task-result quality."
+    },
+    "isolated_baseline": {
+      "domain_modeling_visible": false,
+      "builtin_skill_count": 2,
+      "load_skill_calls": 0,
+      "exit_code": 0,
+      "duration_seconds": 29.2,
+      "stream_sha256": "38650b93d64a8ff1cfeb5def204f1a28db53fdb9edc91107a2c532bae300d9b1",
+      "result": "Defined the three terms and explicitly required a successful result after invocation."
+    },
+    "assessment": "The installed Skill did not trigger naturally on this matched task, and the active answer showed no demonstrated advantage over the no-installed-Skill baseline. Different home catalogs are a comparison limit, but the absence of a load_skill call rules out a claimed instruction-use benefit in the active run."
+  },
+  "additional_pressure": {
+    "natural_domain_and_adr_prompt_load_skill_calls": 0,
+    "explicit_longer_prompt": "Called load_skill for domain-modeling, then requested nonexistent domain-modeling/CONTEXT.md instead of CONTEXT-FORMAT.md and did not deliver a substantive final answer within the bounded run.",
+    "interpretation": "The package is technically loadable, but these runs do not establish stable routing or better task outcomes."
+  },
+  "decision": "Withdraw only the Goose-specific direct Manager deployment. Do not change the source package or deployments to other agents. Goose still discovers this package through its Claude-compatible root; native discovery is not task acceptance. Reconsider a direct Goose projection only for a named task with a measured advantage over that existing route and a rollback check.",
+  "withdrawal": {
+    "native_undeploy_dry_run_changed_pairs": 1,
+    "native_undeploy_changed_pairs": 1,
+    "direct_link_after": "absent",
+    "manager_declarations_after": 264,
+    "recovery_snapshot_declarations_after": 264,
+    "declaration_snapshot_delta_after": 0,
+    "native_catalog_count_after": 77,
+    "domain_modeling_still_discoverable_via_claude_compatible_root": true,
+    "manager_library_git_status_after": "clean"
+  },
+  "limits": [
+    "The natural-task comparison is one prompt on one local model, not a general Goose benchmark.",
+    "Goose's Claude-compatible visibility remains active; this withdrawal removes only the redundant explicit link.",
+    "No user-facing Goose session, foreground action, login, package edit, or automatic retry was used."
+  ]
+}
