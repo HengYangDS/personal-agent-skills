@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-historical-capture-v1",
   "package": "market-data-contract-test",
-  "admission_status": "Exact current-byte package is versioned as a local maintenance source. Skills Manager currently links the same bytes to Codex, Claude, and Hermes. Codex prompt-roster visibility, two bounded natural-trigger cases, and explicit-read comparisons on two synthetic contract cases reached safe rejection with the current card; the first-observed longer card showed no decision-quality gain. A bounded Hermes natural task rejected the synthetic package without loading this Skill; an explicit Hermes skill_view read the exact installed bytes and reached the same decision. Hermes Skill-specific task gain remains unproven. Broad task benefit, publisher ancestry, Claude task behavior, and Desktop reload remain unverified.",
+  "admission_status": "The selected versioned local source now contains a complete market-data contract procedure rather than the seven-line reminder. Skills Manager updated the same package ID and all three existing links; fresh Codex prompt discovery sees the new trigger. Real-task attributable gain from this revision and fresh Claude/Hermes task use remain unverified.",
   "source_class": "selected exact current-byte local package for maintenance; publisher ancestry and independent authorship unresolved",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
@@ -167,5 +167,27 @@
     "reviewed_entry_sha256": "5f400e6493f401af49089fcd12f8bbabd131963910a0aec8f59d501bdf60b187",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "content_repair_2026_09_30": {
+    "status": "source_and_manager_updated",
+    "observed_at_utc": "2026-09-30T12:05:16Z",
+    "previous_entry_sha256": "5f400e6493f401af49089fcd12f8bbabd131963910a0aec8f59d501bdf60b187",
+    "current_entry_sha256": "1f95842d91665f95e7798464fe8410af5b02cfe346f221126657f3e3a2807a18",
+    "source": "skills/market-data-contract-test/SKILL.md",
+    "source_basis": [
+      "provenance/market-data-contract-test/first-observed/SKILL.md",
+      "previous active seven-line entrypoint",
+      "recorded multi-symbol and adjustment pressure cases"
+    ],
+    "change": "Restored explicit schema, symbol-session coverage, manifest/source, and fail-closed checks; added exchange-timezone, OHLC invariants, raw-versus-adjusted and output verdict boundaries. No vendor code or new checker was written.",
+    "manager_skill_id": "1dda7cf8-a201-4412-92ea-c8d87bb4c5af",
+    "existing_consumers": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "verification": "Current source, Manager library, and all three links match by SHA-256; fresh Codex prompt-input includes the revised description. The available skill-creator quick_validate.py could not run under system python3 because PyYAML is absent; no new validator dependency was installed.",
+    "rollback": "Revert the source file to the preserved active-at-2026-09-26-SKILL.md bytes and run the native Manager update after an explicit rollback decision.",
+    "limits": "This is a content-fidelity repair under explicit user request. It does not prove the new procedure outperforms the seven-line or no-Skill arm on a real market-data task, nor that already-running Agents reloaded it."
   }
 }
