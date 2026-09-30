@@ -1,12 +1,12 @@
 {
-  "observed_at_utc": "2026-09-30T14:23:28.287757+00:00",
+  "observed_at_utc": "2026-09-30T15:05:57.195235+00:00",
   "facts": {
-    "manager_packages": 91,
+    "manager_packages": 92,
     "source_types": {
       "local": 78,
-      "git": 13
+      "git": 14
     },
-    "explicit_deployments": 290,
+    "explicit_deployments": 309,
     "explicit_agent_keys": [
       "claude_code",
       "codex",
@@ -22,6 +22,7 @@
       "opencode",
       "qoder",
       "qwen_code",
+      "trae_cn",
       "workbuddy"
     ],
     "selected_common_packages": [
@@ -30,69 +31,85 @@
       "find-skills"
     ],
     "new_since_278_link_snapshot": [
-      "workbuddy 3",
-      "qoder 3",
-      "jetbrains_codex 3",
-      "muse_code 3",
-      "Prime native 3 references",
-      "Kilo native 3 references"
-    ]
+      "Previously added native interfaces as preserved evidence",
+      "Trae CN 3 full-package links",
+      "Concurrent i-have-adhd 16 deployments preserved, not evaluated here"
+    ],
+    "explicit_counts": {
+      "claude_code": 76,
+      "codex": 91,
+      "cursor": 7,
+      "gemini_cli": 7,
+      "github_copilot": 7,
+      "hermes": 75,
+      "jetbrains_codex": 4,
+      "junie": 4,
+      "kimi": 7,
+      "muse_code": 4,
+      "omp_agent": 4,
+      "opencode": 7,
+      "qoder": 4,
+      "qwen_code": 4,
+      "trae_cn": 4,
+      "workbuddy": 4
+    },
+    "count_boundary": "92 packages / 309 explicit links includes one concurrently introduced source and 16 deployments. Original 91 packages and 290 links plus 3 owned Trae links are byte/identity verified in this batch."
   },
   "consumer_inventory": [
     {
       "consumer": "Codex Desktop and CLI",
       "installation": "Homebrew + current App payload 0.159.2",
       "root": "~/.codex/skills",
-      "manager_links": 90,
+      "manager_links": 91,
       "acceptance": "Prior task receipts remain bounded to their exact scenarios; current conversation exposes this root."
     },
     {
       "consumer": "Claude Code CLI",
       "installation": "Homebrew claude-code@latest 2.1.285",
       "root": "~/.claude/skills",
-      "manager_links": 75,
+      "manager_links": 76,
       "acceptance": "Prior native listing; current authenticated task held, no repeated login or quota probes."
     },
     {
       "consumer": "Hermes CLI",
       "installation": "Official existing shim ~/.local/bin/hermes",
       "root": "~/.hermes/skills plus native hub/bundled roots",
-      "manager_links": 74,
+      "manager_links": 75,
       "acceptance": "Prior task receipts, exact task scope only. Desktop app is separate."
     },
     {
       "consumer": "OpenCode CLI",
       "installation": "npm opencode-ai 1.18.33",
       "root": "~/.config/opencode/skills plus compatibility roots",
-      "manager_links": 6,
+      "manager_links": 7,
       "acceptance": "Prior native allow/deny task test. Permissions, discovery and task behavior are separate."
     },
     {
       "consumer": "Cursor IDE",
       "installation": "/Applications/Cursor.app 3.22.12",
       "root": "~/.cursor/skills plus Claude/Codex compatibility",
-      "manager_links": 6,
+      "manager_links": 7,
       "acceptance": "Files and documented paths; no new UI or model acceptance."
     },
     {
       "consumer": "Qwen Code",
       "installation": "Homebrew qwen-code 0.24.6",
       "root": "~/.qwen/skills",
-      "manager_links": 3,
+      "manager_links": 4,
       "acceptance": "Native SkillManager parser: 18 bundled + 3 user. Authentication not selected; model task held."
     },
     {
       "consumer": "OMP",
       "installation": "Homebrew omp 18.4.4",
       "root": "~/.omp/agent/skills",
-      "manager_links": 3,
+      "manager_links": 4,
       "acceptance": "Native list at /tmp sees 3; previous local model explicit read task passed, not natural triggering."
     },
     {
       "consumer": "Junie CLI",
       "installation": "Official shim; 26.9.22 (3419.7)",
       "root": "~/.junie/skills",
-      "manager_links": 3,
+      "manager_links": 4,
       "acceptance": "Native loader contract and links. Earlier authorization error despite exit 0; model task held."
     },
     {
@@ -106,28 +123,28 @@
       "consumer": "WorkBuddy App and embedded CodeBuddy CLI",
       "installation": "/Applications/WorkBuddy.app 5.6.2",
       "root": "~/.workbuddy/skills; project .codebuddy/skills",
-      "manager_links": 3,
+      "manager_links": 4,
       "acceptance": "Installed desktop config and CLI loader contracts agree. /skills reports authentication required; UI/model held."
     },
     {
       "consumer": "Qoder IDE",
       "installation": "/Applications/Qoder IDE.app 1.32.2",
       "root": "~/.qoder/skills",
-      "manager_links": 3,
+      "manager_links": 4,
       "acceptance": "Complete files and official IDE path checked. No restart or foreground UI; loaded state/task held."
     },
     {
       "consumer": "JetBrains Codex ACP",
       "installation": "ACP 1.1.4 with Codex 0.144.6 payload",
       "root": "~/Library/Application Support/JetBrains/Codex/skills",
-      "manager_links": 3,
+      "manager_links": 4,
       "acceptance": "Native app-server skills/list: 3 selected enabled user + 5 original system, no errors. No model/IDE task."
     },
     {
       "consumer": "Muse Code CLI",
       "installation": "Homebrew muse-code 1.4.1-R4503.1",
       "root": "~/.config/muse/skills",
-      "manager_links": 3,
+      "manager_links": 4,
       "acceptance": "Native user parser and package validator pass. 90 foreign user entries remain discoverable alongside 3 native; model task held."
     },
     {
@@ -141,7 +158,7 @@
       "consumer": "Kimi Code CLI",
       "installation": "Homebrew kimi-code 2.1.1",
       "root": "~/.kimi-code/skills",
-      "manager_links": 6,
+      "manager_links": 7,
       "acceptance": "Existing links retained; current model authentication/task not accepted."
     },
     {
@@ -218,8 +235,8 @@
       "consumer": "Gemini/Copilot/pi ACP registry entries",
       "installation": "JetBrains registry metadata found; corresponding payload not located in inspected caches",
       "root": "Existing Gemini/Copilot Manager links preserved",
-      "manager_links": 12,
-      "acceptance": "Do not claim absent or installed-ready from registry/directory detection. No new install or re-enable."
+      "manager_links": 14,
+      "acceptance": "Registry metadata verified; requested npx packages not found in inspected npx/native runtime caches. Existing links preserved; cached payload absence is not uninstall or auth proof."
     },
     {
       "consumer": "Disabled JetBrains plugins",
@@ -229,11 +246,53 @@
       "acceptance": "Disabled selection preserved. Not automatically enabled or considered an active consumer."
     },
     {
-      "consumer": "Gemini/Kimi/Qianwen/文心/智谱 chat Apps and third-party Codex Xcode App",
+      "consumer": "Gemini/Kimi/Qianwen/\u6587\u5fc3/\u667a\u8c31 chat Apps and third-party Codex Xcode App",
       "installation": "Actual App packages enumerated",
       "root": "No confirmed shared local Agent Skills contract",
       "manager_links": 0,
       "acceptance": "Separate app identities; not equivalent to same-name CLIs or OpenAI Codex. No invented folder writes."
+    },
+    {
+      "consumer": "Goose CLI",
+      "installation": "Homebrew block-goose-cli 1.52.0",
+      "root": "Native compatibility roots; ~/.config/goose/skills requires no redundant links",
+      "manager_links": 0,
+      "acceptance": "Native list sees all three selected complete packages through compatibility roots. Prior native skills-extension explicit load passed; matched natural-task benefit was not demonstrated. Redundant links withdrawn. The newer developer-only task harness timed out and is not Skill-failure evidence."
+    },
+    {
+      "consumer": "Trae CN IDE",
+      "installation": "Homebrew /Applications/Trae CN.app 3.3.83",
+      "root": "~/.trae-cn/skills plus native optional peer-product/.agents roots",
+      "manager_links": 4,
+      "acceptance": "Three selected full packages now have native Manager links. Exact file hashes/modes and installed native loader contract verified. Live UI/model task remains unverified; settings unchanged."
+    },
+    {
+      "consumer": "JetBrains cached Goose ACP",
+      "installation": "Actual non-PATH cache binary 1.30.0",
+      "root": "Embedded SKILL.md / .agents / Claude-compatible reader strings; no native skills list command",
+      "manager_links": 0,
+      "acceptance": "Exact version/hash/help verified. Current Homebrew Goose is a different payload. Old binary is preserved; no invented CLI subcommand or claimed task acceptance."
+    },
+    {
+      "consumer": "JetBrains cached OpenCode ACP",
+      "installation": "Actual non-PATH cache binary 1.4.1",
+      "root": "Native debug skill catalog: 75 entries through compatibility and OpenCode roots",
+      "manager_links": 0,
+      "acceptance": "Native list points all 3 selected Skills to central package entrypoints. Different from current npm OpenCode and registry metadata. No running IDE task acceptance."
+    },
+    {
+      "consumer": "All current JetBrains IDE profiles",
+      "installation": "CLion, DataGrip, DataSpell, Gateway, GoLand, IntelliJ IDEA, MPS, PyCharm, RustRover and WebStorm payloads/profiles",
+      "root": "Actual plugin.xml IDs across bundled and current user profiles",
+      "manager_links": 0,
+      "acceptance": "10 installation locations audited. Junie active-selection payloads in DataSpell/PyCharm, Kilo in DataSpell, AI Assistant in PyCharm; remaining ACP/ijent are platform infrastructure. MPS plugin provides MCP tools, not generic Skills loading. Disabled product selections preserved."
+    },
+    {
+      "consumer": "Directory-only or historical Agent profiles",
+      "installation": "OpenClaw, OpenHands, Grok, Kiro, AiderDesk, CodeMaker, CodeStudio and similar directories lack a corresponding executable/payload in this inventory",
+      "root": "Empty skill folders or historical settings remain",
+      "manager_links": 0,
+      "acceptance": "Directories do not prove installed software. Preserve unknown/historical state; no projection, reinstall or deletion justified."
     }
   ],
   "evidence": {
@@ -255,21 +314,33 @@
     "prime-kernel-abi-repair-2026-09-30/natural-tool-task.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/prime-kernel-abi-repair-2026-09-30/natural-tool-task.json",
     "prime-kernel-abi-repair-2026-09-30/bounded-tool-smoke.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/prime-kernel-abi-repair-2026-09-30/bounded-tool-smoke.json",
     "prime-stable-0.9.8-update-poc-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/prime-stable-0.9.8-update-poc-2026-09-30.json",
-    "jetbrains-cursor-native-contract-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/jetbrains-cursor-native-contract-2026-09-30.json"
+    "jetbrains-cursor-native-contract-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/jetbrains-cursor-native-contract-2026-09-30.json",
+    "additional-native-consumers-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/additional-native-consumers-2026-09-30.json",
+    "jetbrains-all-current-profile-agent-inventory-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/jetbrains-all-current-profile-agent-inventory-2026-09-30.json",
+    "cached-goose-opencode-native-contract-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/cached-goose-opencode-native-contract-2026-09-30.json",
+    "non-path-npm-agent-payloads-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/non-path-npm-agent-payloads-2026-09-30.json",
+    "goose-trae-central-projection-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/goose-trae-central-projection-2026-09-30.json",
+    "goose-compatibility-route-closeout-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/goose-compatibility-route-closeout-2026-09-30.json",
+    "goose-domain-native-task-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/goose-domain-native-task-2026-09-30.json",
+    "additional-consumer-risk-inventory-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/additional-consumer-risk-inventory-2026-09-30.json",
+    "concurrent-library-owner-boundary-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/concurrent-library-owner-boundary-2026-09-30.json",
+    "manager-default-library-bind-2026-09-30/host-rollback-acceptance.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/host-rollback-acceptance.json"
   },
   "limits": [
     "No claim that all installed agents are task-accepted.",
     "Manager installed=true is filesystem detection, not executable or active-runtime proof.",
     "A narrow selected deployment is not permission filtering in compatibility readers.",
     "Prime current 0.9.6 runtime now works; official stable manifest offers 0.9.8, not yet upgraded in this repair batch.",
-    "Two vendor packages have strict YAML parser warnings (WorkBuddy cloud-service, Muse threejs). Vendor bytes preserved; warning does not prove native loader failure."
+    "Two vendor packages have strict YAML parser warnings (WorkBuddy cloud-service, Muse threejs). Vendor bytes preserved; warning does not prove native loader failure.",
+    "Central default remains a separate empty library; do not use the rejected symlink binding.",
+    "Shared library changed concurrently. i-have-adhd source and 16 deployments preserved, but its admission/risk is not part of this task.",
+    "The developer-only Goose probe lacked native Skills extension and timed out; native integration evidence remains the earlier skills-extension receipt."
   ],
   "next_actions": [
-    "Prime official 0.9.8 update/rollback rehearsal passed but default bootstrap conflicts with the retained interpreter owner and destroys its isolated kernel before failing. Keep working 0.9.6; revisit an official compatible bootstrap, not a custom wrapper or duplicate Python install.",
-    "Verify Qoder/WorkBuddy/Muse Desktop and Hermes Desktop actual sessions without stealing foreground focus; exact account limitations remain held.",
-    "Verify cached JetBrains Cursor Agent and IDE plugin activation with native runtime interfaces; no login or re-enable automatically.",
-    "Broader task selection and natural-trigger convergence remain unaccepted; explicit loading alone is not enough.",
-    "Keep complete vendor packages and classify compatibility visibility; do not bulk copy or shorten packages."
+    "Maintain one writer per Skills Manager state change; resolve concurrent sources/targets before any relocation.",
+    "Run native canonical default-library relocation only in isolation, with repeated retained-state reindex/source/deployment checks before host cutover.",
+    "Accept actual App/IDE tasks only through native quiet authorized interfaces; no foreground takeover or repeated login.",
+    "Measure natural Skill invocation and result quality before changing full-package triggers or adding redundant links."
   ],
   "expanded_risk_classification": {
     "entries": 329,
@@ -312,7 +383,33 @@
       ]
     },
     "receipt_sha256": "0dd6b611808625456ac458eafddca07b7ae1d3921b89bfed48832e717651fa58",
-    "scope": "Exact source/owner/consumer/instruction-effect classification for new native catalogs and vendor support packages; not all scripts security-audited."
+    "scope": "Exact source/owner/consumer/instruction-effect classification for new native catalogs and vendor support packages; not all scripts security-audited.",
+    "supplement": {
+      "entries": 79,
+      "summary": {
+        "entries": 79,
+        "consumer_counts": {
+          "Goose CLI 1.52.0 native skills list": 75,
+          "Trae CN 3.3.83 user root": 3,
+          "Trae CN 3.3.83 bundled Record and Replay support": 1
+        },
+        "risk_counts": {
+          "medium": 44,
+          "high": 17,
+          "low": 18
+        },
+        "source_unclassified": [],
+        "limits": [
+          "Supplement extends, not replaces, earlier 329-entry snapshot. Counts are consumer entries, not unique or task-accepted packages.",
+          "Concurrent i-have-adhd source/owner/deployments preserved but its admission and effect risk are outside this batch.",
+          "Remaining cached or unlocated runtimes keep explicit holds; no unsupported generic skill root is fabricated."
+        ]
+      },
+      "receipt": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/additional-consumer-risk-inventory-2026-09-30.json",
+      "receipt_sha256": "0eca9990ef11ae9059be5f9f38eadc3d03b2f548c0b3c7c8976ee3877d4cf02a",
+      "combined_count": 408,
+      "count_boundary": "Consumer entries/support packages, not unique or task-accepted capabilities. Concurrent i-have-adhd admission is not claimed."
+    }
   },
   "prime_update_decision": {
     "candidate": "0.9.8",
@@ -321,5 +418,12 @@
     "default_runtime_bootstrap_accepted": false,
     "basis": "defer installed upgrade: native 0.9.8 archive update and rollback passed, but its default kernel bootstrap deletes the retained dedicated venv on a runtime hash change and unconditionally invokes uv python install 3.11. The isolated no-extra-Python bootstrap failed after deleting only its test copy. Preserve the now-working installed 0.9.6 and Homebrew-owned Python link; do not fake upgrade acceptance with a custom wrapper, patched bootstrap manifest or parallel Python owner.",
     "receipt_sha256": "ac531b7c40b1b1a1c78e85bd8091300e15bcd0153337041a580fcdb13db23a89"
+  },
+  "manager_default_boundary": {
+    "decision": "Expected-child symlink default binding rejected after retained-state reindex lost metadata associations. Exact SQLite preimage restored; three fresh explicit lists matched original state.",
+    "current_config": "Absent, native default remains empty",
+    "owner": "Existing populated external DB and physical library remain authoritative under explicit --skills-root",
+    "evidence": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-default-library-bind-2026-09-30/host-rollback-acceptance.json",
+    "next": "A later single-writer native canonical relocation PoC must preserve all sources/revisions/IDs/targets through repeated fresh starts; no alias patch or custom wrapper."
   }
 }
