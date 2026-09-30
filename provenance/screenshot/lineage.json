@@ -1,10 +1,10 @@
 {
   "schema_version": "personal-agent-skill-publisher-lead-v1",
   "package": "screenshot",
-  "admission_status": "The eight-line Codex-local screenshot card is retired from active discovery. The complete publisher counterpart remains preserved as a pinned, unactivated package; no permission-requesting publisher scripts were deployed or run.",
-  "source_class": "immutable publisher counterpart; historical host byte ancestry unresolved except where separately recorded",
+  "admission_status": "The complete 11-file OpenAI screenshot package is installed unmodified in Skills Manager and deployed only to Codex at the selected publisher revision. Source bytes, executable modes, Manager identity, link, and fresh discovery are verified. No screenshot script, permission preflight, or real capture was run.",
+  "source_class": "exact installed publisher package at the selected openai/skills Git revision; former short-card ancestry remains historical",
   "publisher_original_proven_for_stage": true,
-  "publisher_original_proven_for_active": false,
+  "publisher_original_proven_for_active": true,
   "publisher": {
     "repository": "openai/skills",
     "commit": "49f948faa9258a0c61caceaf225e179651397431",
@@ -45,8 +45,8 @@
     "equals_pin": true
   },
   "historical_direct_download_proven": true,
-  "lineage_limit": "The direct historical publisher installation is proven; the current short card's exact post-install byte ancestry and task benefit are not.",
-  "update_boundary": "For this macOS host, do not copy the publisher permission-request or escalation advice into the live Skill. Validate the replayable complete-package host patch, then require a user-scoped exact target and destination, check-only existing permission, real captured pixels, active preimage, Manager dry-run, and fresh installed consumer before any promotion. Never auto-prompt or retry escalation.",
+  "lineage_limit": "The former short card's post-install byte ancestry and task benefit remain historical unknowns; the newly installed full publisher package has direct selected-revision and content parity proof.",
+  "update_boundary": "The user explicitly chose the complete publisher package. Installing it does not authorize running screenshot or macOS permission-request scripts unattended. A real capture still requires an exact requested target and destination, no user foreground disruption, and permission handling under the current host policy.",
   "host_review_2026_09_26": {
     "status": "hold unchanged publisher promotion; active short card preserved",
     "reason": "The publisher package includes Screen Recording prompt preflight and escalated-permission retry advice conflicting with current host policy. No OS capture task was run; current short card remains unchanged.",
@@ -103,7 +103,8 @@
     "risk": "high",
     "revisit": "Full publisher package needs exact consented real capture and no-prompt permission acceptance; do not use foreground capture as a background probe.",
     "cross_agent_projection": "not admitted",
-    "limit": "Physical package visibility is not a fresh model task acceptance."
+    "limit": "Physical package visibility is not a fresh model task acceptance.",
+    "superseded_by": "full_original_install_2026_09_30"
   },
   "retirement_2026_09_30": {
     "status": "verified_absent_from_codex_user_skill_root",
@@ -112,7 +113,22 @@
     "rollback_preimage": "provenance/screenshot/active-at-2026-09-26-SKILL.md",
     "reason": "The short card did not contain the full publisher capture procedure, while the publisher original would request Screen Recording permission contrary to quiet unattended execution. Do not inflate or deploy the unsafe original solely to satisfy line count.",
     "remaining_task_route": "For an explicitly authorized macOS desktop capture, use the already installed complete mac-computer-use Skill after check-only permission diagnosis; for browser/app-specific artifacts, prefer the owning tool. No screenshot or permission prompt is authorized by this retirement.",
-    "publisher_original_status": "Pinned and preserved in the recorded stage manifest, not installed in the Skills Manager library or deployed to any Agent.",
-    "limits": "No fresh real-pixel task acceptance or automatic current-session unload is claimed."
+    "publisher_original_status": "At the time of short-card retirement, the pinned publisher package was preserved but not deployed; this historical state was superseded by the later full original install.",
+    "limits": "No fresh real-pixel task acceptance or automatic current-session unload is claimed.",
+    "superseded_by": "full_original_install_2026_09_30"
+  },
+  "full_original_install_2026_09_30": {
+    "status": "installed_and_deployed_to_codex",
+    "observed_at_utc": "2026-09-30T12:16:30Z",
+    "admission": "on-demand for explicit screenshot tasks",
+    "manager_skill_id": "976adfdd-9067-4f02-8508-b2e099acdab0",
+    "source_ref": "https://github.com/openai/skills/tree/main/skills/.curated/screenshot",
+    "selected_source_revision": "49f948faa9258a0c61caceaf225e179651397431",
+    "package_files": 11,
+    "all_paths_blobs_modes_match_publisher_tree": true,
+    "codex_target": "$HOME/.codex/skills/screenshot",
+    "codex_link_resolves_to_manager_library": true,
+    "rollback": "Use native Skills Manager undeploy/remove to withdraw the full package. The exact previous eight-line card remains in active_at_capture preserved_capture but is not recommended as a functional fallback.",
+    "limits": "No real screen pixels, browser/window selection, macOS Screen Recording permission, or already-running Codex session reload was tested. No helper script was executed."
   }
 }
