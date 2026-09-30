@@ -229,5 +229,20 @@
     "fresh_codex_consumer": "/Users/yheng/.codex/visualizations/2026/09/28/skills-convergence/ui-ux-pro-max-license-fidelity-2026-09-28/installed-consumer.jsonl",
     "cleanup": "Three ignored CPython 3.14 bytecode cache files in the Manager package were identified as untracked, unopened residue and removed before package update; all 70 controlled preimage files then matched source.",
     "boundary": "The new legal notice was read by a fresh Codex CLI consumer; broad task gain and an already-running Desktop session reload remain unverified."
+  },
+  "cross_agent_portability_2026_09_30": {
+    "observed_at_utc": "2026-09-30T05:02:21.352007+00:00",
+    "status": "Source candidate selected; live Manager update and new consumer projection pending.",
+    "defect": "All eleven documented search commands assumed the Codex Skill root, so a Claude-only or Hermes-only projection failed when CODEX_HOME had no ui-ux-pro-max package.",
+    "change": "Only SKILL.md now resolves the currently loaded package directory via SKILL_DIR and fails closed if it is unset. Scripts, data, references, trigger description, and publisher attribution are unchanged.",
+    "old_entry_sha256": "7aca9ebb73ef1fe5efa5c938e2733168ab9136a62cdbba431de8a2440f9582de",
+    "new_entry_sha256": "eb4ad52a4628e31d987557a10c2bca422e8f5fefedd7f83cc6963bffb6f90f29",
+    "source_repo_preimage_commit": "8696c7543831da96644e3bb7a0d0279607d2df60",
+    "evidence": {
+      "isolated_red_green": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/ui-ux-cross-agent-portability-2026-09-30/baseline.json",
+      "same_task_claude_hermes_candidate": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/ui-ux-cross-agent-portability-2026-09-30/candidate.json",
+      "isolated_manager_local_update": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/ui-ux-cross-agent-portability-2026-09-30/local-update-poc.json"
+    },
+    "scope_limit": "This proves script routing and Manager update behavior, not natural model triggering or visual design quality."
   }
 }
