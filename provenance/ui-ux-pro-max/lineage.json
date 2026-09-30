@@ -232,7 +232,7 @@
   },
   "cross_agent_portability_2026_09_30": {
     "observed_at_utc": "2026-09-30T05:02:21.352007+00:00",
-    "status": "Source candidate selected; live Manager update and new consumer projection pending.",
+    "status": "Accepted for the verified three-consumer file projection, skill-relative script execution, and Hermes natural selection; Claude model use and rendered design quality remain unverified.",
     "defect": "All eleven documented search commands assumed the Codex Skill root, so a Claude-only or Hermes-only projection failed when CODEX_HOME had no ui-ux-pro-max package.",
     "change": "Only SKILL.md now resolves the currently loaded package directory via SKILL_DIR and fails closed if it is unset. Scripts, data, references, trigger description, and publisher attribution are unchanged.",
     "old_entry_sha256": "7aca9ebb73ef1fe5efa5c938e2733168ab9136a62cdbba431de8a2440f9582de",
@@ -241,8 +241,12 @@
     "evidence": {
       "isolated_red_green": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/ui-ux-cross-agent-portability-2026-09-30/baseline.json",
       "same_task_claude_hermes_candidate": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/ui-ux-cross-agent-portability-2026-09-30/candidate.json",
-      "isolated_manager_local_update": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/ui-ux-cross-agent-portability-2026-09-30/local-update-poc.json"
+      "isolated_manager_local_update": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/ui-ux-cross-agent-portability-2026-09-30/local-update-poc.json",
+      "live_acceptance": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/ui-ux-cross-agent-portability-2026-09-30/acceptance.json"
     },
-    "scope_limit": "This proves script routing and Manager update behavior, not natural model triggering or visual design quality."
+    "scope_limit": "All 71 package files and modes match across the source, Manager, Codex, Claude, and Hermes; direct helper execution worked through each installed link. Hermes selected this Skill for a broad design task and a more specific Skill for accessibility. The broad natural task did not execute the helper. Claude model triggering, rendered UI quality, and generalized task benefit remain unverified.",
+    "accepted_at_utc": "2026-09-30T05:05:31.069152+00:00",
+    "source_content_commit": "709b351",
+    "manager_library_commit": "8896bd16fd133fa69aed2c571554f4438b77fe72"
   }
 }
