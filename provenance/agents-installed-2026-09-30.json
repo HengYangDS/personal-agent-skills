@@ -1,0 +1,263 @@
+{
+  "observed_at_utc": "2026-09-30T14:04:08.686882+00:00",
+  "facts": {
+    "manager_packages": 91,
+    "source_types": {
+      "local": 78,
+      "git": 13
+    },
+    "explicit_deployments": 290,
+    "explicit_agent_keys": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "jetbrains_codex",
+      "junie",
+      "kimi",
+      "muse_code",
+      "omp_agent",
+      "opencode",
+      "qoder",
+      "qwen_code",
+      "workbuddy"
+    ],
+    "selected_common_packages": [
+      "codebase-design",
+      "domain-modeling",
+      "find-skills"
+    ],
+    "new_since_278_link_snapshot": [
+      "workbuddy 3",
+      "qoder 3",
+      "jetbrains_codex 3",
+      "muse_code 3",
+      "Prime native 3 references",
+      "Kilo native 3 references"
+    ]
+  },
+  "consumer_inventory": [
+    {
+      "consumer": "Codex Desktop and CLI",
+      "installation": "Homebrew + current App payload 0.159.2",
+      "root": "~/.codex/skills",
+      "manager_links": 90,
+      "acceptance": "Prior task receipts remain bounded to their exact scenarios; current conversation exposes this root."
+    },
+    {
+      "consumer": "Claude Code CLI",
+      "installation": "Homebrew claude-code@latest 2.1.285",
+      "root": "~/.claude/skills",
+      "manager_links": 75,
+      "acceptance": "Prior native listing; current authenticated task held, no repeated login or quota probes."
+    },
+    {
+      "consumer": "Hermes CLI",
+      "installation": "Official existing shim ~/.local/bin/hermes",
+      "root": "~/.hermes/skills plus native hub/bundled roots",
+      "manager_links": 74,
+      "acceptance": "Prior task receipts, exact task scope only. Desktop app is separate."
+    },
+    {
+      "consumer": "OpenCode CLI",
+      "installation": "npm opencode-ai 1.18.33",
+      "root": "~/.config/opencode/skills plus compatibility roots",
+      "manager_links": 6,
+      "acceptance": "Prior native allow/deny task test. Permissions, discovery and task behavior are separate."
+    },
+    {
+      "consumer": "Cursor IDE",
+      "installation": "/Applications/Cursor.app 3.22.12",
+      "root": "~/.cursor/skills plus Claude/Codex compatibility",
+      "manager_links": 6,
+      "acceptance": "Files and documented paths; no new UI or model acceptance."
+    },
+    {
+      "consumer": "Qwen Code",
+      "installation": "Homebrew qwen-code 0.24.6",
+      "root": "~/.qwen/skills",
+      "manager_links": 3,
+      "acceptance": "Native SkillManager parser: 18 bundled + 3 user. Authentication not selected; model task held."
+    },
+    {
+      "consumer": "OMP",
+      "installation": "Homebrew omp 18.4.4",
+      "root": "~/.omp/agent/skills",
+      "manager_links": 3,
+      "acceptance": "Native list at /tmp sees 3; previous local model explicit read task passed, not natural triggering."
+    },
+    {
+      "consumer": "Junie CLI",
+      "installation": "Official shim; 26.9.22 (3419.7)",
+      "root": "~/.junie/skills",
+      "manager_links": 3,
+      "acceptance": "Native loader contract and links. Earlier authorization error despite exit 0; model task held."
+    },
+    {
+      "consumer": "Prime Agent",
+      "installation": "Official existing release 0.9.6",
+      "root": "Native settings skills[] references exact Manager packages",
+      "manager_links": 0,
+      "acceptance": "Isolated native discovery succeeded. Actual user-root daemon create timed out before catalog/model prompt; global runtime held."
+    },
+    {
+      "consumer": "WorkBuddy App and embedded CodeBuddy CLI",
+      "installation": "/Applications/WorkBuddy.app 5.6.2",
+      "root": "~/.workbuddy/skills; project .codebuddy/skills",
+      "manager_links": 3,
+      "acceptance": "Installed desktop config and CLI loader contracts agree. /skills reports authentication required; UI/model held."
+    },
+    {
+      "consumer": "Qoder IDE",
+      "installation": "/Applications/Qoder IDE.app 1.32.2",
+      "root": "~/.qoder/skills",
+      "manager_links": 3,
+      "acceptance": "Complete files and official IDE path checked. No restart or foreground UI; loaded state/task held."
+    },
+    {
+      "consumer": "JetBrains Codex ACP",
+      "installation": "ACP 1.1.4 with Codex 0.144.6 payload",
+      "root": "~/Library/Application Support/JetBrains/Codex/skills",
+      "manager_links": 3,
+      "acceptance": "Native app-server skills/list: 3 selected enabled user + 5 original system, no errors. No model/IDE task."
+    },
+    {
+      "consumer": "Muse Code CLI",
+      "installation": "Homebrew muse-code 1.4.1-R4503.1",
+      "root": "~/.config/muse/skills",
+      "manager_links": 3,
+      "acceptance": "Native user parser and package validator pass. 90 foreign user entries remain discoverable alongside 3 native; model task held."
+    },
+    {
+      "consumer": "DataSpell Kilo Code",
+      "installation": "JetBrains plugin 7.1.6; cached CLI 7.5.15",
+      "root": "Native ~/.config/kilo/kilo.jsonc skills.paths",
+      "manager_links": 0,
+      "acceptance": "Isolated overlay and actual native CLI list point to all 3 central packages. 76 physically discoverable entries, not an access filter; IDE/model held."
+    },
+    {
+      "consumer": "Kimi Code CLI",
+      "installation": "Homebrew kimi-code 2.1.1",
+      "root": "~/.kimi-code/skills",
+      "manager_links": 6,
+      "acceptance": "Existing links retained; current model authentication/task not accepted."
+    },
+    {
+      "consumer": "JetBrains cached Cursor Agent",
+      "installation": "Actual cursor-agent payload 2026.03.30, not in PATH",
+      "root": "Not yet established for this exact payload",
+      "manager_links": 0,
+      "acceptance": "Installed payload only; registry activation and skills contract unresolved."
+    },
+    {
+      "consumer": "JetBrains AI Assistant and Junie IDE plugins",
+      "installation": "PyCharm 2026.2 and DataSpell 2026.1 plugin payloads",
+      "root": "AI Assistant .agents/skills vendor cache; Junie separate profile contracts",
+      "manager_links": 0,
+      "acceptance": "python-tools, code-search, jupyter kept native; plugin not-disabled is not a running task claim."
+    },
+    {
+      "consumer": "Air App",
+      "installation": "~/Applications/Air.app 262.834.50",
+      "root": "Native Air .codex/skills and .junie/skills links point to respective roots",
+      "manager_links": 0,
+      "acceptance": "Existing two links checked; no duplicated copy, no current Air task acceptance."
+    },
+    {
+      "consumer": "Claude Desktop/Cowork",
+      "installation": "/Applications/Claude.app 2.16120.0",
+      "root": "Native local-agent-mode-sessions/skills-plugin",
+      "manager_links": 0,
+      "acceptance": "Two session manifests: 2 + 12 native entries. They are session-specific vendor skills, not global Claude Code root; keep native."
+    },
+    {
+      "consumer": "Hermes Desktop",
+      "installation": "App bundle 0.17.6; Homebrew receipt reports 0.21.2",
+      "root": "~/Library/Application Support/Hermes",
+      "manager_links": 0,
+      "acceptance": "backends=[]; no accepted attachment to Hermes CLI. Version disagreement unresolved; do not auto-restart/update."
+    },
+    {
+      "consumer": "Multica",
+      "installation": "Homebrew/App 0.6.0 and running local containers",
+      "root": "Native runtime/skill API",
+      "manager_links": 0,
+      "acceptance": "One registered Claude runtime offline, zero workspace skills. Container/App running is not runtime coverage."
+    },
+    {
+      "consumer": "Muse Desktop App",
+      "installation": "/Applications/Muse.app 4.0, bundle com.meta.endo",
+      "root": "Not established",
+      "manager_links": 0,
+      "acceptance": "Separate from Muse Code CLI; do not infer inherited skill paths."
+    },
+    {
+      "consumer": "Otty",
+      "installation": "Homebrew /Applications/Otty.app 1.5.4",
+      "root": "Native terminal agent-integration resources",
+      "manager_links": 0,
+      "acceptance": "Integration directories for 11 external agents; they are not 11 installed independent skill runtimes."
+    },
+    {
+      "consumer": "tiny-agents",
+      "installation": "Homebrew hf 2.0.0",
+      "root": "Native agent JSON/MCP configuration",
+      "manager_links": 0,
+      "acceptance": "CLI installed. No demonstrated generic Agent Skills reader or configured runtime; no fabricated projection."
+    },
+    {
+      "consumer": "browser-use, agent-browser, Serena and MCP tools",
+      "installation": "Existing Homebrew/uv tools",
+      "root": "Tool-specific capability interfaces",
+      "manager_links": 0,
+      "acceptance": "Specialized tool runtimes, not interchangeable general coding-agent skill consumers."
+    },
+    {
+      "consumer": "Gemini/Copilot/pi ACP registry entries",
+      "installation": "JetBrains registry metadata found; corresponding payload not located in inspected caches",
+      "root": "Existing Gemini/Copilot Manager links preserved",
+      "manager_links": 12,
+      "acceptance": "Do not claim absent or installed-ready from registry/directory detection. No new install or re-enable."
+    },
+    {
+      "consumer": "Disabled JetBrains plugins",
+      "installation": "Qoder CN, Augment, AgentBridge, Agent Workbench, Multi and experimental AI payloads",
+      "root": "Vendor-owned plugin profiles",
+      "manager_links": 0,
+      "acceptance": "Disabled selection preserved. Not automatically enabled or considered an active consumer."
+    },
+    {
+      "consumer": "Gemini/Kimi/Qianwen/文心/智谱 chat Apps and third-party Codex Xcode App",
+      "installation": "Actual App packages enumerated",
+      "root": "No confirmed shared local Agent Skills contract",
+      "manager_links": 0,
+      "acceptance": "Separate app identities; not equivalent to same-name CLIs or OpenAI Codex. No invented folder writes."
+    }
+  ],
+  "evidence": {
+    "jetbrains-codex-native-before-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/jetbrains-codex-native-before-2026-09-30.json",
+    "jetbrains-codex-native-after-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/jetbrains-codex-native-after-2026-09-30.json",
+    "manager-custom-profile-poc-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/manager-custom-profile-poc-2026-09-30.json",
+    "muse-code-native-projection-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/muse-code-native-projection-2026-09-30.json",
+    "kilo-central-reference-poc-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/kilo-central-reference-poc-2026-09-30.json",
+    "kilo-central-reference-after-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/kilo-central-reference-after-2026-09-30.json",
+    "workbuddy-native-catalog-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/workbuddy-native-catalog-2026-09-30.json",
+    "prime-native-projection-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/prime-native-projection-2026-09-30.json",
+    "agents-expanded-final-readback-2026-09-30.json": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/agents-expanded-final-readback-2026-09-30.json"
+  },
+  "limits": [
+    "No claim that all installed agents are task-accepted.",
+    "Manager installed=true is filesystem detection, not executable or active-runtime proof.",
+    "A narrow selected deployment is not permission filtering in compatibility readers.",
+    "No general software upgrade or credential migration performed in this correction batch."
+  ],
+  "next_actions": [
+    "Resolve Prime native daemon failure using its supported runtime recovery, not repeating unchanged timeouts.",
+    "Verify Qoder/WorkBuddy/Muse desktop session loading without stealing foreground focus; authentication holds remain explicit.",
+    "Verify cached JetBrains Cursor Agent and IDE plugin-specific runtime settings before claiming inherited coverage.",
+    "Resolve Hermes Desktop bundle/receipt version disagreement and backend ownership separately.",
+    "Use actual task-based selection for broader capabilities; do not bulk mirror every package."
+  ]
+}

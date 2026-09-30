@@ -75,5 +75,32 @@
     "receipt": "provenance/domain-modeling/goose-pilot-2026-09-30.json",
     "decision": "No Goose-specific direct deployment retained after a callable pilot without demonstrated task benefit.",
     "consumer_limit": "Goose still discovers domain-modeling through the Claude-compatible user root; neither native listing nor explicit loading proves natural task benefit."
+  },
+  "expanded_consumers_2026_09_30": {
+    "observed_at_utc": "2026-09-30T14:04:08.686882+00:00",
+    "selected_entry_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+    "explicit_deployed_agents": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "jetbrains_codex",
+      "junie",
+      "kimi",
+      "muse_code",
+      "omp_agent",
+      "opencode",
+      "qoder",
+      "qwen_code",
+      "workbuddy"
+    ],
+    "native_references": [
+      "Prime Agent skills[]",
+      "DataSpell Kilo skills.paths"
+    ],
+    "evidence": "provenance/agents-installed-2026-09-30.json",
+    "acceptance_boundary": "Complete central package preserved. Native discovery confirmed for Qwen, OMP, JetBrains Codex, Muse Code and Kilo; other runtime/task holds are explicit. No all-agent or natural-trigger benefit claim."
   }
 }

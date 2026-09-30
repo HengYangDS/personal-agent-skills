@@ -10,6 +10,7 @@ This Git repository keeps the complete source for selected Skills maintained or 
 | Why was this version selected? | `provenance/<name>/lineage.json` and the evidence linked there. |
 | What may an agent change? | [`AGENTS.md`](AGENTS.md). |
 | What is available to Codex now? | `codex debug prompt-input` and the actual installed Skill paths. |
+| Which installed Apps, CLIs and IDE agent profiles are covered? | [`Dated Agent coverage`](provenance/agents-installed-2026-09-30.md), then verify the named native consumer. |
 
 A local file-creation record does not prove that its ideas or content were originally written here. A same-name search result is a lead, not proof that it is the package this workstation used. Keep the complete original, license, and any host-specific changes separate in the package's provenance.
 

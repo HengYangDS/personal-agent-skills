@@ -69,5 +69,32 @@
     "reviewed_entry_sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "expanded_consumers_2026_09_30": {
+    "observed_at_utc": "2026-09-30T14:04:08.686882+00:00",
+    "selected_entry_sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
+    "explicit_deployed_agents": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "jetbrains_codex",
+      "junie",
+      "kimi",
+      "muse_code",
+      "omp_agent",
+      "opencode",
+      "qoder",
+      "qwen_code",
+      "workbuddy"
+    ],
+    "native_references": [
+      "Prime Agent skills[]",
+      "DataSpell Kilo skills.paths"
+    ],
+    "evidence": "provenance/agents-installed-2026-09-30.json",
+    "acceptance_boundary": "Complete central package preserved. Native discovery confirmed for Qwen, OMP, JetBrains Codex, Muse Code and Kilo; other runtime/task holds are explicit. No all-agent or natural-trigger benefit claim."
   }
 }
