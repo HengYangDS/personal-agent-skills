@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-09-30T19:25:56.650713+00:00",
+  "observed_at_utc": "2026-09-30T19:53:03.482652+00:00",
   "facts": {
     "manager_packages": 98,
     "source_types": {
@@ -61,9 +61,12 @@
     "additional_unique_hindsight_projections": 4,
     "codex_physical_user_packages": 0,
     "source_type_boundary": "82 local-source records include official npm-source Hindsight and captured/adapted versioned packages; local installation type does not establish original authorship.",
-    "consumer_classification_rows": 67,
-    "consumer_count_boundary": "Classification rows include exact CLI/App/SDK/IDE/native packs, tools, disabled and unconfigured consumers, cache payloads and guest substrate; not independent task-accepted Agent count.",
-    "consumer_deployment_reference_boundary": "manager_target_refs identifies the existing deployment key/root, not a unique per-consumer deployment. native_reader_reference describes inherited or isolated discovery. facts.explicit_counts plus native Manager deployed_to and exact links remain the unique deployment accounting."
+    "consumer_classification_rows": 76,
+    "consumer_count_boundary": "76 exact/native/classification rows include App/CLI/SDK/IDE, engines/helpers/packs, utilities, disabled/unconfigured profiles, caches and guests; not independent installed or task-accepted Agent count.",
+    "consumer_deployment_reference_boundary": "manager_target_refs identifies the existing deployment key/root, not a unique per-consumer deployment. native_reader_reference describes inherited or isolated discovery. facts.explicit_counts plus native Manager deployed_to and exact links remain the unique deployment accounting.",
+    "native_qoder_enabled_plugin_packages": 4,
+    "native_muse_physical_packages": 27,
+    "native_muse_catalog_bundled_packages": 22
   },
   "consumer_inventory": [
     {
@@ -189,7 +192,7 @@
       "consumer": "Qoder IDE",
       "installation": "/Applications/Qoder IDE.app 1.32.2",
       "root": "~/.qoder/skills",
-      "acceptance": "Complete files and official IDE path checked. No restart or foreground UI; loaded state/task held.",
+      "acceptance": "Seven current full central links are unchanged. Exact native engine, Computer Use helper and four full enabled publisher plugins are now separate classifications. Original engine help/version is verified under OS no-write/no-network controls; active IDE Skill loading and real task remain unverified.",
       "manager_target_refs": [
         "qoder"
       ],
@@ -209,7 +212,7 @@
       "consumer": "Muse Code CLI",
       "installation": "Homebrew muse-code 1.4.1-R4503.1",
       "root": "~/.config/muse/skills",
-      "acceptance": "Fresh native all-source catalog has 116 entries and finds all seven current selected central packages, not the stale three. ADHD is user-invocable-only. Compatibility and vendor entries remain separate; model task/natural triggering unverified.",
+      "acceptance": "Fresh native all-source catalog has 116 entries and finds all seven current selected central packages, not the stale three. ADHD is user-invocable-only. Compatibility and vendor entries remain separate; model task/natural triggering unverified. Current native catalog has 93 compatible user entries, 22 bundled entries and one Three.js plugin. Physical 27 packages and 35 cache versions are not active counts; Meta Muse Desktop and model-task acceptance remain separate.",
       "manager_target_refs": [
         "muse_code"
       ],
@@ -414,7 +417,7 @@
       "consumer": "All current JetBrains IDE profiles",
       "installation": "CLion, DataGrip, DataSpell, Gateway, GoLand, IntelliJ IDEA, MPS, PyCharm, RustRover and WebStorm payloads/profiles",
       "root": "Actual plugin.xml IDs across bundled and current user profiles",
-      "acceptance": "Fresh complete parse of 1,045 bundled/current/historical user plugin descriptors before semantic classification, including all ten IDE bundles and disabled selections. ACP, Ijent, MCP tools and specialized integrations are not additional independently task-accepted Agents. WebStorm integrations have separate rows below.",
+      "acceptance": "Fresh complete parse of 1,045 bundled/current/historical user plugin descriptors before semantic classification, including all ten IDE bundles and disabled selections. ACP, Ijent, MCP tools and specialized integrations are not additional independently task-accepted Agents. WebStorm integrations have separate rows below. Current descriptor hashes are unchanged; included Toolbox Enterprise identity is explicitly disabled, correcting the old fallback without changing native selection.",
       "manager_target_refs": []
     },
     {
@@ -658,6 +661,69 @@
       "acceptance": "Executable and dist-info metadata observed. Cached distribution is not configured Agent runtime or permission to update/download/project. Existing cache preserved; no task or Skill-root inference.",
       "classification": "Cached payload; active owner unverified",
       "manager_target_refs": []
+    },
+    {
+      "consumer": "Qoder IDE native Agent engine",
+      "installation": "Original Qoder IDE 1.32.2 packaged native engine, build cb029d16be3a11f53017c2cde955e215b96b2182",
+      "root": "/Applications/Qoder IDE.app/Contents/Resources/app/resources/bin/aarch64_darwin/Qoder",
+      "acceptance": "Exact original help/version passes with OS writes/network denied. Version attempted an official ping, denied by envelope. IDE manifest commit differs from engine build. No native start, Skill consumption, configured-home or live IDE task acceptance.",
+      "manager_target_refs": []
+    },
+    {
+      "consumer": "Qoder native Computer Use runtime",
+      "installation": "Original Qoder Computer Use 1.0.1, com.qoder.computeruse",
+      "root": "/Users/yheng/.qoder/bin/qoder-computer-use/Qoder Computer Use.app",
+      "acceptance": "Exact native helper and full package manifest identified. Enabled native plugin declares MCP launcher. No helper launch, accessibility request, screenshot, MCP initialize or UI action; effective task availability unverified.",
+      "manager_target_refs": []
+    },
+    {
+      "consumer": "Qoder native bundled plugins",
+      "installation": "Qoder native enabled better-harness 0.2.9, security-scan 0.9.4, create-plugin 0.1.0 and computer-use 1.0.1",
+      "root": "/Users/yheng/.qoder/plugins/cache/qoder-bundler",
+      "acceptance": "All full publisher plugin bytes match native files; three directory bundles retain exact modes, with two native plugin.json additions. The complete original Computer Use entry has 11 lines and five support-package files. Enabled registry is not runtime use; hooks/bootstrap/cloud upload, delegation, plugin writes and UI effects remain separately gated. No selection or bytes changed.",
+      "manager_target_refs": []
+    },
+    {
+      "consumer": "Muse Code native bundled Skill packages",
+      "installation": "Original Muse Code 1.4.1-R4503.1 native publisher packages, not Meta Muse Desktop",
+      "root": "/Users/yheng/.local/share/muse/skills/bundled/muse-core",
+      "acceptance": "All 27 complete entry bodies occur in exact shipped binary, with full support manifests. Original catalog exposes 22; five source-only packages are connector-author, create-plugin, daemon, daemon-coordinator, slack-connector. Negative native inspect confirms connector-author is unavailable by bundled selector. 35 native cache versions are current/historical material, not active count. No activation/import/patch/model task.",
+      "manager_target_refs": []
+    },
+    {
+      "consumer": "Muse Code native Three.js plugin",
+      "installation": "Existing Muse native Three.js plugin with publisher source in its full entry",
+      "root": "/Users/yheng/.local/share/muse/plugins/cache/builtin/threejs/threejs/8f4ec20c2272d358bb30c973752212fe4f52a40da44b9eb8e47725cd30925bf9",
+      "acceptance": "Current original native validator accepts all 11 complete hub/reference files with no diagnostics. A stricter prior YAML warning does not prove native rejection. No vendor patch, shortening, rendering or model-task benefit claim.",
+      "manager_target_refs": []
+    },
+    {
+      "consumer": "browser-use native browser Agent CLI",
+      "installation": "Official existing uv browser-use 0.13.10 with native browser/browser-use CLI",
+      "root": "/Users/yheng/Library/Application Support/uv/tools/browser-use",
+      "acceptance": "Native distribution and CLI owner separately identified from MCP tools. No browser start, provider/login/model/UI task or standardized central Skill-reader proof; no generic folder fabricated.",
+      "manager_target_refs": []
+    },
+    {
+      "consumer": "llm native LLM utility",
+      "installation": "Homebrew llm 0.36, original /opt/homebrew/bin/llm",
+      "root": "/opt/homebrew/Cellar/llm/0.36/libexec/bin/llm",
+      "acceptance": "Installed LLM CLI/tool utility, not a configured generic Agent Skills consumer. No provider/account call, extra projection or tool-loop task acceptance.",
+      "manager_target_refs": []
+    },
+    {
+      "consumer": "LM Studio native model/tool host",
+      "installation": "Homebrew LM Studio 0.4.25+1 with native lms and model/backend extensions",
+      "root": "/Users/yheng/.lmstudio",
+      "acceptance": "Exact App/version and native CLI/model extension owner identified. Typer/FastAPI dependency SKILL.md files are publisher resources, not configured personal Skills. No server/model start, projection or MCP task acceptance.",
+      "manager_target_refs": []
+    },
+    {
+      "consumer": "PyCharm Toolbox Enterprise disabled integration",
+      "installation": "Native PyCharm tbe-intellij-plugin 2026.1.3.93-ij262, actual included org.jetbrains.toolbox-enterprise-client",
+      "root": "/Users/yheng/Library/Application Support/JetBrains/PyCharm2026.2/plugins/tbe-intellij-plugin",
+      "acceptance": "Actual ID resolves through plugin-common.xml to JetBrains IDE Services and is explicitly disabled. Prior root-descriptor fallback incorrectly labelled it not disabled. Accounting corrected; native disabled choice preserved, not another coding Agent.",
+      "manager_target_refs": []
     }
   ],
   "evidence": {
@@ -773,7 +839,8 @@
     "native-task/task-acceptance-native-controls-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-native-controls-20261001.json",
     "native-task/task-acceptance-frozen-rubric-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-frozen-rubric-20261001.json",
     "native-task/task-acceptance-official-all-source-fidelity-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-official-all-source-fidelity-20261001.json",
-    "native-task/additional-native-effect-risk": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-additional-native-effect-risk-20261001.json"
+    "native-task/additional-native-effect-risk": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/task-acceptance-additional-native-effect-risk-20261001.json",
+    "all-agent-native-coverage-correction-20261001": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/all-agent-native-coverage-correction-20261001.json"
   },
   "limits": [
     "No claim that all installed agents are task-accepted.",
@@ -803,7 +870,8 @@
     "Orca was in raw installed receipts but omitted from the prior consumer table; current original SDK catalog and full guides are accepted only in their stated offline scope.",
     "AIChat has no configured native Agent list; Oh My Hermes is a native capability pack, not a new Agent engine.",
     "Exact consumer rows are reconciled only to enumerated native installation/runtime roots; uninspected runtime contexts and blocked guest channels remain unverified.",
-    "Original Multica native helper and standalone Codex audit now passed in an isolated task context; running platform scheduler/task token and App session remain unaccepted. One natural audit route is not universal reliable triggering or proof of unique benefit."
+    "Original Multica native helper and standalone Codex audit now passed in an isolated task context; running platform scheduler/task token and App session remain unaccepted. One natural audit route is not universal reliable triggering or proof of unique benefit.",
+    "Exact Qoder/Muse engine/helper/plugin classifications and MCP declarations do not finish App/IDE task acceptance. Effective included plugin IDs, not root filename fallbacks, determine disabled state. MPS native Info.plist metadata remains unverified."
   ],
   "next_actions": [
     "Prioritize exact running native App/IDE tasks with an existing quiet authorized interface. Reuse prior auth/quota holds; do not retry unchanged failures or create fallbacks.",
@@ -6663,5 +6731,40 @@
     "receipt_sha256": "60b0c387b6f47a8e799eba65aa1d5f3f7e4d7ee4bbfcf57c15d33bcc126f7b23",
     "native_authority_retained": true,
     "boundary": "Complete guide/native package effect classification is not a new Skill installation, effective permission or all-task acceptance."
+  },
+  "all_agent_native_coverage_correction_2026_10_01": {
+    "receipt": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/all-agent-native-coverage-correction-20261001.json",
+    "observed_at_utc": "2026-09-30T19:53:03.482652+00:00",
+    "scope": "Exact native installation/Skills/MCP inventory correction only; no model task, native mutation or remote publication.",
+    "app_paths_checked": 102,
+    "valid_app_metadata": 101,
+    "ide_descriptors_checked": 1045,
+    "new_exact_classification_rows": [
+      "Qoder IDE native Agent engine",
+      "Qoder native Computer Use runtime",
+      "Qoder native bundled plugins",
+      "Muse Code native bundled Skill packages",
+      "Muse Code native Three.js plugin",
+      "browser-use native browser Agent CLI",
+      "llm native LLM utility",
+      "LM Studio native model/tool host",
+      "PyCharm Toolbox Enterprise disabled integration"
+    ],
+    "include_disabled_identity_corrected": [
+      {
+        "profile": "PyCharm2026.2",
+        "jar": "/Users/yheng/Library/Application Support/JetBrains/PyCharm2026.2/plugins/tbe-intellij-plugin/lib/ij-262-2026.1.3.93-ij262.jar",
+        "included_entry": "META-INF/plugin-common.xml",
+        "included_sha256": "14de13206d46ee5d1e57031ecdbae21e256692bac9dea0a53305e1acb3f9d334",
+        "old_fallback_id": "tbe-intellij-plugin",
+        "old_disabled": false,
+        "effective_id": "org.jetbrains.toolbox-enterprise-client",
+        "current_disabled": true
+      }
+    ],
+    "mcp_declaration_maps": 12,
+    "new_exact_model_tasks": "Unverified",
+    "full_goal_complete": false,
+    "receipt_sha256": "ff36d317254e558abb01e1b907a8d839b4026d0aad1b0ba27af79bb8850b5133"
   }
 }
