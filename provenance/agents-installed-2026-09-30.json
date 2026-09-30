@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-09-30T18:20:51.711629+00:00",
+  "observed_at_utc": "2026-09-30T18:59:29.041765+00:00",
   "facts": {
     "manager_packages": 98,
     "source_types": {
@@ -60,15 +60,25 @@
     "native_export_files": 12,
     "additional_unique_hindsight_projections": 4,
     "codex_physical_user_packages": 0,
-    "source_type_boundary": "82 local-source records include official npm-source Hindsight and captured/adapted versioned packages; local installation type does not establish original authorship."
+    "source_type_boundary": "82 local-source records include official npm-source Hindsight and captured/adapted versioned packages; local installation type does not establish original authorship.",
+    "consumer_classification_rows": 67,
+    "consumer_count_boundary": "Classification rows include exact CLI/App/SDK/IDE/native packs, tools, disabled and unconfigured consumers, cache payloads and guest substrate; not independent task-accepted Agent count."
   },
   "consumer_inventory": [
     {
-      "consumer": "Codex Desktop and CLI",
-      "installation": "Homebrew CLI 0.159.2 and distinct current ChatGPT/Codex App packaged runtime 0.159.2; versions match, binary SHA-256 differs",
+      "consumer": "Codex Desktop packaged runtime",
+      "installation": "Homebrew ChatGPT/Codex App 26.928.21956; exact App-packaged Codex 0.159.2 executable, distinct from standalone CLI",
       "root": "~/.codex/skills",
       "manager_links": 93,
       "acceptance": "93 central user links resolve; no physical user package. Exact App packaged native catalog reads 177 entries, no errors/warnings. One fresh explicit OCR delegate same-input matched task read the full 8,239-byte central entry, ran native preview/rules and found all 3 defects with no file/mode/set changes; direct baseline also found all 3. No unique quality/speed or normal natural-router/visible-session reload claim."
+    },
+    {
+      "consumer": "Codex standalone CLI",
+      "installation": "Homebrew Codex 0.159.2; /opt/homebrew/bin/codex",
+      "root": "~/.codex/skills",
+      "manager_links": 93,
+      "acceptance": "Existing native user catalog/deployment retained. Same version is not the App executable identity. The separate App OCR delegate comparison does not accept this CLI task or natural route; no CLI prompt sent in this batch.",
+      "classification": "Native consumer; task acceptance remains scoped"
     },
     {
       "consumer": "Claude Code CLI",
@@ -127,11 +137,19 @@
       "acceptance": "Broken kernel interpreter repaired with native uv same-ABI metadata rebind; 6,321 dependency files unchanged. Fresh native 15-Skill catalog, explicit no-tool local task and single-ipython full-Skill-read task passed. A broader domain task loaded full Skill and references but timed out; natural task convergence/benefit remains unaccepted. Current native catalog also verified after central physical-directory migration."
     },
     {
-      "consumer": "WorkBuddy App and embedded CodeBuddy CLI",
+      "consumer": "WorkBuddy Desktop App",
       "installation": "/Applications/WorkBuddy.app 5.6.2",
       "root": "~/.workbuddy/skills; project .codebuddy/skills",
       "manager_links": 7,
-      "acceptance": "Installed desktop config and CLI loader contracts agree. /skills reports authentication required; UI/model held."
+      "acceptance": "Current installed App and native Skill-root contract preserved. Exact embedded CLI is a separate consumer below. Running App task, UI reload and natural trigger remain unverified."
+    },
+    {
+      "consumer": "WorkBuddy embedded CodeBuddy CLI",
+      "installation": "/Applications/WorkBuddy.app/Contents/Resources/app.asar.unpacked/cli/bin/codebuddy; App 5.6.2",
+      "root": "~/.workbuddy/skills; native project .codebuddy/skills",
+      "manager_links": 7,
+      "acceptance": "Prior original CLI /skills returned authentication required. Executable metadata is currently verified; no unchanged authentication retry, new login, model override or separate installation.",
+      "classification": "Native consumer; task acceptance remains scoped"
     },
     {
       "consumer": "Qoder IDE",
@@ -176,11 +194,28 @@
       "acceptance": "Executable help and installed loader source verified. Native status printed Starting login process and Not logged in, then failed to exit by the 12-second caller deadline; exact process terminated. No separate login command, credential read or repeated attempt. Authenticated Agent/IDE task held."
     },
     {
-      "consumer": "JetBrains AI Assistant and Junie IDE plugins",
-      "installation": "PyCharm 2026.2 and DataSpell 2026.1 plugin payloads",
-      "root": "AI Assistant .agents/skills vendor cache; Junie separate profile contracts",
+      "consumer": "PyCharm JetBrains AI Assistant",
+      "installation": "PyCharm 2026.2 user plugin com.intellij.ml.llm 262.10315.187, not disabled",
+      "root": "Native AI Assistant Skill caches and configured ACP engines",
       "manager_links": 0,
-      "acceptance": "python-tools, code-search, jupyter kept native; plugin not-disabled is not a running task claim."
+      "acceptance": "Current exact plugin descriptor and enabled selection confirmed. Native python-tools/code-search/jupyter remain publisher-owned. Running IDE task and full user-Skill routing unverified.",
+      "classification": "Native consumer; task acceptance remains scoped"
+    },
+    {
+      "consumer": "PyCharm Junie IDE",
+      "installation": "PyCharm 2026.2 plugin org.jetbrains.junie 262.2144.120, not disabled",
+      "root": "Native Junie IDE profile; separate from Junie CLI",
+      "manager_links": 0,
+      "acceptance": "Current descriptor/selection confirmed; not inherited task acceptance from standalone Junie CLI. No IDE launch or account probe.",
+      "classification": "Native consumer; task acceptance remains scoped"
+    },
+    {
+      "consumer": "DataSpell Junie IDE",
+      "installation": "DataSpell 2026.1 plugin org.jetbrains.junie 261.1218.182, not disabled",
+      "root": "Native DataSpell Junie profile",
+      "manager_links": 0,
+      "acceptance": "Current descriptor/selection confirmed. No authenticated IDE task, full package invocation or natural routing claim.",
+      "classification": "Native consumer; task acceptance remains scoped"
     },
     {
       "consumer": "Air App",
@@ -194,7 +229,23 @@
       "installation": "Claude App 2.16120.0; actual separate Claude-3p packaged host runtime 2.1.284 and VM payload 2.1.280",
       "root": "Native local-agent-mode-sessions/skills-plugin",
       "manager_links": 0,
-      "acceptance": "Actual host/VM payload identity recorded. Session-native full Skill bundles remain vendor owned; they are not assumed to use Claude CLI global Skills. UI/session/model proof unverified."
+      "acceptance": "App 2.16120.0 and session-native publisher bundles remain separately owned. Host and VM native executables are independently enumerated below; no Claude CLI global-root inheritance, UI/session task or hot-reload claim."
+    },
+    {
+      "consumer": "Claude Desktop/Cowork host runtime",
+      "installation": "~/Library/Application Support/Claude-3p/claude-code/2.1.284/claude.app/Contents/MacOS/claude",
+      "root": "Native selected Claude account/session home",
+      "manager_links": 0,
+      "acceptance": "Exact host executable metadata currently rechecked; native Skill-root selection depends on the App account/session. Global Claude Code links are not proof of this host runtime task. No account state read or changed.",
+      "classification": "Native consumer; task acceptance remains scoped"
+    },
+    {
+      "consumer": "Claude Desktop/Cowork guest runtime payload",
+      "installation": "~/Library/Application Support/Claude-3p/claude-code-vm/2.1.280/claude",
+      "root": "Desktop-managed VM/session context, not Parallels CI VM",
+      "manager_links": 0,
+      "acceptance": "Exact vendor VM payload metadata rechecked on the host. Payload existence does not establish guest mount/HOME, user Skill availability or running Cowork task.",
+      "classification": "Native consumer; task acceptance remains scoped"
     },
     {
       "consumer": "Hermes Desktop",
@@ -292,7 +343,7 @@
       "installation": "CLion, DataGrip, DataSpell, Gateway, GoLand, IntelliJ IDEA, MPS, PyCharm, RustRover and WebStorm payloads/profiles",
       "root": "Actual plugin.xml IDs across bundled and current user profiles",
       "manager_links": 0,
-      "acceptance": "Previous 123 user-plugin/support descriptors preserved; an additional full read of 908 bundled plugin descriptors across 10 installed IDE bundles classified ACP and specialized native tools, not extra independent Agent runtimes. No foreground or model task."
+      "acceptance": "Fresh complete parse of 1,045 bundled/current/historical user plugin descriptors before semantic classification, including all ten IDE bundles and disabled selections. ACP, Ijent, MCP tools and specialized integrations are not additional independently task-accepted Agents. WebStorm integrations have separate rows below."
     },
     {
       "consumer": "Directory-only or historical Agent profiles",
@@ -381,11 +432,132 @@
       "acceptance": "Existing browser/URL launchers classified separately, not additional independent local coding engines. No copied packages, foreground launch or inherited Skills acceptance."
     },
     {
-      "consumer": "Local Docker and Parallels consumer contexts",
-      "installation": "OrbStack Docker; Multica web/backend/database containers; three running CI VMs and one stopped VM",
-      "root": "Native docker context/ps and prlctl list metadata only",
+      "consumer": "Multica Docker platform services",
+      "installation": "OrbStack Docker; current multica-frontend-1, multica-backend-1 and multica-postgres-1",
+      "root": "Original platform container context",
       "manager_links": 0,
-      "acceptance": "Current Multica backend/frontend containers are platform services. Exact backend installation roots have no named Agent/node/Python executables in native PATH; actual seven Agent runtimes are supplied by the Mac Desktop daemon. Container/image digests and source revision verified without service change. Other container/CI guest Agent installations and task acceptance remain separate unverified boundaries."
+      "acceptance": "Fresh native context/ps identifies only these platform services. The seven Agent runtimes execute on the Desktop Mac daemon, not inside these containers. No fabricated container Skill roots.",
+      "classification": "Platform substrate, not independent Agent engine"
+    },
+    {
+      "consumer": "CI macOS ARM64 guest",
+      "installation": "Running Parallels VM a19f299c-8ad8-4619-ad5a-933f3b3ef050",
+      "root": "Directory-service /Users/ci-* and /Users/parallels; root /var/root",
+      "manager_links": 0,
+      "acceptance": "Bounded original guest commands resolved actual native homes, global installation receipts, user bins and common Skills roots. No Agent executable/native Skill root found in this stated finite scope. PROCESS_HOME=/ is not a user HOME. No software/deployment/guest change.",
+      "classification": "Guest metadata only; no global absence claim"
+    },
+    {
+      "consumer": "CI Linux ARM64 guest",
+      "installation": "Running Parallels VM b5784cc6-7771-47e7-bc9a-3e871a15bc93",
+      "root": "Guest account/HOME/Agent paths unverified",
+      "manager_links": 0,
+      "acceptance": "One bounded read-only exec returned Unable to open new session. Running metadata is not execution/Skills proof. No unchanged retry, Tools upgrade, password prompt, disk mount or VM restart.",
+      "classification": "Unavailable guest execution channel"
+    },
+    {
+      "consumer": "CI Windows ARM64 guest",
+      "installation": "Running Parallels VM 06ff9ef2-3ca7-4164-a77a-236f8606a1d9",
+      "root": "Guest account/HOME/Agent paths unverified",
+      "manager_links": 0,
+      "acceptance": "One bounded read-only noninteractive PowerShell exec returned Unable to open new session. Native installed Agent/Skills inventory remains unverified. No password, scope, service or VM mutation.",
+      "classification": "Unavailable guest execution channel"
+    },
+    {
+      "consumer": "CI Ubuntu ARM64 Rosetta guest",
+      "installation": "Stopped Parallels VM 5bdd598f-c03e-49ce-ac31-0efb94376f76",
+      "root": "Not inspected",
+      "manager_links": 0,
+      "acceptance": "Stopped state retained. Not started or mounted merely to increase coverage.",
+      "classification": "Preserved stopped substrate"
+    },
+    {
+      "consumer": "OrbStack lightxtreme-egress-lab guest",
+      "installation": "Existing isolated running Debian x86_64 machine; native configured user vpnlab",
+      "root": "/home/vpnlab, distinct from host and Parallels CI guests",
+      "manager_links": 0,
+      "acceptance": "Exact native orbctl read-only user/HOME/executable/common-Skill-root inventory passed. No Agent command or selected Skill root found in that finite current-user scope. Isolation, SSH forwarding, VPN/network and foreign work remain unchanged.",
+      "classification": "Guest metadata only; no machine-wide absence claim"
+    },
+    {
+      "consumer": "Orca Desktop App",
+      "installation": "Homebrew Orca 1.4.217; /Applications/Orca.app; installed commit a5c7dd9671e9f3675ac36c2e99f1c5cecddda853",
+      "root": "Native ~/Library/Application Support/orca, currently absent; provider account/session roots",
+      "manager_links": 0,
+      "acceptance": "Previously present in raw receipts but missing from consumer table. Current original CLI reads all eight complete bundled guides without creating runtime state. Immutable official commit tree independently resolved. No App launch, workspace, model task or package install.",
+      "classification": "Native consumer; task acceptance remains scoped"
+    },
+    {
+      "consumer": "Orca packaged Claude Agent SDK",
+      "installation": "/Applications/Orca.app/Contents/Resources/node_modules/@anthropic-ai/claude-agent-sdk/sdk.mjs 0.3.251; native resolver selects existing Homebrew Claude Code executable",
+      "root": "Original user/project/local setting sources and exact selected Claude account home",
+      "manager_links": 79,
+      "acceptance": "Exact original App-packaged SDK supportedCommands found all 79 selected complete user packages in a credential-free isolated home; 121 commands total, no prompt/inference, process terminal. Native account-specific App selection and real task remain unverified.",
+      "classification": "Native consumer; task acceptance remains scoped"
+    },
+    {
+      "consumer": "Orca managed Codex runtime adapter",
+      "installation": "Orca 1.4.217 original managed-home resource mirror and existing native Codex resolver",
+      "root": "Native orca/codex-runtime-home/home; publisher mirrors existing ~/.codex resources on actual runtime creation",
+      "manager_links": 0,
+      "acceptance": "Installed source contract verified; native default Orca state home absent. No speculative directory, whole-home link, config/credential copy or re-install created. Same standalone Codex does not accept Orca-managed task behavior.",
+      "classification": "Native consumer; task acceptance remains scoped"
+    },
+    {
+      "consumer": "Hermes ACP native entrypoint",
+      "installation": "~/.local/bin/hermes-acp; original ~/.hermes/hermes-agent ACP 0.21.5",
+      "root": "Hermes profile skills and native skills.external_dirs; original hermes-acp toolset",
+      "manager_links": 78,
+      "acceptance": "Exact installed shim initialized through real ACP stdio, exit 0. Original ACP dependency check and full native parser read all 78 selected complete entries with byte parity; skill_manage/skill_view/skills_list are native tools, not 78 ACP slash commands. No session/new, model prompt or IDE task.",
+      "classification": "Native consumer; task acceptance remains scoped"
+    },
+    {
+      "consumer": "AIChat native Agent mode",
+      "installation": "Homebrew aichat 0.30.0; /opt/homebrew/bin/aichat",
+      "root": "~/Library/Application Support/aichat; native Agent/role/RAG configuration",
+      "manager_links": 0,
+      "acceptance": "Native --list-agents is empty and native agents directory absent. Installed Agent-capable LLM utility, not configured standardized Skills consumer. Config/history/credentials untouched; no fabricated SKILL.md root.",
+      "classification": "Native LLM tool; configured Agent/Skills contract unproven"
+    },
+    {
+      "consumer": "Oh My Hermes native Skill pack",
+      "installation": "Homebrew oh-my-hermes 3.0.0; /opt/homebrew/bin/omh; exact ~/.omh/manifest.json",
+      "root": "~/.omh/skills; already referenced by Hermes skills.external_dirs",
+      "manager_links": 0,
+      "acceptance": "Ten complete native packages match manifest entry hashes and are readable through original Hermes by their actual omh-prefixed frontmatter names. Logical selector oh-my-hermes maps to omh-routing. Initial wrong-selector/parser negative traces retained. Native owner retained, no renaming, copying, update or task-benefit claim.",
+      "classification": "Official native capability pack, not another Agent engine"
+    },
+    {
+      "consumer": "WebStorm Chrome Connect",
+      "installation": "WebStorm 2026.2.3 bundled com.intellij.chromeConnect 262.10968.77",
+      "root": "Original AI Assistant chrome-devtools-cli Skill/tool injection",
+      "manager_links": 0,
+      "acceptance": "Complete native plugin descriptor explicitly promises a chrome-devtools-cli Skill for AI Assistant. Specialized publisher-owned integration, not standalone Agent; current IDE usage/task unverified.",
+      "classification": "Native tool/Skill integration"
+    },
+    {
+      "consumer": "WebStorm Figma Connect",
+      "installation": "WebStorm 2026.2.3 bundled com.intellij.figma 262.10968.77",
+      "root": "Original Figma-to-IDE AI Assistant integration",
+      "manager_links": 0,
+      "acceptance": "Current native descriptor and bundled config resource inspected. No generic central Skill reader or authenticated Figma/IDE task established; no account, design or plugin choice change.",
+      "classification": "Native tool integration"
+    },
+    {
+      "consumer": "PyCharm GitLab Duo disabled consumer",
+      "installation": "PyCharm 2026.2 installed com.gitlab.plugin 3.47.0, explicitly disabled",
+      "root": "Native ~/.gitlab/duo/skills; original plugin LSP",
+      "manager_links": 0,
+      "acceptance": "Current disabled file and descriptor verified. DataSpell native export/parser acceptance does not activate this PyCharm plugin. Preserve disabled selection; no duplicate export or IDE task.",
+      "classification": "Installed disabled native consumer"
+    },
+    {
+      "consumer": "Cached Python Claude Agent SDK payload",
+      "installation": "~/Library/Caches/uv/archive-v0/It6ko5wPRDqbIuCC/claude_agent_sdk/_bundled/claude; official package metadata 0.2.162",
+      "root": "Cache-owned SDK payload; no active consumer installation identified",
+      "manager_links": 0,
+      "acceptance": "Executable and dist-info metadata observed. Cached distribution is not configured Agent runtime or permission to update/download/project. Existing cache preserved; no task or Skill-root inference.",
+      "classification": "Cached payload; active owner unverified"
     }
   ],
   "evidence": {
@@ -484,7 +656,17 @@
     "hermes-all51-official-source-and-fidelity": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/hermes-all51-current-package-fidelity.json",
     "hermes-native-package-restore": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/hermes-native-four-package-restoration-acceptance.json",
     "multica-kimi-native-compatibility-alias": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/kimi-native-root-alias-acceptance.json",
-    "native-hermes-claude-source-risk": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-full-source-risk-classification.json"
+    "native-hermes-claude-source-risk": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-full-source-risk-classification.json",
+    "installed-owner-gap/installed-agent-gap-host-inventory-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/installed-agent-gap-host-inventory-20261001.json",
+    "installed-owner-gap/orca-native-sdk-catalog-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/orca-native-sdk-catalog-20261001.json",
+    "installed-owner-gap/orca-native-full-guides-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/orca-native-full-guides-20261001.json",
+    "installed-owner-gap/orca-official-immutable-source-readback-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/orca-official-immutable-source-readback-20261001.json",
+    "installed-owner-gap/hermes-acp-native-reading-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/hermes-acp-native-reading-20261001.json",
+    "installed-owner-gap/hermes-acp-native-stdio-initialize-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/hermes-acp-native-stdio-initialize-20261001.json",
+    "installed-owner-gap/omh-native-complete-reader-final-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/omh-native-complete-reader-final-20261001.json",
+    "installed-owner-gap/ci-guest-installed-agent-inventory-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/ci-guest-installed-agent-inventory-20261001.json",
+    "installed-owner-gap/orbstack-linux-consumer-inventory-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/orbstack-linux-consumer-inventory-20261001.json",
+    "installed-owner-gap/installed-agent-gap-package-preservation-20261001.json": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/installed-agent-gap-package-preservation-20261001.json"
   },
   "limits": [
     "No claim that all installed agents are task-accepted.",
@@ -510,14 +692,17 @@
     "This correction includes exact native offline readers and a live native Hermes Skill-config repair, not every App/IDE authenticated task, memory wiring, natural routing or guest/container closeout.",
     "Native Multica local-Skill metadata is an importable bundle inventory, not every underlying runtime Skill; complete Archify exceeds original bundle caps and remains retained native.",
     "The 51 native Hermes physical packages match official immutable distribution trees; 47 were pristine, four restored. Older selected sources are not a latest-every-package claim.",
-    "Exact selected commits for minecraft-modpack-server, subagent-driven-development and writing-plans lack a root LICENSE; no new redistribution grant inferred from later MIT history."
+    "Exact selected commits for minecraft-modpack-server, subagent-driven-development and writing-plans lack a root LICENSE; no new redistribution grant inferred from later MIT history.",
+    "Orca was in raw installed receipts but omitted from the prior consumer table; current original SDK catalog and full guides are accepted only in their stated offline scope.",
+    "AIChat has no configured native Agent list; Oh My Hermes is a native capability pack, not a new Agent engine.",
+    "Exact consumer rows are reconciled only to enumerated native installation/runtime roots; uninspected runtime contexts and blocked guest channels remain unverified."
   ],
   "next_actions": [
-    "Accept exact installed App/IDE model tasks and natural routes where a quiet authorized native interface exists; preserve account/quota/UI holds rather than creating a fresh login or fallback.",
-    "Use original Multica native roots and existing Skills Manager selection. Keep Archify whole; full workspace import is held by official importer limits, not solved by truncating packages.",
-    "Keep native Hermes package source/update/license identities in this existing inventory; compare full publisher files and native task behavior before updates, preserving source-specific license holds.",
-    "Resolve Air/Xcode configured engine ownership and relevant CI guest/container installations separately; no host-link inference, invented home or unnecessary engine downloads.",
-    "Maintain exact recovery/source/deployment parity and remove only named test residue; no second manager, vendor fork, shortened card or recurring job."
+    "Prioritize exact running native App/IDE tasks with an existing quiet authorized interface. Reuse prior auth/quota holds; do not retry unchanged failures or create fallbacks.",
+    "For Orca, resolve a genuinely configured account/workspace/runtime home before any App task or deployment. The absent native state home is not fixed by copying Skills.",
+    "Accept Multica per-task runtime environments and normal Skill routing separately from its seven native discovery catalogs. Preserve complete Archify and native importer limits.",
+    "Resolve Air/Xcode active configured engine ownership and Linux/Windows guest execution only through documented no-prompt paths, preserving disabled/stopped/foreign state.",
+    "Maintain this existing installed-owner inventory and native recovery map; no new manager, parallel ledger or scheduler."
   ],
   "expanded_risk_classification": {
     "entries": 329,
@@ -6128,5 +6313,153 @@
     "current_native_runtime_id_daemon_pid_and_workspace_selection_preserved": true,
     "no_new_model_task_or_workspace_package_manager": true,
     "native_discovery_not_task_acceptance": true
+  },
+  "installed_owner_reconciliation_2026_10_01": {
+    "observed_at_utc": "2026-09-30T18:59:29.041765+00:00",
+    "classification_rows": 67,
+    "all_app_plists_or_native_exec_metadata_read": 102,
+    "all_plugin_descriptors_read_before_semantic_filtering": 1045,
+    "native_orca_resolver_observed_commands": 59,
+    "prior_error": "Raw installation receipts included Orca/aichat/omh but were not reconciled against exact consumer rows. Grouped App/CLI/SDK rows and discovery counts hid missing consumer acceptance.",
+    "correction": "Split actual App/CLI/SDK/IDE and guest contexts; retain native/tool/disabled/cache distinctions and exact task boundaries.",
+    "new_native_catalog_acceptance": {
+      "orca_complete_selected_user_packages": 79,
+      "orca_sdk_commands": 121,
+      "orca_native_full_guides": 8,
+      "hermes_acp_full_selected_reads": 78,
+      "hermes_acp_real_stdio_initialize": true,
+      "omh_original_full_package_reads": 10,
+      "model_tasks_sent": 0
+    },
+    "omh_native_name_mapping": [
+      {
+        "name": "agent-ops-review",
+        "native_name": "omh-agent-ops-review",
+        "catalog_present": true,
+        "native_reader_success": true,
+        "source": "/Users/yheng/.omh/skills/tracker/omh-agent-ops-review/SKILL.md",
+        "expected_sha256": "80bbb13dd633fd1bebbb37190873e8ee85b6cea38807ff2765b168094eebb1e1",
+        "actual_sha256": "80bbb13dd633fd1bebbb37190873e8ee85b6cea38807ff2765b168094eebb1e1",
+        "full_entry_parity": true,
+        "error": null
+      },
+      {
+        "name": "buzz",
+        "native_name": "omh-buzz",
+        "catalog_present": true,
+        "native_reader_success": true,
+        "source": "/Users/yheng/.omh/skills/tracker/omh-buzz/SKILL.md",
+        "expected_sha256": "1f43363703dc90e316c6fb1e1b168a074dee69d3ff72a79e7fef9cfafe1efeaf",
+        "actual_sha256": "1f43363703dc90e316c6fb1e1b168a074dee69d3ff72a79e7fef9cfafe1efeaf",
+        "full_entry_parity": true,
+        "error": null
+      },
+      {
+        "name": "cancel",
+        "native_name": "omh-cancel",
+        "catalog_present": true,
+        "native_reader_success": true,
+        "source": "/Users/yheng/.omh/skills/tracker/omh-cancel/SKILL.md",
+        "expected_sha256": "271115bac333e3a4ebcff412d85c7f4ccce6b1cbad7350e7b5435897ee71b4b5",
+        "actual_sha256": "271115bac333e3a4ebcff412d85c7f4ccce6b1cbad7350e7b5435897ee71b4b5",
+        "full_entry_parity": true,
+        "error": null
+      },
+      {
+        "name": "doctor",
+        "native_name": "omh-doctor",
+        "catalog_present": true,
+        "native_reader_success": true,
+        "source": "/Users/yheng/.omh/skills/tracker/omh-doctor/SKILL.md",
+        "expected_sha256": "3a9691a967f198d5c7ed7f50828d0daec380045f303be7e00a3990fd931af1b2",
+        "actual_sha256": "3a9691a967f198d5c7ed7f50828d0daec380045f303be7e00a3990fd931af1b2",
+        "full_entry_parity": true,
+        "error": null
+      },
+      {
+        "name": "executor-runtime-readiness",
+        "native_name": "omh-executor-runtime-readiness",
+        "catalog_present": true,
+        "native_reader_success": true,
+        "source": "/Users/yheng/.omh/skills/handoff-guide/omh-executor-runtime-readiness/SKILL.md",
+        "expected_sha256": "fd698128609a251d0c0ac69e6a9ab42751b17be607782791f42a895ab5cca6cd",
+        "actual_sha256": "fd698128609a251d0c0ac69e6a9ab42751b17be607782791f42a895ab5cca6cd",
+        "full_entry_parity": true,
+        "error": null
+      },
+      {
+        "name": "gateway-intent-card",
+        "native_name": "omh-gateway-intent-card",
+        "catalog_present": true,
+        "native_reader_success": true,
+        "source": "/Users/yheng/.omh/skills/guide/omh-gateway-intent-card/SKILL.md",
+        "expected_sha256": "3302050edee9c8335f2499a8d2c6617905ee16ce8eb0d47b7df7b0251f60ecd0",
+        "actual_sha256": "3302050edee9c8335f2499a8d2c6617905ee16ce8eb0d47b7df7b0251f60ecd0",
+        "full_entry_parity": true,
+        "error": null
+      },
+      {
+        "name": "oh-my-hermes",
+        "native_name": "omh-routing",
+        "catalog_present": true,
+        "native_reader_success": true,
+        "source": "/Users/yheng/.omh/skills/guide/omh-routing/SKILL.md",
+        "expected_sha256": "a939b80a57385b69a81c13817cd5108b31d79b866588cf650f53a47a76bb01ec",
+        "actual_sha256": "a939b80a57385b69a81c13817cd5108b31d79b866588cf650f53a47a76bb01ec",
+        "full_entry_parity": true,
+        "error": null
+      },
+      {
+        "name": "ops-observability-card",
+        "native_name": "omh-ops-observability-card",
+        "catalog_present": true,
+        "native_reader_success": true,
+        "source": "/Users/yheng/.omh/skills/tracker/omh-ops-observability-card/SKILL.md",
+        "expected_sha256": "008a0a9e9fff2132e1d3412c41ba3cba36b1baec9b96a20c81a61594434a76c2",
+        "actual_sha256": "008a0a9e9fff2132e1d3412c41ba3cba36b1baec9b96a20c81a61594434a76c2",
+        "full_entry_parity": true,
+        "error": null
+      },
+      {
+        "name": "plan",
+        "native_name": "omh-plan",
+        "catalog_present": true,
+        "native_reader_success": true,
+        "source": "/Users/yheng/.omh/skills/planner/omh-plan/SKILL.md",
+        "expected_sha256": "4e07eb74214f12c4e89afa3e4c71bff8fe1a0271c8ff387f2bb5767cf4a7f17e",
+        "actual_sha256": "4e07eb74214f12c4e89afa3e4c71bff8fe1a0271c8ff387f2bb5767cf4a7f17e",
+        "full_entry_parity": true,
+        "error": null
+      },
+      {
+        "name": "skill",
+        "native_name": "omh-skill",
+        "catalog_present": true,
+        "native_reader_success": true,
+        "source": "/Users/yheng/.omh/skills/tracker/omh-skill/SKILL.md",
+        "expected_sha256": "8cf4be48ede1a8bf954a0e34bbbf7a3193d2182ac68c0449415df8d1d656d07c",
+        "actual_sha256": "8cf4be48ede1a8bf954a0e34bbbf7a3193d2182ac68c0449415df8d1d656d07c",
+        "full_entry_parity": true,
+        "error": null
+      }
+    ],
+    "unchanged_maintenance_state": {
+      "central_packages": 98,
+      "explicit_manager_links": 356,
+      "central_complete_package_files": 1301,
+      "new_installs": 0,
+      "vendor_patches": 0,
+      "new_live_deployments": 0,
+      "new_recurring_tasks": 0
+    },
+    "guest_scope": "macOS CI and isolated OrbStack current-user metadata inspected. Linux/Windows Parallels exec unavailable; stopped Ubuntu untouched. No whole-machine absence inference.",
+    "strategic_method": [
+      "Start from native receipts/App payloads/all IDE descriptors and runtime homes, not the Manager detection allowlist.",
+      "Treat each exact executable plus configured HOME/account/IDE/session as its own consumer; a shared package or version does not merge acceptance.",
+      "Use existing Manager selections and native external references; keep complete publisher packages and do not create dummy roots for unconfigured/disabled consumers.",
+      "Accept discovery, full content, exact real task and natural routing separately. No model/account authority follows from catalog success.",
+      "No unchanged auth/guest retries, speculative installations, vendor patches, recurring jobs or second manager."
+    ],
+    "overall_goal_complete": false
   }
 }
