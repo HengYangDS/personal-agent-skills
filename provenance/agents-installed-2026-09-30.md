@@ -298,6 +298,21 @@ The native `stream-json` output consists of content deltas sharing one message I
 - [Separate existing public-interface test replay](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/goose-native-source-task/source-public-interface-test-replay.json)
 - [Native hidden-session cleanup](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/goose-native-source-task/native-hidden-session-cleanup-acceptance.json) and [fixture cleanup](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/goose-native-source-task/housekeeping-acceptance.json)
 
+## Original current preset recovery
+
+The original current empty Default preset is now recovered from a fresh real remote library clone through the unchanged official Manager 1.40.2. Its exact ID remains `4d7f9850-680c-4482-80d0-d752df3a3c6f`, with the same name, description, icon, sort order, empty membership and active selection. The earlier full package/source/deployment rehearsal remains separate; its historical preset-ID limitation is resolved by this subsequent current-state test, not rewritten as retroactive acceptance.
+
+The cause was a normal Git empty-directory boundary: `.skills-manager/scenario-skills/` had no members and was omitted on clone. The original native importer requires that directory along with schema/scenarios before it imports presets. One standard empty `.gitkeep` keeps the directory; the native JSON-only reader ignores it and the native writer retains it. A baseline without the directory created a new Default ID; the marker candidate and fresh remote clone preserved the original. The existing recovery map now records current preset intent. No new controller, vendor fork, live DB/secret-key copy or direct preset-row write was introduced.
+
+All 98 package IDs and 781 complete package file bytes/modes match in the new clone, including the recorded restrictive 0600 entry. The current Default has no members: the 356 independent deployed pairs remain in the existing deployment map and were not reassigned to the preset or rebuilt by legacy exclusive apply. Future multi-preset transitions still need their own native preview and acceptance.
+
+Git archive mode assumptions initially caused a failed verifier: archive files were 0664/0775, while native atomic metadata writes normalize to 0644. Exact file/blob/mode comparison proved no package-byte mutation; only owned fixture modes were corrected against live source. Negative evidence remains, no publisher/current package chmod or repeated no-op write. The 2,699-file / 73,538,678-byte disposable archive/remote/native state was removed after full manifests and holder checks. Three temporary native encryption keys were classified by metadata only and removed without reading or hashing their values. Native Agent settings, credentials, hooks, model behavior and independent host/offsite recovery remain unproved by this test.
+
+- [Native preset recovery verdict](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-native-preset-recovery/native-preset-recovery-verdict.json)
+- [Fresh remote clone and original native preset readback](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-native-preset-recovery/fresh-remote-native-preset-recovery-acceptance.json)
+- [Published exact recovery metadata and marker](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-native-preset-recovery/library-publication-final-acceptance.json)
+- [Exact owned fixture housekeeping](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-native-preset-recovery/housekeeping-acceptance.json)
+
 ## Evidence
 
 - [Official Codex 0.159.3 archive/signature preflight and explicit upgrade hold](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/codex-native-pre-main-diagnosis/official-stable-package-PoC-verdict.json)
