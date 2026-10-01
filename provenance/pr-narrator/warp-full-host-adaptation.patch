@@ -1,0 +1,28 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,9 +1,13 @@
+ ---
+-name: write-pr-description
+-description: Writes the body of a pull request - the summary, the repository template sections, and reviewer guidance such as a recommended reading order and focus areas. Use whenever drafting or revising a PR description, filling in a repository's PR template, refreshing a description that no longer matches the branch, or preparing a branch for review. Use it even when the user only says "open a PR", "put this up for review", or "write this up" without naming the description.
++name: pr-narrator
++description: Use when drafting or refreshing pull-request descriptions, reviewer context, risk notes and truthful validation evidence. Not for code review, release notes, or automatic PR publication.
+ ---
+ 
+-# write-pr-description
++# PR Narrator
++
++Host adaptation notice (1 October 2026): derived from Warp's complete `write-pr-description` at `warpdotdev/common-skills` commit `69b4753651ab7fab518c82be087b9f1d5b966631`. Only discovery identity, the optional creation boundary and no-prompt authority are adapted; the full procedure, examples, references, evals and MIT notice are retained.
++
++Resolve the exact repository, base and full change before drafting. The default is a draft only: do not create a branch, commit, open/edit a remote PR, reply, resolve a thread or push without the corresponding user request. Use the already authorized identity and installed native CLI; forge reads require closed input, native no-prompt mode and a caller-owned deadline with exact child cleanup. An unchanged authentication failure stops without login or scope escalation. Captured commits/diffs can support an offline draft, not claims of current remote state or test results. Publisher evals are retained historical fixtures, not automatic permission to access those repositories or install a runner.
+ 
+ A pull request description has one job: give the reviewer what the diff cannot.
+ 
+@@ -12,7 +16,7 @@
+ Everything below follows from that. When a rule here conflicts with what a specific
+ reviewer needs, serve the reviewer.
+ 
+-`create-pr` covers the mechanics of opening the PR. This skill covers what goes in the body.
++When separately requested, the designated native PR workflow covers opening or editing the PR; no `create-pr` Skill is required. This skill covers what goes in the body.
+ 
+ ## 1. Collect the facts before drafting
+ 
