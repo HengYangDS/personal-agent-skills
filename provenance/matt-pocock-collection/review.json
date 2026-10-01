@@ -1,0 +1,654 @@
+{
+  "observed_at_utc": "2026-10-01T14:09:35.620432+00:00",
+  "publisher": "https://github.com/mattpocock/skills",
+  "published_stable": {
+    "tag": "v1.2.3",
+    "commit": "6acc160e4e0cd062dbbbd7a1b26ae92855edf07e",
+    "release_date": "2026-08-06T14:05:28Z",
+    "source_files": 103,
+    "all_entrypoints": 35,
+    "plugin_selected_packages": 25
+  },
+  "current_main": {
+    "commit": "d81f3a183412e71a5b1e84ca21bc1a35eea03a60",
+    "source_files": 108,
+    "all_entrypoints": 37,
+    "formal_plugin_selected_packages": 27,
+    "experimental_entrypoints": 6,
+    "misc_entrypoints": 4,
+    "plugin_manifest_version": "1.2.3",
+    "v1_3_release_tag_observed": false,
+    "all_fixed_files_verified_to_captured_git_blobs": true
+  },
+  "license": "MIT; root original notice retained",
+  "new_live_installs": [],
+  "whole_set_install_rejected": true,
+  "current_manager_owner_preserved": true,
+  "source_quality_not_equal_to_task_benefit": true,
+  "collection_decisions": [
+    {
+      "name": "ask-matt",
+      "group": "engineering",
+      "entry_bytes": 12368,
+      "source_files": 3,
+      "user_only_declared": true,
+      "relative_links": [
+        "https://www.aihero.dev/ai-coding-dictionary/smart-zone",
+        "PHASE-BOUNDARIES.md"
+      ],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Router presumes Matt whole-set workflow and setup; central native task routing remains owner.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "code-review",
+      "group": "engineering",
+      "entry_bytes": 6589,
+      "source_files": 2,
+      "user_only_declared": false,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Current Sentry full code-review and native review/spec-aligner routes cover this task. No swap based on name or new parallel-review wrapper.",
+      "current_manager_id": "7af058f1-0027-4dba-801e-db4135bf7a82",
+      "current_explicit_targets": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ]
+    },
+    {
+      "name": "codebase-design",
+      "group": "engineering",
+      "entry_bytes": 6446,
+      "source_files": 4,
+      "user_only_declared": false,
+      "relative_links": [
+        "DEEPENING.md",
+        "DESIGN-IT-TWICE.md"
+      ],
+      "named_skills": [],
+      "decision": "on-demand",
+      "rationale": "Use existing full module/interface/seam vocabulary and references; no duplicate installation or universal rename.",
+      "current_manager_id": "654e9c47-19fb-471f-b819-3400d5bec4e4",
+      "current_explicit_targets": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "jetbrains_codex",
+        "junie",
+        "kimi",
+        "muse_code",
+        "omp_agent",
+        "opencode",
+        "qoder",
+        "qwen_code",
+        "trae_cn",
+        "workbuddy"
+      ]
+    },
+    {
+      "name": "diagnosing-bugs",
+      "group": "engineering",
+      "entry_bytes": 8530,
+      "source_files": 3,
+      "user_only_declared": false,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Strong red-capable loop, minimal repro and ranked-hypothesis discipline. Existing complete Superpowers systematic-debugging already owns general debugging; no demonstrated extra task benefit. Never capture credentials in HAR/logs or force HITL.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "domain-modeling",
+      "group": "engineering",
+      "entry_bytes": 3346,
+      "source_files": 4,
+      "user_only_declared": false,
+      "relative_links": [
+        "./GLOSSARY-FORMAT.md",
+        "./ADR-FORMAT.md"
+      ],
+      "named_skills": [],
+      "decision": "on-demand",
+      "rationale": "Use existing complete central package; historical CONTEXT adaptation is explicit and project document ownership wins.",
+      "current_manager_id": "19f7308f-204e-4e5b-83b6-31320997ee21",
+      "current_explicit_targets": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "jetbrains_codex",
+        "junie",
+        "kimi",
+        "muse_code",
+        "omp_agent",
+        "opencode",
+        "qoder",
+        "qwen_code",
+        "trae_cn",
+        "workbuddy"
+      ]
+    },
+    {
+      "name": "grill-with-docs",
+      "group": "engineering",
+      "entry_bytes": 247,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Original is a complete two-Skill wrapper, not truncated content; existing grill-me plus domain-modeling covers its task without another pointer/entry.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "implement",
+      "group": "engineering",
+      "entry_bytes": 433,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Existing repository/native implementation owner; original commits current branch by default and requires Matt TDD/review. No framework adoption.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "implement-spec",
+      "group": "engineering",
+      "entry_bytes": 2780,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [],
+      "named_skills": [
+        "tdd",
+        "code-review"
+      ],
+      "decision": "defer",
+      "rationale": "Parallel integration-branch/worktree/merger orchestration overlaps current owned lanes and lifecycle; no branch reset or tracker auto-close.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "group": "engineering",
+      "entry_bytes": 6000,
+      "source_files": 3,
+      "user_only_declared": true,
+      "relative_links": [
+        "HTML-REPORT.md"
+      ],
+      "named_skills": [
+        "codebase-design",
+        "grilling",
+        "domain-modeling",
+        "codebase-design"
+      ],
+      "decision": "defer",
+      "rationale": "Existing complete package is centrally retained but has zero deployed targets. Original HTML/CDN/report auto-open conflicts with quiet operation and restrained optional visuals; no bulk deployment or timer.",
+      "current_manager_id": "ab975519-debc-4602-8db5-2a124d4630c6",
+      "current_explicit_targets": []
+    },
+    {
+      "name": "pr",
+      "group": "engineering",
+      "entry_bytes": 4169,
+      "source_files": 3,
+      "user_only_declared": false,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Current complete Warp pr-narrator owns PR drafting; original mandatory smallest visual should not cause decorative diagrams or implicit forge writes.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "prototype",
+      "group": "engineering",
+      "entry_bytes": 2931,
+      "source_files": 4,
+      "user_only_declared": false,
+      "relative_links": [
+        "LOGIC.md",
+        "UI.md"
+      ],
+      "named_skills": [],
+      "decision": "pilot",
+      "rationale": "Useful deliberate throwaway state/UI experiment. Default HTML, no tests and automatic throwaway-branch capture are not universal PoC rules; respect actual source/artifact/acceptance owners. Not installed.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "research",
+      "group": "engineering",
+      "entry_bytes": 794,
+      "source_files": 2,
+      "user_only_declared": false,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Existing Agent Reach/source-grounded-research already provide primary-source routing. Background agents cannot become another research/storage owner.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "retro",
+      "group": "engineering",
+      "entry_bytes": 4369,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [],
+      "named_skills": [
+        "writing-for-agents"
+      ],
+      "decision": "defer",
+      "rationale": "Useful environmental retrospective lens, but only on newer main, not the observed published stable. No automatic instruction/hook editing, private session harvesting or new standards owner.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "setup-matt-pocock-skills",
+      "group": "engineering",
+      "entry_bytes": 6847,
+      "source_files": 7,
+      "user_only_declared": true,
+      "relative_links": [
+        "https://gitlab.com/gitlab-org/cli",
+        "./issue-tracker-github.md",
+        "./issue-tracker-gitlab.md",
+        "./issue-tracker-local.md",
+        "./triage-labels.md",
+        "./domain.md"
+      ],
+      "named_skills": [],
+      "decision": "reject",
+      "rationale": "Do not run global/per-project setup: it introduces tracker labels, domain-file convention and agent steering beside current ETHOS/OpenSpec/native owners.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "tdd",
+      "group": "engineering",
+      "entry_bytes": 3550,
+      "source_files": 4,
+      "user_only_declared": false,
+      "relative_links": [
+        "tests.md",
+        "mocking.md"
+      ],
+      "named_skills": [
+        "codebase-design"
+      ],
+      "decision": "defer",
+      "rationale": "Behavioral seams/vertical slices/independent expected values useful. Existing Superpowers TDD already installed; new-main mandatory seam interview and deferral of refactoring can conflict. Do not install overlapping default.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "to-spec",
+      "group": "engineering",
+      "entry_bytes": 3043,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Existing OpenSpec/native specs govern; original tracker publishing, long user-story list and seam interview are not generic requirements.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "to-tickets",
+      "group": "engineering",
+      "entry_bytes": 5671,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Existing native issue/task owners; vertical slices and expand-contract are useful guidance, not another tracker label/state system.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "triage",
+      "group": "engineering",
+      "entry_bytes": 6558,
+      "source_files": 4,
+      "user_only_declared": true,
+      "relative_links": [
+        "AGENT-BRIEF.md",
+        "OUT-OF-SCOPE.md",
+        "AGENT-BRIEF.md",
+        "OUT-OF-SCOPE.md"
+      ],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Existing issue-gardener plus native forge/project state. No five-role label machine, automatic issue closure or .out-of-scope knowledge store.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "wayfinder",
+      "group": "engineering",
+      "entry_bytes": 11908,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [
+        "link",
+        "#ticket-types",
+        "#work-through-the-map"
+      ],
+      "named_skills": [
+        "research",
+        "prototype",
+        "research"
+      ],
+      "decision": "defer",
+      "rationale": "Whole decision-map/tracker system conflicts with existing goal/OpenSpec task authority; not needed for bounded work.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "wizard",
+      "group": "engineering",
+      "entry_bytes": 4123,
+      "source_files": 3,
+      "user_only_declared": false,
+      "relative_links": [
+        "template.sh"
+      ],
+      "named_skills": [],
+      "decision": "reject",
+      "rationale": "No generic wizard installation: reads credential-bearing files, opens URLs and writes .env/forge secrets. Native setup/auth paths and exact consumer authorization remain required.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "claude-handoff",
+      "group": "in-progress",
+      "entry_bytes": 1301,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Experimental fresh background Claude job; existing handoff and user-owned thread authorization win.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "loop-me",
+      "group": "in-progress",
+      "entry_bytes": 2522,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Experimental personal workflow spec/state system; no automatic recurrent work or scheduler.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "setup-ts-deep-modules",
+      "group": "in-progress",
+      "entry_bytes": 7546,
+      "source_files": 3,
+      "user_only_declared": true,
+      "relative_links": [
+        "https://github.com/sverweij/dependency-cruiser",
+        "./dependency-cruiser.config.cjs",
+        "./src/packages/README.md"
+      ],
+      "named_skills": [
+        "codebase-design"
+      ],
+      "decision": "defer",
+      "rationale": "Experimental dependency-cruiser/package-shape enforcement; project boundary proofs needed before a new dependency or rule.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "writing-beats",
+      "group": "in-progress",
+      "entry_bytes": 4855,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [
+        "#grounding"
+      ],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Experimental interactive paragraph-by-paragraph method; existing writing/humanizer owners fit current work without a forced long interview.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "writing-fragments",
+      "group": "in-progress",
+      "entry_bytes": 3558,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Experimental fragment store; existing source/notes ownership and no memory writes by implication.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "writing-shape",
+      "group": "in-progress",
+      "entry_bytes": 5922,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [
+        "#grounding",
+        "#pulling-from-the-pile"
+      ],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Experimental forced multi-round composition; preserve current author and writing task owners.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "git-guardrails-claude-code",
+      "group": "misc",
+      "entry_bytes": 2313,
+      "source_files": 3,
+      "user_only_declared": false,
+      "relative_links": [
+        "scripts/block-dangerous-git.sh"
+      ],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Specific hook mutation only if a measured native-policy gap warrants it; do not copy shell pattern guard into live global settings.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "migrate-to-shoehorn",
+      "group": "misc",
+      "entry_bytes": 2795,
+      "source_files": 2,
+      "user_only_declared": false,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "TypeScript test-specific helper; no relevant current migration/request or dependency benefit to justify installing it.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "scaffold-exercises",
+      "group": "misc",
+      "entry_bytes": 3589,
+      "source_files": 2,
+      "user_only_declared": false,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "reject",
+      "rationale": "Publisher ai-hero course CLI/layout is not the workstation generic exercise domain.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "setup-pre-commit",
+      "group": "misc",
+      "entry_bytes": 2258,
+      "source_files": 2,
+      "user_only_declared": false,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Project-specific Husky/lint-staged/Prettier choices must follow actual native check/lockfile owner; no universal hook installer.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "grill-me",
+      "group": "productivity",
+      "entry_bytes": 157,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [],
+      "named_skills": [
+        "grilling"
+      ],
+      "decision": "on-demand",
+      "rationale": "Use existing host-specific complete interview discipline; facts are inspected and material decisions are asked one at a time.",
+      "current_manager_id": "adeb28c1-fa35-491f-aac6-03ca73e95e21",
+      "current_explicit_targets": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "kimi",
+        "opencode"
+      ]
+    },
+    {
+      "name": "grilling",
+      "group": "productivity",
+      "entry_bytes": 1987,
+      "source_files": 2,
+      "user_only_declared": false,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Same interview primitive overlaps existing grill-me and Superpowers; rounds-of-many-questions conflicts with one-decision-at-a-time host posture.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "handoff",
+      "group": "productivity",
+      "entry_bytes": 894,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Current full EveryInc-derived agent-handoff-packet/context-pack owns portable handoff. Avoid duplicate entry and unneeded temp artifact.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "teach",
+      "group": "productivity",
+      "entry_bytes": 9506,
+      "source_files": 6,
+      "user_only_declared": true,
+      "relative_links": [
+        "./MISSION-FORMAT.md",
+        "./RESOURCES-FORMAT.md",
+        "./LEARNING-RECORD-FORMAT.md",
+        "#assets"
+      ],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "On-demand dedicated teaching workspace could fit a later training task; multi-file lessons/resources/state and auto-open behavior unproved for this task.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "to-questionnaire",
+      "group": "productivity",
+      "entry_bytes": 2904,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "pilot",
+      "rationale": "Strongest unfilled task niche: external-expert async questionnaire. Complete stable package plus MIT notice passes native source/lifecycle/three readers. Baseline real task timed out and candidate inference was not started; keep uninstalled, task budget closed.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "wait-what",
+      "group": "productivity",
+      "entry_bytes": 396,
+      "source_files": 2,
+      "user_only_declared": true,
+      "relative_links": [],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "Plain wording already required; English-only ASD-STE100/GLOSSARY recipe is not a Chinese explanation replacement.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    },
+    {
+      "name": "writing-for-agents",
+      "group": "productivity",
+      "entry_bytes": 10886,
+      "source_files": 3,
+      "user_only_declared": false,
+      "relative_links": [
+        "SKILL-MECHANICS.md",
+        "SKILL-MECHANICS.md"
+      ],
+      "named_skills": [],
+      "decision": "defer",
+      "rationale": "High-value writing reference, already overlaps improve-skill, native creator and technical-writing-architect. Pruning/invocation claims are heuristics: preserve full originals/resources, benchmark actual consumer, do not assume zero context or suppress hard safety rules.",
+      "current_manager_id": null,
+      "current_explicit_targets": []
+    }
+  ],
+  "questionnaire_poc": {
+    "at_utc": "2026-10-01T14:08:02.535102+00:00",
+    "decision": "pilot hold; no live package installation",
+    "full_stable_source_known": true,
+    "complete_native_source_lifecycle_readers": true,
+    "baseline_task": "deadline stop; no draft produced",
+    "baseline_model": "qwen3.8:27b-mlx",
+    "provider": "custom local Ollama-compatible",
+    "actual_original_session": "20261001_215928_69d44e",
+    "native_api_calls": 4,
+    "native_tool_calls": 5,
+    "candidate_model_task_started": false,
+    "matched_benefit_not_proven": true,
+    "natural_trigger_not_proven": true,
+    "task_budget_closed": true,
+    "fixture_absent": true,
+    "local_model_service_untouched": true,
+    "live_manager_unchanged": true,
+    "scope_limit": "source/library/native reading accepted in isolation, not delivery or running App task acceptance"
+  },
+  "full_evidence_directory": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/modern-skills-portfolio/central-manager-comparison/matt-pocock-collection-review",
+  "bounded_stop": "One source/lifecycle/reader and baseline trial; no candidate inference after baseline timeout, no unchanged retry or cron."
+}
