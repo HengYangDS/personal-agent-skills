@@ -68,5 +68,36 @@
     "reviewed_entry_sha256": "28dec3dfa8e6015cf4e5289b3be8ae1ac694347aafef1304c0bff701ada75bcb",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "full_original_forward_candidate_review_2026_10_02": {
+    "observed_at_utc": "2026-10-01T23:16:47.324941+00:00",
+    "publisher": "alirezarezvani/claude-skills",
+    "stable_version": "v2.12.0",
+    "fixed_commit": "437f321c8cadf9f68ba0d8440ef02dc21ebb3d72",
+    "complete_original_files": 20,
+    "complete_original_bytes": 347193,
+    "original_helpers_executed_cases": 11,
+    "positive_controls": [
+      "Original database/service JSON planning",
+      "Unchanged schema compatible exit0",
+      "Newly required component detected as breaking exit2",
+      "Shipped sample detected as potentially incompatible exit1",
+      "Rollback JSON-extension output creates separate JSON and text files"
+    ],
+    "actual_limits": {
+      "required_existing_query_parameter": "Existing optional limit parameter becomes required; original checker returns fully_compatible/exit0, no issues.",
+      "removed_response_declaration": "Existing404response is removed; original checker returns fully_compatible/exit0, no issues. This is a missing declared-contract comparison, not independent proof the live service changed.",
+      "invalid_field_values": "Unsupported migration type and empty source/target pass --validate because field presence is the only check.",
+      "explicit_task_acceptance_and_owner": "Planner ignores explicit success_criteria/stakeholders and emits generic template values; these cannot stand for named real acceptance or owners.",
+      "documented_extensionless_rollback": "Quick Start --format both -o rollback_runbook writes JSON and then text to the same path. .json suffix preserves both.",
+      "official_sample_gate_limit": "Shipped before/after schemas produce potentially_incompatible, not a fresh proof of safe migration."
+    },
+    "decision": "Hold raw migration-buddy replacement. Preserve full publisher reference package, original helpers/assets/expected outputs/license, and documented counterexamples; use native project/domain/owner checks instead of generic generated approval.",
+    "model_tasks": 0,
+    "current_package_ID_source_versions_and_selections_changed": false,
+    "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-role-source-review-20261002/migration-native-full/original-helper-source-fit-acceptance.json",
+    "evidence_sha256": "6a9f54c47fd580bdaffa3c3b9543f5ab0d1aea838e6ee7856303ebaceba14f16",
+    "housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-role-source-review-20261002/migration-native-full/housekeeping-acceptance.json",
+    "whole_goal_complete": false
   }
 }
