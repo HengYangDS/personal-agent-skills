@@ -1,12 +1,12 @@
 {
-  "observed_at_utc": "2026-10-01T16:32:00.487567+00:00",
+  "observed_at_utc": "2026-10-01T17:24:23.669277+00:00",
   "facts": {
-    "manager_packages": 148,
+    "manager_packages": 149,
     "source_types": {
-      "local": 126,
-      "git": 22
+      "local": 88,
+      "git": 61
     },
-    "explicit_deployments": 702,
+    "explicit_deployments": 710,
     "explicit_agent_keys": [
       "claude_code",
       "codex",
@@ -37,14 +37,14 @@
       "Three new GitLab native exports use existing official Manager, not global symlink links."
     ],
     "explicit_counts": {
-      "claude_code": 128,
-      "codex": 141,
-      "hermes": 127,
-      "cursor": 50,
-      "gemini_cli": 50,
-      "github_copilot": 50,
-      "kimi": 50,
-      "opencode": 50,
+      "claude_code": 129,
+      "codex": 142,
+      "hermes": 128,
+      "cursor": 51,
+      "gemini_cli": 51,
+      "github_copilot": 51,
+      "kimi": 51,
+      "opencode": 51,
       "jetbrains_codex": 7,
       "junie": 7,
       "muse_code": 7,
@@ -54,13 +54,13 @@
       "trae_cn": 7,
       "workbuddy": 7
     },
-    "count_boundary": "148 central packages and 702 exact unique explicit Manager links across 16 target keys. 40 added packages belong to the separately authorized concurrent installer; catalog/file reads, real tasks and running UI are different acceptance scopes.",
+    "count_boundary": "149 current central packages and 710 individually verified explicit native Manager links across 16 target keys. 41 additions belong to the separately authorized installer. Full source/link reads, task acceptance, spontaneous triggering and running UI remain different scopes.",
     "native_manager_detection_entries": 56,
     "native_gitlab_export_packages": 3,
     "native_export_files": 12,
     "additional_unique_hindsight_projections": 4,
     "codex_physical_user_packages": 0,
-    "source_type_boundary": "126 native local rows = 86 versioned workstation sources/adaptations + one official npm source + 39 fixed publisher-derived Article packages. Local records describe installation ownership, not intellectual authorship.",
+    "source_type_boundary": "88 local source rows = 86 source-versioned personal packages/adaptations, one official npm Skill and one native OpenMontage toolkit-generated entry. 61 Git rows = 21 earlier selections plus Birdview and 39 source-bound publisher packages. Installation type does not establish intellectual authorship.",
     "consumer_classification_rows": 76,
     "consumer_count_boundary": "76 exact/native/classification rows include App/CLI/SDK/IDE, engines/helpers/packs, utilities, disabled/unconfigured profiles, caches and guests; not independent installed or task-accepted Agent count.",
     "consumer_deployment_reference_boundary": "manager_target_refs identifies the existing deployment key/root, not a unique per-consumer deployment. native_reader_reference describes inherited or isolated discovery. facts.explicit_counts plus native Manager deployed_to and exact links remain the unique deployment accounting.",
@@ -68,43 +68,54 @@
     "native_muse_physical_packages": 27,
     "native_muse_catalog_bundled_packages": 21,
     "central_file_count_boundary": {
-      "current_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-effective-entry-audit/current-effective-entry-accounting.json",
-      "tracked_package_paths_including_generated": 1446,
-      "tracked_non_generated_package_source_paths": 1445,
+      "current_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-structural-source-review-20261002/current-full-tracked-library-and-link-acceptance.json",
+      "tracked_package_paths_including_generated": 1447,
+      "tracked_non_generated_package_source_paths": 1446,
       "tracked_generated_package_paths": [
         "birdview/node_modules"
       ],
-      "physical_regular_files_current": "Not recounted across live ignored caches; no current physical total claim.",
-      "outside_package_parent_source_files": 10,
-      "interpretation": "Current tracked library package paths only; the ten Article parent reference files are outside the library Git root and are not recovered by a package-only clone. Prior full-recovery evidence retains its original smaller snapshot.",
+      "physical_regular_files_current": "Not recounted across ignored live caches; no physical total claim.",
+      "outside_package_parent_source_files": 20,
+      "interpretation": "All tracked package blobs and executable modes match current live library; ten earlier shared files plus ten completed Hallmark files remain outside this library Git root. Their portable maintenance/recovery is not supplied by a package-only clone.",
       "previous_snapshot": {
-        "physical_regular_files": 1182,
-        "tracked_package_source_files": 1103,
-        "generated_regular_cache_files": 401,
-        "active_swift_build_cache_files": 398,
-        "existing_python_bytecode_files": 3,
-        "generated_directory_symlinks": 1,
-        "interpretation": "Current maintained package-source file count from native-library tracked files plus exact pending show-me source files, excluding generated ignored caches. Historical full107 recovery and independently accepted deltas are separate.",
-        "current_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/show-me/live-batch-complete-acceptance.json",
+        "current_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-effective-entry-audit/current-effective-entry-accounting.json",
+        "tracked_package_paths_including_generated": 1446,
+        "tracked_non_generated_package_source_paths": 1445,
+        "tracked_generated_package_paths": [
+          "birdview/node_modules"
+        ],
+        "physical_regular_files_current": "Not recounted across live ignored caches; no current physical total claim.",
+        "outside_package_parent_source_files": 10,
+        "interpretation": "Current tracked library package paths only; the ten Article parent reference files are outside the library Git root and are not recovered by a package-only clone. Prior full-recovery evidence retains its original smaller snapshot.",
         "previous_snapshot": {
-          "physical_regular_files": 1301,
-          "tracked_package_source_files": 781,
-          "generated_regular_cache_files": 520,
-          "current_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-final-central-preservation-20261001.json",
-          "scope": "Before current-root native Swift build-cache maintenance."
-        },
-        "physical_regular_files_current": "Not recounted in this batch; retain earlier physical/cache facts as historical",
-        "current_full_recovery_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-full106-recovery/full-current106-recovery-acceptance.json",
-        "current_full_recovery_boundary": "Historical1,058-file full recovery base plus accepted deltas and new original manage-skills source/reference classification; no new full1,096-file remote recovery is claimed."
+          "physical_regular_files": 1182,
+          "tracked_package_source_files": 1103,
+          "generated_regular_cache_files": 401,
+          "active_swift_build_cache_files": 398,
+          "existing_python_bytecode_files": 3,
+          "generated_directory_symlinks": 1,
+          "interpretation": "Current maintained package-source file count from native-library tracked files plus exact pending show-me source files, excluding generated ignored caches. Historical full107 recovery and independently accepted deltas are separate.",
+          "current_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/show-me/live-batch-complete-acceptance.json",
+          "previous_snapshot": {
+            "physical_regular_files": 1301,
+            "tracked_package_source_files": 781,
+            "generated_regular_cache_files": 520,
+            "current_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-final-central-preservation-20261001.json",
+            "scope": "Before current-root native Swift build-cache maintenance."
+          },
+          "physical_regular_files_current": "Not recounted in this batch; retain earlier physical/cache facts as historical",
+          "current_full_recovery_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-full106-recovery/full-current106-recovery-acceptance.json",
+          "current_full_recovery_boundary": "Historical1,058-file full recovery base plus accepted deltas and new original manage-skills source/reference classification; no new full1,096-file remote recovery is claimed."
+        }
       }
     },
     "source_content_boundary": "Existing 86 versioned complete local maintenance packages unchanged. The incoming 39 Article packages preserve all 162 primary publisher blobs; two executable modes and distributed notices remain open at their separate installer owner. 36 below-28-line entries are source-review candidates, not proof of lost content.",
     "current_short_maintenance_entry_count": 36,
-    "codex_immediate_user_entries": 142,
+    "codex_immediate_user_entries": 143,
     "codex_foreign_native_mem0_packages": 1,
-    "codex_selected_manager_packages": 141,
+    "codex_selected_manager_packages": 142,
     "foreign_native_memory_projection_count_in_checked_roots": 21,
-    "foreign_native_memory_projection_count_boundary": "21 preserved exact foreign Mem0/Episodic source-owned links remain separate from380 explicit Manager links; current foreign Mem0 source is independently committed, not restored to stale bytes."
+    "foreign_native_memory_projection_count_boundary": "21 preserved exact foreign Mem0/Episodic source-owned links remain separate from 710 verified explicit Manager links; current foreign source identity is independently maintained, not restored to stale bytes."
   },
   "consumer_inventory": [
     {
@@ -461,7 +472,7 @@
       "manager_target_refs": []
     },
     {
-      "consumer": "Gemini/Kimi/Qianwen/文心/智谱 chat Apps and third-party Codex Xcode App",
+      "consumer": "Gemini/Kimi/Qianwen/\u6587\u5fc3/\u667a\u8c31 chat Apps and third-party Codex Xcode App",
       "installation": "Actual App packages enumerated",
       "root": "No confirmed shared local Agent Skills contract",
       "acceptance": "Separate app identities; not equivalent to same-name CLIs or OpenAI Codex. No invented folder writes.",
@@ -1025,7 +1036,7 @@
     "Current actual-home Codex complete model-visible catalog is not proved; native plugin list and physical complete reads do not replace it. No failed diagnostic was retried with expanded privileges."
   ],
   "next_actions": [
-    "After the separately authorized installer finishes, reconcile its exact native current source/target recovery map, executable modes, original notices, shared-resource retention and Hermes Dashboard lookup. Preserve that task owner; send findings only after direct user authorization. Do not bulk-sync or stage its active package changes.",
+    "The other installation batch has durable closeout evidence and its temporary staging is absent. Current recovery still records 108/382 versus native 149/710; all 41 new Hermes selections are absent from Dashboard content lookup, four original notices are retained in evidence but absent from 39 package distributions, and 20 parent shared files remain outside the library Git root. Preserve its configuration/source/deployment owner; obtain explicit user handoff before changing this foreign surface. Do not patch vendor readers or create another source/deployment manager.",
     "Complete remaining source-specific reviews using facts.current_short_maintenance_entry_count and actual selected consumer tasks/natural triggers. Read exact and similar publisher packages, preserve full versions, existing owner and frozen auth/model budgets; do not install an ecosystem or repeat identical model failures. Agent Reach diagnostics stay JSON-only.",
     "Prioritize exact running native App/IDE tasks with an existing quiet authorized interface. Reuse prior auth/quota holds; do not retry unchanged failures or create fallbacks.",
     "For Orca, resolve a genuinely configured account/workspace/runtime home before any App task or deployment. The absent native state home is not fixed by copying Skills.",
@@ -7080,7 +7091,7 @@
         "provider": "hermes",
         "status": "online",
         "runtime_mode": "local",
-        "version": "Hermes Agent v0.21.5 (2026.9.24) · upstream 23de088b · local be9a74da (+4 carried commits)"
+        "version": "Hermes Agent v0.21.5 (2026.9.24) \u00b7 upstream 23de088b \u00b7 local be9a74da (+4 carried commits)"
       },
       {
         "id": "f7300784-6945-4982-a530-f3308bfcc19e",
@@ -9431,7 +9442,7 @@
   },
   "codex_desktop_mermaid_task_2026_10_01": {
     "observed_at_utc": "2026-10-01T00:56:14.489639+00:00",
-    "consumer": "Current Codex Desktop thread [专题] SKILLS",
+    "consumer": "Current Codex Desktop thread [\u4e13\u9898] SKILLS",
     "thread_id": "019f746f-26be-7f11-965a-4f75e4a8e257",
     "native_active_turn_id": "01a0f4e8-0121-7fe1-9e1a-d00d2da2de37",
     "scope": "Explicit current-thread complete Skill read, local native render, actual PNG inspection and bounded visual repair of one historical proposed workflow. Not UI automation, natural triggering, A/B Skill benefit or all-App acceptance.",
@@ -11304,5 +11315,122 @@
       "recovery_map": "Only the exact existing find-skills native-export manifest is now updated. All other source/target/reference values stay unchanged; the current 148/702 full map still depends on the concurrent installer.",
       "recovery_map_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-effective-entry-audit/library-one-export-map-acceptance.json"
     }
+  },
+  "structural_full_source_review_2026_10_02": {
+    "observed_at_utc": "2026-10-01T17:24:23.669277+00:00",
+    "existing_owner_carriers_only": true,
+    "refactor_lens_decision": {
+      "lineage": "provenance/refactor-lens/lineage.json#full_source_review_2026_10_02",
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-structural-source-review-20261002/refactor-lens-full-original-source-decision.json",
+      "decision": "No live replacement; original helper nine tests pass after exact native fixture prerequisite repair. Complete Matt former-name source and notice now captured. Independent provider runs remain failed and unaccepted."
+    },
+    "gh_address_comments_acceptance": {
+      "lineage": "provenance/gh-address-comments/lineage.json#complete_short_original_recheck_2026_10_02",
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-structural-source-review-20261002/gh-address-comments-complete-current-package-acceptance.json",
+      "decision": "Already complete six-file original host adaptation; original entry 1278 bytes, current 2003 bytes. Eight unchanged tests and full forward/reverse source replay pass. No length-driven expansion."
+    },
+    "current_all_tracked_source_and_link_acceptance": {
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-structural-source-review-20261002/current-full-tracked-library-and-link-acceptance.json",
+      "sha256": "323b6cb8436d5bdaf1a9cfc7a18c7efdc109f032698eaad080f06c42ab63938a",
+      "package_count": 149,
+      "all_exact_links": 710,
+      "complete_tracked_package_paths": 1447,
+      "local_binding_packages": 88,
+      "complete_local_binding_files": 559,
+      "no_foreign_or_live_Skill_changes": true
+    },
+    "concurrent_installation_current_readonly_recheck": {
+      "original_owner_closeout": "/Users/yheng/Documents/Codex/2026-10-01/host-tools/video-and-article-skills/post-housekeeping-verification.json",
+      "original_source_bindings_verified": 39,
+      "additional_native_Birdview_Git_source_retained": true,
+      "OpenMontage_entry": "Native toolkit-generated local discovery entry, not a publisher-original self-contained Skill.",
+      "two_script_modes_now_correct_0755": true,
+      "former_missing_executable_finding_is_historical_not_current": true,
+      "original_four_notice_files_retained_in_durable_evidence": true,
+      "parent_shared_reference_files": 20,
+      "parent_current_resources_are_regular_not_symlinks": true,
+      "all_ten_later_Hallmark_reference_files_match": true,
+      "other_owned_staging_absent": true,
+      "Hermes_original_CLI_complete_entries": 128,
+      "Hermes_original_Dashboard_complete_entries": 87,
+      "Hermes_missing_selected_entries": [
+        "animate",
+        "animate-expo",
+        "animation-vocabulary",
+        "api-and-interface-design",
+        "apple-design",
+        "ask-sonner",
+        "birdview",
+        "browser-testing-with-devtools",
+        "ci-cd-and-automation",
+        "code-review-and-quality",
+        "code-simplification",
+        "constraint-driven-development",
+        "context-engineering",
+        "debugging-and-error-recovery",
+        "deprecation-and-migration",
+        "documentation-and-adrs",
+        "doubt-driven-development",
+        "emil-design-eng",
+        "find-animation-opportunities",
+        "frontend-ui-engineering",
+        "git-workflow-and-versioning",
+        "gpt-image-2-style-library",
+        "hallmark",
+        "idea-refine",
+        "improve-animations",
+        "incremental-implementation",
+        "interview-me",
+        "mobile-native",
+        "observability-and-instrumentation",
+        "openmontage",
+        "performance-optimization",
+        "pick-ui-library",
+        "planning-and-task-breakdown",
+        "prototype",
+        "security-and-hardening",
+        "shipping-and-launch",
+        "source-driven-development",
+        "spec-driven-development",
+        "test-driven-development",
+        "using-agent-skills",
+        "write-swift"
+      ],
+      "exact_pure_reader_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-structural-source-review-20261002/native-Hermes-current-pure-read.json",
+      "original_native_source_binding_metadata": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-structural-source-review-20261002/concurrent-native-source-bindings-metadata.json",
+      "actual_map_packages": 108,
+      "actual_map_explicit_pairs": 382,
+      "current_full149_recovery_proved": false,
+      "state_owner_not_taken_over": true,
+      "original_notice_distribution_gaps": [
+        {
+          "repository": "https://github.com/emilkowalski/skills",
+          "affected_packages": 12,
+          "retained_notice": "/Users/yheng/Documents/Codex/2026-10-01/host-tools/video-and-article-skills/emil-LICENSE",
+          "notice_sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b"
+        },
+        {
+          "repository": "https://github.com/addyosmani/agent-skills",
+          "affected_packages": 25,
+          "retained_notice": "/Users/yheng/Documents/Codex/2026-10-01/host-tools/video-and-article-skills/addy-LICENSE",
+          "notice_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7"
+        },
+        {
+          "repository": "https://github.com/Nutlope/hallmark",
+          "affected_packages": 1,
+          "retained_notice": "/Users/yheng/Documents/Codex/2026-10-01/host-tools/video-and-article-skills/hallmark-LICENSE",
+          "notice_sha256": "06088a8b94598626f27612dea42300154bf7be967c85d9d3eee4490cb056af7d"
+        },
+        {
+          "repository": "https://github.com/freestylefly/awesome-gpt-image-2",
+          "affected_packages": 1,
+          "retained_notice": "/Users/yheng/Documents/Codex/2026-10-01/host-tools/video-and-article-skills/image-LICENSE",
+          "notice_sha256": "27a75c48bac29eb78f43c19f75c4e175974c8f1046d848d5562eae1ead2f1176"
+        }
+      ]
+    },
+    "source_lens_boundary": "Historical incomplete paths are not evidence that original sources do not exist. Matt exact former-name history yielded the full original and MIT notice; original source fidelity does not by itself admit its interview/issue workflow or return a provider-failed model result.",
+    "goal_complete": false,
+    "owned_fixture_cleanup": "Only the exact current-owned fixture is disposable after source/evidence preservation and process-holder checks."
   }
 }
