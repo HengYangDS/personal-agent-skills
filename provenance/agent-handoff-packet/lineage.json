@@ -60,5 +60,64 @@
     "reviewed_entry_sha256": "6971842ab6351a09bef70fd3161ceb44c27d7eddb35c9ae1ce4c8fafb5faf90d",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "complete_upstream_review_2026_10_01": {
+    "at_utc": "2026-10-01T11:57:10.877116+00:00",
+    "status": "Complete stable publisher source acquired; one independent publisher task passed, baseline transport failed twice; no valid paired comparison and no live promotion",
+    "publisher": {
+      "repository": "everyinc/compound-engineering-plugin",
+      "stable_tag": "compound-engineering-v3.30.1",
+      "commit": "0bad48863a53a9eb0c996dbf0a6d2bfe243c9689",
+      "package_path": "skills/ce-handoff",
+      "original_relative_path": "provenance/agent-handoff-packet/publisher-ce-handoff-stable",
+      "complete_original_files": {
+        "LICENSE": {
+          "publisher_path": "LICENSE",
+          "git_blob": "959dd283c510cfac6fd912555f99b14613ee9018",
+          "sha256": "61d89de7646effdaba2d0a4ab7bd0eba60b4094b83efe5bc73c7940e43e93fc6",
+          "bytes": 1062,
+          "mode": "0644",
+          "same_as_current_main": true
+        },
+        "SKILL.md": {
+          "publisher_path": "skills/ce-handoff/SKILL.md",
+          "git_blob": "2e336e6848889e328754cad8bf4d11115096e120",
+          "sha256": "3fb19a18d8ee00594254d8b495da51c6847563ce23124e8639edc8953f1c62bb",
+          "bytes": 6198,
+          "mode": "0644",
+          "same_as_current_main": true
+        },
+        "references/create.md": {
+          "publisher_path": "skills/ce-handoff/references/create.md",
+          "git_blob": "5971e29b97cc0a865b5491c2c484ad061a847e9c",
+          "sha256": "2aecd5b7eab2b738f3102b0f040302daa0550d35339ee0f377c78ef80420075b",
+          "bytes": 7199,
+          "mode": "0644",
+          "same_as_current_main": true
+        },
+        "references/resume.md": {
+          "publisher_path": "skills/ce-handoff/references/resume.md",
+          "git_blob": "21a9812f2e78cf2c9056ab2cf5bb5be28a4c24b6",
+          "sha256": "aa9a27826ccb48656e832e080a4c8afbce52115cd4fe18cfdd540b63c3153337",
+          "bytes": 6526,
+          "mode": "0644",
+          "same_as_current_main": true
+        }
+      }
+    },
+    "source_fit": "Full continuation creation/resume complements, but does not replace, current task-dispatch authority fields",
+    "reviewed_candidates": [
+      "mattpocock/skills handoff and claude-handoff",
+      "everyinc/compound-engineering-plugin ce-handoff",
+      "entireio/skills session-handoff"
+    ],
+    "independent_publisher_task": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/handoff-repo-evidence/task-results/publisher-handoff.md",
+    "baseline_attempts": 2,
+    "baseline_failure": "Encrypted function output content could not be decrypted or decoded; no completed artifact",
+    "valid_baseline_candidate_comparison": false,
+    "live_source_or_package_change": false,
+    "source_authorship_boundary": "Selected licensed forward candidate, not a historical ancestor or local authorship claim",
+    "next_required_acceptance": "Matched completed baseline/candidate task, exact native source/read/update/rollback before promotion",
+    "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/handoff-repo-evidence/decision.md"
   }
 }

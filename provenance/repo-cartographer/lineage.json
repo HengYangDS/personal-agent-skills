@@ -76,5 +76,36 @@
     "reviewed_entry_sha256": "51b5f984d1aa00073dbc6048206578685baba5b2f04ecc61e866653c6fc5f383",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "same_name_source_review_2026_10_01": {
+    "at_utc": "2026-10-01T11:57:10.877116+00:00",
+    "status": "Broader exact and task-similar candidates reviewed; active package unchanged",
+    "candidates": [
+      {
+        "repository": "ixoworld/docs",
+        "commit": "8cc889d87058d5603b5e96baad4deafae5d014a7",
+        "package": ".agents/skills/repo-cartographer",
+        "verdict": "Same-name general mapping procedure; package/root license unverified, not admitted"
+      },
+      {
+        "repository": "harzva/gh-repo-cartographer",
+        "commit": "64d3ea7903d16db5d51230884e85adff8b4fccbc",
+        "package": "root",
+        "verdict": "MIT, complete root Skill read; account-wide GitHub/local inventory is not semantic codebase mapping"
+      },
+      {
+        "repository": "github/awesome-copilot",
+        "commit": "d6131471b85fbb4799e64175ebc42c9309ecc28a",
+        "packages": [
+          "skills/context-map",
+          "skills/acquire-codebase-knowledge"
+        ],
+        "verdict": "Focused change-map template and broad seven-document scan respectively; neither admitted as automatic role replacement"
+      }
+    ],
+    "root_level_entry_check_completed": true,
+    "no_search_miss_originality_claim": true,
+    "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/handoff-repo-evidence/candidate-inventory.json",
+    "decision": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/handoff-repo-evidence/decision.md"
   }
 }
