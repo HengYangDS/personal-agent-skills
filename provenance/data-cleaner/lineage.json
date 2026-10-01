@@ -82,5 +82,34 @@
     "reviewed_entry_sha256": "2eefbfa82ea9f634e1d56b3e4eb29ccc100ebcf628020965b35d6224dc0341d8",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "complete_upstream_review_2026_10_01": {
+    "at_utc": "2026-10-01T12:47:46.049881+00:00",
+    "decision": "Selected complete same-name MIT forward candidate retained with source-specific repairs; active source and all three selected consumers unchanged.",
+    "source_repository": "https://github.com/xcrrr/claude-skills",
+    "fixed_commit": "145342ceff6318d2f5ffe8f95473fecc8b27d1e9",
+    "stable_release_observed": false,
+    "version_declaration": "1.0.0 in frontmatter, no published stable release observed",
+    "full_originals": "provenance/data-cleaner/publisher-xcrrr-full",
+    "complete_reversible_patch": "provenance/data-cleaner/full-publisher-host-adaptation.patch",
+    "current_candidate_map": "provenance/data-cleaner/current-candidate-source-map.json",
+    "all_seven_steps_and_two_full_examples_retained": true,
+    "original_MIT_notice_and_current_UI_unchanged": true,
+    "historical_ancestry_still_unresolved": true,
+    "publisher_original_proven_for_forward_candidate": true,
+    "native_RED_findings": [
+      "Default pandas ingestion loses leading-zero IDs and literal NA.",
+      "Deprecated date inference misses valid compact ISO and cannot decide ambiguous day/month.",
+      "All-missing categorical mode has no index-zero value."
+    ],
+    "source_specific_native_checks_passed": 18,
+    "same_ID_original_update_deploy_withdraw_restore_rollback": true,
+    "original_Codex_entry_and_Claude_Hermes_complete_file_read": true,
+    "actual_10_row_coordinator_task": "Full raw-column preservation, Decimal, separate missing/invalid/ambiguous statuses, exact duplicate/conflict flags, no overwrite and output readback passed. This is coordinator application, not independent superiority.",
+    "independent_final_only_baseline": "Completed with safe decision and explicit unknown outlier total; not an implementation run.",
+    "independent_complete_candidate_task": "Encrypted tool-output decoding failures; unaccepted; no further unchanged retry.",
+    "admission_status": "held at complete independent candidate-task boundary; not live-promoted",
+    "evidence_owner": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-short-source-review/data-cleaner-complete",
+    "no_dependency_install_framework_scheduler_vendor_source_patch_or_UI_input": true
   }
 }

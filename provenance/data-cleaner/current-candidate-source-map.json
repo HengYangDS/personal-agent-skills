@@ -1,0 +1,76 @@
+{
+  "at_utc": "2026-10-01T12:38:01.309903+00:00",
+  "publisher_repository": "xcrrr/claude-skills",
+  "selected_commit": "145342ceff6318d2f5ffe8f95473fecc8b27d1e9",
+  "stable_release_observed": false,
+  "version_declaration": "1.0.0 at fixed main commit, not a released tag",
+  "full_original_files": {
+    "LICENSE": {
+      "sha256": "f7eb7507d2b8f9f90127ec4a5b45c210a63569a4772d448d085f286e2a02936c",
+      "bytes": 1072,
+      "mode": "0644"
+    },
+    "SKILL.md": {
+      "sha256": "874eac15d5c28c8dc45645dccd475f5e77e78e845fa19408ca3c6bbd2f96c312",
+      "bytes": 12686,
+      "mode": "0644"
+    }
+  },
+  "candidate_files": {
+    "LICENSE": {
+      "sha256": "f7eb7507d2b8f9f90127ec4a5b45c210a63569a4772d448d085f286e2a02936c",
+      "bytes": 1072,
+      "mode": "0644"
+    },
+    "SKILL.md": {
+      "sha256": "a4ee22208f9fa2b76023da62eacb4a8d153286b1d8b3ebc8428bafaeb3b723ff",
+      "bytes": 19380,
+      "mode": "0644"
+    },
+    "agents/openai.yaml": {
+      "sha256": "e32374783217bed4c9606d219f2badfdfd50d82e0c16c72b754d9dcce8ec508c",
+      "bytes": 159,
+      "mode": "0644"
+    }
+  },
+  "omitted_publisher_files": [],
+  "unchanged_files": [
+    "LICENSE",
+    "agents/openai.yaml"
+  ],
+  "all_seven_steps_and_two_examples_preserved": true,
+  "host_changes": [
+    "native supported frontmatter/current task trigger",
+    "original complete procedure retained with host authority/lexical/null/precision/overwrite semantics",
+    "measured lossless CSV ingest and compatible explicit date parsing",
+    "all-null category and missing threshold corrections",
+    "optional sibling route links not external package dependencies"
+  ],
+  "patch_sha256": "e81b08ed873544b5e4b1768f7d8f5ae88217c9e1adfb3d36b412ccdbe0220a0d",
+  "live_source_or_library_changed": false,
+  "independent_comparative_gain_unproved": true,
+  "source_specific_sibling_fixes": [
+    "All inferred-null and sensitive-row dump examples qualified consistently",
+    "Example date mask treats unresolved day/month and original missingness separately",
+    "Example imputation affects original missing cells only; invalid cells remain flagged",
+    "Example dedup compares raw tuples before normalization",
+    "Empty categorical mode and missing-row ceil work on their complete fragments"
+  ],
+  "status": "Full reconstructable reviewed candidate, not installed or admitted as a complete model task",
+  "full_original_source": "provenance/data-cleaner/publisher-xcrrr-full",
+  "source_patch": "provenance/data-cleaner/full-publisher-host-adaptation.patch",
+  "current_installed_source": "skills/data-cleaner",
+  "current_source_preimage": "provenance/data-cleaner/first-observed",
+  "candidate_reconstruction": "Apply the exact forward patch to publisher-xcrrr-full/SKILL.md; add the unchanged installed agents/openai.yaml. Do not install from this record automatically.",
+  "native_reference_test": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-short-source-review/data-cleaner-complete/candidate-native-reference-check-corrected.stdout.json",
+  "native_lifecycle": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-short-source-review/data-cleaner-complete/native-lifecycle-acceptance.json",
+  "native_readers": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-short-source-review/data-cleaner-complete/native-reader-acceptance.json",
+  "actual_coordinator_task": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-short-source-review/data-cleaner-complete/coordinator-task-acceptance.json",
+  "complete_independent_task_accepted": false,
+  "original_failed_independent_tasks": [
+    "independent-code-baseline-failure.json",
+    "independent-full-diagnostic-failure.json",
+    "independent-small-microtest-failure.json"
+  ],
+  "next_requirement": "A separately qualified complete actual candidate task is required before live same-ID promotion; unchanged tool-output failures are not retried."
+}
