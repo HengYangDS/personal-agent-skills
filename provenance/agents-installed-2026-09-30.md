@@ -1,6 +1,6 @@
 # Installed Agent consumers and Skills coverage
 
-Observed at 2026-10-01T19:33:56.105566+00:00. This is the existing consumer inventory, not a count of task-accepted Agents.
+Observed at 2026-10-01T19:44:42.771087+00:00. This is the existing consumer inventory, not a count of task-accepted Agents.
 
 ## Facts
 
@@ -659,3 +659,11 @@ Original command/exec, using its exact externalSandbox/restricted policy under t
 The original Manager list initially refuses its required native repository-lock write. An exact dry-run admits only canonical/alias lock and SQLite reindex paths; the single corrected native list and agents metadata query pass. All 149 IDs, 88 local/61 Git source rows, 710 actual selected links, tracked source/native metadata/map bytes and modes match. This is original native metadata processing, not direct database edits or a copied store.
 
 After source/link recheck and an empty owned-holder scan, exactly 459 disposable regular files, 8,551,688 bytes, and the two fixture-only projection links are removed. Complete sources, ignored runtime caches, foreign installation selections and dated failure evidence are preserved. Authenticated Codex/Multica model/tool loops, spontaneous triggering, running user App/IDE sessions, 39 foreign package-notice distributions, 20 parent-source files, 14 original custom-GUI registration pairs and independent-host/offsite recovery remain unproved. The full goal stays active; the next execution must bind its current exact native owner before opening a new bounded task budget.
+
+## Stable live manage-skills source pin
+
+The [original native live pin](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-current149-native-recovery-20261002/manage-stable-live-pin/live-pin-acceptance.json) now selects official stable v1.40.2 / 9e7f2cb7a84aca1af3473e2b3c5a947d807ade04 through same-ID set-source without force, sync or reimport. Exact publisher release/tag metadata remains stable; the full 17,998-byte procedure and original MIT notice match the retained fixed source. The native ID 1d86f12d-8bc9-4498-a35c-bd5f336b972e, Hermes-only selection, all 149 IDs, 710 links, every package byte/mode and all 148 unrelated native rows remain unchanged. This is a forward maintenance-source choice, not historical main recovery, installation of another manager or a new full149 rehearsal.
+
+Original preview/apply/repeat pass, and read-only exact native selected-revision fields agree with the persisted stable metadata. Fresh original Manager show and Hermes CLI/Dashboard return the complete unchanged entry. The existing deployment-targets.json and source lineage now carry the stable revision while retaining the earlier main selection and failed/rehearsal receipts as dated evidence. No Agent settings, models, credentials, user foreground, vendor implementation or other installer sources change.
+
+A first live dry-run refuses an unadmitted original repo-cache lock. The exact fixed native cache implementation establishes one full slot plus its stable lock; the corrected effect envelope admits only that slot and native metadata, never source-package writes or unrelated cache cleanup. After acceptance and empty holder scans, the named fixture and newly created derived full clone are removed: 324 regular files / 56,207,123 bytes. The earlier sparse cache and every sibling remain unchanged. The zero-byte native flock file is intentionally retained because its original owner requires a stable inode under waiting callers; it is not a remaining source repository. Model/task/natural-trigger and running UI acceptance, foreign notice/parent-source closure, original custom-GUI registration and independent recovery remain separate.
