@@ -346,6 +346,21 @@ All 98 central package IDs, 356 explicit links, 781 complete package file hashes
 - [Full package and foreign-project preservation](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/omp-native-publisher-task/complete-central-and-foreign-preservation.json)
 - [Exact owned native-state housekeeping](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/omp-native-publisher-task/housekeeping-acceptance.json)
 
+## Hermes original stable replacement decision
+
+The latest official non-prerelease is still `v2026.9.24` / Hermes 0.21.5. Independent release and annotated-tag API readback bind `f97608f178d1ffeca59860195ab7da295f7c8e5f`; the installed runtime remains `be9a74daeba71a16573b96c1b4589acd1c8ebffc` with three inherited CLI fixes. Exact official Git-blob API reads verify the complete original config/main modules after one raw-content HTTP 429, not an unchanged retry. The isolated original archive's 15,075 files match immutable blobs, except 19 publisher-declared PowerShell CRLF projections that match after verification-only LF normalization; source bytes are not reformatted.
+
+Six original native-import behavior cases use the same existing Python 3.13.15 dependencies, no model, mocks, vendor patches or live config copy. The inherited runtime preserves ordinary and symlink `--in` through native config/dotenv/fallback reads. Official stable instead returns the configured directory in both cases. Gateway configured cwd remains correct in both arms. These are concrete CLI workspace regressions, not whole-runtime, Desktop or authenticated model acceptance.
+
+Keep the working inherited runtime and explicit operator `terminal.cwd`; replacing it with this same official stable would be a regression, not cleanup. Homebrew's Hermes formula 2026.9.21 is older than the selected native stable, so no parallel or downgraded owner is installed. Reconsider only after a qualified official release or supported repair passes the same cwd boundary plus exact consumers and rollback. No new local runtime commit, fork, launcher or controller is created.
+
+The complete temporary official archive/source and six profiles are removed after exact manifests, terminal operations and current holders: 15,115 regular files / 382,864,097 bytes and two source-contained symlinks. Full critical official-module readbacks, native positive/negative outputs, release/tag evidence, generated fixture preimages and manifests remain. Live native runtime, configuration, credentials, selected models and central package/deployment identities are unchanged.
+
+- [Current official stable and native replacement verdict](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/hermes-original-stable-replacement-poc/official-stable-replacement-decision.json)
+- [All six original native cwd results](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/hermes-original-stable-replacement-poc/native-cwd-comparison-results.json)
+- [Exact official release/tag identity](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/hermes-original-stable-replacement-poc/official-release-and-native-source-verification.json)
+- [Complete temporary-source housekeeping](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/hermes-original-stable-replacement-poc/housekeeping-acceptance.json)
+
 ## Evidence
 
 - [Official Codex 0.159.3 archive/signature preflight and explicit upgrade hold](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/codex-native-pre-main-diagnosis/official-stable-package-PoC-verdict.json)
