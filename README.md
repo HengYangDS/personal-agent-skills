@@ -17,6 +17,8 @@ The aim is broad useful capability and reliable task throughput, not a smaller S
 
 A local file-creation record does not prove that its ideas or content were originally written here. A same-name search result is a lead, not proof that it is the package this workstation used. Keep the complete original, license, and any host-specific changes separate in the package's provenance.
 
+Historical ancestry is not a prerequisite for forward replacement. A complete licensed upstream package may replace an unresolved local card after actual task-fit, consumer and rollback checks, with the former card preserved and the new source stated explicitly. `code-review` now uses the complete Sentry checklist and examples, with narrow documented scope/evidence/approval adaptations. Its [lineage](provenance/code-review/lineage.json) preserves the old one-file card and exact publisher originals. Bounded task parity is not a superiority claim; native Codex/Claude/Hermes discovery/full reads do not prove every running UI or natural trigger. The current below-28-line review set is 53 entries, not a count of proven damaged packages.
+
 ## Use the tools already installed
 
 - The `skills` command is useful for finding and staging publisher packages. It owns only the packages in its own installation record; its listing is not an ownership certificate for every visible Skill.
