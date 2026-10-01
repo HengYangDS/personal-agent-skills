@@ -1,6 +1,6 @@
 # Installed Agent consumers and Skills coverage
 
-Observed at 2026-10-01T17:24:23.669277+00:00. This is the existing consumer inventory, not a count of task-accepted Agents.
+Observed at 2026-10-01T17:56:11.562371+00:00. This is the existing consumer inventory, not a count of task-accepted Agents.
 
 ## Facts
 
@@ -611,3 +611,13 @@ OpenAI gh-address-comments is already complete: its original entry is only 1,278
 The current full recheck verifies 149 packages, 710 exact links and 1,447 tracked package paths (1,446 non-generated source paths plus the native Birdview node_modules link). All 88 local-source bindings retain 559 complete bytes/mode-verified files. The separate installer has correctly repaired both script executable bits, source-bound all 39 Article packages, preserved 328 new exact projections and removed its temporary staging. Four original MIT notices are retained in durable evidence but absent from the 39 distributed package roots. Twenty complete parent reference files remain outside the library Git root. Original Hermes CLI resolves and reads all 128 selected entries; Dashboard content lookup reads only the earlier 87, leaving all 41 additions missing. The current native map still records 108 packages and 382 pairs. These are exact remaining recovery/consumer/license boundaries, not a reason to copy the whole library, patch the vendor reader or take over another task without explicit handoff.
 
 The full goal remains active: source-specific reviews, current complete recovery, supported original-GUI custom-target registration and quiet real-task/natural-trigger/UI acceptance remain distinct unfinished requirements. No new manager, timer, memory write, model/config change or foreign cleanup occurred in this source-review closure.
+
+## Current149 original native recovery
+
+The [current149 recovery evidence](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-current149-native-recovery-20261002/current149-recovery-acceptance.json) uses fresh exact remote source/library clones, not a copied live database. All 149 IDs and 1,446 complete regular package files retain bytes and modes. The original Manager restores 88 local bindings and 60 exact Git selections; manage-skills main moved, so its prior selected commit remains held rather than silently replaced. The complete official stable v1.40.2 package has identical content; no-force native same-ID preview/apply/repeat accepts it as a forward source candidate in isolation, not a live update or historical restoration.
+
+Fourteen original built-in targets restore 696 exact selected links. All three primary native withdrawal/restore cases preserve exact siblings and sentinels. The remaining 14 custom pairs still need supported original GUI registration; a native CLI refusal is not fixed by injecting database rows. The original empty Default ID and zero membership survive.
+
+Original no-model consumers read all selected source files: Codex 142 packages/1,358 files, Claude 129/1,236, Hermes CLI and Dashboard 128/1,233. A copied native-reader fixture initially confused namespaced humanizer with a missing basename; the original canonical entry is humanizer:humanizer. A 4.2 MB resource then exceeded the third-party promptfoo JSON-line cap. The official direct JSONL stdio protocol reads the full source without a vendor patch, content truncation or persistent transport. The original Hermes full-state writer preserves comments but intentionally removes omitted keys; passing a partial dict was a fixture misuse. Complete raw destination state plus exactly selected references preserves unrelated values, disabled/platform choices, comments and mode, and exact rollback/malformed-file refusal pass. All failed fixture outputs are retained.
+
+Package-only recovery omitted 13 parent-relative links. Restoring all 20 original fixed-source parent resources makes every link resolve; four complete notices are retained. That isolated source closure does not fix the live distributions or declare the external renderer/toolkit recovered. The live map remains 108/382, and 41 live Hermes additions still need Dashboard references. Original native source/test results and later exact cleanup belong to this evidence owner; model benefit, live UI, source-maintenance takeover and cross-host/offsite recovery are not implied.
