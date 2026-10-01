@@ -1,0 +1,44 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,11 +1,21 @@
+ ---
+-name: writing-changelogs
+-description: Use when writing a changelog entry, release notes, or a "what shipped" summary after completing work. Encodes the entry shape, the handover template, and the honesty conventions. Use after shipping meaningful work, even if the user just says "summarize what we did".
++name: changelog-miner
++description: Use when extracting meaningful changes from git history, PRs, dependency release notes or diffs and preparing an evidence-backed changelog or what-changed handover. Not for publishing releases or treating planned work as shipped.
+ ---
+ 
+-# Writing changelogs
++# Changelog Miner
+ 
+-**REQUIRED BACKGROUND:** the `technical-writing` skill (hard rules, truth rules, style).
++**Background:** use the selected `technical-writing-architect` foundation for full truth/style/reference checks when available. For an audience-facing product announcement, the existing `release-notes` package owns that cut, not another publisher installation.
++
++Host adaptation (1 October 2026): retains the complete `writing-changelogs` entry shape, historical integrity, honesty conventions and handover template from `riekelt/technical-writer` stable `v1.8.4`, commit `85e53729dd959a2795d593d6769068e342cf3486`, with its MIT notice. The existing source-extraction workflow is retained below; task scope, shared background, trivial-change gating and carrier rules are adapted.
++
++## Extract the actual change
++
++1. Resolve the exact repository/package, base/head or release/date range, audience and requested output. Inspect immutable commits/tags and actual diffs; remote references and native installation remain separate observations.
++2. Gather commit messages, PR/issue context and publisher release notes through available authorized read-only tools. Important titles are claims, not truth; verify material behavior against source or accepted execution evidence.
++3. Cluster source facts by feature, fix, breaking change, migration, security and internal maintenance. Preserve exact version/date identities and label unresolved impact or inferred intent.
++4. Preserve raw history and use the existing requested summary/artifact owner. An evidence-only task need not write a changelog, create a file, tag a release or perform a remote publish. Do not expose private review/comment bodies in unrelated reports.
++5. Apply the complete entry/honesty procedure below to the verified selected change. Spec/source/read/installed/released acceptance are distinct; do not relabel planned work as shipped.
+ 
+ ## Overview
+ 
+@@ -13,7 +23,7 @@
+ 
+ ## When to invoke, and not
+ 
+-Invoke after shipping a meaningful change (a feature, a fix of real size, a removal), when writing release notes, or when summarizing what shipped. Do NOT invoke for trivial edits (roughly three changed files, or three commits), and never rewrite or delete existing entries.
++Invoke after shipping a meaningful change (a feature, a fix of real size, a removal), when writing release notes, or when summarizing what shipped. Do not infer importance from a file/commit threshold: a one-line security fix may be material. For a requested evidence summary, report the actual selected change; never rewrite or delete accepted historical entries.
+ 
+ ## Rules
+ 
+--- /dev/null
++++ b/agents/openai.yaml
+@@ -0,0 +1,4 @@
++interface:
++  display_name: "Changelog Miner"
++  short_description: "Mine changes from history"
++  default_prompt: "Summarize meaningful changes from this history range."

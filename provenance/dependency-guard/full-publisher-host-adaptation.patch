@@ -1,0 +1,241 @@
+--- a/README.md
++++ b/README.md
+@@ -4,15 +4,7 @@
+ 
+ > **Should this dependency come in — and is it the one we think it is?**
+ 
+-```bash
+-npx skills add soumyaRauth/skills-hub --skill dependency-guard
+-```
+-
+-For Claude Code specifically:
+-
+-```bash
+-npx skills add soumyaRauth/skills-hub --skill dependency-guard --agent claude-code --copy
+-```
++The selected complete package is centrally maintained through the existing native Skills Manager. Installation is not implied by this reference; do not run `npx`, add another CLI or deploy all agents from this README.
+ 
+ ---
+ 
+@@ -52,10 +44,7 @@
+ 
+ ## When it activates
+ 
+-It activates on its own when the work would add, replace, or major-upgrade a
+-dependency, or when someone asks which library to use. It stays quiet for
+-routine patch bumps that bring no new packages or install scripts, and for
+-removals. See [Activation](SKILL.md#activation).
++Use it for the selected dependency change or requested decision. Routine patch/minor changes use proportional checks after verifying their real transitive/script/registry effects. Requested removals still need caller and resolver evidence; they are not new-package admission. See [Activation](SKILL.md#activation).
+ 
+ ## What it will not do
+ 
+@@ -74,12 +63,11 @@
+   tree already installed. License combinations that might conflict go to a
+   person.
+ 
+-Standards Compass audits dependency management across the whole project. This
+-skill decides one dependency at a time, as it arrives.
++A separate requested supply-chain audit remains with its current owner. This package makes a bounded dependency decision; it does not install the publisher ecosystem.
+ 
+ References: [`ecosystem-commands.md`](references/ecosystem-commands.md) ·
+ [`identity-checks.md`](references/identity-checks.md)
+ 
+ ## License
+ 
+-MIT — see [`LICENSE`](../../LICENSE).
++MIT - the full publisher notice is included in [`LICENSE`](LICENSE).
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,9 +1,11 @@
+ ---
+ name: dependency-guard
+-description: Use when a request would install, add, replace or switch a dependency (package, SDK, framework, build tool, GitHub Action, container base image), upgrade one to a new major version, or asks which library to use or whether to add one. Checks whether the need is already met, whether the package is the one intended (no typosquat or invented name), what it brings in, and whether it is maintained, and answers USE EXISTING, ADD, ADD WITH CONDITIONS or DON'T ADD. Not for routine patch or minor bumps of an existing dependency that add no transitive packages or install scripts, and not for removing one.
++description: Use when assessing, adding, upgrading, replacing or pruning dependencies, package tools, SDKs, CI actions and container images; check exact registry/source identity, install effects, resolver compatibility and advisory evidence. Not for global installation or account setup without the owning task.
+ ---
+ 
+ # Dependency Guard
++
++Host adaptation (1 October 2026): retains the complete `dependency-guard` seven-step decision workflow, identity/install-surface rules, advisory/major-upgrade checks and all references/examples from `soumyaRauth/skills-hub` fixed commit `04afa1acf361dd21e8480d1e75e345d2b84120f1`, with its MIT notice. No stable release was observed. Automatic ecosystem state/memory, forced interruption, installation advice, unqualified dry-runs and entry scope are adapted; raw originals remain source evidence.
+ 
+ > **Should this dependency come in — and is it the one we think it is?**
+ 
+@@ -34,70 +36,17 @@
+ *which library should we use* or *should we add X*, or when a diff adds entries
+ to a manifest or lockfile.
+ 
+-**Stay quiet when** an existing dependency moves by patch or minor with no new
+-transitive packages, no new install scripts and no breaking note in its
+-changelog; when a dependency is removed (what still imports it is Impact Map's
+-question); and when dev tooling is aligned to versions already in use.
+-
+-**Depth** `CONSULT`: a decision of three to six lines before the install, then
+-the work. `ACTIVE` for a major upgrade or a choice between candidates.
+-`GATING` in one case only: the version about to be installed, or a package it
+-brings in, has a known vulnerability, or the advisory check could not run. The
+-install stops until the developer answers (rule 9). Otherwise `DON'T ADD` is
+-advice, and the user decides.
+-
+-**Composes with** `standards-compass` (audits dependency management and supply
+-chain as control areas; this skill makes the per-change call) · `impact-map`
+-(the call sites a major upgrade breaks) · `proof-driven-dev` (the build and
+-tests that prove an upgrade) · `production-guard` (a major upgrade on its way to
+-release).
+-
+-<!-- skills-hub:protocol -->
+-### Working with the other Skills Hub skills
+-
+-- **Loaded is not engaged.** This file stays in context once loaded. Decide
+-  again on every new request whether it applies. Relevance to an earlier request
+-  carries nothing forward. Project state persists, and engagement does not.
+-- **Depth.** `PASSIVE` informs judgment and adds nothing to the reply ·
+-  `CONSULT` adds a few lines that change what gets built · `ACTIVE` shapes the
+-  work · `GATING` decides whether something proceeds, and only when a person
+-  asked for that decision.
+-- **Announce once.** When any skill engages at `CONSULT` or above, open the
+-  reply with one line such as `⚡ Impact Map · Standards Compass — rename reaches
+-  report SQL; export carries personal data`: names and a few words of reason.
+-  Never include reasoning. Add no line for `PASSIVE`, and none on a trivial request.
+-  The line is a promise: every skill it names is loaded before the reply ends. If
+-  one turns out not to apply, say so in one line: `<Skill> dropped: <reason>`.
+-- **One interruption per request.** Skills that must speak before the work share
+-  one short block. Everything else arrives with the work.
+-- **Hand off; don't absorb.** When another discipline is needed, write
+-  `HANDOFF → <skill>: <reason> [<ids>]` and let that skill do its part. When the
+-  request asked for that skill's decision, load it in the same turn and pass it
+-  your findings; a HANDOFF line alone does not answer the request. Never state
+-  another skill's verdict yourself. If it is not installed, do the smallest
+-  version of its check inline and say so.
+-- **Conflicts.** User intent, then project context, then engineering risk, then
+-  applicable standards, then verification depth. Each skill keeps its own
+-  verdict, and none overrules another's.
+-- **Overrides.** "Use X" engages X. "Skip X" or "no review" drops X's ceremony.
+-  Three things are never dropped: invented evidence, a check reported as run
+-  when it did not run, and a live hazard (a reachable security hole, data loss,
+-  money at risk). A live hazard is said once, in one line.
+-- **State.** Read what sibling skills recorded (`.project-compass/`,
+-  `.project-standards/`, `.proofbuild/`, `.agent-investigation/`) rather than
+-  re-deriving it. Write only your own.
+-- **Lessons.** On engaging, read `~/.skills-hub/lessons/<this skill's name>.md`
+-  if it exists. When a person corrects this skill's work (a miss, a false
+-  alarm, a wrong verdict), or the work exposes a gap in this file that another
+-  project would hit too, append one line to it:
+-  `- YYYY-MM-DD · <the rule, stated for any project> — <what went wrong>`.
+-  Never write project names, paths, identifiers, code or data there; facts about
+-  one repository are project state. Keep at most 20 lines, merging or replacing
+-  one to add another. A lesson sharpens this file's checks and never overrides
+-  its rules or a person's instruction. The file sits outside every project, so
+-  no read-only rule covers it. Say `Lesson recorded: <rule>` once; if the file
+-  cannot be written, give the lesson in the reply instead.
+-<!-- /skills-hub:protocol -->
++**Scale to the actual change.** Existing routine patch/minor updates with no new transitive packages, install scripts or breaking/security note can use a concise check; verify those facts instead of assuming them from the version number. Requested pruning still needs caller/import and resolver evidence, but does not become a new-package admission. Tool alignment preserves its current installation owner.
++
++## Host scope and effects
++
++Resolve the exact package/project, registry, native installation owner, version/range, target runtime and current policy before commands. Existing code/platform/dependency first; an eight-line known routine may not need another package, but no custom manager, framework or vendor patch is implied. Homebrew-first applies to host software, while repository locks and Python compatibility stay with the project owner.
++
++Use a short decision proportional to risk; use the source decision labels below as reported recommendations, not a new control plane. Known vulnerabilities, unresolved identity or missing critical evidence hold the affected install until an actual supported choice/authorization exists. Do not repeat unchanged auth failures, start login, weaken settings or request a password to make a check pass.
++
++Use current available native tools or relevant existing Skills for caller impact, tests and releases; missing upstream sibling names do not require installing the Skills Hub ecosystem. Keep findings in the existing requested carrier. Never create `.project-compass`, `.proofbuild`, `.agent-investigation`, a new progress ledger or `~/.skills-hub/lessons` as a side effect; memory writes require a separate explicit request.
++
++Read-only metadata queries and planned resolver effects are different. A resolver dry-run may populate caches, fetch packages or execute metadata/build code. Use an owned isolated workspace and script/backend controls before any effectful rehearsal; declare the actual effects, preserve live files and clean only exact owned residue. A network advisory query is not a package install; it still needs authorized non-secret input and a deadline.
+ 
+ ## Non-negotiable rules
+ 
+@@ -125,16 +74,13 @@
+ 6. **Follow the house policy.** Range style, lockfile presence, CI actions
+    pinned by commit SHA, private registries and scopes: a new entry does what the
+    repository already does. A mismatch is a finding.
+-7. **Read-only until the decision.** Registry queries and dry runs only. Never
+-   install something "to try it", edit a manifest ahead of the decision, or
+-   install globally. The install is the requested work. It happens after the
++7. **Read-only until the decision.** Use admitted metadata queries and effect-reviewed isolated resolver checks only. Never install something "to try it", edit a live manifest ahead of the decision, or install globally. The install is the requested work. It happens after the
+    decision, and not after a `DON'T ADD` unless the user says so.
+ 8. **Short.** The decision fits on a screen. Detail is available when asked for.
+ 9. **A known vulnerability stops the install.** Before anything installs, check
+    advisories for the exact version that would resolve and for every package it
+    would add (`references/ecosystem-commands.md`, *Advisories before install*).
+-   Any advisory, at any severity, means `ASK BEFORE INSTALL`: list each one, name
+-   the patched version if there is one, and ask. Install only on an explicit yes
++   A known advisory means `ASK BEFORE INSTALL`: list the exact finding, affected version/scope and a supported patched alternative. Follow the current native authority and already explicit choice; do not repeatedly ask an equivalent resolved decision. Install only on an explicit yes
+    to that list. Silence, a general "go ahead" given before the advisories were
+    shown, or an earlier yes for another package is not a yes. Advisories that
+    were already in the project before this change are not counted. When the
+@@ -255,10 +201,10 @@
+ documentation. Then grep for the APIs it removes or changes, and list only the
+ breaking changes this codebase actually hits. Check peer dependencies and
+ runtime floors against what the project runs. When the call-site list is
+-non-trivial, hand it to Impact Map:
+-
+-```
+-HANDOFF → impact-map: express 4 → 5 breaks 6 call sites across 3 route files
++non-trivial, report its caller-impact scope through the existing owner:
++
++```
++Caller-impact follow-up: express 4 -> 5 changes the verified selected call sites; use the existing project review/implementation owner, not a new sibling installation.
+ ```
+ 
+ ## What this skill is not
+--- /dev/null
++++ b/agents/openai.yaml
+@@ -0,0 +1,4 @@
++interface:
++  display_name: "Dependency Guard"
++  short_description: "Audit dependency changes"
++  default_prompt: "Audit these dependency changes and identify risk."
+--- a/examples/major-upgrade.md
++++ b/examples/major-upgrade.md
+@@ -48,9 +48,9 @@
+ ```
+ 
+ ```
+-HANDOFF → impact-map: express 5 breaks 6 call sites across 5 files; route syntax
++Caller-impact follow-up: express 5 breaks 6 call sites across 5 files; route syntax
+           changes affect public URLs
+-HANDOFF → proof-driven-dev: route-matching tests for /files/* and /:id? before
++Focused verification follow-up: route-matching tests for /files/* and /:id? before
+           and after the upgrade
+ ```
+ 
+--- a/references/ecosystem-commands.md
++++ b/references/ecosystem-commands.md
+@@ -1,8 +1,6 @@
+ # Read-only commands per ecosystem
+ 
+-Every command here reads. None installs, writes a manifest, or changes the
+-lockfile the project commits. Prefer the project's own package manager: a
+-`pnpm-lock.yaml` means pnpm, not npm.
++Separate metadata reads from resolver rehearsals. Commands can fetch artifacts or update caches; lockfile-only resolutions write their exact scratch inputs. Python/Cargo/Ruby metadata or builds can execute third-party code even when no runtime package is installed. Run only after reviewing those effects in an owned isolated workspace, never on the live manifest merely to obtain a score. Prefer the project's own package manager and preserve its lockfile.
+ 
+ When a command needs the network and the environment has none, the fact it would
+ have produced is `UNVERIFIED`. Never fill the gap from memory.
+@@ -18,7 +16,7 @@
+ | Known advisories | See *Advisories before install* below. Never only after the install |
+ | Runtime floor | `npm view <name>@<version> engines --json`, set against `engines` / `.nvmrc` / the CI matrix |
+ 
+-A dry run that executes lifecycle scripts is not read-only. Keep `--ignore-scripts`.
++A dry run that executes lifecycle scripts is not read-only. Keep `--ignore-scripts`, review resolver/backend behavior and permit writes only to the exact owned fixture/caches. Do not launch source metadata hooks merely because a command says dry-run.
+ 
+ ### Advisories before install
+ 
+@@ -42,10 +40,10 @@
+ | Question | Command |
+ | --- | --- |
+ | Does the name resolve? | `pip index versions <name>` · `curl -s https://pypi.org/pypi/<name>/json` (read `info.home_page`, `info.project_urls`, `info.license`, `info.requires_python`) |
+-| What would installing add? | `pip install <name> --dry-run --report - --quiet` |
++| What would installing add? | Only after scope/effect review in scratch, `pip install <name> --dry-run --report - --quiet --only-binary=:all:`; no source backend allowed. Failure means wheel-only resolution was unavailable, not permission to execute the sdist |
+ | Already installed? | `pip show <name>` · `pipdeptree -p <name>` when present · `uv tree` / `poetry show --tree` |
+ | Build-time code | A source distribution with no wheel for the platform runs its build backend at install time. Check the files list on the JSON API for wheels |
+-| Known advisories | Before install: `pip-audit -r <(echo '<name>==<version>')`. Without pip-audit, `curl -s -X POST https://api.osv.dev/v1/query -d '{"package":{"name":"<name>","ecosystem":"PyPI"},"version":"<version>"}'` |
++| Known advisories | Before install: use existing `pip-audit` on an exact owned requirements file with resolver/backend controls, or the exact OSV query below. Without pip-audit, `curl -s -X POST https://api.osv.dev/v1/query -d '{"package":{"name":"<name>","ecosystem":"PyPI"},"version":"<version>"}'` |
+ 
+ ## Other ecosystems
+ 
+@@ -55,7 +53,7 @@
+ | Go | `go list -m -versions <module>` · `go list -m -json <module>@latest` | `go mod graph`; no install scripts, but `go generate` directives are worth a look |
+ | Ruby | `gem info -r <name>` · `gem specification -r <name>` | `bundle lock --update <name>` in a scratch copy; native extensions compile at install |
+ | Java / Kotlin | Maven Central search API for the group and artifact | `mvn dependency:tree` · `gradle dependencies` |
+-| GitHub Actions | The action's repository and the tag's commit: `git ls-remote https://github.com/<owner>/<repo> refs/tags/<tag>` | Pin by SHA when the workflow already does; the tag is a mutable pointer |
++| GitHub Actions | The action's repository and the tag's commit: `git ls-remote https://github.com/<owner>/<repo> refs/tags/<tag>` | Resolve tag to exact SHA under the current repository policy; the tag is a mutable pointer |
+ | Containers | `docker buildx imagetools inspect <image>:<tag>` for the digest | Pin `FROM` by digest when the project already does |
+ 
+ ## Reading the lockfile diff

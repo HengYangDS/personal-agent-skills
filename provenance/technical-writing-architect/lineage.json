@@ -1,31 +1,59 @@
 {
   "schema_version": "personal-agent-skill-lineage-v1",
   "package": "technical-writing-architect",
-  "source_class": "locally-maintained-historical-package-reconstruction",
+  "source_class": "Complete fixed licensed upstream procedure and references with versioned host/effect/authority adaptation; previous captured package remains retained, first intellectual authorship unresolved",
   "publisher_original_proven": false,
   "selected_source": {
-    "kind": "July 7 pre-phase2 backup plus successful local Add capture",
-    "archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
+    "relative_path": "skills/technical-writing-architect",
+    "publisher": {
+      "repository": "riekelt/technical-writer",
+      "commit": "85e53729dd959a2795d593d6769068e342cf3486",
+      "selected_release": "v1.8.4",
+      "license": "MIT"
+    },
+    "publisher_original": "provenance/technical-writing-architect/publisher-original-2026-10-01",
+    "preserved_preimage": "provenance/technical-writing-architect/pre-full-publisher-replacement-2026-10-01",
+    "source_patch": "provenance/technical-writing-architect/full-publisher-host-adaptation.patch",
     "files": {
+      "LICENSE": {
+        "sha256": "596de79bba18ad5370b07346f8d323ef711e26350fa6b0dab56110938e8efbe6",
+        "bytes": 1064,
+        "mode": "0o644"
+      },
       "SKILL.md": {
-        "sha256": "4376bef016fe5050110f9f88ac39921abe4597b28fd1cb9ecd94718e0f3b72ef",
-        "source": "pre-phase2 backup and archived July 6 readback",
-        "archive_readback_line": 45107,
-        "preserved_capture": "provenance/technical-writing-architect/pre-optimizer-SKILL.md"
+        "sha256": "9feaeb0d2399528b092f326522df23d111b1d7c1afdab0f20f1ac22871c27000",
+        "bytes": 11581,
+        "mode": "0o644"
       },
       "agents/openai.yaml": {
         "sha256": "203548994bfb7f00934a4c908b37aafb9b53ba20924d7c66590c33a9fde33ec4",
-        "source": "successful July 4 Delete/Add patch; backup file currently times out on read",
-        "archive_record_line": 11559,
-        "preserved_capture": "provenance/technical-writing-architect/first-local-add-openai.yaml"
+        "bytes": 257,
+        "mode": "0o644"
       },
       "assets/technical-doc.md": {
         "sha256": "407feb938e188d9945c44a0b6816d5e1148e7214c1e695f4673924e6f526668b",
-        "source": "pre-phase2 backup and successful July 4 Add patch",
-        "archive_record_line": 11943,
-        "preserved_capture": "provenance/technical-writing-architect/initial-template.md"
+        "bytes": 908,
+        "mode": "0o644"
+      },
+      "references/reviewing-technical-prose.md": {
+        "sha256": "d6e4b79b7e1b3b7501ec7023ba05355ec46ba872791d0ab31c254b2392ca1b8e",
+        "bytes": 7199,
+        "mode": "0o644"
+      },
+      "references/style.md": {
+        "sha256": "d41ead3b243835e1853635f9e551dadee4f833a6e8dd95d8c90eac5db10ed73b",
+        "bytes": 9662,
+        "mode": "0o644"
+      },
+      "references/truth.md": {
+        "sha256": "44e26db6d20410928f06e1f810556acf56308c39607a8d3bdc4caef7ecb183de",
+        "bytes": 6675,
+        "mode": "0o644"
       }
-    }
+    },
+    "task_comparison": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/documentation-upstream-replacements/task-comparison.json",
+    "native_rollback": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/documentation-upstream-replacements/native-transition-acceptance.json",
+    "status": "Complete fixed publisher source with documented host integration, explicit bounded coordinator comparison, original native rollback and full installed catalog/file-reader acceptance. No independent model or natural-trigger benefit claimed."
   },
   "earlier_entrypoint": {
     "archive_record_line": 11559,
@@ -59,11 +87,58 @@
     "limits": "Distribution ownership and file parity accepted; broad task improvement, all natural triggers, and Desktop reload unverified."
   },
   "runtime_risk": {
-    "level": "medium",
-    "basis": "The installed instructions may create or edit task-owned local files, code, configuration, or derived artifacts.",
-    "controls": "Resolve the exact owner and target before writing; use focused tests, content checks, and a reversible local change.",
-    "reviewed_entry_sha256": "4376bef016fe5050110f9f88ac39921abe4597b28fd1cb9ecd94718e0f3b72ef",
-    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
-    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
-  }
+    "level": "low",
+    "basis": "Source-grounded document outputs under current project policy; no automatic code/service/ledger/publish effects",
+    "controls": "Existing native owners, exact requested scope, complete immutable sources, explicit evidence gaps and no prompts/foreground takeover",
+    "reviewed_entry_sha256": "9feaeb0d2399528b092f326522df23d111b1d7c1afdab0f20f1ac22871c27000",
+    "reviewed_at_utc": "2026-10-01T07:36:34.248792+00:00",
+    "scope": "Instruction effects, not broad task compliance, native model benefit or script/runtime acceptance"
+  },
+  "historical_pre_full_publisher_source_class": "locally-maintained-historical-package-reconstruction",
+  "historical_pre_full_publisher_selection": {
+    "kind": "July 7 pre-phase2 backup plus successful local Add capture",
+    "archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
+    "files": {
+      "SKILL.md": {
+        "sha256": "4376bef016fe5050110f9f88ac39921abe4597b28fd1cb9ecd94718e0f3b72ef",
+        "source": "pre-phase2 backup and archived July 6 readback",
+        "archive_readback_line": 45107,
+        "preserved_capture": "provenance/technical-writing-architect/pre-optimizer-SKILL.md"
+      },
+      "agents/openai.yaml": {
+        "sha256": "203548994bfb7f00934a4c908b37aafb9b53ba20924d7c66590c33a9fde33ec4",
+        "source": "successful July 4 Delete/Add patch; backup file currently times out on read",
+        "archive_record_line": 11559,
+        "preserved_capture": "provenance/technical-writing-architect/first-local-add-openai.yaml"
+      },
+      "assets/technical-doc.md": {
+        "sha256": "407feb938e188d9945c44a0b6816d5e1148e7214c1e695f4673924e6f526668b",
+        "source": "pre-phase2 backup and successful July 4 Add patch",
+        "archive_record_line": 11943,
+        "preserved_capture": "provenance/technical-writing-architect/initial-template.md"
+      }
+    }
+  },
+  "publisher_original_proven_for_current_selected_source": true,
+  "publisher_original_proven_boundary": "Current exact complete publisher source; not workstation originality or historical first-author proof",
+  "full_upstream_replacement_2026_10_01": {
+    "at_utc": "2026-10-01T07:36:34.248664+00:00",
+    "same_native_ID": "55d74b11-a52d-4e34-868a-2e81ba2e2137",
+    "same_targets": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "old_entry_lines": 28,
+    "complete_entry_lines": 132,
+    "source_map": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/documentation-upstream-replacements/source-maps/technical-writing-architect/source-map.json",
+    "source_full_originals_and_references_retained": true,
+    "new_installer_vendor_patch_memory_or_framework": false,
+    "native_model_AB_or_natural_trigger_claim": false,
+    "native_readers": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/documentation-upstream-replacements/native-consumer-acceptance.json",
+    "live_same_ID_updates": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/documentation-upstream-replacements/live-native-update-acceptance.json",
+    "closeout": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/documentation-upstream-replacements/live-package-closeout-acceptance.json",
+    "housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/documentation-upstream-replacements/owned-housekeeping-acceptance.json"
+  },
+  "admission_status": "Complete fixed publisher source with documented host integration, explicit bounded coordinator comparison, original native rollback and full installed catalog/file-reader acceptance. No independent model or natural-trigger benefit claimed."
 }
