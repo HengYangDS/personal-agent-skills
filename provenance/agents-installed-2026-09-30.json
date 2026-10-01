@@ -9424,5 +9424,114 @@
     "foreign21_native_projections_preserved": true,
     "full_recovery_scope": "Historical complete 1,058-file base plus individually source/native-read/rollback-accepted complete deltas, not a fresh full 1,095-file restore",
     "overall_goal_complete": false
+  },
+  "skillsgate_native_content_read_repair_2026_10_01": {
+    "observed_at_utc": "2026-10-01T09:53:43.715924+00:00",
+    "consumer": "SkillsGate Desktop",
+    "version": "0.7.3",
+    "root_cause": "Cached canonical paths outside native Agent roots were denied by the unchanged validator; the renderer reported that denial as possibly missing SKILL.md, although all files exist.",
+    "native_change": "Three existing canonical roots registered through native Scan Sources UI only",
+    "scan_custom_paths": [
+      "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+      "/Users/yheng/projects/agent-memory/skills/local-mem0-memory",
+      "/Users/yheng/plugins/episodic-memory/skills/remembering-conversations"
+    ],
+    "original_reader_acceptance": {
+      "current_cached_entries": 109,
+      "complete_body_reads": 109,
+      "supporting_UTF8_reads": 1385,
+      "scope": "Unchanged installed native validator/body/list/supporting-read handlers in explicit read-only dependency context; not full running-App catalog acceptance"
+    },
+    "actual_UI_cases": [
+      {
+        "skill": "hindsight-coding-agent",
+        "canonicalPath": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/hindsight-coding-agent",
+        "observedBodyHeadings": [
+          "Hindsight Coding-Agent Memory",
+          "What happens automatically (no action needed)",
+          "Retrieving",
+          "Configuration"
+        ],
+        "missingContentMessage": false
+      },
+      {
+        "skill": "accessibility-audit",
+        "canonicalPath": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/accessibility-audit",
+        "observedBodyHeadings": [
+          "Accessibility Audit Skill",
+          "Required Inputs",
+          "Quality Checks",
+          "Standards and acceptance"
+        ],
+        "supportingFile": "LICENSE",
+        "supportingBytes": 1071,
+        "previewContains": "MIT License; Copyright (c) 2026 Mohit Aggarwal",
+        "missingContentMessage": false
+      },
+      {
+        "skill": "agent-handoff-packet",
+        "observedBodyHeadings": [
+          "Agent Handoff Packet",
+          "Packet Fields",
+          "Rules"
+        ],
+        "missingContentMessage": false
+      }
+    ],
+    "preservation": {
+      "native_packages": 106,
+      "actual_explicit_links": 379,
+      "foreign_memory_links": 21,
+      "exact_ID_source_enabled_deployment_selections": true,
+      "protected_file_hashes_modes": [
+        {
+          "owner": "source",
+          "root": "/Users/yheng/projects/personal-agent-skills",
+          "trackedFilesHashAndModeMatched": 1404,
+          "head": "f9a1428299ba737cf646932eb94a7c75cffd7420",
+          "clean": true
+        },
+        {
+          "owner": "library",
+          "root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+          "trackedFilesHashAndModeMatched": 1207,
+          "head": "96cc4a9d6a79f1c63f4c12e653aa47857e43dafa",
+          "clean": true
+        }
+      ],
+      "original_App_archive_and_main_hashes": true,
+      "current_active_default_settings": true,
+      "concurrent_mirror_change": {
+        "key": "sync.mirrorAgents",
+        "preimage": [
+          "claude-code",
+          "codex-cli",
+          "junie"
+        ],
+        "current": [
+          "claude-code",
+          "codex-cli",
+          "junie",
+          "cursor"
+        ],
+        "action": "Preserved current state; no restoration or claim of unchanged value"
+      }
+    },
+    "recovery_owner": "Existing library deployment-targets.json native_reference_recovery entry; native UI only, destination roots resolved first",
+    "vendor_source_modified": false,
+    "direct_SQLite_writes": false,
+    "Skill_install_update_remove_mirror_operations": 0,
+    "write_safety_hold_unchanged": true,
+    "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/skillsgate-content-read-repair/repair-acceptance.json",
+    "evidence_sha256": "561c254065f6e2b3d5187533ed7fa0064eaad7ece8d41b86eba53c19aafdd27a",
+    "complete_original_reader_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/skillsgate-content-read-repair/persisted-native-reader-acceptance.json",
+    "limits": [
+      "Only named live UI cases were opened; all109 running-UI panes not individually visited",
+      "Complete original supporting handler reads decode UTF-8; binary source integrity is separately verified by raw file hashes",
+      "No install/update/remove/mirror PoC or write-safety hold was changed",
+      "No Hindsight memory connectivity or automatic ingestion claim",
+      "Overall cross-Agent goal remains active"
+    ],
+    "overall_goal_complete": false
   }
 }
