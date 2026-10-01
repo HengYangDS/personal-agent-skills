@@ -1,0 +1,52 @@
+--- a/references/promptfoo_api.md
++++ b/references/promptfoo_api.md
+@@ -15,7 +15,7 @@
+ - Verify few-shot structure
+ - Test configuration before production runs
+ 
+-**Cost:** Free - no tokens consumed.
++**Scope:** Echo itself performs no model inference. Inspect all assertions, scripts and hooks before treating the whole run as model-free.
+ 
+ ### Anthropic
+ 
+@@ -227,7 +227,7 @@
+ 
+ ## Concurrency Control
+ 
+-**CRITICAL**: `maxConcurrency` must be placed under `commandLineOptions:` in the YAML config. Placing it at the top level is silently ignored.
++Place `maxConcurrency` under `commandLineOptions:` for the supplied guide. The current native replay observes concurrency 1. Do not infer a ignored-field rule or default for another release; inspect that installed schema and effective CLI run. CLI overrides and native `evaluateOptions` are distinct configuration carriers.
+ 
+ ```yaml
+ # ✅ Correct — under commandLineOptions
+@@ -244,10 +244,10 @@
+ 
+ ```bash
+ # Initialize project
+-npx promptfoo@latest init
++promptfoo init
+ 
+ # Run evaluation
+-npx promptfoo@latest eval [options]
++promptfoo eval [options]
+ 
+ # Options:
+ #   --config <path>     Config file path
+@@ -260,13 +260,13 @@
+ #   --max-concurrency   Parallel requests (CLI override)
+ 
+ # View results
+-npx promptfoo@latest view [options]
+-
+-# Share results
+-npx promptfoo@latest share
++promptfoo view [options]
++
++# Requested upload only: sharing transmits results; do not run implicitly
++promptfoo share
+ 
+ # Generate report
+-npx promptfoo@latest generate dataset
++promptfoo generate dataset
+ ```
+ 
+ ## Output Formats

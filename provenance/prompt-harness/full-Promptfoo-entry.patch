@@ -1,0 +1,182 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,9 +1,34 @@
+ ---
+-name: promptfoo-evaluation
+-description: Configures and runs LLM evaluation using Promptfoo framework. Use when setting up prompt testing, creating evaluation configs (promptfooconfig.yaml), writing Python custom assertions, implementing llm-rubric for LLM-as-judge, or managing few-shot examples in prompts. Triggers on keywords like "promptfoo", "eval", "LLM evaluation", "prompt testing", or "model comparison".
++name: prompt-harness
++description: Use when designing, testing, or comparing prompts, agent instructions, skill triggers, evaluation prompts, or benchmark scenarios. Includes full Promptfoo configuration, file-based assertions and model-free preview guidance; not an installer or automatic model benchmark.
+ ---
+ 
+-# Promptfoo Evaluation
++# Prompt Harness
++
++Host integration (2 October 2026): retains the complete `daymade/claude-code-skills` `promptfoo-evaluation` procedure, API reference and original Python helpers from stable `v1.64.0`, commit `e17e16137e4619f1c499f5d95cd5a8d1bcc395fa`, with its MIT notice. This is a full forward reference source for the existing prompt-testing role, not proof that the former local card descended from this publisher. Native installation, model/endpoint, effect, illustrative-example and full-output boundaries are source-mapped adaptations; originals remain in provenance.
++
++Turn prompt changes into comparable scenarios and acceptance checks. Keep the existing task/evaluation owner; do not add a prompt store, manager, hook or scheduler.
++
++## Core workflow
++
++1. Define what the prompt should improve: routing, correctness, concision, tool use, safety, or style.
++2. Create representative scenarios with expected behavior and failure modes.
++3. Compare before and after outputs with the same inputs where practical.
++4. Score results with explicit criteria.
++5. Keep useful scenarios as reusable eval or benchmark material.
++
++Test realistic edge cases as well as happy paths. Compare outcome quality and measured context/tool cost; do not bake one repo's transient state into a general prompt. Use an existing native evaluation runner when it fits. For Skill-source diagnostics, the installed original `plugin-eval` launcher is optional; its grade and token estimate do not replace task outcome or authorize shortening complete packages.
++
++## Choose and admit the execution mode
++
++- A design-only request gets a test specification, not an invented benchmark run. Use the complete guide below when an executable Promptfoo configuration, custom assertion, few-shot or provider/grader contract is actually needed.
++- Resolve the installed `promptfoo` executable and its native `--version`/`eval --help` before running. No `npx @latest`, new global install, parallel runner or vendor patch follows from reading this Skill. Host software upgrades stay with the existing installation owner.
++- Model-free preview uses only the native `echo` provider and reviewed deterministic assertions. Copy the supplied helper unchanged into the owned evaluation project if its semantics fit. Expected output must be explicit: `get_assert` with no expected text checks non-empty output only and does not prove correctness. Keep positive and negative controls.
++- Real inference needs a requested task, the exact existing authorized provider/model/endpoint/grader, same inputs across arms, an owned deadline and a bounded budget. Do not change the conversation's model, substitute a fallback, read private sessions, widen scopes or start login. Authentication failure stops that dependent run. Echo success does not qualify LLM answers or natural Skill triggering.
++- Preview config, file scripts, output paths and extensions before execution. Keep fixture state/cache and result files under the declared owner; exclude live credentials and unrelated files. Use native no-write/no-cache/no-share controls and an external caller deadline for an isolated replay. Never open `view`, upload `share`, run init/install, or create automatic reevaluations unless separately requested.
++- Publisher model names, `max_tokens`, concurrency, thresholds and reduction-ratio examples below are samples, not this workstation's settings or default acceptance policy. A 70–90% reduction target applies only to an explicitly requested summarization task; it never applies to full Skill/source restoration. The retained `.security-scan-passed` file is historical publisher metadata, not a current safety gate.
++
++# Complete Promptfoo Evaluation
+ 
+ ## Overview
+ 
+@@ -12,14 +37,14 @@
+ ## Quick Start
+ 
+ ```bash
+-# Initialize a new evaluation project
+-npx promptfoo@latest init
++# Requested setup only: initialize inside the chosen owned evaluation project
++promptfoo init
+ 
+ # Run evaluation
+-npx promptfoo@latest eval
+-
+-# View results in browser
+-npx promptfoo@latest view
++promptfoo eval
++
++# Requested UI only: view results; do not open a browser as an automatic step
++promptfoo view
+ ```
+ 
+ ## Configuration Structure
+@@ -59,7 +84,7 @@
+ # Test cases
+ tests: file://tests/cases.yaml
+ 
+-# Concurrency control (MUST be under commandLineOptions, NOT top-level)
++# Concurrency control for the supplied guide; verify the installed schema/effective run
+ commandLineOptions:
+   maxConcurrency: 2
+ 
+@@ -198,8 +223,8 @@
+ **Best practices:**
+ - Provide clear scoring criteria
+ - Use `threshold` to set minimum passing score
+-- Default grader uses available API keys (OpenAI → Anthropic → Google)
+-- **When using relay/proxy**: every `llm-rubric` must have its own `provider` with `apiBaseUrl` — the main provider's `apiBaseUrl` is NOT inherited
++- The publisher supports several grader providers. Select the exact authorized grader and endpoint explicitly; do not rely on ambient API-key fallback.
++- **When using relay/proxy**: configure every `llm-rubric` with its own exact authorized `provider` and `apiBaseUrl`; main-provider reachability is not grader authentication proof.
+ 
+ ## Common Assertion Types
+ 
+@@ -239,19 +264,19 @@
+ 
+ ```bash
+ # Basic run
+-npx promptfoo@latest eval
++promptfoo eval
+ 
+ # With specific config
+-npx promptfoo@latest eval --config path/to/config.yaml
++promptfoo eval --config path/to/config.yaml
+ 
+ # Output to file
+-npx promptfoo@latest eval --output results.json
++promptfoo eval --output results.json
+ 
+ # Filter tests
+-npx promptfoo@latest eval --filter-metadata category=math
++promptfoo eval --filter-metadata category=math
+ 
+ # View results
+-npx promptfoo@latest view
++promptfoo view
+ ```
+ 
+ ## Relay / Proxy API Configuration
+@@ -266,16 +291,16 @@
+       max_tokens: 4096
+       apiBaseUrl: https://your-relay.example.com/api  # Promptfoo appends /v1/messages
+ 
+-# CRITICAL: maxConcurrency MUST be under commandLineOptions (NOT top-level)
++# Place concurrency under commandLineOptions for this example; verify native effective output
+ commandLineOptions:
+   maxConcurrency: 1  # Respect relay rate limits
+ ```
+ 
+ **Key rules:**
+ - `apiBaseUrl` goes in `providers[].config` — Promptfoo appends `/v1/messages` automatically
+-- `maxConcurrency` must be under `commandLineOptions:` — placing it at top level is silently ignored
++- Put concurrency under `commandLineOptions:` for the supplied examples. Current native `evaluateOptions` and CLI overrides are separate valid carriers; inspect the actual installed schema instead of treating a publisher example as the only accepted form.
+ - When using relay with LLM-as-judge, set `maxConcurrency: 1` to avoid concurrent request limits (generation + grading share the same pool)
+-- Pass relay token as `ANTHROPIC_API_KEY` env var
++- Keep relay tokens in their existing authoritative store. Use the exact consumer's supported credential route; do not print, export, migrate or widen access to credentials for an eval.
+ 
+ ## Troubleshooting
+ 
+@@ -285,13 +310,13 @@
+ ```
+ 
+ **Large outputs truncated:**
+-Outputs over 30000 characters are truncated. Use `head_limit` in assertions.
++Do not assume a universal 30,000-character output cap or shorten source to satisfy one. The qualified native echo/JSON replay preserves a full literal above 30,000 characters with both end-marker and Python length assertions; this does not prove another transport has no cap. Console-table display and provider/transport limits are separate; verify the exact output file and actual consumer, retaining failed full-output evidence.
+ 
+ **File not found errors:**
+ All `file://` paths resolve relative to `promptfooconfig.yaml` location.
+ 
+ **maxConcurrency ignored (shows "up to N at a time"):**
+-`maxConcurrency` must be under `commandLineOptions:`, not at the YAML top level. This is a common mistake.
++Check the installed schema and CLI override precedence. These examples place concurrency under `commandLineOptions:`; verify the observed concurrent count. Do not infer effective settings from a visually present key.
+ 
+ **LLM-as-judge returns 401 with relay API:**
+ Each `llm-rubric` assertion must have its own `provider` with `apiBaseUrl`. The main provider config is not inherited by grader assertions.
+@@ -325,10 +350,10 @@
+ 
+ ```bash
+ # Run preview mode
+-npx promptfoo@latest eval --config promptfooconfig-preview.yaml
+-```
+-
+-**Cost:** Free - no API tokens consumed.
++promptfoo eval --config promptfooconfig-preview.yaml
++```
++
++**Scope:** Echo rendering performs no model inference. Verify the exact echo provider and every assertion before calling the run model-free; an LLM grader, extension or file script can add effects even with echo.
+ 
+ ## Advanced Few-Shot Implementation
+ 
+@@ -340,15 +365,12 @@
+ [
+   {"role": "system", "content": "{{system_prompt}}"},
+ 
+-  // Few-shot Example 1
+   {"role": "user", "content": "Task: {{example_input_1}}"},
+   {"role": "assistant", "content": "{{example_output_1}}"},
+ 
+-  // Few-shot Example 2 (optional)
+   {"role": "user", "content": "Task: {{example_input_2}}"},
+   {"role": "assistant", "content": "{{example_output_2}}"},
+ 
+-  // Actual test
+   {"role": "user", "content": "Task: {{actual_input}}"}
+ ]
+ ```
+@@ -440,7 +462,7 @@
+ └── results/
+ ```
+ 
+-**See:** `./tiaogaoren/` (example project root) for full implementation.
++`tiaogaoren/` is the publisher's illustrative project, not a resource shipped in this Skill or a requirement to create that project. Apply this layout only inside a requested existing evaluation owner.
+ 
+ ## Resources
+ 
