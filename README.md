@@ -12,6 +12,8 @@ This Git repository keeps the complete source for selected Skills maintained or 
 | What is available to Codex now? | `codex debug prompt-input` and the actual installed Skill paths. |
 | Which installed Apps, CLIs and IDE agent profiles are covered? | [`Dated Agent coverage`](provenance/agents-installed-2026-09-30.md), then verify the named native consumer. |
 
+The aim is broad useful capability and reliable task throughput, not a smaller Skill count. Keep complete procedures, precise discovery descriptions and task-selected native tools; retire demonstrated duplicate or broken state, not useful capability merely because it has a footprint.
+
 A local file-creation record does not prove that its ideas or content were originally written here. A same-name search result is a lead, not proof that it is the package this workstation used. Keep the complete original, license, and any host-specific changes separate in the package's provenance.
 
 ## Use the tools already installed
@@ -54,6 +56,8 @@ Use the [current official-source decision evidence](/Users/yheng/.codex/visualiz
 A read-only agent sandbox may not constrain MCP server startup. In this installed Codex, `mcp_servers={}` merges rather than clears the native map; isolate a task with invocation-only per-server and plugin disable controls and verify startup output before claiming no network or writes. Check the target repository before and after a consumer test, use an isolated test root where possible, and remove only exact test-owned generated residue. Do not call a run side-effect-free merely because its answer made no edits.
 
 A short `SKILL.md` is a reason to inspect its source and task behavior, not a target length. Do not replace a full procedure with a summary to improve a static score. Do not install a same-name package until its actual ancestry, host fit, and task result are established.
+
+`find-skills` now retains the complete publisher-derived six-step discovery procedure and examples. Its [lineage](provenance/find-skills/lineage.json) separates the pinned original, current full source-mapped patch and historical compact rewrite. Native full reads and rollback are accepted; one source-comparison pressure pair had parity, not unique benefit. Other short entries are not assumed original or complete.
 
 ## Recovery and history
 

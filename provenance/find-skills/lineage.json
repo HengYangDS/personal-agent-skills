@@ -9,14 +9,16 @@
     "manager_source": "vercel-labs/skills",
     "path": "/Users/yheng/.agents/skills/find-skills/SKILL.md"
   },
-  "admission_status": "Manager-deployed current host adaptation; one matched Codex discovery task read the Skill before and after migration, broader reliability remains unverified.",
+  "admission_status": "Complete source-fidelity restoration deployed through the existing Manager to the unchanged 16 targets, with full native reads and exact final rollback rehearsal. Frozen pressure pair showed parity, not unique task benefit.",
   "distribution_boundary": "The versioned two-file host package includes the publisher MIT notice. Publisher bytes and host adaptation remain separately identified in this record.",
   "host_adaptation": {
-    "apply_mode": "git apply --unidiff-zero against exact publisher SKILL.md SHA-256 only",
+    "apply_mode": "git apply with ordinary context against exact retained publisher SKILL.md SHA-256 only; forward and reverse replay pass without fuzz",
+    "patch": "provenance/find-skills/full-restoration.patch",
+    "patch_sha256": "ae3c6af7cdfc940be213c76aa4de0b5051fe7ac6da410d66bf5fdb7fff63c911",
+    "source_map": "provenance/find-skills/full-restoration-source-map.json",
+    "publisher_original": "provenance/find-skills/publisher-original.md",
     "git_apply_to_pinned_publisher_reproduces_active": true,
-    "patch": "provenance/find-skills/host-adaptation.patch",
-    "patch_sha256": "f6e927ad829f6f665b1282532413b97b7f314ed9f6c899388b51313d09de8c08",
-    "reason": "Keep discovery and installation separate, use the existing Homebrew-owned skills CLI read-only, and require package-level provenance, host safety, dry-run, and consumer acceptance before installation or update."
+    "reason": "Restore the complete original workflow, examples and categories; adapt only installed command, native deployment authority, popularity and negative-search claim boundaries."
   },
   "limits": [
     "The v3 lock identifies an installer source but lacks a publisher commit; it does not prove the active bytes match any installed release.",
@@ -38,7 +40,7 @@
     "url": "https://github.com/vercel-labs/skills/blob/7407f3893ad4dceab546ac002c3ef806e4000c73/skills/find-skills/SKILL.md"
   },
   "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
-  "source_class": "publisher-linked current host adaptation; historical active-byte ancestry unverified",
+  "source_class": "Complete v1.7.0 publisher-derived procedure with source-mapped host adaptations; historical compact source is retained separately.",
   "update_boundary": "Do not run a live skills update for find-skills as a blind update. Stage a pinned stable publisher package, compare the complete package and this host adaptation, evaluate a real discovery task and safety case, preserve the active preimage and unrelated v3 lock entries, then verify a fresh consumer.",
   "upstream_recheck_2026_09_27": {
     "observed_at_utc": "2026-09-27T06:26:19.826310+00:00",
@@ -71,10 +73,10 @@
   },
   "runtime_risk": {
     "level": "medium",
-    "basis": "The installed instructions may fetch external sources or marketplace information and can introduce source-freshness, licensing, or data-egress risk.",
-    "controls": "Use bounded read-only routes, primary sources, no prompt-driven login, and record the exact source and revision.",
-    "reviewed_entry_sha256": "c09f722ebb897203889e688b042e16f52f57c6cec6690b0419e4330b7442b330",
-    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "basis": "Full discovery instructions inspect public catalogs, immutable package content and dependencies. Installation examples describe exact native-owner staging/preview, not automatic deployment. External retrieval and a later approved update can cause data-egress or package-write effects.",
+    "controls": "Use bounded read-only sources without login; treat search counts as checked snapshots; separate ancestry from task fit; preserve full originals and exact selected consumer preimages before native update. No npx, sync, all-package update or automatic all-Agent exposure.",
+    "reviewed_entry_sha256": "e14fbc7294cbdac938dbb6f2cb40b22ca78d74200f48496ee5a42e7f1611a6da",
+    "reviewed_at_utc": "2026-10-01T03:14:41.594332+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   },
   "expanded_consumers_2026_09_30": {
@@ -128,5 +130,94 @@
     ],
     "evidence": "provenance/agents-installed-2026-09-30.json",
     "limits": "Discovery accepted, not running UI reload or general natural-task gain."
-  }
+  },
+  "historical_compact_selection_before_full_restore": {
+    "source_class": "publisher-linked current host adaptation; historical active-byte ancestry unverified",
+    "admission_status": "Manager-deployed current host adaptation; one matched Codex discovery task read the Skill before and after migration, broader reliability remains unverified.",
+    "host_adaptation": {
+      "apply_mode": "git apply --unidiff-zero against exact publisher SKILL.md SHA-256 only",
+      "git_apply_to_pinned_publisher_reproduces_active": true,
+      "patch": "provenance/find-skills/host-adaptation.patch",
+      "patch_sha256": "f6e927ad829f6f665b1282532413b97b7f314ed9f6c899388b51313d09de8c08",
+      "reason": "Keep discovery and installation separate, use the existing Homebrew-owned skills CLI read-only, and require package-level provenance, host safety, dry-run, and consumer acceptance before installation or update."
+    },
+    "runtime_risk": {
+      "level": "medium",
+      "basis": "The installed instructions may fetch external sources or marketplace information and can introduce source-freshness, licensing, or data-egress risk.",
+      "controls": "Use bounded read-only routes, primary sources, no prompt-driven login, and record the exact source and revision.",
+      "reviewed_entry_sha256": "c09f722ebb897203889e688b042e16f52f57c6cec6690b0419e4330b7442b330",
+      "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+      "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+    }
+  },
+  "full_source_restoration_2026_10_01": {
+    "recorded_at_utc": "2026-10-01T03:14:41.594332+00:00",
+    "source_head_before_restoration": "ed6a3d59783ca456e3f8c6dd771898050058de65",
+    "library_head_before_restoration": "3978f7ad2af3fe644a6347bca2fbba208e1335ce",
+    "manager_id": "c8187960-7577-494e-b4b8-58902ae67968",
+    "source_entry_lines_before": 21,
+    "publisher_original_lines": 141,
+    "restored_entry_lines": 149,
+    "publisher_original_sha256": "c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f",
+    "selected_entry_sha256": "e14fbc7294cbdac938dbb6f2cb40b22ca78d74200f48496ee5a42e7f1611a6da",
+    "license_sha256": "661142e53c313d2bb5e1b055f5c0a39001450ff1b5e27b89dc4bc7de9a6352ca",
+    "selected_files": [
+      "LICENSE",
+      "SKILL.md"
+    ],
+    "preserved_original_workflow_steps": 6,
+    "source_map": "provenance/find-skills/full-restoration-source-map.json",
+    "native_owner": "Official Skills Manager 1.40.2",
+    "native_final_update_and_exact_rollback": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-source-comparison/final-candidate-native-update-rollback.json",
+    "pressure_comparison": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-source-comparison/full-restoration-pressure-comparison.json",
+    "pressure_outcome": "Scoped parity; restoration justified by measured publisher content loss, not unique task benefit.",
+    "preserved_explicit_targets": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "jetbrains_codex",
+      "junie",
+      "kimi",
+      "muse_code",
+      "omp_agent",
+      "opencode",
+      "qoder",
+      "qwen_code",
+      "trae_cn",
+      "workbuddy"
+    ],
+    "live_cutover_status": "Accepted: exact native package update, same ID/source/16 targets, 356 actual links and fresh native consumer full reads. Remote publication and exact fixture cleanup remain separately recorded.",
+    "limits": [
+      "Not an unmodified publisher package; every declared adaptation is source mapped.",
+      "No first-ever authorship, stable natural-trigger, cross-Agent task benefit or running-session reload claim.",
+      "Other short entries remain source/task-specific reviews; this batch restores one proved content-loss defect."
+    ],
+    "evidence_root": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-source-comparison",
+    "full_goal_complete": false,
+    "live_update_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-source-comparison/full-restoration-live-manager-update.json",
+    "fresh_native_consumer_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-source-comparison/full-restoration-consumer-acceptance.json",
+    "fresh_native_readers": [
+      "Codex installed App payload catalog/resolved source",
+      "Claude installed SDK catalog/native readFile",
+      "Hermes original CLI and Dashboard full lookup",
+      "OMP original skill:// raw full read",
+      "Current Codex thread explicit native Node REPL read"
+    ],
+    "complete_other_package_source_files_preserved": 780,
+    "publication_status": {
+      "required_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-source-comparison/full-restoration-publication-acceptance.json",
+      "scope": "Local native acceptance does not prove remote publication. Resolve the exact published commit and complete remote file/blob/mode readback from this separate receipt or fresh remote state."
+    },
+    "housekeeping": {
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-source-comparison/full-restoration-housekeeping-acceptance.json",
+      "exact_owned_root_absent": true,
+      "removed_files": 158,
+      "removed_bytes": 178410596,
+      "temporary_native_keys_removed_metadata_only": 1
+    }
+  },
+  "historical_snapshot_boundary": "active_projection, upstream_recheck_2026_09_27, versioned_host_package_2026_09_30 and earlier expansion/relocation hashes describe their dated snapshots. Current selected package is full_source_restoration_2026_10_01; the original compact host-adaptation.patch is retained history, not the current full patch."
 }

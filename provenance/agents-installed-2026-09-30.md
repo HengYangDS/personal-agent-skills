@@ -361,6 +361,22 @@ The complete temporary official archive/source and six profiles are removed afte
 - [Exact official release/tag identity](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/hermes-original-stable-replacement-poc/official-release-and-native-source-verification.json)
 - [Complete temporary-source housekeeping](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/hermes-original-stable-replacement-poc/housekeeping-acceptance.json)
 
+## Complete Find Skills source restoration
+
+The selected `find-skills` was a 21-line rewrite of the complete official v1.7.0 procedure (141 lines, commit `7407f3893ad4dceab546ac002c3ef806e4000c73`). It is now a 149-line, source-mapped complete procedure: original six-step workflow, categories, examples and no-result/search strategies are retained. Only installed command, native package-owner, popularity and search-coverage boundaries are adapted. The publisher original, MIT notice and new forward/reverse patch are retained separately; the historical compact patch is not overwritten.
+
+Official Manager 1.40.2 updated the one existing package ID with all 16 targets unchanged. All 98 Manager records, 356 actual links and other 780 tracked package files/modes are preserved. Fresh original Codex catalog, Claude SDK catalog/full native read, Hermes CLI/Dashboard lookups and OMP `skill://` raw read see the full 8,071-byte entry. Current Codex thread explicitly reads the same complete bytes through its native tool. Final native update/rollback passed in the owned isolated Manager.
+
+The exact owned fixture was removed after full manifests and holder checks: 158 regular files / 178,410,596 bytes, four links without following targets, and one temporary native encryption key without reading or hashing its value. Complete originals, both pressure reports, raw failed/native outputs and rollback evidence remain.
+
+A frozen two-sample independent source-comparison task used the short and full entries. Both considered all 20 results, read complete supplied publisher packages and retained the current Dependency Guard because neither candidate establishes ancestry. This is parity, not unique task benefit, natural triggering or running-App acceptance. The restoration is justified by measured publisher-content loss independently. The short-entry count is now 54; those entries remain source/task-specific reviews, not a blanket originality claim.
+
+The first Codex reader failed on a caller-only invalid plugin override; removing that override passed without live config changes. The first Claude full-file control read returned null; its documented exact-package working-directory envelope then returned all bytes under unchanged `dontAsk` and OS network/outside-write denial. Both failures remain evidence, not package/auth diagnoses or permission bypasses.
+
+- [Full native package update and preservation](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-source-comparison/full-restoration-live-manager-update.json)
+- [Fresh exact native consumer reads](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-source-comparison/full-restoration-consumer-acceptance.json)
+- [Frozen source-comparison pressure parity](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-source-comparison/full-restoration-pressure-comparison.json)
+
 ## Evidence
 
 - [Official Codex 0.159.3 archive/signature preflight and explicit upgrade hold](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/codex-native-pre-main-diagnosis/official-stable-package-PoC-verdict.json)
