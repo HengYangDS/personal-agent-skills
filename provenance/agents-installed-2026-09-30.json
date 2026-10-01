@@ -1,12 +1,12 @@
 {
-  "observed_at_utc": "2026-09-30T21:04:55.630739+00:00",
+  "observed_at_utc": "2026-10-01T04:48:34Z",
   "facts": {
-    "manager_packages": 98,
+    "manager_packages": 106,
     "source_types": {
-      "local": 82,
-      "git": 16
+      "local": 86,
+      "git": 20
     },
-    "explicit_deployments": 356,
+    "explicit_deployments": 379,
     "explicit_agent_keys": [
       "claude_code",
       "codex",
@@ -37,30 +37,30 @@
       "Three new GitLab native exports use existing official Manager, not global symlink links."
     ],
     "explicit_counts": {
-      "claude_code": 79,
-      "codex": 93,
+      "claude_code": 87,
+      "codex": 100,
+      "hermes": 86,
       "cursor": 10,
       "gemini_cli": 10,
       "github_copilot": 10,
-      "hermes": 78,
+      "kimi": 10,
+      "opencode": 10,
       "jetbrains_codex": 7,
       "junie": 7,
-      "kimi": 10,
       "muse_code": 7,
       "omp_agent": 7,
-      "opencode": 10,
       "qoder": 7,
       "qwen_code": 7,
       "trae_cn": 7,
       "workbuddy": 7
     },
-    "count_boundary": "98 central complete packages and 356 unique explicit Manager links across 16 native target keys. Consumer rows reference existing keys/reader roots; they have no additive link count. Native exports and unique Hindsight projections remain separate.",
+    "count_boundary": "106 central maintained packages and 379 unique explicit Manager links across 16 native target keys. Actual native content/read/trigger/task claims are separate. Native exports and unique Hindsight/Mem0 projections remain separately classified.",
     "native_manager_detection_entries": 56,
     "native_gitlab_export_packages": 3,
     "native_export_files": 12,
     "additional_unique_hindsight_projections": 4,
     "codex_physical_user_packages": 0,
-    "source_type_boundary": "82 local-source records include official npm-source Hindsight and captured/adapted versioned packages; local installation type does not establish original authorship.",
+    "source_type_boundary": "86 native local-source rows include one official npm package plus publisher-derived versioned/adapted sources; local type is installation ownership, not independent authorship.",
     "consumer_classification_rows": 76,
     "consumer_count_boundary": "76 exact/native/classification rows include App/CLI/SDK/IDE, engines/helpers/packs, utilities, disabled/unconfigured profiles, caches and guests; not independent installed or task-accepted Agent count.",
     "consumer_deployment_reference_boundary": "manager_target_refs identifies the existing deployment key/root, not a unique per-consumer deployment. native_reader_reference describes inherited or isolated discovery. facts.explicit_counts plus native Manager deployed_to and exact links remain the unique deployment accounting.",
@@ -69,34 +69,39 @@
     "native_muse_catalog_bundled_packages": 22,
     "central_file_count_boundary": {
       "physical_regular_files": 1182,
-      "tracked_package_source_files": 781,
+      "tracked_package_source_files": 1052,
       "generated_regular_cache_files": 401,
       "active_swift_build_cache_files": 398,
       "existing_python_bytecode_files": 3,
       "generated_directory_symlinks": 1,
-      "interpretation": "Physical regular files include generated build/cache material. Complete source fidelity is the tracked package tree; current native cache is retained separately after exact original clean/rebuild.",
-      "current_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-cache-final-central-parity-20261001.json",
+      "interpretation": "1052 maintained source files = previous781 plus271 complete selected new package files. Native build/bytecode cache counts are previous observations, not a current all-files audit.",
+      "current_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/closeout-full-package-and-link-verification.json",
       "previous_snapshot": {
         "physical_regular_files": 1301,
         "tracked_package_source_files": 781,
         "generated_regular_cache_files": 520,
         "current_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/native-live-platform-final-central-preservation-20261001.json",
         "scope": "Before current-root native Swift build-cache maintenance."
-      }
+      },
+      "physical_regular_files_current": "Not recounted in this batch; retain earlier physical/cache facts as historical"
     },
-    "source_content_boundary": "The 781 tracked package source files/modes are currently inventoried. All 55 short entries were inspected against selected captures; one proven find-skills publisher content-loss defect is now restored. Other 54 short entries are not thereby proved complete, original or task-admitted.",
-    "current_short_maintenance_entry_count": 54
+    "source_content_boundary": "All previous781 plus new271 maintained package file sources/modes accounted. One proven find-skills source-loss defect is restored;54 short entries remain source-specific unresolved reviews, not blanket original/complete claims.",
+    "current_short_maintenance_entry_count": 54,
+    "codex_immediate_user_entries": 101,
+    "codex_foreign_native_mem0_packages": 1,
+    "codex_selected_manager_packages": 100
   },
   "consumer_inventory": [
     {
       "consumer": "Codex Desktop packaged runtime",
       "installation": "Homebrew ChatGPT/Codex App 26.928.21956; exact App-packaged Codex 0.159.2 executable, distinct from standalone CLI",
       "root": "~/.codex/skills",
-      "acceptance": "93 central user links resolve; no physical user package. Exact App packaged native catalog reads 177 entries, no errors/warnings. One fresh explicit OCR delegate same-input matched task read the full 8,239-byte central entry, ran native preview/rules and found all 3 defects with no file/mode/set changes; direct baseline also found all 3. No unique quality/speed or normal natural-router/visible-session reload claim. A later current Codex Desktop thread explicitly read the full 3,656-byte mermaid-design-review entry through its declared native Node REPL, rendered an existing historical 10-node/12-edge proposal with official Mermaid CLI 12.0.0, inspected every PNG revision and corrected layout without changing source relationships. Exact native rendered edge-label tuples match; scoped 1440px illustration fidelity/readability passed. Default ELK/no-op, failed portrait and corrected compact Dagre results are retained. This is current-thread native task evidence, not spontaneous triggering, a matched Skill benefit, autonomous publication-grade reliability, UI automation or all-App acceptance. Native Codex UI control was safety-denied and not bypassed; exact owned browser fixture was removed.",
+      "acceptance": "100 central managed user links now resolve; zero physical user copies. One foreign native local-mem0-memory link is preserved. Current no-plugin original App catalog has106 entries:100 managed+one foreign user+five system; prior177-entry plugin-rich catalog is historical, not current same-scope count. Full new Humanizer appears as humanizer:humanizer by preserved publisher metadata. One fresh explicit OCR delegate same-input matched task read the full 8,239-byte central entry, ran native preview/rules and found all 3 defects with no file/mode/set changes; direct baseline also found all 3. No unique quality/speed or normal natural-router/visible-session reload claim. A later current Codex Desktop thread explicitly read the full 3,656-byte mermaid-design-review entry through its declared native Node REPL, rendered an existing historical 10-node/12-edge proposal with official Mermaid CLI 12.0.0, inspected every PNG revision and corrected layout without changing source relationships. Exact native rendered edge-label tuples match; scoped 1440px illustration fidelity/readability passed. Default ELK/no-op, failed portrait and corrected compact Dagre results are retained. This is current-thread native task evidence, not spontaneous triggering, a matched Skill benefit, autonomous publication-grade reliability, UI automation or all-App acceptance. Native Codex UI control was safety-denied and not bypassed; exact owned browser fixture was removed.",
       "manager_target_refs": [
         "codex"
       ],
-      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts.",
+      "bilingual_media_current_reader_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/closeout-Codex-current-native-catalog.json"
     },
     {
       "consumer": "Codex standalone CLI",
@@ -113,17 +118,18 @@
       "consumer": "Claude Code CLI",
       "installation": "Homebrew claude-code@latest 2.1.285",
       "root": "~/.claude/skills",
-      "acceptance": "Prior native listing; current authenticated task held, no repeated login or quota probes.",
+      "acceptance": "87 explicit full central links resolve; fresh original installed Claude SDK catalog/full-read proves all eight new complete entries (133 commands). CLI authenticated model/task remains held; no password/login/quota retry, live UI or reliable natural-trigger claim.",
       "manager_target_refs": [
         "claude_code"
       ],
-      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts."
+      "projection_boundary": "References to existing native deployment keys only. Several exact consumers may share one key/root; never add these consumer references as physical link counts.",
+      "bilingual_media_current_reader_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/closeout-Claude-complete-native-read.stdout.txt"
     },
     {
       "consumer": "Hermes CLI",
       "installation": "Existing native shim ~/.local/bin/hermes; official v0.21.5 stable base f97608f178d1 plus three inherited local CLI commits at be9a74daeba7; not an unmodified official runtime",
       "root": "~/.hermes/skills plus native hub/bundled roots",
-      "acceptance": "Fresh exact live native index and Dashboard lookup read all 78 selected central complete entries; 139 previously enabled names are unchanged. Native config repair fixes the Dashboard link-walk failure without vendor code, model, credential or deployment edits. Earlier receipts keep their original scope. A later exact native same-model audit in two owned profiles completed correctly in both arms (55.739 s/18 calls baseline; 57.569 s/17 calls candidate). The candidate index exposed three complete existing central packages but no full entry was naturally read; no unique benefit, reliable triggering, running Desktop/ACP or memory-provider acceptance is inferred. Exact own-session exports and cleanup are retained. All 51 native physical packages now match official immutable Hermes distribution package trees, not local-original guesses. Four packages had 17 supporting-file formatting/spelling changes; complete originals restored through the installed native helper with rollback and 109 matched deterministic tests. Package-specific re-review corrects the earlier root-LICENSE-only hold: both historical development entries explicitly declare MIT and Superpowers ancestry; both historical project metadata snapshots declare MIT. Minecraft now uses the exact official stable optional package, with unchanged complete procedure body and publisher MIT/platform metadata; all 139 names and other package/central selections remain unchanged. Derived-copy notice compliance, newer Subagent behavior and legacy-plan replacement still require their own acceptance. Three inherited local CLI fixes are classified separately from official Skill identity; no runtime source or model change. A separate actual Publisher onboarding-glossary pair passed eight frozen semantic checks in both arms (36.500 s/8 calls baseline; 37.095 s/8 calls candidate). Both read all six full source snapshots; the candidate domain-modeling name was visible but its complete entry was not read. No attributable benefit or reliable triggering follows. Exact own sessions and fixture are removed; durable results retained.",
+      "acceptance": "86 explicit full central links and88 native external directories now resolve; fresh original CLI and Dashboard lookup read all eight additions. Native catalog147 enabled names=previous139 plus eight; previous51 official physical-package fidelity and historical task comparisons are preserved. Native config repair fixes the Dashboard link-walk failure without vendor code, model, credential or deployment edits. Earlier receipts keep their original scope. A later exact native same-model audit in two owned profiles completed correctly in both arms (55.739 s/18 calls baseline; 57.569 s/17 calls candidate). The candidate index exposed three complete existing central packages but no full entry was naturally read; no unique benefit, reliable triggering, running Desktop/ACP or memory-provider acceptance is inferred. Exact own-session exports and cleanup are retained. All 51 native physical packages now match official immutable Hermes distribution package trees, not local-original guesses. Four packages had 17 supporting-file formatting/spelling changes; complete originals restored through the installed native helper with rollback and 109 matched deterministic tests. Package-specific re-review corrects the earlier root-LICENSE-only hold: both historical development entries explicitly declare MIT and Superpowers ancestry; both historical project metadata snapshots declare MIT. Minecraft now uses the exact official stable optional package, with unchanged complete procedure body and publisher MIT/platform metadata; all 139 names and other package/central selections remain unchanged. Derived-copy notice compliance, newer Subagent behavior and legacy-plan replacement still require their own acceptance. Three inherited local CLI fixes are classified separately from official Skill identity; no runtime source or model change. A separate actual Publisher onboarding-glossary pair passed eight frozen semantic checks in both arms (36.500 s/8 calls baseline; 37.095 s/8 calls candidate). Both read all six full source snapshots; the candidate domain-modeling name was visible but its complete entry was not read. No attributable benefit or reliable triggering follows. Exact own sessions and fixture are removed; durable results retained.",
       "manager_target_refs": [
         "hermes"
       ],
@@ -140,7 +146,8 @@
         "replacement_hold": true,
         "native_configuration_or_source_unchanged": true,
         "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/hermes-original-stable-replacement-poc/official-stable-replacement-decision.json"
-      }
+      },
+      "bilingual_media_current_reader_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/closeout-Hermes-actual-full-read.json"
     },
     {
       "consumer": "OpenCode CLI",
@@ -364,8 +371,8 @@
     {
       "consumer": "Hermes Desktop",
       "installation": "Installed runtime App 0.17.6; Homebrew cask labels a different Hermes-Setup bootstrap package, not the runtime version.",
-      "root": "Native local connection resolves ~/.hermes/hermes-agent; ~/.hermes/skills plus exactly the 78 selected canonical package directories in native skills.external_dirs. Original disabled selection unchanged.",
-      "acceptance": "Actual original GET /api/skills and /api/skills/content handlers reproduced the fault: 78 selected symlinked entries were indexed, but none could be opened. Native configuration repaired all 78 full-content reads. Current Dashboard catalog retains exactly 139 enabled entries; 78 exact selected native references restore content without exposing unselected packages or adding disabled choices. Native comment/mode and unrelated config parity plus isolated rollback passed. Exact live lookup helpers and credential-free original API handlers passed; App was not launched. Running UI/authentication, hot reload, memory wiring and model tasks remain unverified. The same native physical package source/fidelity correction applies; no Desktop application launch or hot reload is claimed.",
+      "root": "Native local connection resolves ~/.hermes/hermes-agent; ~/.hermes/skills plus86 exact selected canonical package references and two preserved native roots in skills.external_dirs. Original disabled selection unchanged.",
+      "acceptance": "Current full8-package delta read passes exact original CLI/Dashboard lookup;147 native enabled entries preserve139 old plus eight additions. Canonical86+two native roots, comments/unrelated native settings/mode and isolated exact rollback accepted. Prior original GET-handler tests cover78-package base, not a fresh all86 GET/UI test. App not launched or foregrounded; live UI/hot reload/model/memory remains unverified.",
       "manager_target_refs": [],
       "native_reader_reference": {
         "existing_manager_target_key": "hermes",
@@ -439,7 +446,7 @@
       "manager_target_refs": []
     },
     {
-      "consumer": "Gemini/Kimi/Qianwen/\u6587\u5fc3/\u667a\u8c31 chat Apps and third-party Codex Xcode App",
+      "consumer": "Gemini/Kimi/Qianwen/文心/智谱 chat Apps and third-party Codex Xcode App",
       "installation": "Actual App packages enumerated",
       "root": "No confirmed shared local Agent Skills contract",
       "acceptance": "Separate app identities; not equivalent to same-name CLIs or OpenAI Codex. No invented folder writes.",
@@ -513,7 +520,7 @@
       "consumer": "PyCharm CC GUI Claude runtime",
       "installation": "CC GUI 0.5.5-fix1; optional official Claude Agent SDK upgraded 0.3.197 -> 0.3.285",
       "root": "Native bridge ~/.codemoss/dependencies/claude-sdk; normal user/project/local Skill roots",
-      "acceptance": "Actual original Java scanner reads 79 full central Claude user packages. Native upgraded SDK/control API through unmodified bridge retains all 79; no user/model turn, no account fields. Original SDK complete preimage and exact rollback retained; upstream builtin review command change disclosed.",
+      "acceptance": "Actual original Java scanner reads 79 full central Claude user packages. Native upgraded SDK/control API through unmodified bridge retains all 79; no user/model turn, no account fields. Original SDK complete preimage and exact rollback retained; upstream builtin review command change disclosed. Current fresh unchanged SDK full-read tests all eight newly selected entries;87 explicit Claude root links, not a new CC GUI deployment. Java scanner itself was not rerun in this delta.",
       "manager_target_refs": [],
       "native_reader_reference": {
         "existing_manager_target_key": "claude_code",
@@ -937,7 +944,10 @@
     "OMP-native-complete-package-file-callability": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/omp-native-complete-skill-read/native-complete-package-read-acceptance.json",
     "OMP-native-explicit-file-housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/omp-native-complete-skill-read/housekeeping-acceptance.json",
     "official-codex-0_159_3-isolated-stable-preflight": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/codex-native-pre-main-diagnosis/official-stable-package-PoC-verdict.json",
-    "codex-stable-candidate-preflight-housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/codex-native-pre-main-diagnosis/housekeeping-acceptance.json"
+    "codex-stable-candidate-preflight-housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/codex-native-pre-main-diagnosis/housekeeping-acceptance.json",
+    "bilingual-writing-media-full-native-read": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/closeout-full-package-and-link-verification.json",
+    "bilingual-writing-media-actual-outputs": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/actual-writing-presentation-PDF-video-task-acceptance.json",
+    "Cisco-native-static-scanner-registry-owner": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/cisco-native-static-scan-poc/native-registry-rebind-acceptance.json"
   },
   "limits": [
     "No claim that all installed agents are task-accepted.",
@@ -982,10 +992,13 @@
     "Skills-only native OpenCode permission and Hermes canonical/native-extra reference recovery now pass original isolated merge/readback/rollback. Full Agent settings, credentials/hooks, running Apps, model benefit and cross-host/offsite recovery remain separate.",
     "OMP now has original local-model route/read execution but no accepted bounded Publisher handoff completion or candidate comparison; task aborted at 180 seconds and the batch is closed. Its live selected model/account and Qwen inspected native auth route remain unconfigured; no login or host configuration was invented.",
     "Current Hermes original stable replacement now has six exact native cwd comparison cases: removing inherited CLI fixes regresses explicit and symlink --in under existing terminal.cwd; Gateway remains correct. Latest official stable is the same base; retain classified working runtime, no parallel older Homebrew install or new source patch.",
-    "find-skills complete six-step publisher workflow is now restored via a declared source-mapped adaptation and fresh native readers. Equal scoped pressure decisions do not establish natural triggering or unique comparative benefit; other short entries remain source/task-specific reviews."
+    "find-skills complete six-step publisher workflow is now restored via a declared source-mapped adaptation and fresh native readers. Equal scoped pressure decisions do not establish natural triggering or unique comparative benefit; other short entries remain source/task-specific reviews.",
+    "No reliable spontaneous triggering or blind matched-model new-package benefit measured.",
+    "Existing active App/IDE sessions are not proved reloaded.",
+    "Full106-package clone/rebind/target recovery has not been replayed; prior98-package recovery remains historical and this8-package/23-link isolation covers delta only."
   ],
   "next_actions": [
-    "Continue complete-source recovery for the remaining source-specific short entries and actual native trigger/task acceptance; use existing Promptfoo where its exact provider is qualified. Do not reopen closed inference budgets or create another manager.",
+    "Finish the remaining 54 source-specific short entries and exact useful native task/trigger acceptance. Use the modern portfolio for bounded task-selected trials, not bulk installation. New bilingual/media packages are scoped source/read/render accepted; the Promptfoo baseline budget is closed with no valid candidate comparison.",
     "Prioritize exact running native App/IDE tasks with an existing quiet authorized interface. Reuse prior auth/quota holds; do not retry unchanged failures or create fallbacks.",
     "For Orca, resolve a genuinely configured account/workspace/runtime home before any App task or deployment. The absent native state home is not fixed by copying Skills.",
     "Keep Homebrew/Multica task acceptance held on the historical exact 0.159.2 pre-main failure. The new upstream 0.159.3 stable archive is verified but its candidate helper fails the current native notarized requirement; Homebrew still offers 0.159.2. Revisit only after an official qualified cask/signature change or a supported native launch repair; no identical-byte reinstall, quarantine removal, App payload replacement, auth/model retry or workaround daemon. Continue independent acceptance.",
@@ -5098,7 +5111,7 @@
         "provider": "hermes",
         "status": "online",
         "runtime_mode": "local",
-        "version": "Hermes Agent v0.21.5 (2026.9.24) \u00b7 upstream 23de088b \u00b7 local be9a74da (+4 carried commits)"
+        "version": "Hermes Agent v0.21.5 (2026.9.24) · upstream 23de088b · local be9a74da (+4 carried commits)"
       },
       {
         "id": "f7300784-6945-4982-a530-f3308bfcc19e",
@@ -7448,7 +7461,7 @@
   },
   "codex_desktop_mermaid_task_2026_10_01": {
     "observed_at_utc": "2026-10-01T00:56:14.489639+00:00",
-    "consumer": "Current Codex Desktop thread [\u4e13\u9898] SKILLS",
+    "consumer": "Current Codex Desktop thread [专题] SKILLS",
     "thread_id": "019f746f-26be-7f11-965a-4f75e4a8e257",
     "native_active_turn_id": "01a0f4e8-0121-7fe1-9e1a-d00d2da2de37",
     "scope": "Explicit current-thread complete Skill read, local native render, actual PNG inspection and bounded visual repair of one historical proposed workflow. Not UI automation, natural triggering, A/B Skill benefit or all-App acceptance.",
@@ -7930,5 +7943,321 @@
       "scope": "Exact source/library remote heads and full file/blob/mode acceptance are separate from local package and reader results."
     },
     "full_goal_complete": false
+  },
+  "bilingual_writing_media_capabilities_2026_10_01": {
+    "observed_at_utc": "2026-10-01T04:48:34Z",
+    "packages": [
+      {
+        "id": "b0c2af1d-a465-42e4-bb07-cce0e36918cf",
+        "name": "humanizer",
+        "source_type": "git",
+        "deployed_to": [
+          "claude_code",
+          "codex",
+          "hermes"
+        ]
+      },
+      {
+        "id": "42d9097e-5b76-437f-87a8-b053c015151d",
+        "name": "writing-clearly-and-concisely",
+        "source_type": "local",
+        "deployed_to": [
+          "claude_code",
+          "codex",
+          "hermes"
+        ]
+      },
+      {
+        "id": "87d90248-27c8-49d6-aee3-0077a4cca924",
+        "name": "internal-comms",
+        "source_type": "git",
+        "deployed_to": [
+          "claude_code",
+          "codex",
+          "hermes"
+        ]
+      },
+      {
+        "id": "3a7a90ae-eefe-4818-9127-d3d3c3750461",
+        "name": "theme-factory",
+        "source_type": "git",
+        "deployed_to": [
+          "claude_code",
+          "codex",
+          "hermes"
+        ]
+      },
+      {
+        "id": "153a9309-4937-4884-8eba-80258d63a4a8",
+        "name": "canvas-design",
+        "source_type": "local",
+        "deployed_to": [
+          "claude_code",
+          "codex",
+          "hermes"
+        ]
+      },
+      {
+        "id": "d4cdf3b1-16e8-41b5-aa98-1271b9a28b6b",
+        "name": "pptx-generator",
+        "source_type": "local",
+        "deployed_to": [
+          "claude_code",
+          "codex",
+          "hermes"
+        ]
+      },
+      {
+        "id": "cada786b-f74d-4764-abeb-1039e8466121",
+        "name": "pdf",
+        "source_type": "git",
+        "deployed_to": [
+          "claude_code",
+          "hermes"
+        ]
+      },
+      {
+        "id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
+        "name": "remotion-best-practices",
+        "source_type": "local",
+        "deployed_to": [
+          "claude_code",
+          "codex",
+          "hermes"
+        ]
+      }
+    ],
+    "source_revisions": {
+      "humanizer": {
+        "id": "b0c2af1d-a465-42e4-bb07-cce0e36918cf",
+        "name": "humanizer",
+        "source_type": "git",
+        "source_ref": "https://github.com/blader/humanizer.git",
+        "source_ref_resolved": "https://github.com/blader/humanizer.git",
+        "source_subpath": null,
+        "source_branch": "v3.1.0",
+        "source_revision": "225a6f39ac85f76ee48dbad772ea4abe4ed6c9d8"
+      },
+      "writing-clearly-and-concisely": {
+        "id": "42d9097e-5b76-437f-87a8-b053c015151d",
+        "name": "writing-clearly-and-concisely",
+        "source_type": "local",
+        "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/writing-clearly-and-concisely",
+        "source_ref_resolved": null,
+        "source_subpath": null,
+        "source_branch": null,
+        "source_revision": null
+      },
+      "internal-comms": {
+        "id": "87d90248-27c8-49d6-aee3-0077a4cca924",
+        "name": "internal-comms",
+        "source_type": "git",
+        "source_ref": "https://github.com/anthropics/skills.git",
+        "source_ref_resolved": "https://github.com/anthropics/skills.git",
+        "source_subpath": "skills/internal-comms",
+        "source_branch": "main",
+        "source_revision": "8a1541c4a3ffa5a20a5a91de0dcf3f0bab1d1ef4"
+      },
+      "theme-factory": {
+        "id": "3a7a90ae-eefe-4818-9127-d3d3c3750461",
+        "name": "theme-factory",
+        "source_type": "git",
+        "source_ref": "https://github.com/anthropics/skills.git",
+        "source_ref_resolved": "https://github.com/anthropics/skills.git",
+        "source_subpath": "skills/theme-factory",
+        "source_branch": "main",
+        "source_revision": "8a1541c4a3ffa5a20a5a91de0dcf3f0bab1d1ef4"
+      },
+      "canvas-design": {
+        "id": "153a9309-4937-4884-8eba-80258d63a4a8",
+        "name": "canvas-design",
+        "source_type": "local",
+        "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/canvas-design",
+        "source_ref_resolved": null,
+        "source_subpath": null,
+        "source_branch": null,
+        "source_revision": null
+      },
+      "pptx-generator": {
+        "id": "d4cdf3b1-16e8-41b5-aa98-1271b9a28b6b",
+        "name": "pptx-generator",
+        "source_type": "local",
+        "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/pptx-generator",
+        "source_ref_resolved": null,
+        "source_subpath": null,
+        "source_branch": null,
+        "source_revision": null
+      },
+      "pdf": {
+        "id": "cada786b-f74d-4764-abeb-1039e8466121",
+        "name": "pdf",
+        "source_type": "git",
+        "source_ref": "https://github.com/openai/skills.git",
+        "source_ref_resolved": "https://github.com/openai/skills.git",
+        "source_subpath": "skills/.curated/pdf",
+        "source_branch": "main",
+        "source_revision": "49f948faa9258a0c61caceaf225e179651397431"
+      },
+      "remotion-best-practices": {
+        "id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
+        "name": "remotion-best-practices",
+        "source_type": "local",
+        "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/remotion-best-practices",
+        "source_ref_resolved": null,
+        "source_subpath": null,
+        "source_branch": null,
+        "source_revision": null
+      }
+    },
+    "source_original_files": 267,
+    "selected_package_files": 271,
+    "entry_full_fidelity": true,
+    "native_reader": "Fresh original Claude SDK complete eight entry reads, Hermes CLI/Dashboard complete eight entry reads, App-packaged Codex native catalog classification; no model turn.",
+    "Codex_catalog": {
+      "selected_Manager_packages": 100,
+      "native_foreign_Mem0_entry": 1,
+      "user_entries": 101,
+      "native_system_entries": 5,
+      "total_no_plugin_isolated_catalog": 106,
+      "humanizer_native_name": "humanizer:humanizer",
+      "publisher_plugin_metadata_preserved": true
+    },
+    "Hermes": {
+      "central_references": 86,
+      "external_dirs": 88,
+      "enabled_entries": 147,
+      "previous_central_references": 78,
+      "previous_enabled_entries": 139,
+      "preserved_native_extra_roots": [
+        "~/.agents/skills",
+        "~/.omh/skills"
+      ],
+      "native_comment_preserving_writer_and_exact_rollback": true
+    },
+    "actual_task_outputs": {
+      "at_utc": "2026-10-01T04:22:19.453469+00:00",
+      "native_Presentation": {
+        "owner": "unchanged bundled artifact-tool/native finalizer",
+        "slides": 3,
+        "editable_table_slide": 2,
+        "whole_final_PPTX_reimported": true,
+        "every_final_slide_image_inspected": true,
+        "visual_verdict": "No clipping, overlap or missing English snapshot content observed at 1280x720; restrained flat technical layout. Not a design-quality comparison.",
+        "file": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/skills-capability.pptx",
+        "sha256": "f9a21528c0fc48d3734055bf6a9233dd5ef991d1a747cb37f819b1fa9475b4f7"
+      },
+      "portable_PptxGenJS": {
+        "owner": "existing bundled PptxGenJS 4.0.1",
+        "slides": 3,
+        "bilingual_text_and_table_editable": true,
+        "native_artifact_reimport_render": true,
+        "all_3_page_images_inspected": true,
+        "visual_verdict": "English/Chinese glyphs, number order, pending status and badge placement visible at 960x540.",
+        "LibreOffice_PDF_export": "Original headless invocation returned 1 with no output under write guard; not accepted, no UI or policy weakening. Native render route used instead.",
+        "file": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/bilingual-sample.pptx"
+      },
+      "PDF": {
+        "owner": "existing bundled ReportLab/PyPDF and Homebrew Poppler",
+        "pages": 1,
+        "Chinese_English_source_preserved": true,
+        "text_extraction_pass": true,
+        "actual_PNG_inspected": true,
+        "visual_verdict": "Chinese glyphs and English text visible, no clipping or overlap on the inspected A4 page.",
+        "file": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/bilingual-summary.pdf"
+      },
+      "video": {
+        "owner": "official project-local Remotion 4.0.531",
+        "MP4_codec": "h264",
+        "dimensions": [
+          1280,
+          720
+        ],
+        "frames": 90,
+        "duration_seconds": 3,
+        "audio": "intentional silent export",
+        "actual_first_middle_last_frames_inspected": true,
+        "visual_verdict": "Intentional fade-in from blank first frame; readable title/subtitle and safe margins at middle/final frames.",
+        "file": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/capability-card.mp4",
+        "sha256": "e23f012e38d90b7b0c50120aec9a14f69ca184fa3ac3558d17c1940b382884a7",
+        "company_commercial_license_acceptance": false
+      },
+      "limits": [
+        "Explicit parent implementation and native render/reader tasks, not blind independent reviews or same-model A/B gains.",
+        "No user App foreground, Studio, account, publishing, remote asset upload or model fallback.",
+        "Running each already-open Agent, implicit triggering and every output mode remain separate."
+      ],
+      "full_goal_complete": false
+    },
+    "package_and_link_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/closeout-full-package-and-link-verification.json",
+    "native_source_revision_boundary": "Original CLI IDs/deployed_to/full files verified; read-only native selected revision fields separately captured because CLI show omits them. No DB edits.",
+    "license_decisions": {
+      "Anthropic_current_pptx_pdf": "Not copied/installed; individual restrictive terms require service-only owner.",
+      "doc_coauthoring": "Deferred: exact one-file package lacks own license notice.",
+      "Remotion": "Evaluation package/output accepted; company commercial-license acceptance unproved.",
+      "humanizer_zh": "Existing complete official package preserved; not installed again."
+    },
+    "limits": [
+      "No reliable spontaneous triggering or blind matched-model new-package benefit measured.",
+      "Existing active App/IDE sessions are not proved reloaded.",
+      "Full106-package clone/rebind/target recovery has not been replayed; prior98-package recovery remains historical and this8-package/23-link isolation covers delta only.",
+      "No new vendor manager, scheduler, hook, server or memory writes."
+    ],
+    "full_goal_complete": false,
+    "current_PDF_visible_font_acceptance": {
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/current-PDF-visible-text-font-acceptance.json",
+      "visible_text_font_embedded": true,
+      "unused_Helvetica_resource_embedded": false,
+      "manual_PNG_review": "Readable, no clipping/overlap observed"
+    }
+  },
+  "Cisco_native_static_scanner_2026_10_01": {
+    "decision": "on-demand",
+    "version": "2.1.0",
+    "native_owner": "uv PyPI, existing Python3.12.14",
+    "registry_rebind_accepted": {
+      "observed_at_utc": "2026-10-01T04:31:28Z",
+      "native_uv_registry_requirement": "cisco-ai-skill-scanner==2.1.0",
+      "scratch_reference_removed": true,
+      "exact_official_files_and_modes_preserved": 205,
+      "exact_dependency_versions_preserved": 99,
+      "native_Python3_12_preserved": true,
+      "original_native_version_under_OS_no_network_guard": true,
+      "no_services_hooks_scheduler_MCP_or_auth_changes": true,
+      "receipt_owner": "uv native tool install, not hand edit"
+    },
+    "original_inert_security_fixtures_accepted": true,
+    "full_98_package_scan_warnings": "Four warning packages,109 tracked-view hints and124 cache-inclusive HIGH/CRITICAL findings; neither is a proved vulnerability count.",
+    "false_positive_or_path_review_required": true,
+    "no_services_hooks_MCP_scheduler_enabled": true,
+    "source": "https://github.com/cisco-ai-defense/skill-scanner",
+    "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/cisco-native-static-scan-poc/live-native-static-scanner-acceptance.json"
+  },
+  "modern_Skills_portfolio_2026_10_01": {
+    "decision": "Read-only research; candidates pilot/on-demand/defer/reject, none newly installed",
+    "report": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/modern-skills-portfolio/report.md",
+    "acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/modern-skills-portfolio/research-acceptance.json",
+    "complete_candidate_package_trees": 59,
+    "public_source_files": 506,
+    "partial_root_capture": "SkillAlchemy root entry/license/manifests, not full root distribution",
+    "priority_pilots": [
+      "property-based-testing",
+      "scientific-visualization",
+      "vercel-react-best-practices",
+      "mcp-release-qa"
+    ],
+    "source_qualified_followups": [
+      "golang-spf13-cobra",
+      "golang-context",
+      "native Build Web Data Visualization",
+      "DuckDB query",
+      "ML4T walk-forward",
+      "Statsmodels"
+    ],
+    "actual_PoC_scope": "11 unmodified helper operations, eight native Go tests and four DuckDB native probes; no model/Skill task or A/B benefit",
+    "quant_label": "sample_only",
+    "original_source_preserved": true,
+    "no_new_install_manager_scheduler_or_credentials": true,
+    "closed_inference_budgets_retained": true,
+    "all_agent_natural_task_acceptance": false
   }
 }
