@@ -1,0 +1,100 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,11 +1,21 @@
+ ---
+-name: writing-issues
+-description: Use when writing or refining tracker items - epics, stories, tasks, bug reports, spikes, or acceptance criteria - or when turning a discussion, review finding, or plan into tickets. Encodes the survives-without-you test, the issue-type glossary, and the story and bug skeletons. Use whenever work is written into a tracker, even from a rough verbal dump.
++name: issue-gardener
++description: Use when triaging, deduplicating, refining, prioritizing or closing issues, backlog cards, bug reports or task lists, or drafting independently testable acceptance criteria. Not automatic tracker-write permission.
+ ---
+ 
+-# Writing issues
++# Issue Gardener
+ 
+-**REQUIRED BACKGROUND:** the `technical-writing` skill (hard rules, truth rules, style).
++Host adaptation (1 October 2026): preserves the complete `writing-issues` procedure from `riekelt/technical-writer` stable `v1.8.4`, commit `85e53729dd959a2795d593d6769068e342cf3486`, plus its full five-defect acceptance-check dependency and MIT notice. The former package UI metadata and explicit triage role remain; historical first authorship is not asserted.
++
++For substantial document drafting, use the installed `technical-writing-architect` foundation for evidence and advisory style. Keep the requested tracker/schema/author policy authoritative; do not load a publisher ecosystem or create a second plan/log.
++
++## Triage existing work
++
++1. Read the exact issue, original symptoms, linked decisions, current source/runtime and potential duplicate items. Similar titles are not duplicate proof; missing tracker access is a named coverage limit.
++2. Classify bug, feature, task, support, duplicate, stale, blocked or invalid from evidence. A completed mitigation does not prove a permanent fix, and no recent incident does not prove irrelevance.
++3. Preserve the reporter's symptom and separate observed behavior, reproduction, hypothesis, expected contract and acceptance. Name the actual owner of each unresolved part, or mark it unassigned.
++4. Propose priority from the tracker's current taxonomy and evidenced impact, urgency, risk and effort. Never invent a severity, priority, estimate, owner or decision merely to complete the template.
++5. Draft or update the existing item at its authorized owner. Publishing, assigning, closing or creating a follow-up needs the exact tracker/identity/item/effect boundary; this Skill's selection grants none. Without authorized access, deliver the draft and mark unperformed actions. Preserve historical scope changes and follow current tracker policy rather than create a parallel work ledger.
+ 
+ ## Overview
+ 
+@@ -13,11 +23,11 @@
+ 
+ ## When to invoke, and not
+ 
+-Invoke when writing or editing tracker items, filing a bug, splitting work into tickets, or writing acceptance criteria. Do NOT invoke for weighing alternatives: when an issue needs a design argued, that is `writing-design-docs`; the issue links the design doc and never inlines it. This skill covers the writing only, not prioritization or workflow advice.
++Invoke when writing or editing tracker items, filing a bug, splitting work into tickets, or writing acceptance criteria. Do NOT invoke for weighing alternatives: when an issue needs a design argued, that belongs to the existing approved design owner; the issue links the design doc and never inlines it. The full publisher writing procedure below complements the explicit triage mode above; it does not assign tracker workflow or priority on its own.
+ 
+-Read-first applies to the tracker: read up to two recent issues of the same type and match their conventions before filing. When the tracker holds fewer, read what exists and file anyway.
++Read-first applies to the tracker: read up to two recent issues of the same type and match their conventions before drafting or an authorized update. When the tracker holds fewer, read what exists and proceed with a labeled draft rather than fabricate an example.
+ 
+-When the reporter is unavailable, file with named gaps rather than blocking. The `technical-writing` checkpoint (kind, audience, purpose, non-goals) is what you stop and ask about. Missing content details (a repro step, a log line, a prior-incident link) become explicitly owned open items inside the issue.
++When the reporter is unavailable, draft with named gaps rather than inventing evidence or filing without authorization. Derive kind, audience, purpose and non-goals from the task; ask only when an unknown materially changes the result. Missing content details (a repro step, a log line, a prior-incident link) become explicitly owned open items inside the draft.
+ 
+ ## The survives-without-you test
+ 
+@@ -40,7 +50,7 @@
+ | Bug | A defect: current behavior contradicts intended behavior |
+ | Spike | A time-boxed investigation whose output is a decision, not code |
+ 
+-A spike's Done is the decision recorded (see `recording-decisions`), never "looked into it".
++A spike's Done is the decision recorded (use the existing `decision-log` owner), never "looked into it".
+ 
+ A decision followed by a body of work fits two shapes: a spike first with the epic filed after the decision, or an epic whose first acceptance item is the accepted design doc. Both are valid; pick one and say which.
+ 
+@@ -64,7 +74,7 @@
+ **Sources:** [repo paths, documents, measurements behind the above]
+ ```
+ 
+-Apply the five vagueness defects from `writing-design-docs` to the acceptance list: an acceptance check that fails "what without how" or "no verifiable output" is not testable.
++Apply the complete five vagueness defects in [`references/acceptance-checks.md`](references/acceptance-checks.md) to the acceptance list: an acceptance check that fails "what without how" or "no verifiable output" is not testable.
+ 
+ Gherkin-style given/when/then is an accepted format for acceptance checks when the team uses it; the same testability bar applies either way. INVEST (independent, negotiable, valuable, estimable, small, testable) works as a sizing check for stories: a story failing "small" or "testable" splits before it is filed.
+ 
+@@ -92,9 +102,9 @@
+ ## Rules
+ 
+ - **One home.** The issue owns what and why; the plan in the repo owns how. Never maintain two live copies.
+-- **Ticket keys.** They live in commits and planning docs, never in code, comments, test names, or user-facing strings.
+-- **Trust code, not issue status.** Self-reported state goes stale fast; before building on an imported or old issue, verify against the repository (grep the symbols, check the history).
+-- **Append, do not rewrite.** Scope changes on an in-flight issue are dated appended notes, not silent edits. Follow-up work found after completion is a new issue, never an edit to a closed one.
++- **Ticket keys.** Preserve functional tracker identifiers, references and the current project conventions; do not add delivery-status jargon to code, comments, test names or user-facing strings.
++- **Verify state, preserve intended authority.** Self-reported issue status can go stale; compare current source/runtime evidence before relying on it. A source-consistent defect does not authorize rewriting intended acceptance or dismissing a user-reported symptom.
++- **Append, do not rewrite.** Scope changes on an in-flight issue are dated appended notes, not silent edits. Follow current tracker policy for a reopen or follow-up; propose it before a new external item and avoid duplicating existing work.
+ - **Subtasks.** Coarse reviewable slices, not every micro-step; the micro-steps live in the plan.
+ - **Estimates.** Labeled as estimates, with what they depend on.
+ - **Closing an issue.** It records the reason, especially for won't-fix and duplicates.
+--- a/agents/openai.yaml
++++ b/agents/openai.yaml
+@@ -1,4 +1,4 @@
+ interface:
+   display_name: "Issue Gardener"
+-  short_description: "Triage issue queues"
+-  default_prompt: "Triage these issues and propose next actions."
++  short_description: "Draft evidence-backed issues and triage"
++  default_prompt: "Use $issue-gardener to triage these issues and draft evidence-backed next actions."
+--- a/references/acceptance-checks.md
++++ b/references/acceptance-checks.md
+@@ -2,12 +2,12 @@
+ 
+ ## Completeness check
+ 
+-Before handing a spec or plan to a reviewer or executor, check the five vagueness defects:
++Before handing acceptance criteria or a task specification to its owner, check the complete publisher five-defect list below. This is a focused dependency, not a new design/plan workflow.
+ 
+ 1. Unresolved placeholders: any literal TBD, TODO, "fill in later", or clearly incomplete sentence (a marked `**[DRAFT - input wanted]**` block is deliberate; an unmarked gap is a defect).
+ 2. Missing acceptance criteria: a requirement with no concrete, independently testable success condition.
+ 3. Undefined references: a type, endpoint, component, or table mentioned but defined nowhere.
+ 4. No verifiable output: a task producing nothing a reviewer could inspect (no file path, no command, no observable behavior).
+-5. What without how: an outcome with no implementable direction ("handle errors appropriately" with no definition of appropriate).
++5. What without how: an outcome with no implementable direction ("handle errors appropriately" with no definition of appropriate). Define the observable error behavior; implementation steps belong to the existing plan rather than the issue's outcome field.
+ 
+ For execution plans, add per task: goal, exact files, the change shown, tests with concrete scenarios, and the verify command. Explain any confusing leftover (an odd directory name, a legacy alias) rather than leaving it puzzling.

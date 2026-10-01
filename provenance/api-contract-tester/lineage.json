@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-local-adaptation-v1",
   "package": "api-contract-tester",
-  "source_class": "locally maintained source-mapped host adaptation; original intellectual authorship unresolved",
+  "source_class": "Complete immutable licensed publisher procedures with versioned host/task/effect adaptation; historical first intellectual ancestry remains unresolved",
   "observed_at_utc": "2026-09-26T14:00:27.103156+00:00",
   "origin_evidence": {
     "path": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/local-first-add-78-2026-09-26/captured/api-contract-tester",
@@ -17,17 +17,71 @@
     "capture_manifest_sha256": "6c79b2fc2c63cdced1db9b1e54cc99de339120cd926bf8703a02155b429edde0"
   },
   "selected_source": {
-    "package_path": "skills/api-contract-tester",
-    "files_sha256": {
-      "SKILL.md": "d011960055eadbf81f36985a0642ff74ee57400bd324e1fcc46ee5e6ce4c1d28"
+    "relative_path": "skills/api-contract-tester",
+    "publisher": {
+      "repository": "soumyaRauth/skills-hub",
+      "commit": "04afa1acf361dd21e8480d1e75e345d2b84120f1",
+      "selected_release": "No stable release observed; immutable snapshot",
+      "license": "MIT",
+      "selected_packages": [
+        "api-contract-guard"
+      ]
     },
-    "active_codex_package": "/Users/yheng/.codex/skills/api-contract-tester",
-    "active_files_match_source_at_readback": true,
-    "changed_from_origin": [
-      "SKILL.md"
-    ],
-    "delta_evidence": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/api-contract-tester-local-poc-2026-09-26/candidate-v2-manifest.json",
-    "delta_evidence_sha256": "ca279097f1e7abf6e260dd45d9ac926f17804bd244997e5e8bebbbede749a743"
+    "publisher_original": "provenance/api-contract-tester/publisher-source-2026-10-01",
+    "publisher_base": "provenance/api-contract-tester/publisher-base-2026-10-01",
+    "preserved_preimage": "provenance/api-contract-tester/pre-full-publisher-replacement-2026-10-01",
+    "source_patch": "provenance/api-contract-tester/full-publisher-host-adaptation.patch",
+    "files": {
+      "LICENSE": {
+        "sha256": "6989b026673bf5c726864dac4bf81db2a6f3eb78ad28cd614ad9852176403d6d",
+        "mode": "0644",
+        "bytes": 1080
+      },
+      "README.md": {
+        "sha256": "7a9a6d5d8c622756ca9c77d419de98aa07e22f45ca78d554ebcda7d13bad06de",
+        "mode": "0644",
+        "bytes": 3297
+      },
+      "SKILL.md": {
+        "sha256": "21021fa8590a5467827b905e3587e56b7e4cb1fb9150375931639c80cef940b4",
+        "mode": "0644",
+        "bytes": 12081
+      },
+      "references/contract-decisions.md": {
+        "sha256": "f6633d999e8698c5b2ee891c7789479a5d67dbdc7b118e94c16a9d4d553c6b5d",
+        "mode": "0644",
+        "bytes": 4181
+      },
+      "references/compatibility.md": {
+        "sha256": "431f7f560d349ba1e75a1f1d0ed68e1a39fd62f5a47923e86d1239272a29b098",
+        "mode": "0644",
+        "bytes": 2566
+      },
+      "examples/public-list-endpoint.md": {
+        "sha256": "5c735d2ec9fb4d31ce049a2662fe9c7882abdc8af950d27715b991956a3e9543",
+        "mode": "0644",
+        "bytes": 2723
+      },
+      "examples/internal-endpoint.md": {
+        "sha256": "4351b6a9c06fd20faa22e2a02349246413545cb71125141f5c94e3a4f73cc1de",
+        "mode": "0644",
+        "bytes": 1172
+      },
+      "examples/breaking-rename.md": {
+        "sha256": "6d1c2408b3bea194a92f6efc9b237937db40ecaf144fe1a3f693c89b957355d4",
+        "mode": "0644",
+        "bytes": 1926
+      },
+      "examples/outgoing-webhook.md": {
+        "sha256": "92c02a677de0927069eeeb345b785bab32c1b1b1cd25ed12a07ecf370808260e",
+        "mode": "0644",
+        "bytes": 2552
+      }
+    },
+    "task_comparison": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/engineering-upstream-replacements/task-comparison.json",
+    "native_rollback": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/engineering-upstream-replacements/native-transition-acceptance.json",
+    "status": "Complete immutable publisher procedures with versioned host/task adaptation; exact source, coordinator actual tasks, original native same-ID update/withdraw/restore/rollback and full installed catalogs/readers accepted. Remote publication verified separately; no natural-trigger or independent task-superiority claim.",
+    "source_scope": "All selected package original procedures retained; issue includes exact focused acceptance dependency, not the whole design ecosystem"
   },
   "prior_admission_evidence": {
     "decision": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/api-contract-tester-local-poc-2026-09-26/decision.md",
@@ -70,10 +124,48 @@
   },
   "runtime_risk": {
     "level": "high",
-    "basis": "A contract test against a live provider may send authenticated or effectful API requests, including idempotency cases.",
-    "controls": "Use fixtures or a designated test endpoint first; verify method effects, identity, authorization, and cleanup before any live call.",
-    "reviewed_entry_sha256": "d011960055eadbf81f36985a0642ff74ee57400bd324e1fcc46ee5e6ce4c1d28",
-    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
-    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
-  }
+    "basis": "API verification can make authenticated/effectful calls; actual test boundary and promised semantics must be resolved",
+    "controls": "Exact task/owner/identity/endpoint and no-prompt deadline; source/fixtures first, current contract preserved, no automatic lesson/ecosystem state/tracker or production write",
+    "reviewed_entry_sha256": "21021fa8590a5467827b905e3587e56b7e4cb1fb9150375931639c80cef940b4",
+    "reviewed_at_utc": "2026-10-01T08:03:09.277926+00:00",
+    "scope": "Reviewed instruction effects and scoped task evidence, not universal behavior or authenticated native model acceptance"
+  },
+  "historical_pre_full_publisher_selection": {
+    "package_path": "skills/api-contract-tester",
+    "files_sha256": {
+      "SKILL.md": "d011960055eadbf81f36985a0642ff74ee57400bd324e1fcc46ee5e6ce4c1d28"
+    },
+    "active_codex_package": "/Users/yheng/.codex/skills/api-contract-tester",
+    "active_files_match_source_at_readback": true,
+    "changed_from_origin": [
+      "SKILL.md"
+    ],
+    "delta_evidence": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/api-contract-tester-local-poc-2026-09-26/candidate-v2-manifest.json",
+    "delta_evidence_sha256": "ca279097f1e7abf6e260dd45d9ac926f17804bd244997e5e8bebbbede749a743"
+  },
+  "historical_pre_full_publisher_source_class": "locally maintained source-mapped host adaptation; original intellectual authorship unresolved",
+  "publisher_original_proven_for_current_selected_source": true,
+  "publisher_original_proven_boundary": "Current immutable complete selected procedure original, not historical ancestry or workstation authorship",
+  "full_upstream_replacement_2026_10_01": {
+    "at_utc": "2026-10-01T08:03:09.276725+00:00",
+    "same_native_ID": "febd588b-dde3-4dcc-9eaa-2da92756ae5a",
+    "same_targets": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "old_entry_lines": 16,
+    "complete_entry_lines": 176,
+    "complete_package_files": 9,
+    "source_map": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/engineering-upstream-replacements/source-maps/api-contract-tester/source-map.json",
+    "complete_original_license_and_references_retained": true,
+    "natural_model_or_AB_superiority_claim": false,
+    "new_installer_vendor_patch_memory_or_framework": false,
+    "native_readers": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/engineering-upstream-replacements/native-consumer-acceptance.json",
+    "live_same_ID_updates": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/engineering-upstream-replacements/live-native-update-acceptance.json",
+    "closeout": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/engineering-upstream-replacements/live-package-closeout-acceptance.json",
+    "publication": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/engineering-upstream-replacements/publication-acceptance.json",
+    "native_reader_model_turns": 0
+  },
+  "admission_status": "Complete immutable publisher procedures with versioned host/task adaptation; exact source, coordinator actual tasks, original native same-ID update/withdraw/restore/rollback and full installed catalogs/readers accepted. Remote publication verified separately; no natural-trigger or independent task-superiority claim."
 }

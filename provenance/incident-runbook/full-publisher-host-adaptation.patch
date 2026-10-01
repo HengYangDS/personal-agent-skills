@@ -1,0 +1,107 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,16 +1,27 @@
+ ---
+ name: incident-runbook
+-description: Use when handling live incidents, outages, regressions, degraded service, or urgent production triage.
++description: Use when handling live incidents, outages, regressions, degraded service or urgent production triage, or producing the associated operational procedure and evidence-backed postmortem. Not permission to change production.
+ ---
+ 
+ # Incident Runbook
+ 
+-Stabilize first, then diagnose and document.
++Host adaptation (1 October 2026): keeps the existing stabilization/diagnosis role and adds the complete `writing-runbooks` and `writing-postmortems` procedures from `riekelt/technical-writer` stable `v1.8.4`, commit `85e53729dd959a2795d593d6769068e342cf3486`, with its MIT notice. Both full modes are reachable inside this package; this does not establish the older local card's intellectual ancestry.
++
++Stabilize first, then diagnose and document. Do not turn an incident write-up into permission for a host/service change, password prompt, new scheduler or vendor patch.
+ 
+ ## Workflow
+ 
+-1. Confirm impact, scope, start time, owners, and current mitigation.
+-2. Preserve evidence while avoiding risky broad changes.
+-3. Separate mitigation, root-cause analysis, and permanent fix.
+-4. Communicate status with timestamps and next checkpoints.
+-5. After recovery, create follow-up actions and link evidence.
++1. Confirm impact, scope, start time, owners, and current mitigation. Use current observable evidence; leave duration, severity and historical initiator unknown when the sources do not establish them.
++2. Preserve evidence while avoiding risky broad changes. Resolve the exact affected owner, root, identity, input and effect. Separate active/foreign state from proved disposable residue; a successful diagnostic label does not prove it was read-only.
++3. Separate mitigation, root-cause analysis, and permanent fix. Bind each proposed live effect to its actual authority, existing native tool, exact dry-run and reversible preimage. Do not retry a write until its first effect is known; unchanged authentication failure stops the dependent operation without login or password loops.
++4. Communicate status with source timestamps, present impact, verified action/result, unresolved gaps and the next bounded decision. A record timestamp is not an invented outage start; fixture health is not live-provider health.
++5. After each admitted repair, verify the exact affected surface and preserved siblings. Compare file/hash/mode and consumer behavior where relevant; metadata alone, a green test or a process existing does not prove full recovery. Perform only exact authorized cleanup.
++6. For an executable response/recovery guide, read [`writing-runbooks.md`](writing-runbooks.md). Keep risk, actor, tested branches, ordering, rollback and an observable end check next to the steps. Do not rerun risky production work just to make the document look tested.
++7. At stable recovery, read [`writing-postmortems.md`](writing-postmortems.md). Preserve facts, mechanism, wrong turns and owned acceptance. Use `issue-gardener` for a requested follow-up draft and `decision-log` only for an authorized decision record; the existing task/issue owner retains progress.
++
++## Mode boundaries
++
++- A live incident uses bounded triage and the relevant existing service runbook. The publisher writing mode structures that document; it is not an incident command plane.
++- A guide with no executed branch is Draft. Label untested variants individually and preserve actual command results independently from proposed instructions.
++- A postmortem is a historical artifact, not a self-reviewed release approval or a new tracker. Link existing accepted work; draft missing follow-ups at the owning system, without automatic filing or duplicate ledgers.
++- For substantial technical prose, use the existing `technical-writing-architect` foundation. The requested schema, organizational taxonomy and author policy outrank advisory publisher style. Keep credentials, native model choices and the user's foreground unchanged.
+--- a/writing-postmortems.md
++++ b/writing-postmortems.md
+@@ -5,7 +5,7 @@
+ 
+ # Writing postmortems
+ 
+-**REQUIRED BACKGROUND:** the `technical-writing` skill (hard rules, truth rules, style).
++Use the installed `technical-writing-architect` foundation when substantial prose needs it. Preserve the actual artifact schema, author/project policy and effect authorization; publisher style preferences do not replace them.
+ 
+ ## Overview
+ 
+@@ -49,7 +49,7 @@
+ [The wrong first fix, the misleading signal followed, the theory that cost an hour.]
+ 
+ ## Action items
+-[Each with an owner and an acceptance check, filed as tracker issues and linked.
++[Each with an owner and an acceptance check, linked to the existing authoritative work owner. Missing or new tracker items remain proposed until authorized.
+ "Investigate X" without an owner is banned here as everywhere.]
+ 
+ ## Sign-off
+@@ -62,8 +62,8 @@
+ - **The timeline is evidence, not narrative.** Every entry traces to something checkable, timestamps from the systems rather than memory. Where memory is the only source, say so.
+ - **Wrong fixes are content.** The fix that made sense and did not work belongs in the document with the reasoning that made it plausible; embarrassment is not a retention policy.
+ - **Severity comes from the org taxonomy**, defined where used, not assumed. When no taxonomy exists, leave the field explicitly unassigned rather than inventing one.
+-- **Action items follow `writing-issues`**: outcome, owner, acceptance check, filed and linked, never left as prose intentions in the postmortem. When filing is not possible from where you sit, mark each item `[to file: <who files it>]`; the postmortem stays Draft until the links exist.
+-- **Immutable once reviewed.** New findings are dated addenda; a rewritten postmortem is a falsified record. The review itself goes in a sign-off line (see `references/truth.md` in the core skill).
++- **Action items follow `issue-gardener`**: outcome, owner, acceptance check, linked to the actual existing issue/task/evidence, never left as prose intentions. Do not create duplicate tracking or file automatically. When a required tracker item cannot be filed or is not authorized, mark it `[to file: <owner or unassigned>]` and retain the relevant draft limit; reviewed factual history and unperformed follow-up actions are separate claims.
++- **Immutable once reviewed.** New findings are dated addenda; a rewritten postmortem is a falsified record. The review itself goes in a sign-off line (see the installed foundation's `references/truth.md`).
+ - **Near misses use the same skeleton**, with Impact describing what would have happened, labeled as the counterfactual it is.
+ 
+-The decision that often follows a postmortem (a new invariant, a policy change) is recorded via `recording-decisions` and linked, not embedded. Runbook updates the incident exposed go through `writing-runbooks` in the same change as the fix; documentation is part of done, not a follow-up ticket.
++The decision that often follows a postmortem (a new invariant, a policy change) is recorded via `decision-log` at its existing owner and linked, not embedded. Runbook updates the incident exposed go through this package's `writing-runbooks.md` in the same change as the fix; include it in the authorized repair when that owner requires it; do not silently expand incident scope or mark an untested branch done.
+--- a/writing-runbooks.md
++++ b/writing-runbooks.md
+@@ -5,7 +5,7 @@
+ 
+ # Writing runbooks
+ 
+-**REQUIRED BACKGROUND:** the `technical-writing` skill (hard rules, truth rules, style).
++Use the installed `technical-writing-architect` foundation when substantial prose needs it. Preserve the actual artifact schema, author/project policy and effect authorization; publisher style preferences do not replace them.
+ 
+ ## Overview
+ 
+@@ -15,7 +15,7 @@
+ 
+ ## When to invoke, and not
+ 
+-Invoke for anything a person will execute: runbooks, setup and release procedures, troubleshooting entries, operational checklists, and the operator-facing strings inside a system. Do NOT invoke for design rationale (`writing-design-docs`) or for reference material nobody executes. If the procedure has not been run at least once, either run it first or label the document a draft; publishing an untested procedure as a runbook is the defect, not the labeling.
++Invoke for anything a person will execute: runbooks, setup and release procedures, troubleshooting entries, operational checklists, and the operator-facing strings inside a system. Do NOT invoke for design rationale (the existing approved design owner) or for reference material nobody executes. If the procedure has not been run at least once, either run it first or label the document a draft; publishing an untested procedure as a runbook is the defect, not the labeling.
+ 
+ ## Structure
+ 
+@@ -38,7 +38,7 @@
+ - Ordered steps state the consequence of wrong ordering inline: "deploy jar, then DB cleanup; wrong order = silent data loss."
+ - Every state-changing procedure names its rollback, or states plainly that none exists and what that means.
+ - End with a "verify it worked" section: the observable end state and the command that proves it.
+-- Mark the preferred path "(recommended)" when several paths exist; document UI and CLI for the same task side by side rather than twice.
++- Mark the preferred path "(recommended)" when several paths exist; document existing authorized UI and CLI paths together when available, without inventing a missing UI path or taking the user's foreground.
+ - If the runbook will shrink when tooling lands, say so: "when X lands, steps 2 to 4 become one command and this document keeps only the judgment."
+ 
+ ## Troubleshooting entries
+@@ -56,7 +56,7 @@
+ 
+ ## Migration and deprecation guides
+ 
+-A migration guide is a runbook whose subject is the change itself: everything above applies, plus five rules of its own. The argument for the migration is a design doc (`writing-design-docs`), the decision to deprecate is an ADR (`recording-decisions`), the announcement is a changelog entry (`writing-changelogs`); this section covers only the guide the reader executes.
++A migration guide is a runbook whose subject is the change itself: everything above applies, plus five rules of its own. The argument for the migration is a design doc (the existing approved design owner), the decision to deprecate is an ADR (`decision-log` at its existing owner), the announcement is a changelog entry (`changelog-miner` or `release-notes` at their existing owner); this section covers only the guide the reader executes.
+ 
+ 1. **History is the content here, stated positively.** The before/after comparison is the job, not a violation: this is the document class the no-history hard rule explicitly carves out. Write "the tag now replaces the manual version bump" freely; that sentence is banned everywhere else and load-bearing here.
+ 2. **The mapping table is the core artifact.** Old to new per behavior, config key, command, or API, one row each. Prose explains the rows that need it; the table carries the migration.

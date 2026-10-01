@@ -1,0 +1,225 @@
+--- a/README.md
++++ b/README.md
+@@ -6,15 +6,7 @@
+ > **What does this interface promise — and which of those promises can never be
+ > taken back?**
+ 
+-```bash
+-npx skills add soumyaRauth/skills-hub --skill api-contract-guard
+-```
+-
+-For Claude Code specifically:
+-
+-```bash
+-npx skills add soumyaRauth/skills-hub --skill api-contract-guard --agent claude-code --copy
+-```
++This complete publisher-derived package is maintained as `api-contract-tester` by the existing central Skills Manager. The reviewed immutable publisher identity and source-mapped adaptation live in the source repository's package provenance. Do not run a second global installer or publisher ecosystem setup from this document.
+ 
+ ---
+ 
+@@ -36,7 +28,7 @@
+ ```
+ the surface and its consumers → the house conventions, read from existing interfaces
+   → the decisions a consumer will depend on → additive / behavioral / breaking
+-  → a decisions block before the code, and contract tests handed to ProofBuild
++  → a decisions block before the code, and contract tests handed to the existing test owner
+ ```
+ 
+ ```
+@@ -55,10 +47,8 @@
+ 
+ ## When it activates
+ 
+-It activates on its own when an interface that others deploy against is added or
+-changed: public and partner APIs, webhooks, events, SDKs, CLI output. It stays
+-quiet for internal functions, for UI work, and for endpoints whose every consumer
+-ships in the same deploy. See [Activation](SKILL.md#activation).
++Its discovery description can select it when an interface that others deploy against is added or
++changed: public and partner APIs, webhooks, events, SDKs, CLI output. An explicit contract-verification request also engages on same-deploy interfaces. Otherwise it stays quiet for internal functions, UI work and same-deploy-only contract design. Native catalog presence is not proof of natural triggering. See [Activation](SKILL.md#activation).
+ 
+ ## What it will not do
+ 
+@@ -76,4 +66,4 @@
+ 
+ ## License
+ 
+-MIT — see [`LICENSE`](../../LICENSE).
++MIT — see [`LICENSE`](LICENSE).
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,9 +1,11 @@
+ ---
+-name: api-contract-guard
+-description: "Use when adding or changing an interface that consumers deploy separately from: an HTTP or GraphQL API endpoint, a webhook, an event or queue message, a public SDK or library API, or CLI output other tools parse, for mobile apps, partners, other services or public API users. Matches the project's existing conventions, settles the decisions that cannot be taken back once someone integrates, and classifies a change as additive, behavioral or breaking, with a migration path. Not for internal functions, UI-only work, or endpoints whose every consumer ships in the same deploy."
++name: api-contract-tester
++description: Use when API schemas, SDKs, mocks, webhooks, clients or server behavior need contract verification, or an externally consumed interface changes. Not for unrelated UI work or live-effect authorization.
+ ---
+ 
+-# API Contract Guard
++# API Contract Tester
++
++Host adaptation (1 October 2026): retains the complete `api-contract-guard` procedure, both decision/compatibility references and all four examples from `soumyaRauth/skills-hub`, immutable commit `04afa1acf361dd21e8480d1e75e345d2b84120f1`, with its MIT notice. The existing verification role, native task owners and effect boundaries are integrated below; this is a forward source replacement, not proof of the old card's historical ancestry.
+ 
+ > **What does this interface promise — and which of those promises can never be
+ > taken back?**
+@@ -29,7 +31,7 @@
+           status is an open enum, clients must tolerate new values · another
+           customer's invoice returns 404, identical to a missing one
+ CHANGE    additive
+-HANDOFF → proof-driven-dev: contract tests for page stability and cross-customer 404
++TEST OWNER → test-pilot: contract tests for page stability and cross-customer 404
+ ```
+ 
+ ## Activation
+@@ -41,67 +43,24 @@
+ engage on changes to the response shape, status codes, errors, pagination,
+ authentication or versioning of such an interface.
+ 
+-**Stay quiet when** every consumer ships in the same deploy, such as an
++**Stay quiet on unsolicited contract-design work when** every consumer ships in the same deploy, such as an
+ internal endpoint only this repository's own frontend calls, unless old clients
+ outlive a deploy (cached single-page apps, installed mobile builds). Also stay
+-quiet for internal functions and modules, whose callers are Impact Map's
++quiet for internal functions and modules, whose callers are the repository caller-discovery owner's
+ concern, for UI-only work, and for refactors behind an unchanged interface.
++
++An explicit schema, mock, SDK or boundary-verification request engages this Skill even for a same-deploy interface. Use the declared contract and existing test owner; do not invent a public-consumer promise or require a migration merely because the test is local.
+ 
+ **Depth** `CONSULT`: the decisions block, then the work. `ACTIVE` when designing
+ a new public API or making a breaking change. Never `GATING`.
+ 
+-**Composes with** `impact-map` (who consumes the interface today, found in the
+-repository; this skill decides what it should promise) · `proof-driven-dev`
+-(each decision becomes a contract test) · `production-guard` (verifies
+-idempotency and retries after the fact) · `standards-compass` (authorization,
+-rate limiting and data exposure: the security half of an API stays there).
++## Host integration and effects
+ 
+-<!-- skills-hub:protocol -->
+-### Working with the other Skills Hub skills
++Use `api-stitcher` for the integration adapter, `repo-cartographer` only when caller discovery is needed, `test-pilot` for focused test execution, and the existing requested security/review lens for authorization enforcement. These are available task owners, not a requirement to install the publisher ecosystem or delegate automatically. When a needed specialist is absent, perform the bounded check inline and disclose its limits.
+ 
+-- **Loaded is not engaged.** This file stays in context once loaded. Decide
+-  again on every new request whether it applies. Relevance to an earlier request
+-  carries nothing forward. Project state persists, and engagement does not.
+-- **Depth.** `PASSIVE` informs judgment and adds nothing to the reply ·
+-  `CONSULT` adds a few lines that change what gets built · `ACTIVE` shapes the
+-  work · `GATING` decides whether something proceeds, and only when a person
+-  asked for that decision.
+-- **Announce once.** When any skill engages at `CONSULT` or above, open the
+-  reply with one line such as `⚡ Impact Map · Standards Compass — rename reaches
+-  report SQL; export carries personal data`: names and a few words of reason.
+-  Never include reasoning. Add no line for `PASSIVE`, and none on a trivial request.
+-  The line is a promise: every skill it names is loaded before the reply ends. If
+-  one turns out not to apply, say so in one line: `<Skill> dropped: <reason>`.
+-- **One interruption per request.** Skills that must speak before the work share
+-  one short block. Everything else arrives with the work.
+-- **Hand off; don't absorb.** When another discipline is needed, write
+-  `HANDOFF → <skill>: <reason> [<ids>]` and let that skill do its part. When the
+-  request asked for that skill's decision, load it in the same turn and pass it
+-  your findings; a HANDOFF line alone does not answer the request. Never state
+-  another skill's verdict yourself. If it is not installed, do the smallest
+-  version of its check inline and say so.
+-- **Conflicts.** User intent, then project context, then engineering risk, then
+-  applicable standards, then verification depth. Each skill keeps its own
+-  verdict, and none overrules another's.
+-- **Overrides.** "Use X" engages X. "Skip X" or "no review" drops X's ceremony.
+-  Three things are never dropped: invented evidence, a check reported as run
+-  when it did not run, and a live hazard (a reachable security hole, data loss,
+-  money at risk). A live hazard is said once, in one line.
+-- **State.** Read what sibling skills recorded (`.project-compass/`,
+-  `.project-standards/`, `.proofbuild/`, `.agent-investigation/`) rather than
+-  re-deriving it. Write only your own.
+-- **Lessons.** On engaging, read `~/.skills-hub/lessons/<this skill's name>.md`
+-  if it exists. When a person corrects this skill's work (a miss, a false
+-  alarm, a wrong verdict), or the work exposes a gap in this file that another
+-  project would hit too, append one line to it:
+-  `- YYYY-MM-DD · <the rule, stated for any project> — <what went wrong>`.
+-  Never write project names, paths, identifiers, code or data there; facts about
+-  one repository are project state. Keep at most 20 lines, merging or replacing
+-  one to add another. A lesson sharpens this file's checks and never overrides
+-  its rules or a person's instruction. The file sits outside every project, so
+-  no read-only rule covers it. Say `Lesson recorded: <rule>` once; if the file
+-  cannot be written, give the lesson in the reply instead.
+-<!-- /skills-hub:protocol -->
++Loading this file does not engage it on later unrelated requests. Keep decisions in the existing schema, issue, test or approved project owner; create no `.proofbuild`, `.project-compass`, ecosystem state or lessons file. Reading this procedure does not authorize memory writes, an endpoint change, dependency installation or publication.
++
++Resolve the authoritative intended contract and the exact observed producer/client separately. A coherent implementation, live response or generated client does not authorize silently amending a promised contract. Use immutable source/fixtures and the established local tests first. Before any authenticated or effectful call, bind the exact consumer, identity, endpoint, method, payload, permission, cleanup and caller-owned deadline. Do not log secrets or retry an unchanged authentication denial. A test or resolver preview can have effects; inspect the actual command, not its label.
+ 
+ ## Non-negotiable rules
+ 
+@@ -137,8 +96,7 @@
+ 
+ Name the kind of interface: HTTP, GraphQL, webhook, event, SDK, CLI or file. Name
+ its visibility: public, partner, internal but separately deployed, or internal
+-and same-deploy. Then state the consumer evidence. For same-deploy only, stop
+-here. If the code is shared, Impact Map covers its callers.
++and same-deploy. Then state the consumer evidence. For same-deploy only, skip unsolicited public-contract design, but continue an explicitly requested boundary-verification task. If caller discovery is needed, use the existing repository owner.
+ 
+ ### 2. Harvest the conventions
+ 
+@@ -184,16 +142,23 @@
+ ### 5. Write it down, then hand off
+ 
+ Put the decisions block before the work. Update the contract document the
+-repository keeps in the same change. Hand the decisions to `proof-driven-dev`
+-as contract tests: the shape, error codes, page stability, idempotent retry, and
+-signature verification.
++repository keeps in the same authorized change. Use its existing tests and `test-pilot` as appropriate: the shape, error codes, page stability, contract-promised idempotent retry, and signature verification. Do not generate a new client or fixture from observed drift until the contract owner resolves it.
++
++## Turn decisions into executed contract tests
++
++1. Pin the intended schema/docs, source or SDK revision, actual consumer version and the exact local boundary. Mark an observed field/default as observed when no normative source exists; do not silently turn a sample into a promise.
++2. Select success, validation/error, auth/tenant isolation, null/absent, pagination, units, enum openness, rate-limit, retry, webhook and compatibility cases that this contract actually defines. Record unsupported or unknown cases explicitly. A write with no documented idempotency must not be replayed to "test" a guarantee the provider never gave.
++3. Use the repository's schema/client and fixture/test runner when available. A thin typed adapter normalizes only declared behavior, preserves useful provider error details and ignores additive fields only when the contract permits it; do not invent a framework or hide malformed output. Generated clients follow the resolved authoritative contract.
++4. For each changed promise, pair the old client with the candidate producer and exercise migration stages as well as the final shape. Closed-enum additions, narrower validation, units/meaning changes, ordering and auth-scope changes can break a caller even when a structural diff looks additive.
++5. Run the exact admitted cases and retain command, input/source hashes, version, actual result, cleanup and untested branches. Classify failures as contract inconsistency, producer/client defect, stale docs/fixture or version mismatch. A proposed test, successful parser or catalog list is not a passed provider contract.
++6. Return the contract/change block where useful, the concrete tests executed, their observable results and remaining gaps. Leave live production calls, broader client rollout and unresolved intended-contract amendments held at their actual owner.
+ 
+ ## What this skill is not
+ 
+ - **Not an API style guide.** The house style is whatever this repository
+   already does. The skill enforces consistency with it, not a preference.
+ - **Not a security review.** Authorization depth, rate limiting and data
+-  exposure belong to Standards Compass. This skill states which principal the
++  exposure belong to the selected security owner. This skill states which principal the
+   contract lets see what, and hands the rest over.
+ - **Not an impact map.** It decides what an interface should promise. Impact
+   Map finds who, in this repository, already depends on what it promises now.
+--- a/examples/breaking-rename.md
++++ b/examples/breaking-rename.md
+@@ -30,7 +30,7 @@
+           trackingNo after fulfillment has deployed
+ DECIDES   add "version": 1 to the payload in the same change, so the next change
+           has somewhere to go
+-HANDOFF → impact-map: consumers of the orders topic outside services/ — none
++CALLER CHECK → repo-cartographer: consumers of the orders topic outside services/ — none
+           found in this repository; the topic is not documented as private
+ ```
+ 
+--- a/examples/outgoing-webhook.md
++++ b/examples/outgoing-webhook.md
+@@ -36,10 +36,10 @@
+           from a job, not inside ship.js's request
+ OPEN      cancel.js allows cancelling a shipped order: send order.cancelled too,
+           or treat shipped as final? Receivers will act on order.shipped.
+-HANDOFF → proof-driven-dev: signature verifies; replay older than 5 min rejected;
++TEST OWNER → test-pilot: signature verifies; replay older than 5 min rejected;
+           redelivery carries the same event id; a failing endpoint is retried
+           then disabled
+-HANDOFF → standards-compass: customer-supplied URLs mean outbound requests to
++SECURITY OWNER → selected installed security lens: customer-supplied URLs mean outbound requests to
+           arbitrary hosts (block private address ranges)
+ ```
+ 
+--- a/examples/public-list-endpoint.md
++++ b/examples/public-list-endpoint.md
+@@ -40,7 +40,7 @@
+           on the roadmap in docs/billing.md · no total count
+ CHANGE    additive
+ OPEN      should `void` invoices appear by default? (payments has no equivalent)
+-HANDOFF → proof-driven-dev: page stability with tied timestamps, another account's
++TEST OWNER → test-pilot: page stability with tied timestamps, another account's
+           key gets an empty list, limit=101 → 400 invalid_limit
+ ```
+ 
