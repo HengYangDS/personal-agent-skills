@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
   "package": "improve-skill",
-  "source_class": "documented one-file Codex host adaptation of pinned publisher Skill; one publisher UI metadata file intentionally omitted",
+  "source_class": "Complete fixed publisher entry/UI and full external workflow, with versioned host task/effect integration",
   "observed_at_utc": "2026-09-26T14:00:40.672986+00:00",
   "publisher": {
     "repository": "openai/plugins",
@@ -30,7 +30,9 @@
     ],
     "host_delta_patch": "provenance/improve-skill/host-delta.diff",
     "host_delta_sha256": "6b0b071e62cfa37d2f3e2bc2d1e414706d844b2a8a1886f450ad101a092a6484",
-    "active_matches_staged_candidate": true
+    "active_matches_staged_candidate": true,
+    "historical_one_file_projection": true,
+    "current_manifest_owner": "selected_source.files"
   },
   "admission_evidence": {
     "decision": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/improve-skill-content-repair-2026-09-26/decision.md",
@@ -81,10 +83,97 @@
   },
   "runtime_risk": {
     "level": "high",
-    "basis": "Changing a deployed Skill changes future agent instructions and can propagate a routing or safety regression across consumers.",
-    "controls": "Preserve complete preimage, run the failed pressure case and a same-task comparison, then verify each installed consumer.",
-    "reviewed_entry_sha256": "0a52275cc24cf832fa597b7a4030fc6f1d2d497d8289717c282c368474a2f926",
-    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
-    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
-  }
+    "basis": "Changes can alter future agent source/policy/tool selection; optional diagnostic benchmark/metric-pack/model paths have effects",
+    "controls": "Exact current package and native owner, complete preimage/source/UI/references, same-model frozen task boundary, original same-ID update/rollback, no implicit installation/state/credential or foreground change",
+    "reviewed_entry_sha256": "1560baa34c58f6736e7e50496bd52bcf5d5aa0041d495475d6fd3c675499d5ec",
+    "reviewed_at_utc": "2026-10-01T08:24:37.698015+00:00",
+    "scope": "Explicit source/native static diagnostic and coordinator behavior checks, not general model/task/trigger acceptance"
+  },
+  "historical_pre_complete_source_class": "documented one-file Codex host adaptation of pinned publisher Skill; one publisher UI metadata file intentionally omitted",
+  "historical_pre_complete_selection": {
+    "consumer": "Codex user Skill root",
+    "path": "/Users/yheng/.codex/skills/improve-skill",
+    "files_sha256": {
+      "SKILL.md": "0a52275cc24cf832fa597b7a4030fc6f1d2d497d8289717c282c368474a2f926"
+    },
+    "modified_from_publisher": [
+      "SKILL.md"
+    ],
+    "omitted_from_publisher": [
+      "agents/openai.yaml"
+    ],
+    "host_delta_patch": "provenance/improve-skill/host-delta.diff",
+    "host_delta_sha256": "6b0b071e62cfa37d2f3e2bc2d1e414706d844b2a8a1886f450ad101a092a6484",
+    "active_matches_staged_candidate": true,
+    "historical_one_file_projection": true,
+    "current_manifest_owner": "selected_source.files"
+  },
+  "selected_source": {
+    "relative_path": "skills/improve-skill",
+    "publisher": {
+      "repository": "openai/plugins",
+      "commit": "1dc195897af4161d039b80d8471ec0a10c9bbc89",
+      "current_package_equal_commit": "5fd93af4cd0c623e020d0cc7e9ce178b4ac1f70f",
+      "selected_release": "No stable release observed; fixed original already selected",
+      "license": "MIT declared in exact publisher plugin metadata, no complete license text present"
+    },
+    "publisher_original": "provenance/improve-skill/publisher-source-2026-10-01",
+    "publisher_base": "provenance/improve-skill/publisher-base-2026-10-01",
+    "preserved_preimage": "provenance/improve-skill/pre-full-completeness-2026-10-01",
+    "source_patch": "provenance/improve-skill/full-host-adaptation.patch",
+    "files": {
+      "SKILL.md": {
+        "sha256": "1560baa34c58f6736e7e50496bd52bcf5d5aa0041d495475d6fd3c675499d5ec",
+        "mode": "0644",
+        "bytes": 7314
+      },
+      "references/publisher-plugin.json": {
+        "sha256": "72b434478d5008496d17d43b9b847121f47145f71177540ab47893b1559c5aed",
+        "mode": "0644",
+        "bytes": 1790
+      },
+      "references/chat-first-workflows.md": {
+        "sha256": "950910f86e4d933028d7165006c4d2224f789e41db2b5c37bb7b159eb3349ac8",
+        "mode": "0644",
+        "bytes": 3984
+      },
+      "agents/openai.yaml": {
+        "sha256": "e3c19d0ade75d2209e3d61c73be2f82096aa100bd6f1e56d5ee0d406131ee09f",
+        "mode": "0644",
+        "bytes": 113
+      }
+    },
+    "task_comparison": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/skill-improvement-completeness/task-comparison.json",
+    "native_rollback": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/skill-improvement-completeness/native-transition-acceptance.json",
+    "status": "Full versioned source/resource inclusion, explicit source/task pressure, original static diagnostic, same-ID native update/withdraw/restore/rollback and installed complete catalog/readers accepted. Remote publication separate; independent model benefit/natural trigger/UI still unproved."
+  },
+  "full_publisher_resource_restoration": {
+    "full_UI_exact": true,
+    "full_external_workflow_in_package": true,
+    "all_previous_eight_safety_and_task_checks_retained_verbatim": true,
+    "publisher_native_launch_resolution": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/skill-improvement-completeness/installed-native-evaluator-source-proof.json",
+    "no_creator_absolute_path_or_plugin_relative_reference": true,
+    "static_grade_downgrade_retained": "A/95 to C/72; no shortening to fit scorer",
+    "license_boundary": "Exact MIT declaration/attribution preserved. No license text invented; notice compliance not fully established."
+  },
+  "publisher_original_proven_for_current_selected_source": true,
+  "publisher_original_proven_boundary": "Current exact source/resource bytes only; historical ancestry and intellectual originality not asserted",
+  "complete_source_repair_2026_10_01": {
+    "at_utc": "2026-10-01T08:24:37.697630+00:00",
+    "same_native_ID": "8afccb3d-3bd9-45d9-975f-13a9dd9328c3",
+    "same_targets": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "native_full_readers": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/skill-improvement-completeness/native-consumer-acceptance.json",
+    "native_update": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/skill-improvement-completeness/live-native-update-acceptance.json",
+    "native_rollback": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/skill-improvement-completeness/native-transition-acceptance.json",
+    "publication": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/skill-improvement-completeness/publication-acceptance.json",
+    "source_map": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/skill-improvement-completeness/source-maps/improve-skill/source-map.json",
+    "no_new_runtime_controller_framework_scheduler_ps1_or_vendor_patch": true,
+    "natural_model_AB_or_unique_task_benefit_claim": false,
+    "full_closeout": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/skill-improvement-completeness/live-package-closeout-acceptance.json"
+  },
+  "admission_status": "Full versioned source/resource inclusion, explicit source/task pressure, original static diagnostic, same-ID native update/withdraw/restore/rollback and installed complete catalog/readers accepted. Remote publication separate; independent model benefit/natural trigger/UI still unproved."
 }
