@@ -29,24 +29,27 @@
       "SKILL_en.md"
     ],
     "patch": "provenance/agent-reach/host-adaptation.patch",
-    "patch_sha256": "545af351df89771e90760e8f4049a19f8002739915db3f88319a23fafcd757eb"
+    "patch_sha256": "545af351df89771e90760e8f4049a19f8002739915db3f88319a23fafcd757eb",
+    "supplementary_patch": "provenance/agent-reach/diagnostic-json-only.patch",
+    "supplementary_patch_sha256": "05e3594cdf56d1fc37c99fbf513d9b33ed8f711c18b42551d38551c9064f61be",
+    "current_replay": "Apply retained host-adaptation.patch to pinned publisher complete package, then diagnostic-json-only.patch; original patch remains historical base."
   },
   "installed_projection": {
     "claude_projection_path": "/Users/yheng/.claude/skills/agent-reach",
-    "claude_projection_type": "native-managed directory copy",
+    "claude_projection_type": "Original Manager explicit central-library link, restored after preserved raw native-installer overwrite",
     "cli_owner": "uv tool",
     "consumer_readback": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-exa-route-repair-2026-09-27/installed-consumer.run.json",
     "current_cli_version": "1.5.0",
     "files_sha256": {
       "LICENSE": "e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402",
       "SKILL.md": "1829d75ce55dba359d50e8ecb4bf868271b29de3e38e6e0cd5b7a8d88c9a475f",
-      "references/career.md": "e70badf6c860a55cc049c15cc5cef31ca0fa2a2ae9ae1f72ade24b91844c1a2f",
-      "references/dev.md": "b18b0dbe6b0821f550a86c7963abd552182edcfe96970aa7926ad662a40ea6a5",
-      "references/operating-contract.md": "92e40b61376bca5dd9c714dce5610bb708309637c2e4e8dce81633b7e7ae11c4",
       "references/search.md": "51734924134770baa62a49dae4a42482469928f074b597241b47bcf2cc1ddd52",
+      "references/video.md": "8e282dfcfc94577d61cb681a6e1090d5323dbaa4123fac07186ac895d0d4b015",
+      "references/dev.md": "b18b0dbe6b0821f550a86c7963abd552182edcfe96970aa7926ad662a40ea6a5",
+      "references/career.md": "e70badf6c860a55cc049c15cc5cef31ca0fa2a2ae9ae1f72ade24b91844c1a2f",
       "references/social.md": "d584c6f30c2c2f989dbe08a3fd5dae22c3bcf52e5917c2299099ab171a0b4720",
-      "references/video.md": "d6c69d160db0cc4f5315e92d192ffc9ff7b87dab37675155dcbc89b3a1d15dfc",
-      "references/web.md": "f89dd7af709c90569c42328f8c55c69bad35273a5536c9adfee8ba21f6b802f3"
+      "references/web.md": "f89dd7af709c90569c42328f8c55c69bad35273a5536c9adfee8ba21f6b802f3",
+      "references/operating-contract.md": "2fc2c8fe06880bb0c190d2d3b21f5dc0eb88fa02b11148a70667497109e6bbce"
     },
     "reference_validator": "skills-ref 0.1.1 validated the exact source, shared runtime, and Claude copy at the native cutover.",
     "root": "/Users/yheng/.agents/skills/agent-reach"
@@ -138,5 +141,23 @@
     "reviewed_entry_sha256": "1829d75ce55dba359d50e8ecb4bf868271b29de3e38e6e0cd5b7a8d88c9a475f",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "native_doctor_projection_repair_2026_10_01": {
+    "observed_at_utc": "2026-10-01T07:15:32.743429+00:00",
+    "native_owner": "uv Agent Reach 1.5.0, unchanged original cli.py",
+    "cause": "Text doctor executes native _install_skill; current raw Claude and shared copies match all seven original resources. Exact preceding caller not proved.",
+    "old_claude_projection": "Foreign native text-installer raw physical copy displaced explicit Manager link",
+    "repair": "Preserve both complete raw packages and MIT notice in current provenance, original Manager restore exact prior Claude link; retire unselected shared raw copy without another Manager target",
+    "preserved_originals": "provenance/agent-reach/native-installer-overwrite-2026-10-01",
+    "diagnostic_reference": "references/video.md now selects --json; operating contract names the native side effect",
+    "original_native_dispatch_test": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/agent-reach-native-overwrite-repair/diagnostic-dispatch-acceptance.json",
+    "live_restore": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/agent-reach-native-overwrite-repair/native-link-restore-acceptance.json",
+    "same_native_ID": "c4fb3761-6157-4e42-b60c-5ef63c79d157",
+    "no_vendor_patch_wrapper_or_new_manager": true,
+    "not_general_trigger_or_live_route_health": true,
+    "full_installed_native_reader": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/agent-reach-native-overwrite-repair/native-consumer-acceptance.json",
+    "reference_rollback": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/agent-reach-native-overwrite-repair/reference-transition-acceptance.json",
+    "local_closeout": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/agent-reach-native-overwrite-repair/final-local-acceptance.json",
+    "all_owned_fixtures_removed": true
   }
 }

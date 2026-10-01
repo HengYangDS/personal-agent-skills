@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-lineage-v1",
   "package": "release-notes",
-  "source_class": "successful local Add of selected package bytes observed; external influence and first-ever authorship unresolved",
+  "source_class": "Complete same-name phuryn/pm-skills stable publisher release-notes with documented source/evidence/metric/output adaptation; historical first-author ancestry unresolved",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
   "observed_at_utc": "2026-09-26T13:56:38.214950+00:00",
@@ -16,14 +16,35 @@
     "capture_manifest_sha256": "6c79b2fc2c63cdced1db9b1e54cc99de339120cd926bf8703a02155b429edde0"
   },
   "selected_source": {
-    "kind": "exact first successful local Add package",
-    "package_path": "skills/release-notes",
-    "files_sha256": {
-      "SKILL.md": "ab8a7987865857a8950e2eafc59fb4fd2dc4aec11ca7dade64945c6a59baabbc",
-      "agents/openai.yaml": "90a9bf48f62bfcb849c9977dd0b7e5412551deabac5898cec062f1dee81ba724"
+    "relative_path": "skills/release-notes",
+    "publisher": {
+      "repository": "phuryn/pm-skills",
+      "tag": "v2.1.0",
+      "commit": "18468a95b427e70e258b51389796367c6f684e7d",
+      "package_path": "pm-execution/skills/release-notes",
+      "license": "MIT"
     },
-    "active_codex_package": "/Users/yheng/.codex/skills/release-notes",
-    "active_files_match_source_at_readback": true
+    "complete_publisher_original": "provenance/release-notes/publisher-original-pm",
+    "preserved_old_package": "provenance/release-notes/pre-pm-upstream-replacement-2026-10-01",
+    "patch": "provenance/release-notes/full-pm-host-adaptation.patch",
+    "files": {
+      "LICENSE": {
+        "sha256": "a2c922f9b81b4f40347ddfa79c38eda0f1278b5a6d108bd4099b4da254c774ee",
+        "bytes": 1068,
+        "mode": "0o644"
+      },
+      "SKILL.md": {
+        "sha256": "e6d70755b6f98e592b81446cb3aa2d369ab042a50e20816c7526c37c09a8761b",
+        "bytes": 4306,
+        "mode": "0o644"
+      },
+      "agents/openai.yaml": {
+        "sha256": "90a9bf48f62bfcb849c9977dd0b7e5412551deabac5898cec062f1dee81ba724",
+        "bytes": 146,
+        "mode": "0o644"
+      }
+    },
+    "status": "Complete same-name stable procedure, MIT notice and retained UI metadata; original update/read/rollback accepted."
   },
   "prior_admission_evidence": {
     "decision": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/release-notes-local-poc-2026-09-26/decision.md",
@@ -58,11 +79,46 @@
     "boundary": "This proves local assembly of the first observed file in that session, not independent intellectual originality, absence of external inspiration, historical first-ever creation, or current package task benefit."
   },
   "runtime_risk": {
-    "level": "medium",
-    "basis": "The installed instructions may fetch external sources or marketplace information and can introduce source-freshness, licensing, or data-egress risk.",
-    "controls": "Use bounded read-only routes, primary sources, no prompt-driven login, and record the exact source and revision.",
-    "reviewed_entry_sha256": "ab8a7987865857a8950e2eafc59fb4fd2dc4aec11ca7dade64945c6a59baabbc",
-    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
-    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
-  }
+    "level": "low",
+    "basis": "Draft-only source-grounded prose; no executable dependencies, automatic capture, publish or login. Optional public source route remains task-authorized.",
+    "controls": "Exact audience/range/output and source/evidence boundaries; no unmeasured performance examples or unrelated images",
+    "reviewed_entry_sha256": "e6d70755b6f98e592b81446cb3aa2d369ab042a50e20816c7526c37c09a8761b",
+    "reviewed_at_utc": "2026-10-01T07:07:53.675386+00:00",
+    "scope": "Potential instruction effects, not general model behavior or current auth proof."
+  },
+  "historical_pre_pm_source_class": "successful local Add of selected package bytes observed; external influence and first-ever authorship unresolved",
+  "historical_pre_pm_selected_source": {
+    "kind": "exact first successful local Add package",
+    "package_path": "skills/release-notes",
+    "files_sha256": {
+      "SKILL.md": "ab8a7987865857a8950e2eafc59fb4fd2dc4aec11ca7dade64945c6a59baabbc",
+      "agents/openai.yaml": "90a9bf48f62bfcb849c9977dd0b7e5412551deabac5898cec062f1dee81ba724"
+    },
+    "active_codex_package": "/Users/yheng/.codex/skills/release-notes",
+    "active_files_match_source_at_readback": true
+  },
+  "publisher_original_proven_for_current_selected_source": true,
+  "publisher_original_proven_boundary": "Current immutable complete selected publisher source, not proof of historical or independent workstation authorship.",
+  "full_upstream_replacement_2026_10_01": {
+    "old_lines": 23,
+    "full_publisher_lines": 63,
+    "current_lines": 70,
+    "same_native_ID": "aa9128fa-79b2-4e4c-8abd-9999166a1c24",
+    "same_targets": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "full_original_procedure_and_notice_retained": true,
+    "invented_3x_example_removed": true,
+    "task_comparison": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/release-notes/task-comparison.json",
+    "native_rollback": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/release-notes/native-transition-acceptance.json",
+    "native_model_AB_or_natural_trigger_claim": false,
+    "new_runtime_dependencies": 0,
+    "native_consumer": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/release-notes/native-consumer-acceptance.json",
+    "native_live_update": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/release-notes/live-native-update-acceptance.json",
+    "live_closeout": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/release-notes/live-package-closeout-acceptance.json",
+    "housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/release-notes/owned-housekeeping-acceptance.json"
+  },
+  "admission_status": "Complete pinned stable original, source-mapped adaptation, bounded coordinator parity, same-ID native transition/rollback and original full readers accepted; no independent model benefit, natural trigger or running UI claim."
 }
