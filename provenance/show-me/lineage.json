@@ -1,0 +1,70 @@
+{
+  "package": "show-me",
+  "observed_at_utc": "2026-10-01T15:45:50.866590+00:00",
+  "decision": "on-demand",
+  "source_class": "Complete unchanged HumanLayer upstream package, fixed commit; exact repository MIT notice added in-package.",
+  "publisher": {
+    "repository": "https://github.com/humanlayer/skills",
+    "commit": "ca7c8088db69e315a8b2deea43820270457f8f3c",
+    "package_path": "plugins/show-me/skills/show-me",
+    "declared_plugin_version": "1.0.1",
+    "published_stable_release_observed": false,
+    "license": "MIT",
+    "full_original_capture": "provenance/show-me/publisher-original"
+  },
+  "selected_source": {
+    "path": "skills/show-me",
+    "files": {
+      "LICENSE": {
+        "sha256": "5f13c18ea00ea5c1384f41745feeca774079164f7f59a92e4ac0899ad217b26f",
+        "bytes": 1067,
+        "mode": "0644"
+      },
+      "SKILL.md": {
+        "sha256": "434a2346cc95e313b0d367d477dda2e23ba642dd2181757415a09500664af100",
+        "bytes": 3328,
+        "mode": "0644"
+      },
+      "agents/openai.yaml": {
+        "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+        "bytes": 43,
+        "mode": "0644"
+      }
+    },
+    "changed_publisher_procedure_or_policy": false,
+    "only_added_file": "LICENSE from exact repository root"
+  },
+  "manager": {
+    "executable": "skills-manager-cli 1.40.2",
+    "id": "4ee8b274-7ac0-4223-83b4-f6ba96bc3d2b",
+    "source_type": "local",
+    "source_relative_path": "skills/show-me",
+    "central_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/show-me",
+    "selected_consumers": [
+      "codex",
+      "claude_code"
+    ]
+  },
+  "invocation_policy": {
+    "publisher_frontmatter": "disable-model-invocation: true",
+    "Codex_UI_policy": "allow_implicit_invocation: false",
+    "request": "Explicitly invoke show-me; this is not a default diagram instruction.",
+    "Hermes": "not projected: current runtime lacks either explicit-only key; no vendor changes or global policy edits introduced"
+  },
+  "risk": {
+    "level": "medium",
+    "effects": "Generate task-owned Mermaid/text/code/HTML; upstream HTML branch may open a native app.",
+    "controls": "Explicit invocation only; current higher host/user scope and foreground restrictions take precedence. No open or generated visual during installation.",
+    "credentials_or_installer_hooks": false
+  },
+  "evidence": {
+    "source_manifest": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/show-me/publisher-manifest.json",
+    "isolated_native_install_deploy_withdraw_restore": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/show-me/native-fixture-acceptance.json",
+    "live_install": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/show-me/live-install-acceptance.json",
+    "fresh_original_installed_readers": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/show-me/installed-reader-acceptance.json"
+  },
+  "acceptance_limit": "Complete source, selected native links and fresh Codex/Claude reads verified. No native model visual task, running-user-session reload or policy-behavior claim.",
+  "maintenance": "Review official releases/commit changes against this complete fixed original; use same-ID original Manager update and exact targets after source/task/read/rollback checks. Do not run bulk skills add or install HumanLayer sibling plugins.",
+  "rollback": "Original Manager undeploy per exact target, then skills remove --dry-run <id> and remove --yes <id>; preserved full upstream source remains versioned.",
+  "consumer_boundary": "The two explicit Manager targets do not exhaust effective compatibility readers. Cursor, Goose and other native consumers may inspect Claude/Codex roots; their show-me policy behavior and current-session use are unverified. Never equate explicit target counts with loaded agents."
+}
