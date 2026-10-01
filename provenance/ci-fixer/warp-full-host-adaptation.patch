@@ -1,0 +1,74 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,9 +1,13 @@
+ ---
+-name: diagnose-ci-failures
+-description: Diagnose CI failures for a PR using the GitHub CLI, extract error logs, and generate a plan to fix them. Use when the user asks to check CI status, pull CI issues, triage test failures, or investigate PR build failures.
++name: ci-fixer
++description: Use when investigating failing CI across GitHub Actions, GitLab CI, CircleCI, Buildkite, or a local reproduction. Not for monitoring or claiming a hosted result from local tests.
+ ---
+ 
+-# diagnose-ci-failures
++# CI Fixer
++
++Host adaptation notice (1 October 2026): based on Warp's full `diagnose-ci-failures` at `warpdotdev/common-skills` commit `69b4753651ab7fab518c82be087b9f1d5b966631`. Discovery, absent plan/fix/create tool references, provider scope, truthful pending/local results and no-prompt authority are adapted; the complete diagnostic workflow and examples remain.
++
++Resolve the exact repository, change/ref, provider, job and commit before inspection. Use installed native CLIs with closed input, their no-prompt mode and a caller-owned deadline that terminates only owned children; GitHub uses `GH_PROMPT_DISABLED=1`, GitLab uses `GLAB_NO_PROMPT=1`. An unchanged authentication failure stops without login or scope escalation. Reading logs does not authorize reruns, remote writes, secret disclosure, installing tools or editing source. Respect the user's selected action and the repository's existing plan/CI owner; a diagnosis-only request produces a recommendation, not implementation.
+ 
+ Programmatically diagnose CI failures for a PR and generate a plan to fix them.
+ 
+@@ -25,7 +29,7 @@
+ GH_PAGER=cat gh pr view <branch-name> --json number,title,url,state
+ ```
+ 
+-If no PR exists, inform the user and offer to create one using the `create-pr` skill.
++If no PR exists, report that result and diagnose supplied branch/job evidence when available. Do not create a PR just to make diagnosis work; a separately requested PR uses the existing native workflow.
+ 
+ ### 2. Check CI status
+ 
+@@ -40,7 +44,7 @@
+ - Successful checks
+ - Failed checks with their names and details URLs
+ 
+-If CI is still running, inform the user which checks have already failed or passed, highlight the checks that are still running, and suggest waiting for completion before diagnosis.
++If CI is still running, distinguish completed failures/successes from pending checks. Diagnose available failures now, label missing final logs, and keep current run handles; do not restart or poll indefinitely to manufacture completion.
+ 
+ ### 3. Extract failure logs
+ 
+@@ -68,22 +72,22 @@
+ 
+ ### 5. Generate fix plan
+ 
+-Create a plan document (using `create_plan` tool) with:
++Write the diagnosis and proposed fix in the existing repository task/plan carrier or inline; no `create_plan` tool is required. Include:
+ - **Problem Statement**: Summary of failing checks
+ - **Current State**: What errors were found and where
+ - **Proposed Changes**: Specific fixes needed for each error category
+ - **Validation Steps**: Commands to verify fixes (fmt, clippy, tests, presubmit)
+ 
+-The plan should reference the `fix-errors` skill for detailed guidance on resolving specific error types.
++For a requested implementation, use the repository's actual formatter, tests and build commands. No `fix-errors` Skill is required. Verify the original failure and focused regression before claiming a fix.
+ 
+ ## Important Notes
+ 
+ - **GitHub CLI paging**: Set `GH_PAGER=cat` on every `gh` invocation. The GitHub CLI does not support `--no-pager` as a global option; `GH_PAGER` and `PAGER` are its documented paging controls
+ - **Always create a plan first**: Never make code changes directly. Generate a plan for user review
+-- **Check test status in CI**: Even if tests fail locally, verify they passed in CI before flagging as issues
++- **Check test status in CI**: Keep local and hosted results separate. A local failure is local evidence even when CI passed; compare exact commits/environments and do not suppress the failure or invent hosted acceptance.
+ - **Unrelated test failures**: If tests passed in CI but fail locally, they may be environment-specific or flaky
+ - **Multiple error types**: Fix one category at a time (e.g., all clippy errors before tests)
+-- **Cross-reference fix-errors skill**: For detailed error resolution strategies, use the `fix-errors` skill
++- **Use the actual owner**: Keep existing repository/tool authority; this complete procedure replaces the former missing `gh-fix-ci` route rather than requiring another Skill.
+ 
+ ## Common CI Check Names
+ 
+@@ -111,3 +115,9 @@
+ ```bash
+ GH_PAGER=cat gh run view 12345678 --log-failed 2>&1 | grep -A 5 "error:"
+ ```
++
++## Other providers and local failures
++
++The GitHub commands above apply only to GitHub Actions. For GitLab, CircleCI or Buildkite, bind the exact native pipeline/job/details URL and use an already authorized read interface; never treat an external URL as an Actions run. If that reader or log is unavailable, preserve the URL and hold only that evidence instead of logging in or starting a new integration.
++
++For a supplied local log, retain its exact command, cwd, commit and execution context. Classify dependency/cache/secret/infra/timeout/configuration failures separately from product regressions, reproduce when practical, and preserve the original source or lockfiles. A generated projection is repaired at its declared generator. Pending or truncated output is not an empty failure list. Local checks cannot prove hosted CI, installation or release acceptance.
