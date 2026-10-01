@@ -313,6 +313,23 @@ Git archive mode assumptions initially caused a failed verifier: archive files w
 - [Published exact recovery metadata and marker](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-native-preset-recovery/library-publication-final-acceptance.json)
 - [Exact owned fixture housekeeping](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/manager-native-preset-recovery/housekeeping-acceptance.json)
 
+## Skills-only native setting recovery
+
+Package, source, deployment and preset recovery do not restore every native Agent setting. The existing library recovery map now separately records the actual OpenCode `permission.skill` policy and Hermes native extra references. This batch changes no live Agent configuration, package, projection or model.
+
+Original OpenCode 1.18.33 restores six allowed projected packages and its built-in while keeping four projected packages denied. The installed `jsonc-parser` 3.3.1 edits only the synthetic destination Skill-policy key; native config and ordered agent rules preserve unrelated models, permissions, comments and 0600 mode. Exact rollback restores deny-all and disables native Skill-tool exposure. A direct regular-file capture reads all ten complete bodies with separately parsed frontmatter; the earlier 65,536-byte pipe truncation and verifier mistakes remain negative evidence. Native debug results are not new allowed/denied Skill-tool calls or model benefit.
+
+Hermes restores exactly the 78 selected canonical references and preserves the existing native `.agents/skills` and `.omh/skills` roots. An owned destination profile also retains its own extra directory, disabled/platform-disabled choices, nudge and unrelated settings. Original config readers/writer plus both CLI and Dashboard content locators read all 78 complete central entries and 11 native-extra entries; all 88 isolated index names remain unchanged. Original rollback is byte/mode-exact, and a malformed destination is refused without losing its content. Initial exact runtime-parent metadata denial and wrong CLI-versus-Dashboard locator assumptions are retained. The inherited native runtime remains classified separately; no vendor code is changed.
+
+These are same-host synthetic native-setting recovery results, not a running App/IDE, authenticated task, spontaneous triggering, causal Skill benefit, full Agent-setting/credential/hook recovery or offsite/cross-host disaster recovery. All 98 Manager identities, 356 explicit pairs, complete 781 tracked package files/modes and original native extras remain the preservation scope.
+
+The exact owned recovery fixture is removed after full manifests, terminal native operations, zero native OpenCode sessions and current holder checks: 16 regular files / 429,503 bytes and 91 projection/alias links, without following their source targets. Complete preimages, negative outputs, parsed-native contracts and acceptance remain; no credential values or hashes were read.
+
+- [OpenCode original native policy merge/readback/rollback](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-Skill-settings-recovery/OpenCode-settings-recovery-acceptance.json)
+- [Hermes original native writer and exact consumer recovery](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-Skill-settings-recovery/Hermes-settings-recovery-acceptance.json)
+- [Existing recovery-map write preview](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-Skill-settings-recovery/recovery-map-write-dry-run.json)
+- [Exact owned fixture housekeeping](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-Skill-settings-recovery/housekeeping-acceptance.json)
+
 ## Evidence
 
 - [Official Codex 0.159.3 archive/signature preflight and explicit upgrade hold](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/codex-native-pre-main-diagnosis/official-stable-package-PoC-verdict.json)
