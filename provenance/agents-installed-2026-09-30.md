@@ -330,6 +330,22 @@ The exact owned recovery fixture is removed after full manifests, terminal nativ
 - [Existing recovery-map write preview](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-Skill-settings-recovery/recovery-map-write-dry-run.json)
 - [Exact owned fixture housekeeping](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-Skill-settings-recovery/housekeeping-acceptance.json)
 
+## OMP bounded real source task and native configuration boundary
+
+Original Homebrew OMP 18.4.4 now has one actual local-model Publisher/AIGW handoff baseline, separate from earlier explicit package-file calls. Its native live store has no selected model/default or account metadata; the test uses an owned `models.yml` for the already-running `qwen3.8:27b-mlx` service, not a live configuration or provider fallback. Original RPC `get_state` reports the exact model and only `read`; its two text system-prompt segments contain native summaries for `codebase-design` and `domain-modeling` plus full-read guidance, while `get_available_commands` retains their full descriptions. These are distinct native surfaces, not automatically loaded full bodies. Initial list-versus-string verification and invalid macOS literal-IP sandbox selector errors occurred before inference and are retained; corrections change only caller test code, not native policy or vendor source.
+
+The five complete Publisher snapshots bind source `9789b74525eb60ab45c1e4f02c935b898cf9568c`. The baseline performed six original reads, including the native 300-line product-contract limit and an explicit 301-535 continuation. It then produced a length-limited thinking generation and an unfinished answer; the caller aborted at 180.022 seconds, retained the complete stream and original partial `get_messages`, and verified native aborted/settled completion and process termination. No candidate model inference, valid matched benefit or natural Skill-use acceptance follows. Native reported cost is zero, but partial generation usage is incomplete and total local compute cost is not zero by implication. The predeclared batch is closed; no longer timeout, forced Skill call, rerun, model override or shared Skill change is accepted by this failure.
+
+Qwen Code's exact inspected settings and auth-store metadata also provide no selected authentication route; no interactive login or hosted task is attempted. Cached Homebrew native `outdated` is empty, not proof that every vendor or installed software owner is at the latest stable release. These installed-but-unconfigured native consumers remain classified, not deleted or labelled task-ready.
+
+All 98 central package IDs, 356 explicit links, 781 complete package file hashes/modes and 737 tracked Publisher files/modes are unchanged. Exact disposable native state is removed after session/holder/PID checks: 31 files / 364,701,010 bytes and two selected projection links. Generated client registrations belonged to terminal own processes; auth rows were zero, no credential values or secret hashes were read, and the existing local model service was preserved. Complete source snapshots, failed/native outputs, predeclared rubric and partial result remain.
+
+- [Original OMP bounded task result and limits](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/omp-native-publisher-task/native-task-acceptance.json)
+- [Exact native model/Skill/tool preflight](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/omp-native-publisher-task/native-config-and-task-route-preflight.json)
+- [Unconfigured native-consumer ownership metadata](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/omp-native-publisher-task/native-unconfigured-consumer-owner-boundary.json)
+- [Full package and foreign-project preservation](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/omp-native-publisher-task/complete-central-and-foreign-preservation.json)
+- [Exact owned native-state housekeeping](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/omp-native-publisher-task/housekeeping-acceptance.json)
+
 ## Evidence
 
 - [Official Codex 0.159.3 archive/signature preflight and explicit upgrade hold](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/codex-native-pre-main-diagnosis/official-stable-package-PoC-verdict.json)
