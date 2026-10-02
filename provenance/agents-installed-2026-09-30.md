@@ -1,16 +1,36 @@
 # Installed Agent consumers and Skills coverage
 
-This is the existing dated consumer inventory, not a count of task-accepted Agents. Its original base observation was 2026-10-01T19:44:42.771087+00:00; later sections retain their own observation and acceptance scope. On 2 October 2026, active maintenance instructions and the Next steps summary were reconciled with those later records. Live native metadata/link revalidation for that reconciliation does not refresh every App/IDE/task observation.
+This is the single maintained consumer inventory. Its active summary below is grounded in the current native Manager metadata, exact sources and literal links. Dated consumer and task records keep their original versions and scope; a current source/link refresh does not re-run every App, model, GUI or recovery test.
 
 ## Facts
 
-- Current native library: 149 packages; all 710 explicit Manager links resolve exactly across 16 target keys. Codex/Claude/Hermes have 142/129/128. The 41 added packages retain their separately authorized installer; complete links do not prove task or running-UI admission.
-- Native GitLab exports, Hindsight hooks and the foreign Mem0 link have separate preserved ownership.
-- The 76 rows below are installation/consumer classifications, not independent installed or task-accepted Agent counts.
-- Native discovery, full body/reference reads, useful task outputs, spontaneous triggering and running UI acceptance remain distinct.
-- The current recovery map matches the exact native IDs, source bindings and selected links. The later [full same-Mac source/settings recovery](#complete-current149-source-and-native-skill-setting-recovery) joins supported original custom registration, complete notices/shared sources, all selected links and primary readers. [Original OMX recovery](#original-omx-runtime-and-native-plugin-recovery) joins its complete npm source/dependencies and native plugin reads/withdrawal/restoration; Birdview, OpenMontage, mac-computer-use and Superpowers keep their separate accepted scope. Independent-host/offsite, remaining native runtime/hook recovery, real configured tasks, natural triggering and running UI remain unproved. The live original App/bridge stays 1.40.2; 1.40.3 remains a qualified candidate, not an installed upgrade.
+- Current native library: **151 packages**, 88 local maintenance bindings and 63 Git bindings; all **718 explicit Manager links** resolve exactly across 16 target keys. Codex/Claude/Hermes have **144/131/130**. Local binding does not prove first authorship, and compatibility/native packages are not extra Manager links.
+- Original Homebrew Skills Manager App and its self-published stamped bridge are **1.40.3**. Native automatic backup stays **on**. Current full-content GUI acceptance is held: the background driver cannot attest the exact AXWindow; no foreground workaround or restart is performed.
+- Complete official/role-matched source repairs include the current `memory-curator` nineteen-file package and `migrate-to-codex` twenty-file package. Both retain their original files, notices, native ID and Codex-only target. Source/helper/native-read/rollback/publication acceptance is distinct from real-memory/import effects, model quality, natural triggering and running UI.
+- The retired external migration helper is absent after exact source/caller/holder-qualified retirement. Full original implementation lives in the managed package; two local extras remain historical evidence. Current exact owned batch and remote readback fixtures are absent; foreign sources, running App/driver and protected state are preserved.
+- Native GitLab exports, Hindsight hooks, Mem0/Episodic and vendor-built-in Skill/plugin sources retain their own ownership. The same **58 grounded roots** were fully source/owner/risk classified in the linked refresh, with **zero unclassified entries within that scope**; this is not whole-host runtime, task or GUI acceptance.
+- The **76 dated rows** below classify installations/readers, not 76 independent task-accepted Agents. Complete native source, discovery, useful task results, spontaneous triggering, UI and recovery remain separate claims.
+- The full native recovery rehearsal covered the dated **149-package/710-link** snapshot. Subsequent full-source/current151/718 deltas are accepted separately; independent-host/offsite and remaining hook/runtime/UI/model acceptance are unproved. Do not repeat successful rehearsals or present newer counts as a repeated full recovery.
+- **20 entries under 25 lines** remain review candidates across 86 maintained packages. Some short entries are complete original procedures or task-specific local controls; length is neither damage nor originality. Continue exact-name/alias/task-source comparison only where an actual content/behavior gap remains.
 
-## Current consumer table
+## Next actions
+
+1. Finish actual content gaps in coherent task-family batches through the existing native Manager. Reuse complete fixed originals, exact same-ID lifecycle/read/rollback evidence and current source selections. Do not require a model-superiority test to restore missing content, or replace a task-specific control with an unrelated same-name package.
+2. Test actual configured project tasks and positive/near-miss natural triggers through existing native clients when a relevant prerequisite changes. Preserve completed/failed budgets; do not force full entry use merely to make a routing score pass. Source restoration, native read and model-task evidence do not substitute for each other.
+3. Keep exact current GUI and MCP incompatibility holds. Manager's AXWindow background route is unresolved; Hermes's unchanged MCP2 annotation reader remains incompatible. Pursue original supported interface/version repair, not vendor patch, trust weakening, second App, credential copying or foreground takeover. ToolHive remains a lead pilot, not a universal manager winner.
+4. Qualify only remaining native plugin/hook/export/runtime and independent-host/offsite recovery through their existing owners. Preserve disabled/stopped/unconfigured consumers and destination-specific settings; file presence and a same-Mac rehearsal cannot prove a live consumer elsewhere.
+5. Close every accepted batch with the existing source lineage, native recovery map, signed normal publication, full current remote tree/blob/mode readback and exact holder-qualified cleanup. Update this active summary rather than accumulating another status/strategy framework.
+
+## Evidence and unverified scope
+
+- [Current151/718 exact source/ID/link preservation](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/native-import-full-source-20261002/current-complete-source-native-preservation.json) and the final native metadata recheck in the existing batch owner.
+- [Complete memory-curator source/native closeout](/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/memory-curator-source-task-review-2026-09-27/current-full-source-fit-20261002/live-package-closeout-acceptance.json).
+- [Complete native import/helper retirement closeout](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/native-import-full-source-20261002/live-package-closeout-acceptance.json) and [current full two-source remote tree/blob/mode evidence](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/native-import-full-source-20261002/complete-current-source-library-remote-readback-acceptance.json).
+- [Current background GUI terminal hold](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/current-installed-native-GUI-read-20261002/native-background-GUI-read-verdict.json). Existing user-session loading, reliable natural triggering, configured model loops and independent-host/offsite recovery remain unverified.
+
+## Dated consumer table
+
+The following table is the retained observation/evidence record; row-specific dates and versions are not silently refreshed by the active summary. Use current native source/selection receipts above for volatile counts and the full linked consumer evidence for behavior.
 
 | Consumer | Installation owner | Skill root or contract | Native acceptance and limits |
 | --- | --- | --- | --- |
@@ -432,13 +452,9 @@ Unmodified scientific helpers passed 11 bounded operations on actual retained me
 
 Manager has 56 detection entries; `installed=true` can mean only a directory exists. The JSON keeps each key, exact current root and immediate entries separate from the installation/acceptance table. Local-source type does not establish original authorship.
 
-## Next steps
+## Maintained next actions
 
-1. Do not repeat the completed full same-Mac source/settings/projection or Birdview, OpenMontage, mac-computer-use, Superpowers and OMX original native recovery rehearsals. Use their exact original source/readback/cleanup evidence. Qualify only genuinely remaining native runtime, plugin/hook/export and independent-host/offsite boundaries through their existing owners; OMX 0.21.7 native sidecar and actual hook use remain unproved.
-2. Pursue actual configured App/IDE task, natural-trigger and UI acceptance only through a quiet authorized interface after a genuine prerequisite changes. Keep frozen auth/quota/model/GUI budgets closed; no credential copy, Keychain probe, provider/model fallback, second App instance, foreground takeover or security workaround.
-3. Original Homebrew Codex 0.160.0 and Claude 2.1.287 / SDK 0.3.285 now have current complete selected-package native reading; the dated full-catalog 2.1.286 and earlier 0.159.3 receipts retain their original scopes. Original Skills Manager App/bridge both match installed 1.40.3, with native backup-on preserved, so the historical pending-1.40.3-upgrade wording is not a current blocker. Native custom-registration command availability is live-verified, not a new registration or GUI-task claim. The separately owned Codex App-packaged identity is not replaced by the standalone CLI identity. Actual configured AIGW/keyring model tasks, reliable natural triggering and running Apps remain separate acceptance work; do not repeat closed trials, probe credentials or change models.
-4. Keep Orca's genuinely configured account/workspace/runtime home, Air's selected executable/host and running App task, Xcode native configuration and relevant guest/container readers separate from file presence. Preserve stopped, disabled and foreign state; do not invent homes or copy Skills to simulate coverage.
-5. Use real project need for a materially new capability pilot. The complete property-testing source remains retained but its current native matched task is deferred: natural full-entry use occurred, task references were unused, quality missed acceptance and the two-task budget is closed. Do not repeat that prompt/model/package or shorten originals. Maintain this inventory and the native recovery map without bulk installation, another ledger, controller or scheduler.
+The active [Next actions](#next-actions) section above is the single maintained continuation list. Dated completed/failed trials below retain their scope and do not create additional task owners.
 
 ## Preservation and housekeeping
 
