@@ -1,6 +1,6 @@
 # Installed Agent consumers and Skills coverage
 
-Observed at 2026-10-01T19:44:42.771087+00:00. This is the existing consumer inventory, not a count of task-accepted Agents.
+This is the existing dated consumer inventory, not a count of task-accepted Agents. Its original base observation was 2026-10-01T19:44:42.771087+00:00; later sections retain their own observation and acceptance scope. On 2 October 2026, active maintenance instructions and the Next steps summary were reconciled with those later records. Live native metadata/link revalidation for that reconciliation does not refresh every App/IDE/task observation.
 
 ## Facts
 
@@ -8,7 +8,7 @@ Observed at 2026-10-01T19:44:42.771087+00:00. This is the existing consumer inve
 - Native GitLab exports, Hindsight hooks and the foreign Mem0 link have separate preserved ownership.
 - The 76 rows below are installation/consumer classifications, not independent installed or task-accepted Agent counts.
 - Native discovery, full body/reference reads, useful task outputs, spontaneous triggering and running UI acceptance remain distinct.
-- The current recovery map now matches all 149 package IDs, source bindings and 710 exact explicit links, including publisher notices/parent/runtime dependency metadata. Full portable runtime recovery is still unproved: 14 custom-GUI pairs, foreign notice/parent-source distribution and task/UI limits remain separate. The later current128 Hermes reader repair is accepted in its stated scope.
+- The current recovery map matches the exact native IDs, source bindings and selected links. The later [full same-Mac source/settings recovery](#complete-current149-source-and-native-skill-setting-recovery) joins supported original custom registration, complete notices/shared sources, all selected links and primary readers; [Birdview native dependency recovery](#birdview-original-native-dependency-recovery) has its separate full runtime proof. Independent-host/offsite, other dependency/plugin/hook recovery, real configured tasks, natural triggering and running UI remain unproved. The live original App/bridge stays 1.40.2; 1.40.3 remains a qualified candidate, not an installed upgrade.
 
 ## Current consumer table
 
@@ -434,11 +434,11 @@ Manager has 56 detection entries; `installed=true` can mean only a directory exi
 
 ## Next steps
 
-1. Prioritize exact running native App/IDE tasks with an existing quiet authorized interface. Reuse prior auth/quota holds; do not retry unchanged failures or create fallbacks.
-2. For Orca, resolve a genuinely configured account/workspace/runtime home before any App task or deployment. The absent native state home is not fixed by copying Skills.
-3. Keep Homebrew/Multica task acceptance held on the historical exact 0.159.2 pre-main failure. The new upstream 0.159.3 stable archive is verified but its candidate helper fails the current native notarized requirement; Homebrew still offers 0.159.2. Revisit only after an official qualified cask/signature change or a supported native launch repair; no identical-byte reinstall, quarantine removal, App payload replacement, auth/model retry or workaround daemon. Continue independent acceptance.
-4. For Air, saved Codex selection and the complete inherited same-Mac Skill route are now verified; resolve its selected native executable/host and actual App task only through a quiet authorized interface. Keep Xcode exact native-home absence and Linux/Windows guest execution separate; preserve stopped, disabled and foreign state.
-5. Maintain this existing installed-owner inventory and native recovery map; no new manager, parallel ledger or scheduler.
+1. Do not repeat the completed full same-Mac source/settings/projection or Birdview dependency rehearsals. Use their exact original source/readback/cleanup evidence; next qualify remaining native dependencies, plugins/hooks/exports and independent-host/offsite recovery through their existing owners.
+2. Pursue actual configured App/IDE task, natural-trigger and UI acceptance only through a quiet authorized interface after a genuine prerequisite changes. Keep frozen auth/quota/model/GUI budgets closed; no credential copy, Keychain probe, provider/model fallback, second App instance, foreground takeover or security workaround.
+3. The exact installed Homebrew Codex 0.159.3 source/helper and native launch/schema/full-source/no-model command checks supersede the historical 0.159.2 launch and downloaded-candidate trust holds as current blockers. Its configured AIGW keyring no-prompt route and Multica model/tool/token task remain separate unproved boundaries. The live Skills Manager App/bridge is 1.40.2; its qualified original 1.40.3 candidate awaits a quiet existing-owner cutover, not another installer or manual bridge replacement.
+4. Keep Orca's genuinely configured account/workspace/runtime home, Air's selected executable/host and running App task, Xcode native configuration and relevant guest/container readers separate from file presence. Preserve stopped, disabled and foreign state; do not invent homes or copy Skills to simulate coverage.
+5. Use real project need to select the next capability pilot. The complete property-testing reference is the lead task-fit candidate, but its effort override, native trigger gaps and current-model benefit require a new bounded authorized task. Maintain the existing consumer inventory and native recovery map; no bulk candidate installation, second ledger, controller or scheduler.
 
 ## Preservation and housekeeping
 
@@ -746,3 +746,11 @@ Original doctor passes through current Codex/Claude/Hermes source paths and the 
 Only the indispensable full runtime package-lock.json and [per-package lineage](birdview/lineage.json) enter the existing versioned provenance. The current recovery map describes destination-relative runtime ownership, the original source manifest, no-private-config native audit/ci and exact source/runtime-link recovery. Existing full source LICENSE/third-party notices and npm package notices stay with their original distribution owners. No runtime tree, second manager, CLI wrapper, global install, service or new scheduler is retained.
 
 The exact native-dependency fixture is now removed after source/runtime/710-link checks and an empty holder scan: 8,927 regular files/127,575,971 bytes, six links removed without following targets. The existing 8,083-path native runtime, all 180 original package source paths, the original publisher lock and user choices remain unchanged. Complete test output/manifests/failures and the one required runtime lock remain as durable evidence; no clone, cache, runtime copy or manager is retained.
+
+## Maintenance instruction consolidation
+
+On 2 October 2026, the repository's always-loaded `AGENTS.md` and `README.md` were consolidated around source fidelity, native ownership, exact consumer/recovery scope and bounded task effects. The complete earlier texts remain at `cce26faa1b3beee431ab38885a00e0fdcb8b9b9c`; a [paragraph-level preservation map](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/maintenance-instructions-cleanup-20261002/semantic-preservation-map.json) records every original rule's full preimage identity and new route. Existing package procedures/resources, lineages, notices, native library, selected source versions and Agent deployment choices are not shortened or replaced.
+
+The active Facts/Next steps summary is corrected to follow the later full source/settings/custom-projection, notice/shared-source and Birdview dependency acceptance. Historical smaller rehearsals, failures, versions and counts stay unchanged in their original sections and are explicitly dated, not present blockers. The contradictory 0.159.2 launch/candidate claims in active JSON limits are labeled historical and linked to the retained original 0.159.3 installed qualification, not erased. This documentation change does not reopen model/auth/GUI budgets, create a new manager or prove every native Agent/task.
+
+Before application, full source/library tracked manifests, original native metadata, all literal selected links and foreign immediate-root entries were captured. The [batch acceptance](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/maintenance-instructions-cleanup-20261002/closure-acceptance.json) must report final complete byte/mode/source/selection preservation, normal remote readback and exact owned cleanup separately from natural-trigger, running-UI and independent-host recovery. The full Skills goal remains active.
