@@ -1,0 +1,59 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,6 +1,6 @@
+ ---
+-name: codex-memory-curator
+-description: Audit and safely curate Codex memory, including stale claims, cross-repo leakage, sensitive entries, and memory configuration. Use when reviewing or cleaning Codex memory, not generic repository docs.
++name: memory-curator
++description: Use when reviewing durable agent memory or workstation knowledge, checking stale or conflicting Codex memory claims, or preparing a user-requested memory update. Not for automatic memory writes, transcript cleanup, configuration changes or generic repository documentation.
+ license: Apache-2.0
+ metadata:
+   author: stark-ai-de
+@@ -8,7 +8,29 @@
+   version: "0.2.3"
+ ---
+ 
+-# Codex Memory Curator
++# Memory Curator — Complete Codex Memory Curation Source
++
++Complete host integration of `stark-ai-de/agent-skills` stable `v0.25.1` at `f186e5ab3c43cc13f70af2adc1dc70bb1bf3ed3b`. All sixteen original package files, full Apache-2.0 notice, helpers, references, assets and modes are retained. The [original entry](references/upstream-SKILL.md) and [original UI](references/upstream-openai.yaml) remain unmodified source evidence. This is a same-task forward adaptation, not proof that the former local card came from this publisher.
++
++## Existing memory owners and write boundary
++
++For any memory review, first resolve the actual native layer: Codex generated memory uses its current host instructions and configured extension-note path; Mem0 and Hindsight use their original exposed tools; Episodic Memory is source-linked historical retrieval. A Skill, search result or same workspace name is not permission to scan all layers or change history. Revalidate current state through the exact repository/product owner rather than treating recalled claims as authority.
++
++For this workstation's Codex memory, write an update only when the human explicitly asks to update memory, and only as one small note under the currently configured `memories/extensions/ad_hoc/notes/` extension. Resolve the current CODEX_HOME/host rule and exact destination; do not hardcode this host's username. Do not edit `MEMORY.md`, `memory_summary.md`, rollout/session evidence, JSONL, SQLite, titles, model metadata or generated store files directly. The complete publisher cleanup/move/config modes below are reference options, not exemptions from this host's note-only rule. Never copy a credential or raw transcript into a note, report or backup.
++
++Select the existing task's actual read-only review route without making the user choose an unrelated menu. Show the full original eight-mode catalogue only when the user asks for alternatives or an unresolved choice genuinely matters. Keep one requested chat/file result and the existing task owner; no new memory framework, ledger, scheduler, automatic distillation or resident scan.
++
++Current implicit Skill discovery is preserved for relevant read-only review. Unlike the publisher's explicit-only UI default, loading this host adaptation never authorizes mutation. When a memory correction is requested, the original layer's current API, expected revision/scope and exact write contract remain binding; do not route a Mem0 correction through Codex files or rewrite Hindsight state on disk.
++
++## Original native helper limits
++
++- Resolve every script from this loaded Skill's directory and pass the exact explicitly requested `--codex-home`; never run a whole-store helper for a single-claim review. `inventory-memories.mjs` only visits two levels and can omit deeper notes. Its listing is metadata, not complete memory or current injected-context proof.
++- `scan-memory-risks.mjs` is a heuristic keyword scanner, not a secret detector or semantic truth validator. It recursively reads the selected store, caps findings and excludes generated evidence by default; it can silently skip unreadable paths. Its `redacted_line` may retain fragments of whitespace-separated values. Do not emit or persist those lines from private stores. For an authorized real review, prefer narrowly selected native reads and metadata-only findings; no broad scanner or secret hash solely for a green result. Preserve the helper bytes, not a false no-leak guarantee.
++- `locate-memory-config.mjs` emits fixed signal names and line numbers only. Comments and strings can match; absence/presence does not prove parsed TOML, selected profile, defaults or runtime memory behavior. Inspect only relevant non-secret sections when the configuration question is actually in scope.
++- `backup-memories.mjs` creates copies but never authorizes a memory edit or proves offsite recovery. Do not use its legacy whole-store discovery on this host. When an exact backup of explicitly authorized non-secret material is needed, use `--include` and a declared safe root/alias; verify its entire manifest, original paths, modes, no-clobber behavior and rollback. Do not back up secret/key/database/session containers here. Original examples of direct cleanup remain held by the note-only rule above.
++
++## Complete original Codex curation procedure
++
+ 
+ ## Goal
+ 
+--- a/agents/openai.yaml
++++ b/agents/openai.yaml
+@@ -1,10 +1,10 @@
+ interface:
+-  display_name: "Codex Memory Curator"
+-  short_description: "Audits, prunes, and rewrites Codex memory state"
++  display_name: "Memory Curator"
++  short_description: "Reviews memory and prepares authorized update notes"
+   icon_small: "./assets/openai-icon.png"
+   icon_large: "./assets/openai-icon.png"
+-  default_prompt: "Use $codex-memory-curator for my Codex memories. Show all eight workflows compactly, including plan-run-cleanup-file, and recommend the route matching my requested outcome; select and announce the intent-bound route when my outcome and authority are clear, otherwise ask me to choose."
++  default_prompt: "Use $memory-curator to review the explicitly requested memory scope, revalidate material claims against the current source, and propose an update through its original owner. Do not write memory without an explicit request."
+ policy:
+   products:
+     - CODEX
+-  allow_implicit_invocation: false
++  allow_implicit_invocation: true
