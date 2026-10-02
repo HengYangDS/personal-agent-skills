@@ -64,5 +64,118 @@
     "reviewed_entry_sha256": "d7cad2f9f3bd3eeaeb69ac04278f2bbf368b49e0e0d01c59f4135b51a442993f",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "full_upstream_forward_candidate_review_2026_10_02": {
+    "observed_at_utc": "2026-10-02T07:03:31.071267+00:00",
+    "decision": "Hold current live api-stitcher source. Retain complete licensed forward candidate and reversible adaptation; no valid matched full-task acceptance, so no deployment.",
+    "original_publisher": "davila7/claude-code-templates",
+    "stable_version": "v1.29.6",
+    "fixed_commit": "c02f0e3e5e128aa52ba43bcde4cccd377d35ec46",
+    "publisher_path": "cli-tool/components/skills/development/api-integration-specialist",
+    "complete_original_entry_bytes": 8925,
+    "complete_candidate_entry_bytes": 15693,
+    "candidate_sha256": "de497a5d074319e310c5886b2efba6a22bb2e5383e237a61e8ef19b93b3eecc8",
+    "publisher_original": "provenance/api-stitcher/publisher-davila-v1.29.6",
+    "unpromoted_candidate": "provenance/api-stitcher/candidate-davila-v1.29.6",
+    "adaptation_patch": "provenance/api-stitcher/full-publisher-host-adaptation.patch",
+    "all_24_original_headings_andfull_MIT_retained": true,
+    "prior_UI_metadata_unchanged": true,
+    "historical_original_authorship_unproved": true,
+    "full_original_sources_compared": [
+      {
+        "repository": "LambdaTest/agent-skills",
+        "ref": "main",
+        "commit": "e2d7423a899f2bef8ccf53b3a6edd15465075684",
+        "path": "api-skill/api-integration-helper",
+        "complete_files": 1,
+        "root_notices": 1
+      },
+      {
+        "repository": "atretyak1985/swarmery",
+        "ref": "swarmery-v0.2.1",
+        "commit": "0fcf18fef2bb9ce01d4d0dd01f16bc1ed1bd7fa6",
+        "path": "plugins/core/skills/api-integration",
+        "complete_files": 3,
+        "root_notices": 2
+      },
+      {
+        "repository": "mitkox/fteplusai",
+        "ref": "4.0.0",
+        "commit": "7955d5e25019496120c916632f0fbb017512457a",
+        "path": "skills/api-integration.skill.md",
+        "complete_files": 1,
+        "root_notices": 1
+      },
+      {
+        "repository": "spbu-se/spbu_se_site",
+        "ref": "v2026.09.20",
+        "commit": "03b7efc0a0c51989bbdf6f1e039461f7e19bbffb",
+        "path": ".agents/skills/api-client",
+        "complete_files": 1,
+        "root_notices": 1
+      },
+      {
+        "repository": "davila7/claude-code-templates",
+        "ref": "v1.29.6",
+        "commit": "c02f0e3e5e128aa52ba43bcde4cccd377d35ec46",
+        "path": "cli-tool/components/skills/development/api-integration-specialist",
+        "complete_files": 1,
+        "root_notices": 1
+      },
+      {
+        "repository": "samber/developer-platform-skills",
+        "ref": "v1.0.0",
+        "commit": "8247577035ddc8e7ccf5524555aca987c59a9772",
+        "path": "skills/api-integration-surface-strategy",
+        "complete_files": 4,
+        "root_notices": 1
+      },
+      {
+        "repository": "wshobson/agents",
+        "ref": "main",
+        "commit": "156b7a5e7a8b93642628a339ee4039c925b34c7f",
+        "path": "plugins/backend-development/skills/api-design-principles",
+        "complete_files": 6,
+        "root_notices": 1
+      }
+    ],
+    "search_limit": "Exact/similar native market/GitHub searches do not prove absence or ancestry; full seven sources and linked SPBU original README were read. No popularity-only replacement.",
+    "source_fit_decision": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/api-stitcher-full-source-review-20261002/seven-original-source-task-fit-decision.json",
+    "pure_original_failures": {
+      "davila": "Native ServiceAPIClient returns503 error payload as success; timeout has no AbortSignal; nonJSON status and204 handling fail; malformed HMAC length throws.",
+      "LambdaTest": "Original assert signature fails closed normally but accepts invalid signature underPython-O; no live provider vulnerability claimed.",
+      "SPBU": "Complete original shared README differs from its promised4xx/three-attempt behavior; existing urllib3 total3 allowsfour attempts.",
+      "mitkox": "Original default retry repeats synthetic PermissionError three times and automatic fallback switches provider; incompatible with actual selected owner contract."
+    },
+    "candidate_native_scope": "Original name/frontmatter and complete three-file reading qualify after alias and source-mapped correction. Three independent HTTP/cancellation/status controls and ten extra auth/origin/204/rawHMAC/cursor/queue cases pass; original negative controls fail. This is pure source-snippet behavior, not model-task or live SDK qualification.",
+    "candidate_read_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/api-stitcher-full-source-review-20261002/candidate-full-native-reader-acceptance.json",
+    "candidate_format_semantics": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/api-stitcher-full-source-review-20261002/complete-candidate-native-format-andsemantic-acceptance.json",
+    "full_patch_forward_reverse": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/api-stitcher-full-source-review-20261002/original-git-full-source-patch-replay-acceptance.json",
+    "model_task": {
+      "consumer": "Original configured OpenCode1.18.34 /ollama/qwen3.8:27b-mlx/default variant",
+      "baseline_seconds": 420.043,
+      "baseline_timeout": true,
+      "baseline_full_input_reads": false,
+      "baseline_current_full_Skill_natural_use": true,
+      "candidate_inference_started": false,
+      "failure_boundary": "Task caller omitted all five exact filenames; native offline tools read every file but model guessed other paths. Cannot attribute this to source absence or declare valid A/B gain.",
+      "budget": "Closed after one of two planned attempts; no unchanged retry or candidate spend.",
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/api-stitcher-full-source-review-20261002/baseline-incomplete-task-andclosed-budget-verdict.json"
+    },
+    "remaining_acceptance": [
+      "New valid frozen full-input native baseline/candidate task, only after a changed justified envelope",
+      "Live same-ID native update/complete selected consumers and rollback",
+      "Actual provider SDK/network and all-Agent natural-trigger/UI acceptance"
+    ],
+    "housekeeping": {
+      "acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/api-stitcher-full-source-review-20261002/exact-API-trial-housekeeping-acceptance.json",
+      "all_twelve_owned_model_anddebug_sessions_fully_exported_andnative_absent": true,
+      "exact_scratch_absent": true,
+      "regular_files_removed": 157,
+      "regular_bytes_removed": 6396135,
+      "links_removed_withoutfollowing": 8
+    },
+    "all_current149_IDs_pins_sources710links_models_credentials_foreground_preserved": true,
+    "whole_goal_complete": false
   }
 }
