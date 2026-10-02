@@ -1,0 +1,49 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,13 +1,30 @@
+ ---
+-name: configuration-management
+-description: >
+-  Manage application configuration including environment variables, settings
+-  management, configuration hierarchies, secret management, feature flags, and
+-  12-factor app principles. Use for config, environment setup, or settings
+-  management.
++name: config-doctor
++description: Use when diagnosing configuration drift, environment variables, profiles, feature flags or generated settings, or designing application configuration and validation across environments. Not authority to read secrets, replace an existing configuration owner or change active services.
+ ---
+ 
+-# Configuration Management
++# Config Doctor — Complete Configuration Management Source
++
++Complete host integration of `aj-geddes/useful-ai-prompts` `skills/configuration-management` at `3f5182cfd739fc113f4af5244a1cf342ad7f7911`. All ten original package files and the full MIT notice are retained, including every original reference, executable helper and template. No official release was observed; this fixed source is not an invented stable tag. Read the [unmodified full entry](references/upstream-SKILL.md) for source comparison. This is a forward same-task adaptation, not proof of the earlier card's ancestry.
++
++## Trace the effective configuration before changing it
++
++1. Establish the actual user/project contract, exact consumer/runtime, native installation owner and configuration authority. Inventory defaults, files, environment, profile selection, generated projections and explicit overrides. A similarly named directory or parsed file is not evidence that a running consumer used it.
++2. Resolve precedence through the installed product's source/help/current native status, not a generic hierarchy. Preserve explicit false, zero, empty, absent and null distinctions according to that contract. Read only relevant non-secret metadata; do not dump process environments, keys, tokens, decrypted stores or secret hashes.
++3. Validate with the repository's existing schema/tests or the installed native parser and type validator. A parser can accept a wrong path, duplicate ID or inconsistent consumer selection, so also compare the exact effective root, source bindings and consumer results. [Native validation and semantic checks](references/native-config-validation.md) documents the existing Python/Pydantic route without another validator installation.
++4. Fix the owning input, not a derived projection. Preview exact source/target, preserved fields/files/modes, active holders and rollback. Keep current models, credentials, disabled choices, stricter policies, service state and lockfiles. Regenerate only through the existing native owner and verify the actual consumer immediately.
++5. For new application configuration, select the relevant complete guides below. Their Node, Python, cloud, tenant and feature-flag examples are optional design material, not permission to install their dependencies, migrate stores, fetch secrets, rotate credentials, write data, start services or schedule polling.
++
++## Original-example boundaries
++
++- `scripts/validate-schema.sh` is a preserved database-schema TODO, not a configuration validator. Its original `${{1:...}}` fails actual shell execution with bad substitution; `bash -n` and its printed success text do not validate anything. Do not use it for acceptance or repair its publisher bytes here. Use the actual project's native checks.
++- Plain YAML loaders do not expand `${NAME}`. Dotenv expansion/override behavior is loader-specific; verify the installed owner rather than copy the illustrated substitution or merge hierarchy. `parseInt` and non-null assertions do not enforce complete numeric/required-field validity.
++- The original feature flag allows restricted flags when context is absent; these examples are not authorization controls. Require the exact user/environment/rollout contract and fail safely on missing context where it is restrictive. Do not assume a flag replaces authentication or access policy.
++- The remote example logs complete values, polls on initialization and lacks a complete deletion/failure contract. Preserve it for review only. Do not run its logger or poller on private config; use the existing owner's bounded status and redacted diagnostics. A new scheduler, service or fallback needs the task's own authorization.
++- Secret-manager clients and migration SQL are illustrative, not executable host setup. Preserve the existing authoritative credential store; no provider switch, cloud deployment or broad `.env` copy. Missing required configuration is a typed failure or an explicit documented fallback, never permission to invent values.
++
++## Complete original configuration guides
++
+ 
+ ## Table of Contents
+ 
+@@ -34,7 +51,7 @@
+ 
+ ## Quick Start
+ 
+-Minimal working example:
++Illustrative configuration inputs; loader behavior and values must be qualified against the current consumer:
+ 
+ ```bash
+ # .env.development

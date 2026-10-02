@@ -77,6 +77,8 @@ Remaining work is actual configured task and natural-trigger/UI acceptance, othe
 
 [Complete API integration source](provenance/api-stitcher/lineage.json) now retains full fixed publisher guidance, original entry/notice and exact host patch alongside its same-ID native update/read/rollback. The prior incomplete model test stays closed and is not a content-restoration gate or a model-benefit result.
 
+[Complete configuration diagnosis](provenance/config-doctor/lineage.json) retains the fixed full original guides, helper/template/modes and a qualified native metadata-validation path. Current source/owner/risk and completed notice/shared-source facts are aligned in the existing inventory JSON/Markdown; old snapshots do not remain current blockers.
+
 ## History and housekeeping
 
 Full dated tests, negative controls, publication/readback and exact cleanup remain in the inventory and per-package evidence. The complete earlier maintenance rules and README remain available at `git show cce26faa1b3beee431ab38885a00e0fdcb8b9b9c:AGENTS.md` and `:README.md`; the older README log is retained at `git show 1bf44dc:README.md`. Historical counts and failures keep their original scope and cannot overrule later native acceptance.
