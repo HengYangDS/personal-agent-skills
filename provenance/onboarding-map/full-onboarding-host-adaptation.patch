@@ -1,0 +1,39 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,9 +1,20 @@
+ ---
+-name: "codebase-onboarding"
+-description: "Analyze a codebase and generate onboarding documentation for engineers, tech leads, and contractors. Fast fact-gathering and repeatable onboarding outputs. Use when onboarding a new engineer, writing architecture-overview docs for a new project, or producing tech-lead briefings for unfamiliar repos."
++name: "onboarding-map"
++description: "Use when creating onboarding guides, whole-repo orientation, role-specific first-task paths, local setup or newcomer troubleshooting. Includes the complete upstream codebase-onboarding procedure and templates; not a one-symbol lookup or automatic setup run."
+ ---
+ 
+-# Codebase Onboarding
++# Onboarding Map — Complete Source
++
++Host integration: complete `alirezarezvani/claude-skills` stable `v2.12.0` `codebase-onboarding` at `437f321c8cadf9f68ba0d8440ef02dc21ebb3d72`, with the full original analyzer, both templates and MIT notice. Existing UI, source ID and consumer choices stay with Skills Manager. This is a same-task forward source, not the old card's historical parent.
++
++## Ground the actual newcomer task
++
++- Read current user/project and inherited instructions, approved purpose, ownership and canonical docs before interpreting structure. Distinguish source, generated/retained evidence, runtime and foreign work lanes.
++- Choose the target role and useful first task. Establish actual manifest/workspace/bin/entrypoint/config/export paths and verification/troubleshooting checkpoints rather than describe every folder or infer importance from size.
++- The unchanged upstream analyzer is optional coarse file/statistics support. It can include foreign worktrees and omit `.mjs`; its language counts do not identify the real stack or architecture. Cross-check actual manifests, declared workspaces and public entrypoints before using its results. No helper/vendor patch or extra scanner is required.
++- Resolve the loaded Skill directory and invoke its script by an absolute path with the existing qualified Python runtime. No install/build/migration/deploy, service startup, credential access or foreground work is authorized by onboarding examples. Report structurally checked commands separately from actually run commands.
++- Preserve the task's intended commitments and full templates. Node/pnpm/Docker/database/tool versions, timings and sample URLs below are examples, not this host's prerequisites. Notion/Confluence samples are external writes only when explicitly requested. Link existing canonical documents; do not create a competing truth or progress owner.
++
+ 
+ **Tier:** POWERFUL  
+ **Category:** Engineering  
+@@ -38,10 +49,10 @@
+ 
+ ```bash
+ # 1) Gather codebase facts
+-python3 scripts/codebase_analyzer.py /path/to/repo
++<qualified-python> <loaded-skill-directory>/scripts/codebase_analyzer.py /path/to/repo
+ 
+ # 2) Export machine-readable output
+-python3 scripts/codebase_analyzer.py /path/to/repo --json
++<qualified-python> <loaded-skill-directory>/scripts/codebase_analyzer.py /path/to/repo --json
+ 
+ # 3) Use the template to draft onboarding docs
+ # See references/onboarding-template.md
