@@ -76,11 +76,11 @@
   },
   "runtime_risk": {
     "level": "medium",
-    "basis": "The installed instructions may inspect repository, workstation, meeting, screenshot, or dataset context whose scope or contents can be sensitive.",
-    "controls": "Read only the exact task scope; avoid exporting private inputs and verify any derived claim against current evidence.",
-    "reviewed_entry_sha256": "06f4002d42e3c2f40599b322ff306165e4bc06705605e46117bcb16a57499b6f",
-    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
-    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+    "basis": "Full instructions inspect UI/source/DOM/computed style, keyboard and assistive-technology behavior; input screenshots and product context can be private. Optional diagnostic examples include native/browser tools but do not authorize installs, captures, services or remote publication.",
+    "controls": "Exact task/platform/standard/scope; preserve author facts and issue owner. Measure actual rendered values before contrast claims, separate source/DOM/keyboard/screen-reader evidence. No implicit tool acquisition, private upload, foreground takeover, legal or full-product conformance claim.",
+    "reviewed_entry_sha256": "63f4b82301c8be53ef5e7857149425a5c8610e8e48f5e4f592d433bc99178133",
+    "reviewed_at_utc": "2026-10-02T20:01:22.894168+00:00",
+    "scope": "Complete current 12,360-byte two-file published-source adaptation and native Claude 2.1.287 complete read. Instruction/effect classification, not runtime UI conformance or general task/natural-trigger quality."
   },
   "historical_pre_complete_source_class": "successful local Add of selected package bytes observed; external influence and first-ever authorship unresolved",
   "historical_pre_complete_selected_source": {
@@ -146,5 +146,20 @@
       "Actual UI/assistive technology/conformance/natural triggering unproved",
       "No tool installation, foreground capture or foreign UI change"
     ]
+  },
+  "historical_runtime_risk_before_current_entry_rebind_2026_10_03": {
+    "level": "medium",
+    "basis": "The installed instructions may inspect repository, workstation, meeting, screenshot, or dataset context whose scope or contents can be sensitive.",
+    "controls": "Read only the exact task scope; avoid exporting private inputs and verify any derived claim against current evidence.",
+    "reviewed_entry_sha256": "06f4002d42e3c2f40599b322ff306165e4bc06705605e46117bcb16a57499b6f",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "current_full_entry_risk_binding_2026_10_03": {
+    "at_utc": "2026-10-02T20:03:02.115555+00:00",
+    "reason": "Risk record retained a historical entry hash after an independently accepted complete source repair. Reclassify the complete current entry effects and bind the existing current risk field to exact current content; preserve the prior record as history. No Skill content/source ID/selection mutation.",
+    "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-effective-entry-audit/current-entry-source-reader-delta-20261003/current-original-native-reader-delta-acceptance.json",
+    "selected_source_unchanged": true,
+    "actual_model_UI_effects_orpolicy_changes": false
   }
 }
