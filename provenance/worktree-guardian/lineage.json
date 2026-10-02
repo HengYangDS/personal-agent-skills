@@ -63,5 +63,46 @@
     "reviewed_entry_sha256": "6109397d5b87956461334e4ce1fb184f2f28c4d9dd92582524094a9c412bca1b",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "complete_original_source_review_2026_10_02": {
+    "observed_at_utc": "2026-10-02T08:36:28.382184+00:00",
+    "decision": "Do not replace the current Skill with plugin-only guidance or introduce another worktree controller.",
+    "rationale": "The complete stable Nashgao entry lacks standard Skill frontmatter and depends on its original guardian_* tools, hooks and ADR; all five linked contracts were read. The complete Tarrragon package assumes project hooks and has no verified package/root license notice. Neither proves ancestry of the current local entry.",
+    "complete_same_name_or_task_sources": [
+      {
+        "repository": "nashgao/opencode-worktree-guardian",
+        "fixed_commit": "6e8c56e25eb9c8f9c4b24bfbc823a1c07e35204a",
+        "selected_ref": "v0.1.0",
+        "package_path": "skills/worktree-guardian",
+        "entry_bytes": 7202,
+        "complete_package_files": 1,
+        "root_notice_files": 1,
+        "complete_fixed_manifest": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-complete-source-selection-20261002/five-complete-same-name-original-captures.json",
+        "entry_sha256": "1dca03a9d531a91c33752ad1100e5fc903c6a0c957dd07ff76da9cfb1ebc4b14"
+      },
+      {
+        "repository": "tarrragon/ccsession",
+        "fixed_commit": "434d79bca465e8db009ae2036ba3cc32fe65fddf",
+        "selected_ref": "fixed main; no release observed",
+        "package_path": ".claude/skills/branch-worktree-guardian",
+        "entry_bytes": 4386,
+        "complete_package_files": 13,
+        "root_notice_files": 0,
+        "complete_fixed_manifest": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-complete-source-selection-20261002/five-complete-same-name-original-captures.json",
+        "entry_sha256": "5fe2a2fb8931b9d6a416d8c37345d25bffc8f27adaf3808be6cced6f37bcefb0"
+      }
+    ],
+    "source_discovery": "Original installed Skills1.7.0 find, original SkillsManager1.40.2 search, exact individual GitHub code searches and Exa; read complete immutable sources rather than stop at top popular hits.",
+    "native_query_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-complete-source-selection-20261002/read-only-discovery-operations.json",
+    "all_source_selection_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-complete-source-selection-20261002/complete-six-role-source-selection-decision.json",
+    "exact_local_Add_or_name_match_does_not_establish_originality_or_absence": true,
+    "active_source_bytes_ID_selections_and_global_policy_changed": false,
+    "remaining": "Historical exact upstream ancestry and useful current task equivalence are unproved where stated; do not replace with unrelated same-name packages.",
+    "whole_goal_complete": false,
+    "linked_original_contracts": [
+      "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-complete-source-selection-20261002/worktree-guardian-full-linked-source-contract.json",
+      "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-complete-source-selection-20261002/branch-worktree-guardian-complete-parent-references.json"
+    ],
+    "runtime_difference": "Nashgao original stable entry is plugin guidance without standard Skill frontmatter and requires guardian_* tools/hooks/ADR; Tarrragon requires project hooks and has no explicit package/root license notice. No new controller or plugin installation."
   }
 }

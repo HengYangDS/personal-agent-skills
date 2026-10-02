@@ -66,5 +66,42 @@
     "reviewed_entry_sha256": "0008d99b48a0a263a9cd8f84763fd9412a697a7ac2b9b464783dd45f8524f3db",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "complete_original_source_review_2026_10_02": {
+    "observed_at_utc": "2026-10-02T08:36:28.382184+00:00",
+    "decision": "No complete licensed same-task replacement was selected from these captures.",
+    "rationale": "The Briascoi source is an npm-specific pre-PR checklist without a verified package/root license notice. Alfred's complete two-file MIT package is an explicit web SEO, analytics and launch gate, not generic workstation or release closeout.",
+    "complete_same_name_or_task_sources": [
+      {
+        "repository": "briascoi/skillgrab-essentials",
+        "fixed_commit": "36d5bd8a0adc6d792399875a028ba189d7168293",
+        "selected_ref": "fixed default branch; releases not implied",
+        "package_path": "ship-checklist",
+        "entry_bytes": 1854,
+        "complete_package_files": 1,
+        "root_notice_files": 0,
+        "complete_fixed_manifest": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-complete-source-selection-20261002/seven-complete-original-package-captures.json",
+        "entry_sha256": "b763d0a6c6fc41c4ebc826e11950f0678d79b4ffa9722bfb414fe0cc5c9ffa60"
+      },
+      {
+        "repository": "alfred-lau/skills",
+        "fixed_commit": "b366e1d39d38b70c279b4d74b6100bda29639ace",
+        "selected_ref": "fixed default branch; releases not implied",
+        "package_path": "skills/build/ship-checklist",
+        "entry_bytes": 1240,
+        "complete_package_files": 2,
+        "root_notice_files": 2,
+        "complete_fixed_manifest": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-complete-source-selection-20261002/seven-complete-original-package-captures.json",
+        "entry_sha256": "d8bc17a68db21330d962e50c06abd0bfab76cddc08d87122518e0572bb7dd431"
+      }
+    ],
+    "source_discovery": "Original installed Skills1.7.0 find, original SkillsManager1.40.2 search, exact individual GitHub code searches and Exa; read complete immutable sources rather than stop at top popular hits.",
+    "native_query_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-complete-source-selection-20261002/read-only-discovery-operations.json",
+    "all_source_selection_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-complete-source-selection-20261002/complete-six-role-source-selection-decision.json",
+    "exact_local_Add_or_name_match_does_not_establish_originality_or_absence": true,
+    "active_source_bytes_ID_selections_and_global_policy_changed": false,
+    "remaining": "Historical exact upstream ancestry and useful current task equivalence are unproved where stated; do not replace with unrelated same-name packages.",
+    "whole_goal_complete": false,
+    "scope_difference": "Alfred complete MIT package is explicit web launch/SEO/analytics gate; Briascoi has npm-specific commands and no explicit license notice. Neither establishes old local source ancestry."
   }
 }
