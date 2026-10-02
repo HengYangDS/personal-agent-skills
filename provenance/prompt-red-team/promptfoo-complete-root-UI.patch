@@ -1,0 +1,12 @@
+--- a/agents/openai.yaml
++++ b/agents/openai.yaml
+@@ -1,7 +1,7 @@
+ interface:
+-  display_name: 'Promptfoo Redteam Run'
++  display_name: 'Prompt Red Team'
+   short_description: 'Run and triage red team scans'
+-  default_prompt: 'Use $promptfoo-redteam-run to execute this generated redteam scan with its HTTP, Python, or JS target and summarize failures.'
++  default_prompt: 'Use $prompt-red-team to execute this generated redteam scan with its HTTP, Python, or JS target and summarize failures.'
+ 
+ policy:
+   allow_implicit_invocation: true

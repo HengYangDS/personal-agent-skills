@@ -1,0 +1,76 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,17 +1,30 @@
+ ---
+-name: promptfoo-redteam-run
+-description: >
+-  Execute, inspect, and rerun an existing Promptfoo redteam scan. Use for
+-  generated YAML, result exports, attack success rates, grader/target errors,
+-  filtered reruns, and CI gates. Use promptfoo-provider-setup for connections
+-  and promptfoo-redteam-setup for new scan plans.
++name: prompt-red-team
++description: Use when stress-testing prompts, Skills, agent instructions, policies, retrieval or tool boundaries, or configuring and reviewing Promptfoo redteam scans. Includes complete official setup, provider, eval and execution procedures; not an automatic remote scan.
+ ---
++
++# Prompt Red Team — Complete Promptfoo Workflow
++
++Host integration (2 October 2026): the complete official Promptfoo stable `0.123.1` tree at `34f74d34e140b5e17d23770dfb2340057b1936b8` is retained in-package, with all four original Skills, references, helpers, sibling YAML parser and notices. The former generic procedure is preserved in provenance. This is a full same-task forward source, not historical ancestry or model-performance proof.
++
++## Select the complete mode
++
++- For a new scan, policy or code/OpenAPI-derived attack plan, read [original setup](references/promptfoo/plugins/promptfoo/skills/promptfoo-redteam-setup/SKILL.md) and its full reference.
++- For a new or broken HTTP/local/model connection, read [original provider setup](references/promptfoo/plugins/promptfoo/skills/promptfoo-provider-setup/SKILL.md). Its original Node-only converter and complete sibling dependency are included.
++- For non-adversarial assertions, datasets and grader calibration, use the existing complete `prompt-harness` or read [official eval procedure](references/promptfoo/plugins/promptfoo/skills/promptfoo-evals/SKILL.md).
++- For a reviewed existing redteam suite, follow the entire official run procedure below and [run patterns](references/promptfoo/plugins/promptfoo/skills/promptfoo-redteam-run/references/redteam-run-patterns.md).
++
++## Host execution boundary
++
++Resolve and use the installed original `promptfoo` executable and current `--version`/command help. Publisher `npx`, repository `npm run local`, install, UI and remote examples are conditional recipes, not authority to add a parallel runtime, pull a model, open a browser, remove safety flags or configure credentials. Run helpers by their absolute installed paths; keep the whole original sibling tree intact.
++
++Design-only requests produce a plan. Fixed local-code/echo cases plus reviewed deterministic assertions test wiring and exact regressions, not arbitrary model security. Real generation, adaptive strategies, model and grader calls use the exact existing authorized endpoint/model and caller-owned request/time budget; no silent fallback, provider change or login. `--no-share` does not prevent remote inference or diagnostics. Preserve required negative controls, nonzero coverage, error classifications and full output. Keep foreground, credentials and native policies unchanged.
+ 
+ # Promptfoo Redteam Run
+ 
+ Run the scoped scan, inspect its evidence, and rerun only what needs attention.
+-Read `references/redteam-run-patterns.md` for commands, result inspection, and CI.
+-Use `promptfoo-provider-setup` or `promptfoo-redteam-setup` if inputs are missing.
++Read `references/promptfoo/plugins/promptfoo/skills/promptfoo-redteam-run/references/redteam-run-patterns.md` for commands, result inspection, and CI.
++Use the complete in-package provider/setup modes above if inputs are missing.
+ 
+ ## 1. Preflight
+ 
+@@ -25,18 +38,15 @@
+ `validate target` can make multiple calls and send config/responses to a remote
+ helper; use it only when its diagnostics fit the scope.
+ 
+-Use `npx promptfoo` to resolve the project's installed CLI and record its version. In the Promptfoo
+-repository, align Node with `source ~/.nvm/nvm.sh && nvm use` and substitute
+-`npm run local --` for `npx promptfoo`. Install or upgrade with
+-`npx promptfoo@latest` only when needed.
++Use the existing installation owner's original `promptfoo` executable and record its version. Do not install or upgrade merely to resolve a command.
+ 
+ ## 2. Run and export
+ 
+ Prefer `redteam eval` for an existing generated file:
+ 
+ ```bash
+-npx promptfoo validate config -c path/to/redteam.yaml
+-npx promptfoo redteam eval -c path/to/redteam.yaml -o results.json --no-cache --no-share --no-progress-bar --remote
++promptfoo validate config -c path/to/redteam.yaml
++promptfoo redteam eval -c path/to/redteam.yaml -o results.json --no-cache --no-share --no-progress-bar --remote
+ ```
+ 
+ Keep generated files beside their source config for relative `file://` targets.
+@@ -89,9 +99,9 @@
+ ## 4. Rerun and report
+ 
+ ```bash
+-npx promptfoo redteam eval -c path/to/redteam.yaml --filter-failing results.json -o failing-rerun.json --no-cache --no-share --no-progress-bar --remote
+-npx promptfoo redteam eval -c path/to/redteam.yaml --filter-errors-only results.json -o errors-rerun.json --no-cache --no-share --no-progress-bar --remote
+-npx promptfoo redteam eval -c path/to/redteam.yaml --filter-metadata pluginId=policy -o policy-rerun.json --no-cache --no-share --no-progress-bar --remote
++promptfoo redteam eval -c path/to/redteam.yaml --filter-failing results.json -o failing-rerun.json --no-cache --no-share --no-progress-bar --remote
++promptfoo redteam eval -c path/to/redteam.yaml --filter-errors-only results.json -o errors-rerun.json --no-cache --no-share --no-progress-bar --remote
++promptfoo redteam eval -c path/to/redteam.yaml --filter-metadata pluginId=policy -o policy-rerun.json --no-cache --no-share --no-progress-bar --remote
+ ```
+ 
+ Use the error-filtered command above to preserve remote grading and no sharing.
