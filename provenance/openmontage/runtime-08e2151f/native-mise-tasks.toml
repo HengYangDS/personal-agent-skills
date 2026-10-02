@@ -1,0 +1,22 @@
+[tasks."openmontage:catalog"]
+description = "List bundled zero-cost demo videos"
+dir = "{{env.HOME}}/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7"
+env = { PATH = "{{env.HOME}}/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.venv/bin:{{env.HOME}}/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.runtime/hyperframes/node_modules/.bin:{{env.PATH}}" }
+run = "./.venv/bin/python render_demo.py --list"
+
+[tasks."openmontage:board"]
+description = "Serve the local OpenMontage storyboard on loopback"
+dir = "{{env.HOME}}/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7"
+env = { PATH = "{{env.HOME}}/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.venv/bin:{{env.HOME}}/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.runtime/hyperframes/node_modules/.bin:{{env.PATH}}" }
+run = "./.venv/bin/python -m backlot serve --port 4750"
+
+[tasks."openmontage:studio"]
+description = "Open the installed Remotion composition editor"
+dir = "{{env.HOME}}/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/remotion-composer"
+env = { PATH = "{{env.HOME}}/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.venv/bin:{{env.HOME}}/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.runtime/hyperframes/node_modules/.bin:{{env.PATH}}" }
+run = "./node_modules/.bin/remotion studio src/index.tsx"
+
+[tasks."openmontage:demo"]
+description = "Render the bundled local setup demo without paid API calls"
+dir = "{{env.HOME}}/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/remotion-composer"
+run = "./node_modules/.bin/remotion render src/index.tsx Explainer \"{{env.HOME}}/Movies/OpenMontage/setup-demo/renders/code-to-screen.mp4\" --props public/demo-props/code-to-screen.json --codec h264 --concurrency 4 --browser-executable=\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\""
