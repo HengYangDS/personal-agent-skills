@@ -75,6 +75,8 @@ For a new destination, resolve HOME, source checkout, physical library and nativ
 
 Remaining work is actual configured task and natural-trigger/UI acceptance, other native dependency/plugin/hook/export recovery and independent-host/offsite recovery. A concurrent owner installed the 1.40.3 App/cask; original hidden/background startup now self-publishes its identical 1.40.3 bridge with no focus change. Current 151 packages / 718 links include independently added cua-driver and ai-sdk; both keep their original owners. Reuse current native evidence and frozen auth/quota/GUI holds; do not repeat successful rehearsals or bypass them with another controller, provider, copied package or security change. The exact current next actions live in the existing inventory, not a second plan.
 
+[Complete API integration source](provenance/api-stitcher/lineage.json) now retains full fixed publisher guidance, original entry/notice and exact host patch alongside its same-ID native update/read/rollback. The prior incomplete model test stays closed and is not a content-restoration gate or a model-benefit result.
+
 ## History and housekeeping
 
 Full dated tests, negative controls, publication/readback and exact cleanup remain in the inventory and per-package evidence. The complete earlier maintenance rules and README remain available at `git show cce26faa1b3beee431ab38885a00e0fdcb8b9b9c:AGENTS.md` and `:README.md`; the older README log is retained at `git show 1bf44dc:README.md`. Historical counts and failures keep their original scope and cannot overrule later native acceptance.
