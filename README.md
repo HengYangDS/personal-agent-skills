@@ -15,6 +15,8 @@ This repository maintains complete selected Skill sources and their provenance f
 
 The exact source and native acceptance evidence live with those existing owners. Follow a linked fixed source/test before acting; do not reproduce old package counts, version assumptions or failed test budgets as present state.
 
+For native task setup and the closed actual-home domain trial, read the [native preflight and task boundary](provenance/agents-installed-2026-09-30.md#actual-home-domain-task-and-native-preflight-reference) and the complete `skill-stack-doctor` entry.
+
 ## Use the installed native owner
 
 On this host, the current physical library is `/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills`. Native status may report its external-state namespace alias as `base_dir`; the package root must remain the physical directory. Resolve it again from original `repo status` and an actual managed link before operating. The native configuration owner is `~/Library/Application Support/skills-manager/repo-config.json`.

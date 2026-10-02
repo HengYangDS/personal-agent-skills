@@ -179,5 +179,72 @@
     "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/domain-modeling-source-review/report.md",
     "collection_review": "../matt-pocock-collection/review.json",
     "task_limit": "Earlier native matched task had correctness parity and did not read full candidate; no attributable benefit/natural-trigger claim."
+  },
+  "actual_home_OpenCode_project_routing_2026_10_03": {
+    "observed_at_utc": "2026-10-02T16:49:18.407223+00:00",
+    "decision": "Keep the complete existing selected package and native policy. Natural positive selection is accepted; the unfinished positive task is not accepted. No exact source defect supports a Skill change.",
+    "actual_consumer": "Original OpenCode 1.18.34, actual HOME and native Skill/config discovery; owned XDG session/cache state only",
+    "native_binary": "/opt/homebrew/lib/node_modules/opencode-ai/bin/opencode.exe",
+    "native_binary_sha256": "7b63b34fafabded7d9231f6a9032755d0cdeaf8b9d2b70df8e25535471469eea",
+    "unchanged_model": "ollama/qwen3.8:27b-mlx",
+    "unchanged_endpoint": "http://127.0.0.1:11434/v1",
+    "native_default_variant": true,
+    "real_project_source": "/Users/yheng/projects/agent-memory",
+    "project_head": "0fb8ec8dc60a0b11a4e1031b15232c7e817bc82f",
+    "selected_entry_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+    "unchanged_Manager_ID_and16_targets": true,
+    "positive": {
+      "natural_complete_domain_modeling_call": true,
+      "complete_real_source_reads": 3,
+      "elapsed_seconds": 300.053,
+      "task_complete": false,
+      "result": "Caller deadline at 300 seconds; unfinished final conclusion. Structured native authentication failure was not observed.",
+      "recorded_partial_tokens": {
+        "input": 5426,
+        "output": 663,
+        "reasoning": 0,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      },
+      "inflight_token_usage_unknown": true
+    },
+    "near_miss": {
+      "completed_existing_behavior_explanation": true,
+      "complete_real_source_reads": 2,
+      "Skill_calls": [],
+      "semantic_checks_passed": 10,
+      "elapsed_seconds": 168.184,
+      "native_complete_tokens": {
+        "input": 8950,
+        "output": 3520,
+        "reasoning": 0,
+        "cache": {
+          "read": 5318,
+          "write": 0
+        }
+      },
+      "review": "Coordinator full-source review, not independent blind evaluation"
+    },
+    "independent_native_oracles": {
+      "original_scope_tests_passed": 14,
+      "real_Git_cases": "Linked worktree sharing, independent clones with identical remote, relocation with explicit key, broken Git refusal and unconfigured non-Git refusal; no live memory migration."
+    },
+    "model_budget": {
+      "total_attempts": 2,
+      "closed": true,
+      "unchanged_rerun_or_model_substitution": false
+    },
+    "evidence": {
+      "verdict": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-project-domain-routing-20261002/current-native-real-project-routing-andtask-verdict.json",
+      "verdict_sha256": "52c1aa43e72a316d972503f87815e8df0cb5d3e26e39ad13c8563281f223a280",
+      "original_tests": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-project-domain-routing-20261002/original-scope-native-task-oracle-acceptance.json",
+      "native_Git_oracles": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-project-domain-routing-20261002/original-native-domain-edgecases-acceptance.json",
+      "complete_native_session_exports": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-project-domain-routing-20261002/exact-owned-native-full-session-export-acceptance.json",
+      "all12_native_owned_sessions_removed": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-project-domain-routing-20261002/exact-owned12-native-session-cleanup-acceptance.json",
+      "exact_task_fixture_absent": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-project-domain-routing-20261002/exact-native-project-task-housekeeping-acceptance.json"
+    },
+    "limits": "One natural positive call and one completed near-miss do not qualify reliable positive-task usefulness, Skill-attributable benefit, running GUI, other-Agent tasks or independent-host acceptance."
   }
 }
