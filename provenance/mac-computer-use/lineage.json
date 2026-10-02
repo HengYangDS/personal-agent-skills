@@ -112,5 +112,46 @@
     "current_manager_id_and_codex_selection_unchanged": true,
     "source_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-current-official-source-acceptance-20261001.json",
     "native_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/multica-native-consumers/mac-computer-use-relocated-cache-native-acceptance-20261001.json"
+  },
+  "native_runtime_recovery_2026_10_02": {
+    "observed_at_utc": "2026-10-02T03:36:26.608634+00:00",
+    "package_ID": "47ffdcdc-ee41-420d-8891-1bc3b758f27c",
+    "source_repository": "https://github.com/To3akaRin/mac-computer-use",
+    "selected_source_commit": "f0351844eb43c2f211fd87a80d4d0d5e742a7b9c",
+    "complete_unmodified_source_files": 56,
+    "original_native_owners": "Current destination Apple Xcode/SwiftPM and system frameworks; existing Homebrew Node for CDP/offline tests. The package needs no third-party SwiftPM or npm dependency.",
+    "external_packages": {
+      "SwiftPM": 0,
+      "Node": 0
+    },
+    "source_restore": "Restore the complete exact Manager-selected publisher package and original modes, including LICENSE/helpers/references/tests. Resolve destination macOS14+/Swift6+/Node22.4+ installation owners; do not copy the old .build cache, ABI-specific binaries or private configuration.",
+    "native_build": "Original swift-build --package-path <exact restored package> -c release. For a bounded source-recovery fixture, use original --cache-path/--config-path/--security-path and --manifest-cache local, --disable-netrc/--disable-keychain/--disable-dependency-cache; preserve the default build engine and native manifest sandbox. Resolve original Xcode toolchain and current SDK independently.",
+    "native_launch": "Original scripts/run.sh native help and native doctor, followed by original NativeSelfTest and swift-test -c release; run the original npm test only in an owned source fixture. CLI/permissions/preflight tests are not permission to capture/type/click or control user foreground.",
+    "normal_original_owner_recovery_qualified": true,
+    "current_system": {
+      "accessibility": true,
+      "screenRecording": true,
+      "architecture": "arm64",
+      "os": "Version 27.0.1 (Build 26A434)"
+    },
+    "original_tests": {
+      "Node_offline": 45,
+      "native_pure_selftest": 15,
+      "XCTest": 6,
+      "total": 66
+    },
+    "native_generated_binary": "arm64 Mach-O with system-framework linkage; local generated code signature verifies. This is not publisher notarization or equality with previously compiled binaries.",
+    "withdraw_restore": "Only the exact owned generated native executable was renamed away, refused as absent, restored byte/mode-identical and executed through native help. Original launcher can rebuild, so absence of generated binary is not asserted to make the launcher fail.",
+    "qualified_source_vs_runtime": "Complete exact 56 publisher sources and normal original compile/test/launcher recovery, not raw binary/cache parity, actual desktop task, general pointer support, natural triggering, UI reload or independent-host recovery.",
+    "caller_failures_retained": "An initial owned-root whitespace typo, denied xcrun native-temp cache, nested manifest sandbox, default Xcode service and alternate native-build sandbox refusal plus pure-selftest temp lock refusal remain recorded. These came from added caller test constraints, not proved missing/corrupt Skill. Normal original native execution passes with its own sandbox intact; no global policy, vendor or launcher patch.",
+    "live_cache_preservation": "No native build/clean/launcher operation targeted the live source/cache. Only two existing executable digests/modes were compared before/after; no whole ignored cache byte-parity claim.",
+    "no_private_values_orforegound_model_provider_mutation": true,
+    "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/mac-computer-use-native-recovery-20261002/original-native-launcher-andcomplete-tests-acceptance.json",
+    "normal_build_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/mac-computer-use-native-recovery-20261002/original-supported-native-runtime-recovery-acceptance.json",
+    "binary_andcache_boundary": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/mac-computer-use-native-recovery-20261002/normal-original-recovery-andlive-cache-evidence-boundary.json",
+    "withdraw_restore_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/mac-computer-use-native-recovery-20261002/original-native-generated-executable-withdrawrestore-acceptance.json",
+    "old_artificial_fixture_cleanup": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/mac-computer-use-native-recovery-20261002/exact-native-fixture-housekeeping-acceptance.json",
+    "complete_batch_closure": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/mac-computer-use-native-recovery-20261002/closure-acceptance.json",
+    "whole_goal_complete": false
   }
 }
