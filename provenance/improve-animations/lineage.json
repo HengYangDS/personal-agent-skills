@@ -1,0 +1,104 @@
+{
+  "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
+  "package": "improve-animations",
+  "observed_at_utc": "2026-10-03T02:04:19.950643+00:00",
+  "source_class": "Complete fixed publisher package with unmodified original root notice included; maintained distribution is not original authorship.",
+  "publisher": {
+    "repository": "https://github.com/emilkowalski/skills",
+    "commit": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+    "package_path": "skills/improve-animations",
+    "license": "MIT",
+    "file_git_blobs": {
+      "AUDIT.md": "94056154e532d695b8792ea67d701625b4f43b6e",
+      "PLAN-TEMPLATE.md": "239026b91f8032df191dde2085fd796b8c116d91",
+      "SKILL.md": "d6e77f37272329af0cc36f9eeedbe5226e86ce63"
+    },
+    "root_license_sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "current_selected_files_unchanged_at_observed_latest_Emil_HEAD": "e8a175de22ae1e49370fc144c1f3bb9aeedf988d"
+  },
+  "host_adaptation": {
+    "selected_package_path": "skills/improve-animations",
+    "changed_local_paths": [],
+    "packaging_only": {
+      "LICENSE": "Complete byte-identical original publisher root notice added to each package distribution"
+    },
+    "procedure_andresources_unmodified": true,
+    "shared_original_references": null
+  },
+  "selected_package": {
+    "files": [
+      {
+        "path": "AUDIT.md",
+        "bytes": 7387,
+        "sha256": "551c8473e20e5f4774680bc24d45e1c68e50992582720905c6b077756b7b5a55",
+        "git_blob": "94056154e532d695b8792ea67d701625b4f43b6e",
+        "git_mode": "100644",
+        "mode": 420
+      },
+      {
+        "path": "PLAN-TEMPLATE.md",
+        "bytes": 3100,
+        "sha256": "0a08ac8e23fd2082d7ffb86aeed7b789de77328c3cf874b16f1a755f2ef0a6ad",
+        "git_blob": "239026b91f8032df191dde2085fd796b8c116d91",
+        "git_mode": "100644",
+        "mode": 420
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 8208,
+        "sha256": "73962447464433476343e2c12cd08ab39cc99a9e5f3c118c5fb54ed897574ef6",
+        "git_blob": "d6e77f37272329af0cc36f9eeedbe5226e86ce63",
+        "git_mode": "100644",
+        "mode": 420
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 1070,
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "git_blob": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+        "git_mode": "100644",
+        "mode": 420,
+        "original_publisher_path": "LICENSE",
+        "packaging_addition": true
+      }
+    ],
+    "file_count": 4,
+    "publisher_license_included": true
+  },
+  "native_deployment": {
+    "skill_id": "1373fef8-317e-4130-835b-b317a06b5f23",
+    "current_source": {
+      "type": "git",
+      "ref": "https://github.com/emilkowalski/skills",
+      "subpath": "skills/improve-animations",
+      "branch": null,
+      "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+    },
+    "selected_agents": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "kimi",
+      "opencode"
+    ],
+    "current_maintained_distribution_not_yet_native_source": true,
+    "source_transition": "Original source choices preserved until same-ID full-byte native set-source proof, source rollback rehearsal and normal publication. Source packages are captured complete, not invented."
+  },
+  "distribution_source": {
+    "repository": "https://github.com/HengYangDS/personal-agent-skills",
+    "path": "skills/improve-animations",
+    "version_reference": "skills-source-2026-10-03",
+    "status": "Captured complete source; normal signed publication, native same-ID metadata-only switch and rollback qualification pending.",
+    "upstream_updates": "Check primary publisher stable release and complete package blob/mode changes independently; no blind branch refresh or summary rewrite."
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "Instruction-guided task-owned source/design changes; unchanged helper resources and third-party task dependencies remain under native task authority.",
+    "controls": "Preserve original sources and user permission/model/consumer selections; no automatic dependency installation or execution from source capture."
+  },
+  "acceptance_limit": "Complete original bytes/modes/license capture is not new task benefit, natural triggering, runningGUI, future auto-update or original authorship proof.",
+  "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-config-interface-task-20261003/source-binding-owner-closure-20261003/37complete-fixed-publisher-source-manifests.json"
+}
