@@ -115,6 +115,8 @@ Remaining work is actual configured task and natural-trigger/UI acceptance, othe
 
 [Same-cwd native preflight repair](provenance/agents-installed-2026-09-30.md#same-cwd-native-task-preflight-repair) closes the original caller input-read mismatch and updates one existing local maintenance reference through the original same-ID Manager. Complete native Codex/Claude/Hermes reads and exact rollback pass. The new design task remains unfinished at its deadline; its behavior-only control completes. Neither invokes a Skill, so reliable natural triggering is still unproved and both budgets remain closed.
 
+[Current Hermes provider prerequisite](provenance/agents-installed-2026-09-30.md#current-native-hermes-provider-prerequisite-boundary) verifies the original normalized provider, configured native binding and exact credential-item metadata without Tokens or inference. The actual command selects Homebrew AIGW; the historical error did not record its exact helper/profile bytes. Prompt-free value authorization remains unproved, so no login, credential read or unchanged task retry follows.
+
 ## History and housekeeping
 
 Full dated tests, negative controls, publication/readback and exact cleanup remain in the inventory and per-package evidence. The complete earlier maintenance rules and README remain available at `git show cce26faa1b3beee431ab38885a00e0fdcb8b9b9c:AGENTS.md` and `:README.md`; the older README log is retained at `git show 1bf44dc:README.md`. Historical counts and failures keep their original scope and cannot overrule later native acceptance.
