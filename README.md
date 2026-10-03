@@ -113,6 +113,8 @@ Remaining work is actual configured task and natural-trigger/UI acceptance, othe
 
 [Bounded native task and closeout](provenance/agents-installed-2026-09-30.md#bounded-native-task-rule-entry-and-closeout) confirms zero remaining resource-free short cards, exact 151-ID/718-link preservation and complete current Hermes reads. One native relative OpenCode global-rule alias repairs source availability without duplicated instructions. The two new useful-task attempts remain prerequisite failures, not natural-routing or model-quality acceptance; complete native session export/deletion/refusal and exact owned scratch cleanup pass. Closed trials, credential boundaries and running-GUI limits remain unchanged.
 
+[Same-cwd native preflight repair](provenance/agents-installed-2026-09-30.md#same-cwd-native-task-preflight-repair) closes the original caller input-read mismatch and updates one existing local maintenance reference through the original same-ID Manager. Complete native Codex/Claude/Hermes reads and exact rollback pass. The new design task remains unfinished at its deadline; its behavior-only control completes. Neither invokes a Skill, so reliable natural triggering is still unproved and both budgets remain closed.
+
 ## History and housekeeping
 
 Full dated tests, negative controls, publication/readback and exact cleanup remain in the inventory and per-package evidence. The complete earlier maintenance rules and README remain available at `git show cce26faa1b3beee431ab38885a00e0fdcb8b9b9c:AGENTS.md` and `:README.md`; the older README log is retained at `git show 1bf44dc:README.md`. Historical counts and failures keep their original scope and cannot overrule later native acceptance.
