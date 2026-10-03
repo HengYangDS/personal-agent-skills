@@ -1,14 +1,36 @@
 {
   "schema_version": "personal-agent-skill-lineage-v1",
   "package": "automation-governance",
-  "source_class": "locally-authored-patch-observed",
+  "source_class": "Complete versioned publisher distribution/adaptation; prior local capture/source_class is historical, not first authorship proof.",
   "publisher_original_proven": false,
   "selected_source": {
-    "kind": "first-successful-local-add-capture",
-    "timestamp_utc": "2026-07-03T18:33:14.849Z",
-    "archive_record_line": 3775,
-    "entry_sha256": "8e229a3fc153722f9bdc214fa8a54e573435cd83b44c96dc358f166b57cf7fa1",
-    "relative_capture": "provenance/automation-governance/first-local-add-SKILL.md"
+    "kind": "Complete fixed publisher distribution with exact source-mapped host entry",
+    "path": "skills/automation-governance",
+    "files": {
+      "LICENSE": {
+        "sha256": "bcbe962a552866c88cb5ba31b1d860c7147a671cfed1ccf6bb0bd22ad5587f9d",
+        "bytes": 10761,
+        "mode": 420
+      },
+      "SKILL.md": {
+        "sha256": "1b49d870ba2c11d4fa40d190106d265d107c212f76cf0a04324d8fd25d6a0308",
+        "bytes": 4982,
+        "mode": 420
+      },
+      "references/automation-governance.md": {
+        "sha256": "81a0422d866fd9c223c71ae1cc6e638d9a801baf4239bd5ae304f6552f6a6424",
+        "bytes": 3011,
+        "mode": 420
+      }
+    },
+    "file_count": 3,
+    "same_original_Manager_ID": "bec03811-07b4-4bbc-b5b3-10fa38432a1a",
+    "selected_consumers": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "previous_card_publisher_ancestry_proved": false
   },
   "runtime_promotion": "separate guarded action; not asserted by this source commit",
   "limits": [
@@ -36,9 +58,85 @@
   "runtime_risk": {
     "level": "high",
     "basis": "Creating or changing recurring jobs can wake agents or send notifications indefinitely if the schedule or stop rule is wrong.",
-    "controls": "Create or update only on an explicit scheduling request; use native automation tools and verify the stop condition.",
-    "reviewed_entry_sha256": "8e229a3fc153722f9bdc214fa8a54e573435cd83b44c96dc358f166b57cf7fa1",
-    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "controls": "Complete unchanged publisher resources with source-mapped authority/effect/example qualifications, exact task/owner scope and native rollout/rollback; no implicit install, scheduler/model/credential/foreground/global policy change.",
+    "reviewed_entry_sha256": "1b49d870ba2c11d4fa40d190106d265d107c212f76cf0a04324d8fd25d6a0308",
+    "reviewed_at_utc": "2026-10-03T09:35:55.002902+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "historical_selected_source_before_full_procedure_2026_10_03": {
+    "kind": "first-successful-local-add-capture",
+    "timestamp_utc": "2026-07-03T18:33:14.849Z",
+    "archive_record_line": 3775,
+    "entry_sha256": "8e229a3fc153722f9bdc214fa8a54e573435cd83b44c96dc358f166b57cf7fa1",
+    "relative_capture": "provenance/automation-governance/first-local-add-SKILL.md"
+  },
+  "admission_status": "Complete role-matched source/native lifecycle repair accepted; current exact task controls and source/UI preservation verified. Normal signed publication/full remote readback and owned cleanup remain following gates; no whole-goal/model/GUI completion.",
+  "full_procedure_repair_2026_10_03": {
+    "at_utc": "2026-10-03T09:35:55.002902+00:00",
+    "source_relation": "Forward complete same-task source replacement/adaptation, not restored historical first authorship",
+    "complete_original_files": [
+      {
+        "package": "automation-governance",
+        "repo": "monoes/monomind",
+        "commit": "9332d4db922f1db0e13afa7c93f08834b23e9464",
+        "original_path": "packages/@monomind/cli/org-skills/automation-governance/SKILL.md",
+        "capture_path": "originals/automation-governance/SKILL.md",
+        "git_blob": "bfa36d7e618edda2007e3b0bbb0e73d8ce97e1cb",
+        "git_mode": "100644",
+        "bytes": 3011,
+        "sha256": "81a0422d866fd9c223c71ae1cc6e638d9a801baf4239bd5ae304f6552f6a6424",
+        "selected_release": "v2.22.0"
+      },
+      {
+        "package": "automation-governance",
+        "repo": "monoes/monomind",
+        "commit": "9332d4db922f1db0e13afa7c93f08834b23e9464",
+        "original_path": "LICENSE",
+        "capture_path": "originals/automation-governance/publisher-LICENSE",
+        "git_blob": "8d018c91dd7fb380a9832c0e100621a79f20e124",
+        "git_mode": "100644",
+        "bytes": 10761,
+        "sha256": "bcbe962a552866c88cb5ba31b1d860c7147a671cfed1ccf6bb0bd22ad5587f9d",
+        "selected_release": "v2.22.0"
+      }
+    ],
+    "full_selected_files": {
+      "LICENSE": {
+        "sha256": "bcbe962a552866c88cb5ba31b1d860c7147a671cfed1ccf6bb0bd22ad5587f9d",
+        "bytes": 10761,
+        "mode": 420
+      },
+      "SKILL.md": {
+        "sha256": "1b49d870ba2c11d4fa40d190106d265d107c212f76cf0a04324d8fd25d6a0308",
+        "bytes": 4982,
+        "mode": 420
+      },
+      "references/automation-governance.md": {
+        "sha256": "81a0422d866fd9c223c71ae1cc6e638d9a801baf4239bd5ae304f6552f6a6424",
+        "bytes": 3011,
+        "mode": 420
+      }
+    },
+    "preimage": "provenance/automation-governance/before-full-procedure-20261003",
+    "exact_reversible_entry_patch": "provenance/automation-governance/full-procedure-host-adaptation.patch",
+    "patch_contract": "git apply --unidiff-zero forward/reverse; remove exact candidate additions/emptydirs before original same-ID update on rollback",
+    "same_original_ID": "bec03811-07b4-4bbc-b5b3-10fa38432a1a",
+    "source_ID_UI_selectedconsumers_modes_preserved": true,
+    "final_native_fixture_lifecycle": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/final27-fixture-native-complete-source-lifecycle-acceptance.json",
+    "live_original_Manager": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/five-original-manager-live-sameID-update-acceptance.json",
+    "lateststable_attribution_andfullsource_parity": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/current-stable-two-publisher-full-source-delta.json",
+    "lateststable2sameID_updates": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/lateststable_final2_native_sameID_attribution_update.json",
+    "native_current_full27_reads": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/live-native-full-source-read-acceptance.json",
+    "actualHOME_Hermes_source_read": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/five-actualhome-Hermes-native-read-acceptance.json",
+    "complete_original_mode_reference_map": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/complete-fixed-source-mode-reference-map-acceptance.json",
+    "diagnostic_oroldcapture_parity_is_notcontent_sufficiency": true,
+    "not_claimed": [
+      "Historical original intellectual authorship/upstream absence",
+      "All current models or reliable natural triggering",
+      "Running GUI/user-session reload",
+      "Whole-goal completion"
+    ],
+    "publication_housekeeping": "Pending exact source/library remote readback and disposable fixture cleanup",
+    "important_source_qualifications": "Same-name Monomind governance full procedure andnotice, fixedsource. Native platform exact transaction/stop/authorization/notification boundaries; no job creation from research/repair and no mandatory score/100xload or new flow framework."
   }
 }

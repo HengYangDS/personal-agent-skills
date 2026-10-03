@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-lineage-v1",
   "package": "nightly-runner",
-  "source_class": "successful local Add of selected package bytes observed; external influence and first-ever authorship unresolved",
+  "source_class": "Complete versioned publisher distribution/adaptation; prior local capture/source_class is historical, not first authorship proof.",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
   "observed_at_utc": "2026-09-26T13:56:38.205935+00:00",
@@ -16,14 +16,38 @@
     "capture_manifest_sha256": "6c79b2fc2c63cdced1db9b1e54cc99de339120cd926bf8703a02155b429edde0"
   },
   "selected_source": {
-    "kind": "exact first successful local Add package",
-    "package_path": "skills/nightly-runner",
-    "files_sha256": {
-      "SKILL.md": "56a132334089187a336cf1a944e83bf054d4215194f73895391d9097a958c3f0",
-      "agents/openai.yaml": "5c6f759f6096e01c2aea2994c9a8b2d8053261fb45c80888e93f21fae01b7952"
+    "kind": "Complete fixed publisher distribution with exact source-mapped host entry",
+    "path": "skills/nightly-runner",
+    "files": {
+      "LICENSE": {
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": 420
+      },
+      "SKILL.md": {
+        "sha256": "cdcd235df73a705b33edee1656efdab33d15d3029309ca936206462d00f660e9",
+        "bytes": 4756,
+        "mode": 420
+      },
+      "agents/openai.yaml": {
+        "sha256": "5c6f759f6096e01c2aea2994c9a8b2d8053261fb45c80888e93f21fae01b7952",
+        "bytes": 164,
+        "mode": 420
+      },
+      "references/ci-cd-and-automation.md": {
+        "sha256": "a6ed8ed56456b01ff8314c44eefc69897d9905ae4e06bb2b7036286efb79b5f0",
+        "bytes": 11332,
+        "mode": 420
+      }
     },
-    "active_codex_package": "/Users/yheng/.codex/skills/nightly-runner",
-    "active_files_match_source_at_readback": true
+    "file_count": 4,
+    "same_original_Manager_ID": "3db6fae4-5350-440a-910a-366bed1a0602",
+    "selected_consumers": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "previous_card_publisher_ancestry_proved": false
   },
   "prior_admission_evidence": {
     "decision": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/nightly-runner-local-repair-2026-09-26/decision.md",
@@ -60,9 +84,9 @@
   "runtime_risk": {
     "level": "medium",
     "basis": "A scheduling recommendation can become a recurring job with ongoing cost or user-visible notifications if implemented without an owner.",
-    "controls": "Do not create an automation unless explicitly requested; prefer existing CI and verify cadence and stop conditions.",
-    "reviewed_entry_sha256": "56a132334089187a336cf1a944e83bf054d4215194f73895391d9097a958c3f0",
-    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "controls": "Complete unchanged publisher resources with source-mapped authority/effect/example qualifications, exact task/owner scope and native rollout/rollback; no implicit install, scheduler/model/credential/foreground/global policy change.",
+    "reviewed_entry_sha256": "cdcd235df73a705b33edee1656efdab33d15d3029309ca936206462d00f660e9",
+    "reviewed_at_utc": "2026-10-03T09:35:55.002902+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   },
   "complete_original_source_review_2026_10_02": {
@@ -90,5 +114,92 @@
     "remaining": "Historical exact upstream ancestry and useful current task equivalence are unproved where stated; do not replace with unrelated same-name packages.",
     "whole_goal_complete": false,
     "scope_difference": "The similar-name complete source invokes Windows PowerShell, Unity title-specific queues, repeated runs and receipt scripts. This is not the current generic cadence review and does not authorize a scheduler or original-script execution."
+  },
+  "historical_selected_source_before_full_procedure_2026_10_03": {
+    "kind": "exact first successful local Add package",
+    "package_path": "skills/nightly-runner",
+    "files_sha256": {
+      "SKILL.md": "56a132334089187a336cf1a944e83bf054d4215194f73895391d9097a958c3f0",
+      "agents/openai.yaml": "5c6f759f6096e01c2aea2994c9a8b2d8053261fb45c80888e93f21fae01b7952"
+    },
+    "active_codex_package": "/Users/yheng/.codex/skills/nightly-runner",
+    "active_files_match_source_at_readback": true
+  },
+  "admission_status": "Complete role-matched source/native lifecycle repair accepted; current exact task controls and source/UI preservation verified. Normal signed publication/full remote readback and owned cleanup remain following gates; no whole-goal/model/GUI completion.",
+  "full_procedure_repair_2026_10_03": {
+    "at_utc": "2026-10-03T09:35:55.002902+00:00",
+    "source_relation": "Forward complete same-task source replacement/adaptation, not restored historical first authorship",
+    "complete_original_files": [
+      {
+        "package": "ci-cd-and-automation",
+        "repo": "addyosmani/agent-skills",
+        "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+        "original_path": "skills/ci-cd-and-automation/SKILL.md",
+        "capture_path": "originals/ci-cd-and-automation/SKILL.md",
+        "git_blob": "118456fcb10225c030769a4fee7815b9c536b0ce",
+        "git_mode": "100644",
+        "bytes": 11332,
+        "sha256": "a6ed8ed56456b01ff8314c44eefc69897d9905ae4e06bb2b7036286efb79b5f0",
+        "historical_captured_commit": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "selected_release": "0.6.12"
+      },
+      {
+        "package": "ci-cd-and-automation",
+        "repo": "addyosmani/agent-skills",
+        "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+        "original_path": "LICENSE",
+        "capture_path": "originals/ci-cd-and-automation/publisher-LICENSE",
+        "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+        "git_mode": "100644",
+        "bytes": 1068,
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "historical_captured_commit": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+        "selected_release": "0.6.12"
+      }
+    ],
+    "full_selected_files": {
+      "LICENSE": {
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068,
+        "mode": 420
+      },
+      "SKILL.md": {
+        "sha256": "cdcd235df73a705b33edee1656efdab33d15d3029309ca936206462d00f660e9",
+        "bytes": 4756,
+        "mode": 420
+      },
+      "agents/openai.yaml": {
+        "sha256": "5c6f759f6096e01c2aea2994c9a8b2d8053261fb45c80888e93f21fae01b7952",
+        "bytes": 164,
+        "mode": 420
+      },
+      "references/ci-cd-and-automation.md": {
+        "sha256": "a6ed8ed56456b01ff8314c44eefc69897d9905ae4e06bb2b7036286efb79b5f0",
+        "bytes": 11332,
+        "mode": 420
+      }
+    },
+    "preimage": "provenance/nightly-runner/before-full-procedure-20261003",
+    "exact_reversible_entry_patch": "provenance/nightly-runner/full-procedure-host-adaptation.patch",
+    "patch_contract": "git apply --unidiff-zero forward/reverse; remove exact candidate additions/emptydirs before original same-ID update on rollback",
+    "same_original_ID": "3db6fae4-5350-440a-910a-366bed1a0602",
+    "source_ID_UI_selectedconsumers_modes_preserved": true,
+    "final_native_fixture_lifecycle": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/final27-fixture-native-complete-source-lifecycle-acceptance.json",
+    "live_original_Manager": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/five-original-manager-live-sameID-update-acceptance.json",
+    "lateststable_attribution_andfullsource_parity": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/current-stable-two-publisher-full-source-delta.json",
+    "lateststable2sameID_updates": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/lateststable_final2_native_sameID_attribution_update.json",
+    "native_current_full27_reads": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/live-native-full-source-read-acceptance.json",
+    "actualHOME_Hermes_source_read": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/five-actualhome-Hermes-native-read-acceptance.json",
+    "complete_original_mode_reference_map": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/complete-fixed-source-mode-reference-map-acceptance.json",
+    "diagnostic_oroldcapture_parity_is_notcontent_sufficiency": true,
+    "not_claimed": [
+      "Historical original intellectual authorship/upstream absence",
+      "All current models or reliable natural triggering",
+      "Running GUI/user-session reload",
+      "Whole-goal completion"
+    ],
+    "publication_housekeeping": "Pending exact source/library remote readback and disposable fixture cleanup",
+    "original_native_CI_positive_negative": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/original-native-declarative-CI-positive-negative-acceptance.json",
+    "scope": "Exact task/native source/CI-schema controls only, not live job/service runtime, actual user deploy or schedule created."
   }
 }
