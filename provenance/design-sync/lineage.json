@@ -1,8 +1,8 @@
 {
   "schema_version": "personal-agent-skill-historical-capture-v1",
   "package": "design-sync",
-  "admission_status": "selected local historical package; managed Codex deployment; publisher original not proven",
-  "source_class": "successful local Add of this package version observed",
+  "admission_status": "Complete role-matched forward source replacement/adaptation accepted for current original native source/lifecycle and exact task controls; normal remote publication and owned cleanup are separate pending checks.",
+  "source_class": "Versioned maintained full publisher distribution/adaptation; historical first authorship of former card remains unresolved.",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
   "first_observed_add": {
@@ -59,9 +59,176 @@
   "runtime_risk": {
     "level": "medium",
     "basis": "The installed instructions may create or edit task-owned local files, code, configuration, or derived artifacts.",
-    "controls": "Resolve the exact owner and target before writing; use focused tests, content checks, and a reversible local change.",
-    "reviewed_entry_sha256": "4d3154ed96cfa007faa114ead966476f8414df39e4f5d2432330b5e94cb65962",
-    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "controls": "Exact task/owner scope, unchanged complete publisher procedures, explicit host/example qualifications, native resource read and rollback; no implicit install, cloud write, user foreground, model/policy change or credentials.",
+    "reviewed_entry_sha256": "973a6528d42593395c0383f9ee20cb005fc2cbd93fcea38c2eb958629a3c4937",
+    "reviewed_at_utc": "2026-10-03T08:56:14.280935+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "selected_source": {
+    "kind": "Full fixed publisher procedures with source-mapped host entry; versioned maintained distribution",
+    "path": "skills/design-sync",
+    "file_count": 7,
+    "files": {
+      "LICENSE": {
+        "sha256": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823",
+        "bytes": 1059,
+        "mode": 420
+      },
+      "SKILL.md": {
+        "sha256": "973a6528d42593395c0383f9ee20cb005fc2cbd93fcea38c2eb958629a3c4937",
+        "bytes": 6047,
+        "mode": 420
+      },
+      "agents/openai.yaml": {
+        "sha256": "10fa5b35f8b5115c9d67898a1d3fa33135f121a2f475a6da54b53b6f5263a633",
+        "bytes": 148,
+        "mode": 420
+      },
+      "references/web-design-reviewer/publisher-LICENSE": {
+        "sha256": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823",
+        "bytes": 1059,
+        "mode": 420
+      },
+      "references/web-design-reviewer/references/framework-fixes.md": {
+        "sha256": "e678c549dd5f69094d53eb5785f0c34ae4cd150a92ac1f79785065fc835276f6",
+        "bytes": 7437,
+        "mode": 420
+      },
+      "references/web-design-reviewer/references/visual-checklist.md": {
+        "sha256": "1b69f0544481861186705f8446f1b44040d9a9879cfa7ba363a44afe7e5ad510",
+        "bytes": 5989,
+        "mode": 420
+      },
+      "references/web-design-reviewer/web-design-reviewer.md": {
+        "sha256": "a08a147cfe555dabe30f2c8f2e267f287e992f74f2b802e68989884338e23b17",
+        "bytes": 10657,
+        "mode": 420
+      }
+    },
+    "same_Manager_ID": "8b24efe9-37c3-45e6-ab70-c52d7a7c82bf",
+    "selected_consumers": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "publisher_ancestry_of_previous_card_proved": false
+  },
+  "full_procedure_repair_2026_10_03": {
+    "at_utc": "2026-10-03T08:56:14.280935+00:00",
+    "status": "Live complete-source same-ID update and native source/task/lifecycle acceptance; publication/cleanup pending exact subsequent readback",
+    "source_relation": "Forward same-task replacement/adaptation, not historical publisher restoration; old card/full sources retained",
+    "publisher_packages": [
+      {
+        "repo": "github/awesome-copilot",
+        "sha": "143a3d976b3c1603cc8932984d5e1f28501cb5fc",
+        "root": "web-design-reviewer",
+        "prefix": "skills/web-design-reviewer/",
+        "extras": [
+          "LICENSE"
+        ]
+      }
+    ],
+    "complete_original_files": [
+      {
+        "selected_package": "web-design-reviewer",
+        "repository": "https://github.com/github/awesome-copilot",
+        "commit": "143a3d976b3c1603cc8932984d5e1f28501cb5fc",
+        "original_path": "LICENSE",
+        "capture_path": "originals/web-design-reviewer/publisher-LICENSE",
+        "git_blob": "89bc5e962c9944cdb050887062afdaaf89be504a",
+        "git_mode": "100644",
+        "sha256": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823",
+        "bytes": 1059
+      },
+      {
+        "selected_package": "web-design-reviewer",
+        "repository": "https://github.com/github/awesome-copilot",
+        "commit": "143a3d976b3c1603cc8932984d5e1f28501cb5fc",
+        "original_path": "skills/web-design-reviewer/SKILL.md",
+        "capture_path": "originals/web-design-reviewer/SKILL.md",
+        "git_blob": "21764d37e99e24b2f4f0df3ea9fbbe099f0b739b",
+        "git_mode": "100644",
+        "sha256": "a08a147cfe555dabe30f2c8f2e267f287e992f74f2b802e68989884338e23b17",
+        "bytes": 10657
+      },
+      {
+        "selected_package": "web-design-reviewer",
+        "repository": "https://github.com/github/awesome-copilot",
+        "commit": "143a3d976b3c1603cc8932984d5e1f28501cb5fc",
+        "original_path": "skills/web-design-reviewer/references/framework-fixes.md",
+        "capture_path": "originals/web-design-reviewer/references/framework-fixes.md",
+        "git_blob": "d400ca14d71e23f2e94a552cc41be882df423ff6",
+        "git_mode": "100644",
+        "sha256": "e678c549dd5f69094d53eb5785f0c34ae4cd150a92ac1f79785065fc835276f6",
+        "bytes": 7437
+      },
+      {
+        "selected_package": "web-design-reviewer",
+        "repository": "https://github.com/github/awesome-copilot",
+        "commit": "143a3d976b3c1603cc8932984d5e1f28501cb5fc",
+        "original_path": "skills/web-design-reviewer/references/visual-checklist.md",
+        "capture_path": "originals/web-design-reviewer/references/visual-checklist.md",
+        "git_blob": "24346c54918a6caf0374931c502f605f20ff1b9b",
+        "git_mode": "100644",
+        "sha256": "1b69f0544481861186705f8446f1b44040d9a9879cfa7ba363a44afe7e5ad510",
+        "bytes": 5989
+      }
+    ],
+    "complete_selected_files": {
+      "LICENSE": {
+        "sha256": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823",
+        "bytes": 1059,
+        "mode": 420
+      },
+      "SKILL.md": {
+        "sha256": "973a6528d42593395c0383f9ee20cb005fc2cbd93fcea38c2eb958629a3c4937",
+        "bytes": 6047,
+        "mode": 420
+      },
+      "agents/openai.yaml": {
+        "sha256": "10fa5b35f8b5115c9d67898a1d3fa33135f121a2f475a6da54b53b6f5263a633",
+        "bytes": 148,
+        "mode": 420
+      },
+      "references/web-design-reviewer/publisher-LICENSE": {
+        "sha256": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823",
+        "bytes": 1059,
+        "mode": 420
+      },
+      "references/web-design-reviewer/references/framework-fixes.md": {
+        "sha256": "e678c549dd5f69094d53eb5785f0c34ae4cd150a92ac1f79785065fc835276f6",
+        "bytes": 7437,
+        "mode": 420
+      },
+      "references/web-design-reviewer/references/visual-checklist.md": {
+        "sha256": "1b69f0544481861186705f8446f1b44040d9a9879cfa7ba363a44afe7e5ad510",
+        "bytes": 5989,
+        "mode": 420
+      },
+      "references/web-design-reviewer/web-design-reviewer.md": {
+        "sha256": "a08a147cfe555dabe30f2c8f2e267f287e992f74f2b802e68989884338e23b17",
+        "bytes": 10657,
+        "mode": 420
+      }
+    },
+    "preimage": "provenance/design-sync/before-full-procedure-20261003",
+    "reversible_entry_patch": "provenance/design-sync/full-procedure-host-adaptation.patch",
+    "patch_contract": "git apply --unidiff-zero; checked forward/reverse exact original bytes",
+    "same_ID": "8b24efe9-37c3-45e6-ab70-c52d7a7c82bf",
+    "UI_andnative_selections_preserved": true,
+    "native_fixture_lifecycle": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/refactor-visual-full-procedure-20261003/final22-fixture-native-complete-source-lifecycle-acceptance.json",
+    "live_same_ID_update": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/refactor-visual-full-procedure-20261003/live-final22-original-manager-update-acceptance.json",
+    "current_native_complete_readers": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/refactor-visual-full-procedure-20261003/live-native-full-source-read-acceptance.json",
+    "actual_HOME_Hermes_complete_read": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/refactor-visual-full-procedure-20261003/actual-home-Hermes-full22-native-read-acceptance.json",
+    "historical_orcurrent_local_capture_parity_is_not_instructional_sufficiency": true,
+    "not_claimed": [
+      "Historical first authorship or missing upstream absence",
+      "Model superiority or reliable natural triggering",
+      "All running GUI/user-session reload",
+      "Whole goal complete"
+    ],
+    "native_rendered_task": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/refactor-visual-full-procedure-20261003/actual-rendered-design-andimage-semantic-acceptance.json",
+    "native_Claude_collision": "Independently owned builtin design-sync is remote Claude Design upload; preserved, distinguished by builtin/origin and full description. Native user package withdrawal refuses local aliases while builtin remains.",
+    "collision_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/refactor-visual-full-procedure-20261003/native-Claude-builtin-design-sync-source-separation.json"
   }
 }
