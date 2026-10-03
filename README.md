@@ -19,7 +19,7 @@ For native task setup and the closed actual-home domain trial, read the [native 
 
 ## Use the installed native owner
 
-On this host, the current physical library is `/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills`. Native status may report its external-state namespace alias as `base_dir`; the package root must remain the physical directory. Resolve it again from original `repo status` and an actual managed link before operating. The native configuration owner is `~/Library/Application Support/skills-manager/repo-config.json`.
+The original Skills Manager owns library installation, source bindings, preset membership and explicit deployment. Its native configuration is stored in `~/Library/Application Support/skills-manager/repo-config.json`; that file is configuration data, not another manager. On this host, the current physical library is `/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills`. Native status may report its external-state namespace alias as `base_dir`; the package root must remain the physical directory. Resolve it again from original `repo status` and an actual managed link before operating.
 
 Read the [complete installed manager procedure](/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/manage-skills/SKILL.md), run its unmodified resolver, then use the printed executable with explicit `--skills-root` and `--json` for parsed output. The PATH entry points relatively to the App-published stamped bridge; `BRIDGE_BROKEN` requires stopping rather than another binary or a manual bridge replacement. The [installation-owner closure](provenance/agents-installed-2026-09-30.md#native-cli-installation-owner-convergence) records original native validation and exact rollback.
 
