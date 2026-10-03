@@ -1,15 +1,35 @@
 {
   "schema_version": "personal-agent-skill-lineage-v1",
   "package": "weekly-local-ops-sweep",
-  "source_class": "locally-maintained-adaptation-of-captured-local-version",
+  "source_class": "Source-versioned complete fixed publisher same-task forward adaptation; former short-card ancestry not inferred",
   "publisher_original_proven": false,
   "selected_source": {
-    "kind": "successful-local-delete-and-add-capture",
-    "timestamp_utc": "2026-07-04T06:57:48.755Z",
-    "archive_record_line": 7308,
-    "archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
-    "entry_sha256": "83336caac20873ffcd8bca2968ba6e90c3060ad356d0245ca411d5f5ce21b92c",
-    "relative_capture": "provenance/weekly-local-ops-sweep/first-local-add-SKILL.md"
+    "kind": "complete-fixed-publisher-forward-adaptation",
+    "versioned_path": "skills/weekly-local-ops-sweep",
+    "full_originals": "provenance/weekly-local-ops-sweep/publisher-complete-20261003",
+    "full_files": {
+      "LICENSE": {
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "mode": 420
+      },
+      "SKILL.md": {
+        "bytes": 4873,
+        "sha256": "a43cda9cc7f22e1d14c55555631d649f4298a9a3b5a95b39bc578fb3effa25fb",
+        "mode": 420
+      },
+      "references/weekly-review-planning/publisher-LICENSE": {
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "mode": 420
+      },
+      "references/weekly-review-planning/weekly-review-planning.md": {
+        "bytes": 3975,
+        "sha256": "a689257facb937cfca9bc5507dd9e729f287f0cd3f6abbf73448eb25f73fbaab",
+        "mode": 420
+      }
+    },
+    "preimage": "provenance/weekly-local-ops-sweep/before-full-procedure-20261003"
   },
   "adaptation": {
     "kind": "task-grounded-output-shape-clarification",
@@ -36,10 +56,91 @@
   },
   "runtime_risk": {
     "level": "medium",
-    "basis": "The installed instructions may create or edit task-owned local files, code, configuration, or derived artifacts.",
-    "controls": "Resolve the exact owner and target before writing; use focused tests, content checks, and a reversible local change.",
-    "reviewed_entry_sha256": "0f52ea08eee1004f30f039d66af7992006f7a73cdcaf20c64f6bcf97cd9cc41f",
-    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
-    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+    "basis": "Exact installed procedure may read public/source files and run requested native helpers/tasks with bounded outputs; no automatic credential/model/provider/service changes",
+    "controls": "Keep task-selected native owner and explicit allowed inputs/effects; no secret/session/account collection, natural-trigger/quality claim or timer",
+    "reviewed_entry_sha256": "a43cda9cc7f22e1d14c55555631d649f4298a9a3b5a95b39bc578fb3effa25fb",
+    "reviewed_at_utc": "2026-10-03T10:38:41.329758+00:00"
+  },
+  "historical_selected_source_before_full_procedure_2026_10_03": {
+    "kind": "successful-local-delete-and-add-capture",
+    "timestamp_utc": "2026-07-04T06:57:48.755Z",
+    "archive_record_line": 7308,
+    "archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
+    "entry_sha256": "83336caac20873ffcd8bca2968ba6e90c3060ad356d0245ca411d5f5ce21b92c",
+    "relative_capture": "provenance/weekly-local-ops-sweep/first-local-add-SKILL.md"
+  },
+  "admission_status": "Complete fixed same-task publisher source resources/notices, original same-ID update/read/withdraw/refusal/restore/rollback and relevant native task controls accepted; natural triggering/running GUI/whole-goal separate",
+  "full_procedure_repair_2026_10_03": {
+    "at_utc": "2026-10-03T10:38:41.329758+00:00",
+    "source_relation": "Complete fixed same-task forward replacement/adaptation, not established historical ancestry",
+    "publisher_complete_sources": {
+      "directories": [
+        "weekly-review-planning"
+      ],
+      "originals": "provenance/weekly-local-ops-sweep/publisher-complete-20261003",
+      "fixed_publishers": [
+        {
+          "repository": "https://github.com/NousResearch/hermes-agent",
+          "commit": "f97608f178d1ffeca59860195ab7da295f7c8e5f",
+          "path": "skills/productivity/weekly-review-planning",
+          "stable_release": "v2026.9.24",
+          "license": "MIT"
+        }
+      ]
+    },
+    "complete_selected_files": {
+      "LICENSE": {
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "mode": 420
+      },
+      "SKILL.md": {
+        "bytes": 4873,
+        "sha256": "a43cda9cc7f22e1d14c55555631d649f4298a9a3b5a95b39bc578fb3effa25fb",
+        "mode": 420
+      },
+      "references/weekly-review-planning/publisher-LICENSE": {
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "mode": 420
+      },
+      "references/weekly-review-planning/weekly-review-planning.md": {
+        "bytes": 3975,
+        "sha256": "a689257facb937cfca9bc5507dd9e729f287f0cd3f6abbf73448eb25f73fbaab",
+        "mode": 420
+      }
+    },
+    "exact_preimage": "provenance/weekly-local-ops-sweep/before-full-procedure-20261003",
+    "exact_reversible_entry_patch": "provenance/weekly-local-ops-sweep/full-procedure-host-adaptation.patch",
+    "same_original_ID": "2798114b-8714-4106-80fd-d1e98b89906e",
+    "same_description_UI_selectedconsumers": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "original_fixture_update_withdraw_refusal_restore_exactrollback": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/seven-fixture-native-complete-source-lifecycle-acceptance.json",
+    "native_tasks": {
+      "helpers": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/original-seven-helper-andquant-control-acceptance.json",
+      "native_inventory": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-plugin-inventory-actual-task-acceptance.json",
+      "public_ticker": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/official-public-ticker-native-task-acceptance.json",
+      "invalid_public_body_refusal": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/public200-invalid-marketbody-refusal-acceptance.json",
+      "replay": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Promptfoo-original-trace-replay-acceptance.json",
+      "local_review": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/coordinator-full-source-weekly-task-acceptance.json"
+    },
+    "source_identity_andfilename_map": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/complete-seven-publisher-file-mapping.json",
+    "CRLF_original_source_preserved_andnative_display_normalization_separate": true,
+    "no_new_runtime_controller_orvendor_patch": true,
+    "live_update_native_reader_publication_housekeeping": "Live original same-ID update and complete selected native reading accepted; exact normal signed publication and fixture housekeeping pending",
+    "not_claimed": [
+      "Historical original intellectual authorship/upstream absence",
+      "Model superiority or reliable spontaneous triggering",
+      "Running GUI reload or whole-goal completion"
+    ],
+    "complete_original_source_mode_reference_map": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/seven-full-original-bytes-mode-reference-map-acceptance.json",
+    "live_original_Manager": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/seven-original-Manager-live-sameID-update-acceptance.json",
+    "live_current_full_native_read": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/live-native-full75-selected-source-read-acceptance.json",
+    "actualHOME_Hermes_native_read": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/actualhome-Hermes-full69-read-acceptance.json",
+    "exact_original_reference_filename_patch": null,
+    "original_reference_patch_acceptance": null
   }
 }

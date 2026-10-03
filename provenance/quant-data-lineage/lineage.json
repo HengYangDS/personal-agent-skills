@@ -1,16 +1,95 @@
 {
   "schema_version": "personal-agent-skill-lineage-v1",
   "package": "quant-data-lineage",
-  "source_class": "locally-maintained-adaptation-of-captured-local-entrypoint",
+  "source_class": "Source-versioned complete fixed publisher same-task forward adaptation; former short-card ancestry not inferred",
   "publisher_original_proven": false,
   "selected_source": {
-    "kind": "first-successful-local-add-capture",
-    "timestamp_utc": "2026-07-04T06:57:48.755Z",
-    "archive_record_line": 7308,
-    "archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
-    "entry_sha256": "8e37dcd746c48e88b40d86d062749db90c92a4587f1b13d93df4d483f638fdc9",
-    "relative_capture": "provenance/quant-data-lineage/first-local-add-SKILL.md",
-    "later_identical_readback_record_line": 7555
+    "kind": "complete-fixed-publisher-forward-adaptation",
+    "versioned_path": "skills/quant-data-lineage",
+    "full_originals": "provenance/quant-data-lineage/publisher-complete-20261003",
+    "full_files": {
+      "LICENSE.e-eight": {
+        "bytes": 1066,
+        "sha256": "338de3825978cd40567f60f2feedded8a85324465b729e212aece3b765a2e2c0",
+        "mode": 420
+      },
+      "LICENSE.j4flmao": {
+        "bytes": 1064,
+        "sha256": "b6b8d73f01a48d1411da29d8196e2d85cd91cc9e8d7ae6ac4863ae7e06e6d314",
+        "mode": 420
+      },
+      "SKILL.md": {
+        "bytes": 5901,
+        "sha256": "033883f7539d746d930f3ee2d29399c7555ca1ce4298f9f68aa6c5d85f3fbfbf",
+        "mode": 420
+      },
+      "references/data-lineage/LICENSE": {
+        "bytes": 1064,
+        "sha256": "b6b8d73f01a48d1411da29d8196e2d85cd91cc9e8d7ae6ac4863ae7e06e6d314",
+        "mode": 420
+      },
+      "references/data-lineage/data-lineage.md": {
+        "bytes": 20552,
+        "sha256": "d9a01355b2dbcc2b6111fcc4130787d27448410023302b1f7b6a46dc0fdc45fc",
+        "mode": 420
+      },
+      "references/data-lineage/references/column-lineage.md": {
+        "bytes": 9235,
+        "sha256": "38ba530576cfe49ce120118bcdfa906a360bc53a6e8dfd389c8e943baa3158b7",
+        "mode": 420
+      },
+      "references/data-lineage/references/lineage-automation.md": {
+        "bytes": 928,
+        "sha256": "99168a5674973ea640d8f56cc50a967ba2f97754115dde5ded43504a70952d26",
+        "mode": 420
+      },
+      "references/data-lineage/references/lineage-governance.md": {
+        "bytes": 949,
+        "sha256": "528a9544626565b7dba3cdc8e41d1a0ed270838a63e29e33d72539646133c471",
+        "mode": 420
+      },
+      "references/data-lineage/references/lineage-graph-model.md": {
+        "bytes": 4388,
+        "sha256": "63e6f503feeb8794a4bd1abc9321e89c2be5fc98c7fb648e89da1a1c0cd28e6c",
+        "mode": 420
+      },
+      "references/data-lineage/references/lineage-impact-analysis.md": {
+        "bytes": 5683,
+        "sha256": "626d020becb527a7d26e92797be1bc1d5aa530609ff8250326030823f02769be",
+        "mode": 420
+      },
+      "references/data-lineage/references/lineage-tools.md": {
+        "bytes": 8092,
+        "sha256": "de04b89dd81bf8fd04a144f0ec1563f57c845e8ac48b9a515a9fbfe2cd9321ad",
+        "mode": 420
+      },
+      "references/data-lineage/references/lineage-visualization.md": {
+        "bytes": 5005,
+        "sha256": "b22e39f7dea6e8922260c3b7a148304b14c47f4749c8be738980d0d190ae0ac4",
+        "mode": 420
+      },
+      "references/data-lineage/references/openlineage-integration.md": {
+        "bytes": 2974,
+        "sha256": "9998bc7b24ee086286c16e01f87bb7ec244abf6ce52a71246354726ba0d48570",
+        "mode": 420
+      },
+      "references/run-provenance/publisher-LICENSE": {
+        "bytes": 1066,
+        "sha256": "338de3825978cd40567f60f2feedded8a85324465b729e212aece3b765a2e2c0",
+        "mode": 420
+      },
+      "references/run-provenance/run-provenance.md": {
+        "bytes": 4879,
+        "sha256": "27a463630ad0776b72549be39af13732da3e9ef24b8149295742694607cb702c",
+        "mode": 420
+      },
+      "references/run-provenance/scripts/manifest.py": {
+        "bytes": 10098,
+        "sha256": "0c1167cf732b13c21ed02afca0391602c1fd237644d5cf03334fd0b12719d9b9",
+        "mode": 420
+      }
+    },
+    "preimage": "provenance/quant-data-lineage/before-full-procedure-20261003"
   },
   "adaptation": {
     "kind": "task-grounded-source-fidelity-repair",
@@ -38,10 +117,160 @@
   },
   "runtime_risk": {
     "level": "medium",
-    "basis": "The installed instructions may inspect repository, workstation, meeting, screenshot, or dataset context whose scope or contents can be sensitive.",
-    "controls": "Read only the exact task scope; avoid exporting private inputs and verify any derived claim against current evidence.",
-    "reviewed_entry_sha256": "0e413eef9e427c224db9718d21427f04154338d372e6e4ae053b9aaeff2c98ea",
-    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
-    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+    "basis": "Exact installed procedure may read public/source files and run requested native helpers/tasks with bounded outputs; no automatic credential/model/provider/service changes",
+    "controls": "Keep task-selected native owner and explicit allowed inputs/effects; no secret/session/account collection, natural-trigger/quality claim or timer",
+    "reviewed_entry_sha256": "033883f7539d746d930f3ee2d29399c7555ca1ce4298f9f68aa6c5d85f3fbfbf",
+    "reviewed_at_utc": "2026-10-03T10:38:41.329758+00:00"
+  },
+  "historical_selected_source_before_full_procedure_2026_10_03": {
+    "kind": "first-successful-local-add-capture",
+    "timestamp_utc": "2026-07-04T06:57:48.755Z",
+    "archive_record_line": 7308,
+    "archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
+    "entry_sha256": "8e37dcd746c48e88b40d86d062749db90c92a4587f1b13d93df4d483f638fdc9",
+    "relative_capture": "provenance/quant-data-lineage/first-local-add-SKILL.md",
+    "later_identical_readback_record_line": 7555
+  },
+  "admission_status": "Complete fixed same-task publisher source resources/notices, original same-ID update/read/withdraw/refusal/restore/rollback and relevant native task controls accepted; natural triggering/running GUI/whole-goal separate",
+  "full_procedure_repair_2026_10_03": {
+    "at_utc": "2026-10-03T10:38:41.329758+00:00",
+    "source_relation": "Complete fixed same-task forward replacement/adaptation, not established historical ancestry",
+    "publisher_complete_sources": {
+      "directories": [
+        "run-provenance",
+        "data-lineage-original"
+      ],
+      "originals": "provenance/quant-data-lineage/publisher-complete-20261003",
+      "fixed_publishers": [
+        {
+          "repository": "https://github.com/e-eight/scicomp-skills",
+          "commit": "2401c9f165320fb0c1fdd879b3fb63e264f138d5",
+          "path": "skills/run-provenance",
+          "stable_release": null,
+          "license": "MIT"
+        },
+        {
+          "repository": "https://github.com/j4flmao/agent-skills",
+          "commit": "d9f812988c8926767ee96f66c1a340d65b595799",
+          "path": "skills/data/data-lineage",
+          "stable_release": null,
+          "license": "MIT"
+        }
+      ]
+    },
+    "complete_selected_files": {
+      "LICENSE.e-eight": {
+        "bytes": 1066,
+        "sha256": "338de3825978cd40567f60f2feedded8a85324465b729e212aece3b765a2e2c0",
+        "mode": 420
+      },
+      "LICENSE.j4flmao": {
+        "bytes": 1064,
+        "sha256": "b6b8d73f01a48d1411da29d8196e2d85cd91cc9e8d7ae6ac4863ae7e06e6d314",
+        "mode": 420
+      },
+      "SKILL.md": {
+        "bytes": 5901,
+        "sha256": "033883f7539d746d930f3ee2d29399c7555ca1ce4298f9f68aa6c5d85f3fbfbf",
+        "mode": 420
+      },
+      "references/data-lineage/LICENSE": {
+        "bytes": 1064,
+        "sha256": "b6b8d73f01a48d1411da29d8196e2d85cd91cc9e8d7ae6ac4863ae7e06e6d314",
+        "mode": 420
+      },
+      "references/data-lineage/data-lineage.md": {
+        "bytes": 20552,
+        "sha256": "d9a01355b2dbcc2b6111fcc4130787d27448410023302b1f7b6a46dc0fdc45fc",
+        "mode": 420
+      },
+      "references/data-lineage/references/column-lineage.md": {
+        "bytes": 9235,
+        "sha256": "38ba530576cfe49ce120118bcdfa906a360bc53a6e8dfd389c8e943baa3158b7",
+        "mode": 420
+      },
+      "references/data-lineage/references/lineage-automation.md": {
+        "bytes": 928,
+        "sha256": "99168a5674973ea640d8f56cc50a967ba2f97754115dde5ded43504a70952d26",
+        "mode": 420
+      },
+      "references/data-lineage/references/lineage-governance.md": {
+        "bytes": 949,
+        "sha256": "528a9544626565b7dba3cdc8e41d1a0ed270838a63e29e33d72539646133c471",
+        "mode": 420
+      },
+      "references/data-lineage/references/lineage-graph-model.md": {
+        "bytes": 4388,
+        "sha256": "63e6f503feeb8794a4bd1abc9321e89c2be5fc98c7fb648e89da1a1c0cd28e6c",
+        "mode": 420
+      },
+      "references/data-lineage/references/lineage-impact-analysis.md": {
+        "bytes": 5683,
+        "sha256": "626d020becb527a7d26e92797be1bc1d5aa530609ff8250326030823f02769be",
+        "mode": 420
+      },
+      "references/data-lineage/references/lineage-tools.md": {
+        "bytes": 8092,
+        "sha256": "de04b89dd81bf8fd04a144f0ec1563f57c845e8ac48b9a515a9fbfe2cd9321ad",
+        "mode": 420
+      },
+      "references/data-lineage/references/lineage-visualization.md": {
+        "bytes": 5005,
+        "sha256": "b22e39f7dea6e8922260c3b7a148304b14c47f4749c8be738980d0d190ae0ac4",
+        "mode": 420
+      },
+      "references/data-lineage/references/openlineage-integration.md": {
+        "bytes": 2974,
+        "sha256": "9998bc7b24ee086286c16e01f87bb7ec244abf6ce52a71246354726ba0d48570",
+        "mode": 420
+      },
+      "references/run-provenance/publisher-LICENSE": {
+        "bytes": 1066,
+        "sha256": "338de3825978cd40567f60f2feedded8a85324465b729e212aece3b765a2e2c0",
+        "mode": 420
+      },
+      "references/run-provenance/run-provenance.md": {
+        "bytes": 4879,
+        "sha256": "27a463630ad0776b72549be39af13732da3e9ef24b8149295742694607cb702c",
+        "mode": 420
+      },
+      "references/run-provenance/scripts/manifest.py": {
+        "bytes": 10098,
+        "sha256": "0c1167cf732b13c21ed02afca0391602c1fd237644d5cf03334fd0b12719d9b9",
+        "mode": 420
+      }
+    },
+    "exact_preimage": "provenance/quant-data-lineage/before-full-procedure-20261003",
+    "exact_reversible_entry_patch": "provenance/quant-data-lineage/full-procedure-host-adaptation.patch",
+    "same_original_ID": "4eaf05a2-51c6-45e9-9ec8-7027a73ebd21",
+    "same_description_UI_selectedconsumers": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "original_fixture_update_withdraw_refusal_restore_exactrollback": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/seven-fixture-native-complete-source-lifecycle-acceptance.json",
+    "native_tasks": {
+      "helpers": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/original-seven-helper-andquant-control-acceptance.json",
+      "native_inventory": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-plugin-inventory-actual-task-acceptance.json",
+      "public_ticker": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/official-public-ticker-native-task-acceptance.json",
+      "invalid_public_body_refusal": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/public200-invalid-marketbody-refusal-acceptance.json",
+      "replay": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Promptfoo-original-trace-replay-acceptance.json",
+      "local_review": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/coordinator-full-source-weekly-task-acceptance.json"
+    },
+    "source_identity_andfilename_map": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/complete-seven-publisher-file-mapping.json",
+    "CRLF_original_source_preserved_andnative_display_normalization_separate": true,
+    "no_new_runtime_controller_orvendor_patch": true,
+    "live_update_native_reader_publication_housekeeping": "Live original same-ID update and complete selected native reading accepted; exact normal signed publication and fixture housekeeping pending",
+    "not_claimed": [
+      "Historical original intellectual authorship/upstream absence",
+      "Model superiority or reliable spontaneous triggering",
+      "Running GUI reload or whole-goal completion"
+    ],
+    "complete_original_source_mode_reference_map": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/seven-full-original-bytes-mode-reference-map-acceptance.json",
+    "live_original_Manager": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/seven-original-Manager-live-sameID-update-acceptance.json",
+    "live_current_full_native_read": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/live-native-full75-selected-source-read-acceptance.json",
+    "actualHOME_Hermes_native_read": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/actualhome-Hermes-full69-read-acceptance.json",
+    "exact_original_reference_filename_patch": null,
+    "original_reference_patch_acceptance": null
   }
 }
