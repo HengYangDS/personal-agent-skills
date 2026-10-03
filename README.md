@@ -77,7 +77,7 @@ The installed Cisco scanner and original `plugin-eval` launcher are on-demand st
 
 The existing source repository now captures the 37 already-selected Addy Osmani and Emil Kowalski packages, including every original procedure/resource, executable mode, complete publisher notice and required shared reference. Publisher identity and immutable package manifests remain in `provenance/<name>/lineage.json`; these are maintained distributions, not newly authored capabilities.
 
-The intended fixed distribution reference is `skills-source-2026-10-03`. Normal signed publication and native same-ID source qualification are separate gates. Capturing these complete sources does not change the current central library or its selected consumers. A live source switch remains held until original no-force preview and credible scoped rollback pass; no notice removal, destructive local reinstall or forced overwrite is an accepted shortcut.
+Signed fixed distribution `skills-source-2026-10-03` resolves to `264a1baba1d77c10dd5ace75b58a0ca038149885`. [Full remote publication and original same-ID recovery](provenance/agents-installed-2026-09-30.md#complete-publisher-distribution-source-recovery) are qualified for all 37 packages, including notices. Current live source and consumer choices remain unchanged: rollback to the old raw publisher subtree is refused because its distributed notice is missing. Preserve that original guard; no notice removal, destructive local reinstall, forced overwrite or whole-library restore is an accepted live shortcut.
 
 ## Recovery and acceptance
 
