@@ -22,9 +22,9 @@
     "source_patch": "provenance/skill-stack-doctor/full-host-adaptation.patch",
     "files": {
       "SKILL.md": {
-        "sha256": "50b73875702b74ddb5488a19a8c496fff8f24307ef609823984687f25faf232d",
+        "sha256": "a99963ff590384c7597731a39581fb0abf5e323bf4a4d3169ed395deb4d8bb0b",
         "mode": "0644",
-        "bytes": 11585
+        "bytes": 12607
       }
     },
     "task_comparison": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/skill-improvement-completeness/task-comparison.json",
@@ -36,7 +36,8 @@
       "provenance/skill-stack-doctor/selection-consumer-closure.patch",
       "provenance/skill-stack-doctor/native-preflight-reference.patch",
       "provenance/skill-stack-doctor/same-cwd-native-preflight-reference.patch",
-      "provenance/skill-stack-doctor/qwen-native-reference.patch"
+      "provenance/skill-stack-doctor/qwen-native-reference.patch",
+      "provenance/skill-stack-doctor/hermes-native-reload-reference.patch"
     ]
   },
   "prior_admission_evidence": {
@@ -103,9 +104,9 @@
     "level": "high",
     "basis": "Changes can alter future agent source/policy/tool selection; optional diagnostic benchmark/metric-pack/model paths have effects",
     "controls": "Exact current package and native owner, complete preimage/source/UI/references, same-model frozen task boundary, original same-ID update/rollback, no implicit installation/state/credential or foreground change",
-    "reviewed_entry_sha256": "50b73875702b74ddb5488a19a8c496fff8f24307ef609823984687f25faf232d",
-    "reviewed_at_utc": "2026-10-03T14:41:17.880758+00:00",
-    "scope": "Complete current 11,585-byte local maintenance procedure including original Qwen deployment/body refresh; full prior procedures and source preserved. Instruction effects only,not new runtime,automatictrigger orGUI acceptance."
+    "reviewed_entry_sha256": "a99963ff590384c7597731a39581fb0abf5e323bf4a4d3169ed395deb4d8bb0b",
+    "reviewed_at_utc": "2026-10-03T16:51:07.279652+00:00",
+    "scope": "Complete current 12,607-byte local maintenance procedure with the measured original Hermes slash-catalog transaction. Full prior sources kept; no automatic runtime/session refresh or model benefit claim."
   },
   "historical_pre_complete_source_class": "locally maintained source-mapped host adaptation; original intellectual authorship unresolved",
   "historical_pre_complete_selection": {
@@ -303,5 +304,48 @@
     "reviewed_entry_sha256": "afe4a355b953a6608e1197e39393bf56d8fa3906b7a19275cfff5513b796015a",
     "reviewed_at_utc": "2026-10-03T12:48:17.190401+00:00",
     "scope": "Complete current10103byte localmaintenanceprocedure with one samecwd/nativeinputexternaldirectory preflight bullet. Existinghighinstructioneffect risk and exactowner/source/preimagecontrols retained; no model/routingbenefitclaim."
+  },
+  "hermes_original_slash_catalog_reference_2026_10_04": {
+    "observed_at_utc": "2026-10-03T16:51:07.279652+00:00",
+    "reason": "A native configuration write corrects read roots but does not invalidate the original slash-command map. Original /reload-skills alone does not invalidate cached canonical external roots after Manager link withdrawal. Preserve both observed misses and add the actual complete native command/reference transaction.",
+    "prior_complete_entry_bytes": 11585,
+    "prior_complete_entry_sha256": "50b73875702b74ddb5488a19a8c496fff8f24307ef609823984687f25faf232d",
+    "entry_bytes": 12607,
+    "entry_sha256": "a99963ff590384c7597731a39581fb0abf5e323bf4a4d3169ed395deb4d8bb0b",
+    "preimage": "provenance/skill-stack-doctor/before-hermes-native-reload-reference-20261004/SKILL.md",
+    "patch": "provenance/skill-stack-doctor/hermes-native-reload-reference.patch",
+    "complete_prior_source_preserved": true,
+    "same_ID": "f13af336-95bf-4127-8916-5085b9a4e086",
+    "same_selected_agents": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "original_runtime_HEAD": "75e983671a840a1adcf249ab524d3c7847105489",
+    "reload_alone_immediate_refusal": false,
+    "config_write_alone_slash_catalog_removed": false,
+    "native_transaction": "Original hermes_cli.config.atomic_config_write with complete readable exact selected relative paths/native extras, followed by agent.skill_commands.reload_skills on an exact already-authorized consumer session; full current source lookup, HTTP404 and native slash-command absence/refusal/restoration.",
+    "reload_only_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0033-original-hermes-reload-withdrawal/qualified-public/outputs/native-Hermes-reload-transaction-acceptance.json",
+    "write_only_slash_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0033-original-hermes-reload-withdrawal/qualified-public/outputs/native-Hermes-slash-catalog-acceptance.json",
+    "fixture_sameID_complete_update_withdrawrestore_andoldsource_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0033-original-hermes-reload-withdrawal/doctor-reference-promotion/qualified-public/outputs/doctor-native-sameID-update-slash-lifecycle.json",
+    "native_current_CodexClaude_fixture_read_refusal_restoration": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0033-original-hermes-reload-withdrawal/doctor-reference-promotion/native-Codex-Claude-withdrawrestore-operations.json",
+    "native_live_update": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0033-original-hermes-reload-withdrawal/doctor-reference-promotion/live-doctor-native-sameID-update-acceptance.json",
+    "native_live_source_andchoices": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0033-original-hermes-reload-withdrawal/doctor-reference-promotion/current-native-sameID-content-andchoice-acceptance.json",
+    "original_format_validation": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0033-original-hermes-reload-withdrawal/doctor-reference-promotion/native-format-validation-operation.json",
+    "housekeeping": [
+      "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0033-original-hermes-reload-withdrawal/exact-fixture-housekeeping-acceptance.json",
+      "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0033-original-hermes-reload-withdrawal/doctor-reference-promotion/exact-fixture-housekeeping-acceptance.json"
+    ],
+    "scope": "Full source-maintenance/native reader transaction reference. Direct original helper controls are an owned fixture, not active user-session refresh, natural model triggering, automatic Manager integration or running GUI.",
+    "new_Qwen_selection_controller_model_orvendorpatch": false,
+    "whole_goal_complete": false
+  },
+  "historical_risk_before_Hermes_slash_reference_2026_10_04": {
+    "level": "high",
+    "basis": "Changes can alter future agent source/policy/tool selection; optional diagnostic benchmark/metric-pack/model paths have effects",
+    "controls": "Exact current package and native owner, complete preimage/source/UI/references, same-model frozen task boundary, original same-ID update/rollback, no implicit installation/state/credential or foreground change",
+    "reviewed_entry_sha256": "50b73875702b74ddb5488a19a8c496fff8f24307ef609823984687f25faf232d",
+    "reviewed_at_utc": "2026-10-03T14:41:17.880758+00:00",
+    "scope": "Complete current 11,585-byte local maintenance procedure including original Qwen deployment/body refresh; full prior procedures and source preserved. Instruction effects only,not new runtime,automatictrigger orGUI acceptance."
   }
 }
