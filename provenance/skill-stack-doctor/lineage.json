@@ -22,9 +22,9 @@
     "source_patch": "provenance/skill-stack-doctor/full-host-adaptation.patch",
     "files": {
       "SKILL.md": {
-        "sha256": "a99963ff590384c7597731a39581fb0abf5e323bf4a4d3169ed395deb4d8bb0b",
+        "sha256": "f2d81286863e8f07f3601e9d3c937eb0710dcbed4c57f556100a91f8e15476f4",
         "mode": "0644",
-        "bytes": 12607
+        "bytes": 13843
       }
     },
     "task_comparison": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/skill-improvement-completeness/task-comparison.json",
@@ -37,7 +37,8 @@
       "provenance/skill-stack-doctor/native-preflight-reference.patch",
       "provenance/skill-stack-doctor/same-cwd-native-preflight-reference.patch",
       "provenance/skill-stack-doctor/qwen-native-reference.patch",
-      "provenance/skill-stack-doctor/hermes-native-reload-reference.patch"
+      "provenance/skill-stack-doctor/hermes-native-reload-reference.patch",
+      "provenance/skill-stack-doctor/Claude-native-context-reference.patch"
     ]
   },
   "prior_admission_evidence": {
@@ -104,9 +105,9 @@
     "level": "high",
     "basis": "Changes can alter future agent source/policy/tool selection; optional diagnostic benchmark/metric-pack/model paths have effects",
     "controls": "Exact current package and native owner, complete preimage/source/UI/references, same-model frozen task boundary, original same-ID update/rollback, no implicit installation/state/credential or foreground change",
-    "reviewed_entry_sha256": "a99963ff590384c7597731a39581fb0abf5e323bf4a4d3169ed395deb4d8bb0b",
-    "reviewed_at_utc": "2026-10-03T16:51:07.279652+00:00",
-    "scope": "Complete current 12,607-byte local maintenance procedure with the measured original Hermes slash-catalog transaction. Full prior sources kept; no automatic runtime/session refresh or model benefit claim."
+    "reviewed_entry_sha256": "f2d81286863e8f07f3601e9d3c937eb0710dcbed4c57f556100a91f8e15476f4",
+    "reviewed_at_utc": "2026-10-04T01:57:09.072195+00:00",
+    "scope": "Complete13843byte existing native source/reader/task recipe with original Claude SDK instruction-context preflight; no automaticmodelroute/userreload/auth orvendorpatch claim."
   },
   "historical_pre_complete_source_class": "locally maintained source-mapped host adaptation; original intellectual authorship unresolved",
   "historical_pre_complete_selection": {
@@ -347,5 +348,33 @@
     "reviewed_entry_sha256": "50b73875702b74ddb5488a19a8c496fff8f24307ef609823984687f25faf232d",
     "reviewed_at_utc": "2026-10-03T14:41:17.880758+00:00",
     "scope": "Complete current 11,585-byte local maintenance procedure including original Qwen deployment/body refresh; full prior procedures and source preserved. Instruction effects only,not new runtime,automatictrigger orGUI acceptance."
+  },
+  "historical_risk_before_Claude_native_context_reference_2026_10_04": {
+    "level": "high",
+    "basis": "Changes can alter future agent source/policy/tool selection; optional diagnostic benchmark/metric-pack/model paths have effects",
+    "controls": "Exact current package and native owner, complete preimage/source/UI/references, same-model frozen task boundary, original same-ID update/rollback, no implicit installation/state/credential or foreground change",
+    "reviewed_entry_sha256": "a99963ff590384c7597731a39581fb0abf5e323bf4a4d3169ed395deb4d8bb0b",
+    "reviewed_at_utc": "2026-10-03T16:51:07.279652+00:00",
+    "scope": "Complete current 12,607-byte local maintenance procedure with the measured original Hermes slash-catalog transaction. Full prior sources kept; no automatic runtime/session refresh or model benefit claim."
+  },
+  "Claude_original_native_context_reference_2026_10_04": {
+    "at_utc": "2026-10-04T01:57:09.072384+00:00",
+    "priorcompletebytes": 12607,
+    "currentcompletebytes": 13843,
+    "preimage": "provenance/skill-stack-doctor/before-Claude-native-context-reference-20261004/SKILL.md",
+    "patch": "provenance/skill-stack-doctor/Claude-native-context-reference.patch",
+    "native_context_original_controls": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/original-Claude-native-rule-andpreset-context-delta-acceptance.json",
+    "native_sameID_update_byteexact_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/doctor-context-original-sameID-native-update-andbyteexact-rollback-acceptance.json",
+    "native_Hermes_complete_refusal_restore_byteexact_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/doctor-original-Hermes-full-transaction-acceptance.json",
+    "native_live_sameID_update": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/live-original-doctor-context-sameID-update-operation.json",
+    "native_Codex_fullread": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/doctor-current-original-Codex-complete13843-read-acceptance.json",
+    "native_Claude_Hermes_fullreads": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/doctor-original-Claude-Hermes-livefullread-operations.json",
+    "native_task_androute": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/original-Claude-update-contract-native-task-androute-assessment.json",
+    "alloriginalsourcebits_IDs_targets_preserved": true,
+    "original_model_effort_helper_andnativeconfignotchanged": true,
+    "no_forcedSkill_ornewcontroller": true,
+    "scope": "Correct original SDKcallerenvironment andexistingmaintenancerecipe; exact currenttask stillskips Skill despite fulloriginalcontext. No reliabletrigger/allagent/userreloadclaim.",
+    "whole_goal_complete": false,
+    "native_Codex_Claude_complete_source_withdraw_refusal_restore": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/doctor-original-Codex-Claude-native-withdrawrefusal-restore-acceptance.json"
   }
 }
