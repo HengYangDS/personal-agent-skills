@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "subject": "Original GitLab CLI MCP: bounded real professional read task",
+  "date": "2026-10-05",
+  "native_owners": {
+    "client": {
+      "name": "MCPorter",
+      "version": "0.14.2",
+      "path": "/opt/homebrew/Cellar/mcporter/0.14.2/libexec/lib/node_modules/mcporter/dist/index.js"
+    },
+    "server": {
+      "name": "glab",
+      "version": "1.120.0",
+      "path": "/opt/homebrew/bin/glab",
+      "invocation": [
+        "mcp",
+        "serve"
+      ]
+    },
+    "host": "http://192.168.64.101:18086",
+    "native_credential_store": "Original glab configured host; secret values not inspected or copied",
+    "toolhive": {
+      "version": "0.50.0",
+      "path": "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+      "professional_route_not_adopted": true
+    }
+  },
+  "admission_contract": {
+    "intent": "Read a real maintained software project's identity, open merge requests and latest CI through MCP without exporting credentials or taking foreground.",
+    "permitted_effects": [
+      "Ephemeral original stdio MCP server",
+      "Three explicit native read-only tool calls",
+      "Native forbidden-tool refusals before transport",
+      "Caller-owned 65-second deadline; original runtime close"
+    ],
+    "non_goals": [
+      "Persistent second manager/server",
+      "Native Skill changes/deployments",
+      "ToolHive professional identity acceptance",
+      "New secret/password or cached credential copying",
+      "Model natural-trigger or inference reliability claim",
+      "Foreign project mutation"
+    ],
+    "acceptance": [
+      "Same exact configured GitLab route",
+      "Same connection for all three tasks",
+      "Complete structured data equal to original glab CLI",
+      "Token, deletion and general API tools refused by original allowedTools",
+      "Original glab config metadata unchanged",
+      "Owned server process absent"
+    ],
+    "route_disposition": "on-demand bounded experimental supplement; not production takeover"
+  },
+  "baseline": [
+    {
+      "kind": "project",
+      "observed_at_utc": "2026-10-04T23:26:29.915570+00:00",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "--signal=TERM",
+        "--kill-after=3s",
+        "25s",
+        "/opt/homebrew/bin/glab",
+        "repo",
+        "view",
+        "dig/research/human-agent-stewardship/architecture-publisher",
+        "--output",
+        "json",
+        "--jq",
+        "{id,path_with_namespace,default_branch,archived,web_url}"
+      ],
+      "rc": 0,
+      "stdout": "{\"archived\":false,\"default_branch\":\"main\",\"id\":1323,\"path_with_namespace\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\"}\n",
+      "stderr": ""
+    },
+    {
+      "kind": "open_merge_requests",
+      "observed_at_utc": "2026-10-04T23:26:30.523692+00:00",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "--signal=TERM",
+        "--kill-after=3s",
+        "25s",
+        "/opt/homebrew/bin/glab",
+        "mr",
+        "list",
+        "--repo",
+        "dig/research/human-agent-stewardship/architecture-publisher",
+        "--output",
+        "json",
+        "--per-page",
+        "10",
+        "--page",
+        "1",
+        "--jq",
+        "map({id,iid,state,title,source_branch,target_branch,web_url})"
+      ],
+      "rc": 0,
+      "stdout": "[{\"id\":1604,\"iid\":1,\"source_branch\":\"proposal/20261003-guided-architecture-reading\",\"state\":\"opened\",\"target_branch\":\"dev\",\"title\":\"Draft: feat(reader): bind native exploration and qualified appearance\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1\"}]\n",
+      "stderr": ""
+    },
+    {
+      "kind": "latest_pipelines",
+      "observed_at_utc": "2026-10-04T23:26:31.138064+00:00",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "--signal=TERM",
+        "--kill-after=3s",
+        "25s",
+        "/opt/homebrew/bin/glab",
+        "ci",
+        "list",
+        "--repo",
+        "dig/research/human-agent-stewardship/architecture-publisher",
+        "--output",
+        "json",
+        "--per-page",
+        "5",
+        "--page",
+        "1",
+        "--jq",
+        "map({id,status,ref,sha,web_url})"
+      ],
+      "rc": 0,
+      "stdout": "[{\"id\":9535,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"11e26365c9d4587702b1042487a67d4b4d73e388\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535\"},{\"id\":9519,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519\"},{\"id\":9515,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"1559d9eeec701df229fe4798decde4c74e76db5d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515\"},{\"id\":9514,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"beb6126cc61563318db77985775dd31d7e815fc6\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514\"},{\"id\":9513,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2e44583f6ca96b781fb1f8990a0fd1d34f568d73\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513\"}]\n",
+      "stderr": ""
+    }
+  ],
+  "complete_native_trial": {
+    "started_at_utc": "2026-10-04T23:27:17.342Z",
+    "claim": "Actual authenticated native MCP read of project, open MRs and recent CI; no persistent adoption or model/ToolHive acceptance",
+    "credential_owner": "Original glab configured host, no secret values read or copied",
+    "allowedTools": [
+      "glab_repo_view",
+      "glab_mr_list",
+      "glab_ci_list"
+    ],
+    "refusals": [
+      {
+        "tool": "glab_api",
+        "refused": true,
+        "message": "Error: Tool 'glab_api' is not accessible on server 'glab-native-professional-read' (blocked by configuration)."
+      },
+      {
+        "tool": "glab_repo_delete",
+        "refused": true,
+        "message": "Error: Tool 'glab_repo_delete' is not accessible on server 'glab-native-professional-read' (blocked by configuration)."
+      },
+      {
+        "tool": "glab_auth_token",
+        "refused": true,
+        "message": "Error: Tool 'glab_auth_token' is not accessible on server 'glab-native-professional-read' (blocked by configuration)."
+      }
+    ],
+    "tasks": [
+      {
+        "tool": "glab_repo_view",
+        "args": {
+          "args": [
+            "dig/research/human-agent-stewardship/architecture-publisher"
+          ],
+          "flags": {
+            "output": "json",
+            "jq": "{id,path_with_namespace,default_branch,archived,web_url}"
+          }
+        },
+        "observed_at_utc": "2026-10-04T23:27:18.388Z",
+        "elapsed_ms": 939,
+        "result": {
+          "_meta": {
+            "io.modelcontextprotocol/serverInfo": {
+              "name": "glab-mcp-server",
+              "version": "1.0.0"
+            }
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"archived\":false,\"default_branch\":\"main\",\"id\":1323,\"path_with_namespace\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\"}\n"
+            }
+          ],
+          "structuredContent": {
+            "content": "{\"archived\":false,\"default_branch\":\"main\",\"id\":1323,\"path_with_namespace\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\"}\n",
+            "data": {
+              "archived": false,
+              "default_branch": "main",
+              "id": 1323,
+              "path_with_namespace": "dig/research/human-agent-stewardship/architecture-publisher",
+              "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher"
+            },
+            "total_size": 237
+          }
+        },
+        "same_connection": true
+      },
+      {
+        "tool": "glab_mr_list",
+        "args": {
+          "flags": {
+            "repo": "dig/research/human-agent-stewardship/architecture-publisher",
+            "output": "json",
+            "per_page": 10,
+            "page": 1,
+            "jq": "map({id,iid,state,title,source_branch,target_branch,web_url})"
+          }
+        },
+        "observed_at_utc": "2026-10-04T23:27:18.781Z",
+        "elapsed_ms": 393,
+        "result": {
+          "_meta": {
+            "io.modelcontextprotocol/serverInfo": {
+              "name": "glab-mcp-server",
+              "version": "1.0.0"
+            }
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "[{\"id\":1604,\"iid\":1,\"source_branch\":\"proposal/20261003-guided-architecture-reading\",\"state\":\"opened\",\"target_branch\":\"dev\",\"title\":\"Draft: feat(reader): bind native exploration and qualified appearance\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1\"}]\n"
+            }
+          ],
+          "structuredContent": {
+            "content": "[{\"id\":1604,\"iid\":1,\"source_branch\":\"proposal/20261003-guided-architecture-reading\",\"state\":\"opened\",\"target_branch\":\"dev\",\"title\":\"Draft: feat(reader): bind native exploration and qualified appearance\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1\"}]\n",
+            "data": [
+              {
+                "id": 1604,
+                "iid": 1,
+                "source_branch": "proposal/20261003-guided-architecture-reading",
+                "state": "opened",
+                "target_branch": "dev",
+                "title": "Draft: feat(reader): bind native exploration and qualified appearance",
+                "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1"
+              }
+            ],
+            "total_size": 324
+          }
+        },
+        "same_connection": true
+      },
+      {
+        "tool": "glab_ci_list",
+        "args": {
+          "flags": {
+            "repo": "dig/research/human-agent-stewardship/architecture-publisher",
+            "output": "json",
+            "per_page": 5,
+            "page": 1,
+            "jq": "map({id,status,ref,sha,web_url})"
+          }
+        },
+        "observed_at_utc": "2026-10-04T23:27:18.943Z",
+        "elapsed_ms": 162,
+        "result": {
+          "_meta": {
+            "io.modelcontextprotocol/serverInfo": {
+              "name": "glab-mcp-server",
+              "version": "1.0.0"
+            }
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "[{\"id\":9535,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"11e26365c9d4587702b1042487a67d4b4d73e388\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535\"},{\"id\":9519,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519\"},{\"id\":9515,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"1559d9eeec701df229fe4798decde4c74e76db5d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515\"},{\"id\":9514,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"beb6126cc61563318db77985775dd31d7e815fc6\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514\"},{\"id\":9513,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2e44583f6ca96b781fb1f8990a0fd1d34f568d73\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513\"}]\n"
+            }
+          ],
+          "structuredContent": {
+            "content": "[{\"id\":9535,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"11e26365c9d4587702b1042487a67d4b4d73e388\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535\"},{\"id\":9519,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519\"},{\"id\":9515,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"1559d9eeec701df229fe4798decde4c74e76db5d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515\"},{\"id\":9514,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"beb6126cc61563318db77985775dd31d7e815fc6\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514\"},{\"id\":9513,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2e44583f6ca96b781fb1f8990a0fd1d34f568d73\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513\"}]\n",
+            "data": [
+              {
+                "id": 9535,
+                "ref": "refs/merge-requests/1/head",
+                "sha": "11e26365c9d4587702b1042487a67d4b4d73e388",
+                "status": "success",
+                "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535"
+              },
+              {
+                "id": 9519,
+                "ref": "refs/merge-requests/1/head",
+                "sha": "2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d",
+                "status": "success",
+                "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519"
+              },
+              {
+                "id": 9515,
+                "ref": "refs/merge-requests/1/head",
+                "sha": "1559d9eeec701df229fe4798decde4c74e76db5d",
+                "status": "success",
+                "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515"
+              },
+              {
+                "id": 9514,
+                "ref": "refs/merge-requests/1/head",
+                "sha": "beb6126cc61563318db77985775dd31d7e815fc6",
+                "status": "success",
+                "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514"
+              },
+              {
+                "id": 9513,
+                "ref": "refs/merge-requests/1/head",
+                "sha": "2e44583f6ca96b781fb1f8990a0fd1d34f568d73",
+                "status": "success",
+                "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513"
+              }
+            ],
+            "total_size": 1162
+          }
+        },
+        "same_connection": true
+      }
+    ],
+    "effective_tools": [
+      "glab_ci_list",
+      "glab_mr_list",
+      "glab_repo_view"
+    ],
+    "server_pid": 20585,
+    "connection": {
+      "protocolVersion": "2026-07-28",
+      "era": "modern"
+    },
+    "runtime_closed": true,
+    "completed_at_utc": "2026-10-04T23:27:18.986Z",
+    "native_private_metadata_unchanged": true,
+    "native_private_metadata": {
+      "path": "/Users/yheng/.config/glab-cli/config.yml",
+      "size": 2370,
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "mtime_ns": "1791106994476.2393",
+      "inode": 3205429669
+    },
+    "server_pid_absent": true
+  },
+  "parsed_acceptance": [
+    {
+      "kind": "project",
+      "equal": true,
+      "same_connection": true
+    },
+    {
+      "kind": "open_merge_requests",
+      "equal": true,
+      "same_connection": true
+    },
+    {
+      "kind": "latest_pipelines",
+      "equal": true,
+      "same_connection": true
+    }
+  ],
+  "exact_cleanup": {
+    "runtime_closed": true,
+    "server_pid": 20585,
+    "server_pid_absent": true,
+    "temporary_files_created": 0,
+    "service_created": false,
+    "persistent_mcp_config_written": false,
+    "native_private_metadata_unchanged": true
+  },
+  "limitations": [
+    "Original glab help explicitly marks MCP experimental and not production-ready.",
+    "Native repo_view also offers web=true; only the explicit recorded web-absent invocation is accepted. No generic read-only schema guarantee is claimed.",
+    "Original glab general MCP catalog includes mutating and credential tools. Only exact allowedTools=[glab_repo_view,glab_mr_list,glab_ci_list] were exposed in the actual trial.",
+    "The ToolHive shipped run/proxy help does not demonstrate arbitrary host-stdio adoption; no unsupported gateway, host credential mount or credential transfer was introduced.",
+    "No current account identity value, model inference or all-Agent configuration acceptance is claimed.",
+    "MR/pipeline results cover the declared page limits and observation timestamps, not every past pipeline or every project."
+  ],
+  "next_action": {
+    "owner": "Existing centralized Skills task and original native consumer owners",
+    "action": "Preserve as an on-demand professional read option; qualify any persistent integration only through a supported native owner without credential duplication. Continue Manager and existing-connection acceptance when their owning prerequisites are available.",
+    "review_date": "2026-10-05 12:00 Asia/Shanghai",
+    "whole_goal_status": "active and incomplete"
+  },
+  "complete_original_caller_records": {
+    "dry_run": {
+      "chunk_id": "e3ba84",
+      "wall_time_seconds": 0.000005666,
+      "exit_code": 0,
+      "original_token_count": 282,
+      "output": "{\"path\": \"/Users/yheng/projects/personal-agent-skills/provenance/glab-native-professional-mcp-20261005.json\", \"parent\": \"/Users/yheng/projects/personal-agent-skills/provenance\", \"exists\": false, \"symlink\": false, \"mode\": null, \"uid\": null, \"gid\": null}\n{\"path\": \"/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.md\", \"parent\": \"/Users/yheng/projects/personal-agent-skills/provenance\", \"exists\": true, \"symlink\": false, \"mode\": \"0o644\", \"uid\": 501, \"gid\": 20}\n{\"argv\": [\"git\", \"-C\", \"/Users/yheng/projects/personal-agent-skills\", \"status\", \"--porcelain\"], \"rc\": 0, \"stdout\": \"\", \"stderr\": \"\"}\n{\"argv\": [\"ps\", \"-p\", \"20585\", \"-o\", \"pid=,comm=\"], \"rc\": 1, \"stdout\": \"\", \"stderr\": \"\"}\n{\"dry_run\": true, \"effects\": [\"create complete public MCP evidence receipt\", \"append one changed-scope checkpoint to existing consumer inventory\"], \"preserve\": [\"all source packages\", \"all native credentials/configuration\", \"all explicit Agent deployments\", \"other worktrees\", \"all user windows\"], \"exact_cleanup\": \"Original caller and glab PID 20585 are already terminated; no fixture/files/services created\"}\n"
+    },
+    "trial_invocation": {
+      "chunk_id": "c41f7e",
+      "wall_time_seconds": 1.002495917,
+      "session_id": 47822,
+      "original_token_count": 0,
+      "output": ""
+    },
+    "trial_output": {
+      "chunk_id": "e6d1b7",
+      "wall_time_seconds": 0.000007292,
+      "exit_code": 0,
+      "original_token_count": 2052,
+      "output": "{\"started_at_utc\":\"2026-10-04T23:27:17.342Z\",\"claim\":\"Actual authenticated native MCP read of project, open MRs and recent CI; no persistent adoption or model/ToolHive acceptance\",\"credential_owner\":\"Original glab configured host, no secret values read or copied\",\"allowedTools\":[\"glab_repo_view\",\"glab_mr_list\",\"glab_ci_list\"],\"refusals\":[{\"tool\":\"glab_api\",\"refused\":true,\"message\":\"Error: Tool 'glab_api' is not accessible on server 'glab-native-professional-read' (blocked by configuration).\"},{\"tool\":\"glab_repo_delete\",\"refused\":true,\"message\":\"Error: Tool 'glab_repo_delete' is not accessible on server 'glab-native-professional-read' (blocked by configuration).\"},{\"tool\":\"glab_auth_token\",\"refused\":true,\"message\":\"Error: Tool 'glab_auth_token' is not accessible on server 'glab-native-professional-read' (blocked by configuration).\"}],\"tasks\":[{\"tool\":\"glab_repo_view\",\"args\":{\"args\":[\"dig/research/human-agent-stewardship/architecture-publisher\"],\"flags\":{\"output\":\"json\",\"jq\":\"{id,path_with_namespace,default_branch,archived,web_url}\"}},\"observed_at_utc\":\"2026-10-04T23:27:18.388Z\",\"elapsed_ms\":939,\"result\":{\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"glab-mcp-server\",\"version\":\"1.0.0\"}},\"content\":[{\"type\":\"text\",\"text\":\"{\\\"archived\\\":false,\\\"default_branch\\\":\\\"main\\\",\\\"id\\\":1323,\\\"path_with_namespace\\\":\\\"dig/research/human-agent-stewardship/architecture-publisher\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\\\"}\\n\"}],\"structuredContent\":{\"content\":\"{\\\"archived\\\":false,\\\"default_branch\\\":\\\"main\\\",\\\"id\\\":1323,\\\"path_with_namespace\\\":\\\"dig/research/human-agent-stewardship/architecture-publisher\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\\\"}\\n\",\"data\":{\"archived\":false,\"default_branch\":\"main\",\"id\":1323,\"path_with_namespace\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\"},\"total_size\":237}},\"same_connection\":true},{\"tool\":\"glab_mr_list\",\"args\":{\"flags\":{\"repo\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"output\":\"json\",\"per_page\":10,\"page\":1,\"jq\":\"map({id,iid,state,title,source_branch,target_branch,web_url})\"}},\"observed_at_utc\":\"2026-10-04T23:27:18.781Z\",\"elapsed_ms\":393,\"result\":{\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"glab-mcp-server\",\"version\":\"1.0.0\"}},\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"id\\\":1604,\\\"iid\\\":1,\\\"source_branch\\\":\\\"proposal/20261003-guided-architecture-reading\\\",\\\"state\\\":\\\"opened\\\",\\\"target_branch\\\":\\\"dev\\\",\\\"title\\\":\\\"Draft: feat(reader): bind native exploration and qualified appearance\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1\\\"}]\\n\"}],\"structuredContent\":{\"content\":\"[{\\\"id\\\":1604,\\\"iid\\\":1,\\\"source_branch\\\":\\\"proposal/20261003-guided-architecture-reading\\\",\\\"state\\\":\\\"opened\\\",\\\"target_branch\\\":\\\"dev\\\",\\\"title\\\":\\\"Draft: feat(reader): bind native exploration and qualified appearance\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1\\\"}]\\n\",\"data\":[{\"id\":1604,\"iid\":1,\"source_branch\":\"proposal/20261003-guided-architecture-reading\",\"state\":\"opened\",\"target_branch\":\"dev\",\"title\":\"Draft: feat(reader): bind native exploration and qualified appearance\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1\"}],\"total_size\":324}},\"same_connection\":true},{\"tool\":\"glab_ci_list\",\"args\":{\"flags\":{\"repo\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"output\":\"json\",\"per_page\":5,\"page\":1,\"jq\":\"map({id,status,ref,sha,web_url})\"}},\"observed_at_utc\":\"2026-10-04T23:27:18.943Z\",\"elapsed_ms\":162,\"result\":{\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"glab-mcp-server\",\"version\":\"1.0.0\"}},\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"id\\\":9535,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"11e26365c9d4587702b1042487a67d4b4d73e388\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535\\\"},{\\\"id\\\":9519,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519\\\"},{\\\"id\\\":9515,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"1559d9eeec701df229fe4798decde4c74e76db5d\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515\\\"},{\\\"id\\\":9514,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"beb6126cc61563318db77985775dd31d7e815fc6\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514\\\"},{\\\"id\\\":9513,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"2e44583f6ca96b781fb1f8990a0fd1d34f568d73\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513\\\"}]\\n\"}],\"structuredContent\":{\"content\":\"[{\\\"id\\\":9535,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"11e26365c9d4587702b1042487a67d4b4d73e388\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535\\\"},{\\\"id\\\":9519,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519\\\"},{\\\"id\\\":9515,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"1559d9eeec701df229fe4798decde4c74e76db5d\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515\\\"},{\\\"id\\\":9514,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"beb6126cc61563318db77985775dd31d7e815fc6\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514\\\"},{\\\"id\\\":9513,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"2e44583f6ca96b781fb1f8990a0fd1d34f568d73\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513\\\"}]\\n\",\"data\":[{\"id\":9535,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"11e26365c9d4587702b1042487a67d4b4d73e388\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535\"},{\"id\":9519,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519\"},{\"id\":9515,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"1559d9eeec701df229fe4798decde4c74e76db5d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515\"},{\"id\":9514,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"beb6126cc61563318db77985775dd31d7e815fc6\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514\"},{\"id\":9513,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2e44583f6ca96b781fb1f8990a0fd1d34f568d73\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513\"}],\"total_size\":1162}},\"same_connection\":true}],\"effective_tools\":[\"glab_ci_list\",\"glab_mr_list\",\"glab_repo_view\"],\"server_pid\":20585,\"connection\":{\"protocolVersion\":\"2026-07-28\",\"era\":\"modern\"},\"runtime_closed\":true,\"completed_at_utc\":\"2026-10-04T23:27:18.986Z\",\"native_private_metadata_unchanged\":true,\"native_private_metadata\":{\"path\":\"/Users/yheng/.config/glab-cli/config.yml\",\"size\":2370,\"mode\":384,\"uid\":501,\"gid\":20,\"mtime_ns\":\"1791106994476.2393\",\"inode\":3205429669},\"server_pid_absent\":true}\n"
+    },
+    "native_toolhive_help": {
+      "chunk_id": "c6d7fa",
+      "wall_time_seconds": 0.034383916,
+      "exit_code": 0,
+      "original_token_count": 6142,
+      "output": "ToolHive v0.50.0\nCommit: 6e873dea4d89e4d86aa6c97c3c34f08b3721f984\nBuilt: 2026-09-18 19:59:44 UTC\nGo version: go1.27.1\nPlatform: darwin/arm64\nRun an MCP server with the specified name, image, or protocol scheme.\n\nToolHive supports five ways to run an MCP server:\n\n1. From the registry:\n\n\t   $ thv run server-name [-- args...]\n\n   Looks up the server in the registry and uses its predefined settings\n   (transport, permissions, environment variables, etc.)\n\n2. From a container image:\n\n\t   $ thv run ghcr.io/example/mcp-server:latest [-- args...]\n\n   Runs the specified container image directly with the provided arguments\n\n3. Using a protocol scheme:\n\n\t   $ thv run uvx://package-name [-- args...]\n\t   $ thv run npx://package-name [-- args...]\n\t   $ thv run go://package-name [-- args...]\n\t   $ thv run go://./local-path [-- args...]\n\n   Automatically generates a container that runs the specified package\n   using either uvx (Python with uv package manager), npx (Node.js),\n   or go (Golang). For Go, you can also specify local paths starting\n   with './' or '../' to build and run local Go projects.\n\n4. From an exported configuration:\n\n\t   $ thv run --from-config <path>\n\n   Runs an MCP server using a previously exported configuration file.\n\n5. Remote MCP server:\n\n\t   $ thv run <URL> [--name <name>]\n\n   Runs a remote MCP server as a workload, proxying requests to the specified URL.\n   This allows remote MCP servers to be managed like local workloads with full\n   support for client configuration, tool filtering, import/export, etc.\n\n#### Dynamic client registration\n\nWhen no client credentials are provided, ToolHive automatically registers an OAuth client\nwith the authorization server using RFC 7591 dynamic client registration:\n\n- No need to pre-configure client ID and secret\n- Automatically discovers registration endpoint via OIDC\n- Supports PKCE flow for enhanced security\n\nThe container will be started with the specified transport mode and\npermission profile. Additional configuration can be provided via flags.\n\n#### Network Configuration\n\nYou can specify the network mode for the container using the --network flag:\n\n- Host networking: $ thv run --network host <image>\n- Custom network: $ thv run --network my-network <image>\n- Default (bridge): $ thv run <image>\n\nThe --network flag accepts any Docker-compatible network mode.\n\nExamples:\n  # Run a server from the registry\n  thv run filesystem\n\n  # Run a server with custom arguments and toolsets\n  thv run github -- --toolsets repos\n\n  # Run from a container image\n  thv run ghcr.io/github/github-mcp-server\n\n  # Run using a protocol scheme (Python with uv)\n  thv run uvx://mcp-server-git\n\n  # Run using npx (Node.js)\n  thv run npx://@modelcontextprotocol/server-everything\n\n  # Run a server in a specific group\n  thv run filesystem --group production\n\n# Run a remote GitHub MCP server with authentication\nthv run github-remote --remote-auth \\\n  --remote-auth-client-id <oauth-client-id> \\\n  --remote-auth-client-secret <oauth-client-secret>\n\nUsage:\n  thv run [flags] SERVER_OR_IMAGE_OR_PROTOCOL [-- ARGS...]\n\nFlags:\n      --allow-docker-gateway                        Allow outbound connections to Docker gateway addresses (host.docker.internal, gateway.docker.internal, 172.17.0.1). Only applies when --isolate-network is set. These are blocked by default even when insecure_allow_all is enabled. Gateway access is port-independent: it ignores the permission profile's allowed ports, so once enabled the gateway is reachable on any port.\n      --allowed-origins stringArray                 Exact-match allowlist for the HTTP Origin header (repeatable). Recommended when binding publicly; loopback binds derive a default allowlist automatically, non-loopback binds log a warning when no value is supplied. Example: https://my-mcp.example.com\n      --audit-config string                         Path to the audit configuration file\n      --authz-config string                         Path to the authorization configuration file\n      --build-with stringArray                      Build-time dependency constraint for protocol scheme builds, interpreted per package ecosystem (uvx://: PEP 508 specifier passed to 'uv tool install --with', e.g. --build-with 'mcp<2'); errors on ecosystems without constraint support (can be specified multiple times)\n      --ca-cert string                              Path to a custom CA certificate file to use for container builds\n      --enable-audit                                Enable audit logging with default configuration (default false)\n      --endpoint-prefix string                      Path prefix to prepend to SSE endpoint URLs (e.g., /playwright)\n  -e, --env stringArray                             Environment variables to pass to the MCP server (format: KEY=VALUE)\n      --env-file string                             Load environment variables from a single file\n      --env-file-dir string                         Load environment variables from all files in a directory\n  -f, --foreground                                  Run in foreground mode (block until container exits) (default false)\n      --from-config string                          Load configuration from exported file\n      --group string                                Name of the group this workload should belong to (default \"default\")\n  -h, --help                                        help for run\n      --host string                                 Host for the HTTP proxy to listen on (IP or hostname) (default \"127.0.0.1\")\n      --ignore-globally                             Load global ignore patterns from ~/.config/toolhive/thvignore (default true)\n      --image-verification string                   Set image verification mode (warn, enabled, disabled) (default \"warn\")\n      --isolate-network                             Isolate the container network from the host. Use --isolate-network=false to opt out. Not enforced with --network host or --network none (isolation requires bridge networking). (default true)\n      --jwks-allow-private-ip                       Allow JWKS/OIDC endpoints on private IP addresses (use with caution) (default false)\n      --jwks-auth-token-file string                 Path to file containing bearer token for authenticating JWKS/OIDC requests\n  -l, --label stringArray                           Set labels on the container (format: key=value)\n      --max-request-body-size int                   Maximum inbound request body size in bytes; zero uses the default (8 MiB)\n      --name string                                 Name of the MCP server (default to auto-generated from image)\n      --network string                              Connect the container to a network (e.g., 'host' for host networking). Note: 'host' and 'none' cannot enforce network isolation, so isolation is dropped for those modes.\n      --oidc-audience string                        Expected audience for the token\n      --oidc-client-id string                       OIDC client ID\n      --oidc-client-secret string                   OIDC client secret (optional, for introspection)\n      --oidc-insecure-allow-http                    Allow HTTP (non-HTTPS) OIDC issuers for local development/testing (WARNING: Insecure!) (default false)\n      --oidc-introspection-url string               URL for token introspection endpoint\n      --oidc-issuer string                          OIDC issuer URL (e.g., https://accounts.google.com)\n      --oidc-jwks-url string                        URL to fetch the JWKS from\n      --oidc-scopes strings                         OAuth scopes to advertise in the well-known endpoint (RFC 9728, defaults to 'openid' if not specified)\n      --otel-custom-attributes string               Custom resource attributes for OpenTelemetry in key=value format (e.g., server_type=prod,region=us-east-1,team=platform)\n      --otel-enable-prometheus-metrics-path         Enable Prometheus-style /metrics endpoint on a dedicated diagnostics port (default false)\n      --otel-endpoint string                        OpenTelemetry OTLP endpoint URL (e.g., https://api.honeycomb.io)\n      --otel-env-vars stringArray                   Environment variable names to include in OpenTelemetry spans (comma-separated: ENV1,ENV2)\n      --otel-headers stringArray                    OpenTelemetry OTLP headers in key=value format (e.g., x-honeycomb-team=your-api-key)\n      --otel-insecure                               Connect to the OpenTelemetry endpoint using HTTP instead of HTTPS (default false)\n      --otel-metrics-enabled                        Enable OTLP metrics export (when OTLP endpoint is configured) (default true)\n      --otel-metrics-on-transport-port              Also serve Prometheus /metrics on the transport port, alongside the diagnostics port. Deprecated: this is a migration aid and the default will become false; see https://github.com/stacklok/toolhive/issues/6384 for the timeline. Move scrapers to the diagnostics port and set this to false to verify. (default true)\n      --otel-sampling-rate float                    OpenTelemetry trace sampling rate (0.0-1.0) (default 0.1)\n      --otel-service-name string                    OpenTelemetry service name (defaults to thv-<workload-name>)\n      --otel-tracing-enabled                        Enable distributed tracing (when OTLP endpoint is configured) (default true)\n      --otel-use-legacy-attributes                  Emit legacy attribute names alongside new OTEL semantic convention names (default true) (default true)\n      --permission-profile string                   Permission profile to use (none, network, or path to JSON file) (default is to use the permission profile from the registry or \"network\" if not part of the registry)\n      --print-resolved-overlays                     Debug: show resolved container paths for tmpfs overlays (default false)\n      --proxy-mode string                           Proxy mode for stdio (streamable-http or sse (deprecated, will be removed)) (default \"streamable-http\")\n      --proxy-port int                              Port for the HTTP proxy to listen on (host port)\n      --proxy-read-timeout duration                 Maximum time to read a full request on the proxy (e.g., 30s, 1m); zero uses the default (30s)\n  -p, --publish stringArray                         Publish a container's port(s) to the host (format: hostPort:containerPort)\n      --remote-auth                                 Enable OAuth/OIDC authentication to remote MCP server (default false)\n      --remote-auth-authorize-url string            OAuth authorization endpoint URL (alternative to --remote-auth-issuer for non-OIDC OAuth)\n      --remote-auth-bearer-token string             Bearer token for remote server authentication (alternative to OAuth)\n      --remote-auth-bearer-token-file string        Path to file containing bearer token (alternative to --remote-auth-bearer-token)\n      --remote-auth-callback-port int               Port for OAuth callback server during remote authentication (default 8666)\n      --remote-auth-client-id string                OAuth client ID for remote server authentication (optional if the authorization server supports dynamic client registration (RFC 7591))\n      --remote-auth-client-secret string            OAuth client secret for remote server authentication (optional if the authorization server supports dynamic client registration (RFC 7591) or if using PKCE)\n      --remote-auth-client-secret-file string       Path to file containing OAuth client secret (alternative to --remote-auth-client-secret) (optional if the authorization server supports dynamic client registration (RFC 7591) or if using PKCE)\n      --remote-auth-issuer string                   OAuth/OIDC issuer URL for remote server authentication (e.g., https://accounts.google.com)\n      --remote-auth-resource string                 OAuth 2.0 resource indicator (RFC 8707)\n      --remote-auth-scope-param-name string         Override the query parameter name for scopes in the authorization URL (e.g., 'user_scope' for Slack OAuth)\n      --remote-auth-scopes strings                  OAuth scopes to request for remote server authentication (defaults: OIDC uses 'openid,profile,email')\n      --remote-auth-skip-browser                    Skip opening browser for remote server OAuth flow (default false)\n      --remote-auth-timeout duration                Timeout for OAuth authentication flow (e.g., 30s, 1m, 2m30s) (default 30s)\n      --remote-auth-token-url string                OAuth token endpoint URL (alternative to --remote-auth-issuer for non-OIDC OAuth)\n      --remote-forward-headers stringArray          Headers to inject into requests to remote MCP server (format: Name=Value, can be repeated)\n      --remote-forward-headers-secret stringArray   Headers with secret values from ToolHive secrets manager (format: Name=secret-name, can be repeated)\n      --resource-url string                         Explicit resource URL for OAuth discovery endpoint (RFC 9728)\n      --runtime-add-package stringArray             Add additional packages to install in the builder and runtime stages (can be repeated)\n      --runtime-image string                        Override the default base image for protocol schemes (e.g., golang:1.24-alpine, node:20-alpine, python:3.11-slim)\n      --secret stringArray                          Specify a secret to be fetched from the secrets manager and set as an environment variable (format: NAME,target=TARGET)\n      --session-ttl duration                        Session inactivity timeout (e.g., 30m, 2h); zero uses the default (2h)\n      --stateless                                   Declare the server as stateless (POST-only, no SSE). Use for MCP servers implementing streamable-HTTP stateless mode.\n      --strict-protocol-validation                  Reject client requests whose MCP-Protocol-Version header is an unknown/unsupported MCP revision with HTTP 400 (streamable-HTTP proxy only; an absent header is accepted). Off by default: any version is accepted.\n      --target-host string                          Host to forward traffic to (only applicable to SSE or Streamable HTTP transport) (default \"127.0.0.1\")\n      --target-port int                             Port for the container to expose (only applicable to SSE or Streamable HTTP transport)\n      --thv-ca-bundle string                        Path to CA certificate bundle for ToolHive HTTP operations (JWKS, OIDC discovery, etc.)\n      --token-exchange-audience string              Target audience for exchanged tokens\n      --token-exchange-client-id string             OAuth client ID for token exchange operations\n      --token-exchange-client-secret string         OAuth client secret for token exchange operations\n      --token-exchange-client-secret-file string    Path to file containing OAuth client secret for token exchange (alternative to --token-exchange-client-secret)\n      --token-exchange-header-name string           Custom header name for injecting exchanged token (default: replaces Authorization header)\n      --token-exchange-scopes strings               Scopes to request for exchanged tokens\n      --token-exchange-subject-token-type string    Type of subject token to exchange. Accepts: access_token (default), id_token (required for Google STS)\n      --token-exchange-url string                   OAuth 2.0 token exchange endpoint URL (enables token exchange when provided)\n      --tools stringArray                           Filter MCP server tools (comma-separated list of tool names)\n      --tools-override string                       Path to a JSON file containing overrides for MCP server tools names and descriptions\n      --transport string                            Transport mode (sse, streamable-http or stdio)\n      --trust-proxy-headers                         Trust X-Forwarded-* headers from reverse proxies (X-Forwarded-Proto, X-Forwarded-Host, X-Forwarded-Port, X-Forwarded-Prefix) (default false)\n  -v, --volume stringArray                          Mount a volume into the container (format: host-path:container-path[:ro])\n      --webhook-config stringArray                  Path to webhook configuration file (can be specified multiple times to merge configs)\n\nGlobal Flags:\n      --debug   Enable debug mode\nCreate a transparent HTTP proxy that forwards requests to an MCP server endpoint.\n\nThis command starts a standalone proxy without creating a workload, providing:\n\n- Transparent request forwarding to the target MCP server\n- Optional OAuth/OIDC authentication to remote MCP servers\n- Automatic authentication detection via WWW-Authenticate headers\n- OIDC-based access control for incoming proxy requests\n- Secure credential handling via files or environment variables\n- Dynamic client registration (RFC 7591) for automatic OAuth client setup\n\n#### Authentication modes\n\nThe proxy supports multiple authentication scenarios:\n\n1. No Authentication: Simple transparent forwarding\n2. Outgoing Authentication: Authenticate to remote MCP servers using OAuth/OIDC\n3. Incoming Authentication: Protect the proxy endpoint with OIDC validation\n4. Bidirectional: Both incoming and outgoing authentication\n\n#### OAuth client secret sources\n\nOAuth client secrets can be provided via (in order of precedence):\n\n1. --remote-auth-client-secret flag (not recommended for production)\n2. --remote-auth-client-secret-file flag (secure file-based approach)\n3. TOOLHIVE_REMOTE_OAUTH_CLIENT_SECRET environment variable\n\n#### Dynamic client registration\n\nWhen no client credentials are provided, the proxy automatically registers an OAuth client\nwith the authorization server using RFC 7591 dynamic client registration:\n\n- No need to pre-configure client ID and secret\n- Automatically discovers registration endpoint via OIDC\n- Supports PKCE flow for enhanced security\n\n#### Examples\n\nBasic transparent proxy:\n\n\tthv proxy my-server --target-uri http://localhost:8080\n\nProxy with OIDC authentication to remote server:\n\n\tthv proxy my-server --target-uri https://api.example.com \\\n\t  --remote-auth --remote-auth-issuer https://auth.example.com \\\n\t  --remote-auth-client-id my-client-id \\\n\t  --remote-auth-client-secret-file /path/to/secret\n\nProxy with non-OIDC OAuth authentication to remote server:\n\n\tthv proxy my-server --target-uri https://api.example.com \\\n\t  --remote-auth \\\n\t  --remote-auth-authorize-url https://auth.example.com/oauth/authorize \\\n\t  --remote-auth-token-url https://auth.example.com/oauth/token \\\n\t  --remote-auth-client-id my-client-id \\\n\t  --remote-auth-client-secret-file /path/to/secret\n\nProxy with OIDC protection for incoming requests:\n\n\tthv proxy my-server --target-uri http://localhost:8080 \\\n\t  --oidc-issuer https://auth.example.com \\\n\t  --oidc-audience my-audience\n\nAuto-detect authentication requirements:\n\n\tthv proxy my-server --target-uri https://protected-api.com \\\n\t  --remote-auth-client-id my-client-id\n\nDynamic client registration (automatic OAuth client setup):\n\n\tthv proxy my-server --target-uri https://protected-api.com \\\n\t  --remote-auth --remote-auth-issuer https://auth.example.com\n\nUsage:\n  thv proxy [flags] SERVER_NAME\n  thv proxy [command]\n\nAvailable Commands:\n  stdio       Create a stdio-based proxy for an MCP server\n  tunnel      Create a tunnel proxy for exposing internal endpoints\n\nFlags:\n      --allowed-origins stringArray                 Exact-match allowlist for the HTTP Origin header (repeatable). Recommended when binding publicly; loopback binds derive a default allowlist automatically, non-loopback binds log a warning when no value is supplied. Example: https://my-mcp.example.com\n  -h, --help                                        help for proxy\n      --host string                                 Host for the HTTP proxy to listen on (IP or hostname) (default \"127.0.0.1\")\n      --max-request-body-size int                   Maximum inbound request body size in bytes; zero uses the default (8 MiB)\n      --oidc-audience string                        Expected audience for the token\n      --oidc-client-id string                       OIDC client ID\n      --oidc-client-secret string                   OIDC client secret (optional, for introspection)\n      --oidc-introspection-url string               URL for token introspection endpoint\n      --oidc-issuer string                          OIDC issuer URL (e.g., https://accounts.google.com)\n      --oidc-jwks-url string                        URL to fetch the JWKS from\n      --oidc-scopes strings                         OAuth scopes to advertise in the well-known endpoint (RFC 9728, defaults to 'openid' if not specified)\n      --port int                                    Port for the HTTP proxy to listen on (host port)\n      --remote-auth                                 Enable OAuth/OIDC authentication to remote MCP server (default false)\n      --remote-auth-authorize-url string            OAuth authorization endpoint URL (alternative to --remote-auth-issuer for non-OIDC OAuth)\n      --remote-auth-bearer-token string             Bearer token for remote server authentication (alternative to OAuth)\n      --remote-auth-bearer-token-file string        Path to file containing bearer token (alternative to --remote-auth-bearer-token)\n      --remote-auth-callback-port int               Port for OAuth callback server during remote authentication (default 8666)\n      --remote-auth-client-id string                OAuth client ID for remote server authentication (optional if the authorization server supports dynamic client registration (RFC 7591))\n      --remote-auth-client-secret string            OAuth client secret for remote server authentication (optional if the authorization server supports dynamic client registration (RFC 7591) or if using PKCE)\n      --remote-auth-client-secret-file string       Path to file containing OAuth client secret (alternative to --remote-auth-client-secret) (optional if the authorization server supports dynamic client registration (RFC 7591) or if using PKCE)\n      --remote-auth-issuer string                   OAuth/OIDC issuer URL for remote server authentication (e.g., https://accounts.google.com)\n      --remote-auth-resource string                 OAuth 2.0 resource indicator (RFC 8707)\n      --remote-auth-scope-param-name string         Override the query parameter name for scopes in the authorization URL (e.g., 'user_scope' for Slack OAuth)\n      --remote-auth-scopes strings                  OAuth scopes to request for remote server authentication (defaults: OIDC uses 'openid,profile,email')\n      --remote-auth-skip-browser                    Skip opening browser for remote server OAuth flow (default false)\n      --remote-auth-timeout duration                Timeout for OAuth authentication flow (e.g., 30s, 1m, 2m30s) (default 30s)\n      --remote-auth-token-url string                OAuth token endpoint URL (alternative to --remote-auth-issuer for non-OIDC OAuth)\n      --remote-forward-headers stringArray          Headers to inject into requests to remote server (format: Name=Value, can be repeated)\n      --remote-forward-headers-secret stringArray   Headers with secret values from ToolHive secrets manager (format: Name=secret-name, can be repeated)\n      --resource-url string                         Explicit resource URL for OAuth discovery endpoint (RFC 9728)\n      --target-uri string                           URI for the target MCP server (e.g., http://localhost:8080) (required)\n      --token-exchange-audience string              Target audience for exchanged tokens\n      --token-exchange-client-id string             OAuth client ID for token exchange operations\n      --token-exchange-client-secret string         OAuth client secret for token exchange operations\n      --token-exchange-client-secret-file string    Path to file containing OAuth client secret for token exchange (alternative to --token-exchange-client-secret)\n      --token-exchange-header-name string           Custom header name for injecting exchanged token (default: replaces Authorization header)\n      --token-exchange-scopes strings               Scopes to request for exchanged tokens\n      --token-exchange-subject-token-type string    Type of subject token to exchange. Accepts: access_token (default), id_token (required for Google STS)\n      --token-exchange-url string                   OAuth 2.0 token exchange endpoint URL (enables token exchange when provided)\n\nGlobal Flags:\n      --debug   Enable debug mode\n\nUse \"thv proxy [command] --help\" for more information about a command.\n"
+    }
+  }
+}
