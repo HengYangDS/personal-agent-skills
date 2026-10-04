@@ -1,0 +1,901 @@
+{
+  "schema": "host-stable-maintenance-1",
+  "scope": "Native Homebrew update-transport repair and one existing stable git-delta patch, with full retained original outputs, exact rollback/restoration and scoped cleanup. Not whole-goal or whole-workstation acceptance.",
+  "task": {
+    "thread_id": "019f746f-26be-7f11-965a-4f75e4a8e257",
+    "source_root": "/Users/yheng/projects/personal-agent-skills",
+    "baseline_source_head": "765256bee6eff877c02b1774deecab0ba5f03b55",
+    "existing_progress_owner": "provenance/agents-installed-2026-09-30.md"
+  },
+  "recorded_at_utc": "2026-10-04 22:58:53 UTC",
+  "accepted_changes": {
+    "brew_tap_transport": {
+      "installation_owner": "/opt/homebrew/bin/brew",
+      "native_operation": "brew tap --custom-remote <existing-tap> <same-official-public-HTTPS-repository>",
+      "changed_taps": [
+        "can1357/tap",
+        "hengyangds/tap",
+        "multica-ai/tap",
+        "nikitabobko/tap",
+        "openclaw/tap",
+        "rlaope/tap",
+        "sheeki03/tap",
+        "stablyai/orca",
+        "steipete/tap"
+      ],
+      "root_cause": "Public SSH tap remotes requested unsupported unattended authentication; original brew environment filtering did not forward the attempted process-only Git HTTPS rewrite.",
+      "immediate_acceptance": "All nine original heads, complete tracked-tree hashes, config modes and ownership matched the preimage. Original deadline-bounded brew update --quiet then succeeded. No credential reads or global Git rewrite.",
+      "later_native_update_effect": "openclaw tap advanced by original brew update; obsolete remote-tracking refs pruned by native fetch."
+    },
+    "git_delta": {
+      "from": "0.20.0",
+      "to": "0.20.1",
+      "owner": "Homebrew existing formula",
+      "bottle_and_runtime_full_file_manifest": {
+        "at_utc": "2026-10-04T22:49:39Z",
+        "exact_new_keg": "/opt/homebrew/Cellar/git-delta/0.20.1",
+        "full_files": [
+          {
+            "path": ".brew/git-delta.rb",
+            "bytes": 1554,
+            "mode": "0o644",
+            "sha256": "1ee0bc22882b80092fd350c910a38599955a84f2581ae2e4f9f7be4be57440f6"
+          },
+          {
+            "path": ".crates.toml",
+            "bytes": 107,
+            "mode": "0o644",
+            "sha256": "2032790b979f343c1a29e416c99e12f52d1cfc4d8ae8cd972cab2124bce509ec"
+          },
+          {
+            "path": ".crates2.json",
+            "bytes": 478,
+            "mode": "0o644",
+            "sha256": "62e4bdd576ebfdf56cab4b06413ec9de8f3e546dd7b28624fdaaa5d3b4f56226"
+          },
+          {
+            "path": "INSTALL_RECEIPT.json",
+            "bytes": 2167,
+            "mode": "0o644",
+            "sha256": "a005afd6e1fce679462457d4b10316d5d83fe287390a46580d0fc773086ef91f"
+          },
+          {
+            "path": "LICENSE",
+            "bytes": 1051,
+            "mode": "0o644",
+            "sha256": "3c7f629a291a54889b6be5db2fc470462f27005c315d81edc1630f1d34046fd4"
+          },
+          {
+            "path": "README.md",
+            "bytes": 7783,
+            "mode": "0o644",
+            "sha256": "192dcae133af9f942a909681c607de8aa808119e403d9968ae72ac6f37112396"
+          },
+          {
+            "path": "bin/delta",
+            "bytes": 6318192,
+            "mode": "0o555",
+            "sha256": "fb5c20b6b493fb12eb697f2080f27fb208c88ac92020dc7b439ad857de57b91d"
+          },
+          {
+            "path": "etc/bash_completion.d/delta",
+            "bytes": 16457,
+            "mode": "0o644",
+            "sha256": "bb9778760a610d420ca90cd68ef8949b2e864b17b207b1380be9647ce3c37fae"
+          },
+          {
+            "path": "sbom.spdx.json",
+            "bytes": 9416,
+            "mode": "0o644",
+            "sha256": "1abb25b32de986057005963cbedef033719b78c23204c4c6fb4afed608e5ae52"
+          },
+          {
+            "path": "share/fish/vendor_completions.d/delta.fish",
+            "bytes": 11305,
+            "mode": "0o644",
+            "sha256": "b4963cd6e78e277a5a62f8d4fed34db7c74a30f72e6f548b9bcc84d7d36723de"
+          },
+          {
+            "path": "share/git-delta/themes.gitconfig",
+            "bytes": 23904,
+            "mode": "0o644",
+            "sha256": "90f1b33b86f3517500786f36523464eb6d6e2f57da34e65f378c0d4dcd6878de"
+          },
+          {
+            "path": "share/zsh/site-functions/_delta",
+            "bytes": 10785,
+            "mode": "0o644",
+            "sha256": "696c5e995a399c221e138b0970c7c9285bab36d178c4ed694138305a397f9f4d"
+          }
+        ],
+        "native_literal_link": "../Cellar/git-delta/0.20.1/bin/delta",
+        "old_binary_preserved": true
+      },
+      "functional": "Original brew test git-delta actual Git-history pager path passed; native linkage check succeeded.",
+      "rollback": "Shipped brew ruby invoked original Keg primitives under native formula lock; selected 0.20.0 then restored 0.20.1.",
+      "cleanup": {
+        "exact_paths": [
+          "/opt/homebrew/Cellar/git-delta/0.20.0",
+          "/Users/yheng/Library/Caches/Homebrew/git-delta--0.20.0",
+          "/Users/yheng/Library/Caches/Homebrew/git-delta_bottle_manifest--0.20.0"
+        ],
+        "native_owner": "brew cleanup git-delta",
+        "freed_approximate_mb": 9.3,
+        "acceptance": "Old exact paths absent; latest functional version/link intact; scoped cleanup dry-run empty."
+      }
+    }
+  },
+  "baseline_preflight": {
+    "at_utc": "2026-10-04T22:36:05Z",
+    "source_root": "/Users/yheng/projects/personal-agent-skills",
+    "write_plan": "Original brew update --quiet; metadata only. Native command has no dry-run flag; tracked-clean owner/caller preflight is preserved. No installs/upgrades/cleanup/restarts.",
+    "brew list --versions": {
+      "rc": 0,
+      "stdout": "abseil 20260817.0\nact 0.2.89\nactionlint 1.7.12\nada-url 4.0.0\nagent-browser 0.38.2\naichat 0.30.0\naom 3.15.1\naria2 1.37.0_2\nasitop 0.0.24\nast-grep 0.45.3\natuin 18.23.0\naws-c-auth 1.0.0\naws-c-cal 1.0.0\naws-c-common 1.0.2\naws-c-compression 1.0.0\naws-c-event-stream 1.0.0\naws-c-http 1.0.0\naws-c-io 1.0.0\naws-c-mqtt 1.0.0\naws-c-s3 1.3.0\naws-c-sdkutils 1.0.0\naws-checksums 1.0.1\nawscli 2.37.9\nbacklog-md 1.53.0\nbash 5.3.20\nbat 0.26.1\nbento4 1.6.0-641_1\nblake3 1.8.7\nboost 1.92.0\nbrotli 1.2.0\nbtop 1.4.7\nbun 1.4.2\nc-ares 1.34.8\nca-certificates 2026-09-25\ncairo 1.18.6\ncargo-nextest 0.9.146\ncc-switch-cli 5.10.5\nccache 4.14.1\ncertifi 2026.7.22\ncffi 2.1.1\ncmake 4.4.4\ncmake-docs 4.4.4\ncontainer 1.5.0\ncontext7-mcp 4.1.1\ncoreutils 9.12\ncryptography 50.0.2\ncue 0.17.1\ncurl 8.22.0\nd2 0.9.0\ndagger 0.21.10\ndav1d 1.5.4\ndeno 2.9.7\ndevcontainer 0.89.0\ndifftastic 0.71.0\ndirenv 2.37.1\ndive 0.13.1\ndocker 29.8.2\ndocker-buildx 0.37.2\ndocker-compose 5.6.0\ndocker-credential-helper 0.9.9\ndockutil 3.1.3\ndocutils 0.23\ndoggo 1.4.0\ndouble-conversion 3.4.0\nduckdb 1.5.6\nduf 0.9.1\ndust 1.2.6\nduti 1.5.4_1\ndwarfutils 2.3.3\nedencommon 2026.09.28.00\nemacs 31.1_1\nentr 5.9\nerlang@28 28.5.0.7\nexiftool 13.55_1\neza 0.23.5\nfb303 2026.09.28.00\nfbthrift 2026.09.28.00\nfd 10.5.0\nffmpeg 9.0.2\nfizz 2026.09.28.00\nflac 1.5.0\nfmt 12.2.0\nfolly 2026.09.28.00\nfontconfig 2.18.3\nfreetype 2.14.3\nfribidi 1.0.17\nfswatch 1.22.0\nfzf 0.74.4\ngcab 1.6\ngd 2.3.3_6\ngdbm 1.26\ngdk-pixbuf 2.44.8\ngettext 1.0\ngflags 2.3.1\ngh 2.102.0\nghq 1.11.2\ngiflib 6.1.3\ngit 2.56.0\ngit-delta 0.20.0\ngit-filter-repo 2.47.0\ngit-lfs 3.8.0\ngitlab-ci-local 4.76.0\ngitleaks 8.30.1\nglab 1.120.0\nglib 2.90.0\nglm 1.0.3\nglog 0.7.1\nglow 3.0.0\ngmp 6.3.0\ngnupg 2.5.24\ngnutls 3.8.13_2\ngo 1.27.1\ngolangci-lint 2.14.0\ngopls 0.23.0\ngoreleaser 2.18.2\ngpgme 2.2.0\ngpgmepp 2.2.0\ngradle 9.8.0\ngradle-completion 9.8.0\ngraphite2 1.3.15\ngraphviz 16.1.0\ngrpcurl 1.9.4\ngrype 0.120.0\ngts 0.7.6_3\nhadolint 2.15.1\nharfbuzz 14.5.1\nhdrhistogram_c 0.12.0\nhelm 4.3.0\nhelmfile 1.8.1\nhf 2.1.1\nhighway 1.4.0\nhiredis 1.4.1\nhttpie 3.2.4_12\nhyperfine 1.20.0\nicu4c@78 78.3\nimagemagick 7.1.2-32\njasper 4.2.9\njc 1.26.0\njemalloc 5.4.0\njj 0.45.1\njless 0.9.0\njpeg-turbo 3.2.0\njson-c 0.19\njust 1.58.0\nk9s 0.51.0\nkimi-code 2.1.1\nkopia 0.23.1\nkrb5 1.22.2\nkubecolor 0.8.0\nkubectx 0.11.0\nkubernetes-cli 1.37.1\nkubeseal 0.40.0\nkustomize 5.8.2\nlame 4.0\nlazydocker 0.25.2\nlazygit 0.65.1\nleptonica 1.87.0\nlibarchive 3.8.9\nlibassuan 3.0.2\nlibavif 1.4.2\nlibb2 0.98.1\nlibdatrie 0.2.14\nlibde265 1.1.3\nlibev 4.33\nlibevent 2.1.13\nlibffi 3.8.0\nlibgcrypt 1.12.4\nlibgit2 1.9.7\nlibgpg-error 1.61\nlibgsf 1.14.60\nlibheif 1.23.5\nlibidn2 2.3.8\nlibimagequant 4.4.1\nlibkeccak 1.4.3\nlibksba 1.8.1\nlibnghttp2 1.70.0\nlibnghttp3 1.18.0\nlibngtcp2 1.25.0\nlibogg 1.3.6\nlibomp 23.1.2\nlibpng 1.6.59\nlibpsl 0.23.3\nlibraqm 0.11.0\nlibrsvg 2.63.2\nlibsamplerate 0.2.2\nlibsndfile 1.2.2_1\nlibsodium 1.0.22\nlibssh2 1.11.1_6\nlibtasn1 4.21.0\nlibthai 0.1.30\nlibtiff 4.7.2\nlibtommath 1.3.0\nlibtool 2.6.2\nlibunistring 1.4.2\nlibusb 1.0.30\nlibuv 1.53.0\nlibvmaf 3.2.1\nlibvorbis 1.3.7\nlibvpx 1.17.0\nlibx11 1.8.13\nlibxau 1.0.12\nlibxcb 1.17.0\nlibxdmcp 1.1.5\nlibxext 1.3.7\nlibxrender 0.9.12\nlibyaml 0.2.5\nlikec4 1.59.4\nlittle-cms2 2.19.1\nllhttp 9.4.3\nllm 0.36\nlnav 0.14.1\nlpeg 1.1.0_2\nlua 5.5.1\nluajit 2.1.1788856981\nluarocks 3.13.0_1\nluv 1.53.0-0\nlychee 0.24.2\nlz4 1.10.0\nlzo 2.10\nm4 1.4.21\nmarkdownlint-cli2 0.23.3\nmas 7.0.0\nmaven 3.10.0\nmcporter 0.14.2\nmdformat 1.0.0\nmermaid-cli 12.0.0\nmerve 1.2.2_3\nmole 1.57.0\nmpdecimal 4.0.1\nmpg123 1.33.7\nmprocs 0.10.0\nmsitools 0.106_1\nmultica 0.6.1\nnbytes 0.1.4\nncurses 6.6\nneovim 0.12.5_1\nnetpbm 11.02.30\nnettle 4.0\nnfpm 2.47.0\nninja 1.13.2\nnode 26.10.0_1\nnpth 1.8\nnspr 4.40\nnss 3.130\noasdiff 1.33.0\nobscura 0.2.4\nomh 3.0.0\nomp 18.6.1\noniguruma 6.9.10\nopen-code-review 1.12.11\nopenjdk 27\nopenjdk@21 21.0.12.1\nopenjpeg 2.5.4_1\nopenspec 1.14.0\nopenssl@3 3.6.5\nopenssl@4 4.0.3\nopus 1.6.1\np11-kit 0.26.5\npandoc 3.12\npango 1.58.2\npcre2 10.49\npeekaboo 4.7.0\nperl 5.44.0\npgvector 0.8.7\npillow 12.3.0\npinentry 1.3.3\npinentry-mac 1.3.1.1\npipx 1.17.10\npixi 0.81.0\npixman 0.46.4\npkgconf 3.0.7\nplantuml 1.2026.8\nplaywright-cli 0.1.22\nplaywright-mcp 0.0.83\npngpaste 0.2.3\npnpm 12.9.1\npoppler 26.10.0\npopt 1.19\npostgresql@17 17.11\npre-commit 4.6.2_1\nprocs 0.14.12\npromptfoo 0.123.1\nprotobuf 36.2\npycparser 3.0\npydantic 2.13.5\npyinstaller 6.22.3\npyright 1.1.414\npytest 9.1.1\npython-gdbm@3.14 3.14.8\npython-packaging 26.3\npython-tk@3.14 3.14.8_1\npython@3.11 3.11.17\npython@3.12 3.12.15\npython@3.13 3.13.16\npython@3.14 3.14.8\nqwen-code 0.24.7\nrabbitmq 4.3.6\nreadline 8.3.6\nredis 8.10.2\nrepomix 1.18.1\nripgrep 15.2.0\nripgrep-all 0.10.10\nrmux 0.10.0\nrpds-py 2026.6.3\nrsync 3.5.1\nrubberband 4.0.0\nruby 4.0.7\nruff 0.16.10\nrustup 1.29.1\ns2n 1.7.11\nscc 4.1.0\nsccache 0.18.0\nsdl2-compat 2.32.74\nsdl3 3.4.18\nsemgrep 1.179.0\nsha3sum 1.2.5\nshellcheck 0.11.0\nshfmt 3.14.1\nsimdjson 4.6.11\nsimdutf 9.2.1_1\nskills 1.7.0\nsnappy 1.3.1\nsonar-scanner 8.1.0.6389\nsqlfluff 4.4.0\nsqlite 3.53.4\nstarship 1.26.0\nstaticcheck 2026.2.1_1\nstern 1.34.0\nsvt-av1 4.2.0\nsyft 1.54.0\ntailscale 1.102.5\ntaplo 0.10.0\ntcl-tk 9.1.0\ntemporal 1.9.1\nterminal-notifier 3.1.0\ntesseract 5.5.3\ntesseract-lang 4.1.0\ntinyproxy 1.11.3\ntirith 0.4.2\ntlrc 1.13.1\ntmux 3.7c\ntree 2.3.2\ntree-sitter 0.27.0\ntree-sitter-cli 0.27.0\ntrivy 0.75.0\nty 0.0.84\ntypst 0.15.1\nunibilium 2.1.4\nunixodbc 2.3.14\nutf8proc 2.12.0\nuv 0.12.23\nuvwasi 0.0.23\nvale 3.24.0\nvim 9.2.1150\nwangle 2026.09.28.00\nwasm-bindgen 0.2.129\nwasm-pack 0.15.0\nwasm-tools 1.261.0\nwatchexec 2.7.4\nwatchman 2026.09.28.00\nwebp 1.6.0\nwget 1.25.0_2\nwxwidgets@3.2 3.2.11\nx264 r3222\nx265 4.3\nxh 0.26.2\nxorgproto 2026.1\nxxhash 0.8.4\nxz 5.8.4\nyamllint 1.38.0\nyq 4.54.1\nyt-dlp 2026.8.19_2\nzoxide 0.10.0\nzsh-autosuggestions 0.7.1\nzsh-syntax-highlighting 0.8.0\nzstd 1.5.7_1\naerospace 0.21.3-Beta\naigw 0.3.1\nalt-tab 11.8.0\nawesun 16.6.0.32198\nbaidunetdisk 8.8.8\nbitwarden 2026.9.1\nblender 5.2.2\ncc-switch 3.20.4\nchatglm 2.0.5\nchatgpt 26.930.41038\nclaude 2.19675.0,5706e5524dba58b23e105c31c358df8ab0a95852\nclaude-code@latest 2.1.289\ncodex 0.160.0\ncuadriver 0.33.2\ncursor 3.23.12,2d29876d567da1607532b23bbf2cd5ddbca496fe\ndbeaver-community 26.2.2\ndocker-desktop 4.93.0,240920\ndoubaoime 1.0.1,1000103\nespanso 2.4.1\nexpressvpn 14.3.1.15429\nfeishu 8.1.17,697cd1b3\nfont-hack-nerd-font 3.5.1\nfont-jetbrains-maple-mono 1.2304.79\nfont-jetbrains-mono 2.304\nfont-jetbrains-mono-nerd-font 3.5.1\nfont-noto-sans-cjk-sc 2.004\ngithub 3.6.6-8b85519e\ngoogle-chrome 154.0.8037.98\ngoogle-gemini 1.124.3.956\nhammerspoon 1.1.1\nhermes-desktop 0.21.2,088d292d364f\nhomebrew-app 0.5.0\niina 1.5.0\niterm2 3.7.3\njetbrains-toolbox 3.8.1,3.8.1.88030\nkarabiner-elements 16.3.0\nkimi 3.2.15\nlibreoffice 26.8.0\nlm-studio 0.4.25,1\nlocalsend 1.18.2\nmactools 2.0.0\nmuse-code 1.4.2-R4684.1\nnetnewswire 7.1.5\nnotion 7.36.1\nnotion-calendar 1.139.0\nobsidian 1.13.7\nollama-app 0.35.1\norbstack 2.2.3,20963\norca 1.4.220\notty 1.5.4\nparallels 27.0.2-58673\npraat 7.0.02,7002\nqianwen 2.3.1,2602272247\nquarto 1.10.18\nraycast 2.6.2.0\nrectangle 2.0.2\nsetapp 3.56.1,159,1789997229\nskills-manager 1.40.3\nsogouinput 625a\nstats 3.0.20\ntermius 10.1.3\ntoolhive-studio 0.40.1\ntrae-cn 2.3.62837\ntypora 1.14.10\nwechat 4.1.15.22,270102\nwechatwork 5.0.11.99998\nwindows-app 11.4.3\nworkbuddy-cn 5.6.2.39298511-37a65c0b\nxmind 26.05.01107-202609082317\n",
+      "stderr": ""
+    },
+    "brew list --formula": {
+      "rc": 0,
+      "stdout": "abseil\nact\nactionlint\nada-url\nagent-browser\naichat\naom\naria2\nasitop\nast-grep\natuin\naws-c-auth\naws-c-cal\naws-c-common\naws-c-compression\naws-c-event-stream\naws-c-http\naws-c-io\naws-c-mqtt\naws-c-s3\naws-c-sdkutils\naws-checksums\nawscli\nbacklog-md\nbash\nbat\nbento4\nblake3\nboost\nbrotli\nbtop\nbun\nc-ares\nca-certificates\ncairo\ncargo-nextest\ncc-switch-cli\nccache\ncertifi\ncffi\ncmake\ncmake-docs\ncontainer\ncontext7-mcp\ncoreutils\ncryptography\ncue\ncurl\nd2\ndagger\ndav1d\ndeno\ndevcontainer\ndifftastic\ndirenv\ndive\ndocker\ndocker-buildx\ndocker-compose\ndocker-credential-helper\ndockutil\ndocutils\ndoggo\ndouble-conversion\nduckdb\nduf\ndust\nduti\ndwarfutils\nedencommon\nemacs\nentr\nerlang@28\nexiftool\neza\nfb303\nfbthrift\nfd\nffmpeg\nfizz\nflac\nfmt\nfolly\nfontconfig\nfreetype\nfribidi\nfswatch\nfzf\ngcab\ngd\ngdbm\ngdk-pixbuf\ngettext\ngflags\ngh\nghq\ngiflib\ngit\ngit-delta\ngit-filter-repo\ngit-lfs\ngitlab-ci-local\ngitleaks\nglab\nglib\nglm\nglog\nglow\ngmp\ngnupg\ngnutls\ngo\ngolangci-lint\ngopls\ngoreleaser\ngpgme\ngpgmepp\ngradle\ngradle-completion\ngraphite2\ngraphviz\ngrpcurl\ngrype\ngts\nhadolint\nharfbuzz\nhdrhistogram_c\nhelm\nhelmfile\nhf\nhighway\nhiredis\nhttpie\nhyperfine\nicu4c@78\nimagemagick\njasper\njc\njemalloc\njj\njless\njpeg-turbo\njson-c\njust\nk9s\nkimi-code\nkopia\nkrb5\nkubecolor\nkubectx\nkubernetes-cli\nkubeseal\nkustomize\nlame\nlazydocker\nlazygit\nleptonica\nlibarchive\nlibassuan\nlibavif\nlibb2\nlibdatrie\nlibde265\nlibev\nlibevent\nlibffi\nlibgcrypt\nlibgit2\nlibgpg-error\nlibgsf\nlibheif\nlibidn2\nlibimagequant\nlibkeccak\nlibksba\nlibnghttp2\nlibnghttp3\nlibngtcp2\nlibogg\nlibomp\nlibpng\nlibpsl\nlibraqm\nlibrsvg\nlibsamplerate\nlibsndfile\nlibsodium\nlibssh2\nlibtasn1\nlibthai\nlibtiff\nlibtommath\nlibtool\nlibunistring\nlibusb\nlibuv\nlibvmaf\nlibvorbis\nlibvpx\nlibx11\nlibxau\nlibxcb\nlibxdmcp\nlibxext\nlibxrender\nlibyaml\nlikec4\nlittle-cms2\nllhttp\nllm\nlnav\nlpeg\nlua\nluajit\nluarocks\nluv\nlychee\nlz4\nlzo\nm4\nmarkdownlint-cli2\nmas\nmaven\nmcporter\nmdformat\nmermaid-cli\nmerve\nmole\nmpdecimal\nmpg123\nmprocs\nmsitools\nmultica\nnbytes\nncurses\nneovim\nnetpbm\nnettle\nnfpm\nninja\nnode\nnpth\nnspr\nnss\noasdiff\nobscura\nomh\nomp\noniguruma\nopen-code-review\nopenjdk\nopenjdk@21\nopenjpeg\nopenspec\nopenssl@3\nopenssl@4\nopus\np11-kit\npandoc\npango\npcre2\npeekaboo\nperl\npgvector\npillow\npinentry\npinentry-mac\npipx\npixi\npixman\npkgconf\nplantuml\nplaywright-cli\nplaywright-mcp\npngpaste\npnpm\npoppler\npopt\npostgresql@17\npre-commit\nprocs\npromptfoo\nprotobuf\npycparser\npydantic\npyinstaller\npyright\npytest\npython-gdbm@3.14\npython-packaging\npython-tk@3.14\npython@3.11\npython@3.12\npython@3.13\npython@3.14\nqwen-code\nrabbitmq\nreadline\nredis\nrepomix\nripgrep\nripgrep-all\nrmux\nrpds-py\nrsync\nrubberband\nruby\nruff\nrustup\ns2n\nscc\nsccache\nsdl2-compat\nsdl3\nsemgrep\nsha3sum\nshellcheck\nshfmt\nsimdjson\nsimdutf\nskills\nsnappy\nsonar-scanner\nsqlfluff\nsqlite\nstarship\nstaticcheck\nstern\nsvt-av1\nsyft\ntailscale\ntaplo\ntcl-tk\ntemporal\nterminal-notifier\ntesseract\ntesseract-lang\ntinyproxy\ntirith\ntlrc\ntmux\ntree\ntree-sitter\ntree-sitter-cli\ntrivy\nty\ntypst\nunibilium\nunixodbc\nutf8proc\nuv\nuvwasi\nvale\nvim\nwangle\nwasm-bindgen\nwasm-pack\nwasm-tools\nwatchexec\nwatchman\nwebp\nwget\nwxwidgets@3.2\nx264\nx265\nxh\nxorgproto\nxxhash\nxz\nyamllint\nyq\nyt-dlp\nzoxide\nzsh-autosuggestions\nzsh-syntax-highlighting\nzstd\n",
+      "stderr": ""
+    },
+    "brew list --cask": {
+      "rc": 0,
+      "stdout": "aerospace\naigw\nalt-tab\nawesun\nbaidunetdisk\nbitwarden\nblender\ncc-switch\nchatglm\nchatgpt\nclaude\nclaude-code@latest\ncodex\ncuadriver\ncursor\ndbeaver-community\ndocker-desktop\ndoubaoime\nespanso\nexpressvpn\nfeishu\nfont-hack-nerd-font\nfont-jetbrains-maple-mono\nfont-jetbrains-mono\nfont-jetbrains-mono-nerd-font\nfont-noto-sans-cjk-sc\ngithub\ngoogle-chrome\ngoogle-gemini\nhammerspoon\nhermes-desktop\nhomebrew-app\niina\niterm2\njetbrains-toolbox\nkarabiner-elements\nkimi\nlibreoffice\nlm-studio\nlocalsend\nmactools\nmuse-code\nnetnewswire\nnotion\nnotion-calendar\nobsidian\nollama-app\norbstack\norca\notty\nparallels\npraat\nqianwen\nquarto\nraycast\nrectangle\nsetapp\nskills-manager\nsogouinput\nstats\ntermius\ntoolhive-studio\ntrae-cn\ntypora\nwechat\nwechatwork\nwindows-app\nworkbuddy-cn\nxmind\n",
+      "stderr": ""
+    },
+    "brew list --pinned": {
+      "rc": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "git -C /Users/yheng/projects/personal-agent-skills rev-parse HEAD": {
+      "rc": 0,
+      "stdout": "765256bee6eff877c02b1774deecab0ba5f03b55\n",
+      "stderr": ""
+    },
+    "git -C /Users/yheng/projects/personal-agent-skills status --porcelain": {
+      "rc": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "git -C /Users/yheng/projects/personal-agent-skills rev-parse --git-common-dir": {
+      "rc": 0,
+      "stdout": ".git\n",
+      "stderr": ""
+    },
+    "git -C /Users/yheng/projects/personal-agent-skills config --get-regexp ^ethos\\.": {
+      "rc": 1,
+      "stdout": "",
+      "stderr": ""
+    }
+  },
+  "transport_preflight": {
+    "at_utc": "2026-10-04T22:42:44Z",
+    "write_preview_only": true,
+    "existing_target_parent": "/opt/homebrew/Library/Taps",
+    "exact_native_tap_remotes": [
+      {
+        "tap": "can1357/tap",
+        "root": "/opt/homebrew/Library/Taps/can1357/homebrew-tap",
+        "old_public_remote": "git@github.com:can1357/homebrew-tap.git",
+        "official_https_remote": "https://github.com/can1357/homebrew-tap.git",
+        "head_before": "67484277161961d78c8c48d003a8cb847766f96b",
+        "tracked_clean": true,
+        "tracked_tree_sha256": "2e2080433ab8f59227d45cfd7ba51e06277e4b8a0f696e4b375fd0cf9b5d39d5",
+        "public_remote_rc": 0,
+        "public_remote_HEAD": "67484277161961d78c8c48d003a8cb847766f96b\tHEAD",
+        "public_remote_stderr": "",
+        "config_mode": "0o644",
+        "native_action": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "can1357/tap",
+          "https://github.com/can1357/homebrew-tap.git"
+        ],
+        "rollback": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "can1357/tap",
+          "git@github.com:can1357/homebrew-tap.git"
+        ]
+      },
+      {
+        "tap": "hengyangds/tap",
+        "root": "/opt/homebrew/Library/Taps/hengyangds/homebrew-tap",
+        "old_public_remote": "git@github.com:HengYangDS/homebrew-tap.git",
+        "official_https_remote": "https://github.com/HengYangDS/homebrew-tap.git",
+        "head_before": "152f1aafbb96f9fd118348f1a1853def101bab63",
+        "tracked_clean": true,
+        "tracked_tree_sha256": "f0c449bcf682fff632252a78aecf68dc457eadde25e8c951f766b8b3d6a677a1",
+        "public_remote_rc": 0,
+        "public_remote_HEAD": "152f1aafbb96f9fd118348f1a1853def101bab63\tHEAD",
+        "public_remote_stderr": "",
+        "config_mode": "0o644",
+        "native_action": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "hengyangds/tap",
+          "https://github.com/HengYangDS/homebrew-tap.git"
+        ],
+        "rollback": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "hengyangds/tap",
+          "git@github.com:HengYangDS/homebrew-tap.git"
+        ]
+      },
+      {
+        "tap": "multica-ai/tap",
+        "root": "/opt/homebrew/Library/Taps/multica-ai/homebrew-tap",
+        "old_public_remote": "git@github.com:multica-ai/homebrew-tap.git",
+        "official_https_remote": "https://github.com/multica-ai/homebrew-tap.git",
+        "head_before": "687b0e2fb18c53d6e10d625e3a7d60adc6346c6b",
+        "tracked_clean": true,
+        "tracked_tree_sha256": "e153df51eb5de38f07776b44b538e783419730e9db46b4b5e9c7accfa17b0583",
+        "public_remote_rc": 0,
+        "public_remote_HEAD": "687b0e2fb18c53d6e10d625e3a7d60adc6346c6b\tHEAD",
+        "public_remote_stderr": "",
+        "config_mode": "0o644",
+        "native_action": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "multica-ai/tap",
+          "https://github.com/multica-ai/homebrew-tap.git"
+        ],
+        "rollback": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "multica-ai/tap",
+          "git@github.com:multica-ai/homebrew-tap.git"
+        ]
+      },
+      {
+        "tap": "nikitabobko/tap",
+        "root": "/opt/homebrew/Library/Taps/nikitabobko/homebrew-tap",
+        "old_public_remote": "git@github.com:nikitabobko/homebrew-tap.git",
+        "official_https_remote": "https://github.com/nikitabobko/homebrew-tap.git",
+        "head_before": "9ac0bfc08904719c52a63101fa7e1e133a23bda2",
+        "tracked_clean": true,
+        "tracked_tree_sha256": "8e44e462d7944b37398d97951f018cd00dce39cb924fe1956934bd838447b0ec",
+        "public_remote_rc": 0,
+        "public_remote_HEAD": "9ac0bfc08904719c52a63101fa7e1e133a23bda2\tHEAD",
+        "public_remote_stderr": "",
+        "config_mode": "0o644",
+        "native_action": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "nikitabobko/tap",
+          "https://github.com/nikitabobko/homebrew-tap.git"
+        ],
+        "rollback": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "nikitabobko/tap",
+          "git@github.com:nikitabobko/homebrew-tap.git"
+        ]
+      },
+      {
+        "tap": "openclaw/tap",
+        "root": "/opt/homebrew/Library/Taps/openclaw/homebrew-tap",
+        "old_public_remote": "git@github.com:openclaw/homebrew-tap.git",
+        "official_https_remote": "https://github.com/openclaw/homebrew-tap.git",
+        "head_before": "3fa9892986e4890769ac9a79f69f594072251a93",
+        "tracked_clean": true,
+        "tracked_tree_sha256": "e7d49df16e36d0629fd59709b58c9cbe9998d44c02c206442d07425bc47312b9",
+        "public_remote_rc": 0,
+        "public_remote_HEAD": "1efee1c85996e88b14df098a4b3027810713e7c0\tHEAD",
+        "public_remote_stderr": "",
+        "config_mode": "0o644",
+        "native_action": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "openclaw/tap",
+          "https://github.com/openclaw/homebrew-tap.git"
+        ],
+        "rollback": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "openclaw/tap",
+          "git@github.com:openclaw/homebrew-tap.git"
+        ]
+      },
+      {
+        "tap": "rlaope/tap",
+        "root": "/opt/homebrew/Library/Taps/rlaope/homebrew-tap",
+        "old_public_remote": "git@github.com:rlaope/homebrew-tap.git",
+        "official_https_remote": "https://github.com/rlaope/homebrew-tap.git",
+        "head_before": "5d976a1cbac4440b361014d2e9d062925e9d5be7",
+        "tracked_clean": true,
+        "tracked_tree_sha256": "616d704872f74cb28fd94711e2f598a62fc8ca207eb30864f00e7f1ac86ecc14",
+        "public_remote_rc": 0,
+        "public_remote_HEAD": "5d976a1cbac4440b361014d2e9d062925e9d5be7\tHEAD",
+        "public_remote_stderr": "",
+        "config_mode": "0o644",
+        "native_action": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "rlaope/tap",
+          "https://github.com/rlaope/homebrew-tap.git"
+        ],
+        "rollback": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "rlaope/tap",
+          "git@github.com:rlaope/homebrew-tap.git"
+        ]
+      },
+      {
+        "tap": "sheeki03/tap",
+        "root": "/opt/homebrew/Library/Taps/sheeki03/homebrew-tap",
+        "old_public_remote": "git@github.com:sheeki03/homebrew-tap.git",
+        "official_https_remote": "https://github.com/sheeki03/homebrew-tap.git",
+        "head_before": "0a9de3f6d09f0073df94b824bab0ffee0ff24b5e",
+        "tracked_clean": true,
+        "tracked_tree_sha256": "725d5eef84f4c5a43e5316c5846fdf796da0fba260aad1125b527e001fa82e51",
+        "public_remote_rc": 0,
+        "public_remote_HEAD": "0a9de3f6d09f0073df94b824bab0ffee0ff24b5e\tHEAD",
+        "public_remote_stderr": "",
+        "config_mode": "0o644",
+        "native_action": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "sheeki03/tap",
+          "https://github.com/sheeki03/homebrew-tap.git"
+        ],
+        "rollback": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "sheeki03/tap",
+          "git@github.com:sheeki03/homebrew-tap.git"
+        ]
+      },
+      {
+        "tap": "stablyai/orca",
+        "root": "/opt/homebrew/Library/Taps/stablyai/homebrew-orca",
+        "old_public_remote": "git@github.com:stablyai/homebrew-orca.git",
+        "official_https_remote": "https://github.com/stablyai/homebrew-orca.git",
+        "head_before": "ede4c84b5ee4b119a70bb7a4330930ebdc410758",
+        "tracked_clean": true,
+        "tracked_tree_sha256": "5d722925a6db12b26ecad9a8e478dc8ff76becf87c45cb8b2fa48719b596ab00",
+        "public_remote_rc": 0,
+        "public_remote_HEAD": "ede4c84b5ee4b119a70bb7a4330930ebdc410758\tHEAD",
+        "public_remote_stderr": "",
+        "config_mode": "0o644",
+        "native_action": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "stablyai/orca",
+          "https://github.com/stablyai/homebrew-orca.git"
+        ],
+        "rollback": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "stablyai/orca",
+          "git@github.com:stablyai/homebrew-orca.git"
+        ]
+      },
+      {
+        "tap": "steipete/tap",
+        "root": "/opt/homebrew/Library/Taps/steipete/homebrew-tap",
+        "old_public_remote": "git@github.com:steipete/homebrew-tap.git",
+        "official_https_remote": "https://github.com/steipete/homebrew-tap.git",
+        "head_before": "5e25446e644a16bcd7ad56aeb945f7902c8a67c3",
+        "tracked_clean": true,
+        "tracked_tree_sha256": "b53cbc548d3f53651021a9e02b65136cc1e4a26d67942c7528adcb129360962d",
+        "public_remote_rc": 0,
+        "public_remote_HEAD": "5e25446e644a16bcd7ad56aeb945f7902c8a67c3\tHEAD",
+        "public_remote_stderr": "",
+        "config_mode": "0o644",
+        "native_action": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "steipete/tap",
+          "https://github.com/steipete/homebrew-tap.git"
+        ],
+        "rollback": [
+          "brew",
+          "tap",
+          "--custom-remote",
+          "steipete/tap",
+          "git@github.com:steipete/homebrew-tap.git"
+        ]
+      }
+    ],
+    "preserved": "Tap repository identities, complete tracked sources and local heads; installed packages, lockfiles, active services, Credentials and Agent sessions. Native remotes use the same owner/repository; no global Git rewrite or vendor patch.",
+    "reason": "Original bin/brew filters GIT_CONFIG_COUNT/KEY/VALUE; a process-only Git rewrite did not reach its child. Homebrew native tap --custom-remote accepts official unauthenticated HTTPS.",
+    "native_command_has_dry_run": false,
+    "all_public_heads_read_and_tracked_clean": true
+  },
+  "transport_immediate_readback": {
+    "chunk_id": "eb12a8",
+    "wall_time_seconds": 0.329394417,
+    "exit_code": 0,
+    "original_token_count": 956,
+    "output": "{\"at_utc\": \"2026-10-04T22:44:55Z\", \"tap_rebind_readback\": [{\"root\": \"/opt/homebrew/Library/Taps/can1357/homebrew-tap\", \"origin\": \"https://github.com/can1357/homebrew-tap.git\", \"head\": \"67484277161961d78c8c48d003a8cb847766f96b\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"2e2080433ab8f59227d45cfd7ba51e06277e4b8a0f696e4b375fd0cf9b5d39d5\", \"config_mode\": \"0o644\", \"config_uid\": 501, \"config_gid\": 80, \"all_reads_rc0\": true}, {\"root\": \"/opt/homebrew/Library/Taps/hengyangds/homebrew-tap\", \"origin\": \"https://github.com/HengYangDS/homebrew-tap.git\", \"head\": \"152f1aafbb96f9fd118348f1a1853def101bab63\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"f0c449bcf682fff632252a78aecf68dc457eadde25e8c951f766b8b3d6a677a1\", \"config_mode\": \"0o644\", \"config_uid\": 501, \"config_gid\": 80, \"all_reads_rc0\": true}, {\"root\": \"/opt/homebrew/Library/Taps/homebrew/homebrew-core\", \"origin\": \"https://github.com/Homebrew/homebrew-core\", \"head\": \"4a9c94a45d743a3f9b6b4420f538f97113a742a4\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"393ec86a2d88a8184a6a76c9f5d564ac552515875134208c06ffcee81a004867\", \"config_mode\": \"0o644\", \"config_uid\": 501, \"config_gid\": 80, \"all_reads_rc0\": true}, {\"root\": \"/opt/homebrew/Library/Taps/multica-ai/homebrew-tap\", \"origin\": \"https://github.com/multica-ai/homebrew-tap.git\", \"head\": \"687b0e2fb18c53d6e10d625e3a7d60adc6346c6b\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"e153df51eb5de38f07776b44b538e783419730e9db46b4b5e9c7accfa17b0583\", \"config_mode\": \"0o644\", \"config_uid\": 501, \"config_gid\": 80, \"all_reads_rc0\": true}, {\"root\": \"/opt/homebrew/Library/Taps/nikitabobko/homebrew-tap\", \"origin\": \"https://github.com/nikitabobko/homebrew-tap.git\", \"head\": \"9ac0bfc08904719c52a63101fa7e1e133a23bda2\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"8e44e462d7944b37398d97951f018cd00dce39cb924fe1956934bd838447b0ec\", \"config_mode\": \"0o644\", \"config_uid\": 501, \"config_gid\": 80, \"all_reads_rc0\": true}, {\"root\": \"/opt/homebrew/Library/Taps/openclaw/homebrew-tap\", \"origin\": \"https://github.com/openclaw/homebrew-tap.git\", \"head\": \"3fa9892986e4890769ac9a79f69f594072251a93\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"e7d49df16e36d0629fd59709b58c9cbe9998d44c02c206442d07425bc47312b9\", \"config_mode\": \"0o644\", \"config_uid\": 501, \"config_gid\": 80, \"all_reads_rc0\": true}, {\"root\": \"/opt/homebrew/Library/Taps/rlaope/homebrew-tap\", \"origin\": \"https://github.com/rlaope/homebrew-tap.git\", \"head\": \"5d976a1cbac4440b361014d2e9d062925e9d5be7\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"616d704872f74cb28fd94711e2f598a62fc8ca207eb30864f00e7f1ac86ecc14\", \"config_mode\": \"0o644\", \"config_uid\": 501, \"config_gid\": 80, \"all_reads_rc0\": true}, {\"root\": \"/opt/homebrew/Library/Taps/sheeki03/homebrew-tap\", \"origin\": \"https://github.com/sheeki03/homebrew-tap.git\", \"head\": \"0a9de3f6d09f0073df94b824bab0ffee0ff24b5e\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"725d5eef84f4c5a43e5316c5846fdf796da0fba260aad1125b527e001fa82e51\", \"config_mode\": \"0o644\", \"config_uid\": 501, \"config_gid\": 80, \"all_reads_rc0\": true}, {\"root\": \"/opt/homebrew/Library/Taps/stablyai/homebrew-orca\", \"origin\": \"https://github.com/stablyai/homebrew-orca.git\", \"head\": \"ede4c84b5ee4b119a70bb7a4330930ebdc410758\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"5d722925a6db12b26ecad9a8e478dc8ff76becf87c45cb8b2fa48719b596ab00\", \"config_mode\": \"0o644\", \"config_uid\": 501, \"config_gid\": 80, \"all_reads_rc0\": true}, {\"root\": \"/opt/homebrew/Library/Taps/steipete/homebrew-tap\", \"origin\": \"https://github.com/steipete/homebrew-tap.git\", \"head\": \"5e25446e644a16bcd7ad56aeb945f7902c8a67c3\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"b53cbc548d3f53651021a9e02b65136cc1e4a26d67942c7528adcb129360962d\", \"config_mode\": \"0o644\", \"config_uid\": 501, \"config_gid\": 80, \"all_reads_rc0\": true}], \"public_https_all\": true, \"tracked_clean_all\": true}\n"
+  },
+  "source_dependency_advisory_comparison": {
+    "chunk_id": "e6e83d",
+    "wall_time_seconds": 0.000011042,
+    "exit_code": 0,
+    "original_token_count": 666,
+    "output": "{\"at_utc\": \"2026-10-04T22:48:29Z\", \"upstream_lock_comparison\": {\"0.20.0\": {\"source\": \"https://raw.githubusercontent.com/dandavison/delta/0.20.0/Cargo.lock\", \"bytes\": 65630, \"sha256\": \"dabebad1745db16d661ba9664c4f8ab1b360efe7ecad836053f5bf1943a09048\", \"registry_packages\": 276, \"findings\": [{\"name\": \"ansi_term\", \"version\": \"0.12.1\", \"ids\": [\"RUSTSEC-2021-0139\"]}, {\"name\": \"anyhow\", \"version\": \"1.0.102\", \"ids\": [\"RUSTSEC-2026-0190\"]}, {\"name\": \"bincode\", \"version\": \"1.3.3\", \"ids\": [\"RUSTSEC-2025-0141\"]}, {\"name\": \"git2\", \"version\": \"0.20.0\", \"ids\": [\"GHSA-j39j-6gw9-jw6h\", \"RUSTSEC-2026-0008\", \"RUSTSEC-2026-0183\", \"RUSTSEC-2026-0184\"]}, {\"name\": \"idna\", \"version\": \"0.5.0\", \"ids\": [\"GHSA-h97m-ww89-6jmq\", \"RUSTSEC-2024-0421\"]}, {\"name\": \"quick-xml\", \"version\": \"0.32.0\", \"ids\": [\"RUSTSEC-2026-0194\", \"RUSTSEC-2026-0195\"]}, {\"name\": \"rand\", \"version\": \"0.8.5\", \"ids\": [\"GHSA-cq8v-f236-94qc\", \"RUSTSEC-2026-0097\"]}, {\"name\": \"serde_with\", \"version\": \"3.17.0\", \"ids\": [\"GHSA-7gcf-g7xr-8hxj\"]}, {\"name\": \"time\", \"version\": \"0.3.36\", \"ids\": [\"GHSA-r6v5-fh4h-64xc\", \"RUSTSEC-2026-0009\"]}, {\"name\": \"yaml-rust\", \"version\": \"0.4.5\", \"ids\": [\"RUSTSEC-2024-0320\"]}]}, \"0.20.1\": {\"source\": \"https://raw.githubusercontent.com/dandavison/delta/0.20.1/Cargo.lock\", \"bytes\": 65630, \"sha256\": \"24038dc17543cbdefc9cbe58fd0e95d33e851d5c6ce0e900cc963b7fc0494076\", \"registry_packages\": 276, \"findings\": [{\"name\": \"ansi_term\", \"version\": \"0.12.1\", \"ids\": [\"RUSTSEC-2021-0139\"]}, {\"name\": \"anyhow\", \"version\": \"1.0.102\", \"ids\": [\"RUSTSEC-2026-0190\"]}, {\"name\": \"bincode\", \"version\": \"1.3.3\", \"ids\": [\"RUSTSEC-2025-0141\"]}, {\"name\": \"git2\", \"version\": \"0.20.0\", \"ids\": [\"GHSA-j39j-6gw9-jw6h\", \"RUSTSEC-2026-0008\", \"RUSTSEC-2026-0183\", \"RUSTSEC-2026-0184\"]}, {\"name\": \"idna\", \"version\": \"0.5.0\", \"ids\": [\"GHSA-h97m-ww89-6jmq\", \"RUSTSEC-2024-0421\"]}, {\"name\": \"quick-xml\", \"version\": \"0.32.0\", \"ids\": [\"RUSTSEC-2026-0194\", \"RUSTSEC-2026-0195\"]}, {\"name\": \"rand\", \"version\": \"0.8.5\", \"ids\": [\"GHSA-cq8v-f236-94qc\", \"RUSTSEC-2026-0097\"]}, {\"name\": \"serde_with\", \"version\": \"3.17.0\", \"ids\": [\"GHSA-7gcf-g7xr-8hxj\"]}, {\"name\": \"time\", \"version\": \"0.3.36\", \"ids\": [\"GHSA-r6v5-fh4h-64xc\", \"RUSTSEC-2026-0009\"]}, {\"name\": \"yaml-rust\", \"version\": \"0.4.5\", \"ids\": [\"RUSTSEC-2024-0320\"]}]}}, \"dependency_sets_equal\": true, \"dependency_additions\": [], \"dependency_removals\": [], \"new_advisory_pairs\": [], \"retained_advisory_pairs\": 17, \"decision\": \"Routine existing patch permitted only if no changed/new runtime dependency or advisory; known baseline advisories remain explicit, not a security-clean verdict\", \"unproved\": \"Complete installed bottle SBOM and actual vulnerability reachability\"}\n"
+  },
+  "native_patch_acceptance": {
+    "chunk_id": "c2e63e",
+    "wall_time_seconds": 0.000006542,
+    "exit_code": 0,
+    "original_token_count": 214,
+    "output": "==> /opt/homebrew/Cellar/git-delta/0.20.1/bin/delta --version\r\n==> git init\r\n==> git add test.txt\r\n==> git commit -m Initial commit\r\n==> git add test.txt\r\n==> git commit -m Update test.txt\r\n==> git log -p --color=always\r\n==> /opt/homebrew/Cellar/git-delta/0.20.1/bin/delta\r\n\n--- Native git-delta complete installed acceptance ---\ndelta 0.20.1\n\n--- Native linked installed patch ---\nlrwxr-xr-x@ 1 yheng  admin  36 Oct  5 06:49 /opt/homebrew/bin/delta -> ../Cellar/git-delta/0.20.1/bin/delta\n\n--- Native controlled rollback and cleanup dry runs ---\nWould remove: /opt/homebrew/Cellar/git-delta/0.20.0 (12 files, 6.4MB)\nWould remove: /Users/yheng/Library/Caches/Homebrew/git-delta--0.20.0 (2.9MB)\nWould remove: /Users/yheng/Library/Caches/Homebrew/git-delta_bottle_manifest--0.20.0 (50.7KB)\n==> This operation would free approximately 9.3MB of disk space.\n"
+  },
+  "original_keg_rollback_restoration": {
+    "chunk_id": "b5d36e",
+    "wall_time_seconds": 0.668360041,
+    "exit_code": 0,
+    "original_token_count": 23,
+    "output": "Original Keg rollback selected delta 0.20.0\nOriginal Keg restoration selected delta 0.20.1\n"
+  },
+  "native_cleanup": {
+    "chunk_id": "3c7d72",
+    "wall_time_seconds": 0.915996334,
+    "exit_code": 0,
+    "original_token_count": 138,
+    "output": "Removing: /opt/homebrew/Cellar/git-delta/0.20.0... (12 files, 6.4MB)\nRemoving: /Users/yheng/Library/Caches/Homebrew/git-delta--0.20.0... (2.9MB)\nRemoving: /Users/yheng/Library/Caches/Homebrew/git-delta_bottle_manifest--0.20.0... (50.7KB)\n==> This operation has freed approximately 9.3MB of disk space.\n\n--- Exact removed native delta residue verification ---\nOld delta keg absent\nOld delta bottle alias absent\nOld delta manifest alias absent\ndelta 0.20.1\n../Cellar/git-delta/0.20.1/bin/delta\n\n--- Native affected cleanup no remaining operations ---\n"
+  },
+  "final_native_inventory": {
+    "as_of_utc": "2026-10-04T22:51:39Z",
+    "native_final_inventory": {
+      "outdated": {
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "45s",
+          "/opt/homebrew/bin/brew",
+          "outdated",
+          "--json=v2"
+        ],
+        "rc": 0,
+        "stdout": "{\n  \"formulae\": [],\n  \"casks\": []\n}\n",
+        "stderr": ""
+      },
+      "versions": {
+        "argv": [
+          "/opt/homebrew/bin/brew",
+          "list",
+          "--versions"
+        ],
+        "rc": 0,
+        "stdout": "abseil 20260817.0\nact 0.2.89\nactionlint 1.7.12\nada-url 4.0.0\nagent-browser 0.38.2\naichat 0.30.0\naom 3.15.1\naria2 1.37.0_2\nasitop 0.0.24\nast-grep 0.45.3\natuin 18.23.0\naws-c-auth 1.0.0\naws-c-cal 1.0.0\naws-c-common 1.0.2\naws-c-compression 1.0.0\naws-c-event-stream 1.0.0\naws-c-http 1.0.0\naws-c-io 1.0.0\naws-c-mqtt 1.0.0\naws-c-s3 1.3.0\naws-c-sdkutils 1.0.0\naws-checksums 1.0.1\nawscli 2.37.9\nbacklog-md 1.53.0\nbash 5.3.20\nbat 0.26.1\nbento4 1.6.0-641_1\nblake3 1.8.7\nboost 1.92.0\nbrotli 1.2.0\nbtop 1.4.7\nbun 1.4.2\nc-ares 1.34.8\nca-certificates 2026-09-25\ncairo 1.18.6\ncargo-nextest 0.9.146\ncc-switch-cli 5.10.5\nccache 4.14.1\ncertifi 2026.7.22\ncffi 2.1.1\ncmake 4.4.4\ncmake-docs 4.4.4\ncontainer 1.5.0\ncontext7-mcp 4.1.1\ncoreutils 9.12\ncryptography 50.0.2\ncue 0.17.1\ncurl 8.22.0\nd2 0.9.0\ndagger 0.21.10\ndav1d 1.5.4\ndeno 2.9.7\ndevcontainer 0.89.0\ndifftastic 0.71.0\ndirenv 2.37.1\ndive 0.13.1\ndocker 29.8.2\ndocker-buildx 0.37.2\ndocker-compose 5.6.0\ndocker-credential-helper 0.9.9\ndockutil 3.1.3\ndocutils 0.23\ndoggo 1.4.0\ndouble-conversion 3.4.0\nduckdb 1.5.6\nduf 0.9.1\ndust 1.2.6\nduti 1.5.4_1\ndwarfutils 2.3.3\nedencommon 2026.09.28.00\nemacs 31.1_1\nentr 5.9\nerlang@28 28.5.0.7\nexiftool 13.55_1\neza 0.23.5\nfb303 2026.09.28.00\nfbthrift 2026.09.28.00\nfd 10.5.0\nffmpeg 9.0.2\nfizz 2026.09.28.00\nflac 1.5.0\nfmt 12.2.0\nfolly 2026.09.28.00\nfontconfig 2.18.3\nfreetype 2.14.3\nfribidi 1.0.17\nfswatch 1.22.0\nfzf 0.74.4\ngcab 1.6\ngd 2.3.3_6\ngdbm 1.26\ngdk-pixbuf 2.44.8\ngettext 1.0\ngflags 2.3.1\ngh 2.102.0\nghq 1.11.2\ngiflib 6.1.3\ngit 2.56.0\ngit-delta 0.20.1\ngit-filter-repo 2.47.0\ngit-lfs 3.8.0\ngitlab-ci-local 4.76.0\ngitleaks 8.30.1\nglab 1.120.0\nglib 2.90.0\nglm 1.0.3\nglog 0.7.1\nglow 3.0.0\ngmp 6.3.0\ngnupg 2.5.24\ngnutls 3.8.13_2\ngo 1.27.1\ngolangci-lint 2.14.0\ngopls 0.23.0\ngoreleaser 2.18.2\ngpgme 2.2.0\ngpgmepp 2.2.0\ngradle 9.8.0\ngradle-completion 9.8.0\ngraphite2 1.3.15\ngraphviz 16.1.0\ngrpcurl 1.9.4\ngrype 0.120.0\ngts 0.7.6_3\nhadolint 2.15.1\nharfbuzz 14.5.1\nhdrhistogram_c 0.12.0\nhelm 4.3.0\nhelmfile 1.8.1\nhf 2.1.1\nhighway 1.4.0\nhiredis 1.4.1\nhttpie 3.2.4_12\nhyperfine 1.20.0\nicu4c@78 78.3\nimagemagick 7.1.2-32\njasper 4.2.9\njc 1.26.0\njemalloc 5.4.0\njj 0.45.1\njless 0.9.0\njpeg-turbo 3.2.0\njson-c 0.19\njust 1.58.0\nk9s 0.51.0\nkimi-code 2.1.1\nkopia 0.23.1\nkrb5 1.22.2\nkubecolor 0.8.0\nkubectx 0.11.0\nkubernetes-cli 1.37.1\nkubeseal 0.40.0\nkustomize 5.8.2\nlame 4.0\nlazydocker 0.25.2\nlazygit 0.65.1\nleptonica 1.87.0\nlibarchive 3.8.9\nlibassuan 3.0.2\nlibavif 1.4.2\nlibb2 0.98.1\nlibdatrie 0.2.14\nlibde265 1.1.3\nlibev 4.33\nlibevent 2.1.13\nlibffi 3.8.0\nlibgcrypt 1.12.4\nlibgit2 1.9.7\nlibgpg-error 1.61\nlibgsf 1.14.60\nlibheif 1.23.5\nlibidn2 2.3.8\nlibimagequant 4.4.1\nlibkeccak 1.4.3\nlibksba 1.8.1\nlibnghttp2 1.70.0\nlibnghttp3 1.18.0\nlibngtcp2 1.25.0\nlibogg 1.3.6\nlibomp 23.1.2\nlibpng 1.6.59\nlibpsl 0.23.3\nlibraqm 0.11.0\nlibrsvg 2.63.2\nlibsamplerate 0.2.2\nlibsndfile 1.2.2_1\nlibsodium 1.0.22\nlibssh2 1.11.1_6\nlibtasn1 4.21.0\nlibthai 0.1.30\nlibtiff 4.7.2\nlibtommath 1.3.0\nlibtool 2.6.2\nlibunistring 1.4.2\nlibusb 1.0.30\nlibuv 1.53.0\nlibvmaf 3.2.1\nlibvorbis 1.3.7\nlibvpx 1.17.0\nlibx11 1.8.13\nlibxau 1.0.12\nlibxcb 1.17.0\nlibxdmcp 1.1.5\nlibxext 1.3.7\nlibxrender 0.9.12\nlibyaml 0.2.5\nlikec4 1.59.4\nlittle-cms2 2.19.1\nllhttp 9.4.3\nllm 0.36\nlnav 0.14.1\nlpeg 1.1.0_2\nlua 5.5.1\nluajit 2.1.1788856981\nluarocks 3.13.0_1\nluv 1.53.0-0\nlychee 0.24.2\nlz4 1.10.0\nlzo 2.10\nm4 1.4.21\nmarkdownlint-cli2 0.23.3\nmas 7.0.0\nmaven 3.10.0\nmcporter 0.14.2\nmdformat 1.0.0\nmermaid-cli 12.0.0\nmerve 1.2.2_3\nmole 1.57.0\nmpdecimal 4.0.1\nmpg123 1.33.7\nmprocs 0.10.0\nmsitools 0.106_1\nmultica 0.6.1\nnbytes 0.1.4\nncurses 6.6\nneovim 0.12.5_1\nnetpbm 11.02.30\nnettle 4.0\nnfpm 2.47.0\nninja 1.13.2\nnode 26.10.0_1\nnpth 1.8\nnspr 4.40\nnss 3.130\noasdiff 1.33.0\nobscura 0.2.4\nomh 3.0.0\nomp 18.6.1\noniguruma 6.9.10\nopen-code-review 1.12.11\nopenjdk 27\nopenjdk@21 21.0.12.1\nopenjpeg 2.5.4_1\nopenspec 1.14.0\nopenssl@3 3.6.5\nopenssl@4 4.0.3\nopus 1.6.1\np11-kit 0.26.5\npandoc 3.12\npango 1.58.2\npcre2 10.49\npeekaboo 4.7.0\nperl 5.44.0\npgvector 0.8.7\npillow 12.3.0\npinentry 1.3.3\npinentry-mac 1.3.1.1\npipx 1.17.10\npixi 0.81.0\npixman 0.46.4\npkgconf 3.0.7\nplantuml 1.2026.8\nplaywright-cli 0.1.22\nplaywright-mcp 0.0.83\npngpaste 0.2.3\npnpm 12.9.1\npoppler 26.10.0\npopt 1.19\npostgresql@17 17.11\npre-commit 4.6.2_1\nprocs 0.14.12\npromptfoo 0.123.1\nprotobuf 36.2\npycparser 3.0\npydantic 2.13.5\npyinstaller 6.22.3\npyright 1.1.414\npytest 9.1.1\npython-gdbm@3.14 3.14.8\npython-packaging 26.3\npython-tk@3.14 3.14.8_1\npython@3.11 3.11.17\npython@3.12 3.12.15\npython@3.13 3.13.16\npython@3.14 3.14.8\nqwen-code 0.24.7\nrabbitmq 4.3.6\nreadline 8.3.6\nredis 8.10.2\nrepomix 1.18.1\nripgrep 15.2.0\nripgrep-all 0.10.10\nrmux 0.10.0\nrpds-py 2026.6.3\nrsync 3.5.1\nrubberband 4.0.0\nruby 4.0.7\nruff 0.16.10\nrustup 1.29.1\ns2n 1.7.11\nscc 4.1.0\nsccache 0.18.0\nsdl2-compat 2.32.74\nsdl3 3.4.18\nsemgrep 1.179.0\nsha3sum 1.2.5\nshellcheck 0.11.0\nshfmt 3.14.1\nsimdjson 4.6.11\nsimdutf 9.2.1_1\nskills 1.7.0\nsnappy 1.3.1\nsonar-scanner 8.1.0.6389\nsqlfluff 4.4.0\nsqlite 3.53.4\nstarship 1.26.0\nstaticcheck 2026.2.1_1\nstern 1.34.0\nsvt-av1 4.2.0\nsyft 1.54.0\ntailscale 1.102.5\ntaplo 0.10.0\ntcl-tk 9.1.0\ntemporal 1.9.1\nterminal-notifier 3.1.0\ntesseract 5.5.3\ntesseract-lang 4.1.0\ntinyproxy 1.11.3\ntirith 0.4.2\ntlrc 1.13.1\ntmux 3.7c\ntree 2.3.2\ntree-sitter 0.27.0\ntree-sitter-cli 0.27.0\ntrivy 0.75.0\nty 0.0.84\ntypst 0.15.1\nunibilium 2.1.4\nunixodbc 2.3.14\nutf8proc 2.12.0\nuv 0.12.23\nuvwasi 0.0.23\nvale 3.24.0\nvim 9.2.1150\nwangle 2026.09.28.00\nwasm-bindgen 0.2.129\nwasm-pack 0.15.0\nwasm-tools 1.261.0\nwatchexec 2.7.4\nwatchman 2026.09.28.00\nwebp 1.6.0\nwget 1.25.0_2\nwxwidgets@3.2 3.2.11\nx264 r3222\nx265 4.3\nxh 0.26.2\nxorgproto 2026.1\nxxhash 0.8.4\nxz 5.8.4\nyamllint 1.38.0\nyq 4.54.1\nyt-dlp 2026.8.19_2\nzoxide 0.10.0\nzsh-autosuggestions 0.7.1\nzsh-syntax-highlighting 0.8.0\nzstd 1.5.7_1\naerospace 0.21.3-Beta\naigw 0.3.1\nalt-tab 11.8.0\nawesun 16.6.0.32198\nbaidunetdisk 8.8.8\nbitwarden 2026.9.1\nblender 5.2.2\ncc-switch 3.20.4\nchatglm 2.0.5\nchatgpt 26.930.41038\nclaude 2.19675.0,5706e5524dba58b23e105c31c358df8ab0a95852\nclaude-code@latest 2.1.289\ncodex 0.160.0\ncuadriver 0.33.2\ncursor 3.23.12,2d29876d567da1607532b23bbf2cd5ddbca496fe\ndbeaver-community 26.2.2\ndocker-desktop 4.93.0,240920\ndoubaoime 1.0.1,1000103\nespanso 2.4.1\nexpressvpn 14.3.1.15429\nfeishu 8.1.17,697cd1b3\nfont-hack-nerd-font 3.5.1\nfont-jetbrains-maple-mono 1.2304.79\nfont-jetbrains-mono 2.304\nfont-jetbrains-mono-nerd-font 3.5.1\nfont-noto-sans-cjk-sc 2.004\ngithub 3.6.6-8b85519e\ngoogle-chrome 154.0.8037.98\ngoogle-gemini 1.124.3.956\nhammerspoon 1.1.1\nhermes-desktop 0.21.2,088d292d364f\nhomebrew-app 0.5.0\niina 1.5.0\niterm2 3.7.3\njetbrains-toolbox 3.8.1,3.8.1.88030\nkarabiner-elements 16.3.0\nkimi 3.2.15\nlibreoffice 26.8.0\nlm-studio 0.4.25,1\nlocalsend 1.18.2\nmactools 2.0.0\nmuse-code 1.4.2-R4684.1\nnetnewswire 7.1.5\nnotion 7.36.1\nnotion-calendar 1.139.0\nobsidian 1.13.7\nollama-app 0.35.1\norbstack 2.2.3,20963\norca 1.4.220\notty 1.5.4\nparallels 27.0.2-58673\npraat 7.0.02,7002\nqianwen 2.3.1,2602272247\nquarto 1.10.18\nraycast 2.6.2.0\nrectangle 2.0.2\nsetapp 3.56.1,159,1789997229\nskills-manager 1.40.3\nsogouinput 625a\nstats 3.0.20\ntermius 10.1.3\ntoolhive-studio 0.40.1\ntrae-cn 2.3.62837\ntypora 1.14.10\nwechat 4.1.15.22,270102\nwechatwork 5.0.11.99998\nwindows-app 11.4.3\nworkbuddy-cn 5.6.2.39298511-37a65c0b\nxmind 26.05.01107-202609082317\n",
+        "stderr": ""
+      },
+      "pins": {
+        "argv": [
+          "/opt/homebrew/bin/brew",
+          "list",
+          "--pinned"
+        ],
+        "rc": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "delta_version": {
+        "argv": [
+          "/opt/homebrew/bin/delta",
+          "--version"
+        ],
+        "rc": 0,
+        "stdout": "delta 0.20.1\n",
+        "stderr": ""
+      },
+      "delta_native_cleanup": {
+        "argv": [
+          "/opt/homebrew/bin/brew",
+          "cleanup",
+          "--dry-run",
+          "git-delta"
+        ],
+        "rc": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    }
+  },
+  "final_greedy_inventory_and_public_uv_owner_metadata": {
+    "chunk_id": "a44efe",
+    "wall_time_seconds": 0.901025292,
+    "exit_code": 0,
+    "original_token_count": 1093,
+    "output": "{\n  \"formulae\": [],\n  \"casks\": []\n}\n\n--- Exact Homebrew native metadata caches ---\ntotal 60512\n-rw-r--r--@ 1 yheng  staff    349021 Oct  5 06:45:07 2026 executables.txt\n-rw-r--r--@ 1 yheng  staff  15631503 Oct  5 06:45:06 2026 packages.arm64_golden_gate.jws.json\n-rw-r--r--@ 1 yheng  staff  14379629 Oct  5 06:45:07 2026 packages.arm64_golden_gate.jws.json.payload\n-rw-r--r--@ 1 yheng  staff    454027 Oct  5 06:45:07 2026 packages.arm64_golden_gate.jws.json.payload.index\n\n--- Public Python tool installation owner paths ---\nagent-reach v1.5.0 (/Users/yheng/Library/Application Support/uv/tools/agent-reach)\n- agent-reach (/Users/yheng/.local/bin/agent-reach)\narize-phoenix v20.19.0 (/Users/yheng/Library/Application Support/uv/tools/arize-phoenix)\n- arize-phoenix (/Users/yheng/.local/bin/arize-phoenix)\n- phoenix (/Users/yheng/.local/bin/phoenix)\nbilibili-cli v0.6.2 (/Users/yheng/Library/Application Support/uv/tools/bilibili-cli)\n- bili (/Users/yheng/.local/bin/bili)\nbrowser-use v0.13.10 (/Users/yheng/Library/Application Support/uv/tools/browser-use)\n- browser (/Users/yheng/.local/bin/browser)\n- browser-use (/Users/yheng/.local/bin/browser-use)\n- browser-use-tui (/Users/yheng/.local/bin/browser-use-tui)\n- browseruse (/Users/yheng/.local/bin/browseruse)\n- bu (/Users/yheng/.local/bin/bu)\ncisco-ai-skill-scanner v2.2.0 (/Users/yheng/Library/Application Support/uv/tools/cisco-ai-skill-scanner)\n- skill-scanner (/Users/yheng/.local/bin/skill-scanner)\n- skill-scanner-api (/Users/yheng/.local/bin/skill-scanner-api)\n- skill-scanner-pre-commit (/Users/yheng/.local/bin/skill-scanner-pre-commit)\ncli-anything-hub v0.4.1 (/Users/yheng/Library/Application Support/uv/tools/cli-anything-hub)\n- cli-hub (/Users/yheng/.local/bin/cli-hub)\ndiff-cover v10.6.0 (/Users/yheng/Library/Application Support/uv/tools/diff-cover)\n- diff-cover (/Users/yheng/.local/bin/diff-cover)\n- diff-quality (/Users/yheng/.local/bin/diff-quality)\nfiles-to-prompt v0.6 (/Users/yheng/Library/Application Support/uv/tools/files-to-prompt)\n- files-to-prompt (/Users/yheng/.local/bin/files-to-prompt)\nhindsight-embed v0.10.2 (/Users/yheng/Library/Application Support/uv/tools/hindsight-embed)\n- hindsight-admin (/Users/yheng/.local/bin/hindsight-admin)\n- hindsight-api (/Users/yheng/.local/bin/hindsight-api)\n- hindsight-embed (/Users/yheng/.local/bin/hindsight-embed)\n- hindsight-local-mcp (/Users/yheng/.local/bin/hindsight-local-mcp)\n- hindsight-worker (/Users/yheng/.local/bin/hindsight-worker)\ninspect-ai v0.3.276 (/Users/yheng/Library/Application Support/uv/tools/inspect-ai)\n- inspect (/Users/yheng/.local/bin/inspect)\nlaya-apple v1.6.3 (/Users/yheng/Library/Application Support/uv/tools/laya-apple)\n- laya-apple (/Users/yheng/.local/bin/laya-apple)\nmarkitdown v0.1.8 (/Users/yheng/Library/Application Support/uv/tools/markitdown)\n- markitdown (/Users/yheng/.local/bin/markitdown)\nopenevolve v0.4.0 (/Users/yheng/Library/Application Support/uv/tools/openevolve)\n- openevolve-run (/Users/yheng/.local/bin/openevolve-run)\nrdt-cli v0.4.1 (/Users/yheng/Library/Application Support/uv/tools/rdt-cli)\n- rdt (/Users/yheng/.local/bin/rdt)\nrepowise v0.55.0 (/Users/yheng/Library/Application Support/uv/tools/repowise)\n- repowise (/Users/yheng/.local/bin/repowise)\n- repowise-augment (/Users/yheng/.local/bin/repowise-augment)\n- repowise-rewrite (/Users/yheng/.local/bin/repowise-rewrite)\nsemantica v0.7.0 (/Users/yheng/Library/Application Support/uv/tools/semantica)\n- semantica (/Users/yheng/.local/bin/semantica)\n- semantica-explorer (/Users/yheng/.local/bin/semantica-explorer)\n- semantica-mcp (/Users/yheng/.local/bin/semantica-mcp)\n- semantica-server (/Users/yheng/.local/bin/semantica-server)\n- semantica-worker (/Users/yheng/.local/bin/semantica-worker)\nserena-agent v1.7.0 (/Users/yheng/Library/Application Support/uv/tools/serena-agent)\n- serena (/Users/yheng/.local/bin/serena)\n- serena-agent (/Users/yheng/.local/bin/serena-agent)\n- serena-hooks (/Users/yheng/.local/bin/serena-hooks)\nsqlmesh v0.236.2 (/Users/yheng/Library/Application Support/uv/tools/sqlmesh)\n- sqlmesh (/Users/yheng/.local/bin/sqlmesh)\n- sqlmesh_cicd (/Users/yheng/.local/bin/sqlmesh_cicd)\n- sqlmesh_dbt (/Users/yheng/.local/bin/sqlmesh_dbt)\n- sqlmesh_lsp (/Users/yheng/.local/bin/sqlmesh_lsp)\ntwitter-cli v0.8.5 (/Users/yheng/Library/Application Support/uv/tools/twitter-cli)\n- twitter (/Users/yheng/.local/bin/twitter)\n"
+  },
+  "current_receipt_prewrite": {
+    "observed_at_utc": "2026-10-04T22:57:10.058280+00:00",
+    "root": "/Users/yheng/projects/personal-agent-skills",
+    "write_preview": {
+      "existing_parent": "/Users/yheng/projects/personal-agent-skills/provenance",
+      "owner": {
+        "path": "/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.md",
+        "bytes": 690326,
+        "mode": "0o644",
+        "sha256": "2a9266e70018e01375fe31faafd369042824a7cf3d1968fcebcf04ae2a79a5a8",
+        "last_lines": [
+          "[Current original-tool evidence](semantica-current-direct-readback-20261005.json) supersedes the earlier current-staleness claim without erasing its dated receipt. At 2026-10-04 21:58 UTC, this exact Codex consumer's original `get_graph_summary` reports 7,403 nodes and original `query_graph(mode=node)` returns the new Data asset qualification document. The full 6,621-byte response content equals the actual current source file at SHA256 `0f6bef84eadd7a1c97edb24b5faa4b4cbd4ae2e8130cf957d7d08c0deecc8ddf`; the exact node ID carries that same source digest. No caller restart, reload, configuration change, patch, daemon action or foreign-process kill occurred.",
+          "",
+          "Accepted scope is the current direct source read, not future automatic update or a same-connection update/withdrawal/refusal/restoration transaction. Recovery attribution is unknown. The peer's separate native-extension rc134 shutdown after completed SDK read assertions remains its process-health evidence. No new runtime service, generated native state or scratch fixture is created here, so no runtime cleanup is needed. The already-published Claude useful-task fixture and full originals remain closed; Hermes/Qwen existing-connection journeys, applicable configured tasks, active-hourly behavior, professional MCP identity and ETHOS installed/adopter completion remain required. Owner: this existing task and the original Semantica consumer. Next action: keep the current-read correction, advance the other supported boundaries and revisit freshness only on a material source/consumer change; review at the next safe active-work checkpoint, no later than 2026-10-05 12:00 Asia/Shanghai. Full goal remains active."
+        ]
+      },
+      "new_exact_paths": [
+        {
+          "path": "/Users/yheng/projects/personal-agent-skills/provenance/host-stable-maintenance-20261005.json",
+          "exists_or_link": false
+        },
+        {
+          "path": "/Users/yheng/projects/personal-agent-skills/provenance/host-stable-maintenance-20261005-publication.json",
+          "exists_or_link": false
+        }
+      ],
+      "preserve": "All packages, Agent projections, native Manager state, private credentials/sessions, foreign changes and project pins."
+    },
+    "commands": [
+      {
+        "argv": [
+          "git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills",
+          "rev-parse",
+          "HEAD"
+        ],
+        "rc": 0,
+        "stdout": "765256bee6eff877c02b1774deecab0ba5f03b55\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills",
+          "status",
+          "--porcelain=v1"
+        ],
+        "rc": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills",
+          "diff",
+          "--cached",
+          "--name-only"
+        ],
+        "rc": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/delta",
+          "--version"
+        ],
+        "rc": 0,
+        "stdout": "delta 0.20.1\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/brew",
+          "list",
+          "--versions",
+          "git-delta"
+        ],
+        "rc": 0,
+        "stdout": "git-delta 0.20.1\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/brew",
+          "list",
+          "--formula"
+        ],
+        "rc": 0,
+        "stdout": "abseil\nact\nactionlint\nada-url\nagent-browser\naichat\naom\naria2\nasitop\nast-grep\natuin\naws-c-auth\naws-c-cal\naws-c-common\naws-c-compression\naws-c-event-stream\naws-c-http\naws-c-io\naws-c-mqtt\naws-c-s3\naws-c-sdkutils\naws-checksums\nawscli\nbacklog-md\nbash\nbat\nbento4\nblake3\nboost\nbrotli\nbtop\nbun\nc-ares\nca-certificates\ncairo\ncargo-nextest\ncc-switch-cli\nccache\ncertifi\ncffi\ncmake\ncmake-docs\ncontainer\ncontext7-mcp\ncoreutils\ncryptography\ncue\ncurl\nd2\ndagger\ndav1d\ndeno\ndevcontainer\ndifftastic\ndirenv\ndive\ndocker\ndocker-buildx\ndocker-compose\ndocker-credential-helper\ndockutil\ndocutils\ndoggo\ndouble-conversion\nduckdb\nduf\ndust\nduti\ndwarfutils\nedencommon\nemacs\nentr\nerlang@28\nexiftool\neza\nfb303\nfbthrift\nfd\nffmpeg\nfizz\nflac\nfmt\nfolly\nfontconfig\nfreetype\nfribidi\nfswatch\nfzf\ngcab\ngd\ngdbm\ngdk-pixbuf\ngettext\ngflags\ngh\nghq\ngiflib\ngit\ngit-delta\ngit-filter-repo\ngit-lfs\ngitlab-ci-local\ngitleaks\nglab\nglib\nglm\nglog\nglow\ngmp\ngnupg\ngnutls\ngo\ngolangci-lint\ngopls\ngoreleaser\ngpgme\ngpgmepp\ngradle\ngradle-completion\ngraphite2\ngraphviz\ngrpcurl\ngrype\ngts\nhadolint\nharfbuzz\nhdrhistogram_c\nhelm\nhelmfile\nhf\nhighway\nhiredis\nhttpie\nhyperfine\nicu4c@78\nimagemagick\njasper\njc\njemalloc\njj\njless\njpeg-turbo\njson-c\njust\nk9s\nkimi-code\nkopia\nkrb5\nkubecolor\nkubectx\nkubernetes-cli\nkubeseal\nkustomize\nlame\nlazydocker\nlazygit\nleptonica\nlibarchive\nlibassuan\nlibavif\nlibb2\nlibdatrie\nlibde265\nlibev\nlibevent\nlibffi\nlibgcrypt\nlibgit2\nlibgpg-error\nlibgsf\nlibheif\nlibidn2\nlibimagequant\nlibkeccak\nlibksba\nlibnghttp2\nlibnghttp3\nlibngtcp2\nlibogg\nlibomp\nlibpng\nlibpsl\nlibraqm\nlibrsvg\nlibsamplerate\nlibsndfile\nlibsodium\nlibssh2\nlibtasn1\nlibthai\nlibtiff\nlibtommath\nlibtool\nlibunistring\nlibusb\nlibuv\nlibvmaf\nlibvorbis\nlibvpx\nlibx11\nlibxau\nlibxcb\nlibxdmcp\nlibxext\nlibxrender\nlibyaml\nlikec4\nlittle-cms2\nllhttp\nllm\nlnav\nlpeg\nlua\nluajit\nluarocks\nluv\nlychee\nlz4\nlzo\nm4\nmarkdownlint-cli2\nmas\nmaven\nmcporter\nmdformat\nmermaid-cli\nmerve\nmole\nmpdecimal\nmpg123\nmprocs\nmsitools\nmultica\nnbytes\nncurses\nneovim\nnetpbm\nnettle\nnfpm\nninja\nnode\nnpth\nnspr\nnss\noasdiff\nobscura\nomh\nomp\noniguruma\nopen-code-review\nopenjdk\nopenjdk@21\nopenjpeg\nopenspec\nopenssl@3\nopenssl@4\nopus\np11-kit\npandoc\npango\npcre2\npeekaboo\nperl\npgvector\npillow\npinentry\npinentry-mac\npipx\npixi\npixman\npkgconf\nplantuml\nplaywright-cli\nplaywright-mcp\npngpaste\npnpm\npoppler\npopt\npostgresql@17\npre-commit\nprocs\npromptfoo\nprotobuf\npycparser\npydantic\npyinstaller\npyright\npytest\npython-gdbm@3.14\npython-packaging\npython-tk@3.14\npython@3.11\npython@3.12\npython@3.13\npython@3.14\nqwen-code\nrabbitmq\nreadline\nredis\nrepomix\nripgrep\nripgrep-all\nrmux\nrpds-py\nrsync\nrubberband\nruby\nruff\nrustup\ns2n\nscc\nsccache\nsdl2-compat\nsdl3\nsemgrep\nsha3sum\nshellcheck\nshfmt\nsimdjson\nsimdutf\nskills\nsnappy\nsonar-scanner\nsqlfluff\nsqlite\nstarship\nstaticcheck\nstern\nsvt-av1\nsyft\ntailscale\ntaplo\ntcl-tk\ntemporal\nterminal-notifier\ntesseract\ntesseract-lang\ntinyproxy\ntirith\ntlrc\ntmux\ntree\ntree-sitter\ntree-sitter-cli\ntrivy\nty\ntypst\nunibilium\nunixodbc\nutf8proc\nuv\nuvwasi\nvale\nvim\nwangle\nwasm-bindgen\nwasm-pack\nwasm-tools\nwatchexec\nwatchman\nwebp\nwget\nwxwidgets@3.2\nx264\nx265\nxh\nxorgproto\nxxhash\nxz\nyamllint\nyq\nyt-dlp\nzoxide\nzsh-autosuggestions\nzsh-syntax-highlighting\nzstd\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/brew",
+          "list",
+          "--cask"
+        ],
+        "rc": 0,
+        "stdout": "aerospace\naigw\nalt-tab\nawesun\nbaidunetdisk\nbitwarden\nblender\ncc-switch\nchatglm\nchatgpt\nclaude\nclaude-code@latest\ncodex\ncuadriver\ncursor\ndbeaver-community\ndocker-desktop\ndoubaoime\nespanso\nexpressvpn\nfeishu\nfont-hack-nerd-font\nfont-jetbrains-maple-mono\nfont-jetbrains-mono\nfont-jetbrains-mono-nerd-font\nfont-noto-sans-cjk-sc\ngithub\ngoogle-chrome\ngoogle-gemini\nhammerspoon\nhermes-desktop\nhomebrew-app\niina\niterm2\njetbrains-toolbox\nkarabiner-elements\nkimi\nlibreoffice\nlm-studio\nlocalsend\nmactools\nmuse-code\nnetnewswire\nnotion\nnotion-calendar\nobsidian\nollama-app\norbstack\norca\notty\nparallels\npraat\nqianwen\nquarto\nraycast\nrectangle\nsetapp\nskills-manager\nsogouinput\nstats\ntermius\ntoolhive-studio\ntrae-cn\ntypora\nwechat\nwechatwork\nwindows-app\nworkbuddy-cn\nxmind\n",
+        "stderr": ""
+      }
+    ],
+    "delta": {
+      "physical_path": "/opt/homebrew/Cellar/git-delta/0.20.1/bin/delta",
+      "bytes": 6318192,
+      "sha256": "fb5c20b6b493fb12eb697f2080f27fb208c88ac92020dc7b439ad857de57b91d",
+      "literal_link": "../Cellar/git-delta/0.20.1/bin/delta"
+    },
+    "cleanup_absence": {
+      "/opt/homebrew/Cellar/git-delta/0.20.0": true
+    }
+  },
+  "actual_remote_prewrite": {
+    "chunk_id": "daa1ea",
+    "wall_time_seconds": 0.000007125,
+    "exit_code": 0,
+    "original_token_count": 19,
+    "output": "{\"ref\":\"refs/heads/main\",\"sha\":\"765256bee6eff877c02b1774deecab0ba5f03b55\"}\n"
+  },
+  "original_command_output_records": [
+    {
+      "command": "/bin/zsh -lc \"python3.12 - <<'PY'\nfrom pathlib import Path\nimport subprocess,json,hashlib,os,time\nh=Path.home();root=h/'projects/personal-agent-skills'\ncmds=[['brew','list','--versions'],['brew','list','--formula'],['brew','list','--cask'],['brew','list','--pinned'],['git','-C',str(root),'rev-parse','HEAD'],['git','-C',str(root),'status','--porcelain'],['git','-C',str(root),'rev-parse','--git-common-dir'],['git','-C',str(root),'config','--get-regexp','\"'^ethos'\"\\\\\\\\.']]\nout={'at_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'source_root':str(root),'write_plan':'Original brew update --quiet; metadata only. Native command has no dry-run flag; tracked-clean owner/caller preflight is preserved. No installs/upgrades/cleanup/restarts.'}\nfor c in cmds:\n r=subprocess.run(c,capture_output=True,text=True,stdin=subprocess.DEVNULL,timeout=20,env={**os.environ,'HOMEBREW_NO_AUTO_UPDATE':'1'})\n out[' '.join(c)]={'rc':r.returncode,'stdout':r.stdout,'stderr':r.stderr}\nprint(json.dumps(out))\nPY\"",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 1630,
+      "output": {
+        "text": "{\"at_utc\": \"2026-10-04T22:36:05Z\", \"source_root\": \"/Users/yheng/projects/personal-agent-skills\", \"write_plan\": \"Original brew update --quiet; metadata only. Native command has no dry-run flag; tracked-clean owner/caller preflight is preserved. No installs/upgrades/cleanup/restarts.\", \"brew list --versions\": {\"rc\": 0, \"stdout\": \"abseil 20260817.0\\nact 0.2.89\\nactionlint 1.7.12\\nada-url 4.0.0\\nagent-browser 0.38.2\\naichat 0.30.0\\naom 3.15.1\\naria2 1.37.0_2\\nasitop 0.0.24\\nast-grep 0.45.3\\natuin 18.23.0\\naws-c-auth 1.0.0\\naws-c-cal 1.0.0\\naws-c-common 1.0.2\\naws-c-compression 1.0.0\\naws-c-event-stream 1.0.0\\naws-c-http 1.0.0\\naws-c-io 1.0.0\\naws-c-mqtt 1.0.0\\naws-c-s3 1.3.0\\naws-c-sdkutils 1.0.0\\naws-checksums 1.0.1\\nawscli 2.37.9\\nbacklog-md 1.53.0\\nbash 5.3.20\\nbat 0.26.1\\nbento4 1.6.0-641_1\\nblake3 1.8.7\\nboost 1.92.0\\nbrotli 1.2.0\\nbtop 1.4.7\\nbun 1.4.2\\nc-ares 1.34.8\\nca-certificates 2026-09-25\\ncairo 1.18.6\\ncargo-nextest 0.9.146\\ncc-switch-cli 5.10.5\\nccache 4.14.1\\ncertifi 2026.7.22\\ncffi 2.1.1\\ncmake 4.4.4\\ncmake-docs 4.4.4\\ncontainer 1.5.0\\ncontext7-mcp 4.1.1\\ncoreutils 9.12\\ncryptography 50.0.2\\ncue 0.17.1\\ncurl 8.22.0\\nd2 0.9.0\\ndagger 0.21.10\\ndav1d 1.5.4\\ndeno 2.9.7\\ndevcontainer 0.89.0\\ndifftastic 0.71.0\\ndirenv 2.37.1\\ndive 0.13.1\\ndocker 29.8.2\\ndocker-buildx 0.37.2\\ndocker-compose 5.6.0\\ndocker-credential-helper 0.9.9\\ndockutil 3.1.3\\ndocutils 0.23\\ndoggo 1.4.0\\ndouble-conversion 3.4.0\\nduckdb 1.5.6\\nduf 0.9.1\\ndust 1.2.6\\nduti 1.5.4_1\\ndwarfutils 2.3.3\\nedencommon 2026.09.28.00\\nemacs 31.1_1\\nentr 5.9\\nerlang@28 28.5.0.7\\nexiftool 13.55_1\\neza 0.23.5\\nfb303 2026.09.28.00\\nfbthrift 2026.09.28.00\\nfd 10.5.0\\nffmpeg 9.0.2\\nfizz 2026.09.28.00\\nflac 1.5.0\\nfmt 12.2.0\\nfolly 2026.09.28.00\\nfontconfig 2.18.3\\nfreetype 2.14.3\\nfribidi 1.0.17\\nfswatch 1.22.0\\nfzf 0.74.4\\ngcab 1.6\\ngd 2.3.3_6\\ngdbm 1.26\\ngdk-pixbuf 2.44.8\\ngettext 1.0\\ngflags 2.3.1\\ngh 2.102.0\\nghq 1.11.2\\ngiflib 6.1.3\\ngit 2.56.0\\ngit-delta 0.20.0\\ngit-filter-repo 2.47.0\\ngit-lfs 3.8.0\\ngitlab-ci-local 4.76.0\\ngitleaks 8.30.1\\nglab 1.120.0\\nglib 2.90.0\\nglm 1.0.3\\nglog 0.7.1\\nglow 3.0.0\\ngmp 6.3.0\\ngnupg 2.5.24\\ngnutls 3.8.13_2\\ngo 1.27.1\\ngolangci-lint 2.14.0\\ngopls 0.23.0\\ngoreleaser 2.18.2\\ngpgme 2.2.0\\ngpgmepp 2.2.0\\ngradle 9.8.0\\ngradle-completion 9.8.0\\ngraphite2 1.3.15\\ngraphviz 16.1.0\\ngrpcurl 1.9.4\\ngrype 0.120.0\\ngts 0.7.6_3\\nhadolint 2.15.1\\nharfbuzz 14.5.1\\nhdrhistogram_c 0.12.0\\nhelm 4.3.0\\nhelmfile 1.8.1\\nhf 2.1.1\\nhighway 1.4.0\\nhiredis 1.4.1\\nhttpie 3.2.4_12\\nhyperfine 1.20.0\\nicu4c@78 78.3\\nimagemagick 7.1.2-32\\njasper 4.2.9\\njc 1.26.0\\njemalloc 5.4.0\\njj 0.45.1\\njless 0.9.0\\njpeg-turbo 3.2.0\\njson-c 0.19\\njust 1.58.0\\nk9s 0.51.0\\nkimi-code 2.1.1\\nkopia 0.23.1\\nkrb5 1.22.2\\nkubecolor 0.8.0\\nkubectx 0.11.0\\nkubernetes-cli 1.37.1\\nkubeseal 0.40.0\\nkustomize 5.8.2\\nlame 4.0\\nlazydocker 0.25.2\\nlazygit 0.65.1\\nleptonica 1.87.0\\nlibarchive 3.8.9\\nlibassuan 3.0.2\\nlibavif 1.4.2\\nlibb2 0.98.1\\nlibdatrie 0.2.14\\nlibde265 1.1.3\\nlibev 4.33\\nlibevent 2.1.13\\nlibffi 3.8.0\\nlibgcrypt 1.12.4\\nlibgit2 1.9.7\\nlibgpg-error 1.61\\nlibgsf 1.14.60\\nlibheif 1.23.5\\nlibidn2 2.3.8\\nlibimagequant 4.4.1\\nlibkeccak 1.4.3\\nlibksba 1.8.1\\nlibnghttp2 1.70.0\\nlibnghttp3 1.18.0\\nlibngtcp2 1.25.0\\nlibogg 1.3.6\\nlibomp 23.1.2\\nlibpng 1.6.59\\nlibpsl 0.23.3\\nlibraqm 0.11.0\\nlibrsvg 2.63.2\\nlibsamplerate 0.2.2\\nlibsndfile 1.2.2_1\\nlibsodium 1.0.22\\nlibssh2 1.11.1_6\\nlibtasn1 4.21.0\\nlibthai 0.1.30\\nlibtiff 4.7.2\\nlibtommath 1.3.0\\nlibtool 2.6.2\\nlibunistring 1.4.2\\nlibusb 1.0.30\\nlibuv 1.53.0\\nlibvmaf 3.2.1\\nlibvorbis 1.3.7\\nlibvpx 1.17.0\\nlibx11 1.8.13\\nlibxau 1.0.12\\nlibxcb 1.17.0\\nlibxdmcp 1.1.5\\nlibxext 1.3.7\\nlibxrender 0.9.12\\nlibyaml 0.2.5\\nlikec4 1.59.4\\nlittle-cms2 2.19.1\\nllhttp 9.4.3\\nllm 0.36\\nlnav 0.14.1\\nlpeg 1.1.0_2\\nlua 5.5.1\\nluajit 2.1.1788856981\\nluarocks 3.13.0_1\\nluv 1.53.0-0\\nlychee 0.24.2\\nlz4 1.10.0\\nlzo 2.10\\nm4 1.4.21\\nmarkdownlint-cli2 0.23.3\\nmas 7.0.0\\nmaven 3.10.0\\nmcporter 0.14.2\\nmdformat 1.0.0\\nmermaid-cli 12.0.0\\nmerve 1.2.2_3\\nmole 1.57.0\\nmpdecimal 4.0.1\\nmpg123 1.33.7\\nmprocs 0.10.0\\nmsitools 0.106_1\\nmultica 0.6.1\\nnbytes 0.1.4\\nncurses 6.6\\nneovim 0.12.5_1\\nnetpbm 11.02.30\\nnettle 4.0\\nnfpm 2.47.0\\nninja 1.13.2\\nnode 26.10.0_1\\nnpth 1.8\\nnspr 4.40\\nnss 3.130\\noasdiff 1.33.0\\nobscura 0.2.4\\nomh 3.0.0\\nomp 18.6.1\\noniguruma 6.9.10\\nopen-code-review 1.12.11\\nopenjdk 27\\nopenjdk@21 21.0.12.1\\nopenjpeg 2.5.4_1\\nopenspec 1.14.0\\nopenssl@3 3.6.5\\nopenssl@4 4.0.3\\nopus 1.6.1\\np11-kit 0.26.5\\npandoc 3.12\\npango 1.58.2\\npcre2 10.49\\npeekaboo 4.7.0\\nperl 5.44.0\\npgvector 0.8.7\\npillow 12.3.0\\npinentry 1.3.3\\npinentry-mac 1.3.1.1\\npipx 1.17.10\\npixi 0.81.0\\npixman 0.46.4\\npkgconf 3.0.7\\nplantuml 1.2026.8\\nplaywright-cli 0.1.22\\nplaywright-mcp 0.0.83\\npngpaste 0.2.3\\npnpm 12.9.1\\npoppler 26.10.0\\npopt 1.19\\npostgresql@17 17.11\\npre-commit 4.6.2_1\\nprocs 0.14.12\\npromptfoo 0.123.1\\nprotobuf 36.2\\npycparser 3.0\\npydantic 2.13.5\\npyinstaller 6.22.3\\npyright 1.1.414\\npytest 9.1.1\\npython-gdbm@3.14 3.14.8\\npython-packaging 26.3\\npython-tk@3.14 3.14.8_1\\npython@3.11 3.11.17\\npython@3.12 3.12.15\\npython@3.13 3.13.16\\npython@3.14 3.14.8\\nqwen-code 0.24.7\\nrabbitmq 4.3.6\\nreadline 8.3.6\\nredis 8.10.2\\nrepomix 1.18.1\\nripgrep 15.2.0\\nripgrep-all 0.10.10\\nrmux 0.10.0\\nrpds-py 2026.6.3\\nrsync 3.5.1\\nrubberband 4.0.0\\nruby 4.0.7\\nruff 0.16.10\\nrustup 1.29.1\\ns2n 1.7.11\\nscc 4.1.0\\nsccache 0.18.0\\nsdl2-compat 2.32.74\\nsdl3 3.4.18\\nsemgrep 1.179.0\\nsha3sum 1.2.5\\nshellcheck 0.11.0\\nshfmt 3.14.1\\nsimdjson 4.6.11\\nsimdutf 9.2.1_1\\nskills 1.7.0\\nsnappy 1.3.1\\nsonar-scanner 8.1.0.6389\\nsqlfluff 4.4.0\\nsqlite 3.53.4\\nstarship 1.26.0\\nstaticcheck 2026.2.1_1\\nstern 1.34.0\\nsvt-av1 4.2.0\\nsyft 1.54.0\\ntailscale 1.102.5\\ntaplo 0.10.0\\ntcl-tk 9.1.0\\ntemporal 1.9.1\\nterminal-notifier 3.1.0\\ntesseract 5.5.3\\ntesseract-lang 4.1.0\\ntinyproxy 1.11.3\\ntirith 0.4.2\\ntlrc 1.13.1\\ntmux 3.7c\\ntree 2.3.2\\ntree-sitter 0.27.0\\ntree-sitter-cli 0.27.0\\ntrivy 0.75.0\\nty 0.0.84\\ntypst 0.15.1\\nunibilium 2.1.4\\nunixodbc 2.3.14\\nutf8proc 2.12.0\\nuv 0.12.23\\nuvwasi 0.0.23\\nvale 3.24.0\\nvim 9.2.1150\\nwangle 2026.09.28.00\\nwasm-bindgen 0.2.129\\nwasm-pack 0.15.0\\nwasm-tools 1.261.0\\nwatchexec 2.7.4\\nwatchman 2026.09.28.00\\nwebp 1.6.0\\nwget 1.25.0_2\\nwxwidgets@3.2 3.2.11\\nx264 r3222\\nx265 4.3\\nxh 0.26.2\\nxorgproto 2026.1\\nxxhash 0.8.4\\nxz 5.8.4\\nyamllint 1.38.0\\nyq 4.54.1\\nyt-dlp 2026.8.19_2\\nzoxide 0.10.0\\nzsh-autosuggestions 0.7.1\\nzsh-syntax-highlighting 0.8.0\\nzstd 1.5.7_1\\naerospace 0.21.3-Beta\\naigw 0.3.1\\nalt-tab 11.8.0\\nawesun 16.6.0.32198\\nbaidunetdisk 8.8.8\\nbitwarden 2026.9.1\\nblender 5.2.2\\ncc-switch 3.20.4\\nchatglm 2.0.5\\nchatgpt 26.930.41038\\nclaude 2.19675.0,5706e5524dba58b23e105c31c358df8ab0a95852\\nclaude-code@latest 2.1.289\\ncodex 0.160.0\\ncuadriver 0.33.2\\ncursor 3.23.12,2d29876d567da1607532b23bbf2cd5ddbca496fe\\ndbeaver-community 26.2.2\\ndocker-desktop 4.93.0,240920\\ndoubaoime 1.0.1,1000103\\nespanso 2.4.1\\nexpressvpn 14.3.1.15429\\nfeishu 8.1.17,697cd1b3\\nfont-hack-nerd-font 3.5.1\\nfont-jetbrains-maple-mono 1.2304.79\\nfont-jetbrains-mono 2.304\\nfont-jetbrains-mono-nerd-font 3.5.1\\nfont-noto-sans-cjk-sc 2.004\\ngithub 3.6.6-8b85519e\\ngoogle-chrome 154.0.8037.98\\ngoogle-gemini 1.124.3.956\\nhammerspoon 1.1.1\\nhermes-desktop 0.21.2,088d292d364f\\nhomebrew-app 0.5.0\\niina 1.5.0\\niterm2 3.7.3\\njetbrains-toolbox 3.8.1,3.8.1.88030\\nkarabiner-elements 16.3.0\\nkimi 3.2.15\\nlibreoffice 26.8.0\\nlm-studio 0.4.25,1\\nlocalsend 1.18.2\\nmactools 2.0.0\\nmuse-code 1.4.2-R4684.1\\nnetnewswire 7.1.5\\nnotion 7.36.1\\nnotion-calendar 1.139.0\\nobsidian 1.13.7\\nollama-app 0.35.1\\norbstack 2.2.3,20963\\norca 1.4.220\\notty 1.5.4\\nparallels 27.0.2-58673\\npraat 7.0.02,7002\\nqianwen 2.3.1,2602272247\\nquarto 1.10.18\\nraycast 2.6.2.0\\nrectangle 2.0.2\\nsetapp 3.56.1,159,1789997229\\nskills-manager 1.40.3\\nsogouinput 625a\\nstats 3.0.20\\ntermius 10.1.3\\ntoolhive-studio 0.40.1\\ntrae-cn 2.3.62837\\ntypora 1.14.10\\nwechat 4.1.15.22,270102\\nwechatwork 5.0.11.99998\\nwindows-app 11.4.3\\nworkbuddy-cn 5.6.2.39298511-37a65c0b\\nxmind 26.05.01107-202609082317\\n\", \"stderr\": \"\"}, \"brew list --formula\": {\"rc\": 0, \"stdout\": \"abseil\\nact\\nactionlint\\nada-url\\nagent-browser\\naichat\\naom\\naria2\\nasitop\\nast-grep\\natuin\\naws-c-auth\\naws-c-cal\\naws-c-common\\naws-c-compression\\naws-c-event-stream\\naws-c-http\\naws-c-io\\naws-c-mqtt\\naws-c-s3\\naws-c-sdkutils\\naws-checksums\\nawscli\\nbacklog-md\\nbash\\nbat\\nbento4\\nblake3\\nboost\\nbrotli\\nbtop\\nbun\\nc-ares\\nca-certificates\\ncairo\\ncargo-nextest\\ncc-switch-cli\\nccache\\ncertifi\\ncffi\\ncmake\\ncmake-docs\\ncontainer\\ncontext7-mcp\\ncoreutils\\ncryptography\\ncue\\ncurl\\nd2\\ndagger\\ndav1d\\ndeno\\ndevcontainer\\ndifftastic\\ndirenv\\ndive\\ndocker\\ndocker-buildx\\ndocker-compose\\ndocker-credential-helper\\ndockutil\\ndocutils\\ndoggo\\ndouble-conversion\\nduckdb\\nduf\\ndust\\nduti\\ndwarfutils\\nedencommon\\nemacs\\nentr\\nerlang@28\\nexiftool\\neza\\nfb303\\nfbthrift\\nfd\\nffmpeg\\nfizz\\nflac\\nfmt\\nfolly\\nfontconfig\\nfreetype\\nfribidi\\nfswatch\\nfzf\\ngcab\\ngd\\ngdbm\\ngdk-pixbuf\\ngettext\\ngflags\\ngh\\nghq\\ngiflib\\ngit\\ngit-delta\\ngit-filter-repo\\ngit-lfs\\ngitlab-ci-local\\ngitleaks\\nglab\\nglib\\nglm\\nglog\\nglow\\ngmp\\ngnupg\\ngnutls\\ngo\\ngolangci-lint\\ngopls\\ngoreleaser\\ngpgme\\ngpgmepp\\ngradle\\ngradle-completion\\ngraphite2\\ngraphviz\\ngrpcurl\\ngrype\\ngts\\nhadolint\\nharfbuzz\\nhdrhistogram_c\\nhelm\\nhelmfile\\nhf\\nhighway\\nhiredis\\nhttpie\\nhyperfine\\nicu4c@78\\nimagemagick\\njasper\\njc\\njemalloc\\njj\\njless\\njpeg-turbo\\njson-c\\njust\\nk9s\\nkimi-code\\nkopia\\nkrb5\\nkubecolor\\nkubectx\\nkubernetes-cli\\nkubeseal\\nkustomize\\nlame\\nlazydocker\\nlazygit\\nleptonica\\nlibarchive\\nlibassuan\\nlibavif\\nlibb2\\nlibdatrie\\nlibde265\\nlibev\\nlibevent\\nlibffi\\nlibgcrypt\\nlibgit2\\nlibgpg-error\\nlibgsf\\nlibheif\\nlibidn2\\nlibimagequant\\nlibkeccak\\nlibksba\\nlibnghttp2\\nlibnghttp3\\nlibngtcp2\\nlibogg\\nlibomp\\nlibpng\\nlibpsl\\nlibraqm\\nlibrsvg\\nlibsamplerate\\nlibsndfile\\nlibsodium\\nlibssh2\\nlibtasn1\\nlibthai\\nlibtiff\\nlibtommath\\nlibtool\\nlibunistring\\nlibusb\\nlibuv\\nlibvmaf\\nlibvorbis\\nlibvpx\\nlibx11\\nlibxau\\nlibxcb\\nlibxdmcp\\nlibxext\\nlibxrender\\nlibyaml\\nlikec4\\nlittle-cms2\\nllhttp\\nllm\\nlnav\\nlpeg\\nlua\\nluajit\\nluarocks\\nluv\\nlychee\\nlz4\\nlzo\\nm4\\nmarkdownlint-cli2\\nmas\\nmaven\\nmcporter\\nmdformat\\nmermaid-cli\\nmerve\\nmole\\nmpdecimal\\nmpg123\\nmprocs\\nmsitools\\nmultica\\nnbytes\\nncurses\\nneovim\\nnetpbm\\nnettle\\nnfpm\\nninja\\nnode\\nnpth\\nnspr\\nnss\\noasdiff\\nobscura\\nomh\\nomp\\noniguruma\\nopen-code-review\\nopenjdk\\nopenjdk@21\\nopenjpeg\\nopenspec\\nopenssl@3\\nopenssl@4\\nopus\\np11-kit\\npandoc\\npango\\npcre2\\npeekaboo\\nperl\\npgvector\\npillow\\npinentry\\npinentry-mac\\npipx\\npixi\\npixman\\npkgconf\\nplantuml\\nplaywright-cli\\nplaywright-mcp\\npngpaste\\npnpm\\npoppler\\npopt\\npostgresql@17\\npre-commit\\nprocs\\npromptfoo\\nprotobuf\\npycparser\\npydantic\\npyinstaller\\npyright\\npytest\\npython-gdbm@3.14\\npython-packaging\\npython-tk@3.14\\npython@3.11\\npython@3.12\\npython@3.13\\npython@3.14\\nqwen-code\\nrabbitmq\\nreadline\\nredis\\nrepomix\\nripgrep\\nripgrep-all\\nrmux\\nrpds-py\\nrsync\\nrubberband\\nruby\\nruff\\nrustup\\ns2n\\nscc\\nsccache\\nsdl2-compat\\nsdl3\\nsemgrep\\nsha3sum\\nshellcheck\\nshfmt\\nsimdjson\\nsimdutf\\nskills\\nsnappy\\nsonar-scanner\\nsqlfluff\\nsqlite\\nstarship\\nstaticcheck\\nstern\\nsvt-av1\\nsyft\\ntailscale\\ntaplo\\ntcl-tk\\ntemporal\\nterminal-notifier\\ntesseract\\ntesseract-lang\\ntinyproxy\\ntirith\\ntlrc\\ntmux\\ntree\\ntree-sitter\\ntree-sitter-cli\\ntrivy\\nty\\ntypst\\nunibilium\\nunixodbc\\nutf8proc\\nuv\\nuvwasi\\nvale\\nvim\\nwangle\\nwasm-bindgen\\nwasm-pack\\nwasm-tools\\nwatchexec\\nwatchman\\nwebp\\nwget\\nwxwidgets@3.2\\nx264\\nx265\\nxh\\nxorgproto\\nxxhash\\nxz\\nyamllint\\nyq\\nyt-dlp\\nzoxide\\nzsh-autosuggestions\\nzsh-syntax-highlighting\\nzstd\\n\", \"stderr\": \"\"}, \"brew list --cask\": {\"rc\": 0, \"stdout\": \"aerospace\\naigw\\nalt-tab\\nawesun\\nbaidunetdisk\\nbitwarden\\nblender\\ncc-switch\\nchatglm\\nchatgpt\\nclaude\\nclaude-code@latest\\ncodex\\ncuadriver\\ncursor\\ndbeaver-community\\ndocker-desktop\\ndoubaoime\\nespanso\\nexpressvpn\\nfeishu\\nfont-hack-nerd-font\\nfont-jetbrains-maple-mono\\nfont-jetbrains-mono\\nfont-jetbrains-mono-nerd-font\\nfont-noto-sans-cjk-sc\\ngithub\\ngoogle-chrome\\ngoogle-gemini\\nhammerspoon\\nhermes-desktop\\nhomebrew-app\\niina\\niterm2\\njetbrains-toolbox\\nkarabiner-elements\\nkimi\\nlibreoffice\\nlm-studio\\nlocalsend\\nmactools\\nmuse-code\\nnetnewswire\\nnotion\\nnotion-calendar\\nobsidian\\nollama-app\\norbstack\\norca\\notty\\nparallels\\npraat\\nqianwen\\nquarto\\nraycast\\nrectangle\\nsetapp\\nskills-manager\\nsogouinput\\nstats\\ntermius\\ntoolhive-studio\\ntrae-cn\\ntypora\\nwechat\\nwechatwork\\nwindows-app\\nworkbuddy-cn\\nxmind\\n\", \"stderr\": \"\"}, \"brew list --pinned\": {\"rc\": 0, \"stdout\": \"\", \"stderr\": \"\"}, \"git -C /Users/yheng/projects/personal-agent-skills rev-parse HEAD\": {\"rc\": 0, \"stdout\": \"765256bee6eff877c02b1774deecab0ba5f03b55\\n\", \"stderr\": \"\"}, \"git -C /Users/yheng/projects/personal-agent-skills status --porcelain\": {\"rc\": 0, \"stdout\": \"\", \"stderr\": \"\"}, \"git -C /Users/yheng/projects/personal-agent-skills rev-parse --git-common-dir\": {\"rc\": 0, \"stdout\": \".git\\n\", \"stderr\": \"\"}, \"git -C /Users/yheng/projects/personal-agent-skills config --get-regexp ^ethos\\\\.\": {\"rc\": 1, \"stdout\": \"\", \"stderr\": \"\"}}\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc \"HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 GIT_TERMINAL_PROMPT=0 GH_PROMPT_DISABLED=1 GIT_SSH_COMMAND='ssh -o BatchMode=yes -o NumberOfPasswordPrompts=0 -o ConnectTimeout=10' /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=5s 180s /opt/homebrew/bin/brew update --quiet </dev/null\"",
+      "status": "failed",
+      "exitCode": 1,
+      "durationMs": 13748,
+      "output": {
+        "text": "HOMEBREW_BREW_GIT_REMOTE set: using https://github.com/Homebrew/brew.git as the Homebrew/brew Git remote.\nFrom https://github.com/Homebrew/brew\n * [new branch]            patch-removal-comments -> origin/patch-removal-comments\n==> Updating Homebrew...\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\nError: Fetching /opt/homebrew/Library/Taps/can1357/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/hengyangds/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/multica-ai/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/nikitabobko/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/openclaw/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/rlaope/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/sheeki03/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/steipete/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/stablyai/homebrew-orca failed!\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc \"HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 GIT_TERMINAL_PROMPT=0 GH_PROMPT_DISABLED=1 GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0='url.https://github.com/.insteadOf' GIT_CONFIG_VALUE_0='git@github.com:' GIT_CONFIG_KEY_1='credential.helper' GIT_CONFIG_VALUE_1='' /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=5s 180s /opt/homebrew/bin/brew update --quiet </dev/null\"",
+      "status": "failed",
+      "exitCode": 1,
+      "durationMs": 9290,
+      "output": {
+        "text": "HOMEBREW_BREW_GIT_REMOTE set: using https://github.com/Homebrew/brew.git as the Homebrew/brew Git remote.\n==> Updating Homebrew...\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\ngit@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\nError: Fetching /opt/homebrew/Library/Taps/can1357/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/hengyangds/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/nikitabobko/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/multica-ai/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/openclaw/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/rlaope/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/sheeki03/homebrew-tap failed!\nFetching /opt/homebrew/Library/Taps/stablyai/homebrew-orca failed!\nFetching /opt/homebrew/Library/Taps/steipete/homebrew-tap failed!\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc \"python3.12 - <<'PY'\nfrom pathlib import Path\nimport subprocess,json,os,hashlib,time\nroots=sorted(Path('/opt/homebrew/Library/Taps').glob('*/*'));out=[]\nenv={**os.environ,'GIT_TERMINAL_PROMPT':'0','GH_PROMPT_DISABLED':'1'}\nfor root in roots:\n def local(*a):\n  r=subprocess.run(['git','-C',str(root),*a],capture_output=True,text=True,stdin=subprocess.DEVNULL,timeout=10)\n  if r.returncode:raise RuntimeError(r.stderr)\n  return r.stdout.strip()\n old=local('config','--get','remote.origin.url')\n if not old.startswith('git@github.com:'):continue\n https='https://github.com/'+old.split(':',1)[1]\n head=local('rev-parse','HEAD');dirty=local('status','--porcelain','--untracked-files=no');tree=local('ls-tree','-r','--full-tree','HEAD')\n p=subprocess.run(['/opt/homebrew/bin/gtimeout','--signal=TERM','--kill-after=2s','20s','git','-c','credential.helper=','-c','credential.interactive=false','ls-remote','--exit-code',https,'HEAD'],stdin=subprocess.DEVNULL,capture_output=True,text=True,env=env,timeout=25)\n out.append({'tap':root.parent.name+'/'+root.name.removeprefix('homebrew-'),'root':str(root),'old_public_remote':old,'official_https_remote':https,'head_before':head,'tracked_clean':not dirty,'tracked_tree_sha256':hashlib.sha256(tree.encode()).hexdigest(),'public_remote_rc':p.returncode,'public_remote_HEAD':p.stdout.strip(),'public_remote_stderr':p.stderr,'config_mode':oct((root/'.git/config').stat().st_mode&0o777),'native_action':['brew','tap','--custom-remote',root.parent.name+'/'+root.name.removeprefix('homebrew-'),https],'rollback':['brew','tap','--custom-remote',root.parent.name+'/'+root.name.removeprefix('homebrew-'),old]})\nprint(json.dumps({'at_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'write_preview_only':True,'existing_target_parent':'/opt/homebrew/Library/Taps','exact_native_tap_remotes':out,'preserved':'Tap repository identities, complete tracked sources and local heads; installed packages, lockfiles, active services, Credentials and Agent sessions. Native remotes use the same owner/repository; no global Git rewrite or vendor patch.','reason':'Original bin/brew filters GIT_CONFIG_COUNT/KEY/VALUE; a process-only Git rewrite did not reach its child. Homebrew native tap --custom-remote accepts official unauthenticated HTTPS.','native_command_has_dry_run':False,'all_public_heads_read_and_tracked_clean':all(x['public_remote_rc']==0 and x['tracked_clean'] for x in out)}))\nPY\"",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 12236,
+      "output": {
+        "text": "{\"at_utc\": \"2026-10-04T22:42:44Z\", \"write_preview_only\": true, \"existing_target_parent\": \"/opt/homebrew/Library/Taps\", \"exact_native_tap_remotes\": [{\"tap\": \"can1357/tap\", \"root\": \"/opt/homebrew/Library/Taps/can1357/homebrew-tap\", \"old_public_remote\": \"git@github.com:can1357/homebrew-tap.git\", \"official_https_remote\": \"https://github.com/can1357/homebrew-tap.git\", \"head_before\": \"67484277161961d78c8c48d003a8cb847766f96b\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"2e2080433ab8f59227d45cfd7ba51e06277e4b8a0f696e4b375fd0cf9b5d39d5\", \"public_remote_rc\": 0, \"public_remote_HEAD\": \"67484277161961d78c8c48d003a8cb847766f96b\\tHEAD\", \"public_remote_stderr\": \"\", \"config_mode\": \"0o644\", \"native_action\": [\"brew\", \"tap\", \"--custom-remote\", \"can1357/tap\", \"https://github.com/can1357/homebrew-tap.git\"], \"rollback\": [\"brew\", \"tap\", \"--custom-remote\", \"can1357/tap\", \"git@github.com:can1357/homebrew-tap.git\"]}, {\"tap\": \"hengyangds/tap\", \"root\": \"/opt/homebrew/Library/Taps/hengyangds/homebrew-tap\", \"old_public_remote\": \"git@github.com:HengYangDS/homebrew-tap.git\", \"official_https_remote\": \"https://github.com/HengYangDS/homebrew-tap.git\", \"head_before\": \"152f1aafbb96f9fd118348f1a1853def101bab63\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"f0c449bcf682fff632252a78aecf68dc457eadde25e8c951f766b8b3d6a677a1\", \"public_remote_rc\": 0, \"public_remote_HEAD\": \"152f1aafbb96f9fd118348f1a1853def101bab63\\tHEAD\", \"public_remote_stderr\": \"\", \"config_mode\": \"0o644\", \"native_action\": [\"brew\", \"tap\", \"--custom-remote\", \"hengyangds/tap\", \"https://github.com/HengYangDS/homebrew-tap.git\"], \"rollback\": [\"brew\", \"tap\", \"--custom-remote\", \"hengyangds/tap\", \"git@github.com:HengYangDS/homebrew-tap.git\"]}, {\"tap\": \"multica-ai/tap\", \"root\": \"/opt/homebrew/Library/Taps/multica-ai/homebrew-tap\", \"old_public_remote\": \"git@github.com:multica-ai/homebrew-tap.git\", \"official_https_remote\": \"https://github.com/multica-ai/homebrew-tap.git\", \"head_before\": \"687b0e2fb18c53d6e10d625e3a7d60adc6346c6b\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"e153df51eb5de38f07776b44b538e783419730e9db46b4b5e9c7accfa17b0583\", \"public_remote_rc\": 0, \"public_remote_HEAD\": \"687b0e2fb18c53d6e10d625e3a7d60adc6346c6b\\tHEAD\", \"public_remote_stderr\": \"\", \"config_mode\": \"0o644\", \"native_action\": [\"brew\", \"tap\", \"--custom-remote\", \"multica-ai/tap\", \"https://github.com/multica-ai/homebrew-tap.git\"], \"rollback\": [\"brew\", \"tap\", \"--custom-remote\", \"multica-ai/tap\", \"git@github.com:multica-ai/homebrew-tap.git\"]}, {\"tap\": \"nikitabobko/tap\", \"root\": \"/opt/homebrew/Library/Taps/nikitabobko/homebrew-tap\", \"old_public_remote\": \"git@github.com:nikitabobko/homebrew-tap.git\", \"official_https_remote\": \"https://github.com/nikitabobko/homebrew-tap.git\", \"head_before\": \"9ac0bfc08904719c52a63101fa7e1e133a23bda2\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"8e44e462d7944b37398d97951f018cd00dce39cb924fe1956934bd838447b0ec\", \"public_remote_rc\": 0, \"public_remote_HEAD\": \"9ac0bfc08904719c52a63101fa7e1e133a23bda2\\tHEAD\", \"public_remote_stderr\": \"\", \"config_mode\": \"0o644\", \"native_action\": [\"brew\", \"tap\", \"--custom-remote\", \"nikitabobko/tap\", \"https://github.com/nikitabobko/homebrew-tap.git\"], \"rollback\": [\"brew\", \"tap\", \"--custom-remote\", \"nikitabobko/tap\", \"git@github.com:nikitabobko/homebrew-tap.git\"]}, {\"tap\": \"openclaw/tap\", \"root\": \"/opt/homebrew/Library/Taps/openclaw/homebrew-tap\", \"old_public_remote\": \"git@github.com:openclaw/homebrew-tap.git\", \"official_https_remote\": \"https://github.com/openclaw/homebrew-tap.git\", \"head_before\": \"3fa9892986e4890769ac9a79f69f594072251a93\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"e7d49df16e36d0629fd59709b58c9cbe9998d44c02c206442d07425bc47312b9\", \"public_remote_rc\": 0, \"public_remote_HEAD\": \"1efee1c85996e88b14df098a4b3027810713e7c0\\tHEAD\", \"public_remote_stderr\": \"\", \"config_mode\": \"0o644\", \"native_action\": [\"brew\", \"tap\", \"--custom-remote\", \"openclaw/tap\", \"https://github.com/openclaw/homebrew-tap.git\"], \"rollback\": [\"brew\", \"tap\", \"--custom-remote\", \"openclaw/tap\", \"git@github.com:openclaw/homebrew-tap.git\"]}, {\"tap\": \"rlaope/tap\", \"root\": \"/opt/homebrew/Library/Taps/rlaope/homebrew-tap\", \"old_public_remote\": \"git@github.com:rlaope/homebrew-tap.git\", \"official_https_remote\": \"https://github.com/rlaope/homebrew-tap.git\", \"head_before\": \"5d976a1cbac4440b361014d2e9d062925e9d5be7\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"616d704872f74cb28fd94711e2f598a62fc8ca207eb30864f00e7f1ac86ecc14\", \"public_remote_rc\": 0, \"public_remote_HEAD\": \"5d976a1cbac4440b361014d2e9d062925e9d5be7\\tHEAD\", \"public_remote_stderr\": \"\", \"config_mode\": \"0o644\", \"native_action\": [\"brew\", \"tap\", \"--custom-remote\", \"rlaope/tap\", \"https://github.com/rlaope/homebrew-tap.git\"], \"rollback\": [\"brew\", \"tap\", \"--custom-remote\", \"rlaope/tap\", \"git@github.com:rlaope/homebrew-tap.git\"]}, {\"tap\": \"sheeki03/tap\", \"root\": \"/opt/homebrew/Library/Taps/sheeki03/homebrew-tap\", \"old_public_remote\": \"git@github.com:sheeki03/homebrew-tap.git\", \"official_https_remote\": \"https://github.com/sheeki03/homebrew-tap.git\", \"head_before\": \"0a9de3f6d09f0073df94b824bab0ffee0ff24b5e\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"725d5eef84f4c5a43e5316c5846fdf796da0fba260aad1125b527e001fa82e51\", \"public_remote_rc\": 0, \"public_remote_HEAD\": \"0a9de3f6d09f0073df94b824bab0ffee0ff24b5e\\tHEAD\", \"public_remote_stderr\": \"\", \"config_mode\": \"0o644\", \"native_action\": [\"brew\", \"tap\", \"--custom-remote\", \"sheeki03/tap\", \"https://github.com/sheeki03/homebrew-tap.git\"], \"rollback\": [\"brew\", \"tap\", \"--custom-remote\", \"sheeki03/tap\", \"git@github.com:sheeki03/homebrew-tap.git\"]}, {\"tap\": \"stablyai/orca\", \"root\": \"/opt/homebrew/Library/Taps/stablyai/homebrew-orca\", \"old_public_remote\": \"git@github.com:stablyai/homebrew-orca.git\", \"official_https_remote\": \"https://github.com/stablyai/homebrew-orca.git\", \"head_before\": \"ede4c84b5ee4b119a70bb7a4330930ebdc410758\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"5d722925a6db12b26ecad9a8e478dc8ff76becf87c45cb8b2fa48719b596ab00\", \"public_remote_rc\": 0, \"public_remote_HEAD\": \"ede4c84b5ee4b119a70bb7a4330930ebdc410758\\tHEAD\", \"public_remote_stderr\": \"\", \"config_mode\": \"0o644\", \"native_action\": [\"brew\", \"tap\", \"--custom-remote\", \"stablyai/orca\", \"https://github.com/stablyai/homebrew-orca.git\"], \"rollback\": [\"brew\", \"tap\", \"--custom-remote\", \"stablyai/orca\", \"git@github.com:stablyai/homebrew-orca.git\"]}, {\"tap\": \"steipete/tap\", \"root\": \"/opt/homebrew/Library/Taps/steipete/homebrew-tap\", \"old_public_remote\": \"git@github.com:steipete/homebrew-tap.git\", \"official_https_remote\": \"https://github.com/steipete/homebrew-tap.git\", \"head_before\": \"5e25446e644a16bcd7ad56aeb945f7902c8a67c3\", \"tracked_clean\": true, \"tracked_tree_sha256\": \"b53cbc548d3f53651021a9e02b65136cc1e4a26d67942c7528adcb129360962d\", \"public_remote_rc\": 0, \"public_remote_HEAD\": \"5e25446e644a16bcd7ad56aeb945f7902c8a67c3\\tHEAD\", \"public_remote_stderr\": \"\", \"config_mode\": \"0o644\", \"native_action\": [\"brew\", \"tap\", \"--custom-remote\", \"steipete/tap\", \"https://github.com/steipete/homebrew-tap.git\"], \"rollback\": [\"brew\", \"tap\", \"--custom-remote\", \"steipete/tap\", \"git@github.com:steipete/homebrew-tap.git\"]}], \"preserved\": \"Tap repository identities, complete tracked sources and local heads; installed packages, lockfiles, active services, Credentials and Agent sessions. Native remotes use the same owner/repository; no global Git rewrite or vendor patch.\", \"reason\": \"Original bin/brew filters GIT_CONFIG_COUNT/KEY/VALUE; a process-only Git rewrite did not reach its child. Homebrew native tap --custom-remote accepts official unauthenticated HTTPS.\", \"native_command_has_dry_run\": false, \"all_public_heads_read_and_tracked_clean\": true}\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc 'HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 CI=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 45s /opt/homebrew/bin/brew tap --custom-remote can1357/tap https://github.com/can1357/homebrew-tap.git </dev/null'",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 4396,
+      "output": {
+        "text": "==> can1357/tap: changed remote from git@github.com:can1357/homebrew-tap.git to https://github.com/can1357/homebrew-tap.git\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc 'HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 CI=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 45s /opt/homebrew/bin/brew tap --custom-remote hengyangds/tap https://github.com/HengYangDS/homebrew-tap.git </dev/null &&\nHOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 CI=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 45s /opt/homebrew/bin/brew tap --custom-remote multica-ai/tap https://github.com/multica-ai/homebrew-tap.git </dev/null &&\nHOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 CI=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 45s /opt/homebrew/bin/brew tap --custom-remote nikitabobko/tap https://github.com/nikitabobko/homebrew-tap.git </dev/null &&\nHOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 CI=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 45s /opt/homebrew/bin/brew tap --custom-remote openclaw/tap https://github.com/openclaw/homebrew-tap.git </dev/null &&\nHOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 CI=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 45s /opt/homebrew/bin/brew tap --custom-remote rlaope/tap https://github.com/rlaope/homebrew-tap.git </dev/null &&\nHOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 CI=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 45s /opt/homebrew/bin/brew tap --custom-remote sheeki03/tap https://github.com/sheeki03/homebrew-tap.git </dev/null &&\nHOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 CI=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 45s /opt/homebrew/bin/brew tap --custom-remote stablyai/orca https://github.com/stablyai/homebrew-orca.git </dev/null &&\nHOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 CI=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 45s /opt/homebrew/bin/brew tap --custom-remote steipete/tap https://github.com/steipete/homebrew-tap.git </dev/null'",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 38776,
+      "output": {
+        "text": "==> hengyangds/tap: changed remote from git@github.com:HengYangDS/homebrew-tap.git to https://github.com/HengYangDS/homebrew-tap.git\n==> multica-ai/tap: changed remote from git@github.com:multica-ai/homebrew-tap.git to https://github.com/multica-ai/homebrew-tap.git\n==> nikitabobko/tap: changed remote from git@github.com:nikitabobko/homebrew-tap.git to https://github.com/nikitabobko/homebrew-tap.git\n==> openclaw/tap: changed remote from git@github.com:openclaw/homebrew-tap.git to https://github.com/openclaw/homebrew-tap.git\nFrom https://github.com/openclaw/homebrew-tap\n - [deleted]         (none)              -> origin/chore/axorc-0.1.9-20260901\n - [deleted]         (none)              -> origin/chore/ocm-v0.2.40\n - [deleted]         (none)              -> origin/chore/tap-modernize\n - [deleted]         (none)              -> origin/ci/tap-validation\n - [deleted]         (none)              -> origin/codex/crabbox-0.47.0-canonical-formula\n - [deleted]         (none)              -> origin/codex/crabbox-native-companions-c396\n - [deleted]         (none)              -> origin/codex/crabbox-runtime-pack-n108\n - [deleted]         (none)              -> origin/docs/phase3-tap-notes-20260908\n - [deleted]         (none)              -> origin/feat/clawdex-021-seed\n - [deleted]         (none)              -> origin/feat/macos-pair-asset-handoff-20260921\n - [deleted]         (none)              -> origin/feat/ocm-homebrew\n - [deleted]         (none)              -> origin/fix/crabbox-published-handoff-665d5f\n - [deleted]         (none)              -> origin/fix/crabbox-verified-handoff-665d5f\n - [deleted]         (none)              -> origin/fix/download-redirect-fixture-tls-minimum\n - [deleted]         (none)              -> origin/fix/facetime-preserve-signed-helper\n - [deleted]         (none)              -> origin/fix/gitcrawl-homebrew-caveats\n - [deleted]         (none)              -> origin/fix/macos-single-archive-transition-20260922\n - [deleted]         (none)              -> origin/fix/notcrawl-redundant-version\n - [deleted]         (none)              -> origin/fix/ocm-tap-platform-validation-20260908\n - [deleted]         (none)              -> origin/fix/prepare-combined-updates\n - [deleted]         (none)              -> origin/fix/reconcile-primary-assets\n - [deleted]         (none)              -> origin/fix/self-healing-formula-reconcile\n - [deleted]         (none)              -> origin/refactor/tap-package-definitions\n - [deleted]         (none)              -> origin/refactor/tap-text-module\n - [deleted]         (none)              -> origin/steipete/crabbox-0.48.0\n - [deleted]         (none)              -> origin/triage/20260905-release-prep\n - [deleted]         (none)              -> origin/triage/phase4-20260911\n - [deleted]         (none)              -> origin/triage/tap-notes-20260907\n   3fa9892..1efee1c  main                -> origin/main\n * [new branch]      release/axorc-0.2.0 -> origin/release/axorc-0.2.0\n==> rlaope/tap: changed remote from git@github.com:rlaope/homebrew-tap.git to https://github.com/rlaope/homebrew-tap.git\n==> sheeki03/tap: changed remote from git@github.com:sheeki03/homebrew-tap.git to https://github.com/sheeki03/homebrew-tap.git\n==> stablyai/orca: changed remote from git@github.com:stablyai/homebrew-orca.git to https://github.com/stablyai/homebrew-orca.git\n==> steipete/tap: changed remote from git@github.com:steipete/homebrew-tap.git to https://github.com/steipete/homebrew-tap.git\nFrom https://github.com/steipete/homebrew-tap\n * [new branch]      fix/poltergeist-218-watchman-test -> origin/fix/poltergeist-218-watchman-test\n * [new branch]      release/blackbar-0.3.3 -> origin/release/blackbar-0.3.3\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc 'HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 CI=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=5s 180s /opt/homebrew/bin/brew update --quiet </dev/null'",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 6575,
+      "output": {
+        "text": "HOMEBREW_BREW_GIT_REMOTE set: using https://github.com/Homebrew/brew.git as the Homebrew/brew Git remote.\n==> Updating Homebrew...\nUpdated 1 tap (openclaw/tap).\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc \"printf '\\\\n--- Exact git-delta upgrade dry run ---\\\\n'; HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALL_CLEANUP=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 30s /opt/homebrew/bin/brew upgrade --dry-run git-delta </dev/null; printf '\\\\n--- Original formula metadata ---\\\\n'; HOMEBREW_NO_AUTO_UPDATE=1 /opt/homebrew/bin/brew info --json=v2 git-delta; printf '\\\\n--- Native git-delta owner and current functionality ---\\\\n'; ls -l /opt/homebrew/bin/delta; /opt/homebrew/bin/delta --version </dev/null; printf '\\\\n--- Active exact delta processes ---\\\\n'; pgrep -x delta || true\"",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 3688,
+      "output": {
+        "text": "\n--- Exact git-delta upgrade dry run ---\n==> Downloading bottle manifests\n✔︎ Bottle Manifest git-delta (0.20.1)\n==> Would upgrade 1 requested outdated package\ngit-delta 0.20.0 -> 0.20.1 (2.9MB)\n\n--- Original formula metadata ---\n{\n  \"formulae\": [\n    {\n      \"name\": \"git-delta\",\n      \"full_name\": \"git-delta\",\n      \"tap\": \"homebrew/core\",\n      \"oldnames\": [],\n      \"aliases\": [\n        \"delta\"\n      ],\n      \"versioned_formulae\": [],\n      \"desc\": \"Syntax-highlighting pager for git and diff output\",\n      \"license\": \"MIT\",\n      \"homepage\": \"https://dandavison.github.io/delta/\",\n      \"versions\": {\n        \"stable\": \"0.20.1\",\n        \"head\": \"HEAD\",\n        \"bottle\": true\n      },\n      \"urls\": {\n        \"stable\": {\n          \"url\": \"https://github.com/dandavison/delta/archive/refs/tags/0.20.1.tar.gz\",\n          \"tag\": null,\n          \"revision\": null,\n          \"using\": null,\n          \"checksum\": \"d9d502396e3595ee8fd926f1ed2e54ac9935baabd3569a3753efab36304f90fa\"\n        },\n        \"head\": {\n          \"url\": \"https://github.com/dandavison/delta.git\",\n          \"branch\": \"main\",\n          \"using\": null\n        }\n      },\n      \"patches\": [],\n      \"revision\": 0,\n      \"version_scheme\": 0,\n      \"compatibility_version\": null,\n      \"autobump\": true,\n      \"no_autobump_message\": null,\n      \"skip_livecheck\": false,\n      \"bottle\": {\n        \"stable\": {\n          \"rebuild\": 0,\n          \"root_url\": \"https://ghcr.io/v2/homebrew/core\",\n          \"files\": {\n            \"arm64_golden_gate\": {\n              \"cellar\": \":any\",\n              \"url\": \"https://ghcr.io/v2/homebrew/core/git-delta/blobs/sha256:eef3787a3012549d0a9c4856c7b00c6561ff08584602bb4b64b66936fff7b371\",\n              \"sha256\": \"eef3787a3012549d0a9c4856c7b00c6561ff08584602bb4b64b66936fff7b371\"\n            }\n          }\n        }\n      },\n      \"pour_bottle_only_if\": null,\n      \"keg_only\": false,\n      \"keg_only_reason\": null,\n      \"options\": [],\n      \"build_dependencies\": [\n        \"pkgconf\",\n        \"rust\"\n      ],\n      \"dependencies\": [\n        \"libgit2\",\n        \"oniguruma\"\n      ],\n      \"test_dependencies\": [],\n      \"recommended_dependencies\": [],\n      \"optional_dependencies\": [],\n      \"uses_from_macos\": [],\n      \"uses_from_macos_bounds\": [],\n      \"requirements\": [],\n      \"conflicts_with\": [],\n      \"conflicts_with_reasons\": [],\n      \"link_overwrite\": [],\n      \"caveats\": null,\n      \"installed\": [\n        {\n          \"version\": \"0.20.0\",\n          \"used_options\": [],\n          \"built_as_bottle\": true,\n          \"poured_from_bottle\": true,\n          \"time\": 1791138072,\n          \"runtime_dependencies\": [\n            {\n              \"full_name\": \"ca-certificates\",\n              \"version\": \"2026-09-25\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"2026-09-25\",\n              \"declared_directly\": false\n            },\n            {\n              \"full_name\": \"openssl@3\",\n              \"version\": \"3.6.5\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"3.6.5\",\n              \"declared_directly\": false\n            },\n            {\n              \"full_name\": \"libssh2\",\n              \"version\": \"1.11.1\",\n              \"revision\": 6,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"1.11.1_6\",\n              \"declared_directly\": false\n            },\n            {\n              \"full_name\": \"llhttp\",\n              \"version\": \"9.4.3\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"9.4.3\",\n              \"declared_directly\": false\n            },\n            {\n              \"full_name\": \"libgit2\",\n              \"version\": \"1.9.7\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"1.9.7\",\n              \"declared_directly\": true\n            },\n            {\n              \"full_name\": \"oniguruma\",\n              \"version\": \"6.9.10\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"6.9.10\",\n              \"declared_directly\": true\n            }\n          ],\n          \"installed_on_request\": true\n        }\n      ],\n      \"linked_keg\": \"0.20.0\",\n      \"pinned\": false,\n      \"outdated\": true,\n      \"deprecated\": false,\n      \"deprecation_date\": null,\n      \"deprecation_reason\": null,\n      \"deprecation_replacement_formula\": null,\n      \"deprecation_replacement_cask\": null,\n      \"deprecate_args\": null,\n      \"disabled\": false,\n      \"disable_date\": null,\n      \"disable_reason\": null,\n      \"disable_replacement_formula\": null,\n      \"disable_replacement_cask\": null,\n      \"disable_args\": null,\n      \"post_install_steps\": [],\n      \"post_install_defined\": false,\n      \"service\": null,\n      \"tap_git_head\": \"d2061cd336d3d260bb32b9fd7b9a0170fc2d1d84\",\n      \"ruby_source_path\": \"Formula/g/git-delta.rb\",\n      \"ruby_source_checksum\": {\n        \"sha256\": \"ec4d4da0442c0e02b335352dcd70c7c221d2c1c4e1fe13e7c241ab7bdc963726\"\n      }\n    }\n  ],\n  \"casks\": []\n}\n\n--- Native git-delta owner and current functionality ---\nlrwxr-xr-x@ 1 yheng  admin  36 Oct  5 02:21 /opt/homebrew/bin/delta -> ../Cellar/git-delta/0.20.0/bin/delta\ndelta 0.20.0\n\n--- Active exact delta processes ---\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc \"printf '\\\\n--- git-delta complete upgrade preimage ---\\\\n'; HOMEBREW_NO_AUTO_UPDATE=1 brew list --versions git-delta; ls -ld /opt/homebrew/Cellar/git-delta /opt/homebrew/Cellar/git-delta/0.20.0; ls -l /opt/homebrew/bin/delta; shasum -a 256 /opt/homebrew/Cellar/git-delta/0.20.0/bin/delta; printf '\\\\n--- delta native existing output ---\\\\n'; printf '%s\\\\n' '--- a/example.txt' '+++ b/example.txt' '@@ -1 +1 @@' '-old' '+new' | /opt/homebrew/bin/delta --no-gitconfig --paging=never --color-only; printf '\\\\n--- Existing formula runtime dependencies ---\\\\n'; HOMEBREW_NO_AUTO_UPDATE=1 brew deps --installed git-delta; printf '\\\\n--- Exact destination leaf preservation ---\\\\n'; ls -ld /opt/homebrew/Cellar/git-delta/0.20.1 2>/dev/null || true\"",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 928,
+      "output": {
+        "text": "\n--- git-delta complete upgrade preimage ---\ngit-delta 0.20.0\ndrwxr-xr-x@  3 yheng  admin   96 Oct  5 02:22 /opt/homebrew/Cellar/git-delta\ndrwxr-xr-x@ 12 yheng  admin  384 Oct  5 02:21 /opt/homebrew/Cellar/git-delta/0.20.0\nlrwxr-xr-x@ 1 yheng  admin  36 Oct  5 02:21 /opt/homebrew/bin/delta -> ../Cellar/git-delta/0.20.0/bin/delta\n68e85a175840eb24ebd7b0c6a689433c0aa3c27ea480a5e06168f4b18a56f41e  /opt/homebrew/Cellar/git-delta/0.20.0/bin/delta\n\n--- delta native existing output ---\n--- a/example.txt\n+++ b/example.txt\n@@ -1 +1 @@\n\u001b[48;5;52m-old\u001b[0m\u001b[48;5;52m\u001b[0K\u001b[0m\n\u001b[48;5;22m+\u001b[38;5;231mnew\u001b[0m\u001b[48;5;22m\u001b[0K\u001b[0m\n\n--- Existing formula runtime dependencies ---\nca-certificates\nlibgit2\nlibssh2\nllhttp\noniguruma\nopenssl@3\n\n--- Exact destination leaf preservation ---\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc \"/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 55s python3.12 - <<'PY'\nfrom pathlib import Path\nimport urllib.request,json,tomllib,time,hashlib\nversions=['0.20.0','0.20.1'];locks={};out={}\nfor v in versions:\n u='https://raw.githubusercontent.com/dandavison/delta/'+v+'/Cargo.lock'\n with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'native-host-maintenance/1.0'}),timeout=15) as f:b=f.read()\n d=tomllib.loads(b.decode());ps=[p for p in d['package'] if p.get('source','').startswith('registry+')];locks[v]=ps\n out[v]={'source':u,'bytes':len(b),'sha256':hashlib.sha256(b).hexdigest(),'registry_packages':len(ps)}\nq={'queries':[{'version':p['version'],'package':{'name':p['name'],'ecosystem':'crates.io'}} for v in versions for p in locks[v]]}\nwith urllib.request.urlopen(urllib.request.Request('https://api.osv.dev/v1/querybatch',data=json.dumps(q).encode(),headers={'Content-Type':'application/json','User-Agent':'native-host-maintenance/1.0'}),timeout=20) as f:res=json.load(f)\na=len(locks[versions[0]]);rr=[res['results'][:a],res['results'][a:]];sig=[]\nfor v,rs in zip(versions,rr):\n findings=[{'name':p['name'],'version':p['version'],'ids':[x['id'] for x in r.get('vulns',[])]} for p,r in zip(locks[v],rs) if r.get('vulns')]\n out[v]['findings']=findings;sig.append({(x['name'],x['version'],i) for x in findings for i in x['ids']})\nold={(p['name'],p['version'],p.get('source')) for p in locks[versions[0]]};new={(p['name'],p['version'],p.get('source')) for p in locks[versions[1]]}\nprint(json.dumps({'at_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'upstream_lock_comparison':out,'dependency_sets_equal':old==new,'dependency_additions':list(new-old),'dependency_removals':list(old-new),'new_advisory_pairs':list(sig[1]-sig[0]),'retained_advisory_pairs':len(sig[0]&sig[1]),'decision':'Routine existing patch permitted only if no changed/new runtime dependency or advisory; known baseline advisories remain explicit, not a security-clean verdict','unproved':'Complete installed bottle SBOM and actual vulnerability reachability'}))\nPY\"",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 3784,
+      "output": {
+        "text": "{\"at_utc\": \"2026-10-04T22:48:29Z\", \"upstream_lock_comparison\": {\"0.20.0\": {\"source\": \"https://raw.githubusercontent.com/dandavison/delta/0.20.0/Cargo.lock\", \"bytes\": 65630, \"sha256\": \"dabebad1745db16d661ba9664c4f8ab1b360efe7ecad836053f5bf1943a09048\", \"registry_packages\": 276, \"findings\": [{\"name\": \"ansi_term\", \"version\": \"0.12.1\", \"ids\": [\"RUSTSEC-2021-0139\"]}, {\"name\": \"anyhow\", \"version\": \"1.0.102\", \"ids\": [\"RUSTSEC-2026-0190\"]}, {\"name\": \"bincode\", \"version\": \"1.3.3\", \"ids\": [\"RUSTSEC-2025-0141\"]}, {\"name\": \"git2\", \"version\": \"0.20.0\", \"ids\": [\"GHSA-j39j-6gw9-jw6h\", \"RUSTSEC-2026-0008\", \"RUSTSEC-2026-0183\", \"RUSTSEC-2026-0184\"]}, {\"name\": \"idna\", \"version\": \"0.5.0\", \"ids\": [\"GHSA-h97m-ww89-6jmq\", \"RUSTSEC-2024-0421\"]}, {\"name\": \"quick-xml\", \"version\": \"0.32.0\", \"ids\": [\"RUSTSEC-2026-0194\", \"RUSTSEC-2026-0195\"]}, {\"name\": \"rand\", \"version\": \"0.8.5\", \"ids\": [\"GHSA-cq8v-f236-94qc\", \"RUSTSEC-2026-0097\"]}, {\"name\": \"serde_with\", \"version\": \"3.17.0\", \"ids\": [\"GHSA-7gcf-g7xr-8hxj\"]}, {\"name\": \"time\", \"version\": \"0.3.36\", \"ids\": [\"GHSA-r6v5-fh4h-64xc\", \"RUSTSEC-2026-0009\"]}, {\"name\": \"yaml-rust\", \"version\": \"0.4.5\", \"ids\": [\"RUSTSEC-2024-0320\"]}]}, \"0.20.1\": {\"source\": \"https://raw.githubusercontent.com/dandavison/delta/0.20.1/Cargo.lock\", \"bytes\": 65630, \"sha256\": \"24038dc17543cbdefc9cbe58fd0e95d33e851d5c6ce0e900cc963b7fc0494076\", \"registry_packages\": 276, \"findings\": [{\"name\": \"ansi_term\", \"version\": \"0.12.1\", \"ids\": [\"RUSTSEC-2021-0139\"]}, {\"name\": \"anyhow\", \"version\": \"1.0.102\", \"ids\": [\"RUSTSEC-2026-0190\"]}, {\"name\": \"bincode\", \"version\": \"1.3.3\", \"ids\": [\"RUSTSEC-2025-0141\"]}, {\"name\": \"git2\", \"version\": \"0.20.0\", \"ids\": [\"GHSA-j39j-6gw9-jw6h\", \"RUSTSEC-2026-0008\", \"RUSTSEC-2026-0183\", \"RUSTSEC-2026-0184\"]}, {\"name\": \"idna\", \"version\": \"0.5.0\", \"ids\": [\"GHSA-h97m-ww89-6jmq\", \"RUSTSEC-2024-0421\"]}, {\"name\": \"quick-xml\", \"version\": \"0.32.0\", \"ids\": [\"RUSTSEC-2026-0194\", \"RUSTSEC-2026-0195\"]}, {\"name\": \"rand\", \"version\": \"0.8.5\", \"ids\": [\"GHSA-cq8v-f236-94qc\", \"RUSTSEC-2026-0097\"]}, {\"name\": \"serde_with\", \"version\": \"3.17.0\", \"ids\": [\"GHSA-7gcf-g7xr-8hxj\"]}, {\"name\": \"time\", \"version\": \"0.3.36\", \"ids\": [\"GHSA-r6v5-fh4h-64xc\", \"RUSTSEC-2026-0009\"]}, {\"name\": \"yaml-rust\", \"version\": \"0.4.5\", \"ids\": [\"RUSTSEC-2024-0320\"]}]}}, \"dependency_sets_equal\": true, \"dependency_additions\": [], \"dependency_removals\": [], \"new_advisory_pairs\": [], \"retained_advisory_pairs\": 17, \"decision\": \"Routine existing patch permitted only if no changed/new runtime dependency or advisory; known baseline advisories remain explicit, not a security-clean verdict\", \"unproved\": \"Complete installed bottle SBOM and actual vulnerability reachability\"}\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc 'HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 HOMEBREW_NO_INSTALL_CLEANUP=1 CI=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=5s 180s /opt/homebrew/bin/brew upgrade git-delta </dev/null'",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 6984,
+      "output": {
+        "text": "==> Would upgrade 1 requested outdated package\ngit-delta 0.20.0 -> 0.20.1 (2.9MB)\n==> Fetching downloads for: git-delta\n✔︎ Bottle git-delta (0.20.1)\n==> Upgrading git-delta\n  0.20.0 -> 0.20.1 \n==> Pouring git-delta--0.20.1.arm64_golden_gate.bottle.tar.gz\n🍺  /opt/homebrew/Cellar/git-delta/0.20.1: 12 files, 6.4MB\n==> Caveats\nzsh completions have been installed to:\n  /opt/homebrew/share/zsh/site-functions\n==> Upgraded 1 requested outdated package\ngit-delta 0.20.0 -> 0.20.1\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc \"HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 CI=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 45s /opt/homebrew/bin/brew test git-delta </dev/null; printf '\\\\n--- Native git-delta complete installed acceptance ---\\\\n'; /opt/homebrew/bin/delta --version </dev/null; HOMEBREW_NO_AUTO_UPDATE=1 /opt/homebrew/bin/brew linkage --test git-delta </dev/null; printf '\\\\n--- Native linked installed patch ---\\\\n'; ls -l /opt/homebrew/bin/delta; printf '\\\\n--- Native controlled rollback and cleanup dry runs ---\\\\n'; HOMEBREW_NO_AUTO_UPDATE=1 /opt/homebrew/bin/brew cleanup --dry-run git-delta </dev/null\"",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 3826,
+      "output": {
+        "text": "==> Testing git-delta\n==> /opt/homebrew/Cellar/git-delta/0.20.1/bin/delta --version\r\n==> git init\r\n==> git add test.txt\r\n==> git commit -m Initial commit\r\n==> git add test.txt\r\n==> git commit -m Update test.txt\r\n==> git log -p --color=always\r\n==> /opt/homebrew/Cellar/git-delta/0.20.1/bin/delta\r\n\n--- Native git-delta complete installed acceptance ---\ndelta 0.20.1\n\n--- Native linked installed patch ---\nlrwxr-xr-x@ 1 yheng  admin  36 Oct  5 06:49 /opt/homebrew/bin/delta -> ../Cellar/git-delta/0.20.1/bin/delta\n\n--- Native controlled rollback and cleanup dry runs ---\nWould remove: /opt/homebrew/Cellar/git-delta/0.20.0 (12 files, 6.4MB)\nWould remove: /Users/yheng/Library/Caches/Homebrew/git-delta--0.20.0 (2.9MB)\nWould remove: /Users/yheng/Library/Caches/Homebrew/git-delta_bottle_manifest--0.20.0 (50.7KB)\n==> This operation would free approximately 9.3MB of disk space.\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc \"python3.12 - <<'PY'\nfrom pathlib import Path\nimport subprocess,json,hashlib,stat,time\nroot=Path('/opt/homebrew/Cellar/git-delta/0.20.1');out=[]\nfor p in sorted(root.rglob('*')):\n s=p.lstat()\n if stat.S_ISREG(s.st_mode):out.append({'path':str(p.relative_to(root)),'bytes':s.st_size,'mode':oct(s.st_mode&0o777),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})\n elif p.is_symlink():out.append({'path':str(p.relative_to(root)),'symlink':str(p.readlink()),'mode':oct(s.st_mode&0o777)})\nold=Path('/opt/homebrew/Cellar/git-delta/0.20.0/bin/delta')\nprint(json.dumps({'at_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'exact_new_keg':str(root),'full_files':out,'native_literal_link':str(Path('/opt/homebrew/bin/delta').readlink()),'old_binary_preserved':old.exists() and hashlib.sha256(old.read_bytes()).hexdigest()=='68e85a175840eb24ebd7b0c6a689433c0aa3c27ea480a5e06168f4b18a56f41e'}))\nPY\"",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "output": {
+        "text": "{\"at_utc\": \"2026-10-04T22:49:39Z\", \"exact_new_keg\": \"/opt/homebrew/Cellar/git-delta/0.20.1\", \"full_files\": [{\"path\": \".brew/git-delta.rb\", \"bytes\": 1554, \"mode\": \"0o644\", \"sha256\": \"1ee0bc22882b80092fd350c910a38599955a84f2581ae2e4f9f7be4be57440f6\"}, {\"path\": \".crates.toml\", \"bytes\": 107, \"mode\": \"0o644\", \"sha256\": \"2032790b979f343c1a29e416c99e12f52d1cfc4d8ae8cd972cab2124bce509ec\"}, {\"path\": \".crates2.json\", \"bytes\": 478, \"mode\": \"0o644\", \"sha256\": \"62e4bdd576ebfdf56cab4b06413ec9de8f3e546dd7b28624fdaaa5d3b4f56226\"}, {\"path\": \"INSTALL_RECEIPT.json\", \"bytes\": 2167, \"mode\": \"0o644\", \"sha256\": \"a005afd6e1fce679462457d4b10316d5d83fe287390a46580d0fc773086ef91f\"}, {\"path\": \"LICENSE\", \"bytes\": 1051, \"mode\": \"0o644\", \"sha256\": \"3c7f629a291a54889b6be5db2fc470462f27005c315d81edc1630f1d34046fd4\"}, {\"path\": \"README.md\", \"bytes\": 7783, \"mode\": \"0o644\", \"sha256\": \"192dcae133af9f942a909681c607de8aa808119e403d9968ae72ac6f37112396\"}, {\"path\": \"bin/delta\", \"bytes\": 6318192, \"mode\": \"0o555\", \"sha256\": \"fb5c20b6b493fb12eb697f2080f27fb208c88ac92020dc7b439ad857de57b91d\"}, {\"path\": \"etc/bash_completion.d/delta\", \"bytes\": 16457, \"mode\": \"0o644\", \"sha256\": \"bb9778760a610d420ca90cd68ef8949b2e864b17b207b1380be9647ce3c37fae\"}, {\"path\": \"sbom.spdx.json\", \"bytes\": 9416, \"mode\": \"0o644\", \"sha256\": \"1abb25b32de986057005963cbedef033719b78c23204c4c6fb4afed608e5ae52\"}, {\"path\": \"share/fish/vendor_completions.d/delta.fish\", \"bytes\": 11305, \"mode\": \"0o644\", \"sha256\": \"b4963cd6e78e277a5a62f8d4fed34db7c74a30f72e6f548b9bcc84d7d36723de\"}, {\"path\": \"share/git-delta/themes.gitconfig\", \"bytes\": 23904, \"mode\": \"0o644\", \"sha256\": \"90f1b33b86f3517500786f36523464eb6d6e2f57da34e65f378c0d4dcd6878de\"}, {\"path\": \"share/zsh/site-functions/_delta\", \"bytes\": 10785, \"mode\": \"0o644\", \"sha256\": \"696c5e995a399c221e138b0970c7c9285bab36d178c4ed694138305a397f9f4d\"}], \"native_literal_link\": \"../Cellar/git-delta/0.20.1/bin/delta\", \"old_binary_preserved\": true}\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc \"HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 25s /opt/homebrew/bin/brew ruby -e 'require \\\"keg\\\"; current=Keg.new(Pathname(\\\"/opt/homebrew/Cellar/git-delta/0.20.1\\\")); old=Keg.new(Pathname(\\\"/opt/homebrew/Cellar/git-delta/0.20.0\\\")); current.lock do; begin; current.unlink; old.link; raise \\\"Original rollback did not select 0.20.0\\\" unless Utils.safe_popen_read(\\\"/opt/homebrew/bin/delta\\\", \\\"--version\\\").strip == \\\"delta 0.20.0\\\"; puts \\\"Original Keg rollback selected delta 0.20.0\\\"; ensure; old.unlink if old.linked?; current.link unless current.linked?; end; raise \\\"Restoration did not select 0.20.1\\\" unless Utils.safe_popen_read(\\\"/opt/homebrew/bin/delta\\\", \\\"--version\\\").strip == \\\"delta 0.20.1\\\"; puts \\\"Original Keg restoration selected delta 0.20.1\\\"; end' </dev/null\"",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 668,
+      "output": {
+        "text": "Original Keg rollback selected delta 0.20.0\nOriginal Keg restoration selected delta 0.20.1\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc \"printf '\\\\n--- Native exact delta old-artifact removal dry run ---\\\\n'; HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 /opt/homebrew/bin/brew cleanup --dry-run git-delta </dev/null; printf '\\\\n--- Exact old-package and cache holder preflight ---\\\\n'; lsof -nP +D /opt/homebrew/Cellar/git-delta/0.20.0 2>/dev/null || true; printf '\\\\n--- Original latest native link ---\\\\n'; readlink /opt/homebrew/bin/delta; /opt/homebrew/bin/delta --version </dev/null\"",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 597,
+      "output": {
+        "text": "\n--- Native exact delta old-artifact removal dry run ---\nWould remove: /opt/homebrew/Cellar/git-delta/0.20.0 (12 files, 6.4MB)\nWould remove: /Users/yheng/Library/Caches/Homebrew/git-delta--0.20.0 (2.9MB)\nWould remove: /Users/yheng/Library/Caches/Homebrew/git-delta_bottle_manifest--0.20.0 (50.7KB)\n==> This operation would free approximately 9.3MB of disk space.\n\n--- Exact old-package and cache holder preflight ---\n\n--- Original latest native link ---\n../Cellar/git-delta/0.20.1/bin/delta\ndelta 0.20.1\n",
+        "truncated": false
+      }
+    },
+    {
+      "command": "/bin/zsh -lc \"HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 30s /opt/homebrew/bin/brew cleanup git-delta </dev/null; printf '\\\\n--- Exact removed native delta residue verification ---\\\\n'; test \"'! -e /opt/homebrew/Cellar/git-delta/0.20.0 && echo '\"'Old delta keg absent'; test \"'! -e /Users/yheng/Library/Caches/Homebrew/git-delta--0.20.0 && echo '\"'Old delta bottle alias absent'; test \"'! -e /Users/yheng/Library/Caches/Homebrew/git-delta_bottle_manifest--0.20.0 && echo '\"'Old delta manifest alias absent'; /opt/homebrew/bin/delta --version </dev/null; readlink /opt/homebrew/bin/delta; printf '\\\\n--- Native affected cleanup no remaining operations ---\\\\n'; HOMEBREW_NO_AUTO_UPDATE=1 brew cleanup --dry-run git-delta </dev/null\"",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 915,
+      "output": {
+        "text": "Removing: /opt/homebrew/Cellar/git-delta/0.20.0... (12 files, 6.4MB)\nRemoving: /Users/yheng/Library/Caches/Homebrew/git-delta--0.20.0... (2.9MB)\nRemoving: /Users/yheng/Library/Caches/Homebrew/git-delta_bottle_manifest--0.20.0... (50.7KB)\n==> This operation has freed approximately 9.3MB of disk space.\n\n--- Exact removed native delta residue verification ---\nOld delta keg absent\nOld delta bottle alias absent\nOld delta manifest alias absent\ndelta 0.20.1\n../Cellar/git-delta/0.20.1/bin/delta\n\n--- Native affected cleanup no remaining operations ---\n",
+        "truncated": false
+      }
+    }
+  ],
+  "additional_original_diagnostics_and_caller_failures": [
+    {
+      "type": "commandExecution",
+      "id": "exec-14800af2-56b7-49a4-9df2-6aea7dd004f9",
+      "command": "/bin/zsh -lc \"printf '\\\\n--- Native git-delta rollback link contract ---\\\\n'; HOMEBREW_NO_AUTO_UPDATE=1 brew help link | head -45; rg -n 'formulae|kegs|resolve_keg|named.*to_kegs' /opt/homebrew/Library/Homebrew/cmd/link.rb | head -15; printf '\\\\n--- Git-delta exact stable public advisory query ---\\\\n'; /opt/homebrew/bin/curl --fail --silent --show-error --connect-timeout 10 --max-time 25 -H 'Content-Type: application/json' --data '{\\\"version\\\":\\\"0.20.1\\\",\\\"package\\\":{\\\"name\\\":\\\"git-delta\\\",\\\"ecosystem\\\":\\\"crates.io\\\"}}' https://api.osv.dev/v1/query </dev/null; printf '\\\\n--- Original formula package test ---\\\\n'; HOMEBREW_NO_AUTO_UPDATE=1 brew cat git-delta | tail -35\"",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 819,
+      "output": {
+        "text": "\n--- Native git-delta rollback link contract ---\nUsage: brew link, ln [options] installed_formula|installed_cask [...]\n\nSymlink all of formula's installed files or cask's binaries, manpages and\nshell completions into Homebrew's prefix. This is done automatically when you\ninstall formulae and casks but can be useful for manual installations.\n\n      --overwrite                  Delete files that already exist in the prefix\n                                   while linking.\n  -n, --dry-run                    List files which would be linked or deleted\n                                   by brew link --overwrite without actually\n                                   linking or deleting any files.\n  -f, --force                      Allow keg-only formulae to be linked. When\n                                   linking casks, overwrite existing symlinks\n                                   originally from the same cask.\n      --HEAD                       Link the HEAD version of the formula if it is\n                                   installed.\n      --formula, --formulae        Treat all named arguments as formulae.\n      --cask, --casks              Treat all named arguments as casks.\n  -d, --debug                      Display any debugging information.\n  -q, --quiet                      Make some output more quiet.\n  -v, --verbose                    Make some output more verbose.\n  -h, --help                       Show this message.\n17:          when you install formulae and casks but can be useful for manual\n26:               description: \"Allow keg-only formulae to be linked. When linking casks, overwrite \" \\\n30:        switch \"--formula\", \"--formulae\",\n31:               description: \"Treat all named arguments as formulae.\"\n43:        kegs, casks = if args.HEAD?\n44:          args.named.to_kegs_to_casks(only: :formula, method: :kegs)\n46:          args.named.to_kegs_to_casks(method: :latest_kegs)\n49:          kegs = kegs.group_by(&:name).filter_map do |name, resolved_kegs|\n50:            head_keg = resolved_kegs.find { |keg| keg.version.head? }\n63:        kegs.freeze.each do |keg|\n68:            # Not all kegs may belong to current formulae\n115:          Unlink.unlink_link_overwrite_formulae(formula, verbose: args.verbose?) if formula\n\n--- Git-delta exact stable public advisory query ---\nzsh:1: no such file or directory: /opt/homebrew/bin/curl\n\n--- Original formula package test ---\n  deny_network_access!\n\n  def fetch\n    system \"cargo\", \"fetch\", *std_cargo_fetch_args\n  end\n\n  def install\n    ENV[\"LIBGIT2_NO_VENDOR\"] = \"1\"\n    ENV[\"RUSTONIG_SYSTEM_LIBONIG\"] = \"1\"\n\n    system \"cargo\", \"install\", *std_cargo_args\n\n    pkgshare.install \"themes.gitconfig\"\n\n    generate_completions_from_executable(bin/\"delta\", \"--generate-completion\")\n  end\n\n  test do\n    assert_match \"delta #{version}\", shell_output(\"#{bin}/delta --version\")\n\n    # Create a test repo\n    system \"git\", \"init\"\n    (testpath/\"test.txt\").write(\"Hello, Homebrew!\")\n    system \"git\", \"add\", \"test.txt\"\n    system \"git\", \"commit\", \"-m\", \"Initial commit\"\n    (testpath/\"test.txt\").append_lines(\"Hello, Delta!\")\n    system \"git\", \"add\", \"test.txt\"\n    system \"git\", \"commit\", \"-m\", \"Update test.txt\"\n\n    # Test delta with git log using pipe_output\n    git_log_output = shell_output(\"git log -p --color=always\")\n    output = pipe_output(bin/\"delta\", git_log_output)\n    assert_match \"Hello, Delta!\", output\n  end\nend\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-1311e14f-0975-4b86-bfd5-89f97cd10efa",
+      "command": "/bin/zsh -lc \"printf '\\\\n--- Native atomic recovery explicit keg path dry-run ---\\\\n'; HOMEBREW_NO_AUTO_UPDATE=1 brew link --dry-run /opt/homebrew/Cellar/git-delta/0.20.0 </dev/null; printf '\\\\n--- Original OMP native availability summary ---\\\\n'; python3.12 - <<'PY'\nfrom pathlib import Path\nimport subprocess,json\nr=subprocess.run(['/opt/homebrew/bin/omp','config','list','--json'],capture_output=True,text=True,stdin=subprocess.DEVNULL,timeout=15)\nif r.returncode:print(json.dumps({'rc':r.returncode,'stderr':r.stderr}))\nelse:\n d=json.loads(r.stdout);keys=['modelRoles','enabledModels','enabledProviders','disabledProviders','setupVersion','startup.setupWizard','update.channel','defaultThinkingLevel','autoResume','tools.approvalMode','tools.bashActions','auth.broker.url','auth.broker.token']\n out={k:(dict(redacted=True) if d[k].get('redacted') else {'value':d[k].get('value'),'type':d[k].get('type')}) for k in keys if k in d}\n print(json.dumps({'native_public_effective_config':out,'does_not_include_credentials':True}))\nPY\"",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 715,
+      "output": {
+        "text": "\n--- Native atomic recovery explicit keg path dry-run ---\nError: No available formula or cask with the name \"/opt/homebrew/cellar/git-delta/0.20.0\".\nThis command requires the tap /opt.\nIf you trust this tap, tap it explicitly and then try again:\n  brew tap /opt\n\n--- Original OMP native availability summary ---\n{\"native_public_effective_config\": {\"modelRoles\": {\"value\": {}, \"type\": \"record\"}, \"enabledModels\": {\"value\": [], \"type\": \"array\"}, \"enabledProviders\": {\"value\": [], \"type\": \"array\"}, \"disabledProviders\": {\"value\": [], \"type\": \"array\"}, \"setupVersion\": {\"value\": 0, \"type\": \"number\"}, \"startup.setupWizard\": {\"value\": true, \"type\": \"boolean\"}, \"update.channel\": {\"value\": \"stable\", \"type\": \"enum\"}, \"defaultThinkingLevel\": {\"value\": \"high\", \"type\": \"enum\"}, \"autoResume\": {\"value\": false, \"type\": \"boolean\"}, \"tools.approvalMode\": {\"value\": \"yolo\", \"type\": \"enum\"}, \"auth.broker.url\": {\"value\": null, \"type\": \"string\"}, \"auth.broker.token\": {\"value\": null, \"type\": \"string\"}}, \"does_not_include_credentials\": true}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-018bb9ee-4c0d-44de-b019-dbeb570a2f13",
+      "command": "/bin/zsh -lc \"printf '\\\\n--- Original Homebrew Keg link primitive ---\\\\n'; rg -n '\"'^  def (link|unlink)|dry_run|def to_kegs'\"' /opt/homebrew/Library/Homebrew/keg.rb | head -20; sed -n '384,433p' /opt/homebrew/Library/Homebrew/keg.rb; printf '\\\\n--- Homebrew native ruby executor help ---\\\\n'; HOMEBREW_NO_AUTO_UPDATE=1 brew help ruby | head -38; printf '\\\\n--- Actual delta owner process check ---\\\\n'; pgrep -x delta || true; printf '\\\\n--- Native new and previous version functional output ---\\\\n'; /opt/homebrew/Cellar/git-delta/0.20.0/bin/delta --version </dev/null; /opt/homebrew/Cellar/git-delta/0.20.1/bin/delta --version </dev/null\"",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 266,
+      "output": {
+        "text": "\n--- Original Homebrew Keg link primitive ---\n274:  def linked?\n356:  sig { params(verbose: T::Boolean, dry_run: T::Boolean).returns(Integer) }\n357:  def unlink(verbose: false, dry_run: false)\n375:        if dry_run\n389:    unless dry_run\n493:  sig { params(verbose: T::Boolean, dry_run: T::Boolean, overwrite: T::Boolean).returns(Integer) }\n494:  def link(verbose: false, dry_run: false, overwrite: false)\n499:    optlink(verbose:, dry_run:, overwrite:) unless dry_run\n503:    link_dir(\"etc\", verbose:, dry_run:, overwrite:) { :mkpath }\n504:    link_dir(\"bin\", verbose:, dry_run:, overwrite:) { :skip_dir }\n505:    link_dir(\"sbin\", verbose:, dry_run:, overwrite:) { :skip_dir }\n506:    link_dir(\"include\", verbose:, dry_run:, overwrite:) do |relative_path|\n515:    link_dir(\"share\", verbose:, dry_run:, overwrite:) do |relative_path|\n537:    link_dir(\"lib\", verbose:, dry_run:, overwrite:) do |relative_path|\n566:    link_dir(\"Frameworks\", verbose:, dry_run:, overwrite:) do |relative_path|\n577:    make_relative_symlink(linked_keg_record, path, verbose:, dry_run:, overwrite:) unless dry_run\n587:    raise if dry_run || e.is_a?(AlreadyLinkedError)\n635:  sig { params(verbose: T::Boolean, dry_run: T::Boolean, overwrite: T::Boolean).void }\n636:  def optlink(verbose: false, dry_run: false, overwrite: false)\n639:    make_relative_symlink(opt_record, path, verbose:, dry_run:, overwrite:)\n        dst.unlink\n        Find.prune if src.directory?\n      end\n    end\n\n    unless dry_run\n      remove_old_aliases\n      remove_linked_keg_record if linked?\n      (dirs - self.class.must_exist_subdirectories).reverse_each { |dir| rmdir_if_possible(dir) }\n    end\n\n    ObserverPathnameExtension.n\n  end\n\n  sig { params(_block: T.proc.void).void }\n  def lock(&_block)\n    FormulaLock.new(name).with_lock do\n      oldname_locks = oldname_opt_records.map do |record|\n        FormulaLock.new(record.basename.to_s)\n      end\n      oldname_locks.each(&:lock)\n      yield\n    ensure\n      oldname_locks&.each(&:unlock)\n    end\n  end\n\n  sig { params(shell: Symbol).returns(T::Boolean) }\n  def completion_installed?(shell)\n    dir = case shell\n    when :bash then path/\"etc/bash_completion.d\"\n    when :fish then path/\"share/fish/vendor_completions.d\"\n    when :zsh\n      dir = path/\"share/zsh/site-functions\"\n      dir if dir.directory? && dir.children.any? { |f| f.basename.to_s.start_with?(\"_\") }\n    when :pwsh then path/\"share/pwsh/completions\"\n    end\n    !dir.nil? && dir.directory? && !dir.children.empty?\n  end\n\n  sig { params(shell: Symbol).returns(T::Boolean) }\n  def functions_installed?(shell)\n    case shell\n    when :fish\n      dir = path/\"share/fish/vendor_functions.d\"\n      dir.directory? && !dir.children.empty?\n    when :zsh\n      # Check for non completion functions (i.e. files not started with an underscore),\n      # since those can be checked separately\n      dir = path/\"share/zsh/site-functions\"\n\n--- Homebrew native ruby executor help ---\nUsage: brew ruby [options] (-e text|file)\n\nRun a Ruby instance with Homebrew's libraries loaded. For example, brew ruby -e\n\"puts :gcc.f.deps\" or brew ruby script.rb.\n\nRun e.g. brew ruby -- --version to pass arbitrary arguments to ruby.\n\n  -r                               Load a library using require.\n  -e                               Execute the given text string as a script.\n  -d, --debug                      Display any debugging information.\n  -q, --quiet                      Make some output more quiet.\n  -v, --verbose                    Make some output more verbose.\n  -h, --help                       Show this message.\n\n--- Actual delta owner process check ---\n\n--- Native new and previous version functional output ---\ndelta 0.20.0\ndelta 0.20.1\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-3e1ac229-1685-40cd-93e2-06f3b81796b3",
+      "command": "/bin/zsh -lc \"printf '\\\\n--- Original installed Keg rollback dry run ---\\\\n'; HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 20s /opt/homebrew/bin/brew ruby -e 'require \\\"keg\\\"; current=Keg.new(Pathname(\\\"/opt/homebrew/Cellar/git-delta/0.20.1\\\")); old=Keg.new(Pathname(\\\"/opt/homebrew/Cellar/git-delta/0.20.0\\\")); current.unlink(dry_run: true, verbose: true); old.link(dry_run: true, overwrite: true, verbose: true)' </dev/null; printf '\\\\n--- Exact formula holder preflight ---\\\\n'; lsof -nP +D /opt/homebrew/Cellar/git-delta 2>/dev/null || true\"",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 657,
+      "output": {
+        "text": "\n--- Original installed Keg rollback dry run ---\n/opt/homebrew/Library/Homebrew/keg.rb:495:in 'Keg#link': Cannot link git-delta (Keg::AlreadyLinkedError)\nAnother version is already linked: /opt/homebrew/Cellar/git-delta/0.20.1\n\n\tfrom -e:1:in '<main>'\n/opt/homebrew/bin/delta\n/opt/homebrew/etc/bash_completion.d/delta\n/opt/homebrew/share/fish/vendor_completions.d/delta.fish\n/opt/homebrew/share/git-delta\n/opt/homebrew/share/zsh/site-functions/_delta\n\n--- Exact formula holder preflight ---\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-1161b5b6-d55c-4c6e-8d65-75f59fbc793e",
+      "command": "/bin/zsh -lc \"python3.12 - <<'PY'\nfrom pathlib import Path\nimport subprocess,json,os,time\nout={};env={**os.environ,'HOMEBREW_NO_AUTO_UPDATE':'1','HOMEBREW_NO_ANALYTICS':'1'}\nfor name,c in [('outdated',['/opt/homebrew/bin/gtimeout','--signal=TERM','--kill-after=3s','45s','/opt/homebrew/bin/brew','outdated','--json=v2']),('versions',['/opt/homebrew/bin/brew','list','--versions']),('pins',['/opt/homebrew/bin/brew','list','--pinned']),('delta_version',['/opt/homebrew/bin/delta','--version']),('delta_native_cleanup',['/opt/homebrew/bin/brew','cleanup','--dry-run','git-delta'])]:\n r=subprocess.run(c,capture_output=True,text=True,stdin=subprocess.DEVNULL,env=env,timeout=50)\n out[name]={'argv':c,'rc':r.returncode,'stdout':r.stdout,'stderr':r.stderr}\nprint(json.dumps({'as_of_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'native_final_inventory':out}))\nPY\"",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 2104,
+      "output": {
+        "text": "{\"as_of_utc\": \"2026-10-04T22:51:39Z\", \"native_final_inventory\": {\"outdated\": {\"argv\": [\"/opt/homebrew/bin/gtimeout\", \"--signal=TERM\", \"--kill-after=3s\", \"45s\", \"/opt/homebrew/bin/brew\", \"outdated\", \"--json=v2\"], \"rc\": 0, \"stdout\": \"{\\n  \\\"formulae\\\": [],\\n  \\\"casks\\\": []\\n}\\n\", \"stderr\": \"\"}, \"versions\": {\"argv\": [\"/opt/homebrew/bin/brew\", \"list\", \"--versions\"], \"rc\": 0, \"stdout\": \"abseil 20260817.0\\nact 0.2.89\\nactionlint 1.7.12\\nada-url 4.0.0\\nagent-browser 0.38.2\\naichat 0.30.0\\naom 3.15.1\\naria2 1.37.0_2\\nasitop 0.0.24\\nast-grep 0.45.3\\natuin 18.23.0\\naws-c-auth 1.0.0\\naws-c-cal 1.0.0\\naws-c-common 1.0.2\\naws-c-compression 1.0.0\\naws-c-event-stream 1.0.0\\naws-c-http 1.0.0\\naws-c-io 1.0.0\\naws-c-mqtt 1.0.0\\naws-c-s3 1.3.0\\naws-c-sdkutils 1.0.0\\naws-checksums 1.0.1\\nawscli 2.37.9\\nbacklog-md 1.53.0\\nbash 5.3.20\\nbat 0.26.1\\nbento4 1.6.0-641_1\\nblake3 1.8.7\\nboost 1.92.0\\nbrotli 1.2.0\\nbtop 1.4.7\\nbun 1.4.2\\nc-ares 1.34.8\\nca-certificates 2026-09-25\\ncairo 1.18.6\\ncargo-nextest 0.9.146\\ncc-switch-cli 5.10.5\\nccache 4.14.1\\ncertifi 2026.7.22\\ncffi 2.1.1\\ncmake 4.4.4\\ncmake-docs 4.4.4\\ncontainer 1.5.0\\ncontext7-mcp 4.1.1\\ncoreutils 9.12\\ncryptography 50.0.2\\ncue 0.17.1\\ncurl 8.22.0\\nd2 0.9.0\\ndagger 0.21.10\\ndav1d 1.5.4\\ndeno 2.9.7\\ndevcontainer 0.89.0\\ndifftastic 0.71.0\\ndirenv 2.37.1\\ndive 0.13.1\\ndocker 29.8.2\\ndocker-buildx 0.37.2\\ndocker-compose 5.6.0\\ndocker-credential-helper 0.9.9\\ndockutil 3.1.3\\ndocutils 0.23\\ndoggo 1.4.0\\ndouble-conversion 3.4.0\\nduckdb 1.5.6\\nduf 0.9.1\\ndust 1.2.6\\nduti 1.5.4_1\\ndwarfutils 2.3.3\\nedencommon 2026.09.28.00\\nemacs 31.1_1\\nentr 5.9\\nerlang@28 28.5.0.7\\nexiftool 13.55_1\\neza 0.23.5\\nfb303 2026.09.28.00\\nfbthrift 2026.09.28.00\\nfd 10.5.0\\nffmpeg 9.0.2\\nfizz 2026.09.28.00\\nflac 1.5.0\\nfmt 12.2.0\\nfolly 2026.09.28.00\\nfontconfig 2.18.3\\nfreetype 2.14.3\\nfribidi 1.0.17\\nfswatch 1.22.0\\nfzf 0.74.4\\ngcab 1.6\\ngd 2.3.3_6\\ngdbm 1.26\\ngdk-pixbuf 2.44.8\\ngettext 1.0\\ngflags 2.3.1\\ngh 2.102.0\\nghq 1.11.2\\ngiflib 6.1.3\\ngit 2.56.0\\ngit-delta 0.20.1\\ngit-filter-repo 2.47.0\\ngit-lfs 3.8.0\\ngitlab-ci-local 4.76.0\\ngitleaks 8.30.1\\nglab 1.120.0\\nglib 2.90.0\\nglm 1.0.3\\nglog 0.7.1\\nglow 3.0.0\\ngmp 6.3.0\\ngnupg 2.5.24\\ngnutls 3.8.13_2\\ngo 1.27.1\\ngolangci-lint 2.14.0\\ngopls 0.23.0\\ngoreleaser 2.18.2\\ngpgme 2.2.0\\ngpgmepp 2.2.0\\ngradle 9.8.0\\ngradle-completion 9.8.0\\ngraphite2 1.3.15\\ngraphviz 16.1.0\\ngrpcurl 1.9.4\\ngrype 0.120.0\\ngts 0.7.6_3\\nhadolint 2.15.1\\nharfbuzz 14.5.1\\nhdrhistogram_c 0.12.0\\nhelm 4.3.0\\nhelmfile 1.8.1\\nhf 2.1.1\\nhighway 1.4.0\\nhiredis 1.4.1\\nhttpie 3.2.4_12\\nhyperfine 1.20.0\\nicu4c@78 78.3\\nimagemagick 7.1.2-32\\njasper 4.2.9\\njc 1.26.0\\njemalloc 5.4.0\\njj 0.45.1\\njless 0.9.0\\njpeg-turbo 3.2.0\\njson-c 0.19\\njust 1.58.0\\nk9s 0.51.0\\nkimi-code 2.1.1\\nkopia 0.23.1\\nkrb5 1.22.2\\nkubecolor 0.8.0\\nkubectx 0.11.0\\nkubernetes-cli 1.37.1\\nkubeseal 0.40.0\\nkustomize 5.8.2\\nlame 4.0\\nlazydocker 0.25.2\\nlazygit 0.65.1\\nleptonica 1.87.0\\nlibarchive 3.8.9\\nlibassuan 3.0.2\\nlibavif 1.4.2\\nlibb2 0.98.1\\nlibdatrie 0.2.14\\nlibde265 1.1.3\\nlibev 4.33\\nlibevent 2.1.13\\nlibffi 3.8.0\\nlibgcrypt 1.12.4\\nlibgit2 1.9.7\\nlibgpg-error 1.61\\nlibgsf 1.14.60\\nlibheif 1.23.5\\nlibidn2 2.3.8\\nlibimagequant 4.4.1\\nlibkeccak 1.4.3\\nlibksba 1.8.1\\nlibnghttp2 1.70.0\\nlibnghttp3 1.18.0\\nlibngtcp2 1.25.0\\nlibogg 1.3.6\\nlibomp 23.1.2\\nlibpng 1.6.59\\nlibpsl 0.23.3\\nlibraqm 0.11.0\\nlibrsvg 2.63.2\\nlibsamplerate 0.2.2\\nlibsndfile 1.2.2_1\\nlibsodium 1.0.22\\nlibssh2 1.11.1_6\\nlibtasn1 4.21.0\\nlibthai 0.1.30\\nlibtiff 4.7.2\\nlibtommath 1.3.0\\nlibtool 2.6.2\\nlibunistring 1.4.2\\nlibusb 1.0.30\\nlibuv 1.53.0\\nlibvmaf 3.2.1\\nlibvorbis 1.3.7\\nlibvpx 1.17.0\\nlibx11 1.8.13\\nlibxau 1.0.12\\nlibxcb 1.17.0\\nlibxdmcp 1.1.5\\nlibxext 1.3.7\\nlibxrender 0.9.12\\nlibyaml 0.2.5\\nlikec4 1.59.4\\nlittle-cms2 2.19.1\\nllhttp 9.4.3\\nllm 0.36\\nlnav 0.14.1\\nlpeg 1.1.0_2\\nlua 5.5.1\\nluajit 2.1.1788856981\\nluarocks 3.13.0_1\\nluv 1.53.0-0\\nlychee 0.24.2\\nlz4 1.10.0\\nlzo 2.10\\nm4 1.4.21\\nmarkdownlint-cli2 0.23.3\\nmas 7.0.0\\nmaven 3.10.0\\nmcporter 0.14.2\\nmdformat 1.0.0\\nmermaid-cli 12.0.0\\nmerve 1.2.2_3\\nmole 1.57.0\\nmpdecimal 4.0.1\\nmpg123 1.33.7\\nmprocs 0.10.0\\nmsitools 0.106_1\\nmultica 0.6.1\\nnbytes 0.1.4\\nncurses 6.6\\nneovim 0.12.5_1\\nnetpbm 11.02.30\\nnettle 4.0\\nnfpm 2.47.0\\nninja 1.13.2\\nnode 26.10.0_1\\nnpth 1.8\\nnspr 4.40\\nnss 3.130\\noasdiff 1.33.0\\nobscura 0.2.4\\nomh 3.0.0\\nomp 18.6.1\\noniguruma 6.9.10\\nopen-code-review 1.12.11\\nopenjdk 27\\nopenjdk@21 21.0.12.1\\nopenjpeg 2.5.4_1\\nopenspec 1.14.0\\nopenssl@3 3.6.5\\nopenssl@4 4.0.3\\nopus 1.6.1\\np11-kit 0.26.5\\npandoc 3.12\\npango 1.58.2\\npcre2 10.49\\npeekaboo 4.7.0\\nperl 5.44.0\\npgvector 0.8.7\\npillow 12.3.0\\npinentry 1.3.3\\npinentry-mac 1.3.1.1\\npipx 1.17.10\\npixi 0.81.0\\npixman 0.46.4\\npkgconf 3.0.7\\nplantuml 1.2026.8\\nplaywright-cli 0.1.22\\nplaywright-mcp 0.0.83\\npngpaste 0.2.3\\npnpm 12.9.1\\npoppler 26.10.0\\npopt 1.19\\npostgresql@17 17.11\\npre-commit 4.6.2_1\\nprocs 0.14.12\\npromptfoo 0.123.1\\nprotobuf 36.2\\npycparser 3.0\\npydantic 2.13.5\\npyinstaller 6.22.3\\npyright 1.1.414\\npytest 9.1.1\\npython-gdbm@3.14 3.14.8\\npython-packaging 26.3\\npython-tk@3.14 3.14.8_1\\npython@3.11 3.11.17\\npython@3.12 3.12.15\\npython@3.13 3.13.16\\npython@3.14 3.14.8\\nqwen-code 0.24.7\\nrabbitmq 4.3.6\\nreadline 8.3.6\\nredis 8.10.2\\nrepomix 1.18.1\\nripgrep 15.2.0\\nripgrep-all 0.10.10\\nrmux 0.10.0\\nrpds-py 2026.6.3\\nrsync 3.5.1\\nrubberband 4.0.0\\nruby 4.0.7\\nruff 0.16.10\\nrustup 1.29.1\\ns2n 1.7.11\\nscc 4.1.0\\nsccache 0.18.0\\nsdl2-compat 2.32.74\\nsdl3 3.4.18\\nsemgrep 1.179.0\\nsha3sum 1.2.5\\nshellcheck 0.11.0\\nshfmt 3.14.1\\nsimdjson 4.6.11\\nsimdutf 9.2.1_1\\nskills 1.7.0\\nsnappy 1.3.1\\nsonar-scanner 8.1.0.6389\\nsqlfluff 4.4.0\\nsqlite 3.53.4\\nstarship 1.26.0\\nstaticcheck 2026.2.1_1\\nstern 1.34.0\\nsvt-av1 4.2.0\\nsyft 1.54.0\\ntailscale 1.102.5\\ntaplo 0.10.0\\ntcl-tk 9.1.0\\ntemporal 1.9.1\\nterminal-notifier 3.1.0\\ntesseract 5.5.3\\ntesseract-lang 4.1.0\\ntinyproxy 1.11.3\\ntirith 0.4.2\\ntlrc 1.13.1\\ntmux 3.7c\\ntree 2.3.2\\ntree-sitter 0.27.0\\ntree-sitter-cli 0.27.0\\ntrivy 0.75.0\\nty 0.0.84\\ntypst 0.15.1\\nunibilium 2.1.4\\nunixodbc 2.3.14\\nutf8proc 2.12.0\\nuv 0.12.23\\nuvwasi 0.0.23\\nvale 3.24.0\\nvim 9.2.1150\\nwangle 2026.09.28.00\\nwasm-bindgen 0.2.129\\nwasm-pack 0.15.0\\nwasm-tools 1.261.0\\nwatchexec 2.7.4\\nwatchman 2026.09.28.00\\nwebp 1.6.0\\nwget 1.25.0_2\\nwxwidgets@3.2 3.2.11\\nx264 r3222\\nx265 4.3\\nxh 0.26.2\\nxorgproto 2026.1\\nxxhash 0.8.4\\nxz 5.8.4\\nyamllint 1.38.0\\nyq 4.54.1\\nyt-dlp 2026.8.19_2\\nzoxide 0.10.0\\nzsh-autosuggestions 0.7.1\\nzsh-syntax-highlighting 0.8.0\\nzstd 1.5.7_1\\naerospace 0.21.3-Beta\\naigw 0.3.1\\nalt-tab 11.8.0\\nawesun 16.6.0.32198\\nbaidunetdisk 8.8.8\\nbitwarden 2026.9.1\\nblender 5.2.2\\ncc-switch 3.20.4\\nchatglm 2.0.5\\nchatgpt 26.930.41038\\nclaude 2.19675.0,5706e5524dba58b23e105c31c358df8ab0a95852\\nclaude-code@latest 2.1.289\\ncodex 0.160.0\\ncuadriver 0.33.2\\ncursor 3.23.12,2d29876d567da1607532b23bbf2cd5ddbca496fe\\ndbeaver-community 26.2.2\\ndocker-desktop 4.93.0,240920\\ndoubaoime 1.0.1,1000103\\nespanso 2.4.1\\nexpressvpn 14.3.1.15429\\nfeishu 8.1.17,697cd1b3\\nfont-hack-nerd-font 3.5.1\\nfont-jetbrains-maple-mono 1.2304.79\\nfont-jetbrains-mono 2.304\\nfont-jetbrains-mono-nerd-font 3.5.1\\nfont-noto-sans-cjk-sc 2.004\\ngithub 3.6.6-8b85519e\\ngoogle-chrome 154.0.8037.98\\ngoogle-gemini 1.124.3.956\\nhammerspoon 1.1.1\\nhermes-desktop 0.21.2,088d292d364f\\nhomebrew-app 0.5.0\\niina 1.5.0\\niterm2 3.7.3\\njetbrains-toolbox 3.8.1,3.8.1.88030\\nkarabiner-elements 16.3.0\\nkimi 3.2.15\\nlibreoffice 26.8.0\\nlm-studio 0.4.25,1\\nlocalsend 1.18.2\\nmactools 2.0.0\\nmuse-code 1.4.2-R4684.1\\nnetnewswire 7.1.5\\nnotion 7.36.1\\nnotion-calendar 1.139.0\\nobsidian 1.13.7\\nollama-app 0.35.1\\norbstack 2.2.3,20963\\norca 1.4.220\\notty 1.5.4\\nparallels 27.0.2-58673\\npraat 7.0.02,7002\\nqianwen 2.3.1,2602272247\\nquarto 1.10.18\\nraycast 2.6.2.0\\nrectangle 2.0.2\\nsetapp 3.56.1,159,1789997229\\nskills-manager 1.40.3\\nsogouinput 625a\\nstats 3.0.20\\ntermius 10.1.3\\ntoolhive-studio 0.40.1\\ntrae-cn 2.3.62837\\ntypora 1.14.10\\nwechat 4.1.15.22,270102\\nwechatwork 5.0.11.99998\\nwindows-app 11.4.3\\nworkbuddy-cn 5.6.2.39298511-37a65c0b\\nxmind 26.05.01107-202609082317\\n\", \"stderr\": \"\"}, \"pins\": {\"argv\": [\"/opt/homebrew/bin/brew\", \"list\", \"--pinned\"], \"rc\": 0, \"stdout\": \"\", \"stderr\": \"\"}, \"delta_version\": {\"argv\": [\"/opt/homebrew/bin/delta\", \"--version\"], \"rc\": 0, \"stdout\": \"delta 0.20.1\\n\", \"stderr\": \"\"}, \"delta_native_cleanup\": {\"argv\": [\"/opt/homebrew/bin/brew\", \"cleanup\", \"--dry-run\", \"git-delta\"], \"rc\": 0, \"stdout\": \"\", \"stderr\": \"\"}}}\n",
+        "truncated": false
+      }
+    }
+  ],
+  "failure_interpretation": [
+    "The initial native brew update and process-only Git rewrite attempt failed. Both full receipts are retained.",
+    "The assumed /opt/homebrew/bin/curl path did not exist; later fixed-lock comparison used the available original Python runtime. The failed caller path is not advisory evidence.",
+    "brew link --dry-run with a Cellar path was not a supported formula selector. No tap or duplicate was installed in response.",
+    "Original Keg dry-run emitted AlreadyLinkedError because dry-run unlink preserved the existing link. The enclosing multi-command shell exit code zero does not prove that dry-run passed.",
+    "Only the later real original-Keg rollback and restoration record qualifies rollback."
+  ],
+  "acceptance_limits": [
+    "All 376 formulae and 69 casks were preserved; only the git-delta installed version changed. Native normal and greedy outdated inventories were empty after refreshed metadata; no Homebrew pins.",
+    "Original global npm outdated returned an empty object in the retained final owner inventory; this is not all-project dependency acceptance.",
+    "Both fixed publisher Cargo.lock files contain the same 276 registry dependency identities. No new advisory pairs; 17 existing advisory pairs remain. Installed bottle vulnerability reachability and complete transitive security are unproved.",
+    "UV latest stable release checks, unmanaged software, App Store and IDE-managed components, all-project dependencies and affected private professional workflows remain unproved.",
+    "No Skills sources, selections, credentials, user sessions, application foreground or project pins were changed by this batch.",
+    "The overall Skills/MCP capability goal remains active and incomplete."
+  ],
+  "retention": {
+    "owner": "Existing source provenance and this thread",
+    "consumer": "Maintenance acceptance, forward publication and current closeout verification",
+    "exit_condition": "Retain complete original evidence including failed attempts; disposable old kegs/cache aliases have already been removed through native scoped cleanup."
+  }
+}
