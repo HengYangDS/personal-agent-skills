@@ -19,6 +19,8 @@ Current user and project authority govern. Keep approved intent, implementation,
 
 Library presence, preset membership, deployment, compatibility discovery, full reading, useful outcome, natural triggering and running-UI acceptance are separate claims. Parsers, fixtures and metadata prove only tested boundaries; source parity or equal output does not prove advantage. Package identity is not runtime identity. Old paths, version labels and empty registries cannot establish ownership or failure.
 
+Use the existing [evaluation rules and primary/backup decisions](provenance/agents-installed-2026-09-30.md#evaluation-rules-and-primarybackup-decisions) when comparing capabilities or management tools. Declare the task, exposed scope, hard requirements, acceptable limitations and evidence before testing. Apply the same requirements to the incumbent and candidates; distinguish observed failures from unknowns and caller defects. Repair missing complete content without a superiority gate, and do not treat a chosen backup as ready failover. Prefer useful outcomes and lower total operating burden to feature counts or arbitrary weighted scores; reopen only for a material change relevant to the decision.
+
 ## Select complete sources
 
 Search exact and similar names across installed catalogs, `skills find`, Hermes registries, native marketplaces and primary publishers. Bounded results do not prove absence; matching names do not prove ancestry or fit. Compare full immutable bytes, chronology, references, license/notices, dependencies, helper effects and host contracts.
