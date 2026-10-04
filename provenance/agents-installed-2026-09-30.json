@@ -17577,7 +17577,7 @@
     "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1715-hourly-agent-retrospective/native-hourly-shared-rule-exact-byte-acceptance.json",
     "preserved_existing_source_andalias_inodes_modes_owners": true,
     "runtime_behavior": "Use existing task context and ledger; no scheduler/cron/automation/background services/periodic notifications",
-    "other_Agent_native_loading": "Unproved; resolve actual reader before projection, preserve specific instructions",
+    "other_Agent_native_loading": "Default Hermes SOUL and Qwen native global readers now qualify complete source loading; other native contexts/profiles and running-session hourly behavior remain unproved. OMP already exposes a native Codex global context provider; inspect before adding aliases.",
     "running_sessions_loaded": "Unproved; no restart or force-refresh"
   },
   "evaluation_rules_andprimary_backup_decisions_2026_10_04": {
@@ -17640,6 +17640,93 @@
     "live_user_session_or_all_profiles_loaded": false,
     "scheduler_service_or_session_restart": false,
     "other_native_consumers": "Unproved; use their original global instruction entrypoints, not arbitrary aliases.",
+    "whole_goal_complete": false
+  },
+  "original_Qwen_hourly_rule_native_loading_2026_10_04": {
+    "at_utc": "2026-10-04T11:05:59.198630+00:00",
+    "original_consumer": "Qwen Code 0.24.7",
+    "native_global_target": "~/.qwen/AGENTS.md",
+    "literal_relative_target": "../.codex/AGENTS.md",
+    "shared_rule_owner": "~/.codex/AGENTS.md",
+    "full_shared_source_bytes": 12998,
+    "alias_inode": 3205884420,
+    "alias_mode": "0755",
+    "alias_owner": "501:20",
+    "original_native_default_filenames": [
+      "QWEN.md",
+      "AGENTS.md"
+    ],
+    "complete_native_global_reader": true,
+    "original_five_fixture_phases": true,
+    "trusted_fixture_andcurrent_live_six_phases": [
+      {
+        "phase": "trusted-before",
+        "completeGlobalLoaded": false,
+        "independentProjectLoaded": true,
+        "folderTrust": true,
+        "explicitOnly": false,
+        "nativeFileCount": 1
+      },
+      {
+        "phase": "trusted-candidate",
+        "completeGlobalLoaded": true,
+        "independentProjectLoaded": true,
+        "folderTrust": true,
+        "explicitOnly": false,
+        "nativeFileCount": 2
+      },
+      {
+        "phase": "explicit-project-only",
+        "completeGlobalLoaded": false,
+        "independentProjectLoaded": true,
+        "folderTrust": true,
+        "explicitOnly": true,
+        "nativeFileCount": 1
+      },
+      {
+        "phase": "trusted-withdrawn",
+        "completeGlobalLoaded": false,
+        "independentProjectLoaded": true,
+        "folderTrust": true,
+        "explicitOnly": false,
+        "nativeFileCount": 1
+      },
+      {
+        "phase": "trusted-restored",
+        "completeGlobalLoaded": true,
+        "independentProjectLoaded": true,
+        "folderTrust": true,
+        "explicitOnly": false,
+        "nativeFileCount": 2
+      },
+      {
+        "phase": "current-live-global-untrusted-project",
+        "completeGlobalLoaded": true,
+        "independentProjectLoaded": false,
+        "folderTrust": false,
+        "explicitOnly": false,
+        "nativeFileCount": 1
+      }
+    ],
+    "trusted_fixture_project_preserved": true,
+    "actual_live_reader_folderTrust": false,
+    "source_andalias_inodes_modes_owners_preserved": true,
+    "native_manager_rows_preserved": 151,
+    "managed_links_preserved": 718,
+    "complete_library_package_files_preserved": 2147,
+    "complete_maintained_package_files_preserved": 876,
+    "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1840-native-global-context/complete-public-fixture/outputs/native-Qwen-trusted-and-live-acceptance.json",
+    "cleanup": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1840-native-global-context/native-Qwen-exact-housekeeping-acceptance.json",
+    "unproved": [
+      "Actual user trusted-project context",
+      "Running user-session adoption",
+      "Hourly model behavior",
+      "Other profiles"
+    ],
+    "model_turns": 0,
+    "user_session_reload": false,
+    "private_config_orcredential_write": false,
+    "scheduler_orvendor_patch": false,
     "whole_goal_complete": false
   }
 }
