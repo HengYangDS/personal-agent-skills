@@ -1,0 +1,383 @@
+{
+  "schema": "kernel-current-native-retirement-1",
+  "scope": "Fresh independent GitHub, GitLab and exact known local Kernel retirement state; preserves protected recovery and all foreign/native work.",
+  "source_head_before": "63767f904fae410fe8642ecec0b7338e2ef010bb",
+  "observed_native_state": {
+    "observed_at_utc": "2026-10-04T23:13:02.680237+00:00",
+    "GitLab": {
+      "native_original_host": "http://192.168.64.101:18086",
+      "project": {
+        "id": 469,
+        "path_with_namespace": "dig/research/agent-systems/agentic-skill-kernel",
+        "archived": true,
+        "default_branch": "main",
+        "web_url": "http://192.168.64.101:18086/dig/research/agent-systems/agentic-skill-kernel"
+      },
+      "complete_branches": [
+        {
+          "name": "main",
+          "sha": "eec9a4c873c7230ac97d87209ad34ccd62e9ddba",
+          "protected": true
+        }
+      ],
+      "branch_page_counts": [
+        1
+      ],
+      "open_merge_request_count": 0,
+      "MR_pages": [
+        0
+      ],
+      "schedule_page_counts": [
+        0
+      ],
+      "schedules": [],
+      "all_nonterminal_pipeline_statuses": {
+        "created": {
+          "all_pages": [
+            0
+          ],
+          "count": 0,
+          "pipelines": []
+        },
+        "waiting_for_resource": {
+          "all_pages": [
+            0
+          ],
+          "count": 0,
+          "pipelines": []
+        },
+        "preparing": {
+          "all_pages": [
+            0
+          ],
+          "count": 0,
+          "pipelines": []
+        },
+        "pending": {
+          "all_pages": [
+            0
+          ],
+          "count": 0,
+          "pipelines": []
+        },
+        "running": {
+          "all_pages": [
+            0
+          ],
+          "count": 0,
+          "pipelines": []
+        },
+        "scheduled": {
+          "all_pages": [
+            0
+          ],
+          "count": 0,
+          "pipelines": []
+        }
+      }
+    },
+    "GitHub": {
+      "repository": "HengYangDS/agentic-skill-kernel",
+      "archived": true,
+      "default_branch": "main",
+      "complete_branches": [
+        {
+          "name": "main",
+          "sha": "db2537d179792d1bfab155d451c30a847584d93a"
+        }
+      ],
+      "branch_page_counts": [
+        1
+      ],
+      "open_pull_request_count": 0,
+      "PR_pages": [
+        0
+      ],
+      "nonterminal_Actions_total_counts": {
+        "in_progress": 0,
+        "queued": 0,
+        "pending": 0,
+        "requested": 0,
+        "waiting": 0
+      }
+    },
+    "exact_known_local_absence": {
+      "/Users/yheng/projects/agentic-skill-kernel": true,
+      "/Users/yheng/projects/agentic-skill-kernel-candidate-dev": true,
+      "/Users/yheng/projects/agentic-skill-kernel-worktrees": true,
+      "/Users/yheng/projects/agentic-skill-kernel-records/recovery/20260926T210812Z-retirement/retired-source": true
+    },
+    "recovery_metadata_only": {
+      "path": "/Users/yheng/projects/agentic-skill-kernel-records/recovery/20260926T210812Z-retirement",
+      "present": true,
+      "no_contents_read_copied_or_hashed": true
+    },
+    "native_records": [
+      {
+        "argv": [
+          "/opt/homebrew/bin/glab",
+          "api",
+          "projects/469"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 5540,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/glab",
+          "api",
+          "projects/469/repository/branches?per_page=100&page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 1181,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/glab",
+          "api",
+          "projects/469/merge_requests?state=opened&per_page=100&page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 2,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/glab",
+          "api",
+          "projects/469/pipeline_schedules?per_page=100&page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 2,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/glab",
+          "api",
+          "projects/469/pipelines?status=created&per_page=100&page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 2,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/glab",
+          "api",
+          "projects/469/pipelines?status=waiting_for_resource&per_page=100&page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 2,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/glab",
+          "api",
+          "projects/469/pipelines?status=preparing&per_page=100&page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 2,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/glab",
+          "api",
+          "projects/469/pipelines?status=pending&per_page=100&page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 2,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/glab",
+          "api",
+          "projects/469/pipelines?status=running&per_page=100&page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 2,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/glab",
+          "api",
+          "projects/469/pipelines?status=scheduled&per_page=100&page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 2,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/agentic-skill-kernel"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 6478,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/agentic-skill-kernel/branches?per_page=100&page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 213,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/agentic-skill-kernel/pulls?state=open&per_page=100&page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 2,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/agentic-skill-kernel/actions/runs?status=in_progress&per_page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 36,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/agentic-skill-kernel/actions/runs?status=queued&per_page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 36,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/agentic-skill-kernel/actions/runs?status=pending&per_page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 36,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/agentic-skill-kernel/actions/runs?status=requested&per_page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 36,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/agentic-skill-kernel/actions/runs?status=waiting&per_page=1"
+        ],
+        "rc": 0,
+        "stderr": "",
+        "response_bytes": 36,
+        "closed_stdin": true,
+        "caller_deadline_seconds": 15
+      }
+    ],
+    "mutation_or_delete": false,
+    "scope": "Current independent local/GitHub/GitLab Kernel retirement state only; private recovery and foreign work are preserved.",
+    "whole_goal_complete": false
+  },
+  "original_reader_full_output": {
+    "chunk_id": "f02517",
+    "wall_time_seconds": 0.000005584,
+    "exit_code": 0,
+    "original_token_count": 1458,
+    "output": "{\"observed_at_utc\": \"2026-10-04T23:13:02.680237+00:00\", \"GitLab\": {\"native_original_host\": \"http://192.168.64.101:18086\", \"project\": {\"id\": 469, \"path_with_namespace\": \"dig/research/agent-systems/agentic-skill-kernel\", \"archived\": true, \"default_branch\": \"main\", \"web_url\": \"http://192.168.64.101:18086/dig/research/agent-systems/agentic-skill-kernel\"}, \"complete_branches\": [{\"name\": \"main\", \"sha\": \"eec9a4c873c7230ac97d87209ad34ccd62e9ddba\", \"protected\": true}], \"branch_page_counts\": [1], \"open_merge_request_count\": 0, \"MR_pages\": [0], \"schedule_page_counts\": [0], \"schedules\": [], \"all_nonterminal_pipeline_statuses\": {\"created\": {\"all_pages\": [0], \"count\": 0, \"pipelines\": []}, \"waiting_for_resource\": {\"all_pages\": [0], \"count\": 0, \"pipelines\": []}, \"preparing\": {\"all_pages\": [0], \"count\": 0, \"pipelines\": []}, \"pending\": {\"all_pages\": [0], \"count\": 0, \"pipelines\": []}, \"running\": {\"all_pages\": [0], \"count\": 0, \"pipelines\": []}, \"scheduled\": {\"all_pages\": [0], \"count\": 0, \"pipelines\": []}}}, \"GitHub\": {\"repository\": \"HengYangDS/agentic-skill-kernel\", \"archived\": true, \"default_branch\": \"main\", \"complete_branches\": [{\"name\": \"main\", \"sha\": \"db2537d179792d1bfab155d451c30a847584d93a\"}], \"branch_page_counts\": [1], \"open_pull_request_count\": 0, \"PR_pages\": [0], \"nonterminal_Actions_total_counts\": {\"in_progress\": 0, \"queued\": 0, \"pending\": 0, \"requested\": 0, \"waiting\": 0}}, \"exact_known_local_absence\": {\"/Users/yheng/projects/agentic-skill-kernel\": true, \"/Users/yheng/projects/agentic-skill-kernel-candidate-dev\": true, \"/Users/yheng/projects/agentic-skill-kernel-worktrees\": true, \"/Users/yheng/projects/agentic-skill-kernel-records/recovery/20260926T210812Z-retirement/retired-source\": true}, \"recovery_metadata_only\": {\"path\": \"/Users/yheng/projects/agentic-skill-kernel-records/recovery/20260926T210812Z-retirement\", \"present\": true, \"no_contents_read_copied_or_hashed\": true}, \"native_records\": [{\"argv\": [\"/opt/homebrew/bin/glab\", \"api\", \"projects/469\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 5540, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/glab\", \"api\", \"projects/469/repository/branches?per_page=100&page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 1181, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/glab\", \"api\", \"projects/469/merge_requests?state=opened&per_page=100&page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 2, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/glab\", \"api\", \"projects/469/pipeline_schedules?per_page=100&page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 2, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/glab\", \"api\", \"projects/469/pipelines?status=created&per_page=100&page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 2, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/glab\", \"api\", \"projects/469/pipelines?status=waiting_for_resource&per_page=100&page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 2, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/glab\", \"api\", \"projects/469/pipelines?status=preparing&per_page=100&page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 2, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/glab\", \"api\", \"projects/469/pipelines?status=pending&per_page=100&page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 2, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/glab\", \"api\", \"projects/469/pipelines?status=running&per_page=100&page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 2, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/glab\", \"api\", \"projects/469/pipelines?status=scheduled&per_page=100&page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 2, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/gh\", \"api\", \"repos/HengYangDS/agentic-skill-kernel\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 6478, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/gh\", \"api\", \"repos/HengYangDS/agentic-skill-kernel/branches?per_page=100&page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 213, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/gh\", \"api\", \"repos/HengYangDS/agentic-skill-kernel/pulls?state=open&per_page=100&page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 2, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/gh\", \"api\", \"repos/HengYangDS/agentic-skill-kernel/actions/runs?status=in_progress&per_page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 36, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/gh\", \"api\", \"repos/HengYangDS/agentic-skill-kernel/actions/runs?status=queued&per_page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 36, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/gh\", \"api\", \"repos/HengYangDS/agentic-skill-kernel/actions/runs?status=pending&per_page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 36, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/gh\", \"api\", \"repos/HengYangDS/agentic-skill-kernel/actions/runs?status=requested&per_page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 36, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}, {\"argv\": [\"/opt/homebrew/bin/gh\", \"api\", \"repos/HengYangDS/agentic-skill-kernel/actions/runs?status=waiting&per_page=1\"], \"rc\": 0, \"stderr\": \"\", \"response_bytes\": 36, \"closed_stdin\": true, \"caller_deadline_seconds\": 15}], \"mutation_or_delete\": false, \"scope\": \"Current independent local/GitHub/GitLab Kernel retirement state only; private recovery and foreign work are preserved.\", \"whole_goal_complete\": false}\n"
+  },
+  "current_chat_artifacts": [],
+  "native_GitLab_initial_success": {
+    "chunk_id": "1ee943",
+    "wall_time_seconds": 0.99745625,
+    "exit_code": 0,
+    "original_token_count": 139,
+    "output": "\n--- Native configured-host API read ---\n{\"at_utc\": \"2026-10-04T23:12:25.099563+00:00\", \"argv\": [\"/opt/homebrew/bin/glab\", \"api\", \"projects/469\", \"--method\", \"GET\"], \"exact_existing_configured_host\": \"http://192.168.64.101:18086\", \"rc\": 0, \"stderr\": \"\", \"closed_stdin\": true, \"deadline_seconds\": 25, \"project\": {\"id\": 469, \"path_with_namespace\": \"dig/research/agent-systems/agentic-skill-kernel\", \"archived\": true, \"default_branch\": \"main\", \"web_url\": \"http://192.168.64.101:18086/dig/research/agent-systems/agentic-skill-kernel\", \"empty_repo\": false}}\n"
+  },
+  "caller_failures": [
+    {
+      "operation": "glab api graphql --hostname http://192.168.64.101:18086",
+      "result": "Original CLI rejected invalid hostname before network; guessed fullPath was never queried."
+    },
+    {
+      "operation": "glab api projects/469 --hostname 192.168.64.101:18086 --jq ...",
+      "result": "Unknown --jq flag; no request."
+    },
+    {
+      "operation": "glab api projects/469 --hostname 192.168.64.101:18086 --method GET",
+      "original": {
+        "chunk_id": "3b8bf9",
+        "wall_time_seconds": 0.000007042,
+        "exit_code": 0,
+        "original_token_count": 101,
+        "output": "{\"at_utc\": \"2026-10-04T23:11:42.436820+00:00\", \"argv\": [\"/opt/homebrew/bin/glab\", \"api\", \"projects/469\", \"--hostname\", \"192.168.64.101:18086\", \"--method\", \"GET\"], \"rc\": 1, \"stderr\": \"          \\n   ERROR  \\n          \\n  Error parsing --hostname: invalid hostname.                                                                         \\n\\n\", \"closed_stdin\": true, \"deadline_seconds\": 25, \"stdout\": \"\"}\n"
+      },
+      "result": "Invalid hostname selector; no auth failure inferred."
+    }
+  ],
+  "native_caller_correction": "Read current glab config metadata: exact selected host http://192.168.64.101:18086. Original process-only GITLAB_HOST supplies that existing configured route; original api succeeds without login, token output, config rewrite, protocol downgrade or service mutation.",
+  "accepted": "Both original repositories archived with only main. Full pagination confirms zero open PR/MR, zero active/nonterminal pipeline/run statuses and no GitLab schedules. Four exact known retired local roots absent; no current chat artifacts.",
+  "retention": {
+    "owner": "Original retirement task and existing private recovery",
+    "path": "/Users/yheng/projects/agentic-skill-kernel-records/recovery/20260926T210812Z-retirement",
+    "contents_not_read_copied_hashed_or_removed": true,
+    "reason": "Required full historic source/Git/store recovery, not disposable runtime residue."
+  },
+  "no_mutation_or_remote_delete": true,
+  "whole_goal_complete": false
+}

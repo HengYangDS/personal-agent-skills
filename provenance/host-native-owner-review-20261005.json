@@ -1,0 +1,642 @@
+{
+  "schema": "host-native-owner-review-1",
+  "scope": "Current exact original UV primary-tool stable metadata, Agent Reach fixed stable source, native dialog-free App Store and macOS update inventories, plus native source tracking reconciliation. No upgrades, project-pin or service changes.",
+  "observed_at_utc": "2026-10-04T23:06:42.962100+00:00",
+  "source_head_before": "63767f904fae410fe8642ecec0b7338e2ef010bb",
+  "prewrite": {
+    "observed_at_utc": "2026-10-04T23:14:58.145235+00:00",
+    "source_head": "63767f904fae410fe8642ecec0b7338e2ef010bb",
+    "owner": {
+      "path": "/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.md",
+      "bytes": 693830,
+      "mode": "0o644",
+      "sha256": "797d904802da96d46698d70c50109528bdf7847d0c63c3517472a618407b9aff",
+      "last_line": "Signed forward source commit `b34613249637cb09c6567acdc135129036057d8e` is published and its [publication receipt](host-stable-maintenance-20261005-publication.json) records actual GitHub `main`, all 2,232 original tree entries and both complete changed remote blobs matching the clean local tree, full SHA256 values and mode100644. Noninteractive SSH dry-run was refused; the same official HTTPS destination succeeded through original process-only `gh auth git-credential`, without reading keys, persisting a helper/remote rewrite or prompting. The source receipt and prior failed attempts are durable. This closes this maintenance evidence/publication batch only; the outstanding native consumer, professional MCP, ETHOS and non-Homebrew maintenance requirements remain required."
+    },
+    "write_preview": {
+      "existing_parent": "/Users/yheng/projects/personal-agent-skills/provenance",
+      "new_exact_files": [
+        "/Users/yheng/projects/personal-agent-skills/provenance/host-native-owner-review-20261005.json",
+        "/Users/yheng/projects/personal-agent-skills/provenance/kernel-current-native-retirement-20261005.json"
+      ],
+      "append_only_existing_inventory": true,
+      "preserve": "All source packages, complete prior evidence, project pins, native Manager/private state, active services and foreign work."
+    }
+  },
+  "uv_primary_tool_review": {
+    "observed_at_utc": "2026-10-04T23:06:42.962100+00:00",
+    "question": "Which original UV tool primary packages have a newer non-yanked stable publisher version, with current Python and explicit pins preserved?",
+    "tool_count": 19,
+    "tools": [
+      {
+        "name": "agent-reach",
+        "installed_version": "1.5.0",
+        "current_python_minor": "3.14",
+        "declared_specifier": null,
+        "immutable_source_url": "https://github.com/Panniantong/Agent-Reach/archive/f65526cbaaad3879473acc1ba6dbefd195caf2be.tar.gz",
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/agent-reach",
+        "status": "immutable non-PyPI binding preserved; release comparison requires publisher"
+      },
+      {
+        "name": "arize-phoenix",
+        "installed_version": "20.19.0",
+        "current_python_minor": "3.14",
+        "declared_specifier": "==20.19.0",
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/arize-phoenix",
+        "source_url": "https://pypi.org/pypi/arize-phoenix/json",
+        "http_status": 200,
+        "metadata_bytes": 1171135,
+        "metadata_sha256": "c48aa303c36e060df68a695c0f9a319dbe302ec90f8d067e16db3d3b172bb750",
+        "latest_non_yanked_stable": "20.19.0",
+        "latest_compatible_with_current_python": "20.19.0",
+        "latest_requires_python": [
+          "<3.15,>=3.11"
+        ],
+        "latest_release_upload": "2026-10-01T23:04:56.458176Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 579,
+        "project_urls": {
+          "Documentation": "https://arize.com/docs/phoenix/",
+          "Issues": "https://github.com/Arize-ai/phoenix/issues",
+          "Source": "https://github.com/Arize-ai/phoenix"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "bilibili-cli",
+        "installed_version": "0.6.2",
+        "current_python_minor": "3.14",
+        "declared_specifier": null,
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/bilibili-cli",
+        "source_url": "https://pypi.org/pypi/bilibili-cli/json",
+        "http_status": 200,
+        "metadata_bytes": 38147,
+        "metadata_sha256": "26288f8c09e117bd7ed37bbb52d52224b1e3662536c0c20b7bc991b474c48c12",
+        "latest_non_yanked_stable": "0.6.2",
+        "latest_compatible_with_current_python": "0.6.2",
+        "latest_requires_python": [
+          ">=3.10"
+        ],
+        "latest_release_upload": "2026-03-11T06:12:25.883705Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 10,
+        "project_urls": {
+          "Homepage": "https://github.com/jackwener/bilibili-cli",
+          "Issues": "https://github.com/jackwener/bilibili-cli/issues",
+          "Repository": "https://github.com/jackwener/bilibili-cli"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "browser-use",
+        "installed_version": "0.13.10",
+        "current_python_minor": "3.14",
+        "declared_specifier": null,
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/browser-use",
+        "source_url": "https://pypi.org/pypi/browser-use/json",
+        "http_status": 200,
+        "metadata_bytes": 236532,
+        "metadata_sha256": "26e02d6dc5cdbac8761f5edde6082de8f9d8a23884ebfe34df6216a9192c12bd",
+        "latest_non_yanked_stable": "0.13.10",
+        "latest_compatible_with_current_python": "0.13.10",
+        "latest_requires_python": [
+          "<4.0,>=3.11"
+        ],
+        "latest_release_upload": "2026-09-04T04:07:07.220033Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 130,
+        "project_urls": {
+          "Documentation": "https://docs.browser-use.com",
+          "Homepage": "https://browser-use.com",
+          "Privacy Policy": "https://browser-use.com/privacy/",
+          "Repository": "https://github.com/browser-use/browser-use",
+          "Telemetry": "https://docs.browser-use.com/development/monitoring/telemetry",
+          "Terms of Service": "https://browser-use.com/legal/terms-of-service"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "cisco-ai-skill-scanner",
+        "installed_version": "2.2.0",
+        "current_python_minor": "3.12",
+        "declared_specifier": "==2.2.0",
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/cisco-ai-skill-scanner",
+        "source_url": "https://pypi.org/pypi/cisco-ai-skill-scanner/json",
+        "http_status": 200,
+        "metadata_bytes": 73262,
+        "metadata_sha256": "31e295aa89930936923f7bf4a40ec1c739b0c5cc4cc6a616af3eb241013e28df",
+        "latest_non_yanked_stable": "2.2.0",
+        "latest_compatible_with_current_python": "2.2.0",
+        "latest_requires_python": [
+          "<3.15,>=3.11"
+        ],
+        "latest_release_upload": "2026-10-02T22:59:46.873419Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 20,
+        "project_urls": {
+          "Changelog": "https://github.com/cisco-ai-defense/skill-scanner/releases",
+          "Documentation": "https://github.com/cisco-ai-defense/skill-scanner#readme",
+          "Homepage": "https://github.com/cisco-ai-defense/skill-scanner",
+          "Issues": "https://github.com/cisco-ai-defense/skill-scanner/issues",
+          "Repository": "https://github.com/cisco-ai-defense/skill-scanner"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "cli-anything-hub",
+        "installed_version": "0.4.1",
+        "current_python_minor": "3.12",
+        "declared_specifier": "==0.4.1",
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/cli-anything-hub",
+        "source_url": "https://pypi.org/pypi/cli-anything-hub/json",
+        "http_status": 200,
+        "metadata_bytes": 20163,
+        "metadata_sha256": "93781516414bde906fae1a69614e0e76b6183a829f4464f495784c6157c92bd4",
+        "latest_non_yanked_stable": "0.4.1",
+        "latest_compatible_with_current_python": "0.4.1",
+        "latest_requires_python": [
+          ">=3.10"
+        ],
+        "latest_release_upload": "2026-07-09T12:04:31.089650Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 8,
+        "project_urls": {
+          "Bug Tracker": "https://github.com/HKUDS/CLI-Anything/issues",
+          "Catalog": "https://reeceyang.sgp1.cdn.digitaloceanspaces.com/SKILL.md",
+          "Homepage": "https://clianything.cc",
+          "Repository": "https://github.com/HKUDS/CLI-Anything"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "diff-cover",
+        "installed_version": "10.6.0",
+        "current_python_minor": "3.14",
+        "declared_specifier": null,
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/diff-cover",
+        "source_url": "https://pypi.org/pypi/diff-cover/json",
+        "http_status": 200,
+        "metadata_bytes": 222265,
+        "metadata_sha256": "eb05a89be7cbe50909b01cb9fa4f405590cd4de8aec3f0f1323e8e1af3eef54d",
+        "latest_non_yanked_stable": "10.6.0",
+        "latest_compatible_with_current_python": "10.6.0",
+        "latest_requires_python": [
+          ">=3.10"
+        ],
+        "latest_release_upload": "2026-09-22T00:43:00.885282Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 156,
+        "project_urls": {
+          "Homepage": "https://github.com/Bachmann1234/diff-cover",
+          "Repository": "https://github.com/Bachmann1234/diff-cover"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "files-to-prompt",
+        "installed_version": "0.6",
+        "current_python_minor": "3.14",
+        "declared_specifier": null,
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/files-to-prompt",
+        "source_url": "https://pypi.org/pypi/files-to-prompt/json",
+        "http_status": 200,
+        "metadata_bytes": 20709,
+        "metadata_sha256": "3598afd07371dcf494feb8adbae6b9ea0329d554c40e72043ed481be8c1998ba",
+        "latest_non_yanked_stable": "0.6",
+        "latest_compatible_with_current_python": "0.6",
+        "latest_requires_python": [
+          ">=3.8"
+        ],
+        "latest_release_upload": "2025-02-19T05:58:28.200065Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 7,
+        "project_urls": {
+          "CI": "https://github.com/simonw/files-to-prompt/actions",
+          "Changelog": "https://github.com/simonw/files-to-prompt/releases",
+          "Homepage": "https://github.com/simonw/files-to-prompt",
+          "Issues": "https://github.com/simonw/files-to-prompt/issues"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "hindsight-embed",
+        "installed_version": "0.10.2",
+        "current_python_minor": "3.13",
+        "declared_specifier": "==0.10.2",
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/hindsight-embed",
+        "source_url": "https://pypi.org/pypi/hindsight-embed/json",
+        "http_status": 200,
+        "metadata_bytes": 97400,
+        "metadata_sha256": "fae64546fbfcd71e63cfd300197151ffc1069a7adf189b3a869b610a967a740e",
+        "latest_non_yanked_stable": "0.10.2",
+        "latest_compatible_with_current_python": "0.10.2",
+        "latest_requires_python": [
+          ">=3.11"
+        ],
+        "latest_release_upload": "2026-09-29T09:42:48.986544Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 54,
+        "project_urls": null,
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "inspect-ai",
+        "installed_version": "0.3.276",
+        "current_python_minor": "3.14",
+        "declared_specifier": "==0.3.276",
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/inspect-ai",
+        "source_url": "https://pypi.org/pypi/inspect-ai/json",
+        "http_status": 200,
+        "metadata_bytes": 404801,
+        "metadata_sha256": "524b5e061f46f85b83ce5b058ade3d24e066deba46ece27502700daedfcdb613",
+        "latest_non_yanked_stable": "0.3.276",
+        "latest_compatible_with_current_python": "0.3.276",
+        "latest_requires_python": [
+          ">=3.10"
+        ],
+        "latest_release_upload": "2026-10-02T15:01:27.093566Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 251,
+        "project_urls": {
+          "Documentation": "https://inspect.aisi.org.uk/",
+          "Issue Tracker": "https://github.com/UKGovernmentBEIS/inspect_ai/issues",
+          "Source Code": "https://github.com/UKGovernmentBEIS/inspect_ai"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "laya-apple",
+        "installed_version": "1.6.3",
+        "current_python_minor": "3.13",
+        "declared_specifier": "==1.6.3",
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/laya-apple",
+        "source_url": "https://pypi.org/pypi/laya-apple/json",
+        "http_status": 200,
+        "metadata_bytes": 48539,
+        "metadata_sha256": "19990165541943239211ec0f318e6ced60c0d9549d52656ce58f3cfca00f05e5",
+        "latest_non_yanked_stable": "1.6.3",
+        "latest_compatible_with_current_python": "1.6.3",
+        "latest_requires_python": [
+          "<3.14,>=3.11"
+        ],
+        "latest_release_upload": "2026-10-03T10:22:52.509987Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 11,
+        "project_urls": {
+          "Changelog": "https://github.com/tc3oliver/laya-apple/blob/main/CHANGELOG.md",
+          "Documentation": "https://github.com/tc3oliver/laya-apple/blob/main/docs/guide.md",
+          "Homepage": "https://github.com/tc3oliver/laya-apple",
+          "Issues": "https://github.com/tc3oliver/laya-apple/issues",
+          "Repository": "https://github.com/tc3oliver/laya-apple",
+          "Upstream": "https://github.com/NandhaKishorM/laya"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "markitdown",
+        "installed_version": "0.1.8",
+        "current_python_minor": "3.14",
+        "declared_specifier": null,
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/markitdown",
+        "source_url": "https://pypi.org/pypi/markitdown/json",
+        "http_status": 200,
+        "metadata_bytes": 47004,
+        "metadata_sha256": "76d791c51243b2d361c097a7098a1202122c4d08cf0f03b2ba8d9bfb58842e10",
+        "latest_non_yanked_stable": "0.1.8",
+        "latest_compatible_with_current_python": "0.1.8",
+        "latest_requires_python": [
+          "<3.15,>=3.10"
+        ],
+        "latest_release_upload": "2026-09-21T21:14:36.886642Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 11,
+        "project_urls": {
+          "Documentation": "https://github.com/microsoft/markitdown#readme",
+          "Issues": "https://github.com/microsoft/markitdown/issues",
+          "Source": "https://github.com/microsoft/markitdown"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "openevolve",
+        "installed_version": "0.4.0",
+        "current_python_minor": "3.14",
+        "declared_specifier": "==0.4.0",
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/openevolve",
+        "source_url": "https://pypi.org/pypi/openevolve/json",
+        "http_status": 200,
+        "metadata_bytes": 122055,
+        "metadata_sha256": "a362491ba74c40c97dd42ff218f9e4cbd763ae9458cef58267d24f98ad485e41",
+        "latest_non_yanked_stable": "0.4.0",
+        "latest_compatible_with_current_python": "0.4.0",
+        "latest_requires_python": [
+          ">=3.10"
+        ],
+        "latest_release_upload": "2026-09-28T03:30:01.991184Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 55,
+        "project_urls": null,
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "rdt-cli",
+        "installed_version": "0.4.1",
+        "current_python_minor": "3.14",
+        "declared_specifier": null,
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/rdt-cli",
+        "source_url": "https://pypi.org/pypi/rdt-cli/json",
+        "http_status": 200,
+        "metadata_bytes": 27626,
+        "metadata_sha256": "98e040dad80256d383a2b99e746842cc27f17b9eebc5e9aa9180605825262674",
+        "latest_non_yanked_stable": "0.4.1",
+        "latest_compatible_with_current_python": "0.4.1",
+        "latest_requires_python": [
+          ">=3.10"
+        ],
+        "latest_release_upload": "2026-03-15T08:43:38.779662Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 5,
+        "project_urls": {
+          "Homepage": "https://github.com/jackwener/rdt-cli",
+          "Issues": "https://github.com/jackwener/rdt-cli/issues",
+          "Repository": "https://github.com/jackwener/rdt-cli"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "repowise",
+        "installed_version": "0.55.0",
+        "current_python_minor": "3.12",
+        "declared_specifier": "==0.55.0",
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/repowise",
+        "source_url": "https://pypi.org/pypi/repowise/json",
+        "http_status": 200,
+        "metadata_bytes": 195362,
+        "metadata_sha256": "7277b3fdc9f4c20e4c6906426959a2de5839aa714e9898368621ef8d4367d97a",
+        "latest_non_yanked_stable": "0.55.0",
+        "latest_compatible_with_current_python": "0.55.0",
+        "latest_requires_python": [
+          ">=3.11"
+        ],
+        "latest_release_upload": "2026-10-04T04:40:53.394196Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 83,
+        "project_urls": {
+          "Documentation": "https://github.com/repowise-dev/repowise/blob/main/docs/start/USER_GUIDE.md",
+          "Homepage": "https://github.com/repowise-dev/repowise",
+          "Issues": "https://github.com/repowise-dev/repowise/issues",
+          "Repository": "https://github.com/repowise-dev/repowise"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "semantica",
+        "installed_version": "0.7.0",
+        "current_python_minor": "3.13",
+        "declared_specifier": "==0.7.0",
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/semantica",
+        "source_url": "https://pypi.org/pypi/semantica/json",
+        "http_status": 200,
+        "metadata_bytes": 132797,
+        "metadata_sha256": "040fd5a1ca9ccf912d631611061c36114b0f337747c8349d66e8951f10b712c0",
+        "latest_non_yanked_stable": "0.7.0",
+        "latest_compatible_with_current_python": "0.7.0",
+        "latest_requires_python": [
+          "<3.14,>=3.10"
+        ],
+        "latest_release_upload": "2026-09-22T11:17:41.932751Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 23,
+        "project_urls": {
+          "Bug Tracker": "https://github.com/semantica-agi/semantica/issues",
+          "Changelog": "https://github.com/semantica-agi/semantica/blob/main/CHANGELOG.md",
+          "Discord": "https://discord.gg/sV34vps5hH",
+          "Documentation": "https://docs.getsemantica.ai",
+          "Homepage": "https://getsemantica.ai",
+          "Repository": "https://github.com/semantica-agi/semantica"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "serena-agent",
+        "installed_version": "1.7.0",
+        "current_python_minor": "3.13",
+        "declared_specifier": null,
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/serena-agent",
+        "source_url": "https://pypi.org/pypi/serena-agent/json",
+        "http_status": 200,
+        "metadata_bytes": 42911,
+        "metadata_sha256": "1b47c4446572f768b3ff17ce46b51df959f4c580092398e46aec9540e50f93a6",
+        "latest_non_yanked_stable": "1.7.0",
+        "latest_compatible_with_current_python": "1.7.0",
+        "latest_requires_python": [
+          "<3.15,>=3.11"
+        ],
+        "latest_release_upload": "2026-08-09T18:38:39.702276Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 15,
+        "project_urls": {
+          "Homepage": "https://github.com/oraios/serena"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "sqlmesh",
+        "installed_version": "0.236.2",
+        "current_python_minor": "3.14",
+        "declared_specifier": null,
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/sqlmesh",
+        "source_url": "https://pypi.org/pypi/sqlmesh/json",
+        "http_status": 200,
+        "metadata_bytes": 2616169,
+        "metadata_sha256": "b3b42081ed4aaf5d718d8deb5e225677cecae258ee1047fdf0b121b99412127d",
+        "latest_non_yanked_stable": "0.236.2",
+        "latest_compatible_with_current_python": "0.236.2",
+        "latest_requires_python": [
+          ">=3.9"
+        ],
+        "latest_release_upload": "2026-09-08T20:50:56.433281Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 528,
+        "project_urls": {
+          "Documentation": "https://sqlmesh.readthedocs.io/en/stable/",
+          "Homepage": "https://sqlmesh.com/",
+          "Issues": "https://github.com/SQLMesh/sqlmesh/issues",
+          "Repository": "https://github.com/SQLMesh/sqlmesh"
+        },
+        "status": "checked exact official registry metadata"
+      },
+      {
+        "name": "twitter-cli",
+        "installed_version": "0.8.5",
+        "current_python_minor": "3.14",
+        "declared_specifier": null,
+        "immutable_source_url": null,
+        "installation_owner": "original UV tool",
+        "root": "/Users/yheng/Library/Application Support/uv/tools/twitter-cli",
+        "source_url": "https://pypi.org/pypi/twitter-cli/json",
+        "http_status": 200,
+        "metadata_bytes": 70483,
+        "metadata_sha256": "314e40f899dfcb13025b1c4a820171ffde210d057e4e6ebaad3610ca4e3b47d4",
+        "latest_non_yanked_stable": "0.8.5",
+        "latest_compatible_with_current_python": "0.8.5",
+        "latest_requires_python": [
+          ">=3.10"
+        ],
+        "latest_release_upload": "2026-03-17T10:05:38.833203Z",
+        "has_newer_stable": false,
+        "has_newer_compatible_stable": false,
+        "release_count": 29,
+        "project_urls": {
+          "Homepage": "https://github.com/jackwener/twitter-cli",
+          "Issues": "https://github.com/jackwener/twitter-cli/issues",
+          "Repository": "https://github.com/jackwener/twitter-cli"
+        },
+        "status": "checked exact official registry metadata"
+      }
+    ],
+    "unproved": "Transitive upgrades, real workload candidate benefit, active-service cutover and rollback; this metadata-only review changes no environment or pin."
+  },
+  "original_uv_metadata_reader": {
+    "chunk_id": "298a6e",
+    "wall_time_seconds": 0.000007834,
+    "exit_code": 0,
+    "original_token_count": 4693,
+    "output": "{\"observed_at_utc\": \"2026-10-04T23:06:42.962100+00:00\", \"question\": \"Which original UV tool primary packages have a newer non-yanked stable publisher version, with current Python and explicit pins preserved?\", \"tool_count\": 19, \"tools\": [{\"name\": \"agent-reach\", \"installed_version\": \"1.5.0\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": \"https://github.com/Panniantong/Agent-Reach/archive/f65526cbaaad3879473acc1ba6dbefd195caf2be.tar.gz\", \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/agent-reach\", \"status\": \"immutable non-PyPI binding preserved; release comparison requires publisher\"}, {\"name\": \"arize-phoenix\", \"installed_version\": \"20.19.0\", \"current_python_minor\": \"3.14\", \"declared_specifier\": \"==20.19.0\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/arize-phoenix\", \"source_url\": \"https://pypi.org/pypi/arize-phoenix/json\", \"http_status\": 200, \"metadata_bytes\": 1171135, \"metadata_sha256\": \"c48aa303c36e060df68a695c0f9a319dbe302ec90f8d067e16db3d3b172bb750\", \"latest_non_yanked_stable\": \"20.19.0\", \"latest_compatible_with_current_python\": \"20.19.0\", \"latest_requires_python\": [\"<3.15,>=3.11\"], \"latest_release_upload\": \"2026-10-01T23:04:56.458176Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 579, \"project_urls\": {\"Documentation\": \"https://arize.com/docs/phoenix/\", \"Issues\": \"https://github.com/Arize-ai/phoenix/issues\", \"Source\": \"https://github.com/Arize-ai/phoenix\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"bilibili-cli\", \"installed_version\": \"0.6.2\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/bilibili-cli\", \"source_url\": \"https://pypi.org/pypi/bilibili-cli/json\", \"http_status\": 200, \"metadata_bytes\": 38147, \"metadata_sha256\": \"26288f8c09e117bd7ed37bbb52d52224b1e3662536c0c20b7bc991b474c48c12\", \"latest_non_yanked_stable\": \"0.6.2\", \"latest_compatible_with_current_python\": \"0.6.2\", \"latest_requires_python\": [\">=3.10\"], \"latest_release_upload\": \"2026-03-11T06:12:25.883705Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 10, \"project_urls\": {\"Homepage\": \"https://github.com/jackwener/bilibili-cli\", \"Issues\": \"https://github.com/jackwener/bilibili-cli/issues\", \"Repository\": \"https://github.com/jackwener/bilibili-cli\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"browser-use\", \"installed_version\": \"0.13.10\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/browser-use\", \"source_url\": \"https://pypi.org/pypi/browser-use/json\", \"http_status\": 200, \"metadata_bytes\": 236532, \"metadata_sha256\": \"26e02d6dc5cdbac8761f5edde6082de8f9d8a23884ebfe34df6216a9192c12bd\", \"latest_non_yanked_stable\": \"0.13.10\", \"latest_compatible_with_current_python\": \"0.13.10\", \"latest_requires_python\": [\"<4.0,>=3.11\"], \"latest_release_upload\": \"2026-09-04T04:07:07.220033Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 130, \"project_urls\": {\"Documentation\": \"https://docs.browser-use.com\", \"Homepage\": \"https://browser-use.com\", \"Privacy Policy\": \"https://browser-use.com/privacy/\", \"Repository\": \"https://github.com/browser-use/browser-use\", \"Telemetry\": \"https://docs.browser-use.com/development/monitoring/telemetry\", \"Terms of Service\": \"https://browser-use.com/legal/terms-of-service\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"cisco-ai-skill-scanner\", \"installed_version\": \"2.2.0\", \"current_python_minor\": \"3.12\", \"declared_specifier\": \"==2.2.0\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/cisco-ai-skill-scanner\", \"source_url\": \"https://pypi.org/pypi/cisco-ai-skill-scanner/json\", \"http_status\": 200, \"metadata_bytes\": 73262, \"metadata_sha256\": \"31e295aa89930936923f7bf4a40ec1c739b0c5cc4cc6a616af3eb241013e28df\", \"latest_non_yanked_stable\": \"2.2.0\", \"latest_compatible_with_current_python\": \"2.2.0\", \"latest_requires_python\": [\"<3.15,>=3.11\"], \"latest_release_upload\": \"2026-10-02T22:59:46.873419Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 20, \"project_urls\": {\"Changelog\": \"https://github.com/cisco-ai-defense/skill-scanner/releases\", \"Documentation\": \"https://github.com/cisco-ai-defense/skill-scanner#readme\", \"Homepage\": \"https://github.com/cisco-ai-defense/skill-scanner\", \"Issues\": \"https://github.com/cisco-ai-defense/skill-scanner/issues\", \"Repository\": \"https://github.com/cisco-ai-defense/skill-scanner\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"cli-anything-hub\", \"installed_version\": \"0.4.1\", \"current_python_minor\": \"3.12\", \"declared_specifier\": \"==0.4.1\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/cli-anything-hub\", \"source_url\": \"https://pypi.org/pypi/cli-anything-hub/json\", \"http_status\": 200, \"metadata_bytes\": 20163, \"metadata_sha256\": \"93781516414bde906fae1a69614e0e76b6183a829f4464f495784c6157c92bd4\", \"latest_non_yanked_stable\": \"0.4.1\", \"latest_compatible_with_current_python\": \"0.4.1\", \"latest_requires_python\": [\">=3.10\"], \"latest_release_upload\": \"2026-07-09T12:04:31.089650Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 8, \"project_urls\": {\"Bug Tracker\": \"https://github.com/HKUDS/CLI-Anything/issues\", \"Catalog\": \"https://reeceyang.sgp1.cdn.digitaloceanspaces.com/SKILL.md\", \"Homepage\": \"https://clianything.cc\", \"Repository\": \"https://github.com/HKUDS/CLI-Anything\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"diff-cover\", \"installed_version\": \"10.6.0\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/diff-cover\", \"source_url\": \"https://pypi.org/pypi/diff-cover/json\", \"http_status\": 200, \"metadata_bytes\": 222265, \"metadata_sha256\": \"eb05a89be7cbe50909b01cb9fa4f405590cd4de8aec3f0f1323e8e1af3eef54d\", \"latest_non_yanked_stable\": \"10.6.0\", \"latest_compatible_with_current_python\": \"10.6.0\", \"latest_requires_python\": [\">=3.10\"], \"latest_release_upload\": \"2026-09-22T00:43:00.885282Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 156, \"project_urls\": {\"Homepage\": \"https://github.com/Bachmann1234/diff-cover\", \"Repository\": \"https://github.com/Bachmann1234/diff-cover\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"files-to-prompt\", \"installed_version\": \"0.6\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/files-to-prompt\", \"source_url\": \"https://pypi.org/pypi/files-to-prompt/json\", \"http_status\": 200, \"metadata_bytes\": 20709, \"metadata_sha256\": \"3598afd07371dcf494feb8adbae6b9ea0329d554c40e72043ed481be8c1998ba\", \"latest_non_yanked_stable\": \"0.6\", \"latest_compatible_with_current_python\": \"0.6\", \"latest_requires_python\": [\">=3.8\"], \"latest_release_upload\": \"2025-02-19T05:58:28.200065Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 7, \"project_urls\": {\"CI\": \"https://github.com/simonw/files-to-prompt/actions\", \"Changelog\": \"https://github.com/simonw/files-to-prompt/releases\", \"Homepage\": \"https://github.com/simonw/files-to-prompt\", \"Issues\": \"https://github.com/simonw/files-to-prompt/issues\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"hindsight-embed\", \"installed_version\": \"0.10.2\", \"current_python_minor\": \"3.13\", \"declared_specifier\": \"==0.10.2\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/hindsight-embed\", \"source_url\": \"https://pypi.org/pypi/hindsight-embed/json\", \"http_status\": 200, \"metadata_bytes\": 97400, \"metadata_sha256\": \"fae64546fbfcd71e63cfd300197151ffc1069a7adf189b3a869b610a967a740e\", \"latest_non_yanked_stable\": \"0.10.2\", \"latest_compatible_with_current_python\": \"0.10.2\", \"latest_requires_python\": [\">=3.11\"], \"latest_release_upload\": \"2026-09-29T09:42:48.986544Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 54, \"project_urls\": null, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"inspect-ai\", \"installed_version\": \"0.3.276\", \"current_python_minor\": \"3.14\", \"declared_specifier\": \"==0.3.276\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/inspect-ai\", \"source_url\": \"https://pypi.org/pypi/inspect-ai/json\", \"http_status\": 200, \"metadata_bytes\": 404801, \"metadata_sha256\": \"524b5e061f46f85b83ce5b058ade3d24e066deba46ece27502700daedfcdb613\", \"latest_non_yanked_stable\": \"0.3.276\", \"latest_compatible_with_current_python\": \"0.3.276\", \"latest_requires_python\": [\">=3.10\"], \"latest_release_upload\": \"2026-10-02T15:01:27.093566Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 251, \"project_urls\": {\"Documentation\": \"https://inspect.aisi.org.uk/\", \"Issue Tracker\": \"https://github.com/UKGovernmentBEIS/inspect_ai/issues\", \"Source Code\": \"https://github.com/UKGovernmentBEIS/inspect_ai\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"laya-apple\", \"installed_version\": \"1.6.3\", \"current_python_minor\": \"3.13\", \"declared_specifier\": \"==1.6.3\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/laya-apple\", \"source_url\": \"https://pypi.org/pypi/laya-apple/json\", \"http_status\": 200, \"metadata_bytes\": 48539, \"metadata_sha256\": \"19990165541943239211ec0f318e6ced60c0d9549d52656ce58f3cfca00f05e5\", \"latest_non_yanked_stable\": \"1.6.3\", \"latest_compatible_with_current_python\": \"1.6.3\", \"latest_requires_python\": [\"<3.14,>=3.11\"], \"latest_release_upload\": \"2026-10-03T10:22:52.509987Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 11, \"project_urls\": {\"Changelog\": \"https://github.com/tc3oliver/laya-apple/blob/main/CHANGELOG.md\", \"Documentation\": \"https://github.com/tc3oliver/laya-apple/blob/main/docs/guide.md\", \"Homepage\": \"https://github.com/tc3oliver/laya-apple\", \"Issues\": \"https://github.com/tc3oliver/laya-apple/issues\", \"Repository\": \"https://github.com/tc3oliver/laya-apple\", \"Upstream\": \"https://github.com/NandhaKishorM/laya\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"markitdown\", \"installed_version\": \"0.1.8\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/markitdown\", \"source_url\": \"https://pypi.org/pypi/markitdown/json\", \"http_status\": 200, \"metadata_bytes\": 47004, \"metadata_sha256\": \"76d791c51243b2d361c097a7098a1202122c4d08cf0f03b2ba8d9bfb58842e10\", \"latest_non_yanked_stable\": \"0.1.8\", \"latest_compatible_with_current_python\": \"0.1.8\", \"latest_requires_python\": [\"<3.15,>=3.10\"], \"latest_release_upload\": \"2026-09-21T21:14:36.886642Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 11, \"project_urls\": {\"Documentation\": \"https://github.com/microsoft/markitdown#readme\", \"Issues\": \"https://github.com/microsoft/markitdown/issues\", \"Source\": \"https://github.com/microsoft/markitdown\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"openevolve\", \"installed_version\": \"0.4.0\", \"current_python_minor\": \"3.14\", \"declared_specifier\": \"==0.4.0\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/openevolve\", \"source_url\": \"https://pypi.org/pypi/openevolve/json\", \"http_status\": 200, \"metadata_bytes\": 122055, \"metadata_sha256\": \"a362491ba74c40c97dd42ff218f9e4cbd763ae9458cef58267d24f98ad485e41\", \"latest_non_yanked_stable\": \"0.4.0\", \"latest_compatible_with_current_python\": \"0.4.0\", \"latest_requires_python\": [\">=3.10\"], \"latest_release_upload\": \"2026-09-28T03:30:01.991184Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 55, \"project_urls\": null, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"rdt-cli\", \"installed_version\": \"0.4.1\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/rdt-cli\", \"source_url\": \"https://pypi.org/pypi/rdt-cli/json\", \"http_status\": 200, \"metadata_bytes\": 27626, \"metadata_sha256\": \"98e040dad80256d383a2b99e746842cc27f17b9eebc5e9aa9180605825262674\", \"latest_non_yanked_stable\": \"0.4.1\", \"latest_compatible_with_current_python\": \"0.4.1\", \"latest_requires_python\": [\">=3.10\"], \"latest_release_upload\": \"2026-03-15T08:43:38.779662Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 5, \"project_urls\": {\"Homepage\": \"https://github.com/jackwener/rdt-cli\", \"Issues\": \"https://github.com/jackwener/rdt-cli/issues\", \"Repository\": \"https://github.com/jackwener/rdt-cli\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"repowise\", \"installed_version\": \"0.55.0\", \"current_python_minor\": \"3.12\", \"declared_specifier\": \"==0.55.0\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/repowise\", \"source_url\": \"https://pypi.org/pypi/repowise/json\", \"http_status\": 200, \"metadata_bytes\": 195362, \"metadata_sha256\": \"7277b3fdc9f4c20e4c6906426959a2de5839aa714e9898368621ef8d4367d97a\", \"latest_non_yanked_stable\": \"0.55.0\", \"latest_compatible_with_current_python\": \"0.55.0\", \"latest_requires_python\": [\">=3.11\"], \"latest_release_upload\": \"2026-10-04T04:40:53.394196Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 83, \"project_urls\": {\"Documentation\": \"https://github.com/repowise-dev/repowise/blob/main/docs/start/USER_GUIDE.md\", \"Homepage\": \"https://github.com/repowise-dev/repowise\", \"Issues\": \"https://github.com/repowise-dev/repowise/issues\", \"Repository\": \"https://github.com/repowise-dev/repowise\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"semantica\", \"installed_version\": \"0.7.0\", \"current_python_minor\": \"3.13\", \"declared_specifier\": \"==0.7.0\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/semantica\", \"source_url\": \"https://pypi.org/pypi/semantica/json\", \"http_status\": 200, \"metadata_bytes\": 132797, \"metadata_sha256\": \"040fd5a1ca9ccf912d631611061c36114b0f337747c8349d66e8951f10b712c0\", \"latest_non_yanked_stable\": \"0.7.0\", \"latest_compatible_with_current_python\": \"0.7.0\", \"latest_requires_python\": [\"<3.14,>=3.10\"], \"latest_release_upload\": \"2026-09-22T11:17:41.932751Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 23, \"project_urls\": {\"Bug Tracker\": \"https://github.com/semantica-agi/semantica/issues\", \"Changelog\": \"https://github.com/semantica-agi/semantica/blob/main/CHANGELOG.md\", \"Discord\": \"https://discord.gg/sV34vps5hH\", \"Documentation\": \"https://docs.getsemantica.ai\", \"Homepage\": \"https://getsemantica.ai\", \"Repository\": \"https://github.com/semantica-agi/semantica\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"serena-agent\", \"installed_version\": \"1.7.0\", \"current_python_minor\": \"3.13\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/serena-agent\", \"source_url\": \"https://pypi.org/pypi/serena-agent/json\", \"http_status\": 200, \"metadata_bytes\": 42911, \"metadata_sha256\": \"1b47c4446572f768b3ff17ce46b51df959f4c580092398e46aec9540e50f93a6\", \"latest_non_yanked_stable\": \"1.7.0\", \"latest_compatible_with_current_python\": \"1.7.0\", \"latest_requires_python\": [\"<3.15,>=3.11\"], \"latest_release_upload\": \"2026-08-09T18:38:39.702276Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 15, \"project_urls\": {\"Homepage\": \"https://github.com/oraios/serena\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"sqlmesh\", \"installed_version\": \"0.236.2\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/sqlmesh\", \"source_url\": \"https://pypi.org/pypi/sqlmesh/json\", \"http_status\": 200, \"metadata_bytes\": 2616169, \"metadata_sha256\": \"b3b42081ed4aaf5d718d8deb5e225677cecae258ee1047fdf0b121b99412127d\", \"latest_non_yanked_stable\": \"0.236.2\", \"latest_compatible_with_current_python\": \"0.236.2\", \"latest_requires_python\": [\">=3.9\"], \"latest_release_upload\": \"2026-09-08T20:50:56.433281Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 528, \"project_urls\": {\"Documentation\": \"https://sqlmesh.readthedocs.io/en/stable/\", \"Homepage\": \"https://sqlmesh.com/\", \"Issues\": \"https://github.com/SQLMesh/sqlmesh/issues\", \"Repository\": \"https://github.com/SQLMesh/sqlmesh\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"twitter-cli\", \"installed_version\": \"0.8.5\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/twitter-cli\", \"source_url\": \"https://pypi.org/pypi/twitter-cli/json\", \"http_status\": 200, \"metadata_bytes\": 70483, \"metadata_sha256\": \"314e40f899dfcb13025b1c4a820171ffde210d057e4e6ebaad3610ca4e3b47d4\", \"latest_non_yanked_stable\": \"0.8.5\", \"latest_compatible_with_current_python\": \"0.8.5\", \"latest_requires_python\": [\">=3.10\"], \"latest_release_upload\": \"2026-03-17T10:05:38.833203Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 29, \"project_urls\": {\"Homepage\": \"https://github.com/jackwener/twitter-cli\", \"Issues\": \"https://github.com/jackwener/twitter-cli/issues\", \"Repository\": \"https://github.com/jackwener/twitter-cli\"}, \"status\": \"checked exact official registry metadata\"}], \"unproved\": \"Transitive upgrades, real workload candidate benefit, active-service cutover and rollback; this metadata-only review changes no environment or pin.\"}\n"
+  },
+  "agent_reach": {
+    "native_check_update": {
+      "chunk_id": "9bbd8e",
+      "wall_time_seconds": 0.000007833,
+      "exit_code": 0,
+      "original_token_count": 11,
+      "output": "当前版本: v1.5.0\n✅ 已是最新版本\n"
+    },
+    "original_GitHub_latest_release": {
+      "chunk_id": "f245ba",
+      "wall_time_seconds": 0.000008917,
+      "exit_code": 0,
+      "original_token_count": 43,
+      "output": "{\"draft\":false,\"prerelease\":false,\"published\":\"2026-06-11T12:29:59Z\",\"tag\":\"v1.5.0\",\"target\":\"main\",\"url\":\"https://github.com/Panniantong/Agent-Reach/releases/tag/v1.5.0\"}\n"
+    },
+    "fixed_tag_commit": "f65526cbaaad3879473acc1ba6dbefd195caf2be",
+    "installed_immutable_source_exactly_matches_fixed_latest_stable": true,
+    "unproved": "Future source updater/native use regression; no reinstall or source rebind needed."
+  },
+  "AppStore": {
+    "native_command": "/opt/homebrew/bin/mas outdated --json --inaccurate",
+    "original_result": {
+      "chunk_id": "07a169",
+      "wall_time_seconds": 0.000006416,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    },
+    "recognized_installed_apps": 21,
+    "public_native_inventory": {
+      "chunk_id": "3f9679",
+      "wall_time_seconds": 0.226104083,
+      "exit_code": 0,
+      "original_token_count": 660,
+      "output": "--- Exact native GitLab endpoint metadata (no credentials) ---\n\nHost 192.168.64.101\napi_protocol=https\napi_host=\nHost 192.168.64.101:18086\napi_protocol=http\napi_host=192.168.64.101:18086\n\n--- Native GitLab accepted hostname contract ---\n  If the current directory is a Git directory, this command uses the GitLab                                             \n  authenticated host in the current directory. Otherwise, `gitlab.com` is used.                                         \n  To override the GitLab hostname, use `--hostname`.                                                                    \n                                                                                                                        \n  When used in the endpoint argument, these placeholder values are replaced                                             \n  with values from the repository of the current directory:                                                             \n                                                                                                                        \n--\n    -H --header     Add an additional HTTP request header.\n    -h --help       Show help for this command.\n    --hostname      The GitLab hostname for the request. Defaults to gitlab.com, or the authenticated host in the current Git directory.\n    -i --include    Include HTTP response headers in the output.\n    --input         The file to use as the body for the HTTP request.\n    -X --method     The HTTP method for the request. (GET)\n    --output        Format output as: json, ndjson. (json)\n\n--- Recognized Store application versions ---\n6760705915  文心                       (3.3.5)\n6762516794  Codex - Code AI For Xcode  (1.7)\n1354318707  Core Tunnel                (5.1.1)\n 640199958  Developer                  (11.1)\n 408981434  iMovie 剪辑                (10.4.5)\n 361285480  Keynote                    (15.4)\n 462058435  Microsoft Excel            (16.113.3)\n 784801555  Microsoft OneNote          (16.113.3)\n 985367838  Microsoft Outlook          (16.113.3)\n 462062816  Microsoft PowerPoint       (16.113.3)\n 462054704  Microsoft Word             (16.113.3)\n 361304891  Numbers                    (15.4)\n 823766827  OneDrive                   (26.168.0830)\n 361309726  Pages                      (15.4)\n1594420480  Prompt                     (3.5.2)\n1006087419  SnippetsLab                (2.7)\n1465481124  Snippit                    (5.0.3)\n6741809383  Taska                      (2.2)\n 899247664  TestFlight                 (4.4.0)\n1443749478  WPS Office                 (12.1.29166)\n 497799835  Xcode                      (27.0)\n"
+    },
+    "limit": "Original dialog-free inaccurate lookup shows no outdated entries. Accurate per-app mode starts/cancels downloads and may prompt; it was not invoked. No universal Store or task acceptance claim."
+  },
+  "macOS": {
+    "installed_product_version": "27.0.1",
+    "build": "26A434",
+    "native_command": "/usr/sbin/softwareupdate --list",
+    "original_result": {
+      "chunk_id": "26013d",
+      "wall_time_seconds": 0.000006375,
+      "exit_code": 0,
+      "original_token_count": 19,
+      "output": "No new software available.\nSoftware Update Tool\n\nFinding available software\n"
+    },
+    "limit": "Original current available-update catalog returned no new software. No OS install/restart or active service change."
+  },
+  "source_tracking": {
+    "old_origin_main": "b42c600c4ae465294e4df55003c11b0526348b28",
+    "actual_remote_and_local_head": "63767f904fae410fe8642ecec0b7338e2ef010bb",
+    "original_no_prune_dry_run": {
+      "chunk_id": "710390",
+      "wall_time_seconds": 0.000006459,
+      "exit_code": 0,
+      "original_token_count": 26,
+      "output": "From https://github.com/HengYangDS/personal-agent-skills\n   b42c600..63767f9  main       -> origin/main\n"
+    },
+    "original_no_prune_fetch": {
+      "chunk_id": "5462f4",
+      "wall_time_seconds": 0.000007292,
+      "exit_code": 0,
+      "original_token_count": 26,
+      "output": "From https://github.com/HengYangDS/personal-agent-skills\n   b42c600..63767f9  main       -> origin/main\n"
+    },
+    "effect": "Original native no-tags/no-prune fetch fast-forwarded only refs/remotes/origin/main to current signed publication; no branch/source/history/config changes.",
+    "remote_url_preserved": "git@github.com:HengYangDS/personal-agent-skills.git",
+    "caution": "Initial default fetch dry-run would prune due native settings. Explicit --no-prune qualification preceded the actual fetch; no ref deletion occurred."
+  },
+  "preserved": "Original installation owners, Python minors, all declared tool and project pins, services, credentials, user sessions, source packages and native Manager hold.",
+  "unproved": [
+    "UV transitive dependency newest-version and security/reachability claims.",
+    "Every unmanaged or IDE-managed application, optional embedded Agent runtime and all-project dependency upkeep.",
+    "Current Codex App check returned busy rather than up_to_date; do not infer eligible update absence.",
+    "Actual useful task/natural triggering/default-account/session and activity-bound rule loading on every applicable Agent.",
+    "Professional MCP identity and real credential-consuming work; ETHOS installed/adopter delivery."
+  ],
+  "native_outputs_complete": true,
+  "whole_goal_complete": false,
+  "next_action": "Complete supported remaining native consumer and owner boundaries. Preserve inaccessible human UI/account effects as required gaps; review at next safe active-work checkpoint, no later than 2026-10-05 12:00 Asia/Shanghai."
+}
