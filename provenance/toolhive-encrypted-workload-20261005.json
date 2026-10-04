@@ -1,0 +1,896 @@
+{
+  "schema": "original-toolhive-encrypted-workload-closeout-v1",
+  "observed_at_utc": "2026-10-04T21:17:31.014503+00:00",
+  "subject": "Original ToolHive native encrypted provider to actual isolated public synthetic workload",
+  "source_head_before": "65a8aa49496b588907db92a90b756e05a3f02a5f",
+  "original_ToolHive": {
+    "path": "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+    "version": "0.50.0",
+    "commit": "6e873dea4d89e4d86aa6c97c3c34f08b3721f984",
+    "sha256": "8bf4270fc3d45dc105c723216059c5af4a1f921a7a8d50ceefa6ebc8e90e155d",
+    "Studio_version": "0.40.1",
+    "owner": "Original Homebrew ToolHive Studio, retaining its original App helper; standalone CLI is a different release boundary."
+  },
+  "reused_closed_evidence": [
+    {
+      "path": "provenance/toolhive-native-secrets-2026-10-05.json",
+      "sha256": "40f5e710a5b4696410ab0ab4128ddc923a74319ee238cdbd366b846d159f53d7",
+      "bytes": 718278,
+      "replayed": false
+    },
+    {
+      "path": "provenance/toolhive-secret-workload-20261005.json",
+      "sha256": "0477b5e5c289d63e15d6aeec26920801ffae05d64ddb4ff540026c282246a05e",
+      "bytes": 1611972,
+      "replayed": false
+    },
+    {
+      "path": "provenance/toolhive-secret-workload-20261005-housekeeping.json",
+      "sha256": "c2f8d0caf1d086a65befb55641b048469da495276931078c41822fad905a71a1",
+      "bytes": 47049,
+      "replayed": false
+    }
+  ],
+  "native_lifecycle_receipt": {
+    "schema": "original-toolhive-encrypted-workload-v1",
+    "started_at_utc": "2026-10-04T21:08:22.764402+00:00",
+    "root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload",
+    "created_ancestors": [
+      "/Users/yheng/projects/personal-agent-skills/build",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload"
+    ],
+    "binary": "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+    "binary_sha256": "8bf4270fc3d45dc105c723216059c5af4a1f921a7a8d50ceefa6ebc8e90e155d",
+    "scope": "Original encrypted-store to actual synthetic workload; not professional identity or real secret transfer",
+    "authorization": "Existing native Keychain internal use, public isolated synthetic value, stop auth failure without repeat",
+    "protected_before": [
+      {
+        "path": "/Users/yheng/Library/Application Support/toolhive/config.yaml",
+        "file_type": 32768,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "device": 16777229,
+        "inode": 3170433685,
+        "size": 294,
+        "mtime_ns": 1791089534804775513
+      },
+      {
+        "path": "/Users/yheng/Library/Application Support/toolhive/secrets_encrypted",
+        "file_type": 32768,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "device": 16777229,
+        "inode": 3170456902,
+        "size": 65,
+        "mtime_ns": 1790868961512812061
+      }
+    ],
+    "native_process_roots": {
+      "HOME": "/Users/yheng",
+      "TMPDIR": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/tmp/",
+      "XDG_CONFIG_HOME": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/config",
+      "XDG_CONFIG_DIRS": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/config",
+      "XDG_DATA_HOME": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data",
+      "XDG_DATA_DIRS": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data",
+      "XDG_STATE_HOME": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/state",
+      "XDG_CACHE_HOME": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/cache",
+      "XDG_RUNTIME_DIR": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/runtime",
+      "TOOLHIVE_DISABLE_ENV_FALLBACK": "true"
+    },
+    "image": "ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f",
+    "workload": "skills-encrypted-use-20261005",
+    "port": 58529,
+    "public_name": "fixtureEncryptedTZ",
+    "public_value": "Asia/Kathmandu",
+    "operations": [
+      {
+        "label": "Original isolated encrypted provider setup; existing Keychain internal reader",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "secret",
+          "provider",
+          "encrypted"
+        ],
+        "pid": 25139,
+        "exit_code": 0,
+        "deadline_seconds": 25,
+        "timed_out": false,
+        "seconds": 1.812,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "label": "Original encrypted-store synthetic input",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "secret",
+          "set",
+          "fixtureEncryptedTZ"
+        ],
+        "pid": 25463,
+        "exit_code": 0,
+        "deadline_seconds": 25,
+        "timed_out": false,
+        "seconds": 0.191,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "label": "Original encrypted-store secret-bearing workload launch",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "run",
+          "ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f",
+          "--name",
+          "skills-encrypted-use-20261005",
+          "--transport",
+          "stdio",
+          "--network",
+          "none",
+          "--permission-profile",
+          "none",
+          "--proxy-port",
+          "58529",
+          "--host",
+          "127.0.0.1",
+          "--secret",
+          "fixtureEncryptedTZ,target=TZ",
+          "--otel-metrics-enabled=false",
+          "--otel-tracing-enabled=false",
+          "--otel-metrics-on-transport-port=false"
+        ],
+        "pid": 26030,
+        "exit_code": 0,
+        "timed_out": false,
+        "deadline_seconds": 95,
+        "seconds": 11.163,
+        "stdout": "Successfully pulled ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\n",
+        "stderr": "{\"time\":\"2026-10-05T05:08:32+08:00\",\"level\":\"WARN\",\"msg\":\"MCP server has no provenance information set, skipping image verification\",\"image\":\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\"}\n{\"time\":\"2026-10-05T05:08:32+08:00\",\"level\":\"INFO\",\"msg\":\"Image not found locally, pulling...\",\"image\":\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\"}\n{\"time\":\"2026-10-05T05:08:32+08:00\",\"level\":\"INFO\",\"msg\":\"pulling image\",\"image\":\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\"}\n{\"time\":\"2026-10-05T05:08:43+08:00\",\"level\":\"INFO\",\"msg\":\"logging to\",\"path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data/toolhive/logs/skills-encrypted-use-20261005.log\"}\n"
+      },
+      {
+        "label": "Original encrypted workload complete catalog",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "mcp",
+          "list",
+          "tools",
+          "--server",
+          "http://127.0.0.1:58529/mcp",
+          "--format",
+          "json",
+          "--timeout",
+          "8s"
+        ],
+        "pid": 26872,
+        "exit_code": 0,
+        "deadline_seconds": 12,
+        "seconds": 0.046,
+        "stdout": "{\n  \"tools\": [\n    {\n      \"annotations\": {\n        \"readOnlyHint\": true,\n        \"destructiveHint\": false,\n        \"idempotentHint\": true,\n        \"openWorldHint\": false\n      },\n      \"description\": \"Get current time in a specific timezone\",\n      \"inputSchema\": {\n        \"properties\": {\n          \"timezone\": {\n            \"description\": \"IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'Asia/Kathmandu' as local timezone if no timezone provided by the user.\",\n            \"type\": \"string\"\n          }\n        },\n        \"required\": [\n          \"timezone\"\n        ],\n        \"type\": \"object\"\n      },\n      \"name\": \"get_current_time\"\n    },\n    {\n      \"annotations\": {\n        \"readOnlyHint\": true,\n        \"destructiveHint\": false,\n        \"idempotentHint\": true,\n        \"openWorldHint\": false\n      },\n      \"description\": \"Convert time between timezones\",\n      \"inputSchema\": {\n        \"properties\": {\n          \"source_timezone\": {\n            \"description\": \"Source IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'Asia/Kathmandu' as local timezone if no source timezone provided by the user.\",\n            \"type\": \"string\"\n          },\n          \"target_timezone\": {\n            \"description\": \"Target IANA timezone name (e.g., 'Asia/Tokyo', 'America/San_Francisco'). Use 'Asia/Kathmandu' as local timezone if no target timezone provided by the user.\",\n            \"type\": \"string\"\n          },\n          \"time\": {\n            \"description\": \"Time to convert in 24-hour format (HH:MM)\",\n            \"type\": \"string\"\n          }\n        },\n        \"required\": [\n          \"source_timezone\",\n          \"time\",\n          \"target_timezone\"\n        ],\n        \"type\": \"object\"\n      },\n      \"name\": \"convert_time\"\n    }\n  ]\n}\n",
+        "stderr": ""
+      },
+      {
+        "label": "Original encrypted workload actual current time",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "mcp",
+          "call",
+          "get_current_time",
+          "--server",
+          "http://127.0.0.1:58529/mcp",
+          "--args",
+          "{\"timezone\":\"Asia/Kathmandu\"}",
+          "--format",
+          "json",
+          "--timeout",
+          "8s"
+        ],
+        "pid": 26873,
+        "exit_code": 0,
+        "deadline_seconds": 12,
+        "seconds": 0.046,
+        "stdout": "{\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"{\\n  \\\"timezone\\\": \\\"Asia/Kathmandu\\\",\\n  \\\"datetime\\\": \\\"2026-10-05T02:53:57+05:45\\\",\\n  \\\"day_of_week\\\": \\\"Monday\\\",\\n  \\\"is_dst\\\": false\\n}\"\n    }\n  ]\n}\n",
+        "stderr": ""
+      },
+      {
+        "label": "Original encrypted workload useful conversion",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "mcp",
+          "call",
+          "convert_time",
+          "--server",
+          "http://127.0.0.1:58529/mcp",
+          "--args",
+          "{\"source_timezone\":\"Asia/Kathmandu\",\"time\":\"09:30\",\"target_timezone\":\"Asia/Shanghai\"}",
+          "--format",
+          "json",
+          "--timeout",
+          "8s"
+        ],
+        "pid": 26874,
+        "exit_code": 0,
+        "deadline_seconds": 12,
+        "seconds": 0.055,
+        "stdout": "{\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"{\\n  \\\"source\\\": {\\n    \\\"timezone\\\": \\\"Asia/Kathmandu\\\",\\n    \\\"datetime\\\": \\\"2026-10-05T09:30:00+05:45\\\",\\n    \\\"day_of_week\\\": \\\"Monday\\\",\\n    \\\"is_dst\\\": false\\n  },\\n  \\\"target\\\": {\\n    \\\"timezone\\\": \\\"Asia/Shanghai\\\",\\n    \\\"datetime\\\": \\\"2026-10-05T11:45:00+08:00\\\",\\n    \\\"day_of_week\\\": \\\"Monday\\\",\\n    \\\"is_dst\\\": false\\n  },\\n  \\\"time_difference\\\": \\\"+2.25h\\\"\\n}\"\n    }\n  ]\n}\n",
+        "stderr": ""
+      },
+      {
+        "label": "Native exact owned workload withdrawal before encrypted secret deletion",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "rm",
+          "skills-encrypted-use-20261005"
+        ],
+        "pid": 27254,
+        "exit_code": 0,
+        "timed_out": false,
+        "deadline_seconds": 40,
+        "seconds": 0.169,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "label": "Original encrypted secret withdrawal",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "secret",
+          "delete",
+          "fixtureEncryptedTZ"
+        ],
+        "pid": 27675,
+        "exit_code": 0,
+        "deadline_seconds": 25,
+        "seconds": 0.148,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "label": "Original fresh workload encrypted-secret missing refusal",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "run",
+          "ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f",
+          "--foreground",
+          "--name",
+          "skills-encrypted-use-20261005",
+          "--transport",
+          "stdio",
+          "--network",
+          "none",
+          "--permission-profile",
+          "none",
+          "--proxy-port",
+          "58529",
+          "--host",
+          "127.0.0.1",
+          "--secret",
+          "fixtureEncryptedTZ,target=TZ",
+          "--otel-metrics-enabled=false",
+          "--otel-tracing-enabled=false",
+          "--otel-metrics-on-transport-port=false"
+        ],
+        "pid": 27681,
+        "exit_code": 1,
+        "timed_out": false,
+        "deadline_seconds": 18,
+        "seconds": 0.291,
+        "stdout": "",
+        "stderr": "{\"time\":\"2026-10-05T05:09:17+08:00\",\"level\":\"WARN\",\"msg\":\"MCP server has no provenance information set, skipping image verification\",\"image\":\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\"}\n{\"time\":\"2026-10-05T05:09:17+08:00\",\"level\":\"ERROR\",\"msg\":\"workload failed with error\",\"workload\":\"skills-encrypted-use-20261005\",\"error\":\"failed to get secrets: secret not found: fixtureEncryptedTZ\"}\n{\"time\":\"2026-10-05T05:09:17+08:00\",\"level\":\"INFO\",\"msg\":\"RunWorkload Exited. Error: failed to get secrets: secret not found: fixtureEncryptedTZ, stopping server \\\"skills-encrypted-use-20261005\\\"\"}\n{\"time\":\"2026-10-05T05:09:17+08:00\",\"level\":\"WARN\",\"msg\":\"failed to get workload\",\"workload\":\"skills-encrypted-use-20261005\",\"error\":\"workload not found: no containers found (container: skills-encrypted-use-20261005): failed to inspect workload: workload not found: no containers found (container: skills-encrypted-use-20261005) (container: skills-encrypted-use-20261005)\"}\nError: failed to get secrets: secret not found: fixtureEncryptedTZ\n"
+      },
+      {
+        "label": "Original same-name encrypted fixture restoration",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "secret",
+          "set",
+          "fixtureEncryptedTZ"
+        ],
+        "pid": 27887,
+        "exit_code": 0,
+        "deadline_seconds": 25,
+        "seconds": 0.151,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "label": "Original restored encrypted workload startup",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "run",
+          "ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f",
+          "--name",
+          "skills-encrypted-use-20261005",
+          "--transport",
+          "stdio",
+          "--network",
+          "none",
+          "--permission-profile",
+          "none",
+          "--proxy-port",
+          "58529",
+          "--host",
+          "127.0.0.1",
+          "--secret",
+          "fixtureEncryptedTZ,target=TZ",
+          "--otel-metrics-enabled=false",
+          "--otel-tracing-enabled=false",
+          "--otel-metrics-on-transport-port=false"
+        ],
+        "pid": 27893,
+        "exit_code": 0,
+        "deadline_seconds": 30,
+        "seconds": 0.251,
+        "stdout": "",
+        "stderr": "{\"time\":\"2026-10-05T05:09:28+08:00\",\"level\":\"WARN\",\"msg\":\"MCP server has no provenance information set, skipping image verification\",\"image\":\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\"}\n{\"time\":\"2026-10-05T05:09:28+08:00\",\"level\":\"INFO\",\"msg\":\"logging to\",\"path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data/toolhive/logs/skills-encrypted-use-20261005.log\"}\n"
+      },
+      {
+        "label": "Restored encrypted workload full native catalog",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "mcp",
+          "list",
+          "tools",
+          "--server",
+          "http://127.0.0.1:58529/mcp",
+          "--format",
+          "json",
+          "--timeout",
+          "8s"
+        ],
+        "pid": 27903,
+        "exit_code": 1,
+        "deadline_seconds": 12,
+        "seconds": 0.037,
+        "stdout": "",
+        "stderr": "Error: connect using both streamable-http and SSE transports: initialize MCP client: Get \"http://127.0.0.1:58529/mcp\": dial tcp 127.0.0.1:58529: connect: connection refused\n"
+      },
+      {
+        "label": "Restored full native catalog after exact original readiness",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "mcp",
+          "list",
+          "tools",
+          "--server",
+          "http://127.0.0.1:58529/mcp",
+          "--format",
+          "json",
+          "--timeout",
+          "8s"
+        ],
+        "pid": 28731,
+        "exit_code": 0,
+        "deadline_seconds": 12,
+        "seconds": 0.044,
+        "stdout": "{\n  \"tools\": [\n    {\n      \"annotations\": {\n        \"readOnlyHint\": true,\n        \"destructiveHint\": false,\n        \"idempotentHint\": true,\n        \"openWorldHint\": false\n      },\n      \"description\": \"Get current time in a specific timezone\",\n      \"inputSchema\": {\n        \"properties\": {\n          \"timezone\": {\n            \"description\": \"IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'Asia/Kathmandu' as local timezone if no timezone provided by the user.\",\n            \"type\": \"string\"\n          }\n        },\n        \"required\": [\n          \"timezone\"\n        ],\n        \"type\": \"object\"\n      },\n      \"name\": \"get_current_time\"\n    },\n    {\n      \"annotations\": {\n        \"readOnlyHint\": true,\n        \"destructiveHint\": false,\n        \"idempotentHint\": true,\n        \"openWorldHint\": false\n      },\n      \"description\": \"Convert time between timezones\",\n      \"inputSchema\": {\n        \"properties\": {\n          \"source_timezone\": {\n            \"description\": \"Source IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'Asia/Kathmandu' as local timezone if no source timezone provided by the user.\",\n            \"type\": \"string\"\n          },\n          \"target_timezone\": {\n            \"description\": \"Target IANA timezone name (e.g., 'Asia/Tokyo', 'America/San_Francisco'). Use 'Asia/Kathmandu' as local timezone if no target timezone provided by the user.\",\n            \"type\": \"string\"\n          },\n          \"time\": {\n            \"description\": \"Time to convert in 24-hour format (HH:MM)\",\n            \"type\": \"string\"\n          }\n        },\n        \"required\": [\n          \"source_timezone\",\n          \"time\",\n          \"target_timezone\"\n        ],\n        \"type\": \"object\"\n      },\n      \"name\": \"convert_time\"\n    }\n  ]\n}\n",
+        "stderr": ""
+      },
+      {
+        "label": "Restored original encrypted-workload useful task",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "mcp",
+          "call",
+          "convert_time",
+          "--server",
+          "http://127.0.0.1:58529/mcp",
+          "--args",
+          "{\"source_timezone\":\"Asia/Kathmandu\",\"time\":\"09:30\",\"target_timezone\":\"Asia/Shanghai\"}",
+          "--format",
+          "json",
+          "--timeout",
+          "8s"
+        ],
+        "pid": 28732,
+        "exit_code": 0,
+        "deadline_seconds": 12,
+        "seconds": 0.049,
+        "stdout": "{\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"{\\n  \\\"source\\\": {\\n    \\\"timezone\\\": \\\"Asia/Kathmandu\\\",\\n    \\\"datetime\\\": \\\"2026-10-05T09:30:00+05:45\\\",\\n    \\\"day_of_week\\\": \\\"Monday\\\",\\n    \\\"is_dst\\\": false\\n  },\\n  \\\"target\\\": {\\n    \\\"timezone\\\": \\\"Asia/Shanghai\\\",\\n    \\\"datetime\\\": \\\"2026-10-05T11:45:00+08:00\\\",\\n    \\\"day_of_week\\\": \\\"Monday\\\",\\n    \\\"is_dst\\\": false\\n  },\\n  \\\"time_difference\\\": \\\"+2.25h\\\"\\n}\"\n    }\n  ]\n}\n",
+        "stderr": ""
+      },
+      {
+        "label": "Final native exact owned workload removal",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "rm",
+          "skills-encrypted-use-20261005"
+        ],
+        "pid": 29042,
+        "exit_code": 0,
+        "deadline_seconds": 40,
+        "seconds": 0.139,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "label": "Final native synthetic encrypted secret deletion",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "secret",
+          "delete",
+          "fixtureEncryptedTZ"
+        ],
+        "pid": 29043,
+        "exit_code": 0,
+        "deadline_seconds": 25,
+        "seconds": 0.18,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "label": "Final isolated encrypted-store empty names",
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "secret",
+          "list"
+        ],
+        "pid": 29049,
+        "exit_code": 0,
+        "deadline_seconds": 25,
+        "seconds": 0.165,
+        "stdout": "No secrets found\n",
+        "stderr": ""
+      }
+    ],
+    "whole_goal_complete": false,
+    "private_file_content_or_hash_reads": false,
+    "phase": "encrypted_lifecycle_runtime_clean",
+    "native_exact_isolated_destination": true,
+    "protected_after_setup": [
+      {
+        "path": "/Users/yheng/Library/Application Support/toolhive/config.yaml",
+        "file_type": 32768,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "device": 16777229,
+        "inode": 3170433685,
+        "size": 294,
+        "mtime_ns": 1791089534804775513
+      },
+      {
+        "path": "/Users/yheng/Library/Application Support/toolhive/secrets_encrypted",
+        "file_type": 32768,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "device": 16777229,
+        "inode": 3170456902,
+        "size": 65,
+        "mtime_ns": 1790868961512812061
+      }
+    ],
+    "container_nonsecret_metadata": {
+      "id": "c41d6dc471bd793d71817b501ed24acf76413030064fda04cd61103ccde30988",
+      "image": "sha256:463ac07725588ebec79e9dd0d088e02f4335349f1903f407eff44d5358ebfccc",
+      "name": "/skills-encrypted-use-20261005",
+      "user": "appuser",
+      "privileged": false,
+      "network": "none",
+      "mounts": [],
+      "env_names": [
+        "MCP_TRANSPORT",
+        "TZ",
+        "PATH",
+        "PYTHON_VERSION",
+        "PYTHON_SHA256",
+        "PYTHONDONTWRITEBYTECODE",
+        "PYTHONUNBUFFERED",
+        "UV_TOOL_DIR",
+        "UV_TOOL_BIN_DIR"
+      ],
+      "public_TZ_present": true,
+      "actual_injected_encrypted_provider": true
+    },
+    "accepted_actual_encrypted_workload": {
+      "complete_catalog_local_zone": "Asia/Kathmandu",
+      "current_time_offset": "+05:45",
+      "actual_useful_conversion": {
+        "source": {
+          "timezone": "Asia/Kathmandu",
+          "datetime": "2026-10-05T09:30:00+05:45",
+          "day_of_week": "Monday",
+          "is_dst": false
+        },
+        "target": {
+          "timezone": "Asia/Shanghai",
+          "datetime": "2026-10-05T11:45:00+08:00",
+          "day_of_week": "Monday",
+          "is_dst": false
+        },
+        "time_difference": "+2.25h"
+      },
+      "fallback_environment_disabled": true,
+      "no_TOOLHIVE_SECRET_values_supplied": true
+    },
+    "workload_withdrawal_native_observation": [
+      {
+        "argv": [
+          "/opt/homebrew/bin/docker",
+          "inspect",
+          "skills-encrypted-use-20261005"
+        ],
+        "exit_code": 1,
+        "stdout": "[]\n",
+        "stderr": "error: no such object: skills-encrypted-use-20261005\n"
+      },
+      {
+        "argv": [
+          "/usr/sbin/lsof",
+          "-nP",
+          "-iTCP:58529",
+          "-sTCP:LISTEN"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": ""
+      }
+    ],
+    "revocation_boundary": "Store deletion plus exact workload withdrawal prevents fresh native startup. It does not remove a secret already injected into an existing process environment.",
+    "restored_readiness_observations": [
+      {
+        "argv": [
+          "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+          "list",
+          "--format",
+          "json"
+        ],
+        "exit_code": 0,
+        "seconds": 0.043,
+        "stdout": "[\n  {\n    \"name\": \"skills-encrypted-use-20261005\",\n    \"package\": \"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\",\n    \"url\": \"http://127.0.0.1:58529/mcp\",\n    \"port\": 58529,\n    \"transport_type\": \"stdio\",\n    \"proxy_mode\": \"streamable-http\",\n    \"status\": \"running\",\n    \"created_at\": \"2026-10-05T05:09:28.376999+08:00\",\n    \"labels\": {\n      \"org.opencontainers.image.description\": \"MCP server for mcp-server-time\",\n      \"org.opencontainers.image.revision\": \"769ad13fc51d6c0491eb0c2f4f21b9d35725a73c\",\n      \"org.opencontainers.image.source\": \"https://github.com/stacklok/dockyard\",\n      \"org.opencontainers.image.title\": \"mcp-server-time\",\n      \"org.opencontainers.image.vendor\": \"Stacklok\",\n      \"org.opencontainers.image.version\": \"2026.8.18\"\n    },\n    \"group\": \"default\",\n    \"started_at\": \"0001-01-01T00:00:00Z\"\n  }\n]\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "/usr/sbin/lsof",
+          "-nP",
+          "-iTCP:58529",
+          "-sTCP:LISTEN"
+        ],
+        "exit_code": 0,
+        "seconds": 0.067,
+        "stdout": "COMMAND   PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME\nthv     27902 yheng   10u  IPv4 0x6d9581f204258f21      0t0  TCP 127.0.0.1:58529 (LISTEN)\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/docker",
+          "ps",
+          "-a",
+          "--format",
+          "{{.ID}} {{.Names}} {{.State}}"
+        ],
+        "exit_code": 0,
+        "seconds": 0.028,
+        "stdout": "3a31f996e41f skills-encrypted-use-20261005 running\n746bc6168ba4 multica-frontend-1 running\n36c0add6e674 multica-backend-1 running\nacef275a4c8e multica-postgres-1 running\n",
+        "stderr": ""
+      }
+    ],
+    "caller_readiness_gap": "Original run reports scheduling success before port/catalog readiness. Initial immediate catalog failed connection refused; preserve caller race, no auth retry or replacement process.",
+    "restoration_useful_result": {
+      "source": {
+        "timezone": "Asia/Kathmandu",
+        "datetime": "2026-10-05T09:30:00+05:45",
+        "day_of_week": "Monday",
+        "is_dst": false
+      },
+      "target": {
+        "timezone": "Asia/Shanghai",
+        "datetime": "2026-10-05T11:45:00+08:00",
+        "day_of_week": "Monday",
+        "is_dst": false
+      },
+      "time_difference": "+2.25h"
+    },
+    "continuation_closeout_observations": [
+      {
+        "label": "Revalidate original workload removal effect before any effectful retry",
+        "argv": [
+          "/opt/homebrew/bin/docker",
+          "inspect",
+          "skills-encrypted-use-20261005"
+        ],
+        "pid": 49574,
+        "exit_code": 1,
+        "timed_out": false,
+        "deadline_seconds": 15,
+        "seconds": 0.042,
+        "stdout": "[]\n",
+        "stderr": "error: no such object: skills-encrypted-use-20261005\n"
+      },
+      {
+        "label": "Exact trial listener absence",
+        "argv": [
+          "/usr/sbin/lsof",
+          "-nP",
+          "-iTCP:58529",
+          "-sTCP:LISTEN"
+        ],
+        "pid": 49589,
+        "exit_code": 1,
+        "timed_out": false,
+        "deadline_seconds": 15,
+        "seconds": 0.07,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "label": "Exact trial image references dry-run",
+        "argv": [
+          "/opt/homebrew/bin/docker",
+          "ps",
+          "-a",
+          "--filter",
+          "ancestor=sha256:463ac07725588ebec79e9dd0d088e02f4335349f1903f407eff44d5358ebfccc",
+          "--format",
+          "{{.ID}} {{.Image}} {{.Names}}"
+        ],
+        "pid": 49595,
+        "exit_code": 0,
+        "timed_out": false,
+        "deadline_seconds": 15,
+        "seconds": 0.02,
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "label": "Native exact trial-only image removal after independently proved absence and no references",
+        "argv": [
+          "/opt/homebrew/bin/docker",
+          "image",
+          "rm",
+          "ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f"
+        ],
+        "pid": 49596,
+        "exit_code": 0,
+        "timed_out": false,
+        "deadline_seconds": 15,
+        "seconds": 0.109,
+        "stdout": "Untagged: ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\nDeleted: sha256:463ac07725588ebec79e9dd0d088e02f4335349f1903f407eff44d5358ebfccc\nDeleted: sha256:f6fb57c5c47a1271d010e792b7397036c41f1b260489d71ae953fe8979e5634c\nDeleted: sha256:f9e70c7761bfc74e5cc94b9f6c307ba720888c732299d338e914a8abe40ce8d6\nDeleted: sha256:9da33b7bd9d039608712e97773bbb5e18e3d96290282ee8cc2e44fca51661aac\nDeleted: sha256:f30832e296948541e2ce65bf14444bc67de9896df899f72edb35228ca4457299\nDeleted: sha256:99a5b73519341e53e0457c50dae710a8bdd4d2c6d93734f261b1bd88048f5254\nDeleted: sha256:6de96e5cf33af125c4c6e4e0d09cde667352bd377427692be31f003740961446\nDeleted: sha256:26a687755819b2a168b8bc788f93c1a46c8efd64fd551edbf808c7141496faaf\nDeleted: sha256:c01c35a040a25a51cd473910e3212a46d85fb700a6467c687f231d7edd47cbc1\n",
+        "stderr": ""
+      },
+      {
+        "label": "Exact image absence after native removal",
+        "argv": [
+          "/opt/homebrew/bin/docker",
+          "image",
+          "inspect",
+          "ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f",
+          "--format",
+          "{{json .Id}}"
+        ],
+        "pid": 49603,
+        "exit_code": 1,
+        "timed_out": false,
+        "deadline_seconds": 15,
+        "seconds": 0.017,
+        "stdout": "\n",
+        "stderr": "Error response from daemon: No such image: ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\n"
+      },
+      {
+        "label": "Preserve actual foreign containers",
+        "argv": [
+          "/opt/homebrew/bin/docker",
+          "ps",
+          "-a",
+          "--format",
+          "{{.ID}} {{.Image}} {{.Names}} {{.State}}"
+        ],
+        "pid": 49604,
+        "exit_code": 0,
+        "timed_out": false,
+        "deadline_seconds": 15,
+        "seconds": 0.015,
+        "stdout": "746bc6168ba4 ghcr.io/multica-ai/multica-web multica-frontend-1 running\n36c0add6e674 ghcr.io/multica-ai/multica-backend multica-backend-1 running\nacef275a4c8e pgvector/pgvector multica-postgres-1 running\n",
+        "stderr": ""
+      }
+    ],
+    "caller_cleanup_failure": {
+      "native_result_capture": "The first post-removal inspect observation was not persisted before the caller assertion failed; do not fabricate that missing output. Original complete invocation and traceback are retained separately.",
+      "prior_assertion": "r.returncode == 1 and 'No such object' in r.stderr",
+      "independent_current_result": "exit 1; error: no such object: skills-encrypted-use-20261005",
+      "root_cause": "Case-sensitive caller expectation disagreed with original Docker lower-case error. Native workload/secret removal already succeeded.",
+      "effectful_retries": false,
+      "classification": "caller_error_not_native_removal_failure"
+    },
+    "protected_after_runtime_cleanup": [
+      {
+        "path": "/Users/yheng/Library/Application Support/toolhive/config.yaml",
+        "file_type": 32768,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "device": 16777229,
+        "inode": 3170433685,
+        "size": 294,
+        "mtime_ns": 1791089534804775513
+      },
+      {
+        "path": "/Users/yheng/Library/Application Support/toolhive/secrets_encrypted",
+        "file_type": 32768,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "device": 16777229,
+        "inode": 3170456902,
+        "size": 65,
+        "mtime_ns": 1790868961512812061
+      }
+    ],
+    "runtime_withdrawal_accepted_at_utc": "2026-10-04T21:15:34.331866+00:00",
+    "real_secrets_used": false,
+    "private_ciphertext_or_secret_hash_exported": false
+  },
+  "complete_public_files": [
+    {
+      "path": "results/native-encrypted-workload-receipt.json",
+      "bytes": 31368,
+      "sha256": "67f8c12f413df2b85a38e338fe02689d4a8be103a8662ea4b10102426e26ca12",
+      "mode": "0o644",
+      "complete_utf8_content": "{\n  \"schema\": \"original-toolhive-encrypted-workload-v1\",\n  \"started_at_utc\": \"2026-10-04T21:08:22.764402+00:00\",\n  \"root\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload\",\n  \"created_ancestors\": [\n    \"/Users/yheng/projects/personal-agent-skills/build\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload\"\n  ],\n  \"binary\": \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n  \"binary_sha256\": \"8bf4270fc3d45dc105c723216059c5af4a1f921a7a8d50ceefa6ebc8e90e155d\",\n  \"scope\": \"Original encrypted-store to actual synthetic workload; not professional identity or real secret transfer\",\n  \"authorization\": \"Existing native Keychain internal use, public isolated synthetic value, stop auth failure without repeat\",\n  \"protected_before\": [\n    {\n      \"path\": \"/Users/yheng/Library/Application Support/toolhive/config.yaml\",\n      \"file_type\": 32768,\n      \"mode\": \"0o600\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3170433685,\n      \"size\": 294,\n      \"mtime_ns\": 1791089534804775513\n    },\n    {\n      \"path\": \"/Users/yheng/Library/Application Support/toolhive/secrets_encrypted\",\n      \"file_type\": 32768,\n      \"mode\": \"0o600\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3170456902,\n      \"size\": 65,\n      \"mtime_ns\": 1790868961512812061\n    }\n  ],\n  \"native_process_roots\": {\n    \"HOME\": \"/Users/yheng\",\n    \"TMPDIR\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/tmp/\",\n    \"XDG_CONFIG_HOME\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/config\",\n    \"XDG_CONFIG_DIRS\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/config\",\n    \"XDG_DATA_HOME\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data\",\n    \"XDG_DATA_DIRS\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data\",\n    \"XDG_STATE_HOME\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/state\",\n    \"XDG_CACHE_HOME\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/cache\",\n    \"XDG_RUNTIME_DIR\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/runtime\",\n    \"TOOLHIVE_DISABLE_ENV_FALLBACK\": \"true\"\n  },\n  \"image\": \"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\",\n  \"workload\": \"skills-encrypted-use-20261005\",\n  \"port\": 58529,\n  \"public_name\": \"fixtureEncryptedTZ\",\n  \"public_value\": \"Asia/Kathmandu\",\n  \"operations\": [\n    {\n      \"label\": \"Original isolated encrypted provider setup; existing Keychain internal reader\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"secret\",\n        \"provider\",\n        \"encrypted\"\n      ],\n      \"pid\": 25139,\n      \"exit_code\": 0,\n      \"deadline_seconds\": 25,\n      \"timed_out\": false,\n      \"seconds\": 1.812,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Original encrypted-store synthetic input\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"secret\",\n        \"set\",\n        \"fixtureEncryptedTZ\"\n      ],\n      \"pid\": 25463,\n      \"exit_code\": 0,\n      \"deadline_seconds\": 25,\n      \"timed_out\": false,\n      \"seconds\": 0.191,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Original encrypted-store secret-bearing workload launch\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"run\",\n        \"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\",\n        \"--name\",\n        \"skills-encrypted-use-20261005\",\n        \"--transport\",\n        \"stdio\",\n        \"--network\",\n        \"none\",\n        \"--permission-profile\",\n        \"none\",\n        \"--proxy-port\",\n        \"58529\",\n        \"--host\",\n        \"127.0.0.1\",\n        \"--secret\",\n        \"fixtureEncryptedTZ,target=TZ\",\n        \"--otel-metrics-enabled=false\",\n        \"--otel-tracing-enabled=false\",\n        \"--otel-metrics-on-transport-port=false\"\n      ],\n      \"pid\": 26030,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 95,\n      \"seconds\": 11.163,\n      \"stdout\": \"Successfully pulled ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\n\",\n      \"stderr\": \"{\\\"time\\\":\\\"2026-10-05T05:08:32+08:00\\\",\\\"level\\\":\\\"WARN\\\",\\\"msg\\\":\\\"MCP server has no provenance information set, skipping image verification\\\",\\\"image\\\":\\\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\\"}\\n{\\\"time\\\":\\\"2026-10-05T05:08:32+08:00\\\",\\\"level\\\":\\\"INFO\\\",\\\"msg\\\":\\\"Image not found locally, pulling...\\\",\\\"image\\\":\\\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\\"}\\n{\\\"time\\\":\\\"2026-10-05T05:08:32+08:00\\\",\\\"level\\\":\\\"INFO\\\",\\\"msg\\\":\\\"pulling image\\\",\\\"image\\\":\\\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\\"}\\n{\\\"time\\\":\\\"2026-10-05T05:08:43+08:00\\\",\\\"level\\\":\\\"INFO\\\",\\\"msg\\\":\\\"logging to\\\",\\\"path\\\":\\\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data/toolhive/logs/skills-encrypted-use-20261005.log\\\"}\\n\"\n    },\n    {\n      \"label\": \"Original encrypted workload complete catalog\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"mcp\",\n        \"list\",\n        \"tools\",\n        \"--server\",\n        \"http://127.0.0.1:58529/mcp\",\n        \"--format\",\n        \"json\",\n        \"--timeout\",\n        \"8s\"\n      ],\n      \"pid\": 26872,\n      \"exit_code\": 0,\n      \"deadline_seconds\": 12,\n      \"seconds\": 0.046,\n      \"stdout\": \"{\\n  \\\"tools\\\": [\\n    {\\n      \\\"annotations\\\": {\\n        \\\"readOnlyHint\\\": true,\\n        \\\"destructiveHint\\\": false,\\n        \\\"idempotentHint\\\": true,\\n        \\\"openWorldHint\\\": false\\n      },\\n      \\\"description\\\": \\\"Get current time in a specific timezone\\\",\\n      \\\"inputSchema\\\": {\\n        \\\"properties\\\": {\\n          \\\"timezone\\\": {\\n            \\\"description\\\": \\\"IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'Asia/Kathmandu' as local timezone if no timezone provided by the user.\\\",\\n            \\\"type\\\": \\\"string\\\"\\n          }\\n        },\\n        \\\"required\\\": [\\n          \\\"timezone\\\"\\n        ],\\n        \\\"type\\\": \\\"object\\\"\\n      },\\n      \\\"name\\\": \\\"get_current_time\\\"\\n    },\\n    {\\n      \\\"annotations\\\": {\\n        \\\"readOnlyHint\\\": true,\\n        \\\"destructiveHint\\\": false,\\n        \\\"idempotentHint\\\": true,\\n        \\\"openWorldHint\\\": false\\n      },\\n      \\\"description\\\": \\\"Convert time between timezones\\\",\\n      \\\"inputSchema\\\": {\\n        \\\"properties\\\": {\\n          \\\"source_timezone\\\": {\\n            \\\"description\\\": \\\"Source IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'Asia/Kathmandu' as local timezone if no source timezone provided by the user.\\\",\\n            \\\"type\\\": \\\"string\\\"\\n          },\\n          \\\"target_timezone\\\": {\\n            \\\"description\\\": \\\"Target IANA timezone name (e.g., 'Asia/Tokyo', 'America/San_Francisco'). Use 'Asia/Kathmandu' as local timezone if no target timezone provided by the user.\\\",\\n            \\\"type\\\": \\\"string\\\"\\n          },\\n          \\\"time\\\": {\\n            \\\"description\\\": \\\"Time to convert in 24-hour format (HH:MM)\\\",\\n            \\\"type\\\": \\\"string\\\"\\n          }\\n        },\\n        \\\"required\\\": [\\n          \\\"source_timezone\\\",\\n          \\\"time\\\",\\n          \\\"target_timezone\\\"\\n        ],\\n        \\\"type\\\": \\\"object\\\"\\n      },\\n      \\\"name\\\": \\\"convert_time\\\"\\n    }\\n  ]\\n}\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Original encrypted workload actual current time\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"mcp\",\n        \"call\",\n        \"get_current_time\",\n        \"--server\",\n        \"http://127.0.0.1:58529/mcp\",\n        \"--args\",\n        \"{\\\"timezone\\\":\\\"Asia/Kathmandu\\\"}\",\n        \"--format\",\n        \"json\",\n        \"--timeout\",\n        \"8s\"\n      ],\n      \"pid\": 26873,\n      \"exit_code\": 0,\n      \"deadline_seconds\": 12,\n      \"seconds\": 0.046,\n      \"stdout\": \"{\\n  \\\"content\\\": [\\n    {\\n      \\\"type\\\": \\\"text\\\",\\n      \\\"text\\\": \\\"{\\\\n  \\\\\\\"timezone\\\\\\\": \\\\\\\"Asia/Kathmandu\\\\\\\",\\\\n  \\\\\\\"datetime\\\\\\\": \\\\\\\"2026-10-05T02:53:57+05:45\\\\\\\",\\\\n  \\\\\\\"day_of_week\\\\\\\": \\\\\\\"Monday\\\\\\\",\\\\n  \\\\\\\"is_dst\\\\\\\": false\\\\n}\\\"\\n    }\\n  ]\\n}\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Original encrypted workload useful conversion\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"mcp\",\n        \"call\",\n        \"convert_time\",\n        \"--server\",\n        \"http://127.0.0.1:58529/mcp\",\n        \"--args\",\n        \"{\\\"source_timezone\\\":\\\"Asia/Kathmandu\\\",\\\"time\\\":\\\"09:30\\\",\\\"target_timezone\\\":\\\"Asia/Shanghai\\\"}\",\n        \"--format\",\n        \"json\",\n        \"--timeout\",\n        \"8s\"\n      ],\n      \"pid\": 26874,\n      \"exit_code\": 0,\n      \"deadline_seconds\": 12,\n      \"seconds\": 0.055,\n      \"stdout\": \"{\\n  \\\"content\\\": [\\n    {\\n      \\\"type\\\": \\\"text\\\",\\n      \\\"text\\\": \\\"{\\\\n  \\\\\\\"source\\\\\\\": {\\\\n    \\\\\\\"timezone\\\\\\\": \\\\\\\"Asia/Kathmandu\\\\\\\",\\\\n    \\\\\\\"datetime\\\\\\\": \\\\\\\"2026-10-05T09:30:00+05:45\\\\\\\",\\\\n    \\\\\\\"day_of_week\\\\\\\": \\\\\\\"Monday\\\\\\\",\\\\n    \\\\\\\"is_dst\\\\\\\": false\\\\n  },\\\\n  \\\\\\\"target\\\\\\\": {\\\\n    \\\\\\\"timezone\\\\\\\": \\\\\\\"Asia/Shanghai\\\\\\\",\\\\n    \\\\\\\"datetime\\\\\\\": \\\\\\\"2026-10-05T11:45:00+08:00\\\\\\\",\\\\n    \\\\\\\"day_of_week\\\\\\\": \\\\\\\"Monday\\\\\\\",\\\\n    \\\\\\\"is_dst\\\\\\\": false\\\\n  },\\\\n  \\\\\\\"time_difference\\\\\\\": \\\\\\\"+2.25h\\\\\\\"\\\\n}\\\"\\n    }\\n  ]\\n}\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Native exact owned workload withdrawal before encrypted secret deletion\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"rm\",\n        \"skills-encrypted-use-20261005\"\n      ],\n      \"pid\": 27254,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 40,\n      \"seconds\": 0.169,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Original encrypted secret withdrawal\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"secret\",\n        \"delete\",\n        \"fixtureEncryptedTZ\"\n      ],\n      \"pid\": 27675,\n      \"exit_code\": 0,\n      \"deadline_seconds\": 25,\n      \"seconds\": 0.148,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Original fresh workload encrypted-secret missing refusal\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"run\",\n        \"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\",\n        \"--foreground\",\n        \"--name\",\n        \"skills-encrypted-use-20261005\",\n        \"--transport\",\n        \"stdio\",\n        \"--network\",\n        \"none\",\n        \"--permission-profile\",\n        \"none\",\n        \"--proxy-port\",\n        \"58529\",\n        \"--host\",\n        \"127.0.0.1\",\n        \"--secret\",\n        \"fixtureEncryptedTZ,target=TZ\",\n        \"--otel-metrics-enabled=false\",\n        \"--otel-tracing-enabled=false\",\n        \"--otel-metrics-on-transport-port=false\"\n      ],\n      \"pid\": 27681,\n      \"exit_code\": 1,\n      \"timed_out\": false,\n      \"deadline_seconds\": 18,\n      \"seconds\": 0.291,\n      \"stdout\": \"\",\n      \"stderr\": \"{\\\"time\\\":\\\"2026-10-05T05:09:17+08:00\\\",\\\"level\\\":\\\"WARN\\\",\\\"msg\\\":\\\"MCP server has no provenance information set, skipping image verification\\\",\\\"image\\\":\\\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\\"}\\n{\\\"time\\\":\\\"2026-10-05T05:09:17+08:00\\\",\\\"level\\\":\\\"ERROR\\\",\\\"msg\\\":\\\"workload failed with error\\\",\\\"workload\\\":\\\"skills-encrypted-use-20261005\\\",\\\"error\\\":\\\"failed to get secrets: secret not found: fixtureEncryptedTZ\\\"}\\n{\\\"time\\\":\\\"2026-10-05T05:09:17+08:00\\\",\\\"level\\\":\\\"INFO\\\",\\\"msg\\\":\\\"RunWorkload Exited. Error: failed to get secrets: secret not found: fixtureEncryptedTZ, stopping server \\\\\\\"skills-encrypted-use-20261005\\\\\\\"\\\"}\\n{\\\"time\\\":\\\"2026-10-05T05:09:17+08:00\\\",\\\"level\\\":\\\"WARN\\\",\\\"msg\\\":\\\"failed to get workload\\\",\\\"workload\\\":\\\"skills-encrypted-use-20261005\\\",\\\"error\\\":\\\"workload not found: no containers found (container: skills-encrypted-use-20261005): failed to inspect workload: workload not found: no containers found (container: skills-encrypted-use-20261005) (container: skills-encrypted-use-20261005)\\\"}\\nError: failed to get secrets: secret not found: fixtureEncryptedTZ\\n\"\n    },\n    {\n      \"label\": \"Original same-name encrypted fixture restoration\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"secret\",\n        \"set\",\n        \"fixtureEncryptedTZ\"\n      ],\n      \"pid\": 27887,\n      \"exit_code\": 0,\n      \"deadline_seconds\": 25,\n      \"seconds\": 0.151,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Original restored encrypted workload startup\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"run\",\n        \"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\",\n        \"--name\",\n        \"skills-encrypted-use-20261005\",\n        \"--transport\",\n        \"stdio\",\n        \"--network\",\n        \"none\",\n        \"--permission-profile\",\n        \"none\",\n        \"--proxy-port\",\n        \"58529\",\n        \"--host\",\n        \"127.0.0.1\",\n        \"--secret\",\n        \"fixtureEncryptedTZ,target=TZ\",\n        \"--otel-metrics-enabled=false\",\n        \"--otel-tracing-enabled=false\",\n        \"--otel-metrics-on-transport-port=false\"\n      ],\n      \"pid\": 27893,\n      \"exit_code\": 0,\n      \"deadline_seconds\": 30,\n      \"seconds\": 0.251,\n      \"stdout\": \"\",\n      \"stderr\": \"{\\\"time\\\":\\\"2026-10-05T05:09:28+08:00\\\",\\\"level\\\":\\\"WARN\\\",\\\"msg\\\":\\\"MCP server has no provenance information set, skipping image verification\\\",\\\"image\\\":\\\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\\"}\\n{\\\"time\\\":\\\"2026-10-05T05:09:28+08:00\\\",\\\"level\\\":\\\"INFO\\\",\\\"msg\\\":\\\"logging to\\\",\\\"path\\\":\\\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data/toolhive/logs/skills-encrypted-use-20261005.log\\\"}\\n\"\n    },\n    {\n      \"label\": \"Restored encrypted workload full native catalog\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"mcp\",\n        \"list\",\n        \"tools\",\n        \"--server\",\n        \"http://127.0.0.1:58529/mcp\",\n        \"--format\",\n        \"json\",\n        \"--timeout\",\n        \"8s\"\n      ],\n      \"pid\": 27903,\n      \"exit_code\": 1,\n      \"deadline_seconds\": 12,\n      \"seconds\": 0.037,\n      \"stdout\": \"\",\n      \"stderr\": \"Error: connect using both streamable-http and SSE transports: initialize MCP client: Get \\\"http://127.0.0.1:58529/mcp\\\": dial tcp 127.0.0.1:58529: connect: connection refused\\n\"\n    },\n    {\n      \"label\": \"Restored full native catalog after exact original readiness\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"mcp\",\n        \"list\",\n        \"tools\",\n        \"--server\",\n        \"http://127.0.0.1:58529/mcp\",\n        \"--format\",\n        \"json\",\n        \"--timeout\",\n        \"8s\"\n      ],\n      \"pid\": 28731,\n      \"exit_code\": 0,\n      \"deadline_seconds\": 12,\n      \"seconds\": 0.044,\n      \"stdout\": \"{\\n  \\\"tools\\\": [\\n    {\\n      \\\"annotations\\\": {\\n        \\\"readOnlyHint\\\": true,\\n        \\\"destructiveHint\\\": false,\\n        \\\"idempotentHint\\\": true,\\n        \\\"openWorldHint\\\": false\\n      },\\n      \\\"description\\\": \\\"Get current time in a specific timezone\\\",\\n      \\\"inputSchema\\\": {\\n        \\\"properties\\\": {\\n          \\\"timezone\\\": {\\n            \\\"description\\\": \\\"IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'Asia/Kathmandu' as local timezone if no timezone provided by the user.\\\",\\n            \\\"type\\\": \\\"string\\\"\\n          }\\n        },\\n        \\\"required\\\": [\\n          \\\"timezone\\\"\\n        ],\\n        \\\"type\\\": \\\"object\\\"\\n      },\\n      \\\"name\\\": \\\"get_current_time\\\"\\n    },\\n    {\\n      \\\"annotations\\\": {\\n        \\\"readOnlyHint\\\": true,\\n        \\\"destructiveHint\\\": false,\\n        \\\"idempotentHint\\\": true,\\n        \\\"openWorldHint\\\": false\\n      },\\n      \\\"description\\\": \\\"Convert time between timezones\\\",\\n      \\\"inputSchema\\\": {\\n        \\\"properties\\\": {\\n          \\\"source_timezone\\\": {\\n            \\\"description\\\": \\\"Source IANA timezone name (e.g., 'America/New_York', 'Europe/London'). Use 'Asia/Kathmandu' as local timezone if no source timezone provided by the user.\\\",\\n            \\\"type\\\": \\\"string\\\"\\n          },\\n          \\\"target_timezone\\\": {\\n            \\\"description\\\": \\\"Target IANA timezone name (e.g., 'Asia/Tokyo', 'America/San_Francisco'). Use 'Asia/Kathmandu' as local timezone if no target timezone provided by the user.\\\",\\n            \\\"type\\\": \\\"string\\\"\\n          },\\n          \\\"time\\\": {\\n            \\\"description\\\": \\\"Time to convert in 24-hour format (HH:MM)\\\",\\n            \\\"type\\\": \\\"string\\\"\\n          }\\n        },\\n        \\\"required\\\": [\\n          \\\"source_timezone\\\",\\n          \\\"time\\\",\\n          \\\"target_timezone\\\"\\n        ],\\n        \\\"type\\\": \\\"object\\\"\\n      },\\n      \\\"name\\\": \\\"convert_time\\\"\\n    }\\n  ]\\n}\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Restored original encrypted-workload useful task\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"mcp\",\n        \"call\",\n        \"convert_time\",\n        \"--server\",\n        \"http://127.0.0.1:58529/mcp\",\n        \"--args\",\n        \"{\\\"source_timezone\\\":\\\"Asia/Kathmandu\\\",\\\"time\\\":\\\"09:30\\\",\\\"target_timezone\\\":\\\"Asia/Shanghai\\\"}\",\n        \"--format\",\n        \"json\",\n        \"--timeout\",\n        \"8s\"\n      ],\n      \"pid\": 28732,\n      \"exit_code\": 0,\n      \"deadline_seconds\": 12,\n      \"seconds\": 0.049,\n      \"stdout\": \"{\\n  \\\"content\\\": [\\n    {\\n      \\\"type\\\": \\\"text\\\",\\n      \\\"text\\\": \\\"{\\\\n  \\\\\\\"source\\\\\\\": {\\\\n    \\\\\\\"timezone\\\\\\\": \\\\\\\"Asia/Kathmandu\\\\\\\",\\\\n    \\\\\\\"datetime\\\\\\\": \\\\\\\"2026-10-05T09:30:00+05:45\\\\\\\",\\\\n    \\\\\\\"day_of_week\\\\\\\": \\\\\\\"Monday\\\\\\\",\\\\n    \\\\\\\"is_dst\\\\\\\": false\\\\n  },\\\\n  \\\\\\\"target\\\\\\\": {\\\\n    \\\\\\\"timezone\\\\\\\": \\\\\\\"Asia/Shanghai\\\\\\\",\\\\n    \\\\\\\"datetime\\\\\\\": \\\\\\\"2026-10-05T11:45:00+08:00\\\\\\\",\\\\n    \\\\\\\"day_of_week\\\\\\\": \\\\\\\"Monday\\\\\\\",\\\\n    \\\\\\\"is_dst\\\\\\\": false\\\\n  },\\\\n  \\\\\\\"time_difference\\\\\\\": \\\\\\\"+2.25h\\\\\\\"\\\\n}\\\"\\n    }\\n  ]\\n}\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Final native exact owned workload removal\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"rm\",\n        \"skills-encrypted-use-20261005\"\n      ],\n      \"pid\": 29042,\n      \"exit_code\": 0,\n      \"deadline_seconds\": 40,\n      \"seconds\": 0.139,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Final native synthetic encrypted secret deletion\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"secret\",\n        \"delete\",\n        \"fixtureEncryptedTZ\"\n      ],\n      \"pid\": 29043,\n      \"exit_code\": 0,\n      \"deadline_seconds\": 25,\n      \"seconds\": 0.18,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Final isolated encrypted-store empty names\",\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"secret\",\n        \"list\"\n      ],\n      \"pid\": 29049,\n      \"exit_code\": 0,\n      \"deadline_seconds\": 25,\n      \"seconds\": 0.165,\n      \"stdout\": \"No secrets found\\n\",\n      \"stderr\": \"\"\n    }\n  ],\n  \"whole_goal_complete\": false,\n  \"private_file_content_or_hash_reads\": false,\n  \"phase\": \"encrypted_lifecycle_runtime_clean\",\n  \"native_exact_isolated_destination\": true,\n  \"protected_after_setup\": [\n    {\n      \"path\": \"/Users/yheng/Library/Application Support/toolhive/config.yaml\",\n      \"file_type\": 32768,\n      \"mode\": \"0o600\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3170433685,\n      \"size\": 294,\n      \"mtime_ns\": 1791089534804775513\n    },\n    {\n      \"path\": \"/Users/yheng/Library/Application Support/toolhive/secrets_encrypted\",\n      \"file_type\": 32768,\n      \"mode\": \"0o600\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3170456902,\n      \"size\": 65,\n      \"mtime_ns\": 1790868961512812061\n    }\n  ],\n  \"container_nonsecret_metadata\": {\n    \"id\": \"c41d6dc471bd793d71817b501ed24acf76413030064fda04cd61103ccde30988\",\n    \"image\": \"sha256:463ac07725588ebec79e9dd0d088e02f4335349f1903f407eff44d5358ebfccc\",\n    \"name\": \"/skills-encrypted-use-20261005\",\n    \"user\": \"appuser\",\n    \"privileged\": false,\n    \"network\": \"none\",\n    \"mounts\": [],\n    \"env_names\": [\n      \"MCP_TRANSPORT\",\n      \"TZ\",\n      \"PATH\",\n      \"PYTHON_VERSION\",\n      \"PYTHON_SHA256\",\n      \"PYTHONDONTWRITEBYTECODE\",\n      \"PYTHONUNBUFFERED\",\n      \"UV_TOOL_DIR\",\n      \"UV_TOOL_BIN_DIR\"\n    ],\n    \"public_TZ_present\": true,\n    \"actual_injected_encrypted_provider\": true\n  },\n  \"accepted_actual_encrypted_workload\": {\n    \"complete_catalog_local_zone\": \"Asia/Kathmandu\",\n    \"current_time_offset\": \"+05:45\",\n    \"actual_useful_conversion\": {\n      \"source\": {\n        \"timezone\": \"Asia/Kathmandu\",\n        \"datetime\": \"2026-10-05T09:30:00+05:45\",\n        \"day_of_week\": \"Monday\",\n        \"is_dst\": false\n      },\n      \"target\": {\n        \"timezone\": \"Asia/Shanghai\",\n        \"datetime\": \"2026-10-05T11:45:00+08:00\",\n        \"day_of_week\": \"Monday\",\n        \"is_dst\": false\n      },\n      \"time_difference\": \"+2.25h\"\n    },\n    \"fallback_environment_disabled\": true,\n    \"no_TOOLHIVE_SECRET_values_supplied\": true\n  },\n  \"workload_withdrawal_native_observation\": [\n    {\n      \"argv\": [\n        \"/opt/homebrew/bin/docker\",\n        \"inspect\",\n        \"skills-encrypted-use-20261005\"\n      ],\n      \"exit_code\": 1,\n      \"stdout\": \"[]\\n\",\n      \"stderr\": \"error: no such object: skills-encrypted-use-20261005\\n\"\n    },\n    {\n      \"argv\": [\n        \"/usr/sbin/lsof\",\n        \"-nP\",\n        \"-iTCP:58529\",\n        \"-sTCP:LISTEN\"\n      ],\n      \"exit_code\": 1,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    }\n  ],\n  \"revocation_boundary\": \"Store deletion plus exact workload withdrawal prevents fresh native startup. It does not remove a secret already injected into an existing process environment.\",\n  \"restored_readiness_observations\": [\n    {\n      \"argv\": [\n        \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\",\n        \"list\",\n        \"--format\",\n        \"json\"\n      ],\n      \"exit_code\": 0,\n      \"seconds\": 0.043,\n      \"stdout\": \"[\\n  {\\n    \\\"name\\\": \\\"skills-encrypted-use-20261005\\\",\\n    \\\"package\\\": \\\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\\",\\n    \\\"url\\\": \\\"http://127.0.0.1:58529/mcp\\\",\\n    \\\"port\\\": 58529,\\n    \\\"transport_type\\\": \\\"stdio\\\",\\n    \\\"proxy_mode\\\": \\\"streamable-http\\\",\\n    \\\"status\\\": \\\"running\\\",\\n    \\\"created_at\\\": \\\"2026-10-05T05:09:28.376999+08:00\\\",\\n    \\\"labels\\\": {\\n      \\\"org.opencontainers.image.description\\\": \\\"MCP server for mcp-server-time\\\",\\n      \\\"org.opencontainers.image.revision\\\": \\\"769ad13fc51d6c0491eb0c2f4f21b9d35725a73c\\\",\\n      \\\"org.opencontainers.image.source\\\": \\\"https://github.com/stacklok/dockyard\\\",\\n      \\\"org.opencontainers.image.title\\\": \\\"mcp-server-time\\\",\\n      \\\"org.opencontainers.image.vendor\\\": \\\"Stacklok\\\",\\n      \\\"org.opencontainers.image.version\\\": \\\"2026.8.18\\\"\\n    },\\n    \\\"group\\\": \\\"default\\\",\\n    \\\"started_at\\\": \\\"0001-01-01T00:00:00Z\\\"\\n  }\\n]\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"argv\": [\n        \"/usr/sbin/lsof\",\n        \"-nP\",\n        \"-iTCP:58529\",\n        \"-sTCP:LISTEN\"\n      ],\n      \"exit_code\": 0,\n      \"seconds\": 0.067,\n      \"stdout\": \"COMMAND   PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME\\nthv     27902 yheng   10u  IPv4 0x6d9581f204258f21      0t0  TCP 127.0.0.1:58529 (LISTEN)\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"argv\": [\n        \"/opt/homebrew/bin/docker\",\n        \"ps\",\n        \"-a\",\n        \"--format\",\n        \"{{.ID}} {{.Names}} {{.State}}\"\n      ],\n      \"exit_code\": 0,\n      \"seconds\": 0.028,\n      \"stdout\": \"3a31f996e41f skills-encrypted-use-20261005 running\\n746bc6168ba4 multica-frontend-1 running\\n36c0add6e674 multica-backend-1 running\\nacef275a4c8e multica-postgres-1 running\\n\",\n      \"stderr\": \"\"\n    }\n  ],\n  \"caller_readiness_gap\": \"Original run reports scheduling success before port/catalog readiness. Initial immediate catalog failed connection refused; preserve caller race, no auth retry or replacement process.\",\n  \"restoration_useful_result\": {\n    \"source\": {\n      \"timezone\": \"Asia/Kathmandu\",\n      \"datetime\": \"2026-10-05T09:30:00+05:45\",\n      \"day_of_week\": \"Monday\",\n      \"is_dst\": false\n    },\n    \"target\": {\n      \"timezone\": \"Asia/Shanghai\",\n      \"datetime\": \"2026-10-05T11:45:00+08:00\",\n      \"day_of_week\": \"Monday\",\n      \"is_dst\": false\n    },\n    \"time_difference\": \"+2.25h\"\n  },\n  \"continuation_closeout_observations\": [\n    {\n      \"label\": \"Revalidate original workload removal effect before any effectful retry\",\n      \"argv\": [\n        \"/opt/homebrew/bin/docker\",\n        \"inspect\",\n        \"skills-encrypted-use-20261005\"\n      ],\n      \"pid\": 49574,\n      \"exit_code\": 1,\n      \"timed_out\": false,\n      \"deadline_seconds\": 15,\n      \"seconds\": 0.042,\n      \"stdout\": \"[]\\n\",\n      \"stderr\": \"error: no such object: skills-encrypted-use-20261005\\n\"\n    },\n    {\n      \"label\": \"Exact trial listener absence\",\n      \"argv\": [\n        \"/usr/sbin/lsof\",\n        \"-nP\",\n        \"-iTCP:58529\",\n        \"-sTCP:LISTEN\"\n      ],\n      \"pid\": 49589,\n      \"exit_code\": 1,\n      \"timed_out\": false,\n      \"deadline_seconds\": 15,\n      \"seconds\": 0.07,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Exact trial image references dry-run\",\n      \"argv\": [\n        \"/opt/homebrew/bin/docker\",\n        \"ps\",\n        \"-a\",\n        \"--filter\",\n        \"ancestor=sha256:463ac07725588ebec79e9dd0d088e02f4335349f1903f407eff44d5358ebfccc\",\n        \"--format\",\n        \"{{.ID}} {{.Image}} {{.Names}}\"\n      ],\n      \"pid\": 49595,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 15,\n      \"seconds\": 0.02,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Native exact trial-only image removal after independently proved absence and no references\",\n      \"argv\": [\n        \"/opt/homebrew/bin/docker\",\n        \"image\",\n        \"rm\",\n        \"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\"\n      ],\n      \"pid\": 49596,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 15,\n      \"seconds\": 0.109,\n      \"stdout\": \"Untagged: ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\nDeleted: sha256:463ac07725588ebec79e9dd0d088e02f4335349f1903f407eff44d5358ebfccc\\nDeleted: sha256:f6fb57c5c47a1271d010e792b7397036c41f1b260489d71ae953fe8979e5634c\\nDeleted: sha256:f9e70c7761bfc74e5cc94b9f6c307ba720888c732299d338e914a8abe40ce8d6\\nDeleted: sha256:9da33b7bd9d039608712e97773bbb5e18e3d96290282ee8cc2e44fca51661aac\\nDeleted: sha256:f30832e296948541e2ce65bf14444bc67de9896df899f72edb35228ca4457299\\nDeleted: sha256:99a5b73519341e53e0457c50dae710a8bdd4d2c6d93734f261b1bd88048f5254\\nDeleted: sha256:6de96e5cf33af125c4c6e4e0d09cde667352bd377427692be31f003740961446\\nDeleted: sha256:26a687755819b2a168b8bc788f93c1a46c8efd64fd551edbf808c7141496faaf\\nDeleted: sha256:c01c35a040a25a51cd473910e3212a46d85fb700a6467c687f231d7edd47cbc1\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Exact image absence after native removal\",\n      \"argv\": [\n        \"/opt/homebrew/bin/docker\",\n        \"image\",\n        \"inspect\",\n        \"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\",\n        \"--format\",\n        \"{{json .Id}}\"\n      ],\n      \"pid\": 49603,\n      \"exit_code\": 1,\n      \"timed_out\": false,\n      \"deadline_seconds\": 15,\n      \"seconds\": 0.017,\n      \"stdout\": \"\\n\",\n      \"stderr\": \"Error response from daemon: No such image: ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\n\"\n    },\n    {\n      \"label\": \"Preserve actual foreign containers\",\n      \"argv\": [\n        \"/opt/homebrew/bin/docker\",\n        \"ps\",\n        \"-a\",\n        \"--format\",\n        \"{{.ID}} {{.Image}} {{.Names}} {{.State}}\"\n      ],\n      \"pid\": 49604,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 15,\n      \"seconds\": 0.015,\n      \"stdout\": \"746bc6168ba4 ghcr.io/multica-ai/multica-web multica-frontend-1 running\\n36c0add6e674 ghcr.io/multica-ai/multica-backend multica-backend-1 running\\nacef275a4c8e pgvector/pgvector multica-postgres-1 running\\n\",\n      \"stderr\": \"\"\n    }\n  ],\n  \"caller_cleanup_failure\": {\n    \"native_result_capture\": \"The first post-removal inspect observation was not persisted before the caller assertion failed; do not fabricate that missing output. Original complete invocation and traceback are retained separately.\",\n    \"prior_assertion\": \"r.returncode == 1 and 'No such object' in r.stderr\",\n    \"independent_current_result\": \"exit 1; error: no such object: skills-encrypted-use-20261005\",\n    \"root_cause\": \"Case-sensitive caller expectation disagreed with original Docker lower-case error. Native workload/secret removal already succeeded.\",\n    \"effectful_retries\": false,\n    \"classification\": \"caller_error_not_native_removal_failure\"\n  },\n  \"protected_after_runtime_cleanup\": [\n    {\n      \"path\": \"/Users/yheng/Library/Application Support/toolhive/config.yaml\",\n      \"file_type\": 32768,\n      \"mode\": \"0o600\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3170433685,\n      \"size\": 294,\n      \"mtime_ns\": 1791089534804775513\n    },\n    {\n      \"path\": \"/Users/yheng/Library/Application Support/toolhive/secrets_encrypted\",\n      \"file_type\": 32768,\n      \"mode\": \"0o600\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3170456902,\n      \"size\": 65,\n      \"mtime_ns\": 1790868961512812061\n    }\n  ],\n  \"runtime_withdrawal_accepted_at_utc\": \"2026-10-04T21:15:34.331866+00:00\",\n  \"real_secrets_used\": false,\n  \"private_ciphertext_or_secret_hash_exported\": false\n}\n"
+    },
+    {
+      "path": "results/original-invocations-and-caller-failures.json",
+      "bytes": 44469,
+      "sha256": "9d22332ce2ab18bc41b7f3d8ecacaa317d81f1edffd81d25632fddb762f6cd7b",
+      "mode": "0o644",
+      "complete_utf8_content": "{\n  \"schema\": \"original-toolhive-encrypted-public-invocations-v1\",\n  \"source\": \"Original Codex native command results; public fixture only; complete commands and outputs retained\",\n  \"thread_id\": \"019f746f-26be-7f11-965a-4f75e4a8e257\",\n  \"records\": [\n    {\n      \"type\": \"commandExecution\",\n      \"id\": \"exec-2e63d0d8-c5a8-49a6-810b-8adcce4fd32c\",\n      \"command\": \"/bin/zsh -lc \\\"/opt/homebrew/bin/python3.12 - <<'PY'\\nimport json,stat,subprocess,hashlib,os\\nfrom pathlib import Path\\nhome=Path.home();repo=home/'projects/personal-agent-skills';root=repo/'build/runtime/work/20261005-toolhive-encrypted-workload';protected=[]\\nfor p in [home/'Library/Application Support/toolhive/config.yaml',home/'Library/Application Support/toolhive/secrets_encrypted']:\\n s=p.lstat();protected.append({'path':str(p),'file_type':stat.S_IFMT(s.st_mode),'mode':oct(stat.S_IMODE(s.st_mode)),'uid':s.st_uid,'gid':s.st_gid,'device':s.st_dev,'inode':s.st_ino,'size':s.st_size,'mtime_ns':s.st_mtime_ns})\\nassert not root.exists() and not root.is_symlink();print(json.dumps({'dry_run':True,'source':'Original installed ToolHive Studio bundled helper and exact previously verified image digest; prior native encrypted-provider evidence reused, not replayed','binary':'/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv','HOME':str(home),'target_parent':str(root.parent),'exact_target':str(root),'newly_created_missing_ancestors':[str(x) for x in reversed(root.parents) if not x.exists()],'private_native_roots':['config','data','state','cache','runtime','tmp'],'public_evidence_roots':['results'],'native_secret_name':'fixtureEncryptedTZ','public_test_value':'Asia/Kathmandu','native_selector':'fixtureEncryptedTZ,target=TZ','TOOLHIVE_DISABLE_ENV_FALLBACK':'true','workload_name':'skills-encrypted-use-20261005','port':58529,'preserve_private_store_metadata':protected,'preserve_native_keychain':'Use original existing Keychain internally; no exact value read by caller, reset, write or export','accepted_if':'Encrypted-provider native injection into actual service, store withdrawal at fresh-workload boundary, same-name restoration and complete exact cleanup; synthetic scope, not professional account identity','deadline_seconds':240,'per_operation_deadline_required':True,'authentication_failure':'Stop dependent execution on first auth failure; no repeat prompts or helper fallback','no_live_settings_or_user_session_changes':True,'durable_owner':str(repo/'provenance'),'new_manager_controller_scheduler_or_ledger':False},ensure_ascii=False,indent=2))\\nPY\\\"\",\n      \"cwd\": \"/Users/yheng\",\n      \"status\": \"completed\",\n      \"exitCode\": 0,\n      \"durationMs\": 0,\n      \"output\": {\n        \"text\": \"{\\n  \\\"dry_run\\\": true,\\n  \\\"source\\\": \\\"Original installed ToolHive Studio bundled helper and exact previously verified image digest; prior native encrypted-provider evidence reused, not replayed\\\",\\n  \\\"binary\\\": \\\"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\\\",\\n  \\\"HOME\\\": \\\"/Users/yheng\\\",\\n  \\\"target_parent\\\": \\\"/Users/yheng/projects/personal-agent-skills/build/runtime/work\\\",\\n  \\\"exact_target\\\": \\\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload\\\",\\n  \\\"newly_created_missing_ancestors\\\": [\\n    \\\"/Users/yheng/projects/personal-agent-skills/build\\\",\\n    \\\"/Users/yheng/projects/personal-agent-skills/build/runtime\\\",\\n    \\\"/Users/yheng/projects/personal-agent-skills/build/runtime/work\\\"\\n  ],\\n  \\\"private_native_roots\\\": [\\n    \\\"config\\\",\\n    \\\"data\\\",\\n    \\\"state\\\",\\n    \\\"cache\\\",\\n    \\\"runtime\\\",\\n    \\\"tmp\\\"\\n  ],\\n  \\\"public_evidence_roots\\\": [\\n    \\\"results\\\"\\n  ],\\n  \\\"native_secret_name\\\": \\\"fixtureEncryptedTZ\\\",\\n  \\\"public_test_value\\\": \\\"Asia/Kathmandu\\\",\\n  \\\"native_selector\\\": \\\"fixtureEncryptedTZ,target=TZ\\\",\\n  \\\"TOOLHIVE_DISABLE_ENV_FALLBACK\\\": \\\"true\\\",\\n  \\\"workload_name\\\": \\\"skills-encrypted-use-20261005\\\",\\n  \\\"port\\\": 58529,\\n  \\\"preserve_private_store_metadata\\\": [\\n    {\\n      \\\"path\\\": \\\"/Users/yheng/Library/Application Support/toolhive/config.yaml\\\",\\n      \\\"file_type\\\": 32768,\\n      \\\"mode\\\": \\\"0o600\\\",\\n      \\\"uid\\\": 501,\\n      \\\"gid\\\": 20,\\n      \\\"device\\\": 16777229,\\n      \\\"inode\\\": 3170433685,\\n      \\\"size\\\": 294,\\n      \\\"mtime_ns\\\": 1791089534804775513\\n    },\\n    {\\n      \\\"path\\\": \\\"/Users/yheng/Library/Application Support/toolhive/secrets_encrypted\\\",\\n      \\\"file_type\\\": 32768,\\n      \\\"mode\\\": \\\"0o600\\\",\\n      \\\"uid\\\": 501,\\n      \\\"gid\\\": 20,\\n      \\\"device\\\": 16777229,\\n      \\\"inode\\\": 3170456902,\\n      \\\"size\\\": 65,\\n      \\\"mtime_ns\\\": 1790868961512812061\\n    }\\n  ],\\n  \\\"preserve_native_keychain\\\": \\\"Use original existing Keychain internally; no exact value read by caller, reset, write or export\\\",\\n  \\\"accepted_if\\\": \\\"Encrypted-provider native injection into actual service, store withdrawal at fresh-workload boundary, same-name restoration and complete exact cleanup; synthetic scope, not professional account identity\\\",\\n  \\\"deadline_seconds\\\": 240,\\n  \\\"per_operation_deadline_required\\\": true,\\n  \\\"authentication_failure\\\": \\\"Stop dependent execution on first auth failure; no repeat prompts or helper fallback\\\",\\n  \\\"no_live_settings_or_user_session_changes\\\": true,\\n  \\\"durable_owner\\\": \\\"/Users/yheng/projects/personal-agent-skills/provenance\\\",\\n  \\\"new_manager_controller_scheduler_or_ledger\\\": false\\n}\\n\",\n        \"truncated\": false\n      }\n    },\n    {\n      \"type\": \"commandExecution\",\n      \"id\": \"exec-09c91802-9fee-45d4-ad22-f6d0ac9f908c\",\n      \"command\": \"/bin/zsh -lc \\\"/opt/homebrew/bin/python3.12 - <<'PY'\\nfrom pathlib import Path\\nfrom datetime import datetime,timezone\\nimport json,os,stat,hashlib,subprocess,signal,time,socket\\nhome=Path.home();repo=home/'projects/personal-agent-skills';root=repo/'build/runtime/work/20261005-toolhive-encrypted-workload';binary='/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv';assert not root.exists();created=[];oldmask=os.umask(0o077)\\ntry:\\n for p in [repo/'build',repo/'build/runtime',repo/'build/runtime/work',root]:\\n  if not p.exists():p.mkdir(mode=0o700);created.append(str(p))\\n for label in ['config','data','state','cache','runtime','tmp','results']:(root/label).mkdir(mode=0o700)\\nfinally:os.umask(oldmask)\\nprotected=[home/'Library/Application Support/toolhive/config.yaml',home/'Library/Application Support/toolhive/secrets_encrypted']\\ndef meta(p):\\n s=p.lstat();return {'path':str(p),'file_type':stat.S_IFMT(s.st_mode),'mode':oct(stat.S_IMODE(s.st_mode)),'uid':s.st_uid,'gid':s.st_gid,'device':s.st_dev,'inode':s.st_ino,'size':s.st_size,'mtime_ns':s.st_mtime_ns}\\nenv={k:v for k,v in os.environ.items() if not k.startswith(('TOOLHIVE_','THV_','XDG_'))};env.update({'HOME':str(home),'XDG_CONFIG_HOME':str(root/'config'),'XDG_CONFIG_DIRS':str(root/'config'),'XDG_DATA_HOME':str(root/'data'),'XDG_DATA_DIRS':str(root/'data'),'XDG_STATE_HOME':str(root/'state'),'XDG_CACHE_HOME':str(root/'cache'),'XDG_RUNTIME_DIR':str(root/'runtime'),'TMPDIR':str(root/'tmp')+'/','TOOLHIVE_DISABLE_ENV_FALLBACK':'true'});\\nreceipt={'schema':'original-toolhive-encrypted-workload-v1','started_at_utc':datetime.now(timezone.utc).isoformat(),'root':str(root),'created_ancestors':created,'binary':binary,'binary_sha256':hashlib.sha256(Path(binary).read_bytes()).hexdigest(),'scope':'Original encrypted-store to actual synthetic workload; not professional identity or real secret transfer','authorization':'Existing native Keychain internal use, public isolated synthetic value, stop auth failure without repeat','protected_before':[meta(p) for p in protected],'native_process_roots':{k:v for k,v in env.items() if k.startswith('XDG_') or k in ['HOME','TMPDIR','TOOLHIVE_DISABLE_ENV_FALLBACK']},'image':'ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f','workload':'skills-encrypted-use-20261005','port':58529,'public_name':'fixtureEncryptedTZ','public_value':'Asia/Kathmandu','operations':[],'whole_goal_complete':False,'private_file_content_or_hash_reads':False,'phase':'setup'}\\noutfile=root/'results/native-encrypted-workload-receipt.json'\\ndef save():outfile.write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\\\\\\\\n')\\ndef invoke(args,label,value=None,deadline=25):\\n start=time.monotonic();p=subprocess.Popen([binary,*args],cwd=root,env=env,stdin=subprocess.PIPE if value is not None else subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.PIPE,start_new_session=True);timed=False\\n try:o,e=p.communicate(value,timeout=deadline)\\n except subprocess.TimeoutExpired:\\n  timed=True;os.killpg(p.pid,signal.SIGTERM)\\n  try:o,e=p.communicate(timeout=2)\\n  except subprocess.TimeoutExpired:os.killpg(p.pid,signal.SIGKILL);o,e=p.communicate(timeout=3)\\n result={'label':label,'argv':[binary,*args],'pid':p.pid,'exit_code':p.returncode,'deadline_seconds':deadline,'timed_out':timed,'seconds':round(time.monotonic()-start,3),'stdout':o.decode(),'stderr':e.decode()};receipt['operations'].append(result);save();assert p.returncode==0 and not timed,result;return o\\nsave()\\ntry:\\n invoke(['secret','provider','encrypted'],'Original isolated encrypted provider setup; existing Keychain internal reader')\\n assert all(meta(p)==prior for p,prior in zip(protected,receipt['protected_before']))\\n for p in [root/'config/toolhive/config.yaml',root/'data/toolhive/secrets_encrypted']:assert p.is_file() and not p.is_symlink()\\n receipt['native_exact_isolated_destination']=True;save()\\n invoke(['secret','set',receipt['public_name']],'Original encrypted-store synthetic input',b'Asia/Kathmandu\\\\\\\\n')\\n receipt['phase']='provider_and_public_secret_ready';receipt['protected_after_setup']=[meta(p) for p in protected];assert receipt['protected_after_setup']==receipt['protected_before'];save()\\n print(json.dumps({'native_encrypted_provider_setup_pass':True,'public_fixture_stored_by_original':True,'exact_private_paths_qualified':True,'real_store_metadata_unchanged':True,'native_private_ciphertext_or_key_not_read':True,'root':str(root),'receipt':str(outfile),'next':'Actual service injection/withdraw/refusal/restore, exact cleanup'}))\\nexcept BaseException as exc:\\n receipt['phase']='failed';receipt['failure']=type(exc).__name__+': '+str(exc);receipt['protected_after_failure']=[meta(p) for p in protected];save();raise\\nPY\\\"\",\n      \"cwd\": \"/Users/yheng\",\n      \"status\": \"completed\",\n      \"exitCode\": 0,\n      \"durationMs\": 1979,\n      \"output\": {\n        \"text\": \"{\\\"native_encrypted_provider_setup_pass\\\": true, \\\"public_fixture_stored_by_original\\\": true, \\\"exact_private_paths_qualified\\\": true, \\\"real_store_metadata_unchanged\\\": true, \\\"native_private_ciphertext_or_key_not_read\\\": true, \\\"root\\\": \\\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload\\\", \\\"receipt\\\": \\\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/results/native-encrypted-workload-receipt.json\\\", \\\"next\\\": \\\"Actual service injection/withdraw/refusal/restore, exact cleanup\\\"}\\n\",\n        \"truncated\": false\n      }\n    },\n    {\n      \"type\": \"commandExecution\",\n      \"id\": \"exec-7f668293-fab3-48f3-8cb1-cbac52e1e9c1\",\n      \"command\": \"/bin/zsh -lc \\\"/opt/homebrew/bin/python3.12 - <<'PY'\\nfrom pathlib import Path\\nimport json,subprocess,os,signal,time\\nroot=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload');p=root/'results/native-encrypted-workload-receipt.json';d=json.loads(p.read_text());assert d['phase']=='provider_and_public_secret_ready';binary=d['binary'];env={k:v for k,v in os.environ.items() if not k.startswith(('TOOLHIVE_','THV_','XDG_'))};env.update(d['native_process_roots']);argv=[binary,'run',d['image'],'--name',d['workload'],'--transport','stdio','--network','none','--permission-profile','none','--proxy-port',str(d['port']),'--host','127.0.0.1','--secret','fixtureEncryptedTZ,target=TZ','--otel-metrics-enabled=false','--otel-tracing-enabled=false','--otel-metrics-on-transport-port=false'];start=time.monotonic();child=subprocess.Popen(argv,cwd=root,env=env,stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.PIPE,start_new_session=True);timeout=False\\ntry:o,e=child.communicate(timeout=95)\\nexcept subprocess.TimeoutExpired:\\n timeout=True;os.killpg(child.pid,signal.SIGTERM)\\n try:o,e=child.communicate(timeout=2)\\n except subprocess.TimeoutExpired:os.killpg(child.pid,signal.SIGKILL);o,e=child.communicate(timeout=3)\\nr={'label':'Original encrypted-store secret-bearing workload launch','argv':argv,'pid':child.pid,'exit_code':child.returncode,'timed_out':timeout,'deadline_seconds':95,'seconds':round(time.monotonic()-start,3),'stdout':o.decode(),'stderr':e.decode()};d['operations'].append(r);d['phase']='workload_running' if child.returncode==0 and not timeout else 'workload_launch_failed';p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\\\\\\\\n');print(json.dumps(r));assert child.returncode==0 and not timeout\\nPY\\\"\",\n      \"cwd\": \"/Users/yheng\",\n      \"status\": \"completed\",\n      \"exitCode\": 0,\n      \"durationMs\": 11080,\n      \"output\": {\n        \"text\": \"{\\\"label\\\": \\\"Original encrypted-store secret-bearing workload launch\\\", \\\"argv\\\": [\\\"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\\\", \\\"run\\\", \\\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\\", \\\"--name\\\", \\\"skills-encrypted-use-20261005\\\", \\\"--transport\\\", \\\"stdio\\\", \\\"--network\\\", \\\"none\\\", \\\"--permission-profile\\\", \\\"none\\\", \\\"--proxy-port\\\", \\\"58529\\\", \\\"--host\\\", \\\"127.0.0.1\\\", \\\"--secret\\\", \\\"fixtureEncryptedTZ,target=TZ\\\", \\\"--otel-metrics-enabled=false\\\", \\\"--otel-tracing-enabled=false\\\", \\\"--otel-metrics-on-transport-port=false\\\"], \\\"pid\\\": 26030, \\\"exit_code\\\": 0, \\\"timed_out\\\": false, \\\"deadline_seconds\\\": 95, \\\"seconds\\\": 11.163, \\\"stdout\\\": \\\"Successfully pulled ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\\\n\\\", \\\"stderr\\\": \\\"{\\\\\\\"time\\\\\\\":\\\\\\\"2026-10-05T05:08:32+08:00\\\\\\\",\\\\\\\"level\\\\\\\":\\\\\\\"WARN\\\\\\\",\\\\\\\"msg\\\\\\\":\\\\\\\"MCP server has no provenance information set, skipping image verification\\\\\\\",\\\\\\\"image\\\\\\\":\\\\\\\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\\\\\\"}\\\\n{\\\\\\\"time\\\\\\\":\\\\\\\"2026-10-05T05:08:32+08:00\\\\\\\",\\\\\\\"level\\\\\\\":\\\\\\\"INFO\\\\\\\",\\\\\\\"msg\\\\\\\":\\\\\\\"Image not found locally, pulling...\\\\\\\",\\\\\\\"image\\\\\\\":\\\\\\\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\\\\\\"}\\\\n{\\\\\\\"time\\\\\\\":\\\\\\\"2026-10-05T05:08:32+08:00\\\\\\\",\\\\\\\"level\\\\\\\":\\\\\\\"INFO\\\\\\\",\\\\\\\"msg\\\\\\\":\\\\\\\"pulling image\\\\\\\",\\\\\\\"image\\\\\\\":\\\\\\\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\\\\\\"}\\\\n{\\\\\\\"time\\\\\\\":\\\\\\\"2026-10-05T05:08:43+08:00\\\\\\\",\\\\\\\"level\\\\\\\":\\\\\\\"INFO\\\\\\\",\\\\\\\"msg\\\\\\\":\\\\\\\"logging to\\\\\\\",\\\\\\\"path\\\\\\\":\\\\\\\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data/toolhive/logs/skills-encrypted-use-20261005.log\\\\\\\"}\\\\n\\\"}\\n\",\n        \"truncated\": false\n      }\n    },\n    {\n      \"type\": \"commandExecution\",\n      \"id\": \"exec-5eea7dc6-9af7-443e-b5ee-70639cf3a007\",\n      \"command\": \"/bin/zsh -lc \\\"/opt/homebrew/bin/python3.12 - <<'PY'\\nfrom pathlib import Path\\nimport json\\nr=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/results/native-encrypted-workload-receipt.json');d=json.loads(r.read_text());print(json.dumps({'current_phase':d['phase'],'known_terminal_native_calls':[{'pid':r['pid'],'label':r['label'],'exit':r['exit_code']} for r in d['operations']],'elapsed_scope':'owned workload launch handle retained; do not restart while it runs'}))\\nPY\\\"\",\n      \"cwd\": \"/Users/yheng\",\n      \"status\": \"completed\",\n      \"exitCode\": 0,\n      \"durationMs\": 0,\n      \"output\": {\n        \"text\": \"{\\\"current_phase\\\": \\\"workload_running\\\", \\\"known_terminal_native_calls\\\": [{\\\"pid\\\": 25139, \\\"label\\\": \\\"Original isolated encrypted provider setup; existing Keychain internal reader\\\", \\\"exit\\\": 0}, {\\\"pid\\\": 25463, \\\"label\\\": \\\"Original encrypted-store synthetic input\\\", \\\"exit\\\": 0}, {\\\"pid\\\": 26030, \\\"label\\\": \\\"Original encrypted-store secret-bearing workload launch\\\", \\\"exit\\\": 0}], \\\"elapsed_scope\\\": \\\"owned workload launch handle retained; do not restart while it runs\\\"}\\n\",\n        \"truncated\": false\n      }\n    },\n    {\n      \"type\": \"commandExecution\",\n      \"id\": \"exec-26a95d59-4830-4092-a7c2-de988a4da85a\",\n      \"command\": \"/bin/zsh -lc \\\"/opt/homebrew/bin/python3.12 - <<'PY'\\nfrom pathlib import Path\\nimport json,subprocess,os,signal,time,stat\\nroot=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload');p=root/'results/native-encrypted-workload-receipt.json';d=json.loads(p.read_text());assert d['phase']=='workload_running';binary=d['binary'];env={k:v for k,v in os.environ.items() if not k.startswith(('TOOLHIVE_','THV_','XDG_'))};env.update(d['native_process_roots']);endpoint=f'http://127.0.0.1:{d[\\\\\\\"port\\\\\\\"]}/mcp'\\ndef invoke(argv,label,deadline=12,return_json=False):\\n start=time.monotonic();child=subprocess.Popen(argv,cwd=root,env=env,stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.PIPE,start_new_session=True)\\n try:o,e=child.communicate(timeout=deadline)\\n except subprocess.TimeoutExpired:\\n  os.killpg(child.pid,signal.SIGKILL);o,e=child.communicate(timeout=3);raise\\n item={'label':label,'argv':argv,'pid':child.pid,'exit_code':child.returncode,'deadline_seconds':deadline,'seconds':round(time.monotonic()-start,3),'stdout':o.decode(),'stderr':e.decode()};d['operations'].append(item);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\\\\\\\\n');assert child.returncode==0,(label,e);return json.loads(o) if return_json else o\\ncatalog=invoke([binary,'mcp','list','tools','--server',endpoint,'--format','json','--timeout','8s'],'Original encrypted workload complete catalog',return_json=True);assert len(catalog['tools'])==2 and all('Asia/Kathmandu' in x['inputSchema']['properties'].get('timezone',x['inputSchema']['properties'].get('source_timezone'))['description'] for x in catalog['tools'])\\ncall=invoke([binary,'mcp','call','get_current_time','--server',endpoint,'--args','{\\\\\\\"timezone\\\\\\\":\\\\\\\"Asia/Kathmandu\\\\\\\"}','--format','json','--timeout','8s'],'Original encrypted workload actual current time',return_json=True);assert not call.get('isError',False);data=json.loads(call['content'][0]['text']);assert data['timezone']=='Asia/Kathmandu' and data['datetime'].endswith('+05:45')\\nconverted=invoke([binary,'mcp','call','convert_time','--server',endpoint,'--args','{\\\\\\\"source_timezone\\\\\\\":\\\\\\\"Asia/Kathmandu\\\\\\\",\\\\\\\"time\\\\\\\":\\\\\\\"09:30\\\\\\\",\\\\\\\"target_timezone\\\\\\\":\\\\\\\"Asia/Shanghai\\\\\\\"}','--format','json','--timeout','8s'],'Original encrypted workload useful conversion',return_json=True);assert not converted.get('isError',False);v=json.loads(converted['content'][0]['text']);assert 'T11:45:00+08:00' in v['target']['datetime'] and v['time_difference']=='+2.25h'\\nargv=['/opt/homebrew/bin/docker','inspect',d['workload']];inspect=subprocess.run(argv,capture_output=True,text=True,stdin=subprocess.DEVNULL,timeout=10);assert inspect.returncode==0;obj=json.loads(inspect.stdout)[0];c=obj['Config'];h=obj['HostConfig'];assert c['User']=='appuser' and not h['Privileged'] and h['NetworkMode']=='none' and not obj['Mounts'];assert 'TZ=Asia/Kathmandu' in c['Env'];d['container_nonsecret_metadata']={'id':obj['Id'],'image':obj['Image'],'name':obj['Name'],'user':c['User'],'privileged':h['Privileged'],'network':h['NetworkMode'],'mounts':obj['Mounts'],'env_names':[x.split('=',1)[0] for x in c['Env']],'public_TZ_present':True,'actual_injected_encrypted_provider':True};d['accepted_actual_encrypted_workload']={'complete_catalog_local_zone':'Asia/Kathmandu','current_time_offset':'+05:45','actual_useful_conversion':v,'fallback_environment_disabled':env['TOOLHIVE_DISABLE_ENV_FALLBACK']=='true','no_TOOLHIVE_SECRET_values_supplied':not any(k.startswith('TOOLHIVE_SECRET_') for k in env)};assert d['accepted_actual_encrypted_workload']['no_TOOLHIVE_SECRET_values_supplied'];d['phase']='encrypted_workload_use_accepted';p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\\\\\\\\n');print(json.dumps({'actual_native_encrypted_store_injection_pass':True,'current_time':data,'conversion':v,'nonroot_no_mounts_unprivileged_network_none':True,'fallback_environment_disabled':True,'no_existing_secret_read_or_private_hash':True,'withdraw_refusal_restoration_remaining':True}))\\nPY\\\"\",\n      \"cwd\": \"/Users/yheng\",\n      \"status\": \"completed\",\n      \"exitCode\": 0,\n      \"durationMs\": 117,\n      \"output\": {\n        \"text\": \"{\\\"actual_native_encrypted_store_injection_pass\\\": true, \\\"current_time\\\": {\\\"timezone\\\": \\\"Asia/Kathmandu\\\", \\\"datetime\\\": \\\"2026-10-05T02:53:57+05:45\\\", \\\"day_of_week\\\": \\\"Monday\\\", \\\"is_dst\\\": false}, \\\"conversion\\\": {\\\"source\\\": {\\\"timezone\\\": \\\"Asia/Kathmandu\\\", \\\"datetime\\\": \\\"2026-10-05T09:30:00+05:45\\\", \\\"day_of_week\\\": \\\"Monday\\\", \\\"is_dst\\\": false}, \\\"target\\\": {\\\"timezone\\\": \\\"Asia/Shanghai\\\", \\\"datetime\\\": \\\"2026-10-05T11:45:00+08:00\\\", \\\"day_of_week\\\": \\\"Monday\\\", \\\"is_dst\\\": false}, \\\"time_difference\\\": \\\"+2.25h\\\"}, \\\"nonroot_no_mounts_unprivileged_network_none\\\": true, \\\"fallback_environment_disabled\\\": true, \\\"no_existing_secret_read_or_private_hash\\\": true, \\\"withdraw_refusal_restoration_remaining\\\": true}\\n\",\n        \"truncated\": false\n      }\n    },\n    {\n      \"type\": \"commandExecution\",\n      \"id\": \"exec-aa39648b-37df-43a4-af7a-564df6dbef27\",\n      \"command\": \"/bin/zsh -lc \\\"/opt/homebrew/bin/python3.12 - <<'PY'\\nfrom pathlib import Path\\nimport json,subprocess,os,signal,time\\nroot=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload');p=root/'results/native-encrypted-workload-receipt.json';d=json.loads(p.read_text());assert d['phase']=='encrypted_workload_use_accepted';binary=d['binary'];env={k:v for k,v in os.environ.items() if not k.startswith(('TOOLHIVE_','THV_','XDG_'))};env.update(d['native_process_roots']);argv=[binary,'rm',d['workload']];start=time.monotonic();child=subprocess.Popen(argv,cwd=root,env=env,stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.PIPE,start_new_session=True);timed=False\\ntry:o,e=child.communicate(timeout=40)\\nexcept subprocess.TimeoutExpired:\\n timed=True;os.killpg(child.pid,signal.SIGTERM)\\n try:o,e=child.communicate(timeout=2)\\n except subprocess.TimeoutExpired:os.killpg(child.pid,signal.SIGKILL);o,e=child.communicate(timeout=3)\\nr={'label':'Native exact owned workload withdrawal before encrypted secret deletion','argv':argv,'pid':child.pid,'exit_code':child.returncode,'timed_out':timed,'deadline_seconds':40,'seconds':round(time.monotonic()-start,3),'stdout':o.decode(),'stderr':e.decode()};d['operations'].append(r);d['phase']='workload_withdrawn' if child.returncode==0 and not timed else 'withdrawal_incomplete';p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\\\\\\\\n');print(json.dumps(r));assert child.returncode==0 and not timed\\nPY\\\"\",\n      \"cwd\": \"/Users/yheng\",\n      \"status\": \"completed\",\n      \"exitCode\": 0,\n      \"durationMs\": 99,\n      \"output\": {\n        \"text\": \"{\\\"label\\\": \\\"Native exact owned workload withdrawal before encrypted secret deletion\\\", \\\"argv\\\": [\\\"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\\\", \\\"rm\\\", \\\"skills-encrypted-use-20261005\\\"], \\\"pid\\\": 27254, \\\"exit_code\\\": 0, \\\"timed_out\\\": false, \\\"deadline_seconds\\\": 40, \\\"seconds\\\": 0.169, \\\"stdout\\\": \\\"\\\", \\\"stderr\\\": \\\"\\\"}\\n\",\n        \"truncated\": false\n      }\n    },\n    {\n      \"type\": \"commandExecution\",\n      \"id\": \"exec-ce054e3b-f34e-498a-8f54-5d731bf43cd3\",\n      \"command\": \"/bin/zsh -lc \\\"/opt/homebrew/bin/python3.12 - <<'PY'\\nfrom pathlib import Path\\nimport json,subprocess,os,signal,time\\nroot=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload');p=root/'results/native-encrypted-workload-receipt.json';d=json.loads(p.read_text());assert d['phase']=='workload_withdrawn';binary=d['binary'];env={k:v for k,v in os.environ.items() if not k.startswith(('TOOLHIVE_','THV_','XDG_'))};env.update(d['native_process_roots']);observed=[]\\nfor argv in [['/opt/homebrew/bin/docker','inspect',d['workload']],['/usr/sbin/lsof','-nP','-iTCP:58529','-sTCP:LISTEN']]:\\n r=subprocess.run(argv,capture_output=True,text=True,stdin=subprocess.DEVNULL,timeout=10);observed.append({'argv':argv,'exit_code':r.returncode,'stdout':r.stdout,'stderr':r.stderr});assert r.returncode==1\\n if argv[0].endswith('lsof'):assert not r.stdout and not r.stderr\\nargv=[binary,'secret','delete',d['public_name']];start=time.monotonic();child=subprocess.Popen(argv,cwd=root,env=env,stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.PIPE,start_new_session=True)\\ntry:o,e=child.communicate(timeout=25)\\nexcept subprocess.TimeoutExpired:os.killpg(child.pid,signal.SIGKILL);child.communicate(timeout=3);raise\\nr={'label':'Original encrypted secret withdrawal','argv':argv,'pid':child.pid,'exit_code':child.returncode,'deadline_seconds':25,'seconds':round(time.monotonic()-start,3),'stdout':o.decode(),'stderr':e.decode()};d['operations'].append(r);d['workload_withdrawal_native_observation']=observed;p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\\\\\\\\n');assert child.returncode==0\\nargs=['run',d['image'],'--foreground','--name',d['workload'],'--transport','stdio','--network','none','--permission-profile','none','--proxy-port',str(d['port']),'--host','127.0.0.1','--secret','fixtureEncryptedTZ,target=TZ','--otel-metrics-enabled=false','--otel-tracing-enabled=false','--otel-metrics-on-transport-port=false'];argv=[binary,*args];start=time.monotonic();child=subprocess.Popen(argv,cwd=root,env=env,stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.PIPE,start_new_session=True);timed=False\\ntry:o,e=child.communicate(timeout=18)\\nexcept subprocess.TimeoutExpired:\\n timed=True;os.killpg(child.pid,signal.SIGTERM)\\n try:o,e=child.communicate(timeout=2)\\n except subprocess.TimeoutExpired:os.killpg(child.pid,signal.SIGKILL);o,e=child.communicate(timeout=3)\\nr={'label':'Original fresh workload encrypted-secret missing refusal','argv':argv,'pid':child.pid,'exit_code':child.returncode,'timed_out':timed,'deadline_seconds':18,'seconds':round(time.monotonic()-start,3),'stdout':o.decode(),'stderr':e.decode()};d['operations'].append(r);assert not timed and child.returncode\\\"'!=0 and b'\\\"'secret not found: fixtureEncryptedTZ' in e and not o;d['phase']='encrypted_withdrawal_refusal_accepted';d['revocation_boundary']='Store deletion plus exact workload withdrawal prevents fresh native startup. It does not remove a secret already injected into an existing process environment.';p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\\\\\\\\n');print(json.dumps({'native_encrypted_missing_secret_refusal':True,'exact_failure':r,'existing_process_credential_revocation_not_claimed':True,'next':'Same-name public fixture restore and actual original service output.'}))\\nPY\\\"\",\n      \"cwd\": \"/Users/yheng\",\n      \"status\": \"completed\",\n      \"exitCode\": 0,\n      \"durationMs\": 449,\n      \"output\": {\n        \"text\": \"{\\\"native_encrypted_missing_secret_refusal\\\": true, \\\"exact_failure\\\": {\\\"label\\\": \\\"Original fresh workload encrypted-secret missing refusal\\\", \\\"argv\\\": [\\\"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\\\", \\\"run\\\", \\\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\\", \\\"--foreground\\\", \\\"--name\\\", \\\"skills-encrypted-use-20261005\\\", \\\"--transport\\\", \\\"stdio\\\", \\\"--network\\\", \\\"none\\\", \\\"--permission-profile\\\", \\\"none\\\", \\\"--proxy-port\\\", \\\"58529\\\", \\\"--host\\\", \\\"127.0.0.1\\\", \\\"--secret\\\", \\\"fixtureEncryptedTZ,target=TZ\\\", \\\"--otel-metrics-enabled=false\\\", \\\"--otel-tracing-enabled=false\\\", \\\"--otel-metrics-on-transport-port=false\\\"], \\\"pid\\\": 27681, \\\"exit_code\\\": 1, \\\"timed_out\\\": false, \\\"deadline_seconds\\\": 18, \\\"seconds\\\": 0.291, \\\"stdout\\\": \\\"\\\", \\\"stderr\\\": \\\"{\\\\\\\"time\\\\\\\":\\\\\\\"2026-10-05T05:09:17+08:00\\\\\\\",\\\\\\\"level\\\\\\\":\\\\\\\"WARN\\\\\\\",\\\\\\\"msg\\\\\\\":\\\\\\\"MCP server has no provenance information set, skipping image verification\\\\\\\",\\\\\\\"image\\\\\\\":\\\\\\\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\\\\\\"}\\\\n{\\\\\\\"time\\\\\\\":\\\\\\\"2026-10-05T05:09:17+08:00\\\\\\\",\\\\\\\"level\\\\\\\":\\\\\\\"ERROR\\\\\\\",\\\\\\\"msg\\\\\\\":\\\\\\\"workload failed with error\\\\\\\",\\\\\\\"workload\\\\\\\":\\\\\\\"skills-encrypted-use-20261005\\\\\\\",\\\\\\\"error\\\\\\\":\\\\\\\"failed to get secrets: secret not found: fixtureEncryptedTZ\\\\\\\"}\\\\n{\\\\\\\"time\\\\\\\":\\\\\\\"2026-10-05T05:09:17+08:00\\\\\\\",\\\\\\\"level\\\\\\\":\\\\\\\"INFO\\\\\\\",\\\\\\\"msg\\\\\\\":\\\\\\\"RunWorkload Exited. Error: failed to get secrets: secret not found: fixtureEncryptedTZ, stopping server \\\\\\\\\\\\\\\"skills-encrypted-use-20261005\\\\\\\\\\\\\\\"\\\\\\\"}\\\\n{\\\\\\\"time\\\\\\\":\\\\\\\"2026-10-05T05:09:17+08:00\\\\\\\",\\\\\\\"level\\\\\\\":\\\\\\\"WARN\\\\\\\",\\\\\\\"msg\\\\\\\":\\\\\\\"failed to get workload\\\\\\\",\\\\\\\"workload\\\\\\\":\\\\\\\"skills-encrypted-use-20261005\\\\\\\",\\\\\\\"error\\\\\\\":\\\\\\\"workload not found: no containers found (container: skills-encrypted-use-20261005): failed to inspect workload: workload not found: no containers found (container: skills-encrypted-use-20261005) (container: skills-encrypted-use-20261005)\\\\\\\"}\\\\nError: failed to get secrets: secret not found: fixtureEncryptedTZ\\\\n\\\"}, \\\"existing_process_credential_revocation_not_claimed\\\": true, \\\"next\\\": \\\"Same-name public fixture restore and actual original service output.\\\"}\\n\",\n        \"truncated\": false\n      }\n    },\n    {\n      \"type\": \"commandExecution\",\n      \"id\": \"exec-9af6c6b7-ee81-4117-9598-3a739fa5801d\",\n      \"command\": \"/bin/zsh -lc \\\"/opt/homebrew/bin/python3.12 - <<'PY'\\nfrom pathlib import Path\\nimport json,subprocess,os,signal,time\\nroot=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload');p=root/'results/native-encrypted-workload-receipt.json';d=json.loads(p.read_text());assert d['phase']=='encrypted_withdrawal_refusal_accepted';binary=d['binary'];env={k:v for k,v in os.environ.items() if not k.startswith(('TOOLHIVE_','THV_','XDG_'))};env.update(d['native_process_roots'])\\ndef invoke(args,label,value=None,deadline=25):\\n argv=[binary,*args];child=subprocess.Popen(argv,cwd=root,env=env,stdin=subprocess.PIPE if value else subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.PIPE,start_new_session=True);start=time.monotonic()\\n try:o,e=child.communicate(value,timeout=deadline)\\n except subprocess.TimeoutExpired:os.killpg(child.pid,signal.SIGKILL);o,e=child.communicate(timeout=3);raise\\n r={'label':label,'argv':argv,'pid':child.pid,'exit_code':child.returncode,'deadline_seconds':deadline,'seconds':round(time.monotonic()-start,3),'stdout':o.decode(),'stderr':e.decode()};d['operations'].append(r);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\\\\\\\\n');assert child.returncode==0,r;return o\\ninvoke(['secret','set',d['public_name']],'Original same-name encrypted fixture restoration',b'Asia/Kathmandu\\\\\\\\n')\\ninvoke(['run',d['image'],'--name',d['workload'],'--transport','stdio','--network','none','--permission-profile','none','--proxy-port',str(d['port']),'--host','127.0.0.1','--secret','fixtureEncryptedTZ,target=TZ','--otel-metrics-enabled=false','--otel-tracing-enabled=false','--otel-metrics-on-transport-port=false'],'Original restored encrypted workload startup',deadline=30)\\nendpoint=f'http://127.0.0.1:{d[\\\\\\\"port\\\\\\\"]}/mcp';catalog=json.loads(invoke(['mcp','list','tools','--server',endpoint,'--format','json','--timeout','8s'],'Restored encrypted workload full native catalog',deadline=12));assert any('Asia/Kathmandu' in json.dumps(x) for x in catalog['tools'])\\ncall=json.loads(invoke(['mcp','call','convert_time','--server',endpoint,'--args','{\\\\\\\"source_timezone\\\\\\\":\\\\\\\"Asia/Kathmandu\\\\\\\",\\\\\\\"time\\\\\\\":\\\\\\\"09:30\\\\\\\",\\\\\\\"target_timezone\\\\\\\":\\\\\\\"Asia/Shanghai\\\\\\\"}','--format','json','--timeout','8s'],'Restored encrypted workload actual useful task',deadline=12));assert not call.get('isError',False);v=json.loads(call['content'][0]['text']);assert 'T11:45:00+08:00' in v['target']['datetime'];d['restoration_useful_result']=v;d['phase']='encrypted_full_lifecycle_accepted';p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\\\\\\\\n');print(json.dumps({'same_name_native_encrypted_restore_actual_service_pass':True,'useful_result':v,'encrypted_injection_withdrawal_refusal_restoration_complete':True,'professional_account_identity_unproved':True,'next':'Native exact removal, encrypted fixture deletion, public evidence preservation and exact private metadata-only cleanup.'}))\\nPY\\\"\",\n      \"cwd\": \"/Users/yheng\",\n      \"status\": \"failed\",\n      \"exitCode\": 1,\n      \"durationMs\": 356,\n      \"output\": {\n        \"text\": \"Traceback (most recent call last):\\n  File \\\"<stdin>\\\", line 11, in <module>\\n  File \\\"<stdin>\\\", line 8, in invoke\\nAssertionError: {'label': 'Restored encrypted workload full native catalog', 'argv': ['/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv', 'mcp', 'list', 'tools', '--server', 'http://127.0.0.1:58529/mcp', '--format', 'json', '--timeout', '8s'], 'pid': 27903, 'exit_code': 1, 'deadline_seconds': 12, 'seconds': 0.037, 'stdout': '', 'stderr': 'Error: connect using both streamable-http and SSE transports: initialize MCP client: Get \\\"http://127.0.0.1:58529/mcp\\\": dial tcp 127.0.0.1:58529: connect: connection refused\\\\n'}\\n\",\n        \"truncated\": false\n      }\n    },\n    {\n      \"type\": \"commandExecution\",\n      \"id\": \"exec-0cffeabc-eef0-41a8-a3a2-14fe9e04989c\",\n      \"command\": \"/bin/zsh -lc \\\"/opt/homebrew/bin/python3.12 - <<'PY'\\nfrom pathlib import Path\\nimport json,subprocess,os,time\\nroot=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload');p=root/'results/native-encrypted-workload-receipt.json';d=json.loads(p.read_text());binary=d['binary'];env={k:v for k,v in os.environ.items() if not k.startswith(('TOOLHIVE_','THV_','XDG_'))};env.update(d['native_process_roots']);d['phase']='restored_workload_startup_readiness_pending';results=[]\\nfor argv in [[binary,'list','--format','json'],['/usr/sbin/lsof','-nP','-iTCP:58529','-sTCP:LISTEN'],['/opt/homebrew/bin/docker','ps','-a','--format','{{.ID}} {{.Names}} {{.State}}']]:\\n t=time.monotonic();r=subprocess.run(argv,capture_output=True,text=True,env=env,cwd=root,stdin=subprocess.DEVNULL,timeout=12);results.append({'argv':argv,'exit_code':r.returncode,'seconds':round(time.monotonic()-t,3),'stdout':r.stdout,'stderr':r.stderr});print(json.dumps(results[-1]))\\nd['restored_readiness_observations']=results;d['caller_readiness_gap']='Original run reports scheduling success before port/catalog readiness. Initial immediate catalog failed connection refused; preserve caller race, no auth retry or replacement process.';p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\\\\\\\\n')\\nPY\\\"\",\n      \"cwd\": \"/Users/yheng\",\n      \"status\": \"completed\",\n      \"exitCode\": 0,\n      \"durationMs\": 48,\n      \"output\": {\n        \"text\": \"{\\\"argv\\\": [\\\"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\\\", \\\"list\\\", \\\"--format\\\", \\\"json\\\"], \\\"exit_code\\\": 0, \\\"seconds\\\": 0.043, \\\"stdout\\\": \\\"[\\\\n  {\\\\n    \\\\\\\"name\\\\\\\": \\\\\\\"skills-encrypted-use-20261005\\\\\\\",\\\\n    \\\\\\\"package\\\\\\\": \\\\\\\"ghcr.io/stacklok/dockyard/uvx/mcp-server-time@sha256:d13a74bd454622a57d4fc209413c7f4256897214c7a2815dbe048141b33b611f\\\\\\\",\\\\n    \\\\\\\"url\\\\\\\": \\\\\\\"http://127.0.0.1:58529/mcp\\\\\\\",\\\\n    \\\\\\\"port\\\\\\\": 58529,\\\\n    \\\\\\\"transport_type\\\\\\\": \\\\\\\"stdio\\\\\\\",\\\\n    \\\\\\\"proxy_mode\\\\\\\": \\\\\\\"streamable-http\\\\\\\",\\\\n    \\\\\\\"status\\\\\\\": \\\\\\\"running\\\\\\\",\\\\n    \\\\\\\"created_at\\\\\\\": \\\\\\\"2026-10-05T05:09:28.376999+08:00\\\\\\\",\\\\n    \\\\\\\"labels\\\\\\\": {\\\\n      \\\\\\\"org.opencontainers.image.description\\\\\\\": \\\\\\\"MCP server for mcp-server-time\\\\\\\",\\\\n      \\\\\\\"org.opencontainers.image.revision\\\\\\\": \\\\\\\"769ad13fc51d6c0491eb0c2f4f21b9d35725a73c\\\\\\\",\\\\n      \\\\\\\"org.opencontainers.image.source\\\\\\\": \\\\\\\"https://github.com/stacklok/dockyard\\\\\\\",\\\\n      \\\\\\\"org.opencontainers.image.title\\\\\\\": \\\\\\\"mcp-server-time\\\\\\\",\\\\n      \\\\\\\"org.opencontainers.image.vendor\\\\\\\": \\\\\\\"Stacklok\\\\\\\",\\\\n      \\\\\\\"org.opencontainers.image.version\\\\\\\": \\\\\\\"2026.8.18\\\\\\\"\\\\n    },\\\\n    \\\\\\\"group\\\\\\\": \\\\\\\"default\\\\\\\",\\\\n    \\\\\\\"started_at\\\\\\\": \\\\\\\"0001-01-01T00:00:00Z\\\\\\\"\\\\n  }\\\\n]\\\\n\\\", \\\"stderr\\\": \\\"\\\"}\\n{\\\"argv\\\": [\\\"/usr/sbin/lsof\\\", \\\"-nP\\\", \\\"-iTCP:58529\\\", \\\"-sTCP:LISTEN\\\"], \\\"exit_code\\\": 0, \\\"seconds\\\": 0.067, \\\"stdout\\\": \\\"COMMAND   PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME\\\\nthv     27902 yheng   10u  IPv4 0x6d9581f204258f21      0t0  TCP 127.0.0.1:58529 (LISTEN)\\\\n\\\", \\\"stderr\\\": \\\"\\\"}\\n{\\\"argv\\\": [\\\"/opt/homebrew/bin/docker\\\", \\\"ps\\\", \\\"-a\\\", \\\"--format\\\", \\\"{{.ID}} {{.Names}} {{.State}}\\\"], \\\"exit_code\\\": 0, \\\"seconds\\\": 0.028, \\\"stdout\\\": \\\"3a31f996e41f skills-encrypted-use-20261005 running\\\\n746bc6168ba4 multica-frontend-1 running\\\\n36c0add6e674 multica-backend-1 running\\\\nacef275a4c8e multica-postgres-1 running\\\\n\\\", \\\"stderr\\\": \\\"\\\"}\\n\",\n        \"truncated\": false\n      }\n    },\n    {\n      \"type\": \"commandExecution\",\n      \"id\": \"exec-369b14c9-b228-4fe2-b988-689de291ee3b\",\n      \"command\": \"/bin/zsh -lc \\\"/opt/homebrew/bin/python3.12 - <<'PY'\\nfrom pathlib import Path\\nimport json,subprocess,os,signal,time\\nroot=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload');p=root/'results/native-encrypted-workload-receipt.json';d=json.loads(p.read_text());assert d['phase']=='restored_workload_startup_readiness_pending';assert d['restored_readiness_observations'][1]['exit_code']==0 and '27902' in d['restored_readiness_observations'][1]['stdout'];binary=d['binary'];env={k:v for k,v in os.environ.items() if not k.startswith(('TOOLHIVE_','THV_','XDG_'))};env.update(d['native_process_roots']);endpoint=f'http://127.0.0.1:{d[\\\\\\\"port\\\\\\\"]}/mcp'\\nfor args,label in [(['mcp','list','tools','--server',endpoint,'--format','json','--timeout','8s'],'Restored full native catalog after exact original readiness'),(['mcp','call','convert_time','--server',endpoint,'--args','{\\\\\\\"source_timezone\\\\\\\":\\\\\\\"Asia/Kathmandu\\\\\\\",\\\\\\\"time\\\\\\\":\\\\\\\"09:30\\\\\\\",\\\\\\\"target_timezone\\\\\\\":\\\\\\\"Asia/Shanghai\\\\\\\"}','--format','json','--timeout','8s'],'Restored original encrypted-workload useful task')]:\\n argv=[binary,*args];child=subprocess.Popen(argv,cwd=root,env=env,stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.PIPE,start_new_session=True);start=time.monotonic()\\n try:o,e=child.communicate(timeout=12)\\n except subprocess.TimeoutExpired:os.killpg(child.pid,signal.SIGKILL);child.communicate(timeout=3);raise\\n r={'label':label,'argv':argv,'pid':child.pid,'exit_code':child.returncode,'deadline_seconds':12,'seconds':round(time.monotonic()-start,3),'stdout':o.decode(),'stderr':e.decode()};d['operations'].append(r);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\\\\\\\\n');assert child.returncode==0;output=json.loads(o);assert not output.get('isError',False)\\n if args[1]=='list':assert len(output['tools'])==2 and 'Asia/Kathmandu' in json.dumps(output)\\n else:\\n  v=json.loads(output['content'][0]['text']);assert 'T11:45:00+08:00' in v['target']['datetime'] and v['time_difference']=='+2.25h';d['restoration_useful_result']=v\\nassert 'restoration_useful_result' in d;d['phase']='encrypted_full_lifecycle_accepted';p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\\\\\\\\n');print(json.dumps({'original_encrypted_store_actual_workload_lifecycle_pass':True,'restored_useful_result':d['restoration_useful_result'],'caller_startup_race_preserved_not_hidden':True,'same_owned_native_service_not_restarted_for_observation':True,'professional_identity_and_active_process_secret_revocation_not_claimed':True}))\\nPY\\\"\",\n      \"cwd\": \"/Users/yheng\",\n      \"status\": \"completed\",\n      \"exitCode\": 0,\n      \"durationMs\": 8,\n      \"output\": {\n        \"text\": \"{\\\"original_encrypted_store_actual_workload_lifecycle_pass\\\": true, \\\"restored_useful_result\\\": {\\\"source\\\": {\\\"timezone\\\": \\\"Asia/Kathmandu\\\", \\\"datetime\\\": \\\"2026-10-05T09:30:00+05:45\\\", \\\"day_of_week\\\": \\\"Monday\\\", \\\"is_dst\\\": false}, \\\"target\\\": {\\\"timezone\\\": \\\"Asia/Shanghai\\\", \\\"datetime\\\": \\\"2026-10-05T11:45:00+08:00\\\", \\\"day_of_week\\\": \\\"Monday\\\", \\\"is_dst\\\": false}, \\\"time_difference\\\": \\\"+2.25h\\\"}, \\\"caller_startup_race_preserved_not_hidden\\\": true, \\\"same_owned_native_service_not_restarted_for_observation\\\": true, \\\"professional_identity_and_active_process_secret_revocation_not_claimed\\\": true}\\n\",\n        \"truncated\": false\n      }\n    },\n    {\n      \"type\": \"commandExecution\",\n      \"id\": \"exec-737bbc6c-dc6b-4619-ba25-828a4e7e2436\",\n      \"command\": \"/bin/zsh -lc \\\"/opt/homebrew/bin/python3.12 - <<'PY'\\nfrom pathlib import Path\\nimport json,subprocess,os,signal,time\\nroot=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload');p=root/'results/native-encrypted-workload-receipt.json';d=json.loads(p.read_text());assert d['phase']=='encrypted_full_lifecycle_accepted';binary=d['binary'];env={k:v for k,v in os.environ.items() if not k.startswith(('TOOLHIVE_','THV_','XDG_'))};env.update(d['native_process_roots'])\\nfor argv,label,deadline in [([binary,'rm',d['workload']],'Final native exact owned workload removal',40),([binary,'secret','delete',d['public_name']],'Final native synthetic encrypted secret deletion',25),([binary,'secret','list'],'Final isolated encrypted-store empty names',25)]:\\n start=time.monotonic();child=subprocess.Popen(argv,cwd=root,env=env,stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.PIPE,start_new_session=True)\\n try:o,e=child.communicate(timeout=deadline)\\n except subprocess.TimeoutExpired:\\n  os.killpg(child.pid,signal.SIGTERM)\\n  try:o,e=child.communicate(timeout=2)\\n  except subprocess.TimeoutExpired:os.killpg(child.pid,signal.SIGKILL);o,e=child.communicate(timeout=3)\\n  raise\\n r={'label':label,'argv':argv,'pid':child.pid,'exit_code':child.returncode,'deadline_seconds':deadline,'seconds':round(time.monotonic()-start,3),'stdout':o.decode(),'stderr':e.decode()};d['operations'].append(r);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\\\\\\\\n');assert child.returncode==0,r\\n if args if False else False: pass\\n if label.endswith('empty names'):assert o==b'No secrets found\\\\\\\\n'\\nfor argv in [['/opt/homebrew/bin/docker','inspect',d['workload']],['/usr/sbin/lsof','-nP','-iTCP:58529','-sTCP:LISTEN'],['/opt/homebrew/bin/docker','ps','-a','--format','{{.ID}} {{.Names}} {{.Image}}']]:\\n r=subprocess.run(argv,capture_output=True,text=True,stdin=subprocess.DEVNULL,timeout=10);d.setdefault('native_final_runtime_observations',[]).append({'argv':argv,'exit_code':r.returncode,'stdout':r.stdout,'stderr':r.stderr})\\n if argv[1]=='inspect':assert r.returncode==1 and 'No such object' in r.stderr\\n if argv[0].endswith('lsof'):assert r.returncode==1 and not r.stdout and not r.stderr\\n if argv[1]=='ps':assert r.returncode==0 and len(r.stdout.splitlines())==3 and 'skills-encrypted-use' not in r.stdout\\nargv=['/opt/homebrew/bin/docker','image','rm',d['image']];r=subprocess.run(argv,capture_output=True,text=True,stdin=subprocess.DEVNULL,timeout=15);d['operations'].append({'label':'Native exact trial-only image removal after absence/reference proof','argv':argv,'exit_code':r.returncode,'stdout':r.stdout,'stderr':r.stderr});assert r.returncode==0;d['phase']='encrypted_lifecycle_runtime_clean';d['real_secrets_used']=False;d['private_ciphertext_or_secret_hash_exported']=False;p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\\\\\\\\n');print(json.dumps({'native_workload_image_port_absent':True,'isolated_encrypted_fixture_secret_deleted':True,'foreign_containers_preserved':True,'receipt':str(p),'next':'Durable public evidence then metadata-only native fixture cleanup in this batch'}))\\nPY\\\"\",\n      \"cwd\": \"/Users/yheng\",\n      \"status\": \"failed\",\n      \"exitCode\": 1,\n      \"durationMs\": 449,\n      \"output\": {\n        \"text\": \"Traceback (most recent call last):\\n  File \\\"<stdin>\\\", line 17, in <module>\\nAssertionError\\n\",\n        \"truncated\": false\n      }\n    }\n  ]\n}\n"
+    }
+  ],
+  "accepted_scope": {
+    "encrypted_provider_actual_workload": true,
+    "complete_catalog_current_time_and_useful_conversion": true,
+    "fresh_workload_missing_secret_refusal": true,
+    "same_name_restore_and_actual_use": true,
+    "native_container_image_and_port_withdrawn": true
+  },
+  "unproved": [
+    "Professional account identity, scopes and actual professional secret workload",
+    "Revocation of a secret already injected into a running process",
+    "Human approval UI, all-Agent/runtime adoption",
+    "Hermes/Qwen same-existing-connection refresh/refusal/restoration",
+    "Other applicable useful tasks, normal account/profile startup and active-hourly behavior",
+    "ETHOS installed/adopter selected task-artifact completion contract"
+  ],
+  "preservation": {
+    "all_previous_719_literal_links_and_full_entry_hashes_verified": true,
+    "no_library_deployment_settings_or_credentials_changed": true,
+    "protected_real_ToolHive_store_metadata_unchanged": true,
+    "private_store_content_or_hash_exports": false,
+    "public_inputs_only": true
+  },
+  "working_directory_contract": {
+    "prior_ignore_file_complete_bytes": ".DS_Store\n__pycache__/\n",
+    "new_rule": "/build/",
+    "reason": "Generated native runtime state belongs to ignored build/; prevent accidental private-store staging. No tracked build files exist.",
+    "private_native_roots": [
+      "config",
+      "data",
+      "state",
+      "cache",
+      "runtime",
+      "tmp"
+    ],
+    "public_root": "results"
+  },
+  "batch_housekeeping": "Native container/image/port gone; original private runtime roots remain until public publication is verified, then exact metadata-only cleanup.",
+  "owner": "Existing Skills task and original ToolHive/Skills Manager/native consumer owners",
+  "next_action": "Publish complete public evidence normally, verify affected remote blobs and modes, then remove exact owned isolated roots and prove preserved native state. Continue the frozen whole-goal requirements.",
+  "review_by": "2026-10-05 12:00 Asia/Shanghai",
+  "whole_goal_complete": false,
+  "publication_preflight": {
+    "at_utc": "2026-10-04T21:18:39.060015+00:00",
+    "exact_scope": [
+      ".gitignore",
+      "README.md",
+      "provenance/agents-installed-2026-09-30.md",
+      "provenance/toolhive-encrypted-workload-20261005.json"
+    ],
+    "complete_public_scan_bytes": 840807,
+    "original_native_operations": [
+      {
+        "label": "Exact owned source delta",
+        "argv": [
+          "/usr/bin/git",
+          "status",
+          "--porcelain=v1"
+        ],
+        "pid": 58207,
+        "exit_code": 0,
+        "timed_out": false,
+        "deadline_seconds": 20,
+        "seconds": 0.036,
+        "stdout": " M .gitignore\n M README.md\n M provenance/agents-installed-2026-09-30.md\n?? provenance/toolhive-encrypted-workload-20261005.json\n",
+        "stderr": ""
+      },
+      {
+        "label": "Full exact changed public content native secret scan",
+        "argv": [
+          "/opt/homebrew/bin/gitleaks",
+          "stdin",
+          "--no-banner",
+          "--no-color",
+          "--redact",
+          "--timeout",
+          "15"
+        ],
+        "pid": 58209,
+        "exit_code": 0,
+        "timed_out": false,
+        "deadline_seconds": 20,
+        "seconds": 0.327,
+        "stdout": "",
+        "stderr": "5:18AM INF scanned ~840807 bytes (840.81 KB) in 318ms\n5:18AM INF no leaks found\n"
+      },
+      {
+        "label": "Exact original forge API identity",
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "user",
+          "--jq",
+          "{login,id}"
+        ],
+        "pid": 58213,
+        "exit_code": 0,
+        "timed_out": false,
+        "deadline_seconds": 20,
+        "seconds": 0.87,
+        "stdout": "{\"id\":45229598,\"login\":\"HengYangDS\"}\n",
+        "stderr": ""
+      },
+      {
+        "label": "Exact original forge main before publication",
+        "argv": [
+          "/usr/bin/git",
+          "ls-remote",
+          "https://github.com/HengYangDS/personal-agent-skills.git",
+          "refs/heads/main"
+        ],
+        "pid": 58228,
+        "exit_code": 0,
+        "timed_out": false,
+        "deadline_seconds": 25,
+        "seconds": 2.116,
+        "stdout": "65a8aa49496b588907db92a90b756e05a3f02a5f\trefs/heads/main\n",
+        "stderr": ""
+      },
+      {
+        "label": "Existing original signer agent socket metadata",
+        "argv": [
+          "/bin/launchctl",
+          "getenv",
+          "SSH_AUTH_SOCK"
+        ],
+        "pid": 58355,
+        "exit_code": 0,
+        "timed_out": false,
+        "deadline_seconds": 10,
+        "seconds": 0.005,
+        "stdout": "/var/run/com.apple.launchd.uhNjexgugG/Listeners\n",
+        "stderr": ""
+      },
+      {
+        "label": "Existing signer availability without new credential read/load",
+        "argv": [
+          "/usr/bin/ssh-add",
+          "-T",
+          "/Users/yheng/.ssh/id_ed25519_github_signing_yheng_20260717.pub"
+        ],
+        "pid": 58356,
+        "exit_code": 0,
+        "timed_out": false,
+        "deadline_seconds": 10,
+        "seconds": 0.008,
+        "stdout": "",
+        "stderr": ""
+      }
+    ],
+    "same_existing_identity_route_no_global_config_or_key_load": true,
+    "working_build_files_ignored_not_staged": true
+  }
+}
