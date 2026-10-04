@@ -1,0 +1,583 @@
+{
+  "schema": "native-Claude-evidence-review-publication-v1",
+  "started_at_utc": "2026-10-04T21:50:33.430392+00:00",
+  "source_parent": "/Users/yheng/projects/personal-agent-skills",
+  "source_preimage_head": "624665a8b27febdccf115742164b247cccad8d5d",
+  "exact_core_paths": [
+    "provenance/agents-installed-2026-09-30.md",
+    "provenance/claude-native-evidence-review-20261005.json"
+  ],
+  "operations": [
+    {
+      "label": "Original authenticated exact forge identity",
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "user",
+        "--jq",
+        "{login,id}"
+      ],
+      "pid": 2240,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 1.16,
+      "stdout": "{\"id\":45229598,\"login\":\"HengYangDS\"}\n",
+      "stderr": ""
+    },
+    {
+      "label": "Source HEAD before core evidence publication",
+      "argv": [
+        "/usr/bin/git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "pid": 2279,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.012,
+      "stdout": "624665a8b27febdccf115742164b247cccad8d5d\n",
+      "stderr": ""
+    },
+    {
+      "label": "Original normal HTTPS remote main before next publication",
+      "argv": [
+        "/usr/bin/git",
+        "ls-remote",
+        "https://github.com/HengYangDS/personal-agent-skills.git",
+        "refs/heads/main"
+      ],
+      "pid": 2280,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 2.1,
+      "stdout": "624665a8b27febdccf115742164b247cccad8d5d\trefs/heads/main\n",
+      "stderr": ""
+    },
+    {
+      "label": "Resolve existing original signer socket",
+      "argv": [
+        "/bin/launchctl",
+        "getenv",
+        "SSH_AUTH_SOCK"
+      ],
+      "pid": 2336,
+      "deadline_seconds": 10,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.005,
+      "stdout": "/var/run/com.apple.launchd.uhNjexgugG/Listeners\n",
+      "stderr": ""
+    },
+    {
+      "label": "Native original no-prompt signing availability",
+      "argv": [
+        "/usr/bin/ssh-add",
+        "-T",
+        "/Users/yheng/.ssh/id_ed25519_github_signing_yheng_20260717.pub"
+      ],
+      "pid": 2337,
+      "deadline_seconds": 10,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.009,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "Complete fixed preimage remote closeout read provenance/toolhive-encrypted-workload-20261005-publication.json",
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/contents/provenance/toolhive-encrypted-workload-20261005-publication.json?ref=624665a8b27febdccf115742164b247cccad8d5d",
+        "-H",
+        "Accept: application/vnd.github.raw+json"
+      ],
+      "pid": 2339,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.962,
+      "stdout": "{\n  \"schema\": \"original-toolhive-encrypted-workload-publication-v1\",\n  \"started_at_utc\": \"2026-10-04T21:19:06.459861+00:00\",\n  \"source_parent\": \"/Users/yheng/projects/personal-agent-skills\",\n  \"preimage_head\": \"65a8aa49496b588907db92a90b756e05a3f02a5f\",\n  \"exact_paths\": [\n    \".gitignore\",\n    \"README.md\",\n    \"provenance/agents-installed-2026-09-30.md\",\n    \"provenance/toolhive-encrypted-workload-20261005.json\"\n  ],\n  \"operations\": [\n    {\n      \"label\": \"Resolve existing original signer socket\",\n      \"argv\": [\n        \"/bin/launchctl\",\n        \"getenv\",\n        \"SSH_AUTH_SOCK\"\n      ],\n      \"pid\": 67990,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 10,\n      \"seconds\": 0.005,\n      \"stdout\": \"/var/run/com.apple.launchd.uhNjexgugG/Listeners\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Existing original signer native no-prompt preflight\",\n      \"argv\": [\n        \"/usr/bin/ssh-add\",\n        \"-T\",\n        \"/Users/yheng/.ssh/id_ed25519_github_signing_yheng_20260717.pub\"\n      ],\n      \"pid\": 67991,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 10,\n      \"seconds\": 0.006,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Current source HEAD\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"rev-parse\",\n        \"HEAD\"\n      ],\n      \"pid\": 67992,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 20,\n      \"seconds\": 0.014,\n      \"stdout\": \"65a8aa49496b588907db92a90b756e05a3f02a5f\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Native index preimage\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"diff\",\n        \"--cached\",\n        \"--name-only\"\n      ],\n      \"pid\": 67993,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 20,\n      \"seconds\": 0.014,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Exact changed path preimage\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"status\",\n        \"--porcelain=v1\"\n      ],\n      \"pid\": 67994,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 20,\n      \"seconds\": 0.026,\n      \"stdout\": \" M .gitignore\\n M README.md\\n M provenance/agents-installed-2026-09-30.md\\n?? provenance/toolhive-encrypted-workload-20261005.json\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Full current four-file public source scan\",\n      \"argv\": [\n        \"/opt/homebrew/bin/gitleaks\",\n        \"stdin\",\n        \"--no-banner\",\n        \"--no-color\",\n        \"--redact\",\n        \"--timeout\",\n        \"15\"\n      ],\n      \"pid\": 67998,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 20,\n      \"seconds\": 0.404,\n      \"stdout\": \"\",\n      \"stderr\": \"5:19AM INF scanned ~844045 bytes (844.04 KB) in 392ms\\n5:19AM INF no leaks found\\n\"\n    },\n    {\n      \"label\": \"Native stage exact four public source paths\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"add\",\n        \"--\",\n        \".gitignore\",\n        \"README.md\",\n        \"provenance/agents-installed-2026-09-30.md\",\n        \"provenance/toolhive-encrypted-workload-20261005.json\"\n      ],\n      \"pid\": 68061,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 20,\n      \"seconds\": 0.029,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Exact staged path acceptance\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"diff\",\n        \"--cached\",\n        \"--name-only\"\n      ],\n      \"pid\": 68062,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 20,\n      \"seconds\": 0.018,\n      \"stdout\": \".gitignore\\nREADME.md\\nprovenance/agents-installed-2026-09-30.md\\nprovenance/toolhive-encrypted-workload-20261005.json\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Native staged whitespace acceptance\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"diff\",\n        \"--cached\",\n        \"--check\"\n      ],\n      \"pid\": 68063,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 20,\n      \"seconds\": 0.021,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Complete staged public content .gitignore\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"show\",\n        \":.gitignore\"\n      ],\n      \"pid\": 68072,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 20,\n      \"seconds\": 0.02,\n      \"stderr\": \"\",\n      \"complete_staged_sha256\": \"381f6519df4bf82548e019cb64338c2b7ba78052a9d918cb89d9d0c0ff166e77\"\n    },\n    {\n      \"label\": \"Complete staged public content README.md\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"show\",\n        \":README.md\"\n      ],\n      \"pid\": 68081,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 20,\n      \"seconds\": 0.018,\n      \"stderr\": \"\",\n      \"complete_staged_sha256\": \"1eecd73081f0c92100fdf2dac55b2b5cb23e91d831ce853e65c1929b758e7cba\"\n    },\n    {\n      \"label\": \"Complete staged public content provenance/agents-installed-2026-09-30.md\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"show\",\n        \":provenance/agents-installed-2026-09-30.md\"\n      ],\n      \"pid\": 68082,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 20,\n      \"seconds\": 0.018,\n      \"stderr\": \"\",\n      \"complete_staged_sha256\": \"ecca1d34252843d2893fc31a646d0b263a4bc7bea00fff9a8b823e609129fd17\"\n    },\n    {\n      \"label\": \"Complete staged public content provenance/toolhive-encrypted-workload-20261005.json\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"show\",\n        \":provenance/toolhive-encrypted-workload-20261005.json\"\n      ],\n      \"pid\": 68083,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 20,\n      \"seconds\": 0.017,\n      \"stderr\": \"\",\n      \"complete_staged_sha256\": \"7e54fb75da82b1da1bf201f0b8e89cc934fc2cf0abc374b51bd8581ddf99735f\"\n    },\n    {\n      \"label\": \"Normal signed exact source publication commit\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"-c\",\n        \"user.name=Yang HENG\",\n        \"-c\",\n        \"user.email=hengyang.2003@tsinghua.org.cn\",\n        \"commit\",\n        \"-S\",\n        \"-m\",\n        \"docs: qualify native encrypted ToolHive workload lifecycle\"\n      ],\n      \"pid\": 68084,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 25,\n      \"seconds\": 0.295,\n      \"stdout\": \"[main 6b65c39] docs: qualify native encrypted ToolHive workload lifecycle\\n 4 files changed, 910 insertions(+), 1 deletion(-)\\n create mode 100644 provenance/toolhive-encrypted-workload-20261005.json\\n\",\n      \"stderr\": \"`.pre-commit-config.yaml` config file not found. Skipping `pre-commit`.\\n\"\n    },\n    {\n      \"label\": \"Created source commit\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"rev-parse\",\n        \"HEAD\"\n      ],\n      \"pid\": 68097,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 20,\n      \"seconds\": 0.014,\n      \"stdout\": \"6b65c39e6a142e34e3a71946e810dcad6c32bf9c\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Original Git signature verification\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"verify-commit\",\n        \"6b65c39e6a142e34e3a71946e810dcad6c32bf9c\"\n      ],\n      \"pid\": 68098,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 20,\n      \"seconds\": 0.111,\n      \"stdout\": \"\",\n      \"stderr\": \"Good \\\"git\\\" signature for hengyang.2003@tsinghua.org.cn with ED25519 key SHA256:ZfSrDswWahkJTv2JA7kUT2GR1HJGnsah00pB1vtGDF0\\n\"\n    },\n    {\n      \"label\": \"Native ordinary no-force authenticated HTTPS publication\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"push\",\n        \"https://github.com/HengYangDS/personal-agent-skills.git\",\n        \"HEAD:refs/heads/main\"\n      ],\n      \"pid\": 68102,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 35,\n      \"seconds\": 2.723,\n      \"stdout\": \"\",\n      \"stderr\": \"To https://github.com/HengYangDS/personal-agent-skills.git\\n   65a8aa4..6b65c39  HEAD -> main\\n\"\n    },\n    {\n      \"label\": \"Exact remote main after normal push\",\n      \"argv\": [\n        \"/usr/bin/git\",\n        \"ls-remote\",\n        \"https://github.com/HengYangDS/personal-agent-skills.git\",\n        \"refs/heads/main\"\n      ],\n      \"pid\": 68252,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 25,\n      \"seconds\": 1.906,\n      \"stdout\": \"6b65c39e6a142e34e3a71946e810dcad6c32bf9c\\trefs/heads/main\\n\",\n      \"stderr\": \"\"\n    }\n  ],\n  \"whole_goal_complete\": false,\n  \"publication_complete\": true,\n  \"manifest\": [\n    {\n      \"path\": \".gitignore\",\n      \"bytes\": 31,\n      \"sha256\": \"381f6519df4bf82548e019cb64338c2b7ba78052a9d918cb89d9d0c0ff166e77\",\n      \"filesystem_mode\": \"0o644\"\n    },\n    {\n      \"path\": \"README.md\",\n      \"bytes\": 38938,\n      \"sha256\": \"1eecd73081f0c92100fdf2dac55b2b5cb23e91d831ce853e65c1929b758e7cba\",\n      \"filesystem_mode\": \"0o644\"\n    },\n    {\n      \"path\": \"provenance/agents-installed-2026-09-30.md\",\n      \"bytes\": 682413,\n      \"sha256\": \"ecca1d34252843d2893fc31a646d0b263a4bc7bea00fff9a8b823e609129fd17\",\n      \"filesystem_mode\": \"0o644\"\n    },\n    {\n      \"path\": \"provenance/toolhive-encrypted-workload-20261005.json\",\n      \"bytes\": 122659,\n      \"sha256\": \"7e54fb75da82b1da1bf201f0b8e89cc934fc2cf0abc374b51bd8581ddf99735f\",\n      \"filesystem_mode\": \"0o644\"\n    }\n  ],\n  \"head\": \"6b65c39e6a142e34e3a71946e810dcad6c32bf9c\",\n  \"ordinary_push_and_signature_accepted\": true,\n  \"full_remote_blob_readback_pending\": false,\n  \"credential_or_remote_config_changed\": false,\n  \"completed_push_at_utc\": \"2026-10-04T21:19:12.121107+00:00\",\n  \"full_remote_blob_readback\": [\n    {\n      \"path\": \".gitignore\",\n      \"bytes\": 31,\n      \"sha256\": \"381f6519df4bf82548e019cb64338c2b7ba78052a9d918cb89d9d0c0ff166e77\",\n      \"filesystem_mode\": \"0o644\",\n      \"remote_blob\": \"96c616fa2616afce3c0d9358b2703eb410bba2eb\",\n      \"remote_git_mode\": \"100644\",\n      \"complete_remote_read_matches\": true\n    },\n    {\n      \"path\": \"README.md\",\n      \"bytes\": 38938,\n      \"sha256\": \"1eecd73081f0c92100fdf2dac55b2b5cb23e91d831ce853e65c1929b758e7cba\",\n      \"filesystem_mode\": \"0o644\",\n      \"remote_blob\": \"6905d3a676f6edf6140a7bd0b9091dd061924c99\",\n      \"remote_git_mode\": \"100644\",\n      \"complete_remote_read_matches\": true\n    },\n    {\n      \"path\": \"provenance/agents-installed-2026-09-30.md\",\n      \"bytes\": 682413,\n      \"sha256\": \"ecca1d34252843d2893fc31a646d0b263a4bc7bea00fff9a8b823e609129fd17\",\n      \"filesystem_mode\": \"0o644\",\n      \"remote_blob\": \"a9f15afeaa38c980bed0c6959e72457b643fbe03\",\n      \"remote_git_mode\": \"100644\",\n      \"complete_remote_read_matches\": true\n    },\n    {\n      \"path\": \"provenance/toolhive-encrypted-workload-20261005.json\",\n      \"bytes\": 122659,\n      \"sha256\": \"7e54fb75da82b1da1bf201f0b8e89cc934fc2cf0abc374b51bd8581ddf99735f\",\n      \"filesystem_mode\": \"0o644\",\n      \"remote_blob\": \"15a685f5ad85e43f0c8f454b72fe32df37db71b9\",\n      \"remote_git_mode\": \"100644\",\n      \"complete_remote_read_matches\": true\n    }\n  ],\n  \"full_remote_tree_readback\": {\n    \"sha\": \"6b65c39e6a142e34e3a71946e810dcad6c32bf9c\",\n    \"entries\": 3311,\n    \"truncated\": false\n  },\n  \"remote_readback_operations\": [\n    {\n      \"label\": \"Complete exact published source tree\",\n      \"argv\": [\n        \"/opt/homebrew/bin/gh\",\n        \"api\",\n        \"repos/HengYangDS/personal-agent-skills/git/trees/6b65c39e6a142e34e3a71946e810dcad6c32bf9c?recursive=1\"\n      ],\n      \"pid\": 68929,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 25,\n      \"seconds\": 1.996,\n      \"complete_response_bytes\": 927972,\n      \"stdout_sha256\": \"934989e70e1dde76dca1fa3333925ea7a4912af568ff57290566e4b1650a4d0b\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Complete exact remote blob .gitignore\",\n      \"argv\": [\n        \"/opt/homebrew/bin/gh\",\n        \"api\",\n        \"repos/HengYangDS/personal-agent-skills/git/blobs/96c616fa2616afce3c0d9358b2703eb410bba2eb\"\n      ],\n      \"pid\": 69075,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 25,\n      \"seconds\": 0.882,\n      \"complete_response_bytes\": 342,\n      \"stdout_sha256\": \"bdff64d8fbbaa532cd150d67affa963a589c0dfc2c458e7ff6336690f7c633dc\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Complete exact remote blob README.md\",\n      \"argv\": [\n        \"/opt/homebrew/bin/gh\",\n        \"api\",\n        \"repos/HengYangDS/personal-agent-skills/git/blobs/6905d3a676f6edf6140a7bd0b9091dd061924c99\"\n      ],\n      \"pid\": 69089,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 25,\n      \"seconds\": 0.918,\n      \"complete_response_bytes\": 53951,\n      \"stdout_sha256\": \"70159c84da3b0e002d62fb1255b6767a006afb673c7bec36631ccb9c40cf7aa9\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Complete exact remote blob provenance/agents-installed-2026-09-30.md\",\n      \"argv\": [\n        \"/opt/homebrew/bin/gh\",\n        \"api\",\n        \"repos/HengYangDS/personal-agent-skills/git/blobs/a9f15afeaa38c980bed0c6959e72457b643fbe03\"\n      ],\n      \"pid\": 69119,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 25,\n      \"seconds\": 1.384,\n      \"complete_response_bytes\": 940514,\n      \"stdout_sha256\": \"3f8f2a26ed51716433bcb90c66c60eb1ac17632751401e532b546f0dc0c54c51\",\n      \"stderr\": \"\"\n    },\n    {\n      \"label\": \"Complete exact remote blob provenance/toolhive-encrypted-workload-20261005.json\",\n      \"argv\": [\n        \"/opt/homebrew/bin/gh\",\n        \"api\",\n        \"repos/HengYangDS/personal-agent-skills/git/blobs/15a685f5ad85e43f0c8f454b72fe32df37db71b9\"\n      ],\n      \"pid\": 69127,\n      \"exit_code\": 0,\n      \"timed_out\": false,\n      \"deadline_seconds\": 25,\n      \"seconds\": 0.935,\n      \"complete_response_bytes\": 169300,\n      \"stdout_sha256\": \"8c7a105709d5d8a5c8d70a06e05fc6d1e262d9dbec31867962e6cd914bb7864d\",\n      \"stderr\": \"\"\n    }\n  ],\n  \"remote_verified_at_utc\": \"2026-10-04T21:19:41.404323+00:00\",\n  \"closeout_secret_scan_classification\": {\n    \"at_utc\": \"2026-10-04T21:21:55.835099+00:00\",\n    \"caller_fail_closed_prepublication_assertion\": {\n      \"exit_code\": 1,\n      \"traceback\": \"Traceback (most recent call last):\\n  File \\\"<stdin>\\\", line 16, in <module>\\nAssertionError\\n\",\n      \"reason\": \"Expected scan exit 0; original Gitleaks flagged retained public signature-key fingerprint. Failure occurred before staging/commit/push; current native index and HEAD were independently unchanged.\",\n      \"status\": \"preserved_caller_assertion_not_secret_leak\"\n    },\n    \"native_scan\": {\n      \"argv\": [\n        \"/opt/homebrew/bin/gitleaks\",\n        \"stdin\",\n        \"--no-banner\",\n        \"--no-color\",\n        \"--redact\",\n        \"--timeout\",\n        \"15\",\n        \"--report-format\",\n        \"json\",\n        \"--report-path\",\n        \"-\"\n      ],\n      \"input_bytes\": 714461,\n      \"exit_code\": 1,\n      \"seconds\": 0.319,\n      \"redacted_complete_findings\": [\n        {\n          \"RuleID\": \"generic-api-key\",\n          \"Description\": \"Detected a Generic API Key, potentially exposing access to various services and sensitive operations.\",\n          \"StartLine\": 2905,\n          \"EndLine\": 2905,\n          \"StartColumn\": 89,\n          \"EndColumn\": 144,\n          \"Match\": \"key SHA256:REDACTED\\\\n\",\n          \"Secret\": \"REDACTED\",\n          \"File\": \"\",\n          \"SymlinkFile\": \"\",\n          \"Commit\": \"\",\n          \"Entropy\": 4.675924,\n          \"Author\": \"\",\n          \"Email\": \"\",\n          \"Date\": \"\",\n          \"Message\": \"\",\n          \"Tags\": [],\n          \"Fingerprint\": \":generic-api-key:2905\"\n        }\n      ],\n      \"stderr\": \"5:21AM INF scanned ~714461 bytes (714.46 KB) in 274ms\\n5:21AM WRN leaks found: 1\\n\"\n    },\n    \"independent_public_key_verification\": {\n      \"argv\": [\n        \"/usr/bin/ssh-keygen\",\n        \"-lf\",\n        \"/Users/yheng/.ssh/id_ed25519_github_signing_yheng_20260717.pub\"\n      ],\n      \"exit_code\": 0,\n      \"stdout\": \"256 SHA256:ZfSrDswWahkJTv2JA7kUT2GR1HJGnsah00pB1vtGDF0 hengyang.2003@tsinghua.org.cn github-signing 2026-07-17 (ED25519)\\n\",\n      \"stderr\": \"\",\n      \"exact_field_matches_native_signature\": true\n    },\n    \"classification\": \"One generic-api-key false-positive is a public SSH signing-key fingerprint in the retained native Git signature result, independently matched to the configured public key. No credential/private-key access, blanket allowlist or suppression. Native scanner remains enabled.\",\n    \"raw_scan_pass\": false,\n    \"classified_findings_public_only\": true\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "Complete fixed preimage remote closeout read provenance/toolhive-encrypted-workload-20261005-housekeeping.json",
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/contents/provenance/toolhive-encrypted-workload-20261005-housekeeping.json?ref=624665a8b27febdccf115742164b247cccad8d5d",
+        "-H",
+        "Accept: application/vnd.github.raw+json"
+      ],
+      "pid": 2408,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 1.15,
+      "stdout": "{\n  \"schema\": \"original-toolhive-encrypted-workload-housekeeping-v1\",\n  \"started_at_utc\": \"2026-10-04T21:20:07.668129+00:00\",\n  \"exact_root\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload\",\n  \"target_parent\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work\",\n  \"source_publication_head\": \"6b65c39e6a142e34e3a71946e810dcad6c32bf9c\",\n  \"public_evidence\": \"provenance/toolhive-encrypted-workload-20261005.json\",\n  \"public_evidence_sha256\": \"7e54fb75da82b1da1bf201f0b8e89cc934fc2cf0abc374b51bd8581ddf99735f\",\n  \"manifest\": [\n    {\n      \"path\": \"cache\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494070,\n      \"size\": 64,\n      \"mtime_ns\": 1791148102764257863,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"config\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494067,\n      \"size\": 96,\n      \"mtime_ns\": 1791148104623970192,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"data\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494068,\n      \"size\": 96,\n      \"mtime_ns\": 1791148102850596988,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"results\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494073,\n      \"size\": 128,\n      \"mtime_ns\": 1791148533797493297,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"runtime\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494071,\n      \"size\": 64,\n      \"mtime_ns\": 1791148102764289821,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"state\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494069,\n      \"size\": 96,\n      \"mtime_ns\": 1791148104816278611,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"tmp\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494072,\n      \"size\": 64,\n      \"mtime_ns\": 1791148102764318988,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"config/toolhive\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494386,\n      \"size\": 96,\n      \"mtime_ns\": 1791148112725746970,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"config/toolhive/config.yaml\",\n      \"file_type\": 32768,\n      \"mode\": \"0o600\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494388,\n      \"size\": 294,\n      \"mtime_ns\": 1791148112725683387,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"state/toolhive\",\n      \"file_type\": 16384,\n      \"mode\": \"0o750\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494410,\n      \"size\": 128,\n      \"mtime_ns\": 1791148112725788387,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"state/toolhive/groups\",\n      \"file_type\": 16384,\n      \"mode\": \"0o750\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208496153,\n      \"size\": 96,\n      \"mtime_ns\": 1791148112736819102,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"state/toolhive/runconfigs\",\n      \"file_type\": 16384,\n      \"mode\": \"0o750\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494411,\n      \"size\": 64,\n      \"mtime_ns\": 1791148205033564386,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"state/toolhive/groups/default.json\",\n      \"file_type\": 32768,\n      \"mode\": \"0o600\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208496154,\n      \"size\": 52,\n      \"mtime_ns\": 1791148112725901096,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"results/native-encrypted-workload-receipt.json\",\n      \"file_type\": 32768,\n      \"mode\": \"0o644\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494074,\n      \"size\": 31368,\n      \"mtime_ns\": 1791148534332405662,\n      \"classification\": \"public evidence preserved completely in published native provenance\",\n      \"sha256\": \"67f8c12f413df2b85a38e338fe02689d4a8be103a8662ea4b10102426e26ca12\"\n    },\n    {\n      \"path\": \"results/original-invocations-and-caller-failures.json\",\n      \"file_type\": 32768,\n      \"mode\": \"0o644\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208509015,\n      \"size\": 44469,\n      \"mtime_ns\": 1791148533797583006,\n      \"classification\": \"public evidence preserved completely in published native provenance\",\n      \"sha256\": \"9d22332ce2ab18bc41b7f3d8ecacaa317d81f1edffd81d25632fddb762f6cd7b\"\n    },\n    {\n      \"path\": \"data/toolhive\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494075,\n      \"size\": 224,\n      \"mtime_ns\": 1791148205214677339,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"data/toolhive/logs\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208497187,\n      \"size\": 96,\n      \"mtime_ns\": 1791148123667004626,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"data/toolhive/pids\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208499065,\n      \"size\": 64,\n      \"mtime_ns\": 1791148145364949843,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"data/toolhive/secrets_encrypted\",\n      \"file_type\": 32768,\n      \"mode\": \"0o600\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208499620,\n      \"size\": 65,\n      \"mtime_ns\": 1791148205208565521,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"data/toolhive/statuses\",\n      \"file_type\": 16384,\n      \"mode\": \"0o750\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494409,\n      \"size\": 64,\n      \"mtime_ns\": 1791148206700428377,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"data/toolhive/updates.json\",\n      \"file_type\": 32768,\n      \"mode\": \"0o600\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494324,\n      \"size\": 146,\n      \"mtime_ns\": 1791148104510772909,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    },\n    {\n      \"path\": \"data/toolhive/logs/skills-encrypted-use-20261005.log\",\n      \"file_type\": 32768,\n      \"mode\": \"0o600\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208497188,\n      \"size\": 5888,\n      \"mtime_ns\": 1791148205792149140,\n      \"classification\": \"owned native private disposable state metadata-only\"\n    }\n  ],\n  \"created_ancestor_preimage\": [\n    {\n      \"path\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494066,\n      \"children\": [\n        \"cache\",\n        \"config\",\n        \"runtime\",\n        \"state\",\n        \"results\",\n        \"data\",\n        \"tmp\"\n      ]\n    },\n    {\n      \"path\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494065,\n      \"children\": [\n        \"20261005-toolhive-encrypted-workload\"\n      ]\n    },\n    {\n      \"path\": \"/Users/yheng/projects/personal-agent-skills/build/runtime\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494064,\n      \"children\": [\n        \"work\"\n      ]\n    },\n    {\n      \"path\": \"/Users/yheng/projects/personal-agent-skills/build\",\n      \"file_type\": 16384,\n      \"mode\": \"0o700\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3208494063,\n      \"children\": [\n        \"runtime\"\n      ]\n    }\n  ],\n  \"holder_and_runtime_preflight\": [\n    {\n      \"argv\": [\n        \"/usr/sbin/lsof\",\n        \"-nP\",\n        \"+D\",\n        \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload\"\n      ],\n      \"exit_code\": 1,\n      \"deadline_seconds\": 12,\n      \"seconds\": 0.2,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"argv\": [\n        \"/usr/sbin/lsof\",\n        \"-nP\",\n        \"-iTCP:58529\",\n        \"-sTCP:LISTEN\"\n      ],\n      \"exit_code\": 1,\n      \"deadline_seconds\": 12,\n      \"seconds\": 0.072,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    },\n    {\n      \"argv\": [\n        \"/usr/sbin/lsof\",\n        \"-nP\",\n        \"-iTCP:58419\",\n        \"-sTCP:LISTEN\"\n      ],\n      \"exit_code\": 0,\n      \"deadline_seconds\": 12,\n      \"seconds\": 0.072,\n      \"stdout\": \"COMMAND   PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME\\nthv     85274 yheng   10u  IPv4 0xa5b7a3920c171e57      0t0  TCP 127.0.0.1:58419 (LISTEN)\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"argv\": [\n        \"/opt/homebrew/bin/docker\",\n        \"ps\",\n        \"-a\",\n        \"--format\",\n        \"{{.ID}} {{.Names}} {{.Image}} {{.State}}\"\n      ],\n      \"exit_code\": 0,\n      \"deadline_seconds\": 12,\n      \"seconds\": 0.036,\n      \"stdout\": \"746bc6168ba4 multica-frontend-1 ghcr.io/multica-ai/multica-web running\\n36c0add6e674 multica-backend-1 ghcr.io/multica-ai/multica-backend running\\nacef275a4c8e multica-postgres-1 pgvector/pgvector running\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"argv\": [\n        \"/opt/homebrew/bin/docker\",\n        \"image\",\n        \"inspect\",\n        \"sha256:463ac07725588ebec79e9dd0d088e02f4335349f1903f407eff44d5358ebfccc\",\n        \"--format\",\n        \"{{json .Id}}\"\n      ],\n      \"exit_code\": 1,\n      \"deadline_seconds\": 12,\n      \"seconds\": 0.015,\n      \"stdout\": \"\\n\",\n      \"stderr\": \"Error response from daemon: No such image: sha256:463ac07725588ebec79e9dd0d088e02f4335349f1903f407eff44d5358ebfccc\\n\"\n    }\n  ],\n  \"protected_private_store_metadata\": [\n    {\n      \"path\": \"/Users/yheng/Library/Application Support/toolhive/config.yaml\",\n      \"file_type\": 32768,\n      \"mode\": \"0o600\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3170433685,\n      \"size\": 294,\n      \"mtime_ns\": 1791089534804775513\n    },\n    {\n      \"path\": \"/Users/yheng/Library/Application Support/toolhive/secrets_encrypted\",\n      \"file_type\": 32768,\n      \"mode\": \"0o600\",\n      \"uid\": 501,\n      \"gid\": 20,\n      \"device\": 16777229,\n      \"inode\": 3170456902,\n      \"size\": 65,\n      \"mtime_ns\": 1790868961512812061\n    }\n  ],\n  \"private_content_or_hash_exported\": false,\n  \"dry_run\": \"Remove exact manifest-qualified owned leaves no-follow; remove empty manifest directories deepest-first; then only proved-empty originally created ancestors. Never follow links or remove any unlisted sibling.\",\n  \"public_evidence_files_preserved\": 2,\n  \"native_private_files_metadata_only\": 5,\n  \"cleanup_completed\": true,\n  \"whole_goal_complete\": false,\n  \"second_no_follow_manifest_unchanged\": true,\n  \"second_holder_preflight\": [\n    {\n      \"argv\": [\n        \"/usr/sbin/lsof\",\n        \"-nP\",\n        \"+D\",\n        \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload\"\n      ],\n      \"exit_code\": 1,\n      \"stdout\": \"\",\n      \"stderr\": \"\",\n      \"deadline_seconds\": 12\n    },\n    {\n      \"argv\": [\n        \"/bin/ps\",\n        \"-p\",\n        \"27902\",\n        \"-o\",\n        \"pid=,comm=\"\n      ],\n      \"exit_code\": 1,\n      \"stdout\": \"\",\n      \"stderr\": \"\",\n      \"deadline_seconds\": 12\n    }\n  ],\n  \"completed_at_utc\": \"2026-10-04T21:20:31.115005+00:00\",\n  \"removed_owned_leaves\": 7,\n  \"removed_directories_including_root\": 16,\n  \"removed_exact_paths\": [\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/config/toolhive/config.yaml\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/state/toolhive/groups/default.json\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/results/native-encrypted-workload-receipt.json\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/results/original-invocations-and-caller-failures.json\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data/toolhive/secrets_encrypted\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data/toolhive/updates.json\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data/toolhive/logs/skills-encrypted-use-20261005.log\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/state/toolhive/groups\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/state/toolhive/runconfigs\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data/toolhive/logs\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data/toolhive/pids\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data/toolhive/statuses\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/config/toolhive\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/state/toolhive\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data/toolhive\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/cache\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/config\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/data\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/results\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/runtime\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/state\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload/tmp\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-toolhive-encrypted-workload\"\n  ],\n  \"removed_only_empty_created_ancestors\": [\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime/work\",\n    \"/Users/yheng/projects/personal-agent-skills/build/runtime\",\n    \"/Users/yheng/projects/personal-agent-skills/build\"\n  ],\n  \"root_and_ancestors_absent\": true,\n  \"protected_real_private_store_metadata_unchanged\": true,\n  \"public_evidence_retained_and_published\": true,\n  \"native_runtime_postflight\": [\n    {\n      \"argv\": [\n        \"/usr/sbin/lsof\",\n        \"-nP\",\n        \"-iTCP:58529\",\n        \"-sTCP:LISTEN\"\n      ],\n      \"exit_code\": 1,\n      \"stdout\": \"\",\n      \"stderr\": \"\",\n      \"deadline_seconds\": 12\n    },\n    {\n      \"argv\": [\n        \"/usr/sbin/lsof\",\n        \"-nP\",\n        \"-iTCP:58419\",\n        \"-sTCP:LISTEN\"\n      ],\n      \"exit_code\": 0,\n      \"stdout\": \"COMMAND   PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME\\nthv     85274 yheng   10u  IPv4 0xa5b7a3920c171e57      0t0  TCP 127.0.0.1:58419 (LISTEN)\\n\",\n      \"stderr\": \"\",\n      \"deadline_seconds\": 12\n    },\n    {\n      \"argv\": [\n        \"/opt/homebrew/bin/docker\",\n        \"ps\",\n        \"-a\",\n        \"--format\",\n        \"{{.ID}} {{.Names}} {{.Image}} {{.State}}\"\n      ],\n      \"exit_code\": 0,\n      \"stdout\": \"746bc6168ba4 multica-frontend-1 ghcr.io/multica-ai/multica-web running\\n36c0add6e674 multica-backend-1 ghcr.io/multica-ai/multica-backend running\\nacef275a4c8e multica-postgres-1 pgvector/pgvector running\\n\",\n      \"stderr\": \"\",\n      \"deadline_seconds\": 12\n    }\n  ],\n  \"preserved_foreign_containers\": true,\n  \"preserved_public_documentation_listener\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "Exact changed-file source preflight",
+      "argv": [
+        "/usr/bin/git",
+        "status",
+        "--porcelain=v1"
+      ],
+      "pid": 4428,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.029,
+      "stdout": " M provenance/agents-installed-2026-09-30.md\n?? provenance/claude-native-evidence-review-20261005-publication.json\n?? provenance/claude-native-evidence-review-20261005.json\n",
+      "stderr": ""
+    },
+    {
+      "label": "Original diff whitespace acceptance",
+      "argv": [
+        "/usr/bin/git",
+        "diff",
+        "--check"
+      ],
+      "pid": 4435,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.024,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "Complete exact public source native credential scanner",
+      "argv": [
+        "/opt/homebrew/bin/gitleaks",
+        "stdin",
+        "--no-banner",
+        "--no-color",
+        "--redact",
+        "--timeout",
+        "15",
+        "--report-format",
+        "json",
+        "--report-path",
+        "-"
+      ],
+      "pid": 4436,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 1.124,
+      "stdout": "[]\n",
+      "stderr": "5:51AM INF scanned ~2368527 bytes (2.37 MB) in 1.08s\n5:51AM INF no leaks found\n",
+      "input_bytes": 2368527
+    },
+    {
+      "label": "Revalidate unchanged original source after non-effectful scan assertion",
+      "argv": [
+        "/usr/bin/git",
+        "status",
+        "--porcelain=v1"
+      ],
+      "pid": 5455,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.017,
+      "stdout": " M provenance/agents-installed-2026-09-30.md\n?? provenance/claude-native-evidence-review-20261005-publication.json\n?? provenance/claude-native-evidence-review-20261005.json\n",
+      "stderr": ""
+    },
+    {
+      "label": "Revalidate no commit before corrected caller continuation",
+      "argv": [
+        "/usr/bin/git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "pid": 5456,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.01,
+      "stdout": "624665a8b27febdccf115742164b247cccad8d5d\n",
+      "stderr": ""
+    },
+    {
+      "label": "Stage only exact full public task receipt and existing inventory",
+      "argv": [
+        "/usr/bin/git",
+        "add",
+        "--",
+        "provenance/agents-installed-2026-09-30.md",
+        "provenance/claude-native-evidence-review-20261005.json"
+      ],
+      "pid": 5457,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.032,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "Original exact stage path acceptance",
+      "argv": [
+        "/usr/bin/git",
+        "diff",
+        "--cached",
+        "--name-only"
+      ],
+      "pid": 5458,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.012,
+      "stdout": "provenance/agents-installed-2026-09-30.md\nprovenance/claude-native-evidence-review-20261005.json\n",
+      "stderr": ""
+    },
+    {
+      "label": "Original staged diff whitespace acceptance",
+      "argv": [
+        "/usr/bin/git",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "pid": 5459,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.015,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "Normal signed one-task evidence commit",
+      "argv": [
+        "/usr/bin/git",
+        "-c",
+        "user.name=Yang HENG",
+        "-c",
+        "user.email=hengyang.2003@tsinghua.org.cn",
+        "commit",
+        "-S",
+        "-m",
+        "docs: qualify native Claude natural evidence review"
+      ],
+      "pid": 5461,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.285,
+      "stdout": "[main b16effa] docs: qualify native Claude natural evidence review\n 2 files changed, 2683 insertions(+), 1 deletion(-)\n create mode 100644 provenance/claude-native-evidence-review-20261005.json\n",
+      "stderr": "`.pre-commit-config.yaml` config file not found. Skipping `pre-commit`.\n"
+    },
+    {
+      "label": "Committed exact source HEAD",
+      "argv": [
+        "/usr/bin/git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "pid": 5472,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.011,
+      "stdout": "b16effa1d12a057e975b5aa33b98a1bcb8140e3c\n",
+      "stderr": ""
+    },
+    {
+      "label": "Original signer verification of exact source commit",
+      "argv": [
+        "/usr/bin/git",
+        "verify-commit",
+        "b16effa1d12a057e975b5aa33b98a1bcb8140e3c"
+      ],
+      "pid": 5473,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.079,
+      "stdout": "",
+      "stderr": "Good \"git\" signature for hengyang.2003@tsinghua.org.cn with ED25519 key SHA256:ZfSrDswWahkJTv2JA7kUT2GR1HJGnsah00pB1vtGDF0\n"
+    },
+    {
+      "label": "Normal original authenticated no-force HTTPS source push",
+      "argv": [
+        "/usr/bin/git",
+        "push",
+        "https://github.com/HengYangDS/personal-agent-skills.git",
+        "HEAD:refs/heads/main"
+      ],
+      "pid": 5476,
+      "deadline_seconds": 35,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 3.863,
+      "stdout": "",
+      "stderr": "To https://github.com/HengYangDS/personal-agent-skills.git\n   624665a..b16effa  HEAD -> main\n"
+    },
+    {
+      "label": "Exact remote HEAD after normal source push",
+      "argv": [
+        "/usr/bin/git",
+        "ls-remote",
+        "https://github.com/HengYangDS/personal-agent-skills.git",
+        "refs/heads/main"
+      ],
+      "pid": 5709,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 1.838,
+      "stdout": "b16effa1d12a057e975b5aa33b98a1bcb8140e3c\trefs/heads/main\n",
+      "stderr": ""
+    },
+    {
+      "label": "Complete exact remote source tree",
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/trees/b16effa1d12a057e975b5aa33b98a1bcb8140e3c?recursive=1"
+      ],
+      "pid": 6032,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 1.554,
+      "stdout": null,
+      "stdout_complete_bytes": 928832,
+      "stdout_sha256": "344c180413d2dc563370dff1df9451dbaa55d980a6b0f9c3e4f4b6a966b4daa1",
+      "stderr": ""
+    },
+    {
+      "label": "Complete exact published blob provenance/agents-installed-2026-09-30.md",
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/contents/provenance/agents-installed-2026-09-30.md?ref=b16effa1d12a057e975b5aa33b98a1bcb8140e3c",
+        "-H",
+        "Accept: application/vnd.github.raw+json"
+      ],
+      "pid": 6036,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 2.025,
+      "stdout": null,
+      "stdout_complete_bytes": 687523,
+      "stdout_sha256": "70b4f189df0ef733a4596de7071e33bd151c1b932619882eb9b87cf04bae3cbd",
+      "stderr": ""
+    },
+    {
+      "label": "Complete exact published blob provenance/claude-native-evidence-review-20261005.json",
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/contents/provenance/claude-native-evidence-review-20261005.json?ref=b16effa1d12a057e975b5aa33b98a1bcb8140e3c",
+        "-H",
+        "Accept: application/vnd.github.raw+json"
+      ],
+      "pid": 6054,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 1.416,
+      "stdout": null,
+      "stdout_complete_bytes": 1680896,
+      "stdout_sha256": "1558c432f9c8cd8faa7e20318650c5d7034f0bd5505d2fd0d4c9e2ec74bd76bc",
+      "stderr": ""
+    }
+  ],
+  "whole_goal_complete": false,
+  "publication_complete": false,
+  "credentials_or_remote_config_changed": false,
+  "preimage_remote_head": "624665a8b27febdccf115742164b247cccad8d5d",
+  "previous_closed_batch_current_remote_readback": [
+    {
+      "path": "provenance/toolhive-encrypted-workload-20261005-publication.json",
+      "head": "624665a8b27febdccf115742164b247cccad8d5d",
+      "bytes": 16324,
+      "sha256": "2da4734091aa34892e49bec0c2a7b5d35d442504e090a061773eefb332352cc1",
+      "complete_equal": true
+    },
+    {
+      "path": "provenance/toolhive-encrypted-workload-20261005-housekeeping.json",
+      "head": "624665a8b27febdccf115742164b247cccad8d5d",
+      "bytes": 17477,
+      "sha256": "479e5f4db86d64ccb74dcb706d72eca5f84f5a8ca73284dece000459ca9a01c4",
+      "complete_equal": true
+    }
+  ],
+  "preimage_readback_complete": true,
+  "existing_signer_no_prompt_available": true,
+  "retained_publication_caller_failure": {
+    "at_utc": "2026-10-04T21:52:19.422646+00:00",
+    "original_exception": "AssertionError: []",
+    "phase": "Before staging, commit or push",
+    "cause": "Caller incorrectly expected one retained raw fingerprint scan finding; original fully encoded final public source scan returned zero findings.",
+    "native_scan_success_unchanged": true,
+    "prior_failed_raw_input_scan_preserved_separately": true,
+    "no_effectful_retry": true
+  },
+  "credential_scan_classification": {
+    "exact_final_source_raw_exit": 0,
+    "exact_final_source_findings": 0,
+    "earlier_original_public_file_raw_exit": 1,
+    "earlier_finding_public_signing_fingerprint_independently_verified": true,
+    "no_private_key_read_or_suppression": true
+  },
+  "core_manifest": [
+    {
+      "path": "provenance/agents-installed-2026-09-30.md",
+      "bytes": 687523,
+      "sha256": "70b4f189df0ef733a4596de7071e33bd151c1b932619882eb9b87cf04bae3cbd",
+      "mode": "100644"
+    },
+    {
+      "path": "provenance/claude-native-evidence-review-20261005.json",
+      "bytes": 1680896,
+      "sha256": "1558c432f9c8cd8faa7e20318650c5d7034f0bd5505d2fd0d4c9e2ec74bd76bc",
+      "mode": "100644"
+    }
+  ],
+  "core_head": "b16effa1d12a057e975b5aa33b98a1bcb8140e3c",
+  "core_publication_signed_push": true,
+  "core_remote_readback_pending": false,
+  "core_publication_complete": true,
+  "core_remote_blobs": [
+    {
+      "path": "provenance/agents-installed-2026-09-30.md",
+      "head": "b16effa1d12a057e975b5aa33b98a1bcb8140e3c",
+      "bytes": 687523,
+      "sha256": "70b4f189df0ef733a4596de7071e33bd151c1b932619882eb9b87cf04bae3cbd",
+      "git_blob": "8d140331601acf9fbe8e8ad6834e6b420956a8ec",
+      "remote_git_mode": "100644",
+      "complete_original_remote_equals_local": true,
+      "complete_content_retained_at_exact_commit_path": true
+    },
+    {
+      "path": "provenance/claude-native-evidence-review-20261005.json",
+      "head": "b16effa1d12a057e975b5aa33b98a1bcb8140e3c",
+      "bytes": 1680896,
+      "sha256": "1558c432f9c8cd8faa7e20318650c5d7034f0bd5505d2fd0d4c9e2ec74bd76bc",
+      "git_blob": "8808af0ba5e874a00181e7d3c3ef39951b8869b2",
+      "remote_git_mode": "100644",
+      "complete_original_remote_equals_local": true,
+      "complete_content_retained_at_exact_commit_path": true
+    }
+  ],
+  "remote_source_tree": {
+    "head": "b16effa1d12a057e975b5aa33b98a1bcb8140e3c",
+    "entries": 3314,
+    "truncated": false,
+    "complete_original_output_bytes": 928832,
+    "complete_output_sha256": "344c180413d2dc563370dff1df9451dbaa55d980a6b0f9c3e4f4b6a966b4daa1",
+    "scope": "Full original remote tree parsed; exact affected blobs are completely retained at their immutable published paths."
+  },
+  "core_readback_at_utc": "2026-10-04T21:52:43.198080+00:00",
+  "batch_cleanup_receipt": "provenance/claude-native-evidence-review-20261005-housekeeping.json",
+  "batch_fixture_cleanup_completed": true,
+  "closeout_receipts_publication_pending": true,
+  "closeout_preflight_operations": [
+    {
+      "label": "Exact closeout owned source paths",
+      "argv": [
+        "/usr/bin/git",
+        "status",
+        "--porcelain=v1"
+      ],
+      "pid": 8200,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.018,
+      "stdout": " M provenance/agents-installed-2026-09-30.md\n?? provenance/claude-native-evidence-review-20261005-housekeeping.json\n?? provenance/claude-native-evidence-review-20261005-publication.json\n",
+      "stderr": ""
+    },
+    {
+      "label": "Original no-force remote precloseout main",
+      "argv": [
+        "/usr/bin/git",
+        "ls-remote",
+        "https://github.com/HengYangDS/personal-agent-skills.git",
+        "refs/heads/main"
+      ],
+      "pid": 8201,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 2.148,
+      "stdout": "b16effa1d12a057e975b5aa33b98a1bcb8140e3c\trefs/heads/main\n",
+      "stderr": ""
+    },
+    {
+      "label": "Original closeout diff whitespace",
+      "argv": [
+        "/usr/bin/git",
+        "diff",
+        "--check"
+      ],
+      "pid": 8216,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.019,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "Complete public closeout native secret scan",
+      "argv": [
+        "/opt/homebrew/bin/gitleaks",
+        "stdin",
+        "--no-banner",
+        "--no-color",
+        "--redact",
+        "--timeout",
+        "15",
+        "--report-format",
+        "json",
+        "--report-path",
+        "-"
+      ],
+      "pid": 8217,
+      "deadline_seconds": 20,
+      "exit_code": 1,
+      "timed_out": false,
+      "seconds": 0.284,
+      "stdout": "[\n {\n  \"RuleID\": \"generic-api-key\",\n  \"Description\": \"Detected a Generic API Key, potentially exposing access to various services and sensitive operations.\",\n  \"StartLine\": 5078,\n  \"EndLine\": 5078,\n  \"StartColumn\": 89,\n  \"EndColumn\": 144,\n  \"Match\": \"key SHA256:REDACTED\\\\n\",\n  \"Secret\": \"REDACTED\",\n  \"File\": \"\",\n  \"SymlinkFile\": \"\",\n  \"Commit\": \"\",\n  \"Entropy\": 4.675924,\n  \"Author\": \"\",\n  \"Email\": \"\",\n  \"Date\": \"\",\n  \"Message\": \"\",\n  \"Tags\": [],\n  \"Fingerprint\": \":generic-api-key:5078\"\n }\n]\n",
+      "stderr": "5:53AM INF scanned ~838970 bytes (838.97 KB) in 274ms\n5:53AM WRN leaks found: 1\n",
+      "input_bytes": 838970
+    },
+    {
+      "label": "Exact public signing-key metadata check",
+      "argv": [
+        "/usr/bin/ssh-keygen",
+        "-lf",
+        "/Users/yheng/.ssh/id_ed25519_github_signing_yheng_20260717.pub"
+      ],
+      "pid": 8218,
+      "deadline_seconds": 10,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.006,
+      "stdout": "256 SHA256:ZfSrDswWahkJTv2JA7kUT2GR1HJGnsah00pB1vtGDF0 hengyang.2003@tsinghua.org.cn github-signing 2026-07-17 (ED25519)\n",
+      "stderr": ""
+    }
+  ],
+  "closeout_scan": {
+    "raw_exit": 1,
+    "findings": 1,
+    "classification": "Public signature fingerprint independently verified; no suppression",
+    "private_state_or_key_values_read": false
+  },
+  "closeout_stage_paths": [
+    "provenance/agents-installed-2026-09-30.md",
+    "provenance/claude-native-evidence-review-20261005-housekeeping.json",
+    "provenance/claude-native-evidence-review-20261005-publication.json"
+  ]
+}
