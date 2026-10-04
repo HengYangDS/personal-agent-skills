@@ -1,0 +1,73 @@
+{
+  "at_utc": "2026-10-04T18:02:01.750065+00:00",
+  "provider": "GitHub official native gh API",
+  "no_prompt": true,
+  "readbacks": [
+    {
+      "repository": "personal-agent-skills",
+      "local_root": "/Users/yheng/projects/personal-agent-skills",
+      "main": "b9072b24a234f9f4aad2090621ec28dc19946460",
+      "tree": "3286017f009d3559f210b8d10912a5c939febae5",
+      "complete_tree_entries": 2215,
+      "complete_remote_tree_matches": true,
+      "remote_commit_author": {
+        "name": "Yang HENG",
+        "email": "hengyang.2003@tsinghua.org.cn",
+        "date": "2026-10-04T17:59:54Z"
+      },
+      "remote_signature_verified": true,
+      "affected_files": [
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "mode": "100644",
+          "git_blob": "70d234f668cc26fb964a6340fee9419b36143b86",
+          "bytes": 665543,
+          "sha256": "82b8705cb7695170d870b5ebbd15eba6a32061c75f29a61aec0b94fa83aa70f3",
+          "complete_remote_raw_bytes_equal": true
+        },
+        {
+          "path": "provenance/hermes-manual-only-disposition-2026-10-05.json",
+          "mode": "100644",
+          "git_blob": "a4758623287bb355885683cafcd9e1cf5f0389ea",
+          "bytes": 2355596,
+          "sha256": "45483824731e693cc1ef50e02795a46c3ad2fa2eb288023ab31e6c0aa32c18a5",
+          "complete_remote_raw_bytes_equal": true
+        },
+        {
+          "path": "provenance/hermes-manual-only-disposition-2026-10-05-housekeeping.json",
+          "mode": "100644",
+          "git_blob": "2aeec28cbbf79d28bdf76336543adfdd348426d0",
+          "bytes": 4580,
+          "sha256": "25bbd52199ed59cb0e7926ada92663b034e54f31a597dfb67a667125aa09c6d3",
+          "complete_remote_raw_bytes_equal": true
+        }
+      ]
+    },
+    {
+      "repository": "personal-agent-skills-library",
+      "local_root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+      "main": "adbe31d3e250eae93094164a7d79baa7595acc4e",
+      "tree": "f4641ee12c301fe1ae8416c456c5c5710338b312",
+      "complete_tree_entries": 1909,
+      "complete_remote_tree_matches": true,
+      "remote_commit_author": {
+        "name": "Yang HENG",
+        "email": "hengyang.2003@tsinghua.org.cn",
+        "date": "2026-10-04T17:58:28Z"
+      },
+      "remote_signature_verified": true,
+      "affected_files": [
+        {
+          "path": "deployment-targets.json",
+          "mode": "100644",
+          "git_blob": "9a6f2a44eda7ab5484bd6c672f3b9d21bcd81fbb",
+          "bytes": 392177,
+          "sha256": "0f7ba2538656eeffe87650bb6faf672b9d5dc68c0dfa3140c9a9523d95814ece",
+          "complete_remote_raw_bytes_equal": true
+        }
+      ]
+    }
+  ],
+  "scope": "Full tree identity/modes and every affected raw blob at exact source and library commits. Not all upstreams, unrelated services or running sessions.",
+  "verdict": "PASS exact original native remote main/tree/blob readback"
+}
