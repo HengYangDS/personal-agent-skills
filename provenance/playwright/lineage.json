@@ -155,5 +155,33 @@
     "reviewed_entry_sha256": "261d0cea7179638fc3b8968413bc1c1eaa3147cbb73b708ab4c88bfcb4ffdd0b",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "native_execution_owner_2026_10_04": {
+    "at_utc": "2026-10-04T08:43:22.245215+00:00",
+    "source_owner": "openai/skills49f948faa9258a0c61caceaf225e179651397431 complete original helper and native Homebrew CLI executor",
+    "reason": "Current workstation requires native execution; unnecessary Shell/PowerShell orchestration removed from the active recipe, not translated into another controller. Complete publisher resources/notices retained.",
+    "native_default": "Original Homebrew playwright-cli with explicit -s=<owned-session> on every direct argv command",
+    "complete_preimage": "provenance/playwright/before-native-execution-20261004",
+    "exact_patch": "provenance/playwright/native-execution-owner.patch",
+    "full_original_resources_UI_notices_preserved": true,
+    "changed_paths": [
+      "SKILL.md",
+      "references/cli.md",
+      "references/workflows.md",
+      "scripts/playwright_cli.sh"
+    ],
+    "native_sameID_andallchoices_preserved": true,
+    "native_fullreader_source_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1640-native-Shell-owner-repair/native-live-complete-source-andselected-reader-acceptance.json",
+    "native_fixture_withdraw_refusal_restore_rollback": "Complete original42Codex/15Claude files and15Hermes decoded/resolver files; not active user reload",
+    "native_behavior": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1640-native-Shell-owner-repair/complete-public-fixture/outputs/native-filetools-anddirect-argv-useful-acceptance.json",
+    "no_paid_replay_newmanager_wrapper_orvendorpatch": true,
+    "model_naturaltrigger_runningUI_andWindows_execution": "Unproved; not amended by no-model native acceptance",
+    "whole_goal_complete": false,
+    "publisher_wrapper": {
+      "path": "scripts/playwright_cli.sh",
+      "sha256": "aa3fdff5d0e4556177f4dfd5f04117e772aa54f94b6a2e34b6c0edf629c6b9b5",
+      "mode": "0644",
+      "not_executed": "Original npx downloader preserved source-only; former534bytehostwrapper is in full preimage, current CLI direct owner"
+    }
   }
 }
