@@ -183,5 +183,72 @@
       "mode": "0644",
       "not_executed": "Original npx downloader preserved source-only; former534bytehostwrapper is in full preimage, current CLI direct owner"
     }
+  },
+  "native_review_fixes_2026_10_04": {
+    "at_utc": "2026-10-04T09:30:12.903114+00:00",
+    "complete_preimage": "provenance/playwright/before-native-review-fix-20261004",
+    "exact_patch": "provenance/playwright/native-review-fix.patch",
+    "native_sameID_update": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1730-native-review-fix/native-live-original-five-file-correction-acceptance.json",
+    "native_complete_read_andfixture_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1730-native-review-fix/complete-public-fixture/outputs/native-original-sameID-fullsource-rollback.json",
+    "full_package_files": 9,
+    "current_files": {
+      "LICENSE.txt": {
+        "bytes": 11552,
+        "sha256": "9a7110fc2d2f964038e5dc49128f908f29f47a574c961cba16085914e879cbda",
+        "mode": "0644"
+      },
+      "NOTICE.txt": {
+        "bytes": 403,
+        "sha256": "417d5d3372914ecfd9fe102ac1d7dc2119253209f9718d6c222f616876c1904b",
+        "mode": "0644"
+      },
+      "SKILL.md": {
+        "bytes": 5171,
+        "sha256": "dbf82613a3f88ea771bb846b5b1ce31fd8c376170e5b7821205185926739a824",
+        "mode": "0644"
+      },
+      "agents/openai.yaml": {
+        "bytes": 313,
+        "sha256": "ddda43720fc566fffa45264be8f17f7745a3cee28d5245d41d3b963bc9967230",
+        "mode": "0644"
+      },
+      "assets/playwright-small.svg": {
+        "bytes": 828,
+        "sha256": "f1d213c0f76735d8272c3d3e9fbf71fe7b894e2d1588907044c780f2c33a9732",
+        "mode": "0644"
+      },
+      "assets/playwright.png": {
+        "bytes": 1730,
+        "sha256": "521669f088c838196c6c852ccc9abdd7234d8f37fc9a8a7a9af7db2d50193381",
+        "mode": "0644"
+      },
+      "references/cli.md": {
+        "bytes": 3554,
+        "sha256": "79602310415af711095ed92a5a1168b5495a0237ea0d72b32521f0a276d24c0b",
+        "mode": "0644"
+      },
+      "references/workflows.md": {
+        "bytes": 2910,
+        "sha256": "eafdd9277aeddbf1016fb415c7d81c70883ca23807c00b7861b1b2e85fb87616",
+        "mode": "0644"
+      },
+      "scripts/playwright_cli.sh": {
+        "bytes": 526,
+        "sha256": "aa3fdff5d0e4556177f4dfd5f04117e772aa54f94b6a2e34b6c0edf629c6b9b5",
+        "mode": "0755"
+      }
+    },
+    "all_IDs_choices_andliteral_projections_preserved": true,
+    "no_package_path_removed": true,
+    "whole_goal_complete": false,
+    "fixes": [
+      "Every example open selects installed Chrome; no automatic installation",
+      "Owned sessions remain mandatory across workflows; example names are explicit placeholders",
+      "Runtime-missing stop/report boundary agrees between entry and reference",
+      "Full fixed publisher helper0755 original executable mode"
+    ],
+    "publisher_helper_mode_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1710-native-review-corrections/original-fixed-publisher-helper-mode-acceptance.json",
+    "actual_two_session_task": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1730-native-review-fix/complete-public-fixture/outputs/native-original-headless-two-session-corrected-task.json",
+    "limits": "Real scoped original CLI/task behavior, not natural model triggering, all-platform support or running-user refresh"
   }
 }

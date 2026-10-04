@@ -274,5 +274,154 @@
     "no_paid_replay_newmanager_wrapper_orvendorpatch": true,
     "model_naturaltrigger_runningUI_andWindows_execution": "Unproved; not amended by no-model native acceptance",
     "whole_goal_complete": false
+  },
+  "native_review_fixes_2026_10_04": {
+    "at_utc": "2026-10-04T09:30:12.903114+00:00",
+    "complete_preimage": "provenance/planning-with-files/before-native-review-fix-20261004",
+    "exact_patch": "provenance/planning-with-files/native-review-fix.patch",
+    "native_sameID_update": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1730-native-review-fix/native-live-original-five-file-correction-acceptance.json",
+    "native_complete_read_andfixture_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1730-native-review-fix/complete-public-fixture/outputs/native-original-sameID-fullsource-rollback.json",
+    "full_package_files": 27,
+    "current_files": {
+      "LICENSE": {
+        "bytes": 1066,
+        "sha256": "4f2e5ecfaa4e0833621cfe54c0bdc2f60f086c0925540d7bdc713517eafb3c84",
+        "mode": "0644"
+      },
+      "SKILL.md": {
+        "bytes": 9317,
+        "sha256": "6883a88ce6ac62f48053f4a0de04aa3c9ec0d8f41f8632058f63420c4a34a6c0",
+        "mode": "0644"
+      },
+      "references/examples.md": {
+        "bytes": 4518,
+        "sha256": "450355fac69e0fac93453b6c7383c8fb9ba3470662f6c8291080028f73ce00dc",
+        "mode": "0644"
+      },
+      "references/reference.md": {
+        "bytes": 8455,
+        "sha256": "8f7d9cfe1971c5a32f3e5edb63ddfad73a11cc7de19d5065a6ec75fd118c0fdb",
+        "mode": "0644"
+      },
+      "scripts/attest-plan.ps1": {
+        "bytes": 21608,
+        "sha256": "290380786906513e86546b5db3dce2b3e178fc4d8809627345945acaeae74654",
+        "mode": "0644"
+      },
+      "scripts/attest-plan.sh": {
+        "bytes": 13616,
+        "sha256": "4ec2159e6b09d4e5e85082f8491eb8cd2e1addb79e96ad931aa97d51e4f48320",
+        "mode": "0644"
+      },
+      "scripts/check-complete.ps1": {
+        "bytes": 11045,
+        "sha256": "3d7bb163497c2b0c4aca57d829a4907119ae56c2484329003e54b9d2232d7463",
+        "mode": "0644"
+      },
+      "scripts/check-complete.sh": {
+        "bytes": 12083,
+        "sha256": "f07d568a82c7cba1a32d4e6f20aecfaa3db98ab1fe47b3303e39d35f94e0faa5",
+        "mode": "0644"
+      },
+      "scripts/gate-stop.sh": {
+        "bytes": 1452,
+        "sha256": "ed4f138ccd9ec727ccc5d966a523c8f8506779d93a30ec0329282b23c511c0e6",
+        "mode": "0644"
+      },
+      "scripts/init-session.ps1": {
+        "bytes": 18452,
+        "sha256": "6e5935cf51d435be418e9453d32a6aabc2e78e31f5b34d523fd0ef73f1b54c33",
+        "mode": "0644"
+      },
+      "scripts/init-session.sh": {
+        "bytes": 15690,
+        "sha256": "5e1fad55b3623e2d5d726094002999598337911ab919265c60d7efbd321562e2",
+        "mode": "0644"
+      },
+      "scripts/inject-plan.py": {
+        "bytes": 60143,
+        "sha256": "f51e63dfa53e5ff3642a76b047b0a7a436865bed47a25042df5ccfdd88edbcf0",
+        "mode": "0644"
+      },
+      "scripts/inject-plan.sh": {
+        "bytes": 61411,
+        "sha256": "d20a2bf046acca5ba7bc68889021fd73f8e62b5a6e07af6d5f16e3b17bacbe19",
+        "mode": "0644"
+      },
+      "scripts/ledger-summary.sh": {
+        "bytes": 6705,
+        "sha256": "064486ba5c0519eb9df7e5fb2f8c98e121b9d4b454ccaa1550bab6dffb047839",
+        "mode": "0644"
+      },
+      "scripts/plan-doctor.sh": {
+        "bytes": 8531,
+        "sha256": "5eb43fdc3da4f94f5e4f7e0fc912e508e0cc382b1f1150f5d51075f22c6ff0f5",
+        "mode": "0644"
+      },
+      "scripts/resolve-plan-dir.ps1": {
+        "bytes": 11062,
+        "sha256": "fc47c52f30aab6d2cb24714526d83792c315f591abc9c26ddc8be17eb15aeeab",
+        "mode": "0644"
+      },
+      "scripts/resolve-plan-dir.sh": {
+        "bytes": 15717,
+        "sha256": "3a4cbbefb518147a34081f747e677ce228b80eca886e849c132990362314a65d",
+        "mode": "0644"
+      },
+      "scripts/session-catchup.py": {
+        "bytes": 37323,
+        "sha256": "ce8e81ff88748185d6afc82860cdfa37bf5134d92ceb7db674585e1db1a4003d",
+        "mode": "0644"
+      },
+      "scripts/set-active-plan.ps1": {
+        "bytes": 18377,
+        "sha256": "2d7e010f913311dd6d0019eb0914363906c5d1d91539a6f2217e7a45477ae729",
+        "mode": "0644"
+      },
+      "scripts/set-active-plan.sh": {
+        "bytes": 15855,
+        "sha256": "236e069f2e26b25358e7e2882d36376ed64f290de0d3c34a9ffff1b6c8b07de3",
+        "mode": "0644"
+      },
+      "scripts/skill-hook.sh": {
+        "bytes": 17435,
+        "sha256": "923aa675c840c7cb9a89202c4185d9472fbb66288e742302090360c497e3a961",
+        "mode": "0644"
+      },
+      "templates/analytics_findings.md": {
+        "bytes": 1803,
+        "sha256": "cd46495d0a7d59f150f1ecc7f9528bb1b0856bec73a2d04e06f48cdb6798ec0f",
+        "mode": "0644"
+      },
+      "templates/analytics_task_plan.md": {
+        "bytes": 2581,
+        "sha256": "c58c0cff7148117a0728c136462faf256848f1e5ef9a7ed528b4f60b7a831ff9",
+        "mode": "0644"
+      },
+      "templates/findings.md": {
+        "bytes": 1161,
+        "sha256": "bb9237ccbf08148d7f7f23ad58fbc9bd7c879c6d0cbca1d533b5b5f21c26c529",
+        "mode": "0644"
+      },
+      "templates/loop.md": {
+        "bytes": 2143,
+        "sha256": "cb13b5f1030a015442a981da69fa0dc910f78f4782ebfa2fd0eac00d6e71a143",
+        "mode": "0644"
+      },
+      "templates/progress.md": {
+        "bytes": 1547,
+        "sha256": "28fc357000ed2b18910c4e436f0f2e02f4abf0acd29cce370a2670640974f31c",
+        "mode": "0644"
+      },
+      "templates/task_plan.md": {
+        "bytes": 2257,
+        "sha256": "3c4b61444270f689c3dab81b7113467fb87e9705175aea9c3a3b970bd4e777a3",
+        "mode": "0644"
+      }
+    },
+    "all_IDs_choices_andliteral_projections_preserved": true,
+    "no_package_path_removed": true,
+    "whole_goal_complete": false,
+    "fix": "Quick-start note now agrees with exact selected task directory inside project; native plan task remains separately accepted, no second ledger"
   }
 }
