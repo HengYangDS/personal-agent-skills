@@ -847,7 +847,7 @@
       "acceptance": "Exact original Homebrew uninstall, metadata-qualified native-root/cache erasure, removal of terminal and stopped-IDE Goose-only preferences, native Manager installed=false/enabled=false. All shared sources and other consumers preserved. Historical task evidence remains, not current availability.",
       "manager_target_refs": [],
       "retired_at_utc": "2026-10-04T12:01:03.954883+00:00",
-      "retirement_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1940-native-shared-context/Goose-retirement/native-Goose-complete-erasure-acceptance.json"
+      "retirement_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1940-native-shared-context/Goose-retirement/native-Goose-current-total-removal-recheck.json"
     },
     {
       "consumer": "Trae CN IDE",
@@ -866,7 +866,7 @@
       "acceptance": "Exact original Homebrew uninstall, metadata-qualified native-root/cache erasure, removal of terminal and stopped-IDE Goose-only preferences, native Manager installed=false/enabled=false. All shared sources and other consumers preserved. Historical task evidence remains, not current availability.",
       "manager_target_refs": [],
       "retired_at_utc": "2026-10-04T12:01:03.954883+00:00",
-      "retirement_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1940-native-shared-context/Goose-retirement/native-Goose-complete-erasure-acceptance.json"
+      "retirement_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1940-native-shared-context/Goose-retirement/native-Goose-current-total-removal-recheck.json"
     },
     {
       "consumer": "JetBrains cached OpenCode ACP",
@@ -17697,7 +17697,7 @@
   "Goose_complete_retirement_2026_10_04": {
     "at_utc": "2026-10-04T12:01:03.954883+00:00",
     "explicit_user_choice": "Remove Goose completely; no automatic restore or future qualification tasks",
-    "live_acceptance": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1940-native-shared-context/Goose-retirement/native-Goose-complete-erasure-acceptance.json",
+    "live_acceptance": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1940-native-shared-context/Goose-retirement/native-Goose-current-total-removal-recheck.json",
     "retired_projection_exceptions": [
       {
         "agent": "native existing consumer root",
@@ -17802,7 +17802,73 @@
     "Keychain_item_absent": true,
     "historical_public_evidence_andotherpublishercompatibility_preserved": true,
     "shared_recovery_map": "Native deployment-targets.json excludes both Goose exceptions and records explicit NoAutomaticRestore; runtime-content pin7e93444 remains unchanged",
-    "whole_goal_complete": false
+    "whole_goal_complete": false,
+    "initial_erasure_acceptance": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1940-native-shared-context/Goose-retirement/native-Goose-complete-erasure-acceptance.json",
+    "followup_scope_correction_2026_10_04": {
+      "at_utc": "2026-10-04T12:47:17.236541+00:00",
+      "reason": "The initial erasure omitted three dedicated historical testing HOME copies, two obsolete native Goose configuration backups, a field-only transaction holder and one empty conformance temporary directory. Current full native no-follow scans found and closed them.",
+      "removed": {
+        "regular_files": 35,
+        "regular_bytes": 2442344,
+        "directories": 40,
+        "scope": "Three historical Goose testing HOME copies, two native config backups, one obsolete transaction holder, one empty conformance scratch"
+      },
+      "current_acceptance": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1940-native-shared-context/Goose-retirement/native-Goose-current-total-removal-recheck.json",
+      "all_known_private_runtime_andconfiguration_recovery_paths_absent": true,
+      "original_Manager_disabled_uninstalled_andzero_selected_skills": true,
+      "all151package_rows_and718literal_links_exact_preserved": true,
+      "stable_public_package_files_verified": 2143,
+      "preexisting_build_cache_differences": [
+        {
+          "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/mac-computer-use/.build/.lock",
+          "current_sha256": "b7768fbb1847758d75c3ee28c3e2391e70c6ee29f7ce19847822bd5a7381ac67",
+          "mode": 420,
+          "mtime_utc": "2026-10-04T12:23:18.392102+00:00",
+          "classification": "Build cache already changed before this resumed Goose turn; preserve, no source change attribution"
+        },
+        {
+          "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/mac-computer-use/.build/out/SDKStatCaches.noindex/macosx27.0-26A425-a0facfad118c1a7a18f0aad9463f65497231f6df4def33e022ae2eb8f782df1a.sdkstatcache",
+          "current_sha256": "bf3ba5b0df4ee24f25af6396093a2cf813c8be3c2662d8f923157da4d6e671ff",
+          "mode": 420,
+          "mtime_utc": "2026-10-04T12:23:16.969197+00:00",
+          "classification": "Build cache already changed before this resumed Goose turn; preserve, no source change attribution"
+        },
+        {
+          "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/mac-computer-use/.build/out/Intermediates.noindex/XCBuildData/build.db",
+          "current_sha256": "1dedd49da06d31966a0915440fe65965ddad1a4c8e3e561de79a0afd208d60cd",
+          "mode": 420,
+          "mtime_utc": "2026-10-04T12:23:17.000574+00:00",
+          "classification": "Build cache already changed before this resumed Goose turn; preserve, no source change attribution"
+        },
+        {
+          "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/mac-computer-use/.build/out/ModuleCache.noindex/Session.modulevalidation",
+          "current_sha256": "6c2e1a299e33e8a5099fa9013ee9936b6d31b5b6cea33deedf1f92bc7761ae33",
+          "mode": 420,
+          "mtime_utc": "2026-10-04T12:23:16.614279+00:00",
+          "classification": "Build cache already changed before this resumed Goose turn; preserve, no source change attribution"
+        }
+      ],
+      "no_private_runtime_bodies_orcredential_values_read_hashed_copied": true,
+      "no_automatic_Goose_restore": true,
+      "historical_public_records_andotherpublishers_compatibility_preserved": true,
+      "full_physical_HOME_no_follow_scan": {
+        "owner": "Installed fd, no symlink following, hidden/no-ignore, one-filesystem, exit0 andnoerrors",
+        "matched_paths": 238,
+        "all_classified_no_installed_Goose_runtime_orprivate_recovery": true,
+        "preserved_classes": {
+          "immutable-evidence-and-memory": 71,
+          "historical-test-andresearch-records": 25,
+          "unrelated-Mongoose-library": 31,
+          "unrelated-timezone-name": 56,
+          "foreign-Ollama-research-documentation": 5,
+          "other-publisher-FastMCP-compatibility": 39,
+          "unrelated-GooseAI-provider": 1,
+          "historical-external-research": 10
+        }
+      },
+      "secure_SSD_APFS_TimeMachine_cloud_orotherGuest_erasure_claim": false,
+      "whole_goal_complete": false
+    }
   },
   "original_Kimi_hourly_rule_native_loading_2026_10_04": {
     "at_utc": "2026-10-04T12:01:03.954883+00:00",
