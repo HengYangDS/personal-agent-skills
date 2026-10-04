@@ -393,7 +393,7 @@
     }
   ],
   "whole_goal_complete": false,
-  "publication_complete": false,
+  "publication_complete": true,
   "credentials_or_remote_config_changed": false,
   "preimage_remote_head": "624665a8b27febdccf115742164b247cccad8d5d",
   "previous_closed_batch_current_remote_readback": [
@@ -481,7 +481,7 @@
   "core_readback_at_utc": "2026-10-04T21:52:43.198080+00:00",
   "batch_cleanup_receipt": "provenance/claude-native-evidence-review-20261005-housekeeping.json",
   "batch_fixture_cleanup_completed": true,
-  "closeout_receipts_publication_pending": true,
+  "closeout_receipts_publication_pending": false,
   "closeout_preflight_operations": [
     {
       "label": "Exact closeout owned source paths",
@@ -567,6 +567,56 @@
       "seconds": 0.006,
       "stdout": "256 SHA256:ZfSrDswWahkJTv2JA7kUT2GR1HJGnsah00pB1vtGDF0 hengyang.2003@tsinghua.org.cn github-signing 2026-07-17 (ED25519)\n",
       "stderr": ""
+    },
+    {
+      "label": "Stage exact finite closeout receipt and existing inventory",
+      "argv": [
+        "/usr/bin/git",
+        "add",
+        "--",
+        "provenance/agents-installed-2026-09-30.md",
+        "provenance/claude-native-evidence-review-20261005-housekeeping.json",
+        "provenance/claude-native-evidence-review-20261005-publication.json"
+      ],
+      "pid": 8219,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.021,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "Exact staged closeout names",
+      "argv": [
+        "/usr/bin/git",
+        "diff",
+        "--cached",
+        "--name-only"
+      ],
+      "pid": 8220,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.012,
+      "stdout": "provenance/agents-installed-2026-09-30.md\nprovenance/claude-native-evidence-review-20261005-housekeeping.json\nprovenance/claude-native-evidence-review-20261005-publication.json\n",
+      "stderr": ""
+    },
+    {
+      "label": "Original staged closeout whitespace",
+      "argv": [
+        "/usr/bin/git",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "pid": 8221,
+      "deadline_seconds": 20,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 0.014,
+      "stdout": "",
+      "stderr": ""
     }
   ],
   "closeout_scan": {
@@ -579,5 +629,65 @@
     "provenance/agents-installed-2026-09-30.md",
     "provenance/claude-native-evidence-review-20261005-housekeeping.json",
     "provenance/claude-native-evidence-review-20261005-publication.json"
-  ]
+  ],
+  "closeout_record_forward_correction": {
+    "observed_at_utc": "2026-10-04T21:55:01.000761+00:00",
+    "original_exception": "AssertionError at complete closeout publication-file byte comparison; prior three exact affected blobs matched.",
+    "diagnosis": "Original git add froze the publication receipt before three successful stage/precommit-control results were appended to the working file. Source commit and original remote blob match; working receipt differs only by these caller events.",
+    "no_accepted_workload_or_model_trial_repeated": true,
+    "core_evidence_and_exact_cleanup_unaffected": true,
+    "original_signed_closeout_head": "49e07433c6a5e0f8bc25f4c9ea066023bf2622bc",
+    "original_complete_remote_publication_file_bytes": 56104,
+    "original_complete_remote_publication_file_sha256": "144b492d5fe45b03709c1e19b837cd911c117ba01439c0aaf205229442ea2857",
+    "working_pre_correction_sha256": "08450cc916f4dea66c01a9a8566dc2243c74db95fe04487611230d7ee8c3f9f0",
+    "exact_unstaged_additions": "Three successful original git add/staged-name/staged-whitespace receipts, no source/package/selection change.",
+    "recovery": "Publish these original caller events forward normally with this explanation. Freeze the complete receipt before staging; subsequent effect/verification results remain in the current task conversation, not recursive writes to the staged receipt."
+  },
+  "previous_closeout_actual_remote_observations": {
+    "head": "49e07433c6a5e0f8bc25f4c9ea066023bf2622bc",
+    "remote_main_confirmed": true,
+    "source_tree_complete": {
+      "bytes": 929415,
+      "sha256": "416bd86b0fb28cd15a9c148a62663d3fbfc6c7e19d23d63c5c233c5d8b3848c7",
+      "truncated": false
+    },
+    "complete_affected_blobs": [
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "bytes": 687990,
+        "sha256": "875139d27aa5b89bb944cd7128366658be8e6cd164a7073599038dbe7ed622fc",
+        "complete_local_equal": true
+      },
+      {
+        "path": "provenance/claude-native-evidence-review-20261005.json",
+        "bytes": 1680896,
+        "sha256": "1558c432f9c8cd8faa7e20318650c5d7034f0bd5505d2fd0d4c9e2ec74bd76bc",
+        "complete_local_equal": true
+      },
+      {
+        "path": "provenance/claude-native-evidence-review-20261005-housekeeping.json",
+        "bytes": 96798,
+        "sha256": "1b03fdd42af2454bc3ed1874746241028ddff31661adf01f878cd1a94979e221",
+        "complete_local_equal": true
+      },
+      {
+        "path": "provenance/claude-native-evidence-review-20261005-publication.json",
+        "bytes": 56104,
+        "sha256": "144b492d5fe45b03709c1e19b837cd911c117ba01439c0aaf205229442ea2857",
+        "complete_original_committed_equal": true,
+        "working_file_unequal_explained": true
+      }
+    ],
+    "original_native_call_pids": [
+      9485,
+      9500,
+      9522,
+      9569,
+      9572,
+      9578
+    ],
+    "full_original_invocations": "Current thread native closeout-readback tool result, retained without fabrication."
+  },
+  "publication_complete_scope": "The original core acceptance receipt and closeout commits are normally signed/pushed. Three exact closeout blobs match; the fourth original remote blob equals its committed preimage and needs this forward receipt-event correction before working-tree parity. This field never claims the full workstation goal complete.",
+  "forward_record_parity_publication_pending": true
 }
