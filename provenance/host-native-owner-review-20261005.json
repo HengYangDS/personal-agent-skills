@@ -551,7 +551,7 @@
   },
   "original_uv_metadata_reader": {
     "chunk_id": "298a6e",
-    "wall_time_seconds": 0.000007834,
+    "wall_time_seconds": 7.834e-06,
     "exit_code": 0,
     "original_token_count": 4693,
     "output": "{\"observed_at_utc\": \"2026-10-04T23:06:42.962100+00:00\", \"question\": \"Which original UV tool primary packages have a newer non-yanked stable publisher version, with current Python and explicit pins preserved?\", \"tool_count\": 19, \"tools\": [{\"name\": \"agent-reach\", \"installed_version\": \"1.5.0\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": \"https://github.com/Panniantong/Agent-Reach/archive/f65526cbaaad3879473acc1ba6dbefd195caf2be.tar.gz\", \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/agent-reach\", \"status\": \"immutable non-PyPI binding preserved; release comparison requires publisher\"}, {\"name\": \"arize-phoenix\", \"installed_version\": \"20.19.0\", \"current_python_minor\": \"3.14\", \"declared_specifier\": \"==20.19.0\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/arize-phoenix\", \"source_url\": \"https://pypi.org/pypi/arize-phoenix/json\", \"http_status\": 200, \"metadata_bytes\": 1171135, \"metadata_sha256\": \"c48aa303c36e060df68a695c0f9a319dbe302ec90f8d067e16db3d3b172bb750\", \"latest_non_yanked_stable\": \"20.19.0\", \"latest_compatible_with_current_python\": \"20.19.0\", \"latest_requires_python\": [\"<3.15,>=3.11\"], \"latest_release_upload\": \"2026-10-01T23:04:56.458176Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 579, \"project_urls\": {\"Documentation\": \"https://arize.com/docs/phoenix/\", \"Issues\": \"https://github.com/Arize-ai/phoenix/issues\", \"Source\": \"https://github.com/Arize-ai/phoenix\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"bilibili-cli\", \"installed_version\": \"0.6.2\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/bilibili-cli\", \"source_url\": \"https://pypi.org/pypi/bilibili-cli/json\", \"http_status\": 200, \"metadata_bytes\": 38147, \"metadata_sha256\": \"26288f8c09e117bd7ed37bbb52d52224b1e3662536c0c20b7bc991b474c48c12\", \"latest_non_yanked_stable\": \"0.6.2\", \"latest_compatible_with_current_python\": \"0.6.2\", \"latest_requires_python\": [\">=3.10\"], \"latest_release_upload\": \"2026-03-11T06:12:25.883705Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 10, \"project_urls\": {\"Homepage\": \"https://github.com/jackwener/bilibili-cli\", \"Issues\": \"https://github.com/jackwener/bilibili-cli/issues\", \"Repository\": \"https://github.com/jackwener/bilibili-cli\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"browser-use\", \"installed_version\": \"0.13.10\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/browser-use\", \"source_url\": \"https://pypi.org/pypi/browser-use/json\", \"http_status\": 200, \"metadata_bytes\": 236532, \"metadata_sha256\": \"26e02d6dc5cdbac8761f5edde6082de8f9d8a23884ebfe34df6216a9192c12bd\", \"latest_non_yanked_stable\": \"0.13.10\", \"latest_compatible_with_current_python\": \"0.13.10\", \"latest_requires_python\": [\"<4.0,>=3.11\"], \"latest_release_upload\": \"2026-09-04T04:07:07.220033Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 130, \"project_urls\": {\"Documentation\": \"https://docs.browser-use.com\", \"Homepage\": \"https://browser-use.com\", \"Privacy Policy\": \"https://browser-use.com/privacy/\", \"Repository\": \"https://github.com/browser-use/browser-use\", \"Telemetry\": \"https://docs.browser-use.com/development/monitoring/telemetry\", \"Terms of Service\": \"https://browser-use.com/legal/terms-of-service\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"cisco-ai-skill-scanner\", \"installed_version\": \"2.2.0\", \"current_python_minor\": \"3.12\", \"declared_specifier\": \"==2.2.0\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/cisco-ai-skill-scanner\", \"source_url\": \"https://pypi.org/pypi/cisco-ai-skill-scanner/json\", \"http_status\": 200, \"metadata_bytes\": 73262, \"metadata_sha256\": \"31e295aa89930936923f7bf4a40ec1c739b0c5cc4cc6a616af3eb241013e28df\", \"latest_non_yanked_stable\": \"2.2.0\", \"latest_compatible_with_current_python\": \"2.2.0\", \"latest_requires_python\": [\"<3.15,>=3.11\"], \"latest_release_upload\": \"2026-10-02T22:59:46.873419Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 20, \"project_urls\": {\"Changelog\": \"https://github.com/cisco-ai-defense/skill-scanner/releases\", \"Documentation\": \"https://github.com/cisco-ai-defense/skill-scanner#readme\", \"Homepage\": \"https://github.com/cisco-ai-defense/skill-scanner\", \"Issues\": \"https://github.com/cisco-ai-defense/skill-scanner/issues\", \"Repository\": \"https://github.com/cisco-ai-defense/skill-scanner\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"cli-anything-hub\", \"installed_version\": \"0.4.1\", \"current_python_minor\": \"3.12\", \"declared_specifier\": \"==0.4.1\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/cli-anything-hub\", \"source_url\": \"https://pypi.org/pypi/cli-anything-hub/json\", \"http_status\": 200, \"metadata_bytes\": 20163, \"metadata_sha256\": \"93781516414bde906fae1a69614e0e76b6183a829f4464f495784c6157c92bd4\", \"latest_non_yanked_stable\": \"0.4.1\", \"latest_compatible_with_current_python\": \"0.4.1\", \"latest_requires_python\": [\">=3.10\"], \"latest_release_upload\": \"2026-07-09T12:04:31.089650Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 8, \"project_urls\": {\"Bug Tracker\": \"https://github.com/HKUDS/CLI-Anything/issues\", \"Catalog\": \"https://reeceyang.sgp1.cdn.digitaloceanspaces.com/SKILL.md\", \"Homepage\": \"https://clianything.cc\", \"Repository\": \"https://github.com/HKUDS/CLI-Anything\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"diff-cover\", \"installed_version\": \"10.6.0\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/diff-cover\", \"source_url\": \"https://pypi.org/pypi/diff-cover/json\", \"http_status\": 200, \"metadata_bytes\": 222265, \"metadata_sha256\": \"eb05a89be7cbe50909b01cb9fa4f405590cd4de8aec3f0f1323e8e1af3eef54d\", \"latest_non_yanked_stable\": \"10.6.0\", \"latest_compatible_with_current_python\": \"10.6.0\", \"latest_requires_python\": [\">=3.10\"], \"latest_release_upload\": \"2026-09-22T00:43:00.885282Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 156, \"project_urls\": {\"Homepage\": \"https://github.com/Bachmann1234/diff-cover\", \"Repository\": \"https://github.com/Bachmann1234/diff-cover\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"files-to-prompt\", \"installed_version\": \"0.6\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/files-to-prompt\", \"source_url\": \"https://pypi.org/pypi/files-to-prompt/json\", \"http_status\": 200, \"metadata_bytes\": 20709, \"metadata_sha256\": \"3598afd07371dcf494feb8adbae6b9ea0329d554c40e72043ed481be8c1998ba\", \"latest_non_yanked_stable\": \"0.6\", \"latest_compatible_with_current_python\": \"0.6\", \"latest_requires_python\": [\">=3.8\"], \"latest_release_upload\": \"2025-02-19T05:58:28.200065Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 7, \"project_urls\": {\"CI\": \"https://github.com/simonw/files-to-prompt/actions\", \"Changelog\": \"https://github.com/simonw/files-to-prompt/releases\", \"Homepage\": \"https://github.com/simonw/files-to-prompt\", \"Issues\": \"https://github.com/simonw/files-to-prompt/issues\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"hindsight-embed\", \"installed_version\": \"0.10.2\", \"current_python_minor\": \"3.13\", \"declared_specifier\": \"==0.10.2\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/hindsight-embed\", \"source_url\": \"https://pypi.org/pypi/hindsight-embed/json\", \"http_status\": 200, \"metadata_bytes\": 97400, \"metadata_sha256\": \"fae64546fbfcd71e63cfd300197151ffc1069a7adf189b3a869b610a967a740e\", \"latest_non_yanked_stable\": \"0.10.2\", \"latest_compatible_with_current_python\": \"0.10.2\", \"latest_requires_python\": [\">=3.11\"], \"latest_release_upload\": \"2026-09-29T09:42:48.986544Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 54, \"project_urls\": null, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"inspect-ai\", \"installed_version\": \"0.3.276\", \"current_python_minor\": \"3.14\", \"declared_specifier\": \"==0.3.276\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/inspect-ai\", \"source_url\": \"https://pypi.org/pypi/inspect-ai/json\", \"http_status\": 200, \"metadata_bytes\": 404801, \"metadata_sha256\": \"524b5e061f46f85b83ce5b058ade3d24e066deba46ece27502700daedfcdb613\", \"latest_non_yanked_stable\": \"0.3.276\", \"latest_compatible_with_current_python\": \"0.3.276\", \"latest_requires_python\": [\">=3.10\"], \"latest_release_upload\": \"2026-10-02T15:01:27.093566Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 251, \"project_urls\": {\"Documentation\": \"https://inspect.aisi.org.uk/\", \"Issue Tracker\": \"https://github.com/UKGovernmentBEIS/inspect_ai/issues\", \"Source Code\": \"https://github.com/UKGovernmentBEIS/inspect_ai\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"laya-apple\", \"installed_version\": \"1.6.3\", \"current_python_minor\": \"3.13\", \"declared_specifier\": \"==1.6.3\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/laya-apple\", \"source_url\": \"https://pypi.org/pypi/laya-apple/json\", \"http_status\": 200, \"metadata_bytes\": 48539, \"metadata_sha256\": \"19990165541943239211ec0f318e6ced60c0d9549d52656ce58f3cfca00f05e5\", \"latest_non_yanked_stable\": \"1.6.3\", \"latest_compatible_with_current_python\": \"1.6.3\", \"latest_requires_python\": [\"<3.14,>=3.11\"], \"latest_release_upload\": \"2026-10-03T10:22:52.509987Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 11, \"project_urls\": {\"Changelog\": \"https://github.com/tc3oliver/laya-apple/blob/main/CHANGELOG.md\", \"Documentation\": \"https://github.com/tc3oliver/laya-apple/blob/main/docs/guide.md\", \"Homepage\": \"https://github.com/tc3oliver/laya-apple\", \"Issues\": \"https://github.com/tc3oliver/laya-apple/issues\", \"Repository\": \"https://github.com/tc3oliver/laya-apple\", \"Upstream\": \"https://github.com/NandhaKishorM/laya\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"markitdown\", \"installed_version\": \"0.1.8\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/markitdown\", \"source_url\": \"https://pypi.org/pypi/markitdown/json\", \"http_status\": 200, \"metadata_bytes\": 47004, \"metadata_sha256\": \"76d791c51243b2d361c097a7098a1202122c4d08cf0f03b2ba8d9bfb58842e10\", \"latest_non_yanked_stable\": \"0.1.8\", \"latest_compatible_with_current_python\": \"0.1.8\", \"latest_requires_python\": [\"<3.15,>=3.10\"], \"latest_release_upload\": \"2026-09-21T21:14:36.886642Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 11, \"project_urls\": {\"Documentation\": \"https://github.com/microsoft/markitdown#readme\", \"Issues\": \"https://github.com/microsoft/markitdown/issues\", \"Source\": \"https://github.com/microsoft/markitdown\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"openevolve\", \"installed_version\": \"0.4.0\", \"current_python_minor\": \"3.14\", \"declared_specifier\": \"==0.4.0\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/openevolve\", \"source_url\": \"https://pypi.org/pypi/openevolve/json\", \"http_status\": 200, \"metadata_bytes\": 122055, \"metadata_sha256\": \"a362491ba74c40c97dd42ff218f9e4cbd763ae9458cef58267d24f98ad485e41\", \"latest_non_yanked_stable\": \"0.4.0\", \"latest_compatible_with_current_python\": \"0.4.0\", \"latest_requires_python\": [\">=3.10\"], \"latest_release_upload\": \"2026-09-28T03:30:01.991184Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 55, \"project_urls\": null, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"rdt-cli\", \"installed_version\": \"0.4.1\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/rdt-cli\", \"source_url\": \"https://pypi.org/pypi/rdt-cli/json\", \"http_status\": 200, \"metadata_bytes\": 27626, \"metadata_sha256\": \"98e040dad80256d383a2b99e746842cc27f17b9eebc5e9aa9180605825262674\", \"latest_non_yanked_stable\": \"0.4.1\", \"latest_compatible_with_current_python\": \"0.4.1\", \"latest_requires_python\": [\">=3.10\"], \"latest_release_upload\": \"2026-03-15T08:43:38.779662Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 5, \"project_urls\": {\"Homepage\": \"https://github.com/jackwener/rdt-cli\", \"Issues\": \"https://github.com/jackwener/rdt-cli/issues\", \"Repository\": \"https://github.com/jackwener/rdt-cli\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"repowise\", \"installed_version\": \"0.55.0\", \"current_python_minor\": \"3.12\", \"declared_specifier\": \"==0.55.0\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/repowise\", \"source_url\": \"https://pypi.org/pypi/repowise/json\", \"http_status\": 200, \"metadata_bytes\": 195362, \"metadata_sha256\": \"7277b3fdc9f4c20e4c6906426959a2de5839aa714e9898368621ef8d4367d97a\", \"latest_non_yanked_stable\": \"0.55.0\", \"latest_compatible_with_current_python\": \"0.55.0\", \"latest_requires_python\": [\">=3.11\"], \"latest_release_upload\": \"2026-10-04T04:40:53.394196Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 83, \"project_urls\": {\"Documentation\": \"https://github.com/repowise-dev/repowise/blob/main/docs/start/USER_GUIDE.md\", \"Homepage\": \"https://github.com/repowise-dev/repowise\", \"Issues\": \"https://github.com/repowise-dev/repowise/issues\", \"Repository\": \"https://github.com/repowise-dev/repowise\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"semantica\", \"installed_version\": \"0.7.0\", \"current_python_minor\": \"3.13\", \"declared_specifier\": \"==0.7.0\", \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/semantica\", \"source_url\": \"https://pypi.org/pypi/semantica/json\", \"http_status\": 200, \"metadata_bytes\": 132797, \"metadata_sha256\": \"040fd5a1ca9ccf912d631611061c36114b0f337747c8349d66e8951f10b712c0\", \"latest_non_yanked_stable\": \"0.7.0\", \"latest_compatible_with_current_python\": \"0.7.0\", \"latest_requires_python\": [\"<3.14,>=3.10\"], \"latest_release_upload\": \"2026-09-22T11:17:41.932751Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 23, \"project_urls\": {\"Bug Tracker\": \"https://github.com/semantica-agi/semantica/issues\", \"Changelog\": \"https://github.com/semantica-agi/semantica/blob/main/CHANGELOG.md\", \"Discord\": \"https://discord.gg/sV34vps5hH\", \"Documentation\": \"https://docs.getsemantica.ai\", \"Homepage\": \"https://getsemantica.ai\", \"Repository\": \"https://github.com/semantica-agi/semantica\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"serena-agent\", \"installed_version\": \"1.7.0\", \"current_python_minor\": \"3.13\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/serena-agent\", \"source_url\": \"https://pypi.org/pypi/serena-agent/json\", \"http_status\": 200, \"metadata_bytes\": 42911, \"metadata_sha256\": \"1b47c4446572f768b3ff17ce46b51df959f4c580092398e46aec9540e50f93a6\", \"latest_non_yanked_stable\": \"1.7.0\", \"latest_compatible_with_current_python\": \"1.7.0\", \"latest_requires_python\": [\"<3.15,>=3.11\"], \"latest_release_upload\": \"2026-08-09T18:38:39.702276Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 15, \"project_urls\": {\"Homepage\": \"https://github.com/oraios/serena\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"sqlmesh\", \"installed_version\": \"0.236.2\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/sqlmesh\", \"source_url\": \"https://pypi.org/pypi/sqlmesh/json\", \"http_status\": 200, \"metadata_bytes\": 2616169, \"metadata_sha256\": \"b3b42081ed4aaf5d718d8deb5e225677cecae258ee1047fdf0b121b99412127d\", \"latest_non_yanked_stable\": \"0.236.2\", \"latest_compatible_with_current_python\": \"0.236.2\", \"latest_requires_python\": [\">=3.9\"], \"latest_release_upload\": \"2026-09-08T20:50:56.433281Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 528, \"project_urls\": {\"Documentation\": \"https://sqlmesh.readthedocs.io/en/stable/\", \"Homepage\": \"https://sqlmesh.com/\", \"Issues\": \"https://github.com/SQLMesh/sqlmesh/issues\", \"Repository\": \"https://github.com/SQLMesh/sqlmesh\"}, \"status\": \"checked exact official registry metadata\"}, {\"name\": \"twitter-cli\", \"installed_version\": \"0.8.5\", \"current_python_minor\": \"3.14\", \"declared_specifier\": null, \"immutable_source_url\": null, \"installation_owner\": \"original UV tool\", \"root\": \"/Users/yheng/Library/Application Support/uv/tools/twitter-cli\", \"source_url\": \"https://pypi.org/pypi/twitter-cli/json\", \"http_status\": 200, \"metadata_bytes\": 70483, \"metadata_sha256\": \"314e40f899dfcb13025b1c4a820171ffde210d057e4e6ebaad3610ca4e3b47d4\", \"latest_non_yanked_stable\": \"0.8.5\", \"latest_compatible_with_current_python\": \"0.8.5\", \"latest_requires_python\": [\">=3.10\"], \"latest_release_upload\": \"2026-03-17T10:05:38.833203Z\", \"has_newer_stable\": false, \"has_newer_compatible_stable\": false, \"release_count\": 29, \"project_urls\": {\"Homepage\": \"https://github.com/jackwener/twitter-cli\", \"Issues\": \"https://github.com/jackwener/twitter-cli/issues\", \"Repository\": \"https://github.com/jackwener/twitter-cli\"}, \"status\": \"checked exact official registry metadata\"}], \"unproved\": \"Transitive upgrades, real workload candidate benefit, active-service cutover and rollback; this metadata-only review changes no environment or pin.\"}\n"
@@ -559,14 +559,14 @@
   "agent_reach": {
     "native_check_update": {
       "chunk_id": "9bbd8e",
-      "wall_time_seconds": 0.000007833,
+      "wall_time_seconds": 7.833e-06,
       "exit_code": 0,
       "original_token_count": 11,
-      "output": "当前版本: v1.5.0\n✅ 已是最新版本\n"
+      "output": "\u5f53\u524d\u7248\u672c: v1.5.0\n\u2705 \u5df2\u662f\u6700\u65b0\u7248\u672c\n"
     },
     "original_GitHub_latest_release": {
       "chunk_id": "f245ba",
-      "wall_time_seconds": 0.000008917,
+      "wall_time_seconds": 8.917e-06,
       "exit_code": 0,
       "original_token_count": 43,
       "output": "{\"draft\":false,\"prerelease\":false,\"published\":\"2026-06-11T12:29:59Z\",\"tag\":\"v1.5.0\",\"target\":\"main\",\"url\":\"https://github.com/Panniantong/Agent-Reach/releases/tag/v1.5.0\"}\n"
@@ -579,7 +579,7 @@
     "native_command": "/opt/homebrew/bin/mas outdated --json --inaccurate",
     "original_result": {
       "chunk_id": "07a169",
-      "wall_time_seconds": 0.000006416,
+      "wall_time_seconds": 6.416e-06,
       "exit_code": 0,
       "original_token_count": 0,
       "output": ""
@@ -590,7 +590,7 @@
       "wall_time_seconds": 0.226104083,
       "exit_code": 0,
       "original_token_count": 660,
-      "output": "--- Exact native GitLab endpoint metadata (no credentials) ---\n\nHost 192.168.64.101\napi_protocol=https\napi_host=\nHost 192.168.64.101:18086\napi_protocol=http\napi_host=192.168.64.101:18086\n\n--- Native GitLab accepted hostname contract ---\n  If the current directory is a Git directory, this command uses the GitLab                                             \n  authenticated host in the current directory. Otherwise, `gitlab.com` is used.                                         \n  To override the GitLab hostname, use `--hostname`.                                                                    \n                                                                                                                        \n  When used in the endpoint argument, these placeholder values are replaced                                             \n  with values from the repository of the current directory:                                                             \n                                                                                                                        \n--\n    -H --header     Add an additional HTTP request header.\n    -h --help       Show help for this command.\n    --hostname      The GitLab hostname for the request. Defaults to gitlab.com, or the authenticated host in the current Git directory.\n    -i --include    Include HTTP response headers in the output.\n    --input         The file to use as the body for the HTTP request.\n    -X --method     The HTTP method for the request. (GET)\n    --output        Format output as: json, ndjson. (json)\n\n--- Recognized Store application versions ---\n6760705915  文心                       (3.3.5)\n6762516794  Codex - Code AI For Xcode  (1.7)\n1354318707  Core Tunnel                (5.1.1)\n 640199958  Developer                  (11.1)\n 408981434  iMovie 剪辑                (10.4.5)\n 361285480  Keynote                    (15.4)\n 462058435  Microsoft Excel            (16.113.3)\n 784801555  Microsoft OneNote          (16.113.3)\n 985367838  Microsoft Outlook          (16.113.3)\n 462062816  Microsoft PowerPoint       (16.113.3)\n 462054704  Microsoft Word             (16.113.3)\n 361304891  Numbers                    (15.4)\n 823766827  OneDrive                   (26.168.0830)\n 361309726  Pages                      (15.4)\n1594420480  Prompt                     (3.5.2)\n1006087419  SnippetsLab                (2.7)\n1465481124  Snippit                    (5.0.3)\n6741809383  Taska                      (2.2)\n 899247664  TestFlight                 (4.4.0)\n1443749478  WPS Office                 (12.1.29166)\n 497799835  Xcode                      (27.0)\n"
+      "output": "--- Exact native GitLab endpoint metadata (no credentials) ---\n\nHost 192.168.64.101\napi_protocol=https\napi_host=\nHost 192.168.64.101:18086\napi_protocol=http\napi_host=192.168.64.101:18086\n\n--- Native GitLab accepted hostname contract ---\n  If the current directory is a Git directory, this command uses the GitLab                                             \n  authenticated host in the current directory. Otherwise, `gitlab.com` is used.                                         \n  To override the GitLab hostname, use `--hostname`.                                                                    \n                                                                                                                        \n  When used in the endpoint argument, these placeholder values are replaced                                             \n  with values from the repository of the current directory:                                                             \n                                                                                                                        \n--\n    -H --header     Add an additional HTTP request header.\n    -h --help       Show help for this command.\n    --hostname      The GitLab hostname for the request. Defaults to gitlab.com, or the authenticated host in the current Git directory.\n    -i --include    Include HTTP response headers in the output.\n    --input         The file to use as the body for the HTTP request.\n    -X --method     The HTTP method for the request. (GET)\n    --output        Format output as: json, ndjson. (json)\n\n--- Recognized Store application versions ---\n6760705915  \u6587\u5fc3                       (3.3.5)\n6762516794  Codex - Code AI For Xcode  (1.7)\n1354318707  Core Tunnel                (5.1.1)\n 640199958  Developer                  (11.1)\n 408981434  iMovie \u526a\u8f91                (10.4.5)\n 361285480  Keynote                    (15.4)\n 462058435  Microsoft Excel            (16.113.3)\n 784801555  Microsoft OneNote          (16.113.3)\n 985367838  Microsoft Outlook          (16.113.3)\n 462062816  Microsoft PowerPoint       (16.113.3)\n 462054704  Microsoft Word             (16.113.3)\n 361304891  Numbers                    (15.4)\n 823766827  OneDrive                   (26.168.0830)\n 361309726  Pages                      (15.4)\n1594420480  Prompt                     (3.5.2)\n1006087419  SnippetsLab                (2.7)\n1465481124  Snippit                    (5.0.3)\n6741809383  Taska                      (2.2)\n 899247664  TestFlight                 (4.4.0)\n1443749478  WPS Office                 (12.1.29166)\n 497799835  Xcode                      (27.0)\n"
     },
     "limit": "Original dialog-free inaccurate lookup shows no outdated entries. Accurate per-app mode starts/cancels downloads and may prompt; it was not invoked. No universal Store or task acceptance claim."
   },
@@ -600,7 +600,7 @@
     "native_command": "/usr/sbin/softwareupdate --list",
     "original_result": {
       "chunk_id": "26013d",
-      "wall_time_seconds": 0.000006375,
+      "wall_time_seconds": 6.375e-06,
       "exit_code": 0,
       "original_token_count": 19,
       "output": "No new software available.\nSoftware Update Tool\n\nFinding available software\n"
@@ -612,14 +612,14 @@
     "actual_remote_and_local_head": "63767f904fae410fe8642ecec0b7338e2ef010bb",
     "original_no_prune_dry_run": {
       "chunk_id": "710390",
-      "wall_time_seconds": 0.000006459,
+      "wall_time_seconds": 6.459e-06,
       "exit_code": 0,
       "original_token_count": 26,
       "output": "From https://github.com/HengYangDS/personal-agent-skills\n   b42c600..63767f9  main       -> origin/main\n"
     },
     "original_no_prune_fetch": {
       "chunk_id": "5462f4",
-      "wall_time_seconds": 0.000007292,
+      "wall_time_seconds": 7.292e-06,
       "exit_code": 0,
       "original_token_count": 26,
       "output": "From https://github.com/HengYangDS/personal-agent-skills\n   b42c600..63767f9  main       -> origin/main\n"
@@ -638,5 +638,560 @@
   ],
   "native_outputs_complete": true,
   "whole_goal_complete": false,
-  "next_action": "Complete supported remaining native consumer and owner boundaries. Preserve inaccessible human UI/account effects as required gaps; review at next safe active-work checkpoint, no later than 2026-10-05 12:00 Asia/Shanghai."
+  "next_action": "Complete supported remaining native consumer and owner boundaries. Preserve inaccessible human UI/account effects as required gaps; review at next safe active-work checkpoint, no later than 2026-10-05 12:00 Asia/Shanghai.",
+  "extended_npm_and_jetbrains_native_review": {
+    "npm_primary_latest_stable": {
+      "observed_at_utc": "2026-10-04T23:32:39.118322+00:00",
+      "primary_npm_owner_review": [
+        {
+          "name": "allure",
+          "installed_version": "3.20.0",
+          "installed_path": "/opt/homebrew/lib/node_modules/allure",
+          "physical_path": "/opt/homebrew/lib/node_modules/allure",
+          "native_registry_rc": 0,
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=2s",
+            "18s",
+            "/opt/homebrew/bin/npm",
+            "view",
+            "allure@latest",
+            "version",
+            "engines",
+            "deprecated",
+            "dist.integrity",
+            "dist.tarball",
+            "--json"
+          ],
+          "stdout": "[\n  {\n    \"version\": \"3.20.0\",\n    \"dist.integrity\": \"sha512-oHxa2AJZp+hCMMEQ47nbAC19FMwMsboWkgZTs3KWGNvCoxsBiFxV1urKuPrXQoC69BltL13biZM4I5PT8I6xkQ==\",\n    \"dist.tarball\": \"https://registry.npmjs.org/allure/-/allure-3.20.0.tgz\"\n  }\n]\n",
+          "stderr": "",
+          "native_latest_metadata": [
+            {
+              "version": "3.20.0",
+              "dist.integrity": "sha512-oHxa2AJZp+hCMMEQ47nbAC19FMwMsboWkgZTs3KWGNvCoxsBiFxV1urKuPrXQoC69BltL13biZM4I5PT8I6xkQ==",
+              "dist.tarball": "https://registry.npmjs.org/allure/-/allure-3.20.0.tgz"
+            }
+          ],
+          "latest_tag_equal": false,
+          "corrected_native_latest": {
+            "version": "3.20.0",
+            "dist.integrity": "sha512-oHxa2AJZp+hCMMEQ47nbAC19FMwMsboWkgZTs3KWGNvCoxsBiFxV1urKuPrXQoC69BltL13biZM4I5PT8I6xkQ==",
+            "dist.tarball": "https://registry.npmjs.org/allure/-/allure-3.20.0.tgz"
+          },
+          "corrected_latest_equal": true,
+          "caller_parse_correction": "Original npm 12.2.0 emits a one-row JSON array for selected @latest metadata; the first aggregator assumed an object. Raw complete outputs preserved, no repeated installation/registry read."
+        },
+        {
+          "name": "codebase-memory-mcp",
+          "installed_version": "0.11.0",
+          "installed_path": "/opt/homebrew/lib/node_modules/codebase-memory-mcp",
+          "physical_path": "/opt/homebrew/lib/node_modules/codebase-memory-mcp",
+          "native_registry_rc": 0,
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=2s",
+            "18s",
+            "/opt/homebrew/bin/npm",
+            "view",
+            "codebase-memory-mcp@latest",
+            "version",
+            "engines",
+            "deprecated",
+            "dist.integrity",
+            "dist.tarball",
+            "--json"
+          ],
+          "stdout": "[\n  {\n    \"version\": \"0.11.0\",\n    \"engines\": {\n      \"node\": \">=18\"\n    },\n    \"dist.integrity\": \"sha512-BXPeAIQQOH2iKPYMcNOiRezj1BeBGkIfAAQ99GWSRMsvHxMUrGiuJqhJH1uTdN4hs6kRkqPnmpjCfy05hANKIg==\",\n    \"dist.tarball\": \"https://registry.npmjs.org/codebase-memory-mcp/-/codebase-memory-mcp-0.11.0.tgz\"\n  }\n]\n",
+          "stderr": "",
+          "native_latest_metadata": [
+            {
+              "version": "0.11.0",
+              "engines": {
+                "node": ">=18"
+              },
+              "dist.integrity": "sha512-BXPeAIQQOH2iKPYMcNOiRezj1BeBGkIfAAQ99GWSRMsvHxMUrGiuJqhJH1uTdN4hs6kRkqPnmpjCfy05hANKIg==",
+              "dist.tarball": "https://registry.npmjs.org/codebase-memory-mcp/-/codebase-memory-mcp-0.11.0.tgz"
+            }
+          ],
+          "latest_tag_equal": false,
+          "corrected_native_latest": {
+            "version": "0.11.0",
+            "engines": {
+              "node": ">=18"
+            },
+            "dist.integrity": "sha512-BXPeAIQQOH2iKPYMcNOiRezj1BeBGkIfAAQ99GWSRMsvHxMUrGiuJqhJH1uTdN4hs6kRkqPnmpjCfy05hANKIg==",
+            "dist.tarball": "https://registry.npmjs.org/codebase-memory-mcp/-/codebase-memory-mcp-0.11.0.tgz"
+          },
+          "corrected_latest_equal": true,
+          "caller_parse_correction": "Original npm 12.2.0 emits a one-row JSON array for selected @latest metadata; the first aggregator assumed an object. Raw complete outputs preserved, no repeated installation/registry read."
+        },
+        {
+          "name": "npm",
+          "installed_version": "12.2.0",
+          "installed_path": "/opt/homebrew/lib/node_modules/npm",
+          "physical_path": "/opt/homebrew/lib/node_modules/npm",
+          "native_registry_rc": 0,
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=2s",
+            "18s",
+            "/opt/homebrew/bin/npm",
+            "view",
+            "npm@latest",
+            "version",
+            "engines",
+            "deprecated",
+            "dist.integrity",
+            "dist.tarball",
+            "--json"
+          ],
+          "stdout": "[\n  {\n    \"version\": \"12.2.0\",\n    \"engines\": {\n      \"node\": \"^22.22.2 || ^24.15.0 || >=26.0.0\"\n    },\n    \"dist.integrity\": \"sha512-ZsJjKpTnlmSXOLLXiU1xDCzC4Wlok4IwZmh/aw2KUuXytU7q6qMv/cUT7MoeSf95Slwuw/lRXYefGzGCspHPNQ==\",\n    \"dist.tarball\": \"https://registry.npmjs.org/npm/-/npm-12.2.0.tgz\"\n  }\n]\n",
+          "stderr": "",
+          "native_latest_metadata": [
+            {
+              "version": "12.2.0",
+              "engines": {
+                "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+              },
+              "dist.integrity": "sha512-ZsJjKpTnlmSXOLLXiU1xDCzC4Wlok4IwZmh/aw2KUuXytU7q6qMv/cUT7MoeSf95Slwuw/lRXYefGzGCspHPNQ==",
+              "dist.tarball": "https://registry.npmjs.org/npm/-/npm-12.2.0.tgz"
+            }
+          ],
+          "latest_tag_equal": false,
+          "corrected_native_latest": {
+            "version": "12.2.0",
+            "engines": {
+              "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+            },
+            "dist.integrity": "sha512-ZsJjKpTnlmSXOLLXiU1xDCzC4Wlok4IwZmh/aw2KUuXytU7q6qMv/cUT7MoeSf95Slwuw/lRXYefGzGCspHPNQ==",
+            "dist.tarball": "https://registry.npmjs.org/npm/-/npm-12.2.0.tgz"
+          },
+          "corrected_latest_equal": true,
+          "caller_parse_correction": "Original npm 12.2.0 emits a one-row JSON array for selected @latest metadata; the first aggregator assumed an object. Raw complete outputs preserved, no repeated installation/registry read."
+        },
+        {
+          "name": "oh-my-codex",
+          "installed_version": "0.21.7",
+          "installed_path": "/opt/homebrew/lib/node_modules/oh-my-codex",
+          "physical_path": "/opt/homebrew/lib/node_modules/oh-my-codex",
+          "native_registry_rc": 0,
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=2s",
+            "18s",
+            "/opt/homebrew/bin/npm",
+            "view",
+            "oh-my-codex@latest",
+            "version",
+            "engines",
+            "deprecated",
+            "dist.integrity",
+            "dist.tarball",
+            "--json"
+          ],
+          "stdout": "[\n  {\n    \"version\": \"0.21.7\",\n    \"engines\": {\n      \"node\": \">=20\"\n    },\n    \"dist.integrity\": \"sha512-HbSJbSBUCgswQGkZR/RibsO3MW0Qezbw0aDksDUOOlGSmJ3/a4hxZA9v7iKAZRYb+r5MPQ2Q2LMmfiOUtDx0WQ==\",\n    \"dist.tarball\": \"https://registry.npmjs.org/oh-my-codex/-/oh-my-codex-0.21.7.tgz\"\n  }\n]\n",
+          "stderr": "",
+          "native_latest_metadata": [
+            {
+              "version": "0.21.7",
+              "engines": {
+                "node": ">=20"
+              },
+              "dist.integrity": "sha512-HbSJbSBUCgswQGkZR/RibsO3MW0Qezbw0aDksDUOOlGSmJ3/a4hxZA9v7iKAZRYb+r5MPQ2Q2LMmfiOUtDx0WQ==",
+              "dist.tarball": "https://registry.npmjs.org/oh-my-codex/-/oh-my-codex-0.21.7.tgz"
+            }
+          ],
+          "latest_tag_equal": false,
+          "corrected_native_latest": {
+            "version": "0.21.7",
+            "engines": {
+              "node": ">=20"
+            },
+            "dist.integrity": "sha512-HbSJbSBUCgswQGkZR/RibsO3MW0Qezbw0aDksDUOOlGSmJ3/a4hxZA9v7iKAZRYb+r5MPQ2Q2LMmfiOUtDx0WQ==",
+            "dist.tarball": "https://registry.npmjs.org/oh-my-codex/-/oh-my-codex-0.21.7.tgz"
+          },
+          "corrected_latest_equal": true,
+          "caller_parse_correction": "Original npm 12.2.0 emits a one-row JSON array for selected @latest metadata; the first aggregator assumed an object. Raw complete outputs preserved, no repeated installation/registry read."
+        },
+        {
+          "name": "opencode-ai",
+          "installed_version": "1.18.34",
+          "installed_path": "/opt/homebrew/lib/node_modules/opencode-ai",
+          "physical_path": "/opt/homebrew/lib/node_modules/opencode-ai",
+          "native_registry_rc": 0,
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=2s",
+            "18s",
+            "/opt/homebrew/bin/npm",
+            "view",
+            "opencode-ai@latest",
+            "version",
+            "engines",
+            "deprecated",
+            "dist.integrity",
+            "dist.tarball",
+            "--json"
+          ],
+          "stdout": "[\n  {\n    \"version\": \"1.18.34\",\n    \"dist.integrity\": \"sha512-9WUS2T0t4HHDVzXvuwTHF0nvhXvZ9mQ0r+ozCvKdJu0LVoQpOzqAW4qWTC3ygNc5Oedcc7j+Oct24JYlQYnySA==\",\n    \"dist.tarball\": \"https://registry.npmjs.org/opencode-ai/-/opencode-ai-1.18.34.tgz\"\n  }\n]\n",
+          "stderr": "",
+          "native_latest_metadata": [
+            {
+              "version": "1.18.34",
+              "dist.integrity": "sha512-9WUS2T0t4HHDVzXvuwTHF0nvhXvZ9mQ0r+ozCvKdJu0LVoQpOzqAW4qWTC3ygNc5Oedcc7j+Oct24JYlQYnySA==",
+              "dist.tarball": "https://registry.npmjs.org/opencode-ai/-/opencode-ai-1.18.34.tgz"
+            }
+          ],
+          "latest_tag_equal": false,
+          "corrected_native_latest": {
+            "version": "1.18.34",
+            "dist.integrity": "sha512-9WUS2T0t4HHDVzXvuwTHF0nvhXvZ9mQ0r+ozCvKdJu0LVoQpOzqAW4qWTC3ygNc5Oedcc7j+Oct24JYlQYnySA==",
+            "dist.tarball": "https://registry.npmjs.org/opencode-ai/-/opencode-ai-1.18.34.tgz"
+          },
+          "corrected_latest_equal": true,
+          "caller_parse_correction": "Original npm 12.2.0 emits a one-row JSON array for selected @latest metadata; the first aggregator assumed an object. Raw complete outputs preserved, no repeated installation/registry read."
+        },
+        {
+          "name": "teamai-cli",
+          "installed_version": "0.26.0",
+          "installed_path": "/opt/homebrew/lib/node_modules/teamai-cli",
+          "physical_path": "/opt/homebrew/lib/node_modules/teamai-cli",
+          "native_registry_rc": 0,
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=2s",
+            "18s",
+            "/opt/homebrew/bin/npm",
+            "view",
+            "teamai-cli@latest",
+            "version",
+            "engines",
+            "deprecated",
+            "dist.integrity",
+            "dist.tarball",
+            "--json"
+          ],
+          "stdout": "[\n  {\n    \"version\": \"0.26.0\",\n    \"dist.integrity\": \"sha512-PsXmc8S7e6b88IK3Ze411q2Oj6i/2pl4FNg1t3WkXgLN2ndSY9H15Wwxg0KRjkbIaXH0tgNlsBlAq/N1DkhAug==\",\n    \"dist.tarball\": \"https://registry.npmjs.org/teamai-cli/-/teamai-cli-0.26.0.tgz\"\n  }\n]\n",
+          "stderr": "",
+          "native_latest_metadata": [
+            {
+              "version": "0.26.0",
+              "dist.integrity": "sha512-PsXmc8S7e6b88IK3Ze411q2Oj6i/2pl4FNg1t3WkXgLN2ndSY9H15Wwxg0KRjkbIaXH0tgNlsBlAq/N1DkhAug==",
+              "dist.tarball": "https://registry.npmjs.org/teamai-cli/-/teamai-cli-0.26.0.tgz"
+            }
+          ],
+          "latest_tag_equal": false,
+          "corrected_native_latest": {
+            "version": "0.26.0",
+            "dist.integrity": "sha512-PsXmc8S7e6b88IK3Ze411q2Oj6i/2pl4FNg1t3WkXgLN2ndSY9H15Wwxg0KRjkbIaXH0tgNlsBlAq/N1DkhAug==",
+            "dist.tarball": "https://registry.npmjs.org/teamai-cli/-/teamai-cli-0.26.0.tgz"
+          },
+          "corrected_latest_equal": true,
+          "caller_parse_correction": "Original npm 12.2.0 emits a one-row JSON array for selected @latest metadata; the first aggregator assumed an object. Raw complete outputs preserved, no repeated installation/registry read."
+        },
+        {
+          "name": "@jackwener/opencli",
+          "installed_version": "1.8.8",
+          "installed_path": "/opt/homebrew/lib/node_modules/@jackwener/opencli",
+          "physical_path": "/opt/homebrew/lib/node_modules/@jackwener/opencli",
+          "native_registry_rc": 0,
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=2s",
+            "18s",
+            "/opt/homebrew/bin/npm",
+            "view",
+            "@jackwener/opencli@latest",
+            "version",
+            "engines",
+            "deprecated",
+            "dist.integrity",
+            "dist.tarball",
+            "--json"
+          ],
+          "stdout": "[\n  {\n    \"version\": \"1.8.8\",\n    \"engines\": {\n      \"node\": \">=20.18.1\"\n    },\n    \"dist.integrity\": \"sha512-T0rp89sVWMKdnQHoYwkRDuACy7k/lCvVScOZmpqnBhd1AnXG6XLYSYO6U0D/Zdj8qq9kQqgop3qmElNcbMr+sw==\",\n    \"dist.tarball\": \"https://registry.npmjs.org/@jackwener/opencli/-/opencli-1.8.8.tgz\"\n  }\n]\n",
+          "stderr": "",
+          "native_latest_metadata": [
+            {
+              "version": "1.8.8",
+              "engines": {
+                "node": ">=20.18.1"
+              },
+              "dist.integrity": "sha512-T0rp89sVWMKdnQHoYwkRDuACy7k/lCvVScOZmpqnBhd1AnXG6XLYSYO6U0D/Zdj8qq9kQqgop3qmElNcbMr+sw==",
+              "dist.tarball": "https://registry.npmjs.org/@jackwener/opencli/-/opencli-1.8.8.tgz"
+            }
+          ],
+          "latest_tag_equal": false,
+          "corrected_native_latest": {
+            "version": "1.8.8",
+            "engines": {
+              "node": ">=20.18.1"
+            },
+            "dist.integrity": "sha512-T0rp89sVWMKdnQHoYwkRDuACy7k/lCvVScOZmpqnBhd1AnXG6XLYSYO6U0D/Zdj8qq9kQqgop3qmElNcbMr+sw==",
+            "dist.tarball": "https://registry.npmjs.org/@jackwener/opencli/-/opencli-1.8.8.tgz"
+          },
+          "corrected_latest_equal": true,
+          "caller_parse_correction": "Original npm 12.2.0 emits a one-row JSON array for selected @latest metadata; the first aggregator assumed an object. Raw complete outputs preserved, no repeated installation/registry read."
+        },
+        {
+          "name": "@vectorize-io/hindsight-coding-agents",
+          "installed_version": "0.8.0",
+          "installed_path": "/opt/homebrew/lib/node_modules/@vectorize-io/hindsight-coding-agents",
+          "physical_path": "/opt/homebrew/lib/node_modules/@vectorize-io/hindsight-coding-agents",
+          "native_registry_rc": 0,
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=2s",
+            "18s",
+            "/opt/homebrew/bin/npm",
+            "view",
+            "@vectorize-io/hindsight-coding-agents@latest",
+            "version",
+            "engines",
+            "deprecated",
+            "dist.integrity",
+            "dist.tarball",
+            "--json"
+          ],
+          "stdout": "[\n  {\n    \"version\": \"0.8.0\",\n    \"dist.integrity\": \"sha512-CViWmh2fnVjhQM8kqOJ2GIGC0kp/Gv4t5X+j+kzpzP+T54PiKQPsrQOunvmluEE3JCGnRQOIcz91Vu/0QUcZow==\",\n    \"dist.tarball\": \"https://registry.npmjs.org/@vectorize-io/hindsight-coding-agents/-/hindsight-coding-agents-0.8.0.tgz\"\n  }\n]\n",
+          "stderr": "",
+          "native_latest_metadata": [
+            {
+              "version": "0.8.0",
+              "dist.integrity": "sha512-CViWmh2fnVjhQM8kqOJ2GIGC0kp/Gv4t5X+j+kzpzP+T54PiKQPsrQOunvmluEE3JCGnRQOIcz91Vu/0QUcZow==",
+              "dist.tarball": "https://registry.npmjs.org/@vectorize-io/hindsight-coding-agents/-/hindsight-coding-agents-0.8.0.tgz"
+            }
+          ],
+          "latest_tag_equal": false,
+          "corrected_native_latest": {
+            "version": "0.8.0",
+            "dist.integrity": "sha512-CViWmh2fnVjhQM8kqOJ2GIGC0kp/Gv4t5X+j+kzpzP+T54PiKQPsrQOunvmluEE3JCGnRQOIcz91Vu/0QUcZow==",
+            "dist.tarball": "https://registry.npmjs.org/@vectorize-io/hindsight-coding-agents/-/hindsight-coding-agents-0.8.0.tgz"
+          },
+          "corrected_latest_equal": true,
+          "caller_parse_correction": "Original npm 12.2.0 emits a one-row JSON array for selected @latest metadata; the first aggregator assumed an object. Raw complete outputs preserved, no repeated installation/registry read."
+        }
+      ],
+      "scope": "global primary package versions only; no installation/configuration or inference"
+    },
+    "npm_original_caller_failure": {
+      "chunk_id": "5f344b",
+      "wall_time_seconds": 3.725e-05,
+      "exit_code": 1,
+      "original_token_count": 32,
+      "output": "Traceback (most recent call last):\n  File \"<stdin>\", line 10, in <module>\nAttributeError: 'list' object has no attribute 'get'\n"
+    },
+    "jetbrains_stable_products": {
+      "observed_at_utc": "2026-10-04T23:34:53.546048+00:00",
+      "official_url": "https://data.services.jetbrains.com/products/releases?code=IIU,PCP,DG,WS,GO,CL,RR,DS,GW,MPS&latest=true&type=release",
+      "caller_rc": 0,
+      "stderr": "",
+      "scope": "native installed product metadata and official release identity; no installation/channel or session change",
+      "comparisons": [
+        {
+          "path": "/Users/yheng/Applications/Air.app",
+          "physical": "/Users/yheng/Applications/Air.app",
+          "name": "Air",
+          "version": "262.834.70",
+          "build": "262.834.70",
+          "productCode": "AIR",
+          "official_latest_stable": [],
+          "matches": false
+        },
+        {
+          "path": "/Users/yheng/Applications/CLion.app",
+          "physical": "/Users/yheng/Applications/CLion.app",
+          "name": "CLion",
+          "version": "2026.2.3.1",
+          "build": "262.10968.176",
+          "productCode": "CL",
+          "official_latest_stable": [
+            {
+              "date": "2026-10-01",
+              "type": "release",
+              "version": "2026.2.3.1",
+              "build": "262.10968.176",
+              "notesLink": "https://youtrack.jetbrains.com/articles/CPP-A-230654561"
+            }
+          ],
+          "matches": true
+        },
+        {
+          "path": "/Users/yheng/Applications/DataGrip.app",
+          "physical": "/Users/yheng/Applications/DataGrip.app",
+          "name": "DataGrip",
+          "version": "2026.2.6",
+          "build": "262.10968.148",
+          "productCode": "DB",
+          "official_latest_stable": [
+            {
+              "date": "2026-09-29",
+              "type": "release",
+              "version": "2026.2.6",
+              "build": "262.10968.148",
+              "notesLink": null
+            }
+          ],
+          "matches": true
+        },
+        {
+          "path": "/Users/yheng/Applications/DataSpell.app",
+          "physical": "/Users/yheng/Applications/DataSpell.app",
+          "name": "DataSpell",
+          "version": "2026.1.3",
+          "build": "261.26222.84",
+          "productCode": "DS",
+          "official_latest_stable": [
+            {
+              "date": "2026-07-29",
+              "type": "release",
+              "version": "2026.1.3",
+              "build": "261.26222.84",
+              "notesLink": "https://youtrack.jetbrains.com/articles/DS-A-249/DataSpell-261.26222.84-Release-Notes"
+            }
+          ],
+          "matches": true
+        },
+        {
+          "path": "/Users/yheng/Applications/Gateway.app",
+          "physical": "/Users/yheng/Applications/Gateway.app",
+          "name": "JetBrains Gateway",
+          "version": "2026.2.2",
+          "build": "262.10315.114",
+          "productCode": "GW",
+          "official_latest_stable": [
+            {
+              "date": "2026-09-03",
+              "type": "release",
+              "version": "2026.2.2",
+              "build": "262.10315.114",
+              "notesLink": null
+            }
+          ],
+          "matches": true
+        },
+        {
+          "path": "/Users/yheng/Applications/GoLand.app",
+          "physical": "/Users/yheng/Applications/GoLand.app",
+          "name": "GoLand",
+          "version": "2026.2.3",
+          "build": "262.10968.67",
+          "productCode": "GO",
+          "official_latest_stable": [
+            {
+              "date": "2026-09-16",
+              "type": "release",
+              "version": "2026.2.3",
+              "build": "262.10968.67",
+              "notesLink": "https://youtrack.jetbrains.com/articles/GO-A-231736091"
+            }
+          ],
+          "matches": true
+        },
+        {
+          "path": "/Users/yheng/Applications/IntelliJ IDEA.app",
+          "physical": "/Users/yheng/Applications/IntelliJ IDEA.app",
+          "name": "IntelliJ IDEA",
+          "version": "2026.2.3",
+          "build": "262.10968.63",
+          "productCode": "IU",
+          "official_latest_stable": [
+            {
+              "date": "2026-09-16",
+              "type": "release",
+              "version": "2026.2.3",
+              "build": "262.10968.63",
+              "notesLink": "https://youtrack.jetbrains.com/articles/IDEA-A-2100662741"
+            }
+          ],
+          "matches": true
+        },
+        {
+          "path": "/Users/yheng/Applications/MPS.app",
+          "physical": "/Users/yheng/Applications/MPS.app",
+          "name": "JetBrains MPS",
+          "version": "2026.1.1",
+          "build": "261.25134.877",
+          "productCode": "MPS",
+          "official_latest_stable": [
+            {
+              "date": "2026-09-16",
+              "type": "release",
+              "version": "2026.1.1",
+              "build": "261.25134.877",
+              "notesLink": "https://youtrack.jetbrains.com/releaseNotes/MPS?q=Fix%20versions:2026.1.1%20State:Fixed&title=MPS%202026.1.1%20Release%20Notes"
+            }
+          ],
+          "matches": true
+        },
+        {
+          "path": "/Users/yheng/Applications/PyCharm.app",
+          "physical": "/Users/yheng/Applications/PyCharm.app",
+          "name": "PyCharm",
+          "version": "2026.2.3",
+          "build": "262.10968.92",
+          "productCode": "PY",
+          "official_latest_stable": [
+            {
+              "date": "2026-09-18",
+              "type": "release",
+              "version": "2026.2.3",
+              "build": "262.10968.92",
+              "notesLink": "https://youtrack.jetbrains.com/articles/PY-A-233538615"
+            }
+          ],
+          "matches": true
+        },
+        {
+          "path": "/Users/yheng/Applications/RustRover.app",
+          "physical": "/Users/yheng/Applications/RustRover.app",
+          "name": "RustRover",
+          "version": "2026.2.3",
+          "build": "262.10968.75",
+          "productCode": "RR",
+          "official_latest_stable": [
+            {
+              "date": "2026-09-17",
+              "type": "release",
+              "version": "2026.2.3",
+              "build": "262.10968.75",
+              "notesLink": "https://youtrack.jetbrains.com/articles/RUST-A-414"
+            }
+          ],
+          "matches": true
+        },
+        {
+          "path": "/Users/yheng/Applications/WebStorm.app",
+          "physical": "/Users/yheng/Applications/WebStorm.app",
+          "name": "WebStorm",
+          "version": "2026.2.3",
+          "build": "262.10968.77",
+          "productCode": "WS",
+          "official_latest_stable": [
+            {
+              "date": "2026-09-17",
+              "type": "release",
+              "version": "2026.2.3",
+              "build": "262.10968.77",
+              "notesLink": "https://youtrack.jetbrains.com/articles/WEB-A-233538866"
+            }
+          ],
+          "matches": true
+        }
+      ]
+    },
+    "extension_limits": [
+      "The eight primary global npm versions match their exact official latest versions; transitive dependency currency/security and actual every-tool use are unproved.",
+      "Ten native JetBrains release identities match the official release API; Air was not returned by that stable-product query and keeps its preview channel.",
+      "No native software reinstall/upgrade, active IDE service or lockfile change was required."
+    ]
+  }
 }
