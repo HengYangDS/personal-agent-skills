@@ -1,0 +1,1062 @@
+{
+  "schema_version": 1,
+  "subject": "Original ToolHive and MCPorter bridge: real GitLab reads, filtering, withdrawal and restoration",
+  "date": "2026-10-05",
+  "native_owners": {
+    "toolhive_studio": "0.40.1",
+    "toolhive_cli": "0.50.0",
+    "mcporter": "0.14.2",
+    "glab": "1.120.0",
+    "skills_manager": "1.40.3"
+  },
+  "admission_contract": {
+    "source": "Original installed binaries and native namespace/configuration writer; no custom server, vendor patch, token export or new persistent manager.",
+    "scope": "Temporary loopback ToolHive workload backed by original mcporter serve and original glab mcp serve; only three declared GitLab reads.",
+    "identity": "Existing glab configuration owns GitLab credentials; loopback ToolHive frontend has synthetic local-user identity and no authentication.",
+    "complete_tools": [
+      "glab_repo_view",
+      "glab_mr_list",
+      "glab_ci_list"
+    ],
+    "account_identity_accepted": false,
+    "model_trigger_accepted": false
+  },
+  "complete_native_trial": {
+    "item": {
+      "type": "commandExecution",
+      "id": "exec-3be5bed2-32e5-40f8-8680-8e68595dbb30",
+      "command": "/bin/zsh -lc \"/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=4s 65s /opt/homebrew/bin/node --input-type=module -e '\nimport {createRuntime} from \\\"/opt/homebrew/Cellar/mcporter/0.14.2/libexec/lib/node_modules/mcporter/dist/index.js\\\";\nimport {execFile} from \\\"node:child_process\\\";import {promisify} from \\\"node:util\\\";\nconst exec=promisify(execFile),thv=\\\"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\\\",name=\\\"toolhive-glab-native-journey\\\",repo=\\\"dig/research/human-agent-stewardship/architecture-publisher\\\";\nconst commands=[];const run=async(args)=>{const before=Date.now();try{const x=await exec(thv,args,{timeout:12000,killSignal:\\\"SIGTERM\\\"});commands.push({args,rc:0,stdout:x.stdout,stderr:x.stderr,elapsed_ms:Date.now()-before});return x;}catch(e){commands.push({args,rc:e.code,stdout:e.stdout,stderr:e.stderr,elapsed_ms:Date.now()-before});throw e;}};\nconst current=JSON.parse((await run([\\\"list\\\",\\\"--format\\\",\\\"json\\\"])).stdout).find(x=>x.name===\\\"glab-read-trial5\\\");if(\"'!current)throw new Error(\"Original exact workload absent\");\nconst runtime=await createRuntime({rootDir:process.cwd(),servers:[{name,protocolVersion:\"legacy\",command:{kind:\"http\",url:new URL(current.url)}}]});\nconst record={started_at_utc:new Date().toISOString(),claim:\"Original ToolHive real GitLab read, native filtering and same downstream connection withdrawal/restore through original MCPorter bridge\",workload:current,tasks:[],commands};let stopped=false;\ntry{\n const tools=await runtime.listTools(name,{includeSchema:true,disableOAuth:true,timeoutMs:8000});record.complete_tools=tools;const ctx=await runtime.connect(name,{disableOAuth:true});record.connection=await runtime.getConnectionInfo(name);\n if(JSON.stringify(tools.map(x=>x.name).sort())!==JSON.stringify([\"glab_repo_view\",\"glab_mr_list\",\"glab_ci_list\"].sort()))throw new Error(\"Effective ToolHive tool filter mismatch\");\n for(const [tool,args]of [[\"glab_repo_view\",{args:[repo],flags:{output:\"json\",jq:\"{id,path_with_namespace,default_branch,archived,web_url}\"}}],[\"glab_mr_list\",{flags:{repo,output:\"json\",per_page:10,page:1,jq:\"map({id,iid,state,title,source_branch,target_branch,web_url})\"}}],[\"glab_ci_list\",{flags:{repo,output:\"json\",per_page:5,page:1,jq:\"map({id,status,ref,sha,web_url})\"}}]]){\n  const before=Date.now();const result=await runtime.callTool(name,tool,{args,disableOAuth:true,timeoutMs:8000});record.tasks.push({tool,args,at_utc:new Date().toISOString(),elapsed_ms:Date.now()-before,result,same_downstream_context:(await runtime.connect(name,{disableOAuth:true}))===ctx});if(result?.isError)throw new Error(\"ToolHive useful task failed\");\n }\n try{const result=await runtime.callTool(name,\"glab_api\",{args:{},disableOAuth:true,timeoutMs:5000});record.forbidden_api={result};if(!result?.isError)throw new Error(\"Forbidden API unexpectedly callable\");}catch(e){record.forbidden_api={error:String(e),refused:String(e).includes(\"tool not found\")};if(!record.forbidden_api.refused)throw e;}\n await run([\"stop\",\"glab-read-trial5\",\"--timeout\",\"5\"]);stopped=true;\n try{const result=await runtime.callTool(name,\"glab_repo_view\",{args:{args:[repo],flags:{output:\"json\",jq:\"{id,path_with_namespace}\"}},disableOAuth:true,timeoutMs:2000});record.withdrawal={refused:result?.isError===true,result};}catch(e){record.withdrawal={refused:true,error:String(e)};}\n if(!record.withdrawal.refused)throw new Error(\"Withdrawal remains callable\");\n await run([\"start\",\"glab-read-trial5\"]);stopped=false;\n for(let i=0;i<10;i++){try{await runtime.listTools(name,{includeSchema:false,disableOAuth:true,timeoutMs:1000});break;}catch(e){record.readiness_error=String(e);if(i===9)throw e;await new Promise(r=>setTimeout(r,100));}}\n const result=await runtime.callTool(name,\"glab_repo_view\",{args:{args:[repo],flags:{output:\"json\",jq:\"{id,path_with_namespace,default_branch,archived,web_url}\"}},disableOAuth:true,timeoutMs:8000});record.restoration={result,complete_data_equal:JSON.stringify(result?.structuredContent?.data)===JSON.stringify(record.tasks[0].result?.structuredContent?.data),same_downstream_context:(await runtime.connect(name,{disableOAuth:true}))===ctx};\n} catch(e){record.error=String(e);process.exitCode=1;}finally{\n if(stopped){try{await run([\"start\",\"glab-read-trial5\"]);record.failure_restore_attempted=true;}catch(e){record.failure_restore_error=String(e);}}\n await runtime.close();record.runtime_closed=true;record.completed_at_utc=new Date().toISOString();console.log(JSON.stringify(record));\n}\n'\"' </dev/null\"",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 2658,
+      "output": {
+        "text": "{\"started_at_utc\":\"2026-10-04T23:45:58.084Z\",\"claim\":\"Original ToolHive real GitLab read, native filtering and same downstream connection withdrawal/restore through original MCPorter bridge\",\"workload\":{\"name\":\"glab-read-trial5\",\"package\":\"remote\",\"url\":\"http://127.0.0.1:45611/mcp/glab-native\",\"port\":45611,\"transport_type\":\"streamable-http\",\"proxy_mode\":\"streamable-http\",\"status\":\"running\",\"created_at\":\"2026-10-05T07:45:05.40503+08:00\",\"labels\":{\"toolhive\":\"true\",\"toolhive-basename\":\"glab-read-trial5\",\"toolhive-name\":\"glab-read-trial5\",\"toolhive-port\":\"45611\",\"toolhive-transport\":\"streamable-http\"},\"group\":\"professional-read-trial5\",\"remote\":true,\"started_at\":\"0001-01-01T00:00:00Z\"},\"tasks\":[{\"tool\":\"glab_repo_view\",\"args\":{\"args\":[\"dig/research/human-agent-stewardship/architecture-publisher\"],\"flags\":{\"output\":\"json\",\"jq\":\"{id,path_with_namespace,default_branch,archived,web_url}\"}},\"at_utc\":\"2026-10-04T23:45:58.455Z\",\"elapsed_ms\":340,\"result\":{\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"glab-mcp-server\",\"version\":\"1.0.0\"}},\"content\":[{\"type\":\"text\",\"text\":\"{\\\"archived\\\":false,\\\"default_branch\\\":\\\"main\\\",\\\"id\\\":1323,\\\"path_with_namespace\\\":\\\"dig/research/human-agent-stewardship/architecture-publisher\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\\\"}\\n\"}],\"structuredContent\":{\"content\":\"{\\\"archived\\\":false,\\\"default_branch\\\":\\\"main\\\",\\\"id\\\":1323,\\\"path_with_namespace\\\":\\\"dig/research/human-agent-stewardship/architecture-publisher\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\\\"}\\n\",\"data\":{\"archived\":false,\"default_branch\":\"main\",\"id\":1323,\"path_with_namespace\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\"},\"total_size\":237}},\"same_downstream_context\":true},{\"tool\":\"glab_mr_list\",\"args\":{\"flags\":{\"repo\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"output\":\"json\",\"per_page\":10,\"page\":1,\"jq\":\"map({id,iid,state,title,source_branch,target_branch,web_url})\"}},\"at_utc\":\"2026-10-04T23:45:59.051Z\",\"elapsed_ms\":596,\"result\":{\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"glab-mcp-server\",\"version\":\"1.0.0\"}},\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"id\\\":1604,\\\"iid\\\":1,\\\"source_branch\\\":\\\"proposal/20261003-guided-architecture-reading\\\",\\\"state\\\":\\\"opened\\\",\\\"target_branch\\\":\\\"dev\\\",\\\"title\\\":\\\"Draft: feat(reader): bind native exploration and qualified appearance\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1\\\"}]\\n\"}],\"structuredContent\":{\"content\":\"[{\\\"id\\\":1604,\\\"iid\\\":1,\\\"source_branch\\\":\\\"proposal/20261003-guided-architecture-reading\\\",\\\"state\\\":\\\"opened\\\",\\\"target_branch\\\":\\\"dev\\\",\\\"title\\\":\\\"Draft: feat(reader): bind native exploration and qualified appearance\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1\\\"}]\\n\",\"data\":[{\"id\":1604,\"iid\":1,\"source_branch\":\"proposal/20261003-guided-architecture-reading\",\"state\":\"opened\",\"target_branch\":\"dev\",\"title\":\"Draft: feat(reader): bind native exploration and qualified appearance\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1\"}],\"total_size\":324}},\"same_downstream_context\":true},{\"tool\":\"glab_ci_list\",\"args\":{\"flags\":{\"repo\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"output\":\"json\",\"per_page\":5,\"page\":1,\"jq\":\"map({id,status,ref,sha,web_url})\"}},\"at_utc\":\"2026-10-04T23:45:59.272Z\",\"elapsed_ms\":222,\"result\":{\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"glab-mcp-server\",\"version\":\"1.0.0\"}},\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"id\\\":9535,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"11e26365c9d4587702b1042487a67d4b4d73e388\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535\\\"},{\\\"id\\\":9519,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519\\\"},{\\\"id\\\":9515,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"1559d9eeec701df229fe4798decde4c74e76db5d\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515\\\"},{\\\"id\\\":9514,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"beb6126cc61563318db77985775dd31d7e815fc6\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514\\\"},{\\\"id\\\":9513,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"2e44583f6ca96b781fb1f8990a0fd1d34f568d73\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513\\\"}]\\n\"}],\"structuredContent\":{\"content\":\"[{\\\"id\\\":9535,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"11e26365c9d4587702b1042487a67d4b4d73e388\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535\\\"},{\\\"id\\\":9519,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519\\\"},{\\\"id\\\":9515,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"1559d9eeec701df229fe4798decde4c74e76db5d\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515\\\"},{\\\"id\\\":9514,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"beb6126cc61563318db77985775dd31d7e815fc6\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514\\\"},{\\\"id\\\":9513,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"2e44583f6ca96b781fb1f8990a0fd1d34f568d73\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513\\\"}]\\n\",\"data\":[{\"id\":9535,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"11e26365c9d4587702b1042487a67d4b4d73e388\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535\"},{\"id\":9519,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519\"},{\"id\":9515,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"1559d9eeec701df229fe4798decde4c74e76db5d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515\"},{\"id\":9514,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"beb6126cc61563318db77985775dd31d7e815fc6\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514\"},{\"id\":9513,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2e44583f6ca96b781fb1f8990a0fd1d34f568d73\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513\"}],\"total_size\":1162}},\"same_downstream_context\":true}],\"commands\":[{\"args\":[\"list\",\"--format\",\"json\"],\"rc\":0,\"stdout\":\"[\\n  {\\n    \\\"name\\\": \\\"glab-read-trial5\\\",\\n    \\\"package\\\": \\\"remote\\\",\\n    \\\"url\\\": \\\"http://127.0.0.1:45611/mcp/glab-native\\\",\\n    \\\"port\\\": 45611,\\n    \\\"transport_type\\\": \\\"streamable-http\\\",\\n    \\\"proxy_mode\\\": \\\"streamable-http\\\",\\n    \\\"status\\\": \\\"running\\\",\\n    \\\"created_at\\\": \\\"2026-10-05T07:45:05.40503+08:00\\\",\\n    \\\"labels\\\": {\\n      \\\"toolhive\\\": \\\"true\\\",\\n      \\\"toolhive-basename\\\": \\\"glab-read-trial5\\\",\\n      \\\"toolhive-name\\\": \\\"glab-read-trial5\\\",\\n      \\\"toolhive-port\\\": \\\"45611\\\",\\n      \\\"toolhive-transport\\\": \\\"streamable-http\\\"\\n    },\\n    \\\"group\\\": \\\"professional-read-trial5\\\",\\n    \\\"remote\\\": true,\\n    \\\"started_at\\\": \\\"0001-01-01T00:00:00Z\\\"\\n  },\\n  {\\n    \\\"name\\\": \\\"openai-docs\\\",\\n    \\\"package\\\": \\\"remote\\\",\\n    \\\"url\\\": \\\"http://127.0.0.1:58419/mcp\\\",\\n    \\\"port\\\": 58419,\\n    \\\"transport_type\\\": \\\"streamable-http\\\",\\n    \\\"proxy_mode\\\": \\\"streamable-http\\\",\\n    \\\"status\\\": \\\"running\\\",\\n    \\\"created_at\\\": \\\"2026-10-04T15:26:55.724712+08:00\\\",\\n    \\\"labels\\\": {\\n      \\\"toolhive\\\": \\\"true\\\",\\n      \\\"toolhive-basename\\\": \\\"openai-docs\\\",\\n      \\\"toolhive-name\\\": \\\"openai-docs\\\",\\n      \\\"toolhive-port\\\": \\\"58419\\\",\\n      \\\"toolhive-transport\\\": \\\"streamable-http\\\"\\n    },\\n    \\\"group\\\": \\\"public-reference\\\",\\n    \\\"remote\\\": true,\\n    \\\"started_at\\\": \\\"0001-01-01T00:00:00Z\\\"\\n  }\\n]\\n\",\"stderr\":\"\",\"elapsed_ms\":63},{\"args\":[\"stop\",\"glab-read-trial5\",\"--timeout\",\"5\"],\"rc\":0,\"stdout\":\"\",\"stderr\":\"\",\"elapsed_ms\":68},{\"args\":[\"start\",\"glab-read-trial5\"],\"rc\":0,\"stdout\":\"\",\"stderr\":\"{\\\"time\\\":\\\"2026-10-05T07:45:59+08:00\\\",\\\"level\\\":\\\"INFO\\\",\\\"msg\\\":\\\"logging to\\\",\\\"path\\\":\\\"/Users/yheng/Library/Application Support/toolhive/logs/glab-read-trial5.log\\\"}\\n\",\"elapsed_ms\":77}],\"complete_tools\":[{\"name\":\"glab_ci_list\",\"description\":\"List CI/CD pipelines.\\n\\nDefaults to the current project. Use `--status` to filter pipelines by status.\\n\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"args\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"flags\":{\"properties\":{\"jq\":{\"type\":\"string\"},\"name\":{\"type\":\"string\"},\"order\":{\"type\":\"string\"},\"output\":{\"type\":\"string\"},\"page\":{\"type\":\"number\"},\"per_page\":{\"type\":\"number\"},\"ref\":{\"type\":\"string\"},\"repo\":{\"type\":\"string\"},\"scope\":{\"type\":\"string\"},\"sha\":{\"type\":\"string\"},\"sort\":{\"type\":\"string\"},\"source\":{\"type\":\"string\"},\"status\":{\"type\":\"string\"},\"updated_after\":{\"type\":\"string\"},\"updated_before\":{\"type\":\"string\"},\"username\":{\"type\":\"string\"},\"yaml_errors\":{\"type\":\"boolean\"}},\"type\":\"object\"}}}},{\"name\":\"glab_mr_list\",\"description\":\"List merge requests.\\n\\nDefaults to open merge requests. Use `--all` to include closed\\nand merged requests. Use...\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"args\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"flags\":{\"properties\":{\"all\":{\"type\":\"boolean\"},\"assignee\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"author\":{\"type\":\"string\"},\"closed\":{\"type\":\"boolean\"},\"created_after\":{\"type\":\"string\"},\"created_before\":{\"type\":\"string\"},\"deployed_after\":{\"type\":\"string\"},\"deployed_before\":{\"type\":\"string\"},\"draft\":{\"type\":\"boolean\"},\"environment\":{\"type\":\"string\"},\"group\":{\"type\":\"string\"},\"jq\":{\"type\":\"string\"},\"label\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"merged\":{\"type\":\"boolean\"},\"milestone\":{\"type\":\"string\"},\"not_draft\":{\"type\":\"boolean\"},\"not_label\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"order\":{\"type\":\"string\"},\"output\":{\"enum\":[\"json\",\"text\"],\"type\":\"string\"},\"page\":{\"type\":\"number\"},\"per_page\":{\"type\":\"number\"},\"repo\":{\"type\":\"string\"},\"reviewer\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"search\":{\"type\":\"string\"},\"sort\":{\"type\":\"string\"},\"source_branch\":{\"type\":\"string\"},\"target_branch\":{\"type\":\"string\"}},\"type\":\"object\"}}}},{\"name\":\"glab_repo_view\",\"description\":\"View a project or repository.\\n\\nDisplay the description and README of a project, or open it in the browser.\\n\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"args\":{\"description\":\"Positional arguments: [repository]\",\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"flags\":{\"properties\":{\"branch\":{\"type\":\"string\"},\"jq\":{\"type\":\"string\"},\"output\":{\"enum\":[\"json\",\"text\"],\"type\":\"string\"},\"web\":{\"type\":\"boolean\"}},\"type\":\"object\"}}}}],\"connection\":{\"protocolVersion\":\"2025-11-25\",\"era\":\"legacy\"},\"forbidden_api\":{\"error\":\"ProtocolError: tool not found\",\"refused\":true},\"withdrawal\":{\"refused\":true,\"error\":\"TypeError: fetch failed\"},\"readiness_error\":\"TypeError: fetch failed\",\"restoration\":{\"result\":{\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"glab-mcp-server\",\"version\":\"1.0.0\"}},\"content\":[{\"type\":\"text\",\"text\":\"{\\\"archived\\\":false,\\\"default_branch\\\":\\\"main\\\",\\\"id\\\":1323,\\\"path_with_namespace\\\":\\\"dig/research/human-agent-stewardship/architecture-publisher\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\\\"}\\n\"}],\"structuredContent\":{\"content\":\"{\\\"archived\\\":false,\\\"default_branch\\\":\\\"main\\\",\\\"id\\\":1323,\\\"path_with_namespace\\\":\\\"dig/research/human-agent-stewardship/architecture-publisher\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\\\"}\\n\",\"data\":{\"archived\":false,\"default_branch\":\"main\",\"id\":1323,\"path_with_namespace\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\"},\"total_size\":237}},\"complete_data_equal\":true,\"same_downstream_context\":false},\"runtime_closed\":true,\"completed_at_utc\":\"2026-10-04T23:46:00.659Z\"}\n",
+        "truncated": false
+      }
+    },
+    "parsed": {
+      "started_at_utc": "2026-10-04T23:45:58.084Z",
+      "claim": "Original ToolHive real GitLab read, native filtering and same downstream connection withdrawal/restore through original MCPorter bridge",
+      "workload": {
+        "name": "glab-read-trial5",
+        "package": "remote",
+        "url": "http://127.0.0.1:45611/mcp/glab-native",
+        "port": 45611,
+        "transport_type": "streamable-http",
+        "proxy_mode": "streamable-http",
+        "status": "running",
+        "created_at": "2026-10-05T07:45:05.40503+08:00",
+        "labels": {
+          "toolhive": "true",
+          "toolhive-basename": "glab-read-trial5",
+          "toolhive-name": "glab-read-trial5",
+          "toolhive-port": "45611",
+          "toolhive-transport": "streamable-http"
+        },
+        "group": "professional-read-trial5",
+        "remote": true,
+        "started_at": "0001-01-01T00:00:00Z"
+      },
+      "tasks": [
+        {
+          "tool": "glab_repo_view",
+          "args": {
+            "args": [
+              "dig/research/human-agent-stewardship/architecture-publisher"
+            ],
+            "flags": {
+              "output": "json",
+              "jq": "{id,path_with_namespace,default_branch,archived,web_url}"
+            }
+          },
+          "at_utc": "2026-10-04T23:45:58.455Z",
+          "elapsed_ms": 340,
+          "result": {
+            "_meta": {
+              "io.modelcontextprotocol/serverInfo": {
+                "name": "glab-mcp-server",
+                "version": "1.0.0"
+              }
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "{\"archived\":false,\"default_branch\":\"main\",\"id\":1323,\"path_with_namespace\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\"}\n"
+              }
+            ],
+            "structuredContent": {
+              "content": "{\"archived\":false,\"default_branch\":\"main\",\"id\":1323,\"path_with_namespace\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\"}\n",
+              "data": {
+                "archived": false,
+                "default_branch": "main",
+                "id": 1323,
+                "path_with_namespace": "dig/research/human-agent-stewardship/architecture-publisher",
+                "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher"
+              },
+              "total_size": 237
+            }
+          },
+          "same_downstream_context": true
+        },
+        {
+          "tool": "glab_mr_list",
+          "args": {
+            "flags": {
+              "repo": "dig/research/human-agent-stewardship/architecture-publisher",
+              "output": "json",
+              "per_page": 10,
+              "page": 1,
+              "jq": "map({id,iid,state,title,source_branch,target_branch,web_url})"
+            }
+          },
+          "at_utc": "2026-10-04T23:45:59.051Z",
+          "elapsed_ms": 596,
+          "result": {
+            "_meta": {
+              "io.modelcontextprotocol/serverInfo": {
+                "name": "glab-mcp-server",
+                "version": "1.0.0"
+              }
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[{\"id\":1604,\"iid\":1,\"source_branch\":\"proposal/20261003-guided-architecture-reading\",\"state\":\"opened\",\"target_branch\":\"dev\",\"title\":\"Draft: feat(reader): bind native exploration and qualified appearance\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1\"}]\n"
+              }
+            ],
+            "structuredContent": {
+              "content": "[{\"id\":1604,\"iid\":1,\"source_branch\":\"proposal/20261003-guided-architecture-reading\",\"state\":\"opened\",\"target_branch\":\"dev\",\"title\":\"Draft: feat(reader): bind native exploration and qualified appearance\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1\"}]\n",
+              "data": [
+                {
+                  "id": 1604,
+                  "iid": 1,
+                  "source_branch": "proposal/20261003-guided-architecture-reading",
+                  "state": "opened",
+                  "target_branch": "dev",
+                  "title": "Draft: feat(reader): bind native exploration and qualified appearance",
+                  "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1"
+                }
+              ],
+              "total_size": 324
+            }
+          },
+          "same_downstream_context": true
+        },
+        {
+          "tool": "glab_ci_list",
+          "args": {
+            "flags": {
+              "repo": "dig/research/human-agent-stewardship/architecture-publisher",
+              "output": "json",
+              "per_page": 5,
+              "page": 1,
+              "jq": "map({id,status,ref,sha,web_url})"
+            }
+          },
+          "at_utc": "2026-10-04T23:45:59.272Z",
+          "elapsed_ms": 222,
+          "result": {
+            "_meta": {
+              "io.modelcontextprotocol/serverInfo": {
+                "name": "glab-mcp-server",
+                "version": "1.0.0"
+              }
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[{\"id\":9535,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"11e26365c9d4587702b1042487a67d4b4d73e388\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535\"},{\"id\":9519,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519\"},{\"id\":9515,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"1559d9eeec701df229fe4798decde4c74e76db5d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515\"},{\"id\":9514,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"beb6126cc61563318db77985775dd31d7e815fc6\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514\"},{\"id\":9513,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2e44583f6ca96b781fb1f8990a0fd1d34f568d73\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513\"}]\n"
+              }
+            ],
+            "structuredContent": {
+              "content": "[{\"id\":9535,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"11e26365c9d4587702b1042487a67d4b4d73e388\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535\"},{\"id\":9519,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519\"},{\"id\":9515,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"1559d9eeec701df229fe4798decde4c74e76db5d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515\"},{\"id\":9514,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"beb6126cc61563318db77985775dd31d7e815fc6\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514\"},{\"id\":9513,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2e44583f6ca96b781fb1f8990a0fd1d34f568d73\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513\"}]\n",
+              "data": [
+                {
+                  "id": 9535,
+                  "ref": "refs/merge-requests/1/head",
+                  "sha": "11e26365c9d4587702b1042487a67d4b4d73e388",
+                  "status": "success",
+                  "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535"
+                },
+                {
+                  "id": 9519,
+                  "ref": "refs/merge-requests/1/head",
+                  "sha": "2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d",
+                  "status": "success",
+                  "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519"
+                },
+                {
+                  "id": 9515,
+                  "ref": "refs/merge-requests/1/head",
+                  "sha": "1559d9eeec701df229fe4798decde4c74e76db5d",
+                  "status": "success",
+                  "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515"
+                },
+                {
+                  "id": 9514,
+                  "ref": "refs/merge-requests/1/head",
+                  "sha": "beb6126cc61563318db77985775dd31d7e815fc6",
+                  "status": "success",
+                  "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514"
+                },
+                {
+                  "id": 9513,
+                  "ref": "refs/merge-requests/1/head",
+                  "sha": "2e44583f6ca96b781fb1f8990a0fd1d34f568d73",
+                  "status": "success",
+                  "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513"
+                }
+              ],
+              "total_size": 1162
+            }
+          },
+          "same_downstream_context": true
+        }
+      ],
+      "commands": [
+        {
+          "args": [
+            "list",
+            "--format",
+            "json"
+          ],
+          "rc": 0,
+          "stdout": "[\n  {\n    \"name\": \"glab-read-trial5\",\n    \"package\": \"remote\",\n    \"url\": \"http://127.0.0.1:45611/mcp/glab-native\",\n    \"port\": 45611,\n    \"transport_type\": \"streamable-http\",\n    \"proxy_mode\": \"streamable-http\",\n    \"status\": \"running\",\n    \"created_at\": \"2026-10-05T07:45:05.40503+08:00\",\n    \"labels\": {\n      \"toolhive\": \"true\",\n      \"toolhive-basename\": \"glab-read-trial5\",\n      \"toolhive-name\": \"glab-read-trial5\",\n      \"toolhive-port\": \"45611\",\n      \"toolhive-transport\": \"streamable-http\"\n    },\n    \"group\": \"professional-read-trial5\",\n    \"remote\": true,\n    \"started_at\": \"0001-01-01T00:00:00Z\"\n  },\n  {\n    \"name\": \"openai-docs\",\n    \"package\": \"remote\",\n    \"url\": \"http://127.0.0.1:58419/mcp\",\n    \"port\": 58419,\n    \"transport_type\": \"streamable-http\",\n    \"proxy_mode\": \"streamable-http\",\n    \"status\": \"running\",\n    \"created_at\": \"2026-10-04T15:26:55.724712+08:00\",\n    \"labels\": {\n      \"toolhive\": \"true\",\n      \"toolhive-basename\": \"openai-docs\",\n      \"toolhive-name\": \"openai-docs\",\n      \"toolhive-port\": \"58419\",\n      \"toolhive-transport\": \"streamable-http\"\n    },\n    \"group\": \"public-reference\",\n    \"remote\": true,\n    \"started_at\": \"0001-01-01T00:00:00Z\"\n  }\n]\n",
+          "stderr": "",
+          "elapsed_ms": 63
+        },
+        {
+          "args": [
+            "stop",
+            "glab-read-trial5",
+            "--timeout",
+            "5"
+          ],
+          "rc": 0,
+          "stdout": "",
+          "stderr": "",
+          "elapsed_ms": 68
+        },
+        {
+          "args": [
+            "start",
+            "glab-read-trial5"
+          ],
+          "rc": 0,
+          "stdout": "",
+          "stderr": "{\"time\":\"2026-10-05T07:45:59+08:00\",\"level\":\"INFO\",\"msg\":\"logging to\",\"path\":\"/Users/yheng/Library/Application Support/toolhive/logs/glab-read-trial5.log\"}\n",
+          "elapsed_ms": 77
+        }
+      ],
+      "complete_tools": [
+        {
+          "name": "glab_ci_list",
+          "description": "List CI/CD pipelines.\n\nDefaults to the current project. Use `--status` to filter pipelines by status.\n",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "args": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "flags": {
+                "properties": {
+                  "jq": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "order": {
+                    "type": "string"
+                  },
+                  "output": {
+                    "type": "string"
+                  },
+                  "page": {
+                    "type": "number"
+                  },
+                  "per_page": {
+                    "type": "number"
+                  },
+                  "ref": {
+                    "type": "string"
+                  },
+                  "repo": {
+                    "type": "string"
+                  },
+                  "scope": {
+                    "type": "string"
+                  },
+                  "sha": {
+                    "type": "string"
+                  },
+                  "sort": {
+                    "type": "string"
+                  },
+                  "source": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  },
+                  "updated_after": {
+                    "type": "string"
+                  },
+                  "updated_before": {
+                    "type": "string"
+                  },
+                  "username": {
+                    "type": "string"
+                  },
+                  "yaml_errors": {
+                    "type": "boolean"
+                  }
+                },
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "name": "glab_mr_list",
+          "description": "List merge requests.\n\nDefaults to open merge requests. Use `--all` to include closed\nand merged requests. Use...",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "args": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "flags": {
+                "properties": {
+                  "all": {
+                    "type": "boolean"
+                  },
+                  "assignee": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "author": {
+                    "type": "string"
+                  },
+                  "closed": {
+                    "type": "boolean"
+                  },
+                  "created_after": {
+                    "type": "string"
+                  },
+                  "created_before": {
+                    "type": "string"
+                  },
+                  "deployed_after": {
+                    "type": "string"
+                  },
+                  "deployed_before": {
+                    "type": "string"
+                  },
+                  "draft": {
+                    "type": "boolean"
+                  },
+                  "environment": {
+                    "type": "string"
+                  },
+                  "group": {
+                    "type": "string"
+                  },
+                  "jq": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "merged": {
+                    "type": "boolean"
+                  },
+                  "milestone": {
+                    "type": "string"
+                  },
+                  "not_draft": {
+                    "type": "boolean"
+                  },
+                  "not_label": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "order": {
+                    "type": "string"
+                  },
+                  "output": {
+                    "enum": [
+                      "json",
+                      "text"
+                    ],
+                    "type": "string"
+                  },
+                  "page": {
+                    "type": "number"
+                  },
+                  "per_page": {
+                    "type": "number"
+                  },
+                  "repo": {
+                    "type": "string"
+                  },
+                  "reviewer": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "search": {
+                    "type": "string"
+                  },
+                  "sort": {
+                    "type": "string"
+                  },
+                  "source_branch": {
+                    "type": "string"
+                  },
+                  "target_branch": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "name": "glab_repo_view",
+          "description": "View a project or repository.\n\nDisplay the description and README of a project, or open it in the browser.\n",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "args": {
+                "description": "Positional arguments: [repository]",
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "flags": {
+                "properties": {
+                  "branch": {
+                    "type": "string"
+                  },
+                  "jq": {
+                    "type": "string"
+                  },
+                  "output": {
+                    "enum": [
+                      "json",
+                      "text"
+                    ],
+                    "type": "string"
+                  },
+                  "web": {
+                    "type": "boolean"
+                  }
+                },
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "connection": {
+        "protocolVersion": "2025-11-25",
+        "era": "legacy"
+      },
+      "forbidden_api": {
+        "error": "ProtocolError: tool not found",
+        "refused": true
+      },
+      "withdrawal": {
+        "refused": true,
+        "error": "TypeError: fetch failed"
+      },
+      "readiness_error": "TypeError: fetch failed",
+      "restoration": {
+        "result": {
+          "_meta": {
+            "io.modelcontextprotocol/serverInfo": {
+              "name": "glab-mcp-server",
+              "version": "1.0.0"
+            }
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"archived\":false,\"default_branch\":\"main\",\"id\":1323,\"path_with_namespace\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\"}\n"
+            }
+          ],
+          "structuredContent": {
+            "content": "{\"archived\":false,\"default_branch\":\"main\",\"id\":1323,\"path_with_namespace\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\"}\n",
+            "data": {
+              "archived": false,
+              "default_branch": "main",
+              "id": 1323,
+              "path_with_namespace": "dig/research/human-agent-stewardship/architecture-publisher",
+              "web_url": "http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher"
+            },
+            "total_size": 237
+          }
+        },
+        "complete_data_equal": true,
+        "same_downstream_context": false
+      },
+      "runtime_closed": true,
+      "completed_at_utc": "2026-10-04T23:46:00.659Z"
+    }
+  },
+  "parsed_acceptance": {
+    "real_project_id": 1323,
+    "all_three_reads_succeeded": true,
+    "three_reads_same_downstream_context": true,
+    "forbidden_general_api_refused": true,
+    "withdrawal_refused": true,
+    "restoration_complete_data_equal": true,
+    "restoration_same_downstream_context": false,
+    "negotiated_protocol": "2025-11-25 legacy; invocation-only selection",
+    "modern_protocol_accepted": false
+  },
+  "diagnoses": [
+    "Comma-separated --tools was one literal stringArray value. Native repeated flags expose the exact three complete tools; retain first export and rejected call.",
+    "Workload recreation changed the port from 31781 to 45611; the stale-URL failure is retained. Successful journey resolves the original current native URL.",
+    "Modern 2026-07-28 tools/list omitted required resultType and the original modern client rejected it. Legacy invocation worked without patching vendors.",
+    "Stopping and restarting the workload restored complete data through a new context; this does not satisfy same-connection restoration.",
+    "Bridge deadline exited 124 as designed after the journey; that terminal timeout is not loss of journey output.",
+    "Caller JSON roundtrip rounded nanosecond integers in parsed metadata. Initial post-cleanup assertion failed only after removal took effect. Recheck used the exact raw native preflight, proved preserved metadata, and did not repeat removal; parsed timestamps now use decimal strings."
+  ],
+  "limitations": [
+    "glab mcp serve is explicitly experimental and not production-ready.",
+    "No production authenticated frontend, exact account identity, useful model task or natural trigger is qualified.",
+    "glab_repo_view schema also supports web=true. Only recorded web-absent invocations are foreground-safe; this is not an unrestricted read-only invocation policy.",
+    "Shared MCPorter credentials.json metadata changed during native connection negotiation before cleanup. Existing values were not read/copied/hashed; content preservation or source of that rewrite is not asserted.",
+    "Shared daemon recovery and old cached/in-flight connection limitations remain in mcporter-native-caller-recovery-20261005.json."
+  ],
+  "cleanup_preflight": {
+    "record": {
+      "chunk_id": "0d606e",
+      "wall_time_seconds": 5.833e-06,
+      "exit_code": 0,
+      "original_token_count": 658,
+      "output": "{\"dry_run\": true, \"source_fixture\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5\", \"target_parent\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work\", \"public_export_target\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/toolhive-final-export.json\", \"controlled_native_targets\": [\"glab-read-trial5\", \"professional-read-trial5\", \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d\"], \"no_follow_manifest\": [{\"path\": \"d\", \"mode\": 448, \"uid\": 501, \"gid\": 20, \"inode\": 3209428023, \"size\": 96, \"mtime_ns\": 1791157445895197310, \"type\": \"dir\"}, {\"path\": \"d/daemon\", \"mode\": 448, \"uid\": 501, \"gid\": 20, \"inode\": 3209428024, \"size\": 160, \"mtime_ns\": 1791157887387604896, \"type\": \"dir\"}, {\"path\": \"d/daemon/user.json\", \"mode\": 384, \"uid\": 501, \"gid\": 20, \"inode\": 3209428033, \"size\": 322, \"mtime_ns\": 1791157446039903008, \"type\": \"file\"}, {\"path\": \"d/daemon/user.key\", \"mode\": 384, \"uid\": 501, \"gid\": 20, \"inode\": 3209428026, \"size\": 32, \"mtime_ns\": 1791157445896578440, \"type\": \"file\"}, {\"path\": \"d/daemon/user.sock\", \"mode\": 384, \"uid\": 501, \"gid\": 20, \"inode\": 3209428032, \"size\": 0, \"mtime_ns\": 1791157446039568132, \"type\": \"socket\"}, {\"path\": \"mcporter.json\", \"mode\": 384, \"uid\": 501, \"gid\": 20, \"inode\": 3209427864, \"size\": 444, \"mtime_ns\": 1791157430167806717, \"type\": \"file\", \"sha256\": \"2cc900fb91341fe0dee80d6fc3a3ecda5c737a8bb978818b33cd04d10f6cf106\"}, {\"path\": \"toolhive-first-export.json\", \"mode\": 384, \"uid\": 501, \"gid\": 20, \"inode\": 3209428275, \"size\": 2001, \"mtime_ns\": 1791157495869343969, \"type\": \"file\", \"sha256\": \"39645416cfe996d2c2350c5bf75a4b8d64ef033c7861d262722a300be75a62ea\"}], \"protected_metadata\": {\"/Users/yheng/.mcporter/mcporter.json\": {\"mode\": 384, \"uid\": 501, \"gid\": 20, \"inode\": 3198557802, \"size\": 1713, \"mtime_ns\": 1791038940638811447}, \"/Users/yheng/.mcporter/credentials.json\": {\"mode\": 384, \"uid\": 501, \"gid\": 20, \"inode\": 3209428568, \"size\": 1050, \"mtime_ns\": 1791157558087165215}, \"/Users/yheng/.mcporter/daemon/user.key\": {\"mode\": 384, \"uid\": 501, \"gid\": 20, \"inode\": 2622512494, \"size\": 32, \"mtime_ns\": 1789223276380086602}, \"/Users/yheng/.config/glab-cli/config.yml\": {\"mode\": 384, \"uid\": 501, \"gid\": 20, \"inode\": 3205429669, \"size\": 2370, \"mtime_ns\": 1791106994476239299}}, \"preserve\": [\"global native daemon PID 55620\", \"openai-docs PID 85274\", \"all Skills packages/selections\", \"all other native namespaces/groups/workloads\", \"complete original public records/export/log\"], \"not_permitted\": [\"credential reads/copies/hashes\", \"shared daemon stop\", \"vendor patch\", \"Manager restart/lock deletion\"]}\n"
+    },
+    "parsed": {
+      "dry_run": true,
+      "source_fixture": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5",
+      "target_parent": "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+      "public_export_target": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/toolhive-final-export.json",
+      "controlled_native_targets": [
+        "glab-read-trial5",
+        "professional-read-trial5",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d"
+      ],
+      "no_follow_manifest": [
+        {
+          "path": "d",
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3209428023,
+          "size": 96,
+          "mtime_ns": "1791157445895197310",
+          "type": "dir"
+        },
+        {
+          "path": "d/daemon",
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3209428024,
+          "size": 160,
+          "mtime_ns": "1791157887387604896",
+          "type": "dir"
+        },
+        {
+          "path": "d/daemon/user.json",
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3209428033,
+          "size": 322,
+          "mtime_ns": "1791157446039903008",
+          "type": "file"
+        },
+        {
+          "path": "d/daemon/user.key",
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3209428026,
+          "size": 32,
+          "mtime_ns": "1791157445896578440",
+          "type": "file"
+        },
+        {
+          "path": "d/daemon/user.sock",
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3209428032,
+          "size": 0,
+          "mtime_ns": "1791157446039568132",
+          "type": "socket"
+        },
+        {
+          "path": "mcporter.json",
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3209427864,
+          "size": 444,
+          "mtime_ns": "1791157430167806717",
+          "type": "file",
+          "sha256": "2cc900fb91341fe0dee80d6fc3a3ecda5c737a8bb978818b33cd04d10f6cf106"
+        },
+        {
+          "path": "toolhive-first-export.json",
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3209428275,
+          "size": 2001,
+          "mtime_ns": "1791157495869343969",
+          "type": "file",
+          "sha256": "39645416cfe996d2c2350c5bf75a4b8d64ef033c7861d262722a300be75a62ea"
+        }
+      ],
+      "protected_metadata": {
+        "/Users/yheng/.mcporter/mcporter.json": {
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3198557802,
+          "size": 1713,
+          "mtime_ns": "1791038940638811447"
+        },
+        "/Users/yheng/.mcporter/credentials.json": {
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3209428568,
+          "size": 1050,
+          "mtime_ns": "1791157558087165215"
+        },
+        "/Users/yheng/.mcporter/daemon/user.key": {
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "inode": 2622512494,
+          "size": 32,
+          "mtime_ns": "1789223276380086602"
+        },
+        "/Users/yheng/.config/glab-cli/config.yml": {
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3205429669,
+          "size": 2370,
+          "mtime_ns": "1791106994476239299"
+        }
+      },
+      "preserve": [
+        "global native daemon PID 55620",
+        "openai-docs PID 85274",
+        "all Skills packages/selections",
+        "all other native namespaces/groups/workloads",
+        "complete original public records/export/log"
+      ],
+      "not_permitted": [
+        "credential reads/copies/hashes",
+        "shared daemon stop",
+        "vendor patch",
+        "Manager restart/lock deletion"
+      ]
+    }
+  },
+  "native_workload_removal": {
+    "chunk_id": "8a7d15",
+    "wall_time_seconds": 0.027837083,
+    "exit_code": 0,
+    "original_token_count": 146,
+    "output": "[\n  {\n    \"name\": \"openai-docs\",\n    \"package\": \"remote\",\n    \"url\": \"http://127.0.0.1:58419/mcp\",\n    \"port\": 58419,\n    \"transport_type\": \"streamable-http\",\n    \"proxy_mode\": \"streamable-http\",\n    \"status\": \"running\",\n    \"created_at\": \"2026-10-04T15:26:55.724712+08:00\",\n    \"labels\": {\n      \"toolhive\": \"true\",\n      \"toolhive-basename\": \"openai-docs\",\n      \"toolhive-name\": \"openai-docs\",\n      \"toolhive-port\": \"58419\",\n      \"toolhive-transport\": \"streamable-http\"\n    },\n    \"group\": \"public-reference\",\n    \"remote\": true,\n    \"started_at\": \"0001-01-01T00:00:00Z\"\n  }\n]\n"
+  },
+  "native_group_and_isolated_daemon_cleanup": {
+    "chunk_id": "d5880c",
+    "wall_time_seconds": 0.496185209,
+    "exit_code": 1,
+    "original_token_count": 295,
+    "output": "NAME\ndefault\npublic-reference\nDaemon stopped (if it was running).\n\n--- owned process terminal proof ---\n55620     1 Mon Oct  5 07:39:23 2026     /opt/homebrew/Cellar/node/26.10.0_1/bin/node /opt/homebrew/Cellar/mcporter/0.14.2/libexec/lib/node_modules/mcporter/dist/cli.js daemon start --foreground\n85274     1 Sun Oct  4 22:06:35 2026     /Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv start openai-docs --foreground\n\n--- exact isolated daemon native status ---\nnull\n\n--- exact isolated scratch after native shutdown ---\n/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5\n/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/toolhive-first-export.json\n/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/mcporter.json\n/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/toolhive-final-export.json\n/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d\n/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d/daemon\n/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d/daemon/user.key\n\n--- owned ports absent ---\n"
+  },
+  "public_originals": {
+    "mcporter.json": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/mcporter.json",
+      "mode": 384,
+      "size": 444,
+      "sha256": "2cc900fb91341fe0dee80d6fc3a3ecda5c737a8bb978818b33cd04d10f6cf106",
+      "base64": "ewogICJtY3BTZXJ2ZXJzIjogewogICAgImdsYWItbmF0aXZlIjogewogICAgICAiY29tbWFuZCI6ICIvb3B0L2hvbWVicmV3L2Jpbi9nbGFiIiwKICAgICAgImFyZ3MiOiBbCiAgICAgICAgIm1jcCIsCiAgICAgICAgInNlcnZlIgogICAgICBdLAogICAgICAiY3dkIjogIi9Vc2Vycy95aGVuZyIsCiAgICAgICJlbnYiOiB7CiAgICAgICAgIkdMQUJfTk9fUFJPTVBUIjogIjEiLAogICAgICAgICJHSVRMQUJfSE9TVCI6ICJodHRwOi8vMTkyLjE2OC42NC4xMDE6MTgwODYiCiAgICAgIH0sCiAgICAgICJsaWZlY3ljbGUiOiAia2VlcC1hbGl2ZSIsCiAgICAgICJhbGxvd2VkVG9vbHMiOiBbCiAgICAgICAgImdsYWJfcmVwb192aWV3IiwKICAgICAgICAiZ2xhYl9tcl9saXN0IiwKICAgICAgICAiZ2xhYl9jaV9saXN0IgogICAgICBdCiAgICB9CiAgfSwKICAiaW1wb3J0cyI6IFtdCn0K"
+    },
+    "toolhive-first-export.json": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/toolhive-first-export.json",
+      "mode": 384,
+      "size": 2001,
+      "sha256": "39645416cfe996d2c2350c5bf75a4b8d64ef033c7861d262722a300be75a62ea",
+      "base64": "ewogICJzY2hlbWFfdmVyc2lvbiI6ICJ2MC4xLjAiLAogICJpbWFnZSI6ICJodHRwOi8vMTI3LjAuMC4xOjU2NTE0L21jcC9nbGFiLW5hdGl2ZSIsCiAgInJlbW90ZV91cmwiOiAiaHR0cDovLzEyNy4wLjAuMTo1NjUxNC9tY3AvZ2xhYi1uYXRpdmUiLAogICJyZW1vdGVfYXV0aF9jb25maWciOiB7CiAgICAidGltZW91dCI6IDMwMDAwMDAwMDAwLAogICAgImNhbGxiYWNrX3BvcnQiOiA4NjY2LAogICAgInVzZV9wa2NlIjogZmFsc2UsCiAgICAiY2FjaGVkX3Rva2VuX2V4cGlyeSI6ICIwMDAxLTAxLTAxVDAwOjAwOjAwWiIsCiAgICAiY2FjaGVkX3NlY3JldF9leHBpcnkiOiAiMDAwMS0wMS0wMVQwMDowMDowMFoiCiAgfSwKICAibmFtZSI6ICJnbGFiLXJlYWQtdHJpYWw1IiwKICAiY29udGFpbmVyX25hbWUiOiAiZ2xhYi1yZWFkLXRyaWFsNSIsCiAgImJhc2VfbmFtZSI6ICJnbGFiLXJlYWQtdHJpYWw1IiwKICAidHJhbnNwb3J0IjogInN0cmVhbWFibGUtaHR0cCIsCiAgImhvc3QiOiAiMTI3LjAuMC4xIiwKICAicG9ydCI6IDMxNzgxLAogICJ0YXJnZXRfcG9ydCI6IDU0MDk3LAogICJ0YXJnZXRfaG9zdCI6ICIxMjcuMC4wLjE6NTY1MTQiLAogICJwZXJtaXNzaW9uX3Byb2ZpbGUiOiB7CiAgICAibmFtZSI6ICJuZXR3b3JrIiwKICAgICJuZXR3b3JrIjogewogICAgICAib3V0Ym91bmQiOiB7CiAgICAgICAgImluc2VjdXJlX2FsbG93X2FsbCI6IHRydWUKICAgICAgfSwKICAgICAgImluYm91bmQiOiB7fQogICAgfQogIH0sCiAgImVudl92YXJzIjogewogICAgIkZBU1RNQ1BfUE9SVCI6ICI1NDA5NyIsCiAgICAiTUNQX1BPUlQiOiAiNTQwOTciLAogICAgIk1DUF9UUkFOU1BPUlQiOiAic3RyZWFtYWJsZS1odHRwIgogIH0sCiAgImNvbnRhaW5lcl9sYWJlbHMiOiB7CiAgICAidG9vbGhpdmUiOiAidHJ1ZSIsCiAgICAidG9vbGhpdmUtYmFzZW5hbWUiOiAiZ2xhYi1yZWFkLXRyaWFsNSIsCiAgICAidG9vbGhpdmUtbmFtZSI6ICJnbGFiLXJlYWQtdHJpYWw1IiwKICAgICJ0b29saGl2ZS1wb3J0IjogIjMxNzgxIiwKICAgICJ0b29saGl2ZS10cmFuc3BvcnQiOiAic3RyZWFtYWJsZS1odHRwIgogIH0sCiAgImlzb2xhdGVfbmV0d29yayI6IHRydWUsCiAgInByb3h5X21vZGUiOiAic3RyZWFtYWJsZS1odHRwIiwKICAiZ3JvdXAiOiAicHJvZmVzc2lvbmFsLXJlYWQtdHJpYWw1IiwKICAidG9vbHNfZmlsdGVyIjogWwogICAgImdsYWJfcmVwb192aWV3LGdsYWJfbXJfbGlzdCxnbGFiX2NpX2xpc3QiCiAgXSwKICAiaWdub3JlX2NvbmZpZyI6IHsKICAgICJMb2FkR2xvYmFsIjogdHJ1ZSwKICAgICJQcmludE92ZXJsYXlzIjogZmFsc2UKICB9LAogICJtaWRkbGV3YXJlX2NvbmZpZ3MiOiBbCiAgICB7CiAgICAgICJ0eXBlIjogInRvb2wtZmlsdGVyIiwKICAgICAgInBhcmFtZXRlcnMiOiB7CiAgICAgICAgImZpbHRlcl90b29scyI6IFsKICAgICAgICAgICJnbGFiX3JlcG9fdmlldyxnbGFiX21yX2xpc3QsZ2xhYl9jaV9saXN0IgogICAgICAgIF0sCiAgICAgICAgInRvb2xzX292ZXJyaWRlIjoge30KICAgICAgfQogICAgfSwKICAgIHsKICAgICAgInR5cGUiOiAidG9vbC1jYWxsLWZpbHRlciIsCiAgICAgICJwYXJhbWV0ZXJzIjogewogICAgICAgICJmaWx0ZXJfdG9vbHMiOiBbCiAgICAgICAgICAiZ2xhYl9yZXBvX3ZpZXcsZ2xhYl9tcl9saXN0LGdsYWJfY2lfbGlzdCIKICAgICAgICBdLAogICAgICAgICJ0b29sc19vdmVycmlkZSI6IHt9CiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJ0eXBlIjogImF1dGgiLAogICAgICAicGFyYW1ldGVycyI6IHt9CiAgICB9LAogICAgewogICAgICAidHlwZSI6ICJtY3AtcGFyc2VyIiwKICAgICAgInBhcmFtZXRlcnMiOiB7fQogICAgfSwKICAgIHsKICAgICAgInR5cGUiOiAidXNhZ2VtZXRyaWNzIiwKICAgICAgInBhcmFtZXRlcnMiOiB7fQogICAgfSwKICAgIHsKICAgICAgInR5cGUiOiAicmVjb3ZlcnkiLAogICAgICAicGFyYW1ldGVycyI6IG51bGwKICAgIH0KICBdCn0K"
+    },
+    "toolhive-final-export.json": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/toolhive-final-export.json",
+      "mode": 384,
+      "size": 2067,
+      "sha256": "c59800871477a27b5e4cc9276f33efe348582da3ec73b836f57a2fd272e9d327",
+      "base64": "ewogICJzY2hlbWFfdmVyc2lvbiI6ICJ2MC4xLjAiLAogICJpbWFnZSI6ICJodHRwOi8vMTI3LjAuMC4xOjU2NTE0L21jcC9nbGFiLW5hdGl2ZSIsCiAgInJlbW90ZV91cmwiOiAiaHR0cDovLzEyNy4wLjAuMTo1NjUxNC9tY3AvZ2xhYi1uYXRpdmUiLAogICJyZW1vdGVfYXV0aF9jb25maWciOiB7CiAgICAidGltZW91dCI6IDMwMDAwMDAwMDAwLAogICAgImNhbGxiYWNrX3BvcnQiOiA4NjY2LAogICAgInVzZV9wa2NlIjogZmFsc2UsCiAgICAiY2FjaGVkX3Rva2VuX2V4cGlyeSI6ICIwMDAxLTAxLTAxVDAwOjAwOjAwWiIsCiAgICAiY2FjaGVkX3NlY3JldF9leHBpcnkiOiAiMDAwMS0wMS0wMVQwMDowMDowMFoiCiAgfSwKICAibmFtZSI6ICJnbGFiLXJlYWQtdHJpYWw1IiwKICAiY29udGFpbmVyX25hbWUiOiAiZ2xhYi1yZWFkLXRyaWFsNSIsCiAgImJhc2VfbmFtZSI6ICJnbGFiLXJlYWQtdHJpYWw1IiwKICAidHJhbnNwb3J0IjogInN0cmVhbWFibGUtaHR0cCIsCiAgImhvc3QiOiAiMTI3LjAuMC4xIiwKICAicG9ydCI6IDQ1NjExLAogICJ0YXJnZXRfcG9ydCI6IDYxODE4LAogICJ0YXJnZXRfaG9zdCI6ICIxMjcuMC4wLjE6NTY1MTQiLAogICJwZXJtaXNzaW9uX3Byb2ZpbGUiOiB7CiAgICAibmFtZSI6ICJuZXR3b3JrIiwKICAgICJuZXR3b3JrIjogewogICAgICAib3V0Ym91bmQiOiB7CiAgICAgICAgImluc2VjdXJlX2FsbG93X2FsbCI6IHRydWUKICAgICAgfSwKICAgICAgImluYm91bmQiOiB7fQogICAgfQogIH0sCiAgImVudl92YXJzIjogewogICAgIkZBU1RNQ1BfUE9SVCI6ICI2MTgxOCIsCiAgICAiTUNQX1BPUlQiOiAiNjE4MTgiLAogICAgIk1DUF9UUkFOU1BPUlQiOiAic3RyZWFtYWJsZS1odHRwIgogIH0sCiAgImNvbnRhaW5lcl9sYWJlbHMiOiB7CiAgICAidG9vbGhpdmUiOiAidHJ1ZSIsCiAgICAidG9vbGhpdmUtYmFzZW5hbWUiOiAiZ2xhYi1yZWFkLXRyaWFsNSIsCiAgICAidG9vbGhpdmUtbmFtZSI6ICJnbGFiLXJlYWQtdHJpYWw1IiwKICAgICJ0b29saGl2ZS1wb3J0IjogIjQ1NjExIiwKICAgICJ0b29saGl2ZS10cmFuc3BvcnQiOiAic3RyZWFtYWJsZS1odHRwIgogIH0sCiAgImlzb2xhdGVfbmV0d29yayI6IHRydWUsCiAgInByb3h5X21vZGUiOiAic3RyZWFtYWJsZS1odHRwIiwKICAiZ3JvdXAiOiAicHJvZmVzc2lvbmFsLXJlYWQtdHJpYWw1IiwKICAidG9vbHNfZmlsdGVyIjogWwogICAgImdsYWJfcmVwb192aWV3IiwKICAgICJnbGFiX21yX2xpc3QiLAogICAgImdsYWJfY2lfbGlzdCIKICBdLAogICJpZ25vcmVfY29uZmlnIjogewogICAgIkxvYWRHbG9iYWwiOiB0cnVlLAogICAgIlByaW50T3ZlcmxheXMiOiBmYWxzZQogIH0sCiAgIm1pZGRsZXdhcmVfY29uZmlncyI6IFsKICAgIHsKICAgICAgInR5cGUiOiAidG9vbC1maWx0ZXIiLAogICAgICAicGFyYW1ldGVycyI6IHsKICAgICAgICAiZmlsdGVyX3Rvb2xzIjogWwogICAgICAgICAgImdsYWJfcmVwb192aWV3IiwKICAgICAgICAgICJnbGFiX21yX2xpc3QiLAogICAgICAgICAgImdsYWJfY2lfbGlzdCIKICAgICAgICBdLAogICAgICAgICJ0b29sc19vdmVycmlkZSI6IHt9CiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJ0eXBlIjogInRvb2wtY2FsbC1maWx0ZXIiLAogICAgICAicGFyYW1ldGVycyI6IHsKICAgICAgICAiZmlsdGVyX3Rvb2xzIjogWwogICAgICAgICAgImdsYWJfcmVwb192aWV3IiwKICAgICAgICAgICJnbGFiX21yX2xpc3QiLAogICAgICAgICAgImdsYWJfY2lfbGlzdCIKICAgICAgICBdLAogICAgICAgICJ0b29sc19vdmVycmlkZSI6IHt9CiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJ0eXBlIjogImF1dGgiLAogICAgICAicGFyYW1ldGVycyI6IHt9CiAgICB9LAogICAgewogICAgICAidHlwZSI6ICJtY3AtcGFyc2VyIiwKICAgICAgInBhcmFtZXRlcnMiOiB7fQogICAgfSwKICAgIHsKICAgICAgInR5cGUiOiAidXNhZ2VtZXRyaWNzIiwKICAgICAgInBhcmFtZXRlcnMiOiB7fQogICAgfSwKICAgIHsKICAgICAgInR5cGUiOiAicmVjb3ZlcnkiLAogICAgICAicGFyYW1ldGVycyI6IG51bGwKICAgIH0KICBdCn0K"
+    },
+    "original_trial_log": {
+      "path": "/Users/yheng/Library/Application Support/toolhive/logs/glab-read-trial5.log",
+      "mode": 384,
+      "inode": 3209428085,
+      "size": 2043,
+      "sha256": "419a4e4098fea36d931cc7f6a09b8bfabfe8a300b154f66e6a515124c12cefaf",
+      "base64": "eyJ0aW1lIjoiMjAyNi0xMC0wNVQwNzo0NDoxOCswODowMCIsImxldmVsIjoiV0FSTiIsIm1zZyI6Im5vIGF1dGhlbnRpY2F0aW9uIGNvbmZpZ3VyZWQ6IHRoZSBwcm94eSB3aWxsIGFjY2VwdCBldmVyeSByZXF1ZXN0IHVuYXV0aGVudGljYXRlZCBhbmQgYXNzaWduIGVhY2ggYSBzeW50aGV0aWMgbG9jYWwtdXNlciBpZGVudGl0eSB3aXRoIG5vIHRva2VuIG9yIGNyZWRlbnRpYWwgY2hlY2s7IGNvbmZpZ3VyZSBhbiBPSURDIHByb3ZpZGVyIHRvIGVuZm9yY2UgYXV0aGVudGljYXRpb24gcGVyIHJlcXVlc3QifQp7InRpbWUiOiIyMDI2LTEwLTA1VDA3OjQ0OjE4KzA4OjAwIiwibGV2ZWwiOiJJTkZPIiwibXNnIjoiV2FpdGluZyBmb3IgTUNQIHNlcnZlciB0byBiZSByZWFkeSIsImVuZHBvaW50IjoiaHR0cDovL2xvY2FsaG9zdDozMTc4MS9tY3AvZ2xhYi1uYXRpdmUiLCJ0aW1lb3V0IjozMDAwMDAwMDAwMDB9CnsidGltZSI6IjIwMjYtMTAtMDVUMDc6NDQ6MTgrMDg6MDAiLCJsZXZlbCI6IklORk8iLCJtc2ciOiJydW5uaW5nIGFzIGRldGFjaGVkIHByb2Nlc3MiLCJwaWQiOjY4MDAzfQp7InRpbWUiOiIyMDI2LTEwLTA1VDA3OjQ1OjA0KzA4OjAwIiwibGV2ZWwiOiJXQVJOIiwibXNnIjoidHJhbnNwb3J0IGlzIG5vIGxvbmdlciBydW5uaW5nLCBhdHRlbXB0aW5nIGF1dG9tYXRpYyByZXN0YXJ0In0KeyJ0aW1lIjoiMjAyNi0xMC0wNVQwNzo0NTowNSswODowMCIsImxldmVsIjoiV0FSTiIsIm1zZyI6Im5vIGF1dGhlbnRpY2F0aW9uIGNvbmZpZ3VyZWQ6IHRoZSBwcm94eSB3aWxsIGFjY2VwdCBldmVyeSByZXF1ZXN0IHVuYXV0aGVudGljYXRlZCBhbmQgYXNzaWduIGVhY2ggYSBzeW50aGV0aWMgbG9jYWwtdXNlciBpZGVudGl0eSB3aXRoIG5vIHRva2VuIG9yIGNyZWRlbnRpYWwgY2hlY2s7IGNvbmZpZ3VyZSBhbiBPSURDIHByb3ZpZGVyIHRvIGVuZm9yY2UgYXV0aGVudGljYXRpb24gcGVyIHJlcXVlc3QifQp7InRpbWUiOiIyMDI2LTEwLTA1VDA3OjQ1OjA1KzA4OjAwIiwibGV2ZWwiOiJJTkZPIiwibXNnIjoiV2FpdGluZyBmb3IgTUNQIHNlcnZlciB0byBiZSByZWFkeSIsImVuZHBvaW50IjoiaHR0cDovL2xvY2FsaG9zdDo0NTYxMS9tY3AvZ2xhYi1uYXRpdmUiLCJ0aW1lb3V0IjozMDAwMDAwMDAwMDB9CnsidGltZSI6IjIwMjYtMTAtMDVUMDc6NDU6MDUrMDg6MDAiLCJsZXZlbCI6IklORk8iLCJtc2ciOiJydW5uaW5nIGFzIGRldGFjaGVkIHByb2Nlc3MiLCJwaWQiOjY5OTU4fQp7InRpbWUiOiIyMDI2LTEwLTA1VDA3OjQ1OjU5KzA4OjAwIiwibGV2ZWwiOiJXQVJOIiwibXNnIjoibm8gYXV0aGVudGljYXRpb24gY29uZmlndXJlZDogdGhlIHByb3h5IHdpbGwgYWNjZXB0IGV2ZXJ5IHJlcXVlc3QgdW5hdXRoZW50aWNhdGVkIGFuZCBhc3NpZ24gZWFjaCBhIHN5bnRoZXRpYyBsb2NhbC11c2VyIGlkZW50aXR5IHdpdGggbm8gdG9rZW4gb3IgY3JlZGVudGlhbCBjaGVjazsgY29uZmlndXJlIGFuIE9JREMgcHJvdmlkZXIgdG8gZW5mb3JjZSBhdXRoZW50aWNhdGlvbiBwZXIgcmVxdWVzdCJ9CnsidGltZSI6IjIwMjYtMTAtMDVUMDc6NDU6NTkrMDg6MDAiLCJsZXZlbCI6IklORk8iLCJtc2ciOiJXYWl0aW5nIGZvciBNQ1Agc2VydmVyIHRvIGJlIHJlYWR5IiwiZW5kcG9pbnQiOiJodHRwOi8vbG9jYWxob3N0OjQ1NjExL21jcC9nbGFiLW5hdGl2ZSIsInRpbWVvdXQiOjMwMDAwMDAwMDAwMH0KeyJ0aW1lIjoiMjAyNi0xMC0wNVQwNzo0NTo1OSswODowMCIsImxldmVsIjoiSU5GTyIsIm1zZyI6InJ1bm5pbmcgYXMgZGV0YWNoZWQgcHJvY2VzcyIsInBpZCI6NzEzNTV9CnsidGltZSI6IjIwMjYtMTAtMDVUMDc6NDU6NTkrMDg6MDAiLCJsZXZlbCI6IldBUk4iLCJtc2ciOiJ0cmFuc3BvcnQgaXMgbm8gbG9uZ2VyIHJ1bm5pbmcsIGF0dGVtcHRpbmcgYXV0b21hdGljIHJlc3RhcnQifQp7InRpbWUiOiIyMDI2LTEwLTA1VDA3OjUyOjA2KzA4OjAwIiwibGV2ZWwiOiJXQVJOIiwibXNnIjoidHJhbnNwb3J0IGlzIG5vIGxvbmdlciBydW5uaW5nLCBhdHRlbXB0aW5nIGF1dG9tYXRpYyByZXN0YXJ0In0K"
+    }
+  },
+  "complete_original_caller_records": [
+    {
+      "type": "commandExecution",
+      "id": "exec-0ed0a0c7-5a50-4275-9fc2-101295850876",
+      "command": "/bin/zsh -lc \"/opt/homebrew/bin/python3.12 - <<'PY'\nfrom pathlib import Path\nimport json,datetime,subprocess,os\nroot=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5')\nprint(json.dumps({'dry_run':True,'at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'root':str(root),'parent':str(root.parent),'root_absent':not root.exists(),'native_daemon_namespace':str(root/'d'),'socket_path':str(root/'d/daemon/user.sock'),'socket_bytes':len(os.fsencode(root/'d/daemon/user.sock')),'config_path':str(root/'mcporter.json'),'controlled_target_contents':['original mcporter.json read-only glab native definition','original isolated daemon metadata/socket/key','original HTTP bridge output','exact ToolHive trial group/workload native metadata'],'preserved':['original global MCPorter daemon and private config/key','all original ToolHive groups/workloads/clients','all Skills library/consumer/source data','all user sessions/models/credentials','all foreign containers and worktrees'],'planned_effect':'Only original MCPorter CLI serve with imports=[] and exact read-only tools, isolated original MCPORTER_DAEMON_DIR, native ToolHive remote trial in fresh group; no arbitrary gateway/controller or new credentials','cleanup':'Original exact ToolHive trial removal and group removal, original isolated-daemon stop under its exact namespace, terminate caller-owned bridge, preserve public evidence, remove only manifested disposable fixture','rollback':'Remove only admitted trial group/workload and scratch; existing native global state remains unchanged'}))\nfor a in [['/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv','list','--format','json'],['/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv','group','list'],['/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv','client','list-registered'],['git','-C','/Users/yheng/projects/personal-agent-skills','check-ignore',str(root)],['/opt/homebrew/bin/mcporter','daemon','status','--json']]:\n r=subprocess.run(a,capture_output=True,text=True,stdin=subprocess.DEVNULL,timeout=8);print(json.dumps({'argv':a,'rc':r.returncode,'stdout':r.stdout,'stderr':r.stderr}))\nPY\"",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 199,
+      "output": {
+        "text": "{\"dry_run\": true, \"at_utc\": \"2026-10-04T23:43:31.149817+00:00\", \"root\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5\", \"parent\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work\", \"root_absent\": true, \"native_daemon_namespace\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d\", \"socket_path\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d/daemon/user.sock\", \"socket_bytes\": 91, \"config_path\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/mcporter.json\", \"controlled_target_contents\": [\"original mcporter.json read-only glab native definition\", \"original isolated daemon metadata/socket/key\", \"original HTTP bridge output\", \"exact ToolHive trial group/workload native metadata\"], \"preserved\": [\"original global MCPorter daemon and private config/key\", \"all original ToolHive groups/workloads/clients\", \"all Skills library/consumer/source data\", \"all user sessions/models/credentials\", \"all foreign containers and worktrees\"], \"planned_effect\": \"Only original MCPorter CLI serve with imports=[] and exact read-only tools, isolated original MCPORTER_DAEMON_DIR, native ToolHive remote trial in fresh group; no arbitrary gateway/controller or new credentials\", \"cleanup\": \"Original exact ToolHive trial removal and group removal, original isolated-daemon stop under its exact namespace, terminate caller-owned bridge, preserve public evidence, remove only manifested disposable fixture\", \"rollback\": \"Remove only admitted trial group/workload and scratch; existing native global state remains unchanged\"}\n{\"argv\": [\"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\", \"list\", \"--format\", \"json\"], \"rc\": 0, \"stdout\": \"[\\n  {\\n    \\\"name\\\": \\\"openai-docs\\\",\\n    \\\"package\\\": \\\"remote\\\",\\n    \\\"url\\\": \\\"http://127.0.0.1:58419/mcp\\\",\\n    \\\"port\\\": 58419,\\n    \\\"transport_type\\\": \\\"streamable-http\\\",\\n    \\\"proxy_mode\\\": \\\"streamable-http\\\",\\n    \\\"status\\\": \\\"running\\\",\\n    \\\"created_at\\\": \\\"2026-10-04T15:26:55.724712+08:00\\\",\\n    \\\"labels\\\": {\\n      \\\"toolhive\\\": \\\"true\\\",\\n      \\\"toolhive-basename\\\": \\\"openai-docs\\\",\\n      \\\"toolhive-name\\\": \\\"openai-docs\\\",\\n      \\\"toolhive-port\\\": \\\"58419\\\",\\n      \\\"toolhive-transport\\\": \\\"streamable-http\\\"\\n    },\\n    \\\"group\\\": \\\"public-reference\\\",\\n    \\\"remote\\\": true,\\n    \\\"started_at\\\": \\\"0001-01-01T00:00:00Z\\\"\\n  }\\n]\\n\", \"stderr\": \"\"}\n{\"argv\": [\"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\", \"group\", \"list\"], \"rc\": 0, \"stdout\": \"NAME\\ndefault\\npublic-reference\\n\", \"stderr\": \"\"}\n{\"argv\": [\"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\", \"client\", \"list-registered\"], \"rc\": 0, \"stdout\": \"No clients are currently registered.\\n\", \"stderr\": \"\"}\n{\"argv\": [\"git\", \"-C\", \"/Users/yheng/projects/personal-agent-skills\", \"check-ignore\", \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5\"], \"rc\": 0, \"stdout\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5\\n\", \"stderr\": \"\"}\n{\"argv\": [\"/opt/homebrew/bin/mcporter\", \"daemon\", \"status\", \"--json\"], \"rc\": 0, \"stdout\": \"{\\\"pid\\\":55620,\\\"protocolVersion\\\":3,\\\"startedAt\\\":1791157163730,\\\"configPath\\\":\\\"\\\",\\\"socketPath\\\":\\\"/Users/yheng/.mcporter/daemon/user.sock\\\",\\\"generation\\\":\\\"932c7ca9-0acd-42fa-8d5c-78316e3e773b\\\",\\\"views\\\":0,\\\"servers\\\":[{\\\"name\\\":\\\"955b891d-c347-4138-aa0a-051451babeb9\\\",\\\"connectionId\\\":\\\"955b891d-c347-4138-aa0a-051451babeb9\\\",\\\"connectionGeneration\\\":1,\\\"connected\\\":false,\\\"activeCalls\\\":0,\\\"lastUsedAt\\\":1791157197523},{\\\"name\\\":\\\"d8a69cea-0fc2-425d-950a-53b0764aff3a\\\",\\\"connectionId\\\":\\\"d8a69cea-0fc2-425d-950a-53b0764aff3a\\\",\\\"connectionGeneration\\\":1,\\\"connected\\\":true,\\\"activeCalls\\\":0,\\\"lastUsedAt\\\":1791157288091}],\\\"idleShutdownBlocked\\\":false}\\n\", \"stderr\": \"\"}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-45a97274-7612-4963-9cd6-f9b1f6826c69",
+      "command": "/bin/zsh -lc \"/opt/homebrew/bin/node --input-type=module -e '\nimport {RawConfigSchema} from \\\"/opt/homebrew/Cellar/mcporter/0.14.2/libexec/lib/node_modules/mcporter/dist/config-schema.js\\\";\nimport {writeRawConfig,loadServerDefinitions} from \\\"/opt/homebrew/Cellar/mcporter/0.14.2/libexec/lib/node_modules/mcporter/dist/config.js\\\";\nimport {existsSync} from \\\"node:fs\\\";\nconst p=\\\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/mcporter.json\\\";\nif(existsSync(p))throw new Error(\\\"Exact fixture config exists\\\");\nconst config=RawConfigSchema.parse({imports:[],mcpServers:{\\\"glab-native\\\":{command:\\\"/opt/homebrew/bin/glab\\\",args:[\\\"mcp\\\",\\\"serve\\\"],cwd:process.env.HOME,env:{GLAB_NO_PROMPT:\\\"1\\\",GITLAB_HOST:\\\"http://192.168.64.101:18086\\\"},allowedTools:[\\\"glab_repo_view\\\",\\\"glab_mr_list\\\",\\\"glab_ci_list\\\"],lifecycle:\\\"keep-alive\\\"}}});\nawait writeRawConfig(p,config);\nconst definitions=await loadServerDefinitions({configPath:p,rootDir:process.cwd()});\nif(definitions.length\"'!==1||definitions[0].name!==\"glab-native\")throw new Error(\"Unexpected imported configuration\");\nconsole.log(JSON.stringify({fixture_config:p,only_native_server:definitions[0].name,allowedTools:definitions[0].allowedTools,imports:config.imports,credential_material_copied:false,writer:\"Original MCPorter writeRawConfig\"}));\n'\"' </dev/null\"",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "output": {
+        "text": "{\"fixture_config\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/mcporter.json\",\"only_native_server\":\"glab-native\",\"allowedTools\":[\"glab_repo_view\",\"glab_mr_list\",\"glab_ci_list\"],\"imports\":[],\"credential_material_copied\":false,\"writer\":\"Original MCPorter writeRawConfig\"}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-4cb4d1ee-9b3f-43d1-b257-acccf72bbd0a",
+      "command": "/bin/zsh -lc \"/opt/homebrew/bin/python3.12 - <<'PY'\nfrom pathlib import Path\nimport json,hashlib\np=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/mcporter.json');s=p.stat();print(json.dumps({'fixture_config':str(p),'bytes':s.st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'mode':oct(s.st_mode&0o7777),'owner':[s.st_uid,s.st_gid]}))\nPY\"",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "output": {
+        "text": "{\"fixture_config\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/mcporter.json\", \"bytes\": 444, \"sha256\": \"2cc900fb91341fe0dee80d6fc3a3ecda5c737a8bb978818b33cd04d10f6cf106\", \"mode\": \"0o600\", \"owner\": [501, 20]}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-87992799-a944-42ec-bec3-8e9e23b2e6aa",
+      "command": "/bin/zsh -lc 'MCPORTER_DAEMON_DIR=/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=2s 16s /opt/homebrew/bin/mcporter --config /Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/mcporter.json --root /Users/yheng list --http-url http://127.0.0.1:56514/mcp/glab-native --allow-http --name glab-native-bridge --schema --json --no-oauth --timeout 10000 --exit-code </dev/null'",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 442,
+      "output": {
+        "text": "{\n  \"mode\": \"server\",\n  \"name\": \"glab-native-bridge\",\n  \"status\": \"ok\",\n  \"durationMs\": 324,\n  \"instructions\": \"MCPorter bridge exposing the 'glab-native' server.\",\n  \"transport\": \"HTTP http://127.0.0.1:56514/mcp/glab-native\",\n  \"source\": {\n    \"kind\": \"local\",\n    \"path\": \"<adhoc>\"\n  },\n  \"tools\": [\n    {\n      \"name\": \"glab_ci_list\",\n      \"description\": \"List CI/CD pipelines.\\n\\nDefaults to the current project. Use `--status` to filter pipelines by status.\\n\",\n      \"inputSchema\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"args\": {\n            \"items\": {\n              \"type\": \"string\"\n            },\n            \"type\": \"array\"\n          },\n          \"flags\": {\n            \"properties\": {\n              \"jq\": {\n                \"type\": \"string\"\n              },\n              \"name\": {\n                \"type\": \"string\"\n              },\n              \"order\": {\n                \"type\": \"string\"\n              },\n              \"output\": {\n                \"type\": \"string\"\n              },\n              \"page\": {\n                \"type\": \"number\"\n              },\n              \"per_page\": {\n                \"type\": \"number\"\n              },\n              \"ref\": {\n                \"type\": \"string\"\n              },\n              \"repo\": {\n                \"type\": \"string\"\n              },\n              \"scope\": {\n                \"type\": \"string\"\n              },\n              \"sha\": {\n                \"type\": \"string\"\n              },\n              \"sort\": {\n                \"type\": \"string\"\n              },\n              \"source\": {\n                \"type\": \"string\"\n              },\n              \"status\": {\n                \"type\": \"string\"\n              },\n              \"updated_after\": {\n                \"type\": \"string\"\n              },\n              \"updated_before\": {\n                \"type\": \"string\"\n              },\n              \"username\": {\n                \"type\": \"string\"\n              },\n              \"yaml_errors\": {\n                \"type\": \"boolean\"\n              }\n            },\n            \"type\": \"object\"\n          }\n        }\n      },\n      \"options\": [\n        {\n          \"property\": \"args\",\n          \"cliName\": \"args\",\n          \"required\": false,\n          \"type\": \"array\",\n          \"arrayItemType\": \"string\",\n          \"placeholder\": \"<args:value1,value2>\",\n          \"exampleValue\": \"value1,value2\"\n        },\n        {\n          \"property\": \"flags\",\n          \"cliName\": \"flags\",\n          \"required\": false,\n          \"type\": \"object\",\n          \"placeholder\": \"<flags:json>\",\n          \"exampleValue\": \"{\\\"key\\\":\\\"value\\\"}\"\n        }\n      ]\n    },\n    {\n      \"name\": \"glab_mr_list\",\n      \"description\": \"List merge requests.\\n\\nDefaults to open merge requests. Use `--all` to include closed\\nand merged requests. Use...\",\n      \"inputSchema\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"args\": {\n            \"items\": {\n              \"type\": \"string\"\n            },\n            \"type\": \"array\"\n          },\n          \"flags\": {\n            \"properties\": {\n              \"all\": {\n                \"type\": \"boolean\"\n              },\n              \"assignee\": {\n                \"items\": {\n                  \"type\": \"string\"\n                },\n                \"type\": \"array\"\n              },\n              \"author\": {\n                \"type\": \"string\"\n              },\n              \"closed\": {\n                \"type\": \"boolean\"\n              },\n              \"created_after\": {\n                \"type\": \"string\"\n              },\n              \"created_before\": {\n                \"type\": \"string\"\n              },\n              \"deployed_after\": {\n                \"type\": \"string\"\n              },\n              \"deployed_before\": {\n                \"type\": \"string\"\n              },\n              \"draft\": {\n                \"type\": \"boolean\"\n              },\n              \"environment\": {\n                \"type\": \"string\"\n              },\n              \"group\": {\n                \"type\": \"string\"\n              },\n              \"jq\": {\n                \"type\": \"string\"\n              },\n              \"label\": {\n                \"items\": {\n                  \"type\": \"string\"\n                },\n                \"type\": \"array\"\n              },\n              \"merged\": {\n                \"type\": \"boolean\"\n              },\n              \"milestone\": {\n                \"type\": \"string\"\n              },\n              \"not_draft\": {\n                \"type\": \"boolean\"\n              },\n              \"not_label\": {\n                \"items\": {\n                  \"type\": \"string\"\n                },\n                \"type\": \"array\"\n              },\n              \"order\": {\n                \"type\": \"string\"\n              },\n              \"output\": {\n                \"enum\": [\n                  \"json\",\n                  \"text\"\n                ],\n                \"type\": \"string\"\n              },\n              \"page\": {\n                \"type\": \"number\"\n              },\n              \"per_page\": {\n                \"type\": \"number\"\n              },\n              \"repo\": {\n                \"type\": \"string\"\n              },\n              \"reviewer\": {\n                \"items\": {\n                  \"type\": \"string\"\n                },\n                \"type\": \"array\"\n              },\n              \"search\": {\n                \"type\": \"string\"\n              },\n              \"sort\": {\n                \"type\": \"string\"\n              },\n              \"source_branch\": {\n                \"type\": \"string\"\n              },\n              \"target_branch\": {\n                \"type\": \"string\"\n              }\n            },\n            \"type\": \"object\"\n          }\n        }\n      },\n      \"options\": [\n        {\n          \"property\": \"args\",\n          \"cliName\": \"args\",\n          \"required\": false,\n          \"type\": \"array\",\n          \"arrayItemType\": \"string\",\n          \"placeholder\": \"<args:value1,value2>\",\n          \"exampleValue\": \"value1,value2\"\n        },\n        {\n          \"property\": \"flags\",\n          \"cliName\": \"flags\",\n          \"required\": false,\n          \"type\": \"object\",\n          \"placeholder\": \"<flags:json>\",\n          \"exampleValue\": \"{\\\"key\\\":\\\"value\\\"}\"\n        }\n      ]\n    },\n    {\n      \"name\": \"glab_repo_view\",\n      \"description\": \"View a project or repository.\\n\\nDisplay the description and README of a project, or open it in the browser.\\n\",\n      \"inputSchema\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"args\": {\n            \"description\": \"Positional arguments: [repository]\",\n            \"items\": {\n              \"type\": \"string\"\n            },\n            \"type\": \"array\"\n          },\n          \"flags\": {\n            \"properties\": {\n              \"branch\": {\n                \"type\": \"string\"\n              },\n              \"jq\": {\n                \"type\": \"string\"\n              },\n              \"output\": {\n                \"enum\": [\n                  \"json\",\n                  \"text\"\n                ],\n                \"type\": \"string\"\n              },\n              \"web\": {\n                \"type\": \"boolean\"\n              }\n            },\n            \"type\": \"object\"\n          }\n        }\n      },\n      \"options\": [\n        {\n          \"property\": \"args\",\n          \"cliName\": \"args\",\n          \"description\": \"Positional arguments: [repository]\",\n          \"required\": false,\n          \"type\": \"array\",\n          \"arrayItemType\": \"string\",\n          \"placeholder\": \"<args:value1,value2>\",\n          \"exampleValue\": \"value1,value2\"\n        },\n        {\n          \"property\": \"flags\",\n          \"cliName\": \"flags\",\n          \"required\": false,\n          \"type\": \"object\",\n          \"placeholder\": \"<flags:json>\",\n          \"exampleValue\": \"{\\\"key\\\":\\\"value\\\"}\"\n        }\n      ]\n    }\n  ]\n}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-13a705fe-1270-4061-b4f3-d033db10f54f",
+      "command": "/bin/zsh -lc '/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 18s /Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv group create professional-read-trial5 </dev/null'",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-96c7fc43-d458-46cf-95ab-090f50797477",
+      "command": "/bin/zsh -lc '/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=4s 25s /Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv run http://127.0.0.1:56514/mcp/glab-native --name glab-read-trial5 --group professional-read-trial5 --host 127.0.0.1 --tools glab_repo_view,glab_mr_list,glab_ci_list --otel-tracing-enabled=false --otel-enable-prometheus-metrics-path=false </dev/null'",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "output": {
+        "text": "{\"time\":\"2026-10-05T07:44:18+08:00\",\"level\":\"INFO\",\"msg\":\"logging to\",\"path\":\"/Users/yheng/Library/Application Support/toolhive/logs/glab-read-trial5.log\"}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-1f021857-5538-4d64-b921-e06885595f7f",
+      "command": "/bin/zsh -lc \"/opt/homebrew/bin/python3.12 - <<'PY'\nimport subprocess,json,datetime\nthv='/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv'\nfor a in [[thv,'list','--format','json'],[thv,'mcp','list','tools','--server','glab-read-trial5','--format','json','--timeout','10s']]:\n r=subprocess.run(['/opt/homebrew/bin/gtimeout','--signal=TERM','--kill-after=2s','16s',*a],stdin=subprocess.DEVNULL,capture_output=True,text=True,timeout=20)\n print(json.dumps({'observed_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'argv':a,'rc':r.returncode,'stdout':r.stdout,'stderr':r.stderr}))\nPY\"",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 14,
+      "output": {
+        "text": "{\"observed_at_utc\": \"2026-10-04T23:44:25.810550+00:00\", \"argv\": [\"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\", \"list\", \"--format\", \"json\"], \"rc\": 0, \"stdout\": \"[\\n  {\\n    \\\"name\\\": \\\"glab-read-trial5\\\",\\n    \\\"package\\\": \\\"remote\\\",\\n    \\\"url\\\": \\\"http://127.0.0.1:31781/mcp/glab-native\\\",\\n    \\\"port\\\": 31781,\\n    \\\"transport_type\\\": \\\"streamable-http\\\",\\n    \\\"proxy_mode\\\": \\\"streamable-http\\\",\\n    \\\"status\\\": \\\"running\\\",\\n    \\\"created_at\\\": \\\"2026-10-05T07:44:18.681465+08:00\\\",\\n    \\\"labels\\\": {\\n      \\\"toolhive\\\": \\\"true\\\",\\n      \\\"toolhive-basename\\\": \\\"glab-read-trial5\\\",\\n      \\\"toolhive-name\\\": \\\"glab-read-trial5\\\",\\n      \\\"toolhive-port\\\": \\\"31781\\\",\\n      \\\"toolhive-transport\\\": \\\"streamable-http\\\"\\n    },\\n    \\\"group\\\": \\\"professional-read-trial5\\\",\\n    \\\"remote\\\": true,\\n    \\\"started_at\\\": \\\"0001-01-01T00:00:00Z\\\"\\n  },\\n  {\\n    \\\"name\\\": \\\"openai-docs\\\",\\n    \\\"package\\\": \\\"remote\\\",\\n    \\\"url\\\": \\\"http://127.0.0.1:58419/mcp\\\",\\n    \\\"port\\\": 58419,\\n    \\\"transport_type\\\": \\\"streamable-http\\\",\\n    \\\"proxy_mode\\\": \\\"streamable-http\\\",\\n    \\\"status\\\": \\\"running\\\",\\n    \\\"created_at\\\": \\\"2026-10-04T15:26:55.724712+08:00\\\",\\n    \\\"labels\\\": {\\n      \\\"toolhive\\\": \\\"true\\\",\\n      \\\"toolhive-basename\\\": \\\"openai-docs\\\",\\n      \\\"toolhive-name\\\": \\\"openai-docs\\\",\\n      \\\"toolhive-port\\\": \\\"58419\\\",\\n      \\\"toolhive-transport\\\": \\\"streamable-http\\\"\\n    },\\n    \\\"group\\\": \\\"public-reference\\\",\\n    \\\"remote\\\": true,\\n    \\\"started_at\\\": \\\"0001-01-01T00:00:00Z\\\"\\n  }\\n]\\n\", \"stderr\": \"\"}\n{\"observed_at_utc\": \"2026-10-04T23:44:25.867350+00:00\", \"argv\": [\"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\", \"mcp\", \"list\", \"tools\", \"--server\", \"glab-read-trial5\", \"--format\", \"json\", \"--timeout\", \"10s\"], \"rc\": 0, \"stdout\": \"{\\n  \\\"tools\\\": []\\n}\\n\", \"stderr\": \"\"}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-9615c880-9ff1-4852-b0c5-1d6de52009ab",
+      "command": "/bin/zsh -lc 'MCPORTER_DAEMON_DIR=/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d /opt/homebrew/bin/mcporter --config /Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/mcporter.json daemon status --json </dev/null'",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 32,
+      "output": {
+        "text": "{\"pid\":67329,\"protocolVersion\":3,\"startedAt\":1791157446037,\"configPath\":\"\",\"socketPath\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d/daemon/user.sock\",\"generation\":\"c95ba54b-0f0b-411d-91cc-63bdbc363876\",\"views\":1,\"servers\":[{\"name\":\"2d6a7eaa-b5dd-40ef-84b1-f8f537318395\",\"connectionId\":\"2d6a7eaa-b5dd-40ef-84b1-f8f537318395\",\"connectionGeneration\":1,\"connected\":true,\"activeCalls\":0,\"lastUsedAt\":1791157465861}],\"idleShutdownBlocked\":false}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-6727d62d-1480-4e9e-97a0-8b4ab02bf243",
+      "command": "/bin/zsh -lc \"/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 18s /opt/homebrew/bin/node --input-type=module -e '\nimport {createRuntime} from \\\"/opt/homebrew/Cellar/mcporter/0.14.2/libexec/lib/node_modules/mcporter/dist/index.js\\\";\nconst runtime=await createRuntime({rootDir:process.cwd(),servers:[{name:\\\"toolhive-glab-trial\\\",command:{kind:\\\"http\\\",url:new URL(\\\"http://127.0.0.1:31781/mcp/glab-native\\\")}}]});\ntry{const tools=await runtime.listTools(\\\"toolhive-glab-trial\\\",{includeSchema:true,disableOAuth:true,timeoutMs:10000});console.log(JSON.stringify({tools,connection:await runtime.getConnectionInfo(\\\"toolhive-glab-trial\\\")}));}catch(e){console.log(JSON.stringify({error:String(e)}));process.exitCode=1;}finally{await runtime.close();}\n' </dev/null; /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=2s 8s /Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv export glab-read-trial5 </dev/null; tail -15 '/Users/yheng/Library/Application Support/toolhive/logs/glab-read-trial5.log'\"",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 97,
+      "output": {
+        "text": "{\"error\":\"SdkError: Invalid result for tools/list: missing required resultType — servers implementing protocol revision 2026-07-28 MUST include it (the absent-means-complete bridge applies only to earlier-revision servers)\"}\nError: accepts 2 arg(s), received 1\n{\"time\":\"2026-10-05T07:44:18+08:00\",\"level\":\"WARN\",\"msg\":\"no authentication configured: the proxy will accept every request unauthenticated and assign each a synthetic local-user identity with no token or credential check; configure an OIDC provider to enforce authentication per request\"}\n{\"time\":\"2026-10-05T07:44:18+08:00\",\"level\":\"INFO\",\"msg\":\"Waiting for MCP server to be ready\",\"endpoint\":\"http://localhost:31781/mcp/glab-native\",\"timeout\":300000000000}\n{\"time\":\"2026-10-05T07:44:18+08:00\",\"level\":\"INFO\",\"msg\":\"running as detached process\",\"pid\":68003}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-5e4350de-3bfc-4d4f-bf28-45eb39651e92",
+      "command": "/bin/zsh -lc \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv export glab-read-trial5 /Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/toolhive-first-export.json </dev/null; /opt/homebrew/bin/python3.12 - <<'PY'\nfrom pathlib import Path\nimport json\np=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/toolhive-first-export.json')\nd=json.loads(p.read_text());print(json.dumps(d))\nPY\"",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "output": {
+        "text": "Successfully exported run configuration for 'glab-read-trial5' to '/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/toolhive-first-export.json'\n{\"schema_version\": \"v0.1.0\", \"image\": \"http://127.0.0.1:56514/mcp/glab-native\", \"remote_url\": \"http://127.0.0.1:56514/mcp/glab-native\", \"remote_auth_config\": {\"timeout\": 30000000000, \"callback_port\": 8666, \"use_pkce\": false, \"cached_token_expiry\": \"0001-01-01T00:00:00Z\", \"cached_secret_expiry\": \"0001-01-01T00:00:00Z\"}, \"name\": \"glab-read-trial5\", \"container_name\": \"glab-read-trial5\", \"base_name\": \"glab-read-trial5\", \"transport\": \"streamable-http\", \"host\": \"127.0.0.1\", \"port\": 31781, \"target_port\": 54097, \"target_host\": \"127.0.0.1:56514\", \"permission_profile\": {\"name\": \"network\", \"network\": {\"outbound\": {\"insecure_allow_all\": true}, \"inbound\": {}}}, \"env_vars\": {\"FASTMCP_PORT\": \"54097\", \"MCP_PORT\": \"54097\", \"MCP_TRANSPORT\": \"streamable-http\"}, \"container_labels\": {\"toolhive\": \"true\", \"toolhive-basename\": \"glab-read-trial5\", \"toolhive-name\": \"glab-read-trial5\", \"toolhive-port\": \"31781\", \"toolhive-transport\": \"streamable-http\"}, \"isolate_network\": true, \"proxy_mode\": \"streamable-http\", \"group\": \"professional-read-trial5\", \"tools_filter\": [\"glab_repo_view,glab_mr_list,glab_ci_list\"], \"ignore_config\": {\"LoadGlobal\": true, \"PrintOverlays\": false}, \"middleware_configs\": [{\"type\": \"tool-filter\", \"parameters\": {\"filter_tools\": [\"glab_repo_view,glab_mr_list,glab_ci_list\"], \"tools_override\": {}}}, {\"type\": \"tool-call-filter\", \"parameters\": {\"filter_tools\": [\"glab_repo_view,glab_mr_list,glab_ci_list\"], \"tools_override\": {}}}, {\"type\": \"auth\", \"parameters\": {}}, {\"type\": \"mcp-parser\", \"parameters\": {}}, {\"type\": \"usagemetrics\", \"parameters\": {}}, {\"type\": \"recovery\", \"parameters\": null}]}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-ec66cd7b-c2f5-4a2c-bf49-27826df54fef",
+      "command": "/bin/zsh -lc \"/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 12s /Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv mcp call glab_repo_view --server glab-read-trial5 --args '{\\\"args\\\":[\\\"dig/research/human-agent-stewardship/architecture-publisher\\\"],\\\"flags\\\":{\\\"output\\\":\\\"json\\\",\\\"jq\\\":\\\"{id,path_with_namespace,default_branch,archived,web_url}\\\"}}' --format json --timeout 8s </dev/null\"",
+      "cwd": "/Users/yheng",
+      "status": "failed",
+      "exitCode": 1,
+      "durationMs": 0,
+      "output": {
+        "text": "Error: failed to call tool \"glab_repo_view\": calling \"tools/call\": tool not found\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-1a2a23eb-9c74-4306-97f8-2c040d30cf47",
+      "command": "/bin/zsh -lc '/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv rm glab-read-trial5 </dev/null'",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 1660
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-25417a14-6fb4-459f-ad97-0a4de2d94bb1",
+      "command": "/bin/zsh -lc '/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv run http://127.0.0.1:56514/mcp/glab-native --name glab-read-trial5 --group professional-read-trial5 --host 127.0.0.1 --tools glab_repo_view --tools glab_mr_list --tools glab_ci_list --otel-tracing-enabled=false --otel-enable-prometheus-metrics-path=false </dev/null'",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 1403,
+      "output": {
+        "text": "{\"time\":\"2026-10-05T07:45:05+08:00\",\"level\":\"INFO\",\"msg\":\"logging to\",\"path\":\"/Users/yheng/Library/Application Support/toolhive/logs/glab-read-trial5.log\"}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-08eaf038-fcde-485a-a436-4fbb98f3d3d7",
+      "command": "/bin/zsh -lc '/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=2s 12s /Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv mcp list tools --server glab-read-trial5 --format json --timeout 8s </dev/null'",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "output": {
+        "text": "{\n  \"tools\": [\n    {\n      \"annotations\": {},\n      \"description\": \"List CI/CD pipelines.\\n\\nDefaults to the current project. Use `--status` to filter pipelines by status.\\n\",\n      \"inputSchema\": {\n        \"properties\": {\n          \"args\": {\n            \"items\": {\n              \"type\": \"string\"\n            },\n            \"type\": \"array\"\n          },\n          \"flags\": {\n            \"properties\": {\n              \"jq\": {\n                \"type\": \"string\"\n              },\n              \"name\": {\n                \"type\": \"string\"\n              },\n              \"order\": {\n                \"type\": \"string\"\n              },\n              \"output\": {\n                \"type\": \"string\"\n              },\n              \"page\": {\n                \"type\": \"number\"\n              },\n              \"per_page\": {\n                \"type\": \"number\"\n              },\n              \"ref\": {\n                \"type\": \"string\"\n              },\n              \"repo\": {\n                \"type\": \"string\"\n              },\n              \"scope\": {\n                \"type\": \"string\"\n              },\n              \"sha\": {\n                \"type\": \"string\"\n              },\n              \"sort\": {\n                \"type\": \"string\"\n              },\n              \"source\": {\n                \"type\": \"string\"\n              },\n              \"status\": {\n                \"type\": \"string\"\n              },\n              \"updated_after\": {\n                \"type\": \"string\"\n              },\n              \"updated_before\": {\n                \"type\": \"string\"\n              },\n              \"username\": {\n                \"type\": \"string\"\n              },\n              \"yaml_errors\": {\n                \"type\": \"boolean\"\n              }\n            },\n            \"type\": \"object\"\n          }\n        },\n        \"required\": [],\n        \"type\": \"object\"\n      },\n      \"name\": \"glab_ci_list\"\n    },\n    {\n      \"annotations\": {},\n      \"description\": \"List merge requests.\\n\\nDefaults to open merge requests. Use `--all` to include closed\\nand merged requests. Use...\",\n      \"inputSchema\": {\n        \"properties\": {\n          \"args\": {\n            \"items\": {\n              \"type\": \"string\"\n            },\n            \"type\": \"array\"\n          },\n          \"flags\": {\n            \"properties\": {\n              \"all\": {\n                \"type\": \"boolean\"\n              },\n              \"assignee\": {\n                \"items\": {\n                  \"type\": \"string\"\n                },\n                \"type\": \"array\"\n              },\n              \"author\": {\n                \"type\": \"string\"\n              },\n              \"closed\": {\n                \"type\": \"boolean\"\n              },\n              \"created_after\": {\n                \"type\": \"string\"\n              },\n              \"created_before\": {\n                \"type\": \"string\"\n              },\n              \"deployed_after\": {\n                \"type\": \"string\"\n              },\n              \"deployed_before\": {\n                \"type\": \"string\"\n              },\n              \"draft\": {\n                \"type\": \"boolean\"\n              },\n              \"environment\": {\n                \"type\": \"string\"\n              },\n              \"group\": {\n                \"type\": \"string\"\n              },\n              \"jq\": {\n                \"type\": \"string\"\n              },\n              \"label\": {\n                \"items\": {\n                  \"type\": \"string\"\n                },\n                \"type\": \"array\"\n              },\n              \"merged\": {\n                \"type\": \"boolean\"\n              },\n              \"milestone\": {\n                \"type\": \"string\"\n              },\n              \"not_draft\": {\n                \"type\": \"boolean\"\n              },\n              \"not_label\": {\n                \"items\": {\n                  \"type\": \"string\"\n                },\n                \"type\": \"array\"\n              },\n              \"order\": {\n                \"type\": \"string\"\n              },\n              \"output\": {\n                \"enum\": [\n                  \"json\",\n                  \"text\"\n                ],\n                \"type\": \"string\"\n              },\n              \"page\": {\n                \"type\": \"number\"\n              },\n              \"per_page\": {\n                \"type\": \"number\"\n              },\n              \"repo\": {\n                \"type\": \"string\"\n              },\n              \"reviewer\": {\n                \"items\": {\n                  \"type\": \"string\"\n                },\n                \"type\": \"array\"\n              },\n              \"search\": {\n                \"type\": \"string\"\n              },\n              \"sort\": {\n                \"type\": \"string\"\n              },\n              \"source_branch\": {\n                \"type\": \"string\"\n              },\n              \"target_branch\": {\n                \"type\": \"string\"\n              }\n            },\n            \"type\": \"object\"\n          }\n        },\n        \"required\": [],\n        \"type\": \"object\"\n      },\n      \"name\": \"glab_mr_list\"\n    },\n    {\n      \"annotations\": {},\n      \"description\": \"View a project or repository.\\n\\nDisplay the description and README of a project, or open it in the browser.\\n\",\n      \"inputSchema\": {\n        \"properties\": {\n          \"args\": {\n            \"description\": \"Positional arguments: [repository]\",\n            \"items\": {\n              \"type\": \"string\"\n            },\n            \"type\": \"array\"\n          },\n          \"flags\": {\n            \"properties\": {\n              \"branch\": {\n                \"type\": \"string\"\n              },\n              \"jq\": {\n                \"type\": \"string\"\n              },\n              \"output\": {\n                \"enum\": [\n                  \"json\",\n                  \"text\"\n                ],\n                \"type\": \"string\"\n              },\n              \"web\": {\n                \"type\": \"boolean\"\n              }\n            },\n            \"type\": \"object\"\n          }\n        },\n        \"required\": [],\n        \"type\": \"object\"\n      },\n      \"name\": \"glab_repo_view\"\n    }\n  ]\n}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-50b16a6c-d505-4342-a632-bc8cf65acf7c",
+      "command": "/bin/zsh -lc \"/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=4s 75s /opt/homebrew/bin/node --input-type=module -e '\nimport {createRuntime} from \\\"/opt/homebrew/Cellar/mcporter/0.14.2/libexec/lib/node_modules/mcporter/dist/index.js\\\";\nimport {execFile} from \\\"node:child_process\\\";import {promisify} from \\\"node:util\\\";\nconst exec=promisify(execFile),thv=\\\"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\\\",name=\\\"toolhive-glab-native-journey\\\",repo=\\\"dig/research/human-agent-stewardship/architecture-publisher\\\";\nconst commands=[];const run=async(args)=>{const before=Date.now();try{const x=await exec(thv,args,{timeout:14000,killSignal:\\\"SIGTERM\\\"});commands.push({args,rc:0,stdout:x.stdout,stderr:x.stderr,elapsed_ms:Date.now()-before});return x;}catch(e){commands.push({args,rc:e.code,stdout:e.stdout,stderr:e.stderr,elapsed_ms:Date.now()-before});throw e;}};\nconst runtime=await createRuntime({rootDir:process.cwd(),servers:[{name,protocolVersion:\\\"legacy\\\",command:{kind:\\\"http\\\",url:new URL(\\\"http://127.0.0.1:31781/mcp/glab-native\\\")}}]});\nconst record={started_at_utc:new Date().toISOString(),claim:\\\"Original ToolHive real GitLab read, native filtering and same downstream connection withdrawal/restore through original MCPorter bridge\\\",tasks:[],commands};let stopped=false;\ntry{\n const tools=await runtime.listTools(name,{includeSchema:true,disableOAuth:true,timeoutMs:10000});record.complete_tools=tools;const ctx=await runtime.connect(name,{disableOAuth:true});record.connection=await runtime.getConnectionInfo(name);\n if(JSON.stringify(tools.map(x=>x.name).sort())\"'!==JSON.stringify([\"glab_repo_view\",\"glab_mr_list\",\"glab_ci_list\"].sort()))throw new Error(\"Effective ToolHive tool filter mismatch\");\n for(const [tool,args]of [[\"glab_repo_view\",{args:[repo],flags:{output:\"json\",jq:\"{id,path_with_namespace,default_branch,archived,web_url}\"}}],[\"glab_mr_list\",{flags:{repo,output:\"json\",per_page:10,page:1,jq:\"map({id,iid,state,title,source_branch,target_branch,web_url})\"}}],[\"glab_ci_list\",{flags:{repo,output:\"json\",per_page:5,page:1,jq:\"map({id,status,ref,sha,web_url})\"}}]]){\n  const before=Date.now();const result=await runtime.callTool(name,tool,{args,disableOAuth:true,timeoutMs:10000});record.tasks.push({tool,args,at_utc:new Date().toISOString(),elapsed_ms:Date.now()-before,result,same_downstream_context:(await runtime.connect(name,{disableOAuth:true}))===ctx});if(result?.isError)throw new Error(\"ToolHive useful task failed\");\n }\n try{const result=await runtime.callTool(name,\"glab_api\",{args:{},disableOAuth:true,timeoutMs:5000});record.forbidden_api={result};if(!result?.isError)throw new Error(\"Forbidden API unexpectedly callable\");}catch(e){record.forbidden_api={error:String(e),refused:String(e).includes(\"tool not found\")};if(!record.forbidden_api.refused)throw e;}\n await run([\"stop\",\"glab-read-trial5\",\"--timeout\",\"5\"]);stopped=true;\n try{const result=await runtime.callTool(name,\"glab_repo_view\",{args:{args:[repo],flags:{output:\"json\",jq:\"{id,path_with_namespace}\"}},disableOAuth:true,timeoutMs:2000});record.withdrawal={refused:result?.isError===true,result};}catch(e){record.withdrawal={refused:true,error:String(e)};}\n if(!record.withdrawal.refused)throw new Error(\"Withdrawal remains callable\");\n await run([\"start\",\"glab-read-trial5\"]);stopped=false;\n for(let i=0;i<15;i++){try{await runtime.listTools(name,{includeSchema:false,disableOAuth:true,timeoutMs:1000});break;}catch(e){record.readiness_error=String(e);if(i===14)throw e;await new Promise(r=>setTimeout(r,200));}}\n const result=await runtime.callTool(name,\"glab_repo_view\",{args:{args:[repo],flags:{output:\"json\",jq:\"{id,path_with_namespace,default_branch,archived,web_url}\"}},disableOAuth:true,timeoutMs:10000});record.restoration={result,complete_data_equal:JSON.stringify(result?.structuredContent?.data)===JSON.stringify(record.tasks[0].result?.structuredContent?.data),same_downstream_context:(await runtime.connect(name,{disableOAuth:true}))===ctx};\n} catch(e){record.error=String(e);process.exitCode=1;}finally{\n if(stopped){try{await run([\"start\",\"glab-read-trial5\"]);record.failure_restore_attempted=true;}catch(e){record.failure_restore_error=String(e);}}\n await runtime.close();record.runtime_closed=true;record.completed_at_utc=new Date().toISOString();console.log(JSON.stringify(record));\n}\n'\"' </dev/null\"",
+      "cwd": "/Users/yheng",
+      "status": "failed",
+      "exitCode": 1,
+      "durationMs": 43,
+      "output": {
+        "text": "{\"started_at_utc\":\"2026-10-04T23:45:37.396Z\",\"claim\":\"Original ToolHive real GitLab read, native filtering and same downstream connection withdrawal/restore through original MCPorter bridge\",\"tasks\":[],\"commands\":[],\"error\":\"TypeError: fetch failed\",\"runtime_closed\":true,\"completed_at_utc\":\"2026-10-04T23:45:37.412Z\"}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-5c6d864e-09a2-4af3-a188-b14e66447bd9",
+      "command": "/bin/zsh -lc \"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv list --format json; /usr/sbin/lsof -nP -iTCP -sTCP:LISTEN | grep -E '56514|31781|thv|mcporter'; tail -12 '/Users/yheng/Library/Application Support/toolhive/logs/glab-read-trial5.log'\"",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "output": {
+        "text": "[\n  {\n    \"name\": \"glab-read-trial5\",\n    \"package\": \"remote\",\n    \"url\": \"http://127.0.0.1:45611/mcp/glab-native\",\n    \"port\": 45611,\n    \"transport_type\": \"streamable-http\",\n    \"proxy_mode\": \"streamable-http\",\n    \"status\": \"running\",\n    \"created_at\": \"2026-10-05T07:45:05.40503+08:00\",\n    \"labels\": {\n      \"toolhive\": \"true\",\n      \"toolhive-basename\": \"glab-read-trial5\",\n      \"toolhive-name\": \"glab-read-trial5\",\n      \"toolhive-port\": \"45611\",\n      \"toolhive-transport\": \"streamable-http\"\n    },\n    \"group\": \"professional-read-trial5\",\n    \"remote\": true,\n    \"started_at\": \"0001-01-01T00:00:00Z\"\n  },\n  {\n    \"name\": \"openai-docs\",\n    \"package\": \"remote\",\n    \"url\": \"http://127.0.0.1:58419/mcp\",\n    \"port\": 58419,\n    \"transport_type\": \"streamable-http\",\n    \"proxy_mode\": \"streamable-http\",\n    \"status\": \"running\",\n    \"created_at\": \"2026-10-04T15:26:55.724712+08:00\",\n    \"labels\": {\n      \"toolhive\": \"true\",\n      \"toolhive-basename\": \"openai-docs\",\n      \"toolhive-name\": \"openai-docs\",\n      \"toolhive-port\": \"58419\",\n      \"toolhive-transport\": \"streamable-http\"\n    },\n    \"group\": \"public-reference\",\n    \"remote\": true,\n    \"started_at\": \"0001-01-01T00:00:00Z\"\n  }\n]\nnode      67001 yheng   12u  IPv4 0x97397983caf80e5b      0t0  TCP 127.0.0.1:56514 (LISTEN)\nthv       69958 yheng   11u  IPv4 0xe8dfb6cf0d711b4e      0t0  TCP 127.0.0.1:45611 (LISTEN)\nthv       85274 yheng   10u  IPv4 0xa5b7a3920c171e57      0t0  TCP 127.0.0.1:58419 (LISTEN)\n{\"time\":\"2026-10-05T07:44:18+08:00\",\"level\":\"WARN\",\"msg\":\"no authentication configured: the proxy will accept every request unauthenticated and assign each a synthetic local-user identity with no token or credential check; configure an OIDC provider to enforce authentication per request\"}\n{\"time\":\"2026-10-05T07:44:18+08:00\",\"level\":\"INFO\",\"msg\":\"Waiting for MCP server to be ready\",\"endpoint\":\"http://localhost:31781/mcp/glab-native\",\"timeout\":300000000000}\n{\"time\":\"2026-10-05T07:44:18+08:00\",\"level\":\"INFO\",\"msg\":\"running as detached process\",\"pid\":68003}\n{\"time\":\"2026-10-05T07:45:04+08:00\",\"level\":\"WARN\",\"msg\":\"transport is no longer running, attempting automatic restart\"}\n{\"time\":\"2026-10-05T07:45:05+08:00\",\"level\":\"WARN\",\"msg\":\"no authentication configured: the proxy will accept every request unauthenticated and assign each a synthetic local-user identity with no token or credential check; configure an OIDC provider to enforce authentication per request\"}\n{\"time\":\"2026-10-05T07:45:05+08:00\",\"level\":\"INFO\",\"msg\":\"Waiting for MCP server to be ready\",\"endpoint\":\"http://localhost:45611/mcp/glab-native\",\"timeout\":300000000000}\n{\"time\":\"2026-10-05T07:45:05+08:00\",\"level\":\"INFO\",\"msg\":\"running as detached process\",\"pid\":69958}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-3be5bed2-32e5-40f8-8680-8e68595dbb30",
+      "command": "/bin/zsh -lc \"/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=4s 65s /opt/homebrew/bin/node --input-type=module -e '\nimport {createRuntime} from \\\"/opt/homebrew/Cellar/mcporter/0.14.2/libexec/lib/node_modules/mcporter/dist/index.js\\\";\nimport {execFile} from \\\"node:child_process\\\";import {promisify} from \\\"node:util\\\";\nconst exec=promisify(execFile),thv=\\\"/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv\\\",name=\\\"toolhive-glab-native-journey\\\",repo=\\\"dig/research/human-agent-stewardship/architecture-publisher\\\";\nconst commands=[];const run=async(args)=>{const before=Date.now();try{const x=await exec(thv,args,{timeout:12000,killSignal:\\\"SIGTERM\\\"});commands.push({args,rc:0,stdout:x.stdout,stderr:x.stderr,elapsed_ms:Date.now()-before});return x;}catch(e){commands.push({args,rc:e.code,stdout:e.stdout,stderr:e.stderr,elapsed_ms:Date.now()-before});throw e;}};\nconst current=JSON.parse((await run([\\\"list\\\",\\\"--format\\\",\\\"json\\\"])).stdout).find(x=>x.name===\\\"glab-read-trial5\\\");if(\"'!current)throw new Error(\"Original exact workload absent\");\nconst runtime=await createRuntime({rootDir:process.cwd(),servers:[{name,protocolVersion:\"legacy\",command:{kind:\"http\",url:new URL(current.url)}}]});\nconst record={started_at_utc:new Date().toISOString(),claim:\"Original ToolHive real GitLab read, native filtering and same downstream connection withdrawal/restore through original MCPorter bridge\",workload:current,tasks:[],commands};let stopped=false;\ntry{\n const tools=await runtime.listTools(name,{includeSchema:true,disableOAuth:true,timeoutMs:8000});record.complete_tools=tools;const ctx=await runtime.connect(name,{disableOAuth:true});record.connection=await runtime.getConnectionInfo(name);\n if(JSON.stringify(tools.map(x=>x.name).sort())!==JSON.stringify([\"glab_repo_view\",\"glab_mr_list\",\"glab_ci_list\"].sort()))throw new Error(\"Effective ToolHive tool filter mismatch\");\n for(const [tool,args]of [[\"glab_repo_view\",{args:[repo],flags:{output:\"json\",jq:\"{id,path_with_namespace,default_branch,archived,web_url}\"}}],[\"glab_mr_list\",{flags:{repo,output:\"json\",per_page:10,page:1,jq:\"map({id,iid,state,title,source_branch,target_branch,web_url})\"}}],[\"glab_ci_list\",{flags:{repo,output:\"json\",per_page:5,page:1,jq:\"map({id,status,ref,sha,web_url})\"}}]]){\n  const before=Date.now();const result=await runtime.callTool(name,tool,{args,disableOAuth:true,timeoutMs:8000});record.tasks.push({tool,args,at_utc:new Date().toISOString(),elapsed_ms:Date.now()-before,result,same_downstream_context:(await runtime.connect(name,{disableOAuth:true}))===ctx});if(result?.isError)throw new Error(\"ToolHive useful task failed\");\n }\n try{const result=await runtime.callTool(name,\"glab_api\",{args:{},disableOAuth:true,timeoutMs:5000});record.forbidden_api={result};if(!result?.isError)throw new Error(\"Forbidden API unexpectedly callable\");}catch(e){record.forbidden_api={error:String(e),refused:String(e).includes(\"tool not found\")};if(!record.forbidden_api.refused)throw e;}\n await run([\"stop\",\"glab-read-trial5\",\"--timeout\",\"5\"]);stopped=true;\n try{const result=await runtime.callTool(name,\"glab_repo_view\",{args:{args:[repo],flags:{output:\"json\",jq:\"{id,path_with_namespace}\"}},disableOAuth:true,timeoutMs:2000});record.withdrawal={refused:result?.isError===true,result};}catch(e){record.withdrawal={refused:true,error:String(e)};}\n if(!record.withdrawal.refused)throw new Error(\"Withdrawal remains callable\");\n await run([\"start\",\"glab-read-trial5\"]);stopped=false;\n for(let i=0;i<10;i++){try{await runtime.listTools(name,{includeSchema:false,disableOAuth:true,timeoutMs:1000});break;}catch(e){record.readiness_error=String(e);if(i===9)throw e;await new Promise(r=>setTimeout(r,100));}}\n const result=await runtime.callTool(name,\"glab_repo_view\",{args:{args:[repo],flags:{output:\"json\",jq:\"{id,path_with_namespace,default_branch,archived,web_url}\"}},disableOAuth:true,timeoutMs:8000});record.restoration={result,complete_data_equal:JSON.stringify(result?.structuredContent?.data)===JSON.stringify(record.tasks[0].result?.structuredContent?.data),same_downstream_context:(await runtime.connect(name,{disableOAuth:true}))===ctx};\n} catch(e){record.error=String(e);process.exitCode=1;}finally{\n if(stopped){try{await run([\"start\",\"glab-read-trial5\"]);record.failure_restore_attempted=true;}catch(e){record.failure_restore_error=String(e);}}\n await runtime.close();record.runtime_closed=true;record.completed_at_utc=new Date().toISOString();console.log(JSON.stringify(record));\n}\n'\"' </dev/null\"",
+      "cwd": "/Users/yheng",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 2658,
+      "output": {
+        "text": "{\"started_at_utc\":\"2026-10-04T23:45:58.084Z\",\"claim\":\"Original ToolHive real GitLab read, native filtering and same downstream connection withdrawal/restore through original MCPorter bridge\",\"workload\":{\"name\":\"glab-read-trial5\",\"package\":\"remote\",\"url\":\"http://127.0.0.1:45611/mcp/glab-native\",\"port\":45611,\"transport_type\":\"streamable-http\",\"proxy_mode\":\"streamable-http\",\"status\":\"running\",\"created_at\":\"2026-10-05T07:45:05.40503+08:00\",\"labels\":{\"toolhive\":\"true\",\"toolhive-basename\":\"glab-read-trial5\",\"toolhive-name\":\"glab-read-trial5\",\"toolhive-port\":\"45611\",\"toolhive-transport\":\"streamable-http\"},\"group\":\"professional-read-trial5\",\"remote\":true,\"started_at\":\"0001-01-01T00:00:00Z\"},\"tasks\":[{\"tool\":\"glab_repo_view\",\"args\":{\"args\":[\"dig/research/human-agent-stewardship/architecture-publisher\"],\"flags\":{\"output\":\"json\",\"jq\":\"{id,path_with_namespace,default_branch,archived,web_url}\"}},\"at_utc\":\"2026-10-04T23:45:58.455Z\",\"elapsed_ms\":340,\"result\":{\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"glab-mcp-server\",\"version\":\"1.0.0\"}},\"content\":[{\"type\":\"text\",\"text\":\"{\\\"archived\\\":false,\\\"default_branch\\\":\\\"main\\\",\\\"id\\\":1323,\\\"path_with_namespace\\\":\\\"dig/research/human-agent-stewardship/architecture-publisher\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\\\"}\\n\"}],\"structuredContent\":{\"content\":\"{\\\"archived\\\":false,\\\"default_branch\\\":\\\"main\\\",\\\"id\\\":1323,\\\"path_with_namespace\\\":\\\"dig/research/human-agent-stewardship/architecture-publisher\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\\\"}\\n\",\"data\":{\"archived\":false,\"default_branch\":\"main\",\"id\":1323,\"path_with_namespace\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\"},\"total_size\":237}},\"same_downstream_context\":true},{\"tool\":\"glab_mr_list\",\"args\":{\"flags\":{\"repo\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"output\":\"json\",\"per_page\":10,\"page\":1,\"jq\":\"map({id,iid,state,title,source_branch,target_branch,web_url})\"}},\"at_utc\":\"2026-10-04T23:45:59.051Z\",\"elapsed_ms\":596,\"result\":{\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"glab-mcp-server\",\"version\":\"1.0.0\"}},\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"id\\\":1604,\\\"iid\\\":1,\\\"source_branch\\\":\\\"proposal/20261003-guided-architecture-reading\\\",\\\"state\\\":\\\"opened\\\",\\\"target_branch\\\":\\\"dev\\\",\\\"title\\\":\\\"Draft: feat(reader): bind native exploration and qualified appearance\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1\\\"}]\\n\"}],\"structuredContent\":{\"content\":\"[{\\\"id\\\":1604,\\\"iid\\\":1,\\\"source_branch\\\":\\\"proposal/20261003-guided-architecture-reading\\\",\\\"state\\\":\\\"opened\\\",\\\"target_branch\\\":\\\"dev\\\",\\\"title\\\":\\\"Draft: feat(reader): bind native exploration and qualified appearance\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1\\\"}]\\n\",\"data\":[{\"id\":1604,\"iid\":1,\"source_branch\":\"proposal/20261003-guided-architecture-reading\",\"state\":\"opened\",\"target_branch\":\"dev\",\"title\":\"Draft: feat(reader): bind native exploration and qualified appearance\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/merge_requests/1\"}],\"total_size\":324}},\"same_downstream_context\":true},{\"tool\":\"glab_ci_list\",\"args\":{\"flags\":{\"repo\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"output\":\"json\",\"per_page\":5,\"page\":1,\"jq\":\"map({id,status,ref,sha,web_url})\"}},\"at_utc\":\"2026-10-04T23:45:59.272Z\",\"elapsed_ms\":222,\"result\":{\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"glab-mcp-server\",\"version\":\"1.0.0\"}},\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"id\\\":9535,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"11e26365c9d4587702b1042487a67d4b4d73e388\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535\\\"},{\\\"id\\\":9519,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519\\\"},{\\\"id\\\":9515,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"1559d9eeec701df229fe4798decde4c74e76db5d\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515\\\"},{\\\"id\\\":9514,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"beb6126cc61563318db77985775dd31d7e815fc6\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514\\\"},{\\\"id\\\":9513,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"2e44583f6ca96b781fb1f8990a0fd1d34f568d73\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513\\\"}]\\n\"}],\"structuredContent\":{\"content\":\"[{\\\"id\\\":9535,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"11e26365c9d4587702b1042487a67d4b4d73e388\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535\\\"},{\\\"id\\\":9519,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519\\\"},{\\\"id\\\":9515,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"1559d9eeec701df229fe4798decde4c74e76db5d\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515\\\"},{\\\"id\\\":9514,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"beb6126cc61563318db77985775dd31d7e815fc6\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514\\\"},{\\\"id\\\":9513,\\\"ref\\\":\\\"refs/merge-requests/1/head\\\",\\\"sha\\\":\\\"2e44583f6ca96b781fb1f8990a0fd1d34f568d73\\\",\\\"status\\\":\\\"success\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513\\\"}]\\n\",\"data\":[{\"id\":9535,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"11e26365c9d4587702b1042487a67d4b4d73e388\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9535\"},{\"id\":9519,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2c4cbdd18e0e8c6c03ac4c03df2d417fd97a520d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9519\"},{\"id\":9515,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"1559d9eeec701df229fe4798decde4c74e76db5d\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9515\"},{\"id\":9514,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"beb6126cc61563318db77985775dd31d7e815fc6\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9514\"},{\"id\":9513,\"ref\":\"refs/merge-requests/1/head\",\"sha\":\"2e44583f6ca96b781fb1f8990a0fd1d34f568d73\",\"status\":\"success\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher/-/pipelines/9513\"}],\"total_size\":1162}},\"same_downstream_context\":true}],\"commands\":[{\"args\":[\"list\",\"--format\",\"json\"],\"rc\":0,\"stdout\":\"[\\n  {\\n    \\\"name\\\": \\\"glab-read-trial5\\\",\\n    \\\"package\\\": \\\"remote\\\",\\n    \\\"url\\\": \\\"http://127.0.0.1:45611/mcp/glab-native\\\",\\n    \\\"port\\\": 45611,\\n    \\\"transport_type\\\": \\\"streamable-http\\\",\\n    \\\"proxy_mode\\\": \\\"streamable-http\\\",\\n    \\\"status\\\": \\\"running\\\",\\n    \\\"created_at\\\": \\\"2026-10-05T07:45:05.40503+08:00\\\",\\n    \\\"labels\\\": {\\n      \\\"toolhive\\\": \\\"true\\\",\\n      \\\"toolhive-basename\\\": \\\"glab-read-trial5\\\",\\n      \\\"toolhive-name\\\": \\\"glab-read-trial5\\\",\\n      \\\"toolhive-port\\\": \\\"45611\\\",\\n      \\\"toolhive-transport\\\": \\\"streamable-http\\\"\\n    },\\n    \\\"group\\\": \\\"professional-read-trial5\\\",\\n    \\\"remote\\\": true,\\n    \\\"started_at\\\": \\\"0001-01-01T00:00:00Z\\\"\\n  },\\n  {\\n    \\\"name\\\": \\\"openai-docs\\\",\\n    \\\"package\\\": \\\"remote\\\",\\n    \\\"url\\\": \\\"http://127.0.0.1:58419/mcp\\\",\\n    \\\"port\\\": 58419,\\n    \\\"transport_type\\\": \\\"streamable-http\\\",\\n    \\\"proxy_mode\\\": \\\"streamable-http\\\",\\n    \\\"status\\\": \\\"running\\\",\\n    \\\"created_at\\\": \\\"2026-10-04T15:26:55.724712+08:00\\\",\\n    \\\"labels\\\": {\\n      \\\"toolhive\\\": \\\"true\\\",\\n      \\\"toolhive-basename\\\": \\\"openai-docs\\\",\\n      \\\"toolhive-name\\\": \\\"openai-docs\\\",\\n      \\\"toolhive-port\\\": \\\"58419\\\",\\n      \\\"toolhive-transport\\\": \\\"streamable-http\\\"\\n    },\\n    \\\"group\\\": \\\"public-reference\\\",\\n    \\\"remote\\\": true,\\n    \\\"started_at\\\": \\\"0001-01-01T00:00:00Z\\\"\\n  }\\n]\\n\",\"stderr\":\"\",\"elapsed_ms\":63},{\"args\":[\"stop\",\"glab-read-trial5\",\"--timeout\",\"5\"],\"rc\":0,\"stdout\":\"\",\"stderr\":\"\",\"elapsed_ms\":68},{\"args\":[\"start\",\"glab-read-trial5\"],\"rc\":0,\"stdout\":\"\",\"stderr\":\"{\\\"time\\\":\\\"2026-10-05T07:45:59+08:00\\\",\\\"level\\\":\\\"INFO\\\",\\\"msg\\\":\\\"logging to\\\",\\\"path\\\":\\\"/Users/yheng/Library/Application Support/toolhive/logs/glab-read-trial5.log\\\"}\\n\",\"elapsed_ms\":77}],\"complete_tools\":[{\"name\":\"glab_ci_list\",\"description\":\"List CI/CD pipelines.\\n\\nDefaults to the current project. Use `--status` to filter pipelines by status.\\n\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"args\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"flags\":{\"properties\":{\"jq\":{\"type\":\"string\"},\"name\":{\"type\":\"string\"},\"order\":{\"type\":\"string\"},\"output\":{\"type\":\"string\"},\"page\":{\"type\":\"number\"},\"per_page\":{\"type\":\"number\"},\"ref\":{\"type\":\"string\"},\"repo\":{\"type\":\"string\"},\"scope\":{\"type\":\"string\"},\"sha\":{\"type\":\"string\"},\"sort\":{\"type\":\"string\"},\"source\":{\"type\":\"string\"},\"status\":{\"type\":\"string\"},\"updated_after\":{\"type\":\"string\"},\"updated_before\":{\"type\":\"string\"},\"username\":{\"type\":\"string\"},\"yaml_errors\":{\"type\":\"boolean\"}},\"type\":\"object\"}}}},{\"name\":\"glab_mr_list\",\"description\":\"List merge requests.\\n\\nDefaults to open merge requests. Use `--all` to include closed\\nand merged requests. Use...\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"args\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"flags\":{\"properties\":{\"all\":{\"type\":\"boolean\"},\"assignee\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"author\":{\"type\":\"string\"},\"closed\":{\"type\":\"boolean\"},\"created_after\":{\"type\":\"string\"},\"created_before\":{\"type\":\"string\"},\"deployed_after\":{\"type\":\"string\"},\"deployed_before\":{\"type\":\"string\"},\"draft\":{\"type\":\"boolean\"},\"environment\":{\"type\":\"string\"},\"group\":{\"type\":\"string\"},\"jq\":{\"type\":\"string\"},\"label\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"merged\":{\"type\":\"boolean\"},\"milestone\":{\"type\":\"string\"},\"not_draft\":{\"type\":\"boolean\"},\"not_label\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"order\":{\"type\":\"string\"},\"output\":{\"enum\":[\"json\",\"text\"],\"type\":\"string\"},\"page\":{\"type\":\"number\"},\"per_page\":{\"type\":\"number\"},\"repo\":{\"type\":\"string\"},\"reviewer\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"search\":{\"type\":\"string\"},\"sort\":{\"type\":\"string\"},\"source_branch\":{\"type\":\"string\"},\"target_branch\":{\"type\":\"string\"}},\"type\":\"object\"}}}},{\"name\":\"glab_repo_view\",\"description\":\"View a project or repository.\\n\\nDisplay the description and README of a project, or open it in the browser.\\n\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"args\":{\"description\":\"Positional arguments: [repository]\",\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"flags\":{\"properties\":{\"branch\":{\"type\":\"string\"},\"jq\":{\"type\":\"string\"},\"output\":{\"enum\":[\"json\",\"text\"],\"type\":\"string\"},\"web\":{\"type\":\"boolean\"}},\"type\":\"object\"}}}}],\"connection\":{\"protocolVersion\":\"2025-11-25\",\"era\":\"legacy\"},\"forbidden_api\":{\"error\":\"ProtocolError: tool not found\",\"refused\":true},\"withdrawal\":{\"refused\":true,\"error\":\"TypeError: fetch failed\"},\"readiness_error\":\"TypeError: fetch failed\",\"restoration\":{\"result\":{\"_meta\":{\"io.modelcontextprotocol/serverInfo\":{\"name\":\"glab-mcp-server\",\"version\":\"1.0.0\"}},\"content\":[{\"type\":\"text\",\"text\":\"{\\\"archived\\\":false,\\\"default_branch\\\":\\\"main\\\",\\\"id\\\":1323,\\\"path_with_namespace\\\":\\\"dig/research/human-agent-stewardship/architecture-publisher\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\\\"}\\n\"}],\"structuredContent\":{\"content\":\"{\\\"archived\\\":false,\\\"default_branch\\\":\\\"main\\\",\\\"id\\\":1323,\\\"path_with_namespace\\\":\\\"dig/research/human-agent-stewardship/architecture-publisher\\\",\\\"web_url\\\":\\\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\\\"}\\n\",\"data\":{\"archived\":false,\"default_branch\":\"main\",\"id\":1323,\"path_with_namespace\":\"dig/research/human-agent-stewardship/architecture-publisher\",\"web_url\":\"http://192.168.64.101:18086/dig/research/human-agent-stewardship/architecture-publisher\"},\"total_size\":237}},\"complete_data_equal\":true,\"same_downstream_context\":false},\"runtime_closed\":true,\"completed_at_utc\":\"2026-10-04T23:46:00.659Z\"}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-6d52d268-4aae-413f-aca2-c6bfc9079b79",
+      "command": "/bin/zsh -lc 'MCPORTER_DAEMON_DIR=/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d GLAB_NO_PROMPT=1 GITLAB_HOST=http://192.168.64.101:18086 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=4s 240s /opt/homebrew/bin/mcporter --config /Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/mcporter.json --root /Users/yheng serve --servers glab-native --http 0 --host 127.0.0.1 </dev/null'",
+      "cwd": "/Users/yheng",
+      "status": "failed",
+      "exitCode": 124,
+      "durationMs": 239895,
+      "output": {
+        "text": "MCPorter serve HTTP bridge http://127.0.0.1:56514/mcp\n",
+        "truncated": false
+      }
+    }
+  ],
+  "disposition": "Proved bounded experimental professional read bridge, not a retained production deployment or full goal completion. Preserve the admitted primary/backup decisions.",
+  "exact_cleanup": {
+    "native_workload_removed": true,
+    "native_empty_group_removed": true,
+    "isolated_daemon_native_status": null,
+    "bridge_original_exit_code": 124,
+    "owned_processes_absent": [
+      67001,
+      67329,
+      69958,
+      71355
+    ],
+    "public_docs_pid_preserved": 85274,
+    "shared_mcporter_pid_preserved": 55620,
+    "disposable_files_removal": "verified exact no-follow scratch, original owned log and generated private key removal after native shutdown and durable public byte/hash readback; no key read/hash/copy",
+    "fixture_absent": true,
+    "original_owned_log_absent": true,
+    "protected_metadata_unchanged_during_cleanup": true,
+    "retained_ancestors": [
+      "build",
+      "build/runtime",
+      "build/runtime/work"
+    ]
+  },
+  "previous_signed_commit_remote_readback": {
+  "chunk_id": "b3657d",
+  "wall_time_seconds": 0.000005833,
+  "exit_code": 0,
+  "output": "{\"observed_at_utc\": \"2026-10-04T23:55:46.713199+00:00\", \"commit\": \"49c65e481ca539ba64ccc0bf808717abaf16e0cc\", \"actual_remote_main\": \"49c65e481ca539ba64ccc0bf808717abaf16e0cc\", \"complete_tree_including_directories\": 3323, \"regular_and_link_entries\": 2237, \"all_path_type_mode_objects_equal\": true, \"all_affected_blobs\": [{\"path\": \"provenance/agents-installed-2026-09-30.md\", \"mode\": \"100644\", \"git_blob\": \"880ed23ed79d5035704c4585507ca3f3973c4236\", \"bytes\": 701799, \"sha256\": \"3ba9e300b99057a57a070dd30d79fab8a17ba6d3036fca9ff0b5207057deb103\", \"full_bytes_equal\": true}, {\"path\": \"provenance/host-native-owner-review-20261005.json\", \"mode\": \"100644\", \"git_blob\": \"0d5c6d6d2b223f6ed8ffecf58e057ea3224d1fd0\", \"bytes\": 77336, \"sha256\": \"21b107c82e1d756baa6afbd40889f66031324c4f26e90e29e6a84e1c20488508\", \"full_bytes_equal\": true}, {\"path\": \"provenance/mcporter-native-caller-recovery-20261005.json\", \"mode\": \"100644\", \"git_blob\": \"2b38647e0b9173322708a5c6e9e937a9eccfbd4a\", \"bytes\": 47190, \"sha256\": \"28c283c2c89d04155f109388cf3a8b58feb08b765bbd4e26356430031f903a46\", \"full_bytes_equal\": true}], \"new_owned_evidence_untracked\": true, \"runtime_content_pin_unchanged\": true}\n"
+},
+  "complete_original_cleanup_caller_records": [
+  {
+    "type": "commandExecution",
+    "id": "exec-4545f6b7-2306-4f28-af92-3691f66adda8",
+    "command": "/bin/zsh -lc '/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 18s /Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv rm glab-read-trial5 </dev/null; /Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv list --format json'",
+    "cwd": "/Users/yheng/projects/personal-agent-skills",
+    "status": "completed",
+    "exitCode": 0,
+    "durationMs": 27,
+    "output": {
+      "text": "[\n  {\n    \"name\": \"openai-docs\",\n    \"package\": \"remote\",\n    \"url\": \"http://127.0.0.1:58419/mcp\",\n    \"port\": 58419,\n    \"transport_type\": \"streamable-http\",\n    \"proxy_mode\": \"streamable-http\",\n    \"status\": \"running\",\n    \"created_at\": \"2026-10-04T15:26:55.724712+08:00\",\n    \"labels\": {\n      \"toolhive\": \"true\",\n      \"toolhive-basename\": \"openai-docs\",\n      \"toolhive-name\": \"openai-docs\",\n      \"toolhive-port\": \"58419\",\n      \"toolhive-transport\": \"streamable-http\"\n    },\n    \"group\": \"public-reference\",\n    \"remote\": true,\n    \"started_at\": \"0001-01-01T00:00:00Z\"\n  }\n]\n",
+      "truncated": false
+    }
+  },
+  {
+    "type": "commandExecution",
+    "id": "exec-cdbb714f-e6ca-4573-a893-805887d06537",
+    "command": "/bin/zsh -lc \"/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 15s /Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv group rm professional-read-trial5 </dev/null; /Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv group list; MCPORTER_DAEMON_DIR=/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 15s /opt/homebrew/bin/mcporter daemon stop </dev/null; printf '\\\\n--- owned process terminal proof ---\\\\n'; /bin/ps -p 67329,71355,67001,55620,85274 -o pid=,ppid=,lstart=,command=; printf '\\\\n--- exact isolated daemon native status ---\\\\n'; MCPORTER_DAEMON_DIR=/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=2s 8s /opt/homebrew/bin/mcporter daemon status --json </dev/null; printf '\\\\n--- exact isolated scratch after native shutdown ---\\\\n'; /usr/bin/find /Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5 -print; printf '\\\\n--- owned ports absent ---\\\\n'; /usr/sbin/lsof -nP -iTCP:45611 -iTCP:56514 -sTCP:LISTEN\"",
+    "cwd": "/Users/yheng/projects/personal-agent-skills",
+    "status": "failed",
+    "exitCode": 1,
+    "durationMs": 496,
+    "output": {
+      "text": "NAME\ndefault\npublic-reference\nDaemon stopped (if it was running).\n\n--- owned process terminal proof ---\n55620     1 Mon Oct  5 07:39:23 2026     /opt/homebrew/Cellar/node/26.10.0_1/bin/node /opt/homebrew/Cellar/mcporter/0.14.2/libexec/lib/node_modules/mcporter/dist/cli.js daemon start --foreground\n85274     1 Sun Oct  4 22:06:35 2026     /Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv start openai-docs --foreground\n\n--- exact isolated daemon native status ---\nnull\n\n--- exact isolated scratch after native shutdown ---\n/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5\n/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/toolhive-first-export.json\n/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/mcporter.json\n/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/toolhive-final-export.json\n/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d\n/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d/daemon\n/Users/yheng/projects/personal-agent-skills/build/runtime/work/glab-mcp5/d/daemon/user.key\n\n--- owned ports absent ---\n",
+      "truncated": false
+    }
+  },
+  {
+    "type": "commandExecution",
+    "id": "exec-0dd8f280-09d5-470f-9005-b91996542431",
+    "command": "/bin/zsh -lc \"/opt/homebrew/bin/python3.12 - <<'PY'\nimport pathlib,json,stat,base64,hashlib,subprocess,os\nroot=pathlib.Path('/Users/yheng/projects/personal-agent-skills')\nr=root/'provenance/toolhive-glab-native-professional-bridge-20261005.json';d=json.loads(r.read_text());f=root/'build/runtime/work/glab-mcp5'\nexpected={'mcporter.json','toolhive-first-export.json','toolhive-final-export.json','d','d/daemon','d/daemon/user.key'}\nactual={str(p.relative_to(f)) for p in f.rglob('*')};assert actual==expected,(actual,expected)\nassert not f.is_symlink();assert f.parent==root/'build/runtime/work'\nfor v in d['public_originals'].values():\n p=pathlib.Path(v['path']);s=p.lstat();assert stat.S_ISREG(s.st_mode) and s.st_uid==os.getuid();b=p.read_bytes();assert b==base64.b64decode(v['base64']);assert hashlib.sha256(b).hexdigest()==v['sha256']\npre={v['path']:v for v in d['cleanup_preflight']['parsed']['no_follow_manifest']}\np=f/'d/daemon/user.key';s=p.lstat();v=pre['d/daemon/user.key'];assert s.st_ino==v['inode'] and s.st_uid==v['uid'] and s.st_size==v['size'] and stat.S_IMODE(s.st_mode)==v['mode']\nfor args in [['/usr/sbin/lsof','-nP','+D',str(f)],['/usr/sbin/lsof','-nP',d['public_originals']['original_trial_log']['path']]]:\n q=subprocess.run(args,stdin=subprocess.DEVNULL,capture_output=True,text=True,timeout=8);assert q.returncode==1 and not q.stdout,q.stdout\nfor pid in [67001,67329,69958,71355]:\n q=subprocess.run(['/bin/ps','-p',str(pid),'-o','pid='],stdin=subprocess.DEVNULL,capture_output=True,text=True,timeout=4);assert not q.stdout.strip(),q.stdout\nremoved=[]\nfor n in ['mcporter.json','toolhive-first-export.json','toolhive-final-export.json','d/daemon/user.key']:\n p=f/n;p.unlink();removed.append(str(p))\nfor n in ['d/daemon','d']:\n p=f/n;p.rmdir();removed.append(str(p))\nf.rmdir();removed.append(str(f))\nlog=pathlib.Path(d['public_originals']['original_trial_log']['path']);log.unlink();removed.append(str(log))\nassert not f.exists();assert not log.exists()\nprotected=[]\nfor n,v in d['cleanup_preflight']['parsed']['protected_metadata'].items():\n s=pathlib.Path(n).lstat();now={'mode':stat.S_IMODE(s.st_mode),'uid':s.st_uid,'gid':s.st_gid,'inode':s.st_ino,'size':s.st_size,'mtime_ns':s.st_mtime_ns};assert now==v,(n,v,now);protected.append({'path':n,'cleanup_metadata_unchanged':True})\nprint(json.dumps({'exact_no_follow_removed':removed,'fixture_absent':not f.exists(),'owned_log_absent':not log.exists(),'protected_native_cleanup_metadata':protected,'unique_originals_preserved_in':str(r),'kept_ancestors':['build','build/runtime','build/runtime/work'],'private_generated_key':'metadata-only verified and removed after original isolated daemon shutdown; no read/hash/copy'}))\nPY\nprintf '\\\\n--- native retained final state ---\\\\n'; /Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv list --format json; /Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv group list; /bin/ps -p 55620,85274 -o pid=,ppid=,lstart=,command=\"",
+    "cwd": "/Users/yheng/projects/personal-agent-skills",
+    "status": "completed",
+    "exitCode": 0,
+    "durationMs": 426,
+    "output": {
+      "text": "Traceback (most recent call last):\n  File \"<stdin>\", line 25, in <module>\nAssertionError: ('/Users/yheng/.mcporter/mcporter.json', {'mode': 384, 'uid': 501, 'gid': 20, 'inode': 3198557802, 'size': 1713, 'mtime_ns': 1791038940638811400}, {'mode': 384, 'uid': 501, 'gid': 20, 'inode': 3198557802, 'size': 1713, 'mtime_ns': 1791038940638811447})\n\n--- native retained final state ---\n[\n  {\n    \"name\": \"openai-docs\",\n    \"package\": \"remote\",\n    \"url\": \"http://127.0.0.1:58419/mcp\",\n    \"port\": 58419,\n    \"transport_type\": \"streamable-http\",\n    \"proxy_mode\": \"streamable-http\",\n    \"status\": \"running\",\n    \"created_at\": \"2026-10-04T15:26:55.724712+08:00\",\n    \"labels\": {\n      \"toolhive\": \"true\",\n      \"toolhive-basename\": \"openai-docs\",\n      \"toolhive-name\": \"openai-docs\",\n      \"toolhive-port\": \"58419\",\n      \"toolhive-transport\": \"streamable-http\"\n    },\n    \"group\": \"public-reference\",\n    \"remote\": true,\n    \"started_at\": \"0001-01-01T00:00:00Z\"\n  }\n]\nNAME\ndefault\npublic-reference\n55620     1 Mon Oct  5 07:39:23 2026     /opt/homebrew/Cellar/node/26.10.0_1/bin/node /opt/homebrew/Cellar/mcporter/0.14.2/libexec/lib/node_modules/mcporter/dist/cli.js daemon start --foreground\n85274     1 Sun Oct  4 22:06:35 2026     /Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv start openai-docs --foreground\n",
+      "truncated": false
+    }
+  },
+  {
+    "type": "commandExecution",
+    "id": "exec-7c213f41-4803-456e-8eb0-a41aa878ca87",
+    "command": "/bin/zsh -lc \"/opt/homebrew/bin/python3.12 - <<'PY'\nimport pathlib,json,stat,base64,hashlib,subprocess\nroot=pathlib.Path('/Users/yheng/projects/personal-agent-skills');r=root/'provenance/toolhive-glab-native-professional-bridge-20261005.json';d=json.loads(r.read_text());exact=json.loads(d['cleanup_preflight']['record']['output'])\nf=root/'build/runtime/work/glab-mcp5';log=pathlib.Path(d['public_originals']['original_trial_log']['path']);assert not f.exists() and not log.exists()\nprotected=[]\nfor n,v in exact['protected_metadata'].items():\n s=pathlib.Path(n).lstat();now={'mode':stat.S_IMODE(s.st_mode),'uid':s.st_uid,'gid':s.st_gid,'inode':s.st_ino,'size':s.st_size,'mtime_ns':s.st_mtime_ns};assert now==v,(n,v,now);protected.append({'path':n,'exact_raw_native_metadata_equal':True,'mtime_ns':str(s.st_mtime_ns)})\nfor n,v in d['public_originals'].items():\n b=base64.b64decode(v['base64']);assert hashlib.sha256(b).hexdigest()==v['sha256'];assert len(b)==v['size']\nfor pid in [67001,67329,69958,71355]:\n q=subprocess.run(['/bin/ps','-p',str(pid),'-o','pid='],stdin=subprocess.DEVNULL,capture_output=True,text=True,timeout=4);assert not q.stdout.strip()\nprint(json.dumps({'observed_effect':'exact scratch and owned log removal took effect before an after-check caller assertion','fixture_absent':True,'owned_log_absent':True,'owned_processes_absent':[67001,67329,69958,71355],'public_original_hashes_valid':True,'protected':protected,'caller_failure':'JavaScript JSON roundtrip rounded nanosecond integers; initial post-cleanup assertion compared rounded receipt values. Original native output retains exact integers and now matches. This is not a file-state change; do not rerun removal.','pending_receipt_write':'correct parsed timestamps to strings, retain raw original preflight, append complete after-check'}))\nPY\"",
+    "cwd": "/Users/yheng/projects/personal-agent-skills",
+    "status": "completed",
+    "exitCode": 0,
+    "durationMs": 0,
+    "output": {
+      "text": "{\"observed_effect\": \"exact scratch and owned log removal took effect before an after-check caller assertion\", \"fixture_absent\": true, \"owned_log_absent\": true, \"owned_processes_absent\": [67001, 67329, 69958, 71355], \"public_original_hashes_valid\": true, \"protected\": [{\"path\": \"/Users/yheng/.mcporter/mcporter.json\", \"exact_raw_native_metadata_equal\": true, \"mtime_ns\": \"1791038940638811447\"}, {\"path\": \"/Users/yheng/.mcporter/credentials.json\", \"exact_raw_native_metadata_equal\": true, \"mtime_ns\": \"1791157558087165215\"}, {\"path\": \"/Users/yheng/.mcporter/daemon/user.key\", \"exact_raw_native_metadata_equal\": true, \"mtime_ns\": \"1789223276380086602\"}, {\"path\": \"/Users/yheng/.config/glab-cli/config.yml\", \"exact_raw_native_metadata_equal\": true, \"mtime_ns\": \"1791106994476239299\"}], \"caller_failure\": \"JavaScript JSON roundtrip rounded nanosecond integers; initial post-cleanup assertion compared rounded receipt values. Original native output retains exact integers and now matches. This is not a file-state change; do not rerun removal.\", \"pending_receipt_write\": \"correct parsed timestamps to strings, retain raw original preflight, append complete after-check\"}\n",
+      "truncated": false
+    }
+  }
+],
+  "complete_original_cleanup_aftercheck": {
+  "chunk_id": "34e3b0",
+  "wall_time_seconds": 0.000005792,
+  "exit_code": 0,
+  "original_token_count": 292,
+  "output": "{\"observed_effect\": \"exact scratch and owned log removal took effect before an after-check caller assertion\", \"fixture_absent\": true, \"owned_log_absent\": true, \"owned_processes_absent\": [67001, 67329, 69958, 71355], \"public_original_hashes_valid\": true, \"protected\": [{\"path\": \"/Users/yheng/.mcporter/mcporter.json\", \"exact_raw_native_metadata_equal\": true, \"mtime_ns\": \"1791038940638811447\"}, {\"path\": \"/Users/yheng/.mcporter/credentials.json\", \"exact_raw_native_metadata_equal\": true, \"mtime_ns\": \"1791157558087165215\"}, {\"path\": \"/Users/yheng/.mcporter/daemon/user.key\", \"exact_raw_native_metadata_equal\": true, \"mtime_ns\": \"1789223276380086602\"}, {\"path\": \"/Users/yheng/.config/glab-cli/config.yml\", \"exact_raw_native_metadata_equal\": true, \"mtime_ns\": \"1791106994476239299\"}], \"caller_failure\": \"JavaScript JSON roundtrip rounded nanosecond integers; initial post-cleanup assertion compared rounded receipt values. Original native output retains exact integers and now matches. This is not a file-state change; do not rerun removal.\", \"pending_receipt_write\": \"correct parsed timestamps to strings, retain raw original preflight, append complete after-check\"}\n"
+},
+  "next_action": {
+    "owner": "Existing centralized Skills task and original consumer owners",
+    "action": "Preserve the closed manifested cleanup and previous complete remote readback, publish this records-only evidence, and advance supported actual-consumer requirements without repeating this experiment.",
+    "review_date": "2026-10-05 12:00 Asia/Shanghai",
+    "whole_goal_complete": false
+  }
+}
