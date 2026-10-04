@@ -1,0 +1,113 @@
+{
+  "schema": "host-stable-maintenance-publication-1",
+  "scope": "Signed ordinary publication of the accepted native Homebrew/git-delta maintenance evidence, not all software or whole-goal acceptance.",
+  "source_commit": "b34613249637cb09c6567acdc135129036057d8e",
+  "branch": "main",
+  "signing": {
+    "author": "Yang HENG <hengyang.2003@tsinghua.org.cn>",
+    "committer": "Yang HENG <hengyang.2003@tsinghua.org.cn>",
+    "status": "Original git verify-commit and log report Good native SSH signature",
+    "public_key_fingerprint": "SHA256:ZfSrDswWahkJTv2JA7kUT2GR1HJGnsah00pB1vtGDF0",
+    "private_values_read": false
+  },
+  "native_source_commit": {
+    "chunk_id": "b29087",
+    "wall_time_seconds": 0.151985708,
+    "exit_code": 0,
+    "original_token_count": 62,
+    "output": "`.pre-commit-config.yaml` config file not found. Skipping `pre-commit`.\n[main b346132] docs: retain native host stable-maintenance acceptance\n 2 files changed, 911 insertions(+)\n create mode 100644 provenance/host-stable-maintenance-20261005.json\n"
+  },
+  "ssh_publish_dry_run_failure": {
+    "initial": {
+      "chunk_id": "19ad44",
+      "wall_time_seconds": 1.002246417,
+      "session_id": 89581,
+      "original_token_count": 83,
+      "output": "--- Signed source commit ---\nGood \"git\" signature for hengyang.2003@tsinghua.org.cn with ED25519 key SHA256:ZfSrDswWahkJTv2JA7kUT2GR1HJGnsah00pB1vtGDF0\nb34613249637cb09c6567acdc135129036057d8e\nYang HENG <hengyang.2003@tsinghua.org.cn>\nYang HENG <hengyang.2003@tsinghua.org.cn>\nG\nSHA256:ZfSrDswWahkJTv2JA7kUT2GR1HJGnsah00pB1vtGDF0\n"
+    },
+    "terminal": {
+      "chunk_id": "ee85ab",
+      "wall_time_seconds": 0.000006375,
+      "exit_code": 128,
+      "original_token_count": 44,
+      "output": "git@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\n"
+    },
+    "interpretation": "SSH public-key access was refused without prompting. No unchanged SSH retry, login, key extraction or global remote rewrite."
+  },
+  "same_official_repository_https_native_helper": {
+    "credential_owner": "Original gh auth git-credential invoked as process-only Git helper; values stay inside the original native helper and Git, not caller output.",
+    "remote": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "persisted_repo_remote_unchanged": true,
+    "dry_run": {
+      "chunk_id": "2fbb71",
+      "wall_time_seconds": 0.000008875,
+      "exit_code": 0,
+      "original_token_count": 24,
+      "output": "To https://github.com/HengYangDS/personal-agent-skills.git\n   765256b..b346132  HEAD -> main\n"
+    },
+    "push": {
+      "chunk_id": "6db745",
+      "wall_time_seconds": 0.000007458,
+      "exit_code": 0,
+      "original_token_count": 24,
+      "output": "To https://github.com/HengYangDS/personal-agent-skills.git\n   765256b..b346132  HEAD -> main\n"
+    },
+    "stdin": "closed",
+    "force": false,
+    "deadline_seconds": 45
+  },
+  "actual_remote_readback": {
+    "observed_at_utc": "2026-10-04T23:02:03.160105+00:00",
+    "source_commit": "b34613249637cb09c6567acdc135129036057d8e",
+    "actual_remote_main": "b34613249637cb09c6567acdc135129036057d8e",
+    "full_remote_tree_path_count": 2232,
+    "full_tree_matches": true,
+    "working_tree_clean": true,
+    "readback": [
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "bytes": 693047,
+        "sha256": "e9606e1153b50c325a555b8f0a01875e4ae728c16d3df9c6e6033611d92c9276",
+        "git_blob": "eaa238e0f4731bf6044298aaf0dc74e12785d8b1",
+        "remote_mode": "100644",
+        "full_bytes_equal": true,
+        "url": "https://github.com/HengYangDS/personal-agent-skills/blob/b34613249637cb09c6567acdc135129036057d8e/provenance/agents-installed-2026-09-30.md"
+      },
+      {
+        "path": "provenance/host-stable-maintenance-20261005.json",
+        "bytes": 149011,
+        "sha256": "0bceed6468d6ee36990b1ba3036d45c5390662a4b7ca712a093950caefbf3390",
+        "git_blob": "3169ca140f828616337296e903402426d764fd05",
+        "remote_mode": "100644",
+        "full_bytes_equal": true,
+        "url": "https://github.com/HengYangDS/personal-agent-skills/blob/b34613249637cb09c6567acdc135129036057d8e/provenance/host-stable-maintenance-20261005.json"
+      }
+    ],
+    "private_values_read": false
+  },
+  "full_original_remote_verification": {
+    "chunk_id": "1fafa5",
+    "wall_time_seconds": 0.000010042,
+    "exit_code": 0,
+    "original_token_count": 287,
+    "output": "{\"observed_at_utc\": \"2026-10-04T23:02:03.160105+00:00\", \"source_commit\": \"b34613249637cb09c6567acdc135129036057d8e\", \"actual_remote_main\": \"b34613249637cb09c6567acdc135129036057d8e\", \"full_remote_tree_path_count\": 2232, \"full_tree_matches\": true, \"working_tree_clean\": true, \"readback\": [{\"path\": \"provenance/agents-installed-2026-09-30.md\", \"bytes\": 693047, \"sha256\": \"e9606e1153b50c325a555b8f0a01875e4ae728c16d3df9c6e6033611d92c9276\", \"git_blob\": \"eaa238e0f4731bf6044298aaf0dc74e12785d8b1\", \"remote_mode\": \"100644\", \"full_bytes_equal\": true, \"url\": \"https://github.com/HengYangDS/personal-agent-skills/blob/b34613249637cb09c6567acdc135129036057d8e/provenance/agents-installed-2026-09-30.md\"}, {\"path\": \"provenance/host-stable-maintenance-20261005.json\", \"bytes\": 149011, \"sha256\": \"0bceed6468d6ee36990b1ba3036d45c5390662a4b7ca712a093950caefbf3390\", \"git_blob\": \"3169ca140f828616337296e903402426d764fd05\", \"remote_mode\": \"100644\", \"full_bytes_equal\": true, \"url\": \"https://github.com/HengYangDS/personal-agent-skills/blob/b34613249637cb09c6567acdc135129036057d8e/provenance/host-stable-maintenance-20261005.json\"}], \"private_values_read\": false}\n"
+  },
+  "publication_receipt_prewrite": {
+    "chunk_id": "2c7c85",
+    "wall_time_seconds": 0.000009084,
+    "exit_code": 0,
+    "original_token_count": 173,
+    "output": "{\"observed_at_utc\": \"2026-10-04T23:02:44.147945+00:00\", \"existing_parent\": \"/Users/yheng/projects/personal-agent-skills/provenance\", \"new_exact_target\": \"/Users/yheng/projects/personal-agent-skills/provenance/host-stable-maintenance-20261005-publication.json\", \"preserved_existing_inventory\": {\"path\": \"/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.md\", \"sha256\": \"e9606e1153b50c325a555b8f0a01875e4ae728c16d3df9c6e6033611d92c9276\", \"mode\": \"0o644\"}, \"write_preview\": \"Add one finite publication receipt and append its remote verification to the existing inventory; preserve full prior bytes, sources, Skills Manager lock/state and private/foreign work.\"}\n"
+  },
+  "unproved": [
+    "UV latest stable versions, unmanaged/App Store/IDE software and all-project dependencies.",
+    "Manager update wait and CLI source convergence; exact live Hermes/Qwen journeys; useful configured tasks/natural triggering/activity-bound rule loading.",
+    "Professional credential-consuming MCP task and ETHOS installed/adopter selected task-artifact delivery.",
+    "No whole-goal completion or comprehensive cross-forge/whole-workstation housekeeping claim."
+  ],
+  "retention": {
+    "owner": "Existing source provenance",
+    "consumer": "Native host-maintenance acceptance and current publication verification",
+    "exit_condition": "Retain immutable successful and failed receipts; already qualified old kegs/cache aliases remain absent."
+  }
+}
