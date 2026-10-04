@@ -22,9 +22,9 @@
     "source_patch": "provenance/skill-stack-doctor/full-host-adaptation.patch",
     "files": {
       "SKILL.md": {
-        "sha256": "f2d81286863e8f07f3601e9d3c937eb0710dcbed4c57f556100a91f8e15476f4",
+        "sha256": "3961f3f7958763763f1a30893eeda762f8c62e617dc7854fd22d2fddac251bf0",
         "mode": "0644",
-        "bytes": 13843
+        "bytes": 14793
       }
     },
     "task_comparison": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/skill-improvement-completeness/task-comparison.json",
@@ -38,7 +38,8 @@
       "provenance/skill-stack-doctor/same-cwd-native-preflight-reference.patch",
       "provenance/skill-stack-doctor/qwen-native-reference.patch",
       "provenance/skill-stack-doctor/hermes-native-reload-reference.patch",
-      "provenance/skill-stack-doctor/Claude-native-context-reference.patch"
+      "provenance/skill-stack-doctor/Claude-native-context-reference.patch",
+      "provenance/skill-stack-doctor/native-caller-preflight-reference.patch"
     ]
   },
   "prior_admission_evidence": {
@@ -105,9 +106,9 @@
     "level": "high",
     "basis": "Changes can alter future agent source/policy/tool selection; optional diagnostic benchmark/metric-pack/model paths have effects",
     "controls": "Exact current package and native owner, complete preimage/source/UI/references, same-model frozen task boundary, original same-ID update/rollback, no implicit installation/state/credential or foreground change",
-    "reviewed_entry_sha256": "f2d81286863e8f07f3601e9d3c937eb0710dcbed4c57f556100a91f8e15476f4",
-    "reviewed_at_utc": "2026-10-04T01:57:09.072195+00:00",
-    "scope": "Complete13843byte existing native source/reader/task recipe with original Claude SDK instruction-context preflight; no automaticmodelroute/userreload/auth orvendorpatch claim."
+    "reviewed_entry_sha256": "3961f3f7958763763f1a30893eeda762f8c62e617dc7854fd22d2fddac251bf0",
+    "reviewed_at_utc": "2026-10-04T06:55:12.158221+00:00",
+    "scope": "Complete existing native source/task recipe plus measured configuration-root/helper/input-discovery/result-acceptance correction. No new runtime, credential value authorization, automatic trigger or running-session refresh."
   },
   "historical_pre_complete_source_class": "locally maintained source-mapped host adaptation; original intellectual authorship unresolved",
   "historical_pre_complete_selection": {
@@ -376,5 +377,28 @@
     "scope": "Correct original SDKcallerenvironment andexistingmaintenancerecipe; exact currenttask stillskips Skill despite fulloriginalcontext. No reliabletrigger/allagent/userreloadclaim.",
     "whole_goal_complete": false,
     "native_Codex_Claude_complete_source_withdraw_refusal_restore": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0940-original-kernel-route-andtask-admission/doctor-original-Codex-Claude-native-withdrawrefusal-restore-acceptance.json"
+  },
+  "historical_risk_before_native_caller_preflight_2026_10_04": {
+    "level": "high",
+    "basis": "Changes can alter future agent source/policy/tool selection; optional diagnostic benchmark/metric-pack/model paths have effects",
+    "controls": "Exact current package and native owner, complete preimage/source/UI/references, same-model frozen task boundary, original same-ID update/rollback, no implicit installation/state/credential or foreground change",
+    "reviewed_entry_sha256": "f2d81286863e8f07f3601e9d3c937eb0710dcbed4c57f556100a91f8e15476f4",
+    "reviewed_at_utc": "2026-10-04T01:57:09.072195+00:00",
+    "scope": "Complete13843byte existing native source/reader/task recipe with original Claude SDK instruction-context preflight; no automaticmodelroute/userreload/auth orvendorpatch claim."
+  },
+  "native_caller_preflight_reference_2026_10_04": {
+    "at_utc": "2026-10-04T06:55:12.158221+00:00",
+    "preserved_full_preimage": "provenance/skill-stack-doctor/before-native-caller-preflight-20261004/SKILL.md",
+    "source_patch": "provenance/skill-stack-doctor/native-caller-preflight-reference.patch",
+    "native_SDK_caller_config_correction": "Original resolveSettings plus q.accountInfo() confirms native helper source; exact current non-secret metadata, no key copied",
+    "model_visible_input_correction": "Read-only toolsets without listing receive explicit exact public filenames; successful model Read inputs and output bounds qualified separately from caller full-read preflight",
+    "closed_actual_Claude_review": "../personal-agent-skills-records/evidence/20261004-1450-original-Claude-terminal-strategy/original-Claude-terminal-strategy-task-andcaller-assessment.json",
+    "isolated_native_three_consumer_update_read_withdraw_refusal_restore_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1500-native-caller-recovery",
+    "candidate_full_bytes": 14793,
+    "old_full_bytes": 13843,
+    "full_prior_procedure_preserved": true,
+    "original_ID_consumers_andpolicy_unchanged": true,
+    "model_improvement_orfuture_reliability_claim": false,
+    "whole_goal_complete": false
   }
 }
