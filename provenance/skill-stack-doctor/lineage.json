@@ -22,9 +22,9 @@
     "source_patch": "provenance/skill-stack-doctor/full-host-adaptation.patch",
     "files": {
       "SKILL.md": {
-        "sha256": "3961f3f7958763763f1a30893eeda762f8c62e617dc7854fd22d2fddac251bf0",
+        "sha256": "215e626e9e32824a2382bee3db80262198e708d0791edcd3513a35d3b88762ed",
         "mode": "0644",
-        "bytes": 14793
+        "bytes": 15168
       }
     },
     "task_comparison": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/skill-improvement-completeness/task-comparison.json",
@@ -39,7 +39,8 @@
       "provenance/skill-stack-doctor/qwen-native-reference.patch",
       "provenance/skill-stack-doctor/hermes-native-reload-reference.patch",
       "provenance/skill-stack-doctor/Claude-native-context-reference.patch",
-      "provenance/skill-stack-doctor/native-caller-preflight-reference.patch"
+      "provenance/skill-stack-doctor/native-caller-preflight-reference.patch",
+      "provenance/skill-stack-doctor/hermes-desktop-refresh-reference.patch"
     ]
   },
   "prior_admission_evidence": {
@@ -106,9 +107,9 @@
     "level": "high",
     "basis": "Changes can alter future agent source/policy/tool selection; optional diagnostic benchmark/metric-pack/model paths have effects",
     "controls": "Exact current package and native owner, complete preimage/source/UI/references, same-model frozen task boundary, original same-ID update/rollback, no implicit installation/state/credential or foreground change",
-    "reviewed_entry_sha256": "3961f3f7958763763f1a30893eeda762f8c62e617dc7854fd22d2fddac251bf0",
-    "reviewed_at_utc": "2026-10-04T06:55:12.158221+00:00",
-    "scope": "Complete existing native source/task recipe plus measured configuration-root/helper/input-discovery/result-acceptance correction. No new runtime, credential value authorization, automatic trigger or running-session refresh."
+    "reviewed_entry_sha256": "215e626e9e32824a2382bee3db80262198e708d0791edcd3513a35d3b88762ed",
+    "reviewed_at_utc": "2026-10-05T22:27:43.436646+00:00",
+    "scope": "Existing complete source/task recipe with terminal/Desktop native refresh boundary correction. No new runtime, credential value authorization, live automatic integration or user-session refresh."
   },
   "historical_pre_complete_source_class": "locally maintained source-mapped host adaptation; original intellectual authorship unresolved",
   "historical_pre_complete_selection": {
@@ -400,5 +401,28 @@
     "original_ID_consumers_andpolicy_unchanged": true,
     "model_improvement_orfuture_reliability_claim": false,
     "whole_goal_complete": false
+  },
+  "historical_risk_before_desktop_refresh_2026_10_06": {
+    "level": "high",
+    "basis": "Changes can alter future agent source/policy/tool selection; optional diagnostic benchmark/metric-pack/model paths have effects",
+    "controls": "Exact current package and native owner, complete preimage/source/UI/references, same-model frozen task boundary, original same-ID update/rollback, no implicit installation/state/credential or foreground change",
+    "reviewed_entry_sha256": "3961f3f7958763763f1a30893eeda762f8c62e617dc7854fd22d2fddac251bf0",
+    "reviewed_at_utc": "2026-10-04T06:55:12.158221+00:00",
+    "scope": "Complete existing native source/task recipe plus measured configuration-root/helper/input-discovery/result-acceptance correction. No new runtime, credential value authorization, automatic trigger or running-session refresh."
+  },
+  "hermes_desktop_refresh_reference_2026_10_06": {
+    "observed_at_utc": "2026-10-05T22:27:43.436646+00:00",
+    "original_Hermes_source_HEAD": "75e983671a840a1adcf249ab524d3c7847105489",
+    "shipped_registry_witness": "sdk-bmQzJvUE.js",
+    "shipped_witness_sha256": "9f85ed456812b503591c67173beee41a1c97c175dc80c0e872e2f2c272bdbb0d",
+    "preserved_preimage": "provenance/skill-stack-doctor/before-desktop-refresh-20261006/SKILL.md",
+    "preimage_sha256": "3961f3f7958763763f1a30893eeda762f8c62e617dc7854fd22d2fddac251bf0",
+    "source_patch": "provenance/skill-stack-doctor/hermes-desktop-refresh-reference.patch",
+    "native_fixture_receipt": "provenance/skill-stack-doctor/hermes-desktop-refresh-20261006.json",
+    "fault": "Terminal /reload-skills was generalized to Desktop, whose native registry classifies it as unavailable advanced",
+    "correction": "Resolve exact supported Desktop surface; /help catalog refresh is a candidate, not accepted live same-connection behavior",
+    "native_fixture_acceptance": "Original same-ID complete Codex/Claude and Hermes reads, withdrawal refusal, restoration and old-byte rollback; no model, live settings, cache reset or user-session restart",
+    "live_promotion": "Pending original signed publication, same-ID Git update and actual native reads",
+    "running_Desktop_same_connection": "Unproved; source/fixture does not close it"
   }
 }

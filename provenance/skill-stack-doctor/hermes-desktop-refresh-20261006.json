@@ -1,0 +1,52 @@
+{
+  "kind": "original-native-skill-stack-doctor-desktop-refresh-repair",
+  "observed_at_utc": "2026-10-05T22:27:43.436646+00:00",
+  "source_HEAD_before": "bb152f3e0e21f29890ab47adea5789e743132ca1",
+  "source_patch": "provenance/skill-stack-doctor/hermes-desktop-refresh-reference.patch",
+  "complete_preimage": "provenance/skill-stack-doctor/before-desktop-refresh-20261006/SKILL.md",
+  "before_sha256": "3961f3f7958763763f1a30893eeda762f8c62e617dc7854fd22d2fddac251bf0",
+  "candidate_sha256": "215e626e9e32824a2382bee3db80262198e708d0791edcd3513a35d3b88762ed",
+  "complete_bytes": 15168,
+  "physical_library": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+  "original_ID": "f13af336-95bf-4127-8916-5085b9a4e086",
+  "explicit_consumers": [
+    "claude_code",
+    "codex",
+    "hermes"
+  ],
+  "evidence_root": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261006-hermes-desktop-refresh-recipe",
+  "fixture": {
+    "original_ID": "e36d5899-9a4e-4615-abd2-fd0a32bb7c23",
+    "Hermes": "accepted-doctor-original-Hermes-full-transaction.json",
+    "Codex_Claude": "accepted-native-Codex-Claude-readers-acceptance.json",
+    "same_process_lifecycle": true,
+    "full_prior_and_candidate_reads": true,
+    "withdrawal_refusal_restoration_old_byte_rollback": true,
+    "model_turns": 0,
+    "native_complete_config_comments_modes_preserved": true
+  },
+  "diagnosed_caller_failure": {
+    "failed_Codex_read": false,
+    "failed_Claude_discovery": false,
+    "failed_Claude_alias_read": true,
+    "cause": "Exact alias Read selector alone did not satisfy native external-directory gate; canonical additionalDirectory did not grant alias",
+    "correction": "Add only already-selected exact alias directory to fixture invocation additionalDirectories, leaving existing selectors and live policy unchanged",
+    "failure_evidence": "alias-diagnostic-failure-native-reader-full-diagnostics.json",
+    "after_correction": "Complete five-phase same-query native lifecycle passed"
+  },
+  "live_promotion": {
+    "state": "pending"
+  },
+  "publication": {
+    "state": "pending"
+  },
+  "housekeeping": {
+    "state": "pending exact owned fixture cleanup after evidence and live acceptance"
+  },
+  "limits": [
+    "Actual already-running Hermes Desktop same-connection refresh remains unproved.",
+    "No model-task benefit, all-Agent natural trigger or GUI claim.",
+    "No original publisher content shortened or formatted; only maintained host guidance corrected."
+  ],
+  "whole_goal_complete": false
+}
