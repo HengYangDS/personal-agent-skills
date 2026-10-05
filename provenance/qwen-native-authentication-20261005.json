@@ -1,0 +1,38 @@
+{
+  "kind": "original-Qwen-native-authentication-hold",
+  "observed_at_utc": "2026-10-05T13:16:32Z",
+  "original_installation_owner": "Homebrew qwen-code 0.24.7",
+  "original_executable": "/opt/homebrew/bin/qwen",
+  "actual_native_session_id": "1c53c950-2786-4d5c-9953-1cbe3b172d6c",
+  "entry": "Original one-shot CLI; native read-only plan mode; existing HOME/global Skill discovery. No model or auth override.",
+  "native_limits": {
+    "max_wall_time": "25s",
+    "max_session_turns": 2,
+    "max_tool_calls": 6,
+    "chat_recording": false,
+    "output_format": "stream-json"
+  },
+  "caller_deadline_seconds": 35,
+  "caller_timed_out": false,
+  "elapsed_seconds": 1.734,
+  "exit_code": 1,
+  "stdout_complete": "{\"type\":\"result\",\"subtype\":\"error_during_execution\",\"uuid\":\"6928b891-4262-4cb0-9ff4-c0a92bd75623\",\"session_id\":\"1c53c950-2786-4d5c-9953-1cbe3b172d6c\",\"is_error\":true,\"duration_ms\":0,\"duration_api_ms\":0,\"num_turns\":0,\"usage\":{\"input_tokens\":0,\"output_tokens\":0},\"permission_denials\":[],\"error\":{\"message\":\"No auth type is selected. Please configure an auth type (e.g. via settings or `--auth-type`) before running in non-interactive mode.\"}}\n",
+  "stderr_complete": "Warning: Loaded always-on context (QWEN.md context files + auto-memory) uses about 11,493 tokens, more than 10,000 tokens — the smaller of that and 15% of this model's 1,000,000 token context window. Consider trimming long always-loaded context or moving details into on-demand files.\n",
+  "acceptance": {
+    "actual_native_authentication_error_established": true,
+    "configured_model_task_executed": false,
+    "same_connection_Skill_content_refresh_proved": false,
+    "native_tools_full_read_proved": false,
+    "model_auth_settings_changed": false,
+    "credential_values_read_or_copied": false,
+    "interactive_login_started": false,
+    "owned_process_group_remaining_at_exit": false,
+    "retries": 0
+  },
+  "context_warning": "Original Qwen warned about 11493 always-on tokens; no source or rules were shortened. This is not the authentication failure.",
+  "owner": "Original Qwen Code authentication/configuration; explicit model and credential authority remain with their existing native owners.",
+  "next_action": "After an explicit supported authentication selection is made through the original owner, qualify one actual authorized ACP/CLI conversation and its original qwen/control/workspace/skills/refresh and qwen/status/workspace/skills update/withdraw/refusal/restoration journey. Do not invent a default or copy credentials.",
+  "review_by": "2026-10-06 Asia/Shanghai, at the next safe active checkpoint; no scheduler.",
+  "whole_goal_complete": false,
+  "housekeeping": "No caller workspace, session recording or background owned process retained."
+}
