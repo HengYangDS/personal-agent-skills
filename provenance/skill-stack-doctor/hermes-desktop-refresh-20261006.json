@@ -35,18 +35,38 @@
     "after_correction": "Complete five-phase same-query native lifecycle passed"
   },
   "live_promotion": {
-    "state": "pending"
+    "state": "accepted",
+    "signed_source_commit": "2f9130eaf8b7f53d4776677fbf6ccbdf865af4fe",
+    "original_same_ID_no_force_Git_update": true,
+    "complete_entry_bytes": 15168,
+    "complete_entry_sha256": "215e626e9e32824a2382bee3db80262198e708d0791edcd3513a35d3b88762ed",
+    "native_reader_receipts": [
+      "live-native-live-Codex-Claude-doctor-full-read.json",
+      "live-native-live-Hermes-doctor-full-read.json"
+    ],
+    "preservation_receipt": "live-native-update-preservation.json",
+    "scope": "Complete installed native Codex/Claude source reads and Hermes default-profile tool/Dashboard/slash reads; not running user-session refresh."
   },
   "publication": {
-    "state": "pending"
+    "state": "accepted",
+    "source_commit": "2f9130eaf8b7f53d4776677fbf6ccbdf865af4fe",
+    "source_remote_readback": "core-source-remote-readback.json",
+    "library_commit": "f77345ed85fbb5cb675ff1b08764a276c4fa562e",
+    "snapshot_tag": "sm-v-20261005-230548-f77345e",
+    "full_library_remote_readback": "recovery-forward-remote-acceptance-20261006.json"
   },
   "housekeeping": {
-    "state": "pending exact owned fixture cleanup after evidence and live acceptance"
+    "state": "accepted",
+    "exact_owned_fixture": "/private/tmp/skills-doctor-desktop-refresh-20261006-5zfy3lhm",
+    "cleanup_receipt": "exact-fixture-cleanup-acceptance.json",
+    "root_absent_on_delivery_verification": true,
+    "complete_preimages_and_failed_receipts_preserved": true
   },
   "limits": [
     "Actual already-running Hermes Desktop same-connection refresh remains unproved.",
     "No model-task benefit, all-Agent natural trigger or GUI claim.",
     "No original publisher content shortened or formatted; only maintained host guidance corrected."
   ],
-  "whole_goal_complete": false
+  "whole_goal_complete": false,
+  "delivery_verified_at_utc": "2026-10-05T23:38:05.305957+00:00"
 }
