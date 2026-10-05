@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "subject": "Original shipped OMP 18.6.1 default startup and new natural domain task",
+  "date": "2026-10-05",
+  "native_owner": {
+    "executable": "/opt/homebrew/Cellar/omp/18.6.1/bin/omp",
+    "version": "18.6.1",
+    "source_commit": "2a2c6dcbbb558c0f8145f67f28b3370984f2bf60",
+    "sha256": "b5ca5cd17b8cc09ece36845988fd401f7d1002e1ab5b95600e0f328924246d52"
+  },
+  "source_head_before": "82b30f47a08037edeb1d9157dc13914c1a8aae0d",
+  "admission_contract": {
+    "actual_HOME": "/Users/yheng",
+    "actual_cwd": "/Users/yheng/projects/personal-agent-skills",
+    "startup": "Original installed CLI; native get_state/get_available_commands/get_messages; zero inference; original discovered MCP remains in catalog.",
+    "task": "New bounded domain-glossary task, not a replay of a closed case. Preserve current provider/model. Process-only native read permission; explicit discovered MCP and effectful-tool denials; retries/fallback/compaction/advisor/cache warming off; no persistent session.",
+    "budget_seconds": 120,
+    "max_assistant_messages": 4,
+    "no_source_vendor_model_credential_or_user_session_edits": true
+  },
+  "evidence_root": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261005-1531-omp-shipped-default",
+  "complete_public_files": [
+    {
+      "name": "domain-modeling--ADR-FORMAT.md.preflight.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "name": "domain-modeling--ADR-FORMAT.md.preflight.stdout",
+      "bytes": 2733,
+      "sha256": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0",
+      "mode": "0o644"
+    },
+    {
+      "name": "domain-modeling--CONTEXT-FORMAT.md.preflight.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "name": "domain-modeling--CONTEXT-FORMAT.md.preflight.stdout",
+      "bytes": 2290,
+      "sha256": "17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13",
+      "mode": "0o644"
+    },
+    {
+      "name": "domain-modeling.preflight.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "name": "domain-modeling.preflight.stdout",
+      "bytes": 3331,
+      "sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+      "mode": "0o644"
+    },
+    {
+      "name": "full-system-prompt.txt",
+      "bytes": 47759,
+      "sha256": "59147885a47d75db55546988e8d7d8c58822abefb24baccb8c2ca7b81d1b9548",
+      "mode": "0o644"
+    },
+    {
+      "name": "native-qualification.json",
+      "bytes": 48106,
+      "sha256": "3fe647ae6871697fc8aa2c1ca0242a36e438cce97d10c25e3596b6b5a4b1a598",
+      "mode": "0o644"
+    },
+    {
+      "name": "native-stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "name": "native-stdout.jsonl",
+      "bytes": 99024,
+      "sha256": "5b0fdca78d53f7395387a04e52694fb6c020d454a135615798a3dc8b65ed4623",
+      "mode": "0o644"
+    },
+    {
+      "name": "original-approval.ts",
+      "bytes": 13519,
+      "sha256": "29e268c49d0d91809af26abc92bf42cd634c20757a80a862bab28cc498ec3db1",
+      "mode": "0o644"
+    },
+    {
+      "name": "original-mcp-loader.ts",
+      "bytes": 4662,
+      "sha256": "0631490545a9fad4b56ee5e51de87638f6c95acabb6f16051500634ded3175b0",
+      "mode": "0o644"
+    },
+    {
+      "name": "original-tool-settings.ts",
+      "bytes": 30633,
+      "sha256": "925ed8c8eebd4348ab6b4a320c04d925d0e042c4da89fb969ee958bd097feee4",
+      "mode": "0o644"
+    },
+    {
+      "name": "stdin-commands.json",
+      "bytes": 241,
+      "sha256": "72527c599ca2a14c57604bd74dcaebd5df680fc3b54726c900d0dc8952faa640",
+      "mode": "0o644"
+    },
+    {
+      "name": "task-full-read-preflight.json",
+      "bytes": 1273,
+      "sha256": "610e33ac8a0102b8d4658644c9c06ad7f5ba5aa15934a7c4c542af595798ceca",
+      "mode": "0o644"
+    },
+    {
+      "name": "task-native-result.json",
+      "bytes": 50125,
+      "sha256": "7baa13aa8a50416b435134c5b6fe2da712509a7ef24f25d532b31965da67c8e8",
+      "mode": "0o644"
+    },
+    {
+      "name": "task-native-stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "name": "task-native-stream.jsonl",
+      "bytes": 24794989,
+      "sha256": "172322cadc123d3560ea2a8c9b7e78a8039a9ed2b7c748fe8790793c72214cdb",
+      "mode": "0o644"
+    },
+    {
+      "name": "task-only-config.yml",
+      "bytes": 824,
+      "sha256": "08f2b9c3b91026e9ace283d34b96da8b2fd9262ee04a08943500bfde98bf0a73",
+      "mode": "0o644"
+    },
+    {
+      "name": "task-policy-preflight.jsonl",
+      "bytes": 81357,
+      "sha256": "9c292b414ff89fa3c6154796070728e38ee175634d0c1fa16cd904e5043abead",
+      "mode": "0o644"
+    },
+    {
+      "name": "task-policy-preflight.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "name": "task-prompt.txt",
+      "bytes": 1405,
+      "sha256": "9c4bdab68b00f42f21bb2cddd44e4bdee816d76b528e87ba496a3b6f56063862",
+      "mode": "0o644"
+    },
+    {
+      "name": "task-sent-commands.json",
+      "bytes": 2063,
+      "sha256": "4a457c801abb837df8d1d80fa10dd4c48de02b53b655e141a9c40273f0c61e53",
+      "mode": "0o644"
+    }
+  ],
+  "evidence_bytes": 25184334,
+  "startup": {
+    "observed_at_utc": "2026-10-05T07:30:44.847649+00:00",
+    "elapsed_seconds": 0.876,
+    "exit_code": 0,
+    "state_success": true,
+    "commands_success": true,
+    "full_shared_rule_loaded": true,
+    "full_hourly_rule_loaded": true,
+    "system_prompt_bytes": 47759,
+    "zero_messages": true,
+    "no_session_file": true,
+    "exact_current_model": {
+      "id": "qwen3.8:27b-mlx",
+      "name": "qwen3.8:27b-mlx",
+      "api": "openai-responses",
+      "provider": "ollama",
+      "baseUrl": "http://127.0.0.1:11434/v1",
+      "reasoning": false,
+      "input": [
+        "text"
+      ],
+      "imageInputDecoder": "stb",
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0
+      },
+      "contextWindow": 128000,
+      "maxTokens": 32768,
+      "identity": {
+        "class": "qwen",
+        "revision": "3.8.0"
+      },
+      "requiresGlyphTokenization": false,
+      "tokenizer": "qwen3",
+      "supportsAssistantPrefill": true,
+      "compat": {
+        "supportsDeveloperRole": false,
+        "supportsStrictMode": false,
+        "supportsReasoningEffort": true,
+        "supportsLongPromptCacheRetention": false,
+        "supportsPromptCacheBreakpoints": false,
+        "strictResponsesPairing": false,
+        "supportsImageDetailOriginal": true,
+        "supportsReasoningSummary": true,
+        "supportsAllTurnsReasoningContext": false,
+        "supportsConfigurationUpdate": false,
+        "supportsSteering": false,
+        "requiresReasoningOffJuiceInstruction": false,
+        "stripImageInput": false,
+        "reasoningEffortMap": {},
+        "supportsReasoningParams": true,
+        "supportsSamplingParams": true,
+        "supportsPenaltyAndStopParams": true,
+        "thinkingFormat": "openai",
+        "reasoningDisableMode": "none-effort",
+        "omitReasoningEffort": false,
+        "includeEncryptedReasoning": true,
+        "filterReasoningHistory": false,
+        "disableReasoningOnForcedToolChoice": false,
+        "disableReasoningOnToolChoice": false,
+        "disableReasoningWithTools": false,
+        "supportsToolChoice": true,
+        "supportsForcedToolChoice": true,
+        "supportsNamedToolChoice": true,
+        "reasoningContentField": "reasoning_content",
+        "requiresReasoningContentForToolCalls": false,
+        "requiresReasoningContentForAllAssistantTurns": false,
+        "allowsSyntheticReasoningContentForToolCalls": true,
+        "replayReasoningContent": false,
+        "qwenPreserveThinking": false,
+        "qwenTemplateReasoningEffort": false,
+        "requiresThinkingAsText": false,
+        "requiresMistralToolIds": false,
+        "requiresToolResultName": false,
+        "requiresAssistantAfterToolResult": false,
+        "requiresAssistantContentForToolCalls": false,
+        "isOpenRouterHost": false,
+        "isVercelGatewayHost": false,
+        "wireModelIdMode": "raw",
+        "alwaysSendMaxTokens": false,
+        "clampOutputToModelMax": true,
+        "supportsObfuscationOptOut": false,
+        "officialEndpoint": false,
+        "harmonyLeakMitigation": false,
+        "rejectRootObjectUnion": false,
+        "retryWithoutStrictOnGrammarError": false,
+        "stripDeepseekSpecialTokens": false,
+        "streamMarkupHealingPattern": "thinking",
+        "reasoningDeltasMayBeCumulative": false,
+        "emptyLengthFinishIsContextError": true,
+        "usesOpenAIToolCallIdLimit": false,
+        "streamFirstEventTimeoutMs": 0,
+        "streamIdleTimeoutMs": 300000
+      },
+      "supportsComputerUse": false
+    },
+    "public_sources_unchanged": true,
+    "native_private_metadata_unchanged": false,
+    "private_store_content_not_read_hashed_exported": true
+  },
+  "complete_preflight_reads": [
+    {
+      "uri": "skill://domain-modeling:raw",
+      "argv": [
+        "/opt/homebrew/bin/omp",
+        "read",
+        "skill://domain-modeling:raw"
+      ],
+      "pid": 85650,
+      "rc": 0,
+      "stderr": "",
+      "source_bytes": 3331,
+      "source_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+      "native_complete_bytes": true,
+      "native_complete_without_final_newline": true
+    },
+    {
+      "uri": "skill://domain-modeling/CONTEXT-FORMAT.md:raw",
+      "argv": [
+        "/opt/homebrew/bin/omp",
+        "read",
+        "skill://domain-modeling/CONTEXT-FORMAT.md:raw"
+      ],
+      "pid": 85651,
+      "rc": 0,
+      "stderr": "",
+      "source_bytes": 2290,
+      "source_sha256": "17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13",
+      "native_complete_bytes": true,
+      "native_complete_without_final_newline": true
+    },
+    {
+      "uri": "skill://domain-modeling/ADR-FORMAT.md:raw",
+      "argv": [
+        "/opt/homebrew/bin/omp",
+        "read",
+        "skill://domain-modeling/ADR-FORMAT.md:raw"
+      ],
+      "pid": 85652,
+      "rc": 0,
+      "stderr": "",
+      "source_bytes": 2733,
+      "source_sha256": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0",
+      "native_complete_bytes": true,
+      "native_complete_without_final_newline": true
+    }
+  ],
+  "new_task": {
+    "observed_at_utc": "2026-10-05T07:37:32.090115+00:00",
+    "native_argv": [
+      "/opt/homebrew/bin/omp",
+      "--mode",
+      "rpc",
+      "--no-session",
+      "--tools",
+      "read",
+      "--no-extensions",
+      "--no-lsp",
+      "--no-pty",
+      "--no-title",
+      "--no-ui",
+      "--config",
+      "/Users/yheng/projects/personal-agent-skills-records/evidence/20261005-1531-omp-shipped-default/task-only-config.yml",
+      "--cwd",
+      "/Users/yheng/projects/personal-agent-skills"
+    ],
+    "elapsed_seconds": 120.151,
+    "exit_code": 0,
+    "natural_complete_reads": [
+      {
+        "uri": "skill://domain-modeling",
+        "source_bytes": 3331,
+        "source_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+        "full_original_body_in_native_result": true,
+        "native_header_present": true,
+        "native_final_newline_removed": true,
+        "isError": false
+      },
+      {
+        "uri": "skill://domain-modeling/CONTEXT-FORMAT.md",
+        "source_bytes": 2290,
+        "source_sha256": "17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13",
+        "full_original_body_in_native_result": true,
+        "native_header_present": true,
+        "native_final_newline_removed": true,
+        "isError": false
+      }
+    ],
+    "terminal_prompt_result": {
+      "type": "prompt_result",
+      "id": "useful-domain-task",
+      "agentInvoked": true,
+      "status": "aborted",
+      "sessionSettled": true
+    },
+    "caller_stop_reason": "caller_120_second_deadline",
+    "assistant_message_ends": 3,
+    "last_blocks": [
+      "thinking"
+    ],
+    "correct_complete_final": false,
+    "failure": "Last assistant remained in reasoning and repeatedly considered synonyms/word count; caller deadline abort settled the session without a complete final.",
+    "aborted_native_usage_is_not_zero_compute": true,
+    "task_budget_closed": true,
+    "no_persisted_session_added": true,
+    "public_sources_unchanged": true
+  },
+  "cleanup": {
+    "native_startup_pid": 70224,
+    "native_task_pid": 87034,
+    "startup_owned_group_empty": true,
+    "task_owned_group_empty": true,
+    "public_evidence_is_durable_not_disposable": true,
+    "native_cache_database_state_preserved": true,
+    "no_new_host_installation_controller_or_service": true
+  },
+  "caller_diagnostics": [
+    "systemPrompt includes string array elements; preserve corrected complete prompt rather than truncated terminal output.",
+    "--no-tools disables builtins only; task uses exact native per-MCP denials. This is not an independent MCP-denial execution regression.",
+    "Resumed read-only inspection initially assumed a JSON list was an object and treated a directory link as a regular file; corrected type-aware inspection found zero current public-object mismatches. No native task was replayed."
+  ],
+  "limitations": [
+    "Useful completion on the current default model failed in this bounded new task.",
+    "Native normal CLI startup/rule assembly and natural full reads do not prove running-user adoption or actual hourly behavior.",
+    "MCP, configured private credential consumers, current Manager/Hermes GUI and Hermes/Qwen same-connection journeys remain distinct.",
+    "Private runtime metadata changed at startup; no claim all disk state was unchanged.",
+    "No model-wide superiority or reliability attribution from one case."
+  ],
+  "next_action": {
+    "owner": "Existing Skills task and authorized local-model MEMORY owner",
+    "action": "Close this budget and use its complete failure at the native caller/model owner; no unchanged replay, extra controller, model replacement or cache reset. Continue other genuinely available consumer repair.",
+    "review_date": "2026-10-05 16:16 Asia/Shanghai",
+    "whole_goal_complete": false
+  }
+}

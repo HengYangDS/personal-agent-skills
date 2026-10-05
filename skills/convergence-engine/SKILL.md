@@ -13,6 +13,11 @@ at a time through existing owners and the smallest effective change.
 The existing plan or task ledger owns progress. Retain remaining phases,
 current acceptance criterion, exact root/branch/HEAD, dirty paths, authority,
 protected resources, verified inputs, live handles, next action and evidence.
+Carry corrected premises and settled policy boundaries through resumption.
+Classify a refusal against that policy before treating it as a defect. An
+intentional isolation boundary selects an admitted native runner, not repeated
+host access, authentication or policy changes. Revisit the path only when its
+owning policy changes; tool availability alone does not reopen it.
 Reuse facts until their source changes. After interruption, resolve saved
 handles before replacing work; polling timeout is not termination. Classify
 the preceding interval as progress, verified wait or no progress. A status request
@@ -95,8 +100,11 @@ reason to keep extending the current one.
 Advance through focused tests, static checks, full gates, packaged/native
 execution, installed behavior and publication. Platform qualification executes
 the complete declared tool graph on realistic inputs; installation or a partial
-native suite is not that proof. Start a heavy gate only after every prerequisite
-handle is terminal and successful on the same inputs; issued is not passed.
+native suite is not that proof. Before a heavy gate, resolve each selected suite's
+required inputs, including installed-artifact tests, and pass their minimal
+invocation with the same bound environment. Every prerequisite handle must be
+terminal and successful on those inputs; a gate name does not narrow its
+verifier's language or product scope.
 Return higher-layer failures to their smallest reproducer.
 Retain source/artifact hashes, raw output, warnings and unproven limits.
 For shipped manifests or configuration, pair narrow regressions with the actual
@@ -152,6 +160,9 @@ Report changed behavior, narrowed cause, completed gate, retired residue or
 proved blocker; reading and narration alone are not progress.
 
 Before cleanup, enumerate ownership and active users, then verify exact absence
-and preserved resources. Check every requirement against source, tests, quality,
+and preserved resources. Required cleanup must gate the executor's terminal
+result, not only run in a post-job phase whose failure cannot fail the job.
+Reuse that same owner for failure-path cleanup and qualify actual native absence
+separately. Check every requirement against source, tests, quality,
 artifacts, installation, remote projections and residue. A clean tree, green CI,
 checked task or agent summary alone cannot prove the full goal complete.
