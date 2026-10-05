@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "subject": "Original Hermes RepoWise native consumer: closed strict-consent qualification and exact housekeeping",
+  "observed_at_utc": "2026-10-05T09:40:02.915536+00:00",
+  "source_head": "37967dce6977b9556514e99b19a686a0f4baec51",
+  "native_owners": {
+    "Hermes": "/Users/yheng/.hermes/hermes-agent",
+    "Hermes_source_head": "75e983671a840a1adcf249ab524d3c7847105489",
+    "Hermes_MCP_pin": "2.0.0",
+    "ToolHive": "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+    "retained_workload": "repowise-hermes-readonly",
+    "retained_endpoint": "http://127.0.0.1:21976/mcp"
+  },
+  "complete_public_records": [
+    {
+      "relative": "native-consumer-result.json",
+      "bytes": 12007,
+      "mode": "0o644",
+      "uid": 501,
+      "gid": 20,
+      "inode": 3212867059,
+      "mtime_ns": 1791192507532164232,
+      "classification": "complete public qualification evidence",
+      "sha256": "c44385c70ad6aa84ccbaf9f7f2b1c80f3e93f7509dc9d457b2fa0ba84f9c53c9",
+      "utf8_text": "{\n  \"consumer\": \"/opt/homebrew/Cellar/python@3.13/3.13.16/Frameworks/Python.framework/Versions/3.13/bin/python3.13\",\n  \"original_source_head\": \"75e983671a840a1adcf249ab524d3c7847105489\",\n  \"actual_home\": \"/Users/yheng\",\n  \"native_owned_profile\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-repowise-hermes-native/native-profile\",\n  \"model_calls\": 0,\n  \"live_config_changes\": false,\n  \"server_name\": \"repowise-hermes-readonly\",\n  \"selected_tools\": [\n    \"get_context\",\n    \"get_health\"\n  ],\n  \"trust\": \"untrusted\",\n  \"started_at_unix\": 1791192506.9820008,\n  \"phases\": [],\n  \"registered_native_names\": [\n    \"mcp__repowise_hermes_readonly__get_context\",\n    \"mcp__repowise_hermes_readonly__get_health\",\n    \"mcp__repowise_hermes_readonly__get_prompt\",\n    \"mcp__repowise_hermes_readonly__list_prompts\",\n    \"mcp__repowise_hermes_readonly__list_resources\",\n    \"mcp__repowise_hermes_readonly__read_resource\"\n  ],\n  \"expected_native_names\": [\n    \"mcp__repowise_hermes_readonly__get_context\",\n    \"mcp__repowise_hermes_readonly__get_health\"\n  ],\n  \"native_status\": [\n    {\n      \"name\": \"repowise-hermes-readonly\",\n      \"transport\": \"http\",\n      \"tools\": 6,\n      \"connected\": true,\n      \"disabled\": false,\n      \"status\": \"connected\"\n    }\n  ],\n  \"native_schemas\": {\n    \"mcp__repowise_hermes_readonly__get_context\": {\n      \"name\": \"mcp__repowise_hermes_readonly__get_context\",\n      \"description\": \"Triage card for files / modules / symbols \\u2014 relationships, not source bytes.\\n\\n    Returns title, summary, signatures with line numbers, hotspot bit, and\\n    decision_record titles. A symbol row without symbol_id is path::name.\\n    fix_history appears only on files with counted bug fixes (count, age,\\n    bug_magnet); hotspot is churn. Either one is a cue to\\n    call get_risk. episodes counts the dated records bound to a target \\u2014 what\\n    happened here and why \\u2014 and appears only when there is at least one;\\n    get_why serves the bodies. A symbol target is counted as its file, and a\\n    module aggregates everything beneath it.\\n    Batch targets in one call. No source bytes by default: pass\\n    include=[\\\"skeleton\\\"] for the whole file body-elided and line-verified in\\n    ONE call, or Read it. Do not call get_symbol per signature.\\n\\n    Default responses fit 24,000 serialized chars; nonempty ``include`` uses\\n    32,000. Reductions carry counts and ``_meta.omitted`` recovery refs;\\n    ``_meta.recovery_unavailable`` names a storage failure.\\n    Include-gated blocks are projections, not omissions.\\n\\n    Args:\\n        targets: file paths, module paths, or \\\"path::Symbol\\\" ids.\\n        include: opt-in blocks: full_doc | ownership | last_change | callers\\n            | callees | metrics | community | decisions | skeleton | health\\n            | doc_drift (documents naming this file) | symbols (all of a\\n            file's symbols; the default lists the top 15, classes and\\n            functions first).\\n            An unrecognised key is named in ignored_arguments.\\n        compact: default True; False adds structure+imports+docstrings.\\n        repo: usually omitted.\\n    \",\n      \"parameters\": {\n        \"properties\": {\n          \"compact\": {\n            \"default\": true,\n            \"title\": \"Compact\",\n            \"type\": \"boolean\"\n          },\n          \"include\": {\n            \"items\": {\n              \"type\": \"string\"\n            },\n            \"type\": \"array\",\n            \"nullable\": true,\n            \"title\": \"Include\",\n            \"default\": null\n          },\n          \"repo\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Repo\",\n            \"default\": null\n          },\n          \"targets\": {\n            \"items\": {\n              \"type\": \"string\"\n            },\n            \"title\": \"Targets\",\n            \"type\": \"array\"\n          }\n        },\n        \"required\": [\n          \"targets\"\n        ],\n        \"title\": \"get_contextArguments\",\n        \"type\": \"object\"\n      }\n    },\n    \"mcp__repowise_hermes_readonly__get_health\": {\n      \"name\": \"mcp__repowise_hermes_readonly__get_health\",\n      \"description\": \"Code-health scores and findings from stored analysis.\\n\\n    No ``targets``: a dashboard led by ``fix_first``, what to fix first;\\n    targets rank files and findings.\\n    Never recomputes health: commit, then run ``repowise update``.\\n    Every block and accepted value: docs/agent/MCP_TOOLS.md.\\n\\n    Args:\\n        targets: file paths or ``module:<name>``; misses land in ``unresolved``.\\n        include: ``biomarkers``|``refactoring``|``trend``|``coverage``|\\n            ``accuracy``|``signals``|``churn_complexity``|``doc_drift``|\\n            ``semantics``, or a dimension incl. ``advisory``; ``performance`` and\\n            ``refactoring`` add queues.\\n        only: keys to keep; identity, totals, recovery survive.\\n            ``biomarkers``/``accuracy``/``refactoring`` alias their block key;\\n            ``performance``/``defect``/``maintainability``/``advisory``\\n            do not: they filter rows into ``unknown_only_keys``.\\n        repo: usually omitted.\\n        limit: max rows per ranked list, ``0`` for none.\\n        cursor: zero-based offset into a ranked list.\\n        fix_id/finding_id/plan_id: stable ``id`` of an item, finding or plan.\\n        opportunity_id: ``perf...``/``refop...``: the unit, its steps or\\n            plan, evidence paged by ``only=[\\\"*_evidence\\\"]``.\\n        refactoring_view: ``diversified`` (default)|``canonical``|\\n            ``file_spread``; _type/_confidence/_effort/_scope filter.\\n        performance_view/_context/_boundary/_confidence/_actionability/_sort:\\n            queue filters.\\n        scope / counts: default ``all``/``everything``. ``production`` drops\\n            test files; ``code_shape`` drops git-derived score and findings.\\n\\n    \",\n      \"parameters\": {\n        \"properties\": {\n          \"counts\": {\n            \"default\": \"everything\",\n            \"title\": \"Counts\",\n            \"type\": \"string\"\n          },\n          \"cursor\": {\n            \"default\": 0,\n            \"title\": \"Cursor\",\n            \"type\": \"integer\"\n          },\n          \"finding_id\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Finding Id\",\n            \"default\": null\n          },\n          \"fix_id\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Fix Id\",\n            \"default\": null\n          },\n          \"include\": {\n            \"items\": {\n              \"type\": \"string\"\n            },\n            \"type\": \"array\",\n            \"nullable\": true,\n            \"title\": \"Include\",\n            \"default\": null\n          },\n          \"limit\": {\n            \"default\": 20,\n            \"title\": \"Limit\",\n            \"type\": \"integer\"\n          },\n          \"only\": {\n            \"items\": {\n              \"type\": \"string\"\n            },\n            \"type\": \"array\",\n            \"nullable\": true,\n            \"title\": \"Only\",\n            \"default\": null\n          },\n          \"opportunity_id\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Opportunity Id\",\n            \"default\": null\n          },\n          \"performance_actionability\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Performance Actionability\",\n            \"default\": null\n          },\n          \"performance_boundary\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Performance Boundary\",\n            \"default\": null\n          },\n          \"performance_confidence\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Performance Confidence\",\n            \"default\": null\n          },\n          \"performance_context\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Performance Context\",\n            \"default\": null\n          },\n          \"performance_sort\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Performance Sort\",\n            \"default\": null\n          },\n          \"performance_view\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Performance View\",\n            \"default\": null\n          },\n          \"plan_id\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Plan Id\",\n            \"default\": null\n          },\n          \"refactoring_confidence\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Refactoring Confidence\",\n            \"default\": null\n          },\n          \"refactoring_effort\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Refactoring Effort\",\n            \"default\": null\n          },\n          \"refactoring_scope\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Refactoring Scope\",\n            \"default\": null\n          },\n          \"refactoring_type\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Refactoring Type\",\n            \"default\": null\n          },\n          \"refactoring_view\": {\n            \"default\": \"diversified\",\n            \"title\": \"Refactoring View\",\n            \"type\": \"string\"\n          },\n          \"repo\": {\n            \"type\": \"string\",\n            \"nullable\": true,\n            \"title\": \"Repo\",\n            \"default\": null\n          },\n          \"scope\": {\n            \"default\": \"all\",\n            \"title\": \"Scope\",\n            \"type\": \"string\"\n          },\n          \"targets\": {\n            \"items\": {\n              \"type\": \"string\"\n            },\n            \"type\": \"array\",\n            \"nullable\": true,\n            \"title\": \"Targets\",\n            \"default\": null\n          }\n        },\n        \"title\": \"get_healthArguments\",\n        \"type\": \"object\",\n        \"required\": []\n      }\n    },\n    \"mcp__repowise_hermes_readonly__get_prompt\": {\n      \"name\": \"mcp__repowise_hermes_readonly__get_prompt\",\n      \"description\": \"Get a prompt by name from MCP server 'repowise-hermes-readonly'\",\n      \"parameters\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"name\": {\n            \"type\": \"string\",\n            \"description\": \"Name of the prompt to retrieve\"\n          },\n          \"arguments\": {\n            \"type\": \"object\",\n            \"description\": \"Optional arguments to pass to the prompt\",\n            \"properties\": {},\n            \"additionalProperties\": true\n          }\n        },\n        \"required\": [\n          \"name\"\n        ]\n      }\n    },\n    \"mcp__repowise_hermes_readonly__list_prompts\": {\n      \"name\": \"mcp__repowise_hermes_readonly__list_prompts\",\n      \"description\": \"List available prompts from MCP server 'repowise-hermes-readonly'\",\n      \"parameters\": {\n        \"type\": \"object\",\n        \"properties\": {}\n      }\n    },\n    \"mcp__repowise_hermes_readonly__list_resources\": {\n      \"name\": \"mcp__repowise_hermes_readonly__list_resources\",\n      \"description\": \"List available resources from MCP server 'repowise-hermes-readonly'\",\n      \"parameters\": {\n        \"type\": \"object\",\n        \"properties\": {}\n      }\n    },\n    \"mcp__repowise_hermes_readonly__read_resource\": {\n      \"name\": \"mcp__repowise_hermes_readonly__read_resource\",\n      \"description\": \"Read a resource by URI from MCP server 'repowise-hermes-readonly'\",\n      \"parameters\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"uri\": {\n            \"type\": \"string\",\n            \"description\": \"URI of the resource to read\"\n          }\n        },\n        \"required\": [\n          \"uri\"\n        ]\n      }\n    }\n  },\n  \"native_read_only_classification\": {\n    \"get_context\": false,\n    \"get_health\": false\n  },\n  \"outcome\": \"strict_native_approval_boundary_not_satisfied\",\n  \"no_approval_attempt_or_policy_weakening\": true,\n  \"owned_native_connection_shutdown\": true,\n  \"actual_home_unchanged\": true,\n  \"finished_at_unix\": 1791192507.531997\n}\n"
+    },
+    {
+      "relative": "native-wire-annotations.json",
+      "bytes": 15920,
+      "mode": "0o644",
+      "uid": 501,
+      "gid": 20,
+      "inode": 3212882745,
+      "mtime_ns": 1791192891243681669,
+      "classification": "complete public qualification evidence",
+      "sha256": "cf2fd91d83496855ff3a1be4fb7639393611d8da387263429468e6da713d0848",
+      "utf8_text": "{\n  \"consumer\": \"original Hermes pinned MCP SDK 2.0.0\",\n  \"endpoint\": \"http://127.0.0.1:21976/mcp\",\n  \"model_calls\": 0,\n  \"tool_calls\": 0,\n  \"live_config_changes\": false,\n  \"started_at_unix\": 1791192891.190363,\n  \"complete_initialize_result\": {\n    \"_meta\": null,\n    \"protocolVersion\": \"2025-11-25\",\n    \"capabilities\": {\n      \"experimental\": {},\n      \"logging\": null,\n      \"prompts\": {\n        \"listChanged\": false\n      },\n      \"resources\": {\n        \"subscribe\": false,\n        \"listChanged\": false\n      },\n      \"tools\": {\n        \"listChanged\": false\n      },\n      \"completions\": null,\n      \"extensions\": null,\n      \"tasks\": null\n    },\n    \"serverInfo\": {\n      \"name\": \"repowise\",\n      \"title\": null,\n      \"version\": \"1.30.0\",\n      \"description\": null,\n      \"websiteUrl\": null,\n      \"icons\": null\n    },\n    \"instructions\": \"repowise is a codebase documentation engine. Use these tools to query the wiki for architecture overviews, contextual docs on files/modules/symbols, modification and change-risk assessment, architectural decision rationale, semantic search, dead code, and code health. In workspace mode, get_architecture and get_blast_radius are also available. If the tools report that the repo has no index, tell the user to run 'repowise init --yes' in the repo root; it needs no API key. Suggest it, do not run it yourself.\"\n  },\n  \"complete_tools_list\": {\n    \"_meta\": null,\n    \"ttlMs\": 0,\n    \"cacheScope\": \"private\",\n    \"nextCursor\": null,\n    \"tools\": [\n      {\n        \"name\": \"get_context\",\n        \"title\": null,\n        \"description\": \"Triage card for files / modules / symbols \\u2014 relationships, not source bytes.\\n\\n    Returns title, summary, signatures with line numbers, hotspot bit, and\\n    decision_record titles. A symbol row without symbol_id is path::name.\\n    fix_history appears only on files with counted bug fixes (count, age,\\n    bug_magnet); hotspot is churn. Either one is a cue to\\n    call get_risk. episodes counts the dated records bound to a target \\u2014 what\\n    happened here and why \\u2014 and appears only when there is at least one;\\n    get_why serves the bodies. A symbol target is counted as its file, and a\\n    module aggregates everything beneath it.\\n    Batch targets in one call. No source bytes by default: pass\\n    include=[\\\"skeleton\\\"] for the whole file body-elided and line-verified in\\n    ONE call, or Read it. Do not call get_symbol per signature.\\n\\n    Default responses fit 24,000 serialized chars; nonempty ``include`` uses\\n    32,000. Reductions carry counts and ``_meta.omitted`` recovery refs;\\n    ``_meta.recovery_unavailable`` names a storage failure.\\n    Include-gated blocks are projections, not omissions.\\n\\n    Args:\\n        targets: file paths, module paths, or \\\"path::Symbol\\\" ids.\\n        include: opt-in blocks: full_doc | ownership | last_change | callers\\n            | callees | metrics | community | decisions | skeleton | health\\n            | doc_drift (documents naming this file) | symbols (all of a\\n            file's symbols; the default lists the top 15, classes and\\n            functions first).\\n            An unrecognised key is named in ignored_arguments.\\n        compact: default True; False adds structure+imports+docstrings.\\n        repo: usually omitted.\\n    \",\n        \"inputSchema\": {\n          \"properties\": {\n            \"compact\": {\n              \"default\": true,\n              \"title\": \"Compact\",\n              \"type\": \"boolean\"\n            },\n            \"include\": {\n              \"anyOf\": [\n                {\n                  \"items\": {\n                    \"type\": \"string\"\n                  },\n                  \"type\": \"array\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Include\"\n            },\n            \"repo\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Repo\"\n            },\n            \"targets\": {\n              \"items\": {\n                \"type\": \"string\"\n              },\n              \"title\": \"Targets\",\n              \"type\": \"array\"\n            }\n          },\n          \"required\": [\n            \"targets\"\n          ],\n          \"title\": \"get_contextArguments\",\n          \"type\": \"object\"\n        },\n        \"execution\": null,\n        \"outputSchema\": {\n          \"properties\": {\n            \"result\": {\n              \"additionalProperties\": true,\n              \"title\": \"Result\",\n              \"type\": \"object\"\n            }\n          },\n          \"required\": [\n            \"result\"\n          ],\n          \"title\": \"get_contextOutput\",\n          \"type\": \"object\"\n        },\n        \"icons\": null,\n        \"annotations\": null,\n        \"_meta\": null\n      },\n      {\n        \"name\": \"get_dependency_path\",\n        \"title\": null,\n        \"description\": \"Find how two files/modules are connected in the dependency graph.\\n\\n    When no direct path exists, returns visual context: nearest common\\n    ancestors, shared neighbors, community analysis, and bridge suggestions\\n    to help debug architectural silos.\\n\\n    Args:\\n        source: Source file or module path.\\n        target: Target file or module path.\\n        repo: Repository path, name, or ID.\\n    \",\n        \"inputSchema\": {\n          \"properties\": {\n            \"repo\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Repo\"\n            },\n            \"source\": {\n              \"title\": \"Source\",\n              \"type\": \"string\"\n            },\n            \"target\": {\n              \"title\": \"Target\",\n              \"type\": \"string\"\n            }\n          },\n          \"required\": [\n            \"source\",\n            \"target\"\n          ],\n          \"title\": \"get_dependency_pathArguments\",\n          \"type\": \"object\"\n        },\n        \"execution\": null,\n        \"outputSchema\": {\n          \"properties\": {\n            \"result\": {\n              \"additionalProperties\": true,\n              \"title\": \"Result\",\n              \"type\": \"object\"\n            }\n          },\n          \"required\": [\n            \"result\"\n          ],\n          \"title\": \"get_dependency_pathOutput\",\n          \"type\": \"object\"\n        },\n        \"icons\": null,\n        \"annotations\": null,\n        \"_meta\": null\n      },\n      {\n        \"name\": \"get_health\",\n        \"title\": null,\n        \"description\": \"Code-health scores and findings from stored analysis.\\n\\n    No ``targets``: a dashboard led by ``fix_first``, what to fix first;\\n    targets rank files and findings.\\n    Never recomputes health: commit, then run ``repowise update``.\\n    Every block and accepted value: docs/agent/MCP_TOOLS.md.\\n\\n    Args:\\n        targets: file paths or ``module:<name>``; misses land in ``unresolved``.\\n        include: ``biomarkers``|``refactoring``|``trend``|``coverage``|\\n            ``accuracy``|``signals``|``churn_complexity``|``doc_drift``|\\n            ``semantics``, or a dimension incl. ``advisory``; ``performance`` and\\n            ``refactoring`` add queues.\\n        only: keys to keep; identity, totals, recovery survive.\\n            ``biomarkers``/``accuracy``/``refactoring`` alias their block key;\\n            ``performance``/``defect``/``maintainability``/``advisory``\\n            do not: they filter rows into ``unknown_only_keys``.\\n        repo: usually omitted.\\n        limit: max rows per ranked list, ``0`` for none.\\n        cursor: zero-based offset into a ranked list.\\n        fix_id/finding_id/plan_id: stable ``id`` of an item, finding or plan.\\n        opportunity_id: ``perf...``/``refop...``: the unit, its steps or\\n            plan, evidence paged by ``only=[\\\"*_evidence\\\"]``.\\n        refactoring_view: ``diversified`` (default)|``canonical``|\\n            ``file_spread``; _type/_confidence/_effort/_scope filter.\\n        performance_view/_context/_boundary/_confidence/_actionability/_sort:\\n            queue filters.\\n        scope / counts: default ``all``/``everything``. ``production`` drops\\n            test files; ``code_shape`` drops git-derived score and findings.\\n\\n    \",\n        \"inputSchema\": {\n          \"properties\": {\n            \"counts\": {\n              \"default\": \"everything\",\n              \"title\": \"Counts\",\n              \"type\": \"string\"\n            },\n            \"cursor\": {\n              \"default\": 0,\n              \"title\": \"Cursor\",\n              \"type\": \"integer\"\n            },\n            \"finding_id\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Finding Id\"\n            },\n            \"fix_id\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Fix Id\"\n            },\n            \"include\": {\n              \"anyOf\": [\n                {\n                  \"items\": {\n                    \"type\": \"string\"\n                  },\n                  \"type\": \"array\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Include\"\n            },\n            \"limit\": {\n              \"default\": 20,\n              \"title\": \"Limit\",\n              \"type\": \"integer\"\n            },\n            \"only\": {\n              \"anyOf\": [\n                {\n                  \"items\": {\n                    \"type\": \"string\"\n                  },\n                  \"type\": \"array\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Only\"\n            },\n            \"opportunity_id\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Opportunity Id\"\n            },\n            \"performance_actionability\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Performance Actionability\"\n            },\n            \"performance_boundary\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Performance Boundary\"\n            },\n            \"performance_confidence\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Performance Confidence\"\n            },\n            \"performance_context\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Performance Context\"\n            },\n            \"performance_sort\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Performance Sort\"\n            },\n            \"performance_view\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Performance View\"\n            },\n            \"plan_id\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Plan Id\"\n            },\n            \"refactoring_confidence\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Refactoring Confidence\"\n            },\n            \"refactoring_effort\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Refactoring Effort\"\n            },\n            \"refactoring_scope\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Refactoring Scope\"\n            },\n            \"refactoring_type\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Refactoring Type\"\n            },\n            \"refactoring_view\": {\n              \"default\": \"diversified\",\n              \"title\": \"Refactoring View\",\n              \"type\": \"string\"\n            },\n            \"repo\": {\n              \"anyOf\": [\n                {\n                  \"type\": \"string\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Repo\"\n            },\n            \"scope\": {\n              \"default\": \"all\",\n              \"title\": \"Scope\",\n              \"type\": \"string\"\n            },\n            \"targets\": {\n              \"anyOf\": [\n                {\n                  \"items\": {\n                    \"type\": \"string\"\n                  },\n                  \"type\": \"array\"\n                },\n                {\n                  \"type\": \"null\"\n                }\n              ],\n              \"default\": null,\n              \"title\": \"Targets\"\n            }\n          },\n          \"title\": \"get_healthArguments\",\n          \"type\": \"object\"\n        },\n        \"execution\": null,\n        \"outputSchema\": {\n          \"properties\": {\n            \"result\": {\n              \"additionalProperties\": true,\n              \"title\": \"Result\",\n              \"type\": \"object\"\n            }\n          },\n          \"required\": [\n            \"result\"\n          ],\n          \"title\": \"get_healthOutput\",\n          \"type\": \"object\"\n        },\n        \"icons\": null,\n        \"annotations\": null,\n        \"_meta\": null\n      }\n    ],\n    \"resultType\": \"complete\"\n  },\n  \"selected_native_sdk_annotations\": {\n    \"get_context\": {\n      \"complete_wire_annotations\": null,\n      \"snake_case_read_only_hint\": null,\n      \"camel_case_read_only_hint\": null\n    },\n    \"get_health\": {\n      \"complete_wire_annotations\": null,\n      \"snake_case_read_only_hint\": null,\n      \"camel_case_read_only_hint\": null\n    }\n  },\n  \"exact_sdk_connection_closed\": true,\n  \"outcome\": \"original_wire_metadata_captured\",\n  \"finished_at_unix\": 1791192891.243294\n}\n"
+    },
+    {
+      "relative": "native_consumer_probe.py",
+      "bytes": 5129,
+      "mode": "0o644",
+      "uid": 501,
+      "gid": 20,
+      "inode": 3212867037,
+      "mtime_ns": 1791192506744221406,
+      "classification": "complete public qualification evidence",
+      "sha256": "33a2ac583c9dae5f68cb68b174a0fbb483a48eb635a0777a4164a2cb1d4e0883",
+      "utf8_text": "\"\"\"Bounded original Hermes consumer qualification; no persistent deployment.\"\"\"\n\nimport json\nimport os\nimport sys\nimport time\nfrom pathlib import Path\n\nsys.dont_write_bytecode = True\nROOT = Path(__file__).resolve().parent\nHOME = Path.home()\nPROFILE = ROOT / \"native-profile\"\nPROFILE.mkdir(mode=0o700)\n\nfrom hermes_constants import reset_hermes_home_override, set_hermes_home_override\n\ntoken = set_hermes_home_override(PROFILE)\nrecord = {\n    \"consumer\": str(Path(sys.executable).resolve()),\n    \"original_source_head\": \"75e983671a840a1adcf249ab524d3c7847105489\",\n    \"actual_home\": str(HOME),\n    \"native_owned_profile\": str(PROFILE),\n    \"model_calls\": 0,\n    \"live_config_changes\": False,\n    \"server_name\": \"repowise-hermes-readonly\",\n    \"selected_tools\": [\"get_context\", \"get_health\"],\n    \"trust\": \"untrusted\",\n    \"started_at_unix\": time.time(),\n    \"phases\": [],\n}\nname = record[\"server_name\"]\ntry:\n    from hermes_cli.config import atomic_config_write\n    from tools import mcp_tool\n    from tools.mcp_tool_discovery import get_mcp_status, register_mcp_servers\n    from tools.mcp_tool_handlers import _tool_is_read_only\n    from tools.mcp_tool_lifecycle import shutdown_mcp_servers\n    from tools.mcp_tool_schema import mcp_prefixed_tool_name\n    from tools.registry import registry\n\n    config = {\n        \"url\": \"http://127.0.0.1:21976/mcp\",\n        \"connect_timeout\": 8,\n        \"tool_timeout\": 10,\n        \"trust\": \"untrusted\",\n        \"tools\": {\"include\": record[\"selected_tools\"]},\n        \"sampling\": {\"enabled\": False},\n        \"elicitation\": {\"enabled\": False},\n    }\n    atomic_config_write(PROFILE / \"config.yaml\", {\"mcp_servers\": {name: config}})\n    selected = register_mcp_servers({name: config})\n    expected = [mcp_prefixed_tool_name(name, tool) for tool in record[\"selected_tools\"]]\n    record[\"registered_native_names\"] = selected\n    record[\"expected_native_names\"] = expected\n    record[\"native_status\"] = get_mcp_status({name: config})\n    record[\"native_schemas\"] = {tool: registry.get_schema(tool) for tool in selected}\n    hints = {tool: _tool_is_read_only(name, tool) for tool in record[\"selected_tools\"]}\n    record[\"native_read_only_classification\"] = hints\n    if not all(hints.values()):\n        record[\"outcome\"] = \"strict_native_approval_boundary_not_satisfied\"\n        record[\"no_approval_attempt_or_policy_weakening\"] = True\n    else:\n        assert set(selected) == set(expected), selected\n        context = mcp_prefixed_tool_name(name, \"get_context\")\n        args = {\n            \"targets\": [\"tools/skills_tool.py\", \"hermes_cli/config.py\"],\n            \"include\": [\"callers\", \"callees\"],\n            \"compact\": True,\n        }\n        for phase in (\"initial\", \"restored\"):\n            if phase == \"restored\":\n                selected = register_mcp_servers({name: config})\n                assert set(selected) == set(expected)\n            raw = registry.dispatch(context, args)\n            result = json.loads(raw) if isinstance(raw, str) else raw\n            record[\"phases\"].append({\"phase\": phase, \"complete_native_result\": result})\n            assert \"error\" not in result, result\n            structured = json.loads(result[\"result\"])\n            symbols = structured[\"targets\"][\"tools/skills_tool.py\"][\"docs\"][\"symbols\"]\n            observed = {symbol[\"name\"]: symbol[\"line\"] for symbol in symbols}\n            assert observed[\"skill_view\"] == 573\n            assert observed[\"skills_list\"] == 234\n            assert observed[\"_find_all_skills\"] == 184\n            if phase == \"initial\":\n                refused = registry.dispatch(mcp_prefixed_tool_name(name, \"get_answer\"), {})\n                refusal = json.loads(refused) if isinstance(refused, str) else refused\n                assert \"error\" in refusal\n                record[\"unselected_tool_refusal\"] = refusal\n                shutdown_mcp_servers(names={name}, timeout=10)\n                refused = registry.dispatch(context, args)\n                refusal = json.loads(refused) if isinstance(refused, str) else refused\n                assert \"error\" in refusal\n                record[\"same_process_withdrawal_refusal\"] = refusal\n        record[\"outcome\"] = \"native_use_filter_withdraw_refuse_restore_passed\"\nexcept Exception as exc:\n    record[\"outcome\"] = \"failed\"\n    record[\"failure\"] = {\"type\": type(exc).__name__, \"message\": str(exc)}\nfinally:\n    try:\n        from tools.mcp_tool_lifecycle import shutdown_mcp_servers\n\n        shutdown_mcp_servers(names={name}, timeout=10)\n        record[\"owned_native_connection_shutdown\"] = True\n    except Exception as exc:\n        record[\"cleanup_failure\"] = {\"type\": type(exc).__name__, \"message\": str(exc)}\n    reset_hermes_home_override(token)\n    record[\"actual_home_unchanged\"] = Path.home() == HOME\n    record[\"finished_at_unix\"] = time.time()\n    (ROOT / \"native-consumer-result.json\").write_text(json.dumps(record, indent=2) + \"\\n\")\n    print(json.dumps({key: record.get(key) for key in (\n        \"outcome\", \"registered_native_names\", \"native_read_only_classification\",\n        \"failure\", \"owned_native_connection_shutdown\", \"actual_home_unchanged\",\n    )}, indent=2))\n"
+    }
+  ],
+  "diagnosis": {
+    "native_registration": "strict_native_approval_boundary_not_satisfied",
+    "actual_wire_read_only_annotations": {
+      "get_context": null,
+      "get_health": null
+    },
+    "root_cause": "Original RepoWise tool schemas omit annotations; original Hermes correctly fails closed under untrusted policy. SDK attribute naming is not the cause of this trial.",
+    "utility_filter_correction": {
+      "tools": {
+        "include": [
+          "get_context",
+          "get_health"
+        ],
+        "resources": false,
+        "prompts": false
+      }
+    },
+    "supported_native_consent": "Original request_elicitation_consent routes per-call consent to the active CLI/TUI or registered gateway/API-run callback. No prompt was attempted, no approval manufactured and no policy weakened.",
+    "source_references": [
+      "tools/mcp_tool_registration.py:_annotation_read_only_hint",
+      "tools/mcp_tool_registration.py:_select_utility_schemas",
+      "tools/mcp_tool_handlers.py:_trust_gate_check",
+      "tools/approval_prompt.py:request_elicitation_consent"
+    ]
+  },
+  "acceptance": {
+    "original_metadata_connection": true,
+    "strict_Hermes_useful_tool_call": false,
+    "Hermes_persistent_deployment": false,
+    "native_connection_shutdown": true,
+    "model_calls": 0,
+    "whole_goal_complete": false
+  },
+  "cleanup_preflight": {
+    "source_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261005-repowise-hermes-native",
+    "target_parent": "/Users/yheng/projects/personal-agent-skills/provenance",
+    "target": "/Users/yheng/projects/personal-agent-skills/provenance/repowise-hermes-native-20261005.json",
+    "leaf_manifest": [
+      {
+        "relative": "native-consumer-result.json",
+        "bytes": 12007,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867059,
+        "mtime_ns": 1791192507532164232,
+        "classification": "complete public qualification evidence",
+        "sha256": "c44385c70ad6aa84ccbaf9f7f2b1c80f3e93f7509dc9d457b2fa0ba84f9c53c9"
+      },
+      {
+        "relative": "native-wire-annotations.json",
+        "bytes": 15920,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212882745,
+        "mtime_ns": 1791192891243681669,
+        "classification": "complete public qualification evidence",
+        "sha256": "cf2fd91d83496855ff3a1be4fb7639393611d8da387263429468e6da713d0848"
+      },
+      {
+        "relative": "native_consumer_probe.py",
+        "bytes": 5129,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867037,
+        "mtime_ns": 1791192506744221406,
+        "classification": "complete public qualification evidence",
+        "sha256": "33a2ac583c9dae5f68cb68b174a0fbb483a48eb635a0777a4164a2cb1d4e0883"
+      },
+      {
+        "relative": "native-profile/config.yaml",
+        "bytes": 284,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867050,
+        "mtime_ns": 1791192507074814186,
+        "classification": "owned generated native profile state; metadata only"
+      },
+      {
+        "relative": "native-profile/SOUL.md",
+        "bytes": 667,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867049,
+        "mtime_ns": 1791192507028799722,
+        "classification": "owned generated native profile state; metadata only"
+      },
+      {
+        "relative": "native-profile/cache/mcp_schema_cache.json",
+        "bytes": 13644,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867058,
+        "mtime_ns": 1791192507531536688,
+        "classification": "owned generated native profile state; metadata only"
+      },
+      {
+        "relative": "native-profile/backups/config/config.yaml.good.20261005-172827",
+        "bytes": 284,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867056,
+        "mtime_ns": 1791192507074814186,
+        "classification": "owned generated native profile state; metadata only"
+      }
+    ],
+    "directory_manifest": [
+      {
+        "relative": "native-profile",
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867038
+      },
+      {
+        "relative": "native-profile/pairing",
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867044
+      },
+      {
+        "relative": "native-profile/cache",
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867057
+      },
+      {
+        "relative": "native-profile/image_cache",
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867046
+      },
+      {
+        "relative": "native-profile/sessions",
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867040
+      },
+      {
+        "relative": "native-profile/logs",
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867041
+      },
+      {
+        "relative": "native-profile/hooks",
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867045
+      },
+      {
+        "relative": "native-profile/skills",
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867048
+      },
+      {
+        "relative": "native-profile/backups",
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867054
+      },
+      {
+        "relative": "native-profile/memories",
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867043
+      },
+      {
+        "relative": "native-profile/audio_cache",
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867047
+      },
+      {
+        "relative": "native-profile/cron",
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867039
+      },
+      {
+        "relative": "native-profile/logs/curator",
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867042
+      },
+      {
+        "relative": "native-profile/backups/config",
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3212867055
+      }
+    ],
+    "native_holder_stdout_complete": "",
+    "native_holder_stderr_complete": "",
+    "native_holder_exit_code": 1,
+    "generated_profile_content_exported_or_hashed": false
+  },
+  "protected_native_configuration_metadata": {
+    "/Users/yheng/.codex/config.toml": {
+      "bytes": 15630,
+      "mode": "0o600",
+      "uid": 501,
+      "gid": 20,
+      "inode": 3212827077,
+      "mtime_ns": 1791190884295340474
+    },
+    "/Users/yheng/.hermes/config.yaml": {
+      "bytes": 16664,
+      "mode": "0o600",
+      "uid": 501,
+      "gid": 20,
+      "inode": 3209101123,
+      "mtime_ns": 1791152822524828406
+    }
+  },
+  "protected_public_index": {
+    "path": "/Users/yheng/.hermes/hermes-agent/.repowise/wiki.db",
+    "bytes": 702193664,
+    "mode": "0o644",
+    "uid": 501,
+    "gid": 20,
+    "inode": 3208260068,
+    "sha256": "0e4f618e2a982cfd7bab9446dc8c5a65208c62452d1b85e14ab552f1bee6834b"
+  },
+  "current_GUI_limit": {
+    "operation": "cua.getApp(com.agentskills.desktop)",
+    "observed_result": "The Mac is locked and automatic unlock could not unlock it.",
+    "attempts": 1,
+    "no_unlock_bypass_or_foreground_action": true,
+    "current_GUI_acceptance": false
+  },
+  "next_action": {
+    "owner": "Existing Skills/MCP task and original consumer owners",
+    "action": "Keep the qualified Codex RepoWise deployment. Do not replay the closed Hermes trial unchanged; qualify the original consent surface or an upstream annotated release when available. Resume native GUI acceptance only after the user has unlocked the existing desktop. Advance independent remaining native consumer delivery.",
+    "review_date": "2026-10-05 18:00 Asia/Shanghai"
+  },
+  "housekeeping": {
+    "public_files_retained": 3,
+    "public_bytes_retained": 33056,
+    "leaf_files_removed": 7,
+    "directories_removed_including_root": 15,
+    "exact_root_absent": true,
+    "original_parent_preserved": true,
+    "native_configurations_bytes_modes_owners_inodes_unchanged": true,
+    "public_index_complete_signature_equal": true,
+    "retained_workload_native_status_complete": "{\n  \"name\": \"repowise-hermes-readonly\",\n  \"status\": \"running\",\n  \"package\": \"sha256:9139376867f49e09c5b0cb109d91fea93fb65c98db2fef99a09e1dc9c2fd6b9f\",\n  \"url\": \"http://127.0.0.1:21976/mcp\",\n  \"port\": 21976,\n  \"transport\": \"stdio\",\n  \"proxy_mode\": \"streamable-http\",\n  \"group\": \"default\",\n  \"uptime\": \"43m\"\n}\n",
+    "retained_workload_native_stderr_complete": "",
+    "generated_private_profile_metadata_only": true,
+    "completed_at_utc": "2026-10-05T09:40:03.297843+00:00"
+  }
+}
