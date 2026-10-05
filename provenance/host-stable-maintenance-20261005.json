@@ -433,14 +433,14 @@
   },
   "source_dependency_advisory_comparison": {
     "chunk_id": "e6e83d",
-    "wall_time_seconds": 0.000011042,
+    "wall_time_seconds": 1.1042e-05,
     "exit_code": 0,
     "original_token_count": 666,
     "output": "{\"at_utc\": \"2026-10-04T22:48:29Z\", \"upstream_lock_comparison\": {\"0.20.0\": {\"source\": \"https://raw.githubusercontent.com/dandavison/delta/0.20.0/Cargo.lock\", \"bytes\": 65630, \"sha256\": \"dabebad1745db16d661ba9664c4f8ab1b360efe7ecad836053f5bf1943a09048\", \"registry_packages\": 276, \"findings\": [{\"name\": \"ansi_term\", \"version\": \"0.12.1\", \"ids\": [\"RUSTSEC-2021-0139\"]}, {\"name\": \"anyhow\", \"version\": \"1.0.102\", \"ids\": [\"RUSTSEC-2026-0190\"]}, {\"name\": \"bincode\", \"version\": \"1.3.3\", \"ids\": [\"RUSTSEC-2025-0141\"]}, {\"name\": \"git2\", \"version\": \"0.20.0\", \"ids\": [\"GHSA-j39j-6gw9-jw6h\", \"RUSTSEC-2026-0008\", \"RUSTSEC-2026-0183\", \"RUSTSEC-2026-0184\"]}, {\"name\": \"idna\", \"version\": \"0.5.0\", \"ids\": [\"GHSA-h97m-ww89-6jmq\", \"RUSTSEC-2024-0421\"]}, {\"name\": \"quick-xml\", \"version\": \"0.32.0\", \"ids\": [\"RUSTSEC-2026-0194\", \"RUSTSEC-2026-0195\"]}, {\"name\": \"rand\", \"version\": \"0.8.5\", \"ids\": [\"GHSA-cq8v-f236-94qc\", \"RUSTSEC-2026-0097\"]}, {\"name\": \"serde_with\", \"version\": \"3.17.0\", \"ids\": [\"GHSA-7gcf-g7xr-8hxj\"]}, {\"name\": \"time\", \"version\": \"0.3.36\", \"ids\": [\"GHSA-r6v5-fh4h-64xc\", \"RUSTSEC-2026-0009\"]}, {\"name\": \"yaml-rust\", \"version\": \"0.4.5\", \"ids\": [\"RUSTSEC-2024-0320\"]}]}, \"0.20.1\": {\"source\": \"https://raw.githubusercontent.com/dandavison/delta/0.20.1/Cargo.lock\", \"bytes\": 65630, \"sha256\": \"24038dc17543cbdefc9cbe58fd0e95d33e851d5c6ce0e900cc963b7fc0494076\", \"registry_packages\": 276, \"findings\": [{\"name\": \"ansi_term\", \"version\": \"0.12.1\", \"ids\": [\"RUSTSEC-2021-0139\"]}, {\"name\": \"anyhow\", \"version\": \"1.0.102\", \"ids\": [\"RUSTSEC-2026-0190\"]}, {\"name\": \"bincode\", \"version\": \"1.3.3\", \"ids\": [\"RUSTSEC-2025-0141\"]}, {\"name\": \"git2\", \"version\": \"0.20.0\", \"ids\": [\"GHSA-j39j-6gw9-jw6h\", \"RUSTSEC-2026-0008\", \"RUSTSEC-2026-0183\", \"RUSTSEC-2026-0184\"]}, {\"name\": \"idna\", \"version\": \"0.5.0\", \"ids\": [\"GHSA-h97m-ww89-6jmq\", \"RUSTSEC-2024-0421\"]}, {\"name\": \"quick-xml\", \"version\": \"0.32.0\", \"ids\": [\"RUSTSEC-2026-0194\", \"RUSTSEC-2026-0195\"]}, {\"name\": \"rand\", \"version\": \"0.8.5\", \"ids\": [\"GHSA-cq8v-f236-94qc\", \"RUSTSEC-2026-0097\"]}, {\"name\": \"serde_with\", \"version\": \"3.17.0\", \"ids\": [\"GHSA-7gcf-g7xr-8hxj\"]}, {\"name\": \"time\", \"version\": \"0.3.36\", \"ids\": [\"GHSA-r6v5-fh4h-64xc\", \"RUSTSEC-2026-0009\"]}, {\"name\": \"yaml-rust\", \"version\": \"0.4.5\", \"ids\": [\"RUSTSEC-2024-0320\"]}]}}, \"dependency_sets_equal\": true, \"dependency_additions\": [], \"dependency_removals\": [], \"new_advisory_pairs\": [], \"retained_advisory_pairs\": 17, \"decision\": \"Routine existing patch permitted only if no changed/new runtime dependency or advisory; known baseline advisories remain explicit, not a security-clean verdict\", \"unproved\": \"Complete installed bottle SBOM and actual vulnerability reachability\"}\n"
   },
   "native_patch_acceptance": {
     "chunk_id": "c2e63e",
-    "wall_time_seconds": 0.000006542,
+    "wall_time_seconds": 6.542e-06,
     "exit_code": 0,
     "original_token_count": 214,
     "output": "==> /opt/homebrew/Cellar/git-delta/0.20.1/bin/delta --version\r\n==> git init\r\n==> git add test.txt\r\n==> git commit -m Initial commit\r\n==> git add test.txt\r\n==> git commit -m Update test.txt\r\n==> git log -p --color=always\r\n==> /opt/homebrew/Cellar/git-delta/0.20.1/bin/delta\r\n\n--- Native git-delta complete installed acceptance ---\ndelta 0.20.1\n\n--- Native linked installed patch ---\nlrwxr-xr-x@ 1 yheng  admin  36 Oct  5 06:49 /opt/homebrew/bin/delta -> ../Cellar/git-delta/0.20.1/bin/delta\n\n--- Native controlled rollback and cleanup dry runs ---\nWould remove: /opt/homebrew/Cellar/git-delta/0.20.0 (12 files, 6.4MB)\nWould remove: /Users/yheng/Library/Caches/Homebrew/git-delta--0.20.0 (2.9MB)\nWould remove: /Users/yheng/Library/Caches/Homebrew/git-delta_bottle_manifest--0.20.0 (50.7KB)\n==> This operation would free approximately 9.3MB of disk space.\n"
@@ -644,7 +644,7 @@
   },
   "actual_remote_prewrite": {
     "chunk_id": "daa1ea",
-    "wall_time_seconds": 0.000007125,
+    "wall_time_seconds": 7.125e-06,
     "exit_code": 0,
     "original_token_count": 19,
     "output": "{\"ref\":\"refs/heads/main\",\"sha\":\"765256bee6eff877c02b1774deecab0ba5f03b55\"}\n"
@@ -726,7 +726,7 @@
       "exitCode": 0,
       "durationMs": 3688,
       "output": {
-        "text": "\n--- Exact git-delta upgrade dry run ---\n==> Downloading bottle manifests\n✔︎ Bottle Manifest git-delta (0.20.1)\n==> Would upgrade 1 requested outdated package\ngit-delta 0.20.0 -> 0.20.1 (2.9MB)\n\n--- Original formula metadata ---\n{\n  \"formulae\": [\n    {\n      \"name\": \"git-delta\",\n      \"full_name\": \"git-delta\",\n      \"tap\": \"homebrew/core\",\n      \"oldnames\": [],\n      \"aliases\": [\n        \"delta\"\n      ],\n      \"versioned_formulae\": [],\n      \"desc\": \"Syntax-highlighting pager for git and diff output\",\n      \"license\": \"MIT\",\n      \"homepage\": \"https://dandavison.github.io/delta/\",\n      \"versions\": {\n        \"stable\": \"0.20.1\",\n        \"head\": \"HEAD\",\n        \"bottle\": true\n      },\n      \"urls\": {\n        \"stable\": {\n          \"url\": \"https://github.com/dandavison/delta/archive/refs/tags/0.20.1.tar.gz\",\n          \"tag\": null,\n          \"revision\": null,\n          \"using\": null,\n          \"checksum\": \"d9d502396e3595ee8fd926f1ed2e54ac9935baabd3569a3753efab36304f90fa\"\n        },\n        \"head\": {\n          \"url\": \"https://github.com/dandavison/delta.git\",\n          \"branch\": \"main\",\n          \"using\": null\n        }\n      },\n      \"patches\": [],\n      \"revision\": 0,\n      \"version_scheme\": 0,\n      \"compatibility_version\": null,\n      \"autobump\": true,\n      \"no_autobump_message\": null,\n      \"skip_livecheck\": false,\n      \"bottle\": {\n        \"stable\": {\n          \"rebuild\": 0,\n          \"root_url\": \"https://ghcr.io/v2/homebrew/core\",\n          \"files\": {\n            \"arm64_golden_gate\": {\n              \"cellar\": \":any\",\n              \"url\": \"https://ghcr.io/v2/homebrew/core/git-delta/blobs/sha256:eef3787a3012549d0a9c4856c7b00c6561ff08584602bb4b64b66936fff7b371\",\n              \"sha256\": \"eef3787a3012549d0a9c4856c7b00c6561ff08584602bb4b64b66936fff7b371\"\n            }\n          }\n        }\n      },\n      \"pour_bottle_only_if\": null,\n      \"keg_only\": false,\n      \"keg_only_reason\": null,\n      \"options\": [],\n      \"build_dependencies\": [\n        \"pkgconf\",\n        \"rust\"\n      ],\n      \"dependencies\": [\n        \"libgit2\",\n        \"oniguruma\"\n      ],\n      \"test_dependencies\": [],\n      \"recommended_dependencies\": [],\n      \"optional_dependencies\": [],\n      \"uses_from_macos\": [],\n      \"uses_from_macos_bounds\": [],\n      \"requirements\": [],\n      \"conflicts_with\": [],\n      \"conflicts_with_reasons\": [],\n      \"link_overwrite\": [],\n      \"caveats\": null,\n      \"installed\": [\n        {\n          \"version\": \"0.20.0\",\n          \"used_options\": [],\n          \"built_as_bottle\": true,\n          \"poured_from_bottle\": true,\n          \"time\": 1791138072,\n          \"runtime_dependencies\": [\n            {\n              \"full_name\": \"ca-certificates\",\n              \"version\": \"2026-09-25\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"2026-09-25\",\n              \"declared_directly\": false\n            },\n            {\n              \"full_name\": \"openssl@3\",\n              \"version\": \"3.6.5\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"3.6.5\",\n              \"declared_directly\": false\n            },\n            {\n              \"full_name\": \"libssh2\",\n              \"version\": \"1.11.1\",\n              \"revision\": 6,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"1.11.1_6\",\n              \"declared_directly\": false\n            },\n            {\n              \"full_name\": \"llhttp\",\n              \"version\": \"9.4.3\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"9.4.3\",\n              \"declared_directly\": false\n            },\n            {\n              \"full_name\": \"libgit2\",\n              \"version\": \"1.9.7\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"1.9.7\",\n              \"declared_directly\": true\n            },\n            {\n              \"full_name\": \"oniguruma\",\n              \"version\": \"6.9.10\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"6.9.10\",\n              \"declared_directly\": true\n            }\n          ],\n          \"installed_on_request\": true\n        }\n      ],\n      \"linked_keg\": \"0.20.0\",\n      \"pinned\": false,\n      \"outdated\": true,\n      \"deprecated\": false,\n      \"deprecation_date\": null,\n      \"deprecation_reason\": null,\n      \"deprecation_replacement_formula\": null,\n      \"deprecation_replacement_cask\": null,\n      \"deprecate_args\": null,\n      \"disabled\": false,\n      \"disable_date\": null,\n      \"disable_reason\": null,\n      \"disable_replacement_formula\": null,\n      \"disable_replacement_cask\": null,\n      \"disable_args\": null,\n      \"post_install_steps\": [],\n      \"post_install_defined\": false,\n      \"service\": null,\n      \"tap_git_head\": \"d2061cd336d3d260bb32b9fd7b9a0170fc2d1d84\",\n      \"ruby_source_path\": \"Formula/g/git-delta.rb\",\n      \"ruby_source_checksum\": {\n        \"sha256\": \"ec4d4da0442c0e02b335352dcd70c7c221d2c1c4e1fe13e7c241ab7bdc963726\"\n      }\n    }\n  ],\n  \"casks\": []\n}\n\n--- Native git-delta owner and current functionality ---\nlrwxr-xr-x@ 1 yheng  admin  36 Oct  5 02:21 /opt/homebrew/bin/delta -> ../Cellar/git-delta/0.20.0/bin/delta\ndelta 0.20.0\n\n--- Active exact delta processes ---\n",
+        "text": "\n--- Exact git-delta upgrade dry run ---\n==> Downloading bottle manifests\n\u2714\ufe0e Bottle Manifest git-delta (0.20.1)\n==> Would upgrade 1 requested outdated package\ngit-delta 0.20.0 -> 0.20.1 (2.9MB)\n\n--- Original formula metadata ---\n{\n  \"formulae\": [\n    {\n      \"name\": \"git-delta\",\n      \"full_name\": \"git-delta\",\n      \"tap\": \"homebrew/core\",\n      \"oldnames\": [],\n      \"aliases\": [\n        \"delta\"\n      ],\n      \"versioned_formulae\": [],\n      \"desc\": \"Syntax-highlighting pager for git and diff output\",\n      \"license\": \"MIT\",\n      \"homepage\": \"https://dandavison.github.io/delta/\",\n      \"versions\": {\n        \"stable\": \"0.20.1\",\n        \"head\": \"HEAD\",\n        \"bottle\": true\n      },\n      \"urls\": {\n        \"stable\": {\n          \"url\": \"https://github.com/dandavison/delta/archive/refs/tags/0.20.1.tar.gz\",\n          \"tag\": null,\n          \"revision\": null,\n          \"using\": null,\n          \"checksum\": \"d9d502396e3595ee8fd926f1ed2e54ac9935baabd3569a3753efab36304f90fa\"\n        },\n        \"head\": {\n          \"url\": \"https://github.com/dandavison/delta.git\",\n          \"branch\": \"main\",\n          \"using\": null\n        }\n      },\n      \"patches\": [],\n      \"revision\": 0,\n      \"version_scheme\": 0,\n      \"compatibility_version\": null,\n      \"autobump\": true,\n      \"no_autobump_message\": null,\n      \"skip_livecheck\": false,\n      \"bottle\": {\n        \"stable\": {\n          \"rebuild\": 0,\n          \"root_url\": \"https://ghcr.io/v2/homebrew/core\",\n          \"files\": {\n            \"arm64_golden_gate\": {\n              \"cellar\": \":any\",\n              \"url\": \"https://ghcr.io/v2/homebrew/core/git-delta/blobs/sha256:eef3787a3012549d0a9c4856c7b00c6561ff08584602bb4b64b66936fff7b371\",\n              \"sha256\": \"eef3787a3012549d0a9c4856c7b00c6561ff08584602bb4b64b66936fff7b371\"\n            }\n          }\n        }\n      },\n      \"pour_bottle_only_if\": null,\n      \"keg_only\": false,\n      \"keg_only_reason\": null,\n      \"options\": [],\n      \"build_dependencies\": [\n        \"pkgconf\",\n        \"rust\"\n      ],\n      \"dependencies\": [\n        \"libgit2\",\n        \"oniguruma\"\n      ],\n      \"test_dependencies\": [],\n      \"recommended_dependencies\": [],\n      \"optional_dependencies\": [],\n      \"uses_from_macos\": [],\n      \"uses_from_macos_bounds\": [],\n      \"requirements\": [],\n      \"conflicts_with\": [],\n      \"conflicts_with_reasons\": [],\n      \"link_overwrite\": [],\n      \"caveats\": null,\n      \"installed\": [\n        {\n          \"version\": \"0.20.0\",\n          \"used_options\": [],\n          \"built_as_bottle\": true,\n          \"poured_from_bottle\": true,\n          \"time\": 1791138072,\n          \"runtime_dependencies\": [\n            {\n              \"full_name\": \"ca-certificates\",\n              \"version\": \"2026-09-25\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"2026-09-25\",\n              \"declared_directly\": false\n            },\n            {\n              \"full_name\": \"openssl@3\",\n              \"version\": \"3.6.5\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"3.6.5\",\n              \"declared_directly\": false\n            },\n            {\n              \"full_name\": \"libssh2\",\n              \"version\": \"1.11.1\",\n              \"revision\": 6,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"1.11.1_6\",\n              \"declared_directly\": false\n            },\n            {\n              \"full_name\": \"llhttp\",\n              \"version\": \"9.4.3\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"9.4.3\",\n              \"declared_directly\": false\n            },\n            {\n              \"full_name\": \"libgit2\",\n              \"version\": \"1.9.7\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"1.9.7\",\n              \"declared_directly\": true\n            },\n            {\n              \"full_name\": \"oniguruma\",\n              \"version\": \"6.9.10\",\n              \"revision\": 0,\n              \"bottle_rebuild\": 0,\n              \"pkg_version\": \"6.9.10\",\n              \"declared_directly\": true\n            }\n          ],\n          \"installed_on_request\": true\n        }\n      ],\n      \"linked_keg\": \"0.20.0\",\n      \"pinned\": false,\n      \"outdated\": true,\n      \"deprecated\": false,\n      \"deprecation_date\": null,\n      \"deprecation_reason\": null,\n      \"deprecation_replacement_formula\": null,\n      \"deprecation_replacement_cask\": null,\n      \"deprecate_args\": null,\n      \"disabled\": false,\n      \"disable_date\": null,\n      \"disable_reason\": null,\n      \"disable_replacement_formula\": null,\n      \"disable_replacement_cask\": null,\n      \"disable_args\": null,\n      \"post_install_steps\": [],\n      \"post_install_defined\": false,\n      \"service\": null,\n      \"tap_git_head\": \"d2061cd336d3d260bb32b9fd7b9a0170fc2d1d84\",\n      \"ruby_source_path\": \"Formula/g/git-delta.rb\",\n      \"ruby_source_checksum\": {\n        \"sha256\": \"ec4d4da0442c0e02b335352dcd70c7c221d2c1c4e1fe13e7c241ab7bdc963726\"\n      }\n    }\n  ],\n  \"casks\": []\n}\n\n--- Native git-delta owner and current functionality ---\nlrwxr-xr-x@ 1 yheng  admin  36 Oct  5 02:21 /opt/homebrew/bin/delta -> ../Cellar/git-delta/0.20.0/bin/delta\ndelta 0.20.0\n\n--- Active exact delta processes ---\n",
         "truncated": false
       }
     },
@@ -756,7 +756,7 @@
       "exitCode": 0,
       "durationMs": 6984,
       "output": {
-        "text": "==> Would upgrade 1 requested outdated package\ngit-delta 0.20.0 -> 0.20.1 (2.9MB)\n==> Fetching downloads for: git-delta\n✔︎ Bottle git-delta (0.20.1)\n==> Upgrading git-delta\n  0.20.0 -> 0.20.1 \n==> Pouring git-delta--0.20.1.arm64_golden_gate.bottle.tar.gz\n🍺  /opt/homebrew/Cellar/git-delta/0.20.1: 12 files, 6.4MB\n==> Caveats\nzsh completions have been installed to:\n  /opt/homebrew/share/zsh/site-functions\n==> Upgraded 1 requested outdated package\ngit-delta 0.20.0 -> 0.20.1\n",
+        "text": "==> Would upgrade 1 requested outdated package\ngit-delta 0.20.0 -> 0.20.1 (2.9MB)\n==> Fetching downloads for: git-delta\n\u2714\ufe0e Bottle git-delta (0.20.1)\n==> Upgrading git-delta\n  0.20.0 -> 0.20.1 \n==> Pouring git-delta--0.20.1.arm64_golden_gate.bottle.tar.gz\n\ud83c\udf7a  /opt/homebrew/Cellar/git-delta/0.20.1: 12 files, 6.4MB\n==> Caveats\nzsh completions have been installed to:\n  /opt/homebrew/share/zsh/site-functions\n==> Upgraded 1 requested outdated package\ngit-delta 0.20.0 -> 0.20.1\n",
         "truncated": false
       }
     },
@@ -897,5 +897,98 @@
     "owner": "Existing source provenance and this thread",
     "consumer": "Maintenance acceptance, forward publication and current closeout verification",
     "exit_condition": "Retain complete original evidence including failed attempts; disposable old kegs/cache aliases have already been removed through native scoped cleanup."
+  },
+  "maintenance_hold_20261006": {
+    "recorded_at_utc": "2026-10-05T18:37:52.944502+00:00",
+    "native_current_inventory": {
+      "formulae": [],
+      "casks": [
+        {
+          "name": "chatgpt",
+          "installed_versions": [
+            "26.930.41038"
+          ],
+          "current_version": "26.930.51102",
+          "pinned": false,
+          "pinned_version": null
+        },
+        {
+          "name": "docker-desktop",
+          "installed_versions": [
+            "4.93.0,240920"
+          ],
+          "current_version": "4.94.0,241994",
+          "pinned": false,
+          "pinned_version": null
+        }
+      ]
+    },
+    "Docker": {
+      "current_installed": "4.93.0,240920",
+      "latest_stable": "4.94.0,241994",
+      "cached_official_candidate_sha256": "02147e4d559ff41e1d9d7be63a554101340237064c7b6df234548aa111ebf04c",
+      "native_update_check": {
+        "command": [
+          "/Applications/Docker.app/Contents/Resources/cli-plugins/docker-desktop",
+          "desktop",
+          "update",
+          "--check-only",
+          "--quiet"
+        ],
+        "exit_code": 1,
+        "stderr": "Docker Desktop is not running\n"
+      },
+      "native_Brew_source": {
+        "install_no_binaries_filters_only_install_phase": true,
+        "uninstall_does_not_skip_Binary_artifacts": true,
+        "unlink_only_preserves_formula_targets_not_other_foreign_links": true,
+        "complete_originals": "omp-native-model-capability-repair-20261006.json#real_source_review_20261006"
+      },
+      "foreign_active_runtime": "OrbStack",
+      "protected_foreign_links": [
+        {
+          "path": "/usr/local/bin/docker",
+          "target": "/Applications/OrbStack.app/Contents/MacOS/xbin/docker",
+          "uid": 0,
+          "gid": 0,
+          "mode": 493,
+          "inode": 902527743
+        },
+        {
+          "path": "/usr/local/bin/kubectl",
+          "target": "/Applications/OrbStack.app/Contents/MacOS/xbin/kubectl",
+          "uid": 0,
+          "gid": 0,
+          "mode": 493,
+          "inode": 1645400
+        },
+        {
+          "path": "/opt/homebrew/bin/docker",
+          "target": "../Cellar/docker/29.8.2/bin/docker",
+          "uid": 501,
+          "gid": 80,
+          "mode": 493,
+          "inode": 3170073002
+        }
+      ],
+      "authentication": "One previous sudo -n true returned password required; no prompt/retry.",
+      "decision": "Do not upgrade unattended unchanged: root-owned foreign links and active runtime must survive; do not start Docker or edit receipts/links/vendor source.",
+      "owner": "Original Homebrew and Docker Desktop installation owners",
+      "next_action": "Supported native foreign-link-preserving upgrade at an inactive-service maintenance boundary or a fixed original Homebrew release; no controller or privilege workaround.",
+      "review_date": "2026-10-06 Asia/Shanghai; next native prerequisite change, no scheduler"
+    },
+    "ChatGPT_Codex": {
+      "native_Brew_receipt": "26.930.41038",
+      "native_Brew_latest": "26.930.51102",
+      "actual_App_Info_plist_version": "26.930.51102",
+      "actual_App_build": "13100",
+      "actual_App_path": "/Applications/ChatGPT.app",
+      "running_original_App_holders": true,
+      "decision": "Actual App is already current. Do not replace or quit it merely to reconcile a stale Brew receipt, and do not directly edit that receipt.",
+      "owner": "Original running Codex App and original Homebrew cask",
+      "next_action": "Reconcile through the native owner at the next normal inactive App maintenance boundary.",
+      "review_date": "2026-10-06 Asia/Shanghai; next safe inactive boundary, no scheduler"
+    },
+    "scope_limits": "Fresh Brew inventory is not all workstation software. No project pins, native service/model/session/credential policy changed."
   }
 }
