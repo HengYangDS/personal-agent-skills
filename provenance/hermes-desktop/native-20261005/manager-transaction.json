@@ -1,0 +1,191 @@
+{
+  "kind": "one-original-Hermes-live-selection-transaction",
+  "started_at_utc": "2026-10-05T12:59:52.257841+00:00",
+  "maximum_withdrawal_seconds": 150,
+  "acceptance": {
+    "only_one_exact_pair_and_native_reference_withdrawn": true,
+    "unrelated_rows_links_native_extras_preserved": true,
+    "exact_config_preimage_restored": false,
+    "config_mode_owner_preserved": true,
+    "same_literal_managed_link_restored": true,
+    "all_original_rows_restored": true,
+    "all_original_literal_links_restored": true
+  },
+  "secret_values_or_config_bytes_exported": false,
+  "preflight": {
+    "package_id": "19f7308f-204e-4e5b-83b6-31320997ee21",
+    "physical_source": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/domain-modeling",
+    "exact_target_parent": "/Users/yheng/.hermes/skills",
+    "exact_target": "/Users/yheng/.hermes/skills/domain-modeling",
+    "rows": 153,
+    "literal_links": 744,
+    "native_extras": [
+      "/Users/yheng/.agents/skills",
+      "/Users/yheng/.omh/skills"
+    ],
+    "config_mode": "0o600",
+    "config_owner": [
+      501,
+      20
+    ],
+    "rollback": "Original same-ID deploy and original full-state save_config; require byte-exact preimage"
+  },
+  "restore_trigger": "restore",
+  "finished_at_utc": "2026-10-05T13:00:40.474470+00:00",
+  "native_operations": [
+    {
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "--json",
+        "skills",
+        "list"
+      ],
+      "owned_pid": 28135,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.397,
+      "stdout_omitted": "Unrelated full native registry; exact parsed preimage/restored/current equality independently verified.",
+      "record_count": 153,
+      "stderr_complete": ""
+    },
+    {
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "--json",
+        "agents",
+        "list"
+      ],
+      "owned_pid": 28137,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.382,
+      "stdout_omitted": "Unrelated full native registry; exact parsed preimage/restored/current equality independently verified.",
+      "record_count": 56,
+      "stderr_complete": ""
+    },
+    {
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "--json",
+        "skills",
+        "undeploy",
+        "19f7308f-204e-4e5b-83b6-31320997ee21",
+        "--agent",
+        "hermes",
+        "--dry-run"
+      ],
+      "owned_pid": 28140,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.374,
+      "stdout_complete": "{\"ok\":true,\"action\":\"undeploy\",\"agents\":[\"hermes\"],\"dry_run\":true,\"skill_count\":1,\"pair_count\":1,\"changed_pairs\":1,\"skills\":[\"domain-modeling\"]}\n",
+      "stderr_complete": ""
+    },
+    {
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "--json",
+        "skills",
+        "undeploy",
+        "19f7308f-204e-4e5b-83b6-31320997ee21",
+        "--agent",
+        "hermes"
+      ],
+      "owned_pid": 28141,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.389,
+      "stdout_complete": "{\"ok\":true,\"action\":\"undeploy\",\"agents\":[\"hermes\"],\"dry_run\":false,\"skill_count\":1,\"pair_count\":1,\"changed_pairs\":1,\"skills\":[\"domain-modeling\"]}\n",
+      "stderr_complete": ""
+    },
+    {
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "--json",
+        "skills",
+        "list"
+      ],
+      "owned_pid": 28146,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.425,
+      "stdout_omitted": "Unrelated full native registry; exact parsed preimage/restored/current equality independently verified.",
+      "record_count": 153,
+      "stderr_complete": ""
+    },
+    {
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "--json",
+        "skills",
+        "deploy",
+        "19f7308f-204e-4e5b-83b6-31320997ee21",
+        "--agent",
+        "hermes",
+        "--dry-run"
+      ],
+      "owned_pid": 29612,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.602,
+      "stdout_complete": "{\"ok\":true,\"action\":\"deploy\",\"agents\":[\"hermes\"],\"dry_run\":true,\"skill_count\":1,\"pair_count\":1,\"changed_pairs\":1,\"skills\":[\"domain-modeling\"]}\n",
+      "stderr_complete": ""
+    },
+    {
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "--json",
+        "skills",
+        "deploy",
+        "19f7308f-204e-4e5b-83b6-31320997ee21",
+        "--agent",
+        "hermes"
+      ],
+      "owned_pid": 29618,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.385,
+      "stdout_complete": "{\"ok\":true,\"action\":\"deploy\",\"agents\":[\"hermes\"],\"dry_run\":false,\"skill_count\":1,\"pair_count\":1,\"changed_pairs\":1,\"skills\":[\"domain-modeling\"]}\n",
+      "stderr_complete": ""
+    },
+    {
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "--json",
+        "skills",
+        "list"
+      ],
+      "owned_pid": 29619,
+      "deadline_seconds": 25,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.382,
+      "stdout_omitted": "Unrelated full native registry; exact parsed preimage/restored/current equality independently verified.",
+      "record_count": 153,
+      "stderr_complete": ""
+    }
+  ]
+}
