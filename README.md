@@ -17,6 +17,10 @@ The exact source and native acceptance evidence live with those existing owners.
 
 For native task setup and the closed actual-home domain trial, read the [native preflight and task boundary](provenance/agents-installed-2026-09-30.md#actual-home-domain-task-and-native-preflight-reference) and the complete `skill-stack-doctor` entry.
 
+## Check operational Markdown
+
+Run `markdownlint-cli2` from this repository. The native [.markdownlint-cli2.jsonc](.markdownlint-cli2.jsonc) checks the README, repository rules and existing consumer inventory for repeated blank lines and spacing around headings, lists, tables and fenced code. It also requires a final newline. Blocks use one separating blank line; publisher packages, shared references, captured originals and generated evidence remain outside this formatting scope so their complete source bytes are preserved.
+
 ## Use the installed native owner
 
 The original Skills Manager owns library installation, source bindings, preset membership and explicit deployment. Its native configuration is stored in `~/Library/Application Support/skills-manager/repo-config.json`; that file is configuration data, not another manager. On this host, the current physical library is `/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills`. Native status may report its external-state namespace alias as `base_dir`; the package root must remain the physical directory. Resolve it again from original `repo status` and an actual managed link before operating.

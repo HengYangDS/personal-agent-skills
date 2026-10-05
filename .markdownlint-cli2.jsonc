@@ -1,0 +1,22 @@
+{
+  "globs": [
+    "AGENTS.md",
+    "README.md",
+    "provenance/agents-installed-2026-09-30.md"
+  ],
+  "ignores": [
+    "skills/**",
+    "references/**",
+    "provenance/*/**",
+    "build/**"
+  ],
+  "config": {
+    "default": false,
+    "MD012": { "maximum": 1 },
+    "MD022": { "lines_above": 1, "lines_below": 1 },
+    "MD031": true,
+    "MD032": true,
+    "MD047": true,
+    "MD058": true
+  }
+}
