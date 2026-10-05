@@ -2081,14 +2081,16 @@
     "explicit_links_verified": true,
     "source_recovery_map": "deployment-targets.json",
     "foreign_native_exceptions_preserved": true,
-    "source_observation": "Original native metadata supplies type/ref/subpath/branch; no selected immutable revision is recorded. Update publication and readback are retained separately in the current receipt."
+    "source_observation": "Original native Git type/ref/subpath/branch retained. Latest observed consumed distribution revision is separate from selected branch/pin.",
+    "latest_observed_distribution_revision": "eb01f6c7c48339c468313c334933b9c8b32b1210",
+    "current_consumer_read_evidence": "provenance/remotion-publisher-update-20261005.json"
   },
   "full_source_replay": {
     "selected_files": 143,
     "every_publisher_file_and_selected_file_sha256_blob_mode_verified": true,
     "adaptation_replay_exact": true,
     "evidence": "provenance/remotion-publisher-update-20261005.json",
-    "native_update_and_current_consumers": "Pending original Git same-ID update and affected native full-read acceptance; fixture accepted."
+    "native_update_and_current_consumers": "Accepted original same-ID Git update; all 143 files read completely by current native Codex/Claude/Hermes readers. Original fixture rollback and withdrawal/refusal/restoration accepted; running user-session refresh remains unproved."
   },
   "maintenance_history": [
     {
