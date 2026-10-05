@@ -219,5 +219,41 @@
       "provenance/agents-installed-2026-09-30.md",
       "provenance/hermes-domain-natural-20261005.json"
     ]
+  },
+  "signed_publication_acceptance": {
+    "observed_at_utc": "2026-10-05T14:35:00Z",
+    "subject_commit": "d70cc3f8374f9c80903423db3f6903d654b20b93",
+    "subject_tree": "eafb8abee2a7b327f76118315aa0d052aa4be7d8",
+    "remote": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "remote_ref": "refs/heads/main",
+    "signature": "Good native SSH git signature for configured hengyang.2003@tsinghua.org.cn signer",
+    "native_dry_run_and_push_stdout_complete": "To https://github.com/HengYangDS/personal-agent-skills.git\n   529f23f..d70cc3f  HEAD -> main\n",
+    "native_ls_remote_stdout_complete": "d70cc3f8374f9c80903423db3f6903d654b20b93\tHEAD\nd70cc3f8374f9c80903423db3f6903d654b20b93\trefs/heads/main\n",
+    "native_fetch_stdout_complete": "From https://github.com/HengYangDS/personal-agent-skills\n * branch            main       -> FETCH_HEAD\n",
+    "complete_tree_entries": 2288,
+    "complete_tree_and_modes_equal": true,
+    "complete_affected_files": [
+      {
+        "path": "AGENTS.md",
+        "bytes": 23018,
+        "sha256": "2eaa539d4613c3afedf723038d24cb828bce0559aa6e8107552db0b112b88058",
+        "mode": "100644"
+      },
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "bytes": 768828,
+        "sha256": "09953b04742d342619fc99fdae3d3e14096f93bf3cfc459d2f3dd20f0af2fe14",
+        "mode": "100644"
+      },
+      {
+        "path": "provenance/hermes-domain-natural-20261005.json",
+        "bytes": 176467,
+        "sha256": "4f137bcc6e678a2ea3760628966b08daaad40eb8447c82527dd5976d1d851486",
+        "mode": "100644"
+      }
+    ],
+    "source_clean_after_acceptance": true,
+    "exact_scratch_absent": true,
+    "carrier_limit": "This records the already published predecessor, not the commit carrying this receipt addition. The successor is separately checked through the native conversation before closeout."
   }
 }
