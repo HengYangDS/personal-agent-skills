@@ -1,6 +1,6 @@
 --- publisher/decision/skills/decision-memo/SKILL.md
 +++ maintained/references/decision-memo.md
-@@ -1,3 +1,11 @@
+@@ -0,0 +1,8 @@
 +# Decision Memo — Complete Maintained Publisher Procedure
 +
 +Source: Andreas Wasita, copilot-cowork-dojo, commit 10605ba267c18dfd725a3507f4cf14b607a64e9a. The full MIT notice is included in this package. The versioned original and exact patch preserve all upstream sections; only length/option recommendations, host-neutral invocation wording and optional source links are adapted.
@@ -9,60 +9,28 @@
 +
 +## Full decision procedure
 +
- ---
- name: decision-memo
- category: kumite-task
-@@ -34,7 +42,7 @@
- 
- ## How to Use
- 
+@@ -37 +45 @@
 -Standard structure (Copilot will follow it if you name it):
 +Use the following structure when it fits the actual audience and requested decision:
- 
- ```
- TITLE — <decision needed>
-@@ -46,7 +54,7 @@
- Ask: <what you need from the reader, by when>
- ```
- 
+@@ -49 +57 @@
 -Cap at one page. If it doesn't fit, the options aren't sharp enough.
 +Prefer one page for routine asynchronous decisions; use the requested length when the decision requires more evidence or options.
- 
- ## Examples
- 
-@@ -59,9 +67,9 @@
- 
- ## Critical Rules
- 
+@@ -62 +70 @@
 -- **One page. No exceptions.** If it doesn't fit, the options aren't sharp.
 +- **Respect the requested scope and length.** A routine memo can fit one page; a complex decision may require a longer body or cited supporting material.
- - **Recommendation in the TL;DR.** Don't make the reader hunt.
+@@ -64 +72 @@
 -- **Three options max, all real.** Strawmen erode trust.
 +- **Keep the real options visible.** Three is a useful shortlist, not a required count or ceiling; do not invent an option or hide a material alternative.
- - **Ask is specific and timed.** "Approve by Friday EOD" beats "thoughts?"
- - **Risks have mitigations.** Naked risks are noise.
- 
-@@ -78,13 +86,13 @@
- - Two-option memos where one option is a strawman.
- - Recommendations buried after three pages of context.
- - "Let me know your thoughts." Specify the decision you need.
+@@ -81 +89 @@
 -- Memo > 1 page.
 +- Length unrelated to the decision or requested scope.
- 
- ## Verify Before Sending
- 
+@@ -85 +93 @@
 -- [ ] One page (count it).
 +- [ ] Requested length and scope are satisfied; a routine memo is concise.
- - [ ] TL;DR has the recommendation.
+@@ -87 +95 @@
 -- [ ] Three options, each with pros / cons / cost.
 +- [ ] Actual meaningful options each have evidence-grounded pros / cons / cost.
- - [ ] Risks have mitigations.
- - [ ] Ask names the action and the by-when.
- - [ ] Decision-maker named.
-@@ -92,6 +100,6 @@
- 
- ## Related
- 
+@@ -95,3 +103,3 @@
 -- [research-synthesis](../research-synthesis/SKILL.md), [meeting-prep](../meeting-prep/SKILL.md)
 -- [word-authoring](../word-authoring/SKILL.md), [confluence-connector](../confluence-connector/SKILL.md)
 -- [verify-before-send](../verify-before-send/SKILL.md), [shipping-the-deliverable](../shipping-the-deliverable/SKILL.md)
