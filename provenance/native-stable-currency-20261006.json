@@ -72039,7 +72039,10 @@
         "list_threads limit 100 rejected before any effect; corrected once to documented accepted limit 50",
         "one JS send composition failed parsing before tool dispatch; corrected call then returned destination thread ID"
       ],
-      "impact_andrecovery_accepted": false
+      "impact_andrecovery_accepted": false,
+      "native_owner_reply_received_at_utc": "2026-10-06T23:16:35.620378+00:00",
+      "complete_native_owner_reply": "基于你提供的核查请求，以及你会话中人类对“仅交接与核查”的直接授权，已完成本轮只读事实复核。已读取现有不可变 doctor-process-ownership-incident.json 原记录：受影响的是 2026-10-07 03:37:06 Asia/Shanghai 启动的 PID 14207，记录父 PID 80613、原生 Homebrew Python 3.14.8，CWD 位于本 MEMORY 工作区 build/runtime/tool-cache/hindsight-cli/0.10.2。记录明确原始 exec handle 未绑定，外部 CWD 当时可见但未用作停止护栏；SIGTERM 后缺席这一点与本轮 ps 无结果一致，不能推断无损、故障或已经恢复。目前还没有把该 PID 关联到准确的原始命令及其中断结果，因此任务影响仍未证实。后续原生 CLI 安装及完整 operation list/get 验收有独立已接受回执，但这不能替代原被中断操作的身份/效果核查。本轮没有给进程发信号、重启/恢复服务、读凭据或改动任何文件；MEMORY 在做用户要求的只读深度复盘，目标保持 active 且未完成。请将此作为准确事实同步，不把相同 PID、新进程或后续单项成功写成原事件恢复证明。原始执行身份与成果核查仍由 MEMORY 的原生操作记录归属，后续在恢复实施时沿原句柄/原结果补齐，不扩大测试范围。",
+      "owner_report_scope": "MEMORY read the immutable original incident and confirmed current PID absence only; exact original command, interrupted result, task effect and recovery remain unproved. No foreign mutation is authorized."
     },
     "hourly_execution_retrospective": "hourly-native-execution-checkpoint.json",
     "public_records": {
@@ -72953,9 +72956,118 @@
         93283,
         94976
       ],
-      "next_action": "After signed full remote publication, recheck exact no-follow manifest, original PID absence, lsof holders, package/selection preservation and parent/siblings; unlink only manifest-qualified files, then remove exact empty root.",
-      "retirement_accepted": false,
-      "immutable_completed_evidence_ref": "ba1865cb0078a66e95c41d9383bca98d86a456b3:provenance/native-stable-currency-20261006.json"
+      "next_action": "None for this retired manifest root. Preserve this complete receipt and the original parent; continue only separately declared open native acceptance.",
+      "retirement_accepted": true,
+      "immutable_completed_evidence_ref": "ba1865cb0078a66e95c41d9383bca98d86a456b3:provenance/native-stable-currency-20261006.json",
+      "retirement_acceptance": {
+        "observed_at_utc": "2026-10-06T23:14:38.369651+00:00",
+        "started_at_utc": "2026-10-06T23:14:37.224562+00:00",
+        "completed_signed_evidence_HEAD": "664d86e6528921c13f931eb38b695b4590e3a3ca",
+        "all57_complete_public_records_remain_inreceipt": true,
+        "complete_public_record_bytes": 7449852,
+        "exact_root": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration/build/runtime/work/20261007-repowise-semantic-readiness",
+        "root_preimage": {
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3224593129,
+          "type": 16384
+        },
+        "exact_parent": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration/build/runtime/work",
+        "parent_preimage_andcurrent_identity": {
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3223120705,
+          "type": 16384
+        },
+        "preserved_siblings": {},
+        "dry_run_andfresh_exact_manifest_accepted": true,
+        "native_no_holders": true,
+        "original_search_PIDs_absent": [
+          93283,
+          94976
+        ],
+        "no_process_signals_sent": true,
+        "no_follow_fd_bound_regular_file_unlink": true,
+        "exact_removed_files": [
+          "RepoWise_main_index-corrected-readback.json",
+          "after-public-manifest.json",
+          "authorized-MEMORY-incident-handoff.json",
+          "before-public-manifest.json",
+          "caller-complete-public-baseline-coverage-correction.json",
+          "caller-profile-failure-native-semantic-search-result.json",
+          "caller-profile-failure-native-semantic-search.stderr.txt",
+          "caller-profile-failure-native-semantic-search.stdout.json",
+          "caller-profile-failure-owned-native-process.json",
+          "caller-profile-failure-read-only.sb",
+          "caller-public-manifest-exclusion-failure.json",
+          "complete-README-preimage.md",
+          "complete-progress-preimage.md",
+          "full-native-Hermes-api-run-approval.py",
+          "full-native-Hermes-consent-handlers.py",
+          "full-native-Hermes-consent-prompt.py",
+          "full-native-RepoWise-registry.py",
+          "hourly-native-execution-checkpoint.json",
+          "inspect-native-owner-independent-readback.json",
+          "maintained_Skill_sources-readback.json",
+          "native-GitHub-RepoWise-stable-release.json",
+          "native-GitHub-main-before.json",
+          "native-Inspect-owner-complete-receipt.json",
+          "native-Inspect-version.json",
+          "native-RepoWise-version.json",
+          "native-ToolHive-exact-container-readback.json",
+          "native-ToolHive-selected-public-runconfig.json",
+          "native-ToolHive-version.json",
+          "native-ToolHive-workloads-current.json",
+          "native-agents-after.json",
+          "native-agents-before.json",
+          "native-consent-source-witnesses.json",
+          "native-current-wire-tool-schemas.json",
+          "native-full-evidence-publication-acceptance.json",
+          "native-gitleaks-complete-promotion-evidence.json",
+          "native-gitleaks-public-evidence.json",
+          "native-live-Codex-consent-dependency.json",
+          "native-live-Codex-consent-owner-context.json",
+          "native-live-Codex-health.json",
+          "native-live-Codex-owner-context.json",
+          "native-profile-parse-result.json",
+          "native-repo-status-after.json",
+          "native-search-argv.json",
+          "native-semantic-search-result.json",
+          "native-semantic-search.stderr.txt",
+          "native-semantic-search.stdout.json",
+          "native-signed-evidence-push.json",
+          "native-skills-after.json",
+          "native-skills-before.json",
+          "owned-native-process.json",
+          "physical_library_public_payload-corrected-readback.json",
+          "physical_library_public_payload-readback.json",
+          "prepromotion-preservation-acceptance.json",
+          "prepublication-full-changed-source-gitleaks.json",
+          "publication-write-preview.json",
+          "read-only.sb",
+          "selected-literal-links-before.json"
+        ],
+        "removed_file_count": 57,
+        "removed_file_bytes": 7449852,
+        "exact_root_absent": true,
+        "parent_preserved": true,
+        "all_protected_payload_before_andafter_equal": {
+          "maintained_Skill_sources": 1374,
+          "physical_library_public_payload": 2863,
+          "RepoWise_main_index_excluding_original_omissions": 656
+        },
+        "native_Skill_rows_before_andafter_equal": 154,
+        "native_Agent_rows_before_andafter_equal": 56,
+        "selected_literal_links_before_andafter_equal": 721,
+        "selected_ToolHive_public_config_equal": true,
+        "prior_Git_internal_index_delta_unexplained_andpreserved": true,
+        "foreign_native_omission_storage_preserved": true,
+        "retirement_accepted": true,
+        "whole_goal_complete": false
+      },
+      "final_completed_evidence_ref": "664d86e6528921c13f931eb38b695b4590e3a3ca:provenance/native-stable-currency-20261006.json"
     },
     "limits": [
       "Real vector retrieval runs, but the declared useful question misses both owning target files among eight hits.",
@@ -73121,6 +73233,54 @@
       "stdout": "[]\n",
       "stderr": "7:06AM INF scanned ~13795484 bytes (13.80 MB) in 8.84s\n7:06AM INF no leaks found\n",
       "ignore_orbaseline_added": false
+    },
+    "closure_source_publication_acceptance": {
+      "observed_at_utc": "2026-10-06T23:11:19.036150+00:00",
+      "signed_source_HEAD": "664d86e6528921c13f931eb38b695b4590e3a3ca",
+      "native_main_ref_equal": true,
+      "native_tree_SHA1": "d13474aff4a1aa118b20630664078a31fb2ad6ba",
+      "all_remote_recursive_tree_entries": 3697,
+      "complete_tree_modes_types_SHA1_equal": true,
+      "remote_signature_verification": {
+        "verified": true,
+        "reason": "valid"
+      },
+      "complete_affected_blobs": [
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "bytes": 149224,
+          "sha256": "99d4fd1838ef757276a8df2552e9762ce6c711c0f5a2f69aa4b9a5dae04b1f06",
+          "git_blob_SHA1": "04aecef7bc43db9679d587b2eaaa81e0b4a60864",
+          "full_native_API_body_read": true
+        },
+        {
+          "path": "provenance/native-stable-currency-20261006.json",
+          "bytes": 13646927,
+          "sha256": "76cea937a488aa19a8b73acf40fe7ff7a900641427944ba43c5dec2c1d430262",
+          "git_blob_SHA1": "b123c102dda83af83a05facce58df5a243b79cef",
+          "full_native_API_body_read": true
+        }
+      ],
+      "original_gh_no_prompt_closed_stdin_eachcall_deadline_seconds": 60,
+      "original_remote_config_unchanged": true,
+      "canonical_ff_only_accepted_at_utc": "2026-10-06T23:12:37.065595+00:00",
+      "canonical_complete_changed_files_equal_to_lane_andnative_HEAD": [
+        "README.md",
+        "provenance/agents-installed-2026-09-30.md",
+        "provenance/native-stable-currency-20261006.json"
+      ],
+      "canonical_clean_after_fast_forward": true,
+      "whole_goal_complete": false
+    },
+    "bounded_delivery_closeout": {
+      "commitment_local": "2026-10-07 09:00 Asia/Shanghai",
+      "native_evidence_remote_acceptance_local": "2026-10-07 07:11:19 Asia/Shanghai",
+      "canonical_fast_forward_acceptance_local": "2026-10-07 07:12:37 Asia/Shanghai",
+      "exact_scratch_retirement_acceptance_local": "2026-10-07 07:14:38 Asia/Shanghai",
+      "scope": "This vector/structural/Inspect evidence publication and exact scratch batch only",
+      "full_goal_complete": false,
+      "remaining_prerequisites": "Actual consumer same-connection lifecycle, native authentication/consent, background GUI, useful task/triggering, active retrospective behavior, applicable App/ETHOS/platform and foreign-owner acceptance",
+      "final_successor_publication_rule": "Verify the final source successor once through original signed Git and full native remote reads; retain that terminal result in the existing conversation rather than adding a receipt of itself."
     }
   }
 }
