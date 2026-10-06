@@ -369,10 +369,12 @@
       "source-publication-acceptance.json",
       "recovery-publication-acceptance.json"
     ],
-    "closeout_evidence_publication": "pending this record publication"
+    "closeout_evidence_publication": "accepted; complete new terminal/readback records included before exact cleanup",
+    "closeout_evidence_HEAD": "1f9b17e10077a5d4a63ec30b50936f3ce434cd1a",
+    "closeout_evidence_remote_main_and_full_tree_equal": true
   },
   "housekeeping": {
-    "status": "exact no-follow cleanup preview accepted; durable evidence publication required before deletion",
+    "status": "Exact no-follow retirement fully prepared; all unique public records preserved for final signed pre-cleanup publication.",
     "observed_at_utc": "2026-10-06T05:49:46.412154+00:00",
     "controlled_retirement_roots": [
       "/Users/yheng/projects/personal-agent-skills/build/runtime/work/context-pack-complete-20261006-z8ub70bz",
@@ -2608,6 +2610,42 @@
       },
       {
         "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/context-pack-complete-20261006",
+        "relative": "cleanup-dry-run.json",
+        "inode": 3217736702,
+        "uid": 501,
+        "gid": 20,
+        "mode": "0644",
+        "type": "file",
+        "bytes": 93962,
+        "classification": "complete public evidence",
+        "sha256": "5b73784e6f033d05b7645f32e3f524dac5d3750290f4eb87d4661470f1e3feaa"
+      },
+      {
+        "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/context-pack-complete-20261006",
+        "relative": "closeout-evidence-publication-acceptance.json",
+        "inode": 3217738221,
+        "uid": 501,
+        "gid": 20,
+        "mode": "0644",
+        "type": "file",
+        "bytes": 2405,
+        "classification": "complete public evidence",
+        "sha256": "493d45b63277d5174eb6370d224d810fe9c3e15b225ae336c21f19793e490056"
+      },
+      {
+        "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/context-pack-complete-20261006",
+        "relative": "closeout-evidence-publication-terminals.json",
+        "inode": 3217737617,
+        "uid": 501,
+        "gid": 20,
+        "mode": "0644",
+        "type": "file",
+        "bytes": 2381,
+        "classification": "complete public evidence",
+        "sha256": "3d3ee28e7b0c27e71c3f3ac82e5fc2261e3eb0de61ee27a13bae332c1f24eb6c"
+      },
+      {
+        "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/context-pack-complete-20261006",
         "relative": "configured-operational-markdown-lint-acceptance.json",
         "inode": 3217615087,
         "uid": 501,
@@ -2928,7 +2966,8 @@
     "orphan_PID28201_already_absent_no_signal": true,
     "no_exact_open_handles": true,
     "native_private_stores_metadata_only": true,
-    "no_central_source_or_foreign_cleanup": true
+    "no_central_source_or_foreign_cleanup": true,
+    "preview_updated_at_utc": "2026-10-06T05:51:32.706212+00:00"
   },
   "public_records": {
     "live-after-fixture-preservation.json": {
@@ -3413,6 +3452,20 @@
       "mode": "0644",
       "encoding": "gzip+base64",
       "content": "H4sIAAAAAAAC/52STWvDMAyG7/sVxeeSpflosl1LoaWhO3R34zhqMHUc15ahpuy/z7tsbQbD61FCz4NeoSs5CgnkdUaa7Wq9P6zJfEZaj2BDb5FWaSg3YAawlI+DloBfw2gcfDxdv9n923ugk6G7pbOirKPow27bNBN4WWdVFMx6UGifRw2KicSzQd4lqPM4i7UQLHxUCBekmvFTEFOEQDCEabIqMpmBIxhQHH7UknkwQvW0d6KbivMyzx4Vnx2TAj01rjWCTzdeLoooseVG6JtLtE51Ekyi/d2eL2n5Lx2OJ1Bh0AXrL1nx55d9Ajf0bz2iAgAA"
+    },
+    "closeout-evidence-publication-acceptance.json": {
+      "bytes": 2405,
+      "sha256": "493d45b63277d5174eb6370d224d810fe9c3e15b225ae336c21f19793e490056",
+      "mode": "0644",
+      "encoding": "gzip+base64",
+      "content": "H4sIAAAAAAAC/+1VS2/cNhC++1cIe21k8U3JgFEUSIBccklyKQpDGJLDNRutpJKU2yDIfw+l3Ww2qYH64FORiwBxhjP8Hhx+uqqq3TRjhBymcXdT7d6F/YiustOY8Z9cz2A/VEN4wGZezBBshQ/B4WixssOUcFpyFfEwZazAWpwzlNDuxVbVJIwP6HrI/ZLtWpsRpmpKaqLeE3kj6Q1trxVvmZS/EHJDyHFj2k7QH/v1X/v1r1/99nItQn1nqEZKiNYgnQDF0XJiJOm48tyi4MI6Csdix8P1Bwhj76e4x34tD3mJ2MPoer8MQ58jYo9/LTCUBjkuuG09ro45Bkx9GO2wuDDuexci2jytqyWbS9pt2XY6zAOWVuB9iRcAp9Y+DFvmHyWrqj5t35I/Q75f4cxxesBxpa2BfemW6jCmDMOArt74Il3NyfXBbXi2reZj3ipSohln5+V0D0yqtab2zqHTwjNtpO2AGMe8A0taTaXjDD3rqDDesE5rr72SSEAIZpwkzDL9rdVGzwnIJUFb/POL/4R0aaOm0F6MVKdpiRbriKmwuPluA1oEVdd/puLCfwFtGRdEPAKUm5Yhk9oapl0nHRBCW9Ja1ykuWmOBCigcCM0oCCmh7bDlhDPHLEVv2qcCLd+7TeWii+r6s9YnjxZDTNGl3i0RzICXJiqph+KzRwxwipwD22Izzbm5nw5oIv7dmDA2+xwO6zU7H7Vk1fVm4uH2/au3b74PfAjDUIPPGG95ugwx+d3vI43uL+Mwh8vfiPOUmtc47n+Hcf/yXVNGRpEKSq/VtHVa+6ZmxRRyatbrtjvtvjtzHNchQL7JmB3GuMq4u1wrWPuzwzll9Bx0CG4IY7nChe8jp0w+6sT/I7f7kJt1JKXmqRPw1+LLJaZy527pc6jRtVqx7qccZznMUB65pjMSdOedtwSkQkE1E8JIp806jxRpBWPKSfksF0K0RLCfEvwggSlT33nFiETngSq0xJZHEKhF2VqrTHkPgLfds0hAudCqfYoG67Nx9fnqCx43LTllCQAA"
+    },
+    "closeout-evidence-publication-terminals.json": {
+      "bytes": 2381,
+      "sha256": "3d3ee28e7b0c27e71c3f3ac82e5fc2261e3eb0de61ee27a13bae332c1f24eb6c",
+      "mode": "0644",
+      "encoding": "gzip+base64",
+      "content": "H4sIAAAAAAAC/+1UXW/TMBR9368wfWJqnTgfTddKICEG2jvbA2JT5Ng3jbfUDrbTaoL9d+y0a1NWRDch8bI8WLp2zr3X5x6fHycIDVRhQC+B59TmrWWDGRrEJM5wRDDJLsl4NiazJArSs2QSnQ0JmREyGHmgUa1mkBdQKg0eNk05ARKzuEwITKM0PuOM0QRgnCbAo2zCizJNM7qBi7l0VZu2qAXLYSk4SJfu4tOHc58sKqdFNIGIkMmEjnlKswRYQooxmSZZmTBIk5TxaJOMUamkYLTOyzKnjEFjgbs0VrfQ/aBkfZ/blcrVylfdlitFDSZnFZXzfQBTiwWV3Li9by5G6Ee37k62B91mqBobVmoBhYZVWAgZzquutc05bUQ/1NAoE16AnH91lc+/hA1ooyStMZ2DtNjcibo2oS8lrAkXVMg+HOPb7/04MBUdbMKbx/2B9sMk29BYrlr7nEFd74p6NGjt0bs9DpTXQkJugKk1V/G4O3wYHcNZa/SaKmH3bvexH4VXTp8mvK8cWWGj1S0wx8hBvvBK6TurAUzoJey0k+GVFlbIOV6rFWswVmlqhdonlPUjpsGpwwpaBxXUrtS75/z75pAWEG1thdxF8Q7QT9O0ptqfMNf3WLd7XVbWNmYWer6qtggcqX+VUPAbt/55zTSUJqzc8DbKOl45h/RwqdALG7uWLtNGjEGwefEI+R4Rfo98b30JHpBb+j/l1octQM9hf4Blib3r9DePNrXjJ3LVcOoF/oTHa/mZGoudOa+o5o5qd5klSOpcL+xuYbCQxtK6Bo47xydTnJBgwdH2++mXGA2xgwdBEEpXagkH3hJ+fG/BreNpB48nWYaGTz+fMEad+aKN+Y78zwlyPYH2Kc3b4ekIjRGHGtYxPn2BIaWvhvRPDOnVe/6kLLfenDyc/ALLgOv0TQkAAA=="
     }
   },
   "limits": [
