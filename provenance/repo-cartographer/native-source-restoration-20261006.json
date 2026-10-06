@@ -1,6 +1,6 @@
 {
   "kind": "complete-publisher-repo-cartographer-source-native-restoration",
-  "observed_at_utc": "2026-10-06T06:11:29.060807+00:00",
+  "observed_at_utc": "2026-10-06T06:12:07.347227+00:00",
   "source_HEAD_before": "d295aa29d484298aafd1331db7d93ca7aa855b56",
   "original_ID": "a5519297-dcf5-4b77-b1eb-012e532827cf",
   "explicit_consumers": [
@@ -332,11 +332,329 @@
       "source-publication-acceptance.json",
       "recovery-publication-acceptance.json"
     ],
-    "closeout_evidence_publication": "pending complete public records before retirement"
+    "closeout_evidence_publication": "Complete public records signed and read back before exact no-follow retirement; final housekeeping record follows forward",
+    "all90_public_records_pre_cleanup_signed_HEAD": "f8bc40ca4a97e2057f79c78ad590fb9f9fc5474f",
+    "pre_cleanup_full_remote_tree_and_receipt_bytes_equal": true,
+    "pre_cleanup_complete_remote_files": [
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "bytes": 108444,
+        "sha256": "b64b0be9ba9b442f4c5f527b32b08e0ce25e4574177374b63f0161d624ef2868",
+        "full_remote_bytes_equal": true
+      },
+      {
+        "path": "provenance/repo-cartographer/native-source-restoration-20261006.json",
+        "bytes": 1234345,
+        "sha256": "b35c048014dcaed27ea0335800a09b4c996944b348e92f20992735cb90e20502",
+        "full_remote_bytes_equal": true
+      }
+    ],
+    "pre_cleanup_terminal_and_remote_checks": [
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "35s",
+          "/usr/bin/git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills",
+          "rev-parse",
+          "HEAD"
+        ],
+        "rc": 0,
+        "stdout_bytes": 41,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "30s",
+          "/opt/homebrew/bin/markdownlint-cli2",
+          "--config",
+          "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration/.markdownlint-cli2.jsonc",
+          "--no-globs",
+          "-"
+        ],
+        "rc": 0,
+        "stdout_bytes": 156,
+        "stderr": "",
+        "deadline_seconds": 30
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "35s",
+          "/usr/bin/git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration",
+          "diff",
+          "--check"
+        ],
+        "rc": 0,
+        "stdout_bytes": 0,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "35s",
+          "/usr/bin/git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration",
+          "diff",
+          "--name-only"
+        ],
+        "rc": 0,
+        "stdout_bytes": 111,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "35s",
+          "/usr/bin/git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration",
+          "add",
+          "provenance/agents-installed-2026-09-30.md",
+          "provenance/repo-cartographer/native-source-restoration-20261006.json"
+        ],
+        "rc": 0,
+        "stdout_bytes": 0,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "35s",
+          "/usr/bin/git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration",
+          "-c",
+          "user.name=Yang HENG",
+          "-c",
+          "user.email=hengyang.2003@tsinghua.org.cn",
+          "commit",
+          "-S",
+          "-m",
+          "Preserve repo-cartographer live recovery evidence before exact retirement"
+        ],
+        "rc": 0,
+        "stdout_bytes": 178,
+        "stderr": "`.pre-commit-config.yaml` config file not found. Skipping `pre-commit`.\n",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "35s",
+          "/usr/bin/git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration",
+          "rev-parse",
+          "HEAD"
+        ],
+        "rc": 0,
+        "stdout_bytes": 41,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "25s",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/commits/main"
+        ],
+        "rc": 0,
+        "stdout_bytes": 218744,
+        "stderr": "",
+        "deadline_seconds": 25
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "35s",
+          "/usr/bin/git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills",
+          "status",
+          "--porcelain"
+        ],
+        "rc": 0,
+        "stdout_bytes": 0,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "45s",
+          "/usr/bin/git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration",
+          "-c",
+          "credential.helper=",
+          "-c",
+          "credential.helper=!/opt/homebrew/bin/gh auth git-credential",
+          "push",
+          "--dry-run",
+          "https://github.com/HengYangDS/personal-agent-skills.git",
+          "HEAD:refs/heads/main"
+        ],
+        "rc": 0,
+        "stdout_bytes": 0,
+        "stderr": "To https://github.com/HengYangDS/personal-agent-skills.git\n   3c08e74..f8bc40c  HEAD -> main\n",
+        "deadline_seconds": 45
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "35s",
+          "/usr/bin/git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills",
+          "merge",
+          "--ff-only",
+          "f8bc40ca4a97e2057f79c78ad590fb9f9fc5474f"
+        ],
+        "rc": 0,
+        "stdout_bytes": 234,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "45s",
+          "/usr/bin/git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration",
+          "-c",
+          "credential.helper=",
+          "-c",
+          "credential.helper=!/opt/homebrew/bin/gh auth git-credential",
+          "push",
+          "https://github.com/HengYangDS/personal-agent-skills.git",
+          "HEAD:refs/heads/main"
+        ],
+        "rc": 0,
+        "stdout_bytes": 0,
+        "stderr": "To https://github.com/HengYangDS/personal-agent-skills.git\n   3c08e74..f8bc40c  HEAD -> main\n",
+        "deadline_seconds": 45
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "25s",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/commits/main"
+        ],
+        "rc": 0,
+        "stdout_bytes": 8407,
+        "stderr": "",
+        "deadline_seconds": 25
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "25s",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/trees/f8bc40ca4a97e2057f79c78ad590fb9f9fc5474f?recursive=1"
+        ],
+        "rc": 0,
+        "stdout_bytes": 999397,
+        "stderr": "",
+        "deadline_seconds": 25
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "35s",
+          "/usr/bin/git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills",
+          "ls-tree",
+          "-r",
+          "-t",
+          "f8bc40ca4a97e2057f79c78ad590fb9f9fc5474f"
+        ],
+        "rc": 0,
+        "stdout_bytes": 407211,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "25s",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/blobs/8819c6f31d46b0045e507667f578b9a2bda0ee86"
+        ],
+        "rc": 0,
+        "stdout_bytes": 149712,
+        "stderr": "",
+        "deadline_seconds": 25
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "25s",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/blobs/b735b46a52531c5e548fe195b4e3fc5680ab98c7"
+        ],
+        "rc": 0,
+        "stdout_bytes": 1700957,
+        "stderr": "",
+        "deadline_seconds": 25
+      }
+    ]
   },
   "housekeeping": {
-    "status": "Exact no-follow retirement preview accepted; all unique public records require signed publication before deletion.",
-    "observed_at_utc": "2026-10-06T06:11:29.060807+00:00",
+    "status": "accepted exact owned scratch retirement after signed complete-public-record publication and no-follow verification",
+    "observed_at_utc": "2026-10-06T06:12:07.347227+00:00",
     "controlled_retirement_roots": [
       "/Users/yheng/projects/personal-agent-skills/build/runtime/work/repo-cartographer-complete-20261006-3xeo_yhy",
       "/Users/yheng/projects/personal-agent-skills/build/evidence/repo-cartographer-complete-20261006"
@@ -3624,7 +3942,11 @@
     "no_exact_open_handles": true,
     "native_private_stores_metadata_only": true,
     "exact_owned_orphan_PID37758_retired": "SIGTERM after exact PID/PPID/PGID/UID/command/group check; no services changed",
-    "no_foreign_cleanup": true
+    "no_foreign_cleanup": true,
+    "manifest_entries_removed": 308,
+    "exact_retired_roots_absent": true,
+    "preserved_parents_and_sibling_identities": true,
+    "no_private_content_reads_hashes_or_exports": true
   },
   "public_records": {
     "dry-run.json": {
