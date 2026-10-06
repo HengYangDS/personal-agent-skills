@@ -22,9 +22,9 @@
     "source_patch": "provenance/skill-stack-doctor/full-host-adaptation.patch",
     "files": {
       "SKILL.md": {
-        "sha256": "215e626e9e32824a2382bee3db80262198e708d0791edcd3513a35d3b88762ed",
-        "mode": "0644",
-        "bytes": 15168
+        "bytes": 15937,
+        "sha256": "3102702fde7ea84835c5a97cdd1d5901e787b768224b9fc8585aebb91f7348bf",
+        "mode": "0644"
       }
     },
     "task_comparison": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/skill-improvement-completeness/task-comparison.json",
@@ -40,7 +40,8 @@
       "provenance/skill-stack-doctor/hermes-native-reload-reference.patch",
       "provenance/skill-stack-doctor/Claude-native-context-reference.patch",
       "provenance/skill-stack-doctor/native-caller-preflight-reference.patch",
-      "provenance/skill-stack-doctor/hermes-desktop-refresh-reference.patch"
+      "provenance/skill-stack-doctor/hermes-desktop-refresh-reference.patch",
+      "provenance/skill-stack-doctor/opencode-directory-reference.patch"
     ]
   },
   "prior_admission_evidence": {
@@ -107,9 +108,9 @@
     "level": "high",
     "basis": "Changes can alter future agent source/policy/tool selection; optional diagnostic benchmark/metric-pack/model paths have effects",
     "controls": "Exact current package and native owner, complete preimage/source/UI/references, same-model frozen task boundary, original same-ID update/rollback, no implicit installation/state/credential or foreground change",
-    "reviewed_entry_sha256": "215e626e9e32824a2382bee3db80262198e708d0791edcd3513a35d3b88762ed",
-    "reviewed_at_utc": "2026-10-05T22:27:43.436646+00:00",
-    "scope": "Existing complete source/task recipe with terminal/Desktop native refresh boundary correction. No new runtime, credential value authorization, live automatic integration or user-session refresh."
+    "reviewed_entry_sha256": "3102702fde7ea84835c5a97cdd1d5901e787b768224b9fc8585aebb91f7348bf",
+    "reviewed_at_utc": "2026-10-06T19:12:27.981909+00:00",
+    "scope": "Existing complete owning recipe, original OpenCode invocation-root/permission/owned-session cleanup correction; no model, consumer live policy or vendor mutation."
   },
   "historical_pre_complete_source_class": "locally maintained source-mapped host adaptation; original intellectual authorship unresolved",
   "historical_pre_complete_selection": {
@@ -431,5 +432,29 @@
       "receipt": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261006-hermes-desktop-refresh-recipe/recovery-forward-remote-acceptance-20261006.json",
       "whole_goal_complete": false
     }
+  },
+  "historical_risk_before_OpenCode_directory_reference_2026_10_07": {
+    "level": "high",
+    "basis": "Changes can alter future agent source/policy/tool selection; optional diagnostic benchmark/metric-pack/model paths have effects",
+    "controls": "Exact current package and native owner, complete preimage/source/UI/references, same-model frozen task boundary, original same-ID update/rollback, no implicit installation/state/credential or foreground change",
+    "reviewed_entry_sha256": "215e626e9e32824a2382bee3db80262198e708d0791edcd3513a35d3b88762ed",
+    "reviewed_at_utc": "2026-10-05T22:27:43.436646+00:00",
+    "scope": "Existing complete source/task recipe with terminal/Desktop native refresh boundary correction. No new runtime, credential value authorization, live automatic integration or user-session refresh."
+  },
+  "OpenCode_original_directory_reference_2026_10_07": {
+    "observed_at_utc": "2026-10-06T19:12:27.981909+00:00",
+    "source_patch": "provenance/skill-stack-doctor/opencode-directory-reference.patch",
+    "receipt": "provenance/native-stable-currency-20261006.json#native_20261007_opencode_directory_recipe_increment",
+    "full_preimage_record": "evidence/doctor-complete-preimage.md",
+    "complete_prior_source_preserved": true,
+    "same_ID": "f13af336-95bf-4127-8916-5085b9a4e086",
+    "same_consumers": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "original_three_consumer_fixture_fullread_update_withdraw_refusal_restore_rollback": true,
+    "model_performance_orreliability_claim": false,
+    "live_promotion_pending": true
   }
 }
