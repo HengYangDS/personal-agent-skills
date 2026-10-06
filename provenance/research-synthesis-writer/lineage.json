@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-lineage-v1",
   "package": "research-synthesis-writer",
-  "source_class": "historical locally maintained capture; intellectual originality and upstream ownership unresolved",
+  "source_class": "complete licensed same-task publisher forward source replacement with native host adaptations",
   "publisher_original_proven": false,
   "historical_archive": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/03/rollout-2026-07-03T20-12-56-019f27e5-7251-7cd1-85ca-5c7d190ffa80.jsonl",
   "historical_archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
@@ -21,9 +21,14 @@
     "preserved_capture": "provenance/research-synthesis-writer/reconstructed-pre-phase2"
   },
   "source_package_files_sha256": {
-    "SKILL.md": "ab9dd4e1f55bca67a18b5c19f18cc1ed29bd3b5fb4a6aeba84a648698a1054c1",
+    "Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "LICENSE": "1f86992fd4b410986bf7f8e20bedd6e253574dc9646fbf3c6c9f91353e8f8c96",
+    "NOTICE.md": "61baacce6f6ea74736fb5fd3160f8b6a05c1e3e542fb3cc1194485212653c2a5",
+    "SKILL.md": "eef9be3550bddb7e84ae638095e565877717e0433012165b58dd2a5b51d2e912",
     "agents/openai.yaml": "d83271a78aa86a8e336123881647c32adcfdcf3cd7d88cd562d49f9ba5181e14",
-    "assets/research-brief.md": "643dcb5889062dede31c60384e44126401192fbb01533511389a736d2610de5c"
+    "assets/research-brief.md": "643dcb5889062dede31c60384e44126401192fbb01533511389a736d2610de5c",
+    "references/cite-your-sources.md": "4af5c494c913c4c9d8d50a74ff3a8aa2f0305fb1caa250550aec92a160cb95c0",
+    "references/verify-before-send.md": "0088d5854e8d2cebd6c7880d346fa159df24aea37b3e23ef186e4477bfd52ce7"
   },
   "adaptation": {
     "changed_files": [],
@@ -32,7 +37,7 @@
   },
   "task_comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/writer-pack-batch-2026-09-26/comparison.json",
   "runtime_promotion": "separate guarded action; not asserted by this source commit",
-  "distribution_license": "not asserted",
+  "distribution_license": "MIT with exact upstream NOTICE and supplementary original Apache-2.0 text; package use does not remove third-party notice requirements.",
   "limits": [
     "A local Add event and backup do not prove first-ever authorship or absence of a publisher source.",
     "The historical backup UI metadata was not byte-read; selected bytes are from the successful local Add capture.",
@@ -60,5 +65,167 @@
     "reviewed_entry_sha256": "ab9dd4e1f55bca67a18b5c19f18cc1ed29bd3b5fb4a6aeba84a648698a1054c1",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "historical_pre_complete_source_class": "historical locally maintained capture; intellectual originality and upstream ownership unresolved",
+  "publisher_original_proven_for_current_selected_source": true,
+  "publisher_original_proven_boundary": "Exact immutable selected publisher bytes are retained; historical ancestry of the former local card is not asserted.",
+  "complete_source_repair_2026_10_06": {
+    "publisher": {
+      "repository": "https://github.com/andreaswasita/copilot-cowork-dojo",
+      "commit": "10605ba267c18dfd725a3507f4cf14b607a64e9a",
+      "primary_package": "skills/research-synthesis",
+      "files": [
+        {
+          "path": "skills/research-synthesis/SKILL.md",
+          "bytes": 4766,
+          "git_blob": "a7b963692a1245184e243371cea3a4ed42620428",
+          "sha256": "60f0069f321f96071a2f15584292fc9a4e9dbea66913e03d0ff468369c0852c4",
+          "mode": "0644"
+        },
+        {
+          "path": "skills/cite-your-sources/SKILL.md",
+          "bytes": 3773,
+          "git_blob": "7246c3f53c832694846302c8db643eed9b886c2c",
+          "sha256": "4beecffae65d414de53c8c43db4afb68e39c62036442df3f7170ef28d09e9a54",
+          "mode": "0644"
+        },
+        {
+          "path": "skills/verify-before-send/SKILL.md",
+          "bytes": 3906,
+          "git_blob": "170e0b59d53deb67cee8b84a994552682a8621c4",
+          "sha256": "ef4d409350f220349414cc9c77d32f0896a17215a6608cd4855890e21619cf96",
+          "mode": "0644"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1071,
+          "git_blob": "31446ac0bbf5a5d1ec87a08bdf8b3c1eab74a2a0",
+          "sha256": "1f86992fd4b410986bf7f8e20bedd6e253574dc9646fbf3c6c9f91353e8f8c96",
+          "mode": "0644"
+        },
+        {
+          "path": "NOTICE.md",
+          "bytes": 3168,
+          "git_blob": "6366e65055c82a08b1e5b06e05634193b991a1a3",
+          "sha256": "61baacce6f6ea74736fb5fd3160f8b6a05c1e3e542fb3cc1194485212653c2a5",
+          "mode": "0644"
+        },
+        {
+          "path": "Apache-2.0.txt",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "mode": "0644",
+          "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "root_notices_preserved": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "supplemental_original_license": "Apache-2.0.txt",
+      "historical_ancestor_proven": false,
+      "observed_at_utc": "2026-10-06T05:09:59.015162+00:00",
+      "reused_verified_exact_citation_and_verification_source": "meeting-doc-writer/publisher-dojo-20261006",
+      "complete_selected_package_directories": {
+        "skills/research-synthesis": [
+          {
+            "path": "skills/research-synthesis/SKILL.md",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "a7b963692a1245184e243371cea3a4ed42620428",
+            "size": 4766,
+            "url": "https://api.github.com/repos/andreaswasita/copilot-cowork-dojo/git/blobs/a7b963692a1245184e243371cea3a4ed42620428"
+          }
+        ],
+        "skills/cite-your-sources": [
+          {
+            "path": "skills/cite-your-sources/SKILL.md",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "7246c3f53c832694846302c8db643eed9b886c2c",
+            "size": 3773,
+            "url": "https://api.github.com/repos/andreaswasita/copilot-cowork-dojo/git/blobs/7246c3f53c832694846302c8db643eed9b886c2c"
+          }
+        ],
+        "skills/verify-before-send": [
+          {
+            "path": "skills/verify-before-send/SKILL.md",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "170e0b59d53deb67cee8b84a994552682a8621c4",
+            "size": 3906,
+            "url": "https://api.github.com/repos/andreaswasita/copilot-cowork-dojo/git/blobs/170e0b59d53deb67cee8b84a994552682a8621c4"
+          }
+        ]
+      }
+    },
+    "source_manifest": [
+      {
+        "path": "Apache-2.0.txt",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "mode": "0644"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 1071,
+        "sha256": "1f86992fd4b410986bf7f8e20bedd6e253574dc9646fbf3c6c9f91353e8f8c96",
+        "mode": "0644"
+      },
+      {
+        "path": "NOTICE.md",
+        "bytes": 3168,
+        "sha256": "61baacce6f6ea74736fb5fd3160f8b6a05c1e3e542fb3cc1194485212653c2a5",
+        "mode": "0644"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 9548,
+        "sha256": "eef9be3550bddb7e84ae638095e565877717e0433012165b58dd2a5b51d2e912",
+        "mode": "0644"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "bytes": 232,
+        "sha256": "d83271a78aa86a8e336123881647c32adcfdcf3cd7d88cd562d49f9ba5181e14",
+        "mode": "0644"
+      },
+      {
+        "path": "assets/research-brief.md",
+        "bytes": 1023,
+        "sha256": "643dcb5889062dede31c60384e44126401192fbb01533511389a736d2610de5c",
+        "mode": "0644"
+      },
+      {
+        "path": "references/cite-your-sources.md",
+        "bytes": 5263,
+        "sha256": "4af5c494c913c4c9d8d50a74ff3a8aa2f0305fb1caa250550aec92a160cb95c0",
+        "mode": "0644"
+      },
+      {
+        "path": "references/verify-before-send.md",
+        "bytes": 5196,
+        "sha256": "0088d5854e8d2cebd6c7880d346fa159df24aea37b3e23ef186e4477bfd52ce7",
+        "mode": "0644"
+      }
+    ],
+    "same_live_ID": "7dbba5a0-70a0-4492-8bb6-41c5aac83e47",
+    "unchanged_UI_assets": true,
+    "adaptation_patches": [
+      "provenance/research-synthesis-writer/patches/SKILL.md.diff",
+      "provenance/research-synthesis-writer/patches/previous-entry-to-complete.diff",
+      "provenance/research-synthesis-writer/patches/references-cite-your-sources.md.diff",
+      "provenance/research-synthesis-writer/patches/references-verify-before-send.md.diff"
+    ],
+    "adaptation_reasons": [
+      "Preserve native package ID and precise current discovery description.",
+      "Keep original complete five-stage pipeline, examples, citation discipline, pitfalls and verification.",
+      "Bring full citation and verification into the package with immutable upstream originals and exact patches.",
+      "Retain baseline research brief, literature review and scan modes without inventing recommendations, numeric agreement gates or source quotas.",
+      "Preserve unknowns, method/population/time differences, source dependence, evidence thresholds and local applicability.",
+      "No implicit Copilot/M365 dependencies, sending, installation, task or memory effects."
+    ],
+    "runtime_status": "candidate only; current live source unchanged; original native lifecycle qualification required",
+    "receipt": "provenance/research-synthesis-writer/native-source-restoration-20261006.json"
   }
 }
