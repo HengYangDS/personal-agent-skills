@@ -1,0 +1,49 @@
+{
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "answer-me-with-html",
+  "observed_at_utc": "2026-10-06T12:30:16.404125+00:00",
+  "source_class": "Complete unmodified stable publisher package with the original root MIT notice copied into its redistributable package",
+  "publisher_original_proven": true,
+  "runtime_owner": "Original Skills Manager",
+  "publisher_source": {
+    "repository": "https://github.com/QingYunA/answer-me-with-html",
+    "tag": "v0.4.12",
+    "commit": "ad242ca80c4ac729ff268d3e5a103f13cad6fd6b",
+    "package_path": "skills/answer-me-with-html",
+    "license_path": "LICENSE",
+    "release_url": "https://github.com/QingYunA/answer-me-with-html/releases/tag/v0.4.12",
+    "complete_files": [
+      {
+        "path": "SKILL.md",
+        "bytes": 16684,
+        "sha256": "ed8c48dfb581ca7969f9ca52bfdf862c0aa5bdff94d577ce1f4247261804697d",
+        "mode": "0644"
+      },
+      {
+        "path": "scripts/am.mjs",
+        "bytes": 355983,
+        "sha256": "0a6fe3034c13ba02cab4a853b65966ed112bb4ab928d81190f6316fddc83f10b",
+        "mode": "0755"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 1089,
+        "sha256": "752a1a34b40ae8e64e86f546ec699a691aff573179e1f96997e82757b2ee5d3f",
+        "mode": "0644"
+      }
+    ]
+  },
+  "distribution_owner": "Existing personal-agent-skills source repository; one complete package through original Manager, no parallel installation",
+  "original_manager_id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
+  "explicit_consumers": [
+    "claude_code",
+    "codex"
+  ],
+  "promotion_status": "Complete candidate source and notice only; native source binding and live full-read acceptance pending",
+  "reason": "Original native Git subpath importer omits the repository-root MIT notice; the existing complete-source maintenance repository retains all three original files for native same-ID updates",
+  "publisher_content_formatted_or_shortened": false,
+  "limits": [
+    "This is a publisher source update, not proof of historical authorship, running-session reload or natural-trigger reliability."
+  ],
+  "acceptance_receipt": "provenance/native-stable-supply-20261006.json"
+}
