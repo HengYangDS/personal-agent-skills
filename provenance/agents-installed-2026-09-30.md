@@ -920,3 +920,7 @@ This record defines and applies the evaluation rules. It does not complete the w
 ## Original ToolHive Cursor native integration and exact closeout
 
 [Complete dated evidence, original failures and scope](https://github.com/HengYangDS/personal-agent-skills/blob/7be4642f7525b498732de94609dbcbaa5816521a/provenance/agents-installed-2026-09-30.md#L2434-L2446). Preserved historical record; not a new current-state or completion claim.
+
+## Complete Grill Me publisher method and native lifecycle
+
+The existing `grill-me` now contains the complete stable Matt Pocock `grilling` method from v1.3.1, both full publisher guides and MIT notice. Its host one-question workflow, ID, UI and eight selected consumers are preserved; this is a sourced forward adaptation, not proof of the former host entry's ancestry. Seven immutable originals and exact reversible patches are retained in [lineage](grill-me/lineage.json). The original Codex, Claude and Hermes isolated same-ID update/full-read/withdrawal-refusal/restoration/exact-old-rollback journeys passed; Claude's first isolated-HOME startup failure and its qualified native-HOME/owned-config recovery are retained. Signed source publication, original live update/readback, native recovery and exact fixture cleanup are still pending in the [complete receipt](grill-me/native-source-restoration-20261006.json). This does not claim broad natural triggering, running-user-session reload or model superiority.
