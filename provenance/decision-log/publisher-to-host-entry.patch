@@ -1,0 +1,80 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -1,7 +1,75 @@
+ ---
+-name: architecture-decision-records
+-description: Write and maintain Architecture Decision Records (ADRs) following best practices for technical decision documentation. Use when documenting significant technical decisions, reviewing past architectural choices, or establishing decision processes.
++name: decision-log
++description: Use when recording durable engineering decisions, tradeoffs, accepted or rejected options, authority boundaries, or workstation policy conclusions.
+ ---
++
++# Decision Log
++
++Capture a decision so later work can reuse its reasoning without replaying the whole discussion.
++
++## Workflow
++
++1. State the decision in one sentence.
++2. Record the owner, context, constraints, options, and evidence.
++3. Explain why each material option was accepted or rejected.
++4. Record consequences, follow-up triggers, expiry conditions, and reversibility.
++5. Save or report it in the user's requested durable authority.
++
++## Rules
++
++- Separate the decision from implementation status.
++- Include evidence paths or links when available.
++- Mark unresolved questions and explicit conditions for revisiting the decision.
++- Do not invent consensus.
++
++## Durable record minimum
++
++Use this order when the user has not supplied a format:
++
++```markdown
++# Decision: <one-sentence conclusion>
++
++- Date / owner:
++- Status: proposed | accepted | superseded | expired
++- Context and constraints:
++- Options considered:
++- Decision and rationale:
++- Evidence:
++- Consequences and follow-up:
++- Revisit trigger / expiry / reversibility:
++- Authority and scope boundary:
++```
++
++Do not write to a durable system unless the user or its owning workflow has
++authorized that write. Otherwise return the completed record and the intended
++authority location.
++
++Read [`references/operating-contract.md`](references/operating-contract.md) when the decision is high-impact, contested, temporary, or must survive a handoff.
++
++## Complete publisher workflow
++
++Use the complete publisher workflow below for durable engineering decisions.
++Keep the user's existing record format, statuses, owner and authoritative
++destination. This Skill documents decisions; it does not approve an option or
++make follow-up implementation complete.
++
++Read [the operating contract](references/operating-contract.md) for high-impact,
++contested, temporary or handoff-critical records. The required owner, evidence,
++scope, expiry, revisit and reversibility fields remain applicable. Return a
++draft if the destination has not authorized a write; never invent consensus.
++
++The publisher templates and directory examples illustrate decision records,
++not this machine's current facts or a requirement to create an ADR tree,
++install `adr-tools`, notify a team, open tickets or obtain an arbitrary number
++of reviewers. Use a current primary source for any actual technology
++comparison; tutorial database claims and versions are not current evidence.
++Apply the actual repository's native decision and review contract.
++For the RFC example, use valid code fences in the produced record; its nested
++triple-backtick source sample is retained unchanged for source fidelity.
++
++The [complete original entry](references/architecture-decision-records/SKILL.md)
++and [original MIT license](LICENSE) are retained byte-for-byte. The full
++publisher body follows, without shortening or reformatting it.
+ 
+ # Architecture Decision Records
+ 

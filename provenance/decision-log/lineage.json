@@ -83,5 +83,71 @@
     "reviewed_entry_sha256": "c5360165962af0eb6d1bdad0f9a16049bbf8bed216b9eb0f33661bda09799f52",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "complete_publisher_source_replacement_2026_10_06": {
+    "observed_at_utc": "2026-10-06T07:21:12.234485+00:00",
+    "publisher_repository": "wshobson/agents",
+    "publisher_commit": "46891e7e60da0e52baf1050b7b6391b64e84c6d9",
+    "publisher_package": "plugins/documentation-generation/skills/architecture-decision-records",
+    "source_class": "Complete role-matched forward source integration; historical ancestry of prior card remains unproved",
+    "original_entry_bytes": 12730,
+    "complete_original_entry_sha256": "f8928e30d37eb7654e18adc93c752b43e7272f88054fba5a7813b434779c50e6",
+    "complete_original_files": [
+      "references/architecture-decision-records/SKILL.md",
+      "LICENSE"
+    ],
+    "complete_candidate_manifest": [
+      {
+        "path": "LICENSE",
+        "bytes": 1068,
+        "sha256": "f89abb55d9f073f38f1703e4518f0613c788c6174be7f13b8dfe48a1c076c746",
+        "mode": "0644"
+      },
+      {
+        "path": "NOTICE.md",
+        "bytes": 1720,
+        "sha256": "52d449f90be605898df6aeb8fc39cbc0d8debf8a7a982578721e74082014dc54",
+        "mode": "0644"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 15440,
+        "sha256": "31d519e39d6f9340f7eee1f1f478eed60c7cb3dad98258c72c55af5aee6fe0e2",
+        "mode": "0644"
+      },
+      {
+        "path": "references/architecture-decision-records/SKILL.md",
+        "bytes": 12730,
+        "sha256": "f8928e30d37eb7654e18adc93c752b43e7272f88054fba5a7813b434779c50e6",
+        "mode": "0644"
+      },
+      {
+        "path": "references/operating-contract.md",
+        "bytes": 1994,
+        "sha256": "e57c2c5cf94b26f89ddc39d953c8370ebf1a89a3359adc91c68d071c19d60610",
+        "mode": "0644"
+      }
+    ],
+    "original_manager_ID": "5cf4526d-f377-4d0c-9759-438c19276cc2",
+    "selected_consumers": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "description_and_existing_host_body_and_operating_contract_preserved": true,
+    "no_original_Markdown_formatted": true,
+    "complete_original_body_retained_in_active_entry": true,
+    "adaptations": [
+      "Existing name, description, full host procedure and operating contract retained",
+      "Qualified integration header; publisher templates remain examples, not authorization/current facts",
+      "Exact complete publisher entry and original MIT license retained",
+      "Publisher nested RFC fencing limitation disclosed without source mutation"
+    ],
+    "license": "Exact original MIT, Copyright 2024 Seth Hobson",
+    "native_fixture_lifecycle": "Original Codex/Claude/Hermes final exact five-file same-ID update/withdraw/refusal/restore/old rollback accepted; populated Hermes comments/modes/full-state preserved",
+    "receipt": "native-source-restoration-20261006.json",
+    "model_turns": 0,
+    "running_user_session_refresh_accepted": false,
+    "whole_goal_complete": false
   }
 }
