@@ -579,11 +579,244 @@
       "persistent_backup_identity_remote_and_key_unchanged": true
     },
     "source_receipt_final_publication": "pending before exact owned retirement",
-    "original_native_failed_transport_receipt_retained": true
+    "original_native_failed_transport_receipt_retained": true,
+    "complete_public_record_signed_HEAD": "d17742819d117a5c8d2645ced9564ce4676fc030",
+    "complete_public_record_count": 86,
+    "complete_public_record_full_remote_readback_accepted": true,
+    "complete_public_record_remote_tree_entries": 3585,
+    "complete_public_record_publication_commands": [
+      {
+        "command": [
+          "git",
+          "diff",
+          "--name-only"
+        ],
+        "rc": 0,
+        "stdout_bytes": 107,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "git",
+          "diff",
+          "--cached",
+          "--name-only"
+        ],
+        "rc": 0,
+        "stdout_bytes": 0,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "git",
+          "rev-parse",
+          "HEAD"
+        ],
+        "rc": 0,
+        "stdout_bytes": 41,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills",
+          "rev-parse",
+          "HEAD"
+        ],
+        "rc": 0,
+        "stdout_bytes": 41,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/commits/main"
+        ],
+        "rc": 0,
+        "stdout_bytes": 138154,
+        "stderr": "",
+        "deadline_seconds": 25
+      },
+      {
+        "command": [
+          "git",
+          "add",
+          "--",
+          "provenance/agents-installed-2026-09-30.md",
+          "provenance/review-router/native-source-restoration-20261006.json"
+        ],
+        "rc": 0,
+        "stdout_bytes": 0,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "git",
+          "-c",
+          "user.name=Yang HENG",
+          "-c",
+          "user.email=hengyang.2003@tsinghua.org.cn",
+          "commit",
+          "-S",
+          "-m",
+          "Preserve review-router native recovery evidence before exact retirement"
+        ],
+        "rc": 0,
+        "stdout_bytes": 176,
+        "stderr": "`.pre-commit-config.yaml` config file not found. Skipping `pre-commit`.\n",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "git",
+          "rev-parse",
+          "HEAD"
+        ],
+        "rc": 0,
+        "stdout_bytes": 41,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "git",
+          "verify-commit",
+          "d17742819d117a5c8d2645ced9564ce4676fc030"
+        ],
+        "rc": 0,
+        "stdout_bytes": 0,
+        "stderr": "Good \"git\" signature for hengyang.2003@tsinghua.org.cn with ED25519 key SHA256:ZfSrDswWahkJTv2JA7kUT2GR1HJGnsah00pB1vtGDF0\n",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills",
+          "status",
+          "--porcelain"
+        ],
+        "rc": 0,
+        "stdout_bytes": 0,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills",
+          "merge",
+          "--ff-only",
+          "d17742819d117a5c8d2645ced9564ce4676fc030"
+        ],
+        "rc": 0,
+        "stdout_bytes": 234,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "git",
+          "-c",
+          "credential.helper=",
+          "-c",
+          "credential.helper=!/opt/homebrew/bin/gh auth git-credential",
+          "push",
+          "--dry-run",
+          "https://github.com/HengYangDS/personal-agent-skills.git",
+          "HEAD:refs/heads/main"
+        ],
+        "rc": 0,
+        "stdout_bytes": 0,
+        "stderr": "To https://github.com/HengYangDS/personal-agent-skills.git\n   1a62e21..d177428  HEAD -> main\n",
+        "deadline_seconds": 45
+      },
+      {
+        "command": [
+          "git",
+          "-c",
+          "credential.helper=",
+          "-c",
+          "credential.helper=!/opt/homebrew/bin/gh auth git-credential",
+          "push",
+          "https://github.com/HengYangDS/personal-agent-skills.git",
+          "HEAD:refs/heads/main"
+        ],
+        "rc": 0,
+        "stdout_bytes": 0,
+        "stderr": "To https://github.com/HengYangDS/personal-agent-skills.git\n   1a62e21..d177428  HEAD -> main\n",
+        "deadline_seconds": 45
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/commits/main"
+        ],
+        "rc": 0,
+        "stdout_bytes": 8858,
+        "stderr": "",
+        "deadline_seconds": 25
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/trees/d17742819d117a5c8d2645ced9564ce4676fc030?recursive=1"
+        ],
+        "rc": 0,
+        "stdout_bytes": 1005862,
+        "stderr": "",
+        "deadline_seconds": 25
+      },
+      {
+        "command": [
+          "git",
+          "ls-tree",
+          "-r",
+          "-t",
+          "d17742819d117a5c8d2645ced9564ce4676fc030"
+        ],
+        "rc": 0,
+        "stdout_bytes": 409832,
+        "stderr": "",
+        "deadline_seconds": 35
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/blobs/39a4eaa586f0da7bdf94cbaa153899ad19bde653"
+        ],
+        "rc": 0,
+        "stdout_bytes": 151386,
+        "stderr": "",
+        "deadline_seconds": 25
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/blobs/b6801b728e5d65256bd295affac18367652cf789"
+        ],
+        "rc": 0,
+        "stdout_bytes": 1506405,
+        "stderr": "",
+        "deadline_seconds": 25
+      }
+    ]
   },
   "housekeeping": {
-    "status": "Exact no-follow retirement preview accepted; signed complete-public-record publication required before removal",
-    "observed_at_utc": "2026-10-06T06:34:55.814754+00:00",
+    "status": "Accepted exact owned scratch retirement after signed complete-public-record remote readback",
+    "observed_at_utc": "2026-10-06T06:35:41.365454+00:00",
     "controlled_retirement_roots": [
       "/Users/yheng/projects/personal-agent-skills/build/runtime/work/review-router-complete-20261006",
       "/Users/yheng/projects/personal-agent-skills/build/evidence/review-router-complete-20261006"
@@ -3477,7 +3710,11 @@
     "no_exact_open_handles": true,
     "native_private_stores_metadata_only": true,
     "exact_owned_orphan_PID22018_retired": "SIGTERM after exact PID/PPID/PGID/UID/command/group check; no services changed",
-    "no_foreign_cleanup": true
+    "no_foreign_cleanup": true,
+    "manifest_entries_removed": 271,
+    "exact_retired_roots_absent": true,
+    "preserved_parents_and_sibling_identities": true,
+    "no_private_content_reads_hashes_or_exports": true
   },
   "public_records": {
     "candidate-manifest.json": {
