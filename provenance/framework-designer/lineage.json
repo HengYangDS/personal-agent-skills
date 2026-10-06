@@ -76,5 +76,92 @@
     "reviewed_entry_sha256": "fd129055b49bc9ec6e52e72c52a88648ce0eaf11ab1f083f06dc9b929652b035",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "upstream_role_recheck_2026_10_06": {
+    "observed_at_utc": "2026-10-06T08:44:05.047119+00:00",
+    "unchanged_source_HEAD": "44dd0d9fbe5285e39be4c499a7bed83d07b06169",
+    "question": "Find a complete same-role publisher source for general conceptual frameworks, taxonomies, operating models and evaluation rubrics; do not substitute software framework wiring or an academic-only interview.",
+    "current_source_parity": [
+      {
+        "path": "SKILL.md",
+        "bytes": 1543,
+        "sha256": "fd129055b49bc9ec6e52e72c52a88648ce0eaf11ab1f083f06dc9b929652b035",
+        "source_capture_and_physical_library_equal": true
+      },
+      {
+        "path": "agents/openai.yaml",
+        "bytes": 224,
+        "sha256": "afb4633bfb3214ec91cc317871fb85a28f775fe6a447e1fed25dbd6cb16aeb7f",
+        "source_capture_and_physical_library_equal": true
+      }
+    ],
+    "parity_is_not_content_sufficiency_or_original_authorship": true,
+    "queries": {
+      "github_code": [
+        "\"name: framework-designer\" filename:SKILL.md",
+        "\"name: framework-builder\" filename:SKILL.md",
+        "\"mental models\" \"framework\" filename:SKILL.md",
+        "\"operating model\" \"framework\" filename:SKILL.md",
+        "\"conceptual framework\" filename:SKILL.md"
+      ],
+      "original_manager_marketplace": [
+        "framework design",
+        "\"framework-designer\""
+      ],
+      "public_search": [
+        "agent skills \"framework designer\" \"SKILL.md\" conceptual operating models taxonomy",
+        "\"framework-designer\" \"skill\""
+      ]
+    },
+    "candidate_decisions": [
+      {
+        "repository": "yipng05-max/-skills",
+        "commit": "e85ec13d15aa9b3fc73b692f43be2015684c85cc",
+        "path": "conceptual-framework-builder",
+        "entry_blob": "a92c76f5a27b4d88abacfef5454929c7cbb6cff7",
+        "entry_bytes": 12145,
+        "reference_blob": "ab03657c2fae8282691a16ff980393031213057b",
+        "reference_bytes": 5998,
+        "repository_license": "MIT",
+        "decision": "not a same-role replacement",
+        "reason": "Complete original is specifically a Ravitch/Riggan academic research/degree-paper interview. It requires eight sequential user-confirmed stages and baoyu-infographic rendering; neither silently replaces a general operating-model/rubric design task."
+      },
+      {
+        "repository": "Przemocny/strategic-frameworks",
+        "registry_source": "https://github.com/majiayu000/claude-skill-registry-data/blob/f69a4fd2958f66f0ef65b3c669badc19373cfc3b/data/discover-framework/metadata.json",
+        "paths": [
+          "skills/discover-framework/SKILL.md",
+          "skills/choose-framework/SKILL.md"
+        ],
+        "license_from_registry": "NOASSERTION; restricted",
+        "upstream_repo_api_status": 404,
+        "decision": "unqualified for redistribution or replacement",
+        "reason": "Registry recipe selects/adds existing named business frameworks to its own dual library and index; primary permission currently unavailable. 404 is not proof of nonexistence."
+      },
+      {
+        "source": "https://www.skillsdirectory.com/skills/paulpas-framework-design",
+        "decision": "different task",
+        "reason": "Software framework interface/adaptor blueprints, not general conceptual framework construction."
+      },
+      {
+        "source": "https://mcpmarket.com/tools/skills/brace-sla-framework-designer",
+        "decision": "different task",
+        "reason": "Support SLA tiers, response matrices and escalation, not a general framework designer."
+      },
+      {
+        "source": "https://skills.rest/skill/framework-architect",
+        "decision": "different task",
+        "reason": "Playwright/Selenium/Appium project scaffolding, not conceptual or operating-model design."
+      }
+    ],
+    "decision": "Keep current ID and consumer choices unchanged. This bounded search has not yet qualified a complete same-role external replacement; the procedural-sufficiency requirement remains open. Do not pad the entry, falsely assert no upstream exists or silently install a different-domain package.",
+    "content_changed": false,
+    "new_installs": [],
+    "whole_goal_complete": false,
+    "next_action": {
+      "owner": "existing framework-designer source owner in this chat",
+      "action": "Evaluate a materially relevant same-role primary publisher candidate or an actual diagnosed task gap; preserve complete source and explicit selections through the original Manager. Do not repeat the already rejected different-role candidates.",
+      "review_date": "2026-10-07"
+    }
   }
 }
