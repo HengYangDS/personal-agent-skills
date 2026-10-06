@@ -25,22 +25,20 @@
   "selected_package": {
     "files": [
       {
-        "path": "SKILL.md",
-        "bytes": 14884,
-        "sha256": "5dafd0c44a3aabf11cae5bcb34f6fcc24dfa5c01ba6e0d3176bce997f4d68bc8",
-        "git_blob": "820d6d981f90b7802e0ea8b75bb966a3d78b8d0f",
-        "git_mode": "100644",
-        "mode": 420
-      },
-      {
         "path": "LICENSE",
         "bytes": 1068,
         "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "mode": "0644",
         "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
-        "git_mode": "100644",
-        "mode": 420,
-        "original_publisher_path": "LICENSE",
-        "packaging_addition": true
+        "git_mode": "100644"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 14886,
+        "sha256": "e83d34f52ff12dd8a7c5134cd7e8140ea4541ec65e204f8a1e4cd366e30c4192",
+        "mode": "0644",
+        "git_blob": "3e2e37f8f4fba2c66f9f1599eaf01a55ae3f3e33",
+        "git_mode": "100644"
       }
     ],
     "file_count": 2,
@@ -107,5 +105,51 @@
     "eight_consumer_choices_preserved": true,
     "local_maintenance_not_original_authorship": true,
     "whole_goal_complete": false
+  },
+  "stable_source_review_20261006": {
+    "observed_at_utc": "2026-10-06T13:10:10.531621+00:00",
+    "publisher_repository": "addyosmani/agent-skills",
+    "stable_release": "0.6.12",
+    "publisher_commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+    "complete_source_manifest": [
+      {
+        "path": "LICENSE",
+        "bytes": 1068,
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "mode": "0644",
+        "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+        "git_mode": "100644"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 14886,
+        "sha256": "e83d34f52ff12dd8a7c5134cd7e8140ea4541ec65e204f8a1e4cd366e30c4192",
+        "mode": "0644",
+        "git_blob": "3e2e37f8f4fba2c66f9f1599eaf01a55ae3f3e33",
+        "git_mode": "100644"
+      }
+    ],
+    "original_live_ID": "5fbca808-7b15-4320-aa40-b93ca4530bf0",
+    "explicit_consumers_preserved": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "kimi",
+      "opencode"
+    ],
+    "content_change": "Complete original publisher package update, unchanged root MIT notice included",
+    "publisher_sources_formatted_or_shortened": false,
+    "fixtures": {
+      "original_Codex_Claude_same_connection_full_read_withdraw_refuse_restore_exact_old_rollback": true,
+      "original_Hermes_same_connection_full_read_withdraw_refuse_restore_exact_old_rollback": true,
+      "native_policies_unmodified": true,
+      "model_turns": 0
+    },
+    "live_promotion": "Pending exact signed source remote readback and original same-ID Manager update",
+    "receipt": "provenance/native-stable-supply-20261006.json",
+    "historical_publisher_and_prior_acceptance_fields": "Retained unchanged as dated history, not substituted for this source readback"
   }
 }
