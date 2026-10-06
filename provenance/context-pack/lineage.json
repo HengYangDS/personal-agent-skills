@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-lineage-v1",
   "package": "context-pack",
-  "source_class": "successful local Add of selected package bytes observed; external influence and first-ever authorship unresolved",
+  "source_class": "Complete licensed publisher context-layer workflow with original continuation scope and source-mapped host contract; historical intellectual ancestry unresolved",
   "publisher_original_proven": false,
   "independent_intellectual_originality_proven": false,
   "observed_at_utc": "2026-09-26T13:53:23.226840+00:00",
@@ -65,5 +65,243 @@
     "reviewed_entry_sha256": "200215a66a2e012ce85f2f511787f70b174e7a6dd1851fe88f276308de7f93f7",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "source_package_files_sha256": {
+    "LICENSE": "647be3627523a56f89ef7946d493d59dbf5c01a4ed3cd7a9d6562d1da7e0e665",
+    "NOTICE.md": "a4e64c8dd097a8e8d7d56dd95fba3f517b8bec1393db30e7ef18957a206e2eb9",
+    "SKILL.md": "a1bf82b8a64afc746118c916d52fdfb478f16c197abd43acafc34b18d3380f3b",
+    "agents/openai.yaml": "5a8e40a7996e0ad4567f174b4440860320ca6e72c42070d2a77431e44ea2d06d",
+    "assets/context_package_template.md": "0ad69ba762bac81bdfa1a21d7ff6d444e047e5af2bbf45a3cab642db27dad03e",
+    "references/context_layering_guide.md": "f383fb98e4a730bc25b2f832889c6758c5d943b1f04722f665bf362ff68d06ad",
+    "references/context_quality_rubric.md": "1249ba67748458792c0b72bf4379c5300f1a8c5fc86cd69bd8d2193fdb5c894c",
+    "scripts/context_bundler.py": "1903009e559106b6a83f7550eea701898da865d1bc527ec70d15023ad5145fff",
+    "scripts/token_counter.py": "bdb774364a375ef88b35e8e77995710b7289de21a490202a89dece020a8b7f1f"
+  },
+  "complete_source_repair_2026_10_06": {
+    "publisher": {
+      "repository": "https://github.com/nimrodfisher/data-analytics-skills",
+      "revision": "9449d363e1ae43cf1706c73bebc16774e339c427",
+      "commit_date": "2026-09-25T08:11:16Z",
+      "package_path": "06-workflow-optimization/context-packager",
+      "source_files": [
+        {
+          "path": "06-workflow-optimization/context-packager/SKILL.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f6c229ecf30e9943592a7081dc9547183a45d95c",
+          "size": 2014
+        },
+        {
+          "path": "06-workflow-optimization/context-packager/assets/context_package_template.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "6e323c01004aa984819561803e072abe30f435de",
+          "size": 2758
+        },
+        {
+          "path": "06-workflow-optimization/context-packager/references/context_layering_guide.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "13aea6d4810dff7bd7fe309d6e39e3df03b80807",
+          "size": 3532
+        },
+        {
+          "path": "06-workflow-optimization/context-packager/references/context_quality_rubric.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b16c7ff8b08d099c9a6a202914b209af48e93074",
+          "size": 2614
+        },
+        {
+          "path": "06-workflow-optimization/context-packager/scripts/context_bundler.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "cfe9916c8340eb0df38ce3cb78758b7e14307534",
+          "size": 3905
+        },
+        {
+          "path": "06-workflow-optimization/context-packager/scripts/token_counter.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "e0479e1f88b3e8ed95acbcd691844b81633db585",
+          "size": 3470
+        },
+        {
+          "path": "LICENSE",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b759b87c5147689d2b9d76c8fbe16c4c4763528c",
+          "size": 1070
+        }
+      ],
+      "upstream_stable_release": "No published releases observed; immutable current non-preview source revision.",
+      "observed_at_utc": "2026-10-06T05:34:51.111288+00:00",
+      "full_originals_not_formatted": true,
+      "API_commands": [
+        {
+          "args": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/nimrodfisher/data-analytics-skills/commits/9449d363e1ae43cf1706c73bebc16774e339c427"
+          ],
+          "rc": 0,
+          "stderr": "",
+          "stdout_bytes": 6320,
+          "deadline_seconds": 20
+        },
+        {
+          "args": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/nimrodfisher/data-analytics-skills/git/trees/9449d363e1ae43cf1706c73bebc16774e339c427?recursive=1"
+          ],
+          "rc": 0,
+          "stderr": "",
+          "stdout_bytes": 86002,
+          "deadline_seconds": 20
+        },
+        {
+          "args": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/nimrodfisher/data-analytics-skills/git/blobs/f6c229ecf30e9943592a7081dc9547183a45d95c"
+          ],
+          "rc": 0,
+          "stderr": "",
+          "stdout_bytes": 3078,
+          "deadline_seconds": 20
+        },
+        {
+          "args": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/nimrodfisher/data-analytics-skills/git/blobs/6e323c01004aa984819561803e072abe30f435de"
+          ],
+          "rc": 0,
+          "stderr": "",
+          "stdout_bytes": 4104,
+          "deadline_seconds": 20
+        },
+        {
+          "args": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/nimrodfisher/data-analytics-skills/git/blobs/13aea6d4810dff7bd7fe309d6e39e3df03b80807"
+          ],
+          "rc": 0,
+          "stderr": "",
+          "stdout_bytes": 5170,
+          "deadline_seconds": 20
+        },
+        {
+          "args": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/nimrodfisher/data-analytics-skills/git/blobs/b16c7ff8b08d099c9a6a202914b209af48e93074"
+          ],
+          "rc": 0,
+          "stderr": "",
+          "stdout_bytes": 3906,
+          "deadline_seconds": 20
+        },
+        {
+          "args": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/nimrodfisher/data-analytics-skills/git/blobs/cfe9916c8340eb0df38ce3cb78758b7e14307534"
+          ],
+          "rc": 0,
+          "stderr": "",
+          "stdout_bytes": 5682,
+          "deadline_seconds": 20
+        },
+        {
+          "args": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/nimrodfisher/data-analytics-skills/git/blobs/e0479e1f88b3e8ed95acbcd691844b81633db585"
+          ],
+          "rc": 0,
+          "stderr": "",
+          "stdout_bytes": 5084,
+          "deadline_seconds": 20
+        },
+        {
+          "args": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/nimrodfisher/data-analytics-skills/git/blobs/b759b87c5147689d2b9d76c8fbe16c4c4763528c"
+          ],
+          "rc": 0,
+          "stderr": "",
+          "stdout_bytes": 1776,
+          "deadline_seconds": 20
+        }
+      ]
+    },
+    "originals": "provenance/context-pack/publisher-context-packager-20261006",
+    "previous_package": "provenance/context-pack/pre-full-source-20261006",
+    "adaptation_patch": "provenance/context-pack/full-publisher-host-adaptation.patch",
+    "previous_entry_patch": "provenance/context-pack/previous-entry-to-complete.patch",
+    "source_manifest": [
+      {
+        "path": "LICENSE",
+        "bytes": 1070,
+        "sha256": "647be3627523a56f89ef7946d493d59dbf5c01a4ed3cd7a9d6562d1da7e0e665",
+        "mode": "0644"
+      },
+      {
+        "path": "NOTICE.md",
+        "bytes": 2458,
+        "sha256": "a4e64c8dd097a8e8d7d56dd95fba3f517b8bec1393db30e7ef18957a206e2eb9",
+        "mode": "0644"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 6827,
+        "sha256": "a1bf82b8a64afc746118c916d52fdfb478f16c197abd43acafc34b18d3380f3b",
+        "mode": "0644"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "bytes": 183,
+        "sha256": "5a8e40a7996e0ad4567f174b4440860320ca6e72c42070d2a77431e44ea2d06d",
+        "mode": "0644"
+      },
+      {
+        "path": "assets/context_package_template.md",
+        "bytes": 2758,
+        "sha256": "0ad69ba762bac81bdfa1a21d7ff6d444e047e5af2bbf45a3cab642db27dad03e",
+        "mode": "0644"
+      },
+      {
+        "path": "references/context_layering_guide.md",
+        "bytes": 3532,
+        "sha256": "f383fb98e4a730bc25b2f832889c6758c5d943b1f04722f665bf362ff68d06ad",
+        "mode": "0644"
+      },
+      {
+        "path": "references/context_quality_rubric.md",
+        "bytes": 2614,
+        "sha256": "1249ba67748458792c0b72bf4379c5300f1a8c5fc86cd69bd8d2193fdb5c894c",
+        "mode": "0644"
+      },
+      {
+        "path": "scripts/context_bundler.py",
+        "bytes": 3905,
+        "sha256": "1903009e559106b6a83f7550eea701898da865d1bc527ec70d15023ad5145fff",
+        "mode": "0644"
+      },
+      {
+        "path": "scripts/token_counter.py",
+        "bytes": 3470,
+        "sha256": "bdb774364a375ef88b35e8e77995710b7289de21a490202a89dece020a8b7f1f",
+        "mode": "0644"
+      }
+    ],
+    "retained_original_package_files": 7,
+    "unchanged_UI": true,
+    "historical_ancestry_proven": false,
+    "native_lifecycle_acceptance": "Original isolated Codex/Claude/Hermes full read, same-ID update, withdrawal/refusal, restoration and exact two-file rollback accepted; live promotion pending."
   }
 }
