@@ -1,0 +1,88 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -2,2 +2,6 @@
+-name: knowledge-distillation-from-discussion
+-description: Distills a raw, text-based discussion (e.g., meeting notes, user-AI conversations in Markdown) into one or more structured, permanent 'evergreen' knowledge notes.
++name: knowledge-distillation-writer
++description: >-
++  Distill supplied discussion notes, project history, or text into durable,
++  source-linked knowledge notes with atomic insights, decisions, arguments,
++  caveats, and retrieval cues. Use for lessons learned and reusable knowledge;
++  not ordinary meeting recaps, live status claims, or unrequested memory writes.
+@@ -6 +10,9 @@
+-# Skill: Knowledge Distillation from Discussion
++# Knowledge Distillation Writer
++
++This maintained package retains the complete four-stage knowledge-distillation procedure from JaimeParker/stable-jarvis, commit `cb2c7078e8b76a3125ae504aeb1ffa9c1ee2dc4b`, with its original MIT notice. The full original and exact adaptation are retained in versioned provenance. This is a complete same-task forward replacement, not proof that the former local card originated in that repository.
++
++## Scope and source authority
++
++The supplied material and requested destination govern this work. Use an already available native reader or knowledge-store tool for the selected sources. The procedure can produce Markdown directly; it does not require Obsidian, another model, a new knowledge service, or access to historical conversations. Existing source, knowledge, decision, task, and memory owners remain authoritative.
++
++Keep confirmed decisions, proposed ideas, current observations, disputed claims, and open questions distinct. Preserve source dates, citations, counterarguments, uncertainty, and freshness boundaries; a durable note does not make a drift-prone fact permanently true. Choose the lens, note count, length, and structure that fit the user's request. Ask only for consequential missing source or destination choices, not details the request already resolves. Writing guidance does not authorize additional source collection, publication, memory ingestion, index edits, or moving the input.
+@@ -14,2 +26,2 @@
+-**Input:** The path to the source Markdown discussion note in the user's Obsidian vault.
+-**Output:** Creates one or more new, atomic notes with declarative titles, updates relevant MOCs, and moves the original source note to the discussions archive.
++**Input:** User-supplied text or exact authorized source notes, files, or project artifacts; an Obsidian discussion note is one supported source, not a prerequisite.
++**Output:** One or more source-linked, atomic knowledge notes with declarative titles. Return the complete notes inline unless the user has selected a writable destination. Relevant Maps of Content (MOCs) or equivalent indexes can be updated within that authorized destination; archive the source only when the user explicitly requests it.
+@@ -25,3 +37,2 @@
+-1.  **Confirm Source:** Ask the user to provide the full path to the source discussion note within their Obsidian vault.
+-    - `ask_user(question="Please provide the path to the Markdown discussion note you want to process.")`
+-2.  **Read Content:** Use `mcp_obsidian_read_note` to load the content of the source file. Treat this content as a temporary "fleeting note".
++1.  **Confirm Source:** Identify the text or exact files already supplied for this task. If the intended source remains ambiguous, ask one concise question for the missing text or path. Do not scan a vault, session archive, or home directory to manufacture source material.
++2.  **Read Content:** Read the complete selected material through its native reader. Treat it as a "fleeting note" for analysis, not as permission to delete or move it. Record the source identity and date; if an input is unavailable or truncated, preserve that gap rather than silently fill it.
+@@ -31 +42 @@
+-1.  **Select Distillation Lens:** The goal is to extract specific types of insights, not just a generic summary. Ask the user what "lens" they want to apply to the discussion. Use `ask_user` with the following choices:
++1.  **Select Distillation Lens:** The goal is to extract specific types of insights, not just a generic summary. Apply the lens already implied by the user's goal; ask only when choosing among the following would materially change the result:
+@@ -35 +46 @@
+-2.  **Execute Distillation:** Based on the user's choice, apply the corresponding advanced prompt to the text content you read in Step 1.
++2.  **Execute Distillation:** Apply the corresponding analytical instruction to the complete material from Step 1 in the current task. These prompts describe the work; they do not require calling another model or service.
+@@ -38 +49 @@
+-        > "Analyze this discussion and extract the 1-3 core principles or 'atomic ideas' that were debated. For each idea, provide a one-sentence summary. Then, for each idea, detail the main supporting argument and any counter-arguments that were raised. Format the output so it can be structured into 'Core Insight' and 'Supporting Arguments' sections."
++        > "Analyze this discussion and extract its core principles or 'atomic ideas' at the scope requested; one to three is a useful starting point, not a quota or ceiling. For each idea, provide a one-sentence summary. Then detail the supporting argument and any counterarguments that were raised. Format the output so it can be structured into 'Core Insight' and 'Supporting Arguments' sections."
+@@ -40 +51 @@
+-        > "Review this discussion transcript. Format the output to clearly separate the 'Problem', 'Final Decision', and 'Action Items'. For the final decision, explain the consensus that was reached. For action items, list them as a Markdown checklist."
++        > "Review this discussion transcript. Clearly separate the 'Problem', confirmed 'Final Decision' if any, proposals, and 'Action Items'. Explain only consensus supported by the source; record disagreement or no decision explicitly. List supported action items as a Markdown checklist, keeping unknown owners and dates unknown."
+@@ -47,3 +58,2 @@
+-2.  **Confirm Title and Path:** Present the proposed title to the user and ask them to confirm or edit it. At the same time, ask for the desired folder path for this new permanent note (e.g., `30 Zettelkasten/32 Permanent/`).
+-    - `ask_user(questions=[...])`
+-3.  **Structure Content:** Create the Markdown content for the new note using the exact template below. You **MUST** map the insights from the distillation lens chosen in Step 2 into the appropriate sections of this template.
++2.  **Resolve Title and Path:** Use the requested title and already selected canonical destination, or propose a declarative title in the inline result. Ask before a consequential unresolved write location; do not create another knowledge hierarchy or require confirmation of every routine title. An Obsidian folder such as `30 Zettelkasten/32 Permanent/` is only an example.
++3.  **Structure Content:** Map the insights from the selected lens into the relevant sections of the complete template below. Follow an existing destination schema or the user's requested format when it differs. The retained `assets/knowledge-note.md` is an optional alternate starter, not authority to invent an owner, confidence level, review date, or next action.
+@@ -54 +64 @@
+-    tags: [distilled-insight, add-2-to-3-relevant-topic-tags]
++    tags: [distilled-insight, relevant-topic-tags]
+@@ -66 +76 @@
+-    [Place the primary distilled knowledge here. For example, if the lens was 'Outcomes & Decisions', this section should contain the final consensus. If the lens was 'Core Concepts', this should contain the main principle.]
++    [Place the primary distilled knowledge here. For 'Outcomes & Decisions', include the confirmed decision or clearly state that none was reached; distinguish proposals. For 'Core Concepts', state the principle and its scope.]
+@@ -72 +82 @@
+-    Source: [[50 Archive/Discussions/{{original_filename}}]]
++    Source: {{exact source link or artifact reference, with source date}}
+@@ -74 +84,2 @@
+-4.  **Write Note:** Use `mcp_obsidian_write_note` to save the new evergreen note to the confirmed path.
++    The note date is its actual creation or revision date, not the date of every source event. Use real source links; do not fabricate a future archive location. Record freshness triggers for current facts only when supported or label them as proposed.
++4.  **Write or Return Note:** Return the complete Markdown note, or use the existing native writer for the authorized destination. Before changing an existing note, read it completely and merge supported knowledge without erasing relevant evidence, conflicts, or history. After an authorized write, reread the saved note through that same native owner.
+@@ -76 +87 @@
+-### 4. Integrate and Archive
++### 4. Integrate and, When Requested, Archive
+@@ -79,6 +90,6 @@
+-    *   **Search:** Use `mcp_obsidian_search_notes` with the query "MOC" to find potentially relevant Maps of Content.
+-    *   **Identify:** Present the list of candidate MOCs to the user and ask which one(s) should be updated with a link to the new permanent note.
+-    *   **Patch:** Use `mcp_obsidian_patch_note` or `mcp_obsidian_read_note` followed by `mcp_obsidian_write_note` to add the wikilink to the selected MOC(s). Provide a brief summary of the new note's context next to the link.
+-2.  **Archive Original Note:** Move the original source discussion note to the specific discussions archive.
+-    *   **Destination Path:** `50 Archive/Discussions/` + (original filename).
+-    *   **Tool:** Use `mcp_obsidian_move_note`. The `oldPath` is the source path from Step 1, and the `newPath` is the constructed archive path.
++    *   **Search:** Within the selected knowledge store, use its existing index or native search to find relevant MOCs or equivalent topic indexes. No index is required for an inline deliverable.
++    *   **Identify:** Select the already authorized relevant index; ask only if a consequential destination choice remains unresolved. Link to the canonical note rather than duplicate its content in several stores.
++    *   **Patch:** Read the selected index, add the appropriate native link and a brief contextual summary, and verify the saved result. Preserve unrelated entries and privacy boundaries; inline link proposals are not completed index updates.
++2.  **Archive Original Note Only When Requested:** Preserve the source by default. If the user explicitly requests archival, resolve the actual source and archive directory, check collisions and current references, preview the exact move, then use that store's supported move operation.
++    *   **Destination Path:** The user-selected archive plus the original filename; `50 Archive/Discussions/` is only an Obsidian example.
++    *   **Verification:** Confirm the complete destination and repaired source references before reporting the move. Do not claim archival from a proposed path or delete the original as a side effect of distillation.
+@@ -86,3 +97,4 @@
+-    *   The new evergreen note has been created.
+-    *   The relevant MOCs have been updated.
+-    *   The original discussion note has been moved to `50 Archive/Discussions/`.
++    *   Which complete notes were returned or actually saved, with their source references.
++    *   Which MOCs or indexes were actually updated, or which links remain proposals.
++    *   Whether the source was preserved or an explicitly requested archive move was verified.
++    *   What source gaps, disagreements, drift-prone facts, and unresolved decisions remain.
