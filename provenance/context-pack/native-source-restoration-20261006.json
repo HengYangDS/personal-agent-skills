@@ -1,6 +1,6 @@
 {
   "kind": "context-pack-complete-publisher-source-replacement",
-  "observed_at_utc": "2026-10-06T05:49:46.412154+00:00",
+  "observed_at_utc": "2026-10-06T05:53:06.771291+00:00",
   "source_HEAD_before": "8bbb9cae28f25ead72db6aef1413ae8ce7713209",
   "original_ID": "3580a264-8ad4-42c4-9bcb-affb982c4fbb",
   "explicit_consumers": [
@@ -369,13 +369,62 @@
       "source-publication-acceptance.json",
       "recovery-publication-acceptance.json"
     ],
-    "closeout_evidence_publication": "accepted; complete new terminal/readback records included before exact cleanup",
+    "closeout_evidence_publication": "complete pre-cleanup evidence signed and read back; housekeeping receipt follows forward",
     "closeout_evidence_HEAD": "1f9b17e10077a5d4a63ec30b50936f3ce434cd1a",
-    "closeout_evidence_remote_main_and_full_tree_equal": true
+    "closeout_evidence_remote_main_and_full_tree_equal": true,
+    "all71_public_records_pre_cleanup_signed_HEAD": "c3180b576f95ff7f58f3eec640324bde17a33df7",
+    "pre_cleanup_full_remote_tree_and_receipt_bytes_equal": true,
+    "pre_cleanup_terminal_and_remote_checks": [
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "25s",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/commits/main"
+        ],
+        "rc": 0,
+        "stdout_bytes": 11178,
+        "stderr": "",
+        "deadline_seconds": 25
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "25s",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/trees/c3180b576f95ff7f58f3eec640324bde17a33df7?recursive=1"
+        ],
+        "rc": 0,
+        "stdout_bytes": 987629,
+        "stderr": "",
+        "deadline_seconds": 25
+      },
+      {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=3s",
+          "25s",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/blobs/6f463c4fdac58a34ad5d3fe67c0b37d8ad439a47"
+        ],
+        "rc": 0,
+        "stdout_bytes": 1140456,
+        "stderr": "",
+        "deadline_seconds": 25
+      }
+    ]
   },
   "housekeeping": {
-    "status": "Exact no-follow retirement fully prepared; all unique public records preserved for final signed pre-cleanup publication.",
-    "observed_at_utc": "2026-10-06T05:49:46.412154+00:00",
+    "status": "accepted exact owned scratch retirement after signed complete-public-record publication and no-follow verification",
+    "observed_at_utc": "2026-10-06T05:53:06.771291+00:00",
     "controlled_retirement_roots": [
       "/Users/yheng/projects/personal-agent-skills/build/runtime/work/context-pack-complete-20261006-z8ub70bz",
       "/Users/yheng/projects/personal-agent-skills/build/evidence/context-pack-complete-20261006"
@@ -2967,7 +3016,18 @@
     "no_exact_open_handles": true,
     "native_private_stores_metadata_only": true,
     "no_central_source_or_foreign_cleanup": true,
-    "preview_updated_at_utc": "2026-10-06T05:51:32.706212+00:00"
+    "preview_updated_at_utc": "2026-10-06T05:51:32.706212+00:00",
+    "manifest_entries_removed": 242,
+    "exact_retired_roots_absent": true,
+    "preserved_parents_and_sibling_identities": true,
+    "no_private_content_reads_hashes_or_exports": true,
+    "no_signals_or_foreign_cleanup": true,
+    "caller_cleanup_failure": {
+      "error": "OSError ENOTEMPTY for fixture root after 232 exact entries already retired",
+      "root_cause": "Caller counted slashes instead of path depth; dot root sorted before empty first-level directories. This was not a product failure.",
+      "recovery": "Read-only reconcile proved exactly ten original empty directories remained; original remote complete public records reverified; deepest path-parts order retired only those ten.",
+      "no_retry_of_already_removed_entries": true
+    }
   },
   "public_records": {
     "live-after-fixture-preservation.json": {
