@@ -1,6 +1,6 @@
 {
   "kind": "Complete quant-research writing method integration and native acceptance",
-  "observed_at_utc": "2026-10-06T10:09:36.411081+00:00",
+  "observed_at_utc": "2026-10-06T10:15:16.742325+00:00",
   "source_HEAD_before": "a813c4549de150e020f0e4512ff6dffc4eb9e414",
   "original_ID": "23c17ab3-d458-4f52-8dc4-7a77d536df96",
   "explicit_consumers": [
@@ -7609,7 +7609,7 @@
     "natural_trigger_accepted": false
   },
   "publication": {
-    "status": "Signed complete source and native recovery accepted; complete public evidence readback and exact retirement remain pending",
+    "status": "Signed source, native recovery and complete public evidence remotely read back before exact retirement; final cleanup record publication next",
     "source_HEAD": "9f6d24f60bfaceb3868d63a68cc5a22f26efcc47",
     "source_remote_acceptance": "source-publication-acceptance.json",
     "source_complete_tree_and16_changed_files_accepted": true,
@@ -7620,10 +7620,39 @@
     "recovery_remote_acceptance": "recovery-publication-acceptance.json",
     "native_automatic_backup_predecessor_preserved": "189d889c0be35cf608d7c23d657c2452a55824e0",
     "persistent_config_unchanged": true,
-    "process_only_exact_native_HTTPS_recovery_accepted": true
+    "process_only_exact_native_HTTPS_recovery_accepted": true,
+    "all_public_records_pre_cleanup_signed_HEAD": "ea33af7953a36c5273561a994c0a6d101cd6539a",
+    "pre_cleanup_full_remote_tree_and_receipt_bytes_equal": true,
+    "pre_cleanup_complete_remote_files": [
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "bytes": 115709,
+        "blob": "eb31401d0311d63d3683e0186fc3f04da73ccb87",
+        "sha256": "721d69fad5ac1f41ef7cf884afab75004c2f151186139c6392d0a4aedf4b696f",
+        "mode": "100644",
+        "complete_remote_equal": true
+      },
+      {
+        "path": "provenance/quant-research-writer/lineage.json",
+        "bytes": 14479,
+        "blob": "51dde032bb0fe9aea0c46312ffbdf8b4558f121c",
+        "sha256": "0d515e066b0e5e816e0c63aff6e35381d9bedcaf9a8a0e2d7f4cb5c94181a8e9",
+        "mode": "100644",
+        "complete_remote_equal": true
+      },
+      {
+        "path": "provenance/quant-research-writer/native-source-integration-20261006.json",
+        "bytes": 3866165,
+        "blob": "75f15d86048e01ce18a8cdba48fbb61aaec865db",
+        "sha256": "ae298749d87e6ee30244f9a661e5d8d80b353cf0ce631bcfa4750ce2847f7449",
+        "mode": "100644",
+        "complete_remote_equal": true
+      }
+    ],
+    "pre_cleanup_public_blob_count": 2484
   },
   "housekeeping": {
-    "status": "Complete no-follow dry-run and record preservation prepared; signed remote full readback required before retirement",
+    "status": "Accepted exact no-follow retirement and preservation verification",
     "controlled_retirement_roots": [
       "/Users/yheng/projects/personal-agent-skills/build/runtime/work/quant-research-writer-complete-20261006",
       "/Users/yheng/projects/personal-agent-skills/build/evidence/quant-research-writer-complete-20261006"
@@ -12990,9 +13019,24 @@
     "required_recovery_consumer": "Current signed native Skills library snapshot and exact selected source binding",
     "retirement_exit_condition": "All complete public records independently remote-readback accepted, exact controlled roots holder-free, all manifest objects unchanged, no-follow deletion and protected native/source/recovery preservation",
     "private_generated_state_metadata_only": true,
-    "complete_public_records": 216,
+    "complete_public_records": 218,
     "metadata_only_generated_regular_files": 104,
-    "whole_goal_complete": false
+    "whole_goal_complete": false,
+    "observed_at_utc": "2026-10-06T10:15:16.742325+00:00",
+    "all_controlled_entries_removed": 448,
+    "exact_controlled_roots_absent": true,
+    "parents_siblings_live_links_and_recovery_preserved": true,
+    "controlled_root_holders_absent_before_retirement": true,
+    "complete_remote_records_qualified": 216,
+    "post_cleanup_preservation": {
+      "skill_rows": 154,
+      "agent_rows": 56,
+      "literal_managed_links": 721,
+      "unrelated_regular_files": 2171,
+      "unrelated_native_runtime_links": 2,
+      "complete_package_files": 13,
+      "all_unrelated_and_selected_bytes_modes_owners_and_links_equal": true
+    }
   },
   "public_records": {
     "GARCH-QUANT--quant-research-skills-143de31ee704ea8d291372706fefb985eb59a9be-blob-stderr.txt": {
@@ -14506,6 +14550,20 @@
       "mode": "0644",
       "encoding": "gzip+base64",
       "content": "H4sIAAAAAAACE+1UwW7UMBC99ytGewLRbLNps2yLOBRRWg5tkUDiQJHlOJNdU8dObWe3q6p8O2Mn6W4LFXwAl8iezIzfvHkzdzsAI1M4tEssGfes9WJ0BKMszabJJE3S6ZdJejTJjvJ8PEmnh/nBqzQ9StPRbgi8lroM3pdWzqXmCoSpG4UeoWkLJUViURhbguZeLhEcCosenOAaVtIvAG+58GoNlWktUC5skD46mG5armQlsexTQY2el9xzqLhymDTGyZhUGO3x1rsOEbfzJSH6Rme67ZnG7y1MjYXF1V4h9d5ceoX8uvMmD+dLqYdLQnhLQvR20hcYbdokBdca7SOTMMpsWbys0bR+MOynIzp8j5A6/KyjwrFQvcZAWzbJo0PEwIq1R0fWWZYfzPbT+EdwpdCyEnmppEZGBBpdBq+DzgEVbxw1buvHeJrP4j+zomdYI8NTr9ODwyxabWhvF+zR1qFrZPC2xQFLKIN6OhruaG24T0kFn87h48UH6EuAnz1WiNjhxWyc5XD+7iW1MuJwV3orShuI1Idu6/JK9w/EXJYtJa6Y0WpNRDWKC6xJB+6hlXfxG/BHGgOgcFqiXSc1b5ICK2Nx/MOZoZvkS/JR0bXTH7vGNcNbFK3nhUL2+ew4y6cbd0G4QunZg6UXoaBwykuJToIFvAG/wI3YzSD/s15qcPzx9CtsnuoJ4roE6d2gaIsVWtQiaNzS6aaVpGkku0DZ+F1izANNTJgIGYeLlE4II7r73b/y0lWddK/FEpKh5e45pk6lBwqW1ZoUXtd06xQwYD55n+X55BCISqiknqNtrNT+dxInz5N40W8Dt0gozRw1JKoCU4UCKzlv7WbonZxreiU+hyGR63bGU4zkxj0FAom3aXvqCNmSewyP/Ct3jhaR+E/ZHyh7WGeD2BkuZRnU220uGlvPZdg4rRYLTmWW23tlg5MNE29bRWHGso501hiCv2a1KePep+i46bsd2uFizocvxWzGwrEeKCHgj6OE4s494vGSFsxA1NZ4igWKa9fW3Yg+IXKrZ+5N2GJbI7nkqqXBNhYW3C1of+/c7/wCfZZZV1MHAAA="
+    },
+    "acceptance/pre-cleanup-signed-remote-readback.json": {
+      "bytes": 7050,
+      "sha256": "cb5c99afcb558bb0177ba2060f75d6429c5da8cb8ab13b31f359d0a22bd4295f",
+      "mode": "0644",
+      "encoding": "gzip+base64",
+      "content": "H4sIAAAAAAACE91Y32/bNhB+718h5HWRRVL8pQDD1iFdgj4uLYZtLQSKPNpqbMmjZKdZ0f99RzmxndrbgsJzlr048Yl3PH7f3XemPr1IkpO26iAswZWmLxe9PTlLThhhMqUkJfINJWeUn7F8VAhSSPoNIWeEnJxGx643/aKL66/qcQMumQdI7RRMs5gnsKwdNBaSmamb08S2s/kUekgCzFr80weA08QvptOkn+D/ia+nkFStq6FLTOPQH8Ltxs2BbV3cYlFNa4tRbBtcYqyFeQ9ulc8EjIvZgMlz41UhcpNLK5jKhaSmKLglRjpKqHVS5IVZecUcylVWZcyqhN8XZopx+rCAnRXVtK1K2y6aHlcwrvmw4j7N+1XxMBGY3/BhknwaPnHZ3PSTmOA8tEtoDKKTmTE0fZfWDYI5nYJLB+hJkeZkNFuda3CtbvshIqVCkWJjxnSGI1c55YQ6klPqZO5yqXMgVEtvc0+4Myq3ttJqE7CbGCZk9FUMXQpvnDCWek7BK+u15sabSglCuGWeCorBaF5YmRfMEcMNOM8rWUi/iTlDimJESojkfGP/Ep5thIc1n0//ESh0afo0QAcm2El6E+oeQjatG0AIRx+6ttkDFudqFytBnQOSs6oiHgoDhlguc8q8r5zXFRdCe8qo3YcVcYIKIFJWBARoKoEgIsZ7CbnINXVFBc4aXxhtCDCnPLeVsAWnmhoNxVNi1Zi+XkLatYtgASuuh3FAU9sMNRfz+AsYcy0llWIHSCWwLpyWhGusNQtUG21dZbj2VYUdZ8BqKVy1D0gDrNCKF04rkAA5YZwjargRYEinSYV4Wk8sIDWV9YZjKVpgmiuvOD8IkPj5/mH7rtSlXKlLV0aP2tcQVYVROay9i/bFSvhobF9OW2umZRvqcd2YaberJHF51LXSLkLAxi+jOJa9GZcoeeWKoLJDMUVhDbhJpDBK894Yl69enseDI+aaKCxmTbxUtkDd0xI1kAnFPfXG58xURFR3ot2YeTdp+7hr9O5m6XJdACg8omAkvQu58sDamQ3n2RU0E8bLtXWwjOt+TcGQ7DKdm9DBtnFI/O7r+w1fN4N4Z2/xyF12O4FmnGFNfwDbd9kcbS3mkA56mXbX9RTzWfuGOLXIpsx61y768r5+Od1+AiHEfTbODsdG1JGyQ2QbN3hsxVobyQgRWtvndUxX5Vypte0eqS26VvZ6huMVU8IHHoHc38hPC2Z604brOP+6bF0NUTjqZnwvGViNfbuSjCeAXu2BXh8Lemy42t+mKBSzhw8e/VvjiPVO9mB+0bYueReP9e4kWStM4tuQxJ1vTTMeMULy7/sOGZ8szKgN45Ftkpu6nySvzpkQtEiu4Ta5unyJGn72q78K593Nz2Zy/frNkr1+qa7fvmEXP9HL1xdNZyaEzH+gy/7i/EfyrvkqxrdG94bx4l9jPGvnfTZpZ1AFuMmqusnGk22mzbx+2IzztssuEbtfELvzq/2UZQh4FsBn8bdpl0W5P2Yl5JIdpP/oiMp8lw3NniEbK417bN9+h+N2ETqcy9/SYzJHowazQ7GXF7vqKVh+LPXE6RJR3zal4cG3P/7rmsrw+isONszYHjqkeobNFK8C2EyPvX0es4FEoRg/EGGF3EeYfraEPfoKfMwOI+xgDaYLscOXLOiz5evRN+0j8iVypggtDjShCr3bYdhjz+RqNbq7Q81Mg1CGDD5ivphtNq2rYMJtSkB5Nbxfy57s7qp3AVbyyS9Qj3578cRE/F8uVWJPFTyzQZbekfnUl6st3A4/rpSmz5yV3oy77G9fLx7zHaBQhyJLyz1k8a8lK76EfvH5xZ8nDGxTihsAAA=="
+    },
+    "acceptance/exact-post-cleanup-preservation.json": {
+      "bytes": 5093,
+      "sha256": "eadb2300bd0d41da036a2c529d1949f57bfba258422803415d8a0e9b2e61df7b",
+      "mode": "0644",
+      "encoding": "gzip+base64",
+      "content": "H4sIAAAAAAACE+1WTY/bNhC9768wfM1qReoz3luApOixh/ZUBARNjWzGNKmSlB0jyH/vUJJtKfFuN1i4wQZ7MaDh48zwvWdyvtzMZnOzdGB3UDHuWevF/H42T0hSRJREpPiTknua39PirsySNMnfEHJPyPw2bHSe+9YF/DshoPFQzeAzF36mTVQbpcx+ZsFLC1vQfsZrD3bm5Eojrm6VwsWt8TBr2qWSIoKdrEALwDCvllxshiLdBtZYYEIB123Djkj2+4d370N54GnK63KRpzwtRJ6UaV5QvlhkgvCiooSKqsjTBe8zCrNtFHhgfWFmQRhbOda3w/5puZK1hAozJ7TotnClmDDaWzwVNoPHsRL6HbsOmGVvO2B3/jHUGuMd40ix9ojztoWhiQmErY2qwB6RbAm1wROf6RvvbbjFCGJ1xQIMGWJO4ln0ygWiejknO4zzJ/o093IHRyB+GI3YL4gLdG8kntWafdCV5tltH+ar0NUQzoshqiRKyhXbco2AimEHmwAoEzogWm1BcR9OCatWcctqqcB11Jbfg4bWbKu93MIpXzIAz8qhPbDiKRlNj31i8+d0gSAHCkT4WB48SrY1Ff6ave7I1kPPDILqA2OY6WtvPdNadFmXpXdhsMoO7OEyy8gR0hFqhX8GsC14XnHPmdHqMAYaK1dSI3GdA90aLBtqoZxb7kMKY0OvRyPWXLl+7x6dAmxleHBkT8dkfaBQrEFsGMqzDYUCR393DPUyB6bsaneKdpH4LzySiw9r0Kv4rjOCi3ppbbyUOp6GIqHk/Pa8PYo+OXTSJDLsCA4fLzxaCT5j19hzrOTScnuICJR1mXNB66GDcarvI0ionw+fH4/xudgHGqeVG2s+oTdc3GDMYMmos3n0Tc65DXciOX06X5nW934K3iMJXRTjVbA21DonaGQoXuZ5kZ5xaCVdhQTkLsvKU7zC2w89CewMSPPT6lHQs1UHs/56ynZa/Fxlc5KUTxO2vCxski2uKuxKTti3sIvwcXAwDnaP5JNYe4Ze/8FkRp9EY0Eu00hI8X/SOMw1E783Bq9nxaX+2VSSJzKZX2aSpte9aVpnYxeuFOVMPaFQ/zH5/K2Z3Chv3j94jTz+Z46XrVRVPIwM8d7YTYyPOa6HJ5pbsY72Nswp0fG5jMJ0S9FTV7hL6DNlo8nleyShj8mWvFjZjqP8C5Zs/ESMJKOL8rqSvU5rV57WivShR714ndZe8rRWpIvLwqZvX6e1H5jWxrjJtFa+Tms/9oZkyQPTWvIcJvH3483Xm38BVoPtsuUTAAA="
     }
   },
   "limits": [
