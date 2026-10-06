@@ -363,7 +363,7 @@
     "same_ID_and_consumer_choices": true
   },
   "publication": {
-    "status": "source and native signed recovery accepted; current closeout evidence publication pending",
+    "status": "accepted complete source, original live update, signed recovery and durable pre-cleanup evidence publication",
     "signed_source_HEAD": "c821791c59a81e840ef731c923f2d13c59779938",
     "source_tree_entries": 2307,
     "signed_recovery_HEAD": "bf41e409c4dfa09f1882c05bb284c1c2a8d83bf3",
@@ -373,10 +373,13 @@
       "delivery/source-publication-acceptance.json",
       "delivery/recovery-publication-acceptance.json"
     ],
-    "preserved_original_auto_backup": "94a371ec75d3a5e74cb012e8ae6dbc20d950a0a8"
+    "preserved_original_auto_backup": "94a371ec75d3a5e74cb012e8ae6dbc20d950a0a8",
+    "closeout_evidence_HEAD": "891f849e22bc523dd598a07501948e65a55533f3",
+    "closeout_evidence_tree_entries": 2307,
+    "closeout_evidence_remote_main_and_full_tree_equal": true
   },
   "housekeeping": {
-    "status": "current 213-entry exact retirement preview qualified; cleanup follows durable evidence publication",
+    "status": "accepted exact fixture/evidence retirement after complete signed evidence publication",
     "observed_at_utc": "2026-10-06T02:14:20.269018+00:00",
     "controlled_retirement_roots": [
       "/Users/yheng/projects/personal-agent-skills/build/runtime/work/analysis-memo-complete-20261006-rb6lxp41",
@@ -3161,7 +3164,27 @@
       "private_configuration_metadata_equal": 4,
       "full_live_source_and_modes_equal": 4
     },
-    "holder_checks": "both exact lsof +D checks returned no holders; owned detached hook PID 93555 absent"
+    "holder_checks": "both exact lsof +D checks returned no holders; owned detached hook PID 93555 absent",
+    "cleanup_acceptance": {
+      "observed_at_utc": "2026-10-06T02:17:10.212851+00:00",
+      "durable_evidence_source_HEAD": "891f849e22bc523dd598a07501948e65a55533f3",
+      "all2307_remote_paths_modes_types_and_blobs_equal_before_cleanup": true,
+      "all38_complete_packed_records_integrity": true,
+      "entries_removed": 213,
+      "all_exact_roots_absent": true,
+      "parent_metadata_preserved": true,
+      "foreign_sibling_metadata_preserved": {
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work": {},
+        "/Users/yheng/projects/personal-agent-skills/build/evidence": {}
+      },
+      "no_symlink_target_followed": true,
+      "private_generated_payloads_read_hashed_or_copied": false,
+      "native_rows_agents_721_links_package_sources_modes_and_private_config_metadata_preserved": true,
+      "library_HEAD_unchanged": "bf41e409c4dfa09f1882c05bb284c1c2a8d83bf3",
+      "owned_detached_hook_PID93555_absent": true,
+      "current_GUI_or_user_session_refresh_claim": false,
+      "whole_goal_complete": false
+    }
   },
   "limits": [
     "Forward source restoration is not historical original-source proof.",
