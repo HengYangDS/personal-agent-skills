@@ -71678,8 +71678,37 @@
           "inode": 3224488332
         }
       },
-      "pending": true,
-      "gate": "Complete signed source and forge readback first, then fresh exact native process absence/lsof and full manifest check; no-follow delete only these regular files/root. Preserve parent, native sessions and foreign work."
+      "pending": false,
+      "gate": "Complete signed source and forge readback first, then fresh exact native process absence/lsof and full manifest check; no-follow delete only these regular files/root. Preserve parent, native sessions and foreign work.",
+      "final_cleanup_acceptance": {
+        "observed_at_utc": "2026-10-06T22:08:54.410471+00:00",
+        "signed_public_evidence_accepted_before_deletion": "00b1c51",
+        "all3697_remote_recursive_tree_entries_two_complete_changed_blobs_signature_andmain_accepted": true,
+        "exact_owned_PID_absent": 10044,
+        "fresh_lsof_noholders": true,
+        "full_manifest_equal_before_deletion": true,
+        "removed_regular_files": [
+          "acceptance.json",
+          "complete-native-final-answer.md",
+          "declared-new-task.json",
+          "native-argv.json",
+          "native-complete-Skill-expansion-acceptance.json",
+          "native-preflight-acceptance.json",
+          "native-rpc-complete.jsonl",
+          "native-rpc.stderr",
+          "native-sent-commands.json",
+          "native-transport-outcome.json",
+          "owned-process-launch.json",
+          "preview.json",
+          "source-andselection-preservation.json",
+          "task-policy.yml"
+        ],
+        "removed_public_bytes": 40150586,
+        "exact_root_absent": true,
+        "parent_inode_andpreserved_siblings_unchanged": true,
+        "foreign_process_signals": false,
+        "private_store_values_read_orhashed": false
+      }
     },
     "limits": [
       "Complete original Skill dispatcher is now accepted on the real original RPC; print remains not accepted for explicit Skill expansion.",
