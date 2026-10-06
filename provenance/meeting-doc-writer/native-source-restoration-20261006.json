@@ -214,7 +214,7 @@
     "running_user_session_or_natural_trigger_accepted": false
   },
   "publication": {
-    "status": "accepted signed complete source and native recovery; complete public evidence staged for signed durable publication",
+    "status": "accepted signed complete source, native live delivery, recovery and durable evidence publication",
     "signed_source_HEAD": "67da8d7ca6c7d202bdbf0a70d03f60e6c24d3734",
     "signed_recovery_HEAD": "c9a2e5dc8a1974b363467779899d0a7abd5ef15a",
     "recovery_blob_paths": 1956,
@@ -225,11 +225,13 @@
       "recovery-publication-acceptance.json"
     ],
     "native_auto_backup_race_preserved": "recovery-commit-terminal.json",
-    "capture_identity_refresh": "recovery-capture-refresh-acceptance.json"
+    "capture_identity_refresh": "recovery-capture-refresh-acceptance.json",
+    "closeout_evidence_HEAD": "1621f41ed7817d9c3df3d6ca0d40021ca7d26000",
+    "closeout_evidence_remote_main_and_full_tree_equal": true
   },
   "housekeeping": {
-    "status": "exact no-follow manifest preview; deletion held until durable evidence publication and remote readback",
-    "observed_at_utc": "2026-10-06T05:04:20.509724+00:00",
+    "status": "accepted exact owned scratch retirement after signed durable publication and no-follow verification",
+    "observed_at_utc": "2026-10-06T05:06:22.155403+00:00",
     "controlled_retirement_roots": [
       "/Users/yheng/projects/personal-agent-skills/build/runtime/work/meeting-doc-complete-20261006-z4k5aky9",
       "/Users/yheng/projects/personal-agent-skills/build/evidence/meeting-doc-complete-20261006"
@@ -2730,6 +2732,30 @@
         "bytes": 945,
         "classification": "complete public evidence",
         "sha256": "9cbc7e15512cdcf91574ca9e6d4a746aa0550dfc92a7334a48e0302c4444eecb"
+      },
+      {
+        "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/meeting-doc-complete-20261006",
+        "relative": "durable-evidence-publication-terminals.json",
+        "inode": 3217474855,
+        "uid": 501,
+        "gid": 20,
+        "mode": "0644",
+        "type": "file",
+        "bytes": 1451,
+        "classification": "complete public evidence",
+        "sha256": "bf7000f1a5656fd5fb026a12fb48844c00ff2ad73fedb2de8e79be22ef47bea1"
+      },
+      {
+        "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/meeting-doc-complete-20261006",
+        "relative": "durable-evidence-publication-acceptance.json",
+        "inode": 3217475040,
+        "uid": 501,
+        "gid": 20,
+        "mode": "0644",
+        "type": "file",
+        "bytes": 2282,
+        "classification": "complete public evidence",
+        "sha256": "fb0200464724ec1e587deb0b79d839077b5d661de064263655369080e873ff74"
       }
     ],
     "preserved_parent_metadata_and_siblings": [
@@ -2754,10 +2780,13 @@
         ]
       }
     ],
-    "public_records_retained": 63,
+    "public_records_retained": 65,
     "no_private_runtime_contents_read_hashed_or_copied": true,
     "owned_original_native_processes_and_open_files_absent": true,
-    "source_lane": "retained active owned writer-restoration lane for research; not disposable"
+    "source_lane": "retained active owned writer-restoration lane for research; not disposable",
+    "signed_pre_cleanup_evidence_HEAD": "1621f41ed7817d9c3df3d6ca0d40021ca7d26000",
+    "all_entries_absent": true,
+    "preserved_parent_metadata_and_siblings_accepted": true
   },
   "public_records": {
     "dry-run.json": {
@@ -3200,6 +3229,20 @@
       "mode": "0644",
       "encoding": "gzip+base64",
       "content": "H4sIAAAAAAACE41TUW+bMBB+z69AvK4OJmkgQaq0Sa3Ul7103cPUTJYxF/AKNjqbdFHV/74zkDZ7mSaBdPfZ33ffHcfrIopiZbtOmiouoidKCUhs75PGdlAivCSlNkntdQd28PHVdIMxp2sj25vHu4evH+CzblsmDx7wZu3OcMbfw+S7A3TJqQFTJ0sXrjtGtWUNONb5G2Kq1R/iv5w1F/Wnm2it/y91+E2uyHHS6hIlnhiH/JBvpEoPc9WzTK3fFfvBNTGFP0Meo6IR8TF0vgrTKKL4dR9rJxB6u48LjwNc7WOEznoQA7aE7YPgZ3qboVzSqIt7svdDmvr2W9KTX0umGFk0/tzT7HBJnH1McpQZ1YxSndRmxBrphGpIBRwdHGTrQuEJqcQoJJQdDCkUnE5kA7Ka4xIabc5JK50XYQNCMarwAMpiFRHSt+Ah6gC8NnX0gpoGGDk7oIKI1iUy0usjREiEI+BptHWhJsLKjJIrvspYyhnPHtN1wVf0fOLbgvORogZEal44I3vXWOLJeqS5jh1Z4KacZ4xv+IqvmdrJFWyqkYngvEVq94C2m2lmaFs6GnrnEWQnqO3WT7ObQvL5tp/2KHxFQAxfcc5pp0lunr+4v/tyGw7nmmor011+Xa6z9XWW5/luu9tVXOayrDZwSDdyFrnoI7D/1cbEsKhrTVsgSqmeh17oiuah/Un01CHgEcKvGVZr8bb4A1ovQ/OxAwAA"
+    },
+    "durable-evidence-publication-terminals.json": {
+      "bytes": 1451,
+      "sha256": "bf7000f1a5656fd5fb026a12fb48844c00ff2ad73fedb2de8e79be22ef47bea1",
+      "mode": "0644",
+      "encoding": "gzip+base64",
+      "content": "H4sIAAAAAAACE+1STW/bMAy951eoPleW7GR2FyAFhrVAL7v04zC0PSgSY6m1JYOUERRF//vkNGvjoZftNmwXAuQjH6mn9zxjLLs4/3KWLVlWVGWxWRRg6pOiNp/13GzmptJKmoWUZaFVbcpKSpkdj1MIOqChNHibUsaedzEBOnSd8uYN2BVF6KOwoYM1wlasnRdNdB2EIe7Y9l2ck2u8alfX55ffpsCja1uuNhFwNadDaPFpkoqB8JXfTam/TrpuCJDEkwXfiB7DA+hIok+1kNZz1YCPnMadxLcBHyMCkChlWRVSVnyLLjrfcAoDauAIFAOq6IKfrNSHmUYwidWpNrfQplWr3+k9+kBAy9QQLUsP5e8DhzT9QHaqosEnjsPkShtjT0sx6mWHdZ5+T1wkVb4r35xdfSxJ/ou2o4GWCBsSFpQh0Snnsz18/7MvQ50sId9Simb8/eS77LAGiGPtOrA/POzOJ6aqNurE1Hm+9zRj442Mn7Lxtrv9dS/H/537dzj3XzZpivezl9kPT+Cqt6sFAAA="
+    },
+    "durable-evidence-publication-acceptance.json": {
+      "bytes": 2282,
+      "sha256": "fb0200464724ec1e587deb0b79d839077b5d661de064263655369080e873ff74",
+      "mode": "0644",
+      "encoding": "gzip+base64",
+      "content": "H4sIAAAAAAACE9WW34vcNhDH3++vMPva+CzJkiwdlFJIIe/pSynB6MdoV63XdmX5jhDyv3fku9vdkEu7IRAILIIdzWhmPvp67A83VbWbZkgmx2nc3VW7t3E/gq+OADmO+8qvydgBKriPHkYH1bzaIbrNvTLOwZwNmnevtoPsAukefG9yv2ZXjmOEyZqSmsjfibjDH5W3nSBCiZ8IuSPkMfDNb7++Lt5UMho4Bd8p2nntWh9aL50hnhPCqDOdZ5I8RyU4Thn6o4ljb0bfL1i6yWuC/rEw8HhmTits3m46zgOg/1NYToCxk4elz+9nXO2A9ffwz2qGy7jND8acIvrE0Q2rRzC9jwlcnooVvVsu1KdZTAi4jyxCHDaXP3G7qj5sKzrOJh9Ky3Oa7mEsDBuzxzRLHcclm2EAX2/wiK5bcnv0W89baCl6o0WI5PxsL20Ue2nkbF0Ophil5YpKJajtWqqYkoR6sEp3lHBpiOk0M14weg607/NWODpoKi/PY0KWI4n3RJnQGSs6pRRjlFhutFZeWExHQqCdlaYzbeelBMxmCAWmAaSVQupzqrAOw/O9bGk/uYbN6+Or/+X3pNnaT65+SDFDalAP8R7qZVqTgzrBgje2aXdjWwDe/rWg8L+NLTWhdRy0IoIKK6xvQ4c0OXDDmWNMO1167z5nqzuOdbzAVrREEMc7H4RG9YMKwCwDahTRXIvAiDeBMoCWqCB4EIq0gbfBgKWdCurr2OL67lm+R3yUXtDr085pYzM205ybw3QEm+ChsXFs9odTZtw3c7z8m2CeluYNjPs/zLh//bbBwYP0zVBv0q+Xv+MwLE1JFfPSlAd79xT97tTPHEsRjDJFT7ZUZg05Y8x+WnN/EjCTorvchJQK4zMjD8YPcYR+ATc9ts/Ei7L7jhj2MTdl+CzNtWPxFxxJa1pQ8T/T/wCn5ZXgtERJsx+T3DbNm6un3hdptS27VmacK/FD07p6jn2RFiK4llbL2aUSvxLXaWItDge6O+CEy/hGPmJf/Tg99PgCnR5OHwA3H2/+BYoZsAfqCAAA"
     }
   },
   "limits": [
