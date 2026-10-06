@@ -77,5 +77,199 @@
     "reviewed_entry_sha256": "7ae3c17d0fcf4c55548d63c9177fd08063543e7a7f93d8ead712895be4fc92ee",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "complete_publisher_source_replacement_2026_10_06": {
+    "observed_at_utc": "2026-10-06T06:29:07.389773+00:00",
+    "publisher_repository": "anthropics/claude-plugins-official",
+    "publisher_commit": "d4226d062928f8d9505dbdeadd10217d23361052",
+    "publisher_package": "plugins/pr-review-toolkit",
+    "full_original_files": [
+      {
+        "original_path": "plugins/pr-review-toolkit/.claude-plugin/plugin.json",
+        "relative_path": ".claude-plugin/plugin.json",
+        "git_blob": "e81d7aa31085520620c26a086b8b1668abbb29a0",
+        "sha256": "7aa64c91a9316ef3641df115414c07c7caee8f48368815dc2950483598321865",
+        "bytes": 266,
+        "mode": "0644"
+      },
+      {
+        "original_path": "plugins/pr-review-toolkit/LICENSE",
+        "relative_path": "LICENSE",
+        "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "bytes": 11358,
+        "mode": "0644"
+      },
+      {
+        "original_path": "plugins/pr-review-toolkit/README.md",
+        "relative_path": "README.md",
+        "git_blob": "e91cb7bed28ced8b6a48952abe430fba6deeae6d",
+        "sha256": "364cb1d46aa64a01016e4ef5f41dfea5bd5e3cf530459409a376feba93dd2b49",
+        "bytes": 7528,
+        "mode": "0644"
+      },
+      {
+        "original_path": "plugins/pr-review-toolkit/agents/code-reviewer.md",
+        "relative_path": "agents/code-reviewer.md",
+        "git_blob": "834b70c21f1f1bd4d01b8025bc830bf00887f2e7",
+        "sha256": "019395c3ce457460115cc703e2f4a86fed4bbe560dc58355051c4d877155d366",
+        "bytes": 3635,
+        "mode": "0644"
+      },
+      {
+        "original_path": "plugins/pr-review-toolkit/agents/code-simplifier.md",
+        "relative_path": "agents/code-simplifier.md",
+        "git_blob": "89a01c0b972f99fb33515de5f1e9ef1613dd9381",
+        "sha256": "976ddb22b84bc5a714216531a75db5e73169554add6b953442beeedb49b56891",
+        "bytes": 5292,
+        "mode": "0644"
+      },
+      {
+        "original_path": "plugins/pr-review-toolkit/agents/comment-analyzer.md",
+        "relative_path": "agents/comment-analyzer.md",
+        "git_blob": "41ab074f50953c1f0fed5cf1972c9d2f36a97b31",
+        "sha256": "4a9c1f2eb8234a4b9231983e75739663d512e1aed242388964a165a719b84698",
+        "bytes": 4925,
+        "mode": "0644"
+      },
+      {
+        "original_path": "plugins/pr-review-toolkit/agents/pr-test-analyzer.md",
+        "relative_path": "agents/pr-test-analyzer.md",
+        "git_blob": "05b342b9175af85c5d7404bac67f5c62da375aa2",
+        "sha256": "fcb1cde9ba7b21694b508766a8d6a79bc91bed9982f828f816210059934f46b4",
+        "bytes": 4560,
+        "mode": "0644"
+      },
+      {
+        "original_path": "plugins/pr-review-toolkit/agents/silent-failure-hunter.md",
+        "relative_path": "agents/silent-failure-hunter.md",
+        "git_blob": "b8a8dfa41e18ef6ac801ae64be38b2508aa04f44",
+        "sha256": "fa9b0daec5a267e7e66435cc48b3328301fc9f70c3af259fe248881327a1babc",
+        "bytes": 7807,
+        "mode": "0644"
+      },
+      {
+        "original_path": "plugins/pr-review-toolkit/agents/type-design-analyzer.md",
+        "relative_path": "agents/type-design-analyzer.md",
+        "git_blob": "9c17fec6b276cbe42f80b5e96e21e016b59c8e06",
+        "sha256": "c1cf67843d3c4fd27ddf6b24aa92521414b16c01610e7f7e87212c7b8681198d",
+        "bytes": 4999,
+        "mode": "0644"
+      },
+      {
+        "original_path": "plugins/pr-review-toolkit/commands/review-pr.md",
+        "relative_path": "commands/review-pr.md",
+        "git_blob": "021234cf7ac8c49964552b50650428727ea891a7",
+        "sha256": "5e70c17293a044e1bf9d092c80b5da8b4fd5802ebb07dc53993dec4ba7ce2fc4",
+        "bytes": 4997,
+        "mode": "0644"
+      }
+    ],
+    "complete_candidate_manifest": [
+      {
+        "path": "LICENSE",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "mode": "0644"
+      },
+      {
+        "path": "NOTICE.md",
+        "bytes": 2445,
+        "sha256": "5f4ebe537f55335a91b519a36b31e6154b3bbf2565dc271904a170ecec08de31",
+        "mode": "0644"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 9875,
+        "sha256": "fee8564b7a18485ed1c3d355e88df17f85c5762ab0a09a271691f3c140c6a225",
+        "mode": "0644"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "bytes": 154,
+        "sha256": "77d2818a439f8604697b8f1b4b93cc7aeb00af35278a38d2a322eaaf444b2993",
+        "mode": "0644"
+      },
+      {
+        "path": "references/pr-review-toolkit/.claude-plugin/plugin.json",
+        "bytes": 266,
+        "sha256": "7aa64c91a9316ef3641df115414c07c7caee8f48368815dc2950483598321865",
+        "mode": "0644"
+      },
+      {
+        "path": "references/pr-review-toolkit/LICENSE",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "mode": "0644"
+      },
+      {
+        "path": "references/pr-review-toolkit/README.md",
+        "bytes": 7528,
+        "sha256": "364cb1d46aa64a01016e4ef5f41dfea5bd5e3cf530459409a376feba93dd2b49",
+        "mode": "0644"
+      },
+      {
+        "path": "references/pr-review-toolkit/agents/code-reviewer.md",
+        "bytes": 3635,
+        "sha256": "019395c3ce457460115cc703e2f4a86fed4bbe560dc58355051c4d877155d366",
+        "mode": "0644"
+      },
+      {
+        "path": "references/pr-review-toolkit/agents/code-simplifier.md",
+        "bytes": 5292,
+        "sha256": "976ddb22b84bc5a714216531a75db5e73169554add6b953442beeedb49b56891",
+        "mode": "0644"
+      },
+      {
+        "path": "references/pr-review-toolkit/agents/comment-analyzer.md",
+        "bytes": 4925,
+        "sha256": "4a9c1f2eb8234a4b9231983e75739663d512e1aed242388964a165a719b84698",
+        "mode": "0644"
+      },
+      {
+        "path": "references/pr-review-toolkit/agents/pr-test-analyzer.md",
+        "bytes": 4560,
+        "sha256": "fcb1cde9ba7b21694b508766a8d6a79bc91bed9982f828f816210059934f46b4",
+        "mode": "0644"
+      },
+      {
+        "path": "references/pr-review-toolkit/agents/silent-failure-hunter.md",
+        "bytes": 7807,
+        "sha256": "fa9b0daec5a267e7e66435cc48b3328301fc9f70c3af259fe248881327a1babc",
+        "mode": "0644"
+      },
+      {
+        "path": "references/pr-review-toolkit/agents/type-design-analyzer.md",
+        "bytes": 4999,
+        "sha256": "c1cf67843d3c4fd27ddf6b24aa92521414b16c01610e7f7e87212c7b8681198d",
+        "mode": "0644"
+      },
+      {
+        "path": "references/pr-review-toolkit/commands/review-pr.md",
+        "bytes": 4997,
+        "sha256": "5e70c17293a044e1bf9d092c80b5da8b4fd5802ebb07dc53993dec4ba7ce2fc4",
+        "mode": "0644"
+      }
+    ],
+    "source_class": "role-matched forward replacement with original full toolkit and qualified host entry; historical ancestry unproved",
+    "license": "Original package-local Apache-2.0 included byte-exact; conflicting MIT README label preserved and disclosed, not treated as authority",
+    "preserved_original_ID": "ceb6d2b6-74d1-4be4-b6d3-a35f5448792c",
+    "selected_consumers": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "preserved_description_and_UI": true,
+    "no_original_Markdown_formatted": true,
+    "complete_original_command_body_retained": true,
+    "source_adaptations": [
+      "Host name and description retained",
+      "English consumer/tool/model/project/rating qualification before complete original command body",
+      "Ten original toolkit files under references/pr-review-toolkit, including metadata and license",
+      "Root byte-exact original LICENSE and new source NOTICE; unchanged UI"
+    ],
+    "native_fixture_lifecycle": "Original Codex/Claude/Hermes full14-file same-ID update/withdraw/refusal/restore/rollback accepted; does not qualify running user sessions",
+    "receipt": "native-source-restoration-20261006.json",
+    "whole_goal_complete": false
   }
 }
