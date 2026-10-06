@@ -1,0 +1,27 @@
+--- a/references/meeting-prep.md
++++ b/references/meeting-prep.md
+@@ -3 +3,2 @@
+-category: kumite-task
++metadata:
++  upstream-category: kumite-task
+@@ -11,0 +13,4 @@
++
++In this maintained package, perform this complete procedure on the user's exact supplied or authorized sources using already available native readers. Copilot and Microsoft 365 names are examples, not prerequisites. Existing destination and task owners remain authoritative. Preserve the requested output format and evidence boundaries; synthetic example values and `#` example links are not evidence. Optional upstream Related links do not imply installed connectors or permission to send, publish, collect more inputs, create tasks, or modify the source.
++
++Adapt the brief, agenda, length and lead-time defaults to the actual meeting type and request. A status/alignment meeting is legitimate; identify its desired outcome rather than invent a decision-maker or forcing a decision. Collect only exact authorized context. Unsupported people, positions, deadlines and metrics remain unknown.
+@@ -35 +40 @@
+-3. Ask Copilot for three outputs in this order:
++3. Produce the following requested outputs in the current task:
+@@ -52 +57 @@
+-- **Every agenda item drives a decision.** If not, it's a status update, not a working meeting.
++- **Every agenda item names its intended outcome.** For a decision-making meeting, identify the decision; for status, alignment or review, preserve that legitimate meeting purpose.
+@@ -78 +83 @@
+-- [ ] Sent 24–48h ahead.
++- [ ] Brief prepared for the actual lead time; only an explicitly authorized send can be reported as sent.
+@@ -82,3 +87,3 @@
+-- [meeting-recap](../meeting-recap/SKILL.md), [decision-memo](../decision-memo/SKILL.md), [status-update](../status-update/SKILL.md)
+-- [outlook-connector](../outlook-connector/SKILL.md), [teams-connector](../teams-connector/SKILL.md)
+-- [verify-before-send](../verify-before-send/SKILL.md)
++- [meeting-recap](../SKILL.md), [decision-memo](https://github.com/andreaswasita/copilot-cowork-dojo/blob/10605ba267c18dfd725a3507f4cf14b607a64e9a/skills/decision-memo/SKILL.md), [status-update](https://github.com/andreaswasita/copilot-cowork-dojo/blob/10605ba267c18dfd725a3507f4cf14b607a64e9a/skills/status-update/SKILL.md)
++- [outlook-connector](https://github.com/andreaswasita/copilot-cowork-dojo/blob/10605ba267c18dfd725a3507f4cf14b607a64e9a/skills/outlook-connector/SKILL.md), [teams-connector](https://github.com/andreaswasita/copilot-cowork-dojo/blob/10605ba267c18dfd725a3507f4cf14b607a64e9a/skills/teams-connector/SKILL.md)
++- [verify-before-send](verify-before-send.md)

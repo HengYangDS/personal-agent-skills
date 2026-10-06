@@ -1,0 +1,81 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -2,2 +2 @@
+-name: meeting-recap
+-category: kumite-task
++name: meeting-doc-writer
+@@ -5,7 +4,6 @@
+-  Produce a recap of decisions, actions, and owners — not a transcript. Use
+-  within 24h of any meeting where decisions were made or actions assigned. For
+-  a recurring series, also produce a private behavioral readout over a set
+-  window — speaking-time, decision velocity, and action carryover as a share of
+-  the whole, each finding tied to one concrete change. Triggers: "recap the
+-  meeting", "send notes", "what did we decide", post-meeting summary, "are our
+-  standups working", recurring-meeting health, meeting-series readout.
++  Prepare meeting briefs and agendas, or turn supplied notes/transcripts into
++  accurate minutes and decision/action recaps with source-backed owners, dates,
++  open questions, and follow-ups. Use for meeting documentation, not general
++  research synthesis or automatic recording, invitations, task creation, or sending.
++metadata:
++  upstream-category: kumite-task
+@@ -14 +12,14 @@
+-# Meeting Recap
++# Meeting Doc Writer
++
++This complete maintained package is a same-task forward replacement from andreaswasita/copilot-cowork-dojo, commit `10605ba267c18dfd725a3507f4cf14b607a64e9a`. It retains the full meeting recap, recurring-series analysis, meeting preparation, citation and verification procedures, original MIT notice, publisher NOTICE and referenced Apache-2.0 attribution. Exact originals and reversible adaptations remain in provenance; this does not establish the former local card's historical ancestry.
++
++## Select the requested meeting document
++
++- For an upcoming meeting, read [the complete meeting-preparation procedure](references/meeting-prep.md) and produce the requested brief, timed agenda and pre-reads.
++- For a recap or minutes, use the full workflow below. Decisions, Actions and Open is the default compact recap; preserve the user's chosen minutes/incident/status format, important context, risks, dissent and evidence rather than forcing every meeting into three sections.
++- Use [the complete citation procedure](references/cite-your-sources.md) for source-backed facts and [the complete verification procedure](references/verify-before-send.md) before final delivery. The retained `assets/meeting-doc.md` is an optional starter, not authority to manufacture attendance, owners, dates or facts.
++- Run series-health analysis only when the user requests it and supplies or authorizes the exact window. Do not collect transcripts, score colleagues or generate a second private report as a side effect of one recap.
++
++Use complete supplied text or exact authorized artifacts through already available native readers. Obsidian, Microsoft 365, Copilot and connector names below are examples, not dependencies. The current agent performs the work. Preserve absent inputs and truncation as explicit gaps. A writing request does not authorize recording, invitations, publishing, sending, calendar changes, issue/task creation, memory ingestion or modifying the original notes. Return a complete document inline unless an exact writable destination is selected; after an authorized save, reread it through the same native owner.
++
++Keep confirmed decisions separate from proposals, disagreement and unresolved questions. Retain exact source/date and timezone for ambiguous relative dates. An attendee list alone does not prove an action assignment, and an absent attendee can have an explicitly evidenced assignment; verify the source, mark missing owners/dates as unassigned or unspecified, and never silently assign them. Lead-time and length examples below are useful defaults, not deadlines or quotas that override the user's request.
+@@ -36 +47 @@
+-Prompt Copilot from the Cowork transcript or your notes:
++Apply the following extraction to the complete selected transcript or notes in the current task:
+@@ -39 +50 @@
+-2. Extract **Actions** — owner, action, due date. No owner = no action — flag instead.
++2. Extract **Actions** — owner, action, due date. If an owner or deadline is missing, retain the action and flag the missing assignment; do not invent or drop it.
+@@ -41 +52 @@
+-4. Verify every owner against the actual attendee list. Hallucinated owners are the most common defect.
++4. Verify every owner against the explicit source assignment and available attendee/context records. Mark unsupported names or assignments unknown rather than inventing them.
+@@ -56,2 +67,2 @@
+-- **Three sections only.** Decisions · Actions · Open.
+-- **Every action: owner + verb + artifact + date.** No owner = flag, not assign.
++- **Default compact recap: three sections.** Decisions · Actions · Open. Preserve a requested richer minutes or meeting format.
++- **Every action: supported owner + verb + artifact + date.** Preserve missing fields explicitly; flag, do not assign.
+@@ -59,2 +70,2 @@
+-- **Send within 24h.** Memory decays fast.
+-- **No preamble.** Start with the first decision.
++- **Aim to prepare the recap within 24h.** Report stale or missing evidence; sending still requires explicit authorization.
++- **No empty preamble.** Lead with supported decisions; if none were reached, state that clearly.
+@@ -84 +95 @@
+-- [ ] Sent within 24h.
++- [ ] Recap prepared promptly; any authorized send separately verified, otherwise delivery remains an inline draft.
+@@ -88 +99 @@
+-For a recurring meeting (weekly leadership, sprint reviews, steerco, daily standup), the single-meeting recap misses the pattern. Once per cadence — monthly, or every 4-6 occurrences — produce a *second*, private companion: a behavioral readout of the *series*, for the meeting owner only, never circulated. The recap reports what happened; the readout reports whether the meeting is working.
++For a recurring meeting (weekly leadership, sprint reviews, steerco, daily standup), the single-meeting recap misses the pattern. If the user requests analysis for an authorized cadence — for example monthly or every 4-6 occurrences — produce a *second*, private companion: a behavioral readout of the *series*, for the meeting owner only, never circulated. The recap reports what happened; the readout reports whether the meeting is working.
+@@ -94 +105 @@
+-2. **Pull the signals** from the transcripts in the window. Ask Copilot for each as a number, not a vibe:
++2. **Pull the signals** from the exact authorized transcripts in the window. Compute each from supported timestamps, identities and counts, not wording impressions; report numerator, denominator and missing observations. Do not infer speaking minutes from word counts. The following thresholds are review heuristics, not established causal or universal benchmarks:
+@@ -105 +116 @@
+-3. **Write 3-5 findings, each as one line, each a share of the whole.** Lead with the figure. Name the subject. Classify the line so the owner reads the shape at a glance — use plain-text labels, never colored dots or emoji:
++3. **Write the supported findings, each as one line, each a share of the whole.** Three to five is a useful default, not a quota; never fabricate a metric to fill it. Lead with the figure. Name the subject. Classify the line so the owner reads the shape at a glance — use plain-text labels, never colored dots or emoji:
+@@ -123 +134 @@
+-5. **Keep it private and coach the meeting, not the people.** This readout is for the owner to run a better meeting, never a scorecard pasted into a shared channel or used in a review. Never circulate names plus figures. If a finding implicates one person, frame the fix as a structural change to the meeting, not a callout of the individual.
++5. **Keep it private and coach the meeting, not the people.** This readout is for the owner to run a better meeting, never a scorecard pasted into a shared channel or used in a review. Keep names plus figures within the exact authorized private audience; aggregate when broader sharing is requested and preserve privacy boundaries. If a finding implicates one person, frame the fix as a structural change to the meeting, not a callout of the individual.
+@@ -127,4 +138,6 @@
+-- [meeting-prep](../meeting-prep/SKILL.md), [decision-memo](../decision-memo/SKILL.md), [status-update](../status-update/SKILL.md)
+-- [planner-connector](../planner-connector/SKILL.md) — convert actions into Planner tasks
+-- [teams-connector](../teams-connector/SKILL.md), [outlook-connector](../outlook-connector/SKILL.md)
+-- [verify-before-send](../verify-before-send/SKILL.md)
++- [meeting-prep](references/meeting-prep.md), [decision-memo](https://github.com/andreaswasita/copilot-cowork-dojo/blob/10605ba267c18dfd725a3507f4cf14b607a64e9a/skills/decision-memo/SKILL.md), [status-update](https://github.com/andreaswasita/copilot-cowork-dojo/blob/10605ba267c18dfd725a3507f4cf14b607a64e9a/skills/status-update/SKILL.md)
++- [planner-connector](https://github.com/andreaswasita/copilot-cowork-dojo/blob/10605ba267c18dfd725a3507f4cf14b607a64e9a/skills/planner-connector/SKILL.md) — convert actions into Planner tasks
++- [teams-connector](https://github.com/andreaswasita/copilot-cowork-dojo/blob/10605ba267c18dfd725a3507f4cf14b607a64e9a/skills/teams-connector/SKILL.md), [outlook-connector](https://github.com/andreaswasita/copilot-cowork-dojo/blob/10605ba267c18dfd725a3507f4cf14b607a64e9a/skills/outlook-connector/SKILL.md)
++- [verify-before-send](references/verify-before-send.md)
++
++Optional upstream Related links are source references, not installed dependencies or permission to invoke connectors. Use an already available native destination only when the user requested its effect.
