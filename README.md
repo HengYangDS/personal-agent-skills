@@ -37,6 +37,8 @@ Compare complete primary-publisher changes before modifying the versioned distri
 
 See the [native Git-maintenance acceptance](provenance/agents-installed-2026-09-30.md#original-complete-distribution-native-git-maintenance) for current counts, rollback and disclosed limits.
 
+[Original RepoWise readiness evidence](provenance/agents-installed-2026-09-30.md#facts) separates local vector execution, useful target retrieval, selected structural MCP and Hermes human consent. Use the selected ToolHive tools for their proved structural scope; stored `get_health` does not verify current source bytes. The one semantic query missed both owning files and stays closed. All three current wire tools lack `readOnlyHint=true`; use an original session with native per-call consent or keep that dependent call held. Do not relabel trust, patch annotations, expand tools/network, rebuild a foreign index or create another manager to hide this boundary.
+
 ## Add, update or retire one package
 
 1. Start from a real task and named consumer. Search exact/similar names across relevant catalogs, native marketplaces, publishers and installation history; a missed result is not proof of no upstream.
