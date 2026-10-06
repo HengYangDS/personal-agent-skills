@@ -93,7 +93,7 @@
     "original_entry_bytes": 12730,
     "complete_original_entry_sha256": "f8928e30d37eb7654e18adc93c752b43e7272f88054fba5a7813b434779c50e6",
     "complete_original_files": [
-      "references/architecture-decision-records/SKILL.md",
+      "references/architecture-decision-records.md",
       "LICENSE"
     ],
     "complete_candidate_manifest": [
@@ -105,18 +105,18 @@
       },
       {
         "path": "NOTICE.md",
-        "bytes": 1720,
-        "sha256": "52d449f90be605898df6aeb8fc39cbc0d8debf8a7a982578721e74082014dc54",
+        "bytes": 2016,
+        "sha256": "d53d0cda34f1148ed34b02624f3239d7fb30f61ae03d8f1eff0d9459a11d4113",
         "mode": "0644"
       },
       {
         "path": "SKILL.md",
-        "bytes": 15440,
-        "sha256": "31d519e39d6f9340f7eee1f1f478eed60c7cb3dad98258c72c55af5aee6fe0e2",
+        "bytes": 15434,
+        "sha256": "11e27a6713f09c08c89359ce67d45f9f46032bb42d295c4a333f0fe2f0d2f12f",
         "mode": "0644"
       },
       {
-        "path": "references/architecture-decision-records/SKILL.md",
+        "path": "references/architecture-decision-records.md",
         "bytes": 12730,
         "sha256": "f8928e30d37eb7654e18adc93c752b43e7272f88054fba5a7813b434779c50e6",
         "mode": "0644"
@@ -144,10 +144,11 @@
       "Publisher nested RFC fencing limitation disclosed without source mutation"
     ],
     "license": "Exact original MIT, Copyright 2024 Seth Hobson",
-    "native_fixture_lifecycle": "Original Codex/Claude/Hermes final exact five-file same-ID update/withdraw/refusal/restore/old rollback accepted; populated Hermes comments/modes/full-state preserved",
+    "native_fixture_lifecycle": "Original final no-nested-entry Codex/Claude/Hermes five-file same-ID update/withdraw/refusal/restore/two-file rollback accepted; original populated Hermes comment/full state/mode preserved",
     "receipt": "native-source-restoration-20261006.json",
     "model_turns": 0,
     "running_user_session_refresh_accepted": false,
-    "whole_goal_complete": false
+    "whole_goal_complete": false,
+    "effective_entry_correction": "Original nested SKILL.md was also catalogued as an unintended publisher-named Skill; reference renamed byte-exact, complete source preserved, only decision-log remains an effective entry."
   }
 }
