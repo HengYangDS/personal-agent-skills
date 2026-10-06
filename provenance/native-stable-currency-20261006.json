@@ -69435,8 +69435,44 @@
       },
       "preserved_siblings": [],
       "liveness": "Original lsof returned 1 with empty stdout/stderr under closed stdin and a 25-second execution deadline",
-      "pending": true,
-      "deletion_gate": "Complete signed remote receipt and full affected blob readback, fresh exact manifest/liveness/public-source/choice checks, then no-follow retirement and absence readback"
+      "pending": false,
+      "deletion_gate": "Complete signed remote receipt and full affected blob readback, fresh exact manifest/liveness/public-source/choice checks, then no-follow retirement and absence readback",
+      "final_cleanup_acceptance": {
+        "observed_at_utc": "2026-10-06T20:56:45.201479+00:00",
+        "signed_evidence_HEAD": "b5536b0fc117aa279f735f5fbabefcb2448814ff",
+        "complete_forge_tree_entries": 3697,
+        "complete_affected_remote_blobs": [
+          {
+            "path": "provenance/native-stable-currency-20261006.json",
+            "bytes": 9747552,
+            "sha256": "36724990933c5b6fa0cb594a7fcc5e47b3490f771ca732e024157c9fa14d7a70"
+          },
+          {
+            "path": "provenance/agents-installed-2026-09-30.md",
+            "bytes": 140630,
+            "sha256": "46c00f5ff501d6ecbcaaf5000eaed15a373dc8c1ac25eef4b581258f7b5e0090"
+          }
+        ],
+        "fresh_original_lsof_terminal_no_holder": true,
+        "removed_regular_files": [
+          "native-preflight.mjs",
+          "outputs/original-native-preflight-canonical-rule.json",
+          "outputs/original-native-preflight.json",
+          "preview.json",
+          "work/status-facts.md"
+        ],
+        "removed_regular_file_bytes": 329746,
+        "removed_child_directories": 2,
+        "root_removed": true,
+        "root_absent_after_no_follow_retirement": true,
+        "parent_and_siblings_preserved": true,
+        "all_3160_protected_public_source_objects_bytes_modes_preserved": true,
+        "all_721_literal_selected_link_targets_inodes_preserved": true,
+        "all_154_native_rows_56_Agent_rows_721_choices_preserved": true,
+        "private_values_read_orrestored": false,
+        "foreign_process_signalling": false,
+        "whole_goal_complete": false
+      }
     },
     "limits": [
       "No model task submitted; useful natural triggering remains unproved.",
