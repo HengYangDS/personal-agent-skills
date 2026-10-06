@@ -901,7 +901,7 @@
   "public_record_bytes": 11387558,
   "private_generated_stores_not_read_hashed_exported": true,
   "housekeeping": {
-    "status": "final exact no-follow manifest frozen; pending its signed remote publication, then immediate disposal without new fixture writes",
+    "status": "accepted exact no-follow disposal and post-cleanup native preservation",
     "full_cleanup_manifest": [
       {
         "root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/grill-me-complete-20261006",
@@ -85206,8 +85206,982 @@
     "native_private_generated_states_metadata_only": true,
     "no_new_evidence_or_runtime_writes_after_manifest": true,
     "owner": "current bounded source-restoration batch",
-    "next_action": "Publish and verify this immutable final manifest, remove exact roots no-follow, verify preserved parent/sibling and native Skill state, record terminal acceptance",
-    "review_date": "2026-10-06"
+    "next_action": null,
+    "review_date": null,
+    "terminal_cleanup": {
+      "at_utc": "2026-10-06T12:03:40.325529+00:00",
+      "exact_entries_removed": 8103,
+      "regular_file_bytes_removed": 91496050,
+      "roots_absent": [
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/grill-me-complete-20261006",
+        "/Users/yheng/projects/personal-agent-skills/build/evidence/grill-me-complete-20261006"
+      ],
+      "no_symlink_traversal": true,
+      "private_generated_stores_metadata_only": true,
+      "preserved_parent_metadata_and_siblings_equal": true,
+      "errors": []
+    },
+    "terminal_dry_run": {
+      "at_utc": "2026-10-06T12:03:19.947783+00:00",
+      "exact_manifest_entries": 8103,
+      "regular_file_bytes": 91496050,
+      "public_files_full_hash_verified": 113,
+      "generated_private_files_metadata_only": 5502,
+      "native_skill_rows": 154,
+      "native_agent_rows": 56,
+      "literal_links_verified": 721,
+      "five_file_eight_consumer_parity": true,
+      "parents_siblings_preserved": true,
+      "dry_run_only": true,
+      "errors": []
+    },
+    "post_cleanup": {
+      "at_utc": "2026-10-06T12:04:40.881663+00:00",
+      "154_native_skill_rows_equal": true,
+      "56_native_agent_rows_equal": true,
+      "721_literal_links_equal": true,
+      "all5_files8_selected_consumers_full_bytes_modes_equal": true,
+      "native_recovery_clean": true
+    },
+    "previous_final_manifest_publication": {
+      "at_utc": "2026-10-06T11:57:46.613838+00:00",
+      "final_manifest_signed_HEAD": "f164253e7b36517e111d930436f1e71be408bc78",
+      "source_canonical_equal": true,
+      "original_remote_push_accepted": true,
+      "records": [
+        {
+          "argv": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "cwd": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration",
+          "pid": 71860,
+          "rc": 0,
+          "deadline_seconds": 45,
+          "timeout": false,
+          "seconds": 0.035,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "git",
+            "add",
+            "--",
+            "provenance/grill-me/native-source-restoration-20261006.json"
+          ],
+          "cwd": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration",
+          "pid": 71861,
+          "rc": 0,
+          "deadline_seconds": 45,
+          "timeout": false,
+          "seconds": 0.067,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "git",
+            "-c",
+            "user.name=HengYang",
+            "-c",
+            "user.email=hengyang.2003@tsinghua.org.cn",
+            "commit",
+            "-S",
+            "-m",
+            "Freeze complete Grill Me cleanup manifest and remote evidence"
+          ],
+          "cwd": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration",
+          "pid": 71865,
+          "rc": 0,
+          "deadline_seconds": 30,
+          "timeout": false,
+          "seconds": 0.238,
+          "stdout": "[work/20261006-writing-source-restoration f164253] Freeze complete Grill Me cleanup manifest and remote evidence\n 1 file changed, 5778 insertions(+), 5625 deletions(-)\n",
+          "stderr": "`.pre-commit-config.yaml` config file not found. Skipping `pre-commit`.\n"
+        },
+        {
+          "argv": [
+            "git",
+            "rev-parse",
+            "HEAD"
+          ],
+          "cwd": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration",
+          "pid": 71898,
+          "rc": 0,
+          "deadline_seconds": 45,
+          "timeout": false,
+          "seconds": 0.006,
+          "stdout": "f164253e7b36517e111d930436f1e71be408bc78\n",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "git",
+            "verify-commit",
+            "f164253e7b36517e111d930436f1e71be408bc78"
+          ],
+          "cwd": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration",
+          "pid": 71902,
+          "rc": 0,
+          "deadline_seconds": 15,
+          "timeout": false,
+          "seconds": 0.081,
+          "stdout": "",
+          "stderr": "Good \"git\" signature for hengyang.2003@tsinghua.org.cn with ED25519 key SHA256:ZfSrDswWahkJTv2JA7kUT2GR1HJGnsah00pB1vtGDF0\n"
+        },
+        {
+          "argv": [
+            "git",
+            "-c",
+            "credential.helper=",
+            "-c",
+            "credential.https://github.com.helper=!/opt/homebrew/bin/gh auth git-credential",
+            "push",
+            "--dry-run",
+            "https://github.com/HengYangDS/personal-agent-skills.git",
+            "HEAD:refs/heads/main"
+          ],
+          "cwd": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration",
+          "pid": 71916,
+          "rc": 0,
+          "deadline_seconds": 45,
+          "timeout": false,
+          "seconds": 1.846,
+          "stdout": "",
+          "stderr": "To https://github.com/HengYangDS/personal-agent-skills.git\n   9913192..f164253  HEAD -> main\n"
+        },
+        {
+          "argv": [
+            "git",
+            "-c",
+            "credential.helper=",
+            "-c",
+            "credential.https://github.com.helper=!/opt/homebrew/bin/gh auth git-credential",
+            "push",
+            "https://github.com/HengYangDS/personal-agent-skills.git",
+            "HEAD:refs/heads/main"
+          ],
+          "cwd": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration",
+          "pid": 73245,
+          "rc": 0,
+          "deadline_seconds": 45,
+          "timeout": false,
+          "seconds": 3.664,
+          "stdout": "",
+          "stderr": "To https://github.com/HengYangDS/personal-agent-skills.git\n   9913192..f164253  HEAD -> main\n"
+        },
+        {
+          "argv": [
+            "git",
+            "status",
+            "--porcelain"
+          ],
+          "cwd": "/Users/yheng/projects/personal-agent-skills",
+          "pid": 73794,
+          "rc": 0,
+          "deadline_seconds": 45,
+          "timeout": false,
+          "seconds": 0.04,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "git",
+            "merge",
+            "--ff-only",
+            "work/20261006-writing-source-restoration"
+          ],
+          "cwd": "/Users/yheng/projects/personal-agent-skills",
+          "pid": 73795,
+          "rc": 0,
+          "deadline_seconds": 15,
+          "timeout": false,
+          "seconds": 0.064,
+          "stdout": "Updating 9913192..f164253\nFast-forward\n .../native-source-restoration-20261006.json        | 11403 ++++++++++---------\n 1 file changed, 5778 insertions(+), 5625 deletions(-)\n",
+          "stderr": ""
+        }
+      ]
+    },
+    "previous_final_manifest_remote_acceptance": {
+      "at_utc": "2026-10-06T11:58:08.567843+00:00",
+      "final_manifest_signed_HEAD": "f164253e7b36517e111d930436f1e71be408bc78",
+      "remote_main_equal": true,
+      "forge_signature_verified": true,
+      "full_tree_equal": true,
+      "full_tree_entries_including_directories": 3679,
+      "full_remote_receipt_bytes": 5541081,
+      "full_remote_receipt_sha256": "235c1a4bca8af7404b42f8fc10fd413e7cbfef6d651fbd61c24f784c6038706f",
+      "remote_complete_public_record_count": 117,
+      "remote_complete_public_bytes": 11387558,
+      "remote_complete_public_records": [
+        {
+          "record": "fixture-identity.json",
+          "bytes": 27198,
+          "sha256": "d6868a596962fccbcaf8f850c55ccca63bdf8355a201a89a9728f004a46ea9e2",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "initial-HOME-failure-native-Codex-Claude-full-read.mjs",
+          "bytes": 11928,
+          "sha256": "2fd1ac0a84e2bbad949c6e0cdee91917264c95a7fa2369b25881b2a02adb7053",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "live-before-fixture-preservation.json",
+          "bytes": 934306,
+          "sha256": "e8433b1b5f632a088f6e4ee7335fa2fc5ba22287b915c7fa1b35f2ac1e302b16",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "native-Claude-corrected-native-startup.json",
+          "bytes": 1107,
+          "sha256": "0dd404c5f0e67806db03f0c9693e5f93b641748c130df6b0673d6e122c6d463c",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "native-Claude-fixture-caller-correction-preview.json",
+          "bytes": 831,
+          "sha256": "a824252a87033d2884c54e7d583376832edf1b47c11a254eee393a266154585d",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "native-Codex-Claude-caller-terminal.json",
+          "bytes": 289,
+          "sha256": "ed603e111eeef5b771cb57120c94838ca39f778ddf07dcbbf6b9c44821c696d9",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "native-Codex-Claude-corrected-caller-terminal.json",
+          "bytes": 348,
+          "sha256": "418f494e680913bfeff7ad6e47bfa9717ac45dd7fb22813b5454b081b8a73309",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "native-Hermes-caller-terminal.json",
+          "bytes": 305,
+          "sha256": "bdb4533bf52df1b67c4df9fb24785ec78907292edbf4c5edcf0f8016402ac66e",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "preimage/SKILL.md",
+          "bytes": 1737,
+          "sha256": "a77e0f46ad437b5092f820c1a8e0cb70562af45c2a612841a6d66ad739a774f1",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "preimage/agents/openai.yaml",
+          "bytes": 182,
+          "sha256": "55f0c22fc565a2f4a3fcd82f74df740d224961ef4bd44bd1e2abe00256b896c9",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "publisher-stable-original-readback.json",
+          "bytes": 123566,
+          "sha256": "71ab18f1c7036f0b3e16c6bbf0f6e7fe1520a0cafbca4f39fa93e4084c1be404",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "recipe-adaptation-dry-run.json",
+          "bytes": 11821,
+          "sha256": "8212c2ae579b06c22917d441be9048dc58d8bb1a1cda3760cc16b99a01b656a8",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "source-patch-roundtrip-acceptance.json",
+          "bytes": 4074,
+          "sha256": "7b008de9ae12785913f60dd6a78c324a3544e6668054eb4dc58380a701e29a3c",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "source-promotion-dry-run.json",
+          "bytes": 8022,
+          "sha256": "226aea57df48eeba19da6852081f2f9c15034575af27722ce0670294be97dfd5",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "source-restoration-dry-run.json",
+          "bytes": 662970,
+          "sha256": "957e6657be2af99fdde8768a79c42e0c2bbe4dcbf05ce522d10433927f2bb781",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/initial-HOME-failure-native-Codex-Claude-full-read-acceptance.json",
+          "bytes": 3105,
+          "sha256": "e022dace9cab630d76a6b283ff346be4e56ff220ba9ad17748359f21f8d3f439",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/initial-HOME-failure-native-Codex-Claude-launcher-stderr.txt",
+          "bytes": 993,
+          "sha256": "c1bfc20ddaa4c21522d94007a368bfe8be0b7311c35504010eb1a17a674d5449",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/initial-HOME-failure-native-Codex-Claude-launcher-stdout.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/initial-HOME-failure-native-Codex-full-read-stderr.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-Codex-Claude-full-read-acceptance.json",
+          "bytes": 492678,
+          "sha256": "26d06bb6d176ccc19141f219f15d1e90a6b75d002841700a1277da9b3c4f866f",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-Codex-Claude-launcher-stderr.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-Codex-Claude-launcher-stdout.txt",
+          "bytes": 4758,
+          "sha256": "f91c19bc3b0c4902776496e4cc19dde26986a92944832bb283e8234a2ef7b7d0",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-Codex-full-read-stderr.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-Hermes-full-read-acceptance.json",
+          "bytes": 117005,
+          "sha256": "f4b3d004a8fc96006cfd65be637a26736e35d59f9a5aa717a8b6dcf449692da6",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-Hermes-launcher-stderr.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-Hermes-launcher-stdout.txt",
+          "bytes": 2955,
+          "sha256": "ca81c19e4d039e989da379ad5a0028a436072c42f643640acebc8cabb70b9dc6",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "prior-recipes/fixture/native-Codex-Claude-full-read.mjs",
+          "bytes": 11512,
+          "sha256": "d42c0b1b2c691e6a96fc5dd3ec7bf53d3fefe89b3dacc0a2f5fb1ad42ab2fc71",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "prior-recipes/fixture/native-Hermes-full-read.py",
+          "bytes": 8921,
+          "sha256": "05f464ee43d761567e9247ecc76a9179506fe322622f5bfd6f12ec09e0a22544",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "prior-recipes/fixture/native-live-Codex-Claude-full-read.mjs",
+          "bytes": 7408,
+          "sha256": "f0380ce6ce64421842ed1e39af4269aa20468ed121dfd0351f6aeb76f2fd098a",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "prior-recipes/fixture/native-live-Hermes-full-read.py",
+          "bytes": 3701,
+          "sha256": "e5e29208800a79779db1a0fec7d46cbc44e9069de0657c5ce8a9347e51a6a98f",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/native-Codex-Claude-full-read.mjs",
+          "bytes": 12007,
+          "sha256": "d471ac0d1de28792b8fdc103a4ddbd081eaf9f90dc155329980f20d50ad1b5c3",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/native-Hermes-full-read.py",
+          "bytes": 9267,
+          "sha256": "3cf7fb1789cf2087f2bcb44e7f958ef8b62265d82a2ec2e5695b832783a111d0",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/native-live-Codex-Claude-full-read.mjs",
+          "bytes": 7446,
+          "sha256": "77311094c4a07bc3f6cc35b7ff1e0e0255fdb4104870178b580976e029cde2ad",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/native-live-Hermes-full-read.py",
+          "bytes": 3676,
+          "sha256": "676f187f960b9f4c08120030a603c4c43de9c55313f10a470ef19c9f8eaf014a",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/grill-fixture-read-settings.json",
+          "bytes": 416,
+          "sha256": "806e318cec99e21180b5238b3e4ab1006a9de85064fcdcdbac6d047923414d8c",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "complete-source-public-secret-scan-terminal.json",
+          "bytes": 653,
+          "sha256": "d1035b2496f69570c77b1f42790756973c19090a5bde78af865b070ad88c5df8",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "complete-source-public-secret-scan.json",
+          "bytes": 3,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "all-live-package-source-preservation-before.json",
+          "bytes": 619604,
+          "sha256": "bef066b18723e35d0c8269be244d4cdbe8e122468fecf4b7adca72943989d119",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "closure-dry-run.json",
+          "bytes": 3472129,
+          "sha256": "ab431dd3d3a867041565bc1e8f3188d9f59e68e9ac793abad35032c59e43426e",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "deployment-targets-before-grill.json",
+          "bytes": 411331,
+          "sha256": "676aa9fecfc561c724a8d94c35b1284f4a0227b0418f9289a0a23d1ab8a13395",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "deployment-targets-candidate-grill.json",
+          "bytes": 411331,
+          "sha256": "b8fac7aab6fe03b63ed78a662983cb920f56848e4a7e8f4b58c13d9209e1737e",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "exact-owned-reader-process-closure.json",
+          "bytes": 976,
+          "sha256": "f572a37e5f068cac78da6e9991212d386e341462efc5f6966c000350240cbc06",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "live-deployment-dry-run.json",
+          "bytes": 1925,
+          "sha256": "395977e25c15c44bfa5f39bd7a27315d04f11d17257f3376c1c8f842ff0cdf71",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "live-native-source-metadata-before.json",
+          "bytes": 322,
+          "sha256": "f5cdc44490c51c59fe3d2eb22572e732f9b11033eb9691979afff0f929d48efd",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "live-reader-dry-run.json",
+          "bytes": 1079,
+          "sha256": "b7b519b0e4dfb083d6a138237d117f8704ed2a886792f58a46d15fb6c83bdcb0",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "live-update-preservation-acceptance.json",
+          "bytes": 698,
+          "sha256": "2b914d115a4073242281b51db639dd0f5d003d8e4b36145c476e242a1f7f6490",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "native-live-Codex-Claude-caller-terminal.json",
+          "bytes": 344,
+          "sha256": "4c0f8419fef57a8e0ec03a0ff8ac093c9f2607b3835aae1686a95adc71575be5",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "native-live-Hermes-caller-terminal.json",
+          "bytes": 302,
+          "sha256": "bac468b69e74b69c0325bc0eb9414e8829c224efcbf8c6caaa425ee6477b35fb",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "native-live-update-terminals.json",
+          "bytes": 128318,
+          "sha256": "a46605100778b33029442a621dfe883c26dc3ef189075d2d366f5f5b0a267576",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "native-recovery-export-preview.json",
+          "bytes": 784,
+          "sha256": "4da62409bd44c6ebf2c48d55cbed525c63d5fd6f817182d17659416957ab342f",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "native-recovery-export-terminal.json",
+          "bytes": 638,
+          "sha256": "d148e6c88ab388e3a6bee583311f82d1cac09efdfed990f6c5eecf5aab4de056",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "native-recovery-forward-signing-preview.json",
+          "bytes": 710,
+          "sha256": "e8ad93b535db6f13380561d769bf0bc6aa24f0c3c82c71d6c18587e3906acc86",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "native-recovery-forward-signing-terminals.json",
+          "bytes": 3470,
+          "sha256": "516782d4c77c1e2c693afd96f84dbaa996a1bd08f07de1d91d391ae4d46c56e2",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "recovery-map-reconciliation-acceptance.json",
+          "bytes": 1462,
+          "sha256": "0706e22c33ed0e4d8a31a5fb44595bccb5b8b55137e8abd2b9846e853d530045",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "recovery-map-reconciliation-dry-run.json",
+          "bytes": 1422,
+          "sha256": "6e4c46bb2b4d0b0bfdb6154524077fef014b6ac434a674532ac9dc8997fee6b6",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "recovery-native-commit-terminal.json",
+          "bytes": 470,
+          "sha256": "2d064370ea8db7da712e3fb72e1bd54f944de9cc7a10bb864ef53e629ef0545f",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "recovery-native-push-preview.json",
+          "bytes": 602,
+          "sha256": "262f47de045a42886da22a931175abea1486b036ed86e210126206f88c2616d0",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "recovery-publication-acceptance.json",
+          "bytes": 903331,
+          "sha256": "1da5eead891ae10f5b6f8ced2df5339ef38e7b5fc900c27d8e6d3a32222332d2",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "recovery-publication-preview.json",
+          "bytes": 731,
+          "sha256": "16db8a44ca1f436884d782cfb23af8eb5c38ef190d1e077f54a2daaf631aec9e",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "recovery-remote-readback-terminals.json",
+          "bytes": 3274,
+          "sha256": "8ab3104365917af85c6d024fef1a53c0704f2cfc6249f34282a82ccdc1090e3b",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "source-publication-acceptance.json",
+          "bytes": 1299427,
+          "sha256": "dd34385bee61dbf076697f6a3c0eca9d1c72725070b45b5aa667507a2b32fa5c",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "source-publication-preview.json",
+          "bytes": 1793,
+          "sha256": "43e7dd41713464af119c912c96fdc17e0c81d4120d9d30f6f5d7ecf22c1ce836",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "source-publication-terminal.json",
+          "bytes": 10065,
+          "sha256": "ae81a1d2a54157454a1553a1a4acd1a249838f68cdcea39076e93369ff275a8f",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "source-remote-readback-terminals.json",
+          "bytes": 5138,
+          "sha256": "f1f504f0d4894e649bf3a1e134f7c98724cb82b69768653339b79b9b803bd879",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/candidate/LICENSE",
+          "bytes": 1068,
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/candidate/SKILL.md",
+          "bytes": 5098,
+          "sha256": "5f7958b81e125334f7b1590fc4ed438c2c2793dff24c64aca4fc46b43fafa3c2",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/candidate/agents/openai.yaml",
+          "bytes": 182,
+          "sha256": "55f0c22fc565a2f4a3fcd82f74df740d224961ef4bd44bd1e2abe00256b896c9",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/candidate/references/grill-me-guide.md",
+          "bytes": 6491,
+          "sha256": "f33268c7cecfd5c83c1e27124f6d92b5bf2966a233c7703f98475d445c10c8b4",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/candidate/references/grilling-guide.md",
+          "bytes": 10415,
+          "sha256": "c84dc91244f16b806cd5646698dbe5d2496039a9fb7e7f14d1d4e192c89061da",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/grill-live-read-settings.json",
+          "bytes": 293,
+          "sha256": "c14f492318df630aa8d84e7bf98dcb661dbb77fa9e8183ffccc5f03695d528b5",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/maintenance/grill-me/SKILL.md",
+          "bytes": 1737,
+          "sha256": "a77e0f46ad437b5092f820c1a8e0cb70562af45c2a612841a6d66ad739a774f1",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/maintenance/grill-me/agents/openai.yaml",
+          "bytes": 182,
+          "sha256": "55f0c22fc565a2f4a3fcd82f74df740d224961ef4bd44bd1e2abe00256b896c9",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/native-export/grill-me/LICENSE",
+          "bytes": 1068,
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/native-export/grill-me/SKILL.md",
+          "bytes": 5098,
+          "sha256": "5f7958b81e125334f7b1590fc4ed438c2c2793dff24c64aca4fc46b43fafa3c2",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/native-export/grill-me/agents/openai.yaml",
+          "bytes": 182,
+          "sha256": "55f0c22fc565a2f4a3fcd82f74df740d224961ef4bd44bd1e2abe00256b896c9",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/native-export/grill-me/references/grill-me-guide.md",
+          "bytes": 6491,
+          "sha256": "f33268c7cecfd5c83c1e27124f6d92b5bf2966a233c7703f98475d445c10c8b4",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/native-export/grill-me/references/grilling-guide.md",
+          "bytes": 10415,
+          "sha256": "c84dc91244f16b806cd5646698dbe5d2496039a9fb7e7f14d1d4e192c89061da",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-live-Codex-Claude-grill-full-read.json",
+          "bytes": 112345,
+          "sha256": "3bda5126e6a345264d3fdd5529ec7498b8230daf020ef227d2259a95cdaf2918",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-live-Codex-Claude-launcher-stderr.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-live-Codex-Claude-launcher-stdout.txt",
+          "bytes": 569,
+          "sha256": "b712cb1d37384492a417bb66c14ad3aaca93ac36f90fc224c2bce4209f224f8c",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-live-Codex-grill-stderr.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-live-Codex-grill-terminal.json",
+          "bytes": 100,
+          "sha256": "a0e1d6e9f9563cde7f5655ac18e06cc970b2590c0e97fbbbed798eef5bf715d5",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-live-Hermes-grill-full-read.json",
+          "bytes": 39733,
+          "sha256": "937389b8fcf865e34277ef942f38a62440d61a77ab738b4a41aa7634fb8323f6",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-live-Hermes-launcher-stderr.txt",
+          "bytes": 143,
+          "sha256": "ffad7a2599b51906a9b9fc44f437d22916fe0146cb4da3196fd89567e5cef387",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/outputs/native-live-Hermes-launcher-stdout.txt",
+          "bytes": 354,
+          "sha256": "083e1f0de0ee09cc6f1179aef76ee42ff793f692e675b3af1225521bbf6a958e",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/patch-roundtrip/pre-full-source-adaptation-20261006/SKILL.md",
+          "bytes": 1737,
+          "sha256": "a77e0f46ad437b5092f820c1a8e0cb70562af45c2a612841a6d66ad739a774f1",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/patch-roundtrip/publisher-adaptation-20261006/SKILL.md",
+          "bytes": 1987,
+          "sha256": "10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/prior-recipes/fixture/native-Codex-Claude-full-read.mjs",
+          "bytes": 11512,
+          "sha256": "d42c0b1b2c691e6a96fc5dd3ec7bf53d3fefe89b3dacc0a2f5fb1ad42ab2fc71",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/prior-recipes/fixture/native-Hermes-full-read.py",
+          "bytes": 8921,
+          "sha256": "05f464ee43d761567e9247ecc76a9179506fe322622f5bfd6f12ec09e0a22544",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/prior-recipes/fixture/native-live-Codex-Claude-full-read.mjs",
+          "bytes": 7408,
+          "sha256": "f0380ce6ce64421842ed1e39af4269aa20468ed121dfd0351f6aeb76f2fd098a",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/prior-recipes/fixture/native-live-Hermes-full-read.py",
+          "bytes": 3701,
+          "sha256": "e5e29208800a79779db1a0fec7d46cbc44e9069de0657c5ce8a9347e51a6a98f",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/source-records/lineage.json",
+          "bytes": 11180,
+          "sha256": "b794af67e80b8fda3c4e9d1aa666b9a7efd0933cb99c4f022d54857101032256",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/source-records/originals/mattpocock-v1.3.1/LICENSE",
+          "bytes": 1068,
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/source-records/originals/mattpocock-v1.3.1/docs/productivity/grill-me.md",
+          "bytes": 6491,
+          "sha256": "f33268c7cecfd5c83c1e27124f6d92b5bf2966a233c7703f98475d445c10c8b4",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/source-records/originals/mattpocock-v1.3.1/docs/productivity/grilling.md",
+          "bytes": 10415,
+          "sha256": "c84dc91244f16b806cd5646698dbe5d2496039a9fb7e7f14d1d4e192c89061da",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/source-records/originals/mattpocock-v1.3.1/skills/productivity/grill-me/SKILL.md",
+          "bytes": 157,
+          "sha256": "caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/source-records/originals/mattpocock-v1.3.1/skills/productivity/grill-me/agents/openai.yaml",
+          "bytes": 137,
+          "sha256": "c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/source-records/originals/mattpocock-v1.3.1/skills/productivity/grilling/SKILL.md",
+          "bytes": 1987,
+          "sha256": "10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/source-records/originals/mattpocock-v1.3.1/skills/productivity/grilling/agents/openai.yaml",
+          "bytes": 113,
+          "sha256": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/source-records/pre-full-source-adaptation-20261006.diff",
+          "bytes": 3481,
+          "sha256": "709a446dc699dfdd5cb983858fe66fb358d0c15355d8e767521c699e1da1b8d0",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/source-records/publisher-adaptation-20261006.diff",
+          "bytes": 3622,
+          "sha256": "bb48ee4cf2f865dc7967da1addfad701689a3020f33b5b04efce9132fc94cffa",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/upstream/LICENSE",
+          "bytes": 1068,
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/upstream/docs/productivity/grill-me.md",
+          "bytes": 6491,
+          "sha256": "f33268c7cecfd5c83c1e27124f6d92b5bf2966a233c7703f98475d445c10c8b4",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/upstream/docs/productivity/grilling.md",
+          "bytes": 10415,
+          "sha256": "c84dc91244f16b806cd5646698dbe5d2496039a9fb7e7f14d1d4e192c89061da",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/upstream/skills/productivity/grill-me/SKILL.md",
+          "bytes": 157,
+          "sha256": "caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/upstream/skills/productivity/grill-me/agents/openai.yaml",
+          "bytes": 137,
+          "sha256": "c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/upstream/skills/productivity/grilling/SKILL.md",
+          "bytes": 1987,
+          "sha256": "10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "fixture/upstream/skills/productivity/grilling/agents/openai.yaml",
+          "bytes": 113,
+          "sha256": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "closeout-complete-public-secret-scan-terminal.json",
+          "bytes": 633,
+          "sha256": "7984cd8c4a007b67988674ef29d5d93d4b583b78ea03163c613f2e8dcadbec13",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "closeout-complete-public-secret-scan.json",
+          "bytes": 3083,
+          "sha256": "45b53d131925c4357343c2c559219fc9ce7205f178a04c8256983e08bba551b5",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "closeout-normalized-public-secret-scan-terminal.json",
+          "bytes": 659,
+          "sha256": "97474a4e2d01d713985b3fe06418b4a32fcc1e57b0f2fa501fc038e58757ab24",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "closeout-normalized-public-secret-scan.json",
+          "bytes": 3,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "closeout-public-metadata-scanner-normalization.json",
+          "bytes": 2914,
+          "sha256": "25c03af4e4f9bdeeb0431f33de6edcc3ede624052a94b2f50d8006bcd1cc7b3f",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "evidence-publication-acceptance.json",
+          "bytes": 1320340,
+          "sha256": "8dbdb2a1dbccca725e49c847bb360df305f4e391665bb192faf20ad319b35256",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "evidence-publication-preview.json",
+          "bytes": 845,
+          "sha256": "5722b84978e4a6925c395f73ebb0777254ae6b3d595984e5f9c6dd9dbd4b8422",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "evidence-publication-terminal.json",
+          "bytes": 4026,
+          "sha256": "0c0bfbf48c8f1fee9b575e89265fb0dfd1422f265e7dc357f335fb72405bf250",
+          "remote_lossless_equal": true
+        },
+        {
+          "record": "evidence-remote-readback-terminals.json",
+          "bytes": 1942,
+          "sha256": "b0d9b0a7ea69b46a6de6fba475c08cb75f9a78919ab762b1b0d34c848c7ff10e",
+          "remote_lossless_equal": true
+        }
+      ],
+      "exact_cleanup_entries": 8103,
+      "exact_cleanup_bytes": 91496050,
+      "records": [
+        {
+          "argv": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/git/ref/heads/main"
+          ],
+          "pid": 75921,
+          "rc": 0,
+          "deadline_seconds": 30,
+          "timeout": false,
+          "seconds": 0.912,
+          "stderr": "",
+          "full_stdout_bytes": 362
+        },
+        {
+          "argv": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/commits/f164253e7b36517e111d930436f1e71be408bc78"
+          ],
+          "pid": 75957,
+          "rc": 0,
+          "deadline_seconds": 30,
+          "timeout": false,
+          "seconds": 1.17,
+          "stderr": "",
+          "full_stdout_bytes": 4855
+        },
+        {
+          "argv": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/git/trees/f164253e7b36517e111d930436f1e71be408bc78?recursive=1"
+          ],
+          "pid": 76464,
+          "rc": 0,
+          "deadline_seconds": 30,
+          "timeout": false,
+          "seconds": 1.695,
+          "stderr": "",
+          "full_stdout_bytes": 1032881
+        },
+        {
+          "argv": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/git/blobs/07907d1bc58314e83d81f7f71b696a3d16848b88"
+          ],
+          "pid": 77324,
+          "rc": 0,
+          "deadline_seconds": 30,
+          "timeout": false,
+          "seconds": 2.731,
+          "stderr": "",
+          "full_stdout_bytes": 7634681
+        }
+      ],
+      "native_source_content_modified_by_this_evidence_commit": false
+    }
   },
   "limits": [
     "Complete source/read lifecycle is not broad natural triggering, model superiority, all active user sessions reload or GUI acceptance.",
