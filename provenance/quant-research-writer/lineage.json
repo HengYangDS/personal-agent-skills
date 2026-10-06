@@ -80,5 +80,191 @@
     "reviewed_entry_sha256": "939c4cdd36bb6d63f33d83dd81ac30a838dc7551911308a9e17dd042f14465d2",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "complete_publisher_integration_20261006": {
+    "observed_at_utc": "2026-10-06T09:52:54.953913+00:00",
+    "kind": "Complete same-role forward integration, not original-author or historical-ancestry claim",
+    "publisher_repository": "https://github.com/wshobson/agents",
+    "immutable_commit": "46891e7e60da0e52baf1050b7b6391b64e84c6d9",
+    "stable_release_observed": false,
+    "license": "MIT with exact publisher copyright and permission notice",
+    "publisher_files": [
+      {
+        "source_path": "LICENSE",
+        "selected_path": "references/wshobson/LICENSE",
+        "bytes": 1068,
+        "sha256": "f89abb55d9f073f38f1703e4518f0613c788c6174be7f13b8dfe48a1c076c746",
+        "blob": "326f0a55c96e672fedf9d807ca043c00df05ba0e",
+        "complete_original_equal": true
+      },
+      {
+        "source_path": "plugins/quantitative-trading/skills/backtesting-frameworks/SKILL.md",
+        "selected_path": "references/wshobson/backtesting-frameworks/ENTRY.md",
+        "bytes": 3511,
+        "sha256": "42342d1dc30596384fb31de81364dbc17c1084610b89b8ab945e26729a57d0bf",
+        "blob": "1da42f3ba2ff366b33467ec0feec86c86668c174",
+        "complete_original_equal": true
+      },
+      {
+        "source_path": "plugins/quantitative-trading/skills/backtesting-frameworks/references/details.md",
+        "selected_path": "references/wshobson/backtesting-frameworks/references/details.md",
+        "bytes": 18185,
+        "sha256": "7c48f2d5fa11026ad50523ef93b5ff3cd01ba8b6a8f60464010bb3fa3923607f",
+        "blob": "ac76424935f233ae514734412d8839dec0920d84",
+        "complete_original_equal": true
+      },
+      {
+        "source_path": "plugins/quantitative-trading/skills/risk-metrics-calculation/SKILL.md",
+        "selected_path": "references/wshobson/risk-metrics-calculation/ENTRY.md",
+        "bytes": 2008,
+        "sha256": "d42f5937e253a072ad6fee37762fa0455d28314b31bd4ff088bd92c5e219e6c8",
+        "blob": "11d5af8dbf81335fa70b02797bfcf282e0f63b67",
+        "complete_original_equal": true
+      },
+      {
+        "source_path": "plugins/quantitative-trading/skills/risk-metrics-calculation/references/details.md",
+        "selected_path": "references/wshobson/risk-metrics-calculation/references/details.md",
+        "bytes": 16924,
+        "sha256": "641d46ca37d050b17862e99dd0c8463b3c81926248ac9de50d1cb147ce6cef9e",
+        "blob": "5739d06357b20e17a983e47c0ff4686c78b488d7",
+        "complete_original_equal": true
+      }
+    ],
+    "retained_predecessor": {
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2095,
+          "sha256": "939c4cdd36bb6d63f33d83dd81ac30a838dc7551911308a9e17dd042f14465d2",
+          "mode": "0644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 258,
+          "sha256": "b723174e28bfe6eccd80b66b0fd2d1becaa77d4a588484963212fe32f7d59b45",
+          "mode": "0644"
+        },
+        {
+          "path": "assets/templates/backtest-review.md",
+          "bytes": 1677,
+          "sha256": "6c3e9607445b65b3b04996f63857bb6678925e517795af4e3fdfc63d8448a37b",
+          "mode": "0644"
+        },
+        {
+          "path": "assets/templates/factor-experiment-note.md",
+          "bytes": 1327,
+          "sha256": "e017fc9dfb7eca3b4b33718352074e83d8c748e7aa7d84c4ab952ab68b625233",
+          "mode": "0644"
+        },
+        {
+          "path": "assets/templates/market-data-review.md",
+          "bytes": 1392,
+          "sha256": "70ab575ebc74f57520eb081ab39bc451998f5ca651895a73208055e2fdb2ba3a",
+          "mode": "0644"
+        },
+        {
+          "path": "assets/templates/quant-research-memo.md",
+          "bytes": 1789,
+          "sha256": "469478f0473609101fef629e15ebb9ffad348da83dfcdf9b22b49edb59454f9d",
+          "mode": "0644"
+        }
+      ],
+      "original_entry": "originals/previous-entry-20261006.md",
+      "entry_prefix_equal": true,
+      "four_templates_and_UI_unchanged": true
+    },
+    "selected_manifest": [
+      {
+        "path": "LICENSE",
+        "bytes": 1068,
+        "sha256": "f89abb55d9f073f38f1703e4518f0613c788c6174be7f13b8dfe48a1c076c746",
+        "mode": "0644"
+      },
+      {
+        "path": "NOTICE.md",
+        "bytes": 1576,
+        "sha256": "06c8b58a996dbad12624974c0e94dcee471caaf4da6e2ce754cadb0018a95f33",
+        "mode": "0644"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 9415,
+        "sha256": "e9d5fec4b3ac7b8cdaa825858920cbd3caefb430319d78186810de6026d20c3f",
+        "mode": "0644"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "bytes": 258,
+        "sha256": "b723174e28bfe6eccd80b66b0fd2d1becaa77d4a588484963212fe32f7d59b45",
+        "mode": "0644"
+      },
+      {
+        "path": "assets/templates/backtest-review.md",
+        "bytes": 1677,
+        "sha256": "6c3e9607445b65b3b04996f63857bb6678925e517795af4e3fdfc63d8448a37b",
+        "mode": "0644"
+      },
+      {
+        "path": "assets/templates/factor-experiment-note.md",
+        "bytes": 1327,
+        "sha256": "e017fc9dfb7eca3b4b33718352074e83d8c748e7aa7d84c4ab952ab68b625233",
+        "mode": "0644"
+      },
+      {
+        "path": "assets/templates/market-data-review.md",
+        "bytes": 1392,
+        "sha256": "70ab575ebc74f57520eb081ab39bc451998f5ca651895a73208055e2fdb2ba3a",
+        "mode": "0644"
+      },
+      {
+        "path": "assets/templates/quant-research-memo.md",
+        "bytes": 1789,
+        "sha256": "469478f0473609101fef629e15ebb9ffad348da83dfcdf9b22b49edb59454f9d",
+        "mode": "0644"
+      },
+      {
+        "path": "references/wshobson/LICENSE",
+        "bytes": 1068,
+        "sha256": "f89abb55d9f073f38f1703e4518f0613c788c6174be7f13b8dfe48a1c076c746",
+        "mode": "0644"
+      },
+      {
+        "path": "references/wshobson/backtesting-frameworks/ENTRY.md",
+        "bytes": 3511,
+        "sha256": "42342d1dc30596384fb31de81364dbc17c1084610b89b8ab945e26729a57d0bf",
+        "mode": "0644"
+      },
+      {
+        "path": "references/wshobson/backtesting-frameworks/references/details.md",
+        "bytes": 18185,
+        "sha256": "7c48f2d5fa11026ad50523ef93b5ff3cd01ba8b6a8f60464010bb3fa3923607f",
+        "mode": "0644"
+      },
+      {
+        "path": "references/wshobson/risk-metrics-calculation/ENTRY.md",
+        "bytes": 2008,
+        "sha256": "d42f5937e253a072ad6fee37762fa0455d28314b31bd4ff088bd92c5e219e6c8",
+        "mode": "0644"
+      },
+      {
+        "path": "references/wshobson/risk-metrics-calculation/references/details.md",
+        "bytes": 16924,
+        "sha256": "641d46ca37d050b17862e99dd0c8463b3c81926248ac9de50d1cb147ce6cef9e",
+        "mode": "0644"
+      }
+    ],
+    "adaptations": "Both full publisher bodies included in root with only path substitutions. Complete original entry filenames become ENTRY.md to avoid recursive Skill duplication; original relative reference paths and bytes retained. Host report, metric and separate admission boundaries are explicit.",
+    "original_manager_ID": "23c17ab3-d458-4f52-8dc4-7a77d536df96",
+    "explicit_consumers": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "rollback_and_consumer_receipt": "native-source-integration-20261006.json",
+    "known_limits": [
+      "No proof of historical upstream origin for former local short entry.",
+      "No production dataset, verified strategy engine, investor claim or natural triggering accepted by this content integration.",
+      "Running user-session GUI refresh is unproved."
+    ]
   }
 }
