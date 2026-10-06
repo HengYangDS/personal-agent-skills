@@ -681,5 +681,50 @@
     "exact_full_original_entry": "provenance/planning-with-files/publisher-v3.22.0-SKILL.md",
     "native_adaptation_patch": "provenance/planning-with-files/native-adaptation-v3.22.0.diff",
     "adaptation_owner": "Existing original native file workflow; full publisher helpers retained but not wired to hooks"
+  },
+  "stable_source_review_20261007": {
+    "observed_at_utc": "2026-10-06T16:40:20Z",
+    "latest_stable": "v3.23.0",
+    "publisher_commit": "41f60aeca8bae0b145ec0e9421a7abd747ae2b69",
+    "publisher_tree": "70c9008344d342d2521be2f3c51ddbfa2d604f32",
+    "original_entry_blob": "bdf644ff6d03de23619c52747f01a0d377202a84",
+    "complete_publisher_package_files": 27,
+    "unchanged_publisher_resources_and_notice": 26,
+    "same_full_entry_except_version_metadata": true,
+    "existing_host_adaptation_preserved": true,
+    "native_selected_consumers": [
+      "codex"
+    ],
+    "live_package_changed": false,
+    "metadata_only_candidate_not_capability_completion": true,
+    "original_entry_bytes": 11561,
+    "source_query": {
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "--signal=TERM",
+        "--kill-after=3s",
+        "20s",
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/OthmanAdi/planning-with-files/git/blobs/bdf644ff6d03de23619c52747f01a0d377202a84"
+      ],
+      "rc": 0
+    },
+    "tree_API_requested_ref": "v3.23.0",
+    "admission": "Complete source and isolated native lifecycle qualified; live publication and update not yet accepted",
+    "original_live_ID": "5adb16f7-1552-45ad-bc69-d5ebf43b7619",
+    "explicit_consumers_preserved": [
+      "codex"
+    ],
+    "exact_full_original_entry": "provenance/planning-with-files/publisher-v3.23.0-SKILL.md",
+    "native_adaptation_patch": "provenance/planning-with-files/native-adaptation-v3.23.0.diff",
+    "complete_resource_manifest": "provenance/planning-with-files/lineage.json#stable_source_review_20261006",
+    "prior_resource_hashes_and_modes_unchanged": true,
+    "native_same_connection_old_update_withdraw_refuse_restore_exact_rollback": true,
+    "native_full_file_reads_per_phase": 27,
+    "publisher_helpers_executed": false,
+    "no_provider_or_model_turn": true,
+    "running_user_session_refresh_accepted": false,
+    "receipt": "provenance/planning-with-files/native-stable-20261007.json"
   }
 }
