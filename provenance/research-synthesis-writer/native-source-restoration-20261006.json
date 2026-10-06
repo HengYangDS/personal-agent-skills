@@ -244,7 +244,7 @@
     "running_user_session_or_natural_trigger_accepted": false
   },
   "publication": {
-    "status": "accepted signed complete source and native recovery; complete public evidence staged for signed durable publication",
+    "status": "accepted signed complete source, native live delivery, recovery and durable evidence publication",
     "signed_source_HEAD": "100f21ad422e2992856077b928e77dc979e1b6bd",
     "source_affected_full_remote_reads": 29,
     "signed_recovery_HEAD": "21d1c857dee39969f06eca92a859a5da1c43a70f",
@@ -254,11 +254,13 @@
     "full_remote_tree_evidence": [
       "source-publication-acceptance.json",
       "recovery-publication-acceptance.json"
-    ]
+    ],
+    "closeout_evidence_HEAD": "6f4fb4979858308ae0894c8aa9690de91c8dfcb8",
+    "closeout_evidence_remote_main_and_full_tree_equal": true
   },
   "housekeeping": {
-    "status": "exact no-follow manifest preview; deletion held until durable evidence publication and remote readback",
-    "observed_at_utc": "2026-10-06T05:17:35.648649+00:00",
+    "status": "accepted exact owned scratch retirement after signed durable publication and no-follow verification",
+    "observed_at_utc": "2026-10-06T05:19:14.472674+00:00",
     "controlled_retirement_roots": [
       "/Users/yheng/projects/personal-agent-skills/build/runtime/work/research-synthesis-complete-20261006-is5pme2e",
       "/Users/yheng/projects/personal-agent-skills/build/evidence/research-synthesis-complete-20261006"
@@ -2741,6 +2743,30 @@
         "bytes": 1288,
         "classification": "complete public evidence",
         "sha256": "bc098d23ec27ca2015c18b5871fccae7d217df55eafc95f0ba8060dec585727a"
+      },
+      {
+        "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/research-synthesis-complete-20261006",
+        "relative": "durable-evidence-publication-terminals.json",
+        "inode": 3217504117,
+        "uid": 501,
+        "gid": 20,
+        "mode": "0644",
+        "type": "file",
+        "bytes": 1451,
+        "classification": "complete public evidence",
+        "sha256": "a52b46a6c7a9bad5e783558ffdde4a488a9aa36c398be8785a9894931f1748a6"
+      },
+      {
+        "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/research-synthesis-complete-20261006",
+        "relative": "durable-evidence-publication-acceptance.json",
+        "inode": 3217504231,
+        "uid": 501,
+        "gid": 20,
+        "mode": "0644",
+        "type": "file",
+        "bytes": 2290,
+        "classification": "complete public evidence",
+        "sha256": "597a466cbdc962e633f9d760f835bbee61824417e42cd992feb83dff61df651a"
       }
     ],
     "preserved_parent_metadata_and_siblings": [
@@ -2765,12 +2791,15 @@
         ]
       }
     ],
-    "public_records_retained": 63,
+    "public_records_retained": 65,
     "no_private_runtime_contents_read_hashed_or_copied": true,
     "owned_original_native_processes_and_open_files_absent": true,
     "native_detached_hook_PID": 47675,
     "native_detached_hook_absent": true,
-    "source_lane": "retained active owned writer-restoration lane for four remaining source repairs; not disposable"
+    "source_lane": "retained active owned writer-restoration lane for four remaining source repairs; not disposable",
+    "signed_pre_cleanup_evidence_HEAD": "6f4fb4979858308ae0894c8aa9690de91c8dfcb8",
+    "all_entries_absent": true,
+    "preserved_parent_metadata_and_siblings_accepted": true
   },
   "public_records": {
     "live-after-fixture-preservation.json": {
@@ -3213,6 +3242,20 @@
       "mode": "0644",
       "encoding": "gzip+base64",
       "content": "H4sIAAAAAAACE3VUbU/bMBD+zq84dV82jTQvHdXUfmIbaJMoQmL7MFEUufGRmDp25peWCPHfd3bTAkIoUWyffXfPPfc4j0cAI72yaDbIS+ZK76rRDEZFVkyTPEuy6e/sZJZ/nWWT8eSkyIvp5yybZdnoODhWum2Z4uRwQ0sypLpzaaNbXBncpiuh0paZNddbJYVySSVFET3paJJUWt2Jer9O/xAIm/YNqjrtjL7Hytm0I5tWTCasRgpg10JKm668kDw1XjnRYrrVZp0atMhM1SS2V65BKyzFbzuJDpNQTJ5l00TYk67FAgkmGuZEjLxHmDi0bnxP6apnjEontSR+DpYRjbexeIU1hdhgKVTnXSDtA1yzkHKpwvNN8368VKPXh02gN39ts47rXYQ3bMEmGxdEPXx8uRWsX/Jx/mmpzoXiQtUzWKoL2onTHO5EQHHtqT2mDwZhrUcQ6rA3egMBjQkQaCbUbAK01AYWP7K8SImF1ksnqLZkJZlaW1gMa6AuWqx8iAJxDwghWrg5e+iohcgp/RxOK+eZnEFxu0+ND6xy5U4D3pD4YqpgcEbLsmPWYlCWMx53DsxIgaasmJQ0RHz2IL3H+KVjhqjEWEhvHbZw1btGK5iM8wL+eVGtyw2TgjM6dLz3ibGCz0JzL/FSu3PtFT8L5hlcamijHRRrkUPPWvnsS8LT0gcthQDeIpD8gEmDjPfEuHUBLwdtRC1Ib/ATTUv8DLi2wjU0/3u6uJiD0nuHKE7ygeEmQEe9qxqmahzFzE/H75T9/eIX7Fi90iQINJC+umgvy92RDCbUplcxz7ZBEwqN/aTbTDAs4NDKOXC8Y9T5qIsJUAfFhpjk79FxKHoIGMDFihnJ8MFR3wesYXBMKNJv5C+qg77CBknvDwWgdg6dX0lhCWjUsgX6D2hfNQRjR83zFdXlBhXXpqSXWmMGvZU7Ju0gr6Ono/+kxuAECAUAAA=="
+    },
+    "durable-evidence-publication-terminals.json": {
+      "bytes": 1451,
+      "sha256": "a52b46a6c7a9bad5e783558ffdde4a488a9aa36c398be8785a9894931f1748a6",
+      "mode": "0644",
+      "encoding": "gzip+base64",
+      "content": "H4sIAAAAAAACE+1STU/DMAy971eEnknTjTHaSUNCgMSFCx8HBBzS1G0CbVLZqSaE+O+kY4wVcYEbgksk+9nPzvN7HjEWnZ0enURzFs3KaZlPs4Ms3U/3klRCkmZTlUqZzbKkgGys0qJUeRrt9l0IymFBofE2hIw9r94AKNc00hYbYJUUrvVCuwZyhKXIjRWVNw24zq/Y1lWck6msrBdXpxfnQ+DR1DWXpQdc7NE2NN0fhKIjfOM3Q+rjQdU1AZJ40mAr0aJ7AOVJtCHnwnguK7CeUz+T+NLho0cAEpNkMhsnyYwv0XhjK06uQwUcgbxD6Y2zg5FqO1IIRWA1so411GHU4ju1O18IqJnsvGbho/yjYZum7UgPVSzwiWM32FJ739Jc9HrpLo/D9cRZUOVG2urk8mtJ4k/a9gaaI5QkNMiCRCONjdbw/XtdhCpYItmE5Iv++sF30XYOEPvclWM/XOzOBqZwpXIylnG89jRj/Y6MH7J+t7v1di+7/879Hc79yyYN7/3oZfQK5Utya6sFAAA="
+    },
+    "durable-evidence-publication-acceptance.json": {
+      "bytes": 2290,
+      "sha256": "597a466cbdc962e633f9d760f835bbee61824417e42cd992feb83dff61df651a",
+      "mode": "0644",
+      "encoding": "gzip+base64",
+      "content": "H4sIAAAAAAACE9VWTYvkNhC9z68wfc16LMmyLA2EENjA3jeXEBajj1K3ErftSPIMw7L/PSXPTHcvmc12EgjsReCqVyrVq9KTP95U1W5eIOoc5ml3V+3eh/0EroqQQEd7qNwatRmhgvvgYLJQLasZg93wlbYWlqzRvHuz7WQSxHtwg87Dmm3ZjxEmakpqIn4m3R2Vd1zdqp4Jrr4j5I6Qp8B3P/34tqCF595w1SvZyZZIDUQqbqXWSijiQFErnbdGPkVFOM4ZhqMO06AnNyQ8u85rhOHpYOBwzxxX2NB2Pi4jIP45LEfA2NlBGvLjgqsZ8fwD/LHq8TJuw8GUY0BMmOy4ujDtBxci2DwXK6JbLuXnWbT36EcufBg3yK/orqqP24rARedDKXmJ8z1MhcNG7zFNqsOUsh5HcPVGHlF1S26Pbqt5Cy2HLqGUEMH52V7KKPZSyNmaDroYecuV5cJ547lkAqSRjvq2E9RxR4m3FKToCTsHmse8HZwSQSm53I91omzZMkMMWN63WihKOtVj13jnlHeipU5xqQB72RkPonNMEu8pBe5JS4VUrD+n8us4vvRlS/tZGzbUpzdf5e9laOv0OOUDpJDqhxgyxAbHItxDneY1WqgRh43bRnijuPB4+1vCC/DfKCaKOt0LLjmz3guklRHKdOvbwrPlhhtnBLV/pbiX2JP2FYp9awTjnSXEtK1nlioH1lMwkikAEEzJvjcEOvxCQE961lrWK8zfYjfVP6MY1w8vU3zEG/XK2D57To7N2MxLbg7zEUyEh8aEqdkfTpnRr5dw+RlhmVPzDqb9L3rav33foAAh+3qstxtQp9/DOKampAo5NeV+756jP5zqWUI5RMd7wk+2WCTnYlKzm9c8nOYYFaW9dEKMheMzRw60G8MEQwI7P5XPulen73+kYR9yUzQoNdeq4w+oTGtMOPHf078jrr+SONXLjqpvk7lN1Jurxe+LbMkLBfzKmHF83MS3zNbVOvZltjp1LVtEUkH5v6XrpFjJoqDbAypcxof5iHUN0/ww4Ds6P5z+A24+3fwJw9YR8/IIAAA="
     }
   },
   "limits": [
