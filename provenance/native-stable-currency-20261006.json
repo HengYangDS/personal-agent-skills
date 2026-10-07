@@ -73986,7 +73986,7 @@
       "input_stream_closed_after_complete_public_payload": true
     },
     "housekeeping": {
-      "status": "all19 complete public records retained; evidence publication accepted; exact no-follow retirement follows retention publication",
+      "status": "exact owned scratch retired no-follow after complete signed remote retention",
       "root": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration/build/runtime/work/20261007-cbm-crg-native-baseline",
       "root_identity": [
         16777229,
@@ -74177,7 +74177,21 @@
       "owned_index_PID_absent": true,
       "native_project_deleted_andcurrent_refusal_verified": true,
       "foreign_fixture_preserved_not_a_cleanup_target": "/private/tmp/code-review-graph-native-20261006T2340Z/fixture",
-      "shared_cache_native_only_no_manual_delete": true
+      "shared_cache_native_only_no_manual_delete": true,
+      "retired_at_utc": "2026-10-07T00:40:03.682563+00:00",
+      "exact_owned_root_absent": true,
+      "removed_exact_files": 19,
+      "removed_exact_directories": 1,
+      "removed_disposable_bytes": 465588,
+      "complete_public_evidence_retained_in_signed_source": "46bc878303153cc70a073d60266d383afaaf66a8",
+      "native_remote_full_tree_andaffected_blobs_verified_before_removal": true,
+      "original_parent_andforeign_siblings_preserved": true,
+      "last_native_lsof_plusD_exit": 1,
+      "last_native_lsof_plusD_stdout": "",
+      "last_native_lsof_plusD_stderr": "",
+      "last_native_lsof_caller_deadline_seconds": 20,
+      "last_native_lsof_closed_stdin": true,
+      "no_private_store_orforeign_service_read_orremoved": true
     },
     "limits": [
       "The baseline is frozen at 9551b3198673b8d955f1f9661cd69ee8ad917871. The foreign fixture later advances to a2b1a639a1946361fa90d3ff8983eb436db4e8ca; current bytes/HEAD are not claimed equal. Its native owner continues testing; this task released its input consumer.",
@@ -74365,6 +74379,137 @@
         "elapsed_seconds": 5.793547875015065,
         "ignore_orbaseline_added": false
       },
+      "whole_goal_complete": false
+    },
+    "retention_publication_acceptance": {
+      "started_at_utc": "2026-10-07T00:37:55.226541+00:00",
+      "signed_source_HEAD": "46bc878303153cc70a073d60266d383afaaf66a8",
+      "native_calls": [
+        {
+          "path": "repos/HengYangDS/personal-agent-skills/git/ref/heads/main",
+          "exit_code": 0,
+          "caller_deadline_seconds": 60,
+          "closed_stdin": true,
+          "response_bytes": 362,
+          "public_response_sha256": "4156ffe58d09e2122177ffcd760666c286c205a0132b8932ae39a47b4a698cbb",
+          "stderr": "",
+          "elapsed_seconds": 0.9076219589915127
+        },
+        {
+          "path": "repos/HengYangDS/personal-agent-skills/commits/46bc878303153cc70a073d60266d383afaaf66a8",
+          "exit_code": 0,
+          "caller_deadline_seconds": 60,
+          "closed_stdin": true,
+          "response_bytes": 22198,
+          "public_response_sha256": "379a8e63b8666bc3ce26a873017397b1c8437f177acfe2dac7cb3db3f7127275",
+          "stderr": "",
+          "elapsed_seconds": 1.4791556669806596
+        },
+        {
+          "path": "repos/HengYangDS/personal-agent-skills/git/trees/e4a5e248e12638b2cc3b36fa7a4a3c8482b3359d?recursive=1",
+          "exit_code": 0,
+          "caller_deadline_seconds": 60,
+          "closed_stdin": true,
+          "response_bytes": 1037751,
+          "public_response_sha256": "5b9033c192c5fcc4544b1d1d597ff2b89d35231883ece60c9a62e23b5445f123",
+          "stderr": "",
+          "elapsed_seconds": 1.64975358301308
+        },
+        {
+          "path": "repos/HengYangDS/personal-agent-skills/git/blobs/e7d07f390ca09c5f0d9aca971a3679dfa2865199",
+          "exit_code": 0,
+          "caller_deadline_seconds": 60,
+          "closed_stdin": true,
+          "response_bytes": 212160,
+          "public_response_sha256": "0a54af38179d50796d89eedf1c1e1ebd7aba2c91ef424b527c37baaec771cfd6",
+          "stderr": "",
+          "elapsed_seconds": 1.2790306669776328
+        },
+        {
+          "path": "repos/HengYangDS/personal-agent-skills/git/blobs/c50d5ec73ef94ecb75c0d7d07f34ab6ce34c96c3",
+          "exit_code": 0,
+          "caller_deadline_seconds": 60,
+          "closed_stdin": true,
+          "response_bytes": 19534076,
+          "public_response_sha256": "8587e005f4e3ab1e866be09001669e13c5149c9e670951320dda1c1c6e8400d9",
+          "stderr": "",
+          "elapsed_seconds": 3.3054962920141406
+        }
+      ],
+      "whole_goal_complete": false,
+      "native_main_ref_equal": true,
+      "remote_signature_verification": {
+        "verified": true,
+        "reason": "valid"
+      },
+      "native_tree_SHA1": "e4a5e248e12638b2cc3b36fa7a4a3c8482b3359d",
+      "all_remote_tree_entries": 3697,
+      "complete_tree_modes_types_SHA1_equal": true,
+      "complete_affected_blobs": [
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "bytes": 153768,
+          "sha256": "5d974ad21e3fc55087b61e13bedf393cae6f79f82ccde5c70aafc75477f7d8f8",
+          "git_blob_SHA1": "e7d07f390ca09c5f0d9aca971a3679dfa2865199",
+          "full_native_API_body_read": true
+        },
+        {
+          "path": "provenance/native-stable-currency-20261006.json",
+          "bytes": 14177737,
+          "sha256": "3fd97199342ca49eda9309c017f7bc678f81a14295b8e6388d4a85a5ad734754",
+          "git_blob_SHA1": "c50d5ec73ef94ecb75c0d7d07f34ab6ce34c96c3",
+          "full_native_API_body_read": true
+        }
+      ],
+      "original_remote_configuration_equal": true,
+      "accepted_at_utc": "2026-10-07T00:38:04.209229+00:00",
+      "all_required_remote_acceptance_passed": true
+    },
+    "bounded_delivery_closeout": {
+      "observed_at_utc": "2026-10-07T00:40:03.682764+00:00",
+      "frozen_baseline_results_andcomplete_evidence_retained": true,
+      "owned_native_project_deleted_andrefusal_verified": true,
+      "original76_native_registry_rows_restored_at_baseline_closeout": true,
+      "all19_scratch_records_exactly_retained_before_removal": true,
+      "canonical_ff_only_equal_andclean_before_retirement": true,
+      "current_foreign_fixture_equals_frozen_baseline": false,
+      "foreign_fixture_andall_private_active_state_untouched": true,
+      "154_Skill_rows_56_Agent_rows_721_links_2765_qualified_public_objects_6_rules_preserved": true,
+      "owned_index_PID58680_absent": true,
+      "original_daemon_identity81090_start_preserved": true,
+      "native_daemon_metadata_at_closeout": "81090 80899 81090 Mon Oct  5 10:03:28 2026     /opt/homebrew/lib/node_modules/codebase-memory-mcp/bin/codebase-memory-mcp\n",
+      "whole_goal_complete": false,
+      "next_action": "Keep this frozen comparison batch closed. Continue supported actual-consumer refresh/GUI and owner-delivered prerequisite changes without repeating model or index trials."
+    },
+    "final_closeout_prepublication_acceptance": {
+      "observed_at_utc": "2026-10-07T00:40:34.557124+00:00",
+      "all_previous_closed_sections_preserved": true,
+      "all19_complete_public_record_decodes_equal": true,
+      "exact19_files_androot_absent": true,
+      "native_Gitleaks": {
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "--kill-after=3s",
+          "180s",
+          "/opt/homebrew/bin/gitleaks",
+          "stdin",
+          "--no-banner",
+          "--no-color",
+          "--redact",
+          "--report-format",
+          "json",
+          "--report-path",
+          "-"
+        ],
+        "input_bytes": 14337201,
+        "public_input_sha256": "6e68352c5a15865e6845504980cb36ffe5f8ae1e218017bc5d59b9b42e313154",
+        "exit_code": 0,
+        "elapsed_seconds": 6.438738166005351,
+        "stdout": "[]\n",
+        "stderr": "8:40AM INF scanned ~14337201 bytes (14.34 MB) in 6.42s\n8:40AM INF no leaks found\n",
+        "ignore_orbaseline_added": false
+      },
+      "required_full_goal_gaps_unchanged": true,
       "whole_goal_complete": false
     }
   }
