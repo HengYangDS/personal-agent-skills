@@ -113297,5 +113297,334 @@
     "next_action": "Prioritize actual-consumer Skills useful reading, supported update/withdrawal/restoration and Manager GUI acceptance; do not repeat closed maintenance.",
     "user_strategy_correction": "Use native update and necessary acceptance only; no further verification layer, repeated inventories or self-referential publication loop.",
     "no_foreground_service_restart_models_credentials_orproject_pin_change": true
+  },
+  "native_20261007_original_CLI_source_binding_correction": {
+    "observed_at_utc": "2026-10-07T08:59:50.777223+00:00",
+    "scope": "Original same-ID source-binding correction for two already-selected CLI Skills; complete publisher-preserving content unchanged.",
+    "source_commit": "645d1f895046912761b7c111e5c4ede73e6b947c",
+    "source_remote": "https://github.com/HengYangDS/personal-agent-skills",
+    "library_snapshot": "c8bccd802cb116c64e6bebf63aa21494d828f2b6",
+    "library_snapshot_tag": "sm-v-20261007-085753-c8bccd8",
+    "native_installation_owner": "Original resolver-selected Skills Manager 1.40.3",
+    "packages": [
+      {
+        "name": "cli-anything",
+        "id": "8304e46d-5f0d-4701-9256-3a790cee0d10",
+        "before_source": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.sources/cli-anything",
+        "after_source": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/cli-anything",
+        "complete_files": [
+          {
+            "path": "LICENSE",
+            "bytes": 11357,
+            "sha256": "0cff1a8ac2a381870a2c57cbe9b25f95bea0925b39b7fbf6a04ec23df7c77760",
+            "mode": "0644"
+          },
+          {
+            "path": "SKILL.md",
+            "bytes": 7486,
+            "sha256": "a85dc2bf49dc09bf2d30ba1a4ce5007900690f65ee61ef297b4f9ea4704d0291",
+            "mode": "0644"
+          },
+          {
+            "path": "agents/openai.yaml",
+            "bytes": 258,
+            "sha256": "a44d12988c9e0a15bec9c85e3029344ee4ae8525a66744061f0d121c687c22ae",
+            "mode": "0644"
+          },
+          {
+            "path": "references/HARNESS.md",
+            "bytes": 36540,
+            "sha256": "498f728a90ac6702febeae0b15390bb444ad31f1f43e05bdb1caadac434ff711",
+            "mode": "0644"
+          },
+          {
+            "path": "references/commands/cli-anything.md",
+            "bytes": 6253,
+            "sha256": "24c34e0bc73dc789db32c9221818b4e324e8fa53f6719680e78a50194a414123",
+            "mode": "0644"
+          },
+          {
+            "path": "references/commands/list.md",
+            "bytes": 7460,
+            "sha256": "c3ce736eda52acef0aefd19cafecb8cb93a3ac29f23d0a7805291de9f69dcb16",
+            "mode": "0644"
+          },
+          {
+            "path": "references/commands/refine.md",
+            "bytes": 5123,
+            "sha256": "f7de3b28bad73999af9da3c2259ad12ec110fa05b240b3a6c4eb53ff9f4af6ab",
+            "mode": "0644"
+          },
+          {
+            "path": "references/commands/test.md",
+            "bytes": 2031,
+            "sha256": "97c8e1fca0be5530b8931fbc6872d99fc3cacfba7e1456375666628d219aa75e",
+            "mode": "0644"
+          },
+          {
+            "path": "references/commands/validate.md",
+            "bytes": 4365,
+            "sha256": "d010bd07c90e6e42250c3355bfb50ad968d744646a25982700d328414b0a8dae",
+            "mode": "0644"
+          },
+          {
+            "path": "references/docs/PREVIEW_PROTOCOL.md",
+            "bytes": 29808,
+            "sha256": "1e9c40231ba02786e73c3c949615dcd2075baf475eabcd01e83b08b0a0862ce6",
+            "mode": "0644"
+          },
+          {
+            "path": "references/guides/auto-save-dry-run.md",
+            "bytes": 3184,
+            "sha256": "8b49247830c05a4c102ee9aae9f7d0f22338093c72797fbbb0606efe7ea7832e",
+            "mode": "0644"
+          },
+          {
+            "path": "references/guides/filter-translation.md",
+            "bytes": 945,
+            "sha256": "9edaf6eeb7dff7a63125d68e0a98d97c129a09c26b9954c63727db250ae0807b",
+            "mode": "0644"
+          },
+          {
+            "path": "references/guides/mcp-backend.md",
+            "bytes": 2008,
+            "sha256": "6c8b56bea1cfe691825a2833482eefbdebe4bc536624967a7ab4e97f42def4c0",
+            "mode": "0644"
+          },
+          {
+            "path": "references/guides/preview-methodology.md",
+            "bytes": 8087,
+            "sha256": "e9d7c182262593e3e1a356c6bb173dad3cb3bfbe9f178c2caf653e851b85450b",
+            "mode": "0644"
+          },
+          {
+            "path": "references/guides/pypi-publishing.md",
+            "bytes": 3731,
+            "sha256": "dbb6fdbddc0eaed2925f0c42512c88f2a0e861bdd7b106268db0b013c5c4dc9c",
+            "mode": "0644"
+          },
+          {
+            "path": "references/guides/session-locking.md",
+            "bytes": 1350,
+            "sha256": "55da77cba0435715577d85dd709e46bc6ed964a6c12c2d2697f02a18e7a5364c",
+            "mode": "0644"
+          },
+          {
+            "path": "references/guides/skill-generation.md",
+            "bytes": 3874,
+            "sha256": "0654be080c3c21bdcdbfd37114b6b21d5d8ee32d26832ddaedc5e83fe708dc51",
+            "mode": "0644"
+          },
+          {
+            "path": "references/guides/timecode-precision.md",
+            "bytes": 728,
+            "sha256": "7f620cbeb2499537238e6888de3bfd46629b66f3b8ad8b6f297b08b68325ada7",
+            "mode": "0644"
+          },
+          {
+            "path": "references/upstream/entry.md",
+            "bytes": 6077,
+            "sha256": "fb650312aed69b5a9d307a35f6630634affba1b1ffb2f35c216e017c26158cee",
+            "mode": "0644"
+          },
+          {
+            "path": "scripts/install.ps1",
+            "bytes": 3130,
+            "sha256": "46dd3b37d46fa1705bd230ff9b9bedf49103667a88b92e49856f020a7dff2598",
+            "mode": "0644"
+          },
+          {
+            "path": "scripts/install.sh",
+            "bytes": 2182,
+            "sha256": "d66b6928276a5f75a6adb27e6c6a4610eaf6048fe106c6bffafadb6adc951b62",
+            "mode": "0644"
+          },
+          {
+            "path": "scripts/preview_bundle.py",
+            "bytes": 15843,
+            "sha256": "c68103fc234689962fc60cff171e3fa5c9a7072b60dd20ae65bbb7e892423cf5",
+            "mode": "0644"
+          },
+          {
+            "path": "scripts/repl_skin.py",
+            "bytes": 21756,
+            "sha256": "ae7c212948eb043bd8b23ad6eb63662b5d5b3b00aa52cf655033da1b90b9e583",
+            "mode": "0644"
+          },
+          {
+            "path": "scripts/skill_generator.py",
+            "bytes": 19409,
+            "sha256": "1379bfdf49535295191658ff600ce0c32b4ab4b687baebe38f500e60cc172037",
+            "mode": "0644"
+          },
+          {
+            "path": "scripts/templates/SKILL.md.template",
+            "bytes": 2583,
+            "sha256": "7267434f23624e61d88df5f878967af66ee1ca2ddf095bdf016481d3a3ca27a6",
+            "mode": "0644"
+          },
+          {
+            "path": "tests/test_install.sh",
+            "bytes": 3776,
+            "sha256": "5f4c7aeaede41f816627c14c814b6a1b485b3b27ba690f599f9c14b1e7dedf43",
+            "mode": "0644"
+          }
+        ],
+        "consumers": [
+          "claude_code",
+          "codex"
+        ],
+        "fixture_same_ID_forward_rollback": true,
+        "native_content_changed": false,
+        "native_complete_markdown_andfile_listing": true
+      },
+      {
+        "name": "cli-hub-meta-skill",
+        "id": "0dcc465b-1c74-4964-a94e-34eb75b23adb",
+        "before_source": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.sources/cli-hub-meta-skill",
+        "after_source": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/cli-hub-meta-skill",
+        "complete_files": [
+          {
+            "path": "LICENSE",
+            "bytes": 11357,
+            "sha256": "0cff1a8ac2a381870a2c57cbe9b25f95bea0925b39b7fbf6a04ec23df7c77760",
+            "mode": "0644"
+          },
+          {
+            "path": "SKILL.md",
+            "bytes": 6928,
+            "sha256": "66061da90aa99dccfc93e7e9874b3a7c4e33222bc89ca43f74299a90d6ca0bec",
+            "mode": "0644"
+          },
+          {
+            "path": "references/upstream/entry.md",
+            "bytes": 5477,
+            "sha256": "66a65c056120d50d0e4e9cfd87187504b47b82bd08233f2401d5920b76af2558",
+            "mode": "0644"
+          }
+        ],
+        "consumers": [
+          "claude_code",
+          "codex"
+        ],
+        "fixture_same_ID_forward_rollback": true,
+        "native_content_changed": false,
+        "native_complete_markdown_andfile_listing": true
+      }
+    ],
+    "original_records": [
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-cli-source-bindings-20261007T0851Z/cli-anything-forward.json",
+        "bytes": 403,
+        "sha256": "d19eb84846bf59112b9c850e2833563d4b4cc5cd926bcf8073fb4e7381ea585c"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-cli-source-bindings-20261007T0851Z/cli-anything-rollback.json",
+        "bytes": 326,
+        "sha256": "1323706abde51ab02eee53c457ad698740226af2a25691ed5f41f08a09a44ff8"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-cli-source-bindings-20261007T0851Z/cli-hub-meta-skill-forward.json",
+        "bytes": 421,
+        "sha256": "57aa1e9738612b6803ba186f05e9db2377ea73de1a8bfd774c7fb8f48eef789c"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-cli-source-bindings-20261007T0851Z/cli-hub-meta-skill-rollback.json",
+        "bytes": 338,
+        "sha256": "6020c3573ce58eed9fbe4027d7672da7f2e44ea329a5d597a1cb0612c73bea9d"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-cli-source-bindings-20261007T0851Z/deployment-targets.before.json",
+        "bytes": 411558,
+        "sha256": "50c88a7f5d198c231aafd97ce48d2810f1647f3a7ddf5fdd8e729cb59d203382"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-cli-source-bindings-20261007T0851Z/live-after-list.json",
+        "bytes": 119542,
+        "sha256": "613a3749bd25ebc524f09ef7a801891d48bf8e43af442fda11956da4d6db2247"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-cli-source-bindings-20261007T0851Z/live-before-list.json",
+        "bytes": 119684,
+        "sha256": "4c5d49cd19622479242c7debcfadcdb5a0718d7b8e62ec895a05230e0a359318"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-cli-source-bindings-20261007T0851Z/live-cli-anything-check.json",
+        "bytes": 165,
+        "sha256": "928c70bed0861988ae831d41505fab100bba2e75456b9d37718d83faed4fe997"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-cli-source-bindings-20261007T0851Z/live-cli-anything-show.json",
+        "bytes": 9142,
+        "sha256": "b4342b64789c410699b54eb2d1237f3a765840de3e1686672967cca83af1121f"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-cli-source-bindings-20261007T0851Z/live-cli-anything-source.json",
+        "bytes": 461,
+        "sha256": "f6f6e7e79c9d44177ac445a78635a6d42b0719bd563fd0097dc8b5cc6704b41c"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-cli-source-bindings-20261007T0851Z/live-cli-hub-meta-skill-check.json",
+        "bytes": 171,
+        "sha256": "651e5b89e460411f58bc9edef290a20cc64f36e2c2bda8adadc6d975fc79fd6f"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-cli-source-bindings-20261007T0851Z/live-cli-hub-meta-skill-show.json",
+        "bytes": 7784,
+        "sha256": "b03c88d621d9f6417c659f9e62e6b6799773281441d5132f1d6f1c41b02a0c78"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-cli-source-bindings-20261007T0851Z/live-cli-hub-meta-skill-source.json",
+        "bytes": 479,
+        "sha256": "8cf5479e6dc297e4668bbe6ce2680bbdce372d1c172e8953eb1bf0cd3036c089"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-cli-source-bindings-20261007T0851Z/rollback-list.json",
+        "bytes": 1238,
+        "sha256": "e064397f7f493da8b2919142836fcc805db23ca6e39ecf95109b6bf38a50d8c5"
+      }
+    ],
+    "preservation": {
+      "all_154_ids_andconsumer_choices_preserved": true,
+      "source_changes_only": true,
+      "file_count": 29,
+      "bytes": 233106,
+      "full_source_canonical_library_Codex_Claude_file_hashes_andmodes_equal": true,
+      "native_automatic_backup_identity_unchanged": true,
+      "local_native_owners": [
+        "hindsight-coding-agent",
+        "openmontage"
+      ],
+      "git_bindings": 152,
+      "model_credential_user_session_orforeground_changes": false
+    },
+    "recovery": "Complete same-ID local-to-Git-to-local isolated original Manager operations pass; existing recovery map retains predecessor capture/archive and exact distribution source. No forced update, content rewrite or duplicate package.",
+    "native_checks": {
+      "cli-anything": "up_to_date",
+      "cli-hub-meta-skill": "up_to_date",
+      "last_check_errors": null
+    },
+    "GUI_limit": "Original skills-manager CUA binding timed out. Hermes target-bound background click changed view only later; restore click did not prove return to capabilities. Screenshot remains distorted. No full GUI lifecycle acceptance, further clicks, foreground takeover, session restart, cache bypass or vendor patch.",
+    "exact_cleanup": {
+      "root": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration/build/runtime/work/native-cli-source-bindings-20261007T0851Z",
+      "objects": 66,
+      "regular_bytes": 905636,
+      "verified_absent": true,
+      "original_public_records_androllback_preserved": true,
+      "zero_current_holders": true
+    },
+    "whole_goal_complete": false,
+    "next_action": "Use native CLI for selected source maintenance now; reopen actual running-App/full-body lifecycle only with a reliable supported background connection. Preserve closed task budgets and pending foreign owners; review at next safe active-work boundary, 8 October 2026.",
+    "source_remote_readback": {
+      "native_remote_ref": "645d1f895046912761b7c111e5c4ede73e6b947c",
+      "canonical_fast_forward_equal": true
+    },
+    "library_remote_readback": {
+      "native_remote_ref": "c8bccd802cb116c64e6bebf63aa21494d828f2b6",
+      "exact_original_changed_metadata_andrecovery_blobs_equal": true,
+      "native_repository_clean": true
+    }
   }
 }
