@@ -113848,5 +113848,84 @@
       "only_two_existing_operational_records_changed": true,
       "required_foreign_acceptance_not_claimed": true
     }
+  },
+  "native_20261007_matt_original_restoration": {
+    "observed_at_utc": "2026-10-07T10:04:24.543687+00:00",
+    "source_head_preimage": "83e99f7f4fe4eee6c1226308b35c185ed14715a4",
+    "subject": "improve-codebase-architecture original stable source restoration",
+    "package_id": "ab975519-debc-4602-8db5-2a124d4630c6",
+    "publisher_parity": {
+      "publisher": "https://github.com/mattpocock/skills",
+      "stable_release": "v1.3.1",
+      "commit": "24fe0ef7737efae15c87225755e9f6f5965e4888",
+      "source_tree_not_truncated": true,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "publisher_path": "skills/engineering/improve-codebase-architecture/SKILL.md",
+          "bytes": 6000,
+          "blob": "44cc7d3136c44534d68ac523fa6cd37e759d2846",
+          "sha256": "552240a5ab5cec6b67c15dd1ad6e9f6962b1bca6ce870059a8c2713760c20392",
+          "mode": "0644",
+          "equals_original": true
+        },
+        {
+          "path": "HTML-REPORT.md",
+          "publisher_path": "skills/engineering/improve-codebase-architecture/HTML-REPORT.md",
+          "bytes": 6641,
+          "blob": "e39e8255b8797cf8257d014fb6658fb533f3a399",
+          "sha256": "581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528",
+          "mode": "0644",
+          "equals_original": true
+        },
+        {
+          "path": "agents/openai.yaml",
+          "publisher_path": "skills/engineering/improve-codebase-architecture/agents/openai.yaml",
+          "bytes": 166,
+          "blob": "706fdca096da5937fe57875a9154017d50668c42",
+          "sha256": "c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1",
+          "mode": "0644",
+          "equals_original": true
+        },
+        {
+          "path": "LICENSE",
+          "publisher_path": "LICENSE",
+          "bytes": 1068,
+          "blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "mode": "0644",
+          "equals_original": true
+        }
+      ]
+    },
+    "native_candidate_acceptance": {
+      "same_id": true,
+      "package_id": "ab975519-debc-4602-8db5-2a124d4630c6",
+      "original_full_read_bytes": 6000,
+      "all_four_source_library_bytes_modes_equal": true,
+      "all_154_ids_selections_preserved": true,
+      "other_public_package_digest_equal": true,
+      "deployment_remains_empty": true,
+      "current_binding": "local baseline source until signed distribution publication"
+    },
+    "native_prior_rollback_acceptance": {
+      "same_id": "ab975519-debc-4602-8db5-2a124d4630c6",
+      "all_four_prior_files_hash_mode_equal": true,
+      "complete_prior_native_read_bytes": 5993,
+      "old_git_source_url_subpath_branch_restored_exactly": true,
+      "no_force_or_remove_reinstall": true,
+      "unchanged_deployment": []
+    },
+    "protected_ids": 154,
+    "explicit_selections_unchanged": 721,
+    "deployment_unchanged": [],
+    "original_policy": "disable-model-invocation: true; allow_implicit_invocation: false",
+    "source_publication_and_final_binding_receipt": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/matt-original-restoration-20261007T1000Z/source-publication-acceptance.json",
+    "limits": [
+      "No new consumer deployment, model call, GUI action or useful-task acceptance.",
+      "The exact shadcn-ui-lint name is unresolved; observed official shadcn is a distinct full project-management package, not proven ancestry.",
+      "Orca original status shows app.running=false; its new computer route is not operationally accepted."
+    ],
+    "whole_goal_complete": false
   }
 }

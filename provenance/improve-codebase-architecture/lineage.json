@@ -1,11 +1,11 @@
 {
   "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
   "package": "improve-codebase-architecture",
-  "observed_at_utc": "2026-09-30T04:35:44.825389+00:00",
-  "source_class": "Publisher-linked host terminology adaptation; first author and historical edit chain not inferred.",
+  "observed_at_utc": "2026-10-07T10:04:24.543687+00:00",
+  "source_class": "Complete unmodified publisher package at the latest verified stable release; prior host terminology adaptation retained only as recovery evidence.",
   "publisher": {
     "repository": "https://github.com/mattpocock/skills",
-    "commit": "d81f3a183412e71a5b1e84ca21bc1a35eea03a60",
+    "commit": "24fe0ef7737efae15c87225755e9f6f5965e4888",
     "package_path": "skills/engineering/improve-codebase-architecture",
     "license": "MIT",
     "root_license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
@@ -13,7 +13,10 @@
       "HTML-REPORT.md": "e39e8255b8797cf8257d014fb6658fb533f3a399",
       "SKILL.md": "44cc7d3136c44534d68ac523fa6cd37e759d2846",
       "agents/openai.yaml": "706fdca096da5937fe57875a9154017d50668c42"
-    }
+    },
+    "release_tag": "v1.3.1",
+    "release_url": "https://github.com/mattpocock/skills/releases/tag/v1.3.1",
+    "release_published_at_utc": "2026-10-04T12:48:18Z"
   },
   "host_adaptation": {
     "selected_package_path": "skills/improve-codebase-architecture",
@@ -22,26 +25,26 @@
       "HTML-REPORT.md": "HTML-REPORT.md",
       "agents/openai.yaml": "agents/openai.yaml"
     },
-    "changed_local_paths": [
-      "SKILL.md"
-    ],
-    "description": "The selected package retains the installed CONTEXT.md vocabulary where the publisher package uses GLOSSARY.md. This is not represented as a publisher original.",
-    "complete_current_package_preserved": true
+    "changed_local_paths": [],
+    "description": "No selected publisher-file adaptation. GLOSSARY.md terminology and manual-only policy are preserved exactly.",
+    "complete_current_package_preserved": true,
+    "retired_preimage": "provenance/improve-codebase-architecture/before-original-restoration-20261007"
   },
   "selected_package": {
     "files_sha256": {
       "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
-      "SKILL.md": "d1ac25511a936ff4250a48dbcefda363837d6bb9321b3cba73df99fa37270a75",
+      "SKILL.md": "552240a5ab5cec6b67c15dd1ad6e9f6962b1bca6ce870059a8c2713760c20392",
       "HTML-REPORT.md": "581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528",
       "agents/openai.yaml": "c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1"
     },
     "file_count": 4,
-    "publisher_license_included": true
+    "publisher_license_included": true,
+    "all_publisher_files_original": true
   },
   "task_baseline": null,
   "deployment_plan": "Retain in Manager library on demand; do not open a frontend window during this migration.",
   "acceptance_limit": "Source and Manager-library ownership accepted; intentionally not deployed. No consumer task or foreground GUI acceptance is claimed.",
-  "update_boundary": "Review upstream changes against this exact commit and the complete selected package. Never blindly overwrite the host adaptation.",
+  "update_boundary": "Compare the complete latest official stable publisher tree, all files/modes/notices and native selections before same-ID Manager updates. Preserve manual-only invocation and current zero deployments.",
   "manager_migration_2026_09_30": {
     "accepted_at_utc": "2026-09-30T04:38:48.076878+00:00",
     "versioned_source_commit": "f0c43c4",
@@ -55,8 +58,31 @@
     "level": "medium",
     "basis": "The installed instructions may create or edit task-owned local files, code, configuration, or derived artifacts.",
     "controls": "Resolve the exact owner and target before writing; use focused tests, content checks, and a reversible local change.",
-    "reviewed_entry_sha256": "d1ac25511a936ff4250a48dbcefda363837d6bb9321b3cba73df99fa37270a75",
-    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "reviewed_entry_sha256": "552240a5ab5cec6b67c15dd1ad6e9f6962b1bca6ce870059a8c2713760c20392",
+    "reviewed_at_utc": "2026-10-07T10:04:24.543687+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "original_restoration_20261007": {
+    "package_id": "ab975519-debc-4602-8db5-2a124d4630c6",
+    "prior_source_head": "83e99f7f4fe4eee6c1226308b35c185ed14715a4",
+    "retired_adaptation": {
+      "selected_package_path": "skills/improve-codebase-architecture",
+      "original_file_for_local": {
+        "SKILL.md": "SKILL.md",
+        "HTML-REPORT.md": "HTML-REPORT.md",
+        "agents/openai.yaml": "agents/openai.yaml"
+      },
+      "changed_local_paths": [
+        "SKILL.md"
+      ],
+      "description": "The selected package retains the installed CONTEXT.md vocabulary where the publisher package uses GLOSSARY.md. This is not represented as a publisher original.",
+      "complete_current_package_preserved": true
+    },
+    "publisher_original_files_and_notice": 4,
+    "native_full_read_bytes": 6000,
+    "native_update_and_exact_prior_rollback_accepted": true,
+    "deployment_unchanged": [],
+    "evidence_root": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/matt-original-restoration-20261007T1000Z",
+    "acceptance_scope": "Complete sources, original Manager same-ID update, full native read, prior complete source/binding rollback and restored package. This is not a selected-consumer useful-task or GUI claim."
   }
 }
