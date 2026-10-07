@@ -99020,10 +99020,19 @@
         "gid": 20,
         "encoding": "gzip+base64",
         "content": "H4sIAAAAAAACEwMAAAAAAAAAAAA="
+      },
+      "evidence/retention-terminal-native-operations.json": {
+        "bytes": 3805,
+        "sha256": "362b67b433d0bb0078dea3eb04c44a95945e7ca8ad5039a5ad89bcd13ae2b427",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "encoding": "gzip+base64",
+        "content": "H4sIAAAAAAACE+1WbW/bNhD+3l9x86cVjSjqzbINeFiGZAkC7EuTYdiaIKGlk8RZIgWScmYU/e87KakTN23W5gUZsH2RcDzeSffc8xz5/hXA6HB/d280g1EskjROkngSiIIvMArH0XQs4kXIo1As8jQqkhBFVIx2+ijdohFOamUp9h2tALwfnr1vYdGsMD8X7rxzWZ885OHYC7jH0xOezMLJLJiwdBKlk+AN5zPOh6RDsDDlapNyWPF16/xKN7gweOkvpPJLJxvUndtE0S7Ps7JUop6f7L/9ZduxlHXticKhmUf2titItky/s+Yqv9xKLfJ8O+FtqzV6hUqoDH1FgKzQs04savSyzhhU2drraw84H7M/rVZfCBUlKmc9qSi4rjEfgjw+9SLOmnx0HXO2Qcmg64zKdI6EFd8sU4mNJBBo0ZkON+s5iryWCs8tZlrlfc+CZOPNam2pW9blUn0aqfQ5/WbTuk8dN5k4i9Lp5CYb7a7RYZ+v7xF1f/RZJxozOAffh50HcGjKeMiD6fQlORR/HYe87LbVUXFMiQbnh6jK34Uq/2EvNkLW84o2r2kzCzmPfnRWqrLqBNOmZJn6cgYCvZGOlW3Zlzfv23jXvRV+vGU1t61cZ3YGxD8hFRRdXcMV7aHtFrXMhpkAQuWAf4nMQS5tq20vCGiEkgVa9xxsjp+QzWE0Du9j87tLbZb+R1V7l0Y6aoRndWcy9AxVqK9GI1yP1DN4PGinCkIoZI0WsooogPkOxEE6BhoZaIZB/P2b1zsQQY70v4PtvT5V90rvgrWGBtXQf3qpQpZsLZr6Aq6M4YOgtINCdypncLyUbUvFwsVN4AWjrzxKw1OeJuFLajj8Og2v0Mhi7d3Vy3CEPgOrwydkNU958uAZfaB1DqcjwuN0BAO+VBoSKwzcO5PgUroK9vfCJAmmsMQ1HB/uhsl49kdxbPbs5W+iWh6drMKj3XT560l48DY4PDpQVlSctz8FK3ew9zN/DLtCzqY8mkTJS7JrzB9wQmQGc7oSSFGzCmu6bM2/Ze93n6mmAtFRM8pe6puAretIZ6vtknKz9ky3dbJUzrV25vc/X3ULRlzxPx5he8c+fZvuOIJw6O8znu0xsay8q5aZwcL6FVHe+nS0qedQz5g/lXoCNgmi4MHqOdHwQNho6gMUaRxjMWHs+jgB6BEE7wfokXuUPBKWxOk0iP6Xx7fL4z+phJiN4/hfLgR6nr368OpvaTWNmt0OAAA="
       }
     },
-    "postpublication_complete_public_record_count": 49,
-    "postpublication_complete_public_record_bytes": 1181155,
+    "postpublication_complete_public_record_count": 50,
+    "postpublication_complete_public_record_bytes": 1184960,
     "immutable_native_blob_response_bindings": [
       {
         "native_response": "native-published-source-progress.stdout",
@@ -99077,8 +99086,8 @@
           "gid": 20,
           "inode": 3226323570,
           "device": 16777229,
-          "size": 6816,
-          "mtime_ns": 1791350823258436711
+          "size": 6848,
+          "mtime_ns": 1791350905557833669
         },
         "data": {
           "kind": "directory",
@@ -100169,6 +100178,18 @@
           "mtime_ns": 1791350263757724368,
           "sha256": "15c10bc1a0499368f76f3092c15c2e4960bc2faa7f23b54bd1d8502190d8ed41",
           "retained_in": "source_public_records"
+        },
+        "evidence/retention-terminal-native-operations.json": {
+          "kind": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 3226417417,
+          "device": 16777229,
+          "size": 3805,
+          "mtime_ns": 1791350905557915794,
+          "sha256": "362b67b433d0bb0078dea3eb04c44a95945e7ca8ad5039a5ad89bcd13ae2b427",
+          "retained_in": "postpublication_public_records"
         },
         "evidence/ses_eeb454afbffeFftP16fWqxH5mg.delete.stdout": {
           "kind": "file",
@@ -102413,12 +102434,14 @@
           "retained_in": "source_public_records"
         }
       },
-      "owned_manifest_entries": 284,
-      "owned_regular_bytes": 48427182,
+      "owned_manifest_entries": 285,
+      "owned_regular_bytes": 48430987,
       "private_generated_roots_metadata_only": true,
       "all_owned_public_files_complete_retained_orbound_to_verified_immutable_blob": true,
       "foreign_supplier_archives_andprotected_native_state_excluded": true,
-      "cleanup_gates": "Full signed native main/tree/blob and retained record identity acceptance, terminal sessions, no-holder and repeated exact manifest/preservation before exact cleanup."
+      "cleanup_gates": "Full signed native main/tree/blob and retained record identity acceptance, terminal sessions, no-holder and repeated exact manifest/preservation before exact cleanup.",
+      "current_native_retention_accepted": true,
+      "exact_new_retention_native_operations_record_preserved_before_retirement": true
     },
     "retention_prepublication_quality": {
       "operations": [
@@ -102477,6 +102500,341 @@
       "original_markdown_rc0": true,
       "redacted_Gitleaks_rc1_public_fingerprint_not_green": true,
       "no_ignore_baseline_ornew_source_scan_policy": true
+    },
+    "retention_native_remote_acceptance": {
+      "observed_at_utc": "2026-10-07T05:29:26.862906+00:00",
+      "retention_signed_HEAD": "4a57455481af0be326396a4b2032abd73f52ea3f",
+      "native_main_andoriginal_signature_verified": true,
+      "all_recursive_tree_entries_equal": 3697,
+      "full_changed_native_blobs": [
+        {
+          "path": "provenance/native-stable-currency-20261006.json",
+          "git_blob_SHA1": "7f60b07f68594c220b8259aa38e06529e4af4e61",
+          "complete_decoded_bytes": 21051243,
+          "complete_decoded_sha256": "576cc3fa1eaf28848e8d9ab1453162c4f1d1ec9d5985276ef10a26149b052bcd",
+          "complete_native_response_bytes": 29004238,
+          "complete_native_response_sha256": "3dea944deb4b4093c0e834f85f626feb18146219d70fb40c7e0fed995b7c76e4",
+          "immutable_native_endpoint": "repos/HengYangDS/personal-agent-skills/git/blobs/7f60b07f68594c220b8259aa38e06529e4af4e61"
+        },
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "git_blob_SHA1": "086e2ac47069222d1967d524b7351b13cbdb9201",
+          "complete_decoded_bytes": 168139,
+          "complete_decoded_sha256": "7018f9171b3903914015aadb82429b8b3491c32bfff2e105e48f68b15ce1c4eb",
+          "complete_native_response_bytes": 231962,
+          "complete_native_response_sha256": "28619783935f137d6c377ccb165f417fde6607a83e452389cf3c6ff317557794",
+          "immutable_native_endpoint": "repos/HengYangDS/personal-agent-skills/git/blobs/086e2ac47069222d1967d524b7351b13cbdb9201"
+        }
+      ],
+      "all238_complete_public_records_verified": true,
+      "canonical_native_fastforward_andfull_parity": true,
+      "canonical_ff_operation": {
+        "argv": [
+          "/usr/bin/git",
+          "merge",
+          "--ff-only",
+          "4a57455481af0be326396a4b2032abd73f52ea3f"
+        ],
+        "cwd": "/Users/yheng/projects/personal-agent-skills",
+        "rc": 0,
+        "terminal": true,
+        "complete_stdout": "Updating f744ef8..4a57455\nFast-forward\n provenance/agents-installed-2026-09-30.md       |    2 +-\n provenance/native-stable-currency-20261006.json | 4177 ++++++++++++++++++++++-\n 2 files changed, 4176 insertions(+), 3 deletions(-)\n",
+        "complete_stderr": ""
+      },
+      "native_operations": [
+        {
+          "observed_at_utc": "2026-10-07T05:29:18.620048+00:00",
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=3s",
+            "60s",
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/git/ref/heads/main"
+          ],
+          "returncode": 0,
+          "terminal": true,
+          "closed_stdin": true,
+          "no_prompt": true,
+          "deadline_seconds": 60,
+          "seconds": 1.4446,
+          "stdout_bytes": 362,
+          "stdout_sha256": "0db62e22796d03c48ff4cc61b8dd411637c01e994015c36645bf72c6ebfabdbb",
+          "stderr_bytes": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "complete_stderr": ""
+        },
+        {
+          "observed_at_utc": "2026-10-07T05:29:19.550322+00:00",
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=3s",
+            "60s",
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/git/commits/4a57455481af0be326396a4b2032abd73f52ea3f"
+          ],
+          "returncode": 0,
+          "terminal": true,
+          "closed_stdin": true,
+          "no_prompt": true,
+          "deadline_seconds": 60,
+          "seconds": 0.9301,
+          "stdout_bytes": 1840,
+          "stdout_sha256": "e081d7eb38d49caea281593da17da6eae2064d2fdf3de0c9b790ca33a1872ad0",
+          "stderr_bytes": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "complete_stderr": ""
+        },
+        {
+          "observed_at_utc": "2026-10-07T05:29:21.187404+00:00",
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=3s",
+            "60s",
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/git/trees/4a57455481af0be326396a4b2032abd73f52ea3f?recursive=1"
+          ],
+          "returncode": 0,
+          "terminal": true,
+          "closed_stdin": true,
+          "no_prompt": true,
+          "deadline_seconds": 60,
+          "seconds": 1.637,
+          "stdout_bytes": 1037751,
+          "stdout_sha256": "a3c42357748f09546c906129b27954e0cf51b181d327e1bc47f1aeeb6df30927",
+          "stderr_bytes": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "complete_stderr": ""
+        },
+        {
+          "observed_at_utc": "2026-10-07T05:29:25.374987+00:00",
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=3s",
+            "60s",
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/git/blobs/7f60b07f68594c220b8259aa38e06529e4af4e61"
+          ],
+          "returncode": 0,
+          "terminal": true,
+          "closed_stdin": true,
+          "no_prompt": true,
+          "deadline_seconds": 60,
+          "seconds": 4.1588,
+          "stdout_bytes": 29004238,
+          "stdout_sha256": "3dea944deb4b4093c0e834f85f626feb18146219d70fb40c7e0fed995b7c76e4",
+          "stderr_bytes": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "complete_stderr": ""
+        },
+        {
+          "observed_at_utc": "2026-10-07T05:29:26.559669+00:00",
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=3s",
+            "60s",
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/git/blobs/086e2ac47069222d1967d524b7351b13cbdb9201"
+          ],
+          "returncode": 0,
+          "terminal": true,
+          "closed_stdin": true,
+          "no_prompt": true,
+          "deadline_seconds": 60,
+          "seconds": 1.0745,
+          "stdout_bytes": 231962,
+          "stdout_sha256": "28619783935f137d6c377ccb165f417fde6607a83e452389cf3c6ff317557794",
+          "stderr_bytes": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "complete_stderr": ""
+        }
+      ],
+      "native_push_operations": [
+        {
+          "observed_at_utc": "2026-10-07T05:28:18.783781+00:00",
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=3s",
+            "15s",
+            "/usr/bin/git",
+            "add",
+            "--",
+            "provenance/native-stable-currency-20261006.json",
+            "provenance/agents-installed-2026-09-30.md"
+          ],
+          "returncode": 0,
+          "terminal": true,
+          "deadline_seconds": 15,
+          "closed_stdin": true,
+          "no_prompt": true,
+          "seconds": 0.3798,
+          "complete_stdout": "",
+          "complete_stderr": ""
+        },
+        {
+          "observed_at_utc": "2026-10-07T05:28:19.020199+00:00",
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=3s",
+            "45s",
+            "/usr/bin/git",
+            "-c",
+            "user.name=HengYang",
+            "-c",
+            "user.email=hengyang.2003@tsinghua.org.cn",
+            "-c",
+            "commit.gpgsign=true",
+            "commit",
+            "-S",
+            "-m",
+            "docs: retain full native publication and exact disposable manifest"
+          ],
+          "returncode": 0,
+          "terminal": true,
+          "deadline_seconds": 45,
+          "closed_stdin": true,
+          "no_prompt": true,
+          "seconds": 0.2362,
+          "complete_stdout": "[work/20261006-writing-source-restoration 4a57455] docs: retain full native publication and exact disposable manifest\n 2 files changed, 4176 insertions(+), 3 deletions(-)\n",
+          "complete_stderr": "`.pre-commit-config.yaml` config file not found. Skipping `pre-commit`.\n"
+        },
+        {
+          "observed_at_utc": "2026-10-07T05:28:19.090752+00:00",
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=3s",
+            "25s",
+            "/usr/bin/git",
+            "verify-commit",
+            "HEAD"
+          ],
+          "returncode": 0,
+          "terminal": true,
+          "deadline_seconds": 25,
+          "closed_stdin": true,
+          "no_prompt": true,
+          "seconds": 0.0705,
+          "complete_stdout": "",
+          "complete_stderr": "Good \"git\" signature for hengyang.2003@tsinghua.org.cn with ED25519 key SHA256:ZfSrDswWahkJTv2JA7kUT2GR1HJGnsah00pB1vtGDF0\n"
+        },
+        {
+          "observed_at_utc": "2026-10-07T05:28:20.903835+00:00",
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=3s",
+            "60s",
+            "/usr/bin/git",
+            "-c",
+            "credential.helper=",
+            "-c",
+            "credential.helper=!/opt/homebrew/bin/gh auth git-credential",
+            "push",
+            "--dry-run",
+            "https://github.com/HengYangDS/personal-agent-skills.git",
+            "HEAD:refs/heads/main"
+          ],
+          "returncode": 0,
+          "terminal": true,
+          "deadline_seconds": 60,
+          "closed_stdin": true,
+          "no_prompt": true,
+          "seconds": 1.8131,
+          "complete_stdout": "",
+          "complete_stderr": "To https://github.com/HengYangDS/personal-agent-skills.git\n   f744ef8..4a57455  HEAD -> main\n"
+        },
+        {
+          "observed_at_utc": "2026-10-07T05:28:25.547913+00:00",
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=3s",
+            "60s",
+            "/usr/bin/git",
+            "-c",
+            "credential.helper=",
+            "-c",
+            "credential.helper=!/opt/homebrew/bin/gh auth git-credential",
+            "push",
+            "https://github.com/HengYangDS/personal-agent-skills.git",
+            "HEAD:refs/heads/main"
+          ],
+          "returncode": 0,
+          "terminal": true,
+          "deadline_seconds": 60,
+          "closed_stdin": true,
+          "no_prompt": true,
+          "seconds": 4.644,
+          "complete_stdout": "",
+          "complete_stderr": "To https://github.com/HengYangDS/personal-agent-skills.git\n   f744ef8..4a57455  HEAD -> main\n"
+        }
+      ],
+      "whole_goal_complete": false
+    },
+    "terminal_manifest_prepublication_quality": {
+      "operations": [
+        {
+          "observed_at_utc": "2026-10-07T05:29:50.967228+00:00",
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=3s",
+            "20s",
+            "/usr/bin/git",
+            "diff",
+            "--check"
+          ],
+          "returncode": 0,
+          "terminal": true,
+          "closed_stdin": true,
+          "deadline_seconds": 20,
+          "seconds": 0.1078,
+          "complete_stdout": "",
+          "complete_stderr": ""
+        },
+        {
+          "observed_at_utc": "2026-10-07T05:29:59.681160+00:00",
+          "argv": [
+            "/opt/homebrew/bin/gtimeout",
+            "--signal=TERM",
+            "--kill-after=3s",
+            "60s",
+            "/opt/homebrew/bin/gitleaks",
+            "dir",
+            "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration/provenance/native-stable-currency-20261006.json",
+            "--redact",
+            "--no-banner",
+            "--no-color",
+            "--report-format",
+            "json",
+            "--report-path",
+            "-",
+            "--timeout",
+            "50"
+          ],
+          "returncode": 1,
+          "terminal": true,
+          "closed_stdin": true,
+          "deadline_seconds": 60,
+          "seconds": 8.7138,
+          "complete_stdout": "[\n {\n  \"RuleID\": \"generic-api-key\",\n  \"Description\": \"Detected a Generic API Key, potentially exposing access to various services and sensitive operations.\",\n  \"StartLine\": 95526,\n  \"EndLine\": 95526,\n  \"StartColumn\": 91,\n  \"EndColumn\": 146,\n  \"Match\": \"key SHA256:REDACTED\\\\n\",\n  \"Secret\": \"REDACTED\",\n  \"File\": \"/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration/provenance/native-stable-currency-20261006.json\",\n  \"SymlinkFile\": \"\",\n  \"Commit\": \"\",\n  \"Entropy\": 4.675924,\n  \"Author\": \"\",\n  \"Email\": \"\",\n  \"Date\": \"\",\n  \"Message\": \"\",\n  \"Tags\": [],\n  \"Fingerprint\": \"/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration/provenance/native-stable-currency-20261006.json:generic-api-key:95526\"\n },\n {\n  \"RuleID\": \"generic-api-key\",\n  \"Description\": \"Detected a Generic API Key, potentially exposing access to various services and sensitive operations.\",\n  \"StartLine\": 102730,\n  \"EndLine\": 102730,\n  \"StartColumn\": 102,\n  \"EndColumn\": 157,\n  \"Match\": \"key SHA256:REDACTED\\\\n\",\n  \"Secret\": \"REDACTED\",\n  \"File\": \"/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration/provenance/native-stable-currency-20261006.json\",\n  \"SymlinkFile\": \"\",\n  \"Commit\": \"\",\n  \"Entropy\": 4.675924,\n  \"Author\": \"\",\n  \"Email\": \"\",\n  \"Date\": \"\",\n  \"Message\": \"\",\n  \"Tags\": [],\n  \"Fingerprint\": \"/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration/provenance/native-stable-currency-20261006.json:generic-api-key:102730\"\n }\n]\n",
+          "complete_stderr": "1:29PM INF scanned ~21064245 bytes (21.06 MB) in 8.69s\n1:29PM WRN leaks found: 2\n"
+        }
+      ],
+      "all_findings_original_public_git_signature_fingerprints": true,
+      "not_green_andno_suppression": true
     }
   }
 }
