@@ -113626,5 +113626,227 @@
       "exact_original_changed_metadata_andrecovery_blobs_equal": true,
       "native_repository_clean": true
     }
+  },
+  "native_20261007_Orca_stable_and_direct_closeout": {
+    "observed_at_utc": "2026-10-07T09:32:56.385592+00:00",
+    "scope": "Original Orca stable installation-only delivery, exact private GUI diagnostic closeout and single-current-plan correction; no publisher source change.",
+    "source_parent": "834e4eaac475bbbfbe13bd126310b39a7ebd47d2",
+    "Orca_receipt": {
+      "scope": "Original Orca Homebrew stable installation-only upgrade. No App launch, account initialization, model task or GUI acceptance.",
+      "old_version": "1.4.221",
+      "installed_version": "1.4.222",
+      "bundle_id": "com.stablyai.orca",
+      "owner": "stablyai/orca/orca",
+      "upgrade_result": {
+        "status": "terminal",
+        "exit_code": 0,
+        "elapsed_seconds": 32.938,
+        "exact_owned_process_group_terminated": true
+      },
+      "native_checks": {
+        "native-version": {
+          "exit_code": 0,
+          "stdout": "1.4.222\n",
+          "stderr": ""
+        },
+        "signature": {
+          "exit_code": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "gatekeeper": {
+          "exit_code": 0,
+          "stdout": "",
+          "stderr": "/Applications/Orca.app: accepted\nsource=Notarized Developer ID\n"
+        },
+        "native-owner": {
+          "exit_code": 0,
+          "stdout": "{\n  \"formulae\": [],\n  \"casks\": [\n    {\n      \"token\": \"orca\",\n      \"full_token\": \"stablyai/orca/orca\",\n      \"old_tokens\": [],\n      \"tap\": \"stablyai/orca\",\n      \"name\": [\n        \"Orca\"\n      ],\n      \"desc\": \"IDE for orchestrating AI coding agents across terminals and worktrees\",\n      \"homepage\": \"https://onorca.dev/\",\n      \"url\": \"https://github.com/stablyai/orca/releases/download/v1.4.222/orca-macos-arm64.dmg\",\n      \"url_specs\": {},\n      \"version\": \"1.4.222\",\n      \"autobump\": true,\n      \"no_autobump_message\": null,\n      \"skip_livecheck\": false,\n      \"installed\": \"1.4.222\",\n      \"installed_time\": 1791336499,\n      \"bundle_version\": \"1.4.222\",\n      \"bundle_short_version\": \"1.4.222\",\n      \"pinned\": false,\n      \"pinned_version\": null,\n      \"outdated\": false,\n      \"sha256\": \"b7711276c57b35f67e4b86d55c98f610a3181f37bafa156eca197238d9a35159\",\n      \"artifacts\": [\n        {\n          \"app\": [\n            \"Orca.app\"\n          ],\n          \"target\": \"/Applications/Orca.app\"\n        },\n        {\n          \"binary\": [\n            \"/Applications/Orca.app/Contents/Resources/bin/orca\"\n          ],\n          \"target\": \"/opt/homebrew/bin/orca\"\n        },\n        {\n          \"zap\": [\n            {\n              \"trash\": [\n                \"~/.orca\",\n                \"~/Library/Application Support/Orca\",\n                \"~/Library/Caches/com.stablyai.orca\",\n                \"~/Library/Caches/com.stablyai.orca.ShipIt\",\n                \"~/Library/HTTPStorages/com.stablyai.orca\",\n                \"~/Library/Preferences/com.stablyai.orca.plist\",\n                \"~/Library/Saved Application State/com.stablyai.orca.savedState\"\n              ]\n            }\n          ]\n        }\n      ],\n      \"caveats\": null,\n      \"caveats_rosetta\": null,\n      \"depends_on\": {\n        \"macos\": {\n          \">=\": [\n            \"11\"\n          ]\n        }\n      },\n      \"conflicts_with\": {\n        \"cask\": [\n          \"orca@rc\"\n        ]\n      },\n      \"container\": null,\n      \"rename\": [],\n    ",
+          "stderr": ""
+        }
+      },
+      "original_release": {
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.222",
+        "draft": false,
+        "prerelease": false,
+        "asset_bytes": 254243824,
+        "sha256": "b7711276c57b35f67e4b86d55c98f610a3181f37bafa156eca197238d9a35159"
+      },
+      "private_store_metadata_equal": true,
+      "private_content_accessed": false,
+      "model_orcredential_changes": false,
+      "foreground_orrestart": false,
+      "original_cli_link_exact": true,
+      "old_native_keg_absent": true,
+      "recovery": {
+        "consumer": "This exact installation upgrade; preserve until ordinary Orca startup is accepted and a stable successor supersedes rollback.",
+        "installer": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/orca-original-stable-20261007T0927Z/recovery/orca-1.4.221-macos-arm64.dmg",
+        "original_cask": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/orca-original-stable-20261007T0927Z/recovery/orca-1.4.221.rb",
+        "installer_sha256": "21188371a1e7d792cbd2d95b0ae8695e5cb62cb37abff6585d0422d0880a774b",
+        "rollback_native_owner": "brew reinstall --cask <retained original versioned cask>; recheck exact App and original CLI. No current rollback needed."
+      },
+      "unproved": [
+        "Actual ordinary Orca startup and user GUI capability",
+        "Vendor status-hook approval and running terminal service behavior",
+        "Every workstation package latest stable"
+      ],
+      "whole_goal_complete": false
+    },
+    "complete_public_native_records": {
+      "native-upgrade.stdout.txt": {
+        "bytes": 405,
+        "sha256": "7af82baa08026b5d90b6fdb389b9313e4beda78ca6b0fcd9145f6631f6fc1e03",
+        "complete_utf8": "==> Upgrading orca\n  1.4.221 -> 1.4.222\n==> Backing up App 'Orca.app' to '/opt/homebrew/Caskroom/orca/1.4.221/Orca.app'\n==> Removing App '/Applications/Orca.app'\n==> Unlinking Binary '/opt/homebrew/bin/orca'\n==> Moving App 'Orca.app' to '/Applications/Orca.app'\n==> Linking Binary 'orca' to '/opt/homebrew/bin/orca'\n==> Purging files for version 1.4.221 of Cask orca\n🍺  orca was successfully upgraded!\n"
+      },
+      "native-upgrade.stderr.txt": {
+        "bytes": 74,
+        "sha256": "f4a1b916ed34ad19b12365b8b65b52658b7d2e02a843a094876bb519a3d9c8a8",
+        "complete_utf8": "==> Fetching downloads for: stablyai/orca/orca\n✔︎ Cask orca (1.4.222)\n"
+      },
+      "native-upgrade.result.json": {
+        "bytes": 122,
+        "sha256": "98c453f38d7c564a18c17e1e98b3e5f525be5683e33bf3100c09559276041b37",
+        "complete_utf8": "{\n  \"status\": \"terminal\",\n  \"exit_code\": 0,\n  \"elapsed_seconds\": 32.938,\n  \"exact_owned_process_group_terminated\": true\n}\n"
+      },
+      "native-version.stdout.txt": {
+        "bytes": 8,
+        "sha256": "2126d68c37c3d2bad68c59f3a1763460840898715fb55dbdc1704438d129bd00",
+        "complete_utf8": "1.4.222\n"
+      },
+      "native-version.stderr.txt": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete_utf8": ""
+      },
+      "signature.stdout.txt": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete_utf8": ""
+      },
+      "signature.stderr.txt": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete_utf8": ""
+      },
+      "gatekeeper.stdout.txt": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete_utf8": ""
+      },
+      "gatekeeper.stderr.txt": {
+        "bytes": 63,
+        "sha256": "63185543a7953bb46ff3b3bd1495ab5f051dae8dbec8f826308205d006489069",
+        "complete_utf8": "/Applications/Orca.app: accepted\nsource=Notarized Developer ID\n"
+      },
+      "native-dry-run.stdout": {
+        "bytes": 85,
+        "sha256": "d4ce1868bcf891820bc866b540a4a53d58b018c48184f4fb4bff9fc694fd4071",
+        "complete_utf8": "==> Would upgrade 1 requested outdated package\nstablyai/orca/orca 1.4.221 -> 1.4.222\n"
+      },
+      "original-qualified-cask.stdout": {
+        "bytes": 2700,
+        "sha256": "c529adc646b93de10e76cff93d453ddac07c54c761dc156a0264cc7bb164a1db",
+        "complete_utf8": "{\n  \"formulae\": [],\n  \"casks\": [\n    {\n      \"token\": \"orca\",\n      \"full_token\": \"stablyai/orca/orca\",\n      \"old_tokens\": [],\n      \"tap\": \"stablyai/orca\",\n      \"name\": [\n        \"Orca\"\n      ],\n      \"desc\": \"IDE for orchestrating AI coding agents across terminals and worktrees\",\n      \"homepage\": \"https://onorca.dev/\",\n      \"url\": \"https://github.com/stablyai/orca/releases/download/v1.4.222/orca-macos-arm64.dmg\",\n      \"url_specs\": {},\n      \"version\": \"1.4.222\",\n      \"autobump\": true,\n      \"no_autobump_message\": null,\n      \"skip_livecheck\": false,\n      \"installed\": \"1.4.221\",\n      \"installed_time\": 1791232205,\n      \"bundle_version\": \"1.4.221\",\n      \"bundle_short_version\": \"1.4.221\",\n      \"pinned\": false,\n      \"pinned_version\": null,\n      \"outdated\": true,\n      \"sha256\": \"b7711276c57b35f67e4b86d55c98f610a3181f37bafa156eca197238d9a35159\",\n      \"artifacts\": [\n        {\n          \"app\": [\n            \"Orca.app\"\n          ],\n          \"target\": \"/Applications/Orca.app\"\n        },\n        {\n          \"binary\": [\n            \"/Applications/Orca.app/Contents/Resources/bin/orca\"\n          ],\n          \"target\": \"/opt/homebrew/bin/orca\"\n        },\n        {\n          \"zap\": [\n            {\n              \"trash\": [\n                \"~/.orca\",\n                \"~/Library/Application Support/Orca\",\n                \"~/Library/Caches/com.stablyai.orca\",\n                \"~/Library/Caches/com.stablyai.orca.ShipIt\",\n                \"~/Library/HTTPStorages/com.stablyai.orca\",\n                \"~/Library/Preferences/com.stablyai.orca.plist\",\n                \"~/Library/Saved Application State/com.stablyai.orca.savedState\"\n              ]\n            }\n          ]\n        }\n      ],\n      \"caveats\": null,\n      \"caveats_rosetta\": null,\n      \"depends_on\": {\n        \"macos\": {\n          \">=\": [\n            \"11\"\n          ]\n        }\n      },\n      \"conflicts_with\": {\n        \"cask\": [\n          \"orca@rc\"\n        ]\n      },\n      \"container\": null,\n      \"rename\": [],\n      \"auto_updates\": true,\n      \"deprecated\": false,\n      \"deprecation_date\": null,\n      \"deprecation_reason\": null,\n      \"deprecation_replacement_formula\": null,\n      \"deprecation_replacement_cask\": null,\n      \"deprecate_args\": null,\n      \"disabled\": false,\n      \"disable_date\": null,\n      \"disable_reason\": null,\n      \"disable_replacement_formula\": null,\n      \"disable_replacement_cask\": null,\n      \"disable_args\": null,\n      \"tap_git_head\": \"882db4d35d2678884f3059ee6872f9e6e82b13b2\",\n      \"languages\": [],\n      \"ruby_source_path\": \"Casks/orca.rb\",\n      \"ruby_source_checksum\": {\n        \"sha256\": \"6c1dfedd9979443799256647198e96d6706ba1e2bb23efbfd4adfaa71a67ae57\"\n      }\n    }\n  ]\n}\n"
+      }
+    },
+    "private_GUI_evidence": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-gui-read-20261007T0913Z",
+      "original_window_id": 3490,
+      "AX_status": "refused",
+      "AX_error": "AX 窗口匹配不唯一或不可访问",
+      "screenshot_target_decoded_and_inspected": true,
+      "visible_view": "Dashboard",
+      "complete_body_orrestored_GUI_proven": false,
+      "public_screenshot_upload": false,
+      "exact_runtime_source_absent": true,
+      "8_files_full_hashes_modes_verified": true,
+      "owner": "This task; hold exact local evidence until supported Manager content/restoration acceptance or explicit consumer release."
+    },
+    "short_entry_recheck": {
+      "diagnostic_threshold_bytes": 2400,
+      "not_a_quality_orcompleteness_gate": true,
+      "publisher_complete": [
+        "internal-comms",
+        "managing-youtrack",
+        "gh-address-comments"
+      ],
+      "publisher_files_checked": [
+        6,
+        5,
+        6
+      ],
+      "captured_standalone_sources": [
+        "agent-swarm",
+        "agent-workstation-status",
+        "productivity-first-resource-governance"
+      ],
+      "tracked_files_equal": [
+        1,
+        1,
+        1
+      ],
+      "all_exact_current_bytes_andmodes_equal": true,
+      "no_padding_formatting_orpolicy_rewrite": true,
+      "historical_authorship_not_inferred": true
+    },
+    "native_selected_state": {
+      "packages": 154,
+      "git_bindings": 152,
+      "local_native_owners": [
+        "hindsight-coding-agent",
+        "openmontage"
+      ],
+      "explicit_selected_pairs": 721,
+      "no_changes_to_choices": true
+    },
+    "version_checks": {
+      "Archify": {
+        "latest_stable": "v3.0.1",
+        "upstream": "https://github.com/tt-a1i/archify/releases/tag/v3.0.1",
+        "installed_source_ref": "https://github.com/tt-a1i/archify/tree/v3.0.1/archify"
+      },
+      "mac_computer_use": {
+        "latest_stable": "v0.2.0",
+        "upstream": "https://github.com/To3akaRin/mac-computer-use/releases/tag/v0.2.0"
+      },
+      "Quarto": {
+        "installed_native_andPKG": "1.10.18",
+        "current_original_Homebrew": "1.10.19",
+        "effect_owner": "Root-owned official PKG",
+        "sudo_noninteractive_exit": "password required; no prompt",
+        "upgrade_not_attempted": true
+      }
+    },
+    "caller_corrections": [
+      "Unqualified brew orca resolves unrelated Plotly cask. Original INSTALL_RECEIPT and full-name list establish stablyai/orca/orca; the disabled unqualified dry-run made no changes. All upgrade/recovery operations use the original qualified owner.",
+      "Small entry does not imply one-file publisher package; internal-comms and managing-youtrack are original external Git packages, not locally versioned skills subdirectories. Full original package manifests were checked instead."
+    ],
+    "plan_correction": {
+      "existing_owner": "provenance/agents-installed-2026-09-30.md#next-actions",
+      "historical_preimage": "834e4eaac475bbbfbe13bd126310b39a7ebd47d2",
+      "old_section_bytes": 13831,
+      "new_section_bytes": 7016,
+      "all_nonsection_bytes_preserved": true,
+      "no_new_ledger_controller_scheduler": true
+    },
+    "protected_effects": {
+      "private_store_content_read": false,
+      "credentials_copied": false,
+      "foreground_actions": 0,
+      "user_session_restart": false,
+      "native_model_orhistory_changes": false,
+      "original_publisher_changes": false,
+      "foreign_lane_changes": false
+    },
+    "whole_goal_complete": false,
+    "operational_acceptance": {
+      "markdownlint_cli2": "0 issues for the three existing operational Markdown files; publisher packages excluded",
+      "git_diff_check_exit": 0,
+      "exact_changed_public_diff_gitleaks_exit": 0,
+      "scan_bytes": 36442,
+      "private_GUI_excluded_from_scan_andpublication": true,
+      "only_two_existing_operational_records_changed": true,
+      "required_foreign_acceptance_not_claimed": true
+    }
   }
 }
