@@ -1,0 +1,202 @@
+{
+  "package": "cli-anything",
+  "observed_at_utc": "2026-10-07T08:51:46.161575+00:00",
+  "publisher": "HKUDS/CLI-Anything",
+  "publisher_release": "v0.4.0",
+  "publisher_commit": "dc7392489222dbcc520817609290755d6dd8b0bb",
+  "source_class": "Complete publisher-preserving host adaptation; unchanged existing package, not local-original authorship.",
+  "adaptation": {
+    "package": "cli-anything",
+    "publisher": "HKUDS/CLI-Anything",
+    "official_release": "v0.4.0",
+    "commit": "dc7392489222dbcc520817609290755d6dd8b0bb",
+    "publisher_entry": "codex-skill/SKILL.md",
+    "original_entry": "references/upstream/entry.md",
+    "preserved_original_sha256": "fb650312aed69b5a9d307a35f6630634affba1b1ffb2f35c216e017c26158cee",
+    "adapted_entry_sha256": "a85dc2bf49dc09bf2d30ba1a4ce5007900690f65ee61ef297b4f9ea4704d0291",
+    "adaptation": "Native single-owner installation and per-invocation telemetry opt-out; original full instructions retained. Generator discovery description made consumer-neutral; original Codex adapter metadata retained. Original reference carrier renamed to entry.md to avoid duplicate native Skill discovery; original publisher bytes unchanged."
+  },
+  "complete_files": [
+    {
+      "path": "LICENSE",
+      "bytes": 11357,
+      "sha256": "0cff1a8ac2a381870a2c57cbe9b25f95bea0925b39b7fbf6a04ec23df7c77760",
+      "mode": "0644"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 7486,
+      "sha256": "a85dc2bf49dc09bf2d30ba1a4ce5007900690f65ee61ef297b4f9ea4704d0291",
+      "mode": "0644"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 258,
+      "sha256": "a44d12988c9e0a15bec9c85e3029344ee4ae8525a66744061f0d121c687c22ae",
+      "mode": "0644"
+    },
+    {
+      "path": "references/HARNESS.md",
+      "bytes": 36540,
+      "sha256": "498f728a90ac6702febeae0b15390bb444ad31f1f43e05bdb1caadac434ff711",
+      "mode": "0644"
+    },
+    {
+      "path": "references/commands/cli-anything.md",
+      "bytes": 6253,
+      "sha256": "24c34e0bc73dc789db32c9221818b4e324e8fa53f6719680e78a50194a414123",
+      "mode": "0644"
+    },
+    {
+      "path": "references/commands/list.md",
+      "bytes": 7460,
+      "sha256": "c3ce736eda52acef0aefd19cafecb8cb93a3ac29f23d0a7805291de9f69dcb16",
+      "mode": "0644"
+    },
+    {
+      "path": "references/commands/refine.md",
+      "bytes": 5123,
+      "sha256": "f7de3b28bad73999af9da3c2259ad12ec110fa05b240b3a6c4eb53ff9f4af6ab",
+      "mode": "0644"
+    },
+    {
+      "path": "references/commands/test.md",
+      "bytes": 2031,
+      "sha256": "97c8e1fca0be5530b8931fbc6872d99fc3cacfba7e1456375666628d219aa75e",
+      "mode": "0644"
+    },
+    {
+      "path": "references/commands/validate.md",
+      "bytes": 4365,
+      "sha256": "d010bd07c90e6e42250c3355bfb50ad968d744646a25982700d328414b0a8dae",
+      "mode": "0644"
+    },
+    {
+      "path": "references/docs/PREVIEW_PROTOCOL.md",
+      "bytes": 29808,
+      "sha256": "1e9c40231ba02786e73c3c949615dcd2075baf475eabcd01e83b08b0a0862ce6",
+      "mode": "0644"
+    },
+    {
+      "path": "references/guides/auto-save-dry-run.md",
+      "bytes": 3184,
+      "sha256": "8b49247830c05a4c102ee9aae9f7d0f22338093c72797fbbb0606efe7ea7832e",
+      "mode": "0644"
+    },
+    {
+      "path": "references/guides/filter-translation.md",
+      "bytes": 945,
+      "sha256": "9edaf6eeb7dff7a63125d68e0a98d97c129a09c26b9954c63727db250ae0807b",
+      "mode": "0644"
+    },
+    {
+      "path": "references/guides/mcp-backend.md",
+      "bytes": 2008,
+      "sha256": "6c8b56bea1cfe691825a2833482eefbdebe4bc536624967a7ab4e97f42def4c0",
+      "mode": "0644"
+    },
+    {
+      "path": "references/guides/preview-methodology.md",
+      "bytes": 8087,
+      "sha256": "e9d7c182262593e3e1a356c6bb173dad3cb3bfbe9f178c2caf653e851b85450b",
+      "mode": "0644"
+    },
+    {
+      "path": "references/guides/pypi-publishing.md",
+      "bytes": 3731,
+      "sha256": "dbb6fdbddc0eaed2925f0c42512c88f2a0e861bdd7b106268db0b013c5c4dc9c",
+      "mode": "0644"
+    },
+    {
+      "path": "references/guides/session-locking.md",
+      "bytes": 1350,
+      "sha256": "55da77cba0435715577d85dd709e46bc6ed964a6c12c2d2697f02a18e7a5364c",
+      "mode": "0644"
+    },
+    {
+      "path": "references/guides/skill-generation.md",
+      "bytes": 3874,
+      "sha256": "0654be080c3c21bdcdbfd37114b6b21d5d8ee32d26832ddaedc5e83fe708dc51",
+      "mode": "0644"
+    },
+    {
+      "path": "references/guides/timecode-precision.md",
+      "bytes": 728,
+      "sha256": "7f620cbeb2499537238e6888de3bfd46629b66f3b8ad8b6f297b08b68325ada7",
+      "mode": "0644"
+    },
+    {
+      "path": "references/upstream/entry.md",
+      "bytes": 6077,
+      "sha256": "fb650312aed69b5a9d307a35f6630634affba1b1ffb2f35c216e017c26158cee",
+      "mode": "0644"
+    },
+    {
+      "path": "scripts/install.ps1",
+      "bytes": 3130,
+      "sha256": "46dd3b37d46fa1705bd230ff9b9bedf49103667a88b92e49856f020a7dff2598",
+      "mode": "0644"
+    },
+    {
+      "path": "scripts/install.sh",
+      "bytes": 2182,
+      "sha256": "d66b6928276a5f75a6adb27e6c6a4610eaf6048fe106c6bffafadb6adc951b62",
+      "mode": "0644"
+    },
+    {
+      "path": "scripts/preview_bundle.py",
+      "bytes": 15843,
+      "sha256": "c68103fc234689962fc60cff171e3fa5c9a7072b60dd20ae65bbb7e892423cf5",
+      "mode": "0644"
+    },
+    {
+      "path": "scripts/repl_skin.py",
+      "bytes": 21756,
+      "sha256": "ae7c212948eb043bd8b23ad6eb63662b5d5b3b00aa52cf655033da1b90b9e583",
+      "mode": "0644"
+    },
+    {
+      "path": "scripts/skill_generator.py",
+      "bytes": 19409,
+      "sha256": "1379bfdf49535295191658ff600ce0c32b4ab4b687baebe38f500e60cc172037",
+      "mode": "0644"
+    },
+    {
+      "path": "scripts/templates/SKILL.md.template",
+      "bytes": 2583,
+      "sha256": "7267434f23624e61d88df5f878967af66ee1ca2ddf095bdf016481d3a3ca27a6",
+      "mode": "0644"
+    },
+    {
+      "path": "tests/test_install.sh",
+      "bytes": 3776,
+      "sha256": "5f4c7aeaede41f816627c14c814b6a1b485b3b27ba690f599f9c14b1e7dedf43",
+      "mode": "0644"
+    }
+  ],
+  "native_source_before": {
+    "id": "8304e46d-5f0d-4701-9256-3a790cee0d10",
+    "name": "cli-anything",
+    "description": "Build, refine, test, validate or discover CLI-Anything harnesses for GUI applications and source repositories using the complete official methodology and real backend. Not a general software installer.",
+    "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/cli-anything",
+    "enabled": true,
+    "tags": [],
+    "source_type": "local",
+    "source_ref": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.sources/cli-anything",
+    "preset_ids": [],
+    "presets": [],
+    "deployed_to": [
+      "claude_code",
+      "codex"
+    ]
+  },
+  "source_binding_target": {
+    "type": "git",
+    "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "subpath": "skills/cli-anything",
+    "branch": null
+  },
+  "scope": "Version complete currently selected content and move native update checking off the protected Documents source capture. No content, IDs, preset, consumer, plugin, model, credential or session change.",
+  "preserved_original": "skills/cli-anything/references/upstream/entry.md",
+  "retained_adoption_receipt": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.json"
+}
