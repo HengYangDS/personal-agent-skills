@@ -117618,7 +117618,7 @@
   },
   "native_20261007_markdown_common_Prettier_realfile_owner": {
     "kind": "native-common-Markdown-formatter-and-real-file-acceptance",
-    "observed_at_utc": "2026-10-07T15:09:31.788351+00:00",
+    "observed_at_utc": "2026-10-07T15:23:07.813372+00:00",
     "source_HEAD_before_batch": "01dccd9e54fdf58855f894c6dc6901b617b23b2d",
     "owner": "Existing shared HOME Language and spacing clause; this repository native deno tasks and tests; foreign implementations retain original owners",
     "root_cause": {
@@ -118095,6 +118095,48 @@
         "bytes": 297,
         "sha256": "ccb5aef959d0283336d0ae32711162e7f7d1ecb3074d29172fbf27e338b0ffce",
         "utf8": "{\n  \"argv\": [\n    \"git\",\n    \"diff\",\n    \"--check\"\n  ],\n  \"cwd\": \"/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration\",\n  \"caller_deadline_seconds\": 10,\n  \"elapsed_seconds\": 0.2,\n  \"exit\": 0,\n  \"stdout\": \"\",\n  \"stderr\": \"\",\n  \"owned_process_terminal\": true\n}\n"
+      },
+      {
+        "name": "canonical-complete-source-parity.json",
+        "bytes": 307,
+        "sha256": "9ff563c047c7f7191ee07cf75fb8e405b7646371344c373630271f183c580e8b",
+        "utf8": "{\n  \"source\": \"/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration\",\n  \"canonical\": \"/Users/yheng/projects/personal-agent-skills\",\n  \"HEAD\": \"3f4e050c6e5bad03bc5bcd4e57b1e6b5fb6e39b1\",\n  \"all_files\": 2547,\n  \"byte_mode_link_mismatches\": [],\n  \"canonical_clean\": true\n}\n"
+      },
+      {
+        "name": "canonical-native-source-acceptance.json",
+        "bytes": 5082,
+        "sha256": "ad70300dd9f46a5ea86ccc12be7448654cc03fc5c6b125e00866c28221c89f30",
+        "utf8": "{\n  \"observed_at_utc\": \"2026-10-07T15:11:56.145699+00:00\",\n  \"source_HEAD\": \"3f4e050c6e5bad03bc5bcd4e57b1e6b5fb6e39b1\",\n  \"canonical_root\": \"/Users/yheng/projects/personal-agent-skills\",\n  \"records\": [\n    {\n      \"argv\": [\n        \"git\",\n        \"merge\",\n        \"--ff-only\",\n        \"3f4e050c6e5bad03bc5bcd4e57b1e6b5fb6e39b1\"\n      ],\n      \"cwd\": \"/Users/yheng/projects/personal-agent-skills\",\n      \"caller_deadline_seconds\": 25,\n      \"elapsed_seconds\": 0.185,\n      \"exit\": 0,\n      \"stdout\": \"Updating 01dccd9..3f4e050\\nFast-forward\\n AGENTS.md                                       |   1 +\\n README.md                                       |   2 +-\\n deno.jsonc                                      |  16 +-\\n provenance/agents-installed-2026-09-30.md       |   6 +-\\n provenance/native-stable-currency-20261006.json | 511 ++++++++++++++++++++++++\\n tests/markdown-spacing_test.ts                  | 430 ++++++++++++--------\\n 6 files changed, 794 insertions(+), 172 deletions(-)\\n\",\n      \"stderr\": \"\",\n      \"owned_process_terminal\": true\n    },\n    {\n      \"argv\": [\n        \"deno\",\n        \"task\",\n        \"check\"\n      ],\n      \"cwd\": \"/Users/yheng/projects/personal-agent-skills\",\n      \"caller_deadline_seconds\": 20,\n      \"elapsed_seconds\": 0.346,\n      \"exit\": 0,\n      \"stdout\": \"Checking formatting...\\nAll matched files use Prettier code style!\\n\",\n      \"stderr\": \"Task check prettier --check --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\\n\",\n      \"owned_process_terminal\": true\n    },\n    {\n      \"argv\": [\n        \"deno\",\n        \"task\",\n        \"test\"\n      ],\n      \"cwd\": \"/Users/yheng/projects/personal-agent-skills\",\n      \"caller_deadline_seconds\": 60,\n      \"elapsed_seconds\": 8.264,\n      \"exit\": 0,\n      \"stdout\": \"running 19 tests from ./tests/markdown-spacing_test.ts\\nfront matter, headings and paragraphs have one separating blank line ... ok (384ms)\\nblockquote paragraphs use one prefixed blank line without padding ... ok (365ms)\\ntight list items and their nested code stay tight ... ok (358ms)\\nmulti-paragraph list items keep their semantic separation ... ok (382ms)\\nmulti-paragraph list items retain a separator before the next item ... ok (385ms)\\nnumbered continuation lists keep their explicit paragraph boundary ... ok (378ms)\\ntop-level lists and fenced code have one separating blank line ... ok (412ms)\\ntables are separated from prose and following blockquotes ... ok (368ms)\\nfile boundaries have no padding and one final newline ... ok (392ms)\\nprose spacing does not compress Python declarations inside fences ... ok (364ms)\\nexisting prose wrapping and Chinese text are preserved ... ok (382ms)\\nthe declared formatter is unchanged at its fixed point ... ok (810ms)\\ntight list headings do not acquire loose-list padding ... ok (373ms)\\nindependent blockquotes pass the declared check after formatting ... ok (418ms)\\nreal-file fix and check refuse ambient formatter, editorconfig and ignore overrides without mutation ... ok (756ms)\\ndeclared default fix and check leave publisher and captured sources unchanged ... ok (257ms)\\nthematic breaks use one separator on each side ... ok (382ms)\\nnested blockquote separators retain their current quote depth ... ok (373ms)\\nbyte-exact embedded Markdown uses the original formatter ignore control ... ok (382ms)\\n\\nok | 19 passed | 0 failed (7s)\\n\\n\",\n      \"stderr\": \"Task test deno test --allow-run=deno --allow-read=build,deno.jsonc --allow-write=build tests/markdown-spacing_test.ts\\nCheck tests/markdown-spacing_test.ts\\n\",\n      \"owned_process_terminal\": true\n    },\n    {\n      \"argv\": [\n        \"deno\",\n        \"task\",\n        \"fmt\"\n      ],\n      \"cwd\": \"/Users/yheng/projects/personal-agent-skills\",\n      \"caller_deadline_seconds\": 20,\n      \"elapsed_seconds\": 0.319,\n      \"exit\": 0,\n      \"stdout\": \"AGENTS.md 28ms (unchanged)\\nREADME.md 26ms (unchanged)\\nprovenance/agents-installed-2026-09-30.md 121ms (unchanged)\\ndeno.jsonc 5ms (unchanged)\\ntests/markdown-spacing_test.ts 28ms (unchanged)\\n\",\n      \"stderr\": \"Task fmt prettier --write --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\\n\",\n      \"owned_process_terminal\": true\n    },\n    {\n      \"argv\": [\n        \"git\",\n        \"status\",\n        \"--porcelain=v1\"\n      ],\n      \"cwd\": \"/Users/yheng/projects/personal-agent-skills\",\n      \"caller_deadline_seconds\": 10,\n      \"elapsed_seconds\": 0.071,\n      \"exit\": 0,\n      \"stdout\": \"\",\n      \"stderr\": \"\",\n      \"owned_process_terminal\": true\n    },\n    {\n      \"argv\": [\n        \"git\",\n        \"rev-parse\",\n        \"HEAD\"\n      ],\n      \"cwd\": \"/Users/yheng/projects/personal-agent-skills\",\n      \"caller_deadline_seconds\": 10,\n      \"elapsed_seconds\": 0.006,\n      \"exit\": 0,\n      \"stdout\": \"3f4e050c6e5bad03bc5bcd4e57b1e6b5fb6e39b1\\n\",\n      \"stderr\": \"\",\n      \"owned_process_terminal\": true\n    }\n  ]\n}\n"
+      },
+      {
+        "name": "native-publication-confirmed-no-effect-recovery.json",
+        "bytes": 960,
+        "sha256": "d9c87c25e9449bd8ac638227b2e6ecab203d451f54db0ca2a68968b60e355404",
+        "utf8": "{\n  \"observed_at_utc\": \"2026-10-07T15:12:28.079821+00:00\",\n  \"source_HEAD\": \"3f4e050c6e5bad03bc5bcd4e57b1e6b5fb6e39b1\",\n  \"recovery_reason\": \"One transient original GitHub 500, exact ref still old and new object absent by independent original API. Single native bounded retry only; no login, config or forge history rewrite.\",\n  \"records\": [\n    {\n      \"argv\": [\n        \"git\",\n        \"push\",\n        \"origin\",\n        \"HEAD:refs/heads/main\"\n      ],\n      \"caller_deadline_seconds\": 45,\n      \"elapsed_seconds\": 8.727,\n      \"exit\": 1,\n      \"stdout\": \"\",\n      \"stderr\": \"remote: Internal Server Error        \\nremote: Request ID BC64:363153:1DD1A:65F88:6AC66154        \\nremote: Time 2026-10-07T15:12:27Z\\nTo github.com:HengYangDS/personal-agent-skills.git\\n ! [remote rejected] HEAD -> main (Internal Server Error)\\nerror: failed to push some refs to 'github.com:HengYangDS/personal-agent-skills.git'\\n\",\n      \"owned_process_terminal\": true\n    }\n  ]\n}\n"
+      },
+      {
+        "name": "ordinary-source-publication.json",
+        "bytes": 1481,
+        "sha256": "fabb65ae2095ff15882cf6ded2248c2daf0e6fd2e7097e75580d1843ddca9ae4",
+        "utf8": "{\n  \"observed_at_utc\": \"2026-10-07T15:11:04.995707+00:00\",\n  \"source_HEAD\": \"3f4e050c6e5bad03bc5bcd4e57b1e6b5fb6e39b1\",\n  \"records\": [\n    {\n      \"argv\": [\n        \"git\",\n        \"ls-remote\",\n        \"origin\",\n        \"refs/heads/main\"\n      ],\n      \"caller_deadline_seconds\": 25,\n      \"elapsed_seconds\": 6.412,\n      \"exit\": 0,\n      \"stdout\": \"01dccd9e54fdf58855f894c6dc6901b617b23b2d\\trefs/heads/main\\n\",\n      \"stderr\": \"\",\n      \"owned_process_terminal\": true\n    },\n    {\n      \"argv\": [\n        \"git\",\n        \"push\",\n        \"--dry-run\",\n        \"origin\",\n        \"HEAD:refs/heads/main\"\n      ],\n      \"caller_deadline_seconds\": 30,\n      \"elapsed_seconds\": 5.535,\n      \"exit\": 0,\n      \"stdout\": \"\",\n      \"stderr\": \"To github.com:HengYangDS/personal-agent-skills.git\\n   01dccd9..3f4e050  HEAD -> main\\n\",\n      \"owned_process_terminal\": true\n    },\n    {\n      \"argv\": [\n        \"git\",\n        \"push\",\n        \"origin\",\n        \"HEAD:refs/heads/main\"\n      ],\n      \"caller_deadline_seconds\": 45,\n      \"elapsed_seconds\": 9.171,\n      \"exit\": 1,\n      \"stdout\": \"\",\n      \"stderr\": \"remote: Internal Server Error        \\nremote: Request ID C3CE:EB53D:1D67A:650B8:6AC66100        \\nremote: Time 2026-10-07T15:11:04Z\\nTo github.com:HengYangDS/personal-agent-skills.git\\n ! [remote rejected] HEAD -> main (Internal Server Error)\\nerror: failed to push some refs to 'github.com:HengYangDS/personal-agent-skills.git'\\n\",\n      \"owned_process_terminal\": true\n    }\n  ]\n}\n"
+      },
+      {
+        "name": "remote-publication-after-500-state.json",
+        "bytes": 1128,
+        "sha256": "a7944933bdb9110cf3736ac130124984c074b49b44f2ba81461ed3d514f2b1a2",
+        "utf8": "[\n  {\n    \"argv\": [\n      \"gh\",\n      \"api\",\n      \"repos/HengYangDS/personal-agent-skills/git/ref/heads/main\"\n    ],\n    \"caller_deadline_seconds\": 25,\n    \"elapsed_seconds\": 0.995,\n    \"exit\": 0,\n    \"stdout\": \"{\\\"ref\\\":\\\"refs/heads/main\\\",\\\"node_id\\\":\\\"REF_kwDOUu_aza9yZWZzL2hlYWRzL21haW4\\\",\\\"url\\\":\\\"https://api.github.com/repos/HengYangDS/personal-agent-skills/git/refs/heads/main\\\",\\\"object\\\":{\\\"sha\\\":\\\"01dccd9e54fdf58855f894c6dc6901b617b23b2d\\\",\\\"type\\\":\\\"commit\\\",\\\"url\\\":\\\"https://api.github.com/repos/HengYangDS/personal-agent-skills/git/commits/01dccd9e54fdf58855f894c6dc6901b617b23b2d\\\"}}\",\n    \"stderr\": \"\",\n    \"owned_process_terminal\": true\n  },\n  {\n    \"argv\": [\n      \"gh\",\n      \"api\",\n      \"repos/HengYangDS/personal-agent-skills/git/commits/3f4e050c6e5bad03bc5bcd4e57b1e6b5fb6e39b1\"\n    ],\n    \"caller_deadline_seconds\": 25,\n    \"elapsed_seconds\": 0.995,\n    \"exit\": 1,\n    \"stdout\": \"{\\\"message\\\":\\\"Not Found\\\",\\\"documentation_url\\\":\\\"https://docs.github.com/rest/git/commits#get-a-commit-object\\\",\\\"status\\\":\\\"404\\\"}\",\n    \"stderr\": \"gh: Not Found (HTTP 404)\\n\",\n    \"owned_process_terminal\": true\n  }\n]\n"
+      },
+      {
+        "name": "signed-source-commit.json",
+        "bytes": 2179,
+        "sha256": "73a56c0e52d70592be544964b0c2f47ff0538af83c79b5b0fb7d98493ec7dc1c",
+        "utf8": "{\n  \"observed_at_utc\": \"2026-10-07T15:10:04.096022+00:00\",\n  \"records\": [\n    {\n      \"argv\": [\n        \"git\",\n        \"add\",\n        \"--\",\n        \"AGENTS.md\",\n        \"README.md\",\n        \"deno.jsonc\",\n        \"tests/markdown-spacing_test.ts\",\n        \"provenance/agents-installed-2026-09-30.md\",\n        \"provenance/native-stable-currency-20261006.json\"\n      ],\n      \"exit\": 0,\n      \"stdout\": \"\",\n      \"stderr\": \"\",\n      \"caller_deadline_seconds\": 20,\n      \"elapsed_seconds\": 0.589,\n      \"owned_process_terminal\": true\n    },\n    {\n      \"argv\": [\n        \"git\",\n        \"-c\",\n        \"user.name=Yang HENG\",\n        \"-c\",\n        \"user.email=hengyang.2003@tsinghua.org.cn\",\n        \"commit\",\n        \"-S\",\n        \"-m\",\n        \"fix(markdown): align native spacing and complete real-file acceptance\"\n      ],\n      \"exit\": 0,\n      \"stdout\": \"[work/20261006-writing-source-restoration 3f4e050] fix(markdown): align native spacing and complete real-file acceptance\\n 6 files changed, 794 insertions(+), 172 deletions(-)\\n\",\n      \"stderr\": \"`.pre-commit-config.yaml` config file not found. Skipping `pre-commit`.\\n\",\n      \"caller_deadline_seconds\": 45,\n      \"elapsed_seconds\": 0.379,\n      \"owned_process_terminal\": true\n    },\n    {\n      \"argv\": [\n        \"git\",\n        \"verify-commit\",\n        \"HEAD\"\n      ],\n      \"exit\": 0,\n      \"stdout\": \"\",\n      \"stderr\": \"Good \\\"git\\\" signature for hengyang.2003@tsinghua.org.cn with ED25519 key SHA256:ZfSrDswWahkJTv2JA7kUT2GR1HJGnsah00pB1vtGDF0\\n\",\n      \"caller_deadline_seconds\": 15,\n      \"elapsed_seconds\": 0.073,\n      \"owned_process_terminal\": true\n    },\n    {\n      \"argv\": [\n        \"git\",\n        \"rev-parse\",\n        \"HEAD\"\n      ],\n      \"exit\": 0,\n      \"stdout\": \"3f4e050c6e5bad03bc5bcd4e57b1e6b5fb6e39b1\\n\",\n      \"stderr\": \"\",\n      \"caller_deadline_seconds\": 10,\n      \"elapsed_seconds\": 0.006,\n      \"owned_process_terminal\": true\n    },\n    {\n      \"argv\": [\n        \"git\",\n        \"status\",\n        \"--porcelain=v1\"\n      ],\n      \"exit\": 0,\n      \"stdout\": \"\",\n      \"stderr\": \"\",\n      \"caller_deadline_seconds\": 10,\n      \"elapsed_seconds\": 0.015,\n      \"owned_process_terminal\": true\n    }\n  ]\n}\n"
+      },
+      {
+        "name": "post-recovery-independent-remote-ref.json",
+        "bytes": 1624,
+        "sha256": "d280758a8429a07e2d7cf4629b30fd6acbc982524ae5d7933491632a8f0ce233",
+        "utf8": "{\n  \"observed_at_utc\": \"2026-10-07T15:23:07.791865+00:00\",\n  \"source_HEAD\": \"3f4e050c6e5bad03bc5bcd4e57b1e6b5fb6e39b1\",\n  \"native_command\": [\n    \"gtimeout\",\n    \"--signal=TERM\",\n    \"--kill-after=3s\",\n    \"25s\",\n    \"env\",\n    \"GH_PROMPT_DISABLED=1\",\n    \"gh\",\n    \"api\",\n    \"repos/HengYangDS/personal-agent-skills/git/ref/heads/main\"\n  ],\n  \"closed_stdin\": true,\n  \"owned_process_terminal\": true,\n  \"result\": {\n    \"chunk_id\": \"05a863\",\n    \"wall_time_seconds\": 0.857559208,\n    \"exit_code\": 0,\n    \"original_token_count\": 91,\n    \"output\": \"{\\\"ref\\\":\\\"refs/heads/main\\\",\\\"node_id\\\":\\\"REF_kwDOUu_aza9yZWZzL2hlYWRzL21haW4\\\",\\\"url\\\":\\\"https://api.github.com/repos/HengYangDS/personal-agent-skills/git/refs/heads/main\\\",\\\"object\\\":{\\\"sha\\\":\\\"01dccd9e54fdf58855f894c6dc6901b617b23b2d\\\",\\\"type\\\":\\\"commit\\\",\\\"url\\\":\\\"https://api.github.com/repos/HengYangDS/personal-agent-skills/git/commits/01dccd9e54fdf58855f894c6dc6901b617b23b2d\\\"}}\"\n  },\n  \"parsed_ref\": {\n    \"ref\": \"refs/heads/main\",\n    \"node_id\": \"REF_kwDOUu_aza9yZWZzL2hlYWRzL21haW4\",\n    \"url\": \"https://api.github.com/repos/HengYangDS/personal-agent-skills/git/refs/heads/main\",\n    \"object\": {\n      \"sha\": \"01dccd9e54fdf58855f894c6dc6901b617b23b2d\",\n      \"type\": \"commit\",\n      \"url\": \"https://api.github.com/repos/HengYangDS/personal-agent-skills/git/commits/01dccd9e54fdf58855f894c6dc6901b617b23b2d\"\n    }\n  },\n  \"publication_accepted\": false,\n  \"disposition\": \"Both original bounded push attempts returned GitHub Internal Server Error; remote ref remains the prior source. No further unchanged retry, authentication prompt, endpoint switch or force push.\"\n}\n"
       }
     ],
     "recovery": {
@@ -118103,28 +118145,1060 @@
       "host_tool": "Original brew owner. This admitted stable formatter is retained as a current consumer dependency, not disposable trial residue."
     },
     "housekeeping": {
-      "state": "Exact current scratch target retained for publication/readback consumer; candidate npm caches and clean fixture are bounded disposable after durable record promotion.",
+      "state": "Closed: exact manifest-qualified scratch files and empty directories removed no-follow after durable complete-record readback.",
       "scratch_parent": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration/build/runtime/work",
       "scratch_target": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration/build/runtime/work/markdown-native-formatter-alignment-20261007",
       "protected_sibling": "understand-anything-20261007 remains an active unfinished owner artifact",
-      "next_action": "After signed publication/readback, remove exact manifest-qualified scratch files no-follow; verify absence and preserve sibling.",
-      "review_date": "2026-10-07"
+      "next_action": "No remaining disposable artifacts in this Markdown batch. Keep the owned source worktree for unfinished overall goal and preserved sibling trial.",
+      "review_date": "2026-10-07",
+      "cleanup_manifest": [
+        {
+          "name": "DDWG-original-canonical-acceptance.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229329774,
+          "kind": 32768,
+          "bytes": 39208,
+          "sha256": "d2bfc13f67c21cfbff3ad5591fa03dca827389668495ffdb3c53b9707aebdef3"
+        },
+        {
+          "name": "baseline.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284735,
+          "kind": 32768,
+          "bytes": 702989,
+          "sha256": "6b4e6eec94460b6d1ab392c12d3b08801f4f9ad9365ab8f2b894efd593cbc214"
+        },
+        {
+          "name": "brew-original-install-preview.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229287117,
+          "kind": 32768,
+          "bytes": 532,
+          "sha256": "49c0f601530674b8fb0f14147107c4ea1b69180e7c01d7df1f54267f2551755a"
+        },
+        {
+          "name": "brew-original-install.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229288184,
+          "kind": 32768,
+          "bytes": 415,
+          "sha256": "7c7f3c7a9745240193431c0059f96f5ae25e7bf3781e6281d5f71b99408c391c"
+        },
+        {
+          "name": "brew-original-installed-identity.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229288234,
+          "kind": 32768,
+          "bytes": 10563,
+          "sha256": "239f60d693a915a5ddc766963f9d61e667c7795e4bc6c264739945688dd18e13"
+        },
+        {
+          "name": "brew-original-package-metadata.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229286947,
+          "kind": 32768,
+          "bytes": 3468,
+          "sha256": "2b3ca43c7446a697ee6720c1055c01865b46557b8f7d91faeb1af1b2e189950e"
+        },
+        {
+          "name": "candidate-native-fmt.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229297318,
+          "kind": 32768,
+          "bytes": 638,
+          "sha256": "32c397d2a5a4325c306862804b96f2ac201c21ec51f28df5d959e267859b6861"
+        },
+        {
+          "name": "candidate-native-tests.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229298616,
+          "kind": 32768,
+          "bytes": 3381,
+          "sha256": "0b8cca9bddf5706b9164761eeb47dcb36cca256bce783ba129e25c6dc6a5930d"
+        },
+        {
+          "name": "canonical-complete-source-parity.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229349431,
+          "kind": 32768,
+          "bytes": 307,
+          "sha256": "9ff563c047c7f7191ee07cf75fb8e405b7646371344c373630271f183c580e8b"
+        },
+        {
+          "name": "canonical-native-source-acceptance.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229349184,
+          "kind": 32768,
+          "bytes": 5082,
+          "sha256": "ad70300dd9f46a5ea86ccc12be7448654cc03fc5c6b125e00866c28221c89f30"
+        },
+        {
+          "name": "clean-source",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229329670,
+          "kind": 16384
+        },
+        {
+          "name": "clean-source-complete-acceptance.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229330020,
+          "kind": 32768,
+          "bytes": 135,
+          "sha256": "5d21479430a1844955e8280631c0a770475e23bdb627eff5bff6d5a6f94aeb6e"
+        },
+        {
+          "name": "clean-source-default-check.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229329681,
+          "kind": 32768,
+          "bytes": 629,
+          "sha256": "674369cd8cd6a6136b6061ae6ab458feb3d1cc64f77bba1a0fe008e9a572666b"
+        },
+        {
+          "name": "clean-source-default-test.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229330017,
+          "kind": 32768,
+          "bytes": 2126,
+          "sha256": "ae8f8509a4e0745d86dd9b7acbf5ea98b24a99d53074cfd4b7f2dcce9b88c6aa"
+        },
+        {
+          "name": "clean-source-input-binding.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229329678,
+          "kind": 32768,
+          "bytes": 1358,
+          "sha256": "ad4cfec16c1100332ebcb2e46e22ea39f5519ff692b291675638e2551cb636ab"
+        },
+        {
+          "name": "clean-source-second-pass.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229330019,
+          "kind": 32768,
+          "bytes": 751,
+          "sha256": "185417fe5b052ecedef246d994789caf6c6dcda00c381a8df82c69d38045393a"
+        },
+        {
+          "name": "clean-source/AGENTS.md",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229329671,
+          "kind": 32768,
+          "bytes": 21016,
+          "sha256": "dc251b492dcc1fe3d39056f33391df96d2d7cb7dd566994a1dae33384de8e10d"
+        },
+        {
+          "name": "clean-source/README.md",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229329672,
+          "kind": 32768,
+          "bytes": 55288,
+          "sha256": "688ebd0eef44cb53d824869e3e1a96ad39c99a579d0c7896b727cfe653537eac"
+        },
+        {
+          "name": "clean-source/deno.jsonc",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229329675,
+          "kind": 32768,
+          "bytes": 555,
+          "sha256": "1c5977ad3e893616c387963918c888d3e9cf06aa206b62724fd203a89672bf4b"
+        },
+        {
+          "name": "clean-source/provenance",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229329673,
+          "kind": 16384
+        },
+        {
+          "name": "clean-source/provenance/agents-installed-2026-09-30.md",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229329674,
+          "kind": 32768,
+          "bytes": 194398,
+          "sha256": "73750a537468927197b385e9f821476ad963c2ca77c8f1de2c798750e8253d46"
+        },
+        {
+          "name": "clean-source/tests",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229329676,
+          "kind": 16384
+        },
+        {
+          "name": "clean-source/tests/markdown-spacing_test.ts",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229329677,
+          "kind": 32768,
+          "bytes": 10481,
+          "sha256": "6300ad47f0f84ca7e18da06d6e4a9905996c850202d30bd421b9c47fae44f7a5"
+        },
+        {
+          "name": "corrected-native-check.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229307797,
+          "kind": 32768,
+          "bytes": 552,
+          "sha256": "440c6fb15859f4630b0dc4a6abe8e22de88ba069f80050e79aad4d235944bcdc"
+        },
+        {
+          "name": "corrected-native-fmt.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229304989,
+          "kind": 32768,
+          "bytes": 662,
+          "sha256": "b889f955c43d5ebda57cbdd904bfd0351f1f995383d8cfac1a9a03df66b6c834"
+        },
+        {
+          "name": "corrected-native-tests.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229307793,
+          "kind": 32768,
+          "bytes": 1962,
+          "sha256": "d43e16a5b47989c7499499ad9c7bb0a0007c7c16e7bf21599a2a16250973d724"
+        },
+        {
+          "name": "current-ETHOS-native-spacing-conflicts.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229332052,
+          "kind": 32768,
+          "bytes": 23257,
+          "sha256": "b9c90a46c44a5af50d216521f771d32850f4d50c8746c6b9351663eeafc2b728"
+        },
+        {
+          "name": "current-native-cross-owner-parity-classification.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229330703,
+          "kind": 32768,
+          "bytes": 853,
+          "sha256": "3fa79b1f468c632d8b180bf83eeb24e80da54ebc2bd0452afdd050ff976d75ca"
+        },
+        {
+          "name": "current-native-cross-owner-parity.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229329758,
+          "kind": 32768,
+          "bytes": 5913,
+          "sha256": "74ce8d2ff4a4de417475cd321306298c1ad634ee6c73da250c3fe2cd28cdc444"
+        },
+        {
+          "name": "final-clean-source-acceptance.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229333788,
+          "kind": 32768,
+          "bytes": 117,
+          "sha256": "856ea136eea37f1649f2f33d07aab63ac3df8d27e0e8f9af85a70b8cb72f1b03"
+        },
+        {
+          "name": "final-clean-source-check.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229333504,
+          "kind": 32768,
+          "bytes": 646,
+          "sha256": "e6fbf9cd0205023882fd209c23150f1b8c964a74f874b06ed7c4eeabea61ac41"
+        },
+        {
+          "name": "final-clean-source-fixed-point.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229333787,
+          "kind": 32768,
+          "bytes": 768,
+          "sha256": "8fc53902b2965728c3ade35ae4302f3bb8aba5704a60c6377013c04e32075417"
+        },
+        {
+          "name": "final-clean-source-input-binding.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229333498,
+          "kind": 32768,
+          "bytes": 1191,
+          "sha256": "8c452d55508cd5892cc641c9e5b98725181870f1def3bf8756ac7bd8f3ffa9cb"
+        },
+        {
+          "name": "final-clean-source-test.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229333783,
+          "kind": 32768,
+          "bytes": 2135,
+          "sha256": "7d5d77bfc3f4d9ca0f30883f56dbe84c784af4e4a48d6d20c1845cd4023d754e"
+        },
+        {
+          "name": "final-ignore-bound-native-check.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229333399,
+          "kind": 32768,
+          "bytes": 569,
+          "sha256": "9f4453d9bc40a7eadbf819522fa809f27429f330b7009ae844793dc850c8f73e"
+        },
+        {
+          "name": "final-ignore-bound-native-fmt.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229333122,
+          "kind": 32768,
+          "bytes": 677,
+          "sha256": "4b046651a577c78a6abd3b5ad796dd52e90912c60b3c50d115573ab23ee65d87"
+        },
+        {
+          "name": "final-ignore-bound-native-tests.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229333397,
+          "kind": 32768,
+          "bytes": 2059,
+          "sha256": "0de55c656550adbcba571110d44a93a4821cb9155e6932af2c5dde24b49fe28f"
+        },
+        {
+          "name": "final-native-progress-format.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229340815,
+          "kind": 32768,
+          "bytes": 588,
+          "sha256": "b18e8c222c6f199fe6a1f181c879721fc0b14d7611cf60a1bcd9a9c7eed787ce"
+        },
+        {
+          "name": "final-owned-native-check.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229318889,
+          "kind": 32768,
+          "bytes": 552,
+          "sha256": "8b1e354fb6ad148edffaff0472e0f8af9b23fa4c4f6dbb9d868571933aad61f3"
+        },
+        {
+          "name": "final-owned-native-fmt.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229318217,
+          "kind": 32768,
+          "bytes": 662,
+          "sha256": "b554deb0707832c4742d769efa8e09d07e64bf820eb2671835c9118c55408948"
+        },
+        {
+          "name": "final-owned-native-tests.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229318737,
+          "kind": 32768,
+          "bytes": 2047,
+          "sha256": "896b9b39511a2037a3d9aa1c609131a96d95ade05040abb468f336f8a53cdc4a"
+        },
+        {
+          "name": "final-protected-source-acceptance.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229332069,
+          "kind": 32768,
+          "bytes": 306,
+          "sha256": "09bd747e7a6f33ab72287022222117f1af8c853ca5af44dd3a96ce5c8fb7a59d"
+        },
+        {
+          "name": "manager-read-only-current.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229332064,
+          "kind": 32768,
+          "bytes": 801,
+          "sha256": "231fa55f3ee969e1aeb166c3305c87e448e3a15b59b31da2c328920f24ef96fd"
+        },
+        {
+          "name": "native-default-ignore-focused-failure.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229332979,
+          "kind": 32768,
+          "bytes": 1619,
+          "sha256": "32348dfa81c24c5c6c5c08b47abf844686656568d4ff6e0ab3c23272437033ac"
+        },
+        {
+          "name": "native-publication-confirmed-no-effect-recovery.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229349677,
+          "kind": 32768,
+          "bytes": 960,
+          "sha256": "d9c87c25e9449bd8ac638227b2e6ecab203d451f54db0ca2a68968b60e355404"
+        },
+        {
+          "name": "npm-advisory",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284736,
+          "kind": 16384
+        },
+        {
+          "name": "npm-advisory/cache",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284913,
+          "kind": 16384
+        },
+        {
+          "name": "npm-advisory/cache/_cacache",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284919,
+          "kind": 16384
+        },
+        {
+          "name": "npm-advisory/cache/_cacache/CACHEDIR.TAG",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284920,
+          "kind": 32768,
+          "bytes": 180,
+          "sha256": "cb36ce48ef59c0894428c2926d6b77ebde06d58c0015bd788894eb216411ffb6"
+        },
+        {
+          "name": "npm-advisory/cache/_cacache/content-v2",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284925,
+          "kind": 16384
+        },
+        {
+          "name": "npm-advisory/cache/_cacache/content-v2/sha512",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284926,
+          "kind": 16384
+        },
+        {
+          "name": "npm-advisory/cache/_cacache/content-v2/sha512/b5",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284927,
+          "kind": 16384
+        },
+        {
+          "name": "npm-advisory/cache/_cacache/content-v2/sha512/b5/8f",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284928,
+          "kind": 16384
+        },
+        {
+          "name": "npm-advisory/cache/_cacache/content-v2/sha512/b5/8f/5563d256fdc672fc81aa63eebe0f8caaac269e518e11add06f64acb899dc89ab0e3aaff1241799a236c5979d7246ff8dae2ca04a57ec072036f44a08b4dd",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284922,
+          "kind": 32768,
+          "bytes": 734412,
+          "sha256": "a35ba25d1687d3c21ed3e585ec8157fe122c30e1381eed24e9c51ab08928f67d"
+        },
+        {
+          "name": "npm-advisory/cache/_cacache/index-v5",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284929,
+          "kind": 16384
+        },
+        {
+          "name": "npm-advisory/cache/_cacache/index-v5/9b",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284930,
+          "kind": 16384
+        },
+        {
+          "name": "npm-advisory/cache/_cacache/index-v5/9b/f6",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284931,
+          "kind": 16384
+        },
+        {
+          "name": "npm-advisory/cache/_cacache/index-v5/9b/f6/9a9624185646e6a99eae8d80731d55e472fb315e6bbeffeb46e6e82bff7c",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284932,
+          "kind": 32768,
+          "bytes": 694,
+          "sha256": "9bb11e172c3cf3487d8ffcd0bccf59fcb6f8dafab83981fabcecc7515da80b96"
+        },
+        {
+          "name": "npm-advisory/cache/_cacache/tmp",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284921,
+          "kind": 16384
+        },
+        {
+          "name": "npm-advisory/cache/_logs",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284914,
+          "kind": 16384
+        },
+        {
+          "name": "npm-advisory/cache/_logs/2026-10-07T14_57_39_680Z-debug-0.log",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284915,
+          "kind": 32768,
+          "bytes": 2148,
+          "sha256": "26677c9723e2e02aa2b279a167f1e7dcb003c0a78ae8eea03389be905f94cb23"
+        },
+        {
+          "name": "npm-advisory/cache/_logs/2026-10-07T14_57_41_279Z-debug-0.log",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284936,
+          "kind": 32768,
+          "bytes": 1837,
+          "sha256": "15c2de49b18325ea56ffc059f1191e17eda0722e7d67c5b81b49595029b6eb58"
+        },
+        {
+          "name": "npm-advisory/package-lock.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284933,
+          "kind": 32768,
+          "bytes": 803,
+          "sha256": "3f5f582f44ccc58278a68beffbd4d44f9abcb748e1e27990d393cf607a17abba"
+        },
+        {
+          "name": "npm-advisory/package.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284737,
+          "kind": 32768,
+          "bytes": 118,
+          "sha256": "f7c1e701edcc35ee5a4de88d43ec8ee773ea63b30276bdc72d8b19c065314247"
+        },
+        {
+          "name": "npm-exact-advisory-audit.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284942,
+          "kind": 32768,
+          "bytes": 1038,
+          "sha256": "0cbb543fa4391321aa26ff00fc80e56f72bb10f8c794302664fd1a0d9c83bfb1"
+        },
+        {
+          "name": "npm-exact-advisory-resolution.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284935,
+          "kind": 32768,
+          "bytes": 719,
+          "sha256": "134a89c5d5a25a8dfd7281c5005aea04ebe30385e43a1459b1f7f6dd2461d5fa"
+        },
+        {
+          "name": "npm-metadata.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284898,
+          "kind": 32768,
+          "bytes": 1073,
+          "sha256": "44f40540acd7680367d21667efd45248775614cbceaa98469019eb93efbd0aea"
+        },
+        {
+          "name": "ordinary-source-publication.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229348728,
+          "kind": 32768,
+          "bytes": 1481,
+          "sha256": "fabb65ae2095ff15882cf6ded2248c2daf0e6fd2e7097e75580d1843ddca9ae4"
+        },
+        {
+          "name": "original-prettier-version.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229288382,
+          "kind": 32768,
+          "bytes": 239,
+          "sha256": "e733b48e0802f480569fae3a2181d7ed1da573b83615310f175061238838bac4"
+        },
+        {
+          "name": "original-task-focused-failure.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284954,
+          "kind": 32768,
+          "bytes": 2651,
+          "sha256": "44439831c65f235adfe81c1f59756fb36e45f1a49754c12467abfc06e1f250c6"
+        },
+        {
+          "name": "osv-exact-query.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284911,
+          "kind": 32768,
+          "bytes": 580,
+          "sha256": "9cfa89b9b52654bb816dee01116850979d3b58159475edb507d9b72a28d5f838"
+        },
+        {
+          "name": "preimages",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284724,
+          "kind": 16384
+        },
+        {
+          "name": "preimages/AGENTS.md",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284729,
+          "kind": 32768,
+          "bytes": 21015,
+          "sha256": "4fa8ee6f68bc528e4c8248621fcdce90179d5f9b67544347644029e6f50258a1"
+        },
+        {
+          "name": "preimages/README.md",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284728,
+          "kind": 32768,
+          "bytes": 55084,
+          "sha256": "6e7208ca51a6195543c5f7eb71f4c311eb529dcb854d7b593cc427a6d3a8cc6a"
+        },
+        {
+          "name": "preimages/deno.jsonc",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284725,
+          "kind": 32768,
+          "bytes": 484,
+          "sha256": "a6ff441b2b0ba1a606f30adc13595bc1558dcf13676f07cdbc999173effe64f6"
+        },
+        {
+          "name": "preimages/provenance",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284730,
+          "kind": 16384
+        },
+        {
+          "name": "preimages/provenance/agents-installed-2026-09-30.md",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284731,
+          "kind": 32768,
+          "bytes": 194398,
+          "sha256": "73750a537468927197b385e9f821476ad963c2ca77c8f1de2c798750e8253d46"
+        },
+        {
+          "name": "preimages/provenance/native-stable-currency-20261006.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284732,
+          "kind": 32768,
+          "bytes": 39124548,
+          "sha256": "ec6f4de9b5f00d2c89d6f52f6ee6db3e6e12abb06b15660d3e6c3f4e6f223bdc"
+        },
+        {
+          "name": "preimages/tests",
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284726,
+          "kind": 16384
+        },
+        {
+          "name": "preimages/tests/markdown-spacing_test.ts",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229284727,
+          "kind": 32768,
+          "bytes": 7266,
+          "sha256": "a598b23b83207734cb6c93e851aa4dedd31594a7865c39f2834871b5c7e1d843"
+        },
+        {
+          "name": "prepublication-final-check.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229340995,
+          "kind": 32768,
+          "bytes": 568,
+          "sha256": "87605e72c95a0935b1c9a69db26fe89811aa782d41c92814553a99d23f4685d8"
+        },
+        {
+          "name": "prepublication-final-fixed-point.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229341388,
+          "kind": 32768,
+          "bytes": 690,
+          "sha256": "1c1c3bf2b45ad9004505c3a8abe30825dbb045be98f9906f7989f3f5e05cc206"
+        },
+        {
+          "name": "prepublication-final-regression.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229341384,
+          "kind": 32768,
+          "bytes": 2019,
+          "sha256": "40b2d71252ec1a6bdcd6ea83461324edb6960d0907cd7d1e939c774eb8b60d95"
+        },
+        {
+          "name": "prepublication-full-acceptance.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229341390,
+          "kind": 32768,
+          "bytes": 2983,
+          "sha256": "5b4f486fcc1992dc61e3b1721397af961e3ec049177cdbff7b390a9aa36fe2c1"
+        },
+        {
+          "name": "prepublication-whitespace-diff.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229341389,
+          "kind": 32768,
+          "bytes": 297,
+          "sha256": "ccb5aef959d0283336d0ae32711162e7f7d1ecb3074d29172fbf27e338b0ffce"
+        },
+        {
+          "name": "protected-source-acceptance.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229319401,
+          "kind": 32768,
+          "bytes": 574,
+          "sha256": "ab318fd1eafbe2cd490c4f692b2a5e108377790ab7a1ac599cc32a404dcf7ee2"
+        },
+        {
+          "name": "remote-publication-after-500-state.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229349166,
+          "kind": 32768,
+          "bytes": 1128,
+          "sha256": "a7944933bdb9110cf3736ac130124984c074b49b44f2ba81461ed3d514f2b1a2"
+        },
+        {
+          "name": "shared-rule-candidate-native-check.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229327735,
+          "kind": 32768,
+          "bytes": 480,
+          "sha256": "73255c72b94f713479ea2370b261f4cce187298770cae44e998f459a56d4f567"
+        },
+        {
+          "name": "shared-rule-candidate.md",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229327733,
+          "kind": 32768,
+          "bytes": 14812,
+          "sha256": "7f69fea16e77f5cec1b768e4a6bb34c1daa687378ef36c66a1831f89fa85eac8"
+        },
+        {
+          "name": "shared-rule-cutover-acceptance.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229327736,
+          "kind": 32768,
+          "bytes": 1843,
+          "sha256": "ccfe7d79678d216e5d188b92fa81cb2a706d35dff0ada182ff8ddd2362a5afac"
+        },
+        {
+          "name": "shared-rule-original.md",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229327732,
+          "kind": 32768,
+          "bytes": 14492,
+          "sha256": "853dbb23c3123f6f715cec44ca5456549d0b040f0bc9ccfea5a9b1950f45002e"
+        },
+        {
+          "name": "shared-rule-write-preview.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229327734,
+          "kind": 32768,
+          "bytes": 5430,
+          "sha256": "4d377a5089ac0c3a3cf708a11deee6a0802e956eeca9b2c040b749926abb8dbd"
+        },
+        {
+          "name": "signed-source-commit.json",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "dev": 16777229,
+          "inode": 3229341604,
+          "kind": 32768,
+          "bytes": 2179,
+          "sha256": "73a56c0e52d70592be544964b0c2f47ff0538af83c79b5b0fb7d98493ec7dc1c"
+        }
+      ],
+      "scratch_identity": {
+        "mode": 448,
+        "uid": 501,
+        "gid": 20,
+        "dev": 16777229,
+        "inode": 3229284723,
+        "kind": 16384
+      },
+      "parent_identity": {
+        "mode": 493,
+        "uid": 501,
+        "gid": 20,
+        "dev": 16777229,
+        "inode": 3223120705,
+        "kind": 16384
+      },
+      "preserved_sibling_identity": {
+        "mode": 493,
+        "uid": 501,
+        "gid": 20,
+        "dev": 16777229,
+        "inode": 3228647550,
+        "kind": 16384
+      },
+      "holder_probe": "Original gtimeout-bounded lsof +D returned 1 and empty output: no open files reported.",
+      "raw_npm_cache_disposition": "Original scratch registry metadata and rebuildable audit cache only; package.json/package-lock and all advisory results are retained in complete_public_records.",
+      "removed_files": 75,
+      "removed_directories_including_target": 19,
+      "target_absent": true,
+      "parent_identity_preserved": true,
+      "unfinished_sibling_identity_preserved": true,
+      "closed_at_utc": "2026-10-07T15:23:08.120552+00:00"
     },
     "unproved": [
       "Current ETHOS implementation/runtime/adopter fix and acceptance; assigned to existing authorized ETHOS task.",
       "Every running Agent has actually loaded the shared updated rule; files/link reads are not model-behavior proof.",
       "Other project owners outside these exact accepted source/format inputs.",
       "DDWG protected remote publication and successor ETHOS runtime; no inferential completion.",
-      "Earlier broader Skills/MCP goal requirements remain active; this batch is not overall completion."
+      "Earlier broader Skills/MCP goal requirements remain active; this batch is not overall completion.",
+      "This source remote publication: two original GitHub 500 refusals; remote main still at the preceding source. No new-source remote tree/blob acceptance."
     ],
     "next_action": {
       "owner_chats": {
         "ETHOS": "01a00063-d09e-7a71-a52e-a663800a7a0f",
         "DDWG": "019f5d97-670e-7de3-9f31-93f8bffd7c92"
       },
-      "execution": "Normal signed source publication, full affected remote blob/tree readback, canonical ff-only acceptance, exact scratch closeout; follow original ETHOS native spacing-owner delivery without foreign writes.",
-      "review_date": "2026-10-07"
+      "execution": "Existing ETHOS task repairs native Markdown lint/format owner and runtime/adopter boundary; native Git source publication resumes only after materially recovered GitHub service. Preserve unproved running-Agent loading and broader Skills/MCP requirements; no new scheduler or foreign writes.",
+      "review_date": "2026-10-08"
     },
-    "Hindsight_availability": "Knowledge pages were read earlier for historical context; a later pre-commit search returned ECONNREFUSED at 127.0.0.1:9077. No service restart, credential read or unchanged retry."
+    "Hindsight_availability": "Knowledge pages were read earlier for historical context; a later pre-commit search returned ECONNREFUSED at 127.0.0.1:9077. No service restart, credential read or unchanged retry.",
+    "source_delivery": {
+      "accepted_signed_source_HEAD": "3f4e050c6e5bad03bc5bcd4e57b1e6b5fb6e39b1",
+      "canonical_full_source_parity_record": "canonical-complete-source-parity.json",
+      "canonical_native_test_record": "canonical-native-source-acceptance.json",
+      "remote_publication_accepted": false,
+      "last_verified_remote_main": "01dccd9e54fdf58855f894c6dc6901b617b23b2d",
+      "failed_original_pushes": 2,
+      "no_unchanged_retry": true,
+      "native_remote_ref_record": "post-recovery-independent-remote-ref.json"
+    }
   }
 }
