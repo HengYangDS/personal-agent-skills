@@ -13,8 +13,13 @@
   "config": {
     "default": false,
     "MD012": { "maximum": 1 },
-    "MD022": { "lines_above": 1, "lines_below": 1 },
-    "MD031": true,
+    "MD022": {
+      "lines_above": 1,
+      "lines_below": 1,
+      "include_front_matter": true
+    },
+    "MD028": true,
+    "MD031": { "list_items": false },
     "MD032": true,
     "MD047": true,
     "MD058": true

@@ -1,0 +1,18 @@
+{
+  "tasks": {
+    "fmt": "deno fmt --no-editorconfig && markdownlint-cli2 --fix",
+    "check": "deno fmt --check --no-editorconfig && markdownlint-cli2",
+    "test": "deno test --allow-run=deno,markdownlint-cli2 tests/markdown-spacing_test.ts"
+  },
+  "fmt": {
+    "include": [
+      "AGENTS.md",
+      "README.md",
+      "provenance/agents-installed-2026-09-30.md",
+      ".markdownlint-cli2.jsonc",
+      "deno.jsonc",
+      "tests/markdown-spacing_test.ts"
+    ],
+    "proseWrap": "preserve"
+  }
+}

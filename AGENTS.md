@@ -4,16 +4,18 @@ Maintain complete, useful Skills through the original Skills Manager and each co
 
 ## Owners and evidence
 
-| Subject | Existing owner | Contract |
-| --- | --- | --- |
-| Procedure and resources | `skills/<name>/SKILL.md` and its complete package | Preserve full instructions, references, helpers, notices and executable modes. |
-| Source identity and adaptation | `provenance/<name>/lineage.json`, originals and reversible patches | Distinguish publisher bytes, host maintenance and historical authorship. |
-| Library, bindings and selections | Installed `manage-skills` resolver and physical Manager library | Preserve IDs, pins, presets and explicit consumers. Resolve current paths through [README](README.md#use-the-installed-native-owner). |
-| Configuration and execution | Affected native consumer and complete installed `skill-stack-doctor` | Use original supported reference, policy, export, cache and task operations. |
-| Evidence, limits and next actions | [Consumer inventory](provenance/agents-installed-2026-09-30.md) and its linked receipts | Keep one dated progress owner and exact acceptance boundaries. |
-| Recovery selections and modes | Native library `deployment-targets.json` and [restore-file-modes.json](provenance/restore-file-modes.json) | Recovery data is not runtime authority. |
+| Subject                           | Existing owner                                                                                             | Contract                                                                                                                              |
+| --------------------------------- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Procedure and resources           | `skills/<name>/SKILL.md` and its complete package                                                          | Preserve full instructions, references, helpers, notices and executable modes.                                                        |
+| Source identity and adaptation    | `provenance/<name>/lineage.json`, originals and reversible patches                                         | Distinguish publisher bytes, host maintenance and historical authorship.                                                              |
+| Library, bindings and selections  | Installed `manage-skills` resolver and physical Manager library                                            | Preserve IDs, pins, presets and explicit consumers. Resolve current paths through [README](README.md#use-the-installed-native-owner). |
+| Configuration and execution       | Affected native consumer and complete installed `skill-stack-doctor`                                       | Use original supported reference, policy, export, cache and task operations.                                                          |
+| Evidence, limits and next actions | [Consumer inventory](provenance/agents-installed-2026-09-30.md) and its linked receipts                    | Keep one dated progress owner and exact acceptance boundaries.                                                                        |
+| Recovery selections and modes     | Native library `deployment-targets.json` and [restore-file-modes.json](provenance/restore-file-modes.json) | Recovery data is not runtime authority.                                                                                               |
 
 Define identities, relationships, states and effects once in these owners. Derive summaries from them; use native schemas/parsers and a compact representative journey, with a focused regression for a diagnosed gap. Detailed finite invocations and failures remain in their linked evidence: read the original record before reproducing a procedure. The complete earlier recipe remains at `git show a61fd443d14bd29d62e784ce750ac2b88a784cc4:AGENTS.md` as a historical preimage, not another current policy.
+
+The shared HOME rule owns language-aware spacing. Use the existing [operational Markdown commands](README.md#check-operational-markdown) for this checkout's declared files; fix and check must agree without changing publisher packages, captured originals or foreign work.
 
 Current user and project authority govern. Keep approved intent, implementation, history and runtime evidence separate: self-consistent tests cannot amend acceptance, and a code-first policy governs only its declared scope. Ask narrowly about consequential unresolved conflicts. Preserve approved shared rules, stricter permissions, native plugins, Agent-specific resources, foreign work, models and explicit choices.
 
