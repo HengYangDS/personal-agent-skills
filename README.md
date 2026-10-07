@@ -19,9 +19,9 @@ For native task setup and the closed actual-home domain trial, read the [native 
 
 ## Check operational Markdown
 
-Run `deno task fmt`, `deno task check` and `deno task test` from this repository. The native [Deno tasks and exact formatting scope](deno.jsonc) use the installed formatter with preserved prose wrapping, followed by the existing [Markdownlint rules](.markdownlint-cli2.jsonc). Check and fix share the same inputs. The [focused regression](tests/markdown-spacing_test.ts) covers missing and repeated spacing, front matter, blockquotes, tight and loose lists, tables, fences, file boundaries and embedded Python.
+Run `deno task fmt`, `deno task check` and `deno task test` from this repository. The native [Deno tasks and exact formatting scope](deno.jsonc) use one installed formatter for both fixing and checking, with preserved prose wrapping. There is no second spacing writer or linter. The [focused regression](tests/markdown-spacing_test.ts) exercises the declared tasks, complete output equality, real-file refusal and the fixed point, including tight-list headings and independent blockquotes. Use the formatter's native ignore controls for byte-exact embedded examples.
 
-The shared HOME `Language and spacing` rule owns the convention: exactly one blank line between adjacent top-level blocks, no padding at file boundaries, and one final newline. Paragraph continuations, table rows, front-matter fields, tight list items and nested fences remain contiguous; loose-item paragraphs and blockquote paragraphs retain their semantic separators. Do not add blank lines to every bullet or compress code-body spacing. Publisher packages, shared references, captured originals and generated evidence remain outside both commands so their complete bytes are preserved.
+The shared HOME `Language and spacing` clause owns the convention; this checkout does not duplicate it. Publisher packages, shared references, captured originals and generated evidence remain outside both commands so their complete bytes are preserved. Other repositories retain their own native format/check owners.
 
 ## Use the installed native owner
 

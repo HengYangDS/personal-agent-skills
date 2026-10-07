@@ -2,9 +2,9 @@ const encoder = new TextEncoder();
 const decoder = new TextDecoder();
 const repository = new URL("../", import.meta.url);
 
-async function nativeFormat(command: string, args: string[], input: string) {
-  const child = new Deno.Command(command, {
-    args,
+async function nativeTask(task: string, args: string[], input = "") {
+  const child = new Deno.Command("deno", {
+    args: ["task", task, ...args],
     cwd: repository,
     stdin: "piped",
     stdout: "piped",
@@ -21,23 +21,26 @@ async function nativeFormat(command: string, args: string[], input: string) {
     const writer = child.stdin.getWriter();
     await writer.write(encoder.encode(input));
     await writer.close();
-    const result = await child.output();
-    if (!result.success) {
-      throw new Error(`${command}: ${decoder.decode(result.stderr)}`);
-    }
-    return decoder.decode(result.stdout);
+    return await child.output();
   } finally {
     clearTimeout(deadline);
   }
 }
 
 async function format(input: string) {
-  const formatted = await nativeFormat(
-    "deno",
-    ["fmt", "--no-editorconfig", "--ext", "md", "-"],
+  const result = await nativeTask(
+    "fmt",
+    ["--ext", "md", "-"],
     input,
   );
-  return await nativeFormat("markdownlint-cli2", ["--format"], formatted);
+  requireSuccess(result);
+  return decoder.decode(result.stdout);
+}
+
+function requireSuccess(result: Deno.CommandOutput) {
+  if (!result.success) {
+    throw new Error(decoder.decode(result.stderr));
+  }
 }
 
 function equal(actual: string, expected: string) {
@@ -106,16 +109,89 @@ Deno.test("existing prose wrapping and Chinese text are preserved", async () => 
   equal(await format(input), input);
 });
 
-Deno.test("the two native tools agree at the formatting fixed point", async () => {
+Deno.test("the declared formatter is unchanged at its fixed point", async () => {
   const input = "# Title\n\n- Parent:\n  ```text\n  sample\n  ```\n- Next\n";
   const first = await format(input);
   equal(await format(first), first);
-  equal(
-    await nativeFormat(
-      "deno",
-      ["fmt", "--no-editorconfig", "--ext", "md", "-"],
-      first,
-    ),
-    first,
+  requireSuccess(
+    await nativeTask("check", ["--ext", "md", "-"], first),
   );
+});
+
+Deno.test("tight list headings do not acquire loose-list padding", async () => {
+  const input = "- Parent\n  ## Heading\n  Text.\n- Next\n";
+  equal(await format(input), input);
+});
+
+Deno.test("independent blockquotes pass the declared check after formatting", async () => {
+  const input = "> First quotation.\n\n> Second quotation.\n";
+  const formatted = await format(input);
+  equal(formatted, input);
+  requireSuccess(
+    await nativeTask("check", ["--ext", "md", "-"], formatted),
+  );
+});
+
+Deno.test("real-file check refuses missing and repeated spacing until the declared formatter fixes it", async () => {
+  const createdParents: string[] = [];
+  let directory: string | undefined;
+  const input =
+    "# Title\nText.\n\n\nNext paragraph.\n\n- Parent\n  ## Heading\n  Text.\n- Next\n\n> First quotation.\n\n> Second quotation.\n";
+  const expected =
+    "# Title\n\nText.\n\nNext paragraph.\n\n- Parent\n  ## Heading\n  Text.\n- Next\n\n> First quotation.\n\n> Second quotation.\n";
+  try {
+    for (const parent of ["build", "build/runtime", "build/runtime/work"]) {
+      try {
+        await Deno.mkdir(parent);
+        createdParents.push(parent);
+      } catch (error) {
+        if (!(error instanceof Deno.errors.AlreadyExists)) throw error;
+      }
+      const info = await Deno.lstat(parent);
+      if (!info.isDirectory || info.isSymlink) {
+        throw new Error(
+          `The test output parent is not a physical directory: ${parent}`,
+        );
+      }
+    }
+    directory = await Deno.makeTempDir({
+      dir: "build/runtime/work",
+      prefix: "markdown-spacing-test-",
+    });
+    const path = `${directory}/example.md`;
+    await Deno.writeTextFile(path, input);
+    const refused = await nativeTask("check", [path]);
+    if (refused.success) {
+      throw new Error("The declared real-file check accepted invalid spacing");
+    }
+    equal(await Deno.readTextFile(path), input);
+    requireSuccess(await nativeTask("fmt", [path]));
+    equal(await Deno.readTextFile(path), expected);
+    requireSuccess(await nativeTask("check", [path]));
+    requireSuccess(await nativeTask("fmt", [path]));
+    equal(await Deno.readTextFile(path), expected);
+  } finally {
+    if (directory) await Deno.remove(directory, { recursive: true });
+    for (const parent of createdParents.reverse()) await Deno.remove(parent);
+  }
+});
+
+Deno.test("thematic breaks use one separator on each side", async () => {
+  equal(
+    await format("Text.\n***\nNext.\n"),
+    "Text.\n\n---\n\nNext.\n",
+  );
+});
+
+Deno.test("nested blockquote separators retain their current quote depth", async () => {
+  equal(
+    await format("> > First.\n> >\n> >\n> > Second.\n"),
+    ">> First.\n>>\n>> Second.\n",
+  );
+});
+
+Deno.test("byte-exact embedded Markdown uses the original formatter ignore control", async () => {
+  const input =
+    "<!-- deno-fmt-ignore -->\n```markdown\n# Captured heading\nCaptured text.\n\n\nCaptured paragraph.\n```\n";
+  equal(await format(input), input);
 });
