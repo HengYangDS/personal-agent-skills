@@ -1,17 +1,7 @@
 {
   "tasks": {
-    "fmt": "deno fmt --config ./deno.jsonc --no-editorconfig",
-    "check": "deno fmt --check --config ./deno.jsonc --no-editorconfig",
-    "test": "deno test --allow-run=deno --allow-read=build --allow-write=build tests/markdown-spacing_test.ts"
+    "fmt": "prettier --write --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts",
+    "check": "prettier --check --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts",
+    "test": "deno test --allow-run=deno --allow-read=build,deno.jsonc --allow-write=build tests/markdown-spacing_test.ts",
   },
-  "fmt": {
-    "include": [
-      "AGENTS.md",
-      "README.md",
-      "provenance/agents-installed-2026-09-30.md",
-      "deno.jsonc",
-      "tests/markdown-spacing_test.ts"
-    ],
-    "proseWrap": "preserve"
-  }
 }
