@@ -76476,6 +76476,191 @@
       "no_source_selection_config_orcredential_change": true,
       "no_new_disposable_files_roots_orcontroller": true,
       "whole_goal_complete": false
+    },
+    "publication_acceptance": {
+      "accepted_at_utc": "2026-10-07T01:17:33.555833+00:00",
+      "signed_source_HEAD": "3f299a58d33ff14769b29a5202cf08dd38f23acd",
+      "native_main_ref_equal": true,
+      "remote_signature": {
+        "verified": true,
+        "reason": "valid"
+      },
+      "complete_remote_tree_entries": 3697,
+      "all_modes_types_blob_SHA1_equal": true,
+      "complete_affected_files": [
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "mode": "100644",
+          "git_blob": "8224e79662e99166758b32320c207703d982cf30",
+          "bytes": 155845,
+          "sha256": "01baf3260276931a5ae97ee3485e53e3b7e1a21effa47b35232045100aaf5297",
+          "complete_read_equal": true
+        },
+        {
+          "path": "provenance/native-stable-currency-20261006.json",
+          "mode": "100644",
+          "git_blob": "dc9c964dc1014702f8ee0992a2e1f2dfe3e0bc69",
+          "bytes": 14356348,
+          "sha256": "c2b72277c2cff2b0bff19f7ae51ca0e381ee8831ed68763d4b53f74473f5bec1",
+          "complete_read_equal": true
+        }
+      ],
+      "native_API_calls": [
+        {
+          "argv": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/git/ref/heads/main"
+          ],
+          "rc": 0,
+          "caller_deadline_seconds": 45,
+          "closed_stdin": true,
+          "seconds": 1.0434964169980958,
+          "stdout_bytes": 362,
+          "stdout_sha256": "6bffd9faa0325de45b99a67de4a02b74ecb020bf81b5b54f35719f6215b86fa4",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/commits/3f299a58d33ff14769b29a5202cf08dd38f23acd"
+          ],
+          "rc": 0,
+          "caller_deadline_seconds": 45,
+          "closed_stdin": true,
+          "seconds": 1.5136671669897623,
+          "stdout_bytes": 10851,
+          "stdout_sha256": "86e5683c51d82c368ec04cd444c8ea0cc4adfbca1da32f2a334f27abf7a015f6",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/git/trees/3f299a58d33ff14769b29a5202cf08dd38f23acd?recursive=1"
+          ],
+          "rc": 0,
+          "caller_deadline_seconds": 45,
+          "closed_stdin": true,
+          "seconds": 2.343225040996913,
+          "stdout_bytes": 1037751,
+          "stdout_sha256": "eb1efad5c989d91d95db39a308b2071632c811ef8730817f8229fee492fd7a8e",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/git/blobs/8224e79662e99166758b32320c207703d982cf30"
+          ],
+          "rc": 0,
+          "caller_deadline_seconds": 45,
+          "closed_stdin": true,
+          "seconds": 1.3546787920058705,
+          "stdout_bytes": 215024,
+          "stdout_sha256": "0c418df082325a05a5c7e6b2098480205cd208998f621cf130c2fba92811702d",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/git/blobs/dc9c964dc1014702f8ee0992a2e1f2dfe3e0bc69"
+          ],
+          "rc": 0,
+          "caller_deadline_seconds": 45,
+          "closed_stdin": true,
+          "seconds": 3.952031624998199,
+          "stdout_bytes": 19780162,
+          "stdout_sha256": "d246a111b280a4d956b12a3d611dec06148a2650a0c8f60f91be1f71d26506b9",
+          "stderr": ""
+        }
+      ],
+      "original_origin_unchanged": true,
+      "whole_goal_complete": false
+    },
+    "original_native_signed_commit_andstage": {
+      "native_commands": [
+        {
+          "argv": [
+            "/usr/bin/git",
+            "add",
+            "--dry-run",
+            "--",
+            "provenance/agents-installed-2026-09-30.md",
+            "provenance/native-stable-currency-20261006.json"
+          ],
+          "rc": 0,
+          "caller_deadline_seconds": 45,
+          "seconds": 0.03588475001743063,
+          "stdout": "add 'provenance/agents-installed-2026-09-30.md'\nadd 'provenance/native-stable-currency-20261006.json'\n",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "/usr/bin/git",
+            "add",
+            "--",
+            "provenance/agents-installed-2026-09-30.md",
+            "provenance/native-stable-currency-20261006.json"
+          ],
+          "rc": 0,
+          "caller_deadline_seconds": 45,
+          "seconds": 0.26384937498369254,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "argv": [
+            "/usr/bin/git",
+            "-c",
+            "user.name=HengYang",
+            "-c",
+            "user.email=hengyang.2003@tsinghua.org.cn",
+            "commit",
+            "-S",
+            "-m",
+            "Accept original CRG installation and settle native ToolHive annotation limit"
+          ],
+          "rc": 0,
+          "caller_deadline_seconds": 45,
+          "seconds": 0.2810755000100471,
+          "stdout": "[work/20261006-writing-source-restoration 3f299a5] Accept original CRG installation and settle native ToolHive annotation limit\n 2 files changed, 1967 insertions(+)\n",
+          "stderr": "`.pre-commit-config.yaml` config file not found. Skipping `pre-commit`.\n"
+        }
+      ],
+      "signed_source_HEAD": "3f299a58d33ff14769b29a5202cf08dd38f23acd",
+      "source_status": "",
+      "origin_unchanged": "git@github.com:HengYangDS/personal-agent-skills.git"
+    },
+    "native_remote_push": {
+      "chunk_id": "ef0445",
+      "wall_time_seconds": 5.291e-06,
+      "exit_code": 0,
+      "original_token_count": 24,
+      "output": "To https://github.com/HengYangDS/personal-agent-skills.git\n   edc8878..3f299a5  HEAD -> main\n",
+      "original_origin_not_rewritten": true,
+      "closed_stdin": true,
+      "caller_deadline_seconds": 60,
+      "native_no_prompt_setting": "GH_PROMPT_DISABLED=1; GIT_TERMINAL_PROMPT=0; process-only original gh credential helper"
+    },
+    "bounded_delivery_closeout": {
+      "observed_at_utc": "2026-10-07T01:19:54.084Z",
+      "delivered_source_HEAD": "3f299a58d33ff14769b29a5202cf08dd38f23acd",
+      "canonical_fast_forward_clean_andfull_affected_byte_mode_equality_verified": true,
+      "original_signature_full_remote_tree_andtwo_complete_blobs_read_back": true,
+      "original_full_goal_pending_requirements_unchanged": true,
+      "exact_prior_andforeign_fixture_roots_absent": true,
+      "new_disposable_artifacts_created": false,
+      "native_tools_services_andforeign_agent_work_not_mutated": true,
+      "source_library_ID_choices_andrules_preserved": true,
+      "macOS_lock_still_Yes": true,
+      "Qwen_selected_authentication_still_null_metadata_only": true,
+      "MEMORY_incident_already_delivered_andacknowledged_impacts_unproved": true,
+      "owner_report_not_acceptance": "Fleet reports Graphify upgraded; its final receipt is still pending. ETHOS reports a bounded installed-successor exit in progress, not delivered.",
+      "next_action": "Retain this completed installation/custody/source-investigation batch closed. Resume only affected supported consumer prerequisites and owner-delivered evidence; no index/model rerun, process signal, new manager or scheduler.",
+      "whole_goal_complete": false
     }
   }
 }
