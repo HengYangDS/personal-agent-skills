@@ -19,7 +19,7 @@ For native task setup and the closed actual-home domain trial, read the [native 
 
 ## Check operational Markdown
 
-Run `deno task fmt`, `deno task check` and `deno task test` from this repository. The native [Deno tasks and exact formatting scope](deno.jsonc) use one installed formatter for both fixing and checking, with preserved prose wrapping. There is no second spacing writer or linter. The [focused regression](tests/markdown-spacing_test.ts) exercises the declared tasks, complete output equality, real-file refusal and the fixed point, including tight-list headings and independent blockquotes. Use the formatter's native ignore controls for byte-exact embedded examples.
+Run `deno task fmt`, `deno task check` and `deno task test` from this repository. The native [Deno tasks and exact formatting scope](deno.jsonc) explicitly select this repository's configuration for both fixing and checking; an input's directory must not select another policy. They use one installed formatter with preserved prose wrapping, not a second spacing writer or linter. The [focused regression](tests/markdown-spacing_test.ts) exercises the declared tasks, complete output equality, real-file refusal and the fixed point, including a conflicting nested configuration, tight-list headings and independent blockquotes. Use the formatter's native ignore controls for byte-exact embedded examples.
 
 The shared HOME `Language and spacing` clause owns the convention; this checkout does not duplicate it. Publisher packages, shared references, captured originals and generated evidence remain outside both commands so their complete bytes are preserved. Other repositories retain their own native format/check owners.
 

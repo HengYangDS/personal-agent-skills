@@ -132,13 +132,13 @@ Deno.test("independent blockquotes pass the declared check after formatting", as
   );
 });
 
-Deno.test("real-file check refuses missing and repeated spacing until the declared formatter fixes it", async () => {
+Deno.test("real-file fix and check stay bound to repository policy across a conflicting nested config", async () => {
   const createdParents: string[] = [];
   let directory: string | undefined;
   const input =
-    "# Title\nText.\n\n\nNext paragraph.\n\n- Parent\n  ## Heading\n  Text.\n- Next\n\n> First quotation.\n\n> Second quotation.\n";
+    "# Title\nThis complete paragraph deliberately retains its existing long line under the owning repository formatter.\n\n\nNext paragraph.\n\n- Parent\n  ## Heading\n  Text.\n- Next\n\n> First quotation.\n\n> Second quotation.\n";
   const expected =
-    "# Title\n\nText.\n\nNext paragraph.\n\n- Parent\n  ## Heading\n  Text.\n- Next\n\n> First quotation.\n\n> Second quotation.\n";
+    "# Title\n\nThis complete paragraph deliberately retains its existing long line under the owning repository formatter.\n\nNext paragraph.\n\n- Parent\n  ## Heading\n  Text.\n- Next\n\n> First quotation.\n\n> Second quotation.\n";
   try {
     for (const parent of ["build", "build/runtime", "build/runtime/work"]) {
       try {
@@ -159,6 +159,13 @@ Deno.test("real-file check refuses missing and repeated spacing until the declar
       prefix: "markdown-spacing-test-",
     });
     const path = `${directory}/example.md`;
+    await Deno.writeTextFile(
+      `${directory}/deno.jsonc`,
+      '{ "fmt": { "lineWidth": 24, "proseWrap": "always" } }\n',
+    );
+    await Deno.writeTextFile(path, expected);
+    requireSuccess(await nativeTask("check", [path]));
+    equal(await Deno.readTextFile(path), expected);
     await Deno.writeTextFile(path, input);
     const refused = await nativeTask("check", [path]);
     if (refused.success) {

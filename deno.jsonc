@@ -1,7 +1,7 @@
 {
   "tasks": {
-    "fmt": "deno fmt --no-editorconfig",
-    "check": "deno fmt --check --no-editorconfig",
+    "fmt": "deno fmt --config ./deno.jsonc --no-editorconfig",
+    "check": "deno fmt --check --config ./deno.jsonc --no-editorconfig",
     "test": "deno test --allow-run=deno --allow-read=build --allow-write=build tests/markdown-spacing_test.ts"
   },
   "fmt": {
