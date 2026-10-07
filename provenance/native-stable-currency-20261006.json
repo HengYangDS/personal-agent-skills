@@ -113927,5 +113927,324 @@
       "Orca original status shows app.running=false; its new computer route is not operationally accepted."
     ],
     "whole_goal_complete": false
+  },
+  "native_20261007_Cursor_original_cli_install_andrecovery": {
+    "observed_at_utc": "2026-10-07T10:32:44.139961+00:00",
+    "subject": "Official Homebrew Cursor CLI installation and complete exact recovery",
+    "owner": "homebrew/cask cursor-cli; original shipped cursor-agent",
+    "installed_version": "2026.10.01-e373342",
+    "executable": "/opt/homebrew/bin/cursor-agent",
+    "source_url": "https://downloads.cursor.com/lab/2026.10.01-e373342/darwin/arm64/agent-cli-package.tar.gz",
+    "archive_sha256": "629e51de43a0b7fb3b86f5ebc7e579f7df7df941b39f29e82945cde750145afc",
+    "evidence_root": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z",
+    "complete_public_records": [
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/advisory-disposition.json",
+        "bytes": 690,
+        "mode": 420,
+        "sha256": "ce22678170c53ed6a70c5ed723c88211d04688ff67ca6a2e218b7835ef2f2014"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/advisory-summary.json",
+        "bytes": 4042,
+        "mode": 420,
+        "sha256": "77469bb7186e19ed37d1239fa0d0564dfcf1c836fba7711581df2a4e4afdaa1e"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/after-metadata.json",
+        "bytes": 740649,
+        "mode": 420,
+        "sha256": "0c0992b0f5c1e7dd089d4bc62159b26af35079c6f2eee7fd61ae82e23e7e37fc"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/after-native-read-metadata.json",
+        "bytes": 740847,
+        "mode": 420,
+        "sha256": "86549e5f86106628656e24769bb85764d80a3a618e08d10be38cccb931633160"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/before-metadata.json",
+        "bytes": 740649,
+        "mode": 420,
+        "sha256": "0c0992b0f5c1e7dd089d4bc62159b26af35079c6f2eee7fd61ae82e23e7e37fc"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/before-recovery-metadata.json",
+        "bytes": 740847,
+        "mode": 420,
+        "sha256": "86549e5f86106628656e24769bb85764d80a3a618e08d10be38cccb931633160"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/caller-failure.json",
+        "bytes": 272,
+        "mode": 420,
+        "sha256": "025193884ccb5fabfe30b32ad003d051a6801bf2491604d5c85376856ed8a5f6"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/cask.json",
+        "bytes": 1924,
+        "mode": 420,
+        "sha256": "a79520bf23c7a4872c3faec9a39479d1c266bf62885141fa5eba01bb302b6424"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/complete-native-help.tty.txt",
+        "bytes": 4813,
+        "mode": 420,
+        "sha256": "7509c75753f097d9d3e0bcc18a7d2c60ee29fdb2e5b485760b251a0ab4cdecca"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/complete-payload-parity.json",
+        "bytes": 96188,
+        "mode": 420,
+        "sha256": "3af027d98917170b2e04117db52b47ecf2a0069a40c18af49c7dd53c3114c487"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/download-artifact-v4-package.json",
+        "bytes": 1452,
+        "mode": 420,
+        "sha256": "5ec236063278fc9eaa3b2e69a79c2e4fd246c05cac819e816a8e2048762700b8"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/dry-run.txt",
+        "bytes": 37,
+        "mode": 420,
+        "sha256": "cc74ba5659ea7a1263dcbea6d59e66eb662443d0c4645e3c90858477efc984e4"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/grype-version.stderr.txt",
+        "bytes": 0,
+        "mode": 420,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/grype-version.stdout.json",
+        "bytes": 278,
+        "mode": 420,
+        "sha256": "d44c33b3e4886cfde5b5365bf3183b8ff52164b1ca4bb81cd8067f047c704b73"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/help.stderr.txt",
+        "bytes": 0,
+        "mode": 420,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/help.stdout.txt",
+        "bytes": 512,
+        "mode": 420,
+        "sha256": "71de783d0d2a400f96e3b749ada7ef298d19d4c1ae0750fc680bf4d013545acb"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/install-result.json",
+        "bytes": 79,
+        "mode": 420,
+        "sha256": "114cd3e40c428094d4db685b404d3a5dbbe54f07801ceaadc5a62c3e8bd4eb4e"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/install.stderr.txt",
+        "bytes": 83,
+        "mode": 420,
+        "sha256": "62f1b12a1ee46bae4fbaa2cbb14b83a4435852b3e06f3eb3a2af87a36f6b076e"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/install.stdout.txt",
+        "bytes": 146,
+        "mode": 420,
+        "sha256": "7adf9e4a7d53b53295e4eda7acafcc1896a41731fce785f9ed12a9f78d3374f4"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/mcp-help.stderr.txt",
+        "bytes": 0,
+        "mode": 420,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/mcp-help.stdout.txt",
+        "bytes": 512,
+        "mode": 420,
+        "sha256": "942f9a491592c497069171688ac5a23c5170bb91abd69f67fd7dde023419dfea"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/mcp-list-tools-help.stderr.txt",
+        "bytes": 0,
+        "mode": 420,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/mcp-list-tools-help.stdout.txt",
+        "bytes": 166,
+        "mode": 420,
+        "sha256": "a119f6f749c67772cb7c9ef3292d465049fa9e81435aafc95a340bd424430eac"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/native-auth-metadata.json",
+        "bytes": 536,
+        "mode": 420,
+        "sha256": "21a09cf61c6f8f5bf71004f46c2b53b7ee9f0007da72bb2acfc1161d8f67649b"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/native-status-invocation.json",
+        "bytes": 259,
+        "mode": 420,
+        "sha256": "14bed4f5dfb614e8dc1905f2dc178fe80bb3a0284c473f2aafc54dfaebe288ec"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/native-status.stderr.txt",
+        "bytes": 0,
+        "mode": 420,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/native-status.stdout.json",
+        "bytes": 147,
+        "mode": 420,
+        "sha256": "16aecbdf0a93b213e9db1f570e60981ed2fe128ded3bc00602e4d13368971415"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/official-installer-read-only.sh",
+        "bytes": 5668,
+        "mode": 420,
+        "sha256": "dd6677f33cb7efa34809557b1c6df3a11e389b76ce4e56ce5751db13dd7260e6"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/preflight.json",
+        "bytes": 827,
+        "mode": 420,
+        "sha256": "527a3c9100650111ded589334e5fb2a04ca7c066f3d73745b9d9fb5614655ea7"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/recovery-acceptance.json",
+        "bytes": 850,
+        "mode": 420,
+        "sha256": "117f7bb1a06c1e3e390769edef6af2ab8d4c5f818169b44be29d921a7d4f2f1c"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/restoration.stderr.txt",
+        "bytes": 83,
+        "mode": 420,
+        "sha256": "62f1b12a1ee46bae4fbaa2cbb14b83a4435852b3e06f3eb3a2af87a36f6b076e"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/restoration.stdout.txt",
+        "bytes": 146,
+        "mode": 420,
+        "sha256": "7adf9e4a7d53b53295e4eda7acafcc1896a41731fce785f9ed12a9f78d3374f4"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/rollback-preview.json",
+        "bytes": 996,
+        "mode": 420,
+        "sha256": "fb497cb86864e3abb668ffbd50bf82d92474eca0137939fded40645209f1ed7c"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/rollback.stderr.txt",
+        "bytes": 0,
+        "mode": 420,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/rollback.stdout.txt",
+        "bytes": 155,
+        "mode": 420,
+        "sha256": "00a71ec00f31ab19b8e90bd0c9a90431c4a6debf814e001c0c7cd3cd90ca4fa6"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/scan-invocation.json",
+        "bytes": 296,
+        "mode": 420,
+        "sha256": "3332b61802ed3a131368a7d627fd4b58817d97264a0c2567b275b2346e369f47"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/scan.stderr.txt",
+        "bytes": 145,
+        "mode": 420,
+        "sha256": "8a9bd4734ade0890c4003c16adc5450932a35a8b059e3421af32de93c07a806f"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/scan.stdout.json",
+        "bytes": 8038,
+        "mode": 420,
+        "sha256": "3bfd8fd7e1bb4b384915117fd49770a1efd3f2fe82ec36e7baa2a8435090ec6a"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/source-write-preview.json",
+        "bytes": 826,
+        "mode": 420,
+        "sha256": "1fe2bb10f1c7dc464096dfbcea6ddfd0d5487497e4a595d37c634123fdb399a8"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/syft-version.stderr.txt",
+        "bytes": 0,
+        "mode": 420,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/syft-version.stdout.json",
+        "bytes": 253,
+        "mode": 420,
+        "sha256": "b7a7072a5e01d534e240777c79b9189a6a2b9f3b4b2ce2468ca4f30d93e5afbb"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/version.stderr.txt",
+        "bytes": 0,
+        "mode": 420,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cursor-cli-native-20261007T1015Z/version.stdout.txt",
+        "bytes": 19,
+        "mode": 420,
+        "sha256": "59af10e3e2483f58e970517d139e48c0484a78405767fb44578594ff0a03115a"
+      }
+    ],
+    "acceptance": {
+      "original_install_dry_run": true,
+      "complete_regular_payload_objects": 447,
+      "complete_regular_payload_bytes": 619056524,
+      "original_payload_and_mode_parity": true,
+      "native_appledouble_metadata_paired_members": 2,
+      "native_version": true,
+      "complete_original_help_read": true,
+      "exact_original_uninstall_absence": true,
+      "same_version_complete_restoration": true,
+      "preexisting_native_store_and_launcher_metadata_equal": true,
+      "native_startup_state_preserved": "The original CLI created agent-cli-state.json; no account/model selection was added and no native state was deleted.",
+      "native_status": {
+        "status": "unauthenticated",
+        "isAuthenticated": false,
+        "hasAccessToken": false,
+        "hasRefreshToken": false,
+        "message": "Not logged in"
+      },
+      "credential_values_read_by_agent": false,
+      "credential_copies": false,
+      "model_calls": 0,
+      "mcp_or_manager_mutations": 0,
+      "app_launches_or_foreground_actions": 0
+    },
+    "security": {
+      "finding": "GHSA-cxww-7g56-2vh6",
+      "scanner_reference": "Vendored tree-sitter .github/workflows/build.yml references actions/download-artifact@v4",
+      "exact_public_tag_package_version": "4.3.0",
+      "fix_version": "4.1.3",
+      "current_tag_not_in_affected_range": true,
+      "source_url": "https://raw.githubusercontent.com/actions/download-artifact/v4/package.json",
+      "host_install_does_not_execute_vendored_CI": true,
+      "initial_scan_was_after_initial_install": true,
+      "no_vulnerable_runtime_claim": "The scan identifies a major-only CI reference, not an installed action implementation. Its currently resolved official v4 version is patched. No blanket all-dependency security claim."
+    },
+    "remaining": "Actual Cursor MCP complete-result and same-connection lifecycle require a supported authenticated native consumer. No CLI login or IDE-session authorization is inferred from installation.",
+    "next_action": {
+      "owner": "Original Cursor consumer plus this existing Skills/MCP task",
+      "action": "Use an already authenticated supported original consumer or the user-supported native login; preserve model/credentials/approval and then qualify only the open complete-result/same-session boundary. No copied keys or automatic login.",
+      "review_date": "2026-10-08 Asia/Shanghai at next safe active checkpoint; no scheduler"
+    },
+    "housekeeping": {
+      "runtime_scratch_created": false,
+      "owned_install_recovery_processes_terminal": true,
+      "native_stores_retained": true,
+      "official_homebrew_cache_retained": "Current exact reinstall recovery; remains under its native Homebrew owner."
+    },
+    "goal_complete": false
   }
 }
