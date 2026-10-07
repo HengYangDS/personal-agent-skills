@@ -110802,5 +110802,2500 @@
         "decision": "Accept full original scanner result with exactly one independently proved public identifier false positive, not a real secret; retain original fully redacted report and exact scope. No unqualified scanner-green claim."
       }
     }
+  },
+  "native_20261007_Watchman_family_original_stable_acceptance": {
+    "observed_at_utc": "2026-10-07T08:37:36.007519+00:00",
+    "subject": "Original Homebrew seven-package stable upgrade2026.09.28.00 to2026.10.05.00",
+    "prior_signed_source_HEAD": "7e972202579bbc686608990189c28526aec9ed7b",
+    "sole_progress_owner": "provenance/agents-installed-2026-09-30.md",
+    "original_full_install_acceptance": {
+      "observed_at_utc": "2026-10-07T08:32:23.935611+00:00",
+      "subject": "Seven stable upgrades and one temporary native test prerequisite",
+      "full_rows": [
+        {
+          "name": "watchman",
+          "installed_root": "/opt/homebrew/Cellar/watchman/2026.10.05.00",
+          "full_installed_objects_including_root": 34,
+          "full_supplier_payload_objects_including_root": 33,
+          "complete_bytes_andnative_transform_controls_equal": true,
+          "complete_metadata_andliteral_links_equal": true,
+          "only_added_object": "Original Homebrew INSTALL_RECEIPT.json",
+          "native_opt_version": "/opt/homebrew/Cellar/watchman/2026.10.05.00",
+          "original_native_receipt_exact_stable_version": "2026.10.05.00"
+        },
+        {
+          "name": "edencommon",
+          "installed_root": "/opt/homebrew/Cellar/edencommon/2026.10.05.00",
+          "full_installed_objects_including_root": 96,
+          "full_supplier_payload_objects_including_root": 95,
+          "complete_bytes_andnative_transform_controls_equal": true,
+          "complete_metadata_andliteral_links_equal": true,
+          "only_added_object": "Original Homebrew INSTALL_RECEIPT.json",
+          "native_opt_version": "/opt/homebrew/Cellar/edencommon/2026.10.05.00",
+          "original_native_receipt_exact_stable_version": "2026.10.05.00"
+        },
+        {
+          "name": "fb303",
+          "installed_root": "/opt/homebrew/Cellar/fb303/2026.10.05.00",
+          "full_installed_objects_including_root": 69,
+          "full_supplier_payload_objects_including_root": 68,
+          "complete_bytes_andnative_transform_controls_equal": true,
+          "complete_metadata_andliteral_links_equal": true,
+          "only_added_object": "Original Homebrew INSTALL_RECEIPT.json",
+          "native_opt_version": "/opt/homebrew/Cellar/fb303/2026.10.05.00",
+          "original_native_receipt_exact_stable_version": "2026.10.05.00"
+        },
+        {
+          "name": "fbthrift",
+          "installed_root": "/opt/homebrew/Cellar/fbthrift/2026.10.05.00",
+          "full_installed_objects_including_root": 1684,
+          "full_supplier_payload_objects_including_root": 1683,
+          "complete_bytes_andnative_transform_controls_equal": true,
+          "complete_metadata_andliteral_links_equal": true,
+          "only_added_object": "Original Homebrew INSTALL_RECEIPT.json",
+          "native_opt_version": "/opt/homebrew/Cellar/fbthrift/2026.10.05.00",
+          "original_native_receipt_exact_stable_version": "2026.10.05.00"
+        },
+        {
+          "name": "fizz",
+          "installed_root": "/opt/homebrew/Cellar/fizz/2026.10.05.00",
+          "full_installed_objects_including_root": 279,
+          "full_supplier_payload_objects_including_root": 278,
+          "complete_bytes_andnative_transform_controls_equal": true,
+          "complete_metadata_andliteral_links_equal": true,
+          "only_added_object": "Original Homebrew INSTALL_RECEIPT.json",
+          "native_opt_version": "/opt/homebrew/Cellar/fizz/2026.10.05.00",
+          "original_native_receipt_exact_stable_version": "2026.10.05.00"
+        },
+        {
+          "name": "folly",
+          "installed_root": "/opt/homebrew/Cellar/folly/2026.10.05.00",
+          "full_installed_objects_including_root": 1157,
+          "full_supplier_payload_objects_including_root": 1156,
+          "complete_bytes_andnative_transform_controls_equal": true,
+          "complete_metadata_andliteral_links_equal": true,
+          "only_added_object": "Original Homebrew INSTALL_RECEIPT.json",
+          "native_opt_version": "/opt/homebrew/Cellar/folly/2026.10.05.00",
+          "original_native_receipt_exact_stable_version": "2026.10.05.00"
+        },
+        {
+          "name": "wangle",
+          "installed_root": "/opt/homebrew/Cellar/wangle/2026.10.05.00",
+          "full_installed_objects_including_root": 130,
+          "full_supplier_payload_objects_including_root": 129,
+          "complete_bytes_andnative_transform_controls_equal": true,
+          "complete_metadata_andliteral_links_equal": true,
+          "only_added_object": "Original Homebrew INSTALL_RECEIPT.json",
+          "native_opt_version": "/opt/homebrew/Cellar/wangle/2026.10.05.00",
+          "original_native_receipt_exact_stable_version": "2026.10.05.00"
+        },
+        {
+          "name": "mvfst",
+          "installed_root": "/opt/homebrew/Cellar/mvfst/2026.10.05.00",
+          "full_installed_objects_including_root": 294,
+          "full_supplier_payload_objects_including_root": 293,
+          "complete_bytes_andnative_transform_controls_equal": true,
+          "complete_metadata_andliteral_links_equal": true,
+          "only_added_object": "Original Homebrew INSTALL_RECEIPT.json",
+          "native_opt_version": "/opt/homebrew/Cellar/mvfst/2026.10.05.00",
+          "original_native_receipt_exact_stable_version": "2026.10.05.00"
+        }
+      ],
+      "native_transform_counts": {
+        "text": 11,
+        "MachO": 42,
+        "SBOM": 8
+      },
+      "full_native_linkage_passed": true,
+      "all_complete_installed_original_acceptance": true,
+      "does_not_prove_user_session_runtime_use": true
+    },
+    "seven_original_Formula_tests": {
+      "observed_at_utc": "2026-10-07T08:31:57.824551+00:00",
+      "results": [
+        {
+          "name": "watchman",
+          "returncode": 0,
+          "seconds": 13.865932292013895,
+          "ref": "watchman.original-complete-Formula-test.operation.json"
+        },
+        {
+          "name": "edencommon",
+          "returncode": 0,
+          "seconds": 3.614618292020168,
+          "ref": "edencommon.original-complete-Formula-test.operation.json"
+        },
+        {
+          "name": "fb303",
+          "returncode": 0,
+          "seconds": 12.390117167000426,
+          "ref": "fb303.original-complete-Formula-test.operation.json"
+        },
+        {
+          "name": "fbthrift",
+          "returncode": 0,
+          "seconds": 4.635406707995571,
+          "ref": "fbthrift.original-complete-Formula-test.operation.json"
+        },
+        {
+          "name": "fizz",
+          "returncode": 0,
+          "seconds": 6.4551881669904105,
+          "ref": "fizz.original-complete-Formula-test.operation.json"
+        },
+        {
+          "name": "folly",
+          "returncode": 0,
+          "seconds": 2.7001608750142623,
+          "ref": "folly.original-complete-Formula-test.operation.json"
+        },
+        {
+          "name": "wangle",
+          "returncode": 0,
+          "seconds": 100.00413729200955,
+          "ref": "wangle.original-complete-Formula-test.operation.json"
+        }
+      ],
+      "all_seven_original_tests_passed": true,
+      "posttest_owned_orEcho_processes": [],
+      "native_child_cleanup_verified": true,
+      "whole_elapsed_seconds": 143.82477512501646
+    },
+    "native_old_keg_cache_andtemporary_prerequisite_retirement": {
+      "observed_at_utc": "2026-10-07T08:33:33.837718+00:00",
+      "exact_21_native_preview_targets_absent": [
+        {
+          "path": "/opt/homebrew/Cellar/watchman/2026.09.28.00",
+          "present": true,
+          "is_symlink": false
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/watchman--2026.09.28.00",
+          "present": true,
+          "is_symlink": true,
+          "literal_target": "downloads/5d3b9c89d32c9c32ac94b5821fea4194383044d684abe7e33c3858a143f761dc--watchman--2026.09.28.00.arm64_golden_gate.bottle.tar.gz",
+          "resolved": "/Users/yheng/Library/Caches/Homebrew/downloads/5d3b9c89d32c9c32ac94b5821fea4194383044d684abe7e33c3858a143f761dc--watchman--2026.09.28.00.arm64_golden_gate.bottle.tar.gz"
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/watchman_bottle_manifest--2026.09.28.00",
+          "present": true,
+          "is_symlink": true,
+          "literal_target": "downloads/d3b86438264913191380c4b883a3c720c55ca103578c136003e3b38f003c1c21--watchman-2026.09.28.00.bottle_manifest.json",
+          "resolved": "/Users/yheng/Library/Caches/Homebrew/downloads/d3b86438264913191380c4b883a3c720c55ca103578c136003e3b38f003c1c21--watchman-2026.09.28.00.bottle_manifest.json"
+        },
+        {
+          "path": "/opt/homebrew/Cellar/edencommon/2026.09.28.00",
+          "present": true,
+          "is_symlink": false
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/edencommon--2026.09.28.00",
+          "present": true,
+          "is_symlink": true,
+          "literal_target": "downloads/64822a18c2644c38ad382cf4858f551932efc6e67c9356d970105d49f9b23fd0--edencommon--2026.09.28.00.arm64_golden_gate.bottle.tar.gz",
+          "resolved": "/Users/yheng/Library/Caches/Homebrew/downloads/64822a18c2644c38ad382cf4858f551932efc6e67c9356d970105d49f9b23fd0--edencommon--2026.09.28.00.arm64_golden_gate.bottle.tar.gz"
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/edencommon_bottle_manifest--2026.09.28.00",
+          "present": true,
+          "is_symlink": true,
+          "literal_target": "downloads/e3aa9d940fe9e92a997b4b5d622f1764c4d5d1dabdb44e62d659ba244bb34988--edencommon-2026.09.28.00.bottle_manifest.json",
+          "resolved": "/Users/yheng/Library/Caches/Homebrew/downloads/e3aa9d940fe9e92a997b4b5d622f1764c4d5d1dabdb44e62d659ba244bb34988--edencommon-2026.09.28.00.bottle_manifest.json"
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fb303/2026.09.28.00",
+          "present": true,
+          "is_symlink": false
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/fb303--2026.09.28.00",
+          "present": true,
+          "is_symlink": true,
+          "literal_target": "downloads/117d368fbffd00bc37626d6cbb4944332508d76e4c482b9bc086c3e722d0a25b--fb303--2026.09.28.00.arm64_golden_gate.bottle.tar.gz",
+          "resolved": "/Users/yheng/Library/Caches/Homebrew/downloads/117d368fbffd00bc37626d6cbb4944332508d76e4c482b9bc086c3e722d0a25b--fb303--2026.09.28.00.arm64_golden_gate.bottle.tar.gz"
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/fb303_bottle_manifest--2026.09.28.00",
+          "present": true,
+          "is_symlink": true,
+          "literal_target": "downloads/c07ff278aedfce88ba61e7ba2a0f69028c44af394b2bfd064136a0989790fb82--fb303-2026.09.28.00.bottle_manifest.json",
+          "resolved": "/Users/yheng/Library/Caches/Homebrew/downloads/c07ff278aedfce88ba61e7ba2a0f69028c44af394b2bfd064136a0989790fb82--fb303-2026.09.28.00.bottle_manifest.json"
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fbthrift/2026.09.28.00",
+          "present": true,
+          "is_symlink": false
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/fbthrift--2026.09.28.00",
+          "present": true,
+          "is_symlink": true,
+          "literal_target": "downloads/7d089882106d051733f607fd6c842811de19887cac80d4906e2f974bc6889d23--fbthrift--2026.09.28.00.arm64_golden_gate.bottle.tar.gz",
+          "resolved": "/Users/yheng/Library/Caches/Homebrew/downloads/7d089882106d051733f607fd6c842811de19887cac80d4906e2f974bc6889d23--fbthrift--2026.09.28.00.arm64_golden_gate.bottle.tar.gz"
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/fbthrift_bottle_manifest--2026.09.28.00",
+          "present": true,
+          "is_symlink": true,
+          "literal_target": "downloads/c6bc3e74684077b614308056a01d88164b4fd68bafe1f773ce8036a1db19359e--fbthrift-2026.09.28.00.bottle_manifest.json",
+          "resolved": "/Users/yheng/Library/Caches/Homebrew/downloads/c6bc3e74684077b614308056a01d88164b4fd68bafe1f773ce8036a1db19359e--fbthrift-2026.09.28.00.bottle_manifest.json"
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fizz/2026.09.28.00",
+          "present": true,
+          "is_symlink": false
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/fizz--2026.09.28.00",
+          "present": true,
+          "is_symlink": true,
+          "literal_target": "downloads/8f19df0be5d06df8d2cec861e5b9d41092e18e62ba5d17c698bd28bf2a6d3ef5--fizz--2026.09.28.00.arm64_golden_gate.bottle.tar.gz",
+          "resolved": "/Users/yheng/Library/Caches/Homebrew/downloads/8f19df0be5d06df8d2cec861e5b9d41092e18e62ba5d17c698bd28bf2a6d3ef5--fizz--2026.09.28.00.arm64_golden_gate.bottle.tar.gz"
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/fizz_bottle_manifest--2026.09.28.00",
+          "present": true,
+          "is_symlink": true,
+          "literal_target": "downloads/eb1085909cb6337b418fcac33aaf60bfc5408890cadcc7b2607dab92f483798f--fizz-2026.09.28.00.bottle_manifest.json",
+          "resolved": "/Users/yheng/Library/Caches/Homebrew/downloads/eb1085909cb6337b418fcac33aaf60bfc5408890cadcc7b2607dab92f483798f--fizz-2026.09.28.00.bottle_manifest.json"
+        },
+        {
+          "path": "/opt/homebrew/Cellar/folly/2026.09.28.00",
+          "present": true,
+          "is_symlink": false
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/folly--2026.09.28.00",
+          "present": true,
+          "is_symlink": true,
+          "literal_target": "downloads/266b664c1009581a1596b074c50fc5a4ea61eac3b74ad9a503f1c4f9a0c1682f--folly--2026.09.28.00.arm64_golden_gate.bottle.tar.gz",
+          "resolved": "/Users/yheng/Library/Caches/Homebrew/downloads/266b664c1009581a1596b074c50fc5a4ea61eac3b74ad9a503f1c4f9a0c1682f--folly--2026.09.28.00.arm64_golden_gate.bottle.tar.gz"
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/folly_bottle_manifest--2026.09.28.00",
+          "present": true,
+          "is_symlink": true,
+          "literal_target": "downloads/eec1aa0a8f79801a56f861ce08713abf23bf15511af587be8ce2340721b670fb--folly-2026.09.28.00.bottle_manifest.json",
+          "resolved": "/Users/yheng/Library/Caches/Homebrew/downloads/eec1aa0a8f79801a56f861ce08713abf23bf15511af587be8ce2340721b670fb--folly-2026.09.28.00.bottle_manifest.json"
+        },
+        {
+          "path": "/opt/homebrew/Cellar/wangle/2026.09.28.00",
+          "present": true,
+          "is_symlink": false
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/wangle--2026.09.28.00",
+          "present": true,
+          "is_symlink": true,
+          "literal_target": "downloads/bc7fddfdbc77293a0cb3ec8646d5a168a67717b4f5ee1edacf63c88973aad80b--wangle--2026.09.28.00.arm64_golden_gate.bottle.tar.gz",
+          "resolved": "/Users/yheng/Library/Caches/Homebrew/downloads/bc7fddfdbc77293a0cb3ec8646d5a168a67717b4f5ee1edacf63c88973aad80b--wangle--2026.09.28.00.arm64_golden_gate.bottle.tar.gz"
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/wangle_bottle_manifest--2026.09.28.00",
+          "present": true,
+          "is_symlink": true,
+          "literal_target": "downloads/34f435e77e4f928778a320c522bc559b2fa9a67701cea14b085c715c22cf5792--wangle-2026.09.28.00.bottle_manifest.json",
+          "resolved": "/Users/yheng/Library/Caches/Homebrew/downloads/34f435e77e4f928778a320c522bc559b2fa9a67701cea14b085c715c22cf5792--wangle-2026.09.28.00.bottle_manifest.json"
+        }
+      ],
+      "temporary_mvfstrack_andopt_absent": true,
+      "whole_installed_inventory_differences": {
+        "watchman": {
+          "before": [
+            "2026.09.28.00"
+          ],
+          "after": [
+            "2026.10.05.00"
+          ]
+        },
+        "folly": {
+          "before": [
+            "2026.09.28.00"
+          ],
+          "after": [
+            "2026.10.05.00"
+          ]
+        },
+        "edencommon": {
+          "before": [
+            "2026.09.28.00"
+          ],
+          "after": [
+            "2026.10.05.00"
+          ]
+        },
+        "fbthrift": {
+          "before": [
+            "2026.09.28.00"
+          ],
+          "after": [
+            "2026.10.05.00"
+          ]
+        },
+        "fb303": {
+          "before": [
+            "2026.09.28.00"
+          ],
+          "after": [
+            "2026.10.05.00"
+          ]
+        },
+        "wangle": {
+          "before": [
+            "2026.09.28.00"
+          ],
+          "after": [
+            "2026.10.05.00"
+          ]
+        },
+        "fizz": {
+          "before": [
+            "2026.09.28.00"
+          ],
+          "after": [
+            "2026.10.05.00"
+          ]
+        }
+      },
+      "all_other_host_installed_version_bindings_unchanged": true,
+      "Python312_unchanged": [
+        "3.12.15"
+      ],
+      "native_original_owner_only": true
+    },
+    "complete_original_recovery": {
+      "archive": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-stable-supply-20261006T1205Z/native-watchman-family20260928-20261007T0816Z.predecessor.tar.gz",
+      "bytes": 24549452,
+      "sha256": "b5479d90d7ad89e40e157ff3fc19b0fd6387353deb8a8c642a786c5f055c0110",
+      "mode": "0o600",
+      "complete_restore": [
+        {
+          "package": "watchman",
+          "restored_full_objects_including_root": 34,
+          "complete_bytes_modes_ownership_literal_links_equal": true,
+          "original_native_recursive_xattrs_equal": true
+        },
+        {
+          "package": "edencommon",
+          "restored_full_objects_including_root": 96,
+          "complete_bytes_modes_ownership_literal_links_equal": true,
+          "original_native_recursive_xattrs_equal": true
+        },
+        {
+          "package": "fb303",
+          "restored_full_objects_including_root": 69,
+          "complete_bytes_modes_ownership_literal_links_equal": true,
+          "original_native_recursive_xattrs_equal": true
+        },
+        {
+          "package": "fbthrift",
+          "restored_full_objects_including_root": 1673,
+          "complete_bytes_modes_ownership_literal_links_equal": true,
+          "original_native_recursive_xattrs_equal": true
+        },
+        {
+          "package": "fizz",
+          "restored_full_objects_including_root": 279,
+          "complete_bytes_modes_ownership_literal_links_equal": true,
+          "original_native_recursive_xattrs_equal": true
+        },
+        {
+          "package": "folly",
+          "restored_full_objects_including_root": 1156,
+          "complete_bytes_modes_ownership_literal_links_equal": true,
+          "original_native_recursive_xattrs_equal": true
+        },
+        {
+          "package": "wangle",
+          "restored_full_objects_including_root": 130,
+          "complete_bytes_modes_ownership_literal_links_equal": true,
+          "original_native_recursive_xattrs_equal": true
+        }
+      ],
+      "native_restored_version": "2026.09.28.00",
+      "consumer": "Current Watchman seven-family stable transition and its exact recovery",
+      "exit_condition": "Retain until consumer releases unfinished whole-workstation supply transition; date alone is not deletion authority",
+      "not_live_install_rollback": true
+    },
+    "complete_original_evidence_archive": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-stable-supply-20261006T1205Z/native-watchman-stable-maintenance-20261007T0816Z.evidence.tar.gz",
+      "bytes": 2745836,
+      "sha256": "fc68b2b80c87dd1cf3495e73edfa145a214083c89687c49a195cdcd5f396f667",
+      "complete_file_count": 247,
+      "complete_original_files": {
+        "evidence/fbthrift.original-advisories.operation.json": {
+          "bytes": 567,
+          "sha256": "02f38e6efaebe41b7bf80948c0c27e047596464c39a52ea58a7a28a7eda64505",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-complete-seven-family-recovery-archive.operation.json": {
+          "bytes": 732,
+          "sha256": "8991923319575fad27387eda4479ca4366469e1ec80fc703d3c6f70f2c01929b",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/old.original-Syft-complete-catalog.operation.json": {
+          "bytes": 46869,
+          "sha256": "c5fa309cdae2f0b9ce6e92caa30e3ee957f1772bd77009ac1e964a3d691647d4",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.official-complete-bottle-headers.json": {
+          "bytes": 9303,
+          "sha256": "60e3965960dfe223a19c959ac7678b6c59f7b7d04a5542e5f95fe6ea3630beb4",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/Manager-current-bound-rows.json": {
+          "bytes": 145529,
+          "sha256": "cc797fb38173c7bf0a9867159e32bc60de26daf11ba30408c44ad4d09e1fab41",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-final-old-holder-folly.operation.json": {
+          "bytes": 384,
+          "sha256": "53639b724fbf001497d294dad0a49addac4d6866f5d547d777ef03de19e0e9c6",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.full-old-manifest.json": {
+          "bytes": 19820,
+          "sha256": "0665f48d751e3cc502f9ccf9dce37b89892f4517cb3097f09214458b21236de3",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.complete-unpoured-candidate-manifest.json": {
+          "bytes": 380279,
+          "sha256": "e8fdaff889180172877d57ebeb037e33d0dac18756374a889342263031a778d5",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-seven-family-native-stable-upgrade.operation.json": {
+          "bytes": 3148,
+          "sha256": "a8f5ae4bc148fc454c7507fd9289cea7cd4b15af49b2ca11aaac63dabea1c242",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.official-complete-bottle-headers.json": {
+          "bytes": 18508,
+          "sha256": "36dfd5deffdcd83d0cb3dbf7b6a8d1ec79926a06410bf204396dbaf677365610",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.complete-unpoured-candidate-manifest.json": {
+          "bytes": 19704,
+          "sha256": "c82a16e6e157d8bc2b05bc3b51cb556b14f24413ac8bbdf06911d9be0b6cb268",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.original-advisories.full.json": {
+          "bytes": 2,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-final-old-holder-fbthrift.operation.json": {
+          "bytes": 387,
+          "sha256": "799ebfef15538fd29cc9bb8613907f9f2c3999890e558eaf5f22e772ed39639e",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.root-inclusive-old-recovery-manifest.json": {
+          "bytes": 246011,
+          "sha256": "6608c3093659d60f55b95f55bb1f5f811f7097d376c33ff8c6cdd795d068b02c",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.original-stable-week-compare.full.json": {
+          "bytes": 1231952,
+          "sha256": "2976d1a9119f634aec6d3948c98e6548c3f399829b467d74d4242189e82867ef",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/mvfst.complete-installed-manifest.json": {
+          "bytes": 60590,
+          "sha256": "f6f8f0ec194cda626e6e69d70fc8f90e68e276bf0a7b71105eb3ee810f2b65c0",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.complete-installed-manifest.json": {
+          "bytes": 13588,
+          "sha256": "dba400b2b4abecf763a7fa5253e98350389ffd4d18b01dfb32c77ffbf259aa83",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.original-native-default-unpack.operation.json": {
+          "bytes": 913,
+          "sha256": "dcd41e58b549d9bab6cc27c4260e42e5b66343fa71d34a23078376722fd51ea6",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-exact-seven-old-keg-cleanup-preview.operation.json": {
+          "bytes": 2349,
+          "sha256": "e0cf0c81f57cc4934c9cf97d3e9c850fb1410d69fde7ea00d2b7d7e510ba489e",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.complete-installed-manifest.json": {
+          "bytes": 26978,
+          "sha256": "787238f8dad4785c231cf77acd0ad2ae6ea734abb4567707f42e8eb28a9669db",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-exact-family-native-links.json": {
+          "bytes": 1391,
+          "sha256": "a7e4d6904bbd97041665a6319e03ff02b731ef9f6e77c54ebd89c1c0b3e25733",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-installed-family-consumers.operation.json": {
+          "bytes": 449,
+          "sha256": "ae90f799f9e5d9ea23cd33eff118de2bf6257b82e5af66273225c5e1722855a7",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.original-release.operation.json": {
+          "bytes": 723,
+          "sha256": "8c6d64202264938f0cc35e3a8affb0bb0d4876791da814296002baf1b6e335e4",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-full-family-info.operation.json": {
+          "bytes": 63221,
+          "sha256": "feb5549eff2d35533bddb69a1ce0514456db1fa5bc7ef98a034644aad3fc6538",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.original-formula.rb": {
+          "bytes": 3476,
+          "sha256": "e137d58ced2c3e48601a6a799f710eadf3634f9a11b4cb4ea8e69a39f7d5c197",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.official-complete-bottle-headers.json": {
+          "bytes": 27105,
+          "sha256": "ccb66dcaa6fa5d3c7248bb2e6cb240c6ce8f104ede26f9f8ca01628e93054f63",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-Formula-test-complete-outcomes.json": {
+          "bytes": 1412,
+          "sha256": "5431f2774823710a7c6773141f71030b1b9d65796ac41ef69da2d4ca4cf21d50",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.original-complete-Formula-test.operation.json": {
+          "bytes": 9794,
+          "sha256": "b0967d5214d0cb9ba17533981bfe0523a678949dc70f036ac62cad2c6e5b0b85",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-native-seven-old-keg-exact-retirement.operation.json": {
+          "bytes": 2310,
+          "sha256": "32742bfece8a7141c896add656ad8ae093cf2e445490f7c8df24b8ee4d460380",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/postcleanup-Manager-complete-rows.json": {
+          "bytes": 145529,
+          "sha256": "cc797fb38173c7bf0a9867159e32bc60de26daf11ba30408c44ad4d09e1fab41",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-original-watchman-process.operation.json": {
+          "bytes": 342,
+          "sha256": "12ff01b4f7511238c49937dd125be45136babd3d8b852ae0cb3336b8cfc04c73",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.original-stable-tag.operation.json": {
+          "bytes": 958,
+          "sha256": "203a582cbd7b6ebc0b417b4df47e0223b29b1de36dd8a1d003bc359c78c85e6c",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-old-holder-edencommon.operation.json": {
+          "bytes": 399,
+          "sha256": "e756c3103cdd16803f448bed9cc750826937cff82267586adacc4dbc61c0c1c7",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.original-stable-week-compare.operation.json": {
+          "bytes": 1189611,
+          "sha256": "d493b5b9732c0f49127f9bdc079617f562a3e480658a7a50a7744733b2f3abdc",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/native-exact-retirement-andwhole-inventory-acceptance.json": {
+          "bytes": 8783,
+          "sha256": "ddbdc5ebf6154ed08e09263ec6c516871b37c0157fc499b15ff8bc8241a881bb",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.original-formula.rb": {
+          "bytes": 3076,
+          "sha256": "8f39bae3084f494ca523af5bff3fbd06fd569b1a0e966cc986afe4beba361426",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/postcleanup-complete-preservation-acceptance.json": {
+          "bytes": 1804,
+          "sha256": "c31e3ffdfc6efd244a996f81b1cf1d28cfc11e9d2107be64c1dac55e7b40b177",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/exact-cutover-acceptance-decision.json": {
+          "bytes": 692,
+          "sha256": "4a510f7207c4b616572709dfd930a0f3d3bfaaf6fc1e9542dd4b5d577a2bc7a2",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.original-formula.rb": {
+          "bytes": 4510,
+          "sha256": "d844ec4ead2750d9e495af75704ea67616a82529039d6fb8dd40f004739554ee",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.original-exact-candidate-extract.operation.json": {
+          "bytes": 685,
+          "sha256": "2c8f12f2fb9936e2c90c26623ab9fcf2ec022007050ed49deb0fd9893bfa2d4b",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/pretest-native-process-identities.txt": {
+          "bytes": 104935,
+          "sha256": "2cb9deadbc3316735c5df9bea838d97fdd6cabd52e6b94ca4a0bb2dd2926efd7",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/postcleanup-original-Manager-skills.operation.json": {
+          "bytes": 110157,
+          "sha256": "6977f8e0ea7f6a510942de60b4cfcbd02dbedf8dd16bfb6aeb181ba7ffa47d97",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.original-exact-candidate-extract.operation.json": {
+          "bytes": 685,
+          "sha256": "1f1f6c50e1ae8a8912a3b9798d62ddb0b70304daede7e8d4975c5ec5db142634",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.original-release.operation.json": {
+          "bytes": 6904,
+          "sha256": "cb3b9d04204e988f399c3c5fa5d9a738cf37834344e5f8ab0335bf982004c313",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.original-release.operation.json": {
+          "bytes": 6974,
+          "sha256": "86c151a39eb3b8255e7102ad94b4fcba7fe5660d3f68b21c26588547fd250f3f",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.original-release.operation.json": {
+          "bytes": 2671,
+          "sha256": "590c8e36577b0b77c42e0fe1deaca79e4d64351fef436aa7e723d45df98251fc",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.complete-installed-manifest.json": {
+          "bytes": 56538,
+          "sha256": "c0e5a1b868da4633c22f11524719222b119e56c9f4280b0dfd982e5cc504e5f7",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.original-advisories.full.json": {
+          "bytes": 2,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/old.original-complete-Grype.full.json": {
+          "bytes": 9201,
+          "sha256": "1fc40d86e0617cb4d0fbbcb6e31e22484d042a927556cbb0cae237675e5da35c",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-final-old-holder-edencommon.operation.json": {
+          "bytes": 389,
+          "sha256": "4676921c136d9e9e6a367991cd0c85a5e4b7473f483c84d29fe6e99e3303ec5f",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.original-release.operation.json": {
+          "bytes": 757,
+          "sha256": "94c8fdd498a67c02ef6c177cf119659904a8d7976a691607cdbf7e3be9c02653",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/mvfst.original-stable-tag.operation.json": {
+          "bytes": 779,
+          "sha256": "07fe1f7952ff8d311dd298a1c39f3ad7d862329fd27ef4545486f2db0fc12553",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.original-advisories.full.json": {
+          "bytes": 2,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-original-old-holder-watchman.operation.json": {
+          "bytes": 386,
+          "sha256": "e5585e3712edde3e86bf30b4290a4508bff63706ddc13229fcd3c7c2f6c547b4",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-original-old-holder-fb303.operation.json": {
+          "bytes": 384,
+          "sha256": "0216cf8fca88b529ae354b97648b02a9aee4a0512ce81716b952bf1fd869c5d3",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-restored-watchman-version.operation.json": {
+          "bytes": 527,
+          "sha256": "2bd6843ff4fc13d8e32b8de9d1024a221e735b6080149d2a4a95f840b3ca345a",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.original-complete-Formula-test.operation.json": {
+          "bytes": 10326,
+          "sha256": "78ec88345e7f7b4969ea80a5c29a097ac475912d93157a6c5ad83a7c0e4ae58c",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-original-native-family-dryrun.operation.json": {
+          "bytes": 894,
+          "sha256": "b40704cf7cf83f7da3113c6e188c4f6afd60501d6f1b19fcce4c3768b66bc1dc",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.full-old-manifest.json": {
+          "bytes": 377897,
+          "sha256": "e0391738562812c8933e6b7f41990c1fb8cb75db0efcb786d4e1b5590c758188",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-original-Manager-repo.operation.json": {
+          "bytes": 936,
+          "sha256": "acd5a2f41a992e79d2444003ee15060e3612be62fec8b4a80313bd4c09c82992",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-original-host-version-inventory.operation.json": {
+          "bytes": 8086,
+          "sha256": "cbeefc2fa1877674550f458fa5413a5ac25da7ae0f0b1e219d4d58eb41498e47",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/candidate.original-Grype-Syft-exact-catalog.operation.json": {
+          "bytes": 7219,
+          "sha256": "e4bb34f9198f619f3bef14ac83e5a75674cf08bd38cd7d9449ebc625bec0303b",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-eight-installed-full-info.operation.json": {
+          "bytes": 108431,
+          "sha256": "e636512699d8a206b39a59f2ed754c15f13ab844fc958696390966a89614a23e",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.original-advisories.operation.json": {
+          "bytes": 563,
+          "sha256": "36721d39caf25fa595bf62e664533e0276a74c78de443613f809fe42e466293c",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.original-exact-candidate-extract.operation.json": {
+          "bytes": 687,
+          "sha256": "9368a1b36168b8ae4b47abde3b311d8860d9f23f561b1d7ea980c8d10b46a366",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/caller-native-macOS-xattr-correction.json": {
+          "bytes": 404,
+          "sha256": "e9b67af5025d06675a65bb3dd4a2d039ab6595cdebfc66bb514c59a2d446deb6",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-final-old-holder-fb303.operation.json": {
+          "bytes": 384,
+          "sha256": "8c319e0a89bfca793706f4e57f23a9c55a34ad90824de0d714405e191a13735b",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.original-formula.rb": {
+          "bytes": 2539,
+          "sha256": "41f4bd9574f95fc565c6461fcc4a5215e52ed00d37681978a536d678aa4f6424",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-eight-installed-full-info.json": {
+          "bytes": 97751,
+          "sha256": "bfd66d4ff0b470a61c4b7530bfea7e88410c7807f353135f120c94755be461e4",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-full-family-info.json": {
+          "bytes": 56845,
+          "sha256": "9da767245755580ed6fe5e491f11ded29f265a999e6438f40d8adeedb88b2eb9",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-Formula-test-process-contract.json": {
+          "bytes": 814,
+          "sha256": "30b106f9f6b0a6c57c2e8173b66425c4cb9abcdab4ee682d1a2931677700066b",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.complete-installed-manifest.json": {
+          "bytes": 19910,
+          "sha256": "d2f9aa61114ee1e93b7a1de4e212fc526556733874f4aefc7baacecd5a11e589",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.original-stable-week-compare.full.json": {
+          "bytes": 170774,
+          "sha256": "b5d25ba0885c1b5532552fbf0a58fafa68c5e37d8131d71b31026f5879cb0c24",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.complete-installed-manifest.json": {
+          "bytes": 6753,
+          "sha256": "6fe68457de3073feba017843308b352ec7f315cde53227354aeb51ac9f90beeb",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.complete-unpoured-candidate-manifest.json": {
+          "bytes": 56332,
+          "sha256": "ec3f0f2960b1ec3cb87dc6db6fda80f08f4739b11e7caa9a46bbb8f406ca8e5a",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-original-old-holder-wangle.operation.json": {
+          "bytes": 385,
+          "sha256": "40023588f0d51f1b01307c80df0445c5eb47b02a91e6ce609267ad2c731676ab",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/exact-family-task-preview.json": {
+          "bytes": 1759,
+          "sha256": "77a183f5f576c316f383b47b0a8722fe8666ca00029168bd29dcfdb6a091dcd7",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-full-formula-fizz.operation.json": {
+          "bytes": 4021,
+          "sha256": "bcc43e2663697e422fb4224069b59f323ec2d038ce9d77e33eba5a098b8edfbe",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.old-native-full-xattrs.operation.json": {
+          "bytes": 215813,
+          "sha256": "de6d34fa6a5be5337194e00c7d4e903ca033a997b8b0a9c6316bab7fec04c7ee",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-final-native-whole-version-inventory.operation.json": {
+          "bytes": 8086,
+          "sha256": "43b057d0493fa941cb06da9723cf8aeaba60dd9ef1a3a0610c34a821a0683af0",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/complete-eight-installed-original-acceptance.json": {
+          "bytes": 4795,
+          "sha256": "3ebad3496c44de47796881d53f14aee95227c38ef113464c50622b88f36b51a4",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/mvfst.original-public-advisories.operation.json": {
+          "bytes": 382,
+          "sha256": "2fab7c3486d1b8fb6bd0fa474cc2a7f0ed394defd8f5e8c5146c95a37de31538",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.original-advisories.full.json": {
+          "bytes": 2,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-mvfst-test-prerequisite-preview.operation.json": {
+          "bytes": 573,
+          "sha256": "50221ea695dc316745a62064989f062452a2dd4efc8c94bb4f1688a4a70b6f25",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/old.original-complete-Grype.operation.json": {
+          "bytes": 7311,
+          "sha256": "837be66fd57f1ca3c30e56bdf1e9a2d976044cc1d41ae184c0e1b8f8de94b46e",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.original-advisories.operation.json": {
+          "bytes": 561,
+          "sha256": "77443464cabe51bdb390116a1aa2020a4b6edf823e851436de39cf02b86867ef",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/eight-original-native-transforms.operation.json": {
+          "bytes": 12489,
+          "sha256": "f6734340195cd8846d92f2a8a1c8a7474dc75824b655da17b8497e31da125124",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/postcleanup-native-watchman-version.operation.json": {
+          "bytes": 353,
+          "sha256": "dfb1f0cc4c374050684a1503523a354a164a44b9c1dcbe0529e3eaec52520694",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/mvfst.official-complete-bottle-headers.json": {
+          "bytes": 75421,
+          "sha256": "67a1985328d52a716623225a554a7a60fd060d52fa66426bea9bfc638a37d670",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.complete-unpoured-candidate-manifest.json": {
+          "bytes": 26772,
+          "sha256": "b84f64aa3c1f03f826bd726df5dd41872fa38b4dc2d0e6f35329e921b7d44c5e",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.restored-native-full-xattrs.operation.json": {
+          "bytes": 384735,
+          "sha256": "2a6a1feb03a308f3d1647bb363cb99d29d44e98a262546ff7f2505ae4934a056",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.original-release.full.json": {
+          "bytes": 5948,
+          "sha256": "18f3986405768e7f1774c45dd0bedd524c407fc0a16b519ab3632a55b6fac98e",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-original-old-holder-fbthrift.operation.json": {
+          "bytes": 387,
+          "sha256": "18268f5fa5986fb0ef54ef9ffe716bbdae580851e61ca9c37367bae6c13ee331",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.restored-native-full-xattrs.operation.json": {
+          "bytes": 32846,
+          "sha256": "27b37df6144aec7939ee32288097d59e09c5cfcb00444b9cad07d72c3dc7eeed",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.old-native-full-xattrs.operation.json": {
+          "bytes": 346906,
+          "sha256": "27fb2683e4e135ddbd35c6c8b97b6c55e5c4f36ef6dc96937850c1c10ca3d7b6",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.original-exact-candidate-extract.operation.json": {
+          "bytes": 687,
+          "sha256": "af04b46bf22770ca4f426eee4cf4fd220d084ba9f7c67541c4ae58931af17554",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.original-complete-Formula-test.operation.json": {
+          "bytes": 1229,
+          "sha256": "6bc0bf71fe432aef60ed60c7e53c42a5574ce483684a1d3f0c23f80e0cd443f8",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.official-complete-bottle-headers.json": {
+          "bytes": 36409,
+          "sha256": "5dbf3cb52ec1cffadb73843c12b72a282a6982b820a1a2391d27c601c3a7fdc8",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-complete-seven-family-recovery-restore.operation.json": {
+          "bytes": 699,
+          "sha256": "4e154c1779da4ef7c3ead2b13a4383975a90e220b15c5bb5a50a43e94f491296",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/candidate.original-Syft-complete-catalog.operation.json": {
+          "bytes": 49271,
+          "sha256": "3260cf0e15d56893fcc66b929b790eb6c2f2ffc8c46ab4b2717b9b77e1ee7a68",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/eight-original-native-default-unpack-acceptance.json": {
+          "bytes": 2137,
+          "sha256": "c0b1406d947a5f9efc4e23b90f26f5787f24a26f2ba6c88f29dcc1981e941d4d",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-final-old-holder-watchman.operation.json": {
+          "bytes": 387,
+          "sha256": "b529523820f7da92298a624cfea7d4c3c4b7a49a4f7cd9cc2f863af7f7fdc165",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.original-native-default-unpack.operation.json": {
+          "bytes": 920,
+          "sha256": "2ba2bba0f019856abc2d859c939e8316305ee091b3c2b17ee79fa0b503b6ff5f",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.root-inclusive-old-recovery-manifest.json": {
+          "bytes": 6753,
+          "sha256": "c95da82cd9a627f73d10f362a033038a0462dde119223ef5d31949f621c9c9fc",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/mvfst.original-complete-bottle-binding.json": {
+          "bytes": 521,
+          "sha256": "6d19eb84d6cd16e3667bee9e3b90744a0c91b6d535e0b4010fe38e2162fe9336",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.complete-installed-manifest.json": {
+          "bytes": 380485,
+          "sha256": "47928f033cb17145b38fd2ed22291cb306971875df65d5e21fd2adf81f4463f8",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.original-exact-candidate-extract.operation.json": {
+          "bytes": 692,
+          "sha256": "b675190a012d88d806fc2f456f17822388d2193c7e10fed41f48cdd22ff96924",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.original-advisories.operation.json": {
+          "bytes": 567,
+          "sha256": "c76e7ae7927874cdf98599a3b3c38e42f86059adc901005691fbee025f8a9b2c",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-original-old-holder-folly.operation.json": {
+          "bytes": 383,
+          "sha256": "914efa86f7d8e95152e24ea8c4698e6da338fcaa35f0a180385967211d7529a2",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.original-advisories.full.json": {
+          "bytes": 2,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.complete-installed-manifest.json": {
+          "bytes": 246243,
+          "sha256": "e4e96ee5168b0511659935a455b5ae6fda2628146fa08f63a622111011c38e69",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.original-stable-week-compare.full.json": {
+          "bytes": 135908,
+          "sha256": "b7d7d61a357131e66637898692ec96309fde7461aca9df9575c877caa4ebc816",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.old-native-full-xattrs.operation.json": {
+          "bytes": 52262,
+          "sha256": "7bf1711d9707f8b10c51c4afab5a91fb1f90f264f4ed604ff5458f45150bbbb7",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/mvfst.original-native-default-unpack.operation.json": {
+          "bytes": 914,
+          "sha256": "b73dd764ba69dfce6dd3df27aef8ff099be173894cc2e80f9c0e7da34f30f3cf",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/seven-family-source-change-assessment.json": {
+          "bytes": 469496,
+          "sha256": "d280e83bb251b0201e96e61cc865f660b3be21571d8d5b156161b77cc1de20ea",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/eight-original-native-transforms.inputs.json": {
+          "bytes": 30312,
+          "sha256": "348ce23127ec08c00d4e4f1f4fb394557453ad2d4eddc019a6aceb10f5eca9f0",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/postcleanup-original-Manager-agents.operation.json": {
+          "bytes": 17193,
+          "sha256": "d661a9c4ff7e4b4545d9526de26490d79c0936aec5a8ff9a573764772b3b2878",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.complete-unpoured-candidate-manifest.json": {
+          "bytes": 13382,
+          "sha256": "112a56b9f8cade3a28ed72ac609a62e63d3ace13d6e261d475a94453c14f085a",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.original-complete-Formula-test.operation.json": {
+          "bytes": 1231,
+          "sha256": "d591dc5797993b183209fdef42e81596d3dd2e9f8fa8c268ff705b64717095d5",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.original-stable-week-compare.operation.json": {
+          "bytes": 163050,
+          "sha256": "08b70deaa68e3d989b355ffb6aef0cc76dcb1cd8f3f47c4f5c9b602fd63621a3",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.original-native-default-unpack.operation.json": {
+          "bytes": 916,
+          "sha256": "e8a8065dfadd5f786d9f0083d6b6eb44ede6564f27b702dddbbeb68089865f4c",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-mvfst-native-temporary-test-prerequisite.operation.json": {
+          "bytes": 694,
+          "sha256": "60288e97d2cf617f54a4d592a854de9854d290cfceb45fee9cb82e7555a5f9ce",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-seven-family-dryrun.operation.json": {
+          "bytes": 916,
+          "sha256": "ca479c8919a6f283f6efc2620693d32274126fb4e8ad6e610db7ed98e8fb336a",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-mvfst-test-prerequisite-info.operation.json": {
+          "bytes": 3820,
+          "sha256": "dce0cda795a75efeddd8e22fdf4b3492a7fe2ba3c336f0d653bda0856575ee58",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.restored-native-full-xattrs.operation.json": {
+          "bytes": 44050,
+          "sha256": "26803180bc242295a3c31d44707394fc43ab8b5c2b0b39db3ce00c5d97fd6017",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.complete-unpoured-candidate-manifest.json": {
+          "bytes": 246038,
+          "sha256": "37320320aa4902b357069713cd419077f00ae01aa05ffc40f4c8124a70c82e63",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-eight-installed-linkage.operation.json": {
+          "bytes": 702,
+          "sha256": "62efb469dc764ac5000e57a10624dcfe6895720c5821da11ab3e6b1d81866916",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.official-complete-bottle-headers.json": {
+          "bytes": 76954,
+          "sha256": "268c0839556d8768a084b51456853b988d6f810cab89711506fc2366f7c632c5",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.original-stable-tag.operation.json": {
+          "bytes": 921,
+          "sha256": "021f30dea5870624e754a8da7388c9c2899f06fab66d5a8a7becc13d887ddfae",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.root-inclusive-old-recovery-manifest.json": {
+          "bytes": 19910,
+          "sha256": "4454547b53a4efd62b5adf4d03ca495f88e7b29f7bc273dc3c18a8c44462aa0b",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.root-inclusive-old-recovery-manifest.json": {
+          "bytes": 377987,
+          "sha256": "56f2582d3c3c001f63ad0f7c17c3e6284782d5e841a22ef8a7740fe6638b6a05",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/candidate.original-complete-Grype.full.json": {
+          "bytes": 9203,
+          "sha256": "a46023605e852b40ef07a171d5bd2690978a1f65675a9e57de1c3436fc140c28",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.original-advisories.operation.json": {
+          "bytes": 577,
+          "sha256": "f88b1e3d6860607530c727e0041717277c8252f86a58c47c69e62ed94b29e014",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-temporary-mvfst-final-holders.operation.json": {
+          "bytes": 384,
+          "sha256": "37f9d755132dc5c2c75a2d6e05f95e514eacd4a6c9cad506bcb185ac12b5dbf9",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/mvfst.original-exact-candidate-extract.operation.json": {
+          "bytes": 687,
+          "sha256": "4b33d9c1eaf6d979c08dcdc0f5004b4ed02157d8cdf2b9ace0313b1dd8da2f8b",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.original-advisories.full.json": {
+          "bytes": 2,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.original-formula.rb": {
+          "bytes": 3031,
+          "sha256": "63b2240435dbb50e0887ab2fde81b1e1013f55f4180a828c39d810174099d946",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-full-formula-fbthrift.operation.json": {
+          "bytes": 5128,
+          "sha256": "24eddd5c1b4768a07bc289195b09afc033af048d6e76b192feb68fcff9de53ff",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-old-holder-folly.operation.json": {
+          "bytes": 396,
+          "sha256": "4260aa8997111a5bb9e3cf3becaca2f6a1daa3740ae466b213869a6e09f3bba7",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-corrected-exact-bottle-cache.operation.json": {
+          "bytes": 1676,
+          "sha256": "780eea46e3ce9b99688992c0bf7f70716dc549b2d64a9f9cb0f8a8a1195a0f41",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.full-old-manifest.json": {
+          "bytes": 26888,
+          "sha256": "0396d2a5131601a0b85a1e195013adef5e054be0162a89d46eb10c7da9b54e84",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-temporary-mvfst-current-installed-consumers.operation.json": {
+          "bytes": 386,
+          "sha256": "27af32527eb85ee303bba40df98dc308a2aa30018e9d62bc0904d0367d5276e3",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-full-formula-fb303.operation.json": {
+          "bytes": 3618,
+          "sha256": "114f85897601f40538d338ec1fce2740181a578d1c2861e0da4f351504eaf759",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.original-stable-week-compare.operation.json": {
+          "bytes": 125260,
+          "sha256": "d7b50e26d34a00aa0b584d0c28ba0dead5679f708649805bb8b108981a7f7370",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.original-stable-week-compare.operation.json": {
+          "bytes": 149660,
+          "sha256": "942807f34dd950f4e02aa274c97aded78d03cd3411a5763694e7f44f1ff44065",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.original-native-default-unpack.operation.json": {
+          "bytes": 918,
+          "sha256": "ccfdab214dd4d7e6778364f4d03d58e5eff9db5f61e4c63c863fcf2bf4f0c8fc",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-old-holder-fizz.operation.json": {
+          "bytes": 395,
+          "sha256": "6ccad9c779175d1f5348ee589592965b91e0871bb10952329f06edf4252fa68f",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.full-old-manifest.json": {
+          "bytes": 6663,
+          "sha256": "c509b9c8391fe0e149461792b4c2c921c7fb65b8192b92b38ece6833164e2bff",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-postcutover-native-family-versions.operation.json": {
+          "bytes": 893,
+          "sha256": "702952f86bf8ea884fd64ca42599d781c522ae30efdbb02667ab1680fd66be6d",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-exact-seven-bottle-fetch.operation.json": {
+          "bytes": 1561,
+          "sha256": "5606b075041ceff19a8009d918d0ed77beafb259daf5adaf06a890be4adeb85f",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-old-holder-fbthrift.operation.json": {
+          "bytes": 399,
+          "sha256": "51cd80be98e96653099fdf312fa8bdc9f1ebed0f579bc6936943a7254e5ee7d2",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-original-old-holder-fizz.operation.json": {
+          "bytes": 382,
+          "sha256": "e9abd18ad7de5bd7a8036836d335a51fa4b657476ccf52d2cc2fe6116079771d",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.original-complete-Formula-test.operation.json": {
+          "bytes": 1421,
+          "sha256": "018016bb9b3a620aba780750476e5add5798bcd2689dea6c735dbe0bd07d8953",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/old.original-Grype-Syft-exact-catalog.operation.json": {
+          "bytes": 7211,
+          "sha256": "78c8b5c52d544f6a7444fe620843b99e1052b86f66ed22de886b3bcc24a9c312",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.restored-native-full-xattrs.operation.json": {
+          "bytes": 591310,
+          "sha256": "9dbaf587af2b1fdc5dfe0560c5a137dba9f718b23896043bb607eea786c9c1e6",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/postcleanup-original-seven-family-linkage.operation.json": {
+          "bytes": 661,
+          "sha256": "cee11dd4fcdd32796db5e219ed49cc82fc5049e31ab080b2aefc0c235aaa2965",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/old.original-Grype-Syft-exact-catalog.full.json": {
+          "bytes": 9201,
+          "sha256": "15fe8518bcebe0db4ac2c25825e040032ef369338f78b55e8a8e4b2cbd239913",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.original-release.full.json": {
+          "bytes": 1974,
+          "sha256": "52528a875d83b59c3666f603378d9d7d5946acdd7f2353646ee18ce1167bdc69",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.original-advisories.operation.json": {
+          "bytes": 594,
+          "sha256": "f50f8059fc44bc74e6ceff6767bc8434bd4e1e760a4133265e60867a441aacf5",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/mvfst.original-public-advisories.full.json": {
+          "bytes": 3,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.official-complete-bottle-headers.json": {
+          "bytes": 525295,
+          "sha256": "e74c0d62b6a499e743e465a61579978512fe6050c91161e9365b30285a3b7ce4",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.original-stable-week-compare.full.json": {
+          "bytes": 111964,
+          "sha256": "85859e8211ca0bc8d17dc624a70a5f1e5dacd585c78fbed88df3f41d8d793585",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-original-Manager-skills.operation.json": {
+          "bytes": 110158,
+          "sha256": "f6c7e09dde0bce21e7628cae1a1c5202133de34c5b5451d956a14ec1efbeafb5",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.original-release.operation.json": {
+          "bytes": 6888,
+          "sha256": "64035199a72135008663e5aa1612456a3ed032b103f3e79b31c9ccf8a475ee69",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.old-native-full-xattrs.operation.json": {
+          "bytes": 24924,
+          "sha256": "1d504f19479828243c79b5ccccdb7845c5f8f6a9f97fb25ca4a6b9ee921742c5",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/exact-old-keg-andcache-native-preview-targets.json": {
+          "bytes": 7304,
+          "sha256": "9b6da3bf1198047bd2257c3e7e37eb003765b26142a283a3965aec0eca4e2bbc",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.restored-native-full-xattrs.operation.json": {
+          "bytes": 11940,
+          "sha256": "aae6b52a2641fb38f95540b62077b0683540115e123d2c63114b429d0bc20586",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.full-old-manifest.json": {
+          "bytes": 13498,
+          "sha256": "1ed2f39944cd56ba7b648718975f4149d4ff698fbd9c21b7895fd708892d5dc4",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/candidate.original-complete-Grype.operation.json": {
+          "bytes": 7315,
+          "sha256": "e1fa36d4c1619926c44fa3e481cd4859005b100f05c31b9df1e0d53c0fc9709b",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.original-stable-week-compare.operation.json": {
+          "bytes": 1736500,
+          "sha256": "2e137a2ba7edeb3b28feff17bc767cbd519c9ae76bd4a12facf396ac2b7f1659",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/exact-native-test-prerequisite-preview.json": {
+          "bytes": 1035,
+          "sha256": "03ec2d2ed489c393aec88d71a9a3bb3b9b434c3ae262b721d54e119dbe4b02f7",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.full-old-manifest.json": {
+          "bytes": 245921,
+          "sha256": "0f760f6e7292edb0802d2756fd45892ea58636870f53964f889a6c2337097010",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-Manager-complete-rows.json": {
+          "bytes": 145529,
+          "sha256": "cc797fb38173c7bf0a9867159e32bc60de26daf11ba30408c44ad4d09e1fab41",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.official-complete-bottle-headers.json": {
+          "bytes": 328460,
+          "sha256": "5aa4738b1d2e247fbd1032c79e7e6a00c051cc5e62fc65e85e9d51ebf9d5ecce",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/mvfst.original-corrected-bottle-cache.operation.json": {
+          "bytes": 572,
+          "sha256": "bfeb7750a88726261867215c3a9f7ede9dfac0ecff123df5d9147c043beaa00f",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.original-complete-Formula-test.operation.json": {
+          "bytes": 2934,
+          "sha256": "6975c943b5522bfeb5474309a6e006805aeb2bd43ec59cd00c3fe6d5b84c4b2d",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.original-native-default-unpack.operation.json": {
+          "bytes": 913,
+          "sha256": "b3456db6dcf3880f8930f8fe50f31aaf14a237f78f3af38039c0f9a35c1765f5",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/complete-eight-payload-native-differences.json": {
+          "bytes": 6458,
+          "sha256": "b037bad300f4ff036fc55d8bab6f8827d2cae66562b1a3b6db4e4388c7fc4ee7",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-exact-batch-holders-before-retirement.operation.json": {
+          "bytes": 502,
+          "sha256": "9cbb52f44c4c4eb5d0edd7c3cc996091b99f4e83a2aa5066970c6008b835b86a",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.original-stable-week-compare.operation.json": {
+          "bytes": 126287,
+          "sha256": "bb1d754fecef8ed077ac8115b8b876e7b330c3847ef850778182a3189709a695",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.original-stable-week-compare.full.json": {
+          "bytes": 1790390,
+          "sha256": "f3e52a85ca166bafb4730b4bb4a3e5d2ff11bc9ec43d7c3bc55315ce88d494c3",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.original-stable-week-compare.full.json": {
+          "bytes": 131304,
+          "sha256": "a32635635b6ad7e7b81246bfdf770e3057b64fdc2da1f6bad44a5ba1797acdfe",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.original-complete-Formula-test.operation.json": {
+          "bytes": 8649,
+          "sha256": "04d0dcc08e292a7fdfe92ea4590e8e4e814a339ccb45caffdf5622df00bbf604",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-full-formula-wangle.operation.json": {
+          "bytes": 4125,
+          "sha256": "7471c6d28406d25f388fff7b6ec8faa52f787f916c80309b1c08c9c65f4b3886",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-old-holder-watchman.operation.json": {
+          "bytes": 399,
+          "sha256": "ef223b297ddaced9288abbb0822da786e83b9fd03b35232bb4198918794e2922",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.root-inclusive-old-recovery-manifest.json": {
+          "bytes": 56538,
+          "sha256": "73dcc35a642d52254b70241bdca51e55846d2575737b6296b08d89cb9d0db23a",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-current-test-andfamily-diagnostic.operation.json": {
+          "bytes": 441,
+          "sha256": "3dc5fbc63bac7213b274fbf9a824feca5f27164c771c45202b6952254765a33e",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.original-release.full.json": {
+          "bytes": 5962,
+          "sha256": "a3615ecaec2fbe99fbd604bad4947f9df47babaa1c80ff9f7cf483a8953b66c2",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-old-holder-fb303.operation.json": {
+          "bytes": 395,
+          "sha256": "62ea65dd4ba4bcdefe287eeb75b8516097b3c8d6aa60e0d5ba9b76f03fbe5bfe",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-native-temporary-mvfst-retirement.operation.json": {
+          "bytes": 446,
+          "sha256": "8d4c9a378a123480184f12e5b1849d32034fbde2bf5e92d605cf4671684055d5",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.restored-native-full-xattrs.operation.json": {
+          "bytes": 23129,
+          "sha256": "e5218d148a13818b78cd2a9a9769ea569ed919ddc339e73acaf8a28b0277723f",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.original-release.full.json": {
+          "bytes": 6017,
+          "sha256": "e547f1df65dd57f3114c2b41876fcc5db0c436fe5ef11bf575b45ed2bbdce500",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/protected-current-baseline.json": {
+          "bytes": 1606477,
+          "sha256": "cff5e69fda596bccc4041e061bc5a30d7f51414783d86d015e7c90550da27bd8",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.original-exact-candidate-extract.operation.json": {
+          "bytes": 689,
+          "sha256": "6d25644ffec6b98474305ea312b2e772eb7be2fc35f22ff8d76408bc31d6cb04",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.original-stable-tag.operation.json": {
+          "bytes": 912,
+          "sha256": "ec3c9f685e41cc3cc70c5e38fa31fb5b5fa2dad4aba1a60a7b3d1dba228f6b09",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.original-advisories.full.json": {
+          "bytes": 2,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/postcleanup-native-watchman-process.operation.json": {
+          "bytes": 342,
+          "sha256": "69b85a39d624af28706db7326664f8fa34301c0474e6aab418861a76075a7ff5",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/mvfst.original-native-bottle-fetch.operation.json": {
+          "bytes": 521,
+          "sha256": "15fd75c3d11469486e73f9fb4b8feb2af9e37dc91d073cc4643dfa6e9aec37fa",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.root-inclusive-old-recovery-manifest.json": {
+          "bytes": 26978,
+          "sha256": "f7606d9ad0e4127f540c463a527e55f467c0f307cd44fc3def11db75172cc109",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-original-old-holder-edencommon.operation.json": {
+          "bytes": 389,
+          "sha256": "90cfcd3ca80e7af5274ee44b764595aca6aae5b50e80efea0f2a3aa9aa89bff6",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.original-native-default-unpack.operation.json": {
+          "bytes": 916,
+          "sha256": "8748b6450d038f9c976e90d35896726dbd0493c14ac63395d41a032b21c7ce3b",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.original-formula.rb": {
+          "bytes": 3758,
+          "sha256": "196ee13064ea5753480adfc653ddc8a9567e6f748b22b164002f07ca75837b81",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-full-formula-folly.operation.json": {
+          "bytes": 3085,
+          "sha256": "487ebe783a8caec7b70d6bb4ed5d536e54e5c364adf694fc97e51a5da1d7aa6b",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.original-formula.rb": {
+          "bytes": 3531,
+          "sha256": "f77588a1b171c75d96a99705237f5a53962d1c289e2d30e89a8db5b013747dba",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/exact-native-retirement-decision.json": {
+          "bytes": 3262,
+          "sha256": "bfe5d7135d0c271fd47915284ff224189abbda670c102c722fb2c4c7c0587245",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/old.original-Syft-complete-catalog.full.json": {
+          "bytes": 58921,
+          "sha256": "744ff8bd2f69dc23d5c945b7018fed5e1b5b8bc6e406db779d3fef09ead8497a",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/mvfst.original-formula.rb": {
+          "bytes": 3367,
+          "sha256": "b7ee1940d2073ece83c4e07ebc0c65525ef065328383f5a7fe7d0c50bc43fb8f",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-final-old-holder-fizz.operation.json": {
+          "bytes": 383,
+          "sha256": "2fefaf11da68f1d777e15c9cbba65e2d130f63b9cef12c52b7c705f95f8077cb",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/candidate.original-Syft-complete-catalog.full.json": {
+          "bytes": 61508,
+          "sha256": "20c7d9b62ca6d368355d047f048599866a1c1544d4184e6e891115f101d3a517",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fbthrift.original-release.operation.json": {
+          "bytes": 729,
+          "sha256": "42a46c273c5e5324212cb8361e4a14b0e31f7ff2dea2aa23da3311009807c58d",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-full-formula-watchman.operation.json": {
+          "bytes": 4322,
+          "sha256": "d9e1516199032b43e9fd1a397d4073e249b27c8e9f7adb3c70737a18e8173f3d",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.restored-native-full-xattrs.operation.json": {
+          "bytes": 93142,
+          "sha256": "8fb86becfef4724168982a665d5df3874733a37ceb519d29377d07ddb7b081c2",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.complete-unpoured-candidate-manifest.json": {
+          "bytes": 6547,
+          "sha256": "6fc0f38e7a3108e919ca68646d1ede076e620bc58d0522e1cf99a316d205f72f",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-seven-complete-bottles.json": {
+          "bytes": 6122,
+          "sha256": "e9c66a13227b845ccf3112454df3191ef86704050646c0d853810ac0232117de",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/complete-seven-family-recovery-acceptance.json": {
+          "bytes": 2112,
+          "sha256": "fb053b22b35053da9571244e682260af4ccb145be726b280ccdec0970987fef1",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.original-stable-week-compare.full.json": {
+          "bytes": 159806,
+          "sha256": "62346983f065ef13992e8740f0a2b8fae5696c3bce255a431c1164d811b68811",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-public-andchoices-preservation.json": {
+          "bytes": 1630,
+          "sha256": "dde47bf86ef66d9856783aade08b73e9438bcd629853df4b2903a46f7d53102f",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/edencommon.old-native-full-xattrs.operation.json": {
+          "bytes": 18684,
+          "sha256": "c1a709bde21dca49cd746fc9825534172de2a1e144e5ba772589131de46a450b",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.original-native-default-unpack.operation.json": {
+          "bytes": 914,
+          "sha256": "400d7be0a8ca331314b8273a2b707cf0388d4f231764c17620a7fd795dba1383",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/candidate.original-Grype-Syft-exact-catalog.full.json": {
+          "bytes": 9203,
+          "sha256": "f9bd36092d800202e8a8ad62e20c3b4762fa5bc883299f19e16932c56ff69e90",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/watchman.old-native-full-xattrs.operation.json": {
+          "bytes": 6831,
+          "sha256": "8327c6cd8eba19125c24070cd236430e98375e00009f9bce9c0fdc3ad39532eb",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/wangle.original-exact-candidate-extract.operation.json": {
+          "bytes": 687,
+          "sha256": "2da3cc435e2e416bcfa4694557cf9837779f0a70872684bdb8fc33cd6733886b",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.original-stable-week-compare.operation.json": {
+          "bytes": 105897,
+          "sha256": "fdb4a35d80597d1775f68794a5c694a5611bfc7b5060de14dd375c57012a8d96",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-old-holder-wangle.operation.json": {
+          "bytes": 395,
+          "sha256": "4e1e2dd8ebde49eacde2328fd7743cb04d109a98844979a8750fb54fa49d53d7",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.old-native-full-xattrs.operation.json": {
+          "bytes": 12909,
+          "sha256": "32604d5afce02c4c674662bb54c2bc0a2df0276b9324b42a4c7e87a966156f87",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-full-formula-edencommon.operation.json": {
+          "bytes": 3587,
+          "sha256": "b83beddccdf6796cb9863f525df7daf05b7abd3db5a7e938174ad6e3bb51fe11",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-mvfst-test-prerequisite-info.full.json": {
+          "bytes": 3109,
+          "sha256": "aa610ac67858ea8c19e061c4adbb347aeb08e5a7f445f43d5029239bf2e151d3",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/mvfst.original-stable-tag.full.json": {
+          "bytes": 404,
+          "sha256": "6ec43b777813bce9190759ec0ced3f59af7f67c9c0dce5397dec3f46b150988d",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/precutover-original-Manager-agents.operation.json": {
+          "bytes": 17193,
+          "sha256": "4ee620a1958127b66c248e14711858c39f8af83484d8ed26734ed4459f6d17b1",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fizz.full-old-manifest.json": {
+          "bytes": 56448,
+          "sha256": "9ecc749cfb0beb809863c6f22be4b7dbd68a19046f3d850c3661d9afef93fbc6",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/posttest-native-process-identities.txt": {
+          "bytes": 107263,
+          "sha256": "1f13c3ff2579f343c319642185c46ffaffdcb78b7b8cd6a1b1b6636e178e819d",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/fb303.root-inclusive-old-recovery-manifest.json": {
+          "bytes": 13588,
+          "sha256": "3c04a58066dea7d7dcdf543ae0bdc03fd6dc9f7d11dd2e0185e49cdfc94c7096",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/mvfst.original-complete-formula.operation.json": {
+          "bytes": 3956,
+          "sha256": "dabccb7c58245dcb241a7e9466aa982588a229869a2650b76115884bb55d1b84",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/folly.original-advisories.operation.json": {
+          "bytes": 561,
+          "sha256": "dc05464a2a31068c60205c17022fa3343655aa3d551a439ce6ed7e5f2ab23a93",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "evidence/original-final-old-holder-wangle.operation.json": {
+          "bytes": 383,
+          "sha256": "644a38a754b9a162cf0d55b0c7af9fd6d04a893da1794e0159b9281a8434daed",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-test-logs/wangle/test.02.cmake.log": {
+          "bytes": 440,
+          "sha256": "dcce2356774a4423fccc4ced92674944b3a9970178f520306779f66d73034c82",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-test-logs/wangle/test.01.cmake.log": {
+          "bytes": 1359,
+          "sha256": "deed099bf009b9b750988e9609f08932e5abf8e496f3bb88c3be35190f11ed60",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-test-logs/edencommon/test.01.clang++.log": {
+          "bytes": 353,
+          "sha256": "1089c43a870d0a527e76a572e3ddf3518c9161a2b249f6029e126c17438d86ca",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-test-logs/fbthrift/test.03.cmake.log": {
+          "bytes": 6291,
+          "sha256": "26bd9b58a121351d2ccd2ce85817bfcad2245ae1fe058f5ec8a491816012eb2e",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-test-logs/fbthrift/test.02.cmake.log": {
+          "bytes": 2171,
+          "sha256": "cd980fabbb8b040b9064099fc8940a66ed85f090128c2fd6aa4979a0af050b63",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-test-logs/fbthrift/test.01.thrift1.log": {
+          "bytes": 268,
+          "sha256": "3a9be48ccd411cd042c7204388fbec4f71d128fee8980690317d7a1ffd1b2e3c",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-test-logs/folly/test.02.test.log": {
+          "bytes": 35,
+          "sha256": "fed7c28c6e3130532c775fb6e77a9e5d41633619ebc2acbdac543f8f682409ab",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-test-logs/folly/test.01.clang++.log": {
+          "bytes": 178,
+          "sha256": "c8277e08cf1a493b8109fb977b4e667527d1077a109f69902712bc9f28b3d347",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-test-logs/fb303/test.02.cmake.log": {
+          "bytes": 7017,
+          "sha256": "f2dde134ae5353fb9997dfa57d6539d3350e8f5d6dfd81c98f5b28960451e63d",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-test-logs/fb303/test.01.cmake.log": {
+          "bytes": 2216,
+          "sha256": "c909b7486e7d1833057af8bdcc9e37484d7748e149fedaa44d624fa07bfb8e84",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-test-logs/fizz/test.02.cmake.log": {
+          "bytes": 6000,
+          "sha256": "c0e18d9c21de769e20d7a780c8846ee7a2932621545a2f9b3de76cfc9e61cb3f",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-test-logs/fizz/test.01.cmake.log": {
+          "bytes": 1567,
+          "sha256": "aaf25eb274fe3da3789e8984fca29109a01cb74b7b0ae091744f74fc2ee60ece",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        }
+      },
+      "all_original_archive_bytes_modes_owners_verified": true,
+      "original_tar_AppleDouble_metadata_sidecars": [
+        "._evidence",
+        "evidence/._fbthrift.original-advisories.operation.json",
+        "evidence/._original-complete-seven-family-recovery-archive.operation.json",
+        "evidence/._old.original-Syft-complete-catalog.operation.json",
+        "evidence/._watchman.official-complete-bottle-headers.json",
+        "evidence/._Manager-current-bound-rows.json",
+        "evidence/._original-final-old-holder-folly.operation.json",
+        "evidence/._edencommon.full-old-manifest.json",
+        "evidence/._fbthrift.complete-unpoured-candidate-manifest.json",
+        "evidence/._original-seven-family-native-stable-upgrade.operation.json",
+        "evidence/._fb303.official-complete-bottle-headers.json",
+        "evidence/._edencommon.complete-unpoured-candidate-manifest.json",
+        "evidence/._fb303.original-advisories.full.json",
+        "evidence/._original-final-old-holder-fbthrift.operation.json",
+        "evidence/._folly.root-inclusive-old-recovery-manifest.json",
+        "evidence/._folly.original-stable-week-compare.full.json",
+        "evidence/._mvfst.complete-installed-manifest.json",
+        "evidence/._fb303.complete-installed-manifest.json",
+        "evidence/._fizz.original-native-default-unpack.operation.json",
+        "evidence/._original-exact-seven-old-keg-cleanup-preview.operation.json",
+        "evidence/._wangle.complete-installed-manifest.json",
+        "evidence/._precutover-exact-family-native-links.json",
+        "evidence/._original-installed-family-consumers.operation.json",
+        "evidence/._fb303.original-release.operation.json",
+        "evidence/._original-full-family-info.operation.json",
+        "evidence/._fizz.original-formula.rb",
+        "evidence/._edencommon.official-complete-bottle-headers.json",
+        "evidence/._original-Formula-test-complete-outcomes.json",
+        "evidence/._fbthrift.original-complete-Formula-test.operation.json",
+        "evidence/._original-native-seven-old-keg-exact-retirement.operation.json",
+        "evidence/._postcleanup-Manager-complete-rows.json",
+        "evidence/._precutover-original-watchman-process.operation.json",
+        "evidence/._edencommon.original-stable-tag.operation.json",
+        "evidence/._original-old-holder-edencommon.operation.json",
+        "evidence/._folly.original-stable-week-compare.operation.json",
+        "evidence/._native-exact-retirement-andwhole-inventory-acceptance.json",
+        "evidence/._fb303.original-formula.rb",
+        "evidence/._postcleanup-complete-preservation-acceptance.json",
+        "evidence/._exact-cutover-acceptance-decision.json",
+        "evidence/._fbthrift.original-formula.rb",
+        "evidence/._folly.original-exact-candidate-extract.operation.json",
+        "evidence/._pretest-native-process-identities.txt",
+        "evidence/._postcleanup-original-Manager-skills.operation.json",
+        "evidence/._fizz.original-exact-candidate-extract.operation.json",
+        "evidence/._wangle.original-release.operation.json",
+        "evidence/._fizz.original-release.operation.json",
+        "evidence/._watchman.original-release.operation.json",
+        "evidence/._fizz.complete-installed-manifest.json",
+        "evidence/._wangle.original-advisories.full.json",
+        "evidence/._old.original-complete-Grype.full.json",
+        "evidence/._original-final-old-holder-edencommon.operation.json",
+        "evidence/._edencommon.original-release.operation.json",
+        "evidence/._mvfst.original-stable-tag.operation.json",
+        "evidence/._edencommon.original-advisories.full.json",
+        "evidence/._precutover-original-old-holder-watchman.operation.json",
+        "evidence/._precutover-original-old-holder-fb303.operation.json",
+        "evidence/._original-restored-watchman-version.operation.json",
+        "evidence/._fb303.original-complete-Formula-test.operation.json",
+        "evidence/._precutover-original-native-family-dryrun.operation.json",
+        "evidence/._fbthrift.full-old-manifest.json",
+        "evidence/._precutover-original-Manager-repo.operation.json",
+        "evidence/._precutover-original-host-version-inventory.operation.json",
+        "evidence/._candidate.original-Grype-Syft-exact-catalog.operation.json",
+        "evidence/._original-eight-installed-full-info.operation.json",
+        "evidence/._wangle.original-advisories.operation.json",
+        "evidence/._fb303.original-exact-candidate-extract.operation.json",
+        "evidence/._caller-native-macOS-xattr-correction.json",
+        "evidence/._original-final-old-holder-fb303.operation.json",
+        "evidence/._folly.original-formula.rb",
+        "evidence/._original-eight-installed-full-info.json",
+        "evidence/._original-full-family-info.json",
+        "evidence/._original-Formula-test-process-contract.json",
+        "evidence/._edencommon.complete-installed-manifest.json",
+        "evidence/._fizz.original-stable-week-compare.full.json",
+        "evidence/._watchman.complete-installed-manifest.json",
+        "evidence/._fizz.complete-unpoured-candidate-manifest.json",
+        "evidence/._precutover-original-old-holder-wangle.operation.json",
+        "evidence/._exact-family-task-preview.json",
+        "evidence/._original-full-formula-fizz.operation.json",
+        "evidence/._folly.old-native-full-xattrs.operation.json",
+        "evidence/._original-final-native-whole-version-inventory.operation.json",
+        "evidence/._complete-eight-installed-original-acceptance.json",
+        "evidence/._mvfst.original-public-advisories.operation.json",
+        "evidence/._fbthrift.original-advisories.full.json",
+        "evidence/._original-mvfst-test-prerequisite-preview.operation.json",
+        "evidence/._old.original-complete-Grype.operation.json",
+        "evidence/._fb303.original-advisories.operation.json",
+        "evidence/._eight-original-native-transforms.operation.json",
+        "evidence/._postcleanup-native-watchman-version.operation.json",
+        "evidence/._mvfst.official-complete-bottle-headers.json",
+        "evidence/._wangle.complete-unpoured-candidate-manifest.json",
+        "evidence/._folly.restored-native-full-xattrs.operation.json",
+        "evidence/._folly.original-release.full.json",
+        "evidence/._precutover-original-old-holder-fbthrift.operation.json",
+        "evidence/._edencommon.restored-native-full-xattrs.operation.json",
+        "evidence/._fbthrift.old-native-full-xattrs.operation.json",
+        "evidence/._fbthrift.original-exact-candidate-extract.operation.json",
+        "evidence/._watchman.original-complete-Formula-test.operation.json",
+        "evidence/._wangle.official-complete-bottle-headers.json",
+        "evidence/._original-complete-seven-family-recovery-restore.operation.json",
+        "evidence/._candidate.original-Syft-complete-catalog.operation.json",
+        "evidence/._eight-original-native-default-unpack-acceptance.json",
+        "evidence/._original-final-old-holder-watchman.operation.json",
+        "evidence/._edencommon.original-native-default-unpack.operation.json",
+        "evidence/._watchman.root-inclusive-old-recovery-manifest.json",
+        "evidence/._mvfst.original-complete-bottle-binding.json",
+        "evidence/._fbthrift.complete-installed-manifest.json",
+        "evidence/._edencommon.original-exact-candidate-extract.operation.json",
+        "evidence/._watchman.original-advisories.operation.json",
+        "evidence/._precutover-original-old-holder-folly.operation.json",
+        "evidence/._fizz.original-advisories.full.json",
+        "evidence/._folly.complete-installed-manifest.json",
+        "evidence/._watchman.original-stable-week-compare.full.json",
+        "evidence/._fizz.old-native-full-xattrs.operation.json",
+        "evidence/._mvfst.original-native-default-unpack.operation.json",
+        "evidence/._seven-family-source-change-assessment.json",
+        "evidence/._eight-original-native-transforms.inputs.json",
+        "evidence/._postcleanup-original-Manager-agents.operation.json",
+        "evidence/._fb303.complete-unpoured-candidate-manifest.json",
+        "evidence/._folly.original-complete-Formula-test.operation.json",
+        "evidence/._fizz.original-stable-week-compare.operation.json",
+        "evidence/._wangle.original-native-default-unpack.operation.json",
+        "evidence/._original-mvfst-native-temporary-test-prerequisite.operation.json",
+        "evidence/._original-seven-family-dryrun.operation.json",
+        "evidence/._original-mvfst-test-prerequisite-info.operation.json",
+        "evidence/._wangle.restored-native-full-xattrs.operation.json",
+        "evidence/._folly.complete-unpoured-candidate-manifest.json",
+        "evidence/._original-eight-installed-linkage.operation.json",
+        "evidence/._fizz.official-complete-bottle-headers.json",
+        "evidence/._fbthrift.original-stable-tag.operation.json",
+        "evidence/._edencommon.root-inclusive-old-recovery-manifest.json",
+        "evidence/._fbthrift.root-inclusive-old-recovery-manifest.json",
+        "evidence/._candidate.original-complete-Grype.full.json",
+        "evidence/._fizz.original-advisories.operation.json",
+        "evidence/._original-temporary-mvfst-final-holders.operation.json",
+        "evidence/._mvfst.original-exact-candidate-extract.operation.json",
+        "evidence/._folly.original-advisories.full.json",
+        "evidence/._edencommon.original-formula.rb",
+        "evidence/._original-full-formula-fbthrift.operation.json",
+        "evidence/._original-old-holder-folly.operation.json",
+        "evidence/._original-corrected-exact-bottle-cache.operation.json",
+        "evidence/._wangle.full-old-manifest.json",
+        "evidence/._original-temporary-mvfst-current-installed-consumers.operation.json",
+        "evidence/._original-full-formula-fb303.operation.json",
+        "evidence/._wangle.original-stable-week-compare.operation.json",
+        "evidence/._edencommon.original-stable-week-compare.operation.json",
+        "evidence/._watchman.original-native-default-unpack.operation.json",
+        "evidence/._original-old-holder-fizz.operation.json",
+        "evidence/._watchman.full-old-manifest.json",
+        "evidence/._original-postcutover-native-family-versions.operation.json",
+        "evidence/._original-exact-seven-bottle-fetch.operation.json",
+        "evidence/._original-old-holder-fbthrift.operation.json",
+        "evidence/._precutover-original-old-holder-fizz.operation.json",
+        "evidence/._edencommon.original-complete-Formula-test.operation.json",
+        "evidence/._old.original-Grype-Syft-exact-catalog.operation.json",
+        "evidence/._fbthrift.restored-native-full-xattrs.operation.json",
+        "evidence/._postcleanup-original-seven-family-linkage.operation.json",
+        "evidence/._old.original-Grype-Syft-exact-catalog.full.json",
+        "evidence/._watchman.original-release.full.json",
+        "evidence/._edencommon.original-advisories.operation.json",
+        "evidence/._mvfst.original-public-advisories.full.json",
+        "evidence/._fbthrift.official-complete-bottle-headers.json",
+        "evidence/._fb303.original-stable-week-compare.full.json",
+        "evidence/._precutover-original-Manager-skills.operation.json",
+        "evidence/._folly.original-release.operation.json",
+        "evidence/._wangle.old-native-full-xattrs.operation.json",
+        "evidence/._exact-old-keg-andcache-native-preview-targets.json",
+        "evidence/._watchman.restored-native-full-xattrs.operation.json",
+        "evidence/._fb303.full-old-manifest.json",
+        "evidence/._candidate.original-complete-Grype.operation.json",
+        "evidence/._fbthrift.original-stable-week-compare.operation.json",
+        "evidence/._exact-native-test-prerequisite-preview.json",
+        "evidence/._folly.full-old-manifest.json",
+        "evidence/._precutover-Manager-complete-rows.json",
+        "evidence/._folly.official-complete-bottle-headers.json",
+        "evidence/._mvfst.original-corrected-bottle-cache.operation.json",
+        "evidence/._wangle.original-complete-Formula-test.operation.json",
+        "evidence/._folly.original-native-default-unpack.operation.json",
+        "evidence/._complete-eight-payload-native-differences.json",
+        "evidence/._original-exact-batch-holders-before-retirement.operation.json",
+        "evidence/._watchman.original-stable-week-compare.operation.json",
+        "evidence/._fbthrift.original-stable-week-compare.full.json",
+        "evidence/._wangle.original-stable-week-compare.full.json",
+        "evidence/._fizz.original-complete-Formula-test.operation.json",
+        "evidence/._original-full-formula-wangle.operation.json",
+        "evidence/._original-old-holder-watchman.operation.json",
+        "evidence/._fizz.root-inclusive-old-recovery-manifest.json",
+        "evidence/._original-current-test-andfamily-diagnostic.operation.json",
+        "evidence/._wangle.original-release.full.json",
+        "evidence/._original-old-holder-fb303.operation.json",
+        "evidence/._original-native-temporary-mvfst-retirement.operation.json",
+        "evidence/._fb303.restored-native-full-xattrs.operation.json",
+        "evidence/._fizz.original-release.full.json",
+        "evidence/._protected-current-baseline.json",
+        "evidence/._watchman.original-exact-candidate-extract.operation.json",
+        "evidence/._fb303.original-stable-tag.operation.json",
+        "evidence/._watchman.original-advisories.full.json",
+        "evidence/._postcleanup-native-watchman-process.operation.json",
+        "evidence/._mvfst.original-native-bottle-fetch.operation.json",
+        "evidence/._wangle.root-inclusive-old-recovery-manifest.json",
+        "evidence/._precutover-original-old-holder-edencommon.operation.json",
+        "evidence/._fbthrift.original-native-default-unpack.operation.json",
+        "evidence/._watchman.original-formula.rb",
+        "evidence/._original-full-formula-folly.operation.json",
+        "evidence/._wangle.original-formula.rb",
+        "evidence/._exact-native-retirement-decision.json",
+        "evidence/._old.original-Syft-complete-catalog.full.json",
+        "evidence/._mvfst.original-formula.rb",
+        "evidence/._original-final-old-holder-fizz.operation.json",
+        "evidence/._candidate.original-Syft-complete-catalog.full.json",
+        "evidence/._fbthrift.original-release.operation.json",
+        "evidence/._original-full-formula-watchman.operation.json",
+        "evidence/._fizz.restored-native-full-xattrs.operation.json",
+        "evidence/._watchman.complete-unpoured-candidate-manifest.json",
+        "evidence/._original-seven-complete-bottles.json",
+        "evidence/._complete-seven-family-recovery-acceptance.json",
+        "evidence/._edencommon.original-stable-week-compare.full.json",
+        "evidence/._precutover-public-andchoices-preservation.json",
+        "evidence/._edencommon.old-native-full-xattrs.operation.json",
+        "evidence/._fb303.original-native-default-unpack.operation.json",
+        "evidence/._candidate.original-Grype-Syft-exact-catalog.full.json",
+        "evidence/._watchman.old-native-full-xattrs.operation.json",
+        "evidence/._wangle.original-exact-candidate-extract.operation.json",
+        "evidence/._fb303.original-stable-week-compare.operation.json",
+        "evidence/._original-old-holder-wangle.operation.json",
+        "evidence/._fb303.old-native-full-xattrs.operation.json",
+        "evidence/._original-full-formula-edencommon.operation.json",
+        "evidence/._original-mvfst-test-prerequisite-info.full.json",
+        "evidence/._mvfst.original-stable-tag.full.json",
+        "evidence/._precutover-original-Manager-agents.operation.json",
+        "evidence/._fizz.full-old-manifest.json",
+        "evidence/._posttest-native-process-identities.txt",
+        "evidence/._fb303.root-inclusive-old-recovery-manifest.json",
+        "evidence/._mvfst.original-complete-formula.operation.json",
+        "evidence/._folly.original-advisories.operation.json",
+        "evidence/._original-final-old-holder-wangle.operation.json",
+        "._native-test-logs",
+        "native-test-logs/._wangle",
+        "native-test-logs/._edencommon",
+        "native-test-logs/._fbthrift",
+        "native-test-logs/._watchman",
+        "native-test-logs/._folly",
+        "native-test-logs/._fb303",
+        "native-test-logs/._fizz",
+        "native-test-logs/fizz/._test.02.cmake.log",
+        "native-test-logs/fizz/._test.01.cmake.log",
+        "native-test-logs/fb303/._test.02.cmake.log",
+        "native-test-logs/fb303/._test.01.cmake.log",
+        "native-test-logs/folly/._test.02.test.log",
+        "native-test-logs/folly/._test.01.clang++.log",
+        "native-test-logs/fbthrift/._test.03.cmake.log",
+        "native-test-logs/fbthrift/._test.02.cmake.log",
+        "native-test-logs/fbthrift/._test.01.thrift1.log",
+        "native-test-logs/edencommon/._test.01.clang++.log",
+        "native-test-logs/wangle/._test.02.cmake.log",
+        "native-test-logs/wangle/._test.01.cmake.log"
+      ],
+      "consumer": "Completed Watchman supplier transition evidence and active workstation Skills/MCP goal",
+      "exit_condition": "Preserve original acceptance/failures; release recovery only through its current unfinished transition consumer"
+    },
+    "source_choices_andprivate_metadata_preservation": {
+      "observed_at_utc": "2026-10-07T08:34:33.785785+00:00",
+      "public_objects_equal": 5340,
+      "literal_links_equal": 721,
+      "skills_rows_equal": 154,
+      "agents_rows_equal": 56,
+      "selected_pairs_equal": 721,
+      "private_metadata_only": {
+        "/Users/yheng/.codex/config.toml": {
+          "st_mode": 33152,
+          "st_uid": 501,
+          "st_gid": 20,
+          "st_size": 15781,
+          "st_ino": 3221820030,
+          "st_mtime_ns": 1791298525968230831
+        },
+        "/Users/yheng/.hermes/config.yaml": {
+          "st_mode": 33152,
+          "st_uid": 501,
+          "st_gid": 20,
+          "st_size": 16821,
+          "st_ino": 3217513368,
+          "st_mtime_ns": 1791264096218338945
+        },
+        "/Users/yheng/.qwen/settings.json": {
+          "st_mode": 33188,
+          "st_uid": 501,
+          "st_gid": 20,
+          "st_size": 40477,
+          "st_ino": 3217311704,
+          "st_mtime_ns": 1791261285099590402
+        },
+        "/Users/yheng/.qwen/oauth_creds.json": {
+          "present": false
+        },
+        "/Users/yheng/.claude/settings.json": {
+          "st_mode": 33188,
+          "st_uid": 501,
+          "st_gid": 20,
+          "st_size": 53891,
+          "st_ino": 3220513389,
+          "st_mtime_ns": 1791290642123305299
+        },
+        "/Users/yheng/.config/opencode/opencode.json": {
+          "st_mode": 33152,
+          "st_uid": 501,
+          "st_gid": 20,
+          "st_size": 2293,
+          "st_ino": 3157242333,
+          "st_mtime_ns": 1790829936549094239
+        },
+        "/Users/yheng/Library/Application Support/skills-manager/repo-config.json": {
+          "st_mode": 33152,
+          "st_uid": 501,
+          "st_gid": 20,
+          "st_size": 112,
+          "st_ino": 3148242175,
+          "st_mtime_ns": 1790781384411172013
+        }
+      },
+      "private_values_read": false,
+      "all_native_family_linkage_andwatchman_version_passed": true,
+      "no_running_watchman_orowned_test_holder": true,
+      "whole_goal_complete": false,
+      "failures": []
+    },
+    "exact_scratch_retirement": {
+      "exact_owned_scratch": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration/build/runtime/work/native-watchman-stable-maintenance-20261007T0816Z",
+      "objects_including_root": 12229,
+      "regular_bytes": 516837293,
+      "preserved_native_evidence_archive": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-stable-supply-20261006T1205Z/native-watchman-stable-maintenance-20261007T0816Z.evidence.tar.gz",
+      "preserved_complete_predecessor": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-stable-supply-20261006T1205Z/native-watchman-family20260928-20261007T0816Z.predecessor.tar.gz",
+      "zero_current_holders": true,
+      "no_follow_deepest_first": true,
+      "verified_absent": true
+    },
+    "security_coverage_limit": "Empty public advisory arrays and pywatchman-only scanner coverage do not prove C++ vulnerability-free status. GitHub fbthrift comparison file list capped at300.",
+    "caller_corrections": "macOS Python3.12 lacks os.listxattr; original recursive xattr readbacks proved recovery. Original tar AppleDouble metadata sidecars were qualified rather than treated as source files; prior KeyError happened before cleanup or record edits. Cache option misuse corrected through original documented bottle-tag flag.",
+    "whole_goal_complete": false,
+    "next_action": "Prioritize actual-consumer Skills useful reading, supported update/withdrawal/restoration and Manager GUI acceptance; do not repeat closed maintenance.",
+    "user_strategy_correction": "Use native update and necessary acceptance only; no further verification layer, repeated inventories or self-referential publication loop.",
+    "no_foreground_service_restart_models_credentials_orproject_pin_change": true
   }
 }
