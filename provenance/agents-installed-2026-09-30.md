@@ -26,8 +26,18 @@ was restored without changing content or ownership. The native library main and
 exact tag match snapshot `6502f52c85d0486b43e7ef309569011ba9fe9268`, including all
 2,617 tree entries and the complete changed blob. Its original device-local
 automatic-backup identity and unsigned state are preserved, not called a signed
-maintainer commit. The existing recovery-map correction and exact fixture
-retirement are pending this batch closeout. No new controller, model trial,
+maintainer commit. The recovery map is signed and fully remote-accepted at
+`a828be04d58330bdd49f20a13a2715647da34a4d`. Original fixture retirement removes
+exactly its three managed links and package row, with the original Hermes
+complete-state writer reconciling its owned reference and fresh lookup refusing
+the entry. After complete public preservation, zero-holder checks and exact
+no-follow manifests, 603 regular files, 69 directories and 22,274,425 regular
+bytes are retired from the exact owned stage and original-created namespace.
+Both roots are absent; parent inodes, siblings and all native rows remain
+unchanged. The 78 generated private files are metadata-only for cleanup, never
+read, hashed or exported. The existing receipt retains all 42 complete public
+records and exact cleanup; it does not recursively embed its own publication.
+The full goal remains active and incomplete. No new controller, model trial,
 publisher shortening, consumer enablement, credential read or foreground operation
 is performed.
 
