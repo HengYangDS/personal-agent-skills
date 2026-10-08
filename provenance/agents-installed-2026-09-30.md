@@ -39,12 +39,31 @@ complete package objects and native metadata remain preserved. The three exact
 original reader/rendering PIDs are absent. The active worktree and user HTML
 stay retained; failed witnesses remain complete in the existing receipt.
 
-A current original context-mode analysis of the complete 96 MB public receipt
-timed out after 30 seconds; native local parsing succeeded. That failure is
-retained, not retried or used to restart shared servers. Earlier context-mode
-HOME binding and smaller-input acceptance remain distinct. The full goal is
-still active and incomplete; proceed to native same-session/task acceptance and
-changed ETHOS/MEMORY/Fleet deliveries only after this batch closes.
+The previous original context-mode call over the immutable 96,005,258-byte
+receipt timed out after 30 seconds. Complete native replay of its exact caller
+shows that the `complete` property-name match selected 63 full evidence records
+and requested 40,560,767 bytes of output. The corrected explicit projection
+over the complete 99,488,439-byte receipt returned 1,686 bytes through the
+existing original MCP; every returned JSON field equals the native local parse.
+The exact old timeout process duration and indexing termination remain unproved.
+Original installed handler inspection separates child execution from large-output
+indexing; input size alone did not establish the failure. Preserve the complete
+failure and corrected result in the [existing receipt](native-stable-currency-20261006.json#native_20261008_lossless_receipt_and_context_caller_closeout),
+with the bounded method in the current README rather than a wrapper, vendor patch
+or shared-server restart. Current HOME binding is accepted; all-project routing,
+active-user withdrawal, stable natural triggering and model savings remain
+unproved. The whole goal stays active and incomplete.
+
+The lossless representation repair is locally verified: 164 complete public
+record bodies reuse the existing compressed carrier, reducing the receipt by
+8,561,831 bytes without changing any decoded body, name, digest or unrelated
+field. The linked closeout field now preserves all 17 original public stage
+files, including failures and the complete independent nineteen-test result.
+Signed source publication, canonical absorption and exact stage retirement
+remain pending; no package, notice, native configuration or selection changed.
+Close this batch before opening another capability trial. Native Git/forge and
+this conversation own terminal publication evidence without recursive receipt
+copies. The existing consumer, ETHOS, MEMORY and Fleet requirements remain open.
 
 The complete local `agent-workstation-status` candidate now preserves the old
 procedure and adds exact product/source/channel identity before updates, plus the
