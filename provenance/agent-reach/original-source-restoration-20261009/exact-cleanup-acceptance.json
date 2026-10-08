@@ -1,0 +1,41 @@
+{
+  "record_type": "Agent-Reach-original-source-batch-exact-cleanup-acceptance",
+  "at_utc": "2026-10-08T23:27:18.506189+00:00",
+  "prewrite": "provenance/agent-reach/original-source-restoration-20261009/exact-final-cleanup-prewrite.json",
+  "native_fixture_released_first": true,
+  "exact_roots_absent": [
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/agent-reach-original-20261009",
+    "/Users/yheng/.skills-manager/external/skills-d72d1641d0",
+    "/Users/yheng/.skills-manager/external/library-d008ac4c17"
+  ],
+  "public_hash_andfull_preservation_files_removed": 152,
+  "private_metadata_only_files_removed": 14,
+  "private_values_read_orhashed": false,
+  "no_follow_links_removed": 2,
+  "exact_directories_removed": 43,
+  "parents_preserved": [
+    {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+      "inode": 3212766736,
+      "mode": 493,
+      "uid": 501,
+      "gid": 20
+    },
+    {
+      "path": "/Users/yheng/.skills-manager/external",
+      "inode": 3012624473,
+      "mode": 493,
+      "uid": 501,
+      "gid": 20
+    },
+    {
+      "path": "/Users/yheng/.skills-manager/external",
+      "inode": 3012624473,
+      "mode": 493,
+      "uid": 501,
+      "gid": 20
+    }
+  ],
+  "live_source_library_backup_sessions_preserved": true,
+  "status": "passed"
+}

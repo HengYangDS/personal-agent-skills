@@ -17,7 +17,7 @@ The current consumer inventory is the sole progress owner. Pinned historical exe
 
 The exact source and native acceptance evidence live with those existing owners. Follow a linked fixed source/test before acting; do not reproduce old package counts, version assumptions or failed test budgets as present state.
 
-[Agent Reach](provenance/agent-reach/lineage.json) uses complete unchanged stable publisher entries and references, not the retired host rewrite. Its [complete source/native receipt](provenance/agent-reach/original-source-restoration-20261009.json) distinguishes original resources from the separately retained local companion, exact rollback and remaining native closeout; original setup/authentication examples do not grant those effects.
+[Agent Reach](provenance/agent-reach/lineage.json) uses complete unchanged stable publisher entries and references, not the retired host rewrite. Its [complete source/native receipt](provenance/agent-reach/original-source-restoration-20261009.json) distinguishes original resources from the separately retained local companion, exact accepted native reads, rollback, publication and cleanup; original setup/authentication examples do not grant those effects.
 
 For native task setup and the closed actual-home domain trial, read the [native preflight and task boundary](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#actual-home-domain-task-and-native-preflight-reference) and the complete `skill-stack-doctor` entry.
 
