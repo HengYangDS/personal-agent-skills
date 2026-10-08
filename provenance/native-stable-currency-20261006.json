@@ -430000,6 +430000,54 @@
         "bytes": 0,
         "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "mode": 420
+      },
+      "evidence-commit.stdout": {
+        "complete_body": "[main 171f691] Preserve complete original ship checklist native lifecycle evidence\n 3 files changed, 18119 insertions(+), 6 deletions(-)\n",
+        "bytes": 137,
+        "sha256": "411821d65797a52f45a1554126fba1f343c99f99e2232034394e5c27e3e3491f",
+        "mode": 420
+      },
+      "evidence-push.stdout": {
+        "complete_body": "",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": 420
+      },
+      "evidence-push.stderr": {
+        "complete_body": "remote: warning: See https://gh.io/lfs for more information.        \nremote: warning: File provenance/native-stable-currency-20261006.json is 97.77 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        \nremote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        \nTo https://github.com/HengYangDS/personal-agent-skills.git\n   3f4bcd4..171f691  HEAD -> main\n",
+        "bytes": 451,
+        "sha256": "4b1f34d00b4791704f57eee31e54438ebcd40ed9a65de437e02c68f7a0e9ebf5",
+        "mode": 420
+      },
+      "evidence-commit.stderr": {
+        "complete_body": "`.pre-commit-config.yaml` config file not found. Skipping `pre-commit`.\n",
+        "bytes": 72,
+        "sha256": "02d71eb6b875f77a19aaf773b946f1ca4417d3629c0b8f344115946c49a5475a",
+        "mode": 420
+      },
+      "evidence-check.stdout": {
+        "complete_body": "Checking formatting...\nAll matched files use Prettier code style!\n",
+        "bytes": 66,
+        "sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+        "mode": 420
+      },
+      "evidence-fetch.stderr": {
+        "complete_body": "From https://github.com/HengYangDS/personal-agent-skills\n   3f4bcd4..171f691  main       -> origin/main\n",
+        "bytes": 104,
+        "sha256": "f447dc7a3ad7455ad2086262eafb6f4a91342f431d3015dc1db40bf187294053",
+        "mode": 420
+      },
+      "evidence-fetch.stdout": {
+        "complete_body": "",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": 420
+      },
+      "evidence-check.stderr": {
+        "complete_body": "Task check prettier --check --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\n",
+        "bytes": 201,
+        "sha256": "3e53b9160e68ac99c2cc0c1b64f3616941be70cfe4ac44ea47feb2e1e35bdb87",
+        "mode": 420
       }
     },
     "complete_original_fourfile_package": {
@@ -430039,18 +430087,37 @@
       "sha256": "fbdbb0366f912a8415334cfb9084946c9d6c50d877470b9587f147235a206105",
       "all_fields_and_serialized_prefix_preserved": true
     },
-    "exact_cleanup_accepted": false,
-    "cleanup_next_action": "Publish complete public A2 evidence signed and verify full fresh native remote; delete only exact retired stage/derived namespace after identity/mode/hash/no-follow checks.",
+    "exact_cleanup_accepted": {
+      "observed_at_utc": "2026-10-08T21:32:21.921110+00:00",
+      "exact_roots_absent": [
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/ship-original-source-20261009",
+        "/Users/yheng/.skills-manager/external/skills-aebe74f61b"
+      ],
+      "parents_preserved": [
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+        "/Users/yheng/.skills-manager/external"
+      ],
+      "removed": {
+        "files": 65,
+        "bytes": 956741,
+        "links": 1,
+        "directories": 36,
+        "private_metadata_only_files": 5
+      },
+      "method": "Exact identity/mode/public-hash qualified no-follow directory-descriptor removal after native fixture withdrawal/refusal and signed complete public remote evidence readback",
+      "generated_private_file_content_and_hash_reads": false
+    },
+    "cleanup_next_action": "A2 exact cleanup accepted; final current progress/receipt signed publication/readback, then A3 data-cleaner necessity qualification.",
     "whole_goal_complete": false,
     "unproved": [
       "Natural useful model triggering and warm-user-session refresh remain independent B scope",
       "A3 data-cleaner necessity/current-original/native alternative/upstream PR qualification remains next"
     ],
     "convergence_checkpoint": {
-      "facts": "A1 closed; A2 complete original/current publisher, original Manager and three native readers, transactional rollback, original source and native-library remote agreement accepted.",
+      "facts": "A1 and A2 original-source batches now source/native/evidence/rollback/remote/cleanup accepted at their declared scope; B remains incomplete.",
       "evidence": "Complete public original bodies, native outputs and original reader records in this field.",
       "unproved_scope": "A2 exact cleanup pending durable evidence; A3 and B independently unfinished.",
-      "next_action": "Close A2 exact cleanup then A3; no repeated closed suites or new authority."
+      "next_action": "Finalize signed A2 closeout readback then A3 data-cleaner current-original necessity and upstream qualification."
     },
     "complete_changed_public_only_scan": {
       "native": "gitleaks stdin --redact --no-banner",
@@ -430058,6 +430125,1243 @@
       "complete_stdout": "",
       "complete_stderr": "5:31AM INF scanned ~788332 bytes (788.33 KB) in 559ms\n5:31AM INF no leaks found\n",
       "generated_private_store_reads": false
+    },
+    "evidence_publication_before_cleanup": {
+      "signed_HEAD": "171f6919ceba116693c75982695f5136d0db8163",
+      "fresh_remote_HEAD": "171f6919ceba116693c75982695f5136d0db8163",
+      "signature": "G",
+      "all2544blobs_modes_equal": true,
+      "complete_affected_remote_files": {
+        "provenance/native-stable-currency-20261006.json": {
+          "bytes": 102520820,
+          "sha256": "4d958730aa994c0e1f9855c7a964dfa355e06cd392654f94ac48f41aaae6e11f"
+        },
+        "provenance/agents-installed-2026-09-30.md": {
+          "bytes": 54797,
+          "sha256": "e554dcc96e258fbf8d00255119d14fd4ec13391b5ecb3c68f7bf75c9d06018e8"
+        },
+        "provenance/ship-checklist/lineage.json": {
+          "bytes": 20989,
+          "sha256": "23d072d54a8349b8b0abaf33348f0b736723f08e8b5074aa170ecf12ad1d8ffb"
+        },
+        "skills/ship-checklist/SKILL.md": {
+          "bytes": 1806,
+          "sha256": "fd44d7da89a353a961315335fb463fc614094ecf60484f1910a9f4f8a8960067"
+        }
+      },
+      "all77receipt_fields_readback": true,
+      "large_file_warning_retained": "remote: warning: See https://gh.io/lfs for more information.        \nremote: warning: File provenance/native-stable-currency-20261006.json is 97.77 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        \nremote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        \nTo https://github.com/HengYangDS/personal-agent-skills.git\n   3f4bcd4..171f691  HEAD -> main\n"
+    },
+    "exact_final_cleanup_plan": {
+      "record_type": "A2-exact-retired-native-fixture-no-follow-manifest",
+      "roots": {
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/ship-original-source-20261009": {
+          ".": {
+            "inode": 3240212134,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 1760,
+            "mtime_ns": 1791495107782630391,
+            "kind": "directory"
+          },
+          "Claude-reader-preflight.json": {
+            "inode": 3240234796,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 444,
+            "mtime_ns": 1791495001779870971,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "8cee33a3aec1cbcde20fbd60646061d850d35dc60fb7f5c20a193cf911853f98"
+          },
+          "baseline": {
+            "inode": 3240212136,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 192,
+            "mtime_ns": 1791494849679340600,
+            "kind": "directory"
+          },
+          "baseline/LICENSE": {
+            "inode": 3240212137,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 1068,
+            "mtime_ns": 1791494892177662670,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "5eaa7e9a7cbdd93b335ae06436647c2340b46b28d8f98f7cd5654b0b7ebc6dad"
+          },
+          "baseline/SKILL.md": {
+            "inode": 3240212140,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 1806,
+            "mtime_ns": 1791494892246259238,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "fd44d7da89a353a961315335fb463fc614094ecf60484f1910a9f4f8a8960067"
+          },
+          "baseline/agents": {
+            "inode": 3240212142,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 96,
+            "mtime_ns": 1791494849679153391,
+            "kind": "directory"
+          },
+          "baseline/agents/openai.yaml": {
+            "inode": 3240212143,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 153,
+            "mtime_ns": 1791494892177916212,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "e78c959f8f6bf60733531d7ea7f397576399d84e41823a3bdb18bd18b65f3bc8"
+          },
+          "baseline/references": {
+            "inode": 3240212146,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 96,
+            "mtime_ns": 1791494849679379601,
+            "kind": "directory"
+          },
+          "baseline/references/ship-checklist.md": {
+            "inode": 3240212147,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 1806,
+            "mtime_ns": 1791494892178034463,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "fd44d7da89a353a961315335fb463fc614094ecf60484f1910a9f4f8a8960067"
+          },
+          "claude-native-reader-config": {
+            "inode": 3240234791,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 160,
+            "mtime_ns": 1791495002360808145,
+            "kind": "directory"
+          },
+          "claude-native-reader-config/.claude.json": {
+            "inode": 3240234824,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 384,
+            "size": 852,
+            "mtime_ns": 1791495002360148851,
+            "kind": "file",
+            "private_metadata_only": true
+          },
+          "claude-native-reader-config/backups": {
+            "inode": 3240234801,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 96,
+            "mtime_ns": 1791495002205554520,
+            "kind": "directory"
+          },
+          "claude-native-reader-config/backups/.claude.json.backup.1791495002205": {
+            "inode": 3240234802,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 384,
+            "size": 84,
+            "mtime_ns": 1791495002205606936,
+            "kind": "file",
+            "private_metadata_only": true
+          },
+          "claude-native-reader-config/sessions": {
+            "inode": 3240234818,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 448,
+            "size": 64,
+            "mtime_ns": 1791495002369248679,
+            "kind": "directory"
+          },
+          "claude-native-reader-work": {
+            "inode": 3240234792,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 96,
+            "mtime_ns": 1791495001779670262,
+            "kind": "directory"
+          },
+          "claude-native-reader-work/.claude": {
+            "inode": 3240234793,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 96,
+            "mtime_ns": 1791495001779704470,
+            "kind": "directory"
+          },
+          "claude-native-reader-work/.claude/skills": {
+            "inode": 3240234794,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 96,
+            "mtime_ns": 1791495001779754012,
+            "kind": "directory"
+          },
+          "claude-native-reader-work/.claude/skills/ship-checklist": {
+            "inode": 3240234795,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 42,
+            "mtime_ns": 1791495001779752846,
+            "kind": "symlink",
+            "target": "/Users/yheng/.claude/skills/ship-checklist"
+          },
+          "claude-reader.mjs": {
+            "inode": 3240234790,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 3193,
+            "mtime_ns": 1791495001779443428,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "83cf6255add9df622802d2645dd98af35c0dd4aab4874ddb213e2f94d677b143"
+          },
+          "claude-reader.stderr": {
+            "inode": 3240234798,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 0,
+            "mtime_ns": 1791495001797845419,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "claude-reader.stdout": {
+            "inode": 3240234797,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 0,
+            "mtime_ns": 1791495001797778335,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "current-all-package-integrity-preimage.json": {
+            "inode": 3240222070,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 453777,
+            "mtime_ns": 1791494875097419307,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "78b2a029b82b60140a31d33186f0baded9a9c79836d88b959fe862cf552f7233"
+          },
+          "evidence-check.stderr": {
+            "inode": 3240248824,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 201,
+            "mtime_ns": 1791495088608042428,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "3e53b9160e68ac99c2cc0c1b64f3616941be70cfe4ac44ea47feb2e1e35bdb87"
+          },
+          "evidence-check.stdout": {
+            "inode": 3240248823,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 66,
+            "mtime_ns": 1791495088859988193,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+          },
+          "evidence-commit.stderr": {
+            "inode": 3240248850,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 72,
+            "mtime_ns": 1791495091034780705,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "02d71eb6b875f77a19aaf773b946f1ca4417d3629c0b8f344115946c49a5475a"
+          },
+          "evidence-commit.stdout": {
+            "inode": 3240248849,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 137,
+            "mtime_ns": 1791495091411610849,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "411821d65797a52f45a1554126fba1f343c99f99e2232034394e5c27e3e3491f"
+          },
+          "evidence-fetch.stderr": {
+            "inode": 3240249279,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 104,
+            "mtime_ns": 1791495109931554257,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "f447dc7a3ad7455ad2086262eafb6f4a91342f431d3015dc1db40bf187294053"
+          },
+          "evidence-fetch.stdout": {
+            "inode": 3240249278,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 0,
+            "mtime_ns": 1791495107782547099,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "evidence-push.stderr": {
+            "inode": 3240248964,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 451,
+            "mtime_ns": 1791495107778486249,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "4b1f34d00b4791704f57eee31e54438ebcd40ed9a65de437e02c68f7a0e9ebf5"
+          },
+          "evidence-push.stdout": {
+            "inode": 3240248963,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 0,
+            "mtime_ns": 1791495096927451655,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "fixture-install.stderr": {
+            "inode": 3240222072,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 0,
+            "mtime_ns": 1791494875113273913,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "fixture-install.stdout": {
+            "inode": 3240222071,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 280,
+            "mtime_ns": 1791494875156252336,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "7a1e918df66ec4537749746c41cdc777f91f3148bbfb5a4546d4a774ca2c7381"
+          },
+          "fixture-state.json": {
+            "inode": 3240222099,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 512,
+            "mtime_ns": 1791494875170983062,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "242f43a54c66ac35f70c5789804bc2201be7e4438882df26940cfe3b34770fdc"
+          },
+          "hermes-native-fixture": {
+            "inode": 3240212150,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 448,
+            "size": 448,
+            "mtime_ns": 1791495056599221797,
+            "kind": "directory"
+          },
+          "hermes-native-fixture/SOUL.md": {
+            "inode": 3240230595,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 384,
+            "size": 667,
+            "mtime_ns": 1791494891771646701,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "36c1f5a2e92cd1d018311eaf4c8f1e8886672eae78212e033c681d0e3d5d506f"
+          },
+          "hermes-native-fixture/audio_cache": {
+            "inode": 3240230594,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 448,
+            "size": 64,
+            "mtime_ns": 1791494891771362658,
+            "kind": "directory"
+          },
+          "hermes-native-fixture/backups": {
+            "inode": 3240230606,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 96,
+            "mtime_ns": 1791494891865623787,
+            "kind": "directory"
+          },
+          "hermes-native-fixture/backups/config": {
+            "inode": 3240230607,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 96,
+            "mtime_ns": 1791494891866176206,
+            "kind": "directory"
+          },
+          "hermes-native-fixture/backups/config/config.yaml.good.20261009-052811": {
+            "inode": 3240230608,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 110,
+            "mtime_ns": 1791494891861486521,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "d7920edf6b5d910fe61c933fcae7f3362faec3342b0c28fc995859cad47b5cf0"
+          },
+          "hermes-native-fixture/config.yaml": {
+            "inode": 3240239419,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 85,
+            "mtime_ns": 1791495056599105838,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "9b5d56a92ad67488cea2bd72d821c269b456dd1abf1b39bff427a33b6ab6bf9c"
+          },
+          "hermes-native-fixture/cron": {
+            "inode": 3240230586,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 448,
+            "size": 64,
+            "mtime_ns": 1791494891770567530,
+            "kind": "directory"
+          },
+          "hermes-native-fixture/hooks": {
+            "inode": 3240230592,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 448,
+            "size": 64,
+            "mtime_ns": 1791494891771172615,
+            "kind": "directory"
+          },
+          "hermes-native-fixture/image_cache": {
+            "inode": 3240230593,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 448,
+            "size": 64,
+            "mtime_ns": 1791494891771261699,
+            "kind": "directory"
+          },
+          "hermes-native-fixture/logs": {
+            "inode": 3240230588,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 448,
+            "size": 96,
+            "mtime_ns": 1791494891770892197,
+            "kind": "directory"
+          },
+          "hermes-native-fixture/logs/curator": {
+            "inode": 3240230589,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 448,
+            "size": 64,
+            "mtime_ns": 1791494891770890448,
+            "kind": "directory"
+          },
+          "hermes-native-fixture/memories": {
+            "inode": 3240230590,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 448,
+            "size": 64,
+            "mtime_ns": 1791494891770985948,
+            "kind": "directory"
+          },
+          "hermes-native-fixture/pairing": {
+            "inode": 3240230591,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 448,
+            "size": 64,
+            "mtime_ns": 1791494891771078073,
+            "kind": "directory"
+          },
+          "hermes-native-fixture/sessions": {
+            "inode": 3240230587,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 448,
+            "size": 64,
+            "mtime_ns": 1791494891770689405,
+            "kind": "directory"
+          },
+          "hermes-native-fixture/skills": {
+            "inode": 3240212151,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 448,
+            "size": 64,
+            "mtime_ns": 1791495056585543409,
+            "kind": "directory"
+          },
+          "library": {
+            "inode": 3240222073,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 96,
+            "mtime_ns": 1791494875121868781,
+            "kind": "directory"
+          },
+          "library/skills": {
+            "inode": 3240222074,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 96,
+            "mtime_ns": 1791495056695259184,
+            "kind": "directory"
+          },
+          "library/skills/.skills-manager": {
+            "inode": 3240222092,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 192,
+            "mtime_ns": 1791495056700721373,
+            "kind": "directory"
+          },
+          "library/skills/.skills-manager/scenario-skills": {
+            "inode": 3240222095,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 64,
+            "mtime_ns": 1791494875126712092,
+            "kind": "directory"
+          },
+          "library/skills/.skills-manager/scenarios": {
+            "inode": 3240222094,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 96,
+            "mtime_ns": 1791495056709170740,
+            "kind": "directory"
+          },
+          "library/skills/.skills-manager/scenarios/2cd6576c-301a-4d7c-9cfe-90e51baafe33.json": {
+            "inode": 3240239427,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 184,
+            "mtime_ns": 1791495056704920848,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "6960f7264aa2a30fa6bb779a3a1e8980e34e180ec8d387757a31b02a1c93111d"
+          },
+          "library/skills/.skills-manager/schema.json": {
+            "inode": 3240239426,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 90,
+            "mtime_ns": 1791495056695592019,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "396f3f09bde65d886dd0efa6be20798a335262cd45e05cd7ec30d33b4e65f6e9"
+          },
+          "library/skills/.skills-manager/skills": {
+            "inode": 3240222093,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 64,
+            "mtime_ns": 1791495056714461803,
+            "kind": "directory"
+          },
+          "library-fetch.stderr": {
+            "inode": 3240234849,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 112,
+            "mtime_ns": 1791495007806415502,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "617b5f923b49caae9c828ddb52a26c41429b499e738bd060f5b1f9826065e4d9"
+          },
+          "library-fetch.stdout": {
+            "inode": 3240234848,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 0,
+            "mtime_ns": 1791495005913382333,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "library-native-commit.stderr": {
+            "inode": 3240234352,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 0,
+            "mtime_ns": 1791494978790334554,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "library-native-commit.stdout": {
+            "inode": 3240234351,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 49,
+            "mtime_ns": 1791494979277799060,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "36fa7e00e912043c11ab3d70c2b947b47e93f63e945d93232c3811acde4fc7ff"
+          },
+          "library-push.stderr": {
+            "inode": 3240234834,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 101,
+            "mtime_ns": 1791495005909451401,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "42a7e38e39bd20259bf1aa3d05a4283a2f840ded54f21007935768a7accba901"
+          },
+          "library-push.stdout": {
+            "inode": 3240234833,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 0,
+            "mtime_ns": 1791495002906128176,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "live-Claude-original-complete-reader.json": {
+            "inode": 3240234831,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 9331,
+            "mtime_ns": 1791495002878833149,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "815307d57b4fa82b0748cbd766c110604dab4b2c3d0b83abe3a9236738e9b330"
+          },
+          "live-Hermes-original-complete-reader.json": {
+            "inode": 3240234350,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 7975,
+            "mtime_ns": 1791494978747580632,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "6b6296099ae0c9adef443eb8cce4762abfb4da06bdb6bc0bed4c5127a6a74e92"
+          },
+          "live-check.stderr": {
+            "inode": 3240233592,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 0,
+            "mtime_ns": 1791494941976407981,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "live-check.stdout": {
+            "inode": 3240233591,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 173,
+            "mtime_ns": 1791494944416046185,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "2cefa6dbc219b69ffa27dc67110789f23fbae87e978835316f19a3b5cb9c1bf3"
+          },
+          "live-original-preservation.json": {
+            "inode": 3240234169,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 5041,
+            "mtime_ns": 1791494956690902932,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "ed6aac2e6151d418a50e65f0daf01ec497d6966dceec991392ba2ef94429e051"
+          },
+          "live-update.stderr": {
+            "inode": 3240233757,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 0,
+            "mtime_ns": 1791494944421501999,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "live-update.stdout": {
+            "inode": 3240233756,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 128,
+            "mtime_ns": 1791494950653248981,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "f843b1552fd3e20e7414452b20afaa944c80652fd4dda7934374de33f28ddb39"
+          },
+          "native-fixture-retirement.json": {
+            "inode": 3240239430,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 4056,
+            "mtime_ns": 1791495056727388480,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "f53f76c124e15913c27dffa43aa11c9d28b550139bd66369b90e8d292f1833f5"
+          },
+          "native-library-full-remote-acceptance.json": {
+            "inode": 3240239173,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 1009,
+            "mtime_ns": 1791495020403152255,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "9043c80cee446a2cf1d32989e0ce00e71bbac94301bcea5c7538d99325651587"
+          },
+          "official-original-verification.json": {
+            "inode": 3240221961,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 1376,
+            "mtime_ns": 1791494868811521393,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "bc6bdd6b100a0131c5fb3b7caabe45d2b20841cd0316b396354f36d01cf78adf"
+          },
+          "official-public-operations.json": {
+            "inode": 3240221941,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 71788,
+            "mtime_ns": 1791494868810561680,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "13248338c69a234b7034fee3d730ad8bc32d5efb8820cf70905aee7149befbeb"
+          },
+          "operational-fmt-result.json": {
+            "inode": 3240239437,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 536,
+            "mtime_ns": 1791495057065594843,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "61802746a3464927b69b83904af61dfd1c4c1e7dd79ad17364767f11329ebcb9"
+          },
+          "original": {
+            "inode": 3240212138,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 192,
+            "mtime_ns": 1791494849679454934,
+            "kind": "directory"
+          },
+          "original/LICENSE": {
+            "inode": 3240212139,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 1068,
+            "mtime_ns": 1791494849678922099,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "5eaa7e9a7cbdd93b335ae06436647c2340b46b28d8f98f7cd5654b0b7ebc6dad"
+          },
+          "original/SKILL.md": {
+            "inode": 3240212141,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 1806,
+            "mtime_ns": 1791494849679611268,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "fd44d7da89a353a961315335fb463fc614094ecf60484f1910a9f4f8a8960067"
+          },
+          "original/agents": {
+            "inode": 3240212144,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 96,
+            "mtime_ns": 1791494849679253183,
+            "kind": "directory"
+          },
+          "original/agents/openai.yaml": {
+            "inode": 3240212145,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 153,
+            "mtime_ns": 1791494849679285267,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "e78c959f8f6bf60733531d7ea7f397576399d84e41823a3bdb18bd18b65f3bc8"
+          },
+          "original/references": {
+            "inode": 3240212148,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 96,
+            "mtime_ns": 1791494849679484351,
+            "kind": "directory"
+          },
+          "original/references/ship-checklist.md": {
+            "inode": 3240212149,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 1806,
+            "mtime_ns": 1791494849679511476,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "fd44d7da89a353a961315335fb463fc614094ecf60484f1910a9f4f8a8960067"
+          },
+          "original-Manager-Hermes-lifecycle.json": {
+            "inode": 3240230598,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 87099,
+            "mtime_ns": 1791494892327329273,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "afb195e6858422f03fd883ead28fc56465d61c3b298fb9b8ce3cb7f9f38985f1"
+          },
+          "preflight.json": {
+            "inode": 3240212135,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 141118,
+            "mtime_ns": 1791494849678663348,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "2a9de87bc2cecc70454fb5f52e3399b4c0d4ac3c5b6c409f6f01df443644ada5"
+          },
+          "root-Codex-complete-read.json": {
+            "inode": 3240239174,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 6196,
+            "mtime_ns": 1791495020403932841,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "9a600ea0c67488433e4c31238c16ddebd81b2858061c2cbffb213341471be5cf"
+          },
+          "source-change-dry-run.json": {
+            "inode": 3240232876,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 414,
+            "mtime_ns": 1791494916901887079,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "4505fc2e779cb94e433db3d2d260a3a0dd710d273019a61186e377f98dc4e49c"
+          },
+          "source-check.stderr": {
+            "inode": 3240232879,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 201,
+            "mtime_ns": 1791494916983187115,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "3e53b9160e68ac99c2cc0c1b64f3616941be70cfe4ac44ea47feb2e1e35bdb87"
+          },
+          "source-check.stdout": {
+            "inode": 3240232878,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 66,
+            "mtime_ns": 1791494917231790117,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+          },
+          "source-commit.stderr": {
+            "inode": 3240232888,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 72,
+            "mtime_ns": 1791494917391711886,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "02d71eb6b875f77a19aaf773b946f1ca4417d3629c0b8f344115946c49a5475a"
+          },
+          "source-commit.stdout": {
+            "inode": 3240232887,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 204,
+            "mtime_ns": 1791494917476138643,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "58436ff3580deb42215cb6c6bc78ec2495ab30546ca99206dac7869b56d4eba0"
+          },
+          "source-content-remote-acceptance.json": {
+            "inode": 3240233590,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 933,
+            "mtime_ns": 1791494941971012417,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "8c0745a524c8ba333d1e676e69cdde7832a83cca28e117a914a2603741c52922"
+          },
+          "source-fetch.stderr": {
+            "inode": 3240233118,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 104,
+            "mtime_ns": 1791494933558317231,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "f773457d3721d580b6120670671ca463a70e5bfc2528cf73f83f54bdd5bf358c"
+          },
+          "source-fetch.stdout": {
+            "inode": 3240233117,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 0,
+            "mtime_ns": 1791494931658648910,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "source-push.stderr": {
+            "inode": 3240233068,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 93,
+            "mtime_ns": 1791494931654082516,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "fc5c7d2e496aafad9f4945b7b431566d74365decdcea7934e5db0019746e7f6d"
+          },
+          "source-push.stdout": {
+            "inode": 3240233067,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 0,
+            "mtime_ns": 1791494928834386447,
+            "kind": "file",
+            "private_metadata_only": false,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "/Users/yheng/.skills-manager/external/skills-aebe74f61b": {
+          ".": {
+            "inode": 3240222075,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 256,
+            "mtime_ns": 1791495056726189101,
+            "kind": "directory"
+          },
+          ".secret.key": {
+            "inode": 3240222083,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 384,
+            "size": 32,
+            "mtime_ns": 1791494875124425208,
+            "kind": "file",
+            "private_metadata_only": true
+          },
+          ".skills-manager.lock": {
+            "inode": 3240222084,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 103,
+            "mtime_ns": 1791495056725562681,
+            "kind": "file",
+            "private_metadata_only": true
+          },
+          "cache": {
+            "inode": 3240222077,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 64,
+            "mtime_ns": 1791494875121965239,
+            "kind": "directory"
+          },
+          "logs": {
+            "inode": 3240222078,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 64,
+            "mtime_ns": 1791494875121995781,
+            "kind": "directory"
+          },
+          "scenarios": {
+            "inode": 3240222076,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 493,
+            "size": 64,
+            "mtime_ns": 1791494875121940364,
+            "kind": "directory"
+          },
+          "skills-manager.db": {
+            "inode": 3240222079,
+            "device": 16777233,
+            "uid": 501,
+            "gid": 20,
+            "mode": 420,
+            "size": 147456,
+            "mtime_ns": 1791495056726059142,
+            "kind": "file",
+            "private_metadata_only": true
+          }
+        }
+      },
+      "parents_preserved": [
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+        "/Users/yheng/.skills-manager/external"
+      ],
+      "generated_private_stores_metadata_only": true,
+      "no_open_native_holder": true,
+      "evidence_remote_HEAD": "171f6919ceba116693c75982695f5136d0db8163"
+    },
+    "native_final_operational_fixed_point": [
+      {
+        "argv": [
+          "deno",
+          "task",
+          "fmt"
+        ],
+        "exit": 0,
+        "complete_stdout": "AGENTS.md 44ms (unchanged)\nREADME.md 59ms (unchanged)\nprovenance/agents-installed-2026-09-30.md 46ms (unchanged)\ndeno.jsonc 1ms (unchanged)\ntests/markdown-spacing_test.ts 40ms (unchanged)\n",
+        "complete_stderr": "Task fmt prettier --write --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\n",
+        "fixed_point": true
+      },
+      {
+        "argv": [
+          "deno",
+          "task",
+          "check"
+        ],
+        "exit": 0,
+        "complete_stdout": "Checking formatting...\nAll matched files use Prettier code style!\n",
+        "complete_stderr": "Task check prettier --check --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\n",
+        "fixed_point": true
+      },
+      {
+        "argv": [
+          "deno",
+          "task",
+          "fmt"
+        ],
+        "exit": 0,
+        "complete_stdout": "AGENTS.md 44ms (unchanged)\nREADME.md 60ms (unchanged)\nprovenance/agents-installed-2026-09-30.md 49ms (unchanged)\ndeno.jsonc 1ms (unchanged)\ntests/markdown-spacing_test.ts 38ms (unchanged)\n",
+        "complete_stderr": "Task fmt prettier --write --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\n",
+        "fixed_point": true
+      }
+    ],
+    "final_state_preservation": {
+      "154IDs_nativechoices_preserved": true,
+      "source_original_fourfiles_equal": true,
+      "stage_namespace_absent": true,
+      "parents_preserved": true,
+      "original_backup_identity_unchanged": true
+    },
+    "final_changed_public_only_scan": {
+      "native": "gitleaks stdin --redact --no-banner",
+      "exit": 0,
+      "stdout": "",
+      "stderr": "5:32AM INF scanned ~55942 bytes (55.94 KB) in 69.5ms\n5:32AM INF no leaks found\n",
+      "generated_private_stores_excluded": true
     }
   }
 }
