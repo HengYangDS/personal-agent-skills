@@ -4,6 +4,38 @@ This is the one current progress owner. Current native metadata, accepted dated 
 
 ## Current checkpoint — 8 October 2026
 
+The original manual-only `improve-codebase-architecture` v1.3.1 now retains all
+four publisher files and is selected only for Codex and Claude. Original
+Manager 1.40.3, Codex CLI 0.161.0 and Claude 2.1.293 complete same-connection
+catalog discovery, full reads, withdrawal/refusal and identical restoration with
+actual HOME/cwd. The first Claude `null`-return caller defect and immediate
+native restoration remain preserved; only the caller judgment was corrected.
+All 154 Skill rows, 56 Agent rows, 723 literal selected links and 2,675 complete
+package objects retain their hashes, modes and ownership. The root manual
+report and complete existing subagent review recommend test-local acceptance
+deepening, not a broad refactor; final visual review is accepted without claiming
+implemented benefit, all-Agent triggering or running Desktop refresh. The
+original follow-up `grilling` dependency was not renamed or executed.
+
+The existing native recovery map now records exactly the two added choices and
+723-link boundary, preserving every other field. Its normal signed maintainer
+commit `59daee52540c409c3833d8011d15368259cb385b` is accepted on native backup main:
+all 2,027 recursive file/link entries and the complete 411,638-byte map match.
+Device-local automatic-backup identity and configuration are unchanged. Current
+lineage claims are corrected; historical migration and source-restoration
+records remain unchanged. [Complete original public evidence, failures and
+cleanup preview](native-stable-currency-20261006.json#native_20261008_original_manual_architecture_delivery_and_closeout)
+are retained in the existing receipt, without recursively copying its predecessor.
+Signed source publication and exact stage retirement are this batch's next
+operations; the active worktree and user HTML remain retained.
+
+A current original context-mode analysis of the complete 96 MB public receipt
+timed out after 30 seconds; native local parsing succeeded. That failure is
+retained, not retried or used to restart shared servers. Earlier context-mode
+HOME binding and smaller-input acceptance remain distinct. The full goal is
+still active and incomplete; proceed to native same-session/task acceptance and
+changed ETHOS/MEMORY/Fleet deliveries only after this batch closes.
+
 The complete local `agent-workstation-status` candidate now preserves the old
 procedure and adds exact product/source/channel identity before updates, plus the
 distinction between Agent detection, native/shared Skills and explicit Manager
@@ -137,7 +169,7 @@ Current check: 6 October 2026 Asia/Shanghai, through the original installed `man
 
 ## Next actions
 
-At the 7 October 18:04 Asia/Shanghai source-restoration checkpoint, `improve-codebase-architecture` now matches all four original publisher files/notices at stable v1.3.1. The original Manager same-ID update, complete 6,000-byte read and exact prior four-file/source-binding rollback are accepted; zero deployments and all existing selections remain unchanged. The prior CONTEXT.md rewrite is recovery-only. [The bounded receipt](native-stable-currency-20261006.json#native_20261007_matt_original_restoration) retains accepted signed source publication and the exact original Git source-binding restoration; all four current library files and the 6,000-byte native read still match. Actual consumer tasks remain unaccepted. No model trial, GUI action or package expansion is claimed.
+At the 8 October original manual-architecture checkpoint, all four publisher files remain unchanged and the selected Codex/Claude same-connection complete-read/catalog/withdrawal/refusal/restoration journey is accepted. The root manual report and retained subagent review are complete, with no implemented refactor or natural-trigger claim. The original recovery map is signed and fully remote-accepted at `59daee52540c409c3833d8011d15368259cb385b`. Finish this batch through native signed source publication, complete changed-blob/tree readback and exact no-follow stage retirement before another task. Preserve the user HTML, active worktree, all 723 choices and original manual-only constraints. Earlier zero-deployment source restoration remains historical in the [unchanged original receipt](native-stable-currency-20261006.json#native_20261007_matt_original_restoration).
 
 At the 7 October 17:32 Asia/Shanghai checkpoint, the unchanged original Manager/AX route cannot read complete content in the background. Its real Dashboard does render; the Mac is not proved locked. Stop this route until a supported native prerequisite materially changes. Orca is now the original stable 1.4.222 through its fully qualified `stablyai/orca/orca` owner, with native version, signature, Gatekeeper, CLI link, private-store metadata and recovery checks passing. No App, account, model or foreground session was started. The [bounded receipt](native-stable-currency-20261006.json#native_20261007_Orca_stable_and_direct_closeout) owns these exact results.
 
