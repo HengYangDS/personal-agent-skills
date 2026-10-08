@@ -26,8 +26,14 @@ lineage claims are corrected; historical migration and source-restoration
 records remain unchanged. [Complete original public evidence, failures and
 cleanup preview](native-stable-currency-20261006.json#native_20261008_original_manual_architecture_delivery_and_closeout)
 are retained in the existing receipt, without recursively copying its predecessor.
-Signed source publication and exact stage retirement are this batch's next
-operations; the active worktree and user HTML remain retained.
+Signed source delivery `7ba20be05e012358c3da387333884cd72a038de7` is now
+accepted: all 3,751 recursive tree entries, 2,547 file/link paths and all three
+complete changed blobs match; the clean canonical checkout has absorbed that
+HEAD through native fast-forward. Complete terminal publication/readback records
+and the exact final retirement preview are retained in the existing receipt.
+The prescribed no-follow cleanup follows signed retention/readback; actual
+absence is claimed only after execution. The active worktree and user HTML stay
+retained.
 
 A current original context-mode analysis of the complete 96 MB public receipt
 timed out after 30 seconds; native local parsing succeeded. That failure is
