@@ -2,6 +2,6 @@
   "tasks": {
     "fmt": "prettier --write --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts",
     "check": "prettier --check --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts",
-    "test": "deno test --allow-run=deno --allow-read=build,deno.jsonc --allow-write=build tests/markdown-spacing_test.ts",
+    "test": "deno test --allow-run=gtimeout,ps --allow-read=build,deno.jsonc --allow-write=build tests/markdown-spacing_test.ts",
   },
 }

@@ -25,6 +25,8 @@ Run `deno task fmt`, `deno task check` and `deno task test` from this repository
 
 The shared HOME `Language and spacing` clause owns the convention; this checkout does not duplicate it. Publisher packages, shared references, captured originals and generated evidence remain outside both commands so their complete bytes are preserved. Other repositories retain their own native format/check owners.
 
+On this macOS/POSIX host, the test runner uses the original Homebrew `coreutils` `gtimeout` to bound the complete owned task process group, not only its immediate Deno parent. Verify `deno`, `prettier` and `gtimeout` through their existing installation owners; the native test permissions allow only `gtimeout` and `ps`. One focused failure-path regression verifies the child starts, the deadline returns a failure, and the exact child is absent before fixture cleanup. Do not infer Windows or detached-process support from this host test.
+
 ## Use the installed native owner
 
 The original Skills Manager owns library installation, source bindings, preset membership and explicit deployment. Its native configuration is stored in `~/Library/Application Support/skills-manager/repo-config.json`; that file is configuration data, not another manager. On this host, the current physical library is `/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills`. Native status may report its external-state namespace alias as `base_dir`; the package root must remain the physical directory. Resolve it again from original `repo status` and an actual managed link before operating.

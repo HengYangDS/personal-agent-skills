@@ -8,26 +8,25 @@ async function nativeTask(
   task: string,
   directory: string,
   args: string[] = [],
+  timeoutSeconds = 10,
 ) {
-  const child = new Deno.Command("deno", {
-    args: ["task", "--config", "./deno.jsonc", task, ...args],
+  const child = new Deno.Command("gtimeout", {
+    args: [
+      "--signal=KILL",
+      `${timeoutSeconds}s`,
+      "deno",
+      "task",
+      "--config",
+      "./deno.jsonc",
+      task,
+      ...args,
+    ],
     cwd: directory,
     stdin: "null",
     stdout: "piped",
     stderr: "piped",
   }).spawn();
-  const deadline = setTimeout(() => {
-    try {
-      child.kill("SIGKILL");
-    } catch {
-      // The child may have exited at the deadline boundary.
-    }
-  }, 10_000);
-  try {
-    return await child.output();
-  } finally {
-    clearTimeout(deadline);
-  }
+  return await child.output();
 }
 
 async function withFixture(action: (directory: string) => Promise<void>) {
@@ -103,6 +102,55 @@ function equal(actual: string, expected: string) {
     );
   }
 }
+
+Deno.test("native task deadlines terminate owned child processes", async () => {
+  await withFixture(async (directory) => {
+    await Deno.writeTextFile(
+      `${directory}/deno.jsonc`,
+      JSON.stringify({
+        tasks: {
+          deadline: "deno run --allow-write=child-pid.txt linger.ts",
+        },
+      }),
+    );
+    await Deno.writeTextFile(
+      `${directory}/linger.ts`,
+      [
+        "await Deno.writeTextFile('child-pid.txt', String(Deno.pid));",
+        "console.log('owned-child-started');",
+        "await new Promise((resolve) => setTimeout(resolve, 30_000));",
+        "console.log('owned-child-finished');",
+      ].join("\n"),
+    );
+    const began = performance.now();
+    const result = await nativeTask("deadline", directory, [], 1);
+    if (
+      result.success ||
+      result.code !== 137 ||
+      performance.now() - began > 5_000
+    ) {
+      throw new Error("The native task did not fail at its bounded deadline");
+    }
+    const output = decoder.decode(result.stdout);
+    if (
+      !output.includes("owned-child-started") ||
+      output.includes("owned-child-finished")
+    ) {
+      throw new Error("The owned child did not execute the deadline path");
+    }
+    const pid = (await Deno.readTextFile(`${directory}/child-pid.txt`)).trim();
+    if (!/^\d+$/.test(pid)) throw new Error("Invalid owned child identity");
+    const absent = await new Deno.Command("ps", {
+      args: ["-p", pid, "-o", "pid="],
+      stdin: "null",
+      stdout: "piped",
+      stderr: "piped",
+    }).output();
+    if (absent.code !== 1 || absent.stdout.length || absent.stderr.length) {
+      throw new Error("An owned task descendant survived its deadline");
+    }
+  });
+});
 
 Deno.test(
   "front matter, headings and paragraphs have one separating blank line",
