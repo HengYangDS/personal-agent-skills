@@ -57,13 +57,17 @@ unproved. The whole goal stays active and incomplete.
 The lossless representation repair is locally verified: 164 complete public
 record bodies reuse the existing compressed carrier, reducing the receipt by
 8,561,831 bytes without changing any decoded body, name, digest or unrelated
-field. The linked closeout field now preserves all 17 original public stage
-files, including failures and the complete independent nineteen-test result.
-Signed source publication, canonical absorption and exact stage retirement
-remain pending; no package, notice, native configuration or selection changed.
-Close this batch before opening another capability trial. Native Git/forge and
-this conversation own terminal publication evidence without recursive receipt
-copies. The existing consumer, ETHOS, MEMORY and Fleet requirements remain open.
+field. The linked closeout field preserves all 22 complete public stage files,
+including failures, final original checks and the nineteen-test result. Signed
+source `1904aac888fa486e2bc708a23ba330833216d866` has complete 3,751-entry remote
+tree and three-blob readback, plus native canonical fast-forward and full
+2,547-path byte/link/mode parity. After fresh zero-holder and manifest checks,
+all 22 exact scratch files and their root are absent, retiring 2,514,022 bytes.
+Parent, siblings, all 2,833 package objects, 723 links, native rows and private
+configuration metadata remain preserved. No package, notice, configuration or
+selection changed. Native Git/forge and this conversation own terminal forward
+state-correction publication without recursive receipt copies. The existing
+consumer, ETHOS, MEMORY and Fleet requirements remain open.
 
 The complete local `agent-workstation-status` candidate now preserves the old
 procedure and adds exact product/source/channel identity before updates, plus the

@@ -320933,9 +320933,23 @@
       "state": "pending durable native publication/readback and fresh zero-holder check; no deletion yet",
       "stage_inode": 3236472453
     },
-    "publication": "pending native signed source publication and complete remote tree/blob readback",
-    "canonical_absorption": "pending native ff-only and complete file/link/mode parity",
-    "cleanup": "pending; stage currently retained",
+    "publication": {
+      "state": "accepted",
+      "signed_HEAD": "1904aac888fa486e2bc708a23ba330833216d866",
+      "complete_recursive_tree_entries": 3751,
+      "complete_file_link_entries": 2547,
+      "complete_three_changed_blobs_equal": true,
+      "normal_no_force_push": true,
+      "native_Git_andcurrent_conversation_are_terminal_readback_owner": true
+    },
+    "canonical_absorption": {
+      "state": "accepted",
+      "HEAD": "1904aac888fa486e2bc708a23ba330833216d866",
+      "native_ff_only": true,
+      "complete_2547_paths_bytes_links_modes_owners_equal": true,
+      "both_clean_before_state_correction": true
+    },
+    "cleanup": "accepted; exact stage absent",
     "limits": [
       "Exact original timeout process duration and post-processing termination remain unproved.",
       "Initial combined native test capture retains only its tool tail; final independent full test output is retained.",
@@ -320952,6 +320966,23 @@
       "complete_public_stage_scan_exit_zero": true,
       "scan_report_empty": true,
       "scope": "Declared operational source and retained new public stage; no publisher formatting or full historical decoded scan claim"
+    },
+    "exact_cleanup_accepted": {
+      "observed_at_utc": "2026-10-08T12:26:18.502572+00:00",
+      "retention_HEAD": "1904aac888fa486e2bc708a23ba330833216d866",
+      "exact_stage": "/Users/yheng/projects/personal-agent-skills-worktrees/20261006-writing-source-restoration/build/evidence/native-receipt-correction-20261008T1144Z",
+      "exact_stage_absent": true,
+      "regular_files_removed": 22,
+      "regular_bytes_retired": 2514022,
+      "target_directory_removed": true,
+      "parent_inode_preserved": true,
+      "siblings_preserved": [],
+      "full_2833_package_object_parity": true,
+      "all_723_links_and154_rows_56_agents_preserved": true,
+      "private_configuration_metadata_preserved_withoutbody_reads": true,
+      "full_failures_andsources_retained": true,
+      "active_worktree_user_HTML_native_configs_models_credentials_andforeignwork_unchanged": true,
+      "whole_goal_complete": false
     }
   }
 }
