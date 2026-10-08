@@ -258,17 +258,16 @@
       "source_class": "Publisher-linked host terminology adaptation; first author and historical edit chain not inferred.",
       "publisher": {
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "24fe0ef7737efae15c87225755e9f6f5965e4888",
+        "commit": "d81f3a183412e71a5b1e84ca21bc1a35eea03a60",
         "package_path": "skills/engineering/domain-modeling",
         "license": "MIT",
         "root_license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
         "file_git_blobs": {
-          "SKILL.md": "a4438c6879c517d1a08e2b5fbca049b632688dfe",
           "ADR-FORMAT.md": "d7e61f30a9fd8ca70d9ee68f019c2a9ebf2d13f7",
           "GLOSSARY-FORMAT.md": "9c0b4c7a2e8507c23cbb5e0baa66d81699321cc6",
+          "SKILL.md": "a4438c6879c517d1a08e2b5fbca049b632688dfe",
           "agents/openai.yaml": "7f1522d2f11506ee205275ab7c282aa52366ecf6"
-        },
-        "stable_tag": "v1.3.1"
+        }
       },
       "host_adaptation": {
         "selected_package_path": "skills/domain-modeling",
@@ -321,7 +320,16 @@
     ],
     "native_fixture_record": "provenance/native-stable-currency-20261006.json#native_20261009_original_glossary_source_restoration",
     "fixture_native_result": "Original Qwen 0.25.0: thirteen native Manager operations, six complete body results, thirty complete paged file reads, two actual post-withdrawal refusals; original shutdown terminal. Unchanged entry deduplication retained. Failed caller evidence preserved.",
-    "live_migration_status": "Pending original same-ID update after signed source publication and complete readback.",
-    "whole_goal_complete": false
+    "live_migration_status": "Accepted original same-ID Manager source update, complete package/selected-target readback and original native readers; active user-session reload remains separate.",
+    "whole_goal_complete": false,
+    "accepted_published_source_HEAD": "5293b52b1edcb07fbb8a168b47b22f0a9d65a276",
+    "accepted_library_HEAD": "1d197ac0049256d0ba7e3df538264dc4a494576d",
+    "preserved_explicit_target_count": 16,
+    "actual_consumer_reads": {
+      "original_Hermes": "All five publisher package objects read completely through unchanged skill_view; no config/cache reset",
+      "current_Codex": "All five objects read completely through this existing permitted consumer read tool",
+      "Qwen": "Original no-model fixture update/dedup/withdrawal/refusal/restoration/rollback; explicitly unused Agent not activated"
+    },
+    "active_other_session_orGUI_adoption": "Unproved; package update and complete reads do not imply running command-cache refresh"
   }
 }
