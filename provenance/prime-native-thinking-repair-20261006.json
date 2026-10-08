@@ -702,5 +702,149 @@
       "removed_files": 73,
       "removed_directories": 26
     }
+  },
+  "root_native_frozen_glossary_completion_20261008": {
+    "kind": "Source-grounded root native completion of the frozen glossary output; not a rerun or success relabeling of Prime",
+    "observed_at_utc": "2026-10-08T07:33:25Z",
+    "consumer": "Current root Codex conversation; original selected complete domain-modeling source read through native file tools",
+    "scope": "Correct the already-retained inline glossary against its exact frozen source and original task; no file/ADR written in the Architecture Publisher repository, no publisher source changes, no Prime model/configuration/task replay.",
+    "frozen_sources": {
+      "source_revision": "b603a590ba5a8cc722497988ac1db2db96ae5073",
+      "product_contract": {
+        "receipt_key": "public_raw_files.publisher-product-contract-complete.md",
+        "bytes": 31767,
+        "sha256": "6d615a252a7937e766b65e31d35e5ae09223d42cbc32ee80dab104bbc7891d43"
+      },
+      "state_boundaries": {
+        "receipt_key": "public_raw_files.publisher-state-boundaries.md",
+        "bytes": 873,
+        "sha256": "f8c9efc74ffd61901e798f2d096151332b84ac6808d1dfd915caa82178c8e63d"
+      },
+      "task_request": {
+        "receipt_key": "public_raw_files.original-task-message.txt",
+        "bytes": 11606,
+        "sha256": "62dcec56a5d7cd060b7338c197eba1e66114fdd91e56fa618aaa17196cd5e514"
+      },
+      "original_rubric": {
+        "receipt_key": "public_raw_files.task-rubric.json",
+        "bytes": 862,
+        "sha256": "41578d4bad9aa2052b4fc540bd40a7a1648198349a775b895d7ddaf1f54454db"
+      }
+    },
+    "complete_selected_source": {
+      "physical_package": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/domain-modeling",
+      "consumer_path": "/Users/yheng/.codex/skills/domain-modeling",
+      "files": {
+        "SKILL.md": {
+          "bytes": 3331,
+          "sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e"
+        },
+        "CONTEXT-FORMAT.md": {
+          "bytes": 2290,
+          "sha256": "17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13"
+        },
+        "ADR-FORMAT.md": {
+          "bytes": 2733,
+          "sha256": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0"
+        },
+        "LICENSE": {
+          "bytes": 1068,
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+        },
+        "agents/openai.yaml": {
+          "bytes": 101,
+          "sha256": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b"
+        }
+      },
+      "loaded_method": "Complete installed entry and both full in-package format references read before drafting; native permission/source choices unchanged"
+    },
+    "complete_result": {
+      "glossary": {
+        "Source Bundle": {
+          "definition": "The exact selected evidence, its revision and location, with authority attributed to its source. Selection alone provides neither interpretation nor acceptance.",
+          "avoid": [
+            "truth discovery",
+            "semantic model",
+            "acceptance"
+          ]
+        },
+        "Claim Model": {
+          "definition": "An admitted typed carrier of meaning across intended, implemented, observed, governed and published planes. It is not a mandatory separately authored intermediate for every native format.",
+          "avoid": [
+            "mandatory diagram",
+            "universal duplicate",
+            "permission"
+          ]
+        },
+        "Edition": {
+          "definition": "The editorial choices for an audience: questions, required claims, omissions, narrative, visual grammar, scenes and obligations. These choices do not own source truth.",
+          "avoid": [
+            "SVG export",
+            "source assertion",
+            "publication"
+          ]
+        },
+        "Scene": {
+          "definition": "The medium-specific composition expressing an Edition through hierarchy, geometry, routes, typography and interaction. It carries meaning without owning or changing semantic identity.",
+          "avoid": [
+            "semantic authority",
+            "meaning-free layout",
+            "source model"
+          ]
+        },
+        "Artifact": {
+          "definition": "The exact emitted reader-facing representation and its supporting material. Emission alone supplies no qualification, acceptance or publication.",
+          "avoid": [
+            "qualification certificate",
+            "accepted Edition",
+            "live website"
+          ]
+        },
+        "Qualification": {
+          "definition": "A predicate-specific judgment over exact subjects, evidence, verifier, scope and limits. It grants neither general truth nor candidate adoption or publication authority.",
+          "avoid": [
+            "acceptance",
+            "selection",
+            "effect authorization"
+          ]
+        },
+        "Publication": {
+          "definition": "The separately authorized, recoverable installation of selected artifacts at declared destinations. Its recorded effects do not establish source truth or hosted availability.",
+          "avoid": [
+            "rendering",
+            "intent",
+            "automatic approval"
+          ]
+        }
+      },
+      "corrections": [
+        "Claim Model carries typed meaning; it is neither an architecture diagram nor a mandatory duplicate of native sources.",
+        "Edition specifies what an audience should understand and how; an SVG export is an Artifact, not the Edition.",
+        "Qualification judges selected predicates. Named candidate adoption and local effect authorization remain separate decisions.",
+        "A publication receipt attributes bounded effects and decisions; it does not authenticate actors, certify every source claim or prove a website is live."
+      ],
+      "cases": [
+        "An admitted native input supplies selected evidence and a checked source-bound interpretation. The Edition needs no separately authored Claim Model; the disposable native index is not an eighth editable authority, and unsupported meaning still refuses.",
+        "Static and interactive siblings satisfy selected qualification predicates, and the named accepter adopts those exact bytes. The effect authorizer has not authorized installation: the candidate is accepted but unpublished; qualification did not perform either decision."
+      ],
+      "adr_required": false
+    },
+    "semantic_assessment": {
+      "actor": "Root coordinator, source-by-source review; not an independent model judge",
+      "Scene": "Preserves represented meaning and identity while refusing semantic ownership; removes the prior claim that Scene lacks semantic identity.",
+      "Qualification": "Predicate judgment is distinct from adoption and local effect authorization; both required decisions remain separate.",
+      "native_format_case": "Selected native evidence and its checked interpretation suffice without a tracked duplicate Claim Model. A disposable index is not another editable semantic owner.",
+      "qualified_dual_media_case": "The named accepter has adopted exact bytes, but the missing effect authorization leaves publication undone. Qualification is not either decision.",
+      "receipt": "An effect receipt attributes decisions without authenticating actors or proving general source truth or hosted availability.",
+      "source_limits": "This is a completion of the existing frozen task, not a live Architecture Publisher policy revision, deployment claim, statistical natural-trigger proof or claimed Prime quality improvement."
+    },
+    "preserved_prior_verdict": {
+      "Prime_native_execution": "Remains its historical 39.103-second accepted execution",
+      "Prime_semantic_quality": "Remains not fully accepted; all original findings, full native output and failed task budgets are untouched",
+      "no_closed_trial_rerun": true,
+      "no_external_model_or_new_credentials": true,
+      "current_root_compute_cost": "Unknown, not zero"
+    },
+    "next_action": "Keep original Prime semantic/natural-trigger limitations explicit. Reuse the completed source-grounded glossary only with its frozen-source binding; any current product-policy change belongs to its actual source owner. Continue remaining actual-consumer, MCP, ETHOS, MEMORY and Fleet work without another benchmark or controller."
   }
 }
