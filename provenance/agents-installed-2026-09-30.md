@@ -4,6 +4,24 @@ This is the one current progress owner. Current native metadata, accepted dated 
 
 ## Current checkpoint — 8 October 2026
 
+The complete local `agent-workstation-status` candidate now preserves the old
+procedure and adds exact product/source/channel identity before updates, plus the
+distinction between Agent detection, native/shared Skills and explicit Manager
+deployments. A real original npm read returns `justin-calleja/archify` 0.0.4, while
+the selected global command resolves to the complete Manager-owned
+`tt-a1i/archify` v3.0.1; that same-name record is not an update for the selected
+product. Root Codex applies the full candidate to these original public inputs
+without changing any installation. Original Manager same-ID fixture update,
+withdrawal/refusal/restoration and exact old-source rollback pass on the same
+original Codex, Hermes and Claude read-control connections, preserving restrictive
+file modes. Claude's bare fixture catalog did not discover the entry, so this is
+complete native read-control acceptance, not full native Claude task routing or
+natural triggering. Complete original caller failures are retained in the
+[existing host receipt](host-native-owner-review-20261005.json#native_20261008_product_identity_andconsumer_count_repair).
+Signed publication and the live same-source Manager update remain pending at this
+candidate checkpoint. No new controller, model trial, publisher shortening,
+consumer enablement, credential read or foreground operation is performed.
+
 The current root Codex completes the existing frozen Architecture Publisher glossary artifact using the full selected `domain-modeling` procedure and both original format references. All seven definitions, four corrections and two edge cases now preserve Scene's represented identity without granting semantic ownership, and distinguish predicate qualification from named adoption and effect authorization. The 359-word JSON follows the original output contract; the exact four frozen source/request/rubric hashes and all five current package files are verified. The [original Prime receipt](prime-native-thinking-repair-20261006.json#root_native_frozen_glossary_completion_20261008) retains this complete root result without changing any prior field, stream, source or failure. This is a source-grounded artifact repair with coordinator review, not a Prime rerun, independent judge, current product-policy change, deployment or statistical triggering claim. Prime's previous semantic result remains not fully accepted; the current product source path was not resolved, so this task does not write its glossary or reinterpret its policy. No new model trial, source edit, ADR, diagram, credential access or foreground operation occurs.
 
 The original latest-stable Archify 3.0.1 is now callable globally. Original Homebrew exact discovery has no formula/cask; original npm 11.20.0 publishes the existing complete Manager package and its original `bin` through native links, without another source copy or dependency installation. Dry-run adds only Archify; global `doctor` and scenario guidance pass. Original global uninstall removes both aliases and shell resolution refuses while the complete central source remains usable; original npm link restores both aliases and `doctor` passes again. All 312 original regular files / 10,580,151 bytes, modes and owners, ten unrelated global package identities/versions, all 154 Skill rows, 56 Agent rows and 721 choices remain unchanged. The [focused original host receipt](host-native-owner-review-20261005.json#native_20261008_original_Archify_global_command) retains the complete native transaction and full source manifest. This closes the earlier global-command availability gap, not a rendered-diagram, natural-trigger or every-Agent task claim. Skills Manager still owns source updates; withdraw the original global npm aliases before retiring its central package, and resolve destination prefixes afresh for restoration. Exact three-file stage retirement follows durable readback in this batch.
