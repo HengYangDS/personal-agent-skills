@@ -337827,4 +337827,289 @@
       "publisher_packages_are_not_format_inputs": true
     }
   }
+,
+  "native_20261009_exact_MEMORY_test_recovery_and_bounded_convergence": {
+    "record_type": "exact-foreign-test-incident-recovery-independent-acceptance-and-dependent-hold-correction",
+    "observed_at_utc": "2026-10-08T19:32:43Z",
+    "source_preimage_HEAD": "09793e9258e52e6f76c5b782fb0b7069d2e989e1",
+    "physical_library_HEAD": "1d197ac0049256d0ba7e3df538264dc4a494576d",
+    "prior_receipt": {
+      "bytes": 97045576,
+      "sha256": "7cf8def2d2c55a797ef78293a613040c9f9bf4879da8992107134bf8daecd0b5",
+      "fields": 72,
+      "all_existing_fields_and_original_serialized_prefix_preserved": true
+    },
+    "prior_progress": {
+      "bytes": 43651,
+      "sha256": "ba04a9be88e56f20ba95012bc535a2b0bbc6bf1c3199925534c224babbacae52"
+    },
+    "original_incident_reference": {
+      "field": "native_20261007_opencode_directory_recipe_increment",
+      "record": "evidence/doctor-process-ownership-incident.json",
+      "bytes": 2682,
+      "sha256": "589118b5d80ad9333550d6ed37d4434e02f6ddabf1015e1f9f82c5ad9c307583",
+      "original_unchanged": true
+    },
+    "affected_operation": {
+      "owner_thread": "019f747b-048d-7c03-b62c-345a94d1ae46",
+      "native_transcript": "/Users/yheng/.codex/sessions/2026/07/18/rollout-2026-07-18T17-07-26-019f747b-048d-7c03-b62c-345a94d1ae46.jsonl",
+      "pid": 14207,
+      "ppid": 80613,
+      "executable": "/opt/homebrew/Cellar/python@3.14/3.14.8/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python",
+      "cwd": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/runtime/tool-cache/hindsight-cli/0.10.2",
+      "launch_call_id": "call_SVYmo0C0EQTZCa5E56a08aqS",
+      "original_returned_handle": 87577,
+      "effect": "SIGTERM stopped the Python test/deadline wrapper; its original handle returned exit143. It was not the Hindsight production service.",
+      "root_cause": "Foreign CWD was observed but ignored; a generic argv, shared parent and start window were incorrectly accepted as caller ownership.",
+      "cargo_survivor": {
+        "pid": 14231,
+        "observed_ppid_after_wrapper_stop": 1,
+        "test_child_pid": 15423,
+        "observer": "call_t7t0n8j10NsC1dQ0ASu18ecr"
+      },
+      "original_survivor_completion": "call_iLOGiJCTtNxbHUoY2mxFkNBI observed the original cargo finishing 112+2+13 tests, zero failures, and becoming absent; this was not a restart.",
+      "actual_rerun": "call_zWs96X6TAkXl39vCckgi7URc launched the full final CLI and client schema tests. call_i4XA5KS4acpmjxjj9j0AAQDt read native_exit=0 footers, CLI112+2+13 and schema3 passes.",
+      "preserved_failures": [
+        "Original exit143",
+        "call_jZWDLQuKXMEOvgI3OfwH7zHp: write_stdin failed: Unknown process id 43494"
+      ],
+      "test_scope": "cli_profile uses temporary HOME and removes API/profile environment overrides; api_error_surface is source-only. CLI/native failure reads are read-only. This evidence is not blanket production-health or zero-impact proof.",
+      "native_original_launches": {
+        "call_SVYmo0C0EQTZCa5E56a08aqS": {
+          "timestamp": "2026-10-06T19:37:05.924Z",
+          "call_id": "call_SVYmo0C0EQTZCa5E56a08aqS",
+          "native_test_launch": "const r=await tools.exec_command({cmd:\"python3 - <<'PY'\\nimport os,signal,subprocess\\nfrom pathlib import Path\\nlog=Path('/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/hindsight-cli-schema-20261006T1910Z/native-cli-successor-tests.log')\\nargs=['/opt/homebrew/bin/cargo','test','--release','--locked','--offline','--manifest-path','hindsight-cli/Cargo.toml','--bin','hindsight','--test','api_error_surface','--test','cli_profile','--jobs','2']\\nwith log.open('w') as out:\\n p=subprocess.Popen(args,stdin=subprocess.DEVNULL,stdout=out,stderr=subprocess.STDOUT,start_new_session=True)\\n try:p.wait(timeout=600)\\n except subprocess.TimeoutExpired:\\n  os.killpg(p.pid,signal.SIGTERM)\\n  try:p.wait(timeout=3)\\n  except subprocess.TimeoutExpired:os.killpg(p.pid,signal.SIGKILL);p.wait()\\nprint(log.read_text()[-16000:],flush=True)\\nprint('Terminal native exit:',p.returncode,flush=True)\\nraise SystemExit(p.returncode)\\nPY\",workdir:\"/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/runtime/tool-cache/hindsight-cli/0.10.2\",yield_time_ms:1000,max_output_tokens:6500});store(\"hindsightCliSuccessorTestsSession\",r.session_id||null);text(r);\n"
+        },
+        "call_zWs96X6TAkXl39vCckgi7URc": {
+          "timestamp": "2026-10-06T19:39:00.598Z",
+          "call_id": "call_zWs96X6TAkXl39vCckgi7URc",
+          "native_test_launch": "text(await tools.exec_command({cmd:\"python3 - <<'PY'\\nimport os,signal,subprocess\\nfrom pathlib import Path\\nroot=Path.cwd();outroot=Path('/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/hindsight-cli-schema-20261006T1910Z')\\ncommands=[('native-cli-final-tests.log',['/opt/homebrew/bin/cargo','test','--release','--locked','--offline','--manifest-path','hindsight-cli/Cargo.toml','--bin','hindsight','--test','api_error_surface','--test','cli_profile','--jobs','2']),('native-client-final-tests.log',['/opt/homebrew/bin/cargo','test','--release','--locked','--offline','--manifest-path','hindsight-clients/rust/Cargo.toml','--test','schema_enums','--jobs','2'])]\\nfor name,args in commands:\\n env=dict(os.environ,CARGO_TARGET_DIR=str(root/'hindsight-cli/target'))\\n log=outroot/name\\n with log.open('w') as out:\\n  p=subprocess.Popen(args,stdin=subprocess.DEVNULL,stdout=out,stderr=subprocess.STDOUT,env=env,start_new_session=True)\\n  try:p.wait(timeout=180)\\n  except subprocess.TimeoutExpired:\\n   os.killpg(p.pid,signal.SIGTERM)\\n   try:p.wait(timeout=3)\\n   except subprocess.TimeoutExpired:os.killpg(p.pid,signal.SIGKILL);p.wait()\\n  out.write(f'\\\\nCaller receipt: native_exit={p.returncode}\\\\n')\\n print(name, 'native_exit='+str(p.returncode),flush=True)\\n for line in log.read_text().splitlines():\\n  if 'test result:' in line or line.startswith('error:'): print(line,flush=True)\\n if p.returncode:raise SystemExit(p.returncode)\\nPY\",\"workdir\":\"/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/runtime/tool-cache/hindsight-cli/0.10.2\",\"max_output_tokens\":1800,\"yield_time_ms\":1000}));\n"
+        }
+      }
+    },
+    "complete_public_native_witnesses": {
+      "call_SVYmo0C0EQTZCa5E56a08aqS": {
+        "bytes": 459,
+        "sha256": "7fc1e5dbd0dbe20f7f6f31e05574641cc6020b68386d960c74eeed7acc079706",
+        "encoding": "gzip+base64",
+        "content": "H4sIAAAAAAACE6VQQW7DIBC85xVoz44FcWwSrlHOVeWoVVMqC2HSotjgBqy2svz3AlYeUPWyYndmdoadVgiB171yXvQDMAQbvKnWBK9xdSJ7VlCGaV5QcoYsUqXouka3kZie9dNLb/EBHx9P54Moj2Ul8E581gvbjn4YfSC/hg6hKdVo+DOouEKbADdeffvEX7DYBayWNz14JG0/dMqrlpvnYIhiVkTyLXJKWtM6bh6SCeMG0oo5+7vXNP9Dy0F+jOYarsKBcaBbjC97DhmHr3ihGLi5hwVGcowJJaSgZWA45Zy2ZtHuaElpGNqbftdGBKm9KtNIOxofYByh9Nfkw+EeOtS31bz6BUHBNzzLAQAA"
+      },
+      "call_q5LswzVrcyz9YMuh0KtvbW6x": {
+        "bytes": 5961,
+        "sha256": "5e3ce3059a828d8dc48f3f051c0074d3a4ed7fca9b73bd4ccd993b21700b5394",
+        "encoding": "gzip+base64",
+        "content": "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"
+      },
+      "call_t7t0n8j10NsC1dQ0ASu18ecr": {
+        "bytes": 2611,
+        "sha256": "de61a40e8368c313ca8d42e6b6abf05e57233b95daecb1f2d3cae49d7a1bcc7e",
+        "encoding": "gzip+base64",
+        "content": "H4sIAAAAAAACE7VWbW/bNhD+nl9x0L7YQCRR8msMbJ3hOEWALulipSsWpTYl0TYbmRRIqo6X5r/vKNlxmqXrsm6Copi64708d8+JdwcAjuErpg1dFc4AnJCEXTcgLulGwdGg1Ru0W1477P7uHFrVlOb5lGdWsfppeoaI/seAnOlRkP1KhpMy6LNU1dqyNEVpUPkKVwB31dM63BTMmuACxVPDbk2lX8vsCmWTVPHCQCpXRc4My2LxGzoEGysQrwOapVJkOhbnlZNBLJzKxP3hy33dxU66LMUNZhY7g9jpJu15j8TOYeysqyzR6XTn0BkQj9irE5I+arBbbqapzJiV4FoqvuCC4i55wwRKSmFQ1CFtK6yCrZy4rgvj98NRBGfD6PTdGKLxJIK3F+ej8WQCk2gYjQF14lgE7bAVVBHXTwBCsDLgX2qmtL9ZMrHwPVVqUxa+kTJPl5QL7WNNk5y5lKp02W27tEAk3YyqNRd+gn8pVQtp7XfQAey9VPZJ8KX9QsmPLDXapwsmjLtiK6k27lqqG6MY077tm4CQ0C0F/4TbaO4iXvgL1VPmJyXPM18hFohlFaSb0nTJ/CVHUPliadw05z7xAuKFT14ajJMZX7GcUc38jBX6kUarl3RpJ+wFtN8P+v05JoS3RXdyObJYnl/U0L45f70DlPTgMxRlAtqoMjUQKZqyUzGXcIdii8BneHR92F074fb/jyCkYQOY/XC1pko0MkazqhWa1zNoFFQZkPMHaSlKzTIUNUEKSDaQsTktc1MHbFW4WAzgE1WcCqNhNkawDGd6BlRkMDuWablC7O1aMRAMwUV+iDoHZIgNynV/Aq1SH3mzwl3aZ7dFLhXzlB60WoNOHblNoEUwSSbKFbzjbL1LfJu3a/F7iIQLMEuuK21U8zzP7m9tlXdhNiZGYQbNQwDfh4TWfHpk9RGKrfb23UNS+91/v/nDPoPHFbA5zGBJNaKqsAEz4Dg4NMylwtgZGEW5xXSUS8F2gLKkXMwOISmN1dGswpULg/FwiRTON8AXAtHLICttdGArDLbCaIHmG831k+rNvmhd7AIkGsRx7Dy8twswOHCbgNRgimLpIIStBQ2NEJ0VOU9RoJsvt/282W3HnnDB9RIlsy2bZoDEnvOcwZUskJv8D5ZdQ824hm7a0re6Xqe/MwAXpbAGAWlubBa6arcVDhxsMWh8D3Obe+qO378dj6LxMYyGZ8enx3YWVhweXkSnJzgzJ1smu2p9q1x7/4zDsZpUgKSm8zlAeBS2O2EfzpHg0APSsjPzJfH1g6NeJ+u2aULm9CjJvuEvaPdIu9v+9/6emWToz1Wuvf/qD6/wP/XnZf+3x6eIVh63JX99GsH45GS8Ly788sT4yH6wPCNX+XNS24e04NiGX5M+MxS/qXoj5Dpn2YJNE0zon+yQhWUfDpDnle2w8+3Huv4m1kqvXn1NqeKYr/FTuaJTO4B1vSN27r/vwFMqhV6qs011Htkf/GB38IPLaLT3g8/rg/uDPwH2at2eMwoAAA=="
+      },
+      "call_iLOGiJCTtNxbHUoY2mxFkNBI": {
+        "bytes": 11461,
+        "sha256": "a6f5b4bbb767ef7594ad6cb84281cf4b02355214da246f2c38e99723dca599ce",
+        "encoding": "gzip+base64",
+        "content": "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"
+      },
+      "call_zWs96X6TAkXl39vCckgi7URc": {
+        "bytes": 399,
+        "sha256": "4b4cd33f088fa1381d4567142f6cad222b15484e0b5cc1c1991a0f0b5240c2d2",
+        "encoding": "gzip+base64",
+        "content": "H4sIAAAAAAACE5WP3W6EIBCF730KMteugUXdwl3TB2jSbrOblsYYJFuiglmwf8Z3L2D7AL2ZMJwz851ZMoTA61E5344TcAR7vK93BO9wfSSMU8YxKW4YfYY8WmU7DI3uojE9v0+O1ef6eNufB8re72R/0YenB7m57eyn2QfzS+gQWlKNwK9JxRXaBLnx6tMn/6bFLmiP8qonj6Qdp0F51QlzCkAUsyJSUOSUtKZzwtwnCBcG0oo1/z9rESDfZtOHywRwAVVVdxUVkAv4iFdGaPMHBE4KjEl1qCilweGUc9qabbakJSvDp73qizZtGLW9Mo20s/FBxlFKeRNHwPobOtTXbM1+AAp0N3CPAQAA"
+      },
+      "call_jZWDLQuKXMEOvgI3OfwH7zHp": {
+        "bytes": 332,
+        "sha256": "2eba95b807a4be76a6886bc94a0f23ff353816972756caa00dd0e3a0901bd99c",
+        "encoding": "gzip+base64",
+        "content": "H4sIAAAAAAACE52OUWvCMBDH3/spjjyrxLY4kmcFxxxlbMPhKqU0cWTWJCTXdZv43ZdEP8Fejjv+v7vfnTMAguokPbYnSziQnOaL6ZxO6eJlznjBeM5mLC92ZBLRru37RokIpvZzt11unoaHt8dV9fVxX1SHcX33u7ZX2gxoBwzwe5gAzqlG4Y+V8YTSIW5QfmPir1mcQvbcOWURDq3qpaj1NtggPgp0RsHLzmjha10lA681SfuXyb9F0jnjwqHRKZSNR6H0Tc7hVR+1GTVYZzrpPSgBZVGy8iYNdZ9dsj9uAghLTAEAAA=="
+      },
+      "call_i4XA5KS4acpmjxjj9j0AAQDt": {
+        "bytes": 2275,
+        "sha256": "b41d5bbe8993abf82958362bb6dd142941f13ea5af3ac446f02bbf5b4fb119a2",
+        "encoding": "gzip+base64",
+        "content": "H4sIAAAAAAACE+1WXW/bNhR9z68g9JQAkURZ/pKLPRixtxkr0i52u2FVodLUjU1bIgWSSuIF+e+9lOS66bphBYZhDwMEitQ9vOd+HNJ+PCPEs6IEY1lZeRPi9Whv6EfUp8NVlEziZNIfBOP+8Dfv0kE5K4pM5A7YTvu/Tgc/LfuMV+XuYbdLdnQ6/XlmW7SqbVVbBL/DFSGPzegIDxU4F0KiObPw0OJbm1uhbcm1qCzhqqwKsJCn8hckJC5WQoMBMcCVzE0qXzUkk1R6jYuny2/nekw9vq3lHjNLvUnqjYb5OmGpd5l69y5LR5odCb0JDeg4GQwoHceIgAdhM65ycBZcKy02QjLcpfYg0VJLi6Z+lDhjE2xD4vs+eXWz+GFxPX1JVvPlikzfrH7EL6vpavF2Tm7mV/PF69WSIDBNpcUWEQ2mLuyEqH1AophUzBjIXxBKbpko2pnYSKXbaQnM1N38VhQWcE4wghe4ksJscSUkFnMYGyRonyvMFzQSccDyT4hkVtxB5pL8jqIdy3aFLRGFkBuyFVgQsdlanxcCpCV3NIgCSs7DNwa0CQ9bkJuw0moH3JqQbRDjl1AqffDvld5bDWBCp7iI0p5fS6TShhU+VhpnCOcQrmtR5KHGKmIXQqsUmhnfQviMPURmGvTCL0MyuNPYizZy8v0x7w8aCqwOfCAYHdYGyDtVIYH4HfL3xDLktufmwtUnioLhyHQOyE0tpUvdtcOEBuMoWQayLk2gDTl/HlPrJ+y4whyq51v8HGU05qOYjoCzOB5ctE3QHUnc0hy7ryrQ2A4lsxwsNtzg2wkvAyzWIavqddFkl2GP8dwACYIApXLcbhiq2AqLQsn2GGcbQ7YHqDK7BaEzdS+zO1bUTuzW/MV2DbcoxW1mNePQeDCZsKZx0JE7FycPXxPwP6ZfGv19/eLzx4P3ejEjSzx28+6sdaCr6fVsMXOfb+YIvT6ey+mswz2mKd4cqiyZzN10QtyITbDufdmsHHNro+2HNV4O+nCC/0fOypdi/WQ8pXLSn/gs3agXJb0kjv1hj4/8fp70/DFfj/0cBqN8eBsNeJyffODvjK3NaXfb+M84WvWcAEeptcAMtFb6BG9v1wbc6+pbMXf9NmFWuBP0HXTRWl3DsSmM28Yl6uvTafoK/OlPu4y1+r/J/06Tv6lbqffU/RHA8f3Z09lHZ5TxnuMIAAA="
+      }
+    },
+    "complete_unique_original_owner_files": {
+      "native-cli-successor-tests.log": {
+        "bytes": 10672,
+        "sha256": "0bd526d41c2c09077c6a1cb7e5cdda85c308b28d38435485486a4714edb92253",
+        "encoding": "gzip+base64",
+        "content": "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"
+      },
+      "native-cli-final-tests.log": {
+        "bytes": 10345,
+        "sha256": "727f2db48f23cf53afd56be78238f1c432f7191c46a93d5d592d022b50897121",
+        "encoding": "gzip+base64",
+        "content": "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"
+      },
+      "native-client-final-tests.log": {
+        "bytes": 678,
+        "sha256": "f20b26e139accf4bc4a621ff33a40f683e46f413ece3c762b095c8efdd461548",
+        "encoding": "gzip+base64",
+        "content": "H4sIAAAAAAACE3VRS47bMAzd+xRcJgtbcoJM2g66GqAHKNBVUWg0MmOzkSVDpDNNT18mdhcpUC/kp8/7kASAlzxOFCn1MFDqmPpB6hAJk8DFNm1jYWO+MRY21wFTb6aSf2IQNr7XN/WIYy7X+j2XsxRENju7e2qt3dVzoovSfKxDTor0eUDzNlPsTJmT0IhGctZrHwY0D+5GnW2zM/9GYmWybCvQ7wsl4gE7eC0Y0TO+gmY7UUT4nieVp9/Y/QDx6iwb3gIlaNvm6ch3OnydU7qVLciqy5ph9A7TPHJTGDaPeRYVszqZDqdHSt19PBw+hOPeHjH4/f6wraqyGuwXi+q2Qp6weKGcXIfiKbL+Q+7Qobbo6qb5Ld6rcnmWkEeEpmkgnxcy+xGdkES9P2u+xdudEScnA1Jx+T25i48zOkbh/5ILngry4KT4gHc+OxK+01fjm8Bf/iKgjDnKJz1otKbJM2P3DBZOWsaCqE+5LHDUPs0r1pkIKgaVftbdOjedh21sy1VVvfgYsahDQJrUImmLLtqTXySfbfUH9zX6o6YCAAA="
+      },
+      "native-real-read-acceptance.json": {
+        "bytes": 947,
+        "sha256": "50dfff3a7f3272efe8e473b3712af6652fb000872a01e9a7e07f4779fb2d6260",
+        "encoding": "gzip+base64",
+        "content": "H4sIAAAAAAACE+1TTU/DMAy971dUPS9Lm+6r+x1wAaEqS7w10CaT4w6maf8dN0hsAnFA4sjFcvzes+xn5TzJslxTvslyVailKAtRLO/KelPVm/niIZ+OOIK2kSmP/Miyc4pcNqHvtbejtnOREjcB8ObGjsVnYeu8xtNIlPcRMMpTC34vDxiewVCUeg+eRA99wJN4DfhCCBDlOFFZFEoM3h1ZpjthgueM6QbkdnCdlTh4cj1ICoFhbVqQrfM2un1LwnROFrOymKkvRdLchCRCBzreKK5LhAOgJhd849KKpSprVVeVWCqzEnNbK7E227WwsFjZ5a5cmMpe1ZE0DaNn+U67Dm6QMBAbByOEsEOIbfNBaQAx4JVoAm/GNHX18aD37GQa6sBKwCOMsxEOcGO+NpRaDgiNBeIsfqMn9mX640HZnP97/u09f3MYjk/p6/UDpaEZ3ekuwuQyeQdUmsGoswMAAA=="
+      }
+    },
+    "original_owner_file_directory": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/hindsight-cli-schema-20261006T1910Z",
+    "accepted": {
+      "exact_interrupted_job_identity": true,
+      "original_survivor_result_and_full_explicit_rerun": true,
+      "native_readonly_list_get_preserved_failure_semantics": true,
+      "narrow_incident_test_recovery": "Independently accepted from original operation-specific evidence. No restart or further recovery rerun is required for this tested scope.",
+      "all_MEMORY_product_complete": false,
+      "production_zero_impact_claim": false,
+      "every_active_Agent_retrospective_applied": false
+    },
+    "owner_coordination": {
+      "user_authorized_exact_handoff": "Existing MEMORY owner was notified, including corrected survivor-versus-rerun identity.",
+      "separate_owner_acknowledgement": "Pending at this acceptance boundary; it is not substituted by generic MEMORY transactions. Any newly demonstrated exact residual reopens only this incident scope."
+    },
+    "bounded_incident_residue": {
+      "root": "/var/folders/sq/_3r9tn5n579fvx8x1y_r9wfr0000gn/T",
+      "original_window_epoch": [
+        1791315420,
+        1791315605
+      ],
+      "names": [
+        "hindsight-profile-test-*",
+        "hindsight-cli-test-*"
+      ],
+      "matching_exact_incident_candidates": [],
+      "metadata_only": true,
+      "no_file_content_read_or_deletion": true,
+      "limit": "No global temporary-root cleanup or proof about unrelated jobs."
+    },
+    "Hermes_current_native_owner_receipt": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/markitdown-obsidian-department-intake-20261009/Hermes-current-native-UI-preservation-and-skill-boundary.json",
+      "bytes": 1589,
+      "sha256": "e31ecf352fe938ae1bb5c43a54e1d3b7e02353aad100bb2f508fd393b7293f4d",
+      "encoding": "gzip+base64",
+      "content": "H4sIAAAAAAACE3VUS2/jNhC+51cMcupiI1vy295T0Uv3UPTQzZmgqZHEhia1fNgJFvvfO0NRTlqgpzjivL7HzI8HgEePyvlWxLcRH0/wqJL3aGPlvO61lab6Hf0FQ/X8tTq7ZFvp3yqPsj1L9fL4xAXczaIXceCvXKFujt1+3R2r46Gpq/16V1cSm6Y6yk29O0jV7ZtDyTwH9FdshYwiRcXJq3q1qyitPnxrDqft/rRuFvum2W4On+v6VNdTohxHMco4cMby13E0WsmonQ3LadoFBZRIFZM0IqBBFalTwBAocG7V1PVWrOrtZrUR9a497nZT2hU9hwnlbPTOCE0/J2LE81dOvtaLVbPYwi+fN8fDZv1pv8XjYV2y51BLQ12RMoRUihufDXMcfcKpi86fxOjxql0KIrxoY3LwGKVVWZDf3GU0GBFad5HaVhfXotG2B+rg35YeO6RmVB5SwCe4aOpj+6rTBoEeU5DmCaZJ4Kbj0Hp5k2Z+Amlb+h2i89iCksYEIPJQetAW5sGAeGBKMskL+Dbge86HATyOzkdIVg3S9tgumT4mwmNM3mJ76qQJ+AWsgy4ZU0V8jVUJhjS2kmDqAN9JMt1p+nZ+gzjQl8kpU/uJYwLrRbKByxOkLjKL/N9HgqeHeQrr+PdIdUV0gpC1OHF8j7dOKPLSC+k9Jh57NFKxPqRBJO/Yu4EE45c+F+90L5wXwSVPwTev47+LImtPe0PjTtKyD2mQLO+fZc8gyAtWVI3CGSbMtGSiCoTC0fJdx2XRcVn0yHoW/7EhfHXVeCtqZf6+kMpqYL5nmSCkbE+mnjiiyZGatCADdFKbRFWdB0tlikTvBi1iWNJxdrvM4zO054CkHgK+6hDZsfNNgb/Y5wH+kFb26GHeTvKb+7vAZxzTMsO0FRkHHSCKl/TcXnTklP+hrZrUgE6/kvXIctkddGzyRDNB2R9LrvzEnszEwJh8nxFfSW/6Q4dGDQUo7wPeRCQgNHhez/9yvcxFqZaFM97bttTXu9QPuf+diOImyDc0Y54IIxLvBihIBpLjI/CRDrDkQTk1r9S7oNm+JLpP87qw9yc6BfmWjw69RX1BumvRXTOWu2PZcqJ3dDdVOT70mlf34efDP149Z0I1BgAA"
+    },
+    "Hermes_dependent_hold": {
+      "owner_thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+      "actual_original_session": "20261005_205424_06d966",
+      "owner_report": "The current Desktop composer has an unsent user draft. Its native owner found no supported direct skill_view RPC; side-question and background-agent routes do not qualify the original same connection.",
+      "next_native_action": "After the draft naturally submits/clears, the sole Hermes writer runs the original same-connection model skill_view over the selected changed-content fixture, withdrawal refusal and exact restore; alternatively use a newly documented original direct tool interface.",
+      "preserved": "No draft text copied, composer overwrite, new connection/agent, cache purge, source/config/session edit or foreground takeover.",
+      "held_scope_only": "Same-connection changed-full-body acceptance. Previously accepted complete source and fresh-reader refusal/restoration remain closed."
+    },
+    "Kernel_custody_boundary": {
+      "existing_receipt": "provenance/kernel-current-native-retirement-20261005.json",
+      "previously_recorded_parent_presence": "2026-10-08T04:56:34Z recovery_metadata_only; metadata observation, no archive contents verified.",
+      "three_0505_witnesses": "call_CoE8yq6YwljNOPWcXxJk4mRF, call_kpFJwqPUX3unKK9Q7tC0MwNc, call_shJnhhBo0MnZAR5QnEc8p5se only show retired-source child absent. They do not prove the recovery parent disappeared by 05:05.",
+      "exact_parent_absence_first_resolved_witness": "2026-10-08T12:08:39.655Z call_r16lHE75Q70hN8Vkrj2HtYV3: EXACT_RECOVERY_PATH_METADATA {'exists': False}",
+      "current_exact_absent_paths": [
+        "/Users/yheng/projects/agentic-skill-kernel-records",
+        "/Users/yheng/projects/agentic-skill-kernel-records/recovery",
+        "/Users/yheng/projects/agentic-skill-kernel-records/recovery/20260926T210812Z-retirement"
+      ],
+      "unproved": "Historic full source/all-refs Git/configuration/admin archive custody and actual relocation/deletion owner remain unproved. Retired remote repositories do not supply this recovery proof.",
+      "next_action": "Resolve only the original archive custody witness and retained destination through the existing retirement owner; no repeated generic filesystem search, archive reconstruction or inferred deletion."
+    },
+    "convergence_strategy": {
+      "frozen_scope": "Retain all eight existing required outcomes and explicit unused/denied choices; no new capability-shopping or framework prerequisite.",
+      "close_next": "Finish one operation-specific acceptance with its complete evidence, native quality, signed publication/readback and exact residue before taking another batch.",
+      "reopen_only": "Materially changed source, stable implementation, supported interface or a newly proved affected-surface defect.",
+      "held_scope": "Name the owner, exact original next operation, acceptance/recovery and release trigger; a hold affects only dependent claims and is never renamed complete.",
+      "next_independent_priorities": [
+        "Actual useful selected Skill task and natural-trigger evidence",
+        "Existing RepoWise/ToolHive semantic, identity/argument-consent boundary",
+        "Installed governed ETHOS Agent/Lease/proof and adopter journey",
+        "Original archive custody and admitted noninterrupting Fleet/native-owner currency"
+      ],
+      "current_Codex_narrow_Skill_use": "Loaded the original complete convergence-engine procedure for this user's convergence request; used exact native evidence to close the affected job rather than launch generic MEMORY tests or new controllers. This is actual root-task use, not all-consumer natural-trigger qualification."
+    },
+    "review_date": "2026-10-09 at the next safe active boundary after materially changed owner evidence",
+    "housekeeping": {
+      "new_services_sessions_branches_worktrees_source_copies": false,
+      "foreign_state_untouched": true,
+      "only_owned_public_scan_delta_may_be_retired_after_evidence_preservation": true
+    },
+    "whole_goal_complete": false,
+    "original_declared_native_operational_gate": {
+      "formatter": {
+        "exit": 0,
+        "complete_output": "Task fmt prettier --write --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\nAGENTS.md 42ms (unchanged)\nREADME.md 56ms (unchanged)\nprovenance/agents-installed-2026-09-30.md 37ms\ndeno.jsonc 1ms (unchanged)\ntests/markdown-spacing_test.ts 37ms (unchanged)\n"
+      },
+      "check": {
+        "exit": 0,
+        "complete_output": "Task check prettier --check --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\nChecking formatting...\nAll matched files use Prettier code style!\n"
+      },
+      "test": {
+        "exit": 0,
+        "complete_output": "Task test deno test --allow-run=deno --allow-read=build,deno.jsonc --allow-write=build tests/markdown-spacing_test.ts\nrunning 19 tests from ./tests/markdown-spacing_test.ts\nfront matter, headings and paragraphs have one separating blank line ... ok (685ms)\nblockquote paragraphs use one prefixed blank line without padding ... ok (631ms)\ntight list items and their nested code stay tight ... ok (588ms)\nmulti-paragraph list items keep their semantic separation ... ok (518ms)\nmulti-paragraph list items retain a separator before the next item ... ok (497ms)\nnumbered continuation lists keep their explicit paragraph boundary ... ok (570ms)\ntop-level lists and fenced code have one separating blank line ... ok (668ms)\ntables are separated from prose and following blockquotes ... ok (633ms)\nfile boundaries have no padding and one final newline ... ok (552ms)\nprose spacing does not compress Python declarations inside fences ... ok (530ms)\nexisting prose wrapping and Chinese text are preserved ... ok (618ms)\nthe declared formatter is unchanged at its fixed point ... ok (1s)\ntight list headings do not acquire loose-list padding ... ok (982ms)\nindependent blockquotes pass the declared check after formatting ... ok (641ms)\nreal-file fix and check refuse ambient formatter, editorconfig and ignore overrides without mutation ... ok (1s)\ndeclared default fix and check leave publisher and captured sources unchanged ... ok (455ms)\nthematic breaks use one separator on each side ... ok (653ms)\nnested blockquote separators retain their current quote depth ... ok (727ms)\nbyte-exact embedded Markdown uses the original formatter ignore control ... ok (700ms)\n\nok | 19 passed | 0 failed (13s)\n\n"
+      },
+      "fixed_point": {
+        "exit": 0,
+        "complete_output": "Task fmt prettier --write --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\nAGENTS.md 66ms (unchanged)\nREADME.md 86ms (unchanged)\nprovenance/agents-installed-2026-09-30.md 59ms (unchanged)\ndeno.jsonc 2ms (unchanged)\ntests/markdown-spacing_test.ts 50ms (unchanged)\nTask check prettier --check --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\nChecking formatting...\nAll matched files use Prettier code style!\n"
+      },
+      "gitleaks_public_delta": {
+        "exit": 0,
+        "complete_output": "3:33AM INF scanned ~125102 bytes (125.10 KB) in 63.4ms\n3:33AM INF no leaks found\n",
+        "exact_scope": "Added JSON delta and completely decoded public witnesses plus affected public progress; no credential/store scan."
+      }
+    },
+    "caller_failure_preserved": {
+      "effect": "The first read-only dry-run was passed through JSON shell quoting, which left literal newline escapes and returned SyntaxError before any effect. Corrected to literal shell argument quoting; exact asserted dry-run passed before writes.",
+      "source_mutated_on_failed_dry_run": false
+    },
+    "public_scan_exact_housekeeping": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/native-stable-supply-20261006/incident-closure-public-delta-20261009",
+      "controlled_manifest": [
+        {
+          "name": "public-delta.json",
+          "bytes": 34071,
+          "sha256": "5293fe5946f256f874e4dc1e12992ceb31edbae5add9f4fd874dd383e6879cac",
+          "mode": "0600"
+        },
+        {
+          "name": "decoded-public-witnesses.txt",
+          "bytes": 91031,
+          "sha256": "1dbc0d714a6a8794ae79544b7ad359f66e8193adee1a54aa00281c5a38720664",
+          "mode": "0600"
+        }
+      ],
+      "public_delta_and_decoded_witnesses_preserved_in_this_existing_receipt": true,
+      "scratch_disposable_after_native_scan": true,
+      "native_no_follow_cleanup": "Unlink only the two hash/mode-qualified files and rmdir only their empty owned child; preserve existing parent and all foreign siblings.",
+      "acceptance": "Exact scratch no longer exists and original parent remains; no caller process or session remains."
+    },
+    "original_native_publication_preflight": {
+      "public_no_credential_probe": {
+        "exit": 128,
+        "complete_output": "fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "no_prompt": true,
+        "no_ref_or_source_mutation": true
+      },
+      "correction": "The repository is not anonymously fetchable in this context; preserve its original native gh credential helper instead of disabling it. No auth login, credential read/copy or scope change.",
+      "original_native_configured_fetch": {
+        "argv": [
+          "git",
+          "fetch",
+          "--no-prune",
+          "--no-prune-tags",
+          "--no-tags",
+          "--refmap=",
+          "https://github.com/HengYangDS/personal-agent-skills.git",
+          "refs/heads/main:refs/remotes/origin/main"
+        ],
+        "exit": 0,
+        "stdout": "",
+        "stdin_closed": true,
+        "caller_deadline_seconds": 90,
+        "GH_PROMPT_DISABLED": "1",
+        "GIT_TERMINAL_PROMPT": "0",
+        "source_and_origin_HEAD": "09793e9258e52e6f76c5b782fb0b7069d2e989e1"
+      },
+      "native_signed_publication_owner": "Configured maintainer identity used per invocation; original backup identity/key/history remain untouched."
+    }
+  }
 }
