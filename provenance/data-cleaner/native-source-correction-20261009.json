@@ -1224,7 +1224,7 @@
     "review_date": "2026-10-16",
     "exit_condition": "Original upstream contribution merged/closed and branch/fork no longer needed; exact native retirement requires current consumer verification"
   },
-  "exact_cleanup_status": "pending public evidence promotion",
+  "exact_cleanup_status": "accepted",
   "whole_goal_complete": false,
   "receipt_size_policy": "No recursive or duplicate manifests in the existing >100MB aggregate receipt; it gets an exact pointer to this existing package evidence.",
   "public_evidence_native_scan": {
@@ -4416,5 +4416,39 @@
     "public_unique_evidence_owner": "provenance/data-cleaner/native-source-correction-20261009.json",
     "private_generated_stores_metadata_only": true,
     "native_fixture_released": true
-  }
+  },
+  "exact_cleanup_accepted": {
+    "at_utc": "2026-10-08T22:22:10.497682+00:00",
+    "plan_remote_HEAD": "1cd2bcb24dcb7f237eda872f4a609d2a61f3d55c",
+    "complete_plan_evidence_remote_readback": true,
+    "removed": {
+      "files": 272,
+      "links": 0,
+      "directories": 149,
+      "regular_bytes": 4549609
+    },
+    "roots_absent": [
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/data-original-qualification-20261009",
+      "/Users/yheng/.skills-manager/external/skills-8b84faeaa7"
+    ],
+    "parents_preserved": [
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+      "/Users/yheng/.skills-manager/external"
+    ],
+    "native_no_holders_before_delete": true,
+    "method": "Exact no-follow hash/mode/inode/metadata manifest; files then deepest-empty directories; no private generated content or hashes read",
+    "foreign_user_sessions_or_live_bindings_removed": false
+  },
+  "final_current_state_acceptance": {
+    "at_utc": "2026-10-08T22:22:40.014419+00:00",
+    "154IDs_choices_preserved": true,
+    "2212unrelated_object_content_modes_owners_preserved": true,
+    "3literal_link_inodes_preserved": true,
+    "source_and_live_all3files_equal": true,
+    "exact_stage_namespace_absent": true,
+    "parents_preserved": true,
+    "retired_host_patch_absent": true,
+    "whole_goal_complete": false
+  },
+  "next_action": "A3 closed; advance only independent B actual task/trigger/warm-session/MCP/ETHOS and other native owner-bound requirements. Open PR #6 review remains maintainer-owned on 2026-10-16."
 }
