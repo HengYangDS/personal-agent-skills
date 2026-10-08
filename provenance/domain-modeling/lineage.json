@@ -1,51 +1,50 @@
 {
   "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
   "package": "domain-modeling",
-  "observed_at_utc": "2026-09-30T04:35:44.823444+00:00",
-  "source_class": "Publisher-linked host terminology adaptation; first author and historical edit chain not inferred.",
+  "observed_at_utc": "2026-10-08T17:47:18.159528+00:00",
+  "source_class": "Complete original publisher package; unchanged root MIT notice included. Historical host terminology substitution is retired, not original authorship.",
   "publisher": {
     "repository": "https://github.com/mattpocock/skills",
-    "commit": "d81f3a183412e71a5b1e84ca21bc1a35eea03a60",
+    "commit": "24fe0ef7737efae15c87225755e9f6f5965e4888",
     "package_path": "skills/engineering/domain-modeling",
     "license": "MIT",
     "root_license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
     "file_git_blobs": {
+      "SKILL.md": "a4438c6879c517d1a08e2b5fbca049b632688dfe",
       "ADR-FORMAT.md": "d7e61f30a9fd8ca70d9ee68f019c2a9ebf2d13f7",
       "GLOSSARY-FORMAT.md": "9c0b4c7a2e8507c23cbb5e0baa66d81699321cc6",
-      "SKILL.md": "a4438c6879c517d1a08e2b5fbca049b632688dfe",
       "agents/openai.yaml": "7f1522d2f11506ee205275ab7c282aa52366ecf6"
-    }
+    },
+    "stable_tag": "v1.3.1"
   },
   "host_adaptation": {
     "selected_package_path": "skills/domain-modeling",
     "original_file_for_local": {
       "SKILL.md": "SKILL.md",
-      "CONTEXT-FORMAT.md": "GLOSSARY-FORMAT.md",
       "ADR-FORMAT.md": "ADR-FORMAT.md",
+      "GLOSSARY-FORMAT.md": "GLOSSARY-FORMAT.md",
       "agents/openai.yaml": "agents/openai.yaml"
     },
-    "changed_local_paths": [
-      "CONTEXT-FORMAT.md",
-      "SKILL.md"
-    ],
-    "description": "The selected package retains the installed CONTEXT.md vocabulary where the publisher package uses GLOSSARY.md. This is not represented as a publisher original.",
+    "changed_local_paths": [],
+    "description": "No publisher semantic, filename or formatting changes. Complete original root MIT notice is packaged unchanged. Repository-local instructions retain their authority; existing project documents are not renamed.",
     "complete_current_package_preserved": true
   },
   "selected_package": {
     "files_sha256": {
-      "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
-      "SKILL.md": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
-      "CONTEXT-FORMAT.md": "17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13",
+      "SKILL.md": "7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3",
       "ADR-FORMAT.md": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0",
-      "agents/openai.yaml": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b"
+      "GLOSSARY-FORMAT.md": "21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801",
+      "agents/openai.yaml": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b",
+      "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
     },
     "file_count": 5,
-    "publisher_license_included": true
+    "publisher_license_included": true,
+    "publisher_sources_byte_exact": true
   },
   "task_baseline": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mattpocock-migration-2026-09-30/before-task.json",
-  "deployment_plan": "Preserve existing seven-agent exposure",
-  "acceptance_limit": "Ownership and byte/mode parity accepted. One matched Codex architecture task read codebase-design and domain-modeling before and after; broader task benefit and non-Codex model behavior remain unverified.",
-  "update_boundary": "Review upstream changes against this exact commit and the complete selected package. Never blindly overwrite the host adaptation.",
+  "deployment_plan": "Preserve the current sixteen explicit Manager selections and all independent native references; do not broaden deployment.",
+  "acceptance_limit": "Complete stable publisher source and original native fixture update/withdrawal/refusal/restoration/rollback accepted. Live migration and affected reader acceptance are recorded separately; useful-task benefit, natural triggering and active-user-session refresh are not implied.",
+  "update_boundary": "Compare the complete latest stable publisher package, preserve source notices and explicit choices, and use the original Manager same-ID update. No nonessential publisher edits, force replacement or remove/reinstall. Qualify original native references, complete reads and rollback; retain current project-local policy.",
   "manager_migration_2026_09_30": {
     "accepted_at_utc": "2026-09-30T04:38:48.076878+00:00",
     "versioned_source_commit": "f0c43c4",
@@ -249,5 +248,80 @@
     },
     "limits": "One natural positive call and one completed near-miss do not qualify reliable positive-task usefulness, Skill-attributable benefit, running GUI, other-Agent tasks or independent-host acceptance.",
     "current_scope_boundary": "The project advanced concurrently to f09634400c57a3f872a5e06f52d90f8c9b1b88de; all three full frozen task inputs still match byte-for-byte. Preserve foreign work; this HEAD advance neither reruns the closed pair nor establishes acceptance of the whole new project."
+  },
+  "original_source_restoration_2026_10_09": {
+    "observed_at_utc": "2026-10-08T17:47:18.159528+00:00",
+    "source_preimage_HEAD": "ae3a32ac54dc1db3f72fa1fb11011862f2d00c92",
+    "reason": "Only CONTEXT/GLOSSARY substitution was detected. No official limitation or user requirement needs this vendor semantic change; original full sources and repository-local instruction authority suffice. Existing projects/documents are not changed.",
+    "previous_active_fields": {
+      "observed_at_utc": "2026-09-30T04:35:44.823444+00:00",
+      "source_class": "Publisher-linked host terminology adaptation; first author and historical edit chain not inferred.",
+      "publisher": {
+        "repository": "https://github.com/mattpocock/skills",
+        "commit": "24fe0ef7737efae15c87225755e9f6f5965e4888",
+        "package_path": "skills/engineering/domain-modeling",
+        "license": "MIT",
+        "root_license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "file_git_blobs": {
+          "SKILL.md": "a4438c6879c517d1a08e2b5fbca049b632688dfe",
+          "ADR-FORMAT.md": "d7e61f30a9fd8ca70d9ee68f019c2a9ebf2d13f7",
+          "GLOSSARY-FORMAT.md": "9c0b4c7a2e8507c23cbb5e0baa66d81699321cc6",
+          "agents/openai.yaml": "7f1522d2f11506ee205275ab7c282aa52366ecf6"
+        },
+        "stable_tag": "v1.3.1"
+      },
+      "host_adaptation": {
+        "selected_package_path": "skills/domain-modeling",
+        "original_file_for_local": {
+          "SKILL.md": "SKILL.md",
+          "CONTEXT-FORMAT.md": "GLOSSARY-FORMAT.md",
+          "ADR-FORMAT.md": "ADR-FORMAT.md",
+          "agents/openai.yaml": "agents/openai.yaml"
+        },
+        "changed_local_paths": [
+          "CONTEXT-FORMAT.md",
+          "SKILL.md"
+        ],
+        "description": "The selected package retains the installed CONTEXT.md vocabulary where the publisher package uses GLOSSARY.md. This is not represented as a publisher original.",
+        "complete_current_package_preserved": true
+      },
+      "selected_package": {
+        "files_sha256": {
+          "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "SKILL.md": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+          "CONTEXT-FORMAT.md": "17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13",
+          "ADR-FORMAT.md": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0",
+          "agents/openai.yaml": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b"
+        },
+        "file_count": 5,
+        "publisher_license_included": true
+      },
+      "deployment_plan": "Preserve existing seven-agent exposure",
+      "acceptance_limit": "Ownership and byte/mode parity accepted. One matched Codex architecture task read codebase-design and domain-modeling before and after; broader task benefit and non-Codex model behavior remain unverified.",
+      "update_boundary": "Review upstream changes against this exact commit and the complete selected package. Never blindly overwrite the host adaptation."
+    },
+    "current_manager_id": "19f7308f-204e-4e5b-83b6-31320997ee21",
+    "current_explicit_agents": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "jetbrains_codex",
+      "junie",
+      "kimi",
+      "muse_code",
+      "omp_agent",
+      "opencode",
+      "qoder",
+      "qwen_code",
+      "trae_cn",
+      "workbuddy"
+    ],
+    "native_fixture_record": "provenance/native-stable-currency-20261006.json#native_20261009_original_glossary_source_restoration",
+    "fixture_native_result": "Original Qwen 0.25.0: thirteen native Manager operations, six complete body results, thirty complete paged file reads, two actual post-withdrawal refusals; original shutdown terminal. Unchanged entry deduplication retained. Failed caller evidence preserved.",
+    "live_migration_status": "Pending original same-ID update after signed source publication and complete readback.",
+    "whole_goal_complete": false
   }
 }
