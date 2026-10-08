@@ -369959,8 +369959,157 @@
     "all_fields_semantically_unchanged": true,
     "serialized_prefix_unchanged": true
   },
-  "exact_cleanup_accepted": false,
-  "cleanup_next_action": "After signed evidence publication and complete remote readback, refresh the exact no-follow stage/namespace metadata and public hashes; remove only this retired fixture and fixture namespace after holder absence. Update this same receipt field after exact cleanup.",
+  "exact_cleanup_accepted": {
+    "record_type": "exact-owned-original-Sentry-fixture-absence-and-preservation-acceptance",
+    "observed_at_utc": "2026-10-08T20:21:20.849631+00:00",
+    "status": "passed",
+    "exact_stage_absent": true,
+    "exact_fixture_namespace_absent": true,
+    "roots": [
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009",
+      "/Users/yheng/.skills-manager/external/skills-33dafdacf3"
+    ],
+    "both_existing_parents_preserved": true,
+    "live_namespace_and_physical_library_preserved": true,
+    "native_library_clean_and_history_unchanged": true,
+    "original_literal_selected_links_and_complete_sources_preserved": true,
+    "native_holder_checks": [
+      {
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=2s",
+          "30s",
+          "/usr/sbin/lsof",
+          "-t",
+          "+D",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009"
+        ],
+        "exit_code": 1,
+        "complete_stdout": "",
+        "complete_stderr": ""
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "--signal=TERM",
+          "--kill-after=2s",
+          "30s",
+          "/usr/sbin/lsof",
+          "-t",
+          "+D",
+          "/Users/yheng/.skills-manager/external/skills-33dafdacf3"
+        ],
+        "exit_code": 1,
+        "complete_stdout": "",
+        "complete_stderr": ""
+      }
+    ],
+    "frozen_manifest_exactly_revalidated_before_any_unlink": true,
+    "regular_files_removed": 62,
+    "empty_directories_removed": 30,
+    "objects_removed": 92,
+    "complete_removed_path_set": [
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/library/skills/.skills-manager/scenarios/881d1d69-5c15-44af-ab52-a97f8fae3d4f.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/library/skills/.skills-manager/schema.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/claude-native-reader-config/plugins/installed_plugins.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/claude-native-reader-config/backups/.claude.json.backup.1791489406912",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/source/LICENSE",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/source/SKILL.md",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/Hermes-fixture-complete-reader.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/Hermes-fixture-registration.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/exact-cleanup-preview.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/final-closeout-preservation.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/live-Claude-complete-reader.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/live-Hermes-complete-reader.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/live-all-package-preservation.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/live-complete-preimage.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/live-native-same-ID-update.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/native-Manager-fixture.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/native-auto-backup-boundary.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/native-fixture-retirement.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/native-library-full-remote-readback.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/original-final-native-quality.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/preflight.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/retired-patch.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/source-before-native-promotion.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/source-publish-readback.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public/unrelated-native-derived-drift.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/claude-native-reader-config/.claude.json",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/hermes-native-fixture/SOUL.md",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-agent-registration.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-agent-registration.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-baseline-deploy-preview.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-baseline-deploy-preview.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-baseline-deploy.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-baseline-deploy.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-entry-show.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-entry-show.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-exact-baseline-restore-preview.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-exact-baseline-restore-preview.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-exact-baseline-restore.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-exact-baseline-restore.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-exact-baseline-rollback-read.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-exact-baseline-rollback-read.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-exact-baseline-rollback-update.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-exact-baseline-rollback-update.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-final-original-read.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-final-original-read.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-final-original-update.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-final-original-update.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-original-complete-read.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-original-complete-read.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-original-content-update.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-original-content-update.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-original-withdraw-preview.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-original-withdraw-preview.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-original-withdraw.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-original-withdraw.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-repo-status.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-repo-status.stdout",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-upstream-change-check.stderr",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs/fixture-upstream-change-check.stdout",
+      "/Users/yheng/.skills-manager/external/skills-33dafdacf3/.secret.key",
+      "/Users/yheng/.skills-manager/external/skills-33dafdacf3/.skills-manager.lock",
+      "/Users/yheng/.skills-manager/external/skills-33dafdacf3/skills-manager.db",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/library/skills/.skills-manager/scenario-skills",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/library/skills/.skills-manager/scenarios",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/library/skills/.skills-manager/skills",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/library/skills/.skills-manager",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/hermes-native-fixture/logs/curator",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/library/skills",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/claude-native-reader-config/backups",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/claude-native-reader-config/plugins",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/claude-native-reader-config/sessions",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/hermes-native-fixture/audio_cache",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/hermes-native-fixture/cron",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/hermes-native-fixture/hooks",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/hermes-native-fixture/image_cache",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/hermes-native-fixture/logs",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/hermes-native-fixture/memories",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/hermes-native-fixture/pairing",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/hermes-native-fixture/sessions",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/hermes-native-fixture/skills",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/agent-skills",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/claude-native-reader-config",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/hermes-native-fixture",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/library",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/outputs",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/public",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009/source",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/sentry-original-source-20261009",
+      "/Users/yheng/.skills-manager/external/skills-33dafdacf3/cache",
+      "/Users/yheng/.skills-manager/external/skills-33dafdacf3/logs",
+      "/Users/yheng/.skills-manager/external/skills-33dafdacf3/scenarios",
+      "/Users/yheng/.skills-manager/external/skills-33dafdacf3"
+    ],
+    "regular_file_bytes_retired": 1515517,
+    "metadata_only_generated_private_state": true,
+    "no_key_database_config_session_values_read_or_hashed": true,
+    "public_evidence_durable_in_signed_remote_HEAD_before_deletion": "d018dbc58be31ead8c425d9e37924ace8b6375a6",
+    "no_recursive_or_foreign_root_deletion": true
+  },
+  "cleanup_next_action": "Closed: exact stage and isolated fixture namespace absent after native retirement, durable complete evidence, liveness checks and exact no-follow unlink/rmdir. Preserve both existing parents and all independent live/native state.",
   "limits": [
     "Current warm Hermes same-connection changed-body lifecycle is held; no user-session refresh, draft submit, config/cache change, vendor patch or key/database read.",
     "Natural triggering and model-superiority are not asserted by source fidelity/read fixtures.",
@@ -371247,6 +371396,137 @@
     "write_or_delete_before_failure": false,
     "cause": "Public directory size/mtime changed when the two declared public quality/preservation records were added after preview; exact original directory inode/mode/ownership and full controlled child set remain the authority.",
     "correction": "Require exact invariant directory identity/mode/ownership and complete child set; keep strict size/mtime/file hashes for preexisting regular files. Refresh the final frozen no-follow manifest; no blanket exemption or retry of actual deletion."
+  },
+  "evidence_publication_before_cleanup": {
+    "record_type": "signed-unchanged-Sentry-evidence-complete-fresh-remote-readback-before-exact-cleanup",
+    "observed_at_utc": "2026-10-08T20:20:40.256158+00:00",
+    "source_HEAD": "d018dbc58be31ead8c425d9e37924ace8b6375a6",
+    "fresh_remote_HEAD": "d018dbc58be31ead8c425d9e37924ace8b6375a6",
+    "maintainer_signature": "G",
+    "complete_all2546_file_blobs_and_modes_match_fresh_native_remote_tree": true,
+    "controlled_paths": 2546,
+    "complete_controlled_bytes": 299782586,
+    "complete_affected_remote_readbacks": [
+      {
+        "path": "provenance/native-stable-currency-20261006.json",
+        "complete_bytes": 98645251,
+        "sha256": "e2d7da1f71a3786bd2c718cf9c87c794079e23926da4f3c8d7ed177fe8134965"
+      },
+      {
+        "path": "provenance/code-review/lineage.json",
+        "complete_bytes": 12217,
+        "sha256": "da71dd6d6c2adee833b5b5afac757c5b582ab4deaf7e8aefc21d982d3a77d674"
+      },
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "complete_bytes": 47149,
+        "sha256": "b518dcf24ddc32a157f44d8c132664ec301a1b29c11374d7e2a4107aecc15ca9"
+      },
+      {
+        "path": "skills/code-review/SKILL.md",
+        "complete_bytes": 2768,
+        "sha256": "ec5fc8855cb4648b4f2c79b608f8c8824a2da6a683330524c4d6283e4a3954c4"
+      },
+      {
+        "path": "skills/code-review/LICENSE",
+        "complete_bytes": 10785,
+        "sha256": "96e78a9ce85795b117c8929887bdb78f88bf23f7b85a31f0872cde4dff7e92cd"
+      }
+    ],
+    "original_HTTPS_native_helper": "Exact credential.https://github.com.helper is the original gh auth git-credential; GH_PROMPT_DISABLED=1, GIT_TERMINAL_PROMPT=0, closed stdin and finite deadline. Remote configuration/credentials unchanged.",
+    "initial_unnecessary_SSH_attempt": {
+      "push_handle": 86957,
+      "push_exit": 128,
+      "push_complete_output": "git@github.com: Permission denied (publickey).\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\n",
+      "fetch_handle": 65585,
+      "fetch_exit": 1,
+      "fetch_complete_output": "git@github.com: Permission denied (publickey).\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\nTraceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\nAssertionError\n",
+      "correction": "SSH transport failure is not an API failure; reused preceding accepted native HTTPS operation and existing exact GH helper. No interactive login, key read/copy/change or repeated unchanged SSH attempt."
+    },
+    "native_HTTPS_push": {
+      "exit_code": 0,
+      "complete_output": "remote: warning: See https://gh.io/lfs for more information.        \nremote: warning: File provenance/native-stable-currency-20261006.json is 94.08 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        \nremote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        \nTo https://github.com/HengYangDS/personal-agent-skills.git\n   bd3d885..d018dbc  main -> main\n"
+    },
+    "cleanup_not_yet_done": true
+  },
+  "closeout_operational_fixed_point": [
+    {
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "--signal=TERM",
+        "--kill-after=2s",
+        "40s",
+        "/opt/homebrew/bin/deno",
+        "task",
+        "fmt"
+      ],
+      "exit_code": 0,
+      "complete_stdout": "AGENTS.md 32ms (unchanged)\nREADME.md 45ms (unchanged)\nprovenance/agents-installed-2026-09-30.md 34ms (unchanged)\ndeno.jsonc 1ms (unchanged)\ntests/markdown-spacing_test.ts 25ms (unchanged)\n",
+      "complete_stderr": "Task fmt prettier --write --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\n"
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "--signal=TERM",
+        "--kill-after=2s",
+        "40s",
+        "/opt/homebrew/bin/deno",
+        "task",
+        "check"
+      ],
+      "exit_code": 0,
+      "complete_stdout": "Checking formatting...\nAll matched files use Prettier code style!\n",
+      "complete_stderr": "Task check prettier --check --no-config --no-editorconfig --ignore-path '' --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\n"
+    }
+  ],
+  "closeout_changed_public_only_scan": {
+    "argv": [
+      "/opt/homebrew/bin/gtimeout",
+      "--signal=TERM",
+      "--kill-after=2s",
+      "40s",
+      "/opt/homebrew/bin/gitleaks",
+      "dir",
+      "--no-banner",
+      "--redact",
+      "--timeout",
+      "35",
+      "/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.md"
+    ],
+    "exit_code": 0,
+    "complete_stdout": "",
+    "complete_stderr": "4:24AM INF scanned ~50811 bytes (50.81 KB) in 32.3ms\n4:24AM INF no leaks found\n"
+  },
+  "convergence_checkpoint": {
+    "observed_at_utc": "2026-10-08T20:24:13.895689+00:00",
+    "interval": "progress",
+    "implemented": "Original Sentry restored, full actual source/reader/native lifecycle accepted, source/evidence signed and fresh full remote bytes/modes read back, exact fixture/native namespace retired. Existing progress owner now contains finite closure path.",
+    "work_in_progress_limit": "One changed batch at this source; all batch acceptance/evidence/recovery/cleanup before the next.",
+    "accepted_evidence_reuse": "Closed immutable subjects stay closed until inputs or owning native implementation materially change. No generic parity rerun.",
+    "failure_policy": "One bounded admitted native journey; diagnose exact owner/cause and one focused correction, not unchanged retries. Unsupported native interface/auth/custody holds only its dependent scope with named owner/next evidence in existing progress.",
+    "whole_goal_complete": false,
+    "remaining_required_outcome_owners": [
+      "Selected actual native task and spontaneous selection: each affected native consumer",
+      "Warm same-connection Hermes changed-body lifecycle and RepoWise semantics/consent: Hermes Agent sole writer",
+      "Governed native tasks/Lease/proof: ETHOS original owner",
+      "Host stable maintenance: Fleet/supply-chain native installation owners",
+      "Kernel original all-refs/source archive custody: original custodian",
+      "Every-active-Agent retrospective behavioral adoption: each active Agent at next safe boundary"
+    ],
+    "next_step": "Only a genuinely unfinished authorized operation with materially changed native prerequisites; preserve user sessions, draft, credentials, native sources and choices. No added manager/controller/ledger/scheduler, vendor overlay or foreground takeover."
+  },
+  "independent_supply_chain_owner_delivery": {
+    "receipt_path": "/Users/yheng/Documents/Codex/research/workstation-supply-chain-20260912/installation-owners-20261009/opencode-v1-native-migration-acceptance.json",
+    "receipt_bytes": 3652,
+    "receipt_sha256": "7fc7433c891f6d392390575d524c77a26abfa24a5ed2ff41384816cb4e1d0b7b",
+    "reported_scope": "Same-version byte-identical OpenCode 1.18.35 official native Brew migration, 143 pure Skill readers and exact rollback scratch cleanup; report remains owned by original supply-chain task.",
+    "this_task_independent_live_acceptance": {
+      "version_exit": 0,
+      "complete_stdout": "1.18.35\n",
+      "complete_stderr": "",
+      "literal_Brew_projection": "../Cellar/opencode/1.18.35/bin/opencode"
+    },
+    "unproved": "No independent migration rerun, model inference, Hindsight/MCP tool loop or v2 major upgrade acceptance is claimed."
   }
 }
 }
