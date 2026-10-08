@@ -1,9 +1,9 @@
 {
-  "at_utc": "2026-10-01T12:38:01.309903+00:00",
+  "at_utc": "2026-10-08T22:13:56.472891+00:00",
   "publisher_repository": "xcrrr/claude-skills",
   "selected_commit": "145342ceff6318d2f5ffe8f95473fecc8b27d1e9",
   "stable_release_observed": false,
-  "version_declaration": "1.0.0 at fixed main commit, not a released tag",
+  "version_declaration": "1.0.1 proposed source correctness revision in OPEN upstream PR #6; not a tagged or merged official release",
   "full_original_files": {
     "LICENSE": {
       "sha256": "f7eb7507d2b8f9f90127ec4a5b45c210a63569a4772d448d085f286e2a02936c",
@@ -23,8 +23,8 @@
       "mode": "0644"
     },
     "SKILL.md": {
-      "sha256": "a4ee22208f9fa2b76023da62eacb4a8d153286b1d8b3ebc8428bafaeb3b723ff",
-      "bytes": 19380,
+      "sha256": "675d88255abe2c2f0d99684a42da0dc447ee117a1c1f9ac18389906f99910d67",
+      "bytes": 15143,
       "mode": "0644"
     },
     "agents/openai.yaml": {
@@ -39,29 +39,23 @@
     "agents/openai.yaml"
   ],
   "all_seven_steps_and_two_examples_preserved": true,
-  "host_changes": [
-    "native supported frontmatter/current task trigger",
-    "original complete procedure retained with host authority/lexical/null/precision/overwrite semantics",
-    "measured lossless CSV ingest and compatible explicit date parsing",
-    "all-null category and missing threshold corrections",
-    "optional sibling route links not external package dependencies"
-  ],
-  "patch_sha256": "e81b08ed873544b5e4b1768f7d8f5ae88217c9e1adfb3d36b412ccdbe0220a0d",
+  "host_changes": [],
+  "patch_sha256": null,
   "live_source_or_library_changed": true,
   "independent_comparative_gain_unproved": true,
   "source_specific_sibling_fixes": [
-    "All inferred-null and sensitive-row dump examples qualified consistently",
-    "Example date mask treats unresolved day/month and original missingness separately",
-    "Example imputation affects original missing cells only; invalid cells remain flagged",
-    "Example dedup compares raw tuples before normalization",
-    "Empty categorical mode and missing-row ceil work on their complete fragments"
+    "Lexical CSV input and selected normalization preserve identifiers/literal NA",
+    "Missing/invalid/ambiguous conversion states stay separate",
+    "Raw exact duplicate selection preserves distinct pre-normalization rows",
+    "Empty categorical mode and odd-column missing threshold fixed",
+    "Five declared date formats parse under explicit formats"
   ],
-  "status": "Installed complete fixed publisher-based forward replacement with source-specific host adaptation; historical card ancestry unresolved.",
+  "status": "Complete original-based procedure with qualified minimal generic correction submitted to official upstream PR; live same-ID update/cleanup pending.",
   "full_original_source": "provenance/data-cleaner/publisher-xcrrr-full",
-  "source_patch": "provenance/data-cleaner/full-publisher-host-adaptation.patch",
+  "source_patch": null,
   "current_installed_source": "skills/data-cleaner",
   "current_source_preimage": "provenance/data-cleaner/first-observed",
-  "candidate_reconstruction": "Apply exact forward patch to publisher-xcrrr-full/SKILL.md in package root; retain original MIT LICENSE and unchanged agents/openai.yaml. Selected reconstructed source is now skills/data-cleaner.",
+  "candidate_reconstruction": "Read exact complete SKILL.md from signed official upstream PR head bc0b21e6766d3f97b1966bbeb978c161a302645e; keep complete original MIT LICENSE and existing UI. No standing host-policy patch.",
   "native_reference_test": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-short-source-review/data-cleaner-complete/candidate-native-reference-check-corrected.stdout.json",
   "native_lifecycle": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-short-source-review/data-cleaner-complete/native-lifecycle-acceptance.json",
   "native_readers": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-short-source-review/data-cleaner-complete/native-reader-acceptance.json",
@@ -72,7 +66,7 @@
     "independent-full-diagnostic-failure.json",
     "independent-small-microtest-failure.json"
   ],
-  "next_requirement": "Natural triggering, original native model loops, running UI and cross-host complete recovery remain unproved; previous failed CLI budgets stay closed.",
+  "next_requirement": "A3 live same-ID complete-read/publication/recovery/cleanup; independent natural triggering and warm-user-session acceptance stay open; physical offsite recovery excluded per user.",
   "native_real_task_followup_2026_10_01": {
     "at_utc": "2026-10-01T14:54:39.809023+00:00",
     "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-short-source-review/data-cleaner-complete/native-text-task/native-text-task-closeout.json",
@@ -90,5 +84,34 @@
   "current_native_manager_id": "5409f299-676f-40d7-a803-b8abf036e44b",
   "task_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-short-source-review/data-cleaner-complete/inline-independent-task/inline-task-acceptance.json",
   "fresh_installed_native_readers": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-short-source-review/data-cleaner-complete/inline-independent-task/installed-native-reader-acceptance.json",
-  "current_native_lifecycle": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-short-source-review/data-cleaner-complete/inline-independent-task/native-lifecycle-acceptance.json"
+  "current_native_lifecycle": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-short-source-review/data-cleaner-complete/inline-independent-task/native-lifecycle-acceptance.json",
+  "native_source_correction_20261009": {
+    "at_utc": "2026-10-08T22:13:56.472891+00:00",
+    "source": "skills/data-cleaner",
+    "publisher": "xcrrr/claude-skills",
+    "upstream_base_commit": "145342ceff6318d2f5ffe8f95473fecc8b27d1e9",
+    "upstream_issue": "https://github.com/xcrrr/claude-skills/issues/5",
+    "upstream_PR": "https://github.com/xcrrr/claude-skills/pull/6",
+    "PR_state": "OPEN",
+    "PR_merged": false,
+    "signed_PR_head": "bc0b21e6766d3f97b1966bbeb978c161a302645e",
+    "candidate_bytes": 15143,
+    "candidate_sha256": "675d88255abe2c2f0d99684a42da0dc447ee117a1c1f9ac18389906f99910d67",
+    "host_policy_patch_retired": true,
+    "only_generic_reproduced_correctness_fix": true,
+    "actual_examples": "Original 9 tests: 6 failures, 2 errors, 1 syntax pass; reduced candidate 9 pass, including actual complete native-loaded body.",
+    "original_validator": "69 complete original and candidate packages pass unchanged scripts/validate_skills.py.",
+    "native_same_process_lifecycle": "Same-ID Manager update/withdraw/refusal/restore and old-preimage rollback passed; original Hermes registry and complete-state writer; no resets or live-user effects.",
+    "Claude_original_candidate_reader": "Complete native catalog and all three files accepted, no model prompt.",
+    "maintainer_owner": "Existing personal-agent-skills source/provenance writer",
+    "next_action": "Finish live same-ID native update, exact complete reads/remote acceptance/cleanup. Review PR on 2026-10-16; replace delta with equivalent official source when maintainer ships it.",
+    "review_date": "2026-10-16",
+    "retention_consumer": "Open upstream PR and A3 source qualification; earlier complete source/patch preimage retained in Git db5f00c054dc70615ce248ec98693c0c0a2a9908 and exact qualification evidence.",
+    "removal_condition": "Equivalent official commit/release passes source and actual selected-consumer acceptance; retire exact PR carrier only after its upstream/lifecycle consumer releases it.",
+    "unproved": [
+      "Current source not an official merged release",
+      "Natural triggering/model benefit/current warm user session",
+      "Historical predecessor short-card ancestry unresolved"
+    ]
+  }
 }
