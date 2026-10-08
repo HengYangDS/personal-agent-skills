@@ -15,6 +15,8 @@ This repository maintains complete selected Skill sources and their provenance f
 
 The current consumer inventory is the sole progress owner. Pinned historical execution links retain full dated evidence and procedures, not additional current instructions or proof of today's state.
 
+[Current original software acceptance](provenance/native-stable-supply-20261006.json#native_20261009_independent_seven_tools_and_three_Apps) distinguishes the full verified native installation/tool/readback batch from current running GUI, MCP refresh and retained older-process limits. It does not turn every installed Agent into a configured everyday consumer.
+
 The exact source and native acceptance evidence live with those existing owners. Follow a linked fixed source/test before acting; do not reproduce old package counts, version assumptions or failed test budgets as present state.
 
 [Agent Reach](provenance/agent-reach/lineage.json) uses complete unchanged stable publisher entries and references, not the retired host rewrite. Its [complete source/native receipt](provenance/agent-reach/original-source-restoration-20261009.json) distinguishes original resources from the separately retained local companion, exact accepted native reads, rollback, publication and cleanup; original setup/authentication examples do not grant those effects.
