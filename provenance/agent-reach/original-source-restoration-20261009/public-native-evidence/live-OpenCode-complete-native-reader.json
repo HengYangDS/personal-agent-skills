@@ -1,0 +1,419 @@
+{
+  "record_type": "Agent-Reach-original-OpenCode-reference-full-reads",
+  "entrypoint_native_result": {
+    "tool": "skill",
+    "input": {
+      "name": "agent-reach"
+    },
+    "result": {
+      "title": "Loaded skill: agent-reach",
+      "output": "<skill_content name=\"agent-reach\">\n# Skill: agent-reach\n\n# Agent Reach — 互联网能力路由器\n\n13 平台、多后端。**本 skill 存在时必须用它访问这些平台，不要自己发明方案。**\n\n## 常驻规则（全程适用）\n\n1. **动手前先体检**：多后端平台（小红书/Reddit/B站/Twitter）先跑\n   `agent-reach doctor --json`，按各平台 `active_backend` 字段选命令组。\n2. **声明你在用什么**：开始干活前说一句「使用 agent-reach 的 X 平台 / Y 后端」。\n3. **失败按 references 里的重试链处理**，不要瞎猜命令。\n4. **全网调研类任务**：组合多平台（Exa 搜索 + Twitter/Reddit 看讨论 + 小红书/B站看中文场景），并行收集再汇总。\n5. **替用户盯版本**：完成一次较大的调研/多平台任务后，顺手跑\n   `agent-reach check-update`（很快，一个 API 调用）。有新版就在收尾汇报里附一句：\n   「Agent Reach 有新版 vX.Y.Z，复制这句话给我即可更新：帮我更新 Agent Reach：\n   https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/update.md」。\n   不要中断当前任务去更新，也不要重复提醒同一个版本。\n\n## 路由表\n\n| 用户意图 | 分类 | 详细文档 |\n|---------|------|---------|\n| 网页搜索/代码搜索 | search | [references/search.md](references/search.md) |\n| 小红书/推特/B站/V2EX/Reddit | social | [references/social.md](references/social.md) |\n| 招聘/职位/LinkedIn | career | [references/career.md](references/career.md) |\n| GitHub/代码 | dev | [references/dev.md](references/dev.md) |\n| 网页/文章/RSS | web | [references/web.md](references/web.md) |\n| YouTube/B站/播客字幕 | video | [references/video.md](references/video.md) |\n\n## 零配置快速命令\n\n```bash\n# Exa 网页搜索\nmcporter call 'exa.web_search_exa(query: \"query\", numResults: 5)'\n\n# 通用网页阅读\ncurl -s \"https://r.jina.ai/URL\"\n\n# GitHub 搜索\ngh search repos \"query\" --sort stars --limit 10\n\n# YouTube 字幕（注意：B站不要用 yt-dlp，见 video.md）\nyt-dlp --write-sub --skip-download -o \"/tmp/%(id)s\" \"URL\"\n\n# V2EX 热门\ncurl -s \"https://www.v2ex.com/api/topics/hot.json\" -H \"User-Agent: agent-reach/1.0\"\n\n# B站搜索（bili-cli，无需登录）\nbili search \"query\" --type video -n 5\n```\n\n## 需登录态的平台（按 doctor 的 active_backend 选命令）\n\n```bash\n# Twitter 搜索（twitter-cli 首选；失败重试链见 social.md）\ntwitter search \"query\" -n 10\n\n# Reddit（无零配置路径：OpenCLI 或 rdt-cli，必须登录态）\nopencli reddit search \"query\" -f yaml   # 桌面\nrdt search \"query\" --limit 10            # 存量/服务器\n\n# 小红书（桌面首选 OpenCLI）\nopencli xiaohongshu search \"query\" -f yaml\n```\n\n## 环境检查\n\n```bash\n# 检查可用 channel 与每个平台当前激活的后端\nagent-reach doctor --json\n```\n\n## 工作区规则\n\n**不要在 agent workspace 创建文件。** 使用 `/tmp/` 存放临时输出，`~/.agent-reach/` 存放持久数据。\n\n## 详细文档\n\n根据用户需求，阅读对应的详细文档：\n\n- [搜索工具](references/search.md) — Exa AI 搜索\n- [社交媒体](references/social.md) — 小红书, Twitter, B站, V2EX, Reddit（多后端命令组）\n- [职场招聘](references/career.md) — LinkedIn\n- [开发工具](references/dev.md) — GitHub CLI\n- [网页阅读](references/web.md) — Jina Reader, RSS\n- [视频播客](references/video.md) — YouTube, B站, 小宇宙\n\n## 配置渠道\n\n如果某个 channel 需要配置，获取安装指南：\nhttps://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/install.md\n\n用户只需提供 cookies，其他配置由 agent 完成。\n\nBase directory for this skill: /Users/yheng/.config/opencode/skills/agent-reach\nRelative paths in this skill (e.g., scripts/, reference/) are relative to this base directory.\nNote: file list is sampled.\n\n<skill_files>\n<file>/Users/yheng/.config/opencode/skills/agent-reach/SKILL_en.md</file>\n<file>/Users/yheng/.config/opencode/skills/agent-reach/references/operating-contract.md</file>\n<file>/Users/yheng/.config/opencode/skills/agent-reach/references/web.md</file>\n<file>/Users/yheng/.config/opencode/skills/agent-reach/references/social.md</file>\n<file>/Users/yheng/.config/opencode/skills/agent-reach/references/career.md</file>\n<file>/Users/yheng/.config/opencode/skills/agent-reach/references/dev.md</file>\n<file>/Users/yheng/.config/opencode/skills/agent-reach/references/video.md</file>\n<file>/Users/yheng/.config/opencode/skills/agent-reach/references/search.md</file>\n<file>/Users/yheng/.config/opencode/skills/agent-reach/LICENSE</file>\n</skill_files>\n</skill_content>",
+      "metadata": {
+        "name": "agent-reach",
+        "dir": "/Users/yheng/.config/opencode/skills/agent-reach",
+        "truncated": false
+      }
+    }
+  },
+  "records": [
+    {
+      "file": "LICENSE",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "-k",
+        "2s",
+        "15s",
+        "opencode",
+        "debug",
+        "agent",
+        "build",
+        "--tool",
+        "read",
+        "--params",
+        "{\"filePath\": \".config/opencode/skills/agent-reach/LICENSE\"}"
+      ],
+      "exit": 0,
+      "source_bytes": 1067,
+      "source_sha256": "e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402",
+      "complete_original_result": {
+        "tool": "read",
+        "input": {
+          "filePath": ".config/opencode/skills/agent-reach/LICENSE"
+        },
+        "result": {
+          "title": "Users/yheng/.config/opencode/skills/agent-reach/LICENSE",
+          "output": "<path>/Users/yheng/.config/opencode/skills/agent-reach/LICENSE</path>\n<type>file</type>\n<content>\n1: MIT License\n2: \n3: Copyright (c) 2025 Agent Eyes\n4: \n5: Permission is hereby granted, free of charge, to any person obtaining a copy\n6: of this software and associated documentation files (the \"Software\"), to deal\n7: in the Software without restriction, including without limitation the rights\n8: to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n9: copies of the Software, and to permit persons to whom the Software is\n10: furnished to do so, subject to the following conditions:\n11: \n12: The above copyright notice and this permission notice shall be included in all\n13: copies or substantial portions of the Software.\n14: \n15: THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n16: IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n17: FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n18: AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n19: LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n20: OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n21: SOFTWARE.\n\n(End of file - total 21 lines)\n</content>",
+          "metadata": {
+            "preview": "MIT License\n\nCopyright (c) 2025 Agent Eyes\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+            "truncated": false,
+            "loaded": [],
+            "display": {
+              "type": "file",
+              "path": "/Users/yheng/.config/opencode/skills/agent-reach/LICENSE",
+              "text": "MIT License\n\nCopyright (c) 2025 Agent Eyes\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+              "lineStart": 1,
+              "lineEnd": 21,
+              "totalLines": 21,
+              "truncated": false
+            }
+          }
+        }
+      },
+      "native_display_matches_complete_source_except_final_LF": true
+    },
+    {
+      "file": "references/career.md",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "-k",
+        "2s",
+        "15s",
+        "opencode",
+        "debug",
+        "agent",
+        "build",
+        "--tool",
+        "read",
+        "--params",
+        "{\"filePath\": \".config/opencode/skills/agent-reach/references/career.md\"}"
+      ],
+      "exit": 0,
+      "source_bytes": 712,
+      "source_sha256": "e70badf6c860a55cc049c15cc5cef31ca0fa2a2ae9ae1f72ade24b91844c1a2f",
+      "complete_original_result": {
+        "tool": "read",
+        "input": {
+          "filePath": ".config/opencode/skills/agent-reach/references/career.md"
+        },
+        "result": {
+          "title": "Users/yheng/.config/opencode/skills/agent-reach/references/career.md",
+          "output": "<path>/Users/yheng/.config/opencode/skills/agent-reach/references/career.md</path>\n<type>file</type>\n<content>\n1: # 职场招聘\n2: \n3: LinkedIn。\n4: \n5: ## LinkedIn\n6: \n7: ```bash\n8: # 获取个人资料\n9: mcporter call 'linkedin-scraper.get_person_profile(linkedin_url: \"https://linkedin.com/in/username\")'\n10: \n11: # 搜索人才\n12: mcporter call 'linkedin-scraper.search_people(keyword: \"AI engineer\", limit: 10)'\n13: \n14: # 获取公司资料\n15: mcporter call 'linkedin-scraper.get_company_profile(linkedin_url: \"https://linkedin.com/company/xxx\")'\n16: \n17: # 搜索职位\n18: mcporter call 'linkedin-scraper.search_jobs(keyword: \"software engineer\", limit: 10)'\n19: ```\n20: \n21: > **需要登录**: LinkedIn scraper 需要有效的登录态。\n22: \n23: ### Fallback 方案\n24: \n25: 如果 MCP 不可用，可以用 Jina Reader：\n26: \n27: ```bash\n28: curl -s \"https://r.jina.ai/https://linkedin.com/in/username\"\n29: ```\n\n(End of file - total 29 lines)\n</content>",
+          "metadata": {
+            "preview": "# 职场招聘\n\nLinkedIn。\n\n## LinkedIn\n\n```bash\n# 获取个人资料\nmcporter call 'linkedin-scraper.get_person_profile(linkedin_url: \"https://linkedin.com/in/username\")'\n\n# 搜索人才\nmcporter call 'linkedin-scraper.search_people(keyword: \"AI engineer\", limit: 10)'\n\n# 获取公司资料\nmcporter call 'linkedin-scraper.get_company_profile(linkedin_url: \"https://linkedin.com/company/xxx\")'\n\n# 搜索职位\nmcporter call 'linkedin-scraper.search_jobs(keyword: \"software engineer\", limit: 10)'\n```\n",
+            "truncated": false,
+            "loaded": [],
+            "display": {
+              "type": "file",
+              "path": "/Users/yheng/.config/opencode/skills/agent-reach/references/career.md",
+              "text": "# 职场招聘\n\nLinkedIn。\n\n## LinkedIn\n\n```bash\n# 获取个人资料\nmcporter call 'linkedin-scraper.get_person_profile(linkedin_url: \"https://linkedin.com/in/username\")'\n\n# 搜索人才\nmcporter call 'linkedin-scraper.search_people(keyword: \"AI engineer\", limit: 10)'\n\n# 获取公司资料\nmcporter call 'linkedin-scraper.get_company_profile(linkedin_url: \"https://linkedin.com/company/xxx\")'\n\n# 搜索职位\nmcporter call 'linkedin-scraper.search_jobs(keyword: \"software engineer\", limit: 10)'\n```\n\n> **需要登录**: LinkedIn scraper 需要有效的登录态。\n\n### Fallback 方案\n\n如果 MCP 不可用，可以用 Jina Reader：\n\n```bash\ncurl -s \"https://r.jina.ai/https://linkedin.com/in/username\"\n```",
+              "lineStart": 1,
+              "lineEnd": 29,
+              "totalLines": 29,
+              "truncated": false
+            }
+          }
+        }
+      },
+      "native_display_matches_complete_source_except_final_LF": true
+    },
+    {
+      "file": "references/dev.md",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "-k",
+        "2s",
+        "15s",
+        "opencode",
+        "debug",
+        "agent",
+        "build",
+        "--tool",
+        "read",
+        "--params",
+        "{\"filePath\": \".config/opencode/skills/agent-reach/references/dev.md\"}"
+      ],
+      "exit": 0,
+      "source_bytes": 1383,
+      "source_sha256": "f6f91107557eacf1d28a023d597eb5a61353a8a6ede286c3c0a4888d274df9fe",
+      "complete_original_result": {
+        "tool": "read",
+        "input": {
+          "filePath": ".config/opencode/skills/agent-reach/references/dev.md"
+        },
+        "result": {
+          "title": "Users/yheng/.config/opencode/skills/agent-reach/references/dev.md",
+          "output": "<path>/Users/yheng/.config/opencode/skills/agent-reach/references/dev.md</path>\n<type>file</type>\n<content>\n1: # 开发工具\n2: \n3: GitHub CLI \n4: \n5: ## GitHub (gh CLI)\n6: \n7: GitHub 官方命令行工具，用于仓库、Issue、PR、Actions、Release 以及 API 访问。\n8: \n9: ```bash\n10: # 认证\n11: gh auth login\n12: gh auth status\n13: \n14: # 搜索\n15: gh search repos \"query\" --sort stars --limit 10\n16: gh search code \"query\" --language python\n17: \n18: # 仓库\n19: gh repo view owner/repo\n20: gh repo clone owner/repo\n21: gh repo create my-repo --private\n22: gh repo fork owner/repo\n23: gh repo fork owner/repo --clone\n24: gh repo sync owner/repo\n25: \n26: # Issues\n27: gh issue list -R owner/repo --state open\n28: gh issue view 123 -R owner/repo\n29: gh issue create -R owner/repo --title \"Title\" --body \"Body\"\n30: \n31: # Pull Requests\n32: gh pr list -R owner/repo --state open\n33: gh pr view 123 -R owner/repo\n34: gh pr create -R owner/repo --title \"Title\" --body \"Body\"\n35: gh pr checks 123 --repo owner/repo\n36: \n37: # Actions / CI\n38: gh run list --repo owner/repo --limit 10\n39: gh run view <run-id> --repo owner/repo\n40: gh run view <run-id> --repo owner/repo --log-failed\n41: gh workflow list --repo owner/repo\n42: \n43: # Releases\n44: gh release list -R owner/repo\n45: gh release create v1.0.0\n46: \n47: # API\n48: gh api /user\n49: gh api repos/owner/repo\n50: \n51: # JSON 输出\n52: gh issue list --repo owner/repo --json number,title --jq '.[] | \"\\(.number): \\(.title)\"'\n53: ```\n54: \n55: \n56: ## 选择指南\n57: \n58: | 工具 | 来源 | 用途 |\n59: |-----|------|------|\n60: | gh CLI | agent-reach | Git 操作 |\n61: | zread | my-mcp-tools | 读仓库内容 |\n62: | context7 | my-mcp-tools | 查技术文档 |\n\n(End of file - total 62 lines)\n</content>",
+          "metadata": {
+            "preview": "# 开发工具\n\nGitHub CLI \n\n## GitHub (gh CLI)\n\nGitHub 官方命令行工具，用于仓库、Issue、PR、Actions、Release 以及 API 访问。\n\n```bash\n# 认证\ngh auth login\ngh auth status\n\n# 搜索\ngh search repos \"query\" --sort stars --limit 10\ngh search code \"query\" --language python\n\n# 仓库\ngh repo view owner/repo\ngh repo clone owner/repo",
+            "truncated": false,
+            "loaded": [],
+            "display": {
+              "type": "file",
+              "path": "/Users/yheng/.config/opencode/skills/agent-reach/references/dev.md",
+              "text": "# 开发工具\n\nGitHub CLI \n\n## GitHub (gh CLI)\n\nGitHub 官方命令行工具，用于仓库、Issue、PR、Actions、Release 以及 API 访问。\n\n```bash\n# 认证\ngh auth login\ngh auth status\n\n# 搜索\ngh search repos \"query\" --sort stars --limit 10\ngh search code \"query\" --language python\n\n# 仓库\ngh repo view owner/repo\ngh repo clone owner/repo\ngh repo create my-repo --private\ngh repo fork owner/repo\ngh repo fork owner/repo --clone\ngh repo sync owner/repo\n\n# Issues\ngh issue list -R owner/repo --state open\ngh issue view 123 -R owner/repo\ngh issue create -R owner/repo --title \"Title\" --body \"Body\"\n\n# Pull Requests\ngh pr list -R owner/repo --state open\ngh pr view 123 -R owner/repo\ngh pr create -R owner/repo --title \"Title\" --body \"Body\"\ngh pr checks 123 --repo owner/repo\n\n# Actions / CI\ngh run list --repo owner/repo --limit 10\ngh run view <run-id> --repo owner/repo\ngh run view <run-id> --repo owner/repo --log-failed\ngh workflow list --repo owner/repo\n\n# Releases\ngh release list -R owner/repo\ngh release create v1.0.0\n\n# API\ngh api /user\ngh api repos/owner/repo\n\n# JSON 输出\ngh issue list --repo owner/repo --json number,title --jq '.[] | \"\\(.number): \\(.title)\"'\n```\n\n\n## 选择指南\n\n| 工具 | 来源 | 用途 |\n|-----|------|------|\n| gh CLI | agent-reach | Git 操作 |\n| zread | my-mcp-tools | 读仓库内容 |\n| context7 | my-mcp-tools | 查技术文档 |",
+              "lineStart": 1,
+              "lineEnd": 62,
+              "totalLines": 62,
+              "truncated": false
+            }
+          }
+        }
+      },
+      "native_display_matches_complete_source_except_final_LF": true
+    },
+    {
+      "file": "references/search.md",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "-k",
+        "2s",
+        "15s",
+        "opencode",
+        "debug",
+        "agent",
+        "build",
+        "--tool",
+        "read",
+        "--params",
+        "{\"filePath\": \".config/opencode/skills/agent-reach/references/search.md\"}"
+      ],
+      "exit": 0,
+      "source_bytes": 821,
+      "source_sha256": "8eabfb645505148ea32e22e372c6d5a48615fba2e2f00eb8590e07464833851b",
+      "complete_original_result": {
+        "tool": "read",
+        "input": {
+          "filePath": ".config/opencode/skills/agent-reach/references/search.md"
+        },
+        "result": {
+          "title": "Users/yheng/.config/opencode/skills/agent-reach/references/search.md",
+          "output": "<path>/Users/yheng/.config/opencode/skills/agent-reach/references/search.md</path>\n<type>file</type>\n<content>\n1: # 搜索工具\n2: \n3: Exa AI 搜索引擎。\n4: \n5: ## Exa AI 搜索\n6: \n7: 高质量 AI 搜索引擎，擅长技术和代码搜索。\n8: \n9: ```bash\n10: mcporter call 'exa.web_search_exa(query: \"query\", numResults: 5)'\n11: mcporter call 'exa.get_code_context_exa(query: \"code question\", tokensNum: 3000)'\n12: ```\n13: \n14: ### 使用场景\n15: \n16: | 场景 | 参数 |\n17: |-----|------|\n18: | 网页搜索 | `web_search_exa(query: \"...\", numResults: 5)` |\n19: | 代码搜索 | `get_code_context_exa(query: \"...\", tokensNum: 3000)` |\n20: \n21: ### 特点\n22: \n23: - 擅长英文内容和技术文档\n24: - 支持代码上下文搜索\n25: - 结果质量高\n26: \n27: ## 与其他搜索工具对比\n28: \n29: | 工具 | 来源 | 适用场景 |\n30: |-----|------|---------|\n31: | Exa | agent-reach | 英文/技术/代码搜索 |\n32: | 智谱搜索 | my-mcp-tools | 中文搜索 |\n33: | GitHub 搜索 | agent-reach (dev.md) | 仓库/代码搜索 |\n\n(End of file - total 33 lines)\n</content>",
+          "metadata": {
+            "preview": "# 搜索工具\n\nExa AI 搜索引擎。\n\n## Exa AI 搜索\n\n高质量 AI 搜索引擎，擅长技术和代码搜索。\n\n```bash\nmcporter call 'exa.web_search_exa(query: \"query\", numResults: 5)'\nmcporter call 'exa.get_code_context_exa(query: \"code question\", tokensNum: 3000)'\n```\n\n### 使用场景\n\n| 场景 | 参数 |\n|-----|------|\n| 网页搜索 | `web_search_exa(query: \"...\", numResults: 5)` |\n| 代码搜索 | `get_code_context_exa(query: \"...\", tokensNum: 3000)` |\n",
+            "truncated": false,
+            "loaded": [],
+            "display": {
+              "type": "file",
+              "path": "/Users/yheng/.config/opencode/skills/agent-reach/references/search.md",
+              "text": "# 搜索工具\n\nExa AI 搜索引擎。\n\n## Exa AI 搜索\n\n高质量 AI 搜索引擎，擅长技术和代码搜索。\n\n```bash\nmcporter call 'exa.web_search_exa(query: \"query\", numResults: 5)'\nmcporter call 'exa.get_code_context_exa(query: \"code question\", tokensNum: 3000)'\n```\n\n### 使用场景\n\n| 场景 | 参数 |\n|-----|------|\n| 网页搜索 | `web_search_exa(query: \"...\", numResults: 5)` |\n| 代码搜索 | `get_code_context_exa(query: \"...\", tokensNum: 3000)` |\n\n### 特点\n\n- 擅长英文内容和技术文档\n- 支持代码上下文搜索\n- 结果质量高\n\n## 与其他搜索工具对比\n\n| 工具 | 来源 | 适用场景 |\n|-----|------|---------|\n| Exa | agent-reach | 英文/技术/代码搜索 |\n| 智谱搜索 | my-mcp-tools | 中文搜索 |\n| GitHub 搜索 | agent-reach (dev.md) | 仓库/代码搜索 |",
+              "lineStart": 1,
+              "lineEnd": 33,
+              "totalLines": 33,
+              "truncated": false
+            }
+          }
+        }
+      },
+      "native_display_matches_complete_source_except_final_LF": true
+    },
+    {
+      "file": "references/social.md",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "-k",
+        "2s",
+        "15s",
+        "opencode",
+        "debug",
+        "agent",
+        "build",
+        "--tool",
+        "read",
+        "--params",
+        "{\"filePath\": \".config/opencode/skills/agent-reach/references/social.md\"}"
+      ],
+      "exit": 0,
+      "source_bytes": 7729,
+      "source_sha256": "4226d43a3c1b3d6c9ab312e86d08b93da4493cc6232ffacc308596582a0abc48",
+      "complete_original_result": {
+        "tool": "read",
+        "input": {
+          "filePath": ".config/opencode/skills/agent-reach/references/social.md"
+        },
+        "result": {
+          "title": "Users/yheng/.config/opencode/skills/agent-reach/references/social.md",
+          "output": "<path>/Users/yheng/.config/opencode/skills/agent-reach/references/social.md</path>\n<type>file</type>\n<content>\n1: # 社交媒体 & 社区\n2: \n3: 小红书、Twitter/X、B站、V2EX、Reddit。\n4: \n5: ## 小红书 / XiaoHongShu（多后端）\n6: \n7: 小红书有三个后端，**先跑 `agent-reach doctor --json` 看 xiaohongshu 的 `active_backend` 是哪个**，再用对应命令组。\n8: \n9: ### 后端 A：OpenCLI（桌面首选，复用浏览器登录态）\n10: \n11: ```bash\n12: # 搜索笔记\n13: opencli xiaohongshu search \"query\" -f yaml\n14: \n15: # 读笔记正文+互动数据（用搜索结果里的完整 URL，含 xsec_token）\n16: opencli xiaohongshu note \"NOTE_URL\" -f yaml\n17: \n18: # 评论（支持楼中楼）\n19: opencli xiaohongshu comments NOTE_ID -f yaml\n20: \n21: # 首页推荐 feed\n22: opencli xiaohongshu feed -f yaml\n23: \n24: # 用户主页公开笔记\n25: opencli xiaohongshu user USER_ID -f yaml\n26: ```\n27: \n28: > 要求 Chrome 打开且装了 OpenCLI 扩展。报 AUTH_REQUIRED 说明浏览器里没登录小红书，让用户在 Chrome 里登录一次即可。\n29: \n30: ### 后端 B：xiaohongshu-mcp（服务器场景）\n31: \n32: ```bash\n33: # 未登录时：先查状态，再取二维码给用户扫\n34: mcporter call 'xiaohongshu.check_login_status()' --timeout 120000\n35: mcporter call 'xiaohongshu.get_login_qrcode()' --timeout 120000\n36: \n37: # 搜索\n38: mcporter call 'xiaohongshu.search_feeds(keyword: \"query\")' --timeout 120000\n39: \n40: # 笔记详情+评论（feed_id 和 xsec_token 从搜索结果取）\n41: mcporter call 'xiaohongshu.get_feed_detail(feed_id: \"...\", xsec_token: \"...\")' --timeout 120000\n42: ```\n43: \n44: > 首次调用会自动下载约 150MB 无头浏览器，务必带 `--timeout 120000`。未登录时 search 会挂死，先 check_login_status。\n45: \n46: ### 后端 C：xhs-cli（存量备选，上游 2026-03 起停更）\n47: \n48: ```bash\n49: xhs search \"query\"          # 搜索\n50: xhs read NOTE_ID_OR_URL     # 读笔记（必须用搜索结果中的 URL/ID，不能裸 note_id）\n51: xhs comments NOTE_ID_OR_URL # 评论\n52: xhs hot                     # 热门\n53: xhs feed                    # 推荐\n54: ```\n55: \n56: > 已知不稳定：`xhs user` / `xhs user-posts` / `xhs favorites` 可能返回 API error（上游停更无人修）。新装用户建议直接走后端 A/B。\n57: \n58: ### 通用注意事项\n59: \n60: > **xsec_token 限制**: 小红书强制 xsec_token 机制，**不能直接用裸 note_id 去读**。正确流程：先搜索/feed 拿结果，再用结果中的完整 URL/ID 去读。三个后端都一样。\n61: >\n62: > **频率控制**: 高频请求（批量搜索、深翻评论）会触发验证码，平台限制无法绕过。每次操作间隔 2-3 秒。\n63: >\n64: > **写操作（发帖/评论/点赞）**: 建议只读。xhs-cli v0.6.x 写操作可能因签名问题返回 406。\n65: \n66: ## Twitter/X (twitter-cli)\n67: \n68: ### 稳定命令\n69: \n70: ```bash\n71: # 首页时间线（最稳定）\n72: twitter feed -n 20\n73: \n74: # 读取单条推文（含回复）\n75: twitter tweet URL_OR_ID\n76: \n77: # 读取长文 / X Article\n78: twitter article URL_OR_ID\n79: \n80: # 用户时间线\n81: twitter user-posts @username -n 20\n82: \n83: # 用户资料\n84: twitter user @username\n85: ```\n86: \n87: ### 可能不稳定的命令\n88: \n89: ```bash\n90: # 搜索推文（Twitter 频繁改 GraphQL 端点，可能 404）\n91: twitter search \"query\" -n 10\n92: \n93: # likes（2024 年后只能看自己的，平台限制）\n94: twitter likes\n95: ```\n96: \n97: ### search 失败时的重试链（按序执行，成功即停）\n98: \n99: 1. 直接重试一次（偶发失败常见）：`twitter search \"query\" -n 10`\n100: 2. 升级后再试：`pipx upgrade twitter-cli && twitter search \"query\" -n 10`\n101: 3. 换 OpenCLI 备选（桌面，复用浏览器登录态）：`opencli twitter search \"query\" -f yaml`\n102: 4. 都不行就改用 `twitter feed` / `twitter user-posts @somebody` 等稳定命令绕路\n103: \n104: ### 重要注意事项\n105: \n106: > **安装**: `pipx install twitter-cli`（确保 v0.8.5+）\n107: >\n108: > **认证**: 推荐用 Cookie-Editor 导出后设置环境变量 `TWITTER_AUTH_TOKEN` + `TWITTER_CT0`。自动提取在 SSH/Docker/无头环境不可用。\n109: >\n110: > **IP 风控**: 不要在 VPS/数据中心 IP 上频繁调用，尤其是 followers/following，有封号风险。使用住宅代理或本地环境。\n111: >\n112: > **OpenCLI 备选**: 桌面装了 OpenCLI 的话，`opencli twitter search/article/user-posts -f yaml` 全套可用（浏览器登录态，无需 cookie 环境变量）。\n113: >\n114: > **输出格式**: 建议用 `--yaml` 或 `--json` 获得结构化输出，对 AI agent 更友好。\n115: \n116: ## B站 / Bilibili\n117: \n118: > ⚠️ **不要用 yt-dlp 读 B站**（风控已全面 412 拦截，实测无解）。用 bili-cli / OpenCLI。\n119: \n120: ```bash\n121: # 搜索 / 热门 / 视频详情（bili-cli，只读无需登录）\n122: bili search \"query\" --type video -n 5\n123: bili hot -n 10\n124: bili video BVxxx\n125: \n126: # 字幕（OpenCLI，需桌面 Chrome）\n127: opencli bilibili subtitle BVxxx\n128: ```\n129: \n130: > 详细命令（音频转写、API 直连兜底）见 [references/video.md](video.md)。\n131: \n132: ## V2EX (公开 API)\n133: \n134: 无需认证，直接调用公开 API。\n135: \n136: ### 热门主题\n137: \n138: ```bash\n139: curl -s \"https://www.v2ex.com/api/topics/hot.json\" -H \"User-Agent: agent-reach/1.0\"\n140: ```\n141: \n142: ### 节点主题\n143: \n144: ```bash\n145: # node_name 如: python, tech, jobs, qna, programmers\n146: curl -s \"https://www.v2ex.com/api/topics/show.json?node_name=python&page=1\" -H \"User-Agent: agent-reach/1.0\"\n147: ```\n148: \n149: ### 主题详情\n150: \n151: ```bash\n152: # topic_id 从 URL 获取，如 https://www.v2ex.com/t/1234567\n153: curl -s \"https://www.v2ex.com/api/topics/show.json?id=TOPIC_ID\" -H \"User-Agent: agent-reach/1.0\"\n154: ```\n155: \n156: ### 主题回复\n157: \n158: ```bash\n159: curl -s \"https://www.v2ex.com/api/replies/show.json?topic_id=TOPIC_ID&page=1\" -H \"User-Agent: agent-reach/1.0\"\n160: ```\n161: \n162: ### 用户信息\n163: \n164: ```bash\n165: curl -s \"https://www.v2ex.com/api/members/show.json?username=USERNAME\" -H \"User-Agent: agent-reach/1.0\"\n166: ```\n167: \n168: ### Python 调用示例\n169: \n170: ```python\n171: from agent_reach.channels.v2ex import V2EXChannel\n172: \n173: ch = V2EXChannel()\n174: \n175: # 获取热门帖子\n176: topics = ch.get_hot_topics(limit=10)\n177: for t in topics:\n178:     print(f\"[{t['node_title']}] {t['title']} ({t['replies']} 回复)\")\n179: \n180: # 获取节点帖子\n181: node_topics = ch.get_node_topics(\"python\", limit=5)\n182: \n183: # 获取帖子详情 + 回复\n184: topic = ch.get_topic(1234567)\n185: print(topic[\"title\"], \"—\", topic[\"author\"])\n186: \n187: # 获取用户信息\n188: user = ch.get_user(\"Livid\")\n189: ```\n190: \n191: > **节点列表**: https://www.v2ex.com/planes\n192: \n193: ## Reddit（多后端，必须登录态）\n194: \n195: **Reddit 没有零配置路径**：匿名 `.json` 端点已被封（403），官方 API 自 2025-11 起人工审批基本不批。两个后端都靠登录态，先跑 `agent-reach doctor --json` 看 reddit 的 `active_backend`。中国大陆访问需代理。\n196: \n197: ### 后端 A：OpenCLI（桌面首选，复用浏览器登录态）\n198: \n199: ```bash\n200: # 搜索帖子\n201: opencli reddit search \"query\" -f yaml\n202: \n203: # 读帖子全文 + 评论\n204: opencli reddit read POST_ID -f yaml\n205: \n206: # 浏览 subreddit / 热门 / Popular\n207: opencli reddit subreddit LocalLLaMA -f yaml\n208: opencli reddit hot -f yaml\n209: opencli reddit popular -f yaml\n210: \n211: # subreddit 元信息（订阅数、简介）\n212: opencli reddit subreddit-info LocalLLaMA -f yaml\n213: ```\n214: \n215: > 要求 Chrome 打开且浏览器里登录过 reddit.com。\n216: \n217: ### 后端 B：rdt-cli（存量/服务器备选，上游 2026-03 起停更）\n218: \n219: ```bash\n220: rdt search \"query\" --limit 10   # 搜索帖子\n221: rdt read POST_ID                # 读帖子全文 + 评论\n222: rdt sub python --limit 20       # 浏览 subreddit\n223: rdt popular --limit 10          # 浏览热门\n224: rdt all --limit 10              # 浏览 /r/all\n225: ```\n226: \n227: > **安装**: `pipx install 'git+https://github.com/public-clis/rdt-cli.git'`（PyPI 版本落后，需从 GitHub 装 v0.4.2+）。先 `rdt login` 才能搜索和阅读（服务器无浏览器时手动写 Cookie，见 doctor 提示）。\n228: > 建议使用 `--yaml` 输出，对 AI agent 更友好。\n229: \n230: ### 高级选项：官方 API + PRAW（仅限已有凭证的用户）\n231: \n232: 2025-11 前注册过 Reddit script app（持有 client_id/client_secret）的用户可以用 PRAW 走官方 API（100 QPM 免费）。新申请需人工审批且个人项目基本不批，**不要推荐新用户走这条路**。\n\n(End of file - total 232 lines)\n</content>",
+          "metadata": {
+            "preview": "# 社交媒体 & 社区\n\n小红书、Twitter/X、B站、V2EX、Reddit。\n\n## 小红书 / XiaoHongShu（多后端）\n\n小红书有三个后端，**先跑 `agent-reach doctor --json` 看 xiaohongshu 的 `active_backend` 是哪个**，再用对应命令组。\n\n### 后端 A：OpenCLI（桌面首选，复用浏览器登录态）\n\n```bash\n# 搜索笔记\nopencli xiaohongshu search \"query\" -f yaml\n\n# 读笔记正文+互动数据（用搜索结果里的完整 URL，含 xsec_token）\nopencli xiaohongshu note \"NOTE_URL\" -f yaml\n\n# 评论（支持楼中楼）\nopencli xiaohongshu comments NOTE_ID -f yaml\n",
+            "truncated": false,
+            "loaded": [],
+            "display": {
+              "type": "file",
+              "path": "/Users/yheng/.config/opencode/skills/agent-reach/references/social.md",
+              "text": "# 社交媒体 & 社区\n\n小红书、Twitter/X、B站、V2EX、Reddit。\n\n## 小红书 / XiaoHongShu（多后端）\n\n小红书有三个后端，**先跑 `agent-reach doctor --json` 看 xiaohongshu 的 `active_backend` 是哪个**，再用对应命令组。\n\n### 后端 A：OpenCLI（桌面首选，复用浏览器登录态）\n\n```bash\n# 搜索笔记\nopencli xiaohongshu search \"query\" -f yaml\n\n# 读笔记正文+互动数据（用搜索结果里的完整 URL，含 xsec_token）\nopencli xiaohongshu note \"NOTE_URL\" -f yaml\n\n# 评论（支持楼中楼）\nopencli xiaohongshu comments NOTE_ID -f yaml\n\n# 首页推荐 feed\nopencli xiaohongshu feed -f yaml\n\n# 用户主页公开笔记\nopencli xiaohongshu user USER_ID -f yaml\n```\n\n> 要求 Chrome 打开且装了 OpenCLI 扩展。报 AUTH_REQUIRED 说明浏览器里没登录小红书，让用户在 Chrome 里登录一次即可。\n\n### 后端 B：xiaohongshu-mcp（服务器场景）\n\n```bash\n# 未登录时：先查状态，再取二维码给用户扫\nmcporter call 'xiaohongshu.check_login_status()' --timeout 120000\nmcporter call 'xiaohongshu.get_login_qrcode()' --timeout 120000\n\n# 搜索\nmcporter call 'xiaohongshu.search_feeds(keyword: \"query\")' --timeout 120000\n\n# 笔记详情+评论（feed_id 和 xsec_token 从搜索结果取）\nmcporter call 'xiaohongshu.get_feed_detail(feed_id: \"...\", xsec_token: \"...\")' --timeout 120000\n```\n\n> 首次调用会自动下载约 150MB 无头浏览器，务必带 `--timeout 120000`。未登录时 search 会挂死，先 check_login_status。\n\n### 后端 C：xhs-cli（存量备选，上游 2026-03 起停更）\n\n```bash\nxhs search \"query\"          # 搜索\nxhs read NOTE_ID_OR_URL     # 读笔记（必须用搜索结果中的 URL/ID，不能裸 note_id）\nxhs comments NOTE_ID_OR_URL # 评论\nxhs hot                     # 热门\nxhs feed                    # 推荐\n```\n\n> 已知不稳定：`xhs user` / `xhs user-posts` / `xhs favorites` 可能返回 API error（上游停更无人修）。新装用户建议直接走后端 A/B。\n\n### 通用注意事项\n\n> **xsec_token 限制**: 小红书强制 xsec_token 机制，**不能直接用裸 note_id 去读**。正确流程：先搜索/feed 拿结果，再用结果中的完整 URL/ID 去读。三个后端都一样。\n>\n> **频率控制**: 高频请求（批量搜索、深翻评论）会触发验证码，平台限制无法绕过。每次操作间隔 2-3 秒。\n>\n> **写操作（发帖/评论/点赞）**: 建议只读。xhs-cli v0.6.x 写操作可能因签名问题返回 406。\n\n## Twitter/X (twitter-cli)\n\n### 稳定命令\n\n```bash\n# 首页时间线（最稳定）\ntwitter feed -n 20\n\n# 读取单条推文（含回复）\ntwitter tweet URL_OR_ID\n\n# 读取长文 / X Article\ntwitter article URL_OR_ID\n\n# 用户时间线\ntwitter user-posts @username -n 20\n\n# 用户资料\ntwitter user @username\n```\n\n### 可能不稳定的命令\n\n```bash\n# 搜索推文（Twitter 频繁改 GraphQL 端点，可能 404）\ntwitter search \"query\" -n 10\n\n# likes（2024 年后只能看自己的，平台限制）\ntwitter likes\n```\n\n### search 失败时的重试链（按序执行，成功即停）\n\n1. 直接重试一次（偶发失败常见）：`twitter search \"query\" -n 10`\n2. 升级后再试：`pipx upgrade twitter-cli && twitter search \"query\" -n 10`\n3. 换 OpenCLI 备选（桌面，复用浏览器登录态）：`opencli twitter search \"query\" -f yaml`\n4. 都不行就改用 `twitter feed` / `twitter user-posts @somebody` 等稳定命令绕路\n\n### 重要注意事项\n\n> **安装**: `pipx install twitter-cli`（确保 v0.8.5+）\n>\n> **认证**: 推荐用 Cookie-Editor 导出后设置环境变量 `TWITTER_AUTH_TOKEN` + `TWITTER_CT0`。自动提取在 SSH/Docker/无头环境不可用。\n>\n> **IP 风控**: 不要在 VPS/数据中心 IP 上频繁调用，尤其是 followers/following，有封号风险。使用住宅代理或本地环境。\n>\n> **OpenCLI 备选**: 桌面装了 OpenCLI 的话，`opencli twitter search/article/user-posts -f yaml` 全套可用（浏览器登录态，无需 cookie 环境变量）。\n>\n> **输出格式**: 建议用 `--yaml` 或 `--json` 获得结构化输出，对 AI agent 更友好。\n\n## B站 / Bilibili\n\n> ⚠️ **不要用 yt-dlp 读 B站**（风控已全面 412 拦截，实测无解）。用 bili-cli / OpenCLI。\n\n```bash\n# 搜索 / 热门 / 视频详情（bili-cli，只读无需登录）\nbili search \"query\" --type video -n 5\nbili hot -n 10\nbili video BVxxx\n\n# 字幕（OpenCLI，需桌面 Chrome）\nopencli bilibili subtitle BVxxx\n```\n\n> 详细命令（音频转写、API 直连兜底）见 [references/video.md](video.md)。\n\n## V2EX (公开 API)\n\n无需认证，直接调用公开 API。\n\n### 热门主题\n\n```bash\ncurl -s \"https://www.v2ex.com/api/topics/hot.json\" -H \"User-Agent: agent-reach/1.0\"\n```\n\n### 节点主题\n\n```bash\n# node_name 如: python, tech, jobs, qna, programmers\ncurl -s \"https://www.v2ex.com/api/topics/show.json?node_name=python&page=1\" -H \"User-Agent: agent-reach/1.0\"\n```\n\n### 主题详情\n\n```bash\n# topic_id 从 URL 获取，如 https://www.v2ex.com/t/1234567\ncurl -s \"https://www.v2ex.com/api/topics/show.json?id=TOPIC_ID\" -H \"User-Agent: agent-reach/1.0\"\n```\n\n### 主题回复\n\n```bash\ncurl -s \"https://www.v2ex.com/api/replies/show.json?topic_id=TOPIC_ID&page=1\" -H \"User-Agent: agent-reach/1.0\"\n```\n\n### 用户信息\n\n```bash\ncurl -s \"https://www.v2ex.com/api/members/show.json?username=USERNAME\" -H \"User-Agent: agent-reach/1.0\"\n```\n\n### Python 调用示例\n\n```python\nfrom agent_reach.channels.v2ex import V2EXChannel\n\nch = V2EXChannel()\n\n# 获取热门帖子\ntopics = ch.get_hot_topics(limit=10)\nfor t in topics:\n    print(f\"[{t['node_title']}] {t['title']} ({t['replies']} 回复)\")\n\n# 获取节点帖子\nnode_topics = ch.get_node_topics(\"python\", limit=5)\n\n# 获取帖子详情 + 回复\ntopic = ch.get_topic(1234567)\nprint(topic[\"title\"], \"—\", topic[\"author\"])\n\n# 获取用户信息\nuser = ch.get_user(\"Livid\")\n```\n\n> **节点列表**: https://www.v2ex.com/planes\n\n## Reddit（多后端，必须登录态）\n\n**Reddit 没有零配置路径**：匿名 `.json` 端点已被封（403），官方 API 自 2025-11 起人工审批基本不批。两个后端都靠登录态，先跑 `agent-reach doctor --json` 看 reddit 的 `active_backend`。中国大陆访问需代理。\n\n### 后端 A：OpenCLI（桌面首选，复用浏览器登录态）\n\n```bash\n# 搜索帖子\nopencli reddit search \"query\" -f yaml\n\n# 读帖子全文 + 评论\nopencli reddit read POST_ID -f yaml\n\n# 浏览 subreddit / 热门 / Popular\nopencli reddit subreddit LocalLLaMA -f yaml\nopencli reddit hot -f yaml\nopencli reddit popular -f yaml\n\n# subreddit 元信息（订阅数、简介）\nopencli reddit subreddit-info LocalLLaMA -f yaml\n```\n\n> 要求 Chrome 打开且浏览器里登录过 reddit.com。\n\n### 后端 B：rdt-cli（存量/服务器备选，上游 2026-03 起停更）\n\n```bash\nrdt search \"query\" --limit 10   # 搜索帖子\nrdt read POST_ID                # 读帖子全文 + 评论\nrdt sub python --limit 20       # 浏览 subreddit\nrdt popular --limit 10          # 浏览热门\nrdt all --limit 10              # 浏览 /r/all\n```\n\n> **安装**: `pipx install 'git+https://github.com/public-clis/rdt-cli.git'`（PyPI 版本落后，需从 GitHub 装 v0.4.2+）。先 `rdt login` 才能搜索和阅读（服务器无浏览器时手动写 Cookie，见 doctor 提示）。\n> 建议使用 `--yaml` 输出，对 AI agent 更友好。\n\n### 高级选项：官方 API + PRAW（仅限已有凭证的用户）\n\n2025-11 前注册过 Reddit script app（持有 client_id/client_secret）的用户可以用 PRAW 走官方 API（100 QPM 免费）。新申请需人工审批且个人项目基本不批，**不要推荐新用户走这条路**。",
+              "lineStart": 1,
+              "lineEnd": 232,
+              "totalLines": 232,
+              "truncated": false
+            }
+          }
+        }
+      },
+      "native_display_matches_complete_source_except_final_LF": true
+    },
+    {
+      "file": "references/video.md",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "-k",
+        "2s",
+        "15s",
+        "opencode",
+        "debug",
+        "agent",
+        "build",
+        "--tool",
+        "read",
+        "--params",
+        "{\"filePath\": \".config/opencode/skills/agent-reach/references/video.md\"}"
+      ],
+      "exit": 0,
+      "source_bytes": 4050,
+      "source_sha256": "f4b58c88f877b53e259fecbedc5ac5e111dd3403afebd1f86c45027af3fe099f",
+      "complete_original_result": {
+        "tool": "read",
+        "input": {
+          "filePath": ".config/opencode/skills/agent-reach/references/video.md"
+        },
+        "result": {
+          "title": "Users/yheng/.config/opencode/skills/agent-reach/references/video.md",
+          "output": "<path>/Users/yheng/.config/opencode/skills/agent-reach/references/video.md</path>\n<type>file</type>\n<content>\n1: # 视频/播客\n2: \n3: YouTube、B站、小宇宙播客的字幕和转录。\n4: \n5: ## YouTube (yt-dlp)\n6: \n7: ### 获取视频元数据\n8: \n9: ```bash\n10: yt-dlp --dump-json \"URL\"\n11: ```\n12: \n13: ### 下载字幕\n14: \n15: ```bash\n16: # 下载字幕 (不下载视频)\n17: yt-dlp --write-sub --write-auto-sub --sub-lang \"zh-Hans,zh,en\" --skip-download -o \"/tmp/%(id)s\" \"URL\"\n18: \n19: # 然后读取 .vtt 文件\n20: cat /tmp/VIDEO_ID.*.vtt\n21: ```\n22: \n23: ### 获取评论\n24: \n25: ```bash\n26: # 提取评论（best-effort，不保证完整）\n27: yt-dlp --write-comments --skip-download --write-info-json \\\n28:   --extractor-args \"youtube:max_comments=20\" \\\n29:   -o \"/tmp/%(id)s\" \"URL\"\n30: # 评论在 .info.json 的 comments 字段中\n31: ```\n32: \n33: ### 搜索视频\n34: \n35: ```bash\n36: yt-dlp --dump-json \"ytsearch5:query\"\n37: ```\n38: \n39: > **字幕注意**: 手动上传的字幕提取可靠；自动生成字幕可能存在行间重复，需后处理。\n40: > **评论注意**: `--write-comments` 基于网页抓取（非 YouTube Data API），部分评论可能丢失。\n41: \n42: ### 无字幕兜底：Whisper 音频转写\n43: \n44: ```bash\n45: # 视频没有字幕时的兜底：下载音频并用 Whisper 转写（Groq 免费 key 即可）\n46: agent-reach transcribe \"https://www.youtube.com/watch?v=VIDEO_ID\"\n47: agent-reach transcribe ./local_audio.mp3 -o /tmp/transcript.txt\n48: ```\n49: \n50: > 需要先配置 key：`agent-reach configure groq-key gsk_xxx`（免费，console.groq.com）\n51: > 或 `agent-reach configure openai-key sk-xxx`。默认 auto 模式：groq 失败自动降级 openai。\n52: \n53: ## B站 / Bilibili（bili-cli 为主，OpenCLI 补字幕）\n54: \n55: > ⚠️ **不要用 yt-dlp 读 B站**：B站风控已全面 412 拦截 yt-dlp（实测最新版、直连/代理/带 Cookie 全部无效）。yt-dlp 只用于 YouTube。\n56: \n57: ### 视频详情/搜索/热门/排行 (bili-cli，只读无需登录)\n58: \n59: ```bash\n60: # 视频详情（标题/UP主/时长/播放互动数据/字幕可用性）\n61: bili video BVxxx\n62: \n63: # 搜索视频\n64: bili search \"query\" --type video -n 5\n65: \n66: # 热门视频 / 排行榜\n67: bili hot -n 10\n68: bili rank -n 10\n69: \n70: # 下载音频并切分为 ASR-ready WAV（无字幕时配合 agent-reach transcribe 转写）\n71: bili audio BVxxx\n72: ```\n73: \n74: ### 字幕 (OpenCLI，需要桌面 Chrome)\n75: \n76: ```bash\n77: # 字幕逐句带时间轴\n78: opencli bilibili subtitle BVxxx\n79: \n80: # OpenCLI 也能搜索/读视频元数据（备选）\n81: opencli bilibili search \"query\" -f yaml\n82: opencli bilibili video BVxxx -f yaml\n83: ```\n84: \n85: ### 零配置兜底：搜索 API 直连\n86: \n87: ```bash\n88: UA=\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36\"\n89: curl -s -c /tmp/bili_ck.txt -o /dev/null -A \"$UA\" \"https://www.bilibili.com/\"\n90: curl -s -b /tmp/bili_ck.txt -A \"$UA\" -e \"https://www.bilibili.com/\" \\\n91:   \"https://api.bilibili.com/x/web-interface/search/all/v2?keyword=QUERY&page=1\"\n92: ```\n93: \n94: > **安装 bili-cli**: `pipx install bilibili-cli`（上游 2026-03 起停更但实测健康；只读场景无需登录，`bili login` 扫码可解锁动态/收藏等个人功能）。\n95: \n96: ## 小宇宙播客 / Xiaoyuzhou Podcast\n97: \n98: ### 转录单集播客（可选 --polish 增强标点）\n99: \n100: ```bash\n101: # 输出 Markdown 文件到 /tmp/。--polish 让 Llama 3.3 70B 给文稿补中文标点+合理分段\n102: ~/.agent-reach/tools/xiaoyuzhou/transcribe.sh --polish \"https://www.xiaoyuzhoufm.com/episode/EPISODE_ID\"\n103: ```\n104: \n105: > 转写 prompt 已要求 Whisper 输出中文标点；若标点效果仍不理想，可加 `--polish` 用 Groq 上免费的 Llama 3.3 70B 补标点+合理分段（9 分钟播客约多 ~7 秒）。每次转写多一轮 LLM 调用，按需使用。\n106: \n107: ### 前置要求\n108: \n109: 1. **ffmpeg**: `brew install ffmpeg`\n110: 2. **Groq API Key** (免费): https://console.groq.com/keys\n111: 3. **配置 Key**: `agent-reach configure groq-key YOUR_KEY`\n112: 4. **首次运行**: `agent-reach install --env=auto` 安装工具\n113: \n114: ### 检查状态\n115: \n116: ```bash\n117: agent-reach doctor\n118: ```\n119: \n120: > 输出 Markdown 文件默认保存到 `/tmp/`。\n121: \n122: ## 选择指南\n123: \n124: | 场景 | 推荐工具 |\n125: |-----|---------|\n126: | YouTube 字幕 | yt-dlp |\n127: | B站视频详情/搜索 | bili-cli |\n128: | B站字幕 | opencli bilibili subtitle |\n129: | 播客转录 | 小宇宙 transcribe.sh |\n130: | 无字幕音视频 | agent-reach transcribe（B站音频先 `bili audio`） |\n\n(End of file - total 130 lines)\n</content>",
+          "metadata": {
+            "preview": "# 视频/播客\n\nYouTube、B站、小宇宙播客的字幕和转录。\n\n## YouTube (yt-dlp)\n\n### 获取视频元数据\n\n```bash\nyt-dlp --dump-json \"URL\"\n```\n\n### 下载字幕\n\n```bash\n# 下载字幕 (不下载视频)\nyt-dlp --write-sub --write-auto-sub --sub-lang \"zh-Hans,zh,en\" --skip-download -o \"/tmp/%(id)s\" \"URL\"\n\n# 然后读取 .vtt 文件\ncat /tmp/VIDEO_ID.*.vtt",
+            "truncated": false,
+            "loaded": [],
+            "display": {
+              "type": "file",
+              "path": "/Users/yheng/.config/opencode/skills/agent-reach/references/video.md",
+              "text": "# 视频/播客\n\nYouTube、B站、小宇宙播客的字幕和转录。\n\n## YouTube (yt-dlp)\n\n### 获取视频元数据\n\n```bash\nyt-dlp --dump-json \"URL\"\n```\n\n### 下载字幕\n\n```bash\n# 下载字幕 (不下载视频)\nyt-dlp --write-sub --write-auto-sub --sub-lang \"zh-Hans,zh,en\" --skip-download -o \"/tmp/%(id)s\" \"URL\"\n\n# 然后读取 .vtt 文件\ncat /tmp/VIDEO_ID.*.vtt\n```\n\n### 获取评论\n\n```bash\n# 提取评论（best-effort，不保证完整）\nyt-dlp --write-comments --skip-download --write-info-json \\\n  --extractor-args \"youtube:max_comments=20\" \\\n  -o \"/tmp/%(id)s\" \"URL\"\n# 评论在 .info.json 的 comments 字段中\n```\n\n### 搜索视频\n\n```bash\nyt-dlp --dump-json \"ytsearch5:query\"\n```\n\n> **字幕注意**: 手动上传的字幕提取可靠；自动生成字幕可能存在行间重复，需后处理。\n> **评论注意**: `--write-comments` 基于网页抓取（非 YouTube Data API），部分评论可能丢失。\n\n### 无字幕兜底：Whisper 音频转写\n\n```bash\n# 视频没有字幕时的兜底：下载音频并用 Whisper 转写（Groq 免费 key 即可）\nagent-reach transcribe \"https://www.youtube.com/watch?v=VIDEO_ID\"\nagent-reach transcribe ./local_audio.mp3 -o /tmp/transcript.txt\n```\n\n> 需要先配置 key：`agent-reach configure groq-key gsk_xxx`（免费，console.groq.com）\n> 或 `agent-reach configure openai-key sk-xxx`。默认 auto 模式：groq 失败自动降级 openai。\n\n## B站 / Bilibili（bili-cli 为主，OpenCLI 补字幕）\n\n> ⚠️ **不要用 yt-dlp 读 B站**：B站风控已全面 412 拦截 yt-dlp（实测最新版、直连/代理/带 Cookie 全部无效）。yt-dlp 只用于 YouTube。\n\n### 视频详情/搜索/热门/排行 (bili-cli，只读无需登录)\n\n```bash\n# 视频详情（标题/UP主/时长/播放互动数据/字幕可用性）\nbili video BVxxx\n\n# 搜索视频\nbili search \"query\" --type video -n 5\n\n# 热门视频 / 排行榜\nbili hot -n 10\nbili rank -n 10\n\n# 下载音频并切分为 ASR-ready WAV（无字幕时配合 agent-reach transcribe 转写）\nbili audio BVxxx\n```\n\n### 字幕 (OpenCLI，需要桌面 Chrome)\n\n```bash\n# 字幕逐句带时间轴\nopencli bilibili subtitle BVxxx\n\n# OpenCLI 也能搜索/读视频元数据（备选）\nopencli bilibili search \"query\" -f yaml\nopencli bilibili video BVxxx -f yaml\n```\n\n### 零配置兜底：搜索 API 直连\n\n```bash\nUA=\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36\"\ncurl -s -c /tmp/bili_ck.txt -o /dev/null -A \"$UA\" \"https://www.bilibili.com/\"\ncurl -s -b /tmp/bili_ck.txt -A \"$UA\" -e \"https://www.bilibili.com/\" \\\n  \"https://api.bilibili.com/x/web-interface/search/all/v2?keyword=QUERY&page=1\"\n```\n\n> **安装 bili-cli**: `pipx install bilibili-cli`（上游 2026-03 起停更但实测健康；只读场景无需登录，`bili login` 扫码可解锁动态/收藏等个人功能）。\n\n## 小宇宙播客 / Xiaoyuzhou Podcast\n\n### 转录单集播客（可选 --polish 增强标点）\n\n```bash\n# 输出 Markdown 文件到 /tmp/。--polish 让 Llama 3.3 70B 给文稿补中文标点+合理分段\n~/.agent-reach/tools/xiaoyuzhou/transcribe.sh --polish \"https://www.xiaoyuzhoufm.com/episode/EPISODE_ID\"\n```\n\n> 转写 prompt 已要求 Whisper 输出中文标点；若标点效果仍不理想，可加 `--polish` 用 Groq 上免费的 Llama 3.3 70B 补标点+合理分段（9 分钟播客约多 ~7 秒）。每次转写多一轮 LLM 调用，按需使用。\n\n### 前置要求\n\n1. **ffmpeg**: `brew install ffmpeg`\n2. **Groq API Key** (免费): https://console.groq.com/keys\n3. **配置 Key**: `agent-reach configure groq-key YOUR_KEY`\n4. **首次运行**: `agent-reach install --env=auto` 安装工具\n\n### 检查状态\n\n```bash\nagent-reach doctor\n```\n\n> 输出 Markdown 文件默认保存到 `/tmp/`。\n\n## 选择指南\n\n| 场景 | 推荐工具 |\n|-----|---------|\n| YouTube 字幕 | yt-dlp |\n| B站视频详情/搜索 | bili-cli |\n| B站字幕 | opencli bilibili subtitle |\n| 播客转录 | 小宇宙 transcribe.sh |\n| 无字幕音视频 | agent-reach transcribe（B站音频先 `bili audio`） |",
+              "lineStart": 1,
+              "lineEnd": 130,
+              "totalLines": 130,
+              "truncated": false
+            }
+          }
+        }
+      },
+      "native_display_matches_complete_source_except_final_LF": true
+    },
+    {
+      "file": "references/web.md",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "-k",
+        "2s",
+        "15s",
+        "opencode",
+        "debug",
+        "agent",
+        "build",
+        "--tool",
+        "read",
+        "--params",
+        "{\"filePath\": \".config/opencode/skills/agent-reach/references/web.md\"}"
+      ],
+      "exit": 0,
+      "source_bytes": 1103,
+      "source_sha256": "2495c2e290508b5b98337db679d5b2ff30314aa5b20243c7ff44486a72c3eff2",
+      "complete_original_result": {
+        "tool": "read",
+        "input": {
+          "filePath": ".config/opencode/skills/agent-reach/references/web.md"
+        },
+        "result": {
+          "title": "Users/yheng/.config/opencode/skills/agent-reach/references/web.md",
+          "output": "<path>/Users/yheng/.config/opencode/skills/agent-reach/references/web.md</path>\n<type>file</type>\n<content>\n1: # 网页阅读\n2: \n3: 通用网页、RSS。\n4: \n5: ## 通用网页 (Jina Reader)\n6: \n7: ```bash\n8: # 读取任意网页内容\n9: curl -s \"https://r.jina.ai/URL\"\n10: \n11: # 示例\n12: curl -s \"https://r.jina.ai/https://example.com/article\"\n13: ```\n14: \n15: **适用场景**: 大多数网页可以直接用 Jina Reader 读取。\n16: \n17: ## Web Reader (MCP)\n18: \n19: ```bash\n20: # 读取网页内容 (Markdown 格式)\n21: mcporter call 'web-reader.webReader(url: \"https://example.com\")'\n22: \n23: # 保留图片\n24: mcporter call 'web-reader.webReader(url: \"https://example.com\", retain_images: true)'\n25: \n26: # 纯文本格式\n27: mcporter call 'web-reader.webReader(url: \"https://example.com\", return_format: \"text\")'\n28: ```\n29: \n30: **适用场景**: 需要更精确控制输出格式时使用。\n31: \n32: ## RSS (feedparser)\n33: \n34: ```python\n35: python3 -c \"\n36: import feedparser\n37: for e in feedparser.parse('FEED_URL').entries[:5]:\n38:     print(f'{e.title} — {e.link}')\n39: \"\n40: ```\n41: \n42: **适用场景**: 订阅博客、新闻源、播客等 RSS feed。\n43: \n44: ## 选择指南\n45: \n46: | 场景 | 推荐工具 |\n47: |-----|---------|\n48: | 通用网页 | Jina Reader (`curl r.jina.ai`) |\n49: | 需要图片/格式控制 | web-reader MCP |\n50: | RSS 订阅 | feedparser |\n\n(End of file - total 50 lines)\n</content>",
+          "metadata": {
+            "preview": "# 网页阅读\n\n通用网页、RSS。\n\n## 通用网页 (Jina Reader)\n\n```bash\n# 读取任意网页内容\ncurl -s \"https://r.jina.ai/URL\"\n\n# 示例\ncurl -s \"https://r.jina.ai/https://example.com/article\"\n```\n\n**适用场景**: 大多数网页可以直接用 Jina Reader 读取。\n\n## Web Reader (MCP)\n\n```bash\n# 读取网页内容 (Markdown 格式)",
+            "truncated": false,
+            "loaded": [],
+            "display": {
+              "type": "file",
+              "path": "/Users/yheng/.config/opencode/skills/agent-reach/references/web.md",
+              "text": "# 网页阅读\n\n通用网页、RSS。\n\n## 通用网页 (Jina Reader)\n\n```bash\n# 读取任意网页内容\ncurl -s \"https://r.jina.ai/URL\"\n\n# 示例\ncurl -s \"https://r.jina.ai/https://example.com/article\"\n```\n\n**适用场景**: 大多数网页可以直接用 Jina Reader 读取。\n\n## Web Reader (MCP)\n\n```bash\n# 读取网页内容 (Markdown 格式)\nmcporter call 'web-reader.webReader(url: \"https://example.com\")'\n\n# 保留图片\nmcporter call 'web-reader.webReader(url: \"https://example.com\", retain_images: true)'\n\n# 纯文本格式\nmcporter call 'web-reader.webReader(url: \"https://example.com\", return_format: \"text\")'\n```\n\n**适用场景**: 需要更精确控制输出格式时使用。\n\n## RSS (feedparser)\n\n```python\npython3 -c \"\nimport feedparser\nfor e in feedparser.parse('FEED_URL').entries[:5]:\n    print(f'{e.title} — {e.link}')\n\"\n```\n\n**适用场景**: 订阅博客、新闻源、播客等 RSS feed。\n\n## 选择指南\n\n| 场景 | 推荐工具 |\n|-----|---------|\n| 通用网页 | Jina Reader (`curl r.jina.ai`) |\n| 需要图片/格式控制 | web-reader MCP |\n| RSS 订阅 | feedparser |",
+              "lineStart": 1,
+              "lineEnd": 50,
+              "totalLines": 50,
+              "truncated": false
+            }
+          }
+        }
+      },
+      "native_display_matches_complete_source_except_final_LF": true
+    },
+    {
+      "file": "references/operating-contract.md",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "-k",
+        "2s",
+        "15s",
+        "opencode",
+        "debug",
+        "agent",
+        "build",
+        "--tool",
+        "read",
+        "--params",
+        "{\"filePath\": \".config/opencode/skills/agent-reach/references/operating-contract.md\"}"
+      ],
+      "exit": 0,
+      "source_bytes": 2781,
+      "source_sha256": "2fc2c8fe06880bb0c190d2d3b21f5dc0eb88fa02b11148a70667497109e6bbce",
+      "complete_original_result": {
+        "tool": "read",
+        "input": {
+          "filePath": ".config/opencode/skills/agent-reach/references/operating-contract.md"
+        },
+        "result": {
+          "title": "Users/yheng/.config/opencode/skills/agent-reach/references/operating-contract.md",
+          "output": "<path>/Users/yheng/.config/opencode/skills/agent-reach/references/operating-contract.md</path>\n<type>file</type>\n<content>\n1: # Operating Contract — Agent Reach\n2: \n3: ## Task contract\n4: \n5: **Objective:** Answer an internet-research question through the selected\n6: read-only platform route, preserving source provenance and backend state.\n7: \n8: **Inputs:** research question, platforms or URLs, recency window, expected\n9: depth, and any user-provided scope or jurisdiction limits.\n10: \n11: **Procedure:**\n12: \n13: 1. Choose the route table category and announce the platform/backend.\n14: 2. Run `agent-reach doctor --json` before a multi-backend or login-dependent\n15:    route; record the selected `active_backend` or its absence.\n16: 3. Collect only the minimum results needed, then open or extract the primary\n17:    material before making material claims.\n18: 4. Reconcile agreement and conflict across sources; distinguish source facts,\n19:    inference, and unavailable evidence.\n20: 5. Return the answer with source URL, observed time, platform/backend, concise\n21:    supporting excerpt or field, and uncertainty/coverage limits.\n22: \n23: ## Verification and evidence\n24: \n25: The evidence ledger must identify: query or URL, command/adapter, timestamp,\n26: source URL or item identifier, backend selected, relevant result, and any\n27: failed fallback. `doctor --json` proves local route selection only; it does not\n28: prove source truth. A search-result snippet does not prove a claim without the\n29: underlying item.\n30: \n31: ## Failure routing\n32: \n33: | Condition | Required response |\n34: |---|---|\n35: | Adapter missing, unauthenticated, rate-limited, or blocked | Preserve the error; use the documented read-only fallback in the category reference, or report a hold. |\n36: | A reference instructs installation, login, cookie import, configuration, update, or restart | Do not perform it. State the prerequisite and route it to the owning approved workflow. |\n37: | Content requires a post, message, reaction, follow, or other write | Stop; this package has no authority for external writes. |\n38: | Sources conflict or are stale | Report the conflict and dates; do not force a single conclusion. |\n39: \n40: ## Native diagnostic side effects\n41: \n42: Use `agent-reach doctor --json`, never bare `doctor`, for a route check. The installed 1.5.0 JSON branch returns before `_install_skill`; its text branch installs raw packages into existing Claude/shared Skill roots and replaces links. Original native dispatch reproduced both effects in an owned offline HOME with route checks stubbed. That is dispatch/installation evidence, not live platform health. Do not invoke setup, install, Skill registration or uninstall as diagnostic recovery; package projection belongs to the current central Manager.\n43: \n44: ## Authority boundary\n45: \n46: This package is an evidence-gathering route, not authority to alter hosts,\n47: tools, identities, credentials, platforms, or skill lifecycle. It may describe\n48: the official update/configuration path but must not execute it.\n\n(End of file - total 48 lines)\n</content>",
+          "metadata": {
+            "preview": "# Operating Contract — Agent Reach\n\n## Task contract\n\n**Objective:** Answer an internet-research question through the selected\nread-only platform route, preserving source provenance and backend state.\n\n**Inputs:** research question, platforms or URLs, recency window, expected\ndepth, and any user-provided scope or jurisdiction limits.\n\n**Procedure:**\n\n1. Choose the route table category and announce the platform/backend.\n2. Run `agent-reach doctor --json` before a multi-backend or login-dependent\n   route; record the selected `active_backend` or its absence.\n3. Collect only the minimum results needed, then open or extract the primary\n   material before making material claims.\n4. Reconcile agreement and conflict across sources; distinguish source facts,\n   inference, and unavailable evidence.\n5. Return the answer with source URL, observed time, platform/backend, concise",
+            "truncated": false,
+            "loaded": [],
+            "display": {
+              "type": "file",
+              "path": "/Users/yheng/.config/opencode/skills/agent-reach/references/operating-contract.md",
+              "text": "# Operating Contract — Agent Reach\n\n## Task contract\n\n**Objective:** Answer an internet-research question through the selected\nread-only platform route, preserving source provenance and backend state.\n\n**Inputs:** research question, platforms or URLs, recency window, expected\ndepth, and any user-provided scope or jurisdiction limits.\n\n**Procedure:**\n\n1. Choose the route table category and announce the platform/backend.\n2. Run `agent-reach doctor --json` before a multi-backend or login-dependent\n   route; record the selected `active_backend` or its absence.\n3. Collect only the minimum results needed, then open or extract the primary\n   material before making material claims.\n4. Reconcile agreement and conflict across sources; distinguish source facts,\n   inference, and unavailable evidence.\n5. Return the answer with source URL, observed time, platform/backend, concise\n   supporting excerpt or field, and uncertainty/coverage limits.\n\n## Verification and evidence\n\nThe evidence ledger must identify: query or URL, command/adapter, timestamp,\nsource URL or item identifier, backend selected, relevant result, and any\nfailed fallback. `doctor --json` proves local route selection only; it does not\nprove source truth. A search-result snippet does not prove a claim without the\nunderlying item.\n\n## Failure routing\n\n| Condition | Required response |\n|---|---|\n| Adapter missing, unauthenticated, rate-limited, or blocked | Preserve the error; use the documented read-only fallback in the category reference, or report a hold. |\n| A reference instructs installation, login, cookie import, configuration, update, or restart | Do not perform it. State the prerequisite and route it to the owning approved workflow. |\n| Content requires a post, message, reaction, follow, or other write | Stop; this package has no authority for external writes. |\n| Sources conflict or are stale | Report the conflict and dates; do not force a single conclusion. |\n\n## Native diagnostic side effects\n\nUse `agent-reach doctor --json`, never bare `doctor`, for a route check. The installed 1.5.0 JSON branch returns before `_install_skill`; its text branch installs raw packages into existing Claude/shared Skill roots and replaces links. Original native dispatch reproduced both effects in an owned offline HOME with route checks stubbed. That is dispatch/installation evidence, not live platform health. Do not invoke setup, install, Skill registration or uninstall as diagnostic recovery; package projection belongs to the current central Manager.\n\n## Authority boundary\n\nThis package is an evidence-gathering route, not authority to alter hosts,\ntools, identities, credentials, platforms, or skill lifecycle. It may describe\nthe official update/configuration path but must not execute it.",
+              "lineStart": 1,
+              "lineEnd": 48,
+              "totalLines": 48,
+              "truncated": false
+            }
+          }
+        }
+      },
+      "native_display_matches_complete_source_except_final_LF": true
+    },
+    {
+      "file": "SKILL_en.md",
+      "complete_original_result": {
+        "tool": "read",
+        "input": {
+          "filePath": ".config/opencode/skills/agent-reach/SKILL_en.md"
+        },
+        "result": {
+          "title": "Users/yheng/.config/opencode/skills/agent-reach/SKILL_en.md",
+          "output": "<path>/Users/yheng/.config/opencode/skills/agent-reach/SKILL_en.md</path>\n<type>file</type>\n<content>\n1: ---\n2: name: agent-reach\n3: description: >\n4:   MUST USE when user wants to research/search/look up/find anything on the\n5:   internet — e.g. \"research this topic\", \"do a deep dive on X\", \"search the\n6:   web for X\", \"see what people say about X\", \"look this up\".\n7: \n8:   Also MUST USE when user mentions any platform or shares any URL/link:\n9:   Twitter/X, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu,\n10:   Xiaoyuzhou Podcast, LinkedIn/jobs/recruiting, V2EX, Xueqiu (stocks), RSS.\n11: \n12:   13 platforms, multi-backend routing (OpenCLI / per-platform CLIs / APIs).\n13:   Zero config for 6 channels. Run `agent-reach doctor --json` to see which\n14:   backend serves each platform right now.\n15: \n16:   NOT for: writing reports/analysis/translation (this skill only FETCHES\n17:   internet content); posting/commenting/liking (write operations); platforms\n18:   that already have a dedicated skill installed (prefer that skill).\n19: metadata:\n20:   openclaw:\n21:     homepage: https://github.com/Panniantong/Agent-Reach\n22: ---\n23: \n24: # Agent Reach — internet capability router\n25: \n26: 13 platforms, multiple backends each. **When this skill exists, use it for\n27: these platforms — do not invent your own approach.**\n28: \n29: ## Standing rules (apply for the whole session)\n30: \n31: 1. **Health-check before acting**: for multi-backend platforms (XiaoHongShu /\n32:    Reddit / Bilibili / Twitter), run `agent-reach doctor --json` first and\n33:    pick the command group matching each platform's `active_backend`.\n34: 2. **Announce what you use**: say \"using agent-reach, platform X via backend Y\"\n35:    before starting.\n36: 3. **On failure, follow the retry chains in references/** — never guess\n37:    commands.\n38: 4. **For broad research tasks**: combine platforms (Exa for web search +\n39:    Twitter/Reddit for discussions + XiaoHongShu/Bilibili for Chinese\n40:    perspectives), collect in parallel, then synthesize.\n41: 5. **Watch versions for the user**: after finishing a substantial\n42:    multi-platform task, run `agent-reach check-update` (fast, one API call).\n43:    If a new version exists, append one line to your wrap-up: \"Agent Reach\n44:    vX.Y.Z is available — paste this to me to update: 帮我更新 Agent Reach：\n45:    https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/update.md\".\n46:    Never interrupt the current task to update; never nag about the same version twice.\n47: \n48: ## Routing table\n49: \n50: | User intent | Category | Details |\n51: |---------|------|---------|\n52: | Web / code search | search | [references/search.md](references/search.md) |\n53: | XiaoHongShu / Twitter / Bilibili / V2EX / Reddit | social | [references/social.md](references/social.md) |\n54: | Jobs / LinkedIn | career | [references/career.md](references/career.md) |\n55: | GitHub / code | dev | [references/dev.md](references/dev.md) |\n56: | Web pages / articles / RSS | web | [references/web.md](references/web.md) |\n57: | YouTube / Bilibili / podcast transcripts | video | [references/video.md](references/video.md) |\n58: \n59: ## Zero-config quick commands\n60: \n61: ```bash\n62: # Exa web search\n63: mcporter call 'exa.web_search_exa(query: \"query\", numResults: 5)'\n64: \n65: # Read any web page\n66: curl -s \"https://r.jina.ai/URL\"\n67: \n68: # GitHub search\n69: gh search repos \"query\" --sort stars --limit 10\n70: \n71: # YouTube subtitles (NOTE: never use yt-dlp for Bilibili — see video.md)\n72: yt-dlp --write-sub --skip-download -o \"/tmp/%(id)s\" \"URL\"\n73: \n74: # V2EX hot topics\n75: curl -s \"https://www.v2ex.com/api/topics/hot.json\" -H \"User-Agent: agent-reach/1.0\"\n76: \n77: # Bilibili search (bili-cli, no login needed)\n78: bili search \"query\" --type video -n 5\n79: ```\n80: \n81: ## Login-backed platforms (pick by doctor's active_backend)\n82: \n83: ```bash\n84: # Twitter search (twitter-cli preferred; retry chain in social.md)\n85: twitter search \"query\" -n 10\n86: \n87: # Reddit (NO zero-config path — OpenCLI or rdt-cli, login required)\n88: opencli reddit search \"query\" -f yaml   # desktop\n89: rdt search \"query\" --limit 10            # legacy/server\n90: \n91: # XiaoHongShu (desktop prefers OpenCLI)\n92: opencli xiaohongshu search \"query\" -f yaml\n93: ```\n94: \n95: ## Environment check\n96: \n97: ```bash\n98: # Channel availability + which backend serves each platform\n99: agent-reach doctor --json\n100: ```\n101: \n102: ## Workspace rules\n103: \n104: **Never create files in the agent workspace.** Use `/tmp/` for temporary\n105: output and `~/.agent-reach/` for persistent data.\n106: \n107: ## Detailed references\n108: \n109: Read the matching file when you need specifics (commands above cover the\n110: common cases; references hold per-backend command groups, caveats, retry\n111: chains — note: reference docs are written in Chinese, commands are universal):\n112: \n113: - [Search](references/search.md) — Exa AI search\n114: - [Social](references/social.md) — XiaoHongShu, Twitter, Bilibili, V2EX, Reddit (multi-backend groups)\n115: - [Career](references/career.md) — LinkedIn\n116: - [Dev](references/dev.md) — GitHub CLI\n117: - [Web](references/web.md) — Jina Reader, RSS\n118: - [Video](references/video.md) — YouTube, Bilibili, Xiaoyuzhou\n119: \n120: ## Configure a channel\n121: \n122: If a channel needs setup, fetch the install guide:\n123: https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/install.md\n124: \n125: The user only provides cookies / one extension click; the agent does the rest.\n\n(End of file - total 125 lines)\n</content>",
+          "metadata": {
+            "preview": "---\nname: agent-reach\ndescription: >\n  MUST USE when user wants to research/search/look up/find anything on the\n  internet — e.g. \"research this topic\", \"do a deep dive on X\", \"search the\n  web for X\", \"see what people say about X\", \"look this up\".\n\n  Also MUST USE when user mentions any platform or shares any URL/link:\n  Twitter/X, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu,\n  Xiaoyuzhou Podcast, LinkedIn/jobs/recruiting, V2EX, Xueqiu (stocks), RSS.\n\n  13 platforms, multi-backend routing (OpenCLI / per-platform CLIs / APIs).\n  Zero config for 6 channels. Run `agent-reach doctor --json` to see which\n  backend serves each platform right now.\n\n  NOT for: writing reports/analysis/translation (this skill only FETCHES\n  internet content); posting/commenting/liking (write operations); platforms\n  that already have a dedicated skill installed (prefer that skill).\nmetadata:\n  openclaw:",
+            "truncated": false,
+            "loaded": [],
+            "display": {
+              "type": "file",
+              "path": "/Users/yheng/.config/opencode/skills/agent-reach/SKILL_en.md",
+              "text": "---\nname: agent-reach\ndescription: >\n  MUST USE when user wants to research/search/look up/find anything on the\n  internet — e.g. \"research this topic\", \"do a deep dive on X\", \"search the\n  web for X\", \"see what people say about X\", \"look this up\".\n\n  Also MUST USE when user mentions any platform or shares any URL/link:\n  Twitter/X, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu,\n  Xiaoyuzhou Podcast, LinkedIn/jobs/recruiting, V2EX, Xueqiu (stocks), RSS.\n\n  13 platforms, multi-backend routing (OpenCLI / per-platform CLIs / APIs).\n  Zero config for 6 channels. Run `agent-reach doctor --json` to see which\n  backend serves each platform right now.\n\n  NOT for: writing reports/analysis/translation (this skill only FETCHES\n  internet content); posting/commenting/liking (write operations); platforms\n  that already have a dedicated skill installed (prefer that skill).\nmetadata:\n  openclaw:\n    homepage: https://github.com/Panniantong/Agent-Reach\n---\n\n# Agent Reach — internet capability router\n\n13 platforms, multiple backends each. **When this skill exists, use it for\nthese platforms — do not invent your own approach.**\n\n## Standing rules (apply for the whole session)\n\n1. **Health-check before acting**: for multi-backend platforms (XiaoHongShu /\n   Reddit / Bilibili / Twitter), run `agent-reach doctor --json` first and\n   pick the command group matching each platform's `active_backend`.\n2. **Announce what you use**: say \"using agent-reach, platform X via backend Y\"\n   before starting.\n3. **On failure, follow the retry chains in references/** — never guess\n   commands.\n4. **For broad research tasks**: combine platforms (Exa for web search +\n   Twitter/Reddit for discussions + XiaoHongShu/Bilibili for Chinese\n   perspectives), collect in parallel, then synthesize.\n5. **Watch versions for the user**: after finishing a substantial\n   multi-platform task, run `agent-reach check-update` (fast, one API call).\n   If a new version exists, append one line to your wrap-up: \"Agent Reach\n   vX.Y.Z is available — paste this to me to update: 帮我更新 Agent Reach：\n   https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/update.md\".\n   Never interrupt the current task to update; never nag about the same version twice.\n\n## Routing table\n\n| User intent | Category | Details |\n|---------|------|---------|\n| Web / code search | search | [references/search.md](references/search.md) |\n| XiaoHongShu / Twitter / Bilibili / V2EX / Reddit | social | [references/social.md](references/social.md) |\n| Jobs / LinkedIn | career | [references/career.md](references/career.md) |\n| GitHub / code | dev | [references/dev.md](references/dev.md) |\n| Web pages / articles / RSS | web | [references/web.md](references/web.md) |\n| YouTube / Bilibili / podcast transcripts | video | [references/video.md](references/video.md) |\n\n## Zero-config quick commands\n\n```bash\n# Exa web search\nmcporter call 'exa.web_search_exa(query: \"query\", numResults: 5)'\n\n# Read any web page\ncurl -s \"https://r.jina.ai/URL\"\n\n# GitHub search\ngh search repos \"query\" --sort stars --limit 10\n\n# YouTube subtitles (NOTE: never use yt-dlp for Bilibili — see video.md)\nyt-dlp --write-sub --skip-download -o \"/tmp/%(id)s\" \"URL\"\n\n# V2EX hot topics\ncurl -s \"https://www.v2ex.com/api/topics/hot.json\" -H \"User-Agent: agent-reach/1.0\"\n\n# Bilibili search (bili-cli, no login needed)\nbili search \"query\" --type video -n 5\n```\n\n## Login-backed platforms (pick by doctor's active_backend)\n\n```bash\n# Twitter search (twitter-cli preferred; retry chain in social.md)\ntwitter search \"query\" -n 10\n\n# Reddit (NO zero-config path — OpenCLI or rdt-cli, login required)\nopencli reddit search \"query\" -f yaml   # desktop\nrdt search \"query\" --limit 10            # legacy/server\n\n# XiaoHongShu (desktop prefers OpenCLI)\nopencli xiaohongshu search \"query\" -f yaml\n```\n\n## Environment check\n\n```bash\n# Channel availability + which backend serves each platform\nagent-reach doctor --json\n```\n\n## Workspace rules\n\n**Never create files in the agent workspace.** Use `/tmp/` for temporary\noutput and `~/.agent-reach/` for persistent data.\n\n## Detailed references\n\nRead the matching file when you need specifics (commands above cover the\ncommon cases; references hold per-backend command groups, caveats, retry\nchains — note: reference docs are written in Chinese, commands are universal):\n\n- [Search](references/search.md) — Exa AI search\n- [Social](references/social.md) — XiaoHongShu, Twitter, Bilibili, V2EX, Reddit (multi-backend groups)\n- [Career](references/career.md) — LinkedIn\n- [Dev](references/dev.md) — GitHub CLI\n- [Web](references/web.md) — Jina Reader, RSS\n- [Video](references/video.md) — YouTube, Bilibili, Xiaoyuzhou\n\n## Configure a channel\n\nIf a channel needs setup, fetch the install guide:\nhttps://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/install.md\n\nThe user only provides cookies / one extension click; the agent does the rest.",
+              "lineStart": 1,
+              "lineEnd": 125,
+              "totalLines": 125,
+              "truncated": false
+            }
+          }
+        }
+      },
+      "source_bytes": 4960,
+      "source_sha256": "4055eaef1f60f5accb8b53622f25507616185ae03a973992de6ee4c14fdc4e07",
+      "native_display_matches_complete_source_except_final_LF": true
+    }
+  ],
+  "files": 10,
+  "same_original_HOME_and_build_agent": true,
+  "model_calls": 0,
+  "live_policy_changes": false,
+  "credentials_read_orcopied": false,
+  "user_session_changes": false,
+  "status": "passed",
+  "scope": "Complete native entry and resource loading, not model task or warm UI acceptance.",
+  "retained_original_caller_failure": "OpenCode-native-stdout-caller-failure.json"
+}

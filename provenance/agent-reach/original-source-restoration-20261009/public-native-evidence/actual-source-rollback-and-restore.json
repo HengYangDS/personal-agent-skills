@@ -1,0 +1,111 @@
+{
+  "record_type": "actual-native-Agent-Reach-same-ID-source-rollback-and-restoration",
+  "at_utc": "2026-10-08T23:02:57.076560+00:00",
+  "ops": [
+    {
+      "label": "actual-baseline-source-rollback",
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "--json",
+        "skills",
+        "update",
+        "c4fb3761-6157-4e42-b60c-5ef63c79d157"
+      ],
+      "exit": 0,
+      "stdout": "[{\"skill_id\":\"c4fb3761-6157-4e42-b60c-5ef63c79d157\",\"name\":\"agent-reach\",\"source_type\":\"local\",\"refreshed\":true,\"error\":null}]\n",
+      "stderr": ""
+    },
+    {
+      "label": "original-Git-binding-rollback-dryrun",
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "--json",
+        "skills",
+        "set-source",
+        "c4fb3761-6157-4e42-b60c-5ef63c79d157",
+        "--git-url",
+        "https://github.com/HengYangDS/personal-agent-skills.git",
+        "--subpath",
+        "skills/agent-reach",
+        "--dry-run"
+      ],
+      "exit": 0,
+      "stdout": "{\"skill_id\":\"c4fb3761-6157-4e42-b60c-5ef63c79d157\",\"name\":\"agent-reach\",\"previous_source_type\":\"local\",\"previous_source_ref\":\"/Users/yheng/projects/personal-agent-skills/skills/agent-reach\",\"clone_url\":\"https://github.com/HengYangDS/personal-agent-skills.git\",\"subpath\":\"skills/agent-reach\",\"branch\":null,\"revision\":\"6e890bc03fbeb84443ab8fb07753ec23ad224d32\",\"content_changed\":false,\"dry_run\":true}\n",
+      "stderr": ""
+    },
+    {
+      "label": "original-Git-binding-rollback",
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "--json",
+        "skills",
+        "set-source",
+        "c4fb3761-6157-4e42-b60c-5ef63c79d157",
+        "--git-url",
+        "https://github.com/HengYangDS/personal-agent-skills.git",
+        "--subpath",
+        "skills/agent-reach"
+      ],
+      "exit": 0,
+      "stdout": "{\"skill_id\":\"c4fb3761-6157-4e42-b60c-5ef63c79d157\",\"name\":\"agent-reach\",\"previous_source_type\":\"local\",\"previous_source_ref\":\"/Users/yheng/projects/personal-agent-skills/skills/agent-reach\",\"clone_url\":\"https://github.com/HengYangDS/personal-agent-skills.git\",\"subpath\":\"skills/agent-reach\",\"branch\":null,\"revision\":\"6e890bc03fbeb84443ab8fb07753ec23ad224d32\",\"content_changed\":false,\"dry_run\":false}\n",
+      "stderr": ""
+    },
+    {
+      "label": "unchanged-complete-baseline-local-bind",
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "--json",
+        "skills",
+        "install",
+        "--local",
+        "/Users/yheng/projects/personal-agent-skills/skills/agent-reach"
+      ],
+      "exit": 0,
+      "stdout": "{\"ok\":true,\"skill_id\":\"c4fb3761-6157-4e42-b60c-5ef63c79d157\",\"name\":\"agent-reach\",\"central_path\":\"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach\",\"source_type\":\"local\",\"synced\":false,\"preset_id\":null}\n",
+      "stderr": ""
+    },
+    {
+      "label": "final-complete-original-candidate",
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "--json",
+        "skills",
+        "update",
+        "c4fb3761-6157-4e42-b60c-5ef63c79d157"
+      ],
+      "exit": 0,
+      "stdout": "[{\"skill_id\":\"c4fb3761-6157-4e42-b60c-5ef63c79d157\",\"name\":\"agent-reach\",\"source_type\":\"local\",\"refreshed\":true,\"error\":null}]\n",
+      "stderr": ""
+    }
+  ],
+  "calls_models": 0,
+  "no_user_session_or_mcp_config_effects": true,
+  "status": "passed",
+  "candidate_added_exact_rollback_removals": [
+    {
+      "path": "/Users/yheng/projects/personal-agent-skills/skills/agent-reach/SKILL_en.md",
+      "sha256": "4055eaef1f60f5accb8b53622f25507616185ae03a973992de6ee4c14fdc4e07",
+      "bytes": 4960,
+      "only_candidate_added_file": true
+    },
+    {
+      "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach/SKILL_en.md",
+      "sha256": "4055eaef1f60f5accb8b53622f25507616185ae03a973992de6ee4c14fdc4e07",
+      "bytes": 4960,
+      "only_candidate_added_file": true
+    }
+  ],
+  "all9baseline_original_full_files_modes_restored": true,
+  "original_Git_source_and_same_ID_choices_restored": true,
+  "all10final_candidate_files_modes_restored": true
+}

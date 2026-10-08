@@ -1,0 +1,25 @@
+{
+  "record_type": "original-native-stdout-caller-descriptor-failure",
+  "argv": [
+    "gtimeout",
+    "-k",
+    "2s",
+    "15s",
+    "opencode",
+    "debug",
+    "agent",
+    "build",
+    "--tool",
+    "read",
+    "--params",
+    "{\"filePath\": \".config/opencode/skills/agent-reach/LICENSE\"}"
+  ],
+  "cwd": "/Users/yheng",
+  "process_exit": 0,
+  "descriptor": "subprocess.PIPE",
+  "stdout_bytes": 512,
+  "stdout_utf8": "{\n  \"tool\": \"read\",\n  \"input\": {\n    \"filePath\": \".config/opencode/skills/agent-reach/LICENSE\"\n  },\n  \"result\": {\n    \"title\": \"Users/yheng/.config/opencode/skills/agent-reach/LICENSE\",\n    \"output\": \"<path>/Users/yheng/.config/opencode/skills/agent-reach/LICENSE</path>\\n<type>file</type>\\n<content>\\n1: MIT License\\n2: \\n3: Copyright (c) 2025 Agent Eyes\\n4: \\n5: Permission is hereby granted, free of charge, to any person obtaining a copy\\n6: of this software and associated documentation files (the \\\"Softwar",
+  "stderr_utf8": "",
+  "parse_error": "Unterminated string at JSON output field; whole output ends at 512 bytes. No native truncated flag or full result is available.",
+  "correction_scope": "Use original command with direct regular-file stdout/stderr, already successful for complete English entry; no vendor changes or new model trial."
+}

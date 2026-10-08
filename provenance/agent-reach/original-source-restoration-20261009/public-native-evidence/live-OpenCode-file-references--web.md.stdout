@@ -1,0 +1,24 @@
+{
+  "tool": "read",
+  "input": {
+    "filePath": ".config/opencode/skills/agent-reach/references/web.md"
+  },
+  "result": {
+    "title": "Users/yheng/.config/opencode/skills/agent-reach/references/web.md",
+    "output": "<path>/Users/yheng/.config/opencode/skills/agent-reach/references/web.md</path>\n<type>file</type>\n<content>\n1: # 网页阅读\n2: \n3: 通用网页、RSS。\n4: \n5: ## 通用网页 (Jina Reader)\n6: \n7: ```bash\n8: # 读取任意网页内容\n9: curl -s \"https://r.jina.ai/URL\"\n10: \n11: # 示例\n12: curl -s \"https://r.jina.ai/https://example.com/article\"\n13: ```\n14: \n15: **适用场景**: 大多数网页可以直接用 Jina Reader 读取。\n16: \n17: ## Web Reader (MCP)\n18: \n19: ```bash\n20: # 读取网页内容 (Markdown 格式)\n21: mcporter call 'web-reader.webReader(url: \"https://example.com\")'\n22: \n23: # 保留图片\n24: mcporter call 'web-reader.webReader(url: \"https://example.com\", retain_images: true)'\n25: \n26: # 纯文本格式\n27: mcporter call 'web-reader.webReader(url: \"https://example.com\", return_format: \"text\")'\n28: ```\n29: \n30: **适用场景**: 需要更精确控制输出格式时使用。\n31: \n32: ## RSS (feedparser)\n33: \n34: ```python\n35: python3 -c \"\n36: import feedparser\n37: for e in feedparser.parse('FEED_URL').entries[:5]:\n38:     print(f'{e.title} — {e.link}')\n39: \"\n40: ```\n41: \n42: **适用场景**: 订阅博客、新闻源、播客等 RSS feed。\n43: \n44: ## 选择指南\n45: \n46: | 场景 | 推荐工具 |\n47: |-----|---------|\n48: | 通用网页 | Jina Reader (`curl r.jina.ai`) |\n49: | 需要图片/格式控制 | web-reader MCP |\n50: | RSS 订阅 | feedparser |\n\n(End of file - total 50 lines)\n</content>",
+    "metadata": {
+      "preview": "# 网页阅读\n\n通用网页、RSS。\n\n## 通用网页 (Jina Reader)\n\n```bash\n# 读取任意网页内容\ncurl -s \"https://r.jina.ai/URL\"\n\n# 示例\ncurl -s \"https://r.jina.ai/https://example.com/article\"\n```\n\n**适用场景**: 大多数网页可以直接用 Jina Reader 读取。\n\n## Web Reader (MCP)\n\n```bash\n# 读取网页内容 (Markdown 格式)",
+      "truncated": false,
+      "loaded": [],
+      "display": {
+        "type": "file",
+        "path": "/Users/yheng/.config/opencode/skills/agent-reach/references/web.md",
+        "text": "# 网页阅读\n\n通用网页、RSS。\n\n## 通用网页 (Jina Reader)\n\n```bash\n# 读取任意网页内容\ncurl -s \"https://r.jina.ai/URL\"\n\n# 示例\ncurl -s \"https://r.jina.ai/https://example.com/article\"\n```\n\n**适用场景**: 大多数网页可以直接用 Jina Reader 读取。\n\n## Web Reader (MCP)\n\n```bash\n# 读取网页内容 (Markdown 格式)\nmcporter call 'web-reader.webReader(url: \"https://example.com\")'\n\n# 保留图片\nmcporter call 'web-reader.webReader(url: \"https://example.com\", retain_images: true)'\n\n# 纯文本格式\nmcporter call 'web-reader.webReader(url: \"https://example.com\", return_format: \"text\")'\n```\n\n**适用场景**: 需要更精确控制输出格式时使用。\n\n## RSS (feedparser)\n\n```python\npython3 -c \"\nimport feedparser\nfor e in feedparser.parse('FEED_URL').entries[:5]:\n    print(f'{e.title} — {e.link}')\n\"\n```\n\n**适用场景**: 订阅博客、新闻源、播客等 RSS feed。\n\n## 选择指南\n\n| 场景 | 推荐工具 |\n|-----|---------|\n| 通用网页 | Jina Reader (`curl r.jina.ai`) |\n| 需要图片/格式控制 | web-reader MCP |\n| RSS 订阅 | feedparser |",
+        "lineStart": 1,
+        "lineEnd": 50,
+        "totalLines": 50,
+        "truncated": false
+      }
+    }
+  }
+}

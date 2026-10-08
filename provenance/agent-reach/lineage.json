@@ -10,56 +10,76 @@
     "exa_route_repair_comparison": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-exa-route-repair-2026-09-27/comparison.json"
   },
   "host_adaptation": {
-    "added": [
-      "LICENSE",
-      "references/operating-contract.md"
+    "status": "retired; no active publisher rewrite or replay",
+    "changed": [],
+    "omitted": [],
+    "current_replay": null,
+    "historical_complete_lineage": "provenance/agent-reach/original-source-restoration-20261009/preimages/lineage.json",
+    "historical_patches": [
+      {
+        "path": "provenance/agent-reach/original-source-restoration-20261009/preimages/host-adaptation.patch",
+        "sha256": "545af351df89771e90760e8f4049a19f8002739915db3f88319a23fafcd757eb",
+        "active": false
+      },
+      {
+        "path": "provenance/agent-reach/original-source-restoration-20261009/preimages/diagnostic-json-only.patch",
+        "sha256": "05e3594cdf56d1fc37c99fbf513d9b33ed8f711c18b42551d38551c9064f61be",
+        "active": false
+      }
     ],
-    "changed": [
-      "SKILL.md",
-      "references/dev.md",
-      "references/search.md",
-      "references/social.md",
-      "references/video.md",
-      "references/web.md"
-    ],
-    "git_apply_to_publisher_package_reproduces_active": true,
-    "license_disposition": "The unmodified MIT license from the publisher repository root is included in the installed host package.",
-    "omission_reason": "The unadapted English entrypoint recommends cookie handoff and agent-driven setup; retaining it beside the read-only host entrypoint could bypass credential and installation boundaries. It remains available at the pinned publisher commit.",
-    "omitted": [
-      "SKILL_en.md"
-    ],
-    "patch": "provenance/agent-reach/host-adaptation.patch",
-    "patch_sha256": "545af351df89771e90760e8f4049a19f8002739915db3f88319a23fafcd757eb",
-    "supplementary_patch": "provenance/agent-reach/diagnostic-json-only.patch",
-    "supplementary_patch_sha256": "05e3594cdf56d1fc37c99fbf513d9b33ed8f711c18b42551d38551c9064f61be",
-    "current_replay": "Apply retained host-adaptation.patch to pinned publisher complete package, then diagnostic-json-only.patch; original patch remains historical base."
+    "local_companion": {
+      "path": "skills/agent-reach/references/operating-contract.md",
+      "bytes": 2781,
+      "sha256": "2fc2c8fe06880bb0c190d2d3b21f5dc0eb88fa02b11148a70667497109e6bbce",
+      "mode": "100644",
+      "publisher_resource": false,
+      "referenced_by_original_entry": false,
+      "status": "Preserved unchanged; native update fixture withheld its deletion and locked original GUI could not confirm it. No withdrawal or pure-publisher-only distribution is claimed.",
+      "owner": "This source owner and original Skills Manager native removal confirmation",
+      "next_action": "Review the exact companion through the original Manager when its native interface is available; do not bypass the held removal.",
+      "review_date": "2026-10-10"
+    }
   },
   "installed_projection": {
     "claude_projection_path": "/Users/yheng/.claude/skills/agent-reach",
     "claude_projection_type": "Original Manager explicit central-library link, restored after preserved raw native-installer overwrite",
     "cli_owner": "uv tool",
-    "consumer_readback": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-exa-route-repair-2026-09-27/installed-consumer.run.json",
+    "consumer_readback": "provenance/agent-reach/original-source-restoration-20261009.json",
     "current_cli_version": "1.5.0",
     "files_sha256": {
       "LICENSE": "e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402",
-      "SKILL.md": "1829d75ce55dba359d50e8ecb4bf868271b29de3e38e6e0cd5b7a8d88c9a475f",
-      "references/search.md": "51734924134770baa62a49dae4a42482469928f074b597241b47bcf2cc1ddd52",
-      "references/video.md": "8e282dfcfc94577d61cb681a6e1090d5323dbaa4123fac07186ac895d0d4b015",
-      "references/dev.md": "b18b0dbe6b0821f550a86c7963abd552182edcfe96970aa7926ad662a40ea6a5",
+      "SKILL.md": "a9a3ffa3efe24f0d2f52595de2fb1d9d0bea3e36a6caea58eb4e7f752186c8d2",
+      "SKILL_en.md": "4055eaef1f60f5accb8b53622f25507616185ae03a973992de6ee4c14fdc4e07",
       "references/career.md": "e70badf6c860a55cc049c15cc5cef31ca0fa2a2ae9ae1f72ade24b91844c1a2f",
-      "references/social.md": "d584c6f30c2c2f989dbe08a3fd5dae22c3bcf52e5917c2299099ab171a0b4720",
-      "references/web.md": "f89dd7af709c90569c42328f8c55c69bad35273a5536c9adfee8ba21f6b802f3",
-      "references/operating-contract.md": "2fc2c8fe06880bb0c190d2d3b21f5dc0eb88fa02b11148a70667497109e6bbce"
+      "references/dev.md": "f6f91107557eacf1d28a023d597eb5a61353a8a6ede286c3c0a4888d274df9fe",
+      "references/operating-contract.md": "2fc2c8fe06880bb0c190d2d3b21f5dc0eb88fa02b11148a70667497109e6bbce",
+      "references/search.md": "8eabfb645505148ea32e22e372c6d5a48615fba2e2f00eb8590e07464833851b",
+      "references/social.md": "4226d43a3c1b3d6c9ab312e86d08b93da4493cc6232ffacc308596582a0abc48",
+      "references/video.md": "f4b58c88f877b53e259fecbedc5ac5e111dd3403afebd1f86c45027af3fe099f",
+      "references/web.md": "2495c2e290508b5b98337db679d5b2ff30314aa5b20243c7ff44486a72c3eff2"
     },
-    "reference_validator": "skills-ref 0.1.1 validated the exact source, shared runtime, and Claude copy at the native cutover.",
-    "root": "/Users/yheng/.agents/skills/agent-reach"
+    "reference_validator": "Original quick validator rejected publisher triggers metadata. Native Manager, Hermes, Claude and OpenCode complete readers accepted the unchanged publisher source; no frontmatter rewrite was made.",
+    "root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach",
+    "manager_id": "c4fb3761-6157-4e42-b60c-5ef63c79d157",
+    "selected_consumers": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "kimi",
+      "opencode"
+    ]
   },
   "limits": [
-    "Current reconstruction is proven; original historical installation and authoring chain is not.",
-    "The new route repair has deterministic contract and one candidate plus fresh installed consumer readback, not a broad task-benefit comparison.",
-    "Natural selection and a completed public GitHub research task were observed in a fresh host-context Codex CLI run; the earlier default-context task failed at a network/DNS boundary. Broader trigger reliability and Desktop/Claude live-session reload remain unverified."
+    "Current stable official resources and notice match exact publisher blobs; original historical installation ancestry is not thereby reconstructed.",
+    "All eight literal selected roots have complete file/mode acceptance; original Hermes, Claude and OpenCode native readers qualify ten files. This is not all-eight executable/model or warm-user acceptance.",
+    "Cursor and Qwen remain installed but unused. Kimi onboarding/auth remains owner-bound; Gemini/Copilot registry metadata does not prove executable installation.",
+    "The unreferenced local operating-contract companion remains unchanged because original Manager removal confirmation is unavailable. No pure nine-file live package, deletion or whole-private-store reference audit is claimed.",
+    "Original validator triggers incompatibility is retained; original frontmatter and complete descriptions are not altered. All13 route task behavior and stable natural triggering remain unproved."
   ],
-  "observed_at_utc": "2026-09-26T16:43:31Z",
+  "observed_at_utc": "2026-10-08T23:17:18.047408+00:00",
   "package": "agent-reach",
   "publisher": {
     "commit": "f65526cbaaad3879473acc1ba6dbefd195caf2be",
@@ -82,8 +102,8 @@
   },
   "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
   "scope_of_acceptance": "Current GitHub and Exa research plus sampled V2EX and RSS tasks have bounded evidence. Doctor route health is not task acceptance for all 13 routes. Facebook and Instagram are separate installed OpenCLI host extensions, not doctor routes; their login state and task behavior remain unverified.",
-  "source_class": "pinned publisher package plus versioned host adaptation; current reconstruction proven, historical active ancestry unresolved",
-  "update_boundary": "For a later stable release, pin publisher commit and complete package, rebase the versioned host patch including license, validate all files and route contracts, compare a representative read-only task, preserve active preimage, and verify a fresh installed consumer. Never import cookies or run publisher setup automatically.",
+  "source_class": "Complete unchanged stable Panniantong/Agent-Reach publisher resources and original root MIT notice; separately authored, unreferenced local operating-contract companion retained under the native Manager removal guard.",
+  "update_boundary": "Compare complete next stable publisher Git blobs and modes, notices and native installed owner; preserve all original resources without replaying retired patches. Apply a same-ID original Manager update after exact preview and recovery qualification, publish through this maintained distribution and return its content-identical no-force Git binding. Preserve selected consumers and separately owned companion. Source currency does not prove warm-session refresh or useful route behavior; never execute setup or authentication examples automatically.",
   "natural_trigger_probe_2026_09_27": {
     "status": "One fresh read-only Codex CLI task naturally read the installed Agent Reach Skill and selected its GitHub research route; source task completion held on sandbox DNS failure.",
     "decision": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/agent-reach-natural-research-2026-09-27/decision.md",
@@ -114,16 +134,16 @@
     "limit": "Both paired model arms completed the official-source task. Quoted function-call syntax can work when escaped correctly; the correction is explicit schema arguments, removal of an unavailable tool, and no-OAuth examples, not a general speed or all-route claim."
   },
   "versioned_host_package_2026_09_28": {
-    "status": "staged byte-exact host adaptation for native Git-source distribution; live runtime not changed in this source commit",
+    "status": "Historical 28 September host adaptation only; superseded by complete original-source restoration on 9 October 2026",
     "path": "skills/agent-reach",
     "file_count": 9,
-    "file_manifest_field": "installed_projection.files_sha256",
-    "source_recipe": "Panniantong/Agent-Reach v1.5.0 at f65526cbaaad3879473acc1ba6dbefd195caf2be plus provenance/agent-reach/host-adaptation.patch",
+    "file_manifest_field": "provenance/agent-reach/original-source-restoration-20261009/preimages/lineage.json#installed_projection.files_sha256",
+    "source_recipe": "Historical publisher v1.5.0 plus provenance/agent-reach/original-source-restoration-20261009/preimages/host-adaptation.patch; no active replay",
     "format_check": "skills-ref==0.1.1 agentskills validate: valid",
     "boundary": "The complete package was versioned before native installation; that source-only commit did not itself prove installation, model task benefit, upstream originality, or automatic updates."
   },
   "native_distribution_2026_09_28": {
-    "status": "installed through Homebrew-owned skills CLI 1.7.0 using exact private Git source; one package only",
+    "status": "Historical 28 September distribution only; no longer the current source recipe or installation owner.",
     "source_commit_at_cutover": "45dfd96e63319db43a01b8f475df66b3f6351528",
     "native_lock_source": "git@github.com:HengYangDS/personal-agent-skills.git",
     "native_lock_ref": null,
@@ -131,7 +151,7 @@
     "acceptance": "/Users/yheng/.codex/visualizations/2026/09/28/skills-convergence/agent-reach-native-cutover-2026-09-28/acceptance.json",
     "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/28/skills-convergence/agent-reach-native-cutover-2026-09-28/preimage",
     "file_and_mode_parity": "versioned host package, shared canonical package, and Claude managed copy match for all nine files",
-    "update_boundary": "No unattended update. Rebuild and review publisher plus host patch, then verify the complete selected package and consumer before updating the private Git source or native installation.",
+    "update_boundary": "Historical record retained in full; current update_boundary and original-source restoration receipt supersede its patch-based workflow.",
     "consumer_limit": "Fresh Codex prompt roster saw the package; post-cutover model task and Claude new-session reload were not tested."
   },
   "runtime_risk": {
@@ -172,5 +192,23 @@
     "native_installer_source_sha256_unchanged": "dcda0ad0294c074f7847c6a63aee11537c6549e98d136266e3b059a074d9348d",
     "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/agent-reach-native-overwrite-repair/current-dormant-projection-cleanup.json",
     "boundary": "Exact dormant duplicate only; not global OpenClaw absence, vendor code patch or first caller attribution."
+  },
+  "original_source_restoration_2026_10_09": {
+    "receipt": "provenance/agent-reach/original-source-restoration-20261009.json",
+    "full_originals": "provenance/agent-reach/original-source-restoration-20261009/complete-original",
+    "full_predecessor": "provenance/agent-reach/original-source-restoration-20261009/complete-baseline",
+    "complete_public_native_evidence": "provenance/agent-reach/original-source-restoration-20261009/public-native-evidence",
+    "publisher_resources_and_notice": 9,
+    "live_package_files_including_separate_companion": 10,
+    "official_changed_files": [],
+    "official_omitted_files": [],
+    "native_model_calls": 0,
+    "retired_active_replay_files": [
+      "provenance/agent-reach/host-adaptation.patch",
+      "provenance/agent-reach/diagnostic-json-only.patch"
+    ],
+    "same_ID_andchoices_preserved": true,
+    "recovery_status": "Original native fixture and actual live baseline rollback/restoration passed.",
+    "publication_andfinal_cleanup": "Pending remaining original-owner closeout; receipt will record accepted effects."
   }
 }

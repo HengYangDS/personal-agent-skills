@@ -1,0 +1,24 @@
+{
+  "tool": "read",
+  "input": {
+    "filePath": ".config/opencode/skills/agent-reach/references/search.md"
+  },
+  "result": {
+    "title": "Users/yheng/.config/opencode/skills/agent-reach/references/search.md",
+    "output": "<path>/Users/yheng/.config/opencode/skills/agent-reach/references/search.md</path>\n<type>file</type>\n<content>\n1: # 搜索工具\n2: \n3: Exa AI 搜索引擎。\n4: \n5: ## Exa AI 搜索\n6: \n7: 高质量 AI 搜索引擎，擅长技术和代码搜索。\n8: \n9: ```bash\n10: mcporter call 'exa.web_search_exa(query: \"query\", numResults: 5)'\n11: mcporter call 'exa.get_code_context_exa(query: \"code question\", tokensNum: 3000)'\n12: ```\n13: \n14: ### 使用场景\n15: \n16: | 场景 | 参数 |\n17: |-----|------|\n18: | 网页搜索 | `web_search_exa(query: \"...\", numResults: 5)` |\n19: | 代码搜索 | `get_code_context_exa(query: \"...\", tokensNum: 3000)` |\n20: \n21: ### 特点\n22: \n23: - 擅长英文内容和技术文档\n24: - 支持代码上下文搜索\n25: - 结果质量高\n26: \n27: ## 与其他搜索工具对比\n28: \n29: | 工具 | 来源 | 适用场景 |\n30: |-----|------|---------|\n31: | Exa | agent-reach | 英文/技术/代码搜索 |\n32: | 智谱搜索 | my-mcp-tools | 中文搜索 |\n33: | GitHub 搜索 | agent-reach (dev.md) | 仓库/代码搜索 |\n\n(End of file - total 33 lines)\n</content>",
+    "metadata": {
+      "preview": "# 搜索工具\n\nExa AI 搜索引擎。\n\n## Exa AI 搜索\n\n高质量 AI 搜索引擎，擅长技术和代码搜索。\n\n```bash\nmcporter call 'exa.web_search_exa(query: \"query\", numResults: 5)'\nmcporter call 'exa.get_code_context_exa(query: \"code question\", tokensNum: 3000)'\n```\n\n### 使用场景\n\n| 场景 | 参数 |\n|-----|------|\n| 网页搜索 | `web_search_exa(query: \"...\", numResults: 5)` |\n| 代码搜索 | `get_code_context_exa(query: \"...\", tokensNum: 3000)` |\n",
+      "truncated": false,
+      "loaded": [],
+      "display": {
+        "type": "file",
+        "path": "/Users/yheng/.config/opencode/skills/agent-reach/references/search.md",
+        "text": "# 搜索工具\n\nExa AI 搜索引擎。\n\n## Exa AI 搜索\n\n高质量 AI 搜索引擎，擅长技术和代码搜索。\n\n```bash\nmcporter call 'exa.web_search_exa(query: \"query\", numResults: 5)'\nmcporter call 'exa.get_code_context_exa(query: \"code question\", tokensNum: 3000)'\n```\n\n### 使用场景\n\n| 场景 | 参数 |\n|-----|------|\n| 网页搜索 | `web_search_exa(query: \"...\", numResults: 5)` |\n| 代码搜索 | `get_code_context_exa(query: \"...\", tokensNum: 3000)` |\n\n### 特点\n\n- 擅长英文内容和技术文档\n- 支持代码上下文搜索\n- 结果质量高\n\n## 与其他搜索工具对比\n\n| 工具 | 来源 | 适用场景 |\n|-----|------|---------|\n| Exa | agent-reach | 英文/技术/代码搜索 |\n| 智谱搜索 | my-mcp-tools | 中文搜索 |\n| GitHub 搜索 | agent-reach (dev.md) | 仓库/代码搜索 |",
+        "lineStart": 1,
+        "lineEnd": 33,
+        "totalLines": 33,
+        "truncated": false
+      }
+    }
+  }
+}

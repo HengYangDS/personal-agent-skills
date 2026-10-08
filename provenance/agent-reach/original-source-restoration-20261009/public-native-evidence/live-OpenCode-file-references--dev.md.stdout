@@ -1,0 +1,24 @@
+{
+  "tool": "read",
+  "input": {
+    "filePath": ".config/opencode/skills/agent-reach/references/dev.md"
+  },
+  "result": {
+    "title": "Users/yheng/.config/opencode/skills/agent-reach/references/dev.md",
+    "output": "<path>/Users/yheng/.config/opencode/skills/agent-reach/references/dev.md</path>\n<type>file</type>\n<content>\n1: # 开发工具\n2: \n3: GitHub CLI \n4: \n5: ## GitHub (gh CLI)\n6: \n7: GitHub 官方命令行工具，用于仓库、Issue、PR、Actions、Release 以及 API 访问。\n8: \n9: ```bash\n10: # 认证\n11: gh auth login\n12: gh auth status\n13: \n14: # 搜索\n15: gh search repos \"query\" --sort stars --limit 10\n16: gh search code \"query\" --language python\n17: \n18: # 仓库\n19: gh repo view owner/repo\n20: gh repo clone owner/repo\n21: gh repo create my-repo --private\n22: gh repo fork owner/repo\n23: gh repo fork owner/repo --clone\n24: gh repo sync owner/repo\n25: \n26: # Issues\n27: gh issue list -R owner/repo --state open\n28: gh issue view 123 -R owner/repo\n29: gh issue create -R owner/repo --title \"Title\" --body \"Body\"\n30: \n31: # Pull Requests\n32: gh pr list -R owner/repo --state open\n33: gh pr view 123 -R owner/repo\n34: gh pr create -R owner/repo --title \"Title\" --body \"Body\"\n35: gh pr checks 123 --repo owner/repo\n36: \n37: # Actions / CI\n38: gh run list --repo owner/repo --limit 10\n39: gh run view <run-id> --repo owner/repo\n40: gh run view <run-id> --repo owner/repo --log-failed\n41: gh workflow list --repo owner/repo\n42: \n43: # Releases\n44: gh release list -R owner/repo\n45: gh release create v1.0.0\n46: \n47: # API\n48: gh api /user\n49: gh api repos/owner/repo\n50: \n51: # JSON 输出\n52: gh issue list --repo owner/repo --json number,title --jq '.[] | \"\\(.number): \\(.title)\"'\n53: ```\n54: \n55: \n56: ## 选择指南\n57: \n58: | 工具 | 来源 | 用途 |\n59: |-----|------|------|\n60: | gh CLI | agent-reach | Git 操作 |\n61: | zread | my-mcp-tools | 读仓库内容 |\n62: | context7 | my-mcp-tools | 查技术文档 |\n\n(End of file - total 62 lines)\n</content>",
+    "metadata": {
+      "preview": "# 开发工具\n\nGitHub CLI \n\n## GitHub (gh CLI)\n\nGitHub 官方命令行工具，用于仓库、Issue、PR、Actions、Release 以及 API 访问。\n\n```bash\n# 认证\ngh auth login\ngh auth status\n\n# 搜索\ngh search repos \"query\" --sort stars --limit 10\ngh search code \"query\" --language python\n\n# 仓库\ngh repo view owner/repo\ngh repo clone owner/repo",
+      "truncated": false,
+      "loaded": [],
+      "display": {
+        "type": "file",
+        "path": "/Users/yheng/.config/opencode/skills/agent-reach/references/dev.md",
+        "text": "# 开发工具\n\nGitHub CLI \n\n## GitHub (gh CLI)\n\nGitHub 官方命令行工具，用于仓库、Issue、PR、Actions、Release 以及 API 访问。\n\n```bash\n# 认证\ngh auth login\ngh auth status\n\n# 搜索\ngh search repos \"query\" --sort stars --limit 10\ngh search code \"query\" --language python\n\n# 仓库\ngh repo view owner/repo\ngh repo clone owner/repo\ngh repo create my-repo --private\ngh repo fork owner/repo\ngh repo fork owner/repo --clone\ngh repo sync owner/repo\n\n# Issues\ngh issue list -R owner/repo --state open\ngh issue view 123 -R owner/repo\ngh issue create -R owner/repo --title \"Title\" --body \"Body\"\n\n# Pull Requests\ngh pr list -R owner/repo --state open\ngh pr view 123 -R owner/repo\ngh pr create -R owner/repo --title \"Title\" --body \"Body\"\ngh pr checks 123 --repo owner/repo\n\n# Actions / CI\ngh run list --repo owner/repo --limit 10\ngh run view <run-id> --repo owner/repo\ngh run view <run-id> --repo owner/repo --log-failed\ngh workflow list --repo owner/repo\n\n# Releases\ngh release list -R owner/repo\ngh release create v1.0.0\n\n# API\ngh api /user\ngh api repos/owner/repo\n\n# JSON 输出\ngh issue list --repo owner/repo --json number,title --jq '.[] | \"\\(.number): \\(.title)\"'\n```\n\n\n## 选择指南\n\n| 工具 | 来源 | 用途 |\n|-----|------|------|\n| gh CLI | agent-reach | Git 操作 |\n| zread | my-mcp-tools | 读仓库内容 |\n| context7 | my-mcp-tools | 查技术文档 |",
+        "lineStart": 1,
+        "lineEnd": 62,
+        "totalLines": 62,
+        "truncated": false
+      }
+    }
+  }
+}
