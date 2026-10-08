@@ -31,9 +31,13 @@ accepted: all 3,751 recursive tree entries, 2,547 file/link paths and all three
 complete changed blobs match; the clean canonical checkout has absorbed that
 HEAD through native fast-forward. Complete terminal publication/readback records
 and the exact final retirement preview are retained in the existing receipt.
-The prescribed no-follow cleanup follows signed retention/readback; actual
-absence is claimed only after execution. The active worktree and user HTML stay
-retained.
+Exact no-follow retirement is now accepted after signed retention
+`f1aecb329a8385d2846e4522b6964e53ca15278b` and full decoded/remote readback:
+85 regular files, 11 internal directories and the target root are absent,
+retiring 10,210,773 regular bytes. Parent/siblings, all 723 links, all 2,675
+complete package objects and native metadata remain preserved. The three exact
+original reader/rendering PIDs are absent. The active worktree and user HTML
+stay retained; failed witnesses remain complete in the existing receipt.
 
 A current original context-mode analysis of the complete 96 MB public receipt
 timed out after 30 seconds; native local parsing succeeded. That failure is
@@ -175,7 +179,7 @@ Current check: 6 October 2026 Asia/Shanghai, through the original installed `man
 
 ## Next actions
 
-At the 8 October original manual-architecture checkpoint, all four publisher files remain unchanged and the selected Codex/Claude same-connection complete-read/catalog/withdrawal/refusal/restoration journey is accepted. The root manual report and retained subagent review are complete, with no implemented refactor or natural-trigger claim. The original recovery map is signed and fully remote-accepted at `59daee52540c409c3833d8011d15368259cb385b`. Finish this batch through native signed source publication, complete changed-blob/tree readback and exact no-follow stage retirement before another task. Preserve the user HTML, active worktree, all 723 choices and original manual-only constraints. Earlier zero-deployment source restoration remains historical in the [unchanged original receipt](native-stable-currency-20261006.json#native_20261007_matt_original_restoration).
+At the 8 October original manual-architecture checkpoint, all four publisher files remain unchanged and the selected Codex/Claude same-connection complete-read/catalog/withdrawal/refusal/restoration journey is accepted. The root manual report and retained subagent review are complete, with no implemented refactor or natural-trigger claim. The original recovery map is signed and fully remote-accepted at `59daee52540c409c3833d8011d15368259cb385b`. This batch now has signed native/source publication, complete changed-blob/tree readback and exact no-follow stage retirement. Preserve the user HTML, active worktree, all 723 choices and original manual-only constraints; advance the still-open native same-session/task and changed owner deliveries below rather than replay this closed batch. Earlier zero-deployment source restoration remains historical in the [unchanged original receipt](native-stable-currency-20261006.json#native_20261007_matt_original_restoration).
 
 At the 7 October 17:32 Asia/Shanghai checkpoint, the unchanged original Manager/AX route cannot read complete content in the background. Its real Dashboard does render; the Mac is not proved locked. Stop this route until a supported native prerequisite materially changes. Orca is now the original stable 1.4.222 through its fully qualified `stablyai/orca/orca` owner, with native version, signature, Gatekeeper, CLI link, private-store metadata and recovery checks passing. No App, account, model or foreground session was started. The [bounded receipt](native-stable-currency-20261006.json#native_20261007_Orca_stable_and_direct_closeout) owns these exact results.
 
