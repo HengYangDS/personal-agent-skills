@@ -20789,5 +20789,266 @@
       "temporary_source_copy_removed": "Exact original ToolHive source query retained compressed in same receipt; no maintained source checkout or vendor edit remains.",
       "no_native_cache_log_or_foreign_state_deletion": true
     }
+  },
+  "native_20261008_existing_service_recovery_independent_verification": {
+    "record_type": "existing-original-RepoWise-structural-recovery-independent-verification",
+    "observed_at_utc": "2026-10-08T06:01:46Z",
+    "source_HEAD": "beaff38f629c5c9c27786d28ef393ed5616e74ee",
+    "writer": {
+      "thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+      "title": "Hermes Agent",
+      "scope": "Only existing repowise-hermes-readonly workload and its RunConfig",
+      "human_authorized_handoff": true
+    },
+    "original_runtime": {
+      "repowise_version": "0.55.0",
+      "python_line": "3.12",
+      "ToolHive_shipped_CLI": "0.50.0",
+      "image": "sha256:a9674a541d3e5f5e0d353f1a6d2b1185ed1e805991851e0dbacbe57fad8f25b6",
+      "container_ID": "0115ba904af5644f3bd00da78725e5aa5c529dc15803632c21c81ad643965549",
+      "status": "running",
+      "user": "appuser",
+      "network": "none",
+      "command": [
+        "mcp",
+        "/repo",
+        "--tools",
+        "get_context,get_health,get_dependency_path",
+        "--no-workspace"
+      ],
+      "endpoint": "http://127.0.0.1:21976/mcp"
+    },
+    "exact_RunConfig": {
+      "path": "/Users/yheng/Library/Application Support/ToolHive/runconfigs/repowise-hermes-readonly.json",
+      "sha256": "03bc6f3104e9136b8c9c13feae25f472e065e9f6b7239a004c2660c1885baf0c",
+      "unchanged": true
+    },
+    "observed_mounts": [
+      {
+        "source": "/Users/yheng/.hermes/hermes-agent/.repowise/wiki.db",
+        "destination": "/app/wiki.db",
+        "RW": false
+      },
+      {
+        "source": "/Users/yheng/.hermes/hermes-agent",
+        "destination": "/repo",
+        "RW": false
+      },
+      {
+        "source": "/Users/yheng/.hermes/hermes-agent/.repowise/omissions",
+        "destination": "/repo/.repowise/omissions",
+        "RW": true
+      }
+    ],
+    "exact_main_index_preservation": {
+      "path": "/Users/yheng/.hermes/hermes-agent/.repowise/wiki.db",
+      "bytes": 896348160,
+      "sha256": "51a82513db866db576d0238f11bf549d9c4564001568f14d249b6bee297673a2",
+      "same_as_sole_writer_before_index_manifest": true,
+      "all_other_index_objects_not_independently_rehashed_here": true
+    },
+    "actual_current_consumer": {
+      "tool": "mcp__repowise_hermes_readonly__get_health",
+      "args": {
+        "targets": [
+          "hermes_state.py"
+        ],
+        "limit": 1
+      },
+      "complete_native_response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"mode\":\"targets\",\"targets\":[\"hermes_state.py\"],\"metrics\":[{\"file_path\":\"hermes_state.py\",\"score\":5.5,\"max_ccn\":27,\"max_nesting\":6,\"nloc\":1346,\"is_test\":false,\"has_test_file\":true,\"line_coverage_pct\":null,\"branch_coverage_pct\":null,\"module\":null,\"weighted_deficit\":3365,\"maintainability_score\":2.0,\"performance_score\":8.0,\"primary_biomarker\":\"god_class\",\"primary_reason\":\"SessionDB is a god class: 792 lines across 51 methods, including a brain method (_execute_write, CCN 27)\",\"total_deduction\":4.486}],\"metrics_total\":1,\"findings\":[{\"id\":\"finding_72258e2c1ba8a4a7ab92\",\"repository\":\"default\",\"biomarker_type\":\"nested_complexity\",\"severity\":\"high\",\"file_path\":\"hermes_state.py\",\"function_name\":\"_execute_write\",\"line_start\":962,\"line_end\":1079,\"health_impact\":0.326,\"reason\":\"_execute_write nests 6 levels deep\",\"details\":{\"max_nesting\":6,\"ccn\":27,\"cognitive\":94,\"dispatch_share\":0.0,\"symbol_line\":962,\"deepest_block\":{\"start\":1005,\"end\":1008}},\"status\":\"open\",\"dimension\":\"defect\"}],\"findings_total\":43,\"scope\":\"all\",\"counts\":\"everything\",\"trends\":[{\"file_path\":\"hermes_state.py\",\"series\":[5.5,5.5,5.5,5.5,5.5,5.5,5.5],\"current\":5.5,\"delta\":0.0,\"declining\":false,\"series_total\":7,\"series_emitted\":7}],\"targets_total\":1,\"targets_emitted\":1,\"metrics_emitted\":1,\"findings_emitted\":1,\"findings_reduced_reason\":\"limit\",\"trends_total\":1,\"trends_emitted\":1,\"recovery\":{\"findings\":{\"remaining\":42,\"call\":\"get_health(targets=['hermes_state.py'], include=[], repo=None, limit=42, only=['findings'], refactoring_view='diversified', cursor=1)\"}},\"_meta\":{\"index_age_days\":2,\"indexed_commit\":\"75e983671a84\",\"embedder_degraded\":false,\"health_analyzed_at\":\"2026-10-05T23:56:55.889068\",\"health_analyzed_commit\":\"75e983671a84\",\"health_analysis\":{\"status\":\"available\",\"source\":\"stored_health_analysis\",\"recomputed_this_call\":false,\"live_verification\":{\"basis\":\"unavailable\",\"source_bytes_verified\":false},\"refresh\":{\"command\":\"repowise update\",\"precondition\":\"commit health-relevant working-tree changes first\",\"required_before_comparison\":true},\"analyzed_at\":\"2026-10-05T23:56:55.889068\",\"analyzed_commit\":\"75e983671a84\"},\"completeness\":{\"capped\":true,\"shown\":11,\"total\":53,\"reason\":\"limit\"}}}"
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "_meta": {
+              "completeness": {
+                "capped": true,
+                "reason": "limit",
+                "shown": 11,
+                "total": 53
+              },
+              "embedder_degraded": false,
+              "health_analysis": {
+                "analyzed_at": "2026-10-05T23:56:55.889068",
+                "analyzed_commit": "75e983671a84",
+                "live_verification": {
+                  "basis": "unavailable",
+                  "source_bytes_verified": false
+                },
+                "recomputed_this_call": false,
+                "refresh": {
+                  "command": "repowise update",
+                  "precondition": "commit health-relevant working-tree changes first",
+                  "required_before_comparison": true
+                },
+                "source": "stored_health_analysis",
+                "status": "available"
+              },
+              "health_analyzed_at": "2026-10-05T23:56:55.889068",
+              "health_analyzed_commit": "75e983671a84",
+              "index_age_days": 2,
+              "indexed_commit": "75e983671a84"
+            },
+            "counts": "everything",
+            "findings": [
+              {
+                "biomarker_type": "nested_complexity",
+                "details": {
+                  "ccn": 27,
+                  "cognitive": 94,
+                  "deepest_block": {
+                    "end": 1008,
+                    "start": 1005
+                  },
+                  "dispatch_share": 0,
+                  "max_nesting": 6,
+                  "symbol_line": 962
+                },
+                "dimension": "defect",
+                "file_path": "hermes_state.py",
+                "function_name": "_execute_write",
+                "health_impact": 0.326,
+                "id": "finding_72258e2c1ba8a4a7ab92",
+                "line_end": 1079,
+                "line_start": 962,
+                "reason": "_execute_write nests 6 levels deep",
+                "repository": "default",
+                "severity": "high",
+                "status": "open"
+              }
+            ],
+            "findings_emitted": 1,
+            "findings_reduced_reason": "limit",
+            "findings_total": 43,
+            "metrics": [
+              {
+                "branch_coverage_pct": null,
+                "file_path": "hermes_state.py",
+                "has_test_file": true,
+                "is_test": false,
+                "line_coverage_pct": null,
+                "maintainability_score": 2,
+                "max_ccn": 27,
+                "max_nesting": 6,
+                "module": null,
+                "nloc": 1346,
+                "performance_score": 8,
+                "primary_biomarker": "god_class",
+                "primary_reason": "SessionDB is a god class: 792 lines across 51 methods, including a brain method (_execute_write, CCN 27)",
+                "score": 5.5,
+                "total_deduction": 4.486,
+                "weighted_deficit": 3365
+              }
+            ],
+            "metrics_emitted": 1,
+            "metrics_total": 1,
+            "mode": "targets",
+            "recovery": {
+              "findings": {
+                "call": "get_health(targets=['hermes_state.py'], include=[], repo=None, limit=42, only=['findings'], refactoring_view='diversified', cursor=1)",
+                "remaining": 42
+              }
+            },
+            "scope": "all",
+            "targets": [
+              "hermes_state.py"
+            ],
+            "targets_emitted": 1,
+            "targets_total": 1,
+            "trends": [
+              {
+                "current": 5.5,
+                "declining": false,
+                "delta": 0,
+                "file_path": "hermes_state.py",
+                "series": [
+                  5.5,
+                  5.5,
+                  5.5,
+                  5.5,
+                  5.5,
+                  5.5,
+                  5.5
+                ],
+                "series_emitted": 7,
+                "series_total": 7
+              }
+            ],
+            "trends_emitted": 1,
+            "trends_total": 1
+          }
+        },
+        "isError": false
+      },
+      "interpretation": "Actual structural call succeeds. Stored health is dated 2026-10-05 at 75e983671a84, capped with native recovery pagination. Not recomputed health, current-source verification or semantic retrieval."
+    },
+    "received_public_receipt_refs": [
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/repowise-existing-mcp-semantic-20261008/native-structural-recovery-closeout.json",
+        "bytes": 1292,
+        "sha256": "fb713a31b69faa13d43f420eecff66be3ef9d8d81c430205154317e9936562da"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/repowise-existing-mcp-semantic-20261008/native-exact-workload-start.receipt.json",
+        "bytes": 737,
+        "sha256": "b2da18efa966163731eaed72f8a1d38967d54ac7b7f865d57d1be261c02947f9"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/repowise-existing-mcp-semantic-20261008/native-recovery-container.receipt.json",
+        "bytes": 541,
+        "sha256": "c27fdd43968e9b899f772dc3aa64f6d1d20d70d95e6232d7c6d126a3cba94d53"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/repowise-existing-mcp-semantic-20261008/native-recovery-tools.receipt.json",
+        "bytes": 14433,
+        "sha256": "f7ae1f47300bd6a5ecc12abfc72e66e38f23522c977bd0e2044dae23827d07d1"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/repowise-existing-mcp-semantic-20261008/native-recovered-actual-context.receipt.json",
+        "bytes": 10927,
+        "sha256": "c14a6a49880e038b280fbb1e958ff05b093e8e85254d869399e3256896109985"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/repowise-existing-mcp-semantic-20261008/native-recovered-actual-health.receipt.json",
+        "bytes": 39304,
+        "sha256": "b7b5ffb594bea0e3eecb13111ffb5a9c4aff680dbd797daee02e979c1a24e33d"
+      }
+    ],
+    "decision": {
+      "accepted": "Recovery of exactly the existing original three-tool structural service, with direct current consumer call and original read/write mounts preserved.",
+      "not_admitted": "Bare host-native stdio replacement or port-independent Docker gateway expansion.",
+      "reason": "Original host MCP startup calls load_dotenv, opens/init_db, schema/FTS and vector stores. Fixed repo/tools or a read-only DB URI does not itself enforce host filesystem, credential and network boundaries; original ToolHive stdio is container transport, not bare native-process management.",
+      "existing_native_sources": [
+        "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/cli/commands/mcp_cmd.py:175",
+        "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/server/mcp_server/_server.py:663-689",
+        "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/core/persistence/database.py:617-640",
+        "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/repowise-existing-mcp-semantic-20261008/toolhive-latest-gateway-source.go:211-237"
+      ],
+      "next_action": "Sole writer qualifies a supported constrained native candidate without changing the recovered live service or projection; exact useful search_codebase, source/main-DB write refusal, only admitted omission writes, no credential/other-project reads, genuinely bounded embedding network and same-connection withdrawal/refusal/restoration. If unsupported, report the precise missing native boundary rather than bypass it.",
+      "cooperation_reply_sent_to_authorized_writer": true,
+      "next_review": "Next safe active-work checkpoint after changed candidate evidence; no scheduled job."
+    },
+    "limits": [
+      "Semantic MCP/search_codebase is not exposed or accepted here.",
+      "embedder_degraded=false does not prove real vector retrieval.",
+      "Container exit137/OOMKilledfalse does not identify its cause.",
+      "All extra index objects are preserved; no classification grants deletion authority.",
+      "No ToolHive permission, current consumer registration, source/index content, vendor code, credential value or user-session operation was changed by this independent verifier.",
+      "Selected ToolHive remains MCP primary and the full Skills/MCP goal remains active."
+    ],
+    "housekeeping": {
+      "new_fixture_or_service_created": false,
+      "consumer_config_writes": false,
+      "workload_writes_by_verifier": false,
+      "foreign_processes_terminated": false,
+      "private_store_contents_read_or_hashed": false,
+      "existing_index_read_for_bound_hash": true,
+      "previous_receipt_preserved": true
+    },
+    "whole_goal_complete": false
   }
 }
