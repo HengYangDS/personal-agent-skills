@@ -319312,5 +319312,105 @@
       "private_contents_read_hashed_orcopied": false,
       "both_clean_source_heads": "b6f01187c34a1927f63cf343658235eaca17537e"
     }
+  },
+  "native_20261008_current_App_context_mode_binding_andcomplete_progress_read": {
+    "record_type": "original-current-App-context-mode-binding-and-complete-large-progress-read",
+    "observed_at_utc": "2026-10-08T05:46:27Z",
+    "source_HEAD": "511be07ec97b1cc2572219db0909686e8bbcef0a",
+    "scope": "The actual current App MCP connection reads the complete existing progress owner and derives its eight open outcome groups. The prior null-binding observation is historical, not the current connection.",
+    "original_supply": {
+      "name": "context-mode",
+      "version": "1.0.169",
+      "original_bundle_sha256": "c5c36b73505e567034f5dfec0388f3490e8d9bf24d9db79378ebf8c2cc7a45e7",
+      "original_bundle_bytes": 674738
+    },
+    "current_App_processes": {
+      "ChatGPT_PID": 2852,
+      "Appserver_PID": 2951,
+      "context_mode_parent_PID": 4698,
+      "context_mode_parent_ppid": 2951,
+      "project_binding": "/Users/yheng",
+      "old_recorded_PIDs_now_absent": [
+        63064,
+        80613,
+        80433
+      ]
+    },
+    "native_requests": [
+      {
+        "tool": "mcp__context_mode__ctx_execute",
+        "arguments": {
+          "language": "javascript",
+          "code": "console.log(JSON.stringify({project_binding:process.env.CONTEXT_MODE_PROJECT_DIR ?? null,runtime_cwd:process.cwd(),caller_pwd:process.env.PWD ?? null,parent_pid:process.ppid}));",
+          "timeout": 10000
+        },
+        "complete_response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "```javascript\nconsole.log(JSON.stringify({project_binding:process.env.CONTEXT_MODE_PROJECT_DIR ?? null,runtime_cwd:process.cwd(),caller_pwd:process.env.PWD ?? null,parent_pid:process.ppid}));\n```\n\n{\"project_binding\":\"/Users/yheng\",\"runtime_cwd\":\"/Users/yheng\",\"caller_pwd\":null,\"parent_pid\":4698}\n"
+            }
+          ]
+        }
+      },
+      {
+        "tool": "mcp__context_mode__ctx_execute_file",
+        "arguments": {
+          "language": "javascript",
+          "path": "/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.md",
+          "code": "const crypto=require('node:crypto');const start=FILE_CONTENT.indexOf('\\n## Next actions\\n');const end=FILE_CONTENT.indexOf('\\n## Evidence and unverified scope\\n',start);if(start<0||end<=start)throw new Error('Declared current action section is missing');const section=FILE_CONTENT.slice(start,end);const lines=section.split('\\n').filter(line=>line.startsWith('| '));const required=lines.slice(2).map(line=>line.split('|')[1].trim());console.log(JSON.stringify({input_bytes:Buffer.byteLength(FILE_CONTENT),sha256:crypto.createHash('sha256').update(FILE_CONTENT).digest('hex'),current_action_count:required.length,current_required_outcomes:required,project_binding:process.env.CONTEXT_MODE_PROJECT_DIR??null,parent_pid:process.ppid}));",
+          "timeout": 10000
+        },
+        "complete_response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "path=/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.md\n```javascript\nconst crypto=require('node:crypto');const start=FILE_CONTENT.indexOf('\\n## Next actions\\n');const end=FILE_CONTENT.indexOf('\\n## Evidence and unverified scope\\n',start);if(start<0||end<=start)throw new Error('Declared current action section is missing');const section=FILE_CONTENT.slice(start,end);const lines=section.split('\\n').filter(line=>line.startsWith('| '));const required=lines.slice(2).map(line=>line.split('|')[1].trim());console.log(JSON.stringify({input_bytes:Buffer.byteLength(FILE_CONTENT),sha256:crypto.createHash('sha256').update(FILE_CONTENT).digest('hex'),current_action_count:required.length,current_required_outcomes:required,project_binding:process.env.CONTEXT_MODE_PROJECT_DIR??null,parent_pid:process.ppid}));\n```\n\n{\"input_bytes\":232077,\"sha256\":\"cf057e4a9397252862555cf7d3fa34d9d4d7080fed6b07e76b606ea7e72eaa60\",\"current_action_count\":8,\"current_required_outcomes\":[\"Complete useful Skill sources\",\"Useful selected native Skills and triggering\",\"Actual Hermes update/withdrawal/refusal/restoration and Manager complete-body GUI\",\"Complete MCP results, consent and lifecycle\",\"One native task-artifact completion contract\",\"Active-work retrospective and MEMORY incident closure\",\"Remaining latest-stable maintenance\",\"Exact local and remote closeout\"],\"project_binding\":\"/Users/yheng\",\"parent_pid\":4698}\n"
+            }
+          ]
+        }
+      }
+    ],
+    "independent_complete_read": {
+      "path": "/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.md",
+      "input_bytes": 232077,
+      "sha256": "cf057e4a9397252862555cf7d3fa34d9d4d7080fed6b07e76b606ea7e72eaa60",
+      "current_action_count": 8,
+      "current_required_outcomes": [
+        "Complete useful Skill sources",
+        "Useful selected native Skills and triggering",
+        "Actual Hermes update/withdrawal/refusal/restoration and Manager complete-body GUI",
+        "Complete MCP results, consent and lifecycle",
+        "One native task-artifact completion contract",
+        "Active-work retrospective and MEMORY incident closure",
+        "Remaining latest-stable maintenance",
+        "Exact local and remote closeout"
+      ]
+    },
+    "acceptance": {
+      "actual_current_MCP_binding_is_HOME": true,
+      "current_context_mode_parent_belongs_to_current_Appserver": true,
+      "complete_existing_progress_input_matches_native_anddirect_read_hash": true,
+      "eight_current_outcome_groups_equal_direct_parser": true,
+      "no_model_request_or_credential_access": true,
+      "no_this_task_restart_reload_orforeground_operation": true,
+      "no_new_controller_fixture_service_orledger": true
+    },
+    "limits": [
+      "The current process identities changed outside these operations; this task does not infer who or what restarted the App.",
+      "This closes current project-binding and useful complete-input derivation at the HOME task scope, not all-project discovery, stable natural triggering, automatic hooks, current-user same-connection withdrawal or complete MCP acceptance.",
+      "No model tokens, savings, cost reduction or broad reliability are inferred from this no-model operation.",
+      "Native control socket remains absent; no control/socket/stdin bypass was attempted.",
+      "Historical full failures, prior current-connection observation and earlier scope remain unchanged; whole goal is incomplete."
+    ],
+    "housekeeping": {
+      "tool_owned_commands_terminal": true,
+      "new_stage_or_fixture_created": false,
+      "user_orforeign_process_terminated": false,
+      "user_config_modified": false,
+      "secret_values_or_store_hashes_read": false,
+      "original_publisher_source_modified": false
+    },
+    "whole_goal_complete": false
   }
 }
