@@ -1,0 +1,257 @@
+{
+  "record_type": "Independent complete original RepoWise English and Chinese selected vector CLI use",
+  "at_utc": "2026-10-09T21:03:54.579945+00:00",
+  "original_owner_delivery": {
+    "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-bilingual-semantic-accepted-20261009T2039Z.json",
+    "bytes": 9499,
+    "sha256": "15d8679891b9e7d98ec1de1e34d73bc6bf7199384fcc35c36e000c8052891964",
+    "complete_original_body": {
+      "observed_at_utc": "2026-10-09T20:39:23.456158+00:00",
+      "scope": "two actual original CLI English/Chinese real hybrid/vector searches after native targeted index repair",
+      "source_ROOT": "/Users/yheng/.hermes/hermes-agent",
+      "source_HEAD": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+      "exact_original_embedder": "Ollama qwen3-embedding:8b4096; no model substitution",
+      "selected_native_results": {
+        "English": {
+          "results": [
+            {
+              "page_id": "symbol_spotlight:tools/mcp_tool_discovery.py::register_mcp_servers",
+              "title": "Symbol: tools/mcp_tool_discovery.py::register_mcp_servers",
+              "page_type": "symbol_spotlight",
+              "snippet": "# register_mcp_servers\n\n**Kind:** function | **Defined in:** `tools/mcp_tool_discovery.py` | **Estimated complexity:** 2\n\n```\ndef register_mcp_servers(servers: Dict[str, dict]) -> List[str]\n```\n\n## Ov",
+              "relevance_score": 5.7692,
+              "sources": [
+                "fts",
+                "vector"
+              ],
+              "symbol_id": "tools/mcp_tool_discovery.py::register_mcp_servers",
+              "file": "tools/mcp_tool_discovery.py",
+              "confidence_score": 1.0,
+              "path": "tools/mcp_tool_discovery.py"
+            },
+            {
+              "page_id": "file_page:tools/mcp_tool.py",
+              "title": "File: tools/mcp_tool.py",
+              "page_type": "file_page",
+              "snippet": "# tools/mcp_tool.py\n\n## Overview\n\nMCP (Model Context Protocol) client: connects to the `mcp_servers` configured in\n~/.hermes/config.yaml (stdio, Streamable HTTP or SSE), discovers their tools and regi",
+              "relevance_score": 2.6866,
+              "sources": [
+                "fts"
+              ],
+              "confidence_score": 0.47,
+              "path": "tools/mcp_tool.py"
+            },
+            {
+              "page_id": "file_page:tools/mcp_tool_registration.py",
+              "title": "File: tools/mcp_tool_registration.py",
+              "page_type": "file_page",
+              "snippet": "# tools/mcp_tool_registration.py\n\n## Overview\n\nRegistering a connected (or schema-cached) MCP server's tools into the tool registry:\ninclude/exclude filtering, trust-tier metadata capture, utility-too",
+              "relevance_score": 2.2791982591146382,
+              "sources": [
+                "fts"
+              ],
+              "confidence_score": 0.4,
+              "path": "tools/mcp_tool_registration.py"
+            }
+          ],
+          "meta": {
+            "index_age_days": 0,
+            "indexed_commit": "5ccb59b09523",
+            "live_head": "5ccb59b09523",
+            "index_behind": false,
+            "index_scope": {
+              "version": 1,
+              "projection": "compact",
+              "run_mode": "standard",
+              "content_provenance": "template",
+              "git_tier": "full",
+              "status": "upgrading",
+              "fingerprint": "f1b3cb942ef1",
+              "full": "get_overview()",
+              "degraded_analyses": [
+                "Graph build can take several minutes on a first run. Safe to Ctrl-C — re-run 'repowise init --resume' to continue where it stopped."
+              ]
+            },
+            "embedder_degraded": false
+          },
+          "actual_vector_leg_used": true,
+          "actual_registered_service": false
+        },
+        "Chinese": {
+          "results": [
+            {
+              "page_id": "file_page:tools/mcp_tool_scope.py",
+              "title": "File: tools/mcp_tool_scope.py",
+              "page_type": "file_page",
+              "snippet": "# tools/mcp_tool_scope.py\n\n## Overview\n\nConnection-ledger keys for tools.mcp_tool under a profile multiplexer.\n\nEvery ledger in `tools.mcp_tool` (`_servers`, connecting/error/cooldown maps, circuit\nbr",
+              "relevance_score": 5.5844,
+              "sources": [
+                "fts",
+                "vector"
+              ],
+              "confidence_score": 1.0,
+              "path": "tools/mcp_tool_scope.py"
+            },
+            {
+              "page_id": "symbol_spotlight:apps/desktop/src/api/mcp.ts::addMcpServer",
+              "title": "Symbol: apps/desktop/src/api/mcp.ts::addMcpServer",
+              "page_type": "symbol_spotlight",
+              "snippet": "# addMcpServer\n\n**Kind:** function | **Defined in:** `apps/desktop/src/api/mcp.ts` | **Estimated complexity:** 1\n\n```\nfunction addMcpServer(\n  body: {\n    name: string\n    url?: string\n    command?: s",
+              "relevance_score": 3.6784810140116893,
+              "sources": [
+                "fts",
+                "vector"
+              ],
+              "symbol_id": "apps/desktop/src/api/mcp.ts::addMcpServer",
+              "file": "apps/desktop/src/api/mcp.ts",
+              "confidence_score": 0.66,
+              "path": "apps/desktop/src/api/mcp.ts"
+            },
+            {
+              "page_id": "symbol_spotlight:tools/mcp_tool_discovery.py::register_mcp_servers",
+              "title": "Symbol: tools/mcp_tool_discovery.py::register_mcp_servers",
+              "page_type": "symbol_spotlight",
+              "snippet": "# register_mcp_servers\n\n**Kind:** function | **Defined in:** `tools/mcp_tool_discovery.py` | **Estimated complexity:** 2\n\n```\ndef register_mcp_servers(servers: Dict[str, dict]) -> List[str]\n```\n\n## Ov",
+              "relevance_score": 1.9742107127330257,
+              "sources": [
+                "vector"
+              ],
+              "symbol_id": "tools/mcp_tool_discovery.py::register_mcp_servers",
+              "file": "tools/mcp_tool_discovery.py",
+              "confidence_score": 0.35,
+              "path": "tools/mcp_tool_discovery.py"
+            }
+          ],
+          "meta": {
+            "index_age_days": 0,
+            "indexed_commit": "5ccb59b09523",
+            "live_head": "5ccb59b09523",
+            "index_behind": false,
+            "index_scope": {
+              "version": 1,
+              "projection": "compact",
+              "run_mode": "standard",
+              "content_provenance": "template",
+              "git_tier": "full",
+              "status": "upgrading",
+              "fingerprint": "f1b3cb942ef1",
+              "full": "get_overview()",
+              "degraded_analyses": [
+                "Graph build can take several minutes on a first run. Safe to Ctrl-C — re-run 'repowise init --resume' to continue where it stopped."
+              ]
+            },
+            "embedder_degraded": false
+          },
+          "actual_vector_leg_used": true,
+          "actual_registered_service": false
+        }
+      },
+      "retrieval_acceptance": "both actual concepts return source-relevant current MCPregistration/profile-scoping results with vectorleg, metadata nondegraded",
+      "public_page_rows_hash_unchanged": "8299ecc832237c47975df9967160af172a445c7cb00dcb69c55c05dc23f30ff7",
+      "native_mutable_savings_omissions_metadata_expected": true,
+      "full_current_source_index_accepted": false,
+      "persistent_original_registered_semantic_service_accepted": false,
+      "upgrade_pending_disclosed": true,
+      "native_query_processes_terminal": true,
+      "query_deadline_each_seconds": 90,
+      "no_source_pages_vector_configuration_credentials_or_user_session_changed": true,
+      "housekeeping": "no source copy/service/runtimecache; raw results and originalfailedreceipt/recovery preserved; no modelunload",
+      "evidence": [
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-semantic-English-20261009T2036Z.stdout",
+          "bytes": 2620,
+          "sha256": "16d6607dee3643c43cb19f1bcba98bdb91f0454cc5e3fe6786d71208b54289e7"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-semantic-English-20261009T2036Z.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-semantic-English-20261009T2036Z.exit",
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-semantic-Chinese-20261009T2036Z.stdout",
+          "bytes": 2825,
+          "sha256": "71170ec6a6f2d8577735ed9c05ad044cf2e91c723765aca215dd369dcac895b3"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-semantic-Chinese-20261009T2036Z.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-semantic-Chinese-20261009T2036Z.exit",
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-semantic-preview-20261009T2036Z.json",
+          "bytes": 1471,
+          "sha256": "4401a1cc4de5f08ac7aba32c25c30e7b0b341ff26a01d36e74612b2607c4a3d0"
+        }
+      ],
+      "remaining": "current aggregate page/stateprovenance, native persistentregisteredsemantic projection and actualrecovery; no fullinitunchanged retry",
+      "whole_goal_complete": false
+    }
+  },
+  "all7_complete_original_public_evidence_bodies": [
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-semantic-English-20261009T2036Z.stdout",
+      "bytes": 2620,
+      "sha256": "16d6607dee3643c43cb19f1bcba98bdb91f0454cc5e3fe6786d71208b54289e7",
+      "complete_public_body": "{\n  \"results\": [\n    {\n      \"page_id\": \"symbol_spotlight:tools/mcp_tool_discovery.py::register_mcp_servers\",\n      \"title\": \"Symbol: tools/mcp_tool_discovery.py::register_mcp_servers\",\n      \"page_type\": \"symbol_spotlight\",\n      \"snippet\": \"# register_mcp_servers\\n\\n**Kind:** function | **Defined in:** `tools/mcp_tool_discovery.py` | **Estimated complexity:** 2\\n\\n```\\ndef register_mcp_servers(servers: Dict[str, dict]) -> List[str]\\n```\\n\\n## Ov\",\n      \"relevance_score\": 5.7692,\n      \"sources\": [\n        \"fts\",\n        \"vector\"\n      ],\n      \"symbol_id\": \"tools/mcp_tool_discovery.py::register_mcp_servers\",\n      \"file\": \"tools/mcp_tool_discovery.py\",\n      \"confidence_score\": 1.0,\n      \"path\": \"tools/mcp_tool_discovery.py\"\n    },\n    {\n      \"page_id\": \"file_page:tools/mcp_tool.py\",\n      \"title\": \"File: tools/mcp_tool.py\",\n      \"page_type\": \"file_page\",\n      \"snippet\": \"# tools/mcp_tool.py\\n\\n## Overview\\n\\nMCP (Model Context Protocol) client: connects to the `mcp_servers` configured in\\n~/.hermes/config.yaml (stdio, Streamable HTTP or SSE), discovers their tools and regi\",\n      \"relevance_score\": 2.6866,\n      \"sources\": [\n        \"fts\"\n      ],\n      \"confidence_score\": 0.47,\n      \"path\": \"tools/mcp_tool.py\"\n    },\n    {\n      \"page_id\": \"file_page:tools/mcp_tool_registration.py\",\n      \"title\": \"File: tools/mcp_tool_registration.py\",\n      \"page_type\": \"file_page\",\n      \"snippet\": \"# tools/mcp_tool_registration.py\\n\\n## Overview\\n\\nRegistering a connected (or schema-cached) MCP server's tools into the tool registry:\\ninclude/exclude filtering, trust-tier metadata capture, utility-too\",\n      \"relevance_score\": 2.2791982591146382,\n      \"sources\": [\n        \"fts\"\n      ],\n      \"confidence_score\": 0.4,\n      \"path\": \"tools/mcp_tool_registration.py\"\n    }\n  ],\n  \"_meta\": {\n    \"index_age_days\": 0,\n    \"indexed_commit\": \"5ccb59b09523\",\n    \"live_head\": \"5ccb59b09523\",\n    \"index_behind\": false,\n    \"index_scope\": {\n      \"version\": 1,\n      \"projection\": \"compact\",\n      \"run_mode\": \"standard\",\n      \"content_provenance\": \"template\",\n      \"git_tier\": \"full\",\n      \"status\": \"upgrading\",\n      \"fingerprint\": \"f1b3cb942ef1\",\n      \"full\": \"get_overview()\",\n      \"degraded_analyses\": [\n        \"Graph build can take several minutes on a first run. Safe to Ctrl-C \\u2014 re-run 'repowise init --resume' to continue where it stopped.\"\n      ]\n    },\n    \"embedder_degraded\": false\n  },\n  \"candidates\": [\n    {\n      \"path\": \"tools/mcp_tool_discovery.py\"\n    },\n    {\n      \"path\": \"tools/mcp_tool.py\"\n    },\n    {\n      \"path\": \"tools/mcp_tool_registration.py\"\n    }\n  ]\n}\n"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-semantic-English-20261009T2036Z.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "complete_public_body": ""
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-semantic-English-20261009T2036Z.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "complete_public_body": "0\n"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-semantic-Chinese-20261009T2036Z.stdout",
+      "bytes": 2825,
+      "sha256": "71170ec6a6f2d8577735ed9c05ad044cf2e91c723765aca215dd369dcac895b3",
+      "complete_public_body": "{\n  \"results\": [\n    {\n      \"page_id\": \"file_page:tools/mcp_tool_scope.py\",\n      \"title\": \"File: tools/mcp_tool_scope.py\",\n      \"page_type\": \"file_page\",\n      \"snippet\": \"# tools/mcp_tool_scope.py\\n\\n## Overview\\n\\nConnection-ledger keys for tools.mcp_tool under a profile multiplexer.\\n\\nEvery ledger in `tools.mcp_tool` (`_servers`, connecting/error/cooldown maps, circuit\\nbr\",\n      \"relevance_score\": 5.5844,\n      \"sources\": [\n        \"fts\",\n        \"vector\"\n      ],\n      \"confidence_score\": 1.0,\n      \"path\": \"tools/mcp_tool_scope.py\"\n    },\n    {\n      \"page_id\": \"symbol_spotlight:apps/desktop/src/api/mcp.ts::addMcpServer\",\n      \"title\": \"Symbol: apps/desktop/src/api/mcp.ts::addMcpServer\",\n      \"page_type\": \"symbol_spotlight\",\n      \"snippet\": \"# addMcpServer\\n\\n**Kind:** function | **Defined in:** `apps/desktop/src/api/mcp.ts` | **Estimated complexity:** 1\\n\\n```\\nfunction addMcpServer(\\n  body: {\\n    name: string\\n    url?: string\\n    command?: s\",\n      \"relevance_score\": 3.6784810140116893,\n      \"sources\": [\n        \"fts\",\n        \"vector\"\n      ],\n      \"symbol_id\": \"apps/desktop/src/api/mcp.ts::addMcpServer\",\n      \"file\": \"apps/desktop/src/api/mcp.ts\",\n      \"confidence_score\": 0.66,\n      \"path\": \"apps/desktop/src/api/mcp.ts\"\n    },\n    {\n      \"page_id\": \"symbol_spotlight:tools/mcp_tool_discovery.py::register_mcp_servers\",\n      \"title\": \"Symbol: tools/mcp_tool_discovery.py::register_mcp_servers\",\n      \"page_type\": \"symbol_spotlight\",\n      \"snippet\": \"# register_mcp_servers\\n\\n**Kind:** function | **Defined in:** `tools/mcp_tool_discovery.py` | **Estimated complexity:** 2\\n\\n```\\ndef register_mcp_servers(servers: Dict[str, dict]) -> List[str]\\n```\\n\\n## Ov\",\n      \"relevance_score\": 1.9742107127330257,\n      \"sources\": [\n        \"vector\"\n      ],\n      \"symbol_id\": \"tools/mcp_tool_discovery.py::register_mcp_servers\",\n      \"file\": \"tools/mcp_tool_discovery.py\",\n      \"confidence_score\": 0.35,\n      \"path\": \"tools/mcp_tool_discovery.py\"\n    }\n  ],\n  \"_meta\": {\n    \"index_age_days\": 0,\n    \"indexed_commit\": \"5ccb59b09523\",\n    \"live_head\": \"5ccb59b09523\",\n    \"index_behind\": false,\n    \"index_scope\": {\n      \"version\": 1,\n      \"projection\": \"compact\",\n      \"run_mode\": \"standard\",\n      \"content_provenance\": \"template\",\n      \"git_tier\": \"full\",\n      \"status\": \"upgrading\",\n      \"fingerprint\": \"f1b3cb942ef1\",\n      \"full\": \"get_overview()\",\n      \"degraded_analyses\": [\n        \"Graph build can take several minutes on a first run. Safe to Ctrl-C \\u2014 re-run 'repowise init --resume' to continue where it stopped.\"\n      ]\n    },\n    \"embedder_degraded\": false\n  },\n  \"candidates\": [\n    {\n      \"path\": \"tools/mcp_tool_scope.py\"\n    },\n    {\n      \"path\": \"apps/desktop/src/api/mcp.ts\"\n    },\n    {\n      \"path\": \"tools/mcp_tool_discovery.py\"\n    }\n  ]\n}\n"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-semantic-Chinese-20261009T2036Z.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "complete_public_body": ""
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-semantic-Chinese-20261009T2036Z.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "complete_public_body": "0\n"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-semantic-preview-20261009T2036Z.json",
+      "bytes": 1471,
+      "sha256": "4401a1cc4de5f08ac7aba32c25c30e7b0b341ff26a01d36e74612b2607c4a3d0",
+      "complete_public_body": "{\n  \"observed_at_utc\": \"2026-10-09T20:36:38.593382+00:00\",\n  \"scope\": \"original installed current CLI hybrid semantic queries, real configured Qwen3embedding afternative store repair, not persistent registered service or full-source rollout\",\n  \"source\": \"/Users/yheng/.hermes/hermes-agent\",\n  \"exact_target\": \"existing .repowise public source index\",\n  \"evidence_parent\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z\",\n  \"native_cli\": \"/Users/yheng/.local/bin/repowise\",\n  \"query_English\": \"How does MCP register configured servers that have not connected yet and prevent cross-profile secret reuse?\",\n  \"query_Chinese\": \"配置的 MCP 服务器尚未连接时如何注册，并确保不复用其他 profile 的秘密作用域？\",\n  \"env\": \"same existing Ollama qwen3-embedding:8b4096 at127.0.0.1:11434; no generation/embeddingmodel change\",\n  \"caller_deadline_each_seconds\": 90,\n  \"controlled_effects\": \"query embedding and normal native omissions/savings metadata only; no page/source/vector/config rewrite\",\n  \"preserved\": \"source, usersecrets/history, indexpages/vectors, existingModelandMCPprocesses, permissions, failedreceipt/recovery\",\n  \"acceptance\": \"inspect actual leg/provenance/currentcode symbols and readfull query result; do not infer fullwholeindex/currentservice fromCLI\",\n  \"no_parallel_service_or_hook\": true,\n  \"whole_goal_complete\": false\n}\n"
+    }
+  ],
+  "current_source_HEAD": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+  "original_query_results_equal_saved_owner_selection": true,
+  "original_field_mapping": "stdout _meta equals owner-selected meta; complete results agree; all original candidates are retained in complete original bodies",
+  "prior_failed_caller_assertion": "Compared complete native stdout dictionary directly to owner-selected projection; corrected field mapping only, no native retry or index change",
+  "both_exit0_real_vector_legs_current_non_degraded": true,
+  "index_scope_status": "upgrading",
+  "complete_aggregate_source_generation_andstate_provenance_accepted": false,
+  "persistent_original_registered_semantic_service_accepted": false,
+  "no_Root_query_replay_model_or_index_change": true,
+  "owner_thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+  "next_action": "Original owner repairs aggregate/state provenance and qualifies persistent registered semantic use, retained-consumer task, live recovery and retirement of exact obsolete ToolHive binding; do not replay full init or closed missing-store repair.",
+  "review_date": "2026-10-10",
+  "whole_goal_complete": false
+}

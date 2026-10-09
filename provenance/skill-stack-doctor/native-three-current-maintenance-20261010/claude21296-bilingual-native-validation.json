@@ -1,0 +1,221 @@
+{
+  "record_type": "Claude 2.1.296 and original bilingual RepoWise absorption native validation",
+  "at_utc": "2026-10-09T21:07:24.152055+00:00",
+  "preimage_HEAD": "9f2708c8a33de4f5e416843ce18968b2b5b65b3c",
+  "native_original_Manager": {
+    "version": "1.40.3",
+    "physical_library": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+    "all154_Skill_source_choice_rows_equal": true,
+    "all56_Agent_rows_equal": true,
+    "native_repo_status_equal": true
+  },
+  "unchanged_public_package_objects": 2705,
+  "foreign_active_mac_computer_use_derived_cache_objects": [
+    {
+      "path": "mac-computer-use/.build/release",
+      "original": {
+        "mode": 493,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3247269260,
+        "type": "link",
+        "target": "out/Products/Release"
+      },
+      "current": {
+        "mode": 493,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3251917245,
+        "type": "link",
+        "target": "out/Products/Release"
+      }
+    },
+    {
+      "path": "mac-computer-use/.build/.lock",
+      "original": {
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3247269328,
+        "type": "file",
+        "bytes": 5,
+        "sha256": "e2c09081e5f0d74be4800b6e98226a91bdb77f5b7234aef97c4b82837b755ce0"
+      },
+      "current": {
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3251917259,
+        "type": "file",
+        "bytes": 4,
+        "sha256": "5b3d0ceb392697f565110ba84bdfa99848b6a4e2b0e9fbd2779fcab324aa0cf6"
+      }
+    },
+    {
+      "path": "mac-computer-use/.build/out/SDKStatCaches.noindex/macosx27.0-26A425-a0facfad118c1a7a18f0aad9463f65497231f6df4def33e022ae2eb8f782df1a.sdkstatcache",
+      "original": {
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3239886559,
+        "type": "file",
+        "bytes": 15291804,
+        "sha256": "fad952c6c5dec8675cb0869e0868e1afd6a8adb579d4caa342013d02486c7209"
+      },
+      "current": {
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3239886559,
+        "type": "file",
+        "bytes": 15291804,
+        "sha256": "cb51c3b194704f5ce5b60d2cf7348d978037649336bead54f70aa97f510ef3b7"
+      }
+    },
+    {
+      "path": "mac-computer-use/.build/out/Intermediates.noindex/XCBuildData/build.db",
+      "original": {
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3151948210,
+        "type": "file",
+        "bytes": 892928,
+        "sha256": "65fb7ec4b9235da57087c6d5bd8742fc9a25312ce2d39159361294fb5c4436b8"
+      },
+      "current": {
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3151948210,
+        "type": "file",
+        "bytes": 892928,
+        "sha256": "68eeb0bf118bb54734dfb5b5f9497e5d6a96f55e722af826546345cce50662ac"
+      }
+    },
+    {
+      "path": "mac-computer-use/.build/out/ModuleCache.noindex/Session.modulevalidation",
+      "original": {
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3151948194,
+        "type": "file",
+        "bytes": 189,
+        "sha256": "043f7902519d831f4aa7fd44d81679c8504cc1f61b96597b672cee4970a9055c"
+      },
+      "current": {
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3151948194,
+        "type": "file",
+        "bytes": 190,
+        "sha256": "7e780e3317ef43a5e9e89e033b4a306a4f174d42a5cc2d49a4aec094205ea49b"
+      }
+    }
+  ],
+  "all2710_objects_equal_prior_capture_claimed": false,
+  "foreign_derived_state_not_reverted_cleaned_or_modified_by_Root": true,
+  "complete_publisher_sources_notices_and_explicit_choices_preserved": true,
+  "source_preimage_preservation": [
+    {
+      "path": "provenance/native-stable-supply-20261006.json",
+      "complete_preimage_fields_equal": true,
+      "complete_serialized_preimage_prefix_equal": true,
+      "preimage_bytes": 44005521,
+      "current_bytes": 44006955
+    },
+    {
+      "path": "provenance/repowise-native-owner-decision-20261005.json",
+      "complete_preimage_fields_equal": true,
+      "complete_serialized_preimage_prefix_equal": true,
+      "preimage_bytes": 370992,
+      "current_bytes": 372172
+    }
+  ],
+  "protected_AGENTS_README_deno_tests_unchanged": true,
+  "native_fmt_check_test": {
+    "executable_deadline": "/opt/homebrew/bin/gtimeout -k 2s",
+    "cwd": "/Users/yheng/projects/personal-agent-skills",
+    "commands": [
+      "35s /opt/homebrew/bin/deno task fmt",
+      "35s /opt/homebrew/bin/deno task check",
+      "60s /opt/homebrew/bin/deno task test"
+    ],
+    "original_session": 5213,
+    "terminal_exit": 0,
+    "original_chunks": [
+      "d7f394",
+      "613dc9"
+    ],
+    "formatter_version": "3.9.9",
+    "fmt_all_declared_files_unchanged": true,
+    "check": "All matched files use Prettier code style!",
+    "tests": "ok | 19 passed | 0 failed (20s)",
+    "publisher_Skills_not_formatter_inputs": true,
+    "second_native_fmt_unchanged": true,
+    "second_native_fmt_original_terminal_result": "AGENTS.md, README.md, provenance/agents-installed-2026-09-30.md, deno.jsonc and tests/markdown-spacing_test.ts all unchanged"
+  },
+  "complete_current_progress_native_reader": {
+    "path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/claude21296-bilingual-native-progress-reader.json",
+    "bytes": 253562,
+    "sha256": "dc412e38eaf8da82d6c919d3172b77928370673591a8d1ddb9a58f1f938f9382",
+    "all_original_body_bytes_equal": true,
+    "pages": [
+      [
+        1,
+        64
+      ],
+      [
+        65,
+        118
+      ],
+      [
+        119,
+        242
+      ],
+      [
+        243,
+        368
+      ]
+    ],
+    "native_task_environment_closed": true
+  },
+  "declared_formatter_file_preimages_for_second_pass": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 21966,
+      "sha256": "00a7f2414411b18e9379547f807857e620a2fabc7cbf2255e179a66ecbb41f09"
+    },
+    {
+      "path": "README.md",
+      "bytes": 57369,
+      "sha256": "3f7be103aa4f390f0644a0a1fefbd0f1be001521bfb9414b61ff49c0735a5ad8"
+    },
+    {
+      "path": "provenance/agents-installed-2026-09-30.md",
+      "bytes": 123124,
+      "sha256": "f9e868db8e9fb0411f1a248dd7c8206a1baa2a9f48bc646b8aaed28114afa9c9"
+    },
+    {
+      "path": "deno.jsonc",
+      "bytes": 562,
+      "sha256": "075808a4502cacec877268501f5d4286f2544933d6dc0666ac42171629e259b7"
+    },
+    {
+      "path": "tests/markdown-spacing_test.ts",
+      "bytes": 13896,
+      "sha256": "a4e52708edb08e6b7a43f4786355b8332c40a5df88ae3acda797cfe7051facf5"
+    }
+  ],
+  "caller_failures_preserved": "Native RepoWise projection comparison and Hermes cleanup export lookup corrected without native query/model retry; exact affected receipts retain both. A prior validation literal syntax error wrote no file.",
+  "all_eight_frozen_outcome_groups_remain": true,
+  "whole_goal_complete": false,
+  "exact_native_default_scratch_current_metadata_only_observation": {
+    "path": "/Users/yheng/.hermes/sandboxes/singularity",
+    "exists": true,
+    "immediate_children": [],
+    "prior_unscoped_cleanup_call_scope": "Original cleanup_all_environments from one short-lived reader process; default scratch currently empty. No prior scratch manifest was captured, so historical absence/preservation is not retrospectively claimed. Subsequent complete reader used exact TMPDIR/TERMINAL_SCRATCH_DIR/TERMINAL_SANDBOX_DIR and scoped cleanup_vm."
+  }
+}
