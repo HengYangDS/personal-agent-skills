@@ -124104,7 +124104,9 @@
   "housekeeping": {
     "original_stage_and_installer_residue_absent": true,
     "public_evidence_owner_may_release_after_source_promotion": "Only complete copied public receipts can become redundant; recovery archive/build output with active recovery consumer excluded. Original foreign writer owns exact cleanup.",
-    "root_new_runtime_or_scratch_created": false
+    "root_new_runtime_or_scratch_created": false,
+    "root_publication_scratch_absent": true,
+    "foreign_warm9public_carriers_owner_cleanup_exact_accepted": true
   },
   "unproved": [
     "No vendor binary signature/parity claim",
@@ -124441,6 +124443,479 @@
       }
     ],
     "release_condition": "All complete native outputs embedded and signed remote changed body equality; then exact no-follow root cleanup. Original foreign App/MEMORY archives and live state not removed."
+  },
+  "precleanup_signed_remote_acceptance": {
+    "record_type": "Independent original installedApp/MEMORYnavigation source signed publication acceptance",
+    "observed_at_utc": "2026-10-09T16:59:44.714376+00:00",
+    "accepted_HEAD": "ccee99df36ccd6c3b5f6592b15b730e7cf6a81ea",
+    "signature_verified": true,
+    "forge_author_committer": "HengYangDS",
+    "complete2720tree_paths_modes_types_blobIdentities_equal": 2720,
+    "complete_changed_bodies": [
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "bytes": 107100,
+        "sha256": "b75456ac338fe9d747ace5f575a631e9925de0b95e08b7e4cbafd1ac135e0bf0",
+        "git_blob": "41ad97548ce7aac6dd16e2c82aeb51c470337bd4",
+        "mode": "100644",
+        "complete_native_remote_current_equal": true
+      },
+      {
+        "path": "provenance/native-stable-supply-20261006.json",
+        "bytes": 43907511,
+        "sha256": "8d2274fca1479eb50983fc1370edda66f8bc8451eecf8a80817a5d435b674056",
+        "git_blob": "22e16d008db6f65972ce5442de28e8117eaf2d4e",
+        "mode": "100644",
+        "complete_native_remote_current_equal": true
+      },
+      {
+        "path": "provenance/semantica-current-direct-readback-20261005.json",
+        "bytes": 770156,
+        "sha256": "305e51fa2766178a0cdec1ffeddeb629c2790459f6d0017888ee57b8f45c56ab",
+        "git_blob": "914f9acfdf2feb583b6b0fd8aab88a865e06d42f",
+        "mode": "100644",
+        "complete_native_remote_current_equal": true
+      }
+    ],
+    "all_bounded_native_calls_no_prompt_closed_stdin": true,
+    "process_only_HTTP2off_prior_qualified": true,
+    "operations": [
+      {
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "5s",
+          "40s",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/commits/ccee99df36ccd6c3b5f6592b15b730e7cf6a81ea"
+        ],
+        "exit": 0,
+        "seconds": 2.30884275000426,
+        "stdout_bytes": 17234,
+        "stdout_sha256": "10bb115949c58683e0492565aa81f413834b8ba2e74956f40e9d771739a725aa",
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-commit.stdout",
+        "stderr": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-commit.stderr"
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "5s",
+          "40s",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/trees/ccee99df36ccd6c3b5f6592b15b730e7cf6a81ea?recursive=1"
+        ],
+        "exit": 0,
+        "seconds": 1.7152444170060335,
+        "stdout_bytes": 1113984,
+        "stdout_sha256": "84ee648f670172ad954086b468001c7dfb4559f6c5f7171a242a39b71f377029",
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-tree.stdout",
+        "stderr": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-tree.stderr"
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "5s",
+          "110s",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "-H",
+          "Accept: application/vnd.github.raw",
+          "repos/HengYangDS/personal-agent-skills/contents/provenance/agents-installed-2026-09-30.md?ref=ccee99df36ccd6c3b5f6592b15b730e7cf6a81ea"
+        ],
+        "exit": 0,
+        "seconds": 1.6698357919958653,
+        "stdout_bytes": 107100,
+        "stdout_sha256": "b75456ac338fe9d747ace5f575a631e9925de0b95e08b7e4cbafd1ac135e0bf0",
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-body-0.stdout",
+        "stderr": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-body-0.stderr"
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "5s",
+          "110s",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "-H",
+          "Accept: application/vnd.github.raw",
+          "repos/HengYangDS/personal-agent-skills/contents/provenance/native-stable-supply-20261006.json?ref=ccee99df36ccd6c3b5f6592b15b730e7cf6a81ea"
+        ],
+        "exit": 0,
+        "seconds": 11.087458875001175,
+        "stdout_bytes": 43907511,
+        "stdout_sha256": "8d2274fca1479eb50983fc1370edda66f8bc8451eecf8a80817a5d435b674056",
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-body-1.stdout",
+        "stderr": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-body-1.stderr"
+      },
+      {
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "5s",
+          "110s",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "-H",
+          "Accept: application/vnd.github.raw",
+          "repos/HengYangDS/personal-agent-skills/contents/provenance/semantica-current-direct-readback-20261005.json?ref=ccee99df36ccd6c3b5f6592b15b730e7cf6a81ea"
+        ],
+        "exit": 0,
+        "seconds": 2.2791764580033487,
+        "stdout_bytes": 770156,
+        "stdout_sha256": "305e51fa2766178a0cdec1ffeddeb629c2790459f6d0017888ee57b8f45c56ab",
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-body-2.stdout",
+        "stderr": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-body-2.stderr"
+      }
+    ],
+    "whole_goal_complete": false,
+    "complete_native_raw_commit_response": {
+      "bytes": 17234,
+      "sha256": "10bb115949c58683e0492565aa81f413834b8ba2e74956f40e9d771739a725aa",
+      "encoding": "gzip+base64",
+      "content": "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"
+    },
+    "complete_native_immutable_tree_reference": {
+      "immutable_commit": "ccee99df36ccd6c3b5f6592b15b730e7cf6a81ea",
+      "resolved_Git_tree": "4d32770af6399d1cb7433c05abb2102596ba4548",
+      "native_endpoint": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/trees/ccee99df36ccd6c3b5f6592b15b730e7cf6a81ea?recursive=1",
+      "bytes": 1113984,
+      "sha256": "84ee648f670172ad954086b468001c7dfb4559f6c5f7171a242a39b71f377029",
+      "all2720nativepath_mode_blobIdentities_verified": true,
+      "truncated": false,
+      "retention": "Existing native immutable Git/Forge tree; derived response envelope not a new progress authority."
+    },
+    "full_changed_response_references": [
+      {
+        "encoding": "immutable-git-blob-reference",
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "commit": "ccee99df36ccd6c3b5f6592b15b730e7cf6a81ea",
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "bytes": 107100,
+        "sha256": "b75456ac338fe9d747ace5f575a631e9925de0b95e08b7e4cbafd1ac135e0bf0",
+        "git_blob": "41ad97548ce7aac6dd16e2c82aeb51c470337bd4",
+        "mode": "100644",
+        "complete_native_remote_current_equal": true,
+        "reason": "Full raw current remote response equal to already accepted immutable signed source; avoid recursive receipt."
+      },
+      {
+        "encoding": "immutable-git-blob-reference",
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "commit": "ccee99df36ccd6c3b5f6592b15b730e7cf6a81ea",
+        "path": "provenance/native-stable-supply-20261006.json",
+        "bytes": 43907511,
+        "sha256": "8d2274fca1479eb50983fc1370edda66f8bc8451eecf8a80817a5d435b674056",
+        "git_blob": "22e16d008db6f65972ce5442de28e8117eaf2d4e",
+        "mode": "100644",
+        "complete_native_remote_current_equal": true,
+        "reason": "Full raw current remote response equal to already accepted immutable signed source; avoid recursive receipt."
+      },
+      {
+        "encoding": "immutable-git-blob-reference",
+        "repository": "https://github.com/HengYangDS/personal-agent-skills",
+        "commit": "ccee99df36ccd6c3b5f6592b15b730e7cf6a81ea",
+        "path": "provenance/semantica-current-direct-readback-20261005.json",
+        "bytes": 770156,
+        "sha256": "305e51fa2766178a0cdec1ffeddeb629c2790459f6d0017888ee57b8f45c56ab",
+        "git_blob": "914f9acfdf2feb583b6b0fd8aab88a865e06d42f",
+        "mode": "100644",
+        "complete_native_remote_current_equal": true,
+        "reason": "Full raw current remote response equal to already accepted immutable signed source; avoid recursive receipt."
+      }
+    ]
+  },
+  "original_warm_reader_public_carrier_cleanup": {
+    "receipt": {
+      "record_type": "Exact redundant Hermes public-carrier retirement after signed full-byte publication and consumer release",
+      "observed_at_utc": "2026-10-09T16:57:47.622665+00:00",
+      "source_owner": "agent:codex:task:019f746f-26be-7f11-965a-4f75e4a8e257",
+      "signed_public_commit": "bedd7af2b30561a5dc766566e3e8281bce621028",
+      "signature_verified": true,
+      "publication_receipt": "/Users/yheng/projects/personal-agent-skills/provenance/native-stable-currency-20261006.json",
+      "publication_receipt_preimage_sha256": "aefd6fe3fd0a8634213c5f685034975a389bb5d14db334c8889c7187a42359f9",
+      "source_complete_records_unchanged": true,
+      "removed_root": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Hermes-original-warm-domain-read-20261009T1549Z",
+      "removed_root_absent": true,
+      "removed_controlled_files": [
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Hermes-original-warm-domain-read-20261009T1549Z/acceptance.json",
+          "bytes": 2897,
+          "sha256": "ccbb75b8ed2665ff2a63b4cf1fa45ae5779dafb101ef6c7eccb7a6d8adfb2277",
+          "mode": "0600",
+          "inode": 3250040529
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Hermes-original-warm-domain-read-20261009T1549Z/preimage.json",
+          "bytes": 2280,
+          "sha256": "25b23c3ca28c17d9ea7a5f8552c8c31fc66b40b0cc34da1fa7ab43d01ce633f7",
+          "mode": "0600",
+          "inode": 3250034147
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Hermes-original-warm-domain-read-20261009T1549Z/prompt-delivery.json",
+          "bytes": 1905,
+          "sha256": "11b191fd53c32eed65ac5d688b256621fb4e44dd22e2de2c1f7af72f47c6a2ff",
+          "mode": "0600",
+          "inode": 3250037407
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Hermes-original-warm-domain-read-20261009T1549Z/public-native-tool-results.json",
+          "bytes": 21477,
+          "sha256": "11d187bfbd3640e98822af1ac88f68bc7584b3f506220f5ddc6b089dd879b3ac",
+          "mode": "0600",
+          "inode": 3250037857
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Hermes-original-warm-domain-read-20261009T1549Z/restoration-acceptance.json",
+          "bytes": 2749,
+          "sha256": "317ffc9fb36b1dcae91a32c54e0908300523afd573f11d373513f8d7c0fd04bc",
+          "mode": "0600",
+          "inode": 3250314140
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Hermes-original-warm-domain-read-20261009T1549Z/restoration-public-native-tool-results.json",
+          "bytes": 22843,
+          "sha256": "d1968ede1d27997b7e419b2bbd6a110268fe85464f9609b3cfcd81cde17c30c8",
+          "mode": "0600",
+          "inode": 3250314139
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Hermes-original-warm-domain-read-20261009T1549Z/withdrawal-acceptance.json",
+          "bytes": 1119,
+          "sha256": "cfe044e17df1e5691aae7ac3c8024870240cf2aaf135b4a892b8da5610207365",
+          "mode": "0600",
+          "inode": 3250304075
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Hermes-original-warm-domain-read-20261009T1549Z/withdrawal-preimage.json",
+          "bytes": 585,
+          "sha256": "f0c09b819866a4ef4c3c99052370632e40c10eb753c2292cac72917d9603db31",
+          "mode": "0600",
+          "inode": 3250165231
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Hermes-original-warm-domain-read-20261009T1549Z/withdrawal-public-native-tool-results.json",
+          "bytes": 7969,
+          "sha256": "52878f2c4eb35b02e24160caa60a3be1d93bdac7bd2c8e02b7b61c61e510e8d4",
+          "mode": "0600",
+          "inode": 3250304074
+        }
+      ],
+      "removed_bytes": 63824,
+      "preserved_parent": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z",
+      "parent_inode": 3236099479,
+      "all_prior_sibling_inodes_preserved": true,
+      "App_RepoWise_Node_recovery_immutable_failures_sessions_excluded": true,
+      "no_recursive_or_foreign_deletion": true,
+      "whole_goal_complete": false
+    },
+    "complete_original_release_record": {
+      "bytes": 4412,
+      "sha256": "a993cb122a914d472aa388f993695c9ec405a681e62fc1f8a1676e3df6126a6a",
+      "mode": "0600",
+      "encoding": "gzip+base64",
+      "content": "H4sIAAAAAAACE9WXWYsbRxDH3/0pxL7GY/V97JtJQhIIeQgOBocwVFdXa8cezYg59sD4u6dG2sOLtRg9BKIXIaa7q6t//e86Pr9arS4Gwn7I9XS3o4vL1cXPt4DTaqA8dxm6afUrDVsaV7s5tQ1WCMPQ0MDjUzPQlngClIk/jM2mo7wqc9tW6W6i+wUwNX23gi6vsO/Gebtf2hKMdPF62bxPIw3XlGuY6nnCxQEllKukqER8J92l9ZfGv3FKOWd/EOJSiMPCsZ8HpLq/6WhYVsGGfbnEPtPt5QTjp0shY/HGlUq5RJUvUlbRWahM8ZYMBFLW35vau14fHK6x326baTGZKGcPRSUtrJNgM3p2wjnSFFSQCckpKVR4sgLTPFB9TUNTGspsYxpm2o9+RaNm4NTs9lus/+Ljj+u7K+o2693QfyScxvWOv/UdtNX+UNX4qWnbcRm+pg46pDVv1FxTNU6QWqpwHgbq8K5ayEkh3JuPvPzipX3r3UDNlk3X4xUo6/b0qGRXSJcsIDhtlNRoiwtWaBO9BR1iSjZLk5PWBkMIEb0MHozSNpb47E6Y4K6lieqDssZ67vAKus1zIqyefrn4oe+/RfFTj/MirnH943Kj60dNyPUwd3zlLMQdYDPdrd/+9sv7KkPG6p7K70033z6wCO+kMPrD+qDiqh+aTbOQvYFhW+V+C01XDQT5YT5rzpr44eIbF2tgpXbTsROwsqehb1v+W5qWRp7zN4+vVp/3v8stwHT1vzvjGhBpNy2CehLM3t3l/S6nUCH6x49PYkFMydsUKC+PshQFTieDRRYwFsh6HzOUJIWk4tATz/fgcoBcklLeP2205YMvFoW7f9b7r013+KyVFcIIq+J+5Mvrc4D68LheQqqCOIJU2aQ0agQVUPocCTzYEqxVGFDLgs4lI5JA1CYDg/aQjM5CcgzSupyGVBtp/Fkh5YAyVZlaNjncvUBWRmGPkJUyyShLtoxXEWVOAWizCyHxBI7fJRkyJmelSGVSKAuHfK+K8ehAlXIaWW/EWZE9JPV7k1PftzxtnNtpfEm+rBx/lHLmbJBKytoZQTEEpaBI4EzBWSSht8EkXazgRC6KzRldEiHmHHxMGvBEysGeE2VGOvXDPgdX34+53sQjgLX0pWAsSbskMwJFCVqhNSSiCFpwlNTAKveaC52svbZSl5A9Ck7pJp0EWEsOEOJMAZ8uaRWMPkI8y+g4xZHMysfokycjY1IpZQeSyz4XCgVrnCnRCRYxFsxBIi/wqAWGU4nrc8pyN810lQe4WWrU7ylaSnlM0VhIGMO0cpFkHesZyAPnwCCUCZ5/BHJpwVFE28T1elQpZOBCXCjhtbMn8eUywtvz5PudgsKGY1mvCGRNBhmDc2CoGOYa4xIkvHCcB5mtFMRVnEalokJAr+JSeDihucSXp8CVjs3KM4V7arTw0R0Ts1XBh6LQUGK1Cq4ljHQCAZwAnTiGRJ0yQ06ZCzoSKvnkJDoWPl9DyOZkMZsDb/7951kv8uCn00GZQwfIBzq02DsYDh3Mf3sf943nfrP6yXHNUTIav6d3AW3LbWjTD/XY8A10m8PEsX709utG6+1uV/9Ju/59M1L9B8/bd5ZLLVg32+2874LrAk3L3fdYjzSOnAnGmm6xnfNzU12/rJ2Hkb2vefvS8/PadDUXl7Tkj6/n3lz1bHfTQ/vY0vJwgXakV19e/QsyVE4lPBEAAA=="
+    },
+    "all9removedrecords_equal_existing_signedcurrency_embeddedbytes": true,
+    "root_independent_exact_path_absence_andparentinode_preservation": true,
+    "deleted_bytes": 63824,
+    "App_RepoWise_Node_recovery_and_all_failures_excluded": true
+  },
+  "root_exact_cleanup_acceptance": {
+    "record_type": "Exact owned source-publication/native-readback carrier retirement after signed complete remote acceptance",
+    "observed_at_utc": "2026-10-09T17:00:26.703900+00:00",
+    "accepted_source_HEAD": "ccee99df36ccd6c3b5f6592b15b730e7cf6a81ea",
+    "root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010",
+    "root_inode": 3250623626,
+    "parent": "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+    "parent_inode": 3212766736,
+    "preserved_siblings": [],
+    "exact_regular_file_manifest": [
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/page-1.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0600",
+        "inode": 3250623628
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/page-1.stdout",
+        "bytes": 63306,
+        "sha256": "dbffab38c14515948b373002da4ec864d69001c3b1de495a1448d0f66f7a804b",
+        "mode": "0600",
+        "inode": 3250623627
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/page-121.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0600",
+        "inode": 3250623740
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/page-121.stdout",
+        "bytes": 26485,
+        "sha256": "d7c8c815073bf6e1d88ca625ac71368473978f1df436cc1addf9762bb191c910",
+        "mode": "0600",
+        "inode": 3250623739
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/page-181.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0600",
+        "inode": 3250623754
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/page-181.stdout",
+        "bytes": 26641,
+        "sha256": "0f4ec3d7530a00f9473f8dc5e4d4f55aea3983260c8ed891e82035588d32c570",
+        "mode": "0600",
+        "inode": 3250623753
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/page-241.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0600",
+        "inode": 3250623788
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/page-241.stdout",
+        "bytes": 33809,
+        "sha256": "6c8e7829f18523b9ad39fc1b8a0b9488ed468afb3144a8dde0624e95b1866510",
+        "mode": "0600",
+        "inode": 3250623787
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/page-301.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0600",
+        "inode": 3250623797
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/page-301.stdout",
+        "bytes": 26385,
+        "sha256": "17994f497026b73ae26712a315296d96c9827ddc504ca94119d74e09b31e70ae",
+        "mode": "0600",
+        "inode": 3250623796
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/page-61.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0600",
+        "inode": 3250623682
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/page-61.stdout",
+        "bytes": 78568,
+        "sha256": "bd695c6c88348c9934963464eae4c08296d093356274be22cd9343a84e914b6a",
+        "mode": "0600",
+        "inode": 3250623681
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/publication-acceptance.json",
+        "bytes": 6223,
+        "sha256": "c6f2f1bdbf118c8da2d071e82be29928a9f745008d50b2ed7fec6f341d39296c",
+        "mode": "0600",
+        "inode": 3250641991
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-body-0.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0600",
+        "inode": 3250639103
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-body-0.stdout",
+        "bytes": 107100,
+        "sha256": "b75456ac338fe9d747ace5f575a631e9925de0b95e08b7e4cbafd1ac135e0bf0",
+        "mode": "0600",
+        "inode": 3250639102
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-body-1.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0600",
+        "inode": 3250639798
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-body-1.stdout",
+        "bytes": 43907511,
+        "sha256": "8d2274fca1479eb50983fc1370edda66f8bc8451eecf8a80817a5d435b674056",
+        "mode": "0600",
+        "inode": 3250639797
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-body-2.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0600",
+        "inode": 3250641812
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-body-2.stdout",
+        "bytes": 770156,
+        "sha256": "305e51fa2766178a0cdec1ffeddeb629c2790459f6d0017888ee57b8f45c56ab",
+        "mode": "0600",
+        "inode": 3250641811
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-commit.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0600",
+        "inode": 3250637962
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-commit.stdout",
+        "bytes": 17234,
+        "sha256": "10bb115949c58683e0492565aa81f413834b8ba2e74956f40e9d771739a725aa",
+        "mode": "0600",
+        "inode": 3250637961
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-tree.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0600",
+        "inode": 3250638413
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-stable-and-MEMORY-source-publication-20261010/remote-tree.stdout",
+        "bytes": 1113984,
+        "sha256": "84ee648f670172ad954086b468001c7dfb4559f6c5f7171a242a39b71f377029",
+        "mode": "0600",
+        "inode": 3250638412
+      }
+    ],
+    "removed_files": 23,
+    "removed_bytes": 46177402,
+    "root_absent": true,
+    "parent_siblings_preserved": true,
+    "exact_holder_read_exit1_no_output": true,
+    "all_complete_public_unique_evidence_andnative_pages_retained": true,
+    "derived_remote_complete_bodies_referenced_by_immutable_verifiedGit": true,
+    "foreign_App_MEMORY_files_immutable_receipts_archive_andlive_state_untouched": true,
+    "whole_goal_complete": false
   }
 }
 }
