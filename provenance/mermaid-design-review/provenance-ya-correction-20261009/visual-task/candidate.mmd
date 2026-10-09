@@ -1,0 +1,50 @@
+---
+title: Proposed Skills Workflow - Historical Design
+config:
+  layout: dagre
+  theme: base
+  fontFamily: Arial, sans-serif
+  themeVariables:
+    fontFamily: Arial, sans-serif
+    fontSize: 16px
+    primaryColor: "#ffffff"
+    primaryTextColor: "#172b4d"
+    primaryBorderColor: "#697b95"
+    lineColor: "#52657c"
+    secondaryColor: "#f1f4f8"
+    tertiaryColor: "#f7f9fc"
+    clusterBkg: "#f7f9fc"
+    clusterBorder: "#b3c0d0"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    rankSpacing: 20
+    nodeSpacing: 24
+    padding: 10
+    wrappingWidth: 90
+    minNodeWidth: 90
+---
+flowchart LR
+    subgraph A[Source and candidate]
+        direction TB
+        R[Task request] -->|discover| U[Publisher source]
+        R -->|author| L[Local Git source]
+        U -->|pin revision| S[Isolated candidate]
+        L -->|pin revision| S
+    end
+
+    subgraph B[Checks and decision]
+        direction TB
+        V[Agent Skills check] -->|format pass| T[Task comparison]
+    end
+
+    subgraph D[Consumers and evidence]
+        direction TB
+        P[Guarded install] -->|project| C[Codex CLI]
+        P -->|project| I[IDE agent]
+        C -->|observe| F[Outcome evidence]
+        I -->|observe| F
+    end
+
+    S -->|validate package| V
+    T -->|revise| S
+    T -->|admit| P

@@ -1,0 +1,124 @@
+[
+  {
+    "label": "original-fixture-state",
+    "argv": [
+      "/opt/homebrew/bin/gtimeout",
+      "-k",
+      "2s",
+      "15s",
+      "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "--json",
+      "--skills-root",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+      "skills",
+      "list"
+    ],
+    "exit": 0,
+    "stdout": "[{\"id\":\"5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"name\":\"mermaid-design-review\",\"description\":\"Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\",\"path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review\",\"enabled\":true,\"tags\":[],\"source_type\":\"local\",\"source_ref\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/fixture-input/mermaid-design-review\",\"preset_ids\":[],\"presets\":[],\"deployed_to\":[]}]\n",
+    "stderr": ""
+  },
+  {
+    "label": "original-fixture-agent",
+    "argv": [
+      "/opt/homebrew/bin/gtimeout",
+      "-k",
+      "2s",
+      "15s",
+      "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "--json",
+      "--skills-root",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+      "agents",
+      "add-custom",
+      "mermaid-native-reader-fixture",
+      "--path",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/claude-native-work/.claude/skills",
+      "--name",
+      "Owned Mermaid native reader fixture"
+    ],
+    "exit": 0,
+    "stdout": "{\"key\":\"mermaid-native-reader-fixture\",\"display_name\":\"Owned Mermaid native reader fixture\",\"installed\":true,\"skills_dir\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/claude-native-work/.claude/skills\",\"enabled\":true,\"is_custom\":true,\"has_path_override\":true,\"project_relative_skills_dir\":null,\"has_project_path_override\":false,\"category\":\"coding\"}\n",
+    "stderr": ""
+  },
+  {
+    "label": "deploy-preview",
+    "argv": [
+      "/opt/homebrew/bin/gtimeout",
+      "-k",
+      "2s",
+      "15s",
+      "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "--json",
+      "--skills-root",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+      "skills",
+      "deploy",
+      "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de",
+      "--agent",
+      "mermaid-native-reader-fixture",
+      "--dry-run"
+    ],
+    "exit": 0,
+    "stdout": "{\"ok\":true,\"action\":\"deploy\",\"agents\":[\"mermaid-native-reader-fixture\"],\"dry_run\":true,\"skill_count\":1,\"pair_count\":1,\"changed_pairs\":1,\"skills\":[\"mermaid-design-review\"]}\n",
+    "stderr": ""
+  },
+  {
+    "label": "deploy-baseline",
+    "argv": [
+      "/opt/homebrew/bin/gtimeout",
+      "-k",
+      "2s",
+      "15s",
+      "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "--json",
+      "--skills-root",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+      "skills",
+      "deploy",
+      "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de",
+      "--agent",
+      "mermaid-native-reader-fixture"
+    ],
+    "exit": 0,
+    "stdout": "{\"ok\":true,\"action\":\"deploy\",\"agents\":[\"mermaid-native-reader-fixture\"],\"dry_run\":false,\"skill_count\":1,\"pair_count\":1,\"changed_pairs\":1,\"skills\":[\"mermaid-design-review\"]}\n",
+    "stderr": ""
+  },
+  {
+    "label": "current-choice",
+    "argv": [
+      "/opt/homebrew/bin/gtimeout",
+      "-k",
+      "2s",
+      "15s",
+      "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "--json",
+      "--skills-root",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+      "skills",
+      "status",
+      "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de"
+    ],
+    "exit": 0,
+    "stdout": "{\"id\":\"5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"name\":\"mermaid-design-review\",\"description\":\"Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\",\"path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review\",\"enabled\":true,\"tags\":[],\"source_type\":\"local\",\"source_ref\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/fixture-input/mermaid-design-review\",\"preset_ids\":[],\"presets\":[],\"deployed_to\":[\"mermaid-native-reader-fixture\"],\"agents\":[{\"key\":\"claude_code\",\"display_name\":\"Claude Code\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"codex\",\"display_name\":\"Codex\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"cursor\",\"display_name\":\"Cursor\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"github_copilot\",\"display_name\":\"GitHub Copilot\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"gemini_cli\",\"display_name\":\"Gemini CLI\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"opencode\",\"display_name\":\"OpenCode\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"openclaw\",\"display_name\":\"OpenClaw\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"hermes\",\"display_name\":\"Hermes Agent\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"openhands\",\"display_name\":\"OpenHands\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"cline\",\"display_name\":\"Cline\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"goose\",\"display_name\":\"Goose\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"windsurf\",\"display_name\":\"Windsurf\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"continue\",\"display_name\":\"Continue\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"grok\",\"display_name\":\"Grok\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"antigravity\",\"display_name\":\"Antigravity\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"qwen_code\",\"display_name\":\"Qwen Code\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"crush\",\"display_name\":\"Crush\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"kilo_code\",\"display_name\":\"Kilo Code\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"roo_code\",\"display_name\":\"Roo Code\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"deepagents\",\"display_name\":\"Deep Agents\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"amp\",\"display_name\":\"Amp\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"kiro\",\"display_name\":\"Kiro CLI\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"omp_agent\",\"display_name\":\"OMP Agent\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"droid\",\"display_name\":\"Droid\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"trae\",\"display_name\":\"TRAE IDE\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"firebender\",\"display_name\":\"Firebender\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"kimi\",\"display_name\":\"Kimi Code CLI\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"replit\",\"display_name\":\"Replit\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"warp\",\"display_name\":\"Warp\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"augment\",\"display_name\":\"Augment\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"bob\",\"display_name\":\"IBM Bob\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"codebuddy\",\"display_name\":\"CodeBuddy\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"command_code\",\"display_name\":\"Command Code\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"cortex\",\"display_name\":\"Cortex Code\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"iflow\",\"display_name\":\"iFlow CLI\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"junie\",\"display_name\":\"Junie\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"kode\",\"display_name\":\"Kode\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"mcpjam\",\"display_name\":\"MCPJam\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"mistral_vibe\",\"display_name\":\"Mistral Vibe\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"mux\",\"display_name\":\"Mux\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"neovate\",\"display_name\":\"Neovate\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"pi\",\"display_name\":\"Pi\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"pochi\",\"display_name\":\"Pochi\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"qoder\",\"display_name\":\"Qoder\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"trae_cn\",\"display_name\":\"TRAE CN\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"zencoder\",\"display_name\":\"Zencoder\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"zcode\",\"display_name\":\"ZCode\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"adal\",\"display_name\":\"AdaL\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"qclaw\",\"display_name\":\"QClaw\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"easyclaw\",\"display_name\":\"EasyClaw\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"autoclaw\",\"display_name\":\"AutoClaw\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"workbuddy\",\"display_name\":\"WorkBuddy\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"deepseek_harness\",\"display_name\":\"DeepSeek Harness\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"gitlab_duo\",\"display_name\":\"GitLab Duo\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"mermaid-native-reader-fixture\",\"display_name\":\"Owned Mermaid native reader fixture\",\"installed\":true,\"globally_enabled\":true,\"deployed\":true,\"target_path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/claude-native-work/.claude/skills/mermaid-design-review\"}]}\n",
+    "stderr": ""
+  },
+  {
+    "label": "complete-original-Manager-read",
+    "argv": [
+      "/opt/homebrew/bin/gtimeout",
+      "-k",
+      "2s",
+      "15s",
+      "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "--json",
+      "--skills-root",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+      "skills",
+      "show",
+      "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de"
+    ],
+    "exit": 0,
+    "stdout": "{\"id\":\"5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"name\":\"mermaid-design-review\",\"description\":\"Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\",\"path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review\",\"enabled\":true,\"tags\":[],\"source_type\":\"local\",\"source_ref\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/fixture-input/mermaid-design-review\",\"preset_ids\":[],\"presets\":[],\"deployed_to\":[\"mermaid-native-reader-fixture\"],\"skill_file\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review/SKILL.md\",\"files\":[\"SKILL.md\"],\"markdown\":\"---\\nname: mermaid-design-review\\ndescription: Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\\n---\\n\\n# Mermaid Design Review\\n\\nKeep the editable `.mmd` as the semantic source and inspect the actual render before approval. Archify or a hand-authored visual can be a separate presentation artifact, never an assumed Mermaid-equivalent replacement.\\n\\n## Source and intent\\n\\n- Identify the reader, intended claim, diagram type, and display context. For a diagram of existing software, inspect the relevant code or authoritative specification; mark proposed architecture as proposed.\\n- Before drawing, list the essential nodes, directed relationships, condition labels, ordering, and boundaries. For an existing `.mmd`, preserve its topology and labels unless the user explicitly requests a semantic revision. Record each meaningful relationship as an explicit `(from, to, label)` tuple or ordered message; count and recheck the source facts before reporting, rather than relying on a remembered summary.\\n- For sequence diagrams, before inspecting the PNG, enumerate every source message with its line number and ordinal, including dashed returns; derive the source message count from that ledger, not from visible image elements. Compare each listed arrow and label to the image and cite the source line for any clipped or missing message.\\n- Choose the smallest Mermaid grammar that represents the intended meaning. Prefer clear, accurate labels over visual ornament or arbitrary brand styling.\\n\\n## Render, judge, revise\\n\\n1. Save the `.mmd` and render it with an already installed `mmdc` to SVG and a reviewable PNG. Do not run `npx`, install a renderer, or send private source to a remote renderer as a fallback. If Puppeteer cannot find its bundled browser, verify one existing browser executable and use a temporary `-p` config; do not change global browser configuration. A subsequent sandbox or OS permission denial is a different failure: stop browser retries under that execution boundary, do not weaken the sandbox, and report the unrendered state.\\n2. Open the first rendered PNG with an image-capable viewer **before** changing layout, spacing, font size, theme, or CSS again. Pixel dimensions, SVG text, and CLI exit codes are not perceptual inspection. Check every arrow direction and relationship label against the semantic list; for sequences check message order, and for states check transitions and terminal conditions. If image inspection is unavailable, stop visual refinement and report that limit.\\n3. At the intended display size, judge legibility, hierarchy, edge crossings, label collisions, clipping, contrast, and wasted space. Name the observed defect, then make one focused `.mmd` change, rerender, and inspect again; each edit creates a new candidate. Never remove a meaningful edge or condition merely to improve layout, or force SVG width/height to disguise an unsuitable aspect ratio. If two consecutive inspected revisions do not improve the defect, report that limit and offer a separately labeled presentation view.\\n\\n## Delivery\\n\\nReturn the `.mmd` plus the inspected SVG/PNG, renderer version and command, a semantic-fidelity verdict, a separate visual verdict, and unresolved limits. The final source bytes must match the last rendered-and-inspected candidate; after any later edit, rerender and inspect before delivery. `\u4fe1` means no invented or lost relationship; `\u8fbe` means the rendered path is unambiguous and readable; `\u96c5` means restrained visual hierarchy after the first two pass. Do not claim visual approval if no image-capable review occurred.\\n\"}\n",
+    "stderr": ""
+  }
+]

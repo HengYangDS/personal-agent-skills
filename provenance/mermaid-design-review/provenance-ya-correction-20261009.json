@@ -1,0 +1,1362 @@
+{
+  "record_type": "locally-authored-Mermaid-provenance-and-faithful-aesthetic-correction",
+  "at_utc": "2026-10-09T10:10:38.544190+00:00",
+  "owner": "personal-agent-skills source/provenance task; original Skills Manager 1.40.3 sole deployment owner",
+  "manager_ID": "df8581e4-289e-4857-8398-9f4ec32a15ab",
+  "physical_library": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+  "initial_local_creation": {
+    "record_type": "exact-same-chat-original-local-Skill-creation-and-install",
+    "source_chat": "019f746f-26be-7f11-965a-4f75e4a8e257",
+    "source_read_scope": "Four exact creation/installation operation records only; unrelated session data was not copied.",
+    "records": [
+      {
+        "record_position": 9737,
+        "at_utc": "2026-09-25T15:15:01.050Z",
+        "type": "custom_tool_call",
+        "call_id": "call_kK6l1j7aXuZtMjULmCl6kCUu",
+        "payload": "const r=await tools.exec_command({cmd:\"set -euo pipefail\\nroot=/tmp/mermaid-design-review-poc-20260925/mermaid-design-review\\ntest ! -e \\\"$root\\\"\\ntest ! -e /Users/yheng/.codex/skills/mermaid-design-review\\nmkdir -p \\\"$root\\\"\\ncat > \\\"$root/SKILL.md\\\" <<'EOF'\\n---\\nname: mermaid-design-review\\ndescription: Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\\n---\\n\\n# Mermaid Design Review\\n\\nKeep the editable `.mmd` as the semantic source and inspect the actual render before approval. Archify or a hand-authored visual can be a separate presentation artifact, never an assumed Mermaid-equivalent replacement.\\n\\n## Source and intent\\n\\n- Identify the reader, intended claim, diagram type, and display context. For a diagram of existing software, inspect the relevant code or authoritative specification; mark proposed architecture as proposed.\\n- Before drawing, list the essential nodes, directed relationships, condition labels, ordering, and boundaries. For an existing `.mmd`, preserve its topology and labels unless the user explicitly requests a semantic revision.\\n- Choose the smallest Mermaid grammar that represents the intended meaning. Prefer clear, accurate labels over visual ornament or arbitrary brand styling.\\n\\n## Render, judge, revise\\n\\n1. Save the `.mmd` and render it with an already installed `mmdc` to SVG and a reviewable PNG. Do not run `npx`, install a renderer, or send private source to a remote renderer as a fallback. If Puppeteer cannot find its browser, verify an existing browser executable and use a temporary `-p` config; do not change global browser configuration.\\n2. Open the rendered image with an image-capable viewer. Check every arrow direction and relationship label against the semantic list; for sequences check message order, and for states check transitions and terminal conditions. A successful CLI exit is only a syntax/render check.\\n3. At the intended display size, judge legibility, hierarchy, edge crossings, label collisions, clipping, contrast, and wasted space. Fix the `.mmd`, rerender, and inspect again. Never remove a meaningful edge or condition merely to improve layout. If the chosen Mermaid layout cannot satisfy both fidelity and readability, report that limit and offer a separately labeled presentation view.\\n\\n## Delivery\\n\\nReturn the `.mmd` plus the inspected SVG/PNG, renderer version and command, a semantic-fidelity verdict, a separate visual verdict, and unresolved limits. `信` means no invented or lost relationship; `达` means the rendered path is unambiguous and readable; `雅` means restrained visual hierarchy after the first two pass. Do not claim visual approval if no image-capable review occurred.\\nEOF\\nuvx --offline --from skills-ref==0.1.1 agentskills validate \\\"$root\\\"\\nwc -l -w \\\"$root/SKILL.md\\\"\\nshasum -a 256 \\\"$root/SKILL.md\\\"\\nrg -n 'npx|remote|semantic|visual|mmdc|Archify' \\\"$root/SKILL.md\\\"\",workdir:\"/Users/yheng\",yield_time_ms:30000,max_output_tokens:2000}); text(r);\n"
+      },
+      {
+        "record_position": 9740,
+        "at_utc": "2026-09-25T15:15:01.296Z",
+        "type": "custom_tool_call_output",
+        "call_id": "call_kK6l1j7aXuZtMjULmCl6kCUu",
+        "payload": [
+          {
+            "type": "input_text",
+            "text": "Script completed\nWall time 0.2 seconds\nOutput:\n"
+          },
+          {
+            "type": "input_text",
+            "text": "{\"chunk_id\":\"6b3b92\",\"wall_time_seconds\":0.064819709,\"exit_code\":0,\"original_token_count\":519,\"output\":\"Valid skill: /tmp/mermaid-design-review-poc-20260925/mermaid-design-review\\n      24     364 /tmp/mermaid-design-review-poc-20260925/mermaid-design-review/SKILL.md\\nce46004120b763e35075a851016fdd5dae04681c09d9656aff15882d46d09759  /tmp/mermaid-design-review-poc-20260925/mermaid-design-review/SKILL.md\\n3:description: Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\\n8:Keep the editable `.mmd` as the semantic source and inspect the actual render before approval. Archify or a hand-authored visual can be a separate presentation artifact, never an assumed Mermaid-equivalent replacement.\\n13:- Before drawing, list the essential nodes, directed relationships, condition labels, ordering, and boundaries. For an existing `.mmd`, preserve its topology and labels unless the user explicitly requests a semantic revision.\\n14:- Choose the smallest Mermaid grammar that represents the intended meaning. Prefer clear, accurate labels over visual ornament or arbitrary brand styling.\\n18:1. Save the `.mmd` and render it with an already installed `mmdc` to SVG and a reviewable PNG. Do not run `npx`, install a renderer, or send private source to a remote renderer as a fallback. If Puppeteer cannot find its browser, verify an existing browser executable and use a temporary `-p` config; do not change global browser configuration.\\n19:2. Open the rendered image with an image-capable viewer. Check every arrow direction and relationship label against the semantic list; for sequences check message order, and for states check transitions and terminal conditions. A successful CLI exit is only a syntax/render check.\\n24:Return the `.mmd` plus the inspected SVG/PNG, renderer version and command, a semantic-fidelity verdict, a separate visual verdict, and unresolved limits. `信` means no invented or lost relationship; `达` means the rendered path is unambiguous and readable; `雅` means restrained visual hierarchy after the first two pass. Do not claim visual approval if no image-capable review occurred.\\n\"}"
+          }
+        ]
+      },
+      {
+        "record_position": 9764,
+        "at_utc": "2026-09-25T15:15:51.682Z",
+        "type": "custom_tool_call",
+        "call_id": "call_WcKR8389Gpv7uYENqLIwFIB4",
+        "payload": "const r=await tools.exec_command({cmd:\"python3 - <<'PY'\\nfrom pathlib import Path\\nfrom hashlib import sha256\\nimport os\\nimport shutil\\n\\nsource = Path('/tmp/mermaid-design-review-poc-20260925/mermaid-design-review/SKILL.md')\\nparent = Path('/Users/yheng/.codex/skills')\\ntarget = parent / 'mermaid-design-review'\\nstage = parent / '.mermaid-design-review.stage-20260925'\\nexpected = 'ce46004120b763e35075a851016fdd5dae04681c09d9656aff15882d46d09759'\\nassert sha256(source.read_bytes()).hexdigest() == expected\\nassert not target.exists() and not target.is_symlink()\\nassert not stage.exists() and not stage.is_symlink()\\nassert [p.name for p in source.parent.iterdir()] == ['SKILL.md']\\nassert not Path('/Users/yheng/.agents/skills/mermaid-design-review').exists()\\nassert not Path('/Users/yheng/.claude/skills/mermaid-design-review').exists()\\ntry:\\n    stage.mkdir(mode=0o755)\\n    shutil.copy2(source, stage / 'SKILL.md')\\n    assert sha256((stage / 'SKILL.md').read_bytes()).hexdigest() == expected\\n    assert not target.exists() and not target.is_symlink()\\n    os.rename(stage, target)\\nexcept BaseException:\\n    if stage.exists():\\n        shutil.rmtree(stage)\\n    raise\\nassert [p.name for p in target.iterdir()] == ['SKILL.md']\\nassert sha256((target / 'SKILL.md').read_bytes()).hexdigest() == expected\\nprint('target', target)\\nprint('entry_sha256', expected)\\nprint('shared_absent', not Path('/Users/yheng/.agents/skills/mermaid-design-review').exists())\\nprint('claude_absent', not Path('/Users/yheng/.claude/skills/mermaid-design-review').exists())\\nPY\\nuvx --offline --from skills-ref==0.1.1 agentskills validate /Users/yheng/.codex/skills/mermaid-design-review\\nshasum -a 256 /Users/yheng/.codex/skills/mermaid-design-review/SKILL.md\\nfind /Users/yheng/.codex/skills/mermaid-design-review -maxdepth 2 -print\",workdir:\"/Users/yheng\",yield_time_ms:30000,max_output_tokens:500}); text(r);\n"
+      },
+      {
+        "record_position": 9767,
+        "at_utc": "2026-09-25T15:15:51.906Z",
+        "type": "custom_tool_call_output",
+        "call_id": "call_WcKR8389Gpv7uYENqLIwFIB4",
+        "payload": [
+          {
+            "type": "input_text",
+            "text": "Script completed\nWall time 0.2 seconds\nOutput:\n"
+          },
+          {
+            "type": "input_text",
+            "text": "{\"chunk_id\":\"c191a9\",\"wall_time_seconds\":0.043944625,\"exit_code\":0,\"original_token_count\":117,\"output\":\"target /Users/yheng/.codex/skills/mermaid-design-review\\nentry_sha256 ce46004120b763e35075a851016fdd5dae04681c09d9656aff15882d46d09759\\nshared_absent True\\nclaude_absent True\\nValid skill: /Users/yheng/.codex/skills/mermaid-design-review\\nce46004120b763e35075a851016fdd5dae04681c09d9656aff15882d46d09759  /Users/yheng/.codex/skills/mermaid-design-review/SKILL.md\\n/Users/yheng/.codex/skills/mermaid-design-review\\n/Users/yheng/.codex/skills/mermaid-design-review/SKILL.md\\n\"}"
+          }
+        ]
+      }
+    ]
+  },
+  "source_changes": {
+    "complete_preimage_sha256": "72a0e70122f25d90955335d5216d9cc6b88c08ff0ad3124dbd832aa697a92a7d",
+    "complete_candidate_sha256": "e123c541c258ad07fab5fb748be9a2e66c311324fcf64666b96728e14e2c4a8c",
+    "source_files": [
+      "SKILL.md"
+    ],
+    "added_source_files": [],
+    "removed_source_files": [],
+    "frontmatter_andtrigger_unchanged": true,
+    "all_other_procedures_unchanged": true,
+    "complete_initial_original": "provenance/mermaid-design-review/initial-local-20260925/SKILL.md",
+    "intellectual_novelty_claimed": false,
+    "vendor_original_claimed": false
+  },
+  "fixture_native_acceptance": {
+    "record_type": "Mermaid-original-Manager-Claude-same-reader-source-lifecycle",
+    "sdk_version": "0.3.285",
+    "original_CLI": "/opt/homebrew/bin/claude",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "actual_HOME": "/Users/yheng",
+    "isolated_native_config": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/claude-native-config",
+    "model_requests": 0,
+    "user_session_mutated": false,
+    "credential_reads": false,
+    "operations": [
+      {
+        "label": "baseline-Manager",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "show",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de"
+        ],
+        "exit": 0,
+        "stdout": "{\"id\":\"5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"name\":\"mermaid-design-review\",\"description\":\"Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\",\"path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review\",\"enabled\":true,\"tags\":[],\"source_type\":\"local\",\"source_ref\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/fixture-input/mermaid-design-review\",\"preset_ids\":[],\"presets\":[],\"deployed_to\":[\"mermaid-native-reader-fixture\"],\"skill_file\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review/SKILL.md\",\"files\":[\"SKILL.md\"],\"markdown\":\"---\\nname: mermaid-design-review\\ndescription: Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\\n---\\n\\n# Mermaid Design Review\\n\\nKeep the editable `.mmd` as the semantic source and inspect the actual render before approval. Archify or a hand-authored visual can be a separate presentation artifact, never an assumed Mermaid-equivalent replacement.\\n\\n## Source and intent\\n\\n- Identify the reader, intended claim, diagram type, and display context. For a diagram of existing software, inspect the relevant code or authoritative specification; mark proposed architecture as proposed.\\n- Before drawing, list the essential nodes, directed relationships, condition labels, ordering, and boundaries. For an existing `.mmd`, preserve its topology and labels unless the user explicitly requests a semantic revision. Record each meaningful relationship as an explicit `(from, to, label)` tuple or ordered message; count and recheck the source facts before reporting, rather than relying on a remembered summary.\\n- For sequence diagrams, before inspecting the PNG, enumerate every source message with its line number and ordinal, including dashed returns; derive the source message count from that ledger, not from visible image elements. Compare each listed arrow and label to the image and cite the source line for any clipped or missing message.\\n- Choose the smallest Mermaid grammar that represents the intended meaning. Prefer clear, accurate labels over visual ornament or arbitrary brand styling.\\n\\n## Render, judge, revise\\n\\n1. Save the `.mmd` and render it with an already installed `mmdc` to SVG and a reviewable PNG. Do not run `npx`, install a renderer, or send private source to a remote renderer as a fallback. If Puppeteer cannot find its bundled browser, verify one existing browser executable and use a temporary `-p` config; do not change global browser configuration. A subsequent sandbox or OS permission denial is a different failure: stop browser retries under that execution boundary, do not weaken the sandbox, and report the unrendered state.\\n2. Open the first rendered PNG with an image-capable viewer **before** changing layout, spacing, font size, theme, or CSS again. Pixel dimensions, SVG text, and CLI exit codes are not perceptual inspection. Check every arrow direction and relationship label against the semantic list; for sequences check message order, and for states check transitions and terminal conditions. If image inspection is unavailable, stop visual refinement and report that limit.\\n3. At the intended display size, judge legibility, hierarchy, edge crossings, label collisions, clipping, contrast, and wasted space. Name the observed defect, then make one focused `.mmd` change, rerender, and inspect again; each edit creates a new candidate. Never remove a meaningful edge or condition merely to improve layout, or force SVG width/height to disguise an unsuitable aspect ratio. If two consecutive inspected revisions do not improve the defect, report that limit and offer a separately labeled presentation view.\\n\\n## Delivery\\n\\nReturn the `.mmd` plus the inspected SVG/PNG, renderer version and command, a semantic-fidelity verdict, a separate visual verdict, and unresolved limits. The final source bytes must match the last rendered-and-inspected candidate; after any later edit, rerender and inspect before delivery. `信` means no invented or lost relationship; `达` means the rendered path is unambiguous and readable; `雅` means restrained visual hierarchy after the first two pass. Do not claim visual approval if no image-capable review occurred.\\n\"}\n",
+        "stderr": ""
+      },
+      {
+        "label": "candidate-update",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "update",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de"
+        ],
+        "exit": 0,
+        "stdout": "[{\"skill_id\":\"5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"name\":\"mermaid-design-review\",\"source_type\":\"local\",\"refreshed\":true,\"error\":null}]\n",
+        "stderr": ""
+      },
+      {
+        "label": "changed-candidate-Manager",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "show",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de"
+        ],
+        "exit": 0,
+        "stdout": "{\"id\":\"5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"name\":\"mermaid-design-review\",\"description\":\"Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\",\"path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review\",\"enabled\":true,\"tags\":[],\"source_type\":\"local\",\"source_ref\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/fixture-input/mermaid-design-review\",\"preset_ids\":[],\"presets\":[],\"deployed_to\":[\"mermaid-native-reader-fixture\"],\"skill_file\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review/SKILL.md\",\"files\":[\"SKILL.md\"],\"markdown\":\"---\\nname: mermaid-design-review\\ndescription: Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\\n---\\n\\n# Mermaid Design Review\\n\\nKeep the editable `.mmd` as the semantic source and inspect the actual render before approval. Archify or a hand-authored visual can be a separate presentation artifact, never an assumed Mermaid-equivalent replacement.\\n\\n## Source and intent\\n\\n- Identify the reader, intended claim, diagram type, and display context. For a diagram of existing software, inspect the relevant code or authoritative specification; mark proposed architecture as proposed.\\n- Before drawing, list the essential nodes, directed relationships, condition labels, ordering, and boundaries. For an existing `.mmd`, preserve its topology and labels unless the user explicitly requests a semantic revision. Record each meaningful relationship as an explicit `(from, to, label)` tuple or ordered message; count and recheck the source facts before reporting, rather than relying on a remembered summary.\\n- For sequence diagrams, before inspecting the PNG, enumerate every source message with its line number and ordinal, including dashed returns; derive the source message count from that ledger, not from visible image elements. Compare each listed arrow and label to the image and cite the source line for any clipped or missing message.\\n- Choose the smallest Mermaid grammar that represents the intended meaning. Prefer clear, accurate labels over visual ornament or arbitrary brand styling.\\n\\n## Render, judge, revise\\n\\n1. Save the `.mmd` and render it with an already installed `mmdc` to SVG and a reviewable PNG. Do not run `npx`, install a renderer, or send private source to a remote renderer as a fallback. If Puppeteer cannot find its bundled browser, verify one existing browser executable and use a temporary `-p` config; do not change global browser configuration. A subsequent sandbox or OS permission denial is a different failure: stop browser retries under that execution boundary, do not weaken the sandbox, and report the unrendered state.\\n2. Open the first rendered PNG with an image-capable viewer **before** changing layout, spacing, font size, theme, or CSS again. Pixel dimensions, SVG text, and CLI exit codes are not perceptual inspection. Check every arrow direction and relationship label against the semantic list; for sequences check message order, and for states check transitions and terminal conditions. If image inspection is unavailable, stop visual refinement and report that limit.\\n3. At the intended display size, judge legibility, hierarchy, edge crossings, label collisions, clipping, contrast, and wasted space. Name the observed defect, then make one focused `.mmd` change, rerender, and inspect again; each edit creates a new candidate. Never remove a meaningful edge or condition merely to improve layout, or force SVG width/height to disguise an unsuitable aspect ratio. If two consecutive inspected revisions do not improve the defect, report that limit and offer a separately labeled presentation view.\\n\\n## Delivery\\n\\nReturn the `.mmd` plus the inspected SVG/PNG, renderer version and command, a semantic-fidelity verdict, a separate visual verdict, and unresolved limits. The final source bytes must match the last rendered-and-inspected candidate; after any later edit, rerender and inspect before delivery. `信` preserves facts, relationships, qualifications, and limits; `达` communicates them clearly and fluently; `雅` requires a distinct judgment of composition, proportion, typography, rhythm, style, and fit to the reader and context. A faithful, readable diagram can still be aesthetically poor. Restraint and visual hierarchy are techniques, not the definition of `雅`. Do not claim visual approval if no image-capable review occurred.\\n\"}\n",
+        "stderr": ""
+      },
+      {
+        "label": "withdrawal-preview",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "undeploy",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de",
+          "--agent",
+          "mermaid-native-reader-fixture",
+          "--dry-run"
+        ],
+        "exit": 0,
+        "stdout": "{\"ok\":true,\"action\":\"undeploy\",\"agents\":[\"mermaid-native-reader-fixture\"],\"dry_run\":true,\"skill_count\":1,\"pair_count\":1,\"changed_pairs\":1,\"skills\":[\"mermaid-design-review\"]}\n",
+        "stderr": ""
+      },
+      {
+        "label": "withdrawal",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "undeploy",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de",
+          "--agent",
+          "mermaid-native-reader-fixture"
+        ],
+        "exit": 0,
+        "stdout": "{\"ok\":true,\"action\":\"undeploy\",\"agents\":[\"mermaid-native-reader-fixture\"],\"dry_run\":false,\"skill_count\":1,\"pair_count\":1,\"changed_pairs\":1,\"skills\":[\"mermaid-design-review\"]}\n",
+        "stderr": ""
+      },
+      {
+        "label": "restore-preview",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "deploy",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de",
+          "--agent",
+          "mermaid-native-reader-fixture",
+          "--dry-run"
+        ],
+        "exit": 0,
+        "stdout": "{\"ok\":true,\"action\":\"deploy\",\"agents\":[\"mermaid-native-reader-fixture\"],\"dry_run\":true,\"skill_count\":1,\"pair_count\":1,\"changed_pairs\":1,\"skills\":[\"mermaid-design-review\"]}\n",
+        "stderr": ""
+      },
+      {
+        "label": "restore",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "deploy",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de",
+          "--agent",
+          "mermaid-native-reader-fixture"
+        ],
+        "exit": 0,
+        "stdout": "{\"ok\":true,\"action\":\"deploy\",\"agents\":[\"mermaid-native-reader-fixture\"],\"dry_run\":false,\"skill_count\":1,\"pair_count\":1,\"changed_pairs\":1,\"skills\":[\"mermaid-design-review\"]}\n",
+        "stderr": ""
+      },
+      {
+        "label": "restored-candidate-Manager",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "show",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de"
+        ],
+        "exit": 0,
+        "stdout": "{\"id\":\"5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"name\":\"mermaid-design-review\",\"description\":\"Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\",\"path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review\",\"enabled\":true,\"tags\":[],\"source_type\":\"local\",\"source_ref\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/fixture-input/mermaid-design-review\",\"preset_ids\":[],\"presets\":[],\"deployed_to\":[\"mermaid-native-reader-fixture\"],\"skill_file\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review/SKILL.md\",\"files\":[\"SKILL.md\"],\"markdown\":\"---\\nname: mermaid-design-review\\ndescription: Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\\n---\\n\\n# Mermaid Design Review\\n\\nKeep the editable `.mmd` as the semantic source and inspect the actual render before approval. Archify or a hand-authored visual can be a separate presentation artifact, never an assumed Mermaid-equivalent replacement.\\n\\n## Source and intent\\n\\n- Identify the reader, intended claim, diagram type, and display context. For a diagram of existing software, inspect the relevant code or authoritative specification; mark proposed architecture as proposed.\\n- Before drawing, list the essential nodes, directed relationships, condition labels, ordering, and boundaries. For an existing `.mmd`, preserve its topology and labels unless the user explicitly requests a semantic revision. Record each meaningful relationship as an explicit `(from, to, label)` tuple or ordered message; count and recheck the source facts before reporting, rather than relying on a remembered summary.\\n- For sequence diagrams, before inspecting the PNG, enumerate every source message with its line number and ordinal, including dashed returns; derive the source message count from that ledger, not from visible image elements. Compare each listed arrow and label to the image and cite the source line for any clipped or missing message.\\n- Choose the smallest Mermaid grammar that represents the intended meaning. Prefer clear, accurate labels over visual ornament or arbitrary brand styling.\\n\\n## Render, judge, revise\\n\\n1. Save the `.mmd` and render it with an already installed `mmdc` to SVG and a reviewable PNG. Do not run `npx`, install a renderer, or send private source to a remote renderer as a fallback. If Puppeteer cannot find its bundled browser, verify one existing browser executable and use a temporary `-p` config; do not change global browser configuration. A subsequent sandbox or OS permission denial is a different failure: stop browser retries under that execution boundary, do not weaken the sandbox, and report the unrendered state.\\n2. Open the first rendered PNG with an image-capable viewer **before** changing layout, spacing, font size, theme, or CSS again. Pixel dimensions, SVG text, and CLI exit codes are not perceptual inspection. Check every arrow direction and relationship label against the semantic list; for sequences check message order, and for states check transitions and terminal conditions. If image inspection is unavailable, stop visual refinement and report that limit.\\n3. At the intended display size, judge legibility, hierarchy, edge crossings, label collisions, clipping, contrast, and wasted space. Name the observed defect, then make one focused `.mmd` change, rerender, and inspect again; each edit creates a new candidate. Never remove a meaningful edge or condition merely to improve layout, or force SVG width/height to disguise an unsuitable aspect ratio. If two consecutive inspected revisions do not improve the defect, report that limit and offer a separately labeled presentation view.\\n\\n## Delivery\\n\\nReturn the `.mmd` plus the inspected SVG/PNG, renderer version and command, a semantic-fidelity verdict, a separate visual verdict, and unresolved limits. The final source bytes must match the last rendered-and-inspected candidate; after any later edit, rerender and inspect before delivery. `信` preserves facts, relationships, qualifications, and limits; `达` communicates them clearly and fluently; `雅` requires a distinct judgment of composition, proportion, typography, rhythm, style, and fit to the reader and context. A faithful, readable diagram can still be aesthetically poor. Restraint and visual hierarchy are techniques, not the definition of `雅`. Do not claim visual approval if no image-capable review occurred.\\n\"}\n",
+        "stderr": ""
+      },
+      {
+        "label": "exact-source-rollback",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "update",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de"
+        ],
+        "exit": 0,
+        "stdout": "[{\"skill_id\":\"5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"name\":\"mermaid-design-review\",\"source_type\":\"local\",\"refreshed\":true,\"error\":null}]\n",
+        "stderr": ""
+      },
+      {
+        "label": "restored-baseline-Manager",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "show",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de"
+        ],
+        "exit": 0,
+        "stdout": "{\"id\":\"5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"name\":\"mermaid-design-review\",\"description\":\"Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\",\"path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review\",\"enabled\":true,\"tags\":[],\"source_type\":\"local\",\"source_ref\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/fixture-input/mermaid-design-review\",\"preset_ids\":[],\"presets\":[],\"deployed_to\":[\"mermaid-native-reader-fixture\"],\"skill_file\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review/SKILL.md\",\"files\":[\"SKILL.md\"],\"markdown\":\"---\\nname: mermaid-design-review\\ndescription: Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\\n---\\n\\n# Mermaid Design Review\\n\\nKeep the editable `.mmd` as the semantic source and inspect the actual render before approval. Archify or a hand-authored visual can be a separate presentation artifact, never an assumed Mermaid-equivalent replacement.\\n\\n## Source and intent\\n\\n- Identify the reader, intended claim, diagram type, and display context. For a diagram of existing software, inspect the relevant code or authoritative specification; mark proposed architecture as proposed.\\n- Before drawing, list the essential nodes, directed relationships, condition labels, ordering, and boundaries. For an existing `.mmd`, preserve its topology and labels unless the user explicitly requests a semantic revision. Record each meaningful relationship as an explicit `(from, to, label)` tuple or ordered message; count and recheck the source facts before reporting, rather than relying on a remembered summary.\\n- For sequence diagrams, before inspecting the PNG, enumerate every source message with its line number and ordinal, including dashed returns; derive the source message count from that ledger, not from visible image elements. Compare each listed arrow and label to the image and cite the source line for any clipped or missing message.\\n- Choose the smallest Mermaid grammar that represents the intended meaning. Prefer clear, accurate labels over visual ornament or arbitrary brand styling.\\n\\n## Render, judge, revise\\n\\n1. Save the `.mmd` and render it with an already installed `mmdc` to SVG and a reviewable PNG. Do not run `npx`, install a renderer, or send private source to a remote renderer as a fallback. If Puppeteer cannot find its bundled browser, verify one existing browser executable and use a temporary `-p` config; do not change global browser configuration. A subsequent sandbox or OS permission denial is a different failure: stop browser retries under that execution boundary, do not weaken the sandbox, and report the unrendered state.\\n2. Open the first rendered PNG with an image-capable viewer **before** changing layout, spacing, font size, theme, or CSS again. Pixel dimensions, SVG text, and CLI exit codes are not perceptual inspection. Check every arrow direction and relationship label against the semantic list; for sequences check message order, and for states check transitions and terminal conditions. If image inspection is unavailable, stop visual refinement and report that limit.\\n3. At the intended display size, judge legibility, hierarchy, edge crossings, label collisions, clipping, contrast, and wasted space. Name the observed defect, then make one focused `.mmd` change, rerender, and inspect again; each edit creates a new candidate. Never remove a meaningful edge or condition merely to improve layout, or force SVG width/height to disguise an unsuitable aspect ratio. If two consecutive inspected revisions do not improve the defect, report that limit and offer a separately labeled presentation view.\\n\\n## Delivery\\n\\nReturn the `.mmd` plus the inspected SVG/PNG, renderer version and command, a semantic-fidelity verdict, a separate visual verdict, and unresolved limits. The final source bytes must match the last rendered-and-inspected candidate; after any later edit, rerender and inspect before delivery. `信` means no invented or lost relationship; `达` means the rendered path is unambiguous and readable; `雅` means restrained visual hierarchy after the first two pass. Do not claim visual approval if no image-capable review occurred.\\n\"}\n",
+        "stderr": ""
+      },
+      {
+        "label": "readmitted-candidate",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "update",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de"
+        ],
+        "exit": 0,
+        "stdout": "[{\"skill_id\":\"5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"name\":\"mermaid-design-review\",\"source_type\":\"local\",\"refreshed\":true,\"error\":null}]\n",
+        "stderr": ""
+      },
+      {
+        "label": "final-candidate-Manager",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "show",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de"
+        ],
+        "exit": 0,
+        "stdout": "{\"id\":\"5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"name\":\"mermaid-design-review\",\"description\":\"Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\",\"path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review\",\"enabled\":true,\"tags\":[],\"source_type\":\"local\",\"source_ref\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/fixture-input/mermaid-design-review\",\"preset_ids\":[],\"presets\":[],\"deployed_to\":[\"mermaid-native-reader-fixture\"],\"skill_file\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review/SKILL.md\",\"files\":[\"SKILL.md\"],\"markdown\":\"---\\nname: mermaid-design-review\\ndescription: Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\\n---\\n\\n# Mermaid Design Review\\n\\nKeep the editable `.mmd` as the semantic source and inspect the actual render before approval. Archify or a hand-authored visual can be a separate presentation artifact, never an assumed Mermaid-equivalent replacement.\\n\\n## Source and intent\\n\\n- Identify the reader, intended claim, diagram type, and display context. For a diagram of existing software, inspect the relevant code or authoritative specification; mark proposed architecture as proposed.\\n- Before drawing, list the essential nodes, directed relationships, condition labels, ordering, and boundaries. For an existing `.mmd`, preserve its topology and labels unless the user explicitly requests a semantic revision. Record each meaningful relationship as an explicit `(from, to, label)` tuple or ordered message; count and recheck the source facts before reporting, rather than relying on a remembered summary.\\n- For sequence diagrams, before inspecting the PNG, enumerate every source message with its line number and ordinal, including dashed returns; derive the source message count from that ledger, not from visible image elements. Compare each listed arrow and label to the image and cite the source line for any clipped or missing message.\\n- Choose the smallest Mermaid grammar that represents the intended meaning. Prefer clear, accurate labels over visual ornament or arbitrary brand styling.\\n\\n## Render, judge, revise\\n\\n1. Save the `.mmd` and render it with an already installed `mmdc` to SVG and a reviewable PNG. Do not run `npx`, install a renderer, or send private source to a remote renderer as a fallback. If Puppeteer cannot find its bundled browser, verify one existing browser executable and use a temporary `-p` config; do not change global browser configuration. A subsequent sandbox or OS permission denial is a different failure: stop browser retries under that execution boundary, do not weaken the sandbox, and report the unrendered state.\\n2. Open the first rendered PNG with an image-capable viewer **before** changing layout, spacing, font size, theme, or CSS again. Pixel dimensions, SVG text, and CLI exit codes are not perceptual inspection. Check every arrow direction and relationship label against the semantic list; for sequences check message order, and for states check transitions and terminal conditions. If image inspection is unavailable, stop visual refinement and report that limit.\\n3. At the intended display size, judge legibility, hierarchy, edge crossings, label collisions, clipping, contrast, and wasted space. Name the observed defect, then make one focused `.mmd` change, rerender, and inspect again; each edit creates a new candidate. Never remove a meaningful edge or condition merely to improve layout, or force SVG width/height to disguise an unsuitable aspect ratio. If two consecutive inspected revisions do not improve the defect, report that limit and offer a separately labeled presentation view.\\n\\n## Delivery\\n\\nReturn the `.mmd` plus the inspected SVG/PNG, renderer version and command, a semantic-fidelity verdict, a separate visual verdict, and unresolved limits. The final source bytes must match the last rendered-and-inspected candidate; after any later edit, rerender and inspect before delivery. `信` preserves facts, relationships, qualifications, and limits; `达` communicates them clearly and fluently; `雅` requires a distinct judgment of composition, proportion, typography, rhythm, style, and fit to the reader and context. A faithful, readable diagram can still be aesthetically poor. Restraint and visual hierarchy are techniques, not the definition of `雅`. Do not claim visual approval if no image-capable review occurred.\\n\"}\n",
+        "stderr": ""
+      },
+      {
+        "label": "same-ID-choice",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "status",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de"
+        ],
+        "exit": 0,
+        "stdout": "{\"id\":\"5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"name\":\"mermaid-design-review\",\"description\":\"Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter.\",\"path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/mermaid-design-review\",\"enabled\":true,\"tags\":[],\"source_type\":\"local\",\"source_ref\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/fixture-input/mermaid-design-review\",\"preset_ids\":[],\"presets\":[],\"deployed_to\":[\"mermaid-native-reader-fixture\"],\"agents\":[{\"key\":\"claude_code\",\"display_name\":\"Claude Code\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"codex\",\"display_name\":\"Codex\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"cursor\",\"display_name\":\"Cursor\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"github_copilot\",\"display_name\":\"GitHub Copilot\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"gemini_cli\",\"display_name\":\"Gemini CLI\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"opencode\",\"display_name\":\"OpenCode\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"openclaw\",\"display_name\":\"OpenClaw\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"hermes\",\"display_name\":\"Hermes Agent\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"openhands\",\"display_name\":\"OpenHands\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"cline\",\"display_name\":\"Cline\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"goose\",\"display_name\":\"Goose\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"windsurf\",\"display_name\":\"Windsurf\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"continue\",\"display_name\":\"Continue\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"grok\",\"display_name\":\"Grok\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"antigravity\",\"display_name\":\"Antigravity\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"qwen_code\",\"display_name\":\"Qwen Code\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"crush\",\"display_name\":\"Crush\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"kilo_code\",\"display_name\":\"Kilo Code\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"roo_code\",\"display_name\":\"Roo Code\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"deepagents\",\"display_name\":\"Deep Agents\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"amp\",\"display_name\":\"Amp\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"kiro\",\"display_name\":\"Kiro CLI\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"omp_agent\",\"display_name\":\"OMP Agent\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"droid\",\"display_name\":\"Droid\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"trae\",\"display_name\":\"TRAE IDE\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"firebender\",\"display_name\":\"Firebender\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"kimi\",\"display_name\":\"Kimi Code CLI\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"replit\",\"display_name\":\"Replit\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"warp\",\"display_name\":\"Warp\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"augment\",\"display_name\":\"Augment\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"bob\",\"display_name\":\"IBM Bob\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"codebuddy\",\"display_name\":\"CodeBuddy\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"command_code\",\"display_name\":\"Command Code\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"cortex\",\"display_name\":\"Cortex Code\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"iflow\",\"display_name\":\"iFlow CLI\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"junie\",\"display_name\":\"Junie\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"kode\",\"display_name\":\"Kode\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"mcpjam\",\"display_name\":\"MCPJam\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"mistral_vibe\",\"display_name\":\"Mistral Vibe\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"mux\",\"display_name\":\"Mux\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"neovate\",\"display_name\":\"Neovate\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"pi\",\"display_name\":\"Pi\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"pochi\",\"display_name\":\"Pochi\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"qoder\",\"display_name\":\"Qoder\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"trae_cn\",\"display_name\":\"TRAE CN\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"zencoder\",\"display_name\":\"Zencoder\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"zcode\",\"display_name\":\"ZCode\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"adal\",\"display_name\":\"AdaL\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"qclaw\",\"display_name\":\"QClaw\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"easyclaw\",\"display_name\":\"EasyClaw\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"autoclaw\",\"display_name\":\"AutoClaw\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"workbuddy\",\"display_name\":\"WorkBuddy\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"deepseek_harness\",\"display_name\":\"DeepSeek Harness\",\"installed\":false,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"gitlab_duo\",\"display_name\":\"GitLab Duo\",\"installed\":true,\"globally_enabled\":true,\"deployed\":false,\"target_path\":null},{\"key\":\"mermaid-native-reader-fixture\",\"display_name\":\"Owned Mermaid native reader fixture\",\"installed\":true,\"globally_enabled\":true,\"deployed\":true,\"target_path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/claude-native-work/.claude/skills/mermaid-design-review\"}]}\n",
+        "stderr": ""
+      }
+    ],
+    "reads": [
+      {
+        "label": "baseline",
+        "response": {
+          "contents": "LS0tCm5hbWU6IG1lcm1haWQtZGVzaWduLXJldmlldwpkZXNjcmlwdGlvbjogVXNlIHdoZW4gYXV0aG9yaW5nLCBjb252ZXJ0aW5nLCBvciByZXZpZXdpbmcgYSBNZXJtYWlkIGRpYWdyYW0gd2hvc2UgcmVuZGVyZWQgc2VtYW50aWMgZmlkZWxpdHkgYW5kIHZpc3VhbCBxdWFsaXR5IG1hdHRlci4KLS0tCgojIE1lcm1haWQgRGVzaWduIFJldmlldwoKS2VlcCB0aGUgZWRpdGFibGUgYC5tbWRgIGFzIHRoZSBzZW1hbnRpYyBzb3VyY2UgYW5kIGluc3BlY3QgdGhlIGFjdHVhbCByZW5kZXIgYmVmb3JlIGFwcHJvdmFsLiBBcmNoaWZ5IG9yIGEgaGFuZC1hdXRob3JlZCB2aXN1YWwgY2FuIGJlIGEgc2VwYXJhdGUgcHJlc2VudGF0aW9uIGFydGlmYWN0LCBuZXZlciBhbiBhc3N1bWVkIE1lcm1haWQtZXF1aXZhbGVudCByZXBsYWNlbWVudC4KCiMjIFNvdXJjZSBhbmQgaW50ZW50CgotIElkZW50aWZ5IHRoZSByZWFkZXIsIGludGVuZGVkIGNsYWltLCBkaWFncmFtIHR5cGUsIGFuZCBkaXNwbGF5IGNvbnRleHQuIEZvciBhIGRpYWdyYW0gb2YgZXhpc3Rpbmcgc29mdHdhcmUsIGluc3BlY3QgdGhlIHJlbGV2YW50IGNvZGUgb3IgYXV0aG9yaXRhdGl2ZSBzcGVjaWZpY2F0aW9uOyBtYXJrIHByb3Bvc2VkIGFyY2hpdGVjdHVyZSBhcyBwcm9wb3NlZC4KLSBCZWZvcmUgZHJhd2luZywgbGlzdCB0aGUgZXNzZW50aWFsIG5vZGVzLCBkaXJlY3RlZCByZWxhdGlvbnNoaXBzLCBjb25kaXRpb24gbGFiZWxzLCBvcmRlcmluZywgYW5kIGJvdW5kYXJpZXMuIEZvciBhbiBleGlzdGluZyBgLm1tZGAsIHByZXNlcnZlIGl0cyB0b3BvbG9neSBhbmQgbGFiZWxzIHVubGVzcyB0aGUgdXNlciBleHBsaWNpdGx5IHJlcXVlc3RzIGEgc2VtYW50aWMgcmV2aXNpb24uIFJlY29yZCBlYWNoIG1lYW5pbmdmdWwgcmVsYXRpb25zaGlwIGFzIGFuIGV4cGxpY2l0IGAoZnJvbSwgdG8sIGxhYmVsKWAgdHVwbGUgb3Igb3JkZXJlZCBtZXNzYWdlOyBjb3VudCBhbmQgcmVjaGVjayB0aGUgc291cmNlIGZhY3RzIGJlZm9yZSByZXBvcnRpbmcsIHJhdGhlciB0aGFuIHJlbHlpbmcgb24gYSByZW1lbWJlcmVkIHN1bW1hcnkuCi0gRm9yIHNlcXVlbmNlIGRpYWdyYW1zLCBiZWZvcmUgaW5zcGVjdGluZyB0aGUgUE5HLCBlbnVtZXJhdGUgZXZlcnkgc291cmNlIG1lc3NhZ2Ugd2l0aCBpdHMgbGluZSBudW1iZXIgYW5kIG9yZGluYWwsIGluY2x1ZGluZyBkYXNoZWQgcmV0dXJuczsgZGVyaXZlIHRoZSBzb3VyY2UgbWVzc2FnZSBjb3VudCBmcm9tIHRoYXQgbGVkZ2VyLCBub3QgZnJvbSB2aXNpYmxlIGltYWdlIGVsZW1lbnRzLiBDb21wYXJlIGVhY2ggbGlzdGVkIGFycm93IGFuZCBsYWJlbCB0byB0aGUgaW1hZ2UgYW5kIGNpdGUgdGhlIHNvdXJjZSBsaW5lIGZvciBhbnkgY2xpcHBlZCBvciBtaXNzaW5nIG1lc3NhZ2UuCi0gQ2hvb3NlIHRoZSBzbWFsbGVzdCBNZXJtYWlkIGdyYW1tYXIgdGhhdCByZXByZXNlbnRzIHRoZSBpbnRlbmRlZCBtZWFuaW5nLiBQcmVmZXIgY2xlYXIsIGFjY3VyYXRlIGxhYmVscyBvdmVyIHZpc3VhbCBvcm5hbWVudCBvciBhcmJpdHJhcnkgYnJhbmQgc3R5bGluZy4KCiMjIFJlbmRlciwganVkZ2UsIHJldmlzZQoKMS4gU2F2ZSB0aGUgYC5tbWRgIGFuZCByZW5kZXIgaXQgd2l0aCBhbiBhbHJlYWR5IGluc3RhbGxlZCBgbW1kY2AgdG8gU1ZHIGFuZCBhIHJldmlld2FibGUgUE5HLiBEbyBub3QgcnVuIGBucHhgLCBpbnN0YWxsIGEgcmVuZGVyZXIsIG9yIHNlbmQgcHJpdmF0ZSBzb3VyY2UgdG8gYSByZW1vdGUgcmVuZGVyZXIgYXMgYSBmYWxsYmFjay4gSWYgUHVwcGV0ZWVyIGNhbm5vdCBmaW5kIGl0cyBidW5kbGVkIGJyb3dzZXIsIHZlcmlmeSBvbmUgZXhpc3RpbmcgYnJvd3NlciBleGVjdXRhYmxlIGFuZCB1c2UgYSB0ZW1wb3JhcnkgYC1wYCBjb25maWc7IGRvIG5vdCBjaGFuZ2UgZ2xvYmFsIGJyb3dzZXIgY29uZmlndXJhdGlvbi4gQSBzdWJzZXF1ZW50IHNhbmRib3ggb3IgT1MgcGVybWlzc2lvbiBkZW5pYWwgaXMgYSBkaWZmZXJlbnQgZmFpbHVyZTogc3RvcCBicm93c2VyIHJldHJpZXMgdW5kZXIgdGhhdCBleGVjdXRpb24gYm91bmRhcnksIGRvIG5vdCB3ZWFrZW4gdGhlIHNhbmRib3gsIGFuZCByZXBvcnQgdGhlIHVucmVuZGVyZWQgc3RhdGUuCjIuIE9wZW4gdGhlIGZpcnN0IHJlbmRlcmVkIFBORyB3aXRoIGFuIGltYWdlLWNhcGFibGUgdmlld2VyICoqYmVmb3JlKiogY2hhbmdpbmcgbGF5b3V0LCBzcGFjaW5nLCBmb250IHNpemUsIHRoZW1lLCBvciBDU1MgYWdhaW4uIFBpeGVsIGRpbWVuc2lvbnMsIFNWRyB0ZXh0LCBhbmQgQ0xJIGV4aXQgY29kZXMgYXJlIG5vdCBwZXJjZXB0dWFsIGluc3BlY3Rpb24uIENoZWNrIGV2ZXJ5IGFycm93IGRpcmVjdGlvbiBhbmQgcmVsYXRpb25zaGlwIGxhYmVsIGFnYWluc3QgdGhlIHNlbWFudGljIGxpc3Q7IGZvciBzZXF1ZW5jZXMgY2hlY2sgbWVzc2FnZSBvcmRlciwgYW5kIGZvciBzdGF0ZXMgY2hlY2sgdHJhbnNpdGlvbnMgYW5kIHRlcm1pbmFsIGNvbmRpdGlvbnMuIElmIGltYWdlIGluc3BlY3Rpb24gaXMgdW5hdmFpbGFibGUsIHN0b3AgdmlzdWFsIHJlZmluZW1lbnQgYW5kIHJlcG9ydCB0aGF0IGxpbWl0LgozLiBBdCB0aGUgaW50ZW5kZWQgZGlzcGxheSBzaXplLCBqdWRnZSBsZWdpYmlsaXR5LCBoaWVyYXJjaHksIGVkZ2UgY3Jvc3NpbmdzLCBsYWJlbCBjb2xsaXNpb25zLCBjbGlwcGluZywgY29udHJhc3QsIGFuZCB3YXN0ZWQgc3BhY2UuIE5hbWUgdGhlIG9ic2VydmVkIGRlZmVjdCwgdGhlbiBtYWtlIG9uZSBmb2N1c2VkIGAubW1kYCBjaGFuZ2UsIHJlcmVuZGVyLCBhbmQgaW5zcGVjdCBhZ2FpbjsgZWFjaCBlZGl0IGNyZWF0ZXMgYSBuZXcgY2FuZGlkYXRlLiBOZXZlciByZW1vdmUgYSBtZWFuaW5nZnVsIGVkZ2Ugb3IgY29uZGl0aW9uIG1lcmVseSB0byBpbXByb3ZlIGxheW91dCwgb3IgZm9yY2UgU1ZHIHdpZHRoL2hlaWdodCB0byBkaXNndWlzZSBhbiB1bnN1aXRhYmxlIGFzcGVjdCByYXRpby4gSWYgdHdvIGNvbnNlY3V0aXZlIGluc3BlY3RlZCByZXZpc2lvbnMgZG8gbm90IGltcHJvdmUgdGhlIGRlZmVjdCwgcmVwb3J0IHRoYXQgbGltaXQgYW5kIG9mZmVyIGEgc2VwYXJhdGVseSBsYWJlbGVkIHByZXNlbnRhdGlvbiB2aWV3LgoKIyMgRGVsaXZlcnkKClJldHVybiB0aGUgYC5tbWRgIHBsdXMgdGhlIGluc3BlY3RlZCBTVkcvUE5HLCByZW5kZXJlciB2ZXJzaW9uIGFuZCBjb21tYW5kLCBhIHNlbWFudGljLWZpZGVsaXR5IHZlcmRpY3QsIGEgc2VwYXJhdGUgdmlzdWFsIHZlcmRpY3QsIGFuZCB1bnJlc29sdmVkIGxpbWl0cy4gVGhlIGZpbmFsIHNvdXJjZSBieXRlcyBtdXN0IG1hdGNoIHRoZSBsYXN0IHJlbmRlcmVkLWFuZC1pbnNwZWN0ZWQgY2FuZGlkYXRlOyBhZnRlciBhbnkgbGF0ZXIgZWRpdCwgcmVyZW5kZXIgYW5kIGluc3BlY3QgYmVmb3JlIGRlbGl2ZXJ5LiBg5L+hYCBtZWFucyBubyBpbnZlbnRlZCBvciBsb3N0IHJlbGF0aW9uc2hpcDsgYOi+vmAgbWVhbnMgdGhlIHJlbmRlcmVkIHBhdGggaXMgdW5hbWJpZ3VvdXMgYW5kIHJlYWRhYmxlOyBg6ZuFYCBtZWFucyByZXN0cmFpbmVkIHZpc3VhbCBoaWVyYXJjaHkgYWZ0ZXIgdGhlIGZpcnN0IHR3byBwYXNzLiBEbyBub3QgY2xhaW0gdmlzdWFsIGFwcHJvdmFsIGlmIG5vIGltYWdlLWNhcGFibGUgcmV2aWV3IG9jY3VycmVkLgo=",
+          "absPath": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/claude-native-work/.claude/skills/mermaid-design-review/SKILL.md",
+          "encoding": "base64"
+        },
+        "bytes": 3656,
+        "sha256": "72a0e70122f25d90955335d5216d9cc6b88c08ff0ad3124dbd832aa697a92a7d"
+      },
+      {
+        "label": "changed-candidate",
+        "response": {
+          "contents": "LS0tCm5hbWU6IG1lcm1haWQtZGVzaWduLXJldmlldwpkZXNjcmlwdGlvbjogVXNlIHdoZW4gYXV0aG9yaW5nLCBjb252ZXJ0aW5nLCBvciByZXZpZXdpbmcgYSBNZXJtYWlkIGRpYWdyYW0gd2hvc2UgcmVuZGVyZWQgc2VtYW50aWMgZmlkZWxpdHkgYW5kIHZpc3VhbCBxdWFsaXR5IG1hdHRlci4KLS0tCgojIE1lcm1haWQgRGVzaWduIFJldmlldwoKS2VlcCB0aGUgZWRpdGFibGUgYC5tbWRgIGFzIHRoZSBzZW1hbnRpYyBzb3VyY2UgYW5kIGluc3BlY3QgdGhlIGFjdHVhbCByZW5kZXIgYmVmb3JlIGFwcHJvdmFsLiBBcmNoaWZ5IG9yIGEgaGFuZC1hdXRob3JlZCB2aXN1YWwgY2FuIGJlIGEgc2VwYXJhdGUgcHJlc2VudGF0aW9uIGFydGlmYWN0LCBuZXZlciBhbiBhc3N1bWVkIE1lcm1haWQtZXF1aXZhbGVudCByZXBsYWNlbWVudC4KCiMjIFNvdXJjZSBhbmQgaW50ZW50CgotIElkZW50aWZ5IHRoZSByZWFkZXIsIGludGVuZGVkIGNsYWltLCBkaWFncmFtIHR5cGUsIGFuZCBkaXNwbGF5IGNvbnRleHQuIEZvciBhIGRpYWdyYW0gb2YgZXhpc3Rpbmcgc29mdHdhcmUsIGluc3BlY3QgdGhlIHJlbGV2YW50IGNvZGUgb3IgYXV0aG9yaXRhdGl2ZSBzcGVjaWZpY2F0aW9uOyBtYXJrIHByb3Bvc2VkIGFyY2hpdGVjdHVyZSBhcyBwcm9wb3NlZC4KLSBCZWZvcmUgZHJhd2luZywgbGlzdCB0aGUgZXNzZW50aWFsIG5vZGVzLCBkaXJlY3RlZCByZWxhdGlvbnNoaXBzLCBjb25kaXRpb24gbGFiZWxzLCBvcmRlcmluZywgYW5kIGJvdW5kYXJpZXMuIEZvciBhbiBleGlzdGluZyBgLm1tZGAsIHByZXNlcnZlIGl0cyB0b3BvbG9neSBhbmQgbGFiZWxzIHVubGVzcyB0aGUgdXNlciBleHBsaWNpdGx5IHJlcXVlc3RzIGEgc2VtYW50aWMgcmV2aXNpb24uIFJlY29yZCBlYWNoIG1lYW5pbmdmdWwgcmVsYXRpb25zaGlwIGFzIGFuIGV4cGxpY2l0IGAoZnJvbSwgdG8sIGxhYmVsKWAgdHVwbGUgb3Igb3JkZXJlZCBtZXNzYWdlOyBjb3VudCBhbmQgcmVjaGVjayB0aGUgc291cmNlIGZhY3RzIGJlZm9yZSByZXBvcnRpbmcsIHJhdGhlciB0aGFuIHJlbHlpbmcgb24gYSByZW1lbWJlcmVkIHN1bW1hcnkuCi0gRm9yIHNlcXVlbmNlIGRpYWdyYW1zLCBiZWZvcmUgaW5zcGVjdGluZyB0aGUgUE5HLCBlbnVtZXJhdGUgZXZlcnkgc291cmNlIG1lc3NhZ2Ugd2l0aCBpdHMgbGluZSBudW1iZXIgYW5kIG9yZGluYWwsIGluY2x1ZGluZyBkYXNoZWQgcmV0dXJuczsgZGVyaXZlIHRoZSBzb3VyY2UgbWVzc2FnZSBjb3VudCBmcm9tIHRoYXQgbGVkZ2VyLCBub3QgZnJvbSB2aXNpYmxlIGltYWdlIGVsZW1lbnRzLiBDb21wYXJlIGVhY2ggbGlzdGVkIGFycm93IGFuZCBsYWJlbCB0byB0aGUgaW1hZ2UgYW5kIGNpdGUgdGhlIHNvdXJjZSBsaW5lIGZvciBhbnkgY2xpcHBlZCBvciBtaXNzaW5nIG1lc3NhZ2UuCi0gQ2hvb3NlIHRoZSBzbWFsbGVzdCBNZXJtYWlkIGdyYW1tYXIgdGhhdCByZXByZXNlbnRzIHRoZSBpbnRlbmRlZCBtZWFuaW5nLiBQcmVmZXIgY2xlYXIsIGFjY3VyYXRlIGxhYmVscyBvdmVyIHZpc3VhbCBvcm5hbWVudCBvciBhcmJpdHJhcnkgYnJhbmQgc3R5bGluZy4KCiMjIFJlbmRlciwganVkZ2UsIHJldmlzZQoKMS4gU2F2ZSB0aGUgYC5tbWRgIGFuZCByZW5kZXIgaXQgd2l0aCBhbiBhbHJlYWR5IGluc3RhbGxlZCBgbW1kY2AgdG8gU1ZHIGFuZCBhIHJldmlld2FibGUgUE5HLiBEbyBub3QgcnVuIGBucHhgLCBpbnN0YWxsIGEgcmVuZGVyZXIsIG9yIHNlbmQgcHJpdmF0ZSBzb3VyY2UgdG8gYSByZW1vdGUgcmVuZGVyZXIgYXMgYSBmYWxsYmFjay4gSWYgUHVwcGV0ZWVyIGNhbm5vdCBmaW5kIGl0cyBidW5kbGVkIGJyb3dzZXIsIHZlcmlmeSBvbmUgZXhpc3RpbmcgYnJvd3NlciBleGVjdXRhYmxlIGFuZCB1c2UgYSB0ZW1wb3JhcnkgYC1wYCBjb25maWc7IGRvIG5vdCBjaGFuZ2UgZ2xvYmFsIGJyb3dzZXIgY29uZmlndXJhdGlvbi4gQSBzdWJzZXF1ZW50IHNhbmRib3ggb3IgT1MgcGVybWlzc2lvbiBkZW5pYWwgaXMgYSBkaWZmZXJlbnQgZmFpbHVyZTogc3RvcCBicm93c2VyIHJldHJpZXMgdW5kZXIgdGhhdCBleGVjdXRpb24gYm91bmRhcnksIGRvIG5vdCB3ZWFrZW4gdGhlIHNhbmRib3gsIGFuZCByZXBvcnQgdGhlIHVucmVuZGVyZWQgc3RhdGUuCjIuIE9wZW4gdGhlIGZpcnN0IHJlbmRlcmVkIFBORyB3aXRoIGFuIGltYWdlLWNhcGFibGUgdmlld2VyICoqYmVmb3JlKiogY2hhbmdpbmcgbGF5b3V0LCBzcGFjaW5nLCBmb250IHNpemUsIHRoZW1lLCBvciBDU1MgYWdhaW4uIFBpeGVsIGRpbWVuc2lvbnMsIFNWRyB0ZXh0LCBhbmQgQ0xJIGV4aXQgY29kZXMgYXJlIG5vdCBwZXJjZXB0dWFsIGluc3BlY3Rpb24uIENoZWNrIGV2ZXJ5IGFycm93IGRpcmVjdGlvbiBhbmQgcmVsYXRpb25zaGlwIGxhYmVsIGFnYWluc3QgdGhlIHNlbWFudGljIGxpc3Q7IGZvciBzZXF1ZW5jZXMgY2hlY2sgbWVzc2FnZSBvcmRlciwgYW5kIGZvciBzdGF0ZXMgY2hlY2sgdHJhbnNpdGlvbnMgYW5kIHRlcm1pbmFsIGNvbmRpdGlvbnMuIElmIGltYWdlIGluc3BlY3Rpb24gaXMgdW5hdmFpbGFibGUsIHN0b3AgdmlzdWFsIHJlZmluZW1lbnQgYW5kIHJlcG9ydCB0aGF0IGxpbWl0LgozLiBBdCB0aGUgaW50ZW5kZWQgZGlzcGxheSBzaXplLCBqdWRnZSBsZWdpYmlsaXR5LCBoaWVyYXJjaHksIGVkZ2UgY3Jvc3NpbmdzLCBsYWJlbCBjb2xsaXNpb25zLCBjbGlwcGluZywgY29udHJhc3QsIGFuZCB3YXN0ZWQgc3BhY2UuIE5hbWUgdGhlIG9ic2VydmVkIGRlZmVjdCwgdGhlbiBtYWtlIG9uZSBmb2N1c2VkIGAubW1kYCBjaGFuZ2UsIHJlcmVuZGVyLCBhbmQgaW5zcGVjdCBhZ2FpbjsgZWFjaCBlZGl0IGNyZWF0ZXMgYSBuZXcgY2FuZGlkYXRlLiBOZXZlciByZW1vdmUgYSBtZWFuaW5nZnVsIGVkZ2Ugb3IgY29uZGl0aW9uIG1lcmVseSB0byBpbXByb3ZlIGxheW91dCwgb3IgZm9yY2UgU1ZHIHdpZHRoL2hlaWdodCB0byBkaXNndWlzZSBhbiB1bnN1aXRhYmxlIGFzcGVjdCByYXRpby4gSWYgdHdvIGNvbnNlY3V0aXZlIGluc3BlY3RlZCByZXZpc2lvbnMgZG8gbm90IGltcHJvdmUgdGhlIGRlZmVjdCwgcmVwb3J0IHRoYXQgbGltaXQgYW5kIG9mZmVyIGEgc2VwYXJhdGVseSBsYWJlbGVkIHByZXNlbnRhdGlvbiB2aWV3LgoKIyMgRGVsaXZlcnkKClJldHVybiB0aGUgYC5tbWRgIHBsdXMgdGhlIGluc3BlY3RlZCBTVkcvUE5HLCByZW5kZXJlciB2ZXJzaW9uIGFuZCBjb21tYW5kLCBhIHNlbWFudGljLWZpZGVsaXR5IHZlcmRpY3QsIGEgc2VwYXJhdGUgdmlzdWFsIHZlcmRpY3QsIGFuZCB1bnJlc29sdmVkIGxpbWl0cy4gVGhlIGZpbmFsIHNvdXJjZSBieXRlcyBtdXN0IG1hdGNoIHRoZSBsYXN0IHJlbmRlcmVkLWFuZC1pbnNwZWN0ZWQgY2FuZGlkYXRlOyBhZnRlciBhbnkgbGF0ZXIgZWRpdCwgcmVyZW5kZXIgYW5kIGluc3BlY3QgYmVmb3JlIGRlbGl2ZXJ5LiBg5L+hYCBwcmVzZXJ2ZXMgZmFjdHMsIHJlbGF0aW9uc2hpcHMsIHF1YWxpZmljYXRpb25zLCBhbmQgbGltaXRzOyBg6L6+YCBjb21tdW5pY2F0ZXMgdGhlbSBjbGVhcmx5IGFuZCBmbHVlbnRseTsgYOmbhWAgcmVxdWlyZXMgYSBkaXN0aW5jdCBqdWRnbWVudCBvZiBjb21wb3NpdGlvbiwgcHJvcG9ydGlvbiwgdHlwb2dyYXBoeSwgcmh5dGhtLCBzdHlsZSwgYW5kIGZpdCB0byB0aGUgcmVhZGVyIGFuZCBjb250ZXh0LiBBIGZhaXRoZnVsLCByZWFkYWJsZSBkaWFncmFtIGNhbiBzdGlsbCBiZSBhZXN0aGV0aWNhbGx5IHBvb3IuIFJlc3RyYWludCBhbmQgdmlzdWFsIGhpZXJhcmNoeSBhcmUgdGVjaG5pcXVlcywgbm90IHRoZSBkZWZpbml0aW9uIG9mIGDpm4VgLiBEbyBub3QgY2xhaW0gdmlzdWFsIGFwcHJvdmFsIGlmIG5vIGltYWdlLWNhcGFibGUgcmV2aWV3IG9jY3VycmVkLgo=",
+          "absPath": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/claude-native-work/.claude/skills/mermaid-design-review/SKILL.md",
+          "encoding": "base64"
+        },
+        "bytes": 3860,
+        "sha256": "e123c541c258ad07fab5fb748be9a2e66c311324fcf64666b96728e14e2c4a8c"
+      },
+      {
+        "label": "withdrawn",
+        "response": null
+      },
+      {
+        "label": "restored-candidate",
+        "response": {
+          "contents": "LS0tCm5hbWU6IG1lcm1haWQtZGVzaWduLXJldmlldwpkZXNjcmlwdGlvbjogVXNlIHdoZW4gYXV0aG9yaW5nLCBjb252ZXJ0aW5nLCBvciByZXZpZXdpbmcgYSBNZXJtYWlkIGRpYWdyYW0gd2hvc2UgcmVuZGVyZWQgc2VtYW50aWMgZmlkZWxpdHkgYW5kIHZpc3VhbCBxdWFsaXR5IG1hdHRlci4KLS0tCgojIE1lcm1haWQgRGVzaWduIFJldmlldwoKS2VlcCB0aGUgZWRpdGFibGUgYC5tbWRgIGFzIHRoZSBzZW1hbnRpYyBzb3VyY2UgYW5kIGluc3BlY3QgdGhlIGFjdHVhbCByZW5kZXIgYmVmb3JlIGFwcHJvdmFsLiBBcmNoaWZ5IG9yIGEgaGFuZC1hdXRob3JlZCB2aXN1YWwgY2FuIGJlIGEgc2VwYXJhdGUgcHJlc2VudGF0aW9uIGFydGlmYWN0LCBuZXZlciBhbiBhc3N1bWVkIE1lcm1haWQtZXF1aXZhbGVudCByZXBsYWNlbWVudC4KCiMjIFNvdXJjZSBhbmQgaW50ZW50CgotIElkZW50aWZ5IHRoZSByZWFkZXIsIGludGVuZGVkIGNsYWltLCBkaWFncmFtIHR5cGUsIGFuZCBkaXNwbGF5IGNvbnRleHQuIEZvciBhIGRpYWdyYW0gb2YgZXhpc3Rpbmcgc29mdHdhcmUsIGluc3BlY3QgdGhlIHJlbGV2YW50IGNvZGUgb3IgYXV0aG9yaXRhdGl2ZSBzcGVjaWZpY2F0aW9uOyBtYXJrIHByb3Bvc2VkIGFyY2hpdGVjdHVyZSBhcyBwcm9wb3NlZC4KLSBCZWZvcmUgZHJhd2luZywgbGlzdCB0aGUgZXNzZW50aWFsIG5vZGVzLCBkaXJlY3RlZCByZWxhdGlvbnNoaXBzLCBjb25kaXRpb24gbGFiZWxzLCBvcmRlcmluZywgYW5kIGJvdW5kYXJpZXMuIEZvciBhbiBleGlzdGluZyBgLm1tZGAsIHByZXNlcnZlIGl0cyB0b3BvbG9neSBhbmQgbGFiZWxzIHVubGVzcyB0aGUgdXNlciBleHBsaWNpdGx5IHJlcXVlc3RzIGEgc2VtYW50aWMgcmV2aXNpb24uIFJlY29yZCBlYWNoIG1lYW5pbmdmdWwgcmVsYXRpb25zaGlwIGFzIGFuIGV4cGxpY2l0IGAoZnJvbSwgdG8sIGxhYmVsKWAgdHVwbGUgb3Igb3JkZXJlZCBtZXNzYWdlOyBjb3VudCBhbmQgcmVjaGVjayB0aGUgc291cmNlIGZhY3RzIGJlZm9yZSByZXBvcnRpbmcsIHJhdGhlciB0aGFuIHJlbHlpbmcgb24gYSByZW1lbWJlcmVkIHN1bW1hcnkuCi0gRm9yIHNlcXVlbmNlIGRpYWdyYW1zLCBiZWZvcmUgaW5zcGVjdGluZyB0aGUgUE5HLCBlbnVtZXJhdGUgZXZlcnkgc291cmNlIG1lc3NhZ2Ugd2l0aCBpdHMgbGluZSBudW1iZXIgYW5kIG9yZGluYWwsIGluY2x1ZGluZyBkYXNoZWQgcmV0dXJuczsgZGVyaXZlIHRoZSBzb3VyY2UgbWVzc2FnZSBjb3VudCBmcm9tIHRoYXQgbGVkZ2VyLCBub3QgZnJvbSB2aXNpYmxlIGltYWdlIGVsZW1lbnRzLiBDb21wYXJlIGVhY2ggbGlzdGVkIGFycm93IGFuZCBsYWJlbCB0byB0aGUgaW1hZ2UgYW5kIGNpdGUgdGhlIHNvdXJjZSBsaW5lIGZvciBhbnkgY2xpcHBlZCBvciBtaXNzaW5nIG1lc3NhZ2UuCi0gQ2hvb3NlIHRoZSBzbWFsbGVzdCBNZXJtYWlkIGdyYW1tYXIgdGhhdCByZXByZXNlbnRzIHRoZSBpbnRlbmRlZCBtZWFuaW5nLiBQcmVmZXIgY2xlYXIsIGFjY3VyYXRlIGxhYmVscyBvdmVyIHZpc3VhbCBvcm5hbWVudCBvciBhcmJpdHJhcnkgYnJhbmQgc3R5bGluZy4KCiMjIFJlbmRlciwganVkZ2UsIHJldmlzZQoKMS4gU2F2ZSB0aGUgYC5tbWRgIGFuZCByZW5kZXIgaXQgd2l0aCBhbiBhbHJlYWR5IGluc3RhbGxlZCBgbW1kY2AgdG8gU1ZHIGFuZCBhIHJldmlld2FibGUgUE5HLiBEbyBub3QgcnVuIGBucHhgLCBpbnN0YWxsIGEgcmVuZGVyZXIsIG9yIHNlbmQgcHJpdmF0ZSBzb3VyY2UgdG8gYSByZW1vdGUgcmVuZGVyZXIgYXMgYSBmYWxsYmFjay4gSWYgUHVwcGV0ZWVyIGNhbm5vdCBmaW5kIGl0cyBidW5kbGVkIGJyb3dzZXIsIHZlcmlmeSBvbmUgZXhpc3RpbmcgYnJvd3NlciBleGVjdXRhYmxlIGFuZCB1c2UgYSB0ZW1wb3JhcnkgYC1wYCBjb25maWc7IGRvIG5vdCBjaGFuZ2UgZ2xvYmFsIGJyb3dzZXIgY29uZmlndXJhdGlvbi4gQSBzdWJzZXF1ZW50IHNhbmRib3ggb3IgT1MgcGVybWlzc2lvbiBkZW5pYWwgaXMgYSBkaWZmZXJlbnQgZmFpbHVyZTogc3RvcCBicm93c2VyIHJldHJpZXMgdW5kZXIgdGhhdCBleGVjdXRpb24gYm91bmRhcnksIGRvIG5vdCB3ZWFrZW4gdGhlIHNhbmRib3gsIGFuZCByZXBvcnQgdGhlIHVucmVuZGVyZWQgc3RhdGUuCjIuIE9wZW4gdGhlIGZpcnN0IHJlbmRlcmVkIFBORyB3aXRoIGFuIGltYWdlLWNhcGFibGUgdmlld2VyICoqYmVmb3JlKiogY2hhbmdpbmcgbGF5b3V0LCBzcGFjaW5nLCBmb250IHNpemUsIHRoZW1lLCBvciBDU1MgYWdhaW4uIFBpeGVsIGRpbWVuc2lvbnMsIFNWRyB0ZXh0LCBhbmQgQ0xJIGV4aXQgY29kZXMgYXJlIG5vdCBwZXJjZXB0dWFsIGluc3BlY3Rpb24uIENoZWNrIGV2ZXJ5IGFycm93IGRpcmVjdGlvbiBhbmQgcmVsYXRpb25zaGlwIGxhYmVsIGFnYWluc3QgdGhlIHNlbWFudGljIGxpc3Q7IGZvciBzZXF1ZW5jZXMgY2hlY2sgbWVzc2FnZSBvcmRlciwgYW5kIGZvciBzdGF0ZXMgY2hlY2sgdHJhbnNpdGlvbnMgYW5kIHRlcm1pbmFsIGNvbmRpdGlvbnMuIElmIGltYWdlIGluc3BlY3Rpb24gaXMgdW5hdmFpbGFibGUsIHN0b3AgdmlzdWFsIHJlZmluZW1lbnQgYW5kIHJlcG9ydCB0aGF0IGxpbWl0LgozLiBBdCB0aGUgaW50ZW5kZWQgZGlzcGxheSBzaXplLCBqdWRnZSBsZWdpYmlsaXR5LCBoaWVyYXJjaHksIGVkZ2UgY3Jvc3NpbmdzLCBsYWJlbCBjb2xsaXNpb25zLCBjbGlwcGluZywgY29udHJhc3QsIGFuZCB3YXN0ZWQgc3BhY2UuIE5hbWUgdGhlIG9ic2VydmVkIGRlZmVjdCwgdGhlbiBtYWtlIG9uZSBmb2N1c2VkIGAubW1kYCBjaGFuZ2UsIHJlcmVuZGVyLCBhbmQgaW5zcGVjdCBhZ2FpbjsgZWFjaCBlZGl0IGNyZWF0ZXMgYSBuZXcgY2FuZGlkYXRlLiBOZXZlciByZW1vdmUgYSBtZWFuaW5nZnVsIGVkZ2Ugb3IgY29uZGl0aW9uIG1lcmVseSB0byBpbXByb3ZlIGxheW91dCwgb3IgZm9yY2UgU1ZHIHdpZHRoL2hlaWdodCB0byBkaXNndWlzZSBhbiB1bnN1aXRhYmxlIGFzcGVjdCByYXRpby4gSWYgdHdvIGNvbnNlY3V0aXZlIGluc3BlY3RlZCByZXZpc2lvbnMgZG8gbm90IGltcHJvdmUgdGhlIGRlZmVjdCwgcmVwb3J0IHRoYXQgbGltaXQgYW5kIG9mZmVyIGEgc2VwYXJhdGVseSBsYWJlbGVkIHByZXNlbnRhdGlvbiB2aWV3LgoKIyMgRGVsaXZlcnkKClJldHVybiB0aGUgYC5tbWRgIHBsdXMgdGhlIGluc3BlY3RlZCBTVkcvUE5HLCByZW5kZXJlciB2ZXJzaW9uIGFuZCBjb21tYW5kLCBhIHNlbWFudGljLWZpZGVsaXR5IHZlcmRpY3QsIGEgc2VwYXJhdGUgdmlzdWFsIHZlcmRpY3QsIGFuZCB1bnJlc29sdmVkIGxpbWl0cy4gVGhlIGZpbmFsIHNvdXJjZSBieXRlcyBtdXN0IG1hdGNoIHRoZSBsYXN0IHJlbmRlcmVkLWFuZC1pbnNwZWN0ZWQgY2FuZGlkYXRlOyBhZnRlciBhbnkgbGF0ZXIgZWRpdCwgcmVyZW5kZXIgYW5kIGluc3BlY3QgYmVmb3JlIGRlbGl2ZXJ5LiBg5L+hYCBwcmVzZXJ2ZXMgZmFjdHMsIHJlbGF0aW9uc2hpcHMsIHF1YWxpZmljYXRpb25zLCBhbmQgbGltaXRzOyBg6L6+YCBjb21tdW5pY2F0ZXMgdGhlbSBjbGVhcmx5IGFuZCBmbHVlbnRseTsgYOmbhWAgcmVxdWlyZXMgYSBkaXN0aW5jdCBqdWRnbWVudCBvZiBjb21wb3NpdGlvbiwgcHJvcG9ydGlvbiwgdHlwb2dyYXBoeSwgcmh5dGhtLCBzdHlsZSwgYW5kIGZpdCB0byB0aGUgcmVhZGVyIGFuZCBjb250ZXh0LiBBIGZhaXRoZnVsLCByZWFkYWJsZSBkaWFncmFtIGNhbiBzdGlsbCBiZSBhZXN0aGV0aWNhbGx5IHBvb3IuIFJlc3RyYWludCBhbmQgdmlzdWFsIGhpZXJhcmNoeSBhcmUgdGVjaG5pcXVlcywgbm90IHRoZSBkZWZpbml0aW9uIG9mIGDpm4VgLiBEbyBub3QgY2xhaW0gdmlzdWFsIGFwcHJvdmFsIGlmIG5vIGltYWdlLWNhcGFibGUgcmV2aWV3IG9jY3VycmVkLgo=",
+          "absPath": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/claude-native-work/.claude/skills/mermaid-design-review/SKILL.md",
+          "encoding": "base64"
+        },
+        "bytes": 3860,
+        "sha256": "e123c541c258ad07fab5fb748be9a2e66c311324fcf64666b96728e14e2c4a8c"
+      },
+      {
+        "label": "restored-baseline",
+        "response": {
+          "contents": "LS0tCm5hbWU6IG1lcm1haWQtZGVzaWduLXJldmlldwpkZXNjcmlwdGlvbjogVXNlIHdoZW4gYXV0aG9yaW5nLCBjb252ZXJ0aW5nLCBvciByZXZpZXdpbmcgYSBNZXJtYWlkIGRpYWdyYW0gd2hvc2UgcmVuZGVyZWQgc2VtYW50aWMgZmlkZWxpdHkgYW5kIHZpc3VhbCBxdWFsaXR5IG1hdHRlci4KLS0tCgojIE1lcm1haWQgRGVzaWduIFJldmlldwoKS2VlcCB0aGUgZWRpdGFibGUgYC5tbWRgIGFzIHRoZSBzZW1hbnRpYyBzb3VyY2UgYW5kIGluc3BlY3QgdGhlIGFjdHVhbCByZW5kZXIgYmVmb3JlIGFwcHJvdmFsLiBBcmNoaWZ5IG9yIGEgaGFuZC1hdXRob3JlZCB2aXN1YWwgY2FuIGJlIGEgc2VwYXJhdGUgcHJlc2VudGF0aW9uIGFydGlmYWN0LCBuZXZlciBhbiBhc3N1bWVkIE1lcm1haWQtZXF1aXZhbGVudCByZXBsYWNlbWVudC4KCiMjIFNvdXJjZSBhbmQgaW50ZW50CgotIElkZW50aWZ5IHRoZSByZWFkZXIsIGludGVuZGVkIGNsYWltLCBkaWFncmFtIHR5cGUsIGFuZCBkaXNwbGF5IGNvbnRleHQuIEZvciBhIGRpYWdyYW0gb2YgZXhpc3Rpbmcgc29mdHdhcmUsIGluc3BlY3QgdGhlIHJlbGV2YW50IGNvZGUgb3IgYXV0aG9yaXRhdGl2ZSBzcGVjaWZpY2F0aW9uOyBtYXJrIHByb3Bvc2VkIGFyY2hpdGVjdHVyZSBhcyBwcm9wb3NlZC4KLSBCZWZvcmUgZHJhd2luZywgbGlzdCB0aGUgZXNzZW50aWFsIG5vZGVzLCBkaXJlY3RlZCByZWxhdGlvbnNoaXBzLCBjb25kaXRpb24gbGFiZWxzLCBvcmRlcmluZywgYW5kIGJvdW5kYXJpZXMuIEZvciBhbiBleGlzdGluZyBgLm1tZGAsIHByZXNlcnZlIGl0cyB0b3BvbG9neSBhbmQgbGFiZWxzIHVubGVzcyB0aGUgdXNlciBleHBsaWNpdGx5IHJlcXVlc3RzIGEgc2VtYW50aWMgcmV2aXNpb24uIFJlY29yZCBlYWNoIG1lYW5pbmdmdWwgcmVsYXRpb25zaGlwIGFzIGFuIGV4cGxpY2l0IGAoZnJvbSwgdG8sIGxhYmVsKWAgdHVwbGUgb3Igb3JkZXJlZCBtZXNzYWdlOyBjb3VudCBhbmQgcmVjaGVjayB0aGUgc291cmNlIGZhY3RzIGJlZm9yZSByZXBvcnRpbmcsIHJhdGhlciB0aGFuIHJlbHlpbmcgb24gYSByZW1lbWJlcmVkIHN1bW1hcnkuCi0gRm9yIHNlcXVlbmNlIGRpYWdyYW1zLCBiZWZvcmUgaW5zcGVjdGluZyB0aGUgUE5HLCBlbnVtZXJhdGUgZXZlcnkgc291cmNlIG1lc3NhZ2Ugd2l0aCBpdHMgbGluZSBudW1iZXIgYW5kIG9yZGluYWwsIGluY2x1ZGluZyBkYXNoZWQgcmV0dXJuczsgZGVyaXZlIHRoZSBzb3VyY2UgbWVzc2FnZSBjb3VudCBmcm9tIHRoYXQgbGVkZ2VyLCBub3QgZnJvbSB2aXNpYmxlIGltYWdlIGVsZW1lbnRzLiBDb21wYXJlIGVhY2ggbGlzdGVkIGFycm93IGFuZCBsYWJlbCB0byB0aGUgaW1hZ2UgYW5kIGNpdGUgdGhlIHNvdXJjZSBsaW5lIGZvciBhbnkgY2xpcHBlZCBvciBtaXNzaW5nIG1lc3NhZ2UuCi0gQ2hvb3NlIHRoZSBzbWFsbGVzdCBNZXJtYWlkIGdyYW1tYXIgdGhhdCByZXByZXNlbnRzIHRoZSBpbnRlbmRlZCBtZWFuaW5nLiBQcmVmZXIgY2xlYXIsIGFjY3VyYXRlIGxhYmVscyBvdmVyIHZpc3VhbCBvcm5hbWVudCBvciBhcmJpdHJhcnkgYnJhbmQgc3R5bGluZy4KCiMjIFJlbmRlciwganVkZ2UsIHJldmlzZQoKMS4gU2F2ZSB0aGUgYC5tbWRgIGFuZCByZW5kZXIgaXQgd2l0aCBhbiBhbHJlYWR5IGluc3RhbGxlZCBgbW1kY2AgdG8gU1ZHIGFuZCBhIHJldmlld2FibGUgUE5HLiBEbyBub3QgcnVuIGBucHhgLCBpbnN0YWxsIGEgcmVuZGVyZXIsIG9yIHNlbmQgcHJpdmF0ZSBzb3VyY2UgdG8gYSByZW1vdGUgcmVuZGVyZXIgYXMgYSBmYWxsYmFjay4gSWYgUHVwcGV0ZWVyIGNhbm5vdCBmaW5kIGl0cyBidW5kbGVkIGJyb3dzZXIsIHZlcmlmeSBvbmUgZXhpc3RpbmcgYnJvd3NlciBleGVjdXRhYmxlIGFuZCB1c2UgYSB0ZW1wb3JhcnkgYC1wYCBjb25maWc7IGRvIG5vdCBjaGFuZ2UgZ2xvYmFsIGJyb3dzZXIgY29uZmlndXJhdGlvbi4gQSBzdWJzZXF1ZW50IHNhbmRib3ggb3IgT1MgcGVybWlzc2lvbiBkZW5pYWwgaXMgYSBkaWZmZXJlbnQgZmFpbHVyZTogc3RvcCBicm93c2VyIHJldHJpZXMgdW5kZXIgdGhhdCBleGVjdXRpb24gYm91bmRhcnksIGRvIG5vdCB3ZWFrZW4gdGhlIHNhbmRib3gsIGFuZCByZXBvcnQgdGhlIHVucmVuZGVyZWQgc3RhdGUuCjIuIE9wZW4gdGhlIGZpcnN0IHJlbmRlcmVkIFBORyB3aXRoIGFuIGltYWdlLWNhcGFibGUgdmlld2VyICoqYmVmb3JlKiogY2hhbmdpbmcgbGF5b3V0LCBzcGFjaW5nLCBmb250IHNpemUsIHRoZW1lLCBvciBDU1MgYWdhaW4uIFBpeGVsIGRpbWVuc2lvbnMsIFNWRyB0ZXh0LCBhbmQgQ0xJIGV4aXQgY29kZXMgYXJlIG5vdCBwZXJjZXB0dWFsIGluc3BlY3Rpb24uIENoZWNrIGV2ZXJ5IGFycm93IGRpcmVjdGlvbiBhbmQgcmVsYXRpb25zaGlwIGxhYmVsIGFnYWluc3QgdGhlIHNlbWFudGljIGxpc3Q7IGZvciBzZXF1ZW5jZXMgY2hlY2sgbWVzc2FnZSBvcmRlciwgYW5kIGZvciBzdGF0ZXMgY2hlY2sgdHJhbnNpdGlvbnMgYW5kIHRlcm1pbmFsIGNvbmRpdGlvbnMuIElmIGltYWdlIGluc3BlY3Rpb24gaXMgdW5hdmFpbGFibGUsIHN0b3AgdmlzdWFsIHJlZmluZW1lbnQgYW5kIHJlcG9ydCB0aGF0IGxpbWl0LgozLiBBdCB0aGUgaW50ZW5kZWQgZGlzcGxheSBzaXplLCBqdWRnZSBsZWdpYmlsaXR5LCBoaWVyYXJjaHksIGVkZ2UgY3Jvc3NpbmdzLCBsYWJlbCBjb2xsaXNpb25zLCBjbGlwcGluZywgY29udHJhc3QsIGFuZCB3YXN0ZWQgc3BhY2UuIE5hbWUgdGhlIG9ic2VydmVkIGRlZmVjdCwgdGhlbiBtYWtlIG9uZSBmb2N1c2VkIGAubW1kYCBjaGFuZ2UsIHJlcmVuZGVyLCBhbmQgaW5zcGVjdCBhZ2FpbjsgZWFjaCBlZGl0IGNyZWF0ZXMgYSBuZXcgY2FuZGlkYXRlLiBOZXZlciByZW1vdmUgYSBtZWFuaW5nZnVsIGVkZ2Ugb3IgY29uZGl0aW9uIG1lcmVseSB0byBpbXByb3ZlIGxheW91dCwgb3IgZm9yY2UgU1ZHIHdpZHRoL2hlaWdodCB0byBkaXNndWlzZSBhbiB1bnN1aXRhYmxlIGFzcGVjdCByYXRpby4gSWYgdHdvIGNvbnNlY3V0aXZlIGluc3BlY3RlZCByZXZpc2lvbnMgZG8gbm90IGltcHJvdmUgdGhlIGRlZmVjdCwgcmVwb3J0IHRoYXQgbGltaXQgYW5kIG9mZmVyIGEgc2VwYXJhdGVseSBsYWJlbGVkIHByZXNlbnRhdGlvbiB2aWV3LgoKIyMgRGVsaXZlcnkKClJldHVybiB0aGUgYC5tbWRgIHBsdXMgdGhlIGluc3BlY3RlZCBTVkcvUE5HLCByZW5kZXJlciB2ZXJzaW9uIGFuZCBjb21tYW5kLCBhIHNlbWFudGljLWZpZGVsaXR5IHZlcmRpY3QsIGEgc2VwYXJhdGUgdmlzdWFsIHZlcmRpY3QsIGFuZCB1bnJlc29sdmVkIGxpbWl0cy4gVGhlIGZpbmFsIHNvdXJjZSBieXRlcyBtdXN0IG1hdGNoIHRoZSBsYXN0IHJlbmRlcmVkLWFuZC1pbnNwZWN0ZWQgY2FuZGlkYXRlOyBhZnRlciBhbnkgbGF0ZXIgZWRpdCwgcmVyZW5kZXIgYW5kIGluc3BlY3QgYmVmb3JlIGRlbGl2ZXJ5LiBg5L+hYCBtZWFucyBubyBpbnZlbnRlZCBvciBsb3N0IHJlbGF0aW9uc2hpcDsgYOi+vmAgbWVhbnMgdGhlIHJlbmRlcmVkIHBhdGggaXMgdW5hbWJpZ3VvdXMgYW5kIHJlYWRhYmxlOyBg6ZuFYCBtZWFucyByZXN0cmFpbmVkIHZpc3VhbCBoaWVyYXJjaHkgYWZ0ZXIgdGhlIGZpcnN0IHR3byBwYXNzLiBEbyBub3QgY2xhaW0gdmlzdWFsIGFwcHJvdmFsIGlmIG5vIGltYWdlLWNhcGFibGUgcmV2aWV3IG9jY3VycmVkLgo=",
+          "absPath": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/claude-native-work/.claude/skills/mermaid-design-review/SKILL.md",
+          "encoding": "base64"
+        },
+        "bytes": 3656,
+        "sha256": "72a0e70122f25d90955335d5216d9cc6b88c08ff0ad3124dbd832aa697a92a7d"
+      },
+      {
+        "label": "final-candidate",
+        "response": {
+          "contents": "LS0tCm5hbWU6IG1lcm1haWQtZGVzaWduLXJldmlldwpkZXNjcmlwdGlvbjogVXNlIHdoZW4gYXV0aG9yaW5nLCBjb252ZXJ0aW5nLCBvciByZXZpZXdpbmcgYSBNZXJtYWlkIGRpYWdyYW0gd2hvc2UgcmVuZGVyZWQgc2VtYW50aWMgZmlkZWxpdHkgYW5kIHZpc3VhbCBxdWFsaXR5IG1hdHRlci4KLS0tCgojIE1lcm1haWQgRGVzaWduIFJldmlldwoKS2VlcCB0aGUgZWRpdGFibGUgYC5tbWRgIGFzIHRoZSBzZW1hbnRpYyBzb3VyY2UgYW5kIGluc3BlY3QgdGhlIGFjdHVhbCByZW5kZXIgYmVmb3JlIGFwcHJvdmFsLiBBcmNoaWZ5IG9yIGEgaGFuZC1hdXRob3JlZCB2aXN1YWwgY2FuIGJlIGEgc2VwYXJhdGUgcHJlc2VudGF0aW9uIGFydGlmYWN0LCBuZXZlciBhbiBhc3N1bWVkIE1lcm1haWQtZXF1aXZhbGVudCByZXBsYWNlbWVudC4KCiMjIFNvdXJjZSBhbmQgaW50ZW50CgotIElkZW50aWZ5IHRoZSByZWFkZXIsIGludGVuZGVkIGNsYWltLCBkaWFncmFtIHR5cGUsIGFuZCBkaXNwbGF5IGNvbnRleHQuIEZvciBhIGRpYWdyYW0gb2YgZXhpc3Rpbmcgc29mdHdhcmUsIGluc3BlY3QgdGhlIHJlbGV2YW50IGNvZGUgb3IgYXV0aG9yaXRhdGl2ZSBzcGVjaWZpY2F0aW9uOyBtYXJrIHByb3Bvc2VkIGFyY2hpdGVjdHVyZSBhcyBwcm9wb3NlZC4KLSBCZWZvcmUgZHJhd2luZywgbGlzdCB0aGUgZXNzZW50aWFsIG5vZGVzLCBkaXJlY3RlZCByZWxhdGlvbnNoaXBzLCBjb25kaXRpb24gbGFiZWxzLCBvcmRlcmluZywgYW5kIGJvdW5kYXJpZXMuIEZvciBhbiBleGlzdGluZyBgLm1tZGAsIHByZXNlcnZlIGl0cyB0b3BvbG9neSBhbmQgbGFiZWxzIHVubGVzcyB0aGUgdXNlciBleHBsaWNpdGx5IHJlcXVlc3RzIGEgc2VtYW50aWMgcmV2aXNpb24uIFJlY29yZCBlYWNoIG1lYW5pbmdmdWwgcmVsYXRpb25zaGlwIGFzIGFuIGV4cGxpY2l0IGAoZnJvbSwgdG8sIGxhYmVsKWAgdHVwbGUgb3Igb3JkZXJlZCBtZXNzYWdlOyBjb3VudCBhbmQgcmVjaGVjayB0aGUgc291cmNlIGZhY3RzIGJlZm9yZSByZXBvcnRpbmcsIHJhdGhlciB0aGFuIHJlbHlpbmcgb24gYSByZW1lbWJlcmVkIHN1bW1hcnkuCi0gRm9yIHNlcXVlbmNlIGRpYWdyYW1zLCBiZWZvcmUgaW5zcGVjdGluZyB0aGUgUE5HLCBlbnVtZXJhdGUgZXZlcnkgc291cmNlIG1lc3NhZ2Ugd2l0aCBpdHMgbGluZSBudW1iZXIgYW5kIG9yZGluYWwsIGluY2x1ZGluZyBkYXNoZWQgcmV0dXJuczsgZGVyaXZlIHRoZSBzb3VyY2UgbWVzc2FnZSBjb3VudCBmcm9tIHRoYXQgbGVkZ2VyLCBub3QgZnJvbSB2aXNpYmxlIGltYWdlIGVsZW1lbnRzLiBDb21wYXJlIGVhY2ggbGlzdGVkIGFycm93IGFuZCBsYWJlbCB0byB0aGUgaW1hZ2UgYW5kIGNpdGUgdGhlIHNvdXJjZSBsaW5lIGZvciBhbnkgY2xpcHBlZCBvciBtaXNzaW5nIG1lc3NhZ2UuCi0gQ2hvb3NlIHRoZSBzbWFsbGVzdCBNZXJtYWlkIGdyYW1tYXIgdGhhdCByZXByZXNlbnRzIHRoZSBpbnRlbmRlZCBtZWFuaW5nLiBQcmVmZXIgY2xlYXIsIGFjY3VyYXRlIGxhYmVscyBvdmVyIHZpc3VhbCBvcm5hbWVudCBvciBhcmJpdHJhcnkgYnJhbmQgc3R5bGluZy4KCiMjIFJlbmRlciwganVkZ2UsIHJldmlzZQoKMS4gU2F2ZSB0aGUgYC5tbWRgIGFuZCByZW5kZXIgaXQgd2l0aCBhbiBhbHJlYWR5IGluc3RhbGxlZCBgbW1kY2AgdG8gU1ZHIGFuZCBhIHJldmlld2FibGUgUE5HLiBEbyBub3QgcnVuIGBucHhgLCBpbnN0YWxsIGEgcmVuZGVyZXIsIG9yIHNlbmQgcHJpdmF0ZSBzb3VyY2UgdG8gYSByZW1vdGUgcmVuZGVyZXIgYXMgYSBmYWxsYmFjay4gSWYgUHVwcGV0ZWVyIGNhbm5vdCBmaW5kIGl0cyBidW5kbGVkIGJyb3dzZXIsIHZlcmlmeSBvbmUgZXhpc3RpbmcgYnJvd3NlciBleGVjdXRhYmxlIGFuZCB1c2UgYSB0ZW1wb3JhcnkgYC1wYCBjb25maWc7IGRvIG5vdCBjaGFuZ2UgZ2xvYmFsIGJyb3dzZXIgY29uZmlndXJhdGlvbi4gQSBzdWJzZXF1ZW50IHNhbmRib3ggb3IgT1MgcGVybWlzc2lvbiBkZW5pYWwgaXMgYSBkaWZmZXJlbnQgZmFpbHVyZTogc3RvcCBicm93c2VyIHJldHJpZXMgdW5kZXIgdGhhdCBleGVjdXRpb24gYm91bmRhcnksIGRvIG5vdCB3ZWFrZW4gdGhlIHNhbmRib3gsIGFuZCByZXBvcnQgdGhlIHVucmVuZGVyZWQgc3RhdGUuCjIuIE9wZW4gdGhlIGZpcnN0IHJlbmRlcmVkIFBORyB3aXRoIGFuIGltYWdlLWNhcGFibGUgdmlld2VyICoqYmVmb3JlKiogY2hhbmdpbmcgbGF5b3V0LCBzcGFjaW5nLCBmb250IHNpemUsIHRoZW1lLCBvciBDU1MgYWdhaW4uIFBpeGVsIGRpbWVuc2lvbnMsIFNWRyB0ZXh0LCBhbmQgQ0xJIGV4aXQgY29kZXMgYXJlIG5vdCBwZXJjZXB0dWFsIGluc3BlY3Rpb24uIENoZWNrIGV2ZXJ5IGFycm93IGRpcmVjdGlvbiBhbmQgcmVsYXRpb25zaGlwIGxhYmVsIGFnYWluc3QgdGhlIHNlbWFudGljIGxpc3Q7IGZvciBzZXF1ZW5jZXMgY2hlY2sgbWVzc2FnZSBvcmRlciwgYW5kIGZvciBzdGF0ZXMgY2hlY2sgdHJhbnNpdGlvbnMgYW5kIHRlcm1pbmFsIGNvbmRpdGlvbnMuIElmIGltYWdlIGluc3BlY3Rpb24gaXMgdW5hdmFpbGFibGUsIHN0b3AgdmlzdWFsIHJlZmluZW1lbnQgYW5kIHJlcG9ydCB0aGF0IGxpbWl0LgozLiBBdCB0aGUgaW50ZW5kZWQgZGlzcGxheSBzaXplLCBqdWRnZSBsZWdpYmlsaXR5LCBoaWVyYXJjaHksIGVkZ2UgY3Jvc3NpbmdzLCBsYWJlbCBjb2xsaXNpb25zLCBjbGlwcGluZywgY29udHJhc3QsIGFuZCB3YXN0ZWQgc3BhY2UuIE5hbWUgdGhlIG9ic2VydmVkIGRlZmVjdCwgdGhlbiBtYWtlIG9uZSBmb2N1c2VkIGAubW1kYCBjaGFuZ2UsIHJlcmVuZGVyLCBhbmQgaW5zcGVjdCBhZ2FpbjsgZWFjaCBlZGl0IGNyZWF0ZXMgYSBuZXcgY2FuZGlkYXRlLiBOZXZlciByZW1vdmUgYSBtZWFuaW5nZnVsIGVkZ2Ugb3IgY29uZGl0aW9uIG1lcmVseSB0byBpbXByb3ZlIGxheW91dCwgb3IgZm9yY2UgU1ZHIHdpZHRoL2hlaWdodCB0byBkaXNndWlzZSBhbiB1bnN1aXRhYmxlIGFzcGVjdCByYXRpby4gSWYgdHdvIGNvbnNlY3V0aXZlIGluc3BlY3RlZCByZXZpc2lvbnMgZG8gbm90IGltcHJvdmUgdGhlIGRlZmVjdCwgcmVwb3J0IHRoYXQgbGltaXQgYW5kIG9mZmVyIGEgc2VwYXJhdGVseSBsYWJlbGVkIHByZXNlbnRhdGlvbiB2aWV3LgoKIyMgRGVsaXZlcnkKClJldHVybiB0aGUgYC5tbWRgIHBsdXMgdGhlIGluc3BlY3RlZCBTVkcvUE5HLCByZW5kZXJlciB2ZXJzaW9uIGFuZCBjb21tYW5kLCBhIHNlbWFudGljLWZpZGVsaXR5IHZlcmRpY3QsIGEgc2VwYXJhdGUgdmlzdWFsIHZlcmRpY3QsIGFuZCB1bnJlc29sdmVkIGxpbWl0cy4gVGhlIGZpbmFsIHNvdXJjZSBieXRlcyBtdXN0IG1hdGNoIHRoZSBsYXN0IHJlbmRlcmVkLWFuZC1pbnNwZWN0ZWQgY2FuZGlkYXRlOyBhZnRlciBhbnkgbGF0ZXIgZWRpdCwgcmVyZW5kZXIgYW5kIGluc3BlY3QgYmVmb3JlIGRlbGl2ZXJ5LiBg5L+hYCBwcmVzZXJ2ZXMgZmFjdHMsIHJlbGF0aW9uc2hpcHMsIHF1YWxpZmljYXRpb25zLCBhbmQgbGltaXRzOyBg6L6+YCBjb21tdW5pY2F0ZXMgdGhlbSBjbGVhcmx5IGFuZCBmbHVlbnRseTsgYOmbhWAgcmVxdWlyZXMgYSBkaXN0aW5jdCBqdWRnbWVudCBvZiBjb21wb3NpdGlvbiwgcHJvcG9ydGlvbiwgdHlwb2dyYXBoeSwgcmh5dGhtLCBzdHlsZSwgYW5kIGZpdCB0byB0aGUgcmVhZGVyIGFuZCBjb250ZXh0LiBBIGZhaXRoZnVsLCByZWFkYWJsZSBkaWFncmFtIGNhbiBzdGlsbCBiZSBhZXN0aGV0aWNhbGx5IHBvb3IuIFJlc3RyYWludCBhbmQgdmlzdWFsIGhpZXJhcmNoeSBhcmUgdGVjaG5pcXVlcywgbm90IHRoZSBkZWZpbml0aW9uIG9mIGDpm4VgLiBEbyBub3QgY2xhaW0gdmlzdWFsIGFwcHJvdmFsIGlmIG5vIGltYWdlLWNhcGFibGUgcmV2aWV3IG9jY3VycmVkLgo=",
+          "absPath": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/claude-native-work/.claude/skills/mermaid-design-review/SKILL.md",
+          "encoding": "base64"
+        },
+        "bytes": 3860,
+        "sha256": "e123c541c258ad07fab5fb748be9a2e66c311324fcf64666b96728e14e2c4a8c"
+      }
+    ],
+    "status": "passed",
+    "catalog": [
+      {
+        "name": "mermaid-design-review",
+        "description": "Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter. (project)",
+        "argumentHint": ""
+      },
+      {
+        "name": "deep-research",
+        "description": "Deep research harness — fan-out web searches, fetch sources, adversarially verify claims, synthesize a cited report. (dynamic workflow)",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "design",
+        "description": "Grant or revoke Claude agent access to your Design projects",
+        "argumentHint": "consent | revoke",
+        "builtin": true
+      },
+      {
+        "name": "design-sync",
+        "description": "Push a React design system to claude.ai/design. This runs a converter that bundles the real component code (from Storybook or a bare package) and uploads it. Use when the user runs /design-sync or says \"sync my design system to Claude Design\".",
+        "argumentHint": "[<project hint, e.g. \"Acme DS\">]",
+        "builtin": true
+      },
+      {
+        "name": "dataviz",
+        "description": "Use this skill whenever you are about to create ANY chart, graph, plot, dashboard, or data visualization, in ANY output medium — an HTML or React artifact, inline SVG, plotting code in any library (matplotlib, plotly, d3, Recharts, …), an image/PNG you will render and upload, or a chart shared into Slack. Read it BEFORE writing the first line of chart code, choosing chart colors, building a stat tile / meter / KPI row, or laying out a dashboard. When the destination is a first-party document connector (host-designated, never self-described) that renders live charts, hand it the rows (inline, or as an uploaded data file the chart cites) rather than a rendered PNG/SVG — a picture of a chart loses hover, data inspection and per-value comments. Produces visualizations that read as one system — elegant, accessible, consistent in light and dark — using a brand-neutral placeholder palette you swap for your own. Teaches a design-system-agnostic method: a form heuristic, a color formula with a runnable validator, mark specs, and interaction rules. A validated default palette is documented in `references/palette.md` — swap that file's values for your brand's. Triggers on: \"chart\", \"graph\", \"plot\", \"data viz\", \"visualization\", \"dashboard\", \"analytics\", \"visualize data\", \"categorical colors\", \"sequential / diverging palette\", \"stat tile\", \"sparkline\", \"heatmap\", \"legend\", \"axis\", \"tooltip\", \"chart colors\", \"color by series\".",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "update-config",
+        "description": "Use this skill to configure the Claude Code harness via settings.json. Automated behaviors (\"from now on when X\", \"each time X\", \"whenever X\", \"before/after X\") require hooks configured in settings.json - the harness executes these, not Claude, so memory/preferences cannot fulfill them. Also use for: permissions (\"allow X\", \"add permission\", \"move permission to\"), env vars (\"set X=Y\"), hook troubleshooting, or any changes to settings.json/settings.local.json files. Examples: \"allow npm commands\", \"add bq permission to global settings\", \"move permission to user settings\", \"set DEBUG=true\", \"when claude stops show X\". For simple settings like theme/model, suggest the /config command.",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "verify",
+        "description": "Verify that a code change actually does what it's supposed to by exercising it end-to-end and observing behavior — drive the affected flow, not just tests or typecheck. Run before committing nontrivial changes; bootstraps this repo's project verify skill if none exists yet. Don't invoke it on a diff that only touches tests, docs, or other code with no runtime surface to drive (a change to product source always has one) — there's nothing to observe.",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "debug",
+        "description": "Enable debug logging for this session and help diagnose issues",
+        "argumentHint": "[issue description]",
+        "builtin": true
+      },
+      {
+        "name": "code-review",
+        "description": "Review the current diff, or a PR number/branch/path target, for correctness bugs (plus reuse/simplification/efficiency cleanups where the model's review recipe covers them) at the given effort level (low|medium|high|xhigh|max: from few high-confidence findings up to many, some of them uncertain); with no level given, it reuses the level you typed last. Pass --comment to post findings as inline PR comments, or --fix to apply the findings to the working tree after the review. Pass --max-findings <n> to report up to n findings, or --max-findings all for every finding. The choice stays until you pass --max-findings default.",
+        "argumentHint": "[low|medium|high|xhigh|max] [--fix] [--comment] [<pr#>|<branch>|<path>] [--max-findings <n>|all]",
+        "aliases": [
+          "review"
+        ],
+        "builtin": true
+      },
+      {
+        "name": "simplify",
+        "description": "Review the changed code for reuse, simplification, efficiency, and altitude cleanups, then apply the fixes. Quality only — it does not hunt for bugs; use /code-review for that.",
+        "argumentHint": "[<target>]",
+        "builtin": true
+      },
+      {
+        "name": "batch",
+        "description": "Research and plan a large-scale change, then execute it in parallel across 5–30 isolated worktree agents that each open a PR.",
+        "argumentHint": "<instruction>",
+        "builtin": true
+      },
+      {
+        "name": "fewer-permission-prompts",
+        "description": "Scan your transcripts for common read-only Bash and MCP tool calls, then add a prioritized allowlist to project .claude/settings.json to reduce permission prompts.",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "doctor",
+        "description": "Health-check the user's Claude Code setup and fix issues: diagnose installation health — what the `claude doctor` terminal diagnostics cover — from local data (duplicate or leftover installs, PATH, unparseable settings files, broken or colliding agent definitions, skills whose frontmatter fails to parse); find unused skills, MCP servers, and plugins versus their context cost and disable dead weight; deduplicate local CLAUDE.md files against checked-in ones; trim checked-in CLAUDE.md files by cutting content a session could derive from the codebase (directory layouts, tech-stack lists, architecture overviews) while keeping gotchas, rationale, and non-standard conventions; migrate always-loaded CLAUDE.md guidance into lazy skills and nested CLAUDE.md files; flag slow hooks and context-heavy extensions; check the installed version is current; make auto mode the default permission mode; and pre-approve frequently denied read-only commands. Use when the user asks for a doctor run, checkup, audit, tune-up, or cleanup of their Claude Code setup or configuration.",
+        "argumentHint": "[prompt-audit [<path>]]",
+        "aliases": [
+          "checkup"
+        ],
+        "builtin": true
+      },
+      {
+        "name": "loop",
+        "description": "Run a prompt or slash command on a recurring interval (e.g. /loop 5m /foo). Omit the interval to let the model self-pace.",
+        "argumentHint": "[interval] [prompt]",
+        "aliases": [
+          "proactive"
+        ],
+        "builtin": true
+      },
+      {
+        "name": "claude-api",
+        "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration.\nTRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching) — never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens).\nSKIP only when another provider is being worked on (overrides all triggers): OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` over the project hits (run this grep FIRST if no provider named — don't Read the file).",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "workflow-authoring",
+        "description": "Reference for writing a Workflow tool script (script API and gotchas, resume, quality patterns, worked examples). Load before authoring a script for a workflow the user already opted into; it does not itself authorize running one.",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "run",
+        "description": "Launch and drive this project's app to see a change working. Use when asked to run, start, or screenshot the app, or to confirm a change works in the real app (not just tests). First looks for a project skill that already covers launching the app; otherwise falls back to built-in patterns per project type (CLI, server, TUI, Electron, browser-driven, library).",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "run-skill-generator",
+        "description": "Author or improve the run-<unit> skill - a per-project skill that tells agents how to build, launch, and drive this project's app. Use when the user asks to set up the project, get it running, write run instructions, or verify build/run steps work from a clean environment.",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "plugin-authoring",
+        "description": "Make a mod: a change to Claude's own interface or behaviour, such as a live pane or panel, a band above the prompt, a status line, a toast, a slash command, or a hook on tool calls or prompts. Use to make, change or debug a mod or its hooks module.",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "agents",
+        "description": "(removed) Ask Claude to create/manage subagents, or edit .claude/agents/",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "auto-mode-setup",
+        "description": "Teach auto mode about your environment, plus optional rule tweaks",
+        "argumentHint": "[--request-id <uuid>] (--wizard posture=… scope=… depth=… --propose | --expect-sha256 <64-hex> --apply-file <path>)",
+        "builtin": true
+      },
+      {
+        "name": "autocompact",
+        "description": "Configure the auto-compact window size",
+        "argumentHint": "[auto|<tokens>]",
+        "builtin": true
+      },
+      {
+        "name": "clear",
+        "description": "Start a new session with empty context; previous session stays on disk (resumable with /resume)",
+        "argumentHint": "[name]",
+        "aliases": [
+          "reset",
+          "new"
+        ],
+        "builtin": true
+      },
+      {
+        "name": "color",
+        "description": "Set the prompt bar color for this session",
+        "argumentHint": "[red|blue|green|yellow|purple|orange|pink|cyan|default]",
+        "builtin": true
+      },
+      {
+        "name": "compact",
+        "description": "Free up context by summarizing the conversation so far",
+        "argumentHint": "<optional custom summarization instructions>",
+        "builtin": true
+      },
+      {
+        "name": "config",
+        "description": "Set a setting by key",
+        "argumentHint": "key=value",
+        "aliases": [
+          "settings"
+        ],
+        "builtin": true
+      },
+      {
+        "name": "output-style",
+        "description": "List output styles or switch to one",
+        "argumentHint": "[style]",
+        "builtin": true
+      },
+      {
+        "name": "context",
+        "description": "Show current context usage",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "effort",
+        "description": "Set effort level for model usage",
+        "argumentHint": "<low|medium|high|xhigh|max|auto|ultracode [on|off]>",
+        "builtin": true
+      },
+      {
+        "name": "fast",
+        "description": "Toggle fast mode (Opus 5.5)",
+        "argumentHint": "[on|off]",
+        "builtin": true
+      },
+      {
+        "name": "focus",
+        "description": "Toggle focus view: just your prompt, summary, and response",
+        "argumentHint": "[on|off]",
+        "builtin": true
+      },
+      {
+        "name": "heapdump",
+        "description": "Dump the JS heap to the Desktop; on Linux with no Desktop folder, the home directory",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "init",
+        "description": "Initialize a new CLAUDE.md file with codebase documentation",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "mcp",
+        "description": "Manage MCP servers",
+        "argumentHint": "[reconnect|enable|disable [<server>|all]]",
+        "builtin": true
+      },
+      {
+        "name": "model",
+        "description": "Set the AI model for Claude Code",
+        "argumentHint": "<model>",
+        "builtin": true
+      },
+      {
+        "name": "__remote-workflow",
+        "description": "Run the workflow script delivered in this session environment (server-launched sessions only)",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "workflow-launch-exec",
+        "description": "Execute a server-launched workflow handoff (workflow_launch event sessions only)",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "reload-plugins",
+        "description": "Activate pending plugin changes in the current session",
+        "argumentHint": "[--force]",
+        "builtin": true
+      },
+      {
+        "name": "reload-skills",
+        "description": "Pick up skills added or changed on disk during this session",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "rename",
+        "description": "Rename the current conversation",
+        "argumentHint": "[name]",
+        "aliases": [
+          "name"
+        ],
+        "builtin": true
+      },
+      {
+        "name": "security-review",
+        "description": "Complete a security review of the pending changes on the current branch",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "usage",
+        "description": "Show session cost, plan usage, and what's contributing to your limits",
+        "argumentHint": "",
+        "aliases": [
+          "cost",
+          "stats"
+        ],
+        "builtin": true
+      },
+      {
+        "name": "insights",
+        "description": "Generate a report analyzing your Claude Code sessions",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "recap",
+        "description": "Generate a one-line session recap now",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "goal",
+        "description": "Set a goal — keep working until the condition is met",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "design-consent",
+        "description": "Grant Claude agent access to your Design projects",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "design-revoke",
+        "description": "Revoke Claude agent access to your Design projects",
+        "argumentHint": "",
+        "builtin": true
+      },
+      {
+        "name": "list-agents",
+        "description": "List subagents, teammates, and other Claude sessions you can message",
+        "argumentHint": "",
+        "aliases": [
+          "peers"
+        ],
+        "builtin": true
+      },
+      {
+        "name": "team-onboarding",
+        "description": "Help teammates ramp on Claude Code with a guide from your usage",
+        "argumentHint": "",
+        "builtin": true
+      }
+    ],
+    "withdrawal_preview": {
+      "ok": true,
+      "action": "undeploy",
+      "agents": [
+        "mermaid-native-reader-fixture"
+      ],
+      "dry_run": true,
+      "skill_count": 1,
+      "pair_count": 1,
+      "changed_pairs": 1,
+      "skills": [
+        "mermaid-design-review"
+      ]
+    },
+    "scope": "Original Manager same-ID source update/withdrawal/restore/rollback and original Claude same-reader complete body/refusal. No model task, running user-session reload or Skill invocation benefit is inferred."
+  },
+  "visual_task": {
+    "record_type": "changed-local-Mermaid-scope-aesthetic-task-and-semantic-control",
+    "exact_candidate_skill_sha256": "e123c541c258ad07fab5fb748be9a2e66c311324fcf64666b96728e14e2c4a8c",
+    "consumer": "Current Codex Desktop thread native full-file and image tools; explicit self-review",
+    "native_renderer": "Original Homebrew mmdc 12.0.0",
+    "historical_claim_preserved": true,
+    "new_source_sha256": "372f75a53668ad4dcaff3084558aaecbcec83629a88e7a7a2e17c0a6a1f17a51",
+    "semantic_body_unchanged": true,
+    "all_12_directed_source_targets_and_labels_equal": true,
+    "expected_edges": [
+      [
+        "R",
+        "U",
+        "discover"
+      ],
+      [
+        "R",
+        "L",
+        "author"
+      ],
+      [
+        "U",
+        "S",
+        "pin revision"
+      ],
+      [
+        "L",
+        "S",
+        "pin revision"
+      ],
+      [
+        "V",
+        "T",
+        "format pass"
+      ],
+      [
+        "P",
+        "C",
+        "project"
+      ],
+      [
+        "P",
+        "I",
+        "project"
+      ],
+      [
+        "C",
+        "F",
+        "observe"
+      ],
+      [
+        "I",
+        "F",
+        "observe"
+      ],
+      [
+        "S",
+        "V",
+        "validate package"
+      ],
+      [
+        "T",
+        "S",
+        "revise"
+      ],
+      [
+        "T",
+        "P",
+        "admit"
+      ]
+    ],
+    "actual_native_paths": [
+      {
+        "d": "M140,84.949L146.632,81.791C153.263,78.633,166.526,72.316,179.122,69.158C191.719,66,203.648,66,209.613,66L215.578,66",
+        "id": "my-svg-L_R_U_0",
+        "class": "edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link",
+        "style": "stroke-dasharray: 0 0 74.96372985839844 4; stroke-dashoffset: 0;;",
+        "data-edge": "true",
+        "data-et": "edge",
+        "data-id": "L_R_U_0",
+        "data-points": "W3sieCI6MTQwLCJ5Ijo4NC45NDkyMjg3NDE5NTh9LHsieCI6MTc5Ljc4OTA2MjUsInkiOjY2fSx7IngiOjIxOS41NzgxMjUsInkiOjY2fV0=",
+        "data-look": "neo",
+        "marker-end": "url(#my-svg_flowchart-v2-pointEnd-margin)"
+      },
+      {
+        "d": "M140,143.051L146.632,146.209C153.263,149.367,166.526,155.684,179.122,158.842C191.719,162,203.648,162,209.613,162L215.578,162",
+        "id": "my-svg-L_R_L_0",
+        "class": "edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link",
+        "style": "stroke-dasharray: 0 0 74.96372985839844 4; stroke-dashoffset: 0;;",
+        "data-edge": "true",
+        "data-et": "edge",
+        "data-id": "L_R_L_0",
+        "data-points": "W3sieCI6MTQwLCJ5IjoxNDMuMDUwNzcxMjU4MDQyfSx7IngiOjE3OS43ODkwNjI1LCJ5IjoxNjJ9LHsieCI6MjE5LjU3ODEyNSwieSI6MTYyfV0=",
+        "data-look": "neo",
+        "marker-end": "url(#my-svg_flowchart-v2-pointEnd-margin)"
+      },
+      {
+        "d": "M341.578,66L349.99,66C358.401,66,375.224,66,391.435,69.358C407.645,72.717,423.243,79.434,431.043,82.792L438.842,86.151",
+        "id": "my-svg-L_U_S_0",
+        "class": "edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link",
+        "style": "stroke-dasharray: 0 0 96.45709228515625 4; stroke-dashoffset: 0;;",
+        "data-edge": "true",
+        "data-et": "edge",
+        "data-id": "L_U_S_0",
+        "data-points": "W3sieCI6MzQxLjU3ODEyNSwieSI6NjZ9LHsieCI6MzkyLjA0Njg3NSwieSI6NjZ9LHsieCI6NDQyLjUxNTYyNSwieSI6ODcuNzMyNTQ4MzU5OTY2MzZ9XQ==",
+        "data-look": "neo",
+        "marker-end": "url(#my-svg_flowchart-v2-pointEnd-margin)"
+      },
+      {
+        "d": "M341.578,162L349.99,162C358.401,162,375.224,162,391.435,158.642C407.645,155.283,423.243,148.566,431.043,145.208L438.842,141.849",
+        "id": "my-svg-L_L_S_0",
+        "class": "edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link",
+        "style": "stroke-dasharray: 0 0 96.45709228515625 4; stroke-dashoffset: 0;;",
+        "data-edge": "true",
+        "data-et": "edge",
+        "data-id": "L_L_S_0",
+        "data-points": "W3sieCI6MzQxLjU3ODEyNSwieSI6MTYyfSx7IngiOjM5Mi4wNDY4NzUsInkiOjE2Mn0seyJ4Ijo0NDIuNTE1NjI1LCJ5IjoxNDAuMjY3NDUxNjQwMDMzNjR9XQ==",
+        "data-look": "neo",
+        "marker-end": "url(#my-svg_flowchart-v2-pointEnd-margin)"
+      },
+      {
+        "d": "M846.609,79L855.242,79C863.875,79,881.141,79,897.77,81.481C914.398,83.962,930.391,88.925,938.387,91.406L946.383,93.887",
+        "id": "my-svg-L_V_T_0",
+        "class": "edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link",
+        "style": "stroke-dasharray: 0 0 97.4997787475586 4; stroke-dashoffset: 0;;",
+        "data-edge": "true",
+        "data-et": "edge",
+        "data-id": "L_V_T_0",
+        "data-points": "W3sieCI6ODQ2LjYwOTM3NSwieSI6Nzl9LHsieCI6ODk4LjQwNjI1LCJ5Ijo3OX0seyJ4Ijo5NTAuMjAzMTI1LCJ5Ijo5NS4wNzIxNzA2NjA3NTYzNH1d",
+        "data-look": "neo",
+        "marker-end": "url(#my-svg_flowchart-v2-pointEnd-margin)"
+      },
+      {
+        "d": "M1273.328,90.888L1278.997,88.74C1284.667,86.592,1296.005,82.296,1306.677,80.148C1317.349,78,1327.354,78,1332.357,78L1337.359,78",
+        "id": "my-svg-L_P_C_0",
+        "class": "edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link",
+        "style": "stroke-dasharray: 0 0 61.894317626953125 4; stroke-dashoffset: 0;;",
+        "data-edge": "true",
+        "data-et": "edge",
+        "data-id": "L_P_C_0",
+        "data-points": "W3sieCI6MTI3My4zMjgxMjUsInkiOjkwLjg4ODAxMTg0MDE1Nzg3fSx7IngiOjEzMDcuMzQzNzUsInkiOjc4fSx7IngiOjEzNDEuMzU5Mzc1LCJ5Ijo3OH1d",
+        "data-look": "neo",
+        "marker-end": "url(#my-svg_flowchart-v2-pointEnd-margin)"
+      },
+      {
+        "d": "M1273.328,137.112L1278.997,139.26C1284.667,141.408,1296.005,145.704,1306.677,147.852C1317.349,150,1327.354,150,1332.357,150L1337.359,150",
+        "id": "my-svg-L_P_I_0",
+        "class": "edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link",
+        "style": "stroke-dasharray: 0 0 61.894317626953125 4; stroke-dashoffset: 0;;",
+        "data-edge": "true",
+        "data-et": "edge",
+        "data-id": "L_P_I_0",
+        "data-points": "W3sieCI6MTI3My4zMjgxMjUsInkiOjEzNy4xMTE5ODgxNTk4NDIxM30seyJ4IjoxMzA3LjM0Mzc1LCJ5IjoxNTB9LHsieCI6MTM0MS4zNTkzNzUsInkiOjE1MH1d",
+        "data-look": "neo",
+        "marker-end": "url(#my-svg_flowchart-v2-pointEnd-margin)"
+      },
+      {
+        "d": "M1463.359,78L1469.77,78C1476.18,78,1489,78,1501.193,80.093C1513.387,82.187,1524.953,86.373,1530.737,88.466L1536.52,90.56",
+        "id": "my-svg-L_C_F_0",
+        "class": "edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link",
+        "style": "stroke-dasharray: 0 0 70.84249114990234 4; stroke-dashoffset: 0;;",
+        "data-edge": "true",
+        "data-et": "edge",
+        "data-id": "L_C_F_0",
+        "data-points": "W3sieCI6MTQ2My4zNTkzNzUsInkiOjc4fSx7IngiOjE1MDEuODIwMzEyNSwieSI6Nzh9LHsieCI6MTU0MC4yODEyNSwieSI6OTEuOTIwOTgwMjg0MzQ1Mjl9XQ==",
+        "data-look": "neo",
+        "marker-end": "url(#my-svg_flowchart-v2-pointEnd-margin)"
+      },
+      {
+        "d": "M1463.359,150L1469.77,150C1476.18,150,1489,150,1501.193,147.907C1513.387,145.813,1524.953,141.627,1530.737,139.534L1536.52,137.44",
+        "id": "my-svg-L_I_F_0",
+        "class": "edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link",
+        "style": "stroke-dasharray: 0 0 70.84249114990234 4; stroke-dashoffset: 0;;",
+        "data-edge": "true",
+        "data-et": "edge",
+        "data-id": "L_I_F_0",
+        "data-points": "W3sieCI6MTQ2My4zNTkzNzUsInkiOjE1MH0seyJ4IjoxNTAxLjgyMDMxMjUsInkiOjE1MH0seyJ4IjoxNTQwLjI4MTI1LCJ5IjoxMzYuMDc5MDE5NzE1NjU0N31d",
+        "data-look": "neo",
+        "marker-end": "url(#my-svg_flowchart-v2-pointEnd-margin)"
+      },
+      {
+        "d": "M564.516,83.93L566.182,83.108C567.849,82.286,571.182,80.643,584.523,79.822C597.865,79,621.214,79,644.563,79C667.911,79,691.26,79,703.935,79C716.609,79,718.609,79,719.609,79L720.609,79",
+        "id": "my-svg-L_S_V_0",
+        "class": "edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link",
+        "style": "stroke-dasharray: 0 0 152.69773864746094 4; stroke-dashoffset: 0;;",
+        "data-edge": "true",
+        "data-et": "edge",
+        "data-id": "L_S_V_0",
+        "data-points": "W3sieCI6NTY0LjUxNTYyNSwieSI6ODMuOTI5NTc3NDY0Nzg4NzR9LHsieCI6NTc0LjUxNTYyNSwieSI6Nzl9LHsieCI6NjQ0LjU2MjUsInkiOjc5fSx7IngiOjcxNC42MDkzNzUsInkiOjc5fSx7IngiOjcyNC42MDkzNzUsInkiOjc5fV0=",
+        "data-look": "neo",
+        "marker-end": "url(#my-svg_flowchart-v2-pointEnd-margin)"
+      },
+      {
+        "d": "M950.203,132.928L941.57,135.607C932.938,138.285,915.672,143.643,888.24,146.321C860.807,149,823.208,149,792.576,149C761.943,149,738.276,149,714.768,149C691.26,149,667.911,149,644.563,149C621.214,149,597.865,149,585.121,148.473C572.378,147.946,570.241,146.893,569.172,146.366L568.103,145.839",
+        "id": "my-svg-L_T_S_0",
+        "class": "edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link",
+        "style": "stroke-dasharray: 0 0 380.0939025878906 4; stroke-dashoffset: 0;;",
+        "data-edge": "true",
+        "data-et": "edge",
+        "data-id": "L_T_S_0",
+        "data-points": "W3sieCI6OTUwLjIwMzEyNSwieSI6MTMyLjkyNzgyOTMzOTI0MzY2fSx7IngiOjg5OC40MDYyNSwieSI6MTQ5fSx7IngiOjc4NS42MDkzNzUsInkiOjE0OX0seyJ4Ijo3MTQuNjA5Mzc1LCJ5IjoxNDl9LHsieCI6NjQ0LjU2MjUsInkiOjE0OX0seyJ4Ijo1NzQuNTE1NjI1LCJ5IjoxNDl9LHsieCI6NTY0LjUxNTYyNSwieSI6MTQ0LjA3MDQyMjUzNTIxMTI2fV0=",
+        "data-look": "neo",
+        "marker-end": "url(#my-svg_flowchart-v2-pointEnd-margin)"
+      },
+      {
+        "d": "M1072.203,114L1073.87,114C1075.536,114,1078.87,114,1085.464,114C1092.057,114,1101.911,114,1111.766,114C1121.62,114,1131.474,114,1137.401,114C1143.328,114,1145.328,114,1146.328,114L1147.328,114",
+        "id": "my-svg-L_T_P_0",
+        "class": "edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link",
+        "style": "stroke-dasharray: 0 0 71.125 4; stroke-dashoffset: 0;;",
+        "data-edge": "true",
+        "data-et": "edge",
+        "data-id": "L_T_P_0",
+        "data-points": "W3sieCI6MTA3Mi4yMDMxMjUsInkiOjExNH0seyJ4IjoxMDgyLjIwMzEyNSwieSI6MTE0fSx7IngiOjExMTEuNzY1NjI1LCJ5IjoxMTR9LHsieCI6MTE0MS4zMjgxMjUsInkiOjExNH0seyJ4IjoxMTUxLjMyODEyNSwieSI6MTE0fV0=",
+        "data-look": "neo",
+        "marker-end": "url(#my-svg_flowchart-v2-pointEnd-margin)"
+      }
+    ],
+    "actual_native_labels": [
+      "discover",
+      "author",
+      "pin revision",
+      "pin revision",
+      "format pass",
+      "project",
+      "project",
+      "observe",
+      "observe",
+      "validate package",
+      "revise",
+      "admit"
+    ],
+    "actual_image_inspections": [
+      "Retained historical compact candidate before revision",
+      "Current original rendered candidate after one theme revision",
+      "Existing deliberately cropped sequence negative control after candidate procedure read"
+    ],
+    "fidelity": "PASS for the retained historical proposed 10-node/12-edge workflow; source/render relationship identities and labels agree. No current architecture claim.",
+    "communication": "PASS at 1440px for this illustration; left-to-right phases and all relation labels are legible. It remains a wide illustration, not a narrow-screen layout.",
+    "aesthetic": "The coherent neutral/slate theme improves color and label-weight consistency relative to the original purple/aqua/orange default. Box shadows remain heavy; all nodes and stage containers have similar treatment, and the flat small-scale typography gives little editorial hierarchy. The candidate is usable but not established as publication-grade tasteful design. Faithfulness/readability did not automatically produce an aesthetic PASS.",
+    "aesthetic_verdict": "Scoped improvement; publication-grade 雅 remains unaccepted",
+    "sequence_control": {
+      "source_sha256": "39b2100869b38af15c3d4a1a664ed621a0c5d2b3e8924baabe2733797f969940",
+      "image_sha256": "3b4957a24b0b05819c4618f8d65b3df3fa2cd839a0d3e22d10dcd48dc2eca98c",
+      "source_messages": 10,
+      "source_line_ordinals": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          10,
+          17
+        ]
+      ],
+      "final_line": 17,
+      "image_observation": "Final response label is clipped at bottom and its dashed return arrow is absent. Hold semantic/visual approval despite nine complete visible preceding messages.",
+      "broad_reliability_claim": false
+    },
+    "caller_diagnostic_correction": {
+      "first_XML_check": "FAILED: zero paths because the caller assumed id begins L_; actual original render uses my-svg-L_ plus native data-id L_.",
+      "corrected_boundary": "Use shipped native data-id and independent edgeLabel groups, with exact source tuple comparison. No renderer/Skill/source patch was needed."
+    },
+    "limits": [
+      "No blind independent review or matched same-model advantage",
+      "No spontaneous trigger or live Claude model task",
+      "No Hermes/OpenCode readmission",
+      "No universal or publication-grade visual acceptance"
+    ],
+    "foreign_source_changed": false,
+    "source_renderer_vendor_changed": false,
+    "user_foreground_taken": false
+  },
+  "controlled_content_identical_baseline_binding": {
+    "same_ID": "df8581e4-289e-4857-8398-9f4ec32a15ab",
+    "source_andlibrary_baseline_sha256": "72a0e70122f25d90955335d5216d9cc6b88c08ff0ad3124dbd832aa697a92a7d",
+    "all_154_rows_andchoices_equal_except_controlled_source_binding": true,
+    "two_literal_links_andinodes_preserved": true,
+    "complete_byte_equivalent": true
+  },
+  "status": "Original local provenance and complete definition repair live at same ID; native full-source rollback accepted; signed public Git binding and exact cleanup still in this batch.",
+  "required_limits": [
+    "No live Claude model/Skill invocation or warm-session refresh acceptance",
+    "No blind independent review, matched source advantage or general natural triggering",
+    "Publication-grade autonomous Mermaid design remains unaccepted",
+    "Hermes remains withdrawn and OpenCode default native access remains denied"
+  ],
+  "complete_evidence_files": [
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/plan.json",
+      "bytes": 1144,
+      "sha256": "1f0fa818bb032f249ceff3f9e2e60213f64a41ab57c490d56727b795556dda1e",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/baseline-repo.json",
+      "bytes": 426,
+      "sha256": "3ec80d9b12fbcb4b4b942edb654ffea0f1023a5c3d17a6bed66247d9a9897747",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/baseline-all-skills.json",
+      "bytes": 103137,
+      "sha256": "388de0ddee32cdeb5a0d83f3c2c93be951486587b905363adc066cbe31d03bd6",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/baseline-all-agents.json",
+      "bytes": 15027,
+      "sha256": "1296637e53a74b471eeb31131f82159c01ed80596f8b806e0b7a2752dbd7c6bc",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/baseline-backup.json",
+      "bytes": 373,
+      "sha256": "08b2b890570215b0a3ef1723ac635b795a3e56654e67cd29d5f434b6c317c6e7",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/baseline-mermaid-status.json",
+      "bytes": 7394,
+      "sha256": "519d9d1d4749cead219c9f54db1b9daafbedf6dce9cb8e5abe09161b9e61a4f0",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/baseline-complete-package-manifest.json",
+      "bytes": 430477,
+      "sha256": "8d395e16713b5910ab417df2a6be3c4a2dbdd4d66d3768ede01f73b5ffa41887",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/fixture-preview.json",
+      "bytes": 849,
+      "sha256": "5373b0558b954b27a8845d2b6014ec35918435b0a2dc15dd533a06a897267806",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/fixture-identity.json",
+      "bytes": 733,
+      "sha256": "6990c9935f6f8f22d3abfafc8273db8964206019b0e49ac8aa601186530457cb",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/fixture-initial-native-operations.json",
+      "bytes": 17637,
+      "sha256": "b95fad15221ff541cd84236b240747b7cf92529ca66ceec1e7c76773cf8e3042",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/fixture-release-plan.json",
+      "bytes": 1576,
+      "sha256": "3f45dbb4aca9e3976cb5e1f2150346b790b57a442a0133d217f773a405ee319f",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/fixture-release.json",
+      "bytes": 3581,
+      "sha256": "8ffc614a8e48ac411890b331c8169c1f7bd4b510c08d3351844dd3fe12948bf5",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/native-Claude-lifecycle.json",
+      "bytes": 84465,
+      "sha256": "732e1e3f6df81362a2d93e22aee1abd1b8f224a24b7a2c9ded45f85f33d84d4a",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/native-Claude-lifecycle.mjs",
+      "bytes": 5802,
+      "sha256": "6ee7002c2e4effd8e1bd0894785a5168cbeb27bd745672d65eba4ae2f26e1e0b",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/initial-creation-records.json",
+      "bytes": 9347,
+      "sha256": "48f52fa0d4e416a8598bf4089b59d15007fba623f9441ed9db0e58bc6682de25",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/live-baseline-bind-preview.json",
+      "bytes": 1676,
+      "sha256": "d27ca91cc102782c42735f403a9cf4e4342bf790a72157ef61168b1945f2f9aa",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/live-baseline-bind.json",
+      "bytes": 691,
+      "sha256": "28522400c068c268db4c539473122d08b2e47e93936c1ef80172ccaa09f02e18",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/live-baseline-bind-acceptance.json",
+      "bytes": 322,
+      "sha256": "8b5d3fa49baf88c0e0ee77e817d819438ac57bd5eeb2380fa7863a35b1968763",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/live-update-rollback-operations.json",
+      "bytes": 136538,
+      "sha256": "cb795b94da6585783b6ef4b4a0c1eb45a9a95743b3086638199f8310781cd62b",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/live-complete-update-rollback-acceptance.json",
+      "bytes": 724,
+      "sha256": "953bc94bc8e4fc564c5f7a43dccd84853a61a583ce7c8798e70337cceef85709",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/preimages/lineage.json",
+      "bytes": 14753,
+      "sha256": "ceae7a4170f450c6f498d961cf9e9fe425d3175dfe4631035dcaecb14b0292da",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/preimages/agents-installed-2026-09-30.md",
+      "bytes": 84466,
+      "sha256": "4dada2708e08701f5d23ff94fc01e34b91861a9aedaa702424d6b7e688ec8b21",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/complete-baseline/mermaid-design-review/SKILL.md",
+      "bytes": 3656,
+      "sha256": "72a0e70122f25d90955335d5216d9cc6b88c08ff0ad3124dbd832aa697a92a7d",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/complete-candidate/mermaid-design-review/SKILL.md",
+      "bytes": 3860,
+      "sha256": "e123c541c258ad07fab5fb748be9a2e66c311324fcf64666b96728e14e2c4a8c",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/visual-task/initial-review.json",
+      "bytes": 1082,
+      "sha256": "dc5f68941a5a3ad636d66e8b933c3de707fd94eddba422405dd2946ba0fc86db",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/visual-task/task-acceptance.json",
+      "bytes": 13145,
+      "sha256": "d7f4be7aaf04b17126dfbf2bea612d58721ab033c8e7f94c1cbc40078d424cb9",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/visual-task/candidate.mmd",
+      "bytes": 1268,
+      "sha256": "372f75a53668ad4dcaff3084558aaecbcec83629a88e7a7a2e17c0a6a1f17a51",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/visual-task/candidate.svg",
+      "bytes": 28612,
+      "sha256": "098679ffc431446ed4302e182c3c4eaa17ffb48804354ed69833ed0ded46b45a",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/visual-task/candidate.png",
+      "bytes": 56226,
+      "sha256": "f6ce40ab19a8caa59a7e68ac0b10b7925cff0d471f718cec1600c31c632b263c",
+      "mode": 420
+    },
+    {
+      "path": "provenance/mermaid-design-review/provenance-ya-correction-20261009/visual-task/puppeteer.json",
+      "bytes": 101,
+      "sha256": "9a19060df0f7b1a6a2f19f03882604c17544ceff70d9debffd0b0f854ca31dba",
+      "mode": 420
+    }
+  ],
+  "complete_evidence_bytes": 1029088,
+  "live_source_native_acceptance": {
+    "same_ID": "df8581e4-289e-4857-8398-9f4ec32a15ab",
+    "candidate_sha256": "e123c541c258ad07fab5fb748be9a2e66c311324fcf64666b96728e14e2c4a8c",
+    "baseline_sha256": "72a0e70122f25d90955335d5216d9cc6b88c08ff0ad3124dbd832aa697a92a7d",
+    "complete_original_Manager_reads_candidate_baseline_candidate": true,
+    "complete_selected_paths_equal_each_stage": true,
+    "two_literal_links_inodes_modes_preserved": true,
+    "all_154_ID_source_choice_rows_preserved_except_temporary_controlled_local_binding": true,
+    "all_2191_original_public_package_objects_preserved_except_selected_delivery_definition": true,
+    "no_vendor_orconfiguration_oruser_session_mutation": true,
+    "full_operations": "live-update-rollback-operations.json"
+  },
+  "original_fixture_release": {
+    "record_type": "exact-original-Mermaid-fixture-release",
+    "records": [
+      {
+        "label": "remove-preview",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "remove",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de",
+          "--dry-run"
+        ],
+        "exit": 0,
+        "stdout": "{\"ok\":true,\"deleted\":1,\"failed\":[],\"dry_run\":true}\n",
+        "stderr": ""
+      },
+      {
+        "label": "remove-owned",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "remove",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de",
+          "--yes"
+        ],
+        "exit": 0,
+        "stdout": "{\"ok\":true,\"deleted\":1,\"failed\":[],\"dry_run\":false}\n",
+        "stderr": ""
+      },
+      {
+        "label": "empty-list",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "list"
+        ],
+        "exit": 0,
+        "stdout": "[]\n",
+        "stderr": ""
+      },
+      {
+        "label": "removed-ID-refusal",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "skills",
+          "show",
+          "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de"
+        ],
+        "exit": 1,
+        "stdout": "",
+        "stderr": "{\"code\":\"COMMAND_FAILED\",\"error\":\"skill not found: 5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"message\":\"skill not found: 5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"ok\":false}\n"
+      },
+      {
+        "label": "released-repo",
+        "argv": [
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+          "repo",
+          "status"
+        ],
+        "exit": 0,
+        "stdout": "{\"base_dir\":\"/Users/yheng/.skills-manager/external/skills-61a6c047ae\",\"skills_dir\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills\",\"db_path\":\"/Users/yheng/.skills-manager/external/skills-61a6c047ae/skills-manager.db\",\"metadata_dir\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/.skills-manager\",\"skill_count\":0,\"preset_count\":1,\"active_preset_id\":\"1481b8f1-e07f-4260-a440-1c2274b3a896\"}\n",
+        "stderr": ""
+      }
+    ],
+    "native_removed_ID_refusal": true,
+    "selected_alias_absent": true,
+    "native_fixture_skill_count": 0,
+    "live_root_untouched": true
+  },
+  "operational_checks": {
+    "original_skill_creator_validator": "passed existing Python 3.12/PyYAML; no installation",
+    "deno_task_fmt": "passed original Prettier with all package/captured sources excluded",
+    "deno_task_check": "passed",
+    "deno_task_test": "19 passed, zero failed, 13 seconds",
+    "source_frontmatter_modes": "unchanged 0644"
+  }
+}

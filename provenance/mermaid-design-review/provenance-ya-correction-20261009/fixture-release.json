@@ -1,0 +1,104 @@
+{
+  "record_type": "exact-original-Mermaid-fixture-release",
+  "records": [
+    {
+      "label": "remove-preview",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "-k",
+        "2s",
+        "15s",
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--json",
+        "--skills-root",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+        "skills",
+        "remove",
+        "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de",
+        "--dry-run"
+      ],
+      "exit": 0,
+      "stdout": "{\"ok\":true,\"deleted\":1,\"failed\":[],\"dry_run\":true}\n",
+      "stderr": ""
+    },
+    {
+      "label": "remove-owned",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "-k",
+        "2s",
+        "15s",
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--json",
+        "--skills-root",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+        "skills",
+        "remove",
+        "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de",
+        "--yes"
+      ],
+      "exit": 0,
+      "stdout": "{\"ok\":true,\"deleted\":1,\"failed\":[],\"dry_run\":false}\n",
+      "stderr": ""
+    },
+    {
+      "label": "empty-list",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "-k",
+        "2s",
+        "15s",
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--json",
+        "--skills-root",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+        "skills",
+        "list"
+      ],
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "label": "removed-ID-refusal",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "-k",
+        "2s",
+        "15s",
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--json",
+        "--skills-root",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+        "skills",
+        "show",
+        "5a7f1838-b7ba-4cf3-905f-af4f5f51b2de"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "{\"code\":\"COMMAND_FAILED\",\"error\":\"skill not found: 5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"message\":\"skill not found: 5a7f1838-b7ba-4cf3-905f-af4f5f51b2de\",\"ok\":false}\n"
+    },
+    {
+      "label": "released-repo",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "-k",
+        "2s",
+        "15s",
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--json",
+        "--skills-root",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills",
+        "repo",
+        "status"
+      ],
+      "exit": 0,
+      "stdout": "{\"base_dir\":\"/Users/yheng/.skills-manager/external/skills-61a6c047ae\",\"skills_dir\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills\",\"db_path\":\"/Users/yheng/.skills-manager/external/skills-61a6c047ae/skills-manager.db\",\"metadata_dir\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/mermaid-provenance-ya-20261009/library/skills/.skills-manager\",\"skill_count\":0,\"preset_count\":1,\"active_preset_id\":\"1481b8f1-e07f-4260-a440-1c2274b3a896\"}\n",
+      "stderr": ""
+    }
+  ],
+  "native_removed_ID_refusal": true,
+  "selected_alias_absent": true,
+  "native_fixture_skill_count": 0,
+  "live_root_untouched": true
+}

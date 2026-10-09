@@ -1,0 +1,43 @@
+{
+  "record_type": "complete-content-identical-original-native-local-bind-preview",
+  "source": "/Users/yheng/projects/personal-agent-skills/skills/mermaid-design-review",
+  "target": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/mermaid-design-review",
+  "manager_ID": "df8581e4-289e-4857-8398-9f4ec32a15ab",
+  "original_source_metadata": {
+    "schema_version": 1,
+    "skill_id": "df8581e4-289e-4857-8398-9f4ec32a15ab",
+    "path": "mermaid-design-review",
+    "path_key": "mermaid-design-review",
+    "enabled": true,
+    "tags": [],
+    "source": {
+      "type": "git",
+      "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/mermaid-design-review",
+      "branch": null
+    }
+  },
+  "selected_link_preimages": [
+    {
+      "agent": "claude_code",
+      "path": "/Users/yheng/.claude/skills/mermaid-design-review",
+      "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/mermaid-design-review",
+      "inode": 3148241935,
+      "mode": 493
+    },
+    {
+      "agent": "codex",
+      "path": "/Users/yheng/.codex/skills/mermaid-design-review",
+      "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/mermaid-design-review",
+      "inode": 3148242145,
+      "mode": 493
+    }
+  ],
+  "source_andlibrary_content_identical": true,
+  "package_files": [
+    "SKILL.md"
+  ],
+  "candidate_additions_removals": [],
+  "rollback": "Bind complete baseline with native local install at same ID, exact baseline/candidate same-ID update/rollback; rebind original public Git source without force after signed complete content publication.",
+  "no_sync_or_new_target": true
+}
