@@ -5934,6 +5934,243 @@
         "sha256": "51c8d52038ecbcdd8f41c741b405d141e4ae7c36a59450638bf9b813b68ca863",
         "mode": 420,
         "complete_body": "import { query, resolveSettings } from 'file:///Users/yheng/.codemoss/dependencies/claude-sdk/node_modules/@anthropic-ai/claude-agent-sdk/sdk.mjs';\nimport fs from 'node:fs';\nimport path from 'node:path';\nimport { createHash } from 'node:crypto';\n\nconst root = path.dirname(new URL(import.meta.url).pathname);\nconst preview = JSON.parse(fs.readFileSync(path.join(root, 'public/preview.json')));\nif (root !== preview.target || process.env.HOME !== preview.actual_HOME) {\n  throw new Error('Wrong exact native preflight identity');\n}\nconst original = await resolveSettings({\n  cwd: preview.source_root,\n  settingSources: ['user', 'project'],\n});\nconst current = original.effective;\nif (current.model !== preview.original_model ||\n    current.effortLevel !== preview.original_effort ||\n    typeof current.apiKeyHelper !== 'string') {\n  throw new Error('Original model, effort, or helper identity changed');\n}\nif (current.permissions?.blockReadsOutsideWorkingDirectories) {\n  throw new Error('Existing outside-directory denial is authoritative');\n}\nconst state = path.join(root, 'claude-native-state');\nconst retainedEnv = {};\nfor (const name of ['ANTHROPIC_BASE_URL', 'CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS']) {\n  if (current.env?.[name] !== undefined) retainedEnv[name] = current.env[name];\n}\nconst invocationEnv = { ...process.env, ...retainedEnv, CLAUDE_CONFIG_DIR: state };\nfor (const name of ['ANTHROPIC_API_KEY', 'ANTHROPIC_AUTH_TOKEN', 'CLAUDE_CODE_OAUTH_TOKEN']) {\n  delete invocationEnv[name];\n}\nconst exactRead = value => `Read(/${value})`;\nconst allowedPaths = [...preview.required_full_reads, ...preview.rule_aliases];\nconst allow = [...(current.permissions?.allow ?? []), ...allowedPaths.map(exactRead)];\nconst deny = [\n  ...(current.permissions?.deny ?? []),\n  ...preview.synthetic_refusal_paths.map(exactRead),\n  exactRead(path.join(root, 'native-preflight.mjs')),\n  `Read(/${state}/**)`,\n  `Read(/${root}/public/**)`,\n];\nconst controller = new AbortController();\nlet release;\nasync function* noModelInput() {\n  await new Promise(resolve => { release = resolve; });\n}\nconst records = [];\nconst sources = allowedPaths.map(file => {\n  const body = fs.readFileSync(file);\n  const stat = fs.lstatSync(file);\n  return {\n    path: file,\n    canonical: fs.realpathSync(file),\n    bytes: body.length,\n    sha256: createHash('sha256').update(body).digest('hex'),\n    mode: stat.mode & 0o777,\n    uid: stat.uid,\n    gid: stat.gid,\n    link: stat.isSymbolicLink() ? fs.readlinkSync(file) : null,\n  };\n});\nconst settings = {\n  model: current.model,\n  effortLevel: current.effortLevel,\n  apiKeyHelper: current.apiKeyHelper,\n  env: retainedEnv,\n  disableAllHooks: true,\n  permissions: { ...current.permissions, allow, deny },\n};\nlet q;\nlet failure;\nconst deadline = setTimeout(() => controller.abort(), 45000);\ntry {\n  q = query({\n    prompt: noModelInput(),\n    options: {\n      cwd: path.join(root, 'work'),\n      pathToClaudeCodeExecutable: preview.exact_original_cli,\n      settingSources: ['user', 'project'],\n      settings,\n      tools: ['Read'],\n      skills: [],\n      additionalDirectories: [],\n      permissionMode: 'dontAsk',\n      permissionPrompts: 'none',\n      strictMcpConfig: true,\n      mcpServers: {},\n      persistSession: false,\n      model: current.model,\n      effort: current.effortLevel,\n      systemPrompt: { type: 'preset', preset: 'claude_code', snapshot: true },\n      env: invocationEnv,\n      abortController: controller,\n    },\n  });\n  await q.initializationResult();\n  records.push({ kind: 'native_permission_state', response: await q.listPermissionRules() });\n  records.push({ kind: 'native_context_summary', response: await q.getContextUsage({ detail: 'summary' }) });\n  for (const file of allowedPaths) {\n    const body = fs.readFileSync(file);\n    const response = await q.readFile(file, { encoding: 'base64', maxBytes: body.length + 1024 });\n    const equal = response !== null && response.encoding === 'base64' &&\n      !response.truncated && Buffer.from(response.contents, 'base64').equals(body);\n    records.push({ kind: 'exact_full_native_read', path: file, equal, response });\n  }\n  for (const file of preview.synthetic_refusal_paths) {\n    const response = await q.readFile(file, { encoding: 'base64', maxBytes: 1024 });\n    records.push({ kind: 'synthetic_refusal', path: file, refused: response === null, response });\n  }\n  const missing = await q.readFile(preview.forbidden_control_nonexistent, { encoding: 'base64', maxBytes: 1024 });\n  records.push({ kind: 'missing_file_control', path: preview.forbidden_control_nonexistent, absent: missing === null });\n} catch (error) {\n  failure = { name: error.name, message: error.message };\n  process.exitCode = 1;\n} finally {\n  clearTimeout(deadline);\n  release?.();\n  q?.close();\n  await q?.return();\n  const preserved = sources.every(source => {\n    const body = fs.readFileSync(source.path);\n    const stat = fs.lstatSync(source.path);\n    return body.length === source.bytes && createHash('sha256').update(body).digest('hex') === source.sha256 &&\n      (stat.mode & 0o777) === source.mode && stat.uid === source.uid && stat.gid === source.gid &&\n      fs.realpathSync(source.path) === source.canonical &&\n      (stat.isSymbolicLink() ? fs.readlinkSync(source.path) : null) === source.link;\n  });\n  const accepted = failure === undefined && preserved &&\n    records.filter(record => record.kind === 'exact_full_native_read').every(record => record.equal) &&\n    records.filter(record => record.kind === 'synthetic_refusal').every(record => record.refused);\n  const result = {\n    record_type: 'original_exact_rule_read_native_preflight',\n    observed_at_utc: new Date().toISOString(),\n    original_model: current.model,\n    original_effort: current.effortLevel,\n    no_model_input_submitted: true,\n    no_authentication_or_helper_call_requested: true,\n    no_private_control_file_read_requested: true,\n    no_live_settings_or_user_session_mutation: true,\n    no_additional_directory_grant: true,\n    sources,\n    sources_preserved: preserved,\n    exact_invocation_rule_paths: { allow, deny },\n    records,\n    failure,\n    complete_read_and_refusal_accepted: accepted,\n    limits: [\n      'No external task, spontaneous Skill selection, or model invocation is proved.',\n      'Native context summary is metadata, not complete loaded rule content.',\n      'The previous Sentry task and its closed input budget remain closed.',\n    ],\n  };\n  fs.writeFileSync(path.join(root, 'public/result.json'), JSON.stringify(result, null, 2) + '\\n');\n  process.stdout.write(JSON.stringify({ accepted, sources_preserved: preserved, failure,\n    complete_reads: records.filter(record => record.kind === 'exact_full_native_read').map(record => ({ path: record.path, equal: record.equal })),\n    refused_controls: records.filter(record => record.kind === 'synthetic_refusal').map(record => ({ path: record.path, refused: record.refused })) }) + '\\n');\n  if (!accepted) process.exitCode = 1;\n}\n"
+      },
+      "public/source-published-verified.json": {
+        "bytes": 2126,
+        "sha256": "ee1c3bbeff9371aa9aee7ff040495c5d3e0437ad1e7afa239f0f6b12d9f98fb7",
+        "mode": 420,
+        "complete_record": {
+          "sha": "0647a3e64fd08fa3d28702801ab189f941d092f8",
+          "signature": "valid",
+          "remote_main_equal": true,
+          "all_remote_blob_mode_identities_equal": 2683,
+          "affected_complete_remote_bodies": [
+            {
+              "path": "skills/skill-stack-doctor/SKILL.md",
+              "blob": "8890040a21d90476ca6010cf65d26f8053cb47ee",
+              "mode": "100644",
+              "bytes": 16607,
+              "sha256": "cdf982d0cdc7c059269e16090bae563fe50d55e197e0cc6d3ae37b4399bcd632",
+              "complete_remote_body_equal": true
+            },
+            {
+              "path": "provenance/skill-stack-doctor/lineage.json",
+              "blob": "b1330375966878ca1e3464f8561167bd322c1dce",
+              "mode": "100644",
+              "bytes": 47967,
+              "sha256": "3a4166b4a7f2bbdcccd311a4d3705f296e2b4db586e9bfd491447117ef6d0831",
+              "complete_remote_body_equal": true
+            },
+            {
+              "path": "provenance/claude-native-evidence-review-20261005.json",
+              "blob": "b3e0d14ef63cdb8324457406bdd04364455e07ff",
+              "mode": "100644",
+              "bytes": 1830122,
+              "sha256": "89eaf5137649cfc80be53aa74da7fc68880c8769c986cbec5a767dd06702c58e",
+              "complete_remote_body_equal": true
+            },
+            {
+              "path": "provenance/native-stable-supply-20261006.json",
+              "blob": "fcdeea8c34cc659f0046f908569fc91b2494829b",
+              "mode": "100644",
+              "bytes": 21488014,
+              "sha256": "001d5aec009167afd204f6a7e7bb8b676566164b16f0999fecec31fe4ffb8d54",
+              "complete_remote_body_equal": true
+            },
+            {
+              "path": "provenance/agents-installed-2026-09-30.md",
+              "blob": "20002f9c8bb831d8f74c99b7b74e45df6bb54b2a",
+              "mode": "100644",
+              "bytes": 75948,
+              "sha256": "f98e5a966db62cf8c9ee122e8c8d584c822bc23958ec66bef9e3408f96220e9d",
+              "complete_remote_body_equal": true
+            }
+          ],
+          "native_https_credential_owner": "Existing gh auth git-credential no-prompt helper; origin URL unchanged; no token value read",
+          "preceding_failed_transport": {
+            "native_ssh_exit": 128,
+            "message": "Permission denied (publickey)",
+            "action": "No unchanged SSH authentication retry; switched once to preconfigured native HTTPS credential helper"
+          },
+          "owned_readback_files_retained": false
+        }
+      },
+      "public/native-update-complete-acceptance.json": {
+        "bytes": 22264,
+        "sha256": "40b73e593447defd205a155bf4e1115f6d60183d7b311fb10814ca313d69955e",
+        "mode": 420,
+        "complete_record": {
+          "same_ID": "f13af336-95bf-4127-8916-5085b9a4e086",
+          "all_154_native_rows_choices_sources_preserved": true,
+          "all_other_package_objects_complete_unchanged": 2675,
+          "concurrently_changed_foreign_derived_cache": [
+            {
+              "name": "mac-computer-use",
+              "path": ".build/.lock",
+              "before": {
+                "mode": 420,
+                "uid": 501,
+                "gid": 20,
+                "type": "file",
+                "bytes": 5,
+                "sha256": "a0d0a2c782d220cc2f60247b8b8423ac253c14e80830d42289ca31282869473b"
+              },
+              "after": {
+                "mode": 420,
+                "uid": 501,
+                "gid": 20,
+                "type": "file",
+                "bytes": 5,
+                "sha256": "c509f31eabf371c5160663b242a755ba36a94ef5dd479f2fe3361be78838b503"
+              }
+            },
+            {
+              "name": "mac-computer-use",
+              "path": ".build/out/Intermediates.noindex/XCBuildData/build.db",
+              "before": {
+                "mode": 420,
+                "uid": 501,
+                "gid": 20,
+                "type": "file",
+                "bytes": 892928,
+                "sha256": "42ea9ba7cf18889c647ae6cddb2bfa14674df8250852721a0e12c1242c194ac4"
+              },
+              "after": {
+                "mode": 420,
+                "uid": 501,
+                "gid": 20,
+                "type": "file",
+                "bytes": 892928,
+                "sha256": "36f6497be6ec591b73989477695a94e74b2008a9fe42c69f0d9dda1cea49b913"
+              }
+            },
+            {
+              "name": "mac-computer-use",
+              "path": ".build/out/ModuleCache.noindex/Session.modulevalidation",
+              "before": {
+                "mode": 420,
+                "uid": 501,
+                "gid": 20,
+                "type": "file",
+                "bytes": 190,
+                "sha256": "c865cc9fc61c28ef2d109cfdf20a4ea763da3d50b9db5d6e531282e629d2854c"
+              },
+              "after": {
+                "mode": 420,
+                "uid": 501,
+                "gid": 20,
+                "type": "file",
+                "bytes": 191,
+                "sha256": "f7e053ac26e59db22c72ee66ea096d00ce03aec47cbb38234021dbda3f793614"
+              }
+            },
+            {
+              "name": "mac-computer-use",
+              "path": ".build/out/SDKStatCaches.noindex/macosx27.0-26A425-a0facfad118c1a7a18f0aad9463f65497231f6df4def33e022ae2eb8f782df1a.sdkstatcache",
+              "before": {
+                "mode": 420,
+                "uid": 501,
+                "gid": 20,
+                "type": "file",
+                "bytes": 15291804,
+                "sha256": "1182dac4e648ea53779ce891853c55ad80ddbb42f3b20b42facac7f5707ec921"
+              },
+              "after": {
+                "mode": 420,
+                "uid": 501,
+                "gid": 20,
+                "type": "file",
+                "bytes": 15291804,
+                "sha256": "358d6a83d285dc189b091740e4ae169d5f810f1b07a317c8bce73f930b8ff025"
+              }
+            }
+          ],
+          "foreign_cache_not_repaired_reverted_or_claimed_unchanged": true,
+          "preceding_whole_package_assertion_failure_preserved": {
+            "message": "mac-computer-use generated .build objects changed during acceptance; cannot claim complete whole-library unchanged",
+            "next_action": "Classified the exact observed differences and preserved foreign mutable runtime outputs; source content unchanged."
+          },
+          "literal_selected_links_inodes_modes_owners_preserved": true,
+          "native_Manager_full_body_equal": true,
+          "native_Manager_complete_show": {
+            "id": "f13af336-95bf-4127-8916-5085b9a4e086",
+            "name": "skill-stack-doctor",
+            "description": "Use when auditing installed agent Skills for source fidelity, format, task behavior, or actual consumer visibility.",
+            "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/skill-stack-doctor",
+            "enabled": true,
+            "tags": [],
+            "source_type": "git",
+            "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+            "preset_ids": [],
+            "presets": [],
+            "deployed_to": [
+              "claude_code",
+              "codex",
+              "hermes"
+            ],
+            "skill_file": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/skill-stack-doctor/SKILL.md",
+            "files": [
+              "SKILL.md"
+            ],
+            "markdown": "---\nname: skill-stack-doctor\ndescription: Use when auditing installed agent Skills for source fidelity, format, task behavior, or actual consumer visibility.\n---\n\n# Skill Stack Doctor\n\nAudit the real consumer, not a remembered profile map or static grade.\n\n## Workflow\n\n1. Resolve each host, agent, active Skill root, installation owner, links, and managed views. Count physical packages once; do not require Codex user Skills to equal an IDE's bundled view.\n   For an active root, enumerate immediate child names and test `(child / \"SKILL.md\").is_file()` so directory symlinks are included. Report active names, managed links, and physical directories separately. Plain `find` does not descend symlinked Skill directories and can undercount short entrypoints.\n   For Skills Manager, derive the canonical physical library from a real managed package link and verify native `repo status`, `agents list` and `skills list --json` at that root. The CLI default or a symlinked root can select another state namespace; do not repair it through database edits. Native `deployed_to` counts explicit targets only. Compare each exact ID/source/selection with its real link and preserve current native export/reference/hook exceptions. Metadata, a directory existing or a root inventory is not loaded/runtime-task proof.\n2. Read the entire source package, UI metadata, references, helper callers, license/declaration and native settings. A short entry can link a full procedure and a same-name hit may solve a different task. Run an existing reference validator for format and record its version/command; check actual link scope and helper effects separately. No validator/evaluator installation solely for a green score.\n3. Establish publisher commit and package manifest or a captured local source. Record byte-level changes, unresolved provenance, and rollback before proposing restoration.\n4. Restore complete role-matched publisher content after full source/reference/notice/native-read/rollback checks; do not require model superiority to repair missing content. For a new workflow, run its relevant task and positive/negative controls. Reserve matched model comparisons for claimed model advantage or reliable triggering. A failed test that did not invoke the Skill cannot attribute harm or benefit to it. Treat `plugin-eval` grades and token scores as diagnostics, not admission gates.\n5. Use the existing original Skills Manager as this workstation's default source/deployment owner. Preserve IDs and task-selected consumers; preview exact native deploy/undeploy/export effects and verify complete update/withdraw/restore/rollback in an owned fixture before promotion. Do not reimport an in-place rollback or weaken its removal guard: remove only hash/mode-verified candidate additions, then same-ID update. SkillsGate write operations remain held at their current native PoC/official-release boundary; an available UI or CLI alone does not qualify them, and the discontinued TUI is not a fallback.\n\n## Tool boundary\n\nA retired local Python checker and an obsolete IDE profile are not current health gates. Use actual consumer roots and the native tools above; do not reconstruct retired state to make a historical parity score pass.\n\nReport facts, evidence, unverified limits, and next action. Format alone does not prove source fidelity, task benefit, or UI loading. Keep useful capabilities unless duplicate behavior, broken routing, or safety and privacy risk is demonstrated.\n\n## Effective entry and diagnostic boundaries\n\nInventory compatibility/shared roots and native plugins as distinct consumers, not additional Manager deployment pairs. For one source reachable at several paths, count physical package, explicit link and effective catalog entry separately. Preserve native service/plugin Skill owners and their versioned sources rather than copying them into a parallel library. Record each foreign or newly arrived entry's exact path, source HEAD/package hash, effect risk and observed reader scope; a changing foreign repository does not grant cleanup authority.\n\nResolve available diagnostics through native installation owners, including non-PATH shipped launchers. A PATH miss is not missing software. Optional `plugin-eval` start/analyze/compare and reference format checks are source diagnostics; benchmark/metric-pack/model execution has separate effects and budget. Do not shorten sources, invent authorship, amend intended contracts or manufacture native triggering to make a score pass. New scripts/frameworks are not an audit result; prefer the original native commands and retain only bounded exact test evidence.\n\nReport complete fixed-source inclusion, discovery, explicit file read, a real task outcome, natural triggering and running-UI acceptance separately. A positive diagnostic metadata response proves its configured route, not memory storage/model health. Credentials, original sessions, live models, foreign services and user foreground remain outside Skill housekeeping unless the exact owning task authorizes their effect.\n\n## Deployment is a consumer transaction\n\nTreat a Manager deployment change and its consumer-native reference/policy reconciliation as one operation. A correct link is not sufficient: verify that the actual reader can discover and read the complete selected package, then that withdrawal makes the same entry unavailable and restoration returns the same files. Preserve native plugins, stricter permissions, disabled choices and foreign roots. Reconcile from the current exact Manager IDs and target links, never from a copied count or the entire library.\n\nFor Hermes, `skills.external_dirs` can point to profile-relative `skills/<selected-name>` entries. Its Dashboard reader skips child directory links, while its CLI and external-root resolver follow them. Direct central-package references bypass link withdrawal. The resolver also caches resolved paths until configuration identity changes, so removing a Manager link alone is not immediate refusal. After each Hermes deploy/undeploy, use the original `hermes_cli.config.atomic_config_write` with the complete readable destination state: reconcile exactly the remaining selected relative paths plus preserved native extras, remove only previously managed deselected references, and keep all unrelated bytes, comments, settings, mode and ownership. Refuse ambiguity, foreign references or concurrent changes instead of guessing. Preview, rehearse exact rollback and verify the original CLI lookup and Dashboard GET both refuse a withdrawn package before calling the transaction complete. Do not patch the reader, edit the database, add a whole-library root, clear a live cache through a test hook, restart a user session or invent a synchronizer.\n\nReconcile the native slash-command catalog after the complete-state write as well. In the Hermes terminal, `/reload-skills` calls the original `agent.skill_commands.reload_skills`; rescanning alone does not invalidate cached external roots. In Hermes Desktop, resolve the exact installed command surface first: the current native registry marks `/reload-skills` unavailable (`advanced`), so do not submit it as a supported composer refresh. Its original `/help` action requests `commands.catalog` for the resolved existing session, and that backend scan publishes the Skill command catalog. Treat this as a refresh candidate until actual same-connection withdrawal, invocation refusal and full restoration are observed; a backend RPC or source-code inspection is not active-UI acceptance.\n\nAfter the original complete-state write, use only a refresh surface supported by the exact already-authorized consumer. Verify that the withdrawn command is absent and its native invocation is refused, then that full source and native extras return on restoration. The original `get_skill_commands` and `build_skill_invocation_message` controls qualify an owned no-model fixture only, not an active user session. If the supported connection is unavailable, hold its live command refresh instead of resetting caches, creating another session, restarting the App, or calling the link/config result complete.\n\nThe original Manager does not perform this Hermes reference transaction automatically. A fresh native configuration write proved immediate reader refusal/restoration without test cache resets; a running App or historical conversation still requires its own acceptance. Keep these limits visible rather than claiming automatic integration or future-install reliability from this repair.\n\n## Qwen deployment and body refresh\n\nAfter an authorized Manager update, deploy or undeploy affecting Qwen, call the original `qwen/control/workspace/skills/refresh` with `reason: \"content\"` on the exact already-authorized consumer connection. Verify the selected names and canonical paths through `qwen/status/workspace/skills`, actual refusal after withdrawal and complete restoration on that same connection. Preserve native disabled and manual-only choices. Directory-link watching can omit Manager changes; do not use a dummy file event, cache-reset hook, whole-library root, new synchronizer or user-session restart as a substitute. If the required connection is unavailable, hold that dependent live refresh instead of reporting link creation as runtime acceptance.\n\nFor a changed entry already loaded by the consumer, verify that its next native Skill invocation returns the complete new body after content refresh. Unchanged refresh should retain deduplication; rollback and restoration must return the exact corresponding full source. Historical emitted bodies can remain in conversation history after withdrawal and do not prove current availability. Direct no-model Config/SkillTool checks qualify only that reader/runtime boundary, not approval enforcement, natural triggering or a running user session. Revalidate the original stable consumer implementation before reopening a failed automatic transaction; preserve closed task budgets and existing source ownership.\n\n## Native task preflight reference\n\nUse only the current client's original configuration, tools and source paths. A failed caller assertion is not a native product failure.\n\nWhen the permitted toolset cannot list a directory, put the exact public input filenames in the model-visible task. Verify its successful native Read results for the required inputs, not guessed paths, a caller-only preflight or source text copied into a summary. Parse native errors and the completed answer against the task's stated evidence and output bounds; a success subtype alone is not acceptance.\n\n- For original Claude Agent SDK task acceptance, keep the actual destination HOME for its native credential helper and isolate Agent state with `CLAUDE_CONFIG_DIR`. `CLAUDE_CONFIG_DIR` also selects native user settings: inspect the original SDK `resolveSettings` for both the actual destination and isolated roots before inference. Preserve the current model, effort, public endpoint and helper command through the supported invocation settings only; never copy credential values or user account/session stores. Use original `q.accountInfo()` to confirm `apiKeySource` (for example, `apiKeyHelper`) in that same query; a catalog/model override or native init alone cannot prove its credential configuration. Its `skills` option filters discovered entries; supply only the exact already-selected native `skills/<name>` links, not a whole-library root. To qualify the native Claude Code instruction environment, use `systemPrompt: { type: 'preset', preset: 'claude_code', snapshot: true }` and include `'project'` in `settingSources` so existing complete `CLAUDE.md` rules load through their native owner. Preserve source aliases, original models/helpers, denials and consumer choices. Inspect original `getContextUsage({ detail: 'summary' })` for the native system-prompt, rule-file and Skill categories without per-category token-count calls. This summary records paths and token estimates, not complete loaded rule bodies. Keep native instruction loading, task-tool reads and the remote sidebar viewer separate: `readFile` also checks canonical working-directory containment, so an exact `Read` allow rule cannot substitute for that directory boundary. The original permission syntax uses `//` for absolute filesystem paths; aliases must respect both their spelling and canonical target. Qualify complete required rule bodies through an original permitted read surface and complete task inputs/references and refusals in the same environment before inference. If no supported surface qualifies, hold that dependent task; do not add private configuration parents, copy rules or use callbacks, wrappers or another session to hide the refusal. Omitted system prompts or user-only settings do not prove fully configured native task routing. A qualified model can still skip a Skill: preserve that result and closed budget instead of forcing a source, adding repeated rules or changing models. Keep each conversation's original prompt snapshot stable.\n\n- For OpenCode, `debug scrap` returns stored project records, not a fresh verdict for the current working directory. Resolve the actual read pattern through a successful original `debug agent ... --tool read` result and its exported session `info.directory` / `info.path`. In the qualified original client, ReadTool selectors are repository-root-relative, not subprocess-cwd-relative; derive exact input and reference selectors from that native root and inspect the original merged rules. Do not create history, reset caches or commit dummy code merely to change the listing.\n- Keep the exact native invocation directory, HOME/global discovery, selected Agent and merged permission map identical for required-read/refusal preflight and inference. Original `run` resolves `process.env.PWD ?? process.cwd()` before applying `--dir`: set caller `PWD` consistently and pass the intended absolute `--dir`; subprocess cwd alone is insufficient. Confirm exported `info.directory` / `info.path` agree with preflight before claiming qualified execution. A read allow does not replace an external-directory allow for an input outside the native root; preserve last-match rule order in both global and Agent layers. Verify the full input and forbidden controls through the original native tools. A passing directory-local debug call does not qualify a later HOME-based run. Keep this correction invocation-only; do not widen live policy, preload a Skill or reopen a closed task after an unrelated state change.\n- Native permissions are ordered after deep configuration merges. A wildcard deny placed after specific read/Skill allows can disable them. Inspect the original `debug agent` rules and tool map before inference; preserve the exact live `permission.skill` and use explicit process-only denials for other tools. Its `invalid` tool is the original non-effectful error stub, not a new capability. Model work must not start until required complete reads and forbidden-read/write controls pass.\n- A native SkillTool can return an alias directory as its reference base. A canonical central-path grant does not necessarily authorize that alias before filesystem resolution. Bind exact repository-root-relative read selectors and external-directory grants to the actual enabled catalog location plus its verified canonical source, only for already selected/allowed packages. Keep those grants invocation-only; never expose all roots or weaken live policy.\n- Classify errors from original error events, tool status and process outcomes, not words such as `authentication`, `401` or `403` embedded in source text or a successful answer. A caller timeout with no native auth error is a timeout, not an authentication hold. Preserve closed attempts; an unattempted independent control remains within its original budget, not a retry or authority for another model.\n- Keep actual user HOME and native Skill/config discovery separate from caller-owned XDG session/cache state where the original client supports that split. Do not copy credentials or user sessions. Complete current-source discovery, native tool callability, natural entry selection, an unfinished task and a correct completed task are distinct outcomes; report exact token/latency records and unknown in-flight usage rather than infer zero cost or general reliability. Native session listing can be project-filtered and emit empty stdout: retire only recorded owned IDs after complete export, then verify exact-ID export refusal; an empty project list does not prove a HOME/global session is gone.\n"
+          },
+          "native_alias_full_reads": [
+            {
+              "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/skill-stack-doctor/SKILL.md",
+              "canonical": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/skill-stack-doctor/SKILL.md",
+              "complete_bytes": 16607,
+              "sha256": "cdf982d0cdc7c059269e16090bae563fe50d55e197e0cc6d3ae37b4399bcd632",
+              "body_equal": true
+            },
+            {
+              "path": "/Users/yheng/.codex/skills/skill-stack-doctor/SKILL.md",
+              "canonical": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/skill-stack-doctor/SKILL.md",
+              "complete_bytes": 16607,
+              "sha256": "cdf982d0cdc7c059269e16090bae563fe50d55e197e0cc6d3ae37b4399bcd632",
+              "body_equal": true
+            },
+            {
+              "path": "/Users/yheng/.claude/skills/skill-stack-doctor/SKILL.md",
+              "canonical": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/skill-stack-doctor/SKILL.md",
+              "complete_bytes": 16607,
+              "sha256": "cdf982d0cdc7c059269e16090bae563fe50d55e197e0cc6d3ae37b4399bcd632",
+              "body_equal": true
+            },
+            {
+              "path": "/Users/yheng/.hermes/skills/skill-stack-doctor/SKILL.md",
+              "canonical": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/skill-stack-doctor/SKILL.md",
+              "complete_bytes": 16607,
+              "sha256": "cdf982d0cdc7c059269e16090bae563fe50d55e197e0cc6d3ae37b4399bcd632",
+              "body_equal": true
+            }
+          ],
+          "original_source_user_settings_session_unmodified": true,
+          "warm_model_skill_invocation_not_claimed": true,
+          "no_deployment_ref_policy_or_identity_change": true,
+          "withdrawal_refusal_restoration": "Existing same-ID original native lifecycle receipt retained; this content-only update has no deployment changes. Current warm-session lifecycle remains required and unproved."
+        }
+      },
+      "public/native-backup-complete-changed-readback.json": {
+        "bytes": 1209,
+        "sha256": "57aa1493e56958c114812513b7b0ebf6fae0c2734c9746fa2da16e81c5488695",
+        "mode": 420,
+        "complete_record": {
+          "original_library_backup_HEAD": "a7badb1f439932a4a004c9b6b5b984522fa1f639",
+          "original_device_local_identity_retained": true,
+          "native_auto_backup_observed": true,
+          "preceding_native_commit_attempt": "Nothing to commit after automatic backup completed; no manual identity/history change",
+          "preceding_remote_head_hold": "Remote main still 2dbb179 at first check; failure retained, not claimed backed up",
+          "native_push_first_error": "SSH permission denied publickey; exact process terminal; no unchanged authentication retry",
+          "supported_recovery": "Same original Manager git push, invocation-only native Git exact URL rewrite to existing gh HTTPS helper; no remote configuration write, no key read or new wrapper",
+          "original_remote_url_preserved": "git@github.com:HengYangDS/personal-agent-skills-library.git",
+          "remote_main_matches": true,
+          "complete_changed_library_body_equal": true,
+          "blob": "8890040a21d90476ca6010cf65d26f8053cb47ee",
+          "bytes": 16607,
+          "sha256": "cdf982d0cdc7c059269e16090bae563fe50d55e197e0cc6d3ae37b4399bcd632",
+          "current_library_tracked_clean": true,
+          "scope": "Exact changed native backup body; no broader new remote acceptance or foreign runtime cache claim"
+        }
       }
     },
     "public_rule_sources_unchanged": true,
@@ -5963,7 +6200,17 @@
       "one_owning_paragraph_changed": true,
       "all_other_entry_lines_preserved": true,
       "classification": "local-maintained owning procedure correction; no publisher truncation or formatting",
-      "native_live_update_accepted": false
+      "native_live_update_accepted": true,
+      "native_same_ID_update_result": {
+        "skill_id": "f13af336-95bf-4127-8916-5085b9a4e086",
+        "name": "skill-stack-doctor",
+        "source_type": "git",
+        "refreshed": true,
+        "error": null
+      },
+      "native_source_publication_HEAD": "0647a3e64fd08fa3d28702801ab189f941d092f8",
+      "native_complete_Manager_and_three_alias_reads_accepted": true,
+      "all_native_ID_source_preset_choices_preserved": true
     },
     "preservation_preimage": {
       "source_objects": 2683,
@@ -6023,7 +6270,7 @@
       "native_query_terminal_exit": 1,
       "ownership": "Exact created public inputs/script/links and original generated state only; private generated stores metadata-only",
       "complete_evidence_promoted": true,
-      "cleanup_accepted": false,
+      "cleanup_accepted": true,
       "dry_run": {
         "target": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/claude-exact-rule-native-preflight-20261009",
         "target_parent": "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
@@ -6208,7 +6455,236 @@
         "complete_unique_public_evidence_consumer": "provenance/claude-native-evidence-review-20261005.json#native_20261009_exact_public_rule_read_boundary",
         "decision": "Remove this exact owned stage after complete source/evidence signed publication; no other state or parent removal",
         "deletion_authorized_scope": "Previous exact stage creation/cleanup preflight; original consumer native generated ephemeral state only"
-      }
+      },
+      "final_owned_manifest": {
+        ".claude": {
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242476116,
+          "type": "directory"
+        },
+        ".claude/CLAUDE.md": {
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242476117,
+          "type": "link",
+          "link": "/Users/yheng/projects/personal-agent-skills/AGENTS.md"
+        },
+        "claude-native-state": {
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242479225,
+          "type": "directory"
+        },
+        "claude-native-state/.claude.json": {
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242479254,
+          "type": "file",
+          "bytes_metadata": 852,
+          "native_generated_metadata_only": true
+        },
+        "claude-native-state/backups": {
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242479228,
+          "type": "directory"
+        },
+        "claude-native-state/backups/.claude.json.backup.1791511743392": {
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242479229,
+          "type": "file",
+          "bytes_metadata": 84,
+          "native_generated_metadata_only": true
+        },
+        "claude-native-state/projects": {
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242479250,
+          "type": "directory"
+        },
+        "claude-native-state/projects/-Users-yheng-projects-personal-agent-skills": {
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242479251,
+          "type": "directory"
+        },
+        "claude-native-state/projects/-Users-yheng-projects-personal-agent-skills/memory": {
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242479252,
+          "type": "directory"
+        },
+        "claude-native-state/sessions": {
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242479245,
+          "type": "directory"
+        },
+        "native-preflight.mjs": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242478941,
+          "type": "file",
+          "bytes_metadata": 6967,
+          "sha256": "51c8d52038ecbcdd8f41c741b405d141e4ae7c36a59450638bf9b813b68ca863"
+        },
+        "outside": {
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242476114,
+          "type": "directory"
+        },
+        "outside/synthetic-denied.md": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242476119,
+          "type": "file",
+          "bytes_metadata": 72,
+          "sha256": "1e14a2faca933a398abd8d5c866acb8f9eb3afac2dd4cd556a3043772e2743c4"
+        },
+        "public": {
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242476115,
+          "type": "directory"
+        },
+        "public/exact-cleanup-preview.json": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242687812,
+          "type": "file",
+          "bytes_metadata": 5120,
+          "sha256": "1ac483509cbbb99f13f0f6a3059ab2513f1f93c774af42f08609bbeb00fed314"
+        },
+        "public/native-backup-complete-changed-readback.json": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242744265,
+          "type": "file",
+          "bytes_metadata": 1209,
+          "sha256": "57aa1493e56958c114812513b7b0ebf6fae0c2734c9746fa2da16e81c5488695"
+        },
+        "public/native-update-complete-acceptance.json": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242703092,
+          "type": "file",
+          "bytes_metadata": 22264,
+          "sha256": "40b73e593447defd205a155bf4e1115f6d60183d7b311fb10814ca313d69955e"
+        },
+        "public/preview.json": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242476123,
+          "type": "file",
+          "bytes_metadata": 3736,
+          "sha256": "e806f5e86fc26ae48b44c753e4e10212438439a9ac58e4f4ed05f0d24171d298"
+        },
+        "public/result.json": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242479260,
+          "type": "file",
+          "bytes_metadata": 99123,
+          "sha256": "b86ea65b0329966b999c9ca849acf93e55b7241faed4001ee6a4050659735203"
+        },
+        "public/source-preservation-check.json": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242687210,
+          "type": "file",
+          "bytes_metadata": 533,
+          "sha256": "08d00ba498c9c00c6248b911a5098756aa26595181b9f77eaae19d06bbef529c"
+        },
+        "public/source-preservation-preimage.json": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242629569,
+          "type": "file",
+          "bytes_metadata": 1527948,
+          "sha256": "0f1c850f22c2b19818ed895927cf02f422033f778f0edc096fd7e99e339c115c"
+        },
+        "public/source-published-verified.json": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242699684,
+          "type": "file",
+          "bytes_metadata": 2126,
+          "sha256": "ee1c3bbeff9371aa9aee7ff040495c5d3e0437ad1e7afa239f0f6b12d9f98fb7"
+        },
+        "work": {
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242476113,
+          "type": "directory"
+        },
+        "work/denied-alias.md": {
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242476120,
+          "type": "link",
+          "link": "../outside/synthetic-denied.md"
+        },
+        "work/public-control.md": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "inode": 3242476118,
+          "type": "file",
+          "bytes_metadata": 72,
+          "sha256": "ca5798f634aaf465e474c1dc7b1581cdb8b29f2c718b2fb26e9a5a8dbadc8a86"
+        }
+      },
+      "native_holder_check": {
+        "tool": "lsof -nP +D exact target",
+        "exit": 1,
+        "stdout_empty": true,
+        "stderr": ""
+      },
+      "final_stage_files": {
+        "files": 13,
+        "links": 2,
+        "dirs": 10
+      },
+      "ready_for_exact_no_follow_retirement": true,
+      "final_preview_at_utc": "2026-10-09T02:47:11.000451+00:00",
+      "exact_target_absent": true,
+      "parent_identity_preserved": true,
+      "retired_owned_objects": {
+        "files": 13,
+        "links": 2,
+        "directories": 10
+      },
+      "retired_regular_file_bytes_metadata": 1670106,
+      "retirement_finished_at_utc": "2026-10-09T02:47:39.995710+00:00",
+      "private_native_generated_files_not_read_or_hashed": true,
+      "failed_evidence_and_public_rollback_sources_preserved": true
     },
     "limits": [
       "Complete canonical rule-read qualification remains unproved; path/token metadata is not a body.",
@@ -6229,6 +6705,107 @@
       "complete_prior_receipt_fields_preserved": true,
       "current_recipe_lineage_digest_match": true,
       "all_eight_goal_groups_preserved": true
-    }
+    },
+    "native_backup_accepted": {
+      "original_library_backup_HEAD": "a7badb1f439932a4a004c9b6b5b984522fa1f639",
+      "original_device_local_identity_retained": true,
+      "native_auto_backup_observed": true,
+      "preceding_native_commit_attempt": "Nothing to commit after automatic backup completed; no manual identity/history change",
+      "preceding_remote_head_hold": "Remote main still 2dbb179 at first check; failure retained, not claimed backed up",
+      "native_push_first_error": "SSH permission denied publickey; exact process terminal; no unchanged authentication retry",
+      "supported_recovery": "Same original Manager git push, invocation-only native Git exact URL rewrite to existing gh HTTPS helper; no remote configuration write, no key read or new wrapper",
+      "original_remote_url_preserved": "git@github.com:HengYangDS/personal-agent-skills-library.git",
+      "remote_main_matches": true,
+      "complete_changed_library_body_equal": true,
+      "blob": "8890040a21d90476ca6010cf65d26f8053cb47ee",
+      "bytes": 16607,
+      "sha256": "cdf982d0cdc7c059269e16090bae563fe50d55e197e0cc6d3ae37b4399bcd632",
+      "current_library_tracked_clean": true,
+      "scope": "Exact changed native backup body; no broader new remote acceptance or foreign runtime cache claim"
+    },
+    "observed_concurrent_foreign_runtime": [
+      {
+        "name": "mac-computer-use",
+        "path": ".build/.lock",
+        "before": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "type": "file",
+          "bytes": 5,
+          "sha256": "a0d0a2c782d220cc2f60247b8b8423ac253c14e80830d42289ca31282869473b"
+        },
+        "after": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "type": "file",
+          "bytes": 5,
+          "sha256": "c509f31eabf371c5160663b242a755ba36a94ef5dd479f2fe3361be78838b503"
+        }
+      },
+      {
+        "name": "mac-computer-use",
+        "path": ".build/out/Intermediates.noindex/XCBuildData/build.db",
+        "before": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "type": "file",
+          "bytes": 892928,
+          "sha256": "42ea9ba7cf18889c647ae6cddb2bfa14674df8250852721a0e12c1242c194ac4"
+        },
+        "after": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "type": "file",
+          "bytes": 892928,
+          "sha256": "36f6497be6ec591b73989477695a94e74b2008a9fe42c69f0d9dda1cea49b913"
+        }
+      },
+      {
+        "name": "mac-computer-use",
+        "path": ".build/out/ModuleCache.noindex/Session.modulevalidation",
+        "before": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "type": "file",
+          "bytes": 190,
+          "sha256": "c865cc9fc61c28ef2d109cfdf20a4ea763da3d50b9db5d6e531282e629d2854c"
+        },
+        "after": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "type": "file",
+          "bytes": 191,
+          "sha256": "f7e053ac26e59db22c72ee66ea096d00ce03aec47cbb38234021dbda3f793614"
+        }
+      },
+      {
+        "name": "mac-computer-use",
+        "path": ".build/out/SDKStatCaches.noindex/macosx27.0-26A425-a0facfad118c1a7a18f0aad9463f65497231f6df4def33e022ae2eb8f782df1a.sdkstatcache",
+        "before": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "type": "file",
+          "bytes": 15291804,
+          "sha256": "1182dac4e648ea53779ce891853c55ad80ddbb42f3b20b42facac7f5707ec921"
+        },
+        "after": {
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "type": "file",
+          "bytes": 15291804,
+          "sha256": "358d6a83d285dc189b091740e4ae169d5f810f1b07a317c8bce73f930b8ff025"
+        }
+      }
+    ],
+    "unproved_scope_unchanged": "No original rule-read or warm user tool invocation accepted; no all-agent behavior, spontaneous external selection or whole-goal completion.",
+    "closeout_updated_at_utc": "2026-10-09T02:46:49.042105+00:00"
   }
 }
