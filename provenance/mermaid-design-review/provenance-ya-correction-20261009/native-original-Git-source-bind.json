@@ -1,0 +1,49 @@
+[
+  {
+    "label": "original-source-dry-run",
+    "argv": [
+      "/opt/homebrew/bin/gtimeout",
+      "-k",
+      "2s",
+      "35s",
+      "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "--json",
+      "--skills-root",
+      "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+      "skills",
+      "set-source",
+      "df8581e4-289e-4857-8398-9f4ec32a15ab",
+      "--git-url",
+      "https://github.com/HengYangDS/personal-agent-skills.git",
+      "--subpath",
+      "skills/mermaid-design-review",
+      "--dry-run"
+    ],
+    "exit": 0,
+    "stdout": "{\"skill_id\":\"df8581e4-289e-4857-8398-9f4ec32a15ab\",\"name\":\"mermaid-design-review\",\"previous_source_type\":\"local\",\"previous_source_ref\":\"/Users/yheng/projects/personal-agent-skills/skills/mermaid-design-review\",\"clone_url\":\"https://github.com/HengYangDS/personal-agent-skills.git\",\"subpath\":\"skills/mermaid-design-review\",\"branch\":null,\"revision\":\"66b2eb0bba3c68b7fbd51cefd724c7e812b68047\",\"content_changed\":false,\"dry_run\":true}\n",
+    "stderr": ""
+  },
+  {
+    "label": "original-source-rebind",
+    "argv": [
+      "/opt/homebrew/bin/gtimeout",
+      "-k",
+      "2s",
+      "35s",
+      "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "--json",
+      "--skills-root",
+      "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+      "skills",
+      "set-source",
+      "df8581e4-289e-4857-8398-9f4ec32a15ab",
+      "--git-url",
+      "https://github.com/HengYangDS/personal-agent-skills.git",
+      "--subpath",
+      "skills/mermaid-design-review"
+    ],
+    "exit": 0,
+    "stdout": "{\"skill_id\":\"df8581e4-289e-4857-8398-9f4ec32a15ab\",\"name\":\"mermaid-design-review\",\"previous_source_type\":\"local\",\"previous_source_ref\":\"/Users/yheng/projects/personal-agent-skills/skills/mermaid-design-review\",\"clone_url\":\"https://github.com/HengYangDS/personal-agent-skills.git\",\"subpath\":\"skills/mermaid-design-review\",\"branch\":null,\"revision\":\"66b2eb0bba3c68b7fbd51cefd724c7e812b68047\",\"content_changed\":false,\"dry_run\":false}\n",
+    "stderr": ""
+  }
+]
