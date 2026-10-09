@@ -1,0 +1,14 @@
+{
+  "record_type": "Preserved original remote-readback caller option failure",
+  "original_terminal": {
+    "chunk_id": "558db5",
+    "wall_time_seconds": 5.459e-06,
+    "exit_code": 1,
+    "original_token_count": 112,
+    "output": "Traceback (most recent call last):\n  File \"<stdin>\", line 24, in <module>\n  File \"/opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['git', 'diff-tree', '--no-commit-id', '--name-only', '-rz', '170f019ced16c54618ce0b72370fac4a909d4bcf']' returned non-zero exit status 129.\n"
+  },
+  "cause": "git diff-tree combined -rz flags refused at exit 129; no publisher, source, forge or authentication failure",
+  "source_and_signed_publication_unchanged": true,
+  "correction": "Use original git diff --name-only -z exact-parent exact-HEAD for changed-path selection",
+  "whole_goal_complete": false
+}
