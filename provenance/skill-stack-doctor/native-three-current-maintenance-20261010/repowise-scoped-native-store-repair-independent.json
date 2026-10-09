@@ -1,0 +1,522 @@
+{
+  "record_type": "Independent original bounded RepoWise store-repair evidence and current registered selected-source qualification",
+  "at_utc": "2026-10-09T20:30:00Z",
+  "original_owner_thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+  "original_receipt": {
+    "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-store-repair-accepted-20261009T2018Z.json",
+    "bytes": 13896,
+    "sha256": "32e4fadf89783914a07d645d8e352e25f9de71a9784fe650a6f784730d32fcd3",
+    "complete_original_body": {
+      "observed_at_utc": "2026-10-09T20:22:13.029886+00:00",
+      "scope": "original native targeted doctor repair, current SQL/FTS/vector alignment and same registered selected context, not full generation/source freshness",
+      "original_init_exit124_preserved": true,
+      "original_session61471_closed": true,
+      "actual_repair_command": [
+        "/Users/yheng/.local/bin/repowise",
+        "doctor",
+        "--repair",
+        "--no-workspace",
+        "/Users/yheng/.hermes/hermes-agent"
+      ],
+      "repair_exit": 0,
+      "repaired_FTS_entries": 2549,
+      "repaired_real_vector_entries": 120,
+      "repaired_total": 2669,
+      "same_embedder": "ollama/qwen3-embedding:8b/4096",
+      "actual_post_native_doctor_ok": true,
+      "actual_post_native_checks": [
+        {
+          "name": "Git repository",
+          "ok": true,
+          "detail": "/Users/yheng/.hermes/hermes-agent"
+        },
+        {
+          "name": ".repowise/ directory",
+          "ok": true,
+          "detail": "/Users/yheng/.hermes/hermes-agent/.repowise"
+        },
+        {
+          "name": "Post-commit hook",
+          "ok": true,
+          "detail": "not installed; the index updates only when you run 'repowise update' ('repowise hook install' turns auto-sync on)"
+        },
+        {
+          "name": "Database",
+          "ok": true,
+          "detail": "15886 pages"
+        },
+        {
+          "name": "state.json",
+          "ok": true,
+          "detail": "last_sync: —"
+        },
+        {
+          "name": "Store format",
+          "ok": true,
+          "detail": "Current"
+        },
+        {
+          "name": "Providers",
+          "ok": true,
+          "detail": "Implementations loaded: anthropic, claude_cli, codex_cli, deepseek, edenai, gemini, kimi, litellm, mock, ollama, openai, opencode, openrouter"
+        },
+        {
+          "name": "Provider config",
+          "ok": true,
+          "detail": "No misconfigured provider keys"
+        },
+        {
+          "name": "LLM provider",
+          "ok": true,
+          "detail": "None configured — prose degrades to a structural wiki; set a key or pass --provider"
+        },
+        {
+          "name": "Hosted account",
+          "ok": true,
+          "detail": "Not signed in (optional: repowise login). Publish this repo free: repowise publish"
+        },
+        {
+          "name": "Stale pages",
+          "ok": true,
+          "detail": "0 stale"
+        },
+        {
+          "name": "SQL ↔ Vector Store",
+          "ok": true,
+          "detail": "in sync"
+        },
+        {
+          "name": "SQL ↔ FTS Index",
+          "ok": true,
+          "detail": "in sync"
+        },
+        {
+          "name": "Coordinator drift",
+          "ok": true,
+          "detail": "SQL=15888, Vector=15886, Drift=0.0%"
+        },
+        {
+          "name": "Distill config",
+          "ok": true,
+          "detail": "valid"
+        },
+        {
+          "name": "Omission store",
+          "ok": true,
+          "detail": "0.4 MB (cap 50 MB)"
+        },
+        {
+          "name": "Distill rewrite hook",
+          "ok": true,
+          "detail": "not installed (opt-in: repowise hook rewrite install)"
+        },
+        {
+          "name": "Claude Code MCP entry",
+          "ok": true,
+          "detail": "not registered (repowise init registers it)"
+        },
+        {
+          "name": "MCP server responds",
+          "ok": true,
+          "detail": "not registered - nothing to launch"
+        },
+        {
+          "name": "Agent: claude-code",
+          "ok": true,
+          "detail": "repowise is not registered with Claude Code."
+        },
+        {
+          "name": "Agent: codex",
+          "ok": true,
+          "detail": "The distill rewrite hook is not installed for Codex."
+        },
+        {
+          "name": "Agent: vscode",
+          "ok": true,
+          "detail": "VS Code wiring is workspace-local; run this from a repo to check it."
+        },
+        {
+          "name": "Agent: cursor",
+          "ok": true,
+          "detail": "Cursor wiring is workspace-local; run this from a repo to check it."
+        },
+        {
+          "name": "Agent: opencode",
+          "ok": true,
+          "detail": "OpenCode is not wired at user scope; workspace wiring is repo-local, so run this from a repo to check that half."
+        },
+        {
+          "name": "Agent: hermes",
+          "ok": true,
+          "detail": "Hermes is not wired at user scope; the managed AGENTS.md block is repo-local, so run this from a repo to check that half."
+        }
+      ],
+      "stored_vector_acceptance": {
+        "rows": 15886,
+        "dimensions": 4096,
+        "all_finite": true,
+        "all_nonzero": true,
+        "unique_page_ids": true,
+        "current_all_embeddings_fidelity": false
+      },
+      "actual_registered_context": {
+        "same_original_connection": true,
+        "target": "tools/mcp_tool_discovery.py",
+        "indexed_commit": "5ccb59b09523",
+        "usable_current_selected_source": true,
+        "not_all_pages_or_broad_rollout": true
+      },
+      "current_full_page_rows_unchanged": true,
+      "page_rows_sha256": "8299ecc832237c47975df9967160af172a445c7cb00dcb69c55c05dc23f30ff7",
+      "native_protected_table_counts_unchanged": {
+        "conversations": 0,
+        "chat_messages": 0,
+        "answer_cache": 0,
+        "action_states": 0,
+        "decision_records": 2,
+        "llm_costs": 0,
+        "coverage_files": 0,
+        "coverage_ingests": 0,
+        "test_coverage": 0
+      },
+      "protected_files": [
+        {
+          "preimage": {
+            "path": "/Users/yheng/.hermes/hermes-agent/.repowise/config.yaml",
+            "bytes": 216,
+            "sha256": "99e64bad262607336ddee1185db656c73506aebfb57329691b6def85efd4bfca",
+            "mode": "0o644",
+            "uid": 501,
+            "gid": 20,
+            "inode": 3208262767
+          },
+          "current": {
+            "path": "/Users/yheng/.hermes/hermes-agent/.repowise/config.yaml",
+            "bytes": 216,
+            "sha256": "99e64bad262607336ddee1185db656c73506aebfb57329691b6def85efd4bfca",
+            "mode": "0o644",
+            "uid": 501,
+            "gid": 20
+          },
+          "equal": true,
+          "qualification": null
+        },
+        {
+          "preimage": {
+            "path": "/Users/yheng/.hermes/hermes-agent/.repowise/state.json",
+            "bytes": 3855,
+            "sha256": "3b1b5b09111368d38f6481e2e638d57a58981ed09afb216d15acdc239e58979f",
+            "mode": "0o600",
+            "uid": 501,
+            "gid": 20,
+            "inode": 3215996668
+          },
+          "current": {
+            "path": "/Users/yheng/.hermes/hermes-agent/.repowise/state.json",
+            "bytes": 3855,
+            "sha256": "3b1b5b09111368d38f6481e2e638d57a58981ed09afb216d15acdc239e58979f",
+            "mode": "0o600",
+            "uid": 501,
+            "gid": 20
+          },
+          "equal": true,
+          "qualification": null
+        },
+        {
+          "preimage": {
+            "path": "/Users/yheng/.hermes/hermes-agent/.repowise/.update.lock",
+            "bytes": 157,
+            "sha256": "42dee09c5ed850bd0f05f91cf8c07b123e7d9022380530e1d40e9508ea93bb61",
+            "mode": "0o644",
+            "uid": 501,
+            "gid": 20,
+            "inode": 3249947470
+          },
+          "current": {
+            "path": "/Users/yheng/.hermes/hermes-agent/.repowise/.update.lock",
+            "bytes": 157,
+            "sha256": "42dee09c5ed850bd0f05f91cf8c07b123e7d9022380530e1d40e9508ea93bb61",
+            "mode": "0o644",
+            "uid": 501,
+            "gid": 20
+          },
+          "equal": true,
+          "qualification": null
+        },
+        {
+          "preimage": {
+            "path": "/Users/yheng/.hermes/hermes-agent/.repowise/episodes/episodes.db",
+            "bytes": 57344,
+            "sha256": "8d7fe7636e97e7cfc40c299694961282d0264e85bb0878d1e6a3ddf139b0b942",
+            "mode": "0o644",
+            "uid": 501,
+            "gid": 20,
+            "inode": 3208245882
+          },
+          "current": {
+            "path": "/Users/yheng/.hermes/hermes-agent/.repowise/episodes/episodes.db",
+            "bytes": 57344,
+            "sha256": "8d7fe7636e97e7cfc40c299694961282d0264e85bb0878d1e6a3ddf139b0b942",
+            "mode": "0o644",
+            "uid": 501,
+            "gid": 20
+          },
+          "equal": true,
+          "qualification": null
+        },
+        {
+          "preimage": {
+            "path": "/Users/yheng/.hermes/hermes-agent/.repowise/omissions/omissions.db",
+            "bytes": 471040,
+            "sha256": "3e0ebb159b17535f89a3c4715a80727e5da183a06c6161a47bad416ab9983f7e",
+            "mode": "0o644",
+            "uid": 501,
+            "gid": 20,
+            "inode": 3208262757
+          },
+          "current": {
+            "path": "/Users/yheng/.hermes/hermes-agent/.repowise/omissions/omissions.db",
+            "bytes": 471040,
+            "sha256": "fbd289b4ef6754f277077432b8b30656667de245615e3144a43503e1299c98c3",
+            "mode": "0o644",
+            "uid": 501,
+            "gid": 20
+          },
+          "equal": false,
+          "qualification": "native mutable omissions savings metadata from registered get_context calls, not private/source authority"
+        },
+        {
+          "preimage": {
+            "path": "/Users/yheng/.hermes/hermes-agent/.repowise/omissions/transcript-cursors.json",
+            "bytes": 10857,
+            "sha256": "4ceba58931c55cc1bd400515fb0baa3acfffcf1f03fe73ad216bdc4cb5d7890e",
+            "mode": "0o644",
+            "uid": 501,
+            "gid": 20,
+            "inode": 3208262761
+          },
+          "current": {
+            "path": "/Users/yheng/.hermes/hermes-agent/.repowise/omissions/transcript-cursors.json",
+            "bytes": 10857,
+            "sha256": "4ceba58931c55cc1bd400515fb0baa3acfffcf1f03fe73ad216bdc4cb5d7890e",
+            "mode": "0o644",
+            "uid": 501,
+            "gid": 20
+          },
+          "equal": true,
+          "qualification": null
+        }
+      ],
+      "source_HEAD": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+      "source_tree": "a7e740a2ede0998a19d9867ef6af57bb3d034fad",
+      "tracked_source_clean": true,
+      "physical_stale_lock_retained": true,
+      "native_effective_lock": null,
+      "original_writer18330_absent": true,
+      "source_config_hooks_credential_history_and_model_choices_not_changed": true,
+      "preserved_recovery_archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/original-native-index-recovery.tar",
+      "required_failure_evidence": [
+        "native-streaming-init.exit",
+        "native-streaming-init.stderr",
+        "native-terminal-doctor-20261009T2011Z.stdout"
+      ],
+      "whole_index_generation_complete": false,
+      "remaining": "Current complete-source aggregate pages and upgraded state provenance; decision-model/history boundaries, same consumer full semantic query and recovery; old physical dead-holder lock ignored by original native liveness contract, next original updater performs native acquisition/cleanup",
+      "cleanup": "No temporary service, source copy, model substitution or manual lock deletion; original targeted writer exited; unique failed and recovery evidence kept with consumer/date",
+      "review_owner": "Hermes installation/index writer019f73f9, independent Skills owner019f746f",
+      "review_date_utc": "2026-10-10",
+      "evidence": [
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-original-writer-terminal-20261009T2011Z.json",
+          "bytes": 13263,
+          "sha256": "b58b7ed1838f850d08b353965c2785f08ffd90f6c5de826c878c6b782c18e4f6",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-store-repair-preview-20261009T2014Z.json",
+          "bytes": 4048,
+          "sha256": "0ac9237eacb56fb4ecc6f9b013edb0a9bfc652a6828a2435b7284eaa6523321b",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-store-repair-20261009T2014Z.stdout",
+          "bytes": 6895,
+          "sha256": "71840723f5a87c65a5c8169ba68cff047444da080b1f5c410d0eefa8f8895998",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-store-repair-20261009T2014Z.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-store-repair-20261009T2014Z.exit",
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-store-repair-post-doctor-20261009T2015Z.stdout",
+          "bytes": 3346,
+          "sha256": "1945dc717da5c39d9d672aa779a97e07a5391d69d4b78355d2046c6f574290a0",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-store-repair-post-doctor-20261009T2015Z.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-store-repair-post-doctor-20261009T2015Z.exit",
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-store-repair-registered-context-20261009T2015Z.json",
+          "bytes": 8210,
+          "sha256": "c8d14ae90ee6ae0faf969ae6986387f707882cba67a1d6d3f3ab48d0b2bca925",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        }
+      ],
+      "whole_goal_complete": false
+    }
+  },
+  "all9_complete_public_records_hash_verified": true,
+  "source_HEAD_current_exact": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+  "source_tree_current_exact": "a7e740a2ede0998a19d9867ef6af57bb3d034fad",
+  "selected_full_source": {
+    "path": "/Users/yheng/.hermes/hermes-agent/tools/mcp_tool_discovery.py",
+    "bytes": 44720,
+    "sha256": "01d977547d3871bd1e9dd2b2ae5af4fa3212e6e126c8eb68ed770329ee39e83d",
+    "module_level_AST_functions": 38
+  },
+  "original_same_registered_connection": {
+    "tool": "mcp__repowise_hermes_readonly__get_context",
+    "args": {
+      "repo": "/Users/yheng/.hermes/hermes-agent",
+      "targets": [
+        "tools/mcp_tool_discovery.py"
+      ],
+      "include": [
+        "symbols",
+        "skeleton",
+        "full_doc"
+      ],
+      "compact": true
+    },
+    "complete_native_result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"targets\":{\"tools/mcp_tool_discovery.py\":{\"type\":\"file\",\"path\":\"tools/mcp_tool_discovery.py\",\"docs\":{\"title\":\"File: tools/mcp_tool_discovery.py\",\"summary\":\"Connecting and discovery for tools.mcp_tool: per-server connect cooldown, connect / lazy-start / recycled-stdio wake-up, `register_mcp_servers` / `discover_mcp_tools` and the status / probe public API.\",\"content_md\":\"# tools/mcp_tool_discovery.py\\n\\n## Overview\\n\\nConnecting and discovery for tools.mcp_tool: per-server connect cooldown, connect /\\nlazy-start / recycled-stdio wake-up, `register_mcp_servers` / `discover_mcp_tools` and\\nthe status / probe public API. Origin state (`_servers`, `_lock`, the loop, patchable\\nhelpers) is read through `_core` so `mock.patch(\\\"tools.mcp_tool.X\\\")` keeps working.\\n\\nIt defines `register_mcp_servers`, `discover_mcp_tools`, `reconcile_mcp_servers_with_config` and 7 more. It is imported by 46 files (23 of them tests). Of the others, 7 are in `hermes_cli`. It imports 14 files from this repository. 10 of them are in `tools`. It belongs to the Utility layer, and other layers import it.\\n\\n## Public API\\n\\n- `def register_mcp_servers(servers: Dict[str, dict]) -> List[str]`: Connect `{name: config}` servers and register their tools; idempotent for connected names, `enabled: false` skipped without disconnecting.\\n- `def discover_mcp_tools(allowed_mcp_names: Optional[List[str]] = None) -> List[str]`: Entry point: load config, connect servers, register tools.\\n- `def reconcile_mcp_servers_with_config() -> Dict[str, List[str]]`: Bring the live server set in step with `mcp_servers` as it is on disk NOW: tear down servers that were removed from config or set `enabled:`…\\n- `def mcp_servers_awaiting_connect() -> List[str]`: Enabled `mcp_servers` entries the current registry scope has no live, connecting or lazy registration for, whose connect cooldown has lapse…\\n- `def is_mcp_tool_parallel_safe(tool_name: str) -> bool`: True when the tool's server opted into `supports_parallel_tool_calls` (provenance captured at registration, never the ambiguous `mcp__{serv`…\\n- `def get_mcp_status(configured: Optional[Dict[str, dict]] = None, *, include_runtime: bool = True) -> List[dict]`: Per-server status dicts for banner/TUI: name, transport, tools, connected, disabled, status (connected / disabled / connecting / failed / l…\\n- `def mcp_server_reconnecting(name: str) -> bool`: True when this profile's connection to *name* connected once in this process and is now between sessions (degraded/parked) after a transien…\\n- `def probe_mcp_server_tools() -> Dict[str, List[tuple]]`: Connect each enabled server, list `(tool_name, description)`, disconnect; nothing is registered and failed servers are omitted.\\n- `def has_registered_mcp_tools() -> bool`: True if any MCP server has registered TOOLS (not merely connected), so the per-turn refresh hook stays idle for zero-tool servers.\\n- `def get_registered_mcp_server_names() -> set`: Server names that registered at least one tool (live, filtered — not config.yaml).\\n\\nAlso defined: `logger = logging.getLogger(\\\"tools.mcp_tool\\\")`.\\n\\n## Used by\\n\\n- `hermes_cli/banner.py`, `hermes_cli/cli_info_mixin.py`, `hermes_cli/main.py`, `hermes_cli/mcp_config.py`, `hermes_cli/mcp_startup.py`, `hermes_cli/plugins_activation_live.py`, `hermes_cli/tools_config_mcp.py`\\n- `tests/hermes_cli/test_banner.py`, `tests/hermes_cli/test_banner_skills_width.py`, `tests/hermes_cli/test_mcp_config.py`, `tests/hermes_cli/test_mcp_security.py`, `tests/hermes_cli/test_mcp_startup.py`\\n- `gateway/run.py`, `gateway/run_profile_reconcile.py`, `gateway/run_turn.py`, `gateway/session.py`\\n- `agent/tool_dispatch_helpers.py`, `agent/turn_context.py`\\n- `cron/scheduler.py`, `cron/scheduler_preflight.py`\\n- `tests/gateway/test_gateway_mcp_oauth_unattended.py`, `tests/gateway/test_multiplex_mcp_discovery.py`\\n- `acp_adapter/server.py`\\n- `tests/agent/test_local_tool_batches.py`\\n- `tests/tools/test_mcp_bridge_single_failure.py`\\n\\n_and 21 more._\\n\\n## Depends on\\n\\n- `tools/mcp_tool_common.py`, `tools/mcp_tool_config.py`, `tools/mcp_tool_errors.py`, `tools/mcp_tool_lifecycle.py`, `tools/mcp_tool_loop.py`, `tools/mcp_tool_registration.py`, `tools/mcp_tool_schema.py`, `tools/mcp_tool_scope.py`, `tools/mcp_schema_cache.py`, `tools/interrupt.py`\\n- `hermes_cli/config.py`, `hermes_cli/env_loader.py`\\n- `agent/secret_scope.py`\\n- `tui_gateway/launch_profile_policy.py`\\n\\n## Questions this page answers\\n\\n- What does `tools/mcp_tool_discovery.py` export?\\n- Where is `register_mcp_servers` defined?\\n- What imports `tools/mcp_tool_discovery.py`?\\n\\n---\\n\\n*Generated from parsed code, the import graph and git history.*\"},\"hotspot\":false,\"freshness\":{\"confidence_score\":1.0,\"freshness_status\":\"fresh\",\"is_stale\":false},\"architectural_layer\":{\"name\":\"Utility\",\"description\":\"\",\"role\":\"edge_connector\"},\"skeleton\":{\"mode\":\"smart\",\"tokens\":2057,\"full_tokens\":11174,\"pct_of_full\":18.4,\"bodies_kept\":[],\"text\":\"\\\"\\\"\\\"Connecting and discovery for tools.mcp_tool: per-server connect cooldown, connect /\\nlazy-start / recycled-stdio wake-up, ``register_mcp_servers`` / ``discover_mcp_tools`` and\\nthe status / probe public API. Origin state (``_servers``, ``_lock``, the loop, patchable\\nhelpers) is read through ``_core`` so ``mock.patch(\\\"tools.mcp_tool.X\\\")`` keeps working.\\\"\\\"\\\"\\n\\nfrom __future__ import annotations\\n\\nimport asyncio\\nimport logging\\nimport time\\nfrom contextlib import contextmanager\\nfrom pathlib import Path\\nfrom typing import Dict, List, Optional, Set, Tuple\\nfrom tools.mcp_tool_common import _core, _parse_boolish, mcp_server_enabled\\nfrom tools import mcp_tool_config as _config\\nfrom tools import mcp_tool_errors as _errors\\nfrom tools import mcp_tool_lifecycle as _lifecycle\\nfrom tools import mcp_tool_loop as _loop\\nfrom tools import mcp_tool_registration as _registration\\nfrom tools.mcp_tool_schema import MCP_TOOL_NAME_PREFIX\\nfrom tools.mcp_tool_scope import _key_name, _key_scope, _key_visible_in_scope, _resolve_server_key, _server_key\\n\\nlogger = logging.getLogger(\\\"tools.mcp_tool\\\")\\n\\n# Default max concurrent MCP server connections per discovery pass (one unbounded\\n# `asyncio.gather` spawned every server's subprocess tree simultaneously); config.yaml\\n# ``mcp.discovery_concurrency`` overrides it, 0 = unlimited (#117373).\\n_DISCOVERY_CONNECT_CONCURRENCY = 4\\n\\n\\ndef _discovery_connect_concurrency() -> int:\\n    \\\"\\\"\\\"``mcp.discovery_concurrency`` from config (0 = unlimited); a non-integer or negative value\\n    ... 11 lines (33-43)\\n\\n\\ndef _record_connect_failure(server_name: str) -> None:\\n    \\\"\\\"\\\"Stamp a geometric, capped retry cooldown after a failed connect (under ``_lock``).\\\"\\\"\\\"\\n    ... 5 lines (48-52)\\n\\n\\ndef _clear_connect_failure(server_name: str) -> None:\\n    \\\"\\\"\\\"Clear the connect-cooldown state after a successful connection.\\\"\\\"\\\"\\n    ... 3 lines (57-59)\\n\\n\\ndef _connect_cooldown_active(server_name: str) -> bool:\\n    \\\"\\\"\\\"True if ``server_name`` is still within its retry cooldown (this scope's connection: one\\n    ... 3 lines (64-66)\\n\\n\\ndef _owner_scope_home() -> Optional[Path]:\\n    \\\"\\\"\\\"The profile home whose secret scope MCP credential reads must resolve under, or None for a\\n    ... 12 lines (71-82)\\n\\n\\nasync def _install_owner_secret_scope():\\n    \\\"\\\"\\\"Bind the connection OWNER's profile secret scope when the caller has none; else None.\\n... 13 lines (87-99)\\n\\n\\n_HYDRATE_RETRY_INTERVAL_SEC = 30.0\\n_hydrate_retry_after: Dict[str, float] = {}\\n\\n\\ndef _owner_secret_mapping(home: Path) -> Dict[str, str]:\\n    \\\"\\\"\\\"The owner's FRESH secret mapping. The launch profile's is ``launch_secret_scope`` (its files\\n    ... 16 lines (108-123)\\n\\n\\n@contextmanager\\ndef _owner_secret_scope():\\n    \\\"\\\"\\\"Sync twin of :func:`_install_owner_secret_scope` for the config load in the caller's thread.\\n... 15 lines (129-143)\\n\\n\\nasync def _connect_server(name: str, config: dict) -> _core.MCPServerTask:\\n    \\\"\\\"\\\"Create an MCPServerTask, start it, return once ready (tear down with ``server.shutdown()``\\n    ... 32 lines (148-179)\\n\\n\\ndef _request_lazy_reconnect(server_name: str, server: _core.MCPServerTask) -> bool:\\n    \\\"\\\"\\\"Wake a recycled stdio server and wait briefly for a fresh session.\\\"\\\"\\\"\\n    ... 23 lines (184-206)\\n\\n\\ndef _resolve_server_lazy(name: str, config: dict) -> bool:\\n    \\\"\\\"\\\"True when ``mcp_servers.<name>.lazy`` defers connect to first tool use (default off).\\n... 5 lines (211-215)\\n\\n\\ndef _note_connect_failure(name: str, exc: BaseException) -> str:\\n    \\\"\\\"\\\"Record a failed connect (under ``_lock``): error text for status, cooldown stamp.\\\"\\\"\\\"\\n    ... 7 lines (220-226)\\n\\n\\ndef _stderr_tail_note(name: str) -> str:\\n    \\\"\\\"\\\"Operator-facing stderr tail for a connect-failure log line (#125300).\\n... 10 lines (231-240)\\n\\n\\ndef _note_connect_success(name: str) -> None:\\n    \\\"\\\"\\\"Clear connecting/error/cooldown state after a successful connect (under ``_lock``).\\\"\\\"\\\"\\n    ... 5 lines (245-249)\\n\\n\\ndef _adopt_server(name: str, server: _core.MCPServerTask) -> None:\\n    \\\"\\\"\\\"Publish *server* into ``_servers`` under the connecting scope's key (under ``_lock``).\\\"\\\"\\\"\\n    ... 4 lines (254-257)\\n\\n\\ndef _ensure_lazy_server_connected(server_name: str) -> bool:\\n    \\\"\\\"\\\"Connect a lazily-registered server on demand (sync; blocks). Honours the cooldown and the\\n    ... 41 lines (262-302)\\n\\n\\ndef _get_connected_server_for_call(server_name: str) -> Optional[_core.MCPServerTask]:\\n    \\\"\\\"\\\"Return a connected server; the single first-use connect point for lazy servers and\\n    ... 17 lines (307-323)\\n\\n\\nasync def _discover_and_register_server(name: str, config: dict) -> List[str]:\\n    \\\"\\\"\\\"Connect one server, register its tools; return the registered names.\\\"\\\"\\\"\\n    ... 29 lines (328-356)\\n\\n\\ndef _select_new_servers(servers: Dict[str, dict]) -> Dict[str, dict]:\\n    \\\"\\\"\\\"Pick connect candidates (enabled, not connected/connecting/lazy, not in backoff) and\\n    ... 35 lines (361-395)\\n\\n\\ndef _register_lazy_from_cache(new_servers: Dict[str, dict]) -> Tuple[Dict[str, dict], int, int]:\\n    \\\"\\\"\\\"Register ``lazy: true`` servers from a valid schema-cache entry without connecting\\n    ... 30 lines (400-429)\\n\\n\\nasync def _discover_all(new_servers: Dict[str, dict]) -> None:\\n    \\\"\\\"\\\"Connect every candidate concurrently; record per-server outcome.\\n... 27 lines (434-460)\\n\\n\\ndef _run_discovery_pass(new_servers: Dict[str, dict]) -> None:\\n    \\\"\\\"\\\"Run ``_discover_all`` on the MCP loop with the interrupt flag parked; clean up\\n    ... 37 lines (465-501)\\n\\n\\ndef _connected_summary(names, *, lazy_tools: int = 0,\\n                       lazy_servers: int = 0) -> Tuple[int, int, List[Tuple[str, str]]]:\\n    \\\"\\\"\\\"(tool count, connected count, ``[(failed name, reason)]``) for candidate names, plus lazy\\n    ... 10 lines (507-516)\\n\\n\\ndef _log_summary(prefix: str, names, **lazy) -> None:\\n    \\\"\\\"\\\"Log ``<prefix> N tool(s) from M server(s) (K failed: name (reason), ...)`` when anything\\n    ... 12 lines (521-532)\\n\\n\\ndef register_mcp_servers(servers: Dict[str, dict]) -> List[str]:\\n    \\\"\\\"\\\"Connect ``{name: config}`` servers and register their tools; idempotent for connected\\n    ... 11 lines (537-547)\\n\\n\\ndef _register_mcp_servers(servers: Dict[str, dict]) -> List[str]:\\n    ... 19 lines (551-569)\\n\\n\\ndef _acquire_discovery_lock_with_retry():\\n    \\\"\\\"\\\"Cross-process guard: a lock loser waits for the holder then discovers itself; unavailable\\n    ... 19 lines (574-592)\\n\\n\\ndef discover_mcp_tools(allowed_mcp_names: Optional[List[str]] = None) -> List[str]:\\n    \\\"\\\"\\\"Entry point: load config, connect servers, register tools. [] without the ``mcp``\\n    ... 50 lines (597-646)\\n\\n\\ndef reconcile_mcp_servers_with_config() -> Dict[str, List[str]]:\\n    \\\"\\\"\\\"Bring the live server set in step with ``mcp_servers`` as it is on disk NOW: tear down\\n    ... 29 lines (651-679)\\n\\n\\ndef _awaiting_connect(wanted: Set[str], scope) -> List[str]:\\n    ... 13 lines (683-695)\\n\\n\\ndef mcp_servers_awaiting_connect() -> List[str]:\\n    \\\"\\\"\\\"Enabled ``mcp_servers`` entries the current registry scope has no live, connecting or lazy\\n    ... 7 lines (700-706)\\n\\n\\ndef _forget_lazy_server(key) -> None:\\n    \\\"\\\"\\\"Drop a schema-cache (lazy) registration whose config entry is gone: its cached tools would\\n    ... 7 lines (711-717)\\n\\n\\ndef is_mcp_tool_parallel_safe(tool_name: str) -> bool:\\n    \\\"\\\"\\\"True when the tool's server opted into ``supports_parallel_tool_calls`` (provenance\\n    ... 6 lines (722-727)\\n\\n\\ndef get_mcp_status(configured: Optional[Dict[str, dict]] = None, *, include_runtime: bool = True) -> List[dict]:\\n    \\\"\\\"\\\"Per-server status dicts for banner/TUI: name, transport, tools, connected, disabled,\\n    ... 54 lines (732-785)\\n\\n\\ndef mcp_server_reconnecting(name: str) -> bool:\\n    \\\"\\\"\\\"True when this profile's connection to *name* connected once in this process and is now\\n    ... 13 lines (790-802)\\n\\n\\ndef probe_mcp_server_tools() -> Dict[str, List[tuple]]:\\n    \\\"\\\"\\\"Connect each enabled server, list ``(tool_name, description)``, disconnect; nothing is\\n    ... 31 lines (807-837)\\n\\n\\ndef has_registered_mcp_tools() -> bool:\\n    \\\"\\\"\\\"True if any MCP server has registered TOOLS (not merely connected), so the per-turn\\n    ... 3 lines (842-844)\\n\\n\\ndef get_registered_mcp_server_names() -> set:\\n    \\\"\\\"\\\"Server names that registered at least one tool (live, filtered — not config.yaml).\\\"\\\"\\\"\\n    with _core._lock:\\n        return set(_core._mcp_tool_server_names.values())\\n\",\"verified\":true}}},\"_meta\":{\"index_age_days\":0,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false}}"
+        }
+      ],
+      "structuredContent": {
+        "result": {
+          "_meta": {
+            "embedder_degraded": false,
+            "index_age_days": 0,
+            "indexed_commit": "5ccb59b09523"
+          },
+          "targets": {
+            "tools/mcp_tool_discovery.py": {
+              "architectural_layer": {
+                "description": "",
+                "name": "Utility",
+                "role": "edge_connector"
+              },
+              "docs": {
+                "content_md": "# tools/mcp_tool_discovery.py\n\n## Overview\n\nConnecting and discovery for tools.mcp_tool: per-server connect cooldown, connect /\nlazy-start / recycled-stdio wake-up, `register_mcp_servers` / `discover_mcp_tools` and\nthe status / probe public API. Origin state (`_servers`, `_lock`, the loop, patchable\nhelpers) is read through `_core` so `mock.patch(\"tools.mcp_tool.X\")` keeps working.\n\nIt defines `register_mcp_servers`, `discover_mcp_tools`, `reconcile_mcp_servers_with_config` and 7 more. It is imported by 46 files (23 of them tests). Of the others, 7 are in `hermes_cli`. It imports 14 files from this repository. 10 of them are in `tools`. It belongs to the Utility layer, and other layers import it.\n\n## Public API\n\n- `def register_mcp_servers(servers: Dict[str, dict]) -> List[str]`: Connect `{name: config}` servers and register their tools; idempotent for connected names, `enabled: false` skipped without disconnecting.\n- `def discover_mcp_tools(allowed_mcp_names: Optional[List[str]] = None) -> List[str]`: Entry point: load config, connect servers, register tools.\n- `def reconcile_mcp_servers_with_config() -> Dict[str, List[str]]`: Bring the live server set in step with `mcp_servers` as it is on disk NOW: tear down servers that were removed from config or set `enabled:`…\n- `def mcp_servers_awaiting_connect() -> List[str]`: Enabled `mcp_servers` entries the current registry scope has no live, connecting or lazy registration for, whose connect cooldown has lapse…\n- `def is_mcp_tool_parallel_safe(tool_name: str) -> bool`: True when the tool's server opted into `supports_parallel_tool_calls` (provenance captured at registration, never the ambiguous `mcp__{serv`…\n- `def get_mcp_status(configured: Optional[Dict[str, dict]] = None, *, include_runtime: bool = True) -> List[dict]`: Per-server status dicts for banner/TUI: name, transport, tools, connected, disabled, status (connected / disabled / connecting / failed / l…\n- `def mcp_server_reconnecting(name: str) -> bool`: True when this profile's connection to *name* connected once in this process and is now between sessions (degraded/parked) after a transien…\n- `def probe_mcp_server_tools() -> Dict[str, List[tuple]]`: Connect each enabled server, list `(tool_name, description)`, disconnect; nothing is registered and failed servers are omitted.\n- `def has_registered_mcp_tools() -> bool`: True if any MCP server has registered TOOLS (not merely connected), so the per-turn refresh hook stays idle for zero-tool servers.\n- `def get_registered_mcp_server_names() -> set`: Server names that registered at least one tool (live, filtered — not config.yaml).\n\nAlso defined: `logger = logging.getLogger(\"tools.mcp_tool\")`.\n\n## Used by\n\n- `hermes_cli/banner.py`, `hermes_cli/cli_info_mixin.py`, `hermes_cli/main.py`, `hermes_cli/mcp_config.py`, `hermes_cli/mcp_startup.py`, `hermes_cli/plugins_activation_live.py`, `hermes_cli/tools_config_mcp.py`\n- `tests/hermes_cli/test_banner.py`, `tests/hermes_cli/test_banner_skills_width.py`, `tests/hermes_cli/test_mcp_config.py`, `tests/hermes_cli/test_mcp_security.py`, `tests/hermes_cli/test_mcp_startup.py`\n- `gateway/run.py`, `gateway/run_profile_reconcile.py`, `gateway/run_turn.py`, `gateway/session.py`\n- `agent/tool_dispatch_helpers.py`, `agent/turn_context.py`\n- `cron/scheduler.py`, `cron/scheduler_preflight.py`\n- `tests/gateway/test_gateway_mcp_oauth_unattended.py`, `tests/gateway/test_multiplex_mcp_discovery.py`\n- `acp_adapter/server.py`\n- `tests/agent/test_local_tool_batches.py`\n- `tests/tools/test_mcp_bridge_single_failure.py`\n\n_and 21 more._\n\n## Depends on\n\n- `tools/mcp_tool_common.py`, `tools/mcp_tool_config.py`, `tools/mcp_tool_errors.py`, `tools/mcp_tool_lifecycle.py`, `tools/mcp_tool_loop.py`, `tools/mcp_tool_registration.py`, `tools/mcp_tool_schema.py`, `tools/mcp_tool_scope.py`, `tools/mcp_schema_cache.py`, `tools/interrupt.py`\n- `hermes_cli/config.py`, `hermes_cli/env_loader.py`\n- `agent/secret_scope.py`\n- `tui_gateway/launch_profile_policy.py`\n\n## Questions this page answers\n\n- What does `tools/mcp_tool_discovery.py` export?\n- Where is `register_mcp_servers` defined?\n- What imports `tools/mcp_tool_discovery.py`?\n\n---\n\n*Generated from parsed code, the import graph and git history.*",
+                "summary": "Connecting and discovery for tools.mcp_tool: per-server connect cooldown, connect / lazy-start / recycled-stdio wake-up, `register_mcp_servers` / `discover_mcp_tools` and the status / probe public API.",
+                "title": "File: tools/mcp_tool_discovery.py"
+              },
+              "freshness": {
+                "confidence_score": 1,
+                "freshness_status": "fresh",
+                "is_stale": false
+              },
+              "hotspot": false,
+              "path": "tools/mcp_tool_discovery.py",
+              "skeleton": {
+                "bodies_kept": [],
+                "full_tokens": 11174,
+                "mode": "smart",
+                "pct_of_full": 18.4,
+                "text": "\"\"\"Connecting and discovery for tools.mcp_tool: per-server connect cooldown, connect /\nlazy-start / recycled-stdio wake-up, ``register_mcp_servers`` / ``discover_mcp_tools`` and\nthe status / probe public API. Origin state (``_servers``, ``_lock``, the loop, patchable\nhelpers) is read through ``_core`` so ``mock.patch(\"tools.mcp_tool.X\")`` keeps working.\"\"\"\n\nfrom __future__ import annotations\n\nimport asyncio\nimport logging\nimport time\nfrom contextlib import contextmanager\nfrom pathlib import Path\nfrom typing import Dict, List, Optional, Set, Tuple\nfrom tools.mcp_tool_common import _core, _parse_boolish, mcp_server_enabled\nfrom tools import mcp_tool_config as _config\nfrom tools import mcp_tool_errors as _errors\nfrom tools import mcp_tool_lifecycle as _lifecycle\nfrom tools import mcp_tool_loop as _loop\nfrom tools import mcp_tool_registration as _registration\nfrom tools.mcp_tool_schema import MCP_TOOL_NAME_PREFIX\nfrom tools.mcp_tool_scope import _key_name, _key_scope, _key_visible_in_scope, _resolve_server_key, _server_key\n\nlogger = logging.getLogger(\"tools.mcp_tool\")\n\n# Default max concurrent MCP server connections per discovery pass (one unbounded\n# `asyncio.gather` spawned every server's subprocess tree simultaneously); config.yaml\n# ``mcp.discovery_concurrency`` overrides it, 0 = unlimited (#117373).\n_DISCOVERY_CONNECT_CONCURRENCY = 4\n\n\ndef _discovery_connect_concurrency() -> int:\n    \"\"\"``mcp.discovery_concurrency`` from config (0 = unlimited); a non-integer or negative value\n    ... 11 lines (33-43)\n\n\ndef _record_connect_failure(server_name: str) -> None:\n    \"\"\"Stamp a geometric, capped retry cooldown after a failed connect (under ``_lock``).\"\"\"\n    ... 5 lines (48-52)\n\n\ndef _clear_connect_failure(server_name: str) -> None:\n    \"\"\"Clear the connect-cooldown state after a successful connection.\"\"\"\n    ... 3 lines (57-59)\n\n\ndef _connect_cooldown_active(server_name: str) -> bool:\n    \"\"\"True if ``server_name`` is still within its retry cooldown (this scope's connection: one\n    ... 3 lines (64-66)\n\n\ndef _owner_scope_home() -> Optional[Path]:\n    \"\"\"The profile home whose secret scope MCP credential reads must resolve under, or None for a\n    ... 12 lines (71-82)\n\n\nasync def _install_owner_secret_scope():\n    \"\"\"Bind the connection OWNER's profile secret scope when the caller has none; else None.\n... 13 lines (87-99)\n\n\n_HYDRATE_RETRY_INTERVAL_SEC = 30.0\n_hydrate_retry_after: Dict[str, float] = {}\n\n\ndef _owner_secret_mapping(home: Path) -> Dict[str, str]:\n    \"\"\"The owner's FRESH secret mapping. The launch profile's is ``launch_secret_scope`` (its files\n    ... 16 lines (108-123)\n\n\n@contextmanager\ndef _owner_secret_scope():\n    \"\"\"Sync twin of :func:`_install_owner_secret_scope` for the config load in the caller's thread.\n... 15 lines (129-143)\n\n\nasync def _connect_server(name: str, config: dict) -> _core.MCPServerTask:\n    \"\"\"Create an MCPServerTask, start it, return once ready (tear down with ``server.shutdown()``\n    ... 32 lines (148-179)\n\n\ndef _request_lazy_reconnect(server_name: str, server: _core.MCPServerTask) -> bool:\n    \"\"\"Wake a recycled stdio server and wait briefly for a fresh session.\"\"\"\n    ... 23 lines (184-206)\n\n\ndef _resolve_server_lazy(name: str, config: dict) -> bool:\n    \"\"\"True when ``mcp_servers.<name>.lazy`` defers connect to first tool use (default off).\n... 5 lines (211-215)\n\n\ndef _note_connect_failure(name: str, exc: BaseException) -> str:\n    \"\"\"Record a failed connect (under ``_lock``): error text for status, cooldown stamp.\"\"\"\n    ... 7 lines (220-226)\n\n\ndef _stderr_tail_note(name: str) -> str:\n    \"\"\"Operator-facing stderr tail for a connect-failure log line (#125300).\n... 10 lines (231-240)\n\n\ndef _note_connect_success(name: str) -> None:\n    \"\"\"Clear connecting/error/cooldown state after a successful connect (under ``_lock``).\"\"\"\n    ... 5 lines (245-249)\n\n\ndef _adopt_server(name: str, server: _core.MCPServerTask) -> None:\n    \"\"\"Publish *server* into ``_servers`` under the connecting scope's key (under ``_lock``).\"\"\"\n    ... 4 lines (254-257)\n\n\ndef _ensure_lazy_server_connected(server_name: str) -> bool:\n    \"\"\"Connect a lazily-registered server on demand (sync; blocks). Honours the cooldown and the\n    ... 41 lines (262-302)\n\n\ndef _get_connected_server_for_call(server_name: str) -> Optional[_core.MCPServerTask]:\n    \"\"\"Return a connected server; the single first-use connect point for lazy servers and\n    ... 17 lines (307-323)\n\n\nasync def _discover_and_register_server(name: str, config: dict) -> List[str]:\n    \"\"\"Connect one server, register its tools; return the registered names.\"\"\"\n    ... 29 lines (328-356)\n\n\ndef _select_new_servers(servers: Dict[str, dict]) -> Dict[str, dict]:\n    \"\"\"Pick connect candidates (enabled, not connected/connecting/lazy, not in backoff) and\n    ... 35 lines (361-395)\n\n\ndef _register_lazy_from_cache(new_servers: Dict[str, dict]) -> Tuple[Dict[str, dict], int, int]:\n    \"\"\"Register ``lazy: true`` servers from a valid schema-cache entry without connecting\n    ... 30 lines (400-429)\n\n\nasync def _discover_all(new_servers: Dict[str, dict]) -> None:\n    \"\"\"Connect every candidate concurrently; record per-server outcome.\n... 27 lines (434-460)\n\n\ndef _run_discovery_pass(new_servers: Dict[str, dict]) -> None:\n    \"\"\"Run ``_discover_all`` on the MCP loop with the interrupt flag parked; clean up\n    ... 37 lines (465-501)\n\n\ndef _connected_summary(names, *, lazy_tools: int = 0,\n                       lazy_servers: int = 0) -> Tuple[int, int, List[Tuple[str, str]]]:\n    \"\"\"(tool count, connected count, ``[(failed name, reason)]``) for candidate names, plus lazy\n    ... 10 lines (507-516)\n\n\ndef _log_summary(prefix: str, names, **lazy) -> None:\n    \"\"\"Log ``<prefix> N tool(s) from M server(s) (K failed: name (reason), ...)`` when anything\n    ... 12 lines (521-532)\n\n\ndef register_mcp_servers(servers: Dict[str, dict]) -> List[str]:\n    \"\"\"Connect ``{name: config}`` servers and register their tools; idempotent for connected\n    ... 11 lines (537-547)\n\n\ndef _register_mcp_servers(servers: Dict[str, dict]) -> List[str]:\n    ... 19 lines (551-569)\n\n\ndef _acquire_discovery_lock_with_retry():\n    \"\"\"Cross-process guard: a lock loser waits for the holder then discovers itself; unavailable\n    ... 19 lines (574-592)\n\n\ndef discover_mcp_tools(allowed_mcp_names: Optional[List[str]] = None) -> List[str]:\n    \"\"\"Entry point: load config, connect servers, register tools. [] without the ``mcp``\n    ... 50 lines (597-646)\n\n\ndef reconcile_mcp_servers_with_config() -> Dict[str, List[str]]:\n    \"\"\"Bring the live server set in step with ``mcp_servers`` as it is on disk NOW: tear down\n    ... 29 lines (651-679)\n\n\ndef _awaiting_connect(wanted: Set[str], scope) -> List[str]:\n    ... 13 lines (683-695)\n\n\ndef mcp_servers_awaiting_connect() -> List[str]:\n    \"\"\"Enabled ``mcp_servers`` entries the current registry scope has no live, connecting or lazy\n    ... 7 lines (700-706)\n\n\ndef _forget_lazy_server(key) -> None:\n    \"\"\"Drop a schema-cache (lazy) registration whose config entry is gone: its cached tools would\n    ... 7 lines (711-717)\n\n\ndef is_mcp_tool_parallel_safe(tool_name: str) -> bool:\n    \"\"\"True when the tool's server opted into ``supports_parallel_tool_calls`` (provenance\n    ... 6 lines (722-727)\n\n\ndef get_mcp_status(configured: Optional[Dict[str, dict]] = None, *, include_runtime: bool = True) -> List[dict]:\n    \"\"\"Per-server status dicts for banner/TUI: name, transport, tools, connected, disabled,\n    ... 54 lines (732-785)\n\n\ndef mcp_server_reconnecting(name: str) -> bool:\n    \"\"\"True when this profile's connection to *name* connected once in this process and is now\n    ... 13 lines (790-802)\n\n\ndef probe_mcp_server_tools() -> Dict[str, List[tuple]]:\n    \"\"\"Connect each enabled server, list ``(tool_name, description)``, disconnect; nothing is\n    ... 31 lines (807-837)\n\n\ndef has_registered_mcp_tools() -> bool:\n    \"\"\"True if any MCP server has registered TOOLS (not merely connected), so the per-turn\n    ... 3 lines (842-844)\n\n\ndef get_registered_mcp_server_names() -> set:\n    \"\"\"Server names that registered at least one tool (live, filtered — not config.yaml).\"\"\"\n    with _core._lock:\n        return set(_core._mcp_tool_server_names.values())\n",
+                "tokens": 2057,
+                "verified": true
+              },
+              "type": "file"
+            }
+          }
+        }
+      },
+      "isError": false
+    },
+    "indexed_commit": "5ccb59b09523"
+  },
+  "accepted_scope": "Original writer-executed targeted repair returned 0; complete native post-doctor body equals original 25 checks and reports SQL/vector/FTS in sync. Root verified all9 public bodies, current source HEAD/tree/AST and its exact existing registered selected-source response; no private table read, full generation or embedding-semantic fidelity inference.",
+  "original_writer_vector_observation": {
+    "rows": 15886,
+    "dimensions": 4096,
+    "all_finite": true,
+    "all_nonzero": true,
+    "unique_page_ids": true,
+    "current_all_embeddings_fidelity": false
+  },
+  "original_writer_page_preservation": {
+    "page_rows_sha256": "8299ecc832237c47975df9967160af172a445c7cb00dcb69c55c05dc23f30ff7",
+    "full_rows_unchanged": true,
+    "qualified_as_owner_executed_not_independent_private_row_read": true
+  },
+  "mutable_omissions_qualified": [
+    {
+      "preimage": {
+        "path": "/Users/yheng/.hermes/hermes-agent/.repowise/omissions/omissions.db",
+        "bytes": 471040,
+        "sha256": "3e0ebb159b17535f89a3c4715a80727e5da183a06c6161a47bad416ab9983f7e",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3208262757
+      },
+      "current": {
+        "path": "/Users/yheng/.hermes/hermes-agent/.repowise/omissions/omissions.db",
+        "bytes": 471040,
+        "sha256": "fbd289b4ef6754f277077432b8b30656667de245615e3144a43503e1299c98c3",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      "equal": false,
+      "qualification": "native mutable omissions savings metadata from registered get_context calls, not private/source authority"
+    }
+  ],
+  "preserved_original_exit124_andfailure_records": true,
+  "root_index_service_model_vendor_config_credentials_user_sessions_orforeign_handle_effects": false,
+  "remaining": "Current complete-source aggregate pages and upgraded state provenance; decision-model/history boundaries, same consumer full semantic query and recovery; old physical dead-holder lock ignored by original native liveness contract, next original updater performs native acquisition/cleanup",
+  "owner": "Hermes/RepoWise original writer",
+  "review_date": "2026-10-10",
+  "whole_goal_complete": false
+}
