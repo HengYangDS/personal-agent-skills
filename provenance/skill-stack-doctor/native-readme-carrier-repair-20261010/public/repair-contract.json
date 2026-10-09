@@ -1,0 +1,15 @@
+{
+  "kind": "reference / runbook",
+  "audience": "workstation agents and operator",
+  "purpose": "read the whole existing source/deployment/tool decision document through the original native reader",
+  "non_goals": [
+    "No source shortening or publisher formatting",
+    "No management/tool policy change",
+    "No unchanged failed task replay",
+    "No vendor source patch, credential access, model choice or foreground"
+  ],
+  "source_preimage_HEAD": "1ead2d2f016d971b48911ac9c9a4fda550d64760",
+  "named_defect": "One 3547-character authored line and padded 2050-character GFM rows exceed the original native line budget",
+  "original_failed_task_result_preserved": true,
+  "selected_mutation": "semantic-equivalent prose wrapping; same nine Ecosystem records changed from padded table to native Markdown subsections with exact decision/evidence text"
+}

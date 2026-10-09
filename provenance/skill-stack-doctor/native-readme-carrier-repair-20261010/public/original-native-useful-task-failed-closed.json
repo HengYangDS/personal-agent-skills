@@ -1,0 +1,301 @@
+{
+  "observed_at_utc": "2026-10-09T17:25:39.358945+00:00",
+  "facts": {
+    "session_id": "20261005_205424_06d966",
+    "original_user_row": 4056,
+    "GUI_submissions": 1,
+    "final_message_id": 4102,
+    "final_active": true,
+    "final_compacted": false,
+    "result": "failed closed; no replacement candidate delivered",
+    "useful_task_accepted": false,
+    "not_access_denied_or_missing_file": true,
+    "native_Skill_selected_naturally": "technical-writing-architect",
+    "other_selected_Skill": "skill-stack-doctor",
+    "tool_results": [
+      {
+        "id": 4085,
+        "session_id": "20261005_205424_06d966",
+        "role": "tool",
+        "tool_call_id": "call_tFV2biKREifn4xNayvcEwiHN",
+        "tool_name": "read_file",
+        "active": 1,
+        "compacted": 0,
+        "native_metadata": {
+          "total_lines": 180,
+          "file_size": 73346,
+          "truncated": true,
+          "hint": "Use offset=71 to continue reading (showing 1-70 of 180 lines)",
+          "not_found": false
+        },
+        "complete_tool_result_utf8_bytes": 14893,
+        "public_content_exported": false
+      },
+      {
+        "id": 4086,
+        "session_id": "20261005_205424_06d966",
+        "role": "tool",
+        "tool_call_id": "call_xubN3dj1z9fYr2155jiqSjBJ",
+        "tool_name": "skill_view",
+        "active": 1,
+        "compacted": 0,
+        "native_metadata": {
+          "success": true,
+          "name": "technical-writing-architect",
+          "_source_path": "/Users/yheng/.hermes/skills/technical-writing-architect/references/truth.md"
+        },
+        "complete_tool_result_utf8_bytes": 6977,
+        "public_content_exported": false
+      },
+      {
+        "id": 4087,
+        "session_id": "20261005_205424_06d966",
+        "role": "tool",
+        "tool_call_id": "call_ks8XYqq0UJ437kYUiHROMMpf",
+        "tool_name": "skill_view",
+        "active": 1,
+        "compacted": 0,
+        "native_metadata": {
+          "success": true,
+          "name": "technical-writing-architect",
+          "_source_path": "/Users/yheng/.hermes/skills/technical-writing-architect/references/style.md"
+        },
+        "complete_tool_result_utf8_bytes": 10121,
+        "public_content_exported": false
+      },
+      {
+        "id": 4088,
+        "session_id": "20261005_205424_06d966",
+        "role": "tool",
+        "tool_call_id": "call_a4FKf2SdalLiEplFta2Q7Wzw",
+        "tool_name": "skill_view",
+        "active": 1,
+        "compacted": 0,
+        "native_metadata": {
+          "success": true,
+          "name": "technical-writing-architect",
+          "_source_path": "/Users/yheng/.hermes/skills/technical-writing-architect/references/reviewing-technical-prose.md"
+        },
+        "complete_tool_result_utf8_bytes": 7554,
+        "public_content_exported": false
+      },
+      {
+        "id": 4090,
+        "session_id": "20261005_205424_06d966",
+        "role": "tool",
+        "tool_call_id": "call_OQThMuWHC1y8H7Q6mZQKZCr2",
+        "tool_name": "read_file",
+        "active": 1,
+        "compacted": 0,
+        "native_metadata": {
+          "total_lines": 180,
+          "file_size": 73346,
+          "truncated": true,
+          "truncated_lines": true,
+          "hint": "Use offset=141 to continue reading (showing 71-140 of 180 lines)",
+          "not_found": false
+        },
+        "complete_tool_result_utf8_bytes": 43530,
+        "public_content_exported": false
+      },
+      {
+        "id": 4091,
+        "session_id": "20261005_205424_06d966",
+        "role": "tool",
+        "tool_call_id": "call_cHGkSxjbvue7n128u2zNdGS1",
+        "tool_name": "read_file",
+        "active": 1,
+        "compacted": 0,
+        "native_metadata": {
+          "total_lines": 180,
+          "file_size": 73346,
+          "truncated": false,
+          "not_found": false,
+          "omh_engagement": "[OMH delegation] This session has run 5 different search/read calls directly; no child start was observed. Consider a lane for independent work outside this context: omh_delegate_route picks the model for the next dispatch, delegate_task spawns the subagent. Never wait or poll on a dispatched lane -- carry on with what does not depend on it. Routing is a prepared handoff, never execution, review, CI, or merge evidence."
+        },
+        "complete_tool_result_utf8_bytes": 14810,
+        "public_content_exported": false
+      },
+      {
+        "id": 4092,
+        "session_id": "20261005_205424_06d966",
+        "role": "tool",
+        "tool_call_id": "call_i4UTc7b8NB25OLQqJBDoZfPT",
+        "tool_name": "read_file",
+        "active": 1,
+        "compacted": 0,
+        "native_metadata": {
+          "total_lines": 79,
+          "file_size": 21966,
+          "truncated": false,
+          "not_found": false,
+          "omh_engagement": "[OMH delegation] This session has run 6 different search/read calls directly; no child start was observed. Consider a lane for independent work outside this context: omh_delegate_route picks the model for the next dispatch, delegate_task spawns the subagent. Never wait or poll on a dispatched lane -- carry on with what does not depend on it. Routing is a prepared handoff, never execution, review, CI, or merge evidence."
+        },
+        "complete_tool_result_utf8_bytes": 22850,
+        "public_content_exported": false
+      },
+      {
+        "id": 4093,
+        "session_id": "20261005_205424_06d966",
+        "role": "tool",
+        "tool_call_id": "call_0XP37S4wJIM2AtKbwl3oGahN",
+        "tool_name": "skill_view",
+        "active": 1,
+        "compacted": 0,
+        "native_metadata": {
+          "success": true,
+          "name": "technical-writing-architect",
+          "path": "technical-writing-architect/SKILL.md",
+          "_source_path": "/Users/yheng/.hermes/skills/technical-writing-architect/SKILL.md"
+        },
+        "complete_tool_result_utf8_bytes": 13018,
+        "public_content_exported": false
+      },
+      {
+        "id": 4095,
+        "session_id": "20261005_205424_06d966",
+        "role": "tool",
+        "tool_call_id": "call_X0mt6CfKajhLiXsSBBZ80ZgI",
+        "tool_name": "read_file",
+        "active": 1,
+        "compacted": 0,
+        "native_metadata": {
+          "total_lines": 1,
+          "file_size": 43530,
+          "truncated": false,
+          "truncated_lines": true,
+          "not_found": false
+        },
+        "complete_tool_result_utf8_bytes": 2181,
+        "public_content_exported": false
+      },
+      {
+        "id": 4096,
+        "session_id": "20261005_205424_06d966",
+        "role": "tool",
+        "tool_call_id": "call_LAneMxzs0V7C2WgkLOBabIbu",
+        "tool_name": "skill_view",
+        "active": 1,
+        "compacted": 0,
+        "native_metadata": {
+          "success": true,
+          "name": "skill-stack-doctor",
+          "path": "skill-stack-doctor/SKILL.md",
+          "_source_path": "/Users/yheng/.hermes/skills/skill-stack-doctor/SKILL.md"
+        },
+        "complete_tool_result_utf8_bytes": 17583,
+        "public_content_exported": false
+      },
+      {
+        "id": 4098,
+        "session_id": "20261005_205424_06d966",
+        "role": "tool",
+        "tool_call_id": "call_9kfVFUnuGCXicfuT7jmm3SnG",
+        "tool_name": "read_file",
+        "active": 1,
+        "compacted": 0,
+        "native_metadata": {
+          "total_lines": 180,
+          "file_size": 73346,
+          "truncated": true,
+          "truncated_lines": true,
+          "hint": "Use offset=91 to continue reading (showing 71-90 of 180 lines)",
+          "not_found": false
+        },
+        "complete_tool_result_utf8_bytes": 9426,
+        "public_content_exported": false
+      },
+      {
+        "id": 4099,
+        "session_id": "20261005_205424_06d966",
+        "role": "tool",
+        "tool_call_id": "call_KkJxtyxjZ5nN2844Q7pkwCfK",
+        "tool_name": "read_file",
+        "active": 1,
+        "compacted": 0,
+        "native_metadata": {
+          "total_lines": 180,
+          "file_size": 73346,
+          "truncated": true,
+          "truncated_lines": true,
+          "hint": "Use offset=111 to continue reading (showing 91-110 of 180 lines)",
+          "not_found": false
+        },
+        "complete_tool_result_utf8_bytes": 23866,
+        "public_content_exported": false
+      },
+      {
+        "id": 4100,
+        "session_id": "20261005_205424_06d966",
+        "role": "tool",
+        "tool_call_id": "call_WMkGfTdPASxWH67mhz4q2HVv",
+        "tool_name": "read_file",
+        "active": 1,
+        "compacted": 0,
+        "native_metadata": {
+          "total_lines": 180,
+          "file_size": 73346,
+          "truncated": true,
+          "hint": "Use offset=126 to continue reading (showing 111-125 of 180 lines)",
+          "not_found": false
+        },
+        "complete_tool_result_utf8_bytes": 5096,
+        "public_content_exported": false
+      },
+      {
+        "id": 4101,
+        "session_id": "20261005_205424_06d966",
+        "role": "tool",
+        "tool_call_id": "call_dJlAKas8mMDp8BtiNwJHvAxa",
+        "tool_name": "read_file",
+        "active": 1,
+        "compacted": 0,
+        "native_metadata": {
+          "total_lines": 180,
+          "file_size": 73346,
+          "truncated": true,
+          "hint": "Use offset=141 to continue reading (showing 126-140 of 180 lines)",
+          "not_found": false
+        },
+        "complete_tool_result_utf8_bytes": 5788,
+        "public_content_exported": false
+      }
+    ]
+  },
+  "evidence": {
+    "public_final": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Hermes-stable-native-useful-Skills-task-20261009T1710Z/native-useful-task-public-final.txt",
+      "bytes": 1170,
+      "sha256": "dc359fd7ad16e485853d9577c085cfa5a7c0e8ef9d170d7df556fe8d553957c5"
+    },
+    "preimage": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Hermes-stable-native-useful-Skills-task-20261009T1710Z/preimage.json",
+      "sha256": "f2320f3cbe0c829da2fa2688a083127f8b6b15579092bfce6de91a24470e420f"
+    },
+    "single_submission": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Hermes-stable-native-useful-Skills-task-20261009T1710Z/prompt-delivery.json",
+      "sha256": "5b10386fa2220cdab3d1d7b119e464f1cf2bf57fbebd61f6d4208568ca4fa2b6"
+    },
+    "actual_source_HEAD": "5ccb59b09523b60a4357435e65934949ce1c9a53"
+  },
+  "cause": "Original read_file truncated long README lines, including native truncated_lines=true; spillover stored on one long JSON line was also truncated. Complete README contract was therefore unmet.",
+  "unproved": [
+    "No complete-current README read",
+    "No directly usable owner-approved correction",
+    "No runtime-wide Skill availability claim",
+    "No crash/rollback or same-connection MCP acceptance"
+  ],
+  "history_qualification": "Native compaction/replay created new numbered copies of historical rows and current task; message_id>4055 alone is not exclusive new-task provenance. Preserve active/compacted/call-id distinction; no history edited or private summaries exported.",
+  "next_action": {
+    "owner_chat": "019f746f-26be-7f11-965a-4f75e4a8e257",
+    "action": "Review original complete-read failure and choose a supported bounded recovery at native document/runtime ownership; do not repeat unchanged task or alter source/configuration as automatic recovery"
+  },
+  "preservation": {
+    "credentials_or_private_history_exported": false,
+    "state_DB_read_only": true,
+    "existing_carriers_preserved": true,
+    "task_repeated_this_turn": false,
+    "new_vendor_patch": false
+  },
+  "whole_goal_complete": false
+}

@@ -1,0 +1,5 @@
+{
+  "caller_failed_assertion": "assumed full read under 100000 default; actual installed file_read_max_chars is lower and returned native next_offset",
+  "effect": "no source/model/policy change; native complete-line pagination remains supported",
+  "do_not_repeat_region": "continue at original next_offset; preserve original full result and preimage long-line failure"
+}

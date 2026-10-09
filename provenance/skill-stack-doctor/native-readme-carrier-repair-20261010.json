@@ -1,0 +1,686 @@
+{
+  "record_type": "owned-source-native-reader-carrier-repair",
+  "observed_at_utc": "2026-10-09T18:02:05.035495+00:00",
+  "owner": "019f746f-26be-7f11-965a-4f75e4a8e257",
+  "source_preimage_HEAD": "1ead2d2f016d971b48911ac9c9a4fda550d64760",
+  "source_path": "README.md",
+  "defect": "An authored 3547-character line and padded 2050-character ecosystem rows exceed the installed original Hermes per-line limit of 2000.",
+  "implementation": {
+    "publisher_or_vendor_changes": false,
+    "authored_prose": "soft-wrap with paragraph semantics retained",
+    "ecosystem": "same nine names, decisions and evidence/boundary fields in original order as subsections",
+    "live_fact_correction": "Ollama 0.40.1 to 0.40.2 with the existing accepted exact receipt anchor",
+    "policy_models_credentials_sessions_or_selections_changed": false
+  },
+  "semantic_acceptance": {
+    "semanticASTEqualOutsideExactReplacedTableAndNamedCurrentVersionCorrection": true,
+    "nineToolNamesDecisionEvidenceCellsIdentical": true,
+    "originalReferenceOrderAndURLsEqualExceptOneNamedCurrentVersionAnchor": true,
+    "referenceCount": 88,
+    "sourceBytes": 73346,
+    "candidateBytes": 57369,
+    "maxCandidateLine": 1629,
+    "parser": "original Prettier 3.9.9 markdown",
+    "namedLiveStateCorrection": {
+      "oldVersion": "0.40.1",
+      "currentVersion": "0.40.2",
+      "receipt": "provenance/native-stable-supply-20261006.json#native_20261009_1042_independent_original_Ollama_0402_current_body_and_consumer"
+    },
+    "sourcePreimageSHA256": "08c8c1a2273fe4b4c4022fff2e0cbe87df0d2a8e5996370d00f7eaf820c5fab4",
+    "candidateSHA256": "3f7be103aa4f390f0644a0a1fefbd0f1be001521bfb9414b61ff49c0735a5ad8",
+    "allPublisherSkillsUntouched": true
+  },
+  "native_reader_acceptance": {
+    "original_runtime_source": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+    "native_reader": "tools.file_tools._handle_read_file",
+    "actual_original_read_budget_chars": 50000,
+    "pages": [
+      [
+        1,
+        213
+      ],
+      [
+        214,
+        236
+      ]
+    ],
+    "all236lines_complete_exact_bytes": true,
+    "current_bytes": 57369,
+    "current_sha256": "3f7be103aa4f390f0644a0a1fefbd0f1be001521bfb9414b61ff49c0735a5ad8",
+    "native_no_truncated_lines": true,
+    "captured_original_preimage_truncated_lines": true,
+    "no_native_policy_oruser_session_change": true,
+    "same_user_session_oruseful_task_not_claimed": true,
+    "all_owned_commands_terminal": true,
+    "temporary_native_env_cleanup_complete": true
+  },
+  "original_current_runtime_source": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+  "native_regression": {
+    "command": "gtimeout --signal=KILL 300s deno task --config /Users/yheng/projects/personal-agent-skills/deno.jsonc test",
+    "cwd": "/Users/yheng/projects/personal-agent-skills",
+    "exit": 0,
+    "passed": 19,
+    "failed": 0,
+    "stdout": "native-readme-carrier-repair-20261010/public/native-deno-test.stdout",
+    "stderr": "native-readme-carrier-repair-20261010/public/native-deno-test.stderr",
+    "owned_process_terminal": true,
+    "fix_check": {
+      "first_fix_exit": 0,
+      "second_fix_exit": 0,
+      "check_exit": 0,
+      "five_declared_outputs_unchanged_both_passes": true,
+      "native_prettier": "3.9.9",
+      "native_deno": "2.9.7",
+      "receipt_files": "Complete stdout, stderr and exit-code records under public/."
+    }
+  },
+  "complete_public_records": [
+    {
+      "path": "public/ecosystem-records-preimage.json",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 6479,
+      "sha256": "3a8ed7b55f18dbff69d14a1e173a9cca86afea7ccee0e3793dd2c27662ec48fc"
+    },
+    {
+      "path": "public/native-deno-check.exit-code",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "public/native-deno-check.stderr",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 201,
+      "sha256": "3e53b9160e68ac99c2cc0c1b64f3616941be70cfe4ac44ea47feb2e1e35bdb87"
+    },
+    {
+      "path": "public/native-deno-check.stdout",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 66,
+      "sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+    },
+    {
+      "path": "public/native-deno-fmt-second.exit-code",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "public/native-deno-fmt-second.stderr",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 199,
+      "sha256": "bfcad4c7ca5b2b542dd7b1ba5eb29a022cb3d3418c4c880cf350529ffd31ce01"
+    },
+    {
+      "path": "public/native-deno-fmt-second.stdout",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 188,
+      "sha256": "c7dc77e8b30d12bdac2e0e6cbbcdf453cd780733e156ffb8f31da802ac0bef88"
+    },
+    {
+      "path": "public/native-deno-fmt.exit-code",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "public/native-deno-fmt.stderr",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 199,
+      "sha256": "bfcad4c7ca5b2b542dd7b1ba5eb29a022cb3d3418c4c880cf350529ffd31ce01"
+    },
+    {
+      "path": "public/native-deno-fmt.stdout",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 188,
+      "sha256": "300179f5e0bfae48ed07aecb195df8c921af3b4aff15d6716ed93e267a712961"
+    },
+    {
+      "path": "public/native-deno-test.exit-code",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "public/native-deno-test.stderr",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 125,
+      "sha256": "e9a9f61213823832ba1111016e47ff5e6cb687ef66ef07db5ac869828cf44701"
+    },
+    {
+      "path": "public/native-deno-test.stdout",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 1592,
+      "sha256": "4841eb14a7669fc4a7596fc849f29e0adcac45800ab08f6b808223e63f7008d4"
+    },
+    {
+      "path": "public/original-Hermes-native-full-read-acceptance.json",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 704,
+      "sha256": "a816752263f5056689c9656e50024ff26effe4679a72635b5190090d9d747182"
+    },
+    {
+      "path": "public/original-Hermes-native-full-read-operation.json",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 2386,
+      "sha256": "15fde37d4ea4680cced426f25694ab83e1bbe6f7af59a4690bf8b955d4b8c9b8"
+    },
+    {
+      "path": "public/original-Hermes-native-full-read.json",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 200858,
+      "sha256": "075117996c22a63829b840c6fce045f89487d9bf4139030f3262ecde3b793815"
+    },
+    {
+      "path": "public/original-Hermes-native-full-read.stderr",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "public/original-Hermes-native-remainder-operation.json",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 1542,
+      "sha256": "4b1e2820602d7e8c6723a95e7f1206fb2e4fe910c77255eb01cf9b1a61ddb3e7"
+    },
+    {
+      "path": "public/original-Hermes-native-remainder.json",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 8548,
+      "sha256": "66a93e39a2d3a05463340cbbf1a5f8f2ff933d98c61814e46a365020cfde23c4"
+    },
+    {
+      "path": "public/original-Hermes-native-remainder.stderr",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "public/original-Hermes-wide-read-first-assertion-failure.json",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 373,
+      "sha256": "a27b3d093ecc42fb3c4814b278d8c1b1bc487b3194846e584642e872ad07278f"
+    },
+    {
+      "path": "public/original-native-useful-task-failed-closed.json",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 11698,
+      "sha256": "3db46d9ae67b13146792967a3a46ecb7a7593ca791a223615aa6931f5665c942"
+    },
+    {
+      "path": "public/original-native-useful-task-public-final.txt",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 1170,
+      "sha256": "dc359fd7ad16e485853d9577c085cfa5a7c0e8ef9d170d7df556fe8d553957c5"
+    },
+    {
+      "path": "public/original-parser-semantic-acceptance.json",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 836,
+      "sha256": "bb6cfbf02708f1d89f8f5159c647f89bcf5739f2436c628c8506b9909de65a40"
+    },
+    {
+      "path": "public/repair-contract.json",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 858,
+      "sha256": "5214f5817b9256aabbbed0f0076d71a32e707e4234bf2b4a791972c924650d4f"
+    },
+    {
+      "path": "public/source-apply-acceptance.json",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 480,
+      "sha256": "bf1559e715d0dbde513fdaa11d769dc7b689c9bf76601fb35b11d1ea9c151dd8"
+    },
+    {
+      "path": "inputs/README-candidate.md",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 57369,
+      "sha256": "3f7be103aa4f390f0644a0a1fefbd0f1be001521bfb9414b61ff49c0735a5ad8"
+    },
+    {
+      "path": "inputs/README-preimage.md",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 73346,
+      "sha256": "08c8c1a2273fe4b4c4022fff2e0cbe87df0d2a8e5996370d00f7eaf820c5fab4"
+    }
+  ],
+  "original_owned_stage": {
+    "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-readme-carrier-repair-20261010",
+    "inode": 3250750634,
+    "parent": "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+    "parent_inode": 3212766736,
+    "all_objects": [
+      {
+        "path": "inputs",
+        "type": "directory",
+        "inode": 3250750636,
+        "mode": 448,
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "public",
+        "type": "directory",
+        "inode": 3250750635,
+        "mode": 448,
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "tmp",
+        "type": "directory",
+        "inode": 3250829620,
+        "mode": 448,
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "public/ecosystem-records-preimage.json",
+        "type": "file",
+        "inode": 3250752749,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 6479,
+        "sha256": "3a8ed7b55f18dbff69d14a1e173a9cca86afea7ccee0e3793dd2c27662ec48fc"
+      },
+      {
+        "path": "public/native-deno-check.exit-code",
+        "type": "file",
+        "inode": 3250883848,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "path": "public/native-deno-check.stderr",
+        "type": "file",
+        "inode": 3250883844,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 201,
+        "sha256": "3e53b9160e68ac99c2cc0c1b64f3616941be70cfe4ac44ea47feb2e1e35bdb87"
+      },
+      {
+        "path": "public/native-deno-check.stdout",
+        "type": "file",
+        "inode": 3250883843,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 66,
+        "sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+      },
+      {
+        "path": "public/native-deno-fmt-second.exit-code",
+        "type": "file",
+        "inode": 3250883842,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "path": "public/native-deno-fmt-second.stderr",
+        "type": "file",
+        "inode": 3250883839,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 199,
+        "sha256": "bfcad4c7ca5b2b542dd7b1ba5eb29a022cb3d3418c4c880cf350529ffd31ce01"
+      },
+      {
+        "path": "public/native-deno-fmt-second.stdout",
+        "type": "file",
+        "inode": 3250883838,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 188,
+        "sha256": "c7dc77e8b30d12bdac2e0e6cbbcdf453cd780733e156ffb8f31da802ac0bef88"
+      },
+      {
+        "path": "public/native-deno-fmt.exit-code",
+        "type": "file",
+        "inode": 3250883714,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "path": "public/native-deno-fmt.stderr",
+        "type": "file",
+        "inode": 3250883702,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 199,
+        "sha256": "bfcad4c7ca5b2b542dd7b1ba5eb29a022cb3d3418c4c880cf350529ffd31ce01"
+      },
+      {
+        "path": "public/native-deno-fmt.stdout",
+        "type": "file",
+        "inode": 3250883701,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 188,
+        "sha256": "300179f5e0bfae48ed07aecb195df8c921af3b4aff15d6716ed93e267a712961"
+      },
+      {
+        "path": "public/native-deno-test.exit-code",
+        "type": "file",
+        "inode": 3250874949,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "path": "public/native-deno-test.stderr",
+        "type": "file",
+        "inode": 3250874676,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 125,
+        "sha256": "e9a9f61213823832ba1111016e47ff5e6cb687ef66ef07db5ac869828cf44701"
+      },
+      {
+        "path": "public/native-deno-test.stdout",
+        "type": "file",
+        "inode": 3250874675,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 1592,
+        "sha256": "4841eb14a7669fc4a7596fc849f29e0adcac45800ab08f6b808223e63f7008d4"
+      },
+      {
+        "path": "public/original-Hermes-native-full-read-acceptance.json",
+        "type": "file",
+        "inode": 3250837505,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 704,
+        "sha256": "a816752263f5056689c9656e50024ff26effe4679a72635b5190090d9d747182"
+      },
+      {
+        "path": "public/original-Hermes-native-full-read-operation.json",
+        "type": "file",
+        "inode": 3250829656,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 2386,
+        "sha256": "15fde37d4ea4680cced426f25694ab83e1bbe6f7af59a4690bf8b955d4b8c9b8"
+      },
+      {
+        "path": "public/original-Hermes-native-full-read.json",
+        "type": "file",
+        "inode": 3250829629,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 200858,
+        "sha256": "075117996c22a63829b840c6fce045f89487d9bf4139030f3262ecde3b793815"
+      },
+      {
+        "path": "public/original-Hermes-native-full-read.stderr",
+        "type": "file",
+        "inode": 3250829630,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "public/original-Hermes-native-remainder-operation.json",
+        "type": "file",
+        "inode": 3250837504,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 1542,
+        "sha256": "4b1e2820602d7e8c6723a95e7f1206fb2e4fe910c77255eb01cf9b1a61ddb3e7"
+      },
+      {
+        "path": "public/original-Hermes-native-remainder.json",
+        "type": "file",
+        "inode": 3250836944,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 8548,
+        "sha256": "66a93e39a2d3a05463340cbbf1a5f8f2ff933d98c61814e46a365020cfde23c4"
+      },
+      {
+        "path": "public/original-Hermes-native-remainder.stderr",
+        "type": "file",
+        "inode": 3250836945,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "public/original-Hermes-wide-read-first-assertion-failure.json",
+        "type": "file",
+        "inode": 3250830002,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 373,
+        "sha256": "a27b3d093ecc42fb3c4814b278d8c1b1bc487b3194846e584642e872ad07278f"
+      },
+      {
+        "path": "public/original-native-useful-task-failed-closed.json",
+        "type": "file",
+        "inode": 3250750638,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 11698,
+        "sha256": "3db46d9ae67b13146792967a3a46ecb7a7593ca791a223615aa6931f5665c942"
+      },
+      {
+        "path": "public/original-native-useful-task-public-final.txt",
+        "type": "file",
+        "inode": 3250750639,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 1170,
+        "sha256": "dc359fd7ad16e485853d9577c085cfa5a7c0e8ef9d170d7df556fe8d553957c5"
+      },
+      {
+        "path": "public/original-parser-semantic-acceptance.json",
+        "type": "file",
+        "inode": 3250752750,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 836,
+        "sha256": "bb6cfbf02708f1d89f8f5159c647f89bcf5739f2436c628c8506b9909de65a40"
+      },
+      {
+        "path": "public/repair-contract.json",
+        "type": "file",
+        "inode": 3250750640,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 858,
+        "sha256": "5214f5817b9256aabbbed0f0076d71a32e707e4234bf2b4a791972c924650d4f"
+      },
+      {
+        "path": "public/source-apply-acceptance.json",
+        "type": "file",
+        "inode": 3250827467,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 480,
+        "sha256": "bf1559e715d0dbde513fdaa11d769dc7b689c9bf76601fb35b11d1ea9c151dd8"
+      },
+      {
+        "path": "inputs/README-candidate.md",
+        "type": "file",
+        "inode": 3250752748,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 57369,
+        "sha256": "3f7be103aa4f390f0644a0a1fefbd0f1be001521bfb9414b61ff49c0735a5ad8"
+      },
+      {
+        "path": "inputs/README-preimage.md",
+        "type": "file",
+        "inode": 3250750637,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "bytes": 73346,
+        "sha256": "08c8c1a2273fe4b4c4022fff2e0cbe87df0d2a8e5996370d00f7eaf820c5fab4"
+      }
+    ],
+    "preserved_siblings": []
+  },
+  "preservation_acceptance": {
+    "all_source_modes_equal": true,
+    "preimage_and_original_failed_task_preserved": true,
+    "source_inode_mode_owner_preserved": {
+      "path": "/Users/yheng/projects/personal-agent-skills/README.md",
+      "preimage_bytes": 73346,
+      "preimage_sha256": "08c8c1a2273fe4b4c4022fff2e0cbe87df0d2a8e5996370d00f7eaf820c5fab4",
+      "candidate_bytes": 57369,
+      "candidate_sha256": "3f7be103aa4f390f0644a0a1fefbd0f1be001521bfb9414b61ff49c0735a5ad8",
+      "inode_preserved": 3238293822,
+      "mode_preserved": 420,
+      "uid_preserved": 501,
+      "gid_preserved": 20,
+      "only_README_changed": true,
+      "native_consumer_read_pending": true
+    },
+    "all_public_files_complete_identical": 28
+  },
+  "publication_acceptance": null,
+  "exact_cleanup_acceptance": null,
+  "required_unproved": [
+    "Hermes retained-user-session useful-task acceptance on the published changed README",
+    "Natural triggering and running-session rule refresh",
+    "All remaining eight outcome groups"
+  ],
+  "next_action": {
+    "owner_chat": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "action": "After signed publication and exact stage retirement, use the changed current README for a distinct bounded retained-session task; preserve the original failed closed task and do not replay unchanged inputs.",
+    "review_date": "2026-10-10"
+  },
+  "whole_goal_complete": false,
+  "independent_acceptance_at_utc": "2026-10-09T18:03:19.172096+00:00",
+  "independent_acceptance": {
+    "same_nine_records_full_AST_bound": true,
+    "remaining_AST_equal_after_only_named_Ollama_correction": true,
+    "native_current_source_reconstructed_exact_236_lines": true,
+    "original_runtime_git_HEAD_equal": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+    "current_native_Ollama_CLI_API": "0.40.2",
+    "actual_full_source_inode": 3238293822,
+    "all_public_preimages_and_failures_retained": true,
+    "review_type": "Root self-review of complete current source and exact diff; not independent model review."
+  }
+}
