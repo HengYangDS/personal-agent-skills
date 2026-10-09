@@ -9,7 +9,23 @@ The goal remains active. Complete sources and accepted native journeys below are
 The accepted Agent Reach single-file update leaves nine complete publisher files and notices; no companion-removal action remains. Complete A1–A3, Sentry, Matt Pocock, Agent Reach and other dated source restorations stay closed at their tested scopes. `mermaid-design-review` was written locally by Codex on 25 September, not published by a vendor; its [original creation, native lifecycle and aesthetic correction](mermaid-design-review/provenance-ya-correction-20261009.json) remain accepted without a general design-quality or natural-trigger claim. Full historical paragraphs, failures, counts and references are preserved in [the exact signed pre-consolidation source](https://github.com/HengYangDS/personal-agent-skills/blob/9306bcb9375a6bb0e08410cc166295b0da853a02/provenance/agents-installed-2026-09-30.md); offline use is `git show 9306bcb9375a6bb0e08410cc166295b0da853a02:provenance/agents-installed-2026-09-30.md`. That pinned record is history, not another current ledger or permission to repeat closed trials.
 
 - **Hermes:** the original retained-session full reader/withdrawal/refusal/restoration and current Desktop package are accepted at their exact boundaries. Command-catalog refresh, changed-content invocation, useful task, real MCP consent and live recovery remain with the sole Hermes owner; [complete warm-reader evidence](native-stable-currency-20261006.json#native_20261010_original_warm_Hermes_reader_and_independent_maintenance_acceptance) does not prove those missing effects. Its latest reported locked-screen state holds the dependent GUI operation only; no unlock loop, new user session or cache reset.
-- **RepoWise:** the original full-index attempt remains terminal at exit 124. The bounded current-source repair and bilingual searches remain accepted. Original one-concept generation now writes the complete overview for `5ccb59b09523`; [independent public page/vector effect](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-public-generation-readback.json) preserves all 15,886 page IDs and distinguishes the predecessor recovery from the changed vector store. Three onboarding pages remain stale and 100 pages remain unwritten. The [actual native registered-service lifecycle](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-native-lifecycle-readback.json) passes exact-tool refusal, original-context continuity and complete 10,000-byte overview restoration through documented reconnect. This does not qualify the failed old SDK protocol session, missing warm-Codex tool discovery, generated semantic quality, full-source provenance or live database/vector rollback.
+- **RepoWise:** the original full-index attempt remains terminal at exit 124.
+  The bounded current-source repair and bilingual searches remain accepted.
+  Original four-concept generation writes all four selected complete bodies
+  for `5ccb59b09523`; 97 pages remain unwritten. [Independent full-body review](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-four-body-semantic-rejection.json)
+  rejects remaining Desktop transport ambiguity, the guessed PortableGit
+  identity and missing whole CLI lifecycle coverage. All four new embeddings
+  failed at HTTP 404; generation exit 0 does not establish semantic readiness.
+  [Original native missing-source qualification](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-four-body-native-input-qualification.json)
+  keeps complete overview/key-concept inputs within the unchanged budget.
+  [How It Works qualification](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-how-it-works-native-input-qualification.json)
+  supplies complete boundary owners but does not change the native static-flow
+  spine or prove full-lifecycle coverage. The previously accepted [native service lifecycle](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-native-lifecycle-readback.json)
+  remains a dated four-tool refusal/restoration receipt, not current service
+  readiness. Four-item embedding repair, current service restoration and exact
+  native recovery readback remain with the sole original writer; no unchanged
+  regeneration, whole-index rewrite or vendor patch is admitted. Warm-Codex
+  discovery, real consent and remaining source/semantic coverage stay open.
 - **Semantica and MEMORY:** [Root's registered direct connection](semantica-current-direct-readback-20261005.json#native_20261010_current_registered_connection_specific_scope_correction) returns 7,411 nodes and the complete current note, while the Hermes/Fleet owner's separate connection reports 7,407/null. Root's result does not refresh that connection. Original current-source browser navigation is accepted only at its freshness/search/Source-tab scope. MEMORY's remaining policy/result/HTTP/CLI, authentication/history, in-flight withdrawal and recovery cleanup stay with its sole writer.
 - **Native maintenance:** [Claude Code 2.1.296 complete installed source/signature and saved no-tool result](native-stable-supply-20261006.json#native_20261010_independent_original_Claude_Code21296_current_signed_payload_and_no_tool_use), [its original complete 2.1.295 predecessor recovery and release](native-stable-supply-20261006.json#native_20261010_independent_original_Claude_Code21296_predecessor_package_recovery_release), and [four original Brew deliveries](native-stable-supply-20261006.json#native_20261010_independent_original_Neovim0126_Promptfoo01241_Claude2312261_CuaDriver0341) remain closed at their exact package/task/cleanup boundaries. The consumed Claude predecessor archive and scratch are absent; do not recreate them. Other explicitly consumer-bound App recovery material remains under its original owner's release condition. No broad GUI/hooks/model/live-crash acceptance follows from these batches.
 - **Preservation:** the [current complete original Manager read and source/selection check](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-preservation-preimage.json) retain the same physical library, 154 Skill rows, 56 Agent records and 723 explicit targets. All 3,992 declared non-cache source/library/link/input identities equal the accepted preimage. Counts remain source/deployment observations, not all-Agent task acceptance. The five previously changed `mac-computer-use/.build` objects remain foreign active derived state; do not restore their older preimage or claim whole-cache equality.
@@ -90,7 +106,20 @@ This selected source improvement is not all-page/vector completion or exact ETHO
 Complete current native requests/responses and source/AST are preserved, with no Root index, service, connection, vendor or user-state mutation.
 The original Hermes writer owns final index/lifecycle qualification; the changed observation does not undo the dated isolated candidate.
 
-[Original one-concept generation effect](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-public-generation-readback.json) now preserves all page IDs, changes only the overview content and marks three dependent onboarding pages stale. The original CLI completed in 260.5 seconds; its complete stdout still reports 100 unwritten pages. The native state keeps `docs_mode=deterministic` and pending generation provenance. The recorded vector recovery matches its complete 1,216-file archive; the current store instead has 1,215 unchanged files, one changed latest-version hint and four additions. This is an explicit predecessor/current distinction, not damaged recovery or current full parity. Private-table and version-history preservation remain the original writer's report, not Root's independent private read.
+Original four-concept generation for `5ccb59b09523` exits 0 after 304.528 seconds;
+all four planned bodies are written and 97 pages remain unwritten. The [complete
+public originals and independent semantic rejection](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-four-body-semantic-rejection.json)
+preserve the remaining transport/symbol errors, missing GitHub/skills.sh owner
+evidence, subsystem-only lifecycle trace, three Chinese operational bodies and
+four failed semantic embeddings at HTTP 404. Availability is not semantic
+quality or full-index readiness. Native overview/key-concept complete-source
+selection is qualified without increasing the 48,000-token evidence budget;
+the separate How It Works qualification proves only complete boundary inputs,
+not a broader selected flow. The earlier 1,216-file predecessor archive remains
+distinct from the changed current vector store. The new 1,220-file recovery,
+private-table/version-history preservation and original native scratch restore
+are original-writer reports pending independent public readback, not Root reads
+of private or live stores.
 
 [Current original ToolHive service and native lifecycle](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-native-lifecycle-readback.json) expose exactly four publisher tools through the existing image and loopback endpoint. Actual source/SQLite mounts are read-only; the pre-existing omissions mount is writable derived state and the container is network-none. Withdrawal exposes the original three tools, refuses `get_overview` with exit 1/tool-not-found and preserves `get_context`; native restoration returns the exact complete overview. Original `repowise expand` restores the 89 module names omitted elsewhere in that result, so response truncation is not essay truncation. Required publisher `readOnlyHint`, semantic/source completeness, real consent and warm-Codex discovery remain unqualified. The old SDK-session ExceptionGroup and later saved-config/actual-container mismatch are preserved failures; supported native reconnect is a different qualified boundary.
 
@@ -100,7 +129,24 @@ Persistent current-user cutover, shared loaded-code replacement, all-project con
 
 #### Owner and next executable action
 
-Hermes Agent remains the sole existing RepoWise/MCP configuration writer. Review 2026-10-10: preview original `repowise generate --stale --dry-run` for the three onboarding dependents, qualify generated source claims and current aggregate/state provenance, then advance the required retained-consumer consent/content journey and original database/vector recovery. The same-workload four-tool runtime, native reconnect withdrawal/refusal/restoration and exact temporary-container retirement are accepted; do not repeat them. Full-index exit 124 and old SDK-session failure remain terminal evidence. The separate stale Semantica connection requires its own supported refresh; Root's current route is not its repair. Missing supported main Codex MCP reload and the last reported Mac lock hold only their dependent warm-user/GUI effects. Preserve source choices, recovery and failures; do not create a second index, modify native locks/private stores, restart protected sessions, patch annotations or broaden access. ToolHive remains primary; Qwen/Cursor remain unused.
+Hermes Agent remains the sole existing RepoWise/MCP configuration writer.
+Review 2026-10-10: complete the exact four failed embeddings with the original
+package operation, restore the original registered service, and publish
+complete changed page/vector/native recovery readback. Root qualifies only
+changed effects; the accepted old lifecycle is not repeated. After MEMORY
+releases its one native cutover request, regenerate only necessary changed
+overview/key-concept inputs using the qualified complete source owners.
+Preserve `getting_started`; do not re-run unchanged How It Works until a genuinely
+broader original flow/tour or supported native scope is qualified. Its current
+CUA trace is explicitly subsystem-only. Keep 97 unwritten pages, source quality,
+real consent and warm discovery as unresolved required scope. Full-index exit
+124 and the old SDK-session failure remain terminal evidence. Preserve original
+packages, selected provider/model, secrets, live data and failed receipts; no
+full-index retry, second index, new controller, annotation patch or vendor edit.
+The stale Semantica connection requires its own supported refresh; Root's route
+is not its repair. Missing supported main Codex reload and the reported Mac lock
+hold only their dependent warm-user/GUI effects. ToolHive remains primary;
+Qwen/Cursor remain unused. MEMORY owns its native lifecycle and recovery.
 
 ### One native task-artifact completion contract
 

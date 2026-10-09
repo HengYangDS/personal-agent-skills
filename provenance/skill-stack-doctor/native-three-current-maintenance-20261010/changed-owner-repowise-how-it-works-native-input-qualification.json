@@ -1,0 +1,115 @@
+{
+  "record_type": "Original installed RepoWise How It Works bounded native source qualification; not generation acceptance",
+  "source_HEAD": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+  "native_runtime": "/Users/yheng/Library/Application Support/uv/tools/repowise/bin/python",
+  "native_version": "0.55.0",
+  "original_native_operation": "python -B; GenerationConfig.from_repo_config; select_source_evidence under current half-budget. Complete source bytes and text compared, no model/config/store writes.",
+  "generation_context": {
+    "token_budget": 48000,
+    "files": {
+      "onboarding/how_it_works": [
+        "agent/turn_facade.py",
+        "agent/turn_tool_round.py",
+        "agent/session_persistence.py",
+        "hermes_cli/cli_single_query.py"
+      ]
+    }
+  },
+  "native_file_budget": 23999,
+  "estimated_tokens": 23004,
+  "manifest": [
+    {
+      "path": "agent/turn_facade.py",
+      "bytes": 11888,
+      "sha256": "77b3d199c7f44dd595482e620f88afa67c2c024a46aec8e109fa53f14727d984",
+      "complete": true
+    },
+    {
+      "path": "agent/turn_tool_round.py",
+      "bytes": 15356,
+      "sha256": "8afef412460a4a6a0d3df0ec219919a736ba376f4add81864fd49c0e758c531f",
+      "complete": true
+    },
+    {
+      "path": "agent/session_persistence.py",
+      "bytes": 31171,
+      "sha256": "9c6f6bb2e0e785ee53499cbb0997a0e628f91991abd4c2cfb0d51a3afe5d2f4e",
+      "complete": true
+    },
+    {
+      "path": "hermes_cli/cli_single_query.py",
+      "bytes": 33080,
+      "sha256": "78296d53b8d099c03d4b30a7af5ea8e46916b9d1c79efae98fc650f1240c63fb",
+      "complete": true
+    }
+  ],
+  "actual_source_calls": [
+    {
+      "path": "agent/turn_facade.py",
+      "line": 148,
+      "call": "run_conversation"
+    },
+    {
+      "path": "agent/turn_tool_round.py",
+      "line": 163,
+      "call": "agent._execute_tool_calls"
+    },
+    {
+      "path": "agent/turn_tool_round.py",
+      "line": 130,
+      "call": "agent._flush_messages_to_session_db"
+    },
+    {
+      "path": "agent/session_persistence.py",
+      "line": 294,
+      "call": "agent._session_db.append_messages_batch"
+    },
+    {
+      "path": "hermes_cli/cli_single_query.py",
+      "line": 84,
+      "call": "cli.agent.run_conversation"
+    },
+    {
+      "path": "hermes_cli/cli_single_query.py",
+      "line": 223,
+      "call": "cli.agent.run_conversation"
+    },
+    {
+      "path": "hermes_cli/cli_single_query.py",
+      "line": 246,
+      "call": "cli.agent.run_conversation"
+    },
+    {
+      "path": "hermes_cli/cli_single_query.py",
+      "line": 275,
+      "call": "cli.agent.run_conversation"
+    }
+  ],
+  "limits": [
+    "The complete CLI-to-turn facade and tool-to-persistence boundary owners are included. The selected file input does not establish the omitted conversation_loop-to-turn_tool_round or tool executor-to-registry chronology.",
+    "Original How It Works ranks the first 24 static-flow candidates, emits three plus a curated tour, and prefers structured context over additional file evidence. generation_context.files does not change that selection.",
+    "The current published CUA/Langfuse trace is honestly subsystem-only. Added files do not guarantee whole-repository lifecycle coverage.",
+    "No unchanged How It Works generation until the original owner qualifies a genuinely broader flow/tour or supported native scope. No vendor edit, new prompt controller or budget increase."
+  ],
+  "native_source_refs": [
+    {
+      "path": "core/generation/onboarding/subkinds/how_it_works.py",
+      "lines": "_collect_flows 153-225; _evidence_references and registration 266-291"
+    },
+    {
+      "path": "core/generation/page_generator/core.py",
+      "lines": "640-671"
+    },
+    {
+      "path": "core/generation/templates/onboarding/how_it_works.j2",
+      "claim": "Prefer detected flow; additional source is factual evidence, not permission to invent transitions."
+    }
+  ],
+  "actual_prior_tool_output": "This record preserves the already-observed native successful input qualification. It does not rerun that unchanged operation for publication.",
+  "model_calls": 0,
+  "source_or_config_or_store_writes": false,
+  "next_owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+  "review_date": "2026-10-10",
+  "whole_goal_complete": false,
+  "at_utc": "2026-10-09 23:26:32 UTC"
+}
