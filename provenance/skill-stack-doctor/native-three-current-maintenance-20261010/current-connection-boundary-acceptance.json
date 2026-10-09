@@ -1,0 +1,465 @@
+{
+  "record_type": "Current registered consumer discrepancy correction and selected native RepoWise source progress, not general lifecycle acceptance",
+  "at_utc": "2026-10-09T19:32:55.034989+00:00",
+  "source_preimage_HEAD": "0f9d2d02b329a09f3e995efaca947206e1bf2337",
+  "original_complete_native_requests_andresponses": {
+    "semantica_summary": {
+      "tool": "mcp__semantica__get_graph_summary",
+      "args": {},
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"node_count\": 7411,\n  \"decision_count\": 2,\n  \"graph_ready\": true\n}"
+          }
+        ]
+      }
+    },
+    "semantica_node": {
+      "tool": "mcp__semantica__query_graph",
+      "args": {
+        "mode": "node",
+        "node_id": "document:file:///Users/yheng/Documents/Obsidian%20Vault/Knowledge/Data%20asset%20qualification.md#sha256=305d439af821df928da2336ac169b8868f00e65334dc6fe517eb64ad70cad302"
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"node\": {\n    \"id\": \"document:file:///Users/yheng/Documents/Obsidian%20Vault/Knowledge/Data%20asset%20qualification.md#sha256=305d439af821df928da2336ac169b8868f00e65334dc6fe517eb64ad70cad302\",\n    \"type\": \"Document\",\n    \"content\": \"---\\nkind: insight\\nstatus: reviewed\\ndomain: data-engineering\\ncreated: 2026-10-01\\nobserved_at: 2026-10-09T09:01:06Z\\nverification_scope: current-primary-policy-and-selected-supporting-passages-with-dated-native-workflow\\naliases:\\n  - \\\"数据资产准入\\\"\\n  - \\\"数据质量与采用\\\"\\nsource_refs:\\n  - \\\"file:///Users/yheng/projects/data-department-work-guidelines/docs/data.md\\\"\\n  - \\\"file:///Users/yheng/projects/recruitment/work/recruitment-playbook/governance/03-organization-model.md\\\"\\n  - \\\"file:///Users/yheng/projects/recruitment/work/recruitment-playbook/governance/08-data-map-and-quant-benchmark.md\\\"\\nsource_sha256:\\n  data_qualification: eee456e161d2adc55b4a4bf5fb6d9e0a9d574b72c9dd14e4c8b3b59db7b88e96\\n  organization: 85a319e7cd280c310e68a1eba180dccce58fac2f93bf18728478174c958b9ac9\\n  data_map: fc0b91de54757cdacf1b7c9dbdda287333a1355475ebd7797f53a26f5b893778\\nprevious_note_sha256: 88695b00c48368f6c845e1532febbe548ad2c161599e73d95759bebe268a9ce4\\n---\\n\\n# Data asset qualification\\n\\n## Claim\\n\\nA useful data asset explains its source, knowable time, meaning, transformations, quality and permitted use. A readable table, installed tool, graph or attractive metric proves none of these alone. Admission permits a specified use; adoption is observed use within its conditions.\\n\\nThis note connects current engineering policy to one completed, dated public-reference workflow. It neither approves a production release, hiring plan or investment decision nor certifies the complete local data stack.\\n\\n## Policy and responsibility\\n\\n### Six questions, eight admission conditions\\n\\n[Data Quality and Adoption](file:///Users/yheng/projects/data-department-work-guidelines/docs/data.md), lines 31–52, asks where the data came from, when it was knowable, what it means, what changed it, how good it is and how it may be used. Source, production, experimental, service and reporting views remain distinct; a catalog or Agent summary cannot replace their authorities.\\n\\nLines 69–85 add eight conditions for a durable asset: explainable meaning, traceable source, identifiable time, reproducible process, verifiable quality, observable operation, identifiable owner and bounded use. A limited-use qualification does not establish a fully qualified asset.\\n\\nLines 54–67 distinguish contemporaneous knowledge from hindsight. Missing point-in-time evidence limits the conclusion; it does not automatically prove the data wrong. Lines 87–111 separate opportunity, exploration, reproduction, production, admission and feedback. These are decision concerns, not a mandatory sequence: research need not become production, and production evidence does not authorize a new use. Lines 110–111 explicitly distinguish admission for a specified use from observed adoption within its conditions.\\n\\nThe revised-history example at lines 113–140 is illustrative, not a recorded incident. A backtest using today's corrected prices needs the earlier snapshot and correction history to claim what could have been known then. Reliable operational delivery would not resolve that historical question.\\n\\nLines 142–178 keep domain, production, platform, governance and delivery responsibilities separate. A shared interface transfers neither authority nor professional judgment. High-risk use admission, permission changes, production releases, deletion or overwrite and irreversible actions require the authorized decision owner's approval; an Agent may implement or help verify them within its delegated scope but cannot approve them (lines 175–178).\\n\\n### A work system, not a vendor list\\n\\nThe [organization model](file:///Users/yheng/projects/recruitment/work/recruitment-playbook/governance/03-organization-model.md), lines 35–79, connects opportunity judgment, trusted asset production and stable adoption, then feedback-driven reuse and evolution. Quality, permission, cost, risk and responsibility constrain all three. Its nine capability domains are not sequential pipeline stages.\\n\\nLines 173–189 distinguish three cross-cutting domains—paradigm research, product governance and operations delivery—from six execution domains: information collection, data production, analytics modeling, data science, platform engineering and infrastructure. Reference capacity is not a measured hiring decision. Data science does not own factor/strategy development, portfolio risk or final investment judgment (line 905). Platform engineering abstracts repeated capabilities without replacing professional judgment; its scope includes DolphinDB/time-series warehousing, lakehouse, semantic-layer tooling, quality, lineage, permissions, audit and evaluation support (lines 909–934). It does not lead metric semantics or signal conclusions (line 934).\\n\\nThe [data-map contract](file:///Users/yheng/projects/recruitment/work/recruitment-playbook/governance/08-data-map-and-quant-benchmark.md), lines 24–65, joins assets, sources, quant entities, time, schema/meaning, lineage, quality, permissions/audit and adoption/cost. These are projections from their respective authorities, not a second mutable owner or a substitute for production and governance.\\n\\n## Actual application: one ECB reference snapshot\\n\\nThis is a dated, real public source, not synthetic prices. The existing workflow processed all 29 EUR reference rates for **8 October 2026** using the original UV-managed SQLMesh 0.236.3 and DuckDB 1.5.6. No new service, package or vendor patch was needed.\\n\\n| Question       | Answer for this bounded use                                                                                                                       |\\n| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |\\n| Source         | Official ECB daily XML and its retained CSV conversion; distinct source and derived-file identities.                                              |\\n| Knowable time  | This workstation completed observation on **9 October 2026 at 01:14:53.921932 UTC**. This is not ECB publication time or historical availability. |\\n| Meaning        | One dated snapshot of informative EUR reference rates; no executable-price or trading claim.                                                      |\\n| Transformation | Native `READ_CSV` preserves original strings; typed rates use exact `DECIMAL(38, 18)`.                                                            |\\n| Quality        | All 29 values and identities reconcile; nine native audits passed. Recorded cutoff and failure/recovery checks qualify this invocation.           |\\n| Use            | Personal engineering/research-workflow validation only. Historical backtesting, production and tenant-wide adoption remain separate decisions.    |\\n\\nThe XML SHA256 is `6da90670e413a205e55822c9f37b762d26dda9dee7ee5f7bfe18831bbbb79194`; the CSV SHA256 is `494c300ec3cab497a7f7db0ce48a883cd441bf48762b7ac595f8e263075f890d`. The CSV's recorded source hash identifies the XML, not itself.\\n\\n### What the native execution proved\\n\\n- A cutoff one microsecond before the recorded observation returned zero rows; the inclusive observation cutoff returned all 29 currencies. This validates the local availability filter, not historical market timing.\\n- Original decimal spelling and exact numeric values survived. All nine native audits passed with none skipped.\\n- A negative-rate transform was refused for all 29 rows. The dependent output did not run, and the prior accepted views retained their content. Exact model restoration left the native recovery plan with no changes.\\n- Static lineage resolves all eight value columns to the original `READ_CSV` source. Row/filter dependencies and actual execution remain separate evidence; a graph alone proves neither freshness nor physical value identity.\\n\\nThe [accepted native workflow receipt](file:///Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/ECB-native-public-reference-data-closure-20261009/sqlmesh-batch-accepted-20261009.json) binds exact source, model, run, audit, recovery and cleanup evidence. Its [native README](file:///Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/ECB-native-public-reference-data-closure-20261009/sqlmesh/README.md) retains the original reproduction commands.\\n\\n### Independent review, feedback and retirement\\n\\nThe existing Multica Claude assignment **LOCA-23** first found missing or overstated evidence. Its targeted re-review accepted the corrected scope as `accept_bounded_snapshot`; [the full review](file:///Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/ECB-native-public-reference-data-closure-20261009/sqlmesh-targeted-review-delivered-comments-20261009.json) preserves both the reasoning and limits. The pipeline was not rerun for that review.\\n\\nThe native execution and independent review are complete; this note carries their reusable knowledge handoff. It is not enterprise-team authorization or an autonomous department workflow. The task-owned engine/build objects were retired through the native lifecycle after acceptance; raw sources, models, audits, configuration, original commands and failed receipts remain. The retired database is not a live service; reproduction needs the documented bounded native run.\\n\\nThe same dated source also has a separate [owner-accepted native dlt ingestion receipt](file:///Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/ECB-native-public-reference-data-closure-20261009/dlt-native-batch-accepted-20261009.json): all eight lexical source fields and 29 rows survive replay, the native snapshot cursor and overlap identities restore, and downstream SQLMesh produces the same typed content with nine passing audits. Its task-owned destination/state/build were retired. This is recorded acceptance of one immutable snapshot, not fresh recurring ingestion, general cursor/vintage semantics or independent review of the dlt chain; neither this note nor its review reran that workflow.\\n\\nMissing original step timestamps must not be backfilled. The reviewer did not independently verify the HTML reconciliation leg or local sandbox-policy file. Several recorded invocations use a code placeholder, not literal executable argv. Deprecated local SBPL controls do not establish portable production containment. These limits are retained, not hidden by a newer successful result.\\n\\n## Consequence for our work\\n\\nUse this joined workflow as a concrete reference when comparing tools: preserve source/version and knowable time; expose schema, units and value derivation; test intended invariants; bind runs, failure and recovery; retain the decision owner; and turn reviewed results into reusable knowledge.\\n\\nInstalling Airflow, Dagster, Prefect and DolphinScheduler together does not satisfy that contract. This ECB case does not establish recurring or enterprise dlt pipelines, licensed DolphinDB/feed rights, historical vintages, production IAM, scheduler/catalog integration, strategy validity or complete department coverage. Those require their own real workload and acceptance.\\n\\n## Freshness and related knowledge\\n\\nThe current primary data policy was read completely. Supporting organizational and data-map citations were read at their stated passages; their complete file hashes bind identity, not a claim of complete new source review. All three source hashes changed since the previous note. This correction preserves that historical preimage rather than presenting it as current policy. The ECB result remains bound to its dated receipt and source; no unchanged pipeline was rerun. Semantica refresh and broader source coverage are not proved by this note update.\\n\\n[[Knowledge/Decision-oriented team collaboration]], [[Knowledge/Semantic engineering and evidence]], [[Knowledge/Research scope]], [[Knowledge/Agent limits and explicit completeness]], [[Inbox/2026-10-01 Agentic collaboration and data architecture]].\\n\",\n    \"metadata\": {\n      \"label\": \"Data asset qualification\",\n      \"metadata\": {\n        \"source_uri\": \"file:///Users/yheng/Documents/Obsidian%20Vault/Knowledge/Data%20asset%20qualification.md\",\n        \"source_path\": \"/Users/yheng/Documents/Obsidian Vault/Knowledge/Data asset qualification.md\",\n        \"source_sha256\": \"305d439af821df928da2336ac169b8868f00e65334dc6fe517eb64ad70cad302\",\n        \"source_bytes\": 12038,\n        \"role\": \"reviewed_knowledge\",\n        \"source_line_start\": 1,\n        \"source_line_end\": 96,\n        \"source_role\": \"reviewed_knowledge\",\n        \"observed_at_utc\": \"2026-10-09T12:37:39.959236+00:00\",\n        \"verification_scope\": \"complete_byte_identity_with_explicit_substantive_review_ranges\",\n        \"substantively_reviewed_line_ranges\": [\n          [\n            1,\n            96\n          ]\n        ],\n        \"complete_new_substantive_review\": true,\n        \"content_status\": \"Source-backed reviewed snapshot, not runtime, production or investment acceptance\",\n        \"secret_scan\": \"Exact Gitleaks default-rule stdin scan with redact100 and allow-comments ignored; zero findings; not universal absence\",\n        \"supersedes_indexed_version\": \"document:file:///Users/yheng/Documents/Obsidian%20Vault/Knowledge/Data%20asset%20qualification.md#sha256=0f6bef84eadd7a1c97edb24b5faa4b4cbd4ae2e8130cf957d7d08c0deecc8ddf\"\n      },\n      \"content\": \"---\\nkind: insight\\nstatus: reviewed\\ndomain: data-engineering\\ncreated: 2026-10-01\\nobserved_at: 2026-10-09T09:01:06Z\\nverification_scope: current-primary-policy-and-selected-supporting-passages-with-dated-native-workflow\\naliases:\\n  - \\\"数据资产准入\\\"\\n  - \\\"数据质量与采用\\\"\\nsource_refs:\\n  - \\\"file:///Users/yheng/projects/data-department-work-guidelines/docs/data.md\\\"\\n  - \\\"file:///Users/yheng/projects/recruitment/work/recruitment-playbook/governance/03-organization-model.md\\\"\\n  - \\\"file:///Users/yheng/projects/recruitment/work/recruitment-playbook/governance/08-data-map-and-quant-benchmark.md\\\"\\nsource_sha256:\\n  data_qualification: eee456e161d2adc55b4a4bf5fb6d9e0a9d574b72c9dd14e4c8b3b59db7b88e96\\n  organization: 85a319e7cd280c310e68a1eba180dccce58fac2f93bf18728478174c958b9ac9\\n  data_map: fc0b91de54757cdacf1b7c9dbdda287333a1355475ebd7797f53a26f5b893778\\nprevious_note_sha256: 88695b00c48368f6c845e1532febbe548ad2c161599e73d95759bebe268a9ce4\\n---\\n\\n# Data asset qualification\\n\\n## Claim\\n\\nA useful data asset explains its source, knowable time, meaning, transformations, quality and permitted use. A readable table, installed tool, graph or attractive metric proves none of these alone. Admission permits a specified use; adoption is observed use within its conditions.\\n\\nThis note connects current engineering policy to one completed, dated public-reference workflow. It neither approves a production release, hiring plan or investment decision nor certifies the complete local data stack.\\n\\n## Policy and responsibility\\n\\n### Six questions, eight admission conditions\\n\\n[Data Quality and Adoption](file:///Users/yheng/projects/data-department-work-guidelines/docs/data.md), lines 31–52, asks where the data came from, when it was knowable, what it means, what changed it, how good it is and how it may be used. Source, production, experimental, service and reporting views remain distinct; a catalog or Agent summary cannot replace their authorities.\\n\\nLines 69–85 add eight conditions for a durable asset: explainable meaning, traceable source, identifiable time, reproducible process, verifiable quality, observable operation, identifiable owner and bounded use. A limited-use qualification does not establish a fully qualified asset.\\n\\nLines 54–67 distinguish contemporaneous knowledge from hindsight. Missing point-in-time evidence limits the conclusion; it does not automatically prove the data wrong. Lines 87–111 separate opportunity, exploration, reproduction, production, admission and feedback. These are decision concerns, not a mandatory sequence: research need not become production, and production evidence does not authorize a new use. Lines 110–111 explicitly distinguish admission for a specified use from observed adoption within its conditions.\\n\\nThe revised-history example at lines 113–140 is illustrative, not a recorded incident. A backtest using today's corrected prices needs the earlier snapshot and correction history to claim what could have been known then. Reliable operational delivery would not resolve that historical question.\\n\\nLines 142–178 keep domain, production, platform, governance and delivery responsibilities separate. A shared interface transfers neither authority nor professional judgment. High-risk use admission, permission changes, production releases, deletion or overwrite and irreversible actions require the authorized decision owner's approval; an Agent may implement or help verify them within its delegated scope but cannot approve them (lines 175–178).\\n\\n### A work system, not a vendor list\\n\\nThe [organization model](file:///Users/yheng/projects/recruitment/work/recruitment-playbook/governance/03-organization-model.md), lines 35–79, connects opportunity judgment, trusted asset production and stable adoption, then feedback-driven reuse and evolution. Quality, permission, cost, risk and responsibility constrain all three. Its nine capability domains are not sequential pipeline stages.\\n\\nLines 173–189 distinguish three cross-cutting domains—paradigm research, product governance and operations delivery—from six execution domains: information collection, data production, analytics modeling, data science, platform engineering and infrastructure. Reference capacity is not a measured hiring decision. Data science does not own factor/strategy development, portfolio risk or final investment judgment (line 905). Platform engineering abstracts repeated capabilities without replacing professional judgment; its scope includes DolphinDB/time-series warehousing, lakehouse, semantic-layer tooling, quality, lineage, permissions, audit and evaluation support (lines 909–934). It does not lead metric semantics or signal conclusions (line 934).\\n\\nThe [data-map contract](file:///Users/yheng/projects/recruitment/work/recruitment-playbook/governance/08-data-map-and-quant-benchmark.md), lines 24–65, joins assets, sources, quant entities, time, schema/meaning, lineage, quality, permissions/audit and adoption/cost. These are projections from their respective authorities, not a second mutable owner or a substitute for production and governance.\\n\\n## Actual application: one ECB reference snapshot\\n\\nThis is a dated, real public source, not synthetic prices. The existing workflow processed all 29 EUR reference rates for **8 October 2026** using the original UV-managed SQLMesh 0.236.3 and DuckDB 1.5.6. No new service, package or vendor patch was needed.\\n\\n| Question       | Answer for this bounded use                                                                                                                       |\\n| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |\\n| Source         | Official ECB daily XML and its retained CSV conversion; distinct source and derived-file identities.                                              |\\n| Knowable time  | This workstation completed observation on **9 October 2026 at 01:14:53.921932 UTC**. This is not ECB publication time or historical availability. |\\n| Meaning        | One dated snapshot of informative EUR reference rates; no executable-price or trading claim.                                                      |\\n| Transformation | Native `READ_CSV` preserves original strings; typed rates use exact `DECIMAL(38, 18)`.                                                            |\\n| Quality        | All 29 values and identities reconcile; nine native audits passed. Recorded cutoff and failure/recovery checks qualify this invocation.           |\\n| Use            | Personal engineering/research-workflow validation only. Historical backtesting, production and tenant-wide adoption remain separate decisions.    |\\n\\nThe XML SHA256 is `6da90670e413a205e55822c9f37b762d26dda9dee7ee5f7bfe18831bbbb79194`; the CSV SHA256 is `494c300ec3cab497a7f7db0ce48a883cd441bf48762b7ac595f8e263075f890d`. The CSV's recorded source hash identifies the XML, not itself.\\n\\n### What the native execution proved\\n\\n- A cutoff one microsecond before the recorded observation returned zero rows; the inclusive observation cutoff returned all 29 currencies. This validates the local availability filter, not historical market timing.\\n- Original decimal spelling and exact numeric values survived. All nine native audits passed with none skipped.\\n- A negative-rate transform was refused for all 29 rows. The dependent output did not run, and the prior accepted views retained their content. Exact model restoration left the native recovery plan with no changes.\\n- Static lineage resolves all eight value columns to the original `READ_CSV` source. Row/filter dependencies and actual execution remain separate evidence; a graph alone proves neither freshness nor physical value identity.\\n\\nThe [accepted native workflow receipt](file:///Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/ECB-native-public-reference-data-closure-20261009/sqlmesh-batch-accepted-20261009.json) binds exact source, model, run, audit, recovery and cleanup evidence. Its [native README](file:///Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/ECB-native-public-reference-data-closure-20261009/sqlmesh/README.md) retains the original reproduction commands.\\n\\n### Independent review, feedback and retirement\\n\\nThe existing Multica Claude assignment **LOCA-23** first found missing or overstated evidence. Its targeted re-review accepted the corrected scope as `accept_bounded_snapshot`; [the full review](file:///Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/ECB-native-public-reference-data-closure-20261009/sqlmesh-targeted-review-delivered-comments-20261009.json) preserves both the reasoning and limits. The pipeline was not rerun for that review.\\n\\nThe native execution and independent review are complete; this note carries their reusable knowledge handoff. It is not enterprise-team authorization or an autonomous department workflow. The task-owned engine/build objects were retired through the native lifecycle after acceptance; raw sources, models, audits, configuration, original commands and failed receipts remain. The retired database is not a live service; reproduction needs the documented bounded native run.\\n\\nThe same dated source also has a separate [owner-accepted native dlt ingestion receipt](file:///Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/ECB-native-public-reference-data-closure-20261009/dlt-native-batch-accepted-20261009.json): all eight lexical source fields and 29 rows survive replay, the native snapshot cursor and overlap identities restore, and downstream SQLMesh produces the same typed content with nine passing audits. Its task-owned destination/state/build were retired. This is recorded acceptance of one immutable snapshot, not fresh recurring ingestion, general cursor/vintage semantics or independent review of the dlt chain; neither this note nor its review reran that workflow.\\n\\nMissing original step timestamps must not be backfilled. The reviewer did not independently verify the HTML reconciliation leg or local sandbox-policy file. Several recorded invocations use a code placeholder, not literal executable argv. Deprecated local SBPL controls do not establish portable production containment. These limits are retained, not hidden by a newer successful result.\\n\\n## Consequence for our work\\n\\nUse this joined workflow as a concrete reference when comparing tools: preserve source/version and knowable time; expose schema, units and value derivation; test intended invariants; bind runs, failure and recovery; retain the decision owner; and turn reviewed results into reusable knowledge.\\n\\nInstalling Airflow, Dagster, Prefect and DolphinScheduler together does not satisfy that contract. This ECB case does not establish recurring or enterprise dlt pipelines, licensed DolphinDB/feed rights, historical vintages, production IAM, scheduler/catalog integration, strategy validity or complete department coverage. Those require their own real workload and acceptance.\\n\\n## Freshness and related knowledge\\n\\nThe current primary data policy was read completely. Supporting organizational and data-map citations were read at their stated passages; their complete file hashes bind identity, not a claim of complete new source review. All three source hashes changed since the previous note. This correction preserves that historical preimage rather than presenting it as current policy. The ECB result remains bound to its dated receipt and source; no unchanged pipeline was rerun. Semantica refresh and broader source coverage are not proved by this note update.\\n\\n[[Knowledge/Decision-oriented team collaboration]], [[Knowledge/Semantic engineering and evidence]], [[Knowledge/Research scope]], [[Knowledge/Agent limits and explicit completeness]], [[Inbox/2026-10-01 Agentic collaboration and data architecture]].\\n\"\n    }\n  }\n}"
+          }
+        ]
+      }
+    },
+    "repowise_discovery": {
+      "tool": "mcp__repowise_hermes_readonly__get_context",
+      "args": {
+        "targets": [
+          "tools/mcp_tool_discovery.py"
+        ],
+        "include": [
+          "skeleton",
+          "full_doc",
+          "symbols"
+        ],
+        "compact": false
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"targets\":{\"tools/mcp_tool_discovery.py\":{\"type\":\"file\",\"path\":\"tools/mcp_tool_discovery.py\",\"docs\":{\"title\":\"File: tools/mcp_tool_discovery.py\",\"summary\":\"Connecting and discovery for tools.mcp_tool: per-server connect cooldown, connect / lazy-start / recycled-stdio wake-up, `register_mcp_servers` / `discover_mcp_tools` and the status / probe public API.\",\"content_md\":\"# tools/mcp_tool_discovery.py\\n\\n## Overview\\n\\nConnecting and discovery for tools.mcp_tool: per-server connect cooldown, connect /\\nlazy-start / recycled-stdio wake-up, `register_mcp_servers` / `discover_mcp_tools` and\\nthe status / probe public API. Origin state (`_servers`, `_lock`, the loop, patchable\\nhelpers) is read through `_core` so `mock.patch(\\\"tools.mcp_tool.X\\\")` keeps working.\\n\\nIt defines `register_mcp_servers`, `discover_mcp_tools`, `reconcile_mcp_servers_with_config` and 7 more. It is imported by 46 files (23 of them tests). Of the others, 7 are in `hermes_cli`. It imports 14 files from this repository. 10 of them are in `tools`. It belongs to the Utility layer, and other layers import it.\\n\\n## Public API\\n\\n- `def register_mcp_servers(servers: Dict[str, dict]) -> List[str]`: Connect `{name: config}` servers and register their tools; idempotent for connected names, `enabled: false` skipped without disconnecting.\\n- `def discover_mcp_tools(allowed_mcp_names: Optional[List[str]] = None) -> List[str]`: Entry point: load config, connect servers, register tools.\\n- `def reconcile_mcp_servers_with_config() -> Dict[str, List[str]]`: Bring the live server set in step with `mcp_servers` as it is on disk NOW: tear down servers that were removed from config or set `enabled:`…\\n- `def mcp_servers_awaiting_connect() -> List[str]`: Enabled `mcp_servers` entries the current registry scope has no live, connecting or lazy registration for, whose connect cooldown has lapse…\\n- `def is_mcp_tool_parallel_safe(tool_name: str) -> bool`: True when the tool's server opted into `supports_parallel_tool_calls` (provenance captured at registration, never the ambiguous `mcp__{serv`…\\n- `def get_mcp_status(configured: Optional[Dict[str, dict]] = None, *, include_runtime: bool = True) -> List[dict]`: Per-server status dicts for banner/TUI: name, transport, tools, connected, disabled, status (connected / disabled / connecting / failed / l…\\n- `def mcp_server_reconnecting(name: str) -> bool`: True when this profile's connection to *name* connected once in this process and is now between sessions (degraded/parked) after a transien…\\n- `def probe_mcp_server_tools() -> Dict[str, List[tuple]]`: Connect each enabled server, list `(tool_name, description)`, disconnect; nothing is registered and failed servers are omitted.\\n- `def has_registered_mcp_tools() -> bool`: True if any MCP server has registered TOOLS (not merely connected), so the per-turn refresh hook stays idle for zero-tool servers.\\n- `def get_registered_mcp_server_names() -> set`: Server names that registered at least one tool (live, filtered — not config.yaml).\\n\\nAlso defined: `logger = logging.getLogger(\\\"tools.mcp_tool\\\")`.\\n\\n## Used by\\n\\n- `hermes_cli/banner.py`, `hermes_cli/cli_info_mixin.py`, `hermes_cli/main.py`, `hermes_cli/mcp_config.py`, `hermes_cli/mcp_startup.py`, `hermes_cli/plugins_activation_live.py`, `hermes_cli/tools_config_mcp.py`\\n- `tests/hermes_cli/test_banner.py`, `tests/hermes_cli/test_banner_skills_width.py`, `tests/hermes_cli/test_mcp_config.py`, `tests/hermes_cli/test_mcp_security.py`, `tests/hermes_cli/test_mcp_startup.py`\\n- `gateway/run.py`, `gateway/run_profile_reconcile.py`, `gateway/run_turn.py`, `gateway/session.py`\\n- `agent/tool_dispatch_helpers.py`, `agent/turn_context.py`\\n- `cron/scheduler.py`, `cron/scheduler_preflight.py`\\n- `tests/gateway/test_gateway_mcp_oauth_unattended.py`, `tests/gateway/test_multiplex_mcp_discovery.py`\\n- `acp_adapter/server.py`\\n- `tests/agent/test_local_tool_batches.py`\\n- `tests/tools/test_mcp_bridge_single_failure.py`\\n\\n_and 21 more._\\n\\n## Depends on\\n\\n- `tools/mcp_tool_common.py`, `tools/mcp_tool_config.py`, `tools/mcp_tool_errors.py`, `tools/mcp_tool_lifecycle.py`, `tools/mcp_tool_loop.py`, `tools/mcp_tool_registration.py`, `tools/mcp_tool_schema.py`, `tools/mcp_tool_scope.py`, `tools/mcp_schema_cache.py`, `tools/interrupt.py`\\n- `hermes_cli/config.py`, `hermes_cli/env_loader.py`\\n- `agent/secret_scope.py`\\n- `tui_gateway/launch_profile_policy.py`\\n\\n## Questions this page answers\\n\\n- What does `tools/mcp_tool_discovery.py` export?\\n- Where is `register_mcp_servers` defined?\\n- What imports `tools/mcp_tool_discovery.py`?\\n\\n---\\n\\n*Generated from parsed code, the import graph and git history.*\"},\"hotspot\":false,\"freshness\":{\"confidence_score\":1.0,\"freshness_status\":\"fresh\",\"is_stale\":false},\"architectural_layer\":{\"name\":\"Utility\",\"description\":\"\",\"role\":\"edge_connector\"},\"skeleton\":{\"mode\":\"smart\",\"tokens\":2057,\"full_tokens\":11174,\"pct_of_full\":18.4,\"bodies_kept\":[],\"text\":\"\\\"\\\"\\\"Connecting and discovery for tools.mcp_tool: per-server connect cooldown, connect /\\nlazy-start / recycled-stdio wake-up, ``register_mcp_servers`` / ``discover_mcp_tools`` and\\nthe status / probe public API. Origin state (``_servers``, ``_lock``, the loop, patchable\\nhelpers) is read through ``_core`` so ``mock.patch(\\\"tools.mcp_tool.X\\\")`` keeps working.\\\"\\\"\\\"\\n\\nfrom __future__ import annotations\\n\\nimport asyncio\\nimport logging\\nimport time\\nfrom contextlib import contextmanager\\nfrom pathlib import Path\\nfrom typing import Dict, List, Optional, Set, Tuple\\nfrom tools.mcp_tool_common import _core, _parse_boolish, mcp_server_enabled\\nfrom tools import mcp_tool_config as _config\\nfrom tools import mcp_tool_errors as _errors\\nfrom tools import mcp_tool_lifecycle as _lifecycle\\nfrom tools import mcp_tool_loop as _loop\\nfrom tools import mcp_tool_registration as _registration\\nfrom tools.mcp_tool_schema import MCP_TOOL_NAME_PREFIX\\nfrom tools.mcp_tool_scope import _key_name, _key_scope, _key_visible_in_scope, _resolve_server_key, _server_key\\n\\nlogger = logging.getLogger(\\\"tools.mcp_tool\\\")\\n\\n# Default max concurrent MCP server connections per discovery pass (one unbounded\\n# `asyncio.gather` spawned every server's subprocess tree simultaneously); config.yaml\\n# ``mcp.discovery_concurrency`` overrides it, 0 = unlimited (#117373).\\n_DISCOVERY_CONNECT_CONCURRENCY = 4\\n\\n\\ndef _discovery_connect_concurrency() -> int:\\n    \\\"\\\"\\\"``mcp.discovery_concurrency`` from config (0 = unlimited); a non-integer or negative value\\n    ... 11 lines (33-43)\\n\\n\\ndef _record_connect_failure(server_name: str) -> None:\\n    \\\"\\\"\\\"Stamp a geometric, capped retry cooldown after a failed connect (under ``_lock``).\\\"\\\"\\\"\\n    ... 5 lines (48-52)\\n\\n\\ndef _clear_connect_failure(server_name: str) -> None:\\n    \\\"\\\"\\\"Clear the connect-cooldown state after a successful connection.\\\"\\\"\\\"\\n    ... 3 lines (57-59)\\n\\n\\ndef _connect_cooldown_active(server_name: str) -> bool:\\n    \\\"\\\"\\\"True if ``server_name`` is still within its retry cooldown (this scope's connection: one\\n    ... 3 lines (64-66)\\n\\n\\ndef _owner_scope_home() -> Optional[Path]:\\n    \\\"\\\"\\\"The profile home whose secret scope MCP credential reads must resolve under, or None for a\\n    ... 12 lines (71-82)\\n\\n\\nasync def _install_owner_secret_scope():\\n    \\\"\\\"\\\"Bind the connection OWNER's profile secret scope when the caller has none; else None.\\n... 13 lines (87-99)\\n\\n\\n_HYDRATE_RETRY_INTERVAL_SEC = 30.0\\n_hydrate_retry_after: Dict[str, float] = {}\\n\\n\\ndef _owner_secret_mapping(home: Path) -> Dict[str, str]:\\n    \\\"\\\"\\\"The owner's FRESH secret mapping. The launch profile's is ``launch_secret_scope`` (its files\\n    ... 16 lines (108-123)\\n\\n\\n@contextmanager\\ndef _owner_secret_scope():\\n    \\\"\\\"\\\"Sync twin of :func:`_install_owner_secret_scope` for the config load in the caller's thread.\\n... 15 lines (129-143)\\n\\n\\nasync def _connect_server(name: str, config: dict) -> _core.MCPServerTask:\\n    \\\"\\\"\\\"Create an MCPServerTask, start it, return once ready (tear down with ``server.shutdown()``\\n    ... 32 lines (148-179)\\n\\n\\ndef _request_lazy_reconnect(server_name: str, server: _core.MCPServerTask) -> bool:\\n    \\\"\\\"\\\"Wake a recycled stdio server and wait briefly for a fresh session.\\\"\\\"\\\"\\n    ... 23 lines (184-206)\\n\\n\\ndef _resolve_server_lazy(name: str, config: dict) -> bool:\\n    \\\"\\\"\\\"True when ``mcp_servers.<name>.lazy`` defers connect to first tool use (default off).\\n... 5 lines (211-215)\\n\\n\\ndef _note_connect_failure(name: str, exc: BaseException) -> str:\\n    \\\"\\\"\\\"Record a failed connect (under ``_lock``): error text for status, cooldown stamp.\\\"\\\"\\\"\\n    ... 7 lines (220-226)\\n\\n\\ndef _stderr_tail_note(name: str) -> str:\\n    \\\"\\\"\\\"Operator-facing stderr tail for a connect-failure log line (#125300).\\n... 10 lines (231-240)\\n\\n\\ndef _note_connect_success(name: str) -> None:\\n    \\\"\\\"\\\"Clear connecting/error/cooldown state after a successful connect (under ``_lock``).\\\"\\\"\\\"\\n    ... 5 lines (245-249)\\n\\n\\ndef _adopt_server(name: str, server: _core.MCPServerTask) -> None:\\n    \\\"\\\"\\\"Publish *server* into ``_servers`` under the connecting scope's key (under ``_lock``).\\\"\\\"\\\"\\n    ... 4 lines (254-257)\\n\\n\\ndef _ensure_lazy_server_connected(server_name: str) -> bool:\\n    \\\"\\\"\\\"Connect a lazily-registered server on demand (sync; blocks). Honours the cooldown and the\\n    ... 41 lines (262-302)\\n\\n\\ndef _get_connected_server_for_call(server_name: str) -> Optional[_core.MCPServerTask]:\\n    \\\"\\\"\\\"Return a connected server; the single first-use connect point for lazy servers and\\n    ... 17 lines (307-323)\\n\\n\\nasync def _discover_and_register_server(name: str, config: dict) -> List[str]:\\n    \\\"\\\"\\\"Connect one server, register its tools; return the registered names.\\\"\\\"\\\"\\n    ... 29 lines (328-356)\\n\\n\\ndef _select_new_servers(servers: Dict[str, dict]) -> Dict[str, dict]:\\n    \\\"\\\"\\\"Pick connect candidates (enabled, not connected/connecting/lazy, not in backoff) and\\n    ... 35 lines (361-395)\\n\\n\\ndef _register_lazy_from_cache(new_servers: Dict[str, dict]) -> Tuple[Dict[str, dict], int, int]:\\n    \\\"\\\"\\\"Register ``lazy: true`` servers from a valid schema-cache entry without connecting\\n    ... 30 lines (400-429)\\n\\n\\nasync def _discover_all(new_servers: Dict[str, dict]) -> None:\\n    \\\"\\\"\\\"Connect every candidate concurrently; record per-server outcome.\\n... 27 lines (434-460)\\n\\n\\ndef _run_discovery_pass(new_servers: Dict[str, dict]) -> None:\\n    \\\"\\\"\\\"Run ``_discover_all`` on the MCP loop with the interrupt flag parked; clean up\\n    ... 37 lines (465-501)\\n\\n\\ndef _connected_summary(names, *, lazy_tools: int = 0,\\n                       lazy_servers: int = 0) -> Tuple[int, int, List[Tuple[str, str]]]:\\n    \\\"\\\"\\\"(tool count, connected count, ``[(failed name, reason)]``) for candidate names, plus lazy\\n    ... 10 lines (507-516)\\n\\n\\ndef _log_summary(prefix: str, names, **lazy) -> None:\\n    \\\"\\\"\\\"Log ``<prefix> N tool(s) from M server(s) (K failed: name (reason), ...)`` when anything\\n    ... 12 lines (521-532)\\n\\n\\ndef register_mcp_servers(servers: Dict[str, dict]) -> List[str]:\\n    \\\"\\\"\\\"Connect ``{name: config}`` servers and register their tools; idempotent for connected\\n    ... 11 lines (537-547)\\n\\n\\ndef _register_mcp_servers(servers: Dict[str, dict]) -> List[str]:\\n    ... 19 lines (551-569)\\n\\n\\ndef _acquire_discovery_lock_with_retry():\\n    \\\"\\\"\\\"Cross-process guard: a lock loser waits for the holder then discovers itself; unavailable\\n    ... 19 lines (574-592)\\n\\n\\ndef discover_mcp_tools(allowed_mcp_names: Optional[List[str]] = None) -> List[str]:\\n    \\\"\\\"\\\"Entry point: load config, connect servers, register tools. [] without the ``mcp``\\n    ... 50 lines (597-646)\\n\\n\\ndef reconcile_mcp_servers_with_config() -> Dict[str, List[str]]:\\n    \\\"\\\"\\\"Bring the live server set in step with ``mcp_servers`` as it is on disk NOW: tear down\\n    ... 29 lines (651-679)\\n\\n\\ndef _awaiting_connect(wanted: Set[str], scope) -> List[str]:\\n    ... 13 lines (683-695)\\n\\n\\ndef mcp_servers_awaiting_connect() -> List[str]:\\n    \\\"\\\"\\\"Enabled ``mcp_servers`` entries the current registry scope has no live, connecting or lazy\\n    ... 7 lines (700-706)\\n\\n\\ndef _forget_lazy_server(key) -> None:\\n    \\\"\\\"\\\"Drop a schema-cache (lazy) registration whose config entry is gone: its cached tools would\\n    ... 7 lines (711-717)\\n\\n\\ndef is_mcp_tool_parallel_safe(tool_name: str) -> bool:\\n    \\\"\\\"\\\"True when the tool's server opted into ``supports_parallel_tool_calls`` (provenance\\n    ... 6 lines (722-727)\\n\\n\\ndef get_mcp_status(configured: Optional[Dict[str, dict]] = None, *, include_runtime: bool = True) -> List[dict]:\\n    \\\"\\\"\\\"Per-server status dicts for banner/TUI: name, transport, tools, connected, disabled,\\n    ... 54 lines (732-785)\\n\\n\\ndef mcp_server_reconnecting(name: str) -> bool:\\n    \\\"\\\"\\\"True when this profile's connection to *name* connected once in this process and is now\\n    ... 13 lines (790-802)\\n\\n\\ndef probe_mcp_server_tools() -> Dict[str, List[tuple]]:\\n    \\\"\\\"\\\"Connect each enabled server, list ``(tool_name, description)``, disconnect; nothing is\\n    ... 31 lines (807-837)\\n\\n\\ndef has_registered_mcp_tools() -> bool:\\n    \\\"\\\"\\\"True if any MCP server has registered TOOLS (not merely connected), so the per-turn\\n    ... 3 lines (842-844)\\n\\n\\ndef get_registered_mcp_server_names() -> set:\\n    \\\"\\\"\\\"Server names that registered at least one tool (live, filtered — not config.yaml).\\\"\\\"\\\"\\n    with _core._lock:\\n        return set(_core._mcp_tool_server_names.values())\\n\",\"verified\":true}}},\"_meta\":{\"index_age_days\":0,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false}}"
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "_meta": {
+              "embedder_degraded": false,
+              "index_age_days": 0,
+              "indexed_commit": "5ccb59b09523"
+            },
+            "targets": {
+              "tools/mcp_tool_discovery.py": {
+                "architectural_layer": {
+                  "description": "",
+                  "name": "Utility",
+                  "role": "edge_connector"
+                },
+                "docs": {
+                  "content_md": "# tools/mcp_tool_discovery.py\n\n## Overview\n\nConnecting and discovery for tools.mcp_tool: per-server connect cooldown, connect /\nlazy-start / recycled-stdio wake-up, `register_mcp_servers` / `discover_mcp_tools` and\nthe status / probe public API. Origin state (`_servers`, `_lock`, the loop, patchable\nhelpers) is read through `_core` so `mock.patch(\"tools.mcp_tool.X\")` keeps working.\n\nIt defines `register_mcp_servers`, `discover_mcp_tools`, `reconcile_mcp_servers_with_config` and 7 more. It is imported by 46 files (23 of them tests). Of the others, 7 are in `hermes_cli`. It imports 14 files from this repository. 10 of them are in `tools`. It belongs to the Utility layer, and other layers import it.\n\n## Public API\n\n- `def register_mcp_servers(servers: Dict[str, dict]) -> List[str]`: Connect `{name: config}` servers and register their tools; idempotent for connected names, `enabled: false` skipped without disconnecting.\n- `def discover_mcp_tools(allowed_mcp_names: Optional[List[str]] = None) -> List[str]`: Entry point: load config, connect servers, register tools.\n- `def reconcile_mcp_servers_with_config() -> Dict[str, List[str]]`: Bring the live server set in step with `mcp_servers` as it is on disk NOW: tear down servers that were removed from config or set `enabled:`…\n- `def mcp_servers_awaiting_connect() -> List[str]`: Enabled `mcp_servers` entries the current registry scope has no live, connecting or lazy registration for, whose connect cooldown has lapse…\n- `def is_mcp_tool_parallel_safe(tool_name: str) -> bool`: True when the tool's server opted into `supports_parallel_tool_calls` (provenance captured at registration, never the ambiguous `mcp__{serv`…\n- `def get_mcp_status(configured: Optional[Dict[str, dict]] = None, *, include_runtime: bool = True) -> List[dict]`: Per-server status dicts for banner/TUI: name, transport, tools, connected, disabled, status (connected / disabled / connecting / failed / l…\n- `def mcp_server_reconnecting(name: str) -> bool`: True when this profile's connection to *name* connected once in this process and is now between sessions (degraded/parked) after a transien…\n- `def probe_mcp_server_tools() -> Dict[str, List[tuple]]`: Connect each enabled server, list `(tool_name, description)`, disconnect; nothing is registered and failed servers are omitted.\n- `def has_registered_mcp_tools() -> bool`: True if any MCP server has registered TOOLS (not merely connected), so the per-turn refresh hook stays idle for zero-tool servers.\n- `def get_registered_mcp_server_names() -> set`: Server names that registered at least one tool (live, filtered — not config.yaml).\n\nAlso defined: `logger = logging.getLogger(\"tools.mcp_tool\")`.\n\n## Used by\n\n- `hermes_cli/banner.py`, `hermes_cli/cli_info_mixin.py`, `hermes_cli/main.py`, `hermes_cli/mcp_config.py`, `hermes_cli/mcp_startup.py`, `hermes_cli/plugins_activation_live.py`, `hermes_cli/tools_config_mcp.py`\n- `tests/hermes_cli/test_banner.py`, `tests/hermes_cli/test_banner_skills_width.py`, `tests/hermes_cli/test_mcp_config.py`, `tests/hermes_cli/test_mcp_security.py`, `tests/hermes_cli/test_mcp_startup.py`\n- `gateway/run.py`, `gateway/run_profile_reconcile.py`, `gateway/run_turn.py`, `gateway/session.py`\n- `agent/tool_dispatch_helpers.py`, `agent/turn_context.py`\n- `cron/scheduler.py`, `cron/scheduler_preflight.py`\n- `tests/gateway/test_gateway_mcp_oauth_unattended.py`, `tests/gateway/test_multiplex_mcp_discovery.py`\n- `acp_adapter/server.py`\n- `tests/agent/test_local_tool_batches.py`\n- `tests/tools/test_mcp_bridge_single_failure.py`\n\n_and 21 more._\n\n## Depends on\n\n- `tools/mcp_tool_common.py`, `tools/mcp_tool_config.py`, `tools/mcp_tool_errors.py`, `tools/mcp_tool_lifecycle.py`, `tools/mcp_tool_loop.py`, `tools/mcp_tool_registration.py`, `tools/mcp_tool_schema.py`, `tools/mcp_tool_scope.py`, `tools/mcp_schema_cache.py`, `tools/interrupt.py`\n- `hermes_cli/config.py`, `hermes_cli/env_loader.py`\n- `agent/secret_scope.py`\n- `tui_gateway/launch_profile_policy.py`\n\n## Questions this page answers\n\n- What does `tools/mcp_tool_discovery.py` export?\n- Where is `register_mcp_servers` defined?\n- What imports `tools/mcp_tool_discovery.py`?\n\n---\n\n*Generated from parsed code, the import graph and git history.*",
+                  "summary": "Connecting and discovery for tools.mcp_tool: per-server connect cooldown, connect / lazy-start / recycled-stdio wake-up, `register_mcp_servers` / `discover_mcp_tools` and the status / probe public API.",
+                  "title": "File: tools/mcp_tool_discovery.py"
+                },
+                "freshness": {
+                  "confidence_score": 1,
+                  "freshness_status": "fresh",
+                  "is_stale": false
+                },
+                "hotspot": false,
+                "path": "tools/mcp_tool_discovery.py",
+                "skeleton": {
+                  "bodies_kept": [],
+                  "full_tokens": 11174,
+                  "mode": "smart",
+                  "pct_of_full": 18.4,
+                  "text": "\"\"\"Connecting and discovery for tools.mcp_tool: per-server connect cooldown, connect /\nlazy-start / recycled-stdio wake-up, ``register_mcp_servers`` / ``discover_mcp_tools`` and\nthe status / probe public API. Origin state (``_servers``, ``_lock``, the loop, patchable\nhelpers) is read through ``_core`` so ``mock.patch(\"tools.mcp_tool.X\")`` keeps working.\"\"\"\n\nfrom __future__ import annotations\n\nimport asyncio\nimport logging\nimport time\nfrom contextlib import contextmanager\nfrom pathlib import Path\nfrom typing import Dict, List, Optional, Set, Tuple\nfrom tools.mcp_tool_common import _core, _parse_boolish, mcp_server_enabled\nfrom tools import mcp_tool_config as _config\nfrom tools import mcp_tool_errors as _errors\nfrom tools import mcp_tool_lifecycle as _lifecycle\nfrom tools import mcp_tool_loop as _loop\nfrom tools import mcp_tool_registration as _registration\nfrom tools.mcp_tool_schema import MCP_TOOL_NAME_PREFIX\nfrom tools.mcp_tool_scope import _key_name, _key_scope, _key_visible_in_scope, _resolve_server_key, _server_key\n\nlogger = logging.getLogger(\"tools.mcp_tool\")\n\n# Default max concurrent MCP server connections per discovery pass (one unbounded\n# `asyncio.gather` spawned every server's subprocess tree simultaneously); config.yaml\n# ``mcp.discovery_concurrency`` overrides it, 0 = unlimited (#117373).\n_DISCOVERY_CONNECT_CONCURRENCY = 4\n\n\ndef _discovery_connect_concurrency() -> int:\n    \"\"\"``mcp.discovery_concurrency`` from config (0 = unlimited); a non-integer or negative value\n    ... 11 lines (33-43)\n\n\ndef _record_connect_failure(server_name: str) -> None:\n    \"\"\"Stamp a geometric, capped retry cooldown after a failed connect (under ``_lock``).\"\"\"\n    ... 5 lines (48-52)\n\n\ndef _clear_connect_failure(server_name: str) -> None:\n    \"\"\"Clear the connect-cooldown state after a successful connection.\"\"\"\n    ... 3 lines (57-59)\n\n\ndef _connect_cooldown_active(server_name: str) -> bool:\n    \"\"\"True if ``server_name`` is still within its retry cooldown (this scope's connection: one\n    ... 3 lines (64-66)\n\n\ndef _owner_scope_home() -> Optional[Path]:\n    \"\"\"The profile home whose secret scope MCP credential reads must resolve under, or None for a\n    ... 12 lines (71-82)\n\n\nasync def _install_owner_secret_scope():\n    \"\"\"Bind the connection OWNER's profile secret scope when the caller has none; else None.\n... 13 lines (87-99)\n\n\n_HYDRATE_RETRY_INTERVAL_SEC = 30.0\n_hydrate_retry_after: Dict[str, float] = {}\n\n\ndef _owner_secret_mapping(home: Path) -> Dict[str, str]:\n    \"\"\"The owner's FRESH secret mapping. The launch profile's is ``launch_secret_scope`` (its files\n    ... 16 lines (108-123)\n\n\n@contextmanager\ndef _owner_secret_scope():\n    \"\"\"Sync twin of :func:`_install_owner_secret_scope` for the config load in the caller's thread.\n... 15 lines (129-143)\n\n\nasync def _connect_server(name: str, config: dict) -> _core.MCPServerTask:\n    \"\"\"Create an MCPServerTask, start it, return once ready (tear down with ``server.shutdown()``\n    ... 32 lines (148-179)\n\n\ndef _request_lazy_reconnect(server_name: str, server: _core.MCPServerTask) -> bool:\n    \"\"\"Wake a recycled stdio server and wait briefly for a fresh session.\"\"\"\n    ... 23 lines (184-206)\n\n\ndef _resolve_server_lazy(name: str, config: dict) -> bool:\n    \"\"\"True when ``mcp_servers.<name>.lazy`` defers connect to first tool use (default off).\n... 5 lines (211-215)\n\n\ndef _note_connect_failure(name: str, exc: BaseException) -> str:\n    \"\"\"Record a failed connect (under ``_lock``): error text for status, cooldown stamp.\"\"\"\n    ... 7 lines (220-226)\n\n\ndef _stderr_tail_note(name: str) -> str:\n    \"\"\"Operator-facing stderr tail for a connect-failure log line (#125300).\n... 10 lines (231-240)\n\n\ndef _note_connect_success(name: str) -> None:\n    \"\"\"Clear connecting/error/cooldown state after a successful connect (under ``_lock``).\"\"\"\n    ... 5 lines (245-249)\n\n\ndef _adopt_server(name: str, server: _core.MCPServerTask) -> None:\n    \"\"\"Publish *server* into ``_servers`` under the connecting scope's key (under ``_lock``).\"\"\"\n    ... 4 lines (254-257)\n\n\ndef _ensure_lazy_server_connected(server_name: str) -> bool:\n    \"\"\"Connect a lazily-registered server on demand (sync; blocks). Honours the cooldown and the\n    ... 41 lines (262-302)\n\n\ndef _get_connected_server_for_call(server_name: str) -> Optional[_core.MCPServerTask]:\n    \"\"\"Return a connected server; the single first-use connect point for lazy servers and\n    ... 17 lines (307-323)\n\n\nasync def _discover_and_register_server(name: str, config: dict) -> List[str]:\n    \"\"\"Connect one server, register its tools; return the registered names.\"\"\"\n    ... 29 lines (328-356)\n\n\ndef _select_new_servers(servers: Dict[str, dict]) -> Dict[str, dict]:\n    \"\"\"Pick connect candidates (enabled, not connected/connecting/lazy, not in backoff) and\n    ... 35 lines (361-395)\n\n\ndef _register_lazy_from_cache(new_servers: Dict[str, dict]) -> Tuple[Dict[str, dict], int, int]:\n    \"\"\"Register ``lazy: true`` servers from a valid schema-cache entry without connecting\n    ... 30 lines (400-429)\n\n\nasync def _discover_all(new_servers: Dict[str, dict]) -> None:\n    \"\"\"Connect every candidate concurrently; record per-server outcome.\n... 27 lines (434-460)\n\n\ndef _run_discovery_pass(new_servers: Dict[str, dict]) -> None:\n    \"\"\"Run ``_discover_all`` on the MCP loop with the interrupt flag parked; clean up\n    ... 37 lines (465-501)\n\n\ndef _connected_summary(names, *, lazy_tools: int = 0,\n                       lazy_servers: int = 0) -> Tuple[int, int, List[Tuple[str, str]]]:\n    \"\"\"(tool count, connected count, ``[(failed name, reason)]``) for candidate names, plus lazy\n    ... 10 lines (507-516)\n\n\ndef _log_summary(prefix: str, names, **lazy) -> None:\n    \"\"\"Log ``<prefix> N tool(s) from M server(s) (K failed: name (reason), ...)`` when anything\n    ... 12 lines (521-532)\n\n\ndef register_mcp_servers(servers: Dict[str, dict]) -> List[str]:\n    \"\"\"Connect ``{name: config}`` servers and register their tools; idempotent for connected\n    ... 11 lines (537-547)\n\n\ndef _register_mcp_servers(servers: Dict[str, dict]) -> List[str]:\n    ... 19 lines (551-569)\n\n\ndef _acquire_discovery_lock_with_retry():\n    \"\"\"Cross-process guard: a lock loser waits for the holder then discovers itself; unavailable\n    ... 19 lines (574-592)\n\n\ndef discover_mcp_tools(allowed_mcp_names: Optional[List[str]] = None) -> List[str]:\n    \"\"\"Entry point: load config, connect servers, register tools. [] without the ``mcp``\n    ... 50 lines (597-646)\n\n\ndef reconcile_mcp_servers_with_config() -> Dict[str, List[str]]:\n    \"\"\"Bring the live server set in step with ``mcp_servers`` as it is on disk NOW: tear down\n    ... 29 lines (651-679)\n\n\ndef _awaiting_connect(wanted: Set[str], scope) -> List[str]:\n    ... 13 lines (683-695)\n\n\ndef mcp_servers_awaiting_connect() -> List[str]:\n    \"\"\"Enabled ``mcp_servers`` entries the current registry scope has no live, connecting or lazy\n    ... 7 lines (700-706)\n\n\ndef _forget_lazy_server(key) -> None:\n    \"\"\"Drop a schema-cache (lazy) registration whose config entry is gone: its cached tools would\n    ... 7 lines (711-717)\n\n\ndef is_mcp_tool_parallel_safe(tool_name: str) -> bool:\n    \"\"\"True when the tool's server opted into ``supports_parallel_tool_calls`` (provenance\n    ... 6 lines (722-727)\n\n\ndef get_mcp_status(configured: Optional[Dict[str, dict]] = None, *, include_runtime: bool = True) -> List[dict]:\n    \"\"\"Per-server status dicts for banner/TUI: name, transport, tools, connected, disabled,\n    ... 54 lines (732-785)\n\n\ndef mcp_server_reconnecting(name: str) -> bool:\n    \"\"\"True when this profile's connection to *name* connected once in this process and is now\n    ... 13 lines (790-802)\n\n\ndef probe_mcp_server_tools() -> Dict[str, List[tuple]]:\n    \"\"\"Connect each enabled server, list ``(tool_name, description)``, disconnect; nothing is\n    ... 31 lines (807-837)\n\n\ndef has_registered_mcp_tools() -> bool:\n    \"\"\"True if any MCP server has registered TOOLS (not merely connected), so the per-turn\n    ... 3 lines (842-844)\n\n\ndef get_registered_mcp_server_names() -> set:\n    \"\"\"Server names that registered at least one tool (live, filtered — not config.yaml).\"\"\"\n    with _core._lock:\n        return set(_core._mcp_tool_server_names.values())\n",
+                  "tokens": 2057,
+                  "verified": true
+                },
+                "type": "file"
+              }
+            }
+          }
+        },
+        "isError": false
+      }
+    },
+    "repowise_runtime": {
+      "tool": "mcp__repowise_hermes_readonly__get_context",
+      "args": {
+        "targets": [
+          "hermes_cli/runtime_provider_custom.py"
+        ],
+        "include": [
+          "skeleton"
+        ],
+        "compact": false
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"targets\":{\"hermes_cli/runtime_provider_custom.py\":{\"type\":\"file\",\"path\":\"hermes_cli/runtime_provider_custom.py\",\"docs\":{\"title\":\"File: hermes_cli/runtime_provider_custom.py\",\"summary\":\"Custom-provider resolution: `providers:` / `custom_providers:` lookup, identity recovery, custom credential pools, and the named-custom runtime builder. Extracted from `hermes_cli.runtime_provider`; origin-internal collaborators (`load_config`, `_get_model_config`, `load_pool`, `has_usable_secret`, …) are looked up on…\"},\"hotspot\":false,\"freshness\":{\"confidence_score\":1.0,\"freshness_status\":\"fresh\",\"is_stale\":false},\"architectural_layer\":{\"name\":\"Application\",\"description\":\"\",\"role\":\"edge_connector\"},\"skeleton\":{\"mode\":\"smart\",\"tokens\":1879,\"full_tokens\":8067,\"pct_of_full\":23.3,\"bodies_kept\":[],\"text\":\"\\\"\\\"\\\"Custom-provider resolution: ``providers:`` / ``custom_providers:`` lookup, identity recovery,\\ncustom credential pools, and the named-custom runtime builder. Extracted from\\n:mod:`hermes_cli.runtime_provider`; origin-internal collaborators\\n(``load_config``, ``_get_model_config``, ``load_pool``, ``has_usable_secret``, …) are looked up on\\nthe origin module AT CALL TIME via :func:`_rp` so ``monkeypatch.setattr(runtime_provider, name, …)``\\nkeeps working for moved bodies.\\\"\\\"\\\"\\n\\nfrom __future__ import annotations\\n\\nimport logging\\nimport os\\nfrom typing import Any, Callable, Dict, Optional, Tuple\\n\\nfrom hermes_cli.providers import custom_provider_aliases, custom_provider_slug\\nfrom agent.secret_scope import get_secret_str\\nfrom utils import base_url_hostname\\n\\nlogger = logging.getLogger(\\\"hermes_cli.runtime_provider\\\")\\n\\n_LLAMACPP_ALIASES = (\\\"llamacpp\\\", \\\"llama.cpp\\\", \\\"llama-cpp\\\")\\n\\n\\ndef _rp():\\n    \\\"\\\"\\\"Origin module, late-bound so test patches on ``hermes_cli.runtime_provider.*`` apply.\\\"\\\"\\\"\\n    import hermes_cli.runtime_provider as origin\\n    return origin\\n\\n\\ndef _normalize_custom_provider_name(value: str) -> str:\\n    return value.strip().lower().replace(\\\" \\\", \\\"-\\\")\\n\\n\\ndef _normalize_base_url_for_match(value) -> str:\\n    return str(value or \\\"\\\").strip().rstrip(\\\"/\\\").lower()\\n\\n\\ndef _clean(value: Any) -> str:\\n    return str(value or \\\"\\\").strip()\\n\\n\\ndef _key_env_secret(entry: Dict[str, Any], label: str) -> str:\\n    \\\"\\\"\\\"The credential named by ``key_env`` / ``api_key_env`` on a config block, or \\\"\\\".\\n... 14 lines (43-56)\\n\\n\\ndef _model_cfg_key_env_for(model_cfg: Dict[str, Any], base_url: str) -> str:\\n    \\\"\\\"\\\"``model.key_env`` for a bare ``provider: custom`` runtime, only when ``base_url`` IS the\\n    ... 6 lines (61-66)\\n\\n\\ndef _entry_url(entry: Dict[str, Any]) -> str:\\n    ... 6 lines (70-75)\\ndef _filter_capabilities(value: Any) -> Dict[str, bool]:\\n    \\\"\\\"\\\"Return the string-keyed boolean capabilities accepted at runtime.\\\"\\\"\\\"\\n    ... 3 lines (78-80)\\n\\n\\ndef _lift_model_capabilities(entry: Dict[str, Any], model: Optional[str], result: Dict[str, Any]) -> None:\\n    \\\"\\\"\\\"Copy explicit boolean per-model capabilities into the runtime.\\\"\\\"\\\"\\n    ... 7 lines (85-91)\\n\\n\\n\\ndef _lift_extra_headers(entry: Dict[str, Any], result: Dict[str, Any]) -> None:\\n    \\\"\\\"\\\"Copy a validated ``extra_headers`` dict. SECURITY: values carry credentials — never log.\\\"\\\"\\\"\\n    ... 3 lines (97-99)\\n\\n\\ndef _lift_common_custom_fields(entry: Dict[str, Any], result: Dict[str, Any], *, provider_key: str, key_env: str,\\n                               api_mode: Optional[str]) -> None:\\n    \\\"\\\"\\\"Copy the optional fields shared by ``providers:`` and legacy ``custom_providers:`` entries.\\\"\\\"\\\"\\n    ... 17 lines (105-121)\\ndef _shadowed_by_builtin(requested_norm: str) -> bool:\\n    \\\"\\\"\\\"Raw names map to custom providers only when they are not canonical built-ins. Explicit\\n    ... 13 lines (124-136)\\n\\n\\ndef _match_new_style_provider(requested_norm: str, providers: Dict[str, Any]) -> Optional[Dict[str, Any]]:\\n    \\\"\\\"\\\"Scan ``providers:`` (new-style, keyed) for ``requested_norm``.\\\"\\\"\\\"\\n    ... 29 lines (141-169)\\n\\n\\ndef _match_legacy_custom_provider(requested_norm: str, custom_providers) -> Optional[Dict[str, Any]]:\\n    \\\"\\\"\\\"Scan the legacy ``custom_providers:`` list for ``requested_norm``.\\\"\\\"\\\"\\n    ... 15 lines (174-188)\\n\\n\\ndef _get_named_custom_provider(requested_provider: str) -> Optional[Dict[str, Any]]:\\n    ... 16 lines (192-207)\\n\\n\\ndef has_named_custom_provider(requested_provider: str) -> bool:\\n    \\\"\\\"\\\"True when config defines a ``providers:`` / ``custom_providers:`` entry matching the request\\n    ... 5 lines (212-216)\\n\\n\\ndef codex_model_provider_id(requested_provider: str) -> Optional[str]:\\n    \\\"\\\"\\\"Codex ``[model_providers.<id>]`` key for a configured named custom provider — its ``custom:``\\n    ... 17 lines (221-237)\\ndef _find_custom_identity(matches: Optional[Callable[[Dict[str, Any]], bool]] = None, *,\\n                          requested_provider: Optional[str] = None,\\n                          require_available: bool = True) -> Optional[str]:\\n    \\\"\\\"\\\"Find a configured entry's canonical identity without resolving its credentials.\\\"\\\"\\\"\\n    ... 39 lines (242-280)\\n\\n\\ndef find_custom_provider_identity(base_url: str) -> Optional[str]:\\n    \\\"\\\"\\\"Map an endpoint URL back to its canonical ``custom:<name>`` menu key. Session persistence\\n    ... 6 lines (285-290)\\n\\n\\ndef _model_id_matches(value: Any, target: str) -> bool:\\n    return isinstance(value, str) and value.strip().lower() == target\\n\\n\\ndef find_custom_provider_identity_by_model(model: str) -> Optional[str]:\\n    \\\"\\\"\\\"Map a model id back to the ``custom:<name>`` entry that serves it — companion to\\n    ... 18 lines (299-316)\\n\\n\\ndef canonical_custom_identity(*, base_url: Optional[str] = None, config_provider: Optional[str] = None,\\n                              model: Optional[str] = None, requested_provider: Optional[str] = None) -> Optional[str]:\\n    \\\"\\\"\\\"Preserve a requested entry matching the runtime endpoint before bare-custom recovery.\\n... 45 lines (322-366)\\n\\n\\ndef is_routable_provider(provider: Optional[str]) -> bool:\\n    \\\"\\\"\\\"Whether a provider name currently resolves to a routable route. Empty/None/``auto`` is\\n    ... 21 lines (371-391)\\ndef _try_resolve_from_custom_pool(\\n    base_url: str, provider_label: str, api_mode_override: Optional[str] = None, provider_name: Optional[str] = None\\n) -> Optional[Dict[str, Any]]:\\n    \\\"\\\"\\\"Runtime dict from the first credential pool that owns this custom endpoint, else None.\\\"\\\"\\\"\\n    ... 28 lines (396-423)\\n\\n\\ndef _custom_provider_request_overrides(custom_provider: Dict[str, Any]) -> Dict[str, Any]:\\n    ... 4 lines (427-430)\\n\\n\\ndef _apply_custom_provider_extras(custom_provider: Dict[str, Any], target_model: Optional[str], result: Dict[str, Any]) -> None:\\n    \\\"\\\"\\\"Copy model / capabilities / extra_headers / request_overrides onto a\\n    ... 13 lines (435-447)\\n\\n\\ndef _resolve_llamacpp_runtime(requested_provider: str, explicit_api_key: Optional[str]) -> Dict[str, Any]:\\n    \\\"\\\"\\\"Managed llama.cpp runtime: the supervised (or detected external) server, or a typed error.\\n    ... 24 lines (452-475)\\n\\n\\ndef _custom_runtime(rp, base_url: str, api_key: Any, api_mode: Optional[str], **extra: Any) -> Dict[str, Any]:\\n    \\\"\\\"\\\"``custom`` runtime dict with URL-detected api_mode fallback and the no-auth placeholder.\\\"\\\"\\\"\\n    ... 7 lines (480-486)\\n_DIRECT_API_BASE_URLS: Dict[str, str] = {\\\"openai\\\": \\\"https://api.openai.com/v1\\\"}\\n\\n\\ndef expand_direct_api_alias(provider: Optional[str], existing_base: Optional[str]) -> Tuple[Optional[str], Optional[str]]:\\n    \\\"\\\"\\\"``provider: openai`` → custom + the user's OpenAI endpoint, api.openai.com/v1 only as the last resort.\\n... 13 lines (492-504)\\n\\n\\ndef _resolve_direct_alias_runtime(requested_provider: str, explicit_api_key: Optional[str],\\n                                  explicit_base_url: str) -> Dict[str, Any]:\\n    \\\"\\\"\\\"Bare ``custom`` + explicit base_url (e.g. a ``model_aliases:`` direct alias).\\\"\\\"\\\"\\n    ... 15 lines (510-524)\\n\\n\\ndef _opencode_family_for_custom(requested_provider: str, base_url: str) -> Optional[str]:\\n    \\\"\\\"\\\"OpenCode family by provider name, else by opencode.ai host (``/zen/go`` => opencode-go).\\\"\\\"\\\"\\n    ... 14 lines (529-542)\\n\\n\\ndef _resolve_named_custom_runtime(*, requested_provider: str, explicit_api_key: Optional[str] = None,\\n                                  explicit_base_url: Optional[str] = None,\\n                                  target_model: Optional[str] = None) -> Optional[Dict[str, Any]]:\\n    \\\"\\\"\\\"Runtime for a llamacpp alias, a bare-custom direct alias, or a configured custom entry.\\n    ... 65 lines (549-613)\\n\",\"verified\":true}}},\"_meta\":{\"index_age_days\":0,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false}}"
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "_meta": {
+              "embedder_degraded": false,
+              "index_age_days": 0,
+              "indexed_commit": "5ccb59b09523"
+            },
+            "targets": {
+              "hermes_cli/runtime_provider_custom.py": {
+                "architectural_layer": {
+                  "description": "",
+                  "name": "Application",
+                  "role": "edge_connector"
+                },
+                "docs": {
+                  "summary": "Custom-provider resolution: `providers:` / `custom_providers:` lookup, identity recovery, custom credential pools, and the named-custom runtime builder. Extracted from `hermes_cli.runtime_provider`; origin-internal collaborators (`load_config`, `_get_model_config`, `load_pool`, `has_usable_secret`, …) are looked up on…",
+                  "title": "File: hermes_cli/runtime_provider_custom.py"
+                },
+                "freshness": {
+                  "confidence_score": 1,
+                  "freshness_status": "fresh",
+                  "is_stale": false
+                },
+                "hotspot": false,
+                "path": "hermes_cli/runtime_provider_custom.py",
+                "skeleton": {
+                  "bodies_kept": [],
+                  "full_tokens": 8067,
+                  "mode": "smart",
+                  "pct_of_full": 23.3,
+                  "text": "\"\"\"Custom-provider resolution: ``providers:`` / ``custom_providers:`` lookup, identity recovery,\ncustom credential pools, and the named-custom runtime builder. Extracted from\n:mod:`hermes_cli.runtime_provider`; origin-internal collaborators\n(``load_config``, ``_get_model_config``, ``load_pool``, ``has_usable_secret``, …) are looked up on\nthe origin module AT CALL TIME via :func:`_rp` so ``monkeypatch.setattr(runtime_provider, name, …)``\nkeeps working for moved bodies.\"\"\"\n\nfrom __future__ import annotations\n\nimport logging\nimport os\nfrom typing import Any, Callable, Dict, Optional, Tuple\n\nfrom hermes_cli.providers import custom_provider_aliases, custom_provider_slug\nfrom agent.secret_scope import get_secret_str\nfrom utils import base_url_hostname\n\nlogger = logging.getLogger(\"hermes_cli.runtime_provider\")\n\n_LLAMACPP_ALIASES = (\"llamacpp\", \"llama.cpp\", \"llama-cpp\")\n\n\ndef _rp():\n    \"\"\"Origin module, late-bound so test patches on ``hermes_cli.runtime_provider.*`` apply.\"\"\"\n    import hermes_cli.runtime_provider as origin\n    return origin\n\n\ndef _normalize_custom_provider_name(value: str) -> str:\n    return value.strip().lower().replace(\" \", \"-\")\n\n\ndef _normalize_base_url_for_match(value) -> str:\n    return str(value or \"\").strip().rstrip(\"/\").lower()\n\n\ndef _clean(value: Any) -> str:\n    return str(value or \"\").strip()\n\n\ndef _key_env_secret(entry: Dict[str, Any], label: str) -> str:\n    \"\"\"The credential named by ``key_env`` / ``api_key_env`` on a config block, or \"\".\n... 14 lines (43-56)\n\n\ndef _model_cfg_key_env_for(model_cfg: Dict[str, Any], base_url: str) -> str:\n    \"\"\"``model.key_env`` for a bare ``provider: custom`` runtime, only when ``base_url`` IS the\n    ... 6 lines (61-66)\n\n\ndef _entry_url(entry: Dict[str, Any]) -> str:\n    ... 6 lines (70-75)\ndef _filter_capabilities(value: Any) -> Dict[str, bool]:\n    \"\"\"Return the string-keyed boolean capabilities accepted at runtime.\"\"\"\n    ... 3 lines (78-80)\n\n\ndef _lift_model_capabilities(entry: Dict[str, Any], model: Optional[str], result: Dict[str, Any]) -> None:\n    \"\"\"Copy explicit boolean per-model capabilities into the runtime.\"\"\"\n    ... 7 lines (85-91)\n\n\n\ndef _lift_extra_headers(entry: Dict[str, Any], result: Dict[str, Any]) -> None:\n    \"\"\"Copy a validated ``extra_headers`` dict. SECURITY: values carry credentials — never log.\"\"\"\n    ... 3 lines (97-99)\n\n\ndef _lift_common_custom_fields(entry: Dict[str, Any], result: Dict[str, Any], *, provider_key: str, key_env: str,\n                               api_mode: Optional[str]) -> None:\n    \"\"\"Copy the optional fields shared by ``providers:`` and legacy ``custom_providers:`` entries.\"\"\"\n    ... 17 lines (105-121)\ndef _shadowed_by_builtin(requested_norm: str) -> bool:\n    \"\"\"Raw names map to custom providers only when they are not canonical built-ins. Explicit\n    ... 13 lines (124-136)\n\n\ndef _match_new_style_provider(requested_norm: str, providers: Dict[str, Any]) -> Optional[Dict[str, Any]]:\n    \"\"\"Scan ``providers:`` (new-style, keyed) for ``requested_norm``.\"\"\"\n    ... 29 lines (141-169)\n\n\ndef _match_legacy_custom_provider(requested_norm: str, custom_providers) -> Optional[Dict[str, Any]]:\n    \"\"\"Scan the legacy ``custom_providers:`` list for ``requested_norm``.\"\"\"\n    ... 15 lines (174-188)\n\n\ndef _get_named_custom_provider(requested_provider: str) -> Optional[Dict[str, Any]]:\n    ... 16 lines (192-207)\n\n\ndef has_named_custom_provider(requested_provider: str) -> bool:\n    \"\"\"True when config defines a ``providers:`` / ``custom_providers:`` entry matching the request\n    ... 5 lines (212-216)\n\n\ndef codex_model_provider_id(requested_provider: str) -> Optional[str]:\n    \"\"\"Codex ``[model_providers.<id>]`` key for a configured named custom provider — its ``custom:``\n    ... 17 lines (221-237)\ndef _find_custom_identity(matches: Optional[Callable[[Dict[str, Any]], bool]] = None, *,\n                          requested_provider: Optional[str] = None,\n                          require_available: bool = True) -> Optional[str]:\n    \"\"\"Find a configured entry's canonical identity without resolving its credentials.\"\"\"\n    ... 39 lines (242-280)\n\n\ndef find_custom_provider_identity(base_url: str) -> Optional[str]:\n    \"\"\"Map an endpoint URL back to its canonical ``custom:<name>`` menu key. Session persistence\n    ... 6 lines (285-290)\n\n\ndef _model_id_matches(value: Any, target: str) -> bool:\n    return isinstance(value, str) and value.strip().lower() == target\n\n\ndef find_custom_provider_identity_by_model(model: str) -> Optional[str]:\n    \"\"\"Map a model id back to the ``custom:<name>`` entry that serves it — companion to\n    ... 18 lines (299-316)\n\n\ndef canonical_custom_identity(*, base_url: Optional[str] = None, config_provider: Optional[str] = None,\n                              model: Optional[str] = None, requested_provider: Optional[str] = None) -> Optional[str]:\n    \"\"\"Preserve a requested entry matching the runtime endpoint before bare-custom recovery.\n... 45 lines (322-366)\n\n\ndef is_routable_provider(provider: Optional[str]) -> bool:\n    \"\"\"Whether a provider name currently resolves to a routable route. Empty/None/``auto`` is\n    ... 21 lines (371-391)\ndef _try_resolve_from_custom_pool(\n    base_url: str, provider_label: str, api_mode_override: Optional[str] = None, provider_name: Optional[str] = None\n) -> Optional[Dict[str, Any]]:\n    \"\"\"Runtime dict from the first credential pool that owns this custom endpoint, else None.\"\"\"\n    ... 28 lines (396-423)\n\n\ndef _custom_provider_request_overrides(custom_provider: Dict[str, Any]) -> Dict[str, Any]:\n    ... 4 lines (427-430)\n\n\ndef _apply_custom_provider_extras(custom_provider: Dict[str, Any], target_model: Optional[str], result: Dict[str, Any]) -> None:\n    \"\"\"Copy model / capabilities / extra_headers / request_overrides onto a\n    ... 13 lines (435-447)\n\n\ndef _resolve_llamacpp_runtime(requested_provider: str, explicit_api_key: Optional[str]) -> Dict[str, Any]:\n    \"\"\"Managed llama.cpp runtime: the supervised (or detected external) server, or a typed error.\n    ... 24 lines (452-475)\n\n\ndef _custom_runtime(rp, base_url: str, api_key: Any, api_mode: Optional[str], **extra: Any) -> Dict[str, Any]:\n    \"\"\"``custom`` runtime dict with URL-detected api_mode fallback and the no-auth placeholder.\"\"\"\n    ... 7 lines (480-486)\n_DIRECT_API_BASE_URLS: Dict[str, str] = {\"openai\": \"https://api.openai.com/v1\"}\n\n\ndef expand_direct_api_alias(provider: Optional[str], existing_base: Optional[str]) -> Tuple[Optional[str], Optional[str]]:\n    \"\"\"``provider: openai`` → custom + the user's OpenAI endpoint, api.openai.com/v1 only as the last resort.\n... 13 lines (492-504)\n\n\ndef _resolve_direct_alias_runtime(requested_provider: str, explicit_api_key: Optional[str],\n                                  explicit_base_url: str) -> Dict[str, Any]:\n    \"\"\"Bare ``custom`` + explicit base_url (e.g. a ``model_aliases:`` direct alias).\"\"\"\n    ... 15 lines (510-524)\n\n\ndef _opencode_family_for_custom(requested_provider: str, base_url: str) -> Optional[str]:\n    \"\"\"OpenCode family by provider name, else by opencode.ai host (``/zen/go`` => opencode-go).\"\"\"\n    ... 14 lines (529-542)\n\n\ndef _resolve_named_custom_runtime(*, requested_provider: str, explicit_api_key: Optional[str] = None,\n                                  explicit_base_url: Optional[str] = None,\n                                  target_model: Optional[str] = None) -> Optional[Dict[str, Any]]:\n    \"\"\"Runtime for a llamacpp alias, a bare-custom direct alias, or a configured custom entry.\n    ... 65 lines (549-613)\n",
+                  "tokens": 1879,
+                  "verified": true
+                },
+                "type": "file"
+              }
+            }
+          }
+        },
+        "isError": false
+      }
+    }
+  },
+  "Root_registered_Semantica": {
+    "node_count": 7411,
+    "complete_exact_current_note_equal": true,
+    "note_bytes": 12038,
+    "note_sha256": "305d439af821df928da2336ac169b8868f00e65334dc6fe517eb64ad70cad302",
+    "node_id": "document:file:///Users/yheng/Documents/Obsidian%20Vault/Knowledge/Data%20asset%20qualification.md#sha256=305d439af821df928da2336ac169b8868f00e65334dc6fe517eb64ad70cad302"
+  },
+  "foreign_existing_direct_connection": {
+    "owner_chat": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/semantica-current-registered-consumer-boundary-20261009T1855Z/acceptance-boundary.json",
+    "receipt_sha256": "b8da0efa574abb89391a7d349dbd4b477ce6d6e38dbd4e2590ecba212caced73",
+    "complete_original_public_boundary": {
+      "observed_at_utc": "2026-10-09T18:57:46.599675+00:00",
+      "scope": "exact current registered direct vs original shared Semantica consumer discrepancy",
+      "source_graph": {
+        "path": "/Users/yheng/Library/Application Support/Semantica/graph.json",
+        "sha256": "dfa5a805297554f9a368007b7519fe01213a063042dec154b867298d9e31dc8c",
+        "nodes": 7411,
+        "edges": 26195
+      },
+      "actual_note": {
+        "path": "/Users/yheng/Documents/Obsidian Vault/Knowledge/Data asset qualification.md",
+        "sha256": "305d439af821df928da2336ac169b8868f00e65334dc6fe517eb64ad70cad302",
+        "bytes": 12038,
+        "complete_current_graph_content_equal": true,
+        "exact_node_id": "document:file:///Users/yheng/Documents/Obsidian%20Vault/Knowledge/Data%20asset%20qualification.md#sha256=305d439af821df928da2336ac169b8868f00e65334dc6fe517eb64ad70cad302"
+      },
+      "registered_direct_native_result": {
+        "node_count": 7407,
+        "decision_count": 2,
+        "graph_ready": true,
+        "exact_node": null,
+        "current_connection_freshness_accepted": false
+      },
+      "shared_original_native_result": {
+        "node_count": 7411,
+        "decision_count": 2,
+        "graph_ready": true
+      },
+      "direct_configuration": {
+        "command": "/usr/bin/env",
+        "args": [
+          "-i",
+          "HOME=/Users/yheng",
+          "PATH=/Users/yheng/.local/bin:/opt/homebrew/bin:/usr/bin:/bin",
+          "SEMANTICA_KG_PATH=/Users/yheng/Library/Application Support/Semantica/graph.json",
+          "SEMANTICA_LOG_LEVEL=WARNING",
+          "PYTHONDONTWRITEBYTECODE=1",
+          "/Users/yheng/.local/bin/semantica-mcp"
+        ],
+        "enabled_tools": [
+          "extract_entities",
+          "extract_relations",
+          "query_decisions",
+          "find_precedents",
+          "get_causal_chain",
+          "run_reasoning",
+          "get_graph_analytics",
+          "export_graph",
+          "get_graph_summary",
+          "query_graph"
+        ]
+      },
+      "native_load_contract": "installed Semantica0.7.0 _get_graph caches once; no native graph reload tool in selected public10tools",
+      "ownership_limit": "multiple children share native Codex parent49646; this exact direct request has no exposed server/PID or connection identity. Shared daemon86333 selective close API does not repair registered direct consumer. No exact child selected for kill or restart.",
+      "current_owner_7411_result": "attributed separate registered consumer, not this direct connection acceptance",
+      "next_native_action": "when original UI admitted, inspect exact MCP owning consumer supported reconnect lifecycle; refresh only proved owned connection, then same registered exact full source read. No shared daemon restart or extra runtime.",
+      "configuration_graph_note_mutated": false,
+      "process_or_broker_restarted": false,
+      "credentials_or_history_read": false,
+      "schema_scratch_moved_to_durable_evidence": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/semantica-current-registered-consumer-boundary-20261009T1855Z/original-public-native-schema.json",
+        "bytes": 15369,
+        "sha256": "5ad3fd1b5e651b94436127c69ebda244c58dca4794c85a92069511caa2a55264",
+        "original_absent": true
+      },
+      "whole_goal_complete": false,
+      "read_only_context_mode_refusal": "outside-project source file refused; native ctx_batch_execute also disk I/O error; no allow policy, plugin restart or index/controller added"
+    },
+    "status": "Current attributed failure remains; Root connection is not this connection"
+  },
+  "current_RepoWise_selected_discovery_read": {
+    "source": "/Users/yheng/.hermes/hermes-agent/tools/mcp_tool_discovery.py",
+    "source_HEAD": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+    "source_bytes": 44720,
+    "source_sha256": "01d977547d3871bd1e9dd2b2ae5af4fa3212e6e126c8eb68ed770329ee39e83d",
+    "complete_source_AST": [
+      {
+        "name": "_discovery_connect_concurrency",
+        "start": 31,
+        "end": 43
+      },
+      {
+        "name": "_record_connect_failure",
+        "start": 46,
+        "end": 52
+      },
+      {
+        "name": "_clear_connect_failure",
+        "start": 55,
+        "end": 59
+      },
+      {
+        "name": "_connect_cooldown_active",
+        "start": 62,
+        "end": 66
+      },
+      {
+        "name": "_owner_scope_home",
+        "start": 69,
+        "end": 82
+      },
+      {
+        "name": "_install_owner_secret_scope",
+        "start": 85,
+        "end": 99
+      },
+      {
+        "name": "_owner_secret_mapping",
+        "start": 106,
+        "end": 123
+      },
+      {
+        "name": "_owner_secret_scope",
+        "start": 127,
+        "end": 143
+      },
+      {
+        "name": "_connect_server",
+        "start": 146,
+        "end": 179
+      },
+      {
+        "name": "_request_lazy_reconnect",
+        "start": 182,
+        "end": 206
+      },
+      {
+        "name": "_resolve_server_lazy",
+        "start": 209,
+        "end": 215
+      },
+      {
+        "name": "_note_connect_failure",
+        "start": 218,
+        "end": 226
+      },
+      {
+        "name": "_stderr_tail_note",
+        "start": 229,
+        "end": 240
+      },
+      {
+        "name": "_note_connect_success",
+        "start": 243,
+        "end": 249
+      },
+      {
+        "name": "_adopt_server",
+        "start": 252,
+        "end": 257
+      },
+      {
+        "name": "_ensure_lazy_server_connected",
+        "start": 260,
+        "end": 302
+      },
+      {
+        "name": "_get_connected_server_for_call",
+        "start": 305,
+        "end": 323
+      },
+      {
+        "name": "_discover_and_register_server",
+        "start": 326,
+        "end": 356
+      },
+      {
+        "name": "_select_new_servers",
+        "start": 359,
+        "end": 395
+      },
+      {
+        "name": "_register_lazy_from_cache",
+        "start": 398,
+        "end": 429
+      },
+      {
+        "name": "_discover_all",
+        "start": 432,
+        "end": 460
+      },
+      {
+        "name": "_run_discovery_pass",
+        "start": 463,
+        "end": 501
+      },
+      {
+        "name": "_connected_summary",
+        "start": 504,
+        "end": 516
+      },
+      {
+        "name": "_log_summary",
+        "start": 519,
+        "end": 532
+      },
+      {
+        "name": "register_mcp_servers",
+        "start": 535,
+        "end": 547
+      },
+      {
+        "name": "_register_mcp_servers",
+        "start": 550,
+        "end": 569
+      },
+      {
+        "name": "_acquire_discovery_lock_with_retry",
+        "start": 572,
+        "end": 592
+      },
+      {
+        "name": "discover_mcp_tools",
+        "start": 595,
+        "end": 646
+      },
+      {
+        "name": "reconcile_mcp_servers_with_config",
+        "start": 649,
+        "end": 679
+      },
+      {
+        "name": "_awaiting_connect",
+        "start": 682,
+        "end": 695
+      },
+      {
+        "name": "mcp_servers_awaiting_connect",
+        "start": 698,
+        "end": 706
+      },
+      {
+        "name": "_forget_lazy_server",
+        "start": 709,
+        "end": 717
+      },
+      {
+        "name": "is_mcp_tool_parallel_safe",
+        "start": 720,
+        "end": 727
+      },
+      {
+        "name": "get_mcp_status",
+        "start": 730,
+        "end": 785
+      },
+      {
+        "name": "mcp_server_reconnecting",
+        "start": 788,
+        "end": 802
+      },
+      {
+        "name": "probe_mcp_server_tools",
+        "start": 805,
+        "end": 837
+      },
+      {
+        "name": "has_registered_mcp_tools",
+        "start": 840,
+        "end": 844
+      },
+      {
+        "name": "get_registered_mcp_server_names",
+        "start": 847,
+        "end": 850
+      }
+    ],
+    "indexed_commit": "5ccb59b09523",
+    "skeleton_verified": true,
+    "previous_omitted_functions_now_present": [
+      "_awaiting_connect",
+      "mcp_servers_awaiting_connect"
+    ],
+    "reconcile_body_fold": {
+      "start": 651,
+      "end": 679
+    },
+    "actual_function": {
+      "name": "reconcile_mcp_servers_with_config",
+      "start": 649,
+      "end": 679
+    },
+    "public_document_API_contains_new_function": true,
+    "embedder_degraded": false,
+    "no_all_page_vector_or_ETHOS_index_or_lifecycle_claim": true
+  },
+  "current_Mac_lock": "Attributed Hermes owner reports locked at its current checkpoint; no independent GUI retry or unlock request",
+  "preservation": {
+    "no_source_index_consumer_configuration_service_vendor_credential_session_or_foreground_mutation": true,
+    "foreign_owner_job_handle_not_polled_or_terminated": true,
+    "all_previous_failed_payloads_preserved": true
+  },
+  "accepted_scope": "Root exact-note read and changed selected RepoWise document/skeleton presence; neither full index completion, semantic advantage, exact direct-connection repair, warm cutover, consent nor recovery",
+  "owner": "Existing Hermes/RepoWise/MCP sole writer for direct refresh and lifecycle",
+  "next_action": "Original owner completes current writer and reports exact single-connection supported refresh, then affected registered full-source/lifecycle acceptance; no new runtime, broker restart or protected session",
+  "review_date": "2026-10-10",
+  "whole_goal_complete": false
+}
