@@ -76,6 +76,24 @@
   },
   "complete_public_records": [
     {
+      "path": "inputs/README-candidate.md",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 57369,
+      "sha256": "3f7be103aa4f390f0644a0a1fefbd0f1be001521bfb9414b61ff49c0735a5ad8"
+    },
+    {
+      "path": "inputs/README-preimage.md",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 73346,
+      "sha256": "08c8c1a2273fe4b4c4022fff2e0cbe87df0d2a8e5996370d00f7eaf820c5fab4"
+    },
+    {
       "path": "public/ecosystem-records-preimage.json",
       "type": "file",
       "mode": 420,
@@ -83,6 +101,24 @@
       "gid": 20,
       "bytes": 6479,
       "sha256": "3a8ed7b55f18dbff69d14a1e173a9cca86afea7ccee0e3793dd2c27662ec48fc"
+    },
+    {
+      "path": "public/exact-stage-cleanup-acceptance.json",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 681,
+      "sha256": "f0c554e5b3c4b0fbadfa4868add3285cf617b1f09e6028e8e7d384d908a73415"
+    },
+    {
+      "path": "public/exact-stage-cleanup-plan.json",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 9230,
+      "sha256": "7b2e56acc7b0734e3a60468c438f48453df2e01bebbeb959ddb09c10b6688de1"
     },
     {
       "path": "public/native-deno-check.exit-code",
@@ -310,22 +346,31 @@
       "sha256": "bf1559e715d0dbde513fdaa11d769dc7b689c9bf76601fb35b11d1ea9c151dd8"
     },
     {
-      "path": "inputs/README-candidate.md",
+      "path": "public/source-publication-acceptance.json",
       "type": "file",
       "mode": 420,
       "uid": 501,
       "gid": 20,
-      "bytes": 57369,
-      "sha256": "3f7be103aa4f390f0644a0a1fefbd0f1be001521bfb9414b61ff49c0735a5ad8"
+      "bytes": 12014,
+      "sha256": "1be05b630a07765711339bcc1cdcdf5aec57daccc6df931121fbcfb4c7cb5fd7"
     },
     {
-      "path": "inputs/README-preimage.md",
+      "path": "public/source-publication-original-forge-commit.json",
       "type": "file",
       "mode": 420,
       "uid": 501,
       "gid": 20,
-      "bytes": 73346,
-      "sha256": "08c8c1a2273fe4b4c4022fff2e0cbe87df0d2a8e5996370d00f7eaf820c5fab4"
+      "bytes": 273782,
+      "sha256": "87415c7a604f22d5f1fc693f0a83b6bbfc2e2a93d6229275a0691ff5e248468c"
+    },
+    {
+      "path": "public/source-publication-original-remote-tree.json",
+      "type": "file",
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "bytes": 1124674,
+      "sha256": "5c042afdcc8db9cbfa0d4b4a1145df6ceda645fc85e04e89ec4cf5b7140a04b9"
     }
   ],
   "original_owned_stage": {
@@ -657,10 +702,38 @@
       "only_README_changed": true,
       "native_consumer_read_pending": true
     },
-    "all_public_files_complete_identical": 28
+    "all_public_files_complete_identical": 33
   },
-  "publication_acceptance": null,
-  "exact_cleanup_acceptance": null,
+  "publication_acceptance": {
+    "source_commit": "b56b05fff1f000ee2c09e2fcb5ed247564b75134",
+    "all_tree_path_mode_blob_identities": 2750,
+    "complete_changed_bodies": 31,
+    "forge_signature_valid": true,
+    "identity": "HengYangDS",
+    "original_full_evidence": "native-readme-carrier-repair-20261010/public/source-publication-acceptance.json",
+    "raw_tree": "native-readme-carrier-repair-20261010/public/source-publication-original-remote-tree.json",
+    "raw_commit": "native-readme-carrier-repair-20261010/public/source-publication-original-forge-commit.json"
+  },
+  "exact_cleanup_acceptance": {
+    "at_utc": "2026-10-09T18:06:16.728158+00:00",
+    "exact_stage_absent": true,
+    "exact_stage": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-readme-carrier-repair-20261010",
+    "files_removed": 29,
+    "regular_bytes_removed": 381427,
+    "directories_removed_including_stage": 4,
+    "all_durable_public_bytes_modes_equal": true,
+    "original_parent_inode_preserved": 3212766736,
+    "preserved_siblings": [],
+    "holder_probe": {
+      "tool": "original lsof +D",
+      "exit": 1,
+      "stdout_bytes": 0,
+      "stderr_bytes": 0
+    },
+    "canonical_readme_unchanged": true,
+    "all_root_operations_terminal": true,
+    "no_foreign_private_vendor_or_session_mutation": true
+  },
   "required_unproved": [
     "Hermes retained-user-session useful-task acceptance on the published changed README",
     "Natural triggering and running-session rule refresh",
@@ -682,5 +755,7 @@
     "actual_full_source_inode": 3238293822,
     "all_public_preimages_and_failures_retained": true,
     "review_type": "Root self-review of complete current source and exact diff; not independent model review."
-  }
+  },
+  "record_closed_at_utc": "2026-10-09T18:06:34.091021+00:00",
+  "record_scope_complete": true
 }
