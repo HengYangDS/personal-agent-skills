@@ -73,16 +73,29 @@ async function withFixture(action: (directory: string) => Promise<void>) {
   }
 }
 
+async function formatAndVerify(
+  directory: string,
+  paths: string[],
+  args: string[] = [],
+) {
+  requireSuccess(await nativeTask("fmt", directory, args));
+  const outputs = await Promise.all(
+    paths.map((path) => Deno.readTextFile(path)),
+  );
+  requireSuccess(await nativeTask("check", directory, args));
+  requireSuccess(await nativeTask("fmt", directory, args));
+  for (const [index, path] of paths.entries()) {
+    equal(await Deno.readTextFile(path), outputs[index]);
+  }
+  return outputs;
+}
+
 async function format(input: string) {
   let output = "";
   await withFixture(async (directory) => {
     const path = `${directory}/README.md`;
     await Deno.writeTextFile(path, input);
-    requireSuccess(await nativeTask("fmt", directory));
-    output = await Deno.readTextFile(path);
-    requireSuccess(await nativeTask("check", directory));
-    requireSuccess(await nativeTask("fmt", directory));
-    equal(await Deno.readTextFile(path), output);
+    [output] = await formatAndVerify(directory, [path]);
   });
   return output;
 }
@@ -175,8 +188,12 @@ Deno.test(
 );
 
 Deno.test("tight list items and their nested code stay tight", async () => {
-  const input = "- Parent:\n  ```text\n  sample\n  ```\n- Next\n  - Nested\n";
-  equal(await format(input), input);
+  for (const input of [
+    "- Parent:\n  ```text\n  sample\n  ```\n- Next\n  - Nested\n",
+    "# Title\n\n- Parent:\n  ```text\n  sample\n  ```\n- Next\n",
+  ]) {
+    equal(await format(input), input);
+  }
 });
 
 Deno.test(
@@ -249,15 +266,6 @@ Deno.test(
   },
 );
 
-Deno.test(
-  "the declared formatter is unchanged at its fixed point",
-  async () => {
-    const input = "# Title\n\n- Parent:\n  ```text\n  sample\n  ```\n- Next\n";
-    const first = await format(input);
-    equal(await format(first), first);
-  },
-);
-
 Deno.test("tight list headings do not acquire loose-list padding", async () => {
   const input = "- Parent\n  ## Heading\n  Text.\n- Next\n";
   equal(await format(input), input);
@@ -309,17 +317,14 @@ Deno.test(
           "The declared real-file check accepted invalid spacing",
         );
       equal(await Deno.readTextFile(path), input);
-      requireSuccess(await nativeTask("fmt", directory, [path]));
-      equal(await Deno.readTextFile(path), expected);
-      requireSuccess(await nativeTask("check", directory, [path]));
-      requireSuccess(await nativeTask("fmt", directory, [path]));
-      equal(await Deno.readTextFile(path), expected);
+      const [formatted] = await formatAndVerify(directory, [path], [path]);
+      equal(formatted, expected);
     });
   },
 );
 
 Deno.test(
-  "declared default fix and check leave publisher and captured sources unchanged",
+  "declared default scope refuses each owned input without mutation and preserves complete sources",
   async () => {
     await withFixture(async (directory) => {
       const captured =
@@ -338,8 +343,62 @@ Deno.test(
       ];
       for (const path of paths)
         await Deno.writeTextFile(`${directory}/${path}`, captured);
-      requireSuccess(await nativeTask("fmt", directory));
+
+      const cases = [
+        {
+          path: "AGENTS.md",
+          input: "# Fixture rules\nOwned rules.\n\n\n",
+          expected: "# Fixture rules\n\nOwned rules.\n",
+        },
+        {
+          path: "README.md",
+          input: "# Fixture source\nOwned source.\n\n\n",
+          expected: "# Fixture source\n\nOwned source.\n",
+        },
+        {
+          path: "provenance/agents-installed-2026-09-30.md",
+          input: "# Fixture evidence\nReferenced acceptance.\n\n\n",
+          expected: "# Fixture evidence\n\nReferenced acceptance.\n",
+        },
+        {
+          path: "deno.jsonc",
+          input: `\n${configuration}\n`,
+          expected: configuration,
+        },
+        {
+          path: "tests/markdown-spacing_test.ts",
+          input: "export{}",
+          expected: "export {};\n",
+        },
+      ];
+      const ownedPaths = cases.map(({ path }) => `${directory}/${path}`);
+      for (const subject of cases) {
+        await Deno.writeTextFile(
+          `${directory}/${subject.path}`,
+          subject.expected,
+        );
+      }
       requireSuccess(await nativeTask("check", directory));
+      for (const subject of cases) {
+        const path = `${directory}/${subject.path}`;
+        await Deno.writeTextFile(path, subject.input);
+        const before = await Promise.all(
+          ownedPaths.map((path) => Deno.readTextFile(path)),
+        );
+        const refused = await nativeTask("check", directory);
+        if (refused.success || refused.code !== 1) {
+          throw new Error(
+            `The declared check did not refuse noncanonical ${subject.path}`,
+          );
+        }
+        for (const [index, path] of ownedPaths.entries()) {
+          equal(await Deno.readTextFile(path), before[index]);
+        }
+        const formatted = await formatAndVerify(directory, ownedPaths);
+        for (const [index, subject] of cases.entries()) {
+          equal(formatted[index], subject.expected);
+        }
+      }
       for (const path of paths)
         equal(await Deno.readTextFile(`${directory}/${path}`), captured);
     });

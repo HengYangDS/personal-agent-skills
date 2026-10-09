@@ -431449,5 +431449,92 @@
       "retired_host_patch_absent": true,
       "whole_goal_complete": false
     }
+  },
+  "native_20261009_actual_root_Markdown_acceptance_consolidation": {
+    "record_type": "actual-root-selected-Skills-native-Markdown-acceptance-consolidation",
+    "observed_at_utc": "2026-10-09 01:30:59 UTC",
+    "source_preimage_HEAD": "a183854473448eb580281bdf6b656cb23760b3a6",
+    "scope": "One genuinely unfinished root Codex task identified by the existing manual architecture review: deepen the existing native Markdown acceptance module, retire duplicate lifecycle ownership and verify each default input. This is actual root task acceptance, not external automatic triggering, model superiority or all-consumer lifecycle.",
+    "selected_complete_native_procedures": [
+      "code-simplification",
+      "test-pilot with references/test-scenarios.md",
+      "convergence-engine",
+      "skill-stack-doctor"
+    ],
+    "existing_review_reference": "Completed /root/manual_architecture_review; recommendations at unchanged test/module baseline, revalidated against current source before mutation",
+    "implementation": {
+      "owned_module": "tests/markdown-spacing_test.ts",
+      "unique_native_journey": "formatAndVerify owns fmt/full-file reads/check/second-fmt/unchanged full reads in the existing module",
+      "retired": "Separate whole-fixture fixed-point test; its complete original input now remains in the existing tight-list case",
+      "preserved": "All original semantic input literals and requirements; default versus explicit-path invocations, full source exclusions and original gtimeout child-failure regression",
+      "new_direct_acceptance": "Each of five declared inputs independently refuses noncanonical content with native exit 1 without changing any of the five inputs; complete native fix/check/second-pass equality and complete publisher/captured/shared-source preservation",
+      "native_configuration_sha256": "075808a4502cacec877268501f5d4286f2544933d6dc0666ac42171629e259b7",
+      "native_configuration_changes_final": false,
+      "prior_test_sha256": "913dfe490c5c61266ee9a09253d07a7560af2ceaad73f6b45cb02a817c594d2a",
+      "final_test_sha256": "a4e52708edb08e6b7a43f4786355b8332c40a5df88ae3acda797cfe7051facf5"
+    },
+    "native_baseline": {
+      "command": "gtimeout 90s deno task test",
+      "exit": 0,
+      "complete_stdout": "Task test deno test --allow-run=gtimeout,ps --allow-read=build,deno.jsonc --allow-write=build tests/markdown-spacing_test.ts\nrunning 20 tests from ./tests/markdown-spacing_test.ts\nnative task deadlines terminate owned child processes ... ok (1s)\nfront matter, headings and paragraphs have one separating blank line ... ok (596ms)\nblockquote paragraphs use one prefixed blank line without padding ... ok (548ms)\ntight list items and their nested code stay tight ... ok (537ms)\nmulti-paragraph list items keep their semantic separation ... ok (520ms)\nmulti-paragraph list items retain a separator before the next item ... ok (507ms)\nnumbered continuation lists keep their explicit paragraph boundary ... ok (470ms)\ntop-level lists and fenced code have one separating blank line ... ok (490ms)\ntables are separated from prose and following blockquotes ... ok (507ms)\nfile boundaries have no padding and one final newline ... ok (495ms)\nprose spacing does not compress Python declarations inside fences ... ok (509ms)\nexisting prose wrapping and Chinese text are preserved ... ok (436ms)\nthe declared formatter is unchanged at its fixed point ... ok (851ms)\ntight list headings do not acquire loose-list padding ... ok (400ms)\nindependent blockquotes pass the declared check after formatting ... ok (407ms)\nreal-file fix and check refuse ambient formatter, editorconfig and ignore overrides without mutation ... ok (824ms)\ndeclared default fix and check leave publisher and captured sources unchanged ... ok (290ms)\nthematic breaks use one separator on each side ... ok (425ms)\nnested blockquote separators retain their current quote depth ... ok (504ms)\nbyte-exact embedded Markdown uses the original formatter ignore control ... ok (443ms)\n\nok | 20 passed | 0 failed (10s)\n\n",
+      "original_test_cases": 20
+    },
+    "focused_native_mutation": {
+      "command": "gtimeout 60s deno task test --filter 'declared default scope'",
+      "change": "Temporarily omit AGENTS.md from original fmt and check; test runner unchanged; no permanent config/source change",
+      "exit": 1,
+      "complete_stdout_stderr": "Task test deno test --allow-run=gtimeout,ps --allow-read=build,deno.jsonc --allow-write=build tests/markdown-spacing_test.ts '--filter' 'declared default scope'\nrunning 1 test from ./tests/markdown-spacing_test.ts\ndeclared default scope refuses each owned input without mutation and preserves complete sources ... FAILED (383ms)\n\n ERRORS \n\ndeclared default scope refuses each owned input without mutation and preserves complete sources => ./tests/markdown-spacing_test.ts:322:6\nerror: Error: The declared check did not refuse noncanonical AGENTS.md\n          throw new Error(\n                ^\n    at file:///Users/yheng/projects/personal-agent-skills/tests/markdown-spacing_test.ts:386:17\n    at async withFixture (file:///Users/yheng/projects/personal-agent-skills/tests/markdown-spacing_test.ts:69:5)\n    at async file:///Users/yheng/projects/personal-agent-skills/tests/markdown-spacing_test.ts:325:5\n\n FAILURES \n\ndeclared default scope refuses each owned input without mutation and preserves complete sources => ./tests/markdown-spacing_test.ts:322:6\n\nFAILED | 0 passed | 1 failed | 18 filtered out (385ms)\n\nerror: Test failed\n",
+      "expected_failure_observed": "The declared check did not refuse noncanonical AGENTS.md",
+      "original_configuration_full_byte_restore": true,
+      "failed_evidence_retained": true
+    },
+    "final_native_acceptance": {
+      "command": "gtimeout 90s deno task test",
+      "exit": 0,
+      "complete_stdout_stderr": "Task test deno test --allow-run=gtimeout,ps --allow-read=build,deno.jsonc --allow-write=build tests/markdown-spacing_test.ts\nCheck tests/markdown-spacing_test.ts\nrunning 19 tests from ./tests/markdown-spacing_test.ts\nnative task deadlines terminate owned child processes ... ok (1s)\nfront matter, headings and paragraphs have one separating blank line ... ok (647ms)\nblockquote paragraphs use one prefixed blank line without padding ... ok (492ms)\ntight list items and their nested code stay tight ... ok (965ms)\nmulti-paragraph list items keep their semantic separation ... ok (594ms)\nmulti-paragraph list items retain a separator before the next item ... ok (605ms)\nnumbered continuation lists keep their explicit paragraph boundary ... ok (596ms)\ntop-level lists and fenced code have one separating blank line ... ok (466ms)\ntables are separated from prose and following blockquotes ... ok (470ms)\nfile boundaries have no padding and one final newline ... ok (496ms)\nprose spacing does not compress Python declarations inside fences ... ok (483ms)\nexisting prose wrapping and Chinese text are preserved ... ok (495ms)\ntight list headings do not acquire loose-list padding ... ok (600ms)\nindependent blockquotes pass the declared check after formatting ... ok (488ms)\nreal-file fix and check refuse ambient formatter, editorconfig and ignore overrides without mutation ... ok (950ms)\ndeclared default scope refuses each owned input without mutation and preserves complete sources ... ok (3s)\nthematic breaks use one separator on each side ... ok (494ms)\nnested blockquote separators retain their current quote depth ... ok (464ms)\nbyte-exact embedded Markdown uses the original formatter ignore control ... ok (469ms)\n\nok | 19 passed | 0 failed (14s)\n\n",
+      "test_cases": 19,
+      "all_original_input_subjects_preserved": true,
+      "focused_cohort_and_all_existing_semantics_passed": true,
+      "original_Deno": "2.9.7 stable aarch64-apple-darwin",
+      "original_Prettierversion": "3.9.9",
+      "permissions_unchanged": "--allow-run=gtimeout,ps --allow-read=build,deno.jsonc --allow-write=build"
+    },
+    "native_preservation": {
+      "complete154rows_IDs_sources_descriptions_presets_choices_equal": true,
+      "native_rows_canonical_sha256": "7424f8afb9808eecc72051d0289761f3e22c30df71bb731e14cf5508b03cb70b",
+      "complete16selectedPackage_objects_bodies_modes_literal_inodes_uid_gid_equal": true,
+      "selected_package_complete_verifier_result": {
+        "complete_selected_native_package_objects": 16,
+        "subjects": [
+          "code-simplification",
+          "convergence-engine",
+          "skill-stack-doctor",
+          "test-pilot"
+        ],
+        "every_body_mode_literal_inode_uid_gid_equal": true,
+        "no_package_source_orselection_mutation": true
+      },
+      "no_consumer_config_or_session_mutation": true,
+      "no_model_request_or_authentication": true
+    },
+    "housekeeping": {
+      "all_owned_test_commands_terminal": true,
+      "all_test_owned_markdown_spacing_test_directories_absent": true,
+      "existing_output_parent": "build/runtime/work",
+      "parent_inode_preserved": 3212766736,
+      "parent_mode_uid_gid_preserved": "0755 / 501 / 20",
+      "configuration_restored_immediately_after_failing_mutation": true,
+      "no_new_retained_controller_or_runner_or_scheduler": true
+    },
+    "claims": {
+      "actual_root_selected_skill_task_accepted": true,
+      "blanket_SourceCompleteness": false,
+      "spontaneous_external_triggering": false,
+      "measured_performance_superiority": false,
+      "current_user_Hermes_Codex_Claude_lifecycle": false,
+      "every_running_Agent_rule_behavior": false,
+      "whole_goal_complete": false
+    },
+    "next_action": "Publish this exact owned test and evidence/progress batch, accept complete remote changed bodies/tree, preserve previous receipts, and advance only materially changed outstanding actual-consumer or owner delivery."
   }
 }
