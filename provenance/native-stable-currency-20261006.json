@@ -435825,11 +435825,10 @@
         }
       ]
     },
-    "cleanup_state": "Pending: all121complete public files, including the final linked current-source native read and failed pipe attempt, retained in the existing receipt. Signed complete remote readback precedes exact no-follow stage retirement.",
-    "next_action": "Publish the accepted repair and complete public evidence; verify signed remote tree and full changed bodies, then remove only manifest-qualified stage files and its empty directory.",
+    "cleanup_state": "Closed:121regular files and1empty exact stage removed no-follow after complete signed remote tree and body verification. All121complete public records1733657bytes survive with original failures and rollback; original parent inode3212766736, source metadata and other consumer state preserved.",
+    "next_action": "Keep this semantic-reader repair closed; advance the existing Hermes/RepoWise, ETHOS, MEMORY and changed native-maintenance owners. This record does not close their required acceptance.",
     "unproved": [
-      "This document repair proves neither Skill usefulness nor spontaneous triggering, user warm-session effects, or full workstation completion.",
-      "Publication and exact stage cleanup remain pending."
+      "This document repair proves neither Skill usefulness nor spontaneous triggering, user warm-session effects, or full workstation completion."
     ],
     "review_date": "2026-10-09",
     "whole_goal_complete": false,
@@ -435888,6 +435887,65 @@
       "model_requests": 0,
       "all_required_public_stage_records_retained": true,
       "publish_andcleanup_pending": true
+    },
+    "precleanup_complete_signed_remote_acceptance": {
+      "record_type": "Complete precleanup signed actual current-reader repair remote acceptance",
+      "observed_utc": "2026-10-09T14:43:45.823Z",
+      "head": "7fc9d76a2360cc1d74bdafe1bde0b24bf3fcc6d6",
+      "tree": "326c1a063f6fb7292858785a833ab378377feb50",
+      "remote_signature_valid": true,
+      "complete_remote_blob_mode_identities": 2720,
+      "complete_changed_bodies": [
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "bytes": 99452,
+          "sha256": "9b6b2fc9e9f3a4bb1f4edff98c8748f68df0106cbdf385e36a3378cb47c48dc3",
+          "complete_local_commit_remote_equal": true,
+          "native_raw_api": true
+        },
+        {
+          "path": "provenance/native-stable-currency-20261006.json",
+          "bytes": 103890299,
+          "sha256": "3502b7da1fd924c2bfffc19dfa55b72f44479150d24f5e567f74c2effad2c70b",
+          "complete_local_commit_remote_equal": true,
+          "native_raw_api": true
+        }
+      ],
+      "all_complete_public_record_bodies_equal": true,
+      "complete_public_file_count": 121,
+      "complete_public_bytes": 1733657,
+      "current_linked335line_native_read_preserved": true,
+      "source_clean": true,
+      "source_ahead_behind": "0\t0",
+      "native_large_blob_recovery": "Original gh raw contents API avoids the failed JSON/base64 stream; no authentication or policy change",
+      "housekeeping_pending": true,
+      "whole_goal_complete": false
+    },
+    "exact_cleanup_acceptance": {
+      "record_type": "Exact original current-progress reader scratch retirement after complete signed remote body acceptance",
+      "observed_utc": "2026-10-09T14:44:15.742Z",
+      "evidence_source_HEAD": "7fc9d76a2360cc1d74bdafe1bde0b24bf3fcc6d6",
+      "exact_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/current-progress-native-reader-fidelity-20261009",
+      "removed_regular_files": 121,
+      "removed_regular_bytes": 1733657,
+      "removed_empty_directories": 1,
+      "all121complete_public_records_preserved": true,
+      "stage_absent": true,
+      "parent_inode_preserved": 3212766736,
+      "preserved_sibling_names": [],
+      "source_bytes_preserved": true,
+      "source_inode_mode_owner_preserved": true,
+      "exact_lsof_exit": 1,
+      "no_private_orforeign_orconsumer_state_removed": true,
+      "no_model_service_session_orcredential_mutation": true,
+      "whole_goal_complete": false
+    },
+    "caller_large_JSON_blob_transport_failure": {
+      "original_error": "stream error: stream ID1; CANCEL; received from peer",
+      "failed_native_tool_return_complete": "```javascript\nconst fs=require('fs'),cp=require('child_process'),crypto=require('crypto'),zlib=require('zlib');const root='/Users/yheng/projects/personal-agent-skills';process.chdir(root);const sha=b=>crypto.createHash('sha256').update(b).digest('hex');const run=(a,max=8*1024*1024)=>{const r=cp.spawnSync(a[0],a.slice(1),{cwd:root,timeout:75000,maxBuffer:max,stdio:['ignore','pipe','pipe'],env:{...process.env,GH_PROMPT_DISABLED:'1',GIT_TERMINAL_PROMPT:'0'}});if(r.error||r.status!==0)throw Error(JSON.stringify({argv:a,status:r.status,error:r.error?.message,stderr:r.stderr?.toString().slice(0,400)}));return r.stdout;};const head=run(['git','rev-parse','HEAD']).toString().trim(),tree=run(['git','rev-parse','HEAD^{tree}']).toString().trim(),base='repos/HengYangDS/personal-agent-skills/';if(head!=='7fc9d76a2360cc1d74bdafe1bde0b24bf3fcc6d6')throw Error('Root changed');const rt=JSON.parse(run(['gh','api',base+'git/trees/'+head+'?recursive=1']));if(rt.truncated)throw Error('Remote tree truncated');const local=run(['git','ls-tree','-r','-z',head]).toString().split('\\0').filter(Boolean).map(s=>{const i=s.indexOf('\\t'),[mode,type,sha]=s.slice(0,i).split(' ');return{path:s.slice(i+1),mode,type,sha};}),remote=rt.tree.filter(x=>x.type==='blob'||x.type==='commit').map(({path,mode,type,sha})=>({path,mode,type,sha}));const sort=x=>x.sort((a,b)=>a.path.localeCompare(b.path));if(JSON.stringify(sort(local))!==JSON.stringify(sort(remote)))throw Error('Complete remote tree/modes differ');const c=JSON.parse(run(['gh','api',base+'git/commits/'+head]));if(!c.verification?.verified||c.tree.sha!==tree)throw Error('Remote signature/tree failed');const paths=['provenance/agents-installed-2026-09-30.md','provenance/native-stable-currency-20261006.json'];const bodies=[];let rr;for(const p of paths){const e=remote.find(x=>x.path===p),b=JSON.parse(run(['gh','api',base+'git/blobs/'+e.sha],200*1024*1024));if(b.encoding!=='base64')throw Error('Wrong blob encoding');const bytes=Buffer.from(b.content,'base64'),source=f\n… (truncated)\n```\n\nExit code: 1\n\nstdout:\n\n\nstderr:\n51 |   __cm_hc.set(k,w);return w;\n52 | }:__cm_req;\n53 | if(__cm_req){if(__cm_req.resolve)require.resolve=__cm_req.resolve;\n54 | if(__cm_req.cache)require.cache=__cm_req.cache;}\n55 | async function __cm_main(){\n56 | const fs=require('fs'),cp=require('child_process'),crypto=require('crypto'),zlib=require('zlib');const root='/Users/yheng/projects/personal-agent-skills';process.chdir(root);const sha=b=>crypto.createHash('sha256').update(b).digest('hex');const run=(a,max=8*1024*1024)=>{const r=cp.spawnSync(a[0],a.slice(1),{cwd:root,timeout:75000,maxBuffer:max,stdio:['ignore','pipe','pipe'],env:{...process.env,GH_PROMPT_DISABLED:'1',GIT_TERMINAL_PROMPT:'0'}});if(r.error||r.status!==0)throw Error(JSON.stringify({argv:a,status:r.status,error:r.error?.message,stderr:r.stderr?.toString().slice(0,400)}));return r.stdout;};const head=run(['git','rev-parse','HEAD']).toString().trim(),tree=run(['git','rev-parse','HEAD^{tree}']).toString().trim(),base='repos/HengYangDS/personal-agent-skills/';if(head!=='7fc9d76a2360cc1d74bdafe1bde0b24bf3fcc6d6')throw Error('Root changed');const rt=JSON.parse(run(['gh','api',base+'git/trees/'+head+'?recursive=1']));if(rt.truncated)throw Error('Remote tree truncated');const local=run(['git','ls-tree','-\n\nerror: {\"argv\":[\"gh\",\"api\",\"repos/HengYangDS/personal-agent-skills/git/blobs/89430f9e6f46022bf12eddf8a556e53362874fc1\"],\"status\":1,\"stderr\":\"stream error: stream ID 1; CANCEL; received from peer\\n\"}\n      at run (/private/var/folders/sq/_3r9tn5n579fvx8x1y_r9wfr0000gn/T/.ctx-mode-qY9afV/script.js:56:479)\n      at __cm_main (/private/var/folders/sq/_3r9tn5n579fvx8x1y_r9wfr0000gn/T/.ctx-mode-qY9afV/script.js:56:1832)\n      at <anonymous> (/private/var/folders/sq/_3r9tn5n579fvx8x1y_r9wfr0000gn/T/.ctx-mode-qY9afV/script.js:58:1)\n      at <anonymous> (/private/var/folders/sq/_3r9tn5n579fvx8x1y_r9wfr0000gn/T/.ctx-mode-qY9afV/script.js:58:59)\n",
+      "corrected_native_surface": "Original gh api -H Accept:application/vnd.github.raw repos/HengYangDS/personal-agent-skills/contents/<exact-path>?ref=<signed-HEAD>",
+      "authentication_orpolicy_change": false,
+      "verified_complete_raw_bodies": true
     }
   }
 }
