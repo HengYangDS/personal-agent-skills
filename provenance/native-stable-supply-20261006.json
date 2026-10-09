@@ -9,7 +9,10 @@
       "publisher_commit": "ad242ca80c4ac729ff268d3e5a103f13cad6fd6b",
       "ID": "e9a48652-4932-4f7b-a412-bb70bbd81091",
       "complete_original_files": 3,
-      "native_readers": ["Codex", "Claude"],
+      "native_readers": [
+        "Codex",
+        "Claude"
+      ],
       "renderer_STRICT_STE_warnings": 0,
       "owned_hidden_browser_acceptance": true,
       "remote_complete_tree_and_blob_signature_readback": true,
@@ -7709,13 +7712,22 @@
         "stderr": "Executable=/Applications/Ollama.app/Contents/MacOS/Ollama\nIdentifier=com.electron.ollama\nFormat=app bundle with Mach-O universal (x86_64 arm64)\nCodeDirectory v=20500 size=52095 flags=0x10000(runtime) hashes=1621+3 location=embedded\nVersionPlatform=1\nVersionMin=917504\nVersionSDK=1704960\nHash type=sha256 size=32\nCandidateCDHash sha256=cc6fe4cef750e1acbc33d425a3030eb06cd930e0\nCandidateCDHashFull sha256=cc6fe4cef750e1acbc33d425a3030eb06cd930e056de764da33aecc391386c0d\nHash choices=sha256\nCMSDigest=cc6fe4cef750e1acbc33d425a3030eb06cd930e056de764da33aecc391386c0d\nCMSDigestType=2\nExecutable Segment base=0\nExecutable Segment limit=24805376\nExecutable Segment flags=0x1\nPage size=16384\nCDHash=cc6fe4cef750e1acbc33d425a3030eb06cd930e0\nSignature size=9066\nAuthority=Developer ID Application: Infra Technologies, Inc (3MU9H2V9Y9)\nAuthority=Developer ID Certification Authority\nAuthority=Apple Root CA\nTimestamp=Oct 8, 2026 at 08:46:04\nNotarization Ticket=stapled\nInfo.plist entries=18\nTeamIdentifier=3MU9H2V9Y9\nRuntime Version=26.4.0\nSealed Resources version=2 rules=13 files=70\nInternal requirements count=1 size=180\nTotal signatures=1\nChosen signature=1\n"
       },
       {
-        "argv": ["/opt/homebrew/bin/ollama", "--version"],
+        "argv": [
+          "/opt/homebrew/bin/ollama",
+          "--version"
+        ],
         "exit_code": 0,
         "stdout": "ollama version is 0.40.1\n",
         "stderr": ""
       },
       {
-        "argv": ["/bin/ps", "-p", "1160,1303", "-o", "pid=,ppid=,comm="],
+        "argv": [
+          "/bin/ps",
+          "-p",
+          "1160,1303",
+          "-o",
+          "pid=,ppid=,comm="
+        ],
         "exit_code": 0,
         "stdout": " 1160  1060 /Applications/Ollama.app/Contents/MacOS/Ollama\n 1303  1160 /Applications/Ollama.app/Contents/Resources/ollama\n",
         "stderr": ""
@@ -8228,7 +8240,7 @@
     "original_native_handles_and_failed_attempts": {
       "source_preparation": {
         "chunk_id": "907887",
-        "wall_time_seconds": 7.167e-6,
+        "wall_time_seconds": 7.167e-06,
         "exit_code": 0,
         "original_token_count": 362,
         "output": "{\"version\": \"2.2.1\", \"wheel\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/original/cisco_ai_skill_scanner-2.2.1-cp311.cp312.cp313.cp314-none-macosx_13_0_arm64.whl\", \"bytes\": 4853133, \"sha256\": \"233189ed423e343448d0e324979c521d65cfba69cf8a07f8f0207170161ed6fa\", \"complete_wheel_objects\": 222, \"official_url\": \"https://files.pythonhosted.org/packages/81/20/b0d6458007fbac82cb76f1f7dfe139eb2cd6df63ed2ae997459b57b91204/cisco_ai_skill_scanner-2.2.1-cp311.cp312.cp313.cp314-none-macosx_13_0_arm64.whl\"}\n{\"version\": \"2.2.2\", \"wheel\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/candidate/cisco_ai_skill_scanner-2.2.2-cp311.cp312.cp313.cp314-none-macosx_13_0_arm64.whl\", \"bytes\": 4858853, \"sha256\": \"ba6b9b5992fe51d2f041ac1d7edf0542abfe4d3b80641b9d9f7235ab7622fa67\", \"complete_wheel_objects\": 222, \"official_url\": \"https://files.pythonhosted.org/packages/6c/79/8420c278c2ee67786326060650a131b1a5c47f990203894a6704a0282131/cisco_ai_skill_scanner-2.2.2-cp311.cp312.cp313.cp314-none-macosx_13_0_arm64.whl\"}\n{\"stage_created\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009\", \"constraints\": 100, \"preserved_transitives\": 99, \"live_tool_or_links_changed\": false, \"original_python\": \"/Users/yheng/Library/Application Support/uv/python/cpython-3.12.14-macos-aarch64-none/bin/python3.12\", \"live_distributions\": 100}\n"
@@ -8242,7 +8254,7 @@
       },
       "osv": {
         "chunk_id": "f13d92",
-        "wall_time_seconds": 7.083e-6,
+        "wall_time_seconds": 7.083e-06,
         "exit_code": 0,
         "original_token_count": 27,
         "output": "{\"native_public_registry\": \"OSV querybatch\", \"queried\": 100, \"findings\": [], \"unchanged_transitives\": 99}\n"
@@ -8251,7 +8263,7 @@
         "command": "/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 240s /usr/bin/env UV_TOOL_DIR=/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/tools UV_TOOL_BIN_DIR=/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/bin UV_NO_PROGRESS=1 UV_NO_SYNC=0 uv tool install 'cisco-ai-skill-scanner==2.2.2' --constraints /Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/constraints-new.txt --python '/Users/yheng/Library/Application Support/uv/python/cpython-3.12.14-macos-aarch64-none/bin/python3.12' --no-python-downloads --no-build --prerelease disallow --default-index https://pypi.org/simple --keyring-provider disabled --no-config --link-mode clone < /dev/null",
         "result": {
           "chunk_id": "9c4aae",
-          "wall_time_seconds": 6.958e-6,
+          "wall_time_seconds": 6.958e-06,
           "exit_code": 0,
           "original_token_count": 666,
           "output": "Resolved 100 packages in 4.37s\nDownloading cisco-ai-skill-scanner (4.6MiB)\n Downloaded cisco-ai-skill-scanner\nPrepared 1 package in 1.65s\nInstalled 100 packages in 299ms\n + aiohappyeyeballs==2.7.1\n + aiohttp==3.14.3\n + aiosignal==1.4.0\n + annotated-doc==0.0.5\n + annotated-types==0.8.0\n + anthropic==0.125.0\n + anyio==4.15.1\n + attrs==26.1.0\n + boto3==1.43.108\n + botocore==1.43.108\n + certifi==2026.7.22\n + cffi==2.1.1\n + charset-normalizer==3.5.2\n + cisco-ai-skill-scanner==2.2.2\n + click==8.5.0\n + colorclass==2.2.2\n + confusable-homoglyphs==3.3.1\n + cryptography==50.0.2\n + distro==1.9.0\n + docstring-parser==0.18.0\n + easygui==0.98.3\n + fastapi==0.142.2\n + fastuuid==0.14.0\n + filelock==4.0.9\n + flatbuffers==25.12.19\n + frozenlist==1.8.0\n + fsspec==2026.9.0\n + h11==0.16.0\n + h2==4.4.1\n + hf-xet==1.6.0\n + hpack==4.2.0\n + httpcore==1.0.9\n + httptools==0.8.0\n + httpx==0.28.1\n + huggingface-hub==1.33.0\n + hyperframe==6.1.0\n + idna==3.20\n + importlib-metadata==8.9.0\n + jinja2==3.1.6\n + jiter==0.17.0\n + jmespath==1.1.0\n + jsonschema==4.26.0\n + jsonschema-specifications==2025.9.1\n + linkify-it-py==2.2.0\n + litellm==1.103.2\n + magika==1.0.3\n + markdown-it-py==4.2.0\n + markupsafe==3.0.4\n + mdit-py-plugins==0.6.1\n + mdurl==0.1.2\n + msoffcrypto-tool==6.0.0\n + multidict==6.9.1\n + numpy==2.5.3\n + olefile==0.47\n + oletools==0.60.2\n + onnxruntime==1.30.0\n + openai==2.54.0\n + opentelemetry-api==1.45.0\n + packaging==26.3\n + pcodedmp==1.2.6\n + pdfid==1.1.3\n + platformdirs==4.12.2\n + propcache==0.5.4\n + protobuf==6.33.6\n + pycparser==3.0\n + pydantic==2.13.5\n + pydantic-core==2.46.5\n + pydantic-settings==2.15.0\n + pygments==2.21.0\n + pyjwt==2.15.1\n + pyparsing==3.3.3\n + python-dateutil==2.9.0.post0\n + python-dotenv==1.2.4\n + python-frontmatter==1.3.0\n + python-multipart==0.0.32\n + pyyaml==6.0.3\n + referencing==0.37.0\n + regex==2026.9.29\n + requests==2.34.2\n + rich==14.3.4\n + rpds-py==2026.6.3\n + s3transfer==0.19.2\n + six==1.17.0\n + sniffio==1.3.1\n + starlette==1.7.0\n + tabulate==0.10.0\n + textual==8.2.8\n + tiktoken==0.14.0\n + tokenizers==0.23.2\n + tqdm==4.70.1\n + typing-extensions==4.16.0\n + typing-inspection==0.4.4\n + urllib3==2.8.0\n + uvicorn==0.54.0\n + uvloop==0.23.0\n + watchfiles==1.3.0\n + websockets==17.1\n + yara-x==1.21.0\n + yarl==1.25.1\n + zipp==4.1.0\nInstalled 3 executables: skill-scanner, skill-scanner-api, skill-scanner-pre-commit\nwarning: `/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/bin` is not on your PATH. To use installed tools, run `export PATH=\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/bin:$PATH\"` or `uv tool update-shell`.\n"
@@ -8261,7 +8273,7 @@
         "command": "/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 120s python3 - <<'PY'\nfrom pathlib import Path\nimport hashlib,json,os,subprocess,time\nstage=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009'); scanner=stage/'bin/skill-scanner'; target=Path('/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/source-grounded-research'); policy='(version 1)(allow default)(deny network*)(deny file-write* (subpath \"/Users/yheng/.hermes\")(subpath \"/Users/yheng/.skills-manager\")(subpath \"/Users/yheng/.codex\")(subpath \"/Users/yheng/.claude\")(subpath \"/Users/yheng/Library/Application Support/uv/tools\"))(deny file-read-data (literal \"/Users/yheng/.hermes/.env\")(literal \"/Users/yheng/.codex/auth.json\")(subpath \"/Users/yheng/.ssh\")(subpath \"/Users/yheng/Library/Keychains\"))'; env=os.environ.copy(); env['PYTHONDONTWRITEBYTECODE']='1'; env['DO_NOT_TRACK']='1'; env['HOME']=str(stage); env['XDG_CACHE_HOME']=str(stage/'cache'); env['XDG_CONFIG_HOME']=str(stage/'config')\npre={str(p.relative_to(target)):hashlib.sha256(p.read_bytes()).hexdigest() for p in target.rglob('*') if p.is_file()}\nevents=[]\nfor label,args in [('version',['--version']),('real_complete_publisher',['scan',str(target),'--format','json','--compact']),('benign_keys_only',['scan',str(stage/'benign-env-keys'),'--format','json','--compact','--fail-on-severity','high']),('refuse_unsafe_values',['scan',str(stage/'unsafe-env-values'),'--format','json','--compact','--fail-on-severity','high'])]:\n cmd=['/usr/bin/sandbox-exec','-p',policy,str(scanner),*args]; started=time.monotonic(); r=subprocess.run(cmd,cwd=stage,env=env,stdin=subprocess.DEVNULL,capture_output=True,timeout=25)\n result={'label':label,'native_command':cmd,'native_exit':r.returncode,'elapsed_seconds':time.monotonic()-started,'stdout':r.stdout.decode(),'stderr':r.stderr.decode()}; events.append(result); (stage/(label+'-native.json')).write_text(json.dumps(result,indent=2)+'\\n'); print(json.dumps({'label':label,'native_exit':r.returncode,'stdout_bytes':len(r.stdout),'stderr_bytes':len(r.stderr)}))\npost={str(p.relative_to(target)):hashlib.sha256(p.read_bytes()).hexdigest() for p in target.rglob('*') if p.is_file()}; assert post==pre\n(stage/'native-static-task-results.json').write_text(json.dumps({'events':events,'exact_full_real_publisher_input_preserved':pre==post,'input_hashes':pre,'no_script_execution_or_model_or_network':True},indent=2)+'\\n')\nassert events[0]['native_exit']==0 and '2.2.2' in events[0]['stdout']\nassert events[1]['native_exit']==0\nassert events[2]['native_exit']==0\nassert events[3]['native_exit']==1\nPY",
         "result": {
           "chunk_id": "b9a2ab",
-          "wall_time_seconds": 1.2084e-5,
+          "wall_time_seconds": 1.2084e-05,
           "exit_code": 1,
           "original_token_count": 112,
           "output": "{\"label\": \"version\", \"native_exit\": 0, \"stdout_bytes\": 20, \"stderr_bytes\": 0}\n{\"label\": \"real_complete_publisher\", \"native_exit\": 0, \"stdout_bytes\": 1663, \"stderr_bytes\": 0}\n{\"label\": \"benign_keys_only\", \"native_exit\": 0, \"stdout_bytes\": 1675, \"stderr_bytes\": 0}\n{\"label\": \"refuse_unsafe_values\", \"native_exit\": 0, \"stdout_bytes\": 3049, \"stderr_bytes\": 0}\nTraceback (most recent call last):\n  File \"<stdin>\", line 14, in <module>\nAssertionError\n"
@@ -8271,7 +8283,7 @@
         "command": "/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 45s python3 - <<'PY'\nfrom pathlib import Path\nimport json,os,subprocess,time\ns=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009'); env=os.environ.copy(); env['HOME']=str(s); env['XDG_CACHE_HOME']=str(s/'cache'); env['PYTHONDONTWRITEBYTECODE']='1'; env['DO_NOT_TRACK']='1'; policy='(version 1)(allow default)(deny network*)(deny file-write* (subpath \"/Users/yheng/.hermes\")(subpath \"/Users/yheng/.skills-manager\")(subpath \"/Users/yheng/.codex\")(subpath \"/Users/yheng/.claude\")(subpath \"/Users/yheng/Library/Application Support/uv/tools\"))(deny file-read-data (literal \"/Users/yheng/.hermes/.env\")(literal \"/Users/yheng/.codex/auth.json\")(subpath \"/Users/yheng/.ssh\")(subpath \"/Users/yheng/Library/Keychains\"))'; cmd=['/usr/bin/sandbox-exec','-p',policy,str(s/'bin/skill-scanner'),'scan',str(s/'unsafe-env-values'),'--format','json','--compact','--fail-on-severity','medium']; r=subprocess.run(cmd,cwd=s,env=env,stdin=subprocess.DEVNULL,capture_output=True,timeout=25); d={'label':'native_medium_refusal','native_command':cmd,'native_exit':r.returncode,'stdout':r.stdout.decode(),'stderr':r.stderr.decode(),'caller_correction':'threshold medium matches actual source contract; initial high assertion preserved; no source/model/script execution'}; (s/'native-medium-refusal.json').write_text(json.dumps(d,indent=2)+'\\n'); out=json.loads(r.stdout); assert r.returncode==1 and any(x['rule_id']=='DATA_EXFIL_ENV_VARS' and x['severity']=='MEDIUM' for x in out['findings']); print(json.dumps({'native_exit':r.returncode,'native_rule':'DATA_EXFIL_ENV_VARS','severity':'MEDIUM','original_bad_assertion_preserved':True,'actual_native_refusal_accepted':True}))\nPY",
         "result": {
           "chunk_id": "57f354",
-          "wall_time_seconds": 8.083e-6,
+          "wall_time_seconds": 8.083e-06,
           "exit_code": 0,
           "original_token_count": 41,
           "output": "{\"native_exit\": 1, \"native_rule\": \"DATA_EXFIL_ENV_VARS\", \"severity\": \"MEDIUM\", \"original_bad_assertion_preserved\": true, \"actual_native_refusal_accepted\": true}\n"
@@ -8281,7 +8293,7 @@
         "command": "/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 120s /usr/bin/env UV_TOOL_DIR=/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/tools UV_TOOL_BIN_DIR=/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/bin UV_NO_PROGRESS=1 uv tool install 'cisco-ai-skill-scanner==2.2.1' --constraints /Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/constraints-old.txt --python '/Users/yheng/Library/Application Support/uv/python/cpython-3.12.14-macos-aarch64-none/bin/python3.12' --no-python-downloads --no-build --prerelease disallow --default-index https://pypi.org/simple --keyring-provider disabled --no-config --link-mode clone --offline --force < /dev/null && /Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/bin/skill-scanner --version && python3 - <<'PY'\nfrom pathlib import Path\nimport email,json,zipfile\ns=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009'); site=s/'tools/cisco-ai-skill-scanner/lib/python3.12/site-packages'; wheel=next((s/'original').glob('*.whl'))\nwith zipfile.ZipFile(wheel) as z:\n files={n:z.read(n) for n in z.namelist() if n.startswith('skill_scanner/') and not n.endswith('/')}; assert all((site/n).read_bytes()==b for n,b in files.items())\nexpected={x['name'].lower().replace('_','-'):x['version'] for x in json.loads((s/'current-distributions.json').read_text())}; actual={}\nfor p in site.glob('*.dist-info/METADATA'):\n m=email.message_from_bytes(p.read_bytes()); actual[m['Name'].lower().replace('_','-')]=m['Version']\nassert actual==expected\nprint(json.dumps({'native_offline_same_owner_rollback':'2.2.1','complete_original217_package_files_equal':len(files),'same100original_distribution_versions':True,'live_state_not_mutated':True}))\nPY",
         "result": {
           "chunk_id": "45e629",
-          "wall_time_seconds": 7.667e-6,
+          "wall_time_seconds": 7.667e-06,
           "exit_code": 0,
           "original_token_count": 680,
           "output": "Installed 100 packages in 284ms\n + aiohappyeyeballs==2.7.1\n + aiohttp==3.14.3\n + aiosignal==1.4.0\n + annotated-doc==0.0.5\n + annotated-types==0.8.0\n + anthropic==0.125.0\n + anyio==4.15.1\n + attrs==26.1.0\n + boto3==1.43.108\n + botocore==1.43.108\n + certifi==2026.7.22\n + cffi==2.1.1\n + charset-normalizer==3.5.2\n + cisco-ai-skill-scanner==2.2.1\n + click==8.5.0\n + colorclass==2.2.2\n + confusable-homoglyphs==3.3.1\n + cryptography==50.0.2\n + distro==1.9.0\n + docstring-parser==0.18.0\n + easygui==0.98.3\n + fastapi==0.142.2\n + fastuuid==0.14.0\n + filelock==4.0.9\n + flatbuffers==25.12.19\n + frozenlist==1.8.0\n + fsspec==2026.9.0\n + h11==0.16.0\n + h2==4.4.1\n + hf-xet==1.6.0\n + hpack==4.2.0\n + httpcore==1.0.9\n + httptools==0.8.0\n + httpx==0.28.1\n + huggingface-hub==1.33.0\n + hyperframe==6.1.0\n + idna==3.20\n + importlib-metadata==8.9.0\n + jinja2==3.1.6\n + jiter==0.17.0\n + jmespath==1.1.0\n + jsonschema==4.26.0\n + jsonschema-specifications==2025.9.1\n + linkify-it-py==2.2.0\n + litellm==1.103.2\n + magika==1.0.3\n + markdown-it-py==4.2.0\n + markupsafe==3.0.4\n + mdit-py-plugins==0.6.1\n + mdurl==0.1.2\n + msoffcrypto-tool==6.0.0\n + multidict==6.9.1\n + numpy==2.5.3\n + olefile==0.47\n + oletools==0.60.2\n + onnxruntime==1.30.0\n + openai==2.54.0\n + opentelemetry-api==1.45.0\n + packaging==26.3\n + pcodedmp==1.2.6\n + pdfid==1.1.3\n + platformdirs==4.12.2\n + propcache==0.5.4\n + protobuf==6.33.6\n + pycparser==3.0\n + pydantic==2.13.5\n + pydantic-core==2.46.5\n + pydantic-settings==2.15.0\n + pygments==2.21.0\n + pyjwt==2.15.1\n + pyparsing==3.3.3\n + python-dateutil==2.9.0.post0\n + python-dotenv==1.2.4\n + python-frontmatter==1.3.0\n + python-multipart==0.0.32\n + pyyaml==6.0.3\n + referencing==0.37.0\n + regex==2026.9.29\n + requests==2.34.2\n + rich==14.3.4\n + rpds-py==2026.6.3\n + s3transfer==0.19.2\n + six==1.17.0\n + sniffio==1.3.1\n + starlette==1.7.0\n + tabulate==0.10.0\n + textual==8.2.8\n + tiktoken==0.14.0\n + tokenizers==0.23.2\n + tqdm==4.70.1\n + typing-extensions==4.16.0\n + typing-inspection==0.4.4\n + urllib3==2.8.0\n + uvicorn==0.54.0\n + uvloop==0.23.0\n + watchfiles==1.3.0\n + websockets==17.1\n + yara-x==1.21.0\n + yarl==1.25.1\n + zipp==4.1.0\nInstalled 3 executables: skill-scanner, skill-scanner-api, skill-scanner-pre-commit\nwarning: `/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/bin` is not on your PATH. To use installed tools, run `export PATH=\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/bin:$PATH\"` or `uv tool update-shell`.\nskill-scanner 2.2.1\n{\"native_offline_same_owner_rollback\": \"2.2.1\", \"complete_original217_package_files_equal\": 217, \"same100original_distribution_versions\": true, \"live_state_not_mutated\": true}\n"
@@ -8291,7 +8303,7 @@
         "command": "/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 120s /usr/bin/env UV_NO_PROGRESS=1 uv tool install 'cisco-ai-skill-scanner==2.2.2' --constraints /Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/constraints-new.txt --python '/Users/yheng/Library/Application Support/uv/python/cpython-3.12.14-macos-aarch64-none/bin/python3.12' --no-python-downloads --no-build --prerelease disallow --default-index https://pypi.org/simple --keyring-provider disabled --no-config --link-mode clone --offline --force < /dev/null",
         "result": {
           "chunk_id": "3bac64",
-          "wall_time_seconds": 8.084e-6,
+          "wall_time_seconds": 8.084e-06,
           "exit_code": 0,
           "original_token_count": 556,
           "output": "Installed 100 packages in 280ms\n + aiohappyeyeballs==2.7.1\n + aiohttp==3.14.3\n + aiosignal==1.4.0\n + annotated-doc==0.0.5\n + annotated-types==0.8.0\n + anthropic==0.125.0\n + anyio==4.15.1\n + attrs==26.1.0\n + boto3==1.43.108\n + botocore==1.43.108\n + certifi==2026.7.22\n + cffi==2.1.1\n + charset-normalizer==3.5.2\n + cisco-ai-skill-scanner==2.2.2\n + click==8.5.0\n + colorclass==2.2.2\n + confusable-homoglyphs==3.3.1\n + cryptography==50.0.2\n + distro==1.9.0\n + docstring-parser==0.18.0\n + easygui==0.98.3\n + fastapi==0.142.2\n + fastuuid==0.14.0\n + filelock==4.0.9\n + flatbuffers==25.12.19\n + frozenlist==1.8.0\n + fsspec==2026.9.0\n + h11==0.16.0\n + h2==4.4.1\n + hf-xet==1.6.0\n + hpack==4.2.0\n + httpcore==1.0.9\n + httptools==0.8.0\n + httpx==0.28.1\n + huggingface-hub==1.33.0\n + hyperframe==6.1.0\n + idna==3.20\n + importlib-metadata==8.9.0\n + jinja2==3.1.6\n + jiter==0.17.0\n + jmespath==1.1.0\n + jsonschema==4.26.0\n + jsonschema-specifications==2025.9.1\n + linkify-it-py==2.2.0\n + litellm==1.103.2\n + magika==1.0.3\n + markdown-it-py==4.2.0\n + markupsafe==3.0.4\n + mdit-py-plugins==0.6.1\n + mdurl==0.1.2\n + msoffcrypto-tool==6.0.0\n + multidict==6.9.1\n + numpy==2.5.3\n + olefile==0.47\n + oletools==0.60.2\n + onnxruntime==1.30.0\n + openai==2.54.0\n + opentelemetry-api==1.45.0\n + packaging==26.3\n + pcodedmp==1.2.6\n + pdfid==1.1.3\n + platformdirs==4.12.2\n + propcache==0.5.4\n + protobuf==6.33.6\n + pycparser==3.0\n + pydantic==2.13.5\n + pydantic-core==2.46.5\n + pydantic-settings==2.15.0\n + pygments==2.21.0\n + pyjwt==2.15.1\n + pyparsing==3.3.3\n + python-dateutil==2.9.0.post0\n + python-dotenv==1.2.4\n + python-frontmatter==1.3.0\n + python-multipart==0.0.32\n + pyyaml==6.0.3\n + referencing==0.37.0\n + regex==2026.9.29\n + requests==2.34.2\n + rich==14.3.4\n + rpds-py==2026.6.3\n + s3transfer==0.19.2\n + six==1.17.0\n + sniffio==1.3.1\n + starlette==1.7.0\n + tabulate==0.10.0\n + textual==8.2.8\n + tiktoken==0.14.0\n + tokenizers==0.23.2\n + tqdm==4.70.1\n + typing-extensions==4.16.0\n + typing-inspection==0.4.4\n + urllib3==2.8.0\n + uvicorn==0.54.0\n + uvloop==0.23.0\n + watchfiles==1.3.0\n + websockets==17.1\n + yara-x==1.21.0\n + yarl==1.25.1\n + zipp==4.1.0\nInstalled 3 executables: skill-scanner, skill-scanner-api, skill-scanner-pre-commit\n"
@@ -8299,7 +8311,7 @@
       },
       "live_initial_assertion": {
         "chunk_id": "0748a0",
-        "wall_time_seconds": 7.958e-6,
+        "wall_time_seconds": 7.958e-06,
         "exit_code": 0,
         "original_token_count": 5,
         "output": "skill-scanner 2.2.2\n"
@@ -8308,7 +8320,7 @@
         "command": "python3 - <<'PY'\nfrom pathlib import Path\nimport json,tomllib\ns=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009'); p=Path('/Users/yheng/Library/Application Support/uv/tools/cisco-ai-skill-scanner/uv-receipt.toml'); a=tomllib.loads((s/'uv-receipt-before.toml').read_text())['tool']; b=tomllib.loads(p.read_text())['tool']; assert b['options']=={**a['options'],'link-mode':'clone'}\n(s/'initial-native-option-preservation-failure.json').write_text(json.dumps({'native_install_success':True,'assertion_phase':'after installed source/distribution acceptance','native_options_before':a['options'],'native_options_after':b['options'],'cause':'caller explicit --link-mode clone persisted an unintended native option','correction':'same original native uv tool install without --link-mode; no content or transitive version change','not_upstream_failure':True},indent=2)+'\\n')\nPY\n/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 120s /usr/bin/env UV_NO_PROGRESS=1 uv tool install 'cisco-ai-skill-scanner==2.2.2' --constraints /Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009/constraints-new.txt --python '/Users/yheng/Library/Application Support/uv/python/cpython-3.12.14-macos-aarch64-none/bin/python3.12' --no-python-downloads --no-build --prerelease disallow --default-index https://pypi.org/simple --keyring-provider disabled --no-config --offline --force < /dev/null",
         "result": {
           "chunk_id": "ce864b",
-          "wall_time_seconds": 6.416e-6,
+          "wall_time_seconds": 6.416e-06,
           "exit_code": 0,
           "original_token_count": 556,
           "output": "Installed 100 packages in 213ms\n + aiohappyeyeballs==2.7.1\n + aiohttp==3.14.3\n + aiosignal==1.4.0\n + annotated-doc==0.0.5\n + annotated-types==0.8.0\n + anthropic==0.125.0\n + anyio==4.15.1\n + attrs==26.1.0\n + boto3==1.43.108\n + botocore==1.43.108\n + certifi==2026.7.22\n + cffi==2.1.1\n + charset-normalizer==3.5.2\n + cisco-ai-skill-scanner==2.2.2\n + click==8.5.0\n + colorclass==2.2.2\n + confusable-homoglyphs==3.3.1\n + cryptography==50.0.2\n + distro==1.9.0\n + docstring-parser==0.18.0\n + easygui==0.98.3\n + fastapi==0.142.2\n + fastuuid==0.14.0\n + filelock==4.0.9\n + flatbuffers==25.12.19\n + frozenlist==1.8.0\n + fsspec==2026.9.0\n + h11==0.16.0\n + h2==4.4.1\n + hf-xet==1.6.0\n + hpack==4.2.0\n + httpcore==1.0.9\n + httptools==0.8.0\n + httpx==0.28.1\n + huggingface-hub==1.33.0\n + hyperframe==6.1.0\n + idna==3.20\n + importlib-metadata==8.9.0\n + jinja2==3.1.6\n + jiter==0.17.0\n + jmespath==1.1.0\n + jsonschema==4.26.0\n + jsonschema-specifications==2025.9.1\n + linkify-it-py==2.2.0\n + litellm==1.103.2\n + magika==1.0.3\n + markdown-it-py==4.2.0\n + markupsafe==3.0.4\n + mdit-py-plugins==0.6.1\n + mdurl==0.1.2\n + msoffcrypto-tool==6.0.0\n + multidict==6.9.1\n + numpy==2.5.3\n + olefile==0.47\n + oletools==0.60.2\n + onnxruntime==1.30.0\n + openai==2.54.0\n + opentelemetry-api==1.45.0\n + packaging==26.3\n + pcodedmp==1.2.6\n + pdfid==1.1.3\n + platformdirs==4.12.2\n + propcache==0.5.4\n + protobuf==6.33.6\n + pycparser==3.0\n + pydantic==2.13.5\n + pydantic-core==2.46.5\n + pydantic-settings==2.15.0\n + pygments==2.21.0\n + pyjwt==2.15.1\n + pyparsing==3.3.3\n + python-dateutil==2.9.0.post0\n + python-dotenv==1.2.4\n + python-frontmatter==1.3.0\n + python-multipart==0.0.32\n + pyyaml==6.0.3\n + referencing==0.37.0\n + regex==2026.9.29\n + requests==2.34.2\n + rich==14.3.4\n + rpds-py==2026.6.3\n + s3transfer==0.19.2\n + six==1.17.0\n + sniffio==1.3.1\n + starlette==1.7.0\n + tabulate==0.10.0\n + textual==8.2.8\n + tiktoken==0.14.0\n + tokenizers==0.23.2\n + tqdm==4.70.1\n + typing-extensions==4.16.0\n + typing-inspection==0.4.4\n + urllib3==2.8.0\n + uvicorn==0.54.0\n + uvloop==0.23.0\n + watchfiles==1.3.0\n + websockets==17.1\n + yara-x==1.21.0\n + yarl==1.25.1\n + zipp==4.1.0\nInstalled 3 executables: skill-scanner, skill-scanner-api, skill-scanner-pre-commit\n"
@@ -8316,7 +8328,7 @@
       },
       "final_live_identity": {
         "chunk_id": "f9664b",
-        "wall_time_seconds": 1.2208e-5,
+        "wall_time_seconds": 1.2208e-05,
         "exit_code": 0,
         "original_token_count": 141,
         "output": "{\"original_native_live_package_equal\": 217, \"same99transitives\": true, \"exact_same12970transitive_file_bytes_modes_owners\": 12970, \"preserved_python\": \"/Users/yheng/Library/Application Support/uv/python/cpython-3.12.14-macos-aarch64-none/bin/python3.12\", \"native_tool_options_preserved\": true, \"same3entrypoints_targets_modes_owners\": true, \"native_live_receipt_sha256\": \"fe288029c226b5eb2a1c710757879d9e75ac49a299e81dcd59e99025ea8dfebe\", \"official_wheel_sha256\": \"ba6b9b5992fe51d2f041ac1d7edf0542abfe4d3b80641b9d9f7235ab7622fa67\", \"whole_goal_complete\": false}\n"
@@ -8325,7 +8337,7 @@
         "command": "/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=3s 95s python3 - <<'PY'\nfrom pathlib import Path\nimport json,os,subprocess\ns=Path('/Users/yheng/projects/personal-agent-skills/build/runtime/work/cisco-scanner-stable-20261009'); scanner=Path('/Users/yheng/.local/bin/skill-scanner'); env=os.environ.copy(); env['HOME']=str(s); env['XDG_CACHE_HOME']=str(s/'cache'); env['PYTHONDONTWRITEBYTECODE']='1'; env['DO_NOT_TRACK']='1'; policy='(version 1)(allow default)(deny network*)(deny file-write* (subpath \"/Users/yheng/.hermes\")(subpath \"/Users/yheng/.skills-manager\")(subpath \"/Users/yheng/.codex\")(subpath \"/Users/yheng/.claude\")(subpath \"/Users/yheng/Library/Application Support/uv/tools\"))(deny file-read-data (literal \"/Users/yheng/.hermes/.env\")(literal \"/Users/yheng/.codex/auth.json\")(subpath \"/Users/yheng/.ssh\")(subpath \"/Users/yheng/Library/Keychains\"))'; events=[]\nfor label,args,expected in [('live_version',['--version'],0),('live_real_publisher',['scan','/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/source-grounded-research','--format','json','--compact'],0),('live_unsafe_refusal',['scan',str(s/'unsafe-env-values'),'--format','json','--compact','--fail-on-severity','medium'],1)]:\n cmd=['/usr/bin/sandbox-exec','-p',policy,str(scanner),*args]; r=subprocess.run(cmd,cwd=s,env=env,stdin=subprocess.DEVNULL,capture_output=True,timeout=25); d={'label':label,'native_command':cmd,'native_exit':r.returncode,'stdout':r.stdout.decode(),'stderr':r.stderr.decode()}; events.append(d); (s/(label+'.json')).write_text(json.dumps(d,indent=2)+'\\n'); assert r.returncode==expected, d; print(json.dumps({'label':label,'native_exit':r.returncode,'stdout_bytes':len(r.stdout),'stderr_bytes':len(r.stderr)}))\nassert '2.2.2' in events[0]['stdout']; assert any(x['rule_id']=='DATA_EXFIL_ENV_VARS' for x in json.loads(events[2]['stdout'])['findings'])\n(s/'live-native-task-results.json').write_text(json.dumps({'events':events,'no_model_network_or_script_execution':True},indent=2)+'\\n')\nPY",
         "result": {
           "chunk_id": "4c6253",
-          "wall_time_seconds": 7.083e-6,
+          "wall_time_seconds": 7.083e-06,
           "exit_code": 0,
           "original_token_count": 67,
           "output": "{\"label\": \"live_version\", \"native_exit\": 0, \"stdout_bytes\": 20, \"stderr_bytes\": 0}\n{\"label\": \"live_real_publisher\", \"native_exit\": 0, \"stdout_bytes\": 1664, \"stderr_bytes\": 0}\n{\"label\": \"live_unsafe_refusal\", \"native_exit\": 1, \"stdout_bytes\": 3049, \"stderr_bytes\": 0}\n"
@@ -9609,5 +9621,56 @@
       "privateDigestsComputed": false,
       "cause": "The physical package directory is the CLI --skills-root value, not its parent. Exact unused caller-created namespace retired before this batch."
     }
+  },
+  "native_20261009_independent_Phoenix_official_OTel_repair_and_native_trace": {
+    "record_type": "Independent current native installed official stable supply and retained actual-consumer/cleanup acceptance",
+    "source_preimage_HEAD": "7fab1aa8ad8160e37fcfcbe550b9ffdd2dabd3e4",
+    "original_owner_thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "single_existing_progress_owner": "provenance/agents-installed-2026-09-30.md",
+    "current_independent_native_acceptance": {
+      "observed_at_utc": "2026-10-09T06:28:00.491069+00:00",
+      "owner_receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Phoenix-native-stable-supply-and-observed-trace-20261009/native-stable-maintenance-and-trace-accepted.json",
+      "owner_receipt_bytes": 7779,
+      "owner_receipt_sha256": "644940691ba3a201703e1dd7330ca99baca770324381c60583fcc53fdd32f32a",
+      "all9linked_evidence_bodies_equal": true,
+      "all753root_and8OTel_original_wheel_current_files_equal": true,
+      "exact150installed_graph_equal": true,
+      "original_UV_receipt_andboth_entry_links_andPython_binding_equal": true,
+      "current_PyPI_stable_versions": {
+        "arize-phoenix": "20.20.0",
+        "arize-phoenix-otel": "0.17.2"
+      },
+      "retained4native_OTLP_spans_and3parentrelationships_andall_source_bytes_hashes_statuses_times_accepted": true,
+      "no_native_trace_or_model_suite_replayed": true,
+      "ports_current": [
+        {
+          "name": "HTTP_port",
+          "port": 64183,
+          "connect_refused": true
+        },
+        {
+          "name": "gRPC_port",
+          "port": 64184,
+          "connect_refused": true
+        }
+      ],
+      "exact_owned_build_absent": true,
+      "no_private_values_read_or_hashed": true,
+      "no_source_config_service_or_session_mutation": true,
+      "whole_goal_complete": false
+    },
+    "qualified_owning_implementation": "Original UV Phoenix20.20.0 and same-publisher arize-phoenix-otel0.17.2; no source build, vendor patch, parallel exporter or installation owner",
+    "actual_native_consumer_boundary": "Retained original launch_app/register/Client complete4OTLPspan readback reflects real source/receipt revalidation. No repeated runtime test or model/GUI call.",
+    "unproved": [
+      "Persistent global instrumented service",
+      "Every Agent tool loop or natural triggering",
+      "Model/RSI/team benefit or GUI rendering",
+      "Whole Skills/MCP goal completion"
+    ],
+    "next_owner_andaction": "Fleet owns future materially changed native maintenance and actual services; this exact independent acceptance is closed, do not rebuild or replay. Advance separate selected-consumer/ETHOS/remaining Fleet requirements.",
+    "review_date": "2026-10-10",
+    "new_scratch_or_services_created": false,
+    "no_private_values_read_or_hashed": true,
+    "whole_goal_complete": false
   }
 }
