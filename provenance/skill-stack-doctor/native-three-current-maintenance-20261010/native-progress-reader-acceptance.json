@@ -1,0 +1,40 @@
+{
+  "native_reader": "original tools.file_tools._handle_read_file",
+  "pages": [
+    {
+      "range": [
+        1,
+        86
+      ],
+      "all_requested_lines_returned": true,
+      "native_truncated_marker": true,
+      "meaning": "selected page has following document lines, not line/body loss"
+    },
+    {
+      "range": [
+        87,
+        240
+      ],
+      "all_requested_lines_returned": true,
+      "native_truncated_marker": true,
+      "meaning": "selected page has following document lines, not line/body loss"
+    },
+    {
+      "range": [
+        241,
+        351
+      ],
+      "all_requested_lines_returned": true,
+      "native_truncated_marker": false,
+      "meaning": "final selected page"
+    }
+  ],
+  "all_original_full_bytes_reconstructed": true,
+  "source_bytes": 112601,
+  "source_sha256": "28557ea385052cf6251b5498ec9324ca57da42cdd4c0e7647e08af108cb3843e",
+  "line_count": 351,
+  "no_truncated_lines": true,
+  "first_caller_assertion_correction": "Native truncated=true marks intentional partial document pages. Exact requested ranges and final reconstruction prove complete content; no retry or vendor change.",
+  "no_model_or_live_user_session_acceptance": true,
+  "exact_owned_task_environment_and_empty_temp_retired": true
+}

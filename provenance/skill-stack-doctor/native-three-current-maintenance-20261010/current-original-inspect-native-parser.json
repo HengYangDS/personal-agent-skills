@@ -1,0 +1,52 @@
+{
+  "native_parser": "inspect_ai.log.read_eval_log",
+  "native_version": "0.3.278",
+  "status": "success",
+  "task": "local_market_contract",
+  "model": "mockllm/model",
+  "samples": 3,
+  "completed": 3,
+  "results": {
+    "total_samples": 3,
+    "completed_samples": 3,
+    "logged_samples": null,
+    "early_stopping": null,
+    "scores": [
+      {
+        "name": "match",
+        "scorer": "match",
+        "reducer": null,
+        "scored_samples": 3,
+        "unscored_samples": 0,
+        "params": {
+          "location": "exact"
+        },
+        "metrics": {
+          "accuracy": {
+            "name": "accuracy",
+            "group": null,
+            "value": 1.0,
+            "params": {},
+            "metadata": null
+          },
+          "stderr": {
+            "name": "stderr",
+            "group": null,
+            "value": 0.0,
+            "params": {},
+            "metadata": null
+          }
+        },
+        "metadata": null
+      }
+    ],
+    "headline": {
+      "scorer": "match",
+      "score": "match",
+      "metric": "accuracy",
+      "reducer": null
+    },
+    "metadata": null
+  },
+  "not_external_model_quality": true
+}

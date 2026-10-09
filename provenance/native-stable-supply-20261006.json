@@ -125357,5 +125357,245 @@
       "WholeGoal complete"
     ],
     "whole_goal_complete": false
+  },
+  "native_20261010_independent_ast_grep0500_Raycast273_Inspect03278_current_original_installation": {
+    "record_type": "independent current original-native installation acceptance; remaining recovery not inferred",
+    "at_utc": "2026-10-09T18:50:00Z",
+    "owner_delivery_chat": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "source_OWNER_HEAD": "990c58ea1eba51aca541da6223146ff246fd51bd",
+    "native_versions": {
+      "ast-grep": "0.50.0",
+      "Raycast": "2.7.3.0",
+      "inspect-ai": "0.3.278",
+      "nest-asyncio2": "1.7.4",
+      "Inspect_original_Python_line": "3.14.8; retained existing UV owner, no project/runtime constraint changed",
+      "protected_Python312": "3.12.15"
+    },
+    "original_83_complete_public_evidence_records_equal": true,
+    "complete_owner_readback": {
+      "path": "/Users/yheng/projects/personal-agent-skills/provenance/skill-stack-doctor/native-three-current-maintenance-20261010/complete-owner-evidence-readback.json",
+      "sha256": "6abbda27a2ea3e676070860192d008cb687ad7ad7e56d9ceb44f29cc06609b4c"
+    },
+    "complete_current_payload": {
+      "path": "/Users/yheng/projects/personal-agent-skills/provenance/skill-stack-doctor/native-three-current-maintenance-20261010/complete-current-payload-readback.json",
+      "sha256": "70bb983286cc7ad57c1d3b8edb614e9d0e130beb0c22ef765c42272e0396b711",
+      "ast_grep_objects": 25,
+      "Raycast_objects": 1673,
+      "Inspect_original_files": 919,
+      "all_bytes_modes_and_literal_links_equal": true,
+      "native_RECORD_and_SBOM_are_installer_owned": true
+    },
+    "original_official_cache_digests": [
+      {
+        "path": "/Users/yheng/Library/Caches/Homebrew/downloads/40ff9cd118e7416da046036fb241346c39c2474f579d866015b86db3fb879115--Raycast_2.7.3.0_758e1a8dbb_arm64.dmg",
+        "sha256": "edbdb431cf775b8f0d4ce9bfebc77e6305d02d33c525f05d11faca173b6286ec"
+      },
+      {
+        "path": "/Users/yheng/Library/Caches/Homebrew/downloads/c74874e204d90695f3448018b7a9027b3754ca69e379d8b1074875ee8f3f18cf--ast-grep--0.50.0.arm64_golden_gate.bottle.tar.gz",
+        "sha256": "e7f1f9f4b996b336f19bc727515923d7f0e82119f235b680fd266564d22b6f7e"
+      }
+    ],
+    "original_native_tasks": [
+      {
+        "argv": [
+          "/opt/homebrew/bin/ast-grep",
+          "run",
+          "--lang",
+          "python",
+          "--kind",
+          "function_definition",
+          "--json=compact",
+          "/Users/yheng/.hermes/hermes-agent/hermes_constants.py"
+        ],
+        "caller_deadline_seconds": 20,
+        "native_exit": 0,
+        "source": "/Users/yheng/.hermes/hermes-agent/hermes_constants.py",
+        "source_bytes": 63744,
+        "source_sha256": "5d43e6102c69748a2e64fc91623a49e1b0d76623416ce4ec37f23f216c3ce91f",
+        "matched_function_definitions": 95,
+        "all_offsets_reconstruct_full_text": true,
+        "original_delivery_all_text_and_ranges_equal": true,
+        "source_HEAD": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+        "not_runtime_behavior_or_model_quality": true
+      },
+      {
+        "entrypoint": "/Users/yheng/Library/Application Support/uv/tools/inspect-ai/bin/inspect",
+        "global_original_link_target": "/Users/yheng/Library/Application Support/uv/tools/inspect-ai/bin/inspect",
+        "argv": [
+          "eval",
+          "native_task.py@local_market_contract",
+          "--model",
+          "mockllm/model",
+          "--ctl-server",
+          "false",
+          "--max-retries",
+          "0",
+          "--max-connections",
+          "1",
+          "--max-samples",
+          "1",
+          "--log-dir",
+          "logs-corrected",
+          "--log-format",
+          "json",
+          "--display",
+          "none",
+          "--no-log-model-api"
+        ],
+        "cwd": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-three-current-maintenance-20261010",
+        "caller_deadline_seconds": 120,
+        "native_exit": 0,
+        "native_log_status": "success",
+        "completed_samples": 3,
+        "score": 1.0,
+        "score_scope": "deterministic mock infrastructure only, not quant correctness, external model, trigger, self-iteration or general quality",
+        "network_policy": "original sandbox-exec deny network-outbound, unchanged",
+        "environment": "env-i with only HOME PATH PYTHONDONTWRITEBYTECODE and existing verified public TIKTOKEN_CACHE_DIR",
+        "public_tokenizer_cache_sha256": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d",
+        "no_service_or_external_credential_use": true,
+        "first_native_exit0_error_log": "/Users/yheng/projects/personal-agent-skills/provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-inspect-failed-log.json",
+        "log_sha256": "826c8ed20f9b8a6dffdca55c41abb464db431f02180f7c77317e458d370bb142",
+        "process_terminal": true,
+        "actual_log_checked_not_exit_code_only": true
+      }
+    ],
+    "native_Raycast": {
+      "strict_deep_exit": 0,
+      "stapler_exit": 0,
+      "designated_identity": "Raycast Technologies Inc / SY64MV22J9",
+      "existing_process_observed_pid": 14626,
+      "no_root_launch_or_restart": true
+    },
+    "private_store_metadata_only": [
+      {
+        "path": "/Users/yheng/.config/raycast",
+        "inode": 3114285,
+        "mode": 493,
+        "size": 256,
+        "mtime_ns": 1791569412430736877,
+        "uid": 501,
+        "gid": 20,
+        "private_body_or_secret_hash_read": false
+      },
+      {
+        "path": "/Users/yheng/Library/Preferences/com.raycast.macos.plist",
+        "inode": 2938034282,
+        "mode": 384,
+        "size": 68742,
+        "mtime_ns": 1790268488926875084,
+        "uid": 501,
+        "gid": 20,
+        "private_body_or_secret_hash_read": false
+      },
+      {
+        "path": "/Users/yheng/Library/Application Support/com.raycast.macos",
+        "inode": 3114226,
+        "mode": 493,
+        "size": 1536,
+        "mtime_ns": 1791569412306993598,
+        "uid": 501,
+        "gid": 20,
+        "private_body_or_secret_hash_read": false
+      }
+    ],
+    "original_diagnostic_corrections": [
+      "Raycast original size field was initially compared to bytes: caller mismatch, not source damage",
+      "Inspect first exit0 masked native error because env-i omitted original tokenizer cache; complete failure preserved; one supported existing-cache invocation with same outbound denial gives original status success3/3"
+    ],
+    "task_acceptance": "original installed no-external-model infrastructure task only; not model quality, quant correctness, self-iteration or reliable natural triggering",
+    "risk_scope": "original exact lock/OSV scans:0findings; not exhaustive shipped/reachable-risk proof",
+    "exact_cleanup": {
+      "plan_sha256": "e9cbe35bf3197072c611da7bf6406dba94c601c425223545bd401bf8b78b2d63",
+      "removed_exact_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-three-current-maintenance-20261010",
+      "removed_regular_files": 3,
+      "removed_regular_bytes": 383369,
+      "removed_directories": 3,
+      "exact_root_absent": true,
+      "original_work_parent_inode": 3212766736,
+      "original_work_parent_empty": true,
+      "complete_failed_and_corrected_logs_preserved": true,
+      "public_cache_and_foreign_recovery_untouched": true
+    },
+    "recovery_required_unproved": {
+      "owner": "Hermes/Fleet original installation owner",
+      "chat": "019f73f9-9810-7360-ae11-9a4068acf718",
+      "review_date": "2026-10-10",
+      "next_action": "deliver native isolated previous-version reconstruction plus exact preserved official recovery material; preserve real retained-state rollback as a separate unproved scope"
+    },
+    "preserved_choices": {
+      "Skill_rows": 154,
+      "Agent_rows": 56,
+      "no_source_deployment_configuration_or_credential_change": true
+    },
+    "required_unproved": [
+      "live retained-state previous-version rollback and recovery",
+      "Raycast actual useful user task",
+      "other eight-group consumer, MCP consent/lifecycle, native-rule behavior and ETHOS/MEMORY completion"
+    ],
+    "whole_goal_complete": false,
+    "native_current_progress_complete_read": {
+      "native_reader": "original tools.file_tools._handle_read_file",
+      "pages": [
+        {
+          "range": [
+            1,
+            86
+          ],
+          "all_requested_lines_returned": true,
+          "native_truncated_marker": true,
+          "meaning": "selected page has following document lines, not line/body loss"
+        },
+        {
+          "range": [
+            87,
+            240
+          ],
+          "all_requested_lines_returned": true,
+          "native_truncated_marker": true,
+          "meaning": "selected page has following document lines, not line/body loss"
+        },
+        {
+          "range": [
+            241,
+            351
+          ],
+          "all_requested_lines_returned": true,
+          "native_truncated_marker": false,
+          "meaning": "final selected page"
+        }
+      ],
+      "all_original_full_bytes_reconstructed": true,
+      "source_bytes": 112601,
+      "source_sha256": "28557ea385052cf6251b5498ec9324ca57da42cdd4c0e7647e08af108cb3843e",
+      "line_count": 351,
+      "no_truncated_lines": true,
+      "first_caller_assertion_correction": "Native truncated=true marks intentional partial document pages. Exact requested ranges and final reconstruction prove complete content; no retry or vendor change.",
+      "no_model_or_live_user_session_acceptance": true,
+      "exact_owned_task_environment_and_empty_temp_retired": true
+    },
+    "original_format_and_semantic_preservation": {
+      "original_formatter": "Prettier3.9.9",
+      "native_fix": "deno task fmt",
+      "native_check": "deno task check",
+      "test": "deno task test",
+      "tests_passed": 19,
+      "tests_failed": 0,
+      "second_pass_unchanged": true,
+      "all_original_progress_prose_links_and_eight_outcome_headings_unchanged": true,
+      "new_one_paragraph_bytes": 1559,
+      "progress_max_line_characters": 1974,
+      "progress_sha256": "28557ea385052cf6251b5498ec9324ca57da42cdd4c0e7647e08af108cb3843e",
+      "captured_originals_and_publisher_Skills_not_format_inputs": true
+    },
+    "redundant_public_carrier_cleanup": {
+      "retired_regular_files": 3,
+      "retired_bytes": 383369,
+      "all_remaining_canonical_bodies_and_modes_match": true,
+      "exact_carrier_parent_absent": true,
+      "failed_native_task_and_corrected_native_task_intact": true,
+      "original_evidence_parent_preserved": true
+    },
+    "complete_original_choices_still_equal": true,
+    "complete_public_evidence_directory": "/Users/yheng/projects/personal-agent-skills/provenance/skill-stack-doctor/native-three-current-maintenance-20261010"
   }
 }

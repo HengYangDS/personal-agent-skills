@@ -1,0 +1,10 @@
+{
+  "native_exit": 0,
+  "native_task_status": "error",
+  "not_passed": true,
+  "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'openaipublic.blob.core.windows.net\\', port=443): Max retries exceeded with url: /encodings/o200k_base.tiktoken (Caused by NameResolutionError(\"HTTPSConnection(host=\\'openaipublic.blob.core.windows.net\\', port=443): Failed to resolve \\'openaipublic.blob.core.windows.net\\' ([Errno 8] nodename nor servname provided, or not known)\"))'))",
+  "source": "original env-i removed original macOS TMPDIR, selecting a different cache directory; original tokenizer load uses tempfile default when cache env absent",
+  "next": "one focused invocation with existing public verified TIKTOKEN_CACHE_DIR; unchanged outbound denial, native mock task and original installation",
+  "failed_log_sha256": "25e319a5f9f950f2a6e4cf6f7b6c30dd07500edfcb845ed44e07ccb132e93377",
+  "immutable_original_failure": "/Users/yheng/projects/personal-agent-skills/provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-inspect-failed-log.json"
+}
