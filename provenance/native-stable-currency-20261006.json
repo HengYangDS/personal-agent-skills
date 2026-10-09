@@ -432632,5 +432632,111 @@
       "no_new_service_model_session_controller_orcredential_access": true,
       "whole_goal_complete": false
     }
+  },
+  "native_20261009_current_context_mode_large_supply_receipt_useful_task": {
+    "at_utc": "2026-10-09T11:01:17.298271+00:00",
+    "record_type": "actual-current-Codex-context-mode-complete-large-input-useful-derivation-and-independent-equality",
+    "owner": "provenance/agents-installed-2026-09-30.md",
+    "source_HEAD_before_batch": "ea5a2c65e255ca6aba7e5af203446f56a71e23b1",
+    "exact_original_tool": "mcp__context_mode__ctx_execute_file",
+    "actual_consumer_scope": "The original current Codex App MCP connection consumed the complete named public supply receipt and projected two selected observations. This is not a new fixture connection or model task.",
+    "original_supply": {
+      "package": "mksglu/context-mode",
+      "version": "1.0.169",
+      "bundle_bytes": 674738,
+      "bundle_sha256": "c5c36b73505e567034f5dfec0388f3490e8d9bf24d9db79378ebf8c2cc7a45e7"
+    },
+    "original_call": {
+      "at_utc": "2026-10-09T10:49:53.059Z",
+      "call_id": "call_F6vYsuZSZEszHpikvgRqAWoY",
+      "complete_composed_tool_input": "text(await tools.mcp__context_mode__ctx_execute_file({path:\"/Users/yheng/projects/personal-agent-skills/provenance/native-stable-supply-20261006.json\",language:\"python\",code:\"import json, hashlib\\nx=json.loads(FILE_CONTENT)\\nkeys=['native_20261009_1042_independent_original_Ollama_0402_current_body_and_consumer','native_20261009_existing_owner_Hermes_0216_source_version_observation']\\nr={'input_bytes':len(FILE_CONTENT.encode()),'input_sha256':hashlib.sha256(FILE_CONTENT.encode()).hexdigest(),'requested_keys':keys,'observations':{}}\\nfor k in keys:\\n a=x[k]\\n r['observations'][k]={n:a[n] for n in ['at_utc','record_type','official_stable','complete_public_objects','complete_paths_bytes_modes_links_equal','mode_differences','native_signature','native_CLI','native_same_service_API','current_HEAD','official_tag_commit','tracked_diff_paths','accepted','not_accepted','next_action','review_date'] if n in a}\\nprint(json.dumps(r,ensure_ascii=False,indent=2))\",timeout:15000}));\n"
+    },
+    "original_response": {
+      "at_utc": "2026-10-09T10:49:53.520Z",
+      "call_id": "call_F6vYsuZSZEszHpikvgRqAWoY",
+      "complete_MCP_response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "path=/Users/yheng/projects/personal-agent-skills/provenance/native-stable-supply-20261006.json\n```python\nimport json, hashlib\nx=json.loads(FILE_CONTENT)\nkeys=['native_20261009_1042_independent_original_Ollama_0402_current_body_and_consumer','native_20261009_existing_owner_Hermes_0216_source_version_observation']\nr={'input_bytes':len(FILE_CONTENT.encode()),'input_sha256':hashlib.sha256(FILE_CONTENT.encode()).hexdigest(),'requested_keys':keys,'observations':{}}\nfor k in keys:\n a=x[k]\n r['observations'][k]={n:a[n] for n in ['at_utc','record_type','official_stable','complete_public_objects','complete_paths_bytes_modes_links_equal','mode_differences','native_signature','native_CLI','native_same_service_API','current_HEAD','official_tag_commit','tracked_diff_paths','accepted','not_accepted','next_action','review_date'] if n in a}\nprint(json.dumps(r,ensure_ascii=False,indent=2))\n```\n\n{\n  \"input_bytes\": 38131706,\n  \"input_sha256\": \"491a651bafd63925b257823db137196e07cb232a081e4aec356d63685ef55e35\",\n  \"requested_keys\": [\n    \"native_20261009_1042_independent_original_Ollama_0402_current_body_and_consumer\",\n    \"native_20261009_existing_owner_Hermes_0216_source_version_observation\"\n  ],\n  \"observations\": {\n    \"native_20261009_1042_independent_original_Ollama_0402_current_body_and_consumer\": {\n      \"at_utc\": \"2026-10-09T10:43:44.453677+00:00\",\n      \"record_type\": \"independent-current-original-Ollama-0.40.2-full-App-native-consumer-check\",\n      \"official_stable\": \"0.40.2\",\n      \"complete_public_objects\": 94,\n      \"complete_paths_bytes_modes_links_equal\": true,\n      \"mode_differences\": [],\n      \"native_signature\": {\n        \"exit\": 0,\n        \"stderr\": \"/Applications/Ollama.app: valid on disk\\n/Applications/Ollama.app: satisfies its Designated Requirement\\n\"\n      },\n      \"native_CLI\": {\n        \"exit\": 0,\n        \"stdout\": \"ollama version is 0.40.2\\n\"\n      },\n      \"native_same_service_API\": {\n        \"exit\": 0,\n        \"body\": {\n          \"version\": \"0.40.2\"\n        }\n      }\n    },\n    \"native_20261009_existing_owner_Hermes_0216_source_version_observation\": {\n      \"at_utc\": \"2026-10-09T10:45:02.891440+00:00\",\n      \"record_type\": \"current-native-Hermes-existing-owner-official-source-version-observation\",\n      \"current_HEAD\": \"818c13be1dc4fd28987e1e881a9408224afd4535\",\n      \"official_tag_commit\": \"818c13be1dc4fd28987e1e881a9408224afd4535\",\n      \"tracked_diff_paths\": [],\n      \"accepted\": \"Current installed tracked source/tag and native version only\",\n      \"not_accepted\": [\n        \"Running backend source-loaded identity\",\n        \"Selected Responses route persistence/resume\",\n        \"Data/history/draft restoration\",\n        \"Same-connection selected Skills/RepoWise/MCP lifecycle\",\n        \"Complete native installation/rollback/cleanup\"\n      ],\n      \"next_action\": \"Existing sole Hermes writer completes changed consumer, policy, routing, session-preservation and cleanup acceptance; root verifies their delivered evidence.\",\n      \"review_date\": \"2026-10-09\"\n    }\n  }\n}\n"
+          }
+        ]
+      }
+    },
+    "direct_complete_native_parse": {
+      "input_bytes": 38131706,
+      "input_sha256": "491a651bafd63925b257823db137196e07cb232a081e4aec356d63685ef55e35",
+      "requested_keys": [
+        "native_20261009_1042_independent_original_Ollama_0402_current_body_and_consumer",
+        "native_20261009_existing_owner_Hermes_0216_source_version_observation"
+      ],
+      "observations": {
+        "native_20261009_1042_independent_original_Ollama_0402_current_body_and_consumer": {
+          "at_utc": "2026-10-09T10:43:44.453677+00:00",
+          "record_type": "independent-current-original-Ollama-0.40.2-full-App-native-consumer-check",
+          "official_stable": "0.40.2",
+          "complete_public_objects": 94,
+          "complete_paths_bytes_modes_links_equal": true,
+          "mode_differences": [],
+          "native_signature": {
+            "exit": 0,
+            "stderr": "/Applications/Ollama.app: valid on disk\n/Applications/Ollama.app: satisfies its Designated Requirement\n"
+          },
+          "native_CLI": {
+            "exit": 0,
+            "stdout": "ollama version is 0.40.2\n"
+          },
+          "native_same_service_API": {
+            "exit": 0,
+            "body": {
+              "version": "0.40.2"
+            }
+          }
+        },
+        "native_20261009_existing_owner_Hermes_0216_source_version_observation": {
+          "at_utc": "2026-10-09T10:45:02.891440+00:00",
+          "record_type": "current-native-Hermes-existing-owner-official-source-version-observation",
+          "current_HEAD": "818c13be1dc4fd28987e1e881a9408224afd4535",
+          "official_tag_commit": "818c13be1dc4fd28987e1e881a9408224afd4535",
+          "tracked_diff_paths": [],
+          "accepted": "Current installed tracked source/tag and native version only",
+          "not_accepted": [
+            "Running backend source-loaded identity",
+            "Selected Responses route persistence/resume",
+            "Data/history/draft restoration",
+            "Same-connection selected Skills/RepoWise/MCP lifecycle",
+            "Complete native installation/rollback/cleanup"
+          ],
+          "next_action": "Existing sole Hermes writer completes changed consumer, policy, routing, session-preservation and cleanup acceptance; root verifies their delivered evidence.",
+          "review_date": "2026-10-09"
+        }
+      }
+    },
+    "acceptance": {
+      "complete_selected_input_bytes_and_hash_match": true,
+      "every_projected_value_and_qualification_matches_independent_native_parse": true,
+      "complete_public_MCP_response_retained_without_display_truncation": true,
+      "unchanged_success_not_replayed": true,
+      "no_model_request_or_credential_access": true,
+      "no_user_config_session_or_shared_server_restart": true,
+      "no_publisher_modification_or_new_controller": true,
+      "prior_failed_large_reader_evidence_preserved": true
+    },
+    "limits": [
+      "This proves actual useful complete-file derivation at the named current HOME-task consumer boundary, not all-project routing or general file-size reliability.",
+      "No automatic natural selection, model savings, user warm-session withdrawal or complete fleet-MCP acceptance follows.",
+      "The Ollama/Hermes values were exact receipt observations; this derivation is not a fresh runtime/source verification and keeps their original explicit unaccepted scopes.",
+      "The earlier native reader timeout remains required historical failed evidence; current success does not erase it."
+    ],
+    "housekeeping": {
+      "new_fixture_stage_or_process": false,
+      "secret_store_read_or_hashed": false,
+      "foreign_state_changed": false,
+      "exact_public_source_receipt_unchanged": true,
+      "current_source_package_choices_unchanged": true
+    },
+    "next_action": "Continue actual unfinished selected-consumer tasks and owner-native warm-session/MCP/ETHOS transitions; do not rerun this unchanged derivation.",
+    "review_date": "2026-10-10",
+    "whole_goal_complete": false
   }
 }
