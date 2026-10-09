@@ -86,6 +86,15 @@ Current original native resolver output and complete controlled-source checks id
 
 All eight required outcome groups remain in the existing goal. Each outcome retains its acceptance boundary and original owner with the executable next step; an unsupported route stops only its dependent scope. A date is not a scheduler or deletion authority. Review changed owner evidence at the next safe active boundary on 9 October 2026.
 
+Converge by dependencies and observable effects, not repeated inventories. The eight acceptance boundaries below remain the only outcome list.
+
+1. Freeze accepted unchanged batches. Refresh only affected identities and inputs after a material source, runtime, interface or owner-delivery change.
+2. Finish active root-cause repairs at their existing owners, then qualify the changed installed-consumer journey. ETHOS publication-role repair precedes its actual installed journey; MEMORY original restoration remains with its current owner.
+3. Complete the authorized Agent Reach single-file action only through its original confirmation dialog when that supported interface is operable. Preserve its live package until then.
+4. Keep protected warm-session effects separate. Resume the same native session after its user draft naturally clears or a supported direct interface becomes available; a new connection, restart or cache reset is not equivalent acceptance.
+5. Bound each operation with a caller-owned execution deadline and exact terminal cleanup. An unchanged unavailable route holds only its dependent effects; repair a changed failure at its smallest demonstrated cause.
+6. Close acceptance, recovery, necessary signed publication/full remote readback and exact housekeeping before another changed batch. Every remaining hold retains its original owner, next native action and review condition; unresolved required outcomes stay open.
+
 ### Complete useful Skill sources
 
 #### Current acceptance boundary
