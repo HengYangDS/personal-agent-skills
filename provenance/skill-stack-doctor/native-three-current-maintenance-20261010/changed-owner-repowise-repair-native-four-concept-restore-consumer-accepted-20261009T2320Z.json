@@ -1,0 +1,66 @@
+{
+  "observed_at_utc": "2026-10-09T23:18:41.902677+00:00",
+  "scope": "Original CLI status on exact stored repository identity with supported scratch DB override, and public FullTextSearch.search on restored store",
+  "DB_target": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-four-concept-restore-scratch-20261009T2314Z/.repowise/wiki.db",
+  "exact_repository_identity": "/Users/yheng/.hermes/hermes-agent",
+  "native_cli_command": [
+    "/Users/yheng/.local/bin/repowise",
+    "status",
+    "/Users/yheng/.hermes/hermes-agent",
+    "--no-workspace",
+    "--format",
+    "json"
+  ],
+  "native_config_override_name": "REPOWISE_DB_URL",
+  "page_total": 15886,
+  "native_restored_search": [
+    {
+      "page_id": "symbol_spotlight:apps/desktop/src/store/desktop-metrics.ts::$desktopMetricsGate",
+      "title": "Symbol: apps/desktop/src/store/desktop-metrics.ts::$desktopMetricsGate",
+      "search_type": "fulltext"
+    },
+    {
+      "page_id": "symbol_spotlight:apps/desktop/src/lib/desktop-fs.ts::desktopFsProfile",
+      "title": "Symbol: apps/desktop/src/lib/desktop-fs.ts::desktopFsProfile",
+      "search_type": "fulltext"
+    },
+    {
+      "page_id": "symbol_spotlight:apps/desktop/src/store/desktop-metrics.ts::DesktopFrictionDetail",
+      "title": "Symbol: apps/desktop/src/store/desktop-metrics.ts::DesktopFrictionDetail",
+      "search_type": "fulltext"
+    },
+    {
+      "page_id": "symbol_spotlight:apps/desktop/src/store/desktop-metrics.ts::DesktopMode",
+      "title": "Symbol: apps/desktop/src/store/desktop-metrics.ts::DesktopMode",
+      "search_type": "fulltext"
+    },
+    {
+      "page_id": "symbol_spotlight:apps/desktop/src/store/desktop-metrics.ts::DesktopOnboardingEvent",
+      "title": "Symbol: apps/desktop/src/store/desktop-metrics.ts::DesktopOnboardingEvent",
+      "search_type": "fulltext"
+    }
+  ],
+  "restored_page_versions": [
+    [
+      "onboarding:onboarding/getting_started",
+      1
+    ],
+    [
+      "onboarding:onboarding/how_it_works",
+      1
+    ],
+    [
+      "onboarding:onboarding/key_concepts",
+      1
+    ],
+    [
+      "repo_overview:hermes-agent",
+      2
+    ]
+  ],
+  "native_consumer_restore_accepted": true,
+  "live_database_untouched": true,
+  "prior_failed_scratch_path_query_preserved": true,
+  "fidelity_and_cleanup_pending": true,
+  "whole_goal_complete": false
+}

@@ -1,0 +1,240 @@
+{
+  "observed_at_utc": "2026-10-09T23:19:48.261836+00:00",
+  "scope": "All restored SQLite tables and all restored vector file bytes/modes after actual native consumer read",
+  "target": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-four-concept-restore-scratch-20261009T2314Z",
+  "SQLite_tables": {
+    "action_states": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "answer_cache": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "chat_messages": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "conversations": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "coverage_files": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "coverage_ingests": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "dead_code_findings": {
+      "rows": 713,
+      "all_rows_equal": true
+    },
+    "decision_acceptances": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "decision_aliases": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "decision_candidate_meta": {
+      "rows": 2,
+      "all_rows_equal": true
+    },
+    "decision_edges": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "decision_evidence": {
+      "rows": 2,
+      "all_rows_equal": true
+    },
+    "decision_node_links": {
+      "rows": 50,
+      "all_rows_equal": true
+    },
+    "decision_records": {
+      "rows": 2,
+      "all_rows_equal": true
+    },
+    "doc_drift_findings": {
+      "rows": 75,
+      "all_rows_equal": true
+    },
+    "doc_drift_references": {
+      "rows": 5645,
+      "all_rows_equal": true
+    },
+    "external_systems": {
+      "rows": 392,
+      "all_rows_equal": true
+    },
+    "fix_events": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "generation_jobs": {
+      "rows": 3,
+      "all_rows_equal": true
+    },
+    "git_commit_files": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "git_commit_health_deltas": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "git_commit_health_findings": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "git_commits": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "git_function_blame": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "git_metadata": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "graph_edges": {
+      "rows": 608763,
+      "all_rows_equal": true
+    },
+    "graph_metrics": {
+      "rows": 17054,
+      "all_rows_equal": true
+    },
+    "graph_node_membership": {
+      "rows": 142484,
+      "all_rows_equal": true
+    },
+    "graph_nodes": {
+      "rows": 211156,
+      "all_rows_equal": true
+    },
+    "health_file_metrics": {
+      "rows": 13137,
+      "all_rows_equal": true
+    },
+    "health_findings": {
+      "rows": 35631,
+      "all_rows_equal": true
+    },
+    "health_snapshots": {
+      "rows": 8,
+      "all_rows_equal": true
+    },
+    "kg_node_meta": {
+      "rows": 13229,
+      "all_rows_equal": true
+    },
+    "kg_project_meta": {
+      "rows": 1,
+      "all_rows_equal": true
+    },
+    "knowledge_graph_layers": {
+      "rows": 11,
+      "all_rows_equal": true
+    },
+    "knowledge_graph_tour_steps": {
+      "rows": 12,
+      "all_rows_equal": true
+    },
+    "llm_costs": {
+      "rows": 1,
+      "all_rows_equal": true
+    },
+    "page_fts": {
+      "rows": 15884,
+      "all_rows_equal": true
+    },
+    "page_fts_config": {
+      "rows": 1,
+      "all_rows_equal": true
+    },
+    "page_fts_content": {
+      "rows": 15884,
+      "all_rows_equal": true
+    },
+    "page_fts_data": {
+      "rows": 5486,
+      "all_rows_equal": true
+    },
+    "page_fts_docsize": {
+      "rows": 15884,
+      "all_rows_equal": true
+    },
+    "page_fts_idx": {
+      "rows": 3725,
+      "all_rows_equal": true
+    },
+    "performance_opportunities": {
+      "rows": 2446,
+      "all_rows_equal": true
+    },
+    "performance_summaries": {
+      "rows": 1,
+      "all_rows_equal": true
+    },
+    "pipeline_jobs": {
+      "rows": 16,
+      "all_rows_equal": true
+    },
+    "refactoring_opportunities": {
+      "rows": 2668,
+      "all_rows_equal": true
+    },
+    "refactoring_suggestions": {
+      "rows": 7189,
+      "all_rows_equal": true
+    },
+    "refactoring_summaries": {
+      "rows": 1,
+      "all_rows_equal": true
+    },
+    "repositories": {
+      "rows": 1,
+      "all_rows_equal": true
+    },
+    "security_findings": {
+      "rows": 991,
+      "all_rows_equal": true
+    },
+    "test_coverage": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "webhook_events": {
+      "rows": 0,
+      "all_rows_equal": true
+    },
+    "wiki_page_versions": {
+      "rows": 9058,
+      "all_rows_equal": true
+    },
+    "wiki_pages": {
+      "rows": 15886,
+      "all_rows_equal": true
+    },
+    "wiki_symbols": {
+      "rows": 178120,
+      "all_rows_equal": true
+    }
+  },
+  "vector_files": 1220,
+  "vector_files_bytes_modes_equal": true,
+  "tar_metadata_companions": 1226,
+  "native_consumer_receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-four-concept-restore-consumer-accepted-20261009T2320Z.json",
+  "restore_accepted": true,
+  "scratch_proved_disposable": true,
+  "cleanup_pending": true,
+  "live_store_untouched": true,
+  "whole_goal_complete": false
+}
