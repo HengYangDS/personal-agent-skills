@@ -121650,6 +121650,248 @@
       "exit": 0,
       "effect": "dry-run only, no live rollback or source mutation",
       "actual_full_rollback_not_claimed": true
+    },
+    "native_stable_owner_aggregate_closeout": {
+      "at_utc": "2026-10-09T12:23:52.159633+00:00",
+      "operation_plan": {
+        "owner": "/Users/yheng/projects/personal-agent-skills",
+        "base_HEAD": "dd352162f7724d01244edc3557825d15a048506b",
+        "files": [
+          "/Users/yheng/projects/personal-agent-skills/provenance/native-stable-supply-20261006.json",
+          "/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.md"
+        ],
+        "effect": "Absorb current sole-writer stable-channel and production aggregate evidence; correct superseded current draft and backup pointers only.",
+        "dry_run_completed": true,
+        "new_files": 0,
+        "preserved": "All previous 32 top-level receipt values and every previous selected subtree value; all Skill payloads, 154 source-choice rows, 56 Agent rows, exact links/modes, all foreign/native runtime/session/credential state.",
+        "recovery": "Exact Git preimages at base HEAD; no runtime rollback or configuration mutation.",
+        "cleanup": "No new stage, worktree, controller or temporary repository; original native/context-mode command handles are terminal. Existing native indexed outputs remain tool-owned."
+      },
+      "owner_chat": "019f73f9-9810-7360-ae11-9a4068acf718",
+      "source_aggregate": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/deployed-stable-narrow-repair-closeout-20261009.json",
+        "bytes": 16159,
+        "sha256": "b7f2f92aaf3ad90903346c13aa1a1399bcd4960352e5134bf55b3b803c5735d1",
+        "complete_public_original_utf8": "{\n  \"at_utc\": \"2026-10-09T12:08:32.839375+00:00\",\n  \"scope\": \"Hermes latest-official-stable upgrade, one necessary provider-identity repair, actual Desktop route/resume, data preservation and exact temporary cleanup\",\n  \"whole_workstation_goal_complete\": false,\n  \"batch_verdict\": \"accepted_with_explicit_remaining_contract_limits\",\n  \"authority\": {\n    \"runtime_source\": \"/Users/yheng/.hermes/hermes-agent\",\n    \"runtime_install_id\": \"8c84f5f1cf781a76\",\n    \"official_stable\": \"v0.21.6\",\n    \"official_base\": \"818c13be1dc4fd28987e1e881a9408224afd4535\",\n    \"deployed_head\": \"5ccb59b09523b60a4357435e65934949ce1c9a53\",\n    \"deployed_tree\": \"a7e740a2ede0998a19d9867ef6af57bb3d034fad\",\n    \"tracked_worktree_clean\": true,\n    \"repair_commits_above_official_stable\": 1,\n    \"changed_files\": [\n      {\n        \"path\": \"agent/voice_turn_route.py\",\n        \"sha256\": \"72f742f711fcd9c64adc84bc2f82392bb8fc500804a641fdbf9c8f64bc8190aa\",\n        \"mode\": \"0o644\",\n        \"installed_matches_commit\": true\n      },\n      {\n        \"path\": \"hermes_cli/runtime_provider_custom.py\",\n        \"sha256\": \"e2a73efdd37ab402b5a4c3a2713dc09efa741020dc0d5eed4acf06ac9c5f8b98\",\n        \"mode\": \"0o644\",\n        \"installed_matches_commit\": true\n      },\n      {\n        \"path\": \"tests/hermes_cli/test_canonical_custom_identity.py\",\n        \"sha256\": \"4c1a4616f12ced5c9775ec6e55bb9cc146725dc8470e57887c85c2a6b4d849cf\",\n        \"mode\": \"0o644\",\n        \"installed_matches_commit\": true\n      },\n      {\n        \"path\": \"tests/tui_gateway/test_custom_provider_session_persistence.py\",\n        \"sha256\": \"64b96ed7cf47bc59d62f0a734428d8a4eaae110b447958605c848531259040b3\",\n        \"mode\": \"0o644\",\n        \"installed_matches_commit\": true\n      },\n      {\n        \"path\": \"tests/tui_gateway/test_local_model_session_identity.py\",\n        \"sha256\": \"a9e7d0175213a79110f5b2bdc3b0e011fc410e2790018a12846ed0a4c82bec1d\",\n        \"mode\": \"0o644\",\n        \"installed_matches_commit\": true\n      },\n      {\n        \"path\": \"tui_gateway/server.py\",\n        \"sha256\": \"935fed31d721d0b21cb93854fead9c1d9f9519e518474c0179c715294ed1e8d6\",\n        \"mode\": \"0o644\",\n        \"installed_matches_commit\": true\n      },\n      {\n        \"path\": \"website/docs/developer-guide/provider-runtime.md\",\n        \"sha256\": \"3a6c004312e1dbd594cd033b0bd792a721ef4c47c02e537e818068e186572369\",\n        \"mode\": \"0o644\",\n        \"installed_matches_commit\": true\n      }\n    ],\n    \"repair_dependencies_changed\": false,\n    \"local_wrappers_or_controllers_added\": false,\n    \"history_or_credential_rewrites\": false\n  },\n  \"current_native_consumer\": {\n    \"cli_readback\": \"Hermes Agent v0.21.6+1.g5ccb59b (2026.9.24) \\u00b7 stable \\u00b7 local 5ccb59b09523\\nInstall directory: /Users/yheng/.hermes/hermes-agent\\nInstall method: git\\nPython: 3.14.7\\nOpenAI SDK: 2.24.0\",\n    \"backend_status\": {\n      \"version\": \"0.21.6\",\n      \"active_agents\": 0,\n      \"active_sessions\": 0,\n      \"gateway_busy\": false,\n      \"hermes_home\": \"/Users/yheng/.hermes\",\n      \"config_path\": \"/Users/yheng/.hermes/config.yaml\"\n    },\n    \"app\": \"/Applications/Hermes.app\",\n    \"bundle_id\": \"com.nousresearch.hermes\",\n    \"bundle_version\": \"0.17.6\",\n    \"brew_cask\": \"hermes-desktop\",\n    \"brew_bootstrap_version\": \"0.21.2,088d292d364f\",\n    \"app_pid\": 88504,\n    \"backend_pid\": 88671,\n    \"backend_child_pid\": 89159,\n    \"backend_url\": \"http://127.0.0.1:50029\",\n    \"active_native_environment\": \"/Users/yheng/.hermes/installs/8c84f5f1cf781a76/environments/3b2fb470b8a14600905b17e276550a72/venv\",\n    \"app_signature\": {\n      \"verification\": \"codesign --verify --deep --strict exits 0\",\n      \"type\": \"adhoc\",\n      \"team_identifier\": \"not set\",\n      \"publisher_notarization_claim\": false\n    },\n    \"release_asset_limit\": \"Official v0.21.6 latest non-draft non-prerelease release verified; assets empty, no replacement Desktop artifact\",\n    \"native_version_display_limit\": \"CLI +2 carried / Desktop +3 labels are history-derived; exact git ancestry proves one repair commit\",\n    \"host_or_ChatGPT_restarted\": false\n  },\n  \"actual_desktop_route_and_resume\": {\n    \"session\": \"20261005_205424_06d966\",\n    \"model\": \"gpt-6.1-sol\",\n    \"provider\": \"aigw-dmxapi-openai-responses\",\n    \"api_mode\": \"codex_responses\",\n    \"endpoint\": \"http://127.0.0.1:8792/dmxapi/v1\",\n    \"authorized_no_tools_prompt_answer\": \"HERMES_V0216_ROUTE_OK\",\n    \"actual_response_observed_in_prior_portion_of_same_batch\": true,\n    \"native_session_switch_away_and_resume_observed_this_continuation\": true,\n    \"reply_and_selected_provider_visible_after_resume\": true,\n    \"draft_observation\": \"Native AX at approximately 11:52 UTC showed a shipped empty-composer placeholder with no send or stop button; no draft body retained or transmitted\",\n    \"session_left_selected_before_host_lock\": true,\n    \"latest_UI_readback\": \"Later CUA read failed because host automatically locked; no retry or unlock/policy change\",\n    \"current_GUI_unlocked\": false,\n    \"same_connection_skills_or_mcp_accepted\": false\n  },\n  \"preservation_observation_20261009_115453Z\": {\n    \"pre_repair_sessions\": 65,\n    \"current_sessions\": 65,\n    \"missing_original_session_ids\": 0,\n    \"pre_repair_message_rows\": 3334,\n    \"current_message_rows\": 3336,\n    \"missing_original_message_rows\": 0,\n    \"changed_original_message_rows\": 0,\n    \"all_original_message_columns_checked\": true,\n    \"new_rows\": \"Two authorized no-tools qualification messages only\",\n    \"original_untracked_files\": 439,\n    \"original_untracked_hash_or_mode_mismatches\": 0,\n    \"env_auth_cron_bytes_and_modes_preserved\": true,\n    \"secret_values_or_secret_hashes_in_receipt\": false,\n    \"parsed_model_providers_custom_providers_skills_mcp_sections_equal\": true,\n    \"config_non_update_native_changes\": [\n      \"plugins\",\n      \"_left_core_installed\"\n    ],\n    \"native_plugin_migration_observed\": \"Home Assistant migration, not a repair-source override\",\n    \"config_stable_channel_delta\": {\n      \"update\": {\n        \"installs\": {\n          \"8c84f5f1cf781a76\": {\n            \"path\": \"/Users/yheng/.hermes/hermes-agent\",\n            \"channel\": \"stable\"\n          }\n        }\n      }\n    },\n    \"state_and_snapshot_native_quick_check\": \"ok\"\n  },\n  \"update_policy\": {\n    \"native_owner\": \"hermes update --set-channel stable\",\n    \"resolved_prior_channel\": \"main\",\n    \"resolved_current_channel\": \"stable\",\n    \"only_current_install_record_changed\": true,\n    \"native_metadata_command_exit\": 0,\n    \"original_comments_and_mode_uid_gid_preserved\": true,\n    \"source_dependency_or_service_side_effects\": false\n  },\n  \"native_source_materialization_limit\": {\n    \"observed_index_entry\": \"S contributors/emails/agent@agents-Mac-mini.local\",\n    \"physical_file_present\": false,\n    \"sparse_checkout_enabled\": false,\n    \"file_role\": \"Publisher author-to-GitHub mapping used by scripts/releases/authors.py; not an agent-runtime file\",\n    \"skip_worktree_origin_or_intent_independently_proven\": false,\n    \"index_flags_or_missing_file_mutated\": false,\n    \"full_physical_tracked_file_presence_claim\": false,\n    \"independent_owner_report\": \"Skills owner 019f746f reports 17,911 physical public files accepted, including 34 original .gitattributes CRLF projections; this is attributed owner evidence, not duplicated qualification\"\n  },\n  \"upstream_delivery\": {\n    \"pr\": \"https://github.com/NousResearch/hermes-agent/pull/135580\",\n    \"state_last_live_read\": \"OPEN\",\n    \"draft\": false,\n    \"head\": \"71e449e63f9a7c9875c8dddf8c8feb9cd0dfd57a\",\n    \"base\": \"73162b00eefde3794bed0afb53d84a19c0eed230\",\n    \"changed_files\": 7,\n    \"additions\": 190,\n    \"deletions\": 29,\n    \"source_push_transport\": \"SSH in previous portion of same batch\",\n    \"current_credentials_or_remotes_changed\": false,\n    \"merge_claim\": false,\n    \"temporary_exception_owner\": \"019f73f9-9810-7360-ae11-9a4068acf718\",\n    \"removal_condition\": \"First official stable with equivalent behavior after exact actual-consumer acceptance; remove local repair rather than establish a permanent fork\"\n  },\n  \"rollback_and_recovery\": {\n    \"source_only_reverse_patch_check\": \"git diff --binary v0.21.6..HEAD | git apply --reverse --check: pass\",\n    \"exact_source_preimage\": \"818c13be1dc4fd28987e1e881a9408224afd4535\",\n    \"live_rollback_not_executed\": true,\n    \"native_state_snapshot\": \"/Users/yheng/.hermes/state-snapshots/20261009-110845-pre-narrow-v0216-identity-fix\",\n    \"snapshot_mode\": \"0700\",\n    \"retention_consumer\": \"Unfinished same-original-consumer Skills/MCP lifecycle and exact upgrade-recovery boundary\",\n    \"retention_exit\": \"Consumer releases exact recovery after acceptance; never overwrite newer user/test history\",\n    \"historical_recovery_preserved\": [\n      \"/Users/yheng/.hermes/state-snapshots/20261009-101130-official-v0216-accepted-risk-20261009\",\n      \"/Users/yheng/.hermes/backups/official-v0216-runtime-recovery-20261009\",\n      \"refs/hermes-update-backups/user-approved-v0216-20261009-75e98367\"\n    ],\n    \"config_rollback\": \"Native same-key removal only after exact unchanged-record CAS; whole-snapshot restoration prohibited\"\n  },\n  \"cleanup\": {\n    \"at_utc\": \"2026-10-09T11:57:39.077490+00:00\",\n    \"scope\": \"Owned stable-provider-identity temporary workspace and generated native PM install only\",\n    \"removed_worktree\": \"/Users/yheng/projects/hermes-agent-worktrees/20261009-stable-provider-identity\",\n    \"worktree_native_removal_verified\": true,\n    \"removed_derived_install\": \"/Users/yheng/.hermes/installs/b10a48f832a0390e\",\n    \"exact_inputs_project_root\": \"/Users/yheng/projects/hermes-agent-worktrees/20261009-stable-provider-identity\",\n    \"reader_check\": {\n      \"exit\": 1,\n      \"readers\": 0,\n      \"errors\": 0\n    },\n    \"derived_install_absent\": true,\n    \"foreign_worktrees_preserved\": [\n      \"/Users/yheng/projects/hermes-agent-worktrees/20260930-cli-in-cwd\",\n      \"/Users/yheng/projects/hermes-agent-worktrees/20261002-memory-route\"\n    ],\n    \"active_native_install_preserved\": \"/Users/yheng/.hermes/installs/8c84f5f1cf781a76\",\n    \"retained_public_submission_ref\": \"refs/heads/codex/hermes-provider-identity\",\n    \"public_pr\": \"https://github.com/NousResearch/hermes-agent/pull/135580\",\n    \"no_force_worktree_retirement\": true,\n    \"preview\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/owned-temporary-worktree-cleanup-preview-20261009.txt\",\n    \"apply_log\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/owned-temporary-worktree-cleanup-apply-20261009.txt\",\n    \"previous_native_disk_blocks_KiB\": {\n      \"worktree\": 405844,\n      \"derived_install\": 1006748\n    },\n    \"freed_storage_is_estimate_not_filesystem_measurement\": true\n  },\n  \"remaining_unaccepted_scopes\": [\n    \"Broader original setup-recovery guard failure and full-suite qualification\",\n    \"Live crash/rollback recovery beyond original normal restart and source reverse-apply check\",\n    \"Current original warm full-body Skills change/withdraw/refusal/restore and RepoWise single-binding replacement\",\n    \"Other independent workstation/VM/CI/data/capability contracts\",\n    \"Supplier manager protected-resource exact nonsecret identity evidence\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/acceptance.json\",\n      \"sha256\": \"334cc4a0e4989b08daa3ebe58939018fbd7795ad504fdb4aee5abcbbd2f1f60f\",\n      \"bytes\": 3529,\n      \"role\": \"Immutable failed unmodified-stable qualification; not current successful-cutover authority\"\n    },\n    {\n      \"path\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/narrow-provider-identity-release-green-20261009.log\",\n      \"sha256\": \"d37a25b0b81c608cfc7d0e7504b74ac5939b830a3a611b65df16a9ac12ba4df5\",\n      \"bytes\": 2515,\n      \"role\": \"Recorded exact stable candidate: original native runner, 5 files, 91 tests, zero failures\"\n    },\n    {\n      \"path\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/narrow-provider-identity-upstream-main-green-20261009.log\",\n      \"sha256\": \"e758ec985fdaa5dca7b32dc8b7bee29e9115288e937ee2996a138666fb249874\",\n      \"bytes\": 2515,\n      \"role\": \"Recorded exact main PR candidate: original native runner, 5 files, 91 tests, zero failures\"\n    },\n    {\n      \"path\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/narrow-provider-identity-installed-native-green-20261009.log\",\n      \"sha256\": \"ffff81a9cc3025a5b9c39d61b49e9bd0041764bc78086321df3a075d7c00821b\",\n      \"bytes\": 2547,\n      \"role\": \"Recorded actual installed source: original native runner, 5 files, 91 tests, zero failures\"\n    },\n    {\n      \"path\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/narrow-provider-identity-official-main-red-20261009.log\",\n      \"sha256\": \"63fa869f989ac23aec2bc8aea73cc55209d6f1180ca207a93b618ec5956a2994\",\n      \"bytes\": 18864,\n      \"role\": \"Original failing upstream regression evidence\"\n    },\n    {\n      \"path\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/official-base-existing-setup-guard-failure-20261009.log\",\n      \"sha256\": \"655a592b8c7d873025719f02e1291ee975d29c96065b18f85d523219aec1f3a5\",\n      \"bytes\": 8017,\n      \"role\": \"Broader setup recovery guard failure reproduced on unmodified official base; unwaived\"\n    },\n    {\n      \"path\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/narrow-provider-identity-final-production-diff-20261009.patch\",\n      \"sha256\": \"9c386f8950640d8c3ec5ef78464dfc6ae2b9e0886897811a72f6fab3950185c6\",\n      \"bytes\": 18459,\n      \"role\": \"Exact stable repair preimage/diff\"\n    },\n    {\n      \"path\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/narrow-provider-identity-upstream-main-20261009.patch\",\n      \"sha256\": \"3d40da8cc5e35a62088e6aeaa524aa767accc7c417b47ef91a4d3e37056b735f\",\n      \"bytes\": 18459,\n      \"role\": \"Exact upstream main submission diff\"\n    },\n    {\n      \"path\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/narrow-provider-identity-claude-complete-review-20261009.txt\",\n      \"sha256\": \"972d4cbbe58ce73d340fc32d51f98b79440477ed84d9f5b3c850be6fc4d48d08\",\n      \"bytes\": 3128,\n      \"role\": \"Bounded native Claude review: no blocking finding in supplied complete scope\"\n    },\n    {\n      \"path\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/owned-temporary-cleanup-receipt-20261009.json\",\n      \"sha256\": \"fec6a63d00e72dd41c10d74a301aa7dc6d91edee7d5955392461b6984d4c66c4\",\n      \"bytes\": 1666,\n      \"role\": \"Exact owned workspace/install retirement and foreign/active preservation\"\n    },\n    {\n      \"path\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/native-stable-channel-metadata-acceptance-20261009.json\",\n      \"sha256\": \"6afccbd533a0401546dc7e8ac601ab8f866fa01df492d5867cb0df48ac8261aa\",\n      \"bytes\": 1189,\n      \"role\": \"Native metadata-only stable subscription: only new per-install update record\"\n    }\n  ],\n  \"next_action\": \"Update the existing sole acceptance register and evidence index, hand this receipt to current Skills/AIGW owners, then continue only independent admitted work while GUI lock holds dependent warm acceptance\"\n}\n"
+      },
+      "native_stable_metadata": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/native-stable-channel-metadata-acceptance-20261009.json",
+        "bytes": 1189,
+        "sha256": "6afccbd533a0401546dc7e8ac601ab8f866fa01df492d5867cb0df48ac8261aa",
+        "complete_public_original_utf8": "{\n  \"at_utc\": \"2026-10-09T12:06:25.410380+00:00\",\n  \"native_command\": \"hermes update --set-channel stable\",\n  \"exit\": 0,\n  \"stdout\": \"Update channel for 8c84f5f1cf781a76: stable\\nSwitching to an older stable release may not read state written by canary. Back up your data first.\",\n  \"stderr\": \"\",\n  \"install_id\": \"8c84f5f1cf781a76\",\n  \"source\": \"/Users/yheng/.hermes/hermes-agent\",\n  \"config\": \"/Users/yheng/.hermes/config.yaml\",\n  \"before_channel\": \"main\",\n  \"after_channel\": \"stable\",\n  \"only_semantic_delta\": {\n    \"update\": {\n      \"installs\": {\n        \"8c84f5f1cf781a76\": {\n          \"path\": \"/Users/yheng/.hermes/hermes-agent\",\n          \"channel\": \"stable\"\n        }\n      }\n    }\n  },\n  \"all_original_standalone_comments_preserved\": true,\n  \"mode_uid_gid_preserved\": true,\n  \"tracked_HEAD_unchanged\": \"5ccb59b09523b60a4357435e65934949ce1c9a53\",\n  \"credentials_or_models_changed\": false,\n  \"dependency_mutation\": false,\n  \"service_restart\": false,\n  \"rollback_native_key\": \"update\",\n  \"rollback_condition\": \"Only remove this newly-added exact record through the original native config writer if no intervening user/provider record changes; preserve all other config and history\"\n}\n"
+      },
+      "all_11_public_referenced_receipts": [
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/acceptance.json",
+          "sha256": "334cc4a0e4989b08daa3ebe58939018fbd7795ad504fdb4aee5abcbbd2f1f60f",
+          "bytes": 3529,
+          "role": "Immutable failed unmodified-stable qualification; not current successful-cutover authority",
+          "independently_verified_complete_public_bytes": true,
+          "native_mode": "0o644"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/narrow-provider-identity-release-green-20261009.log",
+          "sha256": "d37a25b0b81c608cfc7d0e7504b74ac5939b830a3a611b65df16a9ac12ba4df5",
+          "bytes": 2515,
+          "role": "Recorded exact stable candidate: original native runner, 5 files, 91 tests, zero failures",
+          "independently_verified_complete_public_bytes": true,
+          "native_mode": "0o644"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/narrow-provider-identity-upstream-main-green-20261009.log",
+          "sha256": "e758ec985fdaa5dca7b32dc8b7bee29e9115288e937ee2996a138666fb249874",
+          "bytes": 2515,
+          "role": "Recorded exact main PR candidate: original native runner, 5 files, 91 tests, zero failures",
+          "independently_verified_complete_public_bytes": true,
+          "native_mode": "0o644"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/narrow-provider-identity-installed-native-green-20261009.log",
+          "sha256": "ffff81a9cc3025a5b9c39d61b49e9bd0041764bc78086321df3a075d7c00821b",
+          "bytes": 2547,
+          "role": "Recorded actual installed source: original native runner, 5 files, 91 tests, zero failures",
+          "independently_verified_complete_public_bytes": true,
+          "native_mode": "0o644"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/narrow-provider-identity-official-main-red-20261009.log",
+          "sha256": "63fa869f989ac23aec2bc8aea73cc55209d6f1180ca207a93b618ec5956a2994",
+          "bytes": 18864,
+          "role": "Original failing upstream regression evidence",
+          "independently_verified_complete_public_bytes": true,
+          "native_mode": "0o644"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/official-base-existing-setup-guard-failure-20261009.log",
+          "sha256": "655a592b8c7d873025719f02e1291ee975d29c96065b18f85d523219aec1f3a5",
+          "bytes": 8017,
+          "role": "Broader setup recovery guard failure reproduced on unmodified official base; unwaived",
+          "independently_verified_complete_public_bytes": true,
+          "native_mode": "0o644"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/narrow-provider-identity-final-production-diff-20261009.patch",
+          "sha256": "9c386f8950640d8c3ec5ef78464dfc6ae2b9e0886897811a72f6fab3950185c6",
+          "bytes": 18459,
+          "role": "Exact stable repair preimage/diff",
+          "independently_verified_complete_public_bytes": true,
+          "native_mode": "0o644"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/narrow-provider-identity-upstream-main-20261009.patch",
+          "sha256": "3d40da8cc5e35a62088e6aeaa524aa767accc7c417b47ef91a4d3e37056b735f",
+          "bytes": 18459,
+          "role": "Exact upstream main submission diff",
+          "independently_verified_complete_public_bytes": true,
+          "native_mode": "0o644"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/narrow-provider-identity-claude-complete-review-20261009.txt",
+          "sha256": "972d4cbbe58ce73d340fc32d51f98b79440477ed84d9f5b3c850be6fc4d48d08",
+          "bytes": 3128,
+          "role": "Bounded native Claude review: no blocking finding in supplied complete scope",
+          "independently_verified_complete_public_bytes": true,
+          "native_mode": "0o644"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/owned-temporary-cleanup-receipt-20261009.json",
+          "sha256": "fec6a63d00e72dd41c10d74a301aa7dc6d91edee7d5955392461b6984d4c66c4",
+          "bytes": 1666,
+          "role": "Exact owned workspace/install retirement and foreign/active preservation",
+          "independently_verified_complete_public_bytes": true,
+          "native_mode": "0o644"
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/native-stable-channel-metadata-acceptance-20261009.json",
+          "sha256": "6afccbd533a0401546dc7e8ac601ab8f866fa01df492d5867cb0df48ac8261aa",
+          "bytes": 1189,
+          "role": "Native metadata-only stable subscription: only new per-install update record",
+          "independently_verified_complete_public_bytes": true,
+          "native_mode": "0o644"
+        }
+      ],
+      "current_root_public_native_readback": {
+        "at_utc": "2026-10-09T12:23:52.159633+00:00",
+        "source": "Current original commands and exact public backend; no GUI or model operation",
+        "native_commands": [
+          {
+            "command": "hermes config get update.installs.8c84f5f1cf781a76",
+            "exit": 0,
+            "stdout": "path: /Users/yheng/.hermes/hermes-agent\nchannel: stable\n"
+          },
+          {
+            "command": "hermes update --install-id",
+            "exit": 0,
+            "stdout": "8c84f5f1cf781a76\n"
+          },
+          {
+            "command": "hermes --version",
+            "exit": 0,
+            "stdout": "Hermes Agent v0.21.6+1.g5ccb59b (2026.9.24) · stable · local 5ccb59b09523\nInstall directory: /Users/yheng/.hermes/hermes-agent\nInstall method: git\nPython: 3.14.7\nOpenAI SDK: 2.24.0\n"
+          }
+        ],
+        "public_backend": {
+          "url": "http://127.0.0.1:50029/api/status",
+          "HTTP": 200,
+          "version": "0.21.6",
+          "active_agents": 0,
+          "active_sessions": 0,
+          "gateway_busy": false,
+          "gateway_state": "stopped",
+          "overall": "degraded",
+          "limitation": "Dashboard/storage/platforms are ok; aggregate degraded reflects the stopped messaging gateway, not a Skills/MCP useful-task or GUI pass.",
+          "hermes_home": "/Users/yheng/.hermes",
+          "config_path": "/Users/yheng/.hermes/config.yaml",
+          "complete_public_response_utf8": "{\"version\":\"0.21.6\",\"release_date\":\"2026.9.24\",\"config_version\":50,\"latest_config_version\":50,\"can_update_hermes\":true,\"gateway_running\":false,\"gateway_state\":\"stopped\",\"gateway_platforms\":{},\"gateway_exit_reason\":null,\"gateway_updated_at\":\"2026-07-31T19:24:53.518929+00:00\",\"gateway_heartbeat_stale_s\":null,\"gateway_shared_with\":null,\"active_agents\":0,\"gateway_busy\":false,\"gateway_drainable\":false,\"restart_drain_timeout\":0.0,\"active_sessions\":0,\"auth_required\":false,\"auth_providers\":[],\"auth_flows\":[],\"nous_session_valid\":\"unknown\",\"install_id\":\"bcf579c5bebf4ab0b58665f9b9e4bdde\",\"shared_profile_warning\":false,\"components\":{\"gateway\":{\"status\":\"degraded\",\"state\":\"stopped\"},\"dashboard\":{\"status\":\"ok\",\"recent_unhandled_errors\":0,\"last_error_at\":null,\"selftest\":\"ok\"},\"storage\":{\"status\":\"ok\"},\"platforms\":{\"status\":\"ok\",\"configured\":0,\"connected\":0}},\"overall\":\"degraded\",\"memory\":{\"pressure\":\"unknown\",\"gateway_rss_mb\":null,\"system_total_mb\":null,\"system_available_mb\":null,\"swap_used_mb\":null,\"sampled_at\":null,\"last_boot_unclean\":false,\"last_boot_suspected_oom\":false,\"boot_id\":null},\"disk\":{\"pressure\":\"ok\",\"total_mb\":7627963,\"free_mb\":4582232,\"used_percent\":39.9},\"profiles\":[\"default\"],\"parked_profiles\":[],\"gateway_mode\":\"none\",\"multiplex_standalone_reason\":null,\"hermes_home\":\"/Users/yheng/.hermes\",\"config_path\":\"/Users/yheng/.hermes/config.yaml\",\"env_path\":\"/Users/yheng/.hermes/.env\",\"gateway_pid\":null,\"gateway_health_url\":null,\"gateways\":[]}"
+        },
+        "process_chain": {
+          "App": 88504,
+          "backend": 88671,
+          "child": 89159,
+          "listener_PID": 88671
+        },
+        "root_UI_read": false,
+        "root_Hermes_mutation": false,
+        "private_session_orcredential_read": false,
+        "warm_lifecycle_accepted": false,
+        "live_rollback_accepted": false
+      },
+      "owner_executed_not_root_private_row_reads": {
+        "pre_repair_sessions": 65,
+        "current_sessions": 65,
+        "missing_original_session_ids": 0,
+        "pre_repair_message_rows": 3334,
+        "current_message_rows": 3336,
+        "missing_original_message_rows": 0,
+        "changed_original_message_rows": 0,
+        "all_original_message_columns_checked": true,
+        "new_rows": "Two authorized no-tools qualification messages only",
+        "original_untracked_files": 439,
+        "original_untracked_hash_or_mode_mismatches": 0,
+        "env_auth_cron_bytes_and_modes_preserved": true,
+        "secret_values_or_secret_hashes_in_receipt": false,
+        "parsed_model_providers_custom_providers_skills_mcp_sections_equal": true,
+        "config_non_update_native_changes": [
+          "plugins",
+          "_left_core_installed"
+        ],
+        "native_plugin_migration_observed": "Home Assistant migration, not a repair-source override",
+        "config_stable_channel_delta": {
+          "update": {
+            "installs": {
+              "8c84f5f1cf781a76": {
+                "path": "/Users/yheng/.hermes/hermes-agent",
+                "channel": "stable"
+              }
+            }
+          }
+        },
+        "state_and_snapshot_native_quick_check": "ok"
+      },
+      "normal_GUI_resume_chronology": {
+        "session": "20261005_205424_06d966",
+        "model": "gpt-6.1-sol",
+        "provider": "aigw-dmxapi-openai-responses",
+        "api_mode": "codex_responses",
+        "endpoint": "http://127.0.0.1:8792/dmxapi/v1",
+        "authorized_no_tools_prompt_answer": "HERMES_V0216_ROUTE_OK",
+        "actual_response_observed_in_prior_portion_of_same_batch": true,
+        "native_session_switch_away_and_resume_observed_this_continuation": true,
+        "reply_and_selected_provider_visible_after_resume": true,
+        "draft_observation": "Native AX at approximately 11:52 UTC showed a shipped empty-composer placeholder with no send or stop button; no draft body retained or transmitted",
+        "session_left_selected_before_host_lock": true,
+        "latest_UI_readback": "Later CUA read failed because host automatically locked; no retry or unlock/policy change",
+        "current_GUI_unlocked": false,
+        "same_connection_skills_or_mcp_accepted": false
+      },
+      "source_and_upstream_proof": "Existing complete installed Git-native materialization, seven submitted PR bodies and exact temporary cleanup proof remain unchanged; no test or unchanged source replay.",
+      "current_accepted": "Original stable update subscription, exact install ID and version; same exact public backend/process chain; attributed original Desktop model route and normal native resume; writer-executed original session/message/untracked/config preservation; exact already-verified owned temporary cleanup.",
+      "current_not_accepted": [
+        "Broader original setup-recovery guard failure and full-suite qualification",
+        "Live crash/rollback recovery beyond original normal restart and source reverse-apply check",
+        "Current original warm full-body Skills change/withdraw/refusal/restore and RepoWise single-binding replacement",
+        "Other independent workstation/VM/CI/data/capability contracts",
+        "Supplier manager protected-resource exact nonsecret identity evidence"
+      ],
+      "preservation_limit": "The sole writer executed private-row/env/auth/cron preservation; root verified its complete public evidence, not the private stores or any secret value/hash.",
+      "GUI_limit": "Original session showed empty composer around 11:52 UTC; later host automatically locked around 11:58 UTC. No current unlocked GUI, same-warm Skills/MCP/RepoWise lifecycle or live crash/rollback is inferred.",
+      "retained_recovery": {
+        "source_only_reverse_patch_check": "git diff --binary v0.21.6..HEAD | git apply --reverse --check: pass",
+        "exact_source_preimage": "818c13be1dc4fd28987e1e881a9408224afd4535",
+        "live_rollback_not_executed": true,
+        "native_state_snapshot": "/Users/yheng/.hermes/state-snapshots/20261009-110845-pre-narrow-v0216-identity-fix",
+        "snapshot_mode": "0700",
+        "retention_consumer": "Unfinished same-original-consumer Skills/MCP lifecycle and exact upgrade-recovery boundary",
+        "retention_exit": "Consumer releases exact recovery after acceptance; never overwrite newer user/test history",
+        "historical_recovery_preserved": [
+          "/Users/yheng/.hermes/state-snapshots/20261009-101130-official-v0216-accepted-risk-20261009",
+          "/Users/yheng/.hermes/backups/official-v0216-runtime-recovery-20261009",
+          "refs/hermes-update-backups/user-approved-v0216-20261009-75e98367"
+        ],
+        "config_rollback": "Native same-key removal only after exact unchanged-record CAS; whole-snapshot restoration prohibited"
+      },
+      "review_date": "2026-10-10",
+      "whole_goal_complete": false
     }
   }
 }
