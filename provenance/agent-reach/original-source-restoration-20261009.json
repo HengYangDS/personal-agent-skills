@@ -4094,5 +4094,109 @@
       "empty_stdout_stderr": true,
       "owned_command_handles_terminal": true
     }
+  },
+  "native_20261009_specific_human_single_file_authorization_andoriginal_UI_timeout": {
+    "record_type": "Verified specific human authorization; current original native Manager single-file preflight complete, actual UI observation unavailable and no deletion performed",
+    "observed_utc": "2026-10-09T08:07:33Z",
+    "source_preimage_HEAD": "e71a4b3d7dcd93017896ea5603e020851a9504a1",
+    "authorizing_human": {
+      "thread_id": "019f7442-ab5b-7100-8e49-43e545b3dae2",
+      "turn_id": "01a11fa2-dd77-79d3-ac45-02b097854416",
+      "raw_user_text": "对 Skills 原生 Manger，授权其单文件移除",
+      "verified_by_original_read_thread": true
+    },
+    "single_existing_progress_owner": "provenance/agents-installed-2026-09-30.md",
+    "original_writer": "019f746f-26be-7f11-965a-4f75e4a8e257",
+    "exact_authorized_target": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach/references/operating-contract.md",
+    "original_Manager_version": "1.40.3",
+    "current_target": {
+      "bytes": 2781,
+      "SHA256": "2fc2c8fe06880bb0c190d2d3b21f5dc0eb88fa02b11148a70667497109e6bbce",
+      "mode": "0644",
+      "uid": 501,
+      "gid": 20,
+      "inode": 3240799026
+    },
+    "native_ID": "c4fb3761-6157-4e42-b60c-5ef63c79d157",
+    "complete_current_native_outputs": [
+      {
+        "kind": "Original same-ID update check, no package mutation",
+        "native_exit": 0,
+        "complete_stdout": "[{\"skill_id\":\"c4fb3761-6157-4e42-b60c-5ef63c79d157\",\"name\":\"agent-reach\",\"source_type\":\"git\",\"update_status\":\"update_available\",\"last_check_error\":null,\"skipped\":false}]\n"
+      },
+      {
+        "kind": "Original root/show/list and complete10file current byte/mode identity",
+        "native_exit": 0,
+        "complete_stdout": "{\n  \"observed_utc\": \"2026-10-09T08:03:52.164040+00:00\",\n  \"native_owner_version\": \"1.40.3\",\n  \"manager_ID\": \"c4fb3761-6157-4e42-b60c-5ef63c79d157\",\n  \"native_row_count\": 154,\n  \"registered_agent_count\": 56,\n  \"selected_consumers\": [\n    \"claude_code\",\n    \"codex\",\n    \"cursor\",\n    \"gemini_cli\",\n    \"github_copilot\",\n    \"hermes\",\n    \"kimi\",\n    \"opencode\"\n  ],\n  \"complete_ten_file_manifest\": [\n    {\n      \"path\": \"LICENSE\",\n      \"bytes\": 1067,\n      \"SHA256\": \"e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402\",\n      \"mode\": 420,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"inode\": 3240799018\n    },\n    {\n      \"path\": \"SKILL.md\",\n      \"bytes\": 5624,\n      \"SHA256\": \"a9a3ffa3efe24f0d2f52595de2fb1d9d0bea3e36a6caea58eb4e7f752186c8d2\",\n      \"mode\": 420,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"inode\": 3240799027\n    },\n    {\n      \"path\": \"SKILL_en.md\",\n      \"bytes\": 4960,\n      \"SHA256\": \"4055eaef1f60f5accb8b53622f25507616185ae03a973992de6ee4c14fdc4e07\",\n      \"mode\": 420,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"inode\": 3240799028\n    },\n    {\n      \"path\": \"references/career.md\",\n      \"bytes\": 712,\n      \"SHA256\": \"e70badf6c860a55cc049c15cc5cef31ca0fa2a2ae9ae1f72ade24b91844c1a2f\",\n      \"mode\": 420,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"inode\": 3240799023\n    },\n    {\n      \"path\": \"references/dev.md\",\n      \"bytes\": 1383,\n      \"SHA256\": \"f6f91107557eacf1d28a023d597eb5a61353a8a6ede286c3c0a4888d274df9fe\",\n      \"mode\": 420,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"inode\": 3240799022\n    },\n    {\n      \"path\": \"references/operating-contract.md\",\n      \"bytes\": 2781,\n      \"SHA256\": \"2fc2c8fe06880bb0c190d2d3b21f5dc0eb88fa02b11148a70667497109e6bbce\",\n      \"mode\": 420,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"inode\": 3240799026\n    },\n    {\n      \"path\": \"references/search.md\",\n      \"bytes\": 821,\n      \"SHA256\": \"8eabfb645505148ea32e22e372c6d5a48615fba2e2f00eb8590e07464833851b\",\n      \"mode\": 420,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"inode\": 3240799020\n    },\n    {\n      \"path\": \"references/social.md\",\n      \"bytes\": 7729,\n      \"SHA256\": \"4226d43a3c1b3d6c9ab312e86d08b93da4493cc6232ffacc308596582a0abc48\",\n      \"mode\": 420,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"inode\": 3240799024\n    },\n    {\n      \"path\": \"references/video.md\",\n      \"bytes\": 4050,\n      \"SHA256\": \"f4b58c88f877b53e259fecbedc5ac5e111dd3403afebd1f86c45027af3fe099f\",\n      \"mode\": 420,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"inode\": 3240799021\n    },\n    {\n      \"path\": \"references/web.md\",\n      \"bytes\": 1103,\n      \"SHA256\": \"2495c2e290508b5b98337db679d5b2ff30314aa5b20243c7ff44486a72c3eff2\",\n      \"mode\": 420,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"inode\": 3240799025\n    }\n  ],\n  \"nine_official_sources_and_LICENSE_equal\": true,\n  \"maintained_companion_absent\": true,\n  \"original_native_complete_entry_read_equal\": true,\n  \"current_package_unchanged_and_pending\": true,\n  \"native_row_fields\": [\n    \"id\",\n    \"name\",\n    \"description\",\n    \"path\",\n    \"enabled\",\n    \"tags\",\n    \"source_type\",\n    \"source_ref\",\n    \"preset_ids\",\n    \"presets\",\n    \"deployed_to\"\n  ],\n  \"Agent_record_fields\": [\n    \"key\",\n    \"display_name\",\n    \"installed\",\n    \"skills_dir\",\n    \"enabled\",\n    \"is_custom\",\n    \"has_path_override\",\n    \"project_relative_skills_dir\",\n    \"has_project_path_override\",\n    \"category\"\n  ],\n  \"no_pkg_config_deployment_or_DB_write\": true,\n  \"new_scratch_or_user_session_created\": false\n}\n\n--- current native GUI process observation ---\n59800 S      0.0 13:25:11 /Applications/skills-manager.app/Contents/MacOS/skills-manager\n"
+      },
+      {
+        "kind": "Exact8chosenlink canonical roots/modes/inodes and complete original entry",
+        "native_exit": 0,
+        "complete_stdout": "{\n  \"selected_links\": [\n    {\n      \"consumer\": \"claude_code\",\n      \"path\": \"/Users/yheng/.claude/skills/agent-reach\",\n      \"target\": \"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach\",\n      \"inode\": 3160366096,\n      \"mode\": 493,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"complete_SKILL_SHA256\": \"a9a3ffa3efe24f0d2f52595de2fb1d9d0bea3e36a6caea58eb4e7f752186c8d2\",\n      \"companion_current_read_equal\": true\n    },\n    {\n      \"consumer\": \"codex\",\n      \"path\": \"/Users/yheng/.codex/skills/agent-reach\",\n      \"target\": \"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach\",\n      \"inode\": 3148241862,\n      \"mode\": 493,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"complete_SKILL_SHA256\": \"a9a3ffa3efe24f0d2f52595de2fb1d9d0bea3e36a6caea58eb4e7f752186c8d2\",\n      \"companion_current_read_equal\": true\n    },\n    {\n      \"consumer\": \"cursor\",\n      \"path\": \"/Users/yheng/.cursor/skills/agent-reach\",\n      \"target\": \"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach\",\n      \"inode\": 3148242033,\n      \"mode\": 493,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"complete_SKILL_SHA256\": \"a9a3ffa3efe24f0d2f52595de2fb1d9d0bea3e36a6caea58eb4e7f752186c8d2\",\n      \"companion_current_read_equal\": true\n    },\n    {\n      \"consumer\": \"gemini_cli\",\n      \"path\": \"/Users/yheng/.gemini/skills/agent-reach\",\n      \"target\": \"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach\",\n      \"inode\": 3148242082,\n      \"mode\": 493,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"complete_SKILL_SHA256\": \"a9a3ffa3efe24f0d2f52595de2fb1d9d0bea3e36a6caea58eb4e7f752186c8d2\",\n      \"companion_current_read_equal\": true\n    },\n    {\n      \"consumer\": \"github_copilot\",\n      \"path\": \"/Users/yheng/.copilot/skills/agent-reach\",\n      \"target\": \"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach\",\n      \"inode\": 3148242078,\n      \"mode\": 493,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"complete_SKILL_SHA256\": \"a9a3ffa3efe24f0d2f52595de2fb1d9d0bea3e36a6caea58eb4e7f752186c8d2\",\n      \"companion_current_read_equal\": true\n    },\n    {\n      \"consumer\": \"hermes\",\n      \"path\": \"/Users/yheng/.hermes/skills/agent-reach\",\n      \"target\": \"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach\",\n      \"inode\": 3148242016,\n      \"mode\": 493,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"complete_SKILL_SHA256\": \"a9a3ffa3efe24f0d2f52595de2fb1d9d0bea3e36a6caea58eb4e7f752186c8d2\",\n      \"companion_current_read_equal\": true\n    },\n    {\n      \"consumer\": \"kimi\",\n      \"path\": \"/Users/yheng/.kimi-code/skills/agent-reach\",\n      \"target\": \"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach\",\n      \"inode\": 3148242036,\n      \"mode\": 493,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"complete_SKILL_SHA256\": \"a9a3ffa3efe24f0d2f52595de2fb1d9d0bea3e36a6caea58eb4e7f752186c8d2\",\n      \"companion_current_read_equal\": true\n    },\n    {\n      \"consumer\": \"opencode\",\n      \"path\": \"/Users/yheng/.config/opencode/skills/agent-reach\",\n      \"target\": \"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach\",\n      \"inode\": 3148242069,\n      \"mode\": 493,\n      \"uid\": 501,\n      \"gid\": 20,\n      \"complete_SKILL_SHA256\": \"a9a3ffa3efe24f0d2f52595de2fb1d9d0bea3e36a6caea58eb4e7f752186c8d2\",\n      \"companion_current_read_equal\": true\n    }\n  ],\n  \"all_eight_native_links_preserved\": true,\n  \"no_source_or_library_mutation\": true\n}\n"
+      }
+    ],
+    "previous154source_choice_rows_current_equal": true,
+    "current_native_source_choice_rows_digest": "98cf024041d58f40964fb95c8a78f9c4f727fa80d7eb4073af2b3ad70e38a3fb",
+    "native_UI_evidence": [
+      {
+        "call": "cua.getApp('/Applications/skills-manager.app')",
+        "result": "Computer Use server error -10005: timeoutReached",
+        "wall_seconds": 9.6703
+      },
+      {
+        "call": "cua.getApp('com.agentskills.desktop')",
+        "result": "Computer Use server error -10005: timeoutReached",
+        "wall_seconds": 5.0652
+      },
+      {
+        "call": "cua.listApps({emit:false})",
+        "result": {
+          "displayName": "skills-manager",
+          "id": "com.agentskills.desktop",
+          "isRunning": true
+        }
+      },
+      {
+        "call": "cua.getApp('skills-manager')",
+        "result": "Computer Use server error -10005: timeoutReached",
+        "wall_seconds": 5.0661
+      },
+      {
+        "call": "cua.getState({emit:false})",
+        "result": {
+          "managerRunning": true,
+          "browserInventoryError": "Codex auth token is unavailable"
+        },
+        "scope": "Browser metadata error, not proof of cause of native app timeout"
+      }
+    ],
+    "UI_binding_available": false,
+    "OS_console_lock_metadata": {
+      "native_owner": "ioreg IOConsoleLocked",
+      "value": false
+    },
+    "caller_observation_corrections": [
+      "ioreg plist initially assumed list; actual native root is a mapping. Corrected root shape before using the exact IOConsoleLocked=false field.",
+      "Console session field names did not expose a lock verdict. Only the exact root IOConsoleLocked field establishes the current false value.",
+      "Browser discovery error Codex auth token is unavailable is an independent inventory error; it is not attributed as the cause of Manager native getApp timeout."
+    ],
+    "current_native_boundary": "Original running App is detectable, but each grounded getApp identifier times out. CLI has no approved-removal override; no actual dialog or confirmation is accessible. The new specific human permission is verified and is not the blocker.",
+    "action_issued": false,
+    "single_file_removed": false,
+    "protected_package_consumers_andsources_preserved": true,
+    "no_direct_unlink_DB_edit_bulk_update_deployment_change_or_user_session_restart": true,
+    "recovery": "Existing signed complete ten-file baseline/preimages and original same-ID isolated native rollback remain accepted; no actual package transition occurred, so no rollback was needed.",
+    "housekeeping": {
+      "new_scratch_orservice_or_user_session": false,
+      "owned_native_read_check_handles_terminal": true,
+      "source_before_this_record_clean": true,
+      "original_UI_service_preserved": true,
+      "known_failed_native_UIobservations_retained": true
+    },
+    "next_native_action": "After the supported original App becomes bindable, the original Skills writer opens only Library -> agent-reach -> Update, verifies pending paths exactly references/operating-contract.md, and uses the actual native Update anyway confirmation under the verified specific human permission. Mandatory human authentication stays with the human. Then verify all nine original package bodies, unchanged selected/native references, affected complete readers and removed-file refusal, recovery and exact cleanup. A direct unlink, invented approval token or another UI engine is not this operation.",
+    "review_date": "2026-10-10",
+    "scope": "Exact authorized single-file preflight and narrowed current UI hold only; not successful removal, whole native lifecycle or whole goal",
+    "whole_goal_complete": false,
+    "native_owner_metadata_effect": "Original skills check --force may refresh its own native status cache; no direct database edit or package/deployment/configuration mutation. Complete154source/choice rows still match the original baseline."
   }
 }
