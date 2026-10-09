@@ -1,0 +1,114 @@
+{
+  "at_utc": "2026-10-09T22:28:01.298889+00:00",
+  "scope": "Independently verified original native same-service withdraw/refuse/reconnect/restore and complete essay plus omission-module-list read",
+  "same_native_caller_workload_identity": true,
+  "same_old_protocol_session": false,
+  "old_nested_protocol_error_unproved": true,
+  "native_owner_receipt": {
+    "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-registered-overview-native-ready-lifecycle-20261009T2235Z-accepted.json",
+    "sha256": "50ba90e25fa71e9fdccc4e20a82b73ebd309ecf67a9a852bb70a3be7667e845e"
+  },
+  "native_full_record_identities": [
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-registered-overview-native-ready-lifecycle-20261009T2235Z-withdraw-list.stdout",
+      "bytes": 12884,
+      "sha256": "9e752d203f2afe00b7b9198a4207f955a7752682ef4005299c4866ee04381798"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-registered-overview-native-ready-lifecycle-20261009T2235Z-withdraw-list.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-registered-overview-native-ready-lifecycle-20261009T2235Z-withdraw-refusal.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-registered-overview-native-ready-lifecycle-20261009T2235Z-withdraw-refusal.stderr",
+      "bytes": 80,
+      "sha256": "851961aec3f2d341f0fb7d3ad8130991b68de3d440dfcccb6b470c431b205efe"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-registered-overview-native-ready-lifecycle-20261009T2235Z-original-context.stdout",
+      "bytes": 17384,
+      "sha256": "b12e198970f01e613e9c51a318ee81c9b3729398eb2219a3dcff92fd91d0e298"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-registered-overview-native-ready-lifecycle-20261009T2235Z-original-context.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-registered-overview-native-ready-lifecycle-20261009T2235Z-restored-list.stdout",
+      "bytes": 15826,
+      "sha256": "f3d1ade749ca7f64e128cf118afbfbb1af1944aa4bf23755bcce003b4dc61829"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-registered-overview-native-ready-lifecycle-20261009T2235Z-restored-list.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-registered-overview-native-ready-lifecycle-20261009T2235Z-restored-full.stdout",
+      "bytes": 45516,
+      "sha256": "f23e01b45e57696c987cfbdb9767ac98c326953dbc7158de03621608e772385a"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-registered-overview-native-ready-lifecycle-20261009T2235Z-restored-full.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "actual_current_container": {
+    "id": "1f3a1f6b2fd859fd3c292489bf8f241c383fc6a3dea1a53d0279bb834b4aee49",
+    "running": true,
+    "Cmd": [
+      "mcp",
+      "/repo",
+      "--tools",
+      "get_context,get_health,get_dependency_path,get_overview",
+      "--no-workspace"
+    ],
+    "network": "none",
+    "image": "sha256:a9674a541d3e5f5e0d353f1a6d2b1185ed1e805991851e0dbacbe57fad8f25b6",
+    "mounts": [
+      {
+        "Destination": "/repo",
+        "Mode": "",
+        "Propagation": "rprivate",
+        "RW": false,
+        "Source": "/Users/yheng/.hermes/hermes-agent",
+        "Type": "bind"
+      },
+      {
+        "Destination": "/app/wiki.db",
+        "Mode": "",
+        "Propagation": "rprivate",
+        "RW": false,
+        "Source": "/Users/yheng/.hermes/hermes-agent/.repowise/wiki.db",
+        "Type": "bind"
+      },
+      {
+        "Destination": "/repo/.repowise/omissions",
+        "Mode": "",
+        "Propagation": "rprivate",
+        "RW": true,
+        "Source": "/Users/yheng/.hermes/hermes-agent/.repowise/omissions",
+        "Type": "bind"
+      }
+    ]
+  },
+  "temporary_withdrawal_container_absent": true,
+  "original_three_tool_context_continuity": true,
+  "withdraw_refusal_exit": 1,
+  "withdraw_error": "Error: failed to call tool \"get_overview\": calling \"tools/call\": tool not found",
+  "full_current_page_bytes": 10000,
+  "full_current_page_sha256": "ae1f621af7b0f81a9e9bc0327c538d7cb8c146d6399ff6aa3d52d9b670505f2f",
+  "omitted_module_names_expanded": 89,
+  "full_result_not_globally_complete": true,
+  "readOnlyHint_absent_not_patched": true,
+  "warm_Codex_get_overview_catalog_unavailable": true,
+  "full_source_semantic_quality_and_live_SQLite_vector_rollback_unproved": true,
+  "whole_goal_complete": false
+}

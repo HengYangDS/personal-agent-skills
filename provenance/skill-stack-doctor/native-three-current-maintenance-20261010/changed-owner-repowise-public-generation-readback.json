@@ -1,0 +1,94 @@
+{
+  "at_utc": "2026-10-09T22:24:16.526174+00:00",
+  "scope": "Independent public predecessor recovery-to-generated-state effect, not live rollback",
+  "same_public_page_ids": 15886,
+  "public_columns": [
+    "id",
+    "repository_id",
+    "page_type",
+    "title",
+    "content",
+    "summary",
+    "digest",
+    "target_path",
+    "source_hash",
+    "model_name",
+    "provider_name",
+    "input_tokens",
+    "output_tokens",
+    "cached_tokens",
+    "generation_level",
+    "version",
+    "confidence",
+    "freshness_status",
+    "parent_page_id",
+    "display_order",
+    "section_number",
+    "structural_key",
+    "created_at",
+    "updated_at"
+  ],
+  "changed_field_counts": {
+    "parent_page_id": 15114,
+    "display_order": 15246,
+    "section_number": 15559,
+    "freshness_status": 3,
+    "content": 1,
+    "summary": 1,
+    "source_hash": 1,
+    "model_name": 1,
+    "provider_name": 1,
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "version": 1,
+    "confidence": 1,
+    "updated_at": 1
+  },
+  "only_changed_content_page": [
+    "repo_overview:hermes-agent"
+  ],
+  "three_stale_dependents": [
+    "onboarding:onboarding/getting_started",
+    "onboarding:onboarding/how_it_works",
+    "onboarding:onboarding/key_concepts"
+  ],
+  "current_provider_model_input_output_version": [
+    "claude_cli",
+    "claude_cli/claude-opus-5-5",
+    15725,
+    4475,
+    2
+  ],
+  "vector_preimage_identity": {
+    "equal_files": 1215,
+    "differences": [
+      {
+        "relative": "wiki_pages.lance/_versions/latest_version_hint.json",
+        "before": {
+          "bytes": 15,
+          "sha256": "b3bd322874f9597da0059d3fa22085b46dcf0d075709c06b2a350cc6f7951049"
+        },
+        "current": {
+          "bytes": 15,
+          "sha256": "a1a408f36955eb1f11cdc286f985e3ae6f8231c683c6bdb6e5c69dffc0c49ce6"
+        },
+        "current_public_body": "{\"version\":337}"
+      }
+    ],
+    "added": [
+      "wiki_pages.lance/_deletions/207-336-14863997729381210085.arrow",
+      "wiki_pages.lance/_transactions/336-08ffbf71-728a-40fa-be08-862d1e72116b.txn",
+      "wiki_pages.lance/_versions/18446744073709551278.manifest",
+      "wiki_pages.lance/data/100001100000100111000000971bd3483e99806d5f3ad305ba.lance"
+    ],
+    "missing": []
+  },
+  "metadata_json_human_notes_private_tables_not_read": true,
+  "archive_member_complete_fidelity_observed_before_caller_source_parity_failures": {
+    "files": 1216,
+    "AppleDouble_companions": 1222,
+    "not_live_source_equality": true
+  },
+  "native_live_rollback_unproved": true,
+  "whole_goal_complete": false
+}

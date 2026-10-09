@@ -1,0 +1,23 @@
+running 19 tests from ./tests/markdown-spacing_test.ts
+native task deadlines terminate owned child processes ... ok (1s)
+front matter, headings and paragraphs have one separating blank line ... ok (487ms)
+blockquote paragraphs use one prefixed blank line without padding ... ok (481ms)
+tight list items and their nested code stay tight ... ok (924ms)
+multi-paragraph list items keep their semantic separation ... ok (472ms)
+multi-paragraph list items retain a separator before the next item ... ok (484ms)
+numbered continuation lists keep their explicit paragraph boundary ... ok (478ms)
+top-level lists and fenced code have one separating blank line ... ok (446ms)
+tables are separated from prose and following blockquotes ... ok (465ms)
+file boundaries have no padding and one final newline ... ok (463ms)
+prose spacing does not compress Python declarations inside fences ... ok (435ms)
+existing prose wrapping and Chinese text are preserved ... ok (463ms)
+tight list headings do not acquire loose-list padding ... ok (441ms)
+independent blockquotes pass the declared check after formatting ... ok (450ms)
+real-file fix and check refuse ambient formatter, editorconfig and ignore overrides without mutation ... ok (969ms)
+declared default scope refuses each owned input without mutation and preserves complete sources ... ok (3s)
+thematic breaks use one separator on each side ... ok (486ms)
+nested blockquote separators retain their current quote depth ... ok (608ms)
+byte-exact embedded Markdown uses the original formatter ignore control ... ok (525ms)
+
+ok | 19 passed | 0 failed (13s)
+
