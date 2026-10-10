@@ -1,0 +1,24 @@
+{
+  "subject": "source-bound-native-api-sdk-composition",
+  "start": "2026-10-10T03:06:11.705992+00:00",
+  "command": [
+    "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-n",
+    "0",
+    "hindsight-system-tests/tests/test_47_expanded_source_provenance.py",
+    "--override-ini",
+    "addopts=--timeout 150",
+    "--basetemp=build/runtime/work/expanded-provenance-system-corrected",
+    "--junitxml=build/evidence/expanded-provenance-system-corrected.xml",
+    "--disable-warnings"
+  ],
+  "cwd": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance",
+  "exit": 0,
+  "stdout": "\nhindsight-system-tests/tests/test_47_expanded_source_provenance.py::test_expanded_source_reaches_public_based_on_without_a_recall_hit \n-------------------------------- live log setup --------------------------------\n2026-10-10 11:06:09 - INFO - httpx - HTTP Request: GET http://127.0.0.1:64896/health \"HTTP/1.1 200 OK\"\nPASSED                                                                   [100%]\n\n- generated xml file: /Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/evidence/expanded-provenance-system-corrected.xml -\n======================== 1 passed, 2 warnings in 4.98s =========================\n",
+  "stderr": "",
+  "prior_failed_fixture_receipt": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-system-20261010T0307Z.json",
+  "corrected_test_only": "The actual generated SDK trace is response.trace.tool_calls, not response.tool_calls."
+}

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="8.147" timestamp="2026-10-10T11:05:03.135457+08:00" hostname="yheng-macbook-pro.local"><testcase classname="tests.test_47_expanded_source_provenance" name="test_expanded_source_reaches_public_based_on_without_a_recall_hit" time="8.087"><failure message="AttributeError: 'ReflectResponse' object has no attribute 'tool_calls'">client = &lt;hindsight_client.hindsight_client.Hindsight object at 0x1092a49b0&gt;
+llm = &lt;hindsight_system_tests.rulebook.LLMStub object at 0x10904e2d0&gt;
+bank_id = 'systest-d401bef2252c'
+settled = &lt;function settled.&lt;locals&gt;._settled at 0x109468720&gt;
+
+    async def test_expanded_source_reaches_public_based_on_without_a_recall_hit(client, llm, bank_id, settled):
+        llm.on_step("extract_facts", contains=FIRST).returns(extracted(fact(FIRST)))
+        llm.on_step("extract_facts", contains=SECOND).returns(extracted(fact(SECOND, fact_type="assistant")))
+        llm.on_step("consolidate").returns(consolidation())
+        await client.aretain(bank_id=bank_id, content=FIRST, document_id="first-original", tags=["first-source"])
+        await client.aretain(bank_id=bank_id, content=SECOND, document_id="second-original", tags=["second-source"])
+        await settled(bank_id)
+    
+        source = await client.arecall(bank_id=bank_id, query=SECOND, tags=["second-source"], tags_match="all_strict")
+        assert len(source.results) == 1
+        expanded_id = source.results[0].id
+        missing_id = str(uuid.uuid4())
+    
+        def expand_then_done(request: ChatRequest) -&gt; ToolCall:
+            if any(
+                call.get("function", {}).get("name") == "expand"
+                for message in request.messages
+                for call in message.get("tool_calls", [])
+            ):
+                return ToolCall("done", {"answer": SECOND, "memory_ids": [expanded_id, missing_id]})
+            return ToolCall("expand", {"memory_ids": [expanded_id, missing_id], "depth": "document"})
+    
+        llm.on_step("reflect", tool="expand").answers_with_tool_call(expand_then_done)
+        reflect_loop(llm, answer=SECOND, query=QUERY)
+        response = await client.areflect(
+            bank_id=bank_id,
+            query=QUERY,
+            context=f"Read authorized source {expanded_id} through expand before answering.",
+            include_facts=True,
+            include_tool_calls=True,
+            exclude_mental_models=True,
+            fact_types=["world"],
+        )
+    
+        recalled = {
+            memory["id"]
+&gt;           for call in response.tool_calls
+                        ^^^^^^^^^^^^^^^^^^^
+            if call.tool == "recall"
+            for memory in call.output.get("memories", [])
+        }
+
+hindsight-system-tests/tests/test_47_expanded_source_provenance.py:61: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = ReflectResponse(text='The deployment recovery procedure requires an original-source check.', based_on=ReflectBasedOn(m...t_1', duration_ms=3), ReflectLLMCall(scope='agent_2', duration_ms=2), ReflectLLMCall(scope='agent_3', duration_ms=2)]))
+item = 'tool_calls'
+
+    def __getattr__(self, item: str) -&gt; Any:
+        private_attributes = object.__getattribute__(self, '__private_attributes__')
+        if item in private_attributes:
+            attribute = private_attributes[item]
+            if hasattr(attribute, '__get__'):
+                return attribute.__get__(self, type(self))  # type: ignore
+    
+            try:
+                # Note: self.__pydantic_private__ cannot be None if self.__private_attributes__ has items
+                return self.__pydantic_private__[item]  # type: ignore
+            except KeyError as exc:
+                raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}') from exc
+        else:
+            # `__pydantic_extra__` can fail to be set if the model is not yet fully initialized.
+            # See `BaseModel.__repr_args__` for more details
+            try:
+                pydantic_extra = object.__getattribute__(self, '__pydantic_extra__')
+            except AttributeError:
+                pydantic_extra = None
+    
+            if pydantic_extra and item in pydantic_extra:
+                return pydantic_extra[item]
+            else:
+                if hasattr(self.__class__, item):
+                    return super().__getattribute__(item)  # Raises AttributeError if appropriate
+                else:
+                    # this is the current error
+&gt;                   raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+E                   AttributeError: 'ReflectResponse' object has no attribute 'tool_calls'
+
+build/runtime/work/expanded-provenance-python312/lib/python3.12/site-packages/pydantic/main.py:1026: AttributeError</failure></testcase></testsuite></testsuites>

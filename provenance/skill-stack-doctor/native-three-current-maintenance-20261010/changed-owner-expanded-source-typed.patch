@@ -1,0 +1,124 @@
+diff --git a/hindsight-api-slim/hindsight_api/engine/memory_engine.py b/hindsight-api-slim/hindsight_api/engine/memory_engine.py
+index 184a6d0..f708d21 100644
+--- a/hindsight-api-slim/hindsight_api/engine/memory_engine.py
++++ b/hindsight-api-slim/hindsight_api/engine/memory_engine.py
+@@ -671,6 +671,7 @@ from .reflect.retractions import (
+ )
+ from .reflect.structured_doc import StructuredDocument
+ from .reflect.tools import (
++    expanded_memory_facts,
+     tool_expand,
+     tool_read_mental_models,
+     tool_recall,
+@@ -2094,6 +2095,9 @@ def _count_retrieved_facts(tool_trace: list[ToolCallTrace]) -> dict[str, int]:
+         if tc.tool == "recall":
+             for memory in output.get("memories") or []:
+                 _tally(memory.get("fact_type", "world"), memory.get("id"))
++        elif tc.tool == "expand":
++            for fact in expanded_memory_facts(output):
++                _tally(fact.fact_type, fact.id)
+         elif tc.tool == "search_observations":
+             for obs in output.get("observations") or []:
+                 _tally("observation", obs.get("id"))
+@@ -15639,6 +15643,13 @@ class MemoryEngine(MemoryEngineInterface):
+                                         occurred_end=memory_data.get("occurred_end"),
+                                     )
+                                 )
++                elif tc.tool == "expand":
++                    for fact in expanded_memory_facts(tc.output):
++                        if fact.id in seen_memory_ids or (used_memory_ids_set and fact.id not in used_memory_ids_set):
++                            continue
++                        if fact.fact_type in based_on:
++                            seen_memory_ids.add(fact.id)
++                            based_on[fact.fact_type].append(fact)
+                 elif tc.tool == "search_observations" and "observations" in tc.output:
+                     for obs_data in tc.output["observations"]:
+                         obs_id = obs_data.get("id")
+diff --git a/hindsight-api-slim/hindsight_api/engine/reflect/agent.py b/hindsight-api-slim/hindsight_api/engine/reflect/agent.py
+index 1651031..16a0787 100644
+--- a/hindsight-api-slim/hindsight_api/engine/reflect/agent.py
++++ b/hindsight-api-slim/hindsight_api/engine/reflect/agent.py
+@@ -51,6 +51,7 @@ from .structured_doc import (
+     render_document,
+ )
+ from .tokenization import count_prompt_tokens
++from .tools import expanded_memory_facts
+ from .tools_schema import get_reflect_tools
+ 
+ #: Bounds on any token argument the model supplies to a retrieval tool. Below the
+@@ -1658,6 +1659,8 @@ async def _run_reflect_agent_inner(
+                     for memory in output["memories"]:
+                         if "id" in memory:
+                             available_memory_ids.add(memory["id"])
++                if normalized_tool_name == "expand" and isinstance(output, dict):
++                    available_memory_ids.update(fact.id for fact in expanded_memory_facts(output))
+ 
+                 # Record the serialized result; emitted in original order below. The
+                 # model reads the presented form (see presentation.py); the trace
+diff --git a/hindsight-api-slim/hindsight_api/engine/reflect/models.py b/hindsight-api-slim/hindsight_api/engine/reflect/models.py
+index 88c5b52..cf60d23 100644
+--- a/hindsight-api-slim/hindsight_api/engine/reflect/models.py
++++ b/hindsight-api-slim/hindsight_api/engine/reflect/models.py
+@@ -6,9 +6,29 @@ from typing import Any, Literal
+ 
+ from pydantic import BaseModel, Field
+ 
++from ..response_models import MemoryFact
+ from .structured_doc import StructuredDocument
+ 
+ 
++class ExpandedMemoryFact(MemoryFact):
++    """The expansion tool spells a raw fact's type as ``type``."""
++
++    fact_type: str = Field(default="world", validation_alias="type")
++
++
++class ExpandedMemoryResult(BaseModel):
++    """Only a returned fact is evidence; a requested or refused selector is not."""
++
++    memory: ExpandedMemoryFact | None = None
++    error: str | None = None
++
++
++class ExpandToolResult(BaseModel):
++    """The evidence-bearing subset of a serialized expansion result."""
++
++    results: list[ExpandedMemoryResult] = Field(default_factory=list)
++
++
+ class ObservationSection(BaseModel):
+     """A section within an observation with its supporting memories."""
+ 
+diff --git a/hindsight-api-slim/hindsight_api/engine/reflect/tools.py b/hindsight-api-slim/hindsight_api/engine/reflect/tools.py
+index 32db037..19d2cc3 100644
+--- a/hindsight-api-slim/hindsight_api/engine/reflect/tools.py
++++ b/hindsight-api-slim/hindsight_api/engine/reflect/tools.py
+@@ -15,8 +15,10 @@ from datetime import datetime, timezone
+ from typing import TYPE_CHECKING, Any, cast
+ 
+ from ..prompt_utils import truncate_context_for_prompt
++from ..response_models import MemoryFact
+ from ..search.tags import TagGroup, TagsMatch, tags_satisfy_groups
+ from ..source_scope import ids_passing, tag_filter_is_active, visible_document_ids
++from .models import ExpandToolResult
+ from .tokenization import count_prompt_tokens
+ 
+ if TYPE_CHECKING:
+@@ -69,6 +71,17 @@ _SNIPPET_CHARS = 280
+ _UNREAD_RESULT_FIELDS = ("scores", "chunk_id", "document_id")
+ 
+ 
++def expanded_memory_facts(output: Any) -> list[MemoryFact]:
++    """Normalize raw facts an expansion actually returned, not its requested IDs.
++
++    A visible fact remains evidence when its original source is withheld. Source
++    pointers are hydrated by the existing stored-evidence reader, not inferred
++    from a requested selector or the absence of a chunk.
++    """
++    result = ExpandToolResult.model_validate(output)
++    return [item.memory for item in result.results if not item.error and item.memory is not None]
++
++
+ def _drop_unread_fields(d: dict[str, Any]) -> dict[str, Any]:
+     """Strip retrieval plumbing from one serialized tool result and cap its ``context``.
+ 

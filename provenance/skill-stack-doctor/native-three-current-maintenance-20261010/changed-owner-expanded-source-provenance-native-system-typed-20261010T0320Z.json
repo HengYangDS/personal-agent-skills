@@ -1,0 +1,24 @@
+{
+  "subject": "native typed-source scoped API and SDK composition",
+  "start": "2026-10-10T03:20:21.222943+00:00",
+  "command": [
+    "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-n",
+    "0",
+    "hindsight-system-tests/tests/test_47_expanded_source_provenance.py",
+    "hindsight-system-tests/tests/test_81_source_text_scope.py",
+    "--override-ini",
+    "addopts=--timeout 150",
+    "--basetemp=build/runtime/work/expanded-provenance-system-typed",
+    "--junitxml=build/evidence/expanded-provenance-system-typed.xml",
+    "--disable-warnings"
+  ],
+  "cwd": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance",
+  "exit": 0,
+  "stdout": "\nhindsight-system-tests/tests/test_47_expanded_source_provenance.py::test_expanded_source_reaches_public_based_on_without_a_recall_hit \n-------------------------------- live log setup --------------------------------\n2026-10-10 11:20:25 - INFO - httpx - HTTP Request: GET http://127.0.0.1:52316/health \"HTTP/1.1 200 OK\"\nPASSED                                                                   [ 12%]\nhindsight-system-tests/tests/test_47_expanded_source_provenance.py::test_visible_expanded_fact_keeps_native_provenance_without_opening_hidden_source PASSED [ 25%]\nhindsight-system-tests/tests/test_81_source_text_scope.py::test_the_facts_are_scoped_as_the_story_needs PASSED [ 37%]\nhindsight-system-tests/tests/test_81_source_text_scope.py::test_recall_chunks_do_not_carry_kates_note_to_dan PASSED [ 50%]\nhindsight-system-tests/tests/test_81_source_text_scope.py::test_recall_chunks_carry_the_note_to_kate PASSED [ 62%]\nhindsight-system-tests/tests/test_81_source_text_scope.py::test_reflect_cannot_expand_the_rule_into_kates_note PASSED [ 75%]\nhindsight-system-tests/tests/test_81_source_text_scope.py::test_reflect_expands_the_rule_into_the_note_for_kate PASSED [ 87%]\nhindsight-system-tests/tests/test_81_source_text_scope.py::test_a_rules_mental_model_cannot_publish_kates_note PASSED [100%]\n\n- generated xml file: /Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/evidence/expanded-provenance-system-typed.xml -\n======================== 8 passed, 2 warnings in 11.97s ========================\n",
+  "stderr": "",
+  "production_changed": false
+}

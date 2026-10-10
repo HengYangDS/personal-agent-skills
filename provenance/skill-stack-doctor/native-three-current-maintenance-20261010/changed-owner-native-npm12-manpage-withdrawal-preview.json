@@ -1,0 +1,51 @@
+{
+  "observed_at_utc": "2026-10-10T02:55:09.663063+00:00",
+  "owner": "Homebrew native prefix symlink maintenance; npm12 official removed manpage targets",
+  "remove_candidates": [
+    {
+      "path": "/opt/homebrew/share/man/man1/npm-adduser.1",
+      "is_symlink": true,
+      "link_target": "../../../lib/node_modules/npm/man/man1/npm-adduser.1",
+      "target_exists": false
+    },
+    {
+      "path": "/opt/homebrew/share/man/man1/npm-shrinkwrap.1",
+      "is_symlink": true,
+      "link_target": "../../../lib/node_modules/npm/man/man1/npm-shrinkwrap.1",
+      "target_exists": false
+    },
+    {
+      "path": "/opt/homebrew/share/man/man1/npm-star.1",
+      "is_symlink": true,
+      "link_target": "../../../lib/node_modules/npm/man/man1/npm-star.1",
+      "target_exists": false
+    },
+    {
+      "path": "/opt/homebrew/share/man/man1/npm-stars.1",
+      "is_symlink": true,
+      "link_target": "../../../lib/node_modules/npm/man/man1/npm-stars.1",
+      "target_exists": false
+    },
+    {
+      "path": "/opt/homebrew/share/man/man1/npm-unstar.1",
+      "is_symlink": true,
+      "link_target": "../../../lib/node_modules/npm/man/man1/npm-unstar.1",
+      "target_exists": false
+    },
+    {
+      "path": "/opt/homebrew/share/man/man5/npm-shrinkwrap-json.5",
+      "is_symlink": true,
+      "link_target": "../../../lib/node_modules/npm/man/man5/npm-shrinkwrap-json.5",
+      "target_exists": false
+    }
+  ],
+  "dry_run_command": [
+    "/opt/homebrew/bin/brew",
+    "cleanup",
+    "--prune-prefix",
+    "--dry-run"
+  ],
+  "preserve": "All live npm/npx, other package links, manual pages, credentials and evidence; not a broad prune",
+  "npm12rc_configuration_extra": "Metadata only; preserve it, never read/hash its contents",
+  "whole_goal_complete": false
+}

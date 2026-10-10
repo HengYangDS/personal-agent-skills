@@ -1,0 +1,81 @@
+{
+  "subject": "expanded-source-provenance",
+  "source_lane": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance",
+  "preimage": "6d8b096786df335fc2cc1e5d6662092f0e1b8694",
+  "changed_paths": [
+    "hindsight-api-slim/hindsight_api/engine/memory_engine.py",
+    "hindsight-api-slim/hindsight_api/engine/reflect/agent.py",
+    "hindsight-api-slim/hindsight_api/engine/reflect/tools.py"
+  ],
+  "new_test": "hindsight-api-slim/tests/test_reflect_expanded_provenance.py",
+  "red": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-tracked-red-20261010T0251Z.json",
+  "native_receipts": {
+    "expanded-provenance-unit.xml": {
+      "receipt": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/evidence/expanded-provenance-unit.xml",
+      "summary": [
+        {
+          "name": "pytest",
+          "errors": "1",
+          "failures": "0",
+          "skipped": "0",
+          "tests": "195",
+          "time": "5.483",
+          "timestamp": "2026-10-10T10:53:50.759599+08:00",
+          "hostname": "yheng-macbook-pro.local"
+        }
+      ]
+    },
+    "expanded-provenance-unit-identified.xml": {
+      "receipt": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/evidence/expanded-provenance-unit-identified.xml",
+      "summary": [
+        {
+          "name": "pytest",
+          "errors": "0",
+          "failures": "0",
+          "skipped": "0",
+          "tests": "194",
+          "time": "2.519",
+          "timestamp": "2026-10-10T10:54:53.728171+08:00",
+          "hostname": "yheng-macbook-pro.local"
+        }
+      ]
+    },
+    "expanded-provenance-focused.xml": {
+      "receipt": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/evidence/expanded-provenance-focused.xml",
+      "summary": [
+        {
+          "name": "pytest",
+          "errors": "0",
+          "failures": "0",
+          "skipped": "0",
+          "tests": "6",
+          "time": "1.352",
+          "timestamp": "2026-10-10T10:57:39.640501+08:00",
+          "hostname": "yheng-macbook-pro.local"
+        }
+      ]
+    },
+    "expanded-provenance-scope.xml": {
+      "receipt": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/evidence/expanded-provenance-scope.xml",
+      "summary": [
+        {
+          "name": "pytest",
+          "errors": "0",
+          "failures": "0",
+          "skipped": "2",
+          "tests": "36",
+          "time": "9.340",
+          "timestamp": "2026-10-10T11:00:38.492975+08:00",
+          "hostname": "yheng-macbook-pro.local"
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Initial 195-test suite: 194 passed; one setup error from absent optional embedded-db.",
+    "Identified deterministic suite: 194 passed, 6 deselected.",
+    "Focused: 6 passed.",
+    "Scope: 34 passed, 2 local-ML absent skips, 12 deselected. Native scope calls pass.",
+    "No production or service source changed. Pending actual-consumer and upstream qualification."
+  ]
+}
