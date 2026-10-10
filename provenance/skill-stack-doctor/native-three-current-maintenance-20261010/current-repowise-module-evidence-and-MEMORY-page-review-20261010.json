@@ -1,0 +1,582 @@
+{
+  "record_type": "Changed original RepoWise module evidence-path diagnosis and independently qualified MEMORY native page/session boundaries",
+  "observed_at_utc": "2026-10-10T15:16:18.936118+00:00",
+  "source_preimage_HEAD": "0e14f8f03881467c9bebf7e3f6a02f8fc63773a3",
+  "independent_consumer_thread": "019f746f-26be-7f11-965a-4f75e4a8e257",
+  "RepoWise_service_source_writer_thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+  "MEMORY_source_writer_thread": "019f747b-048d-7c03-b62c-345a94d1ae46",
+  "complete_public_RepoWise_originals": {
+    "native-unwritten-module-20261010T1330Z-generation-terminal.json": {
+      "absolute_path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-unwritten-module-20261010T1330Z-generation-terminal.json",
+      "bytes": 8022,
+      "sha256": "6742aed7bf12395a33aa0637ce138c019c3cf90744ad6d7ea56b30d631ec846a",
+      "complete_read": true
+    },
+    "native-unwritten-module-20261010T1330Z-post-generation-acceptance.json": {
+      "absolute_path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-unwritten-module-20261010T1330Z-post-generation-acceptance.json",
+      "bytes": 22581,
+      "sha256": "e75381b9c15c75b93af3f0ed6edd03d156e1f69164b645200d3650b9f860227f",
+      "complete_read": true
+    },
+    "native-unwritten-module-20261010T1330Z-full-context-native-read.json": {
+      "absolute_path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-unwritten-module-20261010T1330Z-full-context-native-read.json",
+      "bytes": 12221,
+      "sha256": "a40a71c9151e103812864dfc45a270c45c4d3d8a8db95790ed92b823cb758cd2",
+      "complete_read": true
+    }
+  },
+  "RepoWise_original_generation_owner_report": {
+    "page": "module_page:hermes_platform",
+    "native_duration_seconds": 273.889,
+    "native_exit": 0,
+    "templates_before": 97,
+    "templates_after": 96,
+    "stale_aggregates": 4,
+    "Lance_versions": [
+      341,
+      342
+    ],
+    "all_page_identities": 15886,
+    "only_changed_vector_page": "module_page:hermes_platform",
+    "prior_history_and_cost_preserved": true,
+    "nonselected_46_tables_equal": true,
+    "outline_section_numbers_changed": 11426,
+    "display_orders_changed": 11,
+    "old_selected_backlinks_and_layer_metadata_preserved": false,
+    "native_reported_cost_usd": 0,
+    "billing_verified": false,
+    "all_12_public_sources_equal": true,
+    "selected_public_source_bytes": 59021,
+    "source_vector_rollback_accepted": false,
+    "recovery_consumer": "Current SQLite clone + original vector archive/current delta until actual source/vector restore and consumer release; review 2026-10-11",
+    "Root_did_not_replay_generation_or_query_live_stores": true
+  },
+  "independent_registered_RepoWise_reader": {
+    "tool": "mcp__repowise_hermes_readonly__get_context",
+    "arguments": {
+      "repo": "/Users/yheng/.hermes/hermes-agent",
+      "targets": [
+        "hermes_platform"
+      ],
+      "include": [
+        "full_doc"
+      ]
+    },
+    "complete_payload": {
+      "_meta": {
+        "embedder_degraded": false,
+        "index_age_days": 0,
+        "indexed_commit": "5ccb59b09523"
+      },
+      "targets": {
+        "hermes_platform": {
+          "docs": {
+            "content_md": "# Host Platform Resolution\n\nThis part of Hermes answers concrete questions about the machine it runs on. It reports which operating system and hardware are present, which runtime wraps the process, and whether a declared application can be found, inspected or reached. The rest of the system uses these answers to decide what to offer and where to look. Messaging platforms are covered on their own pages and are not part of this one.\n\n```mermaid\nflowchart LR\n    Package[\"Package entry<br/><small>__init__.py</small>\"]\n    Declarations[\"Application declarations<br/><small>declaration.py</small>\"]\n    Resolver[\"Resolvers<br/><small>resolver/</small>\"]\n    Host[\"Host facts<br/><small>host/</small>\"]\n    Host -->|supplies machine facts to| Resolver\n    Resolver -->|supplies app location types to| Declarations\n```\n\n## Facts about the current machine\n\nThe `host/` package is the lowest layer. `facts.py` holds cached facts about the OS, architecture, CPU, memory and GPU. Its summary states that the native architecture stays accurate even when the Python process runs under emulation. `os_family` returns `sys.platform` unchanged. `normalize_arch` lowercases and trims a raw name, looks it up in a fixed table, and returns `\"unknown\"` when the name is not in that table. `IMAGE_FILE_MACHINE` maps Windows machine codes to `amd64`, `arm64` and `x86`.\n\n`runtime.py` answers three questions about the runtime that wraps the process. `is_termux` reads environment variables on every call. It checks for `TERMUX_VERSION` or a Termux path inside `PREFIX`. `is_wsl` reads `/proc/version` once and caches whether the text contains \"microsoft\". If the read fails for any reason, it caches `False`. `is_container` caches the result of a private detector after its first call.\n\n`products.py` combines these facts to recognise specific hardware. `looks_like_nvidia_arm_soc` returns `False` at once unless the native architecture is `arm64`. Otherwise it matches vendor and model markers. `is_nvidia_n1x_pci_id` splits an NVML PCI identifier into a vendor part and a device part and checks each one.\n\nSources: `host/facts.py`, `host/runtime.py`, `host/products.py`\n\n## How much effort a lookup may spend\n\nThe resolvers sort their work into tiers, so a caller always knows what a check may touch. In `core.py`, `locate_command` is passive. Its summary says it reads only file metadata and never opens a file. A location result carries a `Kind`: an explicit path, an executable on `PATH`, a known path, a package runner, or missing. `ABSENT` is a shared sentinel for \"no value\".\n\n`base.py` defines the two tiers above that. `locate` reads metadata only. `inspect` may open files and call OS APIs inside the process, and it returns an `Inspection` with a version and a signer. `Inspection.ok` is true unless either observation is in the error state. The `Effort` enum limits what `probe` may do: `NETWORK` never implies a subprocess, and only `DIAGNOSTIC` may spawn one. A `Probe` reports `running`, `answering` and `endpoint` as separate observations. It raises `TypeError` if code tests it as a boolean, so callers must read a specific field.\n\n`known_dirs.py` supplies fixed search locations. Homebrew directories apply on macOS only. User-local and Cargo binary directories use a POSIX form or a `%USERPROFILE%` form, depending on the platform.\n\nSources: `resolver/core.py`, `resolver/base.py`, `resolver/known_dirs.py`\n\n## Declaring what an application needs\n\n`declaration.py` parses and registers application requirements. Its summary says the MCP and skill offer-time gates share these requirements. An `AppSpec` maps each OS family to one `AppDef`, and `for_os` returns `None` for an OS with no entry. Parse and validation failures raise `DeclarationError`, which is a `ValueError`. The module also exposes parsing, register, unregister, lookup and clear functions. It imports `AppDef`, `AppLocation` and `LOCATION_KINDS` from the resolver package, so declarations and resolvers use one shared definition of an app location.\n\nSources: `declaration.py`\n\n## From a declared app to an offerable state\n\n`resolver/app.py` is the entry point. It declares the strategies an app check can use. Presence is detected as an executable or a bundle. Version comes from a PE resource, a plist, the uninstall registry, or nowhere. Liveness comes from a server JSON file or is not checked. These excerpts show the vocabulary only, not the order in which the checks run.\n\n`availability.py` names the possible outcomes: available, installed but not running, missing app, version too old, unsupported OS, unsupported GPU, and no requirements. Only `available` and `no_requirements` belong to `OFFERABLE`. The module reads catalog entries through the `_HasRequirements` protocol. The protocol's docstring says this keeps the module free of `hermes_cli` imports.\n\nSources: `resolver/app.py`, `resolver/availability.py`\n\n## Where to start reading\n\n- `resolver/app.py` - the entry point, which declares how presence, version and liveness are detected for an application.\n- `resolver/base.py` - the effort tiers and result types that bound what any resolver may do.\n- `host/facts.py` - the cached machine facts that the resolvers build on.\n\n## How it connects\n\nMany parts of Hermes consume this code. The heaviest users are `hermes_cli/` and `tools/`, followed by `agent/`, `hermes_cli/local_runtime/`, `hermes_cli/observability/` and the repository root. Its own dependencies point back to the root area. Inside the module, data flows upward. Host facts feed the resolvers, and the resolvers supply the location types that declarations use.\n",
+            "digest_md": "## Questions this page answers\n\n- How does Hermes detect WSL, Termux or a container, and which of those checks are cached?\n- What is a resolver allowed to do at the locate, inspect and probe tiers?\n- Why does treating a `Probe` as a boolean raise an error?\n- Which availability states let an MCP server or skill be offered?\n- How does an application declaration choose the right location for the current OS?\n- How does Hermes recognise an NVIDIA ARM SoC host?\n\n## Concept index\n\nWhat the page calls things, the identifier to search for, and where it lives.\n\n| Concept | Symbol | File |\n| --- | --- | --- |\n| Is termux | `is_termux` | `hermes_platform/host/runtime.py` |\n| Is wsl | `is_wsl` | `hermes_platform/host/runtime.py` |\n| Is container | `is_container` | `hermes_platform/host/runtime.py` |\n| Image file machine | `IMAGE_FILE_MACHINE` | `hermes_platform/host/facts.py` |\n| Normalize arch | `normalize_arch` | `hermes_platform/host/facts.py` |\n| Os family | `os_family` | `hermes_platform/host/facts.py` |\n| Process arch | `process_arch` | `hermes_platform/host/facts.py` |\n| Windows native arch | `windows_native_arch` | `hermes_platform/host/facts.py` |\n| Native arch | `native_arch` | `hermes_platform/host/facts.py` |\n| Parse cpuinfo | `parse_cpuinfo` | `hermes_platform/host/facts.py` |\n| Cpu model | `cpu_model` | `hermes_platform/host/facts.py` |\n| Cpu vendor | `cpu_vendor` | `hermes_platform/host/facts.py` |\n| Parse meminfo total | `parse_meminfo_total` | `hermes_platform/host/facts.py` |\n| Ram total bytes | `ram_total_bytes` | `hermes_platform/host/facts.py` |\n| Classify gpu vendors | `classify_gpu_vendors` | `hermes_platform/host/facts.py` |\n| Gpu class | `gpu_class` | `hermes_platform/host/facts.py` |\n| Interactive session | `interactive_session` | `hermes_platform/host/facts.py` |\n| Clear caches | `clear_caches` | `hermes_platform/host/facts.py` |\n| Kind | `Kind` | `hermes_platform/resolver/core.py` |\n| T | `T` | `hermes_platform/resolver/core.py` |\n| ABSENT | `ABSENT` | `hermes_platform/resolver/core.py` |\n| Check state | `CheckState` | `hermes_platform/resolver/core.py` |\n| Observation | `Observation` | `hermes_platform/resolver/core.py` |\n| Candidate | `Candidate` | `hermes_platform/resolver/core.py` |\n| Lookup context | `LookupContext` | `hermes_platform/resolver/core.py` |\n| Resolution | `Resolution` | `hermes_platform/resolver/core.py` |\n| Locate command | `locate_command` | `hermes_platform/resolver/core.py` |\n| Declaration error | `DeclarationError` | `hermes_platform/declaration.py` |\n| App spec | `AppSpec` | `hermes_platform/declaration.py` |\n| Requires spec | `RequiresSpec` | `hermes_platform/declaration.py` |\n| Declaration | `Declaration` | `hermes_platform/declaration.py` |\n| Gpu labels | `GPU_LABELS` | `hermes_platform/declaration.py` |\n| Gpu label | `gpu_label` | `hermes_platform/declaration.py` |\n| Parse app | `parse_app` | `hermes_platform/declaration.py` |\n| Parse requires | `parse_requires` | `hermes_platform/declaration.py` |\n| Parse declaration | `parse_declaration` | `hermes_platform/declaration.py` |\n| On change | `on_change` | `hermes_platform/declaration.py` |\n| Register | `register` | `hermes_platform/declaration.py` |\n| Unregister | `unregister` | `hermes_platform/declaration.py` |\n| Lookup | `lookup` | `hermes_platform/declaration.py` |\n\n_32 further public symbols in this module are not listed._",
+            "files": [
+              {
+                "confidence_score": 1,
+                "description": "Result and context types shared by every resolver, plus passive command location.",
+                "path": "hermes_platform/resolver/core.py"
+              },
+              {
+                "confidence_score": 1,
+                "description": "Resolver protocols and the results of the two non-passive tiers.",
+                "path": "hermes_platform/resolver/base.py"
+              },
+              {
+                "confidence_score": 1,
+                "description": "Desktop-application resolver over an `AppDef` (parsed from an MCP manifest's `app:` block).",
+                "path": "hermes_platform/resolver/app.py"
+              },
+              {
+                "confidence_score": 1,
+                "description": "Cached OS, architecture, CPU, memory and GPU facts for the current machine.",
+                "path": "hermes_platform/host/facts.py"
+              },
+              {
+                "confidence_score": 1,
+                "description": "Directories where tools install outside PATH, grouped by the ecosystem that owns them.",
+                "path": "hermes_platform/resolver/known_dirs.py"
+              },
+              {
+                "confidence_score": 1,
+                "description": "Whether a catalog entry can be offered on this host, from its `app` and `requires` blocks.",
+                "path": "hermes_platform/resolver/availability.py"
+              },
+              {
+                "confidence_score": 1,
+                "description": "Parse and register application requirements shared by MCP and skill offer-time gates.",
+                "path": "hermes_platform/declaration.py"
+              },
+              {
+                "confidence_score": 1,
+                "description": "Cached runtime-environment predicates for WSL, containers, and Termux.",
+                "path": "hermes_platform/host/runtime.py"
+              },
+              {
+                "confidence_score": 1,
+                "description": "Vendor SoC recognizers derived from host facts.",
+                "path": "hermes_platform/host/products.py"
+              }
+            ],
+            "section": "4",
+            "summary": "This part of Hermes answers concrete questions about the machine it runs on. It reports which operating system and hardware are present, which runtime wraps the process, and whether a declared application can be found, inspected or reached.",
+            "title": "Host Platform Resolution"
+          },
+          "freshness": {
+            "confidence_score": 0.8,
+            "freshness_status": "fresh",
+            "is_stale": false
+          },
+          "hotspot": false,
+          "parent_page": {
+            "section": null,
+            "target_path": "hermes-agent",
+            "title": "Repository Overview: hermes-agent"
+          },
+          "type": "module"
+        }
+      }
+    },
+    "body_bytes": 5612,
+    "body_sha256": "eba28c9ad546bfc060dffd9a5ab8b135c608af39f786d38030f667cd9233fbf7",
+    "full_body_available": true,
+    "semantic_coverage_accepted": false,
+    "rendered_diagram_quality_verified": false,
+    "actual_public_source_HEAD": "5ccb59b09523b60a4357435e65934949ce1c9a53"
+  },
+  "independent_RepoWise_semantic_findings": [
+    {
+      "claim": "installed_not_running is presented among possible outcomes",
+      "current_source": "AvailabilityState declares it, but availability() never probes or returns it",
+      "status": "declared vocabulary is not reachable behavior"
+    },
+    {
+      "claim": "From a declared app to an offerable state",
+      "current_source": "GPU unknown deliberately passes; every present copy is inspected for minimum-version eligibility; offer-time availability is separate from liveness/endpoint probe",
+      "status": "load-bearing offer decision journey omitted"
+    },
+    {
+      "claim": "heaviest consumers and dependencies back to root area",
+      "current_source": "owner reports graph/rank aggregate not independently proved",
+      "status": "graph area/rank labels are not qualified architectural dependency evidence"
+    }
+  ],
+  "original_no_model_evidence_selector_diagnosis": {
+    "installed_version": "0.55.0",
+    "native_python": "/Users/yheng/Library/Application Support/uv/tools/repowise/bin/python",
+    "actual_source": "/Users/yheng/.hermes/hermes-agent/hermes_platform/resolver/availability.py",
+    "actual_source_sha256": "ddcfd3bd391ad8e38c4a2e19e52987e2c83b67e172248de0609eab74724e9511",
+    "ASTParser_errors": [],
+    "original_excerpt_candidates": [
+      {
+        "symbol": "hermes_platform/resolver/availability.py::AvailabilityState",
+        "start": 17,
+        "end": 25
+      },
+      {
+        "symbol": "hermes_platform/resolver/availability.py::OFFERABLE",
+        "start": 27,
+        "end": 27
+      },
+      {
+        "symbol": "hermes_platform/resolver/availability.py::_HasRequirements",
+        "start": 30,
+        "end": 42
+      }
+    ],
+    "original_module_excerpts_observations": [
+      {
+        "budget": 1000,
+        "included": [
+          {
+            "symbol": "hermes_platform/resolver/availability.py::AvailabilityState",
+            "start": 17,
+            "end": 25
+          },
+          {
+            "symbol": "hermes_platform/resolver/availability.py::OFFERABLE",
+            "start": 27,
+            "end": 27
+          },
+          {
+            "symbol": "hermes_platform/resolver/availability.py::_HasRequirements",
+            "start": 30,
+            "end": 42
+          }
+        ],
+        "skipped": [],
+        "availability_function_body_present": false
+      },
+      {
+        "budget": 10000,
+        "included": [
+          {
+            "symbol": "hermes_platform/resolver/availability.py::AvailabilityState",
+            "start": 17,
+            "end": 25
+          },
+          {
+            "symbol": "hermes_platform/resolver/availability.py::OFFERABLE",
+            "start": 27,
+            "end": 27
+          },
+          {
+            "symbol": "hermes_platform/resolver/availability.py::_HasRequirements",
+            "start": 30,
+            "end": 42
+          }
+        ],
+        "skipped": [],
+        "availability_function_body_present": false
+      },
+      {
+        "budget": 100000,
+        "included": [
+          {
+            "symbol": "hermes_platform/resolver/availability.py::AvailabilityState",
+            "start": 17,
+            "end": 25
+          },
+          {
+            "symbol": "hermes_platform/resolver/availability.py::OFFERABLE",
+            "start": 27,
+            "end": 27
+          },
+          {
+            "symbol": "hermes_platform/resolver/availability.py::_HasRequirements",
+            "start": 30,
+            "end": 42
+          }
+        ],
+        "skipped": [],
+        "availability_function_body_present": false
+      }
+    ],
+    "current_root_public_API_native_control": {
+      "root": "hermes_platform/__init__.py",
+      "API_entries": 0,
+      "availability_in_API": false,
+      "same_nonpriority_candidates": true,
+      "pure_source_control_not_current_index_plan": true
+    },
+    "positive_control": {
+      "input_difference": "actual availability symbol ID in original public_api priority argument",
+      "complete_function_body_present": true,
+      "supported_CLI_configuration": false,
+      "source_exports_or_actual_API_changed": false
+    },
+    "original_provider": {
+      "tools_disabled": true,
+      "neutral_scratch_cwd": true,
+      "cannot_read_missing_repository_files": true
+    },
+    "style_templates_available": true,
+    "supported_missing_symbol_selector_qualified": false,
+    "full_file_generation_context_appended_to_module_page": false,
+    "decision": "Do not spend an unchanged model trial on higher budget or voice/template-only input; the sole writer must qualify a supported complete-source input or preserve the exact product gap.",
+    "no_model_prompt_index_config_service_vendor_or_export_mutation": true,
+    "original_contract_files": {
+      "core/generation/context/module_excerpts.py": {
+        "bytes": 3701,
+        "sha256": "ffeaf47d9ae64353ad3d011029a01186add2940b8448a78e7d2704e991e27568",
+        "native_installed_path": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/core/generation/context/module_excerpts.py"
+      },
+      "core/generation/context/public_api.py": {
+        "bytes": 7676,
+        "sha256": "68606093a1cf2b6c458b7c56c5ff6208650eb578fc1136aa32b4db1d82bf29c7",
+        "native_installed_path": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/core/generation/context/public_api.py"
+      },
+      "core/generation/context/contexts.py": {
+        "bytes": 10037,
+        "sha256": "ddc568c18151de9446f66d8c07f538f932f4d69b0421c78fa2fa01c5608eb71f",
+        "native_installed_path": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/core/generation/context/contexts.py"
+      },
+      "core/generation/context/assembler.py": {
+        "bytes": 52031,
+        "sha256": "9a54954c628a1026dcf5fbee86f3ccec46dca56a353900e72f82155853671213",
+        "native_installed_path": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/core/generation/context/assembler.py"
+      },
+      "core/generation/page_generator/pertype.py": {
+        "bytes": 31964,
+        "sha256": "30892c0ebf47955f5ac8e3fa321d2859fe8540bf4dcc26b2f31b4cdbd24ed018",
+        "native_installed_path": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/core/generation/page_generator/pertype.py"
+      },
+      "core/generation/templates/module_page.j2": {
+        "bytes": 4800,
+        "sha256": "2402d118e28facdd74731b9161f3cbea63e4291d169551a7d38e087932af0a2e",
+        "native_installed_path": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/core/generation/templates/module_page.j2"
+      },
+      "core/providers/llm/claude_cli.py": {
+        "bytes": 20111,
+        "sha256": "34f980721039c49d6fba493be7c8ab56b9cd82f8b39f0e0d0e69f817c335c950",
+        "native_installed_path": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/core/providers/llm/claude_cli.py"
+      },
+      "core/generation/styles/registry.py": {
+        "bytes": 6367,
+        "sha256": "1b474b3090fafc7de816114d652f37b052206eeedc31347d36b1d15514cd4af9",
+        "native_installed_path": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/core/generation/styles/registry.py"
+      }
+    }
+  },
+  "complete_safe_public_MEMORY_originals": [
+    {
+      "absolute_path": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/vendor-retirement-official-native-production-20261010T1446Z/safe-public-terminal-receipt.json",
+      "bytes": 1155,
+      "sha256": "2269e538252676cb2658b4c5c003e5c11cc8b741387e418c3e26c04239d02412",
+      "complete_safe_public_original": {
+        "observed_utc": "2026-10-10T14:48:43.267827+00:00",
+        "owner": "Agent Memory Q1.5",
+        "page_id": "kp-6e63ed3c18284426a408597410d1ca57",
+        "native_freshness": "2026-10-10T14:47:30.591395+00:00",
+        "original_native_generation_accepted": true,
+        "registered_original_consumer_exact_body_and_freshness": true,
+        "words": 235,
+        "source_count": 3,
+        "preservation": {
+          "three_original_source_rows": true,
+          "peer_models": true,
+          "all_prior_history": true,
+          "previous_native_body": true,
+          "original_credential_config": true,
+          "native_package": true,
+          "no_pending_owned_refresh": true,
+          "native_schedule_unchanged": true
+        },
+        "history_before": 1,
+        "history_after": 2,
+        "native_refresh_seconds": 119.03,
+        "official_vendor_source_changed": false,
+        "original_schedule_preserved": true,
+        "preview_checker_corrected_without_generation_replay": true,
+        "remaining_scope": "Other page semantics, original-browser, frozen history, source-policy exception and final consumer gates remain open.",
+        "all_failed_receipts_retained": true,
+        "shareable": "Metadata only. No raw quotations, source bodies, operation inputs or credentials."
+      }
+    },
+    {
+      "absolute_path": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/q5-claude-sonnet-native-2.1.296-low-20261010T1501Z/safe-public-terminal-receipt.json",
+      "bytes": 1764,
+      "sha256": "27f3814ed706788611dcf8479a7e33b1e688eeccd875c4a172025e53d3430c31",
+      "complete_safe_public_original": {
+        "observed_utc": "2026-10-10T15:04:10.761641+00:00",
+        "owner": "Agent Memory Q5.2",
+        "full_native_journey_accepted": true,
+        "client_version": "2.1.296",
+        "model": "claude-sonnet-5-5",
+        "endpoint": "https://api.modelverse.cn",
+        "supported_session_effort": "low",
+        "permission_mode": "auto",
+        "complete_source_read": true,
+        "direct_read_tools": 3,
+        "stream_after_completed_reads": true,
+        "native_cancel_then_same_session_continue": true,
+        "no_tool_replay_on_continuation": true,
+        "final_source_semantics": {
+          "source_label": "Willow Native Read-only Fixture",
+          "source_authority": "SOURCE.md",
+          "namespace_is_acl": false,
+          "empty_recall_proves_completeness": false
+        },
+        "native_session": "bf767d13-b156-4bf9-89a7-3c477ef38dcf",
+        "provider_requests": 4,
+        "elapsed_seconds": 49.213,
+        "fixed_six_sha256": "48cb75018794bcde32a50ed05e5217c632897d46fc669ca04633b10ece817406",
+        "source_sha256": "b31e86acfd2641196156331a96a52c5b6b5034ebcd4ec56de31db7eeee191240",
+        "executor_source_sha256": {
+          "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/eval/native_readonly.py": "111f5dce6390f9e1ab8944c9a48b457c88611f44123aa181ce177ee97adf4ceb",
+          "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/eval/native_cohort.py": "5a363ccd9ec2d7f5ee7eaba0045d7da0e04c76358cb2f0a401a394545126d634"
+        },
+        "original_failed_case_preserved": true,
+        "owned_native_and_runner_absent": true,
+        "temporary_original_link_absent": true,
+        "original_admission_preserved": true,
+        "vendor_source_changed": false,
+        "model_default_changed": false,
+        "compaction_and_token_savings": "not qualified by this case",
+        "remaining_cohort": "Other required current native client/model/desktop cases remain open."
+      }
+    },
+    {
+      "absolute_path": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/q5-claude-native-low-canonical-terminal-20261010T1508Z.json",
+      "bytes": 820,
+      "sha256": "d3a3aa619231117cb740a74be30cafa6255c40e31e75382f349edb9adb9f1d14",
+      "complete_safe_public_original": {
+        "observed_utc": "2026-10-10T15:08:51.296750+00:00",
+        "head": "83dd1a731eb4f9f7f5c3a5b841fc4ac8e0859be8",
+        "native_clean_canonical_fast_forward": true,
+        "owned_paths": [
+          "eval/native_readonly.py",
+          "tests/test_native_readonly.py",
+          "docs/acceptance.md",
+          "docs/superpowers/plans/2026-10-01-mem0-runtime.md"
+        ],
+        "complete_committed_lane_canonical_bytes_modes_equal": true,
+        "original_private_python_modes_restored": true,
+        "all_nonowned_paths_preserved": true,
+        "three_protected_candidates_unchanged_unpublished": true,
+        "locked_python_gate": "577 passed, 15 deselected",
+        "related_gate": "139 passed",
+        "ruff_check_format_and_original_prettier_second_pass": true,
+        "owned_native_runner_and_link_absent": true,
+        "no_remote_push_claimed": true,
+        "original_failed_evidence_preserved": true
+      }
+    }
+  ],
+  "independent_registered_MEMORY_page_read": {
+    "id": "kp-6e63ed3c18284426a408597410d1ca57",
+    "title": "Native-source convergence and vendor modification retirement",
+    "last_updated_at": "2026-10-10T14:47:30.591395+00:00",
+    "word_count": 235,
+    "body_bytes": 2102,
+    "excerpt_bullets": 3,
+    "complete_read": true,
+    "matches_owner_counts_and_freshness": true,
+    "private_original_or_excerpt_body_in_this_record": false,
+    "source_faithful_quotation_check": "qualified by original source owner, not independently read by Root",
+    "private_row_history_preservation": "owner-attributed",
+    "whole_vendor_restoration_claimed": false
+  },
+  "independent_MEMORY_local_source": {
+    "head": "83dd1a731eb4f9f7f5c3a5b841fc4ac8e0859be8",
+    "vendor_page_prior_commit": "f470e911a856c48d1c65f8dfaeba8197bad89224",
+    "complete_git_canonical_lane_files": {
+      "docs/acceptance.md": {
+        "bytes": 564033,
+        "sha256": "d3762a57835002951f955c2cafb0ff5ffce4fb780ffa3335a071822c24066849",
+        "canonical_and_lane_mode": "0644",
+        "complete_git_canonical_lane_equal": true
+      },
+      "docs/superpowers/plans/2026-10-01-mem0-runtime.md": {
+        "bytes": 81400,
+        "sha256": "fcce48ff102aeffea21a79b528ec2dabdd37b923db6f5a14c1d9051b20ce7ec3",
+        "canonical_and_lane_mode": "0644",
+        "complete_git_canonical_lane_equal": true
+      },
+      "eval/native_readonly.py": {
+        "bytes": 26052,
+        "sha256": "111f5dce6390f9e1ab8944c9a48b457c88611f44123aa181ce177ee97adf4ceb",
+        "canonical_and_lane_mode": "0600",
+        "complete_git_canonical_lane_equal": true
+      },
+      "tests/test_native_readonly.py": {
+        "bytes": 26401,
+        "sha256": "8df9f7ee7875726460fb6f030627fec1b12f88cf9bc56454333ead2d6eba6024",
+        "canonical_and_lane_mode": "0600",
+        "complete_git_canonical_lane_equal": true
+      }
+    },
+    "remote_publication_claimed": false,
+    "original_CLI_version": "2.1.296",
+    "original_help_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "executor_only_supplies_validated_per_case_effort": true,
+    "fixed_model_request_time_no_write_admission_preserved": true,
+    "original_python_0600_modes_preserved": true
+  },
+  "MEMORY_native_Claude_journey_owner_report": {
+    "client": "2.1.296",
+    "model": "claude-sonnet-5-5",
+    "endpoint": "https://api.modelverse.cn",
+    "only_changed_native_route": "explicit per-session --effort low",
+    "complete_source_and_Doctor_Recall_reads": true,
+    "stream_cancel_same_session_continue_without_tool_replay": true,
+    "final_source_semantics_accepted": true,
+    "elapsed_seconds": 49.213,
+    "provider_requests": 4,
+    "default_effort_failure_remains_failed": true,
+    "default_model_credentials_policy_vendor_budget_changed": false,
+    "locked_gate": "577 passed, 15 deselected",
+    "related_gate": "139 passed",
+    "owned_native_runner_and_temporary_link_absent": true,
+    "test_XML_or_private_process_identities_independently_read": false,
+    "Root_did_not_replay_model_or_test": true,
+    "compaction_or_model_token_savings_qualified": false,
+    "all_client_combinations_accepted": false
+  },
+  "failure_attribution": [
+    {
+      "operation": "pure compute_public_api control",
+      "original_failure": "TypeError: compute_public_api() takes 3 positional arguments but 4 were given",
+      "cause": "Root caller supplied obsolete fourth source-map argument",
+      "corrected": "original three-argument source-only control exits 0",
+      "model_or_state_effect": false
+    },
+    {
+      "operation": "V8 page metadata derivation",
+      "original_failure": "ReferenceError: TextEncoder is not defined",
+      "cause": "Root used unavailable orchestration helper",
+      "corrected": "explicit Unicode byte counting yields 2102 bytes, 235 words and three quote bullets",
+      "private_body_indexed_or_published": false
+    },
+    {
+      "operation": "record edit orchestration",
+      "original_failure": "SyntaxError: Unexpected identifier generate",
+      "cause": "Root unescaped backticks in JavaScript template literal",
+      "corrected": "record creation and exact native patch separated",
+      "effects_before_failure": false
+    },
+    {
+      "operation": "prior public remote metadata check",
+      "original_failure": "curl exit 56",
+      "cause": "transport not classified further",
+      "corrected_different_native_consumer": "bounded original gh API reads exact main 0e14f8f03881467c9bebf7e3f6a02f8fc63773a3",
+      "same_failure_retried": false
+    }
+  ],
+  "preservation_preflight": {
+    "source_files": 3188,
+    "public_library_objects": 1844,
+    "library_scope_exclusions": [
+      ".git",
+      ".build",
+      ".venv",
+      "__pycache__",
+      "node_modules",
+      ".DS_Store",
+      "*.pyc",
+      "*.pyo"
+    ],
+    "literal_links": 723,
+    "native_skills_sha256": "388de0ddee32cdeb5a0d83f3c2c93be951486587b905363adc066cbe31d03bd6",
+    "native_agents_sha256": "1296637e53a74b471eeb31131f82159c01ed80596f8b806e0b7a2752dbd7c6bc",
+    "exact_owned_stage": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261010-repowise-evidence-memory-page-closeout",
+    "original_parent_inode": 3212766736,
+    "no_foreign_build_or_private_state_equality_claim": true
+  },
+  "unproved": [
+    "RepoWise full module/CLI/concept/onboarding coverage and 96 templates/four stale aggregates",
+    "Complete-body embedding and source/vector restoration",
+    "Retained Hermes command/content/consent and useful final",
+    "MEMORY browser/remaining pages/history and installed source-policy/upstream transition",
+    "All current client/model combinations and stable natural triggering",
+    "Installed ETHOS task-artifact completion and remaining live software recovery",
+    "This batch signed publication/remote readback and cleanup until terminal native checks"
+  ],
+  "next_action": "Freeze accepted and failed unchanged scopes. The RepoWise writer qualifies missing semantic input; MEMORY advances remaining combinations/source transition. Root closes this two-file public-source batch before another.",
+  "review_date_utc": "2026-10-11",
+  "whole_goal_complete": false,
+  "source_prepublication_acceptance": {
+    "original_deno_fmt_check_fmt_exits": [
+      0,
+      0,
+      0
+    ],
+    "second_pass_all_declared_files_unchanged": true,
+    "unchanged_19_test_spacing_suite_not_replayed": true,
+    "unrelated_source_files_equal": 3187,
+    "public_library_objects_equal": 1844,
+    "literal_link_identities_equal": 723,
+    "native_inventories_equal": true,
+    "eight_required_outcome_headings_equal": true,
+    "original_parent_inode_equal": true,
+    "signed_publication_remote_readback_and_cleanup_not_yet_asserted": true
+  }
+}
