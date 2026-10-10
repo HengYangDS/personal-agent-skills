@@ -13,12 +13,15 @@ The accepted Agent Reach single-file update leaves nine complete publisher files
   The bounded current-source repair and bilingual searches remain accepted.
   Original four-concept generation wrote all four selected complete bodies
   for `5ccb59b09523`; 97 pages remain unwritten. Its [independent full-body review](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-four-body-semantic-rejection.json)
-  remains historical failure evidence. The later [two-page complete review and
-  supported native English-style qualification](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-semantic-and-style-acceptance.json)
-  accept corrected PortableGit, GitHub and skills.sh descriptions at those
-  exact source boundaries, but reject the merged messaging/frontend Gateway,
-  PM-as-Agent-entry claim and Chinese operational prose. No complete CLI
-  lifecycle or generated English quality is inferred. The four HTTP 404 embedding
+  remains historical failure evidence. The [preceding two-page review](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-semantic-and-style-acceptance.json)
+  rejects the older merged Gateway and Chinese operational prose. The [current
+  English two-page output and actual native overview response](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-english-content-current-acceptance.json)
+  now qualify English prose, distinct messaging/frontend gateways and corrected
+  PortableGit/GitHub/skills.sh descriptions. Current complete overview v5
+  (10,096 bytes) equals the actual original service result; Key Concepts v4
+  (6,042 bytes) separates PM provisioning from runtime turns. Cross-backend
+  shared-state wording, full concept/lifecycle coverage and whole-index quality
+  remain unqualified. The four HTTP 404 embedding
   failures are now repaired by the [original scoped native operation](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-native-repair-recovery-acceptance.json);
   complete current overview availability and scratch recovery are accepted at
   their exact public-read boundaries, not generated accuracy or search ranking.
@@ -154,6 +157,24 @@ the original custodian was informed. This batch uses an exact public-result
 allowlist, does not republish those private digests and does not claim private
 store acceptance from that read.
 
+The materially changed original English-style generation then exits 0 in
+261.539 seconds. Its [complete current output and actual service read](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-english-content-current-acceptance.json)
+preserve overview v5 (10,096 bytes) and Key Concepts v4 (6,042 bytes), with both
+complete source selections untruncated. The English requirement and previous
+messaging/frontend Gateway merge are now closed at these selected output
+boundaries. Original shipped ToolHive `get_overview(include=["content"])`
+returns the exact complete current overview with exit 0 and `isError=false`;
+its independent public owner copy matches. The native response still carries
+an omission reference outside the complete essay. Current Key Concepts
+expressly separates PM provisioning from Agent turns; Root retracts the
+earlier PM-entry false positive rather than asking for another generation.
+The overview's shared configuration/session sentence is accepted only within
+one `(connection, profile)` owner, not across independent backends; native
+source declares remote `state.db` ownership. MemoryProvider/toolset coverage,
+the whole CLI lifecycle, whole-index freshness/provenance, real consent and
+warm-Codex discovery remain open. Current numeric-vector/store preservation
+still awaits the original writer's exact public receipt, not Root private reads.
+
 Native overview/key-concept complete-source
 selection is qualified without increasing the 48,000-token evidence budget;
 the separate How It Works qualification proves only complete boundary inputs,
@@ -177,12 +198,13 @@ Persistent current-user cutover, shared loaded-code replacement, all-project con
 Hermes Agent remains the sole existing RepoWise/MCP configuration writer.
 Review 2026-10-10: the exact four-vector repair, full current overview response
 and native scratch recovery/cleanup are now closed at their declared boundaries.
-MEMORY has released its native cutover request. Complete overview v4 and Key
-Concepts v3 are now independently reviewed and remain semantically rejected.
-The original writer owns the supported `english-source` changed-input batch,
-then supplies complete new bodies and current actual-response/vector evidence.
-Root qualifies their English prose and distinct messaging/frontend/PM owners;
-it does not repeat accepted vector repair, recovery or service lifecycle.
+MEMORY has released its native cutover request. Complete current overview v5
+and Key Concepts v4 now qualify the supported English style and corrected
+gateway/PM boundaries; actual original service returns the exact overview.
+The original writer supplies current vector/preservation/cleanup evidence and
+finishes the genuine useful-task/consent journey. Keep state ownership scoped
+to `(connection, profile)`; do not regenerate valid pages for Root's retracted
+PM false positive or repeat accepted vector repair, recovery or lifecycle.
 Preserve `getting_started`; do not re-run unchanged How It Works until a genuinely
 broader original flow/tour or supported native scope is qualified. Its current
 CUA trace is explicitly subsystem-only. Keep 97 unwritten pages, source quality,

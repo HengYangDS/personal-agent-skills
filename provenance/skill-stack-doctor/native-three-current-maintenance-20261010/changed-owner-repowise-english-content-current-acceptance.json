@@ -1,0 +1,315 @@
+{
+  "record_type": "Complete current English generated bodies and actual native overview response with selective semantic acceptance",
+  "at_utc": "2026-10-10T00:19:07.550545+00:00",
+  "source_preimage_HEAD": "173eeb280ec5622d1e106cd3ae5204eaccb77583",
+  "sole_RepoWise_configuration_generation_store_owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+  "Root_operation": "Original shipped ToolHive mcp call on the existing admitted service; exact public body/metadata/log review only. No new model request, store or recovery reads, service restart or lifecycle replay.",
+  "changed_native_generation": {
+    "owner_result": {
+      "observed_at_utc": "2026-10-10T00:04:09.930832+00:00",
+      "command": [
+        "/Users/yheng/.local/bin/repowise",
+        "generate",
+        "/Users/yheng/.hermes/hermes-agent",
+        "--page",
+        "repo_overview:hermes-agent",
+        "--page",
+        "onboarding:onboarding/key_concepts",
+        "--cascade",
+        "none",
+        "--provider",
+        "claude_cli",
+        "--model",
+        "claude-opus-5-5",
+        "--concurrency",
+        "1",
+        "--yes",
+        "--verbose"
+      ],
+      "owned_PID": 27968,
+      "exit": 0,
+      "deadline_seconds": 1800,
+      "deadline_reached": false,
+      "elapsed_seconds": 261.539,
+      "log_path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-original-English-style-generate-20261010T0005Z.log",
+      "log_sha256": "3da58818c1eb031480337041f80164ef29f8c462bf8bf40c4fb09afc63499f03",
+      "source_config_sha256": "bf3e11b99c84d3322c43416add66c3374809e6edf6a17d827789713e890b3a10",
+      "native_style_fingerprint": "88f5cd78be1f0f69",
+      "exact_recovery_receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-current-recovery-created-20261009T2348Z.json",
+      "no_extra_recovery_copy": true,
+      "output_accuracy_not_inferred_from_exit": true,
+      "whole_goal_complete": false
+    },
+    "original_style_fingerprint": "88f5cd78be1f0f69",
+    "original_PID_27968_absent": true,
+    "unwritten_pages": 97,
+    "stale_pages": 2,
+    "exit_is_not_quality": true
+  },
+  "complete_pages": [
+    {
+      "page_id": "repo_overview:hermes-agent",
+      "version": 5,
+      "content_bytes": 10096,
+      "sha256": "59ab7342eb9f8ef3ec6e58dc51a2f0df4f323c09cd4e21aa3954cb3689e4b247",
+      "source_hash": "c228aef0460e543ccbfe665650207130645265f5759197f061314ffe7c00f656",
+      "complete_body_read": true,
+      "complete_owner_public_body_equal": true,
+      "stop_reason": "end_turn",
+      "native_style": "english-source",
+      "source_evidence": {
+        "page_key": "repo_overview",
+        "token_budget": 48000,
+        "estimated_tokens": 15403,
+        "included": [
+          {
+            "path": "apps/desktop/src/api/client.ts",
+            "truncated": false
+          },
+          {
+            "path": "README.md",
+            "truncated": false
+          },
+          {
+            "path": "hermes_cli/subcommands/gateway.py",
+            "truncated": false
+          },
+          {
+            "path": "tui_gateway/entry.py",
+            "truncated": false
+          }
+        ],
+        "skipped": []
+      },
+      "native_content_prefix2000chars_sha256": "03ce62c1e99f65916d637b1873fc0b04005e8e6f1c39a80e483773db47c2bc11"
+    },
+    {
+      "page_id": "onboarding:onboarding/key_concepts",
+      "version": 4,
+      "content_bytes": 6042,
+      "sha256": "de1f3d727267947e6efa20df1a917b6f54078d3572d69a225c08b0b4e02efe5f",
+      "source_hash": "01f8d170056b6834f071afea34f45bd13158c1212015527d4da60dcdb650d93b",
+      "complete_body_read": true,
+      "complete_owner_public_body_equal": true,
+      "stop_reason": "end_turn",
+      "native_style": "english-source",
+      "source_evidence": {
+        "page_key": "onboarding/key_concepts",
+        "token_budget": 48000,
+        "estimated_tokens": 43817,
+        "included": [
+          {
+            "path": "agent/memory_provider.py",
+            "truncated": false
+          },
+          {
+            "path": "tools/skills_hub_skillssh.py",
+            "truncated": false
+          },
+          {
+            "path": "toolsets.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/session_persistence.py",
+            "truncated": false
+          },
+          {
+            "path": "tools/skills_hub_github.py",
+            "truncated": false
+          },
+          {
+            "path": "pm/packages.py",
+            "truncated": false
+          }
+        ],
+        "skipped": []
+      },
+      "native_content_prefix2000chars_sha256": "aa242586509d9b686fd5ff1e7cd58058b1fa48959a46e63eaa08a204fd242b03"
+    }
+  ],
+  "accepted_changes": [
+    {
+      "subject": "English prose",
+      "result": "Both complete current pages are in English and use full narrative prose, not substituted short cards. This qualifies the supported original style at the selected two-page output boundary."
+    },
+    {
+      "subject": "Messaging versus frontend gateway",
+      "result": "Current overview explicitly distinguishes the messaging process from the TUI JSON-RPC server and separately explains frontend REST/stdio transports. The previous one-process claim is no longer the current text.",
+      "source": [
+        "README.md:115,147",
+        "gateway/run.py:1-4",
+        "tui_gateway/entry.py:36-43"
+      ]
+    },
+    {
+      "subject": "PortableGit and Skills Hub",
+      "result": "Current complete concepts retain source-grounded Windows-only provisioning and skills.sh-discovery/GitHub-acquisition separation.",
+      "source": [
+        "pm/packages.py:648-667",
+        "tools/skills_hub_skillssh.py:61-65,96-119"
+      ]
+    },
+    {
+      "subject": "PM opening qualification",
+      "result": "The full current concept no longer says pm/cli.py converges into the same Agent loop, and its connection section expressly separates provisioning from turn runtime. PM is a legitimate maintenance entry for the repository. Do not label that revised opening a proved fact failure or regenerate solely for it.",
+      "source": [
+        "pm/cli.py:1,800-844"
+      ]
+    }
+  ],
+  "actual_original_service": {
+    "command": [
+      "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+      "mcp",
+      "call",
+      "get_overview",
+      "--server",
+      "repowise-hermes-readonly",
+      "--args",
+      "{\"include\":[\"content\"]}",
+      "--format",
+      "json",
+      "--timeout",
+      "20s"
+    ],
+    "owned_PID": 95132,
+    "owned_process_now_absent": true,
+    "native_exit": 0,
+    "native_isError": false,
+    "complete_response_bytes": 45759,
+    "complete_response_sha256": "453a804372592c07637242fbc1907907c2e7abd60c6827b94653fbe00933337b",
+    "complete_overview_bytes": 10096,
+    "complete_overview_sha256": "59ab7342eb9f8ef3ec6e58dc51a2f0df4f323c09cd4e21aa3954cb3689e4b247",
+    "exact_public_owner_body_equal": true,
+    "running_Codex_tool_catalog_refreshed": false,
+    "annotations_patched": false,
+    "remaining_omission_reference": "[repowise#00304036c81a: 93 lines omitted (~1027 tokens); restore: repowise expand 00304036c81a]",
+    "full_essay_equal_does_not_prove_full_response_unomitted": true
+  },
+  "remaining_scope_qualification": [
+    {
+      "claim": "Every surface reads the same profile configuration and session store",
+      "qualification": "Only surfaces routed to the same (connection, profile) owner can share its authoritative state. Native client source declares separate remote state.db ownership and explicit scope keys; cross-backend/shared-global-store is not accepted.",
+      "source": [
+        "apps/desktop/src/api/client.ts:84-105",
+        "apps/desktop/src/api/client.ts:152-157",
+        "apps/desktop/src/api/client.ts:238-249"
+      ],
+      "whole_overview_semantics_not_unconditionally_accepted": true
+    },
+    {
+      "subject": "Concept completeness",
+      "qualification": "The complete new page still scopes MemoryProvider/toolset owners as outside native candidate selection; five described symbols are not whole-product concept coverage."
+    },
+    {
+      "subject": "How It Works",
+      "qualification": "The unchanged CUA/Langfuse trace remains subsystem-only; a full CLI-to-agent-to-tools-to-persistence narrative is still required."
+    },
+    {
+      "subject": "Index/usefulness",
+      "qualification": "Whole-index provenance/freshness, real consent and warm-Codex discovery remain open; 97 unwritten and 2 stale pages are not relabelled complete."
+    }
+  ],
+  "caller_corrections_preserved": {
+    "context_metadata_parser_failure": "The first selective parse assumed metadata was already a dict and returned AttributeError. Native owner receipt stores metadata as JSON text; the corrected parser decodes it without source/service mutation.",
+    "prior_PM_error_claim_retracted": true,
+    "no_unchanged_generation_requested": true
+  },
+  "current_public_source_contracts": [
+    {
+      "path": "README.md",
+      "bytes": 16924,
+      "sha256": "c8c3009b1cf6e8d6e48e96a9b4c549d9ab0c86fdaffd91b19f3e9d9b37d93d9d"
+    },
+    {
+      "path": "gateway/run.py",
+      "bytes": 326667,
+      "sha256": "a3f05d3b91ed23fdab2946c050619cce822b8c483e6f5dde75cf17c11e8a5ffe"
+    },
+    {
+      "path": "tui_gateway/entry.py",
+      "bytes": 16906,
+      "sha256": "be1da5978e6b85847658f2e5f7a2d2578e04329ef9056c092e4fed2ec92e6273"
+    },
+    {
+      "path": "pm/cli.py",
+      "bytes": 38367,
+      "sha256": "854ab5b55fae4333a247fcf135832a6e60d672c8a31d40add32dfb668065c5e1"
+    },
+    {
+      "path": "pm/packages.py",
+      "bytes": 55574,
+      "sha256": "54c4b99dee9f713e0b4514f10d2e157b47c05015f690a999c99bcd4cc21e585c"
+    },
+    {
+      "path": "apps/desktop/src/api/client.ts",
+      "bytes": 15183,
+      "sha256": "59689ef1367065744e58b56fce35ce128b40ed9afec9c381bb56e5cb16900e6b"
+    }
+  ],
+  "complete_public_manifest": [
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-complete-onboarding-onboarding-key_concepts-English-style-20261010T0012Z.md",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-english-concepts-v4.md",
+      "bytes": 6042,
+      "sha256": "de1f3d727267947e6efa20df1a917b6f54078d3572d69a225c08b0b4e02efe5f",
+      "mode": "0644"
+    },
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-complete-English-style-readback-20261010T0012Z.json",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-english-owner-complete-readback.json",
+      "bytes": 10168,
+      "sha256": "66f77a74480dbf5b80c4e7de63f87229fce2414a9a917ba81c76d0d5cb9647bf",
+      "mode": "0644"
+    },
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-original-English-style-generate-result-20261010T0005Z.json",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-english-native-generation-result.json",
+      "bytes": 1391,
+      "sha256": "45096de52eed1c18ce59ba01e3c0e8aab8bb228e0cd8ff9337bdf58e97a4d9ff",
+      "mode": "0644"
+    },
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-original-English-style-generate-20261010T0005Z.log",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-english-native-generation.log",
+      "bytes": 15145,
+      "sha256": "3da58818c1eb031480337041f80164ef29f8c462bf8bf40c4fb09afc63499f03",
+      "mode": "0644"
+    },
+    {
+      "source": "Original native actual service call capture",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-english-overview-actual-response.json",
+      "bytes": 45759,
+      "sha256": "453a804372592c07637242fbc1907907c2e7abd60c6827b94653fbe00933337b",
+      "mode": "0644"
+    },
+    {
+      "source": "Original native actual service call capture",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-english-overview-actual-readback.json",
+      "bytes": 1250,
+      "sha256": "1b83f142ab318bd9676931362e2ee4d75741cb25575a3bc7ff471b94954b413e",
+      "mode": "0644"
+    },
+    {
+      "source": "Original native actual service call capture",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-english-overview-actual.md",
+      "bytes": 10096,
+      "sha256": "59ab7342eb9f8ef3ec6e58dc51a2f0df4f323c09cd4e21aa3954cb3689e4b247",
+      "mode": "0644"
+    },
+    {
+      "source": "Original native actual service call capture",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-english-overview-actual.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0644"
+    }
+  ],
+  "owner_private_vector_acceptance": "Pending delivery at this record; exact public body-prefix hashes are retained, no Root live/private numeric-vector checks.",
+  "next_executable_action": "Consume only original writer current-vector/current-response and preservation/cleanup evidence. Preserve valid English/Gateway improvements, qualify the owner-scoped state wording, and advance broader source/useful-task/consent requirements without another unchanged generation.",
+  "review_date": "2026-10-10",
+  "parent_inode_preserved": 3251130151,
+  "no_disposable_resources_created": true,
+  "whole_goal_complete": false
+}
