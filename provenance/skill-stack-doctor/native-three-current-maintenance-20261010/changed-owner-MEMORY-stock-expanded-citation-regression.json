@@ -1,0 +1,35 @@
+{
+  "owner": "Q1 stock complete-original expand-to-done provenance regression",
+  "native_version": "0.10.3",
+  "native_source": "/Users/yheng/Library/Application Support/uv/tools/hindsight-embed/lib/python3.13/site-packages/hindsight_api/engine/reflect/agent.py",
+  "native_source_sha256": "cc81c33c2038d734c46a684d99d0f583088820fd48be3217e55e9cddd6fff680",
+  "native_source_unchanged": true,
+  "real_inference": false,
+  "production_writes": false,
+  "vendor_changes": false,
+  "input_count": 2,
+  "observations": {
+    "requested_done_ids": [
+      "7f62514b-d718-4a26-a55c-66f0801a7bf7",
+      "4e6bcbdd-861a-48fc-9047-aeb887e01a92"
+    ],
+    "used_memory_ids": [
+      "7f62514b-d718-4a26-a55c-66f0801a7bf7"
+    ],
+    "provider_calls": 3,
+    "standalone_provider_calls": 0,
+    "successful_expand_count": 1,
+    "tool_trace_names": [
+      "recall",
+      "expand"
+    ],
+    "result_preserved_complete": true
+  },
+  "tests_run": 1,
+  "failures": 1,
+  "errors": 0,
+  "passed": false,
+  "test_receipt": "test_successfully_expanded_original_retains_its_native_citation (__main__.NativeExpandCitationRegression.test_successfully_expanded_original_retains_its_native_citation) ... FAIL\n\n======================================================================\nFAIL: test_successfully_expanded_original_retains_its_native_citation (__main__.NativeExpandCitationRegression.test_successfully_expanded_original_retains_its_native_citation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/opt/homebrew/Cellar/python@3.13/3.13.16/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py\", line 119, in run\n    return self._loop.run_until_complete(task)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/opt/homebrew/Cellar/python@3.13/3.13.16/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/base_events.py\", line 726, in run_until_complete\n    return future.result()\n           ~~~~~~~~~~~~~^^\n  File \"<stdin>\", line 23, in test_successfully_expanded_original_retains_its_native_citation\nAssertionError: Lists differ: ['7f62514b-d718-4a26-a55c-66f0801a7bf7'] != ['7f62514b-d718-4a26-a55c-66f0801a7bf7', '4e6bcbdd-861a-48fc-9047-aeb887e01a92']\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n'4e6bcbdd-861a-48fc-9047-aeb887e01a92'\n\n- ['7f62514b-d718-4a26-a55c-66f0801a7bf7']\n+ ['7f62514b-d718-4a26-a55c-66f0801a7bf7', '4e6bcbdd-861a-48fc-9047-aeb887e01a92'] : Stock finalization dropped the successfully expanded, source-authorized second original ID.\n\n----------------------------------------------------------------------\nRan 1 test in 0.162s\n\nFAILED (failures=1)\n",
+  "native_gap_confirmed": true,
+  "ended_at": "2026-10-10T02:19:43.970578+00:00"
+}
