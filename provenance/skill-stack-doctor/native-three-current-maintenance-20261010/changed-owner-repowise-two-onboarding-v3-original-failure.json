@@ -1,0 +1,63 @@
+{
+  "observed_at_utc": "2026-10-10T01:38:50.510843+00:00",
+  "scope": "Exact native two-onboarding generation; execution and nonselected data preserved, prose acceptance failed",
+  "native_generation_exit": 0,
+  "pages_generated": 2,
+  "generation_seconds": 288.7,
+  "total_tokens": 188428,
+  "failure_reasons": [
+    {
+      "page": "onboarding:onboarding/how_it_works",
+      "claim": "tool guardrail / post-tool persistence / compression always continue",
+      "actual": "agent/turn_tool_round.py:168-190 and217-218 return break under those guards"
+    },
+    {
+      "page": "onboarding:onboarding/how_it_works",
+      "claim": "every exit goes through finalize_turn or typed result",
+      "actual": "agent/conversation_loop.py:1642,1646,1656,1668 early returns and facade BaseException re-raises prevent that universal claim"
+    },
+    {
+      "page": "onboarding:onboarding/getting_started",
+      "claim": "test runner probes .venv/venv for pytest",
+      "actual": "scripts/run_tests.sh:53-73 honors explicit nonactivated HERMES_PYTHON or native activation/testenv re-exec; no implicit .venv scan"
+    }
+  ],
+  "other_limits": [
+    "Core turn now covered but CLI/Desktop entry call source was not selected",
+    "Phase headings do not meet user semantic-heading requirement",
+    "15,886 unchanged vectors prove preservation, not newly-generated prose semantic embedding",
+    "Overview v5 and Key Concepts v4 prose preserved, native cascade marks both stale"
+  ],
+  "evidence": [
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-stale-onboarding-generation-start-20261010T0121Z.json",
+      "sha256": "1630d18ee04f95b7b14eba05f9d0efca8e3723c8496fa8e25c596d803f4d37ed"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-stale-onboarding-generation-20261010T0121Z.log",
+      "sha256": "a14abca521c9b192d1ab6fc9465256b7467c9aabb2ae2595507fdf3afc1d4111"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-stale-onboarding-generation-20261010T0121Z.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-onboarding-current-complete-bodies-vector-acceptance-20261010T0131Z.json",
+      "sha256": "7d3d4bfa997a62bb2ac5de82ea471c903232b97319d76d61f64cbcf66d0b5753"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-onboarding-current-SQL-preservation-20261010T0136Z.json",
+      "sha256": "1e95473ab32b20ae377ef53bf2d48f8b27bd22bd4d29db02cda55f14ba66a4c9"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-stale-onboarding-current-MCP-tour-20261010T0130Z.json",
+      "sha256": "4fc688ffc598b1674a93c3d819590d09d396245da02a349b97a52d448d5a1e4a"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-onboarding-current-doctor-20261010T0138Z.json",
+      "sha256": "93b2fcfd33747039c36ccb2a7b2ad56e6052aeab244a4e6dddf56b40724b8c6a"
+    }
+  ],
+  "recovery_consumer": "Keep exact current native SQLite/vector recovery until corrected source/prose/consumer batch qualifies; unique failed v3 bodies and receipts remain evidence",
+  "whole_goal_complete": false
+}

@@ -1,0 +1,130 @@
+{
+  "ok": false,
+  "checks": [
+    {
+      "name": "Git repository",
+      "ok": true,
+      "detail": "/Users/yheng/.hermes/hermes-agent"
+    },
+    {
+      "name": ".repowise/ directory",
+      "ok": true,
+      "detail": "/Users/yheng/.hermes/hermes-agent/.repowise"
+    },
+    {
+      "name": "Post-commit hook",
+      "ok": true,
+      "detail": "not installed; the index updates only when you run 'repowise update' ('repowise hook install' turns auto-sync on)"
+    },
+    {
+      "name": "Database",
+      "ok": true,
+      "detail": "15886 pages"
+    },
+    {
+      "name": "state.json",
+      "ok": true,
+      "detail": "last_sync: 5ccb59b0"
+    },
+    {
+      "name": "Store format",
+      "ok": true,
+      "detail": "Current"
+    },
+    {
+      "name": "Providers",
+      "ok": true,
+      "detail": "Implementations loaded: anthropic, claude_cli, codex_cli, deepseek, edenai, gemini, kimi, litellm, mock, ollama, openai, opencode, openrouter"
+    },
+    {
+      "name": "Provider config",
+      "ok": true,
+      "detail": "No misconfigured provider keys"
+    },
+    {
+      "name": "LLM provider",
+      "ok": true,
+      "detail": "None configured \u2014 prose degrades to a structural wiki; set a key or pass --provider"
+    },
+    {
+      "name": "Hosted account",
+      "ok": true,
+      "detail": "Not signed in (optional: repowise login). Publish this repo free: repowise publish"
+    },
+    {
+      "name": "Stale pages",
+      "ok": false,
+      "detail": "2 stale (2 model-written) \u2014 content no longer matches its current inputs or generation selection. `repowise generate --stale` is the cheaper refresh for model-written pages that are still selected. `repowise update --full` performs the authoritative reconciliation and retires pages no longer selected. `--repair` only fixes store drift."
+    },
+    {
+      "name": "SQL \u2194 Vector Store",
+      "ok": true,
+      "detail": "in sync"
+    },
+    {
+      "name": "SQL \u2194 FTS Index",
+      "ok": true,
+      "detail": "in sync"
+    },
+    {
+      "name": "Coordinator drift",
+      "ok": true,
+      "detail": "SQL=15888, Vector=15886, Drift=0.0%"
+    },
+    {
+      "name": "Distill config",
+      "ok": true,
+      "detail": "valid"
+    },
+    {
+      "name": "Omission store",
+      "ok": true,
+      "detail": "0.5 MB (cap 50 MB)"
+    },
+    {
+      "name": "Distill rewrite hook",
+      "ok": true,
+      "detail": "not installed (opt-in: repowise hook rewrite install)"
+    },
+    {
+      "name": "Claude Code MCP entry",
+      "ok": true,
+      "detail": "not registered (repowise init registers it)"
+    },
+    {
+      "name": "MCP server responds",
+      "ok": true,
+      "detail": "not registered - nothing to launch"
+    },
+    {
+      "name": "Agent: claude-code",
+      "ok": true,
+      "detail": "repowise is not registered with Claude Code."
+    },
+    {
+      "name": "Agent: codex",
+      "ok": true,
+      "detail": "The distill rewrite hook is not installed for Codex."
+    },
+    {
+      "name": "Agent: vscode",
+      "ok": true,
+      "detail": "VS Code wiring is workspace-local; run this from a repo to check it."
+    },
+    {
+      "name": "Agent: cursor",
+      "ok": true,
+      "detail": "Cursor wiring is workspace-local; run this from a repo to check it."
+    },
+    {
+      "name": "Agent: opencode",
+      "ok": true,
+      "detail": "OpenCode is not wired at user scope; workspace wiring is repo-local, so run this from a repo to check that half."
+    },
+    {
+      "name": "Agent: hermes",
+      "ok": true,
+      "detail": "Hermes is not wired at user scope; the managed AGENTS.md block is repo-local, so run this from a repo to check that half."
+    }
+  ]
+}

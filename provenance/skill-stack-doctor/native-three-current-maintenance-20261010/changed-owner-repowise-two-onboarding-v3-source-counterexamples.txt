@@ -1,0 +1,385 @@
+Public current source counterexamples for the two complete native-generated v3 onboarding pages.
+No private database, credential, recovery body or full desktop record is included.
+
+/Users/yheng/.hermes/hermes-agent/agent/turn_tool_round.py
+
+76: 
+77:     _tvv = validate_tool_calls(
+78:         agent, assistant_message, finish_reason, messages=messages,
+79:         conversation_history=conversation_history, api_call_count=api_call_count,
+80:         effective_task_id=effective_task_id,
+81:     )
+82:     if _tvv.action == "return":
+83:         return _verdict("return", _tvv.result)
+84:     if _tvv.action == "continue":
+85:         return _verdict("continue")
+86: 
+87:     # Normalize only this unpersisted turn. Each local bridge entry must pass
+
+125:         ]
+126: 
+127:     # Persist the tool-call turn before any tool side effects so resume sees the executed
+128:     # block if a destructive tool restarts Hermes.
+129:     try:
+130:         _tool_turn_persisted = agent._flush_messages_to_session_db(messages, conversation_history)
+131:     except Exception as exc:
+132:         _tool_turn_persisted = False
+133:         from hermes_state import classify_persistence_error
+134:         agent._last_persistence_error_cause = classify_persistence_error(exc)
+135:         logger.warning(
+136:             "Incremental tool-call persistence failed before execution "
+137:             "(session=%s): %s",
+138:             agent.session_id or "none",
+139:             exc,
+140:         )
+141: 
+142:     if _tool_turn_persisted is False:
+143:         # Canonical append failed: never project the row or run tools from process-only
+144:         # state; break rather than retry. No recorded cause means genuinely unknown.
+145:         if getattr(agent, "_last_persistence_error_cause", None) is None:
+146:             agent._last_persistence_error_cause = "unknown"
+147:         _turn_exit_reason = "session_persistence_failed"
+148:         final_response = ""
+149:         failed = True
+150:         return _verdict("break")
+151: 
+
+163:     agent._execute_tool_calls(assistant_message, messages, effective_task_id, api_call_count)
+164:     from hermes_cli.observability.shared_metrics_harness import finish_tool_round
+165: 
+166:     finish_tool_round(agent)
+167: 
+168:     if getattr(agent, "_incremental_persistence_failed", False):
+169:         # Tool result could not be made canonical: never send the in-memory result to
+170:         # the model or project later events from this turn.
+171:         _turn_exit_reason = "session_persistence_failed"
+172:         final_response = ""
+173:         failed = True
+174:         return _verdict("break")
+175: 
+176:     if agent._tool_guardrail_halt_decision is not None:
+177:         decision = agent._tool_guardrail_halt_decision
+178:         _turn_exit_reason = "guardrail_halt"
+179:         final_response = agent._toolguard_controlled_halt_response(decision)
+180:         agent._emit_diagnostic_status(f"⚠️ Tool guardrail halted {decision.tool_name}: {decision.code}")
+181:         append_message(messages, {"role": "assistant", "content": final_response})
+182:         # Emit the halt so it isn't mistaken for a crash; the stream callback is still
+183:         # alive, so SSE/TUI clients see the explanation.
+184:         if final_response:
+185:             agent._safe_print(f"\n{final_response}\n")
+186:             if agent.stream_delta_callback:
+187:                 with suppress(Exception):
+188:                     agent.stream_delta_callback(final_response)
+189:                     agent.stream_delta_callback(None)
+190:         return _verdict("break")
+191: 
+
+202:     _ptc = compress_after_tool_results(
+203:         agent, messages=messages, system_message=system_message, user_message=user_message,
+204:         active_system_prompt=active_system_prompt, conversation_history=conversation_history,
+205:         compression_attempts=compression_attempts,
+206:         max_compression_attempts=max_compression_attempts, effective_task_id=effective_task_id,
+207:         final_response=final_response, turn_exit_reason=_turn_exit_reason,
+208:         current_turn_user_idx=current_turn_user_idx,
+209:     )
+210:     messages = _ptc.messages
+211:     active_system_prompt = _ptc.active_system_prompt
+212:     conversation_history = _ptc.conversation_history
+213:     compression_attempts = _ptc.compression_attempts
+214:     final_response = _ptc.final_response
+215:     _turn_exit_reason = _ptc.turn_exit_reason
+216:     current_turn_user_idx = _ptc.current_turn_user_idx
+217:     if _ptc.end_turn:
+218:         return _verdict("break")
+219: 
+220:     # Save session log incrementally (so progress is visible even if interrupted)
+221:     agent._session_messages = messages
+222:     # Touch activity so slow post-tool work plus a slow follow-up API call can't exceed
+223:     # the gateway inactivity timeout (HERMES_AGENT_TIMEOUT).
+224:     # Touch activity before continuing so the gateway's inactivity monitor never sees a stale timestamp
+225:     # between tool completion and the start of the next API call. Without this, a tool-call result (which
+226:     # takes ~0s to process) followed by slow post-tool processing (compression, persist) and a slow
+227:     # follow-up API call can exceed the gateway inactivity timeout (HERMES_AGENT_TIMEOUT, default 1800s) and
+228:     # the gateway kills the session before the next activity touch fires (#69559, #69131).
+229:     agent._touch_activity(f"tool results posted, continuing iteration #{api_call_count}")
+230:     return _verdict("continue")
+231: 
+
+/Users/yheng/.hermes/hermes-agent/agent/conversation_loop.py
+
+1637:         max_compression_attempts=getattr(agent, "max_compression_attempts", 3),
+1638:         **{f.name: getattr(_ctx, f.name.lstrip("_")) for f in fields(_LoopState) if f.name in _CTX_FIELDS},
+1639:     )
+1640:     # Opt-in runtime: api_mode == codex_app_server hands the whole turn to the codex
+1641:     # app-server subprocess (see agent/transports/codex_app_server_session.py).
+1642:     if agent.api_mode == "codex_app_server" and (codex_result := _codex_app_server_turn(agent, s)) is not None:
+1643:         return codex_result
+1644: 
+1645:     _prelude_action, _prelude_result = play_prelude(agent, s, prelude)
+1646:     if _prelude_action == "return":
+1647:         return _prelude_result
+1648:     while _prelude_action != "break" and (
+1649:         (s.api_call_count < agent.max_iterations and agent.iteration_budget.remaining > 0) or agent._budget_grace_call
+1650:     ):
+1651:         if _run_phase(begin_iteration, agent, s).action == "break":
+1652:             break
+1653:         _run_phase(prepare_iteration, agent, s)
+1654:         _run_phase(assemble_api_request, agent, s)
+1655:         _pg = _run_phase(run_preflight_gate, agent, s)
+1656:         if _pg.action == "return":
+1657:             return _pg.result
+1658:         if _pg.action == "break":
+1659:             break
+1660:         if _pg.action == "continue":
+1661:             continue
+1662:         _run_phase(announce_api_call, agent, s)
+1663: 
+1664:         s.api_start_time, s.retry_count, s.max_retries = time.time(), 0, agent._api_max_retries
+1665:         s._retry, s.finish_reason, s.response, s.api_kwargs = TurnRetryState(), "stop", None, None
+1666:         s.api_request_id = agent._current_api_request_id = f"{s.turn_id}:api:{s.api_call_count}"
+1667: 
+1668:         early_result = _run_api_retry_loop(agent, s)
+1669:         if early_result is not None:
+1670:             return early_result
+1671: 
+
+1682:             if _ri.action == "continue":
+1683:                 continue
+1684:             _v = _run_phase(
+1685:                 run_tool_round if s.assistant_message.tool_calls else finish_text_response, agent, s
+1686:             )
+1687:             if _v.action == "return":
+1688:                 return _v.result
+1689:             if _v.action == "break":
+1690:                 break
+1691:             if _v.action == "continue":
+1692:                 continue
+1693:         except Exception as e:
+1694:             if _run_phase(handle_outer_loop_error, agent, s, e=e).action == "break":
+1695:                 break
+1696: 
+1697:     # Post-loop finalization lives in agent/turn_finalizer.finalize_turn.
+1698:     result = finalize_turn(agent, **{
+1699:         name: getattr(s, name)
+1700:         for name in inspect.signature(finalize_turn).parameters if name != "agent"
+1701:     })
+1702:     if s._compression_timeout_exhausted:
+1703:         # Reuse the gateway's context-recovery contract: transcript stays intact while
+1704:         # future input can move to a clean session (#98722).
+1705:         result.update(error=_COMPRESSION_TIMEOUT_FINAL_RESPONSE, partial=True, compression_exhausted=True)
+1706:     return result
+1707: 
+
+1743:             result = _run_conversation_turn(
+1744:                 agent,
+1745:                 user_message,
+1746:                 system_message=system_message,
+1747:                 conversation_history=conversation_history,
+1748:                 task_id=task_id,
+1749:                 stream_callback=stream_callback,
+1750:                 persist_user_message=persist_user_message,
+1751:                 persist_user_timestamp=persist_user_timestamp,
+1752:                 persist_user_display_kind=persist_user_display_kind,
+1753:                 persist_user_display_metadata=persist_user_display_metadata,
+1754:                 persist_user_platform_id=persist_user_platform_id,
+1755:                 moa_config=moa_config,
+1756:                 turn_author=turn_author,
+1757:                 title_user_message=title_user_message,
+1758:                 prelude=prelude,
+1759:             )
+1760:         finally:
+1761:             end_voice_turn_route(agent)
+1762:     result = export_current_turn_boundary(agent, result, user_message)
+1763:     if isinstance(result, dict):
+1764:         result["user_intervened"] = bool(getattr(agent, "_turn_user_intervened", False))
+1765:     _close_durable_failed_turn(agent, result)
+1766:     return result
+1767: 
+1768: 
+1769: _FAILED_TURN_ERROR_MAX_CHARS = 2000
+1770: 
+1771: 
+
+/Users/yheng/.hermes/hermes-agent/agent/turn_facade.py
+
+150:                         stream_callback, persist_user_message,
+151:                         persist_user_timestamp=persist_user_timestamp,
+152:                         persist_user_display_kind=persist_user_display_kind,
+153:                         persist_user_display_metadata=persist_user_display_metadata,
+154:                         persist_user_platform_id=persist_user_platform_id, moa_config=moa_config,
+155:                         turn_author=turn_author,
+156:                         title_user_message=title_user_message,
+157:                         prelude=prelude,
+158:                     )
+159:                 finally:
+160:                     # Post-loop relay/task finalization must not receive a late refresh interrupt;
+161:                     # the interrupt clear itself waits for the thread join in the outer finally.
+162:                     if lease is not None:
+163:                         lease.stop_refresher()
+164:             terminal = result if isinstance(result, dict) else {}
+165:             relay_outcome = (
+166:                 "cancelled" if terminal.get("interrupted") is True
+167:                 else "failed" if terminal.get("failed") is True
+168:                 else "success"
+169:             )
+170:             relay_runtime.SESSION_COORDINATOR.finish_logical_calls(relay_turn, outcome=relay_outcome)
+171:             if task_started:
+172:                 task_finished = True
+173:                 finish_task_run(**task_context, result=result)
+174:             return result
+175:         except BaseException as exc:
+176:             if isinstance(exc, (KeyboardInterrupt, InterruptedError)) or (
+177:                 type(exc).__name__ == "CancelledError"
+178:             ):
+179:                 relay_outcome = "cancelled"
+180:             elif isinstance(exc, TimeoutError):
+181:                 relay_outcome = "timed_out"
+182:             if relay_turn is not None:
+183:                 relay_runtime.SESSION_COORDINATOR.finish_logical_calls(
+184:                     relay_turn, outcome=relay_outcome
+185:                 )
+186:             if task_started and not task_finished:
+187:                 task_finished = True
+188:                 finish_task_run(**task_context, error=exc)
+189:             raise
+190:         finally:
+191:             try:
+192:                 if relay_turn is not None:
+193:                     relay_runtime.SESSION_COORDINATOR.end_turn(relay_turn, outcome=relay_outcome)
+194:             finally:
+195:                 try:
+196:                     if relay_lease is not None:
+197:                         relay_runtime.SESSION_COORDINATOR.release_conversation(relay_lease)
+198:                 finally:
+199:                     if lease is not None:
+200:                         lease.stop_refresher()
+201:                         lease.join_threads()
+202:                         lease.clear_interrupt()  # refresher interrupt between stop and join; AFTER join
+
+/Users/yheng/.hermes/hermes-agent/scripts/run_tests.sh
+
+40: # ── Locate python ───────────────────────────────────────────────────────────
+41: # The suite runs under the checkout's isolated test environment (pm.testenv),
+42: # and only there: unless the inherited environment is current for this
+43: # checkout, this script re-executes itself under scripts/run-in-hermes-env,
+44: # which syncs and applies it. That holds however the script is launched
+45: # (`scripts/run_tests.sh`, `bash scripts/run_tests.sh`, from CI or a shell), so
+46: # a branch switch or lock edit never runs the suite against the previous
+47: # dependency set.
+48: #
+49: # Without an activation, an explicit HERMES_PYTHON that has pytest is honored:
+50: # the Nix devShell's editable venv and CI's minimal installer lanes provide
+51: # one on purpose. The import check matters: a wrapped `hermes` binary exports
+52: # HERMES_PYTHON pointing at a release venv without pytest.
+53: _has_pytest() { [ -n "$1" ] && [ -x "$1" ] && "$1" -c 'import pytest' 2>/dev/null; }
+54: # shellcheck source=scripts/_activation.sh
+55: . "$SCRIPT_DIR/_activation.sh"
+56: if [ -z "${__HERMES_ACTIVATED:-}" ] && _has_pytest "${HERMES_PYTHON:-}"; then
+57:   PYTHON="$HERMES_PYTHON"
+58:   echo "▶ not activated — using HERMES_PYTHON: $PYTHON"
+59: else
+60:   if ! hermes_activation_current "$REPO_ROOT"; then
+61:     if [ -n "${__HERMES_TESTS_REEXEC:-}" ]; then
+62:       echo "error: run-in-hermes-env did not produce a current environment for $REPO_ROOT" >&2
+63:       exit 1
+64:     fi
+65:     echo "▶ environment missing or stale for $REPO_ROOT — re-running under run-in-hermes-env" >&2
+66:     export __HERMES_TESTS_REEXEC=1
+67:     exec "$SCRIPT_DIR/run-in-hermes-env" "$BASH" "${BASH_SOURCE[0]}" "$@"
+68:   fi
+69:   PYTHON="${__HERMES_TEST_PYTHON:-}"
+70:   if ! _has_pytest "$PYTHON"; then
+71:     echo "error: activation provided no test interpreter with pytest (__HERMES_TEST_PYTHON=${PYTHON:-unset})" >&2
+72:     exit 1
+73:   fi
+74: fi
+75: 
+
+/Users/yheng/.hermes/hermes-agent/agent/turn_finalizer.py
+
+617:     def _persist_step():
+618:         nonlocal final_response
+619:         _drop_transcript_scaffolding(agent, messages)
+620:         final_response, _recovered_from_stream = _recover_final_from_stream(
+621:             agent, final_response, interrupted, failed
+622:         )
+623:         # Recovery paths (stream-recovered / prior-turn text) reach here with a response no
+624:         # earlier seam transformed; the normal text turn already did this before its flush and
+625:         # gets the recorded outcome back. Either way the tail close below writes the text the
+626:         # user will see, never the raw model text (#44239).
+627:         if final_response and not interrupted:
+628:             final_response, _, _ = apply_llm_output_transform(agent, final_response, turn_id=turn_id, logger=logger)
+629:         _close_transcript_tail(agent, messages, final_response, interrupted, _recovered_from_stream)
+630:         if not interrupted and not failed:
+631:             _micro_compact_after_turn(agent, messages, final_response, logger, effective_task_id)
+632:         agent._persist_session(messages, conversation_history)
+633: 
+634:     _guarded_cleanup("persist_session", _persist_step, _cleanup_errors, logger)
+635: 
+636:     # Keep the gateway's separate in-memory history snapshot current even on
+637:     # cleanup error, so a later prompt isn't sent with a pre-turn snapshot.
+638:     with suppress(Exception):
+639:         agent._session_messages = messages
+640: 
+641:     _log_turn_exit(agent, messages, final_response, api_call_count, _turn_exit_reason, interrupted, logger)
+642: 
+643:     # Response transforms apply only to real, uninterrupted responses.
+644:     if final_response and not interrupted:
+645:         final_response = _append_file_mutation_footer(agent, final_response, logger)
+646:     if not interrupted:
+647:         final_response = _explain_abnormal_exit(
+648:             agent, final_response, _turn_exit_reason, preserved_verification_fallback, logger,
+649:         )
+650: 
+651:     _platform = getattr(agent, "platform", None) or ""
+652:     _response_transformed = False
+653:     _pre_transform_response = None
+654:     if final_response and not interrupted:
+655:         final_response, _response_transformed, _pre_transform_response = _apply_output_hooks(
+656:             agent, final_response, logger, platform=_platform, effective_task_id=effective_task_id,
+
+764:     )
+765:     if _should_review_skills:
+766:         agent._iters_since_skill = 0
+767: 
+768:     # External memory provider: sync the completed turn + queue next prefetch.
+769:     agent._sync_external_memory_for_turn(
+770:         original_user_message=original_user_message, final_response=final_response,
+771:         interrupted=interrupted, messages=messages,
+772:     )
+773: 
+774:     # Background memory/skill review runs AFTER delivery so it never competes with the
+775:     # user's task. Suppressed by skip_background_review (e.g. cron): the fork costs
+776:     # ~30K tokens / event with no human-in-the-loop benefit. Best-effort; the review
+777:     # clones the snapshot structurally so its sanitizers can't reach the live transcript.
+778:     if (
+779:         final_response
+780:         and not interrupted
+781:         and not getattr(agent, "skip_background_review", False)
+782:         and (_should_review_memory or _should_review_skills)
+783:     ):
+784:         with suppress(Exception):
+785:             agent._spawn_background_review(
+786:                 messages_snapshot=list(messages), review_memory=_should_review_memory,
+787:                 review_skills=_should_review_skills,
+788:             )
+789: 
+790:     # Memory provider on_session_end()/shutdown_all() are NOT called here:
+791:     # run_conversation() runs once per message; CLI/gateway own session-end cleanup.
+792:     if not getattr(agent, "_persist_disabled", False):
+793:         _invoke_hook_safely(
+794:             "on_session_end", logger,
+795:             session_id=agent.session_id,
+796:             task_id=effective_task_id,
+797:             turn_id=turn_id,
+798:             completed=completed,
+799:             failed=failed,
+800:             interrupted=interrupted,
+801:             turn_exit_reason=_turn_exit_reason,
+802:             model=agent.model,
+803:             platform=_platform,
+804:         )
+805: 
+806:     agent._turn_preflight_display_snapshot = None
+807:     agent._turn_received_provider_response = False
+808:     return result
