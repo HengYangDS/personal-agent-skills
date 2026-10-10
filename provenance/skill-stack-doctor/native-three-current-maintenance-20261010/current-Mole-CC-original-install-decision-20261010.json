@@ -1,0 +1,29 @@
+{
+  "observed_at_utc": "2026-10-10T11:48:43.029123+00:00",
+  "decision": "ADD WITH CONDITIONS: original same-owner Brew stable patch upgrades",
+  "Mole": {
+    "previous": "1.59.0",
+    "candidate": "1.59.1",
+    "publisher": "tw93/Mole",
+    "native_bottle_sha256": "4cc70b639e1c739ab061ccc118ffeca92e5512057ab58e1fa20c2d764653571d",
+    "runtime_dependency_additions": 0,
+    "native_Go_binary_symbol_scan_findings": 0,
+    "scope": "No cleanup/uninstall/optimize of user data; native formula test is isolated dry-run only"
+  },
+  "CC_Switch": {
+    "previous": "4.0.6",
+    "candidate": "4.0.7",
+    "publisher": "farion1231/cc-switch",
+    "official_exact_HEAD": "790ed8009df809bedaf6c31b5ced05da46bb1f1f",
+    "official_DMG_sha256": "44c8117c260c876df259b0afd2a76ef5b113d1007bb9d518e77f449c9ceb172b",
+    "runtime_dependency_versions_unchanged": true,
+    "advisory_matches": 73,
+    "new_advisory_tuples": [],
+    "signature": "Notarized Developer ID Jason Young R8UR22V2F9",
+    "authorization": "Existing user explicit official-signed-App-only upgrade approval; identical already-accepted dependency risk, no launch, database, credential or route mutation"
+  },
+  "dry_run": "Only exact two selected requested package upgrades; explicit dependent-check suppression bounded to this operation, post-batch doctor/linkage checks remain required",
+  "preserved": "CC private contents/credentials,all user Apps/windows/sessions,project locks,VMs,foreign state and unique original recovery",
+  "recovery": "Current CC4.0.6 official DMG and Mole old native keg remain until accepted exact public recovery/consumer release; older first-use recovery not automatically released",
+  "whole_goal_complete": false
+}

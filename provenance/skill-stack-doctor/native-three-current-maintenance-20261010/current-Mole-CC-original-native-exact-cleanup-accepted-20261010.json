@@ -1,0 +1,64 @@
+{
+  "observed_at_utc": "2026-10-10T12:21:49.174798+00:00",
+  "native_cleanup": {
+    "argv": [
+      "/opt/homebrew/bin/brew",
+      "cleanup",
+      "mole"
+    ],
+    "exit_code": 0,
+    "deadline_expired": false,
+    "seconds": 0.731,
+    "stdout": "Removing: /opt/homebrew/Cellar/mole/1.59.0... (65 files, 11.2MB)\nRemoving: /Users/yheng/Library/Caches/Homebrew/mole--1.59.0... (4.1MB)\nRemoving: /Users/yheng/Library/Caches/Homebrew/mole_bottle_manifest--1.59.0... (8.7KB)\n==> This operation has freed approximately 15.3MB of disk space.\n",
+    "stderr": ""
+  },
+  "previous_Mole_keg_absent": true,
+  "current_Mole_preserved": true,
+  "exact_owned_candidate_files_removed": [
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/candidate-native-artifacts/analyze-go",
+      "bytes": 4348578,
+      "sha256": "d8a7842322fb432653bcc8f191ae6897a03d45301fd7be680dac08b94657b4a3",
+      "mode": 493,
+      "uid": 501,
+      "gid": 20
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/candidate-native-artifacts/status-go",
+      "bytes": 4672354,
+      "sha256": "fd6d5ec42bbf8058dc664e3c732ada5594a4c53481b6327980d533fe06c9da68",
+      "mode": 493,
+      "uid": 501,
+      "gid": 20
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/official-source-locks/Cargo.lock",
+      "bytes": 195955,
+      "sha256": "f8362d31f69ad1d281d966a4dde57f7866e8350b5402b18e0bc56559e7b2233b",
+      "mode": 384,
+      "uid": 501,
+      "gid": 20
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/official-source-locks/Cargo.previous.lock",
+      "bytes": 195955,
+      "sha256": "ea0d02e7f9e47ba0acfb6c69af2bc438d79bddabdf6f2b80153e638c83d214da",
+      "mode": 384,
+      "uid": 501,
+      "gid": 20
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/official-source-locks/pnpm-lock.yaml",
+      "bytes": 205467,
+      "sha256": "86061719ddd774ebfa50bdec570bea33b703574fcf88703ef2fa8483508124ca",
+      "mode": 384,
+      "uid": 501,
+      "gid": 20
+    }
+  ],
+  "candidate_file_bytes_released": 9618309,
+  "exact_two_empty_candidate_directories_absent": true,
+  "CC4_0_6_original_DMG_recovery_preserved": true,
+  "private_state_credentials_user_windows_VMs_and_unique_failure_evidence": "Preserved",
+  "whole_goal_complete": false
+}

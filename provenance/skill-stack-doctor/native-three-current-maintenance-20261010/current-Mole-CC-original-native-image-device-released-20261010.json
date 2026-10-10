@@ -1,0 +1,17 @@
+{
+  "observed_at_utc": "2026-10-10T12:14:38.306195+00:00",
+  "native_command": [
+    "/usr/sbin/diskutil",
+    "eject",
+    "/dev/disk4"
+  ],
+  "exit_code": 0,
+  "deadline_expired": false,
+  "stdout": "Disk /dev/disk4 ejected\n",
+  "stderr": "",
+  "exact_image_device_and_mount_absent": true,
+  "all_other_image_identities_preserved": true,
+  "original_mountpoint_absent": true,
+  "cause_and_method": "Unmount-only did not release attachment; exact native eject now proves complete device release",
+  "whole_goal_complete": false
+}

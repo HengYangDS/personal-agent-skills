@@ -1,0 +1,703 @@
+{
+  "observed_at_utc": "2026-10-10T12:19:24.080964+00:00",
+  "root": "/opt/homebrew/Cellar/mole/1.59.1",
+  "complete_entries": 84,
+  "files": [
+    {
+      "relative_path": ".",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": ".brew",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": ".brew/mole.rb",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 1494,
+      "sha256": "bd1b6fd5524144c39544ea9c2d8ac30c1d397b878fa09e79840b73f539212144"
+    },
+    {
+      "relative_path": "LICENSE",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "relative_path": "README.md",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 23421,
+      "sha256": "4895859593fd5c3090539beb3215d40122c36fc36a9911669bde6363e6d5bf76"
+    },
+    {
+      "relative_path": "bin",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "bin/mo",
+      "archive_mode": 511,
+      "installed_mode": 493,
+      "type": "symlink",
+      "target": "mole"
+    },
+    {
+      "relative_path": "bin/mole",
+      "archive_mode": 511,
+      "installed_mode": 493,
+      "type": "symlink",
+      "target": "../libexec/mole"
+    },
+    {
+      "relative_path": "etc",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "etc/bash_completion.d",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "etc/bash_completion.d/mole",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 1628,
+      "sha256": "e8f3a32e440c8e570b7a5b10212f1e078d9521271fd3abb650eaf41ce9452485"
+    },
+    {
+      "relative_path": "libexec",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "libexec/bin",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "libexec/bin/analyze-go",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 4348578,
+      "sha256": "d8a7842322fb432653bcc8f191ae6897a03d45301fd7be680dac08b94657b4a3"
+    },
+    {
+      "relative_path": "libexec/bin/analyze.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 378,
+      "sha256": "25ca2d47e41eb10f23950da02e8db28fc7342437babb4ade39120a474f62d42e"
+    },
+    {
+      "relative_path": "libexec/bin/clean.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 84386,
+      "sha256": "4b0ef989b3ad021b142990c5590a88c1453caa2f1746618ed56286d9d7e5c951"
+    },
+    {
+      "relative_path": "libexec/bin/completion.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 19110,
+      "sha256": "38ec3f3d51773299d27d0e86c18912b7babbe8498cec27997496299d9d84c8ef"
+    },
+    {
+      "relative_path": "libexec/bin/history.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 1918,
+      "sha256": "e8052679cd26f84a746ec58d1a0c30b4feff7de0d1c115a2951120f866d00a0c"
+    },
+    {
+      "relative_path": "libexec/bin/installer.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 36258,
+      "sha256": "c18b9395769d64b0721b34641f0b711bf4ad4db17e125ebe47f3be6db6d536da"
+    },
+    {
+      "relative_path": "libexec/bin/optimize.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 11009,
+      "sha256": "5805adae7877141e2733dff2530169873bc85273490eec18c04e48dc7ee7ed7a"
+    },
+    {
+      "relative_path": "libexec/bin/purge.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 12399,
+      "sha256": "09068edf899c8e9bfaf3003b0f07168d4f04c8d82ccadb0783e8542589e76df1"
+    },
+    {
+      "relative_path": "libexec/bin/status-go",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 4672354,
+      "sha256": "fd6d5ec42bbf8058dc664e3c732ada5594a4c53481b6327980d533fe06c9da68"
+    },
+    {
+      "relative_path": "libexec/bin/status.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 372,
+      "sha256": "2b2028c92d57a0aafc86a488cdcbaa80679b194286889c90f125978ab5adfa68"
+    },
+    {
+      "relative_path": "libexec/bin/touchid.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 12554,
+      "sha256": "0e443a7a77b0671f7c3f0adad4e2c0e5a75ef7e01cb07609cab5b0d49b519fe7"
+    },
+    {
+      "relative_path": "libexec/bin/uninstall.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 92933,
+      "sha256": "c45ea47abccaa5c7918cdb7b3ec98a6a77ecac89edfc27e13d2f96bec2b79fae"
+    },
+    {
+      "relative_path": "libexec/lib",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "libexec/lib/check",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "libexec/lib/check/health_json.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 5769,
+      "sha256": "5fd03522ddba16ac2b294eca815f0a91af684baef8c719b91ff81a241c0085f3"
+    },
+    {
+      "relative_path": "libexec/lib/clean",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "libexec/lib/clean/app_caches.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 91494,
+      "sha256": "b3e9ced18fa097788e14b4d1b240994b15be007a3d3d4859986dfb0ea4fe4162"
+    },
+    {
+      "relative_path": "libexec/lib/clean/apps.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 97966,
+      "sha256": "6eb1d09ed09a944be18b71532d2e225c58f00635dfb0733faebb2fc33bfac133"
+    },
+    {
+      "relative_path": "libexec/lib/clean/brew.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 18585,
+      "sha256": "4dbd5c2ee01dd4c7748a3c061a8c7fc72cbb9f803ebdda6c731c0f56e4f64a88"
+    },
+    {
+      "relative_path": "libexec/lib/clean/caches.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 47695,
+      "sha256": "628499d8fcc9a221304508f0568fb048a10236e063d84ce2051e34c1b8b62270"
+    },
+    {
+      "relative_path": "libexec/lib/clean/dev.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 229428,
+      "sha256": "5c4e62eb0c6f80c3dc0292c826fc83d0068b083e0ea14acb7dc11d8d77c74ce5"
+    },
+    {
+      "relative_path": "libexec/lib/clean/hints.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 18673,
+      "sha256": "34bdaa60ef7cd1ff3ac74a0774d721d2c06db2919b3b19290ba77757e66f3b6d"
+    },
+    {
+      "relative_path": "libexec/lib/clean/project.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 127132,
+      "sha256": "717b6bf8995baa7cac789bd5140da2f1a445ae91d178df11604ea632db0eeba1"
+    },
+    {
+      "relative_path": "libexec/lib/clean/purge_shared.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 11014,
+      "sha256": "0e040ab80be7e062b8fef03f83d7c998a78b247c46518145cbfe17908a6ca3e9"
+    },
+    {
+      "relative_path": "libexec/lib/clean/system.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 62756,
+      "sha256": "d4b0153e67961b60bbfb0bfc15469417008e0976afe14dc1e94befeccfbce12f"
+    },
+    {
+      "relative_path": "libexec/lib/clean/user.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 155662,
+      "sha256": "ee29cf740a3504efae6b42dc4822c64bdcf35a0add20928fdee058dbe4161122"
+    },
+    {
+      "relative_path": "libexec/lib/core",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "libexec/lib/core/app_protection.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 109334,
+      "sha256": "e8f651a0cb92c7f756186159d6af9e5d23fb3bd9ce1a0ddbea5fcf0f1b38de73"
+    },
+    {
+      "relative_path": "libexec/lib/core/app_protection_data.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 16701,
+      "sha256": "0aa1b21cc6cbdb625c22f543a8eb23081b6c9bfccaf268993954973143507db7"
+    },
+    {
+      "relative_path": "libexec/lib/core/base.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 56612,
+      "sha256": "480cfe46bf34e0eca7a8f5ab8b81dca9f5c3fa2daa8e96a010f6b6c1d89f5940"
+    },
+    {
+      "relative_path": "libexec/lib/core/browser_clones.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 5541,
+      "sha256": "e034beac0d32a95b9e23d2825db27cd2d819f581957c9d387f62af7c23b5e343"
+    },
+    {
+      "relative_path": "libexec/lib/core/bundle_resolver.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 8397,
+      "sha256": "401eafeb5477ab82ec6544eb5fb9aa2503f9aa1ab243a02d3cc555d20deacfa2"
+    },
+    {
+      "relative_path": "libexec/lib/core/commands.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 601,
+      "sha256": "e95a441a374a6f4a44c9b2205a181f35df67f23267cfa7dc2aa123e5654a6a59"
+    },
+    {
+      "relative_path": "libexec/lib/core/common.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 11065,
+      "sha256": "8cd2003ea79372e7b672eda771a58346c2596b56874b7796efe7335ecf42aeba"
+    },
+    {
+      "relative_path": "libexec/lib/core/file_ops.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 175054,
+      "sha256": "d483e6c196806205248bf25c94d9c1dea0ff8d621ed13806109c452675673005"
+    },
+    {
+      "relative_path": "libexec/lib/core/help.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 3304,
+      "sha256": "af6b1772a926c4f79241463bb1c2c5eb01c81534729ce70790cb7f4fb06f3fe3"
+    },
+    {
+      "relative_path": "libexec/lib/core/history.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 30477,
+      "sha256": "94b424149b64759e9ca76ed9b4ed989b0232895efa94a6fefb5af7b2326d0df0"
+    },
+    {
+      "relative_path": "libexec/lib/core/log.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 16876,
+      "sha256": "c68783dd875ded6abf904e3b5b4bdc882176ff18ddb0ba71a7717003c7370b1f"
+    },
+    {
+      "relative_path": "libexec/lib/core/pkg_receipts.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 9978,
+      "sha256": "5a75ca76477880016e035e76a688371653f354a57a8668f85906351609977894"
+    },
+    {
+      "relative_path": "libexec/lib/core/sudo.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 12735,
+      "sha256": "c2c14243a1edcc245b9e682e4a758720f49cad47558c037d71be2bf43c49159d"
+    },
+    {
+      "relative_path": "libexec/lib/core/timeout.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 16543,
+      "sha256": "a47a1d4d14f42cd1b780e874709504ae305ddb1acb7129607c31580f7dcc797a"
+    },
+    {
+      "relative_path": "libexec/lib/core/timeouts.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 5271,
+      "sha256": "7a7a0c516c8bd128ace069ad7380410c157de58b21a37c9d1a974c2c7bd60b57"
+    },
+    {
+      "relative_path": "libexec/lib/core/ui.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 21665,
+      "sha256": "2307bd15a5eb7490bd88d4fb1d47cd7031ee887ee14627ab9f1db79745e234a1"
+    },
+    {
+      "relative_path": "libexec/lib/manage",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "libexec/lib/manage/purge_paths.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 3433,
+      "sha256": "31d7327ad5775339be245bd98ebb64c3105cfe73ef7ea1e47dd967b962104478"
+    },
+    {
+      "relative_path": "libexec/lib/manage/remove.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 12200,
+      "sha256": "bba7b14b7772e79e1abb2046da7be3ac3c9888447455f79994970c2931a465a1"
+    },
+    {
+      "relative_path": "libexec/lib/manage/update.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 61755,
+      "sha256": "ef5356133a28924a354cc56cba24eaf36f50e2a9d59051cd4094f81be00a9383"
+    },
+    {
+      "relative_path": "libexec/lib/manage/whitelist.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 21329,
+      "sha256": "54cf78d22c3a59a8d8c9b5954937a4af0a58acf457c5a9b3f752aabf867f3065"
+    },
+    {
+      "relative_path": "libexec/lib/optimize",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "libexec/lib/optimize/catalog.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 7451,
+      "sha256": "6e27e387900b6483110d3df53391fb578e8ca86f166398f5bc8f2a1a77c2d546"
+    },
+    {
+      "relative_path": "libexec/lib/optimize/diagnostics.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 27271,
+      "sha256": "93aba7132acf85f56c72e13f7c40cb313148ecc6b56d0c5b84799b084b5a159e"
+    },
+    {
+      "relative_path": "libexec/lib/optimize/maintenance.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 3698,
+      "sha256": "530d8169304dd3464d210d398b7cb2fadd9382abe1c2bb7af97c40dba8514145"
+    },
+    {
+      "relative_path": "libexec/lib/optimize/outcomes.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 5428,
+      "sha256": "3d7c0da5e5bc1f3fa838831ab38aa80d945081e425543de8c738a4a10d1bd4cc"
+    },
+    {
+      "relative_path": "libexec/lib/optimize/tasks.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 84967,
+      "sha256": "c76a0bb49d02b1b8ac7e7575f480a8060afe02d2f2a6efc27f595e7b57f079a3"
+    },
+    {
+      "relative_path": "libexec/lib/ui",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "libexec/lib/ui/app_selector.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 9202,
+      "sha256": "530ef01d3fdab9b8aed7cc972af983c25f5912ffa2be6eb2674a68e6f8b2182f"
+    },
+    {
+      "relative_path": "libexec/lib/ui/menu_paginated.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 40819,
+      "sha256": "2ca383316c72b4f7204f101c517bee4e7443a29d346bcb1053c50fe6c47af5f1"
+    },
+    {
+      "relative_path": "libexec/lib/ui/menu_simple.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 12165,
+      "sha256": "68a397c3967dff1055a1eb94239869634457b66feb96b19df8b1e5881ac6d5c2"
+    },
+    {
+      "relative_path": "libexec/lib/uninstall",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "libexec/lib/uninstall/batch.sh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 151232,
+      "sha256": "5abe8e95ce773500104bae085d2933aa53dfcb014f2f19680a1b13a70249326c"
+    },
+    {
+      "relative_path": "libexec/lib/uninstall/brew.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 16678,
+      "sha256": "1480bd85c9c1538599591b8e84fbf0c0dba08c3ad569fa6b89fba1be5e0da574"
+    },
+    {
+      "relative_path": "libexec/lib/uninstall/steam.sh",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 3755,
+      "sha256": "97218bbb9b266bce90113645781cc78ca5235ac7215b927f6ed74661e8a0618a"
+    },
+    {
+      "relative_path": "libexec/mole",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "file",
+      "bytes": 14210,
+      "sha256": "1f9b84eb369be11d7355497541a54ef40ecc39cb3a72fff5a4fdc41d0a8dbb21"
+    },
+    {
+      "relative_path": "sbom.spdx.json",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 3014,
+      "sha256": "9db7bc3ca95a9189b9f554e1527689fad5edddcefb1a4e6e2ab6aa40b1e121ac"
+    },
+    {
+      "relative_path": "share",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "share/fish",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "share/fish/vendor_completions.d",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "share/fish/vendor_completions.d/mole.fish",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 7406,
+      "sha256": "1c7bcd59476a716b8097c7d8b3e5604952680bc6ee4d96e35c8043283020c216"
+    },
+    {
+      "relative_path": "share/zsh",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "share/zsh/site-functions",
+      "archive_mode": 493,
+      "installed_mode": 493,
+      "type": "dir"
+    },
+    {
+      "relative_path": "share/zsh/site-functions/_mole",
+      "archive_mode": 420,
+      "installed_mode": 420,
+      "type": "file",
+      "bytes": 2338,
+      "sha256": "c176bb1bc0d6a8ed7d0803eb3e6652d2fec98b6077680b7efbb29c54b285a193"
+    }
+  ],
+  "all_original_regular_modes_and_binaries_verified": true,
+  "native_symlink_mode_normalization": [
+    "bin/mo",
+    "bin/mole"
+  ],
+  "native_prefix_relocations": [
+    {
+      "relative_path": "libexec/lib/clean/apps.sh",
+      "archive_sha256": "4b3665c166c77244fcc26f66110228bc5aef7305fcb1d34d3834e5647b08b63c",
+      "installed_sha256": "6eb1d09ed09a944be18b71532d2e225c58f00635dfb0733faebb2fc33bfac133",
+      "only_native_placeholder_replacement": true
+    },
+    {
+      "relative_path": "libexec/lib/core/bundle_resolver.sh",
+      "archive_sha256": "6485cc3e8e98c06d023a382ed1772594c886402d4220af1fff87b19aa99494d6",
+      "installed_sha256": "401eafeb5477ab82ec6544eb5fb9aa2503f9aa1ab243a02d3cc555d20deacfa2",
+      "only_native_placeholder_replacement": true
+    },
+    {
+      "relative_path": "libexec/lib/core/file_ops.sh",
+      "archive_sha256": "db27da0da4989821a4f04d68859182dd449d3985016c62460574bee92d29612a",
+      "installed_sha256": "d483e6c196806205248bf25c94d9c1dea0ff8d621ed13806109c452675673005",
+      "only_native_placeholder_replacement": true
+    },
+    {
+      "relative_path": "libexec/lib/manage/remove.sh",
+      "archive_sha256": "8b8958278e9c5fbeb3277a992f88f16c48c6187dd333bda7d66b177b63f5586a",
+      "installed_sha256": "bba7b14b7772e79e1abb2046da7be3ac3c9888447455f79994970c2931a465a1",
+      "only_native_placeholder_replacement": true
+    },
+    {
+      "relative_path": "libexec/lib/manage/update.sh",
+      "archive_sha256": "d797e2ea1645c041a38bc5c47c85e5b23462cc82078ea561c1e94dd33f46282a",
+      "installed_sha256": "ef5356133a28924a354cc56cba24eaf36f50e2a9d59051cd4094f81be00a9383",
+      "only_native_placeholder_replacement": true
+    },
+    {
+      "relative_path": "libexec/lib/uninstall/batch.sh",
+      "archive_sha256": "816f9720385cfa45ac4dd02ab1549945f595076184642da34997341b4179ee9b",
+      "installed_sha256": "5abe8e95ce773500104bae085d2933aa53dfcb014f2f19680a1b13a70249326c",
+      "only_native_placeholder_replacement": true
+    },
+    {
+      "relative_path": "libexec/lib/uninstall/brew.sh",
+      "archive_sha256": "dabeab88d176e69b737fee291854b2a6d22561dbf628f3b2402973bc16d339ed",
+      "installed_sha256": "1480bd85c9c1538599591b8e84fbf0c0dba08c3ad569fa6b89fba1be5e0da574",
+      "only_native_placeholder_replacement": true
+    }
+  ],
+  "native_SBOM_metadata": {
+    "all_original_nonmetadata_fields_and_array_prefixes_preserved": true,
+    "native_creation_metadata_and_selected_bottle_supplement_only": true,
+    "original_owner": "Homebrew::SBOM.update_pour_metadata",
+    "new_package_identities": [
+      "SPDXRef-Compiler",
+      "SPDXRef-Bottle-mole"
+    ],
+    "archive_sha256": "cd28aed03e8559d40eee3351347ddab32d0ffd08da901ca75594feb4466c0cb9",
+    "installed_sha256": "9db7bc3ca95a9189b9f554e1527689fad5edddcefb1a4e6e2ab6aa40b1e121ac",
+    "current_native_Brew_version": "7.0.9"
+  },
+  "sole_native_owner_extra": [
+    "INSTALL_RECEIPT.json"
+  ],
+  "caller_corrections": "Raw archive equality omitted native Brew prefix relocation,SBOM enrichment and macOS symlink mode; native stable version differs from build revision in install receipt. No vendor edit or reinstall followed",
+  "whole_goal_complete": false
+}

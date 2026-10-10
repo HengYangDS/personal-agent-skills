@@ -1,0 +1,155 @@
+{
+  "observed_at_utc": "2026-10-10T12:22:42.725316+00:00",
+  "scope": "Only original same-owner Mole1.59.1 and CC Switch4.0.7 stable upgrades and per-batch exact cleanup",
+  "accepted": {
+    "Mole_current_original_Brew_version": true,
+    "Mole_complete_bottle_payload_and_native_relocations": true,
+    "Mole_original_isolated_formula_test_and_linkage": true,
+    "CC_current_complete_official_signed_App": true,
+    "CC_nine_exact_payload_entries_equal": true,
+    "CC_strict_signature_and_Gatekeeper": true,
+    "CC_not_launched_and_all308_private_metadata_records_unchanged": true,
+    "caller_mount_device_and_empty_mountpoint_absent": true,
+    "five_owned_candidate_files_and_two_directories_absent": true,
+    "old_Mole_keg_and_only_selected_native_cache_retired": true,
+    "original_CC4_0_6_recovery_DMG_preserved": true
+  },
+  "advisory_scope": {
+    "Mole_actual_Go_binary_symbol_scan_findings": 0,
+    "CC_original_lock_findings": 73,
+    "new_CC_advisory_tuples": 0,
+    "existing_App_only_boundary_not_widened": true,
+    "findings_not_automatically_macOS_reachable": true
+  },
+  "caller_failures_preserved": [
+    "Original first upgrade partially completed; candidate mount collided with Brew",
+    "Unmount alone did not release device; exact eject accepted",
+    "Archive modes/prefix relocation/SBOM and native-version assertion corrections"
+  ],
+  "current_native_checks": {
+    "Brew current greedy outdated": {
+      "argv": [
+        "/opt/homebrew/bin/brew",
+        "outdated",
+        "--greedy",
+        "--json=v2"
+      ],
+      "exit_code": 0,
+      "deadline_expired": false,
+      "stdout": "{\n  \"formulae\": [],\n  \"casks\": []\n}\n",
+      "stderr": "",
+      "owned_operation_terminal": true
+    },
+    "Brew Doctor": {
+      "argv": [
+        "/opt/homebrew/bin/brew",
+        "doctor"
+      ],
+      "exit_code": 0,
+      "deadline_expired": false,
+      "stdout": "Your system is ready to brew.\n",
+      "stderr": "",
+      "owned_operation_terminal": true
+    },
+    "MAS outdated": {
+      "argv": [
+        "/opt/homebrew/bin/mas",
+        "outdated"
+      ],
+      "exit_code": 0,
+      "deadline_expired": false,
+      "stdout": "",
+      "stderr": "",
+      "owned_operation_terminal": true
+    },
+    "Global npm": {
+      "argv": [
+        "/opt/homebrew/bin/npm",
+        "--version"
+      ],
+      "exit_code": 0,
+      "deadline_expired": false,
+      "stdout": "12.2.0\n",
+      "stderr": "",
+      "owned_operation_terminal": true
+    },
+    "Mole native version": {
+      "argv": [
+        "/opt/homebrew/bin/mole",
+        "--version"
+      ],
+      "exit_code": 0,
+      "deadline_expired": false,
+      "stdout": "\nMole version 1.59.1\nmacOS: 27.0.1\nArchitecture: arm64\nKernel: 27.0.0\nSIP: Enabled\nDisk Free: 4776.36GB\nInstall: Homebrew\nShell: /bin/zsh\n\n",
+      "stderr": "",
+      "owned_operation_terminal": true
+    },
+    "CC process liveness": {
+      "argv": [
+        "/usr/sbin/lsof",
+        "-t",
+        "--",
+        "/Applications/CC Switch.app/Contents/MacOS/cc-switch"
+      ],
+      "exit_code": 1,
+      "deadline_expired": false,
+      "stdout": "",
+      "stderr": "",
+      "owned_operation_terminal": true
+    }
+  },
+  "references": {
+    "native-upgrade.json": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/native-upgrade.json",
+      "sha256": "01337b24f6314f1f894e9c301af979e0e3a83e85ab8dcbaa2e03e6045dcaaf1d"
+    },
+    "native-CC-upgrade-after-device-release.json": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/native-CC-upgrade-after-device-release.json",
+      "sha256": "739261ac5d30d244b351d6555b9bcc23afb3cb9fc67cc42139978e4c6885e517"
+    },
+    "Mole_installed_complete_public_manifest.json": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/Mole_installed_complete_public_manifest.json",
+      "sha256": "2715c147cddfd5a85157202b9892bdd3f651fd907cb336b3638983553086a40e"
+    },
+    "CC_installed_complete_public_manifest.json": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/CC_installed_complete_public_manifest.json",
+      "sha256": "daea0f8dedc094233da59fd6c01e5dd1721f4f543dec9147fe8ea99cf0a3de28"
+    },
+    "CC_private_metadata_preserved.json": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/CC_private_metadata_preserved.json",
+      "sha256": "f05aa915c4576c8eca4142913b12dff90a7abadd8120009b489319c2bf629222"
+    },
+    "Mole_native_isolated_formula_test.json": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/Mole_native_isolated_formula_test.json",
+      "sha256": "fd432f9bf34d7fcc19e77f218f0904e22b1b57b900528dc1d7fab87fb9e60f3e"
+    },
+    "CC_strict_deep_signature.json": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/CC_strict_deep_signature.json",
+      "sha256": "7da0b5aba67a35968cfe6a60de3d0d2017c6922e3a503445836312a5884589d0"
+    },
+    "CC_Gatekeeper.json": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/CC_Gatekeeper.json",
+      "sha256": "bcd0296fe4d37a99e03447d9ec2ebcb064062fabab747aff5d396c224ddf1a10"
+    },
+    "native-image-device-released.json": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/native-image-device-released.json",
+      "sha256": "abddf0e42209ee372fea40feb6d8986575a0f078b6264b587bcf75ce1cb9b24d"
+    },
+    "native-exact-cleanup-accepted.json": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/native-exact-cleanup-accepted.json",
+      "sha256": "e485777f58910e7cfcf29cff82fb1a25f567bdaa369a85de7dd8f12e6453d8b1"
+    },
+    "install-decision.json": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/native-Mole-CCSwitch-stable-20261010T1145Z/install-decision.json",
+      "sha256": "3dd8e1c3f051c53a10448b2b06ef6e32402f2cc0e6ca3d90d7ca2f3b7d4c227b"
+    }
+  },
+  "project_locks_VMs_credentials_histories_models_foreign_windows_and_unique_failures": "Preserved; no related mutation",
+  "all_owned_handles_terminal": true,
+  "whole_goal_complete": false,
+  "unproved": [
+    "CC first real launch/retained-state migration/route/use",
+    "All non-Brew vendor channels and guest/project current-consumer versions",
+    "Whole workstation contracts"
+  ]
+}

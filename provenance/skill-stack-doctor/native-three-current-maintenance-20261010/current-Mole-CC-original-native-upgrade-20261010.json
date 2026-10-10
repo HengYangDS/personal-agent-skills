@@ -1,0 +1,21 @@
+{
+  "started_at_utc": "2026-10-10T12:12:43.585116+00:00",
+  "observed_at_utc": "2026-10-10T12:12:46.763498+00:00",
+  "argv": [
+    "/opt/homebrew/bin/brew",
+    "upgrade",
+    "--verbose",
+    "mole",
+    "cc-switch"
+  ],
+  "pid": 99286,
+  "exit_code": 1,
+  "deadline_seconds": 300,
+  "deadline_expired": false,
+  "seconds": 3.178,
+  "stdout": "==> Verifying checksum for '1cb9f2c4aedf501c8a28a91636172891913f4e21ed5c800a8a95ac88448690d7--mole--1.59.1.arm64_golden_gate.bottle.tar.gz'\n==> Verifying checksum for '5d38f863855033c09d3d41c75b170facc1b126454d9e578124234ba4313b992a--CC-Switch-v4.0.7-macOS.dmg'\n==> Upgrading mole\n  1.59.0 -> 1.59.1 \nrm /opt/homebrew/bin/mo\nrm /opt/homebrew/bin/mole\nrm /opt/homebrew/etc/bash_completion.d/mole\nrm /opt/homebrew/share/fish/vendor_completions.d/mole.fish\nrm /opt/homebrew/share/zsh/site-functions/_mole\n==> Pouring mole--1.59.1.arm64_golden_gate.bottle.tar.gz\n==> Finishing up\nln -s ../../Cellar/mole/1.59.1/etc/bash_completion.d/mole mole\nln -s ../Cellar/mole/1.59.1/bin/mo mo\nln -s ../Cellar/mole/1.59.1/bin/mole mole\nln -s ../../../Cellar/mole/1.59.1/share/fish/vendor_completions.d/mole.fish mole.fish\nln -s ../../../Cellar/mole/1.59.1/share/zsh/site-functions/_mole _mole\n==> Summary\n🍺  /opt/homebrew/Cellar/mole/1.59.1: 65 files, 11.2MB\n==> Verifying checksum for '5d38f863855033c09d3d41c75b170facc1b126454d9e578124234ba4313b992a--CC-Switch-v4.0.7-macOS.dmg'\n==> Caveats\nzsh completions have been installed to:\n  /opt/homebrew/share/zsh/site-functions\n",
+  "stderr": "Warning: `$HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK` is set: not checking for outdated\ndependents or dependents with broken linkage!\n==> Fetching downloads for: mole and cc-switch\nWarning: `$HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK` is set: not checking for outdated\ndependents or dependents with broken linkage!\n✘ Cask cc-switch (4.0.7)\nError: Failure while executing; `/usr/bin/env hdiutil attach -plist -nobrowse -readonly -mountrandom /private/tmp/homebrew-dmg20261010-99286-sxk99h /Users/yheng/Library/Caches/Homebrew/downloads/5d38f863855033c09d3d41c75b170facc1b126454d9e578124234ba4313b992a--CC-Switch-v4.0.7-macOS.dmg` exited with 1. Here's the output:\nhdiutil: WARNING: 'hdiutil attach -nobrowse -readonly ...' is deprecated. Please use 'diskutil image attach --mountOptions nobrowse --readOnly ...' instead.\nhdiutil: attach failed - 资源忙\n✔︎ Bottle mole (1.59.1)\n==> Fetching downloads for: cc-switch\n✘ Cask cc-switch (4.0.7)\nError: Failure while executing; `/usr/bin/env hdiutil attach -plist -nobrowse -readonly -mountrandom /private/tmp/homebrew-dmg20261010-99286-alsj07 /Users/yheng/Library/Caches/Homebrew/downloads/5d38f863855033c09d3d41c75b170facc1b126454d9e578124234ba4313b992a--CC-Switch-v4.0.7-macOS.dmg` exited with 1. Here's the output:\nhdiutil: WARNING: 'hdiutil attach -nobrowse -readonly ...' is deprecated. Please use 'diskutil image attach --mountOptions nobrowse --readOnly ...' instead.\nhdiutil: attach failed - 资源忙\nError: cc-switch: Download failed for cc-switch.\n",
+  "owned_operation_terminal": true,
+  "no_app_launch_or_private_store_access": true,
+  "whole_goal_complete": false
+}

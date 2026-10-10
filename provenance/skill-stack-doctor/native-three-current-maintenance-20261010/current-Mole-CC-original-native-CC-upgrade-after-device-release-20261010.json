@@ -1,0 +1,21 @@
+{
+  "observed_at_utc": "2026-10-10T12:14:58.596102+00:00",
+  "argv": [
+    "/opt/homebrew/bin/brew",
+    "upgrade",
+    "--cask",
+    "--verbose",
+    "cc-switch"
+  ],
+  "pid": 4130,
+  "exit_code": 0,
+  "deadline_seconds": 180,
+  "deadline_expired": false,
+  "seconds": 5.758,
+  "stdout": "==> Verifying checksum for '5d38f863855033c09d3d41c75b170facc1b126454d9e578124234ba4313b992a--CC-Switch-v4.0.7-macOS.dmg'\n==> Verifying checksum for '5d38f863855033c09d3d41c75b170facc1b126454d9e578124234ba4313b992a--CC-Switch-v4.0.7-macOS.dmg'\n==> Upgrading cc-switch\n  4.0.6 -> 4.0.7\n==> Backing up App 'CC Switch.app' to '/opt/homebrew/Caskroom/cc-switch/4.0.6/CC Switch.app'\n==> Removing App '/Applications/CC Switch.app'\n==> Moving App 'CC Switch.app' to '/Applications/CC Switch.app'\n==> Purging files for version 4.0.6 of Cask cc-switch\n🍺  cc-switch was successfully upgraded!\n",
+  "stderr": "==> Fetching downloads for: cc-switch\n✔︎ Cask cc-switch (4.0.7)\n",
+  "owned_operation_terminal": true,
+  "preexisting_CC_unchanged_and_not_open_before_retry": true,
+  "retry_only_after_proved_owned_image_release": true,
+  "whole_goal_complete": false
+}

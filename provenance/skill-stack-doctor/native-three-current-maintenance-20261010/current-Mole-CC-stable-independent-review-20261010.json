@@ -1,0 +1,160 @@
+{
+  "record_type": "Original stable Mole/CC Switch changes independent installed-consumer acceptance",
+  "observed_at_utc": "2026-10-10T12:31:57.873206+00:00",
+  "source_preimage_HEAD": "575a3faf8f654c7fae62ecc9771249f304b88825",
+  "original_native_software_writer_thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+  "independent_acceptance_thread": "019f746f-26be-7f11-965a-4f75e4a8e257",
+  "complete_public_originals": {
+    "current-Mole-CC-original-CC_Gatekeeper-20261010.json": {
+      "bytes": 403,
+      "sha256": "bcd0296fe4d37a99e03447d9ec2ebcb064062fabab747aff5d396c224ddf1a10",
+      "mode": "0600",
+      "complete_public_original": true
+    },
+    "current-Mole-CC-original-CC_installed_complete_public_manifest-20261010.json": {
+      "bytes": 1605,
+      "sha256": "daea0f8dedc094233da59fd6c01e5dd1721f4f543dec9147fe8ea99cf0a3de28",
+      "mode": "0600",
+      "complete_public_original": true
+    },
+    "current-Mole-CC-original-CC_strict_deep_signature-20261010.json": {
+      "bytes": 447,
+      "sha256": "7da0b5aba67a35968cfe6a60de3d0d2017c6922e3a503445836312a5884589d0",
+      "mode": "0600",
+      "complete_public_original": true
+    },
+    "current-Mole-CC-original-Mole_installed_complete_public_manifest-20261010.json": {
+      "bytes": 21691,
+      "sha256": "2715c147cddfd5a85157202b9892bdd3f651fd907cb336b3638983553086a40e",
+      "mode": "0600",
+      "complete_public_original": true
+    },
+    "current-Mole-CC-original-Mole_native_isolated_formula_test-20261010.json": {
+      "bytes": 408,
+      "sha256": "fd432f9bf34d7fcc19e77f218f0904e22b1b57b900528dc1d7fab87fb9e60f3e",
+      "mode": "0600",
+      "complete_public_original": true
+    },
+    "current-Mole-CC-original-install-decision-20261010.json": {
+      "bytes": 1710,
+      "sha256": "3dd8e1c3f051c53a10448b2b06ef6e32402f2cc0e6ca3d90d7ca2f3b7d4c227b",
+      "mode": "0600",
+      "complete_public_original": true
+    },
+    "current-Mole-CC-original-native-CC-upgrade-after-device-release-20261010.json": {
+      "bytes": 1160,
+      "sha256": "739261ac5d30d244b351d6555b9bcc23afb3cb9fc67cc42139978e4c6885e517",
+      "mode": "0600",
+      "complete_public_original": true
+    },
+    "current-Mole-CC-original-native-exact-cleanup-accepted-20261010.json": {
+      "bytes": 2783,
+      "sha256": "e485777f58910e7cfcf29cff82fb1a25f567bdaa369a85de7dd8f12e6453d8b1",
+      "mode": "0600",
+      "complete_public_original": true
+    },
+    "current-Mole-CC-original-native-image-device-released-20261010.json": {
+      "bytes": 532,
+      "sha256": "abddf0e42209ee372fea40feb6d8986575a0f078b6264b587bcf75ce1cb9b24d",
+      "mode": "0600",
+      "complete_public_original": true
+    },
+    "current-Mole-CC-original-native-upgrade-20261010.json": {
+      "bytes": 3188,
+      "sha256": "01337b24f6314f1f894e9c301af979e0e3a83e85ab8dcbaa2e03e6045dcaaf1d",
+      "mode": "0600",
+      "complete_public_original": true
+    },
+    "current-Mole-CC-original-safe-public-terminal-acceptance-20261010.json": {
+      "bytes": 7137,
+      "sha256": "137d614436e84b28aa91db952affd5bf294d584dd3ffac6f30b46f5c5963244b",
+      "mode": "0600",
+      "complete_public_original": true
+    }
+  },
+  "installed_manifests": {
+    "Mole_installed_complete_public_manifest": {
+      "root": "/opt/homebrew/Cellar/mole/1.59.1",
+      "entries": 84,
+      "all_current_file_bytes_types_modes_links_equal": true,
+      "sole_native_owner_extra_paths": [
+        "INSTALL_RECEIPT.json"
+      ]
+    },
+    "CC_installed_complete_public_manifest": {
+      "root": "/Applications/CC Switch.app",
+      "entries": 9,
+      "all_current_file_bytes_types_modes_links_equal": true,
+      "sole_native_owner_extra_paths": []
+    }
+  },
+  "fresh_independent_original_no_effect_checks": {
+    "Mole_native_version": "Original /opt/homebrew/bin/mole --version exit0, 1.59.1 and Homebrew; exact opt points 1.59.1.",
+    "CC_current_Info_plist_version": "4.0.7",
+    "CC_current_codesign_deep_strict_exit": 0,
+    "CC_current_lsof_exit": 1,
+    "CC_current_lsof_output_empty": true,
+    "no_App_launch_or_private_store_access": true
+  },
+  "exact_current_residue_acceptance": {
+    "previous_Mole1590_keg_absent": true,
+    "five_owned_candidate_input_paths_absent": true,
+    "candidate_native_artifacts_and_source_locks_directories_absent": true,
+    "owned_disk4_image_device_absent": true,
+    "cleanup_native_exit": 0,
+    "native_cleanup_bytes_report": "15.3 MB approximate native output, not independent byte accounting",
+    "candidate_file_bytes": 9618309,
+    "remaining_CC406_DMG_recovery": "Owner retains original official DMG and older first-use recovery; not released by App-only upgrade."
+  },
+  "owner_attributed_limits_and_preservation": {
+    "Brew_fresh_catalog_and_greedy_outdated_empty": true,
+    "original_Brew_doctor_exit0": true,
+    "original_MAS_outdated_empty": true,
+    "npm_native_version": "12.2.0",
+    "CC308_private_metadata_records_unchanged": "Approved safe-public owner report only; restricted metadata file not read or hashed by this thread.",
+    "CC_original73_source_lock_advisory_matches_and_no_new_tuples": true,
+    "MacOS_exploit_reachability_not_inferred": true,
+    "whole_nonBrew_guest_project_stable_currency": false,
+    "first_CC_launch_route_state_migration_not_accepted": true
+  },
+  "caller_failures_retained": "First original upgrade partially installed Mole and collided with still-mounted caller preflight image; original nonzero result and exact native eject correction remain complete. Retry was only CC after proven device release; no login/security/installer bypass. Archive raw equality assertions omitted original Brew relocation/SBOM/link mode and were corrected without vendor modification.",
+  "source_library_selection_preflight": {
+    "protected_source": 3172,
+    "physical_library": 2027,
+    "literal_links": 723,
+    "original_Skills_JSON_sha256": "388de0ddee32cdeb5a0d83f3c2c93be951486587b905363adc066cbe31d03bd6",
+    "original_Agents_JSON_sha256": "1296637e53a74b471eeb31131f82159c01ed80596f8b806e0b7a2752dbd7c6bc",
+    "no_Skill_source_or_deployment_changes": true,
+    "final_full_preservation_recheck_required": false,
+    "final_full_preservation_equal": true
+  },
+  "unproved": [
+    "CC first real launch, retained-state migration, actual route/use and its recovery release.",
+    "Remaining non-Brew agents/MCPs, guest OS/toolchains and project-pinned runtime latest-stable acceptance.",
+    "Hermes retained-session command/body/useful-task and real MCP consent/lifecycle.",
+    "RepoWise97templates, fullCLI/concepts/full-body embedding and actual source/vector rollback/recovery release.",
+    "ETHOS installed Agent/Lease/proof/archive/handoff and MEMORY remaining source/consumer closure."
+  ],
+  "next_action": "Publish only the current changed original-owner stable batch after native source gates, full signed remote readback and exact stage cleanup; preserve the eight existing required outcome groups and all consumer-bound recovery. Do not repeat these upgrades or rescan all inventories.",
+  "review_date_utc": "2026-10-11",
+  "whole_goal_complete": false,
+  "source_prepublication_acceptance": {
+    "original_deno_fmt_check_exit": 0,
+    "formatter_first_pass_unchanged": true,
+    "original103mode_entries_verified": true,
+    "prior92mode_entries_preserved": true,
+    "all3172source_2027library_723links_preserved": true,
+    "eight_outcome_headings_unchanged": true,
+    "original_native19test_receipt_reused": {
+      "session_id": 12211,
+      "exit": 0,
+      "passed": 19,
+      "failed": 0,
+      "bound_configuration_test_file_and_all_four_source_inputs_unchanged": true,
+      "no_unchanged_test_replay": true
+    },
+    "exact_new_files": 12,
+    "existing_changed_files": 2,
+    "publication_and_cleanup_not_yet_asserted": true
+  }
+}
