@@ -1,0 +1,372 @@
+{
+  "record_type": "Original CC Switch 4.0.8 installed-owner change independent acceptance",
+  "observed_at_utc": "2026-10-10T23:23:38Z",
+  "source_preimage_HEAD": "14125f1ed5d6f5a1c1b51da6527e358006f039c2",
+  "original_native_software_writer_thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+  "independent_acceptance_thread": "019f746f-26be-7f11-965a-4f75e4a8e257",
+  "owned_write_scope": {
+    "existing_progress_owner": "/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.md",
+    "receipt": "/Users/yheng/projects/personal-agent-skills/provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-CCSwitch408-native-independent-review-20261011.json",
+    "installation_library_configuration_or_session_write": false
+  },
+  "complete_public_originals": [
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/official-stable-release-and-source-delta.json",
+      "bytes": 13541,
+      "sha256": "91295c2c670d4551dc58a7eb0e6b57ce14d03d8847cd377f49dc98d5ffca6eb4",
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "complete_public_original_text": "[\n  {\n    \"assets\": [\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Linux-arm64.AppImage\",\n        \"digest\": \"sha256:b8956ff123f6fbdd8f885bcbfc0049249e47dfe71c9a50c0cf8ef082795867ee\",\n        \"name\": \"CC-Switch-v4.0.8-Linux-arm64.AppImage\",\n        \"size\": 93252104\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Linux-arm64.AppImage.sig\",\n        \"digest\": \"sha256:998ea68a19cdcd8a42e20c53bf62ee59205d5e16a3469f49f5790a7ca7489729\",\n        \"name\": \"CC-Switch-v4.0.8-Linux-arm64.AppImage.sig\",\n        \"size\": 424\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Linux-arm64.deb\",\n        \"digest\": \"sha256:eb20d50c21461a946767dc600b8d39335f8195a0d275d2d8145d677204388128\",\n        \"name\": \"CC-Switch-v4.0.8-Linux-arm64.deb\",\n        \"size\": 16241752\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Linux-arm64.deb.sig\",\n        \"digest\": \"sha256:b556e6a0fd7520aed919f1485e2dd92997674391770487db33337ae964c8fa94\",\n        \"name\": \"CC-Switch-v4.0.8-Linux-arm64.deb.sig\",\n        \"size\": 416\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Linux-arm64.rpm\",\n        \"digest\": \"sha256:0f528dc817e61e865222a90d73de2c62474eef8e6fcd548971dba1db4d50c4d1\",\n        \"name\": \"CC-Switch-v4.0.8-Linux-arm64.rpm\",\n        \"size\": 16242004\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Linux-arm64.rpm.sig\",\n        \"digest\": \"sha256:89d85c420296229c6fc5e5f88163bc7a67fee83ce5c0d13286aa56bcae2ebb5d\",\n        \"name\": \"CC-Switch-v4.0.8-Linux-arm64.rpm.sig\",\n        \"size\": 420\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Linux-x86_64.AppImage\",\n        \"digest\": \"sha256:2ac88a768849dc157b9d00dd4fe5ea3495b053f81ee2aa3826c890ac372324c7\",\n        \"name\": \"CC-Switch-v4.0.8-Linux-x86_64.AppImage\",\n        \"size\": 95767032\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Linux-x86_64.AppImage.sig\",\n        \"digest\": \"sha256:c488cf87ce7902995065725de27cebed5f17570f81b00cfab0bed58ff03fe990\",\n        \"name\": \"CC-Switch-v4.0.8-Linux-x86_64.AppImage.sig\",\n        \"size\": 420\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Linux-x86_64.deb\",\n        \"digest\": \"sha256:24b09830abb8bc1973a4f2bf0a43203a7fb8fdca9be09bbc5ddcf576e2bb3db5\",\n        \"name\": \"CC-Switch-v4.0.8-Linux-x86_64.deb\",\n        \"size\": 16942256\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Linux-x86_64.deb.sig\",\n        \"digest\": \"sha256:60379f038f6e446e175b26ad62a52e1c5631532353db90083d96d7fff8035066\",\n        \"name\": \"CC-Switch-v4.0.8-Linux-x86_64.deb.sig\",\n        \"size\": 416\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Linux-x86_64.rpm\",\n        \"digest\": \"sha256:9153d9c667f9d7e3eeda6e4a7d7d55a5de66fda03471e775a99f59a83fd012f2\",\n        \"name\": \"CC-Switch-v4.0.8-Linux-x86_64.rpm\",\n        \"size\": 16942157\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Linux-x86_64.rpm.sig\",\n        \"digest\": \"sha256:d88e961bd8c378669a44465ba8c0ee60026b1bcf0f0ce47feddab452ff827511\",\n        \"name\": \"CC-Switch-v4.0.8-Linux-x86_64.rpm.sig\",\n        \"size\": 420\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-macOS.dmg\",\n        \"digest\": \"sha256:9ed55d34341318b3cb51a30026e90b45d5eb5e27943439ccbc65c091b761cd7e\",\n        \"name\": \"CC-Switch-v4.0.8-macOS.dmg\",\n        \"size\": 34269484\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-macOS.tar.gz\",\n        \"digest\": \"sha256:34855083778ec3c111966a3ef7a1c65d5541f9441e62583601689b018331fa6b\",\n        \"name\": \"CC-Switch-v4.0.8-macOS.tar.gz\",\n        \"size\": 35221914\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-macOS.tar.gz.sig\",\n        \"digest\": \"sha256:c7226c1597e56e2728526f9e1906d20cc29652d302860448bb27977ee5e17174\",\n        \"name\": \"CC-Switch-v4.0.8-macOS.tar.gz.sig\",\n        \"size\": 408\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-macOS.zip\",\n        \"digest\": \"sha256:e6486b55ca37a3109d19da0168ed6ee181ba4362a2e035c9b41c606b8f4c5848\",\n        \"name\": \"CC-Switch-v4.0.8-macOS.zip\",\n        \"size\": 34313683\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Windows-arm64-Portable.zip\",\n        \"digest\": \"sha256:327d0a67888b7b9c57c6e5f6ba3dd3b5783a710f816e5763a5d983baabda79e1\",\n        \"name\": \"CC-Switch-v4.0.8-Windows-arm64-Portable.zip\",\n        \"size\": 15784670\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Windows-arm64.msi\",\n        \"digest\": \"sha256:ac3d03e85d435be25568423fd0c347860d8f1eab4c6a054f451fe686c0b82d54\",\n        \"name\": \"CC-Switch-v4.0.8-Windows-arm64.msi\",\n        \"size\": 15519744\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Windows-arm64.msi.sig\",\n        \"digest\": \"sha256:36908f54c01eb74a374f068bc63079f75a07cccf3f16550013a7bf8d1ae134ac\",\n        \"name\": \"CC-Switch-v4.0.8-Windows-arm64.msi.sig\",\n        \"size\": 424\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Windows-Portable.zip\",\n        \"digest\": \"sha256:217e7ab78e620635c06501cc3031ae090381ecaacd005f93c6c9b7e9786bb5a6\",\n        \"name\": \"CC-Switch-v4.0.8-Windows-Portable.zip\",\n        \"size\": 16666666\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Windows.msi\",\n        \"digest\": \"sha256:c9e603369b06e0ed57f0468cef4f563ffa0513b1ce8c605f22a88a46769ffbe6\",\n        \"name\": \"CC-Switch-v4.0.8-Windows.msi\",\n        \"size\": 16482304\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/CC-Switch-v4.0.8-Windows.msi.sig\",\n        \"digest\": \"sha256:dd86416c4619f5b81a152fb657b1b5481d42c1c96f1e45188ed82dadcaa7a31e\",\n        \"name\": \"CC-Switch-v4.0.8-Windows.msi.sig\",\n        \"size\": 420\n      },\n      {\n        \"browser_download_url\": \"https://github.com/farion1231/cc-switch/releases/download/v4.0.8/latest.json\",\n        \"digest\": \"sha256:af71d43390ff02853debd7524191c5bbc0b1b8c4f98e9dfcaa6f775e92b09bf3\",\n        \"name\": \"latest.json\",\n        \"size\": 5800\n      }\n    ],\n    \"body\": \"# CC Switch v4.0.8\\n\\n### 4.0 正式版的第四个修复版本\\n\\n只装了 Codex 桌面版、没有单独装 Codex 命令行的用户，现在也能用 Codex 聚合模式了。官方模型列表读不到时，提示会写明原因，问题解决后提示也会自己消失。添加和编辑供应商时，「获取模型列表」会带上你配置的请求头，需要额外请求头的网关不会再拒绝。「设置 → 数据」新增「打开日志」按钮。深色模式的文字调暗了一些，不再那么刺眼。4.0 完整的更新内容请见 [v4.0 发布说明](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.4-zh.md)。\\n\\n**[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.8-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.8-ja.md)**\\n\\n---\\n\\n## 新增\\n\\n**「设置 → 数据 → 应用诊断日志」新增「打开日志」按钮。** 点击后会在系统的文件管理器里选中 `cc-switch.log`；日志文件还没生成时打开日志所在的文件夹。报告问题时可以直接把它附上，不用再去找隐藏的配置目录。\\n\\n## 修复\\n\\n- **只装了 Codex 桌面版时，聚合页提示「读取不到 Codex 模型列表」，聚合模式用不了。** 联网获取官方列表失败时，CC Switch 会改用 Codex 命令行自带的模型列表，但以前只在系统路径里找 `codex` 命令。只装桌面版的用户没有这个命令，所以一直失败。现在找不到时会再去用 Codex 桌面版自带的命令行：macOS 上找「应用程序」里的 ChatGPT.app 和改名前的 Codex.app，两个都在时用 ChatGPT.app，避免旧的 Codex.app 给出过时的模型列表；Windows 上找桌面版安装目录里最新的一个版本。单独安装的 Codex 命令行仍然优先。\\n- **官方模型列表读不到时，提示看不出原因，问题解决后提示也不会消失。** 以前所有原因都显示成同一句「读取不到 Codex 模型列表」。现在提示下面会列出具体原因，并告诉你怎么处理：Codex 没有可用的 ChatGPT 登录、登录超过 8 天没有刷新、登录信息不完整、读不到 Codex 版本、联网获取失败、返回的数据不完整；Codex 自带的列表则分为找不到 Codex 命令行、命令行没能输出列表、列表里没有能用的模型。联网失败和命令行失败的详细信息会写进日志。另外，以前换用备用列表后，即使官方列表后来恢复了（比如过期的登录被 Codex 自动刷新），提示也要等你下次手动切换才会消失；现在 CC Switch 会自动换回官方列表，提示随之消失。\\n- **「获取模型列表」不带你配置的请求头，需要额外请求头的网关会拒绝。** 比如 Cloudflare AI Gateway 要求 `cf-aig-authorization` 请求头。现在 OpenCode 供应商会带上它配置的请求头；Claude Code、Codex 和 Grok Build 供应商会带上「Header 覆盖」里填的请求头，格式不对或留空时照常获取。在 Codex 和 Grok Build 的表单里修改「Header 覆盖」后，已经获取的模型列表会清空，避免选到当前身份用不了的模型。\\n- **深色模式的文字太亮，看久了刺眼。** 三档文字颜色都接近纯白，满屏表格和标签时显得很冲，主次也分不清。现在三档都调暗了一些，次要文字在卡片和选中背景上仍然保持足够的对比度。浅色模式没有变化。\\n\\n**其他：**\\n- v4.0.7 发布说明里「压缩 Codex 历史会话」一节补充了怎么打开、什么时候压缩、怎么继续旧会话、CC Switch 里怎么显示和需要注意的地方。\\n- 英文和日文的额度显示说明、英文、日文和繁体中文的备份提示，改用界面上实际显示的名称。\\n\\n## 升级说明\\n\\n**数据库结构没有变化**，仍然是 20。\\n\\n---\\n\\n## 致谢\\n\\n感谢 @SailingLoong（OpenCode 获取模型列表时带上请求头）、@ggbdpq（Claude Code、Codex 获取模型列表时带上「Header 覆盖」）的贡献。\\n\\n感谢 @xovow、@YX-bobi、@cydebbb 报告问题和提出建议。\\n\\n完整的技术细节请见 [CHANGELOG](https://github.com/farion1231/cc-switch/blob/main/CHANGELOG.md)。\\n\",\n    \"draft\": false,\n    \"prerelease\": false,\n    \"published_at\": \"2026-10-10T15:51:15Z\",\n    \"tag_name\": \"v4.0.8\"\n  },\n  {\n    \"base_sha\": \"790ed8009df809bedaf6c31b5ced05da46bb1f1f\",\n    \"files\": [\n      {\n        \"additions\": 1,\n        \"deletions\": 1,\n        \"filename\": \"package.json\",\n        \"patch\": \"@@ -1,6 +1,6 @@\\n {\\n   \\\"name\\\": \\\"cc-switch\\\",\\n-  \\\"version\\\": \\\"4.0.7\\\",\\n+  \\\"version\\\": \\\"4.0.8\\\",\\n   \\\"description\\\": \\\"All-in-One Assistant for Claude Code, Codex & Gemini CLI\\\",\\n   \\\"type\\\": \\\"module\\\",\\n   \\\"scripts\\\": {\",\n        \"status\": \"modified\"\n      },\n      {\n        \"additions\": 1,\n        \"deletions\": 1,\n        \"filename\": \"src-tauri/Cargo.lock\",\n        \"patch\": \"@@ -758,7 +758,7 @@ dependencies = [\\n \\n [[package]]\\n name = \\\"cc-switch\\\"\\n-version = \\\"4.0.7\\\"\\n+version = \\\"4.0.8\\\"\\n dependencies = [\\n  \\\"anyhow\\\",\\n  \\\"arboard\\\",\",\n        \"status\": \"modified\"\n      },\n      {\n        \"additions\": 1,\n        \"deletions\": 1,\n        \"filename\": \"src-tauri/Cargo.toml\",\n        \"patch\": \"@@ -1,6 +1,6 @@\\n [package]\\n name = \\\"cc-switch\\\"\\n-version = \\\"4.0.7\\\"\\n+version = \\\"4.0.8\\\"\\n description = \\\"All-in-One Assistant for Claude Code, Codex & Gemini CLI\\\"\\n authors = [\\\"Jason Young\\\"]\\n license = \\\"MIT\\\"\",\n        \"status\": \"modified\"\n      },\n      {\n        \"additions\": 1,\n        \"deletions\": 1,\n        \"filename\": \"src-tauri/tauri.conf.json\",\n        \"patch\": \"@@ -1,7 +1,7 @@\\n {\\n   \\\"$schema\\\": \\\"https://schema.tauri.app/config/2\\\",\\n   \\\"productName\\\": \\\"CC Switch\\\",\\n-  \\\"version\\\": \\\"4.0.7\\\",\\n+  \\\"version\\\": \\\"4.0.8\\\",\\n   \\\"identifier\\\": \\\"com.ccswitch.desktop\\\",\\n   \\\"build\\\": {\\n     \\\"frontendDist\\\": \\\"../dist\\\",\",\n        \"status\": \"modified\"\n      }\n    ],\n    \"head_sha\": \"df40d53c36b604e044b4d5b9091aeb961aa56990\",\n    \"total_commits\": 10\n  }\n]\n"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/dependency-advisory-delta.json",
+      "bytes": 764,
+      "sha256": "f643bb52547a5bfd2485ac035de74c762b87f2ca46f111c8a57d2b2886bdd619",
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "complete_public_original_text": "{\n  \"publisher\": \"farion1231/cc-switch\",\n  \"previous\": \"4.0.7\",\n  \"candidate\": \"4.0.8\",\n  \"official_head\": \"df40d53c36b604e044b4d5b9091aeb961aa56990\",\n  \"old_packages\": 1316,\n  \"candidate_packages\": 1316,\n  \"dependency_name_version_type_purl_tuples_unchanged\": true,\n  \"baseline_advisory_matches\": 73,\n  \"candidate_advisory_matches\": 73,\n  \"new_advisory_tuples\": [],\n  \"unchanged_pnpm_lock\": true,\n  \"installed_source_tree_modified\": false,\n  \"actual_macOS_binary_reachability_not_proved\": true,\n  \"scope\": \"Existing user official signed App-only upgrade boundary; no launch/database/route/model/history mutation\",\n  \"syft_warning\": \"Directory identity derived from exact source-lock path; all actual locked dependencies scanned\",\n  \"whole_goal_complete\": false\n}\n"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-signature-and-mount-retirement.json",
+      "bytes": 4348,
+      "sha256": "e519f32fc8a2aae60c5ae6f046c3176b2470bc642e8fd53068309a887c68a7d1",
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "complete_public_original_text": "{\n  \"candidate\": \"4.0.8\",\n  \"publisher_dmg_sha256\": \"9ed55d34341318b3cb51a30026e90b45d5eb5e27943439ccbc65c091b761cd7e\",\n  \"public_entries\": 9,\n  \"commands\": [\n    {\n      \"argv\": [\n        \"hdiutil\",\n        \"attach\",\n        \"-readonly\",\n        \"-nobrowse\",\n        \"-mountpoint\",\n        \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image\",\n        \"-plist\",\n        \"/Users/yheng/Library/Caches/Homebrew/downloads/adee58ed3e4dfca9d636198a8ff45f5cad1b80674318ea6bce9263b35effd41e--CC-Switch-v4.0.8-macOS.dmg\"\n      ],\n      \"exit_code\": 0,\n      \"stderr\": \"hdiutil: WARNING: 'hdiutil attach -readonly -nobrowse -mountpoint ...' is deprecated. Please use 'diskutil image attach --readOnly --mountOptions nobrowse --mountPoint ...' instead.\\n\"\n    },\n    {\n      \"argv\": [\n        \"/usr/bin/codesign\",\n        \"--verify\",\n        \"--deep\",\n        \"--strict\",\n        \"--verbose=2\",\n        \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image/CC Switch.app\"\n      ],\n      \"exit_code\": 0,\n      \"stdout\": \"\",\n      \"stderr\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image/CC Switch.app: valid on disk\\n/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image/CC Switch.app: satisfies its Designated Requirement\\n\"\n    },\n    {\n      \"argv\": [\n        \"/usr/sbin/spctl\",\n        \"--assess\",\n        \"--type\",\n        \"execute\",\n        \"--verbose=4\",\n        \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image/CC Switch.app\"\n      ],\n      \"exit_code\": 0,\n      \"stdout\": \"\",\n      \"stderr\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image/CC Switch.app: accepted\\nsource=Notarized Developer ID\\n\"\n    },\n    {\n      \"argv\": [\n        \"/usr/bin/codesign\",\n        \"-dv\",\n        \"--verbose=4\",\n        \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image/CC Switch.app\"\n      ],\n      \"exit_code\": 0,\n      \"stdout\": \"\",\n      \"stderr\": \"Executable=/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image/CC Switch.app/Contents/MacOS/cc-switch\\nIdentifier=com.ccswitch.desktop\\nFormat=app bundle with Mach-O universal (x86_64 arm64)\\nCodeDirectory v=20500 size=293952 flags=0x10000(runtime) hashes=9179+3 location=embedded\\nVersionPlatform=1\\nVersionMin=786432\\nVersionSDK=918784\\nHash type=sha256 size=32\\nCandidateCDHash sha256=c9dac826adfecc24e5bd11c29a9276cab7c89e73\\nCandidateCDHashFull sha256=c9dac826adfecc24e5bd11c29a9276cab7c89e7319576002cf875bc09bd85fcd\\nHash choices=sha256\\nCMSDigest=c9dac826adfecc24e5bd11c29a9276cab7c89e7319576002cf875bc09bd85fcd\\nCMSDigestType=2\\nExecutable Segment base=0\\nExecutable Segment limit=34570240\\nExecutable Segment flags=0x1\\nPage size=4096\\nCDHash=c9dac826adfecc24e5bd11c29a9276cab7c89e73\\nSignature size=9043\\nAuthority=Developer ID Application: Jason Young (R8UR22V2F9)\\nAuthority=Developer ID Certification Authority\\nAuthority=Apple Root CA\\nTimestamp=Oct 10, 2026 at 23:47:03\\nNotarization Ticket=stapled\\nInfo.plist entries=15\\nTeamIdentifier=R8UR22V2F9\\nRuntime Version=14.5.0\\nSealed Resources version=2 rules=13 files=1\\nInternal requirements count=1 size=180\\nTotal signatures=1\\nChosen signature=1\\n\"\n    },\n    {\n      \"argv\": [\n        \"hdiutil\",\n        \"detach\",\n        \"/dev/disk4\"\n      ],\n      \"exit_code\": 0,\n      \"stdout\": \"\\\"disk4\\\" ejected.\\n\",\n      \"stderr\": \"hdiutil: WARNING: 'hdiutil detach ...' is deprecated. Please use 'diskutil eject ...' instead.\\n\"\n    }\n  ],\n  \"private_contents_read\": false,\n  \"installed_app_changed\": false,\n  \"no_launch\": true,\n  \"image_detached\": true,\n  \"owned_mountpoint_absent\": true,\n  \"whole_goal_complete\": false\n}\n"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/install-decision.json",
+      "bytes": 1536,
+      "sha256": "345545abd24c2cb8b16f24b8fd250bb6e974ccd903063afd5469ed551842597f",
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "complete_public_original_text": "{\n  \"observed_at_utc\": \"2026-10-10T22:35:11.299Z\",\n  \"decision\": \"ADD WITH CONDITIONS: official same-owner signed App patch upgrade\",\n  \"native_owner\": \"homebrew/cask/cc-switch\",\n  \"source\": \"farion1231/cc-switch\",\n  \"previous\": \"4.0.7\",\n  \"candidate\": \"4.0.8\",\n  \"exact_head\": \"df40d53c36b604e044b4d5b9091aeb961aa56990\",\n  \"official_DMG_sha256\": \"9ed55d34341318b3cb51a30026e90b45d5eb5e27943439ccbc65c091b761cd7e\",\n  \"signature\": \"Notarized Developer ID Jason Young R8UR22V2F9\",\n  \"dependency_tuples_unchanged\": true,\n  \"new_advisory_tuples\": [],\n  \"baseline_and_candidate_match_count\": 73,\n  \"existing_user_authorization\": \"Official signed App only; no launch, DB, credential or route mutation; unchanged already-accepted dependency risk\",\n  \"app_not_running\": true,\n  \"native_command\": [\n    \"brew\",\n    \"upgrade\",\n    \"--cask\",\n    \"cc-switch\"\n  ],\n  \"deadline_seconds\": 180,\n  \"preserved\": [\n    \".cc-switch metadata/content\",\n    \"client credentials/routes/models/history\",\n    \"user windows\",\n    \"project locks and VMs\",\n    \"existing unique recovery and failed evidence\"\n  ],\n  \"recovery\": {\n    \"exact_previous_dmg\": \"/Users/yheng/Library/Caches/Homebrew/downloads/5d38f863855033c09d3d41c75b170facc1b126454d9e578124234ba4313b992a--CC-Switch-v4.0.7-macOS.dmg\",\n    \"consumer\": \"Unstarted current App first-use/actual native rollback\",\n    \"release_condition\": \"Actual authorised current consumer and recovery acceptance; do not infer from install-only\",\n    \"review_date_utc\": \"2026-10-11\"\n  },\n  \"whole_goal_complete\": false\n}\n"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-complete-public-app-manifest.json",
+      "bytes": 1277,
+      "sha256": "a21648f28e25a83a7fc6a65abe35060d968e19f379e0e109e32c941530764cb1",
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "complete_public_original_text": "[\n  {\n    \"path\": \"Contents\",\n    \"mode\": 493,\n    \"type\": \"directory\"\n  },\n  {\n    \"path\": \"Contents/CodeResources\",\n    \"mode\": 420,\n    \"type\": \"file\",\n    \"bytes\": 1674,\n    \"sha256\": \"935a7c9763627d620fa1e6794a55ad11b15d63d9b0dfc5a0dfaa6a8768a8ff54\"\n  },\n  {\n    \"path\": \"Contents/Info.plist\",\n    \"mode\": 420,\n    \"type\": \"file\",\n    \"bytes\": 1191,\n    \"sha256\": \"957bbdc0d9e76e9039f86ffd7f702bfef0a028a870954bbd1353099b436576c3\"\n  },\n  {\n    \"path\": \"Contents/MacOS\",\n    \"mode\": 493,\n    \"type\": \"directory\"\n  },\n  {\n    \"path\": \"Contents/MacOS/cc-switch\",\n    \"mode\": 493,\n    \"type\": \"file\",\n    \"bytes\": 76539680,\n    \"sha256\": \"c29792c54168eb12dda2d71d980c81767a142120543466174cbc993f31f2bd78\"\n  },\n  {\n    \"path\": \"Contents/Resources\",\n    \"mode\": 493,\n    \"type\": \"directory\"\n  },\n  {\n    \"path\": \"Contents/Resources/icon.icns\",\n    \"mode\": 420,\n    \"type\": \"file\",\n    \"bytes\": 1044878,\n    \"sha256\": \"ee043ad844f039d4c65cdf16445d4ed65bc85b36597687d57405420cb2fbece8\"\n  },\n  {\n    \"path\": \"Contents/_CodeSignature\",\n    \"mode\": 493,\n    \"type\": \"directory\"\n  },\n  {\n    \"path\": \"Contents/_CodeSignature/CodeResources\",\n    \"mode\": 420,\n    \"type\": \"file\",\n    \"bytes\": 2440,\n    \"sha256\": \"b7d3c8f74e9e6ae44da8af7169cac8a7317d9efa37fff6b97c6de1f613b4ae0f\"\n  }\n]\n"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/installed-complete-public-app-manifest.json",
+      "bytes": 1277,
+      "sha256": "a21648f28e25a83a7fc6a65abe35060d968e19f379e0e109e32c941530764cb1",
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "complete_public_original_text": "[\n  {\n    \"path\": \"Contents\",\n    \"mode\": 493,\n    \"type\": \"directory\"\n  },\n  {\n    \"path\": \"Contents/CodeResources\",\n    \"mode\": 420,\n    \"type\": \"file\",\n    \"bytes\": 1674,\n    \"sha256\": \"935a7c9763627d620fa1e6794a55ad11b15d63d9b0dfc5a0dfaa6a8768a8ff54\"\n  },\n  {\n    \"path\": \"Contents/Info.plist\",\n    \"mode\": 420,\n    \"type\": \"file\",\n    \"bytes\": 1191,\n    \"sha256\": \"957bbdc0d9e76e9039f86ffd7f702bfef0a028a870954bbd1353099b436576c3\"\n  },\n  {\n    \"path\": \"Contents/MacOS\",\n    \"mode\": 493,\n    \"type\": \"directory\"\n  },\n  {\n    \"path\": \"Contents/MacOS/cc-switch\",\n    \"mode\": 493,\n    \"type\": \"file\",\n    \"bytes\": 76539680,\n    \"sha256\": \"c29792c54168eb12dda2d71d980c81767a142120543466174cbc993f31f2bd78\"\n  },\n  {\n    \"path\": \"Contents/Resources\",\n    \"mode\": 493,\n    \"type\": \"directory\"\n  },\n  {\n    \"path\": \"Contents/Resources/icon.icns\",\n    \"mode\": 420,\n    \"type\": \"file\",\n    \"bytes\": 1044878,\n    \"sha256\": \"ee043ad844f039d4c65cdf16445d4ed65bc85b36597687d57405420cb2fbece8\"\n  },\n  {\n    \"path\": \"Contents/_CodeSignature\",\n    \"mode\": 493,\n    \"type\": \"directory\"\n  },\n  {\n    \"path\": \"Contents/_CodeSignature/CodeResources\",\n    \"mode\": 420,\n    \"type\": \"file\",\n    \"bytes\": 2440,\n    \"sha256\": \"b7d3c8f74e9e6ae44da8af7169cac8a7317d9efa37fff6b97c6de1f613b4ae0f\"\n  }\n]\n"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/native-installed-App-acceptance.json",
+      "bytes": 2185,
+      "sha256": "103cc781a95951850e47c47bff1c112ed911f9cfcb1ef16eba7165ff43c6f1a1",
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "complete_public_original_text": "{\n  \"current_official_App\": \"4.0.8\",\n  \"installed_payload_matches_complete_candidate\": true,\n  \"public_entries\": 9,\n  \"original_private_metadata_entries_preserved\": 308,\n  \"private_value_or_hash_read\": false,\n  \"not_launched\": true,\n  \"commands\": [\n    {\n      \"argv\": [\n        \"/usr/bin/codesign\",\n        \"--verify\",\n        \"--deep\",\n        \"--strict\",\n        \"--verbose=2\",\n        \"/Applications/CC Switch.app\"\n      ],\n      \"exit_code\": 0,\n      \"stdout\": \"\",\n      \"stderr\": \"/Applications/CC Switch.app: valid on disk\\n/Applications/CC Switch.app: satisfies its Designated Requirement\\n\"\n    },\n    {\n      \"argv\": [\n        \"/usr/sbin/spctl\",\n        \"--assess\",\n        \"--type\",\n        \"execute\",\n        \"--verbose=4\",\n        \"/Applications/CC Switch.app\"\n      ],\n      \"exit_code\": 0,\n      \"stdout\": \"\",\n      \"stderr\": \"/Applications/CC Switch.app: accepted\\nsource=Notarized Developer ID\\n\"\n    },\n    {\n      \"argv\": [\n        \"/usr/libexec/PlistBuddy\",\n        \"-c\",\n        \"Print :CFBundleShortVersionString\",\n        \"/Applications/CC Switch.app/Contents/Info.plist\"\n      ],\n      \"exit_code\": 0,\n      \"stdout\": \"4.0.8\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"argv\": [\n        \"/usr/libexec/PlistBuddy\",\n        \"-c\",\n        \"Print :CFBundleVersion\",\n        \"/Applications/CC Switch.app/Contents/Info.plist\"\n      ],\n      \"exit_code\": 0,\n      \"stdout\": \"4.0.8\\n\",\n      \"stderr\": \"\"\n    },\n    {\n      \"argv\": [\n        \"/usr/sbin/lsof\",\n        \"-t\",\n        \"--\",\n        \"/Applications/CC Switch.app/Contents/MacOS/cc-switch\"\n      ],\n      \"exit_code\": 1,\n      \"stdout\": \"\",\n      \"stderr\": \"\"\n    }\n  ],\n  \"original_current_recovery\": {\n    \"exact_previous_dmg\": \"/Users/yheng/Library/Caches/Homebrew/downloads/5d38f863855033c09d3d41c75b170facc1b126454d9e578124234ba4313b992a--CC-Switch-v4.0.7-macOS.dmg\",\n    \"consumer\": \"Unstarted current App first-use/actual native rollback\",\n    \"release_condition\": \"Actual authorised current consumer and recovery acceptance; do not infer from install-only\",\n    \"review_date_utc\": \"2026-10-11\"\n  },\n  \"old_native_cask_407_exists\": false,\n  \"caller_mount_absent\": true,\n  \"whole_goal_complete\": false\n}\n"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/native-command-terminal-evidence.json",
+      "bytes": 8748,
+      "sha256": "c2f674a6cdc3ea1ef841824f1742029602675e631451ea5f9fd5301287ccc389",
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "complete_public_original_text": "{\n  \"observed_at_utc\": \"2026-10-10T22:42:13.210Z\",\n  \"commands\": {\n    \"CC408_native_fetch_and_preimage\": {\n      \"initial\": {\n        \"chunk_id\": \"6c22ee\",\n        \"wall_time_seconds\": 1.00295075,\n        \"session_id\": 38674,\n        \"original_token_count\": 90,\n        \"output\": \"{\\\"public_entries\\\": 9, \\\"private_metadata_entries\\\": 308, \\\"private_contents_or_secret_hashes_read\\\": false, \\\"source\\\": \\\"exact original App and .cc-switch metadata\\\", \\\"destination\\\": \\\"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z\\\"}\\n==> Fetching cc-switch from homebrew/cask\\n\"\n      },\n      \"terminal\": {\n        \"chunk_id\": \"ab0c20\",\n        \"wall_time_seconds\": 0.000007833,\n        \"exit_code\": 0,\n        \"original_token_count\": 8,\n        \"output\": \"✔︎ Cask cc-switch (4.0.8)\\n\"\n      }\n    },\n    \"CC408_native_scan\": {\n      \"initial\": {\n        \"chunk_id\": \"90d849\",\n        \"wall_time_seconds\": 1.001726333,\n        \"session_id\": 80882,\n        \"original_token_count\": 0,\n        \"output\": \"\"\n      },\n      \"terminal\": {\n        \"chunk_id\": \"43ac7c\",\n        \"wall_time_seconds\": 0.000004875,\n        \"exit_code\": 0,\n        \"original_token_count\": 34,\n        \"output\": \"[0001]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal)\\n\"\n      }\n    },\n    \"CC408_candidate_signature_native\": {\n      \"initial\": {\n        \"chunk_id\": \"027f94\",\n        \"wall_time_seconds\": 1.001729584,\n        \"session_id\": 21146,\n        \"original_token_count\": 0,\n        \"output\": \"\"\n      },\n      \"terminal\": {\n        \"chunk_id\": \"f68f16\",\n        \"wall_time_seconds\": 0.000006375,\n        \"exit_code\": 0,\n        \"original_token_count\": 1087,\n        \"output\": \"{\\n  \\\"candidate\\\": \\\"4.0.8\\\",\\n  \\\"publisher_dmg_sha256\\\": \\\"9ed55d34341318b3cb51a30026e90b45d5eb5e27943439ccbc65c091b761cd7e\\\",\\n  \\\"public_entries\\\": 9,\\n  \\\"commands\\\": [\\n    {\\n      \\\"argv\\\": [\\n        \\\"hdiutil\\\",\\n        \\\"attach\\\",\\n        \\\"-readonly\\\",\\n        \\\"-nobrowse\\\",\\n        \\\"-mountpoint\\\",\\n        \\\"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image\\\",\\n        \\\"-plist\\\",\\n        \\\"/Users/yheng/Library/Caches/Homebrew/downloads/adee58ed3e4dfca9d636198a8ff45f5cad1b80674318ea6bce9263b35effd41e--CC-Switch-v4.0.8-macOS.dmg\\\"\\n      ],\\n      \\\"exit_code\\\": 0,\\n      \\\"stderr\\\": \\\"hdiutil: WARNING: 'hdiutil attach -readonly -nobrowse -mountpoint ...' is deprecated. Please use 'diskutil image attach --readOnly --mountOptions nobrowse --mountPoint ...' instead.\\\\n\\\"\\n    },\\n    {\\n      \\\"argv\\\": [\\n        \\\"/usr/bin/codesign\\\",\\n        \\\"--verify\\\",\\n        \\\"--deep\\\",\\n        \\\"--strict\\\",\\n        \\\"--verbose=2\\\",\\n        \\\"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image/CC Switch.app\\\"\\n      ],\\n      \\\"exit_code\\\": 0,\\n      \\\"stdout\\\": \\\"\\\",\\n      \\\"stderr\\\": \\\"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image/CC Switch.app: valid on disk\\\\n/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image/CC Switch.app: satisfies its Designated Requirement\\\\n\\\"\\n    },\\n    {\\n      \\\"argv\\\": [\\n        \\\"/usr/sbin/spctl\\\",\\n        \\\"--assess\\\",\\n        \\\"--type\\\",\\n        \\\"execute\\\",\\n        \\\"--verbose=4\\\",\\n        \\\"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image/CC Switch.app\\\"\\n      ],\\n      \\\"exit_code\\\": 0,\\n      \\\"stdout\\\": \\\"\\\",\\n      \\\"stderr\\\": \\\"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image/CC Switch.app: accepted\\\\nsource=Notarized Developer ID\\\\n\\\"\\n    },\\n    {\\n      \\\"argv\\\": [\\n        \\\"/usr/bin/codesign\\\",\\n        \\\"-dv\\\",\\n        \\\"--verbose=4\\\",\\n        \\\"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image/CC Switch.app\\\"\\n      ],\\n      \\\"exit_code\\\": 0,\\n      \\\"stdout\\\": \\\"\\\",\\n      \\\"stderr\\\": \\\"Executable=/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/candidate-image/CC Switch.app/Contents/MacOS/cc-switch\\\\nIdentifier=com.ccswitch.desktop\\\\nFormat=app bundle with Mach-O universal (x86_64 arm64)\\\\nCodeDirectory v=20500 size=293952 flags=0x10000(runtime) hashes=9179+3 location=embedded\\\\nVersionPlatform=1\\\\nVersionMin=786432\\\\nVersionSDK=918784\\\\nHash type=sha256 size=32\\\\nCandidateCDHash sha256=c9dac826adfecc24e5bd11c29a9276cab7c89e73\\\\nCandidateCDHashFull sha256=c9dac826adfecc24e5bd11c29a9276cab7c89e7319576002cf875bc09bd85fcd\\\\nHash choices=sha256\\\\nCMSDigest=c9dac826adfecc24e5bd11c29a9276cab7c89e7319576002cf875bc09bd85fcd\\\\nCMSDigestType=2\\\\nExecutable Segment base=0\\\\nExecutable Segment limit=34570240\\\\nExecutable Segment flags=0x1\\\\nPage size=4096\\\\nCDHash=c9dac826adfecc24e5bd11c29a9276cab7c89e73\\\\nSignature size=9043\\\\nAuthority=Developer ID Application: Jason Young (R8UR22V2F9)\\\\nAuthority=Developer ID Certification Authority\\\\nAuthority=Apple Root CA\\\\nTimestamp=Oct 10, 2026 at 23:47:03\\\\nNotarization Ticket=stapled\\\\nInfo.plist entries=15\\\\nTeamIdentifier=R8UR22V2F9\\\\nRuntime Version=14.5.0\\\\nSealed Resources version=2 rules=13 files=1\\\\nInternal requirements count=1 size=180\\\\nTotal signatures=1\\\\nChosen signature=1\\\\n\\\"\\n    },\\n    {\\n      \\\"argv\\\": [\\n        \\\"hdiutil\\\",\\n        \\\"detach\\\",\\n        \\\"/dev/disk4\\\"\\n      ],\\n      \\\"exit_code\\\": 0,\\n      \\\"stdout\\\": \\\"\\\\\\\"disk4\\\\\\\" ejected.\\\\n\\\",\\n      \\\"stderr\\\": \\\"hdiutil: WARNING: 'hdiutil detach ...' is deprecated. Please use 'diskutil eject ...' instead.\\\\n\\\"\\n    }\\n  ],\\n  \\\"private_contents_read\\\": false,\\n  \\\"installed_app_changed\\\": false,\\n  \\\"no_launch\\\": true,\\n  \\\"image_detached\\\": true,\\n  \\\"owned_mountpoint_absent\\\": true,\\n  \\\"whole_goal_complete\\\": false\\n}\\n\"\n      }\n    },\n    \"CC408_native_upgrade\": {\n      \"initial\": {\n        \"chunk_id\": \"08a1aa\",\n        \"wall_time_seconds\": 1.001003709,\n        \"session_id\": 96047,\n        \"original_token_count\": 164,\n        \"output\": \"{\\n  \\\"decision\\\": \\\"ADD WITH CONDITIONS: official same-owner signed App patch upgrade\\\",\\n  \\\"candidate\\\": \\\"4.0.8\\\",\\n  \\\"no_app_or_private_state_process\\\": true,\\n  \\\"passed_signed_candidate\\\": true,\\n  \\\"preserved_recovery\\\": {\\n    \\\"exact_previous_dmg\\\": \\\"/Users/yheng/Library/Caches/Homebrew/downloads/5d38f863855033c09d3d41c75b170facc1b126454d9e578124234ba4313b992a--CC-Switch-v4.0.7-macOS.dmg\\\",\\n    \\\"consumer\\\": \\\"Unstarted current App first-use/actual native rollback\\\",\\n    \\\"release_condition\\\": \\\"Actual authorised current consumer and recovery acceptance; do not infer from install-only\\\",\\n    \\\"review_date_utc\\\": \\\"2026-10-11\\\"\\n  }\\n}\\n==> Fetching downloads for: cc-switch\\n\"\n      },\n      \"terminal\": {\n        \"chunk_id\": \"e4b499\",\n        \"wall_time_seconds\": 0.000006166,\n        \"exit_code\": 0,\n        \"original_token_count\": 93,\n        \"output\": \"✔︎ Cask cc-switch (4.0.8)\\n==> Upgrading cc-switch\\n  4.0.7 -> 4.0.8\\n==> Backing up App 'CC Switch.app' to '/opt/homebrew/Caskroom/cc-switch/4.0.7/CC Switch.app'\\n==> Removing App '/Applications/CC Switch.app'\\n==> Moving App 'CC Switch.app' to '/Applications/CC Switch.app'\\n==> Purging files for version 4.0.7 of Cask cc-switch\\n🍺  cc-switch was successfully upgraded!\\n\"\n      }\n    }\n  },\n  \"original_owner\": \"homebrew/cask/cc-switch\",\n  \"install_only_boundary\": true,\n  \"no_launch_database_credentials_model_history_or_route_mutation\": true,\n  \"caller_failures_preserved\": [\n    {\n      \"boundary\": \"previous public App manifest normalization\",\n      \"errors\": [\n        \"a.map is not a function\",\n        \"KeyError path\"\n      ],\n      \"cause\": \"Caller assumed array/path instead of original native files/relative_path/dir schema\",\n      \"resolution\": \"Read original complete schema; normalization now proves exact prior9 entries without modifying original evidence\"\n    }\n  ],\n  \"deprecated_native_OS_glue\": \"hdiutil attach/detach emitted deprecation warning; both exact native operations succeeded and own mount/device retired. This is existing OS glue, not a new controller\",\n  \"whole_goal_complete\": false\n}\n"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/exact-cleanup-preview.json",
+      "bytes": 1448,
+      "sha256": "6568145150e0e4219f22f0a7cbfc7c2e47979a006822526e36815d8a6a3ca401",
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "complete_public_original_text": "{\n  \"temporary_source_locks\": [\n    {\n      \"path\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/official-source-locks/Cargo.lock\",\n      \"bytes\": 195955,\n      \"sha256\": \"e1be063baf8f135b2b9082530ee4acdd279b29be8741104ba82fa99fd93636cd\"\n    },\n    {\n      \"path\": \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/official-source-locks/pnpm-lock.yaml\",\n      \"bytes\": 205467,\n      \"sha256\": \"86061719ddd774ebfa50bdec570bea33b703574fcf88703ef2fa8483508124ca\"\n    }\n  ],\n  \"native_candidate_cache\": {\n    \"path\": \"/Users/yheng/Library/Caches/Homebrew/downloads/adee58ed3e4dfca9d636198a8ff45f5cad1b80674318ea6bce9263b35effd41e--CC-Switch-v4.0.8-macOS.dmg\",\n    \"bytes\": 34269484,\n    \"sha256\": \"9ed55d34341318b3cb51a30026e90b45d5eb5e27943439ccbc65c091b761cd7e\"\n  },\n  \"native_candidate_alias\": \"/Users/yheng/Library/Caches/Homebrew/Cask/cc-switch--4.0.8.dmg\",\n  \"preserved_exact_recovery\": \"/Users/yheng/Library/Caches/Homebrew/downloads/5d38f863855033c09d3d41c75b170facc1b126454d9e578124234ba4313b992a--CC-Switch-v4.0.7-macOS.dmg\",\n  \"original407_public_payload_equal_prior_acceptance\": true,\n  \"no_broad_brew_cleanup\": true,\n  \"corrected_caller_only_schema\": \"Prior native manifest uses files/relative_path/dir; normalised read-only without modifying originals\"\n}\n"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/exact-cleanup-accepted.json",
+      "bytes": 1092,
+      "sha256": "65c3190d41cf18b98a95510be2235f6e5174bb7a6b0afad302dce4855038bbdf",
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "complete_public_original_text": "{\n  \"removed_temporary_source_bytes\": 401422,\n  \"removed_native_candidate_cache_bytes\": 34269484,\n  \"removed_exact_paths\": [\n    \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/official-source-locks/Cargo.lock\",\n    \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/official-source-locks/pnpm-lock.yaml\",\n    \"/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/CCSwitch-official-stable-408-20261010T2230Z/official-source-locks\",\n    \"/Users/yheng/Library/Caches/Homebrew/Cask/cc-switch--4.0.8.dmg\",\n    \"/Users/yheng/Library/Caches/Homebrew/downloads/adee58ed3e4dfca9d636198a8ff45f5cad1b80674318ea6bce9263b35effd41e--CC-Switch-v4.0.8-macOS.dmg\"\n  ],\n  \"all_exact_targets_absent\": true,\n  \"prior407_recovery_retained_verified\": true,\n  \"old407_active_cask_absent\": true,\n  \"protected_foreign_private_state_and_evidence_preserved\": true,\n  \"whole_goal_complete\": false\n}\n"
+    }
+  ],
+  "original_current_official_release": {
+    "publisher": "farion1231/cc-switch",
+    "tag": "v4.0.8",
+    "published_at": "2026-10-10T15:51:15Z",
+    "draft": false,
+    "prerelease": false,
+    "source_HEAD": "df40d53c36b604e044b4d5b9091aeb961aa56990",
+    "native_owner": "homebrew/cask/cc-switch",
+    "native_installed_version": "4.0.8",
+    "official_dmg_sha256": "9ed55d34341318b3cb51a30026e90b45d5eb5e27943439ccbc65c091b761cd7e"
+  },
+  "current_installed_App": {
+    "root": "/Applications/CC Switch.app",
+    "complete_entries": [
+      {
+        "path": "Contents",
+        "mode": 493,
+        "type": "directory"
+      },
+      {
+        "path": "Contents/CodeResources",
+        "mode": 420,
+        "type": "file",
+        "bytes": 1674,
+        "sha256": "935a7c9763627d620fa1e6794a55ad11b15d63d9b0dfc5a0dfaa6a8768a8ff54"
+      },
+      {
+        "path": "Contents/Info.plist",
+        "mode": 420,
+        "type": "file",
+        "bytes": 1191,
+        "sha256": "957bbdc0d9e76e9039f86ffd7f702bfef0a028a870954bbd1353099b436576c3"
+      },
+      {
+        "path": "Contents/MacOS",
+        "mode": 493,
+        "type": "directory"
+      },
+      {
+        "path": "Contents/MacOS/cc-switch",
+        "mode": 493,
+        "type": "file",
+        "bytes": 76539680,
+        "sha256": "c29792c54168eb12dda2d71d980c81767a142120543466174cbc993f31f2bd78"
+      },
+      {
+        "path": "Contents/Resources",
+        "mode": 493,
+        "type": "directory"
+      },
+      {
+        "path": "Contents/Resources/icon.icns",
+        "mode": 420,
+        "type": "file",
+        "bytes": 1044878,
+        "sha256": "ee043ad844f039d4c65cdf16445d4ed65bc85b36597687d57405420cb2fbece8"
+      },
+      {
+        "path": "Contents/_CodeSignature",
+        "mode": 493,
+        "type": "directory"
+      },
+      {
+        "path": "Contents/_CodeSignature/CodeResources",
+        "mode": 420,
+        "type": "file",
+        "bytes": 2440,
+        "sha256": "b7d3c8f74e9e6ae44da8af7169cac8a7317d9efa37fff6b97c6de1f613b4ae0f"
+      }
+    ],
+    "all_current_paths_modes_types_and_complete_files_equal_qualified_candidate": true,
+    "independent_native_checks": [
+      {
+        "argv": [
+          "/usr/bin/codesign",
+          "--verify",
+          "--deep",
+          "--strict",
+          "--verbose=2",
+          "/Applications/CC Switch.app"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "/Applications/CC Switch.app: valid on disk\n/Applications/CC Switch.app: satisfies its Designated Requirement\n"
+      },
+      {
+        "argv": [
+          "/usr/sbin/spctl",
+          "--assess",
+          "--type",
+          "execute",
+          "--verbose=4",
+          "/Applications/CC Switch.app"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "/Applications/CC Switch.app: accepted\nsource=Notarized Developer ID\n"
+      },
+      {
+        "argv": [
+          "/usr/libexec/PlistBuddy",
+          "-c",
+          "Print :CFBundleShortVersionString",
+          "/Applications/CC Switch.app/Contents/Info.plist"
+        ],
+        "exit_code": 0,
+        "stdout": "4.0.8\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "/usr/sbin/lsof",
+          "-t",
+          "--",
+          "/Applications/CC Switch.app/Contents/MacOS/cc-switch"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": ""
+      }
+    ],
+    "no_launch": true,
+    "no_private_store_read": true
+  },
+  "exact_current_cleanup": {
+    "all_declared_targets_absent": true,
+    "candidate_mountpoint_absent": true,
+    "evidence_parent_preserved": true
+  },
+  "original_recovery": {
+    "current_public_DMG": {
+      "path": "/Users/yheng/Library/Caches/Homebrew/downloads/5d38f863855033c09d3d41c75b170facc1b126454d9e578124234ba4313b992a--CC-Switch-v4.0.7-macOS.dmg",
+      "bytes": 34245211,
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "sha256": "44c8117c260c876df259b0afd2a76ef5b113d1007bb9d518e77f449c9ceb172b",
+      "content": "exact original public vendor DMG, not a private recovery store"
+    },
+    "original_consumer_and_exit_contract": {
+      "exact_previous_dmg": "/Users/yheng/Library/Caches/Homebrew/downloads/5d38f863855033c09d3d41c75b170facc1b126454d9e578124234ba4313b992a--CC-Switch-v4.0.7-macOS.dmg",
+      "consumer": "Unstarted current App first-use/actual native rollback",
+      "release_condition": "Actual authorised current consumer and recovery acceptance; do not infer from install-only",
+      "review_date_utc": "2026-10-11"
+    },
+    "not_released_by_install_only": true
+  },
+  "owner_attributed_scope": {
+    "private_metadata_entries_preserved": 308,
+    "private_metadata_file_not_read_or_hashed_by_this_thread": true,
+    "locked_dependencies": 1316,
+    "old_and_candidate_advisory_matches": 73,
+    "no_new_advisory_tuples": true,
+    "actual_macOS_binary_exploit_reachability_unproved": true,
+    "old407_active_cask_absence_verified": true,
+    "installation_upgrade_is_original_native_not_local_patch": true
+  },
+  "caller_generated_protocol_cleanup": {
+    "exact_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/codex-native-MCP-refresh-protocol-20261011",
+    "generated_by": "Original standalone Codex 0.162.1 app-server generate-ts --experimental",
+    "manifest_sha256": "f77cdbeff3059f18a14014b53ca885a1c200ffa0540e114135ed7da7f414fad0",
+    "original_finding_file": {
+      "path": "ClientRequest.ts",
+      "bytes": 27854,
+      "sha256": "29df6f372314d84d00436b23a3f6f0bfbcb81e646379464344f140ba18dd7019"
+    },
+    "exact_public_protocol_finding": "{ \"method\": \"config/mcpServer/reload\", id: RequestId, params: undefined, }",
+    "qualification": "No named-server selector in this request. Standalone CLI protocol does not establish protected shipped App 0.162.0-alpha.17.2 contract.",
+    "removed_regular_files": 888,
+    "removed_child_directories": 2,
+    "removed_regular_bytes": 526931,
+    "no_links_or_other_entry_types": true,
+    "native_lsof_exit": 1,
+    "native_lsof_stdout_and_stderr_empty": true,
+    "complete_manifest_revalidated_before_nofollow_cleanup": true,
+    "exact_target_absent": true,
+    "existing_parent": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+      "device": 16777232,
+      "inode": 3212766736,
+      "mode": 493,
+      "uid": 501,
+      "gid": 20,
+      "preserved": true,
+      "empty": true
+    },
+    "no_App_server_reload_or_session_action": true
+  },
+  "original_caller_failures_retained": [
+    "Original CC manifest normalization assumed array/path instead of original files/relative_path/dir; originals preserved and corrected native schema used.",
+    "Native hdiutil deprecation warnings remain in complete original public evidence; exact attach/detach succeeded and mount retired."
+  ],
+  "independent_caller_corrections": [
+    "Native lsof exit 1 with empty streams means no open matching holder, not failed installation.",
+    "Context-mode refused /opt/homebrew package path outside workspace; no permission change, source copy or restart; permitted bounded native metadata read used.",
+    "Previous retrospective diagnostic contained a stray PY sentinel after successful safe-public observations; error preserved in conversation, corrected scoped native read produced the required result without side effects."
+  ],
+  "dry_run_completed": true,
+  "preservation_scope": {
+    "source_Skill_files": 991,
+    "shared_reference_files": 8,
+    "physical_library_tracked_identities": 2027,
+    "Skill_rows": 154,
+    "Agent_records": 56,
+    "explicit_selected_links": 723,
+    "source_skills_manifest_sha256": "8228eb8d3fcb0efcaf36555ce45ba96ca5220b654928f425fc7630876d27dbc4",
+    "source_references_manifest_sha256": "234ce68663165a151baed3dd37e0bc57d43215e778acaa0e4d5b6160c391c9ce",
+    "physical_library_manifest_sha256": "6df6efccd3314d70b9d5c5194a60f979c02324a538873d721a8682475313155a",
+    "current_physical_library_HEAD": "9c0c4572998cdd9e019209311ed503f660c494b0",
+    "all_current_selected_links_resolve_exactly": true,
+    "no_private_credentials_or_user_session_reads": true
+  },
+  "progress_preimage": {
+    "bytes": 120401,
+    "sha256": "02ee021997388332a74148616b7681e6568c58e46802203fdd6a66c83e39910a",
+    "only_new_paragraph": "The [original CC Switch 4.0.8 changed-owner installed acceptance](skill-stack-doctor/native-three-current-maintenance-20261010/current-CCSwitch408-native-independent-review-20261011.json) supersedes only the dated 4.0.7 installed-payload state: all nine current App entries match the complete qualified original candidate; strict signature, notarized Gatekeeper and exact native version pass without launch. The owner's complete terminal upgrade and 73 unchanged source-lock advisory identities are preserved; current exploit reachability and private-state equality are not inferred. Exact source-lock/cache/mount targets are absent; the original 34,245,211-byte 4.0.7 DMG remains bound to first-use/native rollback, reviewed on 11 October UTC. This batch also retires the exact caller-generated 888-file/526,931-byte MCP protocol tree after full manifest and holder checks, preserving its original parent. Its no-selector reload finding applies to standalone CLI 0.162.1, not the protected shipped App. No App/server reload, model/credential/session change or all-host currency is claimed."
+  },
+  "rollback_contract": {
+    "before_commit": "Verify exact two-path owned diff; remove unchanged new receipt and restore exact progress preimage.",
+    "after_publication": "Use ordinary signed forward correction/revert; do not rewrite remote history.",
+    "installation_or_Agent_rollback": "Not changed by this acceptance record; retain original owner's first-use rollback DMG."
+  },
+  "unproved": [
+    "CC first actual launch/use and native retained-state rollback; original recovery remains consumer-bound.",
+    "Existing Root Codex Semantica exact new-source refresh on its registered connection; no global reload executed.",
+    "Hermes same-running-connection command/content update, withdrawal/refusal/restoration and actual MCP identity/argument consent.",
+    "Whole-host/nonBrew/guest/project currency or all-Agent compatibility; Python 3.12/project pins and protected sessions remain unchanged.",
+    "RepoWise complete-evidence input/embedding/aggregate coverage, ETHOS installed governed journey and MEMORY remaining native source/consumer delivery."
+  ],
+  "next_action": "Freeze this original installed payload/cleanup acceptance after signed source publication and exact changed remote readback. Advance only materially changed outstanding consumer evidence through existing owners; do not replay this upgrade or recreate the retired protocol tree.",
+  "review_date_utc": "2026-10-11",
+  "source_prepublication_acceptance": {
+    "native_original_commands": [
+      "deno task fmt",
+      "deno task check",
+      "deno task test"
+    ],
+    "formatter": "Original Prettier 3.9.9 with native no-config/no-editorconfig/empty-ignore-path/prose-wrap-preserve tasks",
+    "first_fix_and_check_exit": 0,
+    "test_process_handle": 54128,
+    "test_process_collected_exit": 0,
+    "tests_passed": 19,
+    "tests_failed": 0,
+    "second_fix_unchanged": true,
+    "second_check_exit": 0,
+    "whole_progress_preimage_after_removing_exact_new_paragraph_equal": true,
+    "all_ten_complete_original_public_texts_and_their_hashes_equal": true,
+    "original_default_Gitleaks_stdin_exit": 0,
+    "Gitleaks_redaction": 100,
+    "Gitleaks_exact_complete_public_input_bytes_before_this_addition": 176163,
+    "no_private_store_inputs": true,
+    "all_complete_source_and_library_manifests_equal_current_prior_accepted_values": true,
+    "current_native_record_and_link_snapshot": {
+      "current_sorted_native_skills_sha256": "7232e74fab6b544003a4feb9d0cae8ca68f1322eadd0a20592f4e3b5631de0c2",
+      "current_sorted_native_agents_sha256": "5a1d42791ae3638366db42f8c937b8b2b28d379db8b9807bb265cc410566c3d9",
+      "current_sorted_literal_links_sha256": "f6dd691550674a3986a155d265367857d3aebd13f0eb5a6f65bd964d44b1ff92",
+      "counts": [
+        154,
+        56,
+        723
+      ],
+      "physical_HEAD": "9c0c4572998cdd9e019209311ed503f660c494b0",
+      "physical_status": ""
+    },
+    "older_consolidation_comparison": "Only the already-accepted OCR source_ref 1.12.12 -> 1.12.13 differs from the older preimage; every other Skill field, all Agent records and existing choices are preserved. A stale binding snapshot is not this batch's preimage.",
+    "publisher_Skills_and_captured_originals_not_formatter_inputs": true
+  },
+  "whole_goal_complete": false
+}
