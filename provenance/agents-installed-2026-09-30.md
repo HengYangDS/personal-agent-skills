@@ -33,12 +33,19 @@ The accepted Agent Reach single-file update leaves nine complete publisher files
   remains failed evidence. The materially changed [v4 full-body review](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-v4-independent-review.json)
   confirms all 18 complete source files, real CLI/Desktop-to-agent wiring,
   scoped finalization, corrected interpreter selection and semantic headings.
-  Generation exits 0 in 292.4 seconds with 289,239 reported tokens. How It Works
-  still fails: it omits the post-compression stop, calls a continuing route
-  replacement an early exit and describes the multi-surface product as CLI-only.
-  Both complete new bodies and exact counterexamples are preserved; no unchanged
-  retry is admitted. Original reports preserve all nonselected prose/history and
-  15,886 vectors at v340; neither new embeddings nor useful-task quality follows.
+  That generation exits 0 in 292.4 seconds with 289,239 reported tokens; its
+  three failed How It Works claims remain historical evidence. The materially
+  changed [complete v5 review](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-v5-independent-review.json)
+  now verifies all 12 complete files and 17 original AST spans. Its 15,210-byte
+  body correctly distinguishes the multi-surface product, route retirement with
+  continued initialization, and immediate post-compression stop versus ordinary
+  continuation. Native one-page generation exits 0 in 276.1 seconds with
+  220,895 reported tokens; only supported per-page direction and style version
+  change. Do not regenerate this corrected body. Complete failed v3/v4 bodies
+  remain preserved. Original reports preserve all nonselected prose and prior
+  history, with one native append each; vectors remain unchanged at v340.
+  Full v5 MCP reading, fresh embeddings, three stale dependents and useful-task
+  acceptance remain separate unfinished scope.
   The previously accepted [native service lifecycle](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-native-lifecycle-readback.json)
   remains a dated four-tool refusal/restoration receipt, not a warm-user claim.
   The current original container and exact complete overview response are now
@@ -221,7 +228,7 @@ complete new bodies (5,975 and 15,462 bytes) and independently matches all 18
 configured source files to current `5ccb59b09523` in the [complete v4 review](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-v4-independent-review.json).
 Actual CLI/Desktop-to-common-agent source wiring, scoped TurnFacade cleanup,
 the removed implicit `.venv` scan and semantic headings are real improvements.
-How It Works still fails source fidelity: post-compression `end_turn` stops
+The historical v4 How It Works fails source fidelity: post-compression `end_turn` stops
 before activity/continuation; route-mismatch retirement continues rather than
 ending the turn; and CLI-only product identity conflicts with its own
 Desktop/TUI path. Top-level CLI entry parsing and an executed setup/test journey
@@ -247,6 +254,10 @@ returns the overview summary, not both complete v4 pages or an executed
 lifecycle. This is current service/result qualification, not preboot protocol
 continuity, new embeddings or real consent. Root reads complete public reports
 only, not live SQL/vector/private recovery bodies.
+
+The materially changed [v5 full-body/source review](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-v5-independent-review.json) now closes those three diagnosed prose defects. Root reads all 15,210 bytes, matches 12 complete selected files and 17 exact AST spans to the same source HEAD/tree, and verifies the current supported English style against its complete preview and mode/owner. Multi-surface identity is explicit; route retirement continues initialization; `_ptc.end_turn` true stops immediately and only false updates session state, touches activity and continues. Scoped TurnFacade cleanup remains qualified. The one-page native generation exits 0 in 276.1 seconds, with 211,720 input and 9,175 output tokens, within the original 900-second caller envelope. Exact terminal-handle disappearance remains the original owner's observation; Root neither repeats generation nor signals foreign processes. This accepts the three corrected claims, not every assertion or an executed full-entry lifecycle.
+
+The complete original v5 preservation reports retain 46 protected non-FTS tables, every nonselected prose body and all 15,886 page identities. Versions 9,070 to 9,071 and cost rows 13 to 14 retain every previous row. Getting Started v4 is newly stale without prose changes; Overview v5 and Key Concepts v4 remain stale. `module_page:plugins/platforms` changes metadata only, with its exact native attribution unproved. All 15,886 Lance rows remain unchanged at v340, so v5 prose embedding freshness is not established. The selected four-tool MCP interface has not returned the complete v5 page; a saved full public body is not configured-consumer acceptance. Three stale pages, 97 unwritten pages, real consent and whole-corpus quality remain open. Root reads public preservation reports, not live SQL/vector or recovery bodies.
 
 Native overview/key-concept complete-source
 selection is qualified without increasing the 48,000-token evidence budget;
@@ -281,13 +292,15 @@ declared consumer. Keep state ownership scoped
 to `(connection, profile)`; do not regenerate valid pages for Root's retracted
 PM false positive or repeat accepted vector repair, recovery or lifecycle.
 Preserve failed v3/v4 bodies and valid overview/concepts. The changed v4 sources
-now qualify actual CLI/Desktop-to-agent wiring, scoped finalization and the
-interpreter correction, but prose still omits post-compression stop and
-misstates route replacement and product identity. The sole writer qualifies
-exact source conditions through original supported per-page notes/context
-before any different bounded generation. No unchanged How It Works or
-full-index replay is admitted. Static tour traces remain subsystem-only; real
-entry-source coverage is not an executed useful task or fresh embedding proof.
+qualify actual CLI/Desktop-to-agent wiring, scoped finalization and the
+interpreter correction; the complete v5 body now corrects post-compression stop,
+route replacement and product identity through the original supported per-page
+style. The sole writer checks the current official interface for complete-page
+reading and the actual configured consumer without adding a page-reader wrapper
+or patching vendor behavior. Do not repeat a refused unchanged `full_doc` lookup
+or regenerate the corrected How It Works body. No full-index replay is admitted.
+Static tour traces remain subsystem-only; real entry-source coverage is not an
+executed useful task or fresh embedding proof.
 Keep 97 unwritten pages, source quality,
 real consent and warm discovery as unresolved required scope. Full-index exit
 124 and the old SDK-session failure remain terminal evidence. Preserve original

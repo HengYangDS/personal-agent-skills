@@ -1,0 +1,103 @@
+hermes_cli/cli_chat_turn_mixin.py@5ccb59b09523b60a4357435e65934949ce1c9a53 lines 64-85
+64:         set_secret_capture_callback(self._secret_capture_callback)
+65:         # Reset per turn; only a real interrupt flips it, so early returns leave it False.
+66:         self._last_turn_interrupted = False
+67: 
+68:         if not self._ensure_runtime_credentials():
+69:             return None
+70: 
+71:         turn_route = self._resolve_turn_agent_config(message)
+72:         if turn_route["signature"] != self._active_agent_route_signature:
+73:             _retire_agent(self)
+74:         if self.agent is None:
+75:             _cprint(f"{_DIM}{t('cli.chat.initializing_agent')}{_RST}")
+76:         if not self._init_agent(model_override=turn_route["model"], runtime_override=turn_route["runtime"],
+77:                                 request_overrides=turn_route.get("request_overrides")):
+78:             return None
+79:         agent = self.agent
+80:         if agent is None:
+81:             return None
+82:         self._sync_fallback_chain_with_config(agent)  # chain added after this chat opened reaches this turn
+83:         message = self._chat_route_images(message, images)
+84: 
+85:         if isinstance(message, str) and not isinstance(message, TimelineNotification):
+
+agent/turn_tool_round.py@5ccb59b09523b60a4357435e65934949ce1c9a53 lines 210-236
+210:     messages = _ptc.messages
+211:     active_system_prompt = _ptc.active_system_prompt
+212:     conversation_history = _ptc.conversation_history
+213:     compression_attempts = _ptc.compression_attempts
+214:     final_response = _ptc.final_response
+215:     _turn_exit_reason = _ptc.turn_exit_reason
+216:     current_turn_user_idx = _ptc.current_turn_user_idx
+217:     if _ptc.end_turn:
+218:         return _verdict("break")
+219: 
+220:     # Save session log incrementally (so progress is visible even if interrupted)
+221:     agent._session_messages = messages
+222:     # Touch activity so slow post-tool work plus a slow follow-up API call can't exceed
+223:     # the gateway inactivity timeout (HERMES_AGENT_TIMEOUT).
+224:     # Touch activity before continuing so the gateway's inactivity monitor never sees a stale timestamp
+225:     # between tool completion and the start of the next API call. Without this, a tool-call result (which
+226:     # takes ~0s to process) followed by slow post-tool processing (compression, persist) and a slow
+227:     # follow-up API call can exceed the gateway inactivity timeout (HERMES_AGENT_TIMEOUT, default 1800s) and
+228:     # the gateway kills the session before the next activity touch fires (#69559, #69131).
+229:     agent._touch_activity(f"tool results posted, continuing iteration #{api_call_count}")
+230:     return _verdict("continue")
+231: 
+232: 
+233: def stage_tool_call_message(
+234:     agent: Any, *, assistant_message: Any, finish_reason: Any, messages: Any
+235: ) -> Tuple[Dict[str, Any], bool]:
+236:     """Build the assistant tool-call row and update the per-turn fallback/mute state.
+
+tui_gateway/prompt_turn.py@5ccb59b09523b60a4357435e65934949ce1c9a53 lines 781-816
+781:         "stream_callback": _stream,
+782:         "persist_user_message": (
+783:             _build_persist_user_message(prompt, images, run_message) if images else prompt)}
+784:     try:
+785:         run_params = inspect.signature(agent.run_conversation).parameters
+786:     except (TypeError, ValueError):
+787:         run_params = {}
+788:     if "task_id" in run_params:
+789:         run_kwargs["task_id"] = session["session_key"]
+790:     if display_kind and "persist_user_display_kind" in run_params:
+791:         run_kwargs["persist_user_display_kind"] = display_kind
+792:     if display_metadata and "persist_user_display_metadata" in run_params:
+793:         run_kwargs["persist_user_display_metadata"] = display_metadata
+794:     if turn_author and "turn_author" in run_params:
+795:         run_kwargs["turn_author"] = turn_author
+796:     if "prelude" in run_params:
+797:         from agent.initiate_setup_prompt import initiate_setup_prelude
+798:         prelude = initiate_setup_prelude(
+799:             text, _resolve_agent_platform(_session_source(session)), agent.valid_tool_names, st.history)
+800:         if prelude is not None:
+801:             run_kwargs["prelude"] = prelude
+802:     _adopt_submit_user_row(session, agent, run_kwargs["persist_user_message"], text)
+803:     # Live-rename hook: auto-titling fires inside the turn prologue.
+804:     _title_key = session.get("session_key") or sid
+805:     agent._on_session_title = lambda t, _src, _k=_title_key: _emit(
+806:         "session.title", sid, {"session_id": _k, "title": t})
+807:     _usage_stop, _usage_thread = _start_usage_ticker(sid, agent)
+808:     try:
+809:         from agent.notification_presentation import notification_turn, event_presentation_muted
+810:         with notification_turn(agent, muted=event_presentation_muted("message.delta", sid), session_id=sid):
+811:             st.result = agent.run_conversation(run_message, **st.run_kwargs)
+812:     finally:
+813:         # Stop AND join before anything emits: a tick surviving past message.complete would
+814:         # roll the client's usage back to a stale snapshot (unbounded join: same worst case).
+815:         _usage_stop.set()
+816:         _usage_thread.join()
+
+tui_gateway/prompt_turn.py@5ccb59b09523b60a4357435e65934949ce1c9a53 lines 1187-1197
+1187:                 display_metadata, turn_author, text)
+1188:             status_note = _absorb_turn_result(
+1189:                 sid, session, st, text, display_kind, display_metadata)
+1190:             payload, raw, status = _complete_turn_payload(session, st, status_note, cols)
+1191:             if status == "complete":
+1192:                 # Before message.complete: the desktop re-reads the sign-in offer on that event.
+1193:                 from tui_gateway.free_tier_task_done import note_task_done
+1194:                 note_task_done(session, st.result, st.agent, display_kind)
+1195:             _emit("message.complete", sid, payload)
+1196:             goal_followup = _goal_followup_after_turn(sid, session, st.result, status, raw)
+1197:             if status == "complete":

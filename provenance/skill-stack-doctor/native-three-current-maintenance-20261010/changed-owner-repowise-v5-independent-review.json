@@ -1,0 +1,341 @@
+{
+  "record_type": "Independent complete v5 body/source/AST/style review of three previously diagnosed defects; no Root generation or private-store read",
+  "observed_at_utc": "2026-10-10T02:47:44.133779+00:00",
+  "preimage_HEAD": "6ea89d137450acdc3251bc4600baa9353c778327",
+  "source_HEAD": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+  "source_tree": "a7e740a2ede0998a19d9867ef6af57bb3d034fad",
+  "complete_body": {
+    "path": "/Users/yheng/projects/personal-agent-skills/provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-how-it-works-v5.md",
+    "bytes": 15210,
+    "sha256": "27933cc8e866b5956d0c00148fffcde59fa9ce7cd78ef5fc74eb748f81d5f361",
+    "fully_read_in_current_Root_context": true
+  },
+  "native_generation": {
+    "native_exit": 0,
+    "reported_seconds": 276.1,
+    "reported_input_tokens": 211720,
+    "reported_output_tokens": 9175,
+    "reported_total_tokens": 220895,
+    "caller_deadline_seconds": 900,
+    "TERM_grace_seconds": 15,
+    "exact_handle_34643_terminal": "Original owner reports vanished terminal handle and complete saved native exit/log; Root does not signal or poll foreign process.",
+    "no_Root_regeneration_or_model_call": true
+  },
+  "source_selection": {
+    "files": 12,
+    "symbols": 17,
+    "complete_parity_checks": [
+      {
+        "path": "agent/memory_provider.py",
+        "file_bytes": 10503,
+        "file_sha256": "a4e44a293013fff831ac136ab77c556541cd18817f53bd662e97090cd80bd5a6",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": null
+      },
+      {
+        "path": "agent/turn_facade.py",
+        "file_bytes": 11888,
+        "file_sha256": "77b3d199c7f44dd595482e620f88afa67c2c024a46aec8e109fa53f14727d984",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": null
+      },
+      {
+        "path": "agent/turn_api_call.py",
+        "file_bytes": 13609,
+        "file_sha256": "a2bb50d40b8c541ef38c24fc57e0800ed179852e69fef095a835d442ecc585da",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": null
+      },
+      {
+        "path": "agent/turn_tool_round.py",
+        "file_bytes": 15356,
+        "file_sha256": "8afef412460a4a6a0d3df0ec219919a736ba376f4add81864fd49c0e758c531f",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": null
+      },
+      {
+        "path": "agent/turn_iteration_prep.py",
+        "file_bytes": 28321,
+        "file_sha256": "fc7251bde6eaad9f40166a4fc8f559b4929e24b902c796d4fb1db1b334014fac",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": null
+      },
+      {
+        "path": "agent/session_persistence.py",
+        "file_bytes": 31171,
+        "file_sha256": "9c6f6bb2e0e785ee53499cbb0997a0e628f91991abd4c2cfb0d51a3afe5d2f4e",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": null
+      },
+      {
+        "path": "hermes_cli/cli_chat_turn_mixin.py",
+        "file_bytes": 42378,
+        "file_sha256": "2d3fefb054ec75086ca0866763560910299530584e206565125e2e0f8188cd1e",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": null
+      },
+      {
+        "path": "agent/turn_finalizer.py",
+        "file_bytes": 43802,
+        "file_sha256": "752def317a1910cb8f58a9a258c8425a9ffe29b49cfe3c31df1421ee4eac8330",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": null
+      },
+      {
+        "path": "tui_gateway/prompt_turn.py",
+        "file_bytes": 70439,
+        "file_sha256": "11cdd2bd0eaae1e044582c25ef56ee74982c851c5a8cadde0d5cb3961ffa5865",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": null
+      },
+      {
+        "path": "tui_gateway/methods_prompt.py",
+        "file_bytes": 74129,
+        "file_sha256": "97fdb44c92d793ea419119bb93ea9818d8b91813a3f2e5965966d98fb024faf9",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": null
+      },
+      {
+        "path": "run_agent.py",
+        "file_bytes": 87031,
+        "file_sha256": "73efa221f42be96a41a6b8a1ee144caf47041e06f5c7d32b3bbd898d8dc250b2",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": null
+      },
+      {
+        "path": "agent/conversation_loop.py",
+        "file_bytes": 94514,
+        "file_sha256": "68bc9e852c962511991ffa74ed65d28732e530434e4fb442f8470265bafa441c",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": null
+      },
+      {
+        "path": "tools/computer_use/cua_backend_daemon.py",
+        "file_bytes": 12644,
+        "file_sha256": "d92707b763a800f2b819bf958e1851effc0a001f56eaa34c30e68d3127d6d07f",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "tools/computer_use/cua_backend_daemon.py::_EmbeddedCuaDaemon::start",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "tools/computer_use/cua_backend.py",
+        "file_bytes": 28209,
+        "file_sha256": "38f5dd7cc41a48819157231bb40d89198c446af28df3f7e2ab273401e774f13b",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "tools/computer_use/cua_backend.py::CuaDriverBackend::start",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "tools/computer_use/cua_backend.py",
+        "file_bytes": 28209,
+        "file_sha256": "38f5dd7cc41a48819157231bb40d89198c446af28df3f7e2ab273401e774f13b",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "tools/computer_use/cua_backend.py::sandbox_mcp_invocation",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "tools/bot_desktop/runtime.py",
+        "file_bytes": 40269,
+        "file_sha256": "9a0848db28842f77ec4e50abdbabccec6bb300039778939528b4ca4830ee1ba5",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "tools/bot_desktop/runtime.py::published_env",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "tools/bot_desktop/runtime.py",
+        "file_bytes": 40269,
+        "file_sha256": "9a0848db28842f77ec4e50abdbabccec6bb300039778939528b4ca4830ee1ba5",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "tools/bot_desktop/runtime.py::_launcher_pid",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "tools/bot_desktop/runtime.py",
+        "file_bytes": 40269,
+        "file_sha256": "9a0848db28842f77ec4e50abdbabccec6bb300039778939528b4ca4830ee1ba5",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "tools/bot_desktop/runtime.py::_pid_alive",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "tools/bot_desktop/runtime.py",
+        "file_bytes": 40269,
+        "file_sha256": "9a0848db28842f77ec4e50abdbabccec6bb300039778939528b4ca4830ee1ba5",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "tools/bot_desktop/runtime.py::status",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "tools/bot_desktop/runtime.py",
+        "file_bytes": 40269,
+        "file_sha256": "9a0848db28842f77ec4e50abdbabccec6bb300039778939528b4ca4830ee1ba5",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "tools/bot_desktop/runtime.py::_sandbox_status",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "plugins/observability/langfuse/__init__.py",
+        "file_bytes": 51532,
+        "file_sha256": "c1b5770efa94f1d6086d342ac4a81eccb425731591c725c4ee3612c802bb7c60",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "plugins/observability/langfuse/__init__.py::on_post_llm_call",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "plugins/observability/langfuse/__init__.py",
+        "file_bytes": 51532,
+        "file_sha256": "c1b5770efa94f1d6086d342ac4a81eccb425731591c725c4ee3612c802bb7c60",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "plugins/observability/langfuse/__init__.py::_finish_trace",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "plugins/observability/langfuse/__init__.py",
+        "file_bytes": 51532,
+        "file_sha256": "c1b5770efa94f1d6086d342ac4a81eccb425731591c725c4ee3612c802bb7c60",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "plugins/observability/langfuse/__init__.py::_get_langfuse",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "plugins/observability/langfuse/__init__.py",
+        "file_bytes": 51532,
+        "file_sha256": "c1b5770efa94f1d6086d342ac4a81eccb425731591c725c4ee3612c802bb7c60",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "plugins/observability/langfuse/__init__.py::_settle_client",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "plugins/observability/langfuse/__init__.py",
+        "file_bytes": 51532,
+        "file_sha256": "c1b5770efa94f1d6086d342ac4a81eccb425731591c725c4ee3612c802bb7c60",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "plugins/observability/langfuse/__init__.py::_build_client",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "plugins/observability/langfuse/__init__.py",
+        "file_bytes": 51532,
+        "file_sha256": "c1b5770efa94f1d6086d342ac4a81eccb425731591c725c4ee3612c802bb7c60",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "plugins/observability/langfuse/__init__.py::_secret",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "agent/secret_scope.py",
+        "file_bytes": 22138,
+        "file_sha256": "5f2584dc93be49ef7e4de23f9f92a4abd05aa42aab8fc2fac40f54f9f8b9c664",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "agent/secret_scope.py::get_secret",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "agent/secret_scope.py",
+        "file_bytes": 22138,
+        "file_sha256": "5f2584dc93be49ef7e4de23f9f92a4abd05aa42aab8fc2fac40f54f9f8b9c664",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "agent/secret_scope.py::serves_routed_profile",
+        "original_selected_complete_AST_span_equal": true
+      },
+      {
+        "path": "plugins/observability/langfuse/__init__.py",
+        "file_bytes": 51532,
+        "file_sha256": "c1b5770efa94f1d6086d342ac4a81eccb425731591c725c4ee3612c802bb7c60",
+        "complete_current_file_equals_HEAD_and_receipt": true,
+        "symbol": "plugins/observability/langfuse/__init__.py::on_api_request_error",
+        "original_selected_complete_AST_span_equal": true
+      }
+    ],
+    "all_original_AST_spans_equal": true,
+    "not_truncated": true,
+    "entry_main_cli_argv_sources_not_supplied": true
+  },
+  "supported_style": {
+    "fingerprint": "9932ff0fb2eb194b",
+    "version": 3,
+    "changed_fields": [
+      "user_directive",
+      "style_version"
+    ],
+    "complete_current_style_equals_preview": true,
+    "mode_uid_gid_preserved": true,
+    "vendor_modified_by_Root": false
+  },
+  "accepted_changed_defects": [
+    {
+      "claim": "Multi-surface product identity",
+      "v5": "Personal AI agent runtime with CLI/TUI/Desktop/ACP/messaging; CLI example explicitly scoped.",
+      "evidence": "Complete v5 paragraphs and TUI source call/delivery excerpts; full other entry argv journey not inferred."
+    },
+    {
+      "claim": "Route mismatch retirement does not return",
+      "v5": "Changed route signature retires the agent then continues initialization; credential/init failures return separately.",
+      "source": "hermes_cli/cli_chat_turn_mixin.py:67-83"
+    },
+    {
+      "claim": "Post-tool compression stop versus continuation",
+      "v5": "_ptc.end_turn true immediately breaks; only false updates session/touches activity/continues.",
+      "source": "agent/turn_tool_round.py:210-234"
+    }
+  ],
+  "scoped_facade_cleanup_qualification_preserved": true,
+  "semantic_verdict": "Three exact previously diagnosed defects corrected; this does not certify every assertion or a full executed CLI lifecycle.",
+  "preservation_original_owner_report": {
+    "protected_non_FTS_tables_equal": 46,
+    "page_id_set_rows": 15886,
+    "all_nonselected_prose_equal": true,
+    "history_versions": {
+      "before": 9070,
+      "after": 9071,
+      "all_original_rows_preserved": true
+    },
+    "cost_rows": {
+      "before": 13,
+      "after": 14,
+      "all_original_rows_preserved": true
+    },
+    "GettingStarted_v4": "prose unchanged; newly marked stale",
+    "module_page_plugins_platforms": "metadata_json-only change; exact native provenance unproved",
+    "Overview_v5_KeyConcepts_v4": "prose unchanged; remain stale",
+    "vectors": "All 15886 native rows unchanged at Lance version340; v5 prose embedding freshness unproved",
+    "Root_private_SQL_vector_recovery_rows_or_hashes_read": false
+  },
+  "unverified_required_scope": [
+    "Actual configured four-tool MCP complete v5 body",
+    "New prose embedding freshness",
+    "Three stale dependent pages",
+    "97 unwritten pages and whole-corpus semantic quality",
+    "Entry argv parsing and actually executed full useful-turn lifecycle",
+    "Warm consumer discovery, real identity/argument consent and current retained-session behavior"
+  ],
+  "next_native_action": "Sole original Hermes/RepoWise writer checks an official existing complete-page reader and actual selected consumer; do not regenerate corrected prose, add a reader wrapper or patch vendor to hide unsupported scope.",
+  "private_stores_models_config_sessions_mutated_by_Root": false,
+  "whole_goal_complete": false,
+  "native_gate_acceptance": {
+    "caller_deadline_seconds_per_command": 180,
+    "TERM_grace_seconds": 5,
+    "commands": [
+      "deno task fmt",
+      "deno task check",
+      "deno task test",
+      "deno task fmt",
+      "deno task check",
+      "git diff --check"
+    ],
+    "original_exec_session": 63568,
+    "terminal_exit": 0,
+    "tests_passed": 19,
+    "tests_failed": 0,
+    "unchanged_second_formatter_pass": true,
+    "publisher_captured_originals_and_complete_body_formatted": false,
+    "exact_test_scratch_absent": true,
+    "progress_bytes": 85930,
+    "progress_sha256": "a67a4b3beed2e8b4e2947a2aaf7d9509d197f7d06ff8d3e4ecfe6dfa50937482"
+  },
+  "publication_preflight": {
+    "prior_published_HEAD": "6ea89d137450acdc3251bc4600baa9353c778327",
+    "prior_complete_tree_mode_blob_remote_parity": true,
+    "new_v5_batch_publication": "Pending signed exact remote readback, not self-certified here",
+    "exact_owner_receipts_and_original_modes_preserved": true
+  }
+}
