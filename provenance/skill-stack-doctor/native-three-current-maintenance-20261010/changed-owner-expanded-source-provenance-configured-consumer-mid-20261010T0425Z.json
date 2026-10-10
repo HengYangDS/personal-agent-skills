@@ -1,0 +1,56 @@
+{
+  "subject": "configured Ollama native MID expanded-source provenance",
+  "model": "qwen3.8:27b-mlx",
+  "budget": "mid",
+  "context": 32768,
+  "completion_reservation": 2800,
+  "wall_timeout": 300,
+  "max_iterations": 4,
+  "no_production_writes": true,
+  "no_vendor_activation": true,
+  "native_api_pid": 58629,
+  "api_url": "http://127.0.0.1:65111",
+  "source_id": "089b7cfa-4d62-4c31-9d51-b3d8132d07bd",
+  "usage": {
+    "input_tokens": 9092,
+    "output_tokens": 532,
+    "total_tokens": 9624,
+    "cached_tokens": 0,
+    "thoughts_tokens": 0
+  },
+  "tools": [
+    {
+      "tool": "recall",
+      "iteration": 1,
+      "duration_ms": 20,
+      "returned_memory_ids": []
+    },
+    {
+      "tool": "expand",
+      "iteration": 2,
+      "duration_ms": 10,
+      "returned_memory_ids": [
+        "089b7cfa-4d62-4c31-9d51-b3d8132d07bd"
+      ]
+    }
+  ],
+  "based_on": [
+    {
+      "id": "089b7cfa-4d62-4c31-9d51-b3d8132d07bd",
+      "type": "experience",
+      "document_id": "quartz-original",
+      "tags": [
+        "quartz-source"
+      ]
+    }
+  ],
+  "expanded_id_used": true,
+  "native_success": true,
+  "response_private": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-configured-consumer-mid-private-20261010T0425Z.json",
+  "owned_bank_deleted": true,
+  "client_closed": true,
+  "api_stopped": true,
+  "stub_stopped": true,
+  "pg0_stopped": true,
+  "elapsed_seconds": 31.804
+}

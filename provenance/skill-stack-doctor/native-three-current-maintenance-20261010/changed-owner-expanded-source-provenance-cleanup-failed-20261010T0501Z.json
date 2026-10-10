@@ -1,0 +1,7 @@
+{
+  "subject": "native test Pg0 cleanup preflight",
+  "error": "Native Pg0 default identity differs from Hindsight-owned fixture identity; metadata counts not obtained",
+  "cause": "Pg0 was instantiated with its defaults rather than official Hindsight EmbeddedPostgres defaults",
+  "effect": "Only exact systest instance start/stop occurred; no drop or directory deletion",
+  "preservation": "Both original instance directories remain; corrected cleanup uses the original Hindsight fixture identity and no credential-store reads"
+}

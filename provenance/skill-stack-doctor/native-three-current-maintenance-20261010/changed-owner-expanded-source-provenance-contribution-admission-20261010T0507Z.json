@@ -1,0 +1,122 @@
+{
+  "subject": "six-path typed provenance contribution admission",
+  "observed_utc": "2026-10-10T05:07:32.890237+00:00",
+  "version": "0.10.3",
+  "stable": "eb6df499d35300e5b2f3f029b2e6adda04ed90f8",
+  "base": "6d8b096786df335fc2cc1e5d6662092f0e1b8694",
+  "files": [
+    {
+      "path": "hindsight-api-slim/hindsight_api/engine/memory_engine.py",
+      "sha256": "a0f627ccb246a037574c7fb94d1ca7387b3d66f86a553cf189ee0647372c6fc7",
+      "mode": "0o644"
+    },
+    {
+      "path": "hindsight-api-slim/hindsight_api/engine/reflect/agent.py",
+      "sha256": "0f99276ddfd9612c9bbfb72d881b7581a80e7d7faee62c7cd6f2117d294a6896",
+      "mode": "0o644"
+    },
+    {
+      "path": "hindsight-api-slim/hindsight_api/engine/reflect/models.py",
+      "sha256": "d7cd35226ea62c359e540eb05295645d16ebfdb026a8ca4f74b30c105a97adf3",
+      "mode": "0o644"
+    },
+    {
+      "path": "hindsight-api-slim/hindsight_api/engine/reflect/tools.py",
+      "sha256": "6321a680b53d98a812e9f846c6a2d579ab14c2dbf9413ec335285c57c883dfd9",
+      "mode": "0o644"
+    },
+    {
+      "path": "hindsight-api-slim/tests/test_reflect_expanded_provenance.py",
+      "sha256": "8342a0120486862819166a7295221f95c52433810c24c224aefc8710390905bf",
+      "mode": "0o644"
+    },
+    {
+      "path": "hindsight-system-tests/tests/test_47_expanded_source_provenance.py",
+      "sha256": "572539c435766d4001ce6d70cbf45f8d8c3331eb428c49506d4e091cb7504939",
+      "mode": "0o644"
+    }
+  ],
+  "native_hook": {
+    "exit": 1,
+    "phase": "offline full-extra sync",
+    "error": "Missing cached torch==2.13.0 CPython 3.12 macOS arm64 wheel",
+    "full_hook_passed": false,
+    "no_second_install": true
+  },
+  "native_package_gates": {
+    "ruff_check": "passed all api-slim and added system story",
+    "ruff_format": "986 files already formatted",
+    "ty": "passed package-cwd full hindsight_api",
+    "lockfile": "unchanged",
+    "Python": "3.12.15"
+  },
+  "qualified_story": {
+    "MID": "one actual selected route accepted",
+    "scoped_api": "8 passed before appended story",
+    "withdrawal": "1 passed deletion-before-reflect stale-selector refusal",
+    "stock_API": "exact restored official preimages fail provenance assertion"
+  },
+  "limits": [
+    "Full upstream suite not run",
+    "Oracle not run",
+    "Concurrent deletion after successful expansion not proved",
+    "Generic page factual quality not accepted",
+    "No production activation",
+    "Issue is not required PR submission"
+  ],
+  "upstream_issue": {
+    "url": "https://github.com/vectorize-io/hindsight/issues/5474",
+    "state": "open",
+    "author": "HengYangDS"
+  },
+  "independent_review": "Root coordination thread 019f746f-26be-7f11-965a-4f75e4a8e257 accepted complete typed patch and appended deletion story",
+  "production_changed": false,
+  "xml": {
+    "build/evidence/expanded-provenance-regression-typed.xml": {
+      "sha256": "bab70d802caf000cb689a38efc20bcb8335ed35631b9537f6c2ee232a9d3f9fe",
+      "summary": [
+        {
+          "name": "pytest",
+          "errors": "0",
+          "failures": "0",
+          "skipped": "0",
+          "tests": "195",
+          "time": "2.425",
+          "timestamp": "2026-10-10T12:25:37.771049+08:00",
+          "hostname": "yheng-macbook-pro.local"
+        }
+      ]
+    },
+    "build/evidence/expanded-provenance-withdrawal.xml": {
+      "sha256": "79bfd640abb3d1f7fb49af973a173e35828ce034a07ca1411828932cb748c6dd",
+      "summary": [
+        {
+          "name": "pytest",
+          "errors": "0",
+          "failures": "0",
+          "skipped": "0",
+          "tests": "1",
+          "time": "10.770",
+          "timestamp": "2026-10-10T12:35:21.760809+08:00",
+          "hostname": "yheng-macbook-pro.local"
+        }
+      ]
+    },
+    "build/evidence/expanded-provenance-stock-api.xml": {
+      "sha256": "8d2d01be6ac4f729f00054bfc637a61179cd81aff93d806cfc3d3432755a3e2f",
+      "summary": [
+        {
+          "name": "pytest",
+          "errors": "0",
+          "failures": "1",
+          "skipped": "0",
+          "tests": "1",
+          "time": "7.367",
+          "timestamp": "2026-10-10T12:57:53.430950+08:00",
+          "hostname": "yheng-macbook-pro.local"
+        }
+      ]
+    }
+  },
+  "retention_consumer": "Q7.5 necessity, upstream and no-promotion gate; Q7.6 exact installed upgrade/rollback; Q1.5 source-current quality. Retain until those owners release."
+}

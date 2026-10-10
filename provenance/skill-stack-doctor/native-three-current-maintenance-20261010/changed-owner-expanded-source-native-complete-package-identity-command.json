@@ -1,0 +1,12 @@
+{
+  "source_thread": "019f747b-048d-7c03-b62c-345a94d1ae46",
+  "source_turn": "01a12429-85b0-7852-8012-826d99013609",
+  "id": "exec-a8df7aa6-71b0-405e-b8af-7c12ff70f299",
+  "status": "completed",
+  "exit_code": 0,
+  "command": "/bin/zsh -lc \"printf '\\\\n--- Native Git hooks ---\\\\n'; ls -l /Users/yheng/projects/hindsight/.git/hooks/pre-commit /Users/yheng/projects/hindsight/.git/hooks/commit-msg /Users/yheng/projects/hindsight/.git/hooks/pre-push 2>/dev/null; printf '\\\\n--- Bound candidate source and tests ---\\\\n'; git diff --check; git diff --stat; stat -f '%N %Sp %Su %Sg' hindsight-system-tests/tests/test_47_expanded_source_provenance.py hindsight-api-slim/tests/test_reflect_expanded_provenance.py; printf '\\\\n--- Native saved fixture package identity ---\\\\n'; UV_PROJECT_ENVIRONMENT=\\\"\"'$PWD/build/runtime/work/expanded-provenance-python312\" uv pip check --python build/runtime/work/expanded-provenance-python312/bin/python; printf '\"'\\\\n--- Current candidate branch ---\\\\n'; git symbolic-ref --short HEAD; git log origin/main..HEAD --oneline\"",
+  "original_output": {
+    "text": "\n--- Native Git hooks ---\n-rwxr-xr-x@ 1 yheng  staff  658 Oct  9 03:51 /Users/yheng/projects/hindsight/.git/hooks/pre-commit\n\n--- Bound candidate source and tests ---\n .../hindsight_api/engine/memory_engine.py            | 11 +++++++++++\n .../hindsight_api/engine/reflect/agent.py            |  3 +++\n .../hindsight_api/engine/reflect/models.py           | 20 ++++++++++++++++++++\n .../hindsight_api/engine/reflect/tools.py            | 13 +++++++++++++\n 4 files changed, 47 insertions(+)\nhindsight-system-tests/tests/test_47_expanded_source_provenance.py -rw-r--r-- yheng staff\nhindsight-api-slim/tests/test_reflect_expanded_provenance.py -rw-r--r-- yheng staff\n\n--- Native saved fixture package identity ---\nUsing Python 3.12.15 environment at: build/runtime/work/expanded-provenance-python312\nChecked 199 packages in 10ms\nAll installed packages are compatible\n\n--- Current candidate branch ---\nfix/expanded-source-provenance\n",
+    "truncated": false
+  }
+}

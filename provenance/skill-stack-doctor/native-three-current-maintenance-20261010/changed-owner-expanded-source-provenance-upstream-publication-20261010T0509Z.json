@@ -1,0 +1,80 @@
+{
+  "subject": "native expanded-source contribution publication",
+  "observed_utc": "2026-10-10T05:09:52.322550+00:00",
+  "commit": "bcc68c9fac3e3296fe3fb96426cb9a80f2317576",
+  "parent": "6d8b096786df335fc2cc1e5d6662092f0e1b8694",
+  "branch": "fix/expanded-source-provenance",
+  "fork": "https://github.com/HengYangDS/hindsight",
+  "remote_commit_equal": true,
+  "complete_immutable_tree": "ecb85c322177da050ebea62b87378ecd6d0e2396",
+  "files": [
+    {
+      "path": "hindsight-api-slim/hindsight_api/engine/memory_engine.py",
+      "sha256": "a0f627ccb246a037574c7fb94d1ca7387b3d66f86a553cf189ee0647372c6fc7",
+      "git_blob": "f708d2129873e9fb158793ad646a9e5352de11ca",
+      "mode": "100644",
+      "bytes": 1173262,
+      "equal": true
+    },
+    {
+      "path": "hindsight-api-slim/hindsight_api/engine/reflect/agent.py",
+      "sha256": "0f99276ddfd9612c9bbfb72d881b7581a80e7d7faee62c7cd6f2117d294a6896",
+      "git_blob": "16a07874c78db01a310f9e32eb6374d9ada3eb43",
+      "mode": "100644",
+      "bytes": 116271,
+      "equal": true
+    },
+    {
+      "path": "hindsight-api-slim/hindsight_api/engine/reflect/models.py",
+      "sha256": "d7cd35226ea62c359e540eb05295645d16ebfdb026a8ca4f74b30c105a97adf3",
+      "git_blob": "cf60d2311233a50947de35dc7cb5dca85a95c965",
+      "mode": "100644",
+      "bytes": 9069,
+      "equal": true
+    },
+    {
+      "path": "hindsight-api-slim/hindsight_api/engine/reflect/tools.py",
+      "sha256": "6321a680b53d98a812e9f846c6a2d579ab14c2dbf9413ec335285c57c883dfd9",
+      "git_blob": "19d2cc36bbbbf52c529d29ed866bd3fb3beedbad",
+      "mode": "100644",
+      "bytes": 30830,
+      "equal": true
+    },
+    {
+      "path": "hindsight-api-slim/tests/test_reflect_expanded_provenance.py",
+      "sha256": "8342a0120486862819166a7295221f95c52433810c24c224aefc8710390905bf",
+      "git_blob": "0e289e5d93a6ab417f4eb6615e413f03185ea3b3",
+      "mode": "100644",
+      "bytes": 8731,
+      "equal": true
+    },
+    {
+      "path": "hindsight-system-tests/tests/test_47_expanded_source_provenance.py",
+      "sha256": "572539c435766d4001ce6d70cbf45f8d8c3331eb428c49506d4e091cb7504939",
+      "git_blob": "e9030606032c5139c86b639cd839698be59b4876",
+      "mode": "100644",
+      "bytes": 8355,
+      "equal": true
+    }
+  ],
+  "issue": {
+    "url": "https://github.com/vectorize-io/hindsight/issues/5474",
+    "state": "open",
+    "author": "HengYangDS",
+    "complete_body_equal": true
+  },
+  "upstream_pr": {
+    "status": "not_submitted_existing_credentials_refused",
+    "url": null,
+    "existing_refusal": "native-transfer-upstream-submission-20261009.json",
+    "unchanged_credential_retry": false
+  },
+  "production": {
+    "activated": false,
+    "model_changed": false,
+    "restarted": false
+  },
+  "native_precommit": "missing config; skipped by native --skip-on-missing-config hook",
+  "full_lint_hook": "offline all-extra dependency sync failed; not passed",
+  "retention_consumer": "Q7.5 upstream and necessity, Q7.6 installed upgrade/rollback and Q1.5 source-current quality; retain required failed receipts and lane until released."
+}

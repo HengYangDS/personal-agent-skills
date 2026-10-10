@@ -1,0 +1,12 @@
+{
+  "source_thread": "019f747b-048d-7c03-b62c-345a94d1ae46",
+  "source_turn": "01a12429-85b0-7852-8012-826d99013609",
+  "id": "exec-38836944-26dd-4a1b-aea8-2fa01895832a",
+  "status": "completed",
+  "exit_code": 0,
+  "command": "/bin/zsh -lc 'test ! -e /Users/yheng/projects/hindsight-worktrees/build && echo '\"'Wrong-root failed runtime and parents absent'; test \"'! -e build/runtime/work/expanded-provenance-hook-python312 && echo '\"'Failed-hook empty environment absent'; test \"'! -e /Users/yheng/.pg0/instances/hindsight-systest && test ! -e /Users/yheng/.pg0/instances/hindsight-test && echo '\"'Native test instances absent'; build/runtime/work/expanded-provenance-python312/bin/ruff check hindsight-api-slim hindsight-system-tests/tests/test_47_expanded_source_provenance.py; build/runtime/work/expanded-provenance-python312/bin/ruff format --check hindsight-api-slim hindsight-system-tests/tests/test_47_expanded_source_provenance.py; git diff --check\"",
+  "original_output": {
+    "text": "Wrong-root failed runtime and parents absent\nFailed-hook empty environment absent\nNative test instances absent\nAll checks passed!\n986 files already formatted\n",
+    "truncated": false
+  }
+}

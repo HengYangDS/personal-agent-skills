@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="7.367" timestamp="2026-10-10T12:57:53.430950+08:00" hostname="yheng-macbook-pro.local"><testcase classname="tests.test_47_expanded_source_provenance" name="test_expanded_source_reaches_public_based_on_without_a_recall_hit" time="7.286"><failure message="AssertionError: assert ['48c77fa6-93...b07aad198773'] == ['1bbb83a2-f6...ee7f4cd05836']&#10;  &#10;  At index 0 diff: '48c77fa6-932d-43b4-8f4c-b07aad198773' != '1bbb83a2-f623-43e9-9496-ee7f4cd05836'&#10;  &#10;  Full diff:&#10;    [&#10;  -     '1bbb83a2-f623-43e9-9496-ee7f4cd05836',&#10;  +     '48c77fa6-932d-43b4-8f4c-b07aad198773',&#10;    ]">client = &lt;hindsight_client.hindsight_client.Hindsight object at 0x10bfc9490&gt;
+llm = &lt;hindsight_system_tests.rulebook.LLMStub object at 0x10bbbeff0&gt;
+bank_id = 'systest-a4b0fd51a65c'
+settled = &lt;function settled.&lt;locals&gt;._settled at 0x10bce2980&gt;
+
+    async def test_expanded_source_reaches_public_based_on_without_a_recall_hit(client, llm, bank_id, settled):
+        llm.on_step("extract_facts", contains=FIRST).returns(extracted(fact(FIRST)))
+        llm.on_step("extract_facts", contains=SECOND).returns(extracted(fact(SECOND, fact_type="assistant")))
+        llm.on_step("consolidate").returns(consolidation())
+        await client.aretain(bank_id=bank_id, content=FIRST, document_id="first-original", tags=["first-source"])
+        await client.aretain(bank_id=bank_id, content=SECOND, document_id="second-original", tags=["second-source"])
+        await settled(bank_id)
+    
+        source = await client.arecall(bank_id=bank_id, query=SECOND, tags=["second-source"], tags_match="all_strict")
+        assert len(source.results) == 1
+        expanded_id = source.results[0].id
+        missing_id = str(uuid.uuid4())
+    
+        def expand_then_done(request: ChatRequest) -&gt; ToolCall:
+            if any(
+                call.get("function", {}).get("name") == "expand"
+                for message in request.messages
+                for call in message.get("tool_calls", [])
+            ):
+                return ToolCall("done", {"answer": SECOND, "memory_ids": [expanded_id, missing_id]})
+            return ToolCall("expand", {"memory_ids": [expanded_id, missing_id], "depth": "document"})
+    
+        llm.on_step("reflect", tool="expand").answers_with_tool_call(expand_then_done)
+        reflect_loop(llm, answer=SECOND, query=QUERY)
+        response = await client.areflect(
+            bank_id=bank_id,
+            query=QUERY,
+            context=f"Read authorized source {expanded_id} through expand before answering.",
+            include_facts=True,
+            include_tool_calls=True,
+            exclude_mental_models=True,
+            fact_types=["world"],
+        )
+    
+        assert response.trace is not None
+        recalled = {
+            memory["id"]
+            for call in response.trace.tool_calls
+            if call.tool == "recall"
+            for memory in call.output.get("memories", [])
+        }
+        assert recalled, "The native retrieval ladder was not exercised."
+        assert expanded_id not in recalled, "The fixture must exercise expansion without prior recall registration."
+        assert response.text == SECOND
+        assert response.based_on is not None
+&gt;       assert [memory.id for memory in response.based_on.memories] == [expanded_id]
+E       AssertionError: assert ['48c77fa6-93...b07aad198773'] == ['1bbb83a2-f6...ee7f4cd05836']
+E         
+E         At index 0 diff: '48c77fa6-932d-43b4-8f4c-b07aad198773' != '1bbb83a2-f623-43e9-9496-ee7f4cd05836'
+E         
+E         Full diff:
+E           [
+E         -     '1bbb83a2-f623-43e9-9496-ee7f4cd05836',
+E         +     '48c77fa6-932d-43b4-8f4c-b07aad198773',
+E           ]
+
+hindsight-system-tests/tests/test_47_expanded_source_provenance.py:70: AssertionError</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,71 @@
+{
+  "subject": "expanded-source provenance owned test runtime cleanup",
+  "observed_utc": "2026-10-10T05:02:06.597416+00:00",
+  "production_preserved": true,
+  "serena_preserved": true,
+  "foreign_work_preserved": true,
+  "tests": [
+    {
+      "name": "hindsight-systest",
+      "port": 15499,
+      "data_dir": "/Users/yheng/.pg0/instances/hindsight-systest/data",
+      "before_running": false,
+      "native_drop_preview": "pg0 drop --name hindsight-systest --force",
+      "native_counts": "0,0",
+      "instance_absent": true
+    },
+    {
+      "name": "hindsight-test",
+      "port": 5556,
+      "data_dir": "/Users/yheng/.pg0/instances/hindsight-test/data",
+      "before_running": false,
+      "native_drop_preview": "pg0 drop --name hindsight-test --force",
+      "native_counts": "0,0",
+      "instance_absent": true
+    }
+  ],
+  "corrected_identity": "Official Hindsight fixture defaults, no credential-store access",
+  "preserved": {
+    "build/runtime/work/expanded-provenance-withdrawal/hindsight-server0/server.log": {
+      "target": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-withdrawal-server-private-20261010T0501Z.log",
+      "sha256": "ed41bda8b794aa50425e7b955754399f6bc159f8917d58b48efd38d111db54a8",
+      "target_equal": true,
+      "mode": "0o600"
+    },
+    "build/runtime/work/expanded-provenance-stock-api/hindsight-server0/server.log": {
+      "target": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-stock-api-server-private-20261010T0501Z.log",
+      "sha256": "d76c99b405f69474517f5ca2bab3878693f72b80568cc372aa3026baf6832476",
+      "target_equal": true,
+      "mode": "0o600"
+    },
+    "build/runtime/work/expanded-provenance-configured-consumer-mid/server.log": {
+      "target": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-configured-mid-server-private-20261010T0501Z.log",
+      "sha256": "b8b46c8cfbec8879308cc213d8b6734298a52e5bbc451ceda58ce93bafa4ec10",
+      "target_equal": true,
+      "mode": "0o600"
+    },
+    "build/evidence/expanded-provenance-stock-api.xml": {
+      "target": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/evidence/expanded-provenance-stock-api.xml",
+      "sha256": "8d2d01be6ac4f729f00054bfc637a61179cd81aff93d806cfc3d3432755a3e2f",
+      "target_equal": true,
+      "mode": "0o600"
+    },
+    "build/evidence/expanded-provenance-withdrawal.xml": {
+      "target": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/evidence/expanded-provenance-withdrawal.xml",
+      "sha256": "79bfd640abb3d1f7fb49af973a173e35828ce034a07ca1411828932cb748c6dd",
+      "target_equal": true,
+      "mode": "0o600"
+    },
+    "build/evidence/expanded-provenance-regression-typed.xml": {
+      "target": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/evidence/expanded-provenance-regression-typed.xml",
+      "sha256": "bab70d802caf000cb689a38efc20bcb8335ed35631b9537f6c2ee232a9d3f9fe",
+      "target_equal": true,
+      "mode": "0o600"
+    }
+  },
+  "empty_runtime_absent": [
+    true,
+    true
+  ],
+  "scratch_absent": true
+}

@@ -1,0 +1,12 @@
+{
+  "source_thread": "019f747b-048d-7c03-b62c-345a94d1ae46",
+  "source_turn": "01a12405-123c-7b43-a849-ccd73cf90717",
+  "id": "exec-83257a75-fd9a-4dff-8612-ecbbf9dd106a",
+  "status": "failed",
+  "exit_code": 1,
+  "command": "/bin/zsh -lc 'UV_PROJECT_ENVIRONMENT=/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-hook-python312 UV_PYTHON=/opt/homebrew/bin/python3.12 UV_OFFLINE=1 gtimeout --kill-after=5s 90s ./scripts/hooks/lint.sh'",
+  "original_output": {
+    "text": "  Syncing Python dependencies...\nerror: Failed to download `torch==2.13.0`\n  cause: Network connectivity is disabled, but the requested data wasn't found in the cache: https://download-r2.pytorch.org/whl/cpu/torch-2.13.0-cp312-cp312-macosx_14_0_arm64.whl\n\nhint: `torch` (v2.13.0) was included because `hindsight-api-slim[all]` (v0.10.3) depends on `torch`\n",
+    "truncated": false
+  }
+}

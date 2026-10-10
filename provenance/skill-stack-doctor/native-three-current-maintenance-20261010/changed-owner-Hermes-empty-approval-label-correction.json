@@ -1,0 +1,20 @@
+{
+  "observed_at_utc": "2026-10-10T05:16:16.871427+00:00",
+  "previous_unproved_inference": "A labeled AX approval region means a pending approval blocks the session",
+  "current_source_fact": "Original renderer keeps the labeled PendingApprovalStack host regardless of request count. Original contract test retains it without keyboard input for zero pending approvals.",
+  "actual_GUI_owner_observation": "Empty labeled region without actual approval card, action or details",
+  "admissible_conclusion": "Pending approval existence is unproved, not a blocker; do not click, submit, reload or restart based on the label.",
+  "source_head": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+  "source_files": [
+    {
+      "path": "/Users/yheng/.hermes/hermes-agent/apps/desktop/src/components/assistant-ui/tool/approval.tsx",
+      "sha256": "105f7da6dfb089f69e2ff7bb7897a246ecb8c7bb0501deb750196a4cac0dcedd"
+    },
+    {
+      "path": "/Users/yheng/.hermes/hermes-agent/apps/desktop/src/components/assistant-ui/tool/approval.test.tsx",
+      "sha256": "c84dc76f12e28fb313319cf4777774b99db2ffc5ed29a4ee638eb2d31db63921"
+    }
+  ],
+  "no_vendor_test_or_code_changed": true,
+  "tests_not_rerun_or_claimed": true
+}

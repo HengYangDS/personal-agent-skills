@@ -1,0 +1,39 @@
+{
+  "subject": "stock stable API regression versus typed expanded evidence",
+  "observed_utc": "2026-10-10T04:57:51.964568+00:00",
+  "preimage": "eb6df499d35300e5b2f3f029b2e6adda04ed90f8",
+  "postimages_sha256": {
+    "hindsight-api-slim/hindsight_api/engine/memory_engine.py": "a0f627ccb246a037574c7fb94d1ca7387b3d66f86a553cf189ee0647372c6fc7",
+    "hindsight-api-slim/hindsight_api/engine/reflect/agent.py": "0f99276ddfd9612c9bbfb72d881b7581a80e7d7faee62c7cd6f2117d294a6896",
+    "hindsight-api-slim/hindsight_api/engine/reflect/models.py": "d7cd35226ea62c359e540eb05295645d16ebfdb026a8ca4f74b30c105a97adf3",
+    "hindsight-api-slim/hindsight_api/engine/reflect/tools.py": "6321a680b53d98a812e9f846c6a2d579ab14c2dbf9413ec335285c57c883dfd9"
+  },
+  "production_changed": false,
+  "stock_preimages_equal": true,
+  "command": [
+    "uv",
+    "run",
+    "--locked",
+    "--offline",
+    "--no-sync",
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "-n",
+    "0",
+    "hindsight-system-tests/tests/test_47_expanded_source_provenance.py",
+    "-k",
+    "test_expanded_source_reaches_public_based_on_without_a_recall_hit",
+    "--override-ini",
+    "addopts=--timeout 75",
+    "--basetemp=build/runtime/work/expanded-provenance-stock-api",
+    "--junitxml=build/evidence/expanded-provenance-stock-api.xml",
+    "--disable-warnings"
+  ],
+  "exit": 1,
+  "stdout": "\nhindsight-system-tests/tests/test_47_expanded_source_provenance.py::test_expanded_source_reaches_public_based_on_without_a_recall_hit \n-------------------------------- live log setup --------------------------------\n2026-10-10 12:57:58 - INFO - httpx - HTTP Request: GET http://127.0.0.1:52178/health \"HTTP/1.1 200 OK\"\nFAILED                                                                   [100%]\n\n=================================== FAILURES ===================================\n______ test_expanded_source_reaches_public_based_on_without_a_recall_hit _______\n\nclient = <hindsight_client.hindsight_client.Hindsight object at 0x10bfc9490>\nllm = <hindsight_system_tests.rulebook.LLMStub object at 0x10bbbeff0>\nbank_id = 'systest-a4b0fd51a65c'\nsettled = <function settled.<locals>._settled at 0x10bce2980>\n\n    async def test_expanded_source_reaches_public_based_on_without_a_recall_hit(client, llm, bank_id, settled):\n        llm.on_step(\"extract_facts\", contains=FIRST).returns(extracted(fact(FIRST)))\n        llm.on_step(\"extract_facts\", contains=SECOND).returns(extracted(fact(SECOND, fact_type=\"assistant\")))\n        llm.on_step(\"consolidate\").returns(consolidation())\n        await client.aretain(bank_id=bank_id, content=FIRST, document_id=\"first-original\", tags=[\"first-source\"])\n        await client.aretain(bank_id=bank_id, content=SECOND, document_id=\"second-original\", tags=[\"second-source\"])\n        await settled(bank_id)\n    \n        source = await client.arecall(bank_id=bank_id, query=SECOND, tags=[\"second-source\"], tags_match=\"all_strict\")\n        assert len(source.results) == 1\n        expanded_id = source.results[0].id\n        missing_id = str(uuid.uuid4())\n    \n        def expand_then_done(request: ChatRequest) -> ToolCall:\n            if any(\n                call.get(\"function\", {}).get(\"name\") == \"expand\"\n                for message in request.messages\n                for call in message.get(\"tool_calls\", [])\n            ):\n                return ToolCall(\"done\", {\"answer\": SECOND, \"memory_ids\": [expanded_id, missing_id]})\n            return ToolCall(\"expand\", {\"memory_ids\": [expanded_id, missing_id], \"depth\": \"document\"})\n    \n        llm.on_step(\"reflect\", tool=\"expand\").answers_with_tool_call(expand_then_done)\n        reflect_loop(llm, answer=SECOND, query=QUERY)\n        response = await client.areflect(\n            bank_id=bank_id,\n            query=QUERY,\n            context=f\"Read authorized source {expanded_id} through expand before answering.\",\n            include_facts=True,\n            include_tool_calls=True,\n            exclude_mental_models=True,\n            fact_types=[\"world\"],\n        )\n    \n        assert response.trace is not None\n        recalled = {\n            memory[\"id\"]\n            for call in response.trace.tool_calls\n            if call.tool == \"recall\"\n            for memory in call.output.get(\"memories\", [])\n        }\n        assert recalled, \"The native retrieval ladder was not exercised.\"\n        assert expanded_id not in recalled, \"The fixture must exercise expansion without prior recall registration.\"\n        assert response.text == SECOND\n        assert response.based_on is not None\n>       assert [memory.id for memory in response.based_on.memories] == [expanded_id]\nE       AssertionError: assert ['48c77fa6-93...b07aad198773'] == ['1bbb83a2-f6...ee7f4cd05836']\nE         \nE         At index 0 diff: '48c77fa6-932d-43b4-8f4c-b07aad198773' != '1bbb83a2-f623-43e9-9496-ee7f4cd05836'\nE         \nE         Full diff:\nE           [\nE         -     '1bbb83a2-f623-43e9-9496-ee7f4cd05836',\nE         +     '48c77fa6-932d-43b4-8f4c-b07aad198773',\nE           ]\n\nhindsight-system-tests/tests/test_47_expanded_source_provenance.py:70: AssertionError\n------------------------------ Captured log setup ------------------------------\nINFO     httpx:_client.py:1025 HTTP Request: GET http://127.0.0.1:52178/health \"HTTP/1.1 200 OK\"\n- generated xml file: /Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/evidence/expanded-provenance-stock-api.xml -\n=========================== short test summary info ============================\nFAILED hindsight-system-tests/tests/test_47_expanded_source_provenance.py::test_expanded_source_reaches_public_based_on_without_a_recall_hit\n================= 1 failed, 2 deselected, 2 warnings in 7.37s ==================\n",
+  "stderr": "",
+  "restored_postimages_equal": true,
+  "test_pg_stopped": true
+}
