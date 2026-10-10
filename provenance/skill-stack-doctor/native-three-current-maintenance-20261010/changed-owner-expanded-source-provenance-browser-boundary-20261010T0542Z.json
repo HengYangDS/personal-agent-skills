@@ -1,0 +1,37 @@
+{
+  "subject": "Upstream PR policy and resumed native-browser cleanup boundary",
+  "observed_utc": "2026-10-10T05:38:18.215588+00:00",
+  "reported_prior_browser_observation": {
+    "authority": "previous actual authenticated native Chrome observation supplied in task handoff; not re-observed in this receipt",
+    "account": "HengYangDS",
+    "compare_url": "https://github.com/vectorize-io/hindsight/compare/main...HengYangDS:hindsight:fix/expanded-source-provenance?expand=1",
+    "repository_message": "An owner of this repository has limited the ability to open a pull request to users that are collaborators on this repository.",
+    "commit": "bcc68c9fac3e3296fe3fb96426cb9a80f2317576",
+    "changed_files": 6,
+    "upstream_pr_url": null,
+    "submission_form_available": false
+  },
+  "current_native_observation": {
+    "cua_repl_available": false,
+    "cua_cli_version": "0.34.1",
+    "existing_cua_daemon": "not running; no daemon launch or restart",
+    "alternate_observer": "existing installed mac-computer-use native binary",
+    "window_id": 126,
+    "pid": 925,
+    "observed_location": "github.com/HengYangDS",
+    "observed_selected_tab": "HengYangDS (HengYangDS)",
+    "visible_compare_tab": false,
+    "original_user_tab_restoration_proved": false,
+    "prior_tab_close_proved": false,
+    "snapshot": "owner-only native snapshot retained locally; never indexed or exported"
+  },
+  "effect": {
+    "browser_mutated": false,
+    "foreign_tab_closed": false,
+    "credentials_retried": false,
+    "auth_scope_widened": false,
+    "production_patch_promoted": false
+  },
+  "next_action": "Use the coordination owner's existing native observer only if it can identify the exact owned comparison tab; do not close the unrelated profile tab or reopen the compare page to manufacture cleanup.",
+  "retention_consumer": "Q7.5 exact upstream boundary and Q7.8 bounded browser cleanup; retain until accepted by existing coordination writer."
+}

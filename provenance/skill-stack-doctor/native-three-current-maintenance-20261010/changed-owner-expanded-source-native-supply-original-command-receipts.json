@@ -1,0 +1,137 @@
+{
+  "record_type": "Complete original native command receipts; no model or private-store output",
+  "source_owner_thread": "019f747b-048d-7c03-b62c-345a94d1ae46",
+  "source_commit": "bcc68c9fac3e3296fe3fb96426cb9a80f2317576",
+  "receipts": [
+    {
+      "type": "commandExecution",
+      "id": "exec-25f39737-799b-4f47-b671-2a983116c363",
+      "command": "/bin/zsh -lc \"printf '\\\\n---ORIGINAL LOCKED OFFLINE SYNC ACCEPTANCE---\\\\n'; UV_PROJECT_ENVIRONMENT=/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312 /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=5s 30s uv sync --frozen --offline --python /Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312/bin/python; printf '\\\\n---NATIVE DEPENDENCY CHECK---\\\\n'; uv pip check --python /Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312/bin/python; printf '\\\\n---SUPPLY TERMINAL LOG---\\\\n'; sed -n '1,45p' /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-supply-20261010T0548Z.log; printf '\\\\n---OWNED SOURCE STATUS---\\\\n'; git status --short\"",
+      "cwd": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 3,
+      "output": {
+        "text": "\n---ORIGINAL LOCKED OFFLINE SYNC ACCEPTANCE---\nChecked 220 packages in 8ms\n\n---NATIVE DEPENDENCY CHECK---\nUsing Python 3.12.15 environment at: build/runtime/work/expanded-provenance-python312\nChecked 220 packages in 1ms\nAll installed packages are compatible\n\n---SUPPLY TERMINAL LOG---\n   Building hindsight-all @ file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-all\n   Building hindsight-all-slim @ file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-all-slim\n   Building hindsight-api @ file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-api\n   Building hindsight-api-slim @ file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-api-slim\n   Building hindsight-client @ file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-clients/python\n   Building hindsight-dev @ file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-dev\n   Building hindsight-embed @ file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-embed\nDownloading torch (106.1MiB)\nDownloading networkx (1.9MiB)\nDownloading scipy (19.9MiB)\nDownloading transformers (10.6MiB)\nDownloading scikit-learn (8.2MiB)\nDownloading sentencepiece (1.2MiB)\nDownloading mlx-metal (45.7MiB)\n Downloaded sentencepiece\n      Built hindsight-embed @ file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-embed\n      Built hindsight-dev @ file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-dev\n Downloaded networkx\n      Built hindsight-client @ file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-clients/python\n      Built hindsight-all @ file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-all\n      Built hindsight-api-slim @ file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-api-slim\n      Built hindsight-api @ file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-api\n      Built hindsight-all-slim @ file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-all-slim\n Downloaded scikit-learn\n Downloaded transformers\n Downloaded scipy\n Downloaded mlx-metal\n Downloaded torch\nPrepared 23 packages in 23.39s\nUninstalled 2 packages in 60ms\nInstalled 23 packages in 248ms\n + einops==0.8.2\n + flashrank==0.2.10\n + hindsight-all==0.10.3 (from file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-all)\n + hindsight-all-slim==0.10.3 (from file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-all-slim)\n + hindsight-api==0.10.3 (from file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-api)\n ~ hindsight-api-slim==0.10.3 (from file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-api-slim)\n ~ hindsight-client==0.10.3 (from file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-clients/python)\n + hindsight-dev==0.10.3 (from file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-dev)\n + hindsight-embed==0.10.3 (from file:///Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-embed)\n + joblib==1.5.2\n + mlx==0.31.0\n + mlx-lm==0.31.1\n + mlx-metal==0.31.0\n + networkx==3.5\n\n---OWNED SOURCE STATUS---\n?? .serena/.gitignore\n?? .serena/project.yml\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-7e923714-799c-44d1-9f03-7433ddf8c83f",
+      "command": "/bin/zsh -lc 'umask 077\nUV_PROJECT_ENVIRONMENT=/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312 UV_PYTHON=/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312/bin/python /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=10s 120s uv run --frozen --offline ruff check hindsight-api-slim hindsight-dev hindsight-embed > /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-ruff-check-20261010T0558Z.log 2>&1\nrc=$?\nprintf '\"'native_full_ruff_exit=%s\\\\n' \\\"\"'$rc\"\ntail -n 5 /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-ruff-check-20261010T0558Z.log\nexit \"$rc\"'",
+      "cwd": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 7,
+      "output": {
+        "text": "native_full_ruff_exit=0\nAll checks passed!\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-52d3d7cb-b178-47e7-b129-5ba86db91c40",
+      "command": "/bin/zsh -lc 'umask 077\nUV_PROJECT_ENVIRONMENT=/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312 UV_PYTHON=/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312/bin/python /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=10s 120s uv run --frozen --offline ruff format --check hindsight-api-slim hindsight-dev hindsight-embed > /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-ruff-format-20261010T0558Z.log 2>&1\nrc=$?\nprintf '\"'native_full_ruff_format_exit=%s\\\\n' \\\"\"'$rc\"\ntail -n 5 /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-ruff-format-20261010T0558Z.log\nexit \"$rc\"'",
+      "cwd": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "output": {
+        "text": "native_full_ruff_format_exit=0\n1068 files already formatted\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-0ea131e0-fa41-43e5-b9a2-542a62fb6e17",
+      "command": "/bin/zsh -lc \"umask 077\n/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=10s 120s node ../node_modules/eslint/bin/eslint.js 'src/**/*.{ts,tsx}' > /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-eslint-20261010T0558Z.log 2>&1\nrc=\"'$?\nprintf '\"'native_full_eslint_exit=%s\\\\n' \\\"\"'$rc\"\ntail -n 8 /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-eslint-20261010T0558Z.log\nexit \"$rc\"'",
+      "cwd": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-control-plane",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 2002,
+      "output": {
+        "text": "native_full_eslint_exit=0\n/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-control-plane/src/lib/retain-strategy-config.ts\n  18:39  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any\n  41:34  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any\n  42:45  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any\n  45:37  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any\n\n✖ 201 problems (0 errors, 201 warnings)\n\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-6703fbd2-9a59-416a-9657-3d94f65b9900",
+      "command": "/bin/zsh -lc \"umask 077\n/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=10s 120s node ../node_modules/prettier/bin/prettier.cjs --check 'src/**/*.{ts,tsx}' > /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-prettier-control-plane-20261010T0558Z.log 2>&1\nrc=\"'$?\nprintf '\"'native_prettier_control_plane_exit=%s\\\\n' \\\"\"'$rc\"\ntail -n 7 /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-prettier-control-plane-20261010T0558Z.log\nexit \"$rc\"'",
+      "cwd": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-control-plane",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 1402,
+      "output": {
+        "text": "native_prettier_control_plane_exit=0\nChecking formatting...\nAll matched files use Prettier code style!\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-962a5791-1590-4466-b977-6c28d3eb574a",
+      "command": "/bin/zsh -lc 'umask 077\nUV_PROJECT_ENVIRONMENT=/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312 UV_PYTHON=/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312/bin/python /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=10s 120s uv run --frozen --offline ty check hindsight_dev benchmarks > /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-ty-dev-20261010T0559Z.log 2>&1\nrc=$?\nprintf '\"'native_full_ty_dev_exit=%s\\\\n' \\\"\"'$rc\"\ntail -n 9 /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-ty-dev-20261010T0559Z.log\nexit \"$rc\"'",
+      "cwd": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-dev",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 119,
+      "output": {
+        "text": "native_full_ty_dev_exit=0\nAll checks passed!\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-269fd074-36c5-4f49-87de-289e3be53e81",
+      "command": "/bin/zsh -lc 'umask 077\nUV_PROJECT_ENVIRONMENT=/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312 UV_PYTHON=/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312/bin/python /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=10s 120s uv run --frozen --offline ty check hindsight_api > /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-ty-api-20261010T0559Z.log 2>&1\nrc=$?\nprintf '\"'native_full_ty_api_exit=%s\\\\n' \\\"\"'$rc\"\ntail -n 6 /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-ty-api-20261010T0559Z.log\nexit \"$rc\"'",
+      "cwd": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-api-slim",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 1749,
+      "output": {
+        "text": "native_full_ty_api_exit=0\nAll checks passed!\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-efd9b44b-6b2b-4971-86da-3a43e52094e6",
+      "command": "/bin/zsh -lc 'umask 077\nUV_PROJECT_ENVIRONMENT=/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312 UV_PYTHON=/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312/bin/python /opt/homebrew/bin/gtimeout --signal=TERM --kill-after=10s 120s uv run --frozen --offline ty check hindsight_embed > /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-ty-embed-20261010T0559Z.log 2>&1\nrc=$?\nprintf '\"'native_full_ty_embed_exit=%s\\\\n' \\\"\"'$rc\"\ntail -n 6 /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-ty-embed-20261010T0559Z.log\nexit \"$rc\"'",
+      "cwd": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-embed",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "output": {
+        "text": "native_full_ty_embed_exit=0\nAll checks passed!\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-80eb8854-b84b-40a3-a539-6feebb45a1b2",
+      "command": "/bin/zsh -lc 'umask 077\n/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=10s 120s node ../../node_modules/prettier/bin/prettier.cjs --check --config /Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/.prettierrc.json --ignore-path /Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/.gitignore . > /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-prettier-ts-client-20261010T0559Z.log 2>&1\nrc=$?\nprintf '\"'native_full_prettier_ts_client_exit=%s\\\\n' \\\"\"'$rc\"\ntail -n 8 /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-prettier-ts-client-20261010T0559Z.log\nexit \"$rc\"'",
+      "cwd": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-clients/typescript",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 402,
+      "output": {
+        "text": "native_full_prettier_ts_client_exit=0\nChecking formatting...\nAll matched files use Prettier code style!\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-029e1aaf-7a48-432f-b44e-e0d652b99288",
+      "command": "/bin/zsh -lc 'umask 077\n/opt/homebrew/bin/gtimeout --signal=TERM --kill-after=10s 120s node ../node_modules/prettier/bin/prettier.cjs --check --config /Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/.prettierrc.json --ignore-path /Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/.gitignore . > /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-prettier-all-npm-20261010T0559Z.log 2>&1\nrc=$?\nprintf '\"'native_full_prettier_all_npm_exit=%s\\\\n' \\\"\"'$rc\"\ntail -n 8 /Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/expanded-source-provenance-native-full-prettier-all-npm-20261010T0559Z.log\nexit \"$rc\"'",
+      "cwd": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/hindsight-all-npm",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 124,
+      "output": {
+        "text": "native_full_prettier_all_npm_exit=0\nChecking formatting...\nAll matched files use Prettier code style!\n",
+        "truncated": false
+      }
+    }
+  ]
+}

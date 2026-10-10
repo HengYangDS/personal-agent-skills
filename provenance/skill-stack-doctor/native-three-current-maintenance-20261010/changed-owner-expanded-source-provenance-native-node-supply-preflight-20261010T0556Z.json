@@ -1,0 +1,56 @@
+{
+  "subject": "Original frozen Hindsight three-workspace Node lint supply",
+  "observed_utc": "2026-10-10T05:55:28.500589+00:00",
+  "source": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance",
+  "target_parent": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance",
+  "target_root": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/node_modules",
+  "original_node": "26.11.1",
+  "original_npm": "12.2.0",
+  "no_host_install": true,
+  "selected_workspaces": [
+    "hindsight-control-plane",
+    "hindsight-clients/typescript",
+    "hindsight-all-npm"
+  ],
+  "original_locks": {
+    "package-lock.json": {
+      "sha256": "faa2e6923b7af5fd1587bebe7e06e4e62975130e2b0e639e4b6ab388d0c60b99",
+      "mode": "0o644"
+    },
+    "package.json": {
+      "sha256": "cb2dc56a1a4a1b6c386e81ebfcb33fa1eefa909ad5da06175f0adfdf4a977534",
+      "mode": "0o644"
+    },
+    "uv.lock": {
+      "sha256": "666a5412fc05a85c2c967c510197ec7830a9b809ccb0323f52104ca25be77ae7",
+      "mode": "0o644"
+    },
+    ".python-version": {
+      "sha256": "49a506dd32096b010d75205acf3430c9ae6c40351888129499e5a5e487126c93",
+      "mode": "0o644"
+    }
+  },
+  "preserved_foreign_serena": {
+    ".serena/project.yml": {
+      "sha256": "50c1b3de3c622161e2a4268a6ff02c36b18b522e350e8a6b097d5445043eacb9",
+      "mode": "0o600"
+    },
+    ".serena/.gitignore": {
+      "sha256": "21d5dcb497df8b257d94919bdadcfe75b75d085d0f7b77ac2d8a813a9ca6e758",
+      "mode": "0o644"
+    },
+    ".serena/project.local.yml": {
+      "sha256": "7b5753e9fcf8348db026f8d23ff601b1cf90d9543532fe979f31650e27b15d2b",
+      "mode": "0o644"
+    }
+  },
+  "preview_log": "expanded-source-provenance-native-node-supply-preview-20261010T0556Z.log",
+  "preview_exit": 0,
+  "preview_added_packages": 1011,
+  "effect": "Native npm ci --ignore-scripts --no-audit --no-fund on the three declared workspaces. No root prepare hook, install scripts, lock/source/config change, or production binding.",
+  "deadline_seconds": 300,
+  "cleanup": "GNU timeout exact owned process group plus 10-second kill grace, collect handle; keep admitted supplies only for unfinished Q7.6 native checks",
+  "upstream_full_hook_passed": false,
+  "next_gate": "Original read-only ESLint/Prettier checks and workspace Python Ruff/type checks; do not call them the original mutating full hook",
+  "retention_consumer": "Q7.6 full native no-write check equivalence and Q7.5 unpromoted source qualification; release npm supply through exact package owner only after those consumers release."
+}

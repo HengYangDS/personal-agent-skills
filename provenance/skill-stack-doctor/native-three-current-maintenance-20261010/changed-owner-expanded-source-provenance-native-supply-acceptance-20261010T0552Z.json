@@ -1,0 +1,57 @@
+{
+  "subject": "Exact Python 3.12 native frozen offline lint-supply recovery",
+  "observed_utc": "2026-10-10T05:48:46.224661+00:00",
+  "source_commit": "bcc68c9fac3e3296fe3fb96426cb9a80f2317576",
+  "target_environment": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312",
+  "python": "3.12.15",
+  "native_sync_before": "offline dependency sync lacked torch==2.13.0",
+  "native_sync_after": {
+    "package_count": 220,
+    "torch": "2.13.0",
+    "online_prepare_seconds": 23.39,
+    "offline_reconciliation_exit": 0,
+    "offline_reconciliation_output": "Checked 220 packages in 25ms",
+    "dependency_check_exit": 0,
+    "dependency_check_output": "Using Python 3.12.15 environment at: build/runtime/work/expanded-provenance-python312\nChecked 220 packages in 1ms\nAll installed packages are compatible"
+  },
+  "original_inputs_and_modes": {
+    "uv.lock": {
+      "bytes_equal": true,
+      "mode_equal": true
+    },
+    "pyproject.toml": {
+      "bytes_equal": true,
+      "mode_equal": true
+    },
+    "package-lock.json": {
+      "bytes_equal": true,
+      "mode_equal": true
+    },
+    "package.json": {
+      "bytes_equal": true,
+      "mode_equal": true
+    },
+    ".python-version": {
+      "bytes_equal": true,
+      "mode_equal": true
+    }
+  },
+  "original_wrapper_failure": {
+    "native_operation_completed": true,
+    "terminal_shell_exit": 1,
+    "reason": "zsh readonly status variable after uv completed; not a uv failure",
+    "replayed_install": false,
+    "owned_log": "expanded-source-provenance-native-supply-20261010T0548Z.log",
+    "subsequent_independent_native_reconciliation_proved": true
+  },
+  "retained_previous_offline_hook_failure": true,
+  "full_repository_hook_passed": false,
+  "full_hook_next_prerequisite": "Exact native Node workspace supplies and non-mutating admission for the original multi-package hook; do not let its setup rewrite shared Git hooks or format foreign source.",
+  "vendor_activation": false,
+  "production_model_or_services_changed": false,
+  "new_runtime_created": false,
+  "foreign_serena_preserved": true,
+  "no_owned_sync_process_remaining": true,
+  "no_model_inference": true,
+  "retention_consumer": "Q7.6 locked native gates and Q7.5 exact source upgrade/rollback; original failed receipts remain required."
+}

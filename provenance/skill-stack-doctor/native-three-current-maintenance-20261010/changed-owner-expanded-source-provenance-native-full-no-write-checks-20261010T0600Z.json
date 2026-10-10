@@ -1,0 +1,125 @@
+{
+  "subject": "Nine exact native no-write checks after original locked supply recovery",
+  "observed_utc": "2026-10-10T05:58:51.211134+00:00",
+  "source_commit": "bcc68c9fac3e3296fe3fb96426cb9a80f2317576",
+  "python": "3.12.15",
+  "node": "26.11.1",
+  "npm": "12.2.0",
+  "selected_native_workspaces": [
+    "hindsight-control-plane",
+    "hindsight-clients/typescript",
+    "hindsight-all-npm"
+  ],
+  "native_npm_ci_exit": 0,
+  "native_npm_ci_added_packages": 1011,
+  "native_npm_ci_seconds": 11,
+  "native_check_results": [
+    {
+      "native_check": "Ruff check",
+      "exit": 0,
+      "log": "expanded-source-provenance-native-full-ruff-check-20261010T0558Z.log",
+      "complete_log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "mode": "0o600"
+    },
+    {
+      "native_check": "Ruff format check",
+      "exit": 0,
+      "log": "expanded-source-provenance-native-full-ruff-format-20261010T0558Z.log",
+      "complete_log_sha256": "71828415ae7956717bbef7f9bd1683393e137b6b7b3f2ae381407f4327456e23",
+      "mode": "0o600"
+    },
+    {
+      "native_check": "ty api",
+      "exit": 0,
+      "log": "expanded-source-provenance-native-full-ty-api-20261010T0559Z.log",
+      "complete_log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "mode": "0o600"
+    },
+    {
+      "native_check": "ty dev and benchmarks",
+      "exit": 0,
+      "log": "expanded-source-provenance-native-full-ty-dev-20261010T0559Z.log",
+      "complete_log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "mode": "0o600"
+    },
+    {
+      "native_check": "ty embed",
+      "exit": 0,
+      "log": "expanded-source-provenance-native-full-ty-embed-20261010T0559Z.log",
+      "complete_log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "mode": "0o600"
+    },
+    {
+      "native_check": "ESLint control plane",
+      "exit": 0,
+      "log": "expanded-source-provenance-native-full-eslint-20261010T0558Z.log",
+      "complete_log_sha256": "095b782b05a514553e139aa5cef53037105ba9b55f435c1228c7fdfc59572644",
+      "mode": "0o600"
+    },
+    {
+      "native_check": "Prettier control plane",
+      "exit": 0,
+      "log": "expanded-source-provenance-native-full-prettier-control-plane-20261010T0558Z.log",
+      "complete_log_sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+      "mode": "0o600"
+    },
+    {
+      "native_check": "Prettier TS client",
+      "exit": 0,
+      "log": "expanded-source-provenance-native-full-prettier-ts-client-20261010T0559Z.log",
+      "complete_log_sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+      "mode": "0o600"
+    },
+    {
+      "native_check": "Prettier all-npm",
+      "exit": 0,
+      "log": "expanded-source-provenance-native-full-prettier-all-npm-20261010T0559Z.log",
+      "complete_log_sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+      "mode": "0o600"
+    }
+  ],
+  "ruff_formatted_files": 1068,
+  "eslint_errors": 0,
+  "eslint_warnings": 201,
+  "complete_preimages_preserved": {
+    "package-lock.json": {
+      "bytes_equal": true,
+      "mode_equal": true
+    },
+    "package.json": {
+      "bytes_equal": true,
+      "mode_equal": true
+    },
+    "uv.lock": {
+      "bytes_equal": true,
+      "mode_equal": true
+    },
+    ".python-version": {
+      "bytes_equal": true,
+      "mode_equal": true
+    },
+    ".serena/project.yml": {
+      "bytes_equal": true,
+      "mode_equal": true
+    },
+    ".serena/.gitignore": {
+      "bytes_equal": true,
+      "mode_equal": true
+    },
+    ".serena/project.local.yml": {
+      "bytes_equal": true,
+      "mode_equal": true
+    }
+  },
+  "git_tracked_source_changes": 0,
+  "shared_git_hooks_configuration_changed": false,
+  "native_root_prepare_executed": false,
+  "install_scripts_executed": false,
+  "full_original_mutating_hook_passed": false,
+  "claim": "The original ESLint/Prettier/Ruff/type tools accept the complete same selected package scopes with no-write options. Do not represent this as the original mutating lint.sh hook passing or whole production acceptance.",
+  "model_inference_replayed": false,
+  "production_changed": false,
+  "retained_prior_failed_offline_hook": true,
+  "next_action": "Retire exact consumed npm supplies after native lock/advisory observation; retain the existing Python qualification environment for Q7.5/Q7.6 actual-source reproductions.",
+  "retention_consumer": "Q7.6 no-write native check qualification and upstream contribution review; raw command logs retained."
+}

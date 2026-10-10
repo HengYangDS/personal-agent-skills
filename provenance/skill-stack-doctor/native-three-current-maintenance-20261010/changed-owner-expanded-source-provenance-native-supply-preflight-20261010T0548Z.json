@@ -1,0 +1,850 @@
+{
+  "subject": "Native frozen source-qualification supply; not host or production migration",
+  "observed_utc": "2026-10-10T05:45:42.927429+00:00",
+  "source": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance",
+  "target_parent": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work",
+  "target_environment": "/Users/yheng/projects/hindsight-worktrees/20261010-expanded-source-provenance/build/runtime/work/expanded-provenance-python312",
+  "source_commit": "bcc68c9fac3e3296fe3fb96426cb9a80f2317576",
+  "protected_inputs": {
+    "uv.lock": {
+      "sha256": "666a5412fc05a85c2c967c510197ec7830a9b809ccb0323f52104ca25be77ae7",
+      "mode": "0o644"
+    },
+    "pyproject.toml": {
+      "sha256": "4310866acf638e7e4917bf1a98a5593b3a3e60de30b0ca0bd23ff7174e25c71c",
+      "mode": "0o644"
+    },
+    "package-lock.json": {
+      "sha256": "faa2e6923b7af5fd1587bebe7e06e4e62975130e2b0e639e4b6ab388d0c60b99",
+      "mode": "0o644"
+    },
+    "package.json": {
+      "sha256": "cb2dc56a1a4a1b6c386e81ebfcb33fa1eefa909ad5da06175f0adfdf4a977534",
+      "mode": "0o644"
+    },
+    ".python-version": {
+      "sha256": "49a506dd32096b010d75205acf3430c9ae6c40351888129499e5a5e487126c93",
+      "mode": "0o644"
+    }
+  },
+  "preserved": [
+    ".serena/",
+    "production API 9077",
+    "Control Plane 19077",
+    "native user configs and credentials",
+    "source/history and failed receipts"
+  ],
+  "uncontrolled_source_paths": [
+    ".serena/.gitignore",
+    ".serena/project.yml"
+  ],
+  "python": "3.12.15",
+  "python_selection": "explicit existing environment executable; do not follow .python-version 3.11",
+  "existing_package_count": 199,
+  "existing_packages": [
+    {
+      "name": "aiofile",
+      "version": "3.9.0"
+    },
+    {
+      "name": "aiohappyeyeballs",
+      "version": "2.6.1"
+    },
+    {
+      "name": "aiohttp",
+      "version": "3.14.3"
+    },
+    {
+      "name": "aiohttp-retry",
+      "version": "2.9.1"
+    },
+    {
+      "name": "aiosignal",
+      "version": "1.4.0"
+    },
+    {
+      "name": "alembic",
+      "version": "1.17.1"
+    },
+    {
+      "name": "annotated-doc",
+      "version": "0.0.4"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.7.0"
+    },
+    {
+      "name": "anthropic",
+      "version": "0.75.0"
+    },
+    {
+      "name": "anyio",
+      "version": "4.14.2"
+    },
+    {
+      "name": "asgiref",
+      "version": "3.11.0"
+    },
+    {
+      "name": "asyncpg",
+      "version": "0.30.0"
+    },
+    {
+      "name": "attrs",
+      "version": "25.4.0"
+    },
+    {
+      "name": "authlib",
+      "version": "1.6.12"
+    },
+    {
+      "name": "beartype",
+      "version": "0.22.5"
+    },
+    {
+      "name": "beautifulsoup4",
+      "version": "4.14.2"
+    },
+    {
+      "name": "boto3",
+      "version": "1.43.108"
+    },
+    {
+      "name": "botocore",
+      "version": "1.43.108"
+    },
+    {
+      "name": "cachetools",
+      "version": "6.2.1"
+    },
+    {
+      "name": "caio",
+      "version": "0.9.25"
+    },
+    {
+      "name": "certifi",
+      "version": "2025.10.5"
+    },
+    {
+      "name": "cffi",
+      "version": "2.0.0"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.4.4"
+    },
+    {
+      "name": "claude-agent-sdk",
+      "version": "0.2.87"
+    },
+    {
+      "name": "click",
+      "version": "8.1.8"
+    },
+    {
+      "name": "cobble",
+      "version": "0.1.4"
+    },
+    {
+      "name": "cohere",
+      "version": "5.20.1"
+    },
+    {
+      "name": "coloredlogs",
+      "version": "15.0.1"
+    },
+    {
+      "name": "croniter",
+      "version": "6.2.2"
+    },
+    {
+      "name": "cryptography",
+      "version": "50.0.0"
+    },
+    {
+      "name": "cyclopts",
+      "version": "4.2.2"
+    },
+    {
+      "name": "dateparser",
+      "version": "1.4.2"
+    },
+    {
+      "name": "defusedxml",
+      "version": "0.7.1"
+    },
+    {
+      "name": "distro",
+      "version": "1.9.0"
+    },
+    {
+      "name": "dnspython",
+      "version": "2.8.0"
+    },
+    {
+      "name": "docker",
+      "version": "7.1.0"
+    },
+    {
+      "name": "docstring-parser",
+      "version": "0.17.0"
+    },
+    {
+      "name": "docutils",
+      "version": "0.22.3"
+    },
+    {
+      "name": "email-validator",
+      "version": "2.3.0"
+    },
+    {
+      "name": "et-xmlfile",
+      "version": "2.0.0"
+    },
+    {
+      "name": "exceptiongroup",
+      "version": "1.3.0"
+    },
+    {
+      "name": "execnet",
+      "version": "2.1.2"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.136.3"
+    },
+    {
+      "name": "fastapi-cli",
+      "version": "0.0.16"
+    },
+    {
+      "name": "fastapi-cloud-cli",
+      "version": "0.3.1"
+    },
+    {
+      "name": "fastar",
+      "version": "0.11.0"
+    },
+    {
+      "name": "fastavro",
+      "version": "1.12.1"
+    },
+    {
+      "name": "fastmcp",
+      "version": "3.2.0"
+    },
+    {
+      "name": "fastuuid",
+      "version": "0.14.0"
+    },
+    {
+      "name": "filelock",
+      "version": "3.20.3"
+    },
+    {
+      "name": "flatbuffers",
+      "version": "25.12.19"
+    },
+    {
+      "name": "frozenlist",
+      "version": "1.8.0"
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0"
+    },
+    {
+      "name": "github-copilot-sdk",
+      "version": "1.0.11"
+    },
+    {
+      "name": "google-auth",
+      "version": "2.56.3"
+    },
+    {
+      "name": "google-genai",
+      "version": "2.18.1"
+    },
+    {
+      "name": "googleapis-common-protos",
+      "version": "1.75.0"
+    },
+    {
+      "name": "greenlet",
+      "version": "3.2.4"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0"
+    },
+    {
+      "name": "h2",
+      "version": "4.4.1"
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.3.2"
+    },
+    {
+      "name": "hindsight-api-slim",
+      "version": "0.10.3"
+    },
+    {
+      "name": "hindsight-client",
+      "version": "0.10.3"
+    },
+    {
+      "name": "hpack",
+      "version": "4.2.0"
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9"
+    },
+    {
+      "name": "httptools",
+      "version": "0.7.1"
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1"
+    },
+    {
+      "name": "httpx-sse",
+      "version": "0.4.3"
+    },
+    {
+      "name": "huggingface-hub",
+      "version": "1.6.0"
+    },
+    {
+      "name": "humanfriendly",
+      "version": "10.0"
+    },
+    {
+      "name": "hyperframe",
+      "version": "6.1.0"
+    },
+    {
+      "name": "idna",
+      "version": "3.15"
+    },
+    {
+      "name": "importlib-metadata",
+      "version": "8.5.0"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.0"
+    },
+    {
+      "name": "jaraco-classes",
+      "version": "3.4.0"
+    },
+    {
+      "name": "jaraco-context",
+      "version": "6.1.2"
+    },
+    {
+      "name": "jaraco-functools",
+      "version": "4.3.0"
+    },
+    {
+      "name": "jinja2",
+      "version": "3.1.6"
+    },
+    {
+      "name": "jiter",
+      "version": "0.12.0"
+    },
+    {
+      "name": "jmespath",
+      "version": "1.1.0"
+    },
+    {
+      "name": "json-repair",
+      "version": "0.63.2"
+    },
+    {
+      "name": "jsonref",
+      "version": "1.1.0"
+    },
+    {
+      "name": "jsonschema",
+      "version": "4.23.0"
+    },
+    {
+      "name": "jsonschema-path",
+      "version": "0.3.4"
+    },
+    {
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1"
+    },
+    {
+      "name": "keyring",
+      "version": "25.6.0"
+    },
+    {
+      "name": "litellm",
+      "version": "1.104.0"
+    },
+    {
+      "name": "lxml",
+      "version": "6.1.0"
+    },
+    {
+      "name": "magika",
+      "version": "0.6.3"
+    },
+    {
+      "name": "mako",
+      "version": "1.4.3"
+    },
+    {
+      "name": "mammoth",
+      "version": "1.11.0"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.0.0"
+    },
+    {
+      "name": "markdownify",
+      "version": "1.2.2"
+    },
+    {
+      "name": "markitdown",
+      "version": "0.1.5b1"
+    },
+    {
+      "name": "markupsafe",
+      "version": "3.0.3"
+    },
+    {
+      "name": "mcp",
+      "version": "1.28.1"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2"
+    },
+    {
+      "name": "more-itertools",
+      "version": "10.8.0"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0"
+    },
+    {
+      "name": "multidict",
+      "version": "6.9.1"
+    },
+    {
+      "name": "numpy",
+      "version": "2.3.4"
+    },
+    {
+      "name": "obstore",
+      "version": "0.8.2"
+    },
+    {
+      "name": "onnxruntime",
+      "version": "1.20.1"
+    },
+    {
+      "name": "openai",
+      "version": "2.24.0"
+    },
+    {
+      "name": "openapi-pydantic",
+      "version": "0.5.1"
+    },
+    {
+      "name": "openpyxl",
+      "version": "3.1.5"
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.44.0"
+    },
+    {
+      "name": "opentelemetry-exporter-otlp-proto-common",
+      "version": "1.44.0"
+    },
+    {
+      "name": "opentelemetry-exporter-otlp-proto-http",
+      "version": "1.44.0"
+    },
+    {
+      "name": "opentelemetry-exporter-prometheus",
+      "version": "0.65b0"
+    },
+    {
+      "name": "opentelemetry-instrumentation",
+      "version": "0.65b0"
+    },
+    {
+      "name": "opentelemetry-instrumentation-asgi",
+      "version": "0.65b0"
+    },
+    {
+      "name": "opentelemetry-instrumentation-fastapi",
+      "version": "0.65b0"
+    },
+    {
+      "name": "opentelemetry-proto",
+      "version": "1.44.0"
+    },
+    {
+      "name": "opentelemetry-sdk",
+      "version": "1.44.0"
+    },
+    {
+      "name": "opentelemetry-semantic-conventions",
+      "version": "0.65b0"
+    },
+    {
+      "name": "opentelemetry-util-http",
+      "version": "0.65b0"
+    },
+    {
+      "name": "orjson",
+      "version": "3.12.0"
+    },
+    {
+      "name": "packaging",
+      "version": "25.0"
+    },
+    {
+      "name": "pandas",
+      "version": "2.3.3"
+    },
+    {
+      "name": "pathable",
+      "version": "0.4.4"
+    },
+    {
+      "name": "pdfminer-six",
+      "version": "20251230"
+    },
+    {
+      "name": "pdfplumber",
+      "version": "0.11.9"
+    },
+    {
+      "name": "pg0-embedded",
+      "version": "0.15.2"
+    },
+    {
+      "name": "pgvector",
+      "version": "0.4.1"
+    },
+    {
+      "name": "pillow",
+      "version": "12.3.0"
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.5.0"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.6.0"
+    },
+    {
+      "name": "prometheus-client",
+      "version": "0.23.1"
+    },
+    {
+      "name": "propcache",
+      "version": "0.4.1"
+    },
+    {
+      "name": "protobuf",
+      "version": "7.35.1"
+    },
+    {
+      "name": "psycopg2-binary",
+      "version": "2.9.11"
+    },
+    {
+      "name": "py-key-value-aio",
+      "version": "0.4.4"
+    },
+    {
+      "name": "pyasn1",
+      "version": "0.6.4"
+    },
+    {
+      "name": "pyasn1-modules",
+      "version": "0.4.2"
+    },
+    {
+      "name": "pycparser",
+      "version": "2.23"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.12.5"
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.41.5"
+    },
+    {
+      "name": "pydantic-extra-types",
+      "version": "2.11.1"
+    },
+    {
+      "name": "pydantic-settings",
+      "version": "2.14.2"
+    },
+    {
+      "name": "pygments",
+      "version": "2.20.0"
+    },
+    {
+      "name": "pyjwt",
+      "version": "2.15.1"
+    },
+    {
+      "name": "pypdfium2",
+      "version": "5.4.0"
+    },
+    {
+      "name": "pyperclip",
+      "version": "1.11.0"
+    },
+    {
+      "name": "pytest",
+      "version": "9.0.3"
+    },
+    {
+      "name": "pytest-asyncio",
+      "version": "1.3.0"
+    },
+    {
+      "name": "pytest-rerunfailures",
+      "version": "16.1"
+    },
+    {
+      "name": "pytest-timeout",
+      "version": "2.4.0"
+    },
+    {
+      "name": "pytest-xdist",
+      "version": "3.8.0"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0"
+    },
+    {
+      "name": "python-dotenv",
+      "version": "1.2.2"
+    },
+    {
+      "name": "python-multipart",
+      "version": "0.0.32"
+    },
+    {
+      "name": "python-pptx",
+      "version": "1.0.2"
+    },
+    {
+      "name": "pytz",
+      "version": "2025.2"
+    },
+    {
+      "name": "pyyaml",
+      "version": "6.0.3"
+    },
+    {
+      "name": "referencing",
+      "version": "0.36.2"
+    },
+    {
+      "name": "regex",
+      "version": "2026.9.3"
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2"
+    },
+    {
+      "name": "rich",
+      "version": "14.2.0"
+    },
+    {
+      "name": "rich-rst",
+      "version": "1.3.2"
+    },
+    {
+      "name": "rich-toolkit",
+      "version": "0.15.1"
+    },
+    {
+      "name": "rignore",
+      "version": "0.7.6"
+    },
+    {
+      "name": "rpds-py",
+      "version": "0.28.0"
+    },
+    {
+      "name": "ruff",
+      "version": "0.14.9"
+    },
+    {
+      "name": "s3transfer",
+      "version": "0.19.2"
+    },
+    {
+      "name": "sentry-sdk",
+      "version": "2.44.0"
+    },
+    {
+      "name": "shellingham",
+      "version": "1.5.4"
+    },
+    {
+      "name": "six",
+      "version": "1.17.0"
+    },
+    {
+      "name": "sniffio",
+      "version": "1.3.1"
+    },
+    {
+      "name": "soupsieve",
+      "version": "2.9.2"
+    },
+    {
+      "name": "sqlalchemy",
+      "version": "2.0.44"
+    },
+    {
+      "name": "sse-starlette",
+      "version": "3.0.3"
+    },
+    {
+      "name": "starlette",
+      "version": "1.3.1"
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0"
+    },
+    {
+      "name": "tenacity",
+      "version": "9.1.2"
+    },
+    {
+      "name": "testcontainers",
+      "version": "4.14.1"
+    },
+    {
+      "name": "tiktoken",
+      "version": "0.12.0"
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.22.2"
+    },
+    {
+      "name": "toktok-rs",
+      "version": "0.1.3"
+    },
+    {
+      "name": "tqdm",
+      "version": "4.67.1"
+    },
+    {
+      "name": "ty",
+      "version": "0.0.84"
+    },
+    {
+      "name": "typer",
+      "version": "0.20.0"
+    },
+    {
+      "name": "types-requests",
+      "version": "2.32.4.20260107"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.15.0"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.2"
+    },
+    {
+      "name": "tzdata",
+      "version": "2025.2"
+    },
+    {
+      "name": "tzlocal",
+      "version": "5.3.1"
+    },
+    {
+      "name": "uncalled-for",
+      "version": "0.2.0"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.38.0"
+    },
+    {
+      "name": "uvloop",
+      "version": "0.22.1"
+    },
+    {
+      "name": "watchfiles",
+      "version": "1.1.1"
+    },
+    {
+      "name": "websockets",
+      "version": "15.0.1"
+    },
+    {
+      "name": "wrapt",
+      "version": "1.17.3"
+    },
+    {
+      "name": "wsproto",
+      "version": "1.3.2"
+    },
+    {
+      "name": "xlrd",
+      "version": "2.0.2"
+    },
+    {
+      "name": "xlsxwriter",
+      "version": "3.2.9"
+    },
+    {
+      "name": "yarl",
+      "version": "1.22.0"
+    },
+    {
+      "name": "zipp",
+      "version": "3.23.0"
+    }
+  ],
+  "dry_run": "uv sync --frozen --offline --python <exact existing Python> --dry-run from exact Hindsight contribution root; 23 packages and two local distribution replacements, no environment replacement",
+  "effect": "Native uv frozen sync in existing admitted qualification environment only",
+  "deadline_seconds": 300,
+  "owned_cleanup": "gtimeout process-group deadline with 10-second TERM-to-KILL grace; collect exact session",
+  "no_second_runtime": true,
+  "no_model_inference": true,
+  "no_vendor_or_lock_edit": true,
+  "retention_consumer": "Q7.6 native lint supply qualification and Q7.5 upgrade/rollback; keep required failed preflight and original packages until successor released"
+}

@@ -1,0 +1,13 @@
+{
+  "subject": "Correction of unproved preview-writer diagnosis",
+  "observed_utc": "2026-10-10T06:09:27.374653+00:00",
+  "supersedes_diagnostic_claim": "frontier-native-page-observer-clarification-20261010T0610Z.json",
+  "unproved_claim": "The intermediate original-equality aggregation used a non-bool overloaded equality result.",
+  "correction": "That cause was not established and is withdrawn. The writer assertion alone does not identify which equality failed. Actual saved before/after model and history are fully equal; later readback shows all six complete authored originals/tags/retain_params equal and zero changed document projection fields. No claim of source mutation or a Hindsight data defect is supported. The during-run configuration equality was not independently preserved and remains unproved for that first preview.",
+  "model_and_history_preservation_proved": true,
+  "six_originals_later_readback_equal": true,
+  "configuration_during_first_preview_equality": "unproved",
+  "original_native_preview_rejected": true,
+  "no_inference_replayed": true,
+  "retention_consumer": "Q1.5 exact diagnostics and failure-evidence qualification; original failed writer and erroneous diagnostic retained."
+}
