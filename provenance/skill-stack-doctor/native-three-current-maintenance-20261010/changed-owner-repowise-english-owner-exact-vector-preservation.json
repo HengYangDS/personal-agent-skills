@@ -1,0 +1,19 @@
+{
+  "observed_at_utc": "2026-10-10T00:21:28.324761+00:00",
+  "native_read_only_comparison": "Original LanceDBVectorStore table current versus checkout339; exact row-value equality, no JSON hash format assumption",
+  "current_version": 340,
+  "baseline_version": 339,
+  "baseline_rows": 15886,
+  "current_rows": 15886,
+  "protected_rows": 15882,
+  "protected_ids_equal": true,
+  "protected15882_rows_equal": true,
+  "changed_protected_row_count": 0,
+  "current_selected_changes": [
+    "repo_overview:hermes-agent",
+    "onboarding:onboarding/key_concepts"
+  ],
+  "caller_hash_qualification": "Prior 0020Z computed a new JSON serialization rather than the inherited exact hash recipe; its hash inequality alone did not prove changed vectors.",
+  "no_embedding_or_restore": true,
+  "whole_goal_complete": false
+}

@@ -172,8 +172,18 @@ The overview's shared configuration/session sentence is accepted only within
 one `(connection, profile)` owner, not across independent backends; native
 source declares remote `state.db` ownership. MemoryProvider/toolset coverage,
 the whole CLI lifecycle, whole-index freshness/provenance, real consent and
-warm-Codex discovery remain open. Current numeric-vector/store preservation
-still awaits the original writer's exact public receipt, not Root private reads.
+warm-Codex discovery remain open. The original writer's current four-vector
+receipt is now absorbed: all content-prefix hashes agree independently; all
+four vectors are finite, nonzero and 4,096-dimensional by its native report.
+Its exact read-only table339-to340 comparison preserves all 15,882 nonselected
+row values and IDs; only the two intended page rows change. The preceding
+JSON-serialization hash mismatch is retained as a caller failure, not vector
+loss. Root does not read those private/live tables. The attempted
+`get_context(targets=["onboarding/key_concepts"], include=["full_doc"])` returned
+`Target not found` despite transport exit 0. This is an unsupported caller
+target: the original tool accepts file/module/symbol targets, not arbitrary
+wiki page IDs. It does not establish missing page content or justify guessed
+retries, expanded tools or another service.
 
 Native overview/key-concept complete-source
 selection is qualified without increasing the 48,000-token evidence budget;
@@ -201,8 +211,10 @@ and native scratch recovery/cleanup are now closed at their declared boundaries.
 MEMORY has released its native cutover request. Complete current overview v5
 and Key Concepts v4 now qualify the supported English style and corrected
 gateway/PM boundaries; actual original service returns the exact overview.
-The original writer supplies current vector/preservation/cleanup evidence and
-finishes the genuine useful-task/consent journey. Keep state ownership scoped
+The current four-vector and exact nonselected-row preservation receipts are
+absorbed at their public owner boundaries. The original writer finishes the
+genuine useful-task/consent journey and releases exact recovery through its
+declared consumer. Keep state ownership scoped
 to `(connection, profile)`; do not regenerate valid pages for Root's retracted
 PM false positive or repeat accepted vector repair, recovery or lifecycle.
 Preserve `getting_started`; do not re-run unchanged How It Works until a genuinely

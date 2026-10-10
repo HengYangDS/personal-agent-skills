@@ -1,0 +1,33 @@
+{
+  "observed_at_utc": "2026-10-10T00:18:47.054474+00:00",
+  "actual_native_ToolHive_MCP_results": {
+    "overview": {
+      "native_isError": false,
+      "bytes": 10096,
+      "sha256": "59ab7342eb9f8ef3ec6e58dc51a2f0df4f323c09cd4e21aa3954cb3689e4b247",
+      "expected_sha256": "59ab7342eb9f8ef3ec6e58dc51a2f0df4f323c09cd4e21aa3954cb3689e4b247",
+      "complete_current_body_equal": true
+    },
+    "onboarding": {
+      "native_isError": false,
+      "target": "onboarding/key_concepts",
+      "actual_result": {
+        "_meta": {
+          "embedder_degraded": false,
+          "index_age_days": 0,
+          "indexed_commit": "5ccb59b09523"
+        },
+        "targets": {
+          "onboarding/key_concepts": {
+            "error": "Target not found: 'onboarding/key_concepts'"
+          }
+        }
+      },
+      "full_body_available": false,
+      "qualified_limit": "Native get_context path did not resolve the onboarding page; does not imply source or vector loss."
+    }
+  },
+  "overview_full_read_accepted": true,
+  "onboarding_full_read_accepted": false,
+  "whole_goal_complete": false
+}
