@@ -1,0 +1,36 @@
+{
+  "observed_at_utc": "2026-10-10T00:35:28.558798+00:00",
+  "checks": [
+    {
+      "command": [
+        "/opt/homebrew/bin/brew",
+        "outdated",
+        "--greedy",
+        "--json=v2"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"formulae\": [],\n  \"casks\": []\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/brew",
+        "doctor"
+      ],
+      "exit": 0,
+      "stdout": "Your system is ready to brew.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/mas",
+        "outdated"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "limits": "Manager catalog/diagnostics only; active Apps,guest/source/current-window acceptance remain separate",
+  "whole_goal_complete": false
+}

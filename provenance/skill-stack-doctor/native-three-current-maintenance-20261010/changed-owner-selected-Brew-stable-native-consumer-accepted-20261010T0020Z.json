@@ -1,0 +1,110 @@
+{
+  "observed_at_utc": "2026-10-10T00:16:59.627760+00:00",
+  "accepted": "native CLI binaries, Ruff representative check, uv native Python resolution, existing tool listing, Hermes314 and RepoWise312 interpreter imports",
+  "checks": [
+    {
+      "command": [
+        "/opt/homebrew/bin/uv",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "uv 0.13.0 (Homebrew 2026-10-09 aarch64-apple-darwin)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/ruff",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "ruff 0.17.0\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/codex",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "codex-cli 0.162.1\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/ruff",
+        "check",
+        "--isolated",
+        "--no-cache",
+        "--select",
+        "F",
+        "--stdin-filename",
+        "native-acceptance.py",
+        "-"
+      ],
+      "exit": 0,
+      "stdout": "All checks passed!\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/uv",
+        "python",
+        "find",
+        "--no-python-downloads",
+        "3.12"
+      ],
+      "exit": 0,
+      "stdout": "/opt/homebrew/opt/python@3.12/bin/python3.12\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/uv",
+        "python",
+        "find",
+        "--no-python-downloads",
+        "--project",
+        "/Users/yheng/.hermes/hermes-agent",
+        "3.14"
+      ],
+      "exit": 0,
+      "stdout": "/Users/yheng/.hermes/hermes-agent/.venv/bin/python\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/uv",
+        "tool",
+        "list"
+      ],
+      "exit": 0,
+      "stdout": "agent-reach v1.5.0\n- agent-reach\narize-phoenix v20.20.0\n- arize-phoenix\n- phoenix\nbilibili-cli v0.6.2\n- bili\nbrowser-use v0.13.11\n- browser\n- browser-use\n- browser-use-tui\n- browseruse\n- bu\ncisco-ai-skill-scanner v2.2.2\n- skill-scanner\n- skill-scanner-api\n- skill-scanner-pre-commit\ncli-anything-hub v0.4.1\n- cli-hub\ncode-review-graph v2.3.9\n- code-review-graph\n- crg-daemon\ndiff-cover v10.6.0\n- diff-cover\n- diff-quality\nfiles-to-prompt v0.6\n- files-to-prompt\ngraphifyy v0.9.83\n- graphify\n- graphify-mcp\nhindsight-embed v0.10.3\n- hindsight-admin\n- hindsight-api\n- hindsight-embed\n- hindsight-local-mcp\n- hindsight-worker\ninspect-ai v0.3.278\n- inspect\nlaya-apple v1.6.3\n- laya-apple\nmarkitdown v0.1.8\n- markitdown\nmlx-audio v0.5.8\n- mlx_audio.convert\n- mlx_audio.music.generate\n- mlx_audio.server\n- mlx_audio.sts.generate\n- mlx_audio.stt.generate\n- mlx_audio.tts.generate\nopenevolve v0.4.0\n- openevolve-run\nrdt-cli v0.4.1\n- rdt\nrepowise v0.55.0\n- repowise\n- repowise-augment\n- repowise-rewrite\nsemantica v0.7.0\n- semantica\n- semantica-explorer\n- semantica-mcp\n- semantica-server\n- semantica-worker\nserena-agent v1.7.0\n- serena\n- serena-agent\n- serena-hooks\nsqlmesh v0.236.3\n- sqlmesh\n- sqlmesh_cicd\n- sqlmesh_dbt\n- sqlmesh_lsp\ntwitter-cli v0.8.5\n- twitter\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/Users/yheng/.hermes/hermes-agent/.venv/bin/python",
+        "-c",
+        "import sys,ssl,sqlite3,importlib.metadata,json; print(json.dumps({\"version\":sys.version,\"base_prefix\":sys.base_prefix,\"openssl\":ssl.OPENSSL_VERSION,\"sqlite\":sqlite3.sqlite_version,\"httpx\":importlib.metadata.version(\"httpx\")}))"
+      ],
+      "exit": 0,
+      "stdout": "{\"version\": \"3.14.8 (main, Sep 30 2026, 17:55:09) [Clang 21.0.0 (clang-2100.3.34.2)]\", \"base_prefix\": \"/opt/homebrew/opt/python@3.14/Frameworks/Python.framework/Versions/3.14\", \"openssl\": \"OpenSSL 4.0.3 29 Sep 2026\", \"sqlite\": \"3.53.4\", \"httpx\": \"0.28.1\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/Users/yheng/Library/Application Support/uv/tools/repowise/bin/python",
+        "-c",
+        "import sys,importlib.metadata,json;print(json.dumps({\"python\":sys.version,\"repowise\":importlib.metadata.version(\"repowise\")}))"
+      ],
+      "exit": 0,
+      "stdout": "{\"python\": \"3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.0.0 (clang-2100.3.34.2)]\", \"repowise\": \"0.55.0\"}\n",
+      "stderr": ""
+    }
+  ],
+  "protected_project_locks_unchanged": true,
+  "active_UI_or_all_projects_requalified": false,
+  "no_session_restart": true,
+  "no_default_python315_promotion": true,
+  "whole_goal_complete": false
+}

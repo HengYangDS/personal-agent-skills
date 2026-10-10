@@ -1,0 +1,34 @@
+{
+  "observed_at_utc": "2026-10-10T00:15:17.109333+00:00",
+  "owner": "Homebrew/core and Homebrew/cask existing installations",
+  "targets": {
+    "uv": [
+      "0.12.24",
+      "0.13.0"
+    ],
+    "ruff": [
+      "0.16.10",
+      "0.17.0"
+    ],
+    "python@3.14": [
+      "3.14.8_1",
+      "3.14.8_2"
+    ],
+    "codex_cli": [
+      "0.162.0",
+      "0.162.1"
+    ]
+  },
+  "unchanged_locked_consumer_paths": {
+    "/Users/yheng/.hermes/hermes-agent/.python-version": "a876e0b10411037a012498b9fe18d9bc1df32ed8b722a13564dc944ddcfd9135",
+    "/Users/yheng/.hermes/hermes-agent/pyproject.toml": "cadde2f6a92574d292103f43abf66408b1d841cd9ea332ca7f3e3dfc5dcc87fd",
+    "/Users/yheng/.hermes/hermes-agent/uv.lock": "2bc4db483e9cba927cd7147f9ccbb09635f85bb3f1f36d6e9d51d06b65d1c67e",
+    "/Users/yheng/.hermes/hermes-agent/package-lock.json": "9934677654ce672900b0946898cc28c73671f75896862b5768c24cca84776ccd"
+  },
+  "scope": "Native existing package upgrade only; no active App restart, no environment sync, no project edits; retain old kegs until consumer checks",
+  "release_notes_reviewed": true,
+  "uv_default315_does_not_change_existing312_314_locks": true,
+  "ruff_project_exact01510_not_replaced": true,
+  "no_zap": true,
+  "deadline_seconds": 600
+}

@@ -1,0 +1,345 @@
+
+--- /Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/core/generation/onboarding/subkinds/how_it_works.py ---
+157: def _collect_flows(signals: OnboardingSignals) -> list[FlowTrace]:
+158:     """Pull execution flows from the graph builder (best-effort)."""
+159:     try:
+160:         report = signals.graph_builder.execution_flows()
+161:     except Exception as exc:
+162:         log.warning(
+163:             "how_it_works_execution_flows_unavailable",
+164:             error=str(exc),
+165:             error_type=type(exc).__name__,
+166:         )
+167:         return []
+168:     if not report or not hasattr(report, "flows"):
+169:         return []
+170: 
+171:     flows: list[tuple[int, int, int, float, str, FlowTrace]] = []
+172:     layers = file_layer_map(signals)
+173:     repo_structure = getattr(signals, "repo_structure", None)
+174:     declared_entry_points = (
+175:         set(orientation_entry_points(repo_structure, limit=12))
+176:         if repo_structure is not None
+177:         else set()
+178:     )
+179:     # ``ExecutionFlow`` names these ``entry_point_id`` and
+180:     # ``entry_point_score``. Read as ``entry_point`` / ``score`` the getattr
+181:     # defaults applied instead of raising, so every page ever generated
+182:     # carried an empty entry point and a zero score on every flow.
+183:     for flow in getattr(report, "flows", [])[:_FLOW_CANDIDATE_LIMIT]:
+184:         trace = list(getattr(flow, "trace", []) or [])
+185:         if len(trace) < _MIN_TRACE_HOPS:
+186:             continue
+187:         entry_point = str(getattr(flow, "entry_point_id", ""))
+188:         entry_path = entry_point.split("::", 1)[0]
+189:         paths = [str(hop).split("::", 1)[0].removeprefix("file:") for hop in trace]
+190:         lifecycle_regions = {
+191:             layers.get(path) or (path.split("/", 1)[0] if "/" in path else "<root>")
+192:             for path in paths
+193:             if path
+194:         }
+195:         candidate = FlowTrace(
+196:             entry_point=entry_point,
+197:             hops=trace[:_TRACE_DISPLAY_HOPS],
+198:             score=float(getattr(flow, "entry_point_score", 0.0) or 0.0),
+199:             lifecycle_breadth=len(lifecycle_regions),
+200:         )
+201:         flows.append(
+202:             (
+203:                 1 if entry_path in declared_entry_points else 0,
+204:                 candidate.lifecycle_breadth,
+205:                 len(trace),
+206:                 candidate.score,
+207:                 candidate.entry_point,
+208:                 candidate,
+209:             )
+210:         )
+211:     flows.sort(key=lambda item: (-item[0], -item[1], -item[2], -item[3], item[4]))
+212:     selected = [item[-1] for item in flows[:_TOP_FLOWS]]
+213:     if selected:
+214:         log.info(
+215:             "onboarding.how_it_works_flows_ranked",
+216:             candidates=len(flows),
+217:             chosen=[
+218:                 {
+219:                     "entry_point": flow.entry_point,
+220:                     "lifecycle_breadth": flow.lifecycle_breadth,
+221:                     "score": flow.score,
+222:                 }
+223:                 for flow in selected
+224:             ],
+225:         )
+226:     return selected
+
+--- /Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/server/mcp_server/tool_flows.py ---
+40: @mcp.tool(
+41:     default=False,
+42:     surface_order=230,
+43:     trust_kind="structural",
+44:     artifact_type="call_path",
+45:     presentation="call_path",
+46:     evidence_basis="inferred",
+47: )
+48: async def get_execution_flows(
+49:     top_n: int = 10,
+50:     max_depth: int = 8,
+51:     entry_point: str | None = None,
+52:     repo: str | None = None,
+53: ) -> dict:
+54:     """Show how the codebase executes: top entry points and their call traces.
+55: 
+56:     Returns scored entry points with BFS call-path traces showing which
+57:     functions are called in sequence and whether the flow crosses
+58:     community boundaries.
+59: 
+60:     Args:
+61:         top_n: Number of top entry points to trace (default 10).
+62:         max_depth: Max trace depth per flow (default 8).
+63:         entry_point: Trace from a specific symbol (overrides top_n scoring).
+64:         repo: Usually omitted.
+65:     """
+66:     if repo == "all":
+
+--- /Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/server/mcp_server/tool_overview/tool.py ---
+54: )
+55: 
+56: 
+57: @mcp.tool(surface_order=80, artifact_type="overview", presentation="overview")
+58: async def get_overview(repo: str | None = None, include: list[str] | None = None) -> dict:
+59:     """Architecture map for an unfamiliar repo — first call when you don't know your way around.
+60: 
+61:     Returns the overview summary, key modules, entry points, architecture
+62:     layers and package dependencies, code health, repo-wide git health, and
+63:     ``next_actions`` (top work for the week and quarter).
+64:     Skip this on subsequent calls — once you have the map, jump straight to
+65:     ``get_context`` / ``get_answer``.
+66: 
+67:     Compact by default: ``content_md`` carries only the overview essay's summary
+68:     section, and the outline, onboarding, ownership and graph blocks ship only
+69:     on request. The response's ``more`` field names them.
+70: 
+71:     Defaults fit 24,000 chars; nonempty ``include`` uses 32,000. Reductions
+72:     carry counts and recovery status in ``_meta``.
+73:     Include-gated blocks are projections, not omissions.
+74: 
+75:     In workspace mode:
+76:     - Omit ``repo`` for the default repo's overview plus a workspace footer.
+77:     - ``repo="all"`` returns the cross-repo topology (co-changes, package deps,
+78:       API contracts) — no single-repo detail.
+79:     - ``repo="<alias>"`` targets one specific repo.
+80: 
+81:     Args:
+82:         repo: Repository alias, path, or ID. Use ``"all"`` for workspace overview.
+83:         include: Opt-in extras, any combination of:
+84:             ``"content"`` — the full overview essay instead of its summary.
+85:             ``"outline"`` — the stored wiki page tree, two rungs deep.
+86:             ``"tour"`` — ``guided_tour`` + ``reading_order`` onboarding walks.
+87:             ``"decisions"`` — ``key_decisions``; ``get_why`` is richer.
+88:             ``"graph"`` — ``community_summary``, code-community clusters.
+89:             ``"ownership"`` — ``knowledge_map``: top 3 owners by files owned.
+90:     """
+91:     if repo == "all":
+92:         return await _workspace_overview()
+93: 
+94:     ctx = await _resolve_repo_context(repo)
+95:     exclude_spec = _get_exclude_spec(ctx.path)
+96:     # Entries beyond the response caps below are persisted, not silently
+97:     # dropped — the response carries an expandable [repowise#<ref>] marker.
+98:     collector = OmissionCollector("get_overview", repo_root=ctx.path)
+99:     async with get_session(ctx.session_factory) as session:
+100:         repository = await _get_repo(session)
+101:         result = await _repo_overview(
+102:             session, repository, exclude_spec, set(include or []), collector
+103:         )
+104: 
+105:         # Made once per session, so this is where the full scope that every
+106:         # other response's compact projection points at is worth its bytes.
+184:     "The stored page tree — the same outline the web app and the "
+185:     "editor extension render. Every 'section' in this response "
+186:     "indexes into it, and 'descendants' is how much sits below an "
+187:     "entry. Two rungs deep; get_context on an entry's target_path "
+188:     "to read it."
+189: )
+190: 
+191: _READING_ORDER_HINT = (
+192:     "Canonical onboarding sequence — read these page_ids in order "
+193:     "via get_context/get_symbol to understand the repo the way a "
+194:     "new contributor would."
+195: )
+
+--- /Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/server/mcp_server/tool_overview/tour.py ---
+15: from repowise.core.persistence.models import Page
+16: 
+17: 
+18: async def _build_reading_order(session: Any, repository: Any) -> list[dict[str, Any]]:
+19:     """Canonical onboarding spine — only slots that actually produced a page."""
+20:     ro_result = await session.execute(
+21:         select(Page).where(
+22:             Page.repository_id == repository.id,
+23:             Page.page_type.in_(["onboarding", *PROMOTED_SLOTS.keys()]),
+24:         )
+25:     )
+26:     slot_to_page: dict[str, Page] = {}
+27:     for p in ro_result.scalars().all():
+28:         if p.page_type == "onboarding":
+29:             slot = (p.target_path or "").rsplit("/", 1)[-1]
+30:         else:
+31:             slot = PROMOTED_SLOTS.get(p.page_type, "")
+32:         if slot and slot not in slot_to_page:
+33:             slot_to_page[slot] = p
+34:     reading_order: list[dict[str, Any]] = []
+35:     for slot in ONBOARDING_ORDER:
+36:         p = slot_to_page.get(slot)
+37:         if p is None:
+38:             continue
+39:         reading_order.append(
+40:             {
+41:                 "order": len(reading_order) + 1,
+42:                 "slot": slot,
+43:                 "title": p.title,
+44:                 "page_id": p.id,
+45:                 "target_path": p.target_path,
+46:                 # Where the page sits in the outline, whose order differs on purpose
+47:                 # from this onboarding curriculum.
+48:                 "section": p.section_number,
+49:             }
+50:         )
+51:     return reading_order
+52: 
+53: 
+75:     result: dict[str, Any],
+76:     sections: dict[str, str | None],
+77:     want_tour: bool,
+78: ) -> None:
+79:     """Attach the layer order always; the tour steps only behind include=["tour"]."""
+80:     try:
+81:         ov_meta = json.loads(overview_page.metadata_json or "{}")
+82:     except (json.JSONDecodeError, TypeError):
+83:         ov_meta = {}
+84:     tour = _dedupe_tour_steps(ov_meta.get("guided_tour") or []) if want_tour else []
+85:     if tour:
+86:         result["guided_tour"] = [
+87:             _tour_step(n, s, sections) for n, s in enumerate(tour, start=1)
+88:         ]
+89:         result["guided_tour_hint"] = (
+90:             "Topology-ordered walk of the codebase: read these page_ids "
+91:             "in order — entry points first, then the files they import, "
+92:             "with infrastructure last. Each step builds on the previous."
+93:         )
+94:     # The KG layers already arrive in stack order under their current names;
+95:     # the stored name list is only the fallback for an index without them.
+96:     architecture = result.setdefault("architecture", {})
+97:     # Filter on the stable id where the names pair with it one to one; a
+98:     # model-given name ("Automated Test Suites") says nothing about the layer.
+99:     names = ov_meta.get("layer_order") or []
+100:     ids = ov_meta.get("layer_order_ids") or []
+101:     keyed = zip(names, ids, strict=True) if len(ids) == len(names) else zip(names, names, strict=True)
+102:     layer_order = [name for name, key in keyed if not is_adjacent_layer(key)]
+103:     if layer_order and not architecture.get("layers"):
+104:         architecture["layer_order"] = layer_order
+105:     if not architecture:
+106:         del result["architecture"]
+107: 
+108: 
+109: def _tour_step(n: int, s: dict[str, Any], sections: dict[str, str | None]) -> dict[str, Any]:
+110:     """One numbered tour stop, resolved to the page it lands on."""
+111:     from repowise.core.generation.models import compute_page_id
+112: 
+
+--- /Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/server/routers/pages.py ---
+20: from repowise.core.persistence import crud
+21: from repowise.core.persistence.models import _now_utc
+22: from repowise.server.deps import get_db_session, verify_api_key
+23: from repowise.server.schemas import (
+24:     JobAcceptedResponse,
+25:     PageResponse,
+26:     PageSummaryResponse,
+27:     PageVersionResponse,
+28: )
+29: 
+30: logger = structlog.get_logger(__name__)
+31: 
+32: router = APIRouter(
+33:     prefix="/api/pages",
+34:     tags=["pages"],
+35:     dependencies=[Depends(verify_api_key)],
+36: )
+37: 
+38: # Names the id the reader actually asked for when they were moved. Without it a
+39: # redirect is indistinguishable from having requested the successor directly,
+168:     return [PageResponse.from_orm(p) for p in pages]
+169: 
+170: 
+171: @router.get("/lookup", response_model=PageResponse)
+172: async def get_page_by_query(
+173:     response: Response,
+174:     page_id: str = Query(..., description="Page ID (e.g. file_page:src/main.py)"),
+175:     repo_id: str | None = Query(
+176:         None,
+177:         description="Repository the page belongs to. Optional, but required to "
+178:         "reach a page outside the default store in workspace mode, where the "
+179:         "session is routed by this value.",
+180:     ),
+181:     session: AsyncSession = Depends(get_db_session),
+182: ) -> PageResponse:
+183:     """Get a single wiki page by ID passed as query parameter.
+184: 
+185:     Use this endpoint when the page_id contains characters that are
+186:     difficult to encode in a URL path.
+187: 
+188:     ``repo_id`` is what routes the session to the right database. Without it a
+189:     workspace server looks the page up in whichever store is the default, and a
+190:     page id that exists in another repo comes back as a 404 — so any caller
+191:     that knows the repo should say so.
+192: 
+193:     A retired page id resolves to whatever took over from it; the response then
+194:     carries ``X-Repowise-Redirected-From``.
+195:     """
+196:     page = await _get_page_or_successor(session, page_id, response)
+197:     if page is None:
+198:         raise HTTPException(status_code=404, detail="Page not found")
+199:     return PageResponse.from_orm(page)
+308: async def get_page(
+309:     page_id: str,
+310:     response: Response,
+311:     session: AsyncSession = Depends(get_db_session),
+312: ) -> PageResponse:
+313:     """Get a single wiki page by ID in path (e.g. ``file_page:src/main.py``).
+314: 
+315:     The page_id is URL-decoded automatically by FastAPI.
+316: 
+317:     A retired page id resolves to whatever took over from it; the response then
+318:     carries ``X-Repowise-Redirected-From``.
+319:     """
+320:     page = await _get_page_or_successor(session, page_id, response)
+321:     if page is None:
+322:         raise HTTPException(status_code=404, detail="Page not found")
+323:     return PageResponse.from_orm(page)
+
+--- /Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/server/schemas/pages.py ---
+166:     @classmethod
+167:     def from_orm(cls, obj: object) -> PageResponse:
+168:         # Parsed once and handed down, so a full listing never decodes the same
+169:         # blob twice just to read the layer stamp out of it.
+170:         metadata = json.loads(obj.metadata_json)  # type: ignore[attr-defined]
+171:         return cls(
+172:             **_summary_fields(obj, metadata),
+173:             content=obj.content,  # type: ignore[attr-defined]
+174:             digest=obj.digest or "",  # type: ignore[attr-defined]
+175:             metadata=metadata,
+176:         )
+177: 
+178: 
+179: class PageVersionResponse(BaseModel):
+180:     id: str
+181:     page_id: str
+182:     version: int
+183:     page_type: str
+184:     title: str
+185:     content: str
+186:     source_hash: str
+187:     model_name: str
+188:     provider_name: str
+189:     input_tokens: int
+190:     output_tokens: int
+191:     confidence: float

@@ -185,6 +185,24 @@ target: the original tool accepts file/module/symbol targets, not arbitrary
 wiki page IDs. It does not establish missing page content or justify guessed
 retries, expanded tools or another service.
 
+The [original page route and actual native tour](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-original-page-route-and-source-tour-acceptance.json)
+now resolve that capability boundary: original `GET /api/pages/lookup` returns
+`PageResponse.content`, with native authentication and missing-page 404. The
+existing HTTP consumer remains unqualified; no service or credentials were added.
+The actual existing ToolHive service returns the four onboarding page IDs and
+12 structural tour steps, not the main CLI/Agent/tools/persistence/memory flow.
+Its reading-order hint suggests unsupported arbitrary-page `get_context` reads;
+the hint does not widen that tool's actual contract. Original
+`get_execution_flows(entry_point=...)` is disabled by default and outside the
+preserved four-tool selection, so it was not enabled or invoked. The six
+supporting original sources match their installed wheel RECORD. The original
+writer's exact SQL preservation receipt is absorbed: 46 non-FTS tables and
+unselected prose remain equal; all 9,062 preceding history rows and five cost
+rows survive with four native appends each. Root reads only that public result,
+not private tables or recovery bodies. These observations close the selected
+lookup/tour and retained-state evidence boundaries, not full-index or useful-task
+acceptance.
+
 Native overview/key-concept complete-source
 selection is qualified without increasing the 48,000-token evidence budget;
 the separate How It Works qualification proves only complete boundary inputs,
@@ -224,6 +242,11 @@ real consent and warm discovery as unresolved required scope. Full-index exit
 124 and the old SDK-session failure remain terminal evidence. Preserve original
 packages, selected provider/model, secrets, live data and failed receipts; no
 full-index retry, second index, new controller, annotation patch or vendor edit.
+Root owns the original retained Hermes session's read-only final-result and
+consent acceptance when native Model Settings are no longer operator-held;
+the sole Hermes writer owns stale-page/context and exact runtime recovery.
+Do not replay the original task, change the profile/model or infer released
+Settings from the reported OS unlock.
 The stale Semantica connection requires its own supported refresh; Root's route
 is not its repair. Missing supported main Codex reload and the reported Mac lock
 hold only their dependent warm-user/GUI effects. ToolHive remains primary;
@@ -256,6 +279,19 @@ Each active Agent reviews work at its next safe boundary without a scheduler. Pr
 Two original VM Tools 27.0.3-58680 deliveries, 23 unchanged Runner controls and snapshot cleanup are independently accepted. Earlier native software updates and Quarto 1.10.19 man projection remain accepted. The original supply-chain owner reports byte-identical OpenCode v1 1.18.35 migration from npm to `anomalyco/tap/opencode`, 143 pure native Skill readers, exact rollback scratch absence and unchanged choices; this task independently confirms the current native Brew executable/link/version only. Its inference/Hindsight/MCP tool loop and any v2 major replacement remain unqualified. Quarto predecessor launch/restoration, Windows OS and guest job/toolchain boundaries remain unverified. Full noninterrupting host currency remains with Fleet. The changed seven-tool/three-App batch is independently accepted through full151public-record hashes, whole current App file/mode/link readback, exact native no-model results and cleanup. The linked current checkpoint supersedes old version values, not original failures or live-consumer limits. [Current original Ollama 0.40.2 body/signature/CLI/API acceptance](native-stable-supply-20261006.json#native_20261009_1042_independent_original_Ollama_0402_current_body_and_consumer) supersedes the historical 0.40.1 runtime statement: all 94 original App paths, bytes, modes and links equal the official cached archive; the designated signature, native CLI and same-service API pass. No mode difference remains in the current App. Original models/configuration/session payloads were not read or changed; their preservation and historical receipt/mode origin are not inferred.
 
 [Current original Hindsight 0.10.3 installed supply and native API](native-stable-supply-20261006.json#native_20261009_independent_original_Hindsight_0103_installed_supply_andnative_API_acceptance) are independently accepted: all 354 API wheel files, 2,112 original Control Plane files, 11 declared native optional files and five UV entrypoints match complete original bytes/modes; the official CLI is exact, and actual API version/health pass. Native RECORD changes are installer-generated entries only. The 29-table physical-identity preservation is the writer-executed pre-start witness, not an independent private-row read or full restoration. Outer source-policy monkeypatches, Control Plane ingress preload, authenticated browser rendering, known CLI outcome/pagination limits and consumed recovery cleanup remain with the sole MEMORY owner.
+
+The [changed original four-software batch](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-four-stable-software-original-current-acceptance.json)
+is accepted at its installed-supply boundary: Homebrew owns uv 0.13.0, Ruff
+0.17.0, Python 3.14.8_2 and standalone Codex CLI 0.162.1. Current original
+versions and literal links match; Codex's strict OpenAI signature verifies.
+All four protected Hermes constraints remain byte-identical. The original
+writer's Ruff/UV/interpreter no-model tasks and empty Brew/MAS snapshot are
+preserved, not all-project or running-App acceptance. Root independently
+verifies exact old Ruff-keg and Codex-cache absence after native cleanup;
+the owner's estimate is 159.8 MB. Still-consumed UV/Python predecessors remain
+under Fleet's native release, not Root cleanup. The empty PyPI advisory query
+does not prove native binary/transitive safety. No model/session/service restart
+or project-runtime promotion is inferred.
 
 #### Owner and next executable action
 

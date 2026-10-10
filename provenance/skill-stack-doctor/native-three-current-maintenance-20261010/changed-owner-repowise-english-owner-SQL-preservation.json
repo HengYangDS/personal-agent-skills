@@ -1,0 +1,125 @@
+{
+  "observed_at_utc": "2026-10-10T00:29:44.758142+00:00",
+  "native_environment": "Original RepoWise Python3.12/sqlite3.53.4; local read-only transactions; no schema init/write/checkpoint/copy/private-row output",
+  "preceding_failed_reader": "Host Python sqlite3.54 could list schema but not read current DB; native supported interpreter reads both paths correctly; this was not proved data loss.",
+  "tables_equal": [
+    "action_states",
+    "answer_cache",
+    "chat_messages",
+    "conversations",
+    "coverage_files",
+    "coverage_ingests",
+    "dead_code_findings",
+    "decision_acceptances",
+    "decision_aliases",
+    "decision_candidate_meta",
+    "decision_edges",
+    "decision_evidence",
+    "decision_node_links",
+    "decision_records",
+    "doc_drift_findings",
+    "doc_drift_references",
+    "external_systems",
+    "fix_events",
+    "generation_jobs",
+    "git_commit_files",
+    "git_commit_health_deltas",
+    "git_commit_health_findings",
+    "git_commits",
+    "git_function_blame",
+    "git_metadata",
+    "graph_edges",
+    "graph_metrics",
+    "graph_node_membership",
+    "graph_nodes",
+    "health_file_metrics",
+    "health_findings",
+    "health_snapshots",
+    "kg_node_meta",
+    "kg_project_meta",
+    "knowledge_graph_layers",
+    "knowledge_graph_tour_steps",
+    "performance_opportunities",
+    "performance_summaries",
+    "pipeline_jobs",
+    "refactoring_opportunities",
+    "refactoring_suggestions",
+    "refactoring_summaries",
+    "security_findings",
+    "test_coverage",
+    "webhook_events",
+    "wiki_symbols"
+  ],
+  "tables_changed": [
+    "llm_costs",
+    "repositories",
+    "wiki_page_versions",
+    "wiki_pages"
+  ],
+  "changed_counts": {
+    "llm_costs": {
+      "before": 5,
+      "after": 9
+    },
+    "repositories": {
+      "before": 1,
+      "after": 1
+    },
+    "wiki_page_versions": {
+      "before": 9062,
+      "after": 9066
+    },
+    "wiki_pages": {
+      "before": 15886,
+      "after": 15886
+    }
+  },
+  "details": {
+    "llm_costs": {
+      "original_rows_preserved": true,
+      "added_count": 4
+    },
+    "wiki_page_versions": {
+      "original_rows_preserved": true,
+      "added_count": 4
+    },
+    "pages": {
+      "total_before": 15886,
+      "total_after": 15886,
+      "ids_equal": true,
+      "selected_fields": {
+        "repo_overview:hermes-agent": [
+          "content",
+          "summary",
+          "source_hash",
+          "input_tokens",
+          "output_tokens",
+          "version",
+          "metadata_json",
+          "updated_at"
+        ],
+        "onboarding:onboarding/key_concepts": [
+          "content",
+          "summary",
+          "source_hash",
+          "input_tokens",
+          "output_tokens",
+          "version",
+          "metadata_json",
+          "updated_at"
+        ]
+      },
+      "unselected_public_changes": {
+        "onboarding:onboarding/getting_started": [
+          "freshness_status"
+        ],
+        "onboarding:onboarding/how_it_works": [
+          "freshness_status"
+        ]
+      },
+      "unselected_prose_preserved": true
+    }
+  },
+  "private_decision_tables_equal": true,
+  "whole_goal_complete": false
+}

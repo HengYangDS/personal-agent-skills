@@ -1,0 +1,597 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"title\":\"Repository Overview: hermes-agent\",\"content_md\":\"## Project Summary\\n\\nHermes Agent is a self-improving AI agent runtime. It takes user messages from a terminal UI, a desktop app, a browser dashboard or messaging platforms, and runs each through an LLM agent loop that calls tools and MCP servers on one of several terminal backends. The results are streamed replies, persisted sessions, and accumulated skills and memory that shape later conversations. It is built by Nous Research for individuals and operators who want one agent available across devices and chat apps. That agent can run on a laptop, a small VPS, a GPU cluster or serverless sandboxes, and it works with any model provider, including Nous Portal.\\n\\nThe repository combines several distinct kinds of state that an onboarding developer should keep apart:\\n\\n- **Configuration and profiles** determine which provider, toolsets and platforms a given agent identity uses.\\n- **The session store** (`state.db`) records conversations so that the agent can search them and resume them across surfaces.\\n- **Skills and memory** form what the README calls the *closed learning loop*. Skills are procedural knowledge that the agent creates and refines. Memory is curated knowledge about the user and the work, extended by pluggable memory providers.\\n- **The tool surface** covers built-in toolsets, MCP servers discovered at startup, and terminal backends. Together these define what the agent can actually do on a given turn.\",\"code_health\":{\"average_health\":8.4,\"band\":\"good\",\"hotspot_health\":null,\"worst_performer_path\":\"gateway/run.py\",\"worst_performer_score\":5.5,\"open_findings\":34133,\"file_count\":13135,\"distribution\":{\"total_files\":13135,\"total_nloc\":2539941,\"bands\":{\"at_risk\":{\"files\":0,\"nloc\":0,\"pct\":0.0},\"needs_work\":{\"files\":0,\"nloc\":0,\"pct\":0.0},\"fair\":{\"files\":960,\"nloc\":658042,\"pct\":25.9},\"good\":{\"files\":1165,\"nloc\":378971,\"pct\":14.9},\"excellent\":{\"files\":11010,\"nloc\":1502928,\"pct\":59.2}}}},\"next_actions\":{\"anchor\":null,\"week\":{\"total\":7,\"by_tier\":{\"act_now\":7},\"actions\":[{\"id\":\"act_0808a4566e21f17c\",\"tier\":\"act_now\",\"title\":\"Rotate the hard-coded password in `plugins/memory/mem0/_setup.py`\",\"impact\":\"A credential sits in the working tree; anyone who can read the repository can use it.\",\"done_when\":\"Rotate the credential with its provider, then remove it from the file.\",\"target\":{\"kind\":\"file\",\"path\":\"plugins/memory/mem0/_setup.py\"}},{\"id\":\"act_1b03ed573acf2e6a\",\"tier\":\"act_now\",\"title\":\"Rotate the hard-coded secret in `evals/dashboard_auth/refresh_singleflight_live_e2e.py`\",\"impact\":\"A credential sits in the working tree; anyone who can read the repository can use it.\",\"done_when\":\"Rotate the credential with its provider, then remove it from the file.\",\"target\":{\"kind\":\"file\",\"path\":\"evals/dashboard_auth/refresh_singleflight_live_e2e.py\"}},{\"id\":\"act_639ce6671b885f15\",\"tier\":\"act_now\",\"title\":\"Rotate the hard-coded secret in `tests-js/scripts/mock-provider-config.ts`\",\"impact\":\"A credential sits in the working tree; anyone who can read the repository can use it.\",\"done_when\":\"Rotate the credential with its provider, then remove it from the file.\",\"target\":{\"kind\":\"file\",\"path\":\"tests-js/scripts/mock-provider-config.ts\"}}]},\"quarter\":{\"total\":12,\"by_tier\":{\"act_now\":7,\"plan\":5},\"actions\":[{\"id\":\"act_0808a4566e21f17c\",\"tier\":\"act_now\",\"title\":\"Rotate the hard-coded password in `plugins/memory/mem0/_setup.py`\",\"impact\":\"A credential sits in the working tree; anyone who can read the repository can use it.\",\"done_when\":\"Rotate the credential with its provider, then remove it from the file.\",\"target\":{\"kind\":\"file\",\"path\":\"plugins/memory/mem0/_setup.py\"}},{\"id\":\"act_1b03ed573acf2e6a\",\"tier\":\"act_now\",\"title\":\"Rotate the hard-coded secret in `evals/dashboard_auth/refresh_singleflight_live_e2e.py`\",\"impact\":\"A credential sits in the working tree; anyone who can read the repository can use it.\",\"done_when\":\"Rotate the credential with its provider, then remove it from the file.\",\"target\":{\"kind\":\"file\",\"path\":\"evals/dashboard_auth/refresh_singleflight_live_e2e.py\"}},{\"id\":\"act_639ce6671b885f15\",\"tier\":\"act_now\",\"title\":\"Rotate the hard-coded secret in `tests-js/scripts/mock-provider-config.ts`\",\"impact\":\"A credential sits in the working tree; anyone who can read the repository can use it.\",\"done_when\":\"Rotate the credential with its provider, then remove it from the file.\",\"target\":{\"kind\":\"file\",\"path\":\"tests-js/scripts/mock-provider-config.ts\"}}]}},\"key_modules\":[{\"name\":\"Github Scripts\",\"path\":\".github/scripts\",\"section\":\"4\"},{\"name\":\"Acp Adapter\",\"path\":\"acp_adapter\",\"section\":\"5\"},{\"name\":\"Agent Overview\",\"path\":\"agent\",\"section\":\"6\"},{\"name\":\"Agent Lsp\",\"path\":\"agent/lsp\",\"section\":\"6.1\"},{\"name\":\"Agent Vault Backends\",\"path\":\"agent/vault_backends\",\"section\":\"6.2\"},{\"name\":\"Apps Overview\",\"path\":\"apps\",\"section\":\"7\"},{\"name\":\"Bootstrap Installer Overview\",\"path\":\"apps/bootstrap-installer\",\"section\":\"7.1\"},{\"name\":\"Bootstrap Installer Src Tauri\",\"path\":\"apps/bootstrap-installer/src-tauri\",\"section\":\"7.1.1\"}],\"entry_points\":[\"hermes_cli/main.py\",\"acp_adapter/entry.py\",\"agent/legacy_cli.py\",\"apps/shared/src/index.ts\",\"ui-tui/packages/hermes-ink/index.js\",\"plugins/platforms/photon/sidecar/index.mjs\",\"cli.py\",\"tui_gateway/server.py\"],\"git_health\":{},\"more\":\"get_overview(include=[...]) also serves: \\\"outline\\\" (the wiki page tree), \\\"tour\\\" (guided_tour + reading_order), \\\"decisions\\\", \\\"graph\\\" (code communities), \\\"ownership\\\" (top owners, silos), \\\"content\\\" (the full essay).\",\"content_hint\":\"Overview essay trimmed to its summary section. Call get_overview(include=[\\\"content\\\"]) for the full walkthrough.\",\"architecture\":{\"layers\":[{\"name\":\"Application\",\"file_count\":3808},{\"name\":\"Config\",\"file_count\":137},{\"name\":\"UI\",\"file_count\":329},{\"name\":\"CLI\",\"file_count\":8},{\"name\":\"API\",\"file_count\":17},{\"name\":\"Types\",\"file_count\":23},{\"name\":\"Utility\",\"file_count\":376},{\"name\":\"Data\",\"file_count\":186},{\"name\":\"Service\",\"file_count\":300},{\"name\":\"Docs \u0026 Tooling\",\"file_count\":1582}],\"tour_available\":true,\"tour_step_count\":12,\"dependencies\":{\"edges\":[{\"from\":\".\",\"to\":\"hermes_cli\",\"verb\":\"imports\",\"weight\":1583},{\"from\":\"hermes_cli\",\"to\":\".\",\"verb\":\"imports\",\"weight\":1570},{\"from\":\"apps/desktop\",\"to\":\"apps/shared\",\"verb\":\"imports\",\"weight\":157},{\"from\":\"hermes_cli\",\"to\":\"pm\",\"verb\":\"imports\",\"weight\":141},{\"from\":\".\",\"to\":\"pm\",\"verb\":\"imports\",\"weight\":139},{\"from\":\"ui-tui\",\"to\":\"ui-tui/packages/hermes-ink\",\"verb\":\"imports\",\"weight\":74},{\"from\":\"hermes_cli\",\"to\":\"hermes_cli/subcommands\",\"verb\":\"imports\",\"weight\":63},{\"from\":\"ui-tui\",\"to\":\"apps/shared\",\"verb\":\"imports\",\"weight\":51},{\"from\":\"hermes_cli/subcommands\",\"to\":\"hermes_cli\",\"verb\":\"imports\",\"weight\":23},{\"from\":\"pm\",\"to\":\"hermes_cli\",\"verb\":\"imports\",\"weight\":20}],\"edges_total\":27}},\"reading_order\":[{\"order\":1,\"slot\":\"project_overview\",\"title\":\"Repository Overview: hermes-agent\",\"page_id\":\"repo_overview:hermes-agent\",\"target_path\":\"hermes-agent\",\"section\":null},{\"order\":2,\"slot\":\"getting_started\",\"title\":\"Getting Started\",\"page_id\":\"onboarding:onboarding/getting_started\",\"target_path\":\"onboarding/getting_started\",\"section\":\"1\"},{\"order\":3,\"slot\":\"key_concepts\",\"title\":\"Key Concepts\",\"page_id\":\"onboarding:onboarding/key_concepts\",\"target_path\":\"onboarding/key_concepts\",\"section\":\"2\"},{\"order\":4,\"slot\":\"how_it_works\",\"title\":\"How It Works\",\"page_id\":\"onboarding:onboarding/how_it_works\",\"target_path\":\"onboarding/how_it_works\",\"section\":\"3\"}],\"reading_order_hint\":\"Canonical onboarding sequence — read these page_ids in order via get_context/get_symbol to understand the repo the way a new contributor would.\",\"guided_tour\":[{\"order\":1,\"title\":\"README.es.md\",\"kind\":\"overview\",\"reason\":\"Start here for the end-to-end picture before diving into the code.\",\"target_path\":\"README.es.md\",\"page_id\":\"repo_overview:README.es.md\",\"section\":null},{\"order\":2,\"title\":\"server.py\",\"kind\":\"code\",\"reason\":\"An entry point — execution and imports fan out from here.\",\"target_path\":\"tui_gateway/server.py\",\"page_id\":\"file_page:tui_gateway/server.py\",\"section\":\"32.68\"},{\"order\":3,\"title\":\"utils.ts\",\"kind\":\"code\",\"reason\":\"The Service layer's anchor — its most depended-on file.\",\"target_path\":\"apps/desktop/src/lib/utils.ts\",\"page_id\":\"file_page:apps/desktop/src/lib/utils.ts\",\"section\":\"7.2.5.5.164\"},{\"order\":4,\"title\":\"session.ts\",\"kind\":\"code\",\"reason\":\"The Data layer's anchor — its most depended-on file.\",\"target_path\":\"apps/desktop/src/store/session.ts\",\"page_id\":\"file_page:apps/desktop/src/store/session.ts\",\"section\":\"7.2.5.8.145\"},{\"order\":5,\"title\":\"run.py\",\"kind\":\"code\",\"reason\":\"The Utility layer's anchor — its most depended-on file.\",\"target_path\":\"tools/connectors/run.py\",\"page_id\":\"file_page:tools/connectors/run.py\",\"section\":\"31.1.46\"},{\"order\":6,\"title\":\"hermes.ts\",\"kind\":\"code\",\"reason\":\"The Types layer's anchor — its most depended-on file.\",\"target_path\":\"apps/desktop/src/types/hermes.ts\",\"page_id\":\"file_page:apps/desktop/src/types/hermes.ts\",\"section\":\"7.2.10\"},{\"order\":7,\"title\":\"client.ts\",\"kind\":\"code\",\"reason\":\"The API layer's anchor — its most depended-on file.\",\"target_path\":\"apps/desktop/src/api/client.ts\",\"page_id\":\"file_page:apps/desktop/src/api/client.ts\",\"section\":\"7.2.5.1.1\"},{\"order\":8,\"title\":\"session.ts\",\"kind\":\"code\",\"reason\":\"The CLI layer's anchor — its most depended-on file.\",\"target_path\":\"ui-tui/src/app/slash/commands/session.ts\",\"page_id\":\"file_page:ui-tui/src/app/slash/commands/session.ts\",\"section\":\"34.2.27\"},{\"order\":9,\"title\":\"cli.py\",\"kind\":\"code\",\"reason\":\"An entry point — execution and imports fan out from here.\",\"target_path\":\"scripts/code_health/cli.py\",\"page_id\":\"file_page:scripts/code_health/cli.py\",\"section\":\"26.62\"},{\"order\":10,\"title\":\"App.tsx\",\"kind\":\"code\",\"reason\":\"The UI layer's anchor — its most depended-on file.\",\"target_path\":\"ui-tui/packages/hermes-ink/src/ink/components/App.tsx\",\"page_id\":\"file_page:ui-tui/packages/hermes-ink/src/ink/components/App.tsx\",\"section\":\"34.1.1.1.2\"},{\"order\":11,\"title\":\"primitives.tsx\",\"kind\":\"code\",\"reason\":\"The Config layer's anchor — its most depended-on file.\",\"target_path\":\"apps/desktop/src/app/settings/primitives.tsx\",\"page_id\":\"file_page:apps/desktop/src/app/settings/primitives.tsx\",\"section\":\"7.2.5.2.7.51\"},{\"order\":12,\"title\":\"conftest.py\",\"kind\":\"code\",\"reason\":\"The test suite — how the system's behavior is verified (the TypeScript test suite lives alongside it).\",\"target_path\":\"tests/conftest.py\",\"page_id\":\"file_page:tests/conftest.py\",\"section\":null}],\"guided_tour_hint\":\"Topology-ordered walk of the codebase: read these page_ids in order — entry points first, then the files they import, with infrastructure last. Each step builds on the previous.\",\"tool_surface\":{\"mode\":\"single_repo\",\"counts\":{\"enabled\":4,\"default\":10,\"eligible\":14,\"opt_in_available\":4,\"tiers\":{\"canonical\":3,\"specialist\":1}},\"enabled\":[\"get_context\",\"get_overview\",\"get_health\",\"get_dependency_path\"],\"tools\":[{\"name\":\"get_context\",\"tier\":\"canonical\",\"description\":\"Triage card for files / modules / symbols — relationships, not source bytes.\",\"default\":true},{\"name\":\"get_overview\",\"tier\":\"canonical\",\"description\":\"Architecture map for an unfamiliar repo — first call when you don't know your way around.\",\"default\":true},{\"name\":\"get_health\",\"tier\":\"canonical\",\"description\":\"Code-health scores and findings from stored analysis.\",\"default\":true},{\"name\":\"get_dependency_path\",\"tier\":\"specialist\",\"description\":\"Find how two files/modules are connected in the dependency graph.\",\"default\":false}],\"opt_in\":[{\"name\":\"get_dependency_path\",\"description\":\"Find how two files/modules are connected in the dependency graph.\",\"enabled\":true},{\"name\":\"get_execution_flows\",\"description\":\"Show how the codebase executes: top entry points and their call traces.\",\"enabled\":false},{\"name\":\"set_finding_status\",\"description\":\"Record a durable disposition on one refactoring plan.\",\"enabled\":false},{\"name\":\"generate_refactoring_code\",\"description\":\"Generate refactored code + a unified diff for one refactoring plan.\",\"enabled\":false}],\"recipes\":[{\"name\":\"read_file_shape\",\"call\":\"get_context(targets=[\\\"path\\\"], include=[\\\"skeleton\\\"])\"},{\"name\":\"health_fix_first\",\"call\":\"get_health(only=[\\\"fix_first\\\"])\"},{\"name\":\"health_fix_item\",\"call\":\"get_health(fix_id=\\\"fix1_...\\\")\"},{\"name\":\"health_file_self_check\",\"call\":\"get_health(targets=[\\\"path\\\"], include=[\\\"refactoring\\\"])\"},{\"name\":\"health_module_triage\",\"call\":\"get_health(targets=[\\\"module:path\\\"], only=[\\\"modules\\\",\\\"metrics\\\"])\"},{\"name\":\"health_trend\",\"call\":\"get_health(include=[\\\"trend\\\"], only=[\\\"trend\\\"])\"},{\"name\":\"health_accuracy\",\"call\":\"get_health(include=[\\\"accuracy\\\"], only=[\\\"accuracy\\\"])\"},{\"name\":\"health_coverage\",\"call\":\"get_health(include=[\\\"coverage\\\"], only=[\\\"coverage\\\"])\"},{\"name\":\"health_performance_refactoring\",\"call\":\"get_health(include=[\\\"performance\\\",\\\"refactoring\\\"], only=[\\\"performance_opportunities\\\",\\\"refactoring_plans\\\"])\"},{\"name\":\"health_performance_summary\",\"call\":\"get_health(include=[\\\"performance\\\"], only=[\\\"performance_summary\\\"])\"},{\"name\":\"health_performance_opportunity\",\"call\":\"get_health(opportunity_id=\\\"perf...\\\")\"},{\"name\":\"health_performance_evidence\",\"call\":\"get_health(opportunity_id=\\\"perf...\\\", only=[\\\"performance_evidence\\\"], cursor=0)\"}]},\"_meta\":{\"contract_version\":3,\"index_age_days\":0,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false,\"omitted\":{\"refs\":[\"repowise#00304036c81a\"],\"tokens\":1027,\"restore\":\"`repowise expand \u003cref\u003e`, or get_symbol(\\\"repowise#\u003cref\u003e\\\", query=...)\"},\"state\":{\"truncated\":true},\"response_budget\":{\"limit_chars\":32000,\"tier\":\"expanded\",\"serialized_chars\":13934},\"completeness\":{\"capped\":false},\"replaced_tokens\":6000,\"tokens_saved\":2533,\"timing_ms\":2516.07},\"omission_marker\":\"[repowise#00304036c81a: 93 lines omitted (~1027 tokens); restore: repowise expand 00304036c81a]\"}"
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "_meta": {
+        "completeness": {
+          "capped": false
+        },
+        "contract_version": 3,
+        "embedder_degraded": false,
+        "index_age_days": 0,
+        "indexed_commit": "5ccb59b09523",
+        "omitted": {
+          "refs": [
+            "repowise#00304036c81a"
+          ],
+          "restore": "`repowise expand \u003cref\u003e`, or get_symbol(\"repowise#\u003cref\u003e\", query=...)",
+          "tokens": 1027
+        },
+        "replaced_tokens": 6000,
+        "response_budget": {
+          "limit_chars": 32000,
+          "serialized_chars": 13934,
+          "tier": "expanded"
+        },
+        "state": {
+          "truncated": true
+        },
+        "timing_ms": 2516.07,
+        "tokens_saved": 2533
+      },
+      "architecture": {
+        "dependencies": {
+          "edges": [
+            {
+              "from": ".",
+              "to": "hermes_cli",
+              "verb": "imports",
+              "weight": 1583
+            },
+            {
+              "from": "hermes_cli",
+              "to": ".",
+              "verb": "imports",
+              "weight": 1570
+            },
+            {
+              "from": "apps/desktop",
+              "to": "apps/shared",
+              "verb": "imports",
+              "weight": 157
+            },
+            {
+              "from": "hermes_cli",
+              "to": "pm",
+              "verb": "imports",
+              "weight": 141
+            },
+            {
+              "from": ".",
+              "to": "pm",
+              "verb": "imports",
+              "weight": 139
+            },
+            {
+              "from": "ui-tui",
+              "to": "ui-tui/packages/hermes-ink",
+              "verb": "imports",
+              "weight": 74
+            },
+            {
+              "from": "hermes_cli",
+              "to": "hermes_cli/subcommands",
+              "verb": "imports",
+              "weight": 63
+            },
+            {
+              "from": "ui-tui",
+              "to": "apps/shared",
+              "verb": "imports",
+              "weight": 51
+            },
+            {
+              "from": "hermes_cli/subcommands",
+              "to": "hermes_cli",
+              "verb": "imports",
+              "weight": 23
+            },
+            {
+              "from": "pm",
+              "to": "hermes_cli",
+              "verb": "imports",
+              "weight": 20
+            }
+          ],
+          "edges_total": 27
+        },
+        "layers": [
+          {
+            "file_count": 3808,
+            "name": "Application"
+          },
+          {
+            "file_count": 137,
+            "name": "Config"
+          },
+          {
+            "file_count": 329,
+            "name": "UI"
+          },
+          {
+            "file_count": 8,
+            "name": "CLI"
+          },
+          {
+            "file_count": 17,
+            "name": "API"
+          },
+          {
+            "file_count": 23,
+            "name": "Types"
+          },
+          {
+            "file_count": 376,
+            "name": "Utility"
+          },
+          {
+            "file_count": 186,
+            "name": "Data"
+          },
+          {
+            "file_count": 300,
+            "name": "Service"
+          },
+          {
+            "file_count": 1582,
+            "name": "Docs \u0026 Tooling"
+          }
+        ],
+        "tour_available": true,
+        "tour_step_count": 12
+      },
+      "code_health": {
+        "average_health": 8.4,
+        "band": "good",
+        "distribution": {
+          "bands": {
+            "at_risk": {
+              "files": 0,
+              "nloc": 0,
+              "pct": 0
+            },
+            "excellent": {
+              "files": 11010,
+              "nloc": 1502928,
+              "pct": 59.2
+            },
+            "fair": {
+              "files": 960,
+              "nloc": 658042,
+              "pct": 25.9
+            },
+            "good": {
+              "files": 1165,
+              "nloc": 378971,
+              "pct": 14.9
+            },
+            "needs_work": {
+              "files": 0,
+              "nloc": 0,
+              "pct": 0
+            }
+          },
+          "total_files": 13135,
+          "total_nloc": 2539941
+        },
+        "file_count": 13135,
+        "hotspot_health": null,
+        "open_findings": 34133,
+        "worst_performer_path": "gateway/run.py",
+        "worst_performer_score": 5.5
+      },
+      "content_hint": "Overview essay trimmed to its summary section. Call get_overview(include=[\"content\"]) for the full walkthrough.",
+      "content_md": "## Project Summary\n\nHermes Agent is a self-improving AI agent runtime. It takes user messages from a terminal UI, a desktop app, a browser dashboard or messaging platforms, and runs each through an LLM agent loop that calls tools and MCP servers on one of several terminal backends. The results are streamed replies, persisted sessions, and accumulated skills and memory that shape later conversations. It is built by Nous Research for individuals and operators who want one agent available across devices and chat apps. That agent can run on a laptop, a small VPS, a GPU cluster or serverless sandboxes, and it works with any model provider, including Nous Portal.\n\nThe repository combines several distinct kinds of state that an onboarding developer should keep apart:\n\n- **Configuration and profiles** determine which provider, toolsets and platforms a given agent identity uses.\n- **The session store** (`state.db`) records conversations so that the agent can search them and resume them across surfaces.\n- **Skills and memory** form what the README calls the *closed learning loop*. Skills are procedural knowledge that the agent creates and refines. Memory is curated knowledge about the user and the work, extended by pluggable memory providers.\n- **The tool surface** covers built-in toolsets, MCP servers discovered at startup, and terminal backends. Together these define what the agent can actually do on a given turn.",
+      "entry_points": [
+        "hermes_cli/main.py",
+        "acp_adapter/entry.py",
+        "agent/legacy_cli.py",
+        "apps/shared/src/index.ts",
+        "ui-tui/packages/hermes-ink/index.js",
+        "plugins/platforms/photon/sidecar/index.mjs",
+        "cli.py",
+        "tui_gateway/server.py"
+      ],
+      "git_health": {},
+      "guided_tour": [
+        {
+          "kind": "overview",
+          "order": 1,
+          "page_id": "repo_overview:README.es.md",
+          "reason": "Start here for the end-to-end picture before diving into the code.",
+          "section": null,
+          "target_path": "README.es.md",
+          "title": "README.es.md"
+        },
+        {
+          "kind": "code",
+          "order": 2,
+          "page_id": "file_page:tui_gateway/server.py",
+          "reason": "An entry point — execution and imports fan out from here.",
+          "section": "32.68",
+          "target_path": "tui_gateway/server.py",
+          "title": "server.py"
+        },
+        {
+          "kind": "code",
+          "order": 3,
+          "page_id": "file_page:apps/desktop/src/lib/utils.ts",
+          "reason": "The Service layer's anchor — its most depended-on file.",
+          "section": "7.2.5.5.164",
+          "target_path": "apps/desktop/src/lib/utils.ts",
+          "title": "utils.ts"
+        },
+        {
+          "kind": "code",
+          "order": 4,
+          "page_id": "file_page:apps/desktop/src/store/session.ts",
+          "reason": "The Data layer's anchor — its most depended-on file.",
+          "section": "7.2.5.8.145",
+          "target_path": "apps/desktop/src/store/session.ts",
+          "title": "session.ts"
+        },
+        {
+          "kind": "code",
+          "order": 5,
+          "page_id": "file_page:tools/connectors/run.py",
+          "reason": "The Utility layer's anchor — its most depended-on file.",
+          "section": "31.1.46",
+          "target_path": "tools/connectors/run.py",
+          "title": "run.py"
+        },
+        {
+          "kind": "code",
+          "order": 6,
+          "page_id": "file_page:apps/desktop/src/types/hermes.ts",
+          "reason": "The Types layer's anchor — its most depended-on file.",
+          "section": "7.2.10",
+          "target_path": "apps/desktop/src/types/hermes.ts",
+          "title": "hermes.ts"
+        },
+        {
+          "kind": "code",
+          "order": 7,
+          "page_id": "file_page:apps/desktop/src/api/client.ts",
+          "reason": "The API layer's anchor — its most depended-on file.",
+          "section": "7.2.5.1.1",
+          "target_path": "apps/desktop/src/api/client.ts",
+          "title": "client.ts"
+        },
+        {
+          "kind": "code",
+          "order": 8,
+          "page_id": "file_page:ui-tui/src/app/slash/commands/session.ts",
+          "reason": "The CLI layer's anchor — its most depended-on file.",
+          "section": "34.2.27",
+          "target_path": "ui-tui/src/app/slash/commands/session.ts",
+          "title": "session.ts"
+        },
+        {
+          "kind": "code",
+          "order": 9,
+          "page_id": "file_page:scripts/code_health/cli.py",
+          "reason": "An entry point — execution and imports fan out from here.",
+          "section": "26.62",
+          "target_path": "scripts/code_health/cli.py",
+          "title": "cli.py"
+        },
+        {
+          "kind": "code",
+          "order": 10,
+          "page_id": "file_page:ui-tui/packages/hermes-ink/src/ink/components/App.tsx",
+          "reason": "The UI layer's anchor — its most depended-on file.",
+          "section": "34.1.1.1.2",
+          "target_path": "ui-tui/packages/hermes-ink/src/ink/components/App.tsx",
+          "title": "App.tsx"
+        },
+        {
+          "kind": "code",
+          "order": 11,
+          "page_id": "file_page:apps/desktop/src/app/settings/primitives.tsx",
+          "reason": "The Config layer's anchor — its most depended-on file.",
+          "section": "7.2.5.2.7.51",
+          "target_path": "apps/desktop/src/app/settings/primitives.tsx",
+          "title": "primitives.tsx"
+        },
+        {
+          "kind": "code",
+          "order": 12,
+          "page_id": "file_page:tests/conftest.py",
+          "reason": "The test suite — how the system's behavior is verified (the TypeScript test suite lives alongside it).",
+          "section": null,
+          "target_path": "tests/conftest.py",
+          "title": "conftest.py"
+        }
+      ],
+      "guided_tour_hint": "Topology-ordered walk of the codebase: read these page_ids in order — entry points first, then the files they import, with infrastructure last. Each step builds on the previous.",
+      "key_modules": [
+        {
+          "name": "Github Scripts",
+          "path": ".github/scripts",
+          "section": "4"
+        },
+        {
+          "name": "Acp Adapter",
+          "path": "acp_adapter",
+          "section": "5"
+        },
+        {
+          "name": "Agent Overview",
+          "path": "agent",
+          "section": "6"
+        },
+        {
+          "name": "Agent Lsp",
+          "path": "agent/lsp",
+          "section": "6.1"
+        },
+        {
+          "name": "Agent Vault Backends",
+          "path": "agent/vault_backends",
+          "section": "6.2"
+        },
+        {
+          "name": "Apps Overview",
+          "path": "apps",
+          "section": "7"
+        },
+        {
+          "name": "Bootstrap Installer Overview",
+          "path": "apps/bootstrap-installer",
+          "section": "7.1"
+        },
+        {
+          "name": "Bootstrap Installer Src Tauri",
+          "path": "apps/bootstrap-installer/src-tauri",
+          "section": "7.1.1"
+        }
+      ],
+      "more": "get_overview(include=[...]) also serves: \"outline\" (the wiki page tree), \"tour\" (guided_tour + reading_order), \"decisions\", \"graph\" (code communities), \"ownership\" (top owners, silos), \"content\" (the full essay).",
+      "next_actions": {
+        "anchor": null,
+        "quarter": {
+          "actions": [
+            {
+              "done_when": "Rotate the credential with its provider, then remove it from the file.",
+              "id": "act_0808a4566e21f17c",
+              "impact": "A credential sits in the working tree; anyone who can read the repository can use it.",
+              "target": {
+                "kind": "file",
+                "path": "plugins/memory/mem0/_setup.py"
+              },
+              "tier": "act_now",
+              "title": "Rotate the hard-coded password in `plugins/memory/mem0/_setup.py`"
+            },
+            {
+              "done_when": "Rotate the credential with its provider, then remove it from the file.",
+              "id": "act_1b03ed573acf2e6a",
+              "impact": "A credential sits in the working tree; anyone who can read the repository can use it.",
+              "target": {
+                "kind": "file",
+                "path": "evals/dashboard_auth/refresh_singleflight_live_e2e.py"
+              },
+              "tier": "act_now",
+              "title": "Rotate the hard-coded secret in `evals/dashboard_auth/refresh_singleflight_live_e2e.py`"
+            },
+            {
+              "done_when": "Rotate the credential with its provider, then remove it from the file.",
+              "id": "act_639ce6671b885f15",
+              "impact": "A credential sits in the working tree; anyone who can read the repository can use it.",
+              "target": {
+                "kind": "file",
+                "path": "tests-js/scripts/mock-provider-config.ts"
+              },
+              "tier": "act_now",
+              "title": "Rotate the hard-coded secret in `tests-js/scripts/mock-provider-config.ts`"
+            }
+          ],
+          "by_tier": {
+            "act_now": 7,
+            "plan": 5
+          },
+          "total": 12
+        },
+        "week": {
+          "actions": [
+            {
+              "done_when": "Rotate the credential with its provider, then remove it from the file.",
+              "id": "act_0808a4566e21f17c",
+              "impact": "A credential sits in the working tree; anyone who can read the repository can use it.",
+              "target": {
+                "kind": "file",
+                "path": "plugins/memory/mem0/_setup.py"
+              },
+              "tier": "act_now",
+              "title": "Rotate the hard-coded password in `plugins/memory/mem0/_setup.py`"
+            },
+            {
+              "done_when": "Rotate the credential with its provider, then remove it from the file.",
+              "id": "act_1b03ed573acf2e6a",
+              "impact": "A credential sits in the working tree; anyone who can read the repository can use it.",
+              "target": {
+                "kind": "file",
+                "path": "evals/dashboard_auth/refresh_singleflight_live_e2e.py"
+              },
+              "tier": "act_now",
+              "title": "Rotate the hard-coded secret in `evals/dashboard_auth/refresh_singleflight_live_e2e.py`"
+            },
+            {
+              "done_when": "Rotate the credential with its provider, then remove it from the file.",
+              "id": "act_639ce6671b885f15",
+              "impact": "A credential sits in the working tree; anyone who can read the repository can use it.",
+              "target": {
+                "kind": "file",
+                "path": "tests-js/scripts/mock-provider-config.ts"
+              },
+              "tier": "act_now",
+              "title": "Rotate the hard-coded secret in `tests-js/scripts/mock-provider-config.ts`"
+            }
+          ],
+          "by_tier": {
+            "act_now": 7
+          },
+          "total": 7
+        }
+      },
+      "omission_marker": "[repowise#00304036c81a: 93 lines omitted (~1027 tokens); restore: repowise expand 00304036c81a]",
+      "reading_order": [
+        {
+          "order": 1,
+          "page_id": "repo_overview:hermes-agent",
+          "section": null,
+          "slot": "project_overview",
+          "target_path": "hermes-agent",
+          "title": "Repository Overview: hermes-agent"
+        },
+        {
+          "order": 2,
+          "page_id": "onboarding:onboarding/getting_started",
+          "section": "1",
+          "slot": "getting_started",
+          "target_path": "onboarding/getting_started",
+          "title": "Getting Started"
+        },
+        {
+          "order": 3,
+          "page_id": "onboarding:onboarding/key_concepts",
+          "section": "2",
+          "slot": "key_concepts",
+          "target_path": "onboarding/key_concepts",
+          "title": "Key Concepts"
+        },
+        {
+          "order": 4,
+          "page_id": "onboarding:onboarding/how_it_works",
+          "section": "3",
+          "slot": "how_it_works",
+          "target_path": "onboarding/how_it_works",
+          "title": "How It Works"
+        }
+      ],
+      "reading_order_hint": "Canonical onboarding sequence — read these page_ids in order via get_context/get_symbol to understand the repo the way a new contributor would.",
+      "title": "Repository Overview: hermes-agent",
+      "tool_surface": {
+        "counts": {
+          "default": 10,
+          "eligible": 14,
+          "enabled": 4,
+          "opt_in_available": 4,
+          "tiers": {
+            "canonical": 3,
+            "specialist": 1
+          }
+        },
+        "enabled": [
+          "get_context",
+          "get_overview",
+          "get_health",
+          "get_dependency_path"
+        ],
+        "mode": "single_repo",
+        "opt_in": [
+          {
+            "description": "Find how two files/modules are connected in the dependency graph.",
+            "enabled": true,
+            "name": "get_dependency_path"
+          },
+          {
+            "description": "Show how the codebase executes: top entry points and their call traces.",
+            "enabled": false,
+            "name": "get_execution_flows"
+          },
+          {
+            "description": "Record a durable disposition on one refactoring plan.",
+            "enabled": false,
+            "name": "set_finding_status"
+          },
+          {
+            "description": "Generate refactored code + a unified diff for one refactoring plan.",
+            "enabled": false,
+            "name": "generate_refactoring_code"
+          }
+        ],
+        "recipes": [
+          {
+            "call": "get_context(targets=[\"path\"], include=[\"skeleton\"])",
+            "name": "read_file_shape"
+          },
+          {
+            "call": "get_health(only=[\"fix_first\"])",
+            "name": "health_fix_first"
+          },
+          {
+            "call": "get_health(fix_id=\"fix1_...\")",
+            "name": "health_fix_item"
+          },
+          {
+            "call": "get_health(targets=[\"path\"], include=[\"refactoring\"])",
+            "name": "health_file_self_check"
+          },
+          {
+            "call": "get_health(targets=[\"module:path\"], only=[\"modules\",\"metrics\"])",
+            "name": "health_module_triage"
+          },
+          {
+            "call": "get_health(include=[\"trend\"], only=[\"trend\"])",
+            "name": "health_trend"
+          },
+          {
+            "call": "get_health(include=[\"accuracy\"], only=[\"accuracy\"])",
+            "name": "health_accuracy"
+          },
+          {
+            "call": "get_health(include=[\"coverage\"], only=[\"coverage\"])",
+            "name": "health_coverage"
+          },
+          {
+            "call": "get_health(include=[\"performance\",\"refactoring\"], only=[\"performance_opportunities\",\"refactoring_plans\"])",
+            "name": "health_performance_refactoring"
+          },
+          {
+            "call": "get_health(include=[\"performance\"], only=[\"performance_summary\"])",
+            "name": "health_performance_summary"
+          },
+          {
+            "call": "get_health(opportunity_id=\"perf...\")",
+            "name": "health_performance_opportunity"
+          },
+          {
+            "call": "get_health(opportunity_id=\"perf...\", only=[\"performance_evidence\"], cursor=0)",
+            "name": "health_performance_evidence"
+          }
+        ],
+        "tools": [
+          {
+            "default": true,
+            "description": "Triage card for files / modules / symbols — relationships, not source bytes.",
+            "name": "get_context",
+            "tier": "canonical"
+          },
+          {
+            "default": true,
+            "description": "Architecture map for an unfamiliar repo — first call when you don't know your way around.",
+            "name": "get_overview",
+            "tier": "canonical"
+          },
+          {
+            "default": true,
+            "description": "Code-health scores and findings from stored analysis.",
+            "name": "get_health",
+            "tier": "canonical"
+          },
+          {
+            "default": false,
+            "description": "Find how two files/modules are connected in the dependency graph.",
+            "name": "get_dependency_path",
+            "tier": "specialist"
+          }
+        ]
+      }
+    }
+  }
+}

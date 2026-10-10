@@ -1,0 +1,180 @@
+{
+  "observed_at_utc": "2026-10-10T00:50:16.742563+00:00",
+  "scope": "Original installed public page lookup contract, actual same-service onboarding tour, and original-writer SQL preservation",
+  "source_record_integrity": [
+    {
+      "path": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/core/generation/onboarding/subkinds/how_it_works.py",
+      "relative_source": "repowise/core/generation/onboarding/subkinds/how_it_works.py",
+      "bytes": 9533,
+      "sha256": "4650a4eb6e46963e68a8d0ba494b83ce8f93c7ca2497827c5c26a3230b6e9c0d",
+      "installed_original_RECORD_equal": true
+    },
+    {
+      "path": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/server/mcp_server/tool_flows.py",
+      "relative_source": "repowise/server/mcp_server/tool_flows.py",
+      "bytes": 7307,
+      "sha256": "d241914afd612c1cf23643e4eef3cfdbd82eab0d0c5fc3a79ae3488c729a0079",
+      "installed_original_RECORD_equal": true
+    },
+    {
+      "path": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/server/mcp_server/tool_overview/tool.py",
+      "relative_source": "repowise/server/mcp_server/tool_overview/tool.py",
+      "bytes": 10393,
+      "sha256": "2c1c49f76a76e044a207c7736248ff4a7de77c893fb782a0b7786f48c84eaab6",
+      "installed_original_RECORD_equal": true
+    },
+    {
+      "path": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/server/mcp_server/tool_overview/tour.py",
+      "relative_source": "repowise/server/mcp_server/tool_overview/tour.py",
+      "bytes": 4822,
+      "sha256": "25d38495688c5d048bef96f6972b913312097b578c98851b6993f71c9e85609c",
+      "installed_original_RECORD_equal": true
+    },
+    {
+      "path": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/server/routers/pages.py",
+      "relative_source": "repowise/server/routers/pages.py",
+      "bytes": 12511,
+      "sha256": "f6cdd08d267815432249b2487266721f74b0f2a393a022f0ad18ef918709cdde",
+      "installed_original_RECORD_equal": true
+    },
+    {
+      "path": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise/server/schemas/pages.py",
+      "relative_source": "repowise/server/schemas/pages.py",
+      "bytes": 10916,
+      "sha256": "1f230648036e64f9d75a1d6ddc15686f26d05b04cbc5ced9ec058ec6f992c532",
+      "installed_original_RECORD_equal": true
+    }
+  ],
+  "native_tour": {
+    "command": [
+      "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+      "mcp",
+      "call",
+      "get_overview",
+      "--server",
+      "repowise-hermes-readonly",
+      "--args",
+      "{\"include\":[\"tour\"]}",
+      "--format",
+      "json",
+      "--timeout",
+      "12s"
+    ],
+    "exit": 0,
+    "pid": 97545,
+    "pid_absent": true,
+    "elapsed_seconds": 2.663448374980362,
+    "response_file": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-native-source-tour-complete.json",
+    "response_bytes": 36612,
+    "response_sha256": "7057d62cc10ad640d983092dd7a34c605692e70b7b346f35316ed8eaa67c2fd5",
+    "structured_and_content_results_equal": true,
+    "explicit_isError_present": false,
+    "native_tool_error": false,
+    "indexed_commit": "5ccb59b09523",
+    "reading_order": [
+      {
+        "order": 1,
+        "page_id": "repo_overview:hermes-agent",
+        "section": null,
+        "slot": "project_overview",
+        "target_path": "hermes-agent",
+        "title": "Repository Overview: hermes-agent"
+      },
+      {
+        "order": 2,
+        "page_id": "onboarding:onboarding/getting_started",
+        "section": "1",
+        "slot": "getting_started",
+        "target_path": "onboarding/getting_started",
+        "title": "Getting Started"
+      },
+      {
+        "order": 3,
+        "page_id": "onboarding:onboarding/key_concepts",
+        "section": "2",
+        "slot": "key_concepts",
+        "target_path": "onboarding/key_concepts",
+        "title": "Key Concepts"
+      },
+      {
+        "order": 4,
+        "page_id": "onboarding:onboarding/how_it_works",
+        "section": "3",
+        "slot": "how_it_works",
+        "target_path": "onboarding/how_it_works",
+        "title": "How It Works"
+      }
+    ],
+    "guided_tour_target_paths": [
+      "README.es.md",
+      "tui_gateway/server.py",
+      "apps/desktop/src/lib/utils.ts",
+      "apps/desktop/src/store/session.ts",
+      "tools/connectors/run.py",
+      "apps/desktop/src/types/hermes.ts",
+      "apps/desktop/src/api/client.ts",
+      "ui-tui/src/app/slash/commands/session.ts",
+      "scripts/code_health/cli.py",
+      "ui-tui/packages/hermes-ink/src/ink/components/App.tsx",
+      "apps/desktop/src/app/settings/primitives.tsx",
+      "tests/conftest.py"
+    ],
+    "guided_tour_kind": "structural navigation, not an executed end-to-end Agent lifecycle",
+    "missing_main_lifecycle_paths": [
+      "cli.py",
+      "run_agent.py",
+      "agent/conversation_loop.py",
+      "agent/tool_executor.py",
+      "agent/session_persistence.py",
+      "agent/memory_manager.py"
+    ],
+    "response_truncated": true,
+    "omission_reference": "[repowise#00304036c81a: 93 lines omitted (~1027 tokens); restore: repowise expand 00304036c81a]"
+  },
+  "original_full_page_contract": {
+    "method": "GET",
+    "path": "/api/pages/lookup",
+    "query": [
+      "page_id",
+      "repo_id when required by workspace routing"
+    ],
+    "response_model": "PageResponse",
+    "content_type": "complete content string",
+    "missing_page_status": 404,
+    "authentication": "original verify_api_key; no credential extraction or bypass",
+    "actual_existing_HTTP_consumer_qualified": false,
+    "get_context_arbitrary_onboarding_page_id_supported": false,
+    "whole_page_export_not_run": "Original export walks all pages and writes output; --full also collects decisions/git/other stores, so neither is a selected two-page read"
+  },
+  "supported_broader_flow_contract": {
+    "tool": "get_execution_flows",
+    "supports_explicit_entry_point": true,
+    "default_enabled": false,
+    "current_four_tool_selection_preserved": true,
+    "tool_not_enabled_or_called": true,
+    "HowItWorks_selector": "First 24 native flow candidates; minimum three hops; rank declared entry, lifecycle breadth, trace length, score; select three and show eight hops. Templates cannot fabricate missing source evidence."
+  },
+  "owner_SQL_preservation": {
+    "public_receipt": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-english-owner-SQL-preservation.json",
+    "unchanged_non_FTS_tables": 46,
+    "private_decision_tables_equal_owner_report": true,
+    "unselected_prose_preserved_owner_report": true,
+    "original_history_rows": 9062,
+    "history_appends": 4,
+    "original_cost_rows": 5,
+    "cost_appends": 4,
+    "Root_live_private_or_recovery_body_read_this_batch": false
+  },
+  "unproved": [
+    "existing HTTP page consumer and authenticated full-page acceptance",
+    "main CLI Agent tools persistence memory lifecycle coverage",
+    "whole-index source freshness/provenance and useful semantic coverage",
+    "retained Hermes useful final output and real consent",
+    "warm Codex current tool discovery"
+  ],
+  "next_action": "Root qualifies existing retained Hermes task final output and consent through the original background UI only when operator-held settings are released. Hermes remains sole stale-page/configuration/coverage writer. No replay or generated-count target.",
+  "review_date": "2026-10-10",
+  "parent_inode_preserved": 3251130151,
+  "disposable_scratch_created": false,
+  "whole_goal_complete": false
+}
