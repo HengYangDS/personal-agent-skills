@@ -8,7 +8,7 @@ The goal remains active. Complete sources and accepted native journeys below are
 
 The accepted Agent Reach single-file update leaves nine complete publisher files and notices; no companion-removal action remains. Complete A1–A3, Sentry, Matt Pocock, Agent Reach and other dated source restorations stay closed at their tested scopes. `mermaid-design-review` was written locally by Codex on 25 September, not published by a vendor; its [original creation, native lifecycle and aesthetic correction](mermaid-design-review/provenance-ya-correction-20261009.json) remain accepted without a general design-quality or natural-trigger claim. Full historical paragraphs, failures, counts and references are preserved in [the exact signed pre-consolidation source](https://github.com/HengYangDS/personal-agent-skills/blob/9306bcb9375a6bb0e08410cc166295b0da853a02/provenance/agents-installed-2026-09-30.md); offline use is `git show 9306bcb9375a6bb0e08410cc166295b0da853a02:provenance/agents-installed-2026-09-30.md`. That pinned record is history, not another current ledger or permission to repeat closed trials.
 
-- **Hermes:** the original retained-session full reader/withdrawal/refusal/restoration and current Desktop package remain accepted. The later changed-source useful task failed to produce a usable final after more than 70 minutes and repeated native compaction replay; its original caller had no recorded execution deadline. Under the sole owner's exact handoff, Root clicked native Stop once and verified the stopped visible turn, retained session, draft, model and effort. [Closed failure and one-Stop evidence](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-Hermes-native-compaction-loop-stop-acceptance.json) supersedes the stale locked-screen/running claim, not the accepted reader journey. Pending approval clearance, every backend request, old-runtime release, command/content refresh, useful final and MCP consent remain unproved; do not resubmit this failed task or infer a Codex/provider fault from native replay rows.
+- **Hermes:** the original retained-session full reader/withdrawal/refusal/restoration and Desktop package remain accepted at their dated boundaries. The later changed-source useful task failed to produce a usable final after more than 70 minutes and repeated native compaction replay; its original caller had no recorded execution deadline. Under the sole owner's exact handoff, Root clicked native Stop once and verified the stopped visible turn, retained session, draft, model and effort. [Closed failure and one-Stop evidence](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-Hermes-native-compaction-loop-stop-acceptance.json) supersedes the stale locked-screen/running claim, not the accepted reader journey. Current boot metadata is now 10 October 01:54:30 UTC; all three original App/serve/browser-use PIDs are absent and the new App/backend children exist. The owner first observed Backend offline/Reconnecting and a temporary profile, then reports the original retained session URL loaded after normal startup with a changed draft left untouched. Cause, current full session behavior and original connection continuity remain unproved; no restart or signal was executed by Root in this continuation. Pending approval clearance, command/content refresh, useful final and MCP consent remain unproved; do not resubmit the failed task or treat a new connection as same-connection acceptance.
 - **RepoWise:** the original full-index attempt remains terminal at exit 124.
   The bounded current-source repair and bilingual searches remain accepted.
   Original four-concept generation wrote all four selected complete bodies
@@ -29,12 +29,16 @@ The accepted Agent Reach single-file update leaves nine complete publisher files
   keeps complete overview/key-concept inputs within the unchanged budget.
   [How It Works qualification](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-how-it-works-native-input-qualification.json)
   supplies complete boundary owners but does not change the native static-flow
-  spine or prove full-lifecycle coverage. The later [complete two-onboarding v3 review](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-onboarding-v3-independent-review.json)
-  accepts bounded execution and real core-turn source coverage, not the generated
-  prose: tool failure/guardrail/compression stopping, early-result versus exception
-  exits, and the test-interpreter selection are misstated. Both full bodies and
-  exact source counterexamples are preserved. CLI/Desktop entry wiring and
-  semantic-heading presentation remain unqualified; no unchanged retry is admitted.
+  spine or prove full-lifecycle coverage. The [complete two-onboarding v3 review](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-onboarding-v3-independent-review.json)
+  remains failed evidence. The materially changed [v4 full-body review](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-v4-independent-review.json)
+  confirms all 18 complete source files, real CLI/Desktop-to-agent wiring,
+  scoped finalization, corrected interpreter selection and semantic headings.
+  Generation exits 0 in 292.4 seconds with 289,239 reported tokens. How It Works
+  still fails: it omits the post-compression stop, calls a continuing route
+  replacement an early exit and describes the multi-surface product as CLI-only.
+  Both complete new bodies and exact counterexamples are preserved; no unchanged
+  retry is admitted. Original reports preserve all nonselected prose/history and
+  15,886 vectors at v340; neither new embeddings nor useful-task quality follows.
   The previously accepted [native service lifecycle](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-native-lifecycle-readback.json)
   remains a dated four-tool refusal/restoration receipt, not a warm-user claim.
   The current original container and exact complete overview response are now
@@ -209,24 +213,40 @@ not private tables or recovery bodies. These observations close the selected
 lookup/tour and retained-state evidence boundaries, not full-index or useful-task
 acceptance.
 
-The changed native two-onboarding v3 generation exits 0 after 288.7 seconds
-within its 900-second caller deadline, with 188,428 reported tokens. Root reads
-both complete bodies (5,175 and 10,573 bytes), confirms the full supplied source
-identities and rejects three demonstrated semantic errors in the [independent
-review](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-onboarding-v3-independent-review.json).
-Core-turn coverage is real; CLI/Desktop-to-turn wiring and the required semantic
-headings remain unqualified. The complete public SQL report preserves all 46
-non-FTS tables, all nonselected prose and the prior 9,066 history/nine cost rows
-with two native appends each. Original Overview v5 and Key Concepts v4 bodies
-remain unchanged but are marked stale by the native cascade. One platforms
-module changes only `skipped_stub` metadata according to the writer; its native
-planning attribution remains unproved. All 15,886 original vectors remain
-byte-value equal at v340 by the original writer's report: the two new prose
-bodies were not embedded. Native doctor says SQL/vector "in sync" but overall
-`ok: false` for the two stale dependents; that count gate does not prove current
-prose embeddings. The current ToolHive response still supplies four correct
-reading-order IDs and 12 structural tour steps, not both complete new pages.
-Root reads public reports only, never private SQL/vector or recovery bodies.
+The [failed native two-onboarding v3 generation](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-onboarding-v3-independent-review.json)
+remains complete historical evidence. The materially changed original v4
+source-context/style batch exits 0 in 292.4 seconds within its declared
+900-second caller deadline, with 289,239 reported tokens. Root reads both
+complete new bodies (5,975 and 15,462 bytes) and independently matches all 18
+configured source files to current `5ccb59b09523` in the [complete v4 review](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-v4-independent-review.json).
+Actual CLI/Desktop-to-common-agent source wiring, scoped TurnFacade cleanup,
+the removed implicit `.venv` scan and semantic headings are real improvements.
+How It Works still fails source fidelity: post-compression `end_turn` stops
+before activity/continuation; route-mismatch retirement continues rather than
+ending the turn; and CLI-only product identity conflicts with its own
+Desktop/TUI path. Top-level CLI entry parsing and an executed setup/test journey
+remain unqualified. The original writer reports exact caller session 21050
+terminal at 01:51:27 UTC before the 900-second deadline and 15-second TERM
+grace; Root preserves public exit 0 rather than polling that foreign session.
+
+The complete public v4 SQL report preserves all 46 non-FTS tables, all
+nonselected prose, the page-ID set and prior 9,068 history/11 cost rows, with
+two native appends each. Only the selected two prose bodies and
+`module_page:apps` metadata change; that metadata field's exact native planning
+attribution remains unproved. Original Overview v5 and Key Concepts v4 bodies
+remain preserved but stale. All 15,886 vectors remain value-equal at v340 by
+the writer's report, so new-body embedding freshness is unproved. Current
+native doctor exits 1 with `ok: false` for the two stale dependents; SQL/vector
+"in sync" is a count gate, not fresh prose or configured ToolHive acceptance.
+After the external 01:54:30 UTC boot, the original writer starts the existing
+stopped ToolHive workload. Root independently verifies the same container,
+image, source/SQLite read-only mounts, omission mount and network-none state.
+The complete saved current response has equal native text and structured
+results, four correct reading-order IDs and 12 structural tour steps; it
+returns the overview summary, not both complete v4 pages or an executed
+lifecycle. This is current service/result qualification, not preboot protocol
+continuity, new embeddings or real consent. Root reads complete public reports
+only, not live SQL/vector/private recovery bodies.
 
 Native overview/key-concept complete-source
 selection is qualified without increasing the 48,000-token evidence budget;
@@ -260,12 +280,14 @@ genuine useful-task/consent journey and releases exact recovery through its
 declared consumer. Keep state ownership scoped
 to `(connection, profile)`; do not regenerate valid pages for Root's retracted
 PM false positive or repeat accepted vector repair, recovery or lifecycle.
-Preserve both exact failed v3 bodies and the valid overview/concepts. The sole
-writer corrects the demonstrated stopping, exit and interpreter contracts and
-qualifies real entry-caller sources through original supported configuration
-and styles before any materially changed bounded generation. No unchanged
-How It Works or full-index replay is admitted. Original static tour traces
-remain subsystem-only; core-turn source coverage does not supply entry wiring.
+Preserve failed v3/v4 bodies and valid overview/concepts. The changed v4 sources
+now qualify actual CLI/Desktop-to-agent wiring, scoped finalization and the
+interpreter correction, but prose still omits post-compression stop and
+misstates route replacement and product identity. The sole writer qualifies
+exact source conditions through original supported per-page notes/context
+before any different bounded generation. No unchanged How It Works or
+full-index replay is admitted. Static tour traces remain subsystem-only; real
+entry-source coverage is not an executed useful task or fresh embedding proof.
 Keep 97 unwritten pages, source quality,
 real consent and warm discovery as unresolved required scope. Full-index exit
 124 and the old SDK-session failure remain terminal evidence. Preserve original

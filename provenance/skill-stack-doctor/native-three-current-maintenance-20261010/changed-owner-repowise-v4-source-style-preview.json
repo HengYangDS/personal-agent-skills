@@ -1,0 +1,214 @@
+{
+  "observed_at_utc": "2026-10-10T01:45:22.460541+00:00",
+  "native_owner": "Original RepoWise GenerationConfig.from_repo_config and select_source_evidence; supported source-context and custom style; no provider call",
+  "root": "/Users/yheng/.hermes/hermes-agent",
+  "target_config": "/Users/yheng/.hermes/hermes-agent/.repowise/config.yaml",
+  "target_style": "/Users/yheng/.hermes/hermes-agent/.repowise/styles/english-source/style.yaml",
+  "config_preimage_complete": "editor_files:\n  claude_md: false\n  agents_md: false\ndistill:\n  commands:\n    enabled: false\nhooks:\n  read_skeleton: false\n  search_digest: false\nmax_file_pages: 0\nembedder: ollama\nembedding_model: qwen3-embedding:8b\ngeneration_context:\n  token_budget: 180000\n  files:\n    repo_overview:\n    - apps/desktop/src/api/client.ts\n    - README.md\n    - hermes_cli/subcommands/gateway.py\n    - tui_gateway/entry.py\n    onboarding/getting_started:\n    - CONTRIBUTING.md\n    - website/docs/reference/package-management.md\n    - website/docs/developer-guide/contributing.md\n    - README.md\n    - package.json\n    - scripts/run_tests.sh\n    onboarding/how_it_works:\n    - agent/turn_facade.py\n    - agent/turn_api_call.py\n    - agent/turn_tool_round.py\n    - agent/session_persistence.py\n    - agent/memory_provider.py\n    - agent/turn_finalizer.py\n    - agent/turn_iteration_prep.py\n    - agent/conversation_loop.py\n    onboarding/key_concepts:\n    - agent/memory_provider.py\n    - tools/skills_hub_skillssh.py\n    - toolsets.py\n    - agent/session_persistence.py\n    - tools/skills_hub_github.py\n    - pm/packages.py\nlanguage: en\nwiki_style: english-source\n",
+  "config_preimage_sha256": "afec84975e1cbc2a05531bc731b75c48227246d749a3103b913680a449362be8",
+  "style_preimage_complete": "name: english-source\ndescription: Complete English source-grounded documentation.\nsystem_note: Write all documentation prose in English. Keep code, file paths and symbol\n  names unchanged. Use complete paragraphs rather than compressed notes. Distinguish\n  separately named runtimes and transports instead of merging them. Do not promote\n  a static graph path to an executed lifecycle without supporting source evidence.\nonboarding_condenses: true\nstyle_version: 1\n",
+  "style_preimage_sha256": "1a00db961f4fae0a3450448848263e9b4f5162f680b859b14a7ce56101af51fc",
+  "config_mode": 384,
+  "style_mode": 420,
+  "config_uid_gid": [
+    501,
+    20
+  ],
+  "style_uid_gid": [
+    501,
+    20
+  ],
+  "proposed_config": {
+    "editor_files": {
+      "claude_md": false,
+      "agents_md": false
+    },
+    "distill": {
+      "commands": {
+        "enabled": false
+      }
+    },
+    "hooks": {
+      "read_skeleton": false,
+      "search_digest": false
+    },
+    "max_file_pages": 0,
+    "embedder": "ollama",
+    "embedding_model": "qwen3-embedding:8b",
+    "generation_context": {
+      "token_budget": 340000,
+      "files": {
+        "repo_overview": [
+          "apps/desktop/src/api/client.ts",
+          "README.md",
+          "hermes_cli/subcommands/gateway.py",
+          "tui_gateway/entry.py"
+        ],
+        "onboarding/getting_started": [
+          "CONTRIBUTING.md",
+          "website/docs/reference/package-management.md",
+          "website/docs/developer-guide/contributing.md",
+          "README.md",
+          "package.json",
+          "scripts/run_tests.sh"
+        ],
+        "onboarding/how_it_works": [
+          "agent/memory_provider.py",
+          "agent/turn_facade.py",
+          "agent/turn_api_call.py",
+          "agent/turn_tool_round.py",
+          "agent/turn_iteration_prep.py",
+          "agent/session_persistence.py",
+          "hermes_cli/cli_chat_turn_mixin.py",
+          "agent/turn_finalizer.py",
+          "tui_gateway/prompt_turn.py",
+          "tui_gateway/methods_prompt.py",
+          "run_agent.py",
+          "agent/conversation_loop.py"
+        ],
+        "onboarding/key_concepts": [
+          "agent/memory_provider.py",
+          "tools/skills_hub_skillssh.py",
+          "toolsets.py",
+          "agent/session_persistence.py",
+          "tools/skills_hub_github.py",
+          "pm/packages.py"
+        ]
+      }
+    },
+    "language": "en",
+    "wiki_style": "english-source"
+  },
+  "proposed_style": {
+    "name": "english-source",
+    "description": "Complete English source-grounded documentation.",
+    "system_note": "Write all documentation prose in English. Keep code, file paths and symbol names unchanged. Use complete paragraphs rather than compressed notes. Distinguish separately named runtimes and transports instead of merging them. Do not promote a static graph path to an executed lifecycle without supporting source evidence. Use descriptive semantic subheadings, not numbered Phase or milestone labels. Preserve each branch condition, early return and failure result; describe normal fallthrough separately from stop and abort branches. Do not claim that every exit or exception shares one cleanup path without source evidence. When prose documentation disagrees with current code, name the conflict and follow the exact implementation for present behavior. Explain user input, surface admission, model and tool results, durability, optional memory synchronization and final delivery through their actual source-defined calls.",
+    "onboarding_condenses": true,
+    "style_version": 2
+  },
+  "selections": [
+    {
+      "page_key": "onboarding/how_it_works",
+      "complete_configured_files": 12,
+      "configured_estimate_tokens": 130774,
+      "all_files_complete_after_exact_reference_half_reservation": true,
+      "files": [
+        {
+          "path": "agent/memory_provider.py",
+          "bytes": 10503,
+          "sha256": "a4e44a293013fff831ac136ab77c556541cd18817f53bd662e97090cd80bd5a6"
+        },
+        {
+          "path": "agent/turn_facade.py",
+          "bytes": 11888,
+          "sha256": "77b3d199c7f44dd595482e620f88afa67c2c024a46aec8e109fa53f14727d984"
+        },
+        {
+          "path": "agent/turn_api_call.py",
+          "bytes": 13609,
+          "sha256": "a2bb50d40b8c541ef38c24fc57e0800ed179852e69fef095a835d442ecc585da"
+        },
+        {
+          "path": "agent/turn_tool_round.py",
+          "bytes": 15356,
+          "sha256": "8afef412460a4a6a0d3df0ec219919a736ba376f4add81864fd49c0e758c531f"
+        },
+        {
+          "path": "agent/turn_iteration_prep.py",
+          "bytes": 28321,
+          "sha256": "fc7251bde6eaad9f40166a4fc8f559b4929e24b902c796d4fb1db1b334014fac"
+        },
+        {
+          "path": "agent/session_persistence.py",
+          "bytes": 31171,
+          "sha256": "9c6f6bb2e0e785ee53499cbb0997a0e628f91991abd4c2cfb0d51a3afe5d2f4e"
+        },
+        {
+          "path": "hermes_cli/cli_chat_turn_mixin.py",
+          "bytes": 42378,
+          "sha256": "2d3fefb054ec75086ca0866763560910299530584e206565125e2e0f8188cd1e"
+        },
+        {
+          "path": "agent/turn_finalizer.py",
+          "bytes": 43802,
+          "sha256": "752def317a1910cb8f58a9a258c8425a9ffe29b49cfe3c31df1421ee4eac8330"
+        },
+        {
+          "path": "tui_gateway/prompt_turn.py",
+          "bytes": 70439,
+          "sha256": "11cdd2bd0eaae1e044582c25ef56ee74982c851c5a8cadde0d5cb3961ffa5865"
+        },
+        {
+          "path": "tui_gateway/methods_prompt.py",
+          "bytes": 74129,
+          "sha256": "97fdb44c92d793ea419119bb93ea9818d8b91813a3f2e5965966d98fb024faf9"
+        },
+        {
+          "path": "run_agent.py",
+          "bytes": 87031,
+          "sha256": "73efa221f42be96a41a6b8a1ee144caf47041e06f5c7d32b3bbd898d8dc250b2"
+        },
+        {
+          "path": "agent/conversation_loop.py",
+          "bytes": 94514,
+          "sha256": "68bc9e852c962511991ffa74ed65d28732e530434e4fb442f8470265bafa441c"
+        }
+      ]
+    },
+    {
+      "page_key": "onboarding/getting_started",
+      "complete_configured_files": 6,
+      "configured_estimate_tokens": 35902,
+      "all_files_complete_after_exact_reference_half_reservation": true,
+      "files": [
+        {
+          "path": "CONTRIBUTING.md",
+          "bytes": 57173,
+          "sha256": "0dcad2a93eacdad3e88037d14c95c615bce0fe578a50973a4a453757f530e659"
+        },
+        {
+          "path": "website/docs/reference/package-management.md",
+          "bytes": 33797,
+          "sha256": "920cea174cc59504067b42f3437a8ba9360aeddefc8d1f201bd5c5830250cc5b"
+        },
+        {
+          "path": "website/docs/developer-guide/contributing.md",
+          "bytes": 23050,
+          "sha256": "b4a4d5fe9d5159a8f48eb461e387c114b8efb259e779b2ebdcb26751ad4006d7"
+        },
+        {
+          "path": "README.md",
+          "bytes": 16924,
+          "sha256": "c8c3009b1cf6e8d6e48e96a9b4c549d9ab0c86fdaffd91b19f3e9d9b37d93d9d"
+        },
+        {
+          "path": "package.json",
+          "bytes": 2453,
+          "sha256": "07122ef9f0c719603efb4ed473310d5c350c86dfa3f3496943df125a7c9d3f9b"
+        },
+        {
+          "path": "scripts/run_tests.sh",
+          "bytes": 11115,
+          "sha256": "5d81d729ca0b98f89d5c944d2231eaf2a6190817b099a45f924de0af24ec3aac"
+        }
+      ]
+    }
+  ],
+  "native_selection": [
+    "onboarding:onboarding/getting_started",
+    "onboarding:onboarding/how_it_works"
+  ],
+  "caller_deadline_seconds": 900,
+  "concurrency": 1,
+  "previous_failed_batch": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-onboarding-current-generation-prose-failed-20261010T0145Z.json",
+  "only_changed_owner_settings": [
+    "generation_context.files.onboarding/how_it_works",
+    "generation_context.token_budget",
+    "existing english-source style note/version"
+  ],
+  "unrelated_settings_preserved": true,
+  "other_page_prose_not_selected": true,
+  "known_native_dependent_staleness_preserved": true,
+  "no_vendor_template_or_source_patch": true,
+  "whole_goal_complete": false
+}

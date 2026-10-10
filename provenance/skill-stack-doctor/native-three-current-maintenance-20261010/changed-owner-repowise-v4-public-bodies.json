@@ -1,0 +1,261 @@
+{
+  "observed_at_utc": "2026-10-10T02:03:43.092082+00:00",
+  "native_owner": "Original RepoWise SQLite read-only public generated page snapshot; verbatim bodies only, no native state edits",
+  "source_head": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+  "source_tree": "a7e740a2ede0998a19d9867ef6af57bb3d034fad",
+  "pages": [
+    {
+      "id": "onboarding:onboarding/getting_started",
+      "version": 4,
+      "freshness_status": "fresh",
+      "input_tokens": 65340,
+      "output_tokens": 3106,
+      "body_path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-onboarding-getting_started-v4-20261010T0201Z.md",
+      "body_bytes": 5975,
+      "body_sha256": "dd9b65d0c4a5f76ee124cd12ac7d321396b0e6ad6fd4bef20b8e3cc7afc6cbc2",
+      "style": "english-source",
+      "source_evidence": {
+        "page_key": "onboarding/getting_started",
+        "token_budget": 340000,
+        "estimated_tokens": 36159,
+        "included": [
+          {
+            "path": "CONTRIBUTING.md",
+            "truncated": false
+          },
+          {
+            "path": "website/docs/reference/package-management.md",
+            "truncated": false
+          },
+          {
+            "path": "website/docs/developer-guide/contributing.md",
+            "truncated": false
+          },
+          {
+            "path": "README.md",
+            "truncated": false
+          },
+          {
+            "path": "package.json",
+            "truncated": false
+          },
+          {
+            "path": "scripts/run_tests.sh",
+            "truncated": false
+          },
+          {
+            "path": "tests-js/package.json",
+            "truncated": false
+          }
+        ],
+        "skipped": [
+          {
+            "path": "CONTRIBUTING.md",
+            "reason": "duplicate_configured"
+          },
+          {
+            "path": "website/docs/developer-guide/contributing.md",
+            "reason": "duplicate_configured"
+          },
+          {
+            "path": "README.md",
+            "reason": "duplicate_configured"
+          },
+          {
+            "path": "package.json",
+            "reason": "duplicate_configured"
+          }
+        ]
+      },
+      "complete_public_body": true
+    },
+    {
+      "id": "onboarding:onboarding/how_it_works",
+      "version": 4,
+      "freshness_status": "fresh",
+      "input_tokens": 211271,
+      "output_tokens": 9522,
+      "body_path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-onboarding-how_it_works-v4-20261010T0201Z.md",
+      "body_bytes": 15462,
+      "body_sha256": "f0bd718a6b138bf485e207b7459a42ae1b47af1902451a32a6346ef39b39e259",
+      "style": "english-source",
+      "source_evidence": {
+        "page_key": "onboarding/how_it_works",
+        "token_budget": 340000,
+        "estimated_tokens": 137956,
+        "included": [
+          {
+            "path": "agent/memory_provider.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/turn_facade.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/turn_api_call.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/turn_tool_round.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/turn_iteration_prep.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/session_persistence.py",
+            "truncated": false
+          },
+          {
+            "path": "hermes_cli/cli_chat_turn_mixin.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/turn_finalizer.py",
+            "truncated": false
+          },
+          {
+            "path": "tui_gateway/prompt_turn.py",
+            "truncated": false
+          },
+          {
+            "path": "tui_gateway/methods_prompt.py",
+            "truncated": false
+          },
+          {
+            "path": "run_agent.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/conversation_loop.py",
+            "truncated": false
+          },
+          {
+            "path": "tools/computer_use/cua_backend_daemon.py",
+            "truncated": false,
+            "symbol": "tools/computer_use/cua_backend_daemon.py::_EmbeddedCuaDaemon::start",
+            "start_line": 160,
+            "end_line": 187
+          },
+          {
+            "path": "tools/computer_use/cua_backend.py",
+            "truncated": false,
+            "symbol": "tools/computer_use/cua_backend.py::CuaDriverBackend::start",
+            "start_line": 280,
+            "end_line": 328
+          },
+          {
+            "path": "tools/computer_use/cua_backend.py",
+            "truncated": false,
+            "symbol": "tools/computer_use/cua_backend.py::sandbox_mcp_invocation",
+            "start_line": 153,
+            "end_line": 172
+          },
+          {
+            "path": "tools/bot_desktop/runtime.py",
+            "truncated": false,
+            "symbol": "tools/bot_desktop/runtime.py::published_env",
+            "start_line": 468,
+            "end_line": 487
+          },
+          {
+            "path": "tools/bot_desktop/runtime.py",
+            "truncated": false,
+            "symbol": "tools/bot_desktop/runtime.py::_launcher_pid",
+            "start_line": 180,
+            "end_line": 193
+          },
+          {
+            "path": "tools/bot_desktop/runtime.py",
+            "truncated": false,
+            "symbol": "tools/bot_desktop/runtime.py::_pid_alive",
+            "start_line": 162,
+            "end_line": 169
+          },
+          {
+            "path": "tools/bot_desktop/runtime.py",
+            "truncated": false,
+            "symbol": "tools/bot_desktop/runtime.py::status",
+            "start_line": 559,
+            "end_line": 589
+          },
+          {
+            "path": "tools/bot_desktop/runtime.py",
+            "truncated": false,
+            "symbol": "tools/bot_desktop/runtime.py::_sandbox_status",
+            "start_line": 592,
+            "end_line": 636
+          },
+          {
+            "path": "plugins/observability/langfuse/__init__.py",
+            "truncated": false,
+            "symbol": "plugins/observability/langfuse/__init__.py::on_post_llm_call",
+            "start_line": 826,
+            "end_line": 875
+          },
+          {
+            "path": "plugins/observability/langfuse/__init__.py",
+            "truncated": false,
+            "symbol": "plugins/observability/langfuse/__init__.py::_finish_trace",
+            "start_line": 668,
+            "end_line": 693
+          },
+          {
+            "path": "plugins/observability/langfuse/__init__.py",
+            "truncated": false,
+            "symbol": "plugins/observability/langfuse/__init__.py::_get_langfuse",
+            "start_line": 227,
+            "end_line": 239
+          },
+          {
+            "path": "plugins/observability/langfuse/__init__.py",
+            "truncated": false,
+            "symbol": "plugins/observability/langfuse/__init__.py::_settle_client",
+            "start_line": 208,
+            "end_line": 224
+          },
+          {
+            "path": "plugins/observability/langfuse/__init__.py",
+            "truncated": false,
+            "symbol": "plugins/observability/langfuse/__init__.py::_build_client",
+            "start_line": 242,
+            "end_line": 289
+          },
+          {
+            "path": "plugins/observability/langfuse/__init__.py",
+            "truncated": false,
+            "symbol": "plugins/observability/langfuse/__init__.py::_secret",
+            "start_line": 91,
+            "end_line": 97
+          },
+          {
+            "path": "agent/secret_scope.py",
+            "truncated": false,
+            "symbol": "agent/secret_scope.py::get_secret",
+            "start_line": 219,
+            "end_line": 247
+          },
+          {
+            "path": "agent/secret_scope.py",
+            "truncated": false,
+            "symbol": "agent/secret_scope.py::serves_routed_profile",
+            "start_line": 93,
+            "end_line": 109
+          },
+          {
+            "path": "plugins/observability/langfuse/__init__.py",
+            "truncated": false,
+            "symbol": "plugins/observability/langfuse/__init__.py::on_api_request_error",
+            "start_line": 929,
+            "end_line": 964
+          }
+        ],
+        "skipped": []
+      },
+      "complete_public_body": true
+    }
+  ],
+  "whole_goal_complete": false
+}

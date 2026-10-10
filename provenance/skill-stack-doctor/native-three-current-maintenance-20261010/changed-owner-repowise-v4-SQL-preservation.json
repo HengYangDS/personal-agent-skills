@@ -1,0 +1,138 @@
+{
+  "observed_at_utc": "2026-10-10T02:06:25.597877+00:00",
+  "owner": "Original installed RepoWise Python/sqlite3; readonly full native table comparison; no private row values or digests output",
+  "baseline": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-onboarding-precise-lifecycle-current-recovery-20261010T0145Z.db",
+  "tables_equal": [
+    "generation_jobs",
+    "external_systems",
+    "graph_edges",
+    "graph_metrics",
+    "graph_node_membership",
+    "wiki_symbols",
+    "git_metadata",
+    "git_commits",
+    "git_commit_files",
+    "git_commit_health_deltas",
+    "git_commit_health_findings",
+    "fix_events",
+    "git_function_blame",
+    "decision_records",
+    "conversations",
+    "security_findings",
+    "dead_code_findings",
+    "doc_drift_references",
+    "doc_drift_findings",
+    "health_findings",
+    "refactoring_suggestions",
+    "performance_opportunities",
+    "performance_summaries",
+    "refactoring_opportunities",
+    "refactoring_summaries",
+    "health_file_metrics",
+    "health_snapshots",
+    "coverage_files",
+    "coverage_ingests",
+    "action_states",
+    "test_coverage",
+    "answer_cache",
+    "knowledge_graph_layers",
+    "knowledge_graph_tour_steps",
+    "kg_project_meta",
+    "kg_node_meta",
+    "pipeline_jobs",
+    "graph_nodes",
+    "webhook_events",
+    "decision_evidence",
+    "decision_edges",
+    "decision_node_links",
+    "decision_acceptances",
+    "decision_candidate_meta",
+    "decision_aliases",
+    "chat_messages"
+  ],
+  "tables_changed": {
+    "repositories": {
+      "before_count": 1,
+      "after_count": 1,
+      "removed_or_changed_rows": 1,
+      "added_or_changed_rows": 1
+    },
+    "wiki_pages": {
+      "before_count": 15886,
+      "after_count": 15886,
+      "removed_or_changed_rows": 3,
+      "added_or_changed_rows": 3
+    },
+    "llm_costs": {
+      "before_count": 11,
+      "after_count": 13,
+      "removed_or_changed_rows": 0,
+      "added_or_changed_rows": 2
+    },
+    "wiki_page_versions": {
+      "before_count": 9068,
+      "after_count": 9070,
+      "removed_or_changed_rows": 0,
+      "added_or_changed_rows": 2
+    }
+  },
+  "whole_goal_complete": false,
+  "history_preservation": {
+    "llm_costs": {
+      "all_original_rows_preserved": true,
+      "appended_rows": 2
+    },
+    "wiki_page_versions": {
+      "all_original_rows_preserved": true,
+      "appended_rows": 2
+    }
+  },
+  "changed_pages": [
+    {
+      "page_id": "module_page:apps",
+      "fields": [
+        "metadata_json"
+      ]
+    },
+    {
+      "page_id": "onboarding:onboarding/getting_started",
+      "fields": [
+        "content",
+        "summary",
+        "source_hash",
+        "input_tokens",
+        "output_tokens",
+        "version",
+        "metadata_json",
+        "updated_at"
+      ]
+    },
+    {
+      "page_id": "onboarding:onboarding/how_it_works",
+      "fields": [
+        "content",
+        "summary",
+        "source_hash",
+        "input_tokens",
+        "output_tokens",
+        "version",
+        "metadata_json",
+        "updated_at"
+      ]
+    }
+  ],
+  "all_nonselected_prose_preserved": true,
+  "original_page_id_set_equal": true,
+  "stale_pages": [
+    {
+      "id": "repo_overview:hermes-agent",
+      "version": 5,
+      "freshness_status": "stale"
+    },
+    {
+      "id": "onboarding:onboarding/key_concepts",
+      "version": 4,
+      "freshness_status": "stale"
+    }
+  ]
+}

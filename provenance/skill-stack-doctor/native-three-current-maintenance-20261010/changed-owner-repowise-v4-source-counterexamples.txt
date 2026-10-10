@@ -1,0 +1,327 @@
+--- agent/turn_tool_round.py:168-190 at 5ccb59b09523b60a4357435e65934949ce1c9a53 ---
+168:     if getattr(agent, "_incremental_persistence_failed", False):
+169:         # Tool result could not be made canonical: never send the in-memory result to
+170:         # the model or project later events from this turn.
+171:         _turn_exit_reason = "session_persistence_failed"
+172:         final_response = ""
+173:         failed = True
+174:         return _verdict("break")
+175: 
+176:     if agent._tool_guardrail_halt_decision is not None:
+177:         decision = agent._tool_guardrail_halt_decision
+178:         _turn_exit_reason = "guardrail_halt"
+179:         final_response = agent._toolguard_controlled_halt_response(decision)
+180:         agent._emit_diagnostic_status(f"⚠️ Tool guardrail halted {decision.tool_name}: {decision.code}")
+181:         append_message(messages, {"role": "assistant", "content": final_response})
+182:         # Emit the halt so it isn't mistaken for a crash; the stream callback is still
+183:         # alive, so SSE/TUI clients see the explanation.
+184:         if final_response:
+185:             agent._safe_print(f"\n{final_response}\n")
+186:             if agent.stream_delta_callback:
+187:                 with suppress(Exception):
+188:                     agent.stream_delta_callback(final_response)
+189:                     agent.stream_delta_callback(None)
+190:         return _verdict("break")
+
+--- agent/turn_tool_round.py:201-231 at 5ccb59b09523b60a4357435e65934949ce1c9a53 ---
+201: 
+202:     _ptc = compress_after_tool_results(
+203:         agent, messages=messages, system_message=system_message, user_message=user_message,
+204:         active_system_prompt=active_system_prompt, conversation_history=conversation_history,
+205:         compression_attempts=compression_attempts,
+206:         max_compression_attempts=max_compression_attempts, effective_task_id=effective_task_id,
+207:         final_response=final_response, turn_exit_reason=_turn_exit_reason,
+208:         current_turn_user_idx=current_turn_user_idx,
+209:     )
+210:     messages = _ptc.messages
+211:     active_system_prompt = _ptc.active_system_prompt
+212:     conversation_history = _ptc.conversation_history
+213:     compression_attempts = _ptc.compression_attempts
+214:     final_response = _ptc.final_response
+215:     _turn_exit_reason = _ptc.turn_exit_reason
+216:     current_turn_user_idx = _ptc.current_turn_user_idx
+217:     if _ptc.end_turn:
+218:         return _verdict("break")
+219: 
+220:     # Save session log incrementally (so progress is visible even if interrupted)
+221:     agent._session_messages = messages
+222:     # Touch activity so slow post-tool work plus a slow follow-up API call can't exceed
+223:     # the gateway inactivity timeout (HERMES_AGENT_TIMEOUT).
+224:     # Touch activity before continuing so the gateway's inactivity monitor never sees a stale timestamp
+225:     # between tool completion and the start of the next API call. Without this, a tool-call result (which
+226:     # takes ~0s to process) followed by slow post-tool processing (compression, persist) and a slow
+227:     # follow-up API call can exceed the gateway inactivity timeout (HERMES_AGENT_TIMEOUT, default 1800s) and
+228:     # the gateway kills the session before the next activity touch fires (#69559, #69131).
+229:     agent._touch_activity(f"tool results posted, continuing iteration #{api_call_count}")
+230:     return _verdict("continue")
+231: 
+
+--- hermes_cli/cli_chat_turn_mixin.py:49-92 at 5ccb59b09523b60a4357435e65934949ce1c9a53 ---
+49:     def chat(self, message, images: list = None, voice_input: bool = False) -> Optional[str]:
+50:         """Run one user turn; returns the agent's response, or None on error.
+51: 
+52:         Input typed while the agent runs goes to ``_interrupt_queue`` (separate from
+53:         ``_pending_input`` so process_loop and the interrupt monitor never compete); an
+54:         interrupting message is re-queued as the next turn. ``voice_input`` gates the
+55:         concise voice-response prefix.
+56: 
+57:         Args: message: The user's message (str or multimodal content list) images: Optional list of Path
+58:         objects for attached images voice_input: True when the message came from voice transcription (gates
+59:         the concise voice-response prefix, #65827)
+60:         """
+61:         from cli import ChatConsole, _ChatTurn, _DIM, _RST, _accent_hex, _cprint, set_secret_capture_callback
+62:         from tools.process_registry_notifications import TimelineNotification
+63:         # Single-query and direct chat callers do not go through run().
+64:         set_secret_capture_callback(self._secret_capture_callback)
+65:         # Reset per turn; only a real interrupt flips it, so early returns leave it False.
+66:         self._last_turn_interrupted = False
+67: 
+68:         if not self._ensure_runtime_credentials():
+69:             return None
+70: 
+71:         turn_route = self._resolve_turn_agent_config(message)
+72:         if turn_route["signature"] != self._active_agent_route_signature:
+73:             _retire_agent(self)
+74:         if self.agent is None:
+75:             _cprint(f"{_DIM}{t('cli.chat.initializing_agent')}{_RST}")
+76:         if not self._init_agent(model_override=turn_route["model"], runtime_override=turn_route["runtime"],
+77:                                 request_overrides=turn_route.get("request_overrides")):
+78:             return None
+79:         agent = self.agent
+80:         if agent is None:
+81:             return None
+82:         self._sync_fallback_chain_with_config(agent)  # chain added after this chat opened reaches this turn
+83:         message = self._chat_route_images(message, images)
+84: 
+85:         if isinstance(message, str) and not isinstance(message, TimelineNotification):
+86:             message, blocked = self._chat_expand_context_references(message)
+87:             if blocked is not None:
+88:                 return blocked
+89:             # Lone surrogates (rich-text clipboard paste) crash the OpenAI SDK's JSON serialization.
+90:             from agent.message_sanitization import _sanitize_surrogates
+91:             message = _sanitize_surrogates(message)
+92: 
+
+--- hermes_cli/cli_chat_turn_mixin.py:361-395 at 5ccb59b09523b60a4357435e65934949ce1c9a53 ---
+361:         # value so a close-path marker follows the same dict instead of a second user row.
+362:         _persist_clean_user_message = message if (turn.voice_prefix or agent_message != message) else None
+363:         _one_turn_model_restore = getattr(self, "_pending_one_turn_model_restore", None)
+364:         self._pending_one_turn_model_restore = None
+365:         try:
+366:             from agent.notification_presentation import notification_turn
+367:             muted = getattr(turn, "mute_notification_reply", False)
+368:             with notification_turn(self.agent, muted=muted, session_id=self.session_id):
+369:                 turn.result = self.agent.run_conversation(
+370:                     user_message=agent_message,
+371:                     conversation_history=self.conversation_history[:-1],
+372:                     stream_callback=None if muted else turn.stream_callback, task_id=self.session_id,
+373:                     persist_user_message=_persist_clean_user_message, moa_config=_moa_cfg,
+374:                 )
+375:             if getattr(self, "_pending_moa_disable_after_turn", False):
+376:                 _restore = getattr(self, "_pending_moa_restore_model", None) or {}
+377:                 for _key, _value in _restore.items():
+378:                     if _value is not None:
+379:                         setattr(self, _key, _value)
+380:                 _retire_agent(self)
+381:                 self._pending_moa_restore_model = None
+382:                 self._pending_moa_disable_after_turn = False
+383:         except Exception as exc:
+384:             logging.error("run_conversation raised: %s", exc, exc_info=True)
+385:             _summary = getattr(self.agent, '_summarize_api_error', lambda e: str(e)[:300])(exc)
+386:             from hermes_cli.cli_chat_error_copy import chat_error_response
+387:             turn.result = {
+388:                 "final_response": chat_error_response(
+389:                     exc, provider=str(getattr(self.agent, "provider", "") or self.provider or ""),
+390:                     model=str(getattr(self.agent, "model", "") or self.model or "")),
+391:                 "messages": [], "api_calls": 0,
+392:                 "completed": False, "failed": True, "error": _summary,
+393:             }
+394:         finally:
+395:             if _one_turn_model_restore:
+
+--- agent/conversation_loop.py:1638-1671 at 5ccb59b09523b60a4357435e65934949ce1c9a53 ---
+1638:         **{f.name: getattr(_ctx, f.name.lstrip("_")) for f in fields(_LoopState) if f.name in _CTX_FIELDS},
+1639:     )
+1640:     # Opt-in runtime: api_mode == codex_app_server hands the whole turn to the codex
+1641:     # app-server subprocess (see agent/transports/codex_app_server_session.py).
+1642:     if agent.api_mode == "codex_app_server" and (codex_result := _codex_app_server_turn(agent, s)) is not None:
+1643:         return codex_result
+1644: 
+1645:     _prelude_action, _prelude_result = play_prelude(agent, s, prelude)
+1646:     if _prelude_action == "return":
+1647:         return _prelude_result
+1648:     while _prelude_action != "break" and (
+1649:         (s.api_call_count < agent.max_iterations and agent.iteration_budget.remaining > 0) or agent._budget_grace_call
+1650:     ):
+1651:         if _run_phase(begin_iteration, agent, s).action == "break":
+1652:             break
+1653:         _run_phase(prepare_iteration, agent, s)
+1654:         _run_phase(assemble_api_request, agent, s)
+1655:         _pg = _run_phase(run_preflight_gate, agent, s)
+1656:         if _pg.action == "return":
+1657:             return _pg.result
+1658:         if _pg.action == "break":
+1659:             break
+1660:         if _pg.action == "continue":
+1661:             continue
+1662:         _run_phase(announce_api_call, agent, s)
+1663: 
+1664:         s.api_start_time, s.retry_count, s.max_retries = time.time(), 0, agent._api_max_retries
+1665:         s._retry, s.finish_reason, s.response, s.api_kwargs = TurnRetryState(), "stop", None, None
+1666:         s.api_request_id = agent._current_api_request_id = f"{s.turn_id}:api:{s.api_call_count}"
+1667: 
+1668:         early_result = _run_api_retry_loop(agent, s)
+1669:         if early_result is not None:
+1670:             return early_result
+1671: 
+
+--- scripts/run_tests.sh:46-75 at 5ccb59b09523b60a4357435e65934949ce1c9a53 ---
+46: # a branch switch or lock edit never runs the suite against the previous
+47: # dependency set.
+48: #
+49: # Without an activation, an explicit HERMES_PYTHON that has pytest is honored:
+50: # the Nix devShell's editable venv and CI's minimal installer lanes provide
+51: # one on purpose. The import check matters: a wrapped `hermes` binary exports
+52: # HERMES_PYTHON pointing at a release venv without pytest.
+53: _has_pytest() { [ -n "$1" ] && [ -x "$1" ] && "$1" -c 'import pytest' 2>/dev/null; }
+54: # shellcheck source=scripts/_activation.sh
+55: . "$SCRIPT_DIR/_activation.sh"
+56: if [ -z "${__HERMES_ACTIVATED:-}" ] && _has_pytest "${HERMES_PYTHON:-}"; then
+57:   PYTHON="$HERMES_PYTHON"
+58:   echo "▶ not activated — using HERMES_PYTHON: $PYTHON"
+59: else
+60:   if ! hermes_activation_current "$REPO_ROOT"; then
+61:     if [ -n "${__HERMES_TESTS_REEXEC:-}" ]; then
+62:       echo "error: run-in-hermes-env did not produce a current environment for $REPO_ROOT" >&2
+63:       exit 1
+64:     fi
+65:     echo "▶ environment missing or stale for $REPO_ROOT — re-running under run-in-hermes-env" >&2
+66:     export __HERMES_TESTS_REEXEC=1
+67:     exec "$SCRIPT_DIR/run-in-hermes-env" "$BASH" "${BASH_SOURCE[0]}" "$@"
+68:   fi
+69:   PYTHON="${__HERMES_TEST_PYTHON:-}"
+70:   if ! _has_pytest "$PYTHON"; then
+71:     echo "error: activation provided no test interpreter with pytest (__HERMES_TEST_PYTHON=${PYTHON:-unset})" >&2
+72:     exit 1
+73:   fi
+74: fi
+75: 
+
+--- tui_gateway/methods_prompt.py:606-641 at 5ccb59b09523b60a4357435e65934949ce1c9a53 ---
+606: def _run_after_agent_ready(
+607:     rid, sid, session, text, display_kind, display_metadata, hosted_terminal_callback, turn_author=None
+608: ):
+609:     """Turn thread body: patient wait for a deferred build (a slow build must not eat the
+610:     accepted in-flight message), then run."""
+611:     # The wait delivers the prompt when the still-running build completes, honors a cancel promptly, notices
+612:     # the user once past the slow threshold, and only errors when the build itself fails or the bounded cap
+613:     # expires. See #63078.
+614:     err = _wait_agent_for_prompt(session, rid, sid)
+615:     if err:
+616:         # Terminal frame + retained snapshot (not a bare "error" event): the snapshot is
+617:         # the only way resume shows this to a disconnected client.
+618:         _emit_terminal_turn_error(
+619:             sid, session, (err.get("error") or {}).get("message", "agent initialization failed"),
+620:             error_surface={"layer": "runtime", "code": "agent_init_failed", "retryable": True})
+621:         with session["history_lock"]:
+622:             session["running"] = False
+623:             session["last_active"] = time.time()
+624:         _emit("session.info", sid, _session_info(session.get("agent"), session))
+625:         return
+626:     with session["history_lock"]:
+627:         if session.get("_turn_cancel_requested") or not session.get("running"):
+628:             session["running"] = False
+629:             _clear_inflight_turn(session)
+630:             # Without this emit the turn vanishes silently after {"status": "streaming"}.
+631:             _emit("error", sid, {"message": (
+632:                 "Turn cancelled before the agent was ready"
+633:                 if session.get("_turn_cancel_requested")
+634:                 else "Session no longer running before the agent was ready")})
+635:             return
+636:     _run_prompt_submit(
+637:         rid, sid, session, text, display_kind=display_kind, display_metadata=display_metadata,
+638:         terminal_callback=hosted_terminal_callback, turn_author=turn_author)
+639: 
+640: 
+641: _TRUNCATION_PARAMS = (
+
+--- tui_gateway/methods_prompt.py:681-685 at 5ccb59b09523b60a4357435e65934949ce1c9a53 ---
+681: @method("prompt.submit")
+682: def _(rid, params: dict) -> dict:
+683:     from hermes_cli.input_sanitize import sanitize_user_prompt_text
+684:     sid = params.get("session_id", "")
+685:     raw_text = params.get("text", "")
+
+--- tui_gateway/prompt_turn.py:778-817 at 5ccb59b09523b60a4357435e65934949ce1c9a53 ---
+778:     # not a raw user bubble; the post-turn stamp is the fallback for an older agent.
+779:     st.run_kwargs = run_kwargs = {
+780:         "conversation_history": list(st.history),
+781:         "stream_callback": _stream,
+782:         "persist_user_message": (
+783:             _build_persist_user_message(prompt, images, run_message) if images else prompt)}
+784:     try:
+785:         run_params = inspect.signature(agent.run_conversation).parameters
+786:     except (TypeError, ValueError):
+787:         run_params = {}
+788:     if "task_id" in run_params:
+789:         run_kwargs["task_id"] = session["session_key"]
+790:     if display_kind and "persist_user_display_kind" in run_params:
+791:         run_kwargs["persist_user_display_kind"] = display_kind
+792:     if display_metadata and "persist_user_display_metadata" in run_params:
+793:         run_kwargs["persist_user_display_metadata"] = display_metadata
+794:     if turn_author and "turn_author" in run_params:
+795:         run_kwargs["turn_author"] = turn_author
+796:     if "prelude" in run_params:
+797:         from agent.initiate_setup_prompt import initiate_setup_prelude
+798:         prelude = initiate_setup_prelude(
+799:             text, _resolve_agent_platform(_session_source(session)), agent.valid_tool_names, st.history)
+800:         if prelude is not None:
+801:             run_kwargs["prelude"] = prelude
+802:     _adopt_submit_user_row(session, agent, run_kwargs["persist_user_message"], text)
+803:     # Live-rename hook: auto-titling fires inside the turn prologue.
+804:     _title_key = session.get("session_key") or sid
+805:     agent._on_session_title = lambda t, _src, _k=_title_key: _emit(
+806:         "session.title", sid, {"session_id": _k, "title": t})
+807:     _usage_stop, _usage_thread = _start_usage_ticker(sid, agent)
+808:     try:
+809:         from agent.notification_presentation import notification_turn, event_presentation_muted
+810:         with notification_turn(agent, muted=event_presentation_muted("message.delta", sid), session_id=sid):
+811:             st.result = agent.run_conversation(run_message, **st.run_kwargs)
+812:     finally:
+813:         # Stop AND join before anything emits: a tick surviving past message.complete would
+814:         # roll the client's usage back to a stale snapshot (unbounded join: same worst case).
+815:         _usage_stop.set()
+816:         _usage_thread.join()
+817: 
+
+--- tui_gateway/prompt_turn.py:1160-1189 at 5ccb59b09523b60a4357435e65934949ce1c9a53 ---
+1160:         display_kind or "user", len(text) if isinstance(text, str) else "-", len(images))
+1161:     if not muted:
+1162:         _emit("message.start", sid)
+1163: 
+1164:     def run_body():
+1165:         # RPC-dispatcher ContextVars do not follow onto this thread: rebind the transport
+1166:         # before any tool can commission a child (delegate_task captures it as authority).
+1167:         transport_token = bind_transport(session.get("transport"))
+1168:         runtime_session_token = _current_runtime_session_record.set(session)
+1169:         st = _TurnRun(
+1170:             session["agent"], session.pop("one_turn_model_restore", None), terminal_callback,
+1171:             receipt_committed=terminal_callback is None)
+1172:         st.marker_key = _record_turn_marker(session, text, auto_continue=terminal_callback is None,
+1173:             notification_category=(display_metadata or {}).get("notification_category"))
+1174:         goal_followup = None
+1175:         try:
+1176:             prepared = _prepare_turn_input(sid, session, st, text, images)
+1177:             if prepared is None:
+1178:                 if st.terminal_callback is not None and not st.receipt_attempted:
+1179:                     st.receipt_attempted = True
+1180:                     st.terminal_callback({
+1181:                         "status": "failed", "text": "", "error": "Context injection refused."})
+1182:                     st.receipt_committed = True
+1183:                 return
+1184:             prompt, run_message, cols, streamer = prepared
+1185:             _invoke_agent(
+1186:                 sid, session, st, prompt, run_message, streamer, images, display_kind,
+1187:                 display_metadata, turn_author, text)
+1188:             status_note = _absorb_turn_result(
+1189:                 sid, session, st, text, display_kind, display_metadata)
