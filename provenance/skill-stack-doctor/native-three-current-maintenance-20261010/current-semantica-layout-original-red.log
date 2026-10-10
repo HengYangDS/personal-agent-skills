@@ -1,0 +1,21 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_ test_native_local_layout_worker_does_not_require_remote_scripts_or_network_access _
+
+    def test_native_local_layout_worker_does_not_require_remote_scripts_or_network_access():
+        native = NativeApp()
+        response = request(adapter().ExplorerBoundary(native, port=8880, access_key="fixture"))
+        directives = {
+            parts[0]: set(parts[1:])
+            for directive in response.headers["content-security-policy"].split(";")
+            if (parts := directive.split())
+        }
+>       assert directives.get("worker-src") == {"'self'", "blob:"}
+E       assert None == {"'self'", 'blob:'}
+E        +  where None = <built-in method get of dict object at 0x1090b15c0>('worker-src')
+E        +    where <built-in method get of dict object at 0x1090b15c0> = {'default-src': {"'self'"}, 'script-src': {"'self'"}, 'style-src': {"'self'", "'unsafe-inline'"}, 'img-src': {"'self'", 'data:'}, ...}.get
+
+tests/test_explorer_view.py:59: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_explorer_view.py::test_native_local_layout_worker_does_not_require_remote_scripts_or_network_access
+1 failed, 29 deselected in 0.17s

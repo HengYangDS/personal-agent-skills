@@ -1,0 +1,195 @@
+{
+  "observed_utc": "2026-10-10T10:08:12.470221+00:00",
+  "owner": "Agent Memory / Semantica Explorer browser boundary",
+  "subject": "2c2202ecf79c1e419f4062eb1d635d83ee4e4519",
+  "protected": {
+    "lane": {
+      "count": 192,
+      "unchanged": 192,
+      "differences": []
+    },
+    "canonical": {
+      "count": 192,
+      "unchanged": 192,
+      "differences": []
+    }
+  },
+  "runtime": {
+    "graph": {
+      "path": "/Users/yheng/Library/Application Support/Semantica/graph.json",
+      "unchanged": true,
+      "postimage": {
+        "sha256": "dfa5a805297554f9a368007b7519fe01213a063042dec154b867298d9e31dc8c",
+        "mode": 384,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3249070876,
+        "bytes": 33481023
+      }
+    },
+    "provenance": {
+      "path": "/Users/yheng/Library/Application Support/Semantica/provenance.db",
+      "unchanged": true,
+      "postimage": {
+        "sha256": "0405637258bffe8c04d40d965a78c476f4a360f1e0b8768b43c0daff2ed5141e",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 2706076425,
+        "bytes": 14135296
+      }
+    },
+    "plist": {
+      "path": "/Users/yheng/Library/LaunchAgents/local.agent-memory.semantica-explorer.plist",
+      "unchanged": true,
+      "postimage": {
+        "sha256": "b43961c51879acd76d4d26eb2783c66a574bfdc219a70fc0d2b4f54fa8dc6ec2",
+        "mode": 384,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3183053277,
+        "bytes": 1366
+      }
+    }
+  },
+  "owned": {
+    "lane": {
+      "integrations/semantica/explorer_view.py": {
+        "sha256": "349997de9679e1e38cd154f10a97a3cd20de03676a67d27b3b324da90d06448c",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3181131379,
+        "bytes": 13682
+      },
+      "tests/test_explorer_view.py": {
+        "sha256": "396f7113a1dad66213000471aaa455429c35dfeae2b5e5a593a543b2b2d41424",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3181129713,
+        "bytes": 9749
+      }
+    },
+    "canonical": {
+      "integrations/semantica/explorer_view.py": {
+        "sha256": "349997de9679e1e38cd154f10a97a3cd20de03676a67d27b3b324da90d06448c",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3258996501,
+        "bytes": 13682
+      },
+      "tests/test_explorer_view.py": {
+        "sha256": "396f7113a1dad66213000471aaa455429c35dfeae2b5e5a593a543b2b2d41424",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3258996502,
+        "bytes": 9749
+      }
+    }
+  },
+  "official_package": {
+    "version": "0.7.0",
+    "files": 500,
+    "unchanged": 500,
+    "differences": [],
+    "preimage": "package-preimage.json"
+  },
+  "gui": {
+    "source_path": "/Users/yheng/projects/web-ingestion-benchmark/README.md",
+    "source_bytes": 1364,
+    "source_sha256": "b274193e715335a7424dfc212f21789adcf088fe285a26295e4236547656dc53",
+    "candidate_source_equal": true,
+    "production_source_equal": true,
+    "native_mcp_source_equal": true,
+    "candidate_worker_executing": true,
+    "production_worker_count": 1,
+    "candidate_focus": "true",
+    "production_focus": "true",
+    "production_provenance_visible": true,
+    "observations": "native-gui-observations.json",
+    "screenshots": [
+      "candidate-native-focused-source.jpg",
+      "production-native-focused-source.jpg"
+    ]
+  },
+  "cleanup": {
+    "8880": {
+      "listening_pids": [
+        12939
+      ]
+    },
+    "18980": {
+      "listening_pids": []
+    },
+    "8878": {
+      "listening_pids": [
+        1511
+      ]
+    },
+    "19077": {
+      "listening_pids": [
+        1900
+      ]
+    },
+    "9077": {
+      "listening_pids": [
+        7556
+      ]
+    },
+    "owned_browser_tab_closed": true,
+    "preserved_browser_tabs": [
+      "about:blank"
+    ],
+    "owned_candidate_session": 38021,
+    "owned_candidate_exit": 0,
+    "owned_tests_terminal": true,
+    "new_owned_source_bytecode": 0,
+    "foreign_services_unchanged": {
+      "8878": 1511,
+      "19077": 1900,
+      "9077": 7556
+    }
+  },
+  "acceptance": {
+    "authentic_red": "red.log",
+    "focused": "30 passed",
+    "full_locked_python_3_12": "564 passed, 15 originally deselected",
+    "native_assembly": "8 passed",
+    "ruff_check_format": "55 files passed",
+    "native_failure_preserved": "native-assembly.log: 8 deselected, exit 5, corrected with explicit integration marker",
+    "candidate_selector_failure_preserved": "candidate-native-focused.jpg: incorrect accessible selector, not successful Focus proof",
+    "early_production_refusal": "First navigation before readiness refused; the same service subsequently became ready without another restart.",
+    "security_scope": "Only worker-src 'self' blob: added to the owned CSP; authentication, Host/Origin, external-network, and graph-write policies unchanged."
+  },
+  "publication": {
+    "lane": {
+      "head": "2c2202ecf79c1e419f4062eb1d635d83ee4e4519",
+      "status": [
+        " M docs/acceptance.md",
+        " M docs/superpowers/plans/2026-10-01-mem0-runtime.md",
+        " M integrations/hindsight/source_policy.py",
+        " M integrations/hindsight/tests/test_native_lifecycle.py",
+        " M integrations/hindsight/tests/test_source_policy.py"
+      ]
+    },
+    "canonical": {
+      "head": "2c2202ecf79c1e419f4062eb1d635d83ee4e4519",
+      "status": []
+    }
+  },
+  "rollback": {
+    "native_reverse_patch_dry_run_exit": 0,
+    "scope": "The two owned files only. Native LaunchAgent kickstart required after a separately authorized rollback; no rollback was activated."
+  },
+  "unproved_scope": [
+    "No claim of complete GUI or program acceptance.",
+    "External Google Fonts remain CSP-blocked.",
+    "Original graph-update WebSocket is intentionally refused 403 under the existing read-only boundary.",
+    "Native duplicate OpenAPI operation-ID warnings remain; not an observed failure of the qualified source/focus/provenance journey.",
+    "Hindsight Q1.4/Q1.5/Q1.6 and other remaining goal gates are not closed by this receipt."
+  ],
+  "retention_consumer": "Existing goal Q5.3/Q7.6/Q7.8 and documentation publication; preserve this batch and original failed receipts until that owner releases them."
+}

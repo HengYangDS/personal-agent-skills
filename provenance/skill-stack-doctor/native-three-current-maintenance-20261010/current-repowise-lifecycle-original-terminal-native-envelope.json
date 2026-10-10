@@ -1,0 +1,88 @@
+{
+  "observed_at_utc": "2026-10-10T10:38:36.353126+00:00",
+  "scope": "Original native workload stop/status and finally restoration, not content or whole-product acceptance",
+  "transaction_started_at_utc": "2026-10-10T10:37:36.734933+00:00",
+  "transaction_deadline_utc": "2026-10-10T10:40:36.734933+00:00",
+  "elapsed_seconds": 59.618,
+  "stop_accepted": true,
+  "root_refusal_receipt_arrived_during_window": true,
+  "original_native_restoration_accepted": false,
+  "selected_final": {
+    "name": "repowise-hermes-readonly",
+    "package": "sha256:a9674a541d3e5f5e0d353f1a6d2b1185ed1e805991851e0dbacbe57fad8f25b6",
+    "url": "http://127.0.0.1:21976/mcp",
+    "port": 21976,
+    "transport_type": "stdio",
+    "proxy_mode": "streamable-http",
+    "status": "starting",
+    "created_at": "2026-10-10T06:25:18.256836+08:00",
+    "group": "default",
+    "started_at": "0001-01-01T00:00:00Z"
+  },
+  "steps": [
+    {
+      "observed_at_utc": "2026-10-10T10:38:06.935120+00:00",
+      "step": "stop",
+      "command": [
+        "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+        "stop",
+        "repowise-hermes-readonly",
+        "--timeout",
+        "5"
+      ],
+      "caller_deadline_seconds": 75,
+      "deadline_reached": false,
+      "elapsed_seconds": 30.2,
+      "owned_pid": 28468,
+      "exit": 0
+    },
+    {
+      "observed_at_utc": "2026-10-10T10:38:06.984144+00:00",
+      "step": "stopped-status",
+      "command": [
+        "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+        "list",
+        "--all",
+        "--format",
+        "json"
+      ],
+      "caller_deadline_seconds": 10,
+      "deadline_reached": false,
+      "elapsed_seconds": 0.048,
+      "owned_pid": 29620,
+      "exit": 0
+    },
+    {
+      "observed_at_utc": "2026-10-10T10:38:36.177982+00:00",
+      "step": "restore",
+      "command": [
+        "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+        "start",
+        "repowise-hermes-readonly"
+      ],
+      "caller_deadline_seconds": 40,
+      "deadline_reached": false,
+      "elapsed_seconds": 0.095,
+      "owned_pid": 30533,
+      "exit": 0
+    },
+    {
+      "observed_at_utc": "2026-10-10T10:38:36.351090+00:00",
+      "step": "final-status",
+      "command": [
+        "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+        "list",
+        "--all",
+        "--format",
+        "json"
+      ],
+      "caller_deadline_seconds": 10,
+      "deadline_reached": false,
+      "elapsed_seconds": 0.173,
+      "owned_pid": 30555,
+      "exit": 0
+    }
+  ],
+  "same_configuration_sha256": "2a2c8e1536b8842f987a04b24ba45a808bd608c416d81d814182266ae71b9c7a",
+  "whole_goal_complete": false
+}

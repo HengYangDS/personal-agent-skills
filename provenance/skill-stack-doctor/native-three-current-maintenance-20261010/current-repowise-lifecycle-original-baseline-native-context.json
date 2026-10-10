@@ -1,0 +1,70 @@
+{
+  "observed_at_utc": "2026-10-10 10:36:58 UTC",
+  "tool": "mcp__repowise_hermes_readonly__get_context",
+  "arguments": {
+    "targets": [
+      "agent/session_persistence.py::SessionPersistenceMixin"
+    ],
+    "include": [
+      "full_doc"
+    ],
+    "compact": false
+  },
+  "actual_current_native_connection": true,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"targets\":{\"agent/session_persistence.py::SessionPersistenceMixin\":{\"type\":\"symbol\",\"docs\":{\"name\":\"SessionPersistenceMixin\",\"kind\":\"class\",\"file_path\":\"agent/session_persistence.py\",\"qualified_name\":\"agent.session_persistence.SessionPersistenceMixin\",\"signature\":\"class SessionPersistenceMixin\",\"docstring\":\"Session DB flush and trajectory persistence (see module docstring).\",\"file_summary\":\"Durable transcript persistence for `AIAgent` (mixin; MRO-resolved from `run_agent`): SQLite flush with intrinsic `_DB_PERSISTED_MARKER` dedup, ephemeral-scaffolding filtering, explicit trajectory export.\",\"documentation\":\"# agent/session_persistence.py\\n\\n## Overview\\n\\nDurable transcript persistence for `AIAgent` (mixin; MRO-resolved from `run_agent`): SQLite flush\\nwith intrinsic `_DB_PERSISTED_MARKER` dedup, ephemeral-scaffolding filtering, explicit\\ntrajectory export.\\n\\nIt defines `SessionPersistenceMixin`, `durable_user_row_content` and `adopt_unanswered_turn`. It is imported by 24 files (12 of them tests). Of the others, 3 are in `agent`. It imports 10 files from this repository. 8 of them are in `agent`. It belongs to the Application layer.\\n\\n## Public API\\n\\n- `def durable_user_row_content(agent, msg: Dict, content: Any, api_content: Any) -> Tuple[Any, Any]`: `(content, api_content)` as the current turn's user row is written: the persist override is the clean transcript, the live content is what…\\n- `def adopt_unanswered_turn(history: List[Dict[str, Any]], query: Any, agent: Any) -> bool`: Re-stage the transcript's unanswered tail row as THIS turn's user message; True when adopted.\\n- `class SessionPersistenceMixin`: Session DB flush and trajectory persistence (see module docstring).\\n\\nAlso defined: `logger = logging.getLogger(\\\"run_agent\\\")`.\\n\\n## Used by\\n\\n- `tests/agent/test_api_content_row_addressed_backfill.py`, `tests/agent/test_codex_echo_ownership.py`, `tests/agent/test_cross_process_turn_lease.py`, `tests/agent/test_dropped_tool_call_recovery.py`, `tests/agent/test_load_time_durability_stamp.py`, `tests/agent/test_merged_user_override.py`, `tests/agent/test_notification_persistence.py`, `tests/agent/test_run_agent.py`, `tests/agent/test_session_snapshot_removal.py`\\n- `agent/agent_runtime_helpers.py`, `agent/turn_context.py`, `agent/turn_facade_lease.py`\\n- `hermes_state_rewind.py`, `run_agent.py`\\n- `hermes_cli/cli_session_mixin.py`, `hermes_cli/quiet_single_query.py`\\n- `evals/session_snapshot_removal.py`\\n- `evals/codex_echo/probe.py`\\n- `gateway/run.py`\\n- `gateway/platforms/api_server.py`\\n- `tests/agent/transports/test_codex_event_projector.py`\\n- `tests/gateway/test_gateway_history_persistence_stamp.py`\\n- `tests/hermes_state/test_append_messages_batch.py`\\n- `tui_gateway/session_workdir.py`\\n\\n## Depends on\\n\\n- `agent/context_compressor.py`, `agent/lazy_forward.py`, `agent/memory_manager.py`, `agent/tool_dispatch_helpers.py`, `agent/trajectory.py`, `agent/message_metadata.py`, `agent/transcript_repair.py`, `agent/agent_runtime_helpers.py`\\n- `hermes_state.py`, `hermes_state_errors.py`\\n\\n## Questions this page answers\\n\\n- What does `agent/session_persistence.py` export?\\n- Where is `durable_user_row_content` defined?\\n- What imports `agent/session_persistence.py`?\\n\\n---\\n\\n*Generated from parsed code, the import graph and git history.*\",\"used_by\":[\"run_agent.py\",\"evals/codex_echo/probe.py\",\"evals/session_snapshot_removal.py\",\"tests/agent/test_api_content_row_addressed_backfill.py\",\"tests/agent/test_codex_echo_ownership.py\",\"tests/agent/test_session_snapshot_removal.py\",\"tests/agent/transports/test_codex_event_projector.py\"]},\"hotspot\":false,\"freshness\":{\"confidence_score\":1.0,\"freshness_status\":\"fresh\",\"is_stale\":false}}},\"_meta\":{\"index_age_days\":0,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false}}"
+      }
+    ],
+    "structuredContent": {
+      "result": {
+        "_meta": {
+          "embedder_degraded": false,
+          "index_age_days": 0,
+          "indexed_commit": "5ccb59b09523"
+        },
+        "targets": {
+          "agent/session_persistence.py::SessionPersistenceMixin": {
+            "docs": {
+              "docstring": "Session DB flush and trajectory persistence (see module docstring).",
+              "documentation": "# agent/session_persistence.py\n\n## Overview\n\nDurable transcript persistence for `AIAgent` (mixin; MRO-resolved from `run_agent`): SQLite flush\nwith intrinsic `_DB_PERSISTED_MARKER` dedup, ephemeral-scaffolding filtering, explicit\ntrajectory export.\n\nIt defines `SessionPersistenceMixin`, `durable_user_row_content` and `adopt_unanswered_turn`. It is imported by 24 files (12 of them tests). Of the others, 3 are in `agent`. It imports 10 files from this repository. 8 of them are in `agent`. It belongs to the Application layer.\n\n## Public API\n\n- `def durable_user_row_content(agent, msg: Dict, content: Any, api_content: Any) -> Tuple[Any, Any]`: `(content, api_content)` as the current turn's user row is written: the persist override is the clean transcript, the live content is what…\n- `def adopt_unanswered_turn(history: List[Dict[str, Any]], query: Any, agent: Any) -> bool`: Re-stage the transcript's unanswered tail row as THIS turn's user message; True when adopted.\n- `class SessionPersistenceMixin`: Session DB flush and trajectory persistence (see module docstring).\n\nAlso defined: `logger = logging.getLogger(\"run_agent\")`.\n\n## Used by\n\n- `tests/agent/test_api_content_row_addressed_backfill.py`, `tests/agent/test_codex_echo_ownership.py`, `tests/agent/test_cross_process_turn_lease.py`, `tests/agent/test_dropped_tool_call_recovery.py`, `tests/agent/test_load_time_durability_stamp.py`, `tests/agent/test_merged_user_override.py`, `tests/agent/test_notification_persistence.py`, `tests/agent/test_run_agent.py`, `tests/agent/test_session_snapshot_removal.py`\n- `agent/agent_runtime_helpers.py`, `agent/turn_context.py`, `agent/turn_facade_lease.py`\n- `hermes_state_rewind.py`, `run_agent.py`\n- `hermes_cli/cli_session_mixin.py`, `hermes_cli/quiet_single_query.py`\n- `evals/session_snapshot_removal.py`\n- `evals/codex_echo/probe.py`\n- `gateway/run.py`\n- `gateway/platforms/api_server.py`\n- `tests/agent/transports/test_codex_event_projector.py`\n- `tests/gateway/test_gateway_history_persistence_stamp.py`\n- `tests/hermes_state/test_append_messages_batch.py`\n- `tui_gateway/session_workdir.py`\n\n## Depends on\n\n- `agent/context_compressor.py`, `agent/lazy_forward.py`, `agent/memory_manager.py`, `agent/tool_dispatch_helpers.py`, `agent/trajectory.py`, `agent/message_metadata.py`, `agent/transcript_repair.py`, `agent/agent_runtime_helpers.py`\n- `hermes_state.py`, `hermes_state_errors.py`\n\n## Questions this page answers\n\n- What does `agent/session_persistence.py` export?\n- Where is `durable_user_row_content` defined?\n- What imports `agent/session_persistence.py`?\n\n---\n\n*Generated from parsed code, the import graph and git history.*",
+              "file_path": "agent/session_persistence.py",
+              "file_summary": "Durable transcript persistence for `AIAgent` (mixin; MRO-resolved from `run_agent`): SQLite flush with intrinsic `_DB_PERSISTED_MARKER` dedup, ephemeral-scaffolding filtering, explicit trajectory export.",
+              "kind": "class",
+              "name": "SessionPersistenceMixin",
+              "qualified_name": "agent.session_persistence.SessionPersistenceMixin",
+              "signature": "class SessionPersistenceMixin",
+              "used_by": [
+                "run_agent.py",
+                "evals/codex_echo/probe.py",
+                "evals/session_snapshot_removal.py",
+                "tests/agent/test_api_content_row_addressed_backfill.py",
+                "tests/agent/test_codex_echo_ownership.py",
+                "tests/agent/test_session_snapshot_removal.py",
+                "tests/agent/transports/test_codex_event_projector.py"
+              ]
+            },
+            "freshness": {
+              "confidence_score": 1,
+              "freshness_status": "fresh",
+              "is_stale": false
+            },
+            "hotspot": false,
+            "type": "symbol"
+          }
+        }
+      }
+    },
+    "isError": false
+  },
+  "complete_document_bytes": 2652,
+  "complete_document_characters": 2650,
+  "text_equals_structured": true,
+  "caller_preflight_corrections": [
+    "A pure-memory guard initially used character count instead of UTF-8 bytes.",
+    "The orchestration isolate does not expose TextEncoder; both failed caller checks caused no file or service effect."
+  ],
+  "whole_goal_complete": false
+}

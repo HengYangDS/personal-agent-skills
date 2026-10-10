@@ -1,0 +1,464 @@
+{
+  "observed_at_utc": "2026-10-10 10:40:13 UTC",
+  "tool": "mcp__repowise_hermes_readonly__get_overview",
+  "arguments": {
+    "include": [
+      "content"
+    ]
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"title\":\"Repository Overview: hermes-agent\",\"content_md\":\"## Project Summary\\n\\nHermes Agent is a self-improving personal AI agent. It takes user messages from a terminal, desktop, web dashboard or messaging surface and routes each turn through a Python agent core. That core calls a chosen model provider and executes tools, MCP servers and terminal backends. It persists sessions, memories and skills, then returns streamed replies to the surface that started the conversation. Nous Research builds it for individuals who want one agent that runs on a laptop, a $5 VPS or serverless infrastructure. Users can reach it from the `hermes` terminal UI, Hermes Desktop, or through the messaging gateway on Telegram, Discord, Slack, WhatsApp, Signal and Email.\\n\\nWhat distinguishes Hermes is what the README calls a closed learning loop, built from several kinds of retained knowledge that each do a different job:\\n\\n- **Skills** are procedural memory. The agent creates them after complex tasks and improves them during use.\\n- **Agent-curated memory** holds persistent facts, and periodic nudges prompt the agent to save them.\\n- **Session search** uses FTS5 with LLM summarisation to recall past conversations.\\n- **Honcho dialectic user modelling** builds a gradually deepening picture of the user across sessions.\\n\\nThe README also describes scheduled automations, subagent delegation and trajectory generation for research. These use the same agent core and do not form separate products.\\n\\n## System map\\n\\nUsers reach the Python agent runtime through the terminal UI, web dashboard or desktop app, which share a client library and call the CLI backend and runtime, while PM supplies the managed environment underneath. 6 more parts are not shown. Only the strongest links are drawn.\\n\\n```mermaid\\nflowchart TB\\n  subgraph tier_actor[\\\"Who uses it\\\"]\\n    direction LR\\n    n_actor_user([\\\"<b>User</b><br/><small>chats with the agent</small>\\\"]):::actor\\n    n_actor_api([\\\"<b>API client</b><br/><small>calls runtime entry points</small>\\\"]):::actor\\n  end\\n  subgraph tier_surface[\\\"Ways in\\\"]\\n    direction LR\\n    n_apps_desktop[\\\"<b>Hermes Desktop</b><br/><small>Electron app for agent sessions</small>\\\"]:::surface\\n    n_ui_tui[\\\"<b>Terminal UI</b><br/><small>interactive terminal chat surface</small>\\\"]:::surface\\n    n_web[\\\"<b>Web dashboard</b><br/><small>browser settings and chat</small>\\\"]:::surface\\n  end\\n  subgraph tier_service[\\\"Server\\\"]\\n    direction LR\\n    n_root[\\\"<b>Agent runtime</b><br/><small>agent loop, tools, gateways</small>\\\"]:::service\\n    n_hermes_cli[\\\"<b>Hermes CLI backend</b><br/><small>commands, config, dashboard API</small>\\\"]:::service\\n  end\\n  subgraph tier_engine[\\\"Engine\\\"]\\n    direction LR\\n    n_ui_tui_packages_hermes_ink[\\\"<b>Ink renderer</b><br/><small>renders terminal UI components</small>\\\"]:::engine\\n    n_hermes_cli_subcommands[\\\"<b>CLI subcommands</b><br/><small>parsers for hermes verbs</small>\\\"]:::engine\\n    n_pm[\\\"<b>PM environment manager</b><br/><small>installs and manages runtimes</small>\\\"]:::engine\\n    n_apps_shared[\\\"<b>Shared client library</b><br/><small>JSON-RPC client, shared types</small>\\\"]:::engine\\n  end\\n  n_actor_user -->|\\\"types into\\\"| n_ui_tui\\n  n_actor_user -->|\\\"opens\\\"| n_web\\n  n_actor_api -->|\\\"calls\\\"| n_root\\n  n_apps_desktop -->|\\\"requests\\\"| n_root\\n  n_apps_desktop -->|\\\"requests\\\"| n_hermes_cli\\n  n_web -->|\\\"requests\\\"| n_hermes_cli\\n  n_hermes_cli ==>|\\\"imports\\\"| n_root\\n  n_apps_desktop -->|\\\"uses\\\"| n_apps_shared\\n  n_hermes_cli -->|\\\"uses\\\"| n_pm\\n  n_root -->|\\\"uses\\\"| n_pm\\n  n_ui_tui -->|\\\"renders with\\\"| n_ui_tui_packages_hermes_ink\\n  n_hermes_cli -->|\\\"registers\\\"| n_hermes_cli_subcommands\\n  n_ui_tui -->|\\\"uses\\\"| n_apps_shared\\n  n_web -->|\\\"uses\\\"| n_apps_shared\\n  n_hermes_cli_subcommands -->|\\\"imports\\\"| n_root\\n  n_root -->|\\\"imports\\\"| n_apps_desktop\\n  click n_apps_desktop \\\"?page=module_page%3Aapps%2Fdesktop\\\" \\\"Open the Hermes Desktop page\\\"\\n  click n_ui_tui \\\"?page=module_page%3Aui-tui\\\" \\\"Open the Terminal UI page\\\"\\n  click n_web \\\"?page=module_page%3Aweb\\\" \\\"Open the Web dashboard page\\\"\\n  click n_root \\\"?page=module_page%3Aagent\\\" \\\"Open the Agent runtime page\\\"\\n  click n_hermes_cli \\\"?page=module_page%3Ahermes_cli\\\" \\\"Open the Hermes CLI backend page\\\"\\n  click n_ui_tui_packages_hermes_ink \\\"?page=module_page%3Aui-tui%2Fpackages%2Fhermes-ink\\\" \\\"Open the Ink renderer page\\\"\\n  click n_hermes_cli_subcommands \\\"?page=module_page%3Ahermes_cli%2Fsubcommands\\\" \\\"Open the CLI subcommands page\\\"\\n  click n_pm \\\"?page=module_page%3Apm\\\" \\\"Open the PM environment manager page\\\"\\n  click n_apps_shared \\\"?page=module_page%3Aapps\\\" \\\"Open the Shared client library page\\\"\\n  classDef actor stroke-dasharray:4 4\\n  classDef surface stroke-width:2px\\n  classDef service stroke-width:2px\\n  classDef engine stroke-width:1px\\n```\\n\\n## Architecture\\n\\nThe Python agent and gateway runtime sits at the repository root. It holds the agent loop, the tools and terminal environments, the messaging gateway and its platform adapters, the ACP adapter and the TUI gateway. The import graph points here, and both of the following depend on it heavily:\\n\\n- **`hermes_cli`** owns the `hermes` command, configuration, the dashboard backend, the local runtime bootstrap and the OpenAI-compatible OAuth proxy.\\n- **`subcommands`** holds the argparse builders for `hermes` verbs such as `gateway` and `proxy`, and it calls back into the runtime.\\n\\nThe most-depended-upon modules show where the weight sits: a shared constants module and the CLI configuration module on the Python side, and the shared TypeScript package index on the client side.\\n\\nThe client side consists of several TypeScript packages:\\n\\n- **`hermes-tui`** is the Ink-based terminal UI.\\n- **`@hermes/ink`** is the rendering engine that the terminal UI is built on.\\n- **`web`** is the browser dashboard.\\n- **`hermes`** (`apps/desktop`) is the Electron Hermes Desktop app.\\n- **`@hermes/shared`** is the common client library. It provides the `JsonRpcGatewayClient` together with billing, catalog and ANSI helpers.\\n- **`@hermes/bootstrap-installer`** is the native installer.\\n- **`@hermes/root-tests`** holds the cross-package JavaScript tests.\\n\\nThree further packages support the system:\\n\\n- **`hermes-pm-runtime`** is PM, the environment manager. The installer delegates Python, Node.js, ripgrep and FFmpeg setup to it, and both the CLI and the runtime import it.\\n- **`plugin-catalog`** is declarative YAML catalog data.\\n- **`scripts`** contains helper scripts for the Google Workspace skill.\\n\\nThese surfaces reach the agent through separate transports, which should not be treated as one channel:\\n\\n- **TUI gateway over stdio.** `tui_gateway/entry.py` treats stdin and stdout as a JSON-RPC channel from the Node terminal UI. Before it reads requests, it emits a `gateway.ready` event, starts MCP discovery in the background and arms orphan sweeps. If a write to stdout fails, the process logs the exit reason and exits.\\n- **REST from Desktop and the dashboard.** Desktop sends REST requests through the `hermesApi` bridge, scoped by profile and registry connection. It also holds a JSON-RPC gateway session through `HermesGateway`. Prompt submission is acknowledged separately from turn completion, which arrives later as stream events.\\n- **Messaging gateway.** The messaging gateway is a long-running process, managed with `hermes gateway`, that multiplexes every profile on a host.\\n- **Other entry points.** The ACP server and the proxy have entry points of their own.\\n\\nThe system has two kinds of path:\\n\\n- **Maintenance path.** This builds and updates durable state: installation and PM environments, gateway service installation, MCP discovery, and the learning loop's writes to skills, memory and each gateway's `state.db`.\\n- **Use path.** A surface submits a turn, the core runs model and tool rounds, and the results stream back. Because a registered remote gateway owns its own `state.db`, Desktop pins session reads to the connection that owns the session.\\n\\nThe analysis found 37 circular dependencies. They are concentrated in the tightly coupled Python core. There is also a small number of root-to-desktop imports running against the main direction of dependency.\\n\\n## Key concepts\\n\\n- **Learning loop:** This is the agent's cycle of creating skills, persisting memories and recalling past sessions. Through it, behaviour improves across conversations without any code changes.\\n- **Skills:** These are reusable procedures stored in the profile's Hermes home. The user can invoke them as `/<skill-name>`, and they are shareable through the Skills Hub and the agentskills.io standard.\\n- **Profiles:** A profile is an isolated Hermes home with its own configuration, skills and MCP servers. A shared backend serves several profiles, so REST calls carry profile and connection scope.\\n- **Gateway:** This is the single process per host that bridges messaging platforms to the agent. It is distinct from the TUI gateway, which serves terminal and desktop clients over JSON-RPC.\\n- **Toolsets and terminal backends:** Toolsets are configurable groups of tools, extended by MCP servers. Commands run on local, Docker, SSH, Singularity, Modal, Daytona or Vercel Sandbox backends.\\n- **Nous Portal and the Tool Gateway:** A single subscription provides models and hosted tools such as web search, image generation, TTS and a cloud browser. Users can still bring their own key for each tool.\\n- **PM:** This is the repository's own package and environment manager. It owns runtime installation and dependency changes.\\n\\n## Packages\\n\\n| Package | Path | Files | Languages |\\n|---|---|---|---|\\n| hermes | `apps/desktop` | 3753 | typescript |\\n| hermes_cli | `hermes_cli` | 614 | python |\\n| plugin-catalog | `plugin-catalog` | 493 | yaml |\\n| hermes-tui | `ui-tui` | 375 | typescript |\\n| web | `web` | 230 | typescript |\\n| @hermes/ink | `ui-tui/packages/hermes-ink` | 164 | typescript |\\n| subcommands | `hermes_cli/subcommands` | 64 | python |\\n| hermes-pm-runtime | `pm` | 56 | python |\\n| @hermes/shared | `apps/shared` | 43 | typescript |\\n| @hermes/root-tests | `tests-js` | 42 | typescript, javascript |\\n| @hermes/bootstrap-installer | `apps/bootstrap-installer` | 36 | typescript, rust, json |\\n| scripts | `skills/productivity/google-workspace/scripts` | 4 | python |\\n\\n\",\"code_health\":{\"average_health\":8.4,\"band\":\"good\",\"hotspot_health\":null,\"worst_performer_path\":\"gateway/run.py\",\"worst_performer_score\":5.5,\"open_findings\":34133,\"file_count\":13135,\"distribution\":{\"total_files\":13135,\"total_nloc\":2539941,\"bands\":{\"at_risk\":{\"files\":0,\"nloc\":0,\"pct\":0.0},\"needs_work\":{\"files\":0,\"nloc\":0,\"pct\":0.0},\"fair\":{\"files\":960,\"nloc\":658042,\"pct\":25.9},\"good\":{\"files\":1165,\"nloc\":378971,\"pct\":14.9},\"excellent\":{\"files\":11010,\"nloc\":1502928,\"pct\":59.2}}}},\"next_actions\":{\"anchor\":null,\"week\":{\"total\":7,\"by_tier\":{\"act_now\":7},\"actions\":[{\"id\":\"act_0808a4566e21f17c\",\"tier\":\"act_now\",\"title\":\"Rotate the hard-coded password in `plugins/memory/mem0/_setup.py`\",\"impact\":\"A credential sits in the working tree; anyone who can read the repository can use it.\",\"done_when\":\"Rotate the credential with its provider, then remove it from the file.\",\"target\":{\"kind\":\"file\",\"path\":\"plugins/memory/mem0/_setup.py\"}},{\"id\":\"act_1b03ed573acf2e6a\",\"tier\":\"act_now\",\"title\":\"Rotate the hard-coded secret in `evals/dashboard_auth/refresh_singleflight_live_e2e.py`\",\"impact\":\"A credential sits in the working tree; anyone who can read the repository can use it.\",\"done_when\":\"Rotate the credential with its provider, then remove it from the file.\",\"target\":{\"kind\":\"file\",\"path\":\"evals/dashboard_auth/refresh_singleflight_live_e2e.py\"}},{\"id\":\"act_639ce6671b885f15\",\"tier\":\"act_now\",\"title\":\"Rotate the hard-coded secret in `tests-js/scripts/mock-provider-config.ts`\",\"impact\":\"A credential sits in the working tree; anyone who can read the repository can use it.\",\"done_when\":\"Rotate the credential with its provider, then remove it from the file.\",\"target\":{\"kind\":\"file\",\"path\":\"tests-js/scripts/mock-provider-config.ts\"}}]},\"quarter\":{\"total\":12,\"by_tier\":{\"act_now\":7,\"plan\":5},\"actions\":[{\"id\":\"act_0808a4566e21f17c\",\"tier\":\"act_now\",\"title\":\"Rotate the hard-coded password in `plugins/memory/mem0/_setup.py`\",\"impact\":\"A credential sits in the working tree; anyone who can read the repository can use it.\",\"done_when\":\"Rotate the credential with its provider, then remove it from the file.\",\"target\":{\"kind\":\"file\",\"path\":\"plugins/memory/mem0/_setup.py\"}},{\"id\":\"act_1b03ed573acf2e6a\",\"tier\":\"act_now\",\"title\":\"Rotate the hard-coded secret in `evals/dashboard_auth/refresh_singleflight_live_e2e.py`\",\"impact\":\"A credential sits in the working tree; anyone who can read the repository can use it.\",\"done_when\":\"Rotate the credential with its provider, then remove it from the file.\",\"target\":{\"kind\":\"file\",\"path\":\"evals/dashboard_auth/refresh_singleflight_live_e2e.py\"}},{\"id\":\"act_639ce6671b885f15\",\"tier\":\"act_now\",\"title\":\"Rotate the hard-coded secret in `tests-js/scripts/mock-provider-config.ts`\",\"impact\":\"A credential sits in the working tree; anyone who can read the repository can use it.\",\"done_when\":\"Rotate the credential with its provider, then remove it from the file.\",\"target\":{\"kind\":\"file\",\"path\":\"tests-js/scripts/mock-provider-config.ts\"}}]}},\"key_modules\":[{\"name\":\"Github Scripts\",\"path\":\".github/scripts\",\"section\":\"4\"},{\"name\":\"Acp Adapter\",\"path\":\"acp_adapter\",\"section\":\"5\"},{\"name\":\"Agent Overview\",\"path\":\"agent\",\"section\":\"6\"},{\"name\":\"Agent Lsp\",\"path\":\"agent/lsp\",\"section\":\"6.1\"},{\"name\":\"Agent Vault Backends\",\"path\":\"agent/vault_backends\",\"section\":\"6.2\"},{\"name\":\"Apps Overview\",\"path\":\"apps\",\"section\":\"7\"},{\"name\":\"Bootstrap Installer Overview\",\"path\":\"apps/bootstrap-installer\",\"section\":\"7.1\"},{\"name\":\"Bootstrap Installer Src Tauri\",\"path\":\"apps/bootstrap-installer/src-tauri\",\"section\":\"7.1.1\"}],\"entry_points\":[\"hermes_cli/main.py\",\"acp_adapter/entry.py\",\"agent/legacy_cli.py\",\"apps/shared/src/index.ts\",\"ui-tui/packages/hermes-ink/index.js\",\"plugins/platforms/photon/sidecar/index.mjs\",\"cli.py\",\"tui_gateway/server.py\"],\"git_health\":{},\"more\":\"get_overview(include=[...]) also serves: \\\"outline\\\" (the wiki page tree), \\\"tour\\\" (guided_tour + reading_order), \\\"decisions\\\", \\\"graph\\\" (code communities), \\\"ownership\\\" (top owners, silos), \\\"content\\\" (the full essay).\",\"architecture\":{\"layers\":[{\"name\":\"Application\",\"file_count\":3808},{\"name\":\"Config\",\"file_count\":137},{\"name\":\"UI\",\"file_count\":329},{\"name\":\"CLI\",\"file_count\":8},{\"name\":\"API\",\"file_count\":17},{\"name\":\"Types\",\"file_count\":23},{\"name\":\"Utility\",\"file_count\":376},{\"name\":\"Data\",\"file_count\":186},{\"name\":\"Service\",\"file_count\":300},{\"name\":\"Docs & Tooling\",\"file_count\":1582}],\"tour_available\":true,\"tour_step_count\":12,\"dependencies\":{\"edges\":[{\"from\":\".\",\"to\":\"hermes_cli\",\"verb\":\"imports\",\"weight\":1583},{\"from\":\"hermes_cli\",\"to\":\".\",\"verb\":\"imports\",\"weight\":1570},{\"from\":\"apps/desktop\",\"to\":\"apps/shared\",\"verb\":\"imports\",\"weight\":157},{\"from\":\"hermes_cli\",\"to\":\"pm\",\"verb\":\"imports\",\"weight\":141},{\"from\":\".\",\"to\":\"pm\",\"verb\":\"imports\",\"weight\":139},{\"from\":\"ui-tui\",\"to\":\"ui-tui/packages/hermes-ink\",\"verb\":\"imports\",\"weight\":74},{\"from\":\"hermes_cli\",\"to\":\"hermes_cli/subcommands\",\"verb\":\"imports\",\"weight\":63},{\"from\":\"ui-tui\",\"to\":\"apps/shared\",\"verb\":\"imports\",\"weight\":51},{\"from\":\"hermes_cli/subcommands\",\"to\":\"hermes_cli\",\"verb\":\"imports\",\"weight\":23},{\"from\":\"pm\",\"to\":\"hermes_cli\",\"verb\":\"imports\",\"weight\":20}],\"edges_total\":27}},\"tool_surface\":{\"mode\":\"single_repo\",\"counts\":{\"enabled\":4,\"default\":10,\"eligible\":14,\"opt_in_available\":4,\"tiers\":{\"canonical\":3,\"specialist\":1}},\"enabled\":[\"get_context\",\"get_overview\",\"get_health\",\"get_dependency_path\"],\"tools\":[{\"name\":\"get_context\",\"tier\":\"canonical\",\"description\":\"Triage card for files / modules / symbols — relationships, not source bytes.\",\"default\":true},{\"name\":\"get_overview\",\"tier\":\"canonical\",\"description\":\"Architecture map for an unfamiliar repo — first call when you don't know your way around.\",\"default\":true},{\"name\":\"get_health\",\"tier\":\"canonical\",\"description\":\"Code-health scores and findings from stored analysis.\",\"default\":true},{\"name\":\"get_dependency_path\",\"tier\":\"specialist\",\"description\":\"Find how two files/modules are connected in the dependency graph.\",\"default\":false}],\"opt_in\":[{\"name\":\"get_dependency_path\",\"description\":\"Find how two files/modules are connected in the dependency graph.\",\"enabled\":true},{\"name\":\"get_execution_flows\",\"description\":\"Show how the codebase executes: top entry points and their call traces.\",\"enabled\":false},{\"name\":\"set_finding_status\",\"description\":\"Record a durable disposition on one refactoring plan.\",\"enabled\":false},{\"name\":\"generate_refactoring_code\",\"description\":\"Generate refactored code + a unified diff for one refactoring plan.\",\"enabled\":false}],\"recipes\":[{\"name\":\"read_file_shape\",\"call\":\"get_context(targets=[\\\"path\\\"], include=[\\\"skeleton\\\"])\"},{\"name\":\"health_fix_first\",\"call\":\"get_health(only=[\\\"fix_first\\\"])\"},{\"name\":\"health_fix_item\",\"call\":\"get_health(fix_id=\\\"fix1_...\\\")\"},{\"name\":\"health_file_self_check\",\"call\":\"get_health(targets=[\\\"path\\\"], include=[\\\"refactoring\\\"])\"},{\"name\":\"health_module_triage\",\"call\":\"get_health(targets=[\\\"module:path\\\"], only=[\\\"modules\\\",\\\"metrics\\\"])\"},{\"name\":\"health_trend\",\"call\":\"get_health(include=[\\\"trend\\\"], only=[\\\"trend\\\"])\"},{\"name\":\"health_accuracy\",\"call\":\"get_health(include=[\\\"accuracy\\\"], only=[\\\"accuracy\\\"])\"},{\"name\":\"health_coverage\",\"call\":\"get_health(include=[\\\"coverage\\\"], only=[\\\"coverage\\\"])\"},{\"name\":\"health_performance_refactoring\",\"call\":\"get_health(include=[\\\"performance\\\",\\\"refactoring\\\"], only=[\\\"performance_opportunities\\\",\\\"refactoring_plans\\\"])\"},{\"name\":\"health_performance_summary\",\"call\":\"get_health(include=[\\\"performance\\\"], only=[\\\"performance_summary\\\"])\"},{\"name\":\"health_performance_opportunity\",\"call\":\"get_health(opportunity_id=\\\"perf...\\\")\"},{\"name\":\"health_performance_evidence\",\"call\":\"get_health(opportunity_id=\\\"perf...\\\", only=[\\\"performance_evidence\\\"], cursor=0)\"}]},\"_meta\":{\"contract_version\":3,\"index_age_days\":0,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false,\"omitted\":{\"refs\":[\"repowise#00304036c81a\"],\"tokens\":1027,\"restore\":\"`repowise expand <ref>`, or get_symbol(\\\"repowise#<ref>\\\", query=...)\"},\"state\":{\"truncated\":true},\"response_budget\":{\"limit_chars\":32000,\"tier\":\"expanded\",\"serialized_chars\":18764},\"completeness\":{\"capped\":false},\"replaced_tokens\":6000,\"tokens_saved\":1325,\"timing_ms\":26384.58},\"omission_marker\":\"[repowise#00304036c81a: 93 lines omitted (~1027 tokens); restore: repowise expand 00304036c81a]\"}"
+      }
+    ],
+    "structuredContent": {
+      "result": {
+        "_meta": {
+          "completeness": {
+            "capped": false
+          },
+          "contract_version": 3,
+          "embedder_degraded": false,
+          "index_age_days": 0,
+          "indexed_commit": "5ccb59b09523",
+          "omitted": {
+            "refs": [
+              "repowise#00304036c81a"
+            ],
+            "restore": "`repowise expand <ref>`, or get_symbol(\"repowise#<ref>\", query=...)",
+            "tokens": 1027
+          },
+          "replaced_tokens": 6000,
+          "response_budget": {
+            "limit_chars": 32000,
+            "serialized_chars": 18764,
+            "tier": "expanded"
+          },
+          "state": {
+            "truncated": true
+          },
+          "timing_ms": 26384.58,
+          "tokens_saved": 1325
+        },
+        "architecture": {
+          "dependencies": {
+            "edges": [
+              {
+                "from": ".",
+                "to": "hermes_cli",
+                "verb": "imports",
+                "weight": 1583
+              },
+              {
+                "from": "hermes_cli",
+                "to": ".",
+                "verb": "imports",
+                "weight": 1570
+              },
+              {
+                "from": "apps/desktop",
+                "to": "apps/shared",
+                "verb": "imports",
+                "weight": 157
+              },
+              {
+                "from": "hermes_cli",
+                "to": "pm",
+                "verb": "imports",
+                "weight": 141
+              },
+              {
+                "from": ".",
+                "to": "pm",
+                "verb": "imports",
+                "weight": 139
+              },
+              {
+                "from": "ui-tui",
+                "to": "ui-tui/packages/hermes-ink",
+                "verb": "imports",
+                "weight": 74
+              },
+              {
+                "from": "hermes_cli",
+                "to": "hermes_cli/subcommands",
+                "verb": "imports",
+                "weight": 63
+              },
+              {
+                "from": "ui-tui",
+                "to": "apps/shared",
+                "verb": "imports",
+                "weight": 51
+              },
+              {
+                "from": "hermes_cli/subcommands",
+                "to": "hermes_cli",
+                "verb": "imports",
+                "weight": 23
+              },
+              {
+                "from": "pm",
+                "to": "hermes_cli",
+                "verb": "imports",
+                "weight": 20
+              }
+            ],
+            "edges_total": 27
+          },
+          "layers": [
+            {
+              "file_count": 3808,
+              "name": "Application"
+            },
+            {
+              "file_count": 137,
+              "name": "Config"
+            },
+            {
+              "file_count": 329,
+              "name": "UI"
+            },
+            {
+              "file_count": 8,
+              "name": "CLI"
+            },
+            {
+              "file_count": 17,
+              "name": "API"
+            },
+            {
+              "file_count": 23,
+              "name": "Types"
+            },
+            {
+              "file_count": 376,
+              "name": "Utility"
+            },
+            {
+              "file_count": 186,
+              "name": "Data"
+            },
+            {
+              "file_count": 300,
+              "name": "Service"
+            },
+            {
+              "file_count": 1582,
+              "name": "Docs & Tooling"
+            }
+          ],
+          "tour_available": true,
+          "tour_step_count": 12
+        },
+        "code_health": {
+          "average_health": 8.4,
+          "band": "good",
+          "distribution": {
+            "bands": {
+              "at_risk": {
+                "files": 0,
+                "nloc": 0,
+                "pct": 0
+              },
+              "excellent": {
+                "files": 11010,
+                "nloc": 1502928,
+                "pct": 59.2
+              },
+              "fair": {
+                "files": 960,
+                "nloc": 658042,
+                "pct": 25.9
+              },
+              "good": {
+                "files": 1165,
+                "nloc": 378971,
+                "pct": 14.9
+              },
+              "needs_work": {
+                "files": 0,
+                "nloc": 0,
+                "pct": 0
+              }
+            },
+            "total_files": 13135,
+            "total_nloc": 2539941
+          },
+          "file_count": 13135,
+          "hotspot_health": null,
+          "open_findings": 34133,
+          "worst_performer_path": "gateway/run.py",
+          "worst_performer_score": 5.5
+        },
+        "content_md": "## Project Summary\n\nHermes Agent is a self-improving personal AI agent. It takes user messages from a terminal, desktop, web dashboard or messaging surface and routes each turn through a Python agent core. That core calls a chosen model provider and executes tools, MCP servers and terminal backends. It persists sessions, memories and skills, then returns streamed replies to the surface that started the conversation. Nous Research builds it for individuals who want one agent that runs on a laptop, a $5 VPS or serverless infrastructure. Users can reach it from the `hermes` terminal UI, Hermes Desktop, or through the messaging gateway on Telegram, Discord, Slack, WhatsApp, Signal and Email.\n\nWhat distinguishes Hermes is what the README calls a closed learning loop, built from several kinds of retained knowledge that each do a different job:\n\n- **Skills** are procedural memory. The agent creates them after complex tasks and improves them during use.\n- **Agent-curated memory** holds persistent facts, and periodic nudges prompt the agent to save them.\n- **Session search** uses FTS5 with LLM summarisation to recall past conversations.\n- **Honcho dialectic user modelling** builds a gradually deepening picture of the user across sessions.\n\nThe README also describes scheduled automations, subagent delegation and trajectory generation for research. These use the same agent core and do not form separate products.\n\n## System map\n\nUsers reach the Python agent runtime through the terminal UI, web dashboard or desktop app, which share a client library and call the CLI backend and runtime, while PM supplies the managed environment underneath. 6 more parts are not shown. Only the strongest links are drawn.\n\n```mermaid\nflowchart TB\n  subgraph tier_actor[\"Who uses it\"]\n    direction LR\n    n_actor_user([\"<b>User</b><br/><small>chats with the agent</small>\"]):::actor\n    n_actor_api([\"<b>API client</b><br/><small>calls runtime entry points</small>\"]):::actor\n  end\n  subgraph tier_surface[\"Ways in\"]\n    direction LR\n    n_apps_desktop[\"<b>Hermes Desktop</b><br/><small>Electron app for agent sessions</small>\"]:::surface\n    n_ui_tui[\"<b>Terminal UI</b><br/><small>interactive terminal chat surface</small>\"]:::surface\n    n_web[\"<b>Web dashboard</b><br/><small>browser settings and chat</small>\"]:::surface\n  end\n  subgraph tier_service[\"Server\"]\n    direction LR\n    n_root[\"<b>Agent runtime</b><br/><small>agent loop, tools, gateways</small>\"]:::service\n    n_hermes_cli[\"<b>Hermes CLI backend</b><br/><small>commands, config, dashboard API</small>\"]:::service\n  end\n  subgraph tier_engine[\"Engine\"]\n    direction LR\n    n_ui_tui_packages_hermes_ink[\"<b>Ink renderer</b><br/><small>renders terminal UI components</small>\"]:::engine\n    n_hermes_cli_subcommands[\"<b>CLI subcommands</b><br/><small>parsers for hermes verbs</small>\"]:::engine\n    n_pm[\"<b>PM environment manager</b><br/><small>installs and manages runtimes</small>\"]:::engine\n    n_apps_shared[\"<b>Shared client library</b><br/><small>JSON-RPC client, shared types</small>\"]:::engine\n  end\n  n_actor_user -->|\"types into\"| n_ui_tui\n  n_actor_user -->|\"opens\"| n_web\n  n_actor_api -->|\"calls\"| n_root\n  n_apps_desktop -->|\"requests\"| n_root\n  n_apps_desktop -->|\"requests\"| n_hermes_cli\n  n_web -->|\"requests\"| n_hermes_cli\n  n_hermes_cli ==>|\"imports\"| n_root\n  n_apps_desktop -->|\"uses\"| n_apps_shared\n  n_hermes_cli -->|\"uses\"| n_pm\n  n_root -->|\"uses\"| n_pm\n  n_ui_tui -->|\"renders with\"| n_ui_tui_packages_hermes_ink\n  n_hermes_cli -->|\"registers\"| n_hermes_cli_subcommands\n  n_ui_tui -->|\"uses\"| n_apps_shared\n  n_web -->|\"uses\"| n_apps_shared\n  n_hermes_cli_subcommands -->|\"imports\"| n_root\n  n_root -->|\"imports\"| n_apps_desktop\n  click n_apps_desktop \"?page=module_page%3Aapps%2Fdesktop\" \"Open the Hermes Desktop page\"\n  click n_ui_tui \"?page=module_page%3Aui-tui\" \"Open the Terminal UI page\"\n  click n_web \"?page=module_page%3Aweb\" \"Open the Web dashboard page\"\n  click n_root \"?page=module_page%3Aagent\" \"Open the Agent runtime page\"\n  click n_hermes_cli \"?page=module_page%3Ahermes_cli\" \"Open the Hermes CLI backend page\"\n  click n_ui_tui_packages_hermes_ink \"?page=module_page%3Aui-tui%2Fpackages%2Fhermes-ink\" \"Open the Ink renderer page\"\n  click n_hermes_cli_subcommands \"?page=module_page%3Ahermes_cli%2Fsubcommands\" \"Open the CLI subcommands page\"\n  click n_pm \"?page=module_page%3Apm\" \"Open the PM environment manager page\"\n  click n_apps_shared \"?page=module_page%3Aapps\" \"Open the Shared client library page\"\n  classDef actor stroke-dasharray:4 4\n  classDef surface stroke-width:2px\n  classDef service stroke-width:2px\n  classDef engine stroke-width:1px\n```\n\n## Architecture\n\nThe Python agent and gateway runtime sits at the repository root. It holds the agent loop, the tools and terminal environments, the messaging gateway and its platform adapters, the ACP adapter and the TUI gateway. The import graph points here, and both of the following depend on it heavily:\n\n- **`hermes_cli`** owns the `hermes` command, configuration, the dashboard backend, the local runtime bootstrap and the OpenAI-compatible OAuth proxy.\n- **`subcommands`** holds the argparse builders for `hermes` verbs such as `gateway` and `proxy`, and it calls back into the runtime.\n\nThe most-depended-upon modules show where the weight sits: a shared constants module and the CLI configuration module on the Python side, and the shared TypeScript package index on the client side.\n\nThe client side consists of several TypeScript packages:\n\n- **`hermes-tui`** is the Ink-based terminal UI.\n- **`@hermes/ink`** is the rendering engine that the terminal UI is built on.\n- **`web`** is the browser dashboard.\n- **`hermes`** (`apps/desktop`) is the Electron Hermes Desktop app.\n- **`@hermes/shared`** is the common client library. It provides the `JsonRpcGatewayClient` together with billing, catalog and ANSI helpers.\n- **`@hermes/bootstrap-installer`** is the native installer.\n- **`@hermes/root-tests`** holds the cross-package JavaScript tests.\n\nThree further packages support the system:\n\n- **`hermes-pm-runtime`** is PM, the environment manager. The installer delegates Python, Node.js, ripgrep and FFmpeg setup to it, and both the CLI and the runtime import it.\n- **`plugin-catalog`** is declarative YAML catalog data.\n- **`scripts`** contains helper scripts for the Google Workspace skill.\n\nThese surfaces reach the agent through separate transports, which should not be treated as one channel:\n\n- **TUI gateway over stdio.** `tui_gateway/entry.py` treats stdin and stdout as a JSON-RPC channel from the Node terminal UI. Before it reads requests, it emits a `gateway.ready` event, starts MCP discovery in the background and arms orphan sweeps. If a write to stdout fails, the process logs the exit reason and exits.\n- **REST from Desktop and the dashboard.** Desktop sends REST requests through the `hermesApi` bridge, scoped by profile and registry connection. It also holds a JSON-RPC gateway session through `HermesGateway`. Prompt submission is acknowledged separately from turn completion, which arrives later as stream events.\n- **Messaging gateway.** The messaging gateway is a long-running process, managed with `hermes gateway`, that multiplexes every profile on a host.\n- **Other entry points.** The ACP server and the proxy have entry points of their own.\n\nThe system has two kinds of path:\n\n- **Maintenance path.** This builds and updates durable state: installation and PM environments, gateway service installation, MCP discovery, and the learning loop's writes to skills, memory and each gateway's `state.db`.\n- **Use path.** A surface submits a turn, the core runs model and tool rounds, and the results stream back. Because a registered remote gateway owns its own `state.db`, Desktop pins session reads to the connection that owns the session.\n\nThe analysis found 37 circular dependencies. They are concentrated in the tightly coupled Python core. There is also a small number of root-to-desktop imports running against the main direction of dependency.\n\n## Key concepts\n\n- **Learning loop:** This is the agent's cycle of creating skills, persisting memories and recalling past sessions. Through it, behaviour improves across conversations without any code changes.\n- **Skills:** These are reusable procedures stored in the profile's Hermes home. The user can invoke them as `/<skill-name>`, and they are shareable through the Skills Hub and the agentskills.io standard.\n- **Profiles:** A profile is an isolated Hermes home with its own configuration, skills and MCP servers. A shared backend serves several profiles, so REST calls carry profile and connection scope.\n- **Gateway:** This is the single process per host that bridges messaging platforms to the agent. It is distinct from the TUI gateway, which serves terminal and desktop clients over JSON-RPC.\n- **Toolsets and terminal backends:** Toolsets are configurable groups of tools, extended by MCP servers. Commands run on local, Docker, SSH, Singularity, Modal, Daytona or Vercel Sandbox backends.\n- **Nous Portal and the Tool Gateway:** A single subscription provides models and hosted tools such as web search, image generation, TTS and a cloud browser. Users can still bring their own key for each tool.\n- **PM:** This is the repository's own package and environment manager. It owns runtime installation and dependency changes.\n\n## Packages\n\n| Package | Path | Files | Languages |\n|---|---|---|---|\n| hermes | `apps/desktop` | 3753 | typescript |\n| hermes_cli | `hermes_cli` | 614 | python |\n| plugin-catalog | `plugin-catalog` | 493 | yaml |\n| hermes-tui | `ui-tui` | 375 | typescript |\n| web | `web` | 230 | typescript |\n| @hermes/ink | `ui-tui/packages/hermes-ink` | 164 | typescript |\n| subcommands | `hermes_cli/subcommands` | 64 | python |\n| hermes-pm-runtime | `pm` | 56 | python |\n| @hermes/shared | `apps/shared` | 43 | typescript |\n| @hermes/root-tests | `tests-js` | 42 | typescript, javascript |\n| @hermes/bootstrap-installer | `apps/bootstrap-installer` | 36 | typescript, rust, json |\n| scripts | `skills/productivity/google-workspace/scripts` | 4 | python |\n\n",
+        "entry_points": [
+          "hermes_cli/main.py",
+          "acp_adapter/entry.py",
+          "agent/legacy_cli.py",
+          "apps/shared/src/index.ts",
+          "ui-tui/packages/hermes-ink/index.js",
+          "plugins/platforms/photon/sidecar/index.mjs",
+          "cli.py",
+          "tui_gateway/server.py"
+        ],
+        "git_health": {},
+        "key_modules": [
+          {
+            "name": "Github Scripts",
+            "path": ".github/scripts",
+            "section": "4"
+          },
+          {
+            "name": "Acp Adapter",
+            "path": "acp_adapter",
+            "section": "5"
+          },
+          {
+            "name": "Agent Overview",
+            "path": "agent",
+            "section": "6"
+          },
+          {
+            "name": "Agent Lsp",
+            "path": "agent/lsp",
+            "section": "6.1"
+          },
+          {
+            "name": "Agent Vault Backends",
+            "path": "agent/vault_backends",
+            "section": "6.2"
+          },
+          {
+            "name": "Apps Overview",
+            "path": "apps",
+            "section": "7"
+          },
+          {
+            "name": "Bootstrap Installer Overview",
+            "path": "apps/bootstrap-installer",
+            "section": "7.1"
+          },
+          {
+            "name": "Bootstrap Installer Src Tauri",
+            "path": "apps/bootstrap-installer/src-tauri",
+            "section": "7.1.1"
+          }
+        ],
+        "more": "get_overview(include=[...]) also serves: \"outline\" (the wiki page tree), \"tour\" (guided_tour + reading_order), \"decisions\", \"graph\" (code communities), \"ownership\" (top owners, silos), \"content\" (the full essay).",
+        "next_actions": {
+          "anchor": null,
+          "quarter": {
+            "actions": [
+              {
+                "done_when": "Rotate the credential with its provider, then remove it from the file.",
+                "id": "act_0808a4566e21f17c",
+                "impact": "A credential sits in the working tree; anyone who can read the repository can use it.",
+                "target": {
+                  "kind": "file",
+                  "path": "plugins/memory/mem0/_setup.py"
+                },
+                "tier": "act_now",
+                "title": "Rotate the hard-coded password in `plugins/memory/mem0/_setup.py`"
+              },
+              {
+                "done_when": "Rotate the credential with its provider, then remove it from the file.",
+                "id": "act_1b03ed573acf2e6a",
+                "impact": "A credential sits in the working tree; anyone who can read the repository can use it.",
+                "target": {
+                  "kind": "file",
+                  "path": "evals/dashboard_auth/refresh_singleflight_live_e2e.py"
+                },
+                "tier": "act_now",
+                "title": "Rotate the hard-coded secret in `evals/dashboard_auth/refresh_singleflight_live_e2e.py`"
+              },
+              {
+                "done_when": "Rotate the credential with its provider, then remove it from the file.",
+                "id": "act_639ce6671b885f15",
+                "impact": "A credential sits in the working tree; anyone who can read the repository can use it.",
+                "target": {
+                  "kind": "file",
+                  "path": "tests-js/scripts/mock-provider-config.ts"
+                },
+                "tier": "act_now",
+                "title": "Rotate the hard-coded secret in `tests-js/scripts/mock-provider-config.ts`"
+              }
+            ],
+            "by_tier": {
+              "act_now": 7,
+              "plan": 5
+            },
+            "total": 12
+          },
+          "week": {
+            "actions": [
+              {
+                "done_when": "Rotate the credential with its provider, then remove it from the file.",
+                "id": "act_0808a4566e21f17c",
+                "impact": "A credential sits in the working tree; anyone who can read the repository can use it.",
+                "target": {
+                  "kind": "file",
+                  "path": "plugins/memory/mem0/_setup.py"
+                },
+                "tier": "act_now",
+                "title": "Rotate the hard-coded password in `plugins/memory/mem0/_setup.py`"
+              },
+              {
+                "done_when": "Rotate the credential with its provider, then remove it from the file.",
+                "id": "act_1b03ed573acf2e6a",
+                "impact": "A credential sits in the working tree; anyone who can read the repository can use it.",
+                "target": {
+                  "kind": "file",
+                  "path": "evals/dashboard_auth/refresh_singleflight_live_e2e.py"
+                },
+                "tier": "act_now",
+                "title": "Rotate the hard-coded secret in `evals/dashboard_auth/refresh_singleflight_live_e2e.py`"
+              },
+              {
+                "done_when": "Rotate the credential with its provider, then remove it from the file.",
+                "id": "act_639ce6671b885f15",
+                "impact": "A credential sits in the working tree; anyone who can read the repository can use it.",
+                "target": {
+                  "kind": "file",
+                  "path": "tests-js/scripts/mock-provider-config.ts"
+                },
+                "tier": "act_now",
+                "title": "Rotate the hard-coded secret in `tests-js/scripts/mock-provider-config.ts`"
+              }
+            ],
+            "by_tier": {
+              "act_now": 7
+            },
+            "total": 7
+          }
+        },
+        "omission_marker": "[repowise#00304036c81a: 93 lines omitted (~1027 tokens); restore: repowise expand 00304036c81a]",
+        "title": "Repository Overview: hermes-agent",
+        "tool_surface": {
+          "counts": {
+            "default": 10,
+            "eligible": 14,
+            "enabled": 4,
+            "opt_in_available": 4,
+            "tiers": {
+              "canonical": 3,
+              "specialist": 1
+            }
+          },
+          "enabled": [
+            "get_context",
+            "get_overview",
+            "get_health",
+            "get_dependency_path"
+          ],
+          "mode": "single_repo",
+          "opt_in": [
+            {
+              "description": "Find how two files/modules are connected in the dependency graph.",
+              "enabled": true,
+              "name": "get_dependency_path"
+            },
+            {
+              "description": "Show how the codebase executes: top entry points and their call traces.",
+              "enabled": false,
+              "name": "get_execution_flows"
+            },
+            {
+              "description": "Record a durable disposition on one refactoring plan.",
+              "enabled": false,
+              "name": "set_finding_status"
+            },
+            {
+              "description": "Generate refactored code + a unified diff for one refactoring plan.",
+              "enabled": false,
+              "name": "generate_refactoring_code"
+            }
+          ],
+          "recipes": [
+            {
+              "call": "get_context(targets=[\"path\"], include=[\"skeleton\"])",
+              "name": "read_file_shape"
+            },
+            {
+              "call": "get_health(only=[\"fix_first\"])",
+              "name": "health_fix_first"
+            },
+            {
+              "call": "get_health(fix_id=\"fix1_...\")",
+              "name": "health_fix_item"
+            },
+            {
+              "call": "get_health(targets=[\"path\"], include=[\"refactoring\"])",
+              "name": "health_file_self_check"
+            },
+            {
+              "call": "get_health(targets=[\"module:path\"], only=[\"modules\",\"metrics\"])",
+              "name": "health_module_triage"
+            },
+            {
+              "call": "get_health(include=[\"trend\"], only=[\"trend\"])",
+              "name": "health_trend"
+            },
+            {
+              "call": "get_health(include=[\"accuracy\"], only=[\"accuracy\"])",
+              "name": "health_accuracy"
+            },
+            {
+              "call": "get_health(include=[\"coverage\"], only=[\"coverage\"])",
+              "name": "health_coverage"
+            },
+            {
+              "call": "get_health(include=[\"performance\",\"refactoring\"], only=[\"performance_opportunities\",\"refactoring_plans\"])",
+              "name": "health_performance_refactoring"
+            },
+            {
+              "call": "get_health(include=[\"performance\"], only=[\"performance_summary\"])",
+              "name": "health_performance_summary"
+            },
+            {
+              "call": "get_health(opportunity_id=\"perf...\")",
+              "name": "health_performance_opportunity"
+            },
+            {
+              "call": "get_health(opportunity_id=\"perf...\", only=[\"performance_evidence\"], cursor=0)",
+              "name": "health_performance_evidence"
+            }
+          ],
+          "tools": [
+            {
+              "default": true,
+              "description": "Triage card for files / modules / symbols — relationships, not source bytes.",
+              "name": "get_context",
+              "tier": "canonical"
+            },
+            {
+              "default": true,
+              "description": "Architecture map for an unfamiliar repo — first call when you don't know your way around.",
+              "name": "get_overview",
+              "tier": "canonical"
+            },
+            {
+              "default": true,
+              "description": "Code-health scores and findings from stored analysis.",
+              "name": "get_health",
+              "tier": "canonical"
+            },
+            {
+              "default": false,
+              "description": "Find how two files/modules are connected in the dependency graph.",
+              "name": "get_dependency_path",
+              "tier": "specialist"
+            }
+          ]
+        }
+      }
+    },
+    "isError": false
+  },
+  "complete_body_bytes": 10133,
+  "text_equals_structured": true,
+  "actual_current_native_connection": true,
+  "whole_goal_complete": false
+}

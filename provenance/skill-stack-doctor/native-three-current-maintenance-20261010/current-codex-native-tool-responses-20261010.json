@@ -1,0 +1,1598 @@
+{
+  "subject": "Actual current Codex native MCP read-only task; exact registered RepoWise and Semantica responses",
+  "source_preimage_HEAD": "c92325e5d1ea16e11bd5a8e42b2918c813f17990",
+  "observation_date_utc": "2026-10-10",
+  "consumer": "This active Codex Desktop conversation's already-registered native tools; no new MCP client, login or model/session change",
+  "bounds": "Read-only supporting task. Individual caller start/end timestamps were not separately captured; server timing fields remain unchanged. No current withdrawal/refusal/restoration or complete all-Agent reliability is asserted.",
+  "requests": {
+    "overview": {
+      "native_tool": "mcp__repowise_hermes_readonly__get_overview",
+      "arguments": {
+        "include": [
+          "content",
+          "tour",
+          "outline"
+        ]
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"title\":\"Repository Overview: hermes-agent\",\"content_md\":\"## Project Summary\\n\\nHermes Agent is a self-improving personal AI agent. It takes user messages from a terminal, desktop, web dashboard or messaging surface and routes each turn through a Python agent core. That core calls a chosen model provider and executes tools, MCP servers and terminal backends. It persists sessions, memories and skills, then returns streamed replies to the surface that started the conversation. Nous Research builds it for individuals who want one agent that runs on a laptop, a $5 VPS or serverless infrastructure. Users can reach it from the `hermes` terminal UI, Hermes Desktop, or through the messaging gateway on Telegram, Discord, Slack, WhatsApp, Signal and Email.\\n\\nWhat distinguishes Hermes is what the README calls a closed learning loop, built from several kinds of retained knowledge that each do a different job:\\n\\n- **Skills** are procedural memory. The agent creates them after complex tasks and improves them during use.\\n- **Agent-curated memory** holds persistent facts, and periodic nudges prompt the agent to save them.\\n- **Session search** uses FTS5 with LLM summarisation to recall past conversations.\\n- **Honcho dialectic user modelling** builds a gradually deepening picture of the user across sessions.\\n\\nThe README also describes scheduled automations, subagent delegation and trajectory generation for research. These use the same agent core and do not form separate products.\\n\\n## System map\\n\\nUsers reach the Python agent runtime through the terminal UI, web dashboard or desktop app, which share a client library and call the CLI backend and runtime, while PM supplies the managed environment underneath. 6 more parts are not shown. Only the strongest links are drawn.\\n\\n```mermaid\\nflowchart TB\\n  subgraph tier_actor[\\\"Who uses it\\\"]\\n    direction LR\\n    n_actor_user([\\\"<b>User</b><br/><small>chats with the agent</small>\\\"]):::actor\\n    n_actor_api([\\\"<b>API client</b><br/><small>calls runtime entry points</small>\\\"]):::actor\\n  end\\n  subgraph tier_surface[\\\"Ways in\\\"]\\n    direction LR\\n    n_apps_desktop[\\\"<b>Hermes Desktop</b><br/><small>Electron app for agent sessions</small>\\\"]:::surface\\n    n_ui_tui[\\\"<b>Terminal UI</b><br/><small>interactive terminal chat surface</small>\\\"]:::surface\\n    n_web[\\\"<b>Web dashboard</b><br/><small>browser settings and chat</small>\\\"]:::surface\\n  end\\n  subgraph tier_service[\\\"Server\\\"]\\n    direction LR\\n    n_root[\\\"<b>Agent runtime</b><br/><small>agent loop, tools, gateways</small>\\\"]:::service\\n    n_hermes_cli[\\\"<b>Hermes CLI backend</b><br/><small>commands, config, dashboard API</small>\\\"]:::service\\n  end\\n  subgraph tier_engine[\\\"Engine\\\"]\\n    direction LR\\n    n_ui_tui_packages_hermes_ink[\\\"<b>Ink renderer</b><br/><small>renders terminal UI components</small>\\\"]:::engine\\n    n_hermes_cli_subcommands[\\\"<b>CLI subcommands</b><br/><small>parsers for hermes verbs</small>\\\"]:::engine\\n    n_pm[\\\"<b>PM environment manager</b><br/><small>installs and manages runtimes</small>\\\"]:::engine\\n    n_apps_shared[\\\"<b>Shared client library</b><br/><small>JSON-RPC client, shared types</small>\\\"]:::engine\\n  end\\n  n_actor_user -->|\\\"types into\\\"| n_ui_tui\\n  n_actor_user -->|\\\"opens\\\"| n_web\\n  n_actor_api -->|\\\"calls\\\"| n_root\\n  n_apps_desktop -->|\\\"requests\\\"| n_root\\n  n_apps_desktop -->|\\\"requests\\\"| n_hermes_cli\\n  n_web -->|\\\"requests\\\"| n_hermes_cli\\n  n_hermes_cli ==>|\\\"imports\\\"| n_root\\n  n_apps_desktop -->|\\\"uses\\\"| n_apps_shared\\n  n_hermes_cli -->|\\\"uses\\\"| n_pm\\n  n_root -->|\\\"uses\\\"| n_pm\\n  n_ui_tui -->|\\\"renders with\\\"| n_ui_tui_packages_hermes_ink\\n  n_hermes_cli -->|\\\"registers\\\"| n_hermes_cli_subcommands\\n  n_ui_tui -->|\\\"uses\\\"| n_apps_shared\\n  n_web -->|\\\"uses\\\"| n_apps_shared\\n  n_hermes_cli_subcommands -->|\\\"imports\\\"| n_root\\n  n_root -->|\\\"imports\\\"| n_apps_desktop\\n  click n_apps_desktop \\\"?page=module_page%3Aapps%2Fdesktop\\\" \\\"Open the Hermes Desktop page\\\"\\n  click n_ui_tui \\\"?page=module_page%3Aui-tui\\\" \\\"Open the Terminal UI page\\\"\\n  click n_web \\\"?page=module_page%3Aweb\\\" \\\"Open the Web dashboard page\\\"\\n  click n_root \\\"?page=module_page%3Aagent\\\" \\\"Open the Agent runtime page\\\"\\n  click n_hermes_cli \\\"?page=module_page%3Ahermes_cli\\\" \\\"Open the Hermes CLI backend page\\\"\\n  click n_ui_tui_packages_hermes_ink \\\"?page=module_page%3Aui-tui%2Fpackages%2Fhermes-ink\\\" \\\"Open the Ink renderer page\\\"\\n  click n_hermes_cli_subcommands \\\"?page=module_page%3Ahermes_cli%2Fsubcommands\\\" \\\"Open the CLI subcommands page\\\"\\n  click n_pm \\\"?page=module_page%3Apm\\\" \\\"Open the PM environment manager page\\\"\\n  click n_apps_shared \\\"?page=module_page%3Aapps\\\" \\\"Open the Shared client library page\\\"\\n  classDef actor stroke-dasharray:4 4\\n  classDef surface stroke-width:2px\\n  classDef service stroke-width:2px\\n  classDef engine stroke-width:1px\\n```\\n\\n## Architecture\\n\\nThe Python agent and gateway runtime sits at the repository root. It holds the agent loop, the tools and terminal environments, the messaging gateway and its platform adapters, the ACP adapter and the TUI gateway. The import graph points here, and both of the following depend on it heavily:\\n\\n- **`hermes_cli`** owns the `hermes` command, configuration, the dashboard backend, the local runtime bootstrap and the OpenAI-compatible OAuth proxy.\\n- **`subcommands`** holds the argparse builders for `hermes` verbs such as `gateway` and `proxy`, and it calls back into the runtime.\\n\\nThe most-depended-upon modules show where the weight sits: a shared constants module and the CLI configuration module on the Python side, and the shared TypeScript package index on the client side.\\n\\nThe client side consists of several TypeScript packages:\\n\\n- **`hermes-tui`** is the Ink-based terminal UI.\\n- **`@hermes/ink`** is the rendering engine that the terminal UI is built on.\\n- **`web`** is the browser dashboard.\\n- **`hermes`** (`apps/desktop`) is the Electron Hermes Desktop app.\\n- **`@hermes/shared`** is the common client library. It provides the `JsonRpcGatewayClient` together with billing, catalog and ANSI helpers.\\n- **`@hermes/bootstrap-installer`** is the native installer.\\n- **`@hermes/root-tests`** holds the cross-package JavaScript tests.\\n\\nThree further packages support the system:\\n\\n- **`hermes-pm-runtime`** is PM, the environment manager. The installer delegates Python, Node.js, ripgrep and FFmpeg setup to it, and both the CLI and the runtime import it.\\n- **`plugin-catalog`** is declarative YAML catalog data.\\n- **`scripts`** contains helper scripts for the Google Workspace skill.\\n\\nThese surfaces reach the agent through separate transports, which should not be treated as one channel:\\n\\n- **TUI gateway over stdio.** `tui_gateway/entry.py` treats stdin and stdout as a JSON-RPC channel from the Node terminal UI. Before it reads requests, it emits a `gateway.ready` event, starts MCP discovery in the background and arms orphan sweeps. If a write to stdout fails, the process logs the exit reason and exits.\\n- **REST from Desktop and the dashboard.** Desktop sends REST requests through the `hermesApi` bridge, scoped by profile and registry connection. It also holds a JSON-RPC gateway session through `HermesGateway`. Prompt submission is acknowledged separately from turn completion, which arrives later as stream events.\\n- **Messaging gateway.** The messaging gateway is a long-running process, managed with `hermes gateway`, that multiplexes every profile on a host.\\n- **Other entry points.** The ACP server and the proxy have entry points of their own.\\n\\nThe system has two kinds of path:\\n\\n- **Maintenance path.** This builds and updates durable state: installation and PM environments, gateway service installation, MCP discovery, and the learning loop's writes to skills, memory and each gateway's `state.db`.\\n- **Use path.** A surface submits a turn, the core runs model and tool rounds, and the results stream back. Because a registered remote gateway owns its own `state.db`, Desktop pins session reads to the connection that owns the session.\\n\\nThe analysis found 37 circular dependencies. They are concentrated in the tightly coupled Python core. There is also a small number of root-to-desktop imports running against the main direction of dependency.\\n\\n## Key concepts\\n\\n- **Learning loop:** This is the agent's cycle of creating skills, persisting memories and recalling past sessions. Through it, behaviour improves across conversations without any code changes.\\n- **Skills:** These are reusable procedures stored in the profile's Hermes home. The user can invoke them as `/<skill-name>`, and they are shareable through the Skills Hub and the agentskills.io standard.\\n- **Profiles:** A profile is an isolated Hermes home with its own configuration, skills and MCP servers. A shared backend serves several profiles, so REST calls carry profile and connection scope.\\n- **Gateway:** This is the single process per host that bridges messaging platforms to the agent. It is distinct from the TUI gateway, which serves terminal and desktop clients over JSON-RPC.\\n- **Toolsets and terminal backends:** Toolsets are configurable groups of tools, extended by MCP servers. Commands run on local, Docker, SSH, Singularity, Modal, Daytona or Vercel Sandbox backends.\\n- **Nous Portal and the Tool Gateway:** A single subscription provides models and hosted tools such as web search, image generation, TTS and a cloud browser. Users can still bring their own key for each tool.\\n- **PM:** This is the repository's own package and environment manager. It owns runtime installation and dependency changes.\\n\\n## Packages\\n\\n| Package | Path | Files | Languages |\\n|---|---|---|---|\\n| hermes | `apps/desktop` | 3753 | typescript |\\n| hermes_cli | `hermes_cli` | 614 | python |\\n| plugin-catalog | `plugin-catalog` | 493 | yaml |\\n| hermes-tui | `ui-tui` | 375 | typescript |\\n| web | `web` | 230 | typescript |\\n| @hermes/ink | `ui-tui/packages/hermes-ink` | 164 | typescript |\\n| subcommands | `hermes_cli/subcommands` | 64 | python |\\n| hermes-pm-runtime | `pm` | 56 | python |\\n| @hermes/shared | `apps/shared` | 43 | typescript |\\n| @hermes/root-tests | `tests-js` | 42 | typescript, javascript |\\n| @hermes/bootstrap-installer | `apps/bootstrap-installer` | 36 | typescript, rust, json |\\n| scripts | `skills/productivity/google-workspace/scripts` | 4 | python |\\n\\n\",\"code_health\":{\"average_health\":8.4,\"band\":\"good\",\"hotspot_health\":null,\"worst_performer_path\":\"gateway/run.py\",\"worst_performer_score\":5.5,\"open_findings\":34133,\"file_count\":13135,\"distribution\":{\"total_files\":13135,\"total_nloc\":2539941,\"bands\":{\"at_risk\":{\"files\":0,\"nloc\":0,\"pct\":0.0},\"needs_work\":{\"files\":0,\"nloc\":0,\"pct\":0.0},\"fair\":{\"files\":960,\"nloc\":658042,\"pct\":25.9},\"good\":{\"files\":1165,\"nloc\":378971,\"pct\":14.9},\"excellent\":{\"files\":11010,\"nloc\":1502928,\"pct\":59.2}}}},\"key_modules\":[{\"name\":\"Github Scripts\",\"path\":\".github/scripts\",\"section\":\"4\"}],\"entry_points\":[\"hermes_cli/main.py\",\"acp_adapter/entry.py\",\"agent/legacy_cli.py\",\"apps/shared/src/index.ts\",\"ui-tui/packages/hermes-ink/index.js\",\"plugins/platforms/photon/sidecar/index.mjs\",\"cli.py\",\"tui_gateway/server.py\"],\"git_health\":{},\"more\":\"get_overview(include=[...]) also serves: \\\"outline\\\" (the wiki page tree), \\\"tour\\\" (guided_tour + reading_order), \\\"decisions\\\", \\\"graph\\\" (code communities), \\\"ownership\\\" (top owners, silos), \\\"content\\\" (the full essay).\",\"outline\":{\"root\":{\"page_id\":\"repo_overview:hermes-agent\",\"title\":\"Repository Overview: hermes-agent\"},\"total_pages\":15886,\"sections\":[{\"section\":\"1\",\"page_id\":\"onboarding:onboarding/getting_started\",\"title\":\"Getting Started\",\"page_type\":\"onboarding\",\"target_path\":\"onboarding/getting_started\"},{\"section\":\"2\",\"page_id\":\"onboarding:onboarding/key_concepts\",\"title\":\"Key Concepts\",\"page_type\":\"onboarding\",\"target_path\":\"onboarding/key_concepts\"},{\"section\":\"3\",\"page_id\":\"onboarding:onboarding/how_it_works\",\"title\":\"How It Works\",\"page_type\":\"onboarding\",\"target_path\":\"onboarding/how_it_works\"},{\"section\":\"4\",\"page_id\":\"module_page:.github/scripts\",\"title\":\"Github Scripts\",\"page_type\":\"module_page\",\"target_path\":\".github/scripts\",\"descendants\":1,\"children\":[{\"section\":\"4.1\",\"page_id\":\"file_page:.github/scripts/run-workspace-checks.mjs\",\"title\":\"File: .github/scripts/run-workspace-checks.mjs\",\"page_type\":\"file_page\",\"target_path\":\".github/scripts/run-workspace-checks.mjs\"}]},{\"section\":\"5\",\"page_id\":\"module_page:acp_adapter\",\"title\":\"Acp Adapter\",\"page_type\":\"module_page\",\"target_path\":\"acp_adapter\",\"descendants\":13,\"children\":[{\"section\":\"5.1\",\"page_id\":\"file_page:acp_adapter/__main__.py\",\"title\":\"File: acp_adapter/__main__.py\",\"page_type\":\"file_page\",\"target_path\":\"acp_adapter/__main__.py\"},{\"section\":\"5.2\",\"page_id\":\"file_page:acp_adapter/auth.py\",\"title\":\"File: acp_adapter/auth.py\",\"page_type\":\"file_page\",\"target_path\":\"acp_adapter/auth.py\"},{\"section\":\"5.3\",\"page_id\":\"file_page:acp_adapter/commands.py\",\"title\":\"File: acp_adapter/commands.py\",\"page_type\":\"file_page\",\"target_path\":\"acp_adapter/commands.py\"},{\"section\":\"5.4\",\"page_id\":\"file_page:acp_adapter/content.py\",\"title\":\"File: acp_adapter/content.py\",\"page_type\":\"file_page\",\"target_path\":\"acp_adapter/content.py\"},{\"section\":\"5.5\",\"page_id\":\"file_page:acp_adapter/edit_approval.py\",\"title\":\"File: acp_adapter/edit_approval.py\",\"page_type\":\"file_page\",\"target_path\":\"acp_adapter/edit_approval.py\"},{\"section\":\"5.6\",\"page_id\":\"file_page:acp_adapter/entry.py\",\"title\":\"File: acp_adapter/entry.py\",\"page_type\":\"file_page\",\"target_path\":\"acp_adapter/entry.py\"},{\"section\":\"5.7\",\"page_id\":\"file_page:acp_adapter/events.py\",\"title\":\"File: acp_adapter/events.py\",\"page_type\":\"file_page\",\"target_path\":\"acp_adapter/events.py\"},{\"section\":\"5.8\",\"page_id\":\"file_page:acp_adapter/model_catalog.py\",\"title\":\"File: acp_adapter/model_catalog.py\",\"page_type\":\"file_page\",\"target_path\":\"acp_adapter/model_catalog.py\"},{\"section\":\"5.9\",\"page_id\":\"file_page:acp_adapter/permissions.py\",\"title\":\"File: acp_adapter/permissions.py\",\"page_type\":\"file_page\",\"target_path\":\"acp_adapter/permissions.py\"},{\"section\":\"5.10\",\"page_id\":\"file_page:acp_adapter/provenance.py\",\"title\":\"File: acp_adapter/provenance.py\",\"page_type\":\"file_page\",\"target_path\":\"acp_adapter/provenance.py\"}]},{\"section\":\"6\",\"page_id\":\"module_page:agent\",\"title\":\"Agent Overview\",\"page_type\":\"module_page\",\"target_path\":\"agent\",\"descendants\":1838,\"children\":[{\"section\":\"6.1\",\"page_id\":\"module_page:agent/lsp\",\"title\":\"Agent Lsp\",\"page_type\":\"module_page\",\"target_path\":\"agent/lsp\",\"descendants\":116},{\"section\":\"6.2\",\"page_id\":\"module_page:agent/vault_backends\",\"title\":\"Agent Vault Backends\",\"page_type\":\"module_page\",\"target_path\":\"agent/vault_backends\",\"descendants\":17},{\"section\":\"6.3\",\"page_id\":\"file_page:agent/account_usage.py\",\"title\":\"File: agent/account_usage.py\",\"page_type\":\"file_page\",\"target_path\":\"agent/account_usage.py\",\"descendants\":12},{\"section\":\"6.4\",\"page_id\":\"file_page:agent/account_usage_cache.py\",\"title\":\"File: agent/account_usage_cache.py\",\"page_type\":\"file_page\",\"target_path\":\"agent/account_usage_cache.py\"},{\"section\":\"6.5\",\"page_id\":\"file_page:agent/acp_openai_bridge.py\",\"title\":\"File: agent/acp_openai_bridge.py\",\"page_type\":\"file_page\",\"target_path\":\"agent/acp_openai_bridge.py\"},{\"section\":\"6.6\",\"page_id\":\"file_page:agent/activity_tracking.py\",\"title\":\"File: agent/activity_tracking.py\",\"page_type\":\"file_page\",\"target_path\":\"agent/activity_tracking.py\"},{\"section\":\"6.7\",\"page_id\":\"file_page:agent/agent_init.py\",\"title\":\"File: agent/agent_init.py\",\"page_type\":\"file_page\",\"target_path\":\"agent/agent_init.py\",\"descendants\":5},{\"section\":\"6.8\",\"page_id\":\"file_page:agent/agent_init_fallback.py\",\"title\":\"File: agent/agent_init_fallback.py\",\"page_type\":\"file_page\",\"target_path\":\"agent/agent_init_fallback.py\"},{\"section\":\"6.9\",\"page_id\":\"file_page:agent/agent_runtime_helpers.py\",\"title\":\"File: agent/agent_runtime_helpers.py\",\"page_type\":\"file_page\",\"target_path\":\"agent/agent_runtime_helpers.py\",\"descendants\":48},{\"section\":\"6.10\",\"page_id\":\"file_page:agent/agent_runtime_helpers_dead_connections.py\",\"title\":\"File: agent/agent_runtime_helpers_dead_connections.py\",\"page_type\":\"file_page\",\"target_path\":\"agent/agent_runtime_helpers_dead_connections.py\"}]},{\"section\":\"7\",\"page_id\":\"module_page:apps\",\"title\":\"Apps Overview\",\"page_type\":\"module_page\",\"target_path\":\"apps\",\"descendants\":5401,\"children\":[{\"section\":\"7.1\",\"page_id\":\"module_page:apps/bootstrap-installer\",\"title\":\"Bootstrap Installer Overview\",\"page_type\":\"module_page\",\"target_path\":\"apps/bootstrap-installer\",\"descendants\":28},{\"section\":\"7.2\",\"page_id\":\"module_page:apps/desktop\",\"title\":\"Desktop Overview\",\"page_type\":\"module_page\",\"target_path\":\"apps/desktop\",\"descendants\":5144},{\"section\":\"7.3\",\"page_id\":\"module_page:apps/shared\",\"title\":\"Apps Shared\",\"page_type\":\"module_page\",\"target_path\":\"apps/shared\",\"descendants\":226}]},{\"section\":\"8\",\"page_id\":\"module_page:contributors/emails\",\"title\":\"Contributors Emails\",\"page_type\":\"module_page\",\"target_path\":\"contributors/emails\",\"descendants\":1,\"children\":[{\"section\":\"8.1\",\"page_id\":\"infra_page:contributors/emails/brooklyn@brooklyn.sh\",\"title\":\"Infrastructure: contributors/emails/brooklyn@brooklyn.sh\",\"page_type\":\"infra_page\",\"target_path\":\"contributors/emails/brooklyn@brooklyn.sh\"}]},{\"section\":\"9\",\"page_id\":\"module_page:cron\",\"title\":\"Application Cron\",\"page_type\":\"module_page\",\"target_path\":\"cron\",\"descendants\":195,\"children\":[{\"section\":\"9.1\",\"page_id\":\"file_page:cron/blueprint_catalog.py\",\"title\":\"File: cron/blueprint_catalog.py\",\"page_type\":\"file_page\",\"target_path\":\"cron/blueprint_catalog.py\"},{\"section\":\"9.2\",\"page_id\":\"file_page:cron/blueprint_plugins.py\",\"title\":\"File: cron/blueprint_plugins.py\",\"page_type\":\"file_page\",\"target_path\":\"cron/blueprint_plugins.py\"},{\"section\":\"9.3\",\"page_id\":\"file_page:cron/bot_chat_delivery.py\",\"title\":\"File: cron/bot_chat_delivery.py\",\"page_type\":\"file_page\",\"target_path\":\"cron/bot_chat_delivery.py\"},{\"section\":\"9.4\",\"page_id\":\"file_page:cron/constants.py\",\"title\":\"File: cron/constants.py\",\"page_type\":\"file_page\",\"target_path\":\"cron/constants.py\"},{\"section\":\"9.5\",\"page_id\":\"file_page:cron/delivery_queue.py\",\"title\":\"File: cron/delivery_queue.py\",\"page_type\":\"file_page\",\"target_path\":\"cron/delivery_queue.py\"},{\"section\":\"9.6\",\"page_id\":\"file_page:cron/env_settings.py\",\"title\":\"File: cron/env_settings.py\",\"page_type\":\"file_page\",\"target_path\":\"cron/env_settings.py\"},{\"section\":\"9.7\",\"page_id\":\"file_page:cron/execution_identity.py\",\"title\":\"File: cron/execution_identity.py\",\"page_type\":\"file_page\",\"target_path\":\"cron/execution_identity.py\"},{\"section\":\"9.8\",\"page_id\":\"file_page:cron/executions.py\",\"title\":\"File: cron/executions.py\",\"page_type\":\"file_page\",\"target_path\":\"cron/executions.py\",\"descendants\":15},{\"section\":\"9.9\",\"page_id\":\"file_page:cron/incidents.py\",\"title\":\"File: cron/incidents.py\",\"page_type\":\"file_page\",\"target_path\":\"cron/incidents.py\"},{\"section\":\"9.10\",\"page_id\":\"file_page:cron/job_definition.py\",\"title\":\"File: cron/job_definition.py\",\"page_type\":\"file_page\",\"target_path\":\"cron/job_definition.py\"}]},{\"section\":\"10\",\"page_id\":\"module_page:evals\",\"title\":\"Evals Overview\",\"page_type\":\"module_page\",\"target_path\":\"evals\",\"descendants\":153,\"children\":[{\"section\":\"10.1\",\"page_id\":\"module_page:evals/compaction\",\"title\":\"Evals Compaction\",\"page_type\":\"module_page\",\"target_path\":\"evals/compaction\",\"descendants\":20},{\"section\":\"10.2\",\"page_id\":\"module_page:evals/core_tool_deferral\",\"title\":\"Evals Core Tool Deferral\",\"page_type\":\"module_page\",\"target_path\":\"evals/core_tool_deferral\",\"descendants\":38},{\"section\":\"10.3\",\"page_id\":\"module_page:evals/postmortem\",\"title\":\"Evals Postmortem\",\"page_type\":\"module_page\",\"target_path\":\"evals/postmortem\",\"descendants\":48},{\"section\":\"10.4\",\"page_id\":\"infra_page:evals/toolperf_abeval/run_all.sh\",\"title\":\"Infrastructure: evals/toolperf_abeval/run_all.sh\",\"page_type\":\"infra_page\",\"target_path\":\"evals/toolperf_abeval/run_all.sh\"},{\"section\":\"10.5\",\"page_id\":\"infra_page:evals/update_pipeline/interrupted_pull_ab.sh\",\"title\":\"Infrastructure: evals/update_pipeline/interrupted_pull_ab.sh\",\"page_type\":\"infra_page\",\"target_path\":\"evals/update_pipeline/interrupted_pull_ab.sh\"},{\"section\":\"10.6\",\"page_id\":\"infra_page:evals/update_pipeline/post_swap_handoff_ab.sh\",\"title\":\"Infrastructure: evals/update_pipeline/post_swap_handoff_ab.sh\",\"page_type\":\"infra_page\",\"target_path\":\"evals/update_pipeline/post_swap_handoff_ab.sh\"},{\"section\":\"10.7\",\"page_id\":\"file_page:evals/acp_empty_session_wire.py\",\"title\":\"File: evals/acp_empty_session_wire.py\",\"page_type\":\"file_page\",\"target_path\":\"evals/acp_empty_session_wire.py\"},{\"section\":\"10.8\",\"page_id\":\"file_page:evals/anthropic_proxy_thinking_replay.py\",\"title\":\"File: evals/anthropic_proxy_thinking_replay.py\",\"page_type\":\"file_page\",\"target_path\":\"evals/anthropic_proxy_thinking_replay.py\"},{\"section\":\"10.9\",\"page_id\":\"file_page:evals/api_delegation_http_probe.py\",\"title\":\"File: evals/api_delegation_http_probe.py\",\"page_type\":\"file_page\",\"target_path\":\"evals/api_delegation_http_probe.py\"},{\"section\":\"10.10\",\"page_id\":\"file_page:evals/api_delegation_sync_probe.py\",\"title\":\"File: evals/api_delegation_sync_probe.py\",\"page_type\":\"file_page\",\"target_path\":\"evals/api_delegation_sync_probe.py\"}]},{\"section\":\"11\",\"page_id\":\"module_page:gateway\",\"title\":\"Application Gateway\",\"page_type\":\"module_page\",\"target_path\":\"gateway\",\"descendants\":597,\"children\":[{\"section\":\"11.1\",\"page_id\":\"file_page:gateway/agent_cache_pressure.py\",\"title\":\"File: gateway/agent_cache_pressure.py\",\"page_type\":\"file_page\",\"target_path\":\"gateway/agent_cache_pressure.py\"},{\"section\":\"11.2\",\"page_id\":\"file_page:gateway/authz_mixin.py\",\"title\":\"File: gateway/authz_mixin.py\",\"page_type\":\"file_page\",\"target_path\":\"gateway/authz_mixin.py\"},{\"section\":\"11.3\",\"page_id\":\"file_page:gateway/bot_loop_guard.py\",\"title\":\"File: gateway/bot_loop_guard.py\",\"page_type\":\"file_page\",\"target_path\":\"gateway/bot_loop_guard.py\"},{\"section\":\"11.4\",\"page_id\":\"file_page:gateway/browser_control_artifacts.py\",\"title\":\"File: gateway/browser_control_artifacts.py\",\"page_type\":\"file_page\",\"target_path\":\"gateway/browser_control_artifacts.py\"},{\"section\":\"11.5\",\"page_id\":\"file_page:gateway/browser_control_broker.py\",\"title\":\"File: gateway/browser_control_broker.py\",\"page_type\":\"file_page\",\"target_path\":\"gateway/browser_control_broker.py\",\"descendants\":33},{\"section\":\"11.6\",\"page_id\":\"file_page:gateway/cgroup_cleanup.py\",\"title\":\"File: gateway/cgroup_cleanup.py\",\"page_type\":\"file_page\",\"target_path\":\"gateway/cgroup_cleanup.py\"},{\"section\":\"11.7\",\"page_id\":\"file_page:gateway/channel_directory.py\",\"title\":\"File: gateway/channel_directory.py\",\"page_type\":\"file_page\",\"target_path\":\"gateway/channel_directory.py\"},{\"section\":\"11.8\",\"page_id\":\"file_page:gateway/code_skew.py\",\"title\":\"File: gateway/code_skew.py\",\"page_type\":\"file_page\",\"target_path\":\"gateway/code_skew.py\"},{\"section\":\"11.9\",\"page_id\":\"file_page:gateway/config.py\",\"title\":\"File: gateway/config.py\",\"page_type\":\"file_page\",\"target_path\":\"gateway/config.py\",\"descendants\":33},{\"section\":\"11.10\",\"page_id\":\"file_page:gateway/config_env.py\",\"title\":\"File: gateway/config_env.py\",\"page_type\":\"file_page\",\"target_path\":\"gateway/config_env.py\",\"descendants\":1}]}],\"sections_total\":162,\"sections_truncated\":true,\"sections_emitted\":11,\"sections_reduced_reason\":\"response_budget\",\"sections_omitted\":151},\"outline_hint\":\"The stored page tree — the same outline the web app and the editor extension render. Every 'section' in this response indexes into it, and 'descendants' is how much sits below an entry. Two rungs deep; get_context on an entry's target_path to read it.\",\"architecture\":{\"layers\":[{\"name\":\"Application\",\"file_count\":3808},{\"name\":\"Config\",\"file_count\":137},{\"name\":\"UI\",\"file_count\":329},{\"name\":\"CLI\",\"file_count\":8},{\"name\":\"API\",\"file_count\":17},{\"name\":\"Types\",\"file_count\":23},{\"name\":\"Utility\",\"file_count\":376},{\"name\":\"Data\",\"file_count\":186},{\"name\":\"Service\",\"file_count\":300},{\"name\":\"Docs & Tooling\",\"file_count\":1582}],\"tour_available\":true,\"tour_step_count\":12,\"dependencies\":{\"edges\":[{\"from\":\".\",\"to\":\"hermes_cli\",\"verb\":\"imports\",\"weight\":1583},{\"from\":\"hermes_cli\",\"to\":\".\",\"verb\":\"imports\",\"weight\":1570},{\"from\":\"apps/desktop\",\"to\":\"apps/shared\",\"verb\":\"imports\",\"weight\":157},{\"from\":\"hermes_cli\",\"to\":\"pm\",\"verb\":\"imports\",\"weight\":141},{\"from\":\".\",\"to\":\"pm\",\"verb\":\"imports\",\"weight\":139},{\"from\":\"ui-tui\",\"to\":\"ui-tui/packages/hermes-ink\",\"verb\":\"imports\",\"weight\":74},{\"from\":\"hermes_cli\",\"to\":\"hermes_cli/subcommands\",\"verb\":\"imports\",\"weight\":63},{\"from\":\"ui-tui\",\"to\":\"apps/shared\",\"verb\":\"imports\",\"weight\":51},{\"from\":\"hermes_cli/subcommands\",\"to\":\"hermes_cli\",\"verb\":\"imports\",\"weight\":23},{\"from\":\"pm\",\"to\":\"hermes_cli\",\"verb\":\"imports\",\"weight\":20}],\"edges_total\":27}},\"reading_order\":[{\"order\":1,\"slot\":\"project_overview\",\"title\":\"Repository Overview: hermes-agent\",\"page_id\":\"repo_overview:hermes-agent\",\"target_path\":\"hermes-agent\",\"section\":null},{\"order\":2,\"slot\":\"getting_started\",\"title\":\"Getting Started\",\"page_id\":\"onboarding:onboarding/getting_started\",\"target_path\":\"onboarding/getting_started\",\"section\":\"1\"},{\"order\":3,\"slot\":\"key_concepts\",\"title\":\"Key Concepts\",\"page_id\":\"onboarding:onboarding/key_concepts\",\"target_path\":\"onboarding/key_concepts\",\"section\":\"2\"},{\"order\":4,\"slot\":\"how_it_works\",\"title\":\"How It Works\",\"page_id\":\"onboarding:onboarding/how_it_works\",\"target_path\":\"onboarding/how_it_works\",\"section\":\"3\"}],\"reading_order_hint\":\"Canonical onboarding sequence — read these page_ids in order via get_context/get_symbol to understand the repo the way a new contributor would.\",\"guided_tour\":[{\"order\":1,\"title\":\"README.es.md\",\"kind\":\"overview\",\"reason\":\"Start here for the end-to-end picture before diving into the code.\",\"target_path\":\"README.es.md\",\"page_id\":\"repo_overview:README.es.md\",\"section\":null},{\"order\":2,\"title\":\"server.py\",\"kind\":\"code\",\"reason\":\"An entry point — execution and imports fan out from here.\",\"target_path\":\"tui_gateway/server.py\",\"page_id\":\"file_page:tui_gateway/server.py\",\"section\":\"32.68\"},{\"order\":3,\"title\":\"utils.ts\",\"kind\":\"code\",\"reason\":\"The Service layer's anchor — its most depended-on file.\",\"target_path\":\"apps/desktop/src/lib/utils.ts\",\"page_id\":\"file_page:apps/desktop/src/lib/utils.ts\",\"section\":\"7.2.5.5.164\"},{\"order\":4,\"title\":\"session.ts\",\"kind\":\"code\",\"reason\":\"The Data layer's anchor — its most depended-on file.\",\"target_path\":\"apps/desktop/src/store/session.ts\",\"page_id\":\"file_page:apps/desktop/src/store/session.ts\",\"section\":\"7.2.5.8.145\"},{\"order\":5,\"title\":\"run.py\",\"kind\":\"code\",\"reason\":\"The Utility layer's anchor — its most depended-on file.\",\"target_path\":\"tools/connectors/run.py\",\"page_id\":\"file_page:tools/connectors/run.py\",\"section\":\"31.1.46\"},{\"order\":6,\"title\":\"hermes.ts\",\"kind\":\"code\",\"reason\":\"The Types layer's anchor — its most depended-on file.\",\"target_path\":\"apps/desktop/src/types/hermes.ts\",\"page_id\":\"file_page:apps/desktop/src/types/hermes.ts\",\"section\":\"7.2.10\"},{\"order\":7,\"title\":\"client.ts\",\"kind\":\"code\",\"reason\":\"The API layer's anchor — its most depended-on file.\",\"target_path\":\"apps/desktop/src/api/client.ts\",\"page_id\":\"file_page:apps/desktop/src/api/client.ts\",\"section\":\"7.2.5.1.1\"},{\"order\":8,\"title\":\"session.ts\",\"kind\":\"code\",\"reason\":\"The CLI layer's anchor — its most depended-on file.\",\"target_path\":\"ui-tui/src/app/slash/commands/session.ts\",\"page_id\":\"file_page:ui-tui/src/app/slash/commands/session.ts\",\"section\":\"34.2.27\"},{\"order\":9,\"title\":\"cli.py\",\"kind\":\"code\",\"reason\":\"An entry point — execution and imports fan out from here.\",\"target_path\":\"scripts/code_health/cli.py\",\"page_id\":\"file_page:scripts/code_health/cli.py\",\"section\":\"26.62\"},{\"order\":10,\"title\":\"App.tsx\",\"kind\":\"code\",\"reason\":\"The UI layer's anchor — its most depended-on file.\",\"target_path\":\"ui-tui/packages/hermes-ink/src/ink/components/App.tsx\",\"page_id\":\"file_page:ui-tui/packages/hermes-ink/src/ink/components/App.tsx\",\"section\":\"34.1.1.1.2\"},{\"order\":11,\"title\":\"primitives.tsx\",\"kind\":\"code\",\"reason\":\"The Config layer's anchor — its most depended-on file.\",\"target_path\":\"apps/desktop/src/app/settings/primitives.tsx\",\"page_id\":\"file_page:apps/desktop/src/app/settings/primitives.tsx\",\"section\":\"7.2.5.2.7.51\"},{\"order\":12,\"title\":\"conftest.py\",\"kind\":\"code\",\"reason\":\"The test suite — how the system's behavior is verified (the TypeScript test suite lives alongside it).\",\"target_path\":\"tests/conftest.py\",\"page_id\":\"file_page:tests/conftest.py\",\"section\":null}],\"guided_tour_hint\":\"Topology-ordered walk of the codebase: read these page_ids in order — entry points first, then the files they import, with infrastructure last. Each step builds on the previous.\",\"_meta\":{\"contract_version\":3,\"index_age_days\":0,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false,\"omitted\":{\"refs\":[\"repowise#620a202e07ec\",\"repowise#5b722099db3d\"],\"tokens\":56118,\"restore\":\"`repowise expand <ref>`, or get_symbol(\\\"repowise#<ref>\\\", query=...)\"},\"state\":{\"truncated\":true},\"response_budget\":{\"limit_chars\":32000,\"tier\":\"expanded\",\"serialized_chars\":30060},\"reductions\":[{\"field\":\"next_actions.week.actions\",\"total\":3,\"emitted\":0,\"reason\":\"response_budget\"},{\"field\":\"next_actions.quarter.actions\",\"total\":3,\"emitted\":0,\"reason\":\"response_budget\"},{\"field\":\"tool_surface.enabled\",\"total\":4,\"emitted\":0,\"reason\":\"response_budget\"},{\"field\":\"tool_surface.tools\",\"total\":4,\"emitted\":0,\"reason\":\"response_budget\"},{\"field\":\"tool_surface.recipes\",\"total\":12,\"emitted\":0,\"reason\":\"response_budget\"}],\"completeness\":{\"capped\":true,\"shown\":12,\"total\":196,\"reason\":\"response_budget\"},\"timing_ms\":3229.02},\"omission_marker\":\"[repowise#5b722099db3d: 2167 lines omitted (~17580 tokens); restore: repowise expand 5b722099db3d]\",\"truncated\":true,\"key_modules_total\":8,\"key_modules_emitted\":1,\"key_modules_reduced_reason\":\"response_budget\",\"key_modules_truncated\":true,\"key_modules_omitted\":7}"
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "_meta": {
+              "completeness": {
+                "capped": true,
+                "reason": "response_budget",
+                "shown": 12,
+                "total": 196
+              },
+              "contract_version": 3,
+              "embedder_degraded": false,
+              "index_age_days": 0,
+              "indexed_commit": "5ccb59b09523",
+              "omitted": {
+                "refs": [
+                  "repowise#620a202e07ec",
+                  "repowise#5b722099db3d"
+                ],
+                "restore": "`repowise expand <ref>`, or get_symbol(\"repowise#<ref>\", query=...)",
+                "tokens": 56118
+              },
+              "reductions": [
+                {
+                  "emitted": 0,
+                  "field": "next_actions.week.actions",
+                  "reason": "response_budget",
+                  "total": 3
+                },
+                {
+                  "emitted": 0,
+                  "field": "next_actions.quarter.actions",
+                  "reason": "response_budget",
+                  "total": 3
+                },
+                {
+                  "emitted": 0,
+                  "field": "tool_surface.enabled",
+                  "reason": "response_budget",
+                  "total": 4
+                },
+                {
+                  "emitted": 0,
+                  "field": "tool_surface.tools",
+                  "reason": "response_budget",
+                  "total": 4
+                },
+                {
+                  "emitted": 0,
+                  "field": "tool_surface.recipes",
+                  "reason": "response_budget",
+                  "total": 12
+                }
+              ],
+              "response_budget": {
+                "limit_chars": 32000,
+                "serialized_chars": 30060,
+                "tier": "expanded"
+              },
+              "state": {
+                "truncated": true
+              },
+              "timing_ms": 3229.02
+            },
+            "architecture": {
+              "dependencies": {
+                "edges": [
+                  {
+                    "from": ".",
+                    "to": "hermes_cli",
+                    "verb": "imports",
+                    "weight": 1583
+                  },
+                  {
+                    "from": "hermes_cli",
+                    "to": ".",
+                    "verb": "imports",
+                    "weight": 1570
+                  },
+                  {
+                    "from": "apps/desktop",
+                    "to": "apps/shared",
+                    "verb": "imports",
+                    "weight": 157
+                  },
+                  {
+                    "from": "hermes_cli",
+                    "to": "pm",
+                    "verb": "imports",
+                    "weight": 141
+                  },
+                  {
+                    "from": ".",
+                    "to": "pm",
+                    "verb": "imports",
+                    "weight": 139
+                  },
+                  {
+                    "from": "ui-tui",
+                    "to": "ui-tui/packages/hermes-ink",
+                    "verb": "imports",
+                    "weight": 74
+                  },
+                  {
+                    "from": "hermes_cli",
+                    "to": "hermes_cli/subcommands",
+                    "verb": "imports",
+                    "weight": 63
+                  },
+                  {
+                    "from": "ui-tui",
+                    "to": "apps/shared",
+                    "verb": "imports",
+                    "weight": 51
+                  },
+                  {
+                    "from": "hermes_cli/subcommands",
+                    "to": "hermes_cli",
+                    "verb": "imports",
+                    "weight": 23
+                  },
+                  {
+                    "from": "pm",
+                    "to": "hermes_cli",
+                    "verb": "imports",
+                    "weight": 20
+                  }
+                ],
+                "edges_total": 27
+              },
+              "layers": [
+                {
+                  "file_count": 3808,
+                  "name": "Application"
+                },
+                {
+                  "file_count": 137,
+                  "name": "Config"
+                },
+                {
+                  "file_count": 329,
+                  "name": "UI"
+                },
+                {
+                  "file_count": 8,
+                  "name": "CLI"
+                },
+                {
+                  "file_count": 17,
+                  "name": "API"
+                },
+                {
+                  "file_count": 23,
+                  "name": "Types"
+                },
+                {
+                  "file_count": 376,
+                  "name": "Utility"
+                },
+                {
+                  "file_count": 186,
+                  "name": "Data"
+                },
+                {
+                  "file_count": 300,
+                  "name": "Service"
+                },
+                {
+                  "file_count": 1582,
+                  "name": "Docs & Tooling"
+                }
+              ],
+              "tour_available": true,
+              "tour_step_count": 12
+            },
+            "code_health": {
+              "average_health": 8.4,
+              "band": "good",
+              "distribution": {
+                "bands": {
+                  "at_risk": {
+                    "files": 0,
+                    "nloc": 0,
+                    "pct": 0
+                  },
+                  "excellent": {
+                    "files": 11010,
+                    "nloc": 1502928,
+                    "pct": 59.2
+                  },
+                  "fair": {
+                    "files": 960,
+                    "nloc": 658042,
+                    "pct": 25.9
+                  },
+                  "good": {
+                    "files": 1165,
+                    "nloc": 378971,
+                    "pct": 14.9
+                  },
+                  "needs_work": {
+                    "files": 0,
+                    "nloc": 0,
+                    "pct": 0
+                  }
+                },
+                "total_files": 13135,
+                "total_nloc": 2539941
+              },
+              "file_count": 13135,
+              "hotspot_health": null,
+              "open_findings": 34133,
+              "worst_performer_path": "gateway/run.py",
+              "worst_performer_score": 5.5
+            },
+            "content_md": "## Project Summary\n\nHermes Agent is a self-improving personal AI agent. It takes user messages from a terminal, desktop, web dashboard or messaging surface and routes each turn through a Python agent core. That core calls a chosen model provider and executes tools, MCP servers and terminal backends. It persists sessions, memories and skills, then returns streamed replies to the surface that started the conversation. Nous Research builds it for individuals who want one agent that runs on a laptop, a $5 VPS or serverless infrastructure. Users can reach it from the `hermes` terminal UI, Hermes Desktop, or through the messaging gateway on Telegram, Discord, Slack, WhatsApp, Signal and Email.\n\nWhat distinguishes Hermes is what the README calls a closed learning loop, built from several kinds of retained knowledge that each do a different job:\n\n- **Skills** are procedural memory. The agent creates them after complex tasks and improves them during use.\n- **Agent-curated memory** holds persistent facts, and periodic nudges prompt the agent to save them.\n- **Session search** uses FTS5 with LLM summarisation to recall past conversations.\n- **Honcho dialectic user modelling** builds a gradually deepening picture of the user across sessions.\n\nThe README also describes scheduled automations, subagent delegation and trajectory generation for research. These use the same agent core and do not form separate products.\n\n## System map\n\nUsers reach the Python agent runtime through the terminal UI, web dashboard or desktop app, which share a client library and call the CLI backend and runtime, while PM supplies the managed environment underneath. 6 more parts are not shown. Only the strongest links are drawn.\n\n```mermaid\nflowchart TB\n  subgraph tier_actor[\"Who uses it\"]\n    direction LR\n    n_actor_user([\"<b>User</b><br/><small>chats with the agent</small>\"]):::actor\n    n_actor_api([\"<b>API client</b><br/><small>calls runtime entry points</small>\"]):::actor\n  end\n  subgraph tier_surface[\"Ways in\"]\n    direction LR\n    n_apps_desktop[\"<b>Hermes Desktop</b><br/><small>Electron app for agent sessions</small>\"]:::surface\n    n_ui_tui[\"<b>Terminal UI</b><br/><small>interactive terminal chat surface</small>\"]:::surface\n    n_web[\"<b>Web dashboard</b><br/><small>browser settings and chat</small>\"]:::surface\n  end\n  subgraph tier_service[\"Server\"]\n    direction LR\n    n_root[\"<b>Agent runtime</b><br/><small>agent loop, tools, gateways</small>\"]:::service\n    n_hermes_cli[\"<b>Hermes CLI backend</b><br/><small>commands, config, dashboard API</small>\"]:::service\n  end\n  subgraph tier_engine[\"Engine\"]\n    direction LR\n    n_ui_tui_packages_hermes_ink[\"<b>Ink renderer</b><br/><small>renders terminal UI components</small>\"]:::engine\n    n_hermes_cli_subcommands[\"<b>CLI subcommands</b><br/><small>parsers for hermes verbs</small>\"]:::engine\n    n_pm[\"<b>PM environment manager</b><br/><small>installs and manages runtimes</small>\"]:::engine\n    n_apps_shared[\"<b>Shared client library</b><br/><small>JSON-RPC client, shared types</small>\"]:::engine\n  end\n  n_actor_user -->|\"types into\"| n_ui_tui\n  n_actor_user -->|\"opens\"| n_web\n  n_actor_api -->|\"calls\"| n_root\n  n_apps_desktop -->|\"requests\"| n_root\n  n_apps_desktop -->|\"requests\"| n_hermes_cli\n  n_web -->|\"requests\"| n_hermes_cli\n  n_hermes_cli ==>|\"imports\"| n_root\n  n_apps_desktop -->|\"uses\"| n_apps_shared\n  n_hermes_cli -->|\"uses\"| n_pm\n  n_root -->|\"uses\"| n_pm\n  n_ui_tui -->|\"renders with\"| n_ui_tui_packages_hermes_ink\n  n_hermes_cli -->|\"registers\"| n_hermes_cli_subcommands\n  n_ui_tui -->|\"uses\"| n_apps_shared\n  n_web -->|\"uses\"| n_apps_shared\n  n_hermes_cli_subcommands -->|\"imports\"| n_root\n  n_root -->|\"imports\"| n_apps_desktop\n  click n_apps_desktop \"?page=module_page%3Aapps%2Fdesktop\" \"Open the Hermes Desktop page\"\n  click n_ui_tui \"?page=module_page%3Aui-tui\" \"Open the Terminal UI page\"\n  click n_web \"?page=module_page%3Aweb\" \"Open the Web dashboard page\"\n  click n_root \"?page=module_page%3Aagent\" \"Open the Agent runtime page\"\n  click n_hermes_cli \"?page=module_page%3Ahermes_cli\" \"Open the Hermes CLI backend page\"\n  click n_ui_tui_packages_hermes_ink \"?page=module_page%3Aui-tui%2Fpackages%2Fhermes-ink\" \"Open the Ink renderer page\"\n  click n_hermes_cli_subcommands \"?page=module_page%3Ahermes_cli%2Fsubcommands\" \"Open the CLI subcommands page\"\n  click n_pm \"?page=module_page%3Apm\" \"Open the PM environment manager page\"\n  click n_apps_shared \"?page=module_page%3Aapps\" \"Open the Shared client library page\"\n  classDef actor stroke-dasharray:4 4\n  classDef surface stroke-width:2px\n  classDef service stroke-width:2px\n  classDef engine stroke-width:1px\n```\n\n## Architecture\n\nThe Python agent and gateway runtime sits at the repository root. It holds the agent loop, the tools and terminal environments, the messaging gateway and its platform adapters, the ACP adapter and the TUI gateway. The import graph points here, and both of the following depend on it heavily:\n\n- **`hermes_cli`** owns the `hermes` command, configuration, the dashboard backend, the local runtime bootstrap and the OpenAI-compatible OAuth proxy.\n- **`subcommands`** holds the argparse builders for `hermes` verbs such as `gateway` and `proxy`, and it calls back into the runtime.\n\nThe most-depended-upon modules show where the weight sits: a shared constants module and the CLI configuration module on the Python side, and the shared TypeScript package index on the client side.\n\nThe client side consists of several TypeScript packages:\n\n- **`hermes-tui`** is the Ink-based terminal UI.\n- **`@hermes/ink`** is the rendering engine that the terminal UI is built on.\n- **`web`** is the browser dashboard.\n- **`hermes`** (`apps/desktop`) is the Electron Hermes Desktop app.\n- **`@hermes/shared`** is the common client library. It provides the `JsonRpcGatewayClient` together with billing, catalog and ANSI helpers.\n- **`@hermes/bootstrap-installer`** is the native installer.\n- **`@hermes/root-tests`** holds the cross-package JavaScript tests.\n\nThree further packages support the system:\n\n- **`hermes-pm-runtime`** is PM, the environment manager. The installer delegates Python, Node.js, ripgrep and FFmpeg setup to it, and both the CLI and the runtime import it.\n- **`plugin-catalog`** is declarative YAML catalog data.\n- **`scripts`** contains helper scripts for the Google Workspace skill.\n\nThese surfaces reach the agent through separate transports, which should not be treated as one channel:\n\n- **TUI gateway over stdio.** `tui_gateway/entry.py` treats stdin and stdout as a JSON-RPC channel from the Node terminal UI. Before it reads requests, it emits a `gateway.ready` event, starts MCP discovery in the background and arms orphan sweeps. If a write to stdout fails, the process logs the exit reason and exits.\n- **REST from Desktop and the dashboard.** Desktop sends REST requests through the `hermesApi` bridge, scoped by profile and registry connection. It also holds a JSON-RPC gateway session through `HermesGateway`. Prompt submission is acknowledged separately from turn completion, which arrives later as stream events.\n- **Messaging gateway.** The messaging gateway is a long-running process, managed with `hermes gateway`, that multiplexes every profile on a host.\n- **Other entry points.** The ACP server and the proxy have entry points of their own.\n\nThe system has two kinds of path:\n\n- **Maintenance path.** This builds and updates durable state: installation and PM environments, gateway service installation, MCP discovery, and the learning loop's writes to skills, memory and each gateway's `state.db`.\n- **Use path.** A surface submits a turn, the core runs model and tool rounds, and the results stream back. Because a registered remote gateway owns its own `state.db`, Desktop pins session reads to the connection that owns the session.\n\nThe analysis found 37 circular dependencies. They are concentrated in the tightly coupled Python core. There is also a small number of root-to-desktop imports running against the main direction of dependency.\n\n## Key concepts\n\n- **Learning loop:** This is the agent's cycle of creating skills, persisting memories and recalling past sessions. Through it, behaviour improves across conversations without any code changes.\n- **Skills:** These are reusable procedures stored in the profile's Hermes home. The user can invoke them as `/<skill-name>`, and they are shareable through the Skills Hub and the agentskills.io standard.\n- **Profiles:** A profile is an isolated Hermes home with its own configuration, skills and MCP servers. A shared backend serves several profiles, so REST calls carry profile and connection scope.\n- **Gateway:** This is the single process per host that bridges messaging platforms to the agent. It is distinct from the TUI gateway, which serves terminal and desktop clients over JSON-RPC.\n- **Toolsets and terminal backends:** Toolsets are configurable groups of tools, extended by MCP servers. Commands run on local, Docker, SSH, Singularity, Modal, Daytona or Vercel Sandbox backends.\n- **Nous Portal and the Tool Gateway:** A single subscription provides models and hosted tools such as web search, image generation, TTS and a cloud browser. Users can still bring their own key for each tool.\n- **PM:** This is the repository's own package and environment manager. It owns runtime installation and dependency changes.\n\n## Packages\n\n| Package | Path | Files | Languages |\n|---|---|---|---|\n| hermes | `apps/desktop` | 3753 | typescript |\n| hermes_cli | `hermes_cli` | 614 | python |\n| plugin-catalog | `plugin-catalog` | 493 | yaml |\n| hermes-tui | `ui-tui` | 375 | typescript |\n| web | `web` | 230 | typescript |\n| @hermes/ink | `ui-tui/packages/hermes-ink` | 164 | typescript |\n| subcommands | `hermes_cli/subcommands` | 64 | python |\n| hermes-pm-runtime | `pm` | 56 | python |\n| @hermes/shared | `apps/shared` | 43 | typescript |\n| @hermes/root-tests | `tests-js` | 42 | typescript, javascript |\n| @hermes/bootstrap-installer | `apps/bootstrap-installer` | 36 | typescript, rust, json |\n| scripts | `skills/productivity/google-workspace/scripts` | 4 | python |\n\n",
+            "entry_points": [
+              "hermes_cli/main.py",
+              "acp_adapter/entry.py",
+              "agent/legacy_cli.py",
+              "apps/shared/src/index.ts",
+              "ui-tui/packages/hermes-ink/index.js",
+              "plugins/platforms/photon/sidecar/index.mjs",
+              "cli.py",
+              "tui_gateway/server.py"
+            ],
+            "git_health": {},
+            "guided_tour": [
+              {
+                "kind": "overview",
+                "order": 1,
+                "page_id": "repo_overview:README.es.md",
+                "reason": "Start here for the end-to-end picture before diving into the code.",
+                "section": null,
+                "target_path": "README.es.md",
+                "title": "README.es.md"
+              },
+              {
+                "kind": "code",
+                "order": 2,
+                "page_id": "file_page:tui_gateway/server.py",
+                "reason": "An entry point — execution and imports fan out from here.",
+                "section": "32.68",
+                "target_path": "tui_gateway/server.py",
+                "title": "server.py"
+              },
+              {
+                "kind": "code",
+                "order": 3,
+                "page_id": "file_page:apps/desktop/src/lib/utils.ts",
+                "reason": "The Service layer's anchor — its most depended-on file.",
+                "section": "7.2.5.5.164",
+                "target_path": "apps/desktop/src/lib/utils.ts",
+                "title": "utils.ts"
+              },
+              {
+                "kind": "code",
+                "order": 4,
+                "page_id": "file_page:apps/desktop/src/store/session.ts",
+                "reason": "The Data layer's anchor — its most depended-on file.",
+                "section": "7.2.5.8.145",
+                "target_path": "apps/desktop/src/store/session.ts",
+                "title": "session.ts"
+              },
+              {
+                "kind": "code",
+                "order": 5,
+                "page_id": "file_page:tools/connectors/run.py",
+                "reason": "The Utility layer's anchor — its most depended-on file.",
+                "section": "31.1.46",
+                "target_path": "tools/connectors/run.py",
+                "title": "run.py"
+              },
+              {
+                "kind": "code",
+                "order": 6,
+                "page_id": "file_page:apps/desktop/src/types/hermes.ts",
+                "reason": "The Types layer's anchor — its most depended-on file.",
+                "section": "7.2.10",
+                "target_path": "apps/desktop/src/types/hermes.ts",
+                "title": "hermes.ts"
+              },
+              {
+                "kind": "code",
+                "order": 7,
+                "page_id": "file_page:apps/desktop/src/api/client.ts",
+                "reason": "The API layer's anchor — its most depended-on file.",
+                "section": "7.2.5.1.1",
+                "target_path": "apps/desktop/src/api/client.ts",
+                "title": "client.ts"
+              },
+              {
+                "kind": "code",
+                "order": 8,
+                "page_id": "file_page:ui-tui/src/app/slash/commands/session.ts",
+                "reason": "The CLI layer's anchor — its most depended-on file.",
+                "section": "34.2.27",
+                "target_path": "ui-tui/src/app/slash/commands/session.ts",
+                "title": "session.ts"
+              },
+              {
+                "kind": "code",
+                "order": 9,
+                "page_id": "file_page:scripts/code_health/cli.py",
+                "reason": "An entry point — execution and imports fan out from here.",
+                "section": "26.62",
+                "target_path": "scripts/code_health/cli.py",
+                "title": "cli.py"
+              },
+              {
+                "kind": "code",
+                "order": 10,
+                "page_id": "file_page:ui-tui/packages/hermes-ink/src/ink/components/App.tsx",
+                "reason": "The UI layer's anchor — its most depended-on file.",
+                "section": "34.1.1.1.2",
+                "target_path": "ui-tui/packages/hermes-ink/src/ink/components/App.tsx",
+                "title": "App.tsx"
+              },
+              {
+                "kind": "code",
+                "order": 11,
+                "page_id": "file_page:apps/desktop/src/app/settings/primitives.tsx",
+                "reason": "The Config layer's anchor — its most depended-on file.",
+                "section": "7.2.5.2.7.51",
+                "target_path": "apps/desktop/src/app/settings/primitives.tsx",
+                "title": "primitives.tsx"
+              },
+              {
+                "kind": "code",
+                "order": 12,
+                "page_id": "file_page:tests/conftest.py",
+                "reason": "The test suite — how the system's behavior is verified (the TypeScript test suite lives alongside it).",
+                "section": null,
+                "target_path": "tests/conftest.py",
+                "title": "conftest.py"
+              }
+            ],
+            "guided_tour_hint": "Topology-ordered walk of the codebase: read these page_ids in order — entry points first, then the files they import, with infrastructure last. Each step builds on the previous.",
+            "key_modules": [
+              {
+                "name": "Github Scripts",
+                "path": ".github/scripts",
+                "section": "4"
+              }
+            ],
+            "key_modules_emitted": 1,
+            "key_modules_omitted": 7,
+            "key_modules_reduced_reason": "response_budget",
+            "key_modules_total": 8,
+            "key_modules_truncated": true,
+            "more": "get_overview(include=[...]) also serves: \"outline\" (the wiki page tree), \"tour\" (guided_tour + reading_order), \"decisions\", \"graph\" (code communities), \"ownership\" (top owners, silos), \"content\" (the full essay).",
+            "omission_marker": "[repowise#5b722099db3d: 2167 lines omitted (~17580 tokens); restore: repowise expand 5b722099db3d]",
+            "outline": {
+              "root": {
+                "page_id": "repo_overview:hermes-agent",
+                "title": "Repository Overview: hermes-agent"
+              },
+              "sections": [
+                {
+                  "page_id": "onboarding:onboarding/getting_started",
+                  "page_type": "onboarding",
+                  "section": "1",
+                  "target_path": "onboarding/getting_started",
+                  "title": "Getting Started"
+                },
+                {
+                  "page_id": "onboarding:onboarding/key_concepts",
+                  "page_type": "onboarding",
+                  "section": "2",
+                  "target_path": "onboarding/key_concepts",
+                  "title": "Key Concepts"
+                },
+                {
+                  "page_id": "onboarding:onboarding/how_it_works",
+                  "page_type": "onboarding",
+                  "section": "3",
+                  "target_path": "onboarding/how_it_works",
+                  "title": "How It Works"
+                },
+                {
+                  "children": [
+                    {
+                      "page_id": "file_page:.github/scripts/run-workspace-checks.mjs",
+                      "page_type": "file_page",
+                      "section": "4.1",
+                      "target_path": ".github/scripts/run-workspace-checks.mjs",
+                      "title": "File: .github/scripts/run-workspace-checks.mjs"
+                    }
+                  ],
+                  "descendants": 1,
+                  "page_id": "module_page:.github/scripts",
+                  "page_type": "module_page",
+                  "section": "4",
+                  "target_path": ".github/scripts",
+                  "title": "Github Scripts"
+                },
+                {
+                  "children": [
+                    {
+                      "page_id": "file_page:acp_adapter/__main__.py",
+                      "page_type": "file_page",
+                      "section": "5.1",
+                      "target_path": "acp_adapter/__main__.py",
+                      "title": "File: acp_adapter/__main__.py"
+                    },
+                    {
+                      "page_id": "file_page:acp_adapter/auth.py",
+                      "page_type": "file_page",
+                      "section": "5.2",
+                      "target_path": "acp_adapter/auth.py",
+                      "title": "File: acp_adapter/auth.py"
+                    },
+                    {
+                      "page_id": "file_page:acp_adapter/commands.py",
+                      "page_type": "file_page",
+                      "section": "5.3",
+                      "target_path": "acp_adapter/commands.py",
+                      "title": "File: acp_adapter/commands.py"
+                    },
+                    {
+                      "page_id": "file_page:acp_adapter/content.py",
+                      "page_type": "file_page",
+                      "section": "5.4",
+                      "target_path": "acp_adapter/content.py",
+                      "title": "File: acp_adapter/content.py"
+                    },
+                    {
+                      "page_id": "file_page:acp_adapter/edit_approval.py",
+                      "page_type": "file_page",
+                      "section": "5.5",
+                      "target_path": "acp_adapter/edit_approval.py",
+                      "title": "File: acp_adapter/edit_approval.py"
+                    },
+                    {
+                      "page_id": "file_page:acp_adapter/entry.py",
+                      "page_type": "file_page",
+                      "section": "5.6",
+                      "target_path": "acp_adapter/entry.py",
+                      "title": "File: acp_adapter/entry.py"
+                    },
+                    {
+                      "page_id": "file_page:acp_adapter/events.py",
+                      "page_type": "file_page",
+                      "section": "5.7",
+                      "target_path": "acp_adapter/events.py",
+                      "title": "File: acp_adapter/events.py"
+                    },
+                    {
+                      "page_id": "file_page:acp_adapter/model_catalog.py",
+                      "page_type": "file_page",
+                      "section": "5.8",
+                      "target_path": "acp_adapter/model_catalog.py",
+                      "title": "File: acp_adapter/model_catalog.py"
+                    },
+                    {
+                      "page_id": "file_page:acp_adapter/permissions.py",
+                      "page_type": "file_page",
+                      "section": "5.9",
+                      "target_path": "acp_adapter/permissions.py",
+                      "title": "File: acp_adapter/permissions.py"
+                    },
+                    {
+                      "page_id": "file_page:acp_adapter/provenance.py",
+                      "page_type": "file_page",
+                      "section": "5.10",
+                      "target_path": "acp_adapter/provenance.py",
+                      "title": "File: acp_adapter/provenance.py"
+                    }
+                  ],
+                  "descendants": 13,
+                  "page_id": "module_page:acp_adapter",
+                  "page_type": "module_page",
+                  "section": "5",
+                  "target_path": "acp_adapter",
+                  "title": "Acp Adapter"
+                },
+                {
+                  "children": [
+                    {
+                      "descendants": 116,
+                      "page_id": "module_page:agent/lsp",
+                      "page_type": "module_page",
+                      "section": "6.1",
+                      "target_path": "agent/lsp",
+                      "title": "Agent Lsp"
+                    },
+                    {
+                      "descendants": 17,
+                      "page_id": "module_page:agent/vault_backends",
+                      "page_type": "module_page",
+                      "section": "6.2",
+                      "target_path": "agent/vault_backends",
+                      "title": "Agent Vault Backends"
+                    },
+                    {
+                      "descendants": 12,
+                      "page_id": "file_page:agent/account_usage.py",
+                      "page_type": "file_page",
+                      "section": "6.3",
+                      "target_path": "agent/account_usage.py",
+                      "title": "File: agent/account_usage.py"
+                    },
+                    {
+                      "page_id": "file_page:agent/account_usage_cache.py",
+                      "page_type": "file_page",
+                      "section": "6.4",
+                      "target_path": "agent/account_usage_cache.py",
+                      "title": "File: agent/account_usage_cache.py"
+                    },
+                    {
+                      "page_id": "file_page:agent/acp_openai_bridge.py",
+                      "page_type": "file_page",
+                      "section": "6.5",
+                      "target_path": "agent/acp_openai_bridge.py",
+                      "title": "File: agent/acp_openai_bridge.py"
+                    },
+                    {
+                      "page_id": "file_page:agent/activity_tracking.py",
+                      "page_type": "file_page",
+                      "section": "6.6",
+                      "target_path": "agent/activity_tracking.py",
+                      "title": "File: agent/activity_tracking.py"
+                    },
+                    {
+                      "descendants": 5,
+                      "page_id": "file_page:agent/agent_init.py",
+                      "page_type": "file_page",
+                      "section": "6.7",
+                      "target_path": "agent/agent_init.py",
+                      "title": "File: agent/agent_init.py"
+                    },
+                    {
+                      "page_id": "file_page:agent/agent_init_fallback.py",
+                      "page_type": "file_page",
+                      "section": "6.8",
+                      "target_path": "agent/agent_init_fallback.py",
+                      "title": "File: agent/agent_init_fallback.py"
+                    },
+                    {
+                      "descendants": 48,
+                      "page_id": "file_page:agent/agent_runtime_helpers.py",
+                      "page_type": "file_page",
+                      "section": "6.9",
+                      "target_path": "agent/agent_runtime_helpers.py",
+                      "title": "File: agent/agent_runtime_helpers.py"
+                    },
+                    {
+                      "page_id": "file_page:agent/agent_runtime_helpers_dead_connections.py",
+                      "page_type": "file_page",
+                      "section": "6.10",
+                      "target_path": "agent/agent_runtime_helpers_dead_connections.py",
+                      "title": "File: agent/agent_runtime_helpers_dead_connections.py"
+                    }
+                  ],
+                  "descendants": 1838,
+                  "page_id": "module_page:agent",
+                  "page_type": "module_page",
+                  "section": "6",
+                  "target_path": "agent",
+                  "title": "Agent Overview"
+                },
+                {
+                  "children": [
+                    {
+                      "descendants": 28,
+                      "page_id": "module_page:apps/bootstrap-installer",
+                      "page_type": "module_page",
+                      "section": "7.1",
+                      "target_path": "apps/bootstrap-installer",
+                      "title": "Bootstrap Installer Overview"
+                    },
+                    {
+                      "descendants": 5144,
+                      "page_id": "module_page:apps/desktop",
+                      "page_type": "module_page",
+                      "section": "7.2",
+                      "target_path": "apps/desktop",
+                      "title": "Desktop Overview"
+                    },
+                    {
+                      "descendants": 226,
+                      "page_id": "module_page:apps/shared",
+                      "page_type": "module_page",
+                      "section": "7.3",
+                      "target_path": "apps/shared",
+                      "title": "Apps Shared"
+                    }
+                  ],
+                  "descendants": 5401,
+                  "page_id": "module_page:apps",
+                  "page_type": "module_page",
+                  "section": "7",
+                  "target_path": "apps",
+                  "title": "Apps Overview"
+                },
+                {
+                  "children": [
+                    {
+                      "page_id": "infra_page:contributors/emails/brooklyn@brooklyn.sh",
+                      "page_type": "infra_page",
+                      "section": "8.1",
+                      "target_path": "contributors/emails/brooklyn@brooklyn.sh",
+                      "title": "Infrastructure: contributors/emails/brooklyn@brooklyn.sh"
+                    }
+                  ],
+                  "descendants": 1,
+                  "page_id": "module_page:contributors/emails",
+                  "page_type": "module_page",
+                  "section": "8",
+                  "target_path": "contributors/emails",
+                  "title": "Contributors Emails"
+                },
+                {
+                  "children": [
+                    {
+                      "page_id": "file_page:cron/blueprint_catalog.py",
+                      "page_type": "file_page",
+                      "section": "9.1",
+                      "target_path": "cron/blueprint_catalog.py",
+                      "title": "File: cron/blueprint_catalog.py"
+                    },
+                    {
+                      "page_id": "file_page:cron/blueprint_plugins.py",
+                      "page_type": "file_page",
+                      "section": "9.2",
+                      "target_path": "cron/blueprint_plugins.py",
+                      "title": "File: cron/blueprint_plugins.py"
+                    },
+                    {
+                      "page_id": "file_page:cron/bot_chat_delivery.py",
+                      "page_type": "file_page",
+                      "section": "9.3",
+                      "target_path": "cron/bot_chat_delivery.py",
+                      "title": "File: cron/bot_chat_delivery.py"
+                    },
+                    {
+                      "page_id": "file_page:cron/constants.py",
+                      "page_type": "file_page",
+                      "section": "9.4",
+                      "target_path": "cron/constants.py",
+                      "title": "File: cron/constants.py"
+                    },
+                    {
+                      "page_id": "file_page:cron/delivery_queue.py",
+                      "page_type": "file_page",
+                      "section": "9.5",
+                      "target_path": "cron/delivery_queue.py",
+                      "title": "File: cron/delivery_queue.py"
+                    },
+                    {
+                      "page_id": "file_page:cron/env_settings.py",
+                      "page_type": "file_page",
+                      "section": "9.6",
+                      "target_path": "cron/env_settings.py",
+                      "title": "File: cron/env_settings.py"
+                    },
+                    {
+                      "page_id": "file_page:cron/execution_identity.py",
+                      "page_type": "file_page",
+                      "section": "9.7",
+                      "target_path": "cron/execution_identity.py",
+                      "title": "File: cron/execution_identity.py"
+                    },
+                    {
+                      "descendants": 15,
+                      "page_id": "file_page:cron/executions.py",
+                      "page_type": "file_page",
+                      "section": "9.8",
+                      "target_path": "cron/executions.py",
+                      "title": "File: cron/executions.py"
+                    },
+                    {
+                      "page_id": "file_page:cron/incidents.py",
+                      "page_type": "file_page",
+                      "section": "9.9",
+                      "target_path": "cron/incidents.py",
+                      "title": "File: cron/incidents.py"
+                    },
+                    {
+                      "page_id": "file_page:cron/job_definition.py",
+                      "page_type": "file_page",
+                      "section": "9.10",
+                      "target_path": "cron/job_definition.py",
+                      "title": "File: cron/job_definition.py"
+                    }
+                  ],
+                  "descendants": 195,
+                  "page_id": "module_page:cron",
+                  "page_type": "module_page",
+                  "section": "9",
+                  "target_path": "cron",
+                  "title": "Application Cron"
+                },
+                {
+                  "children": [
+                    {
+                      "descendants": 20,
+                      "page_id": "module_page:evals/compaction",
+                      "page_type": "module_page",
+                      "section": "10.1",
+                      "target_path": "evals/compaction",
+                      "title": "Evals Compaction"
+                    },
+                    {
+                      "descendants": 38,
+                      "page_id": "module_page:evals/core_tool_deferral",
+                      "page_type": "module_page",
+                      "section": "10.2",
+                      "target_path": "evals/core_tool_deferral",
+                      "title": "Evals Core Tool Deferral"
+                    },
+                    {
+                      "descendants": 48,
+                      "page_id": "module_page:evals/postmortem",
+                      "page_type": "module_page",
+                      "section": "10.3",
+                      "target_path": "evals/postmortem",
+                      "title": "Evals Postmortem"
+                    },
+                    {
+                      "page_id": "infra_page:evals/toolperf_abeval/run_all.sh",
+                      "page_type": "infra_page",
+                      "section": "10.4",
+                      "target_path": "evals/toolperf_abeval/run_all.sh",
+                      "title": "Infrastructure: evals/toolperf_abeval/run_all.sh"
+                    },
+                    {
+                      "page_id": "infra_page:evals/update_pipeline/interrupted_pull_ab.sh",
+                      "page_type": "infra_page",
+                      "section": "10.5",
+                      "target_path": "evals/update_pipeline/interrupted_pull_ab.sh",
+                      "title": "Infrastructure: evals/update_pipeline/interrupted_pull_ab.sh"
+                    },
+                    {
+                      "page_id": "infra_page:evals/update_pipeline/post_swap_handoff_ab.sh",
+                      "page_type": "infra_page",
+                      "section": "10.6",
+                      "target_path": "evals/update_pipeline/post_swap_handoff_ab.sh",
+                      "title": "Infrastructure: evals/update_pipeline/post_swap_handoff_ab.sh"
+                    },
+                    {
+                      "page_id": "file_page:evals/acp_empty_session_wire.py",
+                      "page_type": "file_page",
+                      "section": "10.7",
+                      "target_path": "evals/acp_empty_session_wire.py",
+                      "title": "File: evals/acp_empty_session_wire.py"
+                    },
+                    {
+                      "page_id": "file_page:evals/anthropic_proxy_thinking_replay.py",
+                      "page_type": "file_page",
+                      "section": "10.8",
+                      "target_path": "evals/anthropic_proxy_thinking_replay.py",
+                      "title": "File: evals/anthropic_proxy_thinking_replay.py"
+                    },
+                    {
+                      "page_id": "file_page:evals/api_delegation_http_probe.py",
+                      "page_type": "file_page",
+                      "section": "10.9",
+                      "target_path": "evals/api_delegation_http_probe.py",
+                      "title": "File: evals/api_delegation_http_probe.py"
+                    },
+                    {
+                      "page_id": "file_page:evals/api_delegation_sync_probe.py",
+                      "page_type": "file_page",
+                      "section": "10.10",
+                      "target_path": "evals/api_delegation_sync_probe.py",
+                      "title": "File: evals/api_delegation_sync_probe.py"
+                    }
+                  ],
+                  "descendants": 153,
+                  "page_id": "module_page:evals",
+                  "page_type": "module_page",
+                  "section": "10",
+                  "target_path": "evals",
+                  "title": "Evals Overview"
+                },
+                {
+                  "children": [
+                    {
+                      "page_id": "file_page:gateway/agent_cache_pressure.py",
+                      "page_type": "file_page",
+                      "section": "11.1",
+                      "target_path": "gateway/agent_cache_pressure.py",
+                      "title": "File: gateway/agent_cache_pressure.py"
+                    },
+                    {
+                      "page_id": "file_page:gateway/authz_mixin.py",
+                      "page_type": "file_page",
+                      "section": "11.2",
+                      "target_path": "gateway/authz_mixin.py",
+                      "title": "File: gateway/authz_mixin.py"
+                    },
+                    {
+                      "page_id": "file_page:gateway/bot_loop_guard.py",
+                      "page_type": "file_page",
+                      "section": "11.3",
+                      "target_path": "gateway/bot_loop_guard.py",
+                      "title": "File: gateway/bot_loop_guard.py"
+                    },
+                    {
+                      "page_id": "file_page:gateway/browser_control_artifacts.py",
+                      "page_type": "file_page",
+                      "section": "11.4",
+                      "target_path": "gateway/browser_control_artifacts.py",
+                      "title": "File: gateway/browser_control_artifacts.py"
+                    },
+                    {
+                      "descendants": 33,
+                      "page_id": "file_page:gateway/browser_control_broker.py",
+                      "page_type": "file_page",
+                      "section": "11.5",
+                      "target_path": "gateway/browser_control_broker.py",
+                      "title": "File: gateway/browser_control_broker.py"
+                    },
+                    {
+                      "page_id": "file_page:gateway/cgroup_cleanup.py",
+                      "page_type": "file_page",
+                      "section": "11.6",
+                      "target_path": "gateway/cgroup_cleanup.py",
+                      "title": "File: gateway/cgroup_cleanup.py"
+                    },
+                    {
+                      "page_id": "file_page:gateway/channel_directory.py",
+                      "page_type": "file_page",
+                      "section": "11.7",
+                      "target_path": "gateway/channel_directory.py",
+                      "title": "File: gateway/channel_directory.py"
+                    },
+                    {
+                      "page_id": "file_page:gateway/code_skew.py",
+                      "page_type": "file_page",
+                      "section": "11.8",
+                      "target_path": "gateway/code_skew.py",
+                      "title": "File: gateway/code_skew.py"
+                    },
+                    {
+                      "descendants": 33,
+                      "page_id": "file_page:gateway/config.py",
+                      "page_type": "file_page",
+                      "section": "11.9",
+                      "target_path": "gateway/config.py",
+                      "title": "File: gateway/config.py"
+                    },
+                    {
+                      "descendants": 1,
+                      "page_id": "file_page:gateway/config_env.py",
+                      "page_type": "file_page",
+                      "section": "11.10",
+                      "target_path": "gateway/config_env.py",
+                      "title": "File: gateway/config_env.py"
+                    }
+                  ],
+                  "descendants": 597,
+                  "page_id": "module_page:gateway",
+                  "page_type": "module_page",
+                  "section": "11",
+                  "target_path": "gateway",
+                  "title": "Application Gateway"
+                }
+              ],
+              "sections_emitted": 11,
+              "sections_omitted": 151,
+              "sections_reduced_reason": "response_budget",
+              "sections_total": 162,
+              "sections_truncated": true,
+              "total_pages": 15886
+            },
+            "outline_hint": "The stored page tree — the same outline the web app and the editor extension render. Every 'section' in this response indexes into it, and 'descendants' is how much sits below an entry. Two rungs deep; get_context on an entry's target_path to read it.",
+            "reading_order": [
+              {
+                "order": 1,
+                "page_id": "repo_overview:hermes-agent",
+                "section": null,
+                "slot": "project_overview",
+                "target_path": "hermes-agent",
+                "title": "Repository Overview: hermes-agent"
+              },
+              {
+                "order": 2,
+                "page_id": "onboarding:onboarding/getting_started",
+                "section": "1",
+                "slot": "getting_started",
+                "target_path": "onboarding/getting_started",
+                "title": "Getting Started"
+              },
+              {
+                "order": 3,
+                "page_id": "onboarding:onboarding/key_concepts",
+                "section": "2",
+                "slot": "key_concepts",
+                "target_path": "onboarding/key_concepts",
+                "title": "Key Concepts"
+              },
+              {
+                "order": 4,
+                "page_id": "onboarding:onboarding/how_it_works",
+                "section": "3",
+                "slot": "how_it_works",
+                "target_path": "onboarding/how_it_works",
+                "title": "How It Works"
+              }
+            ],
+            "reading_order_hint": "Canonical onboarding sequence — read these page_ids in order via get_context/get_symbol to understand the repo the way a new contributor would.",
+            "title": "Repository Overview: hermes-agent",
+            "truncated": true
+          }
+        },
+        "isError": false
+      }
+    },
+    "context": {
+      "native_tool": "mcp__repowise_hermes_readonly__get_context",
+      "arguments": {
+        "targets": [
+          "agent/session_persistence.py::SessionPersistenceMixin"
+        ],
+        "include": [
+          "full_doc"
+        ],
+        "compact": false
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"targets\":{\"agent/session_persistence.py::SessionPersistenceMixin\":{\"type\":\"symbol\",\"docs\":{\"name\":\"SessionPersistenceMixin\",\"kind\":\"class\",\"file_path\":\"agent/session_persistence.py\",\"qualified_name\":\"agent.session_persistence.SessionPersistenceMixin\",\"signature\":\"class SessionPersistenceMixin\",\"docstring\":\"Session DB flush and trajectory persistence (see module docstring).\",\"file_summary\":\"Durable transcript persistence for `AIAgent` (mixin; MRO-resolved from `run_agent`): SQLite flush with intrinsic `_DB_PERSISTED_MARKER` dedup, ephemeral-scaffolding filtering, explicit trajectory export.\",\"documentation\":\"# agent/session_persistence.py\\n\\n## Overview\\n\\nDurable transcript persistence for `AIAgent` (mixin; MRO-resolved from `run_agent`): SQLite flush\\nwith intrinsic `_DB_PERSISTED_MARKER` dedup, ephemeral-scaffolding filtering, explicit\\ntrajectory export.\\n\\nIt defines `SessionPersistenceMixin`, `durable_user_row_content` and `adopt_unanswered_turn`. It is imported by 24 files (12 of them tests). Of the others, 3 are in `agent`. It imports 10 files from this repository. 8 of them are in `agent`. It belongs to the Application layer.\\n\\n## Public API\\n\\n- `def durable_user_row_content(agent, msg: Dict, content: Any, api_content: Any) -> Tuple[Any, Any]`: `(content, api_content)` as the current turn's user row is written: the persist override is the clean transcript, the live content is what…\\n- `def adopt_unanswered_turn(history: List[Dict[str, Any]], query: Any, agent: Any) -> bool`: Re-stage the transcript's unanswered tail row as THIS turn's user message; True when adopted.\\n- `class SessionPersistenceMixin`: Session DB flush and trajectory persistence (see module docstring).\\n\\nAlso defined: `logger = logging.getLogger(\\\"run_agent\\\")`.\\n\\n## Used by\\n\\n- `tests/agent/test_api_content_row_addressed_backfill.py`, `tests/agent/test_codex_echo_ownership.py`, `tests/agent/test_cross_process_turn_lease.py`, `tests/agent/test_dropped_tool_call_recovery.py`, `tests/agent/test_load_time_durability_stamp.py`, `tests/agent/test_merged_user_override.py`, `tests/agent/test_notification_persistence.py`, `tests/agent/test_run_agent.py`, `tests/agent/test_session_snapshot_removal.py`\\n- `agent/agent_runtime_helpers.py`, `agent/turn_context.py`, `agent/turn_facade_lease.py`\\n- `hermes_state_rewind.py`, `run_agent.py`\\n- `hermes_cli/cli_session_mixin.py`, `hermes_cli/quiet_single_query.py`\\n- `evals/session_snapshot_removal.py`\\n- `evals/codex_echo/probe.py`\\n- `gateway/run.py`\\n- `gateway/platforms/api_server.py`\\n- `tests/agent/transports/test_codex_event_projector.py`\\n- `tests/gateway/test_gateway_history_persistence_stamp.py`\\n- `tests/hermes_state/test_append_messages_batch.py`\\n- `tui_gateway/session_workdir.py`\\n\\n## Depends on\\n\\n- `agent/context_compressor.py`, `agent/lazy_forward.py`, `agent/memory_manager.py`, `agent/tool_dispatch_helpers.py`, `agent/trajectory.py`, `agent/message_metadata.py`, `agent/transcript_repair.py`, `agent/agent_runtime_helpers.py`\\n- `hermes_state.py`, `hermes_state_errors.py`\\n\\n## Questions this page answers\\n\\n- What does `agent/session_persistence.py` export?\\n- Where is `durable_user_row_content` defined?\\n- What imports `agent/session_persistence.py`?\\n\\n---\\n\\n*Generated from parsed code, the import graph and git history.*\",\"used_by\":[\"run_agent.py\",\"evals/codex_echo/probe.py\",\"evals/session_snapshot_removal.py\",\"tests/agent/test_api_content_row_addressed_backfill.py\",\"tests/agent/test_codex_echo_ownership.py\",\"tests/agent/test_session_snapshot_removal.py\",\"tests/agent/transports/test_codex_event_projector.py\"]},\"hotspot\":false,\"freshness\":{\"confidence_score\":1.0,\"freshness_status\":\"fresh\",\"is_stale\":false}}},\"_meta\":{\"index_age_days\":0,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false}}"
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "_meta": {
+              "embedder_degraded": false,
+              "index_age_days": 0,
+              "indexed_commit": "5ccb59b09523"
+            },
+            "targets": {
+              "agent/session_persistence.py::SessionPersistenceMixin": {
+                "docs": {
+                  "docstring": "Session DB flush and trajectory persistence (see module docstring).",
+                  "documentation": "# agent/session_persistence.py\n\n## Overview\n\nDurable transcript persistence for `AIAgent` (mixin; MRO-resolved from `run_agent`): SQLite flush\nwith intrinsic `_DB_PERSISTED_MARKER` dedup, ephemeral-scaffolding filtering, explicit\ntrajectory export.\n\nIt defines `SessionPersistenceMixin`, `durable_user_row_content` and `adopt_unanswered_turn`. It is imported by 24 files (12 of them tests). Of the others, 3 are in `agent`. It imports 10 files from this repository. 8 of them are in `agent`. It belongs to the Application layer.\n\n## Public API\n\n- `def durable_user_row_content(agent, msg: Dict, content: Any, api_content: Any) -> Tuple[Any, Any]`: `(content, api_content)` as the current turn's user row is written: the persist override is the clean transcript, the live content is what…\n- `def adopt_unanswered_turn(history: List[Dict[str, Any]], query: Any, agent: Any) -> bool`: Re-stage the transcript's unanswered tail row as THIS turn's user message; True when adopted.\n- `class SessionPersistenceMixin`: Session DB flush and trajectory persistence (see module docstring).\n\nAlso defined: `logger = logging.getLogger(\"run_agent\")`.\n\n## Used by\n\n- `tests/agent/test_api_content_row_addressed_backfill.py`, `tests/agent/test_codex_echo_ownership.py`, `tests/agent/test_cross_process_turn_lease.py`, `tests/agent/test_dropped_tool_call_recovery.py`, `tests/agent/test_load_time_durability_stamp.py`, `tests/agent/test_merged_user_override.py`, `tests/agent/test_notification_persistence.py`, `tests/agent/test_run_agent.py`, `tests/agent/test_session_snapshot_removal.py`\n- `agent/agent_runtime_helpers.py`, `agent/turn_context.py`, `agent/turn_facade_lease.py`\n- `hermes_state_rewind.py`, `run_agent.py`\n- `hermes_cli/cli_session_mixin.py`, `hermes_cli/quiet_single_query.py`\n- `evals/session_snapshot_removal.py`\n- `evals/codex_echo/probe.py`\n- `gateway/run.py`\n- `gateway/platforms/api_server.py`\n- `tests/agent/transports/test_codex_event_projector.py`\n- `tests/gateway/test_gateway_history_persistence_stamp.py`\n- `tests/hermes_state/test_append_messages_batch.py`\n- `tui_gateway/session_workdir.py`\n\n## Depends on\n\n- `agent/context_compressor.py`, `agent/lazy_forward.py`, `agent/memory_manager.py`, `agent/tool_dispatch_helpers.py`, `agent/trajectory.py`, `agent/message_metadata.py`, `agent/transcript_repair.py`, `agent/agent_runtime_helpers.py`\n- `hermes_state.py`, `hermes_state_errors.py`\n\n## Questions this page answers\n\n- What does `agent/session_persistence.py` export?\n- Where is `durable_user_row_content` defined?\n- What imports `agent/session_persistence.py`?\n\n---\n\n*Generated from parsed code, the import graph and git history.*",
+                  "file_path": "agent/session_persistence.py",
+                  "file_summary": "Durable transcript persistence for `AIAgent` (mixin; MRO-resolved from `run_agent`): SQLite flush with intrinsic `_DB_PERSISTED_MARKER` dedup, ephemeral-scaffolding filtering, explicit trajectory export.",
+                  "kind": "class",
+                  "name": "SessionPersistenceMixin",
+                  "qualified_name": "agent.session_persistence.SessionPersistenceMixin",
+                  "signature": "class SessionPersistenceMixin",
+                  "used_by": [
+                    "run_agent.py",
+                    "evals/codex_echo/probe.py",
+                    "evals/session_snapshot_removal.py",
+                    "tests/agent/test_api_content_row_addressed_backfill.py",
+                    "tests/agent/test_codex_echo_ownership.py",
+                    "tests/agent/test_session_snapshot_removal.py",
+                    "tests/agent/transports/test_codex_event_projector.py"
+                  ]
+                },
+                "freshness": {
+                  "confidence_score": 1,
+                  "freshness_status": "fresh",
+                  "is_stale": false
+                },
+                "hotspot": false,
+                "type": "symbol"
+              }
+            }
+          }
+        },
+        "isError": false
+      }
+    },
+    "dependency": {
+      "native_tool": "mcp__repowise_hermes_readonly__get_dependency_path",
+      "arguments": {
+        "source": "run_agent.py",
+        "target": "agent/session_persistence.py"
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"path\":[{\"node\":\"run_agent.py\",\"relationship\":\"imports\"},{\"node\":\"agent/session_persistence.py\",\"relationship\":\"\"}],\"distance\":1,\"explanation\":\"Shortest path from run_agent.py to agent/session_persistence.py has 1 hops\",\"_meta\":{\"evidence_kind\":\"structural\",\"runtime_breakage_proven\":false}}"
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "_meta": {
+              "evidence_kind": "structural",
+              "runtime_breakage_proven": false
+            },
+            "distance": 1,
+            "explanation": "Shortest path from run_agent.py to agent/session_persistence.py has 1 hops",
+            "path": [
+              {
+                "node": "run_agent.py",
+                "relationship": "imports"
+              },
+              {
+                "node": "agent/session_persistence.py",
+                "relationship": ""
+              }
+            ]
+          }
+        },
+        "isError": false
+      }
+    },
+    "health": {
+      "native_tool": "mcp__repowise_hermes_readonly__get_health",
+      "arguments": {
+        "targets": [
+          "agent/session_persistence.py"
+        ],
+        "include": [
+          "semantics"
+        ],
+        "limit": 30
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"mode\":\"targets\",\"targets\":[\"agent/session_persistence.py\"],\"metrics\":[{\"file_path\":\"agent/session_persistence.py\",\"score\":5.5,\"max_ccn\":18,\"max_nesting\":3,\"nloc\":409,\"is_test\":false,\"has_test_file\":true,\"line_coverage_pct\":null,\"branch_coverage_pct\":null,\"module\":\"agent\",\"weighted_deficit\":1022,\"maintainability_score\":3.1,\"performance_score\":10.0,\"primary_biomarker\":\"complex_conditional\",\"primary_reason\":\"if condition combines 4 boolean operators\",\"total_deduction\":4.498}],\"metrics_total\":1,\"findings\":[{\"id\":\"finding_49eb2e3cd4839b506f57\",\"repository\":\"default\",\"biomarker_type\":\"complex_conditional\",\"severity\":\"medium\",\"file_path\":\"agent/session_persistence.py\",\"function_name\":\"_db_flush_row\",\"line_start\":219,\"line_end\":219,\"health_impact\":0.71,\"reason\":\"if condition combines 4 boolean operators\",\"details\":{\"operator_count\":4,\"enclosing_construct\":\"if\",\"dispatch_share\":0.0,\"symbol_line\":204},\"status\":\"open\",\"dimension\":\"defect\",\"lower_priority\":\"lower priority: the fix is one condition, not the function\"},{\"id\":\"finding_99cf982e58d217ca91a4\",\"repository\":\"default\",\"biomarker_type\":\"low_cohesion\",\"severity\":\"high\",\"file_path\":\"agent/session_persistence.py\",\"function_name\":\"SessionPersistenceMixin\",\"line_start\":413,\"line_end\":533,\"health_impact\":0.458,\"reason\":\"SessionPersistenceMixin has low cohesion (LCOM4=4): its 7 methods split into 4 groups that share no fields or calls\",\"details\":{\"class_name\":\"SessionPersistenceMixin\",\"lcom4\":4,\"method_count\":7,\"field_count\":10,\"symbol_line\":413},\"status\":\"open\",\"dimension\":\"maintainability\",\"lower_priority\":\"lower priority: a design signal that seldom needs a change on its own\"},{\"id\":\"finding_b972b44e6c9bd399d97c\",\"repository\":\"default\",\"biomarker_type\":\"complex_method\",\"severity\":\"high\",\"file_path\":\"agent/session_persistence.py\",\"function_name\":\"_db_flush_failed\",\"line_start\":340,\"line_end\":409,\"health_impact\":0.36,\"reason\":\"_db_flush_failed has cyclomatic complexity 15\",\"details\":{\"ccn\":15,\"cognitive\":25,\"nloc\":41,\"dispatch_share\":0.0,\"symbol_line\":340,\"deepest_block\":{\"start\":378,\"end\":381}},\"status\":\"open\",\"dimension\":\"defect\",\"lower_priority\":\"lower priority: past the bar, but under CCN 40, 200 lines and nesting 6\"},{\"id\":\"finding_be5eade35787be06474c\",\"repository\":\"default\",\"biomarker_type\":\"complex_method\",\"severity\":\"high\",\"file_path\":\"agent/session_persistence.py\",\"function_name\":\"_db_flush_collect\",\"line_start\":249,\"line_end\":287,\"health_impact\":0.36,\"reason\":\"_db_flush_collect has cyclomatic complexity 18\",\"details\":{\"ccn\":18,\"cognitive\":23,\"nloc\":26,\"dispatch_share\":0.0,\"symbol_line\":249,\"deepest_block\":{\"start\":280,\"end\":284}},\"status\":\"open\",\"dimension\":\"defect\",\"lower_priority\":\"lower priority: past the bar, but under CCN 40, 200 lines and nesting 6\"},{\"id\":\"finding_f36098533888f8f626fd\",\"repository\":\"default\",\"biomarker_type\":\"complex_method\",\"severity\":\"high\",\"file_path\":\"agent/session_persistence.py\",\"function_name\":\"_db_flush_row\",\"line_start\":204,\"line_end\":246,\"health_impact\":0.36,\"reason\":\"_db_flush_row has cyclomatic complexity 17\",\"details\":{\"ccn\":17,\"cognitive\":17,\"nloc\":34,\"dispatch_share\":0.0,\"symbol_line\":204,\"deepest_block\":{\"start\":211,\"end\":214}},\"status\":\"open\",\"dimension\":\"defect\",\"lower_priority\":\"lower priority: past the bar, but under CCN 40, 200 lines and nesting 6\"},{\"id\":\"finding_007c4e128ae3057bea84\",\"repository\":\"default\",\"biomarker_type\":\"complex_conditional\",\"severity\":\"low\",\"file_path\":\"agent/session_persistence.py\",\"function_name\":\"_apply_persist_user_message_override\",\"line_start\":423,\"line_end\":423,\"health_impact\":0.304,\"reason\":\"if condition combines 3 boolean operators\",\"details\":{\"operator_count\":3,\"enclosing_construct\":\"if\",\"dispatch_share\":0.0,\"symbol_line\":416},\"status\":\"open\",\"dimension\":\"defect\",\"lower_priority\":\"lower priority: the fix is one condition, not the function\"},{\"id\":\"finding_21df2ab8e2962a0176e0\",\"repository\":\"default\",\"biomarker_type\":\"complex_conditional\",\"severity\":\"low\",\"file_path\":\"agent/session_persistence.py\",\"function_name\":\"_db_flush_collect\",\"line_start\":270,\"line_end\":270,\"health_impact\":0.304,\"reason\":\"if condition combines 3 boolean operators\",\"details\":{\"operator_count\":3,\"enclosing_construct\":\"if\",\"dispatch_share\":0.0,\"symbol_line\":249},\"status\":\"open\",\"dimension\":\"defect\",\"lower_priority\":\"lower priority: the fix is one condition, not the function\"},{\"id\":\"finding_bf2c2ae9d276c8aed462\",\"repository\":\"default\",\"biomarker_type\":\"complex_conditional\",\"severity\":\"low\",\"file_path\":\"agent/session_persistence.py\",\"function_name\":\"adopt_unanswered_turn\",\"line_start\":172,\"line_end\":172,\"health_impact\":0.304,\"reason\":\"if condition combines 3 boolean operators\",\"details\":{\"operator_count\":3,\"enclosing_construct\":\"if\",\"dispatch_share\":0.0,\"symbol_line\":146},\"status\":\"open\",\"dimension\":\"defect\",\"lower_priority\":\"lower priority: the fix is one condition, not the function\"},{\"id\":\"finding_bd548e1021c9872d7aed\",\"repository\":\"default\",\"biomarker_type\":\"complex_conditional\",\"severity\":\"low\",\"file_path\":\"agent/session_persistence.py\",\"function_name\":\"_summary_display_kind\",\"line_start\":110,\"line_end\":110,\"health_impact\":0.304,\"reason\":\"if condition combines 3 boolean operators\",\"details\":{\"operator_count\":3,\"enclosing_construct\":\"if\",\"dispatch_share\":0.0,\"symbol_line\":107},\"status\":\"open\",\"dimension\":\"defect\",\"lower_priority\":\"lower priority: the fix is one condition, not the function\"},{\"id\":\"finding_c7c6baa3419158e0b8d0\",\"repository\":\"default\",\"biomarker_type\":\"complex_method\",\"severity\":\"medium\",\"file_path\":\"agent/session_persistence.py\",\"function_name\":\"_apply_persist_user_message_override\",\"line_start\":416,\"line_end\":433,\"health_impact\":0.21,\"reason\":\"_apply_persist_user_message_override has cyclomatic complexity 11\",\"details\":{\"ccn\":11,\"cognitive\":10,\"nloc\":15,\"dispatch_share\":0.0,\"symbol_line\":416,\"deepest_block\":{\"start\":423,\"end\":424}},\"status\":\"open\",\"dimension\":\"defect\",\"lower_priority\":\"lower priority: past the bar, but under CCN 40, 200 lines and nesting 6\"},{\"id\":\"finding_eda92b5709893f42f0c8\",\"repository\":\"default\",\"biomarker_type\":\"complex_method\",\"severity\":\"medium\",\"file_path\":\"agent/session_persistence.py\",\"function_name\":\"adopt_unanswered_turn\",\"line_start\":146,\"line_end\":179,\"health_impact\":0.21,\"reason\":\"adopt_unanswered_turn has cyclomatic complexity 9\",\"details\":{\"ccn\":9,\"cognitive\":8,\"nloc\":12,\"dispatch_share\":0.0,\"symbol_line\":146,\"deepest_block\":{\"start\":170,\"end\":171}},\"status\":\"open\",\"dimension\":\"defect\",\"lower_priority\":\"lower priority: past the bar, but under CCN 40, 200 lines and nesting 6\"},{\"id\":\"finding_f096765e57a9110b2823\",\"repository\":\"default\",\"biomarker_type\":\"bumpy_road\",\"severity\":\"low\",\"file_path\":\"agent/session_persistence.py\",\"function_name\":\"_db_flush_failed\",\"line_start\":340,\"line_end\":409,\"health_impact\":0.114,\"reason\":\"_db_flush_failed has 3 nested blocks at the same level (bumpy road)\",\"details\":{\"bumps\":3,\"ccn\":15,\"max_nesting\":3,\"symbol_line\":340,\"deepest_block\":{\"start\":378,\"end\":381}},\"status\":\"open\",\"dimension\":\"defect\",\"lower_priority\":\"lower priority: past the bar, but under CCN 40, 200 lines and nesting 6\"},{\"id\":\"finding_0321f6932dc9fc514bcc\",\"repository\":\"default\",\"biomarker_type\":\"error_handling\",\"severity\":\"low\",\"file_path\":\"agent/session_persistence.py\",\"line_start\":508,\"line_end\":508,\"health_impact\":0.1,\"reason\":\"broad `except Exception` catches unrelated errors and can hide bugs\",\"details\":{\"kind\":\"broad_except\",\"symbol_line\":474,\"symbol\":\"_flush_messages_to_session_db_unlocked\"},\"status\":\"open\",\"dimension\":\"maintainability\",\"lower_priority\":\"lower priority: a broad catch, which may be deliberate at a boundary\"},{\"id\":\"finding_887b3f48aae347873032\",\"repository\":\"default\",\"biomarker_type\":\"error_handling\",\"severity\":\"low\",\"file_path\":\"agent/session_persistence.py\",\"line_start\":399,\"line_end\":399,\"health_impact\":0.1,\"reason\":\"broad `except Exception` catches unrelated errors and can hide bugs\",\"details\":{\"kind\":\"broad_except\",\"symbol_line\":340,\"symbol\":\"_db_flush_failed\"},\"status\":\"open\",\"dimension\":\"maintainability\",\"lower_priority\":\"lower priority: a broad catch, which may be deliberate at a boundary\"},{\"id\":\"finding_9940b325ec7e9a6d5740\",\"repository\":\"default\",\"biomarker_type\":\"error_handling\",\"severity\":\"low\",\"file_path\":\"agent/session_persistence.py\",\"line_start\":335,\"line_end\":335,\"health_impact\":0.1,\"reason\":\"broad `except Exception` catches unrelated errors and can hide bugs\",\"details\":{\"kind\":\"broad_except\",\"symbol_line\":331,\"symbol\":\"_db_flush_session_row_gone\"},\"status\":\"open\",\"dimension\":\"maintainability\",\"lower_priority\":\"lower priority: a broad catch, which may be deliberate at a boundary\"},{\"id\":\"finding_fa644cfd10a26f5dd87b\",\"repository\":\"default\",\"biomarker_type\":\"error_handling\",\"severity\":\"low\",\"file_path\":\"agent/session_persistence.py\",\"line_start\":321,\"line_end\":321,\"health_impact\":0.1,\"reason\":\"broad `except Exception` catches unrelated errors and can hide bugs\",\"details\":{\"kind\":\"broad_except\",\"symbol_line\":308,\"symbol\":\"_db_flush_adopt_compression_tip\"},\"status\":\"open\",\"dimension\":\"maintainability\",\"lower_priority\":\"lower priority: a broad catch, which may be deliberate at a boundary\"},{\"id\":\"finding_f99eb70af1b3d88351c3\",\"repository\":\"default\",\"biomarker_type\":\"error_handling\",\"severity\":\"low\",\"file_path\":\"agent/session_persistence.py\",\"line_start\":314,\"line_end\":314,\"health_impact\":0.1,\"reason\":\"broad `except Exception` catches unrelated errors and can hide bugs\",\"details\":{\"kind\":\"broad_except\",\"symbol_line\":308,\"symbol\":\"_db_flush_adopt_compression_tip\"},\"status\":\"open\",\"dimension\":\"maintainability\",\"lower_priority\":\"lower priority: a broad catch, which may be deliberate at a boundary\"}],\"findings_total\":17,\"scope\":\"all\",\"counts\":\"everything\",\"trends\":[{\"file_path\":\"agent/session_persistence.py\",\"series\":[5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5],\"current\":5.5,\"delta\":0.0,\"declining\":false,\"series_total\":8,\"series_emitted\":8}],\"targets_total\":1,\"targets_emitted\":1,\"metrics_emitted\":1,\"findings_emitted\":17,\"trends_total\":1,\"trends_emitted\":1,\"_meta\":{\"index_age_days\":0,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false,\"health_analyzed_at\":\"2026-10-09T17:12:09.396033\",\"health_analyzed_commit\":\"5ccb59b09523\",\"health_analysis\":{\"status\":\"available\",\"source\":\"stored_health_analysis\",\"recomputed_this_call\":false,\"live_verification\":{\"basis\":\"unavailable\",\"source_bytes_verified\":false},\"refresh\":{\"command\":\"repowise update\",\"precondition\":\"commit health-relevant working-tree changes first\",\"required_before_comparison\":true},\"analyzed_at\":\"2026-10-09T17:12:09.396033\",\"analyzed_commit\":\"5ccb59b09523\"},\"health_semantics\":{\"weighted_deficit_points\":{\"unit\":\"health_score_points_x_nloc\",\"numerator\":\"max(8.0 - file_score, 0.0) * max(nloc, 1)\",\"denominator\":\"gap_analysis.weighted_gross_gap_points\",\"scale\":{\"minimum\":0,\"maximum\":null,\"normalized\":false},\"direction\":\"higher means the file contributes more to the eligible population's gross deficit from the refactoring target score\",\"interpretation\":\"a deterministic triage weight, not a probability, percentage, normalized score, or guaranteed improvement\"},\"percentiles\":{\"stored_scale\":\"ratio_0_to_1\",\"public_raw_scale\":\"percentile_rank_0_to_100\",\"direction\":\"higher means ranked above more files in the eligible stored population\",\"population\":\"the eligible repository files used by the stored analysis for that signal\",\"freshness\":\"stored analysis; not recomputed by get_health\"}}}}"
+          }
+        ],
+        "structuredContent": {
+          "result": {
+            "_meta": {
+              "embedder_degraded": false,
+              "health_analysis": {
+                "analyzed_at": "2026-10-09T17:12:09.396033",
+                "analyzed_commit": "5ccb59b09523",
+                "live_verification": {
+                  "basis": "unavailable",
+                  "source_bytes_verified": false
+                },
+                "recomputed_this_call": false,
+                "refresh": {
+                  "command": "repowise update",
+                  "precondition": "commit health-relevant working-tree changes first",
+                  "required_before_comparison": true
+                },
+                "source": "stored_health_analysis",
+                "status": "available"
+              },
+              "health_analyzed_at": "2026-10-09T17:12:09.396033",
+              "health_analyzed_commit": "5ccb59b09523",
+              "health_semantics": {
+                "percentiles": {
+                  "direction": "higher means ranked above more files in the eligible stored population",
+                  "freshness": "stored analysis; not recomputed by get_health",
+                  "population": "the eligible repository files used by the stored analysis for that signal",
+                  "public_raw_scale": "percentile_rank_0_to_100",
+                  "stored_scale": "ratio_0_to_1"
+                },
+                "weighted_deficit_points": {
+                  "denominator": "gap_analysis.weighted_gross_gap_points",
+                  "direction": "higher means the file contributes more to the eligible population's gross deficit from the refactoring target score",
+                  "interpretation": "a deterministic triage weight, not a probability, percentage, normalized score, or guaranteed improvement",
+                  "numerator": "max(8.0 - file_score, 0.0) * max(nloc, 1)",
+                  "scale": {
+                    "maximum": null,
+                    "minimum": 0,
+                    "normalized": false
+                  },
+                  "unit": "health_score_points_x_nloc"
+                }
+              },
+              "index_age_days": 0,
+              "indexed_commit": "5ccb59b09523"
+            },
+            "counts": "everything",
+            "findings": [
+              {
+                "biomarker_type": "complex_conditional",
+                "details": {
+                  "dispatch_share": 0,
+                  "enclosing_construct": "if",
+                  "operator_count": 4,
+                  "symbol_line": 204
+                },
+                "dimension": "defect",
+                "file_path": "agent/session_persistence.py",
+                "function_name": "_db_flush_row",
+                "health_impact": 0.71,
+                "id": "finding_49eb2e3cd4839b506f57",
+                "line_end": 219,
+                "line_start": 219,
+                "lower_priority": "lower priority: the fix is one condition, not the function",
+                "reason": "if condition combines 4 boolean operators",
+                "repository": "default",
+                "severity": "medium",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "low_cohesion",
+                "details": {
+                  "class_name": "SessionPersistenceMixin",
+                  "field_count": 10,
+                  "lcom4": 4,
+                  "method_count": 7,
+                  "symbol_line": 413
+                },
+                "dimension": "maintainability",
+                "file_path": "agent/session_persistence.py",
+                "function_name": "SessionPersistenceMixin",
+                "health_impact": 0.458,
+                "id": "finding_99cf982e58d217ca91a4",
+                "line_end": 533,
+                "line_start": 413,
+                "lower_priority": "lower priority: a design signal that seldom needs a change on its own",
+                "reason": "SessionPersistenceMixin has low cohesion (LCOM4=4): its 7 methods split into 4 groups that share no fields or calls",
+                "repository": "default",
+                "severity": "high",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "complex_method",
+                "details": {
+                  "ccn": 15,
+                  "cognitive": 25,
+                  "deepest_block": {
+                    "end": 381,
+                    "start": 378
+                  },
+                  "dispatch_share": 0,
+                  "nloc": 41,
+                  "symbol_line": 340
+                },
+                "dimension": "defect",
+                "file_path": "agent/session_persistence.py",
+                "function_name": "_db_flush_failed",
+                "health_impact": 0.36,
+                "id": "finding_b972b44e6c9bd399d97c",
+                "line_end": 409,
+                "line_start": 340,
+                "lower_priority": "lower priority: past the bar, but under CCN 40, 200 lines and nesting 6",
+                "reason": "_db_flush_failed has cyclomatic complexity 15",
+                "repository": "default",
+                "severity": "high",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "complex_method",
+                "details": {
+                  "ccn": 18,
+                  "cognitive": 23,
+                  "deepest_block": {
+                    "end": 284,
+                    "start": 280
+                  },
+                  "dispatch_share": 0,
+                  "nloc": 26,
+                  "symbol_line": 249
+                },
+                "dimension": "defect",
+                "file_path": "agent/session_persistence.py",
+                "function_name": "_db_flush_collect",
+                "health_impact": 0.36,
+                "id": "finding_be5eade35787be06474c",
+                "line_end": 287,
+                "line_start": 249,
+                "lower_priority": "lower priority: past the bar, but under CCN 40, 200 lines and nesting 6",
+                "reason": "_db_flush_collect has cyclomatic complexity 18",
+                "repository": "default",
+                "severity": "high",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "complex_method",
+                "details": {
+                  "ccn": 17,
+                  "cognitive": 17,
+                  "deepest_block": {
+                    "end": 214,
+                    "start": 211
+                  },
+                  "dispatch_share": 0,
+                  "nloc": 34,
+                  "symbol_line": 204
+                },
+                "dimension": "defect",
+                "file_path": "agent/session_persistence.py",
+                "function_name": "_db_flush_row",
+                "health_impact": 0.36,
+                "id": "finding_f36098533888f8f626fd",
+                "line_end": 246,
+                "line_start": 204,
+                "lower_priority": "lower priority: past the bar, but under CCN 40, 200 lines and nesting 6",
+                "reason": "_db_flush_row has cyclomatic complexity 17",
+                "repository": "default",
+                "severity": "high",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "complex_conditional",
+                "details": {
+                  "dispatch_share": 0,
+                  "enclosing_construct": "if",
+                  "operator_count": 3,
+                  "symbol_line": 416
+                },
+                "dimension": "defect",
+                "file_path": "agent/session_persistence.py",
+                "function_name": "_apply_persist_user_message_override",
+                "health_impact": 0.304,
+                "id": "finding_007c4e128ae3057bea84",
+                "line_end": 423,
+                "line_start": 423,
+                "lower_priority": "lower priority: the fix is one condition, not the function",
+                "reason": "if condition combines 3 boolean operators",
+                "repository": "default",
+                "severity": "low",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "complex_conditional",
+                "details": {
+                  "dispatch_share": 0,
+                  "enclosing_construct": "if",
+                  "operator_count": 3,
+                  "symbol_line": 249
+                },
+                "dimension": "defect",
+                "file_path": "agent/session_persistence.py",
+                "function_name": "_db_flush_collect",
+                "health_impact": 0.304,
+                "id": "finding_21df2ab8e2962a0176e0",
+                "line_end": 270,
+                "line_start": 270,
+                "lower_priority": "lower priority: the fix is one condition, not the function",
+                "reason": "if condition combines 3 boolean operators",
+                "repository": "default",
+                "severity": "low",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "complex_conditional",
+                "details": {
+                  "dispatch_share": 0,
+                  "enclosing_construct": "if",
+                  "operator_count": 3,
+                  "symbol_line": 146
+                },
+                "dimension": "defect",
+                "file_path": "agent/session_persistence.py",
+                "function_name": "adopt_unanswered_turn",
+                "health_impact": 0.304,
+                "id": "finding_bf2c2ae9d276c8aed462",
+                "line_end": 172,
+                "line_start": 172,
+                "lower_priority": "lower priority: the fix is one condition, not the function",
+                "reason": "if condition combines 3 boolean operators",
+                "repository": "default",
+                "severity": "low",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "complex_conditional",
+                "details": {
+                  "dispatch_share": 0,
+                  "enclosing_construct": "if",
+                  "operator_count": 3,
+                  "symbol_line": 107
+                },
+                "dimension": "defect",
+                "file_path": "agent/session_persistence.py",
+                "function_name": "_summary_display_kind",
+                "health_impact": 0.304,
+                "id": "finding_bd548e1021c9872d7aed",
+                "line_end": 110,
+                "line_start": 110,
+                "lower_priority": "lower priority: the fix is one condition, not the function",
+                "reason": "if condition combines 3 boolean operators",
+                "repository": "default",
+                "severity": "low",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "complex_method",
+                "details": {
+                  "ccn": 11,
+                  "cognitive": 10,
+                  "deepest_block": {
+                    "end": 424,
+                    "start": 423
+                  },
+                  "dispatch_share": 0,
+                  "nloc": 15,
+                  "symbol_line": 416
+                },
+                "dimension": "defect",
+                "file_path": "agent/session_persistence.py",
+                "function_name": "_apply_persist_user_message_override",
+                "health_impact": 0.21,
+                "id": "finding_c7c6baa3419158e0b8d0",
+                "line_end": 433,
+                "line_start": 416,
+                "lower_priority": "lower priority: past the bar, but under CCN 40, 200 lines and nesting 6",
+                "reason": "_apply_persist_user_message_override has cyclomatic complexity 11",
+                "repository": "default",
+                "severity": "medium",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "complex_method",
+                "details": {
+                  "ccn": 9,
+                  "cognitive": 8,
+                  "deepest_block": {
+                    "end": 171,
+                    "start": 170
+                  },
+                  "dispatch_share": 0,
+                  "nloc": 12,
+                  "symbol_line": 146
+                },
+                "dimension": "defect",
+                "file_path": "agent/session_persistence.py",
+                "function_name": "adopt_unanswered_turn",
+                "health_impact": 0.21,
+                "id": "finding_eda92b5709893f42f0c8",
+                "line_end": 179,
+                "line_start": 146,
+                "lower_priority": "lower priority: past the bar, but under CCN 40, 200 lines and nesting 6",
+                "reason": "adopt_unanswered_turn has cyclomatic complexity 9",
+                "repository": "default",
+                "severity": "medium",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "bumpy_road",
+                "details": {
+                  "bumps": 3,
+                  "ccn": 15,
+                  "deepest_block": {
+                    "end": 381,
+                    "start": 378
+                  },
+                  "max_nesting": 3,
+                  "symbol_line": 340
+                },
+                "dimension": "defect",
+                "file_path": "agent/session_persistence.py",
+                "function_name": "_db_flush_failed",
+                "health_impact": 0.114,
+                "id": "finding_f096765e57a9110b2823",
+                "line_end": 409,
+                "line_start": 340,
+                "lower_priority": "lower priority: past the bar, but under CCN 40, 200 lines and nesting 6",
+                "reason": "_db_flush_failed has 3 nested blocks at the same level (bumpy road)",
+                "repository": "default",
+                "severity": "low",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "error_handling",
+                "details": {
+                  "kind": "broad_except",
+                  "symbol": "_flush_messages_to_session_db_unlocked",
+                  "symbol_line": 474
+                },
+                "dimension": "maintainability",
+                "file_path": "agent/session_persistence.py",
+                "health_impact": 0.1,
+                "id": "finding_0321f6932dc9fc514bcc",
+                "line_end": 508,
+                "line_start": 508,
+                "lower_priority": "lower priority: a broad catch, which may be deliberate at a boundary",
+                "reason": "broad `except Exception` catches unrelated errors and can hide bugs",
+                "repository": "default",
+                "severity": "low",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "error_handling",
+                "details": {
+                  "kind": "broad_except",
+                  "symbol": "_db_flush_failed",
+                  "symbol_line": 340
+                },
+                "dimension": "maintainability",
+                "file_path": "agent/session_persistence.py",
+                "health_impact": 0.1,
+                "id": "finding_887b3f48aae347873032",
+                "line_end": 399,
+                "line_start": 399,
+                "lower_priority": "lower priority: a broad catch, which may be deliberate at a boundary",
+                "reason": "broad `except Exception` catches unrelated errors and can hide bugs",
+                "repository": "default",
+                "severity": "low",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "error_handling",
+                "details": {
+                  "kind": "broad_except",
+                  "symbol": "_db_flush_session_row_gone",
+                  "symbol_line": 331
+                },
+                "dimension": "maintainability",
+                "file_path": "agent/session_persistence.py",
+                "health_impact": 0.1,
+                "id": "finding_9940b325ec7e9a6d5740",
+                "line_end": 335,
+                "line_start": 335,
+                "lower_priority": "lower priority: a broad catch, which may be deliberate at a boundary",
+                "reason": "broad `except Exception` catches unrelated errors and can hide bugs",
+                "repository": "default",
+                "severity": "low",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "error_handling",
+                "details": {
+                  "kind": "broad_except",
+                  "symbol": "_db_flush_adopt_compression_tip",
+                  "symbol_line": 308
+                },
+                "dimension": "maintainability",
+                "file_path": "agent/session_persistence.py",
+                "health_impact": 0.1,
+                "id": "finding_fa644cfd10a26f5dd87b",
+                "line_end": 321,
+                "line_start": 321,
+                "lower_priority": "lower priority: a broad catch, which may be deliberate at a boundary",
+                "reason": "broad `except Exception` catches unrelated errors and can hide bugs",
+                "repository": "default",
+                "severity": "low",
+                "status": "open"
+              },
+              {
+                "biomarker_type": "error_handling",
+                "details": {
+                  "kind": "broad_except",
+                  "symbol": "_db_flush_adopt_compression_tip",
+                  "symbol_line": 308
+                },
+                "dimension": "maintainability",
+                "file_path": "agent/session_persistence.py",
+                "health_impact": 0.1,
+                "id": "finding_f99eb70af1b3d88351c3",
+                "line_end": 314,
+                "line_start": 314,
+                "lower_priority": "lower priority: a broad catch, which may be deliberate at a boundary",
+                "reason": "broad `except Exception` catches unrelated errors and can hide bugs",
+                "repository": "default",
+                "severity": "low",
+                "status": "open"
+              }
+            ],
+            "findings_emitted": 17,
+            "findings_total": 17,
+            "metrics": [
+              {
+                "branch_coverage_pct": null,
+                "file_path": "agent/session_persistence.py",
+                "has_test_file": true,
+                "is_test": false,
+                "line_coverage_pct": null,
+                "maintainability_score": 3.1,
+                "max_ccn": 18,
+                "max_nesting": 3,
+                "module": "agent",
+                "nloc": 409,
+                "performance_score": 10,
+                "primary_biomarker": "complex_conditional",
+                "primary_reason": "if condition combines 4 boolean operators",
+                "score": 5.5,
+                "total_deduction": 4.498,
+                "weighted_deficit": 1022
+              }
+            ],
+            "metrics_emitted": 1,
+            "metrics_total": 1,
+            "mode": "targets",
+            "scope": "all",
+            "targets": [
+              "agent/session_persistence.py"
+            ],
+            "targets_emitted": 1,
+            "targets_total": 1,
+            "trends": [
+              {
+                "current": 5.5,
+                "declining": false,
+                "delta": 0,
+                "file_path": "agent/session_persistence.py",
+                "series": [
+                  5.5,
+                  5.5,
+                  5.5,
+                  5.5,
+                  5.5,
+                  5.5,
+                  5.5,
+                  5.5
+                ],
+                "series_emitted": 8,
+                "series_total": 8
+              }
+            ],
+            "trends_emitted": 1,
+            "trends_total": 1
+          }
+        },
+        "isError": false
+      }
+    },
+    "semantica_search": {
+      "native_tool": "mcp__semantica__query_graph",
+      "arguments": {
+        "mode": "search",
+        "query": "web-ingestion-benchmark/README.md",
+        "limit": 5
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"query\": \"web-ingestion-benchmark/readme.md\",\n  \"results\": [\n    {\n      \"id\": \"document:file:///Users/yheng/projects/web-ingestion-benchmark/README.md#sha256=b274193e715335a7424dfc212f21789adcf088fe285a26295e4236547656dc53\",\n      \"type\": \"Document\",\n      \"content\": \"# Controlled Web Ingestion\\n\\nA policy-bound, evidence-driven ingress capability for explicitly authorized\\npublic web sources. It proves admission, acquires through a replaceable\\nadapter, and emits only a body-redacted receipt. It is not a standing crawler,\\ncontent store, RAG writer or framework showcase.\\n\\n```text\\nintent -> policy -> route -> acquisition -> receipt -> promotion -> bridge -> evidence\\n```\\n\\n## Boundary\\n\\n- Firecrawl is on-demand, disposable and loopback-only; it is one adapter, not\\n  the repository identity.\\n- Crawl4AI, Crawlee, Scrapy plus Trafilatura, and Jina Reader are comparison or\\n  adapter candidates in the benchmark evidence lane.\\n- Raw bodies, HTML, Markdown, raw responses, credentials, private targets and\\n  account state never enter tracked receipts, evidence or Git history.\\n- No default MCP/Agent tool, Hermes/Open WebUI integration, direct RAG sink,\\n  shared listener or persistent crawler is authorized.\\n\\n## Start\\n\\n```bash\\nuv run --locked web-ingest --help\\nuv run --locked python tools/ci/run_tests.py\\nuv run --locked python tools/ci/validate_schemas.py\\n```\\n\\nRead [the start guide](docs/start/README.md), then the\\n[topology](docs/architecture/controlled-web-ingestion-topology.md),\\n[contracts](docs/reference/contracts.md),\\n[Research contract](docs/reference/research-contract.md), and\\n[evidence index](docs/evidence/README.md).\\n\"\n    }\n  ],\n  \"total\": 1\n}"
+          }
+        ]
+      }
+    },
+    "semantica_node": {
+      "native_tool": "mcp__semantica__query_graph",
+      "arguments": {
+        "mode": "node",
+        "node_id": "document:file:///Users/yheng/projects/web-ingestion-benchmark/README.md#sha256=b274193e715335a7424dfc212f21789adcf088fe285a26295e4236547656dc53"
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"node\": {\n    \"id\": \"document:file:///Users/yheng/projects/web-ingestion-benchmark/README.md#sha256=b274193e715335a7424dfc212f21789adcf088fe285a26295e4236547656dc53\",\n    \"type\": \"Document\",\n    \"content\": \"# Controlled Web Ingestion\\n\\nA policy-bound, evidence-driven ingress capability for explicitly authorized\\npublic web sources. It proves admission, acquires through a replaceable\\nadapter, and emits only a body-redacted receipt. It is not a standing crawler,\\ncontent store, RAG writer or framework showcase.\\n\\n```text\\nintent -> policy -> route -> acquisition -> receipt -> promotion -> bridge -> evidence\\n```\\n\\n## Boundary\\n\\n- Firecrawl is on-demand, disposable and loopback-only; it is one adapter, not\\n  the repository identity.\\n- Crawl4AI, Crawlee, Scrapy plus Trafilatura, and Jina Reader are comparison or\\n  adapter candidates in the benchmark evidence lane.\\n- Raw bodies, HTML, Markdown, raw responses, credentials, private targets and\\n  account state never enter tracked receipts, evidence or Git history.\\n- No default MCP/Agent tool, Hermes/Open WebUI integration, direct RAG sink,\\n  shared listener or persistent crawler is authorized.\\n\\n## Start\\n\\n```bash\\nuv run --locked web-ingest --help\\nuv run --locked python tools/ci/run_tests.py\\nuv run --locked python tools/ci/validate_schemas.py\\n```\\n\\nRead [the start guide](docs/start/README.md), then the\\n[topology](docs/architecture/controlled-web-ingestion-topology.md),\\n[contracts](docs/reference/contracts.md),\\n[Research contract](docs/reference/research-contract.md), and\\n[evidence index](docs/evidence/README.md).\\n\",\n    \"metadata\": {\n      \"label\": \"Controlled Web Ingestion\",\n      \"metadata\": {\n        \"source_uri\": \"file:///Users/yheng/projects/web-ingestion-benchmark/README.md\",\n        \"source_sha256\": \"b274193e715335a7424dfc212f21789adcf088fe285a26295e4236547656dc53\",\n        \"source_bytes\": 1364,\n        \"source_location\": {\n          \"line_start\": 1,\n          \"line_end\": 36\n        },\n        \"source_quote\": \"# Controlled Web Ingestion\\n\\nA policy-bound, evidence-driven ingress capability for explicitly authorized\\npublic web sources. It proves admission, acquires through a replaceable\\nadapter, and emits only a body-redacted receipt. It is not a standing crawler,\\ncontent store, RAG writer or framework showcase.\\n\\n```text\\nintent -> policy -> route -> acquisition -> receipt -> promotion -> bridge -> evidence\\n```\\n\\n## Boundary\\n\\n- Firecrawl is on-demand, disposable and loopback-only; it is one adapter, not\\n  the repository identity.\\n- Crawl4AI, Crawlee, Scrapy plus Trafilatura, and Jina Reader are comparison or\\n  adapter candidates in the benchmark evidence lane.\\n- Raw bodies, HTML, Markdown, raw responses, credentials, private targets and\\n  account state never enter tracked receipts, evidence or Git history.\\n- No default MCP/Agent tool, Hermes/Open WebUI integration, direct RAG sink,\\n  shared listener or persistent crawler is authorized.\\n\\n## Start\\n\\n```bash\\nuv run --locked web-ingest --help\\nuv run --locked python tools/ci/run_tests.py\\nuv run --locked python tools/ci/validate_schemas.py\\n```\\n\\nRead [the start guide](docs/start/README.md), then the\\n[topology](docs/architecture/controlled-web-ingestion-topology.md),\\n[contracts](docs/reference/contracts.md),\\n[Research contract](docs/reference/research-contract.md), and\\n[evidence index](docs/evidence/README.md).\\n\",\n        \"observed_at\": \"2026-09-13T06:11:53.422272+00:00\",\n        \"secret_scan\": \"Gitleaks rc0 on exact bytes; not proof of absence of every possible secret\",\n        \"content_status\": \"source text; historical observations and document claims are not current execution authority\",\n        \"retrieval\": \"query_graph by document path fragment then query_graph mode=node; body keyword search not implemented by upstream MCP\"\n      },\n      \"content\": \"# Controlled Web Ingestion\\n\\nA policy-bound, evidence-driven ingress capability for explicitly authorized\\npublic web sources. It proves admission, acquires through a replaceable\\nadapter, and emits only a body-redacted receipt. It is not a standing crawler,\\ncontent store, RAG writer or framework showcase.\\n\\n```text\\nintent -> policy -> route -> acquisition -> receipt -> promotion -> bridge -> evidence\\n```\\n\\n## Boundary\\n\\n- Firecrawl is on-demand, disposable and loopback-only; it is one adapter, not\\n  the repository identity.\\n- Crawl4AI, Crawlee, Scrapy plus Trafilatura, and Jina Reader are comparison or\\n  adapter candidates in the benchmark evidence lane.\\n- Raw bodies, HTML, Markdown, raw responses, credentials, private targets and\\n  account state never enter tracked receipts, evidence or Git history.\\n- No default MCP/Agent tool, Hermes/Open WebUI integration, direct RAG sink,\\n  shared listener or persistent crawler is authorized.\\n\\n## Start\\n\\n```bash\\nuv run --locked web-ingest --help\\nuv run --locked python tools/ci/run_tests.py\\nuv run --locked python tools/ci/validate_schemas.py\\n```\\n\\nRead [the start guide](docs/start/README.md), then the\\n[topology](docs/architecture/controlled-web-ingestion-topology.md),\\n[contracts](docs/reference/contracts.md),\\n[Research contract](docs/reference/research-contract.md), and\\n[evidence index](docs/evidence/README.md).\\n\"\n    }\n  }\n}"
+          }
+        ]
+      }
+    }
+  },
+  "caller_failures_preserved": [
+    {
+      "native_tool": "mcp__semantica__query_graph",
+      "arguments": {
+        "mode": "nodes",
+        "query": "web-ingestion-benchmark/README.md"
+      },
+      "observed_error": "unknown mode 'nodes': use node|neighbors|search",
+      "cause": "Caller selected an unsupported mode. The original schema then qualified search and exact-node modes; no source or permission change."
+    },
+    {
+      "caller": "functions.exec scoped result derivation",
+      "observed_error": "ReferenceError: TextEncoder is not defined",
+      "cause": "V8 helper assumption; no tool call, source/config or service effect in that failed derivation."
+    }
+  ],
+  "preimage": {
+    "source_HEAD": "c92325e5d1ea16e11bd5a8e42b2918c813f17990",
+    "source_protected_count": 3142,
+    "source_protected_identity_sha256": "7fa1ec33e3a72310284766af7736a6e9b73924a4ae6004aaef779657eff22471",
+    "physical_library": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+    "library_tracked_noncache_count": 2026,
+    "library_tracked_noncache_identity_sha256": "63fc0994788a645f0b714d2bbb2c4d2407063ec0349fe5da5bc14df01fa37097",
+    "native_skill_rows": 154,
+    "native_agent_rows": 56,
+    "native_skills_json_sha256": "388de0ddee32cdeb5a0d83f3c2c93be951486587b905363adc066cbe31d03bd6",
+    "native_agents_json_sha256": "1296637e53a74b471eeb31131f82159c01ed80596f8b806e0b7a2752dbd7c6bc",
+    "selected_literal_links": 723,
+    "selected_literal_link_identity_sha256": "c6eb3312e205aeb1191c4f31c2c2d0c15866b1a726d090b59f1c286d7f782360",
+    "evidence_parent_inode": 3251130151,
+    "ledger_before_sha256": "750165cd0f7ce276f8d0f3dfb80bc3d0e00455c6e38436c6c9d77edec9c8d2b4",
+    "ledger_before_inode": 3239218289,
+    "read_only": true
+  },
+  "whole_goal_complete": false
+}

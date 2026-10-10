@@ -1,0 +1,30 @@
+{
+  "observed_at_utc": "2026-10-10 10:38:35 UTC",
+  "began_at_utc": {
+    "current_time": "2026-10-10 10:38:23 UTC"
+  },
+  "tool": "mcp__repowise_hermes_readonly__get_context",
+  "arguments": {
+    "targets": [
+      "agent/session_persistence.py::SessionPersistenceMixin"
+    ],
+    "include": [
+      "full_doc"
+    ],
+    "compact": false
+  },
+  "actual_current_native_connection": true,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "tool call error: tool call failed for `repowise-hermes-readonly/get_context`\n\nCaused by:\n    Transport send error: Transport [codex_rmcp_client::event_notification_transport::EventNotificationTransport<rmcp::transport::worker::WorkerTransport<rmcp::transport::streamable_http_client::StreamableHttpClientWorker<codex_rmcp_client::http_client_adapter::StreamableHttpClientAdapter>>>] error: Client error: HTTP request failed: http/request failed: error sending request for url (http://127.0.0.1:21976/mcp)"
+      }
+    ],
+    "isError": true
+  },
+  "accepted_boundary": "The actual current registered consumer cannot send its request to the selected stopped endpoint; this is transport refusal, not configuration removal or an application-level permission response.",
+  "same_tool_baseline_success": true,
+  "no_refusal_retry": true,
+  "whole_goal_complete": false
+}
