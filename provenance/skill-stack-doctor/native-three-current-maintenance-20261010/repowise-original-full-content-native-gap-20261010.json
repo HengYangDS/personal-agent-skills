@@ -1,0 +1,194 @@
+{
+  "record_type": "original-RepoWise-installed-source-full-content-gap-and-official-support-disposition",
+  "observed_at_utc": "2026-10-10T13:27:10Z",
+  "source_preimage_HEAD": "4e857d2db2d11b4f45de9ebe8d9d7e30d9bbb344",
+  "source_owner": "Existing personal-agent-skills source and provenance task",
+  "original_RepoWise_writer_thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+  "question": "Can the original latest-stable RepoWise cover complete long documents without shortening source, changing models, patching the vendor, or adding a second index/controller?",
+  "current_stable_identity": {
+    "official_PyPI": "https://pypi.org/pypi/repowise/0.55.0/json",
+    "official_release": "https://github.com/repowise-dev/repowise/releases/tag/v0.55.0",
+    "version": "0.55.0",
+    "prerelease": false,
+    "draft": false,
+    "wheel_yanked": false,
+    "release_published_at": "2026-10-04T04:40:49Z",
+    "wheel_filename": "repowise-0.55.0-py3-none-any.whl",
+    "wheel_bytes": 6251760,
+    "wheel_SHA256": "5401c57dd3ce4707e876c7ca8e9ebd21a67a9982afbde09bc7d44014937c3eb9",
+    "wheel_read_scope": "Official public wheel verified and inspected in memory only; no download file or installation.",
+    "host_CLI": "/Users/yheng/.local/bin/repowise",
+    "host_native_version_exit": 0,
+    "host_native_version": "repowise, version 0.55.0",
+    "ToolHive_workload": "repowise-hermes-readonly",
+    "original_ToolHive_binary": "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+    "ToolHive_binary_version": "0.50.0",
+    "original_workload_status": "running",
+    "original_workload_endpoint": "http://127.0.0.1:21976/mcp",
+    "container_id": "1f3a1f6b2fd859fd3c292489bf8f241c383fc6a3dea1a53d0279bb834b4aee49",
+    "container_image": "sha256:a9674a541d3e5f5e0d353f1a6d2b1185ed1e805991851e0dbacbe57fad8f25b6",
+    "container_executable": "/opt/uv-tools/repowise/bin/repowise",
+    "container_original_interpreter": "/opt/uv-tools/repowise/bin/python",
+    "container_native_version_exit": 0,
+    "container_native_version": "repowise, version 0.55.0",
+    "version_label_correction": "The host CLI and running workload are both 0.55.0. Historical Codex/client or observation labels containing 0.161.0 do not identify this RepoWise installation. No downgrade, reinstall, or model selection was performed."
+  },
+  "six_complete_original_source_files": {
+    "core/repo_config.py": {
+      "bytes": 17004,
+      "sha256": "77fdfc4c0f71627e0fdd6492f773c9f05f051915d38fd0702c703661a0b490dc"
+    },
+    "cli/providers/embedders.py": {
+      "bytes": 11418,
+      "sha256": "c3306b3ea22c117c79b02078134b261a2790a2d309bf7ba16dfd31fcf910cc1e"
+    },
+    "server/mcp_server/_server.py": {
+      "bytes": 42614,
+      "sha256": "f39191eadbc3ed2ca73c4b3a792869dc985c88d275b4c6c6efc329c0c19d896b"
+    },
+    "core/persistence/vector_store/_base.py": {
+      "bytes": 17716,
+      "sha256": "0a9043afdf7386168d36718368bcad0f99dfb76e377e4001fbdcad8a295d7a24"
+    },
+    "cli/commands/reindex_cmd.py": {
+      "bytes": 17490,
+      "sha256": "9fd5d52b1e43ac02c14be24bdc5e77348337736f49cfdbeba143b6eb5e4346e5"
+    },
+    "cli/commands/generate_cmd/engine.py": {
+      "bytes": 11992,
+      "sha256": "14472751f8530b2cd4066fe168f96885dbd40c88727f8153f09c7b96da8baf83"
+    }
+  },
+  "original_source_comparison": {
+    "host_files_equal_official_wheel": 6,
+    "actual_running_container_files_equal_official_wheel": 6,
+    "each_complete_file_bytes_and_SHA256_match": true,
+    "host_package_root": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise",
+    "container_package_root": "/opt/uv-tools/repowise/lib/python3.12/site-packages/repowise",
+    "no_claim_about_all_package_files_or_private_workload_mounts": true
+  },
+  "native_supported_boundaries": {
+    "embedding_input_cap": {
+      "file": "core/persistence/vector_store/_base.py",
+      "line": 88,
+      "characters": 16000,
+      "helper": "cap_embed_text",
+      "cap_return_line": 120,
+      "effect": "Reports the page, original size, dropped count and cap, then returns the exact prefix."
+    },
+    "evidence_snippet": {
+      "constant_line": 98,
+      "characters": 2000,
+      "original_recipe_line": 202,
+      "effect": "Stored evidence metadata carries the content prefix, not the complete page. This is separate from embedding-input coverage."
+    },
+    "embedding_batch_size": {
+      "constant_line": 79,
+      "pages_per_batch": 16,
+      "original_reindex_option": "--batch-size",
+      "not_a_long_page_splitter": true
+    },
+    "reindex_input_length_recovery": {
+      "file": "cli/commands/reindex_cmd.py",
+      "initial_cap_line": 380,
+      "retry_halving_line": 392,
+      "effect": "Input-length rejection can halve an already capped string. It does not embed the remaining tail. No unchanged reindex was run."
+    },
+    "supported_configuration": "The original dependency matrix, CLI/server embedder factories and package-wide references expose model, dimensionality, provider and generation settings. No consumed setting for the input cap or snippet size was found. Unknown YAML keys being preserved is not proof that a factory consumes them.",
+    "supported_generation": "Original generate --unwritten, --page, --path and --cascade select model-written concept pages. Structural pages refresh through original update. The existing writer retains the 97-template and complete concept/CLI scope.",
+    "dry_run_frontend_effect": "generate_cmd/engine.py creates the engine and initializes/upserts/rehydrates state at lines 106-125 before the dry-run cost gate at line 176. The help's generate-nothing promise is not a zero-state-write contract. Root did not invoke generation or dry-run.",
+    "complete_read_alternatives": "Original export --format json --full and Markdown export retain complete page bodies at their accepted dated scope. Original overview content and file full_doc reads have their existing scoped acceptance; three arbitrary onboarding targets remain unsupported. These alternatives do not prove full semantic embedding coverage.",
+    "latest_stable_upgrade_disposition": "The host and actual workload already use the official current stable release. An unchanged upgrade, larger batch, longer timeout or new model is not a demonstrated repair for this cap."
+  },
+  "original_pure_function_PoC": {
+    "scope": "Original embed_item and iter_embed_chunks with the already public captured How It Works document; no embedder, SQL/vector store, inference, configuration or service operation.",
+    "interpreter": "/Users/yheng/Library/Application Support/uv/tools/repowise/bin/python",
+    "bytecode_write_disabled": true,
+    "source": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/native-cascade-onboarding_how_it_works-v6-20261010T0605Z.md",
+    "source_bytes": 17054,
+    "source_characters": 17054,
+    "source_sha256": "55fb587e295743c768d7274563a411488b15e0a05c9c4d6b63be12e9d5027554",
+    "synthetic_title": "How Hermes Works",
+    "title_is_not_a_claim_about_live_row_metadata": true,
+    "target_path_and_summary": "Empty strings for the bounded pure-function reproduction.",
+    "original_item_characters": 17071,
+    "actual_embedding_input_characters": 16000,
+    "exact_input_prefix": true,
+    "dropped_characters": 1071,
+    "evidence_snippet_characters": 2000,
+    "exact_content_prefix": true,
+    "full_body_embedding": false,
+    "source_changed": false,
+    "native_exit": 0,
+    "original_stderr": "embed_text_truncated page_id=onboarding:how_it_works chars=17071 chars_dropped=1071 cap=16000\n",
+    "production_difference": "The earlier source-owner production report dropped 1,383 characters because its real item contains additional metadata. The 1,071-character pure-function result does not replace or independently verify that private production row.",
+    "not_a_measured_live_semantic_retrieval_failure": true
+  },
+  "retained_caller_failure": {
+    "scope": "One container package-metadata read used system python rather than the executable's original UV interpreter.",
+    "native_exit": 1,
+    "error_type": "importlib.metadata.PackageNotFoundError",
+    "error": "No package metadata was found for repowise",
+    "correction": "Read the exact original executable/shebang, then used /opt/uv-tools/repowise/bin/python. The package and six files matched without installation or any vendor change.",
+    "not_an_upstream_or_workload_failure": true
+  },
+  "official_upstream_disposition": {
+    "prior_reporting_PR": "https://github.com/repowise-dev/repowise/pull/1192",
+    "prior_PR_state": "closed",
+    "prior_PR_merged_at": "2026-07-31T08:23:47Z",
+    "prior_PR_scope": "Adds reporting, explicitly does not fix truncation. Its historical 30,000-character cap does not override this release's 16,000-character code.",
+    "new_support_issue": "https://github.com/repowise-dev/repowise/issues/3302",
+    "number": 3302,
+    "title": "Supported full-coverage path for long-page embeddings without removing safety caps",
+    "author": "HengYangDS",
+    "state_at_readback": "open",
+    "native_create_exit": 0,
+    "native_readback_exit": 0,
+    "complete_remote_body_equal": true,
+    "remote_body_bytes": 3086,
+    "only_allowed_normalization": "Terminal newline; the actual readback retained all 3,086 bytes.",
+    "public_body_prepublication_gitleaks_exit": 0,
+    "no_prompt_environment": "GH_PROMPT_DISABLED=1; GIT_TERMINAL_PROMPT=0; closed stdin.",
+    "caller_deadline_seconds": 20,
+    "deadline_reached": false,
+    "owned_process_terminal": true,
+    "issue_contents": "Public version/source hashes, a generated 17,054-character string reproduction, exact measurements and supported-configuration/native-chunking question. No private source, actual prose body, host path, credential, attachment or source patch.",
+    "support_response_or_feature_delivery_not_claimed": true
+  },
+  "source_and_selection_preflight": {
+    "source_protected_files": 3185,
+    "complete_physical_library_files": 2027,
+    "selected_literal_links": 723,
+    "original_Skills_JSON_sha256": "388de0ddee32cdeb5a0d83f3c2c93be951486587b905363adc066cbe31d03bd6",
+    "original_Agents_JSON_sha256": "1296637e53a74b471eeb31131f82159c01ed80596f8b806e0b7a2752dbd7c6bc",
+    "new_managers_or_controllers": false,
+    "source_payload_or_consumer_choice_changes": false,
+    "private_body_or_credential_read": false
+  },
+  "unproved": [
+    "Native full-body embedding coverage, long-page retrieval aggregation and its real useful-task behavior.",
+    "Remaining 97 module templates, complete CLI/concept coverage and three onboarding MCP reads.",
+    "Hermes changed-content, command catalog, real identity/argument consent and useful retained-session final.",
+    "Actual source/vector rollback and release of the existing consumer-bound recovery.",
+    "ETHOS installed-product and MEMORY remaining consumer/source transition; all eight goal groups remain required."
+  ],
+  "next_action": "Existing sole writer advances original supported content generation after exact state/recovery binding and caller deadline; Root accepts only changed complete public receipts. Track official issue3302 for a supported full-coverage route. Do not shorten documents, patch source, add another index, change models or replay closed lifecycle trials.",
+  "review_date_utc": "2026-10-11",
+  "local_source_publication_and_exact_stage_cleanup": "Not yet asserted by this prepublication receipt; native terminal results remain in the existing conversation rather than a recursive receipt commit.",
+  "whole_goal_complete": false,
+  "batch_prepublication_acceptance": {
+    "all3185protected_source_files_equal": true,
+    "all2027physical_library_files_equal": true,
+    "all723literal_links_equal": true,
+    "original_native_inventory_hashes_unchanged": true,
+    "all_eight_outcome_headings_and_other_headings_preserved": true,
+    "original_native_fmt_check_fmt_exits": [
+      0,
+      0,
+      0
+    ],
+    "formatter_output_unchanged": true,
+    "no_Skill_or_consumer_payload_changes": true,
+    "signed_source_publication_and_exact_cleanup_not_yet_claimed": true
+  }
+}

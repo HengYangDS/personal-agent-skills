@@ -254,6 +254,19 @@ Hermes Agent remains the sole original RepoWise/MCP configuration and lifecycle 
 
 The existing complete public CLI export is a qualified alternative, not four-tool MCP equivalence. Do not repeat unsupported arbitrary onboarding targets or add a page-reader wrapper, annotation patch, second index, controller or vendor modification. Keep all 97 unwritten templates, missing concept/main-entry coverage, full-body embedding, real consent and useful retained-Agent final open. Root verifies changed safe-public native receipts and permitted original GUI observations; no image or native metadata alone proves same-session content refresh or actual consent. Preserve the failed useful task and one native Stop without resubmitting it or changing profile/model.
 
+The [original full-content support review](skill-stack-doctor/native-three-current-maintenance-20261010/repowise-original-full-content-native-gap-20261010.json)
+binds both the actual UV CLI and running ToolHive image to current stable RepoWise 0.55.0,
+with six complete contract files equal to the official wheel. The original pure-function
+reproduction keeps the complete 17,054-character public document but passes only 16,000 of
+its 17,071-character embedding item; its 1,071-character loss and 2,000-character snippet
+are not full coverage or the earlier production-row measurement. No consumed cap/snippet
+override or native long-page splitter was found; reindex batch size and input-halving
+recovery do not repair the tail. [Official support issue #3302](https://github.com/repowise-dev/repowise/issues/3302)
+is open and fully read back, not an implemented fix. The sole writer continues original
+`generate --unwritten`/scoped content work only after exact recovery and dry-run pre-effect
+binding; Root does not generate, reindex, change models/configuration, patch the vendor
+or replay lifecycle. Complete coverage remains required, with review on 11 October UTC.
+
 The accepted Semantica source-read remains dated; preboot continuity and actual warm-user behavior are separate. ToolHive remains primary, named backups remain candidates, and Qwen/Cursor stay intentionally unused. MEMORY owns its existing native lifecycle, exact recovery and production-page/official-source work. Every deferred recovery keeps its exact consumer, next native action and 2026-10-11 UTC review; required failures survive a later success.
 
 ### One native task-artifact completion contract
