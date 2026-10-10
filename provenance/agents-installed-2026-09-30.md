@@ -11,10 +11,14 @@ The accepted Agent Reach single-file update leaves nine complete publisher files
 - **Hermes:** the original retained-session full reader/withdrawal/refusal/restoration and current Desktop package are accepted at their exact boundaries. Command-catalog refresh, changed-content invocation, useful task, real MCP consent and live recovery remain with the sole Hermes owner; [complete warm-reader evidence](native-stable-currency-20261006.json#native_20261010_original_warm_Hermes_reader_and_independent_maintenance_acceptance) does not prove those missing effects. Its latest reported locked-screen state holds the dependent GUI operation only; no unlock loop, new user session or cache reset.
 - **RepoWise:** the original full-index attempt remains terminal at exit 124.
   The bounded current-source repair and bilingual searches remain accepted.
-  Original four-concept generation writes all four selected complete bodies
-  for `5ccb59b09523`; 97 pages remain unwritten. [Independent full-body review](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-four-body-semantic-rejection.json)
-  rejects remaining Desktop transport ambiguity, the guessed PortableGit
-  identity and missing whole CLI lifecycle coverage. The four HTTP 404 embedding
+  Original four-concept generation wrote all four selected complete bodies
+  for `5ccb59b09523`; 97 pages remain unwritten. Its [independent full-body review](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-four-body-semantic-rejection.json)
+  remains historical failure evidence. The later [two-page complete review and
+  supported native English-style qualification](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-semantic-and-style-acceptance.json)
+  accept corrected PortableGit, GitHub and skills.sh descriptions at those
+  exact source boundaries, but reject the merged messaging/frontend Gateway,
+  PM-as-Agent-entry claim and Chinese operational prose. No complete CLI
+  lifecycle or generated English quality is inferred. The four HTTP 404 embedding
   failures are now repaired by the [original scoped native operation](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-native-repair-recovery-acceptance.json);
   complete current overview availability and scratch recovery are accepted at
   their exact public-read boundaries, not generated accuracy or search ranking.
@@ -126,6 +130,30 @@ private stores. Actual registered `get_overview(include=["content"])` returns th
 exact complete 9,394-byte essay; the earlier empty-argument call returned only a
 1,495-byte summary and is preserved separately. Complete prose availability is
 not semantic quality, full-index readiness or current warm-Codex discovery.
+
+The later original two-page generation exits 0 in 273.768 seconds and preserves
+complete overview v4 (9,170 bytes) and Key Concepts v3 (5,432 bytes). The
+[complete new originals, source-grounded rejection and native English-style
+qualification](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-semantic-and-style-acceptance.json)
+close the guessed PortableGit and missing GitHub/skills.sh description gaps,
+not the whole semantic requirement. The overview still merges the messaging
+runner with frontend JSON-RPC, and Key Concepts treats package-maintenance
+`pm/cli.py` as an Agent-work entry; both complete bodies remain Chinese.
+Two dependents are marked stale and 97 pages remain unwritten. The owner's
+apparent four-vector mismatch was a caller comparison of embedding text against
+content-only snippets; its failed receipt and corrected original recipe are both
+preserved. Root independently matches both changed complete-body prefixes;
+numeric-vector and other-row preservation remain owner-reported. The installed
+original `english-source` resolver and both prompt assemblies match the public
+owner receipts at fingerprint `88f5cd78be1f0f69`; the original dry-run plans only
+two changed pages with no cascade or model/provider change. This supported
+configuration is not generated-quality or new actual-MCP response acceptance.
+An earlier broad Root inventory erroneously read and hashed two retained
+recovery bundles. It performed no store query, archive extraction or file write;
+the original custodian was informed. This batch uses an exact public-result
+allowlist, does not republish those private digests and does not claim private
+store acceptance from that read.
+
 Native overview/key-concept complete-source
 selection is qualified without increasing the 48,000-token evidence budget;
 the separate How It Works qualification proves only complete boundary inputs,
@@ -149,10 +177,12 @@ Persistent current-user cutover, shared loaded-code replacement, all-project con
 Hermes Agent remains the sole existing RepoWise/MCP configuration writer.
 Review 2026-10-10: the exact four-vector repair, full current overview response
 and native scratch recovery/cleanup are now closed at their declared boundaries.
-MEMORY has released its native cutover request. The original writer proceeds
-with only necessary changed overview/key-concept inputs using the qualified
-complete source owners, then publishes full changed bodies for independent
-semantic review. No old lifecycle is repeated.
+MEMORY has released its native cutover request. Complete overview v4 and Key
+Concepts v3 are now independently reviewed and remain semantically rejected.
+The original writer owns the supported `english-source` changed-input batch,
+then supplies complete new bodies and current actual-response/vector evidence.
+Root qualifies their English prose and distinct messaging/frontend/PM owners;
+it does not repeat accepted vector repair, recovery or service lifecycle.
 Preserve `getting_started`; do not re-run unchanged How It Works until a genuinely
 broader original flow/tour or supported native scope is qualified. Its current
 CUA trace is explicitly subsystem-only. Keep 97 unwritten pages, source quality,

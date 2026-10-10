@@ -1,0 +1,59 @@
+{
+  "observed_at_utc": "2026-10-09T23:55:26.326354+00:00",
+  "scope": "Original installed native custom-style resolver plus original prompt assembly; no model, vendor, private-store or credential change",
+  "config_path": "/Users/yheng/.hermes/hermes-agent/.repowise/config.yaml",
+  "config_preimage_sha256": "63c7f64a4f1d66f3a6fbb626a7d87a61ff2ae4f725c441724ab9f14c527a8950",
+  "config_after_sha256": "bf3e11b99c84d3322c43416add66c3374809e6edf6a17d827789713e890b3a10",
+  "style_path": "/Users/yheng/.hermes/hermes-agent/.repowise/styles/english-source/style.yaml",
+  "style_sha256": "1a00db961f4fae0a3450448848263e9b4f5162f680b859b14a7ce56101af51fc",
+  "style_mode": "0o644",
+  "native_style_fingerprint": "88f5cd78be1f0f69",
+  "native_prompts": {
+    "repo_overview": {
+      "original_system_prompt_sha256": "adb5357332eb0461e7b974c72a6a4c5237bc2c2be75c00d06b5498c76d75d262",
+      "explicit_English_instruction_present": true,
+      "native_user_prefix_fingerprint": "88f5cd78be1f0f69",
+      "onboarding_style_applied": false
+    },
+    "onboarding": {
+      "original_system_prompt_sha256": "67495b91eed22f4b61465020e80d2a46086314efe968dc6d75becd5b3cda343b",
+      "explicit_English_instruction_present": true,
+      "native_user_prefix_fingerprint": "88f5cd78be1f0f69",
+      "onboarding_style_applied": true
+    }
+  },
+  "unrelated_config_and_mode_ownership_preserved": true,
+  "page_inputs": {
+    "token_budget": 48000,
+    "files": {
+      "repo_overview": [
+        "apps/desktop/src/api/client.ts",
+        "README.md",
+        "hermes_cli/subcommands/gateway.py",
+        "tui_gateway/entry.py"
+      ],
+      "onboarding/getting_started": [
+        "README.md",
+        "package.json",
+        "scripts/run_tests.sh"
+      ],
+      "onboarding/how_it_works": [
+        "apps/shared/src/json-rpc-channel.ts",
+        "agent/session_persistence.py",
+        "agent/memory_provider.py"
+      ],
+      "onboarding/key_concepts": [
+        "agent/memory_provider.py",
+        "tools/skills_hub_skillssh.py",
+        "toolsets.py",
+        "agent/session_persistence.py",
+        "tools/skills_hub_github.py",
+        "pm/packages.py"
+      ]
+    }
+  },
+  "original_reader_completeness_preview": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-original-style-and-transport-preview-20261010T0000Z.json",
+  "model_generation_not_run": true,
+  "actual_output_acceptance": false,
+  "whole_goal_complete": false
+}

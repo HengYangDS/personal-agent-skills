@@ -1,0 +1,74 @@
+{
+  "observed_at_utc": "2026-10-09T23:54:25.434697+00:00",
+  "dry_run": true,
+  "scope": "Supported original repository-style and complete source-evidence configuration; no vendor/provider/runtime change",
+  "source": "/Users/yheng/.hermes/hermes-agent/.repowise/config.yaml",
+  "config_preimage_sha256": "63c7f64a4f1d66f3a6fbb626a7d87a61ff2ae4f725c441724ab9f14c527a8950",
+  "exact_style_parent": "/Users/yheng/.hermes/hermes-agent/.repowise/styles/english-source",
+  "exact_style_target": "/Users/yheng/.hermes/hermes-agent/.repowise/styles/english-source/style.yaml",
+  "original_native_custom_style_schema": {
+    "name": "english-source",
+    "description": "Complete English source-grounded documentation.",
+    "system_note": "Write all documentation prose in English. Keep code, file paths and symbol names unchanged. Use complete paragraphs rather than compressed notes. Distinguish separately named runtimes and transports instead of merging them. Do not promote a static graph path to an executed lifecycle without supporting source evidence.",
+    "onboarding_condenses": true,
+    "style_version": 1
+  },
+  "necessity": "Actual English-configured native outputs remain Chinese; original English branch adds no explicit English instruction. Existing native custom styles supply an explicit stable prompt with a source-cache fingerprint.",
+  "controlled_fields": [
+    "wiki_style",
+    "generation_context.files.repo_overview"
+  ],
+  "preserved_fields": [
+    "editor_files",
+    "distill",
+    "hooks",
+    "max_file_pages",
+    "embedder",
+    "embedding_model",
+    "language"
+  ],
+  "key_concepts_inputs_preserved": true,
+  "complete_source_selection": {
+    "estimated_tokens": 15403,
+    "budget": 23999,
+    "files": [
+      {
+        "path": "apps/desktop/src/api/client.ts",
+        "bytes": 15183,
+        "sha256": "59689ef1367065744e58b56fce35ce128b40ed9afec9c381bb56e5cb16900e6b",
+        "complete": true
+      },
+      {
+        "path": "README.md",
+        "bytes": 16924,
+        "sha256": "c8c3009b1cf6e8d6e48e96a9b4c549d9ab0c86fdaffd91b19f3e9d9b37d93d9d",
+        "complete": true
+      },
+      {
+        "path": "hermes_cli/subcommands/gateway.py",
+        "bytes": 12247,
+        "sha256": "0a01f63817e8ee168f657f60f77c38d01852718ac87308f7e420ebdce0427a02",
+        "complete": true
+      },
+      {
+        "path": "tui_gateway/entry.py",
+        "bytes": 16906,
+        "sha256": "be1da5978e6b85847658f2e5f7a2d2578e04329ef9056c092e4fed2ec92e6273",
+        "complete": true
+      }
+    ],
+    "skipped": [],
+    "truncated": false
+  },
+  "selected_pages": [
+    "repo_overview:hermes-agent",
+    "onboarding:onboarding/key_concepts"
+  ],
+  "cascade": "none",
+  "provider": "claude_cli",
+  "model": "claude-opus-5-5",
+  "embedding": "ollama/qwen3-embedding:8b/4096",
+  "rollback": "Restore original two config fields with save_config_partial and remove exact style only after consumer release; current SQLite/Lance preimage retained",
+  "removal_condition": "First equivalent original stable English behavior with exact actual-consumer acceptance or explicit withdrawal",
+  "whole_goal_complete": false
+}

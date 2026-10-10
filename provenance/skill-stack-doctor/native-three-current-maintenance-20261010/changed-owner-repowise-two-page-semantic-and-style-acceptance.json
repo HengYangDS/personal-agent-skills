@@ -1,0 +1,307 @@
+{
+  "record_type": "Changed two-page complete original preservation, selective semantic rejection and supported original English-style qualification",
+  "at_utc": "2026-10-10T00:06:17.828183+00:00",
+  "source_preimage_HEAD": "5d1f6bccbe4cf5b9c31fba0703386d9167dee0b0",
+  "sole_RepoWise_native_writer": "019f73f9-9810-7360-ae11-9a4068acf718",
+  "read_only_preflight": {
+    "target_parent": "/Users/yheng/projects/personal-agent-skills/provenance/skill-stack-doctor/native-three-current-maintenance-20261010",
+    "target_parent_inode": 3251130151,
+    "exact_public_sources": 12,
+    "all_targets_were_absent": true,
+    "preserved": "Publisher packages, existing receipts, user sessions, services, private stores and all nonselected siblings; recovery bundles excluded from this copy batch",
+    "controlled_progress_file": "provenance/agents-installed-2026-09-30.md",
+    "deletions": []
+  },
+  "changed_original_pages": [
+    {
+      "page_id": "repo_overview:hermes-agent",
+      "version": 4,
+      "bytes": 9170,
+      "sha256": "668e858ad323ef5abed34711004a9cf45707900388080c17fb5489aecec0ab49",
+      "complete_body_read": true,
+      "native_content_only_first2000chars_snippet_equal": true,
+      "snippet_sha256": "1e1f99da968f1f0a4739da08431349ef445442bc907b0a7c4da95b8bf0699e02",
+      "semantic_acceptance": false
+    },
+    {
+      "page_id": "onboarding:onboarding/key_concepts",
+      "version": 3,
+      "bytes": 5432,
+      "sha256": "861461c2d39d43443b8bfa6d5648d79ea42110867522f3029a0a89e497ec2274",
+      "complete_body_read": true,
+      "native_content_only_first2000chars_snippet_equal": true,
+      "snippet_sha256": "da460ea1656486df38e5ff4d326cae32737f4af46a1f07324fd1f0432461f37e",
+      "semantic_acceptance": false
+    }
+  ],
+  "native_generation": {
+    "owner_reported_exit": 0,
+    "elapsed_seconds": 273.768,
+    "owned_PID": 37943,
+    "owned_PID_currently_absent": true,
+    "provider": "claude_cli",
+    "model": "claude-opus-5-5",
+    "unchanged_generation_config_sha256": "63c7f64a4f1d66f3a6fbb626a7d87a61ff2ae4f725c441724ab9f14c527a8950",
+    "pages_written": 2,
+    "unwritten_pages": 97,
+    "dependents_marked_stale": 2,
+    "embed_failures_in_complete_log": false
+  },
+  "independently_source_checked_improvements": [
+    {
+      "subject": "Git",
+      "finding": "The new concept correctly identifies the optional Windows-only BinaryPackage/PortableGit bash.exe contract and deliberate POSIX system-Git gap.",
+      "source": "pm/packages.py:648-667"
+    },
+    {
+      "subject": "GitHubSource",
+      "finding": "The new concept correctly describes GitHub Contents/Trees acquisition rather than inventing a CLI downloader.",
+      "source": "tools/skills_hub_github.py:204,407,443,567"
+    },
+    {
+      "subject": "SkillsShSource",
+      "finding": "The new concept separates skills.sh discovery/sitemap from delegated GitHub acquisition.",
+      "source": "tools/skills_hub_skillssh.py:9,21,61-62,80-81,121-149"
+    },
+    {
+      "subject": "Desktop/TUI transports",
+      "finding": "Overview architecture distinguishes Desktop HTTP plus WebSocket from TUI spawned stdio or attached WebSocket; its separate Gateway concept still contradicts these boundaries.",
+      "source": "tui_gateway/entry.py:36-43; tui_gateway/server.py:229-235"
+    }
+  ],
+  "remaining_semantic_rejection": [
+    {
+      "page": "repo_overview:hermes-agent",
+      "claim": "The Gateway concept merges TUI, Desktop, Web and messaging platforms into one JSON-RPC process.",
+      "contradiction": "Messaging runner and frontend RPC are separate named entry/transport owners.",
+      "source": [
+        "README.md:115,147",
+        "gateway/run.py:1-4",
+        "tui_gateway/entry.py:36-43",
+        "tui_gateway/server.py:229-235"
+      ]
+    },
+    {
+      "page": "onboarding:onboarding/key_concepts",
+      "claim": "The opening treats pm/cli.py as a work boundary that converges into the Agent loop.",
+      "contradiction": "PM CLI owns lock/install/repair/env/doctor/gc/bundle package maintenance, not a conversational Agent entry.",
+      "source": [
+        "pm/cli.py:1",
+        "pm/cli.py:800-844"
+      ]
+    },
+    {
+      "pages": [
+        "repo_overview:hermes-agent",
+        "onboarding:onboarding/key_concepts"
+      ],
+      "finding": "Both complete new operational bodies are predominantly Chinese; language=en did not enforce English."
+    },
+    {
+      "page": "onboarding:onboarding/how_it_works",
+      "finding": "The retained original CUA/Langfuse subsystem trace is not a whole CLI-to-agent-to-tools-to-persistence lifecycle; this batch neither regenerates nor upgrades that acceptance."
+    }
+  ],
+  "owner_vector_caller_correction": {
+    "failed_report_preserved": true,
+    "false_mismatch_cause": "Title/summary-prefixed embedding input was compared with the native content-only stored snippet.",
+    "all_four_current_owner_report": true,
+    "owner_reported_dimensions": 4096,
+    "owner_reported_finite_nonzero": true,
+    "other15882_preserved_owner_report": true,
+    "independent_scope": "Only exact complete public body-prefix hashes are independently checked; no live/private vector or numeric table read was performed for this acceptance."
+  },
+  "supported_original_style": {
+    "native_python": "/Users/yheng/Library/Application Support/uv/tools/repowise/bin/python",
+    "repo_path": "/Users/yheng/.hermes/hermes-agent",
+    "style_path": "/Users/yheng/.hermes/hermes-agent/.repowise/styles/english-source/style.yaml",
+    "style_sha256": "1a00db961f4fae0a3450448848263e9b4f5162f680b859b14a7ce56101af51fc",
+    "selected_config_sha256": "bf3e11b99c84d3322c43416add66c3374809e6edf6a17d827789713e890b3a10",
+    "native_resolver": "english-source",
+    "is_builtin": false,
+    "native_fingerprint": "88f5cd78be1f0f69",
+    "onboarding_condenses": true,
+    "prompt_assembly": {
+      "repo_overview": {
+        "explicit_English_instruction_present": true,
+        "native_system_prompt_sha256": "adb5357332eb0461e7b974c72a6a4c5237bc2c2be75c00d06b5498c76d75d262",
+        "native_prefix": "<!-- repowise-style:english-source fp:88f5cd78be1f0f69 -->\n\n"
+      },
+      "onboarding": {
+        "explicit_English_instruction_present": true,
+        "native_system_prompt_sha256": "67495b91eed22f4b61465020e80d2a46086314efe968dc6d75becd5b3cda343b",
+        "native_prefix": "<!-- repowise-style:english-source fp:88f5cd78be1f0f69 -->\n\n"
+      }
+    },
+    "native_generate_dry_run_owner_exit": 0,
+    "native_generate_dry_run_owner_elapsed_seconds": 94.123,
+    "Root_model_calls": 0,
+    "vendor_modification": false,
+    "generation_accuracy_not_yet_accepted": true
+  },
+  "current_source_contracts": [
+    {
+      "source_root": "/Users/yheng/.hermes/hermes-agent",
+      "path": "README.md",
+      "bytes": 16924,
+      "sha256": "c8c3009b1cf6e8d6e48e96a9b4c549d9ab0c86fdaffd91b19f3e9d9b37d93d9d"
+    },
+    {
+      "source_root": "/Users/yheng/.hermes/hermes-agent",
+      "path": "gateway/run.py",
+      "bytes": 326667,
+      "sha256": "a3f05d3b91ed23fdab2946c050619cce822b8c483e6f5dde75cf17c11e8a5ffe"
+    },
+    {
+      "source_root": "/Users/yheng/.hermes/hermes-agent",
+      "path": "tui_gateway/entry.py",
+      "bytes": 16906,
+      "sha256": "be1da5978e6b85847658f2e5f7a2d2578e04329ef9056c092e4fed2ec92e6273"
+    },
+    {
+      "source_root": "/Users/yheng/.hermes/hermes-agent",
+      "path": "tui_gateway/server.py",
+      "bytes": 200452,
+      "sha256": "935fed31d721d0b21cb93854fead9c1d9f9519e518474c0179c715294ed1e8d6"
+    },
+    {
+      "source_root": "/Users/yheng/.hermes/hermes-agent",
+      "path": "pm/cli.py",
+      "bytes": 38367,
+      "sha256": "854ab5b55fae4333a247fcf135832a6e60d672c8a31d40add32dfb668065c5e1"
+    },
+    {
+      "source_root": "/Users/yheng/.hermes/hermes-agent",
+      "path": "pm/packages.py",
+      "bytes": 55574,
+      "sha256": "54c4b99dee9f713e0b4514f10d2e157b47c05015f690a999c99bcd4cc21e585c"
+    },
+    {
+      "source_root": "/Users/yheng/.hermes/hermes-agent",
+      "path": "tools/skills_hub_github.py",
+      "bytes": 32238,
+      "sha256": "dc60b9f64c0e25995615aebc7013690576dd99b231649f9e2f31d2ec72c1a02d"
+    },
+    {
+      "source_root": "/Users/yheng/.hermes/hermes-agent",
+      "path": "tools/skills_hub_skillssh.py",
+      "bytes": 18773,
+      "sha256": "ce7aa69ba3a09ec78fc870733fc5b5557adccd08bc57b2ebed8a22919a6d31ec"
+    }
+  ],
+  "complete_public_manifest": [
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-complete-repo_overview-hermes-agent-20261009T2355Z.md",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-overview-v4.md",
+      "bytes": 9170,
+      "sha256": "668e858ad323ef5abed34711004a9cf45707900388080c17fb5489aecec0ab49",
+      "mode": "0644"
+    },
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-complete-onboarding-onboarding-key_concepts-20261009T2355Z.md",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-concepts-v3.md",
+      "bytes": 5432,
+      "sha256": "861461c2d39d43443b8bfa6d5648d79ea42110867522f3029a0a89e497ec2274",
+      "mode": "0644"
+    },
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-complete-page-readback-20261009T2355Z.json",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-owner-full-readback.json",
+      "bytes": 14970,
+      "sha256": "874d1fae7be94233875d917b2b4c8ee41201c6a4afd6445da138c0f128b33081",
+      "mode": "0644"
+    },
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-changed-input-generate-result-20261009T2348Z.json",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-native-generation-result.json",
+      "bytes": 1066,
+      "sha256": "3bdef86259505f848c269d29642cc79e240ecabc760b097b5ead3f854eb5708b",
+      "mode": "0644"
+    },
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-changed-input-generate-20261009T2348Z.log",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-native-generation.log",
+      "bytes": 15297,
+      "sha256": "a2666dc9551c4fa882d48e7d910295b6dc6563a55139dcb5ebfe00b0ff981af0",
+      "mode": "0644"
+    },
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-new-vector-readback-20261010T0002Z.json",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-owner-vector-caller-failure.json",
+      "bytes": 1725,
+      "sha256": "b12b22e22145bcdba9d5d8340a477f84a6c57a30ba66d4e111cb8a3506d022e8",
+      "mode": "0644"
+    },
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-vector-exact-native-recipe-accepted-20261010T0004Z.json",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-owner-vector-corrected.json",
+      "bytes": 1795,
+      "sha256": "14b90ecc9a597bcf30a846717741c82f787edcec39dafc54b8cdb140394e92b3",
+      "mode": "0644"
+    },
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-original-style-and-transport-preview-20261010T0000Z.json",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-owner-style-preview.json",
+      "bytes": 3138,
+      "sha256": "4b35e4b0b38fe7b248ce7b7d8114ff94d8be4fdd13980ebec4225e80bc8a990f",
+      "mode": "0644"
+    },
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-original-style-installed-resolver-accepted-20261010T0000Z.json",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-owner-style-resolver.json",
+      "bytes": 2540,
+      "sha256": "93a87fa9e2ecfe6857a1f05f4a401f5b7904d99c8dc83e22218d011deab4631d",
+      "mode": "0644"
+    },
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-original-English-style-dry-run-20261010T0004Z.json",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-owner-style-generation-dry-run.json",
+      "bytes": 1139,
+      "sha256": "6b25297da6a2b012cc4897b6505434b7cc7b91ad3f79e85ae33a9f1b49e5e6b0",
+      "mode": "0644"
+    },
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-original-English-style-dry-run-20261010T0004Z.stdout",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-owner-style-generation-dry-run.stdout",
+      "bytes": 394,
+      "sha256": "ebc3f1268f4f3fe9d3f060c88634fa3507fbdc9b2768670ceccc16acc98be1b7",
+      "mode": "0644"
+    },
+    {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-original-English-style-dry-run-20261010T0004Z.stderr",
+      "durable_path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-two-page-owner-style-generation-dry-run.stderr",
+      "bytes": 351,
+      "sha256": "4681024e18b4551917108debf217ee59fc022173d247c28826bdc1d909925004",
+      "mode": "0644"
+    }
+  ],
+  "scope_violation_disclosure": {
+    "operation": "An earlier broad native-two-concept* inventory erroneously read and SHA-256-hashed two retained recovery bundles.",
+    "affected_exact_names": [
+      "native-two-concept-current-recovery-20261009T2348Z.db",
+      "native-two-concept-current-vector-recovery-20261009T2348Z.tar"
+    ],
+    "script_writes": false,
+    "SQL_queries_or_archive_extraction": false,
+    "private_digests_not_republished_here": true,
+    "owner_informed": true,
+    "next_boundary": "No further recovery/private-store reads; exact public allowlist only. Original custodian retains impact and preservation authority."
+  },
+  "unproved": [
+    "New two-page actual MCP complete-response equality",
+    "Generated English/transport/PM semantic quality",
+    "Whole-index freshness/provenance",
+    "Real per-call consent and warm-Codex discovery"
+  ],
+  "next_executable_action": "Original writer completes only the materially changed supported English/source-input generation and returns complete new bodies plus original current-response/vector evidence. Root reviews actual semantics without repeating accepted service/recovery trials.",
+  "review_date": "2026-10-10",
+  "native_staged_diff_check": {
+    "initial_exit": 2,
+    "exact_failure": "The complete captured overview v4 has an upstream blank line at EOF.",
+    "disposition": "Preserve complete original bytes. Captured originals are excluded from operational formatting; apply spacing checks only to declared owned operational inputs.",
+    "original_body_was_not_modified": true
+  },
+  "no_disposable_resources_created": true,
+  "parent_inode_preserved": 3251130151,
+  "whole_goal_complete": false
+}

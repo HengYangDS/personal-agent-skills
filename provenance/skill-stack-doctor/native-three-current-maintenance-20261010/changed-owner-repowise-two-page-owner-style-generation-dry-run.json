@@ -1,0 +1,30 @@
+{
+  "observed_at_utc": "2026-10-09T23:58:40.074891+00:00",
+  "command": [
+    "/Users/yheng/.local/bin/repowise",
+    "generate",
+    "/Users/yheng/.hermes/hermes-agent",
+    "--page",
+    "repo_overview:hermes-agent",
+    "--page",
+    "onboarding:onboarding/key_concepts",
+    "--cascade",
+    "none",
+    "--provider",
+    "claude_cli",
+    "--model",
+    "claude-opus-5-5",
+    "--concurrency",
+    "1",
+    "--yes",
+    "--dry-run"
+  ],
+  "exit": 0,
+  "deadline_reached": false,
+  "elapsed_seconds": 94.123,
+  "stdout": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-original-English-style-dry-run-20261010T0004Z.stdout",
+  "stderr": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-two-concept-original-English-style-dry-run-20261010T0004Z.stderr",
+  "source_config_sha256": "bf3e11b99c84d3322c43416add66c3374809e6edf6a17d827789713e890b3a10",
+  "no_generation": true,
+  "whole_goal_complete": false
+}
