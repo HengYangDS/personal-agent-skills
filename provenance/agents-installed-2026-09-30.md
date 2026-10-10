@@ -407,6 +407,30 @@ The [changed global npm 12.2.0 original-owner delivery](skill-stack-doctor/nativ
 
 The [later fresh-catalog two-package original stable acceptance](skill-stack-doctor/native-three-current-maintenance-20261010/current-Mole-CC-stable-independent-review-20261010.json) closes Mole 1.59.1 and CC Switch 4.0.7 after the original owner refreshed Brew. Root independently compares all 84 Mole archive-manifest identities and nine complete signed CC App identities against the actual installed files, original modes and links; only original Brew prefix relocation, SBOM enrichment and native symlink normalization explain publisher/install differences. Original Mole version, current CC strict/deep signature and no-running-process control pass. The first partial upgrade/image collision and exact device-eject correction remain complete; no unchanged failure was retried. Five exact candidate files, two directories, old Mole keg and owned image device are independently absent. Brew greedy outdated/Doctor/MAS and 308 unchanged private metadata records remain source-owner claims from the complete safe-public receipt; Root does not read restricted state. CC 4.0.6 official DMG and older first-use recovery remain bound to unaccepted first launch/state/route recovery. This closes these two stable patch upgrades and their disposable residue, not non-Brew/guest/project currency or the full workstation goal.
 
+The [original nine-stable native upgrade independent acceptance](skill-stack-doctor/native-three-current-maintenance-20261010/current-nine-stable-native-independent-review-20261011.json)
+closes the installed payload and released-residue checks for Context7 4.3.0,
+ImageMagick 7.1.2-33, OMP 18.8.9, pkgconf 3.0.8, pnpm 12.11.2, pycparser 3.11,
+pydantic 2.14.0, skills 1.7.2 and wxWidgets 3.2.12. All fourteen original terminal
+evidence bodies match their declared hashes. Complete installed eight-bottle
+files, modes and literal links match the original qualified assay; native prefix,
+SBOM and signed Mach-O relocation are explicit, not untouched publisher bytes.
+The entire 205,765,664-byte OMP executable equals the official stable asset and
+passes strict signature verification. Original pnpm cold-pin/offline frozen-lock
+and selected Python consumer results are read completely without replay.
+Eight old kegs, eight exact downloads, eight native cache aliases and the original
+fixture are absent. Context7 4.2.0 and its original current bottle remain bound to
+the original useful warm documentation and consumer-release condition; the
+registered docs call returns Monthly quota exceeded, so useful warm acceptance
+remains open and is not retried. The cached native Brew outdated list is empty,
+not a complete non-Brew/project/guest currency verdict. Eleven inherited OMP and
+three pnpm advisory identities remain; no new identity or risk exception is
+reported, and no vulnerability-free or compiled-transitive claim is made.
+The same 991 source Skill files, physical library, IDs and 723 choices remain;
+live retained-state rollback, all-Agent compatibility and the eight whole-goal
+outcomes stay open. Fleet owns the remaining native consumer action and recovery
+release, reviewed on 2026-10-11 UTC; no second manager, source patch or session
+change is introduced.
+
 #### Owner and next executable action
 
 Existing Fleet/native owners handle still-required current Claude GUI/lifecycle, supported main Codex MCP refresh, retained old runtimes and active iTerm.
