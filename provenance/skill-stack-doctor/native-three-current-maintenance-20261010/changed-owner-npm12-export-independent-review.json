@@ -1,0 +1,111 @@
+{
+  "record_type": "Independent installed official npm payload and public native-export metadata acceptance; exact known limits retained",
+  "observed_at_utc": "2026-10-10T02:56:23.582464+00:00",
+  "preimage_HEAD": "e41886b96fadac0852f7eca06ad01003541e026a",
+  "npm12": {
+    "original_current_owner": "Existing npm global prefix /opt/homebrew/lib/node_modules/npm; Homebrew Node untouched",
+    "complete_official_payload_files": 1942,
+    "payload_tar_integrity": "sha512-ZsJjKpTnlmSXOLLXiU1xDCzC4Wlok4IwZmh/aw2KUuXytU7q6qMv/cUT7MoeSf95Slwuw/lRXYefGzGCspHPNQ==",
+    "all_complete_original_payload_bytes_modes_equal": true,
+    "payload_path_union_complete": true,
+    "extra_original_native_config": {
+      "path": "/opt/homebrew/lib/node_modules/npm/npmrc",
+      "bytes": 21,
+      "mode": "0o644",
+      "uid": 501,
+      "gid": 80,
+      "inode": 3254594251,
+      "contents_read_or_hashed": false,
+      "historical_body_equality_unproved": true
+    },
+    "prior_strict_union_assertion_preserved": {
+      "exit": 1,
+      "failure": "AssertionError: (1943, 1942, ['npmrc'])",
+      "diagnosis": "Payload equality had passed; overall directory union includes a protected native configuration carrier. No npmrc contents were read or hashed, no reinstallation was performed."
+    },
+    "current_actual_versions": [
+      {
+        "native_executable": "/opt/homebrew/bin/npm",
+        "version": "12.2.0",
+        "exit": 0
+      },
+      {
+        "native_executable": "/opt/homebrew/bin/npx",
+        "version": "12.2.0",
+        "exit": 0
+      },
+      {
+        "native_executable": "/opt/homebrew/opt/node/bin/npm",
+        "version": "12.2.0",
+        "exit": 0
+      }
+    ],
+    "four_literal_links_match_original_native_acceptance": true,
+    "other_global_public_manifests_preserved": 9,
+    "protected_Hermes_constraint_files_preserved": 4,
+    "original_native_consumer_report": "Offline lock/script/global metadata/project package-name calls accepted by owner; not replayed by Root",
+    "advisory_delta": {
+      "baseline": "11.21.0",
+      "current": "12.2.0",
+      "known_identities": 12,
+      "new_identities": 0,
+      "removed_identities": 0,
+      "reachability_or_vulnerability_free": false
+    },
+    "exact_candidate_fixture_and_baseline_archive_absent": true,
+    "native_owner_retired_bytes": 15720249,
+    "future_native_manlink_cleanup": "Original Fleet owner is processing exact broken man references; not blanket housekeeping acceptance here",
+    "not_proved": [
+      "Historical npmrc complete-body equality",
+      "Guest or foreign project npm12 admission",
+      "General Agent hooks/model/MCP/service compatibility"
+    ]
+  },
+  "RepoWise_CLI_export": {
+    "source_result_original_owner_report": true,
+    "native_exit": 0,
+    "returned_public_page_count": 15886,
+    "top_level": [
+      "pages"
+    ],
+    "selected_page_id": "onboarding:onboarding/how_it_works",
+    "selected_parent_page_id": "repo_overview:hermes-agent",
+    "complete_exported_body_reported_equal": true,
+    "current_bound_full_body_independently_equal": true,
+    "body_bytes": 15210,
+    "body_sha256": "27933cc8e866b5956d0c00148fffcde59fa9ce7cd78ef5fc74eb748f81d5f361",
+    "native_bulk_bytes_retired": 50818804,
+    "exact_bulk_file_directory_absent": true,
+    "bulk_not_reexported_or_read_by_Root": true,
+    "accepted_scope": "Supported original CLI complete-public-page read alternative with exact body and bulk cleanup; not currently selected four-tool MCP reader.",
+    "unproved": [
+      "Complete v5 through configured MCP",
+      "Fresh v5 embeddings",
+      "Three stale/97 unwritten corpus",
+      "Real consent or useful executed lifecycle"
+    ]
+  },
+  "protected_state": "No Root install/export/model request/credential/config/vendor/source write; public receipt copies preserve original modes and failed evidence",
+  "whole_goal_complete": false,
+  "native_gate_acceptance": {
+    "caller_deadline_seconds_per_command": 180,
+    "TERM_grace_seconds": 5,
+    "commands": [
+      "deno task fmt",
+      "deno task check",
+      "deno task test",
+      "deno task fmt",
+      "deno task check",
+      "git diff --check"
+    ],
+    "terminal_exec_session": 5953,
+    "exit": 0,
+    "tests_passed": 19,
+    "tests_failed": 0,
+    "unchanged_second_fmt": true,
+    "publisher_sources_and_captured_complete_bodies_formatted": false,
+    "exact_test_scratch_absent": true,
+    "progress_bytes": 88529,
+    "progress_sha256": "183f63c482f47e5caa16550c0a593aecb739655b1ff6b1b9b270b40a330f0b79"
+  }
+}

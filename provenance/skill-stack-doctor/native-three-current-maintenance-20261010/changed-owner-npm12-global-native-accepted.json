@@ -1,0 +1,154 @@
+{
+  "observed_at_utc": "2026-10-10T02:49:41.099248+00:00",
+  "installed_version": "12.2.0",
+  "owner": "Existing official npm global prefix; Homebrew Node26.11.1 unchanged",
+  "official_tarball_file_mode_equal": true,
+  "compared_file_count": 1942,
+  "differences": [],
+  "actual_native_journeys": [
+    {
+      "argv": [
+        "/opt/homebrew/bin/npm",
+        "--version"
+      ],
+      "cwd": "/Users/yheng",
+      "returncode": 0,
+      "stdout": "12.2.0\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/npx",
+        "--version"
+      ],
+      "cwd": "/Users/yheng",
+      "returncode": 0,
+      "stdout": "12.2.0\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/opt/homebrew/opt/node/bin/npm",
+        "--version"
+      ],
+      "cwd": "/Users/yheng",
+      "returncode": 0,
+      "stdout": "12.2.0\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/npm",
+        "config",
+        "get",
+        "prefix"
+      ],
+      "cwd": "/Users/yheng",
+      "returncode": 0,
+      "stdout": "/opt/homebrew\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/npm",
+        "install",
+        "--package-lock-only",
+        "--ignore-scripts",
+        "--offline",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "cwd": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/npm12-global-native-cutover-20261010/native-consumer",
+      "returncode": 0,
+      "stdout": "\nup to date in 234ms\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/npm",
+        "run",
+        "bounded",
+        "--silent"
+      ],
+      "cwd": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/npm12-global-native-cutover-20261010/native-consumer",
+      "returncode": 0,
+      "stdout": "NATIVE_NPM12_OK\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/npm",
+        "ls",
+        "--global",
+        "--depth=0",
+        "--json"
+      ],
+      "cwd": "/Users/yheng",
+      "returncode": 0,
+      "stdout": {
+        "global_names": [
+          "@anthropic-ai/claude-code",
+          "@jackwener/opencli",
+          "@vectorize-io/hindsight-coding-agents",
+          "allure",
+          "archify",
+          "codebase-memory-mcp",
+          "context-mode",
+          "npm",
+          "oh-my-codex",
+          "teamai-cli"
+        ],
+        "npm_version": "12.2.0"
+      },
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/npm",
+        "pkg",
+        "get",
+        "name"
+      ],
+      "cwd": "/Users/yheng/.hermes/hermes-agent",
+      "returncode": 0,
+      "stdout": "hermes-agent\n",
+      "stderr": ""
+    }
+  ],
+  "native_links": [
+    {
+      "path": "/opt/homebrew/bin/npm",
+      "symlink": "../lib/node_modules/npm/bin/npm-cli.js",
+      "resolved": "/opt/homebrew/lib/node_modules/npm/bin/npm-cli.js"
+    },
+    {
+      "path": "/opt/homebrew/bin/npx",
+      "symlink": "../lib/node_modules/npm/bin/npx-cli.js",
+      "resolved": "/opt/homebrew/lib/node_modules/npm/bin/npx-cli.js"
+    },
+    {
+      "path": "/opt/homebrew/opt/node/bin/npm",
+      "symlink": "/opt/homebrew/lib/node_modules/npm/bin/npm-cli.js",
+      "resolved": "/opt/homebrew/lib/node_modules/npm/bin/npm-cli.js"
+    },
+    {
+      "path": "/opt/homebrew/opt/node/bin/npx",
+      "symlink": "/opt/homebrew/lib/node_modules/npm/bin/npx-cli.js",
+      "resolved": "/opt/homebrew/lib/node_modules/npm/bin/npx-cli.js"
+    }
+  ],
+  "all_other_global_package_manifests_unchanged": true,
+  "Hermes_project_locks_unchanged": true,
+  "credential_read_or_write": false,
+  "advisory_report": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/npm12-global-native-cutover-20261010/advisory-baseline-delta.json",
+  "known_matches": 12,
+  "new_advisory_identities": 0,
+  "not_vulnerability_free": true,
+  "guest_and_foreign_project_npm12_acceptance": "separate; global preference does not rewrite locks",
+  "temporary_cleanup_pending": [
+    "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/npm12-global-native-cutover-20261010/qualification-candidate",
+    "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/npm12-global-native-cutover-20261010/native-consumer",
+    "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/npm12-global-native-cutover-20261010/npm-11.21.0.tgz"
+  ],
+  "whole_goal_complete": false
+}

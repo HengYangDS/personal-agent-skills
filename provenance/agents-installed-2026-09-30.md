@@ -45,7 +45,10 @@ The accepted Agent Reach single-file update leaves nine complete publisher files
   remain preserved. Original reports preserve all nonselected prose and prior
   history, with one native append each; vectors remain unchanged at v340.
   Full v5 MCP reading, fresh embeddings, three stale dependents and useful-task
-  acceptance remain separate unfinished scope.
+  acceptance remain separate unfinished scope. The [original native CLI export](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-npm12-export-independent-review.json)
+  now provides a qualified complete-public-page alternative: exact v5 body,
+  15,886 public page identities and immediate removal of the 50,818,804-byte
+  bulk carrier. This is the original writer's CLI result, not direct MCP reading.
   The previously accepted [native service lifecycle](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-repowise-native-lifecycle-readback.json)
   remains a dated four-tool refusal/restoration receipt, not a warm-user claim.
   The current original container and exact complete overview response are now
@@ -259,6 +262,8 @@ The materially changed [v5 full-body/source review](skill-stack-doctor/native-th
 
 The complete original v5 preservation reports retain 46 protected non-FTS tables, every nonselected prose body and all 15,886 page identities. Versions 9,070 to 9,071 and cost rows 13 to 14 retain every previous row. Getting Started v4 is newly stale without prose changes; Overview v5 and Key Concepts v4 remain stale. `module_page:plugins/platforms` changes metadata only, with its exact native attribution unproved. All 15,886 Lance rows remain unchanged at v340, so v5 prose embedding freshness is not established. The selected four-tool MCP interface has not returned the complete v5 page; a saved full public body is not configured-consumer acceptance. Three stale pages, 97 unwritten pages, real consent and whole-corpus quality remain open. Root reads public preservation reports, not live SQL/vector or recovery bodies.
 
+The [original native public export qualification](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-npm12-export-independent-review.json) supplies a supported complete-page CLI reader without a new service or wrapper. The original writer reports exit 0, a `pages`-only inventory of 15,886 public pages, and exact selection of `onboarding:onboarding/how_it_works`; its complete 15,210-byte body equals the accepted v5 source. Root independently verifies the current bound body and exact absence of the 50,818,804-byte bulk file and its temporary directory, without repeating export or reading the full bulk. This closes the original CLI read alternative and its disposable carrier, not direct four-tool MCP reading, fresh embeddings or execution/consent.
+
 Native overview/key-concept complete-source
 selection is qualified without increasing the 48,000-token evidence budget;
 the separate How It Works qualification proves only complete boundary inputs,
@@ -295,9 +300,12 @@ Preserve failed v3/v4 bodies and valid overview/concepts. The changed v4 sources
 qualify actual CLI/Desktop-to-agent wiring, scoped finalization and the
 interpreter correction; the complete v5 body now corrects post-compression stop,
 route replacement and product identity through the original supported per-page
-style. The sole writer checks the current official interface for complete-page
-reading and the actual configured consumer without adding a page-reader wrapper
-or patching vendor behavior. Do not repeat a refused unchanged `full_doc` lookup
+style. The original native export now supplies a qualified complete-public-page
+CLI alternative. Preserve that closed result and exact bulk cleanup; direct
+four-tool MCP reading remains unsupported at its current binding, not silently
+substituted. The sole writer qualifies actual consumer, stale dependents and
+embedding needs without adding a page-reader wrapper or patching vendor behavior.
+Do not repeat a refused unchanged `full_doc` lookup
 or regenerate the corrected How It Works body. No full-index replay is admitted.
 Static tour traces remain subsystem-only; real entry-source coverage is not an
 executed useful task or fresh embedding proof.
@@ -362,6 +370,8 @@ the owner's estimate is 159.8 MB. Still-consumed UV/Python predecessors remain
 under Fleet's native release, not Root cleanup. The empty PyPI advisory query
 does not prove native binary/transitive safety. No model/session/service restart
 or project-runtime promotion is inferred.
+
+The [changed global npm 12.2.0 original-owner delivery](skill-stack-doctor/native-three-current-maintenance-20261010/changed-owner-npm12-export-independent-review.json) is independently accepted at the host payload boundary: all 1,942 official tarball files match complete installed bytes/modes and integrity, all four literal npm/npx links match, and the three actual native version paths return 12.2.0. Nine other global manifests and four Hermes constraints remain exact. The installed directory also contains the protected native `npmrc` carrier; its metadata is observed, not its contents or historical byte equality. The initial over-broad 1,943-versus-1,942 path-union assertion is preserved and corrected without reinstallation. Original native offline lock/script/global-list/project-name tasks remain owner-reported, not all-Agent compatibility. The public advisory identity set retains 12 known matches and adds none; this is not reachability or vulnerability-free proof. Exact candidate, fixture and released baseline archive paths are absent, retiring 15,720,249 bytes. Guest/project pins and the original owner's pending exact broken-man-link cleanup remain separate; no global npm preference rewrites project locks.
 
 #### Owner and next executable action
 
