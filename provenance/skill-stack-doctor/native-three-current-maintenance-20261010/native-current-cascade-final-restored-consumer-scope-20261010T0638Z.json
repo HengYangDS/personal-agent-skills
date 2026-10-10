@@ -1,0 +1,59 @@
+{
+  "observed_at_utc": "2026-10-10T06:37:10.094436+00:00",
+  "only_selected_four_tools": true,
+  "all_native_tool_calls_exit0": true,
+  "results": [
+    {
+      "tool": "get_overview",
+      "receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-cascade-final-restored-overview-consumer-20261010T0638Z.json",
+      "sha256": "06f962279b0d90b6d8cfa402424cd1e62af01a19e5b46618d5cddf39087ee3e3",
+      "exit": 0,
+      "deadline_reached": false,
+      "elapsed_seconds": 26.742,
+      "native_isError": false,
+      "text_equals_structured": true,
+      "complete10133chars_equal": true
+    },
+    {
+      "tool": "get_context",
+      "receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-cascade-final-restored-context-consumer-20261010T0638Z.json",
+      "sha256": "42246471ca8c3ecca1d01a97f1d51a9a564fa61c84b22e9e45fd6c2b75d46d98",
+      "exit": 0,
+      "deadline_reached": false,
+      "elapsed_seconds": 0.861,
+      "native_isError": false,
+      "text_equals_structured": true,
+      "deterministic2652bytes_documentation": 2652
+    },
+    {
+      "tool": "get_health",
+      "receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-cascade-final-restored-health-consumer-20261010T0638Z.json",
+      "sha256": "cd37d9abdb2b67d1acb7a18c9b259753e2d681321feb0f8ac9a29e7d3c6dec0b",
+      "exit": 0,
+      "deadline_reached": false,
+      "elapsed_seconds": 0.651,
+      "native_isError": false,
+      "text_equals_structured": true,
+      "findings_emitted_total": [
+        17,
+        17
+      ],
+      "source_bytes_verified": false
+    },
+    {
+      "tool": "get_dependency_path",
+      "receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-cascade-final-restored-dependency-consumer-20261010T0638Z.json",
+      "sha256": "fc1775740913b4415f2c0a3903cb44bb653afa93fa6a5c90f45e85c6b1137f4d",
+      "exit": 0,
+      "deadline_reached": false,
+      "elapsed_seconds": 20.788,
+      "native_isError": false,
+      "text_equals_structured": true,
+      "evidence_kind": "structural",
+      "distance": 1
+    }
+  ],
+  "withdrawal_refusal_not_proven": true,
+  "native_model_loop_not_claimed": true,
+  "whole_goal_complete": false
+}

@@ -1,0 +1,78 @@
+{
+  "observed_at_utc": "2026-10-10T06:35:44.372255+00:00",
+  "original_native_owner": "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+  "endpoint": "http://127.0.0.1:21976/mcp",
+  "native_refusal_accepted": false,
+  "final_status_running": true,
+  "all_four_restored_native_consumer_calls_exit0": false,
+  "protected_bytes_modes_preserved": {
+    "/Users/yheng/.hermes/hermes-agent/.repowise/wiki.db": true,
+    "/Users/yheng/.hermes/hermes-agent/.repowise/state.json": true,
+    "/Users/yheng/.hermes/hermes-agent/.repowise/config.yaml": true,
+    "/Users/yheng/Library/Application Support/toolhive/runconfigs/repowise-hermes-readonly.json": true
+  },
+  "failure": "native stop did not succeed; restored-overview failed; restored-context failed",
+  "steps": [
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-cascade-lifecycle-stop-20261010T0637Z.json",
+      "sha256": "27b6db9ad67a440d1a90121ea03ff6519feef0bcb86d389d4d8af7daae88c6a1",
+      "step": "stop",
+      "exit": 0,
+      "deadline_reached": true,
+      "elapsed_seconds": 30.214
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-cascade-lifecycle-restore-20261010T0637Z.json",
+      "sha256": "a1d439823534d1f6e8ca06477670e958760cf82c3526c74cbcde80294033fe1b",
+      "step": "restore",
+      "exit": 0,
+      "deadline_reached": false,
+      "elapsed_seconds": 0.11
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-cascade-lifecycle-restored-overview-20261010T0637Z.json",
+      "sha256": "42ac24f91055dd8e755e6aaaa75b0bc9c1c11d586ceb04b7ad1da682d5312b5a",
+      "step": "restored-overview",
+      "exit": 1,
+      "deadline_reached": false,
+      "elapsed_seconds": 0.083
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-cascade-lifecycle-restored-context-20261010T0637Z.json",
+      "sha256": "ccca55db7b9930291938bf6a21a32bf2460df90451f558f847f91acba15d68dd",
+      "step": "restored-context",
+      "exit": 1,
+      "deadline_reached": false,
+      "elapsed_seconds": 0.074
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-cascade-lifecycle-restored-health-20261010T0637Z.json",
+      "sha256": "95a929308916a6c89f077cec972351c0b37e7d330d31e50257bf855febe88201",
+      "step": "restored-health",
+      "exit": 0,
+      "deadline_reached": false,
+      "elapsed_seconds": 15.941
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-cascade-lifecycle-restored-dependency-20261010T0637Z.json",
+      "sha256": "0fdb8bd2491686caa5830317cc523783b34eb76643995887afb25e51db14e2ae",
+      "step": "restored-dependency",
+      "exit": 0,
+      "deadline_reached": false,
+      "elapsed_seconds": 21.196
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-cascade-lifecycle-final-status-20261010T0637Z.json",
+      "sha256": "ab5bec1ec9b8fe36902095dae420553e6d8b8105e18c64e7a4b6d53b51f661fd",
+      "step": "final-status",
+      "exit": 0,
+      "deadline_reached": false,
+      "elapsed_seconds": 0.117
+    }
+  ],
+  "preview": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-cascade-native-refusal-recovery-preview-20261010T0637Z.json",
+  "preview_sha256": "f5a93a5b2e0404d7831eeab2da3a17237d47eb987cb9e0a24a2c68683d5362ec",
+  "consumer": "Original native thv MCP client on selected actual endpoint, not running Agent/model loop",
+  "whole_goal_complete": false,
+  "owned_caller_processes_terminal": true
+}

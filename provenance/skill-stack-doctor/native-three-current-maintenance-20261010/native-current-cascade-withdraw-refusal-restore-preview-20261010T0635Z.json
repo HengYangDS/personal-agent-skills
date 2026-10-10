@@ -1,0 +1,55 @@
+{
+  "observed_at_utc": "2026-10-10T06:32:20.226788+00:00",
+  "operation": "existing native workload short stop, refusal, exact restore and full read",
+  "source": "/Users/yheng/.hermes/hermes-agent",
+  "exact_target_parent": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z",
+  "selected_endpoint": "http://127.0.0.1:21976/mcp",
+  "selected_workload": "repowise-hermes-readonly",
+  "original_status": {
+    "name": "repowise-hermes-readonly",
+    "status": "running",
+    "package": "sha256:a9674a541d3e5f5e0d353f1a6d2b1185ed1e805991851e0dbacbe57fad8f25b6",
+    "url": "http://127.0.0.1:21976/mcp",
+    "port": 21976,
+    "transport": "stdio",
+    "proxy_mode": "streamable-http",
+    "group": "default",
+    "uptime": "14m"
+  },
+  "protected": {
+    "/Users/yheng/.hermes/hermes-agent/.repowise/wiki.db": {
+      "sha256": "485a6fa3966c3c99e08cf3464239ef63e8e65a2eceb41b8d9b0ed6758d24f3f5",
+      "mode": 420,
+      "bytes": 1083949056
+    },
+    "/Users/yheng/.hermes/hermes-agent/.repowise/state.json": {
+      "sha256": "27c61ae0e44a4da2745d5660d96abf53e815e7837325f726b8b8dc8be5d6419a",
+      "mode": 384,
+      "bytes": 3962
+    },
+    "/Users/yheng/.hermes/hermes-agent/.repowise/config.yaml": {
+      "sha256": "55274a8d88a2354c027d9f57873571617f333794979ff20a540c64501aeed047",
+      "mode": 384,
+      "bytes": 1275
+    },
+    "/Users/yheng/Library/Application Support/toolhive/runconfigs/repowise-hermes-readonly.json": {
+      "sha256": "2a2c8e1536b8842f987a04b24ba45a808bd608c416d81d814182266ae71b9c7a",
+      "mode": 384,
+      "bytes": 2629
+    }
+  },
+  "expected_effects": [
+    "single workload stopped and resumed by original owner",
+    "local reader refused while stopped",
+    "native logs/status and response-derived omission stores only"
+  ],
+  "preserve": [
+    "same source/DB/config/image/policies/tools/model selection",
+    "historical failures and backups",
+    "other workloads/windows/services"
+  ],
+  "maximum_native_stop_seconds": 30,
+  "each_call_deadline_seconds": 90,
+  "no_new_registration_controller_or_tool": true,
+  "whole_goal_complete": false
+}

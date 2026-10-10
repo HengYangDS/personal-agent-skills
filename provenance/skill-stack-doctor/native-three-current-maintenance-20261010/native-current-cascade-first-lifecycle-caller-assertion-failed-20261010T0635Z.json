@@ -1,0 +1,22 @@
+{
+  "observed_at_utc": "2026-10-10T06:33:56.369890+00:00",
+  "boundary": "Caller lifecycle verifier asserted immediate listener absence after original native thv stop. The assertion failed before transport-refusal acceptance. Its finally called original thv start; fresh native status now running at unchanged endpoint. Not an upstream or successful withdrawal claim.",
+  "original_failed_preview": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-current-cascade-withdraw-refusal-restore-preview-20261010T0635Z.json",
+  "preview_sha256": "12cbf04637802a07017ff5a39f73afa22171c68dfc6fe5afe60c5b83a19f3ffc",
+  "uncollected_attempt_outputs": "The caller did not persist in-memory stop/listener records before the assertion. No exact return values or refusal outcome are fabricated. The exec process exited1 with AssertionError at line29.",
+  "failure_preserved_exec_handle": 54838,
+  "current_status": {
+    "name": "repowise-hermes-readonly",
+    "status": "running",
+    "package": "sha256:a9674a541d3e5f5e0d353f1a6d2b1185ed1e805991851e0dbacbe57fad8f25b6",
+    "url": "http://127.0.0.1:21976/mcp",
+    "port": 21976,
+    "transport": "stdio",
+    "proxy_mode": "streamable-http",
+    "group": "default",
+    "uptime": "1m"
+  },
+  "protected_bytes_modes_equal": true,
+  "next_action": "Use the original native status and actual MCP refusal result, not instantaneous listener absence. Persist each bounded call before assertions; restore same workload in finally. No config, port, manager, policy or code changes.",
+  "whole_goal_complete": false
+}

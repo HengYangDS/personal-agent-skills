@@ -1,0 +1,502 @@
+{
+  "observed_at_utc": "2026-10-10T06:04:26.861720+00:00",
+  "owner": "Original SQLite readonly full EXCEPT verification and complete public body read; no live edits",
+  "source_head": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+  "equal_tables": [
+    "action_states",
+    "answer_cache",
+    "chat_messages",
+    "conversations",
+    "coverage_files",
+    "coverage_ingests",
+    "dead_code_findings",
+    "decision_acceptances",
+    "decision_aliases",
+    "decision_candidate_meta",
+    "decision_edges",
+    "decision_evidence",
+    "decision_node_links",
+    "decision_records",
+    "doc_drift_findings",
+    "doc_drift_references",
+    "external_systems",
+    "fix_events",
+    "generation_jobs",
+    "git_commit_files",
+    "git_commit_health_deltas",
+    "git_commit_health_findings",
+    "git_commits",
+    "git_function_blame",
+    "git_metadata",
+    "graph_edges",
+    "graph_metrics",
+    "graph_node_membership",
+    "graph_nodes",
+    "health_file_metrics",
+    "health_findings",
+    "health_snapshots",
+    "kg_node_meta",
+    "kg_project_meta",
+    "knowledge_graph_layers",
+    "knowledge_graph_tour_steps",
+    "performance_opportunities",
+    "performance_summaries",
+    "pipeline_jobs",
+    "refactoring_opportunities",
+    "refactoring_suggestions",
+    "refactoring_summaries",
+    "security_findings",
+    "test_coverage",
+    "webhook_events",
+    "wiki_symbols"
+  ],
+  "changed_tables": {
+    "llm_costs": {
+      "before_count": 14,
+      "after_count": 18,
+      "removed_or_changed": 0,
+      "added_or_changed": 4
+    },
+    "repositories": {
+      "before_count": 1,
+      "after_count": 1,
+      "removed_or_changed": 1,
+      "added_or_changed": 1
+    },
+    "wiki_page_versions": {
+      "before_count": 9071,
+      "after_count": 9075,
+      "removed_or_changed": 0,
+      "added_or_changed": 4
+    },
+    "wiki_pages": {
+      "before_count": 15886,
+      "after_count": 15886,
+      "removed_or_changed": 4,
+      "added_or_changed": 4
+    }
+  },
+  "all15886page_ids_preserved": true,
+  "only_selected_prose_changed": [
+    "onboarding:onboarding/getting_started",
+    "onboarding:onboarding/how_it_works",
+    "onboarding:onboarding/key_concepts",
+    "repo_overview:hermes-agent"
+  ],
+  "history_preservation": {
+    "llm_costs": {
+      "all_original_rows_preserved": true,
+      "appended": 4
+    },
+    "wiki_page_versions": {
+      "all_original_rows_preserved": true,
+      "appended": 4
+    }
+  },
+  "pages": [
+    {
+      "id": "onboarding:onboarding/getting_started",
+      "title": "Getting Started",
+      "body_path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-cascade-onboarding_getting_started-v5-20261010T0605Z.md",
+      "body_bytes": 4815,
+      "body_sha256": "883a31d026111ed86d2321206bc1a36064800612af5d32fd8f4e4fb72bb95c5a",
+      "version": 5,
+      "freshness": "fresh",
+      "provider": "claude_cli",
+      "model": "claude_cli/claude-opus-5-5",
+      "input_tokens": 65790,
+      "output_tokens": 2872,
+      "source_hash": "760ae03eb1ff6fa1775a6393d9ecefa15d6ccc741c011d6c394c2f30518d8411",
+      "source_evidence": {
+        "page_key": "onboarding/getting_started",
+        "token_budget": 340000,
+        "estimated_tokens": 36159,
+        "included": [
+          {
+            "path": "CONTRIBUTING.md",
+            "truncated": false
+          },
+          {
+            "path": "website/docs/reference/package-management.md",
+            "truncated": false
+          },
+          {
+            "path": "website/docs/developer-guide/contributing.md",
+            "truncated": false
+          },
+          {
+            "path": "README.md",
+            "truncated": false
+          },
+          {
+            "path": "package.json",
+            "truncated": false
+          },
+          {
+            "path": "scripts/run_tests.sh",
+            "truncated": false
+          },
+          {
+            "path": "tests-js/package.json",
+            "truncated": false
+          }
+        ],
+        "skipped": [
+          {
+            "path": "CONTRIBUTING.md",
+            "reason": "duplicate_configured"
+          },
+          {
+            "path": "website/docs/developer-guide/contributing.md",
+            "reason": "duplicate_configured"
+          },
+          {
+            "path": "README.md",
+            "reason": "duplicate_configured"
+          },
+          {
+            "path": "package.json",
+            "reason": "duplicate_configured"
+          }
+        ]
+      },
+      "metadata_keys": [
+        "style",
+        "stop_reason",
+        "provider_stop_reason",
+        "subkind",
+        "onboarding_slot",
+        "source_evidence",
+        "wiki_links",
+        "backlinks"
+      ],
+      "parent_id": "repo_overview:hermes-agent",
+      "structural_key": null,
+      "summary": "The development setup tables in `CONTRIBUTING.md` and `website/docs/developer-guide/contributing.md`, together with the root `package.json`, establish the following requirements:"
+    },
+    {
+      "id": "onboarding:onboarding/how_it_works",
+      "title": "How It Works",
+      "body_path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-cascade-onboarding_how_it_works-v6-20261010T0605Z.md",
+      "body_bytes": 17054,
+      "body_sha256": "55fb587e295743c768d7274563a411488b15e0a05c9c4d6b63be12e9d5027554",
+      "version": 6,
+      "freshness": "fresh",
+      "provider": "claude_cli",
+      "model": "claude_cli/claude-opus-5-5",
+      "input_tokens": 211721,
+      "output_tokens": 10373,
+      "source_hash": "0d1f91ea1e6dba2137ff743390eadefec77f3539ddfe1313fb93735a9da9bd6b",
+      "source_evidence": {
+        "page_key": "onboarding/how_it_works",
+        "token_budget": 340000,
+        "estimated_tokens": 137956,
+        "included": [
+          {
+            "path": "agent/memory_provider.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/turn_facade.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/turn_api_call.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/turn_tool_round.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/turn_iteration_prep.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/session_persistence.py",
+            "truncated": false
+          },
+          {
+            "path": "hermes_cli/cli_chat_turn_mixin.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/turn_finalizer.py",
+            "truncated": false
+          },
+          {
+            "path": "tui_gateway/prompt_turn.py",
+            "truncated": false
+          },
+          {
+            "path": "tui_gateway/methods_prompt.py",
+            "truncated": false
+          },
+          {
+            "path": "run_agent.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/conversation_loop.py",
+            "truncated": false
+          },
+          {
+            "path": "tools/computer_use/cua_backend_daemon.py",
+            "truncated": false,
+            "symbol": "tools/computer_use/cua_backend_daemon.py::_EmbeddedCuaDaemon::start",
+            "start_line": 160,
+            "end_line": 187
+          },
+          {
+            "path": "tools/computer_use/cua_backend.py",
+            "truncated": false,
+            "symbol": "tools/computer_use/cua_backend.py::CuaDriverBackend::start",
+            "start_line": 280,
+            "end_line": 328
+          },
+          {
+            "path": "tools/computer_use/cua_backend.py",
+            "truncated": false,
+            "symbol": "tools/computer_use/cua_backend.py::sandbox_mcp_invocation",
+            "start_line": 153,
+            "end_line": 172
+          },
+          {
+            "path": "tools/bot_desktop/runtime.py",
+            "truncated": false,
+            "symbol": "tools/bot_desktop/runtime.py::published_env",
+            "start_line": 468,
+            "end_line": 487
+          },
+          {
+            "path": "tools/bot_desktop/runtime.py",
+            "truncated": false,
+            "symbol": "tools/bot_desktop/runtime.py::_launcher_pid",
+            "start_line": 180,
+            "end_line": 193
+          },
+          {
+            "path": "tools/bot_desktop/runtime.py",
+            "truncated": false,
+            "symbol": "tools/bot_desktop/runtime.py::_pid_alive",
+            "start_line": 162,
+            "end_line": 169
+          },
+          {
+            "path": "tools/bot_desktop/runtime.py",
+            "truncated": false,
+            "symbol": "tools/bot_desktop/runtime.py::status",
+            "start_line": 559,
+            "end_line": 589
+          },
+          {
+            "path": "tools/bot_desktop/runtime.py",
+            "truncated": false,
+            "symbol": "tools/bot_desktop/runtime.py::_sandbox_status",
+            "start_line": 592,
+            "end_line": 636
+          },
+          {
+            "path": "plugins/observability/langfuse/__init__.py",
+            "truncated": false,
+            "symbol": "plugins/observability/langfuse/__init__.py::on_post_llm_call",
+            "start_line": 826,
+            "end_line": 875
+          },
+          {
+            "path": "plugins/observability/langfuse/__init__.py",
+            "truncated": false,
+            "symbol": "plugins/observability/langfuse/__init__.py::_finish_trace",
+            "start_line": 668,
+            "end_line": 693
+          },
+          {
+            "path": "plugins/observability/langfuse/__init__.py",
+            "truncated": false,
+            "symbol": "plugins/observability/langfuse/__init__.py::_get_langfuse",
+            "start_line": 227,
+            "end_line": 239
+          },
+          {
+            "path": "plugins/observability/langfuse/__init__.py",
+            "truncated": false,
+            "symbol": "plugins/observability/langfuse/__init__.py::_settle_client",
+            "start_line": 208,
+            "end_line": 224
+          },
+          {
+            "path": "plugins/observability/langfuse/__init__.py",
+            "truncated": false,
+            "symbol": "plugins/observability/langfuse/__init__.py::_build_client",
+            "start_line": 242,
+            "end_line": 289
+          },
+          {
+            "path": "plugins/observability/langfuse/__init__.py",
+            "truncated": false,
+            "symbol": "plugins/observability/langfuse/__init__.py::_secret",
+            "start_line": 91,
+            "end_line": 97
+          },
+          {
+            "path": "agent/secret_scope.py",
+            "truncated": false,
+            "symbol": "agent/secret_scope.py::get_secret",
+            "start_line": 219,
+            "end_line": 247
+          },
+          {
+            "path": "agent/secret_scope.py",
+            "truncated": false,
+            "symbol": "agent/secret_scope.py::serves_routed_profile",
+            "start_line": 93,
+            "end_line": 109
+          },
+          {
+            "path": "plugins/observability/langfuse/__init__.py",
+            "truncated": false,
+            "symbol": "plugins/observability/langfuse/__init__.py::on_api_request_error",
+            "start_line": 929,
+            "end_line": 964
+          }
+        ],
+        "skipped": []
+      },
+      "metadata_keys": [
+        "style",
+        "stop_reason",
+        "provider_stop_reason",
+        "subkind",
+        "onboarding_slot",
+        "source_evidence",
+        "wiki_links",
+        "backlinks"
+      ],
+      "parent_id": "repo_overview:hermes-agent",
+      "structural_key": null,
+      "summary": "Hermes is a personal AI agent. It accepts a user message from one of its surfaces (CLI, TUI, Desktop or messaging), runs a tool-calling conversation turn against a model provider, makes the transcript durable in the session database, and returns the final response to the surface that asked."
+    },
+    {
+      "id": "onboarding:onboarding/key_concepts",
+      "title": "Key Concepts",
+      "body_path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-cascade-onboarding_key_concepts-v5-20261010T0605Z.md",
+      "body_bytes": 6005,
+      "body_sha256": "ccdaa06243a1e3076cc5e9aff2c510ba86631f16c6153f2aec966ccda75c0b88",
+      "version": 5,
+      "freshness": "fresh",
+      "provider": "claude_cli",
+      "model": "claude_cli/claude-opus-5-5",
+      "input_tokens": 78627,
+      "output_tokens": 2878,
+      "source_hash": "fdd22a459831edaaee5f78820909f8ccd880dc10dc569dcc20054e36595c0fea",
+      "source_evidence": {
+        "page_key": "onboarding/key_concepts",
+        "token_budget": 340000,
+        "estimated_tokens": 43817,
+        "included": [
+          {
+            "path": "agent/memory_provider.py",
+            "truncated": false
+          },
+          {
+            "path": "tools/skills_hub_skillssh.py",
+            "truncated": false
+          },
+          {
+            "path": "toolsets.py",
+            "truncated": false
+          },
+          {
+            "path": "agent/session_persistence.py",
+            "truncated": false
+          },
+          {
+            "path": "tools/skills_hub_github.py",
+            "truncated": false
+          },
+          {
+            "path": "pm/packages.py",
+            "truncated": false
+          }
+        ],
+        "skipped": []
+      },
+      "metadata_keys": [
+        "style",
+        "stop_reason",
+        "provider_stop_reason",
+        "subkind",
+        "onboarding_slot",
+        "source_evidence",
+        "wiki_links",
+        "backlinks"
+      ],
+      "parent_id": "repo_overview:hermes-agent",
+      "structural_key": null,
+      "summary": "`hermes-agent` is a personal AI agent with several entry points, including `cli.py`, `hermes_cli/main.py`, `tui_gateway/server.py`, the ACP adapter under `acp_adapter/`, and the package manager CLI in `pm/cli.py`. Five load-bearing concepts from the candidate list give a useful mental model of the code:"
+    },
+    {
+      "id": "repo_overview:hermes-agent",
+      "title": "Repository Overview: hermes-agent",
+      "body_path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-cascade-hermes-agent-v6-20261010T0605Z.md",
+      "body_bytes": 10133,
+      "body_sha256": "a84ca0218d1dd6c468c01c5750f7f7243fbdf29dfd4a127fc08e3af6f3a26c79",
+      "version": 6,
+      "freshness": "fresh",
+      "provider": "claude_cli",
+      "model": "claude_cli/claude-opus-5-5",
+      "input_tokens": 39952,
+      "output_tokens": 4481,
+      "source_hash": "394a4bb7644553731f5e9b4de26149edad9baad5ebbc4d5939a0e71badc37631",
+      "source_evidence": {
+        "page_key": "repo_overview",
+        "token_budget": 340000,
+        "estimated_tokens": 15403,
+        "included": [
+          {
+            "path": "apps/desktop/src/api/client.ts",
+            "truncated": false
+          },
+          {
+            "path": "README.md",
+            "truncated": false
+          },
+          {
+            "path": "hermes_cli/subcommands/gateway.py",
+            "truncated": false
+          },
+          {
+            "path": "tui_gateway/entry.py",
+            "truncated": false
+          }
+        ],
+        "skipped": []
+      },
+      "metadata_keys": [
+        "style",
+        "stop_reason",
+        "provider_stop_reason",
+        "system_map_names",
+        "source_evidence",
+        "onboarding_slot",
+        "guided_tour",
+        "layer_order",
+        "layer_order_ids",
+        "wiki_links",
+        "backlinks"
+      ],
+      "parent_id": null,
+      "structural_key": null,
+      "summary": "Hermes Agent is a self-improving personal AI agent. It takes user messages from a terminal, desktop, web dashboard or messaging surface and routes each turn through a Python agent core. That core calls a chosen model provider and executes tools, MCP servers and terminal backends."
+    }
+  ],
+  "no_stale_pages": true,
+  "config_exact_preserved": true,
+  "state_mode": "deterministic",
+  "state_provider": "claude_cli",
+  "state_model": "claude_cli/claude-opus-5-5",
+  "97module_templates_remaining": "native report, separate unaccepted capability",
+  "embedding_cap": "Native16,000-character embed bound was hit for how_it_works; full public body is preserved, not complete-body vector coverage",
+  "actual_consumer_and_source_fidelity": "must be accepted separately after full read",
+  "whole_goal_complete": false
+}

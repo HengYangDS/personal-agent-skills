@@ -1,0 +1,615 @@
+FFFFFFFFFFFFFFFFFFFFFFFFF                                                [100%]
+=================================== FAILURES ===================================
+____ test_every_native_generation_requires_accepted_semantics[None-fixture] ____
+
+make_snapshot = <function fixture at 0x10a806700>, review = None
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        "review",
+        [
+            None,
+            {},
+            {"accepted": False, "unsupported_claims": []},
+            {"accepted": True, "unsupported_claims": ["Requirement reported as an observed effect"]},
+        ],
+    )
+    def test_every_native_generation_requires_accepted_semantics(make_snapshot, review) -> None:
+        snapshot, expected = make_snapshot()
+        snapshot["semantic_review"] = review
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+        assert result["generated_synthesis"] is True
+>       assert result["passed"] is False
+E       assert True is False
+
+tests/test_knowledge_pages.py:459: AssertionError
+_ test_every_native_generation_requires_accepted_semantics[None-native_text_fixture] _
+
+make_snapshot = <function native_text_fixture at 0x10a807920>, review = None
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        "review",
+        [
+            None,
+            {},
+            {"accepted": False, "unsupported_claims": []},
+            {"accepted": True, "unsupported_claims": ["Requirement reported as an observed effect"]},
+        ],
+    )
+    def test_every_native_generation_requires_accepted_semantics(make_snapshot, review) -> None:
+        snapshot, expected = make_snapshot()
+        snapshot["semantic_review"] = review
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+        assert result["generated_synthesis"] is True
+        assert result["passed"] is False
+>       assert "semantic_review_unproved_or_rejected" in result["failures"]
+E       AssertionError: assert 'semantic_review_unproved_or_rejected' in ['plaintext_semantic_review_unproved_or_rejected']
+
+tests/test_knowledge_pages.py:460: AssertionError
+__ test_every_native_generation_requires_accepted_semantics[review1-fixture] ___
+
+make_snapshot = <function fixture at 0x10a806700>, review = {}
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        "review",
+        [
+            None,
+            {},
+            {"accepted": False, "unsupported_claims": []},
+            {"accepted": True, "unsupported_claims": ["Requirement reported as an observed effect"]},
+        ],
+    )
+    def test_every_native_generation_requires_accepted_semantics(make_snapshot, review) -> None:
+        snapshot, expected = make_snapshot()
+        snapshot["semantic_review"] = review
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+        assert result["generated_synthesis"] is True
+>       assert result["passed"] is False
+E       assert True is False
+
+tests/test_knowledge_pages.py:459: AssertionError
+_ test_every_native_generation_requires_accepted_semantics[review1-native_text_fixture] _
+
+make_snapshot = <function native_text_fixture at 0x10a807920>, review = {}
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        "review",
+        [
+            None,
+            {},
+            {"accepted": False, "unsupported_claims": []},
+            {"accepted": True, "unsupported_claims": ["Requirement reported as an observed effect"]},
+        ],
+    )
+    def test_every_native_generation_requires_accepted_semantics(make_snapshot, review) -> None:
+        snapshot, expected = make_snapshot()
+        snapshot["semantic_review"] = review
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+        assert result["generated_synthesis"] is True
+        assert result["passed"] is False
+>       assert "semantic_review_unproved_or_rejected" in result["failures"]
+E       AssertionError: assert 'semantic_review_unproved_or_rejected' in ['plaintext_semantic_review_unproved_or_rejected']
+
+tests/test_knowledge_pages.py:460: AssertionError
+__ test_every_native_generation_requires_accepted_semantics[review2-fixture] ___
+
+make_snapshot = <function fixture at 0x10a806700>
+review = {'accepted': False, 'unsupported_claims': []}
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        "review",
+        [
+            None,
+            {},
+            {"accepted": False, "unsupported_claims": []},
+            {"accepted": True, "unsupported_claims": ["Requirement reported as an observed effect"]},
+        ],
+    )
+    def test_every_native_generation_requires_accepted_semantics(make_snapshot, review) -> None:
+        snapshot, expected = make_snapshot()
+        snapshot["semantic_review"] = review
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+        assert result["generated_synthesis"] is True
+>       assert result["passed"] is False
+E       assert True is False
+
+tests/test_knowledge_pages.py:459: AssertionError
+_ test_every_native_generation_requires_accepted_semantics[review2-native_text_fixture] _
+
+make_snapshot = <function native_text_fixture at 0x10a807920>
+review = {'accepted': False, 'unsupported_claims': []}
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        "review",
+        [
+            None,
+            {},
+            {"accepted": False, "unsupported_claims": []},
+            {"accepted": True, "unsupported_claims": ["Requirement reported as an observed effect"]},
+        ],
+    )
+    def test_every_native_generation_requires_accepted_semantics(make_snapshot, review) -> None:
+        snapshot, expected = make_snapshot()
+        snapshot["semantic_review"] = review
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+        assert result["generated_synthesis"] is True
+        assert result["passed"] is False
+>       assert "semantic_review_unproved_or_rejected" in result["failures"]
+E       AssertionError: assert 'semantic_review_unproved_or_rejected' in ['plaintext_semantic_review_unproved_or_rejected']
+
+tests/test_knowledge_pages.py:460: AssertionError
+__ test_every_native_generation_requires_accepted_semantics[review3-fixture] ___
+
+make_snapshot = <function fixture at 0x10a806700>
+review = {'accepted': True, 'unsupported_claims': ['Requirement reported as an observed effect']}
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        "review",
+        [
+            None,
+            {},
+            {"accepted": False, "unsupported_claims": []},
+            {"accepted": True, "unsupported_claims": ["Requirement reported as an observed effect"]},
+        ],
+    )
+    def test_every_native_generation_requires_accepted_semantics(make_snapshot, review) -> None:
+        snapshot, expected = make_snapshot()
+        snapshot["semantic_review"] = review
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+        assert result["generated_synthesis"] is True
+>       assert result["passed"] is False
+E       assert True is False
+
+tests/test_knowledge_pages.py:459: AssertionError
+_ test_every_native_generation_requires_accepted_semantics[review3-native_text_fixture] _
+
+make_snapshot = <function native_text_fixture at 0x10a807920>
+review = {'accepted': True, 'unsupported_claims': ['Requirement reported as an observed effect']}
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        "review",
+        [
+            None,
+            {},
+            {"accepted": False, "unsupported_claims": []},
+            {"accepted": True, "unsupported_claims": ["Requirement reported as an observed effect"]},
+        ],
+    )
+    def test_every_native_generation_requires_accepted_semantics(make_snapshot, review) -> None:
+        snapshot, expected = make_snapshot()
+        snapshot["semantic_review"] = review
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+        assert result["generated_synthesis"] is True
+        assert result["passed"] is False
+>       assert "semantic_review_unproved_or_rejected" in result["failures"]
+E       AssertionError: assert 'semantic_review_unproved_or_rejected' in ['plaintext_semantic_review_unproved_or_rejected']
+
+tests/test_knowledge_pages.py:460: AssertionError
+_ test_word_bound_covers_complete_rendered_native_content[512-512-True-fixture] _
+
+make_snapshot = <function fixture at 0x10a806700>, word_bound = 512, words = 512
+accepted = True
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        ("word_bound", "words", "accepted"),
+        [(512, 512, True), (512, 513, False), (512, 525, False), (4, 4, True), (4, 5, False)],
+    )
+    def test_word_bound_covers_complete_rendered_native_content(
+        make_snapshot, word_bound: int, words: int, accepted: bool
+    ) -> None:
+        snapshot, expected = make_snapshot()
+        content = "## Juniper\n\n" + "word " * (words - 2)
+        snapshot["model"]["content"] = content
+        snapshot["page"]["content"] = content
+        snapshot["model"]["reflect_response"]["text"] = content
+        if "native_generation" in snapshot:
+            snapshot["native_generation"]["result"]["text"] = content
+        expected["required_patterns"] = []
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+        assert result["passed"] is accepted
+>       assert result["rendered_words"] == words
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'rendered_words'
+
+tests/test_knowledge_pages.py:484: KeyError
+_ test_word_bound_covers_complete_rendered_native_content[512-512-True-native_text_fixture] _
+
+make_snapshot = <function native_text_fixture at 0x10a807920>, word_bound = 512
+words = 512, accepted = True
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        ("word_bound", "words", "accepted"),
+        [(512, 512, True), (512, 513, False), (512, 525, False), (4, 4, True), (4, 5, False)],
+    )
+    def test_word_bound_covers_complete_rendered_native_content(
+        make_snapshot, word_bound: int, words: int, accepted: bool
+    ) -> None:
+        snapshot, expected = make_snapshot()
+        content = "## Juniper\n\n" + "word " * (words - 2)
+        snapshot["model"]["content"] = content
+        snapshot["page"]["content"] = content
+        snapshot["model"]["reflect_response"]["text"] = content
+        if "native_generation" in snapshot:
+            snapshot["native_generation"]["result"]["text"] = content
+        expected["required_patterns"] = []
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+        assert result["passed"] is accepted
+>       assert result["rendered_words"] == words
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'rendered_words'
+
+tests/test_knowledge_pages.py:484: KeyError
+_ test_word_bound_covers_complete_rendered_native_content[512-513-False-fixture] _
+
+make_snapshot = <function fixture at 0x10a806700>, word_bound = 512, words = 513
+accepted = False
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        ("word_bound", "words", "accepted"),
+        [(512, 512, True), (512, 513, False), (512, 525, False), (4, 4, True), (4, 5, False)],
+    )
+    def test_word_bound_covers_complete_rendered_native_content(
+        make_snapshot, word_bound: int, words: int, accepted: bool
+    ) -> None:
+        snapshot, expected = make_snapshot()
+        content = "## Juniper\n\n" + "word " * (words - 2)
+        snapshot["model"]["content"] = content
+        snapshot["page"]["content"] = content
+        snapshot["model"]["reflect_response"]["text"] = content
+        if "native_generation" in snapshot:
+            snapshot["native_generation"]["result"]["text"] = content
+        expected["required_patterns"] = []
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+>       assert result["passed"] is accepted
+E       assert True is False
+
+tests/test_knowledge_pages.py:483: AssertionError
+_ test_word_bound_covers_complete_rendered_native_content[512-513-False-native_text_fixture] _
+
+make_snapshot = <function native_text_fixture at 0x10a807920>, word_bound = 512
+words = 513, accepted = False
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        ("word_bound", "words", "accepted"),
+        [(512, 512, True), (512, 513, False), (512, 525, False), (4, 4, True), (4, 5, False)],
+    )
+    def test_word_bound_covers_complete_rendered_native_content(
+        make_snapshot, word_bound: int, words: int, accepted: bool
+    ) -> None:
+        snapshot, expected = make_snapshot()
+        content = "## Juniper\n\n" + "word " * (words - 2)
+        snapshot["model"]["content"] = content
+        snapshot["page"]["content"] = content
+        snapshot["model"]["reflect_response"]["text"] = content
+        if "native_generation" in snapshot:
+            snapshot["native_generation"]["result"]["text"] = content
+        expected["required_patterns"] = []
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+>       assert result["passed"] is accepted
+E       assert True is False
+
+tests/test_knowledge_pages.py:483: AssertionError
+_ test_word_bound_covers_complete_rendered_native_content[512-525-False-fixture] _
+
+make_snapshot = <function fixture at 0x10a806700>, word_bound = 512, words = 525
+accepted = False
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        ("word_bound", "words", "accepted"),
+        [(512, 512, True), (512, 513, False), (512, 525, False), (4, 4, True), (4, 5, False)],
+    )
+    def test_word_bound_covers_complete_rendered_native_content(
+        make_snapshot, word_bound: int, words: int, accepted: bool
+    ) -> None:
+        snapshot, expected = make_snapshot()
+        content = "## Juniper\n\n" + "word " * (words - 2)
+        snapshot["model"]["content"] = content
+        snapshot["page"]["content"] = content
+        snapshot["model"]["reflect_response"]["text"] = content
+        if "native_generation" in snapshot:
+            snapshot["native_generation"]["result"]["text"] = content
+        expected["required_patterns"] = []
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+>       assert result["passed"] is accepted
+E       assert True is False
+
+tests/test_knowledge_pages.py:483: AssertionError
+_ test_word_bound_covers_complete_rendered_native_content[512-525-False-native_text_fixture] _
+
+make_snapshot = <function native_text_fixture at 0x10a807920>, word_bound = 512
+words = 525, accepted = False
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        ("word_bound", "words", "accepted"),
+        [(512, 512, True), (512, 513, False), (512, 525, False), (4, 4, True), (4, 5, False)],
+    )
+    def test_word_bound_covers_complete_rendered_native_content(
+        make_snapshot, word_bound: int, words: int, accepted: bool
+    ) -> None:
+        snapshot, expected = make_snapshot()
+        content = "## Juniper\n\n" + "word " * (words - 2)
+        snapshot["model"]["content"] = content
+        snapshot["page"]["content"] = content
+        snapshot["model"]["reflect_response"]["text"] = content
+        if "native_generation" in snapshot:
+            snapshot["native_generation"]["result"]["text"] = content
+        expected["required_patterns"] = []
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+>       assert result["passed"] is accepted
+E       assert True is False
+
+tests/test_knowledge_pages.py:483: AssertionError
+__ test_word_bound_covers_complete_rendered_native_content[4-4-True-fixture] ___
+
+make_snapshot = <function fixture at 0x10a806700>, word_bound = 4, words = 4
+accepted = True
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        ("word_bound", "words", "accepted"),
+        [(512, 512, True), (512, 513, False), (512, 525, False), (4, 4, True), (4, 5, False)],
+    )
+    def test_word_bound_covers_complete_rendered_native_content(
+        make_snapshot, word_bound: int, words: int, accepted: bool
+    ) -> None:
+        snapshot, expected = make_snapshot()
+        content = "## Juniper\n\n" + "word " * (words - 2)
+        snapshot["model"]["content"] = content
+        snapshot["page"]["content"] = content
+        snapshot["model"]["reflect_response"]["text"] = content
+        if "native_generation" in snapshot:
+            snapshot["native_generation"]["result"]["text"] = content
+        expected["required_patterns"] = []
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+        assert result["passed"] is accepted
+>       assert result["rendered_words"] == words
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'rendered_words'
+
+tests/test_knowledge_pages.py:484: KeyError
+_ test_word_bound_covers_complete_rendered_native_content[4-4-True-native_text_fixture] _
+
+make_snapshot = <function native_text_fixture at 0x10a807920>, word_bound = 4
+words = 4, accepted = True
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        ("word_bound", "words", "accepted"),
+        [(512, 512, True), (512, 513, False), (512, 525, False), (4, 4, True), (4, 5, False)],
+    )
+    def test_word_bound_covers_complete_rendered_native_content(
+        make_snapshot, word_bound: int, words: int, accepted: bool
+    ) -> None:
+        snapshot, expected = make_snapshot()
+        content = "## Juniper\n\n" + "word " * (words - 2)
+        snapshot["model"]["content"] = content
+        snapshot["page"]["content"] = content
+        snapshot["model"]["reflect_response"]["text"] = content
+        if "native_generation" in snapshot:
+            snapshot["native_generation"]["result"]["text"] = content
+        expected["required_patterns"] = []
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+        assert result["passed"] is accepted
+>       assert result["rendered_words"] == words
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'rendered_words'
+
+tests/test_knowledge_pages.py:484: KeyError
+__ test_word_bound_covers_complete_rendered_native_content[4-5-False-fixture] __
+
+make_snapshot = <function fixture at 0x10a806700>, word_bound = 4, words = 5
+accepted = False
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        ("word_bound", "words", "accepted"),
+        [(512, 512, True), (512, 513, False), (512, 525, False), (4, 4, True), (4, 5, False)],
+    )
+    def test_word_bound_covers_complete_rendered_native_content(
+        make_snapshot, word_bound: int, words: int, accepted: bool
+    ) -> None:
+        snapshot, expected = make_snapshot()
+        content = "## Juniper\n\n" + "word " * (words - 2)
+        snapshot["model"]["content"] = content
+        snapshot["page"]["content"] = content
+        snapshot["model"]["reflect_response"]["text"] = content
+        if "native_generation" in snapshot:
+            snapshot["native_generation"]["result"]["text"] = content
+        expected["required_patterns"] = []
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+>       assert result["passed"] is accepted
+E       assert True is False
+
+tests/test_knowledge_pages.py:483: AssertionError
+_ test_word_bound_covers_complete_rendered_native_content[4-5-False-native_text_fixture] _
+
+make_snapshot = <function native_text_fixture at 0x10a807920>, word_bound = 4
+words = 5, accepted = False
+
+    @pytest.mark.parametrize("make_snapshot", [fixture, native_text_fixture])
+    @pytest.mark.parametrize(
+        ("word_bound", "words", "accepted"),
+        [(512, 512, True), (512, 513, False), (512, 525, False), (4, 4, True), (4, 5, False)],
+    )
+    def test_word_bound_covers_complete_rendered_native_content(
+        make_snapshot, word_bound: int, words: int, accepted: bool
+    ) -> None:
+        snapshot, expected = make_snapshot()
+        content = "## Juniper\n\n" + "word " * (words - 2)
+        snapshot["model"]["content"] = content
+        snapshot["page"]["content"] = content
+        snapshot["model"]["reflect_response"]["text"] = content
+        if "native_generation" in snapshot:
+            snapshot["native_generation"]["result"]["text"] = content
+        expected["required_patterns"] = []
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+>       assert result["passed"] is accepted
+E       assert True is False
+
+tests/test_knowledge_pages.py:483: AssertionError
+________ test_malformed_word_bound_fails_closed_without_mutation[None] _________
+
+word_bound = None
+
+    @pytest.mark.parametrize("word_bound", [None, False, True, 0, -1, "512", 512.0])
+    def test_malformed_word_bound_fails_closed_without_mutation(word_bound) -> None:
+        snapshot, expected = fixture()
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+>       assert result["passed"] is False
+E       assert True is False
+
+tests/test_knowledge_pages.py:495: AssertionError
+________ test_malformed_word_bound_fails_closed_without_mutation[False] ________
+
+word_bound = False
+
+    @pytest.mark.parametrize("word_bound", [None, False, True, 0, -1, "512", 512.0])
+    def test_malformed_word_bound_fails_closed_without_mutation(word_bound) -> None:
+        snapshot, expected = fixture()
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+>       assert result["passed"] is False
+E       assert True is False
+
+tests/test_knowledge_pages.py:495: AssertionError
+________ test_malformed_word_bound_fails_closed_without_mutation[True] _________
+
+word_bound = True
+
+    @pytest.mark.parametrize("word_bound", [None, False, True, 0, -1, "512", 512.0])
+    def test_malformed_word_bound_fails_closed_without_mutation(word_bound) -> None:
+        snapshot, expected = fixture()
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+>       assert result["passed"] is False
+E       assert True is False
+
+tests/test_knowledge_pages.py:495: AssertionError
+__________ test_malformed_word_bound_fails_closed_without_mutation[0] __________
+
+word_bound = 0
+
+    @pytest.mark.parametrize("word_bound", [None, False, True, 0, -1, "512", 512.0])
+    def test_malformed_word_bound_fails_closed_without_mutation(word_bound) -> None:
+        snapshot, expected = fixture()
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+>       assert result["passed"] is False
+E       assert True is False
+
+tests/test_knowledge_pages.py:495: AssertionError
+_________ test_malformed_word_bound_fails_closed_without_mutation[-1] __________
+
+word_bound = -1
+
+    @pytest.mark.parametrize("word_bound", [None, False, True, 0, -1, "512", 512.0])
+    def test_malformed_word_bound_fails_closed_without_mutation(word_bound) -> None:
+        snapshot, expected = fixture()
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+>       assert result["passed"] is False
+E       assert True is False
+
+tests/test_knowledge_pages.py:495: AssertionError
+_________ test_malformed_word_bound_fails_closed_without_mutation[512] _________
+
+word_bound = '512'
+
+    @pytest.mark.parametrize("word_bound", [None, False, True, 0, -1, "512", 512.0])
+    def test_malformed_word_bound_fails_closed_without_mutation(word_bound) -> None:
+        snapshot, expected = fixture()
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+>       assert result["passed"] is False
+E       assert True is False
+
+tests/test_knowledge_pages.py:495: AssertionError
+________ test_malformed_word_bound_fails_closed_without_mutation[512.0] ________
+
+word_bound = 512.0
+
+    @pytest.mark.parametrize("word_bound", [None, False, True, 0, -1, "512", 512.0])
+    def test_malformed_word_bound_fails_closed_without_mutation(word_bound) -> None:
+        snapshot, expected = fixture()
+        expected["max_words"] = word_bound
+        original = deepcopy((snapshot, expected))
+        result = evaluate(snapshot, expected)
+>       assert result["passed"] is False
+E       assert True is False
+
+tests/test_knowledge_pages.py:495: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_knowledge_pages.py::test_every_native_generation_requires_accepted_semantics[None-fixture]
+FAILED tests/test_knowledge_pages.py::test_every_native_generation_requires_accepted_semantics[None-native_text_fixture]
+FAILED tests/test_knowledge_pages.py::test_every_native_generation_requires_accepted_semantics[review1-fixture]
+FAILED tests/test_knowledge_pages.py::test_every_native_generation_requires_accepted_semantics[review1-native_text_fixture]
+FAILED tests/test_knowledge_pages.py::test_every_native_generation_requires_accepted_semantics[review2-fixture]
+FAILED tests/test_knowledge_pages.py::test_every_native_generation_requires_accepted_semantics[review2-native_text_fixture]
+FAILED tests/test_knowledge_pages.py::test_every_native_generation_requires_accepted_semantics[review3-fixture]
+FAILED tests/test_knowledge_pages.py::test_every_native_generation_requires_accepted_semantics[review3-native_text_fixture]
+FAILED tests/test_knowledge_pages.py::test_word_bound_covers_complete_rendered_native_content[512-512-True-fixture]
+FAILED tests/test_knowledge_pages.py::test_word_bound_covers_complete_rendered_native_content[512-512-True-native_text_fixture]
+FAILED tests/test_knowledge_pages.py::test_word_bound_covers_complete_rendered_native_content[512-513-False-fixture]
+FAILED tests/test_knowledge_pages.py::test_word_bound_covers_complete_rendered_native_content[512-513-False-native_text_fixture]
+FAILED tests/test_knowledge_pages.py::test_word_bound_covers_complete_rendered_native_content[512-525-False-fixture]
+FAILED tests/test_knowledge_pages.py::test_word_bound_covers_complete_rendered_native_content[512-525-False-native_text_fixture]
+FAILED tests/test_knowledge_pages.py::test_word_bound_covers_complete_rendered_native_content[4-4-True-fixture]
+FAILED tests/test_knowledge_pages.py::test_word_bound_covers_complete_rendered_native_content[4-4-True-native_text_fixture]
+FAILED tests/test_knowledge_pages.py::test_word_bound_covers_complete_rendered_native_content[4-5-False-fixture]
+FAILED tests/test_knowledge_pages.py::test_word_bound_covers_complete_rendered_native_content[4-5-False-native_text_fixture]
+FAILED tests/test_knowledge_pages.py::test_malformed_word_bound_fails_closed_without_mutation[None]
+FAILED tests/test_knowledge_pages.py::test_malformed_word_bound_fails_closed_without_mutation[False]
+FAILED tests/test_knowledge_pages.py::test_malformed_word_bound_fails_closed_without_mutation[True]
+FAILED tests/test_knowledge_pages.py::test_malformed_word_bound_fails_closed_without_mutation[0]
+FAILED tests/test_knowledge_pages.py::test_malformed_word_bound_fails_closed_without_mutation[-1]
+FAILED tests/test_knowledge_pages.py::test_malformed_word_bound_fails_closed_without_mutation[512]
+FAILED tests/test_knowledge_pages.py::test_malformed_word_bound_fails_closed_without_mutation[512.0]
+25 failed, 65 deselected in 0.18s

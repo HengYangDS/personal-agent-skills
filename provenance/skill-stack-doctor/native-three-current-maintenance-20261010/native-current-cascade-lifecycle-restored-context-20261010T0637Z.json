@@ -1,0 +1,24 @@
+{
+  "observed_at_utc": "2026-10-10T06:35:06.081659+00:00",
+  "step": "restored-context",
+  "command": [
+    "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+    "mcp",
+    "call",
+    "get_context",
+    "--server",
+    "http://127.0.0.1:21976/mcp",
+    "--args",
+    "{\"targets\":[\"agent/session_persistence.py::SessionPersistenceMixin\"],\"include\":[\"full_doc\"],\"compact\":false}",
+    "--format",
+    "json",
+    "--timeout",
+    "60s"
+  ],
+  "exit": 1,
+  "caller_deadline_seconds": 90,
+  "deadline_reached": false,
+  "elapsed_seconds": 0.074,
+  "stdout": "",
+  "stderr": "Error: connect using both streamable-http and SSE transports: initialize MCP client: Get \"http://127.0.0.1:21976/mcp\": dial tcp 127.0.0.1:21976: connect: connection refused\n"
+}

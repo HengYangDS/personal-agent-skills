@@ -1,0 +1,36 @@
+{
+  "observed_at_utc": "2026-10-10T06:21:26.960379+00:00",
+  "original_native_owner": "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+  "exact_selected_endpoint": "http://127.0.0.1:21976/mcp",
+  "command": [
+    "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+    "mcp",
+    "call",
+    "get_context",
+    "--server",
+    "http://127.0.0.1:21976/mcp",
+    "--args",
+    "{\"targets\":[\"onboarding/getting_started\"],\"include\":[\"full_doc\"],\"compact\":false}",
+    "--format",
+    "json",
+    "--timeout",
+    "60s"
+  ],
+  "arguments": {
+    "targets": [
+      "onboarding/getting_started"
+    ],
+    "include": [
+      "full_doc"
+    ],
+    "compact": false
+  },
+  "exit": 0,
+  "caller_deadline_seconds": 90,
+  "deadline_reached": false,
+  "elapsed_seconds": 0.706,
+  "stdout": "{\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"{\\\"targets\\\":{\\\"onboarding/getting_started\\\":{\\\"error\\\":\\\"Target not found: 'onboarding/getting_started'\\\"}},\\\"_meta\\\":{\\\"index_age_days\\\":0,\\\"indexed_commit\\\":\\\"5ccb59b09523\\\",\\\"embedder_degraded\\\":false}}\"\n    }\n  ],\n  \"structuredContent\": {\n    \"result\": {\n      \"_meta\": {\n        \"embedder_degraded\": false,\n        \"index_age_days\": 0,\n        \"indexed_commit\": \"5ccb59b09523\"\n      },\n      \"targets\": {\n        \"onboarding/getting_started\": {\n          \"error\": \"Target not found: 'onboarding/getting_started'\"\n        }\n      }\n    }\n  }\n}\n",
+  "stderr": "",
+  "not_running_agent_model_loop": true,
+  "whole_goal_complete": false
+}

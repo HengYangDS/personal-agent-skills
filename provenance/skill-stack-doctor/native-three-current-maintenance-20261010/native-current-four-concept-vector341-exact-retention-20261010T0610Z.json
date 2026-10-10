@@ -1,0 +1,72 @@
+{
+  "observed_at_utc": "2026-10-10T06:09:27.294083+00:00",
+  "owner": "Original installed LanceDB read-only current/prior table checkout; no restore/write/reindex",
+  "version": 341,
+  "row_count": 15886,
+  "previous_version": 340,
+  "all15886ids_preserved": true,
+  "changed_rows": [
+    "onboarding:onboarding/key_concepts",
+    "repo_overview:hermes-agent",
+    "onboarding:onboarding/getting_started",
+    "onboarding:onboarding/how_it_works"
+  ],
+  "all_nonselected_rows_vectors_snippets_exact": true,
+  "pages": [
+    {
+      "id": "onboarding:onboarding/getting_started",
+      "SQLite_version": 5,
+      "full_body_bytes": 4815,
+      "full_body_chars": 4813,
+      "vector_changed": true,
+      "vector_dimensions": 4096,
+      "native_content_snippet_chars": 2000,
+      "native_content_snippet_bytes": 2000,
+      "snippet_prefix_of_complete_body": true,
+      "full_body_sha256": "883a31d026111ed86d2321206bc1a36064800612af5d32fd8f4e4fb72bb95c5a",
+      "snippet_sha256": "16935533b193b4fc9d66b606c946e660ed223b97db7371288351715c58aa786f"
+    },
+    {
+      "id": "onboarding:onboarding/how_it_works",
+      "SQLite_version": 6,
+      "full_body_bytes": 17054,
+      "full_body_chars": 17054,
+      "vector_changed": true,
+      "vector_dimensions": 4096,
+      "native_content_snippet_chars": 2000,
+      "native_content_snippet_bytes": 2000,
+      "snippet_prefix_of_complete_body": true,
+      "full_body_sha256": "55fb587e295743c768d7274563a411488b15e0a05c9c4d6b63be12e9d5027554",
+      "snippet_sha256": "bcf9ab01c3c85105bf40a3b42d07347bdc764b072199693ccb1c4e1427823833"
+    },
+    {
+      "id": "onboarding:onboarding/key_concepts",
+      "SQLite_version": 5,
+      "full_body_bytes": 6005,
+      "full_body_chars": 6005,
+      "vector_changed": true,
+      "vector_dimensions": 4096,
+      "native_content_snippet_chars": 2000,
+      "native_content_snippet_bytes": 2000,
+      "snippet_prefix_of_complete_body": true,
+      "full_body_sha256": "ccdaa06243a1e3076cc5e9aff2c510ba86631f16c6153f2aec966ccda75c0b88",
+      "snippet_sha256": "1736ce022ae999ef2707931bc4900371a27a96adc722c5d75330cb30018e9712"
+    },
+    {
+      "id": "repo_overview:hermes-agent",
+      "SQLite_version": 6,
+      "full_body_bytes": 10133,
+      "full_body_chars": 10133,
+      "vector_changed": true,
+      "vector_dimensions": 4096,
+      "native_content_snippet_chars": 2000,
+      "native_content_snippet_bytes": 2000,
+      "snippet_prefix_of_complete_body": true,
+      "full_body_sha256": "a84ca0218d1dd6c468c01c5750f7f7243fbdf29dfd4a127fc08e3af6f3a26c79",
+      "snippet_sha256": "76ea9d2649842ddacbf33866c0d06a590fecf2a2580827e27d59e91cc3295089"
+    }
+  ],
+  "prior_wrong_field_probe": "content field does not exist; native schema names content_snippet; first read failed without mutation",
+  "full_source_embedding_scope": "qwen3-embedding:8b4096 vectors for updated native pages; how_it_works embedding input was capped at16000characters; public body itself is complete",
+  "whole_goal_complete": false
+}

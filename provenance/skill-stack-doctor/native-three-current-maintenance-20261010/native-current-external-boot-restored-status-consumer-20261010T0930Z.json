@@ -1,0 +1,18 @@
+{
+  "observed_at_utc": "2026-10-10T09:23:38.184656+00:00",
+  "command": [
+    "/Applications/ToolHive.app/Contents/Resources/bin/darwin-arm64/thv",
+    "status",
+    "repowise-hermes-readonly",
+    "--format",
+    "json"
+  ],
+  "exit": 0,
+  "caller_deadline_seconds": 30,
+  "deadline_reached": false,
+  "elapsed_seconds": 0.074,
+  "stdout": "{\n  \"name\": \"repowise-hermes-readonly\",\n  \"status\": \"running\",\n  \"package\": \"sha256:a9674a541d3e5f5e0d353f1a6d2b1185ed1e805991851e0dbacbe57fad8f25b6\",\n  \"url\": \"http://127.0.0.1:21976/mcp\",\n  \"port\": 21976,\n  \"transport\": \"stdio\",\n  \"proxy_mode\": \"streamable-http\",\n  \"group\": \"default\",\n  \"uptime\": \"1m\"\n}\n",
+  "stderr": "",
+  "scope": "Original native client on original selected endpoint after externally observed host boot; not Agent model loop",
+  "whole_goal_complete": false
+}

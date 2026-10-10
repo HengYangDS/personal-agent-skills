@@ -1,0 +1,2735 @@
+{
+  "subject": "Exact two-file owned gate native commit and canonical fast-forward preflight",
+  "lane": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence",
+  "canonical": "/Users/yheng/projects/agent-memory",
+  "base_head": "e0074745303705d3820a516dce4e3208edee59f2",
+  "owned": {
+    "eval/knowledge_pages.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3177156534,
+      "sha256": "aaa3d5f95f1f9678ea287fd42b4b04c9d177ce53f6415214c6af545b12a2927e"
+    },
+    "tests/test_knowledge_pages.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3177143265,
+      "sha256": "f2a535f96c284908a7f9701f4768643a2614dac39ef1a6c8c633878a01ead3e8"
+    }
+  },
+  "preserved_lane_sources": {
+    ".gitignore": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520138,
+      "sha256": "21a1252b2065a79e3ce12e297246d851e499c8469daf81fd38356f984d402b7b"
+    },
+    "docs/acceptance.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520140,
+      "sha256": "30018a82162cc418a9aa3024959b13197f0b3ef00eeb685b208110847dd126c2"
+    },
+    "docs/knowledge/current-concepts.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3199429156,
+      "sha256": "42ed69673a08cae7c028882e310fbb2f1e5c6d34ced67cd56d4add53aab6411b"
+    },
+    "docs/runbook.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520141,
+      "sha256": "53e8947554905f607da284120b924babed2e6f6289c32732e49b3908eadb1022"
+    },
+    "docs/superpowers/plans/2026-10-01-mem0-runtime.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520144,
+      "sha256": "3552319bd825f69de449ada0af7df19e6466043ec680fad10743638bf005e343"
+    },
+    "docs/superpowers/specs/2026-10-01-agent-memory-design.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520146,
+      "sha256": "d984f97906b99021993acaf2ac1727b33310415d09f4638002ac691c6852f4e6"
+    },
+    "eval/__init__.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520148,
+      "sha256": "0b3171a118f2c9f5de83e8c7cdfd3ae59a1bf7ec3a131bffaa8383c20f5deb3d"
+    },
+    "eval/facts.jsonl": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520149,
+      "sha256": "36bd75f5e09bf5ab9c995ae59e751b0a46a809f583f2b992588bcf65c5a50d02"
+    },
+    "eval/graphiti_pilot.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3180944816,
+      "sha256": "8664856350313c386db0010fafe7657f567f7b85528bdb2c81c0611f6223c137"
+    },
+    "eval/heldout-cases.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173875413,
+      "sha256": "1514c2cd0c71a9a12bb9d90b625777b5e9f1f6110dedc9e4825e9b76cb481f9f"
+    },
+    "eval/heldout.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173875414,
+      "sha256": "272d0342912165236a3b06ebefa737caf8debb93909602e522e1da056cd2a316"
+    },
+    "eval/native_cohort.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3176678524,
+      "sha256": "5a363ccd9ec2d7f5ee7eaba0045d7da0e04c76358cb2f0a401a394545126d634"
+    },
+    "eval/native_compaction.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3180757385,
+      "sha256": "bb149fc609412b75e5acd7152def7d0ad5c212092a72c1aa397a994ebce4f776"
+    },
+    "eval/native_readonly.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3179287138,
+      "sha256": "48e5e61562588359f3d26b906a734e912875c62aff7c7ce9fdde1f6caf07ffd6"
+    },
+    "eval/pilots/graphiti/requirements.in": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3180719059,
+      "sha256": "34fb8a73c8f4e09a0117385f0ab2b5aeccb760bbf7f8730e9708d023e4d0971f"
+    },
+    "eval/pilots/graphiti/requirements.lock": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3221018323,
+      "sha256": "82470de5f9406c07fd056117207753f5ed1f41ecd524b9d06811e6a722db3318"
+    },
+    "eval/pilots/graphiti/workload.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3180932382,
+      "sha256": "a8b6af3cfc24c4a8f48358ad77cc2673ca2146d2b3dc28967c6ca913d6197c0e"
+    },
+    "eval/queries.jsonl": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520150,
+      "sha256": "86913bc8c5dee11948cf27b92d25e826e2246c8ff0375b35c7613b46bb1362cb"
+    },
+    "eval/retrieval-heldout.json": {
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3176235569,
+      "sha256": "af25d48b059fcc5219b76a74384db807a43900ecab73de9b4292f4a6ad3a502b"
+    },
+    "eval/retrieval.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3176235489,
+      "sha256": "3bdf2abe2e989386f534ac12d436bd24921324fe077b13660ef8df00c342614e"
+    },
+    "eval/run.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520151,
+      "sha256": "e08cab3f1db1170ddc8ad251e3e35f8f8d56bac482bbb76b4309d8bc3db93ae4"
+    },
+    "eval/workload-episodic.mjs": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520152,
+      "sha256": "8560e464a6c7dd079410cbadfa71670902436740833ea6679efe4cb26c5115a2"
+    },
+    "eval/workload-queries.jsonl": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520153,
+      "sha256": "65febe6be66d268c507d590e99a6f8ca6b6bdc19edd1bcac62ba59b355f6a070"
+    },
+    "eval/workload-sources.jsonl": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520154,
+      "sha256": "5cefe786ebb89488633985da47a92331b9a44478947f8102efe27f5c4b35f0b5"
+    },
+    "eval/workload.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520155,
+      "sha256": "ffbc319f99c6c1d27ffd1997add7547e87677776711af917ba835bcfe0a545c8"
+    },
+    "integrations/hindsight/control_plane_ingress.cjs": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3177518095,
+      "sha256": "a967e26a96894466118152ba9620b42c8e53c8b67d2344893c5cd30fcc4aae2b"
+    },
+    "integrations/hindsight/missions/source-grounded-detailed-page.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3219584198,
+      "sha256": "25d48450fb9d9bbb0bb8eae0ac3703ffdf5fa908bb019016ba94a37718bae87e"
+    },
+    "integrations/hindsight/missions/source-grounded-history.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3206413884,
+      "sha256": "59d6aed5ef9df4a23b24cb52bc40a81378870d0efaaba1569289648c688d1bce"
+    },
+    "integrations/hindsight/missions/source-grounded-reflection.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3211525230,
+      "sha256": "fbe84e4d410d5f655fc7fef3deb4adc7dd0b98d98aab08c6d3bd2e91d53a08d0"
+    },
+    "integrations/hindsight/patches/chunk-local-source-deferral-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3205670208,
+      "sha256": "1c4c3a0e71c79cc7399083b3780aba4dce1e457f62ab36f046735a5f5319a1ef"
+    },
+    "integrations/hindsight/patches/chunk-local-source-deferral.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3205670207,
+      "sha256": "3e0ade3b2d3e7f82fb9ec93b42833ed701d18ca83290583ff1ebba4442eca9fb"
+    },
+    "integrations/hindsight/patches/consolidation-plan-admission-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3206976286,
+      "sha256": "692e25aa6e0b4a6b2d9b103dae760c831b77b92dc2794e285f73240c8414de70"
+    },
+    "integrations/hindsight/patches/consolidation-plan-admission.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3206976285,
+      "sha256": "9511adaaf5d4a9da43e1fa664333030f0f70a4509fb9a400663386df3aa5c9c6"
+    },
+    "integrations/hindsight/patches/consolidation-source-views-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3201487313,
+      "sha256": "42e63339d9a95f7350937b94b3a3cad776100e7d80a712146f78bfb7e73e6c05"
+    },
+    "integrations/hindsight/patches/consolidation-source-views.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3201487312,
+      "sha256": "67ce9af376888f0dddf767f8e7e977fa7e277706babfeef524e96198e6779c88"
+    },
+    "integrations/hindsight/patches/consolidation-transport-disposition-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3205886908,
+      "sha256": "68cebb05a68f384e0a3685a2528d0a513ae4bc40617895ce3ecfb2c72c56eb5e"
+    },
+    "integrations/hindsight/patches/consolidation-transport-disposition.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3205886907,
+      "sha256": "58830fd8df7773ff031f496615574140998dcb1def9afaab747331b1507861ec"
+    },
+    "integrations/hindsight/patches/control-plane-login-session-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3198832156,
+      "sha256": "ee552986b2378705c5ac1b6f4b716c316358040176e649917668ac0be1e212e8"
+    },
+    "integrations/hindsight/patches/control-plane-login-session.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3198832154,
+      "sha256": "673a2ded0dcc45bb4a248ab2df4065d90d8cc37a313dfab3380201c30a677874"
+    },
+    "integrations/hindsight/patches/control-plane-upstream-auth-status-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3228192644,
+      "sha256": "1902ef1e3331935169aee6dbe0697db5c4b7e007628fdb0694b2d41d1681a475"
+    },
+    "integrations/hindsight/patches/control-plane-upstream-auth-status.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3228192502,
+      "sha256": "a0494e86c38a09973447394e016eae6741f98d1ae7d90552d145fa830f3711ed"
+    },
+    "integrations/hindsight/patches/document-budget-evidence-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3208368540,
+      "sha256": "a3d7f20eae1f992813fb859e72c0d8c7f88457ad228d3deb593f407b6a62a3fb"
+    },
+    "integrations/hindsight/patches/document-budget-evidence.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3208368539,
+      "sha256": "76ad003812a5212edf3ff76011177c69efbf6da67198bc2347e9c710804d4f93"
+    },
+    "integrations/hindsight/patches/document-citation-integrity.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200301980,
+      "sha256": "0c9e1424d16b7d12adae3ce70c75803901e94ae310553b6c19bbc4e86804a596"
+    },
+    "integrations/hindsight/patches/document-citation-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200301981,
+      "sha256": "8ed8a2735de50cb18a000237d9c59319e19ecc505f1bec37dd6c060f9ade3388"
+    },
+    "integrations/hindsight/patches/document-contract-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3195764117,
+      "sha256": "e4070a6618eea3f2111803c936bc1fe52cc417d483a1d96b0e610a0fc61e6215"
+    },
+    "integrations/hindsight/patches/document-contract.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3195764116,
+      "sha256": "c9e4acec97bd291448ffbab0a088aceae21439b22dc25457abc9a6565dfe13c4"
+    },
+    "integrations/hindsight/patches/document-source-bindings-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3232477067,
+      "sha256": "ea7fcdeb09696e0ee7fdc5fcc4740e70c7f5e7af095e910b5e327d2ad036eb1f"
+    },
+    "integrations/hindsight/patches/document-source-bindings.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3232477066,
+      "sha256": "d0b14ad5226571ba5a71ec2ba9e49d3ea275e04ad8bec575ebc0d1c7759fe6ba"
+    },
+    "integrations/hindsight/patches/document-word-budget-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3228426379,
+      "sha256": "60c69158ab5fec8f2db4e28a3d4995c9b11eb47e9818c2eb55ce1a802a65a683"
+    },
+    "integrations/hindsight/patches/document-word-budget.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3228426378,
+      "sha256": "4f3c39cc923dfd7308db301e7d119e29dafbd78a1e108c0720380eae375f3fdf"
+    },
+    "integrations/hindsight/patches/document-worker-retry-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200678326,
+      "sha256": "cb8efb57c39b8fb14d40250282f6180cd4a0bebcc30887a67df8bbdbcf1e0e95"
+    },
+    "integrations/hindsight/patches/document-worker-retry.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200678325,
+      "sha256": "6c766a73387eade5884b8586df3ec836fce4fecce29db201ea3b8243dfca518b"
+    },
+    "integrations/hindsight/patches/empty-observation-native-requeue.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200249968,
+      "sha256": "3f102b1f08a11f2284570dd5be85a2e216d68c37f8d5eb2ef0bd2fd6af617bb9"
+    },
+    "integrations/hindsight/patches/empty-observation-requeue-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200249969,
+      "sha256": "fa133279bda7298b21dd1b24c9a5b95c98550bc5ee15d587a5cd33b1d4074f3a"
+    },
+    "integrations/hindsight/patches/exact-original-documents-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3229905544,
+      "sha256": "2dec08afcea41348258d6902a9c5576b69ecdfae4333bcfd89b874a64c5707e9"
+    },
+    "integrations/hindsight/patches/exact-original-documents.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3229903797,
+      "sha256": "b4163859a44d76b6f7399b4b7bafa80c560fa80843b25399683f6a530a9e49a1"
+    },
+    "integrations/hindsight/patches/exact-source-citation-placement-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3233143252,
+      "sha256": "dec8c7fad883feb856b98785aa2da28594a831c1515ceda2c84545bb6f599684"
+    },
+    "integrations/hindsight/patches/exact-source-citation-placement.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3233143251,
+      "sha256": "3965d583cd75c0a4e4b1491d0a68df0e85876f994304d48de5828e2422f56c36"
+    },
+    "integrations/hindsight/patches/exact-source-context-accounting-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3223113334,
+      "sha256": "3fc8b62e072d284c0fbc5f89cfc20439b73a22fedeeebae93da793eeb0b79581"
+    },
+    "integrations/hindsight/patches/exact-source-context-accounting.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3223113333,
+      "sha256": "e51399fa061847f3a69e6c1d6327c687860cb33ce7869bc0b3c4df432bf3246f"
+    },
+    "integrations/hindsight/patches/exact-source-finalization-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3229105953,
+      "sha256": "35533622dc87334d58ebd017325d50236936ae50b2c640e85c47c116f463201a"
+    },
+    "integrations/hindsight/patches/exact-source-finalization.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3229105952,
+      "sha256": "758ae89a32e24db5163e0d00aa34f319dbf13b1cb7998c63394939c3a5a8c532"
+    },
+    "integrations/hindsight/patches/exact-source-recall-budget-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3219640011,
+      "sha256": "54080c1f2112aed81ac8ee7002d4d9fcb024bae7789cd702bf0e469b624e79bc"
+    },
+    "integrations/hindsight/patches/exact-source-recall-budget.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3219640010,
+      "sha256": "a08e1ed5e4eef7dcb20ef69bad34afebdad7a3d34282a79796b9d54509f5eca5"
+    },
+    "integrations/hindsight/patches/exact-source-recall-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3215628678,
+      "sha256": "40ddd0ed7a0d631f82fce18a4b9e3c3f9f3115e1872356fa9e9c8a4f87b79055"
+    },
+    "integrations/hindsight/patches/exact-source-recall.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3215628677,
+      "sha256": "ba0523822c909eef1b56c0b51d3e91202d2930def656db3aed95646d3642bd2a"
+    },
+    "integrations/hindsight/patches/exact-source-temporal-projection-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3232848467,
+      "sha256": "6eee2cb005134108b77fc175b5fbf5b30d7a0624e4a14915d2ab22a7055839cb"
+    },
+    "integrations/hindsight/patches/exact-source-temporal-projection.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3232848071,
+      "sha256": "a37f2df62c30a3639d993a147e80253d451f6e93b4410da5c7237516786d7bc3"
+    },
+    "integrations/hindsight/patches/manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3192935249,
+      "sha256": "e329620a5dcf1b06f9600294e3bc993cda14ae48a5061b119eb6e66d1633a541"
+    },
+    "integrations/hindsight/patches/native-cli-Cargo.lock": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3223976525,
+      "sha256": "c2b45ff740315957147905038abfd171c6892312e0499582069db87499b0c6d8"
+    },
+    "integrations/hindsight/patches/native-cli-response-schema-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3223976526,
+      "sha256": "d21a7130928d8a9ae26f36ed721c25d0d4b97b0b089028003b1d7eaf61fc63ae"
+    },
+    "integrations/hindsight/patches/native-cli-response-schema.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3223976524,
+      "sha256": "494c024726e2e85a35175c50ba5edb7adb05450531861ec91f15658fae99e78d"
+    },
+    "integrations/hindsight/patches/ollama-named-tool-schema.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3192935248,
+      "sha256": "7277bd75c09e46bd0969c7fda925eaed5c92c7bb8b1034e23949f011f92e6a2f"
+    },
+    "integrations/hindsight/patches/ollama-ordinary-schema-grounding.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200170899,
+      "sha256": "7e287f51b482d939a073b8030f50584aa90970ab6176fb17e3373040145b8cb8"
+    },
+    "integrations/hindsight/patches/ollama-schema-refusal-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3233596717,
+      "sha256": "847b206b047a632799574a902d0bee8c933ad1a26f7f3b1a0e8bdbe07598c04b"
+    },
+    "integrations/hindsight/patches/ollama-schema-refusal.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3233596716,
+      "sha256": "f0c3636bc7530348c1855f46b3e5bdfd877f9e9d79b0436fa7d9e7b8560b77f7"
+    },
+    "integrations/hindsight/patches/ollama-tool-context-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3212511480,
+      "sha256": "7eaac94d8c850038438b159fba8f4ec0b26ea501c7b093b0e23f7bb38e8ce654"
+    },
+    "integrations/hindsight/patches/ollama-tool-context.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3212511479,
+      "sha256": "5ee47a2f1d713c05cb86458ad65f0f4fabf11613072351ba92596b10266f7ba2"
+    },
+    "integrations/hindsight/patches/operation-progress-detail-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3207198312,
+      "sha256": "9b90ac44d5548cc34815ac635f63ac5b6ec737e906e9048d8355878016a871dc"
+    },
+    "integrations/hindsight/patches/operation-progress-detail.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3207198311,
+      "sha256": "fb8fcf9dd05e6ee8ab32a77ad9941c0e0a3964d13a5b8431799647f9dcce8f73"
+    },
+    "integrations/hindsight/patches/ordinary-schema-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200170900,
+      "sha256": "1454850a4297dfc773b518c56aecdba6297e6c01aab2aa90003656d70eb6a998"
+    },
+    "integrations/hindsight/patches/reflect-context-capacity-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3227349277,
+      "sha256": "77ef1dce22afe7902eca1fc3077ded6b0d106d19872b2c71d9b7f71b83a26ae2"
+    },
+    "integrations/hindsight/patches/reflect-context-capacity.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3227349276,
+      "sha256": "78fff218371529b0f9e5b5b5f1f77fbbf3b75a5316dfe53e97513142e8310948"
+    },
+    "integrations/hindsight/patches/reflect-retrieval-allocation-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3227672650,
+      "sha256": "bfe664d2cbf647917e32feeac55121bf1f41d4d8c108d206ab2cd486fb79b4a5"
+    },
+    "integrations/hindsight/patches/reflect-retrieval-allocation.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3227672649,
+      "sha256": "31270cb417aeb4da0127ad7e397a1f099dab8e7cb407094f1a620c7e7be10b02"
+    },
+    "integrations/hindsight/patches/retain-context-capacity-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3227823314,
+      "sha256": "eacc0fec84a674d90302630628b4b11d110e6ceb2fcf22703ff52fcb2e6fe91c"
+    },
+    "integrations/hindsight/patches/retain-context-capacity.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3227823312,
+      "sha256": "5d1a4edb12da700854019b38f082982eac20841b39dac233ee21d05f6a6e644f"
+    },
+    "integrations/hindsight/patches/single-source-citation-sampling-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3204508969,
+      "sha256": "01e571b73049e0f8e349df28b224cd3f80c1db192cdfcbc47c73d21dc53e9339"
+    },
+    "integrations/hindsight/patches/single-source-citation-sampling.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3204508968,
+      "sha256": "396a247f6710abc59b8b85fee3a228a6d831a62b9d212e221deb7c5c4bcffdd0"
+    },
+    "integrations/hindsight/patches/source-clause-referent-context-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3204667283,
+      "sha256": "71da0daf606fa60142790d7ab89bd7d5ccc57e0f1dcf407bc8eba1ff9830466c"
+    },
+    "integrations/hindsight/patches/source-clause-referent-context.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3204667282,
+      "sha256": "5bfe00f2c39a8345afefafe26cde190348abebfcc852e206cef5e0c50c337d23"
+    },
+    "integrations/hindsight/patches/source-evidence-durability-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3204735532,
+      "sha256": "b9db80da0ac97e0567dfb4e4d8505feef3307e52d0d9c0449c7333d80dc8cc14"
+    },
+    "integrations/hindsight/patches/source-evidence-durability.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3204735531,
+      "sha256": "437bb336e9b27f53ca1ea848b87e9d5271b90905bf7a23858626ccee72fba4b7"
+    },
+    "integrations/hindsight/restore_retention_guard.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3195055064,
+      "sha256": "cf3b5172fb1493158b9d03d938f5d1272d7234ee6420e48fc29b8e6069acee10"
+    },
+    "integrations/hindsight/source_policy.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3251318089,
+      "sha256": "032d11cb393d6e2aca56f195c5ebfd6bcfaebf016076929e198d1c25cdc39e00"
+    },
+    "integrations/hindsight/structured_output_diagnostics.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3191835228,
+      "sha256": "e8a2646158576bd2231983c4cddb5255372a29c5c010deb4478d5ebd118e1d8a"
+    },
+    "integrations/hindsight/tests/control_plane_auth_origin.test.cjs": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3228188431,
+      "sha256": "5b3c13495aa9f55ed1b8881918043019197d2a14c3cc1adb3d99b62539804851"
+    },
+    "integrations/hindsight/tests/control_plane_ingress.test.cjs": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3177514612,
+      "sha256": "0eaf340fae7b8c9934b6c2f2a22340e33179a1556ac53c6da82ec80187cec665"
+    },
+    "integrations/hindsight/tests/control_plane_login.test.cjs": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3198831465,
+      "sha256": "649b145f74b9fbb148fbd6e1a09f51e3cd92a3f6d5dff1b8084956f2ae84f9fa"
+    },
+    "integrations/hindsight/tests/control_plane_messages_native.test.cjs": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3244962995,
+      "sha256": "70eb51af6438cf7e113c6fd723e3de584935f000faf9934cce235a01d3757dcb"
+    },
+    "integrations/hindsight/tests/control_plane_modal_native.test.cjs": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3244478375,
+      "sha256": "7492554c2daaae1deb5d2881e042d6279107ba9510a63d3ecb08bba4ef12975f"
+    },
+    "integrations/hindsight/tests/test_consolidation_evidence_postgres.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3202448385,
+      "sha256": "8fdb75318cd1dfaa60f02e3a24f9541438d2fade9b54922d40dec379dbd88756"
+    },
+    "integrations/hindsight/tests/test_consolidation_plan_admission.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3206963834,
+      "sha256": "e6ad893e9c1e6e0e87689ec8f75759996ce0bde791547e92e52a77b933e6e1e3"
+    },
+    "integrations/hindsight/tests/test_consolidation_source_views.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3201346792,
+      "sha256": "fc4233b191951412080f8153537ca0ee8de8072dccd70ab51c351f2144373b89"
+    },
+    "integrations/hindsight/tests/test_document_contract.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3195395613,
+      "sha256": "70984066d2be1777d22dbec928ae35148175798a221d9d9756ff6da1c4c93034"
+    },
+    "integrations/hindsight/tests/test_document_contract_postgres.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3195629017,
+      "sha256": "ccd0b58ed6eb9287a408bfc76cfc6b8d2ec76897297a385edbc561e3259784dc"
+    },
+    "integrations/hindsight/tests/test_exact_source_interfaces.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3215203045,
+      "sha256": "51f61873eea638f378a8f8509c5675312df20cbd953a8716e18bb6b5225594db"
+    },
+    "integrations/hindsight/tests/test_exact_source_recall.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3214914045,
+      "sha256": "bfacbbaa5019e5cf00b0713b3a657acad206710a047fc141a784f743c53e0f89"
+    },
+    "integrations/hindsight/tests/test_exact_source_temporal_projection.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3232840554,
+      "sha256": "aaa9a84ceca2f00e017ff8a643a446a258224e87113d0946728de83ce3b8dd02"
+    },
+    "integrations/hindsight/tests/test_named_tool_finalization.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3192883026,
+      "sha256": "414b2bd5142208a6f93767d809a4823d6e7c087d4b51fbe648edcbda6d988be2"
+    },
+    "integrations/hindsight/tests/test_native_diagnostics_lifecycle.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3240728671,
+      "sha256": "086129905de470a5f62f9b328f1ab4e1e2472ec64adf6052b1b73092ce2fb8bb"
+    },
+    "integrations/hindsight/tests/test_native_history_recovery.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3199555584,
+      "sha256": "f8c30290e435742b49e34236262261a7c00410aa026757ef98385056777f2427"
+    },
+    "integrations/hindsight/tests/test_native_history_recovery_postgres.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3199596212,
+      "sha256": "e3f314cb5439e1ee6c27cbe8c2c4443a614ed16591403c4074095f1c6e07281d"
+    },
+    "integrations/hindsight/tests/test_native_http_delivery_postgres.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3249479350,
+      "sha256": "de61027c58ce4da305cea31a1f12938d67908b47de793ca58c6180bc3d540f25"
+    },
+    "integrations/hindsight/tests/test_native_lifecycle.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3251318090,
+      "sha256": "909b3d1367a6ded11cec43868e92be367878414bda0e6bfa7933e47c7056a027"
+    },
+    "integrations/hindsight/tests/test_native_llm_admission.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3199185372,
+      "sha256": "b1092857612aed5fe2bef5f7e6753e7d8be5cb8d0e9b0fdada34a29c44994346"
+    },
+    "integrations/hindsight/tests/test_native_worker_drain.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3243513594,
+      "sha256": "c2e13e3b35dca6507fedaaaaa497bb446fac2964a97fc4a0a50ca4d75b76d83f"
+    },
+    "integrations/hindsight/tests/test_official_control_plane.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3240414657,
+      "sha256": "1ddff8f242da50ee87d94ed42cfe21a0a96579ea3cc07421d4eb1e3e97fffb9b"
+    },
+    "integrations/hindsight/tests/test_official_native_outcomes_postgres.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3239016989,
+      "sha256": "acbaa26dd85ec2306a621dc9868a028b8029ac747a6ae2eb629ab1dc391c3ef5"
+    },
+    "integrations/hindsight/tests/test_ollama_named_schema.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3192390137,
+      "sha256": "d45dd122243cbc9a30890aa4840e7eb14361004d068e4813c4941acaea78a199"
+    },
+    "integrations/hindsight/tests/test_ollama_ordinary_tools.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3212403692,
+      "sha256": "49d9bed7886a6ee5a111f836dc847bcdfb0f3742dc23e1b6db0470a460101a4f"
+    },
+    "integrations/hindsight/tests/test_operation_progress.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3207185079,
+      "sha256": "6483dbcfa2d6a395e556350e36dedb180d3904a60e9d07e8a1b6c645d2e9e339"
+    },
+    "integrations/hindsight/tests/test_reflect_context_capacity.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3226863054,
+      "sha256": "90fe115801fc306c02822c141927026fa1f1fc2cbd37f69a821c7114c9bdd3d2"
+    },
+    "integrations/hindsight/tests/test_reflection_mission.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3211334253,
+      "sha256": "39a94f19e9da5a6af7091fb41eff18d661ed2206547149536ccb515578fa305d"
+    },
+    "integrations/hindsight/tests/test_restore_retention_guard.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3195052852,
+      "sha256": "02b23ea66aacd592c13968976935cb1159c7aff702357ff3a2c94121ba1f72bb"
+    },
+    "integrations/hindsight/tests/test_retain_context_capacity.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3227820863,
+      "sha256": "af723ad50f45585dfb197969e80ba0676f0a55c250c351cf5369b95d9b88a535"
+    },
+    "integrations/hindsight/tests/test_source_policy.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3251318091,
+      "sha256": "83a067aa48e63d1c733d9d58e621c1b3526fbae5dace44f382f61651ad04e0cd"
+    },
+    "integrations/semantica/explorer_view.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3181131379,
+      "sha256": "320993673a8246388eebb75e7c3d3ac87e7dff8c81cbfbcb0ef9cacb6eaee7df"
+    },
+    "integrations/semantica/patches/LICENSE": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3219455337,
+      "sha256": "7650ef0576603b337c310b9ad9dc051819257213abc44b720d9e678f8e4f4c40"
+    },
+    "integrations/semantica/patches/mcp-graph-freshness-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3224112135,
+      "sha256": "dd8a66ace0f2e30e6dddd8a453d74f56253ff27348107017facc689512bd24d2"
+    },
+    "integrations/semantica/patches/mcp-graph-freshness.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3224112134,
+      "sha256": "dbfcb99cabcbf1f37bd1df497dfa60fcccf002175929d460aaa5712e9a1863f3"
+    },
+    "integrations/semantica/patches/upstream-explorer-path-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3243149736,
+      "sha256": "e28a5afe23599cde8f1c8daa99d681dc413082b9b4bf04a21225f7ee5faeefd3"
+    },
+    "integrations/semantica/patches/upstream-explorer-path.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3243149735,
+      "sha256": "4e9e9a40ef3e31684e1001166fc4137d09a9a802b947b8c61b389ec2fa964363"
+    },
+    "integrations/semantica/tests/test_mcp_graph_freshness.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3224100599,
+      "sha256": "a1bd7aa0a153530affaf4ce90c6ebe327e01c1ef35401c294ce71613e5dbac0b"
+    },
+    "integrations/xgrammar/LICENSE": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3197047479,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "integrations/xgrammar/NOTICE": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3197047480,
+      "sha256": "769c6907073c65801bfcfe3ce1c0e80bf0ae4e124e2769d4f026c038ad583c0f"
+    },
+    "integrations/xgrammar/README.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3197047923,
+      "sha256": "04e91bc7344fdfada028911003d86bded0c0a986e689e451130b57fb0ce4fdb2"
+    },
+    "integrations/xgrammar/patches/filtered-repeat.patch": {
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3197047478,
+      "sha256": "2a50bb5cd21d0c2e2833b9fab79a47f6b3f0de0d47e7942a7bd7895d451e9cb5"
+    },
+    "integrations/xgrammar/patches/manifest.json": {
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3197047481,
+      "sha256": "5ad0ea58fcb641abf04895091b731c96f7af3c1ef36d986763aa449d588da6da"
+    },
+    "pyproject.toml": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520156,
+      "sha256": "82c26476de1d256988b0f036c4061709785c927a9a8d212de30d387dfd874ced"
+    },
+    "skills/local-mem0-memory/SKILL.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520159,
+      "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4"
+    },
+    "src/agent_memory/__init__.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520162,
+      "sha256": "fabfb25dfcbd1b34cc29043f1fe401666df7f4f42505c831833ce8963309f43b"
+    },
+    "src/agent_memory/__main__.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520163,
+      "sha256": "db73d6fce949fe1e1e15fa40ce99f624071e744435d6db50e09f86bbaae923c2"
+    },
+    "src/agent_memory/config.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520164,
+      "sha256": "3f92632ee24ff54eef6c78ffb638d1a7297ce3fac77ab263d7d432424b8be619"
+    },
+    "src/agent_memory/engine.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520165,
+      "sha256": "6b0a05266285665bc63aa67716d8bbe140ba4d0891a3fcf105ecf369410dbb48"
+    },
+    "src/agent_memory/gui.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520166,
+      "sha256": "8956f212f0429f5d81a3d03d0dd6ab9b3fc1db63dcf1be256c55ef70aee65341"
+    },
+    "src/agent_memory/observability.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173640034,
+      "sha256": "36f7e9336bee67eb0074f0841fbf2e7b04fb52c6b755a6fa8db813eef5ce611a"
+    },
+    "src/agent_memory/policy.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520167,
+      "sha256": "31c6379237e0fb9b0be25b178a25f2e6a1fd6db22f7642e7b4f2b9a5b3b36443"
+    },
+    "src/agent_memory/qualification.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3177365558,
+      "sha256": "3200512881cbbd66404317e6f39e9f01b37418088a9345866450169483da06bb"
+    },
+    "src/agent_memory/recovery.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173603012,
+      "sha256": "0090783dccf907bb96eb5ef40fbed0bacf167af82e7cbd6a8a899e94b14dd70a"
+    },
+    "src/agent_memory/revocations.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520168,
+      "sha256": "06ccaba24f4a4a34cff72faedb16ad015f6450067b8e41fde643f9f2bd35b26d"
+    },
+    "src/agent_memory/scope.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520169,
+      "sha256": "9a01c0a2b4d119c5d4bf5da67594bec1771c7fcf327133a88a92d2ae8fbf0b5a"
+    },
+    "src/agent_memory/server.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520170,
+      "sha256": "684b7bc9dea58847b322f16ac295795e06fdc4ea997a416a4f5d44fb3c0395a6"
+    },
+    "src/agent_memory/service.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520171,
+      "sha256": "38decfccc965b561800801d1b3bd9557e5b0c2f572101ce383fcdeaa55feb88b"
+    },
+    "src/agent_memory/static/app.css": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520173,
+      "sha256": "097cf3965e60629900312dfa24876a016349c74caa24f8f827cd5c247c0cba32"
+    },
+    "src/agent_memory/static/app.js": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520174,
+      "sha256": "cfa087f587a71f67134807553a918ab51f96f497a0c5d2bf3605c4003d8f0217"
+    },
+    "src/agent_memory/static/favicon.svg": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520175,
+      "sha256": "7fbde80cfb4cdbe0614f5bc9e69a4e79d5b5ddea50a0ade62d0d9f940d94a342"
+    },
+    "src/agent_memory/static/index.html": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520176,
+      "sha256": "9d83c01f2f5cb7da93a77e82148eadaa327f169b3fa2bcffe7082eacdcdd9532"
+    },
+    "src/agent_memory/static/visuals.js": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3181448061,
+      "sha256": "910891196fe18390cac8fb6ae5a4ecef5a313da92154cc003448ab3a3d465397"
+    },
+    "src/agent_memory/visuals.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3181425127,
+      "sha256": "3113904cb5bd1bf4e4e2bde8b2c44e8a6167c0177bbc10e5981543335e9fe135"
+    },
+    "tests/test_cli.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520178,
+      "sha256": "93f1272dc4f1d047ec25769edc0807120fe057b5ee8bf86dee86fe8caaa43ebe"
+    },
+    "tests/test_config.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520179,
+      "sha256": "e63b4ee2d5c47026132bc6dc16fb776039c55d9200a7bf0056e343f5b385d595"
+    },
+    "tests/test_engine.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520180,
+      "sha256": "d61a2203c478e7ea147dd8f7228459d156c21d2754ae77359b98bed214b55349"
+    },
+    "tests/test_eval.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520181,
+      "sha256": "44087b4c489988cd28b49f178903f3e5b5226c23531c20d075017e0e1c332145"
+    },
+    "tests/test_explorer_native_analysis.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3182221791,
+      "sha256": "cb5bd47b9f72fed978dc12a77e0352932bf9b7938bfa42b1e69c04f02c64c66b"
+    },
+    "tests/test_explorer_view.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3181129713,
+      "sha256": "ee87664ab5eda13a71e351843a7a3f624bd05668b797a1ce86b084e6089687e9"
+    },
+    "tests/test_graphiti_native_client.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3181536213,
+      "sha256": "b5f9949fd67d6855af82d85bad555b9954a0fdf6780df691447d48f5468b0dfb"
+    },
+    "tests/test_graphiti_pilot.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3180932383,
+      "sha256": "489007a485ab898ab5f213b795c6a9f885f6a1319f32afcde07dbaec9f17de51"
+    },
+    "tests/test_gui.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520182,
+      "sha256": "278bf419d6a74aeb3ec0cd906734703eaab85ef20eb4063c944f47e201cca8fe"
+    },
+    "tests/test_heldout.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3174196636,
+      "sha256": "9f5e9583a98ae0ae010e81c5c0e6938a7b899d0ba62e69234d025361f2a03481"
+    },
+    "tests/test_hindsight_output_diagnostics.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3191832348,
+      "sha256": "76375cc3004449486f0f79cc78fbec1595c6c8ffa1adbdc2894497a1da7dd837"
+    },
+    "tests/test_http_integration.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520183,
+      "sha256": "668c454fedf0cd8d8b87049b36d9da13eac1b1b4935d0795c9980bcdf2757025"
+    },
+    "tests/test_mem0_integration.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520184,
+      "sha256": "623a401a18b9d44e287d4a6c48215f52f4643c7b8f486cf99bf848cea2464cc2"
+    },
+    "tests/test_native_cohort.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3176640149,
+      "sha256": "a966d30e4f6932cc3c4e6a05a20e85a456809a9294f336e7daabdfda8514bc9d"
+    },
+    "tests/test_native_compaction.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3180632391,
+      "sha256": "44d20392cb1f0f41854b1c9dec25fdefc7f8b00a4df9e562440e2efdee1cad5e"
+    },
+    "tests/test_native_readonly.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3179275586,
+      "sha256": "90223e766aacdd9ef849019ac8d280c8bc37483fd9a532b42235a19be92a0a85"
+    },
+    "tests/test_observability.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173639860,
+      "sha256": "45cd929d5aaf44c3a88810bed0773b6f371b1a1588bc101bad6b46ea17605710"
+    },
+    "tests/test_policy.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520185,
+      "sha256": "fd15f9943b42a4c3a2b66518c602998cead600e2d28f4f511013f4908f5d378c"
+    },
+    "tests/test_qualification.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3177347812,
+      "sha256": "0709fd2218a817db39d329aef97334372ddaa73bc2f44508e1b14c2073e87836"
+    },
+    "tests/test_recovery.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173596654,
+      "sha256": "8178f4a6ff4f7081d703c3e197ce3cedc4e0a9f1c9fb4754f3ca867c4a43e8ca"
+    },
+    "tests/test_retrieval_eval.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3176215924,
+      "sha256": "528645ffadde1691634fa66a26c9af76fc8a0961d3f01fe7d1c88d5613228b29"
+    },
+    "tests/test_retrieval_order.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3175953088,
+      "sha256": "a3580001412112acc5f362aa9cd771cb8427f68d60ae6ae8b8060d9db76c2b47"
+    },
+    "tests/test_revocations.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520186,
+      "sha256": "2e9a985a92fd896e93131ce11ed07b461ac86aad25ef94d3e3287207013c12b8"
+    },
+    "tests/test_scope.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520187,
+      "sha256": "0d08e37d081d4ee15afec4b9ddc003ca19de8d20fcaf1ab5e1f9bd3dad9f23f6"
+    },
+    "tests/test_semantica_mcp_patch_contract.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3224112444,
+      "sha256": "7478941a520cfc2695a0c6210954bbb1f70b94e6fb62f071d446f780dd2b28fe"
+    },
+    "tests/test_semantica_mcp_stdio.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3224108559,
+      "sha256": "84cef8d5a120a88f40729efe8743409b6429548d0dae6db515f54393696b0ec2"
+    },
+    "tests/test_server.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520188,
+      "sha256": "3444e1ef987508c79219e27c23bf137ab5fcd9100bf77881d1f61b15d47a7b72"
+    },
+    "tests/test_service.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520189,
+      "sha256": "29b7ca3ce21679317858cfd1e025748405b8cec65982e229baca2aa74925de30"
+    },
+    "tests/test_visuals.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3181389881,
+      "sha256": "a0f0d35aaeaf29362c0aecaeac6a6b45bb780809a47e0a76e208be2bcb47ce20"
+    },
+    "tests/test_visuals_time.cjs": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3182476069,
+      "sha256": "37c16b62e3ca93546728421fd0773db579135774e0ec007f339f18ebdb4cd12e"
+    },
+    "uv.lock": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3173520190,
+      "sha256": "db43e5340710bfb0cf38da497e659fc792897cbf72c649ddab6536581e471647"
+    }
+  },
+  "canonical_preimages": {
+    ".gitignore": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3209861647,
+      "sha256": "21a1252b2065a79e3ce12e297246d851e499c8469daf81fd38356f984d402b7b"
+    },
+    "docs/acceptance.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3252758605,
+      "sha256": "007e7b3529895cde73e1f04be25e3f86d1fea8e23019da1f20dca4d0b950958c"
+    },
+    "docs/knowledge/current-concepts.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200592759,
+      "sha256": "42ed69673a08cae7c028882e310fbb2f1e5c6d34ced67cd56d4add53aab6411b"
+    },
+    "docs/runbook.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3252758606,
+      "sha256": "53e8947554905f607da284120b924babed2e6f6289c32732e49b3908eadb1022"
+    },
+    "docs/superpowers/plans/2026-10-01-mem0-runtime.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3252758607,
+      "sha256": "a1d1d25dc2967bd8e95ef5a378372c0f61476abf68582b106bc61c652b43ae55"
+    },
+    "docs/superpowers/specs/2026-10-01-agent-memory-design.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3233427769,
+      "sha256": "d984f97906b99021993acaf2ac1727b33310415d09f4638002ac691c6852f4e6"
+    },
+    "eval/__init__.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156660420,
+      "sha256": "0b3171a118f2c9f5de83e8c7cdfd3ae59a1bf7ec3a131bffaa8383c20f5deb3d"
+    },
+    "eval/facts.jsonl": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156659474,
+      "sha256": "36bd75f5e09bf5ab9c995ae59e751b0a46a809f583f2b992588bcf65c5a50d02"
+    },
+    "eval/graphiti_pilot.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3182974844,
+      "sha256": "8664856350313c386db0010fafe7657f567f7b85528bdb2c81c0611f6223c137"
+    },
+    "eval/heldout-cases.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3174344081,
+      "sha256": "1514c2cd0c71a9a12bb9d90b625777b5e9f1f6110dedc9e4825e9b76cb481f9f"
+    },
+    "eval/heldout.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3174344082,
+      "sha256": "272d0342912165236a3b06ebefa737caf8debb93909602e522e1da056cd2a316"
+    },
+    "eval/knowledge_pages.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3191548065,
+      "sha256": "08d2ad7e0a81e33c568d93038070148170cd3bf6f93d6db771704f14d61f94b3"
+    },
+    "eval/native_cohort.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3184310580,
+      "sha256": "5a363ccd9ec2d7f5ee7eaba0045d7da0e04c76358cb2f0a401a394545126d634"
+    },
+    "eval/native_compaction.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3184310581,
+      "sha256": "bb149fc609412b75e5acd7152def7d0ad5c212092a72c1aa397a994ebce4f776"
+    },
+    "eval/native_readonly.py": {
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3187806219,
+      "sha256": "48e5e61562588359f3d26b906a734e912875c62aff7c7ce9fdde1f6caf07ffd6"
+    },
+    "eval/pilots/graphiti/requirements.in": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3182974848,
+      "sha256": "34fb8a73c8f4e09a0117385f0ab2b5aeccb760bbf7f8730e9708d023e4d0971f"
+    },
+    "eval/pilots/graphiti/requirements.lock": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3222844363,
+      "sha256": "82470de5f9406c07fd056117207753f5ed1f41ecd524b9d06811e6a722db3318"
+    },
+    "eval/pilots/graphiti/workload.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3182974852,
+      "sha256": "a8b6af3cfc24c4a8f48358ad77cc2673ca2146d2b3dc28967c6ca913d6197c0e"
+    },
+    "eval/queries.jsonl": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156659475,
+      "sha256": "86913bc8c5dee11948cf27b92d25e826e2246c8ff0375b35c7613b46bb1362cb"
+    },
+    "eval/retrieval-heldout.json": {
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3176443631,
+      "sha256": "af25d48b059fcc5219b76a74384db807a43900ecab73de9b4292f4a6ad3a502b"
+    },
+    "eval/retrieval.py": {
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3176443632,
+      "sha256": "3bdf2abe2e989386f534ac12d436bd24921324fe077b13660ef8df00c342614e"
+    },
+    "eval/run.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156660421,
+      "sha256": "e08cab3f1db1170ddc8ad251e3e35f8f8d56bac482bbb76b4309d8bc3db93ae4"
+    },
+    "eval/workload-episodic.mjs": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3166161482,
+      "sha256": "8560e464a6c7dd079410cbadfa71670902436740833ea6679efe4cb26c5115a2"
+    },
+    "eval/workload-queries.jsonl": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3166026252,
+      "sha256": "65febe6be66d268c507d590e99a6f8ca6b6bdc19edd1bcac62ba59b355f6a070"
+    },
+    "eval/workload-sources.jsonl": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3166026251,
+      "sha256": "5cefe786ebb89488633985da47a92331b9a44478947f8102efe27f5c4b35f0b5"
+    },
+    "eval/workload.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3166161481,
+      "sha256": "ffbc319f99c6c1d27ffd1997add7547e87677776711af917ba835bcfe0a545c8"
+    },
+    "integrations/hindsight/control_plane_ingress.cjs": {
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3178519885,
+      "sha256": "a967e26a96894466118152ba9620b42c8e53c8b67d2344893c5cd30fcc4aae2b"
+    },
+    "integrations/hindsight/missions/source-grounded-detailed-page.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3223397125,
+      "sha256": "25d48450fb9d9bbb0bb8eae0ac3703ffdf5fa908bb019016ba94a37718bae87e"
+    },
+    "integrations/hindsight/missions/source-grounded-history.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3209861653,
+      "sha256": "59d6aed5ef9df4a23b24cb52bc40a81378870d0efaaba1569289648c688d1bce"
+    },
+    "integrations/hindsight/missions/source-grounded-reflection.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3223397126,
+      "sha256": "fbe84e4d410d5f655fc7fef3deb4adc7dd0b98d98aab08c6d3bd2e91d53a08d0"
+    },
+    "integrations/hindsight/patches/chunk-local-source-deferral-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3206109847,
+      "sha256": "1c4c3a0e71c79cc7399083b3780aba4dce1e457f62ab36f046735a5f5319a1ef"
+    },
+    "integrations/hindsight/patches/chunk-local-source-deferral.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3206109848,
+      "sha256": "3e0ade3b2d3e7f82fb9ec93b42833ed701d18ca83290583ff1ebba4442eca9fb"
+    },
+    "integrations/hindsight/patches/consolidation-plan-admission-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3209861654,
+      "sha256": "692e25aa6e0b4a6b2d9b103dae760c831b77b92dc2794e285f73240c8414de70"
+    },
+    "integrations/hindsight/patches/consolidation-plan-admission.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3209861655,
+      "sha256": "9511adaaf5d4a9da43e1fa664333030f0f70a4509fb9a400663386df3aa5c9c6"
+    },
+    "integrations/hindsight/patches/consolidation-source-views-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3203874362,
+      "sha256": "42e63339d9a95f7350937b94b3a3cad776100e7d80a712146f78bfb7e73e6c05"
+    },
+    "integrations/hindsight/patches/consolidation-source-views.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3203874363,
+      "sha256": "67ce9af376888f0dddf767f8e7e977fa7e277706babfeef524e96198e6779c88"
+    },
+    "integrations/hindsight/patches/consolidation-transport-disposition-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3206109849,
+      "sha256": "68cebb05a68f384e0a3685a2528d0a513ae4bc40617895ce3ecfb2c72c56eb5e"
+    },
+    "integrations/hindsight/patches/consolidation-transport-disposition.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3206109850,
+      "sha256": "58830fd8df7773ff031f496615574140998dcb1def9afaab747331b1507861ec"
+    },
+    "integrations/hindsight/patches/control-plane-login-session-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3245066637,
+      "sha256": "ee552986b2378705c5ac1b6f4b716c316358040176e649917668ac0be1e212e8"
+    },
+    "integrations/hindsight/patches/control-plane-login-session.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3198879206,
+      "sha256": "673a2ded0dcc45bb4a248ab2df4065d90d8cc37a313dfab3380201c30a677874"
+    },
+    "integrations/hindsight/patches/control-plane-upstream-auth-status-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3228239591,
+      "sha256": "1902ef1e3331935169aee6dbe0697db5c4b7e007628fdb0694b2d41d1681a475"
+    },
+    "integrations/hindsight/patches/control-plane-upstream-auth-status.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3228239605,
+      "sha256": "a0494e86c38a09973447394e016eae6741f98d1ae7d90552d145fa830f3711ed"
+    },
+    "integrations/hindsight/patches/document-budget-evidence-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3217615336,
+      "sha256": "a3d7f20eae1f992813fb859e72c0d8c7f88457ad228d3deb593f407b6a62a3fb"
+    },
+    "integrations/hindsight/patches/document-budget-evidence.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3217615337,
+      "sha256": "76ad003812a5212edf3ff76011177c69efbf6da67198bc2347e9c710804d4f93"
+    },
+    "integrations/hindsight/patches/document-citation-integrity.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200592762,
+      "sha256": "0c9e1424d16b7d12adae3ce70c75803901e94ae310553b6c19bbc4e86804a596"
+    },
+    "integrations/hindsight/patches/document-citation-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200592763,
+      "sha256": "8ed8a2735de50cb18a000237d9c59319e19ecc505f1bec37dd6c060f9ade3388"
+    },
+    "integrations/hindsight/patches/document-contract-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3198455921,
+      "sha256": "e4070a6618eea3f2111803c936bc1fe52cc417d483a1d96b0e610a0fc61e6215"
+    },
+    "integrations/hindsight/patches/document-contract.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3195855612,
+      "sha256": "c9e4acec97bd291448ffbab0a088aceae21439b22dc25457abc9a6565dfe13c4"
+    },
+    "integrations/hindsight/patches/document-source-bindings-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3247000544,
+      "sha256": "ea7fcdeb09696e0ee7fdc5fcc4740e70c7f5e7af095e910b5e327d2ad036eb1f"
+    },
+    "integrations/hindsight/patches/document-source-bindings.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3247000545,
+      "sha256": "d0b14ad5226571ba5a71ec2ba9e49d3ea275e04ad8bec575ebc0d1c7759fe6ba"
+    },
+    "integrations/hindsight/patches/document-word-budget-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3230111392,
+      "sha256": "60c69158ab5fec8f2db4e28a3d4995c9b11eb47e9818c2eb55ce1a802a65a683"
+    },
+    "integrations/hindsight/patches/document-word-budget.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3230111393,
+      "sha256": "4f3c39cc923dfd7308db301e7d119e29dafbd78a1e108c0720380eae375f3fdf"
+    },
+    "integrations/hindsight/patches/document-worker-retry-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200791186,
+      "sha256": "cb8efb57c39b8fb14d40250282f6180cd4a0bebcc30887a67df8bbdbcf1e0e95"
+    },
+    "integrations/hindsight/patches/document-worker-retry.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200791187,
+      "sha256": "6c766a73387eade5884b8586df3ec836fce4fecce29db201ea3b8243dfca518b"
+    },
+    "integrations/hindsight/patches/empty-observation-native-requeue.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200592764,
+      "sha256": "3f102b1f08a11f2284570dd5be85a2e216d68c37f8d5eb2ef0bd2fd6af617bb9"
+    },
+    "integrations/hindsight/patches/empty-observation-requeue-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200592765,
+      "sha256": "fa133279bda7298b21dd1b24c9a5b95c98550bc5ee15d587a5cd33b1d4074f3a"
+    },
+    "integrations/hindsight/patches/exact-original-documents-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3230111394,
+      "sha256": "2dec08afcea41348258d6902a9c5576b69ecdfae4333bcfd89b874a64c5707e9"
+    },
+    "integrations/hindsight/patches/exact-original-documents.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3230111395,
+      "sha256": "b4163859a44d76b6f7399b4b7bafa80c560fa80843b25399683f6a530a9e49a1"
+    },
+    "integrations/hindsight/patches/exact-source-citation-placement-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3247000546,
+      "sha256": "dec8c7fad883feb856b98785aa2da28594a831c1515ceda2c84545bb6f599684"
+    },
+    "integrations/hindsight/patches/exact-source-citation-placement.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3247000547,
+      "sha256": "3965d583cd75c0a4e4b1491d0a68df0e85876f994304d48de5828e2422f56c36"
+    },
+    "integrations/hindsight/patches/exact-source-context-accounting-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3223397127,
+      "sha256": "3fc8b62e072d284c0fbc5f89cfc20439b73a22fedeeebae93da793eeb0b79581"
+    },
+    "integrations/hindsight/patches/exact-source-context-accounting.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3223397128,
+      "sha256": "e51399fa061847f3a69e6c1d6327c687860cb33ce7869bc0b3c4df432bf3246f"
+    },
+    "integrations/hindsight/patches/exact-source-finalization-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3230111396,
+      "sha256": "35533622dc87334d58ebd017325d50236936ae50b2c640e85c47c116f463201a"
+    },
+    "integrations/hindsight/patches/exact-source-finalization.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3230111397,
+      "sha256": "758ae89a32e24db5163e0d00aa34f319dbf13b1cb7998c63394939c3a5a8c532"
+    },
+    "integrations/hindsight/patches/exact-source-recall-budget-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3223397129,
+      "sha256": "54080c1f2112aed81ac8ee7002d4d9fcb024bae7789cd702bf0e469b624e79bc"
+    },
+    "integrations/hindsight/patches/exact-source-recall-budget.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3223397130,
+      "sha256": "a08e1ed5e4eef7dcb20ef69bad34afebdad7a3d34282a79796b9d54509f5eca5"
+    },
+    "integrations/hindsight/patches/exact-source-recall-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3216140266,
+      "sha256": "40ddd0ed7a0d631f82fce18a4b9e3c3f9f3115e1872356fa9e9c8a4f87b79055"
+    },
+    "integrations/hindsight/patches/exact-source-recall.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3216140267,
+      "sha256": "ba0523822c909eef1b56c0b51d3e91202d2930def656db3aed95646d3642bd2a"
+    },
+    "integrations/hindsight/patches/exact-source-temporal-projection-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3247000548,
+      "sha256": "6eee2cb005134108b77fc175b5fbf5b30d7a0624e4a14915d2ab22a7055839cb"
+    },
+    "integrations/hindsight/patches/exact-source-temporal-projection.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3247000549,
+      "sha256": "a37f2df62c30a3639d993a147e80253d451f6e93b4410da5c7237516786d7bc3"
+    },
+    "integrations/hindsight/patches/manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3198455922,
+      "sha256": "e329620a5dcf1b06f9600294e3bc993cda14ae48a5061b119eb6e66d1633a541"
+    },
+    "integrations/hindsight/patches/native-cli-Cargo.lock": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3224031149,
+      "sha256": "c2b45ff740315957147905038abfd171c6892312e0499582069db87499b0c6d8"
+    },
+    "integrations/hindsight/patches/native-cli-response-schema-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3224031150,
+      "sha256": "d21a7130928d8a9ae26f36ed721c25d0d4b97b0b089028003b1d7eaf61fc63ae"
+    },
+    "integrations/hindsight/patches/native-cli-response-schema.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3224031151,
+      "sha256": "494c024726e2e85a35175c50ba5edb7adb05450531861ec91f15658fae99e78d"
+    },
+    "integrations/hindsight/patches/ollama-named-tool-schema.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3198455923,
+      "sha256": "7277bd75c09e46bd0969c7fda925eaed5c92c7bb8b1034e23949f011f92e6a2f"
+    },
+    "integrations/hindsight/patches/ollama-ordinary-schema-grounding.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200592766,
+      "sha256": "7e287f51b482d939a073b8030f50584aa90970ab6176fb17e3373040145b8cb8"
+    },
+    "integrations/hindsight/patches/ollama-schema-refusal-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3234309764,
+      "sha256": "847b206b047a632799574a902d0bee8c933ad1a26f7f3b1a0e8bdbe07598c04b"
+    },
+    "integrations/hindsight/patches/ollama-schema-refusal.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3234309765,
+      "sha256": "f0c3636bc7530348c1855f46b3e5bdfd877f9e9d79b0436fa7d9e7b8560b77f7"
+    },
+    "integrations/hindsight/patches/ollama-tool-context-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3212790625,
+      "sha256": "7eaac94d8c850038438b159fba8f4ec0b26ea501c7b093b0e23f7bb38e8ce654"
+    },
+    "integrations/hindsight/patches/ollama-tool-context.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3212790626,
+      "sha256": "5ee47a2f1d713c05cb86458ad65f0f4fabf11613072351ba92596b10266f7ba2"
+    },
+    "integrations/hindsight/patches/operation-progress-detail-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3209861658,
+      "sha256": "9b90ac44d5548cc34815ac635f63ac5b6ec737e906e9048d8355878016a871dc"
+    },
+    "integrations/hindsight/patches/operation-progress-detail.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3209861659,
+      "sha256": "fb8fcf9dd05e6ee8ab32a77ad9941c0e0a3964d13a5b8431799647f9dcce8f73"
+    },
+    "integrations/hindsight/patches/ordinary-schema-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200592767,
+      "sha256": "1454850a4297dfc773b518c56aecdba6297e6c01aab2aa90003656d70eb6a998"
+    },
+    "integrations/hindsight/patches/reflect-context-capacity-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3227401623,
+      "sha256": "77ef1dce22afe7902eca1fc3077ded6b0d106d19872b2c71d9b7f71b83a26ae2"
+    },
+    "integrations/hindsight/patches/reflect-context-capacity.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3227401624,
+      "sha256": "78fff218371529b0f9e5b5b5f1f77fbbf3b75a5316dfe53e97513142e8310948"
+    },
+    "integrations/hindsight/patches/reflect-retrieval-allocation-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3227798123,
+      "sha256": "bfe664d2cbf647917e32feeac55121bf1f41d4d8c108d206ab2cd486fb79b4a5"
+    },
+    "integrations/hindsight/patches/reflect-retrieval-allocation.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3227798124,
+      "sha256": "31270cb417aeb4da0127ad7e397a1f099dab8e7cb407094f1a620c7e7be10b02"
+    },
+    "integrations/hindsight/patches/retain-context-capacity-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3228182122,
+      "sha256": "eacc0fec84a674d90302630628b4b11d110e6ceb2fcf22703ff52fcb2e6fe91c"
+    },
+    "integrations/hindsight/patches/retain-context-capacity.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3228182123,
+      "sha256": "5d1a4edb12da700854019b38f082982eac20841b39dac233ee21d05f6a6e644f"
+    },
+    "integrations/hindsight/patches/single-source-citation-sampling-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3204549845,
+      "sha256": "01e571b73049e0f8e349df28b224cd3f80c1db192cdfcbc47c73d21dc53e9339"
+    },
+    "integrations/hindsight/patches/single-source-citation-sampling.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3204549846,
+      "sha256": "396a247f6710abc59b8b85fee3a228a6d831a62b9d212e221deb7c5c4bcffdd0"
+    },
+    "integrations/hindsight/patches/source-clause-referent-context-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3204750812,
+      "sha256": "71da0daf606fa60142790d7ab89bd7d5ccc57e0f1dcf407bc8eba1ff9830466c"
+    },
+    "integrations/hindsight/patches/source-clause-referent-context.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3204750813,
+      "sha256": "5bfe00f2c39a8345afefafe26cde190348abebfcc852e206cef5e0c50c337d23"
+    },
+    "integrations/hindsight/patches/source-evidence-durability-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3204750814,
+      "sha256": "b9db80da0ac97e0567dfb4e4d8505feef3307e52d0d9c0449c7333d80dc8cc14"
+    },
+    "integrations/hindsight/patches/source-evidence-durability.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3204750815,
+      "sha256": "437bb336e9b27f53ca1ea848b87e9d5271b90905bf7a23858626ccee72fba4b7"
+    },
+    "integrations/hindsight/restore_retention_guard.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3195154156,
+      "sha256": "cf3b5172fb1493158b9d03d938f5d1272d7234ee6420e48fc29b8e6069acee10"
+    },
+    "integrations/hindsight/source_policy.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3241316059,
+      "sha256": "3e3fe627b5f1fc4478b40aa9c39d51e86296cf3d687c4f78d3638854c98ea384"
+    },
+    "integrations/hindsight/structured_output_diagnostics.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3241316060,
+      "sha256": "e8a2646158576bd2231983c4cddb5255372a29c5c010deb4478d5ebd118e1d8a"
+    },
+    "integrations/hindsight/tests/control_plane_auth_origin.test.cjs": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3228239610,
+      "sha256": "5b3c13495aa9f55ed1b8881918043019197d2a14c3cc1adb3d99b62539804851"
+    },
+    "integrations/hindsight/tests/control_plane_ingress.test.cjs": {
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3178519888,
+      "sha256": "0eaf340fae7b8c9934b6c2f2a22340e33179a1556ac53c6da82ec80187cec665"
+    },
+    "integrations/hindsight/tests/control_plane_login.test.cjs": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3198879207,
+      "sha256": "649b145f74b9fbb148fbd6e1a09f51e3cd92a3f6d5dff1b8084956f2ae84f9fa"
+    },
+    "integrations/hindsight/tests/control_plane_messages_native.test.cjs": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3245066638,
+      "sha256": "70eb51af6438cf7e113c6fd723e3de584935f000faf9934cce235a01d3757dcb"
+    },
+    "integrations/hindsight/tests/control_plane_modal_native.test.cjs": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3244563922,
+      "sha256": "7492554c2daaae1deb5d2881e042d6279107ba9510a63d3ecb08bba4ef12975f"
+    },
+    "integrations/hindsight/tests/test_consolidation_evidence_postgres.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3209861660,
+      "sha256": "8fdb75318cd1dfaa60f02e3a24f9541438d2fade9b54922d40dec379dbd88756"
+    },
+    "integrations/hindsight/tests/test_consolidation_plan_admission.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3209861661,
+      "sha256": "e6ad893e9c1e6e0e87689ec8f75759996ce0bde791547e92e52a77b933e6e1e3"
+    },
+    "integrations/hindsight/tests/test_consolidation_source_views.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3206109852,
+      "sha256": "fc4233b191951412080f8153537ca0ee8de8072dccd70ab51c351f2144373b89"
+    },
+    "integrations/hindsight/tests/test_document_contract.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3247000550,
+      "sha256": "70984066d2be1777d22dbec928ae35148175798a221d9d9756ff6da1c4c93034"
+    },
+    "integrations/hindsight/tests/test_document_contract_postgres.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3235561302,
+      "sha256": "ccd0b58ed6eb9287a408bfc76cfc6b8d2ec76897297a385edbc561e3259784dc"
+    },
+    "integrations/hindsight/tests/test_exact_source_interfaces.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3216140269,
+      "sha256": "51f61873eea638f378a8f8509c5675312df20cbd953a8716e18bb6b5225594db"
+    },
+    "integrations/hindsight/tests/test_exact_source_recall.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3233427772,
+      "sha256": "bfacbbaa5019e5cf00b0713b3a657acad206710a047fc141a784f743c53e0f89"
+    },
+    "integrations/hindsight/tests/test_exact_source_temporal_projection.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3233427773,
+      "sha256": "aaa9a84ceca2f00e017ff8a643a446a258224e87113d0946728de83ce3b8dd02"
+    },
+    "integrations/hindsight/tests/test_named_tool_finalization.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3193466820,
+      "sha256": "414b2bd5142208a6f93767d809a4823d6e7c087d4b51fbe648edcbda6d988be2"
+    },
+    "integrations/hindsight/tests/test_native_diagnostics_lifecycle.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3244051081,
+      "sha256": "086129905de470a5f62f9b328f1ab4e1e2472ec64adf6052b1b73092ce2fb8bb"
+    },
+    "integrations/hindsight/tests/test_native_history_recovery.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200592769,
+      "sha256": "f8c30290e435742b49e34236262261a7c00410aa026757ef98385056777f2427"
+    },
+    "integrations/hindsight/tests/test_native_history_recovery_postgres.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200592770,
+      "sha256": "e3f314cb5439e1ee6c27cbe8c2c4443a614ed16591403c4074095f1c6e07281d"
+    },
+    "integrations/hindsight/tests/test_native_http_delivery_postgres.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3249503058,
+      "sha256": "de61027c58ce4da305cea31a1f12938d67908b47de793ca58c6180bc3d540f25"
+    },
+    "integrations/hindsight/tests/test_native_lifecycle.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3241316062,
+      "sha256": "c6271f6f4c3d8f8a8ea43a9982c5d1b383fd2d1798c9ef80e9f364ad32d17242"
+    },
+    "integrations/hindsight/tests/test_native_llm_admission.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3200592771,
+      "sha256": "b1092857612aed5fe2bef5f7e6753e7d8be5cb8d0e9b0fdada34a29c44994346"
+    },
+    "integrations/hindsight/tests/test_native_worker_drain.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3243568512,
+      "sha256": "c2e13e3b35dca6507fedaaaaa497bb446fac2964a97fc4a0a50ca4d75b76d83f"
+    },
+    "integrations/hindsight/tests/test_official_control_plane.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3241316063,
+      "sha256": "1ddff8f242da50ee87d94ed42cfe21a0a96579ea3cc07421d4eb1e3e97fffb9b"
+    },
+    "integrations/hindsight/tests/test_official_native_outcomes_postgres.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3241316064,
+      "sha256": "acbaa26dd85ec2306a621dc9868a028b8029ac747a6ae2eb629ab1dc391c3ef5"
+    },
+    "integrations/hindsight/tests/test_ollama_named_schema.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3234309768,
+      "sha256": "d45dd122243cbc9a30890aa4840e7eb14361004d068e4813c4941acaea78a199"
+    },
+    "integrations/hindsight/tests/test_ollama_ordinary_tools.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3251327335,
+      "sha256": "49d9bed7886a6ee5a111f836dc847bcdfb0f3742dc23e1b6db0470a460101a4f"
+    },
+    "integrations/hindsight/tests/test_operation_progress.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3209861664,
+      "sha256": "6483dbcfa2d6a395e556350e36dedb180d3904a60e9d07e8a1b6c645d2e9e339"
+    },
+    "integrations/hindsight/tests/test_reflect_context_capacity.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3230111401,
+      "sha256": "90fe115801fc306c02822c141927026fa1f1fc2cbd37f69a821c7114c9bdd3d2"
+    },
+    "integrations/hindsight/tests/test_reflection_mission.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3223397132,
+      "sha256": "39a94f19e9da5a6af7091fb41eff18d661ed2206547149536ccb515578fa305d"
+    },
+    "integrations/hindsight/tests/test_restore_retention_guard.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3195154157,
+      "sha256": "02b23ea66aacd592c13968976935cb1159c7aff702357ff3a2c94121ba1f72bb"
+    },
+    "integrations/hindsight/tests/test_retain_context_capacity.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3228182124,
+      "sha256": "af723ad50f45585dfb197969e80ba0676f0a55c250c351cf5369b95d9b88a535"
+    },
+    "integrations/hindsight/tests/test_source_policy.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3241316065,
+      "sha256": "94803722183e5d67681c64affc188eefa39d8ba50fe7fc632789672bf7db70a9"
+    },
+    "integrations/semantica/explorer_view.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3243260974,
+      "sha256": "320993673a8246388eebb75e7c3d3ac87e7dff8c81cbfbcb0ef9cacb6eaee7df"
+    },
+    "integrations/semantica/patches/LICENSE": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3219476477,
+      "sha256": "7650ef0576603b337c310b9ad9dc051819257213abc44b720d9e678f8e4f4c40"
+    },
+    "integrations/semantica/patches/mcp-graph-freshness-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3224320331,
+      "sha256": "dd8a66ace0f2e30e6dddd8a453d74f56253ff27348107017facc689512bd24d2"
+    },
+    "integrations/semantica/patches/mcp-graph-freshness.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3224320332,
+      "sha256": "dbfcb99cabcbf1f37bd1df497dfa60fcccf002175929d460aaa5712e9a1863f3"
+    },
+    "integrations/semantica/patches/upstream-explorer-path-manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3243399030,
+      "sha256": "e28a5afe23599cde8f1c8daa99d681dc413082b9b4bf04a21225f7ee5faeefd3"
+    },
+    "integrations/semantica/patches/upstream-explorer-path.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3243260977,
+      "sha256": "4e9e9a40ef3e31684e1001166fc4137d09a9a802b947b8c61b389ec2fa964363"
+    },
+    "integrations/semantica/tests/test_mcp_graph_freshness.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3224320334,
+      "sha256": "a1bd7aa0a153530affaf4ce90c6ebe327e01c1ef35401c294ce71613e5dbac0b"
+    },
+    "integrations/xgrammar/LICENSE": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3197257496,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "integrations/xgrammar/NOTICE": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3197257497,
+      "sha256": "769c6907073c65801bfcfe3ce1c0e80bf0ae4e124e2769d4f026c038ad583c0f"
+    },
+    "integrations/xgrammar/README.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3197813119,
+      "sha256": "04e91bc7344fdfada028911003d86bded0c0a986e689e451130b57fb0ce4fdb2"
+    },
+    "integrations/xgrammar/patches/filtered-repeat.patch": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3197598601,
+      "sha256": "2a50bb5cd21d0c2e2833b9fab79a47f6b3f0de0d47e7942a7bd7895d451e9cb5"
+    },
+    "integrations/xgrammar/patches/manifest.json": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3197598602,
+      "sha256": "5ad0ea58fcb641abf04895091b731c96f7af3c1ef36d986763aa449d588da6da"
+    },
+    "pyproject.toml": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3220170493,
+      "sha256": "82c26476de1d256988b0f036c4061709785c927a9a8d212de30d387dfd874ced"
+    },
+    "skills/local-mem0-memory/SKILL.md": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3174344084,
+      "sha256": "2efff6c3c0a0f4dc53f441bea426414e336b7a695a4c5a14f9d164c874e87dc4"
+    },
+    "src/agent_memory/__init__.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156410055,
+      "sha256": "fabfb25dfcbd1b34cc29043f1fe401666df7f4f42505c831833ce8963309f43b"
+    },
+    "src/agent_memory/__main__.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3174344085,
+      "sha256": "db73d6fce949fe1e1e15fa40ce99f624071e744435d6db50e09f86bbaae923c2"
+    },
+    "src/agent_memory/config.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3177839405,
+      "sha256": "3f92632ee24ff54eef6c78ffb638d1a7297ce3fac77ab263d7d432424b8be619"
+    },
+    "src/agent_memory/engine.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156410057,
+      "sha256": "6b0a05266285665bc63aa67716d8bbe140ba4d0891a3fcf105ecf369410dbb48"
+    },
+    "src/agent_memory/gui.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3182974861,
+      "sha256": "8956f212f0429f5d81a3d03d0dd6ab9b3fc1db63dcf1be256c55ef70aee65341"
+    },
+    "src/agent_memory/observability.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3174344088,
+      "sha256": "36f7e9336bee67eb0074f0841fbf2e7b04fb52c6b755a6fa8db813eef5ce611a"
+    },
+    "src/agent_memory/policy.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156454150,
+      "sha256": "31c6379237e0fb9b0be25b178a25f2e6a1fd6db22f7642e7b4f2b9a5b3b36443"
+    },
+    "src/agent_memory/qualification.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3185155765,
+      "sha256": "3200512881cbbd66404317e6f39e9f01b37418088a9345866450169483da06bb"
+    },
+    "src/agent_memory/recovery.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3174344089,
+      "sha256": "0090783dccf907bb96eb5ef40fbed0bacf167af82e7cbd6a8a899e94b14dd70a"
+    },
+    "src/agent_memory/revocations.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156454151,
+      "sha256": "06ccaba24f4a4a34cff72faedb16ad015f6450067b8e41fde643f9f2bd35b26d"
+    },
+    "src/agent_memory/scope.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3175570307,
+      "sha256": "9a01c0a2b4d119c5d4bf5da67594bec1771c7fcf327133a88a92d2ae8fbf0b5a"
+    },
+    "src/agent_memory/server.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3177839408,
+      "sha256": "684b7bc9dea58847b322f16ac295795e06fdc4ea997a416a4f5d44fb3c0395a6"
+    },
+    "src/agent_memory/service.py": {
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3176443635,
+      "sha256": "38decfccc965b561800801d1b3bd9557e5b0c2f572101ce383fcdeaa55feb88b"
+    },
+    "src/agent_memory/static/app.css": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3182974863,
+      "sha256": "097cf3965e60629900312dfa24876a016349c74caa24f8f827cd5c247c0cba32"
+    },
+    "src/agent_memory/static/app.js": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3185155773,
+      "sha256": "cfa087f587a71f67134807553a918ab51f96f497a0c5d2bf3605c4003d8f0217"
+    },
+    "src/agent_memory/static/favicon.svg": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3172978840,
+      "sha256": "7fbde80cfb4cdbe0614f5bc9e69a4e79d5b5ddea50a0ade62d0d9f940d94a342"
+    },
+    "src/agent_memory/static/index.html": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3182974864,
+      "sha256": "9d83c01f2f5cb7da93a77e82148eadaa327f169b3fa2bcffe7082eacdcdd9532"
+    },
+    "src/agent_memory/static/visuals.js": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3249792686,
+      "sha256": "910891196fe18390cac8fb6ae5a4ecef5a313da92154cc003448ab3a3d465397"
+    },
+    "src/agent_memory/visuals.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3249792687,
+      "sha256": "3113904cb5bd1bf4e4e2bde8b2c44e8a6167c0177bbc10e5981543335e9fe135"
+    },
+    "tests/test_cli.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156516507,
+      "sha256": "93f1272dc4f1d047ec25769edc0807120fe057b5ee8bf86dee86fe8caaa43ebe"
+    },
+    "tests/test_config.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3177839412,
+      "sha256": "e63b4ee2d5c47026132bc6dc16fb776039c55d9200a7bf0056e343f5b385d595"
+    },
+    "tests/test_engine.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156408063,
+      "sha256": "d61a2203c478e7ea147dd8f7228459d156c21d2754ae77359b98bed214b55349"
+    },
+    "tests/test_eval.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156660422,
+      "sha256": "44087b4c489988cd28b49f178903f3e5b5226c23531c20d075017e0e1c332145"
+    },
+    "tests/test_explorer_native_analysis.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3243260979,
+      "sha256": "cb5bd47b9f72fed978dc12a77e0352932bf9b7938bfa42b1e69c04f02c64c66b"
+    },
+    "tests/test_explorer_view.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3219368978,
+      "sha256": "ee87664ab5eda13a71e351843a7a3f624bd05668b797a1ce86b084e6089687e9"
+    },
+    "tests/test_graphiti_native_client.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3182974869,
+      "sha256": "b5f9949fd67d6855af82d85bad555b9954a0fdf6780df691447d48f5468b0dfb"
+    },
+    "tests/test_graphiti_pilot.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3182974870,
+      "sha256": "489007a485ab898ab5f213b795c6a9f885f6a1319f32afcde07dbaec9f17de51"
+    },
+    "tests/test_gui.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3185155775,
+      "sha256": "278bf419d6a74aeb3ec0cd906734703eaab85ef20eb4063c944f47e201cca8fe"
+    },
+    "tests/test_heldout.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3174344098,
+      "sha256": "9f5e9583a98ae0ae010e81c5c0e6938a7b899d0ba62e69234d025361f2a03481"
+    },
+    "tests/test_hindsight_output_diagnostics.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3241316066,
+      "sha256": "76375cc3004449486f0f79cc78fbec1595c6c8ffa1adbdc2894497a1da7dd837"
+    },
+    "tests/test_http_integration.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156511858,
+      "sha256": "668c454fedf0cd8d8b87049b36d9da13eac1b1b4935d0795c9980bcdf2757025"
+    },
+    "tests/test_knowledge_pages.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3191548066,
+      "sha256": "5c7d304ec2bdca39ad80952daeaa820875beb2441c9890fd33b504bf6c299db5"
+    },
+    "tests/test_mem0_integration.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156469974,
+      "sha256": "623a401a18b9d44e287d4a6c48215f52f4643c7b8f486cf99bf848cea2464cc2"
+    },
+    "tests/test_native_cohort.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3184310583,
+      "sha256": "a966d30e4f6932cc3c4e6a05a20e85a456809a9294f336e7daabdfda8514bc9d"
+    },
+    "tests/test_native_compaction.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3184041681,
+      "sha256": "44d20392cb1f0f41854b1c9dec25fdefc7f8b00a4df9e562440e2efdee1cad5e"
+    },
+    "tests/test_native_readonly.py": {
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3187806220,
+      "sha256": "90223e766aacdd9ef849019ac8d280c8bc37483fd9a532b42235a19be92a0a85"
+    },
+    "tests/test_observability.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3174344099,
+      "sha256": "45cd929d5aaf44c3a88810bed0773b6f371b1a1588bc101bad6b46ea17605710"
+    },
+    "tests/test_policy.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156454147,
+      "sha256": "fd15f9943b42a4c3a2b66518c602998cead600e2d28f4f511013f4908f5d378c"
+    },
+    "tests/test_qualification.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3185155776,
+      "sha256": "0709fd2218a817db39d329aef97334372ddaa73bc2f44508e1b14c2073e87836"
+    },
+    "tests/test_recovery.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3174344100,
+      "sha256": "8178f4a6ff4f7081d703c3e197ce3cedc4e0a9f1c9fb4754f3ca867c4a43e8ca"
+    },
+    "tests/test_retrieval_eval.py": {
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3176443636,
+      "sha256": "528645ffadde1691634fa66a26c9af76fc8a0961d3f01fe7d1c88d5613228b29"
+    },
+    "tests/test_retrieval_order.py": {
+      "mode": 384,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3176443637,
+      "sha256": "a3580001412112acc5f362aa9cd771cb8427f68d60ae6ae8b8060d9db76c2b47"
+    },
+    "tests/test_revocations.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3156454148,
+      "sha256": "2e9a985a92fd896e93131ce11ed07b461ac86aad25ef94d3e3287207013c12b8"
+    },
+    "tests/test_scope.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3175570308,
+      "sha256": "0d08e37d081d4ee15afec4b9ddc003ca19de8d20fcaf1ab5e1f9bd3dad9f23f6"
+    },
+    "tests/test_semantica_mcp_patch_contract.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3224320335,
+      "sha256": "7478941a520cfc2695a0c6210954bbb1f70b94e6fb62f071d446f780dd2b28fe"
+    },
+    "tests/test_semantica_mcp_stdio.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3224320336,
+      "sha256": "84cef8d5a120a88f40729efe8743409b6429548d0dae6db515f54393696b0ec2"
+    },
+    "tests/test_server.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3177839418,
+      "sha256": "3444e1ef987508c79219e27c23bf137ab5fcd9100bf77881d1f61b15d47a7b72"
+    },
+    "tests/test_service.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3174344103,
+      "sha256": "29b7ca3ce21679317858cfd1e025748405b8cec65982e229baca2aa74925de30"
+    },
+    "tests/test_visuals.py": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3249792688,
+      "sha256": "a0f0d35aaeaf29362c0aecaeac6a6b45bb780809a47e0a76e208be2bcb47ce20"
+    },
+    "tests/test_visuals_time.cjs": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3182974874,
+      "sha256": "37c16b62e3ca93546728421fd0773db579135774e0ec007f339f18ebdb4cd12e"
+    },
+    "uv.lock": {
+      "mode": 420,
+      "uid": 501,
+      "gid": 20,
+      "inode": 3220170494,
+      "sha256": "db43e5340710bfb0cf38da497e659fc792897cbf72c649ddab6536581e471647"
+    }
+  },
+  "canonical_clean": true,
+  "canonical_tracked": 194,
+  "lane_preserved": 192,
+  "dry_run": "Native git add --dry-run accepted exact two owned files; no existing staged source; native skip-on-missing-config hook retained; current identity/signing unchanged",
+  "rollback": "Exact native reverse diff limited to owned source under a new commit; preserve foreign source and histories",
+  "publication": "Native lane commit first; then git merge --ff-only into clean canonical main only after exact source/manifest checks",
+  "scope": "Owned acceptance hardening, not Hindsight vendor/production/page acceptance"
+}

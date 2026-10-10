@@ -1,0 +1,28 @@
+{
+  "subject": "Exact reproducible owned quality-gate bytecode retirement",
+  "source_root": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence",
+  "targets": [
+    {
+      "path": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/eval/__pycache__/knowledge_pages.cpython-312.pyc",
+      "inode": 3258248461,
+      "uid": 501,
+      "mode": 420,
+      "sha256": "5f4f0cb36fe4eda65f2da773bec1f0feafecbcdcb23c443543019a87e0feaef0",
+      "source": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/eval/knowledge_pages.py",
+      "source_sha256": "aaa3d5f95f1f9678ea287fd42b4b04c9d177ce53f6415214c6af545b12a2927e"
+    },
+    {
+      "path": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/tests/__pycache__/test_knowledge_pages.cpython-312-pytest-9.1.1.pyc",
+      "inode": 3258246639,
+      "uid": 501,
+      "mode": 420,
+      "sha256": "cdea11cb81e6f940ca9ecb3d9349bd31384bb4b9749012e58a0d768663c0e93c",
+      "source": "/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/tests/test_knowledge_pages.py",
+      "source_sha256": "f2a535f96c284908a7f9701f4768643a2614dac39ef1a6c8c633878a01ead3e8"
+    }
+  ],
+  "proved_disposable": "CPython timestamp/size header binds each module to the current accepted source; generated exclusively by this gate test batch",
+  "native_no_readers": true,
+  "preserve": "All other shared pytest/Ruff/module caches, foreign source and services, histories, failures and private preimages",
+  "effect": "Exact native unlink after stable hash/inode/owner recheck; no directory or store deletion"
+}
