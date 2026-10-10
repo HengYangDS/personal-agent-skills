@@ -1,0 +1,178 @@
+{
+  "record_type": "Closed failed original Hermes changed-source task and exactly one native Stop acceptance",
+  "facts_recorded_at_utc": "2026-10-10T01:10:27.570452+00:00",
+  "goal_status": "active and incomplete",
+  "original_session": "20261005_205424_06d966",
+  "original_UI_URL": "file:///Applications/Hermes.app/Contents/Resources/app.asar.unpacked/dist/index.html#/20261005_205424_06d966",
+  "public_input_preview": {
+    "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Hermes-original-changed-public-task-preview-20261009T2255Z.json",
+    "preserved_file": "changed-owner-Hermes-original-changed-public-task-preview.json",
+    "bytes": 1237,
+    "sha256": "9d1872eb857caa1138216a677c18e4d3111676753844aa363c41becd35799712",
+    "historical_request_inputs": [
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/README.md",
+        "bytes": 57369,
+        "sha256": "3f7be103aa4f390f0644a0a1fefbd0f1be001521bfb9414b61ff49c0735a5ad8"
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/AGENTS.md",
+        "bytes": 21966,
+        "sha256": "00a7f2414411b18e9379547f807857e620a2fabc7cbf2255e179a66ecbb41f09"
+      }
+    ]
+  },
+  "ownership": {
+    "native_configuration_runtime_source_writer_thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "root_read_only_acceptance_then_exact_stop_explicitly_transferred_by_owner": true,
+    "no_other_GUI_operation_reported_by_owner": true,
+    "future_retry_not_authorized_by_this_receipt": true
+  },
+  "failed_task": {
+    "no_usable_new_final_accepted": true,
+    "repeated_public_source_reads_and_scope_expansion_observed": true,
+    "more_than_70_minutes_reported_in_original_observation": true,
+    "explicit_execution_deadline_not_recorded_by_owner": true,
+    "counts_are_UI_AX_occurrences_not_unique_messages_compactions_or_user_submissions": true,
+    "stored_preflight_AX_replay_header_occurrences": 31,
+    "stored_immediate_AX_replay_header_occurrences": 46,
+    "stored_delayed_AX_replay_header_occurrences": 55,
+    "diagnosis": "The task failed to converge to its declared useful final and lacked a caller-owned deadline. Native original compaction re-states in-flight requests. This does not establish manual repeated submissions, a Codex/provider fault, or a model change requirement."
+  },
+  "single_action": {
+    "original_native_Stop_clicked_once_in_preceding_contiguous_tool_context": true,
+    "fresh_preflight_Stop_index": 496,
+    "other_visible_Stop_control_index": 695,
+    "not_clicked_again_after_handoff": true,
+    "preflight_summary_indicator_present": true,
+    "immediate_and_delayed_summary_indicator_absent": true,
+    "immediate_and_delayed_Stop_controls_absent": true,
+    "same_original_session_retained": true,
+    "composer_draft_preserved_without_recording_its_body": true,
+    "protected_model_preserved": "custom:aigw-dmxapi-openai-responses gpt-6.1-sol XHigh",
+    "effort_preserved": "XHigh",
+    "scope": "Owned visible turn stopped; no useful-task acceptance or all-backend-busy clearance inferred"
+  },
+  "unproved": {
+    "requires_approval_container_remained": true,
+    "request_body_Run_Reject_controls_not_readable": true,
+    "live_pending_approval_or_its_clearance": "not established",
+    "original_native_session_status": "Owner confirms no pre-existing bounded session.status result is available",
+    "private_history_preservation": "Not independently verified; no direct private store read",
+    "every_backend_busy_request_cleared": "not established",
+    "useful_final_or_natural_Skill_selection": "not accepted",
+    "command_catalog_changed_body_MCP_consent_and_live_recovery": "remain open with native owner",
+    "old_Python_runtime_release": "not established by stopping a turn"
+  },
+  "runtime_metadata_rechecked_after_handoff": {
+    "observed_pids": [
+      {
+        "pid": 30853,
+        "ppid": 30717,
+        "command": "/Applications/Hermes.app/Contents/MacOS/Hermes"
+      },
+      {
+        "pid": 31397,
+        "ppid": 30853,
+        "command": "/Users/yheng/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3"
+      },
+      {
+        "pid": 31643,
+        "ppid": 31397,
+        "command": "/opt/homebrew/Cellar/python@3.14/3.14.8_1/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python"
+      }
+    ],
+    "processes_not_killed_or_restarted": true,
+    "old_keg_not_removed": true
+  },
+  "protected_boundaries": {
+    "no_new_prompt_retry_or_session": true,
+    "no_approval_clicked": true,
+    "no_model_history_or_session_metadata_edit": true,
+    "no_private_store_credential_or_recovery_body_read_in_this_batch": true,
+    "no_service_hook_controller_vendor_patch_or_cache_reset": true,
+    "no_Mac_ChatGPT_or_Hermes_restart": true,
+    "no_foreground_activation_or_full_private_AX_screenshot_publication": true,
+    "publisher_packages_and_existing_selections_untouched": true
+  },
+  "public_original_sources": [
+    {
+      "path": "/Users/yheng/.hermes/installs/8c84f5f1cf781a76/environments/a5306d4f241b4db09b74eaf58c027d9f/workspace/tui_gateway/methods_session.py",
+      "bytes": 130968,
+      "sha256": "14fb98938c0782e003fbd2277f672d108299cac46c351258c145a5d42b121a1c",
+      "ranges": [
+        [
+          1978,
+          2000
+        ]
+      ],
+      "qualification": "Installed original session.status source; not an executed backend status result"
+    },
+    {
+      "path": "/Users/yheng/.hermes/installs/8c84f5f1cf781a76/environments/a5306d4f241b4db09b74eaf58c027d9f/workspace/tui_gateway/methods_session_interrupt.py",
+      "bytes": 7878,
+      "sha256": "0daa4a4d774e3524672d8813e3cee49bf3d881a099b03fd899ba8ee30a52bd5c",
+      "ranges": [
+        [
+          41,
+          79
+        ]
+      ],
+      "qualification": "Installed original session.interrupt source; UI acceptance does not prove every backend request was cleared"
+    },
+    {
+      "path": "/Users/yheng/.hermes/installs/8c84f5f1cf781a76/environments/a5306d4f241b4db09b74eaf58c027d9f/workspace/agent/context_compressor.py",
+      "bytes": 341786,
+      "sha256": "33a5166eddbf230443f0d3766c513edd5c882e3ee152ccc5840051e070bd7193",
+      "ranges": [
+        [
+          530,
+          547
+        ],
+        [
+          1407,
+          1416
+        ],
+        [
+          4980,
+          5096
+        ]
+      ],
+      "qualification": "Installed original in-flight replay source; rendered headers are not user submissions"
+    },
+    {
+      "path": "/Users/yheng/projects/hermes-agent-worktrees/20260930-cli-in-cwd/apps/desktop/src/app/session/hooks/use-prompt-actions/index.ts",
+      "bytes": 44331,
+      "sha256": "0c13f32592235730a8c3493a36f3e4b84bda6591cee5f2e4fdfe85da4a428b03",
+      "ranges": [
+        [
+          712,
+          742
+        ]
+      ],
+      "qualification": "Original Desktop source reference in separately owned workspace; not independently matched to installed bundle"
+    }
+  ],
+  "public_source_excerpt": {
+    "file": "changed-owner-Hermes-native-compaction-loop-source.txt",
+    "bytes": 14835,
+    "sha256": "af620f40fba439a6c04865a0a55a150018d63158556519679b81c5487f04bcbd"
+  },
+  "progress_preimage": {
+    "path": "/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.md",
+    "sha256": "e2c71a4dbf19cf6f5b8ef1453848876700e455a721b38ed0c711768896701264",
+    "recoverable_signed_HEAD": "780d4c6c3863ff40c15200c12397455e6c77fd6d"
+  },
+  "next_action": {
+    "owner": "Existing Hermes/Fleet task for supported catalog/content/consent/runtime work; Root for current public acceptance",
+    "action": "Preserve this failed useful-task attempt and one-Stop result; do not resubmit. Any materially new task must declare exact public inputs, directly usable output and finite caller-owned deadline. Native runtime and stale-page correction remain with the existing writer. No added diagnostic connection for status.",
+    "review_date": "2026-10-10"
+  },
+  "housekeeping": {
+    "exact_evidence_parent_inode_preserved": 3251130151,
+    "new_disposable_scratch_or_owned_processes": 0,
+    "all_three_new_files_are_durable_evidence_for_the_existing_goal": true,
+    "private_or_foreign_state_not_cleanup_targets": true
+  },
+  "whole_goal_complete": false
+}
