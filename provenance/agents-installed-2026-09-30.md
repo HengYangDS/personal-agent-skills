@@ -348,7 +348,7 @@ prerequisite to the already accepted incident recovery.
 #### Current acceptance boundary
 
 The accepted current source/package batches include Manager 1.41.0,
-Birdview 0.4.0, Remotion 4.0.534, OMP 18.9.1, AltTab 11.9.1, CC Switch 4.0.8,
+Birdview 0.4.0, Remotion 4.0.534, OMP 18.9.2, AltTab 11.9.1, CC Switch 4.0.8,
 Cua's complete source pack and OCR's stable source/recovery-map alignment.
 Their pinned complete receipts remain; release labels identify dated admission,
 not a fresh whole-host currency claim.
@@ -361,6 +361,30 @@ The first missing-history result and duplicate-import/removal failure remain.
 preserve complete source, three selected readers, native rollback and the actual
 four-second H.264/AAC output with eight reviewed boundary frames.
 No general visual-quality, commercial-license or stable-trigger claim follows.
+
+The [original two-package Brew update](native-stable-supply-20261006.json#native_20261012_original_brew_awscli_omp)
+qualifies AWS CLI `2.37.12_1` to `2.37.12_2` and OMP `18.9.1` to `18.9.2`.
+The AWS revision is Homebrew's official OpenSSL compatibility backport, not
+a caller patch or a new AWS upstream version. The complete original OMP arm64
+binary equals the official stable release; all 14,727 AWS publisher regular
+files and modes are accounted for, including eighteen native text relocations,
+one fully qualified Mach-O relocation and generated SPDX metadata.
+Both exact-current native formula tests and linkage checks passed.
+
+Original package recovery restored all ten predecessor command/completion links
+without force, executed the same offline EC2 schema task and OMP synthetic
+settings read, then restored the current versions and repeated those tasks.
+User state was inspected as metadata only: all 241 rows remained equal, which
+does not prove private-body equivalence. The complete 566 external npm and
+1,050 Cargo source-lock version sets are unchanged; inherited findings remain,
+with no new matched version/advisory identities. A binary scan with no OMP
+matches cannot prove complete compiled-dependency coverage or safety.
+Native cleanup removed the two unconsumed predecessor kegs and their exact
+old carriers; accepted current download aliases/carriers were also released.
+The 227 complete public originals are retained losslessly in the existing
+receipt. Both owned runtime/evidence stages are absent; their original parents
+remain empty with the same inodes, modes and owners.
+Real OMP model/Skill use and retained user-session recovery remain unaccepted.
 
 Original Homebrew/global npm/uv, Python compatibility, VM Tools and selected
 no-model/runtime tasks are accepted at their declared scopes.
@@ -415,6 +439,15 @@ This source owner closes each changed batch's target bytes/modes, relevant
 consumer effect, signed publication/readback, rollback and exact cleanup.
 Native Git and forge state plus the existing conversation own terminal checks;
 do not append recursive proof-only commits.
+
+The current publication scan detected one transient token query parameter in an
+older GitHub `download_url` evidence field. That exact mutable field now retains
+only the public immutable resource URL; the token was not displayed, decoded,
+tested, copied into recovery or included in an exception. The redacted rejection
+and forward correction remain in the [same supply receipt](native-stable-supply-20261006.json#native_20261012_original_brew_awscli_omp).
+Historical Git objects were not rewritten. Credential validity and any historical
+exposure assessment belong to the existing credential/repository owner, reviewed
+12 October UTC; this correction is not credential rotation or revocation.
 
 The original custodian alone determines whether the restricted Kernel recovery
 claim is required and releases its exact captured private state.
