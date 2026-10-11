@@ -446,6 +446,19 @@ source publication: the exact signed commit and affected remote readback belong
 to native Git/forge state and the existing conversation. No running-consumer
 refresh is inferred.
 
+The [exact older public-stage retirement](native-stable-supply-20261006.json#native_20261012_exact_public_staging_retirement)
+retains 161 complete originals already in the accepted supply receipt and adds
+22 previously unpromoted public originals plus five current native scan/source
+qualification records. All earlier receipt bytes remain unchanged apart from
+the final root delimiter. Original Gitleaks findings are seven verified public
+Git signing fingerprints and one immutable publisher Git blob, not credentials;
+no ignore or permission policy was added. All 188 public files passed complete
+lossless/inode/mode/owner qualification before no-follow removal with the exact
+empty stage, releasing 27,511,856 regular bytes. Its parent and foreign siblings
+remain. Two incomplete large API downloads are retained as failures; the prior
+accepted full remote tree and fresh blob/size identity qualify the unchanged
+published preimage. This cleanup does not qualify consumer or whole-goal effects.
+
 A next action is executable only through the currently authorized native owner.
 Changed interface, runtime, source, input or owner delivery may justify a new
 bounded operation; elapsed time, another inventory or an unchanged failure do
