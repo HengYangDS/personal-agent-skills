@@ -43713,5 +43713,208 @@
     "publisher_sources_excluded_from_formatting": true,
     "stage_andfixture_state_absent": true,
     "reused_unchanged_native_test_suite": "19 accepted; source/test tasks unchanged, not replayed"
+  },
+  "public_secret_scan": {
+    "observed_utc": "2026-10-11T05:31:04.038392+00:00",
+    "original_scanner": "Homebrew Gitleaks 8.30.1",
+    "exact_public_commit_scope": "23d27143db8fbfe8e0581d9e9762abb17e3ea25b..6d680f54566852e4d4f00760cd1c8084f151b062",
+    "original_exit": 1,
+    "original_candidates": 4,
+    "classification": [
+      {
+        "fingerprint": "71a55174e60536e64d7a8c9ec942727fc48ea2a2:provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json:generic-api-key:30077",
+        "property": "native_key_executable_SHA256",
+        "classification": "False positive: SHA256 of a published native executable, not a credential or secret hash",
+        "original_public_binary_identity_matches": true
+      },
+      {
+        "fingerprint": "71a55174e60536e64d7a8c9ec942727fc48ea2a2:provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json:generic-api-key:33343",
+        "property": "native_key_executable_SHA256",
+        "classification": "False positive: SHA256 of a published native executable, not a credential or secret hash",
+        "original_public_binary_identity_matches": true
+      },
+      {
+        "fingerprint": "71a55174e60536e64d7a8c9ec942727fc48ea2a2:provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json:generic-api-key:37975",
+        "property": "native_key_executable_SHA256",
+        "classification": "False positive: SHA256 of a published native executable, not a credential or secret hash",
+        "original_public_binary_identity_matches": true
+      },
+      {
+        "fingerprint": "71a55174e60536e64d7a8c9ec942727fc48ea2a2:provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json:generic-api-key:41241",
+        "property": "native_key_executable_SHA256",
+        "classification": "False positive: SHA256 of a published native executable, not a credential or secret hash",
+        "original_public_binary_identity_matches": true
+      }
+    ],
+    "original_redacted_report": [
+      {
+        "RuleID": "generic-api-key",
+        "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+        "StartLine": 30077,
+        "EndLine": 30077,
+        "StartColumn": 17,
+        "EndColumn": 113,
+        "Match": "native_key_executable_SHA256\": \"REDACTED\"",
+        "Secret": "REDACTED",
+        "File": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json",
+        "SymlinkFile": "",
+        "Commit": "71a55174e60536e64d7a8c9ec942727fc48ea2a2",
+        "Link": "https://github.com/HengYangDS/personal-agent-skills/blob/71a55174e60536e64d7a8c9ec942727fc48ea2a2/provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json#L30077",
+        "Entropy": 3.844853,
+        "Author": "HengYang",
+        "Email": "hengyang.2003@tsinghua.org.cn",
+        "Date": "2026-10-11T05:23:03Z",
+        "Message": "records: accept native Cua source binding and recovery backup",
+        "Tags": [],
+        "Fingerprint": "71a55174e60536e64d7a8c9ec942727fc48ea2a2:provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json:generic-api-key:30077"
+      },
+      {
+        "RuleID": "generic-api-key",
+        "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+        "StartLine": 33343,
+        "EndLine": 33343,
+        "StartColumn": 15,
+        "EndColumn": 111,
+        "Match": "native_key_executable_SHA256\": \"REDACTED\"",
+        "Secret": "REDACTED",
+        "File": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json",
+        "SymlinkFile": "",
+        "Commit": "71a55174e60536e64d7a8c9ec942727fc48ea2a2",
+        "Link": "https://github.com/HengYangDS/personal-agent-skills/blob/71a55174e60536e64d7a8c9ec942727fc48ea2a2/provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json#L33343",
+        "Entropy": 3.844853,
+        "Author": "HengYang",
+        "Email": "hengyang.2003@tsinghua.org.cn",
+        "Date": "2026-10-11T05:23:03Z",
+        "Message": "records: accept native Cua source binding and recovery backup",
+        "Tags": [],
+        "Fingerprint": "71a55174e60536e64d7a8c9ec942727fc48ea2a2:provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json:generic-api-key:33343"
+      },
+      {
+        "RuleID": "generic-api-key",
+        "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+        "StartLine": 37975,
+        "EndLine": 37975,
+        "StartColumn": 17,
+        "EndColumn": 113,
+        "Match": "native_key_executable_SHA256\": \"REDACTED\"",
+        "Secret": "REDACTED",
+        "File": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json",
+        "SymlinkFile": "",
+        "Commit": "71a55174e60536e64d7a8c9ec942727fc48ea2a2",
+        "Link": "https://github.com/HengYangDS/personal-agent-skills/blob/71a55174e60536e64d7a8c9ec942727fc48ea2a2/provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json#L37975",
+        "Entropy": 3.844853,
+        "Author": "HengYang",
+        "Email": "hengyang.2003@tsinghua.org.cn",
+        "Date": "2026-10-11T05:23:03Z",
+        "Message": "records: accept native Cua source binding and recovery backup",
+        "Tags": [],
+        "Fingerprint": "71a55174e60536e64d7a8c9ec942727fc48ea2a2:provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json:generic-api-key:37975"
+      },
+      {
+        "RuleID": "generic-api-key",
+        "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+        "StartLine": 41241,
+        "EndLine": 41241,
+        "StartColumn": 15,
+        "EndColumn": 111,
+        "Match": "native_key_executable_SHA256\": \"REDACTED\"",
+        "Secret": "REDACTED",
+        "File": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json",
+        "SymlinkFile": "",
+        "Commit": "71a55174e60536e64d7a8c9ec942727fc48ea2a2",
+        "Link": "https://github.com/HengYangDS/personal-agent-skills/blob/71a55174e60536e64d7a8c9ec942727fc48ea2a2/provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json#L41241",
+        "Entropy": 3.844853,
+        "Author": "HengYang",
+        "Email": "hengyang.2003@tsinghua.org.cn",
+        "Date": "2026-10-11T05:23:03Z",
+        "Message": "records: accept native Cua source binding and recovery backup",
+        "Tags": [],
+        "Fingerprint": "71a55174e60536e64d7a8c9ec942727fc48ea2a2:provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json:generic-api-key:41241"
+      }
+    ],
+    "original_native_outcome": {
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "-k",
+        "2s",
+        "35s",
+        "/opt/homebrew/bin/gitleaks",
+        "git",
+        "--no-banner",
+        "--redact=100",
+        "--report-format",
+        "json",
+        "--report-path",
+        "/Users/yheng/projects/personal-agent-skills/build/evidence/cua-native-public-scan-20261011/original-redacted-gitleaks.json",
+        "--log-opts=23d27143db8fbfe8e0581d9e9762abb17e3ea25b..6d680f54566852e4d4f00760cd1c8084f151b062",
+        "/Users/yheng/projects/personal-agent-skills"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "1:29PM INF 3 commits scanned.\n1:29PM INF scanned ~3010683 bytes (3.01 MB) in 12.4s\n1:29PM WRN leaks found: 4\n",
+      "bounded_scope": "New public source commits only; redaction enabled; private stores excluded",
+      "prior_scan": "Original gitleaks reported four candidates; no secret values echoed",
+      "prior_report_failure": "/dev/stdout is not writable for original report emission; caller failure, preserved, no scan result"
+    },
+    "verified_original_public_identity": {
+      "executable": "/opt/homebrew/bin/aigw",
+      "physical_executable": "/opt/homebrew/Caskroom/aigw/0.3.1/aigw",
+      "version": "aigw version 0.3.1",
+      "public_binary_SHA256": "ebfa87754f19c0302eb4e37ebf0eb2762dd0f3a57f2251aca833348b036027ce",
+      "binary_bytes": 11406416,
+      "operations": [
+        {
+          "label": "current-native-version",
+          "exit": 0,
+          "terminal": true,
+          "seconds": 0.017,
+          "credential_read": false,
+          "network": false
+        },
+        {
+          "label": "current-native-help",
+          "exit": 0,
+          "terminal": true,
+          "seconds": 0.017,
+          "credential_read": false,
+          "network": false
+        },
+        {
+          "label": "current-native-credential-help",
+          "exit": 0,
+          "terminal": true,
+          "seconds": 0.016,
+          "credential_read": false,
+          "network": false
+        }
+      ],
+      "original_old_private_helper_unchanged": true,
+      "new_nativebinding_arrival": "Independent current installer/config owner; preserved not reassigned by this task"
+    },
+    "original_identity_source": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/native-Hermes-market-evidence-20261003/native-provider-readonly-prerequisites-20261003/current-native-provider-prerequisite-evidence.json",
+    "no_secret_reads": true,
+    "no_allowlist_or_source_rewrite": true,
+    "scope_limit": "This is a changed-public-source scan and verified classification, not proof of global secret absence. Private stores were excluded.",
+    "exact_cleanup": {
+      "target": "/Users/yheng/projects/personal-agent-skills/build/evidence/cua-native-public-scan-20261011",
+      "parent": "/Users/yheng/projects/personal-agent-skills/build/evidence",
+      "manifest": {
+        "original-redacted-gitleaks.json": {
+          "bytes": 4955,
+          "sha256": "d50a03b3125a98e0e71925bd990457453bbc5b5b65dc56680e349556e6bf2d28",
+          "mode": "0o600",
+          "inode": 3267888710
+        },
+        "original-scan-outcome.json": {
+          "bytes": 976,
+          "sha256": "b19b7a6fdc312764a4401e7dc707b21af27aea3cd02889a9d93deb3682c8d64e",
+          "mode": "0o644",
+          "inode": 3267888711
+        }
+      },
+      "holder_exit": 1,
+      "holder_stdout": "",
+      "state": "Public diagnostics promoted before exact owned two-file report retirement"
+    }
   }
 }
