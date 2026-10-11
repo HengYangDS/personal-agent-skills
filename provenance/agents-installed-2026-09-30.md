@@ -253,6 +253,23 @@ Root's dated Codex Semantica full-source read remains accepted at the exact four
 
 The [original Hermes complete-current-source useful task and independent acceptance](skill-stack-doctor/native-three-current-maintenance-20261010/current-Hermes-full-source-use-independent-review-20261011.json) qualifies the bounded oneshot session `20261011_050835_f4b2fb` without replay. All four complete canonical public tool results match their original wrappers and native export. Current source is 12,328 bytes and predecessor 12,038; both exact hashes match, the complete current result equals disk, and the final distinguishes the current draft and pending independent review from its historical reviewed ECB snapshot. Original stream previews cap the two source results at 5,003 characters; that display limit is not missing canonical content. The original filesystem-only export verifier passes, all nine public messages and exact query/final are preserved, and the source owner reports exact verified export-and-delete after a 75.942-second terminal process. Root does not read private SessionDB rows or provider wire. Current protected metadata and all 991 controlled Skill files, eight shared references, 2,027 physical-library identities, 154 native rows, 56 Agent records and 723 selected links remain preserved. Root's existing registered Codex connection still returns `node: null` for this exact current node; this changed Hermes task does not close that connection, warm command/content refresh, real consent, underlying-policy review or all-corpus freshness. Earlier failures and the pending source-review boundary remain intact.
 
+The [original Multica supplemental knowledge review and independent qualification](skill-stack-doctor/native-three-current-maintenance-20261010/current-Multica-incremental-handoff-independent-review-20261011.json)
+now accepts the corrected knowledge handoff for LOCA-23. The original incremental
+run completed before its caller deadline; the complete supplemental records and
+decoded comments were read without source or pipeline reruns. SQLMesh independent
+review, dlt owner acceptance and this knowledge review remain separate. The reviewed
+12,328-byte note is a historical pre-publication input, not the current note.
+The sole source owner subsequently published the complete 13,346-byte review-status
+note through original Obsidian; current disk bytes equal the native readback and
+all 37 declared public siblings remain preserved. Root does not rewrite the note,
+ingest the graph or repeat either closed review. Original source-page bodies are
+below 4,000 bytes, but some numbered/escaped output envelopes exceed that size;
+complete content is not literal every-envelope compliance. Current Semantica
+same-connection freshness, GUI rendering, retained Hermes command/content/consent,
+full RepoWise coverage, ETHOS installed-product acceptance and all eight outcome
+groups remain open. The predecessor pending-review wording above remains dated
+history; it is not the later handoff status.
+
 Persistent current-user cutover, shared loaded-code replacement, all-project context-mode routing and Hermes semantic/identity/argument consent remain unverified.
 
 The [later original one-module operation and independent source-evidence review](skill-stack-doctor/native-three-current-maintenance-20261010/current-repowise-module-evidence-and-MEMORY-page-review-20261010.json)
