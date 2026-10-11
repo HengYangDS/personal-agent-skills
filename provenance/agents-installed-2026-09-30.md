@@ -400,7 +400,7 @@ detail. Each linked receipt owns full originals, exact inputs, failures and
 limits; a public owner report about private preservation is not an independent
 private-body inspection.
 
-The current bounded batch changes this progress document and one added
+The completed bounded source batch changes this progress document and one added
 OpenCode output-reference bullet in the existing complete `skill-stack-doctor`,
 with its lineage, reversible patch and full native evidence. All eight outcome
 identities, original evaluation rules, other complete Skills, native selections,
@@ -411,13 +411,20 @@ historical provider/commit/status records remain at their exact pinned scope.
 The original OpenCode debug-reader pipe check exited zero but returned only
 512 bytes of incomplete JSON; that failed attempt stays preserved. A new
 same-reader control also returned incomplete JSON through a pipe, while regular
-file output returned the complete fixed `fca342f9` body. Original Agent ReadTool output
-then returned all 509 numbered lines and both complete project rules without a
+file output returned the complete fixed `fca342f9` body. Original Agent ReadTool
+output then returned all 509 numbered lines and both complete project rules without a
 model or permission change. [Complete native output and lifecycle evidence](skill-stack-doctor/native-three-current-maintenance-20261010/current-original-OpenCode-regular-output-reader-acceptance-20261011.json)
-binds the exact successful and failed captures. The original maintained
-`skill-stack-doctor` recipe now preserves this caller correction; actual live
-promotion is separate from its isolated same-ID recovery. No claim follows about
-general triggering, useful model completion or warm Hermes/Desktop refresh.
+binds the exact successful and failed captures. The complete maintained
+`skill-stack-doctor` is signed/published and updated through its original same
+ID. Manager and root Codex completely read the 18,328-byte body; all three
+selected aliases agree. IDs, choices, links and all 2,274 other public package
+and shared-file hashes/modes/owners remain unchanged. The exact changed source
+is handed to the Hermes/Fleet owner; no live configuration or cache is rewritten.
+All 95 complete public originals remain in that receipt. The exact owned stage
+and Manager fixture namespace are absent after 137 no-follow manifest-qualified
+removals; parents and foreign siblings are preserved. Generated native secret
+state was metadata-only, not read or hashed. No claim follows about general
+triggering, useful model completion or warm Hermes/Desktop refresh.
 
 A next action is executable only through the currently authorized native owner.
 Changed interface, runtime, source, input or owner delivery may justify a new
