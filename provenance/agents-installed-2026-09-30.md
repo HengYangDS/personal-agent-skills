@@ -151,6 +151,19 @@ Complete required reads and refusal controls in that same environment.
 Only a materially changed prerequisite can reopen a closed failed trial.
 Reliable triggering remains unproved beyond the exact observed cases.
 
+The current original 0.3.296 SDK archive adds no public Query method over the
+App-owned 0.3.285 dependency and retains the remote-sidebar `readFile` contract.
+Do not replace the App lock or repeat the six closed no-model trials.
+[Official SDK Issue 502](https://github.com/anthropics/claude-agent-sdk-typescript/issues/502)
+now asks for a supported complete selected-source/refusal preflight and precise
+denial semantics, without a privacy bypass. Its complete 3,688-byte body was
+read back equal from the forge; request publication is not implementation or
+Claude task acceptance. The
+[original archive and native evidence](claude-native-evidence-review-20261005.json#native_20261012_original_Claude_supported_preflight_request)
+preserve all prior receipt values. Root owns follow-through at the next
+12 October UTC safe active-work boundary; only a qualified native capability
+change reopens the dependent task.
+
 ### Actual Hermes update/withdrawal/refusal/restoration and Manager complete-body GUI
 
 #### Current acceptance boundary
@@ -175,6 +188,14 @@ This changes the next action from unavailable control to an inactive consumer,
 not GUI acceptance. No launch, new daemon, private channel, restart, foreground
 workaround, source edit or selection change was dispatched. The complete
 native results remain in this task's 11 October conversation.
+At 22:02 UTC, the exact App is running as PID 65086 with window 14340 off-screen.
+Fresh original Peekaboo exposes only two non-interactable AX elements, and
+original Cua binds the App but returns only its menu/window and a blank dark
+target screenshot. Root dispatches no GUI input, launch, restart or focus change.
+This newer observation replaces the inactive-App prerequisite, not full-body
+GUI acceptance; no original view was changed. The same
+[current native receipt](claude-native-evidence-review-20261005.json#native_20261012_original_Claude_supported_preflight_request)
+retains this dependent hold until actual non-focusing content is observable.
 [Original 1.41.0 acceptance](skill-stack-doctor/native-three-current-maintenance-20261010/skills-manager-original-1410-native-acceptance-20261011.json)
 also qualifies its isolated website acquisition/removal journey, not live adoption
 or automatically updateable website snapshots.
