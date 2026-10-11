@@ -9,10 +9,14 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
-Hermes command/content refresh and MCP consent, RepoWise complete source and
-embedding coverage, installed ETHOS task-artifact behavior, and wider MEMORY
+Hermes command/content refresh and MCP consent, RepoWise generation/source-selection
+and embedding coverage, installed ETHOS task-artifact behavior, and wider MEMORY
 source/result corrections remain incomplete. Two corrected Hermes knowledge
-pages now pass independent complete original-MCP reading at their exact scope.
+pages retain their independent complete original-MCP acceptance. Root now also
+accepts two complete RepoWise stored documents, all 24 selected health findings,
+and the complete current Semantica runtime-intelligence note with its three
+source-role locators. These are selected-reader results, not full semantic,
+vector, same-connection refresh or whole-goal acceptance.
 
 This checkpoint supersedes duplicated current-status prose and overdue review
 dates, not the historical evidence or acceptance contract. The complete
@@ -279,8 +283,23 @@ Root independently read complete restoration but missed that stopped window.
 Both failed earlier attempts and the correction remain; do not replay them.
 
 The current RepoWise v6 overview and deterministic file documentation are
-complete through the selected native tools. Its dependency result is structural,
-and stored health has `source_bytes_verified=false`.
+complete through the selected native tools. Root independently read two complete
+stored documents through original registered `get_context`: `agent/skill_commands.py`
+(6,412 bytes, SHA256 `4f5c78f8d0e4811e4fd3e516374b7235fee5054f6744f51e1189672edf5ff180`)
+and `apps/desktop/src/lib/desktop-slash-commands.ts` (5,723 bytes, SHA256
+`7ee87b540eab8434edb806e87950fffea5f5743ffd71cd88985d7a3544320440`).
+Both complete bodies equal the original owner's retained records. Original
+`get_health` emitted all 24 unique selected findings, with the exact retained
+ID set; both current complete source files also equal their retained originals.
+Root independently checked the Python AST anchors; the TypeScript AST remains
+attributed to the original owner. The [original selected-document/health receipt](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/hermes-active-Desktop-selected-acceptance-20261011T0720Z/RepoWise-native-selected-health-and-MCP-document-recovery-20261011T2320Z.json)
+has 304,346 bytes and SHA256
+`47e3ea7858402efe5f80f5df84f44d855cfe7fb5cda290efb9f392dc3dee5a71`.
+Its native omission-marker recovery is owner evidence, not a new MCP tool.
+The dependency result remains structural; health is stored, not recomputed,
+with `source_bytes_verified=false` and `recomputed_this_call=false`.
+These readback and anchor checks do not qualify every score, severity,
+generated semantic claim or embedding tail.
 The full page CLI export is a qualified alternative, not four-tool MCP
 equivalence. Arbitrary onboarding IDs are outside `get_context`'s target contract.
 The retained report still has 96 unwritten templates, four stale aggregates,
@@ -297,16 +316,33 @@ and the [full-content reproduction](skill-stack-doctor/native-three-current-main
 preserve that demonstrated gap. Batch size and larger evidence budgets do not
 repair the dropped tail or an omitted function.
 
-The current Codex connection completely reads the reviewed 13,346-byte
-Semantica source note and preserves a missing-identity control.
-It does not prove automatic refresh, original preboot continuity or whole-corpus
-freshness. The [fixed opt-in candidate](skill-stack-doctor/native-three-current-maintenance-20261010/current-Semantica-opt-in-source-reload-independent-acceptance-20261011.json)
+The earlier current-Codex complete 13,346-byte Semantica source note and
+missing-identity control remain accepted at their dated scope. Root now also
+completely reads the 6,086-byte reviewed runtime-intelligence note through the
+original registered `query_graph`. Its body equals the public source and the
+original owner's retained result at SHA256
+`eca6faf097e3dcdbbc135b26cb1914cd31a8345ba484b1ce81487834a0cf8823`.
+The original node, depth-one neighbors, document search and three complete
+source locators agree with retained native results: primary Deno statement,
+joint-primary Cloudflare statement and discovery/secondary interpretation.
+The [current-source and recovery-release receipt](/Users/yheng/Library/Application%20Support/Semantica/receipts/20261011-runtime-intelligence-native-publication/native-current-Codex-source-role-acceptance-and-recovery-release-20261011T2340Z.json)
+has 57,364 bytes and SHA256
+`eb39b6ae65cd4048afc9c45fdf1a826b6a85eeaa5c5930fdf1b92c2f6910f65d`.
+This supersedes the earlier `node=null` observation only for this selected-source
+reader boundary. It does not qualify automatic or changed-source/same-transport
+refresh, loaded-original-code identity, permanent withdrawal, source/vector
+rollback, multiwriter/CAS or whole-corpus freshness.
+
+The [fixed opt-in candidate](skill-stack-doctor/native-three-current-maintenance-20261010/current-Semantica-opt-in-source-reload-independent-acceptance-20261011.json)
 has 30 installed-wheel cases and separately 311 passed/4 skipped/43 subtests in
 its source-selected gate. Root accepted the complete retained originals without
 rerunning them. Default startup-only behavior remains unchanged.
 [PR 1994](https://github.com/semantica-agi/semantica/pull/1994) is draft;
 assignment, product-direction agreement, applicable full gate, merge and stable
-adoption are not accepted. Production's original three modules remain unchanged.
+adoption are not accepted. The fresh GitHub read finds Issue 1993 still unassigned
+and all five exact-candidate Actions `action_required`; no executed hosted gate
+or maintainer approval is inferred from the separate successful security check.
+Production's original three modules remain unchanged.
 
 Original context-mode is installed and used here for scoped large-public-input
 derivation. Its prior complete 38 MB task and native lifecycle evidence remain
@@ -553,13 +589,20 @@ are accepted dated evidence, not remote deletion, historical private-state
 equivalence or runnable retired-runtime recovery. No new GitLab probing while
 the user is outside the required network.
 
-Root independently verified the new 6,086-byte public runtime-intelligence note
-against its complete native publication input and review identity, and all seven
-owner-declared disposable paths are absent. The current owner closeout still
-reports `node=null` through the warm MCP consumer; this is not refresh or model/
-embedding acceptance. Graph/SQL/vector preservation is the owner's retained
-report, not a Root reread of those private stores. The complete scoped review
-is retained in the same current supply receipt; no unchanged null trial is replayed.
+Root independently verified the 6,086-byte public runtime-intelligence note
+against its complete native publication input and review identity; the earlier
+seven declared disposable paths retain their dated absence evidence. The changed
+original registered consumer now returns the complete note and its three source
+roles, as accepted above, rather than `node=null` for this selected identity.
+Root also independently confirms exact absence of the original receipt directory's
+`before-graph.json` and `before-provenance.db`. Their original custodian released
+47,772,156 regular-file bytes after this selected-reader exit condition was met;
+that byte count and preservation of all prior graph/provenance members and 25
+public evidence members remain original-owner evidence. Root did not read or
+hash the live graph, SQL, vector or private stores. Same-connection refresh and
+full source/vector recovery remain incomplete. The existing native receipts
+and conversation preserve the full results; no new stage, controller, private
+recovery copy or unchanged null trial was created.
 
 #### Owner and next executable action
 
