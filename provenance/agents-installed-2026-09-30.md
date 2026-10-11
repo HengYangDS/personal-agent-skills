@@ -24,7 +24,7 @@ The [fresh-catalog original Mole 1.59.1 and CC Switch 4.0.7 installed acceptance
 
 The [original CC Switch 4.0.8 changed-owner installed acceptance](skill-stack-doctor/native-three-current-maintenance-20261010/current-CCSwitch408-native-independent-review-20261011.json) supersedes only the dated 4.0.7 installed-payload state: all nine current App entries match the complete qualified original candidate; strict signature, notarized Gatekeeper and exact native version pass without launch. The owner's complete terminal upgrade and 73 unchanged source-lock advisory identities are preserved; current exploit reachability and private-state equality are not inferred. Exact source-lock/cache/mount targets are absent; the original 34,245,211-byte 4.0.7 DMG remains bound to first-use/native rollback, reviewed on 11 October UTC. This batch also retires the exact caller-generated 888-file/526,931-byte MCP protocol tree after full manifest and holder checks, preserving its original parent. Its no-selector reload finding applies to standalone CLI 0.162.1, not the protected shipped App. No App/server reload, model/credential/session change or all-host currency is claimed.
 
-The [11 October original Codex refresh-protocol and current-connection diagnosis](skill-stack-doctor/native-three-current-maintenance-20261010/current-Codex-native-MCP-refresh-boundary-20261011.json) closes one bounded diagnostic, not the refresh requirement. Complete original schemas from the standalone 0.162.1 and actual App-bundled 0.162.0-alpha.17.2 executables agree: native `config/mcpServer/reload` exists, and `mcpServerStatus/list` can reuse an exact thread connection. Current control directory/socket are absent; the actual App process exposes anonymous channels, and the native toolset exposes no supported reload entry. No reload request was sent. The earlier caller command-shape errors are retained as caller failures, not product defects; the original GUI driver is unavailable. Preserve ChatGPT, its selected models, sessions and bundled executable. The complete selected schemas and exact generated manifest are retained in the linked receipt; all 636 diagnostic files, six child directories and the exact schema root are absent after fresh identity/holder checks, with the original parent preserved. Direct Codex Semantica freshness, current MCP discovery and all eight outcome groups remain incomplete. Resume only after a supported actual-consumer refresh interface or a material native-owner transition is available; do not repeat an unchanged null result, start a second app-server, attach anonymous channels, restart the protected App or introduce a wrapper.
+The [11 October original Codex refresh-protocol and current-connection diagnosis](skill-stack-doctor/native-three-current-maintenance-20261010/current-Codex-native-MCP-refresh-boundary-20261011.json) closes one bounded diagnostic, not the refresh requirement. Complete original schemas from the standalone 0.162.1 and actual App-bundled 0.162.0-alpha.17.2 executables agree: native `config/mcpServer/reload` exists, and `mcpServerStatus/list` can reuse an exact thread connection. Current control directory/socket are absent; the actual App process exposes anonymous channels, and the native toolset exposes no supported reload entry. No reload request was sent. The earlier caller command-shape errors are retained as caller failures, not product defects; the original GUI driver is unavailable. Preserve ChatGPT, its selected models, sessions and bundled executable. The complete selected schemas and exact generated manifest are retained in the linked receipt; all 636 diagnostic files, six child directories and the exact schema root are absent after fresh identity/holder checks, with the original parent preserved. The later [11 October exact current Codex full read](skill-stack-doctor/native-three-current-maintenance-20261010/current-Codex-native-Semantica-and-source-selector-acceptance-20261011.json) closes the previous direct Semantica absence for the reviewed Data asset qualification identity: all 13,346 current source bytes and metadata hash agree. This changes the actual-reader result, not proof that Root executed reload, original connection continuity, automatic refresh or current discovery for every MCP. The eight outcome groups remain open at their declared boundaries. Do not repeat the answered null probe, start a second app-server, attach anonymous channels, restart the protected App or introduce a wrapper.
 
 ## Facts
 
@@ -404,13 +404,42 @@ read: all 13,346 current reviewed-note bytes, source identity and metadata equal
 the exact native original output and current Obsidian body. The original writer
 preserves all prior graph/provenance objects and removes 47,676,999 duplicate
 candidate bytes while retaining unique failures and consumer-bound recovery.
-Root does not repeat its completed daemon recovery. The actual direct Codex
-connection still returns `node: null` for that exact reviewed identity; this is a
-distinct unresolved consumer, not shared recovery failure or full refresh.
+Root does not repeat its completed daemon recovery. A later changed-state original
+Codex `query_graph(mode="node")` returns the complete current reviewed identity:
+all 13,346 UTF-8 bytes and metadata source hash equal the current Obsidian body.
+Its independent missing-identity control still returns `node: null`. Preserve
+the earlier null result as dated evidence; the exact current read is accepted,
+not automatic refresh, original connection continuity or whole-corpus quality.
 Obsidian rendered GUI, every other shared server, future automatic refresh and
 whole-corpus acceptance remain unproved. Current 991 source files, 2,271 library
 entries, 723 literal selected links and all native choices are preserved; no
 publisher Skill, credential, user session, model, vendor source or toolset changes.
+
+### Current Codex complete graph and source-reader acceptance
+
+The [11 October changed native-reader receipt](skill-stack-doctor/native-three-current-maintenance-20261010/current-Codex-native-Semantica-and-source-selector-acceptance-20261011.json)
+preserves the complete original positive and missing-identity controls,
+current source bytes, exact immutable identities and unchanged selections.
+Direct Semantica reading now succeeds for the reviewed Data asset qualification
+note without a Root reload, restart, graph edit or configuration change.
+
+The existing Codebase Memory project exposes the complete current
+`hermes_platform/resolver/availability.py` function through its original
+`get_code_snippet(source_mode="full")`. The 4,746-byte source and lines 80–117
+match native reader output. Its three relevant semantics are now explicit:
+an unknown GPU passes the gate; every present copy is inspected when a minimum
+version is required; and this function does not emit `installed_not_running`.
+The earlier miss was an incomplete caller search scope, not nonexistent source.
+
+The current original RepoWise module page still omits those algorithmic details.
+Full source reading is available through the already registered native reader;
+module generation, embedding coverage and warm-consumer lifecycle remain open
+with the existing Hermes/RepoWise owner. No new source copy, index, controller,
+vendor patch, session or permission was introduced. Native missing-symbol
+refusal is a lookup control, not withdrawal acceptance. The complete
+117-line source supports the findings; heuristic caller edges are not runtime
+proof. Root preserves all 991 source files, public library bodies and 723 literal
+selected links during this evidence-only batch. Review: 2026-10-11 UTC.
 
 #### Owner and next executable action
 
