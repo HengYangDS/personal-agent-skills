@@ -10,8 +10,9 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
 Hermes command/content refresh and MCP consent, RepoWise complete source and
-embedding coverage, installed ETHOS task-artifact behavior, and MEMORY's native
-source/result corrections remain incomplete.
+embedding coverage, installed ETHOS task-artifact behavior, and wider MEMORY
+source/result corrections remain incomplete. Two corrected Hermes knowledge
+pages now pass independent complete original-MCP reading at their exact scope.
 
 This checkpoint supersedes duplicated current-status prose and overdue review
 dates, not the historical evidence or acceptance contract. The complete
@@ -296,6 +297,18 @@ have accepted bounded results. Earlier generated pages that failed word bounds,
 historical modality, source linkage or aesthetics remain rejected.
 Neither token-budget growth nor a transport success resolves their quality gap.
 
+The [exact-bank current page readback](skill-stack-doctor/native-three-current-maintenance-20261010/current-MEMORY-history-and-shared-Semantica-installed-consumer-independent-review-20261011.json#native_20261012_exact_bank_public_page_readback)
+independently qualifies two corrected public Hermes pages. Original installed
+MCP diagnostics resolved `coding-agent::hermes-agent` before Root completely read
+the 156-word RepoWise scope page and 235-word Conventions page. They distinguish
+historical assistant proposals/reports from user instructions and current
+acceptance; RepoWise is no longer represented as a Hermes branch/workbench
+initiative. Open warm/semantic/completeness/source-vector recovery limits remain
+explicit. Original MCP closure and exact owned-child absence are verified.
+Private source/history preservation and local canonical publication remain
+qualified owner reports, not Root private-store or remote acceptance. The first
+current-SDK field mismatch is retained as a caller failure, not a native defect.
+
 Episodic [PR 179](https://github.com/obra/episodic-memory/pull/179) and
 [PR 180](https://github.com/obra/episodic-memory/pull/180) have accepted exact
 source/bundle publication; their last reviewed CI is `action_required`, not
@@ -307,8 +320,9 @@ installed-source retirement.
 
 The existing MEMORY owner finishes original source-policy/result/HTTP/CLI
 corrections, required official contribution, installed clean-source transition
-and recovery, source-faithful page quality, browser/custody boundaries and exact
-residue release. Its latest public follow-through reports the native CLI's
+and recovery, remaining source-faithful page quality, browser/custody boundaries
+and exact residue release. Preserve the accepted two-page readback rather than
+repeating it. Its latest public follow-through reports the native CLI's
 apparent historical “500” diagnosis alongside actual HTTP 200; do not treat
 that report as a fixed CLI or restart the externally paused model service.
 
