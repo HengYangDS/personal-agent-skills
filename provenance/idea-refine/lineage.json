@@ -2,7 +2,7 @@
   "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
   "package": "idea-refine",
   "observed_at_utc": "2026-10-03T02:04:19.942102+00:00",
-  "source_class": "Complete fixed publisher package with unmodified original root notice included; maintained distribution is not original authorship.",
+  "source_class": "Complete original publisher method/resources with preserved root notice and the already accepted native file-tools execution adaptation; maintained distribution is not original authorship.",
   "publisher": {
     "repository": "https://github.com/addyosmani/agent-skills",
     "commit": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
@@ -19,22 +19,36 @@
   },
   "host_adaptation": {
     "selected_package_path": "skills/idea-refine",
-    "changed_local_paths": [],
+    "changed_local_paths": [
+      "SKILL.md"
+    ],
     "packaging_only": {
       "LICENSE": "Complete byte-identical original publisher root notice added to each package distribution"
     },
-    "procedure_andresources_unmodified": true,
-    "shared_original_references": "Original Addy parent references are preserved at root references/; their canonical deployed owner remains library shared-resources."
+    "procedure_andresources_unmodified": false,
+    "shared_original_references": "Original Addy parent references are preserved at root references/; their canonical deployed owner remains library shared-resources.",
+    "complete_original_procedure_and_resources_preserved": true,
+    "patch": "provenance/idea-refine/native-execution-owner.patch",
+    "publisher_preimage": "provenance/idea-refine/before-native-execution-20261004",
+    "reason": "Previously accepted native file-tool saving replaces only optional Bash directory bootstrap; complete publisher helper remains retained, not executed."
   },
   "selected_package": {
     "files": [
       {
-        "path": "SKILL.md",
-        "bytes": 8111,
-        "sha256": "79e773058963adc7646b0115b4f8a4afc974c5ff95843e4ef1cafff3cb51899e",
-        "git_blob": "38955e8943f2ea68c041f10ef1902d94bdfb1cb9",
+        "path": "LICENSE",
+        "bytes": 1068,
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
         "git_mode": "100644",
-        "mode": 420
+        "mode": "0o644"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 8403,
+        "sha256": "3e6ed05fdfda11da21a74041aaeb19c003f5d693e7ded37922cc8d20dd1679fb",
+        "git_blob": "65559fbaca73c5fc224a785656bb8c622b17f961",
+        "git_mode": "100644",
+        "mode": "0o644"
       },
       {
         "path": "examples.md",
@@ -42,7 +56,7 @@
         "sha256": "563204bfbf2f80a444151695205af4cb759e722b3d1e5460e08f278a69c89ba1",
         "git_blob": "a797d22c69cb248d718713633f42d4ee7a4d01d7",
         "git_mode": "100644",
-        "mode": 420
+        "mode": "0o644"
       },
       {
         "path": "frameworks.md",
@@ -50,7 +64,7 @@
         "sha256": "161ebc18fdf2d996bc62a87a2d747cf1bf53548354f8925de25c732c27f00309",
         "git_blob": "0e7fc8fe203bd6aabfba0f79cb6fa98c76d92e28",
         "git_mode": "100644",
-        "mode": 420
+        "mode": "0o644"
       },
       {
         "path": "refinement-criteria.md",
@@ -58,7 +72,7 @@
         "sha256": "1ca2973a4d01b5cb37ab7ddb2eff77fa4e792634a33d0ce44961c068fc88d51a",
         "git_blob": "53e79c725b7aa0a4a39389056bd71b1689aa8740",
         "git_mode": "100644",
-        "mode": 420
+        "mode": "0o644"
       },
       {
         "path": "scripts/idea-refine.sh",
@@ -66,17 +80,7 @@
         "sha256": "f02a52408a4218047c032d221483abfbb48d11f090bb4915965c7419bf2e0e47",
         "git_blob": "a53cb5a9dc00252003a04d485132d58a5260e9b6",
         "git_mode": "100755",
-        "mode": 493
-      },
-      {
-        "path": "LICENSE",
-        "bytes": 1068,
-        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-        "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
-        "git_mode": "100644",
-        "mode": 420,
-        "original_publisher_path": "LICENSE",
-        "packaging_addition": true
+        "mode": "0o755"
       }
     ],
     "file_count": 6,
@@ -173,5 +177,12 @@
     "no_reinstall_or_unnecessary_source_rebind": true,
     "historical_provenance_preserved": true,
     "comparison_receipt": "provenance/native-stable-supply-20261006.json"
-  }
+  },
+  "metadata_correction_history": [
+    {
+      "at_utc": "2026-10-11T09:54:56.217710+00:00",
+      "preimage_source_commit": "ceb8f77709d7c7abf8a003f0185f3fb4687c95a3",
+      "reason": "The existing complete native file-tools adaptation was already recorded later in native_execution_owner_repair_20261004 but top-level selected manifest incorrectly retained publisher-only values. Package content is unchanged."
+    }
+  ]
 }
