@@ -159,10 +159,22 @@ Manager's representative large-body detail, complete CLI reading and native
 no-difference comparison were accepted in the earlier GUI.
 The current 1.41.0 payload and CLI are accepted separately; update actor,
 current GUI control, original-view continuity and cutover/rollback remain
-unproved after the externally observed App change. A current original Cua CLI
-check reports no daemon, and the admitted native `getApp` control times out.
-A timeout is not proof of App/window absence; neither route qualifies the GUI.
-No daemon, private channel, restart or foreground workaround was introduced.
+unproved after the externally observed App change. The earlier original Cua
+daemon absence and native `getApp` timeout remain historical failed controls,
+not proof of App/window absence.
+
+On 11 October at 21:10 UTC, original Homebrew Peekaboo 4.9.1 has a verified
+native signature and its existing on-demand bridge reports granted permissions.
+Its installation actor is unknown; Hermes/Fleet confirms that it neither
+changed Peekaboo nor holds a current Manager GUI operation. The original
+Manager App and bridge stamp remain 1.41.0, but the earlier PID 53625 is absent
+and native exact-App discovery returns no Manager. The supported no-foreground
+`app launch --bundle-id com.agentskills.desktop --json` refuses cold launch
+with `foreground_consent_required` and `mutation_dispatched=false`.
+This changes the next action from unavailable control to an inactive consumer,
+not GUI acceptance. No launch, new daemon, private channel, restart, foreground
+workaround, source edit or selection change was dispatched. The complete
+native results remain in this task's 11 October conversation.
 [Original 1.41.0 acceptance](skill-stack-doctor/native-three-current-maintenance-20261010/skills-manager-original-1410-native-acceptance-20261011.json)
 also qualifies its isolated website acquisition/removal journey, not live adoption
 or automatically updateable website snapshots.
@@ -205,6 +217,12 @@ condition; the existing issue review remains 16 October UTC.
 Frozen GUI `noWindowsAvailable`, REST 401 and ineffective `/help` routes are not
 retried unchanged. `/reload-mcp` has whole-profile/session/cache effects and
 requires its real consent boundary; do not silently execute it.
+
+Root owns the separate Manager GUI readback. Recheck the exact App after it
+is naturally opened or an official non-focusing cold-start contract qualifies,
+then read the two selected complete bodies and restore the observed original
+view through the supported background route. Review on 12 October UTC at a
+safe active-work boundary; no foreground launch or unchanged refusal replay.
 
 ### Complete MCP results, consent and lifecycle
 
