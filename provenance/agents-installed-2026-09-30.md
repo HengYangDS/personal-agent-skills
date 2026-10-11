@@ -400,16 +400,24 @@ detail. Each linked receipt owns full originals, exact inputs, failures and
 limits; a public owner report about private preservation is not an independent
 private-body inspection.
 
-Current work changes only this existing progress document. All eight outcome
-identities, original evaluation rules, complete Skills, native selections,
+The current bounded batch changes this progress document and one added
+OpenCode output-reference bullet in the existing complete `skill-stack-doctor`,
+with its lineage, reversible patch and full native evidence. All eight outcome
+identities, original evaluation rules, other complete Skills, native selections,
 recovery map and application/service/session state remain outside the edit.
 Current facts supersede old duplicated version/count prose explicitly;
 historical provider/commit/status records remain at their exact pinned scope.
 
-The current original OpenCode debug-reader check exited zero but returned only
-512 bytes of incomplete JSON. The cause is unproved; this is not a complete-read
-acceptance, and the unchanged attempt is closed. Complete native file reading
-was used for this document's self-review without altering that failed result.
+The original OpenCode debug-reader pipe check exited zero but returned only
+512 bytes of incomplete JSON; that failed attempt stays preserved. A new
+same-reader control also returned incomplete JSON through a pipe, while regular
+file output returned the complete fixed `fca342f9` body. Original Agent ReadTool output
+then returned all 509 numbered lines and both complete project rules without a
+model or permission change. [Complete native output and lifecycle evidence](skill-stack-doctor/native-three-current-maintenance-20261010/current-original-OpenCode-regular-output-reader-acceptance-20261011.json)
+binds the exact successful and failed captures. The original maintained
+`skill-stack-doctor` recipe now preserves this caller correction; actual live
+promotion is separate from its isolated same-ID recovery. No claim follows about
+general triggering, useful model completion or warm Hermes/Desktop refresh.
 
 A next action is executable only through the currently authorized native owner.
 Changed interface, runtime, source, input or owner delivery may justify a new

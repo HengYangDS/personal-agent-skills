@@ -22,8 +22,8 @@
     "source_patch": "provenance/skill-stack-doctor/full-host-adaptation.patch",
     "files": {
       "SKILL.md": {
-        "bytes": 17363,
-        "sha256": "5cbe9a4ed4476ef2168fbb250ba12f54611ee1dfe8fef7f132c0a353fd08204d",
+        "bytes": 18328,
+        "sha256": "409765ce63423f8df389587b6a863de44ea0144b2df8b624961ae562b6d4047a",
         "mode": "0644"
       }
     },
@@ -41,7 +41,8 @@
       "provenance/skill-stack-doctor/Claude-native-context-reference.patch",
       "provenance/skill-stack-doctor/native-caller-preflight-reference.patch",
       "provenance/skill-stack-doctor/hermes-desktop-refresh-reference.patch",
-      "provenance/skill-stack-doctor/opencode-directory-reference.patch"
+      "provenance/skill-stack-doctor/opencode-directory-reference.patch",
+      "provenance/skill-stack-doctor/opencode-complete-output-reference.patch"
     ]
   },
   "prior_admission_evidence": {
@@ -108,9 +109,9 @@
     "level": "high",
     "basis": "Changes can alter future agent source/policy/tool selection; optional diagnostic benchmark/metric-pack/model paths have effects",
     "controls": "Exact current package and native owner, complete preimage/source/UI/references, same-model frozen task boundary, original same-ID update/rollback, no implicit installation/state/credential or foreground change",
-    "reviewed_entry_sha256": "5cbe9a4ed4476ef2168fbb250ba12f54611ee1dfe8fef7f132c0a353fd08204d",
-    "reviewed_at_utc": "2026-10-11T08:14:22.162703+00:00",
-    "scope": "Complete existing local-maintenance source-audit recipe with corrected failed Hermes Desktop /help refresh contract. Original Manager same-ID update and complete actual Codex reader accepted; preserve current effect controls, source choices, models, credentials, user sessions and vendor source."
+    "reviewed_entry_sha256": "409765ce63423f8df389587b6a863de44ea0144b2df8b624961ae562b6d4047a",
+    "reviewed_at_utc": "2026-10-11T16:00:11.833858+00:00",
+    "scope": "Complete existing maintained source-audit procedure with an observed original OpenCode regular-file output correction. Complete preimage and all other paragraphs preserved. Native reader and isolated same-ID update/withdraw/refusal/restoration/rollback accepted; live promotion and warm session use remain separate."
   },
   "historical_pre_complete_source_class": "locally maintained source-mapped host adaptation; original intellectual authorship unresolved",
   "historical_pre_complete_selection": {
@@ -552,5 +553,42 @@
     "all_154_ID_sources_selections_and56_Agent_records_preserved": true,
     "all_153_other_complete_package_files_modes_andlinks_preserved": true,
     "warm_running_Hermes_orClaude_refresh": "Unproved; no session/model dispatch performed"
+  },
+  "historical_risk_before_OpenCode_regular_output_reference_20261011": {
+    "level": "high",
+    "basis": "Changes can alter future agent source/policy/tool selection; optional diagnostic benchmark/metric-pack/model paths have effects",
+    "controls": "Exact current package and native owner, complete preimage/source/UI/references, same-model frozen task boundary, original same-ID update/rollback, no implicit installation/state/credential or foreground change",
+    "reviewed_entry_sha256": "5cbe9a4ed4476ef2168fbb250ba12f54611ee1dfe8fef7f132c0a353fd08204d",
+    "reviewed_at_utc": "2026-10-11T08:14:22.162703+00:00",
+    "scope": "Complete existing local-maintenance source-audit recipe with corrected failed Hermes Desktop /help refresh contract. Original Manager same-ID update and complete actual Codex reader accepted; preserve current effect controls, source choices, models, credentials, user sessions and vendor source."
+  },
+  "OpenCode_original_regular_output_reference_20261011": {
+    "observed_at_utc": "2026-10-11T16:00:11.833858+00:00",
+    "source_preimage_HEAD": "fca342f9c41903ea0392fbb92da8db6857dcac94",
+    "before_sha256": "5cbe9a4ed4476ef2168fbb250ba12f54611ee1dfe8fef7f132c0a353fd08204d",
+    "after_sha256": "409765ce63423f8df389587b6a863de44ea0144b2df8b624961ae562b6d4047a",
+    "before_bytes": 17363,
+    "after_bytes": 18328,
+    "complete_old_procedure_preserved_except_one_added_bullet": true,
+    "source_patch": "provenance/skill-stack-doctor/opencode-complete-output-reference.patch",
+    "evidence": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/current-original-OpenCode-regular-output-reader-acceptance-20261011.json",
+    "upstream_existing_issues": [
+      "https://github.com/anomalyco/opencode/issues/29330",
+      "https://github.com/anomalyco/opencode/issues/52925"
+    ],
+    "native_full_reader": "Original 1.19.0 regular-file stdout: complete fixed fca342f9 document, all 509 numbered lines and full project rules. Agent display omits exactly one final newline; file reader is byte-exact. Pipe control remains incomplete JSON despite exit 0.",
+    "source_class_preserved": true,
+    "historical_authorship_unproved": true,
+    "vendor_modified": false,
+    "isolated_native_sameID_update_withdraw_refusal_restore_rollback": true,
+    "live_sameID": "f13af336-95bf-4127-8916-5085b9a4e086",
+    "selected_consumers": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "live_promotion_pending": true,
+    "warm_existing_Hermes_orClaude_loaded_changed_body": "Unproved; existing consumer owner holds this scope",
+    "model_task_orstable_triggering_acceptance": false
   }
 }
