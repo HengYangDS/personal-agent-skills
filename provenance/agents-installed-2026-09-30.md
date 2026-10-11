@@ -124,7 +124,14 @@ writing source. The first caller check wrongly required optional context tool
 details; native shared-rule reads then succeeded, while the selected alias,
 physical source and exact-package directory grant did not return the full Skill.
 No Claude model prompt or caller account/helper call was submitted. Keep that
-dependent task incomplete and stop this failed reader path. Current native
+dependent task incomplete and stop this failed reader path. Current original
+source inspection confirms the sidebar reader also applies descriptor/canonical
+identity, private-alias containment and remote-surface gates; it is not a generic
+no-model ReadTool invocation. The exact refusal branch remains unproved and
+no wider private-root grant or internal handler is used. Native help captured
+through a pipe was only 1,024 bytes despite exit zero; a regular-file capture
+returned the complete 22,116 bytes. That transport correction qualifies command
+inspection, not a Claude task or effective full Skill loading. Current native
 Claude model and `xhigh` effort are preserved, not replaced by historical `medium`.
 
 Root Codex completely loaded the same installed `humanizer-zh` and delivered the
@@ -152,7 +159,10 @@ Manager's representative large-body detail, complete CLI reading and native
 no-difference comparison were accepted in the earlier GUI.
 The current 1.41.0 payload and CLI are accepted separately; update actor,
 current GUI control, original-view continuity and cutover/rollback remain
-unproved after the externally observed App change.
+unproved after the externally observed App change. A current original Cua CLI
+check reports no daemon, and the admitted native `getApp` control times out.
+A timeout is not proof of App/window absence; neither route qualifies the GUI.
+No daemon, private channel, restart or foreground workaround was introduced.
 [Original 1.41.0 acceptance](skill-stack-doctor/native-three-current-maintenance-20261010/skills-manager-original-1410-native-acceptance-20261011.json)
 also qualifies its isolated website acquisition/removal journey, not live adoption
 or automatically updateable website snapshots.
@@ -348,7 +358,7 @@ prerequisite to the already accepted incident recovery.
 #### Current acceptance boundary
 
 The accepted current source/package batches include Manager 1.41.0,
-Birdview 0.4.0, Remotion 4.0.534, OMP 18.9.2, AltTab 11.9.1, CC Switch 4.0.8,
+Birdview 0.4.0, Remotion 4.0.534, OMP 18.9.2, AltTab 11.9.1, CC Switch 4.0.9,
 Cua's complete source pack and OCR's stable source/recovery-map alignment.
 Their pinned complete receipts remain; release labels identify dated admission,
 not a fresh whole-host currency claim.
@@ -385,6 +395,30 @@ The 227 complete public originals are retained losslessly in the existing
 receipt. Both owned runtime/evidence stages are absent; their original parents
 remain empty with the same inodes, modes and owners.
 Real OMP model/Skill use and retained user-session recovery remain unaccepted.
+
+[Original CC Switch package maintenance](native-stable-supply-20261006.json#native_20261012_original_brew_CC_Switch409_andpublic_source_closeout)
+qualifies the original Homebrew 4.0.8 to 4.0.9 upgrade without App launch,
+proxy activation, credential use or model/session changes. All nine publisher
+objects and five regular files, types and modes match the official stable DMG;
+Apple signature and Gatekeeper checks passed. The 339 native-state metadata
+rows and four consumer-setting metadata rows are unchanged; private bodies and
+hashes were not read. Complete original pnpm lock bytes and all 749 external
+Cargo name/version/source/checksum identities are unchanged. Each source SBOM
+has 1,318 components and 73 matched advisory identities, identical across
+versions; two-component shipped-binary scans with no matches are not complete
+compiled-dependency or safety proof.
+
+The original standalone historical-cask fetch was refused because it was not
+in a tap; no tap or bypass was introduced. The complete official predecessor
+DMG supported a native isolated nine-object artifact recovery with signature
+and Gatekeeper acceptance, not a live Homebrew downgrade or retained-session
+recovery. The first upgrade failed before cutover while Root's qualified source
+image remained mounted. Complete 4.0.8 App/receipt preservation was proved;
+only the two owned devices were detached, then the original upgrade succeeded.
+Native upgrade retired old 4.0.8 Caskroom/metadata. After owner release, the two
+exact unconsumed image carriers, isolated artifact and source/runtime/evidence
+stages were retired with complete public originals retained losslessly in the
+existing supply receipt. Actual GUI/model-route use remains unqualified.
 
 Original Homebrew/global npm/uv, Python compatibility, VM Tools and selected
 no-model/runtime tasks are accepted at their declared scopes.
@@ -432,6 +466,14 @@ and [dual-forge retirement](skill-stack-doctor/native-three-current-maintenance-
 are accepted dated evidence, not remote deletion, historical private-state
 equivalence or runnable retired-runtime recovery. No new GitLab probing while
 the user is outside the required network.
+
+Root independently verified the new 6,086-byte public runtime-intelligence note
+against its complete native publication input and review identity, and all seven
+owner-declared disposable paths are absent. The current owner closeout still
+reports `node=null` through the warm MCP consumer; this is not refresh or model/
+embedding acceptance. Graph/SQL/vector preservation is the owner's retained
+report, not a Root reread of those private stores. The complete scoped review
+is retained in the same current supply receipt; no unchanged null trial is replayed.
 
 #### Owner and next executable action
 
