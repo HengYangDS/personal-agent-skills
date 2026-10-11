@@ -118,9 +118,21 @@ missed its required DEEPENING reference and produced no final before its
 180-second deadline. Its same-input budget is closed. Complete export,
 native session deletion/refusal, cleanup and incomplete usage are preserved.
 
-Claude's complete-read preflights failed their rule or forbidden-read controls
-before inference. Closed OMP misses/timeouts and Prime semantic failures remain
-failures. Do not force a Skill or change the model to claim natural selection.
+The [current original Claude read boundary and Codex writing result](claude-native-evidence-review-20261005.json#native_20261012_original_Claude_inline_preflight_and_Codex_writing_closeout)
+preserve six no-model preflights and the full 20,527-byte selected Chinese
+writing source. The first caller check wrongly required optional context tool
+details; native shared-rule reads then succeeded, while the selected alias,
+physical source and exact-package directory grant did not return the full Skill.
+No Claude model prompt or caller account/helper call was submitted. Keep that
+dependent task incomplete and stop this failed reader path. Current native
+Claude model and `xhigh` effort are preserved, not replaced by historical `medium`.
+
+Root Codex completely loaded the same installed `humanizer-zh` and delivered the
+same-input technical retrospective with its heading, three prose paragraphs,
+16 protected literals and all twelve fact/qualification groups preserved.
+This is a useful selected Codex editing task, not Claude acceptance, automatic
+triggering, file-write recovery or a general aesthetic/advantage claim.
+Closed OMP misses/timeouts and Prime semantic failures remain failures.
 Full procedure return and YAML-bearing entry bytes are distinct native results.
 
 #### Owner and next executable action
@@ -357,6 +369,12 @@ not all software, Agent, MCP, guest or project currency, and full App payload
 equality is not crash, private-state or retained-session recovery.
 Manager's automatically changed App actor and current GUI continuity remain
 unproved. Do not add a second installation owner or rewrite its bridge.
+
+The exact original Archify publisher's current latest stable is `v3.0.1`;
+its installed central package and global native executable are already 3.0.1.
+The unrelated npm package is not this installation owner. No unchanged upgrade
+or source patch is needed; this observation does not qualify current GUI,
+all-renderer quality or the foreign active Archify checkout.
 
 #### Owner and next executable action
 
