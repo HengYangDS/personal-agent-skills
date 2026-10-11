@@ -812,6 +812,14 @@
     "original_deno_fmt_and_check_passed": true,
     "git_diff_check_passed": true,
     "unchanged_19_case_suite_rerun": false,
+    "publication_preflight_correction": {
+      "first_signed_local_candidate_HEAD": "7413e42738045e2fe9dcadf0ddb11ac5a2b52ec2",
+      "first_index_diff_check_passed": false,
+      "complete_diagnostic": "provenance/skill-stack-doctor/opencode-complete-output-reference.patch:5: trailing whitespace.\n+ \n",
+      "classification": "A unified patch context marker on an empty source line triggered index whitespace checking. The source body was unaffected; the correction regenerates this owned reversible patch with one context line, omitting the blank context line.",
+      "first_commit_was_not_published": true,
+      "final_source_and_patch_gate_must_pass_before_publication": true
+    },
     "caller_output_failure_preserved": {
       "operation": "Original Manager 1.41.0 isolated fixture repo status through the tool's direct stdout capture",
       "reported_exit_code": 101,
