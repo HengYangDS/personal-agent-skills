@@ -1,0 +1,655 @@
+{
+  "dry_run": {
+    "source": "/Users/yheng/.hermes/hermes-agent",
+    "source_head": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+    "stage_parent": "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+    "parent_inode": 3212766736,
+    "stage": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-native-20261011",
+    "durable_parent": "/Users/yheng/projects/personal-agent-skills/provenance/skill-stack-doctor/native-three-current-maintenance-20261010",
+    "durable_receipt": "hermes-memory-native-gate-and-cli-lifecycle-20261011.json",
+    "preserve": [
+      "all vendor source and environment",
+      "all native user profiles/configuration/sessions/secrets",
+      "all publisher sources and physical library/projections",
+      "all sibling evidence and Remotion result",
+      "stage parent inode"
+    ],
+    "write_only": [
+      "new caller-owned stage",
+      "exact new durable public receipt and inputs",
+      "one existing current progress owner paragraph"
+    ],
+    "deadline_seconds": 30,
+    "network": false,
+    "model": false,
+    "test_framework_install": false
+  },
+  "repoWise": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"targets\":{\"agent/memory_manager.py\":{\"type\":\"file\",\"path\":\"agent/memory_manager.py\",\"parent_page\":{\"title\":\"Agent Overview\",\"target_path\":\"agent\",\"section\":\"7\"},\"docs\":{\"title\":\"File: agent/memory_manager.py\",\"summary\":\"MemoryManager — fans the agent's memory hooks out to registered providers.\",\"content_md\":\"# agent/memory_manager.py\\n\\n## Overview\\n\\nMemoryManager — fans the agent's memory hooks out to registered providers.\\n\\nThe builtin provider is always allowed; only ONE external plugin provider may be\\nregistered at a time (tool-schema bloat, conflicting backends).\\n\\nIt defines `StreamingContextScrubber`, `MemoryManager`, `normalize_tool_schema` and 5 more. It is imported by 33 files (20 of them tests). Of the others, 5 are in `agent`. It imports 9 files from this repository. It belongs to the Application layer, and other layers import it.\\n\\n## Public API\\n\\n- `def normalize_tool_schema(schema: Any) -> Optional[Dict[str, Any]]`: Return a bare function-tool dict with a resolvable top-level `name`, else None.\\n- `def memory_provider_tools_enabled(enabled_toolsets, disabled_toolsets, *, memory_tool_present) -> bool`: Return whether external memory-provider tools should be exposed.\\n- `def memory_provider_tools_exposed(agent: Any) -> bool`: Whether external memory-provider tools are exposed on `agent`.\\n- `def inject_memory_provider_tools(agent: Any) -> int`: Append external memory-provider tool schemas to an agent tool surface; return count added.\\n- `def sanitize_context(text: str) -> str`: Strip fence tags, injected context blocks, and system notes from provider output.\\n- `class StreamingContextScrubber`: Stateful scrubber for streaming text whose memory-context spans may straddle deltas.\\n  - `def reset(self) -> None`\\n  - `def feed(self, text: str) -> str`: Return the visible portion of `text`; a possible partial tag tail is held for the next call.\\n  - `def flush(self) -> str`: Emit the held-back tail at end-of-stream; inside an unterminated span it is discarded (leaking partial memory context is worse than a trunc…\\n- `def build_memory_context_block(raw_context: str) -> str`: Wrap prefetched memory in a fenced block with system note.\\n- `class MemoryManager`: Builtin provider (always first) plus at most one external provider.\\n  - `def add_provider(self, provider: MemoryProvider) -> None`: Register a provider; builtin always accepted, only ONE external allowed.\\n  - `def providers(self) -> List[MemoryProvider]`\\n  - `def get_provider(self, name: str) -> Optional[MemoryProvider]`\\n  - `def build_system_prompt(self) -> str`: Join every provider's non-empty `system_prompt_block()` with blank lines.\\n  - `def prefetch_all(self, query: str, *, session_id: str = \\\"\\\") -> str`: Merge non-empty prefetch context from all providers (failures are non-fatal).\\n  - `def describe_recall(self) -> str`: Deterministic recall indicator line (e.g.\\n  - `def queue_prefetch_all(self, query: str, *, session_id: str = \\\"\\\") -> None`: Queue background prefetch on all providers for the next turn (see `sync_all`).\\n  - `def sync_all(self, user_content, assistant_content, *, session_id, messages, turn_author) -> None`: Sync a completed turn to all providers on the background worker.\\n  - `def flush_pending(self, timeout: Optional[float] = None) -> bool`: Block until queued sync/prefetch work has drained (False on timeout).\\n  - `def get_all_tool_schemas(self) -> List[Dict[str, Any]]`: Collect deduplicated tool schemas from all providers; reserved core tool names are skipped because `add_provider` refuses to route them.\\n  - `def get_all_tool_names(self) -> set`\\n  - `def has_tool(self, tool_name: str) -> bool`\\n  - `def handle_tool_call(self, tool_name: str, args: Dict[str, Any], **kwargs) -> str`: Route a tool call to its provider; returns a JSON string (tool_error on failure).\\n  - `def on_turn_start(self, turn_number: int, message: str, **kwargs) -> None`\\n  - `def on_session_end(self, messages: List[Dict[str, Any]]) -> None`\\n  - `def commit_session_boundary_async(self, messages, *, new_session_id, parent_session_id, reason) -> None`: Queue old-session extraction + provider rebinding as ONE serialized task.\\n  - `def on_session_switch(self, new_session_id, *, parent_session_id, reset, rewound, **kwargs) -> None`: Notify providers that `AIAgent.session_id` rotated without teardown (`/resume`, `/branch`, `/reset`, `/new`, compression).\\n  - `def supports_pre_compress_checkpoint(self, api_version: int = PRE_COMPRESS_CHECKPOINT_API_VERSION) -> bool`: Return whether an active provider guarantees checkpoint API support.\\n  - `def on_pre_compress(self, messages, *, evidence_messages, require_checkpoint, checkpoint_api_version) -> str`: Notify providers before compression; return their combined summary-prompt text.\\n  - `def on_memory_write(self, action: str, target: str, content: str, metadata: Optional[Dict[str, Any]] = None) -> None`: Notify external providers when the built-in memory tool writes (skips builtin, the source).\\n  - `def notify_memory_tool_write(self, tool_result, tool_args, *, build_metadata) -> None`: Mirror a built-in memory tool call to external providers.\\n  - `def on_delegation(self, task: str, result: str, *, child_session_id: str = \\\"\\\", **kwargs) -> None`\\n  - `def shutdown_all(self) -> None`: Drain the background executor (bounded), then shut providers down in reverse order.\\n  - `def shutdown_drain_state(self) -> Dict[str, Any]`: Snapshot of the most recent bounded shutdown drain outcome.\\n  - `def initialize_all(self, session_id: str, **kwargs) -> None`: Initialize all providers, injecting `hermes_home` so they resolve profile-scoped paths.\\n\\nAlso defined: `logger = logging.getLogger(__name__)`, `def __init__(self) -> None`, `def __init__(self, *, external_prefetch_timeout: Optional[float] = None) -> None`.\\n\\n## Used by\\n\\n- `tests/agent/test_api_content_sidecar.py`, `tests/agent/test_builtin_memory_disabled_surface.py`, `tests/agent/test_inline_tool_executors_memory_args.py`, `tests/agent/test_memory_async_sync.py`, `tests/agent/test_memory_boundary_commit.py`, `tests/agent/test_memory_context_dedupe.py`, `tests/agent/test_memory_provider.py`, `tests/agent/test_memory_provider_init.py`, `tests/agent/test_memory_recall_indicator.py`, `tests/agent/test_memory_session_switch.py`, `tests/agent/test_memory_skill_scaffolding.py`, `tests/agent/test_memory_sync_redaction.py`, `tests/agent/test_memory_user_id.py`, `tests/agent/test_memory_write_bridge.py`, `tests/agent/test_pre_compress_checkpoint_contract.py`\\n- `agent/agent_init.py`, `agent/session_persistence.py`, `agent/stream_delivery.py`, `agent/system_prompt.py`, `agent/turn_context.py`\\n- `acp_adapter/commands.py`, `acp_adapter/server.py`\\n- `hermes_state_messages.py`\\n- `gateway/run_inbound.py`\\n- `hermes_cli/cli_session_mixin.py`\\n\\n_and 8 more._\\n\\n## Depends on\\n\\n- `agent/redact.py`, `agent/memory_provider.py`, `agent/skill_commands.py`\\n- `tools/hook_output_spill.py`, `tools/registry.py`, `tools/daemon_pool.py`\\n- `toolsets.py`, `hermes_constants.py`\\n- `hermes_cli/observability/shared_metrics_loop.py`\\n\\n## Questions this page answers\\n\\n- What does `agent/memory_manager.py` export?\\n- Where is `normalize_tool_schema` defined?\\n- What imports `agent/memory_manager.py`?\\n\\n---\\n\\n*Generated from parsed code, the import graph and git history.*\",\"symbols\":[{\"name\":\"MemoryManager\",\"kind\":\"class\",\"signature\":\"class MemoryManager\",\"line\":391},{\"name\":\"StreamingContextScrubber\",\"kind\":\"class\",\"signature\":\"class StreamingContextScrubber\",\"line\":233},{\"name\":\"add_provider\",\"kind\":\"method\",\"signature\":\"def add_provider(self, provider: MemoryProvider) -> None\",\"line\":434,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::add_provider\"},{\"name\":\"sanitize_context\",\"kind\":\"function\",\"signature\":\"def sanitize_context(text: str) -> str\",\"line\":173},{\"name\":\"normalize_tool_schema\",\"kind\":\"function\",\"signature\":\"def normalize_tool_schema(schema: Any) -> Optional[Dict[str, Any]]\",\"line\":66},{\"name\":\"_each_provider\",\"kind\":\"method\",\"signature\":\"def _each_provider(self, label: str, call: Callable[[MemoryProvider], Any], *, level: int = logging.DEBUG, providers: Optional[List[MemoryProvider]] = None, exc_info: bool = False) -> List[Any]\",\"line\":422,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::_each_provider\"},{\"name\":\"build_memory_context_block\",\"kind\":\"function\",\"signature\":\"def build_memory_context_block(raw_context: str) -> str\",\"line\":372},{\"name\":\"inject_memory_provider_tools\",\"kind\":\"function\",\"signature\":\"def inject_memory_provider_tools(agent: Any) -> int\",\"line\":117},{\"name\":\"memory_provider_tools_enabled\",\"kind\":\"function\",\"signature\":\"def memory_provider_tools_enabled(enabled_toolsets: Optional[List[str]], disabled_toolsets: Optional[List[str]] = None, *, memory_tool_present: bool = False) -> bool\",\"line\":81},{\"name\":\"_scrub\",\"kind\":\"function\",\"signature\":\"def _scrub(text: str) -> str\",\"line\":180},{\"name\":\"_redact_for_provider\",\"kind\":\"function\",\"signature\":\"def _redact_for_provider(*values: Any) -> Any\",\"line\":190},{\"name\":\"_tool_name\",\"kind\":\"function\",\"signature\":\"def _tool_name(tool: Any) -> Any\",\"line\":101},{\"name\":\"memory_provider_tools_exposed\",\"kind\":\"function\",\"signature\":\"def memory_provider_tools_exposed(agent: Any) -> bool\",\"line\":105},{\"name\":\"_ends_at_block_boundary\",\"kind\":\"method\",\"signature\":\"def _ends_at_block_boundary(self, text: str) -> bool\",\"line\":309,\"symbol_id\":\"agent/memory_manager.py::StreamingContextScrubber::_ends_at_block_boundary\"},{\"name\":\"_drop_repeated_recall_lines\",\"kind\":\"function\",\"signature\":\"def _drop_repeated_recall_lines(text: str) -> str\",\"line\":326},{\"name\":\"feed\",\"kind\":\"method\",\"signature\":\"def feed(self, text: str) -> str\",\"line\":252,\"symbol_id\":\"agent/memory_manager.py::StreamingContextScrubber::feed\"},{\"name\":\"_signature_params\",\"kind\":\"function\",\"signature\":\"def _signature_params(fn: Callable[..., Any])\",\"line\":39},{\"name\":\"_has_var_kwargs\",\"kind\":\"function\",\"signature\":\"def _has_var_kwargs(params) -> bool\",\"line\":47},{\"name\":\"on_pre_compress\",\"kind\":\"method\",\"signature\":\"def on_pre_compress(self, messages: List[Dict[str, Any]], *, evidence_messages: Optional[List[Dict[str, Any]]] = None, require_checkpoint: bool = False, checkpoint_api_version: int = PRE_COMPRESS_CHECKPOINT_API_VERSION) -> str\",\"line\":798,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::on_pre_compress\"},{\"name\":\"flush\",\"kind\":\"method\",\"signature\":\"def flush(self) -> str\",\"line\":283,\"symbol_id\":\"agent/memory_manager.py::StreamingContextScrubber::flush\"},{\"name\":\"_checkpoint_api_version\",\"kind\":\"method\",\"signature\":\"def _checkpoint_api_version(provider: MemoryProvider) -> Optional[int]\",\"line\":786,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::_checkpoint_api_version\"},{\"name\":\"reset\",\"kind\":\"method\",\"signature\":\"def reset(self) -> None\",\"line\":247,\"symbol_id\":\"agent/memory_manager.py::StreamingContextScrubber::reset\"},{\"name\":\"on_session_end\",\"kind\":\"method\",\"signature\":\"def on_session_end(self, messages: List[Dict[str, Any]]) -> None\",\"line\":733,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::on_session_end\"},{\"name\":\"sync_all\",\"kind\":\"method\",\"signature\":\"def sync_all(self, user_content: str, assistant_content: str, *, session_id: str = \\\"\\\", messages: Optional[List[Dict[str, Any]]] = None, turn_author: Optional[Dict[str, Any]] = None) -> None\",\"line\":590,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::sync_all\"},{\"name\":\"_submit_background\",\"kind\":\"method\",\"signature\":\"def _submit_background(self, fn, *, kind: str = \\\"write\\\") -> None\",\"line\":622,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::_submit_background\"},{\"name\":\"_redact_messages_for_egress\",\"kind\":\"function\",\"signature\":\"def _redact_messages_for_egress(messages: Optional[List[Any]]) -> Optional[List[Any]]\",\"line\":229},{\"name\":\"_accepts_require_checkpoint\",\"kind\":\"function\",\"signature\":\"def _accepts_require_checkpoint(fn: Callable[..., Any]) -> bool\",\"line\":51},{\"name\":\"prefetch_all\",\"kind\":\"method\",\"signature\":\"def prefetch_all(self, query: str, *, session_id: str = \\\"\\\") -> str\",\"line\":502,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::prefetch_all\"},{\"name\":\"shutdown_all\",\"kind\":\"method\",\"signature\":\"def shutdown_all(self) -> None\",\"line\":922,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::shutdown_all\"},{\"name\":\"_drain_sync_executor\",\"kind\":\"method\",\"signature\":\"def _drain_sync_executor(self) -> None\",\"line\":934,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::_drain_sync_executor\"},{\"name\":\"flush_pending\",\"kind\":\"method\",\"signature\":\"def flush_pending(self, timeout: Optional[float] = None) -> bool\",\"line\":665,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::flush_pending\"},{\"name\":\"on_session_switch\",\"kind\":\"method\",\"signature\":\"def on_session_switch(self, new_session_id: str, *, parent_session_id: str = \\\"\\\", reset: bool = False, rewound: bool = False, **kwargs) -> None\",\"line\":771,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::on_session_switch\"},{\"name\":\"_max_partial_suffix\",\"kind\":\"method\",\"signature\":\"def _max_partial_suffix(buf: str, tag: str) -> int\",\"line\":292,\"symbol_id\":\"agent/memory_manager.py::StreamingContextScrubber::_max_partial_suffix\"},{\"name\":\"_find_boundary_open_tag\",\"kind\":\"method\",\"signature\":\"def _find_boundary_open_tag(self, buf: str) -> int\",\"line\":298,\"symbol_id\":\"agent/memory_manager.py::StreamingContextScrubber::_find_boundary_open_tag\"},{\"name\":\"_append_visible\",\"kind\":\"method\",\"signature\":\"def _append_visible(self, out: list[str], text: str) -> None\",\"line\":315,\"symbol_id\":\"agent/memory_manager.py::StreamingContextScrubber::_append_visible\"},{\"name\":\"on_memory_write\",\"kind\":\"method\",\"signature\":\"def on_memory_write(self, action: str, target: str, content: str, metadata: Optional[Dict[str, Any]] = None) -> None\",\"line\":845,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::on_memory_write\"},{\"name\":\"initialize_all\",\"kind\":\"method\",\"signature\":\"def initialize_all(self, session_id: str, **kwargs) -> None\",\"line\":970,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::initialize_all\"},{\"name\":\"_prefetch_provider\",\"kind\":\"method\",\"signature\":\"def _prefetch_provider(self, provider: MemoryProvider, query: str, *, session_id: str = \\\"\\\") -> str\",\"line\":513,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::_prefetch_provider\"},{\"name\":\"describe_recall\",\"kind\":\"method\",\"signature\":\"def describe_recall(self) -> str\",\"line\":559,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::describe_recall\"},{\"name\":\"get_provider\",\"kind\":\"method\",\"signature\":\"def get_provider(self, name: str) -> Optional[MemoryProvider]\",\"line\":489,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::get_provider\"},{\"name\":\"handle_tool_call\",\"kind\":\"method\",\"signature\":\"def handle_tool_call(self, tool_name: str, args: Dict[str, Any], **kwargs) -> str\",\"line\":706,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::handle_tool_call\"},{\"name\":\"_memory_tool_result_succeeded\",\"kind\":\"method\",\"signature\":\"def _memory_tool_result_succeeded(result: Any) -> bool\",\"line\":867,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::_memory_tool_result_succeeded\"},{\"name\":\"get_all_tool_schemas\",\"kind\":\"method\",\"signature\":\"def get_all_tool_schemas(self) -> List[Dict[str, Any]]\",\"line\":677,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::get_all_tool_schemas\"},{\"name\":\"_provider_sync_accepts\",\"kind\":\"method\",\"signature\":\"def _provider_sync_accepts(provider: MemoryProvider, keyword: str) -> bool\",\"line\":585,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::_provider_sync_accepts\"},{\"name\":\"_provider_memory_write_metadata_mode\",\"kind\":\"method\",\"signature\":\"def _provider_memory_write_metadata_mode(provider: MemoryProvider) -> str\",\"line\":837,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::_provider_memory_write_metadata_mode\"},{\"name\":\"queue_prefetch_all\",\"kind\":\"method\",\"signature\":\"def queue_prefetch_all(self, query: str, *, session_id: str = \\\"\\\") -> None\",\"line\":572,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::queue_prefetch_all\"},{\"name\":\"build_system_prompt\",\"kind\":\"method\",\"signature\":\"def build_system_prompt(self) -> str\",\"line\":492,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::build_system_prompt\"},{\"name\":\"get_all_tool_names\",\"kind\":\"method\",\"signature\":\"def get_all_tool_names(self) -> set\",\"line\":700,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::get_all_tool_names\"},{\"name\":\"on_turn_start\",\"kind\":\"method\",\"signature\":\"def on_turn_start(self, turn_number: int, message: str, **kwargs) -> None\",\"line\":722,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::on_turn_start\"},{\"name\":\"has_tool\",\"kind\":\"method\",\"signature\":\"def has_tool(self, tool_name: str) -> bool\",\"line\":703,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::has_tool\"},{\"name\":\"commit_session_boundary_async\",\"kind\":\"method\",\"signature\":\"def commit_session_boundary_async(self, messages: List[Dict[str, Any]], *, new_session_id: str, parent_session_id: str = \\\"\\\", reason: str = \\\"new_session\\\") -> None\",\"line\":738,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::commit_session_boundary_async\"},{\"name\":\"supports_pre_compress_checkpoint\",\"kind\":\"method\",\"signature\":\"def supports_pre_compress_checkpoint(self, api_version: int = PRE_COMPRESS_CHECKPOINT_API_VERSION) -> bool\",\"line\":793,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::supports_pre_compress_checkpoint\"},{\"name\":\"__init__\",\"kind\":\"method\",\"signature\":\"def __init__(self) -> None\",\"line\":244,\"symbol_id\":\"agent/memory_manager.py::StreamingContextScrubber::__init__\"},{\"name\":\"__init__\",\"kind\":\"method\",\"signature\":\"def __init__(self, *, external_prefetch_timeout: Optional[float] = None) -> None\",\"line\":398,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::__init__\"},{\"name\":\"providers\",\"kind\":\"method\",\"signature\":\"def providers(self) -> List[MemoryProvider]\",\"line\":486,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::providers\"},{\"name\":\"_forget_background_future\",\"kind\":\"method\",\"signature\":\"def _forget_background_future(self, future: Future) -> None\",\"line\":661,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::_forget_background_future\"},{\"name\":\"notify_memory_tool_write\",\"kind\":\"method\",\"signature\":\"def notify_memory_tool_write(self, tool_result: Any, tool_args: Dict[str, Any], *, build_metadata: Optional[Callable[[], Dict[str, Any]]] = None) -> None\",\"line\":877,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::notify_memory_tool_write\"},{\"name\":\"on_delegation\",\"kind\":\"method\",\"signature\":\"def on_delegation(self, task: str, result: str, *, child_session_id: str = \\\"\\\", **kwargs) -> None\",\"line\":915,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::on_delegation\"},{\"name\":\"shutdown_drain_state\",\"kind\":\"method\",\"signature\":\"def shutdown_drain_state(self) -> Dict[str, Any]\",\"line\":929,\"symbol_id\":\"agent/memory_manager.py::MemoryManager::shutdown_drain_state\"},{\"name\":\"logger\",\"kind\":\"variable\",\"signature\":\"logger = logging.getLogger(__name__)\",\"line\":26},{\"name\":\"_LEGACY_PRE_COMPRESS_API_VERSION\",\"kind\":\"constant\",\"signature\":\"_LEGACY_PRE_COMPRESS_API_VERSION = 1\",\"line\":29},{\"name\":\"_SYNC_DRAIN_TIMEOUT_S\",\"kind\":\"constant\",\"signature\":\"_SYNC_DRAIN_TIMEOUT_S = 5.0\",\"line\":33},{\"name\":\"_EXTERNAL_PREFETCH_TIMEOUT_S\",\"kind\":\"constant\",\"signature\":\"_EXTERNAL_PREFETCH_TIMEOUT_S = 8.0\",\"line\":34},{\"name\":\"_FENCE_TAG_RE\",\"kind\":\"constant\",\"signature\":\"_FENCE_TAG_RE = re.compile(r'</?\\\\s*memory-context\\\\s*>', re.IGNORECASE)\",\"line\":165},{\"name\":\"_INTERNAL_CONTEXT_RE\",\"kind\":\"constant\",\"signature\":\"_INTERNAL_CONTEXT_RE = re.compile(r'<\\\\s*memory-context\\\\s*>[\\\\s\\\\S]*?</\\\\s*memory-context\\\\s*>', re.IGNORECASE)\",\"line\":166},{\"name\":\"_INTERNAL_NOTE_RE\",\"kind\":\"constant\",\"signature\":\"_INTERNAL_NOTE_RE = re.compile(\",\"line\":167},{\"name\":\"_TOKEN_RE\",\"kind\":\"constant\",\"signature\":\"_TOKEN_RE = re.compile(r\\\"[A-Za-z0-9_\\\\-./+]{16,}\\\")\",\"line\":187},{\"name\":\"_RECALL_BULLET_RE\",\"kind\":\"constant\",\"signature\":\"_RECALL_BULLET_RE = re.compile(r\\\"[-*+]\\\\s+\\\\S\\\")\",\"line\":323}]},\"hotspot\":false,\"freshness\":{\"confidence_score\":1.0,\"freshness_status\":\"fresh\",\"is_stale\":false},\"architectural_layer\":{\"name\":\"Application\",\"description\":\"\",\"role\":\"edge_connector\"}}},\"_meta\":{\"index_age_days\":0,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false}}"
+      }
+    ],
+    "structuredContent": {
+      "result": {
+        "_meta": {
+          "embedder_degraded": false,
+          "index_age_days": 0,
+          "indexed_commit": "5ccb59b09523"
+        },
+        "targets": {
+          "agent/memory_manager.py": {
+            "architectural_layer": {
+              "description": "",
+              "name": "Application",
+              "role": "edge_connector"
+            },
+            "docs": {
+              "content_md": "# agent/memory_manager.py\n\n## Overview\n\nMemoryManager — fans the agent's memory hooks out to registered providers.\n\nThe builtin provider is always allowed; only ONE external plugin provider may be\nregistered at a time (tool-schema bloat, conflicting backends).\n\nIt defines `StreamingContextScrubber`, `MemoryManager`, `normalize_tool_schema` and 5 more. It is imported by 33 files (20 of them tests). Of the others, 5 are in `agent`. It imports 9 files from this repository. It belongs to the Application layer, and other layers import it.\n\n## Public API\n\n- `def normalize_tool_schema(schema: Any) -> Optional[Dict[str, Any]]`: Return a bare function-tool dict with a resolvable top-level `name`, else None.\n- `def memory_provider_tools_enabled(enabled_toolsets, disabled_toolsets, *, memory_tool_present) -> bool`: Return whether external memory-provider tools should be exposed.\n- `def memory_provider_tools_exposed(agent: Any) -> bool`: Whether external memory-provider tools are exposed on `agent`.\n- `def inject_memory_provider_tools(agent: Any) -> int`: Append external memory-provider tool schemas to an agent tool surface; return count added.\n- `def sanitize_context(text: str) -> str`: Strip fence tags, injected context blocks, and system notes from provider output.\n- `class StreamingContextScrubber`: Stateful scrubber for streaming text whose memory-context spans may straddle deltas.\n  - `def reset(self) -> None`\n  - `def feed(self, text: str) -> str`: Return the visible portion of `text`; a possible partial tag tail is held for the next call.\n  - `def flush(self) -> str`: Emit the held-back tail at end-of-stream; inside an unterminated span it is discarded (leaking partial memory context is worse than a trunc…\n- `def build_memory_context_block(raw_context: str) -> str`: Wrap prefetched memory in a fenced block with system note.\n- `class MemoryManager`: Builtin provider (always first) plus at most one external provider.\n  - `def add_provider(self, provider: MemoryProvider) -> None`: Register a provider; builtin always accepted, only ONE external allowed.\n  - `def providers(self) -> List[MemoryProvider]`\n  - `def get_provider(self, name: str) -> Optional[MemoryProvider]`\n  - `def build_system_prompt(self) -> str`: Join every provider's non-empty `system_prompt_block()` with blank lines.\n  - `def prefetch_all(self, query: str, *, session_id: str = \"\") -> str`: Merge non-empty prefetch context from all providers (failures are non-fatal).\n  - `def describe_recall(self) -> str`: Deterministic recall indicator line (e.g.\n  - `def queue_prefetch_all(self, query: str, *, session_id: str = \"\") -> None`: Queue background prefetch on all providers for the next turn (see `sync_all`).\n  - `def sync_all(self, user_content, assistant_content, *, session_id, messages, turn_author) -> None`: Sync a completed turn to all providers on the background worker.\n  - `def flush_pending(self, timeout: Optional[float] = None) -> bool`: Block until queued sync/prefetch work has drained (False on timeout).\n  - `def get_all_tool_schemas(self) -> List[Dict[str, Any]]`: Collect deduplicated tool schemas from all providers; reserved core tool names are skipped because `add_provider` refuses to route them.\n  - `def get_all_tool_names(self) -> set`\n  - `def has_tool(self, tool_name: str) -> bool`\n  - `def handle_tool_call(self, tool_name: str, args: Dict[str, Any], **kwargs) -> str`: Route a tool call to its provider; returns a JSON string (tool_error on failure).\n  - `def on_turn_start(self, turn_number: int, message: str, **kwargs) -> None`\n  - `def on_session_end(self, messages: List[Dict[str, Any]]) -> None`\n  - `def commit_session_boundary_async(self, messages, *, new_session_id, parent_session_id, reason) -> None`: Queue old-session extraction + provider rebinding as ONE serialized task.\n  - `def on_session_switch(self, new_session_id, *, parent_session_id, reset, rewound, **kwargs) -> None`: Notify providers that `AIAgent.session_id` rotated without teardown (`/resume`, `/branch`, `/reset`, `/new`, compression).\n  - `def supports_pre_compress_checkpoint(self, api_version: int = PRE_COMPRESS_CHECKPOINT_API_VERSION) -> bool`: Return whether an active provider guarantees checkpoint API support.\n  - `def on_pre_compress(self, messages, *, evidence_messages, require_checkpoint, checkpoint_api_version) -> str`: Notify providers before compression; return their combined summary-prompt text.\n  - `def on_memory_write(self, action: str, target: str, content: str, metadata: Optional[Dict[str, Any]] = None) -> None`: Notify external providers when the built-in memory tool writes (skips builtin, the source).\n  - `def notify_memory_tool_write(self, tool_result, tool_args, *, build_metadata) -> None`: Mirror a built-in memory tool call to external providers.\n  - `def on_delegation(self, task: str, result: str, *, child_session_id: str = \"\", **kwargs) -> None`\n  - `def shutdown_all(self) -> None`: Drain the background executor (bounded), then shut providers down in reverse order.\n  - `def shutdown_drain_state(self) -> Dict[str, Any]`: Snapshot of the most recent bounded shutdown drain outcome.\n  - `def initialize_all(self, session_id: str, **kwargs) -> None`: Initialize all providers, injecting `hermes_home` so they resolve profile-scoped paths.\n\nAlso defined: `logger = logging.getLogger(__name__)`, `def __init__(self) -> None`, `def __init__(self, *, external_prefetch_timeout: Optional[float] = None) -> None`.\n\n## Used by\n\n- `tests/agent/test_api_content_sidecar.py`, `tests/agent/test_builtin_memory_disabled_surface.py`, `tests/agent/test_inline_tool_executors_memory_args.py`, `tests/agent/test_memory_async_sync.py`, `tests/agent/test_memory_boundary_commit.py`, `tests/agent/test_memory_context_dedupe.py`, `tests/agent/test_memory_provider.py`, `tests/agent/test_memory_provider_init.py`, `tests/agent/test_memory_recall_indicator.py`, `tests/agent/test_memory_session_switch.py`, `tests/agent/test_memory_skill_scaffolding.py`, `tests/agent/test_memory_sync_redaction.py`, `tests/agent/test_memory_user_id.py`, `tests/agent/test_memory_write_bridge.py`, `tests/agent/test_pre_compress_checkpoint_contract.py`\n- `agent/agent_init.py`, `agent/session_persistence.py`, `agent/stream_delivery.py`, `agent/system_prompt.py`, `agent/turn_context.py`\n- `acp_adapter/commands.py`, `acp_adapter/server.py`\n- `hermes_state_messages.py`\n- `gateway/run_inbound.py`\n- `hermes_cli/cli_session_mixin.py`\n\n_and 8 more._\n\n## Depends on\n\n- `agent/redact.py`, `agent/memory_provider.py`, `agent/skill_commands.py`\n- `tools/hook_output_spill.py`, `tools/registry.py`, `tools/daemon_pool.py`\n- `toolsets.py`, `hermes_constants.py`\n- `hermes_cli/observability/shared_metrics_loop.py`\n\n## Questions this page answers\n\n- What does `agent/memory_manager.py` export?\n- Where is `normalize_tool_schema` defined?\n- What imports `agent/memory_manager.py`?\n\n---\n\n*Generated from parsed code, the import graph and git history.*",
+              "summary": "MemoryManager — fans the agent's memory hooks out to registered providers.",
+              "symbols": [
+                {
+                  "kind": "class",
+                  "line": 391,
+                  "name": "MemoryManager",
+                  "signature": "class MemoryManager"
+                },
+                {
+                  "kind": "class",
+                  "line": 233,
+                  "name": "StreamingContextScrubber",
+                  "signature": "class StreamingContextScrubber"
+                },
+                {
+                  "kind": "method",
+                  "line": 434,
+                  "name": "add_provider",
+                  "signature": "def add_provider(self, provider: MemoryProvider) -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::add_provider"
+                },
+                {
+                  "kind": "function",
+                  "line": 173,
+                  "name": "sanitize_context",
+                  "signature": "def sanitize_context(text: str) -> str"
+                },
+                {
+                  "kind": "function",
+                  "line": 66,
+                  "name": "normalize_tool_schema",
+                  "signature": "def normalize_tool_schema(schema: Any) -> Optional[Dict[str, Any]]"
+                },
+                {
+                  "kind": "method",
+                  "line": 422,
+                  "name": "_each_provider",
+                  "signature": "def _each_provider(self, label: str, call: Callable[[MemoryProvider], Any], *, level: int = logging.DEBUG, providers: Optional[List[MemoryProvider]] = None, exc_info: bool = False) -> List[Any]",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::_each_provider"
+                },
+                {
+                  "kind": "function",
+                  "line": 372,
+                  "name": "build_memory_context_block",
+                  "signature": "def build_memory_context_block(raw_context: str) -> str"
+                },
+                {
+                  "kind": "function",
+                  "line": 117,
+                  "name": "inject_memory_provider_tools",
+                  "signature": "def inject_memory_provider_tools(agent: Any) -> int"
+                },
+                {
+                  "kind": "function",
+                  "line": 81,
+                  "name": "memory_provider_tools_enabled",
+                  "signature": "def memory_provider_tools_enabled(enabled_toolsets: Optional[List[str]], disabled_toolsets: Optional[List[str]] = None, *, memory_tool_present: bool = False) -> bool"
+                },
+                {
+                  "kind": "function",
+                  "line": 180,
+                  "name": "_scrub",
+                  "signature": "def _scrub(text: str) -> str"
+                },
+                {
+                  "kind": "function",
+                  "line": 190,
+                  "name": "_redact_for_provider",
+                  "signature": "def _redact_for_provider(*values: Any) -> Any"
+                },
+                {
+                  "kind": "function",
+                  "line": 101,
+                  "name": "_tool_name",
+                  "signature": "def _tool_name(tool: Any) -> Any"
+                },
+                {
+                  "kind": "function",
+                  "line": 105,
+                  "name": "memory_provider_tools_exposed",
+                  "signature": "def memory_provider_tools_exposed(agent: Any) -> bool"
+                },
+                {
+                  "kind": "method",
+                  "line": 309,
+                  "name": "_ends_at_block_boundary",
+                  "signature": "def _ends_at_block_boundary(self, text: str) -> bool",
+                  "symbol_id": "agent/memory_manager.py::StreamingContextScrubber::_ends_at_block_boundary"
+                },
+                {
+                  "kind": "function",
+                  "line": 326,
+                  "name": "_drop_repeated_recall_lines",
+                  "signature": "def _drop_repeated_recall_lines(text: str) -> str"
+                },
+                {
+                  "kind": "method",
+                  "line": 252,
+                  "name": "feed",
+                  "signature": "def feed(self, text: str) -> str",
+                  "symbol_id": "agent/memory_manager.py::StreamingContextScrubber::feed"
+                },
+                {
+                  "kind": "function",
+                  "line": 39,
+                  "name": "_signature_params",
+                  "signature": "def _signature_params(fn: Callable[..., Any])"
+                },
+                {
+                  "kind": "function",
+                  "line": 47,
+                  "name": "_has_var_kwargs",
+                  "signature": "def _has_var_kwargs(params) -> bool"
+                },
+                {
+                  "kind": "method",
+                  "line": 798,
+                  "name": "on_pre_compress",
+                  "signature": "def on_pre_compress(self, messages: List[Dict[str, Any]], *, evidence_messages: Optional[List[Dict[str, Any]]] = None, require_checkpoint: bool = False, checkpoint_api_version: int = PRE_COMPRESS_CHECKPOINT_API_VERSION) -> str",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::on_pre_compress"
+                },
+                {
+                  "kind": "method",
+                  "line": 283,
+                  "name": "flush",
+                  "signature": "def flush(self) -> str",
+                  "symbol_id": "agent/memory_manager.py::StreamingContextScrubber::flush"
+                },
+                {
+                  "kind": "method",
+                  "line": 786,
+                  "name": "_checkpoint_api_version",
+                  "signature": "def _checkpoint_api_version(provider: MemoryProvider) -> Optional[int]",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::_checkpoint_api_version"
+                },
+                {
+                  "kind": "method",
+                  "line": 247,
+                  "name": "reset",
+                  "signature": "def reset(self) -> None",
+                  "symbol_id": "agent/memory_manager.py::StreamingContextScrubber::reset"
+                },
+                {
+                  "kind": "method",
+                  "line": 733,
+                  "name": "on_session_end",
+                  "signature": "def on_session_end(self, messages: List[Dict[str, Any]]) -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::on_session_end"
+                },
+                {
+                  "kind": "method",
+                  "line": 590,
+                  "name": "sync_all",
+                  "signature": "def sync_all(self, user_content: str, assistant_content: str, *, session_id: str = \"\", messages: Optional[List[Dict[str, Any]]] = None, turn_author: Optional[Dict[str, Any]] = None) -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::sync_all"
+                },
+                {
+                  "kind": "method",
+                  "line": 622,
+                  "name": "_submit_background",
+                  "signature": "def _submit_background(self, fn, *, kind: str = \"write\") -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::_submit_background"
+                },
+                {
+                  "kind": "function",
+                  "line": 229,
+                  "name": "_redact_messages_for_egress",
+                  "signature": "def _redact_messages_for_egress(messages: Optional[List[Any]]) -> Optional[List[Any]]"
+                },
+                {
+                  "kind": "function",
+                  "line": 51,
+                  "name": "_accepts_require_checkpoint",
+                  "signature": "def _accepts_require_checkpoint(fn: Callable[..., Any]) -> bool"
+                },
+                {
+                  "kind": "method",
+                  "line": 502,
+                  "name": "prefetch_all",
+                  "signature": "def prefetch_all(self, query: str, *, session_id: str = \"\") -> str",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::prefetch_all"
+                },
+                {
+                  "kind": "method",
+                  "line": 922,
+                  "name": "shutdown_all",
+                  "signature": "def shutdown_all(self) -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::shutdown_all"
+                },
+                {
+                  "kind": "method",
+                  "line": 934,
+                  "name": "_drain_sync_executor",
+                  "signature": "def _drain_sync_executor(self) -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::_drain_sync_executor"
+                },
+                {
+                  "kind": "method",
+                  "line": 665,
+                  "name": "flush_pending",
+                  "signature": "def flush_pending(self, timeout: Optional[float] = None) -> bool",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::flush_pending"
+                },
+                {
+                  "kind": "method",
+                  "line": 771,
+                  "name": "on_session_switch",
+                  "signature": "def on_session_switch(self, new_session_id: str, *, parent_session_id: str = \"\", reset: bool = False, rewound: bool = False, **kwargs) -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::on_session_switch"
+                },
+                {
+                  "kind": "method",
+                  "line": 292,
+                  "name": "_max_partial_suffix",
+                  "signature": "def _max_partial_suffix(buf: str, tag: str) -> int",
+                  "symbol_id": "agent/memory_manager.py::StreamingContextScrubber::_max_partial_suffix"
+                },
+                {
+                  "kind": "method",
+                  "line": 298,
+                  "name": "_find_boundary_open_tag",
+                  "signature": "def _find_boundary_open_tag(self, buf: str) -> int",
+                  "symbol_id": "agent/memory_manager.py::StreamingContextScrubber::_find_boundary_open_tag"
+                },
+                {
+                  "kind": "method",
+                  "line": 315,
+                  "name": "_append_visible",
+                  "signature": "def _append_visible(self, out: list[str], text: str) -> None",
+                  "symbol_id": "agent/memory_manager.py::StreamingContextScrubber::_append_visible"
+                },
+                {
+                  "kind": "method",
+                  "line": 845,
+                  "name": "on_memory_write",
+                  "signature": "def on_memory_write(self, action: str, target: str, content: str, metadata: Optional[Dict[str, Any]] = None) -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::on_memory_write"
+                },
+                {
+                  "kind": "method",
+                  "line": 970,
+                  "name": "initialize_all",
+                  "signature": "def initialize_all(self, session_id: str, **kwargs) -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::initialize_all"
+                },
+                {
+                  "kind": "method",
+                  "line": 513,
+                  "name": "_prefetch_provider",
+                  "signature": "def _prefetch_provider(self, provider: MemoryProvider, query: str, *, session_id: str = \"\") -> str",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::_prefetch_provider"
+                },
+                {
+                  "kind": "method",
+                  "line": 559,
+                  "name": "describe_recall",
+                  "signature": "def describe_recall(self) -> str",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::describe_recall"
+                },
+                {
+                  "kind": "method",
+                  "line": 489,
+                  "name": "get_provider",
+                  "signature": "def get_provider(self, name: str) -> Optional[MemoryProvider]",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::get_provider"
+                },
+                {
+                  "kind": "method",
+                  "line": 706,
+                  "name": "handle_tool_call",
+                  "signature": "def handle_tool_call(self, tool_name: str, args: Dict[str, Any], **kwargs) -> str",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::handle_tool_call"
+                },
+                {
+                  "kind": "method",
+                  "line": 867,
+                  "name": "_memory_tool_result_succeeded",
+                  "signature": "def _memory_tool_result_succeeded(result: Any) -> bool",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::_memory_tool_result_succeeded"
+                },
+                {
+                  "kind": "method",
+                  "line": 677,
+                  "name": "get_all_tool_schemas",
+                  "signature": "def get_all_tool_schemas(self) -> List[Dict[str, Any]]",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::get_all_tool_schemas"
+                },
+                {
+                  "kind": "method",
+                  "line": 585,
+                  "name": "_provider_sync_accepts",
+                  "signature": "def _provider_sync_accepts(provider: MemoryProvider, keyword: str) -> bool",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::_provider_sync_accepts"
+                },
+                {
+                  "kind": "method",
+                  "line": 837,
+                  "name": "_provider_memory_write_metadata_mode",
+                  "signature": "def _provider_memory_write_metadata_mode(provider: MemoryProvider) -> str",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::_provider_memory_write_metadata_mode"
+                },
+                {
+                  "kind": "method",
+                  "line": 572,
+                  "name": "queue_prefetch_all",
+                  "signature": "def queue_prefetch_all(self, query: str, *, session_id: str = \"\") -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::queue_prefetch_all"
+                },
+                {
+                  "kind": "method",
+                  "line": 492,
+                  "name": "build_system_prompt",
+                  "signature": "def build_system_prompt(self) -> str",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::build_system_prompt"
+                },
+                {
+                  "kind": "method",
+                  "line": 700,
+                  "name": "get_all_tool_names",
+                  "signature": "def get_all_tool_names(self) -> set",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::get_all_tool_names"
+                },
+                {
+                  "kind": "method",
+                  "line": 722,
+                  "name": "on_turn_start",
+                  "signature": "def on_turn_start(self, turn_number: int, message: str, **kwargs) -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::on_turn_start"
+                },
+                {
+                  "kind": "method",
+                  "line": 703,
+                  "name": "has_tool",
+                  "signature": "def has_tool(self, tool_name: str) -> bool",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::has_tool"
+                },
+                {
+                  "kind": "method",
+                  "line": 738,
+                  "name": "commit_session_boundary_async",
+                  "signature": "def commit_session_boundary_async(self, messages: List[Dict[str, Any]], *, new_session_id: str, parent_session_id: str = \"\", reason: str = \"new_session\") -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::commit_session_boundary_async"
+                },
+                {
+                  "kind": "method",
+                  "line": 793,
+                  "name": "supports_pre_compress_checkpoint",
+                  "signature": "def supports_pre_compress_checkpoint(self, api_version: int = PRE_COMPRESS_CHECKPOINT_API_VERSION) -> bool",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::supports_pre_compress_checkpoint"
+                },
+                {
+                  "kind": "method",
+                  "line": 244,
+                  "name": "__init__",
+                  "signature": "def __init__(self) -> None",
+                  "symbol_id": "agent/memory_manager.py::StreamingContextScrubber::__init__"
+                },
+                {
+                  "kind": "method",
+                  "line": 398,
+                  "name": "__init__",
+                  "signature": "def __init__(self, *, external_prefetch_timeout: Optional[float] = None) -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::__init__"
+                },
+                {
+                  "kind": "method",
+                  "line": 486,
+                  "name": "providers",
+                  "signature": "def providers(self) -> List[MemoryProvider]",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::providers"
+                },
+                {
+                  "kind": "method",
+                  "line": 661,
+                  "name": "_forget_background_future",
+                  "signature": "def _forget_background_future(self, future: Future) -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::_forget_background_future"
+                },
+                {
+                  "kind": "method",
+                  "line": 877,
+                  "name": "notify_memory_tool_write",
+                  "signature": "def notify_memory_tool_write(self, tool_result: Any, tool_args: Dict[str, Any], *, build_metadata: Optional[Callable[[], Dict[str, Any]]] = None) -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::notify_memory_tool_write"
+                },
+                {
+                  "kind": "method",
+                  "line": 915,
+                  "name": "on_delegation",
+                  "signature": "def on_delegation(self, task: str, result: str, *, child_session_id: str = \"\", **kwargs) -> None",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::on_delegation"
+                },
+                {
+                  "kind": "method",
+                  "line": 929,
+                  "name": "shutdown_drain_state",
+                  "signature": "def shutdown_drain_state(self) -> Dict[str, Any]",
+                  "symbol_id": "agent/memory_manager.py::MemoryManager::shutdown_drain_state"
+                },
+                {
+                  "kind": "variable",
+                  "line": 26,
+                  "name": "logger",
+                  "signature": "logger = logging.getLogger(__name__)"
+                },
+                {
+                  "kind": "constant",
+                  "line": 29,
+                  "name": "_LEGACY_PRE_COMPRESS_API_VERSION",
+                  "signature": "_LEGACY_PRE_COMPRESS_API_VERSION = 1"
+                },
+                {
+                  "kind": "constant",
+                  "line": 33,
+                  "name": "_SYNC_DRAIN_TIMEOUT_S",
+                  "signature": "_SYNC_DRAIN_TIMEOUT_S = 5.0"
+                },
+                {
+                  "kind": "constant",
+                  "line": 34,
+                  "name": "_EXTERNAL_PREFETCH_TIMEOUT_S",
+                  "signature": "_EXTERNAL_PREFETCH_TIMEOUT_S = 8.0"
+                },
+                {
+                  "kind": "constant",
+                  "line": 165,
+                  "name": "_FENCE_TAG_RE",
+                  "signature": "_FENCE_TAG_RE = re.compile(r'</?\\s*memory-context\\s*>', re.IGNORECASE)"
+                },
+                {
+                  "kind": "constant",
+                  "line": 166,
+                  "name": "_INTERNAL_CONTEXT_RE",
+                  "signature": "_INTERNAL_CONTEXT_RE = re.compile(r'<\\s*memory-context\\s*>[\\s\\S]*?</\\s*memory-context\\s*>', re.IGNORECASE)"
+                },
+                {
+                  "kind": "constant",
+                  "line": 167,
+                  "name": "_INTERNAL_NOTE_RE",
+                  "signature": "_INTERNAL_NOTE_RE = re.compile("
+                },
+                {
+                  "kind": "constant",
+                  "line": 187,
+                  "name": "_TOKEN_RE",
+                  "signature": "_TOKEN_RE = re.compile(r\"[A-Za-z0-9_\\-./+]{16,}\")"
+                },
+                {
+                  "kind": "constant",
+                  "line": 323,
+                  "name": "_RECALL_BULLET_RE",
+                  "signature": "_RECALL_BULLET_RE = re.compile(r\"[-*+]\\s+\\S\")"
+                }
+              ],
+              "title": "File: agent/memory_manager.py"
+            },
+            "freshness": {
+              "confidence_score": 1,
+              "freshness_status": "fresh",
+              "is_stale": false
+            },
+            "hotspot": false,
+            "parent_page": {
+              "section": "7",
+              "target_path": "agent",
+              "title": "Agent Overview"
+            },
+            "path": "agent/memory_manager.py",
+            "type": "file"
+          }
+        }
+      }
+    },
+    "isError": false
+  },
+  "cli_context": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"targets\":{\"hermes_cli/oneshot.py::_close_agent\":{\"type\":\"symbol\",\"docs\":{\"name\":\"_close_agent\",\"kind\":\"function\",\"file_path\":\"hermes_cli/oneshot.py\",\"qualified_name\":\"hermes_cli.oneshot._close_agent\",\"signature\":\"def _close_agent(agent, session_db, relay_session_id=None) -> None\",\"docstring\":\"Teardown mirroring gateway/run.py:_cleanup_agent_resources (NOT cli.py:_run_cleanup):\\n    oneshot has no _active_agent_ref and the hard-exit path skips finalizers.\",\"file_summary\":\"Oneshot (-z) mode: send a prompt, get the final content block, exit.\",\"used_by\":[],\"used_by_basis\":{\"language\":\"python\",\"resolved_call_edges\":199632,\"guessed_share\":0.01,\"unresolved_call_sites\":null,\"note\":\"Call sites the resolver could not bind are not counted, so an empty list means no resolved edge reaches this symbol, not proof that nothing calls it.\"}},\"hotspot\":false,\"freshness\":{\"confidence_score\":1.0,\"freshness_status\":\"fresh\",\"is_stale\":false}},\"run_agent.py::AIAgent.close\":{\"type\":\"symbol\",\"docs\":{\"name\":\"close\",\"kind\":\"method\",\"file_path\":\"run_agent.py\",\"qualified_name\":\"run_agent.AIAgent.close\",\"signature\":\"def close(self) -> None\",\"docstring\":\"Release every resource this agent holds (idempotent); each phase is guarded so one failure never\\n        blocks the rest.\",\"file_summary\":\"AIAgent: the tool-calling agent runner (conversation loop, tool execution, session lifecycle).\",\"used_by\":[\"hermes_cli/cli_commands_mixin.py\",\"agent/curator.py\",\"batch_runner.py\",\"plugins/platforms/feishu/feishu_comment.py\",\"evals/core_tool_deferral/worker.py\",\"evals/postmortem/live_ab/cache_concurrency_probe.py\",\"evals/postmortem/review_probes/context_cap_probe.py\",\"evals/provider_fallback/probe_104120.py\",\"tests/agent/test_affordable_402_main_loop.py\",\"tests/agent/test_memory_user_id.py\",\"tests/agent/test_nous_wire_auto.py\",\"tests/agent/test_relay_atof_cwd.py\",\"tests/agent/test_token_guard_session_source.py\",\"tests/e2e/core/chaos/_agent_driver.py\",\"tests/e2e/core/history/_helpers.py\",\"tests/e2e/core/live/test_live_providers.py\",\"tests/gateway/test_agent_cache.py\",\"tests/gateway/test_auto_skill_title_input.py\",\"tests/gateway/test_checkpoint_config.py\",\"tests/tools/test_delegate_child_cache_ttl.py\"],\"used_by_total\":22,\"used_by_emitted\":20,\"used_by_truncated\":true,\"used_by_reduced_reason\":\"construction_cap\",\"used_by_omitted\":2},\"hotspot\":false,\"freshness\":{\"confidence_score\":1.0,\"freshness_status\":\"fresh\",\"is_stale\":false}}},\"_meta\":{\"index_age_days\":0,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false,\"omitted\":{\"refs\":[\"repowise#7df2394f494e\"],\"tokens\":78,\"restore\":\"`repowise expand <ref>`, or get_symbol(\\\"repowise#<ref>\\\", query=...)\"},\"state\":{\"truncated\":true},\"completeness\":{\"capped\":true,\"shown\":20,\"total\":22,\"reason\":\"construction_cap\"}},\"omission_marker\":\"[repowise#7df2394f494e: 8 lines omitted (~78 tokens); restore: repowise expand 7df2394f494e]\"}"
+      }
+    ],
+    "structuredContent": {
+      "result": {
+        "_meta": {
+          "completeness": {
+            "capped": true,
+            "reason": "construction_cap",
+            "shown": 20,
+            "total": 22
+          },
+          "embedder_degraded": false,
+          "index_age_days": 0,
+          "indexed_commit": "5ccb59b09523",
+          "omitted": {
+            "refs": [
+              "repowise#7df2394f494e"
+            ],
+            "restore": "`repowise expand <ref>`, or get_symbol(\"repowise#<ref>\", query=...)",
+            "tokens": 78
+          },
+          "state": {
+            "truncated": true
+          }
+        },
+        "omission_marker": "[repowise#7df2394f494e: 8 lines omitted (~78 tokens); restore: repowise expand 7df2394f494e]",
+        "targets": {
+          "hermes_cli/oneshot.py::_close_agent": {
+            "docs": {
+              "docstring": "Teardown mirroring gateway/run.py:_cleanup_agent_resources (NOT cli.py:_run_cleanup):\n    oneshot has no _active_agent_ref and the hard-exit path skips finalizers.",
+              "file_path": "hermes_cli/oneshot.py",
+              "file_summary": "Oneshot (-z) mode: send a prompt, get the final content block, exit.",
+              "kind": "function",
+              "name": "_close_agent",
+              "qualified_name": "hermes_cli.oneshot._close_agent",
+              "signature": "def _close_agent(agent, session_db, relay_session_id=None) -> None",
+              "used_by": [],
+              "used_by_basis": {
+                "guessed_share": 0.01,
+                "language": "python",
+                "note": "Call sites the resolver could not bind are not counted, so an empty list means no resolved edge reaches this symbol, not proof that nothing calls it.",
+                "resolved_call_edges": 199632,
+                "unresolved_call_sites": null
+              }
+            },
+            "freshness": {
+              "confidence_score": 1,
+              "freshness_status": "fresh",
+              "is_stale": false
+            },
+            "hotspot": false,
+            "type": "symbol"
+          },
+          "run_agent.py::AIAgent.close": {
+            "docs": {
+              "docstring": "Release every resource this agent holds (idempotent); each phase is guarded so one failure never\n        blocks the rest.",
+              "file_path": "run_agent.py",
+              "file_summary": "AIAgent: the tool-calling agent runner (conversation loop, tool execution, session lifecycle).",
+              "kind": "method",
+              "name": "close",
+              "qualified_name": "run_agent.AIAgent.close",
+              "signature": "def close(self) -> None",
+              "used_by": [
+                "hermes_cli/cli_commands_mixin.py",
+                "agent/curator.py",
+                "batch_runner.py",
+                "plugins/platforms/feishu/feishu_comment.py",
+                "evals/core_tool_deferral/worker.py",
+                "evals/postmortem/live_ab/cache_concurrency_probe.py",
+                "evals/postmortem/review_probes/context_cap_probe.py",
+                "evals/provider_fallback/probe_104120.py",
+                "tests/agent/test_affordable_402_main_loop.py",
+                "tests/agent/test_memory_user_id.py",
+                "tests/agent/test_nous_wire_auto.py",
+                "tests/agent/test_relay_atof_cwd.py",
+                "tests/agent/test_token_guard_session_source.py",
+                "tests/e2e/core/chaos/_agent_driver.py",
+                "tests/e2e/core/history/_helpers.py",
+                "tests/e2e/core/live/test_live_providers.py",
+                "tests/gateway/test_agent_cache.py",
+                "tests/gateway/test_auto_skill_title_input.py",
+                "tests/gateway/test_checkpoint_config.py",
+                "tests/tools/test_delegate_child_cache_ttl.py"
+              ],
+              "used_by_emitted": 20,
+              "used_by_omitted": 2,
+              "used_by_reduced_reason": "construction_cap",
+              "used_by_total": 22,
+              "used_by_truncated": true
+            },
+            "freshness": {
+              "confidence_score": 1,
+              "freshness_status": "fresh",
+              "is_stale": false
+            },
+            "hotspot": false,
+            "type": "symbol"
+          }
+        }
+      }
+    },
+    "isError": false
+  },
+  "source_reader": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"name\":\"memory_provider_tools_enabled\",\"qualified_name\":\"Users-yheng-.hermes-hermes-agent.agent.memory_manager.memory_provider_tools_enabled\",\"label\":\"Function\",\"file_path\":\"/Users/yheng/.hermes/hermes-agent/agent/memory_manager.py\",\"start_line\":81,\"end_line\":98,\"source_mode\":\"full\",\"source\":\"def memory_provider_tools_enabled(enabled_toolsets: Optional[List[str]], disabled_toolsets: Optional[List[str]] = None,\\n                                  *, memory_tool_present: bool = False) -> bool:\\n    \\\"\\\"\\\"Return whether external memory-provider tools should be exposed.\\\"\\\"\\\"\\n    if disabled_toolsets and \\\"memory\\\" in disabled_toolsets:\\n        return False\\n    if memory_tool_present or enabled_toolsets is None:\\n        return True\\n    if not enabled_toolsets:\\n        return False\\n    if \\\"memory\\\" in enabled_toolsets:\\n        return True\\n    try:\\n        from toolsets import resolve_toolset\\n\\n        return any(\\\"memory\\\" in resolve_toolset(name) for name in enabled_toolsets)\\n    except Exception:\\n        logger.debug(\\\"Failed to resolve enabled toolsets for memory-provider tools\\\", exc_info=True)\\n        return False\\n\",\"match_method\":\"suffix\",\"callers\":5,\"callees\":2}"
+      }
+    ],
+    "structuredContent": {
+      "name": "memory_provider_tools_enabled",
+      "qualified_name": "Users-yheng-.hermes-hermes-agent.agent.memory_manager.memory_provider_tools_enabled",
+      "label": "Function",
+      "file_path": "/Users/yheng/.hermes/hermes-agent/agent/memory_manager.py",
+      "start_line": 81,
+      "end_line": 98,
+      "source_mode": "full",
+      "source": "def memory_provider_tools_enabled(enabled_toolsets: Optional[List[str]], disabled_toolsets: Optional[List[str]] = None,\n                                  *, memory_tool_present: bool = False) -> bool:\n    \"\"\"Return whether external memory-provider tools should be exposed.\"\"\"\n    if disabled_toolsets and \"memory\" in disabled_toolsets:\n        return False\n    if memory_tool_present or enabled_toolsets is None:\n        return True\n    if not enabled_toolsets:\n        return False\n    if \"memory\" in enabled_toolsets:\n        return True\n    try:\n        from toolsets import resolve_toolset\n\n        return any(\"memory\" in resolve_toolset(name) for name in enabled_toolsets)\n    except Exception:\n        logger.debug(\"Failed to resolve enabled toolsets for memory-provider tools\", exc_info=True)\n        return False\n",
+      "match_method": "suffix",
+      "callers": 5,
+      "callees": 2
+    },
+    "isError": false
+  }
+}

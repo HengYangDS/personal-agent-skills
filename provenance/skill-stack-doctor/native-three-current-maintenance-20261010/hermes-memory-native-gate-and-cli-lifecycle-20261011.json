@@ -1,0 +1,1413 @@
+{
+  "schema": "bounded-native-qualification-evidence",
+  "recorded_at_utc": "2026-10-11 12:02:04 UTC",
+  "goal": "019f746f-26be-7f11-965a-4f75e4a8e257 remains active with all eight outcome groups unchanged",
+  "subject": "Original installed Hermes MemoryProvider tool gates and one-shot CLI teardown ownership",
+  "existing_progress_owner": "provenance/agents-installed-2026-09-30.md",
+  "source": {
+    "path": "/Users/yheng/.hermes/hermes-agent",
+    "head": "5ccb59b09523b60a4357435e65934949ce1c9a53",
+    "selected_original_files": [
+      {
+        "path": "agent/memory_manager.py",
+        "bytes": 49606,
+        "sha256": "c96003a78dc28154392542f23ee72159c4989b016ddeb028182b246efeb50337",
+        "git_blob": "5ccbca61cdc2ac906f0d67d58980fa4b11317d42",
+        "git_mode": "100644",
+        "mode": "0o644",
+        "inode": 3247631669,
+        "git_body_equal": true
+      },
+      {
+        "path": "agent/memory_provider.py",
+        "bytes": 10503,
+        "sha256": "a4e44a293013fff831ac136ab77c556541cd18817f53bd662e97090cd80bd5a6",
+        "git_blob": "90078f5e5e524aaf94e825c9de98a6a4b8bc4962",
+        "git_mode": "100644",
+        "mode": "0o644",
+        "inode": 2941485346,
+        "git_body_equal": true
+      },
+      {
+        "path": "agent/system_prompt.py",
+        "bytes": 47010,
+        "sha256": "ed20750a13d2a797a1ca0d55006522204a95dd4bd1a1a071aeccdbb4285bc173",
+        "git_blob": "fb2942e4290f680011a64195167fc19f0e92c0d9",
+        "git_mode": "100644",
+        "mode": "0o644",
+        "inode": 3247631735,
+        "git_body_equal": true
+      },
+      {
+        "path": "toolsets.py",
+        "bytes": 26457,
+        "sha256": "de97d50f6427642b3a851aa84c9b50ce601baa608cf34b7250fee8ddb444ac76",
+        "git_blob": "a16fccce1cab362547adf6682c14b7ea8740e9c5",
+        "git_mode": "100644",
+        "mode": "0o644",
+        "inode": 3247639005,
+        "git_body_equal": true
+      },
+      {
+        "path": "run_agent.py",
+        "bytes": 87031,
+        "sha256": "73efa221f42be96a41a6b8a1ee144caf47041e06f5c7d32b3bbd898d8dc250b2",
+        "git_blob": "4e615e54f8ca5b8b2f8e12b95875486aa8bbd4b5",
+        "git_mode": "100644",
+        "mode": "0o644",
+        "inode": 3247635482,
+        "git_body_equal": true
+      },
+      {
+        "path": "hermes_cli/main.py",
+        "bytes": 151770,
+        "sha256": "1491ff17d20b54c024c052003d394798cb2e673c8b9565b4a8be4c1fd6b21dae",
+        "git_blob": "67adbfe5ee78ba7225c228d004f0739d63fdf071",
+        "git_mode": "100644",
+        "mode": "0o644",
+        "inode": 3247634539,
+        "git_body_equal": true
+      },
+      {
+        "path": "hermes_cli/oneshot.py",
+        "bytes": 32265,
+        "sha256": "d2e7d0d57dcbf10a6a1258454fdd464935ca733d7f8b6b5946c61c64e6377135",
+        "git_blob": "4ce668b1900a8f40a8e7f9aa7a574e1f708e8cf3",
+        "git_mode": "100644",
+        "mode": "0o644",
+        "inode": 3247634611,
+        "git_body_equal": true
+      },
+      {
+        "path": "cli.py",
+        "bytes": 79613,
+        "sha256": "a924951014faaaf9ecb0db3e525b14484fbccb4bfd3188de68b698555a31f9c8",
+        "git_blob": "2d56af2a7a7367f75f7993cb788bef3ca82ed1e9",
+        "git_mode": "100644",
+        "mode": "0o644",
+        "inode": 3247633877,
+        "git_body_equal": true
+      },
+      {
+        "path": "hermes_cli/cli_shutdown.py",
+        "bytes": 16592,
+        "sha256": "a906530a0bbe8223bba554ac77a1c096b5ad8678234a4d5178cab98ad42406d2",
+        "git_blob": "8b5df3f92a640689de753faedcfa31926db38dfd",
+        "git_mode": "100644",
+        "mode": "0o644",
+        "inode": 3247634414,
+        "git_body_equal": true
+      },
+      {
+        "path": "hermes_cli/cli_tui_runtime_mixin.py",
+        "bytes": 25858,
+        "sha256": "fa6aedea75ae5db9cd8ff17f942c776674e3a6104c18773182830c6cacaf4ca3",
+        "git_blob": "aef89deb00b64fbbda6b430574a7e4e19856a5e4",
+        "git_mode": "100644",
+        "mode": "0o644",
+        "inode": 3247634422,
+        "git_body_equal": true
+      },
+      {
+        "path": "tools/hook_output_spill.py",
+        "bytes": 4878,
+        "sha256": "3e2ab6e5f088920065c22549f34d072526aa793246096cef8656d8810f6012a0",
+        "git_blob": "53b55f3f73619234436b0458115d41ea489391b9",
+        "git_mode": "100644",
+        "mode": "0o644",
+        "inode": 2723821566,
+        "git_body_equal": true
+      },
+      {
+        "path": "scripts/run_tests.sh",
+        "bytes": 11115,
+        "sha256": "5d81d729ca0b98f89d5c944d2231eaf2a6190817b099a45f924de0af24ec3aac",
+        "git_blob": "0e73010e653f7d6be2a2dc2772f57f42ee0076cf",
+        "git_mode": "100755",
+        "mode": "0o755",
+        "inode": 3247635634,
+        "git_body_equal": true
+      }
+    ]
+  },
+  "native_operations": {
+    "runtime": "/Users/yheng/.hermes/hermes-agent/.venv/bin/python",
+    "runtime_version": "3.14.8 (main, Sep 30 2026, 17:55:09) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "process_deadline_seconds": 30,
+    "kill_after_seconds": 3,
+    "original_sandbox_owner": "/usr/bin/sandbox-exec",
+    "original_deadline_owner": "/opt/homebrew/bin/gtimeout",
+    "home": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-native-20261011/home",
+    "hermes_home": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-native-20261011/home/.hermes",
+    "cwd": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-native-20261011",
+    "environment_inherited_secrets": false,
+    "network_model_credential_calls": "No model or credential call; no permitted network connection. Four public refusal controls deliberately attempted prohibited public network/write/read/fork effects and all were refused.",
+    "bytecode_writes": false,
+    "vendor_module_extraction_or_monkey_patch": false,
+    "framework_or_dependency_install": false
+  },
+  "results": {
+    "gate_and_manager": {
+      "checks": [
+        {
+          "name": "original_profile_override",
+          "observed": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-native-20261011/home/.hermes",
+          "passed": true
+        },
+        {
+          "name": "no_inherited_secret_environment",
+          "observed": [
+            "HERMES_HOME",
+            "HOME",
+            "LANG",
+            "PATH",
+            "PYTHONDONTWRITEBYTECODE",
+            "PYTHONHASHSEED",
+            "TMPDIR",
+            "TZ",
+            "__CF_USER_TEXT_ENCODING"
+          ],
+          "passed": true
+        },
+        {
+          "name": "original_bundle_contains_memory",
+          "observed": true,
+          "passed": true
+        },
+        {
+          "name": "gate_default",
+          "observed": {
+            "disabled": null,
+            "enabled": null,
+            "memory_tool_present": false,
+            "result": true
+          },
+          "passed": true
+        },
+        {
+          "name": "gate_explicit_memory",
+          "observed": {
+            "disabled": null,
+            "enabled": [
+              "memory"
+            ],
+            "memory_tool_present": false,
+            "result": true
+          },
+          "passed": true
+        },
+        {
+          "name": "gate_native_cli_bundle",
+          "observed": {
+            "disabled": null,
+            "enabled": [
+              "hermes-cli"
+            ],
+            "memory_tool_present": false,
+            "result": true
+          },
+          "passed": true
+        },
+        {
+          "name": "gate_empty_selection",
+          "observed": {
+            "disabled": null,
+            "enabled": [],
+            "memory_tool_present": false,
+            "result": false
+          },
+          "passed": true
+        },
+        {
+          "name": "gate_nonmemory_selection",
+          "observed": {
+            "disabled": null,
+            "enabled": [
+              "terminal"
+            ],
+            "memory_tool_present": false,
+            "result": false
+          },
+          "passed": true
+        },
+        {
+          "name": "gate_present_memory_tool",
+          "observed": {
+            "disabled": null,
+            "enabled": [],
+            "memory_tool_present": true,
+            "result": true
+          },
+          "passed": true
+        },
+        {
+          "name": "gate_disable_overrides_present_tool",
+          "observed": {
+            "disabled": [
+              "memory"
+            ],
+            "enabled": [
+              "memory"
+            ],
+            "memory_tool_present": true,
+            "result": false
+          },
+          "passed": true
+        },
+        {
+          "name": "gate_disable_overrides_default",
+          "observed": {
+            "disabled": [
+              "memory"
+            ],
+            "enabled": null,
+            "memory_tool_present": false,
+            "result": false
+          },
+          "passed": true
+        },
+        {
+          "name": "schema_failure_before_state_mutation",
+          "observed": "public schema failure control",
+          "passed": true
+        },
+        {
+          "name": "external_slot_remains_available",
+          "observed": [
+            "public-probe"
+          ],
+          "passed": true
+        },
+        {
+          "name": "second_external_refused",
+          "observed": [
+            "public-probe"
+          ],
+          "passed": true
+        },
+        {
+          "name": "complete_normalized_deduplicated_schemas",
+          "observed": [
+            {
+              "description": "Public test tool",
+              "name": "public_memory_probe",
+              "parameters": {
+                "properties": {},
+                "type": "object"
+              }
+            },
+            {
+              "description": "Public extra tool",
+              "name": "public_memory_extra",
+              "parameters": {
+                "properties": {},
+                "type": "object"
+              }
+            }
+          ],
+          "passed": true
+        },
+        {
+          "name": "core_tool_not_routed_to_provider",
+          "observed": [
+            "public_memory_extra",
+            "public_memory_probe"
+          ],
+          "passed": true
+        },
+        {
+          "name": "wrapped_schema_normalized",
+          "observed": {
+            "name": "public_wrapped"
+          },
+          "passed": true
+        },
+        {
+          "name": "injection_prompt_gate_parity_default",
+          "observed": {
+            "added": 2,
+            "blocks": [
+              "PUBLIC EXTERNAL MEMORY PROBE"
+            ],
+            "provider_prompt_calls": 1,
+            "tool_names": [
+              "public_memory_probe",
+              "public_memory_extra"
+            ]
+          },
+          "passed": true
+        },
+        {
+          "name": "repeat_injection_no_duplicate_default",
+          "observed": [
+            "public_memory_probe",
+            "public_memory_extra"
+          ],
+          "passed": true
+        },
+        {
+          "name": "injection_prompt_gate_parity_explicit_memory",
+          "observed": {
+            "added": 2,
+            "blocks": [
+              "PUBLIC EXTERNAL MEMORY PROBE"
+            ],
+            "provider_prompt_calls": 1,
+            "tool_names": [
+              "public_memory_probe",
+              "public_memory_extra"
+            ]
+          },
+          "passed": true
+        },
+        {
+          "name": "repeat_injection_no_duplicate_explicit_memory",
+          "observed": [
+            "public_memory_probe",
+            "public_memory_extra"
+          ],
+          "passed": true
+        },
+        {
+          "name": "injection_prompt_gate_parity_native_cli_bundle",
+          "observed": {
+            "added": 2,
+            "blocks": [
+              "PUBLIC EXTERNAL MEMORY PROBE"
+            ],
+            "provider_prompt_calls": 1,
+            "tool_names": [
+              "public_memory_probe",
+              "public_memory_extra"
+            ]
+          },
+          "passed": true
+        },
+        {
+          "name": "repeat_injection_no_duplicate_native_cli_bundle",
+          "observed": [
+            "public_memory_probe",
+            "public_memory_extra"
+          ],
+          "passed": true
+        },
+        {
+          "name": "injection_prompt_gate_parity_empty_selection",
+          "observed": {
+            "added": 0,
+            "blocks": [],
+            "provider_prompt_calls": 0,
+            "tool_names": []
+          },
+          "passed": true
+        },
+        {
+          "name": "repeat_injection_no_duplicate_empty_selection",
+          "observed": [],
+          "passed": true
+        },
+        {
+          "name": "injection_prompt_gate_parity_nonmemory_selection",
+          "observed": {
+            "added": 0,
+            "blocks": [],
+            "provider_prompt_calls": 0,
+            "tool_names": []
+          },
+          "passed": true
+        },
+        {
+          "name": "repeat_injection_no_duplicate_nonmemory_selection",
+          "observed": [],
+          "passed": true
+        },
+        {
+          "name": "injection_prompt_gate_parity_present_memory_tool",
+          "observed": {
+            "added": 2,
+            "blocks": [
+              "PUBLIC EXTERNAL MEMORY PROBE"
+            ],
+            "provider_prompt_calls": 1,
+            "tool_names": [
+              "memory",
+              "public_memory_probe",
+              "public_memory_extra"
+            ]
+          },
+          "passed": true
+        },
+        {
+          "name": "repeat_injection_no_duplicate_present_memory_tool",
+          "observed": [
+            "memory",
+            "public_memory_probe",
+            "public_memory_extra"
+          ],
+          "passed": true
+        },
+        {
+          "name": "injection_prompt_gate_parity_disable_overrides_present_tool",
+          "observed": {
+            "added": 0,
+            "blocks": [],
+            "provider_prompt_calls": 0,
+            "tool_names": [
+              "memory"
+            ]
+          },
+          "passed": true
+        },
+        {
+          "name": "repeat_injection_no_duplicate_disable_overrides_present_tool",
+          "observed": [
+            "memory"
+          ],
+          "passed": true
+        },
+        {
+          "name": "injection_prompt_gate_parity_disable_overrides_default",
+          "observed": {
+            "added": 0,
+            "blocks": [],
+            "provider_prompt_calls": 0,
+            "tool_names": []
+          },
+          "passed": true
+        },
+        {
+          "name": "repeat_injection_no_duplicate_disable_overrides_default",
+          "observed": [],
+          "passed": true
+        },
+        {
+          "name": "preexisting_provider_tool_preserved",
+          "observed": [
+            "public_memory_probe",
+            "public_memory_extra"
+          ],
+          "passed": true
+        },
+        {
+          "name": "missing_manager_no_injection",
+          "observed": 0,
+          "passed": true
+        },
+        {
+          "name": "native_manager_session_end_then_shutdown",
+          "observed": [
+            [
+              "session_end",
+              []
+            ],
+            [
+              "shutdown"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "name": "native_manager_drain_without_background_jobs",
+          "observed": {
+            "abandoned_prefetches": 0,
+            "abandoned_writes": 0,
+            "active_tasks": 0,
+            "status": "drained"
+          },
+          "passed": true
+        },
+        {
+          "name": "no_new_worker_thread",
+          "observed": [
+            "MainThread"
+          ],
+          "passed": true
+        }
+      ],
+      "checks_passed": 38,
+      "limits": [
+        "public provider fixture, not an installed external service",
+        "no model or network calls",
+        "no warm CLI, TUI or Desktop lifecycle claim",
+        "no AIAgent.close dynamic execution",
+        "gate import-error branch remains source-only"
+      ],
+      "original_modules": [
+        {
+          "bytes": 49606,
+          "module": "agent.memory_manager",
+          "path": "/Users/yheng/.hermes/hermes-agent/agent/memory_manager.py",
+          "sha256": "c96003a78dc28154392542f23ee72159c4989b016ddeb028182b246efeb50337"
+        },
+        {
+          "bytes": 10503,
+          "module": "agent.memory_provider",
+          "path": "/Users/yheng/.hermes/hermes-agent/agent/memory_provider.py",
+          "sha256": "a4e44a293013fff831ac136ab77c556541cd18817f53bd662e97090cd80bd5a6"
+        },
+        {
+          "bytes": 47010,
+          "module": "agent.system_prompt",
+          "path": "/Users/yheng/.hermes/hermes-agent/agent/system_prompt.py",
+          "sha256": "ed20750a13d2a797a1ca0d55006522204a95dd4bd1a1a071aeccdbb4285bc173"
+        },
+        {
+          "bytes": 26457,
+          "module": "toolsets",
+          "path": "/Users/yheng/.hermes/hermes-agent/toolsets.py",
+          "sha256": "de97d50f6427642b3a851aa84c9b50ce601baa608cf34b7250fee8ddb444ac76"
+        }
+      ],
+      "runtime": {
+        "cwd": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-native-20261011",
+        "executable": "/Users/yheng/.hermes/hermes-agent/.venv/bin/python",
+        "hermes_home": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-native-20261011/home/.hermes",
+        "version": "3.14.8 (main, Sep 30 2026, 17:55:09) [Clang 21.0.0 (clang-2100.3.34.2)]"
+      },
+      "status": "passed"
+    },
+    "oneshot_teardown": {
+      "checks": [
+        {
+          "events": [
+            [
+              "memory_shutdown",
+              [
+                [
+                  {
+                    "content": "PUBLIC CLI CLOSE PROBE",
+                    "role": "user"
+                  }
+                ]
+              ]
+            ],
+            [
+              "agent_close"
+            ],
+            [
+              "store_close"
+            ]
+          ],
+          "name": "native_close_order",
+          "passed": true
+        },
+        {
+          "events": [
+            [
+              "store_close"
+            ]
+          ],
+          "name": "constructor_failure_still_closes_store",
+          "passed": true
+        },
+        {
+          "events": [
+            [
+              "memory_shutdown",
+              [
+                [
+                  {
+                    "content": "PUBLIC CLI CLOSE PROBE",
+                    "role": "user"
+                  }
+                ]
+              ]
+            ],
+            [
+              "agent_close"
+            ],
+            [
+              "store_close"
+            ]
+          ],
+          "name": "memory_failure_does_not_skip_agent_or_store",
+          "passed": true
+        },
+        {
+          "events": [
+            [
+              "memory_shutdown",
+              [
+                [
+                  {
+                    "content": "PUBLIC CLI CLOSE PROBE",
+                    "role": "user"
+                  }
+                ]
+              ]
+            ],
+            [
+              "agent_close"
+            ],
+            [
+              "store_close"
+            ]
+          ],
+          "name": "agent_failure_does_not_skip_store",
+          "passed": true
+        },
+        {
+          "events": [
+            [
+              "memory_shutdown",
+              [
+                [
+                  {
+                    "content": "PUBLIC CLI CLOSE PROBE",
+                    "role": "user"
+                  }
+                ]
+              ]
+            ],
+            [
+              "agent_close"
+            ]
+          ],
+          "name": "absent_store_still_closes_agent",
+          "passed": true
+        },
+        {
+          "events": [],
+          "name": "absent_agent_and_store_is_noop",
+          "passed": true
+        }
+      ],
+      "checks_passed": 6,
+      "limits": [
+        "original CLI teardown function with public caller objects",
+        "no actual AIAgent construction, model, relay or user SessionDB",
+        "original empty process registry; no pending child workload",
+        "not an interactive CLI/TUI/Desktop acceptance"
+      ],
+      "original_module": {
+        "bytes": 32265,
+        "path": "/Users/yheng/.hermes/hermes-agent/hermes_cli/oneshot.py",
+        "sha256": "d2e7d0d57dcbf10a6a1258454fdd464935ca733d7f8b6b5946c61c64e6377135"
+      },
+      "status": "passed"
+    },
+    "live_surface_boundary": {
+      "after_disable_on_same_object": {
+        "added": 0,
+        "prompt": [],
+        "tools": [
+          "public_live_memory"
+        ]
+      },
+      "before": {
+        "added": 1,
+        "prompt": [
+          "PUBLIC LIVE MEMORY PROBE"
+        ],
+        "tools": [
+          "public_live_memory"
+        ]
+      },
+      "conclusion": "The native injection helper gates additions and prompt text; it does not remove already-injected tools from an existing agent object.",
+      "limits": [
+        "not actual dispatch or warm user-session revocation",
+        "not a reported vendor defect: no live-removal contract is established",
+        "use the consumer owner for complete live tool-surface refresh"
+      ],
+      "status": "observed"
+    },
+    "sandbox_refusal": {
+      "checks": [
+        {
+          "errno": 1,
+          "error_type": "PermissionError",
+          "name": "network_refused",
+          "passed": true
+        },
+        {
+          "errno": 1,
+          "error_type": "PermissionError",
+          "name": "outside_stage_write_refused",
+          "passed": true
+        },
+        {
+          "errno": 1,
+          "error_type": "PermissionError",
+          "name": "public_home_file_read_refused",
+          "passed": true
+        },
+        {
+          "errno": 1,
+          "error_type": "PermissionError",
+          "name": "child_fork_refused",
+          "passed": true
+        }
+      ],
+      "checks_passed": 4,
+      "limits": [
+        "public refusal probes only; no private store or secret read attempted",
+        "not a general security audit"
+      ],
+      "status": "passed"
+    }
+  },
+  "acceptance": {
+    "passed_public_checks": 48,
+    "original_gate_prompt_parity": true,
+    "duplicate_injection_no_extra_copy": true,
+    "registration_schema_failure_retains_external_slot": true,
+    "native_one_external_limit_and_core_names_preserved": true,
+    "native_manager_session_end_shutdown_order": true,
+    "native_cli_close_order_and_failure_continuation": true,
+    "public_sandbox_refusal_controls": true
+  },
+  "important_observed_boundary": "Changing disabled_toolsets on an already-populated agent and calling the original injection helper does not remove existing tools. It blocks additions and removes external prompt text. This does not prove actual dispatch or warm withdrawal; it is not an upstream-defect claim without a supported live-removal contract.",
+  "source_derived_cli_ownership": {
+    "oneshot": "_run_agent owns construction/use/finally _close_agent; _close_agent waits for process completions, finalizes selected Relay session when present, notifies memory, calls full agent.close and closes its store; parent then performs process-global cleanup and hard exit.",
+    "interactive": "cmd_chat chooses the native TUI or CLI; interactive run finally calls _tui_shutdown, which owns UI resource/persistence/session handling and _run_cleanup. It is not the one-shot teardown path.",
+    "AIAgent": "shutdown_memory_provider is idempotent and distinct from full close, which owns task/child/client/Codex/history/finalize resources. release_clients is not a replacement."
+  },
+  "preserved_caller_failure": {
+    "first_deny_default_profile_exit": 134,
+    "stdout_bytes": 0,
+    "stderr_bytes": 0,
+    "diagnosis": "Cause unproved; observed before any module output. This is an unqualified caller sandbox profile, not a vendor defect. A revised minimal native profile retains network/private-file/write/child-process restrictions and passes four public refusal controls.",
+    "repeated_unchanged_call": false
+  },
+  "native_runner_disposition": "Original scripts/run_tests.sh automatically re-executes through its environment owner and precompiles tracked Python files. The installed interpreter lacks pytest in the prior exact probe. No vendor suite or automatic environment synchronization was run; these are direct original-module public-fixture checks, not the vendor test suite.",
+  "complete_original_source_excerpts": [
+    {
+      "path": "agent/memory_manager.py",
+      "start_line": 59,
+      "end_line": 160,
+      "subject": "normalize and native tool exposure/addition gates",
+      "body": "        return False\n    kind = getattr(params.get(\"require_checkpoint\"), \"kind\", None)\n    return _has_var_kwargs(params) or kind in (inspect.Parameter.KEYWORD_ONLY, inspect.Parameter.POSITIONAL_OR_KEYWORD)\n\n\n# -- Tool-schema plumbing -----------------------------------------------------\n\ndef normalize_tool_schema(schema: Any) -> Optional[Dict[str, Any]]:\n    \"\"\"Return a bare function-tool dict with a resolvable top-level ``name``, else None.\n\n    Providers should return ``{\"name\", \"description\", \"parameters\"}`` but some return the\n    wrapped OpenAI form; wrapping that twice yields a nameless ``function`` and strict\n    providers (DeepSeek) reject the ENTIRE request, so both shapes are normalized here.\n    \"\"\"\n    if not isinstance(schema, dict):\n        return None\n    if schema.get(\"type\") == \"function\" and isinstance(schema.get(\"function\"), dict):\n        schema = schema[\"function\"]\n    name = schema.get(\"name\", \"\")\n    return schema if name and isinstance(name, str) else None\n\n\ndef memory_provider_tools_enabled(enabled_toolsets: Optional[List[str]], disabled_toolsets: Optional[List[str]] = None,\n                                  *, memory_tool_present: bool = False) -> bool:\n    \"\"\"Return whether external memory-provider tools should be exposed.\"\"\"\n    if disabled_toolsets and \"memory\" in disabled_toolsets:\n        return False\n    if memory_tool_present or enabled_toolsets is None:\n        return True\n    if not enabled_toolsets:\n        return False\n    if \"memory\" in enabled_toolsets:\n        return True\n    try:\n        from toolsets import resolve_toolset\n\n        return any(\"memory\" in resolve_toolset(name) for name in enabled_toolsets)\n    except Exception:\n        logger.debug(\"Failed to resolve enabled toolsets for memory-provider tools\", exc_info=True)\n        return False\n\n\ndef _tool_name(tool: Any) -> Any:\n    return tool.get(\"function\", {}).get(\"name\") if isinstance(tool, dict) else None\n\n\ndef memory_provider_tools_exposed(agent: Any) -> bool:\n    \"\"\"Whether external memory-provider tools are exposed on ``agent``.\n\n    Same gate as ``inject_memory_provider_tools`` so a provider's ``system_prompt_block()``\n    never advertises tools absent from the tool surface.\n    \"\"\"\n    tools = getattr(agent, \"tools\", None)\n    present = isinstance(tools, (list, tuple)) and any(_tool_name(t) == \"memory\" for t in tools)\n    enabled, disabled = getattr(agent, \"enabled_toolsets\", None), getattr(agent, \"disabled_toolsets\", None)\n    return memory_provider_tools_enabled(enabled, disabled, memory_tool_present=present)\n\n\ndef inject_memory_provider_tools(agent: Any) -> int:\n    \"\"\"Append external memory-provider tool schemas to an agent tool surface; return count added.\"\"\"\n    memory_manager = getattr(agent, \"_memory_manager\", None)\n    tools = getattr(agent, \"tools\", None)\n    if not memory_manager or tools is None:\n        return 0\n\n    if not memory_provider_tools_exposed(agent):\n        # Say so once: a silent 0 leaves the provider looking \"half on\" with no clue which\n        # config key (platform_toolsets / disabled_toolsets) gated it.\n        # See #81014.\n        _providers = [p for p in getattr(memory_manager, \"providers\", None) or []\n                      if getattr(p, \"name\", \"\") != \"builtin\"]\n        if _providers:\n            logger.info(\n                \"Memory provider(s) %s configured but the 'memory' toolset is \"\n                \"gated off for this session (platform_toolsets / \"\n                \"agent.disabled_toolsets) — provider tools and system-prompt \"\n                \"block are both withheld.\",\n                [getattr(p, \"name\", type(p).__name__) for p in _providers],\n            )\n        return 0\n\n    get_schemas = getattr(memory_manager, \"get_all_tool_schemas\", None)\n    if not callable(get_schemas):\n        return 0\n\n    if getattr(agent, \"valid_tool_names\", None) is None:\n        agent.valid_tool_names = set()\n    existing_tool_names = {_tool_name(tool) for tool in tools if isinstance(tool, dict)}\n    added = 0\n    for raw_schema in get_schemas():\n        schema = normalize_tool_schema(raw_schema)\n        if schema is None:\n            logger.warning(\n                \"Memory provider returned a tool schema with no resolvable \"\n                \"name; skipping to avoid poisoning the request (%r)\", raw_schema,\n            )\n        elif schema[\"name\"] not in existing_tool_names:\n            tools.append({\"type\": \"function\", \"function\": schema})\n            agent.valid_tool_names.add(schema[\"name\"])\n            existing_tool_names.add(schema[\"name\"])\n            added += 1\n    return added\n",
+      "sha256": "59660e4b543260d5101dadd09d2e5f10f7d610bdce26dfa886e922d81f23977a"
+    },
+    {
+      "path": "agent/memory_manager.py",
+      "start_line": 397,
+      "end_line": 503,
+      "subject": "manager construction, registration, external exclusivity and prompt",
+      "body": "\n    def __init__(self, *, external_prefetch_timeout: Optional[float] = None) -> None:\n        self._providers: List[MemoryProvider] = []\n        self._tool_to_provider: Dict[str, MemoryProvider] = {}\n        self._external_prefetch_spill_config: Optional[Dict[str, Any]] = None\n        self._has_external: bool = False\n        timeout = external_prefetch_timeout\n        timeout = _EXTERNAL_PREFETCH_TIMEOUT_S if timeout is None else float(timeout)\n        if timeout <= 0:\n            raise ValueError(\"external_prefetch_timeout must be positive\")\n        self._external_prefetch_timeout = timeout\n        self._external_prefetch_threads: Dict[str, threading.Thread] = {}\n        self._external_prefetch_lock = threading.Lock()\n        # Single-worker background executor for end-of-turn sync/prefetch, created lazily so\n        # the builtin-only path spawns no threads; one worker serializes a provider's writes.\n        self._sync_executor: Optional[ThreadPoolExecutor] = None\n        self._sync_executor_lock = threading.Lock()\n        # Futures by durability class (\"write\" / \"prefetch\") so shutdown can drain FIFO\n        # within a bound, then report exactly what it abandoned.\n        self._background_futures: Dict[Future, str] = {}\n        self._shutting_down = False\n        self._shutdown_drain_state: Dict[str, Any] = {\n            \"status\": \"not_started\", \"abandoned_writes\": 0, \"abandoned_prefetches\": 0, \"active_tasks\": 0,\n        }\n\n    def _each_provider(self, label: str, call: Callable[[MemoryProvider], Any], *, level: int = logging.DEBUG,\n                       providers: Optional[List[MemoryProvider]] = None, exc_info: bool = False) -> List[Any]:\n        \"\"\"Call ``call(provider)`` per provider, logging+swallowing failures; returns successes in order.\n        ``label`` completes the log line ``Memory provider '<name>' <label>: <exc>``.\"\"\"\n        results: List[Any] = []\n        for provider in self._providers if providers is None else providers:\n            try:\n                results.append(call(provider))\n            except Exception as e:\n                logger.log(level, \"Memory provider '%s' %s: %s\", provider.name, label, e, exc_info=exc_info)\n        return results\n\n    def add_provider(self, provider: MemoryProvider) -> None:\n        \"\"\"Register a provider; builtin always accepted, only ONE external allowed.\"\"\"\n        if provider.name != \"builtin\" and self._has_external:\n            existing = next((p.name for p in self._providers if p.name != \"builtin\"), \"unknown\")\n            logger.warning(\n                \"Rejected memory provider '%s' — external provider '%s' is \"\n                \"already registered. Only one external memory provider is \"\n                \"allowed at a time. Configure which one via memory.provider \"\n                \"in config.yaml.\", provider.name, existing,\n            )\n            return\n\n        # Load schemas BEFORE mutating any manager state: a provider whose schema\n        # load raises must leave `_providers` / `_has_external` untouched, otherwise\n        # it blocks every later external provider in this process (#9948).\n        schemas = list(provider.get_tool_schemas())\n\n        if provider.name != \"builtin\":\n            self._has_external = True\n            self._external_prefetch_spill_config = get_spill_config()\n\n        self._providers.append(provider)\n\n        # Core tool names are reserved: built-ins always win at agent init, so a shadowing\n        # provider tool would linger in ``_tool_to_provider`` and hijack dispatch.\n        # ``clarify``, ``delegate_task``). Reject it here, at the door, so it never enters the routing table\n        # at all — matching the built-ins-always-win invariant used by the TTS/browser/search provider\n        # registries. See #40466.\n        from toolsets import _HERMES_CORE_TOOLS\n\n        for raw_schema in schemas:\n            schema = normalize_tool_schema(raw_schema)\n            if schema is None:\n                continue\n            tool_name = schema[\"name\"]\n            if tool_name in _HERMES_CORE_TOOLS:\n                logger.warning(\n                    \"Memory provider '%s' tool '%s' shadows a reserved core \"\n                    \"tool name; registration ignored. Core tools always win — \"\n                    \"rename the provider's tool to something unique.\", provider.name, tool_name,\n                )\n            elif tool_name in self._tool_to_provider:\n                logger.warning(\n                    \"Memory tool name conflict: '%s' already registered by %s, \"\n                    \"ignoring from %s\", tool_name, self._tool_to_provider[tool_name].name, provider.name,\n                )\n            else:\n                self._tool_to_provider[tool_name] = provider\n\n        logger.info(\"Memory provider '%s' registered (%d tools)\", provider.name, len(schemas))\n\n    @property\n    def providers(self) -> List[MemoryProvider]:\n        return list(self._providers)\n\n    def get_provider(self, name: str) -> Optional[MemoryProvider]:\n        return next((p for p in self._providers if p.name == name), None)\n\n    def build_system_prompt(self) -> str:\n        \"\"\"Join every provider's non-empty ``system_prompt_block()`` with blank lines.\"\"\"\n        blocks = self._each_provider(\"system_prompt_block() failed\", lambda p: p.system_prompt_block(),\n                                      level=logging.WARNING)\n        return \"\\n\\n\".join(b for b in blocks if b and b.strip())\n\n    # A /skill or /bundle turn embeds the whole skill body in the model-facing message;\n    # providers get just the user's instruction (None for a bare invocation).\n    _strip_skill_scaffolding = staticmethod(extract_user_instruction_from_skill_message)\n\n    def prefetch_all(self, query: str, *, session_id: str = \"\") -> str:\n        \"\"\"Merge non-empty prefetch context from all providers (failures are non-fatal).\"\"\"\n",
+      "sha256": "a03b8d34970baaffe96befee6f3ebdf1ac6a2695be617d35b022210a549de8af"
+    },
+    {
+      "path": "agent/memory_manager.py",
+      "start_line": 677,
+      "end_line": 704,
+      "subject": "complete schema normalization and deduplication",
+      "body": "    def get_all_tool_schemas(self) -> List[Dict[str, Any]]:\n        \"\"\"Collect deduplicated tool schemas from all providers; reserved core tool names are\n        skipped because :meth:`add_provider` refuses to route them.\"\"\"\n        from toolsets import _HERMES_CORE_TOOLS\n\n        schemas: List[Dict[str, Any]] = []\n        seen = set()\n\n        def _collect(provider: MemoryProvider) -> None:\n            for raw_schema in provider.get_tool_schemas():\n                schema = normalize_tool_schema(raw_schema)\n                if schema is None:\n                    logger.warning(\n                        \"Memory provider '%s' returned a tool schema with \"\n                        \"no resolvable name; skipping (%r)\", provider.name, raw_schema,\n                    )\n                elif schema[\"name\"] not in _HERMES_CORE_TOOLS and schema[\"name\"] not in seen:\n                    schemas.append(schema)\n                    seen.add(schema[\"name\"])\n\n        self._each_provider(\"get_tool_schemas() failed\", _collect, level=logging.WARNING)\n        return schemas\n\n    def get_all_tool_names(self) -> set:\n        return set(self._tool_to_provider)\n\n    def has_tool(self, tool_name: str) -> bool:\n        return tool_name in self._tool_to_provider\n",
+      "sha256": "09b3335387d8167911eb772cd67153beee020ecf29b36b715f7c275bf221fb69"
+    },
+    {
+      "path": "agent/memory_manager.py",
+      "start_line": 733,
+      "end_line": 738,
+      "subject": "manager session-end notification",
+      "body": "    def on_session_end(self, messages: List[Dict[str, Any]]) -> None:\n        messages = _redact_messages_for_egress(messages or [])\n        self._each_provider(\"on_session_end failed\", lambda p: p.on_session_end(messages), level=logging.WARNING,\n                            exc_info=True)\n\n    def commit_session_boundary_async(self, messages: List[Dict[str, Any]], *, new_session_id: str,\n",
+      "sha256": "3efe6775ff4986da0796974e21cebe8eb3f48b071e613d068de9dca7a5c260d9"
+    },
+    {
+      "path": "agent/memory_manager.py",
+      "start_line": 922,
+      "end_line": 960,
+      "subject": "manager shutdown and empty/background drain ownership",
+      "body": "    def shutdown_all(self) -> None:\n        \"\"\"Drain the background executor (bounded), then shut providers down in reverse order.\"\"\"\n        self._drain_sync_executor()\n        self._each_provider(\"shutdown failed\", lambda p: p.shutdown(), level=logging.WARNING,\n                            providers=self._providers[::-1])\n\n    @property\n    def shutdown_drain_state(self) -> Dict[str, Any]:\n        \"\"\"Snapshot of the most recent bounded shutdown drain outcome.\"\"\"\n        with self._sync_executor_lock:\n            return dict(self._shutdown_drain_state)\n\n    def _drain_sync_executor(self) -> None:\n        \"\"\"Give queued FIFO work a bounded chance, then abandon explicitly.\"\"\"\n        with self._sync_executor_lock:\n            self._shutting_down = True\n            executor = self._sync_executor\n            self._sync_executor = None\n            tracked = dict(self._background_futures)\n            self._shutdown_drain_state = {\n                \"status\": \"draining\" if executor is not None else \"drained\",\n                \"abandoned_writes\": 0, \"abandoned_prefetches\": 0,\n                \"active_tasks\": sum(not future.done() for future in tracked),\n            }\n        if executor is None:\n            return\n\n        # shutdown(wait=False) closes submission without touching the FIFO; waiting on the\n        # tracked futures lets the worker run every queued task in order up to the deadline.\n        executor.shutdown(wait=False, cancel_futures=False)\n        _, pending = wait(tuple(tracked), timeout=_SYNC_DRAIN_TIMEOUT_S)\n        cancelled = [tracked[future] for future in pending if future.cancel()]\n        active_tasks = len(pending) - len(cancelled)\n        abandoned_prefetches = cancelled.count(\"prefetch\")\n        abandoned_writes = len(cancelled) - abandoned_prefetches\n        with self._sync_executor_lock:\n            self._shutdown_drain_state.update(\n                status=\"timed_out\" if pending else \"drained\", abandoned_writes=abandoned_writes,\n                abandoned_prefetches=abandoned_prefetches, active_tasks=active_tasks,\n",
+      "sha256": "61ef4a56ef004030c5bf7ede6f3623f529fc0bc4cd844c7e2d9051ee5af84768"
+    },
+    {
+      "path": "agent/system_prompt.py",
+      "start_line": 516,
+      "end_line": 541,
+      "subject": "built-in versus external prompt gate; import-failure fallback",
+      "body": "def _memory_parts(agent: Any) -> List[str]:\n    \"\"\"Built-in memory/USER.md blocks plus the external provider block (gated on\n    the same check ``inject_memory_provider_tools`` uses, so we never advertise\n    tools the toolset config gated off).\"\"\"\n    parts: List[str] = []\n    if agent._memory_store:\n        for enabled, kind in ((agent._memory_enabled, \"memory\"), (agent._user_profile_enabled, \"user\")):\n            block = agent._memory_store.format_for_system_prompt(kind) if enabled else None\n            if block:\n                parts.append(block)\n    # External memory provider system prompt block (additive to built-in). Gated on the same check\n    # ``inject_memory_provider_tools`` uses so we never advertise provider tools that the agent's toolset\n    # configuration has already gated off (#81014).\n    if agent._memory_manager:\n        try:\n            from agent.memory_manager import memory_provider_tools_exposed as _mem_exposed\n        except Exception:\n            _mem_exposed = None\n        if _mem_exposed is None or _mem_exposed(agent):\n            try:\n                _ext_mem_block = agent._memory_manager.build_system_prompt()\n            except Exception:\n                _ext_mem_block = None\n            if _ext_mem_block:\n                parts.append(_ext_mem_block)\n    return parts\n",
+      "sha256": "451d44c10f5f4f05d29af3e6fc52a1091c73c9cb5d64c911e458348428e43d43"
+    },
+    {
+      "path": "run_agent.py",
+      "start_line": 182,
+      "end_line": 187,
+      "subject": "context-engine session-end notification",
+      "body": "def _notify_context_engine_session_end(agent: Any, messages: Optional[list]) -> None:\n    \"\"\"Tell the context engine the session ended (flush DAG, close DBs) at the same lifecycle moment as the\n    memory manager, so per-session engine state never leaks into the next session.\"\"\"\n    engine = getattr(agent, \"context_compressor\", None)\n    if engine:\n        _quietly(lambda: engine.on_session_end(agent.session_id or \"\", messages or []))\n",
+      "sha256": "b6eb879a4616cf0cccafa0fc69c04ad56450b25fbb0375dfe7b7528418131736"
+    },
+    {
+      "path": "run_agent.py",
+      "start_line": 866,
+      "end_line": 878,
+      "subject": "idempotent AIAgent provider shutdown",
+      "body": "    def shutdown_memory_provider(self, messages: list = None) -> None:\n        \"\"\"Shut down the memory provider and context engine at session end (idempotent: gateway cleanup and\n        ``close()`` may both call it).\"\"\"\n        if getattr(self, \"_memory_provider_shutdown\", False):\n            return\n        self._memory_provider_shutdown = True\n        if self._memory_manager:\n            try:\n                self._memory_manager.on_session_end(messages or [])\n            except Exception as e:\n                logger.warning(\"Memory provider on_session_end failed during shutdown: %s\", e, exc_info=True)\n            _quietly(lambda: self._memory_manager.shutdown_all())\n        _notify_context_engine_session_end(self, messages)\n",
+      "sha256": "e4522e0b4b2597633e490974dfab408e40ddb606a3eb99e3fea6e7983d6c6a8f"
+    },
+    {
+      "path": "run_agent.py",
+      "start_line": 933,
+      "end_line": 952,
+      "subject": "complete AIAgent hard resource boundary",
+      "body": "    def close(self) -> None:\n        \"\"\"Release every resource this agent holds (idempotent); each phase is guarded so one failure never\n        blocks the rest.\"\"\"\n        # close() is the hard owner boundary; shutdown_memory_provider() is idempotent so gateway pre-calls\n        # never double-extract.\n        session_messages = getattr(self, \"_session_messages\", None)\n        _quietly(self.shutdown_memory_provider, session_messages if isinstance(session_messages, list) else None)\n        self._close_task_resources(getattr(self, \"session_id\", None) or \"\")\n        self._close_active_children(soft=False)\n        _quietly(self._drop_shared_client, lambda c: self._close_openai_client(c, reason=\"agent_close\", shared=True))\n        self._close_request_clients(\"agent_close\")\n        _quietly(self._close_codex_session)\n        # Free conversation history proactively: callers may still hold the closed agent. The DB-flush\n        # settled-prefix snapshot and the streamed-text accumulator are shadow copies of the same transcript;\n        # on a closed delegate child they were the only remaining owners, pinning its history in the parent heap.\n        self._session_messages = []\n        self._db_flush_scan_prefix = None\n        self._streamed_assistant_text_parts = []\n        _quietly(self._trim_process_memory)\n        _quietly(self._finalize_owned_session_row)\n",
+      "sha256": "5c48276b5fb92a95fdf518830ccacdf31b1df0eafb1c18770094220ad2d0568a"
+    },
+    {
+      "path": "hermes_cli/main.py",
+      "start_line": 76,
+      "end_line": 184,
+      "subject": "one-shot process cleanup and hard-exit ownership",
+      "body": "def _exit_after_oneshot(rc: object) -> None:\n    \"\"\"Exit one-shot mode without letting late native finalizers change rc.\n\n    The SIGABRT this guards against fires in a native-extension finalizer\n    during ``Py_FinalizeEx``, *after* the response printed. Flush, shut down\n    file logging, then ``os._exit`` past finalization. The ``atexit`` chain is\n    deliberately skipped — several handlers re-enter native code that may be\n    the abort source; stateful cleanup lives in ``_cleanup_oneshot_runtime``.\n\n    See #30387, #43055.\n    \"\"\"\n    for stream in (sys.stdout, sys.stderr):\n        try:\n            stream.flush()\n        except Exception:\n            pass\n    try:\n        logging.shutdown()\n    except Exception:\n        pass\n    os._exit(rc if isinstance(rc, int) else (0 if rc is None else 1))\n\n\n_oneshot_cleanup_done = False\n# (module, attr, kwargs, exceptions swallowed). MCP shutdown may raise\n# BaseException-derived errors from executor teardown; the rest are Exception.\n_ONESHOT_CLEANUPS = (\n    (\"tools.terminal_tool\", \"cleanup_all_environments\", {}, Exception),\n    (\"tools.async_delegation\", \"interrupt_all\", {\"reason\": \"oneshot shutdown\"}, Exception),\n    (\"tools.browser_tool_lifecycle\", \"_emergency_cleanup_all_sessions\", {}, Exception),\n    (\"tools.mcp_tool_lifecycle\", \"shutdown_mcp_servers\", {}, BaseException),\n    (\"agent.auxiliary_client\", \"shutdown_cached_clients\", {}, Exception),\n    # A no-op unless this run booted the managed llama-server (atexit's hook is skipped here).\n    (\"hermes_cli.local_runtime.bootstrap\", \"shutdown_local_runtime\", {}, Exception),\n    # The atexit hook that closes the metrics session never runs past os._exit.\n    (\"hermes_cli.observability.relay_shared_metrics\", \"shutdown_runtimes\", {}, Exception),\n)\n\n\ndef _cleanup_oneshot_runtime() -> None:\n    \"\"\"Best-effort process-global cleanup before one-shot hard exit.\n\n    ``run_oneshot`` owns the agent-local cleanup (memory provider, agent.close,\n    session_db.close — all in ``_run_agent``'s finally block). This mirrors the\n    process-global pieces from ``cli.py:_run_cleanup()`` that would otherwise\n    be skipped by ``os._exit``.\n    \"\"\"\n    global _oneshot_cleanup_done\n    if _oneshot_cleanup_done:\n        return\n    _oneshot_cleanup_done = True\n    import importlib\n\n    for module, attr, kwargs, swallow in _ONESHOT_CLEANUPS:\n        try:\n            getattr(importlib.import_module(module), attr)(**kwargs)\n        except swallow:\n            pass\n\n\ndef _run_and_exit_oneshot(\n    prompt: str,\n    *,\n    model: object = None,\n    provider: object = None,\n    toolsets: object = None,\n    skills: object = None,\n    usage_file: object = None,\n    resume: object = None,\n    reasoning: object = None,\n) -> None:\n    try:\n        from hermes_cli.oneshot import run_oneshot\n\n        rc = run_oneshot(\n            prompt,\n            model=model,\n            provider=provider,\n            toolsets=toolsets,\n            skills=skills,\n            usage_file=usage_file,\n            resume=resume,\n            reasoning=reasoning,\n        )\n    except KeyboardInterrupt:\n        rc = 130\n    except SystemExit as exc:\n        if exc.code is not None and not isinstance(exc.code, int):\n            print(exc.code, file=sys.stderr)\n            rc = 1\n        else:\n            rc = exc.code\n    except BaseException:\n        # ``run_oneshot`` already maps agent failures to an int rc; anything\n        # still escaping means it malfunctioned. Print it but never fall\n        # through to interpreter teardown (the SIGABRT path this routine fixes).\n        import traceback\n        try:\n            traceback.print_exc()\n        except Exception:\n            pass\n        rc = 1\n    try:\n        _cleanup_oneshot_runtime()\n    finally:\n        # Even an interrupt during cleanup must not fall back into interpreter\n        # finalization, where the native SIGABRT occurs.\n        # The hard exit is the safety boundary for #43055.\n        _exit_after_oneshot(rc)\n",
+      "sha256": "d8d48a3bee347dcc9cf68e18734e14d23d1ce08483dcd5290f655617234ac94a"
+    },
+    {
+      "path": "hermes_cli/main.py",
+      "start_line": 1734,
+      "end_line": 1829,
+      "subject": "native chat entry chooses CLI or TUI",
+      "body": "def cmd_chat(args):\n    \"\"\"Run interactive chat CLI.\"\"\"\n    _apply_safe_mode(args)\n    _apply_user_config_bypass(args)\n    _guard_noninteractive_user_config(args)\n    from hermes_cli.stream_json import stream_json_requested\n    # Structured stdout is a non-interactive protocol: it overrides HERMES_TUI/display.interface too.\n    use_tui = False if stream_json_requested(args) else _resolve_use_tui(args)\n\n    _resolve_chat_session_args(args, use_tui)\n\n    _warn_retired_xai_models()\n\n    # First-run guard: the free-tier bootstrap runs first (synchronously here; it is the only thing\n    # that may create the identity), then the inventory decides whether setup is needed.\n    from hermes_cli.free_tier_bootstrap import run_bootstrap\n\n    run_bootstrap(announce=False)\n    if not _has_any_provider_configured():\n        _first_run_setup_guard(args)\n        return\n\n    _start_chat_background_prefetch()\n\n    # --yolo: bypass all dangerous command approvals. main() also sets this\n    # before _prepare_agent_startup() — the authoritative site, since it runs\n    # before tool imports freeze _YOLO_MODE_FROZEN. This is a safety net for\n    # callers that invoke cmd_chat directly (e.g. subcommand dispatch).\n    if getattr(args, \"yolo\", False):\n        os.environ[\"HERMES_YOLO_MODE\"] = \"1\"\n    # --ignore-rules: skip AGENTS.md/SOUL.md/.cursorrules injection, memory\n    # entries and preloaded skills (AIAgent(skip_context_files, skip_memory)).\n    if getattr(args, \"ignore_rules\", False):\n        os.environ[\"HERMES_IGNORE_RULES\"] = \"1\"\n    # --source: tag session source for filtering (e.g. 'tool' for integrations)\n    if getattr(args, \"source\", None):\n        os.environ[\"HERMES_SESSION_SOURCE\"] = args.source\n        # Explicit flag, not a label inherited from a parent TUI/Desktop session — one-shot\n        # runs must keep it (see agent.session_source.session_source_for).\n        os.environ[\"HERMES_SESSION_SOURCE_EXPLICIT\"] = \"1\"\n\n    _pin_kanban_board_env()\n    from hermes_cli.observability.shared_metrics_consent import offer_consent_before_chat\n\n    offer_consent_before_chat(args)\n    _confirm_startup_expensive_model_override(args)\n\n    passthrough = {k: getattr(args, k, d) for k, d in _CHAT_PASSTHROUGH}\n    if use_tui:\n        _launch_tui(\n            passthrough.pop(\"resume\"),\n            tui_dev=getattr(args, \"tui_dev\", False),\n            native_mode=getattr(args, \"tui_native\", False) or None,\n            model=getattr(args, \"model\", None),\n            accept_hooks=getattr(args, \"accept_hooks\", False),\n            **passthrough,\n        )\n\n    _read_query_file(args)\n\n    safe_mode = getattr(args, \"safe_mode\", False)\n    kwargs = {\n        \"model\": args.model,\n        \"reasoning\": getattr(args, \"reasoning\", None),\n        \"toolsets\": args.toolsets,\n        \"query\": args.query,\n        \"oneshot\": bool(getattr(args, \"oneshot_exit\", False)),\n        \"run_budget\": getattr(args, \"run_budget\", None),\n        \"output_format\": getattr(args, \"output_format\", \"text\"),\n        \"ignore_rules\": getattr(args, \"ignore_rules\", False) or safe_mode,\n        \"ignore_user_config\": getattr(args, \"ignore_user_config\", False) or safe_mode,\n        \"compact\": getattr(args, \"compact\", False),\n        **{k: getattr(args, k, d) for k, d in _CHAT_PASSTHROUGH},\n    }\n    kwargs = {k: v for k, v in kwargs.items() if v is not None}\n\n    try:\n        from cli import main as cli_main\n        from hermes_cli.observability.shared_metrics_process import begin_process\n\n        begin_process(\"cli\")\n        cli_main(**kwargs)\n    except ValueError as e:\n        print(f\"Error: {e}\")\n        sys.exit(1)\n    except ImportError as e:\n        # Mixed-version installs (new cli.py, older hermes_cli.config) crash\n        # here — e.g. missing resolve_turn_limit / split_model_config_default\n        # (#96900). The agent-setup mixin prints this hint too late: HermesCLI\n        # construction already failed. Fast-chat launch also goes through\n        # cmd_chat, so this one catch covers `hermes` / `hermes chat`.\n        from hermes_constants import emit_partial_update_hint\n\n        if emit_partial_update_hint(e):\n            sys.exit(1)\n        raise\n",
+      "sha256": "fb4bcfa3544f5925d0dfe321da918aeac7860020fb58dc67e75b1616be4989c1"
+    },
+    {
+      "path": "hermes_cli/oneshot.py",
+      "start_line": 503,
+      "end_line": 615,
+      "subject": "original one-shot construction and finally binding",
+      "body": "def _run_agent(\n    prompt: str,\n    model: Optional[str] = None,\n    provider: Optional[str] = None,\n    toolsets: object = None,\n    use_config_toolsets: bool = True,\n    skills: object = None,\n    resume: Optional[str] = None,\n    reasoning: object = None,\n    ledger: bool = False,\n) -> tuple[str, dict]:\n    \"\"\"Build an AIAgent exactly like a normal CLI chat turn, run one conversation, and return\n    ``(final_response, run_result)``. Imports are local to keep CLI startup cheap. *ledger* (set when\n    ``--usage-file`` is requested) attaches this run's auxiliary usage to the result.\"\"\"\n    from hermes_cli.config import load_config\n    from hermes_cli.runtime_provider import resolve_runtime_with_fallback\n    from hermes_cli.tools_config import _get_platform_tools\n    from run_agent import AIAgent\n\n    cfg = load_config()\n    choice = _resolve_model_and_provider(cfg, model, provider)\n    # Resume resolves BEFORE the runtime provider: the session's stored model/route must\n    # replace the ambient config (see _apply_stored_session_runtime) and the ended row must\n    # be reopened before the agent can stamp a new lifecycle boundary.\n    session_db = _create_session_db_for_oneshot()\n    resume_sid, conversation_history, resume_meta = _load_resume_target(session_db, resume)\n    choice = _apply_stored_session_runtime(choice, resume_meta, explicit_model=bool((model or \"\").strip()))\n    # Resolution-time fallback (#81209): a quota-exhausted/expired primary raises AuthError here, before\n    # AIAgent (and its mid-session ``fallback_model`` wiring) exists, so walk the chain like the gateway.\n    runtime, fallback_entry = resolve_runtime_with_fallback(\n        cfg,\n        requested=choice.provider,\n        target_model=choice.model or None,\n        explicit_base_url=choice.base_url,\n        explicit_api_key=choice.api_key,\n    )\n    if fallback_entry is not None:\n        # The chosen entry names the model that will be sent; the primary's stored api_mode no longer applies.\n        choice = dataclasses.replace(choice, model=fallback_entry[\"model\"], provider=runtime.get(\"provider\"),\n                                     api_mode=None)\n    if choice.api_mode:\n        runtime[\"api_mode\"] = choice.api_mode\n\n    from hermes_constants import parse_reasoning_effort, resolve_reasoning_config\n\n    reasoning_config = resolve_reasoning_config(cfg, choice.model)\n    if reasoning is not None and str(reasoning).strip():\n        parsed_reasoning = parse_reasoning_effort(reasoning)\n        if parsed_reasoning is None:\n            logging.warning(\"Unknown --reasoning '%s', keeping the configured level\", reasoning)\n        else:\n            reasoning_config = parsed_reasoning\n\n    # sorted() gives stable ordering for config-derived sets; explicit values preserve user order.\n    toolsets_list = _normalize_toolsets(toolsets)\n    if toolsets_list is None and use_config_toolsets:\n        toolsets_list = sorted(_get_platform_tools(cfg, \"cli\"))\n\n    # Oneshot builds AIAgent directly, bypassing cli.py's MCP background discovery and\n    # _init_agent's wait, so the construction-time tool snapshot would miss late MCP servers.\n    # Idempotent start + bounded wait with the single-query bound (there is no later turn).\n    # Ensure MCP tools are discovered before building the agent. This helper starts discovery if needed\n    # (idempotent) and bounded-waits with the larger single-query bound (default 15s) because there is only\n    # ONE turn and no between-turns late-binding refresh (#38448).\n    from hermes_cli.mcp_startup import ensure_mcp_discovery_before_agent_build\n\n    ensure_mcp_discovery_before_agent_build(logger=logging.getLogger(__name__), single_query=True)\n\n    skills_prompt = _build_preloaded_skills_prompt(skills)\n\n    # The try spans agent construction (not just ``chat``) so the store is always closed, even when\n    # ``AIAgent(...)`` raises — the one-shot exit path hard-exits via os._exit and skips finalizers.\n    agent = relay_session_id = None\n    try:\n        agent = AIAgent(\n            api_key=runtime.get(\"api_key\"),\n            base_url=runtime.get(\"base_url\"),\n            provider=runtime.get(\"provider\"),\n            requested_provider=runtime.get(\"requested_provider\"),\n            api_mode=runtime.get(\"api_mode\"),\n            model=choice.model,\n            enabled_toolsets=toolsets_list,\n            quiet_mode=True,\n            platform=\"cli\",\n            session_db=session_db,\n            session_id=resume_sid,\n            credential_pool=runtime.get(\"credential_pool\"),\n            fallback_model=get_fallback_chain(cfg) or None,\n            # The resolved provider's request body (a custom entry's extra_body), as `hermes chat` passes it.\n            request_overrides=runtime.get(\"request_overrides\"),\n            ephemeral_system_prompt=skills_prompt,\n            reasoning_config=reasoning_config,\n            # The only interactive callback wired: no user sits at a terminal. Sudo prompts gate on\n            # HERMES_INTERACTIVE (never set), hook approval via HERMES_ACCEPT_HOOKS=1, dangerous\n            # commands via HERMES_YOLO_MODE=1, skill secret capture degrades gracefully.\n            clarify_callback=_oneshot_clarify_callback,\n        )\n        # Belt-and-braces: no streaming display callbacks may bypass our stdout capture.\n        agent.suppress_status_output = True\n        agent.stream_delta_callback = None\n        agent.tool_gen_callback = None\n\n        aux_before = _auxiliary_usage(session_db, resume_sid) if ledger else {}\n        # Relay keys the root conversation to the id at turn entry; compression may rotate\n        # agent.session_id mid-turn without opening a second root, so keep the entry id.\n        relay_session_id = getattr(agent, \"session_id\", None)\n        result = agent.run_conversation(prompt, conversation_history=conversation_history or None)\n        if ledger:\n            _attach_auxiliary_usage(result, session_db, aux_before,\n                                    fallback_session_id=agent.session_id or resume_sid)\n        return (result.get(\"final_response\") or \"\", result)\n    finally:\n        _close_agent(agent, session_db, relay_session_id)\n",
+      "sha256": "4a683736b8c17b6145fdebcc4a80a33ba23c087d6a75dab5808b23458422af5e"
+    },
+    {
+      "path": "hermes_cli/oneshot.py",
+      "start_line": 617,
+      "end_line": 659,
+      "subject": "original one-shot close and exception continuation",
+      "body": "\ndef _quietly(what: str, fn) -> None:\n    \"\"\"Run a cleanup step, logging (never raising) on failure.\"\"\"\n    try:\n        fn()\n    except Exception:\n        logging.debug(\"oneshot %s failed\", what, exc_info=True)\n\n\ndef _linger_for_background_completions() -> None:\n    # Linger (bounded) for background processes this turn spawned with notify_on_complete=true BEFORE\n    # agent.close(): close() calls process_registry.kill_all(task_id) and the dying parent owns the\n    # children's stdout pipes, so exiting now destroys in-flight deliveries — including Bot Mode handoff\n    # replies dispatched from a short-lived recipient (#90879).\n    from tools.process_registry import process_registry\n\n    process_registry.wait_for_pending_completions(None)\n\n\ndef _close_agent(agent, session_db, relay_session_id=None) -> None:\n    \"\"\"Teardown mirroring gateway/run.py:_cleanup_agent_resources (NOT cli.py:_run_cleanup):\n    oneshot has no _active_agent_ref and the hard-exit path skips finalizers.\"\"\"\n    if agent is not None:\n        # Linger (bounded) for notify_on_complete background processes BEFORE agent.close():\n        # close() kill_all()s the task and the dying parent owns the children's stdout pipes, so\n        # exiting now destroys in-flight deliveries (e.g. Bot Mode handoff replies).\n        _quietly(\"background completion wait\", _linger_for_background_completions)\n        if relay_session_id:\n            # run_conversation ends the turn but keeps the Relay root resumable; one-shot has no\n            # next turn and os._exit skips atexit, so close the root (and fire on_session_finalize).\n            from hermes_cli.lifecycle import finalize_session\n\n            _quietly(\"session finalize\", lambda: finalize_session(\n                session_id=relay_session_id, platform=getattr(agent, \"platform\", None) or \"cli\",\n                reason=\"shutdown\"))\n        session_messages = getattr(agent, \"_session_messages\", None)\n        memory_args = (session_messages,) if isinstance(session_messages, list) else ()\n        _quietly(\"memory/context cleanup\", lambda: agent.shutdown_memory_provider(*memory_args))\n        _quietly(\"agent cleanup\", lambda: agent.close())\n    # agent.close() ends the session but leaves the connection open; close it to checkpoint the WAL.\n    if session_db is not None:\n        _quietly(\"session store cleanup\", lambda: session_db.close())\n\n",
+      "sha256": "bd93a5cca1e64ee61ec45cdf05fc2291f004d4e6b058562a769f61a7a5eb0602"
+    },
+    {
+      "path": "cli.py",
+      "start_line": 502,
+      "end_line": 530,
+      "subject": "interactive process cleanup",
+      "body": "def _run_cleanup(*, notify_session_finalize: bool = True):\n    \"\"\"Run resource cleanup exactly once.\"\"\"\n    global _cleanup_done, _cleanup_in_progress\n    if _cleanup_done:\n        return\n    _cleanup_done = True\n    _cleanup_in_progress = True\n\n    try:\n        _arm_exit_watchdog()\n        # Reset terminal input modes FIRST: teardown below can take seconds and a later\n        # step raising must not skip the reset. No-op unless the TUI ran.\n        # See #36823.\n        _reset_terminal_input_modes_on_exit()\n\n        for step, swallow in _CLEANUP_STEPS:\n            with suppress(swallow):\n                globals()[step]()\n        if notify_session_finalize:\n            cleanup_session_id = _active_agent_ref.session_id if _active_agent_ref else None\n            if _should_emit_cleanup_session_finalize(cleanup_session_id):\n                _notify_session_finalize(session_id=cleanup_session_id, platform=\"cli\", reason=\"shutdown\")\n        try:\n            _shutdown_agent_memory_provider(_active_agent_ref)\n        except Exception as e:\n            logger.warning(\"CLI cleanup memory shutdown failed: %s\", e, exc_info=True)\n    finally:\n        _cleanup_in_progress = False\n\n",
+      "sha256": "cf6209452d0ecd5eb08cb530314bf81ca898e7ec3764b97770808e0739c91a69"
+    },
+    {
+      "path": "cli.py",
+      "start_line": 1491,
+      "end_line": 1504,
+      "subject": "interactive run finally calls TUI shutdown",
+      "body": "        finally:\n            # A resize right before exit leaves its recovery (and the paints it held) unrun.\n            _release_paints()\n            self._tui_shutdown()\n\n        # /update relaunch happens here, after prompt_toolkit restored terminal modes, on the\n        # main thread (the process_loop thread would skip cleanup / only exit itself on Windows).\n        if self._pending_relaunch:\n            from hermes_cli.relaunch import relaunch\n            relaunch(self._pending_relaunch, preserve_inherited=False)\n\n\ndef _build_cli_from_args(model, toolsets, provider, reasoning, api_key, base_url, max_turns, run_budget, verbose, compact, resume, checkpoints, pass_session_id, ignore_rules, skills):\n    \"\"\"Resolve the toolset list (explicit / coding posture / platform default), construct HermesCLI, and start the background skills preload.\"\"\"\n",
+      "sha256": "e6098ee9f9496aec9837259e3a9978ebcfee2eb4f9647267d420dede08457f63"
+    },
+    {
+      "path": "hermes_cli/cli_shutdown.py",
+      "start_line": 102,
+      "end_line": 126,
+      "subject": "interactive memory pre-drain and transcript forwarding",
+      "body": "def _shutdown_agent_memory_provider(agent) -> None:\n    \"\"\"Memory-provider shutdown (on_session_end + shutdown_all) at the real session boundary.\"\"\"\n    if not (agent and hasattr(agent, 'shutdown_memory_provider')):\n        return\n    # A /new shortly before exit leaves an LLM-bound boundary task queued; shutdown_all()'s\n    # ~5s drain would cancel it, so give it a bounded head start (watchdog is the backstop).\n    _mm = getattr(agent, '_memory_manager', None)\n    if _mm is not None and hasattr(_mm, 'flush_pending'):\n        with suppress(Exception):\n            _mm.flush_pending(timeout=10)\n    # Forward the agent's transcript so on_session_end hooks see the real conversation;\n    # no-arg fallback for stubs / partially-initialised agents.\n    _session_msgs = getattr(agent, '_session_messages', None)\n    _sid = getattr(agent, \"session_id\", None) or \"<unknown>\"\n    # ``_session_messages`` is set on ``AIAgent.__init__`` and refreshed every turn via\n    # ``_persist_session``. Fall back to no-arg on test stubs / partially-initialised agents where the\n    # attribute is missing. See #15165.\n    if isinstance(_session_msgs, list):\n        logger.info(\"CLI cleanup calling memory shutdown for session %s with %d message(s)\", _sid, len(_session_msgs))\n        agent.shutdown_memory_provider(_session_msgs)\n    else:\n        logger.info(\"CLI cleanup calling memory shutdown for session %s without session message list\", _sid)\n        agent.shutdown_memory_provider()\n\n\n",
+      "sha256": "897bf23a4d348942bedc01c9945cc1d0f563c45b65656416c42a9f72e366d84d"
+    },
+    {
+      "path": "hermes_cli/cli_tui_runtime_mixin.py",
+      "start_line": 440,
+      "end_line": 494,
+      "subject": "interactive persistence/session cleanup path",
+      "body": "    def _tui_shutdown(self):\n        \"\"\"Teardown after the app exits: interrupt agent, stop voice/pet, persist + close session, cleanup, exit summary.\"\"\"\n        from cli import _DIM, _RST, _cprint, _invoke_interrupted_session_end, _run_cleanup, set_approval_callback, set_secret_capture_callback, set_sudo_password_callback\n        self._should_exit = True\n        self._pet_stop_anim()\n        # Without this line the terminal sits silent through the whole cleanup window.\n        with suppress(Exception):\n            print(f\"{_DIM}{t('cli.tui.shutting_down')}{_RST}\", flush=True)\n        if self.agent and self._agent_running:\n            with suppress(Exception):\n                request_hard_interrupt(self.agent)\n        if self._voice_recorder:\n            with suppress(Exception):\n                self._voice_recorder.shutdown()\n            self._voice_recorder = None\n        with suppress(Exception):\n            from tools.voice_mode import cleanup_temp_recordings\n            cleanup_temp_recordings()\n        from agent.vault_backends.unlock import (lock as _vault_lock, set_code_prompt_callback,\n                                                 set_save_login_prompt_callback, set_unlock_prompt_callback)\n        for _unset in (set_sudo_password_callback, set_approval_callback, set_secret_capture_callback,\n                       set_unlock_prompt_callback, set_save_login_prompt_callback, set_code_prompt_callback):\n            _unset(None)\n        _vault_lock()  # session tokens for external password managers die with the session\n        # On SIGHUP/SIGTERM the agent thread may be reaped before its own persistence runs.\n        self._persist_active_session_before_close()\n\n        if self._session_db and self.agent:\n            try:\n                self._session_db.end_session(self.agent.session_id, \"cli_close\")\n            except (Exception, KeyboardInterrupt) as e:\n                logger.debug(\"Could not close session in DB: %s\", e)\n            if not self._delete_session_on_exit:\n                # Drop the empty row of a start-and-quit session so /resume stays clean.\n                try:\n                    self._discard_session_if_empty(self.agent.session_id)\n                except (Exception, KeyboardInterrupt) as e:\n                    logger.debug(\"Could not prune empty session: %s\", e)\n            else:\n                # /exit --delete: remove transcripts + SQLite history.\n                try:\n                    _sid = self.agent.session_id\n                    if self._session_db.delete_session(_sid, sessions_dir=get_hermes_home() / \"sessions\"):\n                        _cprint(f\"  {_DIM}{t('cli.tui.session_deleted', session_id=_escape(_sid))}{_RST}\")\n                    else:\n                        _cprint(f\"  {_DIM}{t('cli.tui.session_delete_missing', session_id=_escape(_sid))}{_RST}\")\n                except (Exception, KeyboardInterrupt) as e:\n                    logger.debug(\"Could not delete session on exit: %s\", e)\n        # run_conversation() fires on_session_end on normal completion; only fire here mid-turn.\n        if self.agent and self._agent_running:\n            _invoke_interrupted_session_end(self.agent, self.agent.session_id, \"shutdown\")\n        _run_cleanup()\n        self._print_exit_summary()\n        self._release_active_session()\n",
+      "sha256": "3f25fe80b568c78d71d6e4c1ef495a27e19fd78df5e518d5fee1fbfe36875560"
+    }
+  ],
+  "required_unproved_scope": [
+    "warm Hermes command/content refresh and actual same-connection revocation",
+    "actual external MemoryProvider service identity/consent/credentials and actual dispatch",
+    "model or natural-trigger benefit",
+    "actual complete AIAgent construction/end-to-end CLI/TUI/Desktop resource release",
+    "pending-job shutdown durability and Relay lifecycle",
+    "system-prompt import-error fallback is source-only, not universally fail-closed",
+    "whole RepoWise index/provenance and stored-health currency",
+    "other seven/eight goal outcome groups and remote lifecycle requirements"
+  ],
+  "next_owner_action": {
+    "owner": "Hermes/Fleet existing chat 019f73f9-9810-7360-ae11-9a4068acf718",
+    "action": "Absorb source-bounded gate and CLI ownership evidence. For warm revocation use the current supported complete native tool-surface refresh owner, preserving user policy and session; do not substitute injection-only helper or repeat the frozen /help route.",
+    "review_date_utc": "2026-10-16"
+  },
+  "public_records": {
+    "inputs_and_outputs": {
+      "path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/hermes-memory-native-gate-and-cli-lifecycle-20261011-inputs.json",
+      "bytes": 39594,
+      "sha256": "dca48bba3aceb491bd00e2888d8809ab6ad0ea36f621732e8cfe8bcaee10e1f3",
+      "mode": "0o644"
+    },
+    "native_mcp_originals": {
+      "path": "provenance/skill-stack-doctor/native-three-current-maintenance-20261010/hermes-memory-native-gate-and-cli-lifecycle-20261011-mcp.json",
+      "bytes": 62595,
+      "sha256": "815d023e2ef771b6486152f32ed9fc71d01d93ff646ec5ac378313eca66b6e87",
+      "mode": "0o644"
+    }
+  },
+  "cleanup": {
+    "status": "accepted_exact_stage_absence",
+    "stage": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-native-20261011",
+    "parent": "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+    "parent_inode": 3212766736,
+    "protected_outside_stage_public_write_target": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-denied-write-20261011.txt",
+    "protected_target_absent": true,
+    "generated_profile_carriers": "metadata-only, no body/hash/export; preserve no user state in this caller-owned empty profile",
+    "stage_inode": 3272537094,
+    "entries": [
+      {
+        "path": "current-manager-git-status.json",
+        "inode": 3272626016,
+        "mode": "0o644",
+        "bytes": 411,
+        "type": "file",
+        "sha256": "cdcfa27385605b2264f84791912607ba94687b3cd4639ffdc2dd0b30ef08eed4",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "current-manager-status.json",
+        "inode": 3272596482,
+        "mode": "0o644",
+        "bytes": 426,
+        "type": "file",
+        "sha256": "3ec80d9b12fbcb4b4b942edb654ffea0f1023a5c3d17a6bed66247d9a9897747",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "current-stage-holders.stderr.txt",
+        "inode": 3272645344,
+        "mode": "0o644",
+        "bytes": 0,
+        "type": "file",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "current-stage-holders.stdout.txt",
+        "inode": 3272645343,
+        "mode": "0o644",
+        "bytes": 804,
+        "type": "file",
+        "sha256": "e7fb4f868e0df9a8e913d5ed9a2d2331ec89bcd437c4e20a5c7294d7db8269ef",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "first-failed.stderr.txt",
+        "inode": 3272542131,
+        "mode": "0o644",
+        "bytes": 0,
+        "type": "file",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "first-failed.stdout.txt",
+        "inode": 3272542130,
+        "mode": "0o644",
+        "bytes": 0,
+        "type": "file",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "home",
+        "inode": 3272537095,
+        "mode": "0o700",
+        "bytes": 96,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "home/.hermes",
+        "inode": 3272537096,
+        "mode": "0o700",
+        "bytes": 448,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "home/.hermes/SOUL.md",
+        "inode": 3272545338,
+        "mode": "0o600",
+        "bytes": 667,
+        "type": "file",
+        "classification": "generated empty owned profile carrier: metadata only, no read/hash/export"
+      },
+      {
+        "path": "home/.hermes/audio_cache",
+        "inode": 3272545336,
+        "mode": "0o700",
+        "bytes": 64,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "home/.hermes/backups",
+        "inode": 3272545339,
+        "mode": "0o755",
+        "bytes": 96,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "home/.hermes/backups/config",
+        "inode": 3272545340,
+        "mode": "0o755",
+        "bytes": 96,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "home/.hermes/backups/config/config.yaml.good.20261011-114845",
+        "inode": 3272545341,
+        "mode": "0o644",
+        "bytes": 106,
+        "type": "file",
+        "classification": "generated empty owned profile carrier: metadata only, no read/hash/export"
+      },
+      {
+        "path": "home/.hermes/config.yaml",
+        "inode": 3272541932,
+        "mode": "0o644",
+        "bytes": 106,
+        "type": "file",
+        "sha256": "3dcf56c7a82bb0c5d07d08b6a1ea1a0b5a9a0c3eb07a26a0ce446a28a2ef7499",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "home/.hermes/cron",
+        "inode": 3272545328,
+        "mode": "0o700",
+        "bytes": 64,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "home/.hermes/hooks",
+        "inode": 3272545334,
+        "mode": "0o700",
+        "bytes": 64,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "home/.hermes/image_cache",
+        "inode": 3272545335,
+        "mode": "0o700",
+        "bytes": 64,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "home/.hermes/logs",
+        "inode": 3272545330,
+        "mode": "0o700",
+        "bytes": 96,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "home/.hermes/logs/curator",
+        "inode": 3272545331,
+        "mode": "0o700",
+        "bytes": 64,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "home/.hermes/memories",
+        "inode": 3272545332,
+        "mode": "0o700",
+        "bytes": 64,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "home/.hermes/pairing",
+        "inode": 3272545333,
+        "mode": "0o700",
+        "bytes": 64,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "home/.hermes/sessions",
+        "inode": 3272545329,
+        "mode": "0o700",
+        "bytes": 64,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "home/.hermes/skills",
+        "inode": 3272545337,
+        "mode": "0o700",
+        "bytes": 64,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "lifecycle.py",
+        "inode": 3272563139,
+        "mode": "0o644",
+        "bytes": 2406,
+        "type": "file",
+        "sha256": "fa46961ebe3eb156e65f7c5f4361f07700f833c4099d6636ddd2caac064da51e",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "lifecycle.stderr.txt",
+        "inode": 3272563316,
+        "mode": "0o644",
+        "bytes": 0,
+        "type": "file",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "lifecycle.stdout.json",
+        "inode": 3272563314,
+        "mode": "0o644",
+        "bytes": 2424,
+        "type": "file",
+        "sha256": "44d5cd64ef8bbdbba48298bd025a6d9e7c6054a5cf9c32dcfe8337bd86a9a86f",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "live-boundary.py",
+        "inode": 3272566563,
+        "mode": "0o644",
+        "bytes": 1963,
+        "type": "file",
+        "sha256": "2e63240846f4077418037fdca3a1e3b9f71eda1bfd4b6d4bd87c01fcd3699a39",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "live-boundary.stderr.txt",
+        "inode": 3272566565,
+        "mode": "0o644",
+        "bytes": 0,
+        "type": "file",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "live-boundary.stdout.json",
+        "inode": 3272566564,
+        "mode": "0o644",
+        "bytes": 665,
+        "type": "file",
+        "sha256": "4315e1568bd228fc1de7511843f0814acde3a1eb0bf9bfb1027ecfdfcfac650c",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "native-mcp-originals.json",
+        "inode": 3272572004,
+        "mode": "0o644",
+        "bytes": 51625,
+        "type": "file",
+        "classification": "public MCP original already preserved in durable native-MCP receipt"
+      },
+      {
+        "path": "refusal-controls.py",
+        "inode": 3272568772,
+        "mode": "0o644",
+        "bytes": 1542,
+        "type": "file",
+        "sha256": "5e3451734de62d1feeca57ec807d2f0787b702425e6402d11c046eb5facee208",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "refusal-controls.stderr.txt",
+        "inode": 3272568782,
+        "mode": "0o644",
+        "bytes": 0,
+        "type": "file",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "refusal-controls.stdout.json",
+        "inode": 3272568781,
+        "mode": "0o644",
+        "bytes": 721,
+        "type": "file",
+        "sha256": "804a68a7fb667a08e00d11c1cfb6762453dae301a3bb95771a907e4961f913a7",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "result.stderr.txt",
+        "inode": 3272545327,
+        "mode": "0o644",
+        "bytes": 1833,
+        "type": "file",
+        "sha256": "c1f6548fa9730205fa0c177b199fee89d34119abb1f5f9919ec7a09e3db38aee",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "result.stdout.json",
+        "inode": 3272545326,
+        "mode": "0o644",
+        "bytes": 9990,
+        "type": "file",
+        "sha256": "cd82f2de95f4f3daca502d2e4c5e0e9073663abaa65da04f5e5c40507b7cbdcc",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "sandbox-first-failed.sb",
+        "inode": 3272545324,
+        "mode": "0o600",
+        "bytes": 792,
+        "type": "file",
+        "sha256": "a7575fd44ccf2acc210a48fc966333d4cbccbe7cf481cfa7b2cc5266248f55bd",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "sandbox.sb",
+        "inode": 3272541931,
+        "mode": "0o644",
+        "bytes": 799,
+        "type": "file",
+        "sha256": "8ae349329a4abd1081c0e93e464de5592a33dfb1298702a3d6ff99835f24d676",
+        "classification": "public evidence preserved completely"
+      },
+      {
+        "path": "tmp",
+        "inode": 3272537097,
+        "mode": "0o700",
+        "bytes": 64,
+        "type": "directory",
+        "classification": "owned generated directory"
+      },
+      {
+        "path": "verify.py",
+        "inode": 3272541933,
+        "mode": "0o644",
+        "bytes": 7897,
+        "type": "file",
+        "sha256": "942cf4bfe37c5880a7487c5a0908d934dc41870864562bf68ff1760fe2cc257b",
+        "classification": "public evidence preserved completely"
+      }
+    ],
+    "holder_observation": {
+      "native_lsof_public_records": "complete inputs include current-stage-holders output; only own completed observer PIDs 8192 and 8193 held its stdout/stderr during observation",
+      "completed_observer_pids_absent": true
+    },
+    "public_file_count": 21,
+    "generated_metadata_only_count": 2,
+    "completed_at_utc": "2026-10-11 12:06:50 UTC",
+    "removed_files": 24,
+    "removed_directories": 16,
+    "removed_file_bytes": 85177,
+    "stage_absent": true,
+    "parent_inode_preserved": true,
+    "outside_stage_public_control_target_absent": true,
+    "final_holder_observation": {
+      "original_lsof_exit": 1,
+      "stdout_empty": true,
+      "stderr_empty": true,
+      "scope": "Exact stage, no holder; observed through the completed original bounded call immediately before removal"
+    }
+  },
+  "invocations": {
+    "common_native_argv": [
+      "/opt/homebrew/bin/gtimeout",
+      "--signal=TERM",
+      "--kill-after=3s",
+      "30s",
+      "/usr/bin/env",
+      "-i",
+      "PATH=/opt/homebrew/bin:/usr/bin:/bin",
+      "HOME=/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-native-20261011/home",
+      "HERMES_HOME=/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-native-20261011/home/.hermes",
+      "TMPDIR=/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-native-20261011/tmp",
+      "PYTHONDONTWRITEBYTECODE=1",
+      "PYTHONHASHSEED=0",
+      "LANG=C.UTF-8",
+      "TZ=UTC",
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-native-20261011/sandbox.sb",
+      "/Users/yheng/.hermes/hermes-agent/.venv/bin/python",
+      "-B"
+    ],
+    "script_arguments": [
+      [
+        "verify.py",
+        "/Users/yheng/.hermes/hermes-agent",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-native-20261011/home/.hermes"
+      ],
+      [
+        "lifecycle.py",
+        "/Users/yheng/.hermes/hermes-agent"
+      ],
+      [
+        "live-boundary.py",
+        "/Users/yheng/.hermes/hermes-agent"
+      ],
+      [
+        "refusal-controls.py",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-memory-denied-write-20261011.txt"
+      ]
+    ],
+    "exit_codes": {
+      "first_profile": 134,
+      "gate_and_manager": 0,
+      "oneshot_teardown": 0,
+      "live_surface_boundary": 0,
+      "sandbox_refusal": 0
+    },
+    "timing_limit": "Each invocation owns a 30-second native deadline; no unbounded model/network workload."
+  },
+  "preservation": {
+    "original_manager_status": {
+      "base_dir": "/Users/yheng/.skills-manager/external/skills-f329e13aba",
+      "skills_dir": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+      "db_path": "/Users/yheng/.skills-manager/external/skills-f329e13aba/skills-manager.db",
+      "metadata_dir": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/.skills-manager",
+      "skill_count": 154,
+      "preset_count": 1,
+      "active_preset_id": "4d7f9850-680c-4482-80d0-d752df3a3c6f"
+    },
+    "original_manager_git_status": {
+      "is_repo": true,
+      "remote_url": "https://github.com/HengYangDS/personal-agent-skills-library.git",
+      "branch": "main",
+      "has_changes": false,
+      "changed_skill_count": 0,
+      "ahead": 0,
+      "behind": 0,
+      "last_commit": "backup: complete Remotion 4.0.534 with selected source recovery",
+      "last_commit_time": "2026-10-11T18:04:40+08:00",
+      "current_snapshot_tag": "sm-v-20261011-100441-9c865a9",
+      "restored_from_tag": null,
+      "upstream_health": "healthy"
+    },
+    "native_backup_full_HEAD": "Not independently re-resolved this batch; original native status confirms the exact previously accepted snapshot and no changes/ahead/behind. Physical library and status namespace are not themselves plain Git roots.",
+    "maintainer_identity": {
+      "name": "HengYang",
+      "email": "hengyang.2003@tsinghua.org.cn",
+      "signature": "original SSH configured signer, no key read/copy"
+    },
+    "current_source_git_status": "",
+    "protected_remotion_artifact": {
+      "path": "build/artifacts/remotion-native-production/captions-timing-proof-4.0.534.mp4",
+      "sha256": "9e49248c7c1c6c87427c5cfa9343a04b0aa3804d6ab9dc128f1e9eada01c822d"
+    }
+  },
+  "native_import_effects": {
+    "observed": "Original config import/registration initialized only this owned empty HERMES_HOME: native directories, a generated SOUL.md and good-config backup.",
+    "generated_carriers": "SOUL and generated backup are metadata-only cleanup inputs, never body/hash/exported.",
+    "not_claimed": "Native import is not globally side-effect-free; isolated profile is required."
+  },
+  "preserved_caller_topology_failures": [
+    {
+      "target": "physical library parent",
+      "operation": "plain git rev-parse/log",
+      "exit": 128
+    },
+    {
+      "target": "original repo status.base_dir namespace",
+      "operation": "plain git rev-parse/log",
+      "exit": 128
+    }
+  ],
+  "preserved_caller_topology_correction": "Neither physical package parent nor compatibility namespace is the native Git implementation root. Original skills-manager-cli git status succeeds and reports the preserved snapshot. No library/database/configuration edit followed; do not guess another plain Git location.",
+  "documentary_publication": {
+    "scope": "Three complete public evidence JSON files and two inserted lines in the existing sole progress owner; no package, config, vendor, model or active-session changes.",
+    "acceptance": "One original maintainer-signed commit, exact remote HEAD/tree identity and complete changed blob readback; final results reported in the native conversation to avoid a self-referential proof-only commit.",
+    "required_remaining_remote_scope": "All existing Forge requirements remain; this repository currently has only its admitted origin. No alternate transport, remote retirement or dual-Forge substitution."
+  }
+}
