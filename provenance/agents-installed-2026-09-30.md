@@ -383,6 +383,33 @@ owned process/link absence are owner-attributed; Root does not read private
 streams or process identities and does not replay the tests/model. This is not
 all-client, token-savings, default-setting or installed source-policy acceptance.
 
+The [11 October original MEMORY history/API and shared Semantica acceptance](skill-stack-doctor/native-three-current-maintenance-20261010/current-MEMORY-history-and-shared-Semantica-installed-consumer-independent-review-20261011.json)
+qualifies the changed installed-consumer slice without replaying its migrations,
+model tasks or service transitions. Root reads all four complete safe-public
+MEMORY receipts; current canonical, lane and immutable Git documentation agree at
+`1b98cb2221fd7feecde6a1e9b562372c7612811f`. The original owner removes only ten
+captured previously revoked history rows, retains 628 histories, all 351 current
+models and every healthy/foreign row and policy manifest, then loads the accepted
+canonical API source through its native idle-admitted transition in 35.011 seconds.
+Three original idempotent HTTP withdrawal calls return 200; unauthenticated access
+refuses with 401. This is original-owner production/runtime acceptance supported
+by independently compared public evidence, not Root inspection of private rows.
+Read/result/transfer/middleware, original-browser and remaining core consumers,
+knowledge-page quality and automatic refresh stay open.
+
+The same changed batch qualifies one fresh original shared MCPorter Semantica
+read: all 13,346 current reviewed-note bytes, source identity and metadata equal
+the exact native original output and current Obsidian body. The original writer
+preserves all prior graph/provenance objects and removes 47,676,999 duplicate
+candidate bytes while retaining unique failures and consumer-bound recovery.
+Root does not repeat its completed daemon recovery. The actual direct Codex
+connection still returns `node: null` for that exact reviewed identity; this is a
+distinct unresolved consumer, not shared recovery failure or full refresh.
+Obsidian rendered GUI, every other shared server, future automatic refresh and
+whole-corpus acceptance remain unproved. Current 991 source files, 2,271 library
+entries, 723 literal selected links and all native choices are preserved; no
+publisher Skill, credential, user session, model, vendor source or toolset changes.
+
 #### Owner and next executable action
 
 Each active Agent reviews work at its next safe boundary without a scheduler. Preserve the exact incident witnesses and missing-handle failure; no generic MEMORY test or service restart is a prerequisite to the accepted job recovery. Current original Hindsight 0.10.3 supply/API acceptance is closed at its boundary. [Native current-source browser navigation](semantica-current-direct-readback-20261005.json#native_20261010_independent_native_browser_current_source_navigation_acceptance) remains independently accepted at its original freshness/search/Source-tab boundary; both complete original image bodies were inspected and current canonical/lane docs match. This does not prove current-disk body equality, every GUI feature or the 31-task MEMORY goal. The sole MEMORY writer retains the original full-hook failure, required upstream PR and source-lock advisory disposition, source-faithful production page quality and installed clean-source transition/rollback as open requirements. The changed locked supply, nine no-write checks and exact Node cleanup above are accepted separately; do not repeat them. Preserve the accepted typed package gates, MID provenance, deletion-before-reflect refusal, exact source restoration and cleanup without replay. Original document/tag refusal, exact version/preimage, prior authentication refusal and required failed evidence remain intact; an Issue is not a submitted PR, and no unchanged credential retry is admitted. Source-policy/result/HTTP/CLI correction, authentication/history and in-flight withdrawal remain with that owner. Every-Agent behavioral adoption stays separate. The 10 October 06:15 UTC Root retrospective accepts the changed locked supply and original no-write gates, independently confirms exact Node withdrawal, retains the failed source-quality and native browser-observation boundaries, and freezes this source batch for signed publication. The next strategy is changed installed-consumer acceptance through Hermes/MEMORY/ETHOS, not more inventories, query-budget growth or repetition of answered questions. Review 2026-10-10.
