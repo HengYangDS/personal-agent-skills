@@ -218,6 +218,23 @@ The latest original-owner cold/startup reader reads the nested Birdview entry at
 named `birdview-review`. This corrects the missing-path diagnosis, not warm
 dispatch, command withdrawal, payload refresh or MCP consent.
 
+The [current original-owner Desktop receipt](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/hermes-active-Desktop-selected-acceptance-20261011T0720Z/Hermes-current-history-native-Desktop-boundary-and-RepoWise-reader-20261011T2245Z.json)
+has 53,235 bytes and SHA256
+`0504c9d485139ed963e42d3fe0e0ecbdc46c949e48f2916cd54a0a0a2030b4a8`.
+The user intentionally cleared history; missing October sessions are not a
+recovery target. Original Desktop marks `/reload-skills` and its alias
+unavailable, and the owner observed no matching item in an unsent draft.
+No reload, deployment, configuration write or model turn was dispatched;
+the owner restored the original capabilities view and cleared the draft.
+Root independently verified the complete receipt, all three cited current
+source bodies/hashes, the exact 3,315-byte selected central entry, unchanged
+configuration metadata and the retained App/backend/listener identities.
+The two complete RepoWise symbol reads qualify current source reading, not
+generated semantics, embedding coverage or Desktop use. The original TUI's
+reload capability is not Desktop support. Warm withdrawal, consent and useful
+retained-session acceptance remain incomplete; neither old-history recovery nor
+another unchanged Desktop command trial is a next action.
+
 Qwen's original 0.25.0 no-model body update/deduplication/withdrawal/refusal/
 restoration is accepted. Automatic Manager-triggered refresh and a running
 user/model connection are not established; Qwen remains intentionally unused.
@@ -230,6 +247,10 @@ Manager selection change, exact profile-relative native reference reconciliation
 preserved extras and original complete-state writer, followed by a supported
 refresh on the exact authorized connection. Demonstrate complete new body,
 command absence and invocation refusal, then exact restoration.
+For current Desktop, receive materially changed supported lifecycle evidence
+before any selection transaction; do not substitute a TUI command or recreate
+the user-cleared session. Advance independent supported RepoWise work while
+holding only this dependent consumer journey.
 
 [Manager Issue 535](https://github.com/xingkongliang/skills-manager/issues/535)
 records the original integration gap. It is not implemented support.
@@ -326,14 +347,40 @@ installed change/failure/recovery, full behavioral handoff, adoption or release.
 [Installed discovery and handoff](skill-stack-doctor/native-three-current-maintenance-20261010/current-native-installed-ETHOS-discovery-and-upstream-PR179-acceptance-20261011.json)
 retain the complete inputs and refused boundary.
 
+The current public `ethos` CLI now reports development build
+`0.2.0a5.dev0+g1e6fd8ee0140444ddcad930f33219bba7dfff4db`, not a stable release.
+Its original CLI/SDK/MCP adoption/refusal/Git-recovery recipe is reviewed in
+full; that selected 64.99-second terminal success is not the entire installed
+product journey. The unchanged whole smoke previously timed out at 600.438
+seconds without a final native result, and its exact residue was cleaned.
+The first subsequent formation trial failed with
+`formation_candidate_observation_required` under the deep evidence path.
+Its failure and cleanup remain preserved, not rewritten as product success.
+
+With short-lived runtime work separated from durable recovery, the original
+owner's [installed representative journey](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/installed-agent-short-path.json)
+completed in 116.246 seconds with exit zero. Root completely read and
+hash-verified its 1,354-byte receipt
+(`c2f9a43e516c9b70ed226e678adf7d09fc18f6c8cc9a3add1bdfb2d4e7e4abf5`),
+terminal result and original focused recipes, and independently confirmed
+the exact temporary work directory absent. The recipe qualifies both starters,
+formed file/guidance identity, replay refusal, first-Change write admission,
+official strict validation, old-holder fencing and successor continuation.
+This is a bounded installed Agent-equivalent journey, not an actual model task,
+full task 1.5, upgrade/uninstall, native proof or release. Task 1.5 remains
+unchecked in the original owner's current `tasks.md`.
+
 #### Owner and next executable action
 
 The existing ETHOS owner finishes its installed-product 1.5 journey under its
 own admitted Change/Work Lane. Accept actual task-state/side-effect evidence,
 failed-path recovery, complete Agent handoff and final installed continuation.
-The latest owner reports unresolved module-layout/static-semantics gates;
-this is not an independently accepted fix. Root neither impersonates the holder
-nor creates a second parser, Change, task ledger or synthetic lifecycle.
+The current owner is correcting native termination, terminal-result and
+exact-cleanup behavior after the failed whole smoke; do not repeat that
+unchanged 600-second workload. Preserve the accepted short-path journey and
+both earlier failures while qualifying only the changed remaining boundary.
+Root neither impersonates the holder nor creates a second parser, Change,
+task ledger or synthetic lifecycle.
 The native `tasks.md`/apply/validation/archive contract remains authoritative.
 
 ### Active-work retrospective and MEMORY incident closure
