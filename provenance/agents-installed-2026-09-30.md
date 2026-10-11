@@ -531,6 +531,29 @@ outcomes stay open. Fleet owns the remaining native consumer action and recovery
 release, reviewed on 2026-10-11 UTC; no second manager, source patch or session
 change is introduced.
 
+The [changed original OMP 18.9.1 / AltTab 11.9.1 supplier batch](skill-stack-doctor/native-three-current-maintenance-20261010/current-original-OMP1891-AltTab1191-independent-acceptance-20261011.json)
+is independently accepted at its complete installed-payload and native shell-reader boundaries.
+Root reads all 88 complete public originals, verifies nine bound full outputs,
+and matches the entire 207,301,664-byte OMP binary to the official stable digest.
+All 141 AltTab objects match the publisher manifest with its documented native
+notarization-ticket parking path; 80 current directories are observed separately.
+Current strict signatures and Gatekeeper assessment pass without moving that ticket.
+The supplier regenerated zsh and bash completions through the original declarative
+command: complete 34,828-byte and 28,176-byte outputs equal their current installed
+targets, and actual native registration and `--thinking` completion pass.
+The original piped-output duplication/parser failure remains preserved and is not
+an upstream fix; unused fish is not installed, changed or qualified.
+All eleven inherited source-lock advisory identities remain, with no new identity
+or compiled-reachability claim. The exact two supplier stages and four retired
+native paths are independently absent, with their original parent inode preserved.
+AltTab GUI/preferences and native Brew cutover remain attributed to the original
+owner, not Root GUI or historical private-state acceptance. The same 1,003 tracked
+source objects, 154 IDs/source choices, 723 deployments and 56 Agent records are
+preserved. Signed source publication and Root's exact evidence-stage retirement
+close this batch; model/GUI/warm-session and all eight whole-goal outcomes remain
+open. No supplier, shell configuration, credential, model or user-session write
+is performed by Root, and no unchanged suite is replayed.
+
 #### Owner and next executable action
 
 Existing Fleet/native owners handle still-required current Claude GUI/lifecycle, supported main Codex MCP refresh, retained old runtimes and active iTerm.
