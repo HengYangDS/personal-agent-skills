@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "name": "cua-driver",
+  "maintainer_role": "Version-matched complete upstream Skill distribution and notice preservation; not original authorship or vendor modification",
+  "publisher": {
+    "repository": "https://github.com/trycua/cua.git",
+    "subpath": "libs/cua-driver/rust/Skills/cua-driver",
+    "tag": "cua-driver-rs-v0.34.1",
+    "revision": "0c69d9a2c8abbb5051a2df4a23f0fa166d5385dc",
+    "release_url": "https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.34.1",
+    "release_prerelease": true,
+    "archive_sha256": "28bb3cd83f774ff18e7cf0f2a484fe501a9773b4f1b6e61a35cb822ad8c241db",
+    "archive_bytes": 78701,
+    "original_files": 11
+  },
+  "license": {
+    "spdx": "MIT",
+    "source_path": "LICENSE.md",
+    "source_revision": "0c69d9a2c8abbb5051a2df4a23f0fa166d5385dc",
+    "pack_notice": "LICENSE.md is the complete byte-exact publisher root notice; none of the eleven publisher files are changed"
+  },
+  "native_identity": {
+    "skill_id": "d6f4b572-e20c-4939-ad75-18f8d364a00c",
+    "selected": [
+      "claude_code",
+      "codex",
+      "hermes",
+      "omp_agent"
+    ]
+  },
+  "predecessor": {
+    "tag": "cua-driver-rs-v0.33.1",
+    "revision": "a9baa8d107fba8b0aef5a4ed6233e498e88d14d0",
+    "complete_files": 11,
+    "native_backup_commit": "9c0c4572998cdd9e019209311ed503f660c494b0",
+    "backup_repository": "https://github.com/HengYangDS/personal-agent-skills-library.git",
+    "path": "cua-driver"
+  },
+  "selection_boundary": "Original installed updater selected stable/current/latest 0.34.1; GitHub marks this release prerelease. Preserve native channel and executable. This record does not call it a GitHub stable release.",
+  "changed_original_files": [
+    "SKILL.md",
+    "RUNTIME.md",
+    "MACOS.md"
+  ],
+  "source_files": {
+    "BROWSER.md": {
+      "bytes": 25843,
+      "sha256": "5359fee4550e9f8f605608a8e228fd2ad85fee54bb9ef03c7669ec550ff55dfe",
+      "git_blob": "b0d616871114db1d35b2449ad4c1c400b1437260",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "EMBEDDING.md": {
+      "bytes": 33869,
+      "sha256": "314ccec8fd7b96622149d7d0dbd3f7458cca0e80dcb4f0bd982c0b4b240de37b",
+      "git_blob": "a00eba98be7307b04b1ad3506727d28eff9d806f",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "LICENSE.md": {
+      "bytes": 1069,
+      "sha256": "c0779290c1d4783169aa3dbfb55feb505e563ef8a004bbf55298ceffcfbda8d9",
+      "git_blob": "b8b198ce3ebaa22c9f59588a80f9f1875d85b34a",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original root MIT notice"
+    },
+    "LINUX.md": {
+      "bytes": 27340,
+      "sha256": "98535c92944e753a5d2b3d98fe772d0ef44af4c2aae136de39f5f4d7ad38a1fe",
+      "git_blob": "56ab893861a0555306f96ac5ba05173c6d952c2e",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "MACOS.md": {
+      "bytes": 33905,
+      "sha256": "55859dfe38367e87be000629c224ba8cacef50b679162d60252c114df10f92f9",
+      "git_blob": "a8cf28bdb912bded6b9921748332d1d85230ba22",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "README.md": {
+      "bytes": 4695,
+      "sha256": "3e6e3266a0a8a7249ac57f9be6eaaeeee68336789c7c4556d14889d0e8a0ca65",
+      "git_blob": "f227b289447ec694d895403c9be15c7e0aab113c",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "RECORDING.md": {
+      "bytes": 7260,
+      "sha256": "6d1d5f8ff192f37bd9c67efcda59154f3242b0fae72e86ba7e2ba5a4899fd248",
+      "git_blob": "1090ef5929585101526add0cf3697dcd00cd4002",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "RUNTIME.md": {
+      "bytes": 9845,
+      "sha256": "77e051551346b5d59622bfea6a84c4026356e7a4153570ae9825a337271780ec",
+      "git_blob": "b5136aae55408d1ea72eb62378c1758b967d0d6d",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "SKILL.md": {
+      "bytes": 8922,
+      "sha256": "b67abadb68f3cb8331c6ff9722579bf41e55270103597b7497d505d269bad61c",
+      "git_blob": "ac1aefa21994387c4ab0588f57d93913f27ad70f",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "VISUAL.md": {
+      "bytes": 6225,
+      "sha256": "66aa0fadd643ee4cd0deda751af1f3ebc2cec0b77607eec61c9b2a4ee7d4a256",
+      "git_blob": "e3d3a430e942137a66d60a4ba5def7e4318f0b83",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "WINDOWS.md": {
+      "bytes": 47903,
+      "sha256": "c324a52d18cde6349c9f0cd2a2798130cfb34367cf70479ddff92fbb5814d6a7",
+      "git_blob": "10bc995f2e7a864d8ff78528a3ae2a96fa137bdb",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "WORKFLOW.md": {
+      "bytes": 15286,
+      "sha256": "82cc769fcbcf60e30f39ad6bbf318ddef7056b16014e31d4273629c759e47223",
+      "git_blob": "dc6e0509f871b78dba40de46a355587ca78c77da",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    }
+  },
+  "acceptance_reference": "../skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json",
+  "not_claimed": [
+    "GUI/background-input blocker repaired",
+    "Warm current session changed-payload refresh",
+    "Natural triggering or model advantage",
+    "Daemon or TCC permission readiness"
+  ]
+}
