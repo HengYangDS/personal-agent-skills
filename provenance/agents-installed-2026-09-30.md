@@ -400,11 +400,13 @@ detail. Each linked receipt owns full originals, exact inputs, failures and
 limits; a public owner report about private preservation is not an independent
 private-body inspection.
 
-The completed bounded source batch changes this progress document and one added
+The preceding completed source batch changed this progress document and one added
 OpenCode output-reference bullet in the existing complete `skill-stack-doctor`,
 with its lineage, reversible patch and full native evidence. All eight outcome
 identities, original evaluation rules, other complete Skills, native selections,
-recovery map and application/service/session state remain outside the edit.
+application/service/session state remained outside that edit. The following
+recovery-map correction is a separate exact two-field observation, not another
+Skill update or a new source pin.
 Current facts supersede old duplicated version/count prose explicitly;
 historical provider/commit/status records remain at their exact pinned scope.
 
@@ -425,6 +427,24 @@ and Manager fixture namespace are absent after 137 no-follow manifest-qualified
 removals; parents and foreign siblings are preserved. Generated native secret
 state was metadata-only, not read or hashed. No claim follows about general
 triggering, useful model completion or warm Hermes/Desktop refresh.
+
+The [original recovery-selection correction](skill-stack-doctor/native-three-current-maintenance-20261010/current-original-doctor-recovery-selection-20261011.json)
+updates only the doctor's existing map `selected_revision` and its evidence
+reference to the accepted `1946e0c` source. This records a moving-ref observation,
+not a changed immutable pin, source, package ID or consumer selection.
+Original Manager Git push and independent GitHub readback accept signed library
+commit `bc4f1f6`: the whole tree, all 2,066 tracked blob identities/modes and the
+complete 415,688-byte map agree. The full map preimage remains in native Git and
+the complete receipt. Current native rows, all 56 Agent records, all 723 literal
+links and full selected reads agree; all 2,275 public library files qualify with
+only the preceding accepted Skill delta and this map delta. Device-local backup
+identity is unchanged. Transport and caller failures are retained separately.
+All 39 complete public captures passed lossless roundtrip before exact no-follow
+retirement of those files and their one owned stage; its parent and foreign
+siblings remain. This immutable prepublication record does not assert its own
+source publication: the exact signed commit and affected remote readback belong
+to native Git/forge state and the existing conversation. No running-consumer
+refresh is inferred.
 
 A next action is executable only through the currently authorized native owner.
 Changed interface, runtime, source, input or owner delivery may justify a new
