@@ -1,0 +1,93 @@
+{
+  "status": "reviewed",
+  "reviewedAt": "2026-10-11T09:14:51.035537+00:00",
+  "reviewer": "Current Codex source review",
+  "language": "en",
+  "summary": "Scoped current-source review of three already-selected capabilities, not a whole-workstation audit or measured natural-trigger benchmark. All three full SKILL.md bodies were read. The principal risk is overlapping ownership of the same requested diagram or plan, not duplicate names. Preserve one semantic source and one user-requested output; do not start a map merely to discuss or maintain a Skill. Host instructions and untested running-session discovery remain outside the native evidence validator.",
+  "conclusions": [
+    {
+      "leftSkill": "archify",
+      "rightSkill": "mermaid-design-review",
+      "relation": "ordered",
+      "confidence": "high",
+      "scenario": "The user supplies an existing Mermaid diagram and asks for faithful rendered review; a separate interactive presentation is optional, not assumed.",
+      "impact": "Invoking Archify conversion first could replace the editable Mermaid source with another format and make rendering or visual-fidelity acceptance ambiguous.",
+      "rationale": "The Mermaid workflow explicitly preserves .mmd and its actual inspected render. Archify deliberately authors fresh typed JSON from Mermaid meaning rather than rendering Mermaid styling. Both are useful when their output ownership is separated.",
+      "evidence": [
+        {
+          "skill": "archify",
+          "path": ".agents/skills/archify/SKILL.md",
+          "digest": "66dfe99b35d7ceff95bcbdb00f138b8b3ec8094629acf69efba1eeda1013aaf3",
+          "quote": "Read Mermaid for topology and meaning, then author fresh Archify JSON; do not mechanically render Mermaid styling."
+        },
+        {
+          "skill": "mermaid-design-review",
+          "path": ".agents/skills/mermaid-design-review/SKILL.md",
+          "digest": "e123c541c258ad07fab5fb748be9a2e66c311324fcf64666b96728e14e2c4a8c",
+          "quote": "Keep the editable `.mmd` as the semantic source and inspect the actual render before approval. Archify or a hand-authored visual can be a separate presentation artifact, never an assumed Mermaid-equivalent replacement."
+        }
+      ],
+      "recommendation": "Run Mermaid Design Review for the requested source and inspected SVG/PNG first. Use Archify only when the user also requests the separately labeled interactive presentation; preserve all source relationships and report its independent verification."
+    },
+    {
+      "leftSkill": "birdview",
+      "rightSkill": "archify",
+      "relation": "ordered",
+      "confidence": "high",
+      "scenario": "The user asks to optimize real software module boundaries, review the proposals and optionally present the accepted architecture.",
+      "impact": "Independent concurrent authoring would duplicate maps or confuse the reviewed proposal with a implemented or approved design.",
+      "rationale": "Birdview owns source-grounded architectural review and displayed-plan confirmation in this scenario. Archify owns a typed presentation artifact and its own automated or requested visual gates; its successful rendering cannot grant implementation approval.",
+      "evidence": [
+        {
+          "skill": "birdview",
+          "path": ".agents/skills/birdview/SKILL.md",
+          "digest": "7cd09e004f34a9ffcd006643006f92842c1c7f2ae0cff6a393a7d1e9de9ce235",
+          "quote": "For requests to optimize architecture, review module boundaries or find architectural refactoring opportunities, follow [review-architecture.md](references/review-architecture.md) directly instead of the default full-project mapping workflow below; naming Birdview is not required."
+        },
+        {
+          "skill": "birdview",
+          "path": ".agents/skills/birdview/SKILL.md",
+          "digest": "7cd09e004f34a9ffcd006643006f92842c1c7f2ae0cff6a393a7d1e9de9ce235",
+          "quote": "The initial request to build/fix something or enable auto mode is not confirmation of a plan the user has not seen."
+        },
+        {
+          "skill": "archify",
+          "path": ".agents/skills/archify/SKILL.md",
+          "digest": "66dfe99b35d7ceff95bcbdb00f138b8b3ec8094629acf69efba1eeda1013aaf3",
+          "quote": "Create an interactive HTML diagram from typed JSON. Static output is the default; enable motion only when requested."
+        }
+      ],
+      "recommendation": "Use one Birdview review as the semantic owner. Do not run a second default full-project mapping workflow or create Archify output unless the user requests that extra presentation. Keep proposal, user approval, implementation and artifact checks distinct."
+    },
+    {
+      "leftSkill": "birdview",
+      "rightSkill": "mermaid-design-review",
+      "relation": "compatible",
+      "confidence": "high",
+      "scenario": "The user wants an existing Mermaid diagram reviewed for faithful rendering and appearance, without requesting architecture optimization, module-boundary review or another map.",
+      "impact": "No second architecture map is required; unnecessary Birdview activation would add work and an unrequested artifact.",
+      "rationale": "The task is owned by the Mermaid review route. Birdview preserves on-demand activation and explicitly says ordinary edits or discussion about the Skill do not request its review route. Compatibility is conditional on honoring that declared scope and host instructions, not proof of automatic selection.",
+      "evidence": [
+        {
+          "skill": "birdview",
+          "path": ".agents/skills/birdview/SKILL.md",
+          "digest": "7cd09e004f34a9ffcd006643006f92842c1c7f2ae0cff6a393a7d1e9de9ce235",
+          "quote": "Ordinary local refactors and discussion about implementing the skill do not request a review."
+        },
+        {
+          "skill": "birdview",
+          "path": ".agents/skills/birdview/SKILL.md",
+          "digest": "7cd09e004f34a9ffcd006643006f92842c1c7f2ae0cff6a393a7d1e9de9ce235",
+          "quote": "Merely discussing the skill does not request a map."
+        },
+        {
+          "skill": "mermaid-design-review",
+          "path": ".agents/skills/mermaid-design-review/SKILL.md",
+          "digest": "e123c541c258ad07fab5fb748be9a2e66c311324fcf64666b96728e14e2c4a8c",
+          "quote": "description: Use when authoring, converting, or reviewing a Mermaid diagram whose rendered semantic fidelity and visual quality matter."
+        }
+      ],
+      "recommendation": "Use Mermaid Design Review alone for that request. Invoke Birdview only if the user separately expands the task to architecture evaluation or an evidence-linked map."
+    }
+  ]
+}
