@@ -50,8 +50,14 @@ source qualification; semantic proof, feature join and installed task 1.5 remain
 open. Complete selector/manifest preservation is unproved: the earlier receipt
 retains Boolean fields but no exact pre/postimages. MEMORY's changed two-batch
 preview now returns HTTP 200 in 146.893 seconds, with eight source anchors and
-eight generated items reported in public evidence. Its quality, persistence and
-actual-consumer readback remain pending original-owner acceptance. The changed
+eight generated items. Its subsequent native production refresh now terminates
+as `content_written` in 221.502 seconds. Root verified six complete public
+receipts, their exact identities, counts, freshness and chronology. The existing
+reviewer approved the scoped production result; complete body and browser
+presentation are now distinguished: Root read and hash-verified the complete
+explicitly public native page body; browser and private preservation remain
+original-owner evidence, not independent Root live-UI/private-state acceptance.
+This does not qualify other pages, every Agent or the whole MEMORY program. The changed
 Graphify 0.9.86 and Phoenix 20.21.0 native package/use/cleanup batches retain their
 independent acceptance. ETHOS's native package-manager transition and canonical
 path activation remain qualified only at their isolated scope.
@@ -801,8 +807,52 @@ reservation are unchanged; logged usage is not full wire input, and two native
 logger inputs are truncated. The dry-run label `content_written` is not page
 persistence. Exact definition/content/history/source restoration and closed
 caller resources are reported; semantic review, production promotion and the
-complete actual-consumer readback remain unaccepted. This changed success does
+complete actual-consumer readback were not yet accepted at this preview stage. This changed success does
 not explain away the earlier internal continuation timeout.
+
+The later [scoped production terminal](/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/native-original-browser-diagnostics-and-source-actors-20261012T0241Z/native-two-batch-precise-production-20261012T0347Z-terminal-public.json)
+is now independently verified at its public receipt boundary: 3,526 bytes,
+SHA256 `49166acbf231b4877d530cc6419acb9177effb37512de5163dcdea954d3b0f59`.
+Root read all six complete submission, operation, persisted-readback,
+native-consumer, semantic-review and terminal public files and verified every
+size/hash/mode, exact operation identity and temporal ordering. Operation
+`8651522c-10f0-49fc-9a14-52c7099bf2c7` terminates as `content_written` in
+221.502 seconds for bank `coding-agent::projects`, page
+`kp-7e3a9ad5f47b471ca3c9e85910b83631`, model
+`mm-85e8f5ac1eca4e6da44b65163d820372`. The receipts agree on 2,463 characters,
+315 words, eight bullets/eight source IDs and freshness
+`2026-10-12T03:49:32.560618+00:00`. Early pending semantic/browser flags are
+historical checkpoints, not contradictions to the later original-owner review.
+
+The [exact Projects native-consumer receipt](/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/native-original-browser-diagnostics-and-source-actors-20261012T0241Z/native-two-batch-precise-production-20261012T0347Z-native-consumer-public.json)
+has 902 bytes and SHA256
+`2a1a6465711988dce8891f919dd28d34c2a45d002ea1a95864ec15bdd6478884`.
+It reports complete native body/freshness equality without rebinding Root's
+active HOME consumer. The latter resolves bank `coding-agent::yheng` and page
+`kp-afeccb3f00324b868459a81c8541c45d`; that same-named page is a distinct owner,
+not a stale Projects copy. No migration or overwrite is admitted by name.
+The later [complete native-page public output](/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/native-original-browser-diagnostics-and-source-actors-20261012T0241Z/native-two-batch-precise-production-20261012T0347Z-native-page-public.json)
+has 3,135 bytes and SHA256
+`e0d4f11ecd03aa268cd61e08d1fae5b3d5835e5a112a6caaac72a9497b840f54`.
+Root read the entire original body and independently verified exact bank/page,
+freshness, 2,463 characters, 2,477 UTF-8 bytes, 315 words, eight bullets and body
+SHA256 `ba4ddf942ff6d69166f88409e3c1db3796d99614ea52e110d18c18e07aeca448`.
+The body retains the ambiguous original clause, historical-versus-current
+qualifications, task-local actor/source ownership and distinct amendment scope.
+This qualifies the preserved complete native-consumer output, not another
+generation, fresh transport read, full live-wire capture or source comparisons
+against private originals. The original owner also published its scoped source
+record to local main at `42ab65d06b0ded488ca92a0e210ed14c071a3f19`; remote
+publication and signature acceptance are separate and not established here.
+Six original
+documents, 99 chunks, 357 facts, seven peer models, all 150 predecessor histories,
+one exact-predecessor history addition, existing provider/budgets/cron,
+authenticated browser presentation and closed caller resources are reported by
+the original owner, not independent private-state/UI proof by Root.
+The native logger clips requests above 50,000 characters and persisted traces
+omit tool-output bodies, so no full production live-wire proof is claimed.
+The earlier timeout's exact stalled await, other pages/banks, frozen history,
+long-term browser expiry and whole-program completion remain unqualified.
 
 #### Owner and next executable action
 
@@ -819,10 +869,13 @@ qualifications, and keep every-Agent behavioral adoption distinct.
 No generic MEMORY test, secret read, new bus or authentication retry is a
 prerequisite to the already accepted incident recovery.
 
-The changed two-batch preview is now terminal with HTTP 200 and original
-definition restoration reported. Its original owner now completes independent
-source-faithful review, native persistence and the complete registered-consumer
-readback; the public shape and source-ID checks are not that acceptance. Preserve
+The changed preview and production operation are terminal; do not regenerate
+them or replay their unchanged trials. Root has accepted the complete selected
+public native body and incorporated only that changed slice. The original owner
+finishes its remaining native source-integrity, publication/browser/history and
+consumer requirements; receipt metadata and a body read do not qualify the
+whole program or every Agent. Review at the next safe 12 October UTC active-work
+boundary. Preserve
 foreign siblings, all eight complete originals and every earlier failed receipt.
 Do not replay the old timeout, repeat dense synthetic controls, raise model
 budgets or supply a handwritten answer.
