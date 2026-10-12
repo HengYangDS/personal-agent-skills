@@ -1684,8 +1684,16 @@ recovery data remain intact. Original native backup
 25 changed complete bodies. Its original device identity remains unsigned.
 Current native counts are 234 Git, 49 import and two separately owned local
 entries; 82 of the 131 human imports now have qualified complete maintained
-sources/notices. Exact owned-workspace cleanup and final changed evidence
-publication remain pending.
+sources/notices. Binding, backup and complete failure/recovery evidence was
+signed and read back at `f9f471095c5a232360ff479159fd1b13bb8e04c7`; both changed
+complete bodies and all 3,930 tree/archive leaves agree. Exact no-follow cleanup
+removed 98 manifest-qualified files and 19 proved-empty directories, releasing
+494,309,512 regular bytes. The precise owned workspace is absent; all 66 unique
+complete text records, publisher originals, import predecessors and failed
+receipts remain in the existing source/Git owner. Parent and foreign sibling
+identities and modes remain unchanged. Final changed cleanup-state publication
+is verified through native Git/forge state and the existing conversation, not
+a recursively self-publishing receipt.
 
 SSH publication first refused the existing public key; the unchanged configured
 native HTTPS credential helper then published without key extraction, login,
@@ -1697,8 +1705,11 @@ or recovery-field change was added. No example execution, model download,
 dependency install, original formatting or GUI/model-benefit claim was made.
 Full source, failed assertions, corrections and current read evidence are in
 [the eight-source followthrough receipt](skill-stack-doctor/native-eight-complete-primary-orchestra-followthrough-20261013.json).
-The whole workstation goal remains active; this source repair does not replace
-the eight required outcome groups.
+This batch is closed at complete-source, same-ID binding, native full-read,
+original backup, complete remote readback and exact-cleanup boundaries. No live
+consumer deployment changed. The whole workstation goal remains active; the
+remaining 49 imports and other seven outcome groups are not completed by this
+source repair.
 
 ## Evaluation rules and primary/backup decisions
 
