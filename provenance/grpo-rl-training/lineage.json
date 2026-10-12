@@ -99,7 +99,19 @@
       "SKILL.md": "--- manual-import/SKILL.md\n+++ primary-original/SKILL.md\n@@ -4,11 +4,8 @@\n version: 1.0.0\n author: Orchestra Research\n license: MIT\n+tags: [Post-Training, Reinforcement Learning, GRPO, TRL, RLHF, Reward Modeling, Reasoning, DPO, PPO, Structured Output]\n dependencies: [transformers>=4.47.0, trl>=0.14.0, datasets>=3.2.0, peft>=0.14.0, torch]\n-metadata:\n-  hermes:\n-    tags: [Post-Training, Reinforcement Learning, GRPO, TRL, RLHF, Reward Modeling, Reasoning, DPO, PPO, Structured Output]\n-\n ---\n \n # GRPO/RL Training with TRL\n"
     },
     "forge_visibility": "Existing private authenticated native distribution; not anonymous public availability.",
-    "native_update": "Content-identical baseline local bind without sync, then same-ID original update; no-force same-ID remote Git binding after signed publication remains required."
+    "native_update": "Content-identical baseline local bind without sync, then same-ID original update; no-force same-ID remote Git binding after signed publication remains required.",
+    "accepted_native_source_binding": {
+      "skill_id": "32fadf02-ce5a-4099-97b9-0c6e0332ed3c",
+      "name": "grpo-rl-training",
+      "previous_source_type": "local",
+      "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/grpo-rl-training",
+      "clone_url": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/grpo-rl-training",
+      "branch": null,
+      "revision": "f5d816a496be77e30e2ed30a7622c32705cd5cad",
+      "content_changed": false,
+      "dry_run": false
+    }
   },
   "runtime_acceptance": {
     "representative_original_native_source_update_rollback_fixture": true,
@@ -109,8 +121,9 @@
     "running_GUI": false,
     "natural_model_triggering": false,
     "useful_model_task": false,
-    "remote_Git_maintenance": false,
-    "not_runtime_admission": "Original examples use exec for code rewards and refer to two undefined reward helpers; do not import or execute these files as part of source repair. Runtime exposure and production readiness remain unqualified; no vendor patch is admitted."
+    "remote_Git_maintenance": true,
+    "not_runtime_admission": "Original examples use exec for code rewards and refer to two undefined reward helpers; do not import or execute these files as part of source repair. Runtime exposure and production readiness remain unqualified; no vendor patch is admitted.",
+    "post_Git_exact_original_import_rollback_representative": true
   },
   "recovery": {
     "owner": "Original Manager native snapshots and complete retained original import",

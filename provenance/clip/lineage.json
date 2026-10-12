@@ -75,7 +75,19 @@
       "SKILL.md": "--- manual-import/SKILL.md\n+++ primary-original/SKILL.md\n@@ -4,11 +4,8 @@\n version: 1.0.0\n author: Orchestra Research\n license: MIT\n+tags: [Multimodal, CLIP, Vision-Language, Zero-Shot, Image Classification, OpenAI, Image Search, Cross-Modal Retrieval, Content Moderation]\n dependencies: [transformers, torch, pillow]\n-metadata:\n-  hermes:\n-    tags: [Multimodal, CLIP, Vision-Language, Zero-Shot, Image Classification, OpenAI, Image Search, Cross-Modal Retrieval, Content Moderation]\n-\n ---\n \n # CLIP - Contrastive Language-Image Pre-Training\n"
     },
     "forge_visibility": "Existing private authenticated native distribution; not anonymous public availability.",
-    "native_update": "Content-identical baseline local bind without sync, then same-ID original update; no-force same-ID remote Git binding after signed publication remains required."
+    "native_update": "Content-identical baseline local bind without sync, then same-ID original update; no-force same-ID remote Git binding after signed publication remains required.",
+    "accepted_native_source_binding": {
+      "skill_id": "642afde8-a8f8-414f-9b49-0e2a23c3c9fa",
+      "name": "clip",
+      "previous_source_type": "local",
+      "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/clip",
+      "clone_url": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/clip",
+      "branch": null,
+      "revision": "f5d816a496be77e30e2ed30a7622c32705cd5cad",
+      "content_changed": false,
+      "dry_run": false
+    }
   },
   "runtime_acceptance": {
     "representative_original_native_source_update_rollback_fixture": true,
@@ -85,8 +97,9 @@
     "running_GUI": false,
     "natural_model_triggering": false,
     "useful_model_task": false,
-    "remote_Git_maintenance": false,
-    "not_runtime_admission": "Original recipe models, optional dependencies, timing/probability and quality claims are not independently qualified; no install, model weight download or inference in this source-only batch."
+    "remote_Git_maintenance": true,
+    "not_runtime_admission": "Original recipe models, optional dependencies, timing/probability and quality claims are not independently qualified; no install, model weight download or inference in this source-only batch.",
+    "post_Git_exact_original_import_rollback_representative": true
   },
   "recovery": {
     "owner": "Original Manager native snapshots and complete retained original import",
