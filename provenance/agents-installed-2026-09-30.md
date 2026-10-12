@@ -1643,6 +1643,14 @@ bounded operation; elapsed time, another inventory or an unchanged failure do
 not. Unsupported required effects stay incomplete. Neither installation count,
 source tests, receipts, available tools nor a useful subset completes the goal.
 
+### Four complete primary Orchestra imports with preserved original recovery
+
+As of 13 October 2026, `clip`, `whisper`, `gguf-quantization` and `grpo-rl-training` use all unchanged original publisher files from Orchestra Research stable `v1.7.2` at `773a52944ba4747a18bd4ae9ade53fff041adcbc`, with the complete original MIT notice. The full authenticated immutable archive matched all 529 tree leaves. Hermes-import frontmatter differences are retained in untouched complete predecessor packages; GRPO gained its missing original reward-functions reference. Manual import describes your confirmed operation, not local authorship.
+
+The original Manager same-ID update and complete `markdown` reads passed for all four. One representative original native update/snapshot/exact-import rollback/full-source restoration passed; portable local/import snapshots require original content-identical source rebinds to restore omitted absolute references. All 285 IDs, 723 explicit deployment pairs and selected zero deployments/preset memberships remain unchanged. No original formatting, package shortening, model download, dependency install, example execution or deployment occurred.
+
+Signed source publication, no-force content-identical private-Git bindings, original native backup, complete remote readback and exact fixture/workspace cleanup remain required for this active batch. Source fidelity does not qualify model benefit, stable natural triggering, current API recipes or GUI use. The unchanged GRPO examples refer to undefined code reward helpers and unsandboxed example `exec`; current Whisper Python 3.12 and historical GGUF build/network examples remain runtime-unqualified and are not executed. Full records: [primary Orchestra source updates](skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json).
+
 ## Evaluation rules and primary/backup decisions
 
 The existing 4 October 2026 outcome, hard-requirement and experiment contract below is unchanged. Current descriptive choices follow it; complete original alternatives and dated outcomes remain pinned, not rewritten as current acceptance.

@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "package_name": "gguf-quantization",
+  "recorded_at_utc": "2026-10-12T21:36:15.922870+00:00",
+  "source_qualification": "Complete unchanged primary publisher stable source; retained Hermes-adapted human import is the predecessor, not local originality or proof of historical damage cause.",
+  "distribution": {
+    "repository": "Orchestra-Research/AI-Research-SKILLs",
+    "stable_tag": "v1.7.2",
+    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "tree": "eb544e88f08d76170d17050b10c18a317afd0314",
+    "subpath": "10-optimization/gguf",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "0a8cc60f3fea1ded6ddd8620d6f3394d39e883f0",
+        "bytes": 10320,
+        "sha256": "11016e03b2b53c9a981f1ef7df96b078daf9bc929126ccf36377b86bb7025224"
+      },
+      "references/advanced-usage.md": {
+        "mode": "100644",
+        "git_blob_oid": "de01fda246ac3dbaa6aa28c56db87a05782e3e40",
+        "bytes": 10887,
+        "sha256": "ee7ed3b7c06b393b85109d5aa4816cf7d6e6fd2f0a8fdbb90db5eb03ad301f88"
+      },
+      "references/troubleshooting.md": {
+        "mode": "100644",
+        "git_blob_oid": "3d5c579cb5375c311e1bea2ddc62cebfb6f2b24b",
+        "bytes": 8904,
+        "sha256": "a83f9df40a6db7857b4b3ce3a982da7e939680ee89079170d4d258392804e09c"
+      }
+    }
+  },
+  "import_predecessor": {
+    "manager_id": "84d7248a-86b7-450e-bcb3-5a06cd5a931f",
+    "physical_basename": "gguf-quantization",
+    "display_name": "gguf-quantization",
+    "source_ref": "/Users/yheng/.hermes/skills/mlops/inference/gguf",
+    "preserved_complete_path": "provenance/gguf-quantization/manual-import-predecessor",
+    "complete_manifest": [
+      {
+        "path": "SKILL.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 10345,
+        "sha256": "719b2bbe316df84d3e6fd98af969a4443ad54bfa15df3688bfc2577b529f5a5a",
+        "git_blob_oid": "21bb176c8f9b9e96dadf9a768d29fe8bdc593722"
+      },
+      {
+        "path": "references/advanced-usage.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 10887,
+        "sha256": "ee7ed3b7c06b393b85109d5aa4816cf7d6e6fd2f0a8fdbb90db5eb03ad301f88",
+        "git_blob_oid": "de01fda246ac3dbaa6aa28c56db87a05782e3e40"
+      },
+      {
+        "path": "references/troubleshooting.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 8904,
+        "sha256": "a83f9df40a6db7857b4b3ce3a982da7e939680ee89079170d4d258392804e09c",
+        "git_blob_oid": "3d5c579cb5375c311e1bea2ddc62cebfb6f2b24b"
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human confirmed manual Manager import; import/local is maintenance state and does not establish first authorship."
+  },
+  "notices": {
+    "Orchestra": {
+      "filename": "LICENSE.Orchestra",
+      "publisher_repository": "Orchestra-Research/AI-Research-SKILLs",
+      "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "bytes": 1095,
+      "git_blob_oid": "943d5753a5f02f9ef352ff8a1706f167004d6e6d",
+      "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/gguf-quantization",
+    "change": "Complete unchanged original publisher package and original applicable MIT notice; untouched human-import predecessor retained. No formatting, shortening, padding or example execution.",
+    "candidate_added_original_files": [],
+    "original_entry_changes": {
+      "SKILL.md": "--- manual-import/SKILL.md\n+++ primary-original/SKILL.md\n@@ -4,11 +4,8 @@\n version: 1.0.0\n author: Orchestra Research\n license: MIT\n+tags: [GGUF, Quantization, llama.cpp, CPU Inference, Apple Silicon, Model Compression, Optimization]\n dependencies: [llama-cpp-python>=0.2.0]\n-metadata:\n-  hermes:\n-    tags: [GGUF, Quantization, llama.cpp, CPU Inference, Apple Silicon, Model Compression, Optimization]\n-\n ---\n \n # GGUF - Quantization Format for llama.cpp\n"
+    },
+    "forge_visibility": "Existing private authenticated native distribution; not anonymous public availability.",
+    "native_update": "Content-identical baseline local bind without sync, then same-ID original update; no-force same-ID remote Git binding after signed publication remains required."
+  },
+  "runtime_acceptance": {
+    "representative_original_native_source_update_rollback_fixture": true,
+    "live_complete_native_markdown_read": true,
+    "live_native_update": true,
+    "all_selected_zero_deployments_preserved": true,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "remote_Git_maintenance": false,
+    "not_runtime_admission": "Original includes historical make commands and all-interface server examples; source fidelity does not qualify current llama.cpp execution, network exposure or changing selected models."
+  },
+  "recovery": {
+    "owner": "Original Manager native snapshots and complete retained original import",
+    "original_source_ref": "/Users/yheng/.hermes/skills/mlops/inference/gguf",
+    "native_recipe": "Use owned unexposed scope; restore exact original native snapshot, content-identically rebind original ref without sync, restore original import-type snapshot and native reindex. For complete local source restoration content-identically rebind full current source after snapshot because portable snapshots omit absolute refs. Never restore whole live library, reimport changed sources, bypass removal guards or force."
+  }
+}
