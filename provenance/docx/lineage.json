@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "package_name": "docx",
+  "recorded_at_utc": "2026-10-12T20:35:41.611196+00:00",
+  "source_qualification": "Complete unchanged current official Hermes distribution; source maintenance update, not proof of exclusive first authorship or historical damage cause.",
+  "distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_tag": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "subpath": "skills/productivity/docx",
+    "complete_tracked_files": {
+      "LICENSE": {
+        "mode": "100644",
+        "git_blob_oid": "0dddbf167070de3fd2f48f192feb198ac98d1f63"
+      },
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "78b2f4da43557a62f4ba20918468843ccc4ad3b4"
+      },
+      "references/revisions-and-comments.md": {
+        "mode": "100644",
+        "git_blob_oid": "022db1ac3c01885e2fffb564eb883b87a0d6ef4b"
+      },
+      "scripts/docx_comments.py": {
+        "mode": "100644",
+        "git_blob_oid": "0beeddde7d00f5e5620a682d7eabd35d0046a475"
+      },
+      "scripts/docx_common.py": {
+        "mode": "100644",
+        "git_blob_oid": "aa0808008cbbc47f7fff5b20c0f7630e33a675e6"
+      },
+      "scripts/docx_create.py": {
+        "mode": "100644",
+        "git_blob_oid": "ea507b941c1cc9300e65b0be2efee9f8bfc7ac72"
+      },
+      "scripts/docx_edit.py": {
+        "mode": "100644",
+        "git_blob_oid": "7b7804aa5c3b6349c7b7ffbefd89b561cca06120"
+      },
+      "scripts/docx_read.py": {
+        "mode": "100644",
+        "git_blob_oid": "4465f99be8182e774be408f51bcc2a79643aca1b"
+      },
+      "scripts/docx_revisions.py": {
+        "mode": "100644",
+        "git_blob_oid": "d50e00ae19938af9d44da498e693317cc5cf2d38"
+      },
+      "scripts/docx_template.py": {
+        "mode": "100644",
+        "git_blob_oid": "2b2db54a964dff1b422e5ba8129c791df5946db3"
+      },
+      "scripts/docx_validate.py": {
+        "mode": "100644",
+        "git_blob_oid": "27862bd3aba0efca31bc4e783a17a3e585adba0d"
+      },
+      "tests/test_docx_skill.py": {
+        "mode": "100644",
+        "git_blob_oid": "8476c4f502ac77929312548ce7254f2b9a113de8"
+      }
+    },
+    "complete_distribution_and_notices_manifest": [
+      {
+        "path": "LICENSE",
+        "bytes": 1070,
+        "sha256": "8aa3c7717d57a68490c31eef4b57b6887e892f0566ff866078ebd76113d357e2",
+        "git_blob_oid": "0dddbf167070de3fd2f48f192feb198ac98d1f63",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/docx/LICENSE"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 10395,
+        "sha256": "9678b14d5e7841d588b969f6a4696cd46bcc46c3e4ac1479edc7656a051aa5ff",
+        "git_blob_oid": "78b2f4da43557a62f4ba20918468843ccc4ad3b4",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/docx/SKILL.md"
+      },
+      {
+        "path": "references/revisions-and-comments.md",
+        "bytes": 3997,
+        "sha256": "cd861f6e9ea77767b1a5e2ec3f48dd620b0664811d8f204c59c61571b408e9ba",
+        "git_blob_oid": "022db1ac3c01885e2fffb564eb883b87a0d6ef4b",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/docx/references/revisions-and-comments.md"
+      },
+      {
+        "path": "scripts/docx_comments.py",
+        "bytes": 10640,
+        "sha256": "1ab18ff6d84532f64d0a640c079ad37bee2d0e8ee91db203c438e5a98a1a5871",
+        "git_blob_oid": "0beeddde7d00f5e5620a682d7eabd35d0046a475",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/docx/scripts/docx_comments.py"
+      },
+      {
+        "path": "scripts/docx_common.py",
+        "bytes": 3314,
+        "sha256": "2f25c7b13aa9f5f12d7ac14eabade638bf9b2dc6b8e54739f73fb42b68a27029",
+        "git_blob_oid": "aa0808008cbbc47f7fff5b20c0f7630e33a675e6",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/docx/scripts/docx_common.py"
+      },
+      {
+        "path": "scripts/docx_create.py",
+        "bytes": 6387,
+        "sha256": "8391869c97ab804374dddadff4fbebc060120c0b973d06133f84487cc2c442d5",
+        "git_blob_oid": "ea507b941c1cc9300e65b0be2efee9f8bfc7ac72",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/docx/scripts/docx_create.py"
+      },
+      {
+        "path": "scripts/docx_edit.py",
+        "bytes": 8619,
+        "sha256": "00feef0a58a318406077020a017dd0b2673daaef93e0bda81fa9437b237180ff",
+        "git_blob_oid": "7b7804aa5c3b6349c7b7ffbefd89b561cca06120",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/docx/scripts/docx_edit.py"
+      },
+      {
+        "path": "scripts/docx_read.py",
+        "bytes": 5405,
+        "sha256": "4760617eea1b17d648f7a46f6718c22ec4a76a359e8f0ee9f6ffe921df9129de",
+        "git_blob_oid": "4465f99be8182e774be408f51bcc2a79643aca1b",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/docx/scripts/docx_read.py"
+      },
+      {
+        "path": "scripts/docx_revisions.py",
+        "bytes": 4550,
+        "sha256": "d0eed5c718ebc8a0d7e9f8ae80fe22b19e922202ba57a936db28092f2031e15b",
+        "git_blob_oid": "d50e00ae19938af9d44da498e693317cc5cf2d38",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/docx/scripts/docx_revisions.py"
+      },
+      {
+        "path": "scripts/docx_template.py",
+        "bytes": 2482,
+        "sha256": "aed1b1db212b72995bd47a28e6c9928a4d02d7596615f1dadf12cd43a4f34219",
+        "git_blob_oid": "2b2db54a964dff1b422e5ba8129c791df5946db3",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/docx/scripts/docx_template.py"
+      },
+      {
+        "path": "scripts/docx_validate.py",
+        "bytes": 6153,
+        "sha256": "66c1d307e940803e1505002477ced7ac156524566f16d29913807443a8d8826c",
+        "git_blob_oid": "27862bd3aba0efca31bc4e783a17a3e585adba0d",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/docx/scripts/docx_validate.py"
+      },
+      {
+        "path": "tests/test_docx_skill.py",
+        "bytes": 21306,
+        "sha256": "fdd0735fdbfdadf51afd36c092edf579b4fa24239eec4c4b8b73de8c77f905ca",
+        "git_blob_oid": "8476c4f502ac77929312548ce7254f2b9a113de8",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/docx/tests/test_docx_skill.py"
+      }
+    ],
+    "whole_official_tree_parity_evidence": "../skill-stack-doctor/native-import-complete-maintenance-20261013.json#complete_public_records/official-tree.json"
+  },
+  "user_import": {
+    "manager_id": "049c7813-ea32-47f5-9d54-ba5a78df8c77",
+    "display_name_before": "docx",
+    "physical_basename": "docx",
+    "source_type": "import",
+    "source_ref": "/Users/yheng/.hermes/skills/.archive/docx",
+    "complete_predecessor": "manual-import-predecessor/",
+    "original_manifest": [
+      {
+        "path": "LICENSE",
+        "kind": "file",
+        "bytes": 1070,
+        "sha256": "8aa3c7717d57a68490c31eef4b57b6887e892f0566ff866078ebd76113d357e2",
+        "git_blob_oid": "0dddbf167070de3fd2f48f192feb198ac98d1f63",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "bytes": 10395,
+        "sha256": "9678b14d5e7841d588b969f6a4696cd46bcc46c3e4ac1479edc7656a051aa5ff",
+        "git_blob_oid": "78b2f4da43557a62f4ba20918468843ccc4ad3b4",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "references/revisions-and-comments.md",
+        "kind": "file",
+        "bytes": 3997,
+        "sha256": "cd861f6e9ea77767b1a5e2ec3f48dd620b0664811d8f204c59c61571b408e9ba",
+        "git_blob_oid": "022db1ac3c01885e2fffb564eb883b87a0d6ef4b",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/docx_comments.py",
+        "kind": "file",
+        "bytes": 10655,
+        "sha256": "6687c2f8b8e4cdd2ea9d70da668417e8c26f30dead2b1a4b7bda07e34fbf67cf",
+        "git_blob_oid": "958b337b5e8c2977f3139a1d165125a39b3cd22d",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/docx_common.py",
+        "kind": "file",
+        "bytes": 3364,
+        "sha256": "5f915ce8138d19344f80b218b3e81aac8332dc6b560774a6f2a9757f4fc2eaea",
+        "git_blob_oid": "2745153a374d984dbccf820de20620c9d50e0e74",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/docx_create.py",
+        "kind": "file",
+        "bytes": 6387,
+        "sha256": "8391869c97ab804374dddadff4fbebc060120c0b973d06133f84487cc2c442d5",
+        "git_blob_oid": "ea507b941c1cc9300e65b0be2efee9f8bfc7ac72",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/docx_edit.py",
+        "kind": "file",
+        "bytes": 8619,
+        "sha256": "00feef0a58a318406077020a017dd0b2673daaef93e0bda81fa9437b237180ff",
+        "git_blob_oid": "7b7804aa5c3b6349c7b7ffbefd89b561cca06120",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/docx_read.py",
+        "kind": "file",
+        "bytes": 5405,
+        "sha256": "4760617eea1b17d648f7a46f6718c22ec4a76a359e8f0ee9f6ffe921df9129de",
+        "git_blob_oid": "4465f99be8182e774be408f51bcc2a79643aca1b",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/docx_revisions.py",
+        "kind": "file",
+        "bytes": 4571,
+        "sha256": "0b835b76b86a1a7bf607c7724a09a71af788cacec48058ae99b04dba6950b938",
+        "git_blob_oid": "70aff3056922419ef1fbfa348a44f274eab6be54",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/docx_template.py",
+        "kind": "file",
+        "bytes": 2482,
+        "sha256": "aed1b1db212b72995bd47a28e6c9928a4d02d7596615f1dadf12cd43a4f34219",
+        "git_blob_oid": "2b2db54a964dff1b422e5ba8129c791df5946db3",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/docx_validate.py",
+        "kind": "file",
+        "bytes": 6200,
+        "sha256": "64d4197ac4aa555384efaefa1cc392a863e2d05489acc04776c33ab1a591d024",
+        "git_blob_oid": "91350a447546cc36896fdfe214676379e6451545",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "tests/test_docx_skill.py",
+        "kind": "file",
+        "bytes": 21267,
+        "sha256": "a6e5ef3595d2168b15a655c366dcebbcc3e2ced73a0e2e5f741c626148c8566d",
+        "git_blob_oid": "cb5c6aea82ad163de860d908b7ef46ce339e25f2",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human explicitly confirmed manual Manager import; maintenance/import type does not establish original authorship."
+  },
+  "notices": {
+    "Hermes": {
+      "bytes": 1070,
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "publisher_repository": "NousResearch/hermes-agent",
+      "commit": "71d34bad1045610252eda02ee79549436896e784"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/docx",
+    "change": "Preserve complete unchanged stable publisher sources and full original notices; retain exact untouched user-import predecessor, IDs and explicit choices. No original formatting, shortening, padding or example execution.",
+    "added_original_resources": [],
+    "native_update": "Content-identical baseline local bind without sync followed by same-ID original update; public content-identical no-force Git source bind after signed publication.",
+    "source_currency": "Hermes stable v0.21.7 distribution, not primary-software runtime version or all-running-consumer refresh."
+  },
+  "runtime_acceptance": {
+    "native_complete_source_read_in_fixture": true,
+    "exact_original_import_rollback_and_complete_restoration_in_fixture": true,
+    "live_native_update": true,
+    "public_Git_maintenance": false,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false
+  },
+  "recovery": {
+    "owner": "Original Manager snapshots and complete retained import preimage",
+    "original_source_ref": "/Users/yheng/.hermes/skills/.archive/docx",
+    "native_recipe": "In owned unexposed scope restore original snapshot; bind content-identical original source via original install --local without sync; restore original import-type snapshot and native reindex; verify exact ID/display name/type/ref/files/modes/choices. Never restore whole live library or force."
+  }
+}

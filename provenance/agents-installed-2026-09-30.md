@@ -146,6 +146,29 @@ packages: 48 of 131 human imports now have qualified complete sources, notices
 and native Git maintenance. This is not a deployed useful task, natural
 triggering or running-GUI proof; those consumer requirements remain open.
 
+The next 22 human-imported candidates now use complete unchanged current Hermes
+stable v0.21.7 sources and full original notices. Original Manager 1.41.0 kept
+every ID, physical basename, preset/tag and explicit consumer choice through
+content-identical baseline binding and same-ID updates. The unexposed native
+fixture also recovered all 22 exact import types, original refs, display names,
+complete predecessor files/modes and zero selections, then restored the full
+current sources. All new native entries read back completely. The old
+`hermes-agent` is now the publisher's full 22-file progressive-disclosure package,
+not a locally shortened card; its 19 missing original references/templates and
+`subagent-driven-development`'s two original references are included unchanged.
+Complete old imports remain under each package's existing provenance owner;
+current source differences are not attributed to damage without evidence.
+[Complete stable-source update evidence](skill-stack-doctor/native-import-stable-source-updates-20261013.json)
+retains original failed caller assumptions and accepted native results. All
+285 IDs, 723 explicit deployment pairs, 751 current literal immediate links and
+263 other complete packages' bytes/modes/owners are preserved. The new current
+link inventory includes three native/foreign additions since the preceding
+748-link checkpoint; those additions are preserved, not claimed as this task's
+deployments. These 22 candidates remain undeployed and outside all presets.
+Source publication, no-force public Git maintenance, post-Git recovery, original
+backup and exact cleanup are the next same-batch acceptance, not yet completed.
+Running GUI, useful model tasks and natural triggering remain unproved.
+
 `research-paper-writing` remains complete and unchanged. Its two legacy algorithm
 files are now proved byte-identical to the current original ICML 2026 style ZIP;
 that ZIP contains no applicable license or corresponding-source notice. CTAN's

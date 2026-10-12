@@ -1,0 +1,13 @@
+--- manual-import/opencode/SKILL.md
++++ 71d34bad1045610252eda02ee79549436896e784/skills/autonomous-ai-agents/opencode/SKILL.md
+@@ -166,8 +166,8 @@
+ Use separate workdirs/worktrees to avoid collisions:
+ 
+ ```
+-terminal(command="opencode run 'Fix issue #101 and commit'", workdir="/tmp/issue-101", background=true, pty=true)
+-terminal(command="opencode run 'Add parser regression tests and commit'", workdir="/tmp/issue-102", background=true, pty=true)
++terminal(command="opencode run 'Fix issue #101 and commit'", workdir="~/.hermes/cache/scratch/issue-101", background=true, pty=true)
++terminal(command="opencode run 'Add parser regression tests and commit'", workdir="~/.hermes/cache/scratch/issue-102", background=true, pty=true)
+ process(action="list")
+ ```
+ 

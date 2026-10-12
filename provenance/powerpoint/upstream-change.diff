@@ -1,0 +1,80 @@
+--- manual-import/powerpoint/scripts/pptx_edit.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/powerpoint/scripts/pptx_edit.py
+@@ -213,7 +213,7 @@
+     for shape in slide.shapes:
+         if (shape.shape_type == MSO_SHAPE_TYPE.PICTURE
+                 and shape.name == shape_name):
+-            image_part, rid = slide.part.get_or_add_image_part(new_path)
++            _image_part, rid = slide.part.get_or_add_image_part(new_path)
+             blip = shape._element.blipFill.blip
+             blip.set(R_EMBED + "embed", rid)
+             return True
+--- manual-import/powerpoint/scripts/pptx_from_template.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/powerpoint/scripts/pptx_from_template.py
+@@ -23,7 +23,7 @@
+     from pptx_edit import replace_text  # same scripts/ directory
+     total = 0
+     for token, value in values.items():
+-        total += replace_text(prs, "{{%s}}" % token, str(value))
++        total += replace_text(prs, f"{{{{{token}}}}}", str(value))
+     return total
+ 
+ 
+--- manual-import/powerpoint/scripts/pptx_render.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/powerpoint/scripts/pptx_render.py
+@@ -50,7 +50,7 @@
+             [soffice, "--headless", "--convert-to", "pdf",
+              "--outdir", tmp, pptx_path],
+             capture_output=True, text=True, encoding="utf-8",
+-            errors="replace", timeout=300)
++            errors="replace", timeout=300, check=False)
+         pdfs = glob.glob(os.path.join(tmp, "*.pdf"))
+         if proc.returncode != 0 or not pdfs:
+             raise SystemExit(f"soffice PDF conversion failed: {proc.stderr}")
+@@ -59,7 +59,7 @@
+         proc = subprocess.run(
+             [splitter, "-png", "-r", str(dpi), pdf, out_prefix],
+             capture_output=True, text=True, encoding="utf-8",
+-            errors="replace", timeout=300)
++            errors="replace", timeout=300, check=False)
+         if proc.returncode != 0:
+             raise SystemExit(f"{os.path.basename(splitter)} failed: "
+                              f"{proc.stderr}")
+--- manual-import/powerpoint/tests/test_powerpoint_skill.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/powerpoint/tests/test_powerpoint_skill.py
+@@ -18,7 +18,7 @@
+     env = dict(os.environ, LC_ALL="C", PYTHONIOENCODING="utf-8")
+     proc = subprocess.run(
+         [sys.executable, os.path.join(SCRIPTS, script), *args],
+-        capture_output=True, text=True, encoding="utf-8", env=env)
++        capture_output=True, text=True, encoding="utf-8", env=env, check=False)
+     assert proc.returncode == 0, f"{script} failed: {proc.stderr}"
+     return json.loads(proc.stdout)
+ 
+@@ -231,7 +231,7 @@
+         "YPj/HwADAgH/p5UronAAAAAASUVORK5CYII=")
+     blue_path = workdir / "blue.png"
+     blue_path.write_bytes(blue)
+-    outline = run("pptx_read.py", deck)
++    run("pptx_read.py", deck)
+     # find picture shape name via python-pptx directly
+     sys.path.insert(0, SCRIPTS)
+     from pptx import Presentation
+@@ -253,7 +253,7 @@
+                    "pptx_from_template.py"):
+         proc = subprocess.run(
+             [sys.executable, os.path.join(SCRIPTS, script), "--help"],
+-            capture_output=True, text=True, encoding="utf-8")
++            capture_output=True, text=True, encoding="utf-8", check=False)
+         assert proc.returncode == 0 and "usage" in proc.stdout.lower()
+ 
+ 
+@@ -266,7 +266,7 @@
+     env = dict(os.environ, LC_ALL="C", PYTHONIOENCODING="utf-8")
+     return subprocess.run(
+         [sys.executable, os.path.join(SCRIPTS, script), *args],
+-        capture_output=True, text=True, encoding="utf-8", env=env)
++        capture_output=True, text=True, encoding="utf-8", env=env, check=False)
+ 
+ 
+ def test_render_all_slides(workdir):

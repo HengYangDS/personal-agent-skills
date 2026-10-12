@@ -1,0 +1,103 @@
+--- manual-import/docx/scripts/docx_comments.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/docx/scripts/docx_comments.py
+@@ -158,7 +158,7 @@
+     root = _comments_root(doc)
+     if root is None:
+         root = etree.fromstring(
+-            f'<w:comments xmlns:w="{W}"/>'.encode("utf-8"))
++            f'<w:comments xmlns:w="{W}"/>'.encode())
+         from docx.opc.packuri import PackURI
+         from docx.opc.part import Part
+         blob = etree.tostring(root, xml_declaration=True,
+@@ -175,7 +175,7 @@
+                                   encoding="UTF-8", standalone=True)
+         part.__class__ = type("CommentsXmlPart", (Part,),
+                               {"blob": property(lambda self: _blob(self))})
+-    now = _dt.datetime.now(_dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
++    now = _dt.datetime.now(_dt.UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+     comment = etree.SubElement(root, q("comment"))
+     comment.set(q("id"), cid)
+     comment.set(q("author"), author)
+@@ -257,7 +257,7 @@
+         return 0
+ 
+     if args.cmd == "add":
+-        para, runs = find_anchor_runs(doc, args.target)
++        _para, runs = find_anchor_runs(doc, args.target)
+         if not runs:
+             print(json.dumps({"ok": False,
+                               "error": f"target not found: {args.target}"}))
+--- manual-import/docx/scripts/docx_common.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/docx/scripts/docx_common.py
+@@ -19,8 +19,7 @@
+ 
+ 
+ def _iter_container(container):
+-    for para in container.paragraphs:
+-        yield para
++    yield from container.paragraphs
+     for table in container.tables:
+         yield from _iter_table(table)
+ 
+@@ -28,8 +27,7 @@
+ def _iter_table(table):
+     for row in table.rows:
+         for cell in row.cells:
+-            for para in cell.paragraphs:
+-                yield para
++            yield from cell.paragraphs
+             for nested in cell.tables:
+                 yield from _iter_table(nested)
+ 
+--- manual-import/docx/scripts/docx_revisions.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/docx/scripts/docx_revisions.py
+@@ -47,8 +47,7 @@
+ def _iter_revision_elements(doc):
+     """Yield every w:ins / w:del element across body, headers, footers."""
+     for root in iter_part_roots(doc):
+-        for el in root.iter(INS, DEL):
+-            yield el
++        yield from root.iter(INS, DEL)
+ 
+ 
+ def _rev_text(el) -> str:
+--- manual-import/docx/scripts/docx_validate.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/docx/scripts/docx_validate.py
+@@ -135,7 +135,7 @@
+     try:
+         from docx import Document
+         Document(path)
+-    except Exception as exc:  # noqa: BLE001 - triage tool, report anything
++    except Exception as exc:
+         _issue(issues, "error", "python-docx-open-failed", str(exc))
+ 
+     ok = not any(i["severity"] == "error" for i in issues)
+--- manual-import/docx/tests/test_docx_skill.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/docx/tests/test_docx_skill.py
+@@ -43,7 +43,7 @@
+     env["PYTHONIOENCODING"] = "utf-8"
+     proc = subprocess.run(
+         [sys.executable, str(SCRIPTS / script), *map(str, args)],
+-        capture_output=True, env=env)
++        capture_output=True, env=env, check=False)
+     assert proc.returncode == 0, proc.stderr.decode("utf-8", "replace")
+     return json.loads(proc.stdout.decode("utf-8"))
+ 
+@@ -228,7 +228,7 @@
+         proc = subprocess.run(
+             [sys.executable, str(SCRIPTS / "docx_template.py"), str(tpl),
+              str(values), str(workdir / "out2.docx"), "--strict"],
+-            capture_output=True, env=env)
++            capture_output=True, env=env, check=False)
+         assert proc.returncode == 1
+         payload = json.loads(proc.stdout.decode("utf-8"))
+         assert payload["unfilled_tokens"] == ["gone"]
+@@ -247,7 +247,7 @@
+     env = dict(os.environ, LC_ALL="C", PYTHONIOENCODING="utf-8")
+     return subprocess.run(
+         [sys.executable, str(SCRIPTS / script), *map(str, args)],
+-        capture_output=True, env=env)
++        capture_output=True, env=env, check=False)
+ 
+ 
+ def _add_ins(para, rev_id: int, text: str, author="Editor"):

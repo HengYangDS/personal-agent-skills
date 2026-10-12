@@ -1,0 +1,41 @@
+--- manual-import/grounded-citations/scripts/_hermes_home.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/research/grounded-citations/scripts/_hermes_home.py
+@@ -14,7 +14,7 @@
+ from pathlib import Path
+ 
+ try:
+-    from hermes_constants import get_hermes_home as get_hermes_home
++    from hermes_constants import get_hermes_home
+ except (ModuleNotFoundError, ImportError):
+ 
+     def get_hermes_home() -> Path:
+--- manual-import/grounded-citations/scripts/sources.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/research/grounded-citations/scripts/sources.py
+@@ -41,7 +41,7 @@
+ from typing import Any, Iterable
+ 
+ sys.path.insert(0, str(Path(__file__).resolve().parent))
+-from _hermes_home import get_hermes_home  # noqa: E402
++from _hermes_home import get_hermes_home
+ 
+ SCHEMA_VERSION = 1
+ 
+@@ -118,7 +118,7 @@
+         self.timeout = timeout
+         self.fd: int | None = None
+ 
+-    def __enter__(self) -> "_LedgerLock":
++    def __enter__(self) -> _LedgerLock:
+         self.lock_path.parent.mkdir(parents=True, exist_ok=True)
+         deadline = time.monotonic() + self.timeout
+         while True:
+@@ -304,8 +304,7 @@
+             key = f"source{s['id']}"
+             title = s.get("title") or s["url"]
+             lines.append(
+-                "@misc{%s,\n  title = {%s},\n  howpublished = {\\url{%s}},\n  note = {Accessed %s}\n}"
+-                % (key, title, s["url"], s.get("accessed", ""))
++                "@misc{{{},\n  title = {{{}}},\n  howpublished = {{\\url{{{}}}}},\n  note = {{Accessed {}}}\n}}".format(key, title, s["url"], s.get("accessed", ""))
+             )
+         return "\n".join(lines)
+     if style == "footnotes":

@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "package_name": "pdf-2",
+  "recorded_at_utc": "2026-10-12T20:35:41.690064+00:00",
+  "source_qualification": "Complete unchanged current official Hermes distribution; source maintenance update, not proof of exclusive first authorship or historical damage cause.",
+  "distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_tag": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "subpath": "skills/productivity/pdf",
+    "complete_tracked_files": {
+      "LICENSE": {
+        "mode": "100644",
+        "git_blob_oid": "0dddbf167070de3fd2f48f192feb198ac98d1f63"
+      },
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "26e357f93a0784bb4c6928d1a0f4a7a28a0a6475"
+      },
+      "references/forms.md": {
+        "mode": "100644",
+        "git_blob_oid": "155c15c73901d2fa8b799b0c4365660a44a73d15"
+      },
+      "references/nano-pdf-editing.md": {
+        "mode": "100644",
+        "git_blob_oid": "44ecde5d906e4b134503de9431a8f1f6bddfad8d"
+      },
+      "references/ocr-extraction.md": {
+        "mode": "100644",
+        "git_blob_oid": "416fb6cfeaa5c00c324b7f63a4d32f1c208a0df1"
+      },
+      "scripts/_raster.py": {
+        "mode": "100644",
+        "git_blob_oid": "a38c9b9aaad727247c8ba8fc9687a45d4be5ee7c"
+      },
+      "scripts/extract_marker.py": {
+        "mode": "100644",
+        "git_blob_oid": "044eda22b07843888e2ad1a0692b1da7cf9e858b"
+      },
+      "scripts/extract_pymupdf.py": {
+        "mode": "100644",
+        "git_blob_oid": "0edc2bd51feccf51e0a27b23e18a0d36a106b3a0"
+      },
+      "scripts/pdf_create.py": {
+        "mode": "100644",
+        "git_blob_oid": "1b8be755e53a8102a2ade5a5b1a5d286214f285e"
+      },
+      "scripts/pdf_fill_form.py": {
+        "mode": "100644",
+        "git_blob_oid": "ad0407f9b82f5c67ec6fc197d296095fcf8d4951"
+      },
+      "scripts/pdf_form_layout.py": {
+        "mode": "100644",
+        "git_blob_oid": "ed5e5a88b0cd2258aec72a142ddfe9f87dd09cfc"
+      },
+      "scripts/pdf_make_form.py": {
+        "mode": "100644",
+        "git_blob_oid": "7ee6a551262cf80d61819dd9c6d16f445948f657"
+      },
+      "scripts/pdf_merge.py": {
+        "mode": "100644",
+        "git_blob_oid": "af628768256944c8695f1bc1c7554101b6fc4df9"
+      },
+      "scripts/pdf_meta.py": {
+        "mode": "100644",
+        "git_blob_oid": "005a142f5d7bdb840386b2b6e1fa15a46c1284b2"
+      },
+      "scripts/pdf_page_image.py": {
+        "mode": "100644",
+        "git_blob_oid": "eeecdc8f7b0acc6071c3dd267ecb977a5c2d4849"
+      },
+      "scripts/pdf_read.py": {
+        "mode": "100644",
+        "git_blob_oid": "208785863ab2a1030abfae50bf89cc4d1ecde64e"
+      },
+      "scripts/pdf_secure.py": {
+        "mode": "100644",
+        "git_blob_oid": "e6644be9ff770b14d85c9f93ca4bdaf5db612d09"
+      },
+      "scripts/pdf_split.py": {
+        "mode": "100644",
+        "git_blob_oid": "d9bca751de4c946bc3d0644d53f1b376d3761206"
+      },
+      "scripts/pdf_stamp.py": {
+        "mode": "100644",
+        "git_blob_oid": "f346f60a9f1170b0c061f0107c6ad6cff40d6c54"
+      },
+      "scripts/pdf_watermark.py": {
+        "mode": "100644",
+        "git_blob_oid": "472b5411ab6eb0c7b27cd4201185ce6737d618a6"
+      },
+      "tests/test_pdf_skill.py": {
+        "mode": "100644",
+        "git_blob_oid": "aaff9f5c1097bdf2cbcf296909c59ca6379999d8"
+      }
+    },
+    "complete_distribution_and_notices_manifest": [
+      {
+        "path": "LICENSE",
+        "bytes": 1070,
+        "sha256": "8aa3c7717d57a68490c31eef4b57b6887e892f0566ff866078ebd76113d357e2",
+        "git_blob_oid": "0dddbf167070de3fd2f48f192feb198ac98d1f63",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/LICENSE"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 12489,
+        "sha256": "c16b9c159a3a0b49353bfcd10c498b02aef3d319207b1019aa7dc8db129d06ab",
+        "git_blob_oid": "26e357f93a0784bb4c6928d1a0f4a7a28a0a6475",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/SKILL.md"
+      },
+      {
+        "path": "references/forms.md",
+        "bytes": 3950,
+        "sha256": "471517e0b154fb765d04416f089b7e999103804b964a84675af49e2d53ee8da0",
+        "git_blob_oid": "155c15c73901d2fa8b799b0c4365660a44a73d15",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/references/forms.md"
+      },
+      {
+        "path": "references/nano-pdf-editing.md",
+        "bytes": 1342,
+        "sha256": "2f0b15bd1ebbd45cf37ed257723ad63aa70b623b97f5242c886c14f8968cd773",
+        "git_blob_oid": "44ecde5d906e4b134503de9431a8f1f6bddfad8d",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/references/nano-pdf-editing.md"
+      },
+      {
+        "path": "references/ocr-extraction.md",
+        "bytes": 5615,
+        "sha256": "1bba1451fbaa50842890e7b75a1ad226dfe9791619cb4df3d705e2a38b606da6",
+        "git_blob_oid": "416fb6cfeaa5c00c324b7f63a4d32f1c208a0df1",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/references/ocr-extraction.md"
+      },
+      {
+        "path": "scripts/_raster.py",
+        "bytes": 2613,
+        "sha256": "29b3544d56ab6217f3e4e1ed50fb4415212f8fa5503100c3dce2addf82ecbff4",
+        "git_blob_oid": "a38c9b9aaad727247c8ba8fc9687a45d4be5ee7c",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/_raster.py"
+      },
+      {
+        "path": "scripts/extract_marker.py",
+        "bytes": 3458,
+        "sha256": "a115ee1da5b88f7ab61c480ef9efb2b371350bed8f1cface7668898ba80aae38",
+        "git_blob_oid": "044eda22b07843888e2ad1a0692b1da7cf9e858b",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/extract_marker.py"
+      },
+      {
+        "path": "scripts/extract_pymupdf.py",
+        "bytes": 3671,
+        "sha256": "784d233ee9849ce78cddc8253c87172c06a0b62c41aff7215fd97b77766babc8",
+        "git_blob_oid": "0edc2bd51feccf51e0a27b23e18a0d36a106b3a0",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/extract_pymupdf.py"
+      },
+      {
+        "path": "scripts/pdf_create.py",
+        "bytes": 4562,
+        "sha256": "2a7a7c06c608e82cc11684bb67ff9cdb3bf8cbe6df38c6f4b1096dd2686f993c",
+        "git_blob_oid": "1b8be755e53a8102a2ade5a5b1a5d286214f285e",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/pdf_create.py"
+      },
+      {
+        "path": "scripts/pdf_fill_form.py",
+        "bytes": 3887,
+        "sha256": "d66d504d7f7fcb85c28881065c47dfbc6ac9b47294471531a7f013178c72a1ad",
+        "git_blob_oid": "ad0407f9b82f5c67ec6fc197d296095fcf8d4951",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/pdf_fill_form.py"
+      },
+      {
+        "path": "scripts/pdf_form_layout.py",
+        "bytes": 7131,
+        "sha256": "f654e386a8b1e5a26a1530b16d36177310dd48c6cb589ec6cf3dc1898a8ccdf9",
+        "git_blob_oid": "ed5e5a88b0cd2258aec72a142ddfe9f87dd09cfc",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/pdf_form_layout.py"
+      },
+      {
+        "path": "scripts/pdf_make_form.py",
+        "bytes": 5988,
+        "sha256": "a194791f2d6504da9e629976620ac227a18a6ea14784d428c4cf4f57fafd6c3d",
+        "git_blob_oid": "7ee6a551262cf80d61819dd9c6d16f445948f657",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/pdf_make_form.py"
+      },
+      {
+        "path": "scripts/pdf_merge.py",
+        "bytes": 1686,
+        "sha256": "c1cf231f73b02790069227a4f711475b4b329c91e30e77826f24c05935674248",
+        "git_blob_oid": "af628768256944c8695f1bc1c7554101b6fc4df9",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/pdf_merge.py"
+      },
+      {
+        "path": "scripts/pdf_meta.py",
+        "bytes": 4458,
+        "sha256": "989c2564bb31d8b20abd53a4d7f86a603c930bd868e0201ad4cdec92d5487460",
+        "git_blob_oid": "005a142f5d7bdb840386b2b6e1fa15a46c1284b2",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/pdf_meta.py"
+      },
+      {
+        "path": "scripts/pdf_page_image.py",
+        "bytes": 3589,
+        "sha256": "40ad843fd50bd6bd91af1fd53de1cff1faf885921294afd304d0abf0fe93e4e2",
+        "git_blob_oid": "eeecdc8f7b0acc6071c3dd267ecb977a5c2d4849",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/pdf_page_image.py"
+      },
+      {
+        "path": "scripts/pdf_read.py",
+        "bytes": 5895,
+        "sha256": "7d623cbbb6319f9f161dd769972250b08c426c291ed0af1a8304bec20437bfb2",
+        "git_blob_oid": "208785863ab2a1030abfae50bf89cc4d1ecde64e",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/pdf_read.py"
+      },
+      {
+        "path": "scripts/pdf_secure.py",
+        "bytes": 2679,
+        "sha256": "65d0ba6733cb945e6147e4b46e0b6db0816096440b0f4fe24cc953307805e01b",
+        "git_blob_oid": "e6644be9ff770b14d85c9f93ca4bdaf5db612d09",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/pdf_secure.py"
+      },
+      {
+        "path": "scripts/pdf_split.py",
+        "bytes": 3045,
+        "sha256": "1e3d8f8e9aa8aa5445f8587e402e3bab65c785eb5b4aea120bc5b6216cb57cba",
+        "git_blob_oid": "d9bca751de4c946bc3d0644d53f1b376d3761206",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/pdf_split.py"
+      },
+      {
+        "path": "scripts/pdf_stamp.py",
+        "bytes": 5779,
+        "sha256": "e3bf6e29634be35ff99fee8a21a3e5f4f610298cb158942496d0949f0a941390",
+        "git_blob_oid": "f346f60a9f1170b0c061f0107c6ad6cff40d6c54",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/pdf_stamp.py"
+      },
+      {
+        "path": "scripts/pdf_watermark.py",
+        "bytes": 1852,
+        "sha256": "d903977ee37194ad18bba205d2d96eefbbe6670519bcd8ae285f619645005ae2",
+        "git_blob_oid": "472b5411ab6eb0c7b27cd4201185ce6737d618a6",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/scripts/pdf_watermark.py"
+      },
+      {
+        "path": "tests/test_pdf_skill.py",
+        "bytes": 17440,
+        "sha256": "3715252149b888c87b5d17d1cc683a52f0951da782dbfa56147a3a99f762efb8",
+        "git_blob_oid": "aaff9f5c1097bdf2cbcf296909c59ca6379999d8",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/pdf/tests/test_pdf_skill.py"
+      }
+    ],
+    "whole_official_tree_parity_evidence": "../skill-stack-doctor/native-import-complete-maintenance-20261013.json#complete_public_records/official-tree.json"
+  },
+  "user_import": {
+    "manager_id": "bb42e2fe-a4b4-45de-aa8c-3681c602600d",
+    "display_name_before": "pdf",
+    "physical_basename": "pdf-2",
+    "source_type": "import",
+    "source_ref": "/Users/yheng/.hermes/skills/.archive/pdf",
+    "complete_predecessor": "manual-import-predecessor/",
+    "original_manifest": [
+      {
+        "path": "LICENSE",
+        "kind": "file",
+        "bytes": 1070,
+        "sha256": "8aa3c7717d57a68490c31eef4b57b6887e892f0566ff866078ebd76113d357e2",
+        "git_blob_oid": "0dddbf167070de3fd2f48f192feb198ac98d1f63",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "bytes": 12489,
+        "sha256": "c16b9c159a3a0b49353bfcd10c498b02aef3d319207b1019aa7dc8db129d06ab",
+        "git_blob_oid": "26e357f93a0784bb4c6928d1a0f4a7a28a0a6475",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "references/forms.md",
+        "kind": "file",
+        "bytes": 3950,
+        "sha256": "471517e0b154fb765d04416f089b7e999103804b964a84675af49e2d53ee8da0",
+        "git_blob_oid": "155c15c73901d2fa8b799b0c4365660a44a73d15",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "references/nano-pdf-editing.md",
+        "kind": "file",
+        "bytes": 1342,
+        "sha256": "2f0b15bd1ebbd45cf37ed257723ad63aa70b623b97f5242c886c14f8968cd773",
+        "git_blob_oid": "44ecde5d906e4b134503de9431a8f1f6bddfad8d",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "references/ocr-extraction.md",
+        "kind": "file",
+        "bytes": 5612,
+        "sha256": "611f03bc3fdf7f29283bf609ee46362cef6bcbea91b965a74f37ddd8c513cd1e",
+        "git_blob_oid": "fd44d519dba5e6c9936aad17431c1ea86b4b8552",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/_raster.py",
+        "kind": "file",
+        "bytes": 2614,
+        "sha256": "17ecfb8dd78b006e904d0f29e28172ce308a34588db99ec80b0f085d2a37b518",
+        "git_blob_oid": "d9ccbc91538f222a49d8d26d1a449fc4ad8bbae7",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/extract_marker.py",
+        "kind": "file",
+        "bytes": 3458,
+        "sha256": "a115ee1da5b88f7ab61c480ef9efb2b371350bed8f1cface7668898ba80aae38",
+        "git_blob_oid": "044eda22b07843888e2ad1a0692b1da7cf9e858b",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/extract_pymupdf.py",
+        "kind": "file",
+        "bytes": 3671,
+        "sha256": "784d233ee9849ce78cddc8253c87172c06a0b62c41aff7215fd97b77766babc8",
+        "git_blob_oid": "0edc2bd51feccf51e0a27b23e18a0d36a106b3a0",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pdf_create.py",
+        "kind": "file",
+        "bytes": 4562,
+        "sha256": "2a7a7c06c608e82cc11684bb67ff9cdb3bf8cbe6df38c6f4b1096dd2686f993c",
+        "git_blob_oid": "1b8be755e53a8102a2ade5a5b1a5d286214f285e",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pdf_fill_form.py",
+        "kind": "file",
+        "bytes": 3887,
+        "sha256": "d66d504d7f7fcb85c28881065c47dfbc6ac9b47294471531a7f013178c72a1ad",
+        "git_blob_oid": "ad0407f9b82f5c67ec6fc197d296095fcf8d4951",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pdf_form_layout.py",
+        "kind": "file",
+        "bytes": 7131,
+        "sha256": "f654e386a8b1e5a26a1530b16d36177310dd48c6cb589ec6cf3dc1898a8ccdf9",
+        "git_blob_oid": "ed5e5a88b0cd2258aec72a142ddfe9f87dd09cfc",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pdf_make_form.py",
+        "kind": "file",
+        "bytes": 5988,
+        "sha256": "a194791f2d6504da9e629976620ac227a18a6ea14784d428c4cf4f57fafd6c3d",
+        "git_blob_oid": "7ee6a551262cf80d61819dd9c6d16f445948f657",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pdf_merge.py",
+        "kind": "file",
+        "bytes": 1686,
+        "sha256": "c1cf231f73b02790069227a4f711475b4b329c91e30e77826f24c05935674248",
+        "git_blob_oid": "af628768256944c8695f1bc1c7554101b6fc4df9",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pdf_meta.py",
+        "kind": "file",
+        "bytes": 4458,
+        "sha256": "989c2564bb31d8b20abd53a4d7f86a603c930bd868e0201ad4cdec92d5487460",
+        "git_blob_oid": "005a142f5d7bdb840386b2b6e1fa15a46c1284b2",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pdf_page_image.py",
+        "kind": "file",
+        "bytes": 3589,
+        "sha256": "40ad843fd50bd6bd91af1fd53de1cff1faf885921294afd304d0abf0fe93e4e2",
+        "git_blob_oid": "eeecdc8f7b0acc6071c3dd267ecb977a5c2d4849",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pdf_read.py",
+        "kind": "file",
+        "bytes": 5895,
+        "sha256": "7d623cbbb6319f9f161dd769972250b08c426c291ed0af1a8304bec20437bfb2",
+        "git_blob_oid": "208785863ab2a1030abfae50bf89cc4d1ecde64e",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pdf_secure.py",
+        "kind": "file",
+        "bytes": 2679,
+        "sha256": "65d0ba6733cb945e6147e4b46e0b6db0816096440b0f4fe24cc953307805e01b",
+        "git_blob_oid": "e6644be9ff770b14d85c9f93ca4bdaf5db612d09",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pdf_split.py",
+        "kind": "file",
+        "bytes": 3045,
+        "sha256": "1e3d8f8e9aa8aa5445f8587e402e3bab65c785eb5b4aea120bc5b6216cb57cba",
+        "git_blob_oid": "d9bca751de4c946bc3d0644d53f1b376d3761206",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pdf_stamp.py",
+        "kind": "file",
+        "bytes": 5779,
+        "sha256": "e3bf6e29634be35ff99fee8a21a3e5f4f610298cb158942496d0949f0a941390",
+        "git_blob_oid": "f346f60a9f1170b0c061f0107c6ad6cff40d6c54",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pdf_watermark.py",
+        "kind": "file",
+        "bytes": 1852,
+        "sha256": "d903977ee37194ad18bba205d2d96eefbbe6670519bcd8ae285f619645005ae2",
+        "git_blob_oid": "472b5411ab6eb0c7b27cd4201185ce6737d618a6",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "tests/test_pdf_skill.py",
+        "kind": "file",
+        "bytes": 17433,
+        "sha256": "a2f6dd5be18f4c63a90fe4688d717145e74821d83afdd9e781adc815806a9119",
+        "git_blob_oid": "2b3da9ea5fda61dd8dc665508f9196851f4b8868",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human explicitly confirmed manual Manager import; maintenance/import type does not establish original authorship."
+  },
+  "notices": {
+    "Hermes": {
+      "bytes": 1070,
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "publisher_repository": "NousResearch/hermes-agent",
+      "commit": "71d34bad1045610252eda02ee79549436896e784"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/pdf-2",
+    "change": "Preserve complete unchanged stable publisher sources and full original notices; retain exact untouched user-import predecessor, IDs and explicit choices. No original formatting, shortening, padding or example execution.",
+    "added_original_resources": [],
+    "native_update": "Content-identical baseline local bind without sync followed by same-ID original update; public content-identical no-force Git source bind after signed publication.",
+    "source_currency": "Hermes stable v0.21.7 distribution, not primary-software runtime version or all-running-consumer refresh."
+  },
+  "runtime_acceptance": {
+    "native_complete_source_read_in_fixture": true,
+    "exact_original_import_rollback_and_complete_restoration_in_fixture": true,
+    "live_native_update": true,
+    "public_Git_maintenance": false,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false
+  },
+  "recovery": {
+    "owner": "Original Manager snapshots and complete retained import preimage",
+    "original_source_ref": "/Users/yheng/.hermes/skills/.archive/pdf",
+    "native_recipe": "In owned unexposed scope restore original snapshot; bind content-identical original source via original install --local without sync; restore original import-type snapshot and native reindex; verify exact ID/display name/type/ref/files/modes/choices. Never restore whole live library or force."
+  }
+}

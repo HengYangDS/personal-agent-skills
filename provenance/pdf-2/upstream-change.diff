@@ -1,0 +1,50 @@
+--- manual-import/pdf-2/references/ocr-extraction.md
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/pdf/references/ocr-extraction.md
+@@ -8,7 +8,7 @@
+ For PDF manipulation (merge, split, forms, watermarks, creation): see the `pdf` skill.
+ This skill covers **text extraction from PDFs and scanned documents**.
+ 
+-> **Coming from a `read_file` EXTRACTION COVERAGE WARNING?** `read_file` auto-converts local PDFs but reads the text layer only; the warning footer lists the pages that yielded no text (scanned images). For a handful of pages, render + vision is fastest: `pdftoppm -jpeg -r 150 -f N -l N file.pdf /tmp/page` then `vision_analyze` each image. For bulk OCR of many pages, use marker-pdf below (Step 2).
++> **Coming from a `read_file` EXTRACTION COVERAGE WARNING?** `read_file` auto-converts local PDFs but reads the text layer only; the warning footer lists the pages that yielded no text (scanned images). For a handful of pages, render + vision is fastest: `pdftoppm -jpeg -r 150 -f N -l N file.pdf $TMPDIR/page` then `vision_analyze` each image. For bulk OCR of many pages, use marker-pdf below (Step 2).
+ 
+ ## Step 1: Remote URL Available?
+ 
+--- manual-import/pdf-2/scripts/_raster.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/pdf/scripts/_raster.py
+@@ -14,7 +14,7 @@
+     """Names of usable rasterizer backends, in preference order."""
+     backends = []
+     try:
+-        import pypdfium2  # noqa: F401
++        import pypdfium2
+         backends.append("pypdfium2")
+     except ImportError:
+         pass
+@@ -66,7 +66,7 @@
+         if password:
+             cmd += ["-upw", password]
+         cmd += [pdf_path, prefix]
+-        proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8")
++        proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", check=False)
+         if proc.returncode != 0:
+             raise ValueError(f"pdftoppm failed: {proc.stderr.strip()}")
+         produced = sorted(Path(tmp).glob("page*.png"))
+--- manual-import/pdf-2/tests/test_pdf_skill.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/pdf/tests/test_pdf_skill.py
+@@ -17,6 +17,7 @@
+     proc = subprocess.run(
+         [sys.executable, str(SCRIPTS / script), *args],
+         capture_output=True, text=True, encoding="utf-8", env=env,
++        check=False,
+     )
+     assert proc.returncode == expect, f"{script} {args}: rc={proc.returncode}\n{proc.stderr}"
+     return proc
+@@ -278,7 +279,7 @@
+ def _raster_available() -> bool:
+     import shutil
+     try:
+-        import pypdfium2  # noqa: F401
++        import pypdfium2
+         return True
+     except ImportError:
+         return shutil.which("pdftoppm") is not None

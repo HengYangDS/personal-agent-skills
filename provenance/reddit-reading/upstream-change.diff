@@ -1,0 +1,11 @@
+--- manual-import/reddit-reading/scripts/reddit.py
++++ 71d34bad1045610252eda02ee79549436896e784/optional-skills/social-media/reddit-reading/scripts/reddit.py
+@@ -44,7 +44,7 @@
+ OAUTH = "https://oauth.reddit.com"
+ _TAG_RE = re.compile(r"<[^>]+>")
+ _WS_RE = re.compile(r"\s+")
+-_THREAD_RE = re.compile(r"reddit\.com/r/([^/]+)/comments/([a-z0-9]+)", re.I)
++_THREAD_RE = re.compile(r"reddit\.com/r/([^/]+)/comments/([a-z0-9]+)", re.IGNORECASE)
+ 
+ 
+ def strip_html(text: str | None) -> str:

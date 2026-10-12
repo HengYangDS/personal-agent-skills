@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "package_name": "powerpoint",
+  "recorded_at_utc": "2026-10-12T20:35:41.699152+00:00",
+  "source_qualification": "Complete unchanged current official Hermes distribution; source maintenance update, not proof of exclusive first authorship or historical damage cause.",
+  "distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_tag": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "subpath": "skills/productivity/powerpoint",
+    "complete_tracked_files": {
+      "LICENSE": {
+        "mode": "100644",
+        "git_blob_oid": "0dddbf167070de3fd2f48f192feb198ac98d1f63"
+      },
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "4d73a518aa5b10ba4b7e644d47e9eebfb600cf72"
+      },
+      "scripts/pptx_create.py": {
+        "mode": "100644",
+        "git_blob_oid": "71d18765a876b4e7d343f51ff5ccc302a1d4a9c7"
+      },
+      "scripts/pptx_edit.py": {
+        "mode": "100644",
+        "git_blob_oid": "3f9fda890dcbcf24edcab399f56fd1938efede97"
+      },
+      "scripts/pptx_from_template.py": {
+        "mode": "100644",
+        "git_blob_oid": "d097510d92c54da4cfd57926e44348e0d60bbabc"
+      },
+      "scripts/pptx_read.py": {
+        "mode": "100644",
+        "git_blob_oid": "09ea78fcc79da2df9666b4e53ed3067889a39dc5"
+      },
+      "scripts/pptx_render.py": {
+        "mode": "100644",
+        "git_blob_oid": "31956e3ce37212a9eec93e0814c89c6996ec95ea"
+      },
+      "tests/test_powerpoint_skill.py": {
+        "mode": "100644",
+        "git_blob_oid": "3f624387786af5646088d794ee4f5a716be8114d"
+      }
+    },
+    "complete_distribution_and_notices_manifest": [
+      {
+        "path": "LICENSE",
+        "bytes": 1070,
+        "sha256": "8aa3c7717d57a68490c31eef4b57b6887e892f0566ff866078ebd76113d357e2",
+        "git_blob_oid": "0dddbf167070de3fd2f48f192feb198ac98d1f63",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/powerpoint/LICENSE"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 10781,
+        "sha256": "b71d29d9809c4464d7f8d10afabf4f22f6a26c647cf7aacb6f9faf196ebe82f2",
+        "git_blob_oid": "4d73a518aa5b10ba4b7e644d47e9eebfb600cf72",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/powerpoint/SKILL.md"
+      },
+      {
+        "path": "scripts/pptx_create.py",
+        "bytes": 8579,
+        "sha256": "90e60c1fad8c5e7c209acf6ecdebee43c26609bbcf9a7dc063207ad8a3091485",
+        "git_blob_oid": "71d18765a876b4e7d343f51ff5ccc302a1d4a9c7",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/powerpoint/scripts/pptx_create.py"
+      },
+      {
+        "path": "scripts/pptx_edit.py",
+        "bytes": 17225,
+        "sha256": "edba76ade302c9889ffbe78b1ff8512f7b898b7871b60c24a6affa57c5ec403a",
+        "git_blob_oid": "3f9fda890dcbcf24edcab399f56fd1938efede97",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/powerpoint/scripts/pptx_edit.py"
+      },
+      {
+        "path": "scripts/pptx_from_template.py",
+        "bytes": 3433,
+        "sha256": "6a69864240710e813164416f9447e3118534ae307d1b39a3a35e718ad4710774",
+        "git_blob_oid": "d097510d92c54da4cfd57926e44348e0d60bbabc",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/powerpoint/scripts/pptx_from_template.py"
+      },
+      {
+        "path": "scripts/pptx_read.py",
+        "bytes": 4761,
+        "sha256": "b2a6e246e40a6728e5e0e8bf2c4cbe4f788ab8c40bdb1b89e339571a34fdbc71",
+        "git_blob_oid": "09ea78fcc79da2df9666b4e53ed3067889a39dc5",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/powerpoint/scripts/pptx_read.py"
+      },
+      {
+        "path": "scripts/pptx_render.py",
+        "bytes": 3562,
+        "sha256": "c50e972b35ad1586e2a73d80c31d8744dda0a60c9d25e888fe04c349ecc1e7af",
+        "git_blob_oid": "31956e3ce37212a9eec93e0814c89c6996ec95ea",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/powerpoint/scripts/pptx_render.py"
+      },
+      {
+        "path": "tests/test_powerpoint_skill.py",
+        "bytes": 19553,
+        "sha256": "a65edcd5f29afb6096e6f8e6aec4f8cc15a3ec35509190a57d26edafd018339d",
+        "git_blob_oid": "3f624387786af5646088d794ee4f5a716be8114d",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/powerpoint/tests/test_powerpoint_skill.py"
+      }
+    ],
+    "whole_official_tree_parity_evidence": "../skill-stack-doctor/native-import-complete-maintenance-20261013.json#complete_public_records/official-tree.json"
+  },
+  "user_import": {
+    "manager_id": "b37201be-9bb1-4253-a307-fb3e3a3ebb44",
+    "display_name_before": "powerpoint",
+    "physical_basename": "powerpoint",
+    "source_type": "import",
+    "source_ref": "/Users/yheng/.hermes/skills/.archive/powerpoint",
+    "complete_predecessor": "manual-import-predecessor/",
+    "original_manifest": [
+      {
+        "path": "LICENSE",
+        "kind": "file",
+        "bytes": 1070,
+        "sha256": "8aa3c7717d57a68490c31eef4b57b6887e892f0566ff866078ebd76113d357e2",
+        "git_blob_oid": "0dddbf167070de3fd2f48f192feb198ac98d1f63",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "bytes": 10781,
+        "sha256": "b71d29d9809c4464d7f8d10afabf4f22f6a26c647cf7aacb6f9faf196ebe82f2",
+        "git_blob_oid": "4d73a518aa5b10ba4b7e644d47e9eebfb600cf72",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pptx_create.py",
+        "kind": "file",
+        "bytes": 8579,
+        "sha256": "90e60c1fad8c5e7c209acf6ecdebee43c26609bbcf9a7dc063207ad8a3091485",
+        "git_blob_oid": "71d18765a876b4e7d343f51ff5ccc302a1d4a9c7",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pptx_edit.py",
+        "kind": "file",
+        "bytes": 17224,
+        "sha256": "feb5b09546f9f7fb5dfb4c9b2596b3acbaff9c021faf1985c42f618be0476f3f",
+        "git_blob_oid": "9acaacd461a91fc7021629eeaff591c12558a358",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pptx_from_template.py",
+        "kind": "file",
+        "bytes": 3431,
+        "sha256": "8537205a777ba541c826082a4395066881dfa63c3033151127b82a8fd82fdb8f",
+        "git_blob_oid": "024036ae45bef17bc0b22c4563f0c835e2df4f95",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pptx_read.py",
+        "kind": "file",
+        "bytes": 4761,
+        "sha256": "b2a6e246e40a6728e5e0e8bf2c4cbe4f788ab8c40bdb1b89e339571a34fdbc71",
+        "git_blob_oid": "09ea78fcc79da2df9666b4e53ed3067889a39dc5",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/pptx_render.py",
+        "kind": "file",
+        "bytes": 3536,
+        "sha256": "49ebe77fa453b5fb21e0a39c0601187399c26f60a399726744277ee098f06dd7",
+        "git_blob_oid": "7d54aa02bc519f2214726b0d9a4dd0e4ddf5ba00",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "tests/test_powerpoint_skill.py",
+        "kind": "file",
+        "bytes": 19524,
+        "sha256": "da3262b8daa31ba2425845a8ce74adc033c89b8d2cf7b99f95a107f7e96b27f1",
+        "git_blob_oid": "a5ccdfa63824f9e49884e73d769f6f3d36cc8c9a",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human explicitly confirmed manual Manager import; maintenance/import type does not establish original authorship."
+  },
+  "notices": {
+    "Hermes": {
+      "bytes": 1070,
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "publisher_repository": "NousResearch/hermes-agent",
+      "commit": "71d34bad1045610252eda02ee79549436896e784"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/powerpoint",
+    "change": "Preserve complete unchanged stable publisher sources and full original notices; retain exact untouched user-import predecessor, IDs and explicit choices. No original formatting, shortening, padding or example execution.",
+    "added_original_resources": [],
+    "native_update": "Content-identical baseline local bind without sync followed by same-ID original update; public content-identical no-force Git source bind after signed publication.",
+    "source_currency": "Hermes stable v0.21.7 distribution, not primary-software runtime version or all-running-consumer refresh."
+  },
+  "runtime_acceptance": {
+    "native_complete_source_read_in_fixture": true,
+    "exact_original_import_rollback_and_complete_restoration_in_fixture": true,
+    "live_native_update": true,
+    "public_Git_maintenance": false,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false
+  },
+  "recovery": {
+    "owner": "Original Manager snapshots and complete retained import preimage",
+    "original_source_ref": "/Users/yheng/.hermes/skills/.archive/powerpoint",
+    "native_recipe": "In owned unexposed scope restore original snapshot; bind content-identical original source via original install --local without sync; restore original import-type snapshot and native reindex; verify exact ID/display name/type/ref/files/modes/choices. Never restore whole live library or force."
+  }
+}

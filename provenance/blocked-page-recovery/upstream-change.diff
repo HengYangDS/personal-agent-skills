@@ -1,0 +1,11 @@
+--- manual-import/blocked-page-recovery/SKILL.md
++++ 71d34bad1045610252eda02ee79549436896e784/skills/web/blocked-page-recovery/SKILL.md
+@@ -79,7 +79,7 @@
+ 
+ ```bash
+ for d in archive.ph archive.md archive.li archive.is; do
+-  curl -sL --max-time 20 "https://$d/newest/{URL}" -o /tmp/page.html \
++  curl -sL --max-time 20 "https://$d/newest/{URL}" -o ~/.hermes/cache/scratch/page.html \
+     -w "%{http_code}" && break
+ done
+ ```

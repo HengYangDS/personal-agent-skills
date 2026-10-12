@@ -1,0 +1,32 @@
+--- manual-import/p5js/scripts/export-frames.js
++++ 71d34bad1045610252eda02ee79549436896e784/skills/creative/p5js/scripts/export-frames.js
+@@ -1,4 +1,4 @@
+-#!/opt/homebrew/opt/node/bin/node
++#!/usr/bin/env node
+ /**
+  * p5.js Skill — Headless Frame Export
+  *
+--- manual-import/p5js/scripts/render.sh
++++ 71d34bad1045610252eda02ee79549436896e784/skills/creative/p5js/scripts/render.sh
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/usr/bin/env bash
+ # p5.js Skill — Headless Render Pipeline
+ # Renders a p5.js sketch to MP4 video via Puppeteer + ffmpeg
+ #
+--- manual-import/p5js/scripts/serve.sh
++++ 71d34bad1045610252eda02ee79549436896e784/skills/creative/p5js/scripts/serve.sh
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/usr/bin/env bash
+ # p5.js Skill — Local Development Server
+ # Serves the current directory over HTTP for loading local assets (fonts, images)
+ #
+--- manual-import/p5js/scripts/setup.sh
++++ 71d34bad1045610252eda02ee79549436896e784/skills/creative/p5js/scripts/setup.sh
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/usr/bin/env bash
+ # p5.js Skill — Dependency Verification
+ # Run: bash skills/creative/p5js/scripts/setup.sh
+ 

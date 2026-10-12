@@ -1,0 +1,117 @@
+--- manual-import/xlsx/scripts/csv_to_xlsx.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/xlsx/scripts/csv_to_xlsx.py
+@@ -99,6 +99,6 @@
+ if __name__ == "__main__":
+     try:
+         sys.exit(main())
+-    except Exception as exc:  # noqa: BLE001
++    except Exception as exc:
+         print(json.dumps({"ok": False, "error": str(exc)}), file=sys.stderr)
+         sys.exit(1)
+--- manual-import/xlsx/scripts/xlsx_create.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/xlsx/scripts/xlsx_create.py
+@@ -254,6 +254,6 @@
+ if __name__ == "__main__":
+     try:
+         sys.exit(main())
+-    except Exception as exc:  # noqa: BLE001
++    except Exception as exc:
+         print(json.dumps({"ok": False, "error": str(exc)}), file=sys.stderr)
+         sys.exit(1)
+--- manual-import/xlsx/scripts/xlsx_edit.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/xlsx/scripts/xlsx_edit.py
+@@ -258,6 +258,6 @@
+ if __name__ == "__main__":
+     try:
+         sys.exit(main())
+-    except Exception as exc:  # noqa: BLE001
++    except Exception as exc:
+         print(json.dumps({"ok": False, "error": str(exc)}), file=sys.stderr)
+         sys.exit(1)
+--- manual-import/xlsx/scripts/xlsx_read.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/xlsx/scripts/xlsx_read.py
+@@ -155,6 +155,6 @@
+ if __name__ == "__main__":
+     try:
+         sys.exit(main())
+-    except Exception as exc:  # noqa: BLE001
++    except Exception as exc:
+         print(json.dumps({"ok": False, "error": str(exc)}), file=sys.stderr)
+         sys.exit(1)
+--- manual-import/xlsx/scripts/xlsx_recalc.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/xlsx/scripts/xlsx_recalc.py
+@@ -84,7 +84,7 @@
+             capture_output=True, text=True, encoding="utf-8",
+             timeout=args.timeout,
+             env={"HOME": tmp, "PATH": Path(soffice).parent.as_posix()
+-                 + ":/usr/bin:/bin"})
++                 + ":/usr/bin:/bin"}, check=False)
+         produced = Path(tmp) / (src.stem + ".xlsx")
+         if proc.returncode != 0 or not produced.exists():
+             print(json.dumps({"ok": False,
+@@ -106,6 +106,6 @@
+ if __name__ == "__main__":
+     try:
+         sys.exit(main())
+-    except Exception as exc:  # noqa: BLE001
++    except Exception as exc:
+         print(json.dumps({"ok": False, "error": str(exc)}), file=sys.stderr)
+         sys.exit(1)
+--- manual-import/xlsx/scripts/xlsx_restructure.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/xlsx/scripts/xlsx_restructure.py
+@@ -332,6 +332,6 @@
+ if __name__ == "__main__":
+     try:
+         sys.exit(main())
+-    except Exception as exc:  # noqa: BLE001
++    except Exception as exc:
+         print(json.dumps({"ok": False, "error": str(exc)}), file=sys.stderr)
+         sys.exit(1)
+--- manual-import/xlsx/scripts/xlsx_to_csv.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/xlsx/scripts/xlsx_to_csv.py
+@@ -64,6 +64,6 @@
+ if __name__ == "__main__":
+     try:
+         sys.exit(main())
+-    except Exception as exc:  # noqa: BLE001
++    except Exception as exc:
+         print(json.dumps({"ok": False, "error": str(exc)}), file=sys.stderr)
+         sys.exit(1)
+--- manual-import/xlsx/tests/test_xlsx_skill.py
++++ 71d34bad1045610252eda02ee79549436896e784/skills/productivity/xlsx/tests/test_xlsx_skill.py
+@@ -25,7 +25,7 @@
+     env.pop("PYTHONIOENCODING", None)
+     proc = subprocess.run(
+         [sys.executable, str(SCRIPTS / script), *map(str, args)],
+-        capture_output=True, text=True, env=env, encoding="utf-8")
++        capture_output=True, text=True, env=env, encoding="utf-8", check=False)
+     if expect_ok:
+         assert proc.returncode == 0, f"{script} failed: {proc.stderr}"
+     return proc
+@@ -157,7 +157,7 @@
+     assert notes["rows"][0] == ["Zürich", "Фамилия", "12,5%"]
+ 
+     formulas = json.loads(run("xlsx_read.py", workbook, "--formulas").stdout)
+-    entry = [f for f in formulas["formulas"] if f["cell"] == "B6"][0]
++    entry = next(f for f in formulas["formulas"] if f["cell"] == "B6")
+     assert entry["formula"] == "=SUM(B2:B4)"
+     # openpyxl never computes: cached value absent on a fresh file
+     assert entry["cached"] is None
+@@ -350,7 +350,7 @@
+     # validation + conditional format ranges shifted
+     dv = data.data_validations.dataValidation[0]
+     assert str(dv.sqref) == "C2:C6"
+-    cf = list(data.conditional_formatting)[0]
++    cf = next(iter(data.conditional_formatting))
+     assert str(cf.sqref) == "B2:B6"
+     # native table expanded
+     assert data.tables["SalesTbl"].ref == "A1:C6"
+@@ -521,7 +521,7 @@
+     env = dict(os.environ, LC_ALL="C", LANG="C", PATH=str(tmp_path))
+     proc = subprocess.run(
+         [sys.executable, str(SCRIPTS / "xlsx_recalc.py"), str(book)],
+-        capture_output=True, text=True, env=env, encoding="utf-8")
++        capture_output=True, text=True, env=env, encoding="utf-8", check=False)
+     assert proc.returncode == 0
+     absent = json.loads(proc.stdout)
+     assert absent["recalculated"] is False and "soffice" in absent["reason"]

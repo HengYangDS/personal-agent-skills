@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "package_name": "blocked-page-recovery",
+  "recorded_at_utc": "2026-10-12T20:35:41.585591+00:00",
+  "source_qualification": "Complete unchanged current official Hermes distribution; source maintenance update, not proof of exclusive first authorship or historical damage cause.",
+  "distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_tag": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "subpath": "skills/web/blocked-page-recovery",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "29253c4a0d88b3ad551acb62766d16a59ef0d9d8"
+      },
+      "scripts/recover_page.py": {
+        "mode": "100644",
+        "git_blob_oid": "0b358f0b4c4b6db968775249f5874928a2cb5ef9"
+      }
+    },
+    "complete_distribution_and_notices_manifest": [
+      {
+        "path": "LICENSE.Hermes",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "mode": "0o644",
+        "additional_complete_original_notice": true
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 5175,
+        "sha256": "b71179e82ff27c002e6593e792d9a64dad9a444901b8938f30204fa115592061",
+        "git_blob_oid": "29253c4a0d88b3ad551acb62766d16a59ef0d9d8",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/web/blocked-page-recovery/SKILL.md"
+      },
+      {
+        "path": "scripts/recover_page.py",
+        "bytes": 8481,
+        "sha256": "22b996996ae2bf252b31cfd2636231f08936729a381dce7ba8bfa4afb8ffe8c6",
+        "git_blob_oid": "0b358f0b4c4b6db968775249f5874928a2cb5ef9",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/web/blocked-page-recovery/scripts/recover_page.py"
+      }
+    ],
+    "whole_official_tree_parity_evidence": "../skill-stack-doctor/native-import-complete-maintenance-20261013.json#complete_public_records/official-tree.json"
+  },
+  "user_import": {
+    "manager_id": "2792e0fa-c1a8-45f4-bdd5-a79455e77d77",
+    "display_name_before": "blocked-page-recovery",
+    "physical_basename": "blocked-page-recovery",
+    "source_type": "import",
+    "source_ref": "/Users/yheng/.hermes/skills/.archive/blocked-page-recovery",
+    "complete_predecessor": "manual-import-predecessor/",
+    "original_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "bytes": 5156,
+        "sha256": "7f7d321f177399ca928e11ab38942cfa76d6e931a82d887671c50661fb411d51",
+        "git_blob_oid": "1385e08b312a1bfd87290a84ed6e2ccaa17864a4",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/recover_page.py",
+        "kind": "file",
+        "bytes": 8481,
+        "sha256": "22b996996ae2bf252b31cfd2636231f08936729a381dce7ba8bfa4afb8ffe8c6",
+        "git_blob_oid": "0b358f0b4c4b6db968775249f5874928a2cb5ef9",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human explicitly confirmed manual Manager import; maintenance/import type does not establish original authorship."
+  },
+  "notices": {
+    "Hermes": {
+      "bytes": 1070,
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "publisher_repository": "NousResearch/hermes-agent",
+      "commit": "71d34bad1045610252eda02ee79549436896e784"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/blocked-page-recovery",
+    "change": "Preserve complete unchanged stable publisher sources and full original notices; retain exact untouched user-import predecessor, IDs and explicit choices. No original formatting, shortening, padding or example execution.",
+    "added_original_resources": [],
+    "native_update": "Content-identical baseline local bind without sync followed by same-ID original update; public content-identical no-force Git source bind after signed publication.",
+    "source_currency": "Hermes stable v0.21.7 distribution, not primary-software runtime version or all-running-consumer refresh."
+  },
+  "runtime_acceptance": {
+    "native_complete_source_read_in_fixture": true,
+    "exact_original_import_rollback_and_complete_restoration_in_fixture": true,
+    "live_native_update": true,
+    "public_Git_maintenance": false,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false
+  },
+  "recovery": {
+    "owner": "Original Manager snapshots and complete retained import preimage",
+    "original_source_ref": "/Users/yheng/.hermes/skills/.archive/blocked-page-recovery",
+    "native_recipe": "In owned unexposed scope restore original snapshot; bind content-identical original source via original install --local without sync; restore original import-type snapshot and native reindex; verify exact ID/display name/type/ref/files/modes/choices. Never restore whole live library or force."
+  }
+}

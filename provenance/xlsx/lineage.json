@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "package_name": "xlsx",
+  "recorded_at_utc": "2026-10-12T20:35:41.725891+00:00",
+  "source_qualification": "Complete unchanged current official Hermes distribution; source maintenance update, not proof of exclusive first authorship or historical damage cause.",
+  "distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_tag": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "subpath": "skills/productivity/xlsx",
+    "complete_tracked_files": {
+      "LICENSE": {
+        "mode": "100644",
+        "git_blob_oid": "0dddbf167070de3fd2f48f192feb198ac98d1f63"
+      },
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "f9e3544dca385e2666e63b5eaa9b3a08cf76ef15"
+      },
+      "references/restructuring.md": {
+        "mode": "100644",
+        "git_blob_oid": "66f0bef1771db7e2d74c2db06fb7ff24fcb60a52"
+      },
+      "scripts/csv_to_xlsx.py": {
+        "mode": "100644",
+        "git_blob_oid": "a56bcf1b25e3dc4d44e0768d858e719c975346c0"
+      },
+      "scripts/xlsx_create.py": {
+        "mode": "100644",
+        "git_blob_oid": "e4e0f40abe45761821d4f0d66bf55c8a9ab380a9"
+      },
+      "scripts/xlsx_edit.py": {
+        "mode": "100644",
+        "git_blob_oid": "4321cec7da2ad1e1f0c403508637f64c665c66e7"
+      },
+      "scripts/xlsx_read.py": {
+        "mode": "100644",
+        "git_blob_oid": "836ab92fd434b32c7b8f04e0aa42d5608c64c102"
+      },
+      "scripts/xlsx_recalc.py": {
+        "mode": "100644",
+        "git_blob_oid": "2e55bffb3f1e9872901fc9ad6bfd34cfca9bd254"
+      },
+      "scripts/xlsx_restructure.py": {
+        "mode": "100644",
+        "git_blob_oid": "9bff3d2c73122cd8c1545fbd3280091786606da0"
+      },
+      "scripts/xlsx_to_csv.py": {
+        "mode": "100644",
+        "git_blob_oid": "dacbffe5e1a0e1d25e00aa0d1996573a162e86c0"
+      },
+      "tests/test_xlsx_skill.py": {
+        "mode": "100644",
+        "git_blob_oid": "284198d806625c37ff07df075316b9e797945df9"
+      }
+    },
+    "complete_distribution_and_notices_manifest": [
+      {
+        "path": "LICENSE",
+        "bytes": 1070,
+        "sha256": "8aa3c7717d57a68490c31eef4b57b6887e892f0566ff866078ebd76113d357e2",
+        "git_blob_oid": "0dddbf167070de3fd2f48f192feb198ac98d1f63",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/xlsx/LICENSE"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 9655,
+        "sha256": "b302d7ac997843a757ab3c11513ea012889ebdae32f842edb44faa9a4485f19b",
+        "git_blob_oid": "f9e3544dca385e2666e63b5eaa9b3a08cf76ef15",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/xlsx/SKILL.md"
+      },
+      {
+        "path": "references/restructuring.md",
+        "bytes": 3688,
+        "sha256": "cef18a6ce1835c0c95c447db57491ec9b84a75d6137e0002499eb626abc77626",
+        "git_blob_oid": "66f0bef1771db7e2d74c2db06fb7ff24fcb60a52",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/xlsx/references/restructuring.md"
+      },
+      {
+        "path": "scripts/csv_to_xlsx.py",
+        "bytes": 3430,
+        "sha256": "4fb97f8e656d50c02d3c890c53b7864d5066a282b2568e552e168bd297c27c91",
+        "git_blob_oid": "a56bcf1b25e3dc4d44e0768d858e719c975346c0",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/xlsx/scripts/csv_to_xlsx.py"
+      },
+      {
+        "path": "scripts/xlsx_create.py",
+        "bytes": 9842,
+        "sha256": "f6be8af8dfe1ad70c3456cf3063276e74d9453b7f1d2b65e08b0dad5bfeed417",
+        "git_blob_oid": "e4e0f40abe45761821d4f0d66bf55c8a9ab380a9",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/xlsx/scripts/xlsx_create.py"
+      },
+      {
+        "path": "scripts/xlsx_edit.py",
+        "bytes": 10812,
+        "sha256": "f689b1c3ae284656a95b149cef95c0599b2774cb639c0103926bf25fa4c4a9cc",
+        "git_blob_oid": "4321cec7da2ad1e1f0c403508637f64c665c66e7",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/xlsx/scripts/xlsx_edit.py"
+      },
+      {
+        "path": "scripts/xlsx_read.py",
+        "bytes": 5790,
+        "sha256": "5ab31b1b417efea11a8af7b15c6aa5f26d6d966effefaa19af604c1fa0ca0916",
+        "git_blob_oid": "836ab92fd434b32c7b8f04e0aa42d5608c64c102",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/xlsx/scripts/xlsx_read.py"
+      },
+      {
+        "path": "scripts/xlsx_recalc.py",
+        "bytes": 4170,
+        "sha256": "33b4143ce9dcf73e7f98c2a62030c6449fe7263d87254f916050d552b32bd496",
+        "git_blob_oid": "2e55bffb3f1e9872901fc9ad6bfd34cfca9bd254",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/xlsx/scripts/xlsx_recalc.py"
+      },
+      {
+        "path": "scripts/xlsx_restructure.py",
+        "bytes": 13723,
+        "sha256": "c8b01fdc706c1e0815549f7b28199602c8988df01aa9f5cd848115333875f8ae",
+        "git_blob_oid": "9bff3d2c73122cd8c1545fbd3280091786606da0",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/xlsx/scripts/xlsx_restructure.py"
+      },
+      {
+        "path": "scripts/xlsx_to_csv.py",
+        "bytes": 2351,
+        "sha256": "a141b37a01bad031970177fc48aa501524067cd882b58c9a4cf4e543e52fc896",
+        "git_blob_oid": "dacbffe5e1a0e1d25e00aa0d1996573a162e86c0",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/xlsx/scripts/xlsx_to_csv.py"
+      },
+      {
+        "path": "tests/test_xlsx_skill.py",
+        "bytes": 21986,
+        "sha256": "ee8d662af6a2bec9387a3be12749a61a1bbd6f0a84ee3632e992bb611597d1f4",
+        "git_blob_oid": "284198d806625c37ff07df075316b9e797945df9",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/xlsx/tests/test_xlsx_skill.py"
+      }
+    ],
+    "whole_official_tree_parity_evidence": "../skill-stack-doctor/native-import-complete-maintenance-20261013.json#complete_public_records/official-tree.json"
+  },
+  "user_import": {
+    "manager_id": "bf3d8dcc-3b4f-4aa1-95f8-904d6e7ab086",
+    "display_name_before": "xlsx",
+    "physical_basename": "xlsx",
+    "source_type": "import",
+    "source_ref": "/Users/yheng/.hermes/skills/.archive/xlsx",
+    "complete_predecessor": "manual-import-predecessor/",
+    "original_manifest": [
+      {
+        "path": "LICENSE",
+        "kind": "file",
+        "bytes": 1070,
+        "sha256": "8aa3c7717d57a68490c31eef4b57b6887e892f0566ff866078ebd76113d357e2",
+        "git_blob_oid": "0dddbf167070de3fd2f48f192feb198ac98d1f63",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "bytes": 9655,
+        "sha256": "b302d7ac997843a757ab3c11513ea012889ebdae32f842edb44faa9a4485f19b",
+        "git_blob_oid": "f9e3544dca385e2666e63b5eaa9b3a08cf76ef15",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "references/restructuring.md",
+        "kind": "file",
+        "bytes": 3688,
+        "sha256": "cef18a6ce1835c0c95c447db57491ec9b84a75d6137e0002499eb626abc77626",
+        "git_blob_oid": "66f0bef1771db7e2d74c2db06fb7ff24fcb60a52",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/csv_to_xlsx.py",
+        "kind": "file",
+        "bytes": 3446,
+        "sha256": "c92331ed358a8ba762a67b408c594d4c12f19f571087a3605203fb68d8c8ca70",
+        "git_blob_oid": "cff79ef24aaa4168862edf8703cdd5c733afef2f",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/xlsx_create.py",
+        "kind": "file",
+        "bytes": 9858,
+        "sha256": "29d797b1cdb6a51ed72e13aca5e891fc4d281825344f895719136ab360a4e92f",
+        "git_blob_oid": "14b351cfd994b36b05192a54341ad8e3a39aff7a",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/xlsx_edit.py",
+        "kind": "file",
+        "bytes": 10828,
+        "sha256": "05e9c12fa66610bf53909691c6852a7ee38216a6ffd018c0e4ac2da173ae6bd4",
+        "git_blob_oid": "83b7892a7f968ee1d25ba5ccf96bf728efda187d",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/xlsx_read.py",
+        "kind": "file",
+        "bytes": 5806,
+        "sha256": "5f8dc99437e4b65d72cac4f99ef25d383b477926d5ae31e0e8aae6fa3266d935",
+        "git_blob_oid": "6b753c1ef876eb439a4f264ff8989e78e8d3e88d",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/xlsx_recalc.py",
+        "kind": "file",
+        "bytes": 4173,
+        "sha256": "e61d8ab12a330a1efd4339bcc419a2a2793bd9a64b87f264580f732cae62dbfa",
+        "git_blob_oid": "e63300d9f51eac964c707e9a5ae1414cf070b592",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/xlsx_restructure.py",
+        "kind": "file",
+        "bytes": 13739,
+        "sha256": "062871f70d1c09d105f4aa4b1d3b420238b2997c8d52d1cfaa8e8cacdb1756db",
+        "git_blob_oid": "d58a640498a3b61bbe8e6bc5b6eacf017461228a",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/xlsx_to_csv.py",
+        "kind": "file",
+        "bytes": 2367,
+        "sha256": "1be6a866b20199e2b42e8937ad2ecfa2055c9877a34dac1b597bfa1d930720ea",
+        "git_blob_oid": "ffe7f603f35ad5d3821d4ec6bfcf8f5cfa2275bd",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "tests/test_xlsx_skill.py",
+        "kind": "file",
+        "bytes": 21956,
+        "sha256": "b842edca940a1daf30aa141d4240fe815c85e37638d6784e7b1c539fa1665797",
+        "git_blob_oid": "dd56f2fa172fb1970511414907366e1d008747ac",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human explicitly confirmed manual Manager import; maintenance/import type does not establish original authorship."
+  },
+  "notices": {
+    "Hermes": {
+      "bytes": 1070,
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "publisher_repository": "NousResearch/hermes-agent",
+      "commit": "71d34bad1045610252eda02ee79549436896e784"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/xlsx",
+    "change": "Preserve complete unchanged stable publisher sources and full original notices; retain exact untouched user-import predecessor, IDs and explicit choices. No original formatting, shortening, padding or example execution.",
+    "added_original_resources": [],
+    "native_update": "Content-identical baseline local bind without sync followed by same-ID original update; public content-identical no-force Git source bind after signed publication.",
+    "source_currency": "Hermes stable v0.21.7 distribution, not primary-software runtime version or all-running-consumer refresh."
+  },
+  "runtime_acceptance": {
+    "native_complete_source_read_in_fixture": true,
+    "exact_original_import_rollback_and_complete_restoration_in_fixture": true,
+    "live_native_update": true,
+    "public_Git_maintenance": false,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false
+  },
+  "recovery": {
+    "owner": "Original Manager snapshots and complete retained import preimage",
+    "original_source_ref": "/Users/yheng/.hermes/skills/.archive/xlsx",
+    "native_recipe": "In owned unexposed scope restore original snapshot; bind content-identical original source via original install --local without sync; restore original import-type snapshot and native reindex; verify exact ID/display name/type/ref/files/modes/choices. Never restore whole live library or force."
+  }
+}
