@@ -48,10 +48,11 @@ retirement. Vendor pipe behavior, warm shells and global rule assembly remain
 unqualified. ETHOS's signed finite-sequence repair has a complete 752-case native
 source qualification. Its later own-lane reuse of Claude's committed withdrawal
 has a complete 8.591-second evaluated source report with all six gap classes zero.
-Formal proof exposed changed test prerequisites; those source/test corrections
-are qualified separately below, not feature join or installed task 1.5. Complete
-selector/manifest preservation is unproved: the earlier receipt
-retains Boolean fields but no exact pre/postimages. MEMORY's changed two-batch
+The later full proof terminated at its 900-second caller deadline. The signed
+supplier/policy correction now has 13 passing native controls; failed evidence
+and changed source qualification remain separate from feature join, installation
+and task 1.5. Complete selector/manifest preservation is unproved: the earlier
+receipt retains Boolean fields but no exact pre/postimages. MEMORY's changed two-batch
 preview now returns HTTP 200 in 146.893 seconds, with eight source anchors and
 eight generated items. Its subsequent native production refresh now terminates
 as `content_written` in 221.502 seconds. Root verified six complete public
@@ -336,8 +337,12 @@ safe active-work boundary; no foreground launch or unchanged refusal replay.
 On the current 12 October native Cua attempt, the exact installed Manager
 `com.agentskills.desktop` 1.41.0 was running at PID 65086, but app selection
 returned the Mac-locked refusal before any window/body read. Root stopped
-without further UI, unlock, restart or foreground action. Native GUI acceptance
-requires the next naturally unlocked safe boundary; backend work is independent.
+without further UI, unlock, restart or foreground action. At the later naturally
+unlocked console observation, the same PID and 1.41.0 payload remained, but the
+original exact-App Cua read returned `timeoutReached` without content or input.
+This changes the immediate prerequisite, not GUI acceptance. Reopen only for an
+observable supported background detail; preserve user focus and the prior view.
+Backend work is independent.
 
 ### Complete MCP results, consent and lifecycle
 
@@ -484,11 +489,22 @@ memory owner.
 Fleet's [exact native batch readback](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/hermes-active-Desktop-selected-acceptance-20261011T0720Z/OMP18100-official-native-supplier-20261012/final-native-owner-readback.json)
 records `ctx_batch_execute` returning `Batch execution error: disk I/O error`
 for three bounded read-only Brew/Doctor/MAS probes. The allowed original command
-fallbacks all terminate at exit zero. Root's current `ctx_execute_file` public
-file derivations succeed; they do not repair or qualify the failed batch/index
-path. The existing native MCP runtime owner retains that exact scope with review
-on 13 October UTC; no index edit, server restart, service or permission expansion
-was used to hide it.
+fallbacks all terminate at exit zero. On 12 October, Root's original registered
+1.0.169 runtime (PID 99255) successfully executed, indexed and returned all three
+public metadata command sections, then retrieved the same exact results through
+`ctx_search`. Its complete file derivations also succeed. This qualifies this
+connection's batch/search path, not the older owner's failed connection.
+The actual open database file descriptors match current file inodes; an original
+read-only SQLite `quick_check` returns `ok`, with no table/session bodies read.
+Original Doctor passes storage, scratch FTS5, server and current-version checks,
+but does not probe the failing live handle. Its intentionally absent global hooks
+and foreign Cursor warning are not authority to change either owner.
+[Official Issue 992](https://github.com/mksglu/context-mode/issues/992) describes
+healthy on-disk data with a failed Bun live handle; it is a relevant hypothesis,
+not this older failure's proved cause. The existing native MCP owner identifies
+that exact runtime and uses only its supported lifecycle if still applicable,
+reviewed on 13 October UTC. No purge, index edit, restart, patch, service or
+permission expansion was used to manufacture acceptance.
 
 #### Owner and next executable action
 
@@ -720,6 +736,34 @@ fixture equality; its other four test changes remain outside this selected
 task acceptance. These qualify the selected corrected fixture/native refusal
 journeys, not a later full proof, host upgrade, task 1.5, integration or release.
 
+The subsequent exact-`ab4d682a` [full-proof terminal](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/claude-semantic-withdrawal/successor-ab4d682a/full-proof.result.json)
+records exit 143, 900.038 seconds, `timed_out=true` and unchanged HEAD. The final
+JSON report is empty, so this is not a complete proof or a live wait. Root read
+the entire original invocation/result and independently observed no PID, child
+or process-group member for 94068. The existing [failed-evidence manifest](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/claude-semantic-withdrawal/successor-ab4d682a/original-failed-test-evidence.json)
+has 16,915 leaves and retains the 14,665,687-byte native archive at SHA256
+`beaa19ba2787769afbdaa5c81f26933e3719ff47a845b25c859389c01aaa3535`.
+Root streamed every leaf, verifying sizes/hashes with no missing, unexpected or
+duplicate entries. Its complete captured JUnit has 2,409 cases, five failures,
+one internal error and two skips; this failed/cancelled run is not full-suite
+success. The executed failures select two obsolete nonempty-policy fixtures,
+wrong offline interpreter supply, delayed build-staging ResourceWarnings and a
+120-second maintenance-publication timeout. Shutdown diagnostics remain distinct
+from individually diagnosed product defects.
+
+Signed successor `76f9920e55706dd7115cbaa1162c5633ef7ab000` repairs only three
+owning supplier/test paths. Root fully read the [original qualification](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/claude-semantic-withdrawal/successor-ab4d682a/supplier-policy-qualification.json)
+and complete JUnit: 13 passes in 2.888 seconds, no failure/error/skip. The actual
+AuditPolicy/Disposition schemas now construct empty and nonempty portable cases;
+original finalization runs even after assertion failure. Fixture sync binds the
+invoking interpreter, while its control poisons inherited `UV_PYTHON`. Root
+verified signature, exact committed/current source bodies and unchanged
+`pyproject.toml`, `uv.lock` and audit-policy blobs. This closes those selected
+source controls, not formal proof, installed behavior or production promotion.
+The original owner still retains the focused scratch and must complete its exact
+cleanup; temporary-lifetime/publication-throughput qualification and the final
+native proof remain open. No competing tests or foreign-lane edits were made.
+
 #### Owner and next executable action
 
 The existing ETHOS owner finishes its installed-product 1.5 journey under its
@@ -731,7 +775,7 @@ Finish the existing selector/manifest comparison, formal integration, actual
 host/repository transition and fresh exact-source native proof; these remain
 incomplete.
 Use the corrected native prerequisite/fixture contract for the next exact-source
-proof and admitted integration. Do not replay either terminal failure unchanged,
+proof and admitted integration. Do not replay any terminal failure unchanged,
 interpret a dependency refusal as an executed install failure, weaken native
 deadlines/locks or restart engine research. The original owner alone writes its
 admitted lane; Root accepts changed terminal evidence at the next safe
@@ -1209,6 +1253,19 @@ that open contribution is not vendor merge or binary acceptance.
 Its native-built Desktop/startup reading is accepted separately from live
 crash/rollback, changed content and MCP consent. Original consumer-bound App
 recovery stays until that exact transition releases it.
+
+The [current operator-home Hermes drift diagnosis](/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/native-current-lock-drift-diagnosis-20261012.json)
+is independently read and hash-verified: 5,635 bytes, SHA256
+`f9c13f95b3af60a2442222f9d4e50ec2c11f479e0a1b777557ccd13f1a12bc18`.
+Its original passive native operation ended at exit zero under a 30-second bound;
+complete stdout agrees with `venv_is_current=true`, `drift={}` and
+`check_runtime=null`. Root compared all eight declared non-secret source/runtime
+carriers' complete bytes, modes, owners and inodes with the retained receipt;
+the selected environment exists. The seven AIGW warnings belong to a different
+borrowed verification HOME, not a proved stale user installation. Its exact
+fixture diagnosis remains with AIGW. No user-environment install/sync, source/lock
+change, credential/model/history operation or restart follows from those warnings.
+Desktop same-connection effects, MCP consent and full recovery remain incomplete.
 
 ### Exact local and remote closeout
 
