@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "package_name": "outlines",
+  "recorded_at_utc": "2026-10-12T22:42:14.316277+00:00",
+  "source_qualification": "Complete unchanged primary publisher stable source; retained Hermes-adapted human import is the predecessor. Manual import is confirmed user operation, not local originality or proof of historical damage cause.",
+  "distribution": {
+    "repository": "Orchestra-Research/AI-Research-SKILLs",
+    "stable_tag": "v1.7.2",
+    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "tree": "eb544e88f08d76170d17050b10c18a317afd0314",
+    "subpath": "16-prompt-engineering/outlines",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "e42792a14bcc37c521e4260e4b9078a6fbb7105d",
+        "bytes": 15951,
+        "sha256": "1a797a1bb4d7fae753e4fbf1895beb36f63b8e75c7fba50e940cd1ef1a372574"
+      },
+      "references/backends.md": {
+        "mode": "100644",
+        "git_blob_oid": "f019f121437a32568d8211f3e81b1008e26e8c7f",
+        "bytes": 14407,
+        "sha256": "b2e1698429b8c0a2425493a1d7f82cc36623d40503e8d414b5d66bd0b99167a1"
+      },
+      "references/examples.md": {
+        "mode": "100644",
+        "git_blob_oid": "c32ecdfcc7e74c1a33f732925e0003cf54734ca4",
+        "bytes": 21231,
+        "sha256": "1055815c239a3b9f266f0c80a2eeb0e94c4e1275f243aab4807a3a74ab684431"
+      },
+      "references/json_generation.md": {
+        "mode": "100644",
+        "git_blob_oid": "20cee9fc8242b708e03f465c3d8b6a9fca08d620",
+        "bytes": 14927,
+        "sha256": "5392ed2d69970778ff18b81b510f5c3f3f4fae00856bd967dd6b596357cd117e"
+      }
+    }
+  },
+  "import_predecessor": {
+    "manager_id": "d4dd1013-80b4-4405-a8d3-fda87d034526",
+    "physical_basename": "outlines",
+    "display_name": "outlines",
+    "source_ref": "/Users/yheng/.hermes/skills/mlops/inference/outlines",
+    "preserved_complete_path": "provenance/outlines/manual-import-predecessor",
+    "complete_manifest": [
+      {
+        "path": "SKILL.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 15976,
+        "sha256": "b4424902dcc9a14c0be8b5ef3495c83b4b53324df30fbd87a84a407e1f32958c",
+        "git_blob_oid": "d7a33247f50577272f841cc65b522322c0ce9bfc"
+      },
+      {
+        "path": "references/backends.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 14407,
+        "sha256": "b2e1698429b8c0a2425493a1d7f82cc36623d40503e8d414b5d66bd0b99167a1",
+        "git_blob_oid": "f019f121437a32568d8211f3e81b1008e26e8c7f"
+      },
+      {
+        "path": "references/examples.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 21231,
+        "sha256": "1055815c239a3b9f266f0c80a2eeb0e94c4e1275f243aab4807a3a74ab684431",
+        "git_blob_oid": "c32ecdfcc7e74c1a33f732925e0003cf54734ca4"
+      },
+      {
+        "path": "references/json_generation.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 14927,
+        "sha256": "5392ed2d69970778ff18b81b510f5c3f3f4fae00856bd967dd6b596357cd117e",
+        "git_blob_oid": "20cee9fc8242b708e03f465c3d8b6a9fca08d620"
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human confirmed manual Manager import; import/local is maintenance state and does not establish first authorship."
+  },
+  "notices": {
+    "Orchestra": {
+      "filename": "LICENSE.Orchestra",
+      "publisher_repository": "Orchestra-Research/AI-Research-SKILLs",
+      "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "bytes": 1095,
+      "git_blob_oid": "943d5753a5f02f9ef352ff8a1706f167004d6e6d",
+      "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/outlines",
+    "change": "Complete unchanged original publisher package and original applicable MIT notice; untouched human-import predecessor retained. No formatting, shortening, padding or example execution.",
+    "candidate_added_original_files": [],
+    "original_entry_changes": {
+      "SKILL.md": "--- manual-import/SKILL.md\n+++ primary-original/SKILL.md\n@@ -4,11 +4,8 @@\n version: 1.0.0\n author: Orchestra Research\n license: MIT\n+tags: [Prompt Engineering, Outlines, Structured Generation, JSON Schema, Pydantic, Local Models, Grammar-Based Generation, vLLM, Transformers, Type Safety]\n dependencies: [outlines, transformers, vllm, pydantic]\n-metadata:\n-  hermes:\n-    tags: [Prompt Engineering, Outlines, Structured Generation, JSON Schema, Pydantic, Local Models, Grammar-Based Generation, vLLM, Transformers, Type Safety]\n-\n ---\n \n # Outlines: Structured Text Generation\n"
+    },
+    "forge_visibility": "Existing private authenticated native distribution; not anonymous public availability.",
+    "native_update": "Accepted original content-identical baseline bind without sync followed by original same-ID complete-source update; remote no-force Git binding remains pending signed publication and complete remote acceptance."
+  },
+  "runtime_acceptance": {
+    "original_representative_update_and_original_import_rollback_receipt": "provenance/skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json",
+    "live_native_full_read": true,
+    "live_native_update": true,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "runtime_examples": false,
+    "selected_deployments": [],
+    "runtime_cautions": [
+      "trust_remote_code=True in vLLM reference",
+      "schema validity is not truth or custom cross-field validation",
+      "historical APIs, zero overhead and 100 percent validity claims not measured"
+    ]
+  }
+}

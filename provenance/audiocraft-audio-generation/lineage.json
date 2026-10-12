@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "package_name": "audiocraft-audio-generation",
+  "recorded_at_utc": "2026-10-12T22:42:14.303005+00:00",
+  "source_qualification": "Complete unchanged primary publisher stable source; retained Hermes-adapted human import is the predecessor. Manual import is confirmed user operation, not local originality or proof of historical damage cause.",
+  "distribution": {
+    "repository": "Orchestra-Research/AI-Research-SKILLs",
+    "stable_tag": "v1.7.2",
+    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "tree": "eb544e88f08d76170d17050b10c18a317afd0314",
+    "subpath": "18-multimodal/audiocraft",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "03b900a0b718c1057945483e0f107876ccdb9ae2",
+        "bytes": 16308,
+        "sha256": "3f9efaebd7331bea86022a101329074c6eab8af2d33591e691c565fcba641a5f"
+      },
+      "references/advanced-usage.md": {
+        "mode": "100644",
+        "git_blob_oid": "953be2b4a560cd5d33f6f5675d2f1f3733371ad0",
+        "bytes": 16953,
+        "sha256": "5efe98c6ebcd0107e48c809cadc0e48591f9c235ac47014f39a40772fc45116d"
+      },
+      "references/troubleshooting.md": {
+        "mode": "100644",
+        "git_blob_oid": "7b83e863d65186c80fcd139e425629baddd13bb8",
+        "bytes": 11412,
+        "sha256": "af0c56aca0902aca6f05350caab3750de608cf904a4e6bb9dd0967c664d8de0e"
+      }
+    }
+  },
+  "import_predecessor": {
+    "manager_id": "17e0d186-f7f9-4bcf-a3ad-64e12a014542",
+    "physical_basename": "audiocraft-audio-generation",
+    "display_name": "audiocraft-audio-generation",
+    "source_ref": "/Users/yheng/.hermes/skills/mlops/models/audiocraft",
+    "preserved_complete_path": "provenance/audiocraft-audio-generation/manual-import-predecessor",
+    "complete_manifest": [
+      {
+        "path": "SKILL.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 16189,
+        "sha256": "eebe52632e3312a55a352d766828e7153b2ee23e2e67c0e4e874474e5c52198c",
+        "git_blob_oid": "824147fe4117296adf397ee17c580dc05b7fcff2"
+      },
+      {
+        "path": "references/advanced-usage.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 16953,
+        "sha256": "5efe98c6ebcd0107e48c809cadc0e48591f9c235ac47014f39a40772fc45116d",
+        "git_blob_oid": "953be2b4a560cd5d33f6f5675d2f1f3733371ad0"
+      },
+      {
+        "path": "references/troubleshooting.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 11412,
+        "sha256": "af0c56aca0902aca6f05350caab3750de608cf904a4e6bb9dd0967c664d8de0e",
+        "git_blob_oid": "7b83e863d65186c80fcd139e425629baddd13bb8"
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human confirmed manual Manager import; import/local is maintenance state and does not establish first authorship."
+  },
+  "notices": {
+    "Orchestra": {
+      "filename": "LICENSE.Orchestra",
+      "publisher_repository": "Orchestra-Research/AI-Research-SKILLs",
+      "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "bytes": 1095,
+      "git_blob_oid": "943d5753a5f02f9ef352ff8a1706f167004d6e6d",
+      "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/audiocraft-audio-generation",
+    "change": "Complete unchanged original publisher package and original applicable MIT notice; untouched human-import predecessor retained. No formatting, shortening, padding or example execution.",
+    "candidate_added_original_files": [],
+    "original_entry_changes": {
+      "SKILL.md": "--- manual-import/SKILL.md\n+++ primary-original/SKILL.md\n@@ -1,15 +1,11 @@\n ---\n name: audiocraft-audio-generation\n-description: \"AudioCraft: MusicGen text-to-music, AudioGen text-to-sound.\"\n+description: PyTorch library for audio generation including text-to-music (MusicGen) and text-to-sound (AudioGen). Use when you need to generate music from text descriptions, create sound effects, or perform melody-conditioned music generation.\n version: 1.0.0\n author: Orchestra Research\n license: MIT\n+tags: [Multimodal, Audio Generation, Text-to-Music, Text-to-Audio, MusicGen]\n dependencies: [audiocraft, torch>=2.0.0, transformers>=4.30.0]\n-platforms: [linux, macos]\n-metadata:\n-  hermes:\n-    tags: [Multimodal, Audio Generation, Text-to-Music, Text-to-Audio, MusicGen]\n-\n ---\n \n # AudioCraft: Audio Generation\n"
+    },
+    "forge_visibility": "Existing private authenticated native distribution; not anonymous public availability.",
+    "native_update": "Accepted original content-identical baseline bind without sync followed by original same-ID complete-source update; remote no-force Git binding remains pending signed publication and complete remote acceptance."
+  },
+  "runtime_acceptance": {
+    "original_representative_update_and_original_import_rollback_receipt": "provenance/skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json",
+    "live_native_full_read": true,
+    "live_native_update": true,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "runtime_examples": false,
+    "selected_deployments": [],
+    "runtime_cautions": [
+      "model downloads, CUDA-centric examples and audio file writes",
+      "all-interface FastAPI and share=True Gradio publication",
+      "separate model/software licenses and Python 3.12 compatibility not qualified"
+    ]
+  }
+}

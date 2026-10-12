@@ -1651,6 +1651,39 @@ The original Manager same-ID update and complete `markdown` reads passed for all
 
 Signed source publication and complete remote readback passed (`f5d816a496be77e30e2ed30a7622c32705cd5cad`: all 3,859 tree/archive leaves and all 31 changed complete bodies equal). All four no-force content-identical private-Git bindings passed, including post-Git original-import rollback and complete restoration. Original native backup `eac6a876a057829db8a63d1fe1eb527d9af0305a` / `sm-v-20261012-214414-eac6a87` passed with all 2,914 leaves and 14 changed full bodies equal; its unchanged device identity remains unsigned. Current counts are 226 Git, 57 import and two separately owned local entries; 74 of the confirmed 131 manual imports now have complete maintained sources/notices. The owned fixture was removed natively and exact complete reads refused. Full binding/recovery/backup evidence was signed and read back at `65b67cf6ed805d6c50b5cfd56a2defcb726a294d` (all six changed complete bodies and 3,859 full tree/archive leaves equal). Exact workspace and native fixture namespace cleanup are now accepted: 219 work files / 111 directories and 41 native metadata files / 26 directories removed; the two exact roots are absent. All 281 unaffected package sources and 751 immediate literal links were preserved. Required failed receipts and complete import predecessors remain in source/Git; no secret values or hashes were read. Only final changed cleanup receipt/progress remote publication remains for this batch. Source fidelity does not qualify model benefit, stable natural triggering, current API recipes or GUI use. The unchanged GRPO examples refer to undefined code reward helpers and unsandboxed example `exec`; current Whisper Python 3.12 and historical GGUF build/network examples remain runtime-unqualified and are not executed. Full records: [primary Orchestra source updates](skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json).
 
+### Eight further complete primary Orchestra sources
+
+The next bounded batch restores `audiocraft-audio-generation`,
+`segment-anything-model`, `stable-diffusion-image-generation`,
+`modal-serverless-gpu`, `dspy`, `guidance`, `outlines` and `peft-fine-tuning`
+to all unchanged Orchestra stable `v1.7.2` publisher files at
+`773a52944ba4747a18bd4ae9ade53fff041adcbc`, plus the exact original MIT notice.
+All 27 original files, including 19 references and 384,518 original bytes,
+were completely read and matched; original import predecessors remain intact.
+The original Manager same-ID update and current complete `markdown` reads
+passed for all eight without deployment or preset changes.
+
+The final preservation assertion initially failed because a caller keyed
+manifests by display name: six duplicate names overwrote other package records,
+and `hf-cli` was mistaken for a physical directory. The corrected check uses
+the native ID and actual `path`, retaining the failed record and the six
+complete preimages from the earlier immutable receipt. All 277 unaffected
+packages now match in full bytes, modes, ownership and literal symlink targets;
+all 285 IDs, 723 explicit deployments and 751 link descriptors representing
+748 distinct physical links remain preserved. No foreign content was restored,
+deleted or re-updated to hide the caller defect.
+
+Source publication, private-Git binding, native backup, complete remote
+readback and exact batch cleanup remain pending. Current native counts are
+226 Git, 49 import and ten local entries, including these eight transitional
+bindings. The qualified private-Git maintenance total remains 74 of the 131
+human imports until this batch closes. No example execution, model download,
+dependency install, original formatting or GUI/model-benefit claim was made.
+Full source, failed assertion, correction and current read evidence are in
+[the eight-source followthrough receipt](skill-stack-doctor/native-eight-complete-primary-orchestra-followthrough-20261013.json).
+The whole workstation goal remains active; this source repair does not replace
+the eight required outcome groups.
+
 ## Evaluation rules and primary/backup decisions
 
 The existing 4 October 2026 outcome, hard-requirement and experiment contract below is unchanged. Current descriptive choices follow it; complete original alternatives and dated outcomes remain pinned, not rewritten as current acceptance.
