@@ -40,6 +40,16 @@ is closed at source, native update/recovery, remote and cleanup boundaries.
 GUI/useful-task acceptance and the other 128 imports remain open, not inferred
 from these three repairs.
 
+The next 22-package notice-maintenance batch preserves 163,659 complete
+publisher-procedure bytes. Current official stable v0.21.7 and its complete tree
+confirm exact one-file package equality and only the root MIT notice on each
+selected ancestor path. All 22 original IDs passed isolated native complete
+update, original import-type/source-ref/body/choice rollback and restoration.
+The [complete batch receipt](skill-stack-doctor/native-import-batch-maintenance-20261012.json)
+retains public source, manifest and native command bodies. Source packaging is
+ready; live maintenance, published Git binding, remote backup and cleanup remain
+pending. This is source repair, not new deployment or GUI/model-task acceptance.
+
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
 Hermes command/content refresh and MCP consent, RepoWise generation/source-selection
