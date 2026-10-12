@@ -25,6 +25,18 @@ service promotion. MEMORY's newly reviewed public evidence removes an accidental
 global prerequisite: synthetic dense validation feedback is not the actual
 preceding preview failure and does not block independent acceptance.
 
+The changed signed ETHOS successor now has independently verified native
+same-wheel isolated installed acceptance, with complete CLI/SDK/MCP, formation,
+runtime activation and recovery results. All 84 suspended WIP paths also have
+complete native patch-restoration integrity. Neither result promotes the host
+CLI, adopts the WIP, closes task 1.5 or supplies the remaining release proof.
+
+MEMORY's one changed native preview has now terminated with HTTP 500 and no
+document. Its public receipt records restoration; private-state equality remains
+original-owner evidence. Independent current Codex Semantica reads now return
+all four selected complete source bodies and their exact support/version edges.
+This closes that selected reader's stale-source observation, not global refresh.
+
 This checkpoint supersedes duplicated current-status prose and overdue review
 dates, not the historical evidence or acceptance contract. The complete
 153,583-byte predecessor, including every result, failure, count, limitation and
@@ -364,6 +376,22 @@ reader boundary. It does not qualify automatic or changed-source/same-transport
 refresh, loaded-original-code identity, permanent withdrawal, source/vector
 rollback, multiwriter/CAS or whole-corpus freshness.
 
+The changed [current parent direct-MCP source receipt](/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/native-original-browser-diagnostics-and-source-actors-20261012T0241Z/native-semantica-parent-current-source-20261012T0116Z-public.json)
+has 3,472 bytes, SHA256
+`35bfb62db44ed83fd54cbc4d2347a094e360184d9fda303666928889d44caae8`,
+and mode `0600`. Root independently read all four complete current sources and
+queried their exact identities through its own original Codex Semantica MCP:
+the 13,346-byte Data asset qualification note, 10,785-byte department data source,
+100,692-byte organization model and 15,439-byte data-map/quant-benchmark source.
+All 140,262 native body bytes match the complete current source hashes.
+The three exact `supported_by` edges and outgoing
+`SUPERSEDES_DOCUMENT_VERSION` predecessor agree. No source, graph, provenance,
+configuration, session, model or daemon was changed. The owner additionally
+reports bilingual discovery for this selected note; Root's independent scope is
+complete native reading and those exact relationships, not every consumer,
+automatic refresh, GUI, vector quality or corpus completeness. A different
+team-collaboration note returning null remains its own unresolved scope.
+
 The [fixed opt-in candidate](skill-stack-doctor/native-three-current-maintenance-20261010/current-Semantica-opt-in-source-reload-independent-acceptance-20261011.json)
 has 30 installed-wheel cases and separately 311 passed/4 skipped/43 subtests in
 its source-selected gate. Root accepted the complete retained originals without
@@ -456,17 +484,68 @@ rerun or clean-report claim is made. Earlier failed receipts and foreign WIP
 remain intact. The installed host source is still `1e6fd8ee`; the selected
 repository runtime remains `947cd020`, not this signed candidate.
 
+The changed [same-wheel native installed result](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/signed-successor-installed-acceptance/native-success.json)
+now closes the candidate's full declared isolated `install_smoke` invocation:
+563.83 seconds, exit zero, no timeout, under the original 600-second deadline.
+Root independently compared the complete 9,715-byte receipt
+(`259915e1da0335cfaea913ba9142187c49b11684dd5acefabe016dbbbb636c1b`)
+against the native `smoke.json` and the complete JSON in retained stderr.
+The original source remains clean at signed `211364e1f`, tree
+`1307959b3dc910f2b18ae8f4a7295ac22d1673a2`. The exact 60,015,788-byte wheel
+matches `8170d70576b1a38b29784ec6a1940fc939446bd6e9847b2bc38344a213984c52`.
+CLI/SDK/MCP, greenfield/brownfield formation, behavioral handoff, immutable
+identity, hook/successor activation, real merge, relocation/signature/retirement
+recovery and two-repository shared-byte supply are in this native result.
+Missing/damaged selection and rejected supply preserve their declared recovery.
+Root confirms original PID 48550 and the exact isolated work directory absent.
+This is macOS arm64 isolated installed acceptance, not adopted integration,
+host upgrade, managed-repository rebinding, stable publication, Linux/Windows,
+hosted CI or retained package-manager upgrade/rollback/uninstall.
+The native `package_manager_uninstall_qualified` remains false.
+
+The existing [84-path WIP recovery manifest](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/remaining-wip-conservation/manifest.json)
+and complete forward patch now have independent native restoration integrity.
+All 64 complete signed baseline bodies matched; original `git apply` in one
+owned ignored scratch reconstructed 81 complete files / 1,221,624 bytes and
+three required absences. Every full-body hash and file mode matched the manifest.
+The complete patch is 502,135 bytes, SHA256
+`aedaf99842e78260365d51ba1882ce0f5547266fbf58a8dfb9b93f765b92c3d0`.
+The manifest remains `4ab0ff9e5e5dab98eb5a1105000fb0ee79a20d13afc3be0c105061f0011fea8b`;
+source/index/refs and original recovery bytes were unchanged, and exact scratch
+cleanup completed within the 0.567-second operation. This is conservation and
+restorability, not semantic content qualification or withdrawal. Preserve the
+original 150.077-second inverse-prewrite failure and all WIP until its current
+owner qualifies and releases that recovery.
+
+The owner's [semantic withdrawal differential](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/semantic-withdrawal-differential-20261012/result.json)
+separately demonstrates lost static coverage: aliased dynamic subprocess dispatch
+changes UNKNOWN to PASS, and aliased `os.getenv` changes BLOCK to PASS, at
+withdrawal `b18465bb` relative to `9add3789`; accepted `1e6fd8ee` restores their
+UNKNOWN/BLOCK verdicts. The canonical environment-access control stays BLOCK.
+Root completely read the nine observations and the 5,062-byte executed harness,
+including its supplied repository-file observation seam. This is exact-source
+semantic differential evidence, not native full proof, runtime-effect/custody
+equivalence, accepted withdrawal or performance qualification. The existing
+ETHOS/withdrawal owner coordinates the minimal sound correction; Root does not
+adopt, restore or take over that foreign lane.
+
 #### Owner and next executable action
 
 The existing ETHOS owner finishes its installed-product 1.5 journey under its
 own admitted Change/Work Lane. Accept actual task-state/side-effect evidence,
 failed-path recovery, complete Agent handoff and final installed continuation.
-The original resource-lifetime source correction is now signed, but its admitted
-successor/observer supply and retained upgrade/rollback/uninstall are still
-required, followed by the fresh exact-source native proof. Do not hand-install
-that candidate, substitute source tests for installation or repeat the unchanged
-600-second workload. Preserve the accepted short-path journey and both earlier
-failures while qualifying only the changed remaining boundary.
+The signed successor's declared isolated install is now accepted; keep formal
+integration, actual host/repository transition, retained package-manager
+upgrade/rollback/uninstall and fresh exact-source native proof incomplete.
+The original [native proof-readiness result](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/successor-proof-readiness.json)
+remains `block/gapped` with behavior and static-analysis obligations unproved.
+The owner separately reports a selected-test budget mismatch; it must qualify
+its native configuration rather than blindly enlarge the bound or start an
+unchanged full proof. Preserve the complete WIP recovery
+and independently evidenced static-coverage regression at their existing owners.
+Do not hand-install the candidate, rerun the successful isolated install or the
+unchanged 134-case source gate. Preserve all earlier failures and the accepted
+short-path journey while qualifying only changed remaining boundaries.
 Root neither impersonates the holder nor creates a second parser, Change,
 task ledger or synthetic lifecycle.
 The native `tasks.md`/apply/validation/archive contract remains authoritative.
@@ -528,6 +607,23 @@ not persisted canonical id/text objects. Source-integrity, historical and
 installed-consumer gates remain independent; no new model result, production
 change, task closure or private-store inspection is accepted from this preflight.
 
+The one changed [positive-shape native preview](/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/native-original-browser-diagnostics-and-source-actors-20261012T0241Z/native-positive-shape-selective-preview-20261012T0108Z-public.json)
+has now been submitted once and terminated, not remained a pending plan.
+Root read the complete 2,575-byte public result, SHA256
+`aae0fd09d2f06034535fecebf0be0a0e4473faa8ef67ff9aee697c3dd77c8dfe`,
+mode `0600`. The POST began at 01:08:15.870241 UTC and returned HTTP 500;
+the owner reports a native 300.2-second wall timeout. The single completed LLM
+call has 3,750 input tokens, 479 output tokens and a 2,800-token reservation,
+within the unchanged 32,768 context. This first-call result is not a completed
+preview, a subsequent-envelope acceptance or semantic document.
+The public terminal at 01:13:19.534316 UTC records exact native definition/default
+restoration, target/peer models/history and all source/chunk preservation, native
+call release and closed caller resources. Those private pre/post equalities are
+original-owner observations; Root neither inspected nor copied their bodies.
+No production promotion, budget/vendor change or foreign-job cancellation was
+made. The actual unfinished preview is distinct from synthetic dense feedback;
+its dependent content/quality requirement remains incomplete.
+
 #### Owner and next executable action
 
 The existing MEMORY owner finishes original source-policy/result/HTTP/CLI
@@ -543,13 +639,13 @@ qualifications, and keep every-Agent behavioral adoption distinct.
 No generic MEMORY test, secret read, new bus or authentication retry is a
 prerequisite to the already accepted incident recovery.
 
-Continue the existing owner's one materially changed reversible native preview
-only after its exact positive submission-shape guidance, required reason-envelope
-counts, actual completion setting, bounded execution slot and fresh preimages
-are qualified. Preserve foreign sibling changes and earlier failures; immediately
-restore the exact native definition and independently review the complete result.
-Do not repeat dense synthetic controls, shorten the eight sources or enlarge the
-budget instead of correcting source attribution and historical/task semantics.
+The one changed positive-shape preview has ended unsuccessfully with restoration
+recorded. Its existing owner now diagnoses the original continuation after the
+first model call and emitted recall tools; a new preview needs materially changed
+root-cause evidence, not the same request with a larger budget. Preserve foreign
+siblings, complete eight sources and every earlier failed receipt. Keep
+source attribution, historical/task semantics and content-quality acceptance
+open; do not repeat dense synthetic controls or supply a handwritten answer.
 
 ### Remaining latest-stable maintenance
 
