@@ -316,6 +316,30 @@ and the [full-content reproduction](skill-stack-doctor/native-three-current-main
 preserve that demonstrated gap. Batch size and larger evidence budgets do not
 repair the dropped tail or an omitted function.
 
+The original owner's [isolated source/vector recovery reader](/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-source-vector-recovery-reader-20261011T2355Z/native-restore-and-reader.json)
+restored the 1,083,949,056-byte SQLite preimage and base-plus-delta vector
+archives into its exact isolated data target. All 1,234 vector-file bytes,
+hashes, modes and owners equal the original retained manifest. Original
+RepoWise 0.55.0 source/vector APIs returned three complete documents, listed
+15,886 vector page IDs and returned ten nearest results from one existing
+4,096-dimension stored vector. No embedding/model call was made.
+Root independently checked the complete retained document bodies and receipt
+identity; two bodies equal the preceding accepted MCP originals. It compared
+all restored-manifest rows with the original manifest and all 1,235 removed
+file rows with their restoration identities. The [exact cleanup receipt](/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/repowise-original-current-source-cutover-20261009T1524Z/native-source-vector-recovery-reader-20261011T2355Z/accepted-and-cleanup.json)
+and current path check qualify the isolated target's absence after removal of
+1,647,277,720 regular-file bytes. The reader receipt has 754,730 bytes, SHA256
+`fcbaf93b149349ab0e32a12566b2f7b8d05286196634887b53015368b1b27971`;
+the cleanup receipt has 626,530 bytes, SHA256
+`c50d3869c17eb16a07fc59a833b93e9af120879954bf6a3ea26371e529c2c818`.
+Native API execution and live-store preservation are original-owner evidence;
+Root checked original recovery retention as metadata only and did not read or
+hash private/live stores. This accepts isolated data-restoration readability,
+not online runtime/MCP rollback, semantic completeness or embedding quality.
+Original recovery stays under its existing custodian until the actual consumer
+transition qualifies. Native `reindex` is reconstruction, not preimage recovery;
+no nonexistent `backup`/`restore` CLI or repeated trial is used.
+
 The earlier current-Codex complete 13,346-byte Semantica source note and
 missing-identity control remain accepted at their dated scope. Root now also
 completely reads the 6,086-byte reviewed runtime-intelligence note through the
