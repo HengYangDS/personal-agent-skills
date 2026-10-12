@@ -31,8 +31,8 @@ runtime activation and recovery results. All 84 suspended WIP paths also have
 complete native patch-restoration integrity. Neither result promotes the host
 CLI, adopts the WIP, closes task 1.5 or supplies the remaining release proof.
 
-MEMORY's one changed native preview has now terminated with HTTP 500 and no
-document. Its public receipt records restoration; private-state equality remains
+The preceding MEMORY native preview terminated with HTTP 500 and no document.
+Its immutable receipt records restoration; private-state equality remains
 original-owner evidence. Independent current Codex Semantica reads now return
 all four selected complete source bodies and their exact support/version edges.
 This closes that selected reader's stale-source observation, not global refresh.
@@ -42,16 +42,19 @@ effect/preservation receipt and verified exact stage retirement. Its current
 registered MCP still returns `node=null`; the earlier four-source success does
 not clear this distinct changed-source consumer gap. Bound recovery remains.
 
-Root now independently accepts the changed original OMP 18.9.2 zsh/bash
-completion repair and exact stage retirement. This corrects two damaged
-generated carriers, not the binary, vendor pipe behavior, loaded user shells
-or global rule assembly. The changed ETHOS semantic prerequisite is terminal
-and identifies 25 unknown and seven orphan sites; it is not a passing proof.
-MEMORY's three public recall diagnostics likewise narrow diagnosis without
-qualifying the failed preview. The changed Graphify 0.9.86 and Phoenix 20.21.0
-native package/use/cleanup batches now have independent acceptance.
-ETHOS's changed native package-manager transition and canonical-path activation
-are qualified at their isolated scope, not host adoption or task 1.5.
+Root now independently accepts the original OMP 18.10.0 stable supplier, three
+complete regenerated completion carriers and exact native stage/predecessor
+retirement. Vendor pipe behavior, warm shells and global rule assembly remain
+unqualified. ETHOS's signed finite-sequence repair has a complete 752-case native
+source qualification; semantic proof, feature join and installed task 1.5 remain
+open. Complete selector/manifest preservation is unproved: the earlier receipt
+retains Boolean fields but no exact pre/postimages. MEMORY's changed two-batch
+preview now returns HTTP 200 in 146.893 seconds, with eight source anchors and
+eight generated items reported in public evidence. Its quality, persistence and
+actual-consumer readback remain pending original-owner acceptance. The changed
+Graphify 0.9.86 and Phoenix 20.21.0 native package/use/cleanup batches retain their
+independent acceptance. ETHOS's native package-manager transition and canonical
+path activation remain qualified only at their isolated scope.
 All eight outcome groups retain their full scope and independent acceptance
 boundaries.
 
@@ -469,6 +472,15 @@ accepted. All-project automatic use, current-user withdrawal, Hermes adaptation
 and measured model savings remain unproved. Do not add global hooks or another
 memory owner.
 
+Fleet's [exact native batch readback](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/hermes-active-Desktop-selected-acceptance-20261011T0720Z/OMP18100-official-native-supplier-20261012/final-native-owner-readback.json)
+records `ctx_batch_execute` returning `Batch execution error: disk I/O error`
+for three bounded read-only Brew/Doctor/MAS probes. The allowed original command
+fallbacks all terminate at exit zero. Root's current `ctx_execute_file` public
+file derivations succeed; they do not repair or qualify the failed batch/index
+path. The existing native MCP runtime owner retains that exact scope with review
+on 13 October UTC; no index edit, server restart, service or permission expansion
+was used to hide it.
+
 #### Owner and next executable action
 
 Hermes/Fleet owns RepoWise generation/index/configuration and retained-session
@@ -613,8 +625,12 @@ repository correctly remains blocked by `accepted_head_unavailable` and
 `candidate_branch_missing`. Status equality is not repository acceptance.
 The complete 11,933-byte receipt is
 `9f0e1daa128d2d86791e3fc90cbbaac3c1b992e2b798b1d05add1454250b64ce`.
-Direct selector/manifest preservation remains original-owner evidence pending
-its existing complete comparison; Root requested that evidence, not a replay.
+Complete selector/manifest byte preservation is unproved. The original owner
+confirmed that this retained directory has only Boolean fields and native
+status bodies, not complete selector/manifest pre/postimages or byte-bound
+comparisons; deleted scratch cannot supply them. The existing acceptance owner
+will qualify that missing comparison at its next bounded native transition.
+Do not promote the fields or replay the completed lifecycle to hide this gap.
 
 The same correction normalizes dependency-file coordinates at the existing
 supply owner after file-link refusal and before prefix containment.
@@ -628,6 +644,21 @@ The earlier empty-cache failure remains preserved. Native host
 `ethos --version` still selects `1e6fd8ee`; no host/repository adoption,
 shared-feature join, semantic proof, Linux/Windows, release or task 1.5 closure
 is inferred from these isolated transitions.
+
+The signed [finite-sequence source correction](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/semantic-argv-expansion/owner-native-qualification.json)
+at `2011692a61cf4caf99191ce000a85e90c82943e7` now has independent source-slice
+acceptance. Two public starred-sequence cases fail before the owning correction;
+the native successful run passes all 752 cases in 8.02 seconds with fatal warnings,
+no failures, errors or skips. Complete native JUnit and original raw Allure
+results agree. Root verifies the signature, six retained evidence identities
+and exact test/cache scratch absence without replaying that suite. The earlier
+import-collection failure remains retained separately, not counted as green.
+The same sequence owner carries finite origins for container and call expansion;
+opaque prefixes remain unknown. The complete 2,613-byte terminal is
+`323fb37324cc8f352db3ab5492a18d9227bbdba8dd9dc6701a9f16307ca828ad`.
+Global console-log embedding remains an advisory. This does not qualify every
+unknown/orphan site, command-versus-shell observation, feature join, native proof,
+task 1.5, installed adoption or release; those remain with the original owner.
 
 #### Owner and next executable action
 
@@ -661,7 +692,7 @@ two-project prompt assembly/rollback is accepted. Every running Agent's loading
 and behavior remain separate. Review after about 60 active minutes at a safe
 boundary and before closeout; idle time creates no catch-up reviews or scheduler.
 
-OMP's original 18.9.2 source now resolves an unqualified assembly prerequisite.
+OMP's original 18.10.0 source retains the same unqualified assembly prerequisite.
 Native RPC `get_state` exposes the actual `session.systemPrompt`, but default
 SDK initialization still discovers the agent SQLite authentication store and
 may preconnect a model host. Provider `auth: none` marks a keyless endpoint,
@@ -758,6 +789,21 @@ database-slowness diagnosis but do not establish that preview's actual
 continuation failure, source-faithful generation or readiness for another run.
 Private response bodies were not read, copied or indexed by Root.
 
+The changed [two-batch original refresh preview](/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/native-original-browser-diagnostics-and-source-actors-20261012T0241Z/native-two-batch-precise-preview-20261012T0330Z-public.json)
+now returns HTTP 200 in 146.893 seconds. Its public trace
+`1c567220-ca0a-4510-98b0-d47aaa92dbca` records five recall calls in batches of
+two and three, followed by native expansion, and four terminal model calls.
+The [public grounding readback](/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/native-original-browser-diagnostics-and-source-actors-20261012T0241Z/native-two-batch-precise-preview-20261012T0330Z-grounding-public.json)
+reports all eight original source IDs and complete source equality, eight items
+and 283 words. These private-body comparisons remain original-owner evidence;
+Root reads only public receipts. The original provider, context and completion
+reservation are unchanged; logged usage is not full wire input, and two native
+logger inputs are truncated. The dry-run label `content_written` is not page
+persistence. Exact definition/content/history/source restoration and closed
+caller resources are reported; semantic review, production promotion and the
+complete actual-consumer readback remain unaccepted. This changed success does
+not explain away the earlier internal continuation timeout.
+
 #### Owner and next executable action
 
 The existing MEMORY owner finishes original source-policy/result/HTTP/CLI
@@ -773,20 +819,20 @@ qualifications, and keep every-Agent behavioral adoption distinct.
 No generic MEMORY test, secret read, new bus or authentication retry is a
 prerequisite to the already accepted incident recovery.
 
-The one changed positive-shape preview has ended unsuccessfully with restoration
-recorded. Its existing owner now diagnoses the original continuation after the
-first model call and emitted recall tools; a new preview needs materially changed
-root-cause evidence, not the same request with a larger budget. Preserve foreign
-siblings, complete eight sources and every earlier failed receipt. Keep
-source attribution, historical/task semantics and content-quality acceptance
-open; do not repeat dense synthetic controls or supply a handwritten answer.
+The changed two-batch preview is now terminal with HTTP 200 and original
+definition restoration reported. Its original owner now completes independent
+source-faithful review, native persistence and the complete registered-consumer
+readback; the public shape and source-ID checks are not that acceptance. Preserve
+foreign siblings, all eight complete originals and every earlier failed receipt.
+Do not replay the old timeout, repeat dense synthetic controls, raise model
+budgets or supply a handwritten answer.
 
 ### Remaining latest-stable maintenance
 
 #### Current acceptance boundary
 
 The accepted current source/package batches include Manager 1.41.0,
-Birdview 0.4.0, Remotion 4.0.534, OMP 18.9.2, AltTab 11.9.1, CC Switch 4.0.9,
+Birdview 0.4.0, Remotion 4.0.534, OMP 18.10.0, AltTab 11.9.1, CC Switch 4.0.9,
 Cua's complete source pack and OCR's stable source/recovery-map alignment.
 Their pinned complete receipts remain; release labels identify dated admission,
 not a fresh whole-host currency claim.
@@ -824,7 +870,7 @@ receipt. Both owned runtime/evidence stages are absent; their original parents
 remain empty with the same inodes, modes and owners.
 Real OMP model/Skill use and retained user-session recovery remain unaccepted.
 
-The changed [original OMP completion cutover and cleanup](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/hermes-active-Desktop-selected-acceptance-20261011T0720Z/OMP1892-native-supplier-and-cleanup-accepted-20261012.json)
+The preceding 18.9.2 [original OMP completion cutover and cleanup](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/hermes-active-Desktop-selected-acceptance-20261011T0720Z/OMP1892-native-supplier-and-cleanup-accepted-20261012.json)
 corrects the earlier generated-carrier acceptance: both deployed zsh/bash
 completions had an extra duplicated leading 512 bytes and native parse failures.
 The original generator's regular-file output was correct. Fleet preserved
@@ -834,7 +880,8 @@ Root independently verified seven complete public originals, decoded both
 preimages/current outputs, current live bytes/inodes/modes/owners/literal links
 and protected binary/formula/fish identities. Both current native syntax calls
 also passed independently; retained registration returns `1:_omp` for zsh and
-`complete -F _omp omp` plus `--thinking` for Bash. Current zsh is 34,828 bytes,
+`complete -F _omp omp` plus `--thinking` for Bash. At that admission zsh was
+34,828 bytes,
 SHA256 `ffa6a9a8033e57aa97ebb43ad323496cb19d60aacd9eefdebc127d7819ba1555`;
 Bash is 28,176 bytes,
 `565e837f5f8f90ab7bbd624b4ca6724c1c3a60739a0ca050c2a6ddbdf31afb42`.
@@ -847,6 +894,47 @@ configuration, credentials, models or sessions changed. The underlying vendor
 stdout-pipe behavior remains unfixed; future native upgrades require these
 actual completion checks. Warm shells, fish use, rule assembly and model/Skill
 task acceptance remain unqualified.
+
+The original [OMP 18.10.0 native supplier/completion batch](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/hermes-active-Desktop-selected-acceptance-20261011T0720Z/OMP18100-official-native-supplier-20261012/batch-accepted.json)
+now supersedes the 18.9.2 installed-version claim without replaying its model
+trial. The current complete 216,597,536-byte ARM64 binary equals the official
+stable supplier at SHA256
+`96e205205b484c7fa32c6f299694d5802904e4d412f831652984d5b17b26e451`.
+Strict native Developer ID verification passes for Can Boluk / `VTLHGQC72S`.
+All three new installed completion files repeated the first 512 bytes. Fleet
+preserved complete malformed preimages and used the original CLI regular-file
+generation to repair only those carriers. Root compares the complete live
+binary, three repaired bodies and preimages, literal links, modes and owners.
+Zsh is 35,517 bytes at
+`6c29af8d5a41249f8d35edab41ffb200f1668113900003398c210bd58f0027ca`;
+Bash is 28,814 bytes at
+`ae0ba2c51d148f2f3ad048106e2609dcd967ca498ea983ff8ae6bf659ab2f4c1`;
+fish is 48,688 bytes at
+`e61c4ae4e1ac1516d82fd16bf54a57eedaa85cfb0ed0dfd230ad3937195e030d`.
+Original zsh/Bash syntax and actual registration/value readbacks pass; fish is
+generation/hash-only because its interpreter is absent. The vendor pipe defect,
+warm-shell loading, default SDK/RPC/authentication, global rules and real
+model/Skill use remain unqualified. No vendor source, formula, credentials,
+model, user shell or session was changed.
+
+The 2,992-byte batch terminal is
+`5f6de6c1027504e6a55879b87b39844dca783977d29935442ac47c8fb2814088`.
+Its exact stage of twelve files and six directories is absent, retiring
+314,727,269 regular-file bytes. After named predecessor-consumer release, the
+original [Brew retirement](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/hermes-active-Desktop-selected-acceptance-20261011T0720Z/OMP18100-official-native-supplier-20261012/predecessor-native-retirement-accepted.json)
+removes only the unlinked 18.9.2 keg: seven files and ten directories,
+216,498,357 regular-file bytes. Root verifies all seventeen predecessor entries
+absent and all seventeen current-keg objects, five external links and the
+original formula unchanged in complete bytes, inode, mode and ownership.
+After independent complete-current supplier acceptance and exact consumer
+release, the original [cache retirement](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/hermes-active-Desktop-selected-acceptance-20261011T0720Z/OMP18100-official-native-supplier-20261012/current-cache-native-retirement-accepted.json)
+also removes only the current OMP alias and resolved download, 216,597,536 bytes.
+Both exact paths are absent. Root verifies unchanged complete current-keg/link/
+formula identities, all 38 immutable public evidence identities and all 588
+unrelated download/cache sibling metadata. The original scoped dry-run and
+apply agree. Stage, predecessor and cache retire 747,823,162 regular-file bytes
+in total. Failed/preimage/advisory originals remain required evidence, not
+cleanup targets; no remaining OMP batch download-recovery consumer is inferred.
 
 The [original two-formula Brew batch](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/Brew-mcporter-pipx-stable-20261012T0040Z/batch-accepted.json)
 qualifies MCPorter `0.14.2` to `0.14.3`, pipx `1.17.12` to `1.17.13`, and
