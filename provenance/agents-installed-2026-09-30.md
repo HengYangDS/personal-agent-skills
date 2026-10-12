@@ -1673,13 +1673,29 @@ all 285 IDs, 723 explicit deployments and 751 link descriptors representing
 748 distinct physical links remain preserved. No foreign content was restored,
 deleted or re-updated to hide the caller defect.
 
-Source publication, private-Git binding, native backup, complete remote
-readback and exact batch cleanup remain pending. Current native counts are
-226 Git, 49 import and ten local entries, including these eight transitional
-bindings. The qualified private-Git maintenance total remains 74 of the 131
-human imports until this batch closes. No example execution, model download,
+Signed source `760c5d9cf380e6ce380859f88e3c7ea73d2c76e7` is accepted remotely:
+all 3,930 tree/archive leaves and all 72 changed full bodies agree. Original
+no-force, content-identical `set-source` passed for the same eight IDs, followed
+by complete native reads and full preservation checks. Only their eight
+existing recovery-map source objects changed; user selections and all other
+recovery data remain intact. Original native backup
+`488b54ddc1643655c82f309b0b6d873fca7b1a8a` /
+`sm-v-20261012-231212-488b54d` passed remote readback of all 2,922 leaves and
+25 changed complete bodies. Its original device identity remains unsigned.
+Current native counts are 234 Git, 49 import and two separately owned local
+entries; 82 of the 131 human imports now have qualified complete maintained
+sources/notices. Exact owned-workspace cleanup and final changed evidence
+publication remain pending.
+
+SSH publication first refused the existing public key; the unchanged configured
+native HTTPS credential helper then published without key extraction, login,
+scope change or remote rewrite. A redacted native backup scan found two generic
+API-key matches in old executable-fingerprint metadata. Both equal the exact
+official AIGW stable `v0.3.1` public binary, not credentials; the failed scan and
+initial comparison against installed `v0.3.5` remain retained. No global ignore
+or recovery-field change was added. No example execution, model download,
 dependency install, original formatting or GUI/model-benefit claim was made.
-Full source, failed assertion, correction and current read evidence are in
+Full source, failed assertions, corrections and current read evidence are in
 [the eight-source followthrough receipt](skill-stack-doctor/native-eight-complete-primary-orchestra-followthrough-20261013.json).
 The whole workstation goal remains active; this source repair does not replace
 the eight required outcome groups.
