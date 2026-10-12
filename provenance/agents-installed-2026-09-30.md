@@ -73,9 +73,42 @@ notice restoration. `excalidraw/SKILL.md` retains its stricter imported `0600`
 mode; byte parity does not imply that the official Git mode was `0600`.
 The existing restrictive-mode recovery map adds only this exact selected path.
 [Complete-source transaction](skill-stack-doctor/native-import-complete-maintenance-20261013.json)
-retains full native results and the exact failures. Live updates, Git binding,
-remote backup and exact cleanup remain in progress until their terminal results
-are recorded; no new deployment or preset membership is authorized by import.
+now retains the completed original live same-ID notice updates and no-force
+public Git bindings, full native reads, post-Git exact original import rollback,
+and full notice restoration. All 285 IDs, 723 explicit deployment pairs, 748
+literal consumer links, 2,891 pre-existing package entries, Agent settings and
+presets remain unchanged. The 131 human-imported packages still have zero
+native deployments and preset memberships. This batch does not change Hermes
+configuration, user sessions or native model choices.
+
+The signed source at `db14a8330ba27f5d85f814073a99ba153a76092e` has all
+3,513 remote leaves and 166 changed complete remote bodies verified equal.
+Original native backup `3684a680a482f3034e2a0842ebfc1d03a280152b`, snapshot
+`sm-v-20261012-182843-3684a68`, has all 2,867 remote leaves and 55 changed
+complete remote bodies verified equal. It retains its unsigned native device
+identity, not a maintainer signature. The existing recovery map now records all
+285 IDs, 47 accepted manual-import Git revision observations, current original
+bindings and the stricter Excalidraw mode; all native exceptions and selections
+remain preserved. This is recovery data, not a new controller or an assertion
+that every imported capability is admitted.
+
+All 22 isolated fixture IDs are retired and exact-ID reads refuse. The exact
+public workspace and generated native namespace are absent after no-holder,
+full retained-body, hash, mode and owner checks. Cleanup removed 812 owned work
+files, 356 directories and 130 metadata-only native-state files, releasing
+70,478,224 public/derived bytes and 1,503,986 native-state bytes. Secret values
+and hashes were not read. Earlier captured results and the completed command
+prefix remain preserved separately; reproducible remote bodies and the 20 MB
+published diff retain exact immutable Git bindings instead of being embedded
+back into their own receipt. Required failed scans, source/name resolver errors
+and original publisher whitespace diagnostics remain complete in the existing
+receipt. No original procedure/helper/template was formatted or shortened.
+This 22-package batch is closed at source, native maintenance/recovery, backup
+and exact cleanup boundaries. Current sources are 199 Git, 84 imports and two
+separately owned local packages; 47 of the 131 manual imports have qualified
+complete notices and native Git maintenance. GUI, useful-task and natural
+triggering acceptance, the other 84 imports and the frozen consumer outcomes
+remain incomplete.
 
 Two exact original imports remain held and unchanged, not deleted:
 `huggingface-hub` is a short Hermes MIT-labelled reference, while Hugging Face's
@@ -159,19 +192,19 @@ contract below remains unchanged.
 
 ## Facts
 
-Observed on 12 October 2026 through the installed original resolver and native
+Skills/library observations were refreshed on 13 October local time through the installed original resolver and native
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                              | Acceptance limit                                                                            |
-| ------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library       | An available CLI or link is not a loaded task or current GUI proof.                         |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`          | Its parent and external-state namespace are not the resolver's package root.                |
-| Sources             | 285 package rows: 177 Git, 106 user-imported and two local bindings | Import ownership is confirmed; acquisition does not prove original authorship or admission. |
-| Explicit deployment | 723 selected links across 16 consumers; 56 registered Agent records | Registration is not 56 installed or task-qualified Agents.                                  |
-| Maintained source   | 152 package directories and 1,053 tracked Skill files               | This checkout owns selected complete sources/provenance, not another installer.             |
-| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0              | Configured workloads do not prove complete semantics, consent or running-user withdrawal.   |
-| Native backup       | Original native snapshot `83fa8b14e1f477f751618e01fe7daa3204d3fefa` | All 2,835 remote leaves and 67 selected full bodies verified; not live failover acceptance. |
+| Subject             | Current observed scope                                              | Acceptance limit                                                                               |
+| ------------------- | ------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library       | An available CLI or link is not a loaded task or current GUI proof.                            |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`          | Its parent and external-state namespace are not the resolver's package root.                   |
+| Sources             | 285 package rows: 199 Git, 84 imports and two local bindings        | Import ownership is confirmed; acquisition does not prove original authorship or admission.    |
+| Explicit deployment | 723 selected links across 16 consumers; 56 registered Agent records | Registration is not 56 installed or task-qualified Agents.                                     |
+| Maintained source   | 174 package directories and 1,194 tracked Skill files               | This checkout owns selected complete sources/provenance, not another installer.                |
+| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0              | Configured workloads do not prove complete semantics, consent or running-user withdrawal.      |
+| Native backup       | Original native snapshot `3684a680a482f3034e2a0842ebfc1d03a280152b` | All 2,867 remote leaves and 55 changed complete bodies verified; not live failover acceptance. |
 
 The two local bindings are the original installed Hindsight and OpenMontage
 packages, not evidence of local invention. Preserve complete publisher resources,
