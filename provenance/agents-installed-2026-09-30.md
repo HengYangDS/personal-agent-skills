@@ -110,16 +110,35 @@ complete notices and native Git maintenance. GUI, useful-task and natural
 triggering acceptance, the other 84 imports and the frozen consumer outcomes
 remain incomplete.
 
-Two exact original imports remain held and unchanged, not deleted:
-`huggingface-hub` is a short Hermes MIT-labelled reference, while Hugging Face's
-current full `hf-cli` source is distinct and Apache-2.0; name and author text do
-not establish ancestry or a restored primary original. `research-paper-writing`
-contains complete venue templates with LPPL and legacy copyrighted files, so a
-Hermes or Orchestra root MIT notice alone cannot qualify all resource terms.
-All source files are preserved while the precise applicable notices and source
-obligations are resolved. The 13 October full-tree check corrects the earlier
-blanket mode-equality claim: the 24 matched packages have exact complete blob
-parity, with the one preserved stricter import mode described above.
+The held `huggingface-hub` import now has a qualified complete official same-task
+replacement, not a claimed historical restoration. Original Homebrew `hf` 2.2.0
+read-only `skills preview` returns exactly the 33,983-byte original `hf-cli`
+entry at Hugging Face commit `c3ff942be3e07116b475253f0a8fc4f54682c1a8`.
+The original Manager updated the same ID and physical `huggingface-hub`
+basename, retained zero deployments and presets, and reads the entire original
+body and complete 11,357-byte Apache-2.0 notice. Its display name correctly
+follows the unchanged publisher frontmatter, `hf-cli`; the predecessor remains
+captured with its exact Hermes distribution identity and full original notice.
+Isolated native snapshot/restore/rebind/reindex recovers the exact predecessor
+ID, name, import type, source reference, complete body, permissions and choices,
+then restores the entire official replacement. No source, model, credential,
+consumer setting or original procedure was patched or formatted.
+[Complete replacement evidence](skill-stack-doctor/native-hf-cli-complete-replacement-20261013.json)
+retains the failed caller body/result/name assumptions and the accepted original
+native results; those native effects were not replayed to hide caller failures.
+Public Git maintenance, signed publication, native backup and exact fixture
+cleanup are still pending in this changed batch. This is source/read/recovery
+acceptance, not a deployed useful task, natural triggering or running-GUI proof.
+
+`research-paper-writing` remains complete and unchanged. Its two legacy algorithm
+files are now proved byte-identical to the current original ICML 2026 style ZIP;
+that ZIP contains no applicable license or corresponding-source notice. CTAN's
+current LGPL package and newer sources do not yet prove the exact imported
+1996/2000-file obligations. Preserve the full package and its established
+Orchestra/Hermes ancestry; hold public redistribution only until those exact
+terms and LPPL/template obligations are qualified. The 13 October full-tree
+check also preserves the stricter Excalidraw import mode rather than claiming
+unqualified official-mode parity.
 
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
