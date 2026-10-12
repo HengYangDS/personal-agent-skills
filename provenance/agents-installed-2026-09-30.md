@@ -18,6 +18,19 @@ remain separate. The complete [manual-import qualification](skill-stack-doctor/n
 retains the original results and precise limits; its raw result and empty owned
 stage were retired only after full retained-body equality.
 
+The first notice-maintenance batch now owns complete unchanged publisher
+procedures for `document-to-action-items`, `meeting-action-items` and
+`weekly-review-planning`, with the exact official Hermes root MIT notice included
+in each portable package. The isolated original Manager kept the import ID
+through complete notice update, exact original import-type/source-reference
+rollback and candidate restoration. An upstream clone reached its caller
+deadline; a file-URL source was natively refused and dumb HTTP lacked shallow
+transport, so these failures remain preserved rather than repeated or hidden.
+The maintained Git source, live same-ID update and exact fixture closeout remain
+pending; these three packages still have zero deployments and no new task or
+scheduler is admitted. [Package and native-transaction evidence](skill-stack-doctor/native-import-notice-maintenance-20261012.json)
+keeps complete preimages, original calls and current limitations.
+
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
 Hermes command/content refresh and MCP consent, RepoWise generation/source-selection
