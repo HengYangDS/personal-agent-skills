@@ -18,18 +18,27 @@ remain separate. The complete [manual-import qualification](skill-stack-doctor/n
 retains the original results and precise limits; its raw result and empty owned
 stage were retired only after full retained-body equality.
 
-The first notice-maintenance batch now owns complete unchanged publisher
-procedures for `document-to-action-items`, `meeting-action-items` and
-`weekly-review-planning`, with the exact official Hermes root MIT notice included
-in each portable package. The isolated original Manager kept the import ID
-through complete notice update, exact original import-type/source-reference
-rollback and candidate restoration. An upstream clone reached its caller
-deadline; a file-URL source was natively refused and dumb HTTP lacked shallow
-transport, so these failures remain preserved rather than repeated or hidden.
-The maintained Git source, live same-ID update and exact fixture closeout remain
-pending; these three packages still have zero deployments and no new task or
-scheduler is admitted. [Package and native-transaction evidence](skill-stack-doctor/native-import-notice-maintenance-20261012.json)
-keeps complete preimages, original calls and current limitations.
+The first notice-maintenance batch is accepted for
+`document-to-action-items`, `meeting-action-items` and `weekly-review-planning`.
+Their complete 11,693 publisher-procedure bytes remain unchanged; each portable
+package now includes the exact 1,070-byte original Hermes root MIT notice.
+The original Manager updated and Git-bound the same three IDs without force,
+new presets or deployments. All 285 IDs, 723 explicit deployment pairs, 748
+literal links, 2,866 original package files and unrelated choices remain
+preserved. The isolated native fixture recovered the exact original import
+ID, body, type and source reference after the Git-bound candidate. Source commit
+`5bdaee1819881e38c64ad0a3c1933a5a176ace5f` has a verified maintainer signature,
+all 3,260 remote leaves and 14 changed full bodies equal. Native backup
+`46f83a17e47bfb69e356c8f3ce183438e0d371d8` retains its unsigned device identity;
+all 2,813 remote leaves and ten selected complete bodies, including the unchanged
+recovery map, equal local. The library now reports 155 Git, 128 import and two
+local packages. The [complete native transaction](skill-stack-doctor/native-import-notice-maintenance-20261012.json)
+retains all transport/clone failures, full original calls and exact recovery.
+The original generated fixture namespace and exact public scratch are absent
+after full retained-body equality and no-holder checks. This three-package batch
+is closed at source, native update/recovery, remote and cleanup boundaries.
+GUI/useful-task acceptance and the other 128 imports remain open, not inferred
+from these three repairs.
 
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
