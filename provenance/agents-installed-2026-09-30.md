@@ -46,8 +46,11 @@ Root now independently accepts the original OMP 18.10.0 stable supplier, three
 complete regenerated completion carriers and exact native stage/predecessor
 retirement. Vendor pipe behavior, warm shells and global rule assembly remain
 unqualified. ETHOS's signed finite-sequence repair has a complete 752-case native
-source qualification; semantic proof, feature join and installed task 1.5 remain
-open. Complete selector/manifest preservation is unproved: the earlier receipt
+source qualification. Its later own-lane reuse of Claude's committed withdrawal
+has a complete 8.591-second evaluated source report with all six gap classes zero.
+Formal proof exposed changed test prerequisites; those source/test corrections
+are qualified separately below, not feature join or installed task 1.5. Complete
+selector/manifest preservation is unproved: the earlier receipt
 retains Boolean fields but no exact pre/postimages. MEMORY's changed two-batch
 preview now returns HTTP 200 in 146.893 seconds, with eight source anchors and
 eight generated items. Its subsequent native production refresh now terminates
@@ -666,6 +669,57 @@ Global console-log embedding remains an advisory. This does not qualify every
 unknown/orphan site, command-versus-shell observation, feature join, native proof,
 task 1.5, installed adoption or release; those remain with the original owner.
 
+The later [own-lane semantic-withdrawal result](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/claude-semantic-withdrawal/semantic-closure.stdout.json)
+is now independently read and hash-verified: 443 bytes, SHA256
+`a680c15643d3e9a1040927b6e037aac42d02152a79849ce2dc1b945a40a0f883`.
+It evaluates the exact owning source in 8.591 seconds with native `pass`, no
+missing, duplicate, orphan, superseded, conflict or unknown entries and no gaps.
+Root read the complete source-selection/commit receipts and verified signatures
+for `fbc4ae5e9ddf5f7c2e12ed870b3b89ab5d52cc21` and its prerequisite successor
+`e1840692dbd1701137fd2bc91cc4423eb050f1b6`. The original owner reused Claude's
+already-committed `b18465bb0a51a5632071b337e41b0424168effa2` withdrawal while
+preserving Observer, typed native manifests/gates and argv0 semantics. No foreign
+branch, active lease or dirty work was merged or edited by Root. This is evaluated
+source qualification, not whole-product semantic correctness or installed join.
+
+The [first exact-successor formal proof](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/claude-semantic-withdrawal/successor-e1840692/full-proof.result.json)
+is terminal, not still running: 727 bytes, SHA256
+`20efe5abd30ce88462897238c3aea251cdbf7fb39069da3b8a231b5246c3eee5`,
+exit one in 210.838 seconds with unchanged HEAD and no caller timeout. Root
+parsed all 36 gate-completion events: 32 pass, one executed unit/architecture
+failure and three dependent refusals. The first Python child exceeded the
+test's 0.3-second shared budget before the intended second/nested call;
+1,136 cases passed, one failed and two skipped. Coverage and generated-artifact
+gates did not execute because unit/architecture was unproved; install smoke did
+not execute because coverage was unproved. These are not four independent
+product defects. Exact PID 3864 is absent; retain the failed native evidence.
+
+The signed test-only successor `3a71292b5b7cec3a06fc30113d106f21a0b9057e`
+reuses Claude's existing deadline case with native startup headroom while
+preserving one budget across calls/nesting and post-scope restoration. Root
+verified its signature and sole test-path change; production deadlines did not
+change. Its [changed formal proof](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/claude-semantic-withdrawal/successor-3a71292b/full-proof.result.json)
+is also terminal, exit one in 211.290 seconds without timeout, SHA256
+`6dd0787c47da7f741ad9d4d214cb2602c3c4e11afcd30a57ff5de6aa1c6205d2`.
+All 36 gates ended; the same three dependent gates remain unexecuted. The
+deadline case no longer failed. Two lock-drift fixtures failed their expected
+refusal, with 1,716 cases passing and two skipped, not a complete suite success.
+
+Root verified the actual lock fixture was unchanged: its obsolete exact
+replacement target occurs zero times in the complete current dependency
+declaration. Returning native `pass` for that unchanged input is not proof of
+an unsafe production lock gate. The original owner corrected only the fixture,
+using the installed TOML parser/writer and asserting changed bytes, the intended
+dependency and preserved lockfile. Root completely read the native
+[18-case corrected journey](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/claude-semantic-withdrawal/successor-3a71292b/lock-fixture-native-junit.xml)
+and the refined four-case valid/refusal controls: 18 pass in 11.44 seconds,
+then four pass in 3.40 seconds; both complete JUnit bodies have zero errors,
+failures or skips. Root also verified the signed successor
+`ab4d682a9cfcdd1d4388c9a7be9b15fb54b3a0ba` and its committed complete selected
+fixture equality; its other four test changes remain outside this selected
+task acceptance. These qualify the selected corrected fixture/native refusal
+journeys, not a later full proof, host upgrade, task 1.5, integration or release.
+
 #### Owner and next executable action
 
 The existing ETHOS owner finishes its installed-product 1.5 journey under its
@@ -676,6 +730,14 @@ package-manager transition are accepted at the precise boundaries above.
 Finish the existing selector/manifest comparison, formal integration, actual
 host/repository transition and fresh exact-source native proof; these remain
 incomplete.
+Use the corrected native prerequisite/fixture contract for the next exact-source
+proof and admitted integration. Do not replay either terminal failure unchanged,
+interpret a dependency refusal as an executed install failure, weaken native
+deadlines/locks or restart engine research. The original owner alone writes its
+admitted lane; Root accepts changed terminal evidence at the next safe
+12 October UTC active-work boundary. Host `ethos --version` still selects
+`1e6fd8ee`; new retained selector/manifest preimages do not retroactively prove
+the earlier lifecycle or qualify a transition that has not completed.
 The original [native proof-readiness result](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/successor-proof-readiness.json)
 remains `block/gapped` with behavior and static-analysis obligations unproved.
 The owner separately reports a selected-test budget mismatch; it must qualify
