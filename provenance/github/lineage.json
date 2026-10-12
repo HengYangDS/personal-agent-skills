@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "package": "github",
+  "source_class": "Complete unchanged selected Hermes stable distribution; original imported permissions preserved. Packaging-only exact original notices; not an assertion of exclusive or first authorship.",
+  "publisher": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_release": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "package_path": "skills/software-development/github",
+    "author_declaration": "Ben Barclay (benbarclay), Hermes Agent",
+    "all_complete_tracked_file_blobs_equal": true,
+    "source_mode_qualification": "All tracked source bytes and executable Git modes equal.",
+    "original_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 2446,
+        "sha256": "9d70e7c842fe7db75b5a50526552a69862f5bcfc1e59aa93785241649a09d5a3",
+        "git_blob_oid": "8e843115e3693da9ecb992225e74716dddec9b15"
+      },
+      {
+        "path": "references/auth.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 11586,
+        "sha256": "eba9d0edf896036718612bb557ec7a6432532a9395bd66277c3b7417d8960a37",
+        "git_blob_oid": "7d13a5110bbd652621d420d89550ee8191631c41"
+      },
+      {
+        "path": "references/ci-troubleshooting.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 4936,
+        "sha256": "ada022d91c8abff55a15505fe630ba02abdece5afa3751433fa4014a33defa23",
+        "git_blob_oid": "c1341bacbce0e85d96225dd7c6c67befacb6281f"
+      },
+      {
+        "path": "references/code-review.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 13295,
+        "sha256": "11ad06e6d49bcfc3433530b40f95b72f568cae0a2d7ca6e2450b22d3e0626d7b",
+        "git_blob_oid": "7e52dd2779a9d36ab4ba2dc66aa9d360b684f230"
+      },
+      {
+        "path": "references/conventional-commits.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 2417,
+        "sha256": "2d71a3b701b08c2e5ed5248d17928eb11e27d7b357f9e2dca27caee9cc017aab",
+        "git_blob_oid": "9c7532f27ca3117e709e2ffafde5b4041fe1a056"
+      },
+      {
+        "path": "references/github-api-cheatsheet.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 6092,
+        "sha256": "a9081d4a108b67b4edd3c92c73d823fd1730e37e23be6f069d9bd67dd3b32486",
+        "git_blob_oid": "501a81af19e0638fa0784d8d8a4ee0ae2de2871b"
+      },
+      {
+        "path": "references/issue-to-pr.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 5638,
+        "sha256": "9fc6de82f9b8e65a1611a5e3eee9f6f35cc9118a90a9df3de547cb65f2766dab",
+        "git_blob_oid": "f25717cb0ca59a7fc4415a5bb24f58de24edc6ee"
+      },
+      {
+        "path": "references/issues.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 8981,
+        "sha256": "86cf4a98232ee6362cd7893e76bed6ed25c21eb660e878432c6df3286c02d6d8",
+        "git_blob_oid": "3ceef2ffc31f5d00cd864a1278888c32e3f32ef8"
+      },
+      {
+        "path": "references/pr-workflow.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 9746,
+        "sha256": "f75f8cc23266a3675a67c8d06385c561befab23a8e6a9683b5418c8b656bb2b5",
+        "git_blob_oid": "61548800fb127561969ab3d2bd77603503d2c44e"
+      },
+      {
+        "path": "references/repo-management.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 13416,
+        "sha256": "e5b92a6d2edf1dc317ed4d4ba1b37734b78f391438d58f3f86139df398996301",
+        "git_blob_oid": "16c7b0bb111ce672f60ba1ec8d85e0ddf4efc2c7"
+      },
+      {
+        "path": "references/review-output-template.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 2465,
+        "sha256": "4560662913e8f89d558c7ba4f34daf77a35a88367c2d480ad86de7085cbcaf34",
+        "git_blob_oid": "f4aa6c137cc02f47a242b3ab3c1f28335b8adf2b"
+      },
+      {
+        "path": "scripts/gh-env.sh",
+        "kind": "file",
+        "mode": "0o755",
+        "bytes": 2556,
+        "sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+        "git_blob_oid": "5017aa732f5a5156aa755d8a6767a4648417dba6"
+      },
+      {
+        "path": "scripts/git-credential-token.py",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 1788,
+        "sha256": "4c0f3dfdc75df9043fe7b62b0807e7b4392c59ee81082d2fcc8d39b75c593efb",
+        "git_blob_oid": "7955aed6fac90d8b171a32175d2bd9b09558e6a2"
+      },
+      {
+        "path": "templates/bug-report.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 469,
+        "sha256": "4b3144ccf47a85dcec889c7610d6b739a7ae6f19aa8d4709942112ef09e11a5b",
+        "git_blob_oid": "c07a782f0c1508ca256af627fa13654a547698b3"
+      },
+      {
+        "path": "templates/feature-request.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 598,
+        "sha256": "43962f5a398b4badeeb94280299ba4511940ad0e32afcfce5f2a6e1afd21c7a8",
+        "git_blob_oid": "449ad82d548d3767e48c0808fa2b3850a9236e15"
+      },
+      {
+        "path": "templates/pr-body-bugfix.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 513,
+        "sha256": "e8c31915b87dba0454d7520a3aa45ef8650fd0e50e48e277db855ff919e6251a",
+        "git_blob_oid": "c80f220c8f275168fc31e08d9b4db7ff7abc7392"
+      },
+      {
+        "path": "templates/pr-body-feature.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 580,
+        "sha256": "875e815da6e0e3df2763a85c9c2a56a776461da39d4181a1487333c0bf5b9276",
+        "git_blob_oid": "495aa162400a7a9b68b335cff835ceeea7993e90"
+      }
+    ]
+  },
+  "notices": [
+    {
+      "bytes": 1070,
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "publisher_repository": "NousResearch/hermes-agent",
+      "commit": "71d34bad1045610252eda02ee79549436896e784",
+      "distribution_path": "LICENSE",
+      "mode": "0644"
+    }
+  ],
+  "original_package_notice_preserved": false,
+  "user_import": {
+    "manager_id": "ea8a7b31-8e54-4f9d-be1a-a2407f4a4ee2",
+    "captured_source_ref": "/Users/yheng/.hermes/skills/software-development/github",
+    "captured_source_type": "import",
+    "original_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 2446,
+        "sha256": "9d70e7c842fe7db75b5a50526552a69862f5bcfc1e59aa93785241649a09d5a3",
+        "git_blob_oid": "8e843115e3693da9ecb992225e74716dddec9b15"
+      },
+      {
+        "path": "references/auth.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 11586,
+        "sha256": "eba9d0edf896036718612bb557ec7a6432532a9395bd66277c3b7417d8960a37",
+        "git_blob_oid": "7d13a5110bbd652621d420d89550ee8191631c41"
+      },
+      {
+        "path": "references/ci-troubleshooting.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 4936,
+        "sha256": "ada022d91c8abff55a15505fe630ba02abdece5afa3751433fa4014a33defa23",
+        "git_blob_oid": "c1341bacbce0e85d96225dd7c6c67befacb6281f"
+      },
+      {
+        "path": "references/code-review.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 13295,
+        "sha256": "11ad06e6d49bcfc3433530b40f95b72f568cae0a2d7ca6e2450b22d3e0626d7b",
+        "git_blob_oid": "7e52dd2779a9d36ab4ba2dc66aa9d360b684f230"
+      },
+      {
+        "path": "references/conventional-commits.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 2417,
+        "sha256": "2d71a3b701b08c2e5ed5248d17928eb11e27d7b357f9e2dca27caee9cc017aab",
+        "git_blob_oid": "9c7532f27ca3117e709e2ffafde5b4041fe1a056"
+      },
+      {
+        "path": "references/github-api-cheatsheet.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 6092,
+        "sha256": "a9081d4a108b67b4edd3c92c73d823fd1730e37e23be6f069d9bd67dd3b32486",
+        "git_blob_oid": "501a81af19e0638fa0784d8d8a4ee0ae2de2871b"
+      },
+      {
+        "path": "references/issue-to-pr.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 5638,
+        "sha256": "9fc6de82f9b8e65a1611a5e3eee9f6f35cc9118a90a9df3de547cb65f2766dab",
+        "git_blob_oid": "f25717cb0ca59a7fc4415a5bb24f58de24edc6ee"
+      },
+      {
+        "path": "references/issues.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 8981,
+        "sha256": "86cf4a98232ee6362cd7893e76bed6ed25c21eb660e878432c6df3286c02d6d8",
+        "git_blob_oid": "3ceef2ffc31f5d00cd864a1278888c32e3f32ef8"
+      },
+      {
+        "path": "references/pr-workflow.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 9746,
+        "sha256": "f75f8cc23266a3675a67c8d06385c561befab23a8e6a9683b5418c8b656bb2b5",
+        "git_blob_oid": "61548800fb127561969ab3d2bd77603503d2c44e"
+      },
+      {
+        "path": "references/repo-management.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 13416,
+        "sha256": "e5b92a6d2edf1dc317ed4d4ba1b37734b78f391438d58f3f86139df398996301",
+        "git_blob_oid": "16c7b0bb111ce672f60ba1ec8d85e0ddf4efc2c7"
+      },
+      {
+        "path": "references/review-output-template.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 2465,
+        "sha256": "4560662913e8f89d558c7ba4f34daf77a35a88367c2d480ad86de7085cbcaf34",
+        "git_blob_oid": "f4aa6c137cc02f47a242b3ab3c1f28335b8adf2b"
+      },
+      {
+        "path": "scripts/gh-env.sh",
+        "kind": "file",
+        "mode": "0o755",
+        "bytes": 2556,
+        "sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+        "git_blob_oid": "5017aa732f5a5156aa755d8a6767a4648417dba6"
+      },
+      {
+        "path": "scripts/git-credential-token.py",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 1788,
+        "sha256": "4c0f3dfdc75df9043fe7b62b0807e7b4392c59ee81082d2fcc8d39b75c593efb",
+        "git_blob_oid": "7955aed6fac90d8b171a32175d2bd9b09558e6a2"
+      },
+      {
+        "path": "templates/bug-report.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 469,
+        "sha256": "4b3144ccf47a85dcec889c7610d6b739a7ae6f19aa8d4709942112ef09e11a5b",
+        "git_blob_oid": "c07a782f0c1508ca256af627fa13654a547698b3"
+      },
+      {
+        "path": "templates/feature-request.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 598,
+        "sha256": "43962f5a398b4badeeb94280299ba4511940ad0e32afcfce5f2a6e1afd21c7a8",
+        "git_blob_oid": "449ad82d548d3767e48c0808fa2b3850a9236e15"
+      },
+      {
+        "path": "templates/pr-body-bugfix.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 513,
+        "sha256": "e8c31915b87dba0454d7520a3aa45ef8650fd0e50e48e277db855ff919e6251a",
+        "git_blob_oid": "c80f220c8f275168fc31e08d9b4db7ff7abc7392"
+      },
+      {
+        "path": "templates/pr-body-feature.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 580,
+        "sha256": "875e815da6e0e3df2763a85c9c2a56a776461da39d4181a1487333c0bf5b9276",
+        "git_blob_oid": "495aa162400a7a9b68b335cff835ceeea7993e90"
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human confirmed manual Manager import; preserve all IDs, complete content and choices."
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "package_path": "skills/github",
+    "change": "Include exact applicable original publisher and explicitly attributed primary notices only. No procedure/helper/reference/template edits or formatting.",
+    "source_currency": "Complete selected Hermes stable v0.21.7, not proof of primary publisher latest equivalence or original authorship.",
+    "removal_condition": "Remove only obsolete packaging notices after the publisher includes the applicable full original notices and complete native update/recovery acceptance."
+  },
+  "runtime_acceptance": {
+    "source_complete": true,
+    "native_model_task": false,
+    "natural_triggering": false,
+    "deployment": "Preserve zero deployments and zero preset membership. No examples executed."
+  },
+  "recovery": {
+    "owner": "Original Manager snapshot and exact recorded import source",
+    "source_ref": "/Users/yheng/.hermes/skills/software-development/github",
+    "manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 2446,
+        "sha256": "9d70e7c842fe7db75b5a50526552a69862f5bcfc1e59aa93785241649a09d5a3",
+        "git_blob_oid": "8e843115e3693da9ecb992225e74716dddec9b15"
+      },
+      {
+        "path": "references/auth.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 11586,
+        "sha256": "eba9d0edf896036718612bb557ec7a6432532a9395bd66277c3b7417d8960a37",
+        "git_blob_oid": "7d13a5110bbd652621d420d89550ee8191631c41"
+      },
+      {
+        "path": "references/ci-troubleshooting.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 4936,
+        "sha256": "ada022d91c8abff55a15505fe630ba02abdece5afa3751433fa4014a33defa23",
+        "git_blob_oid": "c1341bacbce0e85d96225dd7c6c67befacb6281f"
+      },
+      {
+        "path": "references/code-review.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 13295,
+        "sha256": "11ad06e6d49bcfc3433530b40f95b72f568cae0a2d7ca6e2450b22d3e0626d7b",
+        "git_blob_oid": "7e52dd2779a9d36ab4ba2dc66aa9d360b684f230"
+      },
+      {
+        "path": "references/conventional-commits.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 2417,
+        "sha256": "2d71a3b701b08c2e5ed5248d17928eb11e27d7b357f9e2dca27caee9cc017aab",
+        "git_blob_oid": "9c7532f27ca3117e709e2ffafde5b4041fe1a056"
+      },
+      {
+        "path": "references/github-api-cheatsheet.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 6092,
+        "sha256": "a9081d4a108b67b4edd3c92c73d823fd1730e37e23be6f069d9bd67dd3b32486",
+        "git_blob_oid": "501a81af19e0638fa0784d8d8a4ee0ae2de2871b"
+      },
+      {
+        "path": "references/issue-to-pr.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 5638,
+        "sha256": "9fc6de82f9b8e65a1611a5e3eee9f6f35cc9118a90a9df3de547cb65f2766dab",
+        "git_blob_oid": "f25717cb0ca59a7fc4415a5bb24f58de24edc6ee"
+      },
+      {
+        "path": "references/issues.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 8981,
+        "sha256": "86cf4a98232ee6362cd7893e76bed6ed25c21eb660e878432c6df3286c02d6d8",
+        "git_blob_oid": "3ceef2ffc31f5d00cd864a1278888c32e3f32ef8"
+      },
+      {
+        "path": "references/pr-workflow.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 9746,
+        "sha256": "f75f8cc23266a3675a67c8d06385c561befab23a8e6a9683b5418c8b656bb2b5",
+        "git_blob_oid": "61548800fb127561969ab3d2bd77603503d2c44e"
+      },
+      {
+        "path": "references/repo-management.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 13416,
+        "sha256": "e5b92a6d2edf1dc317ed4d4ba1b37734b78f391438d58f3f86139df398996301",
+        "git_blob_oid": "16c7b0bb111ce672f60ba1ec8d85e0ddf4efc2c7"
+      },
+      {
+        "path": "references/review-output-template.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 2465,
+        "sha256": "4560662913e8f89d558c7ba4f34daf77a35a88367c2d480ad86de7085cbcaf34",
+        "git_blob_oid": "f4aa6c137cc02f47a242b3ab3c1f28335b8adf2b"
+      },
+      {
+        "path": "scripts/gh-env.sh",
+        "kind": "file",
+        "mode": "0o755",
+        "bytes": 2556,
+        "sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+        "git_blob_oid": "5017aa732f5a5156aa755d8a6767a4648417dba6"
+      },
+      {
+        "path": "scripts/git-credential-token.py",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 1788,
+        "sha256": "4c0f3dfdc75df9043fe7b62b0807e7b4392c59ee81082d2fcc8d39b75c593efb",
+        "git_blob_oid": "7955aed6fac90d8b171a32175d2bd9b09558e6a2"
+      },
+      {
+        "path": "templates/bug-report.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 469,
+        "sha256": "4b3144ccf47a85dcec889c7610d6b739a7ae6f19aa8d4709942112ef09e11a5b",
+        "git_blob_oid": "c07a782f0c1508ca256af627fa13654a547698b3"
+      },
+      {
+        "path": "templates/feature-request.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 598,
+        "sha256": "43962f5a398b4badeeb94280299ba4511940ad0e32afcfce5f2a6e1afd21c7a8",
+        "git_blob_oid": "449ad82d548d3767e48c0808fa2b3850a9236e15"
+      },
+      {
+        "path": "templates/pr-body-bugfix.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 513,
+        "sha256": "e8c31915b87dba0454d7520a3aa45ef8650fd0e50e48e277db855ff919e6251a",
+        "git_blob_oid": "c80f220c8f275168fc31e08d9b4db7ff7abc7392"
+      },
+      {
+        "path": "templates/pr-body-feature.md",
+        "kind": "file",
+        "mode": "0o644",
+        "bytes": 580,
+        "sha256": "875e815da6e0e3df2763a85c9c2a56a776461da39d4181a1487333c0bf5b9276",
+        "git_blob_oid": "495aa162400a7a9b68b335cff835ceeea7993e90"
+      }
+    ],
+    "recipe": "In an unexposed owned fixture restore original snapshot, bind identical original local source without sync, restore original import-type snapshot and native reindex. Verify exact original ID, source ref/type, complete content/modes and choices. Never restore the whole live library or force."
+  }
+}

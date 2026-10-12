@@ -61,6 +61,33 @@ fixture state are absent after full retained-body equality and no-holder checks;
 were retired. Required failed evidence remains. GUI/useful-task/triggering and
 the other 106 imports are not admitted by this repair.
 
+On 13 October local time, the next complete-source batch qualifies 22 more
+manual imports, including the suffixed `humanizer-2` and
+`test-driven-development-2` IDs. All 109 original files and 1,584,781 procedure,
+reference, helper and template bytes remain unchanged. Packaging adds complete
+original Hermes notices and, where explicitly attributed, original Cocoon AI,
+Orchestra Research, GSD and Superpowers notices. The original Siqi Chen notice
+is preserved. The isolated original Manager qualifies same-ID updates, full
+reads, exact original import ID/name/type/source-reference rollback and full
+notice restoration. `excalidraw/SKILL.md` retains its stricter imported `0600`
+mode; byte parity does not imply that the official Git mode was `0600`.
+The existing restrictive-mode recovery map adds only this exact selected path.
+[Complete-source transaction](skill-stack-doctor/native-import-complete-maintenance-20261013.json)
+retains full native results and the exact failures. Live updates, Git binding,
+remote backup and exact cleanup remain in progress until their terminal results
+are recorded; no new deployment or preset membership is authorized by import.
+
+Two exact original imports remain held and unchanged, not deleted:
+`huggingface-hub` is a short Hermes MIT-labelled reference, while Hugging Face's
+current full `hf-cli` source is distinct and Apache-2.0; name and author text do
+not establish ancestry or a restored primary original. `research-paper-writing`
+contains complete venue templates with LPPL and legacy copyrighted files, so a
+Hermes or Orchestra root MIT notice alone cannot qualify all resource terms.
+All source files are preserved while the precise applicable notices and source
+obligations are resolved. The 13 October full-tree check corrects the earlier
+blanket mode-equality claim: the 24 matched packages have exact complete blob
+parity, with the one preserved stricter import mode described above.
+
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
 Hermes command/content refresh and MCP consent, RepoWise generation/source-selection
