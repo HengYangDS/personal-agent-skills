@@ -7,6 +7,17 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+On 12 October, the human confirmed that the 131 newly imported Manager packages
+were their own GUI operation. Root now accepts complete parity of all 613 files,
+8,859,041 bytes per side and modes with the recorded sources, plus complete
+original-Manager reads for all 131 exact IDs. The original 154 IDs, 723 explicit
+deployment pairs and selected recovery map remain preserved. The imports have no
+deployments or preset membership; do not delete, normalize or silently distribute
+them. Portable notices, primary-publisher currency and useful-task qualification
+remain separate. The complete [manual-import qualification](skill-stack-doctor/native-manual-import-qualification-20261012.json)
+retains the original results and precise limits; its raw result and empty owned
+stage were retired only after full retained-body equality.
+
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
 Hermes command/content refresh and MCP consent, RepoWise generation/source-selection
@@ -78,19 +89,19 @@ contract below remains unchanged.
 
 ## Facts
 
-Observed on 11 October 2026 through the installed original resolver and native
+Observed on 12 October 2026 through the installed original resolver and native
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                                  | Acceptance limit                                                                              |
-| ------------------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library           | An available CLI or link is not a loaded task or current GUI proof.                           |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`              | Its parent and external-state namespace are not the resolver's package root.                  |
-| Sources             | 154 package rows: 152 Git bindings and two local-installation bindings  | Acquisition and host maintenance do not prove original authorship.                            |
-| Explicit deployment | 723 selected links across 16 consumers; 56 registered Agent records     | Registration is not 56 installed or task-qualified Agents.                                    |
-| Maintained source   | 127 package directories and 1,003 tracked Skill files                   | This checkout owns selected complete sources/provenance, not another installer.               |
-| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                  | Configured workloads do not prove complete semantics, consent or running-user withdrawal.     |
-| Native backup       | Original device-local backup `9c865a9ed3c05a537e9c471652c6a808cf8f256c` | Its accepted dated readback is separate from signed maintainer publication and live failover. |
+| Subject             | Current observed scope                                              | Acceptance limit                                                                            |
+| ------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library       | An available CLI or link is not a loaded task or current GUI proof.                         |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`          | Its parent and external-state namespace are not the resolver's package root.                |
+| Sources             | 285 package rows: 152 Git, 131 user-imported and two local bindings | Import ownership is confirmed; acquisition does not prove original authorship or admission. |
+| Explicit deployment | 723 selected links across 16 consumers; 56 registered Agent records | Registration is not 56 installed or task-qualified Agents.                                  |
+| Maintained source   | 127 package directories and 1,003 tracked Skill files               | This checkout owns selected complete sources/provenance, not another installer.             |
+| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0              | Configured workloads do not prove complete semantics, consent or running-user withdrawal.   |
+| Native backup       | Original owner reports `3b6259845c65eb15959a4d042645ccd0876d2be0`   | This current native report is not independent remote readback or live failover acceptance.  |
 
 The two local bindings are the original installed Hindsight and OpenMontage
 packages, not evidence of local invention. Preserve complete publisher resources,
@@ -142,6 +153,29 @@ and the pinned predecessor retain all source, rollback and remote evidence.
 published by a vendor. Its [original creation and aesthetic correction](mermaid-design-review/provenance-ya-correction-20261009.json)
 remain accepted without a general visual-quality or natural-trigger guarantee.
 
+The human's new imports comprise 76 archived Hermes packages, 51 native Hermes
+packages, two Cursor entries and two GitLab Duo entries. Every central package is
+byte/mode-equal to its complete recorded source, and original `skills show`
+returns each complete entry by exact ID. A comparison with the newly published
+official Hermes stable v0.21.7 tree finds 49 complete package matches and eleven
+entry-only matches with helper/reference/mode differences; 67 Hermes entries are
+not exact matches in that selected tree. This bounded result does not establish
+absence from other upstream versions, registries or publishers. Only seven
+imports contain named license/notice files; ancestor-notice portability and
+primary provenance remain unqualified, not automatically failed or invented.
+
+The complete short `communication-preferences` entry is a local session-generated
+preference, not a shortened publisher replacement. `remembering-conversations`
+includes its complete `MCP-TOOLS.md`; `nano-pdf` is a complete compact native tool
+guide whose tool/version/notice qualification remains open. Parsed Markdown
+finds four browser-relative references in one source; every referenced resource
+exists at that package's root, so this is a navigation ambiguity, not importer
+file loss. No publisher text was formatted or changed. No new import is linked
+from a registered/shared immediate root. Original no-model Hermes discovery has
+no archived entries and refuses the archived preference and all three deliberately
+withdrawn manual-only names. Preserved native sources remain separately visible;
+zero Manager deployment does not prove every running consumer's refusal.
+
 #### Owner and next executable action
 
 The existing source/provenance owner maintains complete publisher distributions.
@@ -149,6 +183,11 @@ Compare materially changed upstream sources and notices, preserve native IDs and
 choices, and use original same-ID updates. No unchanged source-restoration replay.
 A3's official contribution review remains 16 October UTC.
 Unknown ancestry remains explicitly unknown.
+Root owns imported-package source/notice qualification and native same-ID
+recovery before any changed binding or deployment. Preserve the user's imported
+candidates and native specialties. The existing Hermes owner owns the newly
+available v0.21.7 runtime transition; no duplicate update is authorized. Review
+at the next safe active-work boundary on 13 October UTC, not through a scheduler.
 
 ### Useful selected native Skills and triggering
 
@@ -763,6 +802,20 @@ source controls, not formal proof, installed behavior or production promotion.
 The original owner still retains the focused scratch and must complete its exact
 cleanup; temporary-lifetime/publication-throughput qualification and the final
 native proof remain open. No competing tests or foreign-lane edits were made.
+
+The original ETHOS owner has now retired only the detached
+`20261010-native-proof-executor` through native `lane retire abandon`. Root read
+the complete 5,078,646-byte terminal receipt at SHA256
+`40108a812e747a48f0df68fd9ba06abc75be63c59f39c485172342640b194ec0`,
+the complete [retirement acceptance](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/claude-semantic-withdrawal/successor-ab4d682a/worktree-convergence.acceptance.json)
+and the native apply result: `verdict=pass`, `state=retired`, with no remaining
+effects. The exact directory and Git worktree registration are currently absent.
+Native evidence custody, protected source/wheel preservation and persisted Serena
+locator removal retain their original-owner qualification; the running Serena
+catalog still listed the old path at that acceptance boundary. Seven other
+user-managed ETHOS workspaces remain under their existing owners. This exact
+retirement does not prove their closure, live catalog refresh, full proof,
+installed CLI delivery or task 1.5; no foreign workspace or session was changed.
 
 #### Owner and next executable action
 
