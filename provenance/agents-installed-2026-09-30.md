@@ -48,8 +48,12 @@ generated carriers, not the binary, vendor pipe behavior, loaded user shells
 or global rule assembly. The changed ETHOS semantic prerequisite is terminal
 and identifies 25 unknown and seven orphan sites; it is not a passing proof.
 MEMORY's three public recall diagnostics likewise narrow diagnosis without
-qualifying the failed preview. All eight outcome groups retain their full scope and existing independent
-acceptance boundaries.
+qualifying the failed preview. The changed Graphify 0.9.86 and Phoenix 20.21.0
+native package/use/cleanup batches now have independent acceptance.
+ETHOS's changed native package-manager transition and canonical-path activation
+are qualified at their isolated scope, not host adoption or task 1.5.
+All eight outcome groups retain their full scope and independent acceptance
+boundaries.
 
 This checkpoint supersedes duplicated current-status prose and overdue review
 dates, not the historical evidence or acceptance contract. The complete
@@ -596,14 +600,45 @@ executable/environment consumers, not an obsolete aggregate or larger budget,
 now select the owner's minimal sound correction. This is changed diagnosis,
 not full proof, installed adoption, feature conservation or task 1.5 closure.
 
+The changed [retained native package-manager transition](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/retained-package-manager-qualification/canonical-prefix-native-transition/result.json)
+qualifies isolated original uv install, candidate upgrade, old-version rollback
+and uninstall in 37.09 seconds. Signed owner commit `91c8bbb1` supplies the exact
+60,015,791-byte wheel at SHA256
+`354062e2dd6cb826e3141ba4aace18f5d5f429d26902e64ad5723802161a5b11`.
+Root independently read all 26 complete stdout/stderr bodies and checked all
+13 zero-exit terminal steps, original loaded-version/provenance equality after
+rollback, and all three complete retained native-status bodies byte-equal.
+Their old runtime stays current at digest `908a4bf1`, while the empty test
+repository correctly remains blocked by `accepted_head_unavailable` and
+`candidate_branch_missing`. Status equality is not repository acceptance.
+The complete 11,933-byte receipt is
+`9f0e1daa128d2d86791e3fc90cbbaac3c1b992e2b798b1d05add1454250b64ce`.
+Direct selector/manifest preservation remains original-owner evidence pending
+its existing complete comparison; Root requested that evidence, not a replay.
+
+The same correction normalizes dependency-file coordinates at the existing
+supply owner after file-link refusal and before prefix containment.
+The [candidate native alias activation](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/retained-package-manager-qualification/candidate-alias-installed-acceptance/native-cache-corrected/result.json)
+finished in 26.06 seconds with current exact source/wheel identity and runtime
+digest `d24f96f4`. Root read its eight complete public files, verified the source
+signature and exact wheel's owning implementation, and confirmed the transition
+and both alias scratch paths currently absent. Its 1,314-byte receipt is
+`5a10c5c6015056d35d238900502a63cac126a2190d9f70e0aaec161bbfcb543d`.
+The earlier empty-cache failure remains preserved. Native host
+`ethos --version` still selects `1e6fd8ee`; no host/repository adoption,
+shared-feature join, semantic proof, Linux/Windows, release or task 1.5 closure
+is inferred from these isolated transitions.
+
 #### Owner and next executable action
 
 The existing ETHOS owner finishes its installed-product 1.5 journey under its
 own admitted Change/Work Lane. Accept actual task-state/side-effect evidence,
 failed-path recovery, complete Agent handoff and final installed continuation.
-The signed successor's declared isolated install is now accepted; keep formal
-integration, actual host/repository transition, retained package-manager
-upgrade/rollback/uninstall and fresh exact-source native proof incomplete.
+The signed successor's declared isolated install and changed retained native
+package-manager transition are accepted at the precise boundaries above.
+Finish the existing selector/manifest comparison, formal integration, actual
+host/repository transition and fresh exact-source native proof; these remain
+incomplete.
 The original [native proof-readiness result](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/successor-proof-readiness.json)
 remains `block/gapped` with behavior and static-analysis obligations unproved.
 The owner separately reports a selected-test budget mismatch; it must qualify
@@ -878,6 +913,50 @@ not all software, Agent, MCP, guest or project currency, and full App payload
 equality is not crash, private-state or retained-session recovery.
 Manager's automatically changed App actor and current GUI continuity remain
 unproved. Do not add a second installation owner or rewrite its bridge.
+
+The changed [original Graphify 0.9.86 batch](/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/graphify-official-stable-0986-20261012/batch-accepted.json)
+now has independent package/use/recovery/cleanup acceptance. Fresh official
+PyPI metadata identifies Graphify-Labs, latest stable 0.9.86 and the exact
+non-yanked wheel
+`2a75005b05e14f3d7e68803658709f3e1b954ac2c2b336850e1d642d83587f80`.
+Original uv retains Python 3.12.15, its SQL extra, all 30 transitive versions
+and native options. Root compared all 236 complete publisher members,
+235 immutable installed bodies, all 240 native RECORD hash rows and both
+literal command links/modes/owners. Current version and `uv pip check` succeed.
+The complete retained native two-document extraction has eight nodes,
+eighteen edges and the exact Home.md:L15 reference; all 48 vault files'
+hashes/modes/owners/mtimes remain equal. Original path/explain results are
+complete and source-linked, not semantic generation or model benefit.
+The exact stage is currently absent after owner-reported retirement of
+768 files, two links and 128 directories / 20,599,983 regular-file bytes.
+All cited public receipts and bound current/predecessor wheels remain hash-equal.
+The complete 7,061-byte terminal is
+`cb33c78e23f34dec80c1aff0730f63a9b58de61c6b06865f62671f48953c04d5`.
+Predecessor recovery qualified isolated package/version/path reconstruction,
+not live whole-environment downgrade or MCP/watch/hook/all-consumer lifecycle.
+
+The changed [original Phoenix 20.21.0 batch](/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/Phoenix-native-stable-supply-and-observed-trace-20261009/official-stable-20261012/batch-accepted.json)
+now has independent native supplier, actual four-span write/read and exact
+temporary-lifecycle acceptance. Current official PyPI identifies Arize-ai and
+its non-yanked stable wheel; original uv retains Python 3.14.8, all six direct
+requirements, the pg extra, options and 148 unchanged package versions.
+Only Phoenix and its required evals 3.9.2 changed in the 150-package graph.
+Root verified all 753+70 complete publisher members, 757+72 native RECORD hash
+rows and both literal command links/modes/owners; native inventory/check agree.
+The complete trace `d1fb3dd9a7db463bd45a927b87afe6c1` has one parent and three
+actual current-source verification spans with exact IDs, names, parent/status
+and source hashes/byte attributes. Root read the original complete trace,
+three current inputs and retained failure/recovery records. The first 404
+followed already-persisted writes; bounded read-only recovery did not repeat
+them. This is new source revalidation, not historical pipeline or model/RSI use.
+The exact stage is currently absent, both loopback ports refuse connections
+and all four official source/recovery wheels remain hash-equal and bound
+through the existing 13 October UTC review condition. Original-owner cleanup
+retired 2,807 files, four links and 478 directories / 151,154,170 regular-file
+bytes. The complete 6,579-byte terminal is
+`37b558da1aed846f61283a848bf28b23b8db475d37ab7c7dbbeab5ac2c3840c6`.
+Optional internet docs MCP/WASM paths remain intentionally refused; no GUI,
+persistent production, team, model or live whole-environment rollback follows.
 
 The exact original Archify publisher's current latest stable is `v3.0.1`;
 its installed central package and global native executable are already 3.0.1.
