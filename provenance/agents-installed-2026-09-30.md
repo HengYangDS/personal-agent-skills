@@ -942,8 +942,9 @@ pipx's declared stable Python `3.15.0` dependency. Root independently read the
 new native CLI versions and existing daemon status, compared all 1,786 original
 MCPorter archive members with current installation, and qualified 1,782 equal
 bodies plus three original Brew Node shebang relocations. The bundled
-`which/CHANGELOG.md` is absent; its exact omission mechanism and complete bundled
-documentation equality remain unproved, with no publisher repair applied.
+`which/CHANGELOG.md` omission is now reproduced by the original native repack
+below; full documentation equality with the pre-repack archive remains false.
+No publisher or installed-source repair was applied.
 Pipx retains 201 equal bodies, seven native prefix relocations and five original
 links. Its native SPDX enrichment preserves the complete original source package
 and relationship, not whole-array byte equality. Root's first identity assertion
@@ -953,6 +954,32 @@ qualify all fourteen zero-byte identities without changing original receipts or
 installed content. The actual 41 unique npm packages and seven pipx distributions
 have no advisories in the retained exact queries; this is not a general safety
 or complete compiled-dependency guarantee.
+
+The [exact original native repack qualification](skill-stack-doctor/native-mcporter-repack-20261012.json)
+now resolves the one-file omission without a live installation replay. Homebrew's
+original Node helper packs the source before installation. Its actual selected
+npm is 11.20.0 with packlist 10.0.4, not the separately installed PATH npm 12.2.0.
+Root extracts all 1,786 complete original publisher files/modes unchanged and
+runs the original offline `npm pack` dry-run and actual pack with scripts disabled.
+Both complete 1,785-entry manifests are byte-equal. The only removed source
+member is `node_modules/which/CHANGELOG.md`; no member is added or changed.
+The original `which` 2.0.2 manifest excludes it through `files`, while README,
+license, package metadata and runtime bodies remain. All repacked members retain
+original bytes/modes; the current installation agrees for 1,782 complete bodies
+plus exactly three original Brew Node shebang relocations.
+
+The first invocation is preserved as a caller configuration refusal: npm rejects
+one `/dev/null` path loaded as both user and global config, before resolving it.
+The corrected invocation uses a separate empty caller-owned global carrier;
+it changes no user or vendor configuration. Full native outputs, source/consumer
+comparisons, original owner-code identities and the exact cleanup manifest remain
+in the 1,436,813-byte receipt at SHA256
+`d7c5d4bf7477212679ff45689e9a742937faf64b4323262ab274b1fef2cb49d0`.
+The exact owned scratch of 1,800 files and 109 directories is absent, retiring
+25,299,302 regular-file bytes with parent siblings and official archive preserved.
+This establishes native repack behavior, not a historical install-process trace,
+full pre-repack documentation equality, daemon promotion or whole-goal acceptance.
+No package, service, credential, model, vendor source or project pin changed.
 
 Root verified all 26 original public receipt identities plus the supplemental
 correction, all 6,968 preserved old-MCPorter/new-pipx objects, and exact absence
