@@ -18,6 +18,13 @@ and the complete current Semantica runtime-intelligence note with its three
 source-role locators. These are selected-reader results, not full semantic,
 vector, same-connection refresh or whole-goal acceptance.
 
+The original Brew MCPorter/pipx batch is now independently accepted at its
+installation, current native-reader and exact cleanup boundaries. The shared
+MCPorter daemon still consumes its retained predecessor; installation is not
+service promotion. MEMORY's newly reviewed public evidence removes an accidental
+global prerequisite: synthetic dense validation feedback is not the actual
+preceding preview failure and does not block independent acceptance.
+
 This checkpoint supersedes duplicated current-status prose and overdue review
 dates, not the historical evidence or acceptance contract. The complete
 153,583-byte predecessor, including every result, failure, count, limitation and
@@ -505,6 +512,22 @@ executed. Hindsight's expanded-source typed/API candidate and public Issue 5474
 do not establish its required upstream PR, production adoption or complete
 installed-source retirement.
 
+The original owner's [selective source preflight](/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/native-original-browser-diagnostics-and-source-actors-20261012T0241Z/native-default-512-selective-source-preflight-public.json)
+reports eight complete originals, 23,406 characters, exact chunk equality and
+preserved target definition/history. Root completely read and hash/mode-verified
+that public record and the three related shape/capacity/admission records;
+private-source equality remains original-owner evidence. Their
+[corrected admission](/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/native-original-browser-diagnostics-and-source-actors-20261012T0241Z/native-default-512-selective-review-admission-public.json)
+distinguishes the actual earlier preview's successful structure but rejected
+source attribution, historical qualifications and task-local semantics from a
+synthetic dense-error control. The corrected synthetic request plus reservation
+is 40,048 tokens against 32,768, not an observed real-generation failure.
+Guaranteed recovery from every arbitrary invalid response is withdrawn as a
+whole-program prerequisite. Original submission blocks are Markdown strings,
+not persisted canonical id/text objects. Source-integrity, historical and
+installed-consumer gates remain independent; no new model result, production
+change, task closure or private-store inspection is accepted from this preflight.
+
 #### Owner and next executable action
 
 The existing MEMORY owner finishes original source-policy/result/HTTP/CLI
@@ -519,6 +542,14 @@ Receive changed terminal public evidence once, inspect its actual subject and
 qualifications, and keep every-Agent behavioral adoption distinct.
 No generic MEMORY test, secret read, new bus or authentication retry is a
 prerequisite to the already accepted incident recovery.
+
+Continue the existing owner's one materially changed reversible native preview
+only after its exact positive submission-shape guidance, required reason-envelope
+counts, actual completion setting, bounded execution slot and fresh preimages
+are qualified. Preserve foreign sibling changes and earlier failures; immediately
+restore the exact native definition and independently review the complete result.
+Do not repeat dense synthetic controls, shorten the eight sources or enlarge the
+budget instead of correcting source attribution and historical/task semantics.
 
 ### Remaining latest-stable maintenance
 
@@ -562,6 +593,40 @@ The 227 complete public originals are retained losslessly in the existing
 receipt. Both owned runtime/evidence stages are absent; their original parents
 remain empty with the same inodes, modes and owners.
 Real OMP model/Skill use and retained user-session recovery remain unaccepted.
+
+The [original two-formula Brew batch](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/Brew-mcporter-pipx-stable-20261012T0040Z/batch-accepted.json)
+qualifies MCPorter `0.14.2` to `0.14.3`, pipx `1.17.12` to `1.17.13`, and
+pipx's declared stable Python `3.15.0` dependency. Root independently read the
+new native CLI versions and existing daemon status, compared all 1,786 original
+MCPorter archive members with current installation, and qualified 1,782 equal
+bodies plus three original Brew Node shebang relocations. The bundled
+`which/CHANGELOG.md` is absent; its exact omission mechanism and complete bundled
+documentation equality remain unproved, with no publisher repair applied.
+Pipx retains 201 equal bodies, seven native prefix relocations and five original
+links. Its native SPDX enrichment preserves the complete original source package
+and relationship, not whole-array byte equality. Root's first identity assertion
+exposed null metadata for fourteen empty files; direct complete archive/current
+comparison and the owner's [supplemental correction](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/Brew-mcporter-pipx-stable-20261012T0040Z/pipx-zero-byte-identity-correction.json)
+qualify all fourteen zero-byte identities without changing original receipts or
+installed content. The actual 41 unique npm packages and seven pipx distributions
+have no advisories in the retained exact queries; this is not a general safety
+or complete compiled-dependency guarantee.
+
+Root verified all 26 original public receipt identities plus the supplemental
+correction, all 6,968 preserved old-MCPorter/new-pipx objects, and exact absence
+of the 651 disposed paths totaling 46,155,077 regular-file bytes. The
+[native cleanup](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/Brew-mcporter-pipx-stable-20261012T0040Z/cleanup-accepted.json)
+retired old pipx, its old carriers and the owned npm-only fixture; the parent's
+durable originals and failed assertions remain. Native daemon PID 1159,
+generation `72072214-036b-4e7e-bcc7-0906a0562d6c`, all 17 connection identities
+and the foreign `unknown-outcome` state are unchanged. Config/socket metadata
+and exact Python 3.12/3.13/3.14 links remain equal; private bytes were not read.
+The old MCPorter keg remains consumer-bound until its original owner resolves
+that outcome and qualifies safe native service rebinding, reviewed 12 October UTC.
+Zero active calls do not authorize release, drain or restart. Brew/MAS's empty
+outdated results and Doctor success qualify the original observation, not every
+non-Brew tool or running runtime. No model, history, credential or VM transition
+is inferred from this accepted maintenance batch.
 
 [Original CC Switch package maintenance](native-stable-supply-20261006.json#native_20261012_original_brew_CC_Switch409_andpublic_source_closeout)
 qualifies the original Homebrew 4.0.8 to 4.0.9 upgrade without App launch,
