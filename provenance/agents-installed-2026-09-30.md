@@ -430,15 +430,36 @@ This is a bounded installed Agent-equivalent journey, not an actual model task,
 full task 1.5, upgrade/uninstall, native proof or release. Task 1.5 remains
 unchecked in the original owner's current `tasks.md`.
 
+The original owner's [resource-lifetime source qualification](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/install-resource-lifetime-qualified/terminal.json)
+closes its diagnosed setup/child-handoff/signal-restoration/terminalization
+source slice. The same original run has 134 passing cases in 17.62 seconds,
+18.115 seconds outer elapsed, no failure/error/skip, and all 134 raw Allure
+results agree with JUnit and the native complete report model. Root independently
+checked those retained originals, eight exact source bindings and their signed
+commit `211364e1f6ea09df5f642964a656989b48f42f08`, whose parent is the qualified
+`7a16de354940090785ddd9c4db349b4da948dfa8`. The original runner PID and exact
+scratch path are absent. [Source binding and explicit disposition](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/install-resource-lifetime-qualified/commit-readback.json)
+keep source acceptance, integration, runtime promotion, installation, release
+and task 1.5 false. Independent scoped review is original-owner evidence.
+Original OpenSpec strict validation, selected module-owner and native Prettier
+checks are retained; the partial captured OpenSpec status is not a complete
+native status result. Allure retains one informational `missing-global-logs`
+advisory even though the separate original stdout/stderr are preserved; no
+rerun or clean-report claim is made. Earlier failed receipts and foreign WIP
+remain intact. The installed host source is still `1e6fd8ee`; the selected
+repository runtime remains `947cd020`, not this signed candidate.
+
 #### Owner and next executable action
 
 The existing ETHOS owner finishes its installed-product 1.5 journey under its
 own admitted Change/Work Lane. Accept actual task-state/side-effect evidence,
 failed-path recovery, complete Agent handoff and final installed continuation.
-The current owner is correcting native termination, terminal-result and
-exact-cleanup behavior after the failed whole smoke; do not repeat that
-unchanged 600-second workload. Preserve the accepted short-path journey and
-both earlier failures while qualifying only the changed remaining boundary.
+The original resource-lifetime source correction is now signed, but its admitted
+successor/observer supply and retained upgrade/rollback/uninstall are still
+required, followed by the fresh exact-source native proof. Do not hand-install
+that candidate, substitute source tests for installation or repeat the unchanged
+600-second workload. Preserve the accepted short-path journey and both earlier
+failures while qualifying only the changed remaining boundary.
 Root neither impersonates the holder nor creates a second parser, Change,
 task ledger or synthetic lifecycle.
 The native `tasks.md`/apply/validation/archive contract remains authoritative.
