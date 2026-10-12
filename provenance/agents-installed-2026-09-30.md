@@ -126,9 +126,25 @@ consumer setting or original procedure was patched or formatted.
 [Complete replacement evidence](skill-stack-doctor/native-hf-cli-complete-replacement-20261013.json)
 retains the failed caller body/result/name assumptions and the accepted original
 native results; those native effects were not replayed to hide caller failures.
-Public Git maintenance, signed publication, native backup and exact fixture
-cleanup are still pending in this changed batch. This is source/read/recovery
-acceptance, not a deployed useful task, natural triggering or running-GUI proof.
+This changed batch is now closed at full-source, native read/update/Git
+maintenance, post-Git recovery, original backup and exact cleanup boundaries.
+Signed source `81c0c2007150de039928b9f4114181d6368249ba` has all 3,519 remote
+leaves and seven changed complete bodies verified equal. Original native backup
+`f56b4b4cdcb8083a0c175c7a859c8e5aaebc87ae`, snapshot
+`sm-v-20261012-193906-f56b4b4`, has all 2,868 remote leaves and four changed
+complete bodies verified equal. Its unsigned device-native identity is
+preserved. The existing recovery map changes only this exact package row;
+all 285 IDs, 723 explicit deployments, 748 literal links, other 284 complete
+package files/modes/owners and preset choices remain unchanged.
+The exact released fixture ID refuses, and both exact scratch roots are absent;
+150 public/derived files, 57 directories and 38 metadata-only native files,
+24 directories were retired, releasing 12,127,425 bytes. Unique full evidence
+and failures remain complete; recursive published-body copies and incidental ZIP
+packaging are replaced by verified immutable source/member bindings, not lost.
+Current native sources are 200 Git, 83 imports and two separately owned local
+packages: 48 of 131 human imports now have qualified complete sources, notices
+and native Git maintenance. This is not a deployed useful task, natural
+triggering or running-GUI proof; those consumer requirements remain open.
 
 `research-paper-writing` remains complete and unchanged. Its two legacy algorithm
 files are now proved byte-identical to the current original ICML 2026 style ZIP;
