@@ -37,6 +37,11 @@ original-owner evidence. Independent current Codex Semantica reads now return
 all four selected complete source bodies and their exact support/version edges.
 This closes that selected reader's stale-source observation, not global refresh.
 
+The later team-collaboration publication has a complete original-owner SDK
+effect/preservation receipt and verified exact stage retirement. Its current
+registered MCP still returns `node=null`; the earlier four-source success does
+not clear this distinct changed-source consumer gap. Bound recovery remains.
+
 This checkpoint supersedes duplicated current-status prose and overdue review
 dates, not the historical evidence or acceptance contract. The complete
 153,583-byte predecessor, including every result, failure, count, limitation and
@@ -288,6 +293,11 @@ is naturally opened or an official non-focusing cold-start contract qualifies,
 then read the two selected complete bodies and restore the observed original
 view through the supported background route. Review on 12 October UTC at a
 safe active-work boundary; no foreground launch or unchanged refusal replay.
+On the current 12 October native Cua attempt, the exact installed Manager
+`com.agentskills.desktop` 1.41.0 was running at PID 65086, but app selection
+returned the Mac-locked refusal before any window/body read. Root stopped
+without further UI, unlock, restart or foreground action. Native GUI acceptance
+requires the next naturally unlocked safe boundary; backend work is independent.
 
 ### Complete MCP results, consent and lifecycle
 
@@ -391,6 +401,28 @@ reports bilingual discovery for this selected note; Root's independent scope is
 complete native reading and those exact relationships, not every consumer,
 automatic refresh, GUI, vector quality or corpus completeness. A different
 team-collaboration note returning null remains its own unresolved scope.
+
+The later [three-source team publication](/Users/yheng/Library/Application Support/Semantica/receipts/20261012-team-collaboration-current-source/canonical-publication-accepted.json)
+now records an actual native SDK effect, not only the earlier isolated candidate.
+Root completely read/hash/mode-verified the 12,140-byte public receipt
+(`660bdf12c55c668c6bbe6e950bf3c81a958f5798424d0e7ab270e41d0cc83119`,
+`0600`) and compared its three provenance identities/three exact edge records
+with the original complete source input. The owner reports three added nodes,
+edges and provenance entries, with all prior ordered graph/SQL state preserved.
+Root verified complete source and original SDK bytes, not private graph/SQL
+contents; that preservation is explicitly original-custodian evidence.
+The two original exit-one operations remain: the first assumed serialized
+`properties` in `find_node`, before publication; the second committed the batch
+before a final reader expected attributes from `get_provenance`. The original
+APIs return `id/type/content/metadata` and a provenance dictionary respectively.
+These were caller-schema failures, not vendor defects. No publication replay,
+vendor patch or live rollback was performed.
+Root's one exact registered-MCP team-note query still returns `node=null`.
+Source/three-edge warm reading, global freshness and recovery release therefore
+remain incomplete, even though the separate prior four-source reader succeeds.
+The existing custodian retains its exact recovery until that consumer accepts
+the current bodies and roles; source snapshots do not imply organizational
+approval or team deployment.
 
 The [fixed opt-in candidate](skill-stack-doctor/native-three-current-maintenance-20261010/current-Semantica-opt-in-source-reload-independent-acceptance-20261011.json)
 has 30 installed-wheel cases and separately 311 passed/4 skipped/43 subtests in
@@ -809,6 +841,19 @@ hash the live graph, SQL, vector or private stores. Same-connection refresh and
 full source/vector recovery remain incomplete. The existing native receipts
 and conversation preserve the full results; no new stage, controller, private
 recovery copy or unchanged null trial was created.
+
+The changed [team publication stage cleanup](/Users/yheng/Library/Application Support/Semantica/receipts/20261012-team-collaboration-current-source/canonical-stage-cleanup-accepted.json)
+has 2,146 bytes, SHA256
+`09f94da037b415840670faf7c0ae7ecd57c87ba35211bb3d92b1adf32bfbe84c`,
+mode `0600`. Root verified the exact three declared files and `canonical-stage`
+directory absent, both original publication PIDs 22750/32942 absent and all
+16 complete retained public originals equal. Its original preview's declared
+81,452,238 disposable bytes agree with the terminal receipt; no private store
+was read to manufacture independent byte-preservation evidence. The exact
+canonical recovery remains under its current consumer and exit condition,
+pending complete team-note/three-policy MCP readback. This native batch does
+not release unrelated recovery, restart the shared daemon or qualify global
+housekeeping by absence of its own stage.
 
 #### Owner and next executable action
 
