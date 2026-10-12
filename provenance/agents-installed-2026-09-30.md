@@ -40,15 +40,26 @@ is closed at source, native update/recovery, remote and cleanup boundaries.
 GUI/useful-task acceptance and the other 128 imports remain open, not inferred
 from these three repairs.
 
-The next 22-package notice-maintenance batch preserves 163,659 complete
-publisher-procedure bytes. Current official stable v0.21.7 and its complete tree
-confirm exact one-file package equality and only the root MIT notice on each
-selected ancestor path. All 22 original IDs passed isolated native complete
-update, original import-type/source-ref/body/choice rollback and restoration.
-The [complete batch receipt](skill-stack-doctor/native-import-batch-maintenance-20261012.json)
-retains public source, manifest and native command bodies. Source packaging is
-ready; live maintenance, published Git binding, remote backup and cleanup remain
-pending. This is source repair, not new deployment or GUI/model-task acceptance.
+The next 22-package notice-maintenance batch is accepted at complete source,
+native update/read/Git-binding and exact isolated import rollback/restoration
+boundaries. All 163,659 publisher-procedure bytes are unchanged; each package
+includes the original 1,070-byte ancestor MIT notice. Current official stable
+v0.21.7 and its complete tree qualify the exact package/ancestor paths, not
+exclusive historical authorship. All 285 IDs, 723 explicit deployment pairs,
+748 literal links, 2,869 prior package files and Agent/preset choices remain
+preserved; no package was deployed. Signed source
+`d3328137a34b7ab21cbc19d073373fcd248410c8` and all 3,349 remote leaves/90 changed
+complete bodies equal. Native backup `83fa8b14e1f477f751618e01fe7daa3204d3fefa`
+preserves its unsigned device identity; all 2,835 remote leaves and 67 selected
+complete bodies equal. Library sources now report 177 Git, 106 import and two
+local. The [complete batch receipt](skill-stack-doctor/native-import-batch-maintenance-20261012.json)
+retains the exact seven-second caller-budget failure and the successful bounded
+two-package tail; no replay of the 20 accepted packages. All 22 fixture IDs are
+retired and exact-ID reads refuse. Exact public scratch and generated native
+fixture state are absent after full retained-body equality and no-holder checks;
+290 exact public files, 203 directories and 126 metadata-only native-state files
+were retired. Required failed evidence remains. GUI/useful-task/triggering and
+the other 106 imports are not admitted by this repair.
 
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
@@ -129,11 +140,11 @@ Resolve volatile state again before a changed operation.
 | ------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library       | An available CLI or link is not a loaded task or current GUI proof.                         |
 | Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`          | Its parent and external-state namespace are not the resolver's package root.                |
-| Sources             | 285 package rows: 152 Git, 131 user-imported and two local bindings | Import ownership is confirmed; acquisition does not prove original authorship or admission. |
+| Sources             | 285 package rows: 177 Git, 106 user-imported and two local bindings | Import ownership is confirmed; acquisition does not prove original authorship or admission. |
 | Explicit deployment | 723 selected links across 16 consumers; 56 registered Agent records | Registration is not 56 installed or task-qualified Agents.                                  |
-| Maintained source   | 127 package directories and 1,003 tracked Skill files               | This checkout owns selected complete sources/provenance, not another installer.             |
+| Maintained source   | 152 package directories and 1,053 tracked Skill files               | This checkout owns selected complete sources/provenance, not another installer.             |
 | MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0              | Configured workloads do not prove complete semantics, consent or running-user withdrawal.   |
-| Native backup       | Original owner reports `3b6259845c65eb15959a4d042645ccd0876d2be0`   | This current native report is not independent remote readback or live failover acceptance.  |
+| Native backup       | Original native snapshot `83fa8b14e1f477f751618e01fe7daa3204d3fefa` | All 2,835 remote leaves and 67 selected full bodies verified; not live failover acceptance. |
 
 The two local bindings are the original installed Hindsight and OpenMontage
 packages, not evidence of local invention. Preserve complete publisher resources,
