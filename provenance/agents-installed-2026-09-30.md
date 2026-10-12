@@ -42,6 +42,15 @@ effect/preservation receipt and verified exact stage retirement. Its current
 registered MCP still returns `node=null`; the earlier four-source success does
 not clear this distinct changed-source consumer gap. Bound recovery remains.
 
+Root now independently accepts the changed original OMP 18.9.2 zsh/bash
+completion repair and exact stage retirement. This corrects two damaged
+generated carriers, not the binary, vendor pipe behavior, loaded user shells
+or global rule assembly. The changed ETHOS semantic prerequisite is terminal
+and identifies 25 unknown and seven orphan sites; it is not a passing proof.
+MEMORY's three public recall diagnostics likewise narrow diagnosis without
+qualifying the failed preview. All eight outcome groups retain their full scope and existing independent
+acceptance boundaries.
+
 This checkpoint supersedes duplicated current-status prose and overdue review
 dates, not the historical evidence or acceptance contract. The complete
 153,583-byte predecessor, including every result, failure, count, limitation and
@@ -169,6 +178,21 @@ This is a useful selected Codex editing task, not Claude acceptance, automatic
 triggering, file-write recovery or a general aesthetic/advantage claim.
 Closed OMP misses/timeouts and Prime semantic failures remain failures.
 Full procedure return and YAML-bearing entry bytes are distinct native results.
+
+The [original Understand Anything trial and current withdrawal qualification](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/hermes-active-Desktop-selected-acceptance-20261011T0720Z/Understand-Anything-original-trial-current-withdrawal-20261012.json)
+retains stable v2.9.0 as `defer`, not installed capability. Root independently
+decoded all 63 complete originals, 33,333,628 bytes, and verified every recorded
+size and hash; Fleet separately qualified all 464 source-archive Git objects.
+The complete 29,872-byte current receipt matches
+`48677cd6c456d3483fed7d2c05056deeeae4a6a4a2d52607bd90981d06034eea`.
+Fresh original resolver/status/list calls resolve the same physical library
+and its 154 packages with no exact publisher/name references; the precise
+original trial path and its parent are absent. Fleet's 59 known root/plugin
+checks and original Hermes/Claude listings also report no matching references.
+This qualifies current noninstallation and preservation, not withdrawal from
+a warm loaded consumer. Original semantic batch 2, useful incremental graph
+coverage and Dashboard acceptance remain missing. The explicit capability
+request stays incomplete; no trial was replayed or source inferiority inferred.
 
 #### Owner and next executable action
 
@@ -561,6 +585,17 @@ equivalence, accepted withdrawal or performance qualification. The existing
 ETHOS/withdrawal owner coordinates the minimal sound correction; Root does not
 adopt, restore or take over that foreign lane.
 
+The changed [current native semantic prerequisite](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/current-semantic-prerequisite/stdout.json)
+is now terminal at exact source `a061b3b1d395cbd08f82f83ef1e393ead0f7223f`.
+Root parsed the complete 41,255-byte result, SHA256
+`b0ce8c0bc84a1e25cf9e76592a3e57a7abab305d3b7758e695db733d689743fd`,
+and its complete original terminal. The bounded call ended after 85.829 seconds,
+exit zero, no timeout, with its source unchanged; its semantic verdict is
+`block`, with 25 unknown and seven orphan sites. Those exact returned
+executable/environment consumers, not an obsolete aggregate or larger budget,
+now select the owner's minimal sound correction. This is changed diagnosis,
+not full proof, installed adoption, feature conservation or task 1.5 closure.
+
 #### Owner and next executable action
 
 The existing ETHOS owner finishes its installed-product 1.5 journey under its
@@ -590,6 +625,25 @@ The shared hourly-review and large-input rules exist, and native Codex complete
 two-project prompt assembly/rollback is accepted. Every running Agent's loading
 and behavior remain separate. Review after about 60 active minutes at a safe
 boundary and before closeout; idle time creates no catch-up reviews or scheduler.
+
+OMP's original 18.9.2 source now resolves an unqualified assembly prerequisite.
+Native RPC `get_state` exposes the actual `session.systemPrompt`, but default
+SDK initialization still discovers the agent SQLite authentication store and
+may preconnect a model host. Provider `auth: none` marks a keyless endpoint,
+not store-free initialization. `PI_CODING_AGENT_DIR` also selects the native
+user `AGENTS.md`; an empty isolated agent directory cannot prove that the
+original global rule was assembled. Root did not invoke default RPC/SDK, read
+credentials, copy rules, change discovery or replay a model trial. Source
+inspection qualifies these boundaries, not every available native interface
+or actual loading. The exact official locators are
+[auth discovery](https://github.com/can1357/oh-my-pi/blob/bd4dffd5e617ce732f8a14249b0be1e6c7621886/packages/coding-agent/src/sdk.ts#L1009),
+[user context discovery](https://github.com/can1357/oh-my-pi/blob/bd4dffd5e617ce732f8a14249b0be1e6c7621886/packages/coding-agent/src/discovery/builtin.ts#L930)
+and [RPC state](https://github.com/can1357/oh-my-pi/blob/bd4dffd5e617ce732f8a14249b0be1e6c7621886/packages/coding-agent/src/modes/rpc/rpc-mode.ts#L2055).
+Root holds only this consumer's assembly until an already permitted original
+surface proves complete current rules without secret/model/session effects;
+review at the next safe 12 October UTC active-work boundary. Context7's current
+quota refusal is preserved; bounded exact official source reads were used,
+not a new installation or permission change.
 
 The exact PID 14207 interrupted-test recovery is accepted at its original
 wrapper/cargo/CLI/schema boundary, not blanket production zero-impact.
@@ -656,6 +710,19 @@ No production promotion, budget/vendor change or foreign-job cancellation was
 made. The actual unfinished preview is distinct from synthetic dense feedback;
 its dependent content/quality requirement remains incomplete.
 
+Root now independently parsed three changed public original-recall diagnostics:
+[single LOW](/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/native-original-browser-diagnostics-and-source-actors-20261012T0241Z/native-single-recall-phase-20261012T0135Z-public.json),
+[single MID](/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/native-original-browser-diagnostics-and-source-actors-20261012T0241Z/native-single-mid-recall-phase-20261012T0138Z-public.json)
+and [five concurrent MID](/Users/yheng/projects/agent-memory-worktrees/20261002-universal-convergence/build/evidence/reflect-capacity-20261007T0700Z/native-original-browser-diagnostics-and-source-actors-20261012T0241Z/native-five-mid-recall-phase-20261012T0141Z-public.json).
+The singles returned HTTP 200 in 8.489 and 11.628 seconds; all five concurrent
+calls returned HTTP 200, with 46.791 seconds the slowest. The MID single's
+original trace attributes 11.4473 seconds to reranking and 0.0417 seconds to
+database recall. These calls used the public API's default connection budget,
+not the preceding preview's internal budget of one. They refute a blanket
+database-slowness diagnosis but do not establish that preview's actual
+continuation failure, source-faithful generation or readiness for another run.
+Private response bodies were not read, copied or indexed by Root.
+
 #### Owner and next executable action
 
 The existing MEMORY owner finishes original source-policy/result/HTTP/CLI
@@ -721,6 +788,30 @@ The 227 complete public originals are retained losslessly in the existing
 receipt. Both owned runtime/evidence stages are absent; their original parents
 remain empty with the same inodes, modes and owners.
 Real OMP model/Skill use and retained user-session recovery remain unaccepted.
+
+The changed [original OMP completion cutover and cleanup](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/hermes-active-Desktop-selected-acceptance-20261011T0720Z/OMP1892-native-supplier-and-cleanup-accepted-20261012.json)
+corrects the earlier generated-carrier acceptance: both deployed zsh/bash
+completions had an extra duplicated leading 512 bytes and native parse failures.
+The original generator's regular-file output was correct. Fleet preserved
+complete malformed preimages, regenerated only these two exact native carriers
+and passed the original syntax, registration/value, signature and version checks.
+Root independently verified seven complete public originals, decoded both
+preimages/current outputs, current live bytes/inodes/modes/owners/literal links
+and protected binary/formula/fish identities. Both current native syntax calls
+also passed independently; retained registration returns `1:_omp` for zsh and
+`complete -F _omp omp` plus `--thinking` for Bash. Current zsh is 34,828 bytes,
+SHA256 `ffa6a9a8033e57aa97ebb43ad323496cb19d60aacd9eefdebc127d7819ba1555`;
+Bash is 28,176 bytes,
+`565e837f5f8f90ab7bbd624b4ca6724c1c3a60739a0ca050c2a6ddbdf31afb42`.
+The complete 4,855-byte terminal is
+`aaa15abb26aa9369c7d49424735f828a98da1d1b86a419396dceae7b7d91b93f`.
+All eight declared stage files and five nested directories, plus the stage
+root, are absent; 97,488,313 regular-file bytes were retired, with the parent
+and original recovery/evidence retained. No binary, formula, fish, user shell
+configuration, credentials, models or sessions changed. The underlying vendor
+stdout-pipe behavior remains unfixed; future native upgrades require these
+actual completion checks. Warm shells, fish use, rule assembly and model/Skill
+task acceptance remain unqualified.
 
 The [original two-formula Brew batch](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/Brew-mcporter-pipx-stable-20261012T0040Z/batch-accepted.json)
 qualifies MCPorter `0.14.2` to `0.14.3`, pipx `1.17.12` to `1.17.13`, and
