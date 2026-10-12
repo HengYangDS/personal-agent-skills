@@ -165,9 +165,29 @@ retains original failed caller assumptions and accepted native results. All
 link inventory includes three native/foreign additions since the preceding
 748-link checkpoint; those additions are preserved, not claimed as this task's
 deployments. These 22 candidates remain undeployed and outside all presets.
-Source publication, no-force public Git maintenance, post-Git recovery, original
-backup and exact cleanup are the next same-batch acceptance, not yet completed.
-Running GUI, useful model tasks and natural triggering remain unproved.
+Signed source `6c5ff87c36918b1a3ce221d8c8c5b50163451deb` has all 3,829
+remote leaves and 311 complete changed bodies verified equal. This repository
+is private; original authenticated native distribution is accepted, not
+anonymous public availability. All 22 no-force same-ID native remote Git
+bindings and the representative post-Git exact import rollback/restoration
+passed. Current native sources are 222 Git, 61 imports and two independently
+owned local packages: 70 of 131 manual imports now have qualified complete
+sources, notices and native Git maintenance. Original native backup
+`305a028fd7724256966269e1eabe6e54f2514d8d`, snapshot
+`sm-v-20261012-205133-305a028`, has all 2,909 remote leaves and 113 changed
+complete bodies verified equal. Its unsigned device-native identity is
+preserved; the existing recovery map changes only the 22 selected rows and
+its derived source-count/restore fields. All 22 unexposed fixture IDs were
+retired by the original Manager and their exact reads refuse. Exact owned work
+and native-state roots are absent after complete retained-body, hash/mode/owner,
+no-holder and native exact-ID-refusal checks. Cleanup retired 814 public/derived
+files, 357 directories and 39 metadata-only native files, 25 directories,
+releasing 233,604,264 work bytes. Credential values and secret hashes were not
+read. This 22-package batch is closed at complete-source, same-ID native maintenance,
+full read, exact recovery, original backup and exact cleanup boundaries. Complete evidence and lineages remain versioned through this existing source
+owner; native Git and forge state supply final record publication/readback,
+not another progress ledger. Running GUI, useful model
+tasks, natural triggering, the other 61 imports and the whole goal remain open.
 
 `research-paper-writing` remains complete and unchanged. Its two legacy algorithm
 files are now proved byte-identical to the current original ICML 2026 style ZIP;

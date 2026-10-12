@@ -93,17 +93,30 @@
     "canonical_source_path": "skills/rss-feeds",
     "change": "Preserve complete unchanged stable publisher sources and full original notices; retain exact untouched user-import predecessor, IDs and explicit choices. No original formatting, shortening, padding or example execution.",
     "added_original_resources": [],
-    "native_update": "Content-identical baseline local bind without sync followed by same-ID original update; public content-identical no-force Git source bind after signed publication.",
-    "source_currency": "Hermes stable v0.21.7 distribution, not primary-software runtime version or all-running-consumer refresh."
+    "native_update": "Content-identical baseline local bind without sync followed by same-ID original update; existing private-forge content-identical no-force native Git source bind after signed publication.",
+    "source_currency": "Hermes stable v0.21.7 distribution, not primary-software runtime version or all-running-consumer refresh.",
+    "forge_visibility": "Existing private GitHub source repository; native authenticated distribution, not anonymous public availability.",
+    "accepted_native_source_binding": {
+      "skill_id": "e88d374d-5361-4be1-ad7a-0dcafc6d3137",
+      "name": "rss-feeds",
+      "previous_source_type": "local",
+      "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/rss-feeds",
+      "clone_url": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/rss-feeds",
+      "branch": null,
+      "revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb",
+      "content_changed": false,
+      "dry_run": false
+    }
   },
   "runtime_acceptance": {
     "native_complete_source_read_in_fixture": true,
     "exact_original_import_rollback_and_complete_restoration_in_fixture": true,
     "live_native_update": true,
-    "public_Git_maintenance": false,
     "running_GUI": false,
     "natural_model_triggering": false,
-    "useful_model_task": false
+    "useful_model_task": false,
+    "remote_Git_maintenance": true
   },
   "recovery": {
     "owner": "Original Manager snapshots and complete retained import preimage",
