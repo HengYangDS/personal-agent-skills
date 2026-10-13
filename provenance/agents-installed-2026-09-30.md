@@ -19,7 +19,13 @@ exact-ID refusal and full notice restoration passed. The original native backup
 the complete entry, notice and changed recovery-map bodies independently equal.
 [Nano-PDF lineage](nano-pdf/lineage.json) and its [complete repair evidence](nano-pdf/notice-repair-20261014.json)
 retain the original sources, failed native paths and recovery history. Signed
-source custody and exact fixture cleanup are still being completed in this batch.
+source custody `7cd554465ee09d188d8f3aa453473d8829b42176` has all 5,482 remote
+leaf IDs/modes and its six changed complete bodies independently equal. The
+original Manager released the sole fixture ID and refused its exact lookup.
+Manifest, holder, byte, mode, owner and inode checks retired 1,127 exact files
+(32,539,242 bytes) and 85 empty directories. The test workspace and its generated
+native namespace are absent; durable original responses, failed evidence and
+native recovery history remain. This batch does not complete the workstation goal.
 
 The source-binding rehearsal was not promoted: original snapshot restore retains
 an existing local reference when the recorded import reference is null, and the

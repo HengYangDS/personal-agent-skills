@@ -1,5 +1,5 @@
 {
-  "scope": "Complete public originals and original native outputs/recovery; direct files and verified native archives; mutable envelope/manifest excluded; no private native store bodies",
+  "scope": "Complete public originals/results/failures/recovery/verified native archives and exact cleanup acceptance; mutable envelopes excluded; private native files metadata-only",
   "files": {
     "lineage.json": {
       "bytes": 2903,
@@ -1024,6 +1024,11 @@
     "results/publication-corrected-native-source-push.stderr": {
       "bytes": 93,
       "sha256": "6bb377e72c4e0ff4eb7f43811ffb2f7974d4662bcd8d936e08951842a231e04a",
+      "mode": 420
+    },
+    "results/exact-cleanup-acceptance.json": {
+      "bytes": 738,
+      "sha256": "9dd3f8386fc8318a1b80e8135d2f2f6109794da032f1ea100a4319c8f257f940",
       "mode": 420
     },
     "results/before-native-repo.stderr": {
