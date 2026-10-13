@@ -237,9 +237,19 @@ and outside presets. All 282 unrelated package rows, complete files/directories,
 modes and owners, native Agent/preset settings and 751 baseline literal links
 remain equal. Axolotl/Unsloth references were already intact; their entry metadata
 and Polymarket's original helper changes are updates, not proved short-card damage.
-Complete predecessors, originals and lineages remain versioned. Source publication,
-no-force maintained Git binding, scoped recovery-map update, original backup and
-exact cleanup are still pending. [Complete transaction evidence](skill-stack-doctor/native-three-complete-mlops-finance-sources-20261013.json)
+Complete predecessors, originals and lineages remain versioned. Signed source
+`7831ca96cd098f378a743cf0e9534f678e9e379a` has all 4,059 remote leaves/modes and
+51 changed complete paths verified equal. All three original no-force same-ID
+Git maintenance bindings and full entry reads passed; the first 70-second preview
+deadline is retained as a failure with no source-row effect. The scoped recovery
+map preserves every unrelated field and explicit choice. Native source counts
+are now 246 Git, 37 import and two separately owned local packages; 94 of the
+131 human imports have qualified complete maintained sources/notices. Original
+native backup `7d6a2a0ba886b6a598d72c8de6b7c844aa5074e1`, snapshot
+`sm-v-20261013-023858-7d6a2a0`, has all 2,936 remote leaves/modes and ten changed
+complete paths verified equal, with device identity and clean native state
+preserved. Evidence/status publication and exact cleanup remain pending.
+[Complete transaction evidence](skill-stack-doctor/native-three-complete-mlops-finance-sources-20261013.json)
 keeps useful-task, natural-triggering and GUI acceptance separate. Official direct
 bindings are preferred only when complete resources/notices survive; packaging-only
 distributions retain upstream identity without deleting notices or patching vendors.
