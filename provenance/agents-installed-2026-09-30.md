@@ -263,6 +263,20 @@ keeps useful-task, natural-triggering and GUI acceptance separate. Official dire
 bindings are preferred only when complete resources/notices survive; packaging-only
 distributions retain upstream identity without deleting notices or patching vendors.
 
+The full-library direct-source audit now proves complete publisher parity for
+`ai-sdk`, `gpt-image-2-style-library` and `hallmark`, whose individual lineage
+records were missing. AI SDK matches its existing `ai@7.0.128` freeze; the image
+library matches primary HEAD, and Hallmark has all 107 original subtree files
+plus its exact root MIT notice. Original Manager same-ID updates add only the
+missing AI SDK copyright/complete Apache 2.0 license and image-library MIT notice.
+All original procedure/resource bytes and selected consumers are unchanged;
+Hallmark needs no package mutation. All 285 IDs and 283 unrelated complete package
+manifests/native rows remain preserved. [Complete immutable source and native
+notice evidence](skill-stack-doctor/native-three-direct-publisher-lineage-20261013.json)
+keeps primary provenance distinct from vendor endorsement, useful-task quality
+and natural triggering. Signed publication, no-force notice distribution bindings,
+the preserved AI SDK fixed ref, recovery-map/backup and exact cleanup remain open.
+
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
 Hermes command/content refresh and MCP consent, RepoWise generation/source-selection
