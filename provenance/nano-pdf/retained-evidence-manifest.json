@@ -1,5 +1,5 @@
 {
-  "scope": "Complete public originals/results/failures/recovery/archive and exact native-row retirement; mutable receipt/manifest excluded; private namespace bodies not read",
+  "scope": "Complete public originals and original native outputs/recovery; direct files and verified native archives; mutable envelope/manifest excluded; no private native store bodies",
   "files": {
     "lineage.json": {
       "bytes": 2903,
@@ -496,6 +496,11 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "mode": 420
     },
+    "results/closeout-publication-originals-custody.json": {
+      "bytes": 53499,
+      "sha256": "d325da93129efe5d3e64753b944b4a6c0bb6644b77b92080648db70ab31d0cba",
+      "mode": 420
+    },
     "results/publication-original-native-staged-add.stderr": {
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -731,6 +736,11 @@
       "sha256": "b00f805f16743b078360712004578b1ba1b9eb4f5942093f73a7657e19452389",
       "mode": 420
     },
+    "results/closeout-complete-remote-acceptance.json": {
+      "bytes": 32843,
+      "sha256": "0c3ec725bb9e7b59903d4aa58b8aa30bbe7d817cedc188b0008bc9013aeffab4",
+      "mode": 420
+    },
     "results/source-native-format.stderr": {
       "bytes": 217,
       "sha256": "76e7ccb384ec4a6cded4f45e16b7e971d400e45f8ef2809d3eb48acae30ca660",
@@ -877,8 +887,8 @@
       "mode": 420
     },
     "results/exact-cleanup-preview.json": {
-      "bytes": 477062,
-      "sha256": "333c9e90d65fb20be70a2c2060c09696005898b34191277f9937050d489e5985",
+      "bytes": 648354,
+      "sha256": "e536728cab9735ff9997fa410e73d4fbb398ba705263bfa500d3f2f68433031b",
       "mode": 420
     },
     "results/fixture-seed-native-signed-commit.stderr": {
@@ -959,6 +969,11 @@
     "results/live-native-original-backup-push.stdout": {
       "bytes": 452,
       "sha256": "070df742b500e1c7bf6da02ba81a92b30851f7c133b02855ee828b2916b9accc",
+      "mode": 420
+    },
+    "results/closeout-publication-originals.tar.gz": {
+      "bytes": 4471121,
+      "sha256": "b62ff7f329b33d65c32c1e602c9ee44bac9a8f49d2e32b48e7fe160c9f41fb1f",
       "mode": 420
     },
     "results/fixture-preserve-source-before-list.stdout": {

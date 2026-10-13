@@ -1,0 +1,732 @@
+{
+  "observed_at_utc": "2026-10-13T17:57:49.796450+00:00",
+  "source_HEAD": "e4a4ea69e237d7f64c85c85b1e6b90f095f73fd9",
+  "remote_main": "e4a4ea69e237d7f64c85c85b1e6b90f095f73fd9",
+  "full_remote_leaves_equal": 5479,
+  "all_changed_body_paths_equal": 109,
+  "unique_changed_blobs": 61,
+  "complete_changed_bodies": [
+    {
+      "blob": "fa554e0ba502e812e0580d267cc2a6b6cfc2bc71",
+      "paths": [
+        "provenance/nano-pdf/notice-repair-20261014.json"
+      ],
+      "bytes": 26183,
+      "sha256": "5f88dd04de4f900f9437a728cc6eafa1f2d6e32291288a5b821cbc3c9a2abe96",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": true,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "f0b19b70786fa36104d4fe9502df617d47ce37a8",
+      "paths": [
+        "provenance/nano-pdf/results/cleanup-current-remote-main.json",
+        "provenance/nano-pdf/results/remote-final-remote-main.json",
+        "provenance/nano-pdf/results/remote-remote-main.json"
+      ],
+      "bytes": 167,
+      "sha256": "804e8dc5f1ef61a098746f7baa35fc5183f97b7a638ab401d57f0d527e0f4a5b",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": true,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "paths": [
+        "provenance/nano-pdf/results/cleanup-current-remote-main.stderr",
+        "provenance/nano-pdf/results/cleanup-current-source-HEAD.stderr",
+        "provenance/nano-pdf/results/cleanup-native-namespace-holders.stderr",
+        "provenance/nano-pdf/results/cleanup-native-namespace-holders.stdout",
+        "provenance/nano-pdf/results/cleanup-retained-native-bundle-heads.stderr",
+        "provenance/nano-pdf/results/cleanup-stage-holders.stderr",
+        "provenance/nano-pdf/results/cleanup-stage-holders.stdout",
+        "provenance/nano-pdf/results/final-fixture-retirement-native-ID-refusal.stdout",
+        "provenance/nano-pdf/results/final-fixture-retirement-native-empty.stderr",
+        "provenance/nano-pdf/results/final-fixture-retirement-native-list.stderr",
+        "provenance/nano-pdf/results/final-fixture-retirement-native-preview.stderr",
+        "provenance/nano-pdf/results/final-fixture-retirement-native-remove.stderr",
+        "provenance/nano-pdf/results/publication-corrected-native-diff-check.stderr",
+        "provenance/nano-pdf/results/publication-corrected-native-diff-check.stdout",
+        "provenance/nano-pdf/results/publication-corrected-native-remote-before.stderr",
+        "provenance/nano-pdf/results/publication-corrected-native-signed-source-HEAD.stderr",
+        "provenance/nano-pdf/results/publication-corrected-native-signed-source-verify.stdout",
+        "provenance/nano-pdf/results/publication-corrected-native-source-before.stderr",
+        "provenance/nano-pdf/results/publication-corrected-native-source-clean.stderr",
+        "provenance/nano-pdf/results/publication-corrected-native-source-clean.stdout",
+        "provenance/nano-pdf/results/publication-corrected-native-source-push-dry-run.stdout",
+        "provenance/nano-pdf/results/publication-corrected-native-source-push.stdout",
+        "provenance/nano-pdf/results/publication-corrected-native-staged-add.stderr",
+        "provenance/nano-pdf/results/publication-corrected-native-staged-add.stdout",
+        "provenance/nano-pdf/results/publication-corrected-native-staged-paths.stderr",
+        "provenance/nano-pdf/results/publication-original-native-diff-check.stderr",
+        "provenance/nano-pdf/results/publication-original-native-staged-add.stderr",
+        "provenance/nano-pdf/results/publication-original-native-staged-add.stdout",
+        "provenance/nano-pdf/results/publication-original-native-staged-paths.stderr",
+        "provenance/nano-pdf/results/remote-changed-paths.stderr",
+        "provenance/nano-pdf/results/remote-final-local-status.stderr",
+        "provenance/nano-pdf/results/remote-final-local-status.stdout",
+        "provenance/nano-pdf/results/remote-final-remote-main.stderr",
+        "provenance/nano-pdf/results/remote-local-HEAD.stderr",
+        "provenance/nano-pdf/results/remote-local-full-tree.stderr",
+        "provenance/nano-pdf/results/remote-remote-full-tree.stderr",
+        "provenance/nano-pdf/results/remote-remote-main.stderr"
+      ],
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": true,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "3242920d0ed1d388a2b3711eedb56d9436cbb0cc",
+      "paths": [
+        "provenance/nano-pdf/results/cleanup-current-remote-main.stdout",
+        "provenance/nano-pdf/results/remote-final-remote-main.stdout",
+        "provenance/nano-pdf/results/remote-remote-main.stdout"
+      ],
+      "bytes": 362,
+      "sha256": "404708e3f660ad64cbd96b03f3cb09ecf399c24e4c8f59098ab2821284c5036a",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": true,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "fc696e4f007a577337c2eae6db527533c0bc0222",
+      "paths": [
+        "provenance/nano-pdf/results/cleanup-current-source-HEAD.json",
+        "provenance/nano-pdf/results/remote-local-HEAD.json"
+      ],
+      "bytes": 103,
+      "sha256": "ac822215be056c287236f5f74dee88bc06f0d1e7e4d457b61956156e8eabce86",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": true,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "d023ad47715b062cb8f6404b8285d0f61e186163",
+      "paths": [
+        "provenance/nano-pdf/results/cleanup-current-source-HEAD.stdout",
+        "provenance/nano-pdf/results/publication-corrected-native-signed-source-HEAD.stdout",
+        "provenance/nano-pdf/results/remote-local-HEAD.stdout"
+      ],
+      "bytes": 41,
+      "sha256": "49085f5152a7f21e71169f5346c8fae589d2b944b88a55e7b4abecb54d3cd1b6",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "61beb44b9baf3e748be4529303a3d3345119f58c",
+      "paths": [
+        "provenance/nano-pdf/results/cleanup-holder-and-custody-acceptance.json"
+      ],
+      "bytes": 2414,
+      "sha256": "3b823bc8cfa8b87291243f82b8d103c8bab6f4512cdbb033e0227339797372ef",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": true,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "37701dbe442d6b3466c69d4af8d4dd0a577a8461",
+      "paths": [
+        "provenance/nano-pdf/results/cleanup-native-namespace-holders.json"
+      ],
+      "bytes": 169,
+      "sha256": "0ab2c52c7875b6b49d64787b372f6e69055bad55e3b1fefc26e94b2ea1e21a99",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": true,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "0e0a037fc063657eed83d08080b952b5dacdb7ea",
+      "paths": [
+        "provenance/nano-pdf/results/cleanup-retained-native-bundle-heads.json"
+      ],
+      "bytes": 349,
+      "sha256": "620e7a282cc89bd261e8686dabcd3cbabd8934cfe2acc84ba6e0b7c41b484490",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": true,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "806ed06a15060988cf4c3579e8aafd6cbaf2cb17",
+      "paths": [
+        "provenance/nano-pdf/results/cleanup-retained-native-bundle-heads.stdout"
+      ],
+      "bytes": 800,
+      "sha256": "8cedd74bd8c53d9f48d38abd2d3104b92b16472d17093408ccdae76e51de0c64",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": true,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "b915c97c36cb30827d52d324dfa6cd5b3e3f15af",
+      "paths": [
+        "provenance/nano-pdf/results/cleanup-retained-native-bundle-verify.json",
+        "provenance/nano-pdf/results/final-fixture-retirement-native-bundle-verify.json"
+      ],
+      "bytes": 345,
+      "sha256": "c13df01e11353127b17488d19fee75c3a822fba68ed015b8f5f740a5b4482ca5",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "5d5cc094eb74d7c8e5042a252a0dbe67901698f8",
+      "paths": [
+        "provenance/nano-pdf/results/cleanup-retained-native-bundle-verify.stderr",
+        "provenance/nano-pdf/results/final-fixture-retirement-native-bundle-verify.stderr"
+      ],
+      "bytes": 110,
+      "sha256": "ec14482582df9b34464f6c2ef0bec15bfb9da40cdcd173b5d660110d9c48246e",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "f5cf3adec113805e6dd6873453815fa4ad171567",
+      "paths": [
+        "provenance/nano-pdf/results/cleanup-retained-native-bundle-verify.stdout",
+        "provenance/nano-pdf/results/final-fixture-retirement-native-bundle-verify.stdout"
+      ],
+      "bytes": 916,
+      "sha256": "b7a48b30b7da72dd49f5114d7617f40c07fed7044a9ce3de6b4e093a997c5e15",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "8107794c38a5b62e81404bccca12638db6c832b8",
+      "paths": [
+        "provenance/nano-pdf/results/cleanup-stage-holders.json"
+      ],
+      "bytes": 215,
+      "sha256": "f2fa259328b2c3f008064672bafb6af09c0a75ef9624e69e98fbc14464d53e4d",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "5ba6beece13e05f066dad28ada371052b31eeb30",
+      "paths": [
+        "provenance/nano-pdf/results/exact-cleanup-preview.json"
+      ],
+      "bytes": 477062,
+      "sha256": "333c9e90d65fb20be70a2c2060c09696005898b34191277f9937050d489e5985",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "e5f95ca31f42ad66667e05e26725e2189b62bdd0",
+      "paths": [
+        "provenance/nano-pdf/results/final-fixture-retirement-acceptance.json"
+      ],
+      "bytes": 3290,
+      "sha256": "7ee0904411a0cb7289b9ec01d9562c459471c3ebf8b004aa284fcddf1f419d61",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "37e3052430ced397c81e86235ade270dcad579b9",
+      "paths": [
+        "provenance/nano-pdf/results/final-fixture-retirement-native-ID-refusal.json"
+      ],
+      "bytes": 351,
+      "sha256": "f929d4398f2e771d9658edebb8828912ab5f72e2cfa8bc4c15c68dfe75c10d30",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "245fc43096914a918198a5610ce5ca8c28403ac6",
+      "paths": [
+        "provenance/nano-pdf/results/final-fixture-retirement-native-ID-refusal.stderr"
+      ],
+      "bytes": 167,
+      "sha256": "7e709c854b0438c4b5a1f2c6e3b8b2bc2b057e30596a2d88c115216a802ed130",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "18a5a6ac3af0559dd59648a67b92bfb2d0a11dea",
+      "paths": [
+        "provenance/nano-pdf/results/final-fixture-retirement-native-empty.json",
+        "provenance/nano-pdf/results/final-fixture-retirement-native-list.json"
+      ],
+      "bytes": 307,
+      "sha256": "19137a3f91fd1a0d8d884c3540e5c1a90281422952dc4aebd71c3f66aae4e815",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+      "paths": [
+        "provenance/nano-pdf/results/final-fixture-retirement-native-empty.stdout"
+      ],
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "896f220ae997232a21266890fe1bb0c8633b5820",
+      "paths": [
+        "provenance/nano-pdf/results/final-fixture-retirement-native-list.stdout"
+      ],
+      "bytes": 386,
+      "sha256": "4c73ff27c6bf989fedfe80521e6b6f6d59307b2faaf6bbd7182eab48fea5b5da",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "c254f1d63a479e87b9f42a8bdf2c807896b68f0b",
+      "paths": [
+        "provenance/nano-pdf/results/final-fixture-retirement-native-preview.json"
+      ],
+      "bytes": 370,
+      "sha256": "ffa757990ee2617aef4c8df2f7aa1b4765158fe9c4bb493dc821d42ea6a8356e",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "32eee6a93470ae45e8ca69e9d3ae66c795642b72",
+      "paths": [
+        "provenance/nano-pdf/results/final-fixture-retirement-native-preview.stdout"
+      ],
+      "bytes": 51,
+      "sha256": "b9e08480368e36b93e061c284d23d213a0a7d691add1fcef76b740f8020bc6f5",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "bcc414581157ffbbda6c64e511971ce92e02e2cf",
+      "paths": [
+        "provenance/nano-pdf/results/final-fixture-retirement-native-remove.json"
+      ],
+      "bytes": 366,
+      "sha256": "57e3ea652774837d666447ddf1ed8c5b72fc72602af3693b777be813aa2187f9",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "7d68966b689fc875cb52375b068e12c2ab398797",
+      "paths": [
+        "provenance/nano-pdf/results/final-fixture-retirement-native-remove.stdout"
+      ],
+      "bytes": 52,
+      "sha256": "75dbc451e0a3f1a349a29411df8b741a6c342f9436bc3cb6253ba64cb84146d9",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "9e2781818bfbc976099a08b00e2e2530091c4de3",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-diff-check.json"
+      ],
+      "bytes": 215,
+      "sha256": "788560c3303b2fbb4371d405e3f78755be35c1f0e8de98d8534eb86f4db80dac",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "f6bf6a097846602e0cdb5038216ac40977fe58fd",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-remote-before.json"
+      ],
+      "bytes": 268,
+      "sha256": "7693e4e4b88e1a75c9f16383e77e3c905d05463825de15872dbc550b2f48aead",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "32911009859d020489049d02383c739000844a53",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-remote-before.stdout"
+      ],
+      "bytes": 362,
+      "sha256": "9fe170192447c43e8d6007b0d591993f5e850bbdeefc391225e513959540c799",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "54bd77cc1d5176b0807377804209aade421aa689",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-signed-source-HEAD.json"
+      ],
+      "bytes": 209,
+      "sha256": "67ccca47be597dfc63bae0dea39c22f623a4ae07fac8b72298dae869395949f8",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "73cdfa55d2e17a8459efc4d324c0f6351cb04ae8",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-signed-source-commit.json"
+      ],
+      "bytes": 531,
+      "sha256": "b3e4eca4995fa79979212a41fa518f82f2ff9dd9acf694ab419335536154a220",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "7fc0b2204e7ef495c66468e984fa29b52da7c4c3",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-signed-source-commit.stderr"
+      ],
+      "bytes": 72,
+      "sha256": "02d71eb6b875f77a19aaf773b946f1ca4417d3629c0b8f344115946c49a5475a",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "2f87dd8aaeea95f124423b7c38b4ed427ec61c1f",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-signed-source-commit.stdout"
+      ],
+      "bytes": 26485,
+      "sha256": "7e284f592bd8952d54f2aed3aa182ec0f8d5c6a26331c182f2538c66a451ca11",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "51cd6d2232dc151a56070ffddba36bbf2bc387aa",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-signed-source-verify.json"
+      ],
+      "bytes": 293,
+      "sha256": "61fb737256ab7e522c18848933f0ab493bca43ce2d468bd493c25b47eca817db",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "09c90448db4c3555bae5977f90d155e3623b7c73",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-signed-source-verify.stderr"
+      ],
+      "bytes": 123,
+      "sha256": "99c21cac83558f72e8998f120c8d6547d119190675d5425a823b6b958feee8ff",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "b048b47a7da1491a0f23d28d405f4fef6aae17c8",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-source-before.json"
+      ],
+      "bytes": 204,
+      "sha256": "ea30b4f1ba48e1e5c08ab216349410565a00263f754c2c344b9078eb64211f73",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "ed95c8b09dfdfc4935df3939575ee95c3870f924",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-source-before.stdout"
+      ],
+      "bytes": 41,
+      "sha256": "62ca7b9ba8262f8dde94c6c87a0f3b817a6f229fb551635d06a53b09f53d6290",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "e76c8d07c383670b3b68df91db3ed2eebb3848e5",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-source-clean.json"
+      ],
+      "bytes": 210,
+      "sha256": "f3d00c3742204ce47ef418236b9773be34039b903f319d5b6c1066665a4f63fb",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "e43d58397f9497365d31675c109abb36adbf3060",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-source-push-dry-run.json"
+      ],
+      "bytes": 414,
+      "sha256": "b33d0b6d052d745a194245ab4e633f3e41f09974faf4f92ad7a1ac2701297c5d",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "ddc95195e375afb3fccc8abe5f738c176d1cf775",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-source-push-dry-run.stderr",
+        "provenance/nano-pdf/results/publication-corrected-native-source-push.stderr"
+      ],
+      "bytes": 93,
+      "sha256": "6bb377e72c4e0ff4eb7f43811ffb2f7974d4662bcd8d936e08951842a231e04a",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "d8add0fa4889c79b6a67fdf50beb0e82cd967a92",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-source-push.json"
+      ],
+      "bytes": 389,
+      "sha256": "9f652755d2f291dae896415ccffa1d8ceac8ba478d13fabcb4cdf62d6d23b028",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "54ad3200d73e296002c911643986cd74744bfdc1",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-staged-add.json"
+      ],
+      "bytes": 269,
+      "sha256": "d9ed8bc3768efb61adadcdb4b4a52ef1186044170790fed54dec6e1681bb5ab8",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "cf3fac7a550ce1d22269757fcc12acdeb9d57921",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-staged-paths.json"
+      ],
+      "bytes": 231,
+      "sha256": "e076a9c652db6fdf2261d8a7c5e4de0c038fcb1a362f5ba8efccca94cd2bc514",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "d5234b23e96c4bf5ec8c2661816a2a71602f994a",
+      "paths": [
+        "provenance/nano-pdf/results/publication-corrected-native-staged-paths.stdout.original.json"
+      ],
+      "bytes": 27478,
+      "sha256": "d4b004a98bf24130a3db86f6927326a0f1c516da68e35c51466ae2dd32d086cc",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "17d1e95aae0e6eab5758f30cf543317d30a9575c",
+      "paths": [
+        "provenance/nano-pdf/results/publication-original-native-diff-check.json"
+      ],
+      "bytes": 214,
+      "sha256": "ef4398dae2c4aa1bdbd2269c438e24bdc9cd472af4ad102313ddda4240ace709",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "d1716b3fd43edb0e8ea9c8de42813509b627167e",
+      "paths": [
+        "provenance/nano-pdf/results/publication-original-native-diff-check.stdout"
+      ],
+      "bytes": 89,
+      "sha256": "f6fa3e64c7d39cac2295be020b5a4d2104db82e56f984a1645a0e2e1b2fbd1c1",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "65d263ed9deb096a682c2098f8d4961ba83ec13a",
+      "paths": [
+        "provenance/nano-pdf/results/publication-original-native-staged-add.json"
+      ],
+      "bytes": 268,
+      "sha256": "81a9c7392f72e204360383b4d9881f94afb643f00928ed0861daa83a8213eaaa",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "b22e2f73d86ac2672ad3c802d876fc504bbff5e2",
+      "paths": [
+        "provenance/nano-pdf/results/publication-original-native-staged-paths.json"
+      ],
+      "bytes": 230,
+      "sha256": "9535c341d08a6297bf535c8a419cd1bbb4f269c5cc923c6bac1367610d2ef478",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "64a22d6c13af946cfcd644792e9239979539c7b4",
+      "paths": [
+        "provenance/nano-pdf/results/publication-original-native-staged-paths.stdout.original.json"
+      ],
+      "bytes": 27161,
+      "sha256": "227fa7f009f4eadee9a26d9b8239dd9ac9bc6c1c47878d72c36e5a752f274498",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "3b615603c4cba1799e62c3c83ce2f82614aec675",
+      "paths": [
+        "provenance/nano-pdf/results/publication-source-complete-remote-acceptance.json"
+      ],
+      "bytes": 186455,
+      "sha256": "16083704b8d061edcd0b13ae01dea4e6275c3c8fe5fbe27eed5766b55647c191",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "ddc60d163ca709203ab60ab1eeed2dbf06248312",
+      "paths": [
+        "provenance/nano-pdf/results/publication-source-publication.json"
+      ],
+      "bytes": 4258,
+      "sha256": "eb37685cb1fc64a9ad046bc9d137ca74ceba5ed93b286ba2e25a5dab1db47eb1",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "3e96356a613e9f003a4462481c691947ce005a63",
+      "paths": [
+        "provenance/nano-pdf/results/remote-changed-paths.json"
+      ],
+      "bytes": 211,
+      "sha256": "5286ffdbb23afcb30cb600d9192cca9cde360f97814c58d3845c9a8bb3fb0747",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "b85ebad6649a23b1c77901030c6e799ce487ff80",
+      "paths": [
+        "provenance/nano-pdf/results/remote-changed-paths.stdout.original.json"
+      ],
+      "bytes": 27457,
+      "sha256": "b0f75c350c53a040a47155ce8d2999cb9400116ea6860aa1218df53525d47702",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "6b4b7687490a8b88d93b500048cdc443ac2d8bc1",
+      "paths": [
+        "provenance/nano-pdf/results/remote-final-local-status.json"
+      ],
+      "bytes": 110,
+      "sha256": "adf88bc37293c9ca58d1acc5771374637048a2cdc076eab9569e3fe976bcbe14",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "974915996112d4f14ab5de184f74bca1c3d456d3",
+      "paths": [
+        "provenance/nano-pdf/results/remote-local-full-tree.json"
+      ],
+      "bytes": 157,
+      "sha256": "abe9eeca54955cf0b3cb485796739e8472b32768643556b8f881e06449dfe9b9",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "9bd0761217acde1e7ae503f138f53401081859de",
+      "paths": [
+        "provenance/nano-pdf/results/remote-local-full-tree.stdout.original.json"
+      ],
+      "bytes": 910280,
+      "sha256": "77b081ab8e70a485f00b365f9d35de0350af30bf4bdcdadfa01fd73e7a4a88db",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "c1469fff03a7bb00ae4921d8e91ab946e9ea3607",
+      "paths": [
+        "provenance/nano-pdf/results/remote-remote-full-tree.json"
+      ],
+      "bytes": 211,
+      "sha256": "463507de86397bc812e3214d0b0d686a030fdb64172c2487f6ed992f5a20ce22",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "931733f70909914b5ea2e476e9ec3d15e652584d",
+      "paths": [
+        "provenance/nano-pdf/results/remote-remote-full-tree.stdout"
+      ],
+      "bytes": 2050358,
+      "sha256": "784227ad3a0785e0e9be3665850838f4dd9e4a5bcfd64cba5cb9358a60e775fa",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "3b2104ddfaec3a120e812d03a99f7b7273167ef9",
+      "paths": [
+        "provenance/nano-pdf/results/source-remote-archive-initial-failure.json"
+      ],
+      "bytes": 405,
+      "sha256": "9908299e5a3fb912fd587c22c72a670929517bd40734ef5f04b05c220c5ae114",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "2b7c24142ae8943d3ad4dbe191a580b6b8f468a7",
+      "paths": [
+        "provenance/nano-pdf/results/source-remote-original-bodies-custody.json"
+      ],
+      "bytes": 98259,
+      "sha256": "9d443457be4599c28447fee6c402d70aecd80aa0f4c0e9d92d1f3fe19dfda0da",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "1fbf58e7b92a151aed499797e7a1907623dcc034",
+      "paths": [
+        "provenance/nano-pdf/results/source-remote-original-bodies.tar.gz"
+      ],
+      "bytes": 2908905,
+      "sha256": "6a240fed546f1d47ecdca947d6793887a49fd62e2478e3d4e86ebe5d67ffe38b",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    },
+    {
+      "blob": "119e0555e7909a362ac2f43b69fba4180abfe763",
+      "paths": [
+        "provenance/nano-pdf/retained-evidence-manifest.json"
+      ],
+      "bytes": 75296,
+      "sha256": "97aeffd07aacfd421aed320eb2f6773c58e18b11884522325d8b1b3f0e977cfb",
+      "every_complete_body_equal": true,
+      "reused_completed_exact_native_response": false,
+      "response_format": "Original gh raw media type bytes, not base64 JSON envelope"
+    }
+  ],
+  "signed_native_source": true,
+  "caller_format_correction": "Original raw+json response is the original file bytes, even when the file itself is JSON. Prior KeyError content assertion retained. One original GH EOF is retained; its read-only body request was repeated once, without auth change.",
+  "whole_goal_complete": false
+}
