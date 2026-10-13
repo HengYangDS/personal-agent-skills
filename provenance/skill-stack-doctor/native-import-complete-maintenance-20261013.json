@@ -35945,7 +35945,7 @@
       "no_recursive_receipt_transport_envelope": true,
       "metadata_only": "Generated private key/database, .git and index carriers are not read, hashed or exported; public native bundle outputs preserve required history.",
       "housekeeping": {
-        "status": "local and remote owned branch retired and qualified; exact stage/namespace deletion awaiting this final public custody publication",
+        "status": "complete: exact local/remote branch and stage/generated namespace retired with accepted custody and preserved consumers",
         "exact_stage": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-import-notice-20261013",
         "exact_generated_namespace": "/Users/yheng/.skills-manager/external/skills-701473d8bd",
         "exact_local_and_remote_branch": "skills-hermes-import-notice-20261013",
@@ -42370,6 +42370,205 @@
           "diagnosis": "Caller selected an unsupported report carrier; default scanner original stdout sentinel - was used next. No policy or source change."
         },
         "accepted_scan_scope": "exact three changed public source paths, complete native public records; no private stores accessed"
+      },
+      "final_cleanup_custody_complete_remote_acceptance": {
+        "observed_at_utc": "2026-10-13T11:32:06.868468+00:00",
+        "signed_source_HEAD": "6ff0b2c6d5176e8aaa3068ed840d47ef1f0513e1",
+        "all_4628_remote_leaf_IDs_modes_equal": true,
+        "complete_changed_remote_bodies": {
+          "provenance/agents-installed-2026-09-30.md": {
+            "bytes": 182012,
+            "sha256": "27bc3d3fb360454e3fbe7828cf0f94e3de3766659874206d063eb723986ce18e",
+            "git_blob_oid": "c6fd09839f7db30e4032f3ca59df22ec9ef9381c",
+            "mode": "100644",
+            "complete_remote_body_equal": true
+          },
+          "provenance/hermes-agent/lineage.json": {
+            "bytes": 19160,
+            "sha256": "4c179c122bd25dfb0411b1f71ecd3b324b01b2cd7581aba0b5d0a4dc959213b1",
+            "git_blob_oid": "1088471641295f6b33f3dc863781fe05b7f771a9",
+            "mode": "100644",
+            "complete_remote_body_equal": true
+          },
+          "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json": {
+            "bytes": 59855439,
+            "sha256": "77f3b1148800e26e5f5e03fc435be9322612da45df72696378c3243d5fc159f5",
+            "git_blob_oid": "12d0da43dc6f527b169cb9737e80d2074b4f4f96",
+            "mode": "100644",
+            "complete_remote_body_equal": true
+          }
+        },
+        "large_identical_receipt_transport_not_recursively_embedded": true
+      },
+      "exact_workspace_cleanup_acceptance": {
+        "observed_at_utc": "2026-10-13T11:32:06.869591+00:00",
+        "exact_stage_absent": true,
+        "exact_namespace_absent": true,
+        "deleted_public_leaves": 382,
+        "deleted_metadata_only_leaves": 112,
+        "deleted_directories": 117,
+        "deleted_public_bytes": 67768751,
+        "all_recorded_parent_siblings_and_live_library_preserved": true,
+        "all_759_literal_links_and_2_runtime_links_preserved": true,
+        "all_23_affected_files_complete_equal": true,
+        "native_backup_HEAD_preserved": "d4998b6573e4c660a738643d9ca13402c48ac8f1",
+        "no_private_values_read_hashed_or_exported": true,
+        "no_follow_and_exact_leaf_mode_owner_inode_hash_checks": true,
+        "required_public_history_and_failed_evidence_preserved": true,
+        "supplemental_final_publication_record": {
+          "bytes": 423,
+          "sha256": "213efc430c441c83299630f47bfca1713873623d80fd2ef0ea8d458f48340677",
+          "encoding": "utf-8",
+          "content": "{\n  \"observed_at_utc\": \"2026-10-13T11:29:59.894474+00:00\",\n  \"source_HEAD\": \"6ff0b2c6d5176e8aaa3068ed840d47ef1f0513e1\",\n  \"previous_source_HEAD\": \"4bc2ef47c8596ee5853023ea6fcd9b16e28c793a\",\n  \"signed\": true,\n  \"native_push\": \"success\",\n  \"default_staged_scan\": \"only exact independently verified public signer fingerprint; no policy change\",\n  \"exact_remote_custody_acceptance\": \"pending\",\n  \"whole_goal_complete\": false\n}\n"
+        },
+        "calls": [
+          {
+            "label": "exact-cleanup-source-status",
+            "argv": [
+              "git",
+              "status",
+              "--porcelain=v1"
+            ],
+            "exit_code": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          {
+            "label": "exact-cleanup-source-HEAD",
+            "argv": [
+              "git",
+              "rev-parse",
+              "HEAD"
+            ],
+            "exit_code": 0,
+            "stdout_bytes": 41,
+            "stderr_bytes": 0
+          },
+          {
+            "label": "cleanup-custody-remote-main",
+            "argv": [
+              "/opt/homebrew/bin/gh",
+              "api",
+              "repos/HengYangDS/personal-agent-skills/branches/main"
+            ],
+            "exit_code": 0,
+            "stdout_bytes": 4504,
+            "stderr_bytes": 0
+          },
+          {
+            "label": "cleanup-custody-remote-full-tree",
+            "argv": [
+              "/opt/homebrew/bin/gh",
+              "api",
+              "repos/HengYangDS/personal-agent-skills/git/trees/6ff0b2c6d5176e8aaa3068ed840d47ef1f0513e1?recursive=1"
+            ],
+            "exit_code": 0,
+            "stdout_bytes": 1804386,
+            "stderr_bytes": 0
+          },
+          {
+            "label": "cleanup-custody-local-full-tree",
+            "argv": [
+              "git",
+              "ls-tree",
+              "-rz",
+              "6ff0b2c6d5176e8aaa3068ed840d47ef1f0513e1"
+            ],
+            "exit_code": 0,
+            "stdout_bytes": 572120,
+            "stderr_bytes": 0
+          },
+          {
+            "label": "cleanup-custody-complete-raw-c6fd09839f7db30e4032f3ca59df22ec9ef9381c",
+            "argv": [
+              "/opt/homebrew/bin/gh",
+              "api",
+              "-H",
+              "Accept: application/vnd.github.raw+json",
+              "repos/HengYangDS/personal-agent-skills/git/blobs/c6fd09839f7db30e4032f3ca59df22ec9ef9381c"
+            ],
+            "exit_code": 0,
+            "stdout_bytes": 182012,
+            "stderr_bytes": 0
+          },
+          {
+            "label": "cleanup-custody-complete-raw-1088471641295f6b33f3dc863781fe05b7f771a9",
+            "argv": [
+              "/opt/homebrew/bin/gh",
+              "api",
+              "-H",
+              "Accept: application/vnd.github.raw+json",
+              "repos/HengYangDS/personal-agent-skills/git/blobs/1088471641295f6b33f3dc863781fe05b7f771a9"
+            ],
+            "exit_code": 0,
+            "stdout_bytes": 19160,
+            "stderr_bytes": 0
+          },
+          {
+            "label": "cleanup-custody-complete-raw-12d0da43dc6f527b169cb9737e80d2074b4f4f96",
+            "argv": [
+              "/opt/homebrew/bin/gh",
+              "api",
+              "-H",
+              "Accept: application/vnd.github.raw+json",
+              "repos/HengYangDS/personal-agent-skills/git/blobs/12d0da43dc6f527b169cb9737e80d2074b4f4f96"
+            ],
+            "exit_code": 0,
+            "stdout_bytes": 59855439,
+            "stderr_bytes": 0
+          },
+          {
+            "label": "exact-cleanup-native-hermes-import-notice-20261013-holder-check",
+            "argv": [
+              "/usr/sbin/lsof",
+              "-nP",
+              "+D",
+              "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-import-notice-20261013"
+            ],
+            "exit_code": 1,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          {
+            "label": "exact-cleanup-skills-701473d8bd-holder-check",
+            "argv": [
+              "/usr/sbin/lsof",
+              "-nP",
+              "+D",
+              "/Users/yheng/.skills-manager/external/skills-701473d8bd"
+            ],
+            "exit_code": 1,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          {
+            "label": "exact-cleanup-live-backup-status",
+            "argv": [
+              "git",
+              "-C",
+              "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+              "status",
+              "--porcelain=v1"
+            ],
+            "exit_code": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          {
+            "label": "exact-cleanup-live-backup-HEAD",
+            "argv": [
+              "git",
+              "-C",
+              "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+              "rev-parse",
+              "HEAD"
+            ],
+            "exit_code": 0,
+            "stdout_bytes": 41,
+            "stderr_bytes": 0
+          }
+        ],
+        "whole_goal_complete": false
       }
     }
   }

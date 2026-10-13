@@ -28,7 +28,13 @@ Signed source custody `4bc2ef47c8596ee5853023ea6fcd9b16e28c793a` has equal
 4,628 remote leaf IDs/modes and three complete independently read changed bodies.
 The exact owned local branch is absent and its remote returns native 404;
 complete seed, fixture and temporary-branch Git histories remain in the receipt.
-Exact stage/namespace cleanup is pending the final cleanup-custody publication.
+Final signed cleanup custody `6ff0b2c6d5176e8aaa3068ed840d47ef1f0513e1` has
+equal 4,628 remote leaf IDs/modes and all three complete changed bodies.
+The exact stage and generated namespace are now absent: 382 public leaves,
+112 metadata-only generated leaves, 117 directories and 67,768,751 public bytes
+retired. All recorded parent siblings, live source/backup, 759 literal links
+and two native runtime links are preserved. Generated private values were
+not read, hashed or exported. This changed batch is closed.
 Complete source custody does not close the eight-outcome
 goal, running GUI, retained-session refresh, useful tasks or natural triggering.
 
