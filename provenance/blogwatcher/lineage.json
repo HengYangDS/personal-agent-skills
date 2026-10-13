@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "package_name": "blogwatcher",
+  "recorded_at_utc": "2026-10-13T00:54:46.564165+00:00",
+  "source_qualification": "Update the full official Hermes-distributed 2.0.0 procedure, restoring the newly shipped Hermes-tools routing section; imported predecessor is an earlier complete procedure, not proven locally shortened.",
+  "distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_tag": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "tree": "71d34bad1045610252eda02ee79549436896e784",
+    "subpath": "optional-skills/research/blogwatcher",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "git_blob_oid": "edd2449b0111f2c376088eed6b49ab41e48d5fa0",
+        "git_mode": "100644",
+        "bytes": 6423,
+        "sha256": "5f77f5d2e0405d7b6ccf7882bff40ae6b4fe1d3960308d39113b114009631805"
+      }
+    },
+    "official_release_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.7"
+  },
+  "import_predecessor": {
+    "manager_id": "57ae3ae6-ce35-48de-af6b-89ff8633f2ac",
+    "physical_basename": "blogwatcher",
+    "display_name": "blogwatcher",
+    "source_ref": "/Users/yheng/.hermes/skills/research/blogwatcher",
+    "preserved_complete_path": "provenance/blogwatcher/manual-import-predecessor",
+    "complete_manifest": {
+      ".": {
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "kind": "directory"
+      },
+      "SKILL.md": {
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 5111,
+        "sha256": "b85be5a9b86b90287266dd142a0ae9740be926298fbcb772f56b8a4d6451bb12"
+      }
+    },
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "acquisition": "Human manual Manager import, confirmed by user. Import maintenance state is not original authorship."
+  },
+  "notices": {
+    "LICENSE.Hermes": {
+      "repository": "NousResearch/hermes-agent",
+      "source_path": "LICENSE",
+      "path": "LICENSE",
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "git_mode": "100644",
+      "bytes": 1070,
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/blogwatcher",
+    "complete_primary_path": "provenance/blogwatcher/primary-original",
+    "decision": "Update the full official Hermes-distributed 2.0.0 procedure, restoring the newly shipped Hermes-tools routing section; imported predecessor is an earlier complete procedure, not proven locally shortened.",
+    "original_entry_changes": {
+      "SKILL.md": "--- complete-manual-import/SKILL.md\n+++ complete-official-Hermes/SKILL.md\n@@ -16,6 +16,16 @@\n # Blogwatcher\n \n Track blog and RSS/Atom feed updates with the `blogwatcher-cli` tool. Supports automatic feed discovery, HTML scraping fallback, OPML import, and read/unread article management.\n+\n+## Working with Hermes tools (read this first)\n+\n+`blogwatcher-cli` is the feed database; Hermes tools do the automation around it:\n+\n+- **Recurring watch \u2014 use the cronjob tool's `monitor` field, not a bare schedule.** `monitor` runs a script each tick and only wakes the agent when output changes: set it to a script that runs `blogwatcher-cli scan >/dev/null 2>&1 && blogwatcher-cli articles` (deterministic output; new articles = changed output = agent wakes with the diff injected). Unchanged ticks cost zero LLM calls. Set `deliver` to route digests to a chat/channel; add `continuity: true` so consecutive digests can dedupe.\n+- **Reading an article the user asks about**: `web_extract([url])` on the article URL from `blogwatcher-cli articles` \u2014 do not re-scrape by hand.\n+- **One-off \"watch this page for changes\" without feed semantics**: skip this skill; the cronjob tool's `monitor` field accepts an http(s) URL directly.\n+- **One-off read of a feed or a site's latest posts, nothing to install**: the bundled `rss-feeds` skill (`scripts/feed.py read URL`); blogwatcher earns its install when you track many feeds with read/unread state.\n+- **Company/competitor tracking with analysis and citations**: prefer the `competitor-news-monitor` skill; blogwatcher is the lighter raw-feed layer it can sit on.\n \n ## Installation\n \n"
+    },
+    "removed_paths": [],
+    "complete_primary_bytes_unmodified": true,
+    "publisher_formatting": false,
+    "same_id_native_update": true,
+    "current_native_complete_markdown_equal": true,
+    "current_consumer_choices": []
+  },
+  "runtime_acceptance": {
+    "complete_same_id_update_original_reads": true,
+    "reference_bytes_verified": true,
+    "reused_unchanged_original_update_rollback_and_Git_restoration_receipt": "provenance/skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json",
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "runtime_examples": false,
+    "dependencies_installed": false,
+    "scope": "Requires separately admitted blogwatcher-cli installation/database state for useful feed tasks. Recurring cron/monitor examples and migration are source content, not authorized execution.",
+    "owner": "Existing Skills task and affected native consumer; user choices remain zero deployment/preset membership",
+    "next_action": "Complete same-ID source/update/readback/publication/backup for this batch; qualify actual native task and consent only before a future separately chosen deployment",
+    "review_condition": "At the next safe active-work boundary and before actual runtime exposure, not a scheduler"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "package_name": "heartmula",
+  "recorded_at_utc": "2026-10-13T00:54:46.564165+00:00",
+  "source_qualification": "Restore official Hermes-distributed author/license/platform/related-skill metadata while preserving every complete original procedure byte; old import omissions do not establish local authorship.",
+  "distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_tag": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "tree": "71d34bad1045610252eda02ee79549436896e784",
+    "subpath": "optional-skills/creative/heartmula",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "git_blob_oid": "9746b9506ba00c6df501f03056dad27bc5520dd3",
+        "git_mode": "100644",
+        "bytes": 6500,
+        "sha256": "4dd8127902c4ea964e83d04e591a4711018fb7a732215f4be1ed7089b2cd8fd4"
+      }
+    },
+    "official_release_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.7"
+  },
+  "import_predecessor": {
+    "manager_id": "92fee560-39ed-4eea-9d65-113d5a65fa27",
+    "physical_basename": "heartmula",
+    "display_name": "heartmula",
+    "source_ref": "/Users/yheng/.hermes/skills/media/heartmula",
+    "preserved_complete_path": "provenance/heartmula/manual-import-predecessor",
+    "complete_manifest": {
+      ".": {
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "kind": "directory"
+      },
+      "SKILL.md": {
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 6412,
+        "sha256": "d6f8322ba9ab47564ff73dc0ee8d8158d78cea4de557e5b0abe5c6921a12fa57"
+      }
+    },
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "acquisition": "Human manual Manager import, confirmed by user. Import maintenance state is not original authorship."
+  },
+  "notices": {
+    "LICENSE.Hermes": {
+      "repository": "NousResearch/hermes-agent",
+      "source_path": "LICENSE",
+      "path": "LICENSE",
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "git_mode": "100644",
+      "bytes": 1070,
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/heartmula",
+    "complete_primary_path": "provenance/heartmula/primary-original",
+    "decision": "Restore official Hermes-distributed author/license/platform/related-skill metadata while preserving every complete original procedure byte; old import omissions do not establish local authorship.",
+    "original_entry_changes": {
+      "SKILL.md": "--- complete-manual-import/SKILL.md\n+++ complete-official-Hermes/SKILL.md\n@@ -2,11 +2,13 @@\n name: heartmula\n description: \"HeartMuLa: Suno-like song generation from lyrics + tags.\"\n version: 1.0.0\n-platforms: [linux, macos, windows]\n+author: Teknium (teknium1), Hermes Agent\n+license: MIT\n+platforms: [linux, macos]\n metadata:\n   hermes:\n     tags: [music, audio, generation, ai, heartmula, heartcodec, lyrics, songs]\n-    related_skills: [audiocraft]\n+    related_skills: [audiocraft-audio-generation, songwriting-and-ai-music]\n ---\n \n # HeartMuLa - Open-Source Music Generation\n"
+    },
+    "removed_paths": [],
+    "complete_primary_bytes_unmodified": true,
+    "publisher_formatting": false,
+    "same_id_native_update": true,
+    "current_native_complete_markdown_equal": true,
+    "current_consumer_choices": []
+  },
+  "runtime_acceptance": {
+    "complete_same_id_update_original_reads": true,
+    "reference_bytes_verified": true,
+    "reused_unchanged_original_update_rollback_and_Git_restoration_receipt": "provenance/skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json",
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "runtime_examples": false,
+    "dependencies_installed": false,
+    "scope": "Original skill recommends Python 3.10, package upgrades, multi-GB model downloads and vendor patches. Preserve original source, not those execution instructions as host authority. Current Python 3.12/project pins and official-source-integrity rules prevail; no dependencies/models/patches installed.",
+    "owner": "Existing Skills task and affected native consumer; user choices remain zero deployment/preset membership",
+    "next_action": "Complete same-ID source/update/readback/publication/backup for this batch; qualify actual native task and consent only before a future separately chosen deployment",
+    "review_condition": "At the next safe active-work boundary and before actual runtime exposure, not a scheduler"
+  }
+}

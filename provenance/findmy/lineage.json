@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "package_name": "findmy",
+  "recorded_at_utc": "2026-10-13T00:54:46.564165+00:00",
+  "source_qualification": "Update to the complete immutable official Hermes v0.21.7 distribution with its current scratch-path examples. This is a source update, not proof of current FindMy runtime behavior or a correction of locally authored content.",
+  "distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_tag": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "tree": "71d34bad1045610252eda02ee79549436896e784",
+    "subpath": "skills/apple/findmy",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "git_blob_oid": "d553d04b5178feed13d08b6bcf5024b8ed361170",
+        "git_mode": "100644",
+        "bytes": 3823,
+        "sha256": "e35d4d165daadfd066661df59a202a4159c5df41b77642884d3656830054d6bc"
+      }
+    },
+    "official_release_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.7"
+  },
+  "import_predecessor": {
+    "manager_id": "9980e8d5-5cae-4197-bc22-9eb7acde3085",
+    "physical_basename": "findmy",
+    "display_name": "findmy",
+    "source_ref": "/Users/yheng/.hermes/skills/.archive/findmy",
+    "preserved_complete_path": "provenance/findmy/manual-import-predecessor",
+    "complete_manifest": {
+      ".": {
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "kind": "directory"
+      },
+      "SKILL.md": {
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 3709,
+        "sha256": "19ec56e3b7f9f0be13c26d99948ed5684d8fb1f9c478da078c19356b5df63f57"
+      }
+    },
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "acquisition": "Human manual Manager import, confirmed by user. Import maintenance state is not original authorship."
+  },
+  "notices": {
+    "LICENSE.Hermes": {
+      "repository": "NousResearch/hermes-agent",
+      "source_path": "LICENSE",
+      "path": "LICENSE",
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "git_mode": "100644",
+      "bytes": 1070,
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/findmy",
+    "complete_primary_path": "provenance/findmy/primary-original",
+    "decision": "Update to the complete immutable official Hermes v0.21.7 distribution with its current scratch-path examples. This is a source update, not proof of current FindMy runtime behavior or a correction of locally authored content.",
+    "original_entry_changes": {
+      "SKILL.md": "--- complete-manual-import/SKILL.md\n+++ complete-official-Hermes/SKILL.md\n@@ -43,12 +43,12 @@\n sleep 3\n \n # Take a screenshot of the Find My window\n-screencapture -w -o /tmp/findmy.png\n+screencapture -w -o ~/.hermes/cache/scratch/findmy.png\n ```\n \n Then use `vision_analyze` to read the screenshot:\n ```\n-vision_analyze(image_url=\"/tmp/findmy.png\", question=\"What devices/items are shown and what are their locations?\")\n+vision_analyze(image_url=\"~/.hermes/cache/scratch/findmy.png\", question=\"What devices/items are shown and what are their locations?\")\n ```\n \n ### Switch Between Tabs\n@@ -81,18 +81,18 @@\n sleep 3\n \n # Capture and annotate the UI\n-peekaboo see --app \"FindMy\" --annotate --path /tmp/findmy-ui.png\n+peekaboo see --app \"FindMy\" --annotate --path ~/.hermes/cache/scratch/findmy-ui.png\n \n # Click on a specific device/item by element ID\n peekaboo click --on B3 --app \"FindMy\"\n \n # Capture the detail view\n-peekaboo image --app \"FindMy\" --path /tmp/findmy-detail.png\n+peekaboo image --app \"FindMy\" --path ~/.hermes/cache/scratch/findmy-detail.png\n ```\n \n Then analyze with vision:\n ```\n-vision_analyze(image_url=\"/tmp/findmy-detail.png\", question=\"What is the location shown for this device/item? Include address and coordinates if visible.\")\n+vision_analyze(image_url=\"~/.hermes/cache/scratch/findmy-detail.png\", question=\"What is the location shown for this device/item? Include address and coordinates if visible.\")\n ```\n \n ## Workflow: Track AirTag Location Over Time\n@@ -108,7 +108,7 @@\n \n # 3. Periodically capture location\n while true; do\n-    screencapture -w -o /tmp/findmy-$(date +%H%M%S).png\n+    screencapture -w -o ~/.hermes/cache/scratch/findmy-$(date +%H%M%S).png\n     sleep 300  # Every 5 minutes\n done\n ```\n"
+    },
+    "removed_paths": [],
+    "complete_primary_bytes_unmodified": true,
+    "publisher_formatting": false,
+    "same_id_native_update": true,
+    "current_native_complete_markdown_equal": true,
+    "current_consumer_choices": []
+  },
+  "runtime_acceptance": {
+    "complete_same_id_update_original_reads": true,
+    "reference_bytes_verified": true,
+    "reused_unchanged_original_update_rollback_and_Git_restoration_receipt": "provenance/skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json",
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "runtime_examples": false,
+    "dependencies_installed": false,
+    "scope": "Location, FindMy foreground activation, screenshots and recurring tracking require explicit actual-consumer/privacy and foreground authorization; no location data accessed. This task preserves source but does not admit these effects.",
+    "owner": "Existing Skills task and affected native consumer; user choices remain zero deployment/preset membership",
+    "next_action": "Complete same-ID source/update/readback/publication/backup for this batch; qualify actual native task and consent only before a future separately chosen deployment",
+    "review_condition": "At the next safe active-work boundary and before actual runtime exposure, not a scheduler"
+  }
+}

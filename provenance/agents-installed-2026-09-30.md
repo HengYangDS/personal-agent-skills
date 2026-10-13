@@ -199,6 +199,26 @@ terms and LPPL/template obligations are qualified. The 13 October full-tree
 check also preserves the stricter Excalidraw import mode rather than claiming
 unqualified official-mode parity.
 
+The five-package Hermes source batch now has accepted same-ID native complete
+updates for `blogwatcher`, `findmy`, `heartmula`, `notion` and `xurl`.
+All six official original bodies (50,733 bytes) were independently read against
+the stable v0.21.7 forge blobs; 13 complete portable files (58,233 bytes) now
+include the original Hermes and both current/initial OpenClaw notices. The
+Notion block reference was already complete. Blogwatcher gains the official
+routing section, Notion fixes its shell continuation, and Xurl advances from
+1.1.1 to 1.1.3 with stronger source/consent/result guidance. FindMy paths and
+HeartMuLa metadata now match the complete official distribution. Earlier intact
+originals are updates, not proven local short-card damage or local authorship.
+Complete predecessors and source lineages are preserved. All 285 IDs, 723
+explicit deployment pairs, 748 literal links and 280 unrelated complete package
+manifests/choices remain equal. All five packages retain zero preset/deployment
+choices. Signed publication, native no-force Git binding, backup/readback and
+this batch's exact housekeeping remain pending. Source restoration does not
+execute location tracking, credential examples, recurring monitors, model
+installations or vendor patches; useful tasks and GUI/consumer acceptance remain
+separate. [Complete changed-source transaction](skill-stack-doctor/native-five-hermes-source-maintenance-20261013.json)
+retains the evidence and current unproved scope.
+
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
 Hermes command/content refresh and MCP consent, RepoWise generation/source-selection
@@ -274,18 +294,19 @@ Skills/library observations were refreshed on 13 October local time through the 
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                              | Acceptance limit                                                                               |
-| ------------------- | ------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library       | An available CLI or link is not a loaded task or current GUI proof.                            |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`          | Its parent and external-state namespace are not the resolver's package root.                   |
-| Sources             | 285 package rows: 199 Git, 84 imports and two local bindings        | Import ownership is confirmed; acquisition does not prove original authorship or admission.    |
-| Explicit deployment | 723 selected links across 16 consumers; 56 registered Agent records | Registration is not 56 installed or task-qualified Agents.                                     |
-| Maintained source   | 174 package directories and 1,194 tracked Skill files               | This checkout owns selected complete sources/provenance, not another installer.                |
-| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0              | Configured workloads do not prove complete semantics, consent or running-user withdrawal.      |
-| Native backup       | Original native snapshot `3684a680a482f3034e2a0842ebfc1d03a280152b` | All 2,867 remote leaves and 55 changed complete bodies verified; not live failover acceptance. |
+| Subject             | Current observed scope                                              | Acceptance limit                                                                                 |
+| ------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library       | An available CLI or link is not a loaded task or current GUI proof.                              |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`          | Its parent and external-state namespace are not the resolver's package root.                     |
+| Sources             | 285 package rows: 238 Git, 40 imports and seven local bindings      | Import ownership is confirmed; acquisition does not prove original authorship or admission.      |
+| Explicit deployment | 723 selected links across 16 consumers; 56 registered Agent records | Registration is not 56 installed or task-qualified Agents.                                       |
+| Maintained source   | 218 package directories and 1,418 complete Skill files              | This checkout owns selected complete sources/provenance, not another installer.                  |
+| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0              | Configured workloads do not prove complete semantics, consent or running-user withdrawal.        |
+| Native backup       | Original native snapshot `e50ad2e322e5f76962dd183b681d88aa3d928e9a` | All 2,926 remote leaves and 13 changed bodies previously verified; this batch backup is pending. |
 
-The two local bindings are the original installed Hindsight and OpenMontage
-packages, not evidence of local invention. Preserve complete publisher resources,
+The two separately owned local bindings are the original Hindsight and OpenMontage
+packages. The five temporary local bindings are qualified complete official
+source updates awaiting native Git binding; none proves local invention. Preserve complete publisher resources,
 references, notices, modes and exact package IDs. Do not format publisher Skills
 or turn complete procedures into short cards.
 
@@ -300,7 +321,7 @@ permissions to clear an inventory row.
 
 All eight groups below remain the completion contract. A supported-interface,
 authentication or ownership hold stops only its dependent effects. Next owner
-review is 12 October UTC at a safe active-work boundary; it is neither a schedule
+review is 13 October UTC at the next safe active-work boundary; it is neither a schedule
 nor deletion authority. Existing issue-specific later review conditions remain.
 
 1. Freeze accepted unchanged inputs and closed trial budgets.
