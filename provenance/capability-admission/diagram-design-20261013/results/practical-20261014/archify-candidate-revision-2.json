@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Shared Skills: one library, explicit projections",
+    "subtitle": "Current ownership overview \u2014 complete sources, selected consumers and native specialties",
+    "output": "skills-architecture.html",
+    "quality_profile": "showcase",
+    "visual_preset": "editorial",
+    "repository": {
+      "url": "git@github.com:HengYangDS/personal-agent-skills.git",
+      "revision": "1d0c0fb9f5173b3804205afce47afa5a770a982d",
+      "provider": "github",
+      "link_mode": "local-only"
+    }
+  },
+  "components": [
+    {
+      "id": "P",
+      "type": "external",
+      "label": "Publisher sources",
+      "pos": [
+        60,
+        300
+      ],
+      "size": [
+        180,
+        64
+      ],
+      "sublabel": "Primary publishers",
+      "sources": [
+        {
+          "path": "AGENTS.md",
+          "line": 28,
+          "end_line": 30
+        }
+      ],
+      "icon": "none"
+    },
+    {
+      "id": "S",
+      "type": "backend",
+      "label": "Owned distributions",
+      "pos": [
+        370,
+        300
+      ],
+      "size": [
+        180,
+        64
+      ],
+      "sublabel": "Complete maintained sources",
+      "sources": [
+        {
+          "path": "AGENTS.md",
+          "line": 30,
+          "end_line": 34
+        }
+      ],
+      "icon": "none"
+    },
+    {
+      "id": "M",
+      "type": "backend",
+      "label": "Skills Manager",
+      "pos": [
+        690,
+        80
+      ],
+      "size": [
+        180,
+        64
+      ],
+      "sublabel": "Source metadata and choices",
+      "sources": [
+        {
+          "path": "README.md",
+          "line": 60,
+          "end_line": 64
+        }
+      ],
+      "icon": "none"
+    },
+    {
+      "id": "L",
+      "type": "database",
+      "label": "Physical central library",
+      "pos": [
+        680,
+        300
+      ],
+      "size": [
+        200,
+        64
+      ],
+      "sublabel": "Complete package bytes",
+      "sources": [
+        {
+          "path": "README.md",
+          "line": 60,
+          "end_line": 64
+        }
+      ],
+      "icon": "none"
+    },
+    {
+      "id": "C",
+      "type": "frontend",
+      "label": "Codex projections",
+      "pos": [
+        1020,
+        80
+      ],
+      "size": [
+        180,
+        64
+      ],
+      "sublabel": "Selected native references",
+      "sources": [
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "line": 184,
+          "end_line": 201
+        }
+      ],
+      "icon": "none"
+    },
+    {
+      "id": "A",
+      "type": "frontend",
+      "label": "Claude Code projections",
+      "pos": [
+        1020,
+        300
+      ],
+      "size": [
+        180,
+        64
+      ],
+      "sublabel": "Selected native references",
+      "sources": [
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "line": 184,
+          "end_line": 201
+        }
+      ],
+      "icon": "none"
+    },
+    {
+      "id": "H",
+      "type": "frontend",
+      "label": "Hermes projections",
+      "pos": [
+        1020,
+        520
+      ],
+      "size": [
+        180,
+        64
+      ],
+      "sublabel": "Manual-only exclusions retained",
+      "sources": [
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "line": 201,
+          "end_line": 207
+        }
+      ],
+      "icon": "none"
+    },
+    {
+      "id": "N",
+      "type": "backend",
+      "label": "Hermes native extras",
+      "pos": [
+        1020,
+        680
+      ],
+      "size": [
+        180,
+        64
+      ],
+      "sublabel": "Preserved outside shared library",
+      "sources": [
+        {
+          "path": "AGENTS.md",
+          "line": 44,
+          "end_line": 45
+        },
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "line": 447,
+          "end_line": 452
+        }
+      ],
+      "icon": "none"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Central management",
+      "wraps": [
+        "M",
+        "L"
+      ],
+      "pad": 32
+    },
+    {
+      "kind": "region",
+      "label": "Selected consumer projections",
+      "wraps": [
+        "C",
+        "A",
+        "H",
+        "N"
+      ],
+      "pad": 32
+    }
+  ],
+  "connections": [
+    {
+      "id": "relation-1",
+      "from": "P",
+      "to": "S",
+      "label": "RETAINED"
+    },
+    {
+      "id": "relation-2",
+      "from": "P",
+      "to": "L",
+      "label": "DIRECT SOURCES",
+      "fromSide": "top",
+      "toSide": "top"
+    },
+    {
+      "id": "relation-3",
+      "from": "S",
+      "to": "L",
+      "label": "OWNED SOURCES"
+    },
+    {
+      "id": "relation-4",
+      "from": "M",
+      "to": "L",
+      "label": "OWNS CHOICES",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "relation-5",
+      "from": "L",
+      "to": "C",
+      "label": "SELECTED LINKS"
+    },
+    {
+      "id": "relation-6",
+      "from": "L",
+      "to": "A",
+      "label": "SELECTED LINKS"
+    },
+    {
+      "id": "relation-7",
+      "from": "L",
+      "to": "H",
+      "label": "SELECTED LINKS"
+    },
+    {
+      "id": "relation-8",
+      "from": "N",
+      "to": "H",
+      "label": "NATIVE EXTRAS"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "slate",
+      "title": "Complete sources, clear maintenance",
+      "items": [
+        "Publisher sources and owned distributions stay distinct.",
+        "Local maintenance is not original authorship."
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Projection is not runtime acceptance",
+      "items": [
+        "Links and catalogs do not prove full loading or effective update.",
+        "Hermes retains native extras and manual-only exclusions."
+      ]
+    }
+  ]
+}

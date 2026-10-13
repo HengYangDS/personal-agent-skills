@@ -1,0 +1,318 @@
+{
+  "source": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/source.mmd",
+  "diagrams_total": 1,
+  "diagrams": [
+    {
+      "index": 0,
+      "kind": "flowchart",
+      "source_line": 1,
+      "direction": "LR",
+      "analysis": {
+        "nodes_total": 10,
+        "nodes_drawable": 8,
+        "containers": 2,
+        "leaves": 8,
+        "edges_total": 8,
+        "edges_labeled": 8,
+        "edges_dangling": 0,
+        "max_depth": 1,
+        "shapes": {
+          "rect": 8,
+          "container": 2
+        },
+        "has_cycle": false,
+        "hubs": [
+          {
+            "id": "L",
+            "label": "Physical central library",
+            "degree": 6
+          },
+          {
+            "id": "S",
+            "label": "Owned distributions",
+            "degree": 2
+          },
+          {
+            "id": "P",
+            "label": "Publisher sources",
+            "degree": 2
+          },
+          {
+            "id": "H",
+            "label": "Hermes projections",
+            "degree": 2
+          },
+          {
+            "id": "N",
+            "label": "Hermes native extras",
+            "degree": 1
+          }
+        ],
+        "entry_points": [
+          "Publisher sources",
+          "Skills Manager",
+          "Hermes native extras"
+        ],
+        "terminals": [
+          "Codex projections",
+          "Claude Code projections",
+          "Hermes projections"
+        ],
+        "orphans": [],
+        "type_candidates": [
+          "architecture"
+        ],
+        "collapsible_groups": [
+          {
+            "id": "CONSUMERS",
+            "label": "Selected consumer projections",
+            "children": 4,
+            "child_labels": [
+              "Codex projections",
+              "Claude Code projections",
+              "Hermes projections",
+              "Hermes native extras"
+            ]
+          },
+          {
+            "id": "CENTRAL",
+            "label": "Central management",
+            "children": 2,
+            "child_labels": [
+              "Skills Manager",
+              "Physical central library"
+            ]
+          }
+        ],
+        "over_node_budget": false,
+        "over_edge_budget": false
+      },
+      "discarded": {
+        "style_directives": 0,
+        "click_handlers": 0
+      },
+      "fragments": [],
+      "notes": [],
+      "nodes": [
+        {
+          "id": "P",
+          "label": "Publisher sources",
+          "shape": "rect",
+          "parent": null,
+          "depth": 0,
+          "container": false,
+          "children": [],
+          "fields": [],
+          "in_degree": 0,
+          "out_degree": 2
+        },
+        {
+          "id": "S",
+          "label": "Owned distributions",
+          "shape": "rect",
+          "parent": null,
+          "depth": 0,
+          "container": false,
+          "children": [],
+          "fields": [],
+          "in_degree": 1,
+          "out_degree": 1
+        },
+        {
+          "id": "CENTRAL",
+          "label": "Central management",
+          "shape": "container",
+          "parent": null,
+          "depth": 0,
+          "container": true,
+          "children": [
+            "M",
+            "L"
+          ],
+          "fields": [],
+          "in_degree": 0,
+          "out_degree": 0
+        },
+        {
+          "id": "M",
+          "label": "Skills Manager",
+          "shape": "rect",
+          "parent": "CENTRAL",
+          "depth": 1,
+          "container": false,
+          "children": [],
+          "fields": [],
+          "in_degree": 0,
+          "out_degree": 1
+        },
+        {
+          "id": "L",
+          "label": "Physical central library",
+          "shape": "rect",
+          "parent": "CENTRAL",
+          "depth": 1,
+          "container": false,
+          "children": [],
+          "fields": [],
+          "in_degree": 3,
+          "out_degree": 3
+        },
+        {
+          "id": "CONSUMERS",
+          "label": "Selected consumer projections",
+          "shape": "container",
+          "parent": null,
+          "depth": 0,
+          "container": true,
+          "children": [
+            "C",
+            "A",
+            "H",
+            "N"
+          ],
+          "fields": [],
+          "in_degree": 0,
+          "out_degree": 0
+        },
+        {
+          "id": "C",
+          "label": "Codex projections",
+          "shape": "rect",
+          "parent": "CONSUMERS",
+          "depth": 1,
+          "container": false,
+          "children": [],
+          "fields": [],
+          "in_degree": 1,
+          "out_degree": 0
+        },
+        {
+          "id": "A",
+          "label": "Claude Code projections",
+          "shape": "rect",
+          "parent": "CONSUMERS",
+          "depth": 1,
+          "container": false,
+          "children": [],
+          "fields": [],
+          "in_degree": 1,
+          "out_degree": 0
+        },
+        {
+          "id": "H",
+          "label": "Hermes projections",
+          "shape": "rect",
+          "parent": "CONSUMERS",
+          "depth": 1,
+          "container": false,
+          "children": [],
+          "fields": [],
+          "in_degree": 2,
+          "out_degree": 0
+        },
+        {
+          "id": "N",
+          "label": "Hermes native extras",
+          "shape": "rect",
+          "parent": "CONSUMERS",
+          "depth": 1,
+          "container": false,
+          "children": [],
+          "fields": [],
+          "in_degree": 0,
+          "out_degree": 1
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "source": "P",
+          "target": "S",
+          "label": "RETAINED",
+          "style": "solid",
+          "arrowhead": "arrow",
+          "bidirectional": false,
+          "undirected": false,
+          "order": 1
+        },
+        {
+          "id": "e2",
+          "source": "P",
+          "target": "L",
+          "label": "DIRECT SOURCES",
+          "style": "solid",
+          "arrowhead": "arrow",
+          "bidirectional": false,
+          "undirected": false,
+          "order": 2
+        },
+        {
+          "id": "e3",
+          "source": "S",
+          "target": "L",
+          "label": "OWNED SOURCES",
+          "style": "solid",
+          "arrowhead": "arrow",
+          "bidirectional": false,
+          "undirected": false,
+          "order": 3
+        },
+        {
+          "id": "e4",
+          "source": "M",
+          "target": "L",
+          "label": "OWNS CHOICES",
+          "style": "solid",
+          "arrowhead": "arrow",
+          "bidirectional": false,
+          "undirected": false,
+          "order": 4
+        },
+        {
+          "id": "e5",
+          "source": "L",
+          "target": "C",
+          "label": "SELECTED LINKS",
+          "style": "solid",
+          "arrowhead": "arrow",
+          "bidirectional": false,
+          "undirected": false,
+          "order": 5
+        },
+        {
+          "id": "e6",
+          "source": "L",
+          "target": "A",
+          "label": "SELECTED LINKS",
+          "style": "solid",
+          "arrowhead": "arrow",
+          "bidirectional": false,
+          "undirected": false,
+          "order": 6
+        },
+        {
+          "id": "e7",
+          "source": "L",
+          "target": "H",
+          "label": "SELECTED LINKS",
+          "style": "solid",
+          "arrowhead": "arrow",
+          "bidirectional": false,
+          "undirected": false,
+          "order": 7
+        },
+        {
+          "id": "e8",
+          "source": "N",
+          "target": "H",
+          "label": "NATIVE EXTRAS",
+          "style": "solid",
+          "arrowhead": "arrow",
+          "bidirectional": false,
+          "undirected": false,
+          "order": 8
+        }
+      ]
+    }
+  ]
+}

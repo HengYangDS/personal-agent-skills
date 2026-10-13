@@ -7,6 +7,36 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+The current eight-node shared-Skills architecture task now has inspected native
+Mermaid sources and an original Archify HTML/browser/capture baseline. Diagram
+Design's unchanged extractor preserves all eight labelled directed relations,
+eight components and two groups. No components or relations were merged or
+removed. Actual image inspection caught an ownership-boundary overlap that the
+first passing Archify gates did not catch; position-only repair corrected it.
+The final Archify 3.0.1 artifact passes native validation, delivery, provenance,
+browser and capture checks. One bridged crossover and lower-left whitespace
+remain, so automated success is not an unqualified aesthetic approval.
+[Complete practical review](capability-admission/diagram-design-20261013/results/practical-20261014/practical-review.json)
+retains the final editable sources, actual images, exact failed attempts and
+scoped fidelity/clarity/aesthetic verdicts. The original finalizer reproduced the
+identical candidate and HTML at the retained current path; its native provenance
+and actual new captures passed. The historical relocated-receipt refusal is
+retained, not overwritten or relabeled current acceptance. All 285 native rows, 56 Agent records,
+736 explicit choices and 3,339 preceding public package leaves remain equal.
+Exact manifest/holder/body/mode/owner/inode checks retired 64 work files
+(5,930,221 bytes) and five empty directories; unique public inputs, captures and
+failures remain with the existing admission owner. Signed source custody for
+this changed batch is pending, not claimed complete.
+
+Diagram Design remains uninstalled: its original first-use style question is
+still awaiting the earlier explicit selection. No profile or publisher style
+was created or edited, and no new Diagram Design artwork is claimed. This
+holds only that redraw, not source repair, native consumers or maintenance.
+Archify's native delivery reports stable 3.1.0 available over installed 3.0.1;
+the existing original installation/source owner owns the next bounded upgrade.
+The whole workstation goal and its eight outcomes remain active. Do not repeat
+closed helper suites or locked-GUI attempts to manufacture progress.
+
 The selected `nano-pdf` import now has a proved original source and its missing
 original MIT notice. Its unchanged 1,605-byte entry equals the complete historical
 NousResearch/hermes-agent subtree at `0728f21613554394a7fcd70ab4168bc4151bf8a6`;

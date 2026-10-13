@@ -1,0 +1,23 @@
+{
+  "command": [
+    "/opt/homebrew/bin/archify",
+    "finalize",
+    "architecture",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/archify-candidate.json",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/skills-architecture.html",
+    "--repo-root",
+    "/Users/yheng/projects/personal-agent-skills",
+    "--quality",
+    "showcase",
+    "--out-dir",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/archify-review-2",
+    "--json"
+  ],
+  "cwd": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014",
+  "timeout_seconds": 90,
+  "elapsed_seconds": 0.907,
+  "candidate_sha256": "904f59d6a38ca8715231e17c6d7968e63da09561c1d2e90926199f1a78269996",
+  "exit_code": 1,
+  "stdout": "{\"schemaVersion\":1,\"ok\":false,\"command\":\"finalize\",\"status\":\"fail\",\"type\":\"architecture\",\"quality\":\"showcase\",\"specification\":{\"path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/archify-candidate.json\",\"sha256\":\"904f59d6a38ca8715231e17c6d7968e63da09561c1d2e90926199f1a78269996\",\"bytes\":5757},\"artifact\":{\"path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/skills-architecture.html\",\"sha256\":\"01b5264cadff97d45cc5304f1c9ec7fc6a710c38e5bfa99587b9654813110a47\",\"bytes\":759469},\"gates\":{\"validate\":\"fail\",\"deliver\":\"not-run\",\"check\":\"not-run\",\"browser-check\":\"not-run\"},\"failedStage\":\"validate\",\"diagnostics\":[{\"code\":\"composition/desktop-readability\",\"severity\":\"error\",\"message\":\"Final artifact failed composition/desktop-readability.\",\"subject\":{\"check\":\"composition\"},\"evidence\":{\"owner\":{\"kind\":\"edge\",\"id\":\"relation-1\",\"from\":\"P\",\"to\":\"S\"},\"viewportWidth\":1440,\"viewportHeight\":900,\"availableDiagramWidth\":930,\"budgetBasis\":\"legacy-930\",\"readerContract\":\"declared-wide-v1\",\"requestedTargetPx\":7.5,\"requestedTargetMet\":false,\"budgetLimit\":\"legacy\",\"viewBoxWidth\":1272,\"scale\":0.7311320754716981,\"text\":\"RETAINED\",\"detail\":\"edge\",\"sourceFontPx\":8,\"projectedFontPx\":5.849056603773585,\"minimumProjectedFontPx\":6},\"supportedFixes\":[\"Preserve the semantic text and any supplied coordinates, routes, sides, channels, and labels. Compactly reflow automatic spacing and empty corridors so the complete viewBox width is at most 1240px (current 1272px; 8px source text at 930px desktop budget). If supplied geometry fixes that width, use a renderer-supported semantic text-size setting or renderer-level fix instead. Position-only label controls cannot repair its projection.\"]}],\"diagnosticSummary\":{\"total\":1,\"shown\":1,\"truncated\":false},\"evidence\":{\"receipt\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/archify-review-2/skills-architecture.finalize.json\",\"summaryReceipt\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/archify-review-2/skills-architecture.finalize-summary.json\"},\"update\":{\"status\":\"update_available\",\"installedVersion\":\"3.0.1\",\"availableVersion\":\"3.1.0\",\"releaseNotes\":\"https://github.com/tt-a1i/archify/releases/tag/v3.1.0\",\"severity\":\"normal\",\"checkedAt\":\"2026-10-13T18:44:25.150Z\",\"source\":\"cache\",\"noticeRequired\":true,\"noticeText\":\"Archify update: 3.0.1 \u2192 3.1.0. A previous check at 2026-10-13T18:44:25.150Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.1.0. The installed Skill has not changed; ask to snooze or ignore this reminder.\",\"eventKey\":\"archify@sha256:ffedc53390c9da6e859f41e432c5d2d0615a23cf00a503181f07efbba88a7ce8\"},\"visualReview\":\"not-requested\",\"durationMs\":683,\"nextAction\":{\"action\":\"edit-in-place\",\"candidate\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/archify-candidate.json\",\"constraint\":\"Preserve all semantics and user-fixed geometry. Use references/architecture-layout-repair.md to choose a local repair or connected-scene reflow; edit the existing candidate.\",\"then\":\"finalize-once\"}}\n",
+  "stderr": ""
+}

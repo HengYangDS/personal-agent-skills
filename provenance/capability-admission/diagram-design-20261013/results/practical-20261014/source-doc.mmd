@@ -1,0 +1,23 @@
+flowchart TB
+    accTitle: Shared Skills ownership and selected projections
+    accDescr: Publisher sources and owned distributions feed one physical library managed by Skills Manager, whose selected projections coexist with native Hermes extras.
+    P["Publisher sources"]
+    S["Owned distributions"]
+    subgraph CENTRAL["Central management"]
+        M["Skills Manager"]
+        L["Physical central library"]
+    end
+    subgraph CONSUMERS["Selected consumer projections"]
+        C["Codex projections"]
+        A["Claude Code projections"]
+        H["Hermes projections"]
+        N["Hermes native extras"]
+    end
+    P -->|RETAINED| S
+    P -->|DIRECT SOURCES| L
+    S -->|OWNED SOURCES| L
+    M -->|OWNS CHOICES| L
+    L -->|SELECTED LINKS| C
+    L -->|SELECTED LINKS| A
+    L -->|SELECTED LINKS| H
+    N -->|NATIVE EXTRAS| H

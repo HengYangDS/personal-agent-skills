@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/archify-candidate.json",
+    "sha256": "87da74c571cc47d421ebe8c7b5314187a3a29966c502946e3b17a21545624398",
+    "bytes": 5754
+  },
+  "artifact": {
+    "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/skills-architecture.html",
+    "sha256": "94f6c85dcfec68ad767a052b1b7a48113f838221924e1a3720206b568f246a5a",
+    "bytes": 759526
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/archify-review-4/skills-architecture.finalize.json",
+    "summaryReceipt": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/archify-review-4/skills-architecture.finalize-summary.json",
+    "browserCheckReceipt": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/archify-review-4/skills-architecture.browser-check.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.0.1",
+    "availableVersion": "3.1.0",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.1.0",
+    "severity": "normal",
+    "checkedAt": "2026-10-13T18:44:25.150Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.0.1 → 3.1.0. A previous check at 2026-10-13T18:44:25.150Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.1.0. The installed Skill has not changed; ask to snooze or ignore this reminder.",
+    "eventKey": "archify@sha256:ffedc53390c9da6e859f41e432c5d2d0615a23cf00a503181f07efbba88a7ce8"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 2157,
+  "visualReviewRecommendation": {
+    "action": "inspect-route-readability",
+    "signals": {
+      "resolvedCrossovers": 1,
+      "routesOverSuggestedBends": 1
+    },
+    "reason": "Automated gates passed, but crossings or detours still need perceptual review before claiming visual quality.",
+    "affectedRoutes": {
+      "crossings": [
+        {
+          "left": {
+            "id": "relation-4",
+            "from": "M",
+            "to": "L",
+            "label": "OWNS CHOICES",
+            "collectionIndex": 3,
+            "artifactIndex": 4
+          },
+          "right": {
+            "id": "relation-5",
+            "from": "L",
+            "to": "C",
+            "label": "SELECTED LINKS",
+            "collectionIndex": 4,
+            "artifactIndex": 5
+          },
+          "point": [
+            737,
+            276
+          ],
+          "sharedNode": "L"
+        }
+      ],
+      "detours": [
+        {
+          "relationship": {
+            "id": "relation-5",
+            "from": "L",
+            "to": "C",
+            "label": "SELECTED LINKS",
+            "collectionIndex": 4,
+            "artifactIndex": 5
+          },
+          "bends": 3,
+          "stretch": 1
+        }
+      ],
+      "truncated": false
+    },
+    "hints": [
+      "M → L and L → C cross next to L: move node M or C so the two reach L from different sides (for example one level with it, one directly above or below it).",
+      "L → C needs 3 bends: move node L or C so they share a row or column with matching centers, or sit diagonally with a clear corner."
+    ],
+    "repair": "Trace these relationships at the desktop viewport. For Architecture, use references/architecture-layout-repair.md: reflow a blocked main path or tangled connected scene, and repair an isolated defect locally only when the surrounding composition is accepted. Preserve all semantic content and user-fixed geometry. Rerun finalize once after the edit."
+  }
+}

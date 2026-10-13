@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/opt/homebrew/bin/archify",
+    "check",
+    "/Users/yheng/projects/personal-agent-skills/provenance/capability-admission/diagram-design-20261013/results/practical-20261014/skills-architecture.html",
+    "--json",
+    "--require-provenance"
+  ],
+  "cwd": "/Users/yheng/projects/personal-agent-skills/provenance/capability-admission/diagram-design-20261013/results/practical-20261014",
+  "exit_code": 1,
+  "stdout": "{\n  \"schemaVersion\": 1,\n  \"ok\": false,\n  \"command\": \"check\",\n  \"provenance\": \"invalid\",\n  \"artifact\": {\n    \"path\": \"/Users/yheng/projects/personal-agent-skills/provenance/capability-admission/diagram-design-20261013/results/practical-20261014/skills-architecture.html\"\n  },\n  \"error\": \"Delivery provenance could not determine whether its recorded output identifies the inspected artifact.\",\n  \"file\": \"/Users/yheng/projects/personal-agent-skills/provenance/capability-admission/diagram-design-20261013/results/practical-20261014/skills-architecture.html\",\n  \"diagnostic\": \"Delivery provenance could not determine whether its recorded output identifies the inspected artifact.\",\n  \"diagnostics\": [\n    {\n      \"code\": \"delivery/provenance-output-indeterminate\",\n      \"severity\": \"error\",\n      \"message\": \"Delivery provenance could not determine whether its recorded output identifies the inspected artifact.\",\n      \"subject\": {\n        \"artifact\": \"/Users/yheng/projects/personal-agent-skills/provenance/capability-admission/diagram-design-20261013/results/practical-20261014/skills-architecture.html\",\n        \"provenance\": \"/Users/yheng/projects/personal-agent-skills/provenance/capability-admission/diagram-design-20261013/results/practical-20261014/skills-architecture.delivery.json\",\n        \"recordedOutput\": \"/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-practical-20261014/skills-architecture.html\"\n      },\n      \"evidence\": {\n        \"pathIdentity\": {\n          \"code\": \"entry-missing\",\n          \"operation\": \"same-entry\",\n          \"missing\": [\n            \"left\"\n          ]\n        }\n      },\n      \"supportedFixes\": [\n        \"restore access to both the artifact and its recorded output path, then rerun deliver successfully\"\n      ]\n    }\n  ]\n}\n",
+  "stderr": "",
+  "classification": "archived copied evidence is not current native delivery at relocated path; no vendor defect or receipt edit"
+}

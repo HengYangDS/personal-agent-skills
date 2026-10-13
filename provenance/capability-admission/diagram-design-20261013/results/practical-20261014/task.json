@@ -1,0 +1,133 @@
+{
+  "subject": "Current shared Skills ownership and selected consumer projection overview",
+  "reader": "Workstation owner and engineering agents",
+  "question": "Where are complete Skills sourced and maintained; who owns central choices; how do selected consumer projections coexist with native specialties?",
+  "not_a_claim": "Links and discovery do not prove loaded Skills, useful tasks or running-session update/refusal.",
+  "observed_at_utc": "2026-10-13T18:35:19.810968+00:00",
+  "source_HEAD": "1d0c0fb9f5173b3804205afce47afa5a770a982d",
+  "native_counts": {
+    "skills": 285,
+    "sources": {
+      "git": 259,
+      "import": 24,
+      "local": 2
+    },
+    "pairs": 736,
+    "agents": 56
+  },
+  "nodes": [
+    {
+      "id": "P",
+      "label": "Publisher sources"
+    },
+    {
+      "id": "S",
+      "label": "Owned distributions"
+    },
+    {
+      "id": "M",
+      "label": "Skills Manager"
+    },
+    {
+      "id": "L",
+      "label": "Physical central library"
+    },
+    {
+      "id": "C",
+      "label": "Codex projections"
+    },
+    {
+      "id": "A",
+      "label": "Claude Code projections"
+    },
+    {
+      "id": "H",
+      "label": "Hermes projections"
+    },
+    {
+      "id": "N",
+      "label": "Hermes native extras"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "P",
+      "to": "S",
+      "label": "RETAINED"
+    },
+    {
+      "from": "P",
+      "to": "L",
+      "label": "DIRECT SOURCES"
+    },
+    {
+      "from": "S",
+      "to": "L",
+      "label": "OWNED SOURCES"
+    },
+    {
+      "from": "M",
+      "to": "L",
+      "label": "OWNS CHOICES"
+    },
+    {
+      "from": "L",
+      "to": "C",
+      "label": "SELECTED LINKS"
+    },
+    {
+      "from": "L",
+      "to": "A",
+      "label": "SELECTED LINKS"
+    },
+    {
+      "from": "L",
+      "to": "H",
+      "label": "SELECTED LINKS"
+    },
+    {
+      "from": "N",
+      "to": "H",
+      "label": "NATIVE EXTRAS"
+    }
+  ],
+  "boundaries": [
+    "Primary publishers and complete retained distributions are distinct source owners.",
+    "Skills Manager owns library/source metadata and selections; a central path is not its runtime database.",
+    "Consumer names identify selected projections, not all enabled capabilities.",
+    "Hermes native extras remain alongside selected profile-relative references.",
+    "Codex/Claude native plugins and other consumers are outside this overview, not removed."
+  ],
+  "hermes_policy": "prototype, pick-ui-library and i-have-adhd remain withdrawn from Hermes; do not bypass their manual-only policy.",
+  "format": "html+png and separate editable Mermaid semantic source",
+  "size": "doc-wide, 1280x720, standard type ramp",
+  "detail": "faithful: 8 distinct nodes, 8 directed relationships, 2 grouping boundaries, no merges/drops",
+  "audience": "engineer",
+  "style_gate": {
+    "state": "awaiting earlier optional user selection",
+    "new_diagram_design_generated": false,
+    "publisher_styles_modified": false
+  },
+  "native_source_evidence": [
+    "native-status-before.json",
+    "native-skills-before.json",
+    "native-agents-before.json",
+    "source checkout AGENTS.md and README.md"
+  ],
+  "budget": {
+    "one_task": true,
+    "max_inspected_editorial_candidates": 3,
+    "closed_helper_suites_not_repeated": true
+  },
+  "acceptance": [
+    "all essential node IDs and directed/labelled relations retained",
+    "accessible single-file static HTML",
+    "original self-check and geometry pass on new output",
+    "actual first-render inspection before visual revisions",
+    "readable complete labels and arrow routes at intended size",
+    "separate fidelity, clarity and aesthetic verdict",
+    "native rows/selections and complete original package bodies/modes preserved"
+  ],
+  "installation_scope": "No installation until useful-task verdict; no new service or manager.",
+  "label_clarification": "Owned source bindings and choices are separately explicit in the native metadata; OWNED SOURCES is the bounded arrow label, not a claim that every library package is locally authored."
+}
