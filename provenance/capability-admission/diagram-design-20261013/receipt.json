@@ -117,13 +117,23 @@
     "default_python_and_project_pins": "not changed; no rollback needed"
   },
   "cleanup": {
-    "status": "pending exact stage/caller-created probe-cache verification; no broad cache clearing",
+    "status": "accepted exact stage and caller-created probe-cache cleanup; original persistent runtime and complete evidence preserved",
     "preview": "results/closeout-preview.json",
     "caller_created_uvx_probe_environments": "accepted; 667 exact files/links and 107 directories removed, persistent tool and browsers preserved",
-    "probe_receipt": "results/exact-uv-probe-cleanup-accepted.json"
+    "probe_receipt": "results/exact-uv-probe-cleanup-accepted.json",
+    "stage_receipt": "results/exact-stage-cleanup-accepted.json",
+    "removed_stage_files": 691,
+    "removed_stage_bytes": 49558147,
+    "removed_stage_directories": 50,
+    "exact_stage_absent": true
   },
   "publication": {
-    "status": "pending native signed source publication and full remote byte verification"
+    "status": "source evidence accepted at signed native publication; final changed cleanup receipts await their own publication",
+    "accepted_source_commit": "4965b99733fde730efda47fac561b7bf28b668b4",
+    "full_remote_tree_blob_count": 5071,
+    "complete_changed_body_count": 340,
+    "complete_changed_bodies_equal": true,
+    "receipt": "results/signed-evidence-complete-remote-acceptance.json"
   },
   "whole_goal_complete": false
 }
