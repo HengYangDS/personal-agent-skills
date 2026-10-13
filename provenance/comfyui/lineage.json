@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "package_name": "comfyui",
+  "recorded_at_utc": "2026-10-13T03:41:58.589999+00:00",
+  "source_qualification": "Complete unchanged official Hermes stable subtree and original embedded third-party notices; packaging-only added notices. Hermes is the selected publisher, not exclusive historical author or upstream framework vendor. Import source type describes maintenance, not originality.",
+  "publisher": {
+    "repository": "NousResearch/hermes-agent",
+    "selected_ref": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "tree": "c22e626f5a5edd11174ba8ae2ade4080932c0080",
+    "subpath": "optional-skills/creative/comfyui",
+    "complete_original_file_count": 33,
+    "complete_original_bytes": 284430,
+    "complete_manifest": [
+      {
+        "path": "SKILL.md",
+        "publisher_path": "optional-skills/creative/comfyui/SKILL.md",
+        "git_mode": "100644",
+        "git_blob_oid": "0db5b97cc1c3656ce124c4cf759d3229a890b52a",
+        "bytes": 24075,
+        "sha256": "1013a06bf6accc0cbcb43a7dbb6e31130ed7e692b4db454877ccb38fbe66815e"
+      },
+      {
+        "path": "references/official-cli.md",
+        "publisher_path": "optional-skills/creative/comfyui/references/official-cli.md",
+        "git_mode": "100644",
+        "git_blob_oid": "59a981b4a8b42fa0cb929295bbfd9eb5f0a93245",
+        "bytes": 7531,
+        "sha256": "9d62db1d40af7a4639ede8b9ac599c4e180451342570b08b125d656f4b68e1bc"
+      },
+      {
+        "path": "references/rest-api.md",
+        "publisher_path": "optional-skills/creative/comfyui/references/rest-api.md",
+        "git_mode": "100644",
+        "git_blob_oid": "64091c9d67ee758465c5b65285745a303dc360e6",
+        "bytes": 10363,
+        "sha256": "01077c38f6d5d737e2f0ec126ccce7eceef64fc754f15c852a63dbcd58da493c"
+      },
+      {
+        "path": "references/template-integrity.md",
+        "publisher_path": "optional-skills/creative/comfyui/references/template-integrity.md",
+        "git_mode": "100644",
+        "git_blob_oid": "050e3e6b5cf42e2fc188c6a9ec31bea6956ed120",
+        "bytes": 8821,
+        "sha256": "746caa050d4e321b142efecf5a16c72d609e3c08cec9061ba4108781d14aa7d9"
+      },
+      {
+        "path": "references/workflow-format.md",
+        "publisher_path": "optional-skills/creative/comfyui/references/workflow-format.md",
+        "git_mode": "100644",
+        "git_blob_oid": "e8343de73ceeec9583dc48ac0885743ac78800d5",
+        "bytes": 8025,
+        "sha256": "c5749b962b8e438b777e7f4d6529469c53b945728cc847083110e5a742fd0af4"
+      },
+      {
+        "path": "scripts/_common.py",
+        "publisher_path": "optional-skills/creative/comfyui/scripts/_common.py",
+        "git_mode": "100644",
+        "git_blob_oid": "d910aef2086d6c9a834331d5f73e3aace0e307a3",
+        "bytes": 33792,
+        "sha256": "9cc7cb65f7b0dd313d5271bc8b7d8eeff8a91d46dde0ffaca25fd82f2e0a78cf"
+      },
+      {
+        "path": "scripts/auto_fix_deps.py",
+        "publisher_path": "optional-skills/creative/comfyui/scripts/auto_fix_deps.py",
+        "git_mode": "100755",
+        "git_blob_oid": "7a7e2661a52b987c4f2147f40e7038bf4642f59f",
+        "bytes": 8458,
+        "sha256": "868981107ae1212d92950f21d18d00b42752933e522f6ead360980dfcb6ef36a"
+      },
+      {
+        "path": "scripts/check_deps.py",
+        "publisher_path": "optional-skills/creative/comfyui/scripts/check_deps.py",
+        "git_mode": "100755",
+        "git_blob_oid": "c21f65e6c988e01376bf7f9e1c24e584ebd0071f",
+        "bytes": 17170,
+        "sha256": "c55438e2892aa35f43fb58f80de16117fb6efbfdbcf9680d325acdc7677dacc6"
+      },
+      {
+        "path": "scripts/comfyui_setup.sh",
+        "publisher_path": "optional-skills/creative/comfyui/scripts/comfyui_setup.sh",
+        "git_mode": "100755",
+        "git_blob_oid": "244824a8254daf0a9180806589dc26ab1b074d54",
+        "bytes": 10560,
+        "sha256": "b8cda19b083af3cc10cf3ffd4b020c69100cda1986dc5a3faffc8be09f6008c3"
+      },
+      {
+        "path": "scripts/extract_schema.py",
+        "publisher_path": "optional-skills/creative/comfyui/scripts/extract_schema.py",
+        "git_mode": "100755",
+        "git_blob_oid": "80d8736c7261d6ba24f3076507a5c5ee3555b71a",
+        "bytes": 11313,
+        "sha256": "550619f36462c0a26c691576db58ca0c190646a15cfb005bdf543ea535f504c6"
+      },
+      {
+        "path": "scripts/fetch_logs.py",
+        "publisher_path": "optional-skills/creative/comfyui/scripts/fetch_logs.py",
+        "git_mode": "100755",
+        "git_blob_oid": "0d2d9d4a33ffecdf302d3233772d69502733277a",
+        "bytes": 5676,
+        "sha256": "978e0894c8f93dbf10baa6d6dd129453e4c258463d6663d9ad6e55356a0a4227"
+      },
+      {
+        "path": "scripts/hardware_check.py",
+        "publisher_path": "optional-skills/creative/comfyui/scripts/hardware_check.py",
+        "git_mode": "100755",
+        "git_blob_oid": "5699c9933bacca523793487c4e836fd03d2930d3",
+        "bytes": 17931,
+        "sha256": "391226110ca500cf04cdb1403c958453c83f198d1189e4af7e0480685abefdf6"
+      },
+      {
+        "path": "scripts/health_check.py",
+        "publisher_path": "optional-skills/creative/comfyui/scripts/health_check.py",
+        "git_mode": "100755",
+        "git_blob_oid": "ab86a439bd3fa0cfae1c4a46119b6017f6a8b131",
+        "bytes": 8194,
+        "sha256": "2710580d2cac17e65ac49c800a66a6007fdb91aecb60dcaef4e0008ab9e8c4af"
+      },
+      {
+        "path": "scripts/run_batch.py",
+        "publisher_path": "optional-skills/creative/comfyui/scripts/run_batch.py",
+        "git_mode": "100755",
+        "git_blob_oid": "090ea7a37b55e0af0253d19a621ae9b83f5077aa",
+        "bytes": 9058,
+        "sha256": "99bd6aca6db86944576f1dd5e177ebae6d9f6a5b248631c89b5c3408165f8441"
+      },
+      {
+        "path": "scripts/run_workflow.py",
+        "publisher_path": "optional-skills/creative/comfyui/scripts/run_workflow.py",
+        "git_mode": "100755",
+        "git_blob_oid": "db1c325fba9822f4d930c6c407f4c2384f3d629f",
+        "bytes": 31635,
+        "sha256": "e6a80c11a596123681645d49d951a75afc8fc561bc6b1e890cc67da1a66ff5d1"
+      },
+      {
+        "path": "scripts/ws_monitor.py",
+        "publisher_path": "optional-skills/creative/comfyui/scripts/ws_monitor.py",
+        "git_mode": "100755",
+        "git_blob_oid": "4c5f67f33893c1745943a28c6b492f855894abc5",
+        "bytes": 10498,
+        "sha256": "4fdc6ae47a2b18fbfc604237d350ed5436c380139f7c4861d6eb261a75ea139d"
+      },
+      {
+        "path": "tests/README.md",
+        "publisher_path": "optional-skills/creative/comfyui/tests/README.md",
+        "git_mode": "100644",
+        "git_blob_oid": "3045716ef76a3e0f205ac0ae767c6a8697582a01",
+        "bytes": 2218,
+        "sha256": "d5c76edd2962c48a7a9d5e0e144436e399703bb595877e3a3629b2e804404970"
+      },
+      {
+        "path": "tests/conftest.py",
+        "publisher_path": "optional-skills/creative/comfyui/tests/conftest.py",
+        "git_mode": "100644",
+        "git_blob_oid": "7014edd7d554c81890c5de1d2ca9f09327059c78",
+        "bytes": 1528,
+        "sha256": "a36f5667289ad39cc36b3f9e705d084ee2cf0ffbdeaf222e034bf90da47c7141"
+      },
+      {
+        "path": "tests/pytest.ini",
+        "publisher_path": "optional-skills/creative/comfyui/tests/pytest.ini",
+        "git_mode": "100644",
+        "git_blob_oid": "2111fe2122746e946b88c057f4ba086c9527c19d",
+        "bytes": 132,
+        "sha256": "9cb092ce40432ff6caf766ceb1b9f32ff4d0f91de693bdbeec8d9916a9839ce8"
+      },
+      {
+        "path": "tests/test_check_deps.py",
+        "publisher_path": "optional-skills/creative/comfyui/tests/test_check_deps.py",
+        "git_mode": "100644",
+        "git_blob_oid": "30116a7fe7a2d9cbe36310de7dd50895592e16d5",
+        "bytes": 2362,
+        "sha256": "82e250c9d8d42132408f3869f0229d845bffdf6ccc5d2a8539d83c951db3d08a"
+      },
+      {
+        "path": "tests/test_cloud_integration.py",
+        "publisher_path": "optional-skills/creative/comfyui/tests/test_cloud_integration.py",
+        "git_mode": "100644",
+        "git_blob_oid": "4f17a5b0de602baa52c186d4fcf60af2d5cf75b9",
+        "bytes": 4319,
+        "sha256": "1d2500bd0336491eeadc7305a591d3e791c041452f7258016b966b3dec43749d"
+      },
+      {
+        "path": "tests/test_common.py",
+        "publisher_path": "optional-skills/creative/comfyui/tests/test_common.py",
+        "git_mode": "100644",
+        "git_blob_oid": "2c6afdbfc96f4001f4c70ec9475bb441349a3546",
+        "bytes": 16353,
+        "sha256": "c760a68c53f12e54609a9330dbbe2f378d06b4d107f7acb9b8ac83ff22abd517"
+      },
+      {
+        "path": "tests/test_extract_schema.py",
+        "publisher_path": "optional-skills/creative/comfyui/tests/test_extract_schema.py",
+        "git_mode": "100644",
+        "git_blob_oid": "5506634d98b33437676d7b13328a4041f73820a9",
+        "bytes": 7917,
+        "sha256": "791b9ed3af3ef64a2c17caf579bfe735a315885273eea1c24e585e69fe785f26"
+      },
+      {
+        "path": "tests/test_run_workflow.py",
+        "publisher_path": "optional-skills/creative/comfyui/tests/test_run_workflow.py",
+        "git_mode": "100644",
+        "git_blob_oid": "ad5cbcb6dcaba0f32c62c9d94a1718c7453b9bc6",
+        "bytes": 8765,
+        "sha256": "b9f529114bcd9c9420a71bd065cd39816347a397682c782b53b4257681fc8d59"
+      },
+      {
+        "path": "workflows/README.md",
+        "publisher_path": "optional-skills/creative/comfyui/workflows/README.md",
+        "git_mode": "100644",
+        "git_blob_oid": "f3f40c2f2dcea343e637e8cef7da0e8c9d3e993f",
+        "bytes": 3932,
+        "sha256": "2e1cd819ff6da81b1c41daa74f95f3c4df564bf512d18a63e566890cea4c6bbd"
+      },
+      {
+        "path": "workflows/animatediff_video.json",
+        "publisher_path": "optional-skills/creative/comfyui/workflows/animatediff_video.json",
+        "git_mode": "100644",
+        "git_blob_oid": "cc2b296c3a27f8860defb2e996a03b269df5d44f",
+        "bytes": 2071,
+        "sha256": "96742617937e0294d421e1b3dc53c44c431081577598257bfd6121abe1c3ada2"
+      },
+      {
+        "path": "workflows/flux_dev_txt2img.json",
+        "publisher_path": "optional-skills/creative/comfyui/workflows/flux_dev_txt2img.json",
+        "git_mode": "100644",
+        "git_blob_oid": "1791280be21abbd7f3d68920d46cc63a991a1cf6",
+        "bytes": 2232,
+        "sha256": "db0afca70c46f552b7bc4c4b9d63761da81232f6ce78e3dd98b2af0488bfb16c"
+      },
+      {
+        "path": "workflows/sd15_txt2img.json",
+        "publisher_path": "optional-skills/creative/comfyui/workflows/sd15_txt2img.json",
+        "git_mode": "100644",
+        "git_blob_oid": "f67eb79f54c0e91521bdd6b68291fd4b9210ea65",
+        "bytes": 1474,
+        "sha256": "db6ef4f9bf3b8e0f0c88c08ab8f0a45ae3816fb2ea2ad4460443b1ac424052a5"
+      },
+      {
+        "path": "workflows/sdxl_img2img.json",
+        "publisher_path": "optional-skills/creative/comfyui/workflows/sdxl_img2img.json",
+        "git_mode": "100644",
+        "git_blob_oid": "a835567aaaee01eb352afe89db5b3d2015b6b8ae",
+        "bytes": 1652,
+        "sha256": "0b6888ec7e55310020d6d12f6af32502eb3374b7ebefaad3734df8b5596bdac5"
+      },
+      {
+        "path": "workflows/sdxl_inpaint.json",
+        "publisher_path": "optional-skills/creative/comfyui/workflows/sdxl_inpaint.json",
+        "git_mode": "100644",
+        "git_blob_oid": "20e50ccf1b4be5f28be707d1badb67dc0fc18e99",
+        "bytes": 1873,
+        "sha256": "c9cd10adb7ce9e3c17df3c38c1a597229dc939ff5ae6f8a24d505ea8a053b54c"
+      },
+      {
+        "path": "workflows/sdxl_txt2img.json",
+        "publisher_path": "optional-skills/creative/comfyui/workflows/sdxl_txt2img.json",
+        "git_mode": "100644",
+        "git_blob_oid": "cb590b40f9b239fca3e2a3f8874181a3318d09cd",
+        "bytes": 1449,
+        "sha256": "5266fa4f35fb9a0fa485e8d7700a23ba4917f1a91c0abe17c1b4f6beb68a8e1f"
+      },
+      {
+        "path": "workflows/upscale_4x.json",
+        "publisher_path": "optional-skills/creative/comfyui/workflows/upscale_4x.json",
+        "git_mode": "100644",
+        "git_blob_oid": "91ad7eb1deeea7ba85e10e2b777670704438b7c7",
+        "bytes": 864,
+        "sha256": "9f97b0da2826cf2afb8347f8099c691dd7682143eb6966ad874572b91d560ebe"
+      },
+      {
+        "path": "workflows/wan_video_t2v.json",
+        "publisher_path": "optional-skills/creative/comfyui/workflows/wan_video_t2v.json",
+        "git_mode": "100644",
+        "git_blob_oid": "7514e3a6279eedbd274ac180ced1094a92c583d0",
+        "bytes": 2189,
+        "sha256": "29425bee0ffbb2d558de19ca787d23b76f91257f663098041a81931fe623441b"
+      }
+    ]
+  },
+  "predecessor": {
+    "manager_id": "ad4ea874-0dd2-4cb9-93e1-bea6e3a1ac62",
+    "source_type": "import",
+    "source_ref": "/Users/yheng/.hermes/skills/creative/comfyui",
+    "original_complete_package": "manual-import-predecessor",
+    "zero_deployments_and_preset_membership_preserved": true
+  },
+  "original_notices": [
+    {
+      "path": "LICENSE.Hermes",
+      "bytes": 1070,
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6"
+    }
+  ],
+  "maintenance": {
+    "distribution_repository": "HengYangDS/personal-agent-skills",
+    "subpath": "skills/comfyui",
+    "vendor_procedure_helpers_templates_modified": false,
+    "added_portable_notices_only": true,
+    "native_selected_consumers": []
+  },
+  "limits": [
+    "Source and notice qualification is not useful model-task, natural triggering, GUI, dependency installation or running-session acceptance.",
+    "Embedded LaTeX/conference files retain their own notices and terms; root MIT is not a blanket relicense.",
+    "Underlying template/source first authorship is attributed as published, not independently proved exclusive."
+  ]
+}

@@ -295,6 +295,37 @@ covers 250 of 285 native packages, not a whole-library official-origin or
 useful-task completion verdict. Thirty-seven native imports and the broader
 consumer, MCP, ETHOS and MEMORY obligations remain open.
 
+The next three creative/research source packages are accepted locally at complete
+publisher/native update/read and scoped recovery boundaries. `comfyui`,
+`popular-web-designs` and `research-paper-writing` preserve the complete original
+Hermes stable v0.21.7 subtree: 144 files / 2,568,284 bytes. Original portable notices
+add 24,473 bytes, including the attributed VoltAgent/Orchestra notices and LPPL
+for bundled LaTeX components; embedded template terms remain intact. Official
+Hermes is the selected distribution publisher, not exclusive original authorship.
+All three retain the same IDs and zero deployment/preset choices. The 282 other
+complete package manifests/native rows, all 285 IDs, 723 explicit deployment pairs
+and 751 literal links/owners/modes are unchanged. Original ComfyUI same-ID rollback
+returns its complete import predecessor, and restoration returns the exact complete
+publisher candidate with notice. Its installed original helper also correctly
+extracts the SDXL parameters/model/output node and refuses editor-format input,
+without a server, image generation, credentials or dependency installation. This
+is useful helper-CLI acceptance, not natural Agent selection or visual quality.
+Source/publication/native Git binding/backup and exact staging cleanup remain in
+this changed batch. [Complete three-source evidence](skill-stack-doctor/native-three-creative-research-sources-20261013.json)
+retains originals, predecessors, full calls and both diagnosed caller failures.
+
+Root independently accepts OMP 18.10.3's complete native reader result: all 11
+currently selected Skill entries plus four package references equal their complete
+original source bytes. Hindsight's 82,043-byte entry is recovered using the original
+`:raw:1-N` selector composition; `:raw` alone retains the native 300-line limit.
+The source with no final newline is unchanged, with only the CLI's terminal LF
+identified as framing. Exact current source/stdout/stderr bodies and the original
+binary identity match the [owner's complete reader receipt](/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/OMP18103-current-selected-complete-native-read-final-accepted-20261013.json).
+The [owner's preservation/closeout](/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/OMP18103-current-selected-complete-reader-preservation-and-closeout-20261013.json)
+qualifies its selected links/public packages, no config/model/auth effect and
+terminal owned reads. This closes that specific incomplete reader, not native
+systemPrompt/global-rule assembly, natural triggering, warm lifecycle or provider.
+
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
 Hermes command/content refresh and MCP consent, RepoWise generation/source-selection
