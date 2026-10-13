@@ -321,9 +321,16 @@ Only the three existing recovery source objects and derived count fields changed
 Current native source counts are 249 Git / 34 import / two separately owned local;
 97 of the 131 human imports have qualified complete maintained sources/notices.
 Individual name/basename lineage lookup now covers 253/285; this is not official
-currency or useful-task acceptance for all 253. Final signed evidence and exact
-owned staging cleanup remain in this batch. [Complete three-source evidence](skill-stack-doctor/native-three-creative-research-sources-20261013.json)
-retains originals, predecessors, full calls and diagnosed caller failures.
+currency or useful-task acceptance for all 253. Complete signed evidence
+`e949645b87b7cd8479f5911c06870368ff6e6884` has all 4,538 current remote leaf
+identities/modes and both changed complete bodies verified equal. Exact no-follow
+cleanup retires 493 regular files, 36 directories and 314,542,217 bytes after
+full original/retained-body, hash/mode/owner and current no-holder checks. The owned
+stage is absent; complete failed evidence, predecessors and required recovery
+remain in their existing durable owners. Source/update/recovery/Git-binding/backup
+and this stage retirement are closed, with final status publication still at the
+existing Git owner. [Complete three-source evidence](skill-stack-doctor/native-three-creative-research-sources-20261013.json)
+retains all original calls and diagnosed caller failures.
 
 Root independently accepts OMP 18.10.3's complete native reader result: all 11
 currently selected Skill entries plus four package references equal their complete
