@@ -23242,12 +23242,25 @@
         "stderr_bytes": 0,
         "no_holder_observed": true
       },
-      "retirement_pending": true,
+      "retirement_pending": false,
       "retirement_condition": "Final signed full public custody readback, exact no-holder/no-follow hash/mode/owner check, then remove only listed files and proved-empty directories. Final raw readback copies are duplicates of their exact verified Git blobs, not unique receipts.",
       "all_completed_sessions_collected": true,
       "no_foreign_user_or_other_Agent_state_cleanup": true,
       "all_unique_failed_evidence_retained": true,
-      "only_public_owned_stage_is_disposable": true
+      "only_public_owned_stage_is_disposable": true,
+      "retired_at_utc": "2026-10-13T07:51:20.921522+00:00",
+      "current_stage_absent": true,
+      "files_retired": 137,
+      "directories_retired_including_root": 2,
+      "bytes_retired": 352887384,
+      "current_exact_no_follow_hash_mode_owner_check": true,
+      "original_lsof_current_no_holders": true,
+      "source_full_remote_custody_before_retirement": "76f065322e75f5343132ea53497b6fec53255ef2",
+      "native_backup_current_full_acceptance": "a1c823928754051f49b7598ae4717dab988906c6",
+      "all_285_IDs_736_pairs_759_literal_links_preserved": true,
+      "all_preserved_parent_and_siblings_equal": true,
+      "two_final_API_envelopes": "Duplicates of independently verified current remote HEAD/full receipt Git blob; no unique evidence removed.",
+      "final_cleanup_record_publication_pending": true
     },
     "whole_goal_complete": false,
     "source_current_incident_delivery": {

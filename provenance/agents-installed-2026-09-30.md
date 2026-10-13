@@ -37,6 +37,12 @@ no unlock, restart, foreground action or unchanged retry followed.
 [Existing GUI incident and complete native evidence](claude-native-evidence-review-20261005.json#native_20261013_Manager_GUI_startup_backfill_and_full_read_boundary)
 retains the originals and precise limits. The six historical GitHub batch below
 remains dated accepted evidence, not the current post-startup count.
+Signed source `2db2bbba66aaf9ebf743b36a7682ea40b42ddc39` and final public custody
+`76f065322e75f5343132ea53497b6fec53255ef2` have complete remote body/mode
+readback. The exact owned stage is absent after 137 files, two directories
+and 352,887,384 bytes were retired with current custody, no-holder and
+no-follow hash/mode/owner checks. All current IDs, 736 pairs and 759 literal
+links remain preserved; no foreign or user state was removed.
 
 The six historical GitHub imports now have qualified complete official ancestry
 at Hermes commit `4fcbe2d59c6b6daca8d64d67a7f71bb10dd89fa9`, immediately before the
