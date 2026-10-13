@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "/opt/homebrew/bin/gtimeout",
+    "40",
+    "/opt/homebrew/bin/archify",
+    "finalize",
+    "architecture",
+    "/Users/yheng/projects/personal-agent-skills/provenance/archify/stable-3.1.0-20261014/useful-candidate.json",
+    "/Users/yheng/projects/personal-agent-skills/provenance/archify/stable-3.1.0-20261014/installed-same-task/skills-architecture.html",
+    "--quality",
+    "showcase",
+    "--json",
+    "--repo-root",
+    "/Users/yheng/projects/personal-agent-skills"
+  ],
+  "returncode": 0,
+  "seconds": 2.208,
+  "stdout_complete": "{\"schemaVersion\":1,\"ok\":true,\"command\":\"finalize\",\"status\":\"pass\",\"type\":\"architecture\",\"quality\":\"showcase\",\"specification\":{\"path\":\"/Users/yheng/projects/personal-agent-skills/provenance/archify/stable-3.1.0-20261014/useful-candidate.json\",\"sha256\":\"87da74c571cc47d421ebe8c7b5314187a3a29966c502946e3b17a21545624398\",\"bytes\":5754},\"artifact\":{\"path\":\"/Users/yheng/projects/personal-agent-skills/provenance/archify/stable-3.1.0-20261014/installed-same-task/skills-architecture.html\",\"sha256\":\"1d641aafb81807cb4a5d86d85389050d33fbe77b72a592d341b6782020301621\",\"bytes\":820617},\"gates\":{\"validate\":\"pass\",\"deliver\":\"pass\",\"check\":\"pass\",\"browser-check\":\"pass\"},\"diagnostics\":[],\"diagnosticSummary\":{\"total\":0,\"shown\":0,\"truncated\":false},\"evidence\":{\"receipt\":\"/Users/yheng/projects/personal-agent-skills/provenance/archify/stable-3.1.0-20261014/installed-same-task/skills-architecture.finalize.json\",\"summaryReceipt\":\"/Users/yheng/projects/personal-agent-skills/provenance/archify/stable-3.1.0-20261014/installed-same-task/skills-architecture.finalize-summary.json\",\"browserCheckReceipt\":\"/Users/yheng/projects/personal-agent-skills/provenance/archify/stable-3.1.0-20261014/installed-same-task/skills-architecture.browser-check.json\"},\"update\":{\"status\":\"current\",\"installedVersion\":\"3.1.0\",\"availableVersion\":\"3.1.0\",\"releaseNotes\":null,\"checkedAt\":\"2026-10-13T19:36:30.437Z\",\"source\":\"cache\",\"noticeRequired\":false,\"noticeText\":null},\"visualReview\":\"not-requested\",\"durationMs\":2083}\n",
+  "stderr_complete": ""
+}

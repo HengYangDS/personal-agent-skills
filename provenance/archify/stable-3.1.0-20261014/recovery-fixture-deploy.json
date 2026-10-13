@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "/opt/homebrew/bin/gtimeout",
+    "45",
+    "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+    "--json",
+    "--skills-root",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/recovery-fixture/library/skills",
+    "skills",
+    "deploy",
+    "998cf687-4ca9-4510-bc8c-f700c3cd7815",
+    "--agent",
+    "archify-recovery"
+  ],
+  "returncode": 0,
+  "stdout_complete": "{\"ok\":true,\"action\":\"deploy\",\"agents\":[\"archify-recovery\"],\"dry_run\":false,\"skill_count\":1,\"pair_count\":1,\"changed_pairs\":1,\"skills\":[\"archify\"]}\n",
+  "stderr_complete": "",
+  "seconds": 0.055
+}

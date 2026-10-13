@@ -1,0 +1,18 @@
+{
+  "label": "fixture-old-complete-package-install",
+  "argv": [
+    "/opt/homebrew/bin/gtimeout",
+    "45",
+    "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+    "--json",
+    "--skills-root",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/fixture/library/skills",
+    "skills",
+    "install",
+    "https://github.com/tt-a1i/archify/tree/v3.0.1/archify"
+  ],
+  "returncode": 0,
+  "stdout_complete": "{\"ok\":true,\"skill_id\":\"c1e96587-17a4-451a-806c-2614e7473071\",\"name\":\"archify\",\"central_path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/fixture/library/skills/archify\",\"source_type\":\"git\",\"synced\":false,\"preset_id\":null}\n",
+  "stderr_complete": "",
+  "seconds": 6.517
+}

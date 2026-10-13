@@ -1,0 +1,17 @@
+{
+  "label": "fixture-repo-status",
+  "argv": [
+    "/opt/homebrew/bin/gtimeout",
+    "45",
+    "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+    "--json",
+    "--skills-root",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/fixture/library/skills",
+    "repo",
+    "status"
+  ],
+  "returncode": 0,
+  "stdout_complete": "{\"base_dir\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/fixture/home/.skills-manager/external/skills-24ad4f231c\",\"skills_dir\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/fixture/library/skills\",\"db_path\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/fixture/home/.skills-manager/external/skills-24ad4f231c/skills-manager.db\",\"metadata_dir\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/fixture/library/skills/.skills-manager\",\"skill_count\":0,\"preset_count\":1,\"active_preset_id\":\"638ea0a9-6aad-4a43-97b7-78c8fa01d6e5\"}\n",
+  "stderr_complete": "",
+  "seconds": 0.068
+}

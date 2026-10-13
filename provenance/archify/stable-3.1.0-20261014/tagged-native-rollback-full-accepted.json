@@ -1,0 +1,28 @@
+{
+  "observed_at_utc": "2026-10-13T19:40:47.369861+00:00",
+  "status": "passed",
+  "original_snapshot_tag": "sm-v-20261013-193919-1d4284f",
+  "complete_original_files": 312,
+  "all_original_bytes_and_modes_restored": true,
+  "same_id": "ae916419-6904-4ab7-910b-33a145b0238f",
+  "selected_consumers": [
+    "archify-tagged"
+  ],
+  "literal_link": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/tagged-rollback-fixture/library/skills/archify",
+  "native_source_metadata": {
+    "schema_version": 1,
+    "skill_id": "ae916419-6904-4ab7-910b-33a145b0238f",
+    "path": "archify",
+    "path_key": "archify",
+    "enabled": true,
+    "tags": [],
+    "source": {
+      "type": "git",
+      "ref": "https://github.com/tt-a1i/archify",
+      "subpath": "archify",
+      "branch": "v3.0.1"
+    }
+  },
+  "previous_assertion_correction": "Original set-source records repository URL separately from branch/subpath; source_ref ending with tree/v3.0.1 was an invalid caller expectation, not a failed native restoration. Full files and exact original metadata are verified here.",
+  "failed_snapshot_sha_refusal": "Original git restore requires a native snapshot tag; SHA-only refusal is retained, not retried unchanged."
+}

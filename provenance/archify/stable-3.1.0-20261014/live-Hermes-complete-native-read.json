@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/opt/homebrew/bin/gtimeout",
+    "20",
+    "/Users/yheng/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3",
+    "-I",
+    "<exact native bootstrap and original skill_view body retained in this receipt>"
+  ],
+  "script_complete": "import os,sys,json,hashlib\nfrom pathlib import Path\nos.environ.pop('PYTHONHOME',None); os.environ.pop('PYTHONPATH',None); os.environ.pop('VIRTUAL_ENV',None)\nsys.path.insert(0,'/Users/yheng/.hermes/hermes-agent'); sys._hermes_pin_default_home=True; sys.dont_write_bytecode=True\nimport hermes_bootstrap\nfrom hermes_constants import get_default_hermes_root\nif not os.environ.get('HERMES_HOME'): os.environ['HERMES_HOME']=str(get_default_hermes_root())\nfrom tools.skills_tool import skill_view\nr=skill_view(name='archify',preprocess=False); d=json.loads(r); body=Path('/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/archify/SKILL.md').read_text()\nassert any(isinstance(v,str) and v==body for v in d.values()),'Original Hermes did not return complete Archify source'\nprint(json.dumps({'native_HOME':os.environ['HERMES_HOME'],'consumer':'original Hermes skill_view preprocess=False','complete_bytes':len(body.encode()),'sha256':hashlib.sha256(body.encode()).hexdigest(),'body_equal':True,'returned_keys':list(d),'same_running_connection':False,'model_called':False},indent=2))\n",
+  "returncode": 0,
+  "seconds": 0.504,
+  "stdout_complete": "{\n  \"native_HOME\": \"/Users/yheng/.hermes\",\n  \"consumer\": \"original Hermes skill_view preprocess=False\",\n  \"complete_bytes\": 15749,\n  \"sha256\": \"55c126d68c1fbef114ccdef8dd0e7f046419dc9203ac7f6dab1728f6bab3ca71\",\n  \"body_equal\": true,\n  \"returned_keys\": [\n    \"success\",\n    \"name\",\n    \"description\",\n    \"tags\",\n    \"related_skills\",\n    \"content\",\n    \"path\",\n    \"skill_dir\",\n    \"linked_files\",\n    \"usage_hint\",\n    \"required_environment_variables\",\n    \"required_commands\",\n    \"missing_required_environment_variables\",\n    \"missing_credential_files\",\n    \"missing_required_commands\",\n    \"setup_needed\",\n    \"setup_skipped\",\n    \"readiness_status\",\n    \"_source_path\",\n    \"metadata\"\n  ],\n  \"same_running_connection\": false,\n  \"model_called\": false\n}\n",
+  "stderr_complete": ""
+}

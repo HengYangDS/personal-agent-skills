@@ -1,0 +1,20 @@
+{
+  "label": "fixture-agent-register",
+  "argv": [
+    "/opt/homebrew/bin/gtimeout",
+    "45",
+    "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+    "--json",
+    "--skills-root",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/fixture/library/skills",
+    "agents",
+    "add-custom",
+    "archify-probe",
+    "--path",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/fixture/consumer/skills"
+  ],
+  "returncode": 0,
+  "stdout_complete": "{\"key\":\"archify-probe\",\"display_name\":\"archify-probe\",\"installed\":true,\"skills_dir\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/fixture/consumer/skills\",\"enabled\":true,\"is_custom\":true,\"has_path_override\":true,\"project_relative_skills_dir\":null,\"has_project_path_override\":false,\"category\":\"coding\"}\n",
+  "stderr_complete": "",
+  "seconds": 0.062
+}

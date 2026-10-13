@@ -1,0 +1,25 @@
+{
+  "label": "fixture-source-candidate-preview",
+  "argv": [
+    "/opt/homebrew/bin/gtimeout",
+    "45",
+    "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+    "--json",
+    "--skills-root",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/fixture/library/skills",
+    "skills",
+    "set-source",
+    "c1e96587-17a4-451a-806c-2614e7473071",
+    "--git-url",
+    "https://github.com/tt-a1i/archify",
+    "--branch",
+    "v3.1.0",
+    "--subpath",
+    "archify",
+    "--dry-run"
+  ],
+  "returncode": 0,
+  "stdout_complete": "{\"skill_id\":\"c1e96587-17a4-451a-806c-2614e7473071\",\"name\":\"archify\",\"previous_source_type\":\"git\",\"previous_source_ref\":\"https://github.com/tt-a1i/archify/tree/v3.0.1/archify\",\"clone_url\":\"https://github.com/tt-a1i/archify\",\"subpath\":\"archify\",\"branch\":\"v3.1.0\",\"revision\":\"1c2b42d660e4a7571813fb43839c79e3e9ca7720\",\"content_changed\":true,\"dry_run\":true}\n",
+  "stderr_complete": "",
+  "seconds": 8.176
+}

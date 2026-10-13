@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "/opt/homebrew/bin/gtimeout",
+    "40",
+    "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+    "--json",
+    "--skills-root",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/tagged-rollback-fixture/library/skills",
+    "git",
+    "init"
+  ],
+  "returncode": 0,
+  "stdout_complete": "{\"is_repo\":true,\"remote_url\":null,\"branch\":\"main\",\"has_changes\":false,\"changed_skill_count\":0,\"ahead\":0,\"behind\":0,\"last_commit\":\"Initial skill library snapshot\",\"last_commit_time\":\"2026-10-14T03:39:11+08:00\",\"current_snapshot_tag\":null,\"restored_from_tag\":null,\"upstream_health\":\"no_remote\"}\n",
+  "stderr_complete": "",
+  "seconds": 0.345
+}

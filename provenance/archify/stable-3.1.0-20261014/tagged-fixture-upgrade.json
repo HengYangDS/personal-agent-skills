@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "/opt/homebrew/bin/gtimeout",
+    "40",
+    "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+    "--json",
+    "--skills-root",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/tagged-rollback-fixture/library/skills",
+    "skills",
+    "set-source",
+    "ae916419-6904-4ab7-910b-33a145b0238f",
+    "--git-url",
+    "https://github.com/tt-a1i/archify",
+    "--branch",
+    "v3.1.0",
+    "--subpath",
+    "archify",
+    "--force"
+  ],
+  "returncode": 0,
+  "stdout_complete": "{\"skill_id\":\"ae916419-6904-4ab7-910b-33a145b0238f\",\"name\":\"archify\",\"previous_source_type\":\"git\",\"previous_source_ref\":\"https://github.com/tt-a1i/archify\",\"clone_url\":\"https://github.com/tt-a1i/archify\",\"subpath\":\"archify\",\"branch\":\"v3.1.0\",\"revision\":\"1c2b42d660e4a7571813fb43839c79e3e9ca7720\",\"content_changed\":true,\"dry_run\":false}\n",
+  "stderr_complete": "",
+  "seconds": 6.281
+}

@@ -1,0 +1,20 @@
+{
+  "label": "fixture-deploy",
+  "argv": [
+    "/opt/homebrew/bin/gtimeout",
+    "45",
+    "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+    "--json",
+    "--skills-root",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/archify-stable-20261014/fixture/library/skills",
+    "skills",
+    "deploy",
+    "c1e96587-17a4-451a-806c-2614e7473071",
+    "--agent",
+    "archify-probe"
+  ],
+  "returncode": 0,
+  "stdout_complete": "{\"ok\":true,\"action\":\"deploy\",\"agents\":[\"archify-probe\"],\"dry_run\":false,\"skill_count\":1,\"pair_count\":1,\"changed_pairs\":1,\"skills\":[\"archify\"]}\n",
+  "stderr_complete": "",
+  "seconds": 0.043
+}

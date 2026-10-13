@@ -43,8 +43,21 @@ Diagram Design remains uninstalled: its original first-use style question is
 still awaiting the earlier explicit selection. No profile or publisher style
 was created or edited, and no new Diagram Design artwork is claimed. This
 holds only that redraw, not source repair, native consumers or maintenance.
-Archify's native delivery reports stable 3.1.0 available over installed 3.0.1;
-the existing original installation/source owner owns the next bounded upgrade.
+Archify is now on official stable 3.1.0 through the original same-ID Manager
+update. The full 157-file Git package and 15,749-byte entry match the publisher;
+the curated 154-file ZIP did not replace the selected complete source. Existing
+global command links and all eight consumers remain unchanged. Same frozen
+architecture input passed original finalizer/browser checks before and after
+cutover; light/dark image review accepted the newer routing with stated layout
+limits. Complete native Manager and original Hermes entry reads, tagged rollback
+and isolated withdrawal/refusal/restoration passed. Native library remote custody
+accepted its complete 2,808-leaf tree, 119 changed bodies and 206 absent old paths.
+Exact cleanup retired 2,528 work leaves (183,892,944 bytes) and 753 empty
+directories, retaining failed evidence and native predecessor recovery.
+[Complete stable upgrade receipt](archify/stable-3.1.0-20261014/receipt.json)
+keeps complete-source, consumer, rollback and publication claims separate.
+New ERD/Class/Tree/Timeline/Waterfall support is publisher scope and doctor
+discovery, not all-type useful-task or eight running-Agent refresh acceptance.
 The whole workstation goal and its eight outcomes remain active. Do not repeat
 closed helper suites or locked-GUI attempts to manufacture progress.
 

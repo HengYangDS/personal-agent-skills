@@ -1,0 +1,1170 @@
+{
+  "source": "official full tagged archify/ Git subtree",
+  "git_file_count": 157,
+  "zip_runtime_file_count": 154,
+  "zip_git_differences": [
+    {
+      "path": "package.json",
+      "git": "a2e574ceef64e66a174b70312cdf09906b7959e6",
+      "zip": "23d12945628318e8971f9fbaa80a9235f2ff5923"
+    }
+  ],
+  "git_paths_missing_from_zip": 3,
+  "live_preimage_count": 312,
+  "removed_paths": [
+    "examples/locales/es.json",
+    "examples/locales/ko.json",
+    "renderers/lifecycle/grid-routing.mjs",
+    "test/adaptive-reader-layout.test.mjs",
+    "test/animation.test.mjs",
+    "test/architecture-automatic-labels.test.mjs",
+    "test/architecture-compare-recovery.test.mjs",
+    "test/architecture-delta-literals.test.mjs",
+    "test/architecture-delta-markers.test.mjs",
+    "test/architecture-delta.test.mjs",
+    "test/architecture-first-draft.test.mjs",
+    "test/architecture-leading-space.test.mjs",
+    "test/architecture-readable-routing-labels.test.mjs",
+    "test/architecture-readable-routing.test.mjs",
+    "test/architecture-reading-size-browser.test.mjs",
+    "test/architecture-repair-evidence.test.mjs",
+    "test/artifact-receipt-flush.test.mjs",
+    "test/atomic-output-recovery.test.mjs",
+    "test/authored-reachability.test.mjs",
+    "test/authored-straight-routes.test.mjs",
+    "test/authoring-safety-contract.test.mjs",
+    "test/automatic-port-spread.test.mjs",
+    "test/base-input-compatibility.test.mjs",
+    "test/brand-content-encoding.test.mjs",
+    "test/brand-href-entities.test.mjs",
+    "test/brand-marks.test.mjs",
+    "test/browser-gate.test.mjs",
+    "test/checkout-line-endings.test.mjs",
+    "test/chrome-pipe-transport.test.mjs",
+    "test/ci-scope.test.mjs",
+    "test/clean-skill-staging.test.mjs",
+    "test/cli-output-types.test.mjs",
+    "test/cli.test.mjs",
+    "test/community-proof-intake.test.mjs",
+    "test/compact-header-clearance.test.mjs",
+    "test/copy-site-assets.test.mjs",
+    "test/crossover-state-browser.test.mjs",
+    "test/cursor-onboarding.test.mjs",
+    "test/degraded.test.mjs",
+    "test/delivery-contract.test.mjs",
+    "test/delivery-sidecar-path.test.mjs",
+    "test/delivery-update.test.mjs",
+    "test/desktop-reader-browser.test.mjs",
+    "test/diagram-guide.test.mjs",
+    "test/edge-label-color.test.mjs",
+    "test/engineering-profile.test.mjs",
+    "test/export-browser.test.mjs",
+    "test/export-cleanup-browser.test.mjs",
+    "test/finalize-browser-lifecycle.test.mjs",
+    "test/finalize-browser.test.mjs",
+    "test/finalize-paths.test.mjs",
+    "test/finalize.test.mjs",
+    "test/finder-browser.test.mjs",
+    "test/finder.test.mjs",
+    "test/fixtures/architecture-first-draft/audit-luna.architecture.json",
+    "test/fixtures/architecture-first-draft/audit-terra.architecture.json",
+    "test/fixtures/architecture-first-draft/queue-luna.architecture.json",
+    "test/fixtures/architecture-first-draft/queue-sol.architecture.json",
+    "test/fixtures/architecture-label-repair/worldscope.json",
+    "test/fixtures/architecture-viewport/portrait-cards.architecture.json",
+    "test/fixtures/architecture-viewport/readable-scroll-worldscope.architecture.json",
+    "test/fixtures/architecture-viewport/route-expanded-worldscope.architecture.json",
+    "test/fixtures/automatic-routing-node-border-clearance.workflow.json",
+    "test/fixtures/fail-migration-cleanup.mjs",
+    "test/fixtures/issue-126/custom-widths.workflow.json",
+    "test/fixtures/issue-126/explicit-route.workflow.json",
+    "test/fixtures/issue-126/explicit-viewbox.workflow.json",
+    "test/fixtures/issue-126/labels.workflow.json",
+    "test/fixtures/japanese-locale.architecture.json",
+    "test/fixtures/korean-locale.architecture.json",
+    "test/fixtures/lifecycle-planner/approval.lifecycle.json",
+    "test/fixtures/lifecycle-planner/band-title-overlap.lifecycle.json",
+    "test/fixtures/lifecycle-planner/review-hub.lifecycle.json",
+    "test/fixtures/reader-readability/synthetic-wide.architecture.json",
+    "test/fixtures/v1-baseline/agent-run.lifecycle.json",
+    "test/fixtures/v1-baseline/agent-tool-call.workflow.json",
+    "test/fixtures/v1-baseline/cache-miss-request.sequence.json",
+    "test/fixtures/v1-baseline/event-stream.dataflow.json",
+    "test/fixtures/v1-baseline/product-analytics.dataflow.json",
+    "test/fixtures/v1-baseline/production-deployment.architecture.json",
+    "test/fixtures/v1-baseline/web-app.architecture.json",
+    "test/fixtures/v1-workflow-700x400.workflow.json",
+    "test/fixtures/v1-workflow-explicit-coordinates.workflow.json",
+    "test/fixtures/workflow-first-draft/release-luna.workflow.json",
+    "test/fixtures/workflow-routing-clarity.workflow.json",
+    "test/fixtures/workflow-shared-trunks.workflow.json",
+    "test/fixtures/workflow-viewport/README.md",
+    "test/fixtures/workflow-viewport/order-overflow.workflow.json",
+    "test/fixtures/workflow-viewport/order-reflow.workflow.json",
+    "test/focus-browser.test.mjs",
+    "test/gallery.test.mjs",
+    "test/generate-validators.test.mjs",
+    "test/generate-viewer.test.mjs",
+    "test/generated-artifact-xml.test.mjs",
+    "test/geometry.test.mjs",
+    "test/golden.mjs",
+    "test/grid.test.mjs",
+    "test/guide-page.test.mjs",
+    "test/guide.test.mjs",
+    "test/helpers/desktop-browser.mjs",
+    "test/helpers/offline-fonts.mjs",
+    "test/helpers/viewer-click.mjs",
+    "test/helpers/xml.mjs",
+    "test/i18n.test.mjs",
+    "test/intent-trace-browser.test.mjs",
+    "test/intent-trace.test.mjs",
+    "test/joint-layout-browser.test.mjs",
+    "test/joint-layout-contract.test.mjs",
+    "test/label-clearance.test.mjs",
+    "test/landing.test.mjs",
+    "test/layout-rules.test.mjs",
+    "test/legend-contract.test.mjs",
+    "test/lifecycle-band-title.test.mjs",
+    "test/lifecycle-note-only.test.mjs",
+    "test/lifecycle-planner.test.mjs",
+    "test/lifecycle-rail-browser.test.mjs",
+    "test/lifecycle-v2-layout.test.mjs",
+    "test/meta-output-contract.test.mjs",
+    "test/motion-governor-browser.test.mjs",
+    "test/motion-governor.test.mjs",
+    "test/native-output-path.test.mjs",
+    "test/node-icons.test.mjs",
+    "test/offline-font-browser.test.mjs",
+    "test/offline-self-containment.test.mjs",
+    "test/open-artifact.test.mjs",
+    "test/ordinary-model-floor.test.mjs",
+    "test/output-path.test.mjs",
+    "test/path-boundary-contract.test.mjs",
+    "test/path-semantics.test.mjs",
+    "test/portable-path.test.mjs",
+    "test/presentation.test.mjs",
+    "test/preset-tryon.test.mjs",
+    "test/preview-contract.test.mjs",
+    "test/preview-force-stop.test.mjs",
+    "test/preview.test.mjs",
+    "test/proof-aperture.test.mjs",
+    "test/reach-share-card.test.mjs",
+    "test/reader-layout-browser.test.mjs",
+    "test/reader-layout-settle-browser.test.mjs",
+    "test/reader-readability-maintained-browser.test.mjs",
+    "test/readme-showcase.test.mjs",
+    "test/real-repository-proof.test.mjs",
+    "test/relationship-direct-explorer.test.mjs",
+    "test/relationship-lens.test.mjs",
+    "test/relationship-permalink.test.mjs",
+    "test/relationship-pulse.test.mjs",
+    "test/release-identity.test.mjs",
+    "test/release-package-gates.test.mjs",
+    "test/render-failure-diagnostics.test.mjs",
+    "test/render-output-checks.test.mjs",
+    "test/renderer-atomic-write.test.mjs",
+    "test/renderer-diagnostic-boundary.test.mjs",
+    "test/renderer-import-isolation.test.mjs",
+    "test/repair-receipt.test.mjs",
+    "test/repository-evidence-replacement.test.mjs",
+    "test/repository-evidence-types-browser.test.mjs",
+    "test/repository-evidence-types.test.mjs",
+    "test/repository-evidence.test.mjs",
+    "test/repository-language-metadata.test.mjs",
+    "test/route-detour.test.mjs",
+    "test/route-journey.test.mjs",
+    "test/route-probe-browser.test.mjs",
+    "test/route-probe.test.mjs",
+    "test/route-share-card.test.mjs",
+    "test/semantic-camera.test.mjs",
+    "test/semantic-flow.test.mjs",
+    "test/semantic-legend-gateway.test.mjs",
+    "test/semantic-lens-browser.test.mjs",
+    "test/semantic-lens.test.mjs",
+    "test/semantic-passport-move-browser.test.mjs",
+    "test/semantic-passport.test.mjs",
+    "test/semantic-radar.test.mjs",
+    "test/semantic-zoom.test.mjs",
+    "test/sequence-column-fit.test.mjs",
+    "test/sequence-header-clearance.test.mjs",
+    "test/sequence-width-review.test.mjs",
+    "test/settled-flow.test.mjs",
+    "test/share-card-export.test.mjs",
+    "test/sidecar-path-length.test.mjs",
+    "test/site-language-continuity.test.mjs",
+    "test/site-language-integration.mjs",
+    "test/skill-metadata.test.mjs",
+    "test/spatial-grid.test.mjs",
+    "test/spread-regression.test.mjs",
+    "test/stable-update-manifest.test.mjs",
+    "test/start-page.test.mjs",
+    "test/toolbar-polish.test.mjs",
+    "test/update-contract.test.mjs",
+    "test/update-notifier.test.mjs",
+    "test/v1-compatibility.test.mjs",
+    "test/validate-next-action.test.mjs",
+    "test/vertical-edge.test.mjs",
+    "test/viewer-camera-browser.test.mjs",
+    "test/viewer-chrome-layout.test.mjs",
+    "test/viewer-identifiers-browser.test.mjs",
+    "test/visual-check.test.mjs",
+    "test/webm-artifact.smoke.mjs",
+    "test/workflow-action-pinning.test.mjs",
+    "test/workflow-compiler-call-contract.test.mjs",
+    "test/workflow-compiler-hard-contract.test.mjs",
+    "test/workflow-compiler.test.mjs",
+    "test/workflow-migration.test.mjs",
+    "test/workflow-routing-clarity.test.mjs",
+    "test/workflow-semantic-contract.test.mjs",
+    "test/workflow-shared-trunks.test.mjs",
+    "test/workflow-vertical-label.test.mjs"
+  ],
+  "added_count": 51,
+  "changed_count": 67,
+  "equal_count": 39,
+  "deployment_decision": "Use complete full tagged Git subtree rather than curated 154-file ZIP; qualify any removal or same-ID native refusal before live mutation.",
+  "full_git_manifest": [
+    {
+      "path": "LICENSE",
+      "sha": "0f9f9397a0496ef63c7d555d36b40c3f932aff84",
+      "bytes": 1102,
+      "mode": "100644"
+    },
+    {
+      "path": "SKILL.md",
+      "sha": "278cbcda543b48440a6e2ea817fc97a01fd722d0",
+      "bytes": 15749,
+      "mode": "100644"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha": "3c15e20a0ac9452d8dac46beb92a672e1973cad4",
+      "bytes": 5248,
+      "mode": "100644"
+    },
+    {
+      "path": "assets/JetBrainsMono-OFL.txt",
+      "sha": "675d198b74b6f10b5ca149e6a21cf06dcc46b676",
+      "bytes": 4398,
+      "mode": "100644"
+    },
+    {
+      "path": "assets/template.html",
+      "sha": "a3014c032c75cb5d43cc201b7b618ae4ca02875f",
+      "bytes": 784815,
+      "mode": "100644"
+    },
+    {
+      "path": "bin/archify.mjs",
+      "sha": "5a32f157b0e53ac5a03a7091e00cdc558b686ee0",
+      "bytes": 275613,
+      "mode": "100755"
+    },
+    {
+      "path": "bin/delivery-update.mjs",
+      "sha": "4f34dbac8726ff7bd9c0089da479646576c73b40",
+      "bytes": 3702,
+      "mode": "100644"
+    },
+    {
+      "path": "bin/finalize.mjs",
+      "sha": "6ec6f64db9cb9402287ca85aec071febd963c805",
+      "bytes": 46683,
+      "mode": "100644"
+    },
+    {
+      "path": "bin/open-artifact.mjs",
+      "sha": "5a042b73919bc59c90dcdf6653317a8d9ee55e03",
+      "bytes": 4144,
+      "mode": "100644"
+    },
+    {
+      "path": "bin/preview.mjs",
+      "sha": "2043a4398d21915763143897a342640d9170bfdc",
+      "bytes": 36566,
+      "mode": "100644"
+    },
+    {
+      "path": "bin/recover-output.mjs",
+      "sha": "9b8426136d86bb42f35ae849a0559359cc99f0b9",
+      "bytes": 1367,
+      "mode": "100644"
+    },
+    {
+      "path": "bin/visual-check.mjs",
+      "sha": "a3b2502eb680f4fe0936cb40b6a6a9719e775c7b",
+      "bytes": 114034,
+      "mode": "100644"
+    },
+    {
+      "path": "brand-marks/README.md",
+      "sha": "83578f6f6cb3d10bc48c3044c46c7b7d46e84be7",
+      "bytes": 1449,
+      "mode": "100644"
+    },
+    {
+      "path": "brand-marks/catalog.json",
+      "sha": "ac5698939b0baba2582e3b65556b1ebdbeea8fe6",
+      "bytes": 14162,
+      "mode": "100644"
+    },
+    {
+      "path": "delta/architecture-delta.mjs",
+      "sha": "dca96ed2ac447d9c0617acddcc4a4d4fe1fae287",
+      "bytes": 78679,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/agent-run.lifecycle.json",
+      "sha": "f2fd14d71fe6f6fde3fdc66ca10f372beffa788d",
+      "bytes": 3260,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/agent-tool-call.workflow.json",
+      "sha": "a46254951451bbef8fca90ef209862929c890958",
+      "bytes": 4939,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/archify-dev-activity.timeline.json",
+      "sha": "d799c85e6c305670fb9307fa3b1fca3c62ccb9b2",
+      "bytes": 4460,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/archify-repository.tree.json",
+      "sha": "923b8ad43b7c346a7c07b2338567f90588151dae",
+      "bytes": 4368,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/async-job-roundtrip.sequence.json",
+      "sha": "d124c700af31c64cef02942114d769e3dc9b1ac8",
+      "bytes": 3766,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/brand-aware-delivery.architecture.json",
+      "sha": "9d841f43732e9f9a448a7aeb61ce245fffe3fddb",
+      "bytes": 2789,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/cache-miss-request.sequence.json",
+      "sha": "4ef2fab5ef81ac82081a6c5a8735806d5380bcbd",
+      "bytes": 3805,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/checkout-platform.base.architecture.json",
+      "sha": "0f4537f43472b92d54a4ccf54845928fdc1e2642",
+      "bytes": 2279,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/checkout-platform.head.architecture.json",
+      "sha": "ba384386eb0d0296cdee8ad5b61f36dc4d50c104",
+      "bytes": 2413,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/checkout-request.waterfall.json",
+      "sha": "d3cb44167b36e4112fa3c1e28f309dca4cd08303",
+      "bytes": 1209,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/class-payment-processors-rendered.html",
+      "sha": "2e5e8b789aeecf1fc0bc94df18a30897eba7adae",
+      "bytes": 852544,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/class-payments-rendered.html",
+      "sha": "a9d0f9191da7e58bdfcc3fb14cd991966dda69cb",
+      "bytes": 818283,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/dataflow-product-analytics.html",
+      "sha": "6e6fd91a6a8b9307f185d6f2f1f828a6b611e9b4",
+      "bytes": 821363,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/deployment-release.lifecycle.json",
+      "sha": "db659ccf3d458d21f1f075d784f5139e43bb686b",
+      "bytes": 4155,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/erd-orders-rendered.html",
+      "sha": "47abf80afca73342e0e94a021e9cee5ca81c4be5",
+      "bytes": 838767,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/event-stream.dataflow.json",
+      "sha": "3f653daa207f4c80081977239ef4d4198a677961",
+      "bytes": 4769,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/example-rebuild.waterfall.json",
+      "sha": "56f2fdc2c1d9a043841513e1c971cbd54f4e1c76",
+      "bytes": 4617,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/holiday-planning.workflow.json",
+      "sha": "60dd6417704fd1ee67bc943a8bf78ca8b0d5b1f2",
+      "bytes": 3019,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/incident-response.workflow.json",
+      "sha": "dac074f3f1be45068098a8c8746a79302e53cd7b",
+      "bytes": 4723,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/lifecycle-agent-run.html",
+      "sha": "3df3fc01a767a791da1e86e37b87aa5377208569",
+      "bytes": 825171,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/locales/de.json",
+      "sha": "7fdebf22b389bc652741ee45966fd88585ed758a",
+      "bytes": 28444,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/locales/fr.json",
+      "sha": "ae02f6318677ade1ffb0266bd019a12ec95f2d5d",
+      "bytes": 29281,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/locales/fr.partial.json",
+      "sha": "4a442c8faba5c12056d02de9fd69e0283f552df3",
+      "bytes": 959,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/locales/it.json",
+      "sha": "57df42adc9408540e7e3d95a9ec15b2a2ce3b7f2",
+      "bytes": 28793,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/locales/ja.json",
+      "sha": "d49ce3a201d7188ccceeb3599e3edc63d9ea4869",
+      "bytes": 32495,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/locales/pt.json",
+      "sha": "166c308917214c4d0428304442eac8fecae443df",
+      "bytes": 28454,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/locales/ru.json",
+      "sha": "8fab5fff47010adc19d311043d81c3c6a15e7b6f",
+      "bytes": 36940,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/orders.erd.json",
+      "sha": "f79065f37029898d5cc88ff68010d12b460a9485",
+      "bytes": 7321,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/payment-incident.timeline.json",
+      "sha": "29d77a08337a9ef89a8f39282883f63e6dd037e4",
+      "bytes": 1445,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/payment-platform.tree.json",
+      "sha": "8eaa590c483b40e67bf152a25db5bdbbc8039d6d",
+      "bytes": 1214,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/payment-processors.class.json",
+      "sha": "3368f6f67ca795154a13037feb677b1a34801a6d",
+      "bytes": 7321,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/payments.class.json",
+      "sha": "9c9daf19d5476f9ee2af884a4b924e8a5c8ee4b8",
+      "bytes": 2828,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/product-analytics.dataflow.json",
+      "sha": "6cc4db67730b242b30d612451824ca4924572f03",
+      "bytes": 5035,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/production-deployment.architecture.json",
+      "sha": "0e4e7ef8533e19d6e840a16774e402f165550212",
+      "bytes": 4734,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/release-delivery.workflow.json",
+      "sha": "09dc8ccf130cc6a313b79e9cff88172e4e492e0f",
+      "bytes": 4510,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/sequence-cache-miss-request.html",
+      "sha": "02844ceb5a52149f0ba6f778a9e0e66a88424900",
+      "bytes": 819076,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/subscription-billing-rendered.html",
+      "sha": "e3af67ede1968ad93fde84261e1379d7c1328580",
+      "bytes": 861720,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/subscription-billing.erd.json",
+      "sha": "ac75e30e94db67bfee8eedab9095e7ba8c18e6b0",
+      "bytes": 11817,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/timeline-archify-dev-activity-rendered.html",
+      "sha": "65f123db254926d26fdc9bfb7bb518848a7cdebb",
+      "bytes": 844018,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/timeline-payment-incident-rendered.html",
+      "sha": "06cb12f8168607bd98104238f07eff763b298506",
+      "bytes": 811605,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/tree-archify-repository-rendered.html",
+      "sha": "eec745d164b3004cba16c2f7b65f7d45c346adb3",
+      "bytes": 854868,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/tree-payment-platform-rendered.html",
+      "sha": "e359c769152e39b745c9c956762c061946cb4788",
+      "bytes": 817227,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/waterfall-checkout-request-rendered.html",
+      "sha": "6c94d1094ae056a5617d272e0740014d114c212b",
+      "bytes": 810894,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/waterfall-example-rebuild-rendered.html",
+      "sha": "8a02e13feaea1d1712c5276d2b81798b96844070",
+      "bytes": 840712,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/web-app-rendered.html",
+      "sha": "07da25e6e14e0cb30022e3eb551644e6e2050322",
+      "bytes": 823705,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/web-app.architecture.json",
+      "sha": "f370a41262113cdce1d1376efc0b32235c16f58f",
+      "bytes": 3197,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/workflow-agent-tool-call-rendered.html",
+      "sha": "2c8313de0d8e52f5dc54acc9f4e246196304ab5e",
+      "bytes": 828788,
+      "mode": "100644"
+    },
+    {
+      "path": "locales/README.md",
+      "sha": "139c40b9c5bb0e10d7f023d04392b42dce792a54",
+      "bytes": 1717,
+      "mode": "100644"
+    },
+    {
+      "path": "locales/en.json",
+      "sha": "ce8c4c72cef31df683590d544327d8a3e1512052",
+      "bytes": 27386,
+      "mode": "100644"
+    },
+    {
+      "path": "locales/es.json",
+      "sha": "85bf4dcee4ab94decc6368b978f74ab07a0b049f",
+      "bytes": 29504,
+      "mode": "100644"
+    },
+    {
+      "path": "locales/ko.json",
+      "sha": "38c14e32676f4d5d85b0511a342d358c75ea328c",
+      "bytes": 30852,
+      "mode": "100644"
+    },
+    {
+      "path": "locales/manifest.json",
+      "sha": "e6fd1186fc2c46f198bb2249738847803abd3a1a",
+      "bytes": 250,
+      "mode": "100644"
+    },
+    {
+      "path": "locales/zh-CN.json",
+      "sha": "c78685837cbcbf78a7f9613ce74b6a198c1f9fec",
+      "bytes": 27080,
+      "mode": "100644"
+    },
+    {
+      "path": "locales/zh-TW.json",
+      "sha": "f4bad2942e1ada0f8015843cb7f2159d97c91245",
+      "bytes": 27147,
+      "mode": "100644"
+    },
+    {
+      "path": "migrations/workflow-v2.mjs",
+      "sha": "e9731fcd4c94d9217c4945980ca808dc40938c59",
+      "bytes": 9204,
+      "mode": "100644"
+    },
+    {
+      "path": "package-lock.json",
+      "sha": "0fc4574081d674fd7357e40e6dc44631cef9ddca",
+      "bytes": 3225,
+      "mode": "100644"
+    },
+    {
+      "path": "package.json",
+      "sha": "a2e574ceef64e66a174b70312cdf09906b7959e6",
+      "bytes": 1478,
+      "mode": "100644"
+    },
+    {
+      "path": "recipes/scenarios.mjs",
+      "sha": "1f082fc91d0fafc382c4eb73211db971d4e9bf96",
+      "bytes": 41520,
+      "mode": "100644"
+    },
+    {
+      "path": "references/architecture-layout-repair.md",
+      "sha": "d7792cff9de3b6b462b1feab78347f97c2d45e2d",
+      "bytes": 4449,
+      "mode": "100644"
+    },
+    {
+      "path": "references/authoring-contract.md",
+      "sha": "3e4ffb63ab68a585a50e1edd4a6f9fb59c876451",
+      "bytes": 42743,
+      "mode": "100644"
+    },
+    {
+      "path": "references/authoring-defaults.md",
+      "sha": "1ab438af9b266857a0d8f932e32bcf808cd20d59",
+      "bytes": 12856,
+      "mode": "100644"
+    },
+    {
+      "path": "references/brand-marks.md",
+      "sha": "d8369e0dd1cca6765c1569cebf52166f6f7c2630",
+      "bytes": 5771,
+      "mode": "100644"
+    },
+    {
+      "path": "references/delivery-contract.md",
+      "sha": "ddab4e8b214cbbddbc9b064e6ee1b780500fa1df",
+      "bytes": 47704,
+      "mode": "100644"
+    },
+    {
+      "path": "references/repository-authoring.md",
+      "sha": "38d06a6173042da3557e4d447330a7c3a56ad60c",
+      "bytes": 8004,
+      "mode": "100644"
+    },
+    {
+      "path": "references/update-awareness.md",
+      "sha": "4f11feb764ba4d1ccb58c65adf0b69e804707ac5",
+      "bytes": 1358,
+      "mode": "100644"
+    },
+    {
+      "path": "references/viewer-runtime.md",
+      "sha": "ea150622eb057534c7ccc7608c8f661ddc13a378",
+      "bytes": 5692,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/architecture/grid.mjs",
+      "sha": "807a1b860f531bab0ee217af19e6887fbbade398",
+      "bytes": 2071,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/architecture/labels.mjs",
+      "sha": "6f0076b10c1d7163d215f3c0f1ebff8e671bf6e2",
+      "bytes": 155,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/architecture/render-architecture.mjs",
+      "sha": "8269df98b54d55c1ecce3027a51e323bc24e04b9",
+      "bytes": 58551,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/architecture/routing.mjs",
+      "sha": "31c86024dad4854f78c32fdfde078081ca9456b1",
+      "bytes": 74482,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/class/README.md",
+      "sha": "efaea675ab7fb46b9042b63c9f25274bc1325a23",
+      "bytes": 6781,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/class/render-class.mjs",
+      "sha": "58705d95cbae41f700e1614f04587bbcaa99faa1",
+      "bytes": 53567,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/dataflow/README.md",
+      "sha": "6388fcbbb1b51ea2628d62eeee31a633885b905b",
+      "bytes": 9193,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/dataflow/dataflow-compiler.mjs",
+      "sha": "753829eb2515e8ac6a30437c603eac1f71ecc8a2",
+      "bytes": 91209,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/dataflow/joint-label-routing.mjs",
+      "sha": "1954204aa1bcdff97837b09a0c7ce534bb35f445",
+      "bytes": 10827,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/dataflow/label-capacity.mjs",
+      "sha": "a7d4246e181e4cfbbc09cb77fa291d65ef2a72e7",
+      "bytes": 4454,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/dataflow/render-dataflow.mjs",
+      "sha": "fe9fc1443b697809f6aa72b7bdcad6f6034968cf",
+      "bytes": 960,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/erd/README.md",
+      "sha": "295b1684e5b51a4e6f1d68474289a86829f27ab3",
+      "bytes": 14040,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/erd/grid.mjs",
+      "sha": "3233d2934aaccb7c5b7bb02ad8908f39069cf541",
+      "bytes": 7038,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/erd/render-erd.mjs",
+      "sha": "f405cc5e1a0583b64447dc6fc42d70977a309d84",
+      "bytes": 79012,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/lifecycle/README.md",
+      "sha": "397d169c86ddeee00fc8b790b552cf6b3d4ec956",
+      "bytes": 6167,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/lifecycle/render-lifecycle.mjs",
+      "sha": "2d948b7d196d61b1deaeea2c988e182eca17dc91",
+      "bytes": 61373,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/sequence/README.md",
+      "sha": "27f778eb3694bb5780deb94419f81bd4fc177465",
+      "bytes": 8667,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/sequence/render-sequence.mjs",
+      "sha": "34c6d4e918ce742f5bbe6f82ceb9013a60725344",
+      "bytes": 57144,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/atomic-output.mjs",
+      "sha": "8895d70d9d524394d6db375755977421bd39e20b",
+      "bytes": 70372,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/automatic-labels.mjs",
+      "sha": "85b1bd17f4b1cb0fd759bf40d0ed1022210167eb",
+      "bytes": 14771,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/brand-marks.mjs",
+      "sha": "869feaef416a163fb82e2ad7bbd825a343f10745",
+      "bytes": 28938,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/cli.mjs",
+      "sha": "c09d714cc5e6f0be3628babfe3d1e01d26097c24",
+      "bytes": 18931,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/desktop-readability.mjs",
+      "sha": "d4d1d0ec5bee5c4b1062c7a108c6bbab41ac74bf",
+      "bytes": 6929,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/diagnostics.mjs",
+      "sha": "9fbd25d557f47f64b142b2d5393ee921d6f337cd",
+      "bytes": 8272,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/engineering-profiles.mjs",
+      "sha": "76e3166aa19cbd23cc2187f16b0c120280ef4d48",
+      "bytes": 6936,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/generated-brand-marks.mjs",
+      "sha": "69dbb7c1c290f28620705486ecacba4d2184f634",
+      "bytes": 163612,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/generated-validators.mjs",
+      "sha": "83576f85da81729dfe831214d35dbf231e72f6e6",
+      "bytes": 842919,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/geometry.mjs",
+      "sha": "2568540140f1964307d7dbe3a1619c3f6d315339",
+      "bytes": 89929,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/i18n.mjs",
+      "sha": "6eee0b506c4c05f5ec144b24d56c1ea557fcf812",
+      "bytes": 13869,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/layout-report.mjs",
+      "sha": "6043316d5e4a6754d0af6975db7bf55e7d0a197d",
+      "bytes": 1587,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/legend.mjs",
+      "sha": "13bf15e9eb8335e3c053ee4b30d7f348e49ec34d",
+      "bytes": 9225,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/node-card-style.mjs",
+      "sha": "f3446ad0d7e2036e1671e9734a748c7ae1faad29",
+      "bytes": 2470,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/output-path.mjs",
+      "sha": "372249d628f400a76951d0178cc88a20c062687c",
+      "bytes": 19029,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/owned-temp-directory.mjs",
+      "sha": "cc910f094828fac6beb150d40f6af4a3bdf71ebd",
+      "bytes": 3198,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/path-semantics.mjs",
+      "sha": "59dc039c1737122b0fd116f40a51155cf267ffd8",
+      "bytes": 32406,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/portable-path.mjs",
+      "sha": "e9f8df9dbf097a165cdde67cba9d60b96553294d",
+      "bytes": 12543,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/repository-evidence.mjs",
+      "sha": "a25b99d800eb4c66c026f6510a9780471670bffb",
+      "bytes": 20248,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/repository-location.mjs",
+      "sha": "7a36226d2144cdbe0ded72e2bfb192c0e209771f",
+      "bytes": 4349,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/route-quality.mjs",
+      "sha": "01f585f7c3b9f71285172ab8dc02305c6b04798c",
+      "bytes": 26944,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/sidecar-path.mjs",
+      "sha": "32e73601f9f05d4ff0e5fbd432dd5ebabfe8a0c4",
+      "bytes": 1269,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/spatial-grid.mjs",
+      "sha": "d2eb43961110be72a34d92804299de60e6d03126",
+      "bytes": 2440,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/svg-path-analysis.mjs",
+      "sha": "e77c2b691a86850e8bdad3c4c01070fd46822ed3",
+      "bytes": 5429,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/text-fit.mjs",
+      "sha": "860356a4c9709af3175e4f6e51393c772b0e8616",
+      "bytes": 5195,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/utils.mjs",
+      "sha": "81c1249387ef479be33599e0b2b40d24fc824c4f",
+      "bytes": 12972,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/shared/validator.mjs",
+      "sha": "ad0a331c3d69024096ecf77a3a2baf1c569ce9ce",
+      "bytes": 3336,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/timeline/README.md",
+      "sha": "392996b0bda7dde5db54010153513e6f06af3f39",
+      "bytes": 3262,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/timeline/render-timeline.mjs",
+      "sha": "899998566534b9e90b928dcc7588f3273c7e9345",
+      "bytes": 29343,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/tree/README.md",
+      "sha": "87b1b9ade6baf73bbb03ab3dfd3f697aaf4dd9a8",
+      "bytes": 4255,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/tree/render-tree.mjs",
+      "sha": "2fd00e1e0570674be2298aed1f72c86cfee38b12",
+      "bytes": 30666,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/waterfall/README.md",
+      "sha": "410f9bf6f8b2c780cb7c5f7c4a5a3b3824f1d871",
+      "bytes": 3501,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/waterfall/render-waterfall.mjs",
+      "sha": "826d6403e464ded6a50351e0921049907f7109e8",
+      "bytes": 20983,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/workflow/README.md",
+      "sha": "5c1d370be961539a9454377f5d90eab7b834f6cf",
+      "bytes": 17355,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/workflow/render-workflow.mjs",
+      "sha": "1030238a24fe624b87481e3d316412348714e23c",
+      "bytes": 1654,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/workflow/workflow-compiler.mjs",
+      "sha": "df754514ac805132c0db275205639ec51322ea46",
+      "bytes": 250196,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/workflow/workflow-migration-geometry.mjs",
+      "sha": "0c9a263fb70ce3735c2ba49dd83f6cb386cb6c55",
+      "bytes": 6086,
+      "mode": "100644"
+    },
+    {
+      "path": "renderers/workflow/workflow-placement-repair.mjs",
+      "sha": "ff43b50d0666fb434d75058fcddfdc9552e0da74",
+      "bytes": 4762,
+      "mode": "100644"
+    },
+    {
+      "path": "schemas/README.md",
+      "sha": "d3d2981141b7aac834d9d2444f09f2e62859000b",
+      "bytes": 15043,
+      "mode": "100644"
+    },
+    {
+      "path": "schemas/architecture.schema.json",
+      "sha": "5fe3b8ecec4c76b7229bef83a13cb170fcc3fed5",
+      "bytes": 6024,
+      "mode": "100644"
+    },
+    {
+      "path": "schemas/class.schema.json",
+      "sha": "2ef8b84266fe98dc4b1b1a04b828cf343f7a18bf",
+      "bytes": 8120,
+      "mode": "100644"
+    },
+    {
+      "path": "schemas/common.schema.json",
+      "sha": "a8a0ccc19b6392b3a78435abc2afbde9889ae3b2",
+      "bytes": 5785,
+      "mode": "100644"
+    },
+    {
+      "path": "schemas/dataflow.schema.json",
+      "sha": "4d8eecf5d8ae87b3d84d8a4ac3065764d32976b7",
+      "bytes": 6320,
+      "mode": "100644"
+    },
+    {
+      "path": "schemas/erd.schema.json",
+      "sha": "0153501ebb7f8032c67e4fe65c060c7f6a55404e",
+      "bytes": 9329,
+      "mode": "100644"
+    },
+    {
+      "path": "schemas/lifecycle.schema.json",
+      "sha": "9fc20bc689dd12c91f6eb899e8457220599b045c",
+      "bytes": 5342,
+      "mode": "100644"
+    },
+    {
+      "path": "schemas/sequence.schema.json",
+      "sha": "abda525d72a0332e909bd8d77a08530c5e9bbcd5",
+      "bytes": 6178,
+      "mode": "100644"
+    },
+    {
+      "path": "schemas/timeline.schema.json",
+      "sha": "7cc4b7ce168ac7ee5e058d22383a5a4388b94db4",
+      "bytes": 3951,
+      "mode": "100644"
+    },
+    {
+      "path": "schemas/tree.schema.json",
+      "sha": "05106a1c2f945c44c15111fb0994f912f0bf865c",
+      "bytes": 3172,
+      "mode": "100644"
+    },
+    {
+      "path": "schemas/waterfall.schema.json",
+      "sha": "f6a37397d83dba739b273f6ffba0f1df3129203c",
+      "bytes": 3526,
+      "mode": "100644"
+    },
+    {
+      "path": "schemas/workflow.schema.json",
+      "sha": "dad1457f275645ba441157de52e28f126744d929",
+      "bytes": 10165,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/check-render-output.mjs",
+      "sha": "b74a5e6e006be2214ade47645cb670a9de9677c5",
+      "bytes": 68209,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/check-update.mjs",
+      "sha": "053d866bc245ae50ce958f1d033e12bdb89b1034",
+      "bytes": 59247,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/delivery-update-child.mjs",
+      "sha": "7c998f0ab32dd0720cb92ea60a81050481b15043",
+      "bytes": 1296,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/generate-brand-marks.mjs",
+      "sha": "73490babbbbde02ffd6f657ab9edb5538bee5cca",
+      "bytes": 5136,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/generate-validators.mjs",
+      "sha": "f04db9003ab31c1e759243b0194afea3a956477e",
+      "bytes": 4159,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/render-examples.mjs",
+      "sha": "78b7ef1bc1c7909429ddb31520d5fa4ea0050488",
+      "bytes": 2024,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/update-contract.mjs",
+      "sha": "527ae8a9b50646242278ab74cb7bb7e6aafe64c3",
+      "bytes": 6750,
+      "mode": "100644"
+    },
+    {
+      "path": "skill-release.json",
+      "sha": "1c20201988c2c27d62b1fde76c2f647f23a92467",
+      "bytes": 260,
+      "mode": "100644"
+    }
+  ]
+}
