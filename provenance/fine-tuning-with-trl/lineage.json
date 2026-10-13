@@ -129,7 +129,16 @@
     "publisher_formatting": false,
     "same_id_native_update": true,
     "current_native_complete_markdown_equal": true,
-    "distribution_binding": "Pending signed publication, complete remote verification and no-force original binding.",
+    "distribution_binding": {
+      "type": "git",
+      "url": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/fine-tuning-with-trl",
+      "selected_branch": null,
+      "recorded_native_revision": "3b6683bc0547c01b6b15b17420dd3ae9acbf3630",
+      "source_revision_not_user_pin": true,
+      "no_force_content_identical": true,
+      "original_same_ID": true
+    },
     "current_consumer_choices": []
   },
   "runtime_acceptance": {
@@ -141,6 +150,8 @@
     "useful_model_task": false,
     "runtime_examples": false,
     "dependencies_installed": false,
-    "scope": "Task-specific policy, native delegation, training hardware/API compatibility and natural triggering require separate actual-consumer qualification. This source completion does not establish runtime use."
+    "scope": "Task-specific policy, native delegation, training hardware/API compatibility and natural triggering require separate actual-consumer qualification. This source completion does not establish runtime use.",
+    "native_backup_commit": "e50ad2e322e5f76962dd183b681d88aa3d928e9a",
+    "full_native_backup_readback": true
   }
 }

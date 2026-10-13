@@ -1814,10 +1814,24 @@ remain unchanged. No example, model, dependency, new deployment, source-row edit
 vendor patch or publisher formatting occurred. The original import/update/Git
 rollback journey is reused at its unchanged runtime and inputs, not rerun.
 
-Signed source publication/readback, four content-identical no-force Git bindings,
-the affected recovery-map source rows, original backup/readback and exact owned
-workspace cleanup remain the next actions in this active batch. Complete
-decisions and native evidence: [four-source receipt](skill-stack-doctor/native-four-remaining-complete-sources-20261013.json).
+Signed source `3b6683bc0547c01b6b15b17420dd3ae9acbf3630` passed full remote
+readback: all 3,979 tree/archive leaves and all 50 changed complete bodies match.
+The four original no-force `set-source` previews/applications preserve the same
+IDs and report `content_changed=false`; only their four existing recovery-map
+source objects changed. Original native backup
+`e50ad2e322e5f76962dd183b681d88aa3d928e9a` /
+`sm-v-20261013-001352-e50ad2e` passed all 2,926 remote leaves and 13 changed full
+bodies. Its unchanged device identity remains unsigned. Current source counts
+are 238 Git, 45 imports and two separately owned local packages; 86 of 131
+manual imports now have qualified complete maintained sources/notices.
+
+The native backup scan retained two unchanged, redacted generic-api-key matches
+on public executable-digest metadata. Both current exact values match the
+previously accepted original AIGW `v0.3.1` binary evidence. No credential read,
+global ignore, unchanged retry or zero-finding claim was used. Exact owned
+workspace cleanup follows full receipt publication and its declared no-follow
+manifest; original native full reads and all unaffected state remain accepted.
+Complete decisions and native evidence: [four-source receipt](skill-stack-doctor/native-four-remaining-complete-sources-20261013.json).
 GUI use, natural triggering, useful model tasks and the whole workstation goal
 remain separate and incomplete; source counts cannot close those requirements.
 
