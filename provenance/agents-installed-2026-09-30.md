@@ -19,6 +19,10 @@ is a complete publisher reference and remains untouched. This is source-native
 formatting acceptance, not universal loaded-rule or consumer-task acceptance.
 The [complete width transaction](skill-stack-doctor/native-format-width-100-20261013.json)
 owns original failures, preimages, complete results, publication and exact cleanup.
+Signed source `3c9c0dd3961d83bb98e3dbbe5f17d2b40105eaf1` has all 4,539 remote leaf
+identities/modes and five changed full bodies independently equal. The exact
+owned stage is absent after full retained-body/hash/mode/owner and no-holder
+checks; native library backup HEAD and all Agent selections remain unchanged.
 
 On 12 October, the human confirmed that the 131 newly imported Manager packages
 were their own GUI operation. Root now accepts complete parity of all 613 files,
