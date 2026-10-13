@@ -274,8 +274,17 @@ Hallmark needs no package mutation. All 285 IDs and 283 unrelated complete packa
 manifests/native rows remain preserved. [Complete immutable source and native
 notice evidence](skill-stack-doctor/native-three-direct-publisher-lineage-20261013.json)
 keeps primary provenance distinct from vendor endorsement, useful-task quality
-and natural triggering. Signed publication, no-force notice distribution bindings,
-the preserved AI SDK fixed ref, recovery-map/backup and exact cleanup remain open.
+and natural triggering. Signed source `0d1bd060aaa137717f4799219500a4b3d4012c9d`
+has all 4,090 remote leaf identities/modes and 32 affected complete paths verified
+equal. Both original no-force same-ID notice distribution bindings and full native
+reads passed. The signed `skills-source-ai-sdk-7.0.128-notices-2026-10-13` ref
+preserves AI SDK's original complete frozen content; its local signature and
+remote tag/commit identity are verified. Only two selected recovery source rows
+and derived source fields changed; every ID, choice and all 751 links remain
+preserved. Original backup `dbca29a7f67fd66949a7b536ea296a8455771439`, snapshot
+`sm-v-20261013-030441-dbca29a`, has all 2,939 remote leaves/modes and six complete
+affected paths equal with device identity and clean native state preserved.
+Evidence/closeout publication and exact owned workspace cleanup remain pending.
 
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
