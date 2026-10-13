@@ -50,7 +50,7 @@
     "repository": "NousResearch/hermes-agent",
     "stable_tag": "v0.21.7",
     "commit": "71d34bad1045610252eda02ee79549436896e784",
-    "tree": "71d34bad1045610252eda02ee79549436896e784",
+    "tree": "c22e626f5a5edd11174ba8ae2ade4080932c0080",
     "annotated_tag_chain": [
       "00f69310e29c24dfd7c6bb258b0a2337d3455d79"
     ],
@@ -343,7 +343,7 @@
   "source_publication": {
     "observed_at_utc": "2026-10-13T01:01:21.779536+00:00",
     "commit": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
-    "tree": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
+    "tree": "b2a20a0b2882415c1fd599f849a87f47aebf00e6",
     "signed_commit_verified": true,
     "all_remote_leaf_identities_modes_equal": true,
     "leaf_count": 4009,
@@ -796,7 +796,8 @@
       "full_archive_qualification_reused": true,
       "all_unchanged_immutable_blob_ids_modes_equal": true
     },
-    "whole_goal_complete": false
+    "whole_goal_complete": false,
+    "tree": "02434ad1fe62d71355ae4c01bb08ba94a1522b72"
   },
   "native_backup_redacted_scan_qualification": {
     "observed_at_utc": "2026-10-13T01:05:01.877921+00:00",
@@ -9282,7 +9283,7 @@
   "source_evidence_publication": {
     "observed_at_utc": "2026-10-13T01:10:32.097152+00:00",
     "commit": "b93ce2eaf0ac4433069e7a8e2c3ed673f47c4848",
-    "tree": "b93ce2eaf0ac4433069e7a8e2c3ed673f47c4848",
+    "tree": "d8f3402eeb7c3a554dcdb81cdbfaeb2ac4f525de",
     "signed_remote_verified": true,
     "remote_main_equal": true,
     "all_4010_leaf_identities_modes_equal": true,
@@ -9474,5 +9475,74 @@
     "caller_correction": "The original scan was correct. A caller also counted the already-redacted prior scan record as a third signature record; filter by the two original verify-commit paths, not a text search. Failed assertion is retained.",
     "classification": "Two original public ED25519 signing-key fingerprints, not secrets. Preserve complete original scan exit one and findings; no global ignore or zero-finding claim.",
     "no_credentials_private_key_or_secret_hash_access": true
+  },
+  "root_tree_metadata_correction": {
+    "observed_at_utc": "2026-10-13T01:15:57.531362+00:00",
+    "previous_mislabeled_tree_fields": {
+      "primary": "71d34bad1045610252eda02ee79549436896e784",
+      "source_content": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
+      "source_evidence": "b93ce2eaf0ac4433069e7a8e2c3ed673f47c4848"
+    },
+    "facts": "The official tree endpoint invoked with a commitish echoed that commit identity in its response sha. Leaf IDs/modes/full-body comparisons were valid, but the caller mislabeled response sha as root-tree identity. Resolve commit.tree.sha and native commit^{tree}; raw original responses and acceptance records remain immutable, corrected forward only.",
+    "corrected_root_tree_metadata": {
+      "primary": {
+        "repository": "NousResearch/hermes-agent",
+        "commit": "71d34bad1045610252eda02ee79549436896e784",
+        "root_tree": "c22e626f5a5edd11174ba8ae2ade4080932c0080",
+        "official_commit_metadata_tree_equal_native": true,
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/NousResearch/hermes-agent/git/commits/71d34bad1045610252eda02ee79549436896e784"
+        ],
+        "exit_code": 0,
+        "complete_public_response": "{\"sha\":\"71d34bad1045610252eda02ee79549436896e784\",\"node_id\":\"C_kwDOPRF1G9oAKDcxZDM0YmFkMTA0NTYxMDI1MmVkYTAyZWU3OTU0OTQzNjg5NmU3ODQ\",\"url\":\"https://api.github.com/repos/NousResearch/hermes-agent/git/commits/71d34bad1045610252eda02ee79549436896e784\",\"html_url\":\"https://github.com/NousResearch/hermes-agent/commit/71d34bad1045610252eda02ee79549436896e784\",\"author\":{\"name\":\"Teknium\",\"email\":\"127238744+teknium1@users.noreply.github.com\",\"date\":\"2026-10-12T03:08:03Z\"},\"committer\":{\"name\":\"Teknium\",\"email\":\"127238744+teknium1@users.noreply.github.com\",\"date\":\"2026-10-12T03:17:10Z\"},\"tree\":{\"sha\":\"c22e626f5a5edd11174ba8ae2ade4080932c0080\",\"url\":\"https://api.github.com/repos/NousResearch/hermes-agent/git/trees/c22e626f5a5edd11174ba8ae2ade4080932c0080\"},\"message\":\"fix(release): the builds-table render gets its R2 credentials and cannot block the release\\n\\nFollowing the env fix: render-builds-table.py also lists the archive\\nand writes the tag and channel pages on R2, so the step needs the R2\\ncredentials too, or the next run dies one line later. The table is\\npresentation, so the step is continue-on-error: a render failure warns,\\nand 'Stable release is green' still publishes.\",\"parents\":[{\"sha\":\"0e5b323fddb6ae531b4e0345a0a785c7c7a138b6\",\"url\":\"https://api.github.com/repos/NousResearch/hermes-agent/git/commits/0e5b323fddb6ae531b4e0345a0a785c7c7a138b6\",\"html_url\":\"https://github.com/NousResearch/hermes-agent/commit/0e5b323fddb6ae531b4e0345a0a785c7c7a138b6\"}],\"verification\":{\"verified\":false,\"reason\":\"unsigned\",\"signature\":null,\"payload\":null,\"verified_at\":null}}",
+        "complete_stderr": ""
+      },
+      "source_content": {
+        "repository": "HengYangDS/personal-agent-skills",
+        "commit": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
+        "root_tree": "b2a20a0b2882415c1fd599f849a87f47aebf00e6",
+        "official_commit_metadata_tree_equal_native": true,
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/commits/ba6cf633fdb96c808b6d450b8aae797d63fc5117"
+        ],
+        "exit_code": 0,
+        "complete_public_response": "{\"sha\":\"ba6cf633fdb96c808b6d450b8aae797d63fc5117\",\"node_id\":\"C_kwDOUu_azdoAKGJhNmNmNjMzZmRiOTZjODA4YjZkNDUwYjhhYWU3OTdkNjNmYzUxMTc\",\"url\":\"https://api.github.com/repos/HengYangDS/personal-agent-skills/git/commits/ba6cf633fdb96c808b6d450b8aae797d63fc5117\",\"html_url\":\"https://github.com/HengYangDS/personal-agent-skills/commit/ba6cf633fdb96c808b6d450b8aae797d63fc5117\",\"author\":{\"name\":\"HengYang\",\"email\":\"hengyang.2003@tsinghua.org.cn\",\"date\":\"2026-10-13T00:59:39Z\"},\"committer\":{\"name\":\"HengYang\",\"email\":\"hengyang.2003@tsinghua.org.cn\",\"date\":\"2026-10-13T00:59:39Z\"},\"tree\":{\"sha\":\"b2a20a0b2882415c1fd599f849a87f47aebf00e6\",\"url\":\"https://api.github.com/repos/HengYangDS/personal-agent-skills/git/trees/b2a20a0b2882415c1fd599f849a87f47aebf00e6\"},\"message\":\"Preserve five full Hermes skill sources and original notices with unchanged selections\",\"parents\":[{\"sha\":\"5dc15dc35144b6da068c7f27596d68e58630ab13\",\"url\":\"https://api.github.com/repos/HengYangDS/personal-agent-skills/git/commits/5dc15dc35144b6da068c7f27596d68e58630ab13\",\"html_url\":\"https://github.com/HengYangDS/personal-agent-skills/commit/5dc15dc35144b6da068c7f27596d68e58630ab13\"}],\"verification\":{\"verified\":true,\"reason\":\"valid\",\"signature\":\"-----BEGIN SSH SIGNATURE-----\\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgbVKLoi6Dao+K0ON0ZawD5MTSOg\\nQ/5nnteMY3s9c7lYsAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\\nAAAAQL75X7KYQAhkVMNr0sCDBbRuA85DD1xzGJjrL9zSmlj/ZpH8JGJYBCEydwT0rt39l4\\n7p128GWlJyky5nqN8uOQM=\\n-----END SSH SIGNATURE-----\",\"payload\":\"tree b2a20a0b2882415c1fd599f849a87f47aebf00e6\\nparent 5dc15dc35144b6da068c7f27596d68e58630ab13\\nauthor HengYang <hengyang.2003@tsinghua.org.cn> 1791853179 +0800\\ncommitter HengYang <hengyang.2003@tsinghua.org.cn> 1791853179 +0800\\n\\nPreserve five full Hermes skill sources and original notices with unchanged selections\\n\",\"verified_at\":\"2026-10-13T01:00:18Z\"}}",
+        "complete_stderr": ""
+      },
+      "source_evidence": {
+        "repository": "HengYangDS/personal-agent-skills",
+        "commit": "b93ce2eaf0ac4433069e7a8e2c3ed673f47c4848",
+        "root_tree": "d8f3402eeb7c3a554dcdb81cdbfaeb2ac4f525de",
+        "official_commit_metadata_tree_equal_native": true,
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/commits/b93ce2eaf0ac4433069e7a8e2c3ed673f47c4848"
+        ],
+        "exit_code": 0,
+        "complete_public_response": "{\"sha\":\"b93ce2eaf0ac4433069e7a8e2c3ed673f47c4848\",\"node_id\":\"C_kwDOUu_azdoAKGI5M2NlMmVhZjBhYzQ0MzMwNjllN2E4ZTJjM2VkNjczZjQ3YzQ4NDg\",\"url\":\"https://api.github.com/repos/HengYangDS/personal-agent-skills/git/commits/b93ce2eaf0ac4433069e7a8e2c3ed673f47c4848\",\"html_url\":\"https://github.com/HengYangDS/personal-agent-skills/commit/b93ce2eaf0ac4433069e7a8e2c3ed673f47c4848\",\"author\":{\"name\":\"HengYang\",\"email\":\"hengyang.2003@tsinghua.org.cn\",\"date\":\"2026-10-13T01:09:55Z\"},\"committer\":{\"name\":\"HengYang\",\"email\":\"hengyang.2003@tsinghua.org.cn\",\"date\":\"2026-10-13T01:09:55Z\"},\"tree\":{\"sha\":\"d8f3402eeb7c3a554dcdb81cdbfaeb2ac4f525de\",\"url\":\"https://api.github.com/repos/HengYangDS/personal-agent-skills/git/trees/d8f3402eeb7c3a554dcdb81cdbfaeb2ac4f525de\"},\"message\":\"Record complete five-skill source and native backup acceptance with preserved manual choices\",\"parents\":[{\"sha\":\"ba6cf633fdb96c808b6d450b8aae797d63fc5117\",\"url\":\"https://api.github.com/repos/HengYangDS/personal-agent-skills/git/commits/ba6cf633fdb96c808b6d450b8aae797d63fc5117\",\"html_url\":\"https://github.com/HengYangDS/personal-agent-skills/commit/ba6cf633fdb96c808b6d450b8aae797d63fc5117\"}],\"verification\":{\"verified\":true,\"reason\":\"valid\",\"signature\":\"-----BEGIN SSH SIGNATURE-----\\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgbVKLoi6Dao+K0ON0ZawD5MTSOg\\nQ/5nnteMY3s9c7lYsAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\\nAAAAQLmnqd4w8xqcM599ohglvZbrehE8PuviROdfzM/uN7A+vFJLLKqWdDLrY9GOFD0q8O\\n9K1HaoPiOEtVsDOtvliww=\\n-----END SSH SIGNATURE-----\",\"payload\":\"tree d8f3402eeb7c3a554dcdb81cdbfaeb2ac4f525de\\nparent ba6cf633fdb96c808b6d450b8aae797d63fc5117\\nauthor HengYang <hengyang.2003@tsinghua.org.cn> 1791853795 +0800\\ncommitter HengYang <hengyang.2003@tsinghua.org.cn> 1791853795 +0800\\n\\nRecord complete five-skill source and native backup acceptance with preserved manual choices\\n\",\"verified_at\":\"2026-10-13T01:10:22Z\"}}",
+        "complete_stderr": ""
+      },
+      "library_backup": {
+        "repository": "HengYangDS/personal-agent-skills-library",
+        "commit": "26b6980961b16e6f0f8c384a4ac130b662075ac1",
+        "root_tree": "02434ad1fe62d71355ae4c01bb08ba94a1522b72",
+        "official_commit_metadata_tree_equal_native": true,
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills-library/git/commits/26b6980961b16e6f0f8c384a4ac130b662075ac1"
+        ],
+        "exit_code": 0,
+        "complete_public_response": "{\"sha\":\"26b6980961b16e6f0f8c384a4ac130b662075ac1\",\"node_id\":\"C_kwDOUu_gEdoAKDI2YjY5ODA5NjFiMTZlNmYwZjhjMzg0YTRhYzEzMGI2NjIwNzVhYzE\",\"url\":\"https://api.github.com/repos/HengYangDS/personal-agent-skills-library/git/commits/26b6980961b16e6f0f8c384a4ac130b662075ac1\",\"html_url\":\"https://github.com/HengYangDS/personal-agent-skills-library/commit/26b6980961b16e6f0f8c384a4ac130b662075ac1\",\"author\":{\"name\":\"yheng-macbook-pro\",\"email\":\"yheng-macbook-pro@skills-manager.local\",\"date\":\"2026-10-13T01:05:16Z\"},\"committer\":{\"name\":\"yheng-macbook-pro\",\"email\":\"yheng-macbook-pro@skills-manager.local\",\"date\":\"2026-10-13T01:05:16Z\"},\"tree\":{\"sha\":\"02434ad1fe62d71355ae4c01bb08ba94a1522b72\",\"url\":\"https://api.github.com/repos/HengYangDS/personal-agent-skills-library/git/trees/02434ad1fe62d71355ae4c01bb08ba94a1522b72\"},\"message\":\"Backup five complete Hermes skill distributions and original notices; preserve manual choices\\n\\nSkills-Manager-Protocol: 2\",\"parents\":[{\"sha\":\"e50ad2e322e5f76962dd183b681d88aa3d928e9a\",\"url\":\"https://api.github.com/repos/HengYangDS/personal-agent-skills-library/git/commits/e50ad2e322e5f76962dd183b681d88aa3d928e9a\",\"html_url\":\"https://github.com/HengYangDS/personal-agent-skills-library/commit/e50ad2e322e5f76962dd183b681d88aa3d928e9a\"}],\"verification\":{\"verified\":false,\"reason\":\"unsigned\",\"signature\":null,\"payload\":null,\"verified_at\":null}}",
+        "complete_stderr": ""
+      }
+    },
+    "no_source_package_content_models_bindings_selections_or_native_runtime_change": true,
+    "original_leaf_full_body_acceptance_still_valid": true
   }
 }
