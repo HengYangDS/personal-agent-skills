@@ -212,8 +212,13 @@ originals are updates, not proven local short-card damage or local authorship.
 Complete predecessors and source lineages are preserved. All 285 IDs, 723
 explicit deployment pairs, 748 literal links and 280 unrelated complete package
 manifests/choices remain equal. All five packages retain zero preset/deployment
-choices. Signed publication, native no-force Git binding, backup/readback and
-this batch's exact housekeeping remain pending. Source restoration does not
+choices. Signed source `ba6cf633fdb96c808b6d450b8aae797d63fc5117` has all 4,009 remote
+leaf identities/modes and 31 affected complete bodies verified. All five original
+no-force content-identical Git bindings passed. Native backup
+`26b6980961b16e6f0f8c384a4ac130b662075ac1`, snapshot `sm-v-20261013-010516-26b6980`,
+has all 2,933 remote leaves and 18 changed complete bodies verified. Its unsigned
+device identity is preserved. This batch's retained-evidence publication and exact
+housekeeping remain pending. Source restoration does not
 execute location tracking, credential examples, recurring monitors, model
 installations or vendor patches; useful tasks and GUI/consumer acceptance remain
 separate. [Complete changed-source transaction](skill-stack-doctor/native-five-hermes-source-maintenance-20261013.json)
@@ -294,19 +299,20 @@ Skills/library observations were refreshed on 13 October local time through the 
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                              | Acceptance limit                                                                                 |
-| ------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library       | An available CLI or link is not a loaded task or current GUI proof.                              |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`          | Its parent and external-state namespace are not the resolver's package root.                     |
-| Sources             | 285 package rows: 238 Git, 40 imports and seven local bindings      | Import ownership is confirmed; acquisition does not prove original authorship or admission.      |
-| Explicit deployment | 723 selected links across 16 consumers; 56 registered Agent records | Registration is not 56 installed or task-qualified Agents.                                       |
-| Maintained source   | 218 package directories and 1,418 complete Skill files              | This checkout owns selected complete sources/provenance, not another installer.                  |
-| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0              | Configured workloads do not prove complete semantics, consent or running-user withdrawal.        |
-| Native backup       | Original native snapshot `e50ad2e322e5f76962dd183b681d88aa3d928e9a` | All 2,926 remote leaves and 13 changed bodies previously verified; this batch backup is pending. |
+| Subject             | Current observed scope                                              | Acceptance limit                                                                               |
+| ------------------- | ------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library       | An available CLI or link is not a loaded task or current GUI proof.                            |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`          | Its parent and external-state namespace are not the resolver's package root.                   |
+| Sources             | 285 package rows: 243 Git, 40 imports and two local bindings        | Import ownership is confirmed; acquisition does not prove original authorship or admission.    |
+| Explicit deployment | 723 selected links across 16 consumers; 56 registered Agent records | Registration is not 56 installed or task-qualified Agents.                                     |
+| Maintained source   | 218 package directories and 1,418 complete Skill files              | This checkout owns selected complete sources/provenance, not another installer.                |
+| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0              | Configured workloads do not prove complete semantics, consent or running-user withdrawal.      |
+| Native backup       | Original native snapshot `26b6980961b16e6f0f8c384a4ac130b662075ac1` | All 2,933 remote leaves and 18 changed complete bodies verified; not live failover acceptance. |
 
 The two separately owned local bindings are the original Hindsight and OpenMontage
-packages. The five temporary local bindings are qualified complete official
-source updates awaiting native Git binding; none proves local invention. Preserve complete publisher resources,
+packages, not local inventions. The five updated official distributions are now
+Git-bound; 91 of the 131 manual imports have qualified complete maintained
+sources/notices. The remaining 40 are not automatically damaged or locally authored. Preserve complete publisher resources,
 references, notices, modes and exact package IDs. Do not format publisher Skills
 or turn complete procedures into short cards.
 

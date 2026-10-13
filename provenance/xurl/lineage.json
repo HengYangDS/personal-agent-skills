@@ -89,7 +89,17 @@
     "publisher_formatting": false,
     "same_id_native_update": true,
     "current_native_complete_markdown_equal": true,
-    "current_consumer_choices": []
+    "current_consumer_choices": [],
+    "distribution_binding": {
+      "type": "git",
+      "url": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/xurl",
+      "selected_branch": null,
+      "recorded_native_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
+      "source_revision_not_user_pin": true,
+      "no_force_content_identical": true,
+      "original_same_ID": true
+    }
   },
   "runtime_acceptance": {
     "complete_same_id_update_original_reads": true,
@@ -103,6 +113,10 @@
     "scope": "Preserve original stricter secret controls, manual setup and confirmed-target/write-intent requirements. No ~/.xurl reads, tokens, auth commands, X reads/posts/DMs or CLI installation executed.",
     "owner": "Existing Skills task and affected native consumer; user choices remain zero deployment/preset membership",
     "next_action": "Complete same-ID source/update/readback/publication/backup for this batch; qualify actual native task and consent only before a future separately chosen deployment",
-    "review_condition": "At the next safe active-work boundary and before actual runtime exposure, not a scheduler"
+    "review_condition": "At the next safe active-work boundary and before actual runtime exposure, not a scheduler",
+    "native_backup_commit": "26b6980961b16e6f0f8c384a4ac130b662075ac1",
+    "full_native_backup_readback": true,
+    "source_publication_commit": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
+    "all_remote_source_leaf_modes_and_affected_full_bodies_equal": true
   }
 }
