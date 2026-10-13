@@ -31,9 +31,12 @@ human imports have complete maintained Git distributions/notices. Native backup
 `ff860622ab1eee59df4e6fa345236ebb621d3d6f`, tag `sm-v-20261013-055841-ff86062`,
 preserves the device identity. All 2,951 remote leaf identities/modes and 13 changed
 complete bodies are independently equal. Source delivery readback verifies all
-4,590 leaves, including every one of the 52 changed complete bodies. Final signed
-evidence publication and exact stage retirement remain pending, not implied by
-this native acceptance. [Complete historical-source transaction](skill-stack-doctor/native-six-historical-github-sources-20261013.json)
+4,590 leaves, including every one of the 52 changed complete bodies. Signed
+complete source/native delivery `b82a48ff9f6fbf1662a74f8f75a65000c4ff6a96` and final
+public custody `084e073da38bac68d3615bdd8c9ef485443a2ada` are independently accepted. The exact
+owned stage is absent after 302 file / 15 directory / 282485870 byte
+no-follow hash/mode/owner and no-holder verification. Native backup and all
+selections remain unchanged; unique failed evidence stays in its existing receipt. [Complete historical-source transaction](skill-stack-doctor/native-six-historical-github-sources-20261013.json)
 retains official originals, native operations, recovery, caller failures and limits.
 
 On 13 October, the source-owned original `deno task fmt` and `check` now bind the
