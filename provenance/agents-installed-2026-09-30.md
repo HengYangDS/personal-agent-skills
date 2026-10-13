@@ -7,6 +7,19 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+Baoyu's complete primary-publisher restoration is accepted for native source
+reading and isolated recovery. The existing ID
+`d4c5c5a5-42ba-4848-8335-aed4c7aa74f2` retains no deployments or presets. All 50
+publisher files (94,952 bytes) equal stable `v2.5.2` and the later licensed
+official commit. The complete 19,957-byte entry, two original MIT notices and
+unchanged historical `PORT_NOTES.md` form the 53-file maintained package. The
+47-file complete manual-import predecessor and exact native import-reference
+recovery remain preserved. [Baoyu lineage](baoyu-infographic/lineage.json) and
+the existing import receipt own the full manifests, official permission and
+required failed attempts. Git rebinding, current remote backup and exact
+temporary-resource retirement are the remaining steps of this batch, not yet
+accepted. No helper, model, rendering or new consumer exposure occurred.
+
 The latest original Manager transaction is closed for the human-imported
 `hermes-agent-2`, ID `b6f0a3f4-761c-4f5d-9170-a803cbd223ab`. Its complete original
 publisher files were already intact; only the original missing `LICENSE.Hermes`
@@ -35,10 +48,12 @@ unchanged input path. Backend work remains independent.
 Complete publisher sources and notices remain the default. Imported/local
 maintenance labels do not establish authorship or damage. `hf-cli` is a
 qualified complete same-task replacement, not historical restoration.
-`excalidraw/SKILL.md` retains its stricter imported `0600` mode. Baoyu's current
-general license and the exact legacy algorithm/template obligations in
-`research-paper-writing` remain unqualified; preserve full packages and their
-existing redistribution limits. The second `domain-modeling` source matches
+`excalidraw/SKILL.md` retains its stricter imported `0600` mode. Baoyu's general
+MIT permission is now grounded in the primary publisher's original notice and
+official clarification; separately noted third-party obligations remain distinct.
+The exact legacy algorithm/template obligations in `research-paper-writing`
+remain unqualified; preserve its full package and existing redistribution limits.
+The second `domain-modeling` source matches
 its original history; a latest-source removal needs original Manager human
 confirmation, not a force update. Native models, project pins, runtime extras
 and deliberately withdrawn manual-only projections remain unchanged.
@@ -98,20 +113,22 @@ Skills/library observations were refreshed on 13 October local time through the 
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                                      | Acceptance limit                                                                               |
-| ------------------- | --------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library               | An available CLI or link is not a loaded task or current GUI proof.                            |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                  | Its parent and external-state namespace are not the resolver's package root.                   |
-| Sources             | 285 package rows: 258 Git, 25 imports and two local bindings                | Import ownership is confirmed; acquisition does not prove original authorship or admission.    |
-| Explicit deployment | 736 pairs across 17 consumers; 759 distinct literal links; 56 Agent records | Startup backfill is not a new human choice or loaded-task proof.                               |
-| Maintained source   | 234 package directories and 1,636 complete regular package files            | This checkout owns selected complete sources/provenance, not another installer.                |
-| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                      | Configured workloads do not prove complete semantics, consent or running-user withdrawal.      |
-| Native backup       | Original native snapshot `d4998b6573e4c660a738643d9ca13402c48ac8f1`         | All 2,956 remote leaves and three current changed complete bodies verified; not live failover. |
+| Subject             | Current observed scope                                                      | Acceptance limit                                                                                  |
+| ------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library               | An available CLI or link is not a loaded task or current GUI proof.                               |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                  | Its parent and external-state namespace are not the resolver's package root.                      |
+| Sources             | 285 package rows: 258 Git, 24 imports and three local bindings              | Baoyu is temporarily local pending verified Git rebinding; acquisition does not prove authorship. |
+| Explicit deployment | 736 pairs across 17 consumers; 759 distinct literal links; 56 Agent records | Startup backfill is not a new human choice or loaded-task proof.                                  |
+| Maintained source   | 235 package directories and 1,689 complete regular package files            | This checkout owns selected complete sources/provenance, not another installer.                   |
+| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                      | Configured workloads do not prove complete semantics, consent or running-user withdrawal.         |
+| Native backup       | Original native snapshot `d4998b6573e4c660a738643d9ca13402c48ac8f1`         | All 2,956 remote leaves and three current changed complete bodies verified; not live failover.    |
 
 The two separately owned local bindings are the original Hindsight and OpenMontage
-packages, not local inventions. 106 of the 131 manual imports have qualified
-complete maintained Git distributions/notices. The remaining 25 are not
-automatically damaged or locally authored. Thirteen native startup-adopted
+packages, not local inventions; Baoyu is the temporary third binding. 106 of the
+131 manual imports have qualified complete maintained Git distributions/notices;
+Baoyu's full source and notices are restored but its Git maintenance is pending.
+The remaining 24 imports are not automatically damaged or locally authored.
+Thirteen native startup-adopted
 targets retain their recorded historical import paths; a central-self import
 reference does not establish upstream ancestry. Preserve complete publisher resources,
 references, notices, modes and exact package IDs. Do not format publisher Skills
