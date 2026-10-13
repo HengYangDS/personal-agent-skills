@@ -13,18 +13,28 @@ official six-way consolidation. All 16 original files and 87,051 bytes equal the
 immutable upstream and their human-import preimages; each same-ID package now
 includes the complete 1,070-byte original MIT notice. The original Manager update,
 complete entry reads and representative no-force notice rollback/restoration pass.
-All 279 unaffected rows/manifests, 285 IDs, 723 deployment pairs and 748 unique
-literal links remain equal; historical 751 observations included three repeated
-Agent aliases, not extra physical links. No package was deployed or removed.
-The current default workflow remains the official consolidated `github`, whose
-full references retain all six workflows: four equal the original workflow bodies,
-and two differ only in official CI-log scratch paths. Keep the complete historical
-packages and choices, not independently modernized copies or shortened cards.
-Individual name/basename lineage now covers 259/285; this is not exclusive
-authorship, all-current freshness or task/GUI acceptance. Source publication,
-content-identical native Git binding, recovery-map/backup and exact cleanup are
-the remaining effects of this batch. [Complete historical-source transaction](skill-stack-doctor/native-six-historical-github-sources-20261013.json)
-retains the original source, comparison and precise acceptance limits.
+All six original content-identical `set-source` previews and no-force applications
+now bind the same IDs to complete published `skills/<name>` distributions at
+`3180b49ee8325ce0d9ebbbf54e0d69ce750674b1`. Every Git-bound native entry reads in full.
+All 279 unaffected rows/manifests, 285 IDs, 723 explicit deployment pairs and 748
+distinct literal links remain unchanged. Historical 751 observations repeated
+three cline/warp aliases, not extra physical links. No package was deployed,
+removed, shortened, reformatted or independently modernized. The current workflow
+owner remains the official consolidated `github`, whose complete references retain
+all six workflows: four bodies are identical and two differ only in official
+CI-log scratch paths. Keep complete historical packages and explicit choices.
+Individual name/basename lineage covers 259/285; this is not exclusive authorship,
+all-current freshness or task/GUI acceptance. The original native recovery map
+now matches the six source bindings and preserved choices. Current native types
+are 255 Git, 28 import and two separately owned local packages; 103 of the 131
+human imports have complete maintained Git distributions/notices. Native backup
+`ff860622ab1eee59df4e6fa345236ebb621d3d6f`, tag `sm-v-20261013-055841-ff86062`,
+preserves the device identity. All 2,951 remote leaf identities/modes and 13 changed
+complete bodies are independently equal. Source delivery readback verifies all
+4,590 leaves, including every one of the 52 changed complete bodies. Final signed
+evidence publication and exact stage retirement remain pending, not implied by
+this native acceptance. [Complete historical-source transaction](skill-stack-doctor/native-six-historical-github-sources-20261013.json)
+retains official originals, native operations, recovery, caller failures and limits.
 
 On 13 October, the source-owned original `deno task fmt` and `check` now bind the
 user-approved target width of 100 while preserving prose wrapping and their same

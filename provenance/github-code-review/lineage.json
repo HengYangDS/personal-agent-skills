@@ -93,10 +93,13 @@
       "official_workflow_delta": ""
     },
     "current_source_binding": {
-      "type": "local",
-      "ref": "/Users/yheng/projects/personal-agent-skills/skills/github-code-review",
+      "type": "git",
+      "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/github-code-review",
+      "branch": null,
+      "selected_revision": "3180b49ee8325ce0d9ebbbf54e0d69ce750674b1",
       "same_id": "0e3091a0-02bc-4425-83f1-20c506d0f032",
-      "scope": "Content-identical baseline then original same-ID notice update; prospective no-force Git binding after source publication."
+      "scope": "Original content-identical no-force same-ID set-source; complete publisher content/notices, existing IDs and zero-deployment/preset choices preserved. Distribution tracking is not primary-publisher freshness."
     }
   },
   "runtime_acceptance": {
@@ -107,11 +110,21 @@
     "GUI": false,
     "complete_original_Manager_markdown_read": true,
     "same_ID_native_notice_update": true,
-    "complete_same_ID_representative_rollback_and_restoration": true
+    "complete_same_ID_representative_rollback_and_restoration": true,
+    "same_ID_no_force_Git_binding": true,
+    "complete_Git_bound_Manager_read": true,
+    "all_existing_selected_consumers_preserved": true
   },
   "recovery": {
     "owner": "Complete retained import predecessor, original native backup and original in-place update operations",
     "original_import_backup": "sm-v-20261013-035852-74d9685",
-    "historical_type_recovery": "Existing original same-ID import-type snapshot restoration is independently accepted; do not restore entire live library for one package. Exact package bytes/modes rollback is required in this batch."
+    "historical_type_recovery": "Existing original same-ID import-type snapshot restoration is independently accepted; do not restore entire live library for one package. Exact package bytes/modes rollback is required in this batch.",
+    "current_native_backup": {
+      "head": "ff860622ab1eee59df4e6fa345236ebb621d3d6f",
+      "tag": "sm-v-20261013-055841-ff86062",
+      "same_ID_content_rollback_and_restoration_accepted": true,
+      "all_changed_remote_bodies_equal": true,
+      "scope": "Original complete local package notice rollback/restoration and separately accepted historical import-type fixture; no whole-live-library restoration or ready full takeover claim."
+    }
   }
 }
