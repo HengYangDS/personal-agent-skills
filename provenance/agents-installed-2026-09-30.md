@@ -7,6 +7,37 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+On 13 October at 06:20 UTC, original Manager 1.41.0 startup backfilled 13
+previously imported Agent targets. Its exact native log names all 13 registrations;
+the complete immutable official source proves the exact-import-path, full-content
+and fresh pre-write checks before native adoption. This is no longer an
+unattributed other-Agent hypothesis. Root's GUI `getApp` can launch an inactive
+App, so it was not guaranteed read-only. Native current state is 285 IDs,
+255 Git / 28 import / two local sources, 736 explicit pairs across 17 consumers
+and 759 distinct literal links. All 748 prior link paths remain; 11 category
+links are newly managed and two Cursor links now point to complete central
+imports. All 13 complete native `show.markdown` results and exact target bodies
+equal their central entries. No choice was reversed or Hermes configuration
+written by this correction. The existing recovery map now records these exact
+native results and preserves all historical import paths and 272 unaffected
+records. Original backup `a1c823928754051f49b7598ae4717dab988906c6`, tag
+`sm-v-20261013-073658-a1c8239`, preserves the device identity; all 2,951 remote
+leaf bodies/modes and four current changed full bodies equal. Earlier Hindsight
+and separately owned Hermes reference auto-backups remain preserved.
+
+Root clicked an ambiguous aggregate Hindsight card, observed the native
+reimport toast, then cleared its temporary search. Exact control hit and
+Dashboard restoration remain unproved. The current complete Hindsight entry
+is 82,037 bytes and equals installed original 0.8.1; the documented `autoInject`
+default remains `reflect`, correcting the previous inaccurate handoff. Only
+empty-result retries, `pageRefreshEveryTurns` 10 to 1 and per-turn credit
+recording changed. No live configuration change or current publisher freshness
+is inferred. A later Cua inventory was refused because the Mac was locked;
+no unlock, restart, foreground action or unchanged retry followed.
+[Existing GUI incident and complete native evidence](claude-native-evidence-review-20261005.json#native_20261013_Manager_GUI_startup_backfill_and_full_read_boundary)
+retains the originals and precise limits. The six historical GitHub batch below
+remains dated accepted evidence, not the current post-startup count.
+
 The six historical GitHub imports now have qualified complete official ancestry
 at Hermes commit `4fcbe2d59c6b6daca8d64d67a7f71bb10dd89fa9`, immediately before the
 official six-way consolidation. All 16 original files and 87,051 bytes equal the
@@ -468,20 +499,22 @@ Skills/library observations were refreshed on 13 October local time through the 
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                              | Acceptance limit                                                                               |
-| ------------------- | ------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library       | An available CLI or link is not a loaded task or current GUI proof.                            |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`          | Its parent and external-state namespace are not the resolver's package root.                   |
-| Sources             | 285 package rows: 243 Git, 40 imports and two local bindings        | Import ownership is confirmed; acquisition does not prove original authorship or admission.    |
-| Explicit deployment | 723 selected links across 16 consumers; 56 registered Agent records | Registration is not 56 installed or task-qualified Agents.                                     |
-| Maintained source   | 218 package directories and 1,418 complete Skill files              | This checkout owns selected complete sources/provenance, not another installer.                |
-| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0              | Configured workloads do not prove complete semantics, consent or running-user withdrawal.      |
-| Native backup       | Original native snapshot `26b6980961b16e6f0f8c384a4ac130b662075ac1` | All 2,933 remote leaves and 18 changed complete bodies verified; not live failover acceptance. |
+| Subject             | Current observed scope                                                      | Acceptance limit                                                                              |
+| ------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library               | An available CLI or link is not a loaded task or current GUI proof.                           |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                  | Its parent and external-state namespace are not the resolver's package root.                  |
+| Sources             | 285 package rows: 255 Git, 28 imports and two local bindings                | Import ownership is confirmed; acquisition does not prove original authorship or admission.   |
+| Explicit deployment | 736 pairs across 17 consumers; 759 distinct literal links; 56 Agent records | Startup backfill is not a new human choice or loaded-task proof.                              |
+| Maintained source   | 232 package directories and 1,617 complete regular package files            | This checkout owns selected complete sources/provenance, not another installer.               |
+| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                      | Configured workloads do not prove complete semantics, consent or running-user withdrawal.     |
+| Native backup       | Original native snapshot `a1c823928754051f49b7598ae4717dab988906c6`         | All 2,951 remote leaves and four current changed complete bodies verified; not live failover. |
 
 The two separately owned local bindings are the original Hindsight and OpenMontage
-packages, not local inventions. The five updated official distributions are now
-Git-bound; 91 of the 131 manual imports have qualified complete maintained
-sources/notices. The remaining 40 are not automatically damaged or locally authored. Preserve complete publisher resources,
+packages, not local inventions. 103 of the 131 manual imports have qualified
+complete maintained Git distributions/notices. The remaining 28 are not
+automatically damaged or locally authored. Thirteen native startup-adopted
+targets retain their recorded historical import paths; a central-self import
+reference does not establish upstream ancestry. Preserve complete publisher resources,
 references, notices, modes and exact package IDs. Do not format publisher Skills
 or turn complete procedures into short cards.
 
@@ -657,7 +690,10 @@ Manager's representative large-body detail, complete CLI reading and native
 no-difference comparison were accepted in the earlier GUI.
 The current 1.41.0 payload and CLI are accepted separately; update actor,
 current GUI control, original-view continuity and cutover/rollback remain
-unproved after the externally observed App change. The earlier original Cua
+unproved after the externally observed App change. The 13 October exact startup
+log and immutable source now qualify all 13 backfilled targets and full CLI
+reads; the ambiguous Hindsight reimport and failed original-view restoration
+remain separately recorded in the existing UI receipt. The earlier original Cua
 daemon absence and native `getApp` timeout remain historical failed controls,
 not proof of App/window absence.
 
@@ -758,7 +794,13 @@ unlocked console observation, the same PID and 1.41.0 payload remained, but the
 original exact-App Cua read returned `timeoutReached` without content or input.
 This changes the immediate prerequisite, not GUI acceptance. Reopen only for an
 observable supported background detail; preserve user focus and the prior view.
-Backend work is independent.
+The later 13 October Cua inventory was refused because the Mac was locked,
+before a usable App/window read or input. This holds only GUI full-body and
+original-view restoration. Root owns the next exact non-focusing detail read
+after the console is naturally unlocked and an already available supported
+window is observable; review at the next 13 October safe active-work boundary.
+Do not relaunch, repeat the ambiguous aggregate click, unlock automatically or
+retry an unchanged refusal. Backend work is independent.
 
 ### Complete MCP results, consent and lifecycle
 
