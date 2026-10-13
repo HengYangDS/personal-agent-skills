@@ -16,9 +16,15 @@ unchanged historical `PORT_NOTES.md` form the 53-file maintained package. The
 47-file complete manual-import predecessor and exact native import-reference
 recovery remain preserved. [Baoyu lineage](baoyu-infographic/lineage.json) and
 the existing import receipt own the full manifests, official permission and
-required failed attempts. Git rebinding, current remote backup and exact
-temporary-resource retirement are the remaining steps of this batch, not yet
-accepted. No helper, model, rendering or new consumer exposure occurred.
+required failed attempts. Signed source `ccbfb42b282970d966fdd6bddec2b01809988c27`
+has all 4,733 remote leaves and every changed body independently equal. Original
+same-ID no-force Git rebinding reports `content_changed=false`. Original native
+backup `03820511e5f8203355f14c13988a885b82c4e977` has all 2,962 remote leaves and
+55 complete selected/changed bodies independently equal, with its unsigned
+device-local identity preserved. Full Git-to-original-import recovery and
+exact-ID withdrawal/refusal passed in the owned native fixture. Exact temporary
+resource retirement is still pending. No helper, model, rendering or new
+consumer exposure occurred.
 
 The latest original Manager transaction is closed for the human-imported
 `hermes-agent-2`, ID `b6f0a3f4-761c-4f5d-9170-a803cbd223ab`. Its complete original
@@ -113,20 +119,19 @@ Skills/library observations were refreshed on 13 October local time through the 
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                                      | Acceptance limit                                                                                  |
-| ------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library               | An available CLI or link is not a loaded task or current GUI proof.                               |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                  | Its parent and external-state namespace are not the resolver's package root.                      |
-| Sources             | 285 package rows: 258 Git, 24 imports and three local bindings              | Baoyu is temporarily local pending verified Git rebinding; acquisition does not prove authorship. |
-| Explicit deployment | 736 pairs across 17 consumers; 759 distinct literal links; 56 Agent records | Startup backfill is not a new human choice or loaded-task proof.                                  |
-| Maintained source   | 235 package directories and 1,689 complete regular package files            | This checkout owns selected complete sources/provenance, not another installer.                   |
-| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                      | Configured workloads do not prove complete semantics, consent or running-user withdrawal.         |
-| Native backup       | Original native snapshot `d4998b6573e4c660a738643d9ca13402c48ac8f1`         | All 2,956 remote leaves and three current changed complete bodies verified; not live failover.    |
+| Subject             | Current observed scope                                                      | Acceptance limit                                                                             |
+| ------------------- | --------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library               | An available CLI or link is not a loaded task or current GUI proof.                          |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                  | Its parent and external-state namespace are not the resolver's package root.                 |
+| Sources             | 285 package rows: 259 Git, 24 imports and two local bindings                | Import ownership is confirmed; acquisition does not prove original authorship or admission.  |
+| Explicit deployment | 736 pairs across 17 consumers; 759 distinct literal links; 56 Agent records | Startup backfill is not a new human choice or loaded-task proof.                             |
+| Maintained source   | 235 package directories and 1,689 complete regular package files            | This checkout owns selected complete sources/provenance, not another installer.              |
+| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                      | Configured workloads do not prove complete semantics, consent or running-user withdrawal.    |
+| Native backup       | Original native snapshot `03820511e5f8203355f14c13988a885b82c4e977`         | All 2,962 remote leaves and 55 selected/changed complete bodies verified; not live failover. |
 
 The two separately owned local bindings are the original Hindsight and OpenMontage
-packages, not local inventions; Baoyu is the temporary third binding. 106 of the
-131 manual imports have qualified complete maintained Git distributions/notices;
-Baoyu's full source and notices are restored but its Git maintenance is pending.
+packages, not local inventions. 107 of the 131 manual imports have qualified
+complete maintained Git distributions/notices, now including Baoyu.
 The remaining 24 imports are not automatically damaged or locally authored.
 Thirteen native startup-adopted
 targets retain their recorded historical import paths; a central-self import
