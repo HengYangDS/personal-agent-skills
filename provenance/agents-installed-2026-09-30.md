@@ -248,7 +248,16 @@ are now 246 Git, 37 import and two separately owned local packages; 94 of the
 native backup `7d6a2a0ba886b6a598d72c8de6b7c844aa5074e1`, snapshot
 `sm-v-20261013-023858-7d6a2a0`, has all 2,936 remote leaves/modes and ten changed
 complete paths verified equal, with device identity and clean native state
-preserved. Evidence/status publication and exact cleanup remain pending.
+preserved. Complete evidence was signed and read back at
+`11ac18f901fd3c2fe2e2cd536ac047c0805a5463`: all 4,059 leaf identities/modes and
+five affected complete bodies equal. Exact owned work is absent after retained-body,
+hash/mode/owner and no-holder checks; 106 files, nine directories and 15,009,719
+bytes were retired. The source/update/binding/backup and exact-workspace cleanup
+batch is closed; final status publication remains with the existing Git owner.
+The later recheck preserves four changed Xcode-generated `mac-computer-use`
+`.build` files; its publisher content and all three selected packages are unchanged,
+and the changing actor remains unproved. No foreign runtime rollback or cleanup
+was attempted. All 285 native rows and 751 baseline links remain equal.
 [Complete transaction evidence](skill-stack-doctor/native-three-complete-mlops-finance-sources-20261013.json)
 keeps useful-task, natural-triggering and GUI acceptance separate. Official direct
 bindings are preferred only when complete resources/notices survive; packaging-only
