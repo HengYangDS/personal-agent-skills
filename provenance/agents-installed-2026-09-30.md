@@ -24,8 +24,12 @@ equal and all three changed bodies independently read completely. Current
 source counts are 258 Git / 25 import / two local. Complete native histories,
 public originals, results and failures are retained in the [existing import
 receipt](skill-stack-doctor/native-import-complete-maintenance-20261013.json).
-Source publication and exact temporary branch/stage/namespace cleanup are
-pending this batch; complete source custody does not close the eight-outcome
+Signed source custody `4bc2ef47c8596ee5853023ea6fcd9b16e28c793a` has equal
+4,628 remote leaf IDs/modes and three complete independently read changed bodies.
+The exact owned local branch is absent and its remote returns native 404;
+complete seed, fixture and temporary-branch Git histories remain in the receipt.
+Exact stage/namespace cleanup is pending the final cleanup-custody publication.
+Complete source custody does not close the eight-outcome
 goal, running GUI, retained-session refresh, useful tasks or natural triggering.
 
 On 13 October, Root independently matched the complete imported `godmode`
