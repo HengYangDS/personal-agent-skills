@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "/opt/homebrew/bin/gh",
+    "api",
+    "user",
+    "--jq",
+    "{login: .login, id: .id}"
+  ],
+  "cwd": "/Users/yheng/projects/personal-agent-skills",
+  "exit_code": 0,
+  "deadline_seconds": 30
+}

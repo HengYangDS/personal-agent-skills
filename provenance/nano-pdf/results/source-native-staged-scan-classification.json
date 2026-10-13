@@ -1,0 +1,64 @@
+{
+  "observed_at_utc": "2026-10-13T17:48:08.466937+00:00",
+  "redacted_report": "source-native-staged-scan-report.json",
+  "findings": [
+    {
+      "rule": "generic-api-key",
+      "file": "provenance/nano-pdf/results/fixture-original-import-native-tag-verify.stderr",
+      "line": 1,
+      "classification": "Original native Git signature verification; public signing-key fingerprint, not a secret",
+      "no_policy_or_source_change": true
+    },
+    {
+      "rule": "generic-api-key",
+      "file": "provenance/nano-pdf/results/fixture-seed-native-signature.stderr",
+      "line": 1,
+      "classification": "Original native Git signature verification; public signing-key fingerprint, not a secret",
+      "no_policy_or_source_change": true
+    },
+    {
+      "rule": "generic-api-key",
+      "file": "provenance/nano-pdf/results/backup-remote-raw-deployment-targets.json.stdout",
+      "line": 6217,
+      "classification": "Retained prior public executable digest metadata; executable hash, not a credential or secret hash",
+      "no_policy_or_source_change": true
+    },
+    {
+      "rule": "generic-api-key",
+      "file": "provenance/nano-pdf/results/backup-remote-raw-deployment-targets.json.stdout",
+      "line": 9540,
+      "classification": "Retained prior public executable digest metadata; executable hash, not a credential or secret hash",
+      "no_policy_or_source_change": true
+    },
+    {
+      "rule": "generic-api-key",
+      "file": "provenance/nano-pdf/results/live-recovery-map.candidate.json",
+      "line": 6217,
+      "classification": "Retained prior public executable digest metadata; executable hash, not a credential or secret hash",
+      "no_policy_or_source_change": true
+    },
+    {
+      "rule": "generic-api-key",
+      "file": "provenance/nano-pdf/results/live-recovery-map.candidate.json",
+      "line": 9540,
+      "classification": "Retained prior public executable digest metadata; executable hash, not a credential or secret hash",
+      "no_policy_or_source_change": true
+    },
+    {
+      "rule": "generic-api-key",
+      "file": "provenance/nano-pdf/results/live-recovery-map.preimage.json",
+      "line": 6199,
+      "classification": "Retained prior public executable digest metadata; executable hash, not a credential or secret hash",
+      "no_policy_or_source_change": true
+    },
+    {
+      "rule": "generic-api-key",
+      "file": "provenance/nano-pdf/results/live-recovery-map.preimage.json",
+      "line": 9522,
+      "classification": "Retained prior public executable digest metadata; executable hash, not a credential or secret hash",
+      "no_policy_or_source_change": true
+    }
+  ],
+  "all_known_public_metadata": true,
+  "no_secret_store_values_read": true
+}

@@ -1,0 +1,145 @@
+{
+  "observed_at_utc": "2026-10-13T17:42:58.971714+00:00",
+  "native_backup_HEAD": "a29cf440285d7d0bc2acd47b3275d59bfe731de9",
+  "remote_main": "a29cf440285d7d0bc2acd47b3275d59bfe731de9",
+  "full_remote_leaves_equal": 2963,
+  "remote_tree_not_truncated": true,
+  "complete_changed_and_unchanged_entry_bodies": [
+    {
+      "path": "nano-pdf/SKILL.md",
+      "bytes": 1605,
+      "sha256": "e0bdce5fe2d2c8f657f520337cc1cd8d26b13edb60decaafdd9865d4567289ea",
+      "remote_complete_body_equal": true,
+      "blob": "a8022c8185f4f4e7a016437a738090df086ea267",
+      "mode": "100644"
+    },
+    {
+      "path": "nano-pdf/LICENSE",
+      "bytes": 1070,
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "remote_complete_body_equal": true,
+      "blob": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "mode": "100644"
+    },
+    {
+      "path": "deployment-targets.json",
+      "bytes": 520600,
+      "sha256": "b9fc6b5b443874e2992c058ede12a8791b7c80541d642d963f29b19b22e4355c",
+      "remote_complete_body_equal": true,
+      "blob": "82bbad2303ed2a8fff74bae5516841fb0cb91462",
+      "mode": "100644"
+    }
+  ],
+  "clean_native_worktree": true,
+  "device_local_native_identity_preserved": true,
+  "records": [
+    {
+      "label": "live-native-original-backup-push",
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--json",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "git",
+        "push"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 80
+    },
+    {
+      "label": "backup-remote-acceptance-local-HEAD",
+      "argv": [
+        "git",
+        "-C",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 45
+    },
+    {
+      "label": "backup-remote-acceptance-local-status",
+      "argv": [
+        "git",
+        "-C",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "status",
+        "--porcelain=v1"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 45
+    },
+    {
+      "label": "backup-remote-acceptance-main",
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills-library/git/ref/heads/main"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 45
+    },
+    {
+      "label": "backup-remote-acceptance-full-tree",
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills-library/git/trees/a29cf440285d7d0bc2acd47b3275d59bfe731de9?recursive=1"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 45
+    },
+    {
+      "label": "backup-remote-acceptance-local-full-tree",
+      "argv": [
+        "git",
+        "-C",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "ls-tree",
+        "-r",
+        "-z",
+        "a29cf440285d7d0bc2acd47b3275d59bfe731de9"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 45
+    },
+    {
+      "label": "backup-remote-raw-nano-pdf__SKILL.md",
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "-H",
+        "Accept: application/vnd.github.raw+json",
+        "repos/HengYangDS/personal-agent-skills-library/contents/nano-pdf/SKILL.md?ref=a29cf440285d7d0bc2acd47b3275d59bfe731de9"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 45
+    },
+    {
+      "label": "backup-remote-raw-nano-pdf__LICENSE",
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "-H",
+        "Accept: application/vnd.github.raw+json",
+        "repos/HengYangDS/personal-agent-skills-library/contents/nano-pdf/LICENSE?ref=a29cf440285d7d0bc2acd47b3275d59bfe731de9"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 45
+    },
+    {
+      "label": "backup-remote-raw-deployment-targets.json",
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "-H",
+        "Accept: application/vnd.github.raw+json",
+        "repos/HengYangDS/personal-agent-skills-library/contents/deployment-targets.json?ref=a29cf440285d7d0bc2acd47b3275d59bfe731de9"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 45
+    }
+  ],
+  "whole_goal_complete": false
+}

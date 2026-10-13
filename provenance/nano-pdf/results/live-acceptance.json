@@ -1,0 +1,115 @@
+{
+  "observed_at_utc": "2026-10-13T17:38:22.620187+00:00",
+  "same_ID": "00d55470-9f68-4849-aa25-b3d67ab70441",
+  "new_notice": {
+    "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/nano-pdf/LICENSE",
+    "bytes": 1070,
+    "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+    "mode": "0644",
+    "uid": 501,
+    "gid": 20
+  },
+  "all_285_rows_same": true,
+  "source_counts": {
+    "git": 259,
+    "import": 24,
+    "local": 2
+  },
+  "all_3011_existing_package_files_bytes_modes_owners_unchanged": true,
+  "all_736_explicit_pairs_preserved": true,
+  "same_native_full_entry": 1605,
+  "native_files": [
+    "LICENSE",
+    "SKILL.md"
+  ],
+  "exact_Hermes_literal_link_and_both_complete_reads": true,
+  "native_original_import_ref_and_selection": {
+    "id": "00d55470-9f68-4849-aa25-b3d67ab70441",
+    "name": "nano-pdf",
+    "description": "Edit text in existing PDFs via natural-language prompts.",
+    "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/nano-pdf",
+    "enabled": true,
+    "tags": [],
+    "source_type": "import",
+    "source_ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/nano-pdf",
+    "preset_ids": [],
+    "presets": [],
+    "deployed_to": [
+      "hermes"
+    ]
+  },
+  "original_fixture_complete_read_rollback_refusal_full_restore": true,
+  "whole_goal_complete": false,
+  "unproved": [
+    "Running Manager GUI body",
+    "Hermes retained-session catalog/withdrawal/refusal/restoration",
+    "Nano-PDF paid document-editing runtime and API credentials",
+    "Latest upstream standalone automatic update; current stable Hermes uses merged PDF reference"
+  ],
+  "records": [
+    {
+      "label": "live-before-source-status",
+      "argv": [
+        "git",
+        "-C",
+        "/Users/yheng/projects/personal-agent-skills",
+        "status",
+        "--porcelain=v1"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 25
+    },
+    {
+      "label": "live-before-backup-status",
+      "argv": [
+        "git",
+        "-C",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "status",
+        "--porcelain=v1"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 25
+    },
+    {
+      "label": "live-immediate-before-list",
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--json",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "skills",
+        "list"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 25
+    },
+    {
+      "label": "live-notice-native-list",
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--json",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "skills",
+        "list"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 25
+    },
+    {
+      "label": "live-notice-native-full-show",
+      "argv": [
+        "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "--json",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "skills",
+        "show",
+        "00d55470-9f68-4849-aa25-b3d67ab70441"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 25
+    }
+  ]
+}

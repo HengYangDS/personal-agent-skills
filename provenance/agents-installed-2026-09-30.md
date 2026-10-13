@@ -7,6 +7,29 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+The selected `nano-pdf` import now has a proved original source and its missing
+original MIT notice. Its unchanged 1,605-byte entry equals the complete historical
+NousResearch/hermes-agent subtree at `0728f21613554394a7fcd70ab4168bc4151bf8a6`;
+it is not a demonstrated local short-card truncation. Only the original 1,070-byte
+`LICENSE` was added. All 285 native rows, source bindings, 736 explicit pairs,
+the existing Hermes literal target and all 3,011 preceding package-file bodies,
+modes and owners remain unchanged. Original unexposed Manager reads, rollback,
+exact-ID refusal and full notice restoration passed. The original native backup
+`a29cf440285d7d0bc2acd47b3275d59bfe731de9` has all 2,963 remote leaf IDs/modes and
+the complete entry, notice and changed recovery-map bodies independently equal.
+[Nano-PDF lineage](nano-pdf/lineage.json) and its [complete repair evidence](nano-pdf/notice-repair-20261014.json)
+retain the original sources, failed native paths and recovery history. Signed
+source custody and exact fixture cleanup are still being completed in this batch.
+
+The source-binding rehearsal was not promoted: original snapshot restore retains
+an existing local reference when the recorded import reference is null, and the
+original installer refuses copying a central package onto itself. Notice-only
+maintenance preserves the live import binding instead. Latest standalone tracking,
+fresh-clone exact non-null import-reference recovery, running Manager detail GUI,
+Hermes retained-connection lifecycle and paid Nano-PDF tool use remain unqualified.
+No tool installation, credential read, document upload, model or policy change
+occurred. The later official rename into the PDF Skill is not silently deployed.
+
 The approved Python Playwright prerequisite for the Diagram Design evaluation
 is now provisioned through original Homebrew `uv tool`: stable Playwright
 `1.63.0`, existing Python `3.12.15` and official Chrome Headless Shell revision
@@ -227,8 +250,10 @@ primary provenance remain unqualified, not automatically failed or invented.
 
 The complete short `communication-preferences` entry is a local session-generated
 preference, not a shortened publisher replacement. `remembering-conversations`
-includes its complete `MCP-TOOLS.md`; `nano-pdf` is a complete compact native tool
-guide whose tool/version/notice qualification remains open. Parsed Markdown
+includes its complete `MCP-TOOLS.md`; `nano-pdf` is now byte-equal to its complete
+official historical entry with the exact original MIT notice. Its existing import
+binding and Hermes choice remain unchanged; [lineage and native qualification](nano-pdf/notice-repair-20261014.json)
+keep current-version/tool-use and retained-session acceptance open. Parsed Markdown
 finds four browser-relative references in one source; every referenced resource
 exists at that package's root, so this is a navigation ambiguity, not importer
 file loss. No publisher text was formatted or changed. No new import is linked

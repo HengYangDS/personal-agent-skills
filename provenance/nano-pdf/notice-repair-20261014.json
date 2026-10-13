@@ -1,0 +1,680 @@
+{
+  "schema_version": "personal-agent-skill-native-notice-repair-v1",
+  "subject": "nano-pdf complete official historical source and original MIT notice",
+  "observed_at_utc": "2026-10-13T17:45:10.924331+00:00",
+  "lineage": "lineage.json",
+  "publisher_source": "publisher-original/SKILL.md",
+  "publisher_notice": "publisher-original/LICENSE",
+  "current_source_type": "import",
+  "same_ID": "00d55470-9f68-4849-aa25-b3d67ab70441",
+  "source_ref_and_explicit_choices_unchanged": true,
+  "native_fixture": {
+    "observed_at_utc": "2026-10-13T17:35:29.286709+00:00",
+    "fixture": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+    "native_namespace": "/Users/yheng/.skills-manager/external/skills-ec52dbb2a7",
+    "same_ID": "00d55470-9f68-4849-aa25-b3d67ab70441",
+    "original_import_row": {
+      "id": "00d55470-9f68-4849-aa25-b3d67ab70441",
+      "name": "nano-pdf",
+      "description": "Edit text in existing PDFs via natural-language prompts.",
+      "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills/nano-pdf",
+      "enabled": true,
+      "tags": [],
+      "source_type": "import",
+      "source_ref": null,
+      "preset_ids": [],
+      "presets": [],
+      "deployed_to": []
+    },
+    "complete_entry_bytes": 1605,
+    "notice_bytes": 1070,
+    "original_recovery_tag": "sm-v-20261013-173145-30e23ed",
+    "candidate_snapshot": {
+      "ok": true,
+      "tag": "sm-v-20261013-173528-8239ee9"
+    },
+    "source_binding_and_all_choices_preserved": true,
+    "original_native_complete_read": true,
+    "original_native_rollback_exact_original_row_body_modes": true,
+    "exact_ID_refusal": {
+      "code": "COMMAND_FAILED",
+      "error": "skill not found: 00d55470-9f68-4849-aa25-b3d67ab70441",
+      "message": "skill not found: 00d55470-9f68-4849-aa25-b3d67ab70441",
+      "ok": false
+    },
+    "original_native_notice_full_restoration": true,
+    "original_ref_rebind_path_rejected": "Original snapshot retains existing source_ref; install central to itself is refused. This failed path is preserved and not promoted. Notice-only maintenance leaves the current import binding unchanged.",
+    "records": [
+      {
+        "label": "fixture-preserve-source-reset-preview",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "remove",
+          "00d55470-9f68-4849-aa25-b3d67ab70441",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-reset-remove",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "remove",
+          "00d55470-9f68-4849-aa25-b3d67ab70441",
+          "--yes"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-reset-empty",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "list"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-original-restore",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "git",
+          "restore",
+          "sm-v-20261013-173145-30e23ed"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-before-list",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "list"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-notice-list",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "list"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-notice-show",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "show",
+          "00d55470-9f68-4849-aa25-b3d67ab70441"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-notice-snapshot",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "git",
+          "commit",
+          "--message",
+          "Preserve original Nano-PDF MIT notice without changing source binding or selection"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-notice-rollback",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "git",
+          "restore",
+          "sm-v-20261013-173145-30e23ed"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-rollback-list",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "list"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-rollback-show",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "show",
+          "00d55470-9f68-4849-aa25-b3d67ab70441"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-withdraw-preview",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "remove",
+          "00d55470-9f68-4849-aa25-b3d67ab70441",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-exact-withdraw",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "remove",
+          "00d55470-9f68-4849-aa25-b3d67ab70441",
+          "--yes"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-withdraw-empty",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "list"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-exact-ID-refusal",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "show",
+          "00d55470-9f68-4849-aa25-b3d67ab70441"
+        ],
+        "exit_code": 1,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-original-after-refusal-restore",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "git",
+          "restore",
+          "sm-v-20261013-173145-30e23ed"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-original-after-refusal-list",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "list"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-notice-full-restore",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "git",
+          "restore",
+          "sm-v-20261013-173528-8239ee9"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-notice-final-list",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "list"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-notice-final-show",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "skills",
+          "show",
+          "00d55470-9f68-4849-aa25-b3d67ab70441"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-final-root",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "repo",
+          "status"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-native-bundle",
+        "argv": [
+          "git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "bundle",
+          "create",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/results/fixture-native-history.bundle",
+          "--all"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-native-bundle-verify",
+        "argv": [
+          "git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "bundle",
+          "verify",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/results/fixture-native-history.bundle"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "fixture-preserve-source-native-bundle-heads",
+        "argv": [
+          "git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+          "bundle",
+          "list-heads",
+          "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/results/fixture-native-history.bundle"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      }
+    ],
+    "whole_goal_complete": false,
+    "limitations": [
+      "Unexposed original native fixture only; no new Hermes model, GUI or paid tool-use acceptance",
+      "Original historical entry retained rather than silently replaced with the merged current PDF Skill"
+    ]
+  },
+  "live": {
+    "observed_at_utc": "2026-10-13T17:38:22.620187+00:00",
+    "same_ID": "00d55470-9f68-4849-aa25-b3d67ab70441",
+    "new_notice": {
+      "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/nano-pdf/LICENSE",
+      "bytes": 1070,
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "mode": "0644",
+      "uid": 501,
+      "gid": 20
+    },
+    "all_285_rows_same": true,
+    "source_counts": {
+      "git": 259,
+      "import": 24,
+      "local": 2
+    },
+    "all_3011_existing_package_files_bytes_modes_owners_unchanged": true,
+    "all_736_explicit_pairs_preserved": true,
+    "same_native_full_entry": 1605,
+    "native_files": [
+      "LICENSE",
+      "SKILL.md"
+    ],
+    "exact_Hermes_literal_link_and_both_complete_reads": true,
+    "native_original_import_ref_and_selection": {
+      "id": "00d55470-9f68-4849-aa25-b3d67ab70441",
+      "name": "nano-pdf",
+      "description": "Edit text in existing PDFs via natural-language prompts.",
+      "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/nano-pdf",
+      "enabled": true,
+      "tags": [],
+      "source_type": "import",
+      "source_ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/nano-pdf",
+      "preset_ids": [],
+      "presets": [],
+      "deployed_to": [
+        "hermes"
+      ]
+    },
+    "original_fixture_complete_read_rollback_refusal_full_restore": true,
+    "whole_goal_complete": false,
+    "unproved": [
+      "Running Manager GUI body",
+      "Hermes retained-session catalog/withdrawal/refusal/restoration",
+      "Nano-PDF paid document-editing runtime and API credentials",
+      "Latest upstream standalone automatic update; current stable Hermes uses merged PDF reference"
+    ],
+    "records": [
+      {
+        "label": "live-before-source-status",
+        "argv": [
+          "git",
+          "-C",
+          "/Users/yheng/projects/personal-agent-skills",
+          "status",
+          "--porcelain=v1"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "live-before-backup-status",
+        "argv": [
+          "git",
+          "-C",
+          "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+          "status",
+          "--porcelain=v1"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "live-immediate-before-list",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+          "skills",
+          "list"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "live-notice-native-list",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+          "skills",
+          "list"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      },
+      {
+        "label": "live-notice-native-full-show",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+          "skills",
+          "show",
+          "00d55470-9f68-4849-aa25-b3d67ab70441"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 25
+      }
+    ]
+  },
+  "native_backup_publication": {
+    "observed_at_utc": "2026-10-13T17:42:58.971714+00:00",
+    "native_backup_HEAD": "a29cf440285d7d0bc2acd47b3275d59bfe731de9",
+    "remote_main": "a29cf440285d7d0bc2acd47b3275d59bfe731de9",
+    "full_remote_leaves_equal": 2963,
+    "remote_tree_not_truncated": true,
+    "complete_changed_and_unchanged_entry_bodies": [
+      {
+        "path": "nano-pdf/SKILL.md",
+        "bytes": 1605,
+        "sha256": "e0bdce5fe2d2c8f657f520337cc1cd8d26b13edb60decaafdd9865d4567289ea",
+        "remote_complete_body_equal": true,
+        "blob": "a8022c8185f4f4e7a016437a738090df086ea267",
+        "mode": "100644"
+      },
+      {
+        "path": "nano-pdf/LICENSE",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "remote_complete_body_equal": true,
+        "blob": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "mode": "100644"
+      },
+      {
+        "path": "deployment-targets.json",
+        "bytes": 520600,
+        "sha256": "b9fc6b5b443874e2992c058ede12a8791b7c80541d642d963f29b19b22e4355c",
+        "remote_complete_body_equal": true,
+        "blob": "82bbad2303ed2a8fff74bae5516841fb0cb91462",
+        "mode": "100644"
+      }
+    ],
+    "clean_native_worktree": true,
+    "device_local_native_identity_preserved": true,
+    "records": [
+      {
+        "label": "live-native-original-backup-push",
+        "argv": [
+          "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+          "--json",
+          "--skills-root",
+          "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+          "git",
+          "push"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 80
+      },
+      {
+        "label": "backup-remote-acceptance-local-HEAD",
+        "argv": [
+          "git",
+          "-C",
+          "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+          "rev-parse",
+          "HEAD"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 45
+      },
+      {
+        "label": "backup-remote-acceptance-local-status",
+        "argv": [
+          "git",
+          "-C",
+          "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+          "status",
+          "--porcelain=v1"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 45
+      },
+      {
+        "label": "backup-remote-acceptance-main",
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills-library/git/ref/heads/main"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 45
+      },
+      {
+        "label": "backup-remote-acceptance-full-tree",
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills-library/git/trees/a29cf440285d7d0bc2acd47b3275d59bfe731de9?recursive=1"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 45
+      },
+      {
+        "label": "backup-remote-acceptance-local-full-tree",
+        "argv": [
+          "git",
+          "-C",
+          "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+          "ls-tree",
+          "-r",
+          "-z",
+          "a29cf440285d7d0bc2acd47b3275d59bfe731de9"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 45
+      },
+      {
+        "label": "backup-remote-raw-nano-pdf__SKILL.md",
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "-H",
+          "Accept: application/vnd.github.raw+json",
+          "repos/HengYangDS/personal-agent-skills-library/contents/nano-pdf/SKILL.md?ref=a29cf440285d7d0bc2acd47b3275d59bfe731de9"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 45
+      },
+      {
+        "label": "backup-remote-raw-nano-pdf__LICENSE",
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "-H",
+          "Accept: application/vnd.github.raw+json",
+          "repos/HengYangDS/personal-agent-skills-library/contents/nano-pdf/LICENSE?ref=a29cf440285d7d0bc2acd47b3275d59bfe731de9"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 45
+      },
+      {
+        "label": "backup-remote-raw-deployment-targets.json",
+        "argv": [
+          "/opt/homebrew/bin/gh",
+          "api",
+          "-H",
+          "Accept: application/vnd.github.raw+json",
+          "repos/HengYangDS/personal-agent-skills-library/contents/deployment-targets.json?ref=a29cf440285d7d0bc2acd47b3275d59bfe731de9"
+        ],
+        "exit_code": 0,
+        "deadline_seconds": 45
+      }
+    ],
+    "whole_goal_complete": false
+  },
+  "current_approach": "One absent original notice added to already selected physical central package after successful isolated original Manager read/rollback/refusal/full restoration. Native binding, ID, full entry and Hermes selection unchanged. No runtime controller or new package duplicate.",
+  "failed_path_disposition": "Original no-change commit and unsupported snapshot tag were refused. Original native source rebinding retained an unwanted old ref during snapshot restore; central-self local copy was refused. Full result bodies retained. These routes were not promoted; exact notice-only path preserves existing source binding.",
+  "retained_public_custody": "retained-evidence-manifest.json",
+  "source_publication": {
+    "state": "Pending signed source publication and complete independent remote readback"
+  },
+  "housekeeping": {
+    "state": "Pending exact holder/manifest-qualified fixture and generated-namespace retirement after public custody publication",
+    "stage": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014",
+    "native_namespace": "/Users/yheng/.skills-manager/external/skills-ec52dbb2a7",
+    "owner": "existing source task and original Manager",
+    "next_action": "Publish complete public custody; qualify native bundle, full manifest/owners/holders; retire only exact owned fixture namespace and stage; prove absence with current source/library and siblings preserved",
+    "review_date": "2026-10-14 at next safe active-work boundary"
+  },
+  "unproved": [
+    "Live Manager detail GUI",
+    "Hermes retained-session lifecycle",
+    "Fresh-clone exact non-null import source.ref recovery",
+    "Paid Nano-PDF document editing and runtime credentials",
+    "Automatic latest-upstream standalone maintenance"
+  ],
+  "whole_goal_complete": false,
+  "source_quality": {
+    "original_native_format_and_check": "results/source-native-format.json; results/source-native-quality-check.json",
+    "original_declared_spacing_regressions": "20 passed, 0 failed; results/source-native-spacing-test.stdout",
+    "diff_check_passed": true,
+    "original_staged_security_scan": {
+      "findings": 8,
+      "classification": "All exact public signing fingerprints or retained executable digests; no credential value; full redacted native report and exact classification retained"
+    },
+    "publisher_sources_not_formatted": true,
+    "configured_source_origin": "git@github.com:HengYangDS/personal-agent-skills.git",
+    "native_source_identity": "HengYang / hengyang.2003@tsinghua.org.cn; original Git SSH signing"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "/opt/homebrew/bin/deno",
+    "task",
+    "test"
+  ],
+  "original_stdout_encoding": "utf-8",
+  "original_stdout": "running 20 tests from ./tests/markdown-spacing_test.ts\nnative task deadlines terminate owned child processes ... ok (1s)\nfront matter, headings and paragraphs have one separating blank line ... ok (756ms)\nblockquote paragraphs use one prefixed blank line without padding ... ok (670ms)\ntight list items and their nested code stay tight ... ok (1s)\nmulti-paragraph list items keep their semantic separation ... ok (741ms)\nmulti-paragraph list items retain a separator before the next item ... ok (938ms)\nnumbered continuation lists keep their explicit paragraph boundary ... ok (702ms)\ntop-level lists and fenced code have one separating blank line ... ok (754ms)\ntables are separated from prose and following blockquotes ... ok (747ms)\nfile boundaries have no padding and one final newline ... ok (798ms)\nprose spacing does not compress Python declarations inside fences ... ok (788ms)\nexisting prose wrapping and Chinese text are preserved ... ok (667ms)\ntight list headings do not acquire loose-list padding ... ok (676ms)\nindependent blockquotes pass the declared check after formatting ... ok (658ms)\nreal-file fix and check refuse ambient formatter, editorconfig and ignore overrides without mutation ... ok (1s)\nnative formatter target width 100 ignores ambient configuration and preserves prose ... ok (1s)\ndeclared default scope refuses each owned input without mutation and preserves complete sources ... ok (5s)\nthematic breaks use one separator on each side ... ok (803ms)\nnested blockquote separators retain their current quote depth ... ok (787ms)\nbyte-exact embedded Markdown uses the original formatter ignore control ... ok (786ms)\n\nok | 20 passed | 0 failed (21s)\n\n",
+  "original_bytes": 1682,
+  "original_sha256": "d74e937ac032af1aa8ec04891bb7f836a7dcad3753691c019a5a84acd725b5b6",
+  "qualification": "Complete native stdout is preserved as reversible JSON content because git diff --check rejects its tool-generated extra trailing empty line. This is evidence serialization, not source formatting or output mutation."
+}
