@@ -38691,6 +38691,71 @@
       "stdout_complete": "{\"base_dir\":\"/Users/yheng/.skills-manager/external/skills-703ea2f744\",\"skills_dir\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-historical-three-notices-20261014/fixture/skills\",\"db_path\":\"/Users/yheng/.skills-manager/external/skills-703ea2f744/skills-manager.db\",\"metadata_dir\":\"/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-historical-three-notices-20261014/fixture/skills/.skills-manager\",\"skill_count\":0,\"preset_count\":1,\"active_preset_id\":\"b0d96d2c-0470-43b5-8788-aa9b76059b5d\"}\n",
       "stderr_complete": "",
       "elapsed_seconds": 0.021
+    },
+    {
+      "phase": "exact_temporary_tag_remote_preview",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "--signal=TERM",
+        "--kill-after=3",
+        "20",
+        "gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills-library/git/ref/tags/sm-v-20261013-212700-ef6fe2b"
+      ],
+      "exit_code": 0,
+      "stdout_complete": "{\"ref\":\"refs/tags/sm-v-20261013-212700-ef6fe2b\",\"node_id\":\"REF_kwDOUu_gEdoAJnJlZnMvdGFncy9zbS12LTIwMjYxMDEzLTIxMjcwMC1lZjZmZTJi\",\"url\":\"https://api.github.com/repos/HengYangDS/personal-agent-skills-library/git/refs/tags/sm-v-20261013-212700-ef6fe2b\",\"object\":{\"sha\":\"ef6fe2bd390f8fee44e3712adf105ff73d32ad48\",\"type\":\"commit\",\"url\":\"https://api.github.com/repos/HengYangDS/personal-agent-skills-library/git/commits/ef6fe2bd390f8fee44e3712adf105ff73d32ad48\"}}",
+      "stderr_complete": ""
+    },
+    {
+      "phase": "exact_temporary_tag_remote_retirement",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "--signal=TERM",
+        "--kill-after=3",
+        "20",
+        "gh",
+        "api",
+        "--method",
+        "DELETE",
+        "repos/HengYangDS/personal-agent-skills-library/git/refs/tags/sm-v-20261013-212700-ef6fe2b"
+      ],
+      "exit_code": 0,
+      "stdout_complete": "",
+      "stderr_complete": ""
+    },
+    {
+      "phase": "exact_temporary_tag_remote_refusal",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "--signal=TERM",
+        "--kill-after=3",
+        "20",
+        "gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills-library/git/ref/tags/sm-v-20261013-212700-ef6fe2b"
+      ],
+      "exit_code": 1,
+      "stdout_complete": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/git/refs#get-a-reference\",\"status\":\"404\"}",
+      "stderr_complete": "gh: Not Found (HTTP 404)\n"
+    },
+    {
+      "phase": "exact_temporary_tag_local_retirement",
+      "argv": [
+        "/opt/homebrew/bin/gtimeout",
+        "--signal=TERM",
+        "--kill-after=3",
+        "20",
+        "git",
+        "-C",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "tag",
+        "-d",
+        "sm-v-20261013-212700-ef6fe2b"
+      ],
+      "exit_code": 0,
+      "stdout_complete": "Deleted tag 'sm-v-20261013-212700-ef6fe2b' (was ef6fe2b)\n",
+      "stderr_complete": ""
     }
   ],
   "whole_goal_complete": false,
@@ -39101,6 +39166,15 @@
       "sha": "ef6fe2bd390f8fee44e3712adf105ff73d32ad48",
       "observed_present": true,
       "correction": "The intended local-only tag was published by the subsequent original Manager push. Retire this exact temporary tag only; preserve commit and accepted backup tag."
+    },
+    "temporary_tag_retirement": {
+      "at_utc": "2026-10-13T21:49:55Z",
+      "exact_tag": "sm-v-20261013-212700-ef6fe2b",
+      "local_ref_absent": true,
+      "remote_exact_HTTP_404": true,
+      "original_preimage_commit_retained": true,
+      "accepted_native_restore_snapshot_retained": true,
+      "only_owned_temporary_tag_removed": true
     }
   },
   "live_results": [
@@ -43949,7 +44023,7 @@
     "retention": "Unique original native fixture/import/ref rollback and failed-path history; retained by this batch evidence owner."
   },
   "housekeeping": {
-    "state": "previewed; unique public custody preserved, exact fixture row released, physical/library source protection passed; cleanup not yet applied",
+    "state": "Accepted exact no-follow retirement; unique complete native history and publisher custody retained remotely",
     "targets": [
       "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes-historical-three-notices-20261014",
       "/Users/yheng/.skills-manager/external/skills-703ea2f744"
@@ -46369,8 +46443,16 @@
       "physical_recovery_map_equal": true
     },
     "owner": "existing Skills source task; original Manager fixture state",
-    "next_action": "Publish full custody before exact no-follow cleanup; then retire one verified owned recovery tag locally and remotely, preserving retained native backup commits/tags",
-    "review_date": "2026-10-14 safe closeout boundary"
+    "next_action": "No pending exact batch cleanup; preserve unique source/history evidence and remaining native-consumer boundaries.",
+    "review_date": "2026-10-14 safe closeout boundary",
+    "accepted_at_utc": "2026-10-13T21:49:35Z",
+    "removed_files": 142,
+    "removed_bytes": 1238890,
+    "removed_empty_directories": 116,
+    "both_exact_targets_absent": true,
+    "preserved_siblings_equal": true,
+    "all_private_native_bodies_not_read": true,
+    "exit_condition_satisfied": true
   },
   "python_Playwright_prerequisite_readback": {
     "at_utc": "2026-10-13T21:36:52Z",
@@ -46419,5 +46501,55 @@
     "unproved": "Whole eight-outcome goal, historical API functionality, current warm consumer/UI refresh, natural model triggering and external-owner installed/task-artifact acceptance remain open.",
     "root_cause_and_strategy": "Import/local metadata is not authorship. Compare complete historical immutable bytes; restore source/notices and native maintainability without silently replacing historical interfaces, forcing same-source trials or creating another control plane. Preserve native refusal shape and qualify exact caller assertions rather than repeat successful mutations.",
     "next_action": "Publish complete unique public custody once; retire exact proved disposable fixture files/namespace and the published temporary recovery tag; then publish truthful closed batch checkpoint, retaining current full-goal gaps."
+  },
+  "public_custody_publication": {
+    "at_utc": "2026-10-13T21:48:48Z",
+    "commit": "ede7b5775f44a461f2d5c252923e017a03fb2611",
+    "remote_main_equal": true,
+    "remote_signature_verified": true,
+    "complete_leaf_count": 5661,
+    "all_modes_blobs_paths_equal": true,
+    "changed_complete_bodies": [
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "mode": "100644",
+        "blob": "1159d311740b8be644722ba681cad71684425760",
+        "bytes": 161803,
+        "sha256": "019fee60da7cf437cfcaffd7304523e418228d4ec934b6e71780e5a53c6133ee",
+        "complete_remote_body_equal": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-historical-three-notices-20261014-history.bundle",
+        "mode": "100644",
+        "blob": "6f53ac927002f77ba6086e17d93559025cd262c0",
+        "bytes": 11505,
+        "sha256": "f2d807079bfce90e36617994a8febc40fd2e26c9449eaae9736fc1b835233691",
+        "complete_remote_body_equal": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-historical-three-notices-20261014.json",
+        "mode": "100644",
+        "blob": "2c8e807e3aadb6245a9423e45ede163b10604b59",
+        "bytes": 3180055,
+        "sha256": "0fef748063cdfcc397dfe2450e880fc4549dd5eb794e406b4acaaac5b62ad7cb",
+        "complete_remote_body_equal": true
+      }
+    ],
+    "unique_blobs_read": 3,
+    "elapsed_seconds": 8.354,
+    "cleanup_authority": "Unique complete public source/fixture rollback custody is accepted remotely; exact proved disposable work roots may now retire."
+  },
+  "final_batch_acceptance": {
+    "at_utc": "2026-10-13T21:50:26Z",
+    "all_285_native_rows_preserved": true,
+    "all_agents_presets_preserved": true,
+    "all_2863_original_package_files_and_752_links_preserved": true,
+    "all_durable_originals_notices_equal": true,
+    "physical_recovery_map_equal": true,
+    "exact_owned_work_and_namespace_absent": true,
+    "exact_owned_temporary_tag_absent_locally_and_remotely": true,
+    "accepted_native_backup_and_full_public_native_history_preserved": true,
+    "whole_goal_complete": false,
+    "limits": "Historical current API behavior, actual warm consumers, native GUI, natural triggering and external owner task-artifact acceptance remain unproved."
   }
 }

@@ -24,9 +24,14 @@ original-source rollback, withdrawal/refusal and restoration. The original nativ
 library backup `6101462d0d6eeef6c5446980878ac4ca1ace50db` has all 2,811 remote
 leaf modes/blobs and every changed complete body independently equal. The exact
 fixture ID was released and its reader refused lookup; unique complete native
-history is retained in the linked receipt's verified Git bundle. Exact temporary
-workspace/namespace and one temporary recovery-tag cleanup remain previewed, not
-yet accepted. The three historical interfaces are absent from selected official
+history is retained in the linked receipt's verified Git bundle and accepted
+signed publication. Exact holder, manifest, body, mode, owner and inode checks
+retired 142 disposable files (1,238,890 bytes) and 116 empty directories; both
+owned workspace/namespace roots are absent and preserved siblings remain equal.
+The one temporary recovery tag is absent locally and remotely; its original
+backup commit and the accepted native restore snapshot remain. Private native
+files were handled by metadata only, without body reads. The three historical
+interfaces are absent from selected official
 Hermes stable 0.21.7; current API functionality and running-consumer use remain
 unproved, and no different interface was silently substituted.
 
