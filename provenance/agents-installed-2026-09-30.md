@@ -7,6 +7,25 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+The six historical GitHub imports now have qualified complete official ancestry
+at Hermes commit `4fcbe2d59c6b6daca8d64d67a7f71bb10dd89fa9`, immediately before the
+official six-way consolidation. All 16 original files and 87,051 bytes equal the
+immutable upstream and their human-import preimages; each same-ID package now
+includes the complete 1,070-byte original MIT notice. The original Manager update,
+complete entry reads and representative no-force notice rollback/restoration pass.
+All 279 unaffected rows/manifests, 285 IDs, 723 deployment pairs and 748 unique
+literal links remain equal; historical 751 observations included three repeated
+Agent aliases, not extra physical links. No package was deployed or removed.
+The current default workflow remains the official consolidated `github`, whose
+full references retain all six workflows: four equal the original workflow bodies,
+and two differ only in official CI-log scratch paths. Keep the complete historical
+packages and choices, not independently modernized copies or shortened cards.
+Individual name/basename lineage now covers 259/285; this is not exclusive
+authorship, all-current freshness or task/GUI acceptance. Source publication,
+content-identical native Git binding, recovery-map/backup and exact cleanup are
+the remaining effects of this batch. [Complete historical-source transaction](skill-stack-doctor/native-six-historical-github-sources-20261013.json)
+retains the original source, comparison and precise acceptance limits.
+
 On 13 October, the source-owned original `deno task fmt` and `check` now bind the
 user-approved target width of 100 while preserving prose wrapping and their same
 five declared inputs. The previous native width-80 baseline fails the new
