@@ -7,6 +7,19 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+On 13 October, the source-owned original `deno task fmt` and `check` now bind the
+user-approved target width of 100 while preserving prose wrapping and their same
+five declared inputs. The previous native width-80 baseline fails the new
+86-byte-line control; the current real-file fix/check/refusal/idempotence journey
+and all 20 original/focused regressions pass. All 4,534 unaffected tracked
+bodies, modes and owners remain equal; publisher packages, captures, immutable
+evidence and native Manager/Agent state were not formatting targets. There is no
+active OpenSpec Change or operational `tasks.md` here: the sole matched filename
+is a complete publisher reference and remains untouched. This is source-native
+formatting acceptance, not universal loaded-rule or consumer-task acceptance.
+The [complete width transaction](skill-stack-doctor/native-format-width-100-20261013.json)
+owns original failures, preimages, complete results, publication and exact cleanup.
+
 On 12 October, the human confirmed that the 131 newly imported Manager packages
 were their own GUI operation. Root now accepts complete parity of all 613 files,
 8,859,041 bytes per side and modes with the recorded sources, plus complete
