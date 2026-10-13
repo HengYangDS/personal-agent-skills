@@ -56,6 +56,14 @@ Exact cleanup retired 2,528 work leaves (183,892,944 bytes) and 753 empty
 directories, retaining failed evidence and native predecessor recovery.
 [Complete stable upgrade receipt](archify/stable-3.1.0-20261014/receipt.json)
 keeps complete-source, consumer, rollback and publication claims separate.
+Signed source commit `f4f2bcab63c14cddade4d9af1cdadda61e6729bc` is now
+independently accepted at remote `main`: all 5,644 leaf paths, blobs and modes
+match, and all 81 changed file bodies (80 unique blobs) were read back equal.
+[Complete source publication acceptance](archify/stable-3.1.0-20261014/source-complete-remote-acceptance.json)
+retains the current native forge and signature evidence without claiming GUI
+or running-session refresh. Python Playwright 1.63.0/Python 3.12.15 also passed
+a fresh native headless launch, DOM/click assertions and in-memory 640x360 PNG
+check. No duplicate installation or persistent browser test was created.
 New ERD/Class/Tree/Timeline/Waterfall support is publisher scope and doctor
 discovery, not all-type useful-task or eight running-Agent refresh acceptance.
 The whole workstation goal and its eight outcomes remain active. Do not repeat
