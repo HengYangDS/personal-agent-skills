@@ -1,0 +1,21 @@
+{
+  "label": "corrected-native-signed-source-commit",
+  "argv": [
+    "git",
+    "-c",
+    "user.name=HengYang",
+    "-c",
+    "user.email=hengyang.2003@tsinghua.org.cn",
+    "-c",
+    "gpg.format=ssh",
+    "-c",
+    "user.signingkey=/Users/yheng/.ssh/id_ed25519_github_signing_yheng_20260717.pub",
+    "commit",
+    "-S",
+    "-m",
+    "Preserve complete official Nano-PDF source and notice with unchanged native selection"
+  ],
+  "cwd": "/Users/yheng/projects/personal-agent-skills",
+  "exit_code": 0,
+  "deadline_seconds": 60
+}

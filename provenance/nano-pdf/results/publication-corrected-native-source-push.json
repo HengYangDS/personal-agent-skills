@@ -1,0 +1,16 @@
+{
+  "label": "corrected-native-source-push",
+  "argv": [
+    "git",
+    "-c",
+    "credential.helper=",
+    "-c",
+    "credential.helper=!/opt/homebrew/bin/gh auth git-credential",
+    "push",
+    "https://github.com/HengYangDS/personal-agent-skills.git",
+    "HEAD:refs/heads/main"
+  ],
+  "cwd": "/Users/yheng/projects/personal-agent-skills",
+  "exit_code": 0,
+  "deadline_seconds": 90
+}

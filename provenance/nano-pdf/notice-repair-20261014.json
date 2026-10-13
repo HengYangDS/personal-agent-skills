@@ -647,7 +647,13 @@
   "failed_path_disposition": "Original no-change commit and unsupported snapshot tag were refused. Original native source rebinding retained an unwanted old ref during snapshot restore; central-self local copy was refused. Full result bodies retained. These routes were not promoted; exact notice-only path preserves existing source binding.",
   "retained_public_custody": "retained-evidence-manifest.json",
   "source_publication": {
-    "state": "Pending signed source publication and complete independent remote readback"
+    "state": "Accepted signed original Git source and complete independent remote readback",
+    "source_HEAD": "b50f2313088de1287cb27fd509590aca7d9ebfc4",
+    "full_remote_leaves_equal": 5372,
+    "all_298_changed_bodies_equal": true,
+    "unique_changed_blob_bodies": 159,
+    "evidence": "results/publication-source-complete-remote-acceptance.json",
+    "unchanged_configured_origin": "git@github.com:HengYangDS/personal-agent-skills.git"
   },
   "housekeeping": {
     "state": "Pending exact holder/manifest-qualified fixture and generated-namespace retirement after public custody publication",
@@ -655,7 +661,9 @@
     "native_namespace": "/Users/yheng/.skills-manager/external/skills-ec52dbb2a7",
     "owner": "existing source task and original Manager",
     "next_action": "Publish complete public custody; qualify native bundle, full manifest/owners/holders; retire only exact owned fixture namespace and stage; prove absence with current source/library and siblings preserved",
-    "review_date": "2026-10-14 at next safe active-work boundary"
+    "review_date": "2026-10-14 at next safe active-work boundary",
+    "preview": "results/exact-cleanup-preview.json",
+    "holder_and_custody_acceptance": "results/cleanup-holder-and-custody-acceptance.json"
   },
   "unproved": [
     "Live Manager detail GUI",
@@ -667,7 +675,7 @@
   "whole_goal_complete": false,
   "source_quality": {
     "original_native_format_and_check": "results/source-native-format.json; results/source-native-quality-check.json",
-    "original_declared_spacing_regressions": "20 passed, 0 failed; results/source-native-spacing-test.stdout",
+    "original_declared_spacing_regressions": "20 passed, 0 failed; complete original stdout in results/source-native-spacing-test-output-original.json",
     "diff_check_passed": true,
     "original_staged_security_scan": {
       "findings": 8,
@@ -676,5 +684,13 @@
     "publisher_sources_not_formatted": true,
     "configured_source_origin": "git@github.com:HengYangDS/personal-agent-skills.git",
     "native_source_identity": "HengYang / hengyang.2003@tsinghua.org.cn; original Git SSH signing"
-  }
+  },
+  "complete_original_publication_transport": {
+    "publication/corrected-native-staged-paths.stdout": "results/publication-corrected-native-staged-paths.stdout.original.json",
+    "publication/original-native-staged-paths.stdout": "results/publication-original-native-staged-paths.stdout.original.json",
+    "remote/changed-paths.stdout": "results/remote-changed-paths.stdout.original.json",
+    "remote/local-full-tree.stdout": "results/remote-local-full-tree.stdout.original.json"
+  },
+  "complete_original_remote_response_archive": "results/source-remote-original-bodies.tar.gz",
+  "complete_original_remote_response_archive_qualification": "results/source-remote-original-bodies-custody.json"
 }
