@@ -136,9 +136,12 @@
     ],
     "native_baseline_binding_same_ID": true,
     "selected_current_binding": {
-      "type": "local",
-      "ref": "/Users/yheng/projects/personal-agent-skills/skills/obliteratus",
-      "no_sync": true
+      "type": "git",
+      "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/obliteratus",
+      "branch": null,
+      "selected_revision": "69558038bf631cea073ebab7b246f84fb7a34eb7",
+      "no_force_content_changed": false
     }
   },
   "runtime_acceptance": {
@@ -147,7 +150,9 @@
     "running_GUI": false,
     "helper_execution": false,
     "useful_model_task": false,
-    "natural_model_triggering": false
+    "natural_model_triggering": false,
+    "same_ID_complete_Git_bind_and_exact_original_import_rollback": true,
+    "remote_Git_maintenance": true
   },
   "limits": [
     "Preserved candidate only; do not execute configuration/model/refusal-removal helpers.",

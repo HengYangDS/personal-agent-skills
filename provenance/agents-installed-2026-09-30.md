@@ -9,14 +9,21 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 On 13 October, Root independently matched the complete imported `godmode`
 (9 files) and `obliteratus` (6 files) to original historical Hermes commits.
-Original Manager same-ID updates now preserve complete unchanged v0.21.7
+Original Manager same-ID updates preserve complete unchanged v0.21.7
 procedures, references, helpers and original notices. Both candidates remain
 undeployed with no preset membership; no helper, model, credential, session
 or GUI operation was executed. Native complete reads, exact import-type/ref
-rollback and exact-ID refusal passed in the owned fixture. All 285 IDs,
-283 unaffected rows, 736 explicit pairs, 759 literal links and 56 Agent records
-remain unchanged. Content-identical Git source binding, the existing recovery
-map and exact local/remote custody/cleanup remain pending for this batch.
+rollback and exact-ID refusal passed in the owned fixture. Original no-force,
+content-identical Git maintenance binding preserves both IDs and complete
+package bytes. The existing recovery map and native backup are accepted:
+all 2,955 remote leaves/modes and 15 complete affected bodies equal snapshot
+`2abd8b7821ee28dbd414f62857e6671e6d73aaa5`. All 285 IDs, 283 unaffected rows,
+736 explicit pairs, 759 literal links and 56 Agent records remain unchanged.
+Current source counts are 257 Git / 26 import / two local. Signed source
+`69558038bf631cea073ebab7b246f84fb7a34eb7` has equal 4,628 remote leaf IDs/modes
+and 40 complete affected bodies. Final status publication and exact qualified
+stage/fixture disposal remain pending; source maintenance does not close the
+full capability goal.
 The original complete import predecessors and the bounded Baoyu/duplicate
 Hermes findings are retained in the [existing import receipt](skill-stack-doctor/native-import-complete-maintenance-20261013.json#native_20261013_remaining_official_origin_and_two_complete_updates).
 Baoyu has a verified primary source and newer native tool routing; its current
@@ -28,7 +35,7 @@ previously imported Agent targets. Its exact native log names all 13 registratio
 the complete immutable official source proves the exact-import-path, full-content
 and fresh pre-write checks before native adoption. This is no longer an
 unattributed other-Agent hypothesis. Root's GUI `getApp` can launch an inactive
-App, so it was not guaranteed read-only. Native current state is 285 IDs,
+App, so it was not guaranteed read-only. Native state at that checkpoint was 285 IDs,
 255 Git / 28 import / two local sources, 736 explicit pairs across 17 consumers
 and 759 distinct literal links. All 748 prior link paths remain; 11 category
 links are newly managed and two Cursor links now point to complete central
@@ -521,19 +528,19 @@ Skills/library observations were refreshed on 13 October local time through the 
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                                      | Acceptance limit                                                                              |
-| ------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library               | An available CLI or link is not a loaded task or current GUI proof.                           |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                  | Its parent and external-state namespace are not the resolver's package root.                  |
-| Sources             | 285 package rows: 255 Git, 28 imports and two local bindings                | Import ownership is confirmed; acquisition does not prove original authorship or admission.   |
-| Explicit deployment | 736 pairs across 17 consumers; 759 distinct literal links; 56 Agent records | Startup backfill is not a new human choice or loaded-task proof.                              |
-| Maintained source   | 232 package directories and 1,617 complete regular package files            | This checkout owns selected complete sources/provenance, not another installer.               |
-| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                      | Configured workloads do not prove complete semantics, consent or running-user withdrawal.     |
-| Native backup       | Original native snapshot `a1c823928754051f49b7598ae4717dab988906c6`         | All 2,951 remote leaves and four current changed complete bodies verified; not live failover. |
+| Subject             | Current observed scope                                                      | Acceptance limit                                                                            |
+| ------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library               | An available CLI or link is not a loaded task or current GUI proof.                         |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                  | Its parent and external-state namespace are not the resolver's package root.                |
+| Sources             | 285 package rows: 257 Git, 26 imports and two local bindings                | Import ownership is confirmed; acquisition does not prove original authorship or admission. |
+| Explicit deployment | 736 pairs across 17 consumers; 759 distinct literal links; 56 Agent records | Startup backfill is not a new human choice or loaded-task proof.                            |
+| Maintained source   | 234 package directories and 1,636 complete regular package files            | This checkout owns selected complete sources/provenance, not another installer.             |
+| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                      | Configured workloads do not prove complete semantics, consent or running-user withdrawal.   |
+| Native backup       | Original native snapshot `2abd8b7821ee28dbd414f62857e6671e6d73aaa5`         | All 2,955 remote leaves and 15 current changed complete bodies verified; not live failover. |
 
 The two separately owned local bindings are the original Hindsight and OpenMontage
-packages, not local inventions. 103 of the 131 manual imports have qualified
-complete maintained Git distributions/notices. The remaining 28 are not
+packages, not local inventions. 105 of the 131 manual imports have qualified
+complete maintained Git distributions/notices. The remaining 26 are not
 automatically damaged or locally authored. Thirteen native startup-adopted
 targets retain their recorded historical import paths; a central-self import
 reference does not establish upstream ancestry. Preserve complete publisher resources,
