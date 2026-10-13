@@ -1828,9 +1828,19 @@ manual imports now have qualified complete maintained sources/notices.
 The native backup scan retained two unchanged, redacted generic-api-key matches
 on public executable-digest metadata. Both current exact values match the
 previously accepted original AIGW `v0.3.1` binary evidence. No credential read,
-global ignore, unchanged retry or zero-finding claim was used. Exact owned
-workspace cleanup follows full receipt publication and its declared no-follow
-manifest; original native full reads and all unaffected state remain accepted.
+global ignore, unchanged retry or zero-finding claim was used. Full binding and
+backup evidence was signed and read back at
+`e2049826b8219eda96d22b459c46be9a548bb702`: all 3,979 full remote leaves and six
+changed complete bodies match. Exact no-follow cleanup removed 195
+manifest-qualified files and 25 proved-empty directories, releasing 476,512,605
+regular bytes. The one owned workspace is absent; 127 unique complete text
+records, complete original sources/notices and untouched import predecessors
+remain in this source/Git owner. Parent identity and preserved foreign scope are
+unchanged. Original native full reads and all unaffected state remain accepted.
+Final changed cleanup-state publication is verified through native Git/forge
+and this conversation, not a recursively self-publishing receipt. This bounded
+source/update/binding/backup/cleanup batch is closed; required GUI/task and
+whole-goal consumer/owner gaps are not relabelled complete.
 Complete decisions and native evidence: [four-source receipt](skill-stack-doctor/native-four-remaining-complete-sources-20261013.json).
 GUI use, natural triggering, useful model tasks and the whole workstation goal
 remain separate and incomplete; source counts cannot close those requirements.
