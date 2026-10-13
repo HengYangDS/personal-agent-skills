@@ -284,7 +284,16 @@ and derived source fields changed; every ID, choice and all 751 links remain
 preserved. Original backup `dbca29a7f67fd66949a7b536ea296a8455771439`, snapshot
 `sm-v-20261013-030441-dbca29a`, has all 2,939 remote leaves/modes and six complete
 affected paths equal with device identity and clean native state preserved.
-Evidence/closeout publication and exact owned workspace cleanup remain pending.
+Complete evidence was signed and fully read back at
+`4afb4751b1125cb9902453ef79dc0e9857700d86`: all 4,090 leaf identities/modes and
+four affected complete bodies equal. Exact owned work is absent after complete
+text/binary retained-body, hash/mode/owner and no-holder checks; 158 files,
+19 directories and 16,494,037 bytes were retired. This lineage/notice/native
+binding/backup and exact-workspace batch is closed; final status publication
+remains with the existing Git owner. Current exact name/basename lineage lookup
+covers 250 of 285 native packages, not a whole-library official-origin or
+useful-task completion verdict. Thirty-seven native imports and the broader
+consumer, MCP, ETHOS and MEMORY obligations remain open.
 
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
