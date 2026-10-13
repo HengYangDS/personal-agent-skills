@@ -7,41 +7,45 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-Five more human-imported packages now have exact official historical Hermes
-provenance: `jupyter-live-kernel`, `petdex`, `session-librarian`, `plan` and
-`touchdesigner-mcp`. All 27 original files, including the latter's complete
-23-file procedure/reference/helper package, were read back equal to immutable
-publisher blobs and modes. Five original Hermes MIT notices and one original
-Superpowers notice for `plan`'s explicitly declared writing-craft adaptation
-were added; no procedure was shortened, formatted or replaced. The exact
-Superpowers derivation commit remains unproved. Original Manager's same-ID
-published Git/old import-ref rollback/update/withdrawal/refusal/restoration
-journey qualifies the undeployed Jupyter maintenance binding. The four existing
-nested Hermes target links, central-self import refs and choices remain intact.
-[Complete five-source repair](skill-stack-doctor/native-historical-five-notices-20261014.json)
-retains the unchanged full sources and every native result. Fresh original
-Hermes `skill_view` reads all 31 affected entries, references, helpers and notices
-completely and equally, with preprocessing disabled and no helper/model/config
-execution. Original external-root security warnings are preserved. This is not
-a retained-session refresh or proof of the historical external APIs.
+The 14 October retrospective keeps the full eight-outcome goal active. Original
+Manager 1.41.0 distinguishes portable import metadata from runtime source refs.
+A materially different, content-identical native local import from the actual
+central Petdex into an unexposed destination, followed by original snapshot
+restore, recovers the same ID, complete entry/notice, modes, owners and exact
+original runtime import ref. The original same-ID no-force Git binding and
+unchanged update also preserve those files. This qualifies a distinct-destination
+fixture only: the live central-self source and target coincide, and its native
+self-copy refusal remains unrepaired. No live source binding was promoted,
+removed or reinstalled; no database, vendor, Agent config, model or service was
+changed. [Complete native source-recovery qualification](skill-stack-doctor/native-central-self-source-recovery-20261014.json)
+preserves all original commands, successful results and qualified failures.
 
-All 285 IDs, 284 unaffected native rows, 2,866 preceding files and 762 recursively
-inventoried literal links remain equal; all 736 deployment pairs and presets
-are unchanged. Maintenance states are now 263 Git, 20 import and two local;
-111 of the 131 manual imports have maintained Git sources. Original native
-library backup `90f6c11bd915e2ff73850c3baad8d8d3e8968b4f` has all 2,817 remote
-leaves/modes/blobs and all eight changed complete bodies independently equal.
-Five exact fixture IDs were withdrawn and their native readers refused lookup;
-the complete public native history bundle is preserved and independently accepted
-with its signed remote publication. Exact holder, body, mode, owner and inode
-checks retired 239 disposable files (1,987,509 bytes) and 170 empty directories;
-both owned workspace/namespace roots are absent and preserved siblings remain
-equal. Three private native files were handled by metadata only. No live backup
-tag was created or removed in this batch. Current official stable 0.21.7
-moved/renamed Jupyter, graduated `/plan`
-to a command, merged Petdex into a reference and moved other capabilities into
-optional packages or plugins. These changes do not authorize silently replacing
-the user's standalone interfaces. The complete eight-outcome goal remains active.
+All five exact fixture IDs were removed through the original Manager and their
+exact readers refused lookup. The full 24-ref native Git history is preserved
+in the receipt's independently verified public bundle. Exact no-follow cleanup
+removed 97 owned files and 73 directories; both work/namespace roots are absent
+and all seven sibling identities remain equal. Three private native files were
+handled by metadata only. There is no pending cleanup for this fixture.
+
+Concurrent live library changes belong to other native writers or the user, not
+this fixture. At 23:39:37 UTC on 13 October, original inventory observed 280 IDs,
+263 Git / 14 import / one skills.sh / two local maintenance states and 732
+explicit pairs. These are dated observations, not authorship or useful-task
+counts; preserve external changes rather than restore the older 285-ID baseline.
+The newly observed Diagram Design package is library-only. The selected primary
+domain-modeling remains present; the removed imported duplicate is a distinct ID.
+
+Manager background library/search reads now work, but the exact detail click was
+refused; search and the original view were restored. Selected complete-body GUI
+acceptance remains open. Original current RepoWise overview reports 1,036 omitted
+tokens without an exposed recovery tool. After the Fleet-owned official Serena
+2.0.0 cutover, this current native `initial_instructions` call still returns
+`Transport closed`; installation is not current-consumer reconnection. Keep those
+dependent claims open and preserve the existing Fleet, ETHOS and MEMORY writers.
+The [previous five-source repair](skill-stack-doctor/native-historical-five-notices-20261014.json)
+retains its 27 complete publisher files, six original notices, Jupyter maintenance
+binding, complete Hermes reads and accepted original batch custody.
+The following dated results retain historical acceptance, not current fleet state.
 
 Three previously unqualified Hermes imports now have independently matched complete
 official historical sources: `native-mcp`, `webhook-subscriptions` and `xitter`.
@@ -432,8 +436,13 @@ Unknown ancestry remains explicitly unknown.
 Root owns imported-package source/notice qualification and native same-ID
 recovery before any changed binding or deployment. Preserve the user's imported
 candidates and native specialties. The existing Hermes owner owns the newly
-available v0.21.7 runtime transition; no duplicate update is authorized. Review
-at the next safe active-work boundary on 13 October UTC, not through a scheduler.
+available v0.21.7 runtime transition; no duplicate update is authorized. The
+distinct-destination source-ref recovery is qualified and its fixture is retired,
+but actual central-self recovery remains held. Next use one supported original
+operation with the exact live rollback contract before changing these bindings;
+do not replay self-copy, remove/reinstall live IDs or edit the database. Advance
+independent useful-consumer acceptance. Review at the next safe active-work
+boundary on 14 October UTC, not through a scheduler.
 
 ### Useful selected native Skills and triggering
 
@@ -1552,6 +1561,14 @@ Existing Fleet/native owners handle the remaining actual Claude GUI/lifecycle,
 supported current Codex MCP refresh, consumed predecessor runtimes, iTerm,
 guest/job/toolchain boundaries and precise recovery release.
 Original Context7 monthly-quota refusal is closed until the dependency changes.
+
+The 14 October original release check confirms Manager 1.41.0 and Studio 0.40.1
+remain stable latest. Studio's original shipped ToolHive is 0.50.0; the separate
+ToolHive CLI publisher now has stable 0.53.0. These installation owners are not
+interchangeable. Fleet owns qualifying the newer original native CLI against the
+current Studio, workloads, policies and recovery before any cutover; do not
+replace an App payload or install a parallel binary solely for version parity.
+Review at the next safe active-work boundary on 14 October UTC.
 
 Preserve the Python 3.12 compatibility line, project pins/lockfiles, protected
 ChatGPT and Mac sessions, native models and credential stores.
