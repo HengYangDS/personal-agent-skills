@@ -25,8 +25,19 @@ retained, not overwritten or relabeled current acceptance. All 285 native rows, 
 736 explicit choices and 3,339 preceding public package leaves remain equal.
 Exact manifest/holder/body/mode/owner/inode checks retired 64 work files
 (5,930,221 bytes) and five empty directories; unique public inputs, captures and
-failures remain with the existing admission owner. Signed source custody for
-this changed batch is pending, not claimed complete.
+failures remain with the existing admission owner. Signed commit
+`2eac63c3dcfd232a5afea34a7001e8c830f9f170` is now accepted at remote `main`:
+the complete 5,565-leaf tree, blob identities and modes match, and all 84 changed
+file bodies (77 unique blobs) were read back equal. The
+[exact publication receipt](capability-admission/diagram-design-20261013/results/practical-20261014/signed-practical-complete-remote-acceptance.json)
+preserves the bounded native consumer and source qualification. Its caller timed
+out after 30 seconds, but the original operation completed in 39.658 seconds;
+the final receipt and exact process absence were independently verified before
+any retry. The approved persistent Python Playwright 1.63.0/Python 3.12.15
+installation also passed another local headless DOM and PNG smoke check, using
+its original compatible Headless Shell rather than the absent full Chromium
+payload. No repeat install, foreground browser, project-pin or consumer-choice
+change occurred. This closeout record does not complete the eight-outcome goal.
 
 Diagram Design remains uninstalled: its original first-use style question is
 still awaiting the earlier explicit selection. No profile or publisher style
