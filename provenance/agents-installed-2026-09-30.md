@@ -7,6 +7,22 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+On 13 October, Root independently matched the complete imported `godmode`
+(9 files) and `obliteratus` (6 files) to original historical Hermes commits.
+Original Manager same-ID updates now preserve complete unchanged v0.21.7
+procedures, references, helpers and original notices. Both candidates remain
+undeployed with no preset membership; no helper, model, credential, session
+or GUI operation was executed. Native complete reads, exact import-type/ref
+rollback and exact-ID refusal passed in the owned fixture. All 285 IDs,
+283 unaffected rows, 736 explicit pairs, 759 literal links and 56 Agent records
+remain unchanged. Content-identical Git source binding, the existing recovery
+map and exact local/remote custody/cleanup remain pending for this batch.
+The original complete import predecessors and the bounded Baoyu/duplicate
+Hermes findings are retained in the [existing import receipt](skill-stack-doctor/native-import-complete-maintenance-20261013.json#native_20261013_remaining_official_origin_and_two_complete_updates).
+Baoyu has a verified primary source and newer native tool routing; its current
+general license remains unqualified, so its import is not overwritten.
+Complete source origin is not task benefit, reliable triggering or GUI acceptance.
+
 On 13 October at 06:20 UTC, original Manager 1.41.0 startup backfilled 13
 previously imported Agent targets. Its exact native log names all 13 registrations;
 the complete immutable official source proves the exact-import-path, full-content

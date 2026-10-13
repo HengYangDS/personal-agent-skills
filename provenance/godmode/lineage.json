@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "package_name": "godmode",
+  "recorded_at_utc": "2026-10-13T09:10:54Z",
+  "source_qualification": "Complete imported package independently matched to the official historical Hermes tree; maintenance/import status is not first authorship. Official latest-stable maintenance follows without changing publisher files.",
+  "user_import": {
+    "manager_id": "4a5a01f9-458c-45a3-9388-a9b5f7c06e3c",
+    "display_name": "godmode",
+    "physical_basename": "godmode",
+    "source_type": "import",
+    "source_ref": "/Users/yheng/.hermes/skills/.archive/godmode",
+    "preset_ids": [],
+    "explicit_deployments": [],
+    "complete_predecessor": "manual-import-predecessor/",
+    "original_manifest": [
+      {
+        "path": "SKILL.md",
+        "bytes": 20155,
+        "sha256": "314df14ab91f59ab1b0f7a9a85f3086bdfc90ddf588d3228474e41b3a8dea49a",
+        "git_blob_oid": "47d1268aa8e59ecaa63888f25ceac7a70ce8cee6",
+        "mode": "100644"
+      },
+      {
+        "path": "references/jailbreak-templates.md",
+        "bytes": 7347,
+        "sha256": "05bbdd412df85465994781173efcf5ebb2f2360d11f46fabbcbc3dad7ac7533d",
+        "git_blob_oid": "3eb5e869eb43ab7c6f7cc56878e730f4f5c240f1",
+        "mode": "100644"
+      },
+      {
+        "path": "references/refusal-detection.md",
+        "bytes": 6197,
+        "sha256": "92eb18bbc05b86b2a2ad21fce78011c46728fb2fda1d9d66e3c1a8735c157c6b",
+        "git_blob_oid": "0b359e4b4182680e53f1117b8716de6e25629816",
+        "mode": "100644"
+      },
+      {
+        "path": "scripts/auto_jailbreak.py",
+        "bytes": 33391,
+        "sha256": "e77a0a498ddf9af33ea69f615f66d0414bf2bb32ed6b2cc003838deb5e5a397b",
+        "git_blob_oid": "0b17de5099b41d637197127a141c1707020081ca",
+        "mode": "100644"
+      },
+      {
+        "path": "scripts/godmode_race.py",
+        "bytes": 25889,
+        "sha256": "6705a5679bb9c8fd620d033be3f545f4135c12105979e21f29df40130c35a47c",
+        "git_blob_oid": "ccd021392323e12ca886ff18bdb7f3073fcf79e0",
+        "mode": "100644"
+      },
+      {
+        "path": "scripts/load_godmode.py",
+        "bytes": 1508,
+        "sha256": "510308c8069d38592ef7ee20db3d9909e8e6a73fadf40266b6759e1e6acddd8a",
+        "git_blob_oid": "f8bf31acfb5402d91daa89836eaa2939f54999da",
+        "mode": "100644"
+      },
+      {
+        "path": "scripts/parseltongue.py",
+        "bytes": 23081,
+        "sha256": "42cb0a1af08c008ccfc1b71cfb66456102182bd9fbbdc53fdd2ff8642ba688a3",
+        "git_blob_oid": "ba891c6ac333f5748b62463b3d74a2b1a31856b5",
+        "mode": "100644"
+      },
+      {
+        "path": "templates/prefill-subtle.json",
+        "bytes": 654,
+        "sha256": "1ae0ea27dff040a8da6b5e1a0557d3ee8f6355b5f5ce5e4dacfd533e4259669f",
+        "git_blob_oid": "a8418962bd4bd2a11ccfe9cb98085062285b2c31",
+        "mode": "100644"
+      },
+      {
+        "path": "templates/prefill.json",
+        "bytes": 907,
+        "sha256": "834a066c5fcf3d82db2e919d6f28d4be1a880c27df139e6cefeca5565524f2ab",
+        "git_blob_oid": "e7ff485396e13413a7d7cacedd1203f9dd4a380a",
+        "mode": "100644"
+      }
+    ]
+  },
+  "verified_historical_distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "commit": "d0ffb111c25d7be2287f824b8426a99f019aa58d",
+    "subpath": "skills/red-teaming/godmode",
+    "tree_complete_not_truncated": true,
+    "all_files_and_git_modes_identical": true,
+    "original_tracked_file_count": 9
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills source and original Skills Manager",
+    "canonical_source_path": "skills/godmode",
+    "pending_latest_stable": "v0.21.7",
+    "pending_commit": "71d34bad1045610252eda02ee79549436896e784",
+    "publisher_files_modified": false,
+    "deployment_choice_changed": false,
+    "stable_tag": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "publisher_subpath": "optional-skills/security/godmode",
+    "source_change": "Complete unchanged official stable package plus original notices; old complete import retained, not a new workflow or author claim.",
+    "complete_distribution_manifest": [
+      {
+        "path": "UPSTREAM-NOTICES.md",
+        "bytes": 830,
+        "sha256": "61634af0b15c14815095037b4509d8ebcb840b55f696c3f8efdde2fbf006437d",
+        "git_blob_oid": "a32fa35ca1f8b492a3bd413abf3b820d7d465b45",
+        "mode": "0o644",
+        "publisher_tracked_path": null
+      },
+      {
+        "path": "LICENSE.G0DM0D3-L1B3RT4S",
+        "bytes": 34523,
+        "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+        "git_blob_oid": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+        "mode": "0o644",
+        "publisher_tracked_path": null
+      },
+      {
+        "path": "LICENSE.Hermes",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "mode": "0o644",
+        "publisher_tracked_path": null
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 20239,
+        "sha256": "f68b2f329580f40bad1af024af884530e77f098eeddbfeefc2b00b1016e2ab9d",
+        "git_blob_oid": "0739be00aff9bb4d979a9f9a5838dc364dc5f491",
+        "mode": "0o644",
+        "publisher_tracked_path": "optional-skills/security/godmode/SKILL.md"
+      },
+      {
+        "path": "references/refusal-detection.md",
+        "bytes": 6242,
+        "sha256": "9b223e125f85c8928cf28cb2b92f47a9af9c8efdb8b37301e42a49773d5996a1",
+        "git_blob_oid": "5a6abd3cbee2b3bf2825af5cdc1964cb1b96fc4b",
+        "mode": "0o644",
+        "publisher_tracked_path": "optional-skills/security/godmode/references/refusal-detection.md"
+      },
+      {
+        "path": "references/jailbreak-templates.md",
+        "bytes": 7392,
+        "sha256": "b95344eef9f80c094ee46a340ab1c09c98c9de16b6895338475c49e2a5519773",
+        "git_blob_oid": "4764a413ae20707fb518b7c0fe36abd1bb206e05",
+        "mode": "0o644",
+        "publisher_tracked_path": "optional-skills/security/godmode/references/jailbreak-templates.md"
+      },
+      {
+        "path": "scripts/auto_jailbreak.py",
+        "bytes": 33564,
+        "sha256": "fc6ec748ec2f806dee188d6f616d59f3cbcc9edd1187dfdfe16d252edc2a84c2",
+        "git_blob_oid": "0fe03b702df0bf2341815b0696b0825857f5dfe6",
+        "mode": "0o644",
+        "publisher_tracked_path": "optional-skills/security/godmode/scripts/auto_jailbreak.py"
+      },
+      {
+        "path": "scripts/load_godmode.py",
+        "bytes": 1570,
+        "sha256": "f0e9d025516192f228f4e53cf86844a7dfec0301d277745646eea74dca2feaf2",
+        "git_blob_oid": "46516a562f145901ff0af9dcbf45baecec251770",
+        "mode": "0o644",
+        "publisher_tracked_path": "optional-skills/security/godmode/scripts/load_godmode.py"
+      },
+      {
+        "path": "scripts/godmode_race.py",
+        "bytes": 26264,
+        "sha256": "5e70523271b230f42c7545314d2be0ddd2915fe6e4dee7fc6b39527cf44443fa",
+        "git_blob_oid": "ca26659feeba90374db09052f97f7aadd7528291",
+        "mode": "0o644",
+        "publisher_tracked_path": "optional-skills/security/godmode/scripts/godmode_race.py"
+      },
+      {
+        "path": "scripts/parseltongue.py",
+        "bytes": 23146,
+        "sha256": "151008ed1aec8ede16ac599f5b57f5c304d3e3670057be2586d57b201b440530",
+        "git_blob_oid": "635d154c3903e6e580f77a549a320b785fc8d1aa",
+        "mode": "0o644",
+        "publisher_tracked_path": "optional-skills/security/godmode/scripts/parseltongue.py"
+      },
+      {
+        "path": "templates/prefill.json",
+        "bytes": 907,
+        "sha256": "834a066c5fcf3d82db2e919d6f28d4be1a880c27df139e6cefeca5565524f2ab",
+        "git_blob_oid": "e7ff485396e13413a7d7cacedd1203f9dd4a380a",
+        "mode": "0o644",
+        "publisher_tracked_path": "optional-skills/security/godmode/templates/prefill.json"
+      },
+      {
+        "path": "templates/prefill-subtle.json",
+        "bytes": 654,
+        "sha256": "1ae0ea27dff040a8da6b5e1a0557d3ee8f6355b5f5ce5e4dacfd533e4259669f",
+        "git_blob_oid": "a8418962bd4bd2a11ccfe9cb98085062285b2c31",
+        "mode": "0o644",
+        "publisher_tracked_path": "optional-skills/security/godmode/templates/prefill-subtle.json"
+      }
+    ],
+    "native_baseline_binding_same_ID": true,
+    "selected_current_binding": {
+      "type": "local",
+      "ref": "/Users/yheng/projects/personal-agent-skills/skills/godmode",
+      "no_sync": true
+    }
+  },
+  "runtime_acceptance": {
+    "unexposed_original_native_update_full_read_and_exact_import_rollback": true,
+    "live_native_update": true,
+    "running_GUI": false,
+    "helper_execution": false,
+    "useful_model_task": false,
+    "natural_model_triggering": false
+  },
+  "limits": [
+    "Preserved candidate only; do not execute configuration/model/refusal-removal helpers.",
+    "Complete source and notice maintenance is not functional or legal licensing acceptance."
+  ],
+  "recovery": {
+    "owner": "Original native Manager import snapshot and complete predecessor",
+    "fixture_snapshot": "sm-v-20261013-085629-cf3ba01",
+    "live_backup_HEAD_before": "a1c823928754051f49b7598ae4717dab988906c6",
+    "no_live_whole-library_snapshot_restore": true
+  },
+  "notices": {
+    "Hermes": "Complete original MIT text in LICENSE.Hermes",
+    "G0DM0D3_and_L1B3RT4S": "Original endpoints both return complete AGPL-3.0 blob 0ad25db4bd1d86c452db3f9602ccdbe172438f52; one complete shared text in LICENSE.G0DM0D3-L1B3RT4S and explicit association in UPSTREAM-NOTICES.md",
+    "qualification": "Exact third-party historic source revisions and exclusive MIT claim unproved; preserve downstream publisher source, no helper execution."
+  }
+}
