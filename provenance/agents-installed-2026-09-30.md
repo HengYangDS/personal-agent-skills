@@ -98,6 +98,22 @@ Hermes retained-connection lifecycle and paid Nano-PDF tool use remain unqualifi
 No tool installation, credential read, document upload, model or policy change
 occurred. The later official rename into the PDF Skill is not silently deployed.
 
+The peer-owned Hermes reference repair is now independently accepted: the exact
+`skills/productivity/nano-pdf` reference occurs once, and original Hermes
+`skill_view` reads the full entry and notice equal without the former trusted
+directory warning. Hindsight's native carrier is official 0.8.1: all 65 shipped
+runtime file bodies and modes match the original npm source, the complete central
+entry and literal carrier link retain their preimage, and all 16 explicit choices
+and real target links remain. The actual registered original Node MCP returns
+the same complete current page as this existing Codex connection. Its exact
+owned process was absent after native stdio close. The peer then released only
+the accepted 14,888,960-byte carrier recovery tar; independent absence is proved,
+while database, Control Plane and CLI recovery and unique failures remain.
+[Independent peer acceptance](hindsight-coding-agent/native-carrier-081-nano-pdf-peer-acceptance-20261014.json)
+links the peer receipts and retained caller field-mapping errors. This closes
+native carrier/read/reference and exact released-cleanup scope, not Hermes
+Desktop hot refresh, Nano-PDF editing, natural triggering or the full goal.
+
 The approved Python Playwright prerequisite for the Diagram Design evaluation
 is now provisioned through original Homebrew `uv tool`: stable Playwright
 `1.63.0`, existing Python `3.12.15` and official Chrome Headless Shell revision
