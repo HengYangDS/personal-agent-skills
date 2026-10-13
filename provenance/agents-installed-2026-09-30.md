@@ -21,9 +21,13 @@ all 2,955 remote leaves/modes and 15 complete affected bodies equal snapshot
 736 explicit pairs, 759 literal links and 56 Agent records remain unchanged.
 Current source counts are 257 Git / 26 import / two local. Signed source
 `69558038bf631cea073ebab7b246f84fb7a34eb7` has equal 4,628 remote leaf IDs/modes
-and 40 complete affected bodies. Final status publication and exact qualified
-stage/fixture disposal remain pending; source maintenance does not close the
-full capability goal.
+and 40 complete affected bodies. Complete final custody was published and
+independently read at signed `7107a5acb832c6d23501f6ba1dc4950cfe448ce4`.
+The exact qualified stage and generated fixture namespace are now absent:
+600 leaves, 164 directories and 160,654,021 public bytes retired, with parent
+siblings and the live library preserved. Generated private values were not
+read, hashed or exported. This source/maintenance/recovery/cleanup batch is
+closed; running GUI, retained connections and useful triggering remain open.
 The original complete import predecessors and the bounded Baoyu/duplicate
 Hermes findings are retained in the [existing import receipt](skill-stack-doctor/native-import-complete-maintenance-20261013.json#native_20261013_remaining_official_origin_and_two_complete_updates).
 Baoyu has a verified primary source and newer native tool routing; its current

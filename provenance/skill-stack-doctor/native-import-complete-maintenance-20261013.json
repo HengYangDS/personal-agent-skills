@@ -21536,6 +21536,30 @@
         "gid": 20,
         "encoding": "utf-8",
         "content": "[]\n"
+      },
+      "post-cleanup-native-fmt": {
+        "command": [
+          "deno",
+          "task",
+          "fmt"
+        ],
+        "exit_code": 0,
+        "encoding": "utf-8",
+        "stdout": "AGENTS.md 47ms (unchanged)\nREADME.md 87ms (unchanged)\nprovenance/agents-installed-2026-09-30.md 259ms (unchanged)\ndeno.jsonc 2ms (unchanged)\ntests/markdown-spacing_test.ts 88ms (unchanged)\n",
+        "stderr": "Task fmt prettier --write --no-config --no-editorconfig --ignore-path '' --print-width 100 --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\n",
+        "no_new_disposable_file": true
+      },
+      "post-cleanup-native-check": {
+        "command": [
+          "deno",
+          "task",
+          "check"
+        ],
+        "exit_code": 0,
+        "encoding": "utf-8",
+        "stdout": "Checking formatting...\nAll matched files use Prettier code style!\n",
+        "stderr": "Task check prettier --check --no-config --no-editorconfig --ignore-path '' --print-width 100 --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\n",
+        "no_new_disposable_file": true
       }
     },
     "prior_top_level_values_preserved": true,
@@ -21560,17 +21584,17 @@
       "whole_goal_complete": false
     },
     "owner": "Root owns import source/notice and exact cleanup; respective existing native owners retain other requirements",
-    "next_action": "Publish final same-ID Git maintenance/recovery evidence and the sole current progress checkpoint; retire the exact qualified public stage and generated fixture namespace, then advance unchanged eight-outcome consumer requirements",
+    "next_action": "Publish and read back exact post-delete acceptance, then advance supported actual-consumer and remaining complete upstream source requirements under the unchanged eight-outcome goal.",
     "review_date": "2026-10-13 UTC at the next safe active-work boundary",
     "housekeeping": {
       "exact_stage": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-remaining-import-origin-20261013",
       "native_fixture_namespace": "/Users/yheng/.skills-manager/external/skills-0c11b7d79a",
       "native_exact_IDs_retired_and_refused": true,
       "private_values_not_read_hashed_or_exported": true,
-      "pending": true,
+      "pending": false,
       "public_evidence_custody_updated": true,
-      "live_source_batch_closed": false,
-      "remaining": "Publish this complete final custody and manifest without generating new stages; read current remote complete bodies, dispose exact qualified resources, then record and publish post-delete acceptance through this same receipt.",
+      "live_source_batch_closed": true,
+      "remaining": "No stage/fixture residue remains. Final signed status publication/readback is performed directly without generating another workspace; full consumer capability requirements remain open.",
       "seed_and_fixture_complete_Git_bundles_retained_inside_existing_receipt": true,
       "qualified_cleanup_preview": {
         "observed_at_utc": "2026-10-13T10:04:10.232968Z",
@@ -29981,9 +30005,17 @@
         "seed_and_fixture_Git_bundles_complete_verified": true,
         "live_library_and_original_services_preserved": true,
         "rollback_consumer": "Existing complete receipt retains original snapshots/bundles/preimages; current native source and recovery map bind same two IDs",
-        "not_yet_deleted": true,
+        "not_yet_deleted": false,
         "source_custody_HEAD_complete_readback": "ae5c63c92e422a9c2976564ee5e4a5618ee57969"
-      }
+      },
+      "exact_stage_absent": true,
+      "native_fixture_namespace_absent": true,
+      "controlled_leaf_count_retired": 600,
+      "controlled_directory_count_retired": 164,
+      "public_bytes_retired": 160654021,
+      "generated_private_values_not_read_hashed_or_exported": true,
+      "parent_siblings_preserved_exactly": true,
+      "cleanup_observed_at_utc": "2026-10-13T10:06:10.640149Z"
     },
     "whole_goal_complete": false,
     "proved_identical_derivative_custody": {
@@ -32025,6 +32057,64 @@
       "persistent_remote_unchanged": true,
       "no_credential_read_or_copy": true,
       "whole_goal_complete": false
+    },
+    "final_cleanup_custody_publication": {
+      "observed_at_utc": "2026-10-13T10:06:09.122293Z",
+      "head": "7107a5acb832c6d23501f6ba1dc4950cfe448ce4",
+      "forge_signature_verified": true,
+      "all_4628_remote_leaf_IDs_modes_equal": true,
+      "one_changed_complete_remote_body_equal": {
+        "path": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json",
+        "git_blob": "8795eb2707394f418dc7c7e53abade88a70e3d87",
+        "mode": "100644",
+        "bytes": 50126031,
+        "sha256": "370611f01a93a1d4b072e23d370ee35664552e29ae00f16a2b32c6b231ecb20c"
+      },
+      "exact_original_calls": [
+        {
+          "command": [
+            "/opt/homebrew/bin/gtimeout",
+            "--kill-after=3s",
+            "40s",
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/branches/main"
+          ],
+          "exit_code": 0,
+          "stdout_bytes": 4508,
+          "stderr": "",
+          "parsed_public_response": true
+        },
+        {
+          "command": [
+            "/opt/homebrew/bin/gtimeout",
+            "--kill-after=3s",
+            "45s",
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/git/trees/7107a5acb832c6d23501f6ba1dc4950cfe448ce4?recursive=1"
+          ],
+          "exit_code": 0,
+          "stdout_bytes": 1804386,
+          "stderr": "",
+          "parsed_public_response": true
+        },
+        {
+          "command": [
+            "/opt/homebrew/bin/gtimeout",
+            "--kill-after=3s",
+            "90s",
+            "/opt/homebrew/bin/gh",
+            "api",
+            "repos/HengYangDS/personal-agent-skills/git/blobs/8795eb2707394f418dc7c7e53abade88a70e3d87"
+          ],
+          "exit_code": 0,
+          "stdout_bytes": 69062834,
+          "stderr": "",
+          "parsed_public_response": true
+        }
+      ],
+      "complete_transport_body_bound_to_immutable_Git_not_recursively_embedded": true
     }
   }
 }
