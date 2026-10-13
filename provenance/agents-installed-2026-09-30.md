@@ -310,9 +310,20 @@ publisher candidate with notice. Its installed original helper also correctly
 extracts the SDXL parameters/model/output node and refuses editor-format input,
 without a server, image generation, credentials or dependency installation. This
 is useful helper-CLI acceptance, not natural Agent selection or visual quality.
-Source/publication/native Git binding/backup and exact staging cleanup remain in
-this changed batch. [Complete three-source evidence](skill-stack-doctor/native-three-creative-research-sources-20261013.json)
-retains originals, predecessors, full calls and both diagnosed caller failures.
+Signed source `54fecc7292bef19f5a2d73d99ecf326d304e709f` has all 4,538 remote
+full leaves/modes and 449 changed complete bodies equal. All three original
+no-force Git previews/applications report `content_changed=false`; IDs, notices
+and selections remain intact. Original native backup
+`74d96855548be52104114144831444e033b57908`, snapshot
+`sm-v-20261013-035852-74d9685`, preserves its unsigned device identity, all 2,945
+remote full leaves/modes and 29 changed complete bodies, with clean native Git.
+Only the three existing recovery source objects and derived count fields changed.
+Current native source counts are 249 Git / 34 import / two separately owned local;
+97 of the 131 human imports have qualified complete maintained sources/notices.
+Individual name/basename lineage lookup now covers 253/285; this is not official
+currency or useful-task acceptance for all 253. Final signed evidence and exact
+owned staging cleanup remain in this batch. [Complete three-source evidence](skill-stack-doctor/native-three-creative-research-sources-20261013.json)
+retains originals, predecessors, full calls and diagnosed caller failures.
 
 Root independently accepts OMP 18.10.3's complete native reader result: all 11
 currently selected Skill entries plus four package references equal their complete
