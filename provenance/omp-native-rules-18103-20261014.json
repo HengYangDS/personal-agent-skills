@@ -1,0 +1,488 @@
+{
+  "schema": "original-omp-native-rules-acceptance-1",
+  "observed_at_utc": "2026-10-13T20:54:40.285282+00:00",
+  "source_head_before": "6ca30cf76a6db05482e61782b1e948c02b035bae",
+  "scope": "Original installed 18.10.3 default-profile system/global/project rule assembly through original RPC read controls. No model prompt, session restart, source modification or model-selection change.",
+  "native_owner": {
+    "executable": "/opt/homebrew/Cellar/omp/18.10.3/bin/omp",
+    "version": "18.10.3",
+    "sha256": "985c70cbcd264f6c6313de45ee81df6734664ec8ed8e72fa39fc644df625f0ce",
+    "release_commit": "81e1d8927a3c16cfaff2e9456baa8c060e1e0e9b"
+  },
+  "argv": [
+    "/opt/homebrew/Cellar/omp/18.10.3/bin/omp",
+    "--mode",
+    "rpc",
+    "--no-session",
+    "--no-title",
+    "--no-tools",
+    "--no-lsp",
+    "--no-pty",
+    "--no-extensions",
+    "--no-ui",
+    "--cwd",
+    "/Users/yheng/projects/personal-agent-skills"
+  ],
+  "cwd": "/Users/yheng/projects/personal-agent-skills",
+  "actual_HOME": "/Users/yheng",
+  "deadline_seconds": 35,
+  "elapsed_seconds": 6.618,
+  "requests": [
+    {
+      "id": "native-rules-state",
+      "type": "get_state"
+    },
+    {
+      "id": "native-rules-commands",
+      "type": "get_available_commands"
+    },
+    {
+      "id": "native-rules-messages",
+      "type": "get_messages"
+    }
+  ],
+  "response_ids": [],
+  "responses": {},
+  "complete_stdout": "",
+  "complete_stderr": "No default model selected. Use /login, set an API key environment variable, or select a local model with /model or --model.\n\nSet an API key environment variable:\n  ANTHROPIC_API_KEY, OPENAI_API_KEY, GEMINI_API_KEY, etc.\n\nOr create /Users/yheng/.omp/agent/models.yml\n",
+  "timed_out": false,
+  "exit_code": 1,
+  "system_prompt": {
+    "block_count": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source_checks": [
+      {
+        "path": "/Users/yheng/.omp/agent/AGENTS.md",
+        "source_bytes": 18484,
+        "source_sha256": "78538b2b7497b43ea9fc7fa228a9fc4a11fce06b89b5d20c3b323b46238fd03a",
+        "full_original_body_substring": false,
+        "source_is_rendered_or_transformed": true
+      },
+      {
+        "path": "/Users/yheng/projects/AGENTS.md",
+        "source_bytes": 4654,
+        "source_sha256": "b2a7dbf60300b5677fda6a9bdd5ef1ebe57e551377ef7aa4bcfcc9e272450ed2",
+        "full_original_body_substring": false,
+        "source_is_rendered_or_transformed": true
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/AGENTS.md",
+        "source_bytes": 22413,
+        "source_sha256": "bcceaf0dd5a0cc494bb8cb3595ad80cce93e0434f74d04ad328f7d78b40a346a",
+        "full_original_body_substring": false,
+        "source_is_rendered_or_transformed": true
+      }
+    ],
+    "source_checks_are_prepared_only": true
+  },
+  "model_prompt_count": 0,
+  "state_summary": {
+    "model": null,
+    "messageCount": null,
+    "sessionFile": null,
+    "isStreaming": null,
+    "isCompacting": null,
+    "queuedMessageCount": null,
+    "hasPendingAsyncWork": null,
+    "isSettled": null
+  },
+  "tool_names": [],
+  "protection": {
+    "rules_before": [
+      {
+        "path": "/Users/yheng/.omp/agent/AGENTS.md",
+        "bytes": 18484,
+        "sha256": "78538b2b7497b43ea9fc7fa228a9fc4a11fce06b89b5d20c3b323b46238fd03a",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3204665961,
+        "mtime_ns": 1791865420330356954,
+        "literal_link": "../../.codex/AGENTS.md"
+      },
+      {
+        "path": "/Users/yheng/projects/AGENTS.md",
+        "bytes": 4654,
+        "sha256": "b2a7dbf60300b5677fda6a9bdd5ef1ebe57e551377ef7aa4bcfcc9e272450ed2",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3342298843,
+        "mtime_ns": 1791870840439193427,
+        "literal_link": null
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/AGENTS.md",
+        "bytes": 22413,
+        "sha256": "bcceaf0dd5a0cc494bb8cb3595ad80cce93e0434f74d04ad328f7d78b40a346a",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3263664136,
+        "mtime_ns": 1791656940327782480,
+        "literal_link": null
+      }
+    ],
+    "rules_after": [
+      {
+        "path": "/Users/yheng/.omp/agent/AGENTS.md",
+        "bytes": 18484,
+        "sha256": "78538b2b7497b43ea9fc7fa228a9fc4a11fce06b89b5d20c3b323b46238fd03a",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3204665961,
+        "mtime_ns": 1791865420330356954,
+        "literal_link": "../../.codex/AGENTS.md"
+      },
+      {
+        "path": "/Users/yheng/projects/AGENTS.md",
+        "bytes": 4654,
+        "sha256": "b2a7dbf60300b5677fda6a9bdd5ef1ebe57e551377ef7aa4bcfcc9e272450ed2",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3342298843,
+        "mtime_ns": 1791870840439193427,
+        "literal_link": null
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/AGENTS.md",
+        "bytes": 22413,
+        "sha256": "bcceaf0dd5a0cc494bb8cb3595ad80cce93e0434f74d04ad328f7d78b40a346a",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3263664136,
+        "mtime_ns": 1791656940327782480,
+        "literal_link": null
+      }
+    ],
+    "rules_complete_bytes_modes_links_unchanged": true,
+    "private_runtime_metadata_before": [
+      {
+        "path": "/Users/yheng/.omp/agent/agent.db",
+        "bytes": 184320,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2894952977,
+        "mtime_ns": 1791500763052524322,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/agent.db-shm",
+        "bytes": 32768,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2894952984,
+        "mtime_ns": 1791924717293204329,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/agent.db-wal",
+        "bytes": 0,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2894952983,
+        "mtime_ns": 1791500763053471534,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/models.db",
+        "bytes": 7471104,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2894952993,
+        "mtime_ns": 1791500763056128213,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/models.db-shm",
+        "bytes": 32768,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2894953003,
+        "mtime_ns": 1791624303641235618,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/models.db-wal",
+        "bytes": 0,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2894953000,
+        "mtime_ns": 1791624303736602475,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/history.db",
+        "bytes": 36864,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2987226742,
+        "mtime_ns": 1790384773048045387,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/history.db-shm",
+        "bytes": 32768,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2987226746,
+        "mtime_ns": 1790384773004170703,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/history.db-wal",
+        "bytes": 0,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2987226745,
+        "mtime_ns": 1790384773119275134,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/skill-descriptions.db",
+        "bytes": 12288,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2987226693,
+        "mtime_ns": 1790384772983403780,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/skill-descriptions.db-shm",
+        "bytes": 32768,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2987226697,
+        "mtime_ns": 1791500763033319861,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/skill-descriptions.db-wal",
+        "bytes": 0,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2987226696,
+        "mtime_ns": 1790384772984646949,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/mcp.json",
+        "bytes": 498,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3164864568,
+        "mtime_ns": 1790848333980261274,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/sessions",
+        "bytes": 96,
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2987219740,
+        "mtime_ns": 1790384766733695572,
+        "kind": "dir"
+      }
+    ],
+    "private_runtime_metadata_after": [
+      {
+        "path": "/Users/yheng/.omp/agent/agent.db",
+        "bytes": 184320,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2894952977,
+        "mtime_ns": 1791924880222546748,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/agent.db-shm",
+        "bytes": 32768,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2894952984,
+        "mtime_ns": 1791924873945952211,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/agent.db-wal",
+        "bytes": 0,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2894952983,
+        "mtime_ns": 1791924880223195042,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/models.db",
+        "bytes": 7565312,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2894952993,
+        "mtime_ns": 1791924880226106676,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/models.db-shm",
+        "bytes": 32768,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2894953003,
+        "mtime_ns": 1791924873959221669,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/models.db-wal",
+        "bytes": 0,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2894953000,
+        "mtime_ns": 1791924880227772515,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/history.db",
+        "bytes": 36864,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2987226742,
+        "mtime_ns": 1790384773048045387,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/history.db-shm",
+        "bytes": 32768,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2987226746,
+        "mtime_ns": 1790384773004170703,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/history.db-wal",
+        "bytes": 0,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2987226745,
+        "mtime_ns": 1790384773119275134,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/skill-descriptions.db",
+        "bytes": 12288,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2987226693,
+        "mtime_ns": 1790384772983403780,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/skill-descriptions.db-shm",
+        "bytes": 32768,
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2987226697,
+        "mtime_ns": 1791924880199822512,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/skill-descriptions.db-wal",
+        "bytes": 0,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2987226696,
+        "mtime_ns": 1790384772984646949,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/mcp.json",
+        "bytes": 498,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "inode": 3164864568,
+        "mtime_ns": 1790848333980261274,
+        "kind": "file"
+      },
+      {
+        "path": "/Users/yheng/.omp/agent/sessions",
+        "bytes": 96,
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "inode": 2987219740,
+        "mtime_ns": 1790384766733695572,
+        "kind": "dir"
+      }
+    ],
+    "private_bodies_read": false
+  },
+  "cleanup": {
+    "native_pid": 91531,
+    "native_pid_absent": true,
+    "remaining_owned_group": [
+      {
+        "pid": 91532,
+        "name": "(node)"
+      }
+    ],
+    "stdin_EOF_disposal": false,
+    "new_test_controller_or_script": false,
+    "transient_work_root_created": false,
+    "terminal_recheck": {
+      "at_utc": "2026-10-13T21:10:07.345597+00:00",
+      "exact_PIDs": [
+        91531,
+        91532
+      ],
+      "ps_output": "",
+      "both_absent": true,
+      "signal_sent": false
+    }
+  },
+  "unproved": [
+    "Native-rendered complete-body equivalence for any source whose strict substring comparison fails",
+    "Existing running-user sessions and all named profiles",
+    "Actual hourly model behavior and useful task benefit",
+    "MCP same-connection permissions/lifecycle beyond startup discovery"
+  ],
+  "whole_goal_complete": false,
+  "acceptance": "NOT QUALIFIED: original installed CLI rejected startup before any RPC response because no default model is selected.",
+  "source_body_checks_executed": false,
+  "native_startup_effects": "Original CLI initialization changed only observed private cache/database metadata. Private bodies were neither read nor compared; do not claim unchanged private runtime contents.",
+  "next_action": {
+    "owner": "Existing Skills task and OMP native model/configuration owner",
+    "action": "Hold this exact default-profile RPC assembly until its native owner selects a model or exposes a supported model-free state path; preserve the failure and closed inference budgets. Continue independent Skills/MCP work.",
+    "review_date": "2026-10-14",
+    "whole_goal_complete": false
+  }
+}
