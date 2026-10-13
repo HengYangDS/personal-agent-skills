@@ -7,555 +7,90 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-On 13 October, Root closed the missing-notice and shared maintenance boundary
-for user-imported duplicate `hermes-agent-2` (ID
-`b6f0a3f4-761c-4f5d-9170-a803cbd223ab`). All 22 original publisher files already
-matched complete Hermes v0.21.7; only original `LICENSE.Hermes` was added.
-The original Manager preserved the same ID, display name, physical path,
-tags, empty presets and undeployed choice. Its complete native entry remains
-13,190 bytes. No-force, content-identical Git binding reuses existing
-`skills/hermes-agent`, without another source directory or vendor adaptation.
-Native fixture import-type/ref/file/mode restoration and exact-ID refusal passed.
-Current revalidation preserves all 285 IDs, 284 unaffected rows, all 3,009
-existing complete file bodies/modes, 736 pairs, 759 literal links, 56 Agent
-records and two separately owned runtime links. Original native backup
-`d4998b6573e4c660a738643d9ca13402c48ac8f1` has all 2,956 remote leaf IDs/modes
-equal and all three changed bodies independently read completely. Current
-source counts are 258 Git / 25 import / two local. Complete native histories,
-public originals, results and failures are retained in the [existing import
-receipt](skill-stack-doctor/native-import-complete-maintenance-20261013.json).
-Signed source custody `4bc2ef47c8596ee5853023ea6fcd9b16e28c793a` has equal
-4,628 remote leaf IDs/modes and three complete independently read changed bodies.
-The exact owned local branch is absent and its remote returns native 404;
-complete seed, fixture and temporary-branch Git histories remain in the receipt.
-Final signed cleanup custody `6ff0b2c6d5176e8aaa3068ed840d47ef1f0513e1` has
-equal 4,628 remote leaf IDs/modes and all three complete changed bodies.
-The exact stage and generated namespace are now absent: 382 public leaves,
-112 metadata-only generated leaves, 117 directories and 67,768,751 public bytes
-retired. All recorded parent siblings, live source/backup, 759 literal links
-and two native runtime links are preserved. Generated private values were
-not read, hashed or exported. This changed batch is closed.
-Complete source custody does not close the eight-outcome
-goal, running GUI, retained-session refresh, useful tasks or natural triggering.
+The latest original Manager transaction is closed for the human-imported
+`hermes-agent-2`, ID `b6f0a3f4-761c-4f5d-9170-a803cbd223ab`. Its complete original
+publisher files were already intact; only the original missing `LICENSE.Hermes`
+was added. Shared Git maintenance reuses existing `skills/hermes-agent` without
+another source package. The same ID, display name, physical path, presets and
+undeployed choice remain. Complete native reads, isolated import-type/ref/body/
+mode recovery and exact-ID refusal passed. The [existing import receipt](skill-stack-doctor/native-import-complete-maintenance-20261013.json)
+owns complete original results, failed attempts and native Git history.
 
-On 13 October, Root independently matched the complete imported `godmode`
-(9 files) and `obliteratus` (6 files) to original historical Hermes commits.
-Original Manager same-ID updates preserve complete unchanged v0.21.7
-procedures, references, helpers and original notices. Both candidates remain
-undeployed with no preset membership; no helper, model, credential, session
-or GUI operation was executed. Native complete reads, exact import-type/ref
-rollback and exact-ID refusal passed in the owned fixture. Original no-force,
-content-identical Git maintenance binding preserves both IDs and complete
-package bytes. The existing recovery map and native backup are accepted:
-all 2,955 remote leaves/modes and 15 complete affected bodies equal snapshot
-`2abd8b7821ee28dbd414f62857e6671e6d73aaa5`. All 285 IDs, 283 unaffected rows,
-736 explicit pairs, 759 literal links and 56 Agent records remain unchanged.
-At that closed batch, source counts were 257 Git / 26 import / two local. Signed source
-`69558038bf631cea073ebab7b246f84fb7a34eb7` has equal 4,628 remote leaf IDs/modes
-and 40 complete affected bodies. Complete final custody was published and
-independently read at signed `7107a5acb832c6d23501f6ba1dc4950cfe448ce4`.
-The exact qualified stage and generated fixture namespace are now absent:
-600 leaves, 164 directories and 160,654,021 public bytes retired, with parent
-siblings and the live library preserved. Generated private values were not
-read, hashed or exported. This source/maintenance/recovery/cleanup batch is
-closed; running GUI, retained connections and useful triggering remain open.
-The original complete import predecessors and the bounded Baoyu/duplicate
-Hermes findings are retained in the [existing import receipt](skill-stack-doctor/native-import-complete-maintenance-20261013.json#native_20261013_remaining_official_origin_and_two_complete_updates).
-Baoyu has a verified primary source and newer native tool routing; its current
-general license remains unqualified, so its import is not overwritten.
-Complete source origin is not task benefit, reliable triggering or GUI acceptance.
+Signed closeout source `61e171b90dc463aded57f5817206aa200a5178b0` has all remote
+leaf IDs/modes and every changed body independently equal. Its exact temporary
+local and remote branch, work directory and generated native namespace are
+absent. Current native source/backup, recorded siblings, explicit choices and
+runtime links remain preserved. No private values were read, hashed or exported.
+Source, notice, maintenance, recovery and exact cleanup acceptance do not imply
+running GUI, useful model tasks, natural selection or retained-session refresh.
 
-On 13 October at 06:20 UTC, original Manager 1.41.0 startup backfilled 13
-previously imported Agent targets. Its exact native log names all 13 registrations;
-the complete immutable official source proves the exact-import-path, full-content
-and fresh pre-write checks before native adoption. This is no longer an
-unattributed other-Agent hypothesis. Root's GUI `getApp` can launch an inactive
-App, so it was not guaranteed read-only. Native state at that checkpoint was 285 IDs,
-255 Git / 28 import / two local sources, 736 explicit pairs across 17 consumers
-and 759 distinct literal links. All 748 prior link paths remain; 11 category
-links are newly managed and two Cursor links now point to complete central
-imports. All 13 complete native `show.markdown` results and exact target bodies
-equal their central entries. No choice was reversed or Hermes configuration
-written by this correction. The existing recovery map now records these exact
-native results and preserves all historical import paths and 272 unaffected
-records. Original backup `a1c823928754051f49b7598ae4717dab988906c6`, tag
-`sm-v-20261013-073658-a1c8239`, preserves the device identity; all 2,951 remote
-leaf bodies/modes and four current changed full bodies equal. Earlier Hindsight
-and separately owned Hermes reference auto-backups remain preserved.
+The human owns the manual imports. Original Manager startup later backfilled
+existing exact-content Agent targets; that native adoption was not a new human
+choice. The [startup/GUI incident](claude-native-evidence-review-20261005.json#native_20261013_Manager_GUI_startup_backfill_and_full_read_boundary)
+retains complete reads and backup evidence, the ambiguous Hindsight reimport,
+and still-unproved original-view restoration. Current console metadata reports
+locked; only Manager GUI work is held. Do not launch, unlock, reset or repeat an
+unchanged input path. Backend work remains independent.
 
-Root clicked an ambiguous aggregate Hindsight card, observed the native
-reimport toast, then cleared its temporary search. Exact control hit and
-Dashboard restoration remain unproved. The current complete Hindsight entry
-is 82,037 bytes and equals installed original 0.8.1; the documented `autoInject`
-default remains `reflect`, correcting the previous inaccurate handoff. Only
-empty-result retries, `pageRefreshEveryTurns` 10 to 1 and per-turn credit
-recording changed. No live configuration change or current publisher freshness
-is inferred. A later Cua inventory was refused because the Mac was locked;
-no unlock, restart, foreground action or unchanged retry followed.
-[Existing GUI incident and complete native evidence](claude-native-evidence-review-20261005.json#native_20261013_Manager_GUI_startup_backfill_and_full_read_boundary)
-retains the originals and precise limits. The six historical GitHub batch below
-remains dated accepted evidence, not the current post-startup count.
-Signed source `2db2bbba66aaf9ebf743b36a7682ea40b42ddc39` and final public custody
-`76f065322e75f5343132ea53497b6fec53255ef2` have complete remote body/mode
-readback. The exact owned stage is absent after 137 files, two directories
-and 352,887,384 bytes were retired with current custody, no-holder and
-no-follow hash/mode/owner checks. All current IDs, 736 pairs and 759 literal
-links remain preserved; no foreign or user state was removed.
+Complete publisher sources and notices remain the default. Imported/local
+maintenance labels do not establish authorship or damage. `hf-cli` is a
+qualified complete same-task replacement, not historical restoration.
+`excalidraw/SKILL.md` retains its stricter imported `0600` mode. Baoyu's current
+general license and the exact legacy algorithm/template obligations in
+`research-paper-writing` remain unqualified; preserve full packages and their
+existing redistribution limits. The second `domain-modeling` source matches
+its original history; a latest-source removal needs original Manager human
+confirmation, not a force update. Native models, project pins, runtime extras
+and deliberately withdrawn manual-only projections remain unchanged.
 
-The six historical GitHub imports now have qualified complete official ancestry
-at Hermes commit `4fcbe2d59c6b6daca8d64d67a7f71bb10dd89fa9`, immediately before the
-official six-way consolidation. All 16 original files and 87,051 bytes equal the
-immutable upstream and their human-import preimages; each same-ID package now
-includes the complete 1,070-byte original MIT notice. The original Manager update,
-complete entry reads and representative no-force notice rollback/restoration pass.
-All six original content-identical `set-source` previews and no-force applications
-now bind the same IDs to complete published `skills/<name>` distributions at
-`3180b49ee8325ce0d9ebbbf54e0d69ce750674b1`. Every Git-bound native entry reads in full.
-All 279 unaffected rows/manifests, 285 IDs, 723 explicit deployment pairs and 748
-distinct literal links remain unchanged. Historical 751 observations repeated
-three cline/warp aliases, not extra physical links. No package was deployed,
-removed, shortened, reformatted or independently modernized. The current workflow
-owner remains the official consolidated `github`, whose complete references retain
-all six workflows: four bodies are identical and two differ only in official
-CI-log scratch paths. Keep complete historical packages and explicit choices.
-Individual name/basename lineage covers 259/285; this is not exclusive authorship,
-all-current freshness or task/GUI acceptance. The original native recovery map
-now matches the six source bindings and preserved choices. Current native types
-are 255 Git, 28 import and two separately owned local packages; 103 of the 131
-human imports have complete maintained Git distributions/notices. Native backup
-`ff860622ab1eee59df4e6fa345236ebb621d3d6f`, tag `sm-v-20261013-055841-ff86062`,
-preserves the device identity. All 2,951 remote leaf identities/modes and 13 changed
-complete bodies are independently equal. Source delivery readback verifies all
-4,590 leaves, including every one of the 52 changed complete bodies. Signed
-complete source/native delivery `b82a48ff9f6fbf1662a74f8f75a65000c4ff6a96` and final
-public custody `084e073da38bac68d3615bdd8c9ef485443a2ada` are independently accepted. The exact
-owned stage is absent after 302 file / 15 directory / 282485870 byte
-no-follow hash/mode/owner and no-holder verification. Native backup and all
-selections remain unchanged; unique failed evidence stays in its existing receipt. [Complete historical-source transaction](skill-stack-doctor/native-six-historical-github-sources-20261013.json)
-retains official originals, native operations, recovery, caller failures and limits.
+Selected Codex review, writing and source-reading tasks retain their exact
+accepted outcomes. OMP's complete selected entry/reference reads are qualified,
+including its original raw selector and terminal-newline framing, but native
+system/global-rule assembly, model routing, natural triggering and warm-session
+lifecycle remain unproved. Claude's supported complete selected-source preflight
+request is still [official Issue 502](https://github.com/anthropics/claude-agent-sdk-typescript/issues/502),
+open with no comments at the current forge check. No unchanged closed SDK,
+OpenCode, OMP or Prime failure is replayed; a reader success is not a useful
+model final or a superiority claim.
 
-On 13 October, the source-owned original `deno task fmt` and `check` now bind the
-user-approved target width of 100 while preserving prose wrapping and their same
-five declared inputs. The previous native width-80 baseline fails the new
-86-byte-line control; the current real-file fix/check/refusal/idempotence journey
-and all 20 original/focused regressions pass. All 4,534 unaffected tracked
-bodies, modes and owners remain equal; publisher packages, captures, immutable
-evidence and native Manager/Agent state were not formatting targets. There is no
-active OpenSpec Change or operational `tasks.md` here: the sole matched filename
-is a complete publisher reference and remains untouched. This is source-native
-formatting acceptance, not universal loaded-rule or consumer-task acceptance.
-The [complete width transaction](skill-stack-doctor/native-format-width-100-20261013.json)
-owns original failures, preimages, complete results, publication and exact cleanup.
-Signed source `3c9c0dd3961d83bb98e3dbbe5f17d2b40105eaf1` has all 4,539 remote leaf
-identities/modes and five changed full bodies independently equal. The exact
-owned stage is absent after full retained-body/hash/mode/owner and no-holder
-checks; native library backup HEAD and all Agent selections remain unchanged.
+ToolHive remains the admitted MCP primary. Original Studio and its shipped CLI
+match the admitted installation; a newer standalone CLI release is not permission
+to replace the App's shipped binary or create a parallel installation. Complete
+selected RepoWise documents and health results, Semantica source notes, and
+isolated source/vector recovery retain their tested boundaries. RepoWise's
+source-selection/embedding tail, useful retained-connection MCP final, exact
+identity/argument consent, changed-source refresh and permanent withdrawal
+remain incomplete. Team-collaboration's distinct `node=null` result is not
+cleared by an earlier different-source success. Existing native service and
+recovery owners remain; Root does not read live SQL/vector/private stores.
 
-On 12 October, the human confirmed that the 131 newly imported Manager packages
-were their own GUI operation. Root now accepts complete parity of all 613 files,
-8,859,041 bytes per side and modes with the recorded sources, plus complete
-original-Manager reads for all 131 exact IDs. The original 154 IDs, 723 explicit
-deployment pairs and selected recovery map remain preserved. The imports have no
-deployments or preset membership; do not delete, normalize or silently distribute
-them. Portable notices, primary-publisher currency and useful-task qualification
-remain separate. The complete [manual-import qualification](skill-stack-doctor/native-manual-import-qualification-20261012.json)
-retains the original results and precise limits; its raw result and empty owned
-stage were retired only after full retained-body equality.
+The ETHOS owner retains its accepted isolated same-wheel installation and WIP
+patch recovery, plus failed and later changed proof evidence. They do not promote
+the host CLI, admit suspended WIP, close installed task 1.5 or establish release.
+The current original-owner report is a deterministic shared-deadline test repair,
+not a terminal installed result. MEMORY's source-faithful production/page work
+also retains its exact accepted body and original-owner browser/private-state
+qualifications. Complete changed-page, all-Agent and whole-program acceptance
+remain open. Neither owner's source/fixture progress is substituted for installed
+consumer acceptance, and Root does not duplicate their writers or private stores.
 
-The first notice-maintenance batch is accepted for
-`document-to-action-items`, `meeting-action-items` and `weekly-review-planning`.
-Their complete 11,693 publisher-procedure bytes remain unchanged; each portable
-package now includes the exact 1,070-byte original Hermes root MIT notice.
-The original Manager updated and Git-bound the same three IDs without force,
-new presets or deployments. All 285 IDs, 723 explicit deployment pairs, 748
-literal links, 2,866 original package files and unrelated choices remain
-preserved. The isolated native fixture recovered the exact original import
-ID, body, type and source reference after the Git-bound candidate. Source commit
-`5bdaee1819881e38c64ad0a3c1933a5a176ace5f` has a verified maintainer signature,
-all 3,260 remote leaves and 14 changed full bodies equal. Native backup
-`46f83a17e47bfb69e356c8f3ce183438e0d371d8` retains its unsigned device identity;
-all 2,813 remote leaves and ten selected complete bodies, including the unchanged
-recovery map, equal local. The library now reports 155 Git, 128 import and two
-local packages. The [complete native transaction](skill-stack-doctor/native-import-notice-maintenance-20261012.json)
-retains all transport/clone failures, full original calls and exact recovery.
-The original generated fixture namespace and exact public scratch are absent
-after full retained-body equality and no-holder checks. This three-package batch
-is closed at source, native update/recovery, remote and cleanup boundaries.
-GUI/useful-task acceptance and the other 128 imports remain open, not inferred
-from these three repairs.
+Execute the [existing eight next-action sections](#next-actions); each owns its
+current acceptance, next executable action and responsible consumer. The
+[Facts](#facts) section owns current counts and installation identities.
+Neither is replaced by this routing summary. Only a materially changed,
+qualified native prerequisite reopens a closed failed trial.
 
-The next 22-package notice-maintenance batch is accepted at complete source,
-native update/read/Git-binding and exact isolated import rollback/restoration
-boundaries. All 163,659 publisher-procedure bytes are unchanged; each package
-includes the original 1,070-byte ancestor MIT notice. Current official stable
-v0.21.7 and its complete tree qualify the exact package/ancestor paths, not
-exclusive historical authorship. All 285 IDs, 723 explicit deployment pairs,
-748 literal links, 2,869 prior package files and Agent/preset choices remain
-preserved; no package was deployed. Signed source
-`d3328137a34b7ab21cbc19d073373fcd248410c8` and all 3,349 remote leaves/90 changed
-complete bodies equal. Native backup `83fa8b14e1f477f751618e01fe7daa3204d3fefa`
-preserves its unsigned device identity; all 2,835 remote leaves and 67 selected
-complete bodies equal. Library sources now report 177 Git, 106 import and two
-local. The [complete batch receipt](skill-stack-doctor/native-import-batch-maintenance-20261012.json)
-retains the exact seven-second caller-budget failure and the successful bounded
-two-package tail; no replay of the 20 accepted packages. All 22 fixture IDs are
-retired and exact-ID reads refuse. Exact public scratch and generated native
-fixture state are absent after full retained-body equality and no-holder checks;
-290 exact public files, 203 directories and 126 metadata-only native-state files
-were retired. Required failed evidence remains. GUI/useful-task/triggering and
-the other 106 imports are not admitted by this repair.
+Review at the next safe active-work boundary on 13 October UTC. A supported
+integration, authentication or ownership hold stops only its dependent scope.
+Preserve ChatGPT and the Mac session, foreground, native credentials/models,
+foreign work and stricter policies. GitLab remains unavailable outside the
+intranet; use the already-authorized GitHub path without probing GitLab.
 
-On 13 October local time, the next complete-source batch qualifies 22 more
-manual imports, including the suffixed `humanizer-2` and
-`test-driven-development-2` IDs. All 109 original files and 1,584,781 procedure,
-reference, helper and template bytes remain unchanged. Packaging adds complete
-original Hermes notices and, where explicitly attributed, original Cocoon AI,
-Orchestra Research, GSD and Superpowers notices. The original Siqi Chen notice
-is preserved. The isolated original Manager qualifies same-ID updates, full
-reads, exact original import ID/name/type/source-reference rollback and full
-notice restoration. `excalidraw/SKILL.md` retains its stricter imported `0600`
-mode; byte parity does not imply that the official Git mode was `0600`.
-The existing restrictive-mode recovery map adds only this exact selected path.
-[Complete-source transaction](skill-stack-doctor/native-import-complete-maintenance-20261013.json)
-now retains the completed original live same-ID notice updates and no-force
-public Git bindings, full native reads, post-Git exact original import rollback,
-and full notice restoration. All 285 IDs, 723 explicit deployment pairs, 748
-literal consumer links, 2,891 pre-existing package entries, Agent settings and
-presets remain unchanged. The 131 human-imported packages still have zero
-native deployments and preset memberships. This batch does not change Hermes
-configuration, user sessions or native model choices.
-
-The signed source at `db14a8330ba27f5d85f814073a99ba153a76092e` has all
-3,513 remote leaves and 166 changed complete remote bodies verified equal.
-Original native backup `3684a680a482f3034e2a0842ebfc1d03a280152b`, snapshot
-`sm-v-20261012-182843-3684a68`, has all 2,867 remote leaves and 55 changed
-complete remote bodies verified equal. It retains its unsigned native device
-identity, not a maintainer signature. The existing recovery map now records all
-285 IDs, 47 accepted manual-import Git revision observations, current original
-bindings and the stricter Excalidraw mode; all native exceptions and selections
-remain preserved. This is recovery data, not a new controller or an assertion
-that every imported capability is admitted.
-
-All 22 isolated fixture IDs are retired and exact-ID reads refuse. The exact
-public workspace and generated native namespace are absent after no-holder,
-full retained-body, hash, mode and owner checks. Cleanup removed 812 owned work
-files, 356 directories and 130 metadata-only native-state files, releasing
-70,478,224 public/derived bytes and 1,503,986 native-state bytes. Secret values
-and hashes were not read. Earlier captured results and the completed command
-prefix remain preserved separately; reproducible remote bodies and the 20 MB
-published diff retain exact immutable Git bindings instead of being embedded
-back into their own receipt. Required failed scans, source/name resolver errors
-and original publisher whitespace diagnostics remain complete in the existing
-receipt. No original procedure/helper/template was formatted or shortened.
-This 22-package batch is closed at source, native maintenance/recovery, backup
-and exact cleanup boundaries. Current sources are 199 Git, 84 imports and two
-separately owned local packages; 47 of the 131 manual imports have qualified
-complete notices and native Git maintenance. GUI, useful-task and natural
-triggering acceptance, the other 84 imports and the frozen consumer outcomes
-remain incomplete.
-
-The held `huggingface-hub` import now has a qualified complete official same-task
-replacement, not a claimed historical restoration. Original Homebrew `hf` 2.2.0
-read-only `skills preview` returns exactly the 33,983-byte original `hf-cli`
-entry at Hugging Face commit `c3ff942be3e07116b475253f0a8fc4f54682c1a8`.
-The original Manager updated the same ID and physical `huggingface-hub`
-basename, retained zero deployments and presets, and reads the entire original
-body and complete 11,357-byte Apache-2.0 notice. Its display name correctly
-follows the unchanged publisher frontmatter, `hf-cli`; the predecessor remains
-captured with its exact Hermes distribution identity and full original notice.
-Isolated native snapshot/restore/rebind/reindex recovers the exact predecessor
-ID, name, import type, source reference, complete body, permissions and choices,
-then restores the entire official replacement. No source, model, credential,
-consumer setting or original procedure was patched or formatted.
-[Complete replacement evidence](skill-stack-doctor/native-hf-cli-complete-replacement-20261013.json)
-retains the failed caller body/result/name assumptions and the accepted original
-native results; those native effects were not replayed to hide caller failures.
-This changed batch is now closed at full-source, native read/update/Git
-maintenance, post-Git recovery, original backup and exact cleanup boundaries.
-Signed source `81c0c2007150de039928b9f4114181d6368249ba` has all 3,519 remote
-leaves and seven changed complete bodies verified equal. Original native backup
-`f56b4b4cdcb8083a0c175c7a859c8e5aaebc87ae`, snapshot
-`sm-v-20261012-193906-f56b4b4`, has all 2,868 remote leaves and four changed
-complete bodies verified equal. Its unsigned device-native identity is
-preserved. The existing recovery map changes only this exact package row;
-all 285 IDs, 723 explicit deployments, 748 literal links, other 284 complete
-package files/modes/owners and preset choices remain unchanged.
-The exact released fixture ID refuses, and both exact scratch roots are absent;
-150 public/derived files, 57 directories and 38 metadata-only native files,
-24 directories were retired, releasing 12,127,425 bytes. Unique full evidence
-and failures remain complete; recursive published-body copies and incidental ZIP
-packaging are replaced by verified immutable source/member bindings, not lost.
-Current native sources are 200 Git, 83 imports and two separately owned local
-packages: 48 of 131 human imports now have qualified complete sources, notices
-and native Git maintenance. This is not a deployed useful task, natural
-triggering or running-GUI proof; those consumer requirements remain open.
-
-The next 22 human-imported candidates now use complete unchanged current Hermes
-stable v0.21.7 sources and full original notices. Original Manager 1.41.0 kept
-every ID, physical basename, preset/tag and explicit consumer choice through
-content-identical baseline binding and same-ID updates. The unexposed native
-fixture also recovered all 22 exact import types, original refs, display names,
-complete predecessor files/modes and zero selections, then restored the full
-current sources. All new native entries read back completely. The old
-`hermes-agent` is now the publisher's full 22-file progressive-disclosure package,
-not a locally shortened card; its 19 missing original references/templates and
-`subagent-driven-development`'s two original references are included unchanged.
-Complete old imports remain under each package's existing provenance owner;
-current source differences are not attributed to damage without evidence.
-[Complete stable-source update evidence](skill-stack-doctor/native-import-stable-source-updates-20261013.json)
-retains original failed caller assumptions and accepted native results. All
-285 IDs, 723 explicit deployment pairs, 751 current literal immediate links and
-263 other complete packages' bytes/modes/owners are preserved. The new current
-link inventory includes three native/foreign additions since the preceding
-748-link checkpoint; those additions are preserved, not claimed as this task's
-deployments. These 22 candidates remain undeployed and outside all presets.
-Signed source `6c5ff87c36918b1a3ce221d8c8c5b50163451deb` has all 3,829
-remote leaves and 311 complete changed bodies verified equal. This repository
-is private; original authenticated native distribution is accepted, not
-anonymous public availability. All 22 no-force same-ID native remote Git
-bindings and the representative post-Git exact import rollback/restoration
-passed. Current native sources are 222 Git, 61 imports and two independently
-owned local packages: 70 of 131 manual imports now have qualified complete
-sources, notices and native Git maintenance. Original native backup
-`305a028fd7724256966269e1eabe6e54f2514d8d`, snapshot
-`sm-v-20261012-205133-305a028`, has all 2,909 remote leaves and 113 changed
-complete bodies verified equal. Its unsigned device-native identity is
-preserved; the existing recovery map changes only the 22 selected rows and
-its derived source-count/restore fields. All 22 unexposed fixture IDs were
-retired by the original Manager and their exact reads refuse. Exact owned work
-and native-state roots are absent after complete retained-body, hash/mode/owner,
-no-holder and native exact-ID-refusal checks. Cleanup retired 814 public/derived
-files, 357 directories and 39 metadata-only native files, 25 directories,
-releasing 233,604,264 work bytes. Credential values and secret hashes were not
-read. This 22-package batch is closed at complete-source, same-ID native maintenance,
-full read, exact recovery, original backup and exact cleanup boundaries. Complete evidence and lineages remain versioned through this existing source
-owner; native Git and forge state supply final record publication/readback,
-not another progress ledger. Running GUI, useful model
-tasks, natural triggering, the other 61 imports and the whole goal remain open.
-
-`research-paper-writing` remains complete and unchanged. Its two legacy algorithm
-files are now proved byte-identical to the current original ICML 2026 style ZIP;
-that ZIP contains no applicable license or corresponding-source notice. CTAN's
-current LGPL package and newer sources do not yet prove the exact imported
-1996/2000-file obligations. Preserve the full package and its established
-Orchestra/Hermes ancestry; hold public redistribution only until those exact
-terms and LPPL/template obligations are qualified. The 13 October full-tree
-check also preserves the stricter Excalidraw import mode rather than claiming
-unqualified official-mode parity.
-
-The five-package Hermes source batch now has accepted same-ID native complete
-updates for `blogwatcher`, `findmy`, `heartmula`, `notion` and `xurl`.
-All six official original bodies (50,733 bytes) were independently read against
-the stable v0.21.7 forge blobs; 13 complete portable files (58,233 bytes) now
-include the original Hermes and both current/initial OpenClaw notices. The
-Notion block reference was already complete. Blogwatcher gains the official
-routing section, Notion fixes its shell continuation, and Xurl advances from
-1.1.1 to 1.1.3 with stronger source/consent/result guidance. FindMy paths and
-HeartMuLa metadata now match the complete official distribution. Earlier intact
-originals are updates, not proven local short-card damage or local authorship.
-Complete predecessors and source lineages are preserved. All 285 IDs, 723
-explicit deployment pairs, 748 literal links and 280 unrelated complete package
-manifests/choices remain equal. All five packages retain zero preset/deployment
-choices. Signed source `ba6cf633fdb96c808b6d450b8aae797d63fc5117` has all 4,009 remote
-leaf identities/modes and 31 affected complete bodies verified. All five original
-no-force content-identical Git bindings passed. Native backup
-`26b6980961b16e6f0f8c384a4ac130b662075ac1`, snapshot `sm-v-20261013-010516-26b6980`,
-has all 2,933 remote leaves and 18 changed complete bodies verified. Its unsigned
-device identity is preserved. Complete evidence was signed and read back at
-`b93ce2eaf0ac4433069e7a8e2c3ed673f47c4848`; all 4,010 remote
-leaves/modes and seven affected complete bodies equal. Exact owned work is now
-absent after all retained-body/hash/mode/owner and no-holder checks: 340 files,
-eight directories and 31,048,787 bytes retired. This source/update/binding/backup
-and exact-cleanup batch is closed. Final source status/cleanup publication is
-the existing Git owner's remaining record effect, not another live ledger. Source restoration does not
-execute location tracking, credential examples, recurring monitors, model
-installations or vendor patches; useful tasks and GUI/consumer acceptance remain
-separate. [Complete changed-source transaction](skill-stack-doctor/native-five-hermes-source-maintenance-20261013.json)
-retains the evidence and current unproved scope.
-
-The three-package MLOps/finance batch now retains complete unchanged Orchestra
-v1.7.2 `axolotl`/`unsloth` and Hermes v0.21.7 `polymarket` sources: 13 original
-files, 2,235,561 bytes and 3,260 original notice bytes. Original Manager 1.41.0
-updated the same three IDs and returned complete entries; all remain undeployed
-and outside presets. All 282 unrelated package rows, complete files/directories,
-modes and owners, native Agent/preset settings and 751 baseline literal links
-remain equal. Axolotl/Unsloth references were already intact; their entry metadata
-and Polymarket's original helper changes are updates, not proved short-card damage.
-Complete predecessors, originals and lineages remain versioned. Signed source
-`7831ca96cd098f378a743cf0e9534f678e9e379a` has all 4,059 remote leaves/modes and
-51 changed complete paths verified equal. All three original no-force same-ID
-Git maintenance bindings and full entry reads passed; the first 70-second preview
-deadline is retained as a failure with no source-row effect. The scoped recovery
-map preserves every unrelated field and explicit choice. Native source counts
-are now 246 Git, 37 import and two separately owned local packages; 94 of the
-131 human imports have qualified complete maintained sources/notices. Original
-native backup `7d6a2a0ba886b6a598d72c8de6b7c844aa5074e1`, snapshot
-`sm-v-20261013-023858-7d6a2a0`, has all 2,936 remote leaves/modes and ten changed
-complete paths verified equal, with device identity and clean native state
-preserved. Complete evidence was signed and read back at
-`11ac18f901fd3c2fe2e2cd536ac047c0805a5463`: all 4,059 leaf identities/modes and
-five affected complete bodies equal. Exact owned work is absent after retained-body,
-hash/mode/owner and no-holder checks; 106 files, nine directories and 15,009,719
-bytes were retired. The source/update/binding/backup and exact-workspace cleanup
-batch is closed; final status publication remains with the existing Git owner.
-The later recheck preserves four changed Xcode-generated `mac-computer-use`
-`.build` files; its publisher content and all three selected packages are unchanged,
-and the changing actor remains unproved. No foreign runtime rollback or cleanup
-was attempted. All 285 native rows and 751 baseline links remain equal.
-[Complete transaction evidence](skill-stack-doctor/native-three-complete-mlops-finance-sources-20261013.json)
-keeps useful-task, natural-triggering and GUI acceptance separate. Official direct
-bindings are preferred only when complete resources/notices survive; packaging-only
-distributions retain upstream identity without deleting notices or patching vendors.
-
-The full-library direct-source audit now proves complete publisher parity for
-`ai-sdk`, `gpt-image-2-style-library` and `hallmark`, whose individual lineage
-records were missing. AI SDK matches its existing `ai@7.0.128` freeze; the image
-library matches primary HEAD, and Hallmark has all 107 original subtree files
-plus its exact root MIT notice. Original Manager same-ID updates add only the
-missing AI SDK copyright/complete Apache 2.0 license and image-library MIT notice.
-All original procedure/resource bytes and selected consumers are unchanged;
-Hallmark needs no package mutation. All 285 IDs and 283 unrelated complete package
-manifests/native rows remain preserved. [Complete immutable source and native
-notice evidence](skill-stack-doctor/native-three-direct-publisher-lineage-20261013.json)
-keeps primary provenance distinct from vendor endorsement, useful-task quality
-and natural triggering. Signed source `0d1bd060aaa137717f4799219500a4b3d4012c9d`
-has all 4,090 remote leaf identities/modes and 32 affected complete paths verified
-equal. Both original no-force same-ID notice distribution bindings and full native
-reads passed. The signed `skills-source-ai-sdk-7.0.128-notices-2026-10-13` ref
-preserves AI SDK's original complete frozen content; its local signature and
-remote tag/commit identity are verified. Only two selected recovery source rows
-and derived source fields changed; every ID, choice and all 751 links remain
-preserved. Original backup `dbca29a7f67fd66949a7b536ea296a8455771439`, snapshot
-`sm-v-20261013-030441-dbca29a`, has all 2,939 remote leaves/modes and six complete
-affected paths equal with device identity and clean native state preserved.
-Complete evidence was signed and fully read back at
-`4afb4751b1125cb9902453ef79dc0e9857700d86`: all 4,090 leaf identities/modes and
-four affected complete bodies equal. Exact owned work is absent after complete
-text/binary retained-body, hash/mode/owner and no-holder checks; 158 files,
-19 directories and 16,494,037 bytes were retired. This lineage/notice/native
-binding/backup and exact-workspace batch is closed; final status publication
-remains with the existing Git owner. Current exact name/basename lineage lookup
-covers 250 of 285 native packages, not a whole-library official-origin or
-useful-task completion verdict. Thirty-seven native imports and the broader
-consumer, MCP, ETHOS and MEMORY obligations remain open.
-
-The next three creative/research source packages are accepted locally at complete
-publisher/native update/read and scoped recovery boundaries. `comfyui`,
-`popular-web-designs` and `research-paper-writing` preserve the complete original
-Hermes stable v0.21.7 subtree: 144 files / 2,568,284 bytes. Original portable notices
-add 24,473 bytes, including the attributed VoltAgent/Orchestra notices and LPPL
-for bundled LaTeX components; embedded template terms remain intact. Official
-Hermes is the selected distribution publisher, not exclusive original authorship.
-All three retain the same IDs and zero deployment/preset choices. The 282 other
-complete package manifests/native rows, all 285 IDs, 723 explicit deployment pairs
-and 751 literal links/owners/modes are unchanged. Original ComfyUI same-ID rollback
-returns its complete import predecessor, and restoration returns the exact complete
-publisher candidate with notice. Its installed original helper also correctly
-extracts the SDXL parameters/model/output node and refuses editor-format input,
-without a server, image generation, credentials or dependency installation. This
-is useful helper-CLI acceptance, not natural Agent selection or visual quality.
-Signed source `54fecc7292bef19f5a2d73d99ecf326d304e709f` has all 4,538 remote
-full leaves/modes and 449 changed complete bodies equal. All three original
-no-force Git previews/applications report `content_changed=false`; IDs, notices
-and selections remain intact. Original native backup
-`74d96855548be52104114144831444e033b57908`, snapshot
-`sm-v-20261013-035852-74d9685`, preserves its unsigned device identity, all 2,945
-remote full leaves/modes and 29 changed complete bodies, with clean native Git.
-Only the three existing recovery source objects and derived count fields changed.
-Current native source counts are 249 Git / 34 import / two separately owned local;
-97 of the 131 human imports have qualified complete maintained sources/notices.
-Individual name/basename lineage lookup now covers 253/285; this is not official
-currency or useful-task acceptance for all 253. Complete signed evidence
-`e949645b87b7cd8479f5911c06870368ff6e6884` has all 4,538 current remote leaf
-identities/modes and both changed complete bodies verified equal. Exact no-follow
-cleanup retires 493 regular files, 36 directories and 314,542,217 bytes after
-full original/retained-body, hash/mode/owner and current no-holder checks. The owned
-stage is absent; complete failed evidence, predecessors and required recovery
-remain in their existing durable owners. Source/update/recovery/Git-binding/backup
-and this stage retirement are closed, with final status publication still at the
-existing Git owner. [Complete three-source evidence](skill-stack-doctor/native-three-creative-research-sources-20261013.json)
-retains all original calls and diagnosed caller failures.
-
-Root independently accepts OMP 18.10.3's complete native reader result: all 11
-currently selected Skill entries plus four package references equal their complete
-original source bytes. Hindsight's 82,043-byte entry is recovered using the original
-`:raw:1-N` selector composition; `:raw` alone retains the native 300-line limit.
-The source with no final newline is unchanged, with only the CLI's terminal LF
-identified as framing. Exact current source/stdout/stderr bodies and the original
-binary identity match the [owner's complete reader receipt](/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/OMP18103-current-selected-complete-native-read-final-accepted-20261013.json).
-The [owner's preservation/closeout](/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/OMP18103-current-selected-complete-reader-preservation-and-closeout-20261013.json)
-qualifies its selected links/public packages, no config/model/auth effect and
-terminal owned reads. This closes that specific incomplete reader, not native
-systemPrompt/global-rule assembly, natural triggering, warm lifecycle or provider.
-
-Prioritize unfinished consumer effects. Preserve accepted source corrections,
-native package upgrades and closed useful tasks without replaying them.
-Hermes command/content refresh and MCP consent, RepoWise generation/source-selection
-and embedding coverage, installed ETHOS task-artifact behavior, and wider MEMORY
-source/result corrections remain incomplete. Two corrected Hermes knowledge
-pages retain their independent complete original-MCP acceptance. Root now also
-accepts two complete RepoWise stored documents, all 24 selected health findings,
-and the complete current Semantica runtime-intelligence note with its three
-source-role locators. These are selected-reader results, not full semantic,
-vector, same-connection refresh or whole-goal acceptance.
-
-The original Brew MCPorter/pipx batch is now independently accepted at its
-installation, current native-reader and exact cleanup boundaries. The shared
-MCPorter daemon still consumes its retained predecessor; installation is not
-service promotion. MEMORY's newly reviewed public evidence removes an accidental
-global prerequisite: synthetic dense validation feedback is not the actual
-preceding preview failure and does not block independent acceptance.
-
-The changed signed ETHOS successor now has independently verified native
-same-wheel isolated installed acceptance, with complete CLI/SDK/MCP, formation,
-runtime activation and recovery results. All 84 suspended WIP paths also have
-complete native patch-restoration integrity. Neither result promotes the host
-CLI, adopts the WIP, closes task 1.5 or supplies the remaining release proof.
-
-The preceding MEMORY native preview terminated with HTTP 500 and no document.
-Its immutable receipt records restoration; private-state equality remains
-original-owner evidence. Independent current Codex Semantica reads now return
-all four selected complete source bodies and their exact support/version edges.
-This closes that selected reader's stale-source observation, not global refresh.
-
-The later team-collaboration publication has a complete original-owner SDK
-effect/preservation receipt and verified exact stage retirement. Its current
-registered MCP still returns `node=null`; the earlier four-source success does
-not clear this distinct changed-source consumer gap. Bound recovery remains.
-
-Root now independently accepts the original OMP 18.10.0 stable supplier, three
-complete regenerated completion carriers and exact native stage/predecessor
-retirement. Vendor pipe behavior, warm shells and global rule assembly remain
-unqualified. ETHOS's signed finite-sequence repair has a complete 752-case native
-source qualification. Its later own-lane reuse of Claude's committed withdrawal
-has a complete 8.591-second evaluated source report with all six gap classes zero.
-The later full proof terminated at its 900-second caller deadline. The signed
-supplier/policy correction now has 13 passing native controls; failed evidence
-and changed source qualification remain separate from feature join, installation
-and task 1.5. Complete selector/manifest preservation is unproved: the earlier
-receipt retains Boolean fields but no exact pre/postimages. MEMORY's changed two-batch
-preview now returns HTTP 200 in 146.893 seconds, with eight source anchors and
-eight generated items. Its subsequent native production refresh now terminates
-as `content_written` in 221.502 seconds. Root verified six complete public
-receipts, their exact identities, counts, freshness and chronology. The existing
-reviewer approved the scoped production result; complete body and browser
-presentation are now distinguished: Root read and hash-verified the complete
-explicitly public native page body; browser and private preservation remain
-original-owner evidence, not independent Root live-UI/private-state acceptance.
-This does not qualify other pages, every Agent or the whole MEMORY program. The changed
-Graphify 0.9.86 and Phoenix 20.21.0 native package/use/cleanup batches retain their
-independent acceptance. ETHOS's native package-manager transition and canonical
-path activation remain qualified only at their isolated scope.
-All eight outcome groups retain their full scope and independent acceptance
-boundaries.
-
-This checkpoint supersedes duplicated current-status prose and overdue review
-dates, not the historical evidence or acceptance contract. The complete
-153,583-byte predecessor, including every result, failure, count, limitation and
-link, remains in [signed source d0c02192](https://github.com/HengYangDS/personal-agent-skills/blob/d0c02192e524a9be4232885ebb702fe5b78919be/provenance/agents-installed-2026-09-30.md).
-Offline reading is `git show d0c02192e524a9be4232885ebb702fe5b78919be:provenance/agents-installed-2026-09-30.md`.
-It is immutable history, not a second live ledger. The existing evaluation
-contract below remains unchanged.
+Every superseded count, result, failure, limitation and link remains in the
+[complete signed predecessor](https://github.com/HengYangDS/personal-agent-skills/blob/61e171b90dc463aded57f5817206aa200a5178b0/provenance/agents-installed-2026-09-30.md).
+Offline reading is `git show 61e171b90dc463aded57f5817206aa200a5178b0:provenance/agents-installed-2026-09-30.md`.
+That immutable history is not another live progress owner. The complete Facts,
+eight outcome sections and evaluation/primary-backup contract below are unchanged.
 
 ## Facts
 
