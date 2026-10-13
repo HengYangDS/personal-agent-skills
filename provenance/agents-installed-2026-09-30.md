@@ -32,9 +32,13 @@ are unchanged. Maintenance states are now 263 Git, 20 import and two local;
 library backup `90f6c11bd915e2ff73850c3baad8d8d3e8968b4f` has all 2,817 remote
 leaves/modes/blobs and all eight changed complete bodies independently equal.
 Five exact fixture IDs were withdrawn and their native readers refused lookup;
-the complete public native history bundle is preserved. Cleanup of the exact
-239-file/170-directory workspace and generated namespace is previewed, not yet
-accepted. Current official stable 0.21.7 moved/renamed Jupyter, graduated `/plan`
+the complete public native history bundle is preserved and independently accepted
+with its signed remote publication. Exact holder, body, mode, owner and inode
+checks retired 239 disposable files (1,987,509 bytes) and 170 empty directories;
+both owned workspace/namespace roots are absent and preserved siblings remain
+equal. Three private native files were handled by metadata only. No live backup
+tag was created or removed in this batch. Current official stable 0.21.7
+moved/renamed Jupyter, graduated `/plan`
 to a command, merged Petdex into a reference and moved other capabilities into
 optional packages or plugins. These changes do not authorize silently replacing
 the user's standalone interfaces. The complete eight-outcome goal remains active.
