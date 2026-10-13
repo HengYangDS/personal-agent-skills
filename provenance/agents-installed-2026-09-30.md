@@ -7,6 +7,38 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+Five more human-imported packages now have exact official historical Hermes
+provenance: `jupyter-live-kernel`, `petdex`, `session-librarian`, `plan` and
+`touchdesigner-mcp`. All 27 original files, including the latter's complete
+23-file procedure/reference/helper package, were read back equal to immutable
+publisher blobs and modes. Five original Hermes MIT notices and one original
+Superpowers notice for `plan`'s explicitly declared writing-craft adaptation
+were added; no procedure was shortened, formatted or replaced. The exact
+Superpowers derivation commit remains unproved. Original Manager's same-ID
+published Git/old import-ref rollback/update/withdrawal/refusal/restoration
+journey qualifies the undeployed Jupyter maintenance binding. The four existing
+nested Hermes target links, central-self import refs and choices remain intact.
+[Complete five-source repair](skill-stack-doctor/native-historical-five-notices-20261014.json)
+retains the unchanged full sources and every native result. Fresh original
+Hermes `skill_view` reads all 31 affected entries, references, helpers and notices
+completely and equally, with preprocessing disabled and no helper/model/config
+execution. Original external-root security warnings are preserved. This is not
+a retained-session refresh or proof of the historical external APIs.
+
+All 285 IDs, 284 unaffected native rows, 2,866 preceding files and 762 recursively
+inventoried literal links remain equal; all 736 deployment pairs and presets
+are unchanged. Maintenance states are now 263 Git, 20 import and two local;
+111 of the 131 manual imports have maintained Git sources. Original native
+library backup `90f6c11bd915e2ff73850c3baad8d8d3e8968b4f` has all 2,817 remote
+leaves/modes/blobs and all eight changed complete bodies independently equal.
+Five exact fixture IDs were withdrawn and their native readers refused lookup;
+the complete public native history bundle is preserved. Cleanup of the exact
+239-file/170-directory workspace and generated namespace is previewed, not yet
+accepted. Current official stable 0.21.7 moved/renamed Jupyter, graduated `/plan`
+to a command, merged Petdex into a reference and moved other capabilities into
+optional packages or plugins. These changes do not authorize silently replacing
+the user's standalone interfaces. The complete eight-outcome goal remains active.
+
 Three previously unqualified Hermes imports now have independently matched complete
 official historical sources: `native-mcp`, `webhook-subscriptions` and `xitter`.
 Their existing 12,542-, 5,704- and 6,140-byte entries were already complete; they
