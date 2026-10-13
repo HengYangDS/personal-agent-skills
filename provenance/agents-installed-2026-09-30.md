@@ -22,9 +22,14 @@ same-ID no-force Git rebinding reports `content_changed=false`. Original native
 backup `03820511e5f8203355f14c13988a885b82c4e977` has all 2,962 remote leaves and
 55 complete selected/changed bodies independently equal, with its unsigned
 device-local identity preserved. Full Git-to-original-import recovery and
-exact-ID withdrawal/refusal passed in the owned native fixture. Exact temporary
-resource retirement is still pending. No helper, model, rendering or new
-consumer exposure occurred.
+exact-ID withdrawal/refusal passed in the owned native fixture. Signed recovery
+custody `7cdd743e661966980bb7d4ed0d5fee2093a00a9e` also has all remote leaves and
+changed bodies independently equal. The exact owned work directory and generated
+fixture namespace are absent after manifest/hash/mode/owner/holder checks.
+571 public leaves (106,700,807 bytes), 244 metadata-only generated native files
+and 184 empty directories were retired; required originals, public Git recovery,
+failed attempts, recorded siblings and all current 285 choices remain. No helper,
+model, rendering or new consumer exposure occurred.
 
 The latest original Manager transaction is closed for the human-imported
 `hermes-agent-2`, ID `b6f0a3f4-761c-4f5d-9170-a803cbd223ab`. Its complete original
