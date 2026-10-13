@@ -217,8 +217,13 @@ leaf identities/modes and 31 affected complete bodies verified. All five origina
 no-force content-identical Git bindings passed. Native backup
 `26b6980961b16e6f0f8c384a4ac130b662075ac1`, snapshot `sm-v-20261013-010516-26b6980`,
 has all 2,933 remote leaves and 18 changed complete bodies verified. Its unsigned
-device identity is preserved. This batch's retained-evidence publication and exact
-housekeeping remain pending. Source restoration does not
+device identity is preserved. Complete evidence was signed and read back at
+`b93ce2eaf0ac4433069e7a8e2c3ed673f47c4848`; all 4,010 remote
+leaves/modes and seven affected complete bodies equal. Exact owned work is now
+absent after all retained-body/hash/mode/owner and no-holder checks: 340 files,
+eight directories and 31,048,787 bytes retired. This source/update/binding/backup
+and exact-cleanup batch is closed. Final source status/cleanup publication is
+the existing Git owner's remaining record effect, not another live ledger. Source restoration does not
 execute location tracking, credential examples, recurring monitors, model
 installations or vendor patches; useful tasks and GUI/consumer acceptance remain
 separate. [Complete changed-source transaction](skill-stack-doctor/native-five-hermes-source-maintenance-20261013.json)
