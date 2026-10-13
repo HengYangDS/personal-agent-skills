@@ -31,6 +31,30 @@ The shared HOME `Language and spacing` clause owns the convention; this checkout
 
 On this macOS/POSIX host, the test runner uses the original Homebrew `coreutils` `gtimeout` to bound the complete owned task process group, not only its immediate Deno parent. Verify `deno`, `prettier` and `gtimeout` through their existing installation owners; the native test permissions allow only `gtimeout` and `ps`. One focused failure-path regression verifies the child starts, the deadline returns a failure, and the exact child is absent before fixture cleanup. Do not infer Windows or detached-process support from this host test.
 
+## Original Python Playwright runtime
+
+The approved diagram-export dependency uses one original `uv tool` installation
+with the existing Homebrew Python 3.12 line. Homebrew has no Playwright formula;
+the official stable PyPI package and its compatible headless browser are the
+native alternative. The installed `playwright` CLI is on PATH. Resolve its
+Python through `uv tool dir`, then invoke that environment's `bin/python3` for
+the publisher's unchanged import check and PNG snippet. Default Python,
+repository dependencies and global PATH are not modified.
+
+```bash
+uv tool dir
+playwright --version
+```
+
+On this host the resolved interpreter is
+`/Users/yheng/Library/Application Support/uv/tools/playwright/bin/python3`.
+This is destination-discovered configuration, not a portable hard-coded
+runtime. [Complete qualification](provenance/capability-admission/diagram-design-20261013/receipt.json)
+records stable Playwright 1.63.0, the original backend export and its exact
+pixel/transparency limits. The Diagram Design Skill itself is still an
+uninstalled on-demand candidate; installing its runtime does not imply
+design quality, natural triggering or consumer deployment acceptance.
+
 ## Use the installed native owner
 
 The original Skills Manager owns library installation, source bindings, preset membership and explicit deployment. Its native configuration is stored in `~/Library/Application Support/skills-manager/repo-config.json`; that file is configuration data, not another manager. On this host, the current physical library is `/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills`. Native status may report its external-state namespace alias as `base_dir`; the package root must remain the physical directory. Resolve it again from original `repo status` and an actual managed link before operating.

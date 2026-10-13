@@ -1,0 +1,14 @@
+{
+  "name": "gallery-export-refusal",
+  "argv": [
+    "/opt/homebrew/bin/python3.12",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-evaluation-20261013/source/skills/diagram-design/scripts/export_svg.py",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-evaluation-20261013/source/skills/diagram-design/assets/index.html",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-evaluation-20261013/results/must-not-exist.svg",
+    "--system-fonts"
+  ],
+  "returncode": 2,
+  "stdout_complete": "",
+  "stderr_complete": "error: refuse to export the gallery (assets/index.html); pick a specific diagram file\n",
+  "expected_exit": 2
+}

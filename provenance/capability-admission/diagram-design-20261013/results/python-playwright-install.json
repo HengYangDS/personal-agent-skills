@@ -1,0 +1,28 @@
+{
+  "name": "original-uv-python-playwright-install",
+  "argv": [
+    "/opt/homebrew/bin/uv",
+    "tool",
+    "install",
+    "playwright==1.63.0",
+    "--python",
+    "/opt/homebrew/bin/python3.12",
+    "--no-python-downloads",
+    "--no-managed-python",
+    "--no-config",
+    "--no-build",
+    "--prerelease",
+    "disallow",
+    "--default-index",
+    "https://pypi.org/simple"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 11.96,
+  "timed_out": false,
+  "stdout_complete": "",
+  "stderr_complete": "Resolved 4 packages in 1ms\nDownloading playwright (41.0MiB)\n Downloaded playwright\nPrepared 2 packages in 11.93s\nInstalled 4 packages in 7ms\n + greenlet==3.5.6\n + playwright==1.63.0\n + pyee==13.0.1\n + typing-extensions==4.16.0\nInstalled 1 executable: playwright\n",
+  "installation_owner": "Homebrew uv tool; existing Homebrew Python 3.12; official PyPI wheels",
+  "target_parent": "/Users/yheng/Library/Application Support/uv/tools",
+  "target": "/Users/yheng/Library/Application Support/uv/tools/playwright",
+  "approved_effect": "Install original Python Playwright and required compatible browser; no publisher or project-pin changes"
+}

@@ -1,0 +1,129 @@
+{
+  "schema_version": "capability-admission-evidence-v1",
+  "subject": "Diagram Design evaluation and approved Python Playwright provisioning",
+  "observed_at_utc": "2026-10-13T16:19:00.425799+00:00",
+  "decision": {
+    "status": "pilot/on-demand recommendation",
+    "diagram_design_installed": false,
+    "deployment_changed": false,
+    "reason": "Adds editorial and branded presentation scope without replacing source-faithful Mermaid or Archify technical-diagram owners. Deterministic helpers and official-example export qualify only the tested boundaries."
+  },
+  "publisher": {
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "marketplace_url": "https://skills.sh/cathrynlavery/diagram-design/diagram-design",
+    "evaluated_commit": "1a0b37ad53efebbd5ef48dfc8fcf2f9ce85bc2e1",
+    "plugin_version": "2.6.95",
+    "skill_metadata_version": "2.6",
+    "stable_release_verified": false,
+    "tags_returned": 0,
+    "releases_returned": 0,
+    "license": "MIT; Copyright Cathryn Lavery; separate original third-party notices retained",
+    "full_repository_verified_files": 663,
+    "full_repository_verified_bytes": 28447746,
+    "complete_selected_skill_files": 283,
+    "complete_selected_skill_bytes": 5238634,
+    "source_manifest": "source-manifest.json",
+    "full_remote_tree": "official-tree.json",
+    "originals_retained_files": 303,
+    "originals_retained_bytes": 5476099,
+    "entry_sha256": "2efbd4b5c0640ffb8ed114dcab26b69417638ff50ab377c6fa85453bb2768a6a",
+    "entry_git_blob": "45dc9eaf42f7b8eaed4a5789c274c425fb30678d"
+  },
+  "tested_boundaries": {
+    "original_mermaid_control_groups": 23,
+    "original_geometry_controls": 74,
+    "original_flowchart_extraction": true,
+    "original_example_self_check": true,
+    "original_example_geometry_check": true,
+    "original_svg_export": true,
+    "unsupported_pie_refused_exit": 2,
+    "gallery_svg_export_refused_exit": 2,
+    "original_browser_png_export": true,
+    "complete_receipts": "results/"
+  },
+  "runtime": {
+    "installation_owner": "Homebrew uv 0.13.0 native tool environment; official PyPI wheels",
+    "brew_gap": "No Homebrew playwright formula; native brew info refusal retained in conversation",
+    "python_owner": "existing Homebrew Python 3.12.15; no project/runtime pin changes",
+    "tool_version": "1.63.0",
+    "official_release_url": "https://github.com/microsoft/playwright-python/releases/tag/v1.63.0",
+    "official_release_draft": false,
+    "official_release_prerelease": false,
+    "tool_path": "/Users/yheng/Library/Application Support/uv/tools/playwright",
+    "python_path": "/Users/yheng/Library/Application Support/uv/tools/playwright/bin/python3",
+    "public_cli": "/Users/yheng/.local/bin/playwright",
+    "browser": "Chrome Headless Shell 153.0.8010.12, Playwright revision 1243",
+    "native_browser_cache": "/Users/yheng/Library/Caches/ms-playwright/chromium_headless_shell-1243",
+    "existing_browsers_preserved": "original --no-remove; versions 1223/1234 and existing FFmpeg retained",
+    "default_python_unchanged": true,
+    "global_path_unchanged": true,
+    "dependency_check": "original uv pip check passed all 4 packages",
+    "approved_dependency_install": "Direct human request: install Python Playwright"
+  },
+  "png_limits": {
+    "original_example_viewBox": [
+      0,
+      0,
+      960,
+      600
+    ],
+    "scale": 2,
+    "nominal_dimensions": [
+      1920,
+      1200
+    ],
+    "actual_dimensions": [
+      1920,
+      1202
+    ],
+    "actual_png_color_type": 2,
+    "transparent_background_observed": false,
+    "source_html_preserved": true,
+    "rasterizer_exact_original_snippet": true,
+    "stderr_warning": false,
+    "interpretation": "Original example/native screenshot produces opaque RGB and two extra rows; success does not qualify exact pixels, transparency, all fonts or new design quality."
+  },
+  "responsibility_boundaries": {
+    "mermaid_design_review": "editable Mermaid, source topology/labels, rendered fidelity and review",
+    "archify": "typed technical-diagram authoring, original automated/browser gates and interactive viewer",
+    "diagram_design": "editorial/branded redraw and additional visual types; source merging/drops must be disclosed"
+  },
+  "preservation": {
+    "native_ids": 285,
+    "source_types": {
+      "git": 259,
+      "import": 24,
+      "local": 2
+    },
+    "explicit_deployment_pairs": 736,
+    "native_agent_records": 56,
+    "skill_rows_and_selection_change": false,
+    "models_credentials_project_locks_global_profiles_changed": false,
+    "complete_native_package_rows_equal": true,
+    "complete_native_agent_rows_equal": true,
+    "verification": "results/preserved-native-state-after-provisioning.json"
+  },
+  "unqualified": [
+    "New useful model-generated diagrams",
+    "Natural selection/reliable triggering",
+    "Installed-Agent full reading and same-connection lifecycle",
+    "Strict Mermaid round-trip fidelity after editorial redraw",
+    "Exact pixel dimensions and transparent exports for every input",
+    "Current GUI detail completeness"
+  ],
+  "recovery": {
+    "native_tool_uninstall": "uv tool uninstall playwright; applies only to this new approved tool after consumer release",
+    "browser_cache": "retained native runtime, not disposable; preserve shared versions and native ownership",
+    "default_python_and_project_pins": "not changed; no rollback needed"
+  },
+  "cleanup": {
+    "status": "pending exact stage/caller-created probe-cache verification; no broad cache clearing",
+    "preview": "results/closeout-preview.json",
+    "caller_created_uvx_probe_environments": "accepted; 667 exact files/links and 107 directories removed, persistent tool and browsers preserved",
+    "probe_receipt": "results/exact-uv-probe-cleanup-accepted.json"
+  },
+  "publication": {
+    "status": "pending native signed source publication and full remote byte verification"
+  },
+  "whole_goal_complete": false
+}

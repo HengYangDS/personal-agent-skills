@@ -7,6 +7,24 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+The approved Python Playwright prerequisite for the Diagram Design evaluation
+is now provisioned through original Homebrew `uv tool`: stable Playwright
+`1.63.0`, existing Python `3.12.15` and official Chrome Headless Shell revision
+`1243`. Original dependency checks and the publisher's unchanged PNG snippet
+pass on its original Mermaid example. The actual PNG is opaque RGB,
+`1920x1202`, not the nominal transparent `1920x1200`; those exact-output
+promises remain unqualified. Default Python, project pins, existing browsers,
+publisher bytes, all 285 IDs and 736 explicit choices remain unchanged.
+[Complete Diagram Design evidence](capability-admission/diagram-design-20261013/receipt.json)
+retains the complete 283-file selected publisher package, fixed source
+identity, 23 Mermaid control groups, 74 geometry controls, negative witnesses
+and native provisioning/export receipts. The Skill remains uninstalled:
+recommend it as an on-demand editorial/branded redraw capability, not a
+replacement for source-faithful Mermaid review or Archify. New useful design
+tasks, natural selection and installed-consumer lifecycle are not accepted.
+This bounded batch's signed publication and exact temporary cleanup remain
+pending; it does not complete the workstation goal.
+
 Baoyu's complete primary-publisher restoration is accepted for native source
 reading and isolated recovery. The existing ID
 `d4c5c5a5-42ba-4848-8335-aed4c7aa74f2` retains no deployments or presets. All 50

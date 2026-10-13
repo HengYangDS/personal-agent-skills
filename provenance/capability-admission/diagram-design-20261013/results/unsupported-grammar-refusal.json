@@ -1,0 +1,13 @@
+{
+  "name": "unsupported-grammar-refusal",
+  "argv": [
+    "/opt/homebrew/bin/python3.12",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-evaluation-20261013/source/skills/diagram-design/scripts/mermaid_extract.py",
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/diagram-design-evaluation-20261013/results/unsupported-grammar.mmd",
+    "--json"
+  ],
+  "returncode": 2,
+  "stdout_complete": "",
+  "stderr_complete": "mermaid_extract: unsupported diagram kind: `pie` (supported: flowchart, sequenceDiagram, stateDiagram-v2, erDiagram)\n",
+  "expected_exit": 2
+}

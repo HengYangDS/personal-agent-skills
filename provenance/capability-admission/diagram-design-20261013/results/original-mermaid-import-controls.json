@@ -1,0 +1,11 @@
+{
+  "name": "original-mermaid-import-controls",
+  "argv": [
+    "/opt/homebrew/bin/python3.12",
+    "scripts/verify-mermaid-import.py"
+  ],
+  "returncode": 0,
+  "stdout_complete": "OK: Unicode state identifiers keep their colon-form descriptions\nOK: Unicode ER entity blocks and relationships keep identifiers, fields and endpoints\nOK: standalone ER entity declarations, including Unicode names, become tables\nOK: bare states retain shapes and exclude multiline state note bodies\nOK: all Mermaid import artifacts present\nOK: flowchart parses: shapes, subgraphs, labels, cycle, budgets, tables\nOK: bidirectional flowchart analysis preserves both directions\nOK: node declarations update shapes while bare references preserve them\nOK: Mermaid decimal/named entity labels decode once in nodes and edges\nOK: documented shape families and edge forms normalize\nOK: frontmatter is skipped, and an unterminated block still fails specifically\nOK: outer code fences keep Mermaid samples literal and preserve live block order\nOK: Markdown selection plus sequence, state, and ER grammars parse\nOK: multiple state descriptions retain source order and ordinary transitions\nOK: named composite states retain aliases, child membership and transitions\nOK: --diagram selects a block before parsing it; selected bad blocks still fail\nOK: UTF-8 BOM does not prevent Mermaid or Markdown import\nOK: Mermaid stdout stays lossless UTF-8 under a legacy Windows encoding\nOK: quoted participants, create, and the full sequence arrow vocabulary parse\nOK: sequence highlight blocks preserve semantic fragment regions and depth\nOK: adversarial labels stay inert; nesting, chains, fan-out, discards work\nOK: all documented exit-2 paths and resource caps fire specifically\nOK: reference, SKILL.md, command, prompt, and example stay in sync\n\nAll Mermaid import gates passed.\n",
+  "stderr_complete": "",
+  "expected_exit": 0
+}
