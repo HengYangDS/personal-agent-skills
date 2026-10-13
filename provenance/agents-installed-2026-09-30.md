@@ -7,6 +7,41 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+Three previously unqualified Hermes imports now have independently matched complete
+official historical sources: `native-mcp`, `webhook-subscriptions` and `xitter`.
+Their existing 12,542-, 5,704- and 6,140-byte entries were already complete; they
+are not demonstrated local originals or short-card truncations. Only the original
+1,070-byte MIT notice was added to each package. The original Manager now retains
+the same three IDs through this repository's complete notice-bearing Git
+distribution. All 285 IDs, 282 unaffected native rows, 2,863 preceding package
+files, 752 literal consumer links and 736 explicit deployment pairs remain equal.
+All three remain undeployed with no preset membership. Current maintenance states
+are 262 Git, 21 import and two local; 110 of the 131 manual imports now have
+maintained Git sources. These states do not establish first authorship.
+[Complete historical source and native lifecycle evidence](skill-stack-doctor/native-historical-three-notices-20261014.json)
+retains full immutable publisher bytes, complete native reads, update, exact
+original-source rollback, withdrawal/refusal and restoration. The original native
+library backup `6101462d0d6eeef6c5446980878ac4ca1ace50db` has all 2,811 remote
+leaf modes/blobs and every changed complete body independently equal. The exact
+fixture ID was released and its reader refused lookup; unique complete native
+history is retained in the linked receipt's verified Git bundle. Exact temporary
+workspace/namespace and one temporary recovery-tag cleanup remain previewed, not
+yet accepted. The three historical interfaces are absent from selected official
+Hermes stable 0.21.7; current API functionality and running-consumer use remain
+unproved, and no different interface was silently substituted.
+
+Python Playwright was freshly verified again at stable 1.63.0 with existing
+Python 3.12.15. Offline headless SVG DOM, button-click and in-memory 640x360 PNG
+checks passed; all five exact owned browser/driver PIDs exited. No duplicate
+installation, persistent test output, foreground window or project pin change
+occurred. Original OMP 18.10.3 rejected its bounded model-free RPC startup before
+any response because the default profile has no selected model.
+[Exact OMP startup boundary](omp-native-rules-18103-20261014.json) retains this
+refusal and observed private metadata effects, not loaded-rule or useful-model
+acceptance. This dependent assembly waits for the native owner's selected model
+or a supported model-free state operation; credentials and models were not
+invented or copied. The full eight-outcome goal remains active.
+
 The current eight-node shared-Skills architecture task now has inspected native
 Mermaid sources and an original Archify HTML/browser/capture baseline. Diagram
 Design's unchanged extractor preserves all eight labelled directed relations,
