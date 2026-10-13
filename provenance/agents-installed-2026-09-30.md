@@ -229,6 +229,21 @@ installations or vendor patches; useful tasks and GUI/consumer acceptance remain
 separate. [Complete changed-source transaction](skill-stack-doctor/native-five-hermes-source-maintenance-20261013.json)
 retains the evidence and current unproved scope.
 
+The three-package MLOps/finance batch now retains complete unchanged Orchestra
+v1.7.2 `axolotl`/`unsloth` and Hermes v0.21.7 `polymarket` sources: 13 original
+files, 2,235,561 bytes and 3,260 original notice bytes. Original Manager 1.41.0
+updated the same three IDs and returned complete entries; all remain undeployed
+and outside presets. All 282 unrelated package rows, complete files/directories,
+modes and owners, native Agent/preset settings and 751 baseline literal links
+remain equal. Axolotl/Unsloth references were already intact; their entry metadata
+and Polymarket's original helper changes are updates, not proved short-card damage.
+Complete predecessors, originals and lineages remain versioned. Source publication,
+no-force maintained Git binding, scoped recovery-map update, original backup and
+exact cleanup are still pending. [Complete transaction evidence](skill-stack-doctor/native-three-complete-mlops-finance-sources-20261013.json)
+keeps useful-task, natural-triggering and GUI acceptance separate. Official direct
+bindings are preferred only when complete resources/notices survive; packaging-only
+distributions retain upstream identity without deleting notices or patching vendors.
+
 Prioritize unfinished consumer effects. Preserve accepted source corrections,
 native package upgrades and closed useful tasks without replaying them.
 Hermes command/content refresh and MCP consent, RepoWise generation/source-selection
