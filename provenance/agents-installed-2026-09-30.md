@@ -1779,6 +1779,48 @@ For each requirement, report **observed pass**, **observed failure**, **not veri
 
 Operational verdicts retain the existing `admit / pilot / on-demand / defer / reject` vocabulary with scoped rationale. A primary is a selected operating choice. A backup is a selected alternative; **ready failover** requires an accepted takeover of sources, pins, selections, native references/config, effective withdrawal and rollback. Choosing a backup neither installs it nor proves readiness.
 
+### Four remaining complete sources with role-matched upstreams
+
+The user confirmed that all 131 new imports were manually imported in Skills
+Manager. Preserve their IDs, complete content and zero deployment/preset choices;
+import status does not establish authorship. This bounded batch changes only
+`codebase-design-2`, `fine-tuning-with-trl`, `writing-plans` and
+`requesting-code-review` through original Manager 1.41.0.
+
+Complete immutable publisher comparison selected Matt Pocock stable `v1.3.1`,
+Orchestra stable `v1.7.2`, Superpowers stable `v7.0.0` and Hermes stable `v0.21.7`.
+`codebase-design-2` retains its duplicate physical basename and native display
+name: only the historical `CONTEXT.md` substitution in `DESIGN-IT-TWICE.md` needed
+restoration to original `GLOSSARY.md`. TRL's four complete primary references
+were already equal; the actual correction restores original metadata and the
+missing MIT notice, not missing references. Its newer Hermes candidate changes
+the native name and adds unexecuted GRPO resources, so it is not silently
+substituted. Current training API compatibility remains unqualified.
+
+`writing-plans` is a complete primary forward replacement, not exact historical
+restoration of its captured Hermes adaptation. `requesting-code-review` uses
+complete official Hermes 2.1.0 because the same-named primary Superpowers entry
+does not preserve its static-security, baseline, reviewer and autofix workflow.
+Original Hermes and attributed Superpowers notices accompany it; the publisher's
+MorAlekss attribution remains intact without claiming exclusive authorship or
+independently established historical contributor licensing.
+
+All four original same-ID updates and complete native `markdown` reads passed.
+The complete 16-file/59,808-byte selected sources and notices match the admitted
+immutable bytes and modes. Full untouched predecessors remain in each existing
+package provenance. All 285 IDs, 281 unaffected complete package manifests,
+723 explicit deployment pairs, 748 literal links, native agents and presets
+remain unchanged. No example, model, dependency, new deployment, source-row edit,
+vendor patch or publisher formatting occurred. The original import/update/Git
+rollback journey is reused at its unchanged runtime and inputs, not rerun.
+
+Signed source publication/readback, four content-identical no-force Git bindings,
+the affected recovery-map source rows, original backup/readback and exact owned
+workspace cleanup remain the next actions in this active batch. Complete
+decisions and native evidence: [four-source receipt](skill-stack-doctor/native-four-remaining-complete-sources-20261013.json).
+GUI use, natural triggering, useful model tasks and the whole workstation goal
+remain separate and incomplete; source counts cannot close those requirements.
+
 ### Current choices and reasons
 
 The installed primaries and named bounded backups remain the selected operating choices. Original comparison and losing-candidate rationale remain [complete at the signed preimage](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-choices-and-reasons); source review or an isolated backup test is not installed failover. Release labels below identify the admitted installation/candidate, not a new whole-host currency check.

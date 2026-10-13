@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "package_name": "requesting-code-review",
+  "recorded_at_utc": "2026-10-13T00:05:09.154395+00:00",
+  "source_qualification": "Update the complete Hermes-authored Superpowers/MorAlekss adaptation from 2.0.0 to official stable 2.1.0, preserving static/security/baseline/review/autofix workflow. The same-named primary Superpowers entry is not equivalent and is not used as replacement. Preserve attributed predecessor; declaration and original notices do not establish exclusive authorship.",
+  "distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_tag": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "tree": "71d34bad1045610252eda02ee79549436896e784",
+    "subpath": "skills/software-development/requesting-code-review",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "git_blob_oid": "24c20b8a1b74fefefba5897e6112eeaf79cfc6db",
+        "git_mode": "100644",
+        "bytes": 8781,
+        "sha256": "1e26ced9f05e357950e035b93ad1a937dd8a9e578a44d3c8d4fa734a09b7f814"
+      }
+    }
+  },
+  "import_predecessor": {
+    "manager_id": "8957dd4d-86ec-4ea3-b605-8276a19578f4",
+    "physical_basename": "requesting-code-review",
+    "display_name": "requesting-code-review",
+    "source_ref": "/Users/yheng/.hermes/skills/.archive/requesting-code-review",
+    "preserved_complete_path": "provenance/requesting-code-review/manual-import-predecessor",
+    "complete_manifest": {
+      ".": {
+        "kind": "directory",
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20
+      },
+      "SKILL.md": {
+        "kind": "file",
+        "bytes": 8423,
+        "sha256": "7576ef182345b42e23a0516c0af98250faf347b2d55d5f29fc25629cde241dbf",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      }
+    },
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "acquisition": "Human manual Manager import, confirmed by user. Not local originality."
+  },
+  "notices": {
+    "LICENSE.Hermes": {
+      "repository": "NousResearch/hermes-agent",
+      "source_path": "LICENSE",
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "git_mode": "100644",
+      "bytes": 1070,
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6"
+    },
+    "LICENSE.Superpowers": {
+      "repository": "obra/superpowers",
+      "source_path": "LICENSE",
+      "git_blob_oid": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+      "git_mode": "100644",
+      "bytes": 1070,
+      "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/requesting-code-review",
+    "complete_primary_path": "provenance/requesting-code-review/primary-original",
+    "decision": "Update the complete Hermes-authored Superpowers/MorAlekss adaptation from 2.0.0 to official stable 2.1.0, preserving static/security/baseline/review/autofix workflow. The same-named primary Superpowers entry is not equivalent and is not used as replacement. Preserve attributed predecessor; declaration and original notices do not establish exclusive authorship.",
+    "original_entry_changes": {
+      "SKILL.md": "--- complete-manual-import/SKILL.md\n+++ complete-original-publisher/SKILL.md\n@@ -1,7 +1,7 @@\n ---\n name: requesting-code-review\n description: \"Pre-commit review: security scan, quality gates, auto-fix.\"\n-version: 2.0.0\n+version: 2.1.0\n author: Hermes Agent (adapted from obra/superpowers + MorAlekss)\n license: MIT\n platforms: [linux, macos, windows]\n@@ -123,6 +123,11 @@\n - [ ] New code has tests (if test suite exists)\n \n ## Step 5 — Independent reviewer subagent\n+\n+**Interactive sessions only.** In a one-shot run (`hermes chat -q`, `--oneshot`, a\n+benchmark harness) there is no one to hand the verdict to and a fresh subagent re-pays\n+the whole system prompt plus a repo re-read: skip Steps 5 and 7, apply the Step 4\n+checklist to the diff yourself, run the tests, and go to Step 8.\n \n Call `delegate_task` directly — it is NOT available inside execute_code or scripts.\n \n@@ -193,7 +198,7 @@\n \n ## Step 7 — Auto-fix loop\n \n-**Maximum 2 fix-and-reverify cycles.**\n+**Maximum 2 fix-and-reverify cycles. Interactive sessions only (see Step 5).**\n \n Spawn a THIRD agent context — not you (the implementer), not the reviewer.\n It fixes ONLY the reported issues:\n"
+    },
+    "removed_paths": [],
+    "complete_primary_bytes_unmodified": true,
+    "publisher_formatting": false,
+    "same_id_native_update": true,
+    "current_native_complete_markdown_equal": true,
+    "distribution_binding": "Pending signed publication, complete remote verification and no-force original binding.",
+    "current_consumer_choices": []
+  },
+  "runtime_acceptance": {
+    "complete_same_id_update_original_reads": true,
+    "reference_bytes_verified": true,
+    "reused_unchanged_original_update_rollback_and_Git_restoration_receipt": "provenance/skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json",
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "runtime_examples": false,
+    "dependencies_installed": false,
+    "scope": "Task-specific policy, native delegation, training hardware/API compatibility and natural triggering require separate actual-consumer qualification. This source completion does not establish runtime use."
+  }
+}
