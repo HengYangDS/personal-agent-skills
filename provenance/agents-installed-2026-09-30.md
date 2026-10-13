@@ -7,6 +7,27 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+On 13 October, Root closed the missing-notice and shared maintenance boundary
+for user-imported duplicate `hermes-agent-2` (ID
+`b6f0a3f4-761c-4f5d-9170-a803cbd223ab`). All 22 original publisher files already
+matched complete Hermes v0.21.7; only original `LICENSE.Hermes` was added.
+The original Manager preserved the same ID, display name, physical path,
+tags, empty presets and undeployed choice. Its complete native entry remains
+13,190 bytes. No-force, content-identical Git binding reuses existing
+`skills/hermes-agent`, without another source directory or vendor adaptation.
+Native fixture import-type/ref/file/mode restoration and exact-ID refusal passed.
+Current revalidation preserves all 285 IDs, 284 unaffected rows, all 3,009
+existing complete file bodies/modes, 736 pairs, 759 literal links, 56 Agent
+records and two separately owned runtime links. Original native backup
+`d4998b6573e4c660a738643d9ca13402c48ac8f1` has all 2,956 remote leaf IDs/modes
+equal and all three changed bodies independently read completely. Current
+source counts are 258 Git / 25 import / two local. Complete native histories,
+public originals, results and failures are retained in the [existing import
+receipt](skill-stack-doctor/native-import-complete-maintenance-20261013.json).
+Source publication and exact temporary branch/stage/namespace cleanup are
+pending this batch; complete source custody does not close the eight-outcome
+goal, running GUI, retained-session refresh, useful tasks or natural triggering.
+
 On 13 October, Root independently matched the complete imported `godmode`
 (9 files) and `obliteratus` (6 files) to original historical Hermes commits.
 Original Manager same-ID updates preserve complete unchanged v0.21.7
@@ -19,7 +40,7 @@ package bytes. The existing recovery map and native backup are accepted:
 all 2,955 remote leaves/modes and 15 complete affected bodies equal snapshot
 `2abd8b7821ee28dbd414f62857e6671e6d73aaa5`. All 285 IDs, 283 unaffected rows,
 736 explicit pairs, 759 literal links and 56 Agent records remain unchanged.
-Current source counts are 257 Git / 26 import / two local. Signed source
+At that closed batch, source counts were 257 Git / 26 import / two local. Signed source
 `69558038bf631cea073ebab7b246f84fb7a34eb7` has equal 4,628 remote leaf IDs/modes
 and 40 complete affected bodies. Complete final custody was published and
 independently read at signed `7107a5acb832c6d23501f6ba1dc4950cfe448ce4`.
@@ -532,19 +553,19 @@ Skills/library observations were refreshed on 13 October local time through the 
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                                      | Acceptance limit                                                                            |
-| ------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library               | An available CLI or link is not a loaded task or current GUI proof.                         |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                  | Its parent and external-state namespace are not the resolver's package root.                |
-| Sources             | 285 package rows: 257 Git, 26 imports and two local bindings                | Import ownership is confirmed; acquisition does not prove original authorship or admission. |
-| Explicit deployment | 736 pairs across 17 consumers; 759 distinct literal links; 56 Agent records | Startup backfill is not a new human choice or loaded-task proof.                            |
-| Maintained source   | 234 package directories and 1,636 complete regular package files            | This checkout owns selected complete sources/provenance, not another installer.             |
-| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                      | Configured workloads do not prove complete semantics, consent or running-user withdrawal.   |
-| Native backup       | Original native snapshot `2abd8b7821ee28dbd414f62857e6671e6d73aaa5`         | All 2,955 remote leaves and 15 current changed complete bodies verified; not live failover. |
+| Subject             | Current observed scope                                                      | Acceptance limit                                                                               |
+| ------------------- | --------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library               | An available CLI or link is not a loaded task or current GUI proof.                            |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                  | Its parent and external-state namespace are not the resolver's package root.                   |
+| Sources             | 285 package rows: 258 Git, 25 imports and two local bindings                | Import ownership is confirmed; acquisition does not prove original authorship or admission.    |
+| Explicit deployment | 736 pairs across 17 consumers; 759 distinct literal links; 56 Agent records | Startup backfill is not a new human choice or loaded-task proof.                               |
+| Maintained source   | 234 package directories and 1,636 complete regular package files            | This checkout owns selected complete sources/provenance, not another installer.                |
+| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                      | Configured workloads do not prove complete semantics, consent or running-user withdrawal.      |
+| Native backup       | Original native snapshot `d4998b6573e4c660a738643d9ca13402c48ac8f1`         | All 2,956 remote leaves and three current changed complete bodies verified; not live failover. |
 
 The two separately owned local bindings are the original Hindsight and OpenMontage
-packages, not local inventions. 105 of the 131 manual imports have qualified
-complete maintained Git distributions/notices. The remaining 26 are not
+packages, not local inventions. 106 of the 131 manual imports have qualified
+complete maintained Git distributions/notices. The remaining 25 are not
 automatically damaged or locally authored. Thirteen native startup-adopted
 targets retain their recorded historical import paths; a central-self import
 reference does not establish upstream ancestry. Preserve complete publisher resources,
