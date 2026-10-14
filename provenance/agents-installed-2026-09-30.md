@@ -18,8 +18,13 @@ Complete Manager and Codex-alias reads, unexposed same-ID update, original Git
 source/body rollback, withdrawal/refusal and complete restoration passed.
 The unnecessary patch is retired; global rules and native permissions remain
 its safety owner. [Original source and native evidence](skill-stack-doctor/native-openai-official-restoration-20261015.json)
-retains current full sources, native results and caller failures. Source/native
-publication and exact fixture cleanup are being completed in this batch.
+retains current full sources, native results and caller failures. Signed source `b4168b332b41e23c17503ecbf22a4a818b3e8644` passed all 5,780
+remote leaves/modes and eight complete changed/package bodies. Original native
+backup `1656a070c998178065de528272f0ca3a2e982d27` passed all 3,084 remote
+leaves/modes and six complete affected bodies. Exact no-follow cleanup removed
+188 owned files/links and 90 directories; both fixture/work roots are absent
+and all preserved sibling identities survive. The verified 15,232-byte native
+history bundle and this receipt retain full rollback and unique failed evidence.
 The three other OpenAI adaptations (`gh-address-comments`, `playwright`, and
 `security-ownership-map`) still need their actual helper/runtime differences
 qualified before source migration. General model benefit, natural triggering,

@@ -55679,6 +55679,71 @@
         "stdout": ""
       },
       "stderr": ""
+    },
+    {
+      "label": "source_exact_stage",
+      "command": [
+        "git",
+        "add",
+        "--",
+        "skills/cli-creator/SKILL.md",
+        "provenance/cli-creator/lineage.json",
+        "provenance/cli-creator/host-delta.patch",
+        "provenance/agents-installed-2026-09-30.md",
+        "provenance/skill-stack-doctor/native-openai-official-restoration-20261015.json",
+        "provenance/skill-stack-doctor/native-openai-official-restoration-20261015-history.bundle"
+      ],
+      "exit": 0,
+      "result": {
+        "stdout": ""
+      },
+      "stderr": ""
+    },
+    {
+      "label": "source_signed_commit",
+      "command": [
+        "git",
+        "-c",
+        "user.name=HengYang",
+        "-c",
+        "user.email=hengyang.2003@tsinghua.org.cn",
+        "commit",
+        "-S",
+        "-m",
+        "Restore complete official cli-creator and direct OpenAI updates"
+      ],
+      "exit": 0,
+      "result": {
+        "stdout": "[main b4168b3] Restore complete official cli-creator and direct OpenAI updates\n 6 files changed, 55755 insertions(+), 38 deletions(-)\n delete mode 100644 provenance/cli-creator/host-delta.patch\n create mode 100644 provenance/skill-stack-doctor/native-openai-official-restoration-20261015-history.bundle\n create mode 100644 provenance/skill-stack-doctor/native-openai-official-restoration-20261015.json\n"
+      },
+      "stderr": "`.pre-commit-config.yaml` config file not found. Skipping `pre-commit`.\n"
+    },
+    {
+      "label": "source_native_signature_verify",
+      "command": [
+        "git",
+        "verify-commit",
+        "HEAD"
+      ],
+      "exit": 0,
+      "result": {
+        "stdout": ""
+      },
+      "stderr": "Good \"git\" signature for hengyang.2003@tsinghua.org.cn with ED25519 key SHA256:ZfSrDswWahkJTv2JA7kUT2GR1HJGnsah00pB1vtGDF0\n"
+    },
+    {
+      "label": "source_native_push",
+      "command": [
+        "git",
+        "push",
+        "origin",
+        "HEAD:main"
+      ],
+      "exit": 128,
+      "result": {
+        "stdout": ""
+      },
+      "stderr": "git@github.com: Permission denied (publickey).\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\n"
     }
   ],
   "source_signed_publication_preview": {
@@ -55696,5 +55761,100 @@
     "signed": true,
     "no_force": true,
     "housekeeping_after_complete_remote_readback": true
+  },
+  "original_native_HTTPS_publication": {
+    "command": [
+      "git",
+      "-c",
+      "credential.helper=",
+      "-c",
+      "credential.helper=!gh auth git-credential",
+      "push",
+      "https://github.com/HengYangDS/personal-agent-skills.git",
+      "HEAD:main"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "To https://github.com/HengYangDS/personal-agent-skills.git\n   7bca595..b4168b3  HEAD -> main\n",
+    "reason": "SSH BatchMode was refused. The installed GitHub CLI exact consumer/identity succeeded; use its native Git credential helper without secret reads or changing origin."
+  },
+  "source_signed_published_HEAD": "b4168b332b41e23c17503ecbf22a4a818b3e8644",
+  "source_complete_remote_acceptance": {
+    "HEAD": "b4168b332b41e23c17503ecbf22a4a818b3e8644",
+    "all_remote_leaves_modes_and_blob_ids_match": 5780,
+    "complete_original_and_affected_bodies_match": [
+      {
+        "path": "skills/cli-creator/LICENSE.txt",
+        "bytes": 10776,
+        "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+      },
+      {
+        "path": "skills/cli-creator/SKILL.md",
+        "bytes": 10502,
+        "sha256": "24058eabf0aafce6def3fb937ac93cbe3fa341c653c658dc589edb77f73d6152"
+      },
+      {
+        "path": "skills/cli-creator/agents/openai.yaml",
+        "bytes": 280,
+        "sha256": "356c648dcdd7e10d65df0c348175344b36f28c7da51e031010a7385124a89f4c"
+      },
+      {
+        "path": "skills/cli-creator/references/agent-cli-patterns.md",
+        "bytes": 5244,
+        "sha256": "ac11612b780a80a97b15a5ffca23b21a182f854003911cce2363dd69b6126272"
+      },
+      {
+        "path": "provenance/cli-creator/lineage.json",
+        "bytes": 8417,
+        "sha256": "8f3c6b657c09a3fc4a18b160fda189d6f0c5f70b33b4e70df1e26a479fb741a4"
+      },
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "bytes": 187640,
+        "sha256": "aed9b7429490945c0d0cfa141f25beace8d73fa12ee9370f6f6713dae2729398"
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-openai-official-restoration-20261015-history.bundle",
+        "bytes": 15232,
+        "sha256": "cfc477a9d4104ea740179270c3c93e41a1a7e27ddfebb2667ed6442f2798fe29"
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-openai-official-restoration-20261015.json",
+        "bytes": 5589336,
+        "sha256": "8e5dc8a8476ee9e98ecbead8e338cb9f3ecb0740ed239daf751a4b7e8bef5aa7"
+      }
+    ],
+    "retired_patch_absent": true,
+    "forge_signature_verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgbVKLoi6Dao+K0ON0ZawD5MTSOg\nQ/5nnteMY3s9c7lYsAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQD46OWSDlApaBuwpA7I9UX/rILX06B1SBPcPlv1I/af5UVNNFAseK4IRmzh3zp2goT\nJp+gWImNDMPYb0sXu2ZwE=\n-----END SSH SIGNATURE-----",
+      "payload": "tree 63a0b2674100f3bc47a10247c1bb128fd9de3bd9\nparent 7bca595a5f2167f0a1f8222c8c0354d75a527cac\nauthor HengYang <hengyang.2003@tsinghua.org.cn> 1792003322 +0800\ncommitter HengYang <hengyang.2003@tsinghua.org.cn> 1792003322 +0800\n\nRestore complete official cli-creator and direct OpenAI updates\n",
+      "verified_at": "2026-10-14T18:43:58Z"
+    },
+    "local_native_signature_verified": true
+  },
+  "housekeeping_accepted": {
+    "at_utc": "2026-10-14T18:46:01Z",
+    "removed_files_and_links": 188,
+    "removed_directories": 90,
+    "public_regular_file_bytes": 2694845,
+    "exact_roots_absent": [
+      "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-openai-official-restoration-20261015",
+      "/Users/yheng/.skills-manager/external/skills-569289f3de"
+    ],
+    "all_preserved_sibling_identities_match": true,
+    "manifest_verified_immediately_before_no_follow_deletion": true,
+    "unique_public_evidence_and_native_history_bundle_preserved_and_remote_verified": true
+  },
+  "batch_closeout": {
+    "source_content_and_direct_author_binding": "accepted",
+    "fixture_same_ID_update_rollback_withdrawal_refusal_restoration": "accepted",
+    "live_complete_Manager_and_Codex_alias_reads": "accepted",
+    "source_signed_publication_complete_remote_readback": "accepted",
+    "native_backup_complete_remote_readback": "accepted",
+    "exact_housekeeping": "accepted",
+    "eight_outcome_goal": "active; all existing unproved scopes remain open",
+    "next_source_action": "Qualify gh-address-comments, playwright and security-ownership-map host deltas against complete current official original before same-ID migration."
   }
 }
