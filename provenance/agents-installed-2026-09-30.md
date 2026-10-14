@@ -7,6 +7,34 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 21:58 UTC on 14 October, the original Homebrew owner installed stable
+Skills Manager 1.42.0 at `/Applications/skills-manager.app`. Independent
+official release, exact cached DMG SHA256, native dry-run and installed strict
+signature checks passed; Developer ID team `M3ZGH58NNF` is unchanged. No source
+build, vendor patch, parallel CLI, manual stamp change or global cleanup was
+used. The previous original stamped bridge remains 1.41.0 until App startup.
+All 277 native IDs/sources/tags/presets/choices, 56 Agent records, 3,144 regular
+package files with complete hashes/modes/owners and 730 recorded literal links
+remain unchanged. The native library is clean at
+`76ce29003502ff28b892a22e5e894a87a58d6f7b`. Native credential/configuration
+stores were metadata-only; no secret value, hash, export or database edit was
+used. CUA's exact background App launch refused because the Mac is locked.
+Root did not attempt unlock, an alternate startup path or foreground control.
+Human unlock holds only original startup-stamped CLI refresh and actual same-App
+GUI full-body/useful-task/lifecycle acceptance. The previous official DMG and
+complete source/deployment rollback remain bound to that unfinished transition.
+[Complete native installation and preservation evidence](skill-stack-doctor/native-manager-1420-stable-acceptance-20261015.json)
+records the boundary; installed App is accepted, running App/bridge is not.
+
+Active-work retrospective: Playwright's complete source/task/rollback/publication
+and exact cleanup are closed; Manager's original stable App and full library
+preservation are newly accepted. Do not repeat closed source trials or lockscreen
+calls. The full eight-outcome goal stays active. After unlock, use one supported
+background startup and original CLI resolver, then full GUI acceptance. Meanwhile
+continue independent exact-author/import-source qualification with the same IDs,
+complete packages, explicit choices and native recovery. No new manager,
+controller, scheduler, source mirror or vendor modification is needed.
+
 At 21:09 UTC on 14 October, `playwright` returned to all nine complete
 unmodified OpenAI files at current production `main` commit
 `49f948faa9258a0c61caceaf225e179651397431`, including the original 0755 helper
@@ -43,13 +71,16 @@ empty. Private fixture stores were metadata-only; no secret body, hash or
 export was read. Full rollback, the verified 18,441-byte history bundle and
 unique task failures remain in the existing receipt and Git. This batch's
 source, task, rollback, consumer-read, content-publication and exact-cleanup
-acceptance is closed; final signed evidence publication is the next command.
+acceptance is closed. Final signed evidence commit
+`3a4f0351dfafbc6137308bff0b46bba60894ce03` passed all 5,779 remote
+leaves/modes/blob IDs and both complete changed bodies. The full cleanup
+receipt is immutable Git blob `c1cba6f7940eaf3ce968789162f0cc316c5b7898`;
+source and native repositories were clean. SSH public-key refusal remains a
+caller transport failure; the existing original `gh auth git-credential`
+supported HTTPS publication without configuration or credential changes.
 All four selected OpenAI restoration batches now have live direct-author
-bindings; this does not finish the eight-outcome goal. Original Homebrew
-independently reports stable Manager 1.42.0 and the matching official DMG hash;
-installed App and stamped CLI remain 1.41.0. This original-owner upgrade is
-the next batch, not accepted App/CLI/GUI delivery. Natural triggering, model
-advantage and running-user-session refresh remain unproved.
+bindings; this does not finish the eight-outcome goal. Natural triggering,
+model advantage and running-user-session refresh remain unproved.
 
 At 20:47 UTC on 14 October, `gh-address-comments` returned to all six complete
 unmodified OpenAI files at production `main` commit
@@ -903,9 +934,11 @@ change reopens the dependent task.
 
 Manager's representative large-body detail, complete CLI reading and native
 no-difference comparison were accepted in the earlier GUI.
-The current 1.41.0 payload and CLI are accepted separately; update actor,
-current GUI control, original-view continuity and cutover/rollback remain
-unproved after the externally observed App change. The 13 October exact startup
+The original stable 1.42.0 App installation and strict signature are now
+accepted with complete library/source/selection preservation. Its original
+startup is held by the Mac lockscreen; the stamped CLI remains 1.41.0. The
+current App/CLI GUI control, full-body reading, original-view continuity and
+cutover/rollback remain unproved after the externally observed App change. The 13 October exact startup
 log and immutable source now qualify all 13 backfilled targets and full CLI
 reads; the ambiguous Hindsight reimport and failed original-view restoration
 remain separately recorded in the existing UI receipt. The earlier original Cua
@@ -1677,7 +1710,10 @@ budgets or supply a handwritten answer.
 
 #### Current acceptance boundary
 
-The accepted current source/package batches include Manager 1.41.0,
+The original Manager 1.42.0 App is installed and verified; its App-published
+CLI remains 1.41.0 until supported background startup after manual unlock.
+Full library/source/selection preservation is accepted, not running GUI use.
+The other accepted dated source/package batches include Manager 1.41.0,
 Birdview 0.4.0, Remotion 4.0.534, OMP 18.10.0, AltTab 11.9.1, CC Switch 4.0.9,
 Cua's complete source pack and OCR's stable source/recovery-map alignment.
 Their pinned complete receipts remain; release labels identify dated admission,
@@ -2364,12 +2400,12 @@ remain separate and incomplete; source counts cannot close those requirements.
 
 The installed primaries and named bounded backups remain the selected operating choices. Original comparison and losing-candidate rationale remain [complete at the signed preimage](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-choices-and-reasons); source review or an isolated backup test is not installed failover. Release labels below identify the admitted installation/candidate, not a new whole-host currency check.
 
-| Role           | Selected original owner                                                                                        | Accepted use and unresolved boundary                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| -------------- | -------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills primary | [xingkongliang/skills-manager 1.41.0](https://github.com/xingkongliang/skills-manager/releases/tag/v1.41.0)    | One physical library, explicit per-Agent choices, original GUI/marketplace and full-source native updates. Representative large-body ui-ux-pro-max local detail and native complete no-difference comparison are accepted with full 16,309-byte CLI agreement; long AX paragraph display limits are disclosed. Automatic Hermes/Qwen refresh and running-session use remain separate. Preserve versioned source preimages: unforced update may overwrite direct local edits. |
-| Skills backup  | [jiweiyeah/Skills-Manager 2.2.0](https://github.com/jiweiyeah/Skills-Manager/releases/tag/v2.2.0)              | Named local-link candidate, not global installation or ready takeover. Its original package/read/withdrawal test passed; broad adoption and companion-selection behavior failed. Source/pin/selection migration, GUI agreement, trustworthy supported installation and full takeover remain unqualified. Do not bypass quarantine/signing.                                                                                                                                   |
-| MCP primary    | [ToolHive Studio 0.40.1](https://github.com/stacklok/toolhive-studio/releases/tag/v0.40.1), shipped thv 0.50.0 | Original Homebrew GUI/catalog/container owner and accepted bounded public local journeys. Real identity/consent and affected running-session lifecycle remain scoped. Preserve Cedar restrictions and native consumer writers; the optional optimizer cannot coexist with Cedar.                                                                                                                                                                                             |
-| MCP backup     | [samanhappy/mcphub 1.1.1](https://github.com/samanhappy/mcphub/releases/tag/v1.1.1)                            | Current isolated owner/buffer controls passed, but admin/ownerless children inherit management secrets. Not installed globally or ready unrestricted takeover. Secure listening, persistent credentials and actual configured consent/lifecycle remain unqualified. Old 1.1.0 lifecycle evidence is dated, not 1.1.1 acceptance.                                                                                                                                             |
+| Role           | Selected original owner                                                                                         | Accepted use and unresolved boundary                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| -------------- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Skills primary | [xingkongliang/skills-manager App 1.42.0](https://github.com/xingkongliang/skills-manager/releases/tag/v1.42.0) | One physical library, explicit per-Agent choices, original GUI/marketplace and full-source native updates. App 1.42.0 is natively installed and signed; the CLI bridge remains 1.41.0 pending startup after manual unlock. Current GUI acceptance is held, not implied by the App upgrade. Representative large-body ui-ux-pro-max local detail and native complete no-difference comparison are accepted with full 16,309-byte CLI agreement; long AX paragraph display limits are disclosed. Automatic Hermes/Qwen refresh and running-session use remain separate. Preserve versioned source preimages: unforced update may overwrite direct local edits. |
+| Skills backup  | [jiweiyeah/Skills-Manager 2.2.0](https://github.com/jiweiyeah/Skills-Manager/releases/tag/v2.2.0)               | Named local-link candidate, not global installation or ready takeover. Its original package/read/withdrawal test passed; broad adoption and companion-selection behavior failed. Source/pin/selection migration, GUI agreement, trustworthy supported installation and full takeover remain unqualified. Do not bypass quarantine/signing.                                                                                                                                                                                                                                                                                                                   |
+| MCP primary    | [ToolHive Studio 0.40.1](https://github.com/stacklok/toolhive-studio/releases/tag/v0.40.1), shipped thv 0.50.0  | Original Homebrew GUI/catalog/container owner and accepted bounded public local journeys. Real identity/consent and affected running-session lifecycle remain scoped. Preserve Cedar restrictions and native consumer writers; the optional optimizer cannot coexist with Cedar.                                                                                                                                                                                                                                                                                                                                                                             |
+| MCP backup     | [samanhappy/mcphub 1.1.1](https://github.com/samanhappy/mcphub/releases/tag/v1.1.1)                             | Current isolated owner/buffer controls passed, but admin/ownerless children inherit management secrets. Not installed globally or ready unrestricted takeover. Secure listening, persistent credentials and actual configured consent/lifecycle remain unqualified. Old 1.1.0 lifecycle evidence is dated, not 1.1.1 acceptance.                                                                                                                                                                                                                                                                                                                             |
 
 SkillsGate is retired. Vercel `skills` complements discovery/acquisition, not GUI management; SkillKit is not the selected replacement. cc-skills and SkillOpt remain deferred; SkillAlchemy is not installed. MCPHub was not excluded: it is the named MCP backup with the explicit defect above. 1MCP failed actual connected withdrawal, MCPManager lacked the demonstrated manager operations, and the other organization/container/proxy candidates have distinct unqualified exposure. Retain the complete original comparisons instead of shopping for another framework without a required failure.
 
