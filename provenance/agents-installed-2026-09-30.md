@@ -7,6 +7,24 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 11:00 UTC on 14 October, complete official `mcp-builder` replaced its
+unnecessary host adaptation through original Manager 1.41.0, preserving the
+same ID and Claude/Codex/Hermes choices. All ten official files, references,
+helpers and Apache-2.0 notice are complete; only the entry needed restoration.
+The source now tracks the author directly on `main`. All 275 unaffected rows,
+package bytes/modes/owners and 751 recorded literal links remain unchanged.
+The original Manager, current Codex read and original installed Hermes reader
+return the full 9,092-byte entry. Actual Git-source/body rollback and same-ID
+withdrawal/refusal/restoration passed in an unexposed original native fixture.
+[Complete restoration evidence](skill-stack-doctor/native-mcp-builder-official-restoration-20261014.json)
+retains all public inputs, native results and bounded failures. Native backup
+`aa41ffd6c4c504b120d633419e0a5ef26e50ac9f` is pushed and independently read back:
+all 3,076 remote leaves/modes and four complete changed bodies match. Exact
+cleanup removed 121 owned files and 93 directories; fixture/work roots are absent
+and sibling identities are unchanged. Signed source publication remains the next
+batch closeout action. Current Claude, running GUI refresh and natural triggering
+are not claimed. Other outcome groups remain open at their existing owners.
+
 At 02:02 UTC on 14 October, original Manager 1.41.0 retired four undeployed
 obsolete Hermes imports: `hermes-config-optimizations-offline`, `hermes-frontend`,
 `hermes-frontend-setup` and `hermes-setup-fix`. Complete original entries and all
@@ -429,11 +447,11 @@ Resolve volatile state again before a changed operation.
 | ------------------- | ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library                | An available CLI or link is not a loaded task or current GUI proof.                       |
 | Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                   | Its parent and external-state namespace are not the resolver's package root.              |
-| Sources             | 276 package rows: 263 Git, one skills.sh, ten imports and two local bindings | 238 Git rows use this maintained distribution, not a direct author binding.               |
-| Explicit deployment | 735 pairs across 16 consumers; 761 preserved literal links; 56 Agent records | Links include compatibility references; they are not loaded-task proof.                   |
+| Sources             | 276 package rows: 263 Git, one skills.sh, ten imports and two local bindings | 237 Git rows use this maintained distribution, not a direct author binding.               |
+| Explicit deployment | 735 pairs across 16 consumers; 751 recorded literal links; 56 Agent records  | Links include compatibility references; they are not loaded-task proof.                   |
 | Maintained source   | 245 package directories and 1,758 complete regular package files             | This checkout owns selected complete sources/provenance, not another installer.           |
 | MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                       | Configured workloads do not prove complete semantics, consent or running-user withdrawal. |
-| Native backup       | Original native snapshot `1d7817fb09ed698ffb94417eb5de9ca63a9d1e95`          | All 3,076 remote leaves and four affected complete bodies verified; not live failover.    |
+| Native backup       | Original native snapshot `aa41ffd6c4c504b120d633419e0a5ef26e50ac9f`          | All 3,076 remote leaves and four affected complete bodies verified; not live failover.    |
 
 The two separately owned local bindings are the original Hindsight and OpenMontage
 packages, not local inventions. 107 of the 131 manual imports have qualified
