@@ -32,12 +32,23 @@ preimages; complete public task inputs/snapshots/results and verified native
 history remain in [the existing receipt](skill-stack-doctor/native-playwright-official-restoration-20261015.json).
 Original native backup `76ce29003502ff28b892a22e5e894a87a58d6f7b` matches
 all 3,084 remote leaves/modes and eleven complete affected/package bodies.
-Original source formatter/check/test and diff checks passed; the full native
-history bundle is verified. Signed source publication and exact
-work/namespace/daemon residue cleanup are being closed now. All four selected OpenAI source-restoration batches now have
-live direct-author bindings; this does not finish the eight-outcome goal.
-Manager 1.42.0 official Brew upgrade is a newly reported candidate for the next
-safe boundary, not accepted App/CLI/GUI delivery. Natural triggering, model
+Signed source content `1fd8a2e0a59c439eedecdcaac6ca9e1bfeda2738` passed
+all 5,779 remote leaves/modes/blob IDs and thirteen complete affected/package
+bodies. At 21:38 UTC, refreshed native IDs, official descriptions, full source
+files/modes/owners and all 730 recorded literal links matched. Exact no-follow
+cleanup removed 146 owned files/links and 110 directories from the work,
+fixture namespace and two-session daemon root; all three roots are absent,
+ten preserved sibling identities/modes/owners survive and the work parent is
+empty. Private fixture stores were metadata-only; no secret body, hash or
+export was read. Full rollback, the verified 18,441-byte history bundle and
+unique task failures remain in the existing receipt and Git. This batch's
+source, task, rollback, consumer-read, content-publication and exact-cleanup
+acceptance is closed; final signed evidence publication is the next command.
+All four selected OpenAI restoration batches now have live direct-author
+bindings; this does not finish the eight-outcome goal. Original Homebrew
+independently reports stable Manager 1.42.0 and the matching official DMG hash;
+installed App and stamped CLI remain 1.41.0. This original-owner upgrade is
+the next batch, not accepted App/CLI/GUI delivery. Natural triggering, model
 advantage and running-user-session refresh remain unproved.
 
 At 20:47 UTC on 14 October, `gh-address-comments` returned to all six complete
