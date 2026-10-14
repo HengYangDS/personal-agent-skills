@@ -7,6 +7,26 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 13:53 UTC on 14 October, original Manager 1.41.0 restored the complete
+MiniMax `pptx-generator` entry and retired its nonessential host insertion.
+The six original files match the current official production `main` commit
+`60aaae52bb2af8162732751a4332f62a5fef518b`; five full references and the original
+root MIT notice are preserved (seven files, 64,121 bytes). Manager, current
+Codex and original installed Hermes readers return the complete 7,930-byte
+entry. Same ID and Claude/Codex/Hermes selections, 275 unaffected rows,
+all unaffected package files/modes/owners and 647 inspected literal links survive.
+The unexposed original native fixture passes same-ID full update, exact original
+Git-source/body rollback, withdrawal/refusal and full restoration.
+[Complete source and native evidence](skill-stack-doctor/native-pptx-official-restoration-20261014.json)
+retains original inputs and failures. Direct-author dry-run and no-force refusal
+demonstrate a packaging gap: the selected upstream subtree omits its required
+complete root MIT notice. Keep the unchanged author content and this existing
+distribution only for that notice; do not force replacement or remove it for
+label consistency. The live source is temporarily bound to this complete local
+source for cutover; publication, distribution rebinding, native backup and exact
+fixture cleanup remain pending in this batch. Running GUI/warm refresh, current
+Claude complete read and natural triggering are not claimed.
+
 At 11:00 UTC on 14 October, complete official `mcp-builder` replaced its
 unnecessary host adaptation through original Manager 1.41.0, preserving the
 same ID and Claude/Codex/Hermes choices. All ten official files, references,
