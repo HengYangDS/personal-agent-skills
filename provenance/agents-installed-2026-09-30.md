@@ -28,8 +28,14 @@ because Git properly discovered the parent repository. Original native backup `5
 matches all 3,084 remote leaves/modes and ten complete affected/package bodies.
 The verified 29,988-byte native fixture history bundle preserves source/body
 rollback. Declared original formatter/check/test and diff checks passed.
-Signed source publication and manifest-qualified fixture/environment cleanup
-are being closed in this batch. The two
+Signed source `277b00554166bdd3614a228aa65682905503bf27` passed all 5,781
+remote leaves/modes and twelve complete affected/package bodies; the forge
+verified its signature. Exact no-follow cleanup removed 831 owned files/links
+and 153 directories. Both work and fixture namespace are absent, the work
+parent is empty and all seven preserved sibling identities match. Complete
+public originals, failures and native rollback history remain in the receipt
+and verified bundle. This restoration batch is closed; final evidence is
+being published through the same signed source owner. The two
 other OpenAI adaptations remain unclosed. No model-task advantage, natural
 triggering, active-user-session refresh or complete GUI acceptance is inferred.
 
