@@ -433,7 +433,7 @@ Resolve volatile state again before a changed operation.
 | Explicit deployment | 735 pairs across 16 consumers; 761 preserved literal links; 56 Agent records | Links include compatibility references; they are not loaded-task proof.                   |
 | Maintained source   | 245 package directories and 1,758 complete regular package files             | This checkout owns selected complete sources/provenance, not another installer.           |
 | MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                       | Configured workloads do not prove complete semantics, consent or running-user withdrawal. |
-| Native backup       | Original native snapshot `41b7337271a1c6d35ad1148691a1e6f4e23d115c`          | All 3,076 remote leaves and four affected complete bodies verified; not live failover.    |
+| Native backup       | Original native snapshot `1d7817fb09ed698ffb94417eb5de9ca63a9d1e95`          | All 3,076 remote leaves and four affected complete bodies verified; not live failover.    |
 
 The two separately owned local bindings are the original Hindsight and OpenMontage
 packages, not local inventions. 107 of the 131 manual imports have qualified
@@ -606,10 +606,16 @@ The native auto-backup at `1d7817fb09ed698ffb94417eb5de9ca63a9d1e95` is already
 published: all 3,076 tree leaves and four complete affected bodies match local
 bytes and modes. The original device identity is unchanged and no redundant
 push was needed. Original stable Prettier 3.9.10 fix/check and all 20 native tests
-pass without formatting publisher inputs. Source signed publication/readback
-remains the bounded closeout action; the other eight-outcome acceptance gaps
-remain open under their existing owners. Review at the next safe active-work
-boundary on 14 October UTC, not by a scheduler or an unchanged closed trial.
+pass without formatting publisher inputs. Signed source commit
+`b1e6499d28eafd505e105109c7ac9626c9eedce8` is published; all 5,777 remote leaves
+and five complete affected bodies match, including the full receipt and verified
+native fixture-history bundle. The exact object-only readback root is absent.
+SSH public-key refusal is preserved; original authenticated `gh auth git-credential`
+qualified the same-owner HTTPS push without configuration or credential changes.
+This source/native restoration batch is closed. Other eight-outcome acceptance
+gaps remain open under their existing owners. Review dependent readers on
+16 October UTC or a materially relevant native change, not by a scheduler or an
+unchanged closed trial.
 
 ### Useful selected native Skills and triggering
 
