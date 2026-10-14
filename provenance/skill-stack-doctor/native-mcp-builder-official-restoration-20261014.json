@@ -884,6 +884,106 @@
       "stdout_complete": "running 20 tests from ./tests/markdown-spacing_test.ts\nnative task deadlines terminate owned child processes ... ok (1s)\nfront matter, headings and paragraphs have one separating blank line ... ok (626ms)\nblockquote paragraphs use one prefixed blank line without padding ... ok (612ms)\ntight list items and their nested code stay tight ... ok (1s)\nmulti-paragraph list items keep their semantic separation ... ok (614ms)\nmulti-paragraph list items retain a separator before the next item ... ok (653ms)\nnumbered continuation lists keep their explicit paragraph boundary ... ok (631ms)\ntop-level lists and fenced code have one separating blank line ... ok (608ms)\ntables are separated from prose and following blockquotes ... ok (646ms)\nfile boundaries have no padding and one final newline ... ok (642ms)\nprose spacing does not compress Python declarations inside fences ... ok (560ms)\nexisting prose wrapping and Chinese text are preserved ... ok (607ms)\ntight list headings do not acquire loose-list padding ... ok (601ms)\nindependent blockquotes pass the declared check after formatting ... ok (602ms)\nreal-file fix and check refuse ambient formatter, editorconfig and ignore overrides without mutation ... ok (1s)\nnative formatter target width 100 ignores ambient configuration and preserves prose ... ok (1s)\ndeclared default scope refuses each owned input without mutation and preserves complete sources ... ok (4s)\nthematic breaks use one separator on each side ... ok (569ms)\nnested blockquote separators retain their current quote depth ... ok (569ms)\nbyte-exact embedded Markdown uses the original formatter ignore control ... ok (564ms)\n\nok | 20 passed | 0 failed (17s)\n\n",
       "stderr_complete": "Task test deno test --allow-run=gtimeout,ps --allow-read=build,deno.jsonc --allow-write=build tests/markdown-spacing_test.ts\n",
       "caller_deadline_seconds": 75
+    },
+    {
+      "phase": "original native HTTPS source publication",
+      "argv": [
+        "/usr/bin/git",
+        "-c",
+        "credential.helper=",
+        "-c",
+        "credential.helper=!/opt/homebrew/bin/gh auth git-credential",
+        "push",
+        "--dry-run",
+        "https://github.com/HengYangDS/personal-agent-skills.git",
+        "HEAD:refs/heads/main"
+      ],
+      "exit_code": 128,
+      "stdout_complete": "",
+      "stderr_complete": "fatal: unable to access 'https://github.com/HengYangDS/personal-agent-skills.git/': Could not resolve host: github.com\n",
+      "caller_deadline_seconds": 120
+    },
+    {
+      "phase": "bounded DNS revalidation after terminal publication preview failure",
+      "argv": [
+        "/opt/homebrew/bin/python3.12",
+        "-c",
+        "import socket,json; print(json.dumps({h:sorted(set(x[4][0] for x in socket.getaddrinfo(h,443,type=socket.SOCK_STREAM))) for h in (\"github.com\",\"raw.githubusercontent.com\")},indent=2))"
+      ],
+      "exit_code": 0,
+      "stdout_complete": "{\n  \"github.com\": [\n    \"4.237.22.38\"\n  ],\n  \"raw.githubusercontent.com\": [\n    \"185.199.108.133\",\n    \"185.199.109.133\",\n    \"185.199.110.133\",\n    \"185.199.111.133\"\n  ]\n}\n",
+      "stderr_complete": "",
+      "caller_deadline_seconds": 20
+    },
+    {
+      "phase": "original native HTTPS after independently restored DNS",
+      "argv": [
+        "/usr/bin/git",
+        "-c",
+        "credential.helper=",
+        "-c",
+        "credential.helper=!/opt/homebrew/bin/gh auth git-credential",
+        "push",
+        "--dry-run",
+        "https://github.com/HengYangDS/personal-agent-skills.git",
+        "HEAD:refs/heads/main"
+      ],
+      "exit_code": 128,
+      "stdout_complete": "",
+      "stderr_complete": "fatal: unable to access 'https://github.com/HengYangDS/personal-agent-skills.git/': LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to github.com:443 \n",
+      "caller_deadline_seconds": 120
+    },
+    {
+      "phase": "existing latest-stable Homebrew Git public transport qualification",
+      "argv": [
+        "/opt/homebrew/bin/git",
+        "-c",
+        "credential.helper=",
+        "ls-remote",
+        "https://github.com/HengYangDS/personal-agent-skills.git",
+        "refs/heads/main"
+      ],
+      "exit_code": -15,
+      "stdout_complete": "",
+      "stderr_complete": "",
+      "caller_deadline_seconds": 30,
+      "deadline_exceeded": true
+    },
+    {
+      "phase": "final native closeout formatter",
+      "argv": [
+        "/opt/homebrew/bin/deno",
+        "task",
+        "fmt"
+      ],
+      "exit_code": 0,
+      "stdout_complete": "AGENTS.md 30ms (unchanged)\nREADME.md 48ms (unchanged)\nprovenance/agents-installed-2026-09-30.md 120ms (unchanged)\ndeno.jsonc 1ms (unchanged)\ntests/markdown-spacing_test.ts 29ms (unchanged)\n",
+      "stderr_complete": "Task fmt prettier --write --no-config --no-editorconfig --ignore-path '' --print-width 100 --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\n",
+      "caller_deadline_seconds": 60
+    },
+    {
+      "phase": "final native closeout formatter",
+      "argv": [
+        "/opt/homebrew/bin/deno",
+        "task",
+        "fmt"
+      ],
+      "exit_code": 0,
+      "stdout_complete": "AGENTS.md 31ms (unchanged)\nREADME.md 56ms (unchanged)\nprovenance/agents-installed-2026-09-30.md 114ms (unchanged)\ndeno.jsonc 1ms (unchanged)\ntests/markdown-spacing_test.ts 27ms (unchanged)\n",
+      "stderr_complete": "Task fmt prettier --write --no-config --no-editorconfig --ignore-path '' --print-width 100 --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\n",
+      "caller_deadline_seconds": 60
+    },
+    {
+      "phase": "final native closeout formatter",
+      "argv": [
+        "/opt/homebrew/bin/deno",
+        "task",
+        "check"
+      ],
+      "exit_code": 0,
+      "stdout_complete": "Checking formatting...\nAll matched files use Prettier code style!\n",
+      "stderr_complete": "Task check prettier --check --no-config --no-editorconfig --ignore-path '' --print-width 100 --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\n",
+      "caller_deadline_seconds": 60
     }
   ],
   "preview": {
@@ -40393,5 +40493,43 @@
     "HTTPS_native_helper_invocation_only": true,
     "native_library_device_identity_unchanged": true,
     "no_unchanged_SSH_auth_retry": true
+  },
+  "source_remote_readback_preview": {
+    "owned_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-mcp-builder-source-publication-20261014",
+    "exact_source_HEAD": "4031752ae961564ce0b2058250b9ba5331ddf6d2",
+    "remote": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "no_remote_config_or_credentials_change": true
+  },
+  "source_publication_hold_cleanup_preview": {
+    "exact_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-mcp-builder-source-publication-20261014",
+    "inode": 3411884487,
+    "mode": 493,
+    "complete_empty_directory": true,
+    "preserve_siblings": {}
+  },
+  "source_publication_hold_cleanup_accepted": {
+    "owned_root_absent": true,
+    "siblings_unchanged": true,
+    "no_pending_executor_handle": true
+  },
+  "batch_closeout": {
+    "at_utc": "2026-10-14T11:41:39.309930+00:00",
+    "complete_official_source_and_original_native_read_accepted": true,
+    "isolated_original_source_rollback_withdraw_refusal_restore_accepted": true,
+    "all_unaffected_package_choices_literals_modes_owners_preserved": true,
+    "native_backup_complete_remote_acceptance": true,
+    "native_backup_HEAD": "aa41ffd6c4c504b120d633419e0a5ef26e50ac9f",
+    "source_signed_local_commit": "4031752ae961564ce0b2058250b9ba5331ddf6d2",
+    "source_remote_publication": "Not accepted: only failed dry-run previews; no apply after refusal. DNS and TLS transient failures plus bounded latest-stable native Git read-only deadline retained.",
+    "source_publication_owner": "Current Skills task; source repository owner",
+    "next_executable_action": "After independent DNS/TLS recovery, first read remote main and local exact signed HEAD, then one native HTTPS dry-run/push/full-tree and affected-body readback; retire exact owned readback root.",
+    "review_date_utc": "2026-10-16 or a materially restored original transport, whichever first",
+    "remaining_actual_consumer_limits": [
+      "Current Claude complete reader",
+      "Running Manager GUI/warm-session content refresh",
+      "Natural triggering and useful implemented MCP client loop"
+    ],
+    "whole_goal_complete": false,
+    "all_owned_fixture_or_readback_roots_absent": true
   }
 }

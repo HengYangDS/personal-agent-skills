@@ -21,8 +21,14 @@ retains all public inputs, native results and bounded failures. Native backup
 `aa41ffd6c4c504b120d633419e0a5ef26e50ac9f` is pushed and independently read back:
 all 3,076 remote leaves/modes and four complete changed bodies match. Exact
 cleanup removed 121 owned files and 93 directories; fixture/work roots are absent
-and sibling identities are unchanged. Signed source publication remains the next
-batch closeout action. Current Claude, running GUI refresh and natural triggering
+and sibling identities are unchanged. Signed local source commit
+`4031752ae961564ce0b2058250b9ba5331ddf6d2` is verified; remote source publication
+is not accepted. Native HTTPS previews failed with DNS/TLS errors before apply;
+the independent latest-stable Git read-only probe reached its caller deadline.
+All exact owned processes are terminal and the empty publication work root is
+removed. The current Skills task owns one remote read/preview/push/full readback
+after independently restored transport, reviewed on 16 October UTC or a material
+transport change. Current Claude, running GUI refresh and natural triggering
 are not claimed. Other outcome groups remain open at their existing owners.
 
 At 02:02 UTC on 14 October, original Manager 1.41.0 retired four undeployed
