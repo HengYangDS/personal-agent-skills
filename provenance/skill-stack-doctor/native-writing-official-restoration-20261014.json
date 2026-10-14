@@ -1680,6 +1680,137 @@
       "exit_code": 0,
       "stdout_complete": "running 20 tests from ./tests/markdown-spacing_test.ts\nnative task deadlines terminate owned child processes ... ok (1s)\nfront matter, headings and paragraphs have one separating blank line ... ok (1s)\nblockquote paragraphs use one prefixed blank line without padding ... ok (908ms)\ntight list items and their nested code stay tight ... ok (1s)\nmulti-paragraph list items keep their semantic separation ... ok (538ms)\nmulti-paragraph list items retain a separator before the next item ... ok (549ms)\nnumbered continuation lists keep their explicit paragraph boundary ... ok (558ms)\ntop-level lists and fenced code have one separating blank line ... ok (565ms)\ntables are separated from prose and following blockquotes ... ok (566ms)\nfile boundaries have no padding and one final newline ... ok (544ms)\nprose spacing does not compress Python declarations inside fences ... ok (983ms)\nexisting prose wrapping and Chinese text are preserved ... ok (590ms)\ntight list headings do not acquire loose-list padding ... ok (546ms)\nindependent blockquotes pass the declared check after formatting ... ok (549ms)\nreal-file fix and check refuse ambient formatter, editorconfig and ignore overrides without mutation ... ok (1s)\nnative formatter target width 100 ignores ambient configuration and preserves prose ... ok (967ms)\ndeclared default scope refuses each owned input without mutation and preserves complete sources ... ok (3s)\nthematic breaks use one separator on each side ... ok (520ms)\nnested blockquote separators retain their current quote depth ... ok (556ms)\nbyte-exact embedded Markdown uses the original formatter ignore control ... ok (533ms)\n\nok | 20 passed | 0 failed (18s)\n\n",
       "stderr_complete": "Task test deno test --allow-run=gtimeout,ps --allow-read=build,deno.jsonc --allow-write=build tests/markdown-spacing_test.ts\n"
+    },
+    {
+      "phase": "original-native-curl-complete-public-immutable-body-readback",
+      "argv": [
+        "/usr/bin/curl",
+        "--disable",
+        "--fail",
+        "--location",
+        "--proto",
+        "=https",
+        "--proto-redir",
+        "=https",
+        "--connect-timeout",
+        "6",
+        "--max-time",
+        "25",
+        "--silent",
+        "--show-error",
+        "https://raw.githubusercontent.com/HengYangDS/personal-agent-skills/96ac7c893b8c1d42d0d0e64f73ea32a1567694dc/provenance/skill-stack-doctor/native-writing-official-restoration-20261014.json"
+      ],
+      "cwd": "/Users/yheng/projects/personal-agent-skills",
+      "exit_code": 28,
+      "stderr_complete": "curl: (28) Operation timed out after 25006 milliseconds with 0 bytes received\n",
+      "stdout_bytes": 0,
+      "credential_values_or_login_used": false,
+      "explicit_deadline_seconds": 30,
+      "stdout_complete": ""
+    },
+    {
+      "phase": "init-original-public-readback",
+      "argv": [
+        "/usr/bin/git",
+        "init",
+        "--bare",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-writing-publication-readback-20261014"
+      ],
+      "cwd": "/Users/yheng/projects/personal-agent-skills",
+      "exit_code": 0,
+      "stdout_complete": "Initialized empty Git repository in /Users/yheng/projects/personal-agent-skills/build/runtime/work/native-writing-publication-readback-20261014/\n",
+      "stderr_complete": "",
+      "caller_deadline_seconds": 40
+    },
+    {
+      "phase": "bind-original-public-Git-readback",
+      "argv": [
+        "/usr/bin/git",
+        "-C",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-writing-publication-readback-20261014",
+        "remote",
+        "add",
+        "origin",
+        "git@github.com:HengYangDS/personal-agent-skills.git"
+      ],
+      "cwd": "/Users/yheng/projects/personal-agent-skills",
+      "exit_code": 0,
+      "stdout_complete": "",
+      "stderr_complete": "",
+      "caller_deadline_seconds": 40
+    },
+    {
+      "phase": "fetch-exact-original-published-object",
+      "argv": [
+        "/usr/bin/git",
+        "-C",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-writing-publication-readback-20261014",
+        "fetch",
+        "--depth=1",
+        "--filter=blob:none",
+        "--no-tags",
+        "origin",
+        "96ac7c893b8c1d42d0d0e64f73ea32a1567694dc"
+      ],
+      "cwd": "/Users/yheng/projects/personal-agent-skills",
+      "exit_code": 0,
+      "stdout_complete": "",
+      "stderr_complete": "From github.com:HengYangDS/personal-agent-skills\n * branch            96ac7c893b8c1d42d0d0e64f73ea32a1567694dc -> FETCH_HEAD\n",
+      "caller_deadline_seconds": 40
+    },
+    {
+      "phase": "original-immutable-remote-Git-full-blob-readback",
+      "argv": [
+        "/usr/bin/git",
+        "-C",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-writing-publication-readback-20261014",
+        "cat-file",
+        "blob",
+        "b6950dbe7994664ad992b0941ae5ff57f72ca610"
+      ],
+      "exit_code": 0,
+      "stderr_complete": "",
+      "stdout_bytes": 4579859,
+      "caller_deadline_seconds": 35,
+      "stdout_complete_custody": "Exact immutable Git 96ac7c893b8c1d42d0d0e64f73ea32a1567694dc:provenance/skill-stack-doctor/native-writing-official-restoration-20261014.json, full body equal and SHA1/SHA256 verified; no recursively duplicated receipt body."
+    },
+    {
+      "phase": "original-immutable-remote-Git-full-blob-readback",
+      "argv": [
+        "/usr/bin/git",
+        "-C",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-writing-publication-readback-20261014",
+        "cat-file",
+        "blob",
+        "86524d6c63751b5a661c3219c2d50397a89e9548"
+      ],
+      "exit_code": 0,
+      "stderr_complete": "",
+      "stdout_bytes": 32817,
+      "caller_deadline_seconds": 35,
+      "stdout_complete_custody": "Exact immutable Git 96ac7c893b8c1d42d0d0e64f73ea32a1567694dc:provenance/skill-stack-doctor/native-writing-official-restoration-20261014-history.bundle, full body equal and SHA1/SHA256 verified; no recursively duplicated receipt body."
+    },
+    {
+      "phase": "final-acceptance-checkpoint-native-fmt",
+      "argv": [
+        "deno",
+        "task",
+        "fmt"
+      ],
+      "exit_code": 0,
+      "stdout_complete": "AGENTS.md 89ms (unchanged)\nREADME.md 132ms (unchanged)\nprovenance/agents-installed-2026-09-30.md 334ms (unchanged)\ndeno.jsonc 4ms (unchanged)\ntests/markdown-spacing_test.ts 159ms (unchanged)\n",
+      "stderr_complete": "Task fmt prettier --write --no-config --no-editorconfig --ignore-path '' --print-width 100 --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\n"
+    },
+    {
+      "phase": "final-acceptance-checkpoint-native-check",
+      "argv": [
+        "deno",
+        "task",
+        "check"
+      ],
+      "exit_code": 0,
+      "stdout_complete": "Checking formatting...\nAll matched files use Prettier code style!\n",
+      "stderr_complete": "Task check prettier --check --no-config --no-editorconfig --ignore-path '' --print-width 100 --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts\n"
     }
   ],
   "whole_goal_complete": false,
@@ -40473,13 +40604,13 @@
     "private_namespace_DB_and_secret_not_read_or_exported": true
   },
   "closeout_retrospective": {
-    "at_utc": "2026-10-14T05:56:43.046341+00:00",
-    "facts": "The complete two-file official Skill and author Git binding are live at the same ID. Current native inventory is 276 IDs, 735 explicit pairs; 239 Git rows point to the maintained distribution, not directly to primary publishers. Original source/acquisition priority already exists. Full public receipt/history preserved; original fixture ID retired with refusal, its exact namespace and scratch removed. Original fmt/check/test and byte-idempotence passed.",
+    "at_utc": "2026-10-14T06:28:30.109487+00:00",
+    "facts": "The complete two-file official Skill and author Git binding are live at the same ID. Current native inventory is 276 IDs, 735 explicit pairs; 239 Git rows point to the maintained distribution, not directly to primary publishers. Original source/acquisition priority already exists. Full public receipt/history preserved; original fixture ID retired with refusal, its exact namespace and scratch removed. Original fmt/check/test and byte-idempotence passed. Exact original source commit 96ac7c8 is signed and remotely published; all 5776 tree leaves, five complete source bodies and both full public receipt/history bodies are verified. The current native backup has all 3076 tree leaves and four affected bodies verified. Every owned fixture and public object-readback root is absent.",
     "evidence": "Complete current native status/list and original guide reads; both source files equal current immutable publisher blobs and live package at original modes. All 761 recorded literal link targets/inodes remain unchanged.",
     "root_cause": "Acquisition labels were being mistaken for publisher identity; old summary counts and historical adapted-body acceptance were being read as current. Six closed Claude no-model preflights must not be replayed simply after a version bump.",
     "strategy": "Finish this exact source/publication/cleanup batch. Preserve native product owners and valid skills.sh binding; prefer complete direct author source for standalone packages. Do not promote labels or fixtures into whole-goal acceptance.",
     "unproved": "Current Claude native complete read/refusal, warm user-session refresh, Manager detail GUI and natural triggering; other seven-outcome scope remains active.",
-    "next_action": "Complete source signing/publication and exact affected remote tree/blob/body/mode readback. Verify native auto-backup directly through its forge; do not infer publication from ahead=0. Keep actual consumer holds and seven other outcome groups active."
+    "next_action": "Publish the final existing progress/evidence acceptance checkpoint once, verify its full remote bodies, then stop this bounded source batch. Preserve unsupported actual-consumer gaps and advance next finite root-owned requirement only on meaningful change."
   },
   "current_Codex_complete_original_read": {
     "entry_path": "/Users/yheng/.codex/skills/writing-clearly-and-concisely/SKILL.md",
@@ -43061,7 +43192,9 @@
     "publisher_Skills_and_originals_not_formatter_inputs": true,
     "full_stdout_stderr_retained": true,
     "final_current_rules_and_progress_checked": true,
-    "final_current_at_utc": "2026-10-14T06:00:15.846495+00:00"
+    "final_current_at_utc": "2026-10-14T06:00:15.846495+00:00",
+    "final_checkpoint_changes_only_acceptance_prose": true,
+    "last_test_summary": "20 passed, 0 failed; formatter regression test implementation, declared input contract and configuration unchanged after that run."
   },
   "native_backup_exact_forge_ref": {
     "ref": "refs/heads/main",
@@ -43115,10 +43248,81 @@
     "is_live_failover_or_consumer_acceptance": false
   },
   "source_publication": {
-    "status": "Ready for one original signed commit and native no-prompt push; exact remote readback remains required.",
-    "source_preimage_HEAD": "9e3e069a4d573024401f554d948261add213f09e",
-    "owner": "HengYangDS/personal-agent-skills existing source and progress owner",
-    "no_whole_goal_completion": true
+    "at_utc": "2026-10-14T06:19:14.646279+00:00",
+    "commit": "96ac7c893b8c1d42d0d0e64f73ea32a1567694dc",
+    "original_signature_and_native_push_passed": true,
+    "source_remote_main_equal": true,
+    "all_5776_tree_leaves_objects_and_modes_equal": true,
+    "nontruncated_tree": true,
+    "complete_affected_bodies": [
+      {
+        "path": "AGENTS.md",
+        "git_blob": "48f2a7203cab421c5f970353fc67a0a580e70328",
+        "git_mode": "100644",
+        "bytes": 22954,
+        "sha256": "c7c27b59c06c5929325e174f9c4d1692bb62b77bc1dbe356e5d8ce39dc8ca4fe",
+        "complete_remote_blob_decoded_equal_in_preceding_native_call": true
+      },
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "git_blob": "5a8b9e0454200e331338727159c9fd4d6015a3f1",
+        "git_mode": "100644",
+        "bytes": 177961,
+        "sha256": "3fc6949eabdd3d8fca1bde3174dd2e23e1644848ca0c7d29d6cddef2e69713cd",
+        "complete_remote_blob_decoded_equal_in_preceding_native_call": true
+      },
+      {
+        "path": "provenance/writing-clearly-and-concisely/lineage.json",
+        "git_blob": "72ac99298bc4186b7465c89e838673715002dbe1",
+        "git_mode": "100644",
+        "bytes": 8294,
+        "sha256": "f52d96481c62b423aecaa92f66409c8b3d41ba62c81183378c03c2136677a3ce",
+        "complete_remote_blob_decoded_equal_in_preceding_native_call": true
+      },
+      {
+        "path": "skills/writing-clearly-and-concisely/SKILL.md",
+        "git_blob": "80f1c732645c190f5df1ab1cb7e967cd8d551360",
+        "git_mode": "100644",
+        "bytes": 2211,
+        "sha256": "1448ea19147b339ce37ae70551b233bb329d6bdfa46f0bf627b43b6133372233",
+        "complete_remote_blob_decoded_equal_in_preceding_native_call": true
+      },
+      {
+        "path": "skills/writing-clearly-and-concisely/elements-of-style.md",
+        "git_blob": "3c66759f1163a212ce609a54847c33d3ae7e619b",
+        "git_mode": "100644",
+        "bytes": 71024,
+        "sha256": "d0edf854b5d39e22da68793603830e5bbdddb9266d272007993bcb821ba2799d",
+        "complete_remote_blob_decoded_equal_in_preceding_native_call": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-writing-official-restoration-20261014.json",
+        "commit": "96ac7c893b8c1d42d0d0e64f73ea32a1567694dc",
+        "git_blob": "b6950dbe7994664ad992b0941ae5ff57f72ca610",
+        "bytes": 4579859,
+        "sha256": "4f509e18dd6750bf787b20712a5d304425478f96b65ebeff11478e8ea723991b",
+        "original_remote_Git_full_body_equal": true,
+        "scope": "Independently fetched through original public origin into caller-owned bare repository, not local object sharing."
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-writing-official-restoration-20261014-history.bundle",
+        "commit": "96ac7c893b8c1d42d0d0e64f73ea32a1567694dc",
+        "git_blob": "86524d6c63751b5a661c3219c2d50397a89e9548",
+        "bytes": 32817,
+        "sha256": "68e6e4d06f8cb4e5531f32cca2e6426748e8d3e78f7f1c2ac2c67498c7a0be40",
+        "original_remote_Git_full_body_equal": true,
+        "scope": "Independently fetched through original public origin into caller-owned bare repository, not local object sharing."
+      }
+    ],
+    "all_seven_affected_complete_bodies_accepted": true,
+    "complete_duplicate_body_custody": "Original immutable source Git commit/path, exact hash verified; no self-containing receipt loop.",
+    "old_failed_GH_and_Python_read_routes_preserved": true,
+    "native_backup_all_tree_and_changed_bodies_accepted": "native_backup_current_remote_acceptance",
+    "deleted_overlay_and_extra_parent_metadata_remote_absent": true,
+    "exact_fixture_namespace_and_work_root_absent": true,
+    "whole_goal_complete": false,
+    "original_remote_object_recovery_accepted": true,
+    "status": "Complete source, evidence and fixture-history original remote bodies accepted through native Git after HTTP holds."
   },
   "actual_current_Codex_writing_scope": {
     "task": "Explain acquisition labels and author-first priority in clear Chinese; update the existing English operational checkpoint after complete original guide reading.",
@@ -43126,5 +43330,356 @@
     "source_facts_from_original_native_current_inventory": true,
     "not_a_matched_AB_or_general_triggering_claim": true,
     "current_reply_and_existing_progress_are_outputs": true
+  },
+  "source_publication_partial_attempt": {
+    "at_utc": "2026-10-14T06:05:51.195865+00:00",
+    "commit": "96ac7c893b8c1d42d0d0e64f73ea32a1567694dc",
+    "original_signed_commit_and_push_passed": true,
+    "all_5776_tree_leaves_and_modes_equal": true,
+    "complete_five_remote_bodies_equal": [
+      {
+        "path": "AGENTS.md",
+        "git_blob": "48f2a7203cab421c5f970353fc67a0a580e70328",
+        "git_mode": "100644",
+        "bytes": 22954,
+        "sha256": "c7c27b59c06c5929325e174f9c4d1692bb62b77bc1dbe356e5d8ce39dc8ca4fe",
+        "complete_remote_blob_decoded_equal_in_preceding_native_call": true
+      },
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "git_blob": "5a8b9e0454200e331338727159c9fd4d6015a3f1",
+        "git_mode": "100644",
+        "bytes": 177961,
+        "sha256": "3fc6949eabdd3d8fca1bde3174dd2e23e1644848ca0c7d29d6cddef2e69713cd",
+        "complete_remote_blob_decoded_equal_in_preceding_native_call": true
+      },
+      {
+        "path": "provenance/writing-clearly-and-concisely/lineage.json",
+        "git_blob": "72ac99298bc4186b7465c89e838673715002dbe1",
+        "git_mode": "100644",
+        "bytes": 8294,
+        "sha256": "f52d96481c62b423aecaa92f66409c8b3d41ba62c81183378c03c2136677a3ce",
+        "complete_remote_blob_decoded_equal_in_preceding_native_call": true
+      },
+      {
+        "path": "skills/writing-clearly-and-concisely/SKILL.md",
+        "git_blob": "80f1c732645c190f5df1ab1cb7e967cd8d551360",
+        "git_mode": "100644",
+        "bytes": 2211,
+        "sha256": "1448ea19147b339ce37ae70551b233bb329d6bdfa46f0bf627b43b6133372233",
+        "complete_remote_blob_decoded_equal_in_preceding_native_call": true
+      },
+      {
+        "path": "skills/writing-clearly-and-concisely/elements-of-style.md",
+        "git_blob": "3c66759f1163a212ce609a54847c33d3ae7e619b",
+        "git_mode": "100644",
+        "bytes": 71024,
+        "sha256": "d0edf854b5d39e22da68793603830e5bbdddb9266d272007993bcb821ba2799d",
+        "complete_remote_blob_decoded_equal_in_preceding_native_call": true
+      }
+    ],
+    "large_receipt_GH_blob_caller_timeout": {
+      "exit_code": 124,
+      "deadline_seconds": 20,
+      "stdout_complete": "",
+      "stderr_complete": "",
+      "terminal": true,
+      "unchanged_retry_not_attempted": true,
+      "not_an_authentication_failure": true
+    },
+    "next_native_route": "Direct immutable public raw HTTPS complete byte comparison, no credential use or vendor workaround."
+  },
+  "public_raw_python_3_12_attempt": {
+    "at_utc": "2026-10-14T06:18:49.621177+00:00",
+    "caller_exit_code": 1,
+    "failed_input": "provenance/skill-stack-doctor/native-writing-official-restoration-20261014.json",
+    "exact_qualification": "Original no-credential urllib public read failed before comparison; displayed diagnostic was truncated by caller. Full failure body was not preserved, so do not invent an SSL or authentication diagnosis.",
+    "displayed_original_diagnostic": "Traceback (most recent call last): File \"<stdin>\", line 8, in <module> AssertionError: (..., 1, Traceback ... urllib/request.py, line 215, in urlopen ... return opener.open(url, d)",
+    "unchanged_retry_not_attempted": true,
+    "no_verified_body_or_hashed_secret": true
+  },
+  "batch_closeout": {
+    "at_utc": "2026-10-14T06:19:14.646318+00:00",
+    "source_native_batch_accepted": true,
+    "current_native_complete_read_accepted": [
+      "Codex original full entry/guide",
+      "Original Hermes full entry/guide preprocess=False"
+    ],
+    "unproved_required": [
+      "Claude original current full read/refusal",
+      "Manager actual GUI detail full body",
+      "Warm-session lifecycle",
+      "Natural triggering and remaining eight-outcome scopes"
+    ],
+    "next_action": "Publish final current acceptance checkpoint through same original source owner; preserve consumer holds.",
+    "review_date": "2026-10-16 or materially relevant supported upstream change",
+    "whole_goal_complete": false
+  },
+  "native_publication_object_readback_preview": {
+    "at_utc": "2026-10-14T06:25:23.188180+00:00",
+    "temporary_parent": "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+    "temporary_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-writing-publication-readback-20261014",
+    "source": "git@github.com:HengYangDS/personal-agent-skills.git",
+    "exact_commit": "96ac7c893b8c1d42d0d0e64f73ea32a1567694dc",
+    "purpose": "Original Git immutable public-object full readback after closed large HTTP timeouts, not a retained source checkout or parallel manager.",
+    "preserve": [
+      "Current physical library",
+      "Source checkout",
+      "Full required receipts and publisher originals",
+      "Every native device identity and consumer choice"
+    ],
+    "cleanup": "No-follow exact manifested object repository after full body equality, terminal/no-holder check and evidence custody.",
+    "credentials": "Existing native Git SSH consumer, no credential values copied or read."
+  },
+  "native_publication_readback_exact_cleanup_preview": {
+    "at_utc": "2026-10-14T06:28:30.059163+00:00",
+    "root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-writing-publication-readback-20261014",
+    "parent": "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+    "manifest": [
+      {
+        "path": "objects",
+        "kind": "dir",
+        "mode": 493,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3400964889,
+        "bytes": 128
+      },
+      {
+        "path": "hooks",
+        "kind": "dir",
+        "mode": 493,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3400964832,
+        "bytes": 96
+      },
+      {
+        "path": "refs",
+        "kind": "dir",
+        "mode": 493,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3400964883,
+        "bytes": 128
+      },
+      {
+        "path": "config",
+        "kind": "file",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3400965093,
+        "bytes": 282,
+        "sha256": "e681e6ac22f24696bb786ebf0781db40e0300fe3542f78a53d2c46c0f09d58c6"
+      },
+      {
+        "path": "shallow",
+        "kind": "file",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3400995665,
+        "bytes": 41,
+        "sha256": "16e7fdfa45d6385b0d2e42d6caa7f0919f27404984aeffaf86c17353fd5b9a64"
+      },
+      {
+        "path": "HEAD",
+        "kind": "file",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3400964887,
+        "bytes": 21,
+        "sha256": "28d25bf82af4c0e2b72f50959b2beb859e3e60b9630a5e8c603dad4ddb2b6e80"
+      },
+      {
+        "path": "FETCH_HEAD",
+        "kind": "file",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3400965100,
+        "bytes": 132,
+        "sha256": "58d077b3c3cab1450ac9253153b79c3e45b6cd8b6fca4ea0df9285e749a77686"
+      },
+      {
+        "path": "objects/pack",
+        "kind": "dir",
+        "mode": 493,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3400964890,
+        "bytes": 448
+      },
+      {
+        "path": "objects/info",
+        "kind": "dir",
+        "mode": 493,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3400964891,
+        "bytes": 64
+      },
+      {
+        "path": "objects/pack/pack-1523fec4c5ed062bb7c0998a2256b740b112ac01.promisor",
+        "kind": "file",
+        "mode": 384,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3401102211,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "objects/pack/pack-dcc89cd52940237690126f58b8c07b4e08f1f728.pack",
+        "kind": "file",
+        "mode": 292,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3401115949,
+        "bytes": 32100,
+        "sha256": "38e0f007b58b4bc777d1ff2785846b7791f4f5672c830e6abd647a3ced85651e"
+      },
+      {
+        "path": "objects/pack/pack-1523fec4c5ed062bb7c0998a2256b740b112ac01.rev",
+        "kind": "file",
+        "mode": 292,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3401102210,
+        "bytes": 56,
+        "sha256": "fd10e1ef16dbe08e070feea68a5497ab8060ea207f261c4567a16895ef826c28"
+      },
+      {
+        "path": "objects/pack/pack-dcc89cd52940237690126f58b8c07b4e08f1f728.rev",
+        "kind": "file",
+        "mode": 292,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3401116181,
+        "bytes": 56,
+        "sha256": "2ead39929414b791141c6cff35b4bd1f6324969826379e0379e933b86951d537"
+      },
+      {
+        "path": "objects/pack/pack-a299b7bf7536552579957cd61c900ffb111aeaaf.rev",
+        "kind": "file",
+        "mode": 292,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3401007760,
+        "bytes": 5692,
+        "sha256": "093552503ca769c68cb660094ba6ecbbb0dc5e735d6bca2dbce838c189d70e83"
+      },
+      {
+        "path": "objects/pack/pack-a299b7bf7536552579957cd61c900ffb111aeaaf.promisor",
+        "kind": "file",
+        "mode": 384,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3401007768,
+        "bytes": 82,
+        "sha256": "13be295a938174c82f18a5ad05606b3f5ae727359ea20a3815194c815621c29f"
+      },
+      {
+        "path": "objects/pack/pack-1523fec4c5ed062bb7c0998a2256b740b112ac01.pack",
+        "kind": "file",
+        "mode": 292,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3401086518,
+        "bytes": 897913,
+        "sha256": "1dd23dacc61d83ab4572f24ccf0ac929b13581fb7241626ec5f9fe11ba6e7b6b"
+      },
+      {
+        "path": "objects/pack/pack-a299b7bf7536552579957cd61c900ffb111aeaaf.pack",
+        "kind": "file",
+        "mode": 292,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3400996010,
+        "bytes": 230720,
+        "sha256": "fe2f36f296d900d1ed67790afdbe8066d6257527857498ca472855e53a8a2926"
+      },
+      {
+        "path": "objects/pack/pack-dcc89cd52940237690126f58b8c07b4e08f1f728.promisor",
+        "kind": "file",
+        "mode": 384,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3401116185,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "objects/pack/pack-a299b7bf7536552579957cd61c900ffb111aeaaf.idx",
+        "kind": "file",
+        "mode": 292,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3401007756,
+        "bytes": 40552,
+        "sha256": "946012e015c9f8b20eaac0d8f6cdce62d7e12b7bc7ac0370fd684089b4b952d2"
+      },
+      {
+        "path": "objects/pack/pack-1523fec4c5ed062bb7c0998a2256b740b112ac01.idx",
+        "kind": "file",
+        "mode": 292,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3401102209,
+        "bytes": 1100,
+        "sha256": "3e61d6b91b5594496fb32888cab80adc61620ae5136365d751b188f58e3cc527"
+      },
+      {
+        "path": "objects/pack/pack-dcc89cd52940237690126f58b8c07b4e08f1f728.idx",
+        "kind": "file",
+        "mode": 292,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3401116180,
+        "bytes": 1100,
+        "sha256": "94311329c140d036e866178d0a41ce3fcd543415ebf670d4831c8e2a447b0a2b"
+      },
+      {
+        "path": "hooks/pre-commit",
+        "kind": "file",
+        "mode": 493,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3400964835,
+        "bytes": 658,
+        "sha256": "739ec4e87e0ca5a2b987b340531e4ad9fac9187c9da7886c42230465697df78b"
+      },
+      {
+        "path": "refs/heads",
+        "kind": "dir",
+        "mode": 493,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3400964884,
+        "bytes": 64
+      },
+      {
+        "path": "refs/tags",
+        "kind": "dir",
+        "mode": 493,
+        "uid": 501,
+        "gid": 20,
+        "inode": 3400964885,
+        "bytes": 64
+      }
+    ],
+    "no_holders": true,
+    "all_unique_success_failure_evidence_preserved_in_current_receipt": true,
+    "all_remote_bodies_equal_to_durable_published_immutable_source": true,
+    "not_a_retained_source_checkout": true
+  },
+  "native_publication_readback_exact_cleanup": {
+    "at_utc": "2026-10-14T06:28:30.109401+00:00",
+    "exact_root_absent": true,
+    "exact_manifest_no_follow_removed": true,
+    "public_immutable_remote_evidence_and_receipt_retained": true,
+    "foreign_sources_and_active_native_state_preserved": true
   }
 }

@@ -555,8 +555,13 @@ Manager detail GUI, warm-user refresh and natural triggering remain unproved.
 Root natively retired the zero-deployment fixture and verified exact-ID refusal.
 The exact fixture namespace and scratch are absent after no-holder/no-follow
 cleanup; complete unique public evidence and Git history remain in provenance.
-Signed publication/readback is the final source-batch check; the full eight-outcome
-goal remains active. Review dependent readers on 16 October UTC or a materially
+Signed source commit `96ac7c893b8c1d42d0d0e64f73ea32a1567694dc` and all 5,776
+remote tree leaves match; seven complete affected bodies include the original
+receipt and verified native fixture-history bundle. HTTP body-read holds remain
+in the receipt; original Git object readback completed the full comparisons
+without credential extraction or a retained source checkout. The exact owned
+readback root is absent. This source/native publication batch is closed; the
+full eight-outcome goal remains active. Review dependent readers on 16 October UTC or a materially
 relevant supported upstream change, without new sessions, grants or wrappers.
 The original native auto-backup's exact remote commit, complete 3,076-leaf tree
 and four affected full bodies match current local source and modes. Device
