@@ -7,6 +7,25 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 18:19 UTC on 14 October, complete official OpenAI `cli-creator` replaced
+its redundant host-source insertions through original Manager 1.41.0. All four
+publisher files and the Apache-2.0 notice match production `main` commit
+`49f948faa9258a0c61caceaf225e179651397431`; the full entry is 10,502 bytes.
+Original Manager now tracks `openai/skills`, `skills/.curated/cli-creator`, on
+`main` directly. Same package ID and Codex-only selection survive; all 276
+unaffected rows/packages/modes/owners and 730 recorded literal links are unchanged.
+Complete Manager and Codex-alias reads, unexposed same-ID update, original Git
+source/body rollback, withdrawal/refusal and complete restoration passed.
+The unnecessary patch is retired; global rules and native permissions remain
+its safety owner. [Original source and native evidence](skill-stack-doctor/native-openai-official-restoration-20261015.json)
+retains current full sources, native results and caller failures. Source/native
+publication and exact fixture cleanup are being completed in this batch.
+The three other OpenAI adaptations (`gh-address-comments`, `playwright`, and
+`security-ownership-map`) still need their actual helper/runtime differences
+qualified before source migration. General model benefit, natural triggering,
+active-session reload and Manager GUI full-body restoration are not proved by
+this source repair. The full eight-outcome goal remains active.
+
 At 13:53 UTC on 14 October, original Manager 1.41.0 restored the complete
 MiniMax `pptx-generator` entry and retired its nonessential host insertion.
 The six original files match the current official production `main` commit
