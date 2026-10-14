@@ -22,10 +22,19 @@ retains original inputs and failures. Direct-author dry-run and no-force refusal
 demonstrate a packaging gap: the selected upstream subtree omits its required
 complete root MIT notice. Keep the unchanged author content and this existing
 distribution only for that notice; do not force replacement or remove it for
-label consistency. The live source is temporarily bound to this complete local
-source for cutover; publication, distribution rebinding, native backup and exact
-fixture cleanup remain pending in this batch. Running GUI/warm refresh, current
-Claude complete read and natural triggering are not claimed.
+label consistency. Signed source `aeb47a5fb1bd18808e563bc82472d533362d473c`
+is published: all 5,778 remote leaves/blobs/modes and ten complete changed/package
+bodies match. Original no-force same-ID rebinding preserves the existing Git
+distribution and all 276 source/selection rows; only its matching recovery-map
+revision changes. Native backup `247704b931399ba35cec66270376125e0da34a8d` is
+pushed; all 3,076 remote leaves/modes and nine complete affected bodies match.
+The verified 28,259-byte native fixture-history bundle preserves original
+source/body rollback and unique failed evidence. Exact no-follow cleanup removed
+104 owned files and 75 directories (501,043 regular-file bytes); fixture and
+native namespace roots are absent and all sibling identities survive. Running
+GUI/warm refresh, current Claude complete read and natural triggering are not
+claimed. This batch's complete source/native/rollback/publication/cleanup boundary
+is accepted; the full eight-outcome goal stays active at its existing owners.
 
 At 11:00 UTC on 14 October, complete official `mcp-builder` replaced its
 unnecessary host adaptation through original Manager 1.41.0, preserving the
