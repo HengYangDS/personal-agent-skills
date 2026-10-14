@@ -7,6 +7,39 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 21:09 UTC on 14 October, `playwright` returned to all nine complete
+unmodified OpenAI files at current production `main` commit
+`49f948faa9258a0c61caceaf225e179651397431`, including the original 0755 helper
+and Apache-2.0 notices. Original Manager now directly tracks the author at
+`skills/.curated/playwright`. Same ID and explicit Claude/Codex/Hermes choices
+survive; complete original Manager/Hermes reads, all three literal packages,
+276 unaffected rows/packages/modes/owners and 730 recorded links match.
+Unexposed same-ID update, full original source/body/mode rollback, withdrawal,
+read refusal and complete direct-author restoration passed. The original
+source explicitly allows an installed global CLI: Homebrew 0.1.22 completed a
+headless two-session local task in 8.66 seconds. Fresh observed refs update
+only the selected session; navigation and missing-ref refusal passed. Original
+`--session` remains supported, and explicit `--config` accepts the original
+reference's filename without changing vendor text. The native `requests`
+command replaces the stale `network` reference spelling at invocation only.
+No downloader, browser installation, foreground or account session was used.
+Exact browser close, post-close refusal, native data deletion and all owned
+PID absence passed. One caller network-origin error is retained: omission of
+the ephemeral port correctly triggered the original network block; its exact
+owned browser was closed before the corrected task. Three nonessential
+patches and the superseded host-adaptation carrier are retired with full
+preimages; complete public task inputs/snapshots/results and verified native
+history remain in [the existing receipt](skill-stack-doctor/native-playwright-official-restoration-20261015.json).
+Original native backup `76ce29003502ff28b892a22e5e894a87a58d6f7b` matches
+all 3,084 remote leaves/modes and eleven complete affected/package bodies.
+Original source formatter/check/test and diff checks passed; the full native
+history bundle is verified. Signed source publication and exact
+work/namespace/daemon residue cleanup are being closed now. All four selected OpenAI source-restoration batches now have
+live direct-author bindings; this does not finish the eight-outcome goal.
+Manager 1.42.0 official Brew upgrade is a newly reported candidate for the next
+safe boundary, not accepted App/CLI/GUI delivery. Natural triggering, model
+advantage and running-user-session refresh remain unproved.
+
 At 20:47 UTC on 14 October, `gh-address-comments` returned to all six complete
 unmodified OpenAI files at production `main` commit
 `49f948faa9258a0c61caceaf225e179651397431`. Original Manager now tracks the
@@ -39,8 +72,9 @@ verified its signature. Exact no-follow cleanup removed 120 owned files/links
 and 100 directories. Both fixture/work roots are absent, the work parent is
 empty and all 7 preserved sibling identities match. Complete public originals,
 failures and native rollback history remain in the verified receipt/bundle.
-The restoration batch is closed; final evidence is being published through
-the same source owner. `playwright` remains the only one of this OpenAI adaptation batch
+Final signed evidence `adf385cae202464cb946558e37cbef64a5b824c0` passed
+the full remote tree and both final changed bodies; the exact work, namespace
+and caches remained absent and both repositories were clean. `playwright` remains the only one of this OpenAI adaptation batch
 still awaiting original-source closure; model advantage, natural triggering,
 full Manager GUI and running-user-session refresh remain unproved.
 
