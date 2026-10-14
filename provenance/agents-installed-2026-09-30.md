@@ -31,8 +31,18 @@ absent remotely. Original no-force public Git rebind reports
 16 choices. Original native backup `17d1e9d426ee3210b92846a506108eed1c408db4` matches
 all 3,084 remote leaves/modes/blob IDs and three complete changed/original
 bodies. Only the affected recovery source revision and physical-export digest
-changed; all unrelated recovery-map bytes survive. Exact owned cleanup and
-its final evidence publication remain in this active batch.
+changed; all unrelated recovery-map bytes survive. At 23:40 UTC, exact
+no-follow cleanup removed 100 owned files/links and 77 directories from the
+public work root and generated fixture namespace; both roots are absent,
+all seven preserved sibling identities/modes/owners survive and the work
+parent is empty. Complete public originals, preimages, outputs, failures and
+verified native history were published before deletion. Private generated
+stores were metadata-only. Final recheck matches all 277 IDs, 3,144 regular
+package files/modes/owners, 730 literal links, native dependency links and the
+physical export. The native backup is clean. This source/update/read/discovery/
+rollback/publication/cleanup batch is closed; final signed changed evidence
+readback follows through original Git/forge and this conversation without
+a recursively self-publishing receipt. It does not complete the eight outcomes.
 [Current complete source and native receipt](skill-stack-doctor/native-find-skills-official-restoration-20261015.json)
 preserves the full originals, failures and qualifications.
 
@@ -41,9 +51,9 @@ batch has delivered actual original content, preserved choices and a useful
 public discovery task rather than another inventory. Full prewrite checks
 matched all 277 rows, regular package bytes/modes/owners, 730 literal links
 and the physical export. Native dependency links remain separately owned and
-unchanged. Keep the remaining work finite: source publication, original same-ID Git
-binding and native full backup are accepted. Remove only manifest-qualified
-fixtures and publish the changed cleanup acceptance before the next batch. Do not repeat closed source trials, bypass
+unchanged. This finite source batch has passed current acceptance and exact cleanup.
+Publish its changed evidence, then qualify the next required package through
+its existing native owner; do not repeat the closed source or discovery trial. Do not repeat closed source trials, bypass
 the Manager lockscreen refusal, add model trials or create a manager/controller.
 Original running Manager startup/GUI and Hermes/Qwen same-connection refresh
 remain held with their existing owners and next actions; source reads do not

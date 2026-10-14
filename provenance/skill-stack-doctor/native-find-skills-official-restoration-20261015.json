@@ -6207,7 +6207,8 @@
     "complete_original_notice": true,
     "physical_export_original_owner_mode_inode_preserved": true,
     "no_forced_install_reinstall_link_or_trust_change": true,
-    "public_git_rebind_and_remote_backup_not_yet_accepted": true
+    "public_git_rebind_and_remote_backup_not_yet_accepted": false,
+    "public_git_rebind_and_full_remote_backup_accepted": true
   },
   "live_16_literal_projection_complete_packages_accepted": true,
   "live_original_Hermes_complete_body_accepted": true,
@@ -9219,5 +9220,223 @@
     "source_and_native_remote_acceptance_before_cleanup": true,
     "cleanup_after_full_receipt_publication": true
   },
-  "public_fixture_release_condition": "Complete same-ID fixture acceptance and public history bundle, source/native full remote readback, complete bounded public evidence preservation and this receipt publication release the exact two owned roots. Generated stores are metadata-only, not package evidence."
+  "public_fixture_release_condition": "Complete same-ID fixture acceptance and public history bundle, source/native full remote readback, complete bounded public evidence preservation and this receipt publication release the exact two owned roots. Generated stores are metadata-only, not package evidence.",
+  "precleanup_complete_receipt_remote_acceptance": {
+    "at_utc": "2026-10-14T23:40:31.925149+00:00",
+    "HEAD": "6d174bb930ffb559b81da5629c16aaf75ce738d5",
+    "signed_verified": true,
+    "all_remote_leaves_modes_blob_ids_match": 5779,
+    "complete_changed_bodies_match": [
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "blob": "442b296298744fb7a744eff2e09dc3e89260d721",
+        "mode": "100644",
+        "bytes": 203585,
+        "sha256": "13979e823b8356bd79436c1b9ed4fb543d51335def9d90a8b698833c8c854b5c"
+      },
+      {
+        "path": "provenance/find-skills/lineage.json",
+        "blob": "2db779b0980d6dddd69c9f7926568cb58148044a",
+        "mode": "100644",
+        "bytes": 16991,
+        "sha256": "eb8ee7ace36f98b2a68da4178610e0bf73fbba7c84ed27a3b766667cf6207cc7"
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-find-skills-official-restoration-20261015.json",
+        "blob": "f22101ef30cb51a5fda948302d95754b50c7588c",
+        "mode": "100644",
+        "bytes": 2390747,
+        "sha256": "284a5e99f991b5fd77f862c004bcbbce01c63cd494e8d71252c7c7c1bf68c853"
+      }
+    ],
+    "operations": [
+      {
+        "label": "precleanup_source_remote_main",
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "-s",
+          "TERM",
+          "-k",
+          "2",
+          "45",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/ref/heads/main"
+        ],
+        "exit": 0,
+        "response_sha256": "ca9b44ce719186a590d3b8f649e0193c1e3b114182340e3285f3ba69e55ae6e8",
+        "immutable_response_ref": "repos/HengYangDS/personal-agent-skills/git/ref/heads/main"
+      },
+      {
+        "label": "precleanup_source_remote_signature",
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "-s",
+          "TERM",
+          "-k",
+          "2",
+          "45",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/commits/6d174bb930ffb559b81da5629c16aaf75ce738d5"
+        ],
+        "exit": 0,
+        "response_sha256": "aa042928ac5e4bf0e4b5bbfdd36a4f3a72cad4aebdcc297e1e9d1d308b926ac9",
+        "immutable_response_ref": "repos/HengYangDS/personal-agent-skills/git/commits/6d174bb930ffb559b81da5629c16aaf75ce738d5"
+      },
+      {
+        "label": "precleanup_complete_remote_tree",
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "-s",
+          "TERM",
+          "-k",
+          "2",
+          "45",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/trees/6d174bb930ffb559b81da5629c16aaf75ce738d5?recursive=1"
+        ],
+        "exit": 0,
+        "response_sha256": "e8456b36c245013e5e9a5f4347ef9ddfaaba162fbd1d0cc57546069b6659929c",
+        "immutable_response_ref": "repos/HengYangDS/personal-agent-skills/git/trees/6d174bb930ffb559b81da5629c16aaf75ce738d5?recursive=1"
+      },
+      {
+        "label": "precleanup_complete_changed_blob_provenance/agents-installed-2026-09-30.md",
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "-s",
+          "TERM",
+          "-k",
+          "2",
+          "45",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/blobs/442b296298744fb7a744eff2e09dc3e89260d721"
+        ],
+        "exit": 0,
+        "response_sha256": "e77f49a1074507bbf182f23e11d1832821128d2761c8135ce8b091b5fdee3e01",
+        "immutable_response_ref": "repos/HengYangDS/personal-agent-skills/git/blobs/442b296298744fb7a744eff2e09dc3e89260d721"
+      },
+      {
+        "label": "precleanup_complete_changed_blob_provenance/find-skills/lineage.json",
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "-s",
+          "TERM",
+          "-k",
+          "2",
+          "45",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/blobs/2db779b0980d6dddd69c9f7926568cb58148044a"
+        ],
+        "exit": 0,
+        "response_sha256": "40afc73251adfd5d7c25fa71dc00bba7974b313173a977bcf20b9d62357268a6",
+        "immutable_response_ref": "repos/HengYangDS/personal-agent-skills/git/blobs/2db779b0980d6dddd69c9f7926568cb58148044a"
+      },
+      {
+        "label": "precleanup_complete_changed_blob_provenance/skill-stack-doctor/native-find-skills-official-restoration-20261015.json",
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "-s",
+          "TERM",
+          "-k",
+          "2",
+          "45",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/blobs/f22101ef30cb51a5fda948302d95754b50c7588c"
+        ],
+        "exit": 0,
+        "response_sha256": "b1efb858635e1fbfee3367c69e21b9b1c38363ca2d831e294c05485b11c0fba8",
+        "immutable_response_ref": "repos/HengYangDS/personal-agent-skills/git/blobs/f22101ef30cb51a5fda948302d95754b50c7588c"
+      },
+      {
+        "label": "precleanup_source_remote_main_final",
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "-s",
+          "TERM",
+          "-k",
+          "2",
+          "45",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills/git/ref/heads/main"
+        ],
+        "exit": 0,
+        "response_sha256": "ca9b44ce719186a590d3b8f649e0193c1e3b114182340e3285f3ba69e55ae6e8",
+        "immutable_response_ref": "repos/HengYangDS/personal-agent-skills/git/ref/heads/main"
+      }
+    ]
+  },
+  "housekeeping_accepted": {
+    "at_utc": "2026-10-14T23:40:31.925256+00:00",
+    "removed": [
+      {
+        "root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-find-skills-official-restoration-20261015",
+        "manifest_ref": "housekeeping_preview.work_no_follow_manifest",
+        "files_or_links_removed": 62,
+        "directories_removed": 59,
+        "regular_bytes_released": 71054,
+        "absent": true
+      },
+      {
+        "root": "/Users/yheng/.skills-manager/external/skills-ab85acc3b0",
+        "manifest_ref": "housekeeping_preview.fixture_namespace_metadata_only_manifest",
+        "files_or_links_removed": 38,
+        "directories_removed": 18,
+        "regular_bytes_released": 306028,
+        "absent": true
+      }
+    ],
+    "all_manifest_values_revalidated_before_effect": true,
+    "preserved_seven_siblings_identity_mode_owner_unchanged": true,
+    "owned_native_reader_PID_absent": true,
+    "work_parent_empty": true,
+    "private_namespace_and_native_reader_HOME_metadata_only_no_body_hash_export": true,
+    "full_public_originals_preimages_results_failures_and_native_history_durable_before_cleanup": true,
+    "source_and_native_full_remote_acceptance_before_cleanup": true
+  },
+  "post_cleanup_current_full_preservation_accepted": {
+    "at_utc": "2026-10-14T23:42:26.783923+00:00",
+    "native_rows": 277,
+    "regular_package_files": 3144,
+    "unchanged_other_native_rows": 276,
+    "recorded_literal_links": 730,
+    "complete_package_hashes_modes_owners_and_native_dependency_links_preserved": true,
+    "affected_original_entry_and_notice_match": true,
+    "same_16_selected_targets": true,
+    "GitLab_complete_physical_export_owner_mode_inode_preserved": true,
+    "native_backup_clean": true,
+    "work_root_and_fixture_namespace_absent": true,
+    "work_parent_empty": true,
+    "source_counts": {
+      "git": 263,
+      "import": 10,
+      "skillssh": 1,
+      "local": 3
+    },
+    "maintained_distribution_rows": 232,
+    "boundary": "Current source/literal/full package acceptance; source labels do not prove publisher identity or running-session loading."
+  },
+  "batch_closeout": {
+    "at_utc": "2026-10-14T23:42:26.784081+00:00",
+    "complete_unchanged_official_source_notice_and_same_ID_update_accepted": true,
+    "actual_bounded_public_discovery_and_negative_control_accepted": true,
+    "full_current_native_reader_and_16_literal_package_checks_accepted": true,
+    "isolated_same_ID_source_body_rollback_withdrawal_refusal_restoration_accepted": true,
+    "original_same_ID_public_notice_only_distribution_binding_accepted": true,
+    "complete_source_and_original_native_backup_remote_acceptance": true,
+    "exact_owned_cleanup_accepted": true,
+    "final_signed_changed_evidence_publication": "Verify through original Git and complete forge tree/bodies after this receipt commit; do not recursively modify the receipt to cite itself.",
+    "whole_goal_complete": false,
+    "required_unproved_scope": [
+      "Current original Manager startup bridge and GUI acceptance require human unlock; rejected lockscreen route is not retried or bypassed.",
+      "Retained running Hermes/Qwen same-connection body/lifecycle refresh remains with the existing affected consumer owner.",
+      "Natural model Skill selection and general task advantage remain separate.",
+      "Other maintained/import package upstream restorations and the remaining eight-outcome goal are not completed by this batch."
+    ]
+  }
 }
