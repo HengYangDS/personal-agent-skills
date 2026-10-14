@@ -33,8 +33,14 @@ scenario in 2.58 seconds; this does not qualify its known broader limits.
 Original native backup `a1b27775bb98380f902d59259c5482f3d5375841` matches
 all 3,084 remote leaves/modes and eight complete affected/package bodies.
 The original native history bundle is verified at 16,403 bytes. Declared
-formatter/check/test and diff checks passed. Signed source publication and
-manifest-qualified fixture cleanup are being closed now. `playwright` remains the only one of this OpenAI adaptation batch
+formatter/check/test and diff checks passed. Signed source `575e151bdca180958900f4503fb9109a01c1eda7` matches all 5,781
+remote leaves/modes and ten complete affected/package bodies; the forge
+verified its signature. Exact no-follow cleanup removed 120 owned files/links
+and 100 directories. Both fixture/work roots are absent, the work parent is
+empty and all 7 preserved sibling identities match. Complete public originals,
+failures and native rollback history remain in the verified receipt/bundle.
+The restoration batch is closed; final evidence is being published through
+the same source owner. `playwright` remains the only one of this OpenAI adaptation batch
 still awaiting original-source closure; model advantage, natural triggering,
 full Manager GUI and running-user-session refresh remain unproved.
 
