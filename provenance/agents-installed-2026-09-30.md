@@ -23,9 +23,16 @@ passed; its complete public history bundle is verified. Three unnecessary
 text-adaptation carriers are retired with full preimages. The official Skill
 subtree omits the mandatory root notice, and original no-force direct-source
 binding refuses the two-file package. Preserve this existing notice-only
-distribution; do not delete the notice or invent another updater. Publication,
-public Git rebind, native backup and exact owned cleanup are the remaining
-steps in this active batch, not yet accepted.
+distribution; do not delete the notice or invent another updater. Signed
+source `cd9906e59193613ddadba3655747decd56bd7f36` matches all 5,779 remote leaves/modes/blob IDs
+and seven complete affected/original bodies; all three retired carriers are
+absent remotely. Original no-force public Git rebind reports
+`content_changed=false`, preserving the same ID, URL/subpath/branch and
+16 choices. Original native backup `17d1e9d426ee3210b92846a506108eed1c408db4` matches
+all 3,084 remote leaves/modes/blob IDs and three complete changed/original
+bodies. Only the affected recovery source revision and physical-export digest
+changed; all unrelated recovery-map bytes survive. Exact owned cleanup and
+its final evidence publication remain in this active batch.
 [Current complete source and native receipt](skill-stack-doctor/native-find-skills-official-restoration-20261015.json)
 preserves the full originals, failures and qualifications.
 
@@ -34,9 +41,9 @@ batch has delivered actual original content, preserved choices and a useful
 public discovery task rather than another inventory. Full prewrite checks
 matched all 277 rows, regular package bytes/modes/owners, 730 literal links
 and the physical export. Native dependency links remain separately owned and
-unchanged. Keep the remaining work finite: publish this exact package, return
-its original same-ID Git binding, verify backup/full remote bytes, then remove
-only manifest-qualified fixtures. Do not repeat closed source trials, bypass
+unchanged. Keep the remaining work finite: source publication, original same-ID Git
+binding and native full backup are accepted. Remove only manifest-qualified
+fixtures and publish the changed cleanup acceptance before the next batch. Do not repeat closed source trials, bypass
 the Manager lockscreen refusal, add model trials or create a manager/controller.
 Original running Manager startup/GUI and Hermes/Qwen same-connection refresh
 remain held with their existing owners and next actions; source reads do not
