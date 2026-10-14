@@ -7,6 +7,41 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 22:58 UTC on 14 October, `find-skills` is restored to the complete
+unchanged Vercel `v1.7.2` procedure at official commit
+`671e8c320810d36fed80fac5f1a2c1bf7e82d812`. Original entry and unchanged
+root MIT notice were compared in full against the primary publisher. Same-ID
+native update, complete Manager/Hermes reads and all 16 selected literal
+packages passed. The physical GitLab Duo export now matches the official
+body and original notice while preserving its original uid/gid, modes and
+inodes; its original offline LSP loads that exact entry. Native shutdown exit
+1 is retained, not called an authenticated IDE or service pass. Useful original
+Homebrew `skills 1.7.2` owner-scoped discovery and a no-match control passed
+without installation, global update, model call, authentication or foreground.
+Original isolated same-ID rollback, withdrawal, read refusal and restoration
+passed; its complete public history bundle is verified. Three unnecessary
+text-adaptation carriers are retired with full preimages. The official Skill
+subtree omits the mandatory root notice, and original no-force direct-source
+binding refuses the two-file package. Preserve this existing notice-only
+distribution; do not delete the notice or invent another updater. Publication,
+public Git rebind, native backup and exact owned cleanup are the remaining
+steps in this active batch, not yet accepted.
+[Current complete source and native receipt](skill-stack-doctor/native-find-skills-official-restoration-20261015.json)
+preserves the full originals, failures and qualifications.
+
+Active-work retrospective: the eight required outcomes remain active; this
+batch has delivered actual original content, preserved choices and a useful
+public discovery task rather than another inventory. Full prewrite checks
+matched all 277 rows, regular package bytes/modes/owners, 730 literal links
+and the physical export. Native dependency links remain separately owned and
+unchanged. Keep the remaining work finite: publish this exact package, return
+its original same-ID Git binding, verify backup/full remote bytes, then remove
+only manifest-qualified fixtures. Do not repeat closed source trials, bypass
+the Manager lockscreen refusal, add model trials or create a manager/controller.
+Original running Manager startup/GUI and Hermes/Qwen same-connection refresh
+remain held with their existing owners and next actions; source reads do not
+clear those requirements.
+
 At 21:58 UTC on 14 October, the original Homebrew owner installed stable
 Skills Manager 1.42.0 at `/Applications/skills-manager.app`. Independent
 official release, exact cached DMG SHA256, native dry-run and installed strict
