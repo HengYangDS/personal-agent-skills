@@ -7,6 +7,58 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+The complete native fixture is now retired: all 280 unexposed cloned IDs were
+removed by the original Manager, both affected exact readers refuse, and the
+fixture library plus its native external namespace are absent. Exact no-follow
+cleanup removed 6,424 owned files and 303 directories (73,982,801 regular-file
+bytes); sibling identities are preserved and three native private files were
+handled by metadata only. Unique complete source/read/failure evidence and the
+69,358-byte prerequisite-bound native history remain in the linked receipt.
+Original `deno task fmt`, `check` and `test` pass; all 20 spacing regressions
+pass without including complete publisher Skills as formatting inputs.
+
+At 00:48 UTC on 14 October, two historical Hermes imports now contain complete
+current official stable v0.21.7 packages: the same IDs and physical directories
+for `ideation` and `merge-reconciler` now expose publisher names
+`creative-ideation` (29 files, 10,434-byte entry) and
+`agent-merge-conflict-arbiter` (two files, 7,629-byte entry). Full publisher bodies
+and modes match immutable commit `71d34bad1045610252eda02ee79549436896e784`;
+the only added adornment is the complete original root MIT notice. This is a
+current official replacement, not proof that the already complete predecessor
+was a damaged short card. Original Manager snapshot/reconciliation preserves
+all 280 IDs, the exact import source refs, 278 unaffected native rows, all
+current selections and 761 literal consumer links, including concurrent human
+or external Diagram Design deployments. No source binding, consumer config,
+model or service changed. Original Manager full reads and all 31 returned
+Hermes native file bodies independently agree. The unexposed original native
+snapshot journey accepted same-ID update, exact predecessor rollback, full
+restoration and withdrawal/refusal; warm running-user-session refresh and
+natural triggering remain unproved. [Complete replacement evidence](skill-stack-doctor/native-official-import-replacement-20261014.json)
+retains sources, complete failures, original commands, recovery and cleanup.
+
+The original inventory still distinguishes 263 Git, 14 import, one skills.sh
+and two local maintenance states; these are acquisition labels, not authorship.
+The sole skills.sh package is the author's `cathrynlavery/diagram-design`
+repository package; original no-force Git-source preview reports identical
+content, and its existing skills.sh updater is Git-based. It is now explicitly
+selected for Claude, Codex and Hermes by an external writer; preserve those
+choices. Hindsight and OpenMontage local entries come from their product-native
+installations, not workstation-original procedures. Exact recursive consumer
+link inspection found no broken links at 00:48 UTC; the four known Goose and
+SkillsGate App/home paths are absent. These selected checks do not prove global
+housekeeping. OCR's official current successor is the complete 21-file PDF
+package, which collides with the already selected OpenAI `pdf` name. Keep both
+sources unchanged pending the exact native identity disposition; a directory
+rename alone does not solve dispatch. MEMORY retains sole ownership of the
+Mem0/Episodic integrations and Hindsight source retirement.
+
+Serena's original `initial_instructions` now succeeds in this retained Codex
+consumer with no project active. A later `get_current_config` correctly refuses
+without an active project; no project was activated just for a status claim.
+The earlier `Transport closed` result remains historical failed evidence,
+not current universal reconnection or an explained recovery cause. Full
+MCP/Manager GUI/session and the other eight-outcome gaps remain open.
+
 The 14 October retrospective keeps the full eight-outcome goal active. Original
 Manager 1.41.0 distinguishes portable import metadata from runtime source refs.
 A materially different, content-identical native local import from the actual
@@ -32,15 +84,16 @@ this fixture. At 23:39:37 UTC on 13 October, original inventory observed 280 IDs
 263 Git / 14 import / one skills.sh / two local maintenance states and 732
 explicit pairs. These are dated observations, not authorship or useful-task
 counts; preserve external changes rather than restore the older 285-ID baseline.
-The newly observed Diagram Design package is library-only. The selected primary
+At that earlier observation, Diagram Design was library-only. The selected primary
 domain-modeling remains present; the removed imported duplicate is a distinct ID.
 
 Manager background library/search reads now work, but the exact detail click was
 refused; search and the original view were restored. Selected complete-body GUI
 acceptance remains open. Original current RepoWise overview reports 1,036 omitted
-tokens without an exposed recovery tool. After the Fleet-owned official Serena
-2.0.0 cutover, this current native `initial_instructions` call still returns
-`Transport closed`; installation is not current-consumer reconnection. Keep those
+tokens without an exposed recovery tool. After the earlier Fleet-owned official Serena
+2.0.0 cutover, the then-current native `initial_instructions` call returned
+`Transport closed`; that failed record is retained, and installation alone
+is not current-consumer reconnection. Keep those
 dependent claims open and preserve the existing Fleet, ETHOS and MEMORY writers.
 The [previous five-source repair](skill-stack-doctor/native-historical-five-notices-20261014.json)
 retains its 27 complete publisher files, six original notices, Jupyter maintenance
@@ -1819,6 +1872,44 @@ Compare against the actual incumbent under the same declared requirements. Use t
 5. Apply only the admitted operation through its existing owner; verify its exact effect, rollback and residue.
 
 A tied candidate does not justify migration. A candidate that clearly fixes a required failure can win without matching every optional incumbent feature. Existing installation lowers migration cost; it does not exempt the incumbent from the same hard requirements. The status quo also has failure, upkeep and opportunity costs.
+
+### Source and acquisition priority
+
+Publisher identity and the installation transport are separate. Apply this
+order to the actual task and consumer, not to a source-type label:
+
+1. Preserve an Agent/plugin/product-native Skill owner when it supplies the
+   required complete current capability. Update through that product's original
+   stable installation; do not fork its generated entry into another manager.
+2. For standalone Skills, prefer the author's official maintained repository
+   or official release with its exact package subpath, complete shared resources,
+   license/notices and stable revision. Keep original publisher content unchanged.
+3. Use official curated catalogs and skills.sh for discovery, then resolve the
+   actual publisher and complete versioned source. Neither download counts nor
+   a marketplace label prove official authorship. Original Manager updates both
+   Git and skills.sh sources through its Git path; do not reinstall for a label.
+4. Use this existing maintained distribution only for a demonstrated packaging,
+   necessary integration or continuity gap. Record the primary publisher and
+   reversible differences in existing lineage; it is not another official source.
+5. Keep genuine local integrations under their actual source owner. Treat import
+   as acquisition history, not local authorship or an automatic-update guarantee.
+   Replace obsolete imports with role-matched current official packages where
+   possible; disclose retained local semantics and unsupported tracking instead
+   of forcing source bindings or overwriting distinct capabilities.
+
+Check designated stable publisher releases independently of a pinned Manager
+revision. For untagged Skills, inspect the publisher's designated production
+branch and complete commit; do not infer that every branch tip is a stable
+release. Compare full procedures, helpers, references and effects when a name
+changes or capabilities merge. Preserve same IDs, explicit targets, stricter
+policies and full recovery before native update; acceptance includes complete
+reads and the exact affected consumer. Similar names alone are not equivalence.
+
+Keep one installed Manager and physical library. Repair owner-backed wrong
+references, unavailable resources and obsolete integrations; retire only exact
+superseded resources after current-consumer migration, evidence custody and
+verified rollback. Do not create another controller, scheduler, publisher
+mirror, blanket formatter or source-label migration.
 
 ### Hard requirements, limitations and optional benefits
 

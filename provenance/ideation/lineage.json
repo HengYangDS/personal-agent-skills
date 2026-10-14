@@ -1,0 +1,242 @@
+{
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "ideation",
+  "preserved_package_id": "1fb9a268-6bc0-449e-8881-4b102ddc7335",
+  "source_class": "Complete unmodified current official publisher replacement of human-imported historical Skill",
+  "publisher_repository": "https://github.com/NousResearch/hermes-agent",
+  "publisher_release": "v0.21.7",
+  "publisher_commit": "71d34bad1045610252eda02ee79549436896e784",
+  "publisher_path": "optional-skills/creative/creative-ideation",
+  "publisher_name": "creative-ideation",
+  "publisher_original_proven": true,
+  "independent_intellectual_originality_proven": false,
+  "publisher_manifest": {
+    "SKILL.md": {
+      "bytes": 10434,
+      "sha256": "b0b2a36387ecdf363550a341ee6941fe4fae0443564d730c0121a6a66114f36c",
+      "blob": "003f7f49781a6bb0a092315be1eb2ad19392e509",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/SKILL.md"
+    },
+    "references/anti-slop.md": {
+      "bytes": 7223,
+      "sha256": "796a13eb2261da541bc88e998107bde05051afe98d4593067014870ddbec4622",
+      "blob": "afad3470e32b30c11e1f63d9361270e76bfb2854",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/anti-slop.md"
+    },
+    "references/exercises.md": {
+      "bytes": 6069,
+      "sha256": "26d06abe06a0e9fc0777fdd1c94845bd7438d2085ebcf720b614cc4304193817",
+      "blob": "c958583cd6046df6f223847d43b699d2bd6671b0",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/exercises.md"
+    },
+    "references/full-prompt-library.md": {
+      "bytes": 8119,
+      "sha256": "2ff29d678fe05c5f4e3bf8cfa427fa388f04af1817820acde03d34d325ee403e",
+      "blob": "9ae0c4e5b9a446ce1ab44973f538dbd7cfc4c2d2",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/full-prompt-library.md"
+    },
+    "references/heuristics.md": {
+      "bytes": 5133,
+      "sha256": "77e4a4e6d84d46a2032dacafce7f3aac7c84369d0567573d3f543454791ac71d",
+      "blob": "48b32aba1c818161eb47bd6e94c80cc408ede294",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/heuristics.md"
+    },
+    "references/method-catalog.md": {
+      "bytes": 4932,
+      "sha256": "7e2c3ea7a665b34e869732cc9cbe1e3fb3bcaf2775925b764c1985af8375ffc8",
+      "blob": "5c797348847b602af21d4fdee49e801b5ffc53ca",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/method-catalog.md"
+    },
+    "references/methods/affinity-diagrams.md": {
+      "bytes": 4661,
+      "sha256": "530d23c4a5318081abdb02dd9a16cdccfb710f6ff3c59ca4c655103847ca1ee5",
+      "blob": "b9341c8922b7033d4ed77a210fc3191cc7f6bd25",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/affinity-diagrams.md"
+    },
+    "references/methods/analogy-and-blending.md": {
+      "bytes": 5330,
+      "sha256": "c4791856bd9cfa6cc466a7afd41a6d575e8ea891f37c3f82cc5615df6acc0d36",
+      "blob": "b4672f7f0f9b8f0df9a46aecf62d560136b9ed9b",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/analogy-and-blending.md"
+    },
+    "references/methods/biomimicry.md": {
+      "bytes": 4596,
+      "sha256": "858c03f00d012274ee1dd8ecb1dcbc3f0b863dfeffc81a5aee850a013ba6afb8",
+      "blob": "54b675982eda05dbcfe402c472a401c07fbc2adc",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/biomimicry.md"
+    },
+    "references/methods/chance-and-remix.md": {
+      "bytes": 3839,
+      "sha256": "9598c9f6ebafdfa23c4066b50b6fb9ebe2c45867786095b7775d8b5e52163c94",
+      "blob": "873a38d76a71b472f2b211518b01b66b43222598",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/chance-and-remix.md"
+    },
+    "references/methods/compression-progress.md": {
+      "bytes": 3024,
+      "sha256": "bd4950f559d03ef2a225adc73cf6452acfc3d8863e41cf82ecf518aae26c29f0",
+      "blob": "043fa36cd4e80f0a31df39f7f9a716a2948fdb95",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/compression-progress.md"
+    },
+    "references/methods/creative-discipline.md": {
+      "bytes": 5057,
+      "sha256": "c9bb83348fd90b1315c5d78bbbe4f18d30b3c1b8378037588442cb38404fa77d",
+      "blob": "1dd8e04285f4f1a11e5eb686a5b5607ec261acdb",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/creative-discipline.md"
+    },
+    "references/methods/defamiliarization.md": {
+      "bytes": 4180,
+      "sha256": "588095139e2d48ab2c1af5af74676aca0bfc922f2d294c69dcb7c8351b3f8878",
+      "blob": "59b14220ee630bea6370b217c87312f1d43d1016",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/defamiliarization.md"
+    },
+    "references/methods/derive-and-mapping.md": {
+      "bytes": 4298,
+      "sha256": "16b88dee7743896616c4e81aa24cb736a4b85597f2527bc1094914d16108e354",
+      "blob": "3257aff71216a84930df317a74a89e3ecd745b7f",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/derive-and-mapping.md"
+    },
+    "references/methods/first-principles.md": {
+      "bytes": 4234,
+      "sha256": "a16641171d7c2f2174f11ebb265a62d05e4872f41fb0165d8b59b5652c82a071",
+      "blob": "8ab64874cc5141451414d5ace9950b603801ebb3",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/first-principles.md"
+    },
+    "references/methods/jobs-to-be-done.md": {
+      "bytes": 4014,
+      "sha256": "35572cbcb92f3281ee066821dede7d968b319be5c9c51a842f8852efa63adf27",
+      "blob": "af467b7f78279d93f69794f585f0db6a4bca9905",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/jobs-to-be-done.md"
+    },
+    "references/methods/lateral-provocations.md": {
+      "bytes": 3780,
+      "sha256": "de8149d9e88b0caf2fed9204fdabf5aded1fca374820a79bc21e228a1be01f8f",
+      "blob": "9fbb9deda0ec53ff8bcac06f947d40e2dad4ee3e",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/lateral-provocations.md"
+    },
+    "references/methods/leverage-points.md": {
+      "bytes": 4674,
+      "sha256": "64843a765d197451c5a6b914f27ae96e1332df6196d39b52298f62609c5c3cbd",
+      "blob": "f3c003914b00f026c8db527bd0532bf421415538",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/leverage-points.md"
+    },
+    "references/methods/oblique-strategies.md": {
+      "bytes": 2916,
+      "sha256": "4dfeb8b6fe9440c6432c77d8c14a680a4494fd42e8732269e18515e0b26d163a",
+      "blob": "c2e7f772154303146ceddc6941e2fdc2463b945f",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/oblique-strategies.md"
+    },
+    "references/methods/oulipo.md": {
+      "bytes": 3313,
+      "sha256": "939f40ca502fb462a63609ef98f8cf484b96dd57ba380cfbbd5eb4eac36eb946",
+      "blob": "502ace54dd86af486fe606c9a424612a5527adfc",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/oulipo.md"
+    },
+    "references/methods/pataphysics.md": {
+      "bytes": 3934,
+      "sha256": "23440de3e5a336154c24c002a66238cd1ddce166675a479a56d505c1e157af1a",
+      "blob": "ff652a803ce08bb6f14656d51073d226d480b233",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/pataphysics.md"
+    },
+    "references/methods/pattern-languages.md": {
+      "bytes": 4608,
+      "sha256": "4337612cae61449b33a09417dffb4f078437c034d018d70d0bce94191a9c6040",
+      "blob": "a902cf697aeb09564b4d72b65a255b9e92b17571",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/pattern-languages.md"
+    },
+    "references/methods/polya.md": {
+      "bytes": 3572,
+      "sha256": "3d2cc6a75fac4cb488ddfbf8c895d7545fe7847f8f7ee6f58e4d44e5f99bcb33",
+      "blob": "837c2728877a048e263363644ba7335c2720ce07",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/polya.md"
+    },
+    "references/methods/premortem-and-inversion.md": {
+      "bytes": 3756,
+      "sha256": "188f1897e66276942bfadd0c54b1821b867487ff60ee9265583bbd439497a71f",
+      "blob": "44f65f2631b45fa8df18b46a5a7609c7a0c3a8bd",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/premortem-and-inversion.md"
+    },
+    "references/methods/scamper.md": {
+      "bytes": 3575,
+      "sha256": "73ab6700be4c46723a9a0d74845ce3f7ea0f722b476046ce440481790ec0cc6b",
+      "blob": "1c9295db598436e2759f6570deaf5d67324cf38d",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/scamper.md"
+    },
+    "references/methods/story-skeletons.md": {
+      "bytes": 6211,
+      "sha256": "17925ac3f62ecb730561bf118a0c2e55d509cc4c8ec85394b51506435bf73881",
+      "blob": "df82d970914ef327e8faf1e9247c3700fc941f4b",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/story-skeletons.md"
+    },
+    "references/methods/triz-principles.md": {
+      "bytes": 6021,
+      "sha256": "a4c877bc84f5fec2318c7a4929b86dbf1e48186d9510aff2e9a103ba9198c7a7",
+      "blob": "bcbb3d4bd1237751d87c2853d018d1c56c23355c",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/triz-principles.md"
+    },
+    "references/methods/volume-generation.md": {
+      "bytes": 3909,
+      "sha256": "605a9b158a5d7f6305d61c7c14f50584e87b8201749492256c8e3d352c35e06c",
+      "blob": "0b822d4e4cd8b4a06aefad120de4b34b2c067445",
+      "git_mode": "100644",
+      "publisher_path": "optional-skills/creative/creative-ideation/references/methods/volume-generation.md"
+    },
+    "LICENSE": {
+      "bytes": 1070,
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "blob": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "git_mode": "100644",
+      "publisher_path": "LICENSE"
+    }
+  },
+  "historical_predecessor": {
+    "publisher_commit": "801a26c01490e2001528abab212c127c3a125b15",
+    "publisher_path": "skills/creative/creative-ideation",
+    "complete_original": "original-import",
+    "source_renamed": true,
+    "not_short_card_damage": true
+  },
+  "only_package_adornment": "Exact complete original publisher root MIT notice included without editing publisher text",
+  "current_native_maintenance": {
+    "source_type": "import",
+    "source_ref_boundary": "Resolve current actual physical package on destination; preserved live runtime import ref. Do not copy host absolute paths into portable behavior.",
+    "selected_consumers": [
+      "hermes"
+    ],
+    "source_binding_changed": false,
+    "automatic_primary_upstream_update_proven": false
+  },
+  "acceptance_receipt": "../skill-stack-doctor/native-official-import-replacement-20261014.json",
+  "complete_publisher_text_not_formatted": true,
+  "unproved": [
+    "Current warm Hermes user-session content refresh and natural triggering",
+    "Exact non-null central-self import source ref recovery after a Git binding transition"
+  ],
+  "whole_goal_complete": false
+}
