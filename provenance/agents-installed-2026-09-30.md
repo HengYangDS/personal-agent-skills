@@ -421,26 +421,25 @@ eight outcome sections and evaluation/primary-backup contract below are unchange
 
 ## Facts
 
-Skills/library observations were refreshed on 13 October local time through the installed original resolver and native
+Skills/library observations were refreshed on 14 October UTC through the installed original resolver and native
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                                      | Acceptance limit                                                                             |
-| ------------------- | --------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library               | An available CLI or link is not a loaded task or current GUI proof.                          |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                  | Its parent and external-state namespace are not the resolver's package root.                 |
-| Sources             | 285 package rows: 259 Git, 24 imports and two local bindings                | Import ownership is confirmed; acquisition does not prove original authorship or admission.  |
-| Explicit deployment | 736 pairs across 17 consumers; 759 distinct literal links; 56 Agent records | Startup backfill is not a new human choice or loaded-task proof.                             |
-| Maintained source   | 235 package directories and 1,689 complete regular package files            | This checkout owns selected complete sources/provenance, not another installer.              |
-| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                      | Configured workloads do not prove complete semantics, consent or running-user withdrawal.    |
-| Native backup       | Original native snapshot `03820511e5f8203355f14c13988a885b82c4e977`         | All 2,962 remote leaves and 55 selected/changed complete bodies verified; not live failover. |
+| Subject             | Current observed scope                                                       | Acceptance limit                                                                          |
+| ------------------- | ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library                | An available CLI or link is not a loaded task or current GUI proof.                       |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                   | Its parent and external-state namespace are not the resolver's package root.              |
+| Sources             | 276 package rows: 263 Git, one skills.sh, ten imports and two local bindings | 239 Git rows use this maintained distribution, not a direct author binding.               |
+| Explicit deployment | 735 pairs across 16 consumers; 761 preserved literal links; 56 Agent records | Links include compatibility references; they are not loaded-task proof.                   |
+| Maintained source   | 245 package directories and 1,758 complete regular package files             | This checkout owns selected complete sources/provenance, not another installer.           |
+| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                       | Configured workloads do not prove complete semantics, consent or running-user withdrawal. |
+| Native backup       | Original native snapshot `41b7337271a1c6d35ad1148691a1e6f4e23d115c`          | All 3,076 remote leaves and four affected complete bodies verified; not live failover.    |
 
 The two separately owned local bindings are the original Hindsight and OpenMontage
 packages, not local inventions. 107 of the 131 manual imports have qualified
 complete maintained Git distributions/notices, now including Baoyu.
-The remaining 24 imports are not automatically damaged or locally authored.
-Thirteen native startup-adopted
-targets retain their recorded historical import paths; a central-self import
+The ten remaining imports are not automatically damaged or locally authored.
+Native startup-adopted targets retain their recorded historical import paths; a central-self import
 reference does not establish upstream ancestry. Preserve complete publisher resources,
 references, notices, modes and exact package IDs. Do not format publisher Skills
 or turn complete procedures into short cards.
@@ -456,7 +455,7 @@ permissions to clear an inventory row.
 
 All eight groups below remain the completion contract. A supported-interface,
 authentication or ownership hold stops only its dependent effects. Next owner
-review is 13 October UTC at the next safe active-work boundary; it is neither a schedule
+review is 14 October UTC at the next safe active-work boundary; it is neither a schedule
 nor deletion authority. Existing issue-specific later review conditions remain.
 
 1. Freeze accepted unchanged inputs and closed trial budgets.
@@ -532,6 +531,36 @@ operation with the exact live rollback contract before changing these bindings;
 do not replay self-copy, remove/reinstall live IDs or edit the database. Advance
 independent useful-consumer acceptance. Review at the next safe active-work
 boundary on 14 October UTC, not through a scheduler.
+
+#### Complete original English writing source
+
+The [original-source restoration receipt](skill-stack-doctor/native-writing-official-restoration-20261014.json)
+qualifies the complete two-file `obra/the-elements-of-style` package at observed
+commit `05fc4f0d2b97b7c042dd9949ad658568e4a1324e`. The native selected ref remains
+the author's `main`, not an invented immutable pin. Original same-ID update and
+no-force author binding preserve all 276 IDs, 735 explicit pairs and 761 recorded
+literal link targets/inodes; all 275 unaffected package rows/files/modes/owners
+are unchanged. The unnecessary host overlay and unreferenced copied parent
+`package.json` are retired. The original Public Domain guide and parent
+declaration/history remain complete; required MIT/Apache notices elsewhere are
+not cleanup targets.
+
+The current Codex entry/guide read and original Hermes complete reader return
+the full 2,211-byte entry and 71,024-byte guide. Original isolated update, source
+rollback, withdrawal, refusal and full restoration passed. Complete public
+commands, failures and preimages are retained with the verified native fixture
+Git-history bundle. Claude 2.1.299 metadata does not qualify a supported new
+reader; six closed no-model preflights stay closed. Claude current full reading,
+Manager detail GUI, warm-user refresh and natural triggering remain unproved.
+Root natively retired the zero-deployment fixture and verified exact-ID refusal.
+The exact fixture namespace and scratch are absent after no-holder/no-follow
+cleanup; complete unique public evidence and Git history remain in provenance.
+Signed publication/readback is the final source-batch check; the full eight-outcome
+goal remains active. Review dependent readers on 16 October UTC or a materially
+relevant supported upstream change, without new sessions, grants or wrappers.
+The original native auto-backup's exact remote commit, complete 3,076-leaf tree
+and four affected full bodies match current local source and modes. Device
+identity is preserved; no redundant push or backup rewrite was necessary.
 
 ### Useful selected native Skills and triggering
 
