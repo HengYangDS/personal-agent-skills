@@ -429,7 +429,7 @@ Resolve volatile state again before a changed operation.
 | ------------------- | ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library                | An available CLI or link is not a loaded task or current GUI proof.                       |
 | Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                   | Its parent and external-state namespace are not the resolver's package root.              |
-| Sources             | 276 package rows: 263 Git, one skills.sh, ten imports and two local bindings | 239 Git rows use this maintained distribution, not a direct author binding.               |
+| Sources             | 276 package rows: 263 Git, one skills.sh, ten imports and two local bindings | 238 Git rows use this maintained distribution, not a direct author binding.               |
 | Explicit deployment | 735 pairs across 16 consumers; 761 preserved literal links; 56 Agent records | Links include compatibility references; they are not loaded-task proof.                   |
 | Maintained source   | 245 package directories and 1,758 complete regular package files             | This checkout owns selected complete sources/provenance, not another installer.           |
 | MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                       | Configured workloads do not prove complete semantics, consent or running-user withdrawal. |
@@ -566,6 +566,50 @@ relevant supported upstream change, without new sessions, grants or wrappers.
 The original native auto-backup's exact remote commit, complete 3,076-leaf tree
 and four affected full bodies match current local source and modes. Device
 identity is preserved; no redundant push or backup rewrite was necessary.
+
+#### Complete original canvas source and direct publisher tracking
+
+At 08:08 UTC on 14 October, the original Manager restored complete unchanged
+Anthropic `canvas-design` at observed main commit
+`dbd4588f9e1033efb41dad4bef2f7947c8993d44` and bound it directly to the author
+repository. Main remains the native selected branch, not an invented immutable
+pin; no published stable release exists at this verification. All 83 original
+files, 54 fonts and 27 font-license texts remain complete and mode-identical.
+The entry is 11,939 bytes; the package is 5,554,003 bytes. The nonessential host
+insertion and its active patch are retired, with the exact preimage retained in
+Git and the [complete native receipt](skill-stack-doctor/native-canvas-official-restoration-20261014.json).
+
+Original same-ID baseline binding, update and no-force author-source transaction
+preserve all 276 IDs, 735 explicit pairs, the Claude/Codex/Hermes choices and all
+recorded literal links. All 275 unaffected package files, modes, owners and
+source rows remain equal. Original Manager `show.markdown`, the current Codex
+complete entry read and original Hermes `skill_view(preprocess=False)` return
+the full current entry. No current Claude, warm GUI or natural-trigger claim is
+made; those original dependent acceptance boundaries remain open.
+
+The isolated original lifecycle qualified actual Git-to-Git source/body rollback,
+withdrawal, exact-ID refusal and complete same-ID restoration. A local-source
+snapshot cannot by itself restore the local path after a Git rebind because its
+public local ref is null; that failed boundary remains in the receipt. The actual
+live predecessor is Git-backed and its source/body rollback is qualified. Caller
+shape/precondition failures are preserved rather than attributed to the vendor.
+The verified 2,595,462-byte public native-history bundle retains all trial history.
+Exact no-follow cleanup removed 347 owned files and 137 directories; the fixture
+namespace and work root are absent, sibling identities are unchanged and two
+private native files were retired using metadata only. Required unique public
+receipts and historical recovery remain under their existing owners.
+
+The recovery map preserves every unaffected choice and replaces only this source
+row and its capture time. Current native source labels remain 263 Git, ten import,
+one skills.sh and two local; 238 Git rows still use this maintained distribution.
+The native auto-backup at `1d7817fb09ed698ffb94417eb5de9ca63a9d1e95` is already
+published: all 3,076 tree leaves and four complete affected bodies match local
+bytes and modes. The original device identity is unchanged and no redundant
+push was needed. Original stable Prettier 3.9.10 fix/check and all 20 native tests
+pass without formatting publisher inputs. Source signed publication/readback
+remains the bounded closeout action; the other eight-outcome acceptance gaps
+remain open under their existing owners. Review at the next safe active-work
+boundary on 14 October UTC, not by a scheduler or an unchanged closed trial.
 
 ### Useful selected native Skills and triggering
 
