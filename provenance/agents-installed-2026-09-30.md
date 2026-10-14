@@ -7,6 +7,41 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 02:02 UTC on 14 October, original Manager 1.41.0 retired four undeployed
+obsolete Hermes imports: `hermes-config-optimizations-offline`, `hermes-frontend`,
+`hermes-frontend-setup` and `hermes-setup-fix`. Complete original entries and all
+11 reference/source files were read before the decision. The old setup package
+names unsupported installation flags, misstates current `config get` support
+and recommends direct mutation of a managed environment; the other entries
+include unsupported surface assumptions and conflicting generic configuration.
+Original current `pm`, `setup` and `config` help qualified the native alternatives.
+No package command, configuration, model, credential or user session was changed.
+
+Current native state is 276 IDs: 263 Git, 10 import, one skills.sh and two
+product-owned local bindings. All 276 unaffected package manifests, modes,
+literal resource links and source/consumer choices remain equal; all 735 explicit
+deployment pairs survive. Exact Manager ID/name reads and original Hermes
+`skill_view(preprocess=False)` refuse the four retired entries. Original archive
+preimages preserve all 11 complete files and restrictive modes; the native
+backup retains historical originals. The current recovery map now projects
+the exact 276 active IDs and preserves previously absent rows as nonautomatic
+historical recovery rather than recreating retired entries. Original native
+backup `7e47df3eb02fc43d8b2f09a4bad30ff6fc6a0c57` is pushed; all 3,077 remote
+leaves and the complete changed recovery-map body agree.
+
+The isolated four-ID original Manager journey qualified full-body same-ID
+removal/refusal/tagged restoration and exact source-path/mode reinstatement.
+Snapshot import refs are null; original same-ID local binding restores the
+source path but changes the maintenance label to local. Exact import-label
+reinstatement is not claimed. Complete unique fixture history is retained in
+the 12,740-byte verified bundle. [Complete retirement and recovery evidence](skill-stack-doctor/native-obsolete-hermes-import-retirement-20261014.json)
+records the exact source/native operation, preimages, limits and housekeeping.
+Exact no-follow cleanup removed 65 owned files and 59 directories (2,640,410
+regular-file bytes); both fixture/work and native namespace roots are absent,
+sibling identities are preserved and three private native files were handled
+by metadata only. No disposable fixture state remains from this batch.
+Warm running-user-session GUI refresh and the full eight outcomes remain open.
+
 The complete native fixture is now retired: all 280 unexposed cloned IDs were
 removed by the original Manager, both affected exact readers refuse, and the
 fixture library plus its native external namespace are absent. Exact no-follow
@@ -36,8 +71,9 @@ restoration and withdrawal/refusal; warm running-user-session refresh and
 natural triggering remain unproved. [Complete replacement evidence](skill-stack-doctor/native-official-import-replacement-20261014.json)
 retains sources, complete failures, original commands, recovery and cleanup.
 
-The original inventory still distinguishes 263 Git, 14 import, one skills.sh
-and two local maintenance states; these are acquisition labels, not authorship.
+Before the four-entry retirement, the 00:48 UTC inventory distinguished 263 Git,
+14 import, one skills.sh and two local maintenance states; these are acquisition
+labels, not authorship. The current counts are in the checkpoint above.
 The sole skills.sh package is the author's `cathrynlavery/diagram-design`
 repository package; original no-force Git-source preview reports identical
 content, and its existing skills.sh updater is Git-based. It is now explicitly
