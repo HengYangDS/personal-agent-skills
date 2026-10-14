@@ -1878,6 +1878,12 @@ A tied candidate does not justify migration. A candidate that clearly fixes a re
 Publisher identity and the installation transport are separate. Apply this
 order to the actual task and consumer, not to a source-type label:
 
+The original Manager records acquisition syntax: a Git URL or `.git` reference
+is `git`; `owner/repo[/skill]` or `owner/repo@skill` is `skillssh`, displayed as
+skills.sh. Both use repository-backed updates. Neither label establishes
+publisher authenticity, source currency or complete content. In particular,
+a Git binding to this maintained distribution is not a direct author binding.
+
 1. Preserve an Agent/plugin/product-native Skill owner when it supplies the
    required complete current capability. Update through that product's original
    stable installation; do not fork its generated entry into another manager.
@@ -1896,6 +1902,16 @@ order to the actual task and consumer, not to a source-type label:
    Replace obsolete imports with role-matched current official packages where
    possible; disclose retained local semantics and unsupported tracking instead
    of forcing source bindings or overwriting distinct capabilities.
+
+For new standalone packages, default to the verified author's official Git or
+release source with its exact package subpath and selected stable revision,
+through the original Manager. Use skills.sh for discovery and author-source
+resolution, or a demonstrated native acquisition advantage. An existing
+skills.sh binding that supplies the same complete official package is valid;
+do not reinstall, duplicate or relabel it merely for consistency. Migrate a
+wrong or downstream binding only after complete source/notice/mode comparison
+and qualified same-ID update, withdrawal/refusal, restoration and rollback.
+Retained adaptations keep their actual maintenance owner and reversible lineage.
 
 Check designated stable publisher releases independently of a pinned Manager
 revision. For untagged Skills, inspect the publisher's designated production
