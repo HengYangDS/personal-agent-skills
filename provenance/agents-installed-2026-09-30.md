@@ -7,6 +7,32 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 19:43 UTC on 14 October, `security-ownership-map` returned to the complete
+unmodified eight-file OpenAI original, production commit
+`49f948faa9258a0c61caceaf225e179651397431`. Original Manager now tracks the
+author directly on `main`, at `skills/.curated/security-ownership-map`; the
+8,736-byte entry, four original scripts, reference and Apache-2.0 notice are
+unchanged publisher bytes. Same ID and Claude/Codex/Hermes choices survive;
+276 unaffected package rows/bytes/modes/owners and 730 recorded links match.
+Full Manager and original Hermes reads and all three literal consumer packages
+match. The original scripts completed a bounded current-repository graph task
+with Python 3.12.15 and hash-checked NetworkX 3.7 in an owned temporary uv
+runtime. A bounded file query and native missing-input refusals passed; only
+aggregate counts remain, and all raw identity-bearing outputs were removed.
+The unexposed original same-ID update, Git source/body rollback, withdrawal,
+read refusal and complete restoration passed. Redundant host-document policy
+is retired; global rules, actual permissions and explicit invocation arguments
+retain their own boundaries. [Complete native evidence](skill-stack-doctor/native-security-official-restoration-20261015.json)
+retains public sources and actual failures, including a caller control corrected
+because Git properly discovered the parent repository. Original native backup `5454eeda08e1ec4a14763f1c16503baa1f667730` now
+matches all 3,084 remote leaves/modes and ten complete affected/package bodies.
+The verified 29,988-byte native fixture history bundle preserves source/body
+rollback. Declared original formatter/check/test and diff checks passed.
+Signed source publication and manifest-qualified fixture/environment cleanup
+are being closed in this batch. The two
+other OpenAI adaptations remain unclosed. No model-task advantage, natural
+triggering, active-user-session refresh or complete GUI acceptance is inferred.
+
 At 18:19 UTC on 14 October, complete official OpenAI `cli-creator` replaced
 its redundant host-source insertions through original Manager 1.41.0. All four
 publisher files and the Apache-2.0 notice match production `main` commit
