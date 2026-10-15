@@ -36,6 +36,13 @@ the original forge API returned EOF and the distinct native Git readback
 returned `SSL_ERROR_SYSCALL`. Neither failed operation is looped or treated as
 an authentication hold. Exact disposable cleanup follows signed local Git
 custody of complete evidence; remote acceptance remains required separately.
+At 04:04 UTC, complete evidence has signed local Git custody and exact
+no-follow housekeeping removed 28 verified disposable regular files and ten
+empty directories, releasing 676,187 bytes. The work root is absent; its parent
+identity remains. Source publication/readback is not called closed: the complete
+remote body check still depends on material transport recovery. No private
+stores, Agent sessions or publisher sources were read, reset or formatted for
+cleanup. The original native 20 spacing regressions and exact staged scan pass.
 
 The MCP installation premise also changed: exact current Homebrew, PATH,
 system/user App and process metadata contain no ToolHive installation or

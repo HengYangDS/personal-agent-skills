@@ -376,7 +376,7 @@
   "housekeeping": {
     "work_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-manager142-gui-20261015",
     "preserve_unique_public_evidence_in_this_receipt": true,
-    "work_root_cleanup_pending": true,
+    "work_root_cleanup_pending": false,
     "removal_requires_exact_no_follow_manifest_and_verified_publication": false,
     "empty_native_readback_stage": {
       "root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-manager142-gui-20261015/source-remote-object-readback.git",
@@ -420,7 +420,20 @@
       "preserved_sibling_metadata": {}
     },
     "removal_requires_exact_no_follow_manifest_and_complete_signed_local_Git_custody": true,
-    "reason_remote_readback_is_not_local_disposable_stage_gate": "All unique complete public evidence is preserved at the existing signed local Git owner. Native remote transport failure is retained and full remote acceptance remains incomplete; scratch and an empty generated readback repository are not recovery authority or a reason to leave duplicated disposable state."
+    "reason_remote_readback_is_not_local_disposable_stage_gate": "All unique complete public evidence is preserved at the existing signed local Git owner. Native remote transport failure is retained and full remote acceptance remains incomplete; scratch and an empty generated readback repository are not recovery authority or a reason to leave duplicated disposable state.",
+    "accepted": {
+      "at_utc": "2026-10-15T04:04:45.564237+00:00",
+      "complete_signed_local_custody_commit": "83fcf078de519c8902253734bd163c09364337be",
+      "exact_manifest_qualified_regular_files_removed": 28,
+      "exact_empty_directories_removed": 10,
+      "regular_file_bytes_released": 676187,
+      "root_absent": true,
+      "parent_inode_preserved": true,
+      "foreign_or_sibling_state_changed": false,
+      "private_stores_read_or_hashed": false,
+      "App_or_consumer_session_restarted": false,
+      "full_remote_readback_still_unqualified": true
+    }
   },
   "whole_eight_outcome_goal_complete": false,
   "active_execution_retrospective": {
