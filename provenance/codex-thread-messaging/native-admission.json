@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "subject": "Local Claude-to-Codex existing-thread messaging admission",
+  "started_at_utc": "2026-10-15T12:01:44.299Z",
+  "input_path": "/private/tmp/claude-501/codex-thread-messaging-skill",
+  "source_root": "/Users/yheng/projects/personal-agent-skills",
+  "physical_library": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+  "consumer_choice": [
+    "claude_code"
+  ],
+  "original_manifest": [
+    {
+      "path": "SKILL.md",
+      "kind": "file",
+      "mode": 420,
+      "bytes": 4385,
+      "sha256": "1e3225ecd1e738d1838a8c566c1ae0276c361e95db06c218be7f25b4a759db0d",
+      "git_blob": "d8fe73b820b82783175fcbca38a9921a1d223856"
+    },
+    {
+      "path": "scripts",
+      "kind": "directory",
+      "mode": 493
+    },
+    {
+      "path": "scripts/read_codex_thread.py",
+      "kind": "file",
+      "mode": 420,
+      "bytes": 6283,
+      "sha256": "8b9541ecd3eed7c143bcf9aae60036e8c2714cd82b75fbf9799188e4b80694ac",
+      "git_blob": "dfaef3591cf11eabc43b26ebf6bc5197f1ba4194"
+    }
+  ],
+  "repository_preflight": {
+    "head": "e840928aae6e3bf2f682f3c33e89c7374bd06250",
+    "status": "",
+    "handoff_claim": "main has 3afec5e and staged changes",
+    "observed": "e840928; clean; ahead 3",
+    "handoff_claim_is_stale": true
+  },
+  "author_claim": "Sender reports local original creation today; exclusive originality is not independently proved",
+  "commands": [],
+  "scope": {
+    "Claude_only": true,
+    "no_Codex_or_Hermes_deployment": true,
+    "no_send_to_other_threads_without_human_authorization": true,
+    "no_vendor_source_patch": true,
+    "no_model_change": true,
+    "no_user_session_restart": true,
+    "no_secret_read": true
+  },
+  "protocol_docs": {
+    "url": "https://learn.chatgpt.com/docs/app-server#api-overview",
+    "verified_original_CLI": "codex-cli 0.162.1",
+    "queue_original_command_present": true,
+    "thread_read_and_items_list_documented": true
+  },
+  "review_findings": [
+    "Submitted helper clips every message to 3000 characters despite full reply need",
+    "Submitted helper exits zero for no-wait delivered marker even with no agent reply",
+    "Commentary-only after the marker is treated as completed reply",
+    "Failed initialization can leak the owned app-server/timer; per-request 120 second timer can outlive total --wait deadline",
+    "No explicit human authorization before queue; private transcript-wide search and inbox-socket bypass are not required native behavior"
+  ],
+  "baseline_native_meta": {
+    "exit_code": 0,
+    "stdout": "{\"id\": \"019f746f-26be-7f11-965a-4f75e4a8e257\", \"name\": \"[专题] SKILLS\", \"preview\": \"盘点本机 SKILLS 完整情况以及涉及到的仓库\", \"cwd\": \"/Users/yheng\", \"source\": \"vscode\"}\n",
+    "stderr": ""
+  },
+  "original_pending_reply_probe": {
+    "exit_code": 0,
+    "printed_phase_headers": [
+      "--- user  19:46:43 (1444 chars)",
+      "--- agent commentary 19:47:04 (79 chars)",
+      "--- agent commentary 20:03:55 (125 chars)"
+    ],
+    "contains_agent_final": false,
+    "printed_stdout_bytes": 3128,
+    "correlated_reply_marker_present": true,
+    "scope": "Current root thread only; transcript bodies were not saved or indexed"
+  },
+  "focused_tests": {
+    "command": "python3.12 -I -B tests/codex_thread_messaging_test.py",
+    "exit": 0,
+    "stdout": "",
+    "stderr": "test_complete_long_unicode_final_without_tool_or_commentary_output (__main__.ReaderTests.test_complete_long_unicode_final_without_tool_or_commentary_output) ... ok\ntest_delivered_commentary_is_pending_even_without_wait (__main__.ReaderTests.test_delivered_commentary_is_pending_even_without_wait) ... ok\ntest_inflight_read_respects_total_wait_deadline (__main__.ReaderTests.test_inflight_read_respects_total_wait_deadline) ... ok\ntest_initialization_close_bad_json_and_hang_always_reap_child (__main__.ReaderTests.test_initialization_close_bad_json_and_hang_always_reap_child) ... ok\ntest_invalid_id_and_arguments_do_not_start_app_server (__main__.ReaderTests.test_invalid_id_and_arguments_do_not_start_app_server) ... ok\ntest_malformed_schema_and_repeated_cursor_fail_closed (__main__.ReaderTests.test_malformed_schema_and_repeated_cursor_fail_closed) ... ok\ntest_metadata_uses_only_thread_read_and_identity_fields (__main__.ReaderTests.test_metadata_uses_only_thread_read_and_identity_fields) ... ok\ntest_missing_marker_is_window_qualified_not_success (__main__.ReaderTests.test_missing_marker_is_window_qualified_not_success) ... ok\ntest_pagination_same_turn_latest_marked_user_and_exact_tokens (__main__.ReaderTests.test_pagination_same_turn_latest_marked_user_and_exact_tokens) ... ok\ntest_partial_unknown_and_unrelated_final_are_not_completion (__main__.ReaderTests.test_partial_unknown_and_unrelated_final_are_not_completion) ... ok\ntest_stale_reply_does_not_qualify_latest_ask (__main__.ReaderTests.test_stale_reply_does_not_qualify_latest_ask) ... ok\ntest_wait_reuses_one_connection_and_stops_at_correlated_final (__main__.ReaderTests.test_wait_reuses_one_connection_and_stops_at_correlated_final) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.419s\n\nOK\n",
+    "python": "Python 3.12.15",
+    "no_model_or_user_thread": true
+  },
+  "corrected_native_readonly_controls": [
+    {
+      "label": "identity",
+      "exit": 0,
+      "stderr": "",
+      "identity": {
+        "id": "019f746f-26be-7f11-965a-4f75e4a8e257",
+        "name": "[专题] SKILLS",
+        "preview": "盘点本机 SKILLS 完整情况以及涉及到的仓库",
+        "cwd": "/Users/yheng",
+        "source": "vscode"
+      },
+      "stdout_bytes": 188,
+      "secret_or_tool_output_saved": false
+    },
+    {
+      "label": "delivered_commentary_pending",
+      "exit": 2,
+      "stderr": "marked message delivered; no matching final_answer yet\n",
+      "stdout_bytes": 0,
+      "secret_or_tool_output_saved": false
+    },
+    {
+      "label": "missing_marker_window",
+      "exit": 3,
+      "stderr": "marker not found in the inspected 1-page window\n",
+      "stdout_bytes": 0,
+      "secret_or_tool_output_saved": false
+    }
+  ],
+  "current_source_manifest": [
+    {
+      "path": "SKILL.md",
+      "kind": "file",
+      "mode": 420,
+      "bytes": 5861,
+      "sha256": "a5dde672fd4c666fe59b62d25cbe9ba2a4dd9740865ec94499fa66e4fe56e904",
+      "git_blob": "103c75433ff0c2141c9ffd2b04365b3f23e44bd3"
+    },
+    {
+      "path": "scripts",
+      "kind": "directory",
+      "mode": 493
+    },
+    {
+      "path": "scripts/read_codex_thread.py",
+      "kind": "file",
+      "mode": 420,
+      "bytes": 11856,
+      "sha256": "435e5fc209495cf2e65e48cac0f7f616a9defa3cfb9e84aa648b15798b4d44d9",
+      "git_blob": "393497c968e815bebc07c9dcf6df687355584c5b"
+    }
+  ],
+  "acceptance_limits": {
+    "native_positive_final": "No qualifying marked historical final located in the bounded current-thread window; deterministic official-shape positive controls pass. Sender-reported queue results remain attributed claims.",
+    "warm_Claude_user_session": "Not restarted or changed; no model-quality or natural-triggering claim.",
+    "cross_host": "Not tested",
+    "Windows": "Not tested",
+    "license": "No external license supplied or inferred; user-authorized local maintenance and publication only."
+  }
+}

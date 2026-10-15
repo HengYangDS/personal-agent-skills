@@ -1,0 +1,240 @@
+"""Focused public-fixture tests; no user thread, credentials or model calls."""
+
+from __future__ import annotations
+
+import contextlib
+import importlib.util
+import io
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import time
+import unittest
+from unittest.mock import patch
+
+
+SCRIPT = (
+    Path(__file__).resolve().parents[1]
+    / "skills/codex-thread-messaging/scripts/read_codex_thread.py"
+)
+SPEC = importlib.util.spec_from_file_location("thread_reader", SCRIPT)
+READER = importlib.util.module_from_spec(SPEC)
+sys.modules[SPEC.name] = READER
+SPEC.loader.exec_module(READER)
+THREAD = "00000000-0000-4000-8000-000000000001"
+MARKER = "public-fixture-1"
+ORIGINAL_POPEN = subprocess.Popen
+
+
+def entry(role: str, text: str, phase: str | None = None, turn: str = "turn-1") -> dict:
+    item = {"id": "fixture", "type": role + "Message"}
+    if role == "user":
+        item["content"] = [{"type": "text", "text": text}]
+    else:
+        item.update({"text": text, "phase": phase})
+    return {"item": item, "turnId": turn}
+
+
+ASK = entry("user", f"[msg:{MARKER}] public question")
+COMMENTARY = entry("agent", f"[re:{MARKER}] still working", "commentary")
+FINAL = entry("agent", f"[re:{MARKER}] finished", "final_answer")
+
+
+class Pages:
+    def __init__(self, pages: list[dict]) -> None:
+        self.pages = iter(pages)
+        self.calls: list[tuple[str, dict]] = []
+
+    def call(self, method: str, params: dict) -> dict:
+        self.calls.append((method, params))
+        return next(self.pages)
+
+
+class ReaderTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.children: list[subprocess.Popen] = []
+
+    def tearDown(self) -> None:
+        for child in self.children:
+            self.assertIsNotNone(child.poll(), "owned fixture child remains running")
+
+    def run_transport(
+        self, results: list[dict], args: list[str], *, mode: str = "normal"
+    ) -> tuple[int, str, str, float]:
+        fixture = "\n".join(
+            [
+                "import json, sys, time",
+                f"results = iter({results!r})",
+                "for line in sys.stdin:",
+                "    request = json.loads(line)",
+                "    if 'id' not in request: continue",
+                "    if request['method'] == 'initialize':",
+                f"        mode = {mode!r}",
+                "        if mode == 'init-close': sys.exit(0)",
+                "        if mode == 'init-hang': time.sleep(10)",
+                "        if mode == 'bad-json': print('invalid-json', flush=True); continue",
+                "        response = {}",
+                "    else:",
+                f"        if {mode!r} == 'read-hang': time.sleep(10)",
+                "        response = next(results)",
+                "    print(json.dumps({'id': request['id'], 'result': response}), flush=True)",
+            ]
+        )
+
+        def spawn(argv: list[str], **kwargs: object) -> subprocess.Popen:
+            self.assertEqual(argv, ["codex", "app-server"])
+            child = ORIGINAL_POPEN([sys.executable, "-I", "-c", fixture], **kwargs)
+            self.children.append(child)
+            return child
+
+        output, errors = io.StringIO(), io.StringIO()
+        started = time.monotonic()
+        with patch.object(READER.subprocess, "Popen", spawn):
+            with contextlib.redirect_stdout(output), contextlib.redirect_stderr(errors):
+                code = READER.main([THREAD, *args])
+        return code, output.getvalue(), errors.getvalue(), time.monotonic() - started
+
+    def test_complete_long_unicode_final_without_tool_or_commentary_output(self) -> None:
+        text = f"[re:{MARKER}] " + "complete unicode 回复\n" * 6000
+        final = entry("agent", text, "final_answer")
+        tool = {"turnId": "turn-1", "item": {"type": "commandExecution", "output": "never print"}}
+        result = {"data": [final, tool, COMMENTARY, ASK], "nextCursor": None}
+        code, output, errors, _ = self.run_transport([result], ["--marker", MARKER])
+        self.assertEqual((code, output, errors), (0, text + "\n", ""))
+        self.assertEqual(len(self.children), 1)
+
+    def test_delivered_commentary_is_pending_even_without_wait(self) -> None:
+        code, output, errors, _ = self.run_transport(
+            [{"data": [COMMENTARY, ASK]}], ["--marker", MARKER]
+        )
+        self.assertEqual(code, 2)
+        self.assertEqual(output, "")
+        self.assertIn("no matching final_answer", errors)
+
+    def test_missing_marker_is_window_qualified_not_success(self) -> None:
+        code, output, errors, _ = self.run_transport(
+            [{"data": [FINAL]}], ["--marker", MARKER, "--pages", "1"]
+        )
+        self.assertEqual((code, output), (3, ""))
+        self.assertIn("inspected 1-page window", errors)
+
+    def test_wait_reuses_one_connection_and_stops_at_correlated_final(self) -> None:
+        code, output, errors, _ = self.run_transport(
+            [{"data": [COMMENTARY, ASK]}, {"data": [FINAL, ASK]}],
+            ["--marker", MARKER, "--wait", "1", "--interval", "0.01"],
+        )
+        self.assertEqual((code, output, errors), (0, FINAL["item"]["text"] + "\n", ""))
+        self.assertEqual(len(self.children), 1)
+
+    def test_metadata_uses_only_thread_read_and_identity_fields(self) -> None:
+        data = {
+            "id": THREAD,
+            "name": "public fixture",
+            "preview": "public",
+            "cwd": "/fixture",
+            "source": "cli",
+            "turns": ["not output"],
+        }
+        code, output, errors, _ = self.run_transport([{"thread": data}], ["--meta"])
+        self.assertEqual(code, 0)
+        self.assertEqual(
+            json.loads(output), {k: data[k] for k in ("id", "name", "preview", "cwd", "source")}
+        )
+        self.assertEqual(errors, "")
+
+    def test_pagination_same_turn_latest_marked_user_and_exact_tokens(self) -> None:
+        wrong_turn = entry("agent", f"[re:{MARKER}] unrelated", "final_answer", "other")
+        pages = Pages(
+            [
+                {"data": [wrong_turn, FINAL], "nextCursor": "older"},
+                {"data": [COMMENTARY, ASK], "nextCursor": None},
+            ]
+        )
+        selected = READER.since_marker(pages, THREAD, MARKER, 2)
+        self.assertEqual(READER.final_reply(selected, MARKER).text, FINAL["item"]["text"])
+        self.assertEqual(len(pages.calls), 2)
+        self.assertEqual(pages.calls[1][1]["cursor"], "older")
+        self.assertEqual({item.turn_id for item in selected}, {"turn-1"})
+        self.assertIsNone(
+            READER.since_marker(
+                Pages([{"data": [entry("user", f"[msg:{MARKER}-other]")]}]), THREAD, MARKER, 1
+            )
+        )
+
+    def test_stale_reply_does_not_qualify_latest_ask(self) -> None:
+        latest = entry("user", f"[msg:{MARKER}] reused marker", turn="turn-2")
+        selected = READER.since_marker(Pages([{"data": [latest, FINAL, ASK]}]), THREAD, MARKER, 1)
+        self.assertIsNone(READER.final_reply(selected, MARKER))
+
+    def test_partial_unknown_and_unrelated_final_are_not_completion(self) -> None:
+        for phase, text in [
+            ("partial_answer", f"[re:{MARKER}] partial"),
+            (None, f"[re:{MARKER}] unknown"),
+            ("commentary", f"[re:{MARKER}] working"),
+            ("final_answer", "[re:other] final"),
+        ]:
+            with self.subTest(phase=phase):
+                selected = READER.since_marker(
+                    Pages([{"data": [entry("agent", text, phase), ASK]}]), THREAD, MARKER, 1
+                )
+                self.assertIsNone(READER.final_reply(selected, MARKER))
+
+    def test_malformed_schema_and_repeated_cursor_fail_closed(self) -> None:
+        for result in [
+            {},
+            {"data": "not-array"},
+            {"data": [None]},
+            {"data": [{"item": {"type": "agentMessage"}}]},
+        ]:
+            with self.subTest(result=result):
+                with self.assertRaises(READER.AppServerError):
+                    READER.since_marker(Pages([result]), THREAD, MARKER, 1)
+        with self.assertRaises(READER.AppServerError):
+            READER.since_marker(Pages([{"data": [], "nextCursor": "same"}] * 2), THREAD, MARKER, 3)
+
+    def test_initialization_close_bad_json_and_hang_always_reap_child(self) -> None:
+        for mode in ["init-close", "bad-json", "init-hang"]:
+            with self.subTest(mode=mode):
+                code, output, errors, elapsed = self.run_transport(
+                    [], ["--marker", MARKER, "--timeout", "0.1"], mode=mode
+                )
+                self.assertEqual((code, output), (4, ""))
+                self.assertIn("app-server failure:", errors)
+                self.assertLess(elapsed, 1.5)
+                child = self.children[-1]
+                self.assertIsNotNone(child.poll())
+                self.assertTrue(child.stdin.closed)
+                self.assertTrue(child.stdout.closed)
+                with self.assertRaises(ProcessLookupError):
+                    os.getpgid(child.pid)
+
+    def test_inflight_read_respects_total_wait_deadline(self) -> None:
+        code, output, errors, elapsed = self.run_transport(
+            [], ["--marker", MARKER, "--wait", "0.15", "--timeout", "2"], mode="read-hang"
+        )
+        self.assertEqual((code, output), (4, ""))
+        self.assertIn("timed out", errors)
+        self.assertLess(elapsed, 1.5)
+
+    def test_invalid_id_and_arguments_do_not_start_app_server(self) -> None:
+        with patch.object(READER.subprocess, "Popen", side_effect=AssertionError("must not start")):
+            with contextlib.redirect_stderr(io.StringIO()):
+                self.assertEqual(READER.main(["invalid", "--meta"]), 4)
+                for args in [
+                    ["--marker", MARKER, "--wait", "nan"],
+                    ["--marker", MARKER, "--wait", "-1"],
+                    ["--marker", MARKER, "--interval", "0"],
+                    ["--marker", MARKER, "--timeout", "inf"],
+                    ["--marker", MARKER, "--pages", "0"],
+                    ["--marker", "has space"],
+                    ["--meta", "--wait", "1"],
+                ]:
+                    with self.subTest(args=args), self.assertRaises(SystemExit) as raised:
+                        READER.main([THREAD, *args])
+                    self.assertEqual(raised.exception.code, 2)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

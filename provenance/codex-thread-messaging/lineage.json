@@ -1,0 +1,110 @@
+{
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "codex-thread-messaging",
+  "observed_at_utc": "2026-10-15T13:09:21.542Z",
+  "source_class": "Local handoff and necessary local maintenance, not vendor Skill restoration.",
+  "publisher_original_proven": false,
+  "authorship": {
+    "claim": "Claude session local_e7fae35e reports a locally created package after same-day on-host tests.",
+    "exclusive_originality_proven": false,
+    "source_handoff_marker": "e7fae35e-codex-thread-messaging-skill",
+    "original_path_at_capture": "/private/tmp/claude-501/codex-thread-messaging-skill",
+    "original_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 4385,
+        "sha256": "1e3225ecd1e738d1838a8c566c1ae0276c361e95db06c218be7f25b4a759db0d",
+        "git_blob": "d8fe73b820b82783175fcbca38a9921a1d223856"
+      },
+      {
+        "path": "scripts",
+        "kind": "directory",
+        "mode": 493
+      },
+      {
+        "path": "scripts/read_codex_thread.py",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 6283,
+        "sha256": "8b9541ecd3eed7c143bcf9aae60036e8c2714cd82b75fbf9799188e4b80694ac",
+        "git_blob": "dfaef3591cf11eabc43b26ebf6bc5197f1ba4194"
+      }
+    ],
+    "originals": "handed-off-original/"
+  },
+  "licensing": {
+    "publisher_license_supplied": false,
+    "license_inferred": false,
+    "authority": "Human user requested collection, signed source publication and Claude Code deployment. No wider third-party licensing claim is made."
+  },
+  "current_maintenance": {
+    "repository": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "subpath": "skills/codex-thread-messaging",
+    "branch": "main",
+    "manager_owner": "Original installed manage-skills resolver and physical central library",
+    "manager_id": null,
+    "manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 5861,
+        "sha256": "a5dde672fd4c666fe59b62d25cbe9ba2a4dd9740865ec94499fa66e4fe56e904",
+        "git_blob": "103c75433ff0c2141c9ffd2b04365b3f23e44bd3"
+      },
+      {
+        "path": "scripts",
+        "kind": "directory",
+        "mode": 493
+      },
+      {
+        "path": "scripts/read_codex_thread.py",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 11856,
+        "sha256": "435e5fc209495cf2e65e48cac0f7f616a9defa3cfb9e84aa648b15798b4d44d9",
+        "git_blob": "393497c968e815bebc07c9dcf6df687355584c5b"
+      }
+    ],
+    "adaptation": "Full local reader, exact request/reply marker and same-turn final_answer correlation, complete text output, absolute request/total deadlines, argument validation and owned process cleanup. Original handoff remains byte-exact in provenance.",
+    "reversible_patch": "local-maintenance.patch"
+  },
+  "consumer_selection": {
+    "requested": [
+      "claude_code"
+    ],
+    "not_selected": [
+      "codex",
+      "hermes"
+    ],
+    "reason": "Claude needs the original queue plus native read-only bridge. Codex already exposes native thread controls; Hermes was explicitly not requested."
+  },
+  "qualification": {
+    "decision": "admit local Claude workflow after stated tests; live deployment and publication pending",
+    "codex_cli": "0.162.1",
+    "protocol": "Experimental original app-server stdio schema generated on this host.",
+    "python_compatibility": "Focused suite passes Python 3.12.15 and current Python 3.15.0; standard library only.",
+    "focused_test": "deno task test:thread-messaging",
+    "tests": 12,
+    "tests_receipt": "native-admission.json",
+    "observed_original_defects": [
+      "A marked user message with commentary but no final returned exit 0.",
+      "Each message body was truncated to 3000 characters.",
+      "Initialization failure did not reliably reap the child and timer."
+    ],
+    "scope_limits": {
+      "native_positive_final": "No qualifying marked historical final located in the bounded current-thread window; deterministic official-shape positive controls pass. Sender-reported queue results remain attributed claims.",
+      "warm_Claude_user_session": "Not restarted or changed; no model-quality or natural-triggering claim.",
+      "cross_host": "Not tested",
+      "Windows": "Not tested",
+      "license": "No external license supplied or inferred; user-authorized local maintenance and publication only."
+    }
+  },
+  "external_effects": {
+    "reader": "Starts one original app-server over stdio; reads one specified local thread; no resume, turn start, model call, credential extraction or queue mutation.",
+    "queue": "Separate human-authorized codex queue command triggers recipient work. Queue acceptance is not completion.",
+    "consumer": "Only exact native Claude deployment and owned no-model read/reload fixture; unrelated choices retained."
+  }
+}
