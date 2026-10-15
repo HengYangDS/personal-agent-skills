@@ -36,8 +36,17 @@ three corresponding source objects. Original native backup
 `5e1b100d9bb23a05379c430c960054ac1e18cef7` preserves device-local identity.
 [Complete Office source-owner receipt](skill-stack-doctor/native-official-office-20261015.json)
 owns the complete public inputs/results/failures and finite transports.
-Signed source publication, final remote readback and exact owned cleanup are
-still pending at this checkpoint; the full eight-outcome goal remains active.
+Signed source `26f702371366e467e9c3f4db68bd754d41822ad2` and the native
+backup match their entire remote trees (5,749 and 3,084 leaves/modes/blob IDs)
+and all five changed source / 35 affected backup complete bodies. Source copies
+are absent remotely; this provenance repository remains private. The initial
+noninteractive SSH refusal is preserved; original Git's existing native GitHub
+HTTPS credential consumer published without changing credentials or remotes.
+Operational Prettier/check and 20 regressions pass without formatting publisher
+sources. Original exact staged Gitleaks passes; two unfiltered historical public
+binary-hash findings and the initial staged timeout are retained explicitly.
+Exact owned cleanup and its final publication remain pending at this checkpoint;
+the full eight-outcome goal remains active.
 
 Active-work retrospective at 02:26 UTC: the first continuation investigated
 without new delivery. Stop treating discovery, test preparation or receipts
@@ -798,15 +807,15 @@ Skills/library observations were refreshed on 15 October UTC through the install
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                                                 | Acceptance limit                                                                                |
-| ------------------- | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library                          | An available CLI or link is not a loaded task or current GUI proof.                             |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                             | Its parent and external-state namespace are not the resolver's package root.                    |
-| Sources             | 277 package rows: 263 Git, one skills.sh, ten imports and three local bindings         | 230 Git rows use this maintained distribution, not a direct author binding.                     |
-| Explicit deployment | 737 pairs across 16 consumers; 476 currently inspected literal links; 56 Agent records | This link inspection is batch-scoped, not an exhaustive native-extra or loaded-task count.      |
-| Maintained source   | 242 package directories and 1,727 complete regular package files                       | Three official Office copies retired; their complete central packages remain.                   |
-| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                                 | Configured workloads do not prove complete semantics, consent or running-user withdrawal.       |
-| Native backup       | Original native snapshot `5e1b100d9bb23a05379c430c960054ac1e18cef7`                    | Current Office source metadata/recovery map; complete remote readback remains batch acceptance. |
+| Subject             | Current observed scope                                                                 | Acceptance limit                                                                                    |
+| ------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library                          | An available CLI or link is not a loaded task or current GUI proof.                                 |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                             | Its parent and external-state namespace are not the resolver's package root.                        |
+| Sources             | 277 package rows: 263 Git, one skills.sh, ten imports and three local bindings         | 230 Git rows use this maintained distribution, not a direct author binding.                         |
+| Explicit deployment | 737 pairs across 16 consumers; 476 currently inspected literal links; 56 Agent records | This link inspection is batch-scoped, not an exhaustive native-extra or loaded-task count.          |
+| Maintained source   | 242 package directories and 1,727 complete regular package files                       | Three official Office copies retired; their complete central packages remain.                       |
+| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                                 | Configured workloads do not prove complete semantics, consent or running-user withdrawal.           |
+| Native backup       | Original native snapshot `5e1b100d9bb23a05379c430c960054ac1e18cef7`                    | All 3,084 remote leaves/modes/blob IDs and 35 complete affected bodies verified; not live failover. |
 
 The three separately owned local bindings are the original Hindsight, OpenMontage and REA
 packages, not local inventions. 107 of the 131 manual imports have qualified
