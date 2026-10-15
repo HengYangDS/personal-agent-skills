@@ -69,6 +69,14 @@ modes, owners and name sets remain. The initial overstrict timestamp assertion
 failure is retained rather than claiming frozen unrelated runtime state.
 [Exact retirement and preservation receipt](skill-stack-doctor/native-toolhive-retirement-docker-cleanup-20261015.json)
 owns complete metadata-only preflight and original deletion/acceptance results.
+After complete signed local custody and the affected remote tree/body readback,
+exact no-follow housekeeping removed the derived readback/preflight workspace:
+18 regular files and 16 empty directories, releasing 778,498,239 regular bytes.
+The work root is absent, its parent identity/modes/owners and siblings remain,
+and all 277 complete native Skill rows plus 737 choices equal the retained
+baseline. The native library backup is clean at
+`5e1b100d9bb23a05379c430c960054ac1e18cef7`. No recovery copy, private-store
+export, publisher formatting or other Agent lifecycle change was introduced.
 
 At the 15 October owner snapshot, ETHOS reports a signed native merge effect
 without the complete terminal receipt or cleared merge markers. MEMORY reports

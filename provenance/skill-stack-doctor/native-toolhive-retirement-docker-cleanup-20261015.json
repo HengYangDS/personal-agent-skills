@@ -12745,7 +12745,7 @@
   "exact_work_cleanup": {
     "root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-retrospective-closeout-20261015",
     "classification": "Derived remote object readback and complete metadata-only cleanup preflight, now retained in existing durable provenance owner",
-    "pending_local_signed_custody": true,
+    "pending_local_signed_custody": false,
     "no_foreign_or_private_store_cleanup": true,
     "file_manifest": [
       {
@@ -13142,7 +13142,19 @@
         "uid": 501,
         "gid": 20
       }
-    ]
+    ],
+    "accepted": {
+      "at_utc": "2026-10-15T04:43:43.146167+00:00",
+      "signed_complete_custody_commit": "abb7a3007492e31e91a8e38e57eac03ad8f81884",
+      "exact_regular_files_removed": 18,
+      "exact_empty_directories_removed": 16,
+      "regular_bytes_released": 778498239,
+      "work_root_absent": true,
+      "parent_device_inode_owner_mode_preserved": true,
+      "unrelated_sibling_names_preserved": true,
+      "private_store_contents_read_or_hashed": false,
+      "original_user_or_agent_sessions_changed": false
+    }
   },
   "unaffected_native_Skills_preservation": {
     "at_utc": "2026-10-15T04:37:57.242577+00:00",
