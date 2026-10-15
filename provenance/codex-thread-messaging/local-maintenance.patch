@@ -1,6 +1,6 @@
 --- a/SKILL.md
 +++ b/SKILL.md
-@@ -1,66 +1,105 @@
+@@ -1,66 +1,107 @@
  ---
  name: codex-thread-messaging
 -description: Use when a Claude Code session must ask an existing Codex thread something and read its reply, for example the Codex Desktop thread that holds a Work Lane another task depends on, or when coordinating work between Claude sessions and Codex threads on the same machine.
@@ -80,9 +80,11 @@
 +The helper opens one short-lived `codex app-server` connection, reads persisted
 +items newest first within `--pages` (default 30, 200 items per page), and finds
 +the latest user message containing the exact `[msg:<marker>]` token. Success
-+requires a later agent message in that same turn with phase `final_answer`
++requires a later agent message with phase `final_answer`
 +whose text starts with `[re:<marker>]`. Commentary, partial/unknown phases,
 +an unrelated final answer and queue acceptance never count as a completed reply.
++An interruption or a human follow-up can move the answer into a later turn;
++the exact reply prefix, not a shared turn ID, correlates it to the request.
  
 -Run the `--wait` form as a background command so the session resumes when the reply arrives. `codex app-server` writes under `~/.codex`; when the Bash sandbox cannot write there the script exits 4 with "app-server closed before responding", and the Terminal panel is the place to run it.
 +Only the complete correlated final text is printed, without a character cap.
@@ -142,7 +144,7 @@
 +  JSON into inbox sockets or share messaging tokens.
 --- a/scripts/read_codex_thread.py
 +++ b/scripts/read_codex_thread.py
-@@ -1,155 +1,307 @@
+@@ -1,155 +1,303 @@
 -"""Read a Codex thread's messages, or await its reply to a marked message, through app-server.
 +"""Read identity or a marked final reply through the original Codex app-server.
  
@@ -158,7 +160,7 @@
 -
 -Exit codes: 0 reply found or plain read, 2 deadline passed without a reply, 3 marked
 -message not delivered yet, 4 app-server failure.
-+Only a same-turn final_answer starting with [re:MARKER] qualifies. This reader
++Only a later final_answer starting with [re:MARKER] qualifies. This reader
 +does not send messages, resume a thread, invoke a model or print tool output.
  """
  
@@ -409,7 +411,7 @@
 -    finally:
 -        server.close()
 +def since_marker(server: AppServer, thread: str, marker: str, pages: int) -> list[Message] | None:
-+    """Return the latest marked user and later same-turn agent messages."""
++    """Return the latest marked user and later agent messages across turns."""
 +    newer: list[Message] = []
 +    cursor = None
 +    seen_cursors: set[str] = set()
@@ -427,11 +429,7 @@
 +            if found is None:
 +                continue
 +            if found.role == "user" and f"[msg:{marker}]" in found.text:
-+                return [found] + [
-+                    item
-+                    for item in reversed(newer)
-+                    if item.role == "agent" and item.turn_id == found.turn_id
-+                ]
++                return [found] + [item for item in reversed(newer) if item.role == "agent"]
 +            newer.append(found)
 +        cursor = result.get("nextCursor")
 +        if cursor is None:

@@ -122,9 +122,9 @@
       "path": "SKILL.md",
       "kind": "file",
       "mode": 420,
-      "bytes": 5861,
-      "sha256": "a5dde672fd4c666fe59b62d25cbe9ba2a4dd9740865ec94499fa66e4fe56e904",
-      "git_blob": "103c75433ff0c2141c9ffd2b04365b3f23e44bd3"
+      "bytes": 5995,
+      "sha256": "022789d3c14a4b5e97babcfd662833fb3f2fc70fec59364d657d4c5dcbe1cef3",
+      "git_blob": "c459d9ebd8a01b5f81add0a055ff2399105cc867"
     },
     {
       "path": "scripts",
@@ -135,9 +135,9 @@
       "path": "scripts/read_codex_thread.py",
       "kind": "file",
       "mode": 420,
-      "bytes": 11856,
-      "sha256": "435e5fc209495cf2e65e48cac0f7f616a9defa3cfb9e84aa648b15798b4d44d9",
-      "git_blob": "393497c968e815bebc07c9dcf6df687355584c5b"
+      "bytes": 11743,
+      "sha256": "ed63607a78d6a6810ee9df43175e836f192a29b6516bfb51a8874bbb390c3c48",
+      "git_blob": "7b44c019dbc02dba5acaa5348076d2f097a1716f"
     }
   ],
   "acceptance_limits": {
@@ -146,5 +146,203 @@
     "cross_host": "Not tested",
     "Windows": "Not tested",
     "license": "No external license supplied or inferred; user-authorized local maintenance and publication only."
-  }
+  },
+  "native_install": {
+    "id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
+    "source_type": "local",
+    "synced": false,
+    "preset_id": null,
+    "complete_manifest_equal": true,
+    "prior_277_rows_equal": true,
+    "count": 278
+  },
+  "source_signed_commit": "e8b6af2b832f6d78e8694cd14c00fff362f23d43",
+  "deploy_preview": {
+    "exit": 0,
+    "ok": true,
+    "action": "deploy",
+    "agents": [
+      "claude_code"
+    ],
+    "dry_run": true,
+    "skill_count": 1,
+    "pair_count": 1,
+    "changed_pairs": 1,
+    "skills": [
+      "codex-thread-messaging"
+    ]
+  },
+  "Claude_native_acceptance": {
+    "cli_version": "2.1.300 (Claude Code)",
+    "sdk_version": "0.3.285",
+    "deployed_complete_reads": [
+      {
+        "relative": "SKILL.md",
+        "equal": true,
+        "bytes": 5861
+      },
+      {
+        "relative": "scripts/read_codex_thread.py",
+        "equal": true,
+        "bytes": 11856
+      }
+    ],
+    "same_connection": [
+      {
+        "phase": "withdrawn",
+        "catalogCount": 0,
+        "fullReads": [
+          {
+            "relative": "SKILL.md",
+            "refused": true
+          },
+          {
+            "relative": "scripts/read_codex_thread.py",
+            "refused": true
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "phase": "restored",
+        "catalogCount": 1,
+        "fullReads": [
+          {
+            "relative": "SKILL.md",
+            "equal": true,
+            "bytes": 5861
+          },
+          {
+            "relative": "scripts/read_codex_thread.py",
+            "equal": true,
+            "bytes": 11856
+          }
+        ],
+        "accepted": true
+      }
+    ],
+    "accepted": true,
+    "no_model": true,
+    "no_account_or_helper_call": true,
+    "user_session_refreshed": false,
+    "fixture_scope": "Original CLI/SDK with actual HOME, invocation-only CLAUDE_CONFIG_DIR, exact native alias and current source. Native user setting source is required for user Skills discovery; project-only preflight failure preserved."
+  },
+  "recovery_map": {
+    "old_rows": 276,
+    "new_rows": 278,
+    "old_rows_and_choices_preserved": true,
+    "added_rows": [
+      {
+        "id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
+        "name": "codex-thread-messaging",
+        "agents": [
+          "claude_code"
+        ],
+        "source": {
+          "type": "local",
+          "ref": "/Users/yheng/projects/personal-agent-skills/skills/codex-thread-messaging",
+          "subpath": null,
+          "branch": null,
+          "selected_revision": null
+        }
+      },
+      {
+        "id": "d68c641f-ef84-4f9f-9217-7b02d312f214",
+        "name": "reverse-engineer-anything",
+        "agents": [
+          "claude_code",
+          "codex"
+        ],
+        "source": {
+          "type": "local",
+          "ref": "/opt/homebrew/lib/node_modules/rea-agents/skills/reverse-engineer-anything",
+          "subpath": null,
+          "branch": null,
+          "selected_revision": null
+        }
+      }
+    ],
+    "source_counts": {
+      "git": 263,
+      "import": 10,
+      "local": 4,
+      "skillssh": 1
+    },
+    "exact_target": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/deployment-targets.json"
+  },
+  "remote_source_publication": {
+    "signed_commit": "e8b6af2b832f6d78e8694cd14c00fff362f23d43",
+    "forge_login": "HengYangDS",
+    "remote_head_readback": "e8b6af2b832f6d78e8694cd14c00fff362f23d43",
+    "native_fetch_head_equal": true,
+    "full_package_tree_equal": true,
+    "native_push_exit": 0,
+    "http1_native_invocation_only": true,
+    "persisted_network_or_credentials_changed": false
+  },
+  "native_set_source_preview": {
+    "skill_id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
+    "previous_source_type": "local",
+    "clone_url": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "subpath": "skills/codex-thread-messaging",
+    "branch": null,
+    "revision": "e8b6af2b832f6d78e8694cd14c00fff362f23d43",
+    "content_changed": false,
+    "dry_run": true
+  },
+  "peer_phase_report": {
+    "received_claim": "codex-cli 0.162.1 schema includes commentary and final_answer only",
+    "current_generated_schema": "commentary, partial_answer and final_answer; phase nullable, unknown phase not accepted as final",
+    "source": "schema/v2/ThreadItemsListResponse.json generated by the currently installed codex-cli 0.162.1",
+    "implementation": "Only same-turn final_answer with exact reply prefix qualifies; missing/partial/commentary refuse completion."
+  },
+  "native_set_source_apply": {
+    "skill_id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
+    "previous_source_type": "local",
+    "clone_url": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "subpath": "skills/codex-thread-messaging",
+    "branch": null,
+    "revision": "e8b6af2b832f6d78e8694cd14c00fff362f23d43",
+    "content_changed": false,
+    "dry_run": false,
+    "source_type": "git",
+    "id_preserved": true,
+    "prior277_rows_preserved": true,
+    "choices": [
+      "claude_code"
+    ]
+  },
+  "turn_boundary_correction": {
+    "observation": "The delivered marked request is in interrupted turn 01a13f62-d385-7213-ba81-f43b56303cef; legitimate response may occur in a later turn.",
+    "contract": "Latest exact [msg:marker] plus a later [re:marker] final_answer; same-turn equality is not required.",
+    "test": "test_pagination_correlated_later_turn_and_exact_tokens"
+  },
+  "network_failures": [
+    {
+      "operation": "native HTTPS source push",
+      "outcome": "DNS resolution failure",
+      "closed": true
+    },
+    {
+      "operation": "native SSH port 22",
+      "outcome": "connection closed",
+      "closed": true
+    },
+    {
+      "operation": "SSH official port 443",
+      "outcome": "caller deadline",
+      "closed": true
+    },
+    {
+      "operation": "native set-source 25 and 40 second attempts",
+      "outcome": "caller deadline",
+      "mutation_observed": false,
+      "closed": true
+    },
+    {
+      "operation": "native HTTP1 Git route with sufficient source clone budget",
+      "outcome": "signed publication and no-force identical set-source passed",
+      "permanent_network_or_git_config_changed": false
+    }
+  ]
 }

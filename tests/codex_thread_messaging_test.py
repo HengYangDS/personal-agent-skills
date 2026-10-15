@@ -144,19 +144,20 @@ class ReaderTests(unittest.TestCase):
         )
         self.assertEqual(errors, "")
 
-    def test_pagination_same_turn_latest_marked_user_and_exact_tokens(self) -> None:
-        wrong_turn = entry("agent", f"[re:{MARKER}] unrelated", "final_answer", "other")
+    def test_pagination_correlated_later_turn_and_exact_tokens(self) -> None:
+        wrong_turn = entry("agent", "[re:other-marker] unrelated", "final_answer", "other")
+        later_turn = entry("agent", f"[re:{MARKER}] after interruption", "final_answer", "turn-2")
         pages = Pages(
             [
-                {"data": [wrong_turn, FINAL], "nextCursor": "older"},
+                {"data": [wrong_turn, later_turn], "nextCursor": "older"},
                 {"data": [COMMENTARY, ASK], "nextCursor": None},
             ]
         )
         selected = READER.since_marker(pages, THREAD, MARKER, 2)
-        self.assertEqual(READER.final_reply(selected, MARKER).text, FINAL["item"]["text"])
+        self.assertEqual(READER.final_reply(selected, MARKER).text, later_turn["item"]["text"])
         self.assertEqual(len(pages.calls), 2)
         self.assertEqual(pages.calls[1][1]["cursor"], "older")
-        self.assertEqual({item.turn_id for item in selected}, {"turn-1"})
+        self.assertEqual({item.turn_id for item in selected}, {"turn-1", "turn-2", "other"})
         self.assertIsNone(
             READER.since_marker(
                 Pages([{"data": [entry("user", f"[msg:{MARKER}-other]")]}]), THREAD, MARKER, 1
