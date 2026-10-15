@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-lineage-v1",
   "package": "codex-thread-messaging",
-  "observed_at_utc": "2026-10-15T13:09:21.542Z",
+  "observed_at_utc": "2026-10-15T14:40:45.575Z",
   "source_class": "Local handoff and necessary local maintenance, not vendor Skill restoration.",
   "publisher_original_proven": false,
   "authorship": {
@@ -42,7 +42,7 @@
   "current_maintenance": {
     "repository": "https://github.com/HengYangDS/personal-agent-skills.git",
     "subpath": "skills/codex-thread-messaging",
-    "branch": "main",
+    "branch": null,
     "manager_owner": "Original installed manage-skills resolver and physical central library",
     "manager_id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
     "manifest": [
@@ -70,7 +70,8 @@
     ],
     "adaptation": "Full local reader with exact marked-request and later final_answer reply-prefix correlation across turn boundaries, complete text output, absolute request/total deadlines, argument validation and owned process cleanup. The original handoff remains byte-exact in provenance.",
     "reversible_patch": "local-maintenance.patch",
-    "source_revision": "e8b6af2b832f6d78e8694cd14c00fff362f23d43"
+    "source_revision": "ad40b6f709f19dab5c97fef3adffa6f0456c1410",
+    "resolved_default_branch": "main"
   },
   "consumer_selection": {
     "requested": [
@@ -83,7 +84,7 @@
     "reason": "Claude needs the original queue plus native read-only bridge. Codex already exposes native thread controls; Hermes was explicitly not requested."
   },
   "qualification": {
-    "decision": "admit Claude-only local integration; native source binding and read/withdraw/refusal/restore pass. Signed latest-source correction awaiting same-ID update.",
+    "decision": "admit Claude-only local integration; native full-read, no-force Git binding, latest same-ID update, same-connection withdrawal/refusal/restoration and signed complete source publication accepted",
     "codex_cli": "0.162.1",
     "protocol": "Experimental original app-server stdio schema generated on this host.",
     "python_compatibility": "Focused suite passes Python 3.12.15 and current Python 3.15.0; standard library only.",
@@ -97,7 +98,7 @@
     ],
     "scope_limits": {
       "native_positive_final": "No qualifying marked historical final located in the bounded current-thread window; deterministic official-shape positive controls pass. Sender-reported queue results remain attributed claims.",
-      "warm_Claude_user_session": "Not restarted or changed; no model-quality or natural-triggering claim.",
+      "warm_Claude_user_session": "Sender local_e7fae35e reports running-session discovery of the corrected description, but has not read or invoked it. Report is attributed, not independent runtime acceptance; no warm-session withdrawal or natural-triggering/model-quality claim.",
       "cross_host": "Not tested",
       "Windows": "Not tested",
       "license": "No external license supplied or inferred; user-authorized local maintenance and publication only."
@@ -106,7 +107,11 @@
       "observation": "The delivered marked request is in interrupted turn 01a13f62-d385-7213-ba81-f43b56303cef; legitimate response may occur in a later turn.",
       "contract": "Latest exact [msg:marker] plus a later [re:marker] final_answer; same-turn equality is not required.",
       "test": "test_pagination_correlated_later_turn_and_exact_tokens"
-    }
+    },
+    "native_read": "Original Claude CLI 2.1.300 and SDK 0.3.285 no-model fixture: complete 5995-byte entry and 11743-byte helper; catalog 1 -> 0 -> 1 and both alias files refuse after withdrawal.",
+    "backup_revision": "54ee90bb0a5d4bc37436a0ca1f0f9aebaae9908f",
+    "source_and_backup_full_remote_acceptance": true,
+    "peer_running_session_discovery": "local_e7fae35e reports discovery of the corrected description at 21:18; no read or invocation yet, and no independent warm-session acceptance."
   },
   "external_effects": {
     "reader": "Starts one original app-server over stdio; reads one specified local thread; no resume, turn start, model call, credential extraction or queue mutation.",

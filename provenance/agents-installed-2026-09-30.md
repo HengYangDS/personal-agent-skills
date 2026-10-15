@@ -7,6 +7,49 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 14:40 UTC on 15 October, the human-approved `codex-thread-messaging`
+handoff is collected under the original Manager ID
+`94e457b1-186e-4059-a6c5-6876ad1891d7`, deployed only to Claude Code. Its two
+complete handoff originals remain byte-exact in provenance. Local maintenance
+corrects premature success on commentary, truncated reply output and child
+cleanup; only a later explicit reply-marked `final_answer` qualifies. The
+request's interrupted turn demonstrated that same-turn equality is not a valid
+correlation requirement. Original current schema also includes `partial_answer`
+and nullable phase; neither is accepted as a final answer.
+
+The signed complete source is published as
+`ad40b6f709f19dab5c97fef3adffa6f0456c1410`; original remote fetch and both full
+remote blobs equal the package. Original library-only local installation,
+content-identical no-force Git binding to `skills/codex-thread-messaging` and
+same-ID update pass. All 277 prior native rows and 737 prior deployment pairs
+are preserved; the library now has 278 IDs and 738 pairs. The existing recovery
+map includes the exact current source and unchanged choices, also recording the
+already-installed REA-owned package without moving its source or consumers.
+
+The 12 focused public-fixture tests pass on Python 3.12 and current Python 3.15.
+Original Claude CLI 2.1.300 with SDK 0.3.285 completely reads the 5,995-byte entry
+and 11,743-byte helper. Its same no-model connection reloads through
+`1 -> 0 -> 1` catalog entries, refuses both files after exact native withdrawal,
+and restores complete reads. Project-only user-Skill discovery refusals and
+native repository-busy/network deadlines remain preserved, not successes.
+Native user setting sources correct discovery without a vendor patch or live
+configuration change. [Exact source and native receipt](codex-thread-messaging/native-admission.json)
+and [complete original public controls](codex-thread-messaging/complete-native-public-controls.json)
+retain those boundaries. No existing user session, model or credential value
+is changed. Natural triggering, authenticated model work, Windows, another
+physical host and a new native queue-to-final roundtrip are not claimed.
+
+Latest original library backup `54ee90bb0a5d4bc37436a0ca1f0f9aebaae9908f` is independently
+read back equal at remote main: all 3,088 leaf paths and Git modes match, and
+the four affected blobs equal complete native files byte for byte. All prior
+IDs, consumer choices and Agent metadata still match their full preimages.
+The 20 original Markdown regressions and 12 reader regressions pass. The
+Claude sender additionally reports that its running session discovered the
+corrected description at 21:18 local; it has not read or invoked the Skill.
+That attributed discovery is not independent warm-session use acceptance.
+The final bounded public-evidence preservation and exact fixture cleanup are
+being closed in this batch; the larger workstation goal remains active.
+
 At 11:11 UTC on 15 October, imported `ocr-and-documents` retains its original
 ID, import binding and Hermes-only choice. All four original files match the
 complete official Hermes historical commit `4fcbe2d59c6b6daca8d64d67a7f71bb10dd89fa9`;
