@@ -15,6 +15,37 @@ Current sources are 263 Git, ten imports, one skills.sh and three native local
 bindings; 230 bindings still use this maintained distribution, not proof of
 first authorship or direct primary-publisher update ownership.
 
+At 05:31 UTC on 15 October, `manage-skills` now follows original official
+stable `v1.42.0` at `e6dcedf968f3f0ebf62e24edf5d90ec8cbf23509`, retaining its
+same ID and Hermes-only choice. The full 17,998-byte entry was already identical
+to this release: this closes an old source/update-owner binding, not a new
+capability or damaged-body repair. The original no-force Git-to-Git preview,
+apply, exact rollback and restoration passed in an unexposed native fixture.
+All 277 IDs, 276 other native rows, 3,168 public source leaves/modes and all
+737 literal deployment links remain unchanged. Manager and original Hermes
+readers return the complete unchanged body. The existing recovery map changes
+only this row's source URL, branch and selected revision, retaining all
+unrelated bytes, choices and recovery contracts.
+
+Signed native library `853c7db09135137798eb3744d3c5186b925ae347` is published;
+independent GitHub readback matches all 3,084 tree leaves and both complete
+changed metadata/map bodies. The native unsigned automatic backup and device
+identity remain untouched. Exact native removal and reader refusal release the
+fixture; metadata-only no-follow housekeeping removes its two owned roots
+(54 files, 25 directories), preserving parent identities and foreign siblings.
+No live Skill, service, user session, private-store content or shared cache is
+removed. Full evidence and the retained caller preflight failure are in the
+[original stable binding receipt](skill-stack-doctor/native-manage-skills-stable-binding-20261015.json).
+
+Current complete comparison also confirms `merge-reconciler` is official
+`agent-merge-conflict-arbiter` and `ideation` is official `creative-ideation`:
+all one and 28 publisher files, respectively, match latest Hermes stable
+`v0.22.1` by complete Git blob and mode; only the exact root MIT notice is added.
+The 14 October receipt already owns their complete body replacement. This is
+current-source confirmation, not another restoration. Their central-self import
+bindings remain unchanged because exact package-scoped native source rollback
+is still unqualified; source parity does not close automatic-update acceptance.
+
 The actual Hindsight and UI/UX large-body details load, including their first
 and last sections. Both original GUI comparisons report no difference; complete
 original CLI bodies equal the physical files at 82,037 and 16,309 bytes.
