@@ -7,6 +7,43 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 02:29 UTC on 15 October, `docx`, `powerpoint` and `xlsx` now follow the
+official public `NousResearch/hermes-agent` productivity subpaths through
+their original Manager IDs. All three original no-force source operations
+report `content_changed=false`. Complete source trees (12, 8 and 11 files,
+including original notices) match stable `v0.22.1` and the observed default
+branch. Their procedure versions remain `1.1.0`: this is a maintenance-owner
+correction, not new functionality. All three remain library-only with zero
+deployments and unchanged empty preset memberships.
+
+Original Manager check/update and same-ID source rollback passed in an owned
+fixture. On one original Codex connection, complete reads, withdrawal refusal
+and full restoration passed. The current live original Codex reader returned
+all 31 complete files. Original installed helpers created and read back fixed
+DOCX, two-slide PPTX and XLSX documents with exact content assertions; the XLSX
+formula is preserved but not claimed calculated. These are no-model source
+and helper boundaries, not visual rendering, natural selection, running GUI
+or all edit/template operations. All 277 package manifests and IDs, original
+choices and 476 inspected literal links remain unchanged. The initial finite
+comparator mislabeled two unchanged links; its failure and correction survive.
+
+The three unnecessary source copies and their 31 tracked files are removed
+from this checkout after exact no-untracked-addition and central-parity checks.
+The central packages remain complete. Historical import/maintenance preimages
+remain in Git; the native fixture's complete five-ref bundle preserves its
+unique recovery history. The portable native recovery map changes only the
+three corresponding source objects. Original native backup
+`5e1b100d9bb23a05379c430c960054ac1e18cef7` preserves device-local identity.
+[Complete Office source-owner receipt](skill-stack-doctor/native-official-office-20261015.json)
+owns the complete public inputs/results/failures and finite transports.
+Signed source publication, final remote readback and exact owned cleanup are
+still pending at this checkpoint; the full eight-outcome goal remains active.
+
+Active-work retrospective at 02:26 UTC: the first continuation investigated
+without new delivery. Stop treating discovery, test preparation or receipts
+as completed user outcomes. Finish this single batch before another, reuse
+accepted unchanged evidence and leave GUI/triggering gaps explicitly open.
+
 At 01:23 UTC on 15 October, seven selected Addy Osmani packages are updated
 to the unchanged official stable `0.6.13` commit
 `aeac41d4d005999432bb7312f7ff06383a91d59d`: documentation-and-adrs,
@@ -757,21 +794,21 @@ eight outcome sections and evaluation/primary-backup contract below are unchange
 
 ## Facts
 
-Skills/library observations were refreshed on 14 October UTC through the installed original resolver and native
+Skills/library observations were refreshed on 15 October UTC through the installed original resolver and native
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                                       | Acceptance limit                                                                          |
-| ------------------- | ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library                | An available CLI or link is not a loaded task or current GUI proof.                       |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                   | Its parent and external-state namespace are not the resolver's package root.              |
-| Sources             | 276 package rows: 263 Git, one skills.sh, ten imports and two local bindings | 237 Git rows use this maintained distribution, not a direct author binding.               |
-| Explicit deployment | 735 pairs across 16 consumers; 751 recorded literal links; 56 Agent records  | Links include compatibility references; they are not loaded-task proof.                   |
-| Maintained source   | 245 package directories and 1,758 complete regular package files             | This checkout owns selected complete sources/provenance, not another installer.           |
-| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                       | Configured workloads do not prove complete semantics, consent or running-user withdrawal. |
-| Native backup       | Original native snapshot `aa41ffd6c4c504b120d633419e0a5ef26e50ac9f`          | All 3,076 remote leaves and four affected complete bodies verified; not live failover.    |
+| Subject             | Current observed scope                                                                 | Acceptance limit                                                                                |
+| ------------------- | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library                          | An available CLI or link is not a loaded task or current GUI proof.                             |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                             | Its parent and external-state namespace are not the resolver's package root.                    |
+| Sources             | 277 package rows: 263 Git, one skills.sh, ten imports and three local bindings         | 230 Git rows use this maintained distribution, not a direct author binding.                     |
+| Explicit deployment | 737 pairs across 16 consumers; 476 currently inspected literal links; 56 Agent records | This link inspection is batch-scoped, not an exhaustive native-extra or loaded-task count.      |
+| Maintained source   | 242 package directories and 1,727 complete regular package files                       | Three official Office copies retired; their complete central packages remain.                   |
+| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                                 | Configured workloads do not prove complete semantics, consent or running-user withdrawal.       |
+| Native backup       | Original native snapshot `5e1b100d9bb23a05379c430c960054ac1e18cef7`                    | Current Office source metadata/recovery map; complete remote readback remains batch acceptance. |
 
-The two separately owned local bindings are the original Hindsight and OpenMontage
+The three separately owned local bindings are the original Hindsight, OpenMontage and REA
 packages, not local inventions. 107 of the 131 manual imports have qualified
 complete maintained Git distributions/notices, now including Baoyu.
 The ten remaining imports are not automatically damaged or locally authored.
@@ -791,7 +828,7 @@ permissions to clear an inventory row.
 
 All eight groups below remain the completion contract. A supported-interface,
 authentication or ownership hold stops only its dependent effects. Next owner
-review is 14 October UTC at the next safe active-work boundary; it is neither a schedule
+review is 15 October UTC at the next safe active-work boundary; it is neither a schedule
 nor deletion authority. Existing issue-specific later review conditions remain.
 
 1. Freeze accepted unchanged inputs and closed trial budgets.
