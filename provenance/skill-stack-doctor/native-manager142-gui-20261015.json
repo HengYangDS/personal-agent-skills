@@ -94,7 +94,9 @@
     "historical_receipt_date": "2026-10-13T23:57:41.378698+00:00",
     "historical_installed_claim": "Homebrew ToolHive Studio 0.40.1 with embedded thv 0.50.0",
     "disposition": "Historical installation claim is not current fact. Current MCP owner and possible intervening authorized retirement must be resolved before restoration. No ToolHive installation, removal or runtime change in this GUI batch.",
-    "latest_Hermes_Agent_snapshot": "Active original owner is working on Obsidian/intelligence and still reports exact warm Semantica snapshot mismatch separately; no current ToolHive installation/retirement resolution was provided by the last compact snapshot."
+    "latest_Hermes_Agent_snapshot": "Active original owner is working on Obsidian/intelligence and still reports exact warm Semantica snapshot mismatch separately; no current ToolHive installation/retirement resolution was provided by the last compact snapshot.",
+    "human_confirmed_deliberate_retirement_20261015": true,
+    "current_disposition": "Keep ToolHive retired; do not restore it. Qualify existing native MCP owners instead; installation is not global replacement acceptance."
   },
   "complete_public_records": {
     "after-gui-rows.json": {
@@ -457,11 +459,53 @@
     "commit": "3e63dba45082969e2994c50a10c3e53aa6360321",
     "signature_verified": true,
     "original_native_Git_push_acknowledged": true,
-    "full_affected_remote_readback": false,
-    "blocker": "Original gh API EOF, then distinct original Git HTTPS SSL_ERROR_SYSCALL; unchanged retries stopped",
+    "full_affected_remote_readback": true,
+    "blocker": null,
     "no_authentication_prompt_or_configuration_change": true,
-    "next_owner_action": "Use the already authorized native forge/Git transport after material network recovery, verify current remote main, full tree and both affected bodies.",
-    "durable_result_recorded_in_existing_source_owner_not_memory": true
+    "next_owner_action": "This GUI-source publication is accepted at exact commit 6025db8392e839c4d0daba8275caa898214aafa3. Parked GUI metadata and the other seven outcome boundaries remain separately incomplete.",
+    "durable_result_recorded_in_existing_source_owner_not_memory": true,
+    "historical_pre_recovery_observation": {
+      "commit": "3e63dba45082969e2994c50a10c3e53aa6360321",
+      "signature_verified": true,
+      "original_native_Git_push_acknowledged": true,
+      "full_affected_remote_readback": false,
+      "blocker": "Original gh API EOF, then distinct original Git HTTPS SSL_ERROR_SYSCALL; unchanged retries stopped",
+      "no_authentication_prompt_or_configuration_change": true,
+      "next_owner_action": "Use the already authorized native forge/Git transport after material network recovery, verify current remote main, full tree and both affected bodies.",
+      "durable_result_recorded_in_existing_source_owner_not_memory": true
+    },
+    "native_material_network_recovery_20261015": {
+      "accepted_at_utc": "2026-10-15T04:35:41.623148+00:00",
+      "exact_source_commit": "6025db8392e839c4d0daba8275caa898214aafa3",
+      "remote_main_observed": "6025db8392e839c4d0daba8275caa898214aafa3",
+      "all_full_tree_blob_IDs_modes_paths_equal": true,
+      "full_tree_leaves": 5750,
+      "full_tree_sha256": "2eb5f621b654fff28bf0077d68875ef082e8343d83f3d9cf35897a94786d3ecc",
+      "source_tree": "89bcd06c07b009fd0e5218a3c4b2126f607d2d2d",
+      "transport": "Original installed Git HTTPS, existing gh credential consumer, no-prompt closed stdin and caller-owned finite deadlines",
+      "fresh_empty_bare_readback_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-retrospective-closeout-20261015/source-remote-object-readback.git",
+      "complete_changed_remote_bodies": [
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "bytes": 216888,
+          "sha256": "35589797e64d7886884eacaee43378405db692f8d1429bc0b27ca1d235612603",
+          "full_bytes_equal": true
+        },
+        {
+          "path": "provenance/skill-stack-doctor/native-manager142-gui-20261015.json",
+          "bytes": 460820,
+          "sha256": "2c35fff0458f3916598616852d4a8e8610295b19850f16d81d7b580d3bfc811b",
+          "full_bytes_equal": true
+        }
+      ],
+      "already_pushed_signed_commits": [
+        "83fcf078de519c8902253734bd163c09364337be",
+        "6025db8392e839c4d0daba8275caa898214aafa3"
+      ],
+      "full_affected_remote_readback": true,
+      "private_credentials_read_or_copied": false,
+      "sessions_restarted": false
+    }
   },
   "native_staged_secret_scan": {
     "version": "8.30.1",

@@ -30,26 +30,54 @@ remain unqualified. A later native Cua call reported the Mac locked and stopped
 that dependent inspection without restart, private-channel or unlock bypass.
 [Current Manager GUI and preservation receipt](skill-stack-doctor/native-manager142-gui-20261015.json)
 retains the complete public source/UI/results and failure recovery.
-Signed source `3e63dba45082969e2994c50a10c3e53aa6360321` was acknowledged
-by the original Git push. Complete affected remote readback remains unqualified:
-the original forge API returned EOF and the distinct native Git readback
-returned `SSL_ERROR_SYSCALL`. Neither failed operation is looped or treated as
-an authentication hold. Exact disposable cleanup follows signed local Git
-custody of complete evidence; remote acceptance remains required separately.
+The original forge API EOF and native Git `SSL_ERROR_SYSCALL` are retained
+as failed transport evidence, not authentication failures. After material
+network recovery, original no-prompt Git published the two later signed
+commits and independently fetched the remote objects into a new empty native
+bare repository. Remote main is exactly
+`6025db8392e839c4d0daba8275caa898214aafa3`; all 5,750 complete tree entries,
+paths, modes and blob IDs match, and both changed complete public bodies match.
+This closes the previous GUI-source publication/readback hold at that commit;
+it does not close parked GUI metadata or the other consumer requirements.
 At 04:04 UTC, complete evidence has signed local Git custody and exact
 no-follow housekeeping removed 28 verified disposable regular files and ten
 empty directories, releasing 676,187 bytes. The work root is absent; its parent
-identity remains. Source publication/readback is not called closed: the complete
-remote body check still depends on material transport recovery. No private
+identity remains. The later complete remote readback above closes that
+publication hold without changing the retained failed results. No private
 stores, Agent sessions or publisher sources were read, reset or formatted for
 cleanup. The original native 20 spacing regressions and exact staged scan pass.
 
-The MCP installation premise also changed: exact current Homebrew, PATH,
-system/user App and process metadata contain no ToolHive installation or
-running owner. The 13 October installed Studio observation is historical,
-not current availability. Resolve the intervening native-owner disposition
-before restoration; do not reinstall a retired owner or manufacture a second
-manager. MCP capability completion remains required.
+The human confirmed on 15 October that ToolHive was deliberately retired.
+Keep it retired: this supersedes the historical ToolHive-primary clause in the
+active goal and dated comparison, not the required MCP outcomes. Exact current
+App, Homebrew, PATH and process metadata contain no ToolHive installation.
+MCPorter 0.14.3 is present but installation and selected reads do not qualify a
+global GUI/marketplace/identity/consent/lifecycle replacement. Preserve existing
+native owners; do not reinstall ToolHive or create a second manager.
+
+The human separately authorized permanent deletion of obsolete Docker Desktop
+data, preserving OrbStack. Original metadata-only preflight and exact native
+deletion removed only `~/Library/Containers/com.docker.docker` and
+`~/Library/Group Containers/group.com.docker`, releasing 7,015,620,608 allocated
+bytes (6.534 GiB), not the sparse disk's logical size. All seven OrbStack
+container identities/images/states, six volume names/drivers, engine/context,
+shared Docker/OrbStack root metadata and six native CLI links are preserved.
+No global prune, credential read, shared `~/.docker` deletion, authentication
+prompt, App restart or permission change occurred. One unrelated live replayd
+group timestamp changed; its cause is unproved and all sibling identities,
+modes, owners and name sets remain. The initial overstrict timestamp assertion
+failure is retained rather than claiming frozen unrelated runtime state.
+[Exact retirement and preservation receipt](skill-stack-doctor/native-toolhive-retirement-docker-cleanup-20261015.json)
+owns complete metadata-only preflight and original deletion/acceptance results.
+
+At the 15 October owner snapshot, ETHOS reports a signed native merge effect
+without the complete terminal receipt or cleared merge markers. MEMORY reports
+remaining Hindsight interception/preload bindings, incomplete compressed-history
+and warm Episodic acceptance, and a latest Semantica workflow-authorization/review
+hold rather than maintainer rejection. Hermes advances the existing RepoWise
+derived-index owner. These are attributed owner reports, not Root completion.
+Review changed terminal evidence on 16 October UTC at a safe active-work boundary;
+do not repeat unchanged diagnostics or overwrite another owner's runtime.
 
 Active-work retrospective at 03:54 UTC: source repair and this bounded GUI
 slice are concrete deliveries, but discovery, receipts and isolated controls
@@ -828,9 +856,10 @@ open with no comments at the current forge check. No unchanged closed SDK,
 OpenCode, OMP or Prime failure is replayed; a reader success is not a useful
 model final or a superiority claim.
 
-ToolHive remains the admitted MCP primary. Original Studio and its shipped CLI
-match the admitted installation; a newer standalone CLI release is not permission
-to replace the App's shipped binary or create a parallel installation. Complete
+ToolHive's historical primary selection is withdrawn by the human's 15 October
+retirement confirmation. Do not restore it or silently promote a candidate.
+Current installed MCPorter and the affected native service/client owners must
+qualify the remaining required operations. Complete
 selected RepoWise documents and health results, Semantica source notes, and
 isolated source/vector recovery retain their tested boundaries. RepoWise's
 source-selection/embedding tail, useful retained-connection MCP final, exact
@@ -1277,11 +1306,11 @@ retry an unchanged refusal. Backend work is independent.
 
 #### Current acceptance boundary
 
-ToolHive is the historically admitted primary, not a currently verified
-installation: the 15 October exact App, Homebrew, PATH and process observations
-are absent. Resolve its intervening native-owner disposition before restoring
-or replacing it. Do not report a dated installation as live availability.
-Original bounded public loopback,
+ToolHive is deliberately retired by the human's 15 October confirmation, not
+an unavailable primary to restore. Preserve the existing native MCPorter,
+service and client owners; MCPorter 0.14.3 installation is not whole-manager
+GUI/marketplace, identity, consent or retained-connection lifecycle acceptance.
+The historical original bounded public loopback,
 restricted mounts/network and service stop/refusal/restoration journeys are
 accepted at their exact scopes.
 [Registered lifecycle acceptance](skill-stack-doctor/native-three-current-maintenance-20261010/current-codex-native-lifecycle-independent-review-20261010.json)
@@ -1443,6 +1472,11 @@ permission expansion was used to manufacture acceptance.
 
 Hermes/Fleet owns RepoWise generation/index/configuration and retained-session
 MCP results, identity/argument consent, refusal and recovery.
+ToolHive must remain retired. Root reconciles this exact latest instruction and
+the already installed native MCP surfaces against the existing required GUI,
+marketplace and lifecycle contract; no replacement installation is implied.
+The next decision uses the complete existing native MCPorter/Explorer consumer
+evidence and the named MCPHub security boundary, reviewed 16 October UTC.
 Qualify a supported complete source selector and complete embedding path before
 another affected generation; no source patch, fake export, second index or
 page-reader wrapper. Preserve the exact public outputs and private recovery
@@ -2627,14 +2661,15 @@ remain separate and incomplete; source counts cannot close those requirements.
 
 ### Current choices and reasons
 
-The installed primaries and named bounded backups remain the selected operating choices. Original comparison and losing-candidate rationale remain [complete at the signed preimage](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-choices-and-reasons); source review or an isolated backup test is not installed failover. Release labels below identify the admitted installation/candidate, not a new whole-host currency check.
+Skills Manager remains the Skills primary. The human's 15 October ToolHive retirement supersedes its dated MCP-primary selection; no unqualified candidate is automatically promoted. Original comparison and losing-candidate rationale remain [complete at the signed preimage](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-choices-and-reasons); source review or an isolated backup test is not installed failover. Release labels identify dated admission/candidates, not a new whole-host currency check.
 
-| Role           | Selected original owner                                                                                         | Accepted use and unresolved boundary                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| -------------- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills primary | [xingkongliang/skills-manager App 1.42.0](https://github.com/xingkongliang/skills-manager/releases/tag/v1.42.0) | One physical library, explicit per-Agent choices, original GUI/marketplace and full-source native updates. Original App, matching stamped CLI, signature and background startup are accepted. Actual Hindsight and UI/UX bodies and native no-difference results are qualified, with complete 82,037-byte and 16,309-byte CLI/file equality. The accidental Claude withdrawal was exactly restored. Parked Hindsight GUI path metadata, clamped AX paragraphs, unmeasured foreground continuity and automatic Hermes/Qwen or warm-session lifecycle remain separate. Preserve source preimages: unforced update may overwrite direct local edits. |
-| Skills backup  | [jiweiyeah/Skills-Manager 2.2.0](https://github.com/jiweiyeah/Skills-Manager/releases/tag/v2.2.0)               | Named local-link candidate, not global installation or ready takeover. Its original package/read/withdrawal test passed; broad adoption and companion-selection behavior failed. Source/pin/selection migration, GUI agreement, trustworthy supported installation and full takeover remain unqualified. Do not bypass quarantine/signing.                                                                                                                                                                                                                                                                                                        |
-| MCP primary    | [ToolHive Studio 0.40.1](https://github.com/stacklok/toolhive-studio/releases/tag/v0.40.1), shipped thv 0.50.0  | Historically admitted GUI/catalog/container owner with bounded public local acceptance. Current 15 October exact App/Homebrew/PATH/process metadata is absent; installation or intervening retirement ownership must be resolved before restoration. Do not claim current availability or install a parallel manager from historical evidence. Real identity/consent and affected warm-session lifecycle remain required. Preserve original restrictions and native consumer writers.                                                                                                                                                             |
-| MCP backup     | [samanhappy/mcphub 1.1.1](https://github.com/samanhappy/mcphub/releases/tag/v1.1.1)                             | Current isolated owner/buffer controls passed, but admin/ownerless children inherit management secrets. Not installed globally or ready unrestricted takeover. Secure listening, persistent credentials and actual configured consent/lifecycle remain unqualified. Old 1.1.0 lifecycle evidence is dated, not 1.1.1 acceptance.                                                                                                                                                                                                                                                                                                                  |
+| Role               | Selected original owner                                                                                         | Accepted use and unresolved boundary                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------------ | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Skills primary     | [xingkongliang/skills-manager App 1.42.0](https://github.com/xingkongliang/skills-manager/releases/tag/v1.42.0) | One physical library, explicit per-Agent choices, original GUI/marketplace and full-source native updates. Original App, matching stamped CLI, signature and background startup are accepted. Actual Hindsight and UI/UX bodies and native no-difference results are qualified, with complete 82,037-byte and 16,309-byte CLI/file equality. The accidental Claude withdrawal was exactly restored. Parked Hindsight GUI path metadata, clamped AX paragraphs, unmeasured foreground continuity and automatic Hermes/Qwen or warm-session lifecycle remain separate. Preserve source preimages: unforced update may overwrite direct local edits. |
+| Skills backup      | [jiweiyeah/Skills-Manager 2.2.0](https://github.com/jiweiyeah/Skills-Manager/releases/tag/v2.2.0)               | Named local-link candidate, not global installation or ready takeover. Its original package/read/withdrawal test passed; broad adoption and companion-selection behavior failed. Source/pin/selection migration, GUI agreement, trustworthy supported installation and full takeover remain unqualified. Do not bypass quarantine/signing.                                                                                                                                                                                                                                                                                                        |
+| MCP current owners | Installed MCPorter 0.14.3 plus the affected native service/client owners                                        | Preserve the existing operating surfaces. Current installation and selected native reads do not yet qualify a unified GUI/marketplace, identity/consent and warm-lifecycle replacement. Do not promote MCPHub or install another manager without repairing the exact remaining requirement.                                                                                                                                                                                                                                                                                                                                                       |
+| MCP retired        | [ToolHive Studio](https://github.com/stacklok/toolhive-studio)                                                  | Deliberately retired by the human on 15 October. Historical Studio 0.40.1 / shipped thv 0.50.0 receipts remain dated evidence, not a current primary or restoration obligation. Exact current App/Homebrew/PATH/process metadata is absent. Keep it retired.                                                                                                                                                                                                                                                                                                                                                                                      |
+| MCP backup         | [samanhappy/mcphub 1.1.1](https://github.com/samanhappy/mcphub/releases/tag/v1.1.1)                             | Current isolated owner/buffer controls passed, but admin/ownerless children inherit management secrets. Not installed globally or ready unrestricted takeover. Secure listening, persistent credentials and actual configured consent/lifecycle remain unqualified. Old 1.1.0 lifecycle evidence is dated, not 1.1.1 acceptance.                                                                                                                                                                                                                                                                                                                  |
 
 SkillsGate is retired. Vercel `skills` complements discovery/acquisition, not GUI management; SkillKit is not the selected replacement. cc-skills and SkillOpt remain deferred; SkillAlchemy is not installed. MCPHub was not excluded: it is the named MCP backup with the explicit defect above. 1MCP failed actual connected withdrawal, MCPManager lacked the demonstrated manager operations, and the other organization/container/proxy candidates have distinct unqualified exposure. Retain the complete original comparisons instead of shopping for another framework without a required failure.
 
