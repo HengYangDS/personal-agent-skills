@@ -7,7 +7,7 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-At 01:00 UTC on 15 October, seven selected Addy Osmani packages are updated
+At 01:20 UTC on 15 October, seven selected Addy Osmani packages are updated
 to the unchanged official stable `0.6.13` commit
 `aeac41d4d005999432bb7312f7ff06383a91d59d`: documentation-and-adrs,
 frontend-ui-engineering, idea-refine, performance-optimization,
@@ -31,12 +31,22 @@ preserves full public originals, preimages, results and the failed caller
 signature attempt. The direct official subtree still omits its mandatory
 root MIT notice; no-force binding reports a content difference. Retain only
 the existing notice-complete distribution, not a modified procedure or a
-second updater. Source publication, the seven temporary local bindings'
-return to their original public Git source, native backup and exact cleanup
-remain pending. Running Manager startup/GUI, Hermes/Qwen same-connection
+second updater. Signed source `4625eea3a0933caca6847d181384e1330e02d0dc`
+matches all 5,779 remote leaves/modes/blob IDs and 22 complete changed or
+original bodies. All seven original public Git URL/subpath/branch bindings
+are restored under the same IDs; all 14 native no-force preview/application
+reports say `content_changed=false`. Native backup
+`08f711f37680017a08804d0289179008c97c23b8` matches all 3,084 remote
+leaves/modes/blob IDs and 29 complete package/notice/recovery/metadata bodies.
+Its original device-local backup identity is unchanged. The existing recovery
+map changes only seven observed source revisions and three changed shared
+reference fields; all unrelated bytes and its modes/owners/inode survive.
+Original operational formatting/checks and 20 regressions pass without
+formatting publisher sources; the exact staged source secret scan passes.
+Exact owned cleanup remains pending. Running Manager startup/GUI, Hermes/Qwen same-connection
 refresh and useful tasks/natural selection remain separately incomplete.
 Active-work retrospective: close this accepted finite batch through those
-remaining native operations; do not repeat passed source/read tests or
+remaining exact cleanup and evidence publication; do not repeat passed source/read tests or
 bypass the retained lockscreen and consumer-lifecycle boundaries.
 
 At 22:58 UTC on 14 October, `find-skills` is restored to the complete
