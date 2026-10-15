@@ -19,6 +19,21 @@ retains both failed caller assumptions and the qualified raw configuration
 rollback. The Hermes maintenance window is released; publication and exact
 test-fixture housekeeping complete this batch, not the active whole goal.
 
+Signed source `6f8dd301ca32bda4537359dda3b2467d99fd6c85` is published;
+independent native readback matches all 5,754 tree entries and both complete
+changed public bodies. The first unnecessary full-history fetch exceeded its
+60-second caller deadline; original shallow filtered fetch qualifies the current
+tree and complete changed blobs, without changing authentication. The failure
+remains in the receipt. Native validation passes all 20 original spacing tests
+and the exact redacted staged scan; publisher Skills are not formatting inputs.
+At 07:59 UTC, metadata-only no-follow cleanup removes the exact released fixture
+and readback root: 28 regular files, 23 directories and 211,993,261 regular bytes.
+The root is absent; parent and foreign sibling identities/modes/owners remain.
+No live credential/session/configuration store or shared service is cleaned.
+The physical library remains at `b949e3717bec8d955c1a9eee76a92e8f7fc6d02a`;
+one subsequently observed native Manager temporary row is foreign active state,
+not Root residue or a deletion target.
+
 At 03:54 UTC on 15 October, original Homebrew Skills Manager `1.42.0`
 has started through supported background Cua and republished its original
 stamped CLI as `1.42.0`. All 277 IDs, complete sources, tags, presets and

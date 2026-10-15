@@ -1243,5 +1243,859 @@
     "daemon_start_observed": "Tue Oct 13 23:45:56 2026",
     "no_ToolHive_reinstallation": true,
     "native_CUA_App_inventory_is_historical_not_installation_authority": "ToolHive appears as nonrunning recent-use metadata; exact installed App/Homebrew/PATH/process absence remains the existing retirement owner."
+  },
+  "source_publication_acceptance": {
+    "at_utc": "2026-10-15T07:57:54.615078+00:00",
+    "published_commit": "6f8dd301ca32bda4537359dda3b2467d99fd6c85",
+    "native_no_prompt_push_accepted": true,
+    "original_full_history_readback_timeout": {
+      "deadline_seconds": 60,
+      "exit_code": 124,
+      "exact_commit_not_resolved_at_timeout": true,
+      "owned_incomplete_pack_preserved_until_cleanup": true,
+      "cause": "Unnecessary full Git history exceeded caller budget; not an authentication failure."
+    },
+    "corrected_native_readback": "Original git fetch --depth=1 --filter=blob:none --no-tags into independent initially empty bare repository; complete latest tree and both changed bodies fetched/read back. The changed blob reads are complete, not metadata-only.",
+    "complete_tree_equal": true,
+    "tree_entries": 5754,
+    "changed_bodies": [
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "bytes": 227578,
+        "sha256": "c67ba0844b85ba3118717717900f66bb875a0d333468a6bcd41701054624b81f",
+        "complete_local_remote_file_equal": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-hermes-repowise-binding-20261015.json",
+        "bytes": 78712,
+        "sha256": "a4ace742b3473516f3d4b75f4bbdae6f505d555192cc61d09fefe7466cc8e37d",
+        "complete_local_remote_file_equal": true
+      }
+    ],
+    "signature_verified": true,
+    "signature_verification": "Original native git verify-commit exited 0. Full original public verification output remains in the existing conversation; no signer fingerprint is necessary in the operational receipt.",
+    "source_modes": {
+      "type": "Git exact tree modes plus source public bodies"
+    },
+    "private_fixture_stores_not_exported_or_hashed": true
+  },
+  "native_local_validation": {
+    "at_utc": "2026-10-15T07:59:40.806001+00:00",
+    "native_formatter": "Prettier 3.9.10 through declared deno tasks",
+    "native_runtime": "Deno 2.9.7 stable",
+    "fmt_exit": 0,
+    "fmt_existing_owned_inputs_unchanged": true,
+    "check_exit": 0,
+    "test_exit": 0,
+    "tests_passed": 20,
+    "tests_failed": 0,
+    "redacted_original_staged_gitleaks_exit": 0,
+    "secret_scan_scope": "Exact staged changes; no private stores or source-wide dump.",
+    "original_publisher_Skills_not_formatted": true,
+    "full_test_output_custody": "Existing native tool results in this conversation; no second progress ledger."
+  },
+  "exact_housekeeping_acceptance": {
+    "preview": {
+      "at_utc": "2026-10-15T07:59:35.227379+00:00",
+      "target_parent": "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+      "exact_target": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015",
+      "files": 28,
+      "directories_including_root": 23,
+      "regular_file_bytes": 211993261,
+      "classified_disposable": "original native test fixture, generated private config/cache/backups and native independent readback including failed incomplete pack",
+      "private_content_reads_exports_and_hashes": false,
+      "source_receipt_and_existing_failed_evidence_preserved": true,
+      "preserve_parent_and_foreign_siblings": true
+    },
+    "metadata_manifest": [
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git",
+        "relative": "remote-readback.git",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463164989,
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 288,
+          "mtime_ns": 1792051016596575944,
+          "nlink": 9
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home",
+        "relative": "fixture-home",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811954,
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 512,
+          "mtime_ns": 1792049867772831968,
+          "nlink": 16
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects",
+        "relative": "remote-readback.git/objects",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463165004,
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 128,
+          "mtime_ns": 1792051074052650448,
+          "nlink": 4
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/hooks",
+        "relative": "remote-readback.git/hooks",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463164990,
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 96,
+          "mtime_ns": 1792050896791461498,
+          "nlink": 3
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/refs",
+        "relative": "remote-readback.git/refs",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463165000,
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 128,
+          "mtime_ns": 1792050896795747680,
+          "nlink": 4
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/config",
+        "relative": "remote-readback.git/config",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463310929,
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 223,
+          "mtime_ns": 1792051010502571676,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/shallow",
+        "relative": "remote-readback.git/shallow",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463316503,
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 41,
+          "mtime_ns": 1792051015970314293,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/HEAD",
+        "relative": "remote-readback.git/HEAD",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463165003,
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 21,
+          "mtime_ns": 1792050896795907763,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/FETCH_HEAD",
+        "relative": "remote-readback.git/FETCH_HEAD",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463165007,
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 103,
+          "mtime_ns": 1792051016596930154,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/pack",
+        "relative": "remote-readback.git/objects/pack",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463165005,
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 480,
+          "mtime_ns": 1792051073686371648,
+          "nlink": 15
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/info",
+        "relative": "remote-readback.git/objects/info",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463165006,
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 64,
+          "mtime_ns": 1792050896796127848,
+          "nlink": 2
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/pack/pack-781648e4e43324a246c882dd43fd0aabdeda82f8.idx",
+        "relative": "remote-readback.git/objects/pack/pack-781648e4e43324a246c882dd43fd0aabdeda82f8.idx",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463317192,
+          "mode": 292,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 40272,
+          "mtime_ns": 1792051016591289384,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/pack/pack-9c4510efaf17f7faf493f7aae1bd771db97747ff.promisor",
+        "relative": "remote-readback.git/objects/pack/pack-9c4510efaf17f7faf493f7aae1bd771db97747ff.promisor",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463416735,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 0,
+          "mtime_ns": 1792051062084476833,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/pack/pack-9c4510efaf17f7faf493f7aae1bd771db97747ff.pack",
+        "relative": "remote-readback.git/objects/pack/pack-9c4510efaf17f7faf493f7aae1bd771db97747ff.pack",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463415297,
+          "mode": 292,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 73619,
+          "mtime_ns": 1792051062083594664,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/pack/pack-9c4510efaf17f7faf493f7aae1bd771db97747ff.rev",
+        "relative": "remote-readback.git/objects/pack/pack-9c4510efaf17f7faf493f7aae1bd771db97747ff.rev",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463416729,
+          "mode": 292,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 56,
+          "mtime_ns": 1792051062084121416,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/pack/pack-713221a548b25064b4229f21c4747bc249e101e0.idx",
+        "relative": "remote-readback.git/objects/pack/pack-713221a548b25064b4229f21c4747bc249e101e0.idx",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463453424,
+          "mode": 292,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 1100,
+          "mtime_ns": 1792051073683695431,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/pack/pack-713221a548b25064b4229f21c4747bc249e101e0.pack",
+        "relative": "remote-readback.git/objects/pack/pack-713221a548b25064b4229f21c4747bc249e101e0.pack",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463453236,
+          "mode": 292,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 8911,
+          "mtime_ns": 1792051073681403131,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/pack/pack-781648e4e43324a246c882dd43fd0aabdeda82f8.promisor",
+        "relative": "remote-readback.git/objects/pack/pack-781648e4e43324a246c882dd43fd0aabdeda82f8.promisor",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463317195,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 57,
+          "mtime_ns": 1792051016596170276,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/pack/pack-713221a548b25064b4229f21c4747bc249e101e0.promisor",
+        "relative": "remote-readback.git/objects/pack/pack-713221a548b25064b4229f21c4747bc249e101e0.promisor",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463453428,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 0,
+          "mtime_ns": 1792051073685143727,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/pack/pack-781648e4e43324a246c882dd43fd0aabdeda82f8.rev",
+        "relative": "remote-readback.git/objects/pack/pack-781648e4e43324a246c882dd43fd0aabdeda82f8.rev",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463317193,
+          "mode": 292,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 5652,
+          "mtime_ns": 1792051016591590386,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/pack/pack-781648e4e43324a246c882dd43fd0aabdeda82f8.pack",
+        "relative": "remote-readback.git/objects/pack/pack-781648e4e43324a246c882dd43fd0aabdeda82f8.pack",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463316516,
+          "mode": 292,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 229700,
+          "mtime_ns": 1792051016590616257,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/pack/pack-713221a548b25064b4229f21c4747bc249e101e0.rev",
+        "relative": "remote-readback.git/objects/pack/pack-713221a548b25064b4229f21c4747bc249e101e0.rev",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463453426,
+          "mode": 292,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 56,
+          "mtime_ns": 1792051073684078765,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/pack/pack-9c4510efaf17f7faf493f7aae1bd771db97747ff.idx",
+        "relative": "remote-readback.git/objects/pack/pack-9c4510efaf17f7faf493f7aae1bd771db97747ff.idx",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463416727,
+          "mode": 292,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 1100,
+          "mtime_ns": 1792051062083829164,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/objects/pack/tmp_pack_WneK2V",
+        "relative": "remote-readback.git/objects/pack/tmp_pack_WneK2V",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463165295,
+          "mode": 292,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 211612171,
+          "mtime_ns": 1792050956805060628,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/hooks/pre-commit",
+        "relative": "remote-readback.git/hooks/pre-commit",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463164991,
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 658,
+          "mtime_ns": 1792050896791529499,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/refs/heads",
+        "relative": "remote-readback.git/refs/heads",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463165001,
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 64,
+          "mtime_ns": 1792050896795707596,
+          "nlink": 2
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/remote-readback.git/refs/tags",
+        "relative": "remote-readback.git/refs/tags",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463165002,
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 64,
+          "mtime_ns": 1792050896795746096,
+          "nlink": 2
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/pairing",
+        "relative": "fixture-home/pairing",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811985,
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 64,
+          "mtime_ns": 1792048588721504070,
+          "nlink": 2
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/cache",
+        "relative": "fixture-home/cache",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462812027,
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 96,
+          "mtime_ns": 1792049866626589975,
+          "nlink": 3
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/image_cache",
+        "relative": "fixture-home/image_cache",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811987,
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 64,
+          "mtime_ns": 1792048588721838988,
+          "nlink": 2
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/sessions",
+        "relative": "fixture-home/sessions",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811981,
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 64,
+          "mtime_ns": 1792048588720874651,
+          "nlink": 2
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/logs",
+        "relative": "fixture-home/logs",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811982,
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 128,
+          "mtime_ns": 1792048588773813299,
+          "nlink": 4
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/hooks",
+        "relative": "fixture-home/hooks",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811986,
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 64,
+          "mtime_ns": 1792048588721685029,
+          "nlink": 2
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/skills",
+        "relative": "fixture-home/skills",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811989,
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 64,
+          "mtime_ns": 1792048588722087447,
+          "nlink": 2
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/backups",
+        "relative": "fixture-home/backups",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811991,
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 96,
+          "mtime_ns": 1792048588724213704,
+          "nlink": 3
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/memories",
+        "relative": "fixture-home/memories",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811984,
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 64,
+          "mtime_ns": 1792048588721364361,
+          "nlink": 2
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/audio_cache",
+        "relative": "fixture-home/audio_cache",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811988,
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 64,
+          "mtime_ns": 1792048588721980030,
+          "nlink": 2
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/cron",
+        "relative": "fixture-home/cron",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811980,
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 64,
+          "mtime_ns": 1792048588720641858,
+          "nlink": 2
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/config.yaml",
+        "relative": "fixture-home/config.yaml",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463023369,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 212,
+          "mtime_ns": 1792049867772565051,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/.mcp-discovery.lock",
+        "relative": "fixture-home/.mcp-discovery.lock",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463021981,
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 0,
+          "mtime_ns": 1792049866210169701,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/SOUL.md",
+        "relative": "fixture-home/SOUL.md",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811990,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 667,
+          "mtime_ns": 1792048588722277364,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/cache/mcp_schema_cache.json",
+        "relative": "fixture-home/cache/mcp_schema_cache.json",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463023349,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 16004,
+          "mtime_ns": 1792049866626397141,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/logs/curator",
+        "relative": "fixture-home/logs/curator",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811983,
+          "mode": 448,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 64,
+          "mtime_ns": 1792048588721114027,
+          "nlink": 2
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/logs/mcp-stderr.log",
+        "relative": "fixture-home/logs/mcp-stderr.log",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811995,
+          "mode": 420,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 420,
+          "mtime_ns": 1792049866247577357,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/backups/config",
+        "relative": "fixture-home/backups/config",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462811992,
+          "mode": 493,
+          "uid": 501,
+          "gid": 20,
+          "type": 16384,
+          "size": 224,
+          "mtime_ns": 1792049866174770176,
+          "nlink": 7
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/backups/config/config.yaml.good.20261015-153746",
+        "relative": "fixture-home/backups/config/config.yaml.good.20261015-153746",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463023340,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 212,
+          "mtime_ns": 1792049866171269166,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/backups/config/config.yaml.good.20261015-153713",
+        "relative": "fixture-home/backups/config/config.yaml.good.20261015-153713",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3463021971,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 791,
+          "mtime_ns": 1792049833137165399,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/backups/config/config.yaml.good.20261015-151807",
+        "relative": "fixture-home/backups/config/config.yaml.good.20261015-151807",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462819815,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 212,
+          "mtime_ns": 1792048687030905544,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/backups/config/config.yaml.good.20261015-151806",
+        "relative": "fixture-home/backups/config/config.yaml.good.20261015-151806",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462819692,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 791,
+          "mtime_ns": 1792048686334605928,
+          "nlink": 1
+        }
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home/backups/config/config.yaml.good.20261015-151805",
+        "relative": "fixture-home/backups/config/config.yaml.good.20261015-151805",
+        "metadata": {
+          "dev": 16777233,
+          "ino": 3462819579,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20,
+          "type": 32768,
+          "size": 212,
+          "mtime_ns": 1792048685710630279,
+          "nlink": 1
+        }
+      }
+    ],
+    "native_lsof_exit": 1,
+    "native_lsof_complete_empty_stdout_stderr": true,
+    "root_absent": true,
+    "parent_identity_mode_owner_equal": true,
+    "all_foreign_sibling_names_identities_modes_owners_equal": true,
+    "only_exact_classified_files_unlinked_no_follow_then_empty_directories_removed": true,
+    "private_store_contents_not_hashed_or_exported": true,
+    "unique_source_public_results_failures_and_native_runtime_backups_preserved": true,
+    "shared_MCPorter_daemon_and_live_Hermes_OrbStack_native_roots_not_touched": true,
+    "maintenance_window_released_before_cleanup": true
+  },
+  "closeout_checkpoint": {
+    "at_utc": "2026-10-15T08:01:01.337595+00:00",
+    "facts": "Closed original Hermes configuration binding, complete valid selected no-model read, native fixture withdrawal/refusal/restoration, original Desktop connector visibility, signed source publication/readback and exact fixture cleanup.",
+    "evidence": "Existing native source receipt, complete public raw result records, exact current source/remote objects and original 20-test output.",
+    "unproved": "Warm-session original-model invocation, argument consent, retained-connection lifecycle, full source/index freshness and all eight whole-program groups remain open. Connector Refresh tools is only a probe.",
+    "next_action": "Hermes/Fleet owns supported original-model invocation and complete result, consent and lifecycle; Root preserves existing selected owners and advances only changed required gaps. Maintenance window released.",
+    "no_unchanged_trials_replayed": true,
+    "current_physical_library_HEAD": "b949e3717bec8d955c1a9eee76a92e8f7fc6d02a",
+    "foreign_native_Manager_temporary_row_seen_after_window_release": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/.skills-manager/skills/d68589c1-2bcd-4910-a413-b27b6d869996.json.tmp.01a13e93-704a-7963-ba0b-6032bf87f15f",
+    "foreign_row_not_read_hashed_deleted_or_classified_as_root_residue": true,
+    "whole_goal_status": "active"
+  },
+  "closeout_scan_and_publication_failures": {
+    "at_utc": "2026-10-15T08:02:38.112923+00:00",
+    "initial_closeout_staged_gitleaks_exit": 1,
+    "rule": "generic-api-key",
+    "path": "provenance/skill-stack-doctor/native-hermes-repowise-binding-20261015.json",
+    "initial_line": 1276,
+    "diagnosed_subject": "Public ED25519 signing-key fingerprint in successful native verification text, not a secret or credential hash.",
+    "original_scan_output_retained": "Exact redacted native tool result in this conversation.",
+    "repair": "Remove unnecessary public fingerprint wording from the unexposed owned receipt; keep native signature verification and all actual acceptance. Do not add scanner ignores or relax rules.",
+    "process_lapse": "The pending staged scan was not read before the next commit call. The signed closeout commit was attempted; its native SSH push then failed. No successful remote closeout publication is claimed.",
+    "native_SSH_push_exit": 128,
+    "native_SSH_error": "Permission denied (publickey).",
+    "no_unchanged_auth_retry_no_login_no_key_copy_no_scope_widening": true,
+    "latest_successful_published_commit": "6f8dd301ca32bda4537359dda3b2467d99fd6c85",
+    "closure_commit_publication": "held pending a different already-authenticated original native consumer"
   }
 }
