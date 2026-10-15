@@ -1040,8 +1040,9 @@ intranet; use the already-authorized GitHub path without probing GitLab.
 Every superseded count, result, failure, limitation and link remains in the
 [complete signed predecessor](https://github.com/HengYangDS/personal-agent-skills/blob/61e171b90dc463aded57f5817206aa200a5178b0/provenance/agents-installed-2026-09-30.md).
 Offline reading is `git show 61e171b90dc463aded57f5817206aa200a5178b0:provenance/agents-installed-2026-09-30.md`.
-That immutable history is not another live progress owner. The complete Facts,
-eight outcome sections and evaluation/primary-backup contract below are unchanged.
+That immutable history is not another live progress owner. The eight required
+outcomes and evaluation contract remain; current facts and executable actions
+below follow the latest verified state and human choices.
 
 ## Facts
 
@@ -1049,15 +1050,15 @@ Skills/library observations were refreshed on 15 October UTC through the install
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                                                 | Acceptance limit                                                                                    |
-| ------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.41.0 and one physical library                          | An available CLI or link is not a loaded task or current GUI proof.                                 |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                             | Its parent and external-state namespace are not the resolver's package root.                        |
-| Sources             | 277 package rows: 263 Git, one skills.sh, ten imports and three local bindings         | 230 Git rows use this maintained distribution, not a direct author binding.                         |
-| Explicit deployment | 737 pairs across 16 consumers; 476 currently inspected literal links; 56 Agent records | This link inspection is batch-scoped, not an exhaustive native-extra or loaded-task count.          |
-| Maintained source   | 242 package directories and 1,727 complete regular package files                       | Three official Office copies retired; their complete central packages remain.                       |
-| MCP owner           | Original ToolHive Studio 0.40.1 and shipped thv 0.50.0                                 | Configured workloads do not prove complete semantics, consent or running-user withdrawal.           |
-| Native backup       | Original native snapshot `5e1b100d9bb23a05379c430c960054ac1e18cef7`                    | All 3,084 remote leaves/modes/blob IDs and 35 complete affected bodies verified; not live failover. |
+| Subject             | Current observed scope                                                                | Acceptance limit                                                                                    |
+| ------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.42.0 and one physical library                         | An available CLI or link is not a loaded task or current GUI proof.                                 |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                            | Its parent and external-state namespace are not the resolver's package root.                        |
+| Sources             | 277 package rows: 263 Git, one skills.sh, ten imports and three local bindings        | 229 Git rows use this maintained distribution, not a direct author binding.                         |
+| Explicit deployment | 737 pairs across 16 consumers; all selected literal links preserved; 56 Agent records | 763 inspected links include 26 native/compatibility extras; links do not prove loaded tasks.        |
+| Maintained source   | 242 package directories and 1,727 complete regular package files                      | Three official Office copies retired; their complete central packages remain.                       |
+| MCP current owners  | Existing MCPorter 0.14.3 and affected native service/client owners; ToolHive retired  | A replacement unified GUI/marketplace and complete consent/lifecycle remain unqualified.            |
+| Native backup       | Original native snapshot `5e1b100d9bb23a05379c430c960054ac1e18cef7`                   | All 3,084 remote leaves/modes/blob IDs and 35 complete affected bodies verified; not live failover. |
 
 The three separately owned local bindings are the original Hindsight, OpenMontage and REA
 packages, not local inventions. 107 of the 131 manual imports have qualified
@@ -2419,13 +2420,14 @@ supported current Codex MCP refresh, consumed predecessor runtimes, iTerm,
 guest/job/toolchain boundaries and precise recovery release.
 Original Context7 monthly-quota refusal is closed until the dependency changes.
 
-The 14 October original release check confirms Manager 1.41.0 and Studio 0.40.1
-remain stable latest. Studio's original shipped ToolHive is 0.50.0; the separate
-ToolHive CLI publisher now has stable 0.53.0. These installation owners are not
-interchangeable. Fleet owns qualifying the newer original native CLI against the
-current Studio, workloads, policies and recovery before any cutover; do not
-replace an App payload or install a parallel binary solely for version parity.
-Review at the next safe active-work boundary on 14 October UTC.
+Current original Manager and its verified bridge are 1.42.0. The dated Studio
+and ToolHive version comparisons remain historical only: the human's 15 October
+retirement removes ToolHive upgrade/cutover from the executable plan. Keep it
+retired and preserve OrbStack, the shared Docker configuration and Homebrew CLI.
+Existing native owners qualify the remaining actual-consumer outcomes; do not
+install a second manager or replace an App payload solely for version parity.
+Review changed owner evidence at the next safe active-work boundary on
+16 October UTC.
 
 Preserve the Python 3.12 compatibility line, project pins/lockfiles, protected
 ChatGPT and Mac sessions, native models and credential stores.
