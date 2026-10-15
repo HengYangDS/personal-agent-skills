@@ -47,8 +47,11 @@ The 20 original Markdown regressions and 12 reader regressions pass. The
 Claude sender additionally reports that its running session discovered the
 corrected description at 21:18 local; it has not read or invoked the Skill.
 That attributed discovery is not independent warm-session use acceptance.
-The final bounded public-evidence preservation and exact fixture cleanup are
-being closed in this batch; the larger workstation goal remains active.
+Complete public preimages, including the caller-deadline Markdown fixture,
+are preserved before exact no-follow cleanup. The sender's current waiting
+reader is foreign active state and remains untouched; no repeated withdrawal
+or additional model trial is required for this batch. The larger workstation
+goal remains active.
 
 At 11:11 UTC on 15 October, imported `ocr-and-documents` retains its original
 ID, import binding and Hermes-only choice. All four original files match the
