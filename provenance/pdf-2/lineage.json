@@ -499,14 +499,14 @@
     }
   },
   "maintenance": {
-    "owner": "Existing personal-agent-skills and original Skills Manager",
-    "canonical_source_path": "skills/pdf-2",
+    "owner": "Original Skills Manager with direct official NousResearch/hermes-agent source",
+    "canonical_source_path": "Official skills/productivity/pdf; local skills/pdf-2 remains the complete preserved distribution and history, not the runtime update authority",
     "change": "Preserve complete unchanged stable publisher sources and full original notices; retain exact untouched user-import predecessor, IDs and explicit choices. No original formatting, shortening, padding or example execution.",
     "added_original_resources": [],
-    "native_update": "Content-identical baseline local bind without sync followed by same-ID original update; existing private-forge content-identical no-force native Git source bind after signed publication.",
-    "source_currency": "Hermes stable v0.21.7 distribution, not primary-software runtime version or all-running-consumer refresh.",
-    "forge_visibility": "Existing private GitHub source repository; native authenticated distribution, not anonymous public availability.",
-    "accepted_native_source_binding": {
+    "native_update": "Original no-force same-ID set-source to the complete official stable package; original check/update remains the only package-update owner",
+    "source_currency": "Complete package byte/mode parity with latest stable Hermes v0.22.1 at 297552a9d646119871391d202509822cd86330df; not all PDF task or running-consumer acceptance",
+    "forge_visibility": "Official public author repository; no longer depends on the personal maintained distribution for updates",
+    "historical_distribution_binding": {
       "skill_id": "bb42e2fe-a4b4-45de-aa8c-3681c602600d",
       "name": "pdf",
       "previous_source_type": "local",
@@ -517,6 +517,177 @@
       "revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb",
       "content_changed": false,
       "dry_run": false
+    },
+    "accepted_direct_official_binding": {
+      "skill_id": "bb42e2fe-a4b4-45de-aa8c-3681c602600d",
+      "name": "pdf",
+      "previous_source_type": "git",
+      "previous_source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "clone_url": "https://github.com/NousResearch/hermes-agent.git",
+      "subpath": "skills/productivity/pdf",
+      "branch": "v0.22.1",
+      "revision": "297552a9d646119871391d202509822cd86330df",
+      "content_changed": false,
+      "dry_run": false
+    },
+    "direct_official_source_acceptance_2026_10_15": {
+      "at_utc": "2026-10-15T05:55:20.669777+00:00",
+      "entire_package_and_original_notice_unchanged": true,
+      "same_ID_physical_name_and_zero_choices": true,
+      "complete_native_read": true,
+      "exact_null_branch_root_Git_rollback": true,
+      "publisher_revision": "297552a9d646119871391d202509822cd86330df",
+      "full_source_manifest": [
+        {
+          "path": "LICENSE",
+          "bytes": 1070,
+          "mode": 420,
+          "sha256": "8aa3c7717d57a68490c31eef4b57b6887e892f0566ff866078ebd76113d357e2",
+          "git_blob": "0dddbf167070de3fd2f48f192feb198ac98d1f63"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 12489,
+          "mode": 420,
+          "sha256": "c16b9c159a3a0b49353bfcd10c498b02aef3d319207b1019aa7dc8db129d06ab",
+          "git_blob": "26e357f93a0784bb4c6928d1a0f4a7a28a0a6475"
+        },
+        {
+          "path": "references/forms.md",
+          "bytes": 3950,
+          "mode": 420,
+          "sha256": "471517e0b154fb765d04416f089b7e999103804b964a84675af49e2d53ee8da0",
+          "git_blob": "155c15c73901d2fa8b799b0c4365660a44a73d15"
+        },
+        {
+          "path": "references/nano-pdf-editing.md",
+          "bytes": 1342,
+          "mode": 420,
+          "sha256": "2f0b15bd1ebbd45cf37ed257723ad63aa70b623b97f5242c886c14f8968cd773",
+          "git_blob": "44ecde5d906e4b134503de9431a8f1f6bddfad8d"
+        },
+        {
+          "path": "references/ocr-extraction.md",
+          "bytes": 5615,
+          "mode": 420,
+          "sha256": "1bba1451fbaa50842890e7b75a1ad226dfe9791619cb4df3d705e2a38b606da6",
+          "git_blob": "416fb6cfeaa5c00c324b7f63a4d32f1c208a0df1"
+        },
+        {
+          "path": "scripts/_raster.py",
+          "bytes": 2613,
+          "mode": 420,
+          "sha256": "29b3544d56ab6217f3e4e1ed50fb4415212f8fa5503100c3dce2addf82ecbff4",
+          "git_blob": "a38c9b9aaad727247c8ba8fc9687a45d4be5ee7c"
+        },
+        {
+          "path": "scripts/extract_marker.py",
+          "bytes": 3458,
+          "mode": 420,
+          "sha256": "a115ee1da5b88f7ab61c480ef9efb2b371350bed8f1cface7668898ba80aae38",
+          "git_blob": "044eda22b07843888e2ad1a0692b1da7cf9e858b"
+        },
+        {
+          "path": "scripts/extract_pymupdf.py",
+          "bytes": 3671,
+          "mode": 420,
+          "sha256": "784d233ee9849ce78cddc8253c87172c06a0b62c41aff7215fd97b77766babc8",
+          "git_blob": "0edc2bd51feccf51e0a27b23e18a0d36a106b3a0"
+        },
+        {
+          "path": "scripts/pdf_create.py",
+          "bytes": 4562,
+          "mode": 420,
+          "sha256": "2a7a7c06c608e82cc11684bb67ff9cdb3bf8cbe6df38c6f4b1096dd2686f993c",
+          "git_blob": "1b8be755e53a8102a2ade5a5b1a5d286214f285e"
+        },
+        {
+          "path": "scripts/pdf_fill_form.py",
+          "bytes": 3887,
+          "mode": 420,
+          "sha256": "d66d504d7f7fcb85c28881065c47dfbc6ac9b47294471531a7f013178c72a1ad",
+          "git_blob": "ad0407f9b82f5c67ec6fc197d296095fcf8d4951"
+        },
+        {
+          "path": "scripts/pdf_form_layout.py",
+          "bytes": 7131,
+          "mode": 420,
+          "sha256": "f654e386a8b1e5a26a1530b16d36177310dd48c6cb589ec6cf3dc1898a8ccdf9",
+          "git_blob": "ed5e5a88b0cd2258aec72a142ddfe9f87dd09cfc"
+        },
+        {
+          "path": "scripts/pdf_make_form.py",
+          "bytes": 5988,
+          "mode": 420,
+          "sha256": "a194791f2d6504da9e629976620ac227a18a6ea14784d428c4cf4f57fafd6c3d",
+          "git_blob": "7ee6a551262cf80d61819dd9c6d16f445948f657"
+        },
+        {
+          "path": "scripts/pdf_merge.py",
+          "bytes": 1686,
+          "mode": 420,
+          "sha256": "c1cf231f73b02790069227a4f711475b4b329c91e30e77826f24c05935674248",
+          "git_blob": "af628768256944c8695f1bc1c7554101b6fc4df9"
+        },
+        {
+          "path": "scripts/pdf_meta.py",
+          "bytes": 4458,
+          "mode": 420,
+          "sha256": "989c2564bb31d8b20abd53a4d7f86a603c930bd868e0201ad4cdec92d5487460",
+          "git_blob": "005a142f5d7bdb840386b2b6e1fa15a46c1284b2"
+        },
+        {
+          "path": "scripts/pdf_page_image.py",
+          "bytes": 3589,
+          "mode": 420,
+          "sha256": "40ad843fd50bd6bd91af1fd53de1cff1faf885921294afd304d0abf0fe93e4e2",
+          "git_blob": "eeecdc8f7b0acc6071c3dd267ecb977a5c2d4849"
+        },
+        {
+          "path": "scripts/pdf_read.py",
+          "bytes": 5895,
+          "mode": 420,
+          "sha256": "7d623cbbb6319f9f161dd769972250b08c426c291ed0af1a8304bec20437bfb2",
+          "git_blob": "208785863ab2a1030abfae50bf89cc4d1ecde64e"
+        },
+        {
+          "path": "scripts/pdf_secure.py",
+          "bytes": 2679,
+          "mode": 420,
+          "sha256": "65d0ba6733cb945e6147e4b46e0b6db0816096440b0f4fe24cc953307805e01b",
+          "git_blob": "e6644be9ff770b14d85c9f93ca4bdaf5db612d09"
+        },
+        {
+          "path": "scripts/pdf_split.py",
+          "bytes": 3045,
+          "mode": 420,
+          "sha256": "1e3d8f8e9aa8aa5445f8587e402e3bab65c785eb5b4aea120bc5b6216cb57cba",
+          "git_blob": "d9bca751de4c946bc3d0644d53f1b376d3761206"
+        },
+        {
+          "path": "scripts/pdf_stamp.py",
+          "bytes": 5779,
+          "mode": 420,
+          "sha256": "e3bf6e29634be35ff99fee8a21a3e5f4f610298cb158942496d0949f0a941390",
+          "git_blob": "f346f60a9f1170b0c061f0107c6ad6cff40d6c54"
+        },
+        {
+          "path": "scripts/pdf_watermark.py",
+          "bytes": 1852,
+          "mode": 420,
+          "sha256": "d903977ee37194ad18bba205d2d96eefbbe6670519bcd8ae285f619645005ae2",
+          "git_blob": "472b5411ab6eb0c7b27cd4201185ce6737d618a6"
+        },
+        {
+          "path": "tests/test_pdf_skill.py",
+          "bytes": 17440,
+          "mode": 420,
+          "sha256": "3715252149b888c87b5d17d1cc683a52f0951da782dbfa56147a3a99f762efb8",
+          "git_blob": "aaff9f5c1097bdf2cbcf296909c59ca6379999d8"
+        }
+      ],
+      "evidence": "../skill-stack-doctor/native-pdf-direct-official-source-20261015.json",
+      "limits": "Only maintenance authority changed; no additional deployment, dependency installation, model, PDF production, GUI or vendor modification"
     }
   },
   "runtime_acceptance": {

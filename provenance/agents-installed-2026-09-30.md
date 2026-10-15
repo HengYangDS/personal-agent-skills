@@ -46,6 +46,27 @@ current-source confirmation, not another restoration. Their central-self import
 bindings remain unchanged because exact package-scoped native source rollback
 is still unqualified; source parity does not close automatic-update acceptance.
 
+At 05:57 UTC, imported physical `pdf-2` (native display `pdf`, undeployed)
+now follows the complete official Hermes stable `v0.22.1` package directly.
+All 21 files, original in-package MIT notice and modes already matched the
+publisher; the original no-force operation changes only its Git update owner,
+not source content or capabilities. Its exact ID, physical basename and zero
+choices remain; all 276 sibling rows, 3,168 complete public leaves/modes and
+737 literal links are preserved. Focused original rollback returns the exact
+former root Git URL, null branch and subpath, then restores the official source.
+The existing recovery map changes only this row's four source fields.
+
+Signed native library `b949e3717bec8d955c1a9eee76a92e8f7fc6d02a` is published;
+all 3,084 remote leaves and both changed complete bodies match. Native fixture
+removal and exact-ID refusal pass. No-follow housekeeping removes the two
+owned fixture roots (232 files, 51 directories, 9,577,972 regular bytes),
+preserving parents, foreign siblings, all unique evidence and native state.
+This reduces maintained-distribution bindings from 230 to 229; the physical
+package count remains 277 and the ten central-self imports are not changed.
+The [direct official PDF receipt](skill-stack-doctor/native-pdf-direct-official-source-20261015.json)
+owns full source, original operations, recovery, preservation and cleanup.
+PDF production, model benefit and additional deployment remain unclaimed.
+
 The actual Hindsight and UI/UX large-body details load, including their first
 and last sections. Both original GUI comparisons report no difference; complete
 original CLI bodies equal the physical files at 82,037 and 16,309 bytes.
