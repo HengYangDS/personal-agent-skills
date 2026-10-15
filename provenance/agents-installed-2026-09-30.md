@@ -45,8 +45,20 @@ HTTPS credential consumer published without changing credentials or remotes.
 Operational Prettier/check and 20 regressions pass without formatting publisher
 sources. Original exact staged Gitleaks passes; two unfiltered historical public
 binary-hash findings and the initial staged timeout are retained explicitly.
-Exact owned cleanup and its final publication remain pending at this checkpoint;
-the full eight-outcome goal remains active.
+At 02:52 UTC, exact no-follow cleanup is accepted after the complete unique
+evidence and five-ref fixture history were preserved and read back remotely at
+signed source `84fdab089987bbacca9b5bf26b3f120b6a8c29f8`. It removed 20,558
+owned files/links and 1,437 directories, releasing 381,333,000 regular-file bytes.
+The work root and fixture namespace are absent; all eight native sibling
+identities/modes/owners and the original live lock inode survive. Generated
+private stores were metadata-only, not read/hashed/exported. Post-cleanup original
+Manager reads again preserve all 277 IDs/choices and package manifests, all 476
+inspected literal links and the three complete central packages. The native
+backup is clean. This source-owner, native-read/helper, recovery, publication
+and exact-cleanup batch is closed; final signed changed evidence is verified
+through Git/forge and this conversation without recursively citing itself.
+Running GUI, useful model tasks, natural triggering and all eight outcomes
+remain separately incomplete.
 
 Active-work retrospective at 02:26 UTC: the first continuation investigated
 without new delivery. Stop treating discovery, test preparation or receipts
