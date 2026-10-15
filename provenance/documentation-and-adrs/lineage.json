@@ -29,15 +29,19 @@
         "bytes": 1068,
         "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
         "mode": "0644",
+        "uid": 501,
+        "gid": 20,
         "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
         "git_mode": "100644"
       },
       {
         "path": "SKILL.md",
-        "bytes": 9859,
-        "sha256": "359b22460045583b0233ec3f80223459c4096b0fa513f5c29ade9c3985207d65",
+        "bytes": 10910,
+        "sha256": "b60d503925bbaacee7fd63935db70b9ced5b2514ff5a56a672130e01b9690bc5",
         "mode": "0644",
-        "git_blob": "e37c38f30d76263c77aacdb7dcbacceb1218bc80",
+        "uid": 501,
+        "gid": 20,
+        "git_blob": "ecc28cef82b65be804329b242f6399bce46987fd",
         "git_mode": "100644"
       }
     ],
@@ -176,5 +180,30 @@
     },
     "receipt": "provenance/native-stable-supply-20261006.json",
     "historical_publisher_and_prior_acceptance_fields": "Retained unchanged as dated history, not substituted for this source readback"
+  },
+  "stable_source_review_20261015": {
+    "at_utc": "2026-10-15T00:36:02.056615+00:00",
+    "publisher_repository": "addyosmani/agent-skills",
+    "latest_stable": "0.6.13",
+    "publisher_commit": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+    "complete_procedure_and_resources_unmodified": true,
+    "root_notice_unchanged": true,
+    "changed_files": [
+      "SKILL.md"
+    ],
+    "selected_ID": "aa714448-f47a-4f31-b1c1-4f0f21f64cad",
+    "selected_consumers": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "kimi",
+      "opencode"
+    ],
+    "direct_source_gap": "Official skill subtree omits mandatory original root MIT notice; parent shared references are separately owned. Retain existing notice-complete distribution; not original authorship.",
+    "native_implementation": "Accepted complete same-ID 0.6.13 update and current original Codex, Claude and Hermes full reads; public Git return, backup and exact cleanup remain pending until the receipt closes this batch.",
+    "receipt": "provenance/skill-stack-doctor/native-addy-0613-stable-20261015.json"
   }
 }

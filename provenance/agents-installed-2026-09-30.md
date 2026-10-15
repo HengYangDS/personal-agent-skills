@@ -7,6 +7,38 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 01:00 UTC on 15 October, seven selected Addy Osmani packages are updated
+to the unchanged official stable `0.6.13` commit
+`aeac41d4d005999432bb7312f7ff06383a91d59d`: documentation-and-adrs,
+frontend-ui-engineering, idea-refine, performance-optimization,
+security-and-hardening, shipping-and-launch and test-driven-development.
+Original same-ID Manager updates preserve all 20 package files, root notices,
+executable modes, owners and 56 selected links. The changed original shared
+performance checklist is updated in place. Existing literal parent references
+resolve correctly; no new alias or synchronizer is needed. Current original
+Codex, Claude and Hermes readers return the complete packages and changed
+reference. Isolated original update, withdrawal, native read refusal,
+restoration and exact old-body rollback pass. The unnecessary idea-refine
+text patch is retired; its complete original procedure and optional unexecuted
+helper are restored. All 277 IDs, presets, Agent choices, 270 unaffected
+packages and 753 unique observed literal paths are preserved. Literal
+observations include native extras and repeated records, not 753 new
+Manager deployments. Seven absent name-derived Hermes guesses remain
+unproved and untouched.
+
+[Complete Addy stable source and native receipt](skill-stack-doctor/native-addy-0613-stable-20261015.json)
+preserves full public originals, preimages, results and the failed caller
+signature attempt. The direct official subtree still omits its mandatory
+root MIT notice; no-force binding reports a content difference. Retain only
+the existing notice-complete distribution, not a modified procedure or a
+second updater. Source publication, the seven temporary local bindings'
+return to their original public Git source, native backup and exact cleanup
+remain pending. Running Manager startup/GUI, Hermes/Qwen same-connection
+refresh and useful tasks/natural selection remain separately incomplete.
+Active-work retrospective: close this accepted finite batch through those
+remaining native operations; do not repeat passed source/read tests or
+bypass the retained lockscreen and consumer-lifecycle boundaries.
+
 At 22:58 UTC on 14 October, `find-skills` is restored to the complete
 unchanged Vercel `v1.7.2` procedure at official commit
 `671e8c320810d36fed80fac5f1a2c1bf7e82d812`. Original entry and unchanged

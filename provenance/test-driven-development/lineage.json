@@ -25,22 +25,24 @@
   "selected_package": {
     "files": [
       {
-        "path": "SKILL.md",
-        "bytes": 16517,
-        "sha256": "7c0c6ac057c19d7f8be65d9f49c3a638703b868f4625c78b70da5439d5d74fca",
-        "git_blob": "8898bcbba4c4f6acca473ece95e82105bd9cfea0",
-        "git_mode": "100644",
-        "mode": 420
-      },
-      {
         "path": "LICENSE",
         "bytes": 1068,
         "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "mode": "0644",
+        "uid": 501,
+        "gid": 20,
         "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
-        "git_mode": "100644",
-        "mode": 420,
-        "original_publisher_path": "LICENSE",
-        "packaging_addition": true
+        "git_mode": "100644"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 16676,
+        "sha256": "a3aa6ba95638497025577469eda10ed17918698209615aeafbc26f131bf2469d",
+        "mode": "0644",
+        "uid": 501,
+        "gid": 20,
+        "git_blob": "2f9c4bad747df3c88f3cd443b4990ab12d77b7d0",
+        "git_mode": "100644"
       }
     ],
     "file_count": 2,
@@ -118,5 +120,30 @@
     "no_reinstall_or_unnecessary_source_rebind": true,
     "historical_provenance_preserved": true,
     "comparison_receipt": "provenance/native-stable-supply-20261006.json"
+  },
+  "stable_source_review_20261015": {
+    "at_utc": "2026-10-15T00:36:02.073962+00:00",
+    "publisher_repository": "addyosmani/agent-skills",
+    "latest_stable": "0.6.13",
+    "publisher_commit": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+    "complete_procedure_and_resources_unmodified": true,
+    "root_notice_unchanged": true,
+    "changed_files": [
+      "SKILL.md"
+    ],
+    "selected_ID": "df78263c-b293-4e0c-a97d-6a9fceadb1d2",
+    "selected_consumers": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "kimi",
+      "opencode"
+    ],
+    "direct_source_gap": "Official skill subtree omits mandatory original root MIT notice; parent shared references are separately owned. Retain existing notice-complete distribution; not original authorship.",
+    "native_implementation": "Accepted complete same-ID 0.6.13 update and current original Codex, Claude and Hermes full reads; public Git return, backup and exact cleanup remain pending until the receipt closes this batch.",
+    "receipt": "provenance/skill-stack-doctor/native-addy-0613-stable-20261015.json"
   }
 }
