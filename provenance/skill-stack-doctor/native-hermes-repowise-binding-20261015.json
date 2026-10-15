@@ -1,0 +1,1247 @@
+{
+  "schema_version": 1,
+  "subject": "Original Hermes exact existing read-only RepoWise client binding, native config and runtime rehearsal",
+  "at_utc": "2026-10-15T07:16:27.965322+00:00",
+  "source_HEAD": "a136b90bc717e91650c9a9c91c468a2031f4f32a",
+  "native_runtime": "/Users/yheng/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3",
+  "existing_server": "repowise-hermes-readonly",
+  "existing_server_owner": "/Users/yheng/.mcporter/mcporter.json",
+  "candidate_config": {
+    "command": "/opt/homebrew/bin/mcporter",
+    "args": [
+      "--config",
+      "/Users/yheng/.mcporter/mcporter.json",
+      "--root",
+      "/Users/yheng/.mcporter",
+      "serve",
+      "--servers",
+      "repowise-hermes-readonly",
+      "--stdio"
+    ],
+    "connect_timeout": 15,
+    "enabled": true,
+    "tools": {
+      "include": [
+        "repowise-hermes-readonly__get_context",
+        "repowise-hermes-readonly__get_health",
+        "repowise-hermes-readonly__get_dependency_path",
+        "repowise-hermes-readonly__get_overview"
+      ],
+      "prompts": false,
+      "resources": false
+    }
+  },
+  "first_unbound_probe_failed": "Original Hermes MCP auto probe with implicit MCPorter config/root timed out at its 15-second bound; no config write. Caller selection, not proven upstream failure.",
+  "explicit_bound_probe": "Original explicit --config and --root probe succeeds under default auto protocol in under 2 seconds; stateless alternative also succeeded but is unnecessary and not promoted.",
+  "fixture_home": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-hermes-repowise-binding-20261015/fixture-home",
+  "whole_goal_complete": false,
+  "fixture_accepted": true,
+  "first_fixture_caller_failure": {
+    "type": "StopIteration",
+    "message": "",
+    "reason": "Caller assumed visible registry names retain get_health suffix; the original native 64-character normalization hashes all four long names. No inference or live config write occurred. Complete native registered names were printed and retained.",
+    "native_tools_registered": 4
+  },
+  "fixture_installed": {
+    "native_names": [
+      "mcp__repowise_hermes_readonly__repowise_hermes_readonly_73c8bca0",
+      "mcp__repowise_hermes_readonly__repowise_hermes_readonly_815744bb",
+      "mcp__repowise_hermes_readonly__repowise_hermes_readonly_ae200acf",
+      "mcp__repowise_hermes_readonly__repowise_hermes_readonly_ea993114"
+    ],
+    "source_normalization_not_caller_guess": true,
+    "complete_config_equal": true,
+    "native_get_health_result": {
+      "result": "{\"mode\":\"targets\",\"targets\":[\"tools/mcp_tool_discovery.py\"],\"targets_total\":1,\"targets_emitted\":1,\"unknown_only_keys\":[\"summary\"],\"unknown_only_keys_total\":1,\"unknown_only_keys_emitted\":1,\"unknown_only_keys_hint\":\"`only` names response keys, such as fix_first, top_findings, performance_opportunities or refactoring_plans; a dimension such as performance is an `include` value. See docs/agent/MCP_TOOLS.md.\",\"_meta\":{\"index_age_days\":2,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false,\"health_analyzed_at\":\"2026-10-15T05:06:15.679986\",\"health_analyzed_commit\":\"e9f7457da05d\",\"health_analysis\":{\"status\":\"available\",\"source\":\"stored_health_analysis\",\"recomputed_this_call\":false,\"live_verification\":{\"basis\":\"unavailable\",\"source_bytes_verified\":false},\"refresh\":{\"command\":\"repowise update\",\"precondition\":\"commit health-relevant working-tree changes first\",\"required_before_comparison\":true},\"analyzed_at\":\"2026-10-15T05:06:15.679986\",\"analyzed_commit\":\"e9f7457da05d\"}}}",
+      "structuredContent": {
+        "result": {
+          "mode": "targets",
+          "targets": [
+            "tools/mcp_tool_discovery.py"
+          ],
+          "targets_total": 1,
+          "targets_emitted": 1,
+          "unknown_only_keys": [
+            "summary"
+          ],
+          "unknown_only_keys_total": 1,
+          "unknown_only_keys_emitted": 1,
+          "unknown_only_keys_hint": "`only` names response keys, such as fix_first, top_findings, performance_opportunities or refactoring_plans; a dimension such as performance is an `include` value. See docs/agent/MCP_TOOLS.md.",
+          "_meta": {
+            "index_age_days": 2,
+            "indexed_commit": "5ccb59b09523",
+            "embedder_degraded": false,
+            "health_analyzed_at": "2026-10-15T05:06:15.679986",
+            "health_analyzed_commit": "e9f7457da05d",
+            "health_analysis": {
+              "status": "available",
+              "source": "stored_health_analysis",
+              "recomputed_this_call": false,
+              "live_verification": {
+                "basis": "unavailable",
+                "source_bytes_verified": false
+              },
+              "refresh": {
+                "command": "repowise update",
+                "precondition": "commit health-relevant working-tree changes first",
+                "required_before_comparison": true
+              },
+              "analyzed_at": "2026-10-15T05:06:15.679986",
+              "analyzed_commit": "e9f7457da05d"
+            }
+          }
+        }
+      }
+    },
+    "comments_preserved": true,
+    "mode": "0o600",
+    "no_model_or_user_history": true
+  },
+  "fixture_withdrawal": {
+    "native_reconcile": {
+      "removed": [
+        "repowise-hermes-readonly"
+      ],
+      "added": [],
+      "pending": []
+    },
+    "native_refusal": {
+      "error": "Unknown tool: mcp__repowise_hermes_readonly__repowise_hermes_readonly_ae200acf"
+    },
+    "exact_original_bytes_restored": true,
+    "mode_preserved": true
+  },
+  "fixture_restoration": {
+    "exact_native_names_equal": true,
+    "native_get_health_result": {
+      "result": "{\"mode\":\"targets\",\"targets\":[\"tools/mcp_tool_discovery.py\"],\"targets_total\":1,\"targets_emitted\":1,\"unknown_only_keys\":[\"summary\"],\"unknown_only_keys_total\":1,\"unknown_only_keys_emitted\":1,\"unknown_only_keys_hint\":\"`only` names response keys, such as fix_first, top_findings, performance_opportunities or refactoring_plans; a dimension such as performance is an `include` value. See docs/agent/MCP_TOOLS.md.\",\"_meta\":{\"index_age_days\":2,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false,\"health_analyzed_at\":\"2026-10-15T05:06:15.679986\",\"health_analyzed_commit\":\"e9f7457da05d\",\"health_analysis\":{\"status\":\"available\",\"source\":\"stored_health_analysis\",\"recomputed_this_call\":false,\"live_verification\":{\"basis\":\"unavailable\",\"source_bytes_verified\":false},\"refresh\":{\"command\":\"repowise update\",\"precondition\":\"commit health-relevant working-tree changes first\",\"required_before_comparison\":true},\"analyzed_at\":\"2026-10-15T05:06:15.679986\",\"analyzed_commit\":\"e9f7457da05d\"}}}",
+      "structuredContent": {
+        "result": {
+          "mode": "targets",
+          "targets": [
+            "tools/mcp_tool_discovery.py"
+          ],
+          "targets_total": 1,
+          "targets_emitted": 1,
+          "unknown_only_keys": [
+            "summary"
+          ],
+          "unknown_only_keys_total": 1,
+          "unknown_only_keys_emitted": 1,
+          "unknown_only_keys_hint": "`only` names response keys, such as fix_first, top_findings, performance_opportunities or refactoring_plans; a dimension such as performance is an `include` value. See docs/agent/MCP_TOOLS.md.",
+          "_meta": {
+            "index_age_days": 2,
+            "indexed_commit": "5ccb59b09523",
+            "embedder_degraded": false,
+            "health_analyzed_at": "2026-10-15T05:06:15.679986",
+            "health_analyzed_commit": "e9f7457da05d",
+            "health_analysis": {
+              "status": "available",
+              "source": "stored_health_analysis",
+              "recomputed_this_call": false,
+              "live_verification": {
+                "basis": "unavailable",
+                "source_bytes_verified": false
+              },
+              "refresh": {
+                "command": "repowise update",
+                "precondition": "commit health-relevant working-tree changes first",
+                "required_before_comparison": true
+              },
+              "analyzed_at": "2026-10-15T05:06:15.679986",
+              "analyzed_commit": "e9f7457da05d"
+            }
+          }
+        }
+      }
+    },
+    "complete_config_equal": true
+  },
+  "fixture_release": {
+    "native_reconcile": {
+      "removed": [
+        "repowise-hermes-readonly"
+      ],
+      "added": [],
+      "pending": []
+    },
+    "exact_original_bytes_and_mode": true,
+    "only_owned_fixture_scope_shutdown": true
+  },
+  "live_preview": {
+    "at_utc": "2026-10-15T07:18:51.067534+00:00",
+    "source": "/Users/yheng/.mcporter/mcporter.json",
+    "target_parent": "/Users/yheng/.hermes",
+    "target": "/Users/yheng/.hermes/config.yaml",
+    "only_added_key": "mcp_servers.repowise-hermes-readonly",
+    "existing_servers": [
+      "browser_use",
+      "semantica",
+      "hindsight",
+      "agent-memory",
+      "episodic-memory",
+      "cloudflare",
+      "context7",
+      "fireflies",
+      "gitlab",
+      "semgrep",
+      "todoist"
+    ],
+    "preserve_models_credentials_comments_settings_other_servers": true,
+    "preimage_kept_only_in_original_caller_memory_not_copied_logged_or_hashed": true,
+    "config_mode": "0o600",
+    "uid": 501,
+    "gid": 20,
+    "supported_writer": "original require_readable_config_before_write plus atomic_config_write/atomic_config_replace",
+    "rollback_qualified": true,
+    "manual_maintenance_window": true
+  },
+  "live_first_writer_representation_failure": {
+    "native_semantic_rollback_passed": true,
+    "exact_raw_rollback_assertion_failed": true,
+    "cause_verified": "The original current Hermes ruamel round-trip emitter serializes two preexisting surrogate style representations at surfer and hype differently. The emitted complete native pre-window good backup exactly equals the post-rollback current config; complete parsed state is unchanged.",
+    "native_emitter_reproduction_exact": true,
+    "before_native_good_backup_bytes": 20897,
+    "native_emission_bytes": 20855,
+    "first_failure_preserved": true,
+    "no_provider_or_data_corruption_claim": true
+  },
+  "native_pre_window_recovery": {
+    "at_utc": "2026-10-15T07:21:47.594060+00:00",
+    "source": "/Users/yheng/.hermes/backups/config/config.yaml.good.20261015-145753",
+    "target": "/Users/yheng/.hermes/config.yaml",
+    "method": "Original installed utils.atomic_write_text with preserve_mode=True after native parser/emitter equivalence and exact current-state comparison",
+    "exact_native_pre_window_capture_bytes_restored": true,
+    "mode_owner_equal": true,
+    "all_parsed_config_sections_equal": true,
+    "no_secret_values_or_hashes_logged_or_new_recovery_copy": true,
+    "immediate_before_write_raw_snapshot_not_independently_logged": true,
+    "qualification": "Recovery matches the verified native pre-window good backup, not a guessed config.yaml.bak or an independently retained just-before-write raw snapshot."
+  },
+  "live_revised_preview": {
+    "at_utc": "2026-10-15T07:22:33.811328+00:00",
+    "native_writer": "original atomic_config_write complete current state",
+    "rollback_writer": "original utils.atomic_write_text exact captured raw text preserve_mode=True",
+    "only_changed_configuration_value": "mcp_servers.repowise-hermes-readonly",
+    "native_representation_changes_to_preexisting_surfer_hype_retained_and_qualified": true,
+    "native_expected_full_output_matches_direct_writer": true,
+    "models_other_server_values_comments_and_modes_preserved": true,
+    "preimage_only_in_current_process_memory_not_logged_hashed_or_copied": true,
+    "config_bytes_before": 20897,
+    "config_bytes_expected": 21434,
+    "four_native_read_only_tools_explicitly_selected": true
+  },
+  "live_exact_native_rollback": {
+    "raw_bytes_exact_equal": true,
+    "native_writer": "original utils.atomic_write_text preserve_mode=True",
+    "all_values_comments_modes_owner_equal": true,
+    "no_MCPorter_write_no_session_restart": true
+  },
+  "live_config_accepted": {
+    "at_utc": "2026-10-15T07:22:33.990681+00:00",
+    "original_full_native_output_expected_equal": true,
+    "complete_raw_mapping_equal_candidate": true,
+    "all_unrelated_mapping_values_equal": true,
+    "exact_native_rollback_qualified": true,
+    "mode_owner_preserved": true,
+    "MCPorter_full_bytes_unchanged": true,
+    "original_surfer_hype_representation_normalization_not_raw_unchanged_claim": true,
+    "private_values_not_logged_or_hashed": true,
+    "actual_Desktop_consumer_unproved": true
+  },
+  "fixture_accepted_scope": "Native fixture connection, complete-state lifecycle and refusal only; prior only=[summary] health requests did not qualify useful health.",
+  "focused_valid_health_acceptance": {
+    "at_utc": "2026-10-15T07:37:13.131465+00:00",
+    "native_args": {
+      "only": [
+        "fix_first",
+        "top_findings"
+      ],
+      "limit": 2
+    },
+    "no_model": true,
+    "no_vendor_mutation": true,
+    "previous_summary_requests_are_invalid_useful_health_acceptance": true,
+    "fixture_installed": {
+      "complete_native_result": {
+        "result": "{\"fix_first\":{\"items\":[{\"id\":\"fix1_f01ca13a1fb9a4438504\",\"tier\":\"next\",\"kind\":\"finding\",\"title\":\"Break up useComposerActions (CCN 75, 339 lines)\",\"target\":{\"file_path\":\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\",\"symbol\":\"useComposerActions\",\"line_start\":404,\"line_end\":868},\"why\":\"useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.\",\"gain\":\"up to +0.5 health on this file\",\"effort\":\"M\",\"confidence\":\"medium\"},{\"id\":\"fix1_eca5df838183dab724cb\",\"tier\":\"next\",\"kind\":\"finding\",\"title\":\"Break up foreign_state_db_holders (CCN 41, 128 lines)\",\"target\":{\"file_path\":\"hermes_state_holders.py\",\"symbol\":\"foreign_state_db_holders\",\"line_start\":425,\"line_end\":564},\"why\":\"foreign_state_db_holders nests its control flow deeply; 23 files import it.\",\"gain\":\"up to +1.0 health on this file\",\"effort\":\"M\",\"confidence\":\"medium\",\"first_step\":{\"action\":\"Extract lines 493-504 of foreign_state_db_holders into <name>(db_path, fd_path, holders, pid); name it for what the lines do\",\"line\":493},\"verify\":{\"command\":\"pytest tests/e2e/core/sqlite/_roles.py tests/hermes_cli/anon_portal.py tests/hermes_cli/benchmark_session_timeline.py tests/hermes_cli/conftest_dashboard_auth.py tests/hermes_cli/plugin_worker_support.py tests/hermes_cli/test_active_session_exclusivity.py tests/hermes_cli/test_active_sessions.py tests/hermes_cli/test_actual_provider.py tests/hermes_cli/test_agent_env_advertisement.py tests/hermes_cli/test_agent_import.py tests/hermes_cli/test_agent_plugins.py tests/hermes_cli/test_aggregator_overlap_twin_upstream.py\"}}],\"lead\":{\"id\":\"fix1_f01ca13a1fb9a4438504\",\"tier\":\"next\",\"kind\":\"finding\",\"title\":\"Break up useComposerActions (CCN 75, 339 lines)\",\"target\":{\"file_path\":\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\",\"symbol\":\"useComposerActions\",\"line_start\":404,\"line_end\":868},\"why\":\"useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.\",\"gain\":\"up to +0.5 health on this file\",\"effort\":\"M\",\"confidence\":\"medium\",\"first_step\":{\"action\":\"Start with lines 754-758, where it nests 4 deep: return early or move it into a helper\",\"line\":754},\"verify\":{\"command\":\"npm test -- apps/desktop/src/app/chat/composer/hooks/use-composer-draft.test.tsx apps/desktop/src/app/chat/composer/paste-url-is-text.test.tsx apps/desktop/src/app/chat/composer/undo-cut-drag.test.tsx apps/desktop/src/app/chat/hooks/use-composer-actions.test.ts apps/desktop/src/app/chat/index.test.tsx apps/desktop/src/app/contrib/wiring-background-queue-drain.test.tsx apps/desktop/src/app/session/hooks/use-message-stream/duplicate-background-reply.test.tsx apps/desktop/src/components/assistant-ui/thread-remount.test.tsx apps/desktop/src/components/assistant-ui/thread/assistant-message.test.tsx apps/desktop/src/components/assistant-ui/thread/block-direction.test.tsx apps/desktop/src/components/assistant-ui/thread/double-click-reaction.test.tsx apps/desktop/src/components/assistant-ui/thread/duplicate-activity-indicator.test.tsx\"},\"next_call\":{\"purpose\":\"Every open finding in the file, with its line and reason\",\"mcp\":\"get_health(targets=[\\\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\\\"], include=[\\\"biomarkers\\\"])\",\"cli\":\"repowise health --file apps/desktop/src/app/chat/hooks/use-composer-actions.ts\",\"tool\":\"get_health\",\"arguments\":{\"targets\":[\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\"],\"include\":[\"biomarkers\"]}}},\"totals\":{\"candidates\":4486,\"eligible\":449,\"shown\":2,\"dormant\":0},\"by_improves\":{\"defect\":274,\"maintainability\":17,\"performance\":158},\"counts\":{\"inventory\":4486,\"in_scope\":2529,\"eligible\":449,\"due\":55,\"shown\":2,\"excluded\":{\"test\":1119,\"below_min_worth\":1091,\"tooling\":838,\"expected\":574,\"no_strategy\":241,\"unknown\":77,\"small_function\":64,\"terminal_flow\":24,\"kind_unaudited\":7,\"inherent_dispatch\":1,\"low_value_kind\":1}},\"items_total\":449,\"cursor\":0,\"detail_call\":\"get_health(fix_id='fix1_f01ca13a1fb9a4438504')\",\"items_emitted\":2,\"items_reduced_reason\":\"limit\"},\"mode\":\"dashboard\",\"top_findings\":[{\"id\":\"finding_55454f78d9a0aaa6d159\",\"repository\":\"default\",\"biomarker_type\":\"nested_complexity\",\"severity\":\"critical\",\"file_path\":\"evals/postmortem/forensics/tools.py\",\"function_name\":\"main\",\"line_start\":23,\"line_end\":96,\"health_impact\":2.5,\"reason\":\"main nests 8 levels deep\",\"details\":{\"max_nesting\":8,\"ccn\":30,\"cognitive\":97,\"dispatch_share\":0.0,\"terminal_share\":0.08,\"symbol_line\":23,\"deepest_block\":{\"start\":54,\"end\":57}},\"status\":\"open\",\"dimension\":\"defect\"},{\"id\":\"finding_95a842af4b53a9ff9155\",\"repository\":\"default\",\"biomarker_type\":\"nested_complexity\",\"severity\":\"critical\",\"file_path\":\"evals/providers/reasoning_shapes.py\",\"function_name\":\"run_matrix\",\"line_start\":30,\"line_end\":148,\"health_impact\":2.5,\"reason\":\"run_matrix nests 7 levels deep\",\"details\":{\"max_nesting\":7,\"ccn\":24,\"cognitive\":91,\"dispatch_share\":0.39,\"symbol_line\":30,\"deepest_block\":{\"start\":113,\"end\":119}},\"status\":\"open\",\"dimension\":\"defect\"}],\"top_findings_total\":28595,\"top_findings_counts\":{\"inventory\":31401,\"in_scope\":31401,\"eligible\":0,\"due\":0,\"shown\":2,\"excluded\":{\"not_judged\":31401}},\"top_findings_emitted\":2,\"top_findings_reduced_reason\":\"limit\",\"recovery\":{\"fix_first\":{\"remaining\":447,\"call\":\"get_health(targets=[], include=[], repo=None, limit=2, only=['fix_first'], refactoring_view='diversified', cursor=2)\"}},\"_meta\":{\"index_age_days\":2,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false,\"health_analyzed_at\":\"2026-10-15T05:06:15.679986\",\"health_analyzed_commit\":\"e9f7457da05d\",\"health_analysis\":{\"status\":\"available\",\"source\":\"stored_health_analysis\",\"recomputed_this_call\":false,\"live_verification\":{\"basis\":\"unavailable\",\"source_bytes_verified\":false},\"refresh\":{\"command\":\"repowise update\",\"precondition\":\"commit health-relevant working-tree changes first\",\"required_before_comparison\":true},\"analyzed_at\":\"2026-10-15T05:06:15.679986\",\"analyzed_commit\":\"e9f7457da05d\"},\"completeness\":{\"capped\":true,\"shown\":4,\"total\":29044,\"reason\":\"limit\"}}}",
+        "structuredContent": {
+          "result": {
+            "fix_first": {
+              "items": [
+                {
+                  "id": "fix1_f01ca13a1fb9a4438504",
+                  "tier": "next",
+                  "kind": "finding",
+                  "title": "Break up useComposerActions (CCN 75, 339 lines)",
+                  "target": {
+                    "file_path": "apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+                    "symbol": "useComposerActions",
+                    "line_start": 404,
+                    "line_end": 868
+                  },
+                  "why": "useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.",
+                  "gain": "up to +0.5 health on this file",
+                  "effort": "M",
+                  "confidence": "medium"
+                },
+                {
+                  "id": "fix1_eca5df838183dab724cb",
+                  "tier": "next",
+                  "kind": "finding",
+                  "title": "Break up foreign_state_db_holders (CCN 41, 128 lines)",
+                  "target": {
+                    "file_path": "hermes_state_holders.py",
+                    "symbol": "foreign_state_db_holders",
+                    "line_start": 425,
+                    "line_end": 564
+                  },
+                  "why": "foreign_state_db_holders nests its control flow deeply; 23 files import it.",
+                  "gain": "up to +1.0 health on this file",
+                  "effort": "M",
+                  "confidence": "medium",
+                  "first_step": {
+                    "action": "Extract lines 493-504 of foreign_state_db_holders into <name>(db_path, fd_path, holders, pid); name it for what the lines do",
+                    "line": 493
+                  },
+                  "verify": {
+                    "command": "pytest tests/e2e/core/sqlite/_roles.py tests/hermes_cli/anon_portal.py tests/hermes_cli/benchmark_session_timeline.py tests/hermes_cli/conftest_dashboard_auth.py tests/hermes_cli/plugin_worker_support.py tests/hermes_cli/test_active_session_exclusivity.py tests/hermes_cli/test_active_sessions.py tests/hermes_cli/test_actual_provider.py tests/hermes_cli/test_agent_env_advertisement.py tests/hermes_cli/test_agent_import.py tests/hermes_cli/test_agent_plugins.py tests/hermes_cli/test_aggregator_overlap_twin_upstream.py"
+                  }
+                }
+              ],
+              "lead": {
+                "id": "fix1_f01ca13a1fb9a4438504",
+                "tier": "next",
+                "kind": "finding",
+                "title": "Break up useComposerActions (CCN 75, 339 lines)",
+                "target": {
+                  "file_path": "apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+                  "symbol": "useComposerActions",
+                  "line_start": 404,
+                  "line_end": 868
+                },
+                "why": "useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.",
+                "gain": "up to +0.5 health on this file",
+                "effort": "M",
+                "confidence": "medium",
+                "first_step": {
+                  "action": "Start with lines 754-758, where it nests 4 deep: return early or move it into a helper",
+                  "line": 754
+                },
+                "verify": {
+                  "command": "npm test -- apps/desktop/src/app/chat/composer/hooks/use-composer-draft.test.tsx apps/desktop/src/app/chat/composer/paste-url-is-text.test.tsx apps/desktop/src/app/chat/composer/undo-cut-drag.test.tsx apps/desktop/src/app/chat/hooks/use-composer-actions.test.ts apps/desktop/src/app/chat/index.test.tsx apps/desktop/src/app/contrib/wiring-background-queue-drain.test.tsx apps/desktop/src/app/session/hooks/use-message-stream/duplicate-background-reply.test.tsx apps/desktop/src/components/assistant-ui/thread-remount.test.tsx apps/desktop/src/components/assistant-ui/thread/assistant-message.test.tsx apps/desktop/src/components/assistant-ui/thread/block-direction.test.tsx apps/desktop/src/components/assistant-ui/thread/double-click-reaction.test.tsx apps/desktop/src/components/assistant-ui/thread/duplicate-activity-indicator.test.tsx"
+                },
+                "next_call": {
+                  "purpose": "Every open finding in the file, with its line and reason",
+                  "mcp": "get_health(targets=[\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\"], include=[\"biomarkers\"])",
+                  "cli": "repowise health --file apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+                  "tool": "get_health",
+                  "arguments": {
+                    "targets": [
+                      "apps/desktop/src/app/chat/hooks/use-composer-actions.ts"
+                    ],
+                    "include": [
+                      "biomarkers"
+                    ]
+                  }
+                }
+              },
+              "totals": {
+                "candidates": 4486,
+                "eligible": 449,
+                "shown": 2,
+                "dormant": 0
+              },
+              "by_improves": {
+                "defect": 274,
+                "maintainability": 17,
+                "performance": 158
+              },
+              "counts": {
+                "inventory": 4486,
+                "in_scope": 2529,
+                "eligible": 449,
+                "due": 55,
+                "shown": 2,
+                "excluded": {
+                  "test": 1119,
+                  "below_min_worth": 1091,
+                  "tooling": 838,
+                  "expected": 574,
+                  "no_strategy": 241,
+                  "unknown": 77,
+                  "small_function": 64,
+                  "terminal_flow": 24,
+                  "kind_unaudited": 7,
+                  "inherent_dispatch": 1,
+                  "low_value_kind": 1
+                }
+              },
+              "items_total": 449,
+              "cursor": 0,
+              "detail_call": "get_health(fix_id='fix1_f01ca13a1fb9a4438504')",
+              "items_emitted": 2,
+              "items_reduced_reason": "limit"
+            },
+            "mode": "dashboard",
+            "top_findings": [
+              {
+                "id": "finding_55454f78d9a0aaa6d159",
+                "repository": "default",
+                "biomarker_type": "nested_complexity",
+                "severity": "critical",
+                "file_path": "evals/postmortem/forensics/tools.py",
+                "function_name": "main",
+                "line_start": 23,
+                "line_end": 96,
+                "health_impact": 2.5,
+                "reason": "main nests 8 levels deep",
+                "details": {
+                  "max_nesting": 8,
+                  "ccn": 30,
+                  "cognitive": 97,
+                  "dispatch_share": 0,
+                  "terminal_share": 0.08,
+                  "symbol_line": 23,
+                  "deepest_block": {
+                    "start": 54,
+                    "end": 57
+                  }
+                },
+                "status": "open",
+                "dimension": "defect"
+              },
+              {
+                "id": "finding_95a842af4b53a9ff9155",
+                "repository": "default",
+                "biomarker_type": "nested_complexity",
+                "severity": "critical",
+                "file_path": "evals/providers/reasoning_shapes.py",
+                "function_name": "run_matrix",
+                "line_start": 30,
+                "line_end": 148,
+                "health_impact": 2.5,
+                "reason": "run_matrix nests 7 levels deep",
+                "details": {
+                  "max_nesting": 7,
+                  "ccn": 24,
+                  "cognitive": 91,
+                  "dispatch_share": 0.39,
+                  "symbol_line": 30,
+                  "deepest_block": {
+                    "start": 113,
+                    "end": 119
+                  }
+                },
+                "status": "open",
+                "dimension": "defect"
+              }
+            ],
+            "top_findings_total": 28595,
+            "top_findings_counts": {
+              "inventory": 31401,
+              "in_scope": 31401,
+              "eligible": 0,
+              "due": 0,
+              "shown": 2,
+              "excluded": {
+                "not_judged": 31401
+              }
+            },
+            "top_findings_emitted": 2,
+            "top_findings_reduced_reason": "limit",
+            "recovery": {
+              "fix_first": {
+                "remaining": 447,
+                "call": "get_health(targets=[], include=[], repo=None, limit=2, only=['fix_first'], refactoring_view='diversified', cursor=2)"
+              }
+            },
+            "_meta": {
+              "index_age_days": 2,
+              "indexed_commit": "5ccb59b09523",
+              "embedder_degraded": false,
+              "health_analyzed_at": "2026-10-15T05:06:15.679986",
+              "health_analyzed_commit": "e9f7457da05d",
+              "health_analysis": {
+                "status": "available",
+                "source": "stored_health_analysis",
+                "recomputed_this_call": false,
+                "live_verification": {
+                  "basis": "unavailable",
+                  "source_bytes_verified": false
+                },
+                "refresh": {
+                  "command": "repowise update",
+                  "precondition": "commit health-relevant working-tree changes first",
+                  "required_before_comparison": true
+                },
+                "analyzed_at": "2026-10-15T05:06:15.679986",
+                "analyzed_commit": "e9f7457da05d"
+              },
+              "completeness": {
+                "capped": true,
+                "shown": 4,
+                "total": 29044,
+                "reason": "limit"
+              }
+            }
+          }
+        }
+      },
+      "accepted": true,
+      "lead": {
+        "id": "fix1_f01ca13a1fb9a4438504",
+        "tier": "next",
+        "kind": "finding",
+        "title": "Break up useComposerActions (CCN 75, 339 lines)",
+        "target": {
+          "file_path": "apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+          "symbol": "useComposerActions",
+          "line_start": 404,
+          "line_end": 868
+        },
+        "why": "useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.",
+        "gain": "up to +0.5 health on this file",
+        "effort": "M",
+        "confidence": "medium",
+        "first_step": {
+          "action": "Start with lines 754-758, where it nests 4 deep: return early or move it into a helper",
+          "line": 754
+        },
+        "verify": {
+          "command": "npm test -- apps/desktop/src/app/chat/composer/hooks/use-composer-draft.test.tsx apps/desktop/src/app/chat/composer/paste-url-is-text.test.tsx apps/desktop/src/app/chat/composer/undo-cut-drag.test.tsx apps/desktop/src/app/chat/hooks/use-composer-actions.test.ts apps/desktop/src/app/chat/index.test.tsx apps/desktop/src/app/contrib/wiring-background-queue-drain.test.tsx apps/desktop/src/app/session/hooks/use-message-stream/duplicate-background-reply.test.tsx apps/desktop/src/components/assistant-ui/thread-remount.test.tsx apps/desktop/src/components/assistant-ui/thread/assistant-message.test.tsx apps/desktop/src/components/assistant-ui/thread/block-direction.test.tsx apps/desktop/src/components/assistant-ui/thread/double-click-reaction.test.tsx apps/desktop/src/components/assistant-ui/thread/duplicate-activity-indicator.test.tsx"
+        },
+        "next_call": {
+          "purpose": "Every open finding in the file, with its line and reason",
+          "mcp": "get_health(targets=[\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\"], include=[\"biomarkers\"])",
+          "cli": "repowise health --file apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+          "tool": "get_health",
+          "arguments": {
+            "targets": [
+              "apps/desktop/src/app/chat/hooks/use-composer-actions.ts"
+            ],
+            "include": [
+              "biomarkers"
+            ]
+          }
+        }
+      },
+      "fix_first_items": 2,
+      "metadata": {
+        "index_age_days": 2,
+        "indexed_commit": "5ccb59b09523",
+        "embedder_degraded": false,
+        "health_analyzed_at": "2026-10-15T05:06:15.679986",
+        "health_analyzed_commit": "e9f7457da05d",
+        "health_analysis": {
+          "status": "available",
+          "source": "stored_health_analysis",
+          "recomputed_this_call": false,
+          "live_verification": {
+            "basis": "unavailable",
+            "source_bytes_verified": false
+          },
+          "refresh": {
+            "command": "repowise update",
+            "precondition": "commit health-relevant working-tree changes first",
+            "required_before_comparison": true
+          },
+          "analyzed_at": "2026-10-15T05:06:15.679986",
+          "analyzed_commit": "e9f7457da05d"
+        },
+        "completeness": {
+          "capped": true,
+          "shown": 4,
+          "total": 29044,
+          "reason": "limit"
+        }
+      },
+      "source_freshness_not_accepted": true
+    },
+    "fixture_withdrawal": {
+      "reconcile": {
+        "removed": [
+          "repowise-hermes-readonly"
+        ],
+        "added": [],
+        "pending": []
+      },
+      "refusal": {
+        "error": "Unknown tool: mcp__repowise_hermes_readonly__repowise_hermes_readonly_ae200acf"
+      },
+      "complete_original_bytes_equal": true
+    },
+    "fixture_restored": {
+      "complete_native_result": {
+        "result": "{\"fix_first\":{\"items\":[{\"id\":\"fix1_f01ca13a1fb9a4438504\",\"tier\":\"next\",\"kind\":\"finding\",\"title\":\"Break up useComposerActions (CCN 75, 339 lines)\",\"target\":{\"file_path\":\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\",\"symbol\":\"useComposerActions\",\"line_start\":404,\"line_end\":868},\"why\":\"useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.\",\"gain\":\"up to +0.5 health on this file\",\"effort\":\"M\",\"confidence\":\"medium\"},{\"id\":\"fix1_eca5df838183dab724cb\",\"tier\":\"next\",\"kind\":\"finding\",\"title\":\"Break up foreign_state_db_holders (CCN 41, 128 lines)\",\"target\":{\"file_path\":\"hermes_state_holders.py\",\"symbol\":\"foreign_state_db_holders\",\"line_start\":425,\"line_end\":564},\"why\":\"foreign_state_db_holders nests its control flow deeply; 23 files import it.\",\"gain\":\"up to +1.0 health on this file\",\"effort\":\"M\",\"confidence\":\"medium\",\"first_step\":{\"action\":\"Extract lines 493-504 of foreign_state_db_holders into <name>(db_path, fd_path, holders, pid); name it for what the lines do\",\"line\":493},\"verify\":{\"command\":\"pytest tests/e2e/core/sqlite/_roles.py tests/hermes_cli/anon_portal.py tests/hermes_cli/benchmark_session_timeline.py tests/hermes_cli/conftest_dashboard_auth.py tests/hermes_cli/plugin_worker_support.py tests/hermes_cli/test_active_session_exclusivity.py tests/hermes_cli/test_active_sessions.py tests/hermes_cli/test_actual_provider.py tests/hermes_cli/test_agent_env_advertisement.py tests/hermes_cli/test_agent_import.py tests/hermes_cli/test_agent_plugins.py tests/hermes_cli/test_aggregator_overlap_twin_upstream.py\"}}],\"lead\":{\"id\":\"fix1_f01ca13a1fb9a4438504\",\"tier\":\"next\",\"kind\":\"finding\",\"title\":\"Break up useComposerActions (CCN 75, 339 lines)\",\"target\":{\"file_path\":\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\",\"symbol\":\"useComposerActions\",\"line_start\":404,\"line_end\":868},\"why\":\"useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.\",\"gain\":\"up to +0.5 health on this file\",\"effort\":\"M\",\"confidence\":\"medium\",\"first_step\":{\"action\":\"Start with lines 754-758, where it nests 4 deep: return early or move it into a helper\",\"line\":754},\"verify\":{\"command\":\"npm test -- apps/desktop/src/app/chat/composer/hooks/use-composer-draft.test.tsx apps/desktop/src/app/chat/composer/paste-url-is-text.test.tsx apps/desktop/src/app/chat/composer/undo-cut-drag.test.tsx apps/desktop/src/app/chat/hooks/use-composer-actions.test.ts apps/desktop/src/app/chat/index.test.tsx apps/desktop/src/app/contrib/wiring-background-queue-drain.test.tsx apps/desktop/src/app/session/hooks/use-message-stream/duplicate-background-reply.test.tsx apps/desktop/src/components/assistant-ui/thread-remount.test.tsx apps/desktop/src/components/assistant-ui/thread/assistant-message.test.tsx apps/desktop/src/components/assistant-ui/thread/block-direction.test.tsx apps/desktop/src/components/assistant-ui/thread/double-click-reaction.test.tsx apps/desktop/src/components/assistant-ui/thread/duplicate-activity-indicator.test.tsx\"},\"next_call\":{\"purpose\":\"Every open finding in the file, with its line and reason\",\"mcp\":\"get_health(targets=[\\\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\\\"], include=[\\\"biomarkers\\\"])\",\"cli\":\"repowise health --file apps/desktop/src/app/chat/hooks/use-composer-actions.ts\",\"tool\":\"get_health\",\"arguments\":{\"targets\":[\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\"],\"include\":[\"biomarkers\"]}}},\"totals\":{\"candidates\":4486,\"eligible\":449,\"shown\":2,\"dormant\":0},\"by_improves\":{\"defect\":274,\"maintainability\":17,\"performance\":158},\"counts\":{\"inventory\":4486,\"in_scope\":2529,\"eligible\":449,\"due\":55,\"shown\":2,\"excluded\":{\"test\":1119,\"below_min_worth\":1091,\"tooling\":838,\"expected\":574,\"no_strategy\":241,\"unknown\":77,\"small_function\":64,\"terminal_flow\":24,\"kind_unaudited\":7,\"inherent_dispatch\":1,\"low_value_kind\":1}},\"items_total\":449,\"cursor\":0,\"detail_call\":\"get_health(fix_id='fix1_f01ca13a1fb9a4438504')\",\"items_emitted\":2,\"items_reduced_reason\":\"limit\"},\"mode\":\"dashboard\",\"top_findings\":[{\"id\":\"finding_55454f78d9a0aaa6d159\",\"repository\":\"default\",\"biomarker_type\":\"nested_complexity\",\"severity\":\"critical\",\"file_path\":\"evals/postmortem/forensics/tools.py\",\"function_name\":\"main\",\"line_start\":23,\"line_end\":96,\"health_impact\":2.5,\"reason\":\"main nests 8 levels deep\",\"details\":{\"max_nesting\":8,\"ccn\":30,\"cognitive\":97,\"dispatch_share\":0.0,\"terminal_share\":0.08,\"symbol_line\":23,\"deepest_block\":{\"start\":54,\"end\":57}},\"status\":\"open\",\"dimension\":\"defect\"},{\"id\":\"finding_95a842af4b53a9ff9155\",\"repository\":\"default\",\"biomarker_type\":\"nested_complexity\",\"severity\":\"critical\",\"file_path\":\"evals/providers/reasoning_shapes.py\",\"function_name\":\"run_matrix\",\"line_start\":30,\"line_end\":148,\"health_impact\":2.5,\"reason\":\"run_matrix nests 7 levels deep\",\"details\":{\"max_nesting\":7,\"ccn\":24,\"cognitive\":91,\"dispatch_share\":0.39,\"symbol_line\":30,\"deepest_block\":{\"start\":113,\"end\":119}},\"status\":\"open\",\"dimension\":\"defect\"}],\"top_findings_total\":28595,\"top_findings_counts\":{\"inventory\":31401,\"in_scope\":31401,\"eligible\":0,\"due\":0,\"shown\":2,\"excluded\":{\"not_judged\":31401}},\"top_findings_emitted\":2,\"top_findings_reduced_reason\":\"limit\",\"recovery\":{\"fix_first\":{\"remaining\":447,\"call\":\"get_health(targets=[], include=[], repo=None, limit=2, only=['fix_first'], refactoring_view='diversified', cursor=2)\"}},\"_meta\":{\"index_age_days\":2,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false,\"health_analyzed_at\":\"2026-10-15T05:06:15.679986\",\"health_analyzed_commit\":\"e9f7457da05d\",\"health_analysis\":{\"status\":\"available\",\"source\":\"stored_health_analysis\",\"recomputed_this_call\":false,\"live_verification\":{\"basis\":\"unavailable\",\"source_bytes_verified\":false},\"refresh\":{\"command\":\"repowise update\",\"precondition\":\"commit health-relevant working-tree changes first\",\"required_before_comparison\":true},\"analyzed_at\":\"2026-10-15T05:06:15.679986\",\"analyzed_commit\":\"e9f7457da05d\"},\"completeness\":{\"capped\":true,\"shown\":4,\"total\":29044,\"reason\":\"limit\"}}}",
+        "structuredContent": {
+          "result": {
+            "fix_first": {
+              "items": [
+                {
+                  "id": "fix1_f01ca13a1fb9a4438504",
+                  "tier": "next",
+                  "kind": "finding",
+                  "title": "Break up useComposerActions (CCN 75, 339 lines)",
+                  "target": {
+                    "file_path": "apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+                    "symbol": "useComposerActions",
+                    "line_start": 404,
+                    "line_end": 868
+                  },
+                  "why": "useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.",
+                  "gain": "up to +0.5 health on this file",
+                  "effort": "M",
+                  "confidence": "medium"
+                },
+                {
+                  "id": "fix1_eca5df838183dab724cb",
+                  "tier": "next",
+                  "kind": "finding",
+                  "title": "Break up foreign_state_db_holders (CCN 41, 128 lines)",
+                  "target": {
+                    "file_path": "hermes_state_holders.py",
+                    "symbol": "foreign_state_db_holders",
+                    "line_start": 425,
+                    "line_end": 564
+                  },
+                  "why": "foreign_state_db_holders nests its control flow deeply; 23 files import it.",
+                  "gain": "up to +1.0 health on this file",
+                  "effort": "M",
+                  "confidence": "medium",
+                  "first_step": {
+                    "action": "Extract lines 493-504 of foreign_state_db_holders into <name>(db_path, fd_path, holders, pid); name it for what the lines do",
+                    "line": 493
+                  },
+                  "verify": {
+                    "command": "pytest tests/e2e/core/sqlite/_roles.py tests/hermes_cli/anon_portal.py tests/hermes_cli/benchmark_session_timeline.py tests/hermes_cli/conftest_dashboard_auth.py tests/hermes_cli/plugin_worker_support.py tests/hermes_cli/test_active_session_exclusivity.py tests/hermes_cli/test_active_sessions.py tests/hermes_cli/test_actual_provider.py tests/hermes_cli/test_agent_env_advertisement.py tests/hermes_cli/test_agent_import.py tests/hermes_cli/test_agent_plugins.py tests/hermes_cli/test_aggregator_overlap_twin_upstream.py"
+                  }
+                }
+              ],
+              "lead": {
+                "id": "fix1_f01ca13a1fb9a4438504",
+                "tier": "next",
+                "kind": "finding",
+                "title": "Break up useComposerActions (CCN 75, 339 lines)",
+                "target": {
+                  "file_path": "apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+                  "symbol": "useComposerActions",
+                  "line_start": 404,
+                  "line_end": 868
+                },
+                "why": "useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.",
+                "gain": "up to +0.5 health on this file",
+                "effort": "M",
+                "confidence": "medium",
+                "first_step": {
+                  "action": "Start with lines 754-758, where it nests 4 deep: return early or move it into a helper",
+                  "line": 754
+                },
+                "verify": {
+                  "command": "npm test -- apps/desktop/src/app/chat/composer/hooks/use-composer-draft.test.tsx apps/desktop/src/app/chat/composer/paste-url-is-text.test.tsx apps/desktop/src/app/chat/composer/undo-cut-drag.test.tsx apps/desktop/src/app/chat/hooks/use-composer-actions.test.ts apps/desktop/src/app/chat/index.test.tsx apps/desktop/src/app/contrib/wiring-background-queue-drain.test.tsx apps/desktop/src/app/session/hooks/use-message-stream/duplicate-background-reply.test.tsx apps/desktop/src/components/assistant-ui/thread-remount.test.tsx apps/desktop/src/components/assistant-ui/thread/assistant-message.test.tsx apps/desktop/src/components/assistant-ui/thread/block-direction.test.tsx apps/desktop/src/components/assistant-ui/thread/double-click-reaction.test.tsx apps/desktop/src/components/assistant-ui/thread/duplicate-activity-indicator.test.tsx"
+                },
+                "next_call": {
+                  "purpose": "Every open finding in the file, with its line and reason",
+                  "mcp": "get_health(targets=[\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\"], include=[\"biomarkers\"])",
+                  "cli": "repowise health --file apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+                  "tool": "get_health",
+                  "arguments": {
+                    "targets": [
+                      "apps/desktop/src/app/chat/hooks/use-composer-actions.ts"
+                    ],
+                    "include": [
+                      "biomarkers"
+                    ]
+                  }
+                }
+              },
+              "totals": {
+                "candidates": 4486,
+                "eligible": 449,
+                "shown": 2,
+                "dormant": 0
+              },
+              "by_improves": {
+                "defect": 274,
+                "maintainability": 17,
+                "performance": 158
+              },
+              "counts": {
+                "inventory": 4486,
+                "in_scope": 2529,
+                "eligible": 449,
+                "due": 55,
+                "shown": 2,
+                "excluded": {
+                  "test": 1119,
+                  "below_min_worth": 1091,
+                  "tooling": 838,
+                  "expected": 574,
+                  "no_strategy": 241,
+                  "unknown": 77,
+                  "small_function": 64,
+                  "terminal_flow": 24,
+                  "kind_unaudited": 7,
+                  "inherent_dispatch": 1,
+                  "low_value_kind": 1
+                }
+              },
+              "items_total": 449,
+              "cursor": 0,
+              "detail_call": "get_health(fix_id='fix1_f01ca13a1fb9a4438504')",
+              "items_emitted": 2,
+              "items_reduced_reason": "limit"
+            },
+            "mode": "dashboard",
+            "top_findings": [
+              {
+                "id": "finding_55454f78d9a0aaa6d159",
+                "repository": "default",
+                "biomarker_type": "nested_complexity",
+                "severity": "critical",
+                "file_path": "evals/postmortem/forensics/tools.py",
+                "function_name": "main",
+                "line_start": 23,
+                "line_end": 96,
+                "health_impact": 2.5,
+                "reason": "main nests 8 levels deep",
+                "details": {
+                  "max_nesting": 8,
+                  "ccn": 30,
+                  "cognitive": 97,
+                  "dispatch_share": 0,
+                  "terminal_share": 0.08,
+                  "symbol_line": 23,
+                  "deepest_block": {
+                    "start": 54,
+                    "end": 57
+                  }
+                },
+                "status": "open",
+                "dimension": "defect"
+              },
+              {
+                "id": "finding_95a842af4b53a9ff9155",
+                "repository": "default",
+                "biomarker_type": "nested_complexity",
+                "severity": "critical",
+                "file_path": "evals/providers/reasoning_shapes.py",
+                "function_name": "run_matrix",
+                "line_start": 30,
+                "line_end": 148,
+                "health_impact": 2.5,
+                "reason": "run_matrix nests 7 levels deep",
+                "details": {
+                  "max_nesting": 7,
+                  "ccn": 24,
+                  "cognitive": 91,
+                  "dispatch_share": 0.39,
+                  "symbol_line": 30,
+                  "deepest_block": {
+                    "start": 113,
+                    "end": 119
+                  }
+                },
+                "status": "open",
+                "dimension": "defect"
+              }
+            ],
+            "top_findings_total": 28595,
+            "top_findings_counts": {
+              "inventory": 31401,
+              "in_scope": 31401,
+              "eligible": 0,
+              "due": 0,
+              "shown": 2,
+              "excluded": {
+                "not_judged": 31401
+              }
+            },
+            "top_findings_emitted": 2,
+            "top_findings_reduced_reason": "limit",
+            "recovery": {
+              "fix_first": {
+                "remaining": 447,
+                "call": "get_health(targets=[], include=[], repo=None, limit=2, only=['fix_first'], refactoring_view='diversified', cursor=2)"
+              }
+            },
+            "_meta": {
+              "index_age_days": 2,
+              "indexed_commit": "5ccb59b09523",
+              "embedder_degraded": false,
+              "health_analyzed_at": "2026-10-15T05:06:15.679986",
+              "health_analyzed_commit": "e9f7457da05d",
+              "health_analysis": {
+                "status": "available",
+                "source": "stored_health_analysis",
+                "recomputed_this_call": false,
+                "live_verification": {
+                  "basis": "unavailable",
+                  "source_bytes_verified": false
+                },
+                "refresh": {
+                  "command": "repowise update",
+                  "precondition": "commit health-relevant working-tree changes first",
+                  "required_before_comparison": true
+                },
+                "analyzed_at": "2026-10-15T05:06:15.679986",
+                "analyzed_commit": "e9f7457da05d"
+              },
+              "completeness": {
+                "capped": true,
+                "shown": 4,
+                "total": 29044,
+                "reason": "limit"
+              }
+            }
+          }
+        }
+      },
+      "accepted": true,
+      "lead": {
+        "id": "fix1_f01ca13a1fb9a4438504",
+        "tier": "next",
+        "kind": "finding",
+        "title": "Break up useComposerActions (CCN 75, 339 lines)",
+        "target": {
+          "file_path": "apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+          "symbol": "useComposerActions",
+          "line_start": 404,
+          "line_end": 868
+        },
+        "why": "useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.",
+        "gain": "up to +0.5 health on this file",
+        "effort": "M",
+        "confidence": "medium",
+        "first_step": {
+          "action": "Start with lines 754-758, where it nests 4 deep: return early or move it into a helper",
+          "line": 754
+        },
+        "verify": {
+          "command": "npm test -- apps/desktop/src/app/chat/composer/hooks/use-composer-draft.test.tsx apps/desktop/src/app/chat/composer/paste-url-is-text.test.tsx apps/desktop/src/app/chat/composer/undo-cut-drag.test.tsx apps/desktop/src/app/chat/hooks/use-composer-actions.test.ts apps/desktop/src/app/chat/index.test.tsx apps/desktop/src/app/contrib/wiring-background-queue-drain.test.tsx apps/desktop/src/app/session/hooks/use-message-stream/duplicate-background-reply.test.tsx apps/desktop/src/components/assistant-ui/thread-remount.test.tsx apps/desktop/src/components/assistant-ui/thread/assistant-message.test.tsx apps/desktop/src/components/assistant-ui/thread/block-direction.test.tsx apps/desktop/src/components/assistant-ui/thread/double-click-reaction.test.tsx apps/desktop/src/components/assistant-ui/thread/duplicate-activity-indicator.test.tsx"
+        },
+        "next_call": {
+          "purpose": "Every open finding in the file, with its line and reason",
+          "mcp": "get_health(targets=[\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\"], include=[\"biomarkers\"])",
+          "cli": "repowise health --file apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+          "tool": "get_health",
+          "arguments": {
+            "targets": [
+              "apps/desktop/src/app/chat/hooks/use-composer-actions.ts"
+            ],
+            "include": [
+              "biomarkers"
+            ]
+          }
+        }
+      },
+      "fix_first_items": 2,
+      "metadata": {
+        "index_age_days": 2,
+        "indexed_commit": "5ccb59b09523",
+        "embedder_degraded": false,
+        "health_analyzed_at": "2026-10-15T05:06:15.679986",
+        "health_analyzed_commit": "e9f7457da05d",
+        "health_analysis": {
+          "status": "available",
+          "source": "stored_health_analysis",
+          "recomputed_this_call": false,
+          "live_verification": {
+            "basis": "unavailable",
+            "source_bytes_verified": false
+          },
+          "refresh": {
+            "command": "repowise update",
+            "precondition": "commit health-relevant working-tree changes first",
+            "required_before_comparison": true
+          },
+          "analyzed_at": "2026-10-15T05:06:15.679986",
+          "analyzed_commit": "e9f7457da05d"
+        },
+        "completeness": {
+          "capped": true,
+          "shown": 4,
+          "total": 29044,
+          "reason": "limit"
+        }
+      },
+      "source_freshness_not_accepted": true
+    },
+    "fixture_useful_health_accepted": true,
+    "fixture_final_release": {
+      "reconcile": {
+        "removed": [
+          "repowise-hermes-readonly"
+        ],
+        "added": [],
+        "pending": []
+      },
+      "refusal": {
+        "error": "Unknown tool: mcp__repowise_hermes_readonly__repowise_hermes_readonly_ae200acf"
+      },
+      "exact_original_bytes_mode_owner_equal": true,
+      "only_owned_scope_shutdown": true
+    },
+    "live_native_consumer_read": {
+      "complete_native_result": {
+        "result": "{\"fix_first\":{\"items\":[{\"id\":\"fix1_f01ca13a1fb9a4438504\",\"tier\":\"next\",\"kind\":\"finding\",\"title\":\"Break up useComposerActions (CCN 75, 339 lines)\",\"target\":{\"file_path\":\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\",\"symbol\":\"useComposerActions\",\"line_start\":404,\"line_end\":868},\"why\":\"useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.\",\"gain\":\"up to +0.5 health on this file\",\"effort\":\"M\",\"confidence\":\"medium\"},{\"id\":\"fix1_eca5df838183dab724cb\",\"tier\":\"next\",\"kind\":\"finding\",\"title\":\"Break up foreign_state_db_holders (CCN 41, 128 lines)\",\"target\":{\"file_path\":\"hermes_state_holders.py\",\"symbol\":\"foreign_state_db_holders\",\"line_start\":425,\"line_end\":564},\"why\":\"foreign_state_db_holders nests its control flow deeply; 23 files import it.\",\"gain\":\"up to +1.0 health on this file\",\"effort\":\"M\",\"confidence\":\"medium\",\"first_step\":{\"action\":\"Extract lines 493-504 of foreign_state_db_holders into <name>(db_path, fd_path, holders, pid); name it for what the lines do\",\"line\":493},\"verify\":{\"command\":\"pytest tests/e2e/core/sqlite/_roles.py tests/hermes_cli/anon_portal.py tests/hermes_cli/benchmark_session_timeline.py tests/hermes_cli/conftest_dashboard_auth.py tests/hermes_cli/plugin_worker_support.py tests/hermes_cli/test_active_session_exclusivity.py tests/hermes_cli/test_active_sessions.py tests/hermes_cli/test_actual_provider.py tests/hermes_cli/test_agent_env_advertisement.py tests/hermes_cli/test_agent_import.py tests/hermes_cli/test_agent_plugins.py tests/hermes_cli/test_aggregator_overlap_twin_upstream.py\"}}],\"lead\":{\"id\":\"fix1_f01ca13a1fb9a4438504\",\"tier\":\"next\",\"kind\":\"finding\",\"title\":\"Break up useComposerActions (CCN 75, 339 lines)\",\"target\":{\"file_path\":\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\",\"symbol\":\"useComposerActions\",\"line_start\":404,\"line_end\":868},\"why\":\"useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.\",\"gain\":\"up to +0.5 health on this file\",\"effort\":\"M\",\"confidence\":\"medium\",\"first_step\":{\"action\":\"Start with lines 754-758, where it nests 4 deep: return early or move it into a helper\",\"line\":754},\"verify\":{\"command\":\"npm test -- apps/desktop/src/app/chat/composer/hooks/use-composer-draft.test.tsx apps/desktop/src/app/chat/composer/paste-url-is-text.test.tsx apps/desktop/src/app/chat/composer/undo-cut-drag.test.tsx apps/desktop/src/app/chat/hooks/use-composer-actions.test.ts apps/desktop/src/app/chat/index.test.tsx apps/desktop/src/app/contrib/wiring-background-queue-drain.test.tsx apps/desktop/src/app/session/hooks/use-message-stream/duplicate-background-reply.test.tsx apps/desktop/src/components/assistant-ui/thread-remount.test.tsx apps/desktop/src/components/assistant-ui/thread/assistant-message.test.tsx apps/desktop/src/components/assistant-ui/thread/block-direction.test.tsx apps/desktop/src/components/assistant-ui/thread/double-click-reaction.test.tsx apps/desktop/src/components/assistant-ui/thread/duplicate-activity-indicator.test.tsx\"},\"next_call\":{\"purpose\":\"Every open finding in the file, with its line and reason\",\"mcp\":\"get_health(targets=[\\\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\\\"], include=[\\\"biomarkers\\\"])\",\"cli\":\"repowise health --file apps/desktop/src/app/chat/hooks/use-composer-actions.ts\",\"tool\":\"get_health\",\"arguments\":{\"targets\":[\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\"],\"include\":[\"biomarkers\"]}}},\"totals\":{\"candidates\":4486,\"eligible\":449,\"shown\":2,\"dormant\":0},\"by_improves\":{\"defect\":274,\"maintainability\":17,\"performance\":158},\"counts\":{\"inventory\":4486,\"in_scope\":2529,\"eligible\":449,\"due\":55,\"shown\":2,\"excluded\":{\"test\":1119,\"below_min_worth\":1091,\"tooling\":838,\"expected\":574,\"no_strategy\":241,\"unknown\":77,\"small_function\":64,\"terminal_flow\":24,\"kind_unaudited\":7,\"inherent_dispatch\":1,\"low_value_kind\":1}},\"items_total\":449,\"cursor\":0,\"detail_call\":\"get_health(fix_id='fix1_f01ca13a1fb9a4438504')\",\"items_emitted\":2,\"items_reduced_reason\":\"limit\"},\"mode\":\"dashboard\",\"top_findings\":[{\"id\":\"finding_55454f78d9a0aaa6d159\",\"repository\":\"default\",\"biomarker_type\":\"nested_complexity\",\"severity\":\"critical\",\"file_path\":\"evals/postmortem/forensics/tools.py\",\"function_name\":\"main\",\"line_start\":23,\"line_end\":96,\"health_impact\":2.5,\"reason\":\"main nests 8 levels deep\",\"details\":{\"max_nesting\":8,\"ccn\":30,\"cognitive\":97,\"dispatch_share\":0.0,\"terminal_share\":0.08,\"symbol_line\":23,\"deepest_block\":{\"start\":54,\"end\":57}},\"status\":\"open\",\"dimension\":\"defect\"},{\"id\":\"finding_95a842af4b53a9ff9155\",\"repository\":\"default\",\"biomarker_type\":\"nested_complexity\",\"severity\":\"critical\",\"file_path\":\"evals/providers/reasoning_shapes.py\",\"function_name\":\"run_matrix\",\"line_start\":30,\"line_end\":148,\"health_impact\":2.5,\"reason\":\"run_matrix nests 7 levels deep\",\"details\":{\"max_nesting\":7,\"ccn\":24,\"cognitive\":91,\"dispatch_share\":0.39,\"symbol_line\":30,\"deepest_block\":{\"start\":113,\"end\":119}},\"status\":\"open\",\"dimension\":\"defect\"}],\"top_findings_total\":28595,\"top_findings_counts\":{\"inventory\":31401,\"in_scope\":31401,\"eligible\":0,\"due\":0,\"shown\":2,\"excluded\":{\"not_judged\":31401}},\"top_findings_emitted\":2,\"top_findings_reduced_reason\":\"limit\",\"recovery\":{\"fix_first\":{\"remaining\":447,\"call\":\"get_health(targets=[], include=[], repo=None, limit=2, only=['fix_first'], refactoring_view='diversified', cursor=2)\"}},\"_meta\":{\"index_age_days\":2,\"indexed_commit\":\"5ccb59b09523\",\"embedder_degraded\":false,\"health_analyzed_at\":\"2026-10-15T05:06:15.679986\",\"health_analyzed_commit\":\"e9f7457da05d\",\"health_analysis\":{\"status\":\"available\",\"source\":\"stored_health_analysis\",\"recomputed_this_call\":false,\"live_verification\":{\"basis\":\"unavailable\",\"source_bytes_verified\":false},\"refresh\":{\"command\":\"repowise update\",\"precondition\":\"commit health-relevant working-tree changes first\",\"required_before_comparison\":true},\"analyzed_at\":\"2026-10-15T05:06:15.679986\",\"analyzed_commit\":\"e9f7457da05d\"},\"completeness\":{\"capped\":true,\"shown\":4,\"total\":29044,\"reason\":\"limit\"}}}",
+        "structuredContent": {
+          "result": {
+            "fix_first": {
+              "items": [
+                {
+                  "id": "fix1_f01ca13a1fb9a4438504",
+                  "tier": "next",
+                  "kind": "finding",
+                  "title": "Break up useComposerActions (CCN 75, 339 lines)",
+                  "target": {
+                    "file_path": "apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+                    "symbol": "useComposerActions",
+                    "line_start": 404,
+                    "line_end": 868
+                  },
+                  "why": "useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.",
+                  "gain": "up to +0.5 health on this file",
+                  "effort": "M",
+                  "confidence": "medium"
+                },
+                {
+                  "id": "fix1_eca5df838183dab724cb",
+                  "tier": "next",
+                  "kind": "finding",
+                  "title": "Break up foreign_state_db_holders (CCN 41, 128 lines)",
+                  "target": {
+                    "file_path": "hermes_state_holders.py",
+                    "symbol": "foreign_state_db_holders",
+                    "line_start": 425,
+                    "line_end": 564
+                  },
+                  "why": "foreign_state_db_holders nests its control flow deeply; 23 files import it.",
+                  "gain": "up to +1.0 health on this file",
+                  "effort": "M",
+                  "confidence": "medium",
+                  "first_step": {
+                    "action": "Extract lines 493-504 of foreign_state_db_holders into <name>(db_path, fd_path, holders, pid); name it for what the lines do",
+                    "line": 493
+                  },
+                  "verify": {
+                    "command": "pytest tests/e2e/core/sqlite/_roles.py tests/hermes_cli/anon_portal.py tests/hermes_cli/benchmark_session_timeline.py tests/hermes_cli/conftest_dashboard_auth.py tests/hermes_cli/plugin_worker_support.py tests/hermes_cli/test_active_session_exclusivity.py tests/hermes_cli/test_active_sessions.py tests/hermes_cli/test_actual_provider.py tests/hermes_cli/test_agent_env_advertisement.py tests/hermes_cli/test_agent_import.py tests/hermes_cli/test_agent_plugins.py tests/hermes_cli/test_aggregator_overlap_twin_upstream.py"
+                  }
+                }
+              ],
+              "lead": {
+                "id": "fix1_f01ca13a1fb9a4438504",
+                "tier": "next",
+                "kind": "finding",
+                "title": "Break up useComposerActions (CCN 75, 339 lines)",
+                "target": {
+                  "file_path": "apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+                  "symbol": "useComposerActions",
+                  "line_start": 404,
+                  "line_end": 868
+                },
+                "why": "useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.",
+                "gain": "up to +0.5 health on this file",
+                "effort": "M",
+                "confidence": "medium",
+                "first_step": {
+                  "action": "Start with lines 754-758, where it nests 4 deep: return early or move it into a helper",
+                  "line": 754
+                },
+                "verify": {
+                  "command": "npm test -- apps/desktop/src/app/chat/composer/hooks/use-composer-draft.test.tsx apps/desktop/src/app/chat/composer/paste-url-is-text.test.tsx apps/desktop/src/app/chat/composer/undo-cut-drag.test.tsx apps/desktop/src/app/chat/hooks/use-composer-actions.test.ts apps/desktop/src/app/chat/index.test.tsx apps/desktop/src/app/contrib/wiring-background-queue-drain.test.tsx apps/desktop/src/app/session/hooks/use-message-stream/duplicate-background-reply.test.tsx apps/desktop/src/components/assistant-ui/thread-remount.test.tsx apps/desktop/src/components/assistant-ui/thread/assistant-message.test.tsx apps/desktop/src/components/assistant-ui/thread/block-direction.test.tsx apps/desktop/src/components/assistant-ui/thread/double-click-reaction.test.tsx apps/desktop/src/components/assistant-ui/thread/duplicate-activity-indicator.test.tsx"
+                },
+                "next_call": {
+                  "purpose": "Every open finding in the file, with its line and reason",
+                  "mcp": "get_health(targets=[\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\"], include=[\"biomarkers\"])",
+                  "cli": "repowise health --file apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+                  "tool": "get_health",
+                  "arguments": {
+                    "targets": [
+                      "apps/desktop/src/app/chat/hooks/use-composer-actions.ts"
+                    ],
+                    "include": [
+                      "biomarkers"
+                    ]
+                  }
+                }
+              },
+              "totals": {
+                "candidates": 4486,
+                "eligible": 449,
+                "shown": 2,
+                "dormant": 0
+              },
+              "by_improves": {
+                "defect": 274,
+                "maintainability": 17,
+                "performance": 158
+              },
+              "counts": {
+                "inventory": 4486,
+                "in_scope": 2529,
+                "eligible": 449,
+                "due": 55,
+                "shown": 2,
+                "excluded": {
+                  "test": 1119,
+                  "below_min_worth": 1091,
+                  "tooling": 838,
+                  "expected": 574,
+                  "no_strategy": 241,
+                  "unknown": 77,
+                  "small_function": 64,
+                  "terminal_flow": 24,
+                  "kind_unaudited": 7,
+                  "inherent_dispatch": 1,
+                  "low_value_kind": 1
+                }
+              },
+              "items_total": 449,
+              "cursor": 0,
+              "detail_call": "get_health(fix_id='fix1_f01ca13a1fb9a4438504')",
+              "items_emitted": 2,
+              "items_reduced_reason": "limit"
+            },
+            "mode": "dashboard",
+            "top_findings": [
+              {
+                "id": "finding_55454f78d9a0aaa6d159",
+                "repository": "default",
+                "biomarker_type": "nested_complexity",
+                "severity": "critical",
+                "file_path": "evals/postmortem/forensics/tools.py",
+                "function_name": "main",
+                "line_start": 23,
+                "line_end": 96,
+                "health_impact": 2.5,
+                "reason": "main nests 8 levels deep",
+                "details": {
+                  "max_nesting": 8,
+                  "ccn": 30,
+                  "cognitive": 97,
+                  "dispatch_share": 0,
+                  "terminal_share": 0.08,
+                  "symbol_line": 23,
+                  "deepest_block": {
+                    "start": 54,
+                    "end": 57
+                  }
+                },
+                "status": "open",
+                "dimension": "defect"
+              },
+              {
+                "id": "finding_95a842af4b53a9ff9155",
+                "repository": "default",
+                "biomarker_type": "nested_complexity",
+                "severity": "critical",
+                "file_path": "evals/providers/reasoning_shapes.py",
+                "function_name": "run_matrix",
+                "line_start": 30,
+                "line_end": 148,
+                "health_impact": 2.5,
+                "reason": "run_matrix nests 7 levels deep",
+                "details": {
+                  "max_nesting": 7,
+                  "ccn": 24,
+                  "cognitive": 91,
+                  "dispatch_share": 0.39,
+                  "symbol_line": 30,
+                  "deepest_block": {
+                    "start": 113,
+                    "end": 119
+                  }
+                },
+                "status": "open",
+                "dimension": "defect"
+              }
+            ],
+            "top_findings_total": 28595,
+            "top_findings_counts": {
+              "inventory": 31401,
+              "in_scope": 31401,
+              "eligible": 0,
+              "due": 0,
+              "shown": 2,
+              "excluded": {
+                "not_judged": 31401
+              }
+            },
+            "top_findings_emitted": 2,
+            "top_findings_reduced_reason": "limit",
+            "recovery": {
+              "fix_first": {
+                "remaining": 447,
+                "call": "get_health(targets=[], include=[], repo=None, limit=2, only=['fix_first'], refactoring_view='diversified', cursor=2)"
+              }
+            },
+            "_meta": {
+              "index_age_days": 2,
+              "indexed_commit": "5ccb59b09523",
+              "embedder_degraded": false,
+              "health_analyzed_at": "2026-10-15T05:06:15.679986",
+              "health_analyzed_commit": "e9f7457da05d",
+              "health_analysis": {
+                "status": "available",
+                "source": "stored_health_analysis",
+                "recomputed_this_call": false,
+                "live_verification": {
+                  "basis": "unavailable",
+                  "source_bytes_verified": false
+                },
+                "refresh": {
+                  "command": "repowise update",
+                  "precondition": "commit health-relevant working-tree changes first",
+                  "required_before_comparison": true
+                },
+                "analyzed_at": "2026-10-15T05:06:15.679986",
+                "analyzed_commit": "e9f7457da05d"
+              },
+              "completeness": {
+                "capped": true,
+                "shown": 4,
+                "total": 29044,
+                "reason": "limit"
+              }
+            }
+          }
+        }
+      },
+      "accepted": true,
+      "lead": {
+        "id": "fix1_f01ca13a1fb9a4438504",
+        "tier": "next",
+        "kind": "finding",
+        "title": "Break up useComposerActions (CCN 75, 339 lines)",
+        "target": {
+          "file_path": "apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+          "symbol": "useComposerActions",
+          "line_start": 404,
+          "line_end": 868
+        },
+        "why": "useComposerActions is long, branchy and widely depended on, and part of it is duplicated, so splitting it also removes a copy; 11 files import it.",
+        "gain": "up to +0.5 health on this file",
+        "effort": "M",
+        "confidence": "medium",
+        "first_step": {
+          "action": "Start with lines 754-758, where it nests 4 deep: return early or move it into a helper",
+          "line": 754
+        },
+        "verify": {
+          "command": "npm test -- apps/desktop/src/app/chat/composer/hooks/use-composer-draft.test.tsx apps/desktop/src/app/chat/composer/paste-url-is-text.test.tsx apps/desktop/src/app/chat/composer/undo-cut-drag.test.tsx apps/desktop/src/app/chat/hooks/use-composer-actions.test.ts apps/desktop/src/app/chat/index.test.tsx apps/desktop/src/app/contrib/wiring-background-queue-drain.test.tsx apps/desktop/src/app/session/hooks/use-message-stream/duplicate-background-reply.test.tsx apps/desktop/src/components/assistant-ui/thread-remount.test.tsx apps/desktop/src/components/assistant-ui/thread/assistant-message.test.tsx apps/desktop/src/components/assistant-ui/thread/block-direction.test.tsx apps/desktop/src/components/assistant-ui/thread/double-click-reaction.test.tsx apps/desktop/src/components/assistant-ui/thread/duplicate-activity-indicator.test.tsx"
+        },
+        "next_call": {
+          "purpose": "Every open finding in the file, with its line and reason",
+          "mcp": "get_health(targets=[\"apps/desktop/src/app/chat/hooks/use-composer-actions.ts\"], include=[\"biomarkers\"])",
+          "cli": "repowise health --file apps/desktop/src/app/chat/hooks/use-composer-actions.ts",
+          "tool": "get_health",
+          "arguments": {
+            "targets": [
+              "apps/desktop/src/app/chat/hooks/use-composer-actions.ts"
+            ],
+            "include": [
+              "biomarkers"
+            ]
+          }
+        }
+      },
+      "fix_first_items": 2,
+      "metadata": {
+        "index_age_days": 2,
+        "indexed_commit": "5ccb59b09523",
+        "embedder_degraded": false,
+        "health_analyzed_at": "2026-10-15T05:06:15.679986",
+        "health_analyzed_commit": "e9f7457da05d",
+        "health_analysis": {
+          "status": "available",
+          "source": "stored_health_analysis",
+          "recomputed_this_call": false,
+          "live_verification": {
+            "basis": "unavailable",
+            "source_bytes_verified": false
+          },
+          "refresh": {
+            "command": "repowise update",
+            "precondition": "commit health-relevant working-tree changes first",
+            "required_before_comparison": true
+          },
+          "analyzed_at": "2026-10-15T05:06:15.679986",
+          "analyzed_commit": "e9f7457da05d"
+        },
+        "completeness": {
+          "capped": true,
+          "shown": 4,
+          "total": 29044,
+          "reason": "limit"
+        }
+      },
+      "source_freshness_not_accepted": true,
+      "native_names": [
+        "mcp__repowise_hermes_readonly__repowise_hermes_readonly_73c8bca0",
+        "mcp__repowise_hermes_readonly__repowise_hermes_readonly_815744bb",
+        "mcp__repowise_hermes_readonly__repowise_hermes_readonly_ae200acf",
+        "mcp__repowise_hermes_readonly__repowise_hermes_readonly_ea993114"
+      ],
+      "configured_original_Hermes_runtime": true,
+      "Desktop_and_model_unproved": true
+    },
+    "live_read_release": {
+      "only_this_process_owned_server_scope_shutdown": true,
+      "live_config_and_MCPorter_complete_bytes_unchanged": true,
+      "mode_owner_equal": true,
+      "user_sessions_models_and_shared_daemon_untouched": true
+    }
+  },
+  "current_original_Desktop_GUI_boundary": {
+    "at_utc": "2026-10-15T07:51:04.358457+00:00",
+    "native_surface": "cua_repl original com.nousresearch.hermes running App binding",
+    "previous_display_name_observation_failure": "Previous-window getApp(Hermes) reported ScreenCaptureKit -3812; no input was sent then. This batch succeeded through the discovered running bundle identity. The failure mechanism is not diagnosed.",
+    "initial_and_restored_session_url": "file:///Applications/Hermes.app/Contents/Resources/app.asar.unpacked/dist/index.html#/20261014_034809_b91d65",
+    "profile": "default",
+    "native_connector_label": "Repowise Hermes Readonly",
+    "native_connector_status": "On, unused",
+    "native_command": "/opt/homebrew/bin/mcporter --config /Users/yheng/.mcporter/mcporter.json --root /Users/yheng/.mcporter serve --servers repowise-hermes-readonly --stdio",
+    "native_tool_labels": [
+      "Repowise hermes readonly get context",
+      "Repowise hermes readonly get dependency path",
+      "Repowise hermes readonly get health",
+      "Repowise hermes readonly get overview"
+    ],
+    "all_four_native_switch_values": "on",
+    "health_detail_text": "[repowise-hermes-readonly] Code-health scores and findings from stored analys...",
+    "rendered_health_detail_is_clamped_not_full_body_read": true,
+    "native_refresh_menu": "More actions -> Refresh tools",
+    "original_source_handler": "apps/desktop/src/app/capabilities/connectors/local-dialog.tsx LocalConnectorDialog.refreshTools -> controller.runProbe(name)",
+    "source_HEAD": "e9f7457da05dfac0940c004b16fd2d1d72a1209c",
+    "refresh_is_server_probe_not_warm_session_reload": true,
+    "menu_click_has_no_confirmed_effect": true,
+    "menu_Cancel_and_Escape_no_change_retained": true,
+    "menu_recovery": "Original dialog-container click closed the overlay; original Open Home restored the exact session URL.",
+    "exact_session_URL_and_original_model_provider_effort_restored": true,
+    "no_model_prompt_no_user_history_write_no_foreground_raise_no_session_restart": true,
+    "accepted_scope": "Original Desktop connector/details visibility and all four selected tools only.",
+    "warm_session_reload_model_invocation_actual_argument_consent_and_lifecycle": "unproved",
+    "Context7_documentation_route": "Original resolve_library_id(Hermes Agent) refused with monthly quota exceeded; no service/key/config change. Exact installed original source supplied the narrower handler qualification."
+  },
+  "current_toolhive_Docker_preservation_recheck": {
+    "at_utc": "2026-10-15T07:51:04.358655+00:00",
+    "absent_exact_paths": [
+      "/Applications/Docker.app",
+      "/Users/yheng/Applications/Docker.app",
+      "/Users/yheng/Library/Containers/com.docker.docker",
+      "/Users/yheng/Library/Group Containers/group.com.docker"
+    ],
+    "present_preserved_paths": [
+      "/Applications/OrbStack.app",
+      "/Users/yheng/.orbstack",
+      "/Users/yheng/.docker"
+    ],
+    "native_Docker_context": "orbstack",
+    "no_deletion_repeated": true,
+    "shared_MCPorter_daemon_PID": 39932,
+    "daemon_start_observed": "Tue Oct 13 23:45:56 2026",
+    "no_ToolHive_reinstallation": true,
+    "native_CUA_App_inventory_is_historical_not_installation_authority": "ToolHive appears as nonrunning recent-use metadata; exact installed App/Homebrew/PATH/process absence remains the existing retirement owner."
+  }
+}

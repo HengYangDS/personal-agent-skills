@@ -7,6 +7,18 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 07:51 UTC on 15 October, the existing read-only RepoWise connection is
+installed in original Hermes through its complete-state configuration writer.
+The original runtime discovers four selected tools and reads complete valid
+health results; the owned fixture also proves withdrawal refusal and restoration.
+Original Desktop visibly shows the same command and four enabled tools. These
+close configuration, selected native-read and connector-visibility gaps, not
+warm-session model use, argument consent or current full-index acceptance.
+[Exact native binding receipt](skill-stack-doctor/native-hermes-repowise-binding-20261015.json)
+retains both failed caller assumptions and the qualified raw configuration
+rollback. The Hermes maintenance window is released; publication and exact
+test-fixture housekeeping complete this batch, not the active whole goal.
+
 At 03:54 UTC on 15 October, original Homebrew Skills Manager `1.42.0`
 has started through supported background Cua and republished its original
 stamped CLI as `1.42.0`. All 277 IDs, complete sources, tags, presets and
@@ -1378,6 +1390,33 @@ proves the service owner's stopped-connection refusal and full restoration.
 Root independently read complete restoration but missed that stopped window.
 Both failed earlier attempts and the correction remain; do not replay them.
 
+Original Hermes now has the exact existing `repowise-hermes-readonly` binding:
+explicit MCPorter config/root, default native auto protocol, four selected
+read-only tools and no new service. Original complete-state write, process-held
+raw-text rollback and reinstallation are qualified. All unrelated parsed values,
+comments, modes and ownership are preserved; the original emitter normalizes two
+preexisting surrogate representations at `surfer` and `hype`, so unrelated raw
+bytes are not claimed unchanged. The complete failed representation assertion
+and native pre-window recovery remain in the
+[binding receipt](skill-stack-doctor/native-hermes-repowise-binding-20261015.json).
+
+The focused `get_health(only=["fix_first", "top_findings"], limit=2)` request
+returns equal complete native content/structured bodies with finding IDs,
+targets, locations and reasons. Native fixture withdrawal returns `Unknown tool`
+and restoration returns all four original names and valid useful results. The
+actual installed no-model Hermes runtime reads the same valid result without
+changing its live configuration or MCPorter bytes. Earlier `only=["summary"]`
+responses are retained as invalid useful-health acceptance. The requested page
+is complete but limit-capped; full index remains `5ccb59b09523`, health analysis
+is `e9f7457da05d`, and `source_bytes_verified=false` remains explicit.
+
+Original background Desktop shows the exact connector, four enabled tools and
+`On, unused`. Its `Refresh tools` menu invokes only the server probe, not a
+warm-session MCP reload; the menu click had no confirmed effect. Original
+dialog/Home navigation restores the exact pre-inspection session URL without a
+model prompt, provider/model change or restart. Complete GUI detail extraction,
+retained-session model invocation, argument consent and lifecycle remain open.
+
 The current RepoWise v6 overview and deterministic file documentation are
 complete through the selected native tools. Root independently read two complete
 stored documents through original registered `get_context`: `agent/skill_commands.py`
@@ -1532,6 +1571,11 @@ permission expansion was used to manufacture acceptance.
 
 Hermes/Fleet owns RepoWise generation/index/configuration and retained-session
 MCP results, identity/argument consent, refusal and recovery.
+The precise native binding/read gap is closed above and the maintenance window
+is released. Next, qualify the existing original-model consumer invocation and
+complete result through a supported native surface, then exact argument consent
+and retained-connection withdrawal/refusal/restoration. Do not replay the closed
+configuration or Skill fixture; native connector visibility is not model use.
 ToolHive must remain retired. Root reconciles this exact latest instruction and
 the already installed native MCP surfaces against the existing required GUI,
 marketplace and lifecycle contract; no replacement installation is implied.
