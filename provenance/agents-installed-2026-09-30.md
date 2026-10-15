@@ -7,6 +7,41 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 09:37 UTC on 15 October, physical `pdf-2` now follows the original official
+Hermes stable `v0.22.2` through the same Manager ID. All 21 complete files,
+notices and modes remain unchanged; original `skills show` returns all
+12,489 bytes. The four document packages contain 52 complete files and all
+match this stable release. The other three original null-branch bindings remain
+unchanged after the root-source rollback operation reached its caller deadline;
+their current full source is not a damaged or outdated short-card replacement.
+All 277 IDs, 276 other native rows, 3,144 regular package leaves, two package
+links and all 737 literal deployment links remain unchanged. No deployment,
+model request, Hermes configuration/UI operation or publisher formatting occurs.
+
+The original native fixture qualifies exact old-tag rollback and latest-tag
+restoration. Its incomplete partial checkout was rebuilt only through original
+Git after exact ownership and holder checks; all failed deadlines remain.
+Native fixture removal and exact-ID refusal pass. At 09:55 UTC, metadata-only
+no-follow cleanup removes both released roots: 22 files, 30 directories and
+318,664 regular bytes; parent identities and foreign siblings remain.
+[Complete stable-source receipt](skill-stack-doctor/native-hermes-document-stable-source-20261015.json)
+preserves the source, native read, rollback and cleanup boundaries.
+
+Original Manager auto backup `c6c6d936760bbe854bbe4db94e4eb4066464b5a7`
+preserves its unsigned device identity. Exact remote main and all 3,084 tree
+entries match; the full changed-commit redacted scan passes. Full remote reads
+of both changed bodies remain unproved after TLS/lazy-fetch deadlines and the
+original Git SSL failure. Do not treat tree equality as complete publication
+acceptance. Root owns one exact-body read after connectivity changes, with
+review on 16 October UTC; no service, credential or policy workaround is added.
+
+At 10:04 UTC, the exact source publication command exits 128 because
+`github.com` cannot be resolved. The signed source change remains local; remote
+source publication and full readback are not complete. Root will publish this
+same accepted change after external connectivity recovers, then verify the full
+current tree and both changed bodies. No unchanged retry, credential prompt,
+network setting change or extra service is authorized by this failure.
+
 At 07:51 UTC on 15 October, the existing read-only RepoWise connection is
 installed in original Hermes through its complete-state configuration writer.
 The original runtime discovers four selected tools and reads complete valid
@@ -1086,7 +1121,11 @@ choices, and use original same-ID updates. No unchanged source-restoration repla
 A3's official contribution review remains 16 October UTC.
 Unknown ancestry remains explicitly unknown.
 Root owns imported-package source/notice qualification and native same-ID
-recovery before any changed binding or deployment. Preserve the user's imported
+recovery before any changed binding or deployment. Current official Hermes
+source comparisons use stable v0.22.2; retained earlier release labels are dated
+acceptance, not present currency. The four complete original document packages
+match this release; only PDF has changed its actual stable source binding.
+Do not repeat unchanged content repairs or failed root-source clone operations. Preserve the user's imported
 candidates and native specialties. The existing Hermes owner owns the newly
 available v0.21.7 runtime transition; no duplicate update is authorized. The
 distinct-destination source-ref recovery is qualified and its fixture is retired,
