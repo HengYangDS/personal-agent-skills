@@ -44,14 +44,18 @@ read back equal at remote main: all 3,088 leaf paths and Git modes match, and
 the four affected blobs equal complete native files byte for byte. All prior
 IDs, consumer choices and Agent metadata still match their full preimages.
 The 20 original Markdown regressions and 12 reader regressions pass. The
-Claude sender additionally reports that its running session discovered the
-corrected description at 21:18 local; it has not read or invoked the Skill.
-That attributed discovery is not independent warm-session use acceptance.
+Claude sender reports native catalog discovery, complete original Skill-tool
+entry loading and an actual deployed-helper pending result in its running
+session. That is attributed peer evidence; the active waiting reader is
+independently observed, not a completed queue-to-final roundtrip.
 Complete public preimages, including the caller-deadline Markdown fixture,
-are preserved before exact no-follow cleanup. The sender's current waiting
-reader is foreign active state and remains untouched; no repeated withdrawal
-or additional model trial is required for this batch. The larger workstation
-goal remains active.
+are retained in signed source. Exact no-follow cleanup removed 1,031 owned
+leaves and both fixture roots; their absence, the original sender handoff and
+unchanged deployed alias are verified. The sender's foreign waiting reader
+remains untouched. This bounded admission/update/backup/cleanup batch is
+closed; its final changed-state publication is verified through native
+Git/forge and this conversation, not a recursively self-publishing receipt.
+The larger workstation goal and disclosed consumer limits remain active.
 
 At 11:11 UTC on 15 October, imported `ocr-and-documents` retains its original
 ID, import binding and Hermes-only choice. All four original files match the
