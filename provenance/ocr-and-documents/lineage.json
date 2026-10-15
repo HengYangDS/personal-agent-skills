@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "package_name": "ocr-and-documents",
+  "recorded_at_utc": "2026-10-15T11:11:55.845Z",
+  "source_qualification": "Complete unmodified four-file historical NousResearch Hermes package; original upstream root MIT notice added. Import is maintenance/acquisition state, not local authorship.",
+  "publisher": {
+    "repository": "https://github.com/NousResearch/hermes-agent",
+    "commit": "4fcbe2d59c6b6daca8d64d67a7f71bb10dd89fa9",
+    "subpath": "skills/productivity/ocr-and-documents",
+    "complete_tracked_files": [
+      {
+        "path": "DESCRIPTION.md",
+        "bytes": 147,
+        "git_blob": "b74c8a0c6836e903121683047250e4d2ab6ad9f2",
+        "sha256": "0da2ba89cf066f7e554dc00fcfa05b2d10c300ec693394a9136d27ce3fc2d1e2",
+        "git_mode": "100644",
+        "mode": 420
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 5784,
+        "git_blob": "0677b70a1598ff270ce78de2b027ce6dc5162750",
+        "sha256": "856c1bce359ca7da0cc83f06e7b6b59f9445c16084d0510fc1541101af57f263",
+        "git_mode": "100644",
+        "mode": 420
+      },
+      {
+        "path": "scripts/extract_marker.py",
+        "bytes": 3034,
+        "git_blob": "d48fd10bb02cd6abe55bd29a239a2606ce382e76",
+        "sha256": "7e4b66050b61fd50680ab506fcf075441f52d2d43336ca49a662ff19d64d3dbd",
+        "git_mode": "100644",
+        "mode": 420
+      },
+      {
+        "path": "scripts/extract_pymupdf.py",
+        "bytes": 3132,
+        "git_blob": "50cb8ee86c40587ce22835bbf167c64fe3800935",
+        "sha256": "8476bafbf0becc09a74a5329e0c54aeeb92badd4d3eb6ee7a25519656ed8ae60",
+        "git_mode": "100644",
+        "mode": 420
+      }
+    ],
+    "chronology": {
+      "consolidation_commit": "c49fa88b80753071e7b7bb83e2882232e43e87c0",
+      "official_change": "Standalone OCR package removed; complete extraction procedures and helpers absorbed into productivity/pdf",
+      "qualification": "This notice repair does not change the imported workflow or qualify migration to the current PDF package."
+    }
+  },
+  "notices": {
+    "license": "MIT",
+    "original_publisher_path": "LICENSE",
+    "copyright": "2025 Nous Research",
+    "bytes": 1070,
+    "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+    "git_blob": "75410e73319c72cd3e991a501c5455eb78f38375",
+    "mode": "100644",
+    "source_modified": false
+  },
+  "native_owner": {
+    "manager": "Skills Manager 1.42.0",
+    "skill_id": "0168c835-5fa7-4a34-9aab-07e3ef76f4a2",
+    "physical_package": "ocr-and-documents",
+    "source_type": "import",
+    "source_ref": "Retained native central-self import reference, resolved by the original Manager; not an upstream update binding",
+    "selected_agents": [
+      "hermes"
+    ],
+    "selected_target_HOME_relative": ".hermes/skills/productivity/ocr-and-documents",
+    "source_and_consumer_choices_preserved": true
+  },
+  "maintenance": {
+    "official_source_priority": "For any future workflow transition, compare the complete current official PDF package through its existing owner. Do not infer absence or local originality from this historical standalone name.",
+    "changed_scope": "Exact upstream notice only; SKILL.md, DESCRIPTION.md and both helpers remain byte- and mode-equal to the historical publisher",
+    "automatic_upstream_updates": false,
+    "evidence": "../skill-stack-doctor/native-ocr-original-notice-20261015.json"
+  },
+  "runtime_acceptance": {
+    "native_Manager_complete_read": true,
+    "native_Hermes_all_five_files_complete": true,
+    "notice_only_add_rollback_restoration_qualified": true,
+    "running_GUI": false,
+    "useful_model_task": false,
+    "natural_triggering": false
+  },
+  "recovery": {
+    "original_library_commit": "c6c6d936760bbe854bbe4db94e4eb4066464b5a7",
+    "package_path": "ocr-and-documents",
+    "original_files": 4,
+    "operation": "Remove only the newly added regular LICENSE after exact mode and SHA-256 match; retain all original files, metadata, selected links and explicit consumers. No Manager reimport or source change is required for this notice-only rollback."
+  }
+}

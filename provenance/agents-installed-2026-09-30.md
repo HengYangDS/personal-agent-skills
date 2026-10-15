@@ -7,6 +7,31 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 11:11 UTC on 15 October, imported `ocr-and-documents` retains its original
+ID, import binding and Hermes-only choice. All four original files match the
+complete official Hermes historical commit `4fcbe2d59c6b6daca8d64d67a7f71bb10dd89fa9`;
+the exact 1,070-byte upstream MIT notice is now included. Original Manager and
+Hermes read all five files completely. All 277 native rows, original package
+files and modes, selected literal links and the recovery map remain unchanged;
+the regular-file total is now 3,145, with only `LICENSE` added. Its notice-only
+rollback/restoration passes, and the released fixture's five files and three
+directories are removed. Original Manager automatically records the notice as
+`c81a6746465cb9413a56e0bcc5a3f0ee51ed2bbd` with its preserved device identity.
+Remote notice readback is not yet accepted. [Exact source and acceptance](skill-stack-doctor/native-ocr-original-notice-20261015.json)
+preserves this narrow repair. Official Hermes later absorbed OCR into `pdf`;
+this is not a new upstream-update binding, workflow migration, GUI/model task
+or natural-triggering claim.
+
+At 11:20 UTC, the declared original formatter/check and all 20 spacing tests
+pass without formatting publisher Skills. Brief DNS/HTTPS recovery does not
+clear publication: the exact native GitHub API request has a TLS handshake
+deadline, original system Git reports an SSL failure, and original Homebrew
+Git reaches its caller deadline. Native SSH also refuses its public-key
+authentication. Root preserves these outcomes, uses no interactive credential
+or network workaround, and holds only current source/notice publication and
+full remote body acceptance until a material external change; review remains
+16 October UTC.
+
 At 09:37 UTC on 15 October, physical `pdf-2` now follows the original official
 Hermes stable `v0.22.2` through the same Manager ID. All 21 complete files,
 notices and modes remain unchanged; original `skills show` returns all
@@ -1107,7 +1132,12 @@ binding and Hermes choice remain unchanged; [lineage and native qualification](n
 keep current-version/tool-use and retained-session acceptance open. Parsed Markdown
 finds four browser-relative references in one source; every referenced resource
 exists at that package's root, so this is a navigation ambiguity, not importer
-file loss. No publisher text was formatted or changed. No new import is linked
+file loss. `ocr-and-documents` also now carries its exact upstream MIT notice;
+all four original files match the complete official historical source, not a
+local invention. [Lineage](ocr-and-documents/lineage.json) records the later
+official consolidation into `pdf`; the existing import and Hermes choice are
+preserved, with current-workflow migration and automatic updates still unproved.
+No publisher text was formatted or changed. No new import is linked
 from a registered/shared immediate root. Original no-model Hermes discovery has
 no archived entries and refuses the archived preference and all three deliberately
 withdrawn manual-only names. Preserved native sources remain separately visible;
@@ -1126,14 +1156,14 @@ source comparisons use stable v0.22.2; retained earlier release labels are dated
 acceptance, not present currency. The four complete original document packages
 match this release; only PDF has changed its actual stable source binding.
 Do not repeat unchanged content repairs or failed root-source clone operations. Preserve the user's imported
-candidates and native specialties. The existing Hermes owner owns the newly
-available v0.21.7 runtime transition; no duplicate update is authorized. The
+candidates and native specialties. The existing Hermes owner owns the current
+stable runtime transition; no duplicate update is authorized. The
 distinct-destination source-ref recovery is qualified and its fixture is retired,
 but actual central-self recovery remains held. Next use one supported original
 operation with the exact live rollback contract before changing these bindings;
 do not replay self-copy, remove/reinstall live IDs or edit the database. Advance
 independent useful-consumer acceptance. Review at the next safe active-work
-boundary on 14 October UTC, not through a scheduler.
+boundary on 16 October UTC, not through a scheduler.
 
 #### Complete original English writing source
 

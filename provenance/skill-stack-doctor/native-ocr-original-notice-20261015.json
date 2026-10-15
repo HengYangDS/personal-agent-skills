@@ -1,0 +1,574 @@
+{
+  "schema_version": 1,
+  "subject": "Exact official OCR notice repair; no procedure, source or consumer change",
+  "started_at_utc": "2026-10-15T11:04:00.847Z",
+  "physical_library": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+  "native_cli": {
+    "path": "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+    "version": "1.42.0"
+  },
+  "source_head_before": "78d0f1bfa46ad5d4c68274d509dc81231f4f3ae3",
+  "library_head_before": "c6c6d936760bbe854bbe4db94e4eb4066464b5a7",
+  "publisher": {
+    "repository": "https://github.com/NousResearch/hermes-agent",
+    "complete_historical_commit": "4fcbe2d59c6b6daca8d64d67a7f71bb10dd89fa9",
+    "subpath": "skills/productivity/ocr-and-documents",
+    "manifest": [
+      {
+        "path": "DESCRIPTION.md",
+        "bytes": 147,
+        "git_blob": "b74c8a0c6836e903121683047250e4d2ab6ad9f2",
+        "sha256": "0da2ba89cf066f7e554dc00fcfa05b2d10c300ec693394a9136d27ce3fc2d1e2",
+        "git_mode": "100644",
+        "mode": 420
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 5784,
+        "git_blob": "0677b70a1598ff270ce78de2b027ce6dc5162750",
+        "sha256": "856c1bce359ca7da0cc83f06e7b6b59f9445c16084d0510fc1541101af57f263",
+        "git_mode": "100644",
+        "mode": 420
+      },
+      {
+        "path": "scripts/extract_marker.py",
+        "bytes": 3034,
+        "git_blob": "d48fd10bb02cd6abe55bd29a239a2606ce382e76",
+        "sha256": "7e4b66050b61fd50680ab506fcf075441f52d2d43336ca49a662ff19d64d3dbd",
+        "git_mode": "100644",
+        "mode": 420
+      },
+      {
+        "path": "scripts/extract_pymupdf.py",
+        "bytes": 3132,
+        "git_blob": "50cb8ee86c40587ce22835bbf167c64fe3800935",
+        "sha256": "8476bafbf0becc09a74a5329e0c54aeeb92badd4d3eb6ee7a25519656ed8ae60",
+        "git_mode": "100644",
+        "mode": 420
+      }
+    ],
+    "consolidation_commit": "c49fa88b80753071e7b7bb83e2882232e43e87c0",
+    "current_workflow": "Official pdf package absorbs OCR; retained imported legacy choice is not current standalone upstream"
+  },
+  "notice": {
+    "upstream_path": "LICENSE",
+    "bytes": 1070,
+    "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+    "git_blob": "75410e73319c72cd3e991a501c5455eb78f38375",
+    "mode": 420
+  },
+  "baseline": {
+    "ocr": {
+      "id": "0168c835-5fa7-4a34-9aab-07e3ef76f4a2",
+      "name": "ocr-and-documents",
+      "description": "Extract text from PDFs/scans (pymupdf, marker-pdf).",
+      "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ocr-and-documents",
+      "enabled": true,
+      "tags": [],
+      "source_type": "import",
+      "source_ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ocr-and-documents",
+      "preset_ids": [],
+      "presets": [],
+      "deployed_to": [
+        "hermes"
+      ]
+    },
+    "ocr_metadata": {
+      "schema_version": 1,
+      "skill_id": "0168c835-5fa7-4a34-9aab-07e3ef76f4a2",
+      "path": "ocr-and-documents",
+      "path_key": "ocr-and-documents",
+      "enabled": true,
+      "tags": [],
+      "source": {
+        "type": "import",
+        "ref": null,
+        "subpath": null,
+        "branch": null
+      }
+    },
+    "ocr_package_manifest": [
+      {
+        "path": "DESCRIPTION.md",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 147,
+        "sha256": "0da2ba89cf066f7e554dc00fcfa05b2d10c300ec693394a9136d27ce3fc2d1e2",
+        "git_blob": "b74c8a0c6836e903121683047250e4d2ab6ad9f2"
+      },
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 5784,
+        "sha256": "856c1bce359ca7da0cc83f06e7b6b59f9445c16084d0510fc1541101af57f263",
+        "git_blob": "0677b70a1598ff270ce78de2b027ce6dc5162750"
+      },
+      {
+        "path": "scripts",
+        "kind": "directory",
+        "mode": 493
+      },
+      {
+        "path": "scripts/extract_marker.py",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 3034,
+        "sha256": "7e4b66050b61fd50680ab506fcf075441f52d2d43336ca49a662ff19d64d3dbd",
+        "git_blob": "d48fd10bb02cd6abe55bd29a239a2606ce382e76"
+      },
+      {
+        "path": "scripts/extract_pymupdf.py",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 3132,
+        "sha256": "8476bafbf0becc09a74a5329e0c54aeeb92badd4d3eb6ee7a25519656ed8ae60",
+        "git_blob": "50cb8ee86c40587ce22835bbf167c64fe3800935"
+      }
+    ],
+    "complete_rows_count": 277,
+    "native_rows_sha256": "627d3608d6e9adc70d5fcca3a8d2e3342c8a98607f113b0befaabf7579353bd7",
+    "native_rows_reference": {
+      "path": "native-hermes-document-stable-source-20261015.json",
+      "field": "baseline.rows",
+      "all_recorded_fields_equal_except_qualified_PDF_tag_binding": true,
+      "additional_native_description_enabled_preset_display_fields_not_previously_recorded": true,
+      "current_PDF_binding_reference": "live_pdf_acceptance.effect"
+    },
+    "complete_package_manifest_sha256": "bfda18aaeff2af6f9d3aa99a049c310c7806a2e224694687f3b5041a125ba133",
+    "complete_package_reference": {
+      "library_commit": "c6c6d936760bbe854bbe4db94e4eb4066464b5a7",
+      "source_commit": "78d0f1bfa46ad5d4c68274d509dc81231f4f3ae3",
+      "full_baseline_compared_against_every_live_package": true,
+      "mode_recovery": "provenance/restore-file-modes.json"
+    },
+    "literal_managed_links_reference": {
+      "path": "native-hermes-document-stable-source-20261015.json",
+      "field": "baseline.literal_links",
+      "count": 737,
+      "current_full_read_equal": true
+    },
+    "all_native_skill_links": {
+      "count": 763,
+      "sha256": "04932ce111893c12c301df2f7b08814407c52955e9e28e790075c76188597ff9",
+      "same_exact_links_before_and_after": true
+    },
+    "recovery_map_sha256": "aa3548933363893bac6c648a6fa0630e494c78d57939e93a48861c14b54478b0"
+  },
+  "commands": [
+    {
+      "started_at": "2026-10-15T10:56:45.635Z",
+      "finished_at": "2026-10-15T10:56:48.695Z",
+      "executable": "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "args": [
+        "--json",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "skills",
+        "list"
+      ],
+      "deadline_seconds": 12,
+      "exit_code": 0,
+      "stderr": "",
+      "complete_public_output": {
+        "bytes": 157989,
+        "sha256": "ac4124130cca83aac4bac07fd8896b678518d183c014e0b7ee4eadea6911bfe0",
+        "scope": "Native row/catalog output completely parsed and checked; complete original state preserved through cited existing source/Git owners"
+      }
+    },
+    {
+      "started_at": "2026-10-15T10:56:48.700Z",
+      "finished_at": "2026-10-15T10:56:50.818Z",
+      "executable": "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "args": [
+        "--json",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "agents",
+        "list"
+      ],
+      "deadline_seconds": 12,
+      "exit_code": 0,
+      "stderr": "",
+      "complete_public_output": {
+        "bytes": 15028,
+        "sha256": "879996c9c0dc7178070da82fec0fe560bb0559057cb4fc91b52843346d334498",
+        "scope": "Native row/catalog output completely parsed and checked; complete original state preserved through cited existing source/Git owners"
+      }
+    },
+    {
+      "started_at": "2026-10-15T10:57:23.884Z",
+      "finished_at": "2026-10-15T10:57:27.578Z",
+      "executable": "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "args": [
+        "--json",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "skills",
+        "show",
+        "0168c835-5fa7-4a34-9aab-07e3ef76f4a2"
+      ],
+      "deadline_seconds": 12,
+      "exit_code": 0,
+      "stdout": "{\"id\":\"0168c835-5fa7-4a34-9aab-07e3ef76f4a2\",\"name\":\"ocr-and-documents\",\"description\":\"Extract text from PDFs/scans (pymupdf, marker-pdf).\",\"path\":\"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ocr-and-documents\",\"enabled\":true,\"tags\":[],\"source_type\":\"import\",\"source_ref\":\"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ocr-and-documents\",\"preset_ids\":[],\"presets\":[],\"deployed_to\":[\"hermes\"],\"skill_file\":\"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ocr-and-documents/SKILL.md\",\"files\":[\"DESCRIPTION.md\",\"SKILL.md\",\"scripts/extract_marker.py\",\"scripts/extract_pymupdf.py\"],\"markdown\":\"---\\nname: ocr-and-documents\\ndescription: \\\"Extract text from PDFs/scans (pymupdf, marker-pdf).\\\"\\nversion: 2.3.0\\nauthor: Hermes Agent\\nlicense: MIT\\nplatforms: [linux, macos, windows]\\nmetadata:\\n  hermes:\\n    tags: [PDF, Documents, Research, Arxiv, Text-Extraction, OCR]\\n    related_skills: [pdf, docx, powerpoint]\\n---\\n\\n# PDF & Document Extraction\\n\\nFor DOCX: see the `docx` skill (create/edit) or use `python-docx` for structured reads.\\nFor PPTX: see the `powerpoint` skill (full create/read/edit support).\\nFor PDF manipulation (merge, split, forms, watermarks, creation): see the `pdf` skill.\\nThis skill covers **text extraction from PDFs and scanned documents**.\\n\\n> **Coming from a `read_file` EXTRACTION COVERAGE WARNING?** `read_file` auto-converts local PDFs but reads the text layer only; the warning footer lists the pages that yielded no text (scanned images). For a handful of pages, render + vision is fastest: `pdftoppm -jpeg -r 150 -f N -l N file.pdf /tmp/page` then `vision_analyze` each image. For bulk OCR of many pages, use marker-pdf below (Step 2).\\n\\n## Step 1: Remote URL Available?\\n\\nIf the document has a URL, **always try `web_extract` first**:\\n\\n```\\nweb_extract(urls=[\\\"https://arxiv.org/pdf/2402.03300\\\"])\\nweb_extract(urls=[\\\"https://example.com/report.pdf\\\"])\\n```\\n\\nThis handles PDF-to-markdown conversion via Firecrawl with no local dependencies.\\n\\nOnly use local extraction when: the file is local, web_extract fails, or you need batch processing.\\n\\n## Step 2: Choose Local Extractor\\n\\n| Feature | pymupdf (~25MB) | marker-pdf (~3-5GB) |\\n|---------|-----------------|---------------------|\\n| **Text-based PDF** | ✅ | ✅ |\\n| **Scanned PDF (OCR)** | ❌ | ✅ (90+ languages) |\\n| **Tables** | ✅ (basic) | ✅ (high accuracy) |\\n| **Equations / LaTeX** | ❌ | ✅ |\\n| **Code blocks** | ❌ | ✅ |\\n| **Forms** | ❌ | ✅ |\\n| **Headers/footers removal** | ❌ | ✅ |\\n| **Reading order detection** | ❌ | ✅ |\\n| **Images extraction** | ✅ (embedded) | ✅ (with context) |\\n| **Images → text (OCR)** | ❌ | ✅ |\\n| **EPUB** | ✅ | ✅ |\\n| **Markdown output** | ✅ (via pymupdf4llm) | ✅ (native, higher quality) |\\n| **Install size** | ~25MB | ~3-5GB (PyTorch + models) |\\n| **Speed** | Instant | ~1-14s/page (CPU), ~0.2s/page (GPU) |\\n\\n**Decision**: Use pymupdf unless you need OCR, equations, forms, or complex layout analysis.\\n\\nIf the user needs marker capabilities but the system lacks ~5GB free disk:\\n> \\\"This document needs OCR/advanced extraction (marker-pdf), which requires ~5GB for PyTorch and models. Your system has [X]GB free. Options: free up space, provide a URL so I can use web_extract, or I can try pymupdf which works for text-based PDFs but not scanned documents or equations.\\\"\\n\\n---\\n\\n## pymupdf (lightweight)\\n\\n```bash\\npip install pymupdf pymupdf4llm\\n```\\n\\n**Via helper script**:\\n```bash\\npython scripts/extract_pymupdf.py document.pdf              # Plain text\\npython scripts/extract_pymupdf.py document.pdf --markdown    # Markdown\\npython scripts/extract_pymupdf.py document.pdf --tables      # Tables\\npython scripts/extract_pymupdf.py document.pdf --images out/ # Extract images\\npython scripts/extract_pymupdf.py document.pdf --metadata    # Title, author, pages\\npython scripts/extract_pymupdf.py document.pdf --pages 0-4   # Specific pages\\n```\\n\\n**Inline**:\\n```bash\\npython -c \\\"\\nimport pymupdf\\ndoc = pymupdf.open('document.pdf')\\nfor page in doc:\\n    print(page.get_text())\\n\\\"\\n```\\n\\n---\\n\\n## marker-pdf (high-quality OCR)\\n\\n```bash\\n# Check disk space first\\npython scripts/extract_marker.py --check\\n\\npip install marker-pdf\\n```\\n\\n**Via helper script**:\\n```bash\\npython scripts/extract_marker.py document.pdf                # Markdown\\npython scripts/extract_marker.py document.pdf --json         # JSON with metadata\\npython scripts/extract_marker.py document.pdf --output_dir out/  # Save images\\npython scripts/extract_marker.py scanned.pdf                 # Scanned PDF (OCR)\\npython scripts/extract_marker.py document.pdf --use_llm      # LLM-boosted accuracy\\n```\\n\\n**CLI** (installed with marker-pdf):\\n```bash\\nmarker_single document.pdf --output_dir ./output\\nmarker /path/to/folder --workers 4    # Batch\\n```\\n\\n---\\n\\n## Arxiv Papers\\n\\n```\\n# Abstract only (fast)\\nweb_extract(urls=[\\\"https://arxiv.org/abs/2402.03300\\\"])\\n\\n# Full paper\\nweb_extract(urls=[\\\"https://arxiv.org/pdf/2402.03300\\\"])\\n\\n# Search\\nweb_search(query=\\\"arxiv GRPO reinforcement learning 2026\\\")\\n```\\n\\n## Split, Merge & Search\\n\\npymupdf handles these natively — use `execute_code` or inline Python:\\n\\n```python\\n# Split: extract pages 1-5 to a new PDF\\nimport pymupdf\\ndoc = pymupdf.open(\\\"report.pdf\\\")\\nnew = pymupdf.open()\\nfor i in range(5):\\n    new.insert_pdf(doc, from_page=i, to_page=i)\\nnew.save(\\\"pages_1-5.pdf\\\")\\n```\\n\\n```python\\n# Merge multiple PDFs\\nimport pymupdf\\nresult = pymupdf.open()\\nfor path in [\\\"a.pdf\\\", \\\"b.pdf\\\", \\\"c.pdf\\\"]:\\n    result.insert_pdf(pymupdf.open(path))\\nresult.save(\\\"merged.pdf\\\")\\n```\\n\\n```python\\n# Search for text across all pages\\nimport pymupdf\\ndoc = pymupdf.open(\\\"report.pdf\\\")\\nfor i, page in enumerate(doc):\\n    results = page.search_for(\\\"revenue\\\")\\n    if results:\\n        print(f\\\"Page {i+1}: {len(results)} match(es)\\\")\\n        print(page.get_text(\\\"text\\\"))\\n```\\n\\nNo extra dependencies needed — pymupdf covers split, merge, search, and text extraction in one package.\\n\\n---\\n\\n## Notes\\n\\n- `web_extract` is always first choice for URLs\\n- pymupdf is the safe default — instant, no models, works everywhere\\n- marker-pdf is for OCR, scanned docs, equations, complex layouts — install only when needed\\n- Both helper scripts accept `--help` for full usage\\n- marker-pdf downloads ~2.5GB of models to `~/.cache/huggingface/` on first use\\n- For Word docs: `pip install python-docx` (better than OCR — parses actual structure)\\n- For PowerPoint: see the `powerpoint` skill (uses python-pptx)\\n\"}\n",
+      "stderr": ""
+    },
+    {
+      "started_at": "2026-10-15T11:07:11.597Z",
+      "finished_at": "2026-10-15T11:07:12.432Z",
+      "executable": "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "args": [
+        "--json",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "skills",
+        "list"
+      ],
+      "deadline_seconds": 12,
+      "exit_code": 0,
+      "stderr": "",
+      "complete_public_output": {
+        "bytes": 157989,
+        "sha256": "ac4124130cca83aac4bac07fd8896b678518d183c014e0b7ee4eadea6911bfe0",
+        "scope": "Native row/catalog output completely parsed and checked; complete original state preserved through cited existing source/Git owners"
+      }
+    },
+    {
+      "started_at": "2026-10-15T11:08:06.894Z",
+      "finished_at": "2026-10-15T11:08:07.748Z",
+      "executable": "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "args": [
+        "--json",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "skills",
+        "show",
+        "0168c835-5fa7-4a34-9aab-07e3ef76f4a2"
+      ],
+      "deadline_seconds": 12,
+      "exit_code": 0,
+      "stdout": "{\"id\":\"0168c835-5fa7-4a34-9aab-07e3ef76f4a2\",\"name\":\"ocr-and-documents\",\"description\":\"Extract text from PDFs/scans (pymupdf, marker-pdf).\",\"path\":\"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ocr-and-documents\",\"enabled\":true,\"tags\":[],\"source_type\":\"import\",\"source_ref\":\"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ocr-and-documents\",\"preset_ids\":[],\"presets\":[],\"deployed_to\":[\"hermes\"],\"skill_file\":\"/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ocr-and-documents/SKILL.md\",\"files\":[\"DESCRIPTION.md\",\"LICENSE\",\"SKILL.md\",\"scripts/extract_marker.py\",\"scripts/extract_pymupdf.py\"],\"markdown\":\"---\\nname: ocr-and-documents\\ndescription: \\\"Extract text from PDFs/scans (pymupdf, marker-pdf).\\\"\\nversion: 2.3.0\\nauthor: Hermes Agent\\nlicense: MIT\\nplatforms: [linux, macos, windows]\\nmetadata:\\n  hermes:\\n    tags: [PDF, Documents, Research, Arxiv, Text-Extraction, OCR]\\n    related_skills: [pdf, docx, powerpoint]\\n---\\n\\n# PDF & Document Extraction\\n\\nFor DOCX: see the `docx` skill (create/edit) or use `python-docx` for structured reads.\\nFor PPTX: see the `powerpoint` skill (full create/read/edit support).\\nFor PDF manipulation (merge, split, forms, watermarks, creation): see the `pdf` skill.\\nThis skill covers **text extraction from PDFs and scanned documents**.\\n\\n> **Coming from a `read_file` EXTRACTION COVERAGE WARNING?** `read_file` auto-converts local PDFs but reads the text layer only; the warning footer lists the pages that yielded no text (scanned images). For a handful of pages, render + vision is fastest: `pdftoppm -jpeg -r 150 -f N -l N file.pdf /tmp/page` then `vision_analyze` each image. For bulk OCR of many pages, use marker-pdf below (Step 2).\\n\\n## Step 1: Remote URL Available?\\n\\nIf the document has a URL, **always try `web_extract` first**:\\n\\n```\\nweb_extract(urls=[\\\"https://arxiv.org/pdf/2402.03300\\\"])\\nweb_extract(urls=[\\\"https://example.com/report.pdf\\\"])\\n```\\n\\nThis handles PDF-to-markdown conversion via Firecrawl with no local dependencies.\\n\\nOnly use local extraction when: the file is local, web_extract fails, or you need batch processing.\\n\\n## Step 2: Choose Local Extractor\\n\\n| Feature | pymupdf (~25MB) | marker-pdf (~3-5GB) |\\n|---------|-----------------|---------------------|\\n| **Text-based PDF** | ✅ | ✅ |\\n| **Scanned PDF (OCR)** | ❌ | ✅ (90+ languages) |\\n| **Tables** | ✅ (basic) | ✅ (high accuracy) |\\n| **Equations / LaTeX** | ❌ | ✅ |\\n| **Code blocks** | ❌ | ✅ |\\n| **Forms** | ❌ | ✅ |\\n| **Headers/footers removal** | ❌ | ✅ |\\n| **Reading order detection** | ❌ | ✅ |\\n| **Images extraction** | ✅ (embedded) | ✅ (with context) |\\n| **Images → text (OCR)** | ❌ | ✅ |\\n| **EPUB** | ✅ | ✅ |\\n| **Markdown output** | ✅ (via pymupdf4llm) | ✅ (native, higher quality) |\\n| **Install size** | ~25MB | ~3-5GB (PyTorch + models) |\\n| **Speed** | Instant | ~1-14s/page (CPU), ~0.2s/page (GPU) |\\n\\n**Decision**: Use pymupdf unless you need OCR, equations, forms, or complex layout analysis.\\n\\nIf the user needs marker capabilities but the system lacks ~5GB free disk:\\n> \\\"This document needs OCR/advanced extraction (marker-pdf), which requires ~5GB for PyTorch and models. Your system has [X]GB free. Options: free up space, provide a URL so I can use web_extract, or I can try pymupdf which works for text-based PDFs but not scanned documents or equations.\\\"\\n\\n---\\n\\n## pymupdf (lightweight)\\n\\n```bash\\npip install pymupdf pymupdf4llm\\n```\\n\\n**Via helper script**:\\n```bash\\npython scripts/extract_pymupdf.py document.pdf              # Plain text\\npython scripts/extract_pymupdf.py document.pdf --markdown    # Markdown\\npython scripts/extract_pymupdf.py document.pdf --tables      # Tables\\npython scripts/extract_pymupdf.py document.pdf --images out/ # Extract images\\npython scripts/extract_pymupdf.py document.pdf --metadata    # Title, author, pages\\npython scripts/extract_pymupdf.py document.pdf --pages 0-4   # Specific pages\\n```\\n\\n**Inline**:\\n```bash\\npython -c \\\"\\nimport pymupdf\\ndoc = pymupdf.open('document.pdf')\\nfor page in doc:\\n    print(page.get_text())\\n\\\"\\n```\\n\\n---\\n\\n## marker-pdf (high-quality OCR)\\n\\n```bash\\n# Check disk space first\\npython scripts/extract_marker.py --check\\n\\npip install marker-pdf\\n```\\n\\n**Via helper script**:\\n```bash\\npython scripts/extract_marker.py document.pdf                # Markdown\\npython scripts/extract_marker.py document.pdf --json         # JSON with metadata\\npython scripts/extract_marker.py document.pdf --output_dir out/  # Save images\\npython scripts/extract_marker.py scanned.pdf                 # Scanned PDF (OCR)\\npython scripts/extract_marker.py document.pdf --use_llm      # LLM-boosted accuracy\\n```\\n\\n**CLI** (installed with marker-pdf):\\n```bash\\nmarker_single document.pdf --output_dir ./output\\nmarker /path/to/folder --workers 4    # Batch\\n```\\n\\n---\\n\\n## Arxiv Papers\\n\\n```\\n# Abstract only (fast)\\nweb_extract(urls=[\\\"https://arxiv.org/abs/2402.03300\\\"])\\n\\n# Full paper\\nweb_extract(urls=[\\\"https://arxiv.org/pdf/2402.03300\\\"])\\n\\n# Search\\nweb_search(query=\\\"arxiv GRPO reinforcement learning 2026\\\")\\n```\\n\\n## Split, Merge & Search\\n\\npymupdf handles these natively — use `execute_code` or inline Python:\\n\\n```python\\n# Split: extract pages 1-5 to a new PDF\\nimport pymupdf\\ndoc = pymupdf.open(\\\"report.pdf\\\")\\nnew = pymupdf.open()\\nfor i in range(5):\\n    new.insert_pdf(doc, from_page=i, to_page=i)\\nnew.save(\\\"pages_1-5.pdf\\\")\\n```\\n\\n```python\\n# Merge multiple PDFs\\nimport pymupdf\\nresult = pymupdf.open()\\nfor path in [\\\"a.pdf\\\", \\\"b.pdf\\\", \\\"c.pdf\\\"]:\\n    result.insert_pdf(pymupdf.open(path))\\nresult.save(\\\"merged.pdf\\\")\\n```\\n\\n```python\\n# Search for text across all pages\\nimport pymupdf\\ndoc = pymupdf.open(\\\"report.pdf\\\")\\nfor i, page in enumerate(doc):\\n    results = page.search_for(\\\"revenue\\\")\\n    if results:\\n        print(f\\\"Page {i+1}: {len(results)} match(es)\\\")\\n        print(page.get_text(\\\"text\\\"))\\n```\\n\\nNo extra dependencies needed — pymupdf covers split, merge, search, and text extraction in one package.\\n\\n---\\n\\n## Notes\\n\\n- `web_extract` is always first choice for URLs\\n- pymupdf is the safe default — instant, no models, works everywhere\\n- marker-pdf is for OCR, scanned docs, equations, complex layouts — install only when needed\\n- Both helper scripts accept `--help` for full usage\\n- marker-pdf downloads ~2.5GB of models to `~/.cache/huggingface/` on first use\\n- For Word docs: `pip install python-docx` (better than OCR — parses actual structure)\\n- For PowerPoint: see the `powerpoint` skill (uses python-pptx)\\n\"}\n",
+      "stderr": ""
+    },
+    {
+      "started_at": "2026-10-15T11:10:24.230Z",
+      "finished_at": "2026-10-15T11:10:30.639Z",
+      "executable": "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "args": [
+        "--json",
+        "--skills-root",
+        "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "skills",
+        "list"
+      ],
+      "deadline_seconds": 12,
+      "exit_code": 0,
+      "stderr": "",
+      "complete_public_output": {
+        "bytes": 157989,
+        "sha256": "ac4124130cca83aac4bac07fd8896b678518d183c014e0b7ee4eadea6911bfe0",
+        "scope": "Native row/catalog output completely parsed and checked; complete original state preserved through cited existing source/Git owners"
+      }
+    }
+  ],
+  "scope": {
+    "whole_goal_complete": false,
+    "no_new_installs": true,
+    "no_deployment_or_binding_change": true,
+    "no_vendor_patch": true,
+    "no_hermes_configuration_or_UI_or_model_change": true
+  },
+  "fixture": {
+    "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/ocr-original-notice-20261015",
+    "transaction": "Exact notice-only regular-file add, hash/mode-qualified removal, full preimage equality, exact restoration; not Manager source/deployment rollback",
+    "all_four_original_files_preserved": true,
+    "notice_add": true,
+    "rollback_exact": true,
+    "restoration_exact": true,
+    "preimage_manifest": [
+      {
+        "path": "DESCRIPTION.md",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 147,
+        "sha256": "0da2ba89cf066f7e554dc00fcfa05b2d10c300ec693394a9136d27ce3fc2d1e2",
+        "git_blob": "b74c8a0c6836e903121683047250e4d2ab6ad9f2"
+      },
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 5784,
+        "sha256": "856c1bce359ca7da0cc83f06e7b6b59f9445c16084d0510fc1541101af57f263",
+        "git_blob": "0677b70a1598ff270ce78de2b027ce6dc5162750"
+      },
+      {
+        "path": "scripts",
+        "kind": "directory",
+        "mode": 448
+      },
+      {
+        "path": "scripts/extract_marker.py",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 3034,
+        "sha256": "7e4b66050b61fd50680ab506fcf075441f52d2d43336ca49a662ff19d64d3dbd",
+        "git_blob": "d48fd10bb02cd6abe55bd29a239a2606ce382e76"
+      },
+      {
+        "path": "scripts/extract_pymupdf.py",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 3132,
+        "sha256": "8476bafbf0becc09a74a5329e0c54aeeb92badd4d3eb6ee7a25519656ed8ae60",
+        "git_blob": "50cb8ee86c40587ce22835bbf167c64fe3800935"
+      }
+    ],
+    "restored_manifest": [
+      {
+        "path": "DESCRIPTION.md",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 147,
+        "sha256": "0da2ba89cf066f7e554dc00fcfa05b2d10c300ec693394a9136d27ce3fc2d1e2",
+        "git_blob": "b74c8a0c6836e903121683047250e4d2ab6ad9f2"
+      },
+      {
+        "path": "LICENSE",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "git_blob": "75410e73319c72cd3e991a501c5455eb78f38375"
+      },
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 5784,
+        "sha256": "856c1bce359ca7da0cc83f06e7b6b59f9445c16084d0510fc1541101af57f263",
+        "git_blob": "0677b70a1598ff270ce78de2b027ce6dc5162750"
+      },
+      {
+        "path": "scripts",
+        "kind": "directory",
+        "mode": 448
+      },
+      {
+        "path": "scripts/extract_marker.py",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 3034,
+        "sha256": "7e4b66050b61fd50680ab506fcf075441f52d2d43336ca49a662ff19d64d3dbd",
+        "git_blob": "d48fd10bb02cd6abe55bd29a239a2606ce382e76"
+      },
+      {
+        "path": "scripts/extract_pymupdf.py",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 3132,
+        "sha256": "8476bafbf0becc09a74a5329e0c54aeeb92badd4d3eb6ee7a25519656ed8ae60",
+        "git_blob": "50cb8ee86c40587ce22835bbf167c64fe3800935"
+      }
+    ]
+  },
+  "live_notice_write": {
+    "at_utc": "2026-10-15T11:07:12.474Z",
+    "exact_target": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ocr-and-documents/LICENSE",
+    "bytes": 1070,
+    "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+    "mode": 420,
+    "original_body_unchanged": true
+  },
+  "hermes_read": {
+    "at_utc": "2026-10-15T11:08:09.310Z",
+    "executable": "/Users/yheng/.hermes/hermes-agent/.venv/bin/python",
+    "args": [
+      "-B",
+      "-c",
+      "import json\nfrom tools.skills_tool import skill_view\nname='ocr-and-documents'\nfiles=[None,'DESCRIPTION.md','scripts/extract_marker.py','scripts/extract_pymupdf.py','LICENSE']\nprint(json.dumps({('SKILL.md' if f is None else f):json.loads(skill_view(name,file_path=f,preprocess=False)) for f in files},ensure_ascii=False))\n"
+    ],
+    "cwd": "/Users/yheng/.hermes/hermes-agent",
+    "deadline_seconds": 12,
+    "result": {
+      "exit_code": 0,
+      "stdout": "{\"SKILL.md\": {\"success\": true, \"name\": \"ocr-and-documents\", \"description\": \"Extract text from PDFs/scans (pymupdf, marker-pdf).\", \"tags\": [\"PDF\", \"Documents\", \"Research\", \"Arxiv\", \"Text-Extraction\", \"OCR\"], \"related_skills\": [\"pdf\", \"docx\", \"powerpoint\"], \"content\": \"---\\nname: ocr-and-documents\\ndescription: \\\"Extract text from PDFs/scans (pymupdf, marker-pdf).\\\"\\nversion: 2.3.0\\nauthor: Hermes Agent\\nlicense: MIT\\nplatforms: [linux, macos, windows]\\nmetadata:\\n  hermes:\\n    tags: [PDF, Documents, Research, Arxiv, Text-Extraction, OCR]\\n    related_skills: [pdf, docx, powerpoint]\\n---\\n\\n# PDF & Document Extraction\\n\\nFor DOCX: see the `docx` skill (create/edit) or use `python-docx` for structured reads.\\nFor PPTX: see the `powerpoint` skill (full create/read/edit support).\\nFor PDF manipulation (merge, split, forms, watermarks, creation): see the `pdf` skill.\\nThis skill covers **text extraction from PDFs and scanned documents**.\\n\\n> **Coming from a `read_file` EXTRACTION COVERAGE WARNING?** `read_file` auto-converts local PDFs but reads the text layer only; the warning footer lists the pages that yielded no text (scanned images). For a handful of pages, render + vision is fastest: `pdftoppm -jpeg -r 150 -f N -l N file.pdf /tmp/page` then `vision_analyze` each image. For bulk OCR of many pages, use marker-pdf below (Step 2).\\n\\n## Step 1: Remote URL Available?\\n\\nIf the document has a URL, **always try `web_extract` first**:\\n\\n```\\nweb_extract(urls=[\\\"https://arxiv.org/pdf/2402.03300\\\"])\\nweb_extract(urls=[\\\"https://example.com/report.pdf\\\"])\\n```\\n\\nThis handles PDF-to-markdown conversion via Firecrawl with no local dependencies.\\n\\nOnly use local extraction when: the file is local, web_extract fails, or you need batch processing.\\n\\n## Step 2: Choose Local Extractor\\n\\n| Feature | pymupdf (~25MB) | marker-pdf (~3-5GB) |\\n|---------|-----------------|---------------------|\\n| **Text-based PDF** | ✅ | ✅ |\\n| **Scanned PDF (OCR)** | ❌ | ✅ (90+ languages) |\\n| **Tables** | ✅ (basic) | ✅ (high accuracy) |\\n| **Equations / LaTeX** | ❌ | ✅ |\\n| **Code blocks** | ❌ | ✅ |\\n| **Forms** | ❌ | ✅ |\\n| **Headers/footers removal** | ❌ | ✅ |\\n| **Reading order detection** | ❌ | ✅ |\\n| **Images extraction** | ✅ (embedded) | ✅ (with context) |\\n| **Images → text (OCR)** | ❌ | ✅ |\\n| **EPUB** | ✅ | ✅ |\\n| **Markdown output** | ✅ (via pymupdf4llm) | ✅ (native, higher quality) |\\n| **Install size** | ~25MB | ~3-5GB (PyTorch + models) |\\n| **Speed** | Instant | ~1-14s/page (CPU), ~0.2s/page (GPU) |\\n\\n**Decision**: Use pymupdf unless you need OCR, equations, forms, or complex layout analysis.\\n\\nIf the user needs marker capabilities but the system lacks ~5GB free disk:\\n> \\\"This document needs OCR/advanced extraction (marker-pdf), which requires ~5GB for PyTorch and models. Your system has [X]GB free. Options: free up space, provide a URL so I can use web_extract, or I can try pymupdf which works for text-based PDFs but not scanned documents or equations.\\\"\\n\\n---\\n\\n## pymupdf (lightweight)\\n\\n```bash\\npip install pymupdf pymupdf4llm\\n```\\n\\n**Via helper script**:\\n```bash\\npython scripts/extract_pymupdf.py document.pdf              # Plain text\\npython scripts/extract_pymupdf.py document.pdf --markdown    # Markdown\\npython scripts/extract_pymupdf.py document.pdf --tables      # Tables\\npython scripts/extract_pymupdf.py document.pdf --images out/ # Extract images\\npython scripts/extract_pymupdf.py document.pdf --metadata    # Title, author, pages\\npython scripts/extract_pymupdf.py document.pdf --pages 0-4   # Specific pages\\n```\\n\\n**Inline**:\\n```bash\\npython -c \\\"\\nimport pymupdf\\ndoc = pymupdf.open('document.pdf')\\nfor page in doc:\\n    print(page.get_text())\\n\\\"\\n```\\n\\n---\\n\\n## marker-pdf (high-quality OCR)\\n\\n```bash\\n# Check disk space first\\npython scripts/extract_marker.py --check\\n\\npip install marker-pdf\\n```\\n\\n**Via helper script**:\\n```bash\\npython scripts/extract_marker.py document.pdf                # Markdown\\npython scripts/extract_marker.py document.pdf --json         # JSON with metadata\\npython scripts/extract_marker.py document.pdf --output_dir out/  # Save images\\npython scripts/extract_marker.py scanned.pdf                 # Scanned PDF (OCR)\\npython scripts/extract_marker.py document.pdf --use_llm      # LLM-boosted accuracy\\n```\\n\\n**CLI** (installed with marker-pdf):\\n```bash\\nmarker_single document.pdf --output_dir ./output\\nmarker /path/to/folder --workers 4    # Batch\\n```\\n\\n---\\n\\n## Arxiv Papers\\n\\n```\\n# Abstract only (fast)\\nweb_extract(urls=[\\\"https://arxiv.org/abs/2402.03300\\\"])\\n\\n# Full paper\\nweb_extract(urls=[\\\"https://arxiv.org/pdf/2402.03300\\\"])\\n\\n# Search\\nweb_search(query=\\\"arxiv GRPO reinforcement learning 2026\\\")\\n```\\n\\n## Split, Merge & Search\\n\\npymupdf handles these natively — use `execute_code` or inline Python:\\n\\n```python\\n# Split: extract pages 1-5 to a new PDF\\nimport pymupdf\\ndoc = pymupdf.open(\\\"report.pdf\\\")\\nnew = pymupdf.open()\\nfor i in range(5):\\n    new.insert_pdf(doc, from_page=i, to_page=i)\\nnew.save(\\\"pages_1-5.pdf\\\")\\n```\\n\\n```python\\n# Merge multiple PDFs\\nimport pymupdf\\nresult = pymupdf.open()\\nfor path in [\\\"a.pdf\\\", \\\"b.pdf\\\", \\\"c.pdf\\\"]:\\n    result.insert_pdf(pymupdf.open(path))\\nresult.save(\\\"merged.pdf\\\")\\n```\\n\\n```python\\n# Search for text across all pages\\nimport pymupdf\\ndoc = pymupdf.open(\\\"report.pdf\\\")\\nfor i, page in enumerate(doc):\\n    results = page.search_for(\\\"revenue\\\")\\n    if results:\\n        print(f\\\"Page {i+1}: {len(results)} match(es)\\\")\\n        print(page.get_text(\\\"text\\\"))\\n```\\n\\nNo extra dependencies needed — pymupdf covers split, merge, search, and text extraction in one package.\\n\\n---\\n\\n## Notes\\n\\n- `web_extract` is always first choice for URLs\\n- pymupdf is the safe default — instant, no models, works everywhere\\n- marker-pdf is for OCR, scanned docs, equations, complex layouts — install only when needed\\n- Both helper scripts accept `--help` for full usage\\n- marker-pdf downloads ~2.5GB of models to `~/.cache/huggingface/` on first use\\n- For Word docs: `pip install python-docx` (better than OCR — parses actual structure)\\n- For PowerPoint: see the `powerpoint` skill (uses python-pptx)\\n\", \"path\": \"productivity/ocr-and-documents/SKILL.md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/productivity/ocr-and-documents\", \"linked_files\": {\"scripts\": [\"scripts/extract_pymupdf.py\", \"scripts/extract_marker.py\"]}, \"usage_hint\": \"To view linked files, call skill_view(name, file_path) where file_path is e.g. 'references/api.md' or 'assets/config.yaml'\", \"required_environment_variables\": [], \"required_commands\": [], \"missing_required_environment_variables\": [], \"missing_credential_files\": [], \"missing_required_commands\": [], \"setup_needed\": false, \"setup_skipped\": false, \"readiness_status\": \"available\", \"_source_path\": \"/Users/yheng/.hermes/skills/productivity/ocr-and-documents/SKILL.md\", \"metadata\": {\"hermes\": {\"tags\": [\"PDF\", \"Documents\", \"Research\", \"Arxiv\", \"Text-Extraction\", \"OCR\"], \"related_skills\": [\"pdf\", \"docx\", \"powerpoint\"]}}}, \"DESCRIPTION.md\": {\"success\": true, \"name\": \"ocr-and-documents\", \"file\": \"DESCRIPTION.md\", \"content\": \"---\\ndescription: Skills for extracting text from PDFs, scanned documents, images, and other file formats using OCR and document parsing tools.\\n---\\n\", \"file_type\": \".md\", \"_source_path\": \"/Users/yheng/.hermes/skills/productivity/ocr-and-documents/DESCRIPTION.md\"}, \"scripts/extract_marker.py\": {\"success\": true, \"name\": \"ocr-and-documents\", \"file\": \"scripts/extract_marker.py\", \"content\": \"#!/usr/bin/env python3\\n\\\"\\\"\\\"Extract text from documents using marker-pdf. High-quality OCR + layout analysis.\\n\\nRequires ~3-5GB disk (PyTorch + models downloaded on first use).\\nSupports: PDF, DOCX, PPTX, XLSX, HTML, EPUB, images.\\n\\nUsage:\\n    python extract_marker.py document.pdf\\n    python extract_marker.py document.pdf --output_dir ./output\\n    python extract_marker.py presentation.pptx\\n    python extract_marker.py spreadsheet.xlsx\\n    python extract_marker.py scanned_doc.pdf           # OCR works here\\n    python extract_marker.py document.pdf --json        # Structured output\\n    python extract_marker.py document.pdf --use_llm     # LLM-boosted accuracy\\n\\\"\\\"\\\"\\nimport sys\\nimport os\\n\\ndef convert(path, output_dir=None, output_format=\\\"markdown\\\", use_llm=False):\\n    from marker.converters.pdf import PdfConverter\\n    from marker.models import create_model_dict\\n    from marker.config.parser import ConfigParser\\n\\n    config_dict = {}\\n    if use_llm:\\n        config_dict[\\\"use_llm\\\"] = True\\n\\n    config_parser = ConfigParser(config_dict)\\n    models = create_model_dict()\\n    converter = PdfConverter(config=config_parser.generate_config_dict(), artifact_dict=models)\\n    rendered = converter(path)\\n\\n    if output_format == \\\"json\\\":\\n        import json\\n        print(json.dumps({\\n            \\\"markdown\\\": rendered.markdown,\\n            \\\"metadata\\\": rendered.metadata if hasattr(rendered, \\\"metadata\\\") else {},\\n        }, indent=2, ensure_ascii=False))\\n    else:\\n        print(rendered.markdown)\\n\\n    # Save images if output_dir specified\\n    if output_dir and hasattr(rendered, \\\"images\\\") and rendered.images:\\n        from pathlib import Path\\n        Path(output_dir).mkdir(parents=True, exist_ok=True)\\n        for name, img_data in rendered.images.items():\\n            img_path = os.path.join(output_dir, name)\\n            with open(img_path, \\\"wb\\\") as f:\\n                f.write(img_data)\\n        print(f\\\"\\\\nSaved {len(rendered.images)} image(s) to {output_dir}/\\\", file=sys.stderr)\\n\\n\\ndef check_requirements():\\n    \\\"\\\"\\\"Check disk space before installing.\\\"\\\"\\\"\\n    import shutil\\n    free_gb = shutil.disk_usage(\\\"/\\\").free / (1024**3)\\n    if free_gb < 5:\\n        print(f\\\"⚠️  Only {free_gb:.1f}GB free. marker-pdf needs ~5GB for PyTorch + models.\\\")\\n        print(\\\"Use pymupdf instead (scripts/extract_pymupdf.py) or free up disk space.\\\")\\n        sys.exit(1)\\n    print(f\\\"✓ {free_gb:.1f}GB free — sufficient for marker-pdf\\\")\\n\\n\\nif __name__ == \\\"__main__\\\":\\n    args = sys.argv[1:]\\n    if not args or args[0] in {\\\"-h\\\", \\\"--help\\\"}:\\n        print(__doc__)\\n        sys.exit(0)\\n\\n    if args[0] == \\\"--check\\\":\\n        check_requirements()\\n        sys.exit(0)\\n\\n    path = args[0]\\n    output_dir = None\\n    output_format = \\\"markdown\\\"\\n    use_llm = False\\n\\n    if \\\"--output_dir\\\" in args:\\n        idx = args.index(\\\"--output_dir\\\")\\n        output_dir = args[idx + 1]\\n    if \\\"--json\\\" in args:\\n        output_format = \\\"json\\\"\\n    if \\\"--use_llm\\\" in args:\\n        use_llm = True\\n\\n    convert(path, output_dir=output_dir, output_format=output_format, use_llm=use_llm)\\n\", \"file_type\": \".py\", \"_source_path\": \"/Users/yheng/.hermes/skills/productivity/ocr-and-documents/scripts/extract_marker.py\"}, \"scripts/extract_pymupdf.py\": {\"success\": true, \"name\": \"ocr-and-documents\", \"file\": \"scripts/extract_pymupdf.py\", \"content\": \"#!/usr/bin/env python3\\n\\\"\\\"\\\"Extract text from documents using pymupdf. Lightweight (~25MB), no models.\\n\\nUsage:\\n    python extract_pymupdf.py document.pdf\\n    python extract_pymupdf.py document.pdf --markdown\\n    python extract_pymupdf.py document.pdf --pages 0-4\\n    python extract_pymupdf.py document.pdf --images output_dir/\\n    python extract_pymupdf.py document.pdf --tables\\n    python extract_pymupdf.py document.pdf --metadata\\n\\\"\\\"\\\"\\nimport sys\\nimport json\\n\\ndef extract_text(path, pages=None):\\n    import pymupdf\\n    doc = pymupdf.open(path)\\n    page_range = range(len(doc)) if pages is None else pages\\n    for i in page_range:\\n        if i < len(doc):\\n            print(f\\\"\\\\n--- Page {i+1}/{len(doc)} ---\\\\n\\\")\\n            print(doc[i].get_text())\\n\\ndef extract_markdown(path, pages=None):\\n    import pymupdf4llm\\n    md = pymupdf4llm.to_markdown(path, pages=pages)\\n    print(md)\\n\\ndef extract_tables(path):\\n    import pymupdf\\n    doc = pymupdf.open(path)\\n    for i, page in enumerate(doc):\\n        tables = page.find_tables()\\n        for j, table in enumerate(tables.tables):\\n            print(f\\\"\\\\n--- Page {i+1}, Table {j+1} ---\\\\n\\\")\\n            df = table.to_pandas()\\n            print(df.to_markdown(index=False))\\n\\ndef extract_images(path, output_dir):\\n    import pymupdf\\n    from pathlib import Path\\n    Path(output_dir).mkdir(parents=True, exist_ok=True)\\n    doc = pymupdf.open(path)\\n    count = 0\\n    for i, page in enumerate(doc):\\n        for img_idx, img in enumerate(page.get_images(full=True)):\\n            xref = img[0]\\n            pix = pymupdf.Pixmap(doc, xref)\\n            if pix.n >= 5:\\n                pix = pymupdf.Pixmap(pymupdf.csRGB, pix)\\n            out_path = f\\\"{output_dir}/page{i+1}_img{img_idx+1}.png\\\"\\n            pix.save(out_path)\\n            count += 1\\n    print(f\\\"Extracted {count} images to {output_dir}/\\\")\\n\\ndef show_metadata(path):\\n    import pymupdf\\n    doc = pymupdf.open(path)\\n    print(json.dumps({\\n        \\\"pages\\\": len(doc),\\n        \\\"title\\\": doc.metadata.get(\\\"title\\\", \\\"\\\"),\\n        \\\"author\\\": doc.metadata.get(\\\"author\\\", \\\"\\\"),\\n        \\\"subject\\\": doc.metadata.get(\\\"subject\\\", \\\"\\\"),\\n        \\\"creator\\\": doc.metadata.get(\\\"creator\\\", \\\"\\\"),\\n        \\\"producer\\\": doc.metadata.get(\\\"producer\\\", \\\"\\\"),\\n        \\\"format\\\": doc.metadata.get(\\\"format\\\", \\\"\\\"),\\n    }, indent=2))\\n\\nif __name__ == \\\"__main__\\\":\\n    args = sys.argv[1:]\\n    if not args or args[0] in {\\\"-h\\\", \\\"--help\\\"}:\\n        print(__doc__)\\n        sys.exit(0)\\n\\n    path = args[0]\\n    pages = None\\n\\n    if \\\"--pages\\\" in args:\\n        idx = args.index(\\\"--pages\\\")\\n        p = args[idx + 1]\\n        if \\\"-\\\" in p:\\n            start, end = p.split(\\\"-\\\")\\n            pages = list(range(int(start), int(end) + 1))\\n        else:\\n            pages = [int(p)]\\n\\n    if \\\"--metadata\\\" in args:\\n        show_metadata(path)\\n    elif \\\"--tables\\\" in args:\\n        extract_tables(path)\\n    elif \\\"--images\\\" in args:\\n        idx = args.index(\\\"--images\\\")\\n        output_dir = args[idx + 1] if idx + 1 < len(args) else \\\"./images\\\"\\n        extract_images(path, output_dir)\\n    elif \\\"--markdown\\\" in args:\\n        extract_markdown(path, pages=pages)\\n    else:\\n        extract_text(path, pages=pages)\\n\", \"file_type\": \".py\", \"_source_path\": \"/Users/yheng/.hermes/skills/productivity/ocr-and-documents/scripts/extract_pymupdf.py\"}, \"LICENSE\": {\"success\": true, \"name\": \"ocr-and-documents\", \"file\": \"LICENSE\", \"content\": \"MIT License\\n\\nCopyright (c) 2025 Nous Research\\n\\nPermission is hereby granted, free of charge, to any person obtaining a copy\\nof this software and associated documentation files (the \\\"Software\\\"), to deal\\nin the Software without restriction, including without limitation the rights\\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\\ncopies of the Software, and to permit persons to whom the Software is\\nfurnished to do so, subject to the following conditions:\\n\\nThe above copyright notice and this permission notice shall be included in all\\ncopies or substantial portions of the Software.\\n\\nTHE SOFTWARE IS PROVIDED \\\"AS IS\\\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\\nSOFTWARE.\\n\", \"file_type\": \"\", \"_source_path\": \"/Users/yheng/.hermes/skills/productivity/ocr-and-documents/LICENSE\"}}\n",
+      "stderr": ""
+    },
+    "scope": "Original native no-model reader on actual HOME/cwd, not running GUI, task advantage, or natural triggering"
+  },
+  "caller_link_assertion_correction": {
+    "at_utc": "2026-10-15T11:11:17.860Z",
+    "original_error": "Literal skill links changed",
+    "root_cause": "Persistent REPL function captured original mutable array; reassignment did not update its closure. Read-only rescan appended the identical 763 links to old baseline, leaving newly assigned result empty.",
+    "duplicates_exact": true,
+    "current_independent_pure_read_equal": true,
+    "links": 763,
+    "filesystem_mutation": false
+  },
+  "acceptance": {
+    "at_utc": "2026-10-15T11:11:55.845Z",
+    "same_277_native_rows_and_ids_sources_selections": true,
+    "all_original_package_files_and_modes_preserved": true,
+    "original_regular_files": 3144,
+    "current_regular_files": 3145,
+    "only_added_regular_file": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ocr-and-documents/LICENSE",
+    "literal_links_unchanged": 763,
+    "explicit_pairs_preserved": 737,
+    "all_metadata_and_recovery_map_preserved": true,
+    "full_original_Manager_entry_bytes": 5784,
+    "full_original_Manager_five_file_catalog": true,
+    "full_original_Hermes_five_file_read_equal": true,
+    "OCR_notice_SHA256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+    "running_GUI_model_task_natural_triggering": false
+  },
+  "library_auto_backup_observation": {
+    "head": "c81a6746465cb9413a56e0bcc5a3f0ee51ed2bbd",
+    "status": "",
+    "commit": "c81a6746465cb9413a56e0bcc5a3f0ee51ed2bbd yheng-macbook-pro <yheng-macbook-pro@skills-manager.local> auto backup",
+    "notice_in_current_head": true
+  },
+  "housekeeping_preview": {
+    "at_utc": "2026-10-15T11:12:25.374Z",
+    "exact_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/ocr-original-notice-20261015",
+    "root_mode": 448,
+    "manifest": [
+      {
+        "path": "preimage",
+        "kind": "directory",
+        "mode": 448
+      },
+      {
+        "path": "preimage/DESCRIPTION.md",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 147,
+        "sha256": "0da2ba89cf066f7e554dc00fcfa05b2d10c300ec693394a9136d27ce3fc2d1e2",
+        "git_blob": "b74c8a0c6836e903121683047250e4d2ab6ad9f2"
+      },
+      {
+        "path": "preimage/LICENSE",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "git_blob": "75410e73319c72cd3e991a501c5455eb78f38375"
+      },
+      {
+        "path": "preimage/SKILL.md",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 5784,
+        "sha256": "856c1bce359ca7da0cc83f06e7b6b59f9445c16084d0510fc1541101af57f263",
+        "git_blob": "0677b70a1598ff270ce78de2b027ce6dc5162750"
+      },
+      {
+        "path": "preimage/scripts",
+        "kind": "directory",
+        "mode": 448
+      },
+      {
+        "path": "preimage/scripts/extract_marker.py",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 3034,
+        "sha256": "7e4b66050b61fd50680ab506fcf075441f52d2d43336ca49a662ff19d64d3dbd",
+        "git_blob": "d48fd10bb02cd6abe55bd29a239a2606ce382e76"
+      },
+      {
+        "path": "preimage/scripts/extract_pymupdf.py",
+        "kind": "file",
+        "mode": 420,
+        "bytes": 3132,
+        "sha256": "8476bafbf0becc09a74a5329e0c54aeeb92badd4d3eb6ee7a25519656ed8ae60",
+        "git_blob": "50cb8ee86c40587ce22835bbf167c64fe3800935"
+      }
+    ],
+    "preserved": [
+      "Live OCR five-file package",
+      "All other packages and native choices",
+      "Library Git preimage c6c6d936760bbe854bbe4db94e4eb4066464b5a7",
+      "Source lineage and full public acceptance receipt",
+      "OrbStack and .docker",
+      "Hermes runtime/configuration/session/UI and shared MCPorter"
+    ],
+    "cleanup_condition": "Only this owned fixture; unchanged full manifest, no symlinks or holders, regular-file unlink then deepest-first empty-directory removal"
+  },
+  "housekeeping_acceptance": {
+    "at_utc": "2026-10-15T11:13:27.375Z",
+    "root_absent": true,
+    "exact_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/ocr-original-notice-20261015",
+    "removed_regular_files": 5,
+    "removed_directories": 3,
+    "removed_regular_bytes": 13167,
+    "retained_live_notice_equal": true,
+    "no_other_cleanup": true
+  },
+  "local_validation": {
+    "at_utc": "2026-10-15T11:20:37.766Z",
+    "original_formatter": "Prettier 3.9.10 via declared deno task fmt and deno task check",
+    "original_spacing_tests": 20,
+    "tests_passed": 20,
+    "no_publisher_formatting": true,
+    "new_json_native_parse": true,
+    "scope_preserved": [
+      "provenance/agents-installed-2026-09-30.md"
+    ]
+  },
+  "remote_hold": {
+    "at_utc": "2026-10-15T11:25:19.469Z",
+    "current_notice_body_not_read": true,
+    "source_publication_not_complete": true,
+    "qualified_changed_connectivity": "DNS lookup and original curl HEAD api.github.com briefly succeeded; exact native requests remained unavailable",
+    "failures": [
+      {
+        "at_utc": "2026-10-15T11:19:35.493Z",
+        "argv": [
+          "GH_PROMPT_DISABLED=1",
+          "GIT_TERMINAL_PROMPT=0",
+          "/opt/homebrew/bin/gtimeout",
+          "-k",
+          "2s",
+          "15s",
+          "/opt/homebrew/bin/gh",
+          "api",
+          "repos/HengYangDS/personal-agent-skills-library/git/ref/heads/main"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Get \"https://api.github.com/repos/HengYangDS/personal-agent-skills-library/git/ref/heads/main\": net/http: TLS handshake timeout\n"
+      },
+      {
+        "tool": "original system Git source SSH",
+        "exit_code": 128,
+        "error": "Permission denied (publickey)"
+      },
+      {
+        "tool": "original system Git library HTTPS",
+        "exit_code": 128,
+        "error": "LibreSSL SSL_connect SSL_ERROR_SYSCALL"
+      },
+      {
+        "tool": "original Homebrew Git 2.56.0 library HTTPS",
+        "exit_code": 124,
+        "error": "Caller deadline"
+      },
+      {
+        "tool": "original curl later public body/HEAD",
+        "exit_code": 28,
+        "error": "DNS resolving timed out"
+      }
+    ],
+    "owner": "Root through native Git/gh with existing consumer authentication",
+    "next_action": "After material external recovery publish existing signed source changes; read affected remote trees and complete changed bodies",
+    "review_date_UTC": "2026-10-16",
+    "no_unchanged_retries_authentication_bypass_or_extra_services": true
+  },
+  "active_work_retrospective": {
+    "at_utc": "2026-10-15T11:25:19.469Z",
+    "facts": "Exact missing original MIT notice repaired; original five-file Manager/Hermes reads, 277-row/full-package preservation and notice-only rollback/cleanup qualified",
+    "evidence": "This receipt and retained original source/Git references",
+    "unproved": "Current remote source/notice body publication; all warm GUI/model/natural-triggering and independent existing goal gaps",
+    "next_action": "Sign and preserve this accepted batch; stop unchanged network probes and advance only independent existing requirements"
+  }
+}
