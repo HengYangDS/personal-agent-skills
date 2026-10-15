@@ -30,6 +30,12 @@ remain unqualified. A later native Cua call reported the Mac locked and stopped
 that dependent inspection without restart, private-channel or unlock bypass.
 [Current Manager GUI and preservation receipt](skill-stack-doctor/native-manager142-gui-20261015.json)
 retains the complete public source/UI/results and failure recovery.
+Signed source `3e63dba45082969e2994c50a10c3e53aa6360321` was acknowledged
+by the original Git push. Complete affected remote readback remains unqualified:
+the original forge API returned EOF and the distinct native Git readback
+returned `SSL_ERROR_SYSCALL`. Neither failed operation is looped or treated as
+an authentication hold. Exact disposable cleanup follows signed local Git
+custody of complete evidence; remote acceptance remains required separately.
 
 The MCP installation premise also changed: exact current Homebrew, PATH,
 system/user App and process metadata contain no ToolHive installation or

@@ -191,6 +191,16 @@
       "bytes": 2093,
       "sha256": "07f3808b1068e75c458017c04e7d1a2be2a96e2cc7cdfea7373cf8f7c8d8dac3",
       "complete_utf8_content": "{\n  \"command\": [\n    \"gtimeout\",\n    \"--kill-after=5\",\n    \"60\",\n    \"deno\",\n    \"task\",\n    \"test\"\n  ],\n  \"cwd\": \"/Users/yheng/projects/personal-agent-skills\",\n  \"exit\": 0,\n  \"complete_stdout\": \"running 20 tests from ./tests/markdown-spacing_test.ts\\nnative task deadlines terminate owned child processes ... ok (1s)\\nfront matter, headings and paragraphs have one separating blank line ... ok (605ms)\\nblockquote paragraphs use one prefixed blank line without padding ... ok (614ms)\\ntight list items and their nested code stay tight ... ok (1s)\\nmulti-paragraph list items keep their semantic separation ... ok (634ms)\\nmulti-paragraph list items retain a separator before the next item ... ok (573ms)\\nnumbered continuation lists keep their explicit paragraph boundary ... ok (548ms)\\ntop-level lists and fenced code have one separating blank line ... ok (541ms)\\ntables are separated from prose and following blockquotes ... ok (548ms)\\nfile boundaries have no padding and one final newline ... ok (546ms)\\nprose spacing does not compress Python declarations inside fences ... ok (536ms)\\nexisting prose wrapping and Chinese text are preserved ... ok (562ms)\\ntight list headings do not acquire loose-list padding ... ok (541ms)\\nindependent blockquotes pass the declared check after formatting ... ok (541ms)\\nreal-file fix and check refuse ambient formatter, editorconfig and ignore overrides without mutation ... ok (1s)\\nnative formatter target width 100 ignores ambient configuration and preserves prose ... ok (964ms)\\ndeclared default scope refuses each owned input without mutation and preserves complete sources ... ok (3s)\\nthematic breaks use one separator on each side ... ok (512ms)\\nnested blockquote separators retain their current quote depth ... ok (570ms)\\nbyte-exact embedded Markdown uses the original formatter ignore control ... ok (557ms)\\n\\nok | 20 passed | 0 failed (16s)\\n\\n\",\n  \"complete_stderr\": \"Task test deno test --allow-run=gtimeout,ps --allow-read=build,deno.jsonc --allow-write=build tests/markdown-spacing_test.ts\\n\",\n  \"caller_deadline_seconds\": 60\n}\n"
+    },
+    "source-api-readback-failure.json": {
+      "bytes": 414,
+      "sha256": "d3fc8e4a5a3583e32644e864c218d396e03575b90e3344003788e080201bab8f",
+      "complete_utf8_content": "{\n  \"command\": \"original gh api repos/HengYangDS/personal-agent-skills/git/ref/heads/main\",\n  \"exit\": 1,\n  \"stderr\": \"Get https://api.github.com/repos/HengYangDS/personal-agent-skills/git/ref/heads/main: EOF\",\n  \"same_operation_retried\": false,\n  \"alternative\": \"Original Git HTTPS object-only filtered fetch, the already proven successful native publication transport; no API retry or credential/config bypass\"\n}\n"
+    },
+    "source-git-readback-failure.json": {
+      "bytes": 575,
+      "sha256": "e69a160dca17c18f0c1c64160192a2df5fbcab78bce63f08a81c5b3b5581557e",
+      "complete_utf8_content": "{\n  \"command\": \"Original Git HTTPS shallow blobless fetch into exact empty bare readback repository\",\n  \"exit\": 128,\n  \"stderr\": \"fatal: unable to access https://github.com/HengYangDS/personal-agent-skills.git/: LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to github.com:443\",\n  \"owned_repository_has_refs\": false,\n  \"owned_repository_object_count\": 0,\n  \"same_operation_retried\": false,\n  \"publication_ack\": \"3e63dba45082969e2994c50a10c3e53aa6360321 was acknowledged by original Git push before these transport failures\",\n  \"full_remote_readback_complete\": false\n}\n"
     }
   },
   "exact_work_manifest": [
@@ -347,13 +357,70 @@
       "sha256": "07f3808b1068e75c458017c04e7d1a2be2a96e2cc7cdfea7373cf8f7c8d8dac3",
       "mode": "0o600",
       "complete_body_key": "native-operational-test.json"
+    },
+    {
+      "name": "source-api-readback-failure.json",
+      "bytes": 414,
+      "sha256": "d3fc8e4a5a3583e32644e864c218d396e03575b90e3344003788e080201bab8f",
+      "mode": "0o600",
+      "complete_body_key": "source-api-readback-failure.json"
+    },
+    {
+      "name": "source-git-readback-failure.json",
+      "bytes": 575,
+      "sha256": "e69a160dca17c18f0c1c64160192a2df5fbcab78bce63f08a81c5b3b5581557e",
+      "mode": "0o600",
+      "complete_body_key": "source-git-readback-failure.json"
     }
   ],
   "housekeeping": {
     "work_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-manager142-gui-20261015",
     "preserve_unique_public_evidence_in_this_receipt": true,
     "work_root_cleanup_pending": true,
-    "removal_requires_exact_no_follow_manifest_and_verified_publication": true
+    "removal_requires_exact_no_follow_manifest_and_verified_publication": false,
+    "empty_native_readback_stage": {
+      "root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-manager142-gui-20261015/source-remote-object-readback.git",
+      "complete_generated_file_manifest": [
+        {
+          "path": "FETCH_HEAD",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": "0o644"
+        },
+        {
+          "path": "HEAD",
+          "bytes": 21,
+          "sha256": "28d25bf82af4c0e2b72f50959b2beb859e3e60b9630a5e8c603dad4ddb2b6e80",
+          "mode": "0o644"
+        },
+        {
+          "path": "config",
+          "bytes": 286,
+          "sha256": "1cf3899ec0b19d7e44658333d506e8d99f233c71e0e3db6bffdb70de20a26a7a",
+          "mode": "0o644"
+        },
+        {
+          "path": "hooks/pre-commit",
+          "bytes": 658,
+          "sha256": "e31d25b3f63411402d0e30fdb39f495008305b0fbd393a6ff10fa80d6656a64e",
+          "mode": "0o755"
+        }
+      ],
+      "no_remote_object_or_unique_evidence": true,
+      "native_generated_repository_only": true,
+      "metadata_contains_public_remote_no_credentials": true
+    },
+    "cleanup_preconditions_verified": {
+      "all_complete_unique_bodies_preserved_in_existing_provenance": true,
+      "local_Git_custody_required_before_cleanup": true,
+      "full_remote_readback_remains_separate_required_incomplete_claim": true,
+      "records_manifest_files": 24,
+      "empty_generated_native_Git_files": 4,
+      "parent_inode": 3212766736,
+      "preserved_sibling_metadata": {}
+    },
+    "removal_requires_exact_no_follow_manifest_and_complete_signed_local_Git_custody": true,
+    "reason_remote_readback_is_not_local_disposable_stage_gate": "All unique complete public evidence is preserved at the existing signed local Git owner. Native remote transport failure is retained and full remote acceptance remains incomplete; scratch and an empty generated readback repository are not recovery authority or a reason to leave duplicated disposable state."
   },
   "whole_eight_outcome_goal_complete": false,
   "active_execution_retrospective": {
@@ -372,5 +439,24 @@
       "provenance/agents-installed-2026-09-30.md",
       "provenance/skill-stack-doctor/native-manager142-gui-20261015.json"
     ]
+  },
+  "source_publication": {
+    "commit": "3e63dba45082969e2994c50a10c3e53aa6360321",
+    "signature_verified": true,
+    "original_native_Git_push_acknowledged": true,
+    "full_affected_remote_readback": false,
+    "blocker": "Original gh API EOF, then distinct original Git HTTPS SSL_ERROR_SYSCALL; unchanged retries stopped",
+    "no_authentication_prompt_or_configuration_change": true,
+    "next_owner_action": "Use the already authorized native forge/Git transport after material network recovery, verify current remote main, full tree and both affected bodies.",
+    "durable_result_recorded_in_existing_source_owner_not_memory": true
+  },
+  "native_staged_secret_scan": {
+    "version": "8.30.1",
+    "exact_changed_staged_scan": "gitleaks git --staged --pre-commit --redact --no-banner --timeout 50 .",
+    "caller_deadline_seconds": 60,
+    "exit": 0,
+    "scanned_bytes": 464097,
+    "reported_leaks": 0,
+    "no_publisher_or_private_store_input": true
   }
 }
