@@ -7,7 +7,7 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-At 01:20 UTC on 15 October, seven selected Addy Osmani packages are updated
+At 01:23 UTC on 15 October, seven selected Addy Osmani packages are updated
 to the unchanged official stable `0.6.13` commit
 `aeac41d4d005999432bb7312f7ff06383a91d59d`: documentation-and-adrs,
 frontend-ui-engineering, idea-refine, performance-optimization,
@@ -43,11 +43,25 @@ map changes only seven observed source revisions and three changed shared
 reference fields; all unrelated bytes and its modes/owners/inode survive.
 Original operational formatting/checks and 20 regressions pass without
 formatting publisher sources; the exact staged source secret scan passes.
-Exact owned cleanup remains pending. Running Manager startup/GUI, Hermes/Qwen same-connection
+At 01:22 UTC, complete changed evidence and cleanup preview at signed source
+`774370e827e820b4a37c2e00f7cb2770f9bf0d55` passed full remote tree and
+nine complete changed-evidence reads before cleanup. Exact no-follow cleanup
+then removed 453 owned files/links and 164 directories from the work root
+and owned fixture namespace; both are absent and the work parent is empty.
+All seven native sibling identities/modes/owners survive. Post-cleanup reads
+again match all 277 IDs/sources/choices, 3,144 regular package files,
+two package links, 270 unaffected packages and 753 unique observed native
+literal paths. Hermes' three manual-only withdrawals remain intact and the
+original native backup is clean. Full public originals, preimages, results
+and failed evidence were preserved and published before deletion; generated
+private stores were metadata-only. This stable source/update/read/recovery/
+publication/cleanup batch is closed. Final signed changed evidence is verified
+through original Git/forge and this conversation without recursively citing
+its own commit. Running Manager startup/GUI, Hermes/Qwen same-connection
 refresh and useful tasks/natural selection remain separately incomplete.
-Active-work retrospective: close this accepted finite batch through those
-remaining exact cleanup and evidence publication; do not repeat passed source/read tests or
-bypass the retained lockscreen and consumer-lifecycle boundaries.
+Active-work retrospective: stop this closed batch after final evidence
+publication; follow the existing eight-outcome next actions without repeating
+passed trials, creating an updater or bypassing the retained native boundaries.
 
 At 22:58 UTC on 14 October, `find-skills` is restored to the complete
 unchanged Vercel `v1.7.2` procedure at official commit
