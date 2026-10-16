@@ -7,8 +7,39 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-At 21:38 UTC on 16 October (17 October Asia/Shanghai), the existing goal remains active.
-The native ancestor-notice gap now has [official Manager Issue 572](https://github.com/xingkongliang/skills-manager/issues/572).
+At 22:13 UTC on 16 October (17 October Asia/Shanghai), the existing goal remains active.
+The human confirms deletion of the undeployed duplicate `humanizer-2`; original Manager listing
+still omits it. The existing English Humanizer retains ID `b0c2af1d-a465-42e4-bb07-cce0e36918cf`
+and its Claude, Codex and Hermes selections. No package is reinstalled or withdrawn.
+The README's advice that a missing ancestor notice did not need preservation is corrected;
+direct official bindings and complete notices remain together. The historical 37/35-package
+source summaries are explicitly historical and route current choices here rather than prescribing
+the former maintenance distribution.
+
+Current original host `ethos --version` reports development source `51647d6faed2f84e49a847c0c0a54b9c780227e5`
+and embedded OpenSpec 1.14.1, while standalone OpenSpec reports 1.14.2. Original bounded
+`ethos status --root /Users/yheng/projects/ethos --json` passes for the clean accepted `dev` root,
+whose HEAD is `fce63cc897b71a307d95118b3524d1fd40b77548`; no required repository-status gap is reported.
+Original `ethos plan --change installed-product` returns `pass/planned`, not proof or installation
+acceptance. Its complete 643,308-byte native payload is preserved at SHA256
+`39c7f8c671098b8b61a164f5cad6fa421087c9ca16414db6bf3fa36a90ae1e7f`.
+The original `installed-product/tasks.md` still leaves task `1.5` unchecked. Its version-matched
+Skills/context discovery, governed change, refusal, recovery and handoff remain the ETHOS owner's
+unfinished acceptance, irrespective of a passing status or newer runtime label. No proof is rerun,
+candidate installed, holder impersonated or ETHOS tracked file changed.
+The [complete correction and current native observation](agents-installed-2026-09-30.json#native_20261017_source_policy_and_installed_contract_correction)
+preserves the full preimages, original commands and native plan/task bodies. All 262 Manager rows,
+688 explicit deployment pairs, 56 Agent records, 2,725 complete regular package files and the
+existing runtime symlink agree with the preflight; no package, source, notice or choice was changed.
+
+The latest owner snapshots remain non-terminal: Hermes/Fleet reports software acceptance but
+still names actual Hermes/shared-MCP/Multica consumption as unfinished; MEMORY continues its
+existing closure. ETHOS reports its 1080-second proof ended with 33 gates passed but incomplete
+tests and no passing proof. Its separate lane-merge decision remains with the human and original
+owner; this task neither grants that approval nor promotes the failed proof.
+
+At the preceding 21:38 UTC checkpoint, the native ancestor-notice gap acquired
+[official Manager Issue 572](https://github.com/xingkongliang/skills-manager/issues/572).
 Its complete 5,285-byte body is read back equal from the forge under the expected author and open
 state. Original stable 1.42.0 and inspected main `d73c1c1e74e2d3f535140942ec998f2950148406`
 have the exact same complete update function: it stages only the selected Skill directory.
@@ -2201,6 +2232,14 @@ separate. Real consent and useful retained-Agent MCP final remain incomplete.
 
 #### Current acceptance boundary
 
+The 17 October continuation supersedes the old present-tense host-runtime claims below:
+current original host source is `51647d6faed2f84e49a847c0c0a54b9c780227e5`, not `1e6fd8ee`.
+The original accepted repository is clean at `fce63cc897b71a307d95118b3524d1fd40b77548`.
+Its bounded native status passes and the selected `installed-product` plan is `planned`;
+the complete native task file still leaves `1.5` unchecked. This qualifies only current
+read-only discovery and plan truth, not fresh proof, release or the required installed journey.
+The prior receipts and runtime comparisons below retain their dated historical scope.
+
 Original OpenSpec 1.14.1 task/parser/strict-validation/archive interoperability,
 installed ETHOS discovery/refusal and exact owner handoff are accepted.
 Original apply maps task `5` to incomplete `1.5`; Root's invocation actor is not
@@ -2209,7 +2248,7 @@ installed change/failure/recovery, full behavioral handoff, adoption or release.
 [Installed discovery and handoff](skill-stack-doctor/native-three-current-maintenance-20261010/current-native-installed-ETHOS-discovery-and-upstream-PR179-acceptance-20261011.json)
 retain the complete inputs and refused boundary.
 
-The current public `ethos` CLI now reports development build
+The earlier public `ethos` observation reported development build
 `0.2.0a5.dev0+g1e6fd8ee0140444ddcad930f33219bba7dfff4db`, not a stable release.
 Its original CLI/SDK/MCP adoption/refusal/Git-recovery recipe is reviewed in
 full; that selected 64.99-second terminal success is not the entire installed
@@ -2248,8 +2287,8 @@ checks are retained; the partial captured OpenSpec status is not a complete
 native status result. Allure retains one informational `missing-global-logs`
 advisory even though the separate original stdout/stderr are preserved; no
 rerun or clean-report claim is made. Earlier failed receipts and foreign WIP
-remain intact. The installed host source is still `1e6fd8ee`; the selected
-repository runtime remains `947cd020`, not this signed candidate.
+remain intact. At that earlier receipt, the installed host source was `1e6fd8ee` and the selected
+repository runtime was `947cd020`, not that signed candidate.
 
 The changed [same-wheel native installed result](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/signed-successor-installed-acceptance/native-success.json)
 now closes the candidate's full declared isolated `install_smoke` invocation:
@@ -2335,8 +2374,8 @@ digest `d24f96f4`. Root read its eight complete public files, verified the sourc
 signature and exact wheel's owning implementation, and confirmed the transition
 and both alias scratch paths currently absent. Its 1,314-byte receipt is
 `5a10c5c6015056d35d238900502a63cac126a2190d9f70e0aaec161bbfcb543d`.
-The earlier empty-cache failure remains preserved. Native host
-`ethos --version` still selects `1e6fd8ee`; no host/repository adoption,
+The earlier empty-cache failure remains preserved. At that receipt, native host
+`ethos --version` selected `1e6fd8ee`; no host/repository adoption,
 shared-feature join, semantic proof, Linux/Windows, release or task 1.5 closure
 is inferred from these isolated transitions.
 
@@ -2462,10 +2501,10 @@ Use the corrected native prerequisite/fixture contract for the next exact-source
 proof and admitted integration. Do not replay any terminal failure unchanged,
 interpret a dependency refusal as an executed install failure, weaken native
 deadlines/locks or restart engine research. The original owner alone writes its
-admitted lane; Root accepts changed terminal evidence at the next safe
-12 October UTC active-work boundary. Host `ethos --version` still selects
-`1e6fd8ee`; new retained selector/manifest preimages do not retroactively prove
-the earlier lifecycle or qualify a transition that has not completed.
+admitted lane; Root accepts changed terminal evidence at the next safe active-work boundary
+on 17 October. The current installed-host observation and unchecked task `1.5` are stated above;
+new retained selector/manifest preimages do not retroactively prove the earlier lifecycle or
+qualify any transition whose complete acceptance remains unproved.
 The original [native proof-readiness result](/Users/yheng/.local/share/ethos/recovery/identity-repair-20261001/continuation-20261001/native-python-failure-custody-20261004/repowise-optimization-9wli7wjw/quality-tool-comparison-2f8yn77j/results/remote-proposal-readback-20261008/native-nox-owner-20261009/semantic-demand-closure-20261009/native-minimal-successor-custody-20261010T1303/maintenance-minimal-successor-20261011/native-publication-minimal-successor-20261011T0554/current-owner-join-repair/local-cli-delivery-20261012/successor-proof-readiness.json)
 remains `block/gapped` with behavior and static-analysis obligations unproved.
 The owner separately reports a selected-test budget mismatch; it must qualify
