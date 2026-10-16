@@ -60,7 +60,7 @@ uninstalled 13,859,315-byte archive and cache alias. Exact no-follow retirement
 removes 145 qualified regular files, six package symlinks and 71 proved-empty
 directories, releasing 51,942,837 logical regular bytes. The exact stage is absent,
 its original parent remains empty and unchanged, and both candidates remain
-uninstalled. Signed publication and independent remote readback remain next.
+uninstalled. Signed delivery `4506bdae293ce857fe5a30c175d076728603f918` is published: the exact remote main, expected author, valid signature, all 4,780 leaf identities and both complete changed blobs agree. This bounded admission/cleanup batch is closed; it does not complete unified MCP management or the eight-outcome goal.
 
 At the preceding 22:13 UTC checkpoint on 16 October, the existing goal remained active.
 The human confirms deletion of the undeployed duplicate `humanizer-2`; original Manager listing
