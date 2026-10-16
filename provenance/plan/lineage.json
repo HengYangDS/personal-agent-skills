@@ -50,5 +50,11 @@
     "reason": "Original Hermes author explicitly declares writing-craft adapted from obra/superpowers; preserve the original copyright notice without inventing the exact ancestor commit.",
     "exact_predecessor_procedure_commit": "Unproved; selected v4.3.1 procedure is not byte-identical.",
     "complete_notice_identical_to_native_installed_v7_0_0": true
+  },
+  "skills_copy_removal_20261017": {
+    "at_utc": "2026-10-16T18:51:33Z",
+    "current_state": "Deployed to Hermes as the Manager's import package in the Git-backed central library, byte-identical to the removed copy.",
+    "reason": "Upstream no longer publishes the standalone package, so no official source can be bound. The central library already holds the complete package, so this second copy is redundant.",
+    "complete_source_retained_at_commit": "4616f081cd7f91e70759560636ac016b94df23f3"
   }
 }

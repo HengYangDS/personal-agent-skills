@@ -175,5 +175,18 @@
     "remaining_limits": [
       "No model benefit, natural selection or active-user-session reload claim."
     ]
+  },
+  "skills_copy_removal_20261017": {
+    "at_utc": "2026-10-16T18:51:33Z",
+    "current_state": {
+      "installed_from": {
+        "ref": "https://github.com/openai/skills.git",
+        "subpath": "skills/.curated/security-ownership-map",
+        "branch": "main"
+      },
+      "bound_before_this_change": true
+    },
+    "reason": "No Manager row or consumer used this skills/ copy. Publisher packages install from their official source, not from this repository.",
+    "complete_source_retained_at_commit": "4616f081cd7f91e70759560636ac016b94df23f3"
   }
 }

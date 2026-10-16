@@ -41,5 +41,11 @@
     "Historical current external API/functionality",
     "Natural triggering and useful model task",
     "Affected retained Hermes GUI/session loading"
-  ]
+  ],
+  "skills_copy_removal_20261017": {
+    "at_utc": "2026-10-16T18:51:33Z",
+    "current_state": "Deployed to Hermes as the Manager's import package in the Git-backed central library, byte-identical to the removed copy.",
+    "reason": "Upstream no longer publishes the standalone package, so no official source can be bound. The central library already holds the complete package, so this second copy is redundant.",
+    "complete_source_retained_at_commit": "4616f081cd7f91e70759560636ac016b94df23f3"
+  }
 }
