@@ -29,10 +29,18 @@ native results and exact cleanup manifest are preserved in the
 [existing Claude evidence owner](claude-native-evidence-review-20261005.json#native_20261016_original_Claude_selected_source_and_closed_writing).
 [Official Issue 502 follow-up](https://github.com/anthropics/claude-agent-sdk-typescript/issues/502#issuecomment-6207843586)
 is published with complete 2,558-byte readback equality; it corrects the current
-caller diagnosis without rewriting historical trials. Signed source readback
-and exact fixture cleanup are the current batch's remaining closeout actions,
-not extra model tests. ToolHive remains deliberately retired; the README now
-uses the current native MCP owners instead of its superseded primary label.
+caller diagnosis without rewriting historical trials. Signed source commit
+`e50db32f7acb29f881a4786740b3f0bb6a3daf99` has independent complete remote
+readback: all 5,766 leaf paths, Git modes and blob identities match, and all
+three changed bodies are byte-equal. The 20 native Markdown regressions pass;
+the exact public-diff secret scan reports no findings. Exact no-follow cleanup
+removed 69 owned leaves and 15 empty directories after preserving all 51
+unique original public files in signed source. The fixture root is absent;
+generated native state was metadata-only, and all recorded foreign siblings
+and live Skill aliases are preserved. Final cleanup-state publication remains
+the last batch action, not an extra model test. ToolHive remains deliberately
+retired; the README now uses the current native MCP owners instead of its
+superseded primary label. The whole workstation goal is still active.
 
 At 14:40 UTC on 15 October, the human-approved `codex-thread-messaging`
 handoff is collected under the original Manager ID
