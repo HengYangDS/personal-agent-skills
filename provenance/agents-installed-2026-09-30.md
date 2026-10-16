@@ -7,6 +7,33 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+The original Claude writing task's selected-source prerequisite is now
+qualified on 16 October. Two caller mistakes, not a demonstrated publisher
+defect, explained the current failures: a test-only deny named a legacy alias
+that resolves to the entire active library; then a bare `Read` tool deny did
+not refuse the sidebar's file-specific read. The corrected invocation keeps
+exact private key/database/lock denials and adds exact selected alias/canonical
+file denials after complete reading. All three original full reads and all
+three same-query refusal controls pass without live configuration or source
+changes.
+
+The sole original writing prompt naturally invoked `humanizer-zh` and received
+its complete 19,974-byte procedure body, separate from the 20,527-byte
+YAML-bearing entry. No final answer arrived before the 180-second deadline;
+useful writing, post-use tool enforcement and complete usage remain unaccepted.
+The same-input budget is closed, not an authentication hold or permission to
+repeat it. Native nonpersistent exact-session lookup reports absence; all
+278 Manager rows and 738 deployment pairs, complete selected package bytes,
+modes and live aliases remain unchanged. The full failed preimages, corrected
+native results and exact cleanup manifest are preserved in the
+[existing Claude evidence owner](claude-native-evidence-review-20261005.json#native_20261016_original_Claude_selected_source_and_closed_writing).
+[Official Issue 502 follow-up](https://github.com/anthropics/claude-agent-sdk-typescript/issues/502#issuecomment-6207843586)
+is published with complete 2,558-byte readback equality; it corrects the current
+caller diagnosis without rewriting historical trials. Signed source readback
+and exact fixture cleanup are the current batch's remaining closeout actions,
+not extra model tests. ToolHive remains deliberately retired; the README now
+uses the current native MCP owners instead of its superseded primary label.
+
 At 14:40 UTC on 15 October, the human-approved `codex-thread-messaging`
 handoff is collected under the original Manager ID
 `94e457b1-186e-4059-a6c5-6876ad1891d7`, deployed only to Claude Code. Its two
@@ -1323,21 +1350,32 @@ missed its required DEEPENING reference and produced no final before its
 180-second deadline. Its same-input budget is closed. Complete export,
 native session deletion/refusal, cleanup and incomplete usage are preserved.
 
-The [current original Claude read boundary and Codex writing result](claude-native-evidence-review-20261005.json#native_20261012_original_Claude_inline_preflight_and_Codex_writing_closeout)
+The [historical original Claude read boundary and Codex writing result](claude-native-evidence-review-20261005.json#native_20261012_original_Claude_inline_preflight_and_Codex_writing_closeout)
 preserve six no-model preflights and the full 20,527-byte selected Chinese
 writing source. The first caller check wrongly required optional context tool
 details; native shared-rule reads then succeeded, while the selected alias,
 physical source and exact-package directory grant did not return the full Skill.
-No Claude model prompt or caller account/helper call was submitted. Keep that
-dependent task incomplete and stop this failed reader path. Current original
+No Claude model prompt or caller account/helper call was submitted in those
+six historical attempts. Those failed records stay closed. Original
 source inspection confirms the sidebar reader also applies descriptor/canonical
 identity, private-alias containment and remote-surface gates; it is not a generic
-no-model ReadTool invocation. The exact refusal branch remains unproved and
+no-model ReadTool invocation. The exact historical refusal branch remains unproved and
 no wider private-root grant or internal handler is used. Native help captured
 through a pipe was only 1,024 bytes despite exit zero; a regular-file capture
 returned the complete 22,116 bytes. That transport correction qualifies command
 inspection, not a Claude task or effective full Skill loading. Current native
 Claude model and `xhigh` effort are preserved, not replaced by historical `medium`.
+
+The [16 October caller correction and bounded natural invocation](claude-native-evidence-review-20261005.json#native_20261016_original_Claude_selected_source_and_closed_writing)
+qualify the current selected-source preflight and its same-query exact-path
+refusals. The test-only legacy deny alias resolves to the physical library
+parent; the original native deny matcher therefore covered the selected
+package despite its allow. Removing only that misclassification and adding
+exact required-file locks fixes this prerequisite without changing live policy.
+Claude naturally returned the complete selected procedure through `Skill`, but
+the one prompt produced no final before its 180-second caller deadline.
+Useful Claude writing remains incomplete with a closed same-input budget;
+source loading and one natural selection are not general reliability or benefit.
 
 Root Codex completely loaded the same installed `humanizer-zh` and delivered the
 same-input technical retrospective with its heading, three prose paragraphs,
@@ -1371,7 +1409,7 @@ Complete required reads and refusal controls in that same environment.
 Only a materially changed prerequisite can reopen a closed failed trial.
 Reliable triggering remains unproved beyond the exact observed cases.
 
-The current original 0.3.296 SDK archive adds no public Query method over the
+The previously inspected original 0.3.296 SDK archive adds no public Query method over the
 App-owned 0.3.285 dependency and retains the remote-sidebar `readFile` contract.
 Do not replace the App lock or repeat the six closed no-model trials.
 [Official SDK Issue 502](https://github.com/anthropics/claude-agent-sdk-typescript/issues/502)
@@ -1380,9 +1418,14 @@ denial semantics, without a privacy bypass. Its complete 3,688-byte body was
 read back equal from the forge; request publication is not implementation or
 Claude task acceptance. The
 [original archive and native evidence](claude-native-evidence-review-20261005.json#native_20261012_original_Claude_supported_preflight_request)
-preserve all prior receipt values. Root owns follow-through at the next
-12 October UTC safe active-work boundary; only a qualified native capability
-change reopens the dependent task.
+preserve all prior receipt values. The published
+[current caller-diagnosis correction](https://github.com/anthropics/claude-agent-sdk-typescript/issues/502#issuecomment-6207843586)
+has complete native forge readback equality and qualifies the existing original
+selected-source recipe. The writing prompt then timed out and stays closed;
+neither an unchanged SDK retry nor another whole-library grant is a next action.
+Root owns remaining independent consumer acceptance at the next 16 October
+safe active-work boundary. Public denial semantics still warrant documentation,
+not a vendor patch or an invented missing-reader blocker.
 
 ### Actual Hermes update/withdrawal/refusal/restoration and Manager complete-body GUI
 
