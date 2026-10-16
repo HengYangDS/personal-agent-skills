@@ -1329,7 +1329,7 @@ The original Manager automatic backup removed the undeployed duplicate
 `humanizer-2` (ID `0ed2a0ca-26fd-46cc-a5c5-7dfb8789bd64`) and captured the nine
 Diagram Design modifications. All remaining 276 rows and all 686 explicit
 deployment choices match the earlier preimage; the active English Humanizer is
-not that removed ID. Attribution and human deletion intent remain unproved.
+not that removed ID. The human confirmed this duplicate retirement; keep it removed.
 Root neither removed nor restored the package, changed a source binding or
 published those Diagram Design package files. Exact complete earlier bytes and
 failed/current comparisons remain in the
@@ -1540,7 +1540,13 @@ Its no-model complete reads and same-query post-use refusal controls qualify
 that exact consumer boundary. The useful assessment found the current document
 conflicts, but its final violated the word/language bounds and introduced an
 unsupported unmodified-publisher claim. Root corrected the factual documents
-from fresh native evidence. Complete task acceptance remains false; no repeated
+from fresh native evidence. The corrected facts and complete public evidence were signed and published in
+`316aba7023729063078ad438290982fd0c4c436b`; all 5,769 remote leaf IDs/modes and
+four full affected bodies were independently equal. The original Git blob
+endpoint resolved a non-byte-exact JSON Contents response without rewriting
+the evidence. All 654 manifest-qualified scratch leaves and 271 empty
+directories were removed, while source, native choices, nine foreign Diagram
+Design files and the parent remain. Complete task acceptance remains false; no repeated
 prompt, generic model advantage or stable-trigger claim is made. All earlier
 closed writing inputs remain closed.
 
