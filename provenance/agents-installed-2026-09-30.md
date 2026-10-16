@@ -7,6 +7,40 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 19:15 UTC on 16 October (17 October Asia/Shanghai), the existing goal remains active.
+The current official MCPHub stable is 1.1.5. A bounded source-module PoC accepted all 12 matched
+cases on complete unchanged published 1.1.4/1.1.5 group modules: the new version notifies once after
+an accepted administrator/owner removal and does not notify on four refusal paths. Original Node
+VM modules used dependency doubles; connected-client refresh, stale-tool refusal, persistent identity,
+secrets, consent and GUI marketplace remain unproved. The complete environment and MCP service bodies
+are byte-equal to 1.1.4 and retain trusted administrator/ownerless process-environment inheritance.
+This improves one lifecycle source boundary, not the workstation isolation contract. MCPHub stays
+the named backup, not a global installation or ready takeover; ToolHive stays deliberately retired.
+The [complete changed-source qualification](agents-installed-2026-09-30.json#native_20261017_MCPHub_v115_notification_and_official_source_convergence)
+retains all original modules, test/output bodies, metadata and the 549-file package manifest.
+
+Concurrent source owner commits `4616f081cd7f91e70759560636ac016b94df23f3` and
+`f46e24cc5b02820641635336759ce011285d5d4a` removed superseded and unused mirrors and rebound
+packages directly to publishers. Root preserved those changes. Fresh original Manager observations
+show 262 packages, 688 explicit pairs and 15 selected consumers: 251 Git, six imports, one skills.sh
+and four local bindings. All 76 remaining maintained source packages (747 regular files) match their
+physical library files, hashes and modes; all 262 recovery IDs/names and one-purpose tags agree.
+This is full current source/library parity, not broad warm-consumer refresh or triggering acceptance.
+
+Current signed native-library main `18ef00f509b09fe79598af14538ca462c405e28a` has a valid forge
+signature, all 2,888 remote leaf identities equal and a complete byte-equal 534,320-byte recovery body.
+The native state namespace alias resolves to the unchanged physical library parent and the same
+physical database; Root made no database/configuration edits and does not infer the migration actor
+or every operation from this metadata. The sole package root remains the physical `skills` directory.
+Fleet's complete Fireworks publication successor receipt and the exact old scratch absence are
+independently verified; the original acceptance receipt remains immutable and no reader transaction
+was replayed. Active MCPorter resolves through Homebrew to 0.15.0; this version observation does not
+qualify manager takeover. Human-confirmed `humanizer-2` deletion and OhMyPPT deferral are preserved.
+Exact no-follow cleanup removes this batch's 22 qualified regular files and four proved-empty
+directories, releasing 5,484,711 logical bytes. All complete unique original source/test/output and
+metadata records remain in the existing evidence carrier; the exact work root is absent and its
+parent/siblings are preserved. No active package, service, configuration or foreign state is removed.
+
 At 17:42 UTC on 16 October, the human-requested `fireworks-tech-graph` is installed through original
 Manager 1.42.0 as package `253ba9b7-4558-4597-b5a3-07c27603d4c1`, directly bound to official stable
 `v1.2.0` / `ea534c2d2817d43e4c02fe0ea9f67dfced6dece3` at `skills/fireworks-tech-graph`.
@@ -40,7 +74,8 @@ recovery body independently agree; device-native automatic-backup identity remai
 the Fireworks agents field and existing Hermes current reference paths/IDs plus scoped receipt change;
 all other 271 recovery rows, historical fields and unrelated top-level values remain equal. Concurrent
 foreign metadata/package changes are excluded from this selective commit, not declared clean.
-Current native observations count 272 packages and 688 explicit pairs across 15 consumers.
+That Fireworks transaction observed 272 packages and 688 explicit pairs across 15 consumers;
+the current 262-package observation above supersedes only its volatile inventory count.
 The [complete original lineage and acceptance](fireworks-tech-graph/lineage.json) retains unique
 inputs, native streams, refusals, rollback and publication proof. Signed source acceptance
 `7a111f7b248369abf598300f3acef543cb5b44f3` has all 5,648 remote leaves and archive blobs equal,
@@ -244,8 +279,9 @@ not in installed stable 1.42.0; it does not qualify live central-self rollback.
 Hermes remains its sole configuration/UI writer; no closed consumer trial is
 reopened solely because an issue closed.
 
-Original MCPHub latest stable is 1.1.4. Its owner-environment source blob is
-unchanged from 1.1.1, and the complete 549-file original npm archive retains
+The earlier MCPHub 1.1.4 source decision remains complete historical evidence. Current stable
+1.1.5 and its changed notification qualification are recorded above; its owner-environment source
+blob remains unchanged from 1.1.1, and the complete 549-file original npm archive retains
 the administrator/ownerless `process.env` inheritance. Only the hub's credential
 encryption key is removed before stdio construction. The
 [current source and published-package decision](agents-installed-2026-09-30.json#native_20261016_MCPHub_latest_stable_boundary)
@@ -1395,20 +1431,20 @@ below follow the latest verified state and human choices.
 
 ## Facts
 
-Skills/library observations were refreshed at 17:42 UTC on 16 October through the installed original
+Skills/library observations were refreshed at 19:15 UTC on 16 October through the installed original
 resolver and native `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation. Earlier dated observations remain history.
 
-| Subject             | Current observed scope                                                          | Acceptance limit                                                                                                                                        |
-| ------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.42.0 and one physical library                   | An available CLI or link is not a loaded task or current GUI proof.                                                                                     |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                      | Its parent and external-state namespace are not the resolver's package root.                                                                            |
-| Sources             | 272 package rows: 259 Git, one skills.sh, eight imports and four local bindings | 142 Git rows currently point to this maintained distribution; source labels do not prove primary-publisher currency.                                    |
-| Explicit deployment | 688 explicit pairs across 15 selected consumers; 56 native Agent records        | Fireworks selects Claude, Codex and Hermes; native reader/reference acceptance does not prove warm-session or Dashboard loading.                        |
-| Task navigation     | All 272 current IDs retain a primary-purpose tag                                | Classification is metadata, not GUI loading or natural triggering.                                                                                      |
-| Maintained source   | 204 package directories and 1,615 complete regular package files                | Concurrent official rebinding removed 38 source mirrors; Root preserves that separate owner's evidence and disposition.                                 |
-| MCP current owners  | Existing MCPorter and affected native service/client owners; ToolHive retired   | Fleet reports original Brew 0.15.0 maintenance; Root does not substitute that report for exact service/consumer acceptance.                             |
-| Native backup       | Signed native-library main `630cbddf730c3285c16c8bf8e778b5ff0f1b039b`           | All 3,057 remote leaves and the full changed recovery body agree; native automatic-backup identity and foreign working changes preserved. Not failover. |
+| Subject             | Current observed scope                                                        | Acceptance limit                                                                                                                                                |
+| ------------------- | ----------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.42.0 and one physical library                 | An available CLI or link is not a loaded task or current GUI proof.                                                                                             |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                    | Its parent and external-state namespace are not the resolver's package root.                                                                                    |
+| Sources             | 262 package rows: 251 Git, one skills.sh, six imports and four local bindings | 76 Git rows currently point to this maintained distribution; source labels do not prove primary-publisher currency.                                             |
+| Explicit deployment | 688 explicit pairs across 15 selected consumers; 56 native Agent records      | Fireworks selects Claude, Codex and Hermes; native reader/reference acceptance does not prove warm-session or Dashboard loading.                                |
+| Task navigation     | All 262 current IDs retain one primary-purpose tag                            | Classification is metadata, not GUI loading or natural triggering.                                                                                              |
+| Maintained source   | 76 package directories and 747 complete regular package files                 | Concurrent official-source owner removed unused/superseded mirrors; all remaining complete source/library hashes and modes agree, not warm-consumer acceptance. |
+| MCP current owners  | Existing MCPorter and affected native service/client owners; ToolHive retired | Original Homebrew MCPorter executable reports 0.15.0; exact service/consumer and unified GUI/marketplace acceptance remain separate.                            |
+| Native backup       | Signed native-library main `18ef00f509b09fe79598af14538ca462c405e28a`         | All 2,888 remote leaves and complete 534,320-byte recovery body agree; current source-binding metadata is not broad consumer or failover acceptance.            |
 
 The 13:17 UTC native observation supersedes the earlier 277-row checkpoint.
 The original Manager automatic backup removed the undeployed duplicate
@@ -1443,7 +1479,7 @@ permissions to clear an inventory row.
 
 All eight groups below remain the completion contract. A supported-interface,
 authentication or ownership hold stops only its dependent effects. Next owner
-review is 16 October UTC at the next safe active-work boundary; it is neither a schedule
+review is 17 October Asia/Shanghai at the next safe active-work boundary; it is neither a schedule
 nor deletion authority. Existing issue-specific later review conditions remain.
 
 1. Freeze accepted unchanged inputs and closed trial budgets.
@@ -2076,13 +2112,13 @@ ToolHive must remain retired. Root reconciles this exact latest instruction and
 the already installed native MCP surfaces against the existing required GUI,
 marketplace and lifecycle contract; no replacement installation is implied.
 The next decision uses the complete existing native MCPorter consumer evidence
-and the named MCPHub security boundary. Original latest stable 1.1.4 retains
+and the named MCPHub security boundary. Original latest stable 1.1.5 retains
 the same owner-environment source blob and the packaged stdio inheritance;
 this is a source/published-package decision, not a repeated runtime trial or
 new vulnerability claim. Preserve existing native service/client owners and
 hold global MCPHub promotion until a materially changed official supported
 isolation and takeover journey qualifies. Review changed evidence at the next
-safe active-work boundary on 16 October UTC.
+safe active-work boundary on 17 October Asia/Shanghai.
 Qualify a supported complete source selector and complete embedding path before
 another affected generation; no source patch, fake export, second index or
 page-reader wrapper. Preserve the exact public outputs and private recovery
@@ -3274,9 +3310,9 @@ Skills Manager remains the Skills primary. The human's 15 October ToolHive retir
 | ------------------ | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Skills primary     | [xingkongliang/skills-manager App 1.42.0](https://github.com/xingkongliang/skills-manager/releases/tag/v1.42.0) | One physical library, explicit per-Agent choices, original GUI/marketplace and full-source native updates. Original App, matching stamped CLI, signature and background startup are accepted. Actual Hindsight and UI/UX bodies and native no-difference results are qualified, with complete 82,037-byte and 16,309-byte CLI/file equality. The accidental Claude withdrawal was exactly restored. Parked Hindsight GUI path metadata, clamped AX paragraphs, unmeasured foreground continuity and automatic Hermes/Qwen or warm-session lifecycle remain separate. Preserve source preimages: unforced update may overwrite direct local edits. |
 | Skills backup      | [jiweiyeah/Skills-Manager 2.2.0](https://github.com/jiweiyeah/Skills-Manager/releases/tag/v2.2.0)               | Named local-link candidate, not global installation or ready takeover. Its original package/read/withdrawal test passed; broad adoption and companion-selection behavior failed. Source/pin/selection migration, GUI agreement, trustworthy supported installation and full takeover remain unqualified. Do not bypass quarantine/signing.                                                                                                                                                                                                                                                                                                        |
-| MCP current owners | Installed MCPorter 0.14.3 plus the affected native service/client owners                                        | Preserve the existing operating surfaces. Current installation and selected native reads do not yet qualify a unified GUI/marketplace, identity/consent and warm-lifecycle replacement. Do not promote MCPHub or install another manager without repairing the exact remaining requirement.                                                                                                                                                                                                                                                                                                                                                       |
+| MCP current owners | Installed MCPorter 0.15.0 plus the affected native service/client owners                                        | Preserve the existing operating surfaces. Current installation and selected native reads do not yet qualify a unified GUI/marketplace, identity/consent and warm-lifecycle replacement. Do not promote MCPHub or install another manager without repairing the exact remaining requirement.                                                                                                                                                                                                                                                                                                                                                       |
 | MCP retired        | [ToolHive Studio](https://github.com/stacklok/toolhive-studio)                                                  | Deliberately retired by the human on 15 October. Historical Studio 0.40.1 / shipped thv 0.50.0 receipts remain dated evidence, not a current primary or restoration obligation. Exact current App/Homebrew/PATH/process metadata is absent. Keep it retired.                                                                                                                                                                                                                                                                                                                                                                                      |
-| MCP backup         | [samanhappy/mcphub 1.1.4](https://github.com/samanhappy/mcphub/releases/tag/v1.1.4)                             | Latest stable source and complete original 549-file npm package are verified; its owner-environment blob is unchanged from 1.1.1. Administrator/ownerless stdio inheritance still fails the workstation isolation contract. Not globally installed or ready takeover. Current runtime, GUI marketplace, secure persistent secrets and configured consent/lifecycle remain unqualified; earlier 1.1.0/1.1.1 runtime evidence stays dated.                                                                                                                                                                                                          |
+| MCP backup         | [samanhappy/mcphub 1.1.5](https://github.com/samanhappy/mcphub/releases/tag/v1.1.5)                             | Current stable source and complete original 549-file npm manifest are verified. Twelve matched complete original group-module cases accept the changed removal notification only; dependency doubles are not connected-client acceptance. The owner-environment and MCP service bodies remain unchanged from 1.1.4; administrator/ownerless stdio inheritance still misses the workstation isolation contract. Not globally installed or ready takeover. Current runtime, GUI marketplace, secure persistent secrets and consent/lifecycle remain unqualified.                                                                                    |
 
 SkillsGate is retired. Vercel `skills` complements discovery/acquisition, not GUI management; SkillKit is not the selected replacement. cc-skills and SkillOpt remain deferred; SkillAlchemy is not installed. MCPHub was not excluded: it is the named MCP backup with the explicit defect above. 1MCP failed actual connected withdrawal, MCPManager lacked the demonstrated manager operations, and the other organization/container/proxy candidates have distinct unqualified exposure. Retain the complete original comparisons instead of shopping for another framework without a required failure.
 
