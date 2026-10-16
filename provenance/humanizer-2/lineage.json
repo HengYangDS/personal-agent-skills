@@ -102,5 +102,44 @@
       }
     ],
     "recipe": "In an unexposed owned fixture restore original snapshot, bind identical original local source without sync, restore original import-type snapshot and native reindex. Verify exact original ID, source ref/type, complete content/modes and choices. Never restore the whole live library or force."
+  },
+  "human_confirmed_retirement_20261016": {
+    "at_utc": "2026-10-16T15:02:34.880128+00:00",
+    "authority": "The human confirmed the original Manager removal: 是，保留删除. Keep the duplicate removed. Earlier complete source and notice facts remain historical, not current installation.",
+    "retired_manager_id": "0ed2a0ca-26fd-46cc-a5c5-7dfb8789bd64",
+    "current_status": "Retired undeployed duplicate; not an active maintained package or automatic recovery candidate.",
+    "active_original_english_humanizer_id": "b0c2af1d-a465-42e4-bb07-cce0e36918cf",
+    "active_chinese_humanizer_id": "45e14222-f5d6-479b-bea2-63dfb1847138",
+    "active_writing_choices": "Both preserved for Claude Code, Codex and Hermes; no deployments or packages changed by this retirement closure.",
+    "original_complete_source_retained_at_commit": "cc14015e99b0123ecefd14ab0f6eb5dfa825e187",
+    "exact_retired_files": [
+      {
+        "path": "skills/humanizer-2/LICENSE",
+        "bytes": 1066,
+        "sha256": "4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96",
+        "mode": "0644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "skills/humanizer-2/LICENSE.Hermes",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "mode": "0644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "skills/humanizer-2/SKILL.md",
+        "bytes": 34463,
+        "sha256": "887d5e3467a682da9b166e5293007f8bbbc299f8a6718ae00f26161b7d062b04",
+        "mode": "0644",
+        "uid": 501,
+        "gid": 20
+      }
+    ],
+    "source_scope": "Only the three hash/mode-equal humanizer-2 source files and their proved-empty directory are retired. Native archive, all other sources, foreign README/mac-computer-use/Diagram Design changes and immutable evidence remain.",
+    "recovery_scope": "Remove only this no-agent row from native deployment-targets.json; preserve all other rows and top-level fields. Do not automatically use the historical fixture recipe to reinstall.",
+    "consumer_acceptance": "Original Manager exact-ID show refuses the retired package. Complete active Humanizer files and all six exact native links are preserved. No warm-running-session test is claimed."
   }
 }

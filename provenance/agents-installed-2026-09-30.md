@@ -7,6 +7,34 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 15:03 UTC on 16 October, Root completes local acceptance for the human-confirmed retirement of the
+undeployed duplicate `humanizer-2`. Its exact ID is absent from original Manager
+and `skills show` refuses it. The recovery map now removes only that old row;
+all other 276 recorded rows and every unrelated recovery field remain equal.
+Only its three hash/mode-verified maintained source files and proved-empty
+directory are retired, with complete original bytes and lineage retained in Git
+and the [existing organization receipt](skill-stack-doctor/native-task-category-organization-20261016.json#native_20261016_human_confirmed_duplicate_Humanizer_retirement).
+The signed selective native-library commit
+`a62940207882ea0ea4a0980994838d0fed124220` has complete independent remote
+readback: all 3,082 leaf paths/modes/types/object IDs and the full 546,904-byte
+recovery body agree, with a valid forge signature. Source retirement publication
+and this batch's exact scratch cleanup remain required before closeout.
+All 275 current native rows, 685 explicit deployment choices, 56 Agent records,
+presets, the 23 active English/Chinese Humanizer files and their six literal
+consumer links remain equal to this batch's current preimage. These counts
+include the concurrent owner's separate `mac-computer-use` retirement; Root
+does not infer its warm-consumer or recovery acceptance from file absence.
+
+Fleet released Manager's original window for a bounded background read. Exact
+Hindsight search and native list/grid toggles now work, but a fresh list-title
+coordinate action still returned `noWindowsAvailable`; original AX state stayed
+unchanged. The original empty search and unfiltered grid were restored. This
+closes the changed-access trial, not full-detail GUI acceptance. Root also
+independently read Fleet's exact Kimi/ChatGLM zap receipt and verified all 12
+declared path patterns, App/CLI/keg and native Kimi HOME remain absent; no Trash
+purge or cloud-account deletion is claimed. All remaining eight-outcome gates
+and unchanged closed trial budgets remain in force.
+
 At 12:13 UTC on 16 October, the original native Claude 2.1.301 consumer completed
 one new operational claim-audit prompt with its existing `claude-opus-5-5`,
 `xhigh` effort and native credential helper. It naturally invoked the complete
@@ -1313,16 +1341,16 @@ Skills/library observations were refreshed on 16 October UTC through the install
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                                               | Acceptance limit                                                                                |
-| ------------------- | ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.42.0 and one physical library                        | An available CLI or link is not a loaded task or current GUI proof.                             |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                           | Its parent and external-state namespace are not the resolver's package root.                    |
-| Sources             | 276 package rows: 263 Git, one skills.sh, eight imports and four local bindings      | 229 Git rows use this maintained distribution, not a direct author binding.                     |
-| Explicit deployment | 686 explicit pairs across 15 selected consumers; 56 native Agent records             | Native selections and link records do not prove loaded tasks or retained-session behavior.      |
-| Task navigation     | All 276 current IDs retain a primary-purpose tag; prior original filters passed      | Classification is metadata, not GUI loading or natural triggering.                              |
-| Maintained source   | 243 package directories and 1,729 complete regular package files                     | Three official Office copies retired; their complete central packages remain.                   |
-| MCP current owners  | Existing MCPorter 0.14.3 and affected native service/client owners; ToolHive retired | A replacement unified GUI/marketplace and complete consent/lifecycle remain unqualified.        |
-| Native backup       | Current automatic native-library main `9f4714f5bb70e24f374bc5d5ee61cfa4dbb9bbd2`     | Exact local/remote ref matches; previous full-tree acceptance remains historical. Not failover. |
+| Subject             | Current observed scope                                                                  | Acceptance limit                                                                                                                  |
+| ------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.42.0 and one physical library                           | An available CLI or link is not a loaded task or current GUI proof.                                                               |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                              | Its parent and external-state namespace are not the resolver's package root.                                                      |
+| Sources             | 275 package rows: 262 Git, one skills.sh, eight imports and four local bindings         | 193 Git rows currently use this maintained distribution; concurrent official rebinding has a separate owner.                      |
+| Explicit deployment | 685 explicit pairs across 15 selected consumers; 56 native Agent records                | Native selections and link records do not prove loaded tasks or retained-session behavior.                                        |
+| Task navigation     | All 275 current IDs retain a primary-purpose tag; prior original filters passed         | Classification is metadata, not GUI loading or natural triggering.                                                                |
+| Maintained source   | 242 package directories and 1,726 complete regular package files                        | Three official Office copies and the human-retired duplicate are absent from maintained source; complete originals remain in Git. |
+| MCP current owners  | Existing MCPorter 0.14.3 and affected native service/client owners; ToolHive retired    | A replacement unified GUI/marketplace and complete consent/lifecycle remain unqualified.                                          |
+| Native backup       | Current selective signed native-library main `a62940207882ea0ea4a0980994838d0fed124220` | All 3,082 complete remote leaves and full changed recovery body verified; automatic device identity is preserved. Not failover.   |
 
 The 13:17 UTC native observation supersedes the earlier 277-row checkpoint.
 The original Manager automatic backup removed the undeployed duplicate
@@ -1330,8 +1358,10 @@ The original Manager automatic backup removed the undeployed duplicate
 Diagram Design modifications. All remaining 276 rows and all 686 explicit
 deployment choices match the earlier preimage; the active English Humanizer is
 not that removed ID. The human confirmed this duplicate retirement; keep it removed.
-Root neither removed nor restored the package, changed a source binding or
-published those Diagram Design package files. Exact complete earlier bytes and
+In that earlier automatic-backup observation, Root neither removed nor restored
+the central package, changed a source binding or published those Diagram Design
+package files. The later scoped recovery/source retirement is recorded above.
+Exact complete earlier bytes and
 failed/current comparisons remain in the
 [existing receipt](claude-native-evidence-review-20261005.json#native_20261016_original_Claude_current_claim_audit_and_document_correction).
 
