@@ -17,8 +17,13 @@ and the [existing organization receipt](skill-stack-doctor/native-task-category-
 The signed selective native-library commit
 `a62940207882ea0ea4a0980994838d0fed124220` has complete independent remote
 readback: all 3,082 leaf paths/modes/types/object IDs and the full 546,904-byte
-recovery body agree, with a valid forge signature. Source retirement publication
-and this batch's exact scratch cleanup remain required before closeout.
+recovery body agree, with a valid forge signature. Signed source retirement
+`dad5feac1954ff1b5df9d8b19dc96c49ad397afa` has all 5,766 remote leaves and
+the three complete changed bodies independently equal, with a valid forge
+signature. Exact no-follow cleanup removed 45 qualified scratch files and one
+proved-empty directory, releasing 23,696,465 bytes. The full original preimages,
+unique outputs and failures remain in the existing receipt and immutable Git;
+all active Humanizer files/links and the native recovery body are preserved.
 All 275 current native rows, 685 explicit deployment choices, 56 Agent records,
 presets, the 23 active English/Chinese Humanizer files and their six literal
 consumer links remain equal to this batch's current preimage. These counts

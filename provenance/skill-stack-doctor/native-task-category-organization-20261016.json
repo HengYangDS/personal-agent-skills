@@ -3636,6 +3636,41 @@
         "bytes": 1691,
         "sha256": "c3edaa20e79908f9526f3a7dc43ce05e8a5d5fe20d40e9506003ccb8d63cf98a",
         "mode": "0644"
+      },
+      {
+        "path": "source-signed-commit.json",
+        "body": "{\n  \"at_utc\": \"2026-10-16T15:12:34.660182+00:00\",\n  \"commit\": \"dad5feac1954ff1b5df9d8b19dc96c49ad397afa\",\n  \"paths\": [\n    \"provenance/agents-installed-2026-09-30.md\",\n    \"provenance/humanizer-2/lineage.json\",\n    \"provenance/skill-stack-doctor/native-task-category-organization-20261016.json\",\n    \"skills/humanizer-2/LICENSE\",\n    \"skills/humanizer-2/LICENSE.Hermes\",\n    \"skills/humanizer-2/SKILL.md\"\n  ],\n  \"local_signature_verified\": true,\n  \"stdout\": \"[main dad5fea] chore(skills): close human-confirmed duplicate Humanizer retirement\\n 6 files changed, 492 insertions(+), 701 deletions(-)\\n delete mode 100644 skills/humanizer-2/LICENSE\\n delete mode 100644 skills/humanizer-2/LICENSE.Hermes\\n delete mode 100644 skills/humanizer-2/SKILL.md\\n\",\n  \"stderr\": \"`.pre-commit-config.yaml` config file not found. Skipping `pre-commit`.\\n\",\n  \"signature_stdout\": \"\",\n  \"signature_stderr\": \"Good \\\"git\\\" signature for hengyang.2003@tsinghua.org.cn with ED25519 key SHA256:ZfSrDswWahkJTv2JA7kUT2GR1HJGnsah00pB1vtGDF0\\n\",\n  \"current_source_parent\": \"cc14015e99b0123ecefd14ab0f6eb5dfa825e187\",\n  \"foreign_source_commit_preserved\": true,\n  \"remote_acceptance\": false\n}\n",
+        "bytes": 1165,
+        "sha256": "9eb9f527f02ede2a6404a3909911c3e2bd4506aa137bb63af1337e1fec80a16c",
+        "mode": "0644"
+      },
+      {
+        "path": "source-push.stdout",
+        "body": "",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0644"
+      },
+      {
+        "path": "source-push.stderr",
+        "body": "To github.com:HengYangDS/personal-agent-skills.git\n   cc14015..dad5fea  HEAD -> main\n",
+        "bytes": 85,
+        "sha256": "3743c4df5bf3871496694b610b6cf929db11dc2dad705e88d9f399c475b45069",
+        "mode": "0644"
+      },
+      {
+        "path": "source-push.exit",
+        "body": "0\n",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "mode": "0644"
+      },
+      {
+        "path": "source-complete-remote-readback.json",
+        "body": "{\n  \"at_utc\": \"2026-10-16T15:13:20.462929+00:00\",\n  \"commit\": \"dad5feac1954ff1b5df9d8b19dc96c49ad397afa\",\n  \"exact_remote_main\": \"dad5feac1954ff1b5df9d8b19dc96c49ad397afa\",\n  \"all_complete_leaf_paths_modes_types_oids_equal\": 5766,\n  \"full_affected_bodies\": [\n    {\n      \"path\": \"provenance/agents-installed-2026-09-30.md\",\n      \"bytes\": 259889,\n      \"sha256\": \"263eafac4ab32568e2287326105f5a786dd718d8b56f105ecf7f15d492d81ee7\",\n      \"complete_blob_equal\": true\n    },\n    {\n      \"path\": \"provenance/humanizer-2/lineage.json\",\n      \"bytes\": 6844,\n      \"sha256\": \"8aa7749d2f9530b25faff591cad7799ecf98720c3149c3f07d659b1b56e9d153\",\n      \"complete_blob_equal\": true\n    },\n    {\n      \"path\": \"provenance/skill-stack-doctor/native-task-category-organization-20261016.json\",\n      \"bytes\": 13310780,\n      \"sha256\": \"9335d3434735d6db32b22f7c4ef37b48cca4552f05336bdabe359451292fe6a8\",\n      \"complete_blob_equal\": true\n    }\n  ],\n  \"duplicate_source_absent_from_remote_tree\": true,\n  \"complete_predecessor_retained\": \"cc14015e99b0123ecefd14ab0f6eb5dfa825e187\",\n  \"forge_signature_verified\": true,\n  \"no_auth_loop_TLS_change_or_secret_read\": true,\n  \"whole_goal_complete\": false\n}\n",
+        "bytes": 1182,
+        "sha256": "ae6701076ebd55a027cf8a58188da437c36d4f79024b3dfac22bee612631129b",
+        "mode": "0644"
       }
     ],
     "record_preservation": {
@@ -3649,12 +3684,554 @@
       "Hermes same-connection update/withdraw/refuse/restore",
       "Foreign mac-computer-use retirement recovery and warm startup-list freshness"
     ],
-    "next_action": "Publish this exact source/evidence/checkpoint retirement after native format/check, verify full remote source tree and affected blobs, then retire this hash-qualified scratch.",
+    "next_action": "Publish this already accepted exact cleanup record/checkpoint and verify full remote source body; then advance an independent remaining outcome without reopening unchanged tests.",
     "review_date": "2026-10-16 UTC at this batch closeout; next independent remaining outcome afterward, not a schedule.",
     "whole_goal_complete": false,
     "housekeeping": {
       "workspace": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery",
-      "state": "Active owned scratch until complete public evidence and remote readback are preserved, then exact no-follow deletion. Parent, current sources, unrelated native changes and failed originals remain."
+      "state": "Accepted exact scratch retirement; current source/library/evidence remain.",
+      "preview": {
+        "at_utc": "2026-10-16T15:14:25.399954+00:00",
+        "exact_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery",
+        "root_inode": 3515029550,
+        "root_mode": "0700",
+        "parent_inode": 3212766736,
+        "exact_regular_files": [
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/complete-post-acceptance.json",
+            "name": "complete-post-acceptance.json",
+            "bytes": 191093,
+            "sha256": "9f23b8d0dfd4d732c435e525721194f5428ef797a36fa7d4a8627821bfc98fd9",
+            "mode": "0644",
+            "inode": 3515090267,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/deployment-targets.preimage.json",
+            "name": "deployment-targets.preimage.json",
+            "bytes": 547623,
+            "sha256": "183211f1224fd10eef2436db09082c77f30a59f5d7c1f42cdf21dcbff8e4e2ab",
+            "mode": "0644",
+            "inode": 3515029560,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/duplicate-source-complete-preimage.json",
+            "name": "duplicate-source-complete-preimage.json",
+            "bytes": 43371,
+            "sha256": "dad4175a428a6cdda9e31bad32a98139aba305e232c5d4d214d9de9b3dad962f",
+            "mode": "0644",
+            "inode": 3515086346,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/duplicate-source-retirement.json",
+            "name": "duplicate-source-retirement.json",
+            "bytes": 2178,
+            "sha256": "087bf7d27f65c6456891f0931977fc9fa9a691d4d3bd030c40900338024c9422",
+            "mode": "0644",
+            "inode": 3515086347,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/library-complete-remote-readback.json",
+            "name": "library-complete-remote-readback.json",
+            "bytes": 552,
+            "sha256": "7dd96b8b6a53ba4f2dd176cd52e095e4ff496ff5d083fa5932b24059c1940565",
+            "mode": "0644",
+            "inode": 3515111357,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/library-push.exit",
+            "name": "library-push.exit",
+            "bytes": 2,
+            "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+            "mode": "0644",
+            "inode": 3515104222,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/library-push.stderr",
+            "name": "library-push.stderr",
+            "bytes": 137,
+            "sha256": "43c7e62e99ee2f571e92e53ac548accf2519eb9c78a124c14d11ec5df5995189",
+            "mode": "0644",
+            "inode": 3515103073,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/library-push.stdout",
+            "name": "library-push.stdout",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "mode": "0644",
+            "inode": 3515103072,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/library-remote-commit.stderr",
+            "name": "library-remote-commit.stderr",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "mode": "0644",
+            "inode": 3515111317,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/library-remote-commit.stdout.json",
+            "name": "library-remote-commit.stdout.json",
+            "bytes": 1892,
+            "sha256": "770a2b0265fe1b5e04537386a86df14e26125fc81f2e0bcd6056aba45810e775",
+            "mode": "0644",
+            "inode": 3515111316,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/library-remote-map-blob.stderr",
+            "name": "library-remote-map-blob.stderr",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "mode": "0644",
+            "inode": 3515111356,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/library-remote-map-blob.stdout.json",
+            "name": "library-remote-map-blob.stdout.json",
+            "bytes": 753824,
+            "sha256": "429eb636e3029ce7794dff7769c5b8f9974f43c12c9b5721c0cd2c3e22b53bcb",
+            "mode": "0644",
+            "inode": 3515111355,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/library-remote-ref.stderr",
+            "name": "library-remote-ref.stderr",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "mode": "0644",
+            "inode": 3515111325,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/library-remote-ref.stdout.json",
+            "name": "library-remote-ref.stdout.json",
+            "bytes": 378,
+            "sha256": "605529863893483ac9852353e641c4573797879d4ac8821152d250daf61bcd6d",
+            "mode": "0644",
+            "inode": 3515111324,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/library-remote-tree.stderr",
+            "name": "library-remote-tree.stderr",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "mode": "0644",
+            "inode": 3515111344,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/library-remote-tree.stdout.json",
+            "name": "library-remote-tree.stdout.json",
+            "bytes": 1054624,
+            "sha256": "6cb6741ee13abbb69ccb42b13dca387e4d9e618c0b5158491900ddfeaba45c0d",
+            "mode": "0644",
+            "inode": 3515111343,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/library-signed-commit.json",
+            "name": "library-signed-commit.json",
+            "bytes": 825,
+            "sha256": "e816dd78571fa81c6d3fad5b52772fedf274de528f043ac6c59a5e0830b03b17",
+            "mode": "0644",
+            "inode": 3515100376,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/local-quality.json",
+            "name": "local-quality.json",
+            "bytes": 998,
+            "sha256": "149e2f533b41f56f95335e060773dcdd218ff8a9d1329e6cd55ac136765fb4f1",
+            "mode": "0644",
+            "inode": 3515113084,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/native-check.stderr",
+            "name": "native-check.stderr",
+            "bytes": 219,
+            "sha256": "38f827d955222045b1c474e8ceaa91950f0780fec25b5f63703fc9e4215c300a",
+            "mode": "0644",
+            "inode": 3515112780,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/native-check.stdout",
+            "name": "native-check.stdout",
+            "bytes": 66,
+            "sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+            "mode": "0644",
+            "inode": 3515112779,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/native-format-second.stderr",
+            "name": "native-format-second.stderr",
+            "bytes": 217,
+            "sha256": "76e7ccb384ec4a6cded4f45e16b7e971d400e45f8ef2809d3eb48acae30ca660",
+            "mode": "0644",
+            "inode": 3515113083,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/native-format-second.stdout",
+            "name": "native-format-second.stdout",
+            "bytes": 189,
+            "sha256": "2d8ac072834efcf3b6c7e4a9813b206aa11a3f5acc536da85a6ed959a01aff88",
+            "mode": "0644",
+            "inode": 3515113082,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/native-format.stderr",
+            "name": "native-format.stderr",
+            "bytes": 217,
+            "sha256": "76e7ccb384ec4a6cded4f45e16b7e971d400e45f8ef2809d3eb48acae30ca660",
+            "mode": "0644",
+            "inode": 3515112773,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/native-format.stdout",
+            "name": "native-format.stdout",
+            "bytes": 177,
+            "sha256": "e1b6c0f47895d5232213a18c2d8438b30b9b530233a50eb39eeda0223606b1a0",
+            "mode": "0644",
+            "inode": 3515112772,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/native-regression.stderr",
+            "name": "native-regression.stderr",
+            "bytes": 125,
+            "sha256": "e9a9f61213823832ba1111016e47ff5e6cb687ef66ef07db5ac869828cf44701",
+            "mode": "0644",
+            "inode": 3515113079,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/native-regression.stdout",
+            "name": "native-regression.stdout",
+            "bytes": 1691,
+            "sha256": "c3edaa20e79908f9526f3a7dc43ce05e8a5d5fe20d40e9506003ccb8d63cf98a",
+            "mode": "0644",
+            "inode": 3515113078,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/preflight.json",
+            "name": "preflight.json",
+            "bytes": 200872,
+            "sha256": "3101bec56970732d343a18ea3271d402afad2ab9d77f21694c8f0dd34e9b47da",
+            "mode": "0644",
+            "inode": 3515029561,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/recovery-application.json",
+            "name": "recovery-application.json",
+            "bytes": 1471,
+            "sha256": "c8ac0bfd526973079467947d557df5078efdb6187d54248319beb7fd0d84ec33",
+            "mode": "0644",
+            "inode": 3515084512,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-complete-remote-readback.json",
+            "name": "source-complete-remote-readback.json",
+            "bytes": 1182,
+            "sha256": "ae6701076ebd55a027cf8a58188da437c36d4f79024b3dfac22bee612631129b",
+            "mode": "0644",
+            "inode": 3515119405,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-push.exit",
+            "name": "source-push.exit",
+            "bytes": 2,
+            "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+            "mode": "0644",
+            "inode": 3515118791,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-push.stderr",
+            "name": "source-push.stderr",
+            "bytes": 85,
+            "sha256": "3743c4df5bf3871496694b610b6cf929db11dc2dad705e88d9f399c475b45069",
+            "mode": "0644",
+            "inode": 3515118732,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-push.stdout",
+            "name": "source-push.stdout",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "mode": "0644",
+            "inode": 3515118731,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-remote-blob-agents-installed-2026-09-30.md.stderr",
+            "name": "source-remote-blob-agents-installed-2026-09-30.md.stderr",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "mode": "0644",
+            "inode": 3515119199,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Reproducible successful original GitHub API output: all complete tree/blob bytes independently accepted; immutable commit dad5feac1954ff1b5df9d8b19dc96c49ad397afa is the existing native Git owner, not unique failure evidence"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-remote-blob-agents-installed-2026-09-30.md.stdout.json",
+            "name": "source-remote-blob-agents-installed-2026-09-30.md.stdout.json",
+            "bytes": 358372,
+            "sha256": "e42f3580dfea36260ea12c16bdd511dbba9b2912b3404f65ad68ab43e7615017",
+            "mode": "0644",
+            "inode": 3515119198,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Reproducible successful original GitHub API output: all complete tree/blob bytes independently accepted; immutable commit dad5feac1954ff1b5df9d8b19dc96c49ad397afa is the existing native Git owner, not unique failure evidence"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-remote-blob-lineage.json.stderr",
+            "name": "source-remote-blob-lineage.json.stderr",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "mode": "0644",
+            "inode": 3515119258,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Reproducible successful original GitHub API output: all complete tree/blob bytes independently accepted; immutable commit dad5feac1954ff1b5df9d8b19dc96c49ad397afa is the existing native Git owner, not unique failure evidence"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-remote-blob-lineage.json.stdout.json",
+            "name": "source-remote-blob-lineage.json.stdout.json",
+            "bytes": 9732,
+            "sha256": "16d026a4f3b7917ad2233a001976213d41f608fb64a2f20913efed2289987415",
+            "mode": "0644",
+            "inode": 3515119257,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Reproducible successful original GitHub API output: all complete tree/blob bytes independently accepted; immutable commit dad5feac1954ff1b5df9d8b19dc96c49ad397afa is the existing native Git owner, not unique failure evidence"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-remote-blob-native-task-category-organization-20261016.json.stderr",
+            "name": "source-remote-blob-native-task-category-organization-20261016.json.stderr",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "mode": "0644",
+            "inode": 3515119399,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Reproducible successful original GitHub API output: all complete tree/blob bytes independently accepted; immutable commit dad5feac1954ff1b5df9d8b19dc96c49ad397afa is the existing native Git owner, not unique failure evidence"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-remote-blob-native-task-category-organization-20261016.json.stdout.json",
+            "name": "source-remote-blob-native-task-category-organization-20261016.json.stdout.json",
+            "bytes": 18339602,
+            "sha256": "3e1becde802ceceb682f3ab4eb3eb5179c265ab0abec9f7b3f5672e1f34f842b",
+            "mode": "0644",
+            "inode": 3515119398,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Reproducible successful original GitHub API output: all complete tree/blob bytes independently accepted; immutable commit dad5feac1954ff1b5df9d8b19dc96c49ad397afa is the existing native Git owner, not unique failure evidence"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-remote-commit.stderr",
+            "name": "source-remote-commit.stderr",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "mode": "0644",
+            "inode": 3515119028,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Reproducible successful original GitHub API output: all complete tree/blob bytes independently accepted; immutable commit dad5feac1954ff1b5df9d8b19dc96c49ad397afa is the existing native Git owner, not unique failure evidence"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-remote-commit.stdout.json",
+            "name": "source-remote-commit.stdout.json",
+            "bytes": 1842,
+            "sha256": "9731b5fff6b5838644a6a1f00792a9541614b7c0a35ba418423eb54b64ea8604",
+            "mode": "0644",
+            "inode": 3515119027,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Reproducible successful original GitHub API output: all complete tree/blob bytes independently accepted; immutable commit dad5feac1954ff1b5df9d8b19dc96c49ad397afa is the existing native Git owner, not unique failure evidence"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-remote-ref.stderr",
+            "name": "source-remote-ref.stderr",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "mode": "0644",
+            "inode": 3515119039,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Reproducible successful original GitHub API output: all complete tree/blob bytes independently accepted; immutable commit dad5feac1954ff1b5df9d8b19dc96c49ad397afa is the existing native Git owner, not unique failure evidence"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-remote-ref.stdout.json",
+            "name": "source-remote-ref.stdout.json",
+            "bytes": 362,
+            "sha256": "b3c808d48f339297790ecce1696de7e11ff4f0159cae3fd1c4ab7ac479e4f728",
+            "mode": "0644",
+            "inode": 3515119038,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Reproducible successful original GitHub API output: all complete tree/blob bytes independently accepted; immutable commit dad5feac1954ff1b5df9d8b19dc96c49ad397afa is the existing native Git owner, not unique failure evidence"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-remote-tree.stderr",
+            "name": "source-remote-tree.stderr",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "mode": "0644",
+            "inode": 3515119095,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Reproducible successful original GitHub API output: all complete tree/blob bytes independently accepted; immutable commit dad5feac1954ff1b5df9d8b19dc96c49ad397afa is the existing native Git owner, not unique failure evidence"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-remote-tree.stdout.json",
+            "name": "source-remote-tree.stdout.json",
+            "bytes": 2181380,
+            "sha256": "0b5f998d51b66bc38505788f0a7f676251a3bf38f5e5fc3918035c5716e013d8",
+            "mode": "0644",
+            "inode": 3515119094,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Reproducible successful original GitHub API output: all complete tree/blob bytes independently accepted; immutable commit dad5feac1954ff1b5df9d8b19dc96c49ad397afa is the existing native Git owner, not unique failure evidence"
+          },
+          {
+            "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-humanizer-duplicate-recovery/source-signed-commit.json",
+            "name": "source-signed-commit.json",
+            "bytes": 1165,
+            "sha256": "9eb9f527f02ede2a6404a3909911c3e2bd4506aa137bb63af1337e1fec80a16c",
+            "mode": "0644",
+            "inode": 3515118730,
+            "uid": 501,
+            "gid": 20,
+            "custody": "Complete original retained in existing organization receipt"
+          }
+        ],
+        "regular_file_count": 45,
+        "regular_bytes": 23696465,
+        "uncontrolled_paths": [],
+        "controlled_directory_count": 1,
+        "preserved": [
+          "existing complete receipt and lineage",
+          "all active Humanizer packages and six links",
+          "all other source packages",
+          "native original user archive",
+          "foreign central changes and mac-computer-use owner",
+          "current source/central repositories",
+          "source/runtime/work parent"
+        ],
+        "sessions_terminal": [
+          68804,
+          82202,
+          71041,
+          24338,
+          95172
+        ],
+        "authorization": "Remove only this caller-owned scratch after its full preimages, unique native outputs and signed complete remote delivery were preserved."
+      },
+      "acceptance": {
+        "at_utc": "2026-10-16T15:15:32.585177+00:00",
+        "exact_root_absent": true,
+        "manifest_regular_files_removed": 45,
+        "regular_bytes_released": 23696465,
+        "proved_empty_directories_removed": 1,
+        "parent_inode_preserved": true,
+        "all_23_Humanizer_files_hash_mode_preserved": true,
+        "all_six_literal_links_preverified_and_not_touched": true,
+        "native_recovery_full_body_unchanged": true,
+        "removed_ID_native_refusal_after_cleanup": {
+          "exit": 1,
+          "stderr": "{\"code\":\"COMMAND_FAILED\",\"error\":\"skill not found: 0ed2a0ca-26fd-46cc-a5c5-7dfb8789bd64\",\"message\":\"skill not found: 0ed2a0ca-26fd-46cc-a5c5-7dfb8789bd64\",\"ok\":false}\n"
+        },
+        "unknown_or_private_paths_removed": false,
+        "foreground_service_or_user_session_changed": false
+      }
     },
     "selective_native_library_complete_remote_acceptance": {
       "at_utc": "2026-10-16T15:06:32.979505+00:00",
@@ -3711,6 +4288,37 @@
       "publisher_and_captured_originals_not_inputs": true,
       "unrelated_source_policy_and_README_unchanged": true,
       "all_declared_native_tasks_pass": true
+    },
+    "source_publication": {
+      "at_utc": "2026-10-16T15:13:20.462929+00:00",
+      "commit": "dad5feac1954ff1b5df9d8b19dc96c49ad397afa",
+      "exact_remote_main": "dad5feac1954ff1b5df9d8b19dc96c49ad397afa",
+      "all_complete_leaf_paths_modes_types_oids_equal": 5766,
+      "full_affected_bodies": [
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "bytes": 259889,
+          "sha256": "263eafac4ab32568e2287326105f5a786dd718d8b56f105ecf7f15d492d81ee7",
+          "complete_blob_equal": true
+        },
+        {
+          "path": "provenance/humanizer-2/lineage.json",
+          "bytes": 6844,
+          "sha256": "8aa7749d2f9530b25faff591cad7799ecf98720c3149c3f07d659b1b56e9d153",
+          "complete_blob_equal": true
+        },
+        {
+          "path": "provenance/skill-stack-doctor/native-task-category-organization-20261016.json",
+          "bytes": 13310780,
+          "sha256": "9335d3434735d6db32b22f7c4ef37b48cca4552f05336bdabe359451292fe6a8",
+          "complete_blob_equal": true
+        }
+      ],
+      "duplicate_source_absent_from_remote_tree": true,
+      "complete_predecessor_retained": "cc14015e99b0123ecefd14ab0f6eb5dfa825e187",
+      "forge_signature_verified": true,
+      "no_auth_loop_TLS_change_or_secret_read": true,
+      "whole_goal_complete": false
     }
   }
 }
