@@ -52,6 +52,22 @@ are installed; existing MCPorter and native service/client owners remain.
 Current-version runtime, GUI marketplace and consent/lifecycle remain unproved.
 The full eight-outcome goal is still active.
 
+Signed source `a2e89b21ab953dbfa2fee5818c37361ba896e547` is published and
+independently verified: all 5,766 current remote leaves, modes, types and blob
+identities match, and all four affected complete bodies are byte-equal. Raw
+Contents API presentation changed old ANSI evidence in two bodies; exact native
+Git-blob base64 readback returns the unchanged originals. Neither presentation
+equality nor a transport exit is substituted for full-byte acceptance.
+The 20 original Markdown regressions and declared format/check pass; second-pass
+formatting is unchanged and the exact public-diff scans report no findings.
+Complete unique readback outputs, failures, official supply manifest and recovery
+evidence remain in the existing receipt. Exact no-follow cleanup removes 25
+owned regular leaves and nine empty directories (306,897,071 regular bytes);
+the intake/readback root is absent, parents and siblings are preserved, and no
+shared GUI daemon, credential, live source, selection or user session is removed.
+Final cleanup-state publication remains this batch's last action, not another
+model trial or recursive receipt. The whole workstation goal stays active.
+
 The original Claude writing task's selected-source prerequisite is now
 qualified on 16 October. Two caller mistakes, not a demonstrated publisher
 defect, explained the current failures: a test-only deny named a legacy alias
