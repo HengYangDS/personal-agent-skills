@@ -7,7 +7,41 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-On 16 October, all 277 current native Manager IDs now have one primary-purpose
+The latest directly authorized Kimi Code CLI retirement now has its original
+Manager consumer closure: all 51 selected Kimi target pairs are withdrawn and
+the native integration is disabled. Current counts are 277 package IDs and 686
+explicit deployment pairs. All package sources, tags, presets and every other
+Agent selection are retained; 3,743 complete package file/directory/link
+manifest entries preserve hashes, modes and owners. The exact Kimi Skill root
+and former Multica compatibility alias are absent. Program, account/configuration
+and private-state deletion remain with the separate Hermes/Fleet owner; this
+Skills transaction does not claim them.
+
+The recovery map removes only these 51 Kimi target choices, retires the exact
+obsolete alias recipe and preserves every other existing recovery value.
+The signed path-only native-library commit
+`727a85d71654b5f753867f6677df728c6abdb7a6` has independent complete
+remote readback: all 3,085 leaf paths/modes/types/blob IDs agree, the full
+547,623-byte recovery body is equal and the forge signature is valid.
+Native TLS and SSH DNS failures remain as failed receipts; publication is
+established by the current exact remote object/ref, not an inferred push actor.
+The nine concurrent Diagram Design leaves are unchanged and were not included
+in this selective record. Original device-local backup identity is preserved.
+The [same native organization owner](skill-stack-doctor/native-task-category-organization-20261016.json#native_20261016_Kimi_consumer_retirement)
+retains the complete preimages, native results and precise remaining limits.
+
+Original Cua now verifies the 14 task categories, the exact Hindsight search and
+the eight-entry architecture filter. The temporary search is restored to the
+original empty, unfiltered grid. Independent detail full-body read is still
+unproved: native title interaction refused, the WebView context menu was not
+a Skill menu, and a later list-view action reported an external App change.
+No All Update control, deployment, foreground raise, relaunch or session restart
+was performed by this task. Shared native update status continues; no more
+GUI input competes with its owner. The
+[preserved GUI follow-through](claude-native-evidence-review-20261005.json#native_20261016_Cua_task_categories_search_and_restoration_followthrough)
+adds changed evidence while preserving all 34 earlier top-level values.
+
+At the earlier 16 October organization checkpoint, all 277 native Manager IDs had one primary-purpose
 task tag across 14 conventional task categories. Original exact tag filters
 cover every ID, `--untagged` returns no rows, and the representative native
 add/filter/withdraw/rollback returns the identical metadata preimage. All 737
@@ -64,7 +98,8 @@ bytes and `deployment-targets.json` is 539,700 bytes. The
 closes this publication gap without changing the library, native backup identity,
 document packages, selections or any user session.
 
-Current original Manager 1.42.0 lists 277 IDs and 737 explicit deployment pairs.
+Before the later authorized Kimi retirement, original Manager 1.42.0 listed
+277 IDs and 737 explicit deployment pairs.
 The one-row difference from the prior checkpoint is `remembering-conversations`
 (`960e52c2-690f-45a4-994f-613fd29457f7`): its exact native reader now refuses
 lookup, and the central package plus Cursor/shared references are absent.
@@ -74,7 +109,7 @@ The original MEMORY writer has now closed the retired recovery row and staged
 deletions through its native backup. Root readbacks qualify the exact public
 retirement tree and complete recovery body, not broader private state.
 
-Original Peekaboo 4.9.3 reaches the already-running exact Manager window, but
+The earlier original Peekaboo 4.9.3 read reached the already-running exact Manager window, but
 returns application-partial, non-actionable semantics; exact capture refuses
 because the macOS GUI session is locked. Manager full-body GUI acceptance stays
 open. No window input, launch, unlock, permission change or foreground action is
@@ -1676,6 +1711,14 @@ after the console is naturally unlocked and an already available supported
 window is observable; review at the next 13 October safe active-work boundary.
 Do not relaunch, repeat the ambiguous aggregate click, unlock automatically or
 retry an unchanged refusal. Backend work is independent.
+
+The 16 October original Cua follow-through now closes the temporary-search
+restoration and native category/filter display, not the full-body details.
+The exact App reports an external-change conflict while native update status
+continues. Root holds further input until current shared operation ownership
+is settled and a supported independent detail control is observable; do not
+compete, replay the refused list/card action or reinstall/restart the App.
+Review on 16 October UTC at the next materially changed safe active-work point.
 
 ### Complete MCP results, consent and lifecycle
 
