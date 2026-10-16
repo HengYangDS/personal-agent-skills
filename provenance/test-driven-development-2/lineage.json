@@ -87,5 +87,14 @@
       }
     ],
     "recipe": "In an unexposed owned fixture restore original snapshot, bind identical original local source without sync, restore original import-type snapshot and native reindex. Verify exact original ID, source ref/type, complete content/modes and choices. Never restore the whole live library or force."
+  },
+  "retirement_20261016": {
+    "at_utc": "2026-10-16T15:40:00Z",
+    "authority": "Human direction 2026-10-16: prefer official originals and remove -2 duplicates and packages with no retained value.",
+    "retired_manager_id_prefix": "b70f3090-0d86-4467-99ab-f52c0d9efdc8",
+    "reason": "Undeployed duplicate of the Hermes TDD package; the active test-driven-development is the official Addy Osmani package and Hermes ships its own.",
+    "method": "Original Manager undeploy where deployed, then skills remove --yes after dry-run.",
+    "current_status": "Retired; not an active package or automatic recovery candidate.",
+    "complete_source_retained_at_commit": "976f33c992f21948ec95ed7389547c499f758d00"
   }
 }
