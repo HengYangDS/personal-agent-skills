@@ -68,5 +68,15 @@
       }
     ],
     "recipe": "Restore the recorded complete native snapshot in an owned isolated recovery; bind the content-identical original local directory without sync and verify the same ID, then restore the original import-type snapshot and reindex. Verify source ref, complete body, choices and modes. No whole live-library overwrite, force, database edit or user-runtime reset."
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/NousResearch/hermes-agent.git",
+      "subpath": "skills/productivity/airtable",
+      "branch": "v0.22.2"
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
   }
 }

@@ -462,5 +462,15 @@
       }
     ],
     "recipe": "In an unexposed owned fixture restore original snapshot, bind identical original local source without sync, restore original import-type snapshot and native reindex. Verify exact original ID, source ref/type, complete content/modes and choices. Never restore the whole live library or force."
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/NousResearch/hermes-agent.git",
+      "subpath": "skills/creative/manim-video",
+      "branch": "v0.22.2"
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
   }
 }

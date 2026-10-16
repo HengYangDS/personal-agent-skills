@@ -94,5 +94,15 @@
     "fixture_complete_snapshot": "sm-v-20261012-192011-375e14d",
     "recipe": "In an unexposed owned fixture restore the original snapshot, bind byte-identical predecessor source natively without sync, restore import metadata and reindex; verify exact original ID/name/type/ref/body/modes and choices. For the full replacement restore its snapshot and bind byte-identical maintained source, then reindex. Local/import absolute refs are not portable snapshot fields; no database writes.",
     "temporary_snapshot_consumer": "This changed-batch same-ID rollback and post-Git source recovery; fixture snapshots become disposable only after complete durable acceptance and exact fixture-ID retirement."
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/huggingface/skills.git",
+      "subpath": "skills/hf-cli",
+      "branch": null
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
   }
 }
