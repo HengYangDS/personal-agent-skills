@@ -13,9 +13,12 @@ the native integration is disabled. Current counts are 277 package IDs and 686
 explicit deployment pairs. All package sources, tags, presets and every other
 Agent selection are retained; 3,743 complete package file/directory/link
 manifest entries preserve hashes, modes and owners. The exact Kimi Skill root
-and former Multica compatibility alias are absent. Program, account/configuration
-and private-state deletion remain with the separate Hermes/Fleet owner; this
-Skills transaction does not claim them.
+and former Multica compatibility alias are absent. After the separate
+Hermes/Fleet retirement, Root now also verifies the Kimi executable, Homebrew
+installation root and native home are absent; a fresh login shell cannot resolve
+`kimi`, and original Manager reports it uninstalled and disabled. The private
+state/process/cache deletion remains the owning task's evidence, not a
+credential-store read by this Skills transaction.
 
 The recovery map removes only these 51 Kimi target choices, retires the exact
 obsolete alias recipe and preserves every other existing recovery value.
@@ -29,6 +32,13 @@ The nine concurrent Diagram Design leaves are unchanged and were not included
 in this selective record. Original device-local backup identity is preserved.
 The [same native organization owner](skill-stack-doctor/native-task-category-organization-20261016.json#native_20261016_Kimi_consumer_retirement)
 retains the complete preimages, native results and precise remaining limits.
+The source delivery `d5b55a35590ae91d51614bd6a8c593b0aa0fd092` has
+all 7,559 remote tree entries and three complete changed bodies independently
+equal, with valid local/forge signatures. Its exact caller-owned scratch is
+removed: 78 regular files release 47,861,888 bytes. All unique failed outputs
+remain complete in the existing owner; successful source raw readbacks remain
+reproducible from their verified immutable Git blobs. The source packages and
+other consumers are unchanged before and after cleanup.
 
 Original Cua now verifies the 14 task categories, the exact Hindsight search and
 the eight-entry architecture filter. The temporary search is restored to the
