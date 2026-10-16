@@ -7,6 +7,51 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+On 16 October, the two exact remote backup bodies previously held by TLS
+failures are now fully read and byte-equal to native snapshot
+`c6c6d936760bbe854bbe4db94e4eb4066464b5a7`: the PDF source metadata is 355
+bytes and `deployment-targets.json` is 539,700 bytes. The
+[complete original body receipt](skill-stack-doctor/native-hermes-document-stable-source-20261015.json#native_20261016_original_complete_remote_bodies)
+closes this publication gap without changing the library, native backup identity,
+document packages, selections or any user session.
+
+Current original Manager 1.42.0 lists 277 IDs and 737 explicit deployment pairs.
+The one-row difference from the prior checkpoint is `remembering-conversations`
+(`960e52c2-690f-45a4-994f-613fd29457f7`): its exact native reader now refuses
+lookup, and the central package plus Cursor/shared references are absent.
+The current MEMORY owner reports intentional native Episodic retirement; Root
+does not independently claim its broader process, private-data or remote cleanup.
+The old recovery map and staged library deletions remain with that writer rather
+than being restored or committed by Root.
+
+Original Peekaboo 4.9.3 reaches the already-running exact Manager window, but
+returns application-partial, non-actionable semantics; exact capture refuses
+because the macOS GUI session is locked. Manager full-body GUI acceptance stays
+open. No window input, launch, unlock, permission change or foreground action is
+dispatched, and the empty capture scratch is removed. The
+[current native GUI receipt](claude-native-evidence-review-20261005.json#native_20261016_Manager_GUI_and_Hermes_official_boundary)
+also preserves the accidentally repeated capture-only call as a caller mistake.
+
+[Manager Issue 535](https://github.com/xingkongliang/skills-manager/issues/535#issuecomment-6207514295)
+is now closed as `not_planned`: the maintainer intentionally leaves Hermes
+configuration and refresh with Hermes. This is an explicit native ownership
+boundary, not implemented Desktop refresh. Original central-symlink preservation
+[PR 565](https://github.com/xingkongliang/skills-manager/pull/565) is merged but
+not in installed stable 1.42.0; it does not qualify live central-self rollback.
+Hermes remains its sole configuration/UI writer; no closed consumer trial is
+reopened solely because an issue closed.
+
+Original MCPHub latest stable is 1.1.4. Its owner-environment source blob is
+unchanged from 1.1.1, and the complete 549-file original npm archive retains
+the administrator/ownerless `process.env` inheritance. Only the hub's credential
+encryption key is removed before stdio construction. The
+[current source and published-package decision](agents-installed-2026-09-30.json#native_20261016_MCPHub_latest_stable_boundary)
+therefore keeps global primary/takeover deferred under the existing exposure
+contract. No dependencies, service, credential, client binding or vendor patch
+are installed; existing MCPorter and native service/client owners remain.
+Current-version runtime, GUI marketplace and consent/lifecycle remain unproved.
+The full eight-outcome goal is still active.
+
 The original Claude writing task's selected-source prerequisite is now
 qualified on 16 October. Two caller mistakes, not a demonstrated publisher
 defect, explained the current failures: a test-only deny named a legacy alias
@@ -1531,10 +1576,14 @@ before any selection transaction; do not substitute a TUI command or recreate
 the user-cleared session. Advance independent supported RepoWise work while
 holding only this dependent consumer journey.
 
-[Manager Issue 535](https://github.com/xingkongliang/skills-manager/issues/535)
-records the original integration gap. It is not implemented support.
-Changed supported control or official release evidence is the reopening
-condition; the existing issue review remains 16 October UTC.
+[Manager Issue 535](https://github.com/xingkongliang/skills-manager/issues/535#issuecomment-6207514295)
+was closed on 16 October as `not_planned`. The maintainer confirms that Manager
+does not write `skills.external_dirs`; Hermes owns exact reference reconciliation
+and its supported refresh. The documented TUI command is not current Desktop
+acceptance. Receive materially changed supported Hermes lifecycle evidence
+before any affected live selection transaction; do not wait for Manager to add
+an integration it has explicitly declined. Review the existing Hermes-owner
+boundary at the next safe active-work point on 16 October UTC.
 Frozen GUI `noWindowsAvailable`, REST 401 and ineffective `/help` routes are not
 retried unchanged. `/reload-mcp` has whole-profile/session/cache effects and
 requires its real consent boundary; do not silently execute it.
@@ -1542,7 +1591,7 @@ requires its real consent boundary; do not silently execute it.
 Root owns the separate Manager GUI readback. Recheck the exact App after it
 is naturally opened or an official non-focusing cold-start contract qualifies,
 then read the two selected complete bodies and restore the observed original
-view through the supported background route. Review on 12 October UTC at a
+view through the supported background route. Review on 16 October UTC at a
 safe active-work boundary; no foreground launch or unchanged refusal replay.
 On the current 12 October native Cua attempt, the exact installed Manager
 `com.agentskills.desktop` 1.41.0 was running at PID 65086, but app selection
@@ -1765,8 +1814,14 @@ configuration or Skill fixture; native connector visibility is not model use.
 ToolHive must remain retired. Root reconciles this exact latest instruction and
 the already installed native MCP surfaces against the existing required GUI,
 marketplace and lifecycle contract; no replacement installation is implied.
-The next decision uses the complete existing native MCPorter/Explorer consumer
-evidence and the named MCPHub security boundary, reviewed 16 October UTC.
+The next decision uses the complete existing native MCPorter consumer evidence
+and the named MCPHub security boundary. Original latest stable 1.1.4 retains
+the same owner-environment source blob and the packaged stdio inheritance;
+this is a source/published-package decision, not a repeated runtime trial or
+new vulnerability claim. Preserve existing native service/client owners and
+hold global MCPHub promotion until a materially changed official supported
+isolation and takeover journey qualifies. Review changed evidence at the next
+safe active-work boundary on 16 October UTC.
 Qualify a supported complete source selector and complete embedding path before
 another affected generation; no source patch, fake export, second index or
 page-reader wrapper. Preserve the exact public outputs and private recovery
@@ -2960,7 +3015,7 @@ Skills Manager remains the Skills primary. The human's 15 October ToolHive retir
 | Skills backup      | [jiweiyeah/Skills-Manager 2.2.0](https://github.com/jiweiyeah/Skills-Manager/releases/tag/v2.2.0)               | Named local-link candidate, not global installation or ready takeover. Its original package/read/withdrawal test passed; broad adoption and companion-selection behavior failed. Source/pin/selection migration, GUI agreement, trustworthy supported installation and full takeover remain unqualified. Do not bypass quarantine/signing.                                                                                                                                                                                                                                                                                                        |
 | MCP current owners | Installed MCPorter 0.14.3 plus the affected native service/client owners                                        | Preserve the existing operating surfaces. Current installation and selected native reads do not yet qualify a unified GUI/marketplace, identity/consent and warm-lifecycle replacement. Do not promote MCPHub or install another manager without repairing the exact remaining requirement.                                                                                                                                                                                                                                                                                                                                                       |
 | MCP retired        | [ToolHive Studio](https://github.com/stacklok/toolhive-studio)                                                  | Deliberately retired by the human on 15 October. Historical Studio 0.40.1 / shipped thv 0.50.0 receipts remain dated evidence, not a current primary or restoration obligation. Exact current App/Homebrew/PATH/process metadata is absent. Keep it retired.                                                                                                                                                                                                                                                                                                                                                                                      |
-| MCP backup         | [samanhappy/mcphub 1.1.1](https://github.com/samanhappy/mcphub/releases/tag/v1.1.1)                             | Current isolated owner/buffer controls passed, but admin/ownerless children inherit management secrets. Not installed globally or ready unrestricted takeover. Secure listening, persistent credentials and actual configured consent/lifecycle remain unqualified. Old 1.1.0 lifecycle evidence is dated, not 1.1.1 acceptance.                                                                                                                                                                                                                                                                                                                  |
+| MCP backup         | [samanhappy/mcphub 1.1.4](https://github.com/samanhappy/mcphub/releases/tag/v1.1.4)                             | Latest stable source and complete original 549-file npm package are verified; its owner-environment blob is unchanged from 1.1.1. Administrator/ownerless stdio inheritance still fails the workstation isolation contract. Not globally installed or ready takeover. Current runtime, GUI marketplace, secure persistent secrets and configured consent/lifecycle remain unqualified; earlier 1.1.0/1.1.1 runtime evidence stays dated.                                                                                                                                                                                                          |
 
 SkillsGate is retired. Vercel `skills` complements discovery/acquisition, not GUI management; SkillKit is not the selected replacement. cc-skills and SkillOpt remain deferred; SkillAlchemy is not installed. MCPHub was not excluded: it is the named MCP backup with the explicit defect above. 1MCP failed actual connected withdrawal, MCPManager lacked the demonstrated manager operations, and the other organization/container/proxy candidates have distinct unqualified exposure. Retain the complete original comparisons instead of shopping for another framework without a required failure.
 
