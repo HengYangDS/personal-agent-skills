@@ -214,5 +214,23 @@
     "identity_caller_correction": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/memory-curator-source-task-review-2026-09-27/current-full-source-fit-20261002/current-v0_25_1-full-source-identity-acceptance.json",
     "actual_memory_mutations_or_model_calls": 0,
     "limits": "Complete-source/read/helper/lifecycle acceptance is not model superiority, natural triggering, whole-store secret safety, existing-session reload, GUI or offsite recovery."
+  },
+  "maintenance_2026_10_16": {
+    "observed_at_utc": "2026-10-16T07:56:01+00:00",
+    "reason": "Episodic Memory was retired on 2026-10-16. The host adaptation no longer names it as historical retrieval; a past conversation is read from its harness's own transcripts.",
+    "retirement_record": "agent-memory docs/acceptance.md#episodic-memory-retirement-2026-10-16",
+    "previous_entry_sha256": "bc70281785febdcbacf5477fa97cef711c0dc02c822c8767964e755e154dd007",
+    "entry_sha256": "9c45a120bac701c7776028a224551afa58b0be5b5c9d946b55727ec4775aa9b9",
+    "entry_bytes": 21435,
+    "entry_mode": 420,
+    "base_host_patch_unchanged": "provenance/memory-curator/complete-native-host-adaptation.patch",
+    "incremental_host_patch": "provenance/memory-curator/episodic-retirement-20261016.patch",
+    "incremental_host_patch_sha256": "9678e40f6434d7ee19317244d6a5feda8dbc4aab97c8fdbb897ff111fb285bb2",
+    "reproduction": "upstream-complete-20261002 plus the unchanged 10-02 host patch reproduces previous_entry_sha256; the incremental patch then reproduces entry_sha256.",
+    "other_package_files_unchanged": true,
+    "native_ID": "1b599790-7325-42fa-9054-ac2be8b0057a",
+    "selected_consumers": [
+      "codex"
+    ]
   }
 }

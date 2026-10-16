@@ -132,5 +132,18 @@
     "controls": "Use exact existing source/URI/identity; no credential/internal-reasoning import, new index/collector, unapproved deletion or current-state inference from old records. Collection/deletion requires scoped native preview/readback.",
     "scope": "Current full instruction privacy/effect assessment, not proof of memory/service authorization.",
     "observed_at_utc": "2026-09-30T18:22:41.124430+00:00"
+  },
+  "maintenance_2026_10_16": {
+    "observed_at_utc": "2026-10-16T07:56:01+00:00",
+    "reason": "Episodic Memory was retired on 2026-10-16. The source table and retrieval step 3 now route past-conversation questions to Claude Code's native session search, rg -z over ~/.codex/sessions and ~/.codex/archived_sessions, and the cold export of transcripts whose sources were already gone.",
+    "retirement_record": "agent-memory docs/acceptance.md#episodic-memory-retirement-2026-10-16",
+    "previous_entry_sha256": "a2d855c560f8311d0b44d50cdb5cdfab2467d5c38134e3d9a115bb03e68052a1",
+    "files_sha256": {
+      "SKILL.md": "5410610c0f9c5c58fd1cad02494033f173d1bb65da41e9616ee1eb88243504c8"
+    },
+    "entry_bytes": 4644,
+    "entry_mode": 420,
+    "manager_skill_id": "acc4beb2-4039-47ef-9284-c0fc67a8d300",
+    "consumer": "codex"
   }
 }
