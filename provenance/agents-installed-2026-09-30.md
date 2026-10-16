@@ -7,7 +7,62 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-At 22:13 UTC on 16 October (17 October Asia/Shanghai), the existing goal remains active.
+At 23:43 UTC on 16 October (17 October Asia/Shanghai), the two bounded original
+MCP-manager candidates do not qualify a new primary. MCP Linker 2.7.0 is the
+stronger configuration-GUI and official-registry alternative, but its current
+free writes cover Claude Desktop and Cursor only. The official release requires
+Plus for Hermes and Pro for Claude Code/Codex; Homebrew still offers 2.6.1.
+No entitlement, purchase, stale-version installation or license bypass is inferred.
+
+MCP Bundler 1.0 build 27 is rejected for the requested complete MCP-manager role,
+not as an unsafe or useless product. Its documented marketplace manages Skills,
+not MCP servers; the complete 223-entry original source tree does not establish
+the required MCP registry or per-client argument consent. The original stable
+Homebrew archive is 13,859,315 bytes at SHA256
+`304a07eb6a5dca7f854839cd40b0e1beb02ec8bb2a78abe9267da2781fd4c7c1`.
+All 162 native app objects agree with the archive; the remaining 231 ZIP
+identities are AppleDouble sidecars handled by original `ditto`. Deep strict
+code-signature verification and original Gatekeeper assessment pass for
+Developer ID `VXRLZNZH2E`. The app was never installed or executed.
+Signature and source review do not prove licensing, no-Skills-sync behavior,
+actual calls, OAuth, consent or retained-connection lifecycle. The inspected
+capability-discovery source merges parent environment; no secret-bearing child
+was executed and no production credential leak is claimed.
+
+Keep original MCPorter 0.15.0 and the existing native service/client owners.
+MCPHub 1.1.5 remains the named broader GUI/marketplace backup with its unchanged
+child-isolation hold, not ready takeover. The unified MCP GUI/catalog, effective
+identity/argument consent and warm lifecycle remain required and unproved.
+The [complete bounded decisions and original artifact evidence](agents-installed-2026-09-30.json#native_20261017_MCP_GUI_finalist_admission_and_exact_retirement)
+preserve the official releases, source bodies, ZIP manifest, signature results
+and rejected paths. No second Skills owner, vendor patch, model, credential,
+Agent lifecycle or user-window change occurred.
+
+Original native listings and all complete package files still match their
+accepted preimages: 262 rows, 688 explicit deployment pairs, 56 Agent records,
+2,725 regular files and one runtime symlink retain bytes, modes, ownership and
+identities. The human-confirmed `humanizer-2` deletion remains; the selected
+English Humanizer is unchanged. New peer commentary reports further software,
+MEMORY-source and ETHOS-lane work, not terminal acceptance for this goal.
+
+The next strategy is to close this exact evidence/publication/cleanup batch,
+then advance independent useful-consumer and task-artifact acceptance at their
+existing owners. Reopen a finalist only for a material supported contract change
+or an explicit licensed-client decision; do not repeat unchanged source or failed
+runtime trials. This is an active-work checkpoint, not a scheduler.
+
+The original formatter fix/check/second pass preserves every declared input;
+the unchanged 20-regression contract is reused, and no publisher Skill is formatted.
+Original changed staged Gitleaks reports zero findings without exceptions;
+this is not a clean full-history/carrier claim. All 58 complete public records
+remain in the existing evidence carrier. Original Homebrew scrubs the one
+uninstalled 13,859,315-byte archive and cache alias. Exact no-follow retirement
+removes 145 qualified regular files, six package symlinks and 71 proved-empty
+directories, releasing 51,942,837 logical regular bytes. The exact stage is absent,
+its original parent remains empty and unchanged, and both candidates remain
+uninstalled. Signed publication and independent remote readback remain next.
+
+At the preceding 22:13 UTC checkpoint on 16 October, the existing goal remained active.
 The human confirms deletion of the undeployed duplicate `humanizer-2`; original Manager listing
 still omits it. The existing English Humanizer retains ID `b0c2af1d-a465-42e4-bb07-cce0e36918cf`
 and its Claude, Codex and Hermes selections. No package is reinstalled or withdrawn.
@@ -2213,6 +2268,9 @@ configuration or Skill fixture; native connector visibility is not model use.
 ToolHive must remain retired. Root reconciles this exact latest instruction and
 the already installed native MCP surfaces against the existing required GUI,
 marketplace and lifecycle contract; no replacement installation is implied.
+
+The bounded MCP Linker/Bundler admission decision is now [source and artifact evidence](agents-installed-2026-09-30.json#native_20261017_MCP_GUI_finalist_admission_and_exact_retirement), not installed takeover. Linker remains the narrower licensed official-registry/configuration-GUI alternative; Bundler is rejected for the full required MCP-manager role. Root advances independent useful-consumer and task-artifact work after exact publication and stage retirement. Another source-only search or unchanged isolated trial does not satisfy GUI, argument consent or warm lifecycle; a materially changed supported contract or explicit licensed-client decision is required before reopening these candidates.
+
 The next decision uses the complete existing native MCPorter consumer evidence
 and the named MCPHub security boundary. Original latest stable 1.1.5 retains
 the same owner-environment source blob and the packaged stdio inheritance;
@@ -3425,6 +3483,8 @@ Skills Manager remains the Skills primary. The human's 15 October ToolHive retir
 | MCP backup         | [samanhappy/mcphub 1.1.5](https://github.com/samanhappy/mcphub/releases/tag/v1.1.5)                             | Current stable source and complete original 549-file npm manifest are verified. Twelve matched complete original group-module cases accept the changed removal notification only; dependency doubles are not connected-client acceptance. The owner-environment and MCP service bodies remain unchanged from 1.1.4; administrator/ownerless stdio inheritance still misses the workstation isolation contract. Not globally installed or ready takeover. Current runtime, GUI marketplace, secure persistent secrets and consent/lifecycle remain unqualified.                                                                                    |
 
 SkillsGate is retired. Vercel `skills` complements discovery/acquisition, not GUI management; SkillKit is not the selected replacement. cc-skills and SkillOpt remain deferred; SkillAlchemy is not installed. MCPHub was not excluded: it is the named MCP backup with the explicit defect above. 1MCP failed actual connected withdrawal, MCPManager lacked the demonstrated manager operations, and the other organization/container/proxy candidates have distinct unqualified exposure. Retain the complete original comparisons instead of shopping for another framework without a required failure.
+
+MCP Linker 2.7.0 is the named narrower configuration-GUI alternative: the current official registry is documented, but Claude Code/Codex writes require Pro and Hermes requires Plus. Homebrew 2.6.1 is not the latest stable; no purchase or stale cask is installed. MCP Bundler 1.0 build 27 is rejected for the full MCP-manager role because its documented/source marketplace is for Skills and actual per-client consent/takeover is unproved. Its original signature and archive acceptance does not qualify runtime use. The [bounded original-source and artifact decision](agents-installed-2026-09-30.json#native_20261017_MCP_GUI_finalist_admission_and_exact_retirement) retains the complete evidence and exact scope. Neither replaces the existing native owners or the conditional MCPHub backup.
 
 ### Switching, iteration and closeout
 
