@@ -1224,11 +1224,4950 @@
     }
   ],
   "housekeeping": {
-    "status": "pending source publication and holder-qualified exact cleanup",
+    "status": "exact no-follow cleanup completed",
+    "at_utc": "2026-10-16T16:49:21.294546+00:00",
     "exact_owned_work": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-fireworks-tech-graph",
-    "generated_private_config_stores": "Metadata-only; never hashed/read/exported in the public proof, exact owned files removed after native query closure.",
-    "durable_consumer": "/Users/yheng/projects/personal-agent-skills/provenance/fireworks-tech-graph/lineage.json",
-    "source_bundle_retention": "Official complete package now consumed in native central library and verified remote Git; staged source and ZIP disposable only after this proof is signed/published."
+    "parent": "/Users/yheng/projects/personal-agent-skills/build/runtime/work",
+    "parent_inode": 3212766736,
+    "root_inode": 3515885058,
+    "root_mode": 493,
+    "holder_check": {
+      "argv": [
+        "lsof",
+        "-nP",
+        "+D",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/20261016-fireworks-tech-graph"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    "regular_files": 529,
+    "link_count": 1,
+    "directories": [
+      {
+        "path": "acceptance",
+        "mode": 493,
+        "inode": 3515958242,
+        "device": 16777230
+      },
+      {
+        "path": "claude-native-config",
+        "mode": 493,
+        "inode": 3516804740,
+        "device": 16777230
+      },
+      {
+        "path": "claude-native-config/backups",
+        "mode": 493,
+        "inode": 3516861555,
+        "device": 16777230
+      },
+      {
+        "path": "claude-native-config/sessions",
+        "mode": 448,
+        "inode": 3516861685,
+        "device": 16777230
+      },
+      {
+        "path": "claude-native-config/skills",
+        "mode": 493,
+        "inode": 3516804741,
+        "device": 16777230
+      },
+      {
+        "path": "codex-schema",
+        "mode": 493,
+        "inode": 3515958254,
+        "device": 16777230
+      },
+      {
+        "path": "codex-schema/v1",
+        "mode": 493,
+        "inode": 3515958292,
+        "device": 16777230
+      },
+      {
+        "path": "codex-schema/v2",
+        "mode": 493,
+        "inode": 3515958295,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph",
+        "mode": 493,
+        "inode": 3515903373,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/agents",
+        "mode": 493,
+        "inode": 3515903380,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/assets",
+        "mode": 493,
+        "inode": 3515903382,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/assets/icons",
+        "mode": 493,
+        "inode": 3515903383,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/assets/icons/cloud",
+        "mode": 493,
+        "inode": 3515903384,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples",
+        "mode": 493,
+        "inode": 3515903386,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/docs",
+        "mode": 493,
+        "inode": 3515903414,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/docs/releases",
+        "mode": 493,
+        "inode": 3515903417,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/examples",
+        "mode": 493,
+        "inode": 3515903420,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures",
+        "mode": 493,
+        "inode": 3515903423,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/quality-baseline",
+        "mode": 493,
+        "inode": 3515903434,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/references",
+        "mode": 493,
+        "inode": 3515903449,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/schemas",
+        "mode": 493,
+        "inode": 3515903468,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/scripts",
+        "mode": 493,
+        "inode": 3515903473,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/templates",
+        "mode": 493,
+        "inode": 3515903490,
+        "device": 16777230
+      },
+      {
+        "path": "fireworks-tech-graph/tests",
+        "mode": 493,
+        "inode": 3515903501,
+        "device": 16777230
+      }
+    ],
+    "regular_bytes": 391542527,
+    "manifest": [
+      {
+        "path": "SHA256SUMS",
+        "mode": 420,
+        "inode": 3515885113,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 210,
+        "sha256": "52d9effcfbba72b99cbf506a6f1645bd2c00c471f0a5ac24ce521d9d7b70b3ea"
+      },
+      {
+        "path": "acceptance/broken-marker.svg",
+        "mode": 420,
+        "inode": 3515958732,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 16186,
+        "sha256": "b1449b20b8048dbe76b1b1f557971976343551fb9385dcd980bc033365aec22e"
+      },
+      {
+        "path": "acceptance/installed-native-export.stderr",
+        "mode": 420,
+        "inode": 3517968368,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "acceptance/installed-native-export.stdout",
+        "mode": 420,
+        "inode": 3517968367,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1361,
+        "sha256": "5942017148d6202678c1f4adb1ace21aa2cf88d762ec72719aa3fb07c76388f9"
+      },
+      {
+        "path": "acceptance/installed-native-render.stderr",
+        "mode": 420,
+        "inode": 3517967564,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "acceptance/installed-native-render.stdout",
+        "mode": 420,
+        "inode": 3517967563,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 294,
+        "sha256": "5859710c07874c95009aa888d9951579d809df079e65c0a1447b3741f11eec65"
+      },
+      {
+        "path": "acceptance/installed-native-report.json",
+        "mode": 420,
+        "inode": 3517968366,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5154,
+        "sha256": "a32ffe2394b621512f1c5dd666e797f20ad7feaf09f4dffc7f7b2cab6460b05c"
+      },
+      {
+        "path": "acceptance/installed-native.png",
+        "mode": 420,
+        "inode": 3517968420,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 168321,
+        "sha256": "d6df277eb3bd5f5120c6ae727149339b52f0edff4fae6354e8bb0114726fb228"
+      },
+      {
+        "path": "acceptance/installed-native.svg",
+        "mode": 420,
+        "inode": 3517968365,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 16178,
+        "sha256": "66ac5563b045456e81b47769c6759f0902115ee94d873555a8dad619a6aeaa7a"
+      },
+      {
+        "path": "acceptance/marker-refusal.json",
+        "mode": 420,
+        "inode": 3515958735,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 637,
+        "sha256": "a35dca79db8c0fc826851305e4b766476c6687d385960ffd2d635bac054950b0"
+      },
+      {
+        "path": "acceptance/render-report.json",
+        "mode": 420,
+        "inode": 3515958576,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5154,
+        "sha256": "a32ffe2394b621512f1c5dd666e797f20ad7feaf09f4dffc7f7b2cab6460b05c"
+      },
+      {
+        "path": "acceptance/skills-supply-chain.json",
+        "mode": 420,
+        "inode": 3515958243,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4369,
+        "sha256": "cf44218cc883cc4d515efeb931dd17239d6b9265152bb8549eb81d11d1434de5"
+      },
+      {
+        "path": "acceptance/skills-supply-chain.png",
+        "mode": 420,
+        "inode": 3515958727,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 168321,
+        "sha256": "d6df277eb3bd5f5120c6ae727149339b52f0edff4fae6354e8bb0114726fb228"
+      },
+      {
+        "path": "acceptance/skills-supply-chain.svg",
+        "mode": 420,
+        "inode": 3515958575,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 16178,
+        "sha256": "66ac5563b045456e81b47769c6759f0902115ee94d873555a8dad619a6aeaa7a"
+      },
+      {
+        "path": "acceptance/unknown-node-refusal.json",
+        "mode": 420,
+        "inode": 3515958731,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 688,
+        "sha256": "efbbbb9cf001db9615f24faf42d2d5785fcc3110c9627028ff181b56496b1d44"
+      },
+      {
+        "path": "acceptance/unknown-node.json",
+        "mode": 420,
+        "inode": 3515958244,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4379,
+        "sha256": "72074fdc3ed76111833840cc627ee70e8dd074bd945e75658d87a388ac899b23"
+      },
+      {
+        "path": "acceptance/validate-json.json",
+        "mode": 420,
+        "inode": 3515958693,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 829,
+        "sha256": "ff8981aa79cb4d623e14f0cd140598c0e8a8362a590ab430ed3fddc1fb88c1e0"
+      },
+      {
+        "path": "acceptance/validate-svg-and-export.json",
+        "mode": 420,
+        "inode": 3515958728,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2057,
+        "sha256": "175f7dadf31eb019c7cf3caa29454912f1c0ddcfda04e85bfe63429e1a7e8bee"
+      },
+      {
+        "path": "claude-native-config/.claude.json",
+        "mode": 384,
+        "inode": 3516862030,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 852,
+        "private_generated_state_metadata_only": true
+      },
+      {
+        "path": "claude-native-config/backups/.claude.json.backup.1792167206698",
+        "mode": 384,
+        "inode": 3516861556,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 84,
+        "private_generated_state_metadata_only": true
+      },
+      {
+        "path": "claude-native-config/skills/fireworks-tech-graph",
+        "mode": 493,
+        "inode": 3516804742,
+        "device": 16777230,
+        "type": "symlink",
+        "target": "/Users/yheng/.claude/skills/fireworks-tech-graph"
+      },
+      {
+        "path": "codex-debug-prompt-input.json",
+        "mode": 420,
+        "inode": 3516624591,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 74105,
+        "sha256": "e3a33afa7df4cae3898bdc6e6fcf7bd23ad5c6fcecd0c52ad83464a869f07a9b"
+      },
+      {
+        "path": "codex-debug-prompt-input.stderr",
+        "mode": 420,
+        "inode": 3516624592,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "codex-schema/ApplyPatchApprovalParams.json",
+        "mode": 420,
+        "inode": 3515958255,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2657,
+        "sha256": "179d91081c3c84d0f79fc544a3d6d423f280c0f9d93512cdd0344c80e09b99a3"
+      },
+      {
+        "path": "codex-schema/ApplyPatchApprovalResponse.json",
+        "mode": 420,
+        "inode": 3515958256,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4278,
+        "sha256": "a5e145b4794ea91da6eb478626fac96bbbd4485c3399fabd1c9972d53d2d9010"
+      },
+      {
+        "path": "codex-schema/AttestationGenerateParams.json",
+        "mode": 420,
+        "inode": 3515958257,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 118,
+        "sha256": "b85df8f169cfbca98724df3a5f7550fc4649fa69b23f5160aafdb52e027133a8"
+      },
+      {
+        "path": "codex-schema/AttestationGenerateResponse.json",
+        "mode": 420,
+        "inode": 3515958258,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 277,
+        "sha256": "2eb86b2a37bca01a8cb5d0822f28cf13d46dd106c8b1d38e7ba097e436b5ab30"
+      },
+      {
+        "path": "codex-schema/ChatgptAuthTokensRefreshParams.json",
+        "mode": 420,
+        "inode": 3515958259,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 971,
+        "sha256": "03b7a734b8b3180d9cb477b33564385d29b22a2528165a614891f13849060503"
+      },
+      {
+        "path": "codex-schema/ChatgptAuthTokensRefreshResponse.json",
+        "mode": 420,
+        "inode": 3515958260,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 406,
+        "sha256": "06d6b30436fc962d80b5d7920f8f323de12a052214d9148c5f0dfbaedd5eec6c"
+      },
+      {
+        "path": "codex-schema/ClientNotification.json",
+        "mode": 420,
+        "inode": 3515958261,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 431,
+        "sha256": "706cf248d75027c84a3c63348d0ed507182e8eba40069dd17541793de029145a"
+      },
+      {
+        "path": "codex-schema/ClientRequest.json",
+        "mode": 420,
+        "inode": 3515958262,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 215097,
+        "sha256": "6b10888f163f569922d42c41e94a98b4261258abc7581c14eca867c3b125dc6f"
+      },
+      {
+        "path": "codex-schema/CommandExecutionRequestApprovalParams.json",
+        "mode": 420,
+        "inode": 3515958263,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 15559,
+        "sha256": "16a71816c2d66e319c2c4aa83dd636dfdc43c61e72b6d5475e421ce08d8e6558"
+      },
+      {
+        "path": "codex-schema/CommandExecutionRequestApprovalResponse.json",
+        "mode": 420,
+        "inode": 3515958264,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3202,
+        "sha256": "6d0767113e22f311381809b6b236b0dde2b99b01992879c26bf7b1ea0e003cb7"
+      },
+      {
+        "path": "codex-schema/DynamicToolCallParams.json",
+        "mode": 420,
+        "inode": 3515958265,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 519,
+        "sha256": "401bba20cfbd95762bef0467d840430c46be53369093ad9f26425ba757e34efc"
+      },
+      {
+        "path": "codex-schema/DynamicToolCallResponse.json",
+        "mode": 420,
+        "inode": 3515958266,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2010,
+        "sha256": "abb082cad67f11fcc98ba75f2eff75d7d1723af0c657655329b83ff160451a02"
+      },
+      {
+        "path": "codex-schema/ExecCommandApprovalParams.json",
+        "mode": 420,
+        "inode": 3515958267,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3768,
+        "sha256": "653116614df1aa5011c3cc399cf79bae6b9eb28c1d527df27275abf61ceb1365"
+      },
+      {
+        "path": "codex-schema/ExecCommandApprovalResponse.json",
+        "mode": 420,
+        "inode": 3515958268,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4279,
+        "sha256": "80dba6d9f28d19c57960db72340554c193624f014cd496714a0c7aabe1120046"
+      },
+      {
+        "path": "codex-schema/FileChangeRequestApprovalParams.json",
+        "mode": 420,
+        "inode": 3515958269,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 968,
+        "sha256": "13848b26814c286ad6425a20d01c1691c86790e1f9e2529399677a8a22fe0d18"
+      },
+      {
+        "path": "codex-schema/FileChangeRequestApprovalResponse.json",
+        "mode": 420,
+        "inode": 3515958270,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1158,
+        "sha256": "b95b03ee6be674e25cee2e863cc135a28620e1070addd2f34685aadee27cde08"
+      },
+      {
+        "path": "codex-schema/FuzzyFileSearchParams.json",
+        "mode": 420,
+        "inode": 3515958271,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 413,
+        "sha256": "0291dbb87a7c3d8ef7f7cdf8d5d61f929deabab8c0ea79f064da95984d7d5f4f"
+      },
+      {
+        "path": "codex-schema/FuzzyFileSearchResponse.json",
+        "mode": 420,
+        "inode": 3515958272,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1332,
+        "sha256": "4984c3dba591e240407c39531d41c6b499c4816017de70a3371c7d6fa2d0951f"
+      },
+      {
+        "path": "codex-schema/FuzzyFileSearchSessionCompletedNotification.json",
+        "mode": 420,
+        "inode": 3515958273,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 244,
+        "sha256": "d3af2e301142ac0cb2462d95b052162ff4f25d83f9c1b21e319d5ce9c860d401"
+      },
+      {
+        "path": "codex-schema/FuzzyFileSearchSessionUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958274,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1474,
+        "sha256": "b8626521028e0c68611c57d458f27dbc9bf8be542e804865ae0d14acd78cf2e6"
+      },
+      {
+        "path": "codex-schema/JSONRPCError.json",
+        "mode": 420,
+        "inode": 3515958275,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 893,
+        "sha256": "d7ea353d4875ae204625da5a00a1ecb5afc69101d5778b9acc253a49f8932992"
+      },
+      {
+        "path": "codex-schema/JSONRPCErrorError.json",
+        "mode": 420,
+        "inode": 3515958276,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 314,
+        "sha256": "12cc5cd5d9df9246defa609c472375020fe5250f3aeabd7d529076cecd9f541e"
+      },
+      {
+        "path": "codex-schema/JSONRPCMessage.json",
+        "mode": 420,
+        "inode": 3515958277,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2888,
+        "sha256": "6da4cc373a7ccd01f5608ad4496eeb4d44b6a9b0d3158e85ed66b59f3c0b5114"
+      },
+      {
+        "path": "codex-schema/JSONRPCNotification.json",
+        "mode": 420,
+        "inode": 3515958278,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 303,
+        "sha256": "c2b43f26880db331393fe09f34bdd76dfeb4dc30d8418d1c26e18db166d6c8c8"
+      },
+      {
+        "path": "codex-schema/JSONRPCRequest.json",
+        "mode": 420,
+        "inode": 3515958279,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1093,
+        "sha256": "31bd6f360b2dd8a7ceaf682708105d40d38cb0b9d0821357a04da67028438f73"
+      },
+      {
+        "path": "codex-schema/JSONRPCResponse.json",
+        "mode": 420,
+        "inode": 3515958280,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 520,
+        "sha256": "4796738c04c74288213a08fb8d820c7b4df19e0977cdcd35b65ffcb43cfc93ab"
+      },
+      {
+        "path": "codex-schema/McpServerElicitationRequestParams.json",
+        "mode": 420,
+        "inode": 3515958281,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 13636,
+        "sha256": "5cbeb6bc702d2efa076da4c1dfb00672c970c1bad747031eb880b9ab907815c0"
+      },
+      {
+        "path": "codex-schema/McpServerElicitationRequestResponse.json",
+        "mode": 420,
+        "inode": 3515958282,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 741,
+        "sha256": "792a012fdfe53ac211575a6c37ffbd492be848d15cb313d1bb4b534ade1f54ac"
+      },
+      {
+        "path": "codex-schema/PermissionsRequestApprovalParams.json",
+        "mode": 420,
+        "inode": 3515958283,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 7286,
+        "sha256": "c11fbe632472ab0923aba5c0a53da3d6d86929bcd5c78e7c13c51c6b2db508ff"
+      },
+      {
+        "path": "codex-schema/PermissionsRequestApprovalResponse.json",
+        "mode": 420,
+        "inode": 3515958284,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 7068,
+        "sha256": "23f3f24e9dbf35db3e0b85703f0d934da5a1cff3cbb611fba8bcd41f3b4a04b0"
+      },
+      {
+        "path": "codex-schema/RequestId.json",
+        "mode": 420,
+        "inode": 3515958285,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 197,
+        "sha256": "9c72d59a306d827113020c6d31a14c326d55210d9bd6954f825196a52009f1c7"
+      },
+      {
+        "path": "codex-schema/ServerNotification.json",
+        "mode": 420,
+        "inode": 3515958286,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 212695,
+        "sha256": "8e719512bc26bb3871fcf7b378b79abf912d82787609c0ad418b71f179d0883f"
+      },
+      {
+        "path": "codex-schema/ServerRequest.json",
+        "mode": 420,
+        "inode": 3515958287,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 49887,
+        "sha256": "f339be472737a0003efa25fba2e6e6c9237e621cd065b6d6995c51256e9dc1fb"
+      },
+      {
+        "path": "codex-schema/ToolRequestUserInputParams.json",
+        "mode": 420,
+        "inode": 3515958288,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2143,
+        "sha256": "fda15b62e7446105b59c8ed85c908abed2a47db70653e57c92c47a2f204fa77a"
+      },
+      {
+        "path": "codex-schema/ToolRequestUserInputResponse.json",
+        "mode": 420,
+        "inode": 3515958289,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 793,
+        "sha256": "5073b245f741fa8ce62ec52e4dd1809b7831f9c4284c279a78abc9b171f8e3f2"
+      },
+      {
+        "path": "codex-schema/codex_app_server_protocol.schemas.json",
+        "mode": 420,
+        "inode": 3515958290,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 730500,
+        "sha256": "408e09849d5d4931992a4227a7f3eb80b15d24901f84aca0562e816634651a82"
+      },
+      {
+        "path": "codex-schema/codex_app_server_protocol.v2.schemas.json",
+        "mode": 420,
+        "inode": 3515958291,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 628192,
+        "sha256": "d204b96d8560d56600127423b89df9db471b3e22338e8809bb91d5a952998978"
+      },
+      {
+        "path": "codex-schema/v1/InitializeParams.json",
+        "mode": 420,
+        "inode": 3515958293,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2401,
+        "sha256": "b55124e7c0f36a1789396daa5578217a92be67f053903696236686e59f6f212e"
+      },
+      {
+        "path": "codex-schema/v1/InitializeResponse.json",
+        "mode": 420,
+        "inode": 3515958294,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1286,
+        "sha256": "62ad689c2cb6379913c1d72749cfd8de5089d35760214123518eb92eef11acc9"
+      },
+      {
+        "path": "codex-schema/v2/AccountLoginCompletedNotification.json",
+        "mode": 420,
+        "inode": 3515958296,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 720,
+        "sha256": "d81e8821fd5a4a9ad118dfc3506ea156d32dcb18da388b336501bbc6a5ccb4a6"
+      },
+      {
+        "path": "codex-schema/v2/AccountRateLimitsUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958297,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4772,
+        "sha256": "37326ef0364007be0c8f92bf5cd228941b513f87266edd566d694409b5aa5b8b"
+      },
+      {
+        "path": "codex-schema/v2/AccountUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958298,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2763,
+        "sha256": "268dba6977cc3adcced751a97367772a1e201a199c14f454741d851fe8bbacb1"
+      },
+      {
+        "path": "codex-schema/v2/AgentMessageDeltaNotification.json",
+        "mode": 420,
+        "inode": 3515958299,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 406,
+        "sha256": "996e6c0ea65e57bed5a00f410b94381fe5ebf804333e5d00c2b6e6d47e5c55f6"
+      },
+      {
+        "path": "codex-schema/v2/AppListUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958300,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5703,
+        "sha256": "2c67a3bc676309afdd0d6952ad454c2a040a3d4c09d38c8f63ca7fb632034cce"
+      },
+      {
+        "path": "codex-schema/v2/AppsInstalledParams.json",
+        "mode": 420,
+        "inode": 3515958301,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 570,
+        "sha256": "c2027510d5d041c2205349036f9c2bea10b20df309de5330beab9de8a9e50bdb"
+      },
+      {
+        "path": "codex-schema/v2/AppsInstalledResponse.json",
+        "mode": 420,
+        "inode": 3515958302,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1343,
+        "sha256": "d8ef8dd14dcba8aaaaaf2b0b80db90d66edf8f4ff422589b844ae2b0edcb46d4"
+      },
+      {
+        "path": "codex-schema/v2/AppsListParams.json",
+        "mode": 420,
+        "inode": 3515958303,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 904,
+        "sha256": "e880d0c24811118a2d3c2c7f0569a14aae5b12a31b0efe56809ccca8bbd85802"
+      },
+      {
+        "path": "codex-schema/v2/AppsListResponse.json",
+        "mode": 420,
+        "inode": 3515958304,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5888,
+        "sha256": "5811fda68d6274decfc11744ad72bbe93e601d8514549e94f361ba3131d1adeb"
+      },
+      {
+        "path": "codex-schema/v2/AppsReadParams.json",
+        "mode": 420,
+        "inode": 3515958305,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 823,
+        "sha256": "61e6a9d35515f3164a7f7e7a5b0c5ac92817c5a3b5d7fb27e9a704fe2935ddf7"
+      },
+      {
+        "path": "codex-schema/v2/AppsReadResponse.json",
+        "mode": 420,
+        "inode": 3515958306,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2443,
+        "sha256": "f3b73c2c31f16a2cff013c9682dfea48f26571f94002195c93ce10722a288791"
+      },
+      {
+        "path": "codex-schema/v2/AuthRecoveryNotification.json",
+        "mode": 420,
+        "inode": 3515958307,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 409,
+        "sha256": "c19238d43cf8bf610ea346afefc390b9ffa4f01e98ec6b42af0addf29d6cb7d5"
+      },
+      {
+        "path": "codex-schema/v2/CancelLoginAccountParams.json",
+        "mode": 420,
+        "inode": 3515958308,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 221,
+        "sha256": "a4570a7542b82b918f69199f1e214ef747151c678473a5af58c58b088fdf58b6"
+      },
+      {
+        "path": "codex-schema/v2/CancelLoginAccountResponse.json",
+        "mode": 420,
+        "inode": 3515958309,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 404,
+        "sha256": "06bc17624df01600fdc399d3c0f222f875c010d2d952c1d1191cb84de9b59014"
+      },
+      {
+        "path": "codex-schema/v2/CommandExecOutputDeltaNotification.json",
+        "mode": 420,
+        "inode": 3515958310,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1585,
+        "sha256": "28e74454b211ab677a256129e623fc5a2a29ce5394da1c69d3bc5136f7e37c57"
+      },
+      {
+        "path": "codex-schema/v2/CommandExecParams.json",
+        "mode": 420,
+        "inode": 3515958311,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 7397,
+        "sha256": "e4f20080b92c6199cf132941840c4bd0fb9a90e3fec197ceb0e1ce9084346e18"
+      },
+      {
+        "path": "codex-schema/v2/CommandExecResizeParams.json",
+        "mode": 420,
+        "inode": 3515958312,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1216,
+        "sha256": "b748fee19979d2c32ac17a460ccfdc761e125cc2939bc551945e1e2c2af34197"
+      },
+      {
+        "path": "codex-schema/v2/CommandExecResizeResponse.json",
+        "mode": 420,
+        "inode": 3515958313,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 188,
+        "sha256": "01da20d70957fa5b43cf41365c5fee4fb3a69927947a45f92866f9bcf0895d0f"
+      },
+      {
+        "path": "codex-schema/v2/CommandExecResponse.json",
+        "mode": 420,
+        "inode": 3515958314,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 699,
+        "sha256": "dec52d187121e8dd48124b47a4a8d8428ef3717b98b9200345bb404f73b62c9d"
+      },
+      {
+        "path": "codex-schema/v2/CommandExecTerminateParams.json",
+        "mode": 420,
+        "inode": 3515958315,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 404,
+        "sha256": "979ece7059c6713d0909ab1690daec27149510f4ea2ec10014600bfb1d631c97"
+      },
+      {
+        "path": "codex-schema/v2/CommandExecTerminateResponse.json",
+        "mode": 420,
+        "inode": 3515958316,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 194,
+        "sha256": "d46aa76d952bb3ac95d0bd64de609fb8a82efd98d9ee38264fe3673fd184ce5d"
+      },
+      {
+        "path": "codex-schema/v2/CommandExecWriteParams.json",
+        "mode": 420,
+        "inode": 3515958317,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 716,
+        "sha256": "3e8e849ce321c85987bbe96ce1f913df0047696a5207bc97dfa1409b0142eda8"
+      },
+      {
+        "path": "codex-schema/v2/CommandExecWriteResponse.json",
+        "mode": 420,
+        "inode": 3515958318,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 186,
+        "sha256": "22887250f84443b2a6f5fc6f9c46cf9e2af072ff631574340018c48771411571"
+      },
+      {
+        "path": "codex-schema/v2/CommandExecutionOutputDeltaNotification.json",
+        "mode": 420,
+        "inode": 3515958319,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 416,
+        "sha256": "841fa94098ddb63a71acf1bf5f9e3fac1b0491f4ed3fa8ef86f9a6ca1260b539"
+      },
+      {
+        "path": "codex-schema/v2/ConfigBatchWriteParams.json",
+        "mode": 420,
+        "inode": 3515958320,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1369,
+        "sha256": "d092c4412237735cdc9516b396ab1445f079e956cc10271be7c53f0d0e1e650e"
+      },
+      {
+        "path": "codex-schema/v2/ConfigReadParams.json",
+        "mode": 420,
+        "inode": 3515958321,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 495,
+        "sha256": "257c54a423b47c1d209ff1076765a1564d82322fd5161670fd489a2874de1bac"
+      },
+      {
+        "path": "codex-schema/v2/ConfigReadResponse.json",
+        "mode": 420,
+        "inode": 3515958322,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 28443,
+        "sha256": "69a32e3d84e16045802dff8abf01770d759ebc758965c3258a30ea4a93159fce"
+      },
+      {
+        "path": "codex-schema/v2/ConfigRequirementsReadResponse.json",
+        "mode": 420,
+        "inode": 3515958323,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 26388,
+        "sha256": "dd95f94ca4f89b87f63151c570c1b16a771cda9bb17445d6650a633eb55a9f05"
+      },
+      {
+        "path": "codex-schema/v2/ConfigValueWriteParams.json",
+        "mode": 420,
+        "inode": 3515958324,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 763,
+        "sha256": "b9032e35bf64d4628bfc72e22b58b71bbcf754aeb720a86eacb091e0137547c9"
+      },
+      {
+        "path": "codex-schema/v2/ConfigWarningNotification.json",
+        "mode": 420,
+        "inode": 3515958325,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1640,
+        "sha256": "533e713405b582cce4d772d0b4ebbc75e840f0fe71cedbb17c2c83da285a21d4"
+      },
+      {
+        "path": "codex-schema/v2/ConfigWriteResponse.json",
+        "mode": 420,
+        "inode": 3515958326,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 8685,
+        "sha256": "1d690287d9e8a0c552f664038d3810dfc3903ec8042eb2c0f772856414f59954"
+      },
+      {
+        "path": "codex-schema/v2/ConsumeAccountRateLimitResetCreditParams.json",
+        "mode": 420,
+        "inode": 3515958327,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 594,
+        "sha256": "ce36a9f59ce3b8138fccdca042538f723e93d0e34d08441e6846d3153ee0b291"
+      },
+      {
+        "path": "codex-schema/v2/ConsumeAccountRateLimitResetCreditResponse.json",
+        "mode": 420,
+        "inode": 3515958328,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1177,
+        "sha256": "6d4144c00dcb7f73be6ad24693ff7e539bad56064e4432f7f2bf8d20b3bab724"
+      },
+      {
+        "path": "codex-schema/v2/ContextCompactedNotification.json",
+        "mode": 420,
+        "inode": 3515958329,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 362,
+        "sha256": "c9f9a58ef680e09d568cff5f24b45895841e1cf138b650bae64dcf6c85f177af"
+      },
+      {
+        "path": "codex-schema/v2/DeprecationNoticeNotification.json",
+        "mode": 420,
+        "inode": 3515958330,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 457,
+        "sha256": "29fdb44fc0a09bfdc5c4924ff34e33679acc9201730fa4fe9be7ed1978af0b72"
+      },
+      {
+        "path": "codex-schema/v2/EnvironmentConnectionNotification.json",
+        "mode": 420,
+        "inode": 3515958331,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 306,
+        "sha256": "007e9a6ccae0003a56476bb7cdc9a097141e964c168e7ae43d213a763c93fb56"
+      },
+      {
+        "path": "codex-schema/v2/ErrorNotification.json",
+        "mode": 420,
+        "inode": 3515958332,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 7283,
+        "sha256": "63518d8faae38b8eb73518d59b113f77603d238dd0cf36260b4232f381f43f8c"
+      },
+      {
+        "path": "codex-schema/v2/ExperimentalFeatureEnablementSetParams.json",
+        "mode": 420,
+        "inode": 3515958333,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 509,
+        "sha256": "00aaf2ef719cc336e4d20eb26dd6158be1eb26161fb7647372804b80a02e3131"
+      },
+      {
+        "path": "codex-schema/v2/ExperimentalFeatureEnablementSetResponse.json",
+        "mode": 420,
+        "inode": 3515958334,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 386,
+        "sha256": "5ecd92ee95380d7cadc4c109091530aa71245e41b9f1b530a5e9d5c5c9eda95b"
+      },
+      {
+        "path": "codex-schema/v2/ExperimentalFeatureListParams.json",
+        "mode": 420,
+        "inode": 3515958335,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 827,
+        "sha256": "4db92977e59fea4125710babb4cd2128dc2cebef8292e3619d0844089e7fc1f5"
+      },
+      {
+        "path": "codex-schema/v2/ExperimentalFeatureListResponse.json",
+        "mode": 420,
+        "inode": 3515958336,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3066,
+        "sha256": "4084a25f32333b3f58eb5e9803a5983739b57f945c4e7e4002e85851622ce597"
+      },
+      {
+        "path": "codex-schema/v2/ExternalAgentConfigDetectParams.json",
+        "mode": 420,
+        "inode": 3515958337,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1414,
+        "sha256": "db6c6ea654efb4095dc745a1e65bee76d0d063b03f2bc3202b9077a1569211f8"
+      },
+      {
+        "path": "codex-schema/v2/ExternalAgentConfigDetectResponse.json",
+        "mode": 420,
+        "inode": 3515958338,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5240,
+        "sha256": "36c4173d5f30ebd04be3d40389c904bc4ecadfbb8e5d1dd46b9b589254f7e1d9"
+      },
+      {
+        "path": "codex-schema/v2/ExternalAgentConfigImportCompletedNotification.json",
+        "mode": 420,
+        "inode": 3515958339,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3025,
+        "sha256": "c54702d40c3a40bcb3e3e835d99860473831725acbd3576fc26d2d4fa3a7617a"
+      },
+      {
+        "path": "codex-schema/v2/ExternalAgentConfigImportHistoriesReadResponse.json",
+        "mode": 420,
+        "inode": 3515958340,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3890,
+        "sha256": "1c09641e957333a2f602a350532acd99cf538a73ea45f39a2294289907a0bd96"
+      },
+      {
+        "path": "codex-schema/v2/ExternalAgentConfigImportHistoryRecordParams.json",
+        "mode": 420,
+        "inode": 3515958341,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3237,
+        "sha256": "6a3e8071854771b0f34c6623fb7dcfbeaa7518a90779cc4a40c97fe92ac6f3ed"
+      },
+      {
+        "path": "codex-schema/v2/ExternalAgentConfigImportHistoryRecordResponse.json",
+        "mode": 420,
+        "inode": 3515958342,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 245,
+        "sha256": "a252a2c2a03b4460bf3635d517c0735fa487a2f8a97de1aa0637f930419ae656"
+      },
+      {
+        "path": "codex-schema/v2/ExternalAgentConfigImportParams.json",
+        "mode": 420,
+        "inode": 3515958343,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5152,
+        "sha256": "6b8d0a8fbd5a7ddd455ec0dea6d1b578f56841480c8a5fffbfcd045db79458ee"
+      },
+      {
+        "path": "codex-schema/v2/ExternalAgentConfigImportProgressNotification.json",
+        "mode": 420,
+        "inode": 3515958344,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3024,
+        "sha256": "dae7bfc12026811ba24cc6f32dc01ae9ffaee7d9340d7768f9afce94575c23d2"
+      },
+      {
+        "path": "codex-schema/v2/ExternalAgentConfigImportResponse.json",
+        "mode": 420,
+        "inode": 3515958345,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 232,
+        "sha256": "0ad2fc7dff7b1bdc471cc365985f559490f253ea127263417f0a0a1edcb33cef"
+      },
+      {
+        "path": "codex-schema/v2/FeedbackUploadParams.json",
+        "mode": 420,
+        "inode": 3515958346,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 726,
+        "sha256": "aa958cd74b37fb28cc49ce22345a1efcda9d4cf5fa47e7cce6949e5366ff8b2e"
+      },
+      {
+        "path": "codex-schema/v2/FeedbackUploadResponse.json",
+        "mode": 420,
+        "inode": 3515958347,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 555,
+        "sha256": "d23cb7bfa94f59fbb423b1e042239ac1b6dc344be15c5efc69ef04badff01a91"
+      },
+      {
+        "path": "codex-schema/v2/FileChangeOutputDeltaNotification.json",
+        "mode": 420,
+        "inode": 3515958348,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 544,
+        "sha256": "04c3df83d46725ffc048577e7a5aa25de9a6c8ea9eff713bbae2b408672481c5"
+      },
+      {
+        "path": "codex-schema/v2/FileChangePatchUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958349,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2159,
+        "sha256": "cfb69d18658610a0510f213e09c6847f70517410ed91cf99cc4713c15a795213"
+      },
+      {
+        "path": "codex-schema/v2/FsChangedNotification.json",
+        "mode": 420,
+        "inode": 3515958350,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1061,
+        "sha256": "197693fcb852a85fedfbcf1cd00c9a3cc74dddfa09bdf6b11fdafebbcd12ea2d"
+      },
+      {
+        "path": "codex-schema/v2/FsCopyParams.json",
+        "mode": 420,
+        "inode": 3515958351,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1198,
+        "sha256": "bc1135070827681e4d9a14f79b5b06a4f5652e538ae6a89642d27dbc8b2a2af1"
+      },
+      {
+        "path": "codex-schema/v2/FsCopyResponse.json",
+        "mode": 420,
+        "inode": 3515958352,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 162,
+        "sha256": "c88392d6c3ff394441231cdf5614794ba0c2b4ba683811f6033a01fe65528a59"
+      },
+      {
+        "path": "codex-schema/v2/FsCreateDirectoryParams.json",
+        "mode": 420,
+        "inode": 3515958353,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1047,
+        "sha256": "405fd718ebafe7f47ffd82c86540ab4af663659c737ea2b25acd3e04a1bc94ea"
+      },
+      {
+        "path": "codex-schema/v2/FsCreateDirectoryResponse.json",
+        "mode": 420,
+        "inode": 3515958354,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 184,
+        "sha256": "a658fbd34d5e3d6300bcb7015f10fc1764aa8aca3088abc79af9caa2e848e527"
+      },
+      {
+        "path": "codex-schema/v2/FsGetMetadataParams.json",
+        "mode": 420,
+        "inode": 3515958355,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 851,
+        "sha256": "382bbf3a8b5c7e8cb16a1a29f853ce49c2904e563325e33a9e41dcbf632dab5e"
+      },
+      {
+        "path": "codex-schema/v2/FsGetMetadataResponse.json",
+        "mode": 420,
+        "inode": 3515958356,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1005,
+        "sha256": "b8355f112eda37d7ff25ad0eda7dae912dba695961855c5cb8444a7f867d66c2"
+      },
+      {
+        "path": "codex-schema/v2/FsReadDirectoryParams.json",
+        "mode": 420,
+        "inode": 3515958357,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 862,
+        "sha256": "c4ca6cdc129d70375fe638c723c1b1bb07a9716101525970cf77bf7560fec657"
+      },
+      {
+        "path": "codex-schema/v2/FsReadDirectoryResponse.json",
+        "mode": 420,
+        "inode": 3515958358,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1139,
+        "sha256": "2cfb28c3c1ab1487f6b778f4d76871e3a9f590597bdf0da502cc41b202269dbc"
+      },
+      {
+        "path": "codex-schema/v2/FsReadFileParams.json",
+        "mode": 420,
+        "inode": 3515958359,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 844,
+        "sha256": "74b325108195fe955e6ffcb6032e9380d3bfdee8aed7d115f5f1e4b127c5d706"
+      },
+      {
+        "path": "codex-schema/v2/FsReadFileResponse.json",
+        "mode": 420,
+        "inode": 3515958360,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 354,
+        "sha256": "fd67dd725b5bf5c7f27e78cc3d66fe24314f08913fc00ace9dbb663bf2f487e1"
+      },
+      {
+        "path": "codex-schema/v2/FsRemoveParams.json",
+        "mode": 420,
+        "inode": 3515958361,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1199,
+        "sha256": "c453f8ae4b3311f5da88f67f743fdabbcdc323dc3d9eaa40d750ceae147bb630"
+      },
+      {
+        "path": "codex-schema/v2/FsRemoveResponse.json",
+        "mode": 420,
+        "inode": 3515958362,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 166,
+        "sha256": "6371aba2cae2f92be487be05c1ce531ca4139da5004b740a0010ccfdba548100"
+      },
+      {
+        "path": "codex-schema/v2/FsUnwatchParams.json",
+        "mode": 420,
+        "inode": 3515958363,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 368,
+        "sha256": "3134d42c231f40769a4d1ac4adcf051be5205e7a1b70bb32c4a8655fea730175"
+      },
+      {
+        "path": "codex-schema/v2/FsUnwatchResponse.json",
+        "mode": 420,
+        "inode": 3515958364,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 168,
+        "sha256": "9c59c3473df1f1873ee0d87ed33cecec0766b24c8357ee7dc8b29a57ca21e104"
+      },
+      {
+        "path": "codex-schema/v2/FsWatchParams.json",
+        "mode": 420,
+        "inode": 3515958365,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1042,
+        "sha256": "10bd9c01b3819db1ed8e2487a277f20b35e3a9f74ae77214654f1a529fc1444d"
+      },
+      {
+        "path": "codex-schema/v2/FsWatchResponse.json",
+        "mode": 420,
+        "inode": 3515958366,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 864,
+        "sha256": "d32e77e7d6f619c5f4183c335ecddd3c4ffb95a51761198985c47838ae891a6c"
+      },
+      {
+        "path": "codex-schema/v2/FsWriteFileParams.json",
+        "mode": 420,
+        "inode": 3515958367,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 970,
+        "sha256": "2167e05c7f3eb26d475f9c1ce71697ba3b635efd8761a00b22abfd6af175bd2f"
+      },
+      {
+        "path": "codex-schema/v2/FsWriteFileResponse.json",
+        "mode": 420,
+        "inode": 3515958368,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 172,
+        "sha256": "0e4153ee7baa5c1203c2c573504baaa40e1dd8738d78e4c1e3a179fb49df6b16"
+      },
+      {
+        "path": "codex-schema/v2/GatewayOAuthCancelResponse.json",
+        "mode": 420,
+        "inode": 3515958369,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 119,
+        "sha256": "4a9e0055de416774443ec00e3ecfe49a585fedc48da38dc14cb474f2019eb5fd"
+      },
+      {
+        "path": "codex-schema/v2/GatewayOAuthChangedNotification.json",
+        "mode": 420,
+        "inode": 3515958370,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 758,
+        "sha256": "c36528330ab426fd137e50aa5e5e351f1af9f3f72be29edd2dc64f910ab12d74"
+      },
+      {
+        "path": "codex-schema/v2/GatewayOAuthLoginResponse.json",
+        "mode": 420,
+        "inode": 3515958371,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 118,
+        "sha256": "03a413b9fe9359aeba086dad3a1780fdefaa018b3fc03372f99a37a73b969e1e"
+      },
+      {
+        "path": "codex-schema/v2/GatewayOAuthReadResponse.json",
+        "mode": 420,
+        "inode": 3515958372,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1088,
+        "sha256": "db30683d7b042570533120f0effb2396ada3ac9cf5cf02d72e911a30e28534ae"
+      },
+      {
+        "path": "codex-schema/v2/GetAccountParams.json",
+        "mode": 420,
+        "inode": 3515958373,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 485,
+        "sha256": "30b545275f60975b55bd6fbaafd70f15505801d14168ee82d3931b6e93c78aab"
+      },
+      {
+        "path": "codex-schema/v2/GetAccountRateLimitsResponse.json",
+        "mode": 420,
+        "inode": 3515958374,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 8204,
+        "sha256": "cb9655e68130116f634ed9353e45b336492e6069a6628f424d1cd52e54eda0e0"
+      },
+      {
+        "path": "codex-schema/v2/GetAccountResponse.json",
+        "mode": 420,
+        "inode": 3515958375,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3092,
+        "sha256": "c3092dd8e52c2933c5ba5f0bf92377174f65bed627ff4ef5d7c04a189dd34fd1"
+      },
+      {
+        "path": "codex-schema/v2/GetAccountTokenUsageResponse.json",
+        "mode": 420,
+        "inode": 3515958376,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3838,
+        "sha256": "a58e58c852c888e5de925d99a66688d55ebb2fff038e795aadf04f8a8426dff8"
+      },
+      {
+        "path": "codex-schema/v2/GetWorkspaceMessagesResponse.json",
+        "mode": 420,
+        "inode": 3515958377,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1565,
+        "sha256": "3ebd00f0acca088e5ee0309ec09b9a571e7f2eea5b63a32cda67be01c6886d67"
+      },
+      {
+        "path": "codex-schema/v2/GuardianWarningNotification.json",
+        "mode": 420,
+        "inode": 3515958378,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 423,
+        "sha256": "5325551d2efb47d578665e3deb846f6369e05f98fbc5bfbffc5d9fe0cb0bd167"
+      },
+      {
+        "path": "codex-schema/v2/HookCompletedNotification.json",
+        "mode": 420,
+        "inode": 3515958379,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4287,
+        "sha256": "1f146d70303cea6e59752191179e36a273650d63a74d4f9338f9a399da6597d2"
+      },
+      {
+        "path": "codex-schema/v2/HookStartedNotification.json",
+        "mode": 420,
+        "inode": 3515958380,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4285,
+        "sha256": "913ca61da2ab299d5f3318f6ea4d842d22708fc9308a9b10cdfad5e757098f2f"
+      },
+      {
+        "path": "codex-schema/v2/HooksListParams.json",
+        "mode": 420,
+        "inode": 3515958381,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 311,
+        "sha256": "07638c3a8a3690cf368fa92c7ff697fdd0132865e8c59d53f6e5789e5a260053"
+      },
+      {
+        "path": "codex-schema/v2/HooksListResponse.json",
+        "mode": 420,
+        "inode": 3515958382,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5850,
+        "sha256": "891dd10ef7f78e59631fce05fff2becddb8004b3c0338dbbbd6b4f17ef1fa64f"
+      },
+      {
+        "path": "codex-schema/v2/ItemCompletedNotification.json",
+        "mode": 420,
+        "inode": 3515958383,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 48849,
+        "sha256": "940dcfba0740e86a7e62b0eacf1bb53c634fdbe8b75fa3163b6e366a55f85fae"
+      },
+      {
+        "path": "codex-schema/v2/ItemGuardianApprovalReviewCompletedNotification.json",
+        "mode": 420,
+        "inode": 3515958384,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 16915,
+        "sha256": "a9f56c22fa2bdac445e4099bb0b16d92a4166f119127c871c24716977fcacdae"
+      },
+      {
+        "path": "codex-schema/v2/ItemGuardianApprovalReviewStartedNotification.json",
+        "mode": 420,
+        "inode": 3515958385,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 16417,
+        "sha256": "eb6283bd8ab1f7d23439cb9f140ea6bf13d6ebb47f59aeb73f46f9948d5c9657"
+      },
+      {
+        "path": "codex-schema/v2/ItemStartedNotification.json",
+        "mode": 420,
+        "inode": 3515958386,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 48841,
+        "sha256": "692c5876f44a4c12a9b9211912860ceddb65d34497ab4fe9aa46cbebe1a63166"
+      },
+      {
+        "path": "codex-schema/v2/ListMcpServerStatusParams.json",
+        "mode": 420,
+        "inode": 3515958387,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1223,
+        "sha256": "30b978c6502b37c9f0002aeba241f41c91d4c6adf0f92d89242b62ffde415a2d"
+      },
+      {
+        "path": "codex-schema/v2/ListMcpServerStatusResponse.json",
+        "mode": 420,
+        "inode": 3515958388,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 6283,
+        "sha256": "00c56c0faacbd4950b7f446f20b11b8a95456c5108de2f1e7366a1b2e60db8c6"
+      },
+      {
+        "path": "codex-schema/v2/LoginAccountParams.json",
+        "mode": 420,
+        "inode": 3515958389,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4353,
+        "sha256": "48fb9bea54d7e0890052653ac06737efb3200ba2261515b2c4014027f36bea3d"
+      },
+      {
+        "path": "codex-schema/v2/LoginAccountResponse.json",
+        "mode": 420,
+        "inode": 3515958390,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2521,
+        "sha256": "72e6d77f49bc5809c3af50f183e2a0862dd8f7836816d4796ff69bb13eae0e89"
+      },
+      {
+        "path": "codex-schema/v2/LogoutAccountResponse.json",
+        "mode": 420,
+        "inode": 3515958391,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 114,
+        "sha256": "ac14ddfca2ec6092b0039be8720262d5a9930484d23e62544d2ef0b7e1db7926"
+      },
+      {
+        "path": "codex-schema/v2/MarketplaceAddParams.json",
+        "mode": 420,
+        "inode": 3515958392,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 431,
+        "sha256": "e6c92ca2a3889641ca2281cca7684569b1187653b25b57f9beabf85519d638a2"
+      },
+      {
+        "path": "codex-schema/v2/MarketplaceAddResponse.json",
+        "mode": 420,
+        "inode": 3515958393,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 865,
+        "sha256": "a37633e9ecc2fdd87ea582861bcdcbf7963a8fab6db9fbc1bc8eac7d2f7f9a8b"
+      },
+      {
+        "path": "codex-schema/v2/MarketplaceRemoveParams.json",
+        "mode": 420,
+        "inode": 3515958394,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 236,
+        "sha256": "220c2475a96f32ca095f80f3ecbad427477b4ba37dfad7fb48a0acabdeb1f4eb"
+      },
+      {
+        "path": "codex-schema/v2/MarketplaceRemoveResponse.json",
+        "mode": 420,
+        "inode": 3515958395,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 869,
+        "sha256": "98deb2f721d57ed727f7cc7b4f478db5f604b6b6d40e6261928dfd5f586405e3"
+      },
+      {
+        "path": "codex-schema/v2/MarketplaceUpgradeParams.json",
+        "mode": 420,
+        "inode": 3515958396,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 228,
+        "sha256": "93fc5d331d353b1b89262625c38eed54c6c16b2fb8aa0eac718245c7bdcbe4dc"
+      },
+      {
+        "path": "codex-schema/v2/MarketplaceUpgradeResponse.json",
+        "mode": 420,
+        "inode": 3515958397,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1348,
+        "sha256": "2402379cb0ed1168a7dc327c412fd61bafdea2ad13ea7a3b3ebaee3b43c45963"
+      },
+      {
+        "path": "codex-schema/v2/McpResourceReadParams.json",
+        "mode": 420,
+        "inode": 3515958398,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1330,
+        "sha256": "7ff0e4de6d70bd1c86b6d32ae781c9a841fee4d2e6d11eff8d8d0f224f7ad801"
+      },
+      {
+        "path": "codex-schema/v2/McpResourceReadResponse.json",
+        "mode": 420,
+        "inode": 3515958399,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1664,
+        "sha256": "a48af749203ed3307414750d5070facb5ae6ef8b00253f1cfd9a8124bdfcfe41"
+      },
+      {
+        "path": "codex-schema/v2/McpServerEventStreamNotification.json",
+        "mode": 420,
+        "inode": 3515958400,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 614,
+        "sha256": "44b04b6cc079ec0b99b4d29af1a69d99037505c19a2a07cff955aa298d7c181b"
+      },
+      {
+        "path": "codex-schema/v2/McpServerOauthLoginCompletedNotification.json",
+        "mode": 420,
+        "inode": 3515958401,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 630,
+        "sha256": "6bddb335e7a9a6bb1bde6a32532a903a8968aaf7854afc37857c641b723302cc"
+      },
+      {
+        "path": "codex-schema/v2/McpServerOauthLoginParams.json",
+        "mode": 420,
+        "inode": 3515958402,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1003,
+        "sha256": "83446fb61e04a361691f84fe236a51fff2ee4fb12a8f58e2e828a32cf6f6cc75"
+      },
+      {
+        "path": "codex-schema/v2/McpServerOauthLoginResponse.json",
+        "mode": 420,
+        "inode": 3515958403,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 514,
+        "sha256": "dd17c57725bfda17c1f4ab7319a3bfd78aa084ec0191fa0fcf0d17b4106bc597"
+      },
+      {
+        "path": "codex-schema/v2/McpServerRefreshResponse.json",
+        "mode": 420,
+        "inode": 3515958404,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 117,
+        "sha256": "54a77812db02175dc69053870e582d3b314af6f161f0c76846f3563b0f9487c4"
+      },
+      {
+        "path": "codex-schema/v2/McpServerStatusUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958405,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 973,
+        "sha256": "d6f4cb120b2363d321247592f03b9afbbf2762ad6d8af31b88c1b1bf39c4c7aa"
+      },
+      {
+        "path": "codex-schema/v2/McpServerToolCallParams.json",
+        "mode": 420,
+        "inode": 3515958406,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 380,
+        "sha256": "7039a7583a1cbf38e9e0f5fe6398ff3711acd4d654b81b0be562514087fce6ba"
+      },
+      {
+        "path": "codex-schema/v2/McpServerToolCallResponse.json",
+        "mode": 420,
+        "inode": 3515958407,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 374,
+        "sha256": "04a59b2064922c37b0c49bdb2470b8fff08d943e56dba4f7280a6b34bfa52c68"
+      },
+      {
+        "path": "codex-schema/v2/McpToolCallProgressNotification.json",
+        "mode": 420,
+        "inode": 3515958408,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 412,
+        "sha256": "64a32b8282226876e749bc107a81db89d20d5ce5cb86ee6a043b960763214b1d"
+      },
+      {
+        "path": "codex-schema/v2/ModelListParams.json",
+        "mode": 420,
+        "inode": 3515958409,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 688,
+        "sha256": "de29a536c00a5b8f46f34dba417dabd93365305571a8ed200e33bea85db68b5a"
+      },
+      {
+        "path": "codex-schema/v2/ModelListResponse.json",
+        "mode": 420,
+        "inode": 3515958410,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 7169,
+        "sha256": "2fb387a2ed258fc74258828ea342d68f89ce4e8e22cd0329ca59d2b423f9108b"
+      },
+      {
+        "path": "codex-schema/v2/ModelProviderCapabilitiesReadParams.json",
+        "mode": 420,
+        "inode": 3515958411,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 128,
+        "sha256": "9db732188a15476cabb42cf05e495ae0803a1ada993fca7348c21c30a998388d"
+      },
+      {
+        "path": "codex-schema/v2/ModelProviderCapabilitiesReadResponse.json",
+        "mode": 420,
+        "inode": 3515958412,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 318,
+        "sha256": "96979d0111a38cb35a313e111c2f7c449441aee7fd51e1757f2d11c2213d4e77"
+      },
+      {
+        "path": "codex-schema/v2/ModelReroutedNotification.json",
+        "mode": 420,
+        "inode": 3515958413,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 636,
+        "sha256": "37cd3c1b3a3560b85b01d4061a07d830fc9ed93b80e4663f975f9197cdb501ef"
+      },
+      {
+        "path": "codex-schema/v2/ModelSafetyBufferingUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958414,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 746,
+        "sha256": "4cf853e3a2f968fdfde75206fd497d3d530b26769026bee343c3ef09ce438cfd"
+      },
+      {
+        "path": "codex-schema/v2/ModelVerificationNotification.json",
+        "mode": 420,
+        "inode": 3515958415,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 574,
+        "sha256": "4f27a99d0c8664c29abb4d65384ab16853bbc29b61de5e749111cefdc6994655"
+      },
+      {
+        "path": "codex-schema/v2/NullableGetAccountRateLimitsParams.json",
+        "mode": 420,
+        "inode": 3515958416,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1002,
+        "sha256": "072f813ca1c696831a7f2fbd934feaa8cad228a6b3d44a4be8877547c796341b"
+      },
+      {
+        "path": "codex-schema/v2/NullableGetAccountTokenUsageParams.json",
+        "mode": 420,
+        "inode": 3515958417,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 573,
+        "sha256": "a992c6ea0fe02b0e9f46b18afb51b8ee2635e7f0c7d546f71e7f95e2a98bebba"
+      },
+      {
+        "path": "codex-schema/v2/PermissionProfileListParams.json",
+        "mode": 420,
+        "inode": 3515958418,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 667,
+        "sha256": "576d405f6c94cbde982a9f65c9301717043683b83ca35d564247907feb16b1b4"
+      },
+      {
+        "path": "codex-schema/v2/PermissionProfileListResponse.json",
+        "mode": 420,
+        "inode": 3515958419,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1174,
+        "sha256": "4a290b5b9d47c2fc671033e22754671161bc563027ba387e861bd935398f0def"
+      },
+      {
+        "path": "codex-schema/v2/PlanDeltaNotification.json",
+        "mode": 420,
+        "inode": 3515958420,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 565,
+        "sha256": "a5cf42ccfc6cf905ede0fa9041e9c951ea7870aba4e3a7c7f68d85f01416d3af"
+      },
+      {
+        "path": "codex-schema/v2/PluginInstallParams.json",
+        "mode": 420,
+        "inode": 3515958421,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1136,
+        "sha256": "d6a8ff6356aed22c916cfd5a791ecce34ee2ac509750f690e7d0ef483fec7472"
+      },
+      {
+        "path": "codex-schema/v2/PluginInstallResponse.json",
+        "mode": 420,
+        "inode": 3515958422,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1190,
+        "sha256": "ae283e1ecb9f454f7614c6a4348fda5a7aba5af99e9ab9177b9a0cd3e1cd7db7"
+      },
+      {
+        "path": "codex-schema/v2/PluginInstalledParams.json",
+        "mode": 420,
+        "inode": 3515958423,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1174,
+        "sha256": "0b56f55a817b6e82ea104496281cd43714ee96800f9b984412a3a858f444f68c"
+      },
+      {
+        "path": "codex-schema/v2/PluginInstalledResponse.json",
+        "mode": 420,
+        "inode": 3515958424,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 15679,
+        "sha256": "8afc8a16fa5c21d67f66d1855bf29890bad10a6229bafc960b3503281fc878e2"
+      },
+      {
+        "path": "codex-schema/v2/PluginListParams.json",
+        "mode": 420,
+        "inode": 3515958425,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1629,
+        "sha256": "bc6b499161306df7082c5a8cc51fd793cd6d28dda93555b12ae299445132270a"
+      },
+      {
+        "path": "codex-schema/v2/PluginListResponse.json",
+        "mode": 420,
+        "inode": 3515958426,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 15802,
+        "sha256": "a405d2514d6236df75130c87c749e0e070b946a889f143a0448bbcd27d1d8501"
+      },
+      {
+        "path": "codex-schema/v2/PluginReadParams.json",
+        "mode": 420,
+        "inode": 3515958427,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 947,
+        "sha256": "f15952a2828c90501cc32f347c1e1691ea65cd2d97f503ab40e7be08757de74d"
+      },
+      {
+        "path": "codex-schema/v2/PluginReadResponse.json",
+        "mode": 420,
+        "inode": 3515958428,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 24042,
+        "sha256": "b622caca02860968f6a417be5b44ff6f63546707d2a2cd60f1338d988b17691b"
+      },
+      {
+        "path": "codex-schema/v2/PluginReconcileParams.json",
+        "mode": 420,
+        "inode": 3515958429,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 314,
+        "sha256": "91dfe0967326b876e50ddf8d896c6c516440c43a36b08efd4746c0bd770882dc"
+      },
+      {
+        "path": "codex-schema/v2/PluginReconcileResponse.json",
+        "mode": 420,
+        "inode": 3515958430,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2424,
+        "sha256": "ba2a8e317c9098beed39d4decc433d9dc29ba0c8164e8d4c229481b9243c5ec8"
+      },
+      {
+        "path": "codex-schema/v2/PluginShareCheckoutParams.json",
+        "mode": 420,
+        "inode": 3515958431,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 236,
+        "sha256": "25fd868fff9500ff244150a4ecd36322c0d31b339a4709649594b79aa1349185"
+      },
+      {
+        "path": "codex-schema/v2/PluginShareCheckoutResponse.json",
+        "mode": 420,
+        "inode": 3515958432,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1187,
+        "sha256": "d6271afa9bba5531574ba255d22b03f70fe10b8ef159185355625d92b6f9fac6"
+      },
+      {
+        "path": "codex-schema/v2/PluginShareDeleteParams.json",
+        "mode": 420,
+        "inode": 3515958433,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 234,
+        "sha256": "d422a3fdecf91612bdf839d4fea6f1cddccb794869dc03ad3b8998bcb8e27fff"
+      },
+      {
+        "path": "codex-schema/v2/PluginShareDeleteResponse.json",
+        "mode": 420,
+        "inode": 3515958434,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 118,
+        "sha256": "ae881a7f898f5287354de5adf6f42094cef9029a9b9376bfd12aa1b0fe0b3106"
+      },
+      {
+        "path": "codex-schema/v2/PluginShareListParams.json",
+        "mode": 420,
+        "inode": 3515958435,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 114,
+        "sha256": "0d71280d2a655ffc26375044ec1693203848614f99fdb4563e0cb5a4ee40122b"
+      },
+      {
+        "path": "codex-schema/v2/PluginShareListResponse.json",
+        "mode": 420,
+        "inode": 3515958436,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 14477,
+        "sha256": "d349a496947956fd5f4d125b8348faa2ef0c91daf7f3cd74ae0616f55c8e328b"
+      },
+      {
+        "path": "codex-schema/v2/PluginShareSaveParams.json",
+        "mode": 420,
+        "inode": 3515958437,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1974,
+        "sha256": "ec937521a40437506ceb2dcfe79cedd03812dd1b8233c651b89c2ddd76e148fe"
+      },
+      {
+        "path": "codex-schema/v2/PluginShareSaveResponse.json",
+        "mode": 420,
+        "inode": 3515958438,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 417,
+        "sha256": "3eb7c0ed6e6c72126c7bb3d845e73d5de98ad0d4ea8639d2f227fecd16c15411"
+      },
+      {
+        "path": "codex-schema/v2/PluginShareUpdateTargetsParams.json",
+        "mode": 420,
+        "inode": 3515958439,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1369,
+        "sha256": "0ecf16212022bca115211cbf13a1302f8995d7be5664ca268b926b7d00add7b0"
+      },
+      {
+        "path": "codex-schema/v2/PluginShareUpdateTargetsResponse.json",
+        "mode": 420,
+        "inode": 3515958440,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1380,
+        "sha256": "caf42dec67940f9e686ac7b4e77484921d62fee400b3af73fc85e6f46eaa03f4"
+      },
+      {
+        "path": "codex-schema/v2/PluginSkillReadParams.json",
+        "mode": 420,
+        "inode": 3515958441,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 388,
+        "sha256": "8850a9a45b9cf6e8b016f014c7c65f7062937be896d4fa0eafdaccc816909a56"
+      },
+      {
+        "path": "codex-schema/v2/PluginSkillReadResponse.json",
+        "mode": 420,
+        "inode": 3515958442,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 220,
+        "sha256": "dedaf95c4a8f70c022f5cac6fe3882603ed2b27d5efef710b52ae370869956cc"
+      },
+      {
+        "path": "codex-schema/v2/PluginUninstallParams.json",
+        "mode": 420,
+        "inode": 3515958443,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 220,
+        "sha256": "4c9e1da7048fc99ef5269d4c3f4c6c3297dac01992c2756340fa210ae8f800cc"
+      },
+      {
+        "path": "codex-schema/v2/PluginUninstallResponse.json",
+        "mode": 420,
+        "inode": 3515958444,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 116,
+        "sha256": "f6a0c9c8dfd9e3fc4a535ecfa606f12922c09e469a37d6b1c6e189f45cacb89e"
+      },
+      {
+        "path": "codex-schema/v2/ProcessExitedNotification.json",
+        "mode": 420,
+        "inode": 3515958445,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1419,
+        "sha256": "06cb5f39c67f84c227063d7f40e5e78fb62afdb76778c3d603687181896e8440"
+      },
+      {
+        "path": "codex-schema/v2/ProcessOutputDeltaNotification.json",
+        "mode": 420,
+        "inode": 3515958446,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1436,
+        "sha256": "c31714aa83297b83fd69dee98db877be7d4a3f98551dbeb517750efba0ecd79d"
+      },
+      {
+        "path": "codex-schema/v2/ProjectChangedNotification.json",
+        "mode": 420,
+        "inode": 3515958447,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 481,
+        "sha256": "b32151fcb7ef78fc5c969db44255756e5e6e1754398a5b6b09244dcff0c1eab9"
+      },
+      {
+        "path": "codex-schema/v2/RawResponseCompletedNotification.json",
+        "mode": 420,
+        "inode": 3515958448,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1998,
+        "sha256": "aba140e87952c900f96e0308a8849d3e313d985de1f1aa2b77f193884a76357c"
+      },
+      {
+        "path": "codex-schema/v2/RawResponseItemCompletedNotification.json",
+        "mode": 420,
+        "inode": 3515958449,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 36105,
+        "sha256": "6b5ec5c46b0224af45a46953d64735a1067677b2959f4780a628fffb307a75d2"
+      },
+      {
+        "path": "codex-schema/v2/ReasoningSummaryPartAddedNotification.json",
+        "mode": 420,
+        "inode": 3515958450,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 454,
+        "sha256": "c8dfcb82d773d0f5d297ae1a47749e2b719013e82030a3af5d4550f9feb8eed6"
+      },
+      {
+        "path": "codex-schema/v2/ReasoningSummaryTextDeltaNotification.json",
+        "mode": 420,
+        "inode": 3515958451,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 512,
+        "sha256": "895bdca00b4674634c25a5c4d1f82e55e65767d81ddcac4bb7b00aa3d438e62f"
+      },
+      {
+        "path": "codex-schema/v2/ReasoningTextDeltaNotification.json",
+        "mode": 420,
+        "inode": 3515958452,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 505,
+        "sha256": "16cdc13080a7523b44f00fb6fdb660c56a7c4c8cda96b2f9b87b7e72264170fb"
+      },
+      {
+        "path": "codex-schema/v2/RemoteControlStatusChangedNotification.json",
+        "mode": 420,
+        "inode": 3515958453,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 800,
+        "sha256": "56aa1d58294238557cd8b16199909c2c157a7542b9259ef2deddf40fe4c02c91"
+      },
+      {
+        "path": "codex-schema/v2/ReviewStartParams.json",
+        "mode": 420,
+        "inode": 3515958454,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3341,
+        "sha256": "31f826890392eb5cdc9995c94884d3a5ca6af84c66283f2f981e792a1419769f"
+      },
+      {
+        "path": "codex-schema/v2/ReviewStartResponse.json",
+        "mode": 420,
+        "inode": 3515958455,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 58583,
+        "sha256": "21ebc6aa3d3b5869a345ed49d3801f41846cceb72a6fe412f9a02442790e1a1e"
+      },
+      {
+        "path": "codex-schema/v2/SendAddCreditsNudgeEmailParams.json",
+        "mode": 420,
+        "inode": 3515958456,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 420,
+        "sha256": "91b380293f5685573f8dcdf46c99eba6f8a2adb7a206df9ac987f7fe6cb282a1"
+      },
+      {
+        "path": "codex-schema/v2/SendAddCreditsNudgeEmailResponse.json",
+        "mode": 420,
+        "inode": 3515958457,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 417,
+        "sha256": "389978f741476c7cbcaec716b11a5bfb7f17581a28013e18cbf7a73ec8a45ae6"
+      },
+      {
+        "path": "codex-schema/v2/ServerRequestResolvedNotification.json",
+        "mode": 420,
+        "inode": 3515958458,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 514,
+        "sha256": "4f03d586a5af04edd912cad08cc97eceb658e7e06744565e6d41a93e04a55966"
+      },
+      {
+        "path": "codex-schema/v2/SkillsChangedNotification.json",
+        "mode": 420,
+        "inode": 3515958459,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 341,
+        "sha256": "84f7f1d327c5c774899992f32c98e9e95ee3e010a410d233ec0c33221e4ccbfb"
+      },
+      {
+        "path": "codex-schema/v2/SkillsConfigWriteParams.json",
+        "mode": 420,
+        "inode": 3515958460,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1011,
+        "sha256": "6e7dea83b649bfd118828b60446eb2eab2f5ce3cafe287c933b830c9cae9b170"
+      },
+      {
+        "path": "codex-schema/v2/SkillsConfigWriteResponse.json",
+        "mode": 420,
+        "inode": 3515958461,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 241,
+        "sha256": "628bc112ca64f5475eb02a0eda718e82d670c40299444494e02a8dc278a772c7"
+      },
+      {
+        "path": "codex-schema/v2/SkillsExtraRootsSetParams.json",
+        "mode": 420,
+        "inode": 3515958462,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 761,
+        "sha256": "bb60389a0c7d4b73f625b9a40965e5e67b56b6503989f2d732cae12e9ca9698a"
+      },
+      {
+        "path": "codex-schema/v2/SkillsExtraRootsSetResponse.json",
+        "mode": 420,
+        "inode": 3515958463,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 120,
+        "sha256": "b659ec17a196eaa3a23273a3e2d5596460ea329bc3ade249971576bc723d9e96"
+      },
+      {
+        "path": "codex-schema/v2/SkillsListParams.json",
+        "mode": 420,
+        "inode": 3515958464,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 453,
+        "sha256": "1d245374e64c5acc9739dfc68a4fe5114c6c9147af04c480886f1846d2ca6239"
+      },
+      {
+        "path": "codex-schema/v2/SkillsListResponse.json",
+        "mode": 420,
+        "inode": 3515958465,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5358,
+        "sha256": "d11084bd4bfa50f747e880ab9a08eb8e8073c67d67c79907f4cff090db7b48f4"
+      },
+      {
+        "path": "codex-schema/v2/StrictReviewRequiredNotification.json",
+        "mode": 420,
+        "inode": 3515958466,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 470,
+        "sha256": "16b50621c0982d84bd83b6e85586c1038ff309337e4253219895be7c118df470"
+      },
+      {
+        "path": "codex-schema/v2/TerminalInteractionNotification.json",
+        "mode": 420,
+        "inode": 3515958467,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 474,
+        "sha256": "5383b3d9681d3c071c9845fd4f043afd60fbe1bcc3650939356cb03848a7d627"
+      },
+      {
+        "path": "codex-schema/v2/ThreadApproveGuardianDeniedActionParams.json",
+        "mode": 420,
+        "inode": 3515958468,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 360,
+        "sha256": "082e5278ed4fb1fc23eafbe658e95ec21d81c446bb6daf2b57e25e8cd3aebd5e"
+      },
+      {
+        "path": "codex-schema/v2/ThreadApproveGuardianDeniedActionResponse.json",
+        "mode": 420,
+        "inode": 3515958469,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 134,
+        "sha256": "628336c7cdabd508d5202695502bb0f9ce42fdde380f5efdd4b033cf215d93e5"
+      },
+      {
+        "path": "codex-schema/v2/ThreadArchiveParams.json",
+        "mode": 420,
+        "inode": 3515958470,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 218,
+        "sha256": "dc2c0b133b814a5d9d543cc37afdb3f4f22feca35b7cea4272834b20a1e47705"
+      },
+      {
+        "path": "codex-schema/v2/ThreadArchiveResponse.json",
+        "mode": 420,
+        "inode": 3515958471,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 114,
+        "sha256": "2e021dabd0930ae3e2beb68cd0ddbafc40fc20cfbf8dbcb5e2f9c0493d06a08c"
+      },
+      {
+        "path": "codex-schema/v2/ThreadArchivedNotification.json",
+        "mode": 420,
+        "inode": 3515958472,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 225,
+        "sha256": "54ca94956719ade8682c766f31419ee9953dee8f4587b5b30efd0927de6ca26e"
+      },
+      {
+        "path": "codex-schema/v2/ThreadAttachmentAddParams.json",
+        "mode": 420,
+        "inode": 3515958473,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 498,
+        "sha256": "9fb9d132c284d92759f39605177eef49ede6605106a211f121ad8b0cde240b3f"
+      },
+      {
+        "path": "codex-schema/v2/ThreadAttachmentAddResponse.json",
+        "mode": 420,
+        "inode": 3515958474,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1249,
+        "sha256": "06fd0a224722c962687bf808bd3f4d5233e35ae9fbcccd88711fa6f55334d626"
+      },
+      {
+        "path": "codex-schema/v2/ThreadAttachmentListParams.json",
+        "mode": 420,
+        "inode": 3515958475,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 505,
+        "sha256": "1e999a37aa4ea451887d6cb9154c6c6aec0130ba8b56eef65827bf864b5810cc"
+      },
+      {
+        "path": "codex-schema/v2/ThreadAttachmentListResponse.json",
+        "mode": 420,
+        "inode": 3515958476,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1086,
+        "sha256": "1ba64dc8c5d173c044753e1207ba906550be15b67c4ee105957bdaf4489cc1e8"
+      },
+      {
+        "path": "codex-schema/v2/ThreadAttachmentOwnerListParams.json",
+        "mode": 420,
+        "inode": 3515958477,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 806,
+        "sha256": "a4bb0c34e975fc81ab551957b5a9fdba3f88c0a5241de4a31ba1f1e00057e4a0"
+      },
+      {
+        "path": "codex-schema/v2/ThreadAttachmentOwnerListResponse.json",
+        "mode": 420,
+        "inode": 3515958478,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 999,
+        "sha256": "3ce366f00d2f4fcebf16abba56d20752661789cc38189ce688f854c247754e58"
+      },
+      {
+        "path": "codex-schema/v2/ThreadAttachmentRemoveParams.json",
+        "mode": 420,
+        "inode": 3515958479,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 468,
+        "sha256": "9b262d87755c4ccbd1bf6d17dc71d45d173d80f26e4af9dc6df65bc2c206203d"
+      },
+      {
+        "path": "codex-schema/v2/ThreadAttachmentRemoveResponse.json",
+        "mode": 420,
+        "inode": 3515958480,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 207,
+        "sha256": "905003d0d531365a3557f42dfdcc9a2d5ff13c4992f860d7e6145cbd74083dbe"
+      },
+      {
+        "path": "codex-schema/v2/ThreadAttachmentUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958481,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 880,
+        "sha256": "4470f2a0322b9a179e6970f02c5a862dc05ef4c052d948d4baa21934668c1408"
+      },
+      {
+        "path": "codex-schema/v2/ThreadClosedNotification.json",
+        "mode": 420,
+        "inode": 3515958482,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 223,
+        "sha256": "d504cceb70e3397ad684924b08d3bff328a927be02ef4e3d482a18e27bab73de"
+      },
+      {
+        "path": "codex-schema/v2/ThreadCompactStartParams.json",
+        "mode": 420,
+        "inode": 3515958483,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 223,
+        "sha256": "684b20adf20213a9fcbca31b59108feadcd5a8b693c16431c20d701049df3737"
+      },
+      {
+        "path": "codex-schema/v2/ThreadCompactStartResponse.json",
+        "mode": 420,
+        "inode": 3515958484,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 119,
+        "sha256": "74674e47f33e37d7d97d144eac1789ef0580a1fc12d45a5675bb97caa08d803a"
+      },
+      {
+        "path": "codex-schema/v2/ThreadDeleteParams.json",
+        "mode": 420,
+        "inode": 3515958485,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 217,
+        "sha256": "0d5425d94af95e3dd20971cee052b2cb8c7d0d23195db1d17fde4e59cfbdec4a"
+      },
+      {
+        "path": "codex-schema/v2/ThreadDeleteResponse.json",
+        "mode": 420,
+        "inode": 3515958486,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 113,
+        "sha256": "333c0c5df96d78d1bcbdb19b57ddfa941de9a02bdae1c29d13c5311c2cdf6527"
+      },
+      {
+        "path": "codex-schema/v2/ThreadDeletedNotification.json",
+        "mode": 420,
+        "inode": 3515958487,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 224,
+        "sha256": "6f8d6fa96700ec6fff4b8c2bddf6768539b7ec7ba5dc05483aba53f5183386f9"
+      },
+      {
+        "path": "codex-schema/v2/ThreadForkParams.json",
+        "mode": 420,
+        "inode": 3515958488,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5385,
+        "sha256": "60540b97d453ddbc5e12bfaa007a3718f31847d18dec0da59a5e4b89be4717ad"
+      },
+      {
+        "path": "codex-schema/v2/ThreadForkResponse.json",
+        "mode": 420,
+        "inode": 3515958489,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 79516,
+        "sha256": "1488ab8371b209dbb10bb99351062983fb0f42084f7dc29c10bda19ff9ea84cd"
+      },
+      {
+        "path": "codex-schema/v2/ThreadGoalClearParams.json",
+        "mode": 420,
+        "inode": 3515958490,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 721,
+        "sha256": "9f40b83771b3cc733e05579041600db6371968e1547ef9626a589525022cb8ae"
+      },
+      {
+        "path": "codex-schema/v2/ThreadGoalClearResponse.json",
+        "mode": 420,
+        "inode": 3515958491,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 221,
+        "sha256": "2652c2d0072be8ccb71c8dcaaa054aa74f974e68156a73451baf72c8597669c2"
+      },
+      {
+        "path": "codex-schema/v2/ThreadGoalClearedNotification.json",
+        "mode": 420,
+        "inode": 3515958492,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 228,
+        "sha256": "ad6c2cf53970e45cae55d36dbddd84ecc7b34837846616493efa7b132a35a051"
+      },
+      {
+        "path": "codex-schema/v2/ThreadGoalGetParams.json",
+        "mode": 420,
+        "inode": 3515958493,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 218,
+        "sha256": "1a5de89b3c5c49528af404a65411a73ef05dc7c9c49c3f00c90d9926dfe34137"
+      },
+      {
+        "path": "codex-schema/v2/ThreadGoalGetResponse.json",
+        "mode": 420,
+        "inode": 3515958494,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1491,
+        "sha256": "f610000963194731c96ce2b45e46722ca700f1b6ccc1fc55a2fd95e526018fd9"
+      },
+      {
+        "path": "codex-schema/v2/ThreadGoalSetParams.json",
+        "mode": 420,
+        "inode": 3515958495,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1282,
+        "sha256": "36c1f1935e1a352865512433aae44c9fffde4a7fa3db127449da088a8a212287"
+      },
+      {
+        "path": "codex-schema/v2/ThreadGoalSetResponse.json",
+        "mode": 420,
+        "inode": 3515958496,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1428,
+        "sha256": "b1c61b6068b3b73dd3d97b38f8a269593f8f7added4643bfdb2016315b71ad8e"
+      },
+      {
+        "path": "codex-schema/v2/ThreadGoalUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958497,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1580,
+        "sha256": "52010479c7efcc6dc749e2d9bf1e27c134453d92a1f0b367193d8125eec1fedc"
+      },
+      {
+        "path": "codex-schema/v2/ThreadInjectItemsParams.json",
+        "mode": 420,
+        "inode": 3515958498,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 397,
+        "sha256": "8d7e754402a2bb71bd817882076d2f8ac4cd75d4573306db082a83b841aa3532"
+      },
+      {
+        "path": "codex-schema/v2/ThreadInjectItemsResponse.json",
+        "mode": 420,
+        "inode": 3515958499,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 118,
+        "sha256": "93d909e5b49b44da02072d340f8ad0ecd417d448ccf27fe50be7e369c7864159"
+      },
+      {
+        "path": "codex-schema/v2/ThreadItemsListParams.json",
+        "mode": 420,
+        "inode": 3515958500,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2291,
+        "sha256": "d5cf9784413f1d1abba756e04e48b273a9d12ab2c5675442e91b6a4ee55e19f0"
+      },
+      {
+        "path": "codex-schema/v2/ThreadItemsListResponse.json",
+        "mode": 420,
+        "inode": 3515958501,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 49889,
+        "sha256": "0ecf37ff62571c8411aab271ea65d22be4da1108cc2fd2dffb15a7034bfedb28"
+      },
+      {
+        "path": "codex-schema/v2/ThreadListParams.json",
+        "mode": 420,
+        "inode": 3515958502,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4375,
+        "sha256": "e9da2e0bf099d21ab7982210073f927a50370c4e28be7140c314f82c524070bd"
+      },
+      {
+        "path": "codex-schema/v2/ThreadListResponse.json",
+        "mode": 420,
+        "inode": 3515958503,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 74581,
+        "sha256": "e93347220c6f84de5185715ce9c124a47babf80988e3121334c3ce9e4c8c4223"
+      },
+      {
+        "path": "codex-schema/v2/ThreadLoadedListParams.json",
+        "mode": 420,
+        "inode": 3515958504,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 489,
+        "sha256": "42c2d124ab2b2998d84f0126daae2d32b0bf9c5a7ea7266e3a0814e5e37cf00d"
+      },
+      {
+        "path": "codex-schema/v2/ThreadLoadedListResponse.json",
+        "mode": 420,
+        "inode": 3515958505,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 565,
+        "sha256": "1ea02c4710083e552b2a3a89b931b9049d5bf05b7db46278b8352cf9fd80cd52"
+      },
+      {
+        "path": "codex-schema/v2/ThreadMetadataUpdateParams.json",
+        "mode": 420,
+        "inode": 3515958506,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1465,
+        "sha256": "190da07d8c7c89c44b1e44b4e57fb5d803f356953534498a7a7f39fe29a8a6a4"
+      },
+      {
+        "path": "codex-schema/v2/ThreadMetadataUpdateResponse.json",
+        "mode": 420,
+        "inode": 3515958507,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 72234,
+        "sha256": "30c4863cea354e9a1c9e7915986f1457b5a67317005d32cbe70c35e5c1aacca5"
+      },
+      {
+        "path": "codex-schema/v2/ThreadNameUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958508,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 312,
+        "sha256": "06d5e6b0e1eaf03eb88891af58eff14368a76e300a40a9bed71bacce2093b960"
+      },
+      {
+        "path": "codex-schema/v2/ThreadPredictionUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958509,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1389,
+        "sha256": "bf2f8f8f99eb47222a7b578246bea1a509b9814795669c48c22d7fffe40815c8"
+      },
+      {
+        "path": "codex-schema/v2/ThreadProjectUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958510,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 331,
+        "sha256": "ad31b029957a9259f26352ce879219cbe25f0314ae883d02ab811a0c6427a1e5"
+      },
+      {
+        "path": "codex-schema/v2/ThreadQueueChangedNotification.json",
+        "mode": 420,
+        "inode": 3515958511,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 229,
+        "sha256": "0a960da43fb14f69dae2550ac4f8517760464eedbf95a9977718548739fdcf21"
+      },
+      {
+        "path": "codex-schema/v2/ThreadReadParams.json",
+        "mode": 420,
+        "inode": 3515958512,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 502,
+        "sha256": "dfe040c6ac71d30795b8be3f3ff232e66f362a37f883b491e5d1ea367f470db4"
+      },
+      {
+        "path": "codex-schema/v2/ThreadReadResponse.json",
+        "mode": 420,
+        "inode": 3515958513,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 73917,
+        "sha256": "59d458102e90380c1a436346aba78ad3cd64178b022113a63a0d0731a925d60f"
+      },
+      {
+        "path": "codex-schema/v2/ThreadReadStateChangedNotification.json",
+        "mode": 420,
+        "inode": 3515958514,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2038,
+        "sha256": "e3387ae0890ac14ed45ba1046f706b51a57b97caef645b080d6946b257a17c4b"
+      },
+      {
+        "path": "codex-schema/v2/ThreadRealtimeClosedNotification.json",
+        "mode": 420,
+        "inode": 3515958515,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 393,
+        "sha256": "5290a73f8d4652b59d2f82d89c7bd289003fe2981fb0c628a61e801fa2123364"
+      },
+      {
+        "path": "codex-schema/v2/ThreadRealtimeErrorNotification.json",
+        "mode": 420,
+        "inode": 3515958516,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 377,
+        "sha256": "aeba7e4b477b4825b41990a4da69b0f3cb3a00f44cf9e2e42e275b944b7cb040"
+      },
+      {
+        "path": "codex-schema/v2/ThreadRealtimeItemAddedNotification.json",
+        "mode": 420,
+        "inode": 3515958517,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 358,
+        "sha256": "48aabfcbfd2361b5830a93257bc9eb31a6933f6e390694e188bfb287acbad9b4"
+      },
+      {
+        "path": "codex-schema/v2/ThreadRealtimeItemCompletedNotification.json",
+        "mode": 420,
+        "inode": 3515958518,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5063,
+        "sha256": "b2a5e38840b8afc2111620c332801603e832b91ad4c95dd1f13c926923b760ef"
+      },
+      {
+        "path": "codex-schema/v2/ThreadRealtimeItemStartedNotification.json",
+        "mode": 420,
+        "inode": 3515958519,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5063,
+        "sha256": "ef1a68a635ce680b321e276fd9144ef614b37bab16942368bdc16bb8ee217f46"
+      },
+      {
+        "path": "codex-schema/v2/ThreadRealtimeItemTranscriptDeltaNotification.json",
+        "mode": 420,
+        "inode": 3515958520,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 450,
+        "sha256": "42f2456726367b90a2626a32f3f88495de87032243beecd9bfbad28734f4b62d"
+      },
+      {
+        "path": "codex-schema/v2/ThreadRealtimeOutputAudioDeltaNotification.json",
+        "mode": 420,
+        "inode": 3515958521,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1261,
+        "sha256": "4f73a5c606fda4984da4fc14e4cd98f62c8f9aa75b2db17cff76562c2d176ec0"
+      },
+      {
+        "path": "codex-schema/v2/ThreadRealtimeSdpNotification.json",
+        "mode": 420,
+        "inode": 3515958522,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 376,
+        "sha256": "1e276f48d346e6cace65551f84ef9b0bc8daba2a3ce93499f3a902551de239fc"
+      },
+      {
+        "path": "codex-schema/v2/ThreadRealtimeStartedNotification.json",
+        "mode": 420,
+        "inode": 3515958523,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 661,
+        "sha256": "483d324381a8ced04c8ab158c825bca2b64c06a4e85b350a086730050fe8f188"
+      },
+      {
+        "path": "codex-schema/v2/ThreadRealtimeTranscriptDeltaNotification.json",
+        "mode": 420,
+        "inode": 3515958524,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 533,
+        "sha256": "1a6add677534de891026eb56aac815b2585fbd4a6d6475f679a722c52b778703"
+      },
+      {
+        "path": "codex-schema/v2/ThreadRealtimeTranscriptDoneNotification.json",
+        "mode": 420,
+        "inode": 3515958525,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 528,
+        "sha256": "0000453425e300fd19ac2bc5fba4ebf3fbce48ac9a9b62ceb8bc5db8b6c77fff"
+      },
+      {
+        "path": "codex-schema/v2/ThreadResumeParams.json",
+        "mode": 420,
+        "inode": 3515958526,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 43009,
+        "sha256": "8dceca415b2c16693b55658ea629cba5ffc82ac300dcd403db0ba7455e491496"
+      },
+      {
+        "path": "codex-schema/v2/ThreadResumeResponse.json",
+        "mode": 420,
+        "inode": 3515958527,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 82058,
+        "sha256": "3f19a9c3a9891526685b0f61ce781098ddd65bfa2aed8c24ba4722fef10e08fe"
+      },
+      {
+        "path": "codex-schema/v2/ThreadRevertParams.json",
+        "mode": 420,
+        "inode": 3515958528,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 579,
+        "sha256": "3a5e85a67906c8ea3ad9f5065559d263d968a28a957739e7a1d9e4e1981e4eb8"
+      },
+      {
+        "path": "codex-schema/v2/ThreadRevertResponse.json",
+        "mode": 420,
+        "inode": 3515958529,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 73034,
+        "sha256": "d47b08c459f8932da845296983e5a49e91b43783515b7a83190d6edbbae8c511"
+      },
+      {
+        "path": "codex-schema/v2/ThreadRevertedNotification.json",
+        "mode": 420,
+        "inode": 3515958530,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 225,
+        "sha256": "570995a91a4436d403bafbf9a4c34ead666b137ecd5406803e14826a6d84cf22"
+      },
+      {
+        "path": "codex-schema/v2/ThreadSectionCreateParams.json",
+        "mode": 420,
+        "inode": 3515958531,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 969,
+        "sha256": "e3bf941ceab7a4dd39ce1b4063168621d60162aa97f7171cef59819c999c501e"
+      },
+      {
+        "path": "codex-schema/v2/ThreadSectionCreateResponse.json",
+        "mode": 420,
+        "inode": 3515958532,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1548,
+        "sha256": "2b0b0e7a2651354aac35aa5d1a423b9f207ee8d46b2de077df747f4ed4f4c8de"
+      },
+      {
+        "path": "codex-schema/v2/ThreadSectionDeleteParams.json",
+        "mode": 420,
+        "inode": 3515958533,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 401,
+        "sha256": "93cc3d12bd5580966b59bbab8f2ccddd31b3b4bce56f76d49cfe41f1916b5deb"
+      },
+      {
+        "path": "codex-schema/v2/ThreadSectionDeleteResponse.json",
+        "mode": 420,
+        "inode": 3515958534,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 201,
+        "sha256": "9bbee5cca1fca02e4a65c2481dc3b24f090bca7afb786923ee481017b133b091"
+      },
+      {
+        "path": "codex-schema/v2/ThreadSectionListParams.json",
+        "mode": 420,
+        "inode": 3515958535,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 570,
+        "sha256": "6aea71b3fba46351fcaf648eab0da564080ba424599a012648abd9fd44464cf8"
+      },
+      {
+        "path": "codex-schema/v2/ThreadSectionListResponse.json",
+        "mode": 420,
+        "inode": 3515958536,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1760,
+        "sha256": "dc3b5e5501a56ea2a1a83cb97c5221b355629f8c9468793d94e22673424140bc"
+      },
+      {
+        "path": "codex-schema/v2/ThreadSectionMoveParams.json",
+        "mode": 420,
+        "inode": 3515958537,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 768,
+        "sha256": "48bc921055838df25c5595c96be7bd25beef3accb8bd1d28026fcaa7d81487b1"
+      },
+      {
+        "path": "codex-schema/v2/ThreadSectionMoveResponse.json",
+        "mode": 420,
+        "inode": 3515958538,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 118,
+        "sha256": "243299d7eebd4fb264d4e75efeb5058982681202371c2b83ff1a63b3369ddbb6"
+      },
+      {
+        "path": "codex-schema/v2/ThreadSectionUpdateParams.json",
+        "mode": 420,
+        "inode": 3515958539,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1211,
+        "sha256": "6cc7b7e486026a59d6fcc0701407d9293c0fe8b96e41894630c3a39fee967980"
+      },
+      {
+        "path": "codex-schema/v2/ThreadSectionUpdateResponse.json",
+        "mode": 420,
+        "inode": 3515958540,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1552,
+        "sha256": "4588cbf0374204c17f02f15eecb5390cd5346bc551675e07e541bbfd28d020bf"
+      },
+      {
+        "path": "codex-schema/v2/ThreadSetNameParams.json",
+        "mode": 420,
+        "inode": 3515958541,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 274,
+        "sha256": "8e334c816bbaeb80f807aca61bf659246f3f60c245c21b5cb7e3ca4ee3ce4820"
+      },
+      {
+        "path": "codex-schema/v2/ThreadSetNameResponse.json",
+        "mode": 420,
+        "inode": 3515958542,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 114,
+        "sha256": "f8763716433feea94f7c1ebd59b6cea4c261432e83240c13a8d49ba8185aa567"
+      },
+      {
+        "path": "codex-schema/v2/ThreadSettingsUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958543,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 10787,
+        "sha256": "1decdf57238a1573ffbbf0bf695acba50888c1580e44670471dd88bfc2bd540f"
+      },
+      {
+        "path": "codex-schema/v2/ThreadShellCommandParams.json",
+        "mode": 420,
+        "inode": 3515958544,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 917,
+        "sha256": "dc646457ca36be601c8c3d15c44d14907d9a165ccf2b9635a8e9a878f0ca0727"
+      },
+      {
+        "path": "codex-schema/v2/ThreadShellCommandResponse.json",
+        "mode": 420,
+        "inode": 3515958545,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 119,
+        "sha256": "fd4911613f6a6da2ca13b75342501d4d61f64e00a1083c6d60038369b8caeefe"
+      },
+      {
+        "path": "codex-schema/v2/ThreadStartParams.json",
+        "mode": 420,
+        "inode": 3515958546,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 10358,
+        "sha256": "e9c6d3cc18d049bfbc0249add3808fb8e5a27e1a0b5a423767aafbc3859a9428"
+      },
+      {
+        "path": "codex-schema/v2/ThreadStartResponse.json",
+        "mode": 420,
+        "inode": 3515958547,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 79517,
+        "sha256": "7247cd531d3f78174444f8262fd3090d5acf8ab74084547b4e0a831d74e77c9a"
+      },
+      {
+        "path": "codex-schema/v2/ThreadStartedNotification.json",
+        "mode": 420,
+        "inode": 3515958548,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 72231,
+        "sha256": "9d4763337276cf6ff56b6ee611edfaa652801e01737bd5fc461353e12aa86505"
+      },
+      {
+        "path": "codex-schema/v2/ThreadStatusChangedNotification.json",
+        "mode": 420,
+        "inode": 3515958549,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2207,
+        "sha256": "26f3c60c1b73f7fa2d31c74429cdc36f8746c76c33e3d314b3fb61d3661f05f6"
+      },
+      {
+        "path": "codex-schema/v2/ThreadTokenUsageUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958550,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1727,
+        "sha256": "aba4f6c7e4a19b2b842c08ee793b57000c07dafd57b922ad0d8e7c76609108c2"
+      },
+      {
+        "path": "codex-schema/v2/ThreadTurnsListParams.json",
+        "mode": 420,
+        "inode": 3515958551,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1889,
+        "sha256": "2a8b93d7d4437cc25e16a1dde16d8db3c338d39e16c5eece2a56e943a21577d7"
+      },
+      {
+        "path": "codex-schema/v2/ThreadTurnsListResponse.json",
+        "mode": 420,
+        "inode": 3515958552,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 58948,
+        "sha256": "eba82395d4479bb28091bbe6f39c929c7c66a30d7b0eeabedac39057ce72aceb"
+      },
+      {
+        "path": "codex-schema/v2/ThreadUnarchiveParams.json",
+        "mode": 420,
+        "inode": 3515958553,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 220,
+        "sha256": "a1d5d847b61ea16ab09d5b9d1c1461134a7829292aae02a7e11b0a69b00c76ca"
+      },
+      {
+        "path": "codex-schema/v2/ThreadUnarchiveResponse.json",
+        "mode": 420,
+        "inode": 3515958554,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 72229,
+        "sha256": "66cfe007cebae2b6f5dd8678bb0ec87d25cf0dce328937bfc3a96f8631777a91"
+      },
+      {
+        "path": "codex-schema/v2/ThreadUnarchivedNotification.json",
+        "mode": 420,
+        "inode": 3515958555,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 227,
+        "sha256": "fc00949cdc588b84800a26403647eda0e22d6f28663dc032a90db9c20dfa822d"
+      },
+      {
+        "path": "codex-schema/v2/ThreadUnsubscribeParams.json",
+        "mode": 420,
+        "inode": 3515958556,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 222,
+        "sha256": "77c67e0dc0a729af2d4612f30ed63f1297160232e96cd32b7cb9cc3e7fff0233"
+      },
+      {
+        "path": "codex-schema/v2/ThreadUnsubscribeResponse.json",
+        "mode": 420,
+        "inode": 3515958557,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 431,
+        "sha256": "9cad5e71a589c3c20e0980ce34a894a29e2898a075b10b1493bc87f32500081a"
+      },
+      {
+        "path": "codex-schema/v2/TurnCompletedNotification.json",
+        "mode": 420,
+        "inode": 3515958558,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 58390,
+        "sha256": "69413578ec3ecd02691424bdeb9d640c7244b4ca4c5c3ef26f69a2efe7c37db8"
+      },
+      {
+        "path": "codex-schema/v2/TurnDiffUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958559,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 494,
+        "sha256": "59a02535094b591b926cdc11a8e5f5babf73b442323a02cace1661c62f0c2918"
+      },
+      {
+        "path": "codex-schema/v2/TurnInterruptParams.json",
+        "mode": 420,
+        "inode": 3515958560,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 278,
+        "sha256": "6dff382dae73d1dbc58406ed045605f647e7a49660e2540fbd2c6c24d60c5f2b"
+      },
+      {
+        "path": "codex-schema/v2/TurnInterruptResponse.json",
+        "mode": 420,
+        "inode": 3515958561,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 114,
+        "sha256": "531de6be06fe979b5963f249bab82498a175e614bf65ac12fb2e849dfe60bcf1"
+      },
+      {
+        "path": "codex-schema/v2/TurnModerationMetadataNotification.json",
+        "mode": 420,
+        "inode": 3515958562,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 331,
+        "sha256": "90fe9ade83c46fd42af9d023737a9990595dac71e059158744950f538e802876"
+      },
+      {
+        "path": "codex-schema/v2/TurnPlanUpdatedNotification.json",
+        "mode": 420,
+        "inode": 3515958563,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 948,
+        "sha256": "2522f743be0a1e9666dec5ad4f18d8ecba3c4f16e66d510b1491d4117d1dd0ba"
+      },
+      {
+        "path": "codex-schema/v2/TurnStartParams.json",
+        "mode": 420,
+        "inode": 3515958564,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 23322,
+        "sha256": "835e0d4ca1a0ddc4fb6db1e2b3249dd67f07c50ac2506092ba81543efc92829b"
+      },
+      {
+        "path": "codex-schema/v2/TurnStartResponse.json",
+        "mode": 420,
+        "inode": 3515958565,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 58318,
+        "sha256": "20e837d07826b9c01578ff40b962ab08f58a355a9984e96226733498514e9bad"
+      },
+      {
+        "path": "codex-schema/v2/TurnStartedNotification.json",
+        "mode": 420,
+        "inode": 3515958566,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 58388,
+        "sha256": "74050381ae8a90db4893fc15fc26ef14560762c3d320c3fa8d9df9b1aba1273b"
+      },
+      {
+        "path": "codex-schema/v2/TurnSteerParams.json",
+        "mode": 420,
+        "inode": 3515958567,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 6923,
+        "sha256": "857e7a2b061ae46ed6aedea6a5fddd3a6ce14f0334bf7eafaf10d4cbe68ec78b"
+      },
+      {
+        "path": "codex-schema/v2/TurnSteerResponse.json",
+        "mode": 420,
+        "inode": 3515958568,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 212,
+        "sha256": "866ba9a77c12b5d570c837d58f73bf40b24e50fa93404bdf792dd984d313b1aa"
+      },
+      {
+        "path": "codex-schema/v2/WarningNotification.json",
+        "mode": 420,
+        "inode": 3515958569,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 454,
+        "sha256": "f83c400591b923400ca0beaaaab1341c712d5ac0dee4ce6868a8e590f46490f9"
+      },
+      {
+        "path": "codex-schema/v2/WindowsSandboxReadinessResponse.json",
+        "mode": 420,
+        "inode": 3515958570,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 435,
+        "sha256": "077f60a3d6d1fc226c45059472b29caf675fdc3fdebb29569eaab94bd05ceb00"
+      },
+      {
+        "path": "codex-schema/v2/WindowsSandboxSetupCompletedNotification.json",
+        "mode": 420,
+        "inode": 3515958571,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 556,
+        "sha256": "dc5383ae8fc2a46badbc2dab3ccd0447fed97729c2d5a177e28c4a7e2a60c329"
+      },
+      {
+        "path": "codex-schema/v2/WindowsSandboxSetupStartParams.json",
+        "mode": 420,
+        "inode": 3515958572,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1002,
+        "sha256": "8610d077fff4fc5811f2e33dea82617a15ffb82f08e55e1540aef877133f5b4f"
+      },
+      {
+        "path": "codex-schema/v2/WindowsSandboxSetupStartResponse.json",
+        "mode": 420,
+        "inode": 3515958573,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 230,
+        "sha256": "830bf89deac3e73e36b7d9799ceed32ee25e782c30b1d25266374aa020d3bc7e"
+      },
+      {
+        "path": "codex-schema/v2/WindowsWorldWritableWarningNotification.json",
+        "mode": 420,
+        "inode": 3515958574,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 478,
+        "sha256": "bfa34d4890c8121a04412b8d53314a13adf98289fdd948857fd97b808dcbe79e"
+      },
+      {
+        "path": "deploy-apply.json",
+        "mode": 420,
+        "inode": 3516266170,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 162,
+        "sha256": "f4940c45f10068f6e9902e1a09e265c5afb78bebc817db02625e03ec7be5f2bb"
+      },
+      {
+        "path": "deploy-apply.stderr",
+        "mode": 420,
+        "inode": 3516266172,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "deploy-full-read-verification.json",
+        "mode": 420,
+        "inode": 3516274778,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 293,
+        "sha256": "ec424bc35565a8d565dba21abcf8e60668abade747fd811fd56755fbc4726e4a"
+      },
+      {
+        "path": "deploy-preview.json",
+        "mode": 420,
+        "inode": 3516074796,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 161,
+        "sha256": "7ce6fbc4fb202d2f342e2eb5686a39503022e98b036f8d457410ef1a98e154b8"
+      },
+      {
+        "path": "fireworks-tech-graph/CHANGELOG.md",
+        "mode": 420,
+        "inode": 3515903374,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3507,
+        "sha256": "dcb46d9bbcd47c68cdeaf65c8604773c629c6e4f20bd6aa904b32e570a62d4c0"
+      },
+      {
+        "path": "fireworks-tech-graph/CONTRIBUTING.md",
+        "mode": 420,
+        "inode": 3515903375,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 882,
+        "sha256": "198f0f802014fa13cc58df4a46c0c974bfef5c27dc702a2d60ff81bb038eff12"
+      },
+      {
+        "path": "fireworks-tech-graph/LICENSE",
+        "mode": 420,
+        "inode": 3515903376,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1090,
+        "sha256": "a71a3dde0999e54206cc012fd97f358e9407e030b1110bac31aaf83834ea2c6d"
+      },
+      {
+        "path": "fireworks-tech-graph/README.md",
+        "mode": 420,
+        "inode": 3515903377,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 38456,
+        "sha256": "059883a4cd22ff8dd74c088188f00e9af755e03e63e2140f48cdedf19c9a52b6"
+      },
+      {
+        "path": "fireworks-tech-graph/README.zh.md",
+        "mode": 420,
+        "inode": 3515903378,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 36148,
+        "sha256": "e177c8928e9e5f9fc526a7afa0c457bf7c9929935013cc733b1c8e6460ab5e88"
+      },
+      {
+        "path": "fireworks-tech-graph/SKILL.md",
+        "mode": 420,
+        "inode": 3515903379,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 32478,
+        "sha256": "fcb6ea52730af1f42f4746356809994a6b5e5fdad03f18711a7b835d6849da67"
+      },
+      {
+        "path": "fireworks-tech-graph/agents/openai.yaml",
+        "mode": 420,
+        "inode": 3515903381,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 389,
+        "sha256": "10ecb609394c9546d8820a05523b192ab1da5f508694c22802e2a52a48b9a79a"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/icons/cloud/manifest-v1.json",
+        "mode": 420,
+        "inode": 3515903385,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1588,
+        "sha256": "4ecb155dc83b0106a2358027682704ab261627e028016d95c3cafc8678119d43"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style1-flat.gif",
+        "mode": 420,
+        "inode": 3515903387,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 269337,
+        "sha256": "db22b38f0c54d4d77c464085c66e81558fcca1ece9d352fb17f96ff06244b25e"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style1-flat.png",
+        "mode": 420,
+        "inode": 3515903388,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 213921,
+        "sha256": "afa1f96eea2121f3cb964db116ff530913c925213564c01a67a66e5f08eb3d97"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style10-cloud-fabric.gif",
+        "mode": 420,
+        "inode": 3515903389,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 340823,
+        "sha256": "d02fa0d67cd4fd621fe94635938de8b6066594b7060e08cf92bbcc008c54e29f"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style10-cloud-fabric.png",
+        "mode": 420,
+        "inode": 3515903390,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 272115,
+        "sha256": "4fa603ca15ae7a523eb328b0b9a995828484d82c38fcb612daec149bd7a64f35"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style11-event-transit.gif",
+        "mode": 420,
+        "inode": 3515903391,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 184537,
+        "sha256": "f3995d0269732277b6e80f5f24849b26d710f9a6c34642e94c61de000cd08637"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style11-event-transit.png",
+        "mode": 420,
+        "inode": 3515903392,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 226413,
+        "sha256": "a5a321ba6a26023d633524e264d5816fc4c7c03831db8ef9e179c8dda6cdd333"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style12-ops-pulse.gif",
+        "mode": 420,
+        "inode": 3515903393,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 356902,
+        "sha256": "26f5657f4430f337daec744a761bc27f8554f4708bd9a564bff198fc83507800"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style12-ops-pulse.png",
+        "mode": 420,
+        "inode": 3515903394,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 264118,
+        "sha256": "ef5c30a70e53c34c9f54d3456304437bfadd50c2e7f49f812ffaf87a7d867eff"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style2-dark.gif",
+        "mode": 420,
+        "inode": 3515903395,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 388446,
+        "sha256": "54ff54b2694ae12b995f59f7bfac658d733298e72ac0238c948fc61e41dec9d4"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style2-dark.png",
+        "mode": 420,
+        "inode": 3515903396,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 272830,
+        "sha256": "1c1e6d2add2e2bbda3f74524775020f164d1249938b5946a6b0485a7a60cb961"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style3-blueprint.gif",
+        "mode": 420,
+        "inode": 3515903397,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 283449,
+        "sha256": "94405804ba16bd6dd1b6b77c0acee576e119ef80909037418cdd9851b66033cb"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style3-blueprint.png",
+        "mode": 420,
+        "inode": 3515903398,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 236510,
+        "sha256": "cd140a8dde475398296db3dd7fa3c312d568fadb04cb4bf607e316820225743e"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style4-notion.gif",
+        "mode": 420,
+        "inode": 3515903399,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 211403,
+        "sha256": "ef74b2582e24b9aeda41dfc1cac00aa4e45754a2da83949615b5c01719af04f5"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style4-notion.png",
+        "mode": 420,
+        "inode": 3515903400,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 143604,
+        "sha256": "8f7ed315e725ad307f2736b1a7ecd9934aa970af2d2f4b441c89a3acc84d6aa0"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style5-glass.gif",
+        "mode": 420,
+        "inode": 3515903401,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 376688,
+        "sha256": "c89b0278b3792b179941f4efda300690eb769783b35b2bd055705f73cdda5314"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style5-glass.png",
+        "mode": 420,
+        "inode": 3515903402,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 253399,
+        "sha256": "c0a7172d2a3a2361bc22369f9aeced270234b82376ed8e129a1f9bc782f59132"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style6-claude.gif",
+        "mode": 420,
+        "inode": 3515903403,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 246718,
+        "sha256": "390fda2e36af77f8fe798ed93136bb9874975cffa9eb91842aa2fa430d35e67b"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style6-claude.png",
+        "mode": 420,
+        "inode": 3515903404,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 203000,
+        "sha256": "b62c59db7bb47a2e27bac3c4124f73f36f9ddff04a604d045a31282197cd8558"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style7-openai.gif",
+        "mode": 420,
+        "inode": 3515903405,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 165225,
+        "sha256": "672f9f62d0800f25918db5c411014b1fbfdde64cd5cd700f2fcb16105d4cc97e"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style7-openai.png",
+        "mode": 420,
+        "inode": 3515903406,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 170499,
+        "sha256": "baddb80a446f379c30a9c78e8e7653fae837699b0a22f93fc3bb30c1e72168be"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style8-dark-luxury.gif",
+        "mode": 420,
+        "inode": 3515903407,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 234825,
+        "sha256": "186e28cc8a35ad0434558308562c7a2c743055e3b8bbc2b3865758af39080056"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style8-dark-luxury.png",
+        "mode": 420,
+        "inode": 3515903408,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 133953,
+        "sha256": "1e3ef1a2baee3f3fc7d991c7b2d9155e0e6ba6a21af53a11746f08590706013b"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style9-c4-review-canvas.gif",
+        "mode": 420,
+        "inode": 3515903409,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 205572,
+        "sha256": "ebc1d337a38d55ba2010191c90e534d94f394dd64205a36d3a205c78771c0b5e"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/sample-style9-c4-review-canvas.png",
+        "mode": 420,
+        "inode": 3515903410,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 260268,
+        "sha256": "899501db7ce0c21f4ce0a7a1bff72194eac88cd8d16a355e82f416320f250702"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/showcase-12-styles.gif",
+        "mode": 420,
+        "inode": 3515903411,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1020419,
+        "sha256": "361c06f415e14915198e37302beb884c3e6d223f252c163e8d0c4956a8076b08"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/showcase-12-styles.png",
+        "mode": 420,
+        "inode": 3515903412,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 645686,
+        "sha256": "7b449dcdc457b3deff46e2838acd3a5778e28133f3ce30256e66597e39626efc"
+      },
+      {
+        "path": "fireworks-tech-graph/assets/samples/showcase-gif-manifest.json",
+        "mode": 420,
+        "inode": 3515903413,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4133,
+        "sha256": "082e75d05e87aa92cebdd89ac6844a625904b8703da8f0d1c4e094e8b94538cc"
+      },
+      {
+        "path": "fireworks-tech-graph/docs/CAPABILITIES.md",
+        "mode": 420,
+        "inode": 3515903415,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3929,
+        "sha256": "31d08237be7f6f3226ab8cc9187b58a8590169276d1f5698a7941ee5e430be46"
+      },
+      {
+        "path": "fireworks-tech-graph/docs/ROADMAP.md",
+        "mode": 420,
+        "inode": 3515903416,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 696,
+        "sha256": "6cf4e5bb8d5619400258e2baeb00499bbb4d080c488b7a39e3e42d6975b0d9d2"
+      },
+      {
+        "path": "fireworks-tech-graph/docs/releases/v1.1.0.md",
+        "mode": 420,
+        "inode": 3515903418,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1528,
+        "sha256": "f648b53d5b9b2e74de359b683973be692f162b87b9645d0c03c92a46978334d4"
+      },
+      {
+        "path": "fireworks-tech-graph/docs/releases/v1.2.0.md",
+        "mode": 420,
+        "inode": 3515903419,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2200,
+        "sha256": "fc5d145d47e49651788fae81cf96493a72afcc45f492510f50a5de30f7885d5d"
+      },
+      {
+        "path": "fireworks-tech-graph/examples/README.md",
+        "mode": 420,
+        "inode": 3515903421,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 562,
+        "sha256": "6fb6b85e0a18fbbdcd636478788ed5b8de76afbf6a49debbe2c536b023412334"
+      },
+      {
+        "path": "fireworks-tech-graph/examples/interactive-architecture.html",
+        "mode": 420,
+        "inode": 3515903422,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 27136,
+        "sha256": "e4440203375343354c3faa4d6e57407a44619ab0eebc780e1113b3e70135926a"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/agent-memory-types-style4.json",
+        "mode": 420,
+        "inode": 3515903424,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3865,
+        "sha256": "b25247c5261c0365f70473de9a29ac0b94962b4b66b1a7f2b6690c440de72ace"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/api-flow-style7.json",
+        "mode": 420,
+        "inode": 3515903425,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4418,
+        "sha256": "4d03096787cceb3e2be61567cf12996291dd46d2289bd5394cb30360b48a4473"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/c4-review-canvas-style9.json",
+        "mode": 420,
+        "inode": 3515903426,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4713,
+        "sha256": "a8a0bccddc4b9b762286f3a7f21a5c1fdb98ea32f436d573bb7d3c14d7be27a9"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/cloud-fabric-style10.json",
+        "mode": 420,
+        "inode": 3515903427,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5319,
+        "sha256": "8c180ef8cecdc2419c79912245329ac9fffcc9ff08f8faeeb65541d21c747d4e"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/dark-luxury-style8.svg",
+        "mode": 420,
+        "inode": 3515903428,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 9734,
+        "sha256": "6ade2db83f0fa772c4791e1a09a2c128373125da3bcfa2624434daff72316122"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/event-transit-style11.json",
+        "mode": 420,
+        "inode": 3515903429,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5472,
+        "sha256": "a9fbd96129c9fc54b97b80024cb954d03d471d4c2963f99e71eff276d15d6140"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/mem0-style1.json",
+        "mode": 420,
+        "inode": 3515903430,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4647,
+        "sha256": "e2a8942581dc32e381a670941ef4e6b0754dadb99d42463a1ca960f816e6e4f1"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/microservices-style3.json",
+        "mode": 420,
+        "inode": 3515903431,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5744,
+        "sha256": "fd3cfdbc734d271683b8197e8afd5e6e4e1488f9941cf1085ec3d76be8f80886"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/multi-agent-style5.json",
+        "mode": 420,
+        "inode": 3515903432,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5034,
+        "sha256": "f4664045331c73179c312482b4d68d474513a059ede426891e097e615722b6a9"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/ops-pulse-style12.json",
+        "mode": 420,
+        "inode": 3515903433,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 6620,
+        "sha256": "2ea1d7a153ca8a39c37e9f5c5fd18a47c98a59f35694cd2bd68919d6b86b132c"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style1.json",
+        "mode": 420,
+        "inode": 3515903435,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3257,
+        "sha256": "12a4648b18456b94c7b511cee598250ce31b2b7b57e15b25fc4eb54fc6407f0e"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style10.json",
+        "mode": 420,
+        "inode": 3515903436,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3295,
+        "sha256": "af36faf0486cb8eb3d0c1551c8624f10d20c7c873b4a904e90e221cc838d5128"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style11.json",
+        "mode": 420,
+        "inode": 3515903437,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3296,
+        "sha256": "7fc5fee538bf568d55a0a18461d9c13e1c1d8e5988771afde9e32855c819f590"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style12.json",
+        "mode": 420,
+        "inode": 3515903438,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3292,
+        "sha256": "7e2722779a1d0352ee287d79bd7737de3ff88f48be37d4922c77a2f68fa00f4a"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style2.json",
+        "mode": 420,
+        "inode": 3515903439,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3385,
+        "sha256": "09fd1c871306e82da4c86a89a258ec9287b852bad651b09db0786468dc905dcb"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style3.json",
+        "mode": 420,
+        "inode": 3515903440,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3543,
+        "sha256": "6b6961be7bbf94b30525fc6fc706cc47ab59ce8ac66146eac82e20afbc6f1952"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style4.json",
+        "mode": 420,
+        "inode": 3515903441,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3246,
+        "sha256": "f1e0d1da6418ba933fae98bb1784af802e25124901866a1b8176ea5ac56c188a"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style5.json",
+        "mode": 420,
+        "inode": 3515903442,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3336,
+        "sha256": "1fb0cccb5e61d1da87288368e228f3aef7c1879dfe21ddbcc56a98e8bb3c1415"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style6.json",
+        "mode": 420,
+        "inode": 3515903443,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3235,
+        "sha256": "37079578476ba95bb0d676e8c4365937478aefb36c62fa5280b96e6c4b0d9fa0"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style7.json",
+        "mode": 420,
+        "inode": 3515903444,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3235,
+        "sha256": "ed20cb6bce532ec57bd4d74310ef77773071cba5e2abe811385e1f4af34e697e"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style9.json",
+        "mode": 420,
+        "inode": 3515903445,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3297,
+        "sha256": "8c7c9e9bd37a209e21aeab83b1ce407158614354ba94b6f984e321d9efa9ed22"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/system-architecture-style6.json",
+        "mode": 420,
+        "inode": 3515903446,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4947,
+        "sha256": "427127297757d7672ab365e37983a2a09bc55b26a420be9b44dc67e7ac5b9553"
+      },
+      {
+        "path": "fireworks-tech-graph/fixtures/tool-call-style2.json",
+        "mode": 420,
+        "inode": 3515903447,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4516,
+        "sha256": "c58fb65ae22be6efec4648be6f88aa370b17f1a2087a6303889fa3a3e059b466"
+      },
+      {
+        "path": "fireworks-tech-graph/package.json",
+        "mode": 420,
+        "inode": 3515903448,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1473,
+        "sha256": "3b799622cac933e7a70eb98928e4ab8a743ebb9cb15029c3c7fd76abee37cf38"
+      },
+      {
+        "path": "fireworks-tech-graph/references/composition-quality-contract.md",
+        "mode": 420,
+        "inode": 3515903450,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3996,
+        "sha256": "ac91eeefe57bf1ad40a9de22b92f97eaeefc3baaee5c7dca106addf1c285fb50"
+      },
+      {
+        "path": "fireworks-tech-graph/references/icons.md",
+        "mode": 420,
+        "inode": 3515903451,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 14704,
+        "sha256": "d8b3b95fa92e4c6b1921ba827c81294c99beb1d8298d526fd11ba97dacea8256"
+      },
+      {
+        "path": "fireworks-tech-graph/references/motion-effects.md",
+        "mode": 420,
+        "inode": 3515903452,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 22396,
+        "sha256": "1a0d1cd0358db0975f10f7413081ae5dd9c93a2996743e33214b65b662dc45a1"
+      },
+      {
+        "path": "fireworks-tech-graph/references/png-export.md",
+        "mode": 420,
+        "inode": 3515903453,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1634,
+        "sha256": "e38c7027d8c4851cc6cd9d252bb2fb7ac357c63a0e04597d199811b8a972b85f"
+      },
+      {
+        "path": "fireworks-tech-graph/references/style-1-flat-icon.md",
+        "mode": 420,
+        "inode": 3515903454,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3120,
+        "sha256": "5f4d176706c45416713ea04fd791179edd1934c1d6cdc4de01a0fb30648745af"
+      },
+      {
+        "path": "fireworks-tech-graph/references/style-10-cloud-fabric.md",
+        "mode": 420,
+        "inode": 3515903455,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3719,
+        "sha256": "535668862129feac0b15dd0b9d34586616a10ea4f93754d8b464aa9b21b3603c"
+      },
+      {
+        "path": "fireworks-tech-graph/references/style-11-event-transit.md",
+        "mode": 420,
+        "inode": 3515903456,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3286,
+        "sha256": "e6021205e8dbe41effe85fd9c70ec778e8cb1b861e338627ec4ed9af0fdbf716"
+      },
+      {
+        "path": "fireworks-tech-graph/references/style-12-ops-pulse.md",
+        "mode": 420,
+        "inode": 3515903457,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3044,
+        "sha256": "da7af830265f8afc5ad62f56f7b46dfcc88bbaa6ccf67c7cc279e9b2bcb23862"
+      },
+      {
+        "path": "fireworks-tech-graph/references/style-2-dark-terminal.md",
+        "mode": 420,
+        "inode": 3515903458,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2878,
+        "sha256": "5d25eaee6c02b5162634f0bd62538983bad6a284247a5e445022e1b4f92e6a28"
+      },
+      {
+        "path": "fireworks-tech-graph/references/style-3-blueprint.md",
+        "mode": 420,
+        "inode": 3515903459,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3238,
+        "sha256": "fbe9f1e33afc81317337c9e3f2f88947c93fb18b3233df87add67c0c626fc8eb"
+      },
+      {
+        "path": "fireworks-tech-graph/references/style-4-notion-clean.md",
+        "mode": 420,
+        "inode": 3515903460,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2822,
+        "sha256": "c46c2903cc29a9470d719b0e3db52aa3229bdfb849dd925dff4afd4c3cf464a5"
+      },
+      {
+        "path": "fireworks-tech-graph/references/style-5-glassmorphism.md",
+        "mode": 420,
+        "inode": 3515903461,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3723,
+        "sha256": "448af7e22458bda19b4fe5fdb6f04077f199499564a61e0441581155d0b7a5da"
+      },
+      {
+        "path": "fireworks-tech-graph/references/style-6-claude-official.md",
+        "mode": 420,
+        "inode": 3515903462,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 6941,
+        "sha256": "a8a2517134298b2b10fa5e55e29f8a39aacee463eb145bc86a2717b5146e2477"
+      },
+      {
+        "path": "fireworks-tech-graph/references/style-7-openai.md",
+        "mode": 420,
+        "inode": 3515903463,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 6871,
+        "sha256": "e364ed1e1701629d7ea7f9b87b1376164ea86b79d9db9980e5683768c338306e"
+      },
+      {
+        "path": "fireworks-tech-graph/references/style-8-dark-luxury.md",
+        "mode": 420,
+        "inode": 3515903464,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 7684,
+        "sha256": "a043c829cfc1018547b6beabe9c233ff142b7031d57816c51570b8f266e1b546"
+      },
+      {
+        "path": "fireworks-tech-graph/references/style-9-c4-review-canvas.md",
+        "mode": 420,
+        "inode": 3515903465,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3356,
+        "sha256": "46de4efb83c0359018458c71bd0f5ae9c46b063ab34f7aaa61db638fb02c437a"
+      },
+      {
+        "path": "fireworks-tech-graph/references/style-diagram-matrix.md",
+        "mode": 420,
+        "inode": 3515903466,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 9422,
+        "sha256": "3bb696a40279996f7aa32164fe489691ca5c5381ef0e9ea614b5250dda9226bb"
+      },
+      {
+        "path": "fireworks-tech-graph/references/svg-layout-best-practices.md",
+        "mode": 420,
+        "inode": 3515903467,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4218,
+        "sha256": "12f3b6fec94d8d4589ea5507ed767a598008386e7eb8e1b02761a5110dc7d146"
+      },
+      {
+        "path": "fireworks-tech-graph/schemas/architecture-v1.schema.json",
+        "mode": 420,
+        "inode": 3515903469,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 288,
+        "sha256": "4dab8e49edd5e138eb20279f9a5206e928f474cfa719b7902ea9b1ae55f9b5f1"
+      },
+      {
+        "path": "fireworks-tech-graph/schemas/diagram-v1.schema.json",
+        "mode": 420,
+        "inode": 3515903470,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 6917,
+        "sha256": "e7210b0ba72ec9ed3a50c40be2c79742c13ae4e6001f92037a915e7d92ed2f69"
+      },
+      {
+        "path": "fireworks-tech-graph/schemas/sequence-v1.schema.json",
+        "mode": 420,
+        "inode": 3515903471,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 280,
+        "sha256": "631776ae7d46fcc3d2a33719b8bf530a4a45f5fa76bfca29fb0c6f5e8848229f"
+      },
+      {
+        "path": "fireworks-tech-graph/schemas/workflow-v1.schema.json",
+        "mode": 420,
+        "inode": 3515903472,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 308,
+        "sha256": "44823f39ef79bbe19a2b37d786560d5f77d222f86de51c2d0e5732d8be2f0aa8"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/README.md",
+        "mode": 420,
+        "inode": 3515903474,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 11694,
+        "sha256": "4c3a1d8f4ac252d74f97efdc242195f285d697abdb6248f6c441ddcb54a88a2a"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/composition_quality.py",
+        "mode": 420,
+        "inode": 3515903475,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 9638,
+        "sha256": "a218cdb5f028d2730ae479b62c67d484894bfd1c7bf989389bc43dac21e4840c"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/diagram_ir.py",
+        "mode": 493,
+        "inode": 3515903476,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 8081,
+        "sha256": "c21b1c4fea174d415972c76e24e87bc00aedee6b2c0111c3a3b92437fa06b424"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/export-interactive-html.py",
+        "mode": 493,
+        "inode": 3515903477,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 182,
+        "sha256": "b273ae2b6396859bcd772c9998023bf116f926a83b3806e6c827873d90ffc8fc"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/fireworks.py",
+        "mode": 493,
+        "inode": 3515903478,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 8672,
+        "sha256": "12d466f8272feb4efefae9d9e06d26baf669b95fb1022fae12eeb6e7d135839c"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/fireworks_geometry.py",
+        "mode": 493,
+        "inode": 3515903479,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 14195,
+        "sha256": "a25df7ba4ac074842a82e1e81f820753ca3888fdb19a0cd307466f4bf50dccab"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/generate-diagram.sh",
+        "mode": 493,
+        "inode": 3515903480,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 5620,
+        "sha256": "f6c6770d4fe89e47c3cff59764d3f220e040f094d9a6705e9475abf7054226c0"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/generate-from-template.py",
+        "mode": 493,
+        "inode": 3515903481,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 155097,
+        "sha256": "064a37f0c2e080c4c7b36c10c2e6b2843725fef02f3c1f2a83df2bb754be7369"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/interactive_html.py",
+        "mode": 493,
+        "inode": 3515903482,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 16731,
+        "sha256": "49e28a1ebb242236e970935adf451ab02bf3f86b427504f6fd6ea097569f4e41"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/motion.py",
+        "mode": 420,
+        "inode": 3515903483,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 104542,
+        "sha256": "6fe89b3811396a9050403fbc173810651e4e74a71bff66d16661f64de348dc89"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/semantic_contracts.py",
+        "mode": 420,
+        "inode": 3515903484,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 31022,
+        "sha256": "c8c594f18bbdd6016f012fc231d6c8e78810663c52cb18be8d316b49fe39bb70"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/svg2gif.js",
+        "mode": 420,
+        "inode": 3515903485,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 159553,
+        "sha256": "92754f34392249a4f0f2db6b3343adab4d6736b7b020334e25af9baaa3203fb5"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/svg2png.js",
+        "mode": 493,
+        "inode": 3515903486,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1746,
+        "sha256": "eb3a2c63992ce281dddfb8a8a9f1db86822ad45f2a9813c5f8b3c6b112af4924"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/test-all-styles.sh",
+        "mode": 493,
+        "inode": 3515903487,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 6405,
+        "sha256": "01732f5f192f7d42ca11ba7509f9cb7bfd9bc3a3c57f4206346b76276ee4ed64"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/validate-svg.sh",
+        "mode": 493,
+        "inode": 3515903488,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3576,
+        "sha256": "d563870d62161b0ec48bc6d457af2d8a46870e341d51817080fdfe8f26cb2b6e"
+      },
+      {
+        "path": "fireworks-tech-graph/scripts/validate_svg.py",
+        "mode": 420,
+        "inode": 3515903489,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 39438,
+        "sha256": "1019f7a98f749c8dc563d2efa1ea2b7e73b176409f2665b3007ed94772e39ae6"
+      },
+      {
+        "path": "fireworks-tech-graph/templates/agent-architecture.svg",
+        "mode": 420,
+        "inode": 3515903491,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1324,
+        "sha256": "5a7aa6a747bb0591beec6524f18d89772e314d927614524eee330f59bfb98737"
+      },
+      {
+        "path": "fireworks-tech-graph/templates/architecture.svg",
+        "mode": 420,
+        "inode": 3515903492,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1055,
+        "sha256": "e8cb668e02ba42c5be7a0fbf7be97850a2622e7a141fff668616fbb331039162"
+      },
+      {
+        "path": "fireworks-tech-graph/templates/comparison-matrix.svg",
+        "mode": 420,
+        "inode": 3515903493,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 612,
+        "sha256": "d6b44cf5ec097398f500d493ed2ee87ff387ecaf027786235d8e50aa015dd2e6"
+      },
+      {
+        "path": "fireworks-tech-graph/templates/data-flow.svg",
+        "mode": 420,
+        "inode": 3515903494,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1324,
+        "sha256": "5a7aa6a747bb0591beec6524f18d89772e314d927614524eee330f59bfb98737"
+      },
+      {
+        "path": "fireworks-tech-graph/templates/er-diagram.svg",
+        "mode": 420,
+        "inode": 3515903495,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1003,
+        "sha256": "bc607a48cb66ca9626ff89bc2c9fbd97a61f2ba4a553c1b4eb36af84e19eb8c0"
+      },
+      {
+        "path": "fireworks-tech-graph/templates/flowchart.svg",
+        "mode": 420,
+        "inode": 3515903496,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 860,
+        "sha256": "46ae9a045dd8d09b32e3040d8e886369ae9a65ca841eaa5ce35039eb8156159c"
+      },
+      {
+        "path": "fireworks-tech-graph/templates/sequence.svg",
+        "mode": 420,
+        "inode": 3515903497,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 856,
+        "sha256": "d719d22c55cbfaa60cd65f9b39d0f5095062dc4de7f207404ba79971fae010eb"
+      },
+      {
+        "path": "fireworks-tech-graph/templates/state-machine.svg",
+        "mode": 420,
+        "inode": 3515903498,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 846,
+        "sha256": "60f0f85d1750a42a5df0e00fdf74e9c0e652c7dcbca6925eff2833cf105022ea"
+      },
+      {
+        "path": "fireworks-tech-graph/templates/timeline.svg",
+        "mode": 420,
+        "inode": 3515903499,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 832,
+        "sha256": "35a3539f9920243eb0b7d07286cf35545569c87f6e54a4b78274b2f11845b4cf"
+      },
+      {
+        "path": "fireworks-tech-graph/templates/use-case.svg",
+        "mode": 420,
+        "inode": 3515903500,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 947,
+        "sha256": "ae5cc1d20fe0992fb3cda159d94f21e8b7e8b45d85bc735b06034932d9d75ac0"
+      },
+      {
+        "path": "fireworks-tech-graph/tests/test_cli.py",
+        "mode": 420,
+        "inode": 3515903502,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 14906,
+        "sha256": "33ffb3f2b767577f377b4729f7ee5a4bc129893951f37322a565b198ac7e3bc7"
+      },
+      {
+        "path": "fireworks-tech-graph/tests/test_diagram_ir.py",
+        "mode": 420,
+        "inode": 3515903503,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 3994,
+        "sha256": "9235229b62f4992f0ec40850a2a1bba8b2abff8a817c87d59e4524c4f316f745"
+      },
+      {
+        "path": "fireworks-tech-graph/tests/test_geometry_contracts.py",
+        "mode": 420,
+        "inode": 3515903504,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 18850,
+        "sha256": "77e3bd3b761718260f48d2f6335005fff0d15689261958cdde25b19327b26026"
+      },
+      {
+        "path": "fireworks-tech-graph/tests/test_interactive_html.py",
+        "mode": 420,
+        "inode": 3515903505,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4476,
+        "sha256": "e6ea94ae24d1f0faecbc062871e92ec1835924b03fb00a1d39a13079e9c4cd23"
+      },
+      {
+        "path": "fireworks-tech-graph/tests/test_motion.py",
+        "mode": 420,
+        "inode": 3515903506,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 143660,
+        "sha256": "4a5e339061aba47bd1ba41fb8008bde4a1b7c6469dff2a343d2a82924e7ba708"
+      },
+      {
+        "path": "fireworks-tech-graph/tests/test_python_compatibility.py",
+        "mode": 420,
+        "inode": 3515903507,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 697,
+        "sha256": "795f0fc82a1e973170679f50e7486a27b15c474ecbd55d0a3af6bcd6f2ec089e"
+      },
+      {
+        "path": "fireworks-tech-graph/tests/test_semantic_contracts.py",
+        "mode": 420,
+        "inode": 3515903508,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 19944,
+        "sha256": "a12bff9f18b6d33aa406ec68a6b986b3dd047a00a6ca8565e3ecf1e2d6ff01c3"
+      },
+      {
+        "path": "fireworks-tech-graph/tests/test_skill_compatibility.py",
+        "mode": 420,
+        "inode": 3515903509,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 9031,
+        "sha256": "cfc651c7d16d11c3d5fe349cff883c05ddeb42bd0f3aa66c395cd37c4d053222"
+      },
+      {
+        "path": "fireworks-tech-graph/tests/test_validate_svg.py",
+        "mode": 420,
+        "inode": 3515903510,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 11988,
+        "sha256": "474e3efdea8fe84288b96ae4311bacd7887f815b1bde5bde05b838bd6c5eed68"
+      },
+      {
+        "path": "fireworks-tech-graph-v1.2.0.zip",
+        "mode": 420,
+        "inode": 3515885114,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 7217666,
+        "sha256": "01edddef492988b7144439540bc0f6cd1f8baaa8ed2493c1e0cd35fa35668ef0"
+      },
+      {
+        "path": "install-local.json",
+        "mode": 420,
+        "inode": 3515967583,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 248,
+        "sha256": "ac1af609d6483cedbb79984baaa5ecbe1c1be4b30cd0e4426d89e3599e49e482"
+      },
+      {
+        "path": "install-local.stderr",
+        "mode": 420,
+        "inode": 3515967584,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "library-commit.stderr",
+        "mode": 420,
+        "inode": 3518202671,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 72,
+        "sha256": "02d71eb6b875f77a19aaf773b946f1ca4417d3629c0b8f344115946c49a5475a"
+      },
+      {
+        "path": "library-commit.stdout",
+        "mode": 420,
+        "inode": 3518202670,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 9281,
+        "sha256": "aee46b912a1928b765801923243720af2d48dcd3ec9f8e4f87899f3a428f0294"
+      },
+      {
+        "path": "library-publication-verification.json",
+        "mode": 420,
+        "inode": 3518383635,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 32229,
+        "sha256": "2e71d4e3a135a3e44b3e35d4de45223635f1b82ba559601423f3f500029e3eb8"
+      },
+      {
+        "path": "library-push.json",
+        "mode": 420,
+        "inode": 3518269229,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 387,
+        "sha256": "a352d113ba6be81eca9bf8a265239c1718b4b462590d8291f561102ed1288d31"
+      },
+      {
+        "path": "library-push.stderr",
+        "mode": 420,
+        "inode": 3518269231,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "library-remote-archive.zip",
+        "mode": 420,
+        "inode": 3518362294,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 38703549,
+        "sha256": "7928aa08a4fcee420e1759aee9493196371364c3575a2ad2e0576e21bd9ca95a"
+      },
+      {
+        "path": "library-remote-commit.json",
+        "mode": 420,
+        "inode": 3518361023,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 851,
+        "sha256": "195ceee6a8efe2b91522842e03808e1360ecd5ca98b21d2d1dc7294c889ae2ef"
+      },
+      {
+        "path": "library-remote-tree.json",
+        "mode": 420,
+        "inode": 3518359064,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1047427,
+        "sha256": "8ce3aed6f3a3b2db65dfe0ceacc9480597cc9692054fa6cd7f15193022f311cc"
+      },
+      {
+        "path": "local-update.json",
+        "mode": 420,
+        "inode": 3515971998,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 136,
+        "sha256": "8d4390c375ee6992dee0977a22d1c20a67dee44b2a783babef9be5fa4b0c2bdf"
+      },
+      {
+        "path": "local-update.stderr",
+        "mode": 420,
+        "inode": 3515971999,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "native-Claude-reader-lifecycle-v2.json",
+        "mode": 420,
+        "inode": 3517035259,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 106932,
+        "sha256": "75781b234f26d19c08de28cd003176715f3cf4b61d7365bec606df255be9fa87"
+      },
+      {
+        "path": "native-Claude-reader-lifecycle-v2.stderr",
+        "mode": 420,
+        "inode": 3517028101,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "native-Claude-reader-lifecycle-v2.stdout",
+        "mode": 420,
+        "inode": 3517028100,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 64,
+        "sha256": "eb65992a5420bd795be00fe608fcef4da8f111665fc7a05cc6bbed31c0d494e8"
+      },
+      {
+        "path": "native-Claude-reader-lifecycle.json",
+        "mode": 420,
+        "inode": 3516862733,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 16100,
+        "sha256": "42dcee8018b619587cbe210b5129b05e308b7621c40bf90f60c39a4f7e8103f9"
+      },
+      {
+        "path": "native-Claude-reader-lifecycle.stderr",
+        "mode": 420,
+        "inode": 3516860999,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "native-Claude-reader-lifecycle.stdout",
+        "mode": 420,
+        "inode": 3516860997,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 117,
+        "sha256": "efd3df0f345b704cf2ea8d647e7a063a07d0d1329ff45d0bdb4ce048ab8a3679"
+      },
+      {
+        "path": "native-Manager-final-full-show.json",
+        "mode": 420,
+        "inode": 3516941653,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 38596,
+        "sha256": "6c07c21186741534c07e9855dbb8428e423ed5629aa04d1f7b2f154272125910"
+      },
+      {
+        "path": "native-live-preimage.json",
+        "mode": 384,
+        "inode": 3515967582,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1403902,
+        "sha256": "835332bdfdae62b4b486b2e6222cdbe8fab942f10681b753d4deb65ad6e73747"
+      },
+      {
+        "path": "native-reader-lifecycle-v2.mjs",
+        "mode": 420,
+        "inode": 3517028095,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4766,
+        "sha256": "1f8bbbdbb88aaf031a0f2dd66d85dd529f05522cc8b185a123e01c1df84f0884"
+      },
+      {
+        "path": "native-reader-lifecycle.mjs",
+        "mode": 420,
+        "inode": 3516860993,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 4752,
+        "sha256": "533735cd17592753bff0a2fbdd10c8f6d000b20d017bb3008e399d4ecbdcbb50"
+      },
+      {
+        "path": "official-check.json",
+        "mode": 420,
+        "inode": 3515970330,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 173,
+        "sha256": "051a943d0b62c4d2bff107a633e97a8bd71e578e072d761203fe2e3bbcc2db27"
+      },
+      {
+        "path": "official-check.stderr",
+        "mode": 420,
+        "inode": 3515970331,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "official-complete-package-manifest.json",
+        "mode": 420,
+        "inode": 3515903372,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 33417,
+        "sha256": "ef45db6d7326819581a385051233c1dc46c920d78a8cc64ad55002764dea73e7"
+      },
+      {
+        "path": "official-release.json",
+        "mode": 420,
+        "inode": 3515885126,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 9751,
+        "sha256": "7aa08beadcc51ed22baa25ea51c09cd636d79a6e060dda06e6f3a76579764ebe"
+      },
+      {
+        "path": "official-source-tree.json",
+        "mode": 420,
+        "inode": 3515885367,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 78753,
+        "sha256": "2924145b49ab3c3bf250b098d7e0e0bd443d159e1e3686c1d45d93e88792dd60"
+      },
+      {
+        "path": "official-update.json",
+        "mode": 420,
+        "inode": 3515970628,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 135,
+        "sha256": "5340c0bdcd6b7769b035da7e052d5a0b751b61d2afa941bb25b850ab3de43bcb"
+      },
+      {
+        "path": "official-update.stderr",
+        "mode": 420,
+        "inode": 3515970629,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "progress-before-fireworks.md",
+        "mode": 420,
+        "inode": 3518543372,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 260275,
+        "sha256": "60137070a0331be134080fafbba75ae3333c931bd64316ff716da6c350f91e68"
+      },
+      {
+        "path": "recovery-map-before-fireworks.json",
+        "mode": 420,
+        "inode": 3518130348,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 538292,
+        "sha256": "a04ad612bc3b8b14888a2347d85652995e991259371cc167c20c51928cf2f327"
+      },
+      {
+        "path": "recovery-map-delta.json",
+        "mode": 420,
+        "inode": 3518130457,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 847,
+        "sha256": "99d3a17995aa4cf837fa220b235a82fdd4fa4432625800c6ceb1da7509f7f00d"
+      },
+      {
+        "path": "schema-generation.txt",
+        "mode": 420,
+        "inode": 3515958246,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "source-apply.json",
+        "mode": 420,
+        "inode": 3515969342,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 476,
+        "sha256": "605a2f661c7d34b503381f5f9c59b96333cba9a2b9a06552e3eba9da945974ec"
+      },
+      {
+        "path": "source-apply.stderr",
+        "mode": 420,
+        "inode": 3515969343,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "source-check.stderr",
+        "mode": 420,
+        "inode": 3518543996,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 219,
+        "sha256": "38f827d955222045b1c474e8ceaa91950f0780fec25b5f63703fc9e4215c300a"
+      },
+      {
+        "path": "source-check.stdout",
+        "mode": 420,
+        "inode": 3518543995,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 66,
+        "sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+      },
+      {
+        "path": "source-commit.stderr",
+        "mode": 420,
+        "inode": 3519164854,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 72,
+        "sha256": "02d71eb6b875f77a19aaf773b946f1ca4417d3629c0b8f344115946c49a5475a"
+      },
+      {
+        "path": "source-commit.stdout",
+        "mode": 420,
+        "inode": 3519164852,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 203,
+        "sha256": "b498fc8503264795b44ec8d8bb2c8fc54d1a39b9ed645861b8081282c2fd5a35"
+      },
+      {
+        "path": "source-dry-run.json",
+        "mode": 420,
+        "inode": 3515968564,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 475,
+        "sha256": "2e3678b9846e2aa961d0388aa2a13b0e46aa9c895763792107dba1834abef92a"
+      },
+      {
+        "path": "source-dry-run.stderr",
+        "mode": 420,
+        "inode": 3515968565,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "source-format.stderr",
+        "mode": 420,
+        "inode": 3518543381,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 217,
+        "sha256": "76e7ccb384ec4a6cded4f45e16b7e971d400e45f8ef2809d3eb48acae30ca660"
+      },
+      {
+        "path": "source-format.stdout",
+        "mode": 420,
+        "inode": 3518543380,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 178,
+        "sha256": "10ac1ba1169a83696188fa5c94aee60f506e373305724ec93712ecd9d2186181"
+      },
+      {
+        "path": "source-publication-verification.json",
+        "mode": 420,
+        "inode": 3519462618,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1813,
+        "sha256": "ff88a2da969aa982bd04a605bf9fd1415913de46c5d85e516e85683ee6eab5c9"
+      },
+      {
+        "path": "source-published-archive.zip",
+        "mode": 420,
+        "inode": 3519452784,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 327003694,
+        "sha256": "bb0c5d57718e90b85c63f35bf9cf7b91cb3fe53030ac21d5bcb62f506f796078"
+      },
+      {
+        "path": "source-published-commit.json",
+        "mode": 420,
+        "inode": 3519452735,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 854,
+        "sha256": "aa05aa05a7ec42ddccf30fd68724a80cc4aff2f104f9e8c54cb6dee497a64a51"
+      },
+      {
+        "path": "source-published-tree.json",
+        "mode": 420,
+        "inode": 3519452706,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 2139634,
+        "sha256": "0d7436166531ff4dc0244d67389bb4bc240c1c86486193cbb410da429d3b118d"
+      },
+      {
+        "path": "source-push-native-HTTPS.stderr",
+        "mode": 420,
+        "inode": 3519310910,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 93,
+        "sha256": "a8c45534c8af55a4918ea51237ff4cc65d203427c14371c2b15779c4a95f1f5e"
+      },
+      {
+        "path": "source-push-native-HTTPS.stdout",
+        "mode": 420,
+        "inode": 3519310909,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "source-push.stderr",
+        "mode": 420,
+        "inode": 3519201937,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 174,
+        "sha256": "cec2649e6cb8db7b056111a36363ad16acb581d948d3dc4012a1d12873b683db"
+      },
+      {
+        "path": "source-push.stdout",
+        "mode": 420,
+        "inode": 3519201936,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "source-remote-archive.zip",
+        "mode": 420,
+        "inode": 3519216198,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 14,
+        "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+      },
+      {
+        "path": "source-remote-commit.json",
+        "mode": 420,
+        "inode": 3519213438,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 174,
+        "sha256": "f4205ab137f9d685f6b557190c1200c01faf242a0839068218f93d982ba2a04f"
+      },
+      {
+        "path": "source-remote-tree.json",
+        "mode": 420,
+        "inode": 3519210224,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 164,
+        "sha256": "9aa3b16b4ac72e8416868eea03fb74481e7c94aed7a4fd383044e5ab58c79d77"
+      },
+      {
+        "path": "source-restore-apply.json",
+        "mode": 420,
+        "inode": 3516059072,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 476,
+        "sha256": "605a2f661c7d34b503381f5f9c59b96333cba9a2b9a06552e3eba9da945974ec"
+      },
+      {
+        "path": "source-restore-apply.stderr",
+        "mode": 420,
+        "inode": 3516059073,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "source-restore-dry-run.json",
+        "mode": 420,
+        "inode": 3515986016,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 475,
+        "sha256": "2e3678b9846e2aa961d0388aa2a13b0e46aa9c895763792107dba1834abef92a"
+      },
+      {
+        "path": "source-restore-dry-run.stderr",
+        "mode": 420,
+        "inode": 3515986017,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "source-rollback-local.json",
+        "mode": 420,
+        "inode": 3515971193,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 248,
+        "sha256": "ac1af609d6483cedbb79984baaa5ecbe1c1be4b30cd0e4426d89e3599e49e482"
+      },
+      {
+        "path": "source-rollback-local.stderr",
+        "mode": 420,
+        "inode": 3515971194,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "source-test.stderr",
+        "mode": 420,
+        "inode": 3519036582,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 125,
+        "sha256": "e9a9f61213823832ba1111016e47ff5e6cb687ef66ef07db5ac869828cf44701"
+      },
+      {
+        "path": "source-test.stdout",
+        "mode": 420,
+        "inode": 3519036580,
+        "device": 16777230,
+        "type": "regular",
+        "bytes": 1649,
+        "sha256": "436149224466d1d5abe1e46f9e8e353449a35650c3603f2a4c5befc1af4216ad"
+      }
+    ],
+    "preservation": "Official 122-file source in verified native library/remote Git, existing source acceptance lineage and immutable successful/failed receipts, sibling package bytes/modes and current explicit choices. Private generated state is inventoried metadata-only, not read/exported or hashed.",
+    "exit_condition": "Signed source acceptance already fully read back; every candidate manifest identity/hash or private metadata remains equal and all directories empty after no-follow leaf deletion. Receipt/logs are durable here; official exact data consumed by native central owner, not by stage.",
+    "removed_at_utc": "2026-10-16T16:49:43.160186+00:00",
+    "verified_root_absent": true,
+    "all_manifest_files_and_empty_dirs_removed": true,
+    "parent_inode_preserved": true
   },
   "local_quality": {
     "native_fix_check": "Original stable Prettier through repository deno task fmt and check; publisher/foreign sources excluded",
@@ -1272,5 +6211,163 @@
         "content": "Task test deno test --allow-run=gtimeout,ps --allow-read=build,deno.jsonc --allow-write=build tests/markdown-spacing_test.ts\n"
       }
     ]
+  },
+  "additional_complete_public_records": [
+    {
+      "path": "source-commit.stdout",
+      "bytes": 203,
+      "sha256": "b498fc8503264795b44ec8d8bb2c8fc54d1a39b9ed645861b8081282c2fd5a35",
+      "content": "[main 7a111f7] feat(skills): record official Fireworks source and native acceptance\n 2 files changed, 1324 insertions(+), 13 deletions(-)\n create mode 100644 provenance/fireworks-tech-graph/lineage.json\n"
+    },
+    {
+      "path": "source-commit.stderr",
+      "bytes": 72,
+      "sha256": "02d71eb6b875f77a19aaf773b946f1ca4417d3629c0b8f344115946c49a5475a",
+      "content": "`.pre-commit-config.yaml` config file not found. Skipping `pre-commit`.\n"
+    },
+    {
+      "path": "source-push.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "content": ""
+    },
+    {
+      "path": "source-push.stderr",
+      "bytes": 174,
+      "sha256": "cec2649e6cb8db7b056111a36363ad16acb581d948d3dc4012a1d12873b683db",
+      "content": "git@github.com: Permission denied (publickey).\r\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\n"
+    },
+    {
+      "path": "source-push-native-HTTPS.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "content": ""
+    },
+    {
+      "path": "source-push-native-HTTPS.stderr",
+      "bytes": 93,
+      "sha256": "a8c45534c8af55a4918ea51237ff4cc65d203427c14371c2b15779c4a95f1f5e",
+      "content": "To https://github.com/HengYangDS/personal-agent-skills.git\n   bb6d6ba..7a111f7  HEAD -> main\n"
+    },
+    {
+      "path": "source-remote-tree.json",
+      "bytes": 164,
+      "sha256": "9aa3b16b4ac72e8416868eea03fb74481e7c94aed7a4fd383044e5ab58c79d77",
+      "content": "{\"message\":\"Invalid object requested. SHA must identify a commit or a tree.\",\"documentation_url\":\"https://docs.github.com/rest/git/trees#get-a-tree\",\"status\":\"422\"}"
+    },
+    {
+      "path": "source-remote-commit.json",
+      "bytes": 174,
+      "sha256": "f4205ab137f9d685f6b557190c1200c01faf242a0839068218f93d982ba2a04f",
+      "content": "{\"message\":\"No commit found for SHA: 7a111f7b248369abf598300f3acef543cb5b44f3\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "path": "source-publication-verification.json",
+      "bytes": 1813,
+      "sha256": "ff88a2da969aa982bd04a605bf9fd1415913de46c5d85e516e85683ee6eab5c9",
+      "content": "{\n  \"commit\": \"7a111f7b248369abf598300f3acef543cb5b44f3\",\n  \"all_remote_leaf_paths_modes_types_ids_equal\": 5648,\n  \"all_full_archive_blobs_equal\": 5648,\n  \"complete_changed_bodies\": [\n    {\n      \"path\": \"provenance/agents-installed-2026-09-30.md\",\n      \"bytes\": 263361,\n      \"sha256\": \"0d9aa018fbeab742869a4958e5d418d4cc4bf734eaf8a8a99b1e2a9968bd2572\",\n      \"git_oid\": \"521b7d81905a747858705eba55f3ef4743918a56\"\n    },\n    {\n      \"path\": \"provenance/fireworks-tech-graph/lineage.json\",\n      \"bytes\": 2066655,\n      \"sha256\": \"09ad0c7132fea70540327235885753ba8c752dc2a0ebdee957c584b51292659f\",\n      \"git_oid\": \"24b4feaafb7be6979e4fd735b69ab8d75e8097c9\"\n    }\n  ],\n  \"forge_signature\": {\n    \"author\": {\n      \"login\": \"HengYangDS\"\n    },\n    \"committer\": {\n      \"login\": \"HengYangDS\"\n    },\n    \"sha\": \"7a111f7b248369abf598300f3acef543cb5b44f3\",\n    \"verification\": {\n      \"payload\": \"tree c0a4632feb652b8254f5bc377363ece27f05597d\\nparent bb6d6baeead3f7a0552cc0c656283774d902ba7b\\nauthor HengYang <hengyang.2003@tsinghua.org.cn> 1792168900 +0800\\ncommitter HengYang <hengyang.2003@tsinghua.org.cn> 1792168900 +0800\\n\\nfeat(skills): record official Fireworks source and native acceptance\\n\",\n      \"reason\": \"valid\",\n      \"signature\": \"-----BEGIN SSH SIGNATURE-----\\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgbVKLoi6Dao+K0ON0ZawD5MTSOg\\nQ/5nnteMY3s9c7lYsAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\\nAAAAQDvoWPuCQwmw2J8P8fXfzktDfqAablBB0w5ve/ZENv8yEfwxBaNVcyvSw/AfXtdsgF\\nVmpwlgu1hEuJGrsmuhlgc=\\n-----END SSH SIGNATURE-----\",\n      \"verified\": true,\n      \"verified_at\": \"2026-10-16T16:42:41Z\"\n    }\n  },\n  \"original_SSH_refusal_preserved\": true,\n  \"native_fallback\": \"Existing authenticated gh git-credential via invocation-only HTTPS; configured origin and credential authority unchanged.\"\n}\n"
+    },
+    {
+      "path": "source-published-commit.json",
+      "bytes": 854,
+      "sha256": "aa05aa05a7ec42ddccf30fd68724a80cc4aff2f104f9e8c54cb6dee497a64a51",
+      "content": "{\"author\":{\"login\":\"HengYangDS\"},\"committer\":{\"login\":\"HengYangDS\"},\"sha\":\"7a111f7b248369abf598300f3acef543cb5b44f3\",\"verification\":{\"payload\":\"tree c0a4632feb652b8254f5bc377363ece27f05597d\\nparent bb6d6baeead3f7a0552cc0c656283774d902ba7b\\nauthor HengYang \\u003chengyang.2003@tsinghua.org.cn\\u003e 1792168900 +0800\\ncommitter HengYang \\u003chengyang.2003@tsinghua.org.cn\\u003e 1792168900 +0800\\n\\nfeat(skills): record official Fireworks source and native acceptance\\n\",\"reason\":\"valid\",\"signature\":\"-----BEGIN SSH SIGNATURE-----\\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgbVKLoi6Dao+K0ON0ZawD5MTSOg\\nQ/5nnteMY3s9c7lYsAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\\nAAAAQDvoWPuCQwmw2J8P8fXfzktDfqAablBB0w5ve/ZENv8yEfwxBaNVcyvSw/AfXtdsgF\\nVmpwlgu1hEuJGrsmuhlgc=\\n-----END SSH SIGNATURE-----\",\"verified\":true,\"verified_at\":\"2026-10-16T16:42:41Z\"}}\n"
+    },
+    {
+      "path": "SHA256SUMS",
+      "bytes": 210,
+      "sha256": "52d9effcfbba72b99cbf506a6f1645bd2c00c471f0a5ac24ce521d9d7b70b3ea",
+      "content": "7850be1530d29bdbbf01b28cacec6b62f19b5e01acc24d86b847f4d107e3360a  yizhiyanhua-ai-fireworks-tech-graph-1.2.0.tgz\n01edddef492988b7144439540bc0f6cd1f8baaa8ed2493c1e0cd35fa35668ef0  fireworks-tech-graph-v1.2.0.zip\n"
+    }
+  ],
+  "source_publication": {
+    "commit": "7a111f7b248369abf598300f3acef543cb5b44f3",
+    "all_remote_leaf_paths_modes_types_ids_equal": 5648,
+    "all_full_archive_blobs_equal": 5648,
+    "complete_changed_bodies": [
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "bytes": 263361,
+        "sha256": "0d9aa018fbeab742869a4958e5d418d4cc4bf734eaf8a8a99b1e2a9968bd2572",
+        "git_oid": "521b7d81905a747858705eba55f3ef4743918a56"
+      },
+      {
+        "path": "provenance/fireworks-tech-graph/lineage.json",
+        "bytes": 2066655,
+        "sha256": "09ad0c7132fea70540327235885753ba8c752dc2a0ebdee957c584b51292659f",
+        "git_oid": "24b4feaafb7be6979e4fd735b69ab8d75e8097c9"
+      }
+    ],
+    "forge_signature": {
+      "author": {
+        "login": "HengYangDS"
+      },
+      "committer": {
+        "login": "HengYangDS"
+      },
+      "sha": "7a111f7b248369abf598300f3acef543cb5b44f3",
+      "verification": {
+        "payload": "tree c0a4632feb652b8254f5bc377363ece27f05597d\nparent bb6d6baeead3f7a0552cc0c656283774d902ba7b\nauthor HengYang <hengyang.2003@tsinghua.org.cn> 1792168900 +0800\ncommitter HengYang <hengyang.2003@tsinghua.org.cn> 1792168900 +0800\n\nfeat(skills): record official Fireworks source and native acceptance\n",
+        "reason": "valid",
+        "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgbVKLoi6Dao+K0ON0ZawD5MTSOg\nQ/5nnteMY3s9c7lYsAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQDvoWPuCQwmw2J8P8fXfzktDfqAablBB0w5ve/ZENv8yEfwxBaNVcyvSw/AfXtdsgF\nVmpwlgu1hEuJGrsmuhlgc=\n-----END SSH SIGNATURE-----",
+        "verified": true,
+        "verified_at": "2026-10-16T16:42:41Z"
+      }
+    },
+    "original_SSH_refusal_preserved": true,
+    "native_fallback": "Existing authenticated gh git-credential via invocation-only HTTPS; configured origin and credential authority unchanged."
+  },
+  "post_cleanup_acceptance": {
+    "at_utc": "2026-10-16T16:50:38.071303+00:00",
+    "existing_native_rows_preserved": 271,
+    "existing_complete_package_manifests_preserved": 271,
+    "new_native_row": {
+      "id": "253ba9b7-4558-4597-b5a3-07c27603d4c1",
+      "name": "fireworks-tech-graph",
+      "description": "Create technical diagrams such as software architecture, data flow, flowcharts, sequence diagrams, C4 reviews, cloud deployments, event streams, observability investigations, agent/memory systems, UML, ER, network topology, timelines, and technical concept maps, then export SVG, PNG, focused semantic SVG-to-GIF motion, or offline interactive HTML. Treat direct requests such as \"Generate a GIF\", \"生成 GIF\", or \"制作 GIF\" as motion requests, and use this skill when the user asks to visualize a system or engineering concept. Do not use for photos, raster artwork, or quantitative data charts.",
+      "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/fireworks-tech-graph",
+      "enabled": true,
+      "tags": [
+        "design"
+      ],
+      "source_type": "git",
+      "source_ref": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph/tree/v1.2.0/skills/fireworks-tech-graph",
+      "preset_ids": [],
+      "presets": [],
+      "deployed_to": [
+        "claude_code",
+        "codex"
+      ]
+    },
+    "selected": [
+      "claude_code",
+      "codex"
+    ],
+    "source_counts": {
+      "git": 259,
+      "import": 8,
+      "skillssh": 1,
+      "local": 4
+    },
+    "explicit_pairs": 687,
+    "complete_affected_package_reads": [
+      {
+        "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/fireworks-tech-graph",
+        "complete_files": 122,
+        "all_original_hashes_modes_equal": true
+      },
+      {
+        "path": "/Users/yheng/.claude/skills/fireworks-tech-graph",
+        "complete_files": 122,
+        "all_original_hashes_modes_equal": true
+      },
+      {
+        "path": "/Users/yheng/.codex/skills/fireworks-tech-graph",
+        "complete_files": 122,
+        "all_original_hashes_modes_equal": true
+      }
+    ],
+    "exact_owned_work_absent": true,
+    "protected_source_and_consumer_bytes_preserved": true
   }
 }

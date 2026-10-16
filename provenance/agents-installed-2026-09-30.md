@@ -32,8 +32,15 @@ full bodies, including the original package, native row and recovery map. The ot
 and all unrelated top-level fields remain unchanged. All 271 pre-existing native rows, full package
 bytes/modes, 685 deployment choices, presets and 56 Agent records match this batch's preimage.
 The [complete original lineage and acceptance](fireworks-tech-graph/lineage.json) retains unique
-inputs, native streams, refusals, rollback and publication proof. Source publication and exact owned
-scratch cleanup are the next closeout actions, not yet claimed complete here.
+inputs, native streams, refusals, rollback and publication proof. Signed source acceptance
+`7a111f7b248369abf598300f3acef543cb5b44f3` has all 5,648 remote leaves and archive blobs equal,
+including both complete affected bodies and a valid forge signature. The original SSH push refusal
+is retained; existing `gh` native HTTPS authentication published without changing the configured
+origin, credential store or user interaction. Exact no-follow cleanup removed 529 regular files,
+one owned link and 25 proved-empty directories, releasing 391,542,527 bytes. The exact scratch
+root is absent; complete official packages, acceptance evidence, siblings and selected links remain
+equal after cleanup. This source/Claude/Codex batch is closed locally; the changed cleanup-state
+publication is being finalized, not a full eight-outcome completion claim.
 
 Hermes projection/config is assigned to its existing authorized owner using the exact selected
 profile-relative `skills/fireworks-tech-graph` path. It has not been declared loaded in a warm user
