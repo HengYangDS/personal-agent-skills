@@ -7,7 +7,28 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-At 21:00 UTC on 16 October (17 October Asia/Shanghai), the existing goal remains active.
+At 21:38 UTC on 16 October (17 October Asia/Shanghai), the existing goal remains active.
+The native ancestor-notice gap now has [official Manager Issue 572](https://github.com/xingkongliang/skills-manager/issues/572).
+Its complete 5,285-byte body is read back equal from the forge under the expected author and open
+state. Original stable 1.42.0 and inspected main `d73c1c1e74e2d3f535140942ec998f2950148406`
+have the exact same complete update function: it stages only the selected Skill directory.
+Independent official publisher reads prove the complete MIT notice is at the repository root,
+outside `codebase-design`'s subpath. No native ancestor-notice declaration or supported update
+transaction was found in the inspected original source/CLI contract. Request publication is not
+implementation or automatic-update acceptance. The [complete source and request evidence](agents-installed-2026-09-30.json#native_20261017_ancestor_notice_native_contract_and_official_followthrough)
+retains all source bodies, native calls, exact root/subpath data and unchanged production checks.
+The exact 23-file public-source stage and its 13 empty directories are retired no-follow,
+releasing 2,223,640 logical bytes. All 23 complete public originals remain in the existing carrier;
+the root is absent and its parent/siblings preserved. No installed package or native state was
+removed. Native Git and forge state own the signed source publication and full terminal readback.
+
+Original release metadata still identifies 1.42.0 as latest stable. Merged PR 565 fixes the distinct
+central-self import problem after that release; it is not a released native repair or a reason to
+replay the closed import trials. Current original Cua inventory is refused while the Mac is locked;
+no GUI input, unlock, launch or restart was dispatched. Every pre-existing package file, native ID,
+source and explicit choice remains unchanged. Remaining GUI/consumer, MCP identity/consent,
+ETHOS and MEMORY outcomes retain their existing owners and cannot be marked complete here.
+
 The direct-publisher migration lost 128 required repository-root license and attribution files
 across 107 packages. Root restored their 24 complete original blobs from signed library predecessor
 `630cbddf730c3285c16c8bf8e778b5ff0f1b039b`, without reverting any of the 110 source rebindings,
@@ -1585,6 +1606,13 @@ zero Manager deployment does not prove every running consumer's refusal.
 The existing source/provenance owner maintains complete publisher distributions.
 Compare materially changed upstream sources and notices, preserve native IDs and
 choices, and use original same-ID updates. No unchanged source-restoration replay.
+The native root-notice packaging/update request is now [Issue 572](https://github.com/xingkongliang/skills-manager/issues/572),
+with complete original fixture/live/source and forge body evidence. Wait for a substantive
+maintainer response or changed released native contract, then qualify exact same-ID
+notice/update/export/refusal/restoration before promotion. Keep the current removal hold;
+do not approve required notice deletion, add an updater, patch vendors or relabel a valid
+same-complete-package skills.sh source merely for consistency. Review on 17 October UTC
+at the next safe active-work boundary, not through a scheduler.
 A3's official contribution review remains 16 October UTC.
 Unknown ancestry remains explicitly unknown.
 Root owns imported-package source/notice qualification and native same-ID
