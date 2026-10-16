@@ -7,6 +7,28 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 12:13 UTC on 16 October, the original native Claude 2.1.301 consumer completed
+one new operational claim-audit prompt with its existing `claude-opus-5-5`,
+`xhigh` effort and native credential helper. It naturally invoked the complete
+`evidence-auditor` procedure. All five required native reads, same-query exact
+source/forbidden/missing refusals, post-Skill restrictions and complete native
+export passed; the nonpersistent exact session is absent. The final identified
+the real Diagram Design and deployment-count discrepancies, but exceeded the
+450-word limit (545 words), added a Chinese preface and wrongly claimed the
+foreign publisher files were unmodified. This is partial useful analysis,
+not a fully accepted task or general triggering guarantee; its same-input
+budget is now closed. Root uses current evidence to correct the two facts and
+the four native-owner source description, preserving all foreign files.
+The [existing native evidence owner](claude-native-evidence-review-20261005.json#native_20261016_original_Claude_current_claim_audit_and_document_correction)
+retains the full sources, stream, final, failures and corrected classifications.
+
+Current original release metadata still names Manager v1.42.0 as latest stable;
+PR 565 is merged after that release, not delivered by it. Central-self import
+source-ref recovery therefore remains held without replaying closed copy trials.
+All four native-owner local packages are complete content/mode-equal to their
+original source directories. This batch does not modify any package, source
+binding, consumer selection, model, credential, service or user session.
+
 The latest directly authorized Kimi Code CLI retirement now has its original
 Manager consumer closure: all 51 selected Kimi target pairs are withdrawn and
 the native integration is disabled. Current counts are 277 package IDs and 686
@@ -1291,16 +1313,27 @@ Skills/library observations were refreshed on 16 October UTC through the install
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                                                           | Acceptance limit                                                                         |
-| ------------------- | ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.42.0 and one physical library                                    | An available CLI or link is not a loaded task or current GUI proof.                      |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                       | Its parent and external-state namespace are not the resolver's package root.             |
-| Sources             | 277 package rows: 264 Git, one skills.sh, eight imports and four local bindings                  | 230 Git rows use this maintained distribution, not a direct author binding.              |
-| Explicit deployment | 737 pairs across 16 consumers; all selected literal links preserved; 56 Agent records            | 747 immediate literal Agent link records are preserved; links do not prove loaded tasks. |
-| Task navigation     | All 277 native IDs have one of 14 primary-purpose tags; all original filters pass                | Classification is metadata, not GUI loading or natural triggering.                       |
-| Maintained source   | 243 package directories and 1,729 complete regular package files                                 | Three official Office copies retired; their complete central packages remain.            |
-| MCP current owners  | Existing MCPorter 0.14.3 and affected native service/client owners; ToolHive retired             | A replacement unified GUI/marketplace and complete consent/lifecycle remain unqualified. |
-| Native backup       | Current native successor `d705c9b376aa327e47c1e2e025ab2612f57e2e2d` after tag snapshot `2159ed3` | All 3,085 remote leaves/modes/blob IDs and full bodies verified; not live failover.      |
+| Subject             | Current observed scope                                                               | Acceptance limit                                                                                |
+| ------------------- | ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.42.0 and one physical library                        | An available CLI or link is not a loaded task or current GUI proof.                             |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                           | Its parent and external-state namespace are not the resolver's package root.                    |
+| Sources             | 276 package rows: 263 Git, one skills.sh, eight imports and four local bindings      | 229 Git rows use this maintained distribution, not a direct author binding.                     |
+| Explicit deployment | 686 explicit pairs across 15 selected consumers; 56 native Agent records             | Native selections and link records do not prove loaded tasks or retained-session behavior.      |
+| Task navigation     | All 276 current IDs retain a primary-purpose tag; prior original filters passed      | Classification is metadata, not GUI loading or natural triggering.                              |
+| Maintained source   | 243 package directories and 1,729 complete regular package files                     | Three official Office copies retired; their complete central packages remain.                   |
+| MCP current owners  | Existing MCPorter 0.14.3 and affected native service/client owners; ToolHive retired | A replacement unified GUI/marketplace and complete consent/lifecycle remain unqualified.        |
+| Native backup       | Current automatic native-library main `9f4714f5bb70e24f374bc5d5ee61cfa4dbb9bbd2`     | Exact local/remote ref matches; previous full-tree acceptance remains historical. Not failover. |
+
+The 13:17 UTC native observation supersedes the earlier 277-row checkpoint.
+The original Manager automatic backup removed the undeployed duplicate
+`humanizer-2` (ID `0ed2a0ca-26fd-46cc-a5c5-7dfb8789bd64`) and captured the nine
+Diagram Design modifications. All remaining 276 rows and all 686 explicit
+deployment choices match the earlier preimage; the active English Humanizer is
+not that removed ID. Attribution and human deletion intent remain unproved.
+Root neither removed nor restored the package, changed a source binding or
+published those Diagram Design package files. Exact complete earlier bytes and
+failed/current comparisons remain in the
+[existing receipt](claude-native-evidence-review-20261005.json#native_20261016_original_Claude_current_claim_audit_and_document_correction).
 
 The four separately owned local bindings are original Hindsight, OpenMontage, REA
 and the canonical Agent Memory integration, not invented provenance. 107 of the 131 manual imports have qualified
@@ -1367,8 +1400,11 @@ absence from other upstream versions, registries or publishers. Only seven
 imports contain named license/notice files; ancestor-notice portability and
 primary provenance remain unqualified, not automatically failed or invented.
 
-The complete short `communication-preferences` entry is a local session-generated
-preference, not a shortened publisher replacement. The retired
+The complete short `communication-preferences` entry matches its entire original
+Hermes archive, including mode `0600`; its header declares session generation.
+This [source declaration and full parity](communication-preferences/lineage.json)
+do not prove independent first authorship or external-source absence. It is not
+an established shortened publisher replacement, and its zero deployments remain. The retired
 `remembering-conversations` complete `MCP-TOOLS.md` remains in original history,
 not active inventory; `nano-pdf` is now byte-equal to its complete
 official historical entry with the exact original MIT notice. Its existing import
@@ -1497,6 +1533,16 @@ unchanged closed trial.
 ### Useful selected native Skills and triggering
 
 #### Current acceptance boundary
+
+The new [original Claude operational claim audit](claude-native-evidence-review-20261005.json#native_20261016_original_Claude_current_claim_audit_and_document_correction)
+returned a final and naturally invoked the full `evidence-auditor` procedure.
+Its no-model complete reads and same-query post-use refusal controls qualify
+that exact consumer boundary. The useful assessment found the current document
+conflicts, but its final violated the word/language bounds and introduced an
+unsupported unmodified-publisher claim. Root corrected the factual documents
+from fresh native evidence. Complete task acceptance remains false; no repeated
+prompt, generic model advantage or stable-trigger claim is made. All earlier
+closed writing inputs remain closed.
 
 Root Codex has completed source-grounded domain, Sentry checklist,
 simplification/test-pilot and original OCR-host review tasks.

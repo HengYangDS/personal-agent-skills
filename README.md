@@ -51,9 +51,16 @@ On this host the resolved interpreter is
 This is destination-discovered configuration, not a portable hard-coded
 runtime. [Complete qualification](provenance/capability-admission/diagram-design-20261013/receipt.json)
 records stable Playwright 1.63.0, the original backend export and its exact
-pixel/transparency limits. The Diagram Design Skill itself is still an
-uninstalled on-demand candidate; installing its runtime does not imply
-design quality, natural triggering or consumer deployment acceptance.
+pixel/transparency limits. Original Manager metadata on 16 October 2026 UTC
+shows `diagram-design` (ID `46a15f99-fcfc-4c3a-85d2-0aaa9c676a42`) installed
+from `cathrynlavery/diagram-design/diagram-design` through skills.sh and explicitly
+deployed to Claude Code, Codex and Hermes. These facts do not prove warm GUI
+detail, retained-session lifecycle, design quality or reliable natural triggering.
+Eight modified files and one added PNG helper were subsequently captured by the
+original Manager's automatic backup `9f4714f5bb70e24f374bc5d5ee61cfa4dbb9bbd2`.
+Their author and official-source qualification remain unproved; this document
+correction neither edits nor publishes those package files. The earlier
+uninstalled-candidate results remain dated evidence, not the current installation state.
 
 ## Use the installed native owner
 
@@ -71,7 +78,7 @@ Prefer the original Manager's direct official Git binding when its complete sele
 
 Use this repository's exact `skills/<name>` distribution only when complete portable notices/shared resources or a separately justified host adaptation cannot survive the original upstream installation. Original Manager 1.41.0 copies the selected subtree, not ancestor notices; an identical original procedure plus a required root notice can therefore fail a direct binding's no-force content check. Preserve that notice and the unchanged official procedure rather than force replacement, remove content or patch the installer. The native `skills check <name> --force` then tracks this maintained distribution, not primary-publisher currency. [Complete source and binding evidence](provenance/skill-stack-doctor/native-three-complete-mlops-finance-sources-20261013.json) distinguishes the tested packaging limit from unproved differences in other packages.
 
-Compare complete primary-publisher changes before modifying the versioned distribution. After ordinary signed publication and full remote readback, use the original same-ID `skills update` and verify affected native readers, stricter policies, withdrawal and recovery. The four separately owned CLI-Anything/Hindsight/OpenMontage sources retain their existing owners; they are not rebound into this repository. A source-binding change does not refresh an existing Hermes/Qwen session or authorize an automatic sync service.
+Compare complete primary-publisher changes before modifying the versioned distribution. After ordinary signed publication and full remote readback, use the original same-ID `skills update` and verify affected native readers, stricter policies, withdrawal and recovery. The four current local bindings—Hindsight, OpenMontage, REA and Agent Memory—retain their native source owners; they are not rebound into this repository. Acquisition labels do not establish original authorship. A source-binding change does not refresh an existing Hermes/Qwen session or authorize an automatic sync service.
 
 See the [native Git-maintenance acceptance](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#original-complete-distribution-native-git-maintenance) for current counts, rollback and disclosed limits.
 
