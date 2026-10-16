@@ -16575,5 +16575,73 @@
       "license": "No external license supplied or inferred; user-authorized local maintenance and publication only."
     },
     "final_evidence_publication": "Changed cleanup-state commit is verified through native Git/forge and the final conversation response, not a recursively self-publishing receipt."
+  },
+  "native_20261016_deployed_original_positive_final_readback": {
+    "observed_at_utc": "2026-10-16T07:01:49Z",
+    "record_type": "Actual installed consumer-path native positive final readback; no new queue or model work",
+    "source_preimage_HEAD": "09b779e0a8044df1902b5d10311ebe3bf67959b3",
+    "thread_id": "019f746f-26be-7f11-965a-4f75e4a8e257",
+    "marker": "e7fae35e-codex-thread-messaging-skill",
+    "original_cli": "codex-cli 0.162.1",
+    "command": {
+      "argv": [
+        "/opt/homebrew/bin/python3.12",
+        "-I",
+        "-B",
+        "/Users/yheng/.claude/skills/codex-thread-messaging/scripts/read_codex_thread.py",
+        "019f746f-26be-7f11-965a-4f75e4a8e257",
+        "--marker",
+        "e7fae35e-codex-thread-messaging-skill",
+        "--timeout",
+        "30"
+      ],
+      "cwd": "/Users/yheng/projects/personal-agent-skills",
+      "caller_total_deadline_seconds": 30,
+      "owned_child_cleanup_bound_seconds": 1,
+      "native_execution_session": 10099,
+      "exit_code": 0,
+      "complete_stdout": "[re:e7fae35e-codex-thread-messaging-skill]\n\n本 Skill 的收录、发布、部署与清理已闭环。\n\n| 项目 | 最终结果 |\n|---|---|\n| Manager ID | `94e457b1-186e-4059-a6c5-6876ad1891d7` |\n| 包源码提交 | `ad40b6f709f19dab5c97fef3adffa6f0456c1410` |\n| 签名收尾提交 | `8b40ec24a0ce99eae5a0f1407317c61836285ca3` |\n| Library 备份 | `54ee90bb0a5d4bc37436a0ca1f0f9aebaae9908f` |\n| 部署 | 仅 Claude Code；未部署 Codex、Hermes |\n\n**验证结果**\n- 原生安装、同 ID Git 来源绑定和更新通过。\n- Claude 原生全文读取、同连接撤回拒绝与恢复通过。\n- 12 项读取器测试、20 项 Markdown 测试通过。\n- 远端完整树、模式及相关文件逐字节核对一致。\n- 原件和本地维护来源记录完整保留，未冒称厂商 Skill。\n\n**收尾**\n清除 1,031 个本轮测试文件或链接及两个测试目录；保留已部署技能、你的等待进程和原始交接包，未改变其他部署选择。\n\n你的真实会话加载与调用结果已按“对方实测报告”记录。新一轮最终回复读回、自然触发、Windows 和异机使用尚未独立验证。\n\n[完整验收记录](/Users/yheng/projects/personal-agent-skills/provenance/codex-thread-messaging/native-admission.json)\n\n你方读回本条最终回复并确认退出码为 `0` 后，即可删除临时交接包。更大的本机 Skills/MCP 目标未因此标记全部完成。\n",
+      "stderr": ""
+    },
+    "deployed_helper_sha256": "ed63607a78d6a6810ee9df43175e836f192a29b6516bfb51a8874bbb390c3c48",
+    "deployed_alias": {
+      "path": "/Users/yheng/.claude/skills/codex-thread-messaging",
+      "literal_target": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codex-thread-messaging",
+      "mode": "0755",
+      "observed_original_source_and_deployed_helper_equal": true
+    },
+    "acceptance": {
+      "actual_marked_request_and_reply_readback": true,
+      "explicit_final_answer_and_reply_prefix": true,
+      "complete_reply_not_character_capped": true,
+      "no_new_message_resume_or_model_request": true,
+      "no_library_source_selection_or_user_session_write": true,
+      "original_closed_trial_budgets_preserved": true,
+      "prior_receipt_values_preserved": true,
+      "no_vendor_source_changes": true,
+      "helper_execution_completed": true
+    },
+    "unproved": [
+      "Sender local_e7fae35e waiting-reader terminal outcome remains unconfirmed by this readback",
+      "Warm Claude withdrawal/refusal/restoration in the user's original session",
+      "General natural triggering, model-quality advantage, Windows and another physical host",
+      "No new queue-to-final exchange was started"
+    ],
+    "sender_owned_housekeeping_observation": {
+      "observed_at_utc": "2026-10-16T07:10:22Z",
+      "exact_path": "/private/tmp/claude-501/codex-thread-messaging-skill",
+      "exact_path_absent": true,
+      "removed_by_this_batch": false,
+      "custodian_action_or_reason_independently_unproved": true,
+      "originals_preserved_in_source": "provenance/codex-thread-messaging/handed-off-original/"
+    },
+    "execution_retrospective": {
+      "scope": "Existing eight workstation outcome groups remain active",
+      "verified_progress": "Original deployed reader now returns the complete requested historical final with exit zero",
+      "root_cause_of_repeated_work": "Independent source-byte comparisons found unchanged current upstream procedures; they do not justify repeated repairs or model trials",
+      "next_action": "Publish this changed acceptance at the existing source owner; wait for MEMORY's sole library transaction before native tag organization",
+      "preservation": "ToolHive remains retired; foreign MEMORY staged deletions, selections, models, credentials and user foreground remain untouched"
+    },
+    "whole_goal_complete": false
   }
 }

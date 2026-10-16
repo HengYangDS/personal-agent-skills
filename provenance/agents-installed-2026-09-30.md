@@ -7,6 +7,43 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+On 16 October, all 277 current native Manager IDs now have one primary-purpose
+task tag across 14 conventional task categories. Original exact tag filters
+cover every ID, `--untagged` returns no rows, and the representative native
+add/filter/withdraw/rollback returns the identical metadata preimage. All 737
+explicit deployment pairs, presets, manual/disabled choices and 747 recorded
+literal immediate Agent links remain unchanged. No original publisher package
+was formatted, shortened or reclassified as local authorship. The
+[native organization and complete recovery receipt](skill-stack-doctor/native-task-category-organization-20261016.json)
+separates useful native catalog navigation from unproved GUI and automatic
+Agent triggering.
+
+The same batch retains MEMORY's completed Episodic retirement
+`f18e6acf6353af29426e66106f574ed40ec9ce90` and the separately released
+current Mem0 source/body. Its single complete 3,804-byte entry equals canonical
+Agent Memory and the actual Cursor reader; current source/entry recovery fields
+now match the native owner while historical import acquisition remains. The
+original unsigned device-native tag/recovery backup
+`2159ed336d3f2decd8a6ac05f7bc04f6eba79959` has complete independent
+remote readback for all 3,085 paths, modes and original bodies. Remote main
+then legitimately advances to `d705c9b376aa327e47c1e2e025ab2612f57e2e2d`:
+its only two new `knowledge-base`/`memory-curator` bodies equal the separately
+signed current source. The full successor tree and preserved 3,083 bodies are
+verified without overriding another writer. These are file/source/publication
+acceptance, not warm-session behavior, private-data retirement or whole-goal
+completion.
+
+On 16 October, the unchanged `codex-thread-messaging` reader from the actual
+Claude deployment alias returned the complete requested historical
+`final_answer` with the exact reply prefix and exit zero. The
+[complete native readback](codex-thread-messaging/native-admission.json#native_20261016_deployed_original_positive_final_readback)
+closes the earlier pending-final reader boundary without a new message, model
+request, source/deployment change or user-session restart. The sender's own
+waiting-reader outcome, warm Claude withdrawal and general natural triggering
+remain unproved. Its exact temporary handoff path is now absent; Root did not
+delete it and does not infer the custodian's action. Both complete handed-off
+originals remain in the existing provenance owner.
+
 On 16 October, the two exact remote backup bodies previously held by TLS
 failures are now fully read and byte-equal to native snapshot
 `c6c6d936760bbe854bbe4db94e4eb4066464b5a7`: the PDF source metadata is 355
@@ -21,8 +58,9 @@ The one-row difference from the prior checkpoint is `remembering-conversations`
 lookup, and the central package plus Cursor/shared references are absent.
 The current MEMORY owner reports intentional native Episodic retirement; Root
 does not independently claim its broader process, private-data or remote cleanup.
-The old recovery map and staged library deletions remain with that writer rather
-than being restored or committed by Root.
+The original MEMORY writer has now closed the retired recovery row and staged
+deletions through its native backup. Root readbacks qualify the exact public
+retirement tree and complete recovery body, not broader private state.
 
 Original Peekaboo 4.9.3 reaches the already-running exact Manager window, but
 returns application-partial, non-actionable semantics; exact capture refuses
@@ -1192,24 +1230,25 @@ below follow the latest verified state and human choices.
 
 ## Facts
 
-Skills/library observations were refreshed on 15 October UTC through the installed original resolver and native
+Skills/library observations were refreshed on 16 October UTC through the installed original resolver and native
 `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation.
 
-| Subject             | Current observed scope                                                                | Acceptance limit                                                                                    |
-| ------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.42.0 and one physical library                         | An available CLI or link is not a loaded task or current GUI proof.                                 |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                            | Its parent and external-state namespace are not the resolver's package root.                        |
-| Sources             | 277 package rows: 263 Git, one skills.sh, ten imports and three local bindings        | 229 Git rows use this maintained distribution, not a direct author binding.                         |
-| Explicit deployment | 737 pairs across 16 consumers; all selected literal links preserved; 56 Agent records | 763 inspected links include 26 native/compatibility extras; links do not prove loaded tasks.        |
-| Maintained source   | 242 package directories and 1,727 complete regular package files                      | Three official Office copies retired; their complete central packages remain.                       |
-| MCP current owners  | Existing MCPorter 0.14.3 and affected native service/client owners; ToolHive retired  | A replacement unified GUI/marketplace and complete consent/lifecycle remain unqualified.            |
-| Native backup       | Original native snapshot `5e1b100d9bb23a05379c430c960054ac1e18cef7`                   | All 3,084 remote leaves/modes/blob IDs and 35 complete affected bodies verified; not live failover. |
+| Subject             | Current observed scope                                                                           | Acceptance limit                                                                         |
+| ------------------- | ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.42.0 and one physical library                                    | An available CLI or link is not a loaded task or current GUI proof.                      |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                       | Its parent and external-state namespace are not the resolver's package root.             |
+| Sources             | 277 package rows: 264 Git, one skills.sh, eight imports and four local bindings                  | 230 Git rows use this maintained distribution, not a direct author binding.              |
+| Explicit deployment | 737 pairs across 16 consumers; all selected literal links preserved; 56 Agent records            | 747 immediate literal Agent link records are preserved; links do not prove loaded tasks. |
+| Task navigation     | All 277 native IDs have one of 14 primary-purpose tags; all original filters pass                | Classification is metadata, not GUI loading or natural triggering.                       |
+| Maintained source   | 243 package directories and 1,729 complete regular package files                                 | Three official Office copies retired; their complete central packages remain.            |
+| MCP current owners  | Existing MCPorter 0.14.3 and affected native service/client owners; ToolHive retired             | A replacement unified GUI/marketplace and complete consent/lifecycle remain unqualified. |
+| Native backup       | Current native successor `d705c9b376aa327e47c1e2e025ab2612f57e2e2d` after tag snapshot `2159ed3` | All 3,085 remote leaves/modes/blob IDs and full bodies verified; not live failover.      |
 
-The three separately owned local bindings are the original Hindsight, OpenMontage and REA
-packages, not local inventions. 107 of the 131 manual imports have qualified
+The four separately owned local bindings are original Hindsight, OpenMontage, REA
+and the canonical Agent Memory integration, not invented provenance. 107 of the 131 manual imports have qualified
 complete maintained Git distributions/notices, now including Baoyu.
-The ten remaining imports are not automatically damaged or locally authored.
+The eight remaining imports are not automatically damaged or locally authored.
 Native startup-adopted targets retain their recorded historical import paths; a central-self import
 reference does not establish upstream ancestry. Preserve complete publisher resources,
 references, notices, modes and exact package IDs. Do not format publisher Skills
@@ -1226,7 +1265,7 @@ permissions to clear an inventory row.
 
 All eight groups below remain the completion contract. A supported-interface,
 authentication or ownership hold stops only its dependent effects. Next owner
-review is 15 October UTC at the next safe active-work boundary; it is neither a schedule
+review is 16 October UTC at the next safe active-work boundary; it is neither a schedule
 nor deletion authority. Existing issue-specific later review conditions remain.
 
 1. Freeze accepted unchanged inputs and closed trial budgets.
@@ -1272,8 +1311,9 @@ imports contain named license/notice files; ancestor-notice portability and
 primary provenance remain unqualified, not automatically failed or invented.
 
 The complete short `communication-preferences` entry is a local session-generated
-preference, not a shortened publisher replacement. `remembering-conversations`
-includes its complete `MCP-TOOLS.md`; `nano-pdf` is now byte-equal to its complete
+preference, not a shortened publisher replacement. The retired
+`remembering-conversations` complete `MCP-TOOLS.md` remains in original history,
+not active inventory; `nano-pdf` is now byte-equal to its complete
 official historical entry with the exact original MIT notice. Its existing import
 binding and Hermes choice remain unchanged; [lineage and native qualification](nano-pdf/notice-repair-20261014.json)
 keep current-version/tool-use and retained-session acceptance open. Parsed Markdown
