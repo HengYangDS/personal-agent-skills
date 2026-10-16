@@ -18,6 +18,18 @@ was formatted, shortened or reclassified as local authorship. The
 separates useful native catalog navigation from unproved GUI and automatic
 Agent triggering.
 
+The signed source publication `b973d3ad68051c5d257beb9b041b449a92de849a`
+is independently read back through the original GitHub Git APIs: all 7,559 tree
+entries agree in paths, modes, types and object IDs, and all five changed bodies
+are complete and equal. The exact owned tag/recovery scratch is now removed:
+63 verified regular files and one empty directory released 43,185,539 bytes.
+The 62 complete unique originals and immutable archive recovery remain in the
+existing receipt and Git. All 3,086 current public library leaves, 277 native
+rows, 56 Agent records and 747 immediate literal links are equal before and
+after cleanup. The concurrent Diagram Design update is preserved, not
+overwritten or published by this batch. This closes this batch, not the
+remaining workstation outcomes.
+
 The same batch retains MEMORY's completed Episodic retirement
 `f18e6acf6353af29426e66106f574ed40ec9ce90` and the separately released
 current Mem0 source/body. Its single complete 3,804-byte entry equals canonical
