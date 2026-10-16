@@ -31,6 +31,16 @@ The [complete correction and current native observation](agents-installed-2026-0
 preserves the full preimages, original commands and native plan/task bodies. All 262 Manager rows,
 688 explicit deployment pairs, 56 Agent records, 2,725 complete regular package files and the
 existing runtime symlink agree with the preflight; no package, source, notice or choice was changed.
+Signed correction `81fccf15b177531a71d4ff5db3518914e87d2775` is published: remote main,
+expected author, valid signature, all 4,780 leaf identities and the three complete changed blobs
+agree. All 23 complete public records remain in the existing carrier. The exact 23-file stage and
+its one owned directory are retired no-follow after hash/mode/owner/inode and holder checks,
+releasing 5,588,167 logical bytes; its parent and all unrelated state remain intact.
+Original changed-commit Gitleaks passes without exceptions. A separate full-carrier scan reports
+four unchanged `native_key_executable_SHA256` metadata candidates from the signed predecessor,
+not a clean whole-carrier result; only property/type/source classification is retained, no secret
+value or match fragment. The native formatter's fix/check/second pass remain unchanged on the
+same owned inputs, and no publisher Skill is formatted.
 
 The latest owner snapshots remain non-terminal: Hermes/Fleet reports software acceptance but
 still names actual Hermes/shared-MCP/Multica consumption as unfinished; MEMORY continues its
