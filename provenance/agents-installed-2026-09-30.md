@@ -7,7 +7,39 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-At 19:15 UTC on 16 October (17 October Asia/Shanghai), the existing goal remains active.
+At 21:00 UTC on 16 October (17 October Asia/Shanghai), the existing goal remains active.
+The direct-publisher migration lost 128 required repository-root license and attribution files
+across 107 packages. Root restored their 24 complete original blobs from signed library predecessor
+`630cbddf730c3285c16c8bf8e778b5ff0f1b039b`, without reverting any of the 110 source rebindings,
+publisher procedures, native IDs or explicit selections. All 2,597 pre-existing regular files,
+the existing Birdview runtime symlink and 82 affected managed links retain their bytes, modes,
+ownership and identities; only the expected Claude `codebase-design` link inode changed during
+its native withdrawal/restoration. All 107 original Manager full entry reads and all 128 notice
+file-list entries agree. The [complete recovery evidence](agents-installed-2026-09-30.json#native_20261017_original_notice_recovery_and_preservation)
+retains the original inputs, notices, complete read streams, failures and native operations.
+
+Original live `skills check codebase-design` reports up-to-date. Its no-force `skills update`
+returns `refreshed: false` and `held_back_removals: ["library: LICENSE"]`, leaving every package
+byte and choice intact. This prevents silent notice deletion; it is not an automatic
+notice-preserving upstream merge. An original Claude SDK 0.3.285 same-reader journey accepted
+all five complete package reads, actual selected-link withdrawal, five missing-path refusals and
+exact restoration: 15 read events, four native operations and zero model requests. Natural Skill
+invocation, model-task advantage, warm user-session refresh and GUI withdrawal remain unproved.
+
+Manager automatically published notice-only commit `0795acba7d17e3e15d023aeb3da3559a0279befe`
+under its unchanged device-native identity; that automatic commit is unsigned, not a maintainer
+signature. Signed forward library commit `5a89f31d0b5de2c7011be81542f7a84bbae9ed0c` adds the 125
+missing recovery declarations while preserving all other fields. Current remote main, its valid
+forge signature, all 3,016 leaf identities, all 128 notice paths, the complete 24 notice blobs and
+563,727-byte recovery body independently agree. The unexposed fixture is removed through original
+Manager and its same-ID read is refused. Exact no-follow cleanup retired 87 stage files,
+67 stage directories, 40 unexposed native-fixture files, 20 fixture-namespace directories and
+one cached source symlink, releasing 8,398,204 logical regular-file bytes. All 34 complete unique
+public records are retained in the existing carrier; both exact roots are absent and their
+parents and siblings preserved. Fixture key/database/cache bodies were not read or hashed;
+no production state was a cleanup target. Native Git and forge state own the signed source
+publication and complete remote readback for this batch's terminal result.
+
 The current official MCPHub stable is 1.1.5. A bounded source-module PoC accepted all 12 matched
 cases on complete unchanged published 1.1.4/1.1.5 group modules: the new version notifies once after
 an accepted administrator/owner removal and does not notify on four refusal paths. Original Node
@@ -27,8 +59,9 @@ and four local bindings. All 76 remaining maintained source packages (747 regula
 physical library files, hashes and modes; all 262 recovery IDs/names and one-purpose tags agree.
 This is full current source/library parity, not broad warm-consumer refresh or triggering acceptance.
 
-Current signed native-library main `18ef00f509b09fe79598af14538ca462c405e28a` has a valid forge
-signature, all 2,888 remote leaf identities equal and a complete byte-equal 534,320-byte recovery body.
+The preceding signed native-library `18ef00f509b09fe79598af14538ca462c405e28a` had a valid forge
+signature, all 2,888 remote leaf identities equal and a complete byte-equal 534,320-byte recovery body;
+the current signed notice/recovery successor is verified above.
 The native state namespace alias resolves to the unchanged physical library parent and the same
 physical database; Root made no database/configuration edits and does not infer the migration actor
 or every operation from this metadata. The sole package root remains the physical `skills` directory.
@@ -36,7 +69,7 @@ Fleet's complete Fireworks publication successor receipt and the exact old scrat
 independently verified; the original acceptance receipt remains immutable and no reader transaction
 was replayed. Active MCPorter resolves through Homebrew to 0.15.0; this version observation does not
 qualify manager takeover. Human-confirmed `humanizer-2` deletion and OhMyPPT deferral are preserved.
-Exact no-follow cleanup removes this batch's 22 qualified regular files and four proved-empty
+The closed MCPHub batch's exact no-follow cleanup removed 22 qualified regular files and four proved-empty
 directories, releasing 5,484,711 logical bytes. All complete unique original source/test/output and
 metadata records remain in the existing evidence carrier; the exact work root is absent and its
 parent/siblings are preserved. No active package, service, configuration or foreign state is removed.
