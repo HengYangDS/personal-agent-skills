@@ -7,6 +7,41 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 16:35 UTC on 16 October, the human-requested `fireworks-tech-graph` is installed through original
+Manager 1.42.0 as package `253ba9b7-4558-4597-b5a3-07c27603d4c1`, directly bound to official stable
+`v1.2.0` / `ea534c2d2817d43e4c02fe0ea9f67dfced6dece3` at `skills/fireworks-tech-graph`.
+The complete 122-file, 8,766,543-byte package and MIT notice match the official ZIP and Git subtree
+path by path, byte by byte and mode by mode. No publisher source fork, short card, format pass,
+extra runtime, service, model choice or credential change occurred. Archify remains the typed
+explorable HTML specialist; this package adds the user's requested native SVG/PNG design option.
+
+Claude and Codex have explicit managed projections. All their complete package reads and native
+Manager's 32,478-byte Markdown agree. One original Claude SDK no-model connection passed full
+reading, actual two-link withdrawal, missing-path refusal and restoration; the earlier isolated
+caller-source catalog failure is preserved, not erased. Original Codex diagnostic context discovers
+the new catalog, while its full-source invocation and running user-session refresh remain distinct.
+The installed original scripts generated a six-node, seven-edge SVG and 1920px PNG; JSON, XML,
+markers, collisions, geometry, composition and render gates passed. The PNG was actually inspected,
+and installed outputs match the staged accepted bytes. Unknown-node and missing-marker controls
+refused correctly. No broad triggering, model-superiority, motion or GUI claim is inferred.
+
+Signed native-library main `8b5569ea7d70425dd72838a4da6bcf52ed001ca7` is published through the original
+Manager with its device-native automatic-backup identity preserved. Complete independent remote
+readback verifies all 3,057 leaf paths/modes/types/object IDs, every archive blob and all 124 affected
+full bodies, including the original package, native row and recovery map. The other 271 recovery rows
+and all unrelated top-level fields remain unchanged. All 271 pre-existing native rows, full package
+bytes/modes, 685 deployment choices, presets and 56 Agent records match this batch's preimage.
+The [complete original lineage and acceptance](fireworks-tech-graph/lineage.json) retains unique
+inputs, native streams, refusals, rollback and publication proof. Source publication and exact owned
+scratch cleanup are the next closeout actions, not yet claimed complete here.
+
+Hermes projection/config is assigned to its existing authorized owner using the exact selected
+profile-relative `skills/fireworks-tech-graph` path. It has not been declared loaded in a warm user
+conversation; that owner will report complete-state preservation, native refusal/restoration and
+separate retained-connection limits. Root does not concurrently write its config. The original
+eight-outcome goal remains active. ToolHive and human-confirmed `humanizer-2` stay retired; the
+separately handled OhMyPPT installation is deferred by the human.
+
 At 15:03 UTC on 16 October, Root completes local acceptance for the human-confirmed retirement of the
 undeployed duplicate `humanizer-2`. Its exact ID is absent from original Manager
 and `skills show` refuses it. The recovery map now removes only that old row;
@@ -1342,20 +1377,20 @@ below follow the latest verified state and human choices.
 
 ## Facts
 
-Skills/library observations were refreshed on 16 October UTC through the installed original resolver and native
-`repo status`, `skills list --json`, `agents list --json` and current Git tree.
-Resolve volatile state again before a changed operation.
+Skills/library observations were refreshed at 16:35 UTC on 16 October through the installed original
+resolver and native `repo status`, `skills list --json`, `agents list --json` and current Git tree.
+Resolve volatile state again before a changed operation. Earlier dated observations remain history.
 
-| Subject             | Current observed scope                                                                  | Acceptance limit                                                                                                                  |
-| ------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.42.0 and one physical library                           | An available CLI or link is not a loaded task or current GUI proof.                                                               |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                              | Its parent and external-state namespace are not the resolver's package root.                                                      |
-| Sources             | 275 package rows: 262 Git, one skills.sh, eight imports and four local bindings         | 193 Git rows currently use this maintained distribution; concurrent official rebinding has a separate owner.                      |
-| Explicit deployment | 685 explicit pairs across 15 selected consumers; 56 native Agent records                | Native selections and link records do not prove loaded tasks or retained-session behavior.                                        |
-| Task navigation     | All 275 current IDs retain a primary-purpose tag; prior original filters passed         | Classification is metadata, not GUI loading or natural triggering.                                                                |
-| Maintained source   | 242 package directories and 1,726 complete regular package files                        | Three official Office copies and the human-retired duplicate are absent from maintained source; complete originals remain in Git. |
-| MCP current owners  | Existing MCPorter 0.14.3 and affected native service/client owners; ToolHive retired    | A replacement unified GUI/marketplace and complete consent/lifecycle remain unqualified.                                          |
-| Native backup       | Current selective signed native-library main `a62940207882ea0ea4a0980994838d0fed124220` | All 3,082 complete remote leaves and full changed recovery body verified; automatic device identity is preserved. Not failover.   |
+| Subject             | Current observed scope                                                          | Acceptance limit                                                                                                                                |
+| ------------------- | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.42.0 and one physical library                   | An available CLI or link is not a loaded task or current GUI proof.                                                                             |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                      | Its parent and external-state namespace are not the resolver's package root.                                                                    |
+| Sources             | 272 package rows: 259 Git, one skills.sh, eight imports and four local bindings | 191 Git rows use this maintained distribution; source labels do not prove primary-publisher currency.                                           |
+| Explicit deployment | 687 explicit pairs across 15 selected consumers; 56 native Agent records        | Fireworks currently selects Claude and Codex; Hermes has its separate native transaction owner.                                                 |
+| Task navigation     | All 272 current IDs retain a primary-purpose tag                                | Classification is metadata, not GUI loading or natural triggering.                                                                              |
+| Maintained source   | 204 package directories and 1,615 complete regular package files                | Concurrent official rebinding removed 38 source mirrors; Root preserves that separate owner's evidence and disposition.                         |
+| MCP current owners  | Existing MCPorter and affected native service/client owners; ToolHive retired   | Fleet reports original Brew 0.15.0 maintenance; Root does not substitute that report for exact service/consumer acceptance.                     |
+| Native backup       | Signed native-library main `8b5569ea7d70425dd72838a4da6bcf52ed001ca7`           | All 3,057 remote leaves, every archive blob and 124 changed complete bodies verified; native automatic-backup identity preserved. Not failover. |
 
 The 13:17 UTC native observation supersedes the earlier 277-row checkpoint.
 The original Manager automatic backup removed the undeployed duplicate
