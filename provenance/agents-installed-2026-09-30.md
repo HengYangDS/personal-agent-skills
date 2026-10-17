@@ -7,60 +7,90 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-At 23:43 UTC on 16 October (17 October Asia/Shanghai), the two bounded original
-MCP-manager candidates do not qualify a new primary. MCP Linker 2.7.0 is the
-stronger configuration-GUI and official-registry alternative, but its current
-free writes cover Claude Desktop and Cursor only. The official release requires
-Plus for Hermes and Pro for Claude Code/Codex; Homebrew still offers 2.6.1.
-No entitlement, purchase, stale-version installation or license bypass is inferred.
+At 02:11 UTC on 17 October, fresh original Manager reads retain all 262 IDs,
+688 explicit deployment pairs and 56 Agent records. Another authorized owner
+has moved `answer-me-with-html` to its direct publisher and both Alibaba review
+Skills to official v1.13.0. Only those three source references changed; the
+maintained distribution now has 75 Git bindings, not 76. Preserve these upgrades.
+The source checkout still has 76 package directories and 747 regular files;
+its two superseded `answer-me-with-html` files differ from the upgraded central
+originals and are not a current complete-library parity claim.
 
-MCP Bundler 1.0 build 27 is rejected for the requested complete MCP-manager role,
-not as an unsafe or useless product. Its documented marketplace manages Skills,
-not MCP servers; the complete 223-entry original source tree does not establish
-the required MCP registry or per-client argument consent. The original stable
-Homebrew archive is 13,859,315 bytes at SHA256
-`304a07eb6a5dca7f854839cd40b0e1beb02ec8bb2a78abe9267da2781fd4c7c1`.
-All 162 native app objects agree with the archive; the remaining 231 ZIP
-identities are AppleDouble sidecars handled by original `ditto`. Deep strict
-code-signature verification and original Gatekeeper assessment pass for
-Developer ID `VXRLZNZH2E`. The app was never installed or executed.
-Signature and source review do not prove licensing, no-Skills-sync behavior,
-actual calls, OAuth, consent or retained-connection lifecycle. The inspected
-capability-discovery source merges parent environment; no secret-bearing child
-was executed and no production credential leak is claimed.
+The physical library is itself the Git root, not its parent. Its clean main and
+independent remote main agree at `0b7540823ce891760a9194c8db20e6498c55bdf0`.
+That device-local automatic backup is unsigned; its preceding three-package
+maintainer commit is signed. The automatic backup also captures two concurrent
+Diagram Design changes. Root does not edit, revert, republish or attribute those
+package changes. The 01:33 full-object preservation below is a dated cutover
+acceptance, not a statement that later foreign changes did not occur.
+The complete native observation is retained in the existing Muse/import receipt.
 
-Keep original MCPorter 0.15.0 and the existing native service/client owners.
-MCPHub 1.1.5 remains the named broader GUI/marketplace backup with its unchanged
-child-isolation hold, not ready takeover. The unified MCP GUI/catalog, effective
-identity/argument consent and warm lifecycle remain required and unproved.
-The [complete bounded decisions and original artifact evidence](agents-installed-2026-09-30.json#native_20261017_MCP_GUI_finalist_admission_and_exact_retirement)
-preserve the official releases, source bodies, ZIP manifest, signature results
-and rejected paths. No second Skills owner, vendor patch, model, credential,
-Agent lifecycle or user-window change occurred.
+At 01:33 UTC on 17 October, the two human-approved official Homebrew upgrades
+are installed: Muse 1.4.10-R6427.1 and Helmfile 1.8.2. Both complete binaries
+match their original downloaded candidates. Muse's strict Meta signature passes;
+Helmfile's original offline selected-release task and absent-selector refusal
+pass without a Kubernetes connection. All 2,726 complete public package objects,
+262 Manager rows, 688 explicit deployment pairs and 56 Agent records are preserved.
+The human-confirmed `humanizer-2` deletion remains; English Humanizer is unchanged.
 
-Original native listings and all complete package files still match their
-accepted preimages: 262 rows, 688 explicit deployment pairs, 56 Agent records,
-2,725 regular files and one runtime symlink retain bytes, modes, ownership and
-identities. The human-confirmed `humanizer-2` deletion remains; the selected
-English Humanizer is unchanged. New peer commentary reports further software,
-MEMORY-source and ETHOS-lane work, not terminal acceptance for this goal.
+Helmfile's original Grype comparison falls from 21 matches to one, with no new
+advisory ID. The complete 385-record Govulncheck stream contains fifteen
+`GO-2026-5932` findings, including seven OpenPGP wildcard-symbol reports;
+exit zero is not absence of findings or proof of unreachable code. Muse's
+scanners identify zero embedded components, so dependency/advisory completeness
+remains unproved. These disclosed risks remain with the approved upgrades.
+Verified original native predecessor artifacts are retained by Homebrew; the
+exact recovery consumer, next action and 18 October review boundary are in the
+[complete receipt](agents-installed-2026-09-30.json#native_20261017_original_Muse_and_current_import_source_convergence).
+A review date does not authorize their deletion.
 
-The next strategy is to close this exact evidence/publication/cleanup batch,
-then advance independent useful-consumer and task-artifact acceptance at their
-existing owners. Reopen a finalist only for a material supported contract change
-or an explicit licensed-client decision; do not repeat unchanged source or failed
-runtime trials. This is an active-work checkpoint, not a scheduler.
+The six remaining imports have a complete bounded current-publisher review.
+Hermes stable v0.22.2's non-truncated 19,838-row tree merges `nano-pdf` and
+`ocr-and-documents` into PDF references, and Hermes `petdex` into a Hermes
+reference. Full comparisons show merger/title/location changes rather than a
+new same-task standalone replacement. The marketplace still lists historical
+Hermes `session-librarian` and `petdex`. The separate author Petdex package
+manages different pet paths and is not an equivalent replacement. Historical
+planning and the complete undeployed session-generated preference remain.
+Preserve the full original sources, notices, IDs and choices; current-tree
+absence is not universal absence or proof of local invention. Six lineage
+reviews correct the older overly broad binding claims without rewriting history.
 
-The original formatter fix/check/second pass preserves every declared input;
-the unchanged 20-regression contract is reused, and no publisher Skill is formatted.
-Original changed staged Gitleaks reports zero findings without exceptions;
-this is not a clean full-history/carrier claim. All 58 complete public records
-remain in the existing evidence carrier. Original Homebrew scrubs the one
-uninstalled 13,859,315-byte archive and cache alias. Exact no-follow retirement
-removes 145 qualified regular files, six package symlinks and 71 proved-empty
-directories, releasing 51,942,837 logical regular bytes. The exact stage is absent,
-its original parent remains empty and unchanged, and both candidates remain
-uninstalled. Signed delivery `4506bdae293ce857fe5a30c175d076728603f918` is published: the exact remote main, expected author, valid signature, all 4,780 leaf identities and both complete changed blobs agree. This bounded admission/cleanup batch is closed; it does not complete unified MCP management or the eight-outcome goal.
+Original Muse 1.4.9's memory-only echo MSP host discovered 165 complete rows,
+expanded the selected Hindsight entry, and refused an unknown Skill. Its final
+display contains only 65,536 bytes of the advertised 85,301-byte output.
+`session/read`, `view/page` and `item/readOutput` actually returned
+`methodNotFound`; two goal/verification reminder children failed because echo
+does not support base instructions. Keep the complete 48-record wire and caller
+mistakes, not a successful-task claim. The new stable CLI discovers 175 rows and
+accepts canonical-ID metadata inspection, but neither proves full model-visible
+source/rule reading. Manager's selected `$CONFIG_DIR/skills` path is preserved;
+no migration follows from `initialize.museHome`, and no unchanged failed MSP
+trial is replayed.
+
+Keep original MCPorter 0.15.0 and native service/client owners. ToolHive remains
+deliberately retired. MCPHub 1.1.5 is the broader GUI/marketplace backup with its
+existing isolation hold; MCP Linker 2.7.0 is the narrower licensed alternative.
+MCP Bundler remains rejected for the complete MCP-manager role. The unified MCP
+GUI/catalog, effective identity/argument consent and warm lifecycle are still
+required and unproved; the bounded [finalist decision](agents-installed-2026-09-30.json#native_20261017_MCP_GUI_finalist_admission_and_exact_retirement)
+is already closed. New peer commentary is not terminal consumer acceptance.
+
+The 01:38 UTC active-work review selects exact evidence/publication/cleanup
+closeout over unchanged failed trials or further marketplace shopping. Complete
+public originals are losslessly retained in the existing carrier. The unmodified
+stage scan reports fourteen matches in official public OSV reference URLs; all
+are property-classified without retaining match fragments or adding exceptions.
+It is not reported as a clean whole-stage or historical-carrier scan. The next
+bounded actions are original formatter/changed-source validation, signed source
+publication with full remote readback, and retirement of released scratch copies;
+native recovery remains. The eight outcome groups below retain the whole goal,
+which is still active. No vendor patch, second controller, schedule, credential,
+model, session, cluster or user-window change is introduced.
+
+The preceding dated checkpoints and their acceptance boundaries remain below;
+the complete predecessor is `git show 4b6e684d2d3d001a9649356687131b8a48948fa3:provenance/agents-installed-2026-09-30.md`.
+They are historical evidence, not fresh completion claims.
 
 At the preceding 22:13 UTC checkpoint on 16 October, the existing goal remained active.
 The human confirms deletion of the undeployed duplicate `humanizer-2`; original Manager listing
@@ -1581,20 +1611,20 @@ below follow the latest verified state and human choices.
 
 ## Facts
 
-Skills/library observations were refreshed at 19:15 UTC on 16 October through the installed original
+Skills/library observations were refreshed at 02:11 UTC on 17 October through the installed original
 resolver and native `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation. Earlier dated observations remain history.
 
-| Subject             | Current observed scope                                                        | Acceptance limit                                                                                                                                                |
-| ------------------- | ----------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills owner        | Original `skills-manager-cli` 1.42.0 and one physical library                 | An available CLI or link is not a loaded task or current GUI proof.                                                                                             |
-| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                    | Its parent and external-state namespace are not the resolver's package root.                                                                                    |
-| Sources             | 262 package rows: 251 Git, one skills.sh, six imports and four local bindings | 76 Git rows currently point to this maintained distribution; source labels do not prove primary-publisher currency.                                             |
-| Explicit deployment | 688 explicit pairs across 15 selected consumers; 56 native Agent records      | Fireworks selects Claude, Codex and Hermes; native reader/reference acceptance does not prove warm-session or Dashboard loading.                                |
-| Task navigation     | All 262 current IDs retain one primary-purpose tag                            | Classification is metadata, not GUI loading or natural triggering.                                                                                              |
-| Maintained source   | 76 package directories and 747 complete regular package files                 | Concurrent official-source owner removed unused/superseded mirrors; all remaining complete source/library hashes and modes agree, not warm-consumer acceptance. |
-| MCP current owners  | Existing MCPorter and affected native service/client owners; ToolHive retired | Original Homebrew MCPorter executable reports 0.15.0; exact service/consumer and unified GUI/marketplace acceptance remain separate.                            |
-| Native backup       | Signed native-library main `18ef00f509b09fe79598af14538ca462c405e28a`         | All 2,888 remote leaves and complete 534,320-byte recovery body agree; current source-binding metadata is not broad consumer or failover acceptance.            |
+| Subject             | Current observed scope                                                        | Acceptance limit                                                                                                                                        |
+| ------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Skills owner        | Original `skills-manager-cli` 1.42.0 and one physical library                 | An available CLI or link is not a loaded task or current GUI proof.                                                                                     |
+| Physical library    | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                    | Its parent and external-state namespace are not the resolver's package root.                                                                            |
+| Sources             | 262 package rows: 251 Git, one skills.sh, six imports and four local bindings | 75 Git rows currently point to this maintained distribution; source labels do not prove primary-publisher currency.                                     |
+| Explicit deployment | 688 explicit pairs across 15 selected consumers; 56 native Agent records      | Fireworks selects Claude, Codex and Hermes; native reader/reference acceptance does not prove warm-session or Dashboard loading.                        |
+| Task navigation     | All 262 current IDs retain one primary-purpose tag                            | Classification is metadata, not GUI loading or natural triggering.                                                                                      |
+| Maintained source   | 76 package directories and 747 complete regular package files                 | Two superseded `answer-me-with-html` files differ from its official central upgrade; current whole-source/library parity is not claimed.                |
+| MCP current owners  | Existing MCPorter and affected native service/client owners; ToolHive retired | Original Homebrew MCPorter executable reports 0.15.0; exact service/consumer and unified GUI/marketplace acceptance remain separate.                    |
+| Native backup       | Device-local native-library main `0b7540823ce891760a9194c8db20e6498c55bdf0`   | Clean local and independent remote main agree; this automatic backup is unsigned, and a HEAD check does not qualify complete remote-tree/blob recovery. |
 
 The 13:17 UTC native observation supersedes the earlier 277-row checkpoint.
 The original Manager automatic backup removed the undeployed duplicate
@@ -1612,7 +1642,7 @@ failed/current comparisons remain in the
 The four separately owned local bindings are original Hindsight, OpenMontage, REA
 and the canonical Agent Memory integration, not invented provenance. 107 of the 131 manual imports have qualified
 complete maintained Git distributions/notices, now including Baoyu.
-The eight remaining imports are not automatically damaged or locally authored.
+The six remaining imports are not automatically damaged or locally authored.
 Native startup-adopted targets retain their recorded historical import paths; a central-self import
 reference does not establish upstream ancestry. Preserve complete publisher resources,
 references, notices, modes and exact package IDs. Do not format publisher Skills
@@ -2780,6 +2810,13 @@ budgets or supply a handwritten answer.
 ### Remaining latest-stable maintenance
 
 #### Current acceptance boundary
+
+The 17 October original Homebrew cutover installs Muse 1.4.10-R6427.1 and
+Helmfile 1.8.2 after the human accepts their disclosed scanner/OpenPGP limits.
+The [complete native source and upgrade receipt](agents-installed-2026-09-30.json#native_20261017_original_Muse_and_current_import_source_convergence)
+owns both candidate/installed identities, full advisory stream, original offline
+task/refusal, complete source/selection preservation and retained predecessor
+recovery. Version and metadata checks are not whole-host or model-use acceptance.
 
 The original Manager `1.42.0` App and App-published CLI now match the currently
 observed official stable release. Strict signature, background startup,

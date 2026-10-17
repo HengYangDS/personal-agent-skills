@@ -47,5 +47,31 @@
     "current_state": "Deployed to Hermes as the Manager's import package in the Git-backed central library, byte-identical to the removed copy.",
     "reason": "Upstream no longer publishes the standalone package, so no official source can be bound. The central library already holds the complete package, so this second copy is redundant.",
     "complete_source_retained_at_commit": "4616f081cd7f91e70759560636ac016b94df23f3"
+  },
+  "current_publisher_review_20261017": {
+    "supersedes_older_absence_claim": "The earlier no-official-source-can-be-bound statement was broader than the evidence. Historical official sources exist; this review qualifies only the selected current stable tree and unproved latest-tracking standalone binding.",
+    "version": "v0.22.2",
+    "commit": "d923a5eb487a17c0a68801bba9ef0f56c81040a8",
+    "observed_at_utc": "2026-10-17T01:11:23Z",
+    "complete_tree_records": 19838,
+    "tree_not_truncated": true,
+    "complete_standalone_same_name_found": false,
+    "source_scope": "This current official stable tree only, not all history, forks or marketplaces.",
+    "evidence": "../agents-installed-2026-09-30.json#native_20261017_original_Muse_and_current_import_source_convergence",
+    "native_ID_source_and_selections_changed": false,
+    "official_successor": "skills/autonomous-ai-agents/hermes-agent/references/petdex.md",
+    "official_blob": "4fc564f240a31c3910a8dd4fb8ce88caa81b842e",
+    "full_current_reference_bytes": 3244,
+    "content_comparison": "Complete historical procedure body differs only in its title and leading separator. It still controls hermes pets and profile-aware Hermes settings.",
+    "marketplace_comparison": {
+      "human_original_source_hit": "nousresearch/hermes-agent/petdex",
+      "different_primary_hit": "crafter-station/petdex/petdex",
+      "different_primary_tree": "31c0aee7f4fb387774b87d40e8047dc0f9cea94b",
+      "different_primary_blob": "df59db7e77c73bac307737c0403d50b643ee3c6c",
+      "different_primary_bytes": 2453,
+      "different_scope": "Petdex catalog CLI writes .petdex/.codex pets and describes Petdex Desktop; does not manage Hermes pets/profile settings.",
+      "same_name_equivalence_proven": false
+    },
+    "decision": "Keep the complete selected Hermes procedure. Do not swap it for the distinct author Petdex CLI Skill by name."
   }
 }
