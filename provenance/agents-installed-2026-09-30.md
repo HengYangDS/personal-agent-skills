@@ -7,7 +7,7 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-The 17 October 11:58 UTC closeout review keeps the whole goal active and separates source
+The 17 October 13:05 UTC closeout review keeps the whole goal active and separates source
 delivery from everyday consumer reliability. The human's ToolHive retirement
 overrides the stale primary clause in the persisted native goal. The approved
 official Homebrew Manager upgrade is now active: App, original App-published CLI
@@ -184,8 +184,22 @@ preserves complete publisher manifests, inputs, native results and caller
 failures. Exact no-follow cleanup retired 966 files and 87 directories,
 releasing 9,578,012 regular bytes; the owned fixture is absent. Both native
 readers exited normally and are absent. The existing Manager recovery,
-all 262 packages and the full deployment map remain unchanged. Publish the
-changed source evidence normally; cleanup is not whole-goal completion.
+all 262 packages and the full deployment map remain unchanged. Signed source
+`38a30a23200726e3c6ccfaf046193e50fef0c412` was pushed and its exact remote
+main read in the preceding native Git turn. This continuation recovered the
+complete remote commit, root tree and three complete affected blobs from the
+interrupted independent fetch; README and the full JSON/Markdown records agree
+byte-for-byte. The fourth lineage blob and complete descendant enumeration
+remain unverified. Native hostname/API, resolved SSH and HTTPS routes failed
+within caller deadlines; no unchanged authentication retry, DNS/trust change
+or credential extraction follows. The existing receipt preserves these exact
+failures and qualified reads. Identical no-follow manifests and empty holder
+checks qualified retirement of 1,271 files and 265 directories, releasing
+103,376,420 regular bytes. The exact readback root is absent; all 262 complete
+packages, native plugin source/cache, the deployment map and the consumed
+Manager recovery sibling are unchanged.
+Full remote readback remains an executable publication obligation after the
+native route recovers, not whole-goal completion.
 
 ## Facts
 
@@ -243,7 +257,11 @@ external-response condition below applies. No scheduler is authorized.
 The original Manager upgrade, recovery-map correction, signed
 publication/readback and its fixture/npm cleanup are accepted. The current
 OMX native plugin source, isolated full-read/withdrawal/refusal/restoration
-journey and exact fixture cleanup are accepted; publish that evidence in this batch.
+journey and exact fixture cleanup are accepted; its signed source is published,
+but complete remote descendant-tree and lineage-blob acceptance remains held
+at the bounded native transport boundary. The partial readback is preserved and
+its exact owned scratch is retired; finish the missing native reads after a
+material route recovery. Do not repeat the accepted Manager upgrade.
 Receive changed Hermes/ETHOS/MEMORY terminal evidence through their sole writers; then close
 remaining source, supply and exact housekeeping gaps. Do not count another
 inventory, optional installation, unchanged retry or source-only comparison as
