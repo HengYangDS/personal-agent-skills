@@ -64,6 +64,23 @@ accepted. Official Homebrew's current cask is 1.42.1; local cached brew metadata
 still reports 1.42.0. After the pending decision, compare the same isolated
 journey, then use the one native installation owner only if it qualifies.
 
+The changed installed Muse 1.4.10 reader completed one original no-model MSP
+qualification at 07:19 UTC. Its memory-only host advertised 85,301 full output
+bytes but delivered a 65,536-byte truncated agent-message view; original
+`session/read`, `view/page` and `item/readOutput` each refused with
+`methodNotFound`. Unknown Skill selection correctly refused `skillNotFound`.
+The native echo turn completed, while two blocking reminder children failed
+because echo does not support base instructions. Neither result qualifies a
+useful model task, complete output retrieval or running-App rule loading.
+All 22 complete public captures, including the corrected initialization caller
+failure, remain in the [existing receipt](agents-installed-2026-09-30.json#native_20261017_Muse_1410_complete_reader_qualification).
+Both owned processes are terminal and absent. All 22 manifest-qualified scratch
+files and the schema subdirectory were retired after complete preservation,
+releasing 1,099,138 regular bytes. The exact owned root is absent; its parent
+and complete publisher source are unchanged.
+Do not repeat this unchanged refusal, shorten publisher content or inspect
+private logs. Reopen only for a materially changed supported original reader.
+
 ## Facts
 
 At 06:15 UTC on 17 October, the installed original `manage-skills` resolver,
