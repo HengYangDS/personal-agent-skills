@@ -7,6 +7,23 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 02:25 UTC on 17 October, this native Muse/Helmfile/import-review batch is
+closed locally. Signed closure `2a394f6f073a57d69a90d8360a3ff73fcd6b6218`
+has independent complete remote readback: all 4,777 leaf identities and both
+closure bodies agree. The original two-document closure scan passes without
+exceptions; the earlier sixteen metadata and fourteen OSV-URL scan findings
+remain preserved, not relabeled clean.
+
+Exact no-follow cleanup removes 124 qualified scratch files, 18 subdirectories
+and the owned root, releasing 780,756,669 regular-file bytes. The exact root is
+absent and its parent inode is preserved. All 121 complete public originals
+remain losslessly verified in the existing carrier. Native Homebrew predecessor
+recovery remains with its named consumer and 18 October review; no native cache,
+package, selection, credential, session, foreign source or user window is removed.
+Final terminal-record publication is verified through native Git/forge and this
+conversation, not a recursive self-publication receipt. The eight outcome
+groups remain required and the whole goal is still active.
+
 At 02:21 UTC on 17 October, signed source delivery
 `20dea6b209d25c55bc2b9a761ff431ecf6586247` has independent complete forge
 readback: all 4,780 leaf identities and all eight changed bodies agree. Original
