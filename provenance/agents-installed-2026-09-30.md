@@ -7,7 +7,7 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-The 17 October 13:20 UTC closeout review keeps the whole goal active and separates source
+The 17 October 14:36 UTC closeout review keeps the whole goal active and separates source
 delivery from everyday consumer reliability. The human's ToolHive retirement
 overrides the stale primary clause in the persisted native goal. The approved
 official Homebrew Manager upgrade is now active: App, original App-published CLI
@@ -221,6 +221,35 @@ At 13:12-13:18 UTC, the native Manager and signed central recovery commit
 complete central sources, Codex and Hermes targets remain; Root did not restore
 the withdrawn choices. Earlier 697-pair preservation is timestamped history,
 not the latest count.
+
+The final source correction `7bc0ce1e8251675182ffca79234fe24633d95741` is
+signed and locally clean, but its publication is **not verified**. The latest
+original Git push ended with `Permission denied (publickey)`; the current native
+SSH-agent lacks the configured GitHub transport identity. Earlier successful
+`173af94` remote acceptance is preserved and does not prove this successor.
+Root awaits the one-time native-authentication decision, then ordinary push and
+complete independent ref/tree/changed-blob readback. No unchanged authentication
+retry, credential export or trust change is admitted. The current Mac is locked;
+the original GUI tool refused before an action, so Manager detail waits for
+human unlock and a safely addressable background control. The accepted 1.42.1
+upgrade is not repeated. Both dependent scopes retain the 18 October review.
+
+A changed MEMORY source receipt at signed revision
+`d026ccc3b4725218d3e8f794110c727306d0dcf2` now has independent complete
+quotation and grounding-text readback: its 85-word initial document preserves
+two originals, and its 137-word native automatic successor preserves all three
+in chronological order. Both refresh operations completed; prior grounding IDs
+remain present. The independent consolidation remained pending beyond its
+256-second queue bound, then was cancelled. All owned operations and LLM
+requests ended, the synthetic bank is absent, and peer configurations are
+preserved. This accepts that small changed-source/full-result and cleanup
+subboundary, not current production cadence, raw-bank ID retrieval, frozen
+history or whole MEMORY completion. Reuse the
+[original source-bound acceptance](https://github.com/HengYangDS/agent-memory/blob/d026ccc3b4725218d3e8f794110c727306d0dcf2/docs/acceptance.md#native-changed-source-cadence-and-independent-consolidation-refusal-2026-10-17)
+and retained private owner receipts; do not copy their bodies or rerun generation.
+The original peer snapshots still show unfinished Fleet restoration/index use,
+ETHOS installed-state delivery and MEMORY source/queue repair. No new terminal
+whole-consumer acceptance is inferred from their commentary.
 
 ## Facts
 
