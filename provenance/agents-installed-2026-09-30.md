@@ -7,7 +7,7 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-The 17 October 10:45 UTC closeout review keeps the whole goal active and separates source
+The 17 October 11:58 UTC closeout review keeps the whole goal active and separates source
 delivery from everyday consumer reliability. The human's ToolHive retirement
 overrides the stale primary clause in the persisted native goal. The approved
 official Homebrew Manager upgrade is now active: App, original App-published CLI
@@ -156,6 +156,37 @@ reports one source-faithful Attestation page synced with five original anchors,
 but other failures remain. Keep each sole writer and accept its changed complete
 terminal receipt, not this aggregate description.
 
+The current original OMX npm runtime and native Codex plugin both report
+0.21.17. Root independently compared all 3,784 official archive files with the
+installed publisher source, verified registry SHA1/SHA512 integrity, and checked
+all 30 plugin files, 24 Skills and 254,276 bytes against the live native cache.
+Relative paths and modes match; npm source group 80 and native cache group 20
+remain their original ownership, not a content difference. Official latest
+stable metadata also reports 0.21.17. Fresh registry public-key retrieval failed
+with TLS 35, so this batch does not claim fresh signature verification.
+
+Original Codex 0.163.0 in an owned no-model fixture read all 30 complete files.
+On the same connection, original plugin uninstall removed the cache and all 24
+entries, every one of the 30 old paths refused reading, and original reconcile
+did not re-expose them. Original install restored the same ID, full catalog,
+bytes and modes; native idempotent add, exact config restoration and the
+preserved 0600 sibling passed. All eight current hooks stayed untrusted and
+six MCP companions stayed disabled. No hook/model/thread ran and neither live
+plugin settings nor the global npm runtime was changed by Root.
+
+This conversation loaded the complete current doctor/skill entries, shared
+template and manifest. Native source/discovery and isolated reader lifecycle
+are accepted; actual model benefit, natural triggering, eight-hook execution
+and warm-session withdrawal remain unproved. The original seven-hook acceptance
+and 0.21.7 dependency lock remain historical. The
+[current original plugin receipt](agents-installed-2026-09-30.json#native_20261017_OMX_02117_original_plugin_and_consumer_acceptance)
+preserves complete publisher manifests, inputs, native results and caller
+failures. Exact no-follow cleanup retired 966 files and 87 directories,
+releasing 9,578,012 regular bytes; the owned fixture is absent. Both native
+readers exited normally and are absent. The existing Manager recovery,
+all 262 packages and the full deployment map remain unchanged. Publish the
+changed source evidence normally; cleanup is not whole-goal completion.
+
 ## Facts
 
 At 09:15-09:35 UTC on 17 October, the installed original `manage-skills` resolver,
@@ -174,7 +205,7 @@ The ordinary external namespace is native state, not another library.
 | Source checkout                | 75 maintained packages and 744 regular package files at source preimage `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git repository bindings                                                  | Complete maintained-source/central path, byte and mode equality; bindings are not local checkout counts or universal publisher currency.                   |
 | Entry and category diagnostics | Every current ID has SKILL.md and one ordinary category tag; no entry at or below 800 bytes                                                                                                                | Resolve native record.path, not a display-name-derived directory. Size and tags do not prove source completeness or reliable selection.                    |
 | Native central backup          | Original device-local automatic backups `692d99dcb15ddf106ca19c320c8d0bd735ecabc3` then `c4445b33b45a989dddfe989f8b1e0d7f55c31afa`; working tree clean, current full remote tree and map bytes equal local | Both automatic commits remain unsigned and unrewritten; this batch preserves their native identity and records the complete map in signed source evidence. |
-| Current runtime versions       | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2                                                                                                                           | Individually observed original runtimes, not a fresh all-host latest-stable or model-use verdict.                                                          |
+| Current runtime versions       | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX 0.21.17 / native plugin same version                                                                                 | Individually observed original runtimes, not a fresh all-host latest-stable or model-use verdict.                                                          |
 
 Claude's authorized source commit absorbed
 `agent-workstation-status/SKILL.md`, `automation-governance/SKILL.md` and
@@ -209,11 +240,11 @@ not block independent authorized work. Review at the next safe active-work
 boundary on 17 October Asia/Shanghai, unless an existing exact recovery or
 external-response condition below applies. No scheduler is authorized.
 
-The original Manager upgrade, recovery-map correction, initial signed
-publication/readback and fixture/npm cleanup are now accepted. Publish this
-final cleanup record normally; accept the affected native consumer transaction
-next and receive changed
-Hermes/ETHOS/MEMORY terminal evidence through their sole writers; then close
+The original Manager upgrade, recovery-map correction, signed
+publication/readback and its fixture/npm cleanup are accepted. The current
+OMX native plugin source, isolated full-read/withdrawal/refusal/restoration
+journey and exact fixture cleanup are accepted; publish that evidence in this batch.
+Receive changed Hermes/ETHOS/MEMORY terminal evidence through their sole writers; then close
 remaining source, supply and exact housekeeping gaps. Do not count another
 inventory, optional installation, unchanged retry or source-only comparison as
 consumer progress. Keep all eight required outcomes, but give each unresolved
