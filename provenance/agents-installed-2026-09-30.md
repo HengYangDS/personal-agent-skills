@@ -7,7 +7,7 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-The 17 October 13:05 UTC closeout review keeps the whole goal active and separates source
+The 17 October 13:20 UTC closeout review keeps the whole goal active and separates source
 delivery from everyday consumer reliability. The human's ToolHive retirement
 overrides the stale primary clause in the persisted native goal. The approved
 official Homebrew Manager upgrade is now active: App, original App-published CLI
@@ -198,8 +198,29 @@ checks qualified retirement of 1,271 files and 265 directories, releasing
 103,376,420 regular bytes. The exact readback root is absent; all 262 complete
 packages, native plugin source/cache, the deployment map and the consumed
 Manager recovery sibling are unchanged.
-Full remote readback remains an executable publication obligation after the
-native route recovers, not whole-goal completion.
+
+The source-native route then recovered: signed correction
+`173af94ea7fc56c53ee5c77dda0de1ce054406bd` was pushed, and its complete
+remote commit and 4,777-entry tree agree with local. Complete native reads of
+the changed JSON/Markdown and previously missing lineage blob match their
+immutable Git hashes; unchanged README reuses its already accepted exact
+remote blob. The final redundant README fetch timed out and remains failed
+evidence, not a successful batch. The caller also proved that native exec
+preserves the existing SSH-agent environment while Node/context-mode children
+do not; no key, credential value, DNS or trust was changed. The second reader's
+27 files and nine directories were retired no-follow after complete evidence
+preservation, releasing 102,049,741 regular bytes. Its exact root is absent and
+the required Manager recovery remains. OMX source publication/readback is now
+accepted; current hook execution, model benefit and warm-user lifecycle remain
+unproved.
+
+At 13:12-13:18 UTC, the native Manager and signed central recovery commit
+`f637166ae91e89cf7fd6b7ec55186f06da2be875` show 695 explicit pairs, including
+138 for Claude Code. Another authorized owner withdrew only Claude Code's
+`design-sync` and `release-notes`, whose names shadow native commands. Their
+complete central sources, Codex and Hermes targets remain; Root did not restore
+the withdrawn choices. Earlier 697-pair preservation is timestamped history,
+not the latest count.
 
 ## Facts
 
@@ -257,11 +278,11 @@ external-response condition below applies. No scheduler is authorized.
 The original Manager upgrade, recovery-map correction, signed
 publication/readback and its fixture/npm cleanup are accepted. The current
 OMX native plugin source, isolated full-read/withdrawal/refusal/restoration
-journey and exact fixture cleanup are accepted; its signed source is published,
-but complete remote descendant-tree and lineage-blob acceptance remains held
-at the bounded native transport boundary. The partial readback is preserved and
-its exact owned scratch is retired; finish the missing native reads after a
-material route recovery. Do not repeat the accepted Manager upgrade.
+journey, signed source publication/full readback and exact fixture/reader cleanup
+are accepted. Preserve the failed transports and fixed-source read reuse; do
+not repeat the accepted Manager upgrade or unchanged README fetch. Current
+OMX model benefit, hook execution and warm-consumer lifecycle remain distinct
+unproved requirements, not another source inventory.
 Receive changed Hermes/ETHOS/MEMORY terminal evidence through their sole writers; then close
 remaining source, supply and exact housekeeping gaps. Do not count another
 inventory, optional installation, unchanged retry or source-only comparison as
