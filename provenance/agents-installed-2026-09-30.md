@@ -7,11 +7,14 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-The 17 October review corrects stale presentation: the persisted native goal
-still names ToolHive as primary, but the human's 15 October retirement overrides
-that historical clause. Central source parity has three concurrent-owner
-differences, and completed source/metadata operations do not close actual-
-consumer requirements.
+The 17 October 03:56 UTC review corrects two stale claims. The persisted native
+goal still names ToolHive as primary, but the human's 15 October retirement
+overrides that historical clause. Claude absorbed the three authorized central
+edits into source commit `83e0f43a80f39661029295b4adbc1760764ecb9e` with their
+lineage records. Root independently compared all 75 maintained packages and
+744 regular files: complete paths, bytes and modes now agree with central.
+This closes that source-parity gap, not actual-consumer acceptance or every
+package's direct-publisher maintenance qualification.
 The complete chronological predecessor remains in
 [existing signed Git history](https://github.com/HengYangDS/personal-agent-skills/blob/3deee46667a287c0593bc1bcee2d7b9ec371389a/provenance/agents-installed-2026-09-30.md).
 Full inputs, originals, failures and qualified acceptance remain with the linked
@@ -34,38 +37,46 @@ All 121 complete public originals remain in the
 Homebrew predecessor recovery remains bound to its unfinished consumer
 transition and 18 October review. A review date is not deletion authority.
 
-The pre-change source HEAD is `3deee46667a287c0593bc1bcee2d7b9ec371389a`.
-Fresh forge verification accepts its signature, remote main equality and all
-4,777 complete leaf identities/modes/object IDs. Prior changed-body acceptance
-is retained, not rerun. Native Git, forge readback and this conversation own
-this document's later publication; no recursive proof-only commit is required.
+The pre-change source HEAD for this factual correction is
+`83e0f43a80f39661029295b4adbc1760764ecb9e`; its original local signature verifies.
+Earlier complete forge acceptance remains dated evidence. This review's bounded
+source and central-backup refreshes returned TLS/EOF failures, so fresh remote
+main/tree acceptance is not claimed. Current native central HEAD is
+`a0ec26a796cab9ca7e4432f51b5945d21363a747`, with no pending working-tree changes.
+The 04:01 UTC no-prompt publication dry-run ended at its 20-second deadline;
+no remote change is inferred. Preserve that boundary and continue local work.
+Native Git, forge readback and this conversation own later publication; no
+recursive proof-only commit is required.
 
 ## Facts
 
-At 03:05 UTC on 17 October, the installed original `manage-skills` resolver,
+At 03:56 UTC on 17 October, the installed original `manage-skills` resolver,
 `repo status`, `skills list --json`, `agents list --json` and a complete
 source/central file comparison produced the following observations.
 All CLI operations use the physical package root with `--json --skills-root`.
 The ordinary external namespace is native state, not another library.
 
-| Subject                        | Observed state                                                                                                                                                | Acceptance boundary                                                                                                                      |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills owner                   | Original Skills Manager App/stamped CLI 1.42.0                                                                                                                | Official current stable and original installation accepted; not every live GUI/consumer effect.                                          |
-| Physical library and Git root  | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                    | Its parent and `$HOME/.skills-manager/external/skills-f329e13aba` namespace are not the package root.                                    |
-| Sources                        | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                    | Acquisition labels do not prove authorship, current upstream revision or complete historical ancestry.                                   |
-| Explicit deployment            | 688 pairs across 15 selected consumers; 56 native Agent records                                                                                               | Records are not configured/active-Agent or useful-task counts.                                                                           |
-| Selected pairs                 | Codex 150; Claude Code 139; Hermes 136; Cursor 52; Gemini CLI/Copilot/OpenCode 51 each; OMP 9; JetBrains Codex/Junie/Muse/Qoder/Qwen/TRAE CN/WorkBuddy 7 each | Preserve explicit choices and native specialties; do not infer equivalent runtime support.                                               |
-| Source checkout                | 75 maintained packages and 744 regular package files                                                                                                          | Exactly three current bytes/modes comparisons differ from central; see below.                                                            |
-| Entry and category diagnostics | Every current ID has SKILL.md and one ordinary category tag                                                                                                   | No entry at or below 800 bytes in the preceding native diagnostic; size and tags do not prove source completeness or reliable selection. |
-| Native central backup          | Clean `f85a88bf8901512741ac2e4a53ce0207a7f31820`; independent remote main/tree equality at 02:50 UTC                                                          | All 3,054 leaf identities agree. Native automatic backup is unsigned; preserve its identity/history.                                     |
-| Current runtime versions       | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2                                                                              | Individually observed original runtimes, not a fresh all-host latest-stable or model-use verdict.                                        |
+| Subject                        | Observed state                                                                                                                                                | Acceptance boundary                                                                                                                     |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Skills owner                   | Original Skills Manager App/stamped CLI 1.42.0                                                                                                                | Official current stable and original installation accepted; not every live GUI/consumer effect.                                         |
+| Physical library and Git root  | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                    | Its parent and `$HOME/.skills-manager/external/skills-f329e13aba` namespace are not the package root.                                   |
+| Sources                        | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                    | Acquisition labels do not prove authorship, current upstream revision or complete historical ancestry.                                  |
+| Explicit deployment            | 688 pairs across 15 selected consumers; 56 native Agent records                                                                                               | Records are not configured/active-Agent or useful-task counts.                                                                          |
+| Selected pairs                 | Codex 150; Claude Code 139; Hermes 136; Cursor 52; Gemini CLI/Copilot/OpenCode 51 each; OMP 9; JetBrains Codex/Junie/Muse/Qoder/Qwen/TRAE CN/WorkBuddy 7 each | Preserve explicit choices and native specialties; do not infer equivalent runtime support.                                              |
+| Source checkout                | 75 maintained packages and 744 regular package files at signed `83e0f43a80f39661029295b4adbc1760764ecb9e`                                                     | Complete maintained-source/central path, byte and mode equality; not universal direct-publisher currency or runtime loading.            |
+| Entry and category diagnostics | Every current ID has SKILL.md and one ordinary category tag; no entry at or below 800 bytes                                                                   | Resolve native record.path, not a display-name-derived directory. Size and tags do not prove source completeness or reliable selection. |
+| Native central backup          | Clean `a0ec26a796cab9ca7e4432f51b5945d21363a747`; this review's remote refresh did not qualify                                                                | Prior `f85a88b` remote acceptance is historical only. Native automatic backup is unsigned; preserve its identity/history.               |
+| Current runtime versions       | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2                                                                              | Individually observed original runtimes, not a fresh all-host latest-stable or model-use verdict.                                       |
 
-Another authorized writer changed `agent-workstation-status/SKILL.md`,
-`automation-governance/SKILL.md` and
-`dependency-guard/references/ecosystem-commands.md` in central. The original
-automatic backup published them during this review. They remain preserved;
-Root does not revert, format, republish or attribute them as its own work.
-The older universal source/central equality statement is superseded.
+Claude's authorized source commit absorbed
+`agent-workstation-status/SKILL.md`, `automation-governance/SKILL.md` and
+`dependency-guard/references/ecosystem-commands.md`, together with their three
+lineage records. Root verified the resulting equality; it did not make or
+revert those package edits. The formerly open three-file difference is closed.
+Native aliases `agent-merge-conflict-arbiter`, `creative-ideation` and `hf-cli`
+have valid physical entries at `merge-reconciler`, `ideation` and
+`huggingface-hub`. Deriving paths from their display names produced a false
+missing-entry diagnostic; no package repair is needed for those aliases.
 
 Four local bindings retain native owners: Hindsight's original npm Skill,
 OpenMontage's installed runtime, REA's original npm Skill and canonical Agent
@@ -96,9 +107,10 @@ Complete role-matched publisher restorations and qualified maintained
 adaptations retain full originals, notices, references, modes, IDs and native
 rollback evidence. The obsolete assumption that most import/local labels mean
 local invention is corrected. Complete-source restoration does not require a
-performance-superiority test. The six retained imports and three concurrent
-central differences remain explicit qualifications, not damaged short cards
-or authorized overwrite targets.
+performance-superiority test. The three concurrent central differences are now
+closed by their original writer's signed source transition and independent full
+parity check. The six retained imports remain explicit source-maintenance
+qualifications, not proof of damaged short cards or local invention.
 
 `mermaid-design-review` was created locally by Codex on 25 September. It is not
 a vendor original and carries no novelty claim. Its
@@ -117,8 +129,9 @@ rollback qualify. For necessary ancestor notices, Manager
 open without a supported automatic remedy. Preserve its removal hold; reopen
 only for substantive maintainer evidence or a changed official stable contract.
 Do not force-remove notices, install unreleased main or create an updater.
-The three changed central files require their original writer's qualified
-source transition, not Root's reconciliation by assumption.
+The current source-parity correction is complete; do not repeat or reattribute
+its writer's transition. An unchanged notice hold does not justify another
+failed source switch or a local updater.
 
 ### Useful selected native Skills and triggering
 
@@ -171,14 +184,17 @@ profile-relative Skill refs plus preserved native extras through Hermes's
 original complete-state writer; retain comments, unrelated settings, modes and
 ownership. Then qualify complete changed-body read, withdrawal refusal and
 restoration on the exact authorized connection. TUI/source fixtures are not
-Desktop acceptance. Fleet's latest commentary reports an original Desktop
+Desktop acceptance. Fleet's retained commentary reports an original Desktop
 window at v0.22.2+1/ready; this is owner-reported availability, not Root-verified
 RepoWise model-use or lifecycle closure.
 
 Root owns the separate Manager detail read and exact original-view restoration
 through the already authorized supported background path. Locked-console,
-shared-operation-conflict and unavailable-detail refusals hold only that
-changed effect. Do not replay them unchanged, relaunch the App or take focus.
+shared-operation-conflict and unavailable-detail refusals hold only that changed
+effect. Original App selection returned a locked Mac in the preceding
+continuation; no GUI input occurred. Parent-card click handling does not prove
+a safely addressable non-effectful detail control. Do not replay the refusal
+unchanged, guess an aggregate hit, relaunch the App, unlock the Mac or take focus.
 Qwen's earlier original ACP/source lifecycle remains accepted at its dated
 scope; intentionally unused current Qwen has no authenticated-task requirement.
 
@@ -232,11 +248,14 @@ unchecked. This remains an incomplete installed-product journey.
 
 ETHOS alone writes its admitted Change/lane and finishes installed-state
 transition, task effects, refusal/recovery, full handoff and native continuation.
-Its native proof-readiness result remains `block/gapped` with behavior and
-static-analysis obligations unproved. A selected-test budget mismatch belongs
-to its native configuration owner. Receive its changed complete terminal
-receipt once; do not rerun unchanged proof, install its candidate by hand,
-water down the task contract or create another parser/progress ledger.
+Its retained native proof-readiness result remains unaccepted. The 17 October
+owner checkpoint reports aligned dev/main/candidate forge heads, withdrawal of
+the obsolete slow engine, 52 uncommitted lane paths, a Python-proof timeout and
+a repository-private selected runtime. These are owner-reported scope and
+changed bottlenecks, not installed task `1.5` acceptance. Test cost, batch
+integration and original installation belong to that owner. Receive its changed
+complete terminal receipt once; do not rerun unchanged proof, install its
+candidate by hand, water down the task contract or create another ledger.
 
 ### Active-work retrospective and MEMORY incident closure
 
@@ -250,12 +269,13 @@ changed actual-consumer acceptance over more records.
 
 MEMORY remains the owner of source-policy/result/HTTP/CLI corrections,
 necessary official contribution, clean-source installed transition, finite
-source-faithful pages/history and exact recovery/residue release. Its latest
-commentary reports repeated retrieval/context expansion and the 300-second
-limit, plus historical claims becoming current prose. These are owner-reported
-root causes, not repaired acceptance. Preserve the accepted selected page
-readbacks and prior incident recovery; receive changed terminal source/consumer
-results without another unchanged test or budget expansion.
+source-faithful pages/history and exact recovery/residue release. Its retained
+checkpoint reports one former 300-second failure replaced by an approximately
+91-second refresh and a GUI synced result, while automatic behavior and other
+pages remain unfinished. This is an owner-reported changed result, not complete
+incident or source-faithful lifecycle acceptance. Preserve selected page
+readbacks, original records and failure history; receive changed terminal
+source/consumer results without another unchanged trial or budget expansion.
 
 Root accepts changed original evidence and actual rule behavior only. Do not
 harvest private sessions, patch vendors, feed handwritten answers to refresh,
@@ -276,7 +296,10 @@ Fleet/native installation owners finish remaining applicable Claude/IDE/CLI,
 consumed predecessor, iTerm, guest/job and toolchain boundaries, each with a
 current original-stable comparison, complete source preservation, exact
 consumer task/refusal/recovery and cleanup. Fleet's CC Switch/CLI/pnpm and VM
-reports are owner-reported until changed terminal evidence is accepted.
+reports are owner-reported until changed terminal evidence is accepted. Its
+latest checkpoint reports qualified CLI/tool upgrades and exact cleanup, then
+turns toward actual tool/memory/CI use; do not reopen an already-current Raycast
+installation because an older receipt differs.
 Do not duplicate its upgrades, log into intentionally unused agents, change
 models, force quota-refused Context7 calls or interpret borrowed-HOME AIGW
 warnings as user-environment drift. Preserve ChatGPT and the whole Mac session.
