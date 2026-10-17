@@ -7,6 +7,25 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
+At 02:21 UTC on 17 October, signed source delivery
+`20dea6b209d25c55bc2b9a761ff431ecf6586247` has independent complete forge
+readback: all 4,780 leaf identities and all eight changed bodies agree. Original
+formatter fix/check and unchanged second pass pass on the same declared inputs;
+the unchanged 20-case regression contract is reused, not claimed freshly run.
+The original changed staged scan returns sixteen matches, all independently
+qualified as public native Git commit/tree/blob metadata. Preserve this failed
+scan and the earlier fourteen public OSV URL matches; neither is a clean-scan
+claim and no rule exception was added.
+
+The concurrent authorized source owner then published
+`1c604000e72b69509e6c3d159be036ac47ac18ad`, retiring only its three superseded
+`answer-me-with-html` mirror files and updating their lineage. The installed
+direct publisher package, identity and choices remain. Current maintained source
+has 75 package directories and 744 regular files, all equal to their central
+counterparts in complete bytes and modes. Preserve that native owner transition;
+it is not Root's cleanup or whole-consumer acceptance. Exact released scratch
+retirement and its final publication remain the only closure actions in this batch.
+
 At 02:11 UTC on 17 October, fresh original Manager reads retain all 262 IDs,
 688 explicit deployment pairs and 56 Agent records. Another authorized owner
 has moved `answer-me-with-html` to its direct publisher and both Alibaba review
@@ -1611,7 +1630,7 @@ below follow the latest verified state and human choices.
 
 ## Facts
 
-Skills/library observations were refreshed at 02:11 UTC on 17 October through the installed original
+Skills/library observations were refreshed at 02:21 UTC on 17 October through the installed original
 resolver and native `repo status`, `skills list --json`, `agents list --json` and current Git tree.
 Resolve volatile state again before a changed operation. Earlier dated observations remain history.
 
@@ -1622,7 +1641,7 @@ Resolve volatile state again before a changed operation. Earlier dated observati
 | Sources             | 262 package rows: 251 Git, one skills.sh, six imports and four local bindings | 75 Git rows currently point to this maintained distribution; source labels do not prove primary-publisher currency.                                     |
 | Explicit deployment | 688 explicit pairs across 15 selected consumers; 56 native Agent records      | Fireworks selects Claude, Codex and Hermes; native reader/reference acceptance does not prove warm-session or Dashboard loading.                        |
 | Task navigation     | All 262 current IDs retain one primary-purpose tag                            | Classification is metadata, not GUI loading or natural triggering.                                                                                      |
-| Maintained source   | 76 package directories and 747 complete regular package files                 | Two superseded `answer-me-with-html` files differ from its official central upgrade; current whole-source/library parity is not claimed.                |
+| Maintained source   | 75 package directories and 744 complete regular package files                 | Remaining maintained files equal complete central bytes/modes after the authorized mirror retirement; warm-consumer acceptance remains separate.        |
 | MCP current owners  | Existing MCPorter and affected native service/client owners; ToolHive retired | Original Homebrew MCPorter executable reports 0.15.0; exact service/consumer and unified GUI/marketplace acceptance remain separate.                    |
 | Native backup       | Device-local native-library main `0b7540823ce891760a9194c8db20e6498c55bdf0`   | Clean local and independent remote main agree; this automatic backup is unsigned, and a HEAD check does not qualify complete remote-tree/blob recovery. |
 
