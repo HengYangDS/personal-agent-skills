@@ -7,7 +7,7 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-The 17 October 10:08 UTC continuation keeps the whole goal active and separates source
+The 17 October 10:45 UTC closeout review keeps the whole goal active and separates source
 delivery from everyday consumer reliability. The human's ToolHive retirement
 overrides the stale primary clause in the persisted native goal. The approved
 official Homebrew Manager upgrade is now active: App, original App-published CLI
@@ -106,6 +106,18 @@ foreground takeover or another restart follows. The
 [existing upgrade receipt](agents-installed-2026-09-30.json#native_20261017_Manager_1421_original_upgrade_and_actual_acceptance)
 owns complete native outputs, failures, risk and recovery/cleanup boundaries.
 
+Signed upgrade evidence `24857d554a5b323d6d146bc9f604498e920dcd29` was
+published through the existing native Git owner. Independent complete remote
+tree and full JSON/Markdown blob reads agree byte-for-byte. Native central
+automatic backup `c4445b33b45a989dddfe989f8b1e0d7f55c31afa` likewise has
+complete tree and 575,971-byte map acceptance; its device-local unsigned
+history is preserved rather than rewritten. Exact no-follow cleanup retired
+857 files and 1,034 directories, releasing 164,180,827 regular bytes. Every
+retired path is absent and all 262 package paths/bytes/modes are unchanged. Only
+`native-recovery` remains in the pilot root for the named unfinished GUI/native-
+reference transition, with its existing 18 October review and release condition.
+This retained recovery is not discarded to claim whole-goal closure.
+
 The changed installed Muse 1.4.10 reader completed one original no-model MSP
 qualification at 07:19 UTC. Its memory-only host advertised 85,301 full output
 bytes but delivered a 65,536-byte truncated agent-message view; original
@@ -197,8 +209,10 @@ not block independent authorized work. Review at the next safe active-work
 boundary on 17 October Asia/Shanghai, unless an existing exact recovery or
 external-response condition below applies. No scheduler is authorized.
 
-Execution order is bounded: finish the changed Manager qualification first;
-accept the affected native consumer transaction next; receive changed
+The original Manager upgrade, recovery-map correction, initial signed
+publication/readback and fixture/npm cleanup are now accepted. Publish this
+final cleanup record normally; accept the affected native consumer transaction
+next and receive changed
 Hermes/ETHOS/MEMORY terminal evidence through their sole writers; then close
 remaining source, supply and exact housekeeping gaps. Do not count another
 inventory, optional installation, unchanged retry or source-only comparison as
