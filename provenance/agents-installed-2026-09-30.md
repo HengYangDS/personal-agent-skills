@@ -7,14 +7,14 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-The 17 October 03:56 UTC review corrects two stale claims. The persisted native
-goal still names ToolHive as primary, but the human's 15 October retirement
-overrides that historical clause. Claude absorbed the three authorized central
-edits into source commit `83e0f43a80f39661029295b4adbc1760764ecb9e` with their
-lineage records. Root independently compared all 75 maintained packages and
-744 regular files: complete paths, bytes and modes now agree with central.
-This closes that source-parity gap, not actual-consumer acceptance or every
-package's direct-publisher maintenance qualification.
+The 17 October 06:15 UTC review keeps the whole goal active and separates source
+delivery from everyday consumer reliability. The human's ToolHive retirement
+overrides the stale primary clause in the persisted native goal. Root rechecked
+all 75 maintained packages and 744 regular files: complete paths, bytes and
+modes agree with central. Native IDs, source syntax and explicit consumer choices
+also equal the existing recovery map. These are accepted source/selection
+boundaries, not universal publisher currency, useful triggering or live GUI
+acceptance.
 The complete chronological predecessor remains in
 [existing signed Git history](https://github.com/HengYangDS/personal-agent-skills/blob/3deee46667a287c0593bc1bcee2d7b9ec371389a/provenance/agents-installed-2026-09-30.md).
 Full inputs, originals, failures and qualified acceptance remain with the linked
@@ -37,36 +37,52 @@ All 121 complete public originals remain in the
 Homebrew predecessor recovery remains bound to its unfinished consumer
 transition and 18 October review. A review date is not deletion authority.
 
-The pre-change source HEAD for this factual correction is
-`83e0f43a80f39661029295b4adbc1760764ecb9e`; its original local signature verifies.
-Earlier complete forge acceptance remains dated evidence. This review's bounded
-source and central-backup refreshes returned TLS/EOF failures, so fresh remote
-main/tree acceptance is not claimed. Current native central HEAD is
-`a0ec26a796cab9ca7e4432f51b5945d21363a747`, with no pending working-tree changes.
-The 04:01 UTC no-prompt publication dry-run ended at its 20-second deadline;
-no remote change is inferred. Preserve that boundary and continue local work.
-Native Git, forge readback and this conversation own later publication; no
-recursive proof-only commit is required.
+Current source preimage is signed, clean
+`c54c9ae62fc3292d6f13d7c2460b2340cddb25c3`; central is signed, clean
+`78b317a91530670619fb776d6a1e68907b07e432`. This review's original no-prompt
+forge reads confirm both remote mains and Git tree identities equal local.
+The preceding TLS/EOF failures and deadline remain historical failed evidence,
+not present publication status. Claude's latest central commit updates
+open-code-review to v1.13.1 and manage-skills' source pin to v1.42.1. The latter
+does not upgrade the installed App/stamped CLI: both remain 1.42.0.
+
+The original 1.42.0 CLI completed one isolated five-file domain-modeling journey:
+install, full read, withdrawal/refusal, native reindex and exact restoration,
+with the foreign sibling preserved. The post-withdrawal legacy sync preview reoffers
+the pair because its exclusion is not persisted in active-preset toggle data.
+Actual resync after withdrawal and App startup were not executed. A caller
+assertion misread the dry-run schema and its shell continued into the already
+qualified fixture-only withdrawal; this is preserved as a caller failure, not
+a vendor failure. The [existing receipt](agents-installed-2026-09-30.json#native_20261017_Manager_1421_baseline_and_full_retrospective)
+retains every complete native baseline output and these qualifications.
+
+Official v1.42.1 supply has a matching digest and strict developer signature.
+Original Rust/npm dependency locks are unchanged apart from root App versions;
+the known advisory sets remain equal and unresolved. The existing risk question
+has no answer in the current continuation: no candidate execution or upgrade is
+accepted. Official Homebrew's current cask is 1.42.1; local cached brew metadata
+still reports 1.42.0. After the pending decision, compare the same isolated
+journey, then use the one native installation owner only if it qualifies.
 
 ## Facts
 
-At 03:56 UTC on 17 October, the installed original `manage-skills` resolver,
+At 06:15 UTC on 17 October, the installed original `manage-skills` resolver,
 `repo status`, `skills list --json`, `agents list --json` and a complete
 source/central file comparison produced the following observations.
 All CLI operations use the physical package root with `--json --skills-root`.
 The ordinary external namespace is native state, not another library.
 
-| Subject                        | Observed state                                                                                                                                                | Acceptance boundary                                                                                                                     |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills owner                   | Original Skills Manager App/stamped CLI 1.42.0                                                                                                                | Official current stable and original installation accepted; not every live GUI/consumer effect.                                         |
-| Physical library and Git root  | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                    | Its parent and `$HOME/.skills-manager/external/skills-f329e13aba` namespace are not the package root.                                   |
-| Sources                        | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                    | Acquisition labels do not prove authorship, current upstream revision or complete historical ancestry.                                  |
-| Explicit deployment            | 688 pairs across 15 selected consumers; 56 native Agent records                                                                                               | Records are not configured/active-Agent or useful-task counts.                                                                          |
-| Selected pairs                 | Codex 150; Claude Code 139; Hermes 136; Cursor 52; Gemini CLI/Copilot/OpenCode 51 each; OMP 9; JetBrains Codex/Junie/Muse/Qoder/Qwen/TRAE CN/WorkBuddy 7 each | Preserve explicit choices and native specialties; do not infer equivalent runtime support.                                              |
-| Source checkout                | 75 maintained packages and 744 regular package files at signed `83e0f43a80f39661029295b4adbc1760764ecb9e`                                                     | Complete maintained-source/central path, byte and mode equality; not universal direct-publisher currency or runtime loading.            |
-| Entry and category diagnostics | Every current ID has SKILL.md and one ordinary category tag; no entry at or below 800 bytes                                                                   | Resolve native record.path, not a display-name-derived directory. Size and tags do not prove source completeness or reliable selection. |
-| Native central backup          | Clean `a0ec26a796cab9ca7e4432f51b5945d21363a747`; this review's remote refresh did not qualify                                                                | Prior `f85a88b` remote acceptance is historical only. Native automatic backup is unsigned; preserve its identity/history.               |
-| Current runtime versions       | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2                                                                              | Individually observed original runtimes, not a fresh all-host latest-stable or model-use verdict.                                       |
+| Subject                        | Observed state                                                                                                                                                | Acceptance boundary                                                                                                                      |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Skills owner                   | Original Skills Manager App/stamped CLI 1.42.0; official stable 1.42.1 pending risk decision and matched pilot                                                | Current installation verified; source pin is not App version and candidate supply is not an accepted upgrade.                            |
+| Physical library and Git root  | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                    | Its parent and `$HOME/.skills-manager/external/skills-f329e13aba` namespace are not the package root.                                    |
+| Sources                        | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                    | Acquisition labels do not prove authorship, current upstream revision or complete historical ancestry.                                   |
+| Explicit deployment            | 688 pairs across 15 selected consumers; 56 native Agent records                                                                                               | Records are not configured/active-Agent or useful-task counts.                                                                           |
+| Selected pairs                 | Codex 150; Claude Code 139; Hermes 136; Cursor 52; Gemini CLI/Copilot/OpenCode 51 each; OMP 9; JetBrains Codex/Junie/Muse/Qoder/Qwen/TRAE CN/WorkBuddy 7 each | Preserve explicit choices and native specialties; do not infer equivalent runtime support.                                               |
+| Source checkout                | 75 maintained packages and 744 regular package files at signed `c54c9ae62fc3292d6f13d7c2460b2340cddb25c3`; 33 normalized Git repository bindings              | Complete maintained-source/central path, byte and mode equality; bindings are not local checkout counts or universal publisher currency. |
+| Entry and category diagnostics | Every current ID has SKILL.md and one ordinary category tag; no entry at or below 800 bytes                                                                   | Resolve native record.path, not a display-name-derived directory. Size and tags do not prove source completeness or reliable selection.  |
+| Native central backup          | Signed, clean `78b317a91530670619fb776d6a1e68907b07e432`; fresh remote main/tree identities equal local                                                       | This manual commit's signature verifies; preserve the separate unsigned device-local automatic-backup identity/history.                  |
+| Current runtime versions       | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2                                                                              | Individually observed original runtimes, not a fresh all-host latest-stable or model-use verdict.                                        |
 
 Claude's authorized source commit absorbed
 `agent-workstation-status/SKILL.md`, `automation-governance/SKILL.md` and
@@ -100,6 +116,15 @@ owner's next executable action. Unsupported effects stay incomplete; they do
 not block independent authorized work. Review at the next safe active-work
 boundary on 17 October Asia/Shanghai, unless an existing exact recovery or
 external-response condition below applies. No scheduler is authorized.
+
+Execution order is bounded: finish the changed Manager qualification first;
+accept the affected native consumer transaction next; receive changed
+Hermes/ETHOS/MEMORY terminal evidence through their sole writers; then close
+remaining source, supply and exact housekeeping gaps. Do not count another
+inventory, optional installation, unchanged retry or source-only comparison as
+consumer progress. Keep all eight required outcomes, but give each unresolved
+boundary its actual owner and material reopening condition instead of extending
+the task indefinitely or marking a dependent hold complete.
 
 ### Complete useful Skill sources
 
@@ -197,6 +222,8 @@ a safely addressable non-effectful detail control. Do not replay the refusal
 unchanged, guess an aggregate hit, relaunch the App, unlock the Mac or take focus.
 Qwen's earlier original ACP/source lifecycle remains accepted at its dated
 scope; intentionally unused current Qwen has no authenticated-task requirement.
+The new Manager 1.42.0 exclusion baseline and pending 1.42.1 matched pilot belong
+to Root; neither replaces Hermes reference reconciliation or running-UI proof.
 
 ### Complete MCP results, consent and lifecycle
 
@@ -249,11 +276,11 @@ unchecked. This remains an incomplete installed-product journey.
 ETHOS alone writes its admitted Change/lane and finishes installed-state
 transition, task effects, refusal/recovery, full handoff and native continuation.
 Its retained native proof-readiness result remains unaccepted. The 17 October
-owner checkpoint reports aligned dev/main/candidate forge heads, withdrawal of
-the obsolete slow engine, 52 uncommitted lane paths, a Python-proof timeout and
-a repository-private selected runtime. These are owner-reported scope and
-changed bottlenecks, not installed task `1.5` acceptance. Test cost, batch
-integration and original installation belong to that owner. Receive its changed
+06:00 UTC owner snapshot reports a smaller semantic/Attestation workload, but
+the independent DDWG proof stopped after 63 seconds with five direct gate
+failures; dependent tests, build and installation did not run. This is faster
+failure detection, not complete proof or installed task `1.5` acceptance. Test
+cost, batch integration and original installation belong to that owner. Receive its changed
 complete terminal receipt once; do not rerun unchanged proof, install its
 candidate by hand, water down the task contract or create another ledger.
 
@@ -269,10 +296,10 @@ changed actual-consumer acceptance over more records.
 
 MEMORY remains the owner of source-policy/result/HTTP/CLI corrections,
 necessary official contribution, clean-source installed transition, finite
-source-faithful pages/history and exact recovery/residue release. Its retained
-checkpoint reports one former 300-second failure replaced by an approximately
-91-second refresh and a GUI synced result, while automatic behavior and other
-pages remain unfinished. This is an owner-reported changed result, not complete
+source-faithful pages/history and exact recovery/residue release. Its changed
+06:00 UTC snapshot continues native automatic queue-refresh acceptance, then
+the still-paused knowledge pages; accepted originals and failures are preserved.
+Earlier 91-second/manual synced results remain scoped history, not automatic
 incident or source-faithful lifecycle acceptance. Preserve selected page
 readbacks, original records and failure history; receive changed terminal
 source/consumer results without another unchanged trial or budget expansion.
@@ -295,11 +322,12 @@ accepted scope. The Python 3.12 line and project locks/pins remain protected.
 Fleet/native installation owners finish remaining applicable Claude/IDE/CLI,
 consumed predecessor, iTerm, guest/job and toolchain boundaries, each with a
 current original-stable comparison, complete source preservation, exact
-consumer task/refusal/recovery and cleanup. Fleet's CC Switch/CLI/pnpm and VM
-reports are owner-reported until changed terminal evidence is accepted. Its
-latest checkpoint reports qualified CLI/tool upgrades and exact cleanup, then
-turns toward actual tool/memory/CI use; do not reopen an already-current Raycast
-installation because an older receipt differs.
+consumer task/refusal/recovery and cleanup. Fleet's 06:00 UTC snapshot reports
+CC Switch CLI 5.11.2 and pnpm 12.14.0 upgraded and temporary recovery copies
+removed. RepoWise's model binding is corrected, but full refresh still times
+out and its generation phases are being isolated. These remain owner reports,
+not Root-accepted useful retrieval or complete live lifecycle. Do not reopen an
+already-current Raycast installation because an older receipt differs.
 Do not duplicate its upgrades, log into intentionally unused agents, change
 models, force quota-refused Context7 calls or interpret borrowed-HOME AIGW
 warnings as user-environment drift. Preserve ChatGPT and the whole Mac session.
