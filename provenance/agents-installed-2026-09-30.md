@@ -7,7 +7,7 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-The 17 October 06:15 UTC review keeps the whole goal active and separates source
+The 17 October 07:45 UTC review keeps the whole goal active and separates source
 delivery from everyday consumer reliability. The human's ToolHive retirement
 overrides the stale primary clause in the persisted native goal. Root rechecked
 all 75 maintained packages and 744 regular files: complete paths, bytes and
@@ -37,10 +37,13 @@ All 121 complete public originals remain in the
 Homebrew predecessor recovery remains bound to its unfinished consumer
 transition and 18 October review. A review date is not deletion authority.
 
-Current source preimage is signed, clean
-`c54c9ae62fc3292d6f13d7c2460b2340cddb25c3`; central is signed, clean
-`78b317a91530670619fb776d6a1e68907b07e432`. This review's original no-prompt
-forge reads confirm both remote mains and Git tree identities equal local.
+This changed batch started from signed, clean source
+`a0546107b7d89627ac06c456962e1be85a429ab6` and central preimage
+`78b317a91530670619fb776d6a1e68907b07e432`. The corrected central commit
+`89b85d6c2f245ecd653aa4e90b37932209168d9e` is signed and clean; original
+no-prompt GitHub reads confirm its remote main, full tree and complete changed
+blob equal local. Source publication is accepted at that earlier batch's exact
+scope, not inferred from a stale tracking ref.
 The preceding TLS/EOF failures and deadline remain historical failed evidence,
 not present publication status. Claude's latest central commit updates
 open-code-review to v1.13.1 and manage-skills' source pin to v1.42.1. The latter
@@ -81,9 +84,30 @@ and complete publisher source are unchanged.
 Do not repeat this unchanged refusal, shorten publisher content or inspect
 private logs. Reopen only for a materially changed supported original reader.
 
+The 07:45 UTC retrospective closed one confirmed recovery-description residue:
+`deployment-targets.json.count_boundary` now describes 262 IDs and 688 explicit
+pairs, replacing obsolete 277/686 prose. All 262 complete recovery identities,
+source syntax, tags, presets, physical names and consumer sets agree with the
+original native resolver. Every other complete JSON field, publisher package,
+selection, file inode, mode and owner/group is preserved. The explicit push saw
+a remote CAS conflict because the same signed commit was already remote; no
+force or unchanged retry was used. Independent original GitHub commit, full
+tree and 564,083-byte Git-blob reads accepted the published correction.
+The [existing receipt](agents-installed-2026-09-30.json#native_20261017_recovery_count_correction_and_global_retrospective)
+retains the exact correction, caller source-object comparison error, recovery
+preimage and qualifications. No scratch or native configuration was created.
+
+Changed peer snapshots are still commentary, not terminal acceptance:
+Hermes reports current CLI/tool upgrades while RepoWise full refresh remains
+unfinished; ETHOS reports aligned provider refs and successful GitHub CI while
+independent install/upgrade/rollback/adopter closeout remain unfinished; MEMORY
+reports one source-faithful Attestation page synced with five original anchors,
+but other failures remain. Keep each sole writer and accept its changed complete
+terminal receipt, not this aggregate description.
+
 ## Facts
 
-At 06:15 UTC on 17 October, the installed original `manage-skills` resolver,
+At 07:39 UTC on 17 October, the installed original `manage-skills` resolver,
 `repo status`, `skills list --json`, `agents list --json` and a complete
 source/central file comparison produced the following observations.
 All CLI operations use the physical package root with `--json --skills-root`.
@@ -96,9 +120,9 @@ The ordinary external namespace is native state, not another library.
 | Sources                        | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                    | Acquisition labels do not prove authorship, current upstream revision or complete historical ancestry.                                   |
 | Explicit deployment            | 688 pairs across 15 selected consumers; 56 native Agent records                                                                                               | Records are not configured/active-Agent or useful-task counts.                                                                           |
 | Selected pairs                 | Codex 150; Claude Code 139; Hermes 136; Cursor 52; Gemini CLI/Copilot/OpenCode 51 each; OMP 9; JetBrains Codex/Junie/Muse/Qoder/Qwen/TRAE CN/WorkBuddy 7 each | Preserve explicit choices and native specialties; do not infer equivalent runtime support.                                               |
-| Source checkout                | 75 maintained packages and 744 regular package files at signed `c54c9ae62fc3292d6f13d7c2460b2340cddb25c3`; 33 normalized Git repository bindings              | Complete maintained-source/central path, byte and mode equality; bindings are not local checkout counts or universal publisher currency. |
+| Source checkout                | 75 maintained packages and 744 regular package files at source preimage `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git repository bindings     | Complete maintained-source/central path, byte and mode equality; bindings are not local checkout counts or universal publisher currency. |
 | Entry and category diagnostics | Every current ID has SKILL.md and one ordinary category tag; no entry at or below 800 bytes                                                                   | Resolve native record.path, not a display-name-derived directory. Size and tags do not prove source completeness or reliable selection.  |
-| Native central backup          | Signed, clean `78b317a91530670619fb776d6a1e68907b07e432`; fresh remote main/tree identities equal local                                                       | This manual commit's signature verifies; preserve the separate unsigned device-local automatic-backup identity/history.                  |
+| Native central backup          | Signed, clean `89b85d6c2f245ecd653aa4e90b37932209168d9e`; fresh remote main/tree/full changed-blob bytes equal local                                          | This manual commit's signature verifies; preserve the separate unsigned device-local automatic-backup identity/history.                  |
 | Current runtime versions       | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2                                                                              | Individually observed original runtimes, not a fresh all-host latest-stable or model-use verdict.                                        |
 
 Claude's authorized source commit absorbed
