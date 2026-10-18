@@ -21543,9 +21543,18 @@
       },
       "complete_result": {
         "modules": [
-          { "name": "ethos", "type": "PYTHON_MODULE" },
-          { "name": "quality-sample", "type": "PYTHON_MODULE" },
-          { "name": "gyp-next", "type": "PYTHON_MODULE" }
+          {
+            "name": "ethos",
+            "type": "PYTHON_MODULE"
+          },
+          {
+            "name": "quality-sample",
+            "type": "PYTHON_MODULE"
+          },
+          {
+            "name": "gyp-next",
+            "type": "PYTHON_MODULE"
+          }
         ]
       },
       "tool_calls": 1,
@@ -21627,7 +21636,10 @@
       "complete_doc_bytes_equal_signed_commit": true,
       "local_signature_verified": true,
       "section": "Original automatic DELTA native retention and same-app closure (2026-10-18)",
-      "lines": [3245, 3259],
+      "lines": [
+        3245,
+        3259
+      ],
       "complete_selected_section_bytes": 6222,
       "complete_selected_section_sha256": "52c75b901ff64c3294d969b78eceff4034190050e391caa6737271a20219b7c6",
       "native_remote_config": "No remotes",
@@ -21646,7 +21658,9 @@
       "caller_seconds": 112.206,
       "complete_original_body_characters": 5079,
       "complete_original_body_sha256": "5814ceb4ce1cd31d6670b476e6d819b4afd0df22f7fe9249c9574d5b599b7709",
-      "parsed_delta": { "operations": [] },
+      "parsed_delta": {
+        "operations": []
+      },
       "delta_applied": true,
       "content_status": "content_unchanged",
       "applied_and_skipped_edits": 0,
@@ -21682,5 +21696,670 @@
     "next_action": "Publish this changed public handoff acceptance, then accept only materially changed source/history/consumer/Fleet cleanup receipts; no replay of the accepted DELTA or competing writer",
     "review_date": "2026-10-18",
     "whole_goal_complete": false
+  },
+  "native_20261018_second_forward_provenance_capture_compaction": {
+    "record_type": "Source maintenance acceptance; not whole-goal or consumer-runtime completion",
+    "at_utc": "2026-10-18T12:22:30.142413+00:00",
+    "source_preimage_HEAD": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+    "original_signed_commit_valid": true,
+    "fresh_fetch_origin_main_equal": true,
+    "scope": "Forward-only compaction of exact complete_public_records collections; preserve all other JSON values, top-level identities, complete Git originals, existing references, sources, IDs, selections, modes and file owners. No history rewrite or runtime mutation.",
+    "original_bytes": 155159800,
+    "compacted_bytes": 28490557,
+    "source_reduction_bytes": 126669243,
+    "controlled_file_count": 18,
+    "compact_collection_count": 25,
+    "every_complete_original_reconstruction_equal": true,
+    "every_other_original_JSON_value_and_top_level_identity_preserved": true,
+    "file_inodes_modes_owners_preserved": true,
+    "files": [
+      {
+        "path": "provenance/agent-reach/original-source-restoration-20261009.json",
+        "original_blob": "19d0cb4f2d4072cb0ab522e594402e36fcfb7595",
+        "original_bytes": 1262613,
+        "original_sha256": "8a25c4c6bfa9f027d87a97f278e7212662509088c04905b5a1d7423ddd16fe43",
+        "candidate_bytes": 206594,
+        "candidate_sha256": "40f809df57609a4f14130710f745bc02d1ad9eb07d3bef812034e022a1040f28",
+        "inode": 3240937411,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 31,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/agent-reach/original-source-restoration-20261009.json",
+            "git_blob": "19d0cb4f2d4072cb0ab522e594402e36fcfb7595",
+            "json_pointer": "/native_20261009_companion_source_candidate_and_original_live_guard/complete_public_records",
+            "complete_record_sha256": "f50ae5eac549b31d3a5383e4a95aff940baedc0990c80b0c00afa8cb68074e9d",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 88,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/agent-reach/original-source-restoration-20261009.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/claude-native-evidence-review-20261005.json",
+        "original_blob": "e4345b338b312837524d3b8508dd91c4338c2f25",
+        "original_bytes": 22918070,
+        "original_sha256": "2dc815446ded894b3495c2bb3ab13ec024b5388ccb058f0fbf610813d87cd063",
+        "candidate_bytes": 7165309,
+        "candidate_sha256": "fa79517dfbfe10ae632c446a050617c01eaa2f4505feb23e2f67707ed4e6da1b",
+        "inode": 3208901895,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 36,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/claude-native-evidence-review-20261005.json",
+            "git_blob": "e4345b338b312837524d3b8508dd91c4338c2f25",
+            "json_pointer": "/native_20261009_original_OpenCode_scanner_result_task_and_refusal/complete_public_records",
+            "complete_record_sha256": "b353f947088410155e566d6c031df9d735734ebab3341eb29c2fc54af131b8e0",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 94,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/claude-native-evidence-review-20261005.json"
+          },
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/claude-native-evidence-review-20261005.json",
+            "git_blob": "e4345b338b312837524d3b8508dd91c4338c2f25",
+            "json_pointer": "/native_20261009_original_Claude_root_current_handoff_read_preflight_and_exact_closeout/complete_public_records",
+            "complete_record_sha256": "4424c43dc425a5bd1fdaa6dd60a2ec0063a0330e12943ec02774b51fe3307c3c",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 7,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/claude-native-evidence-review-20261005.json"
+          },
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/claude-native-evidence-review-20261005.json",
+            "git_blob": "e4345b338b312837524d3b8508dd91c4338c2f25",
+            "json_pointer": "/native_20261012_original_Claude_inline_preflight_and_Codex_writing_closeout/complete_public_records",
+            "complete_record_sha256": "70aadf122df11ea08841c211e84925052a85f81e29d13eedb106def65f38f0af",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 26,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/claude-native-evidence-review-20261005.json"
+          },
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/claude-native-evidence-review-20261005.json",
+            "git_blob": "e4345b338b312837524d3b8508dd91c4338c2f25",
+            "json_pointer": "/native_20261013_Manager_GUI_startup_backfill_and_full_read_boundary/complete_public_records",
+            "complete_record_sha256": "e0fe14e9df77cc18772ebe04ec1fa90922417d325736cd43a812ece785005338",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 128,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/claude-native-evidence-review-20261005.json"
+          },
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/claude-native-evidence-review-20261005.json",
+            "git_blob": "e4345b338b312837524d3b8508dd91c4338c2f25",
+            "json_pointer": "/native_20261016_original_Claude_current_claim_audit_and_document_correction/complete_public_records",
+            "complete_record_sha256": "ef5a06bc4fbb298e2c4439ad504977ab140e20a5effa5918cf20c614a83d470a",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 60,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/claude-native-evidence-review-20261005.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/codex-toolhive-reconnect-20261005.json",
+        "original_blob": "131fdd471b5b5dab17ad0c7f71e56f0c664d7c25",
+        "original_bytes": 5080530,
+        "original_sha256": "ee45959599002b82a02d8288de5583097795fe0c47246f78bc7cc97b7e9c8a5f",
+        "candidate_bytes": 3521173,
+        "candidate_sha256": "c308af46c4f1b55e145679059e1e890c9cccdb7c6bbb00473a1eab602a00b67a",
+        "inode": 3214443493,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 13,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/codex-toolhive-reconnect-20261005.json",
+            "git_blob": "131fdd471b5b5dab17ad0c7f71e56f0c664d7c25",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "d6b4124f18a1e9cc755e502f3176f9bdde0f7f3d0e8a4a642582f600aacb8067",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 21,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/codex-toolhive-reconnect-20261005.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/fireworks-tech-graph/lineage.json",
+        "original_blob": "941227062580d78bc5a02966c7b22edcd8386a71",
+        "original_bytes": 3232293,
+        "original_sha256": "82f8e3b065ecc8b1d7aeb13c422460a2cf88d6c693b0a790718940f427e6ed28",
+        "candidate_bytes": 1210533,
+        "candidate_sha256": "1f31def6c4e3bf3ee1de8bfa79e5b4f7a4a1e8dafd1d9dece37ad5f56d1175f3",
+        "inode": 3518506328,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 21,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/fireworks-tech-graph/lineage.json",
+            "git_blob": "941227062580d78bc5a02966c7b22edcd8386a71",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "5cc5e4483b28c058d341527f5d1ca33257b881cbff72dea1772c3b002f31489f",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 58,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/fireworks-tech-graph/lineage.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/host-native-owner-review-20261005.json",
+        "original_blob": "f9de9065f3994b072eec8331cda9705a2f090a02",
+        "original_bytes": 2384070,
+        "original_sha256": "37efa0f17f78d863eba2053b324d8159f6c3727db1a4870677e0917cc1a2c759",
+        "candidate_bytes": 532765,
+        "candidate_sha256": "563ccfb920ebaccad4d1d74509d985dd73a17750d967e100b19d054a1f2dd5a3",
+        "inode": 3235042031,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 19,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/host-native-owner-review-20261005.json",
+            "git_blob": "f9de9065f3994b072eec8331cda9705a2f090a02",
+            "json_pointer": "/native_20261008_product_identity_andconsumer_count_repair/complete_public_records",
+            "complete_record_sha256": "f57ab276ef1e495c97ecbec1431d2a6e4ec90aab44eb8fef4a6b8914f01d0aec",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 42,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/host-native-owner-review-20261005.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/native-git-maintenance-20261005.json",
+        "original_blob": "35ae5c07786277317d73b42b2eb922902f50b50a",
+        "original_bytes": 6462539,
+        "original_sha256": "7838a449192280d75f85137ea5128845d246fa5a9885ffdd01d278119f34811c",
+        "candidate_bytes": 3873266,
+        "candidate_sha256": "e7e65ccdf4cfc966ff011f98e7d6c5d8921ba6d747b890655896f76173680716",
+        "inode": 3213423374,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 22,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/native-git-maintenance-20261005.json",
+            "git_blob": "35ae5c07786277317d73b42b2eb922902f50b50a",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "cf20e082947005dde788063098cc1bdf0f86b3fb1b5dd212d618811e8c2de655",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 20,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/native-git-maintenance-20261005.json"
+          },
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/native-git-maintenance-20261005.json",
+            "git_blob": "35ae5c07786277317d73b42b2eb922902f50b50a",
+            "json_pointer": "/native_20261009_original_same_repository_HTTPS_backup_transport/complete_public_records",
+            "complete_record_sha256": "ec5461072a893497cb2e0bdda71b3571d5d3e00f30aaaab546fa496147a84a69",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 7,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/native-git-maintenance-20261005.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/remotion-native-production-20261005.json",
+        "original_blob": "81c64b4d2ebf6bc567802dd07eb7c4f128238944",
+        "original_bytes": 8286823,
+        "original_sha256": "bef515d361e6239ee2c74587f9e5266db32df9b9b73477b22bfc14bfe7580b40",
+        "candidate_bytes": 39665,
+        "candidate_sha256": "f99ac029b4d17409dfe974daf7c7a1c3cbf24db960ad5e42e0ddc2a279267ef3",
+        "inode": 3213800253,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 21,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/remotion-native-production-20261005.json",
+            "git_blob": "81c64b4d2ebf6bc567802dd07eb7c4f128238944",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "99ad956c7845c893e9b13c9749cb444a3a6f2c4123dd775c77a7509624ee8c19",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 44,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/remotion-native-production-20261005.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/remotion-publisher-update-20261005.json",
+        "original_blob": "2516bd8ab5ba5c1b2191e141b48606c72ed121fa",
+        "original_bytes": 6531693,
+        "original_sha256": "6c6aebe0a05765d92f4e2020c473c9ed020b5ac816c6e8c070b67c8917e2bd24",
+        "candidate_bytes": 114829,
+        "candidate_sha256": "0e23cf2a3ebe89dc9618a217d88a821bc270070f7b8c74790b7b68042a668c03",
+        "inode": 3213698630,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 19,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/remotion-publisher-update-20261005.json",
+            "git_blob": "2516bd8ab5ba5c1b2191e141b48606c72ed121fa",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "3b107e5aa096654cf1b770cbd8cdabf00214d501f2dc4c8d3c3cf0d675c5d7ba",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 18,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/remotion-publisher-update-20261005.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/repowise-toolhive-platform-20261005.json",
+        "original_blob": "99bdc83bb08bf3cc81d18cd976860cc9852f4302",
+        "original_bytes": 9160241,
+        "original_sha256": "ee629147e56d808f1807341ba59a341833a5c7872e3210b00bb1a20a491e5028",
+        "candidate_bytes": 791117,
+        "candidate_sha256": "26b75adff8bb6234c7248c527ee32e71f19e1c62c132d0e051deefcc8b1cbebc",
+        "inode": 3233667115,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 24,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/repowise-toolhive-platform-20261005.json",
+            "git_blob": "99bdc83bb08bf3cc81d18cd976860cc9852f4302",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "2c72bce489b0e4c1ac8c09b59ae0879b17c158e6cefc01e10a74989f7a87ee73",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 474,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/repowise-toolhive-platform-20261005.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-eight-complete-primary-orchestra-followthrough-20261013.json",
+        "original_blob": "4788e21a26b0cdd16a0fe9a28022c7014dd18a4e",
+        "original_bytes": 13514745,
+        "original_sha256": "d17c93ad5e23d47dda266a021fb8b425cd66bc2230bede387907049014d7e1b4",
+        "candidate_bytes": 1237345,
+        "candidate_sha256": "a4cbc88480e2a3c09e5abd3e86a2b7f2886c80bd823e8d651fe352b588d85455",
+        "inode": 3329164035,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 36,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/skill-stack-doctor/native-eight-complete-primary-orchestra-followthrough-20261013.json",
+            "git_blob": "4788e21a26b0cdd16a0fe9a28022c7014dd18a4e",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "8d8cd9c162588c01c30d2867cb7c1f4f76a0773c276e55df2b8d0a7a4519b523",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 66,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/skill-stack-doctor/native-eight-complete-primary-orchestra-followthrough-20261013.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-four-remaining-complete-sources-20261013.json",
+        "original_blob": "9945485cc66867a362ceeaf336c1c69468cf97c0",
+        "original_bytes": 3993377,
+        "original_sha256": "780bcde0fd2b40434d7d103312b18f3c566ebeb7ae54df4bb24bafc247077102",
+        "candidate_bytes": 228371,
+        "candidate_sha256": "e972e9980de66fe44d8ad21451b1304cd08b2809e8287c85cc1a2d4406ac2891",
+        "inode": 3330931339,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 32,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/skill-stack-doctor/native-four-remaining-complete-sources-20261013.json",
+            "git_blob": "9945485cc66867a362ceeaf336c1c69468cf97c0",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "309b5b002b93912eab351fda8bb8a42dd96c206c476a7bdb9821167b415f5875",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 127,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/skill-stack-doctor/native-four-remaining-complete-sources-20261013.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-hf-cli-complete-replacement-20261013.json",
+        "original_blob": "bad8b2d88e9ac1761d45f1294c0e92617ed7edfd",
+        "original_bytes": 6567107,
+        "original_sha256": "f03b10588ccc0e5783597d86326d04e715006341670f1748a1d39113f0ec5782",
+        "candidate_bytes": 107334,
+        "candidate_sha256": "70adfcf20f00e13b44695c9415f4f31ed41aeee1838dc1a4e16c867cf8a6f1aa",
+        "inode": 3321653316,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 25,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/skill-stack-doctor/native-hf-cli-complete-replacement-20261013.json",
+            "git_blob": "bad8b2d88e9ac1761d45f1294c0e92617ed7edfd",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "53e20a21ccbff4ba787cd690f3199e845b52d1acff570d4864a4ba0bbb35d06c",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 77,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/skill-stack-doctor/native-hf-cli-complete-replacement-20261013.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json",
+        "original_blob": "f4d703f2a4431f00cebd08c6427f66eb3a0b5282",
+        "original_bytes": 16093159,
+        "original_sha256": "275f7806dbf9806fb5cf91b895c80b3bc4ec89d2ee6ad700015197fbb30aea01",
+        "candidate_bytes": 13151,
+        "candidate_sha256": "9d65410ef93a7c1d92ad8f1018f133b7763de6ff7505a92c74679d7942a2c98c",
+        "inode": 3299848246,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 20,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json",
+            "git_blob": "f4d703f2a4431f00cebd08c6427f66eb3a0b5282",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "cf8a3fad4e2616f371f2d8fd03814cd2873a23da2e1c937b4aeeb5ea4b8a2efc",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 49,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/skill-stack-doctor/native-import-batch-maintenance-20261012.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-import-notice-maintenance-20261012.json",
+        "original_blob": "ee37a00e4ef531b03548d5d6a5352fb3d6e00f8e",
+        "original_bytes": 8827651,
+        "original_sha256": "9703e065ead43efa001361aa86b47b66535a9ea10c5c8598428d3277a593cd1f",
+        "candidate_bytes": 1746505,
+        "candidate_sha256": "153b4dbfc38b6b93777a29622db16c7c089cda5a68614ad6042aad11603a5330",
+        "inode": 3296751179,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 18,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/skill-stack-doctor/native-import-notice-maintenance-20261012.json",
+            "git_blob": "ee37a00e4ef531b03548d5d6a5352fb3d6e00f8e",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "fa5d2fdb2563e949bb8b4f27e7b3b014d352538c455195ca2b603027f2a1bb5b",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 13,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/skill-stack-doctor/native-import-notice-maintenance-20261012.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json",
+        "original_blob": "66650eb61bfc0d618146e245eb8ba83f5c25af52",
+        "original_bytes": 9663621,
+        "original_sha256": "b3da0ca293bacca27fba3d5221c2b36685e8467eea28ea0997e3e55a66d3270f",
+        "candidate_bytes": 142921,
+        "candidate_sha256": "e6d729f03ad22780a5ea7d7cd6fd6cc9bd8c8e779f5ed6bacead53ac59e547bd",
+        "inode": 3327405791,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 30,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json",
+            "git_blob": "66650eb61bfc0d618146e245eb8ba83f5c25af52",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "aa11671cf0f311072ce2e445d1e4feb37d8c5c8c04fb03acb972e4be14cad661",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 78,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-import-stable-source-updates-20261013.json",
+        "original_blob": "5cb2a05f1b727ba2791a29bc30d4f1c3e96e6302",
+        "original_bytes": 10535054,
+        "original_sha256": "51ecd7a7db3f0960c4b721ed0d18a6dc30a2707db38c6193da671099b4ac3b67",
+        "candidate_bytes": 653373,
+        "candidate_sha256": "6d817abefc3fd509c5e15cac30a0e6752dc990ac90a93cc24fa28922706220fb",
+        "inode": 3324301045,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 28,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/skill-stack-doctor/native-import-stable-source-updates-20261013.json",
+            "git_blob": "5cb2a05f1b727ba2791a29bc30d4f1c3e96e6302",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "79ac6c166cebdab72979782276b449de23340e61247ca226e18402c8a7beea17",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 36,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/skill-stack-doctor/native-import-stable-source-updates-20261013.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-task-category-organization-20261016.json",
+        "original_blob": "b1fc11156c7f13c46cc44e278e77be7250762137",
+        "original_bytes": 13344120,
+        "original_sha256": "0d47af74ac13643e636f61606d49587f5d08f85208b1b93178656ce2f49fcd40",
+        "candidate_bytes": 6563441,
+        "candidate_sha256": "7da2eb31ded7eed3794f245c7c533775b4ae2d2f93e1f4651fa8065b6e9cd788",
+        "inode": 3498525619,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 27,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/skill-stack-doctor/native-task-category-organization-20261016.json",
+            "git_blob": "b1fc11156c7f13c46cc44e278e77be7250762137",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "a105638aebf420427cf687f6d2c6d0ea777df9954e580135adcc866497dac19f",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 62,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/skill-stack-doctor/native-task-category-organization-20261016.json"
+          },
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/skill-stack-doctor/native-task-category-organization-20261016.json",
+            "git_blob": "b1fc11156c7f13c46cc44e278e77be7250762137",
+            "json_pointer": "/native_20261016_Kimi_consumer_retirement/complete_public_records",
+            "complete_record_sha256": "73a3f340a32ba8d4e999821f8cbc678366c0c1cca04f1e7c0f641b38719ce861",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 54,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/skill-stack-doctor/native-task-category-organization-20261016.json"
+          },
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/skill-stack-doctor/native-task-category-organization-20261016.json",
+            "git_blob": "b1fc11156c7f13c46cc44e278e77be7250762137",
+            "json_pointer": "/native_20261016_human_confirmed_duplicate_Humanizer_retirement/complete_public_records",
+            "complete_record_sha256": "8456320454148b75daf29407b4c7fe525a1111319e35e0a7831ca7e333b79c12",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 33,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/skill-stack-doctor/native-task-category-organization-20261016.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-three-creative-research-sources-20261013.json",
+        "original_blob": "b800e9170361902e1a0b0ac884ab190f0719de5f",
+        "original_bytes": 7302094,
+        "original_sha256": "ae91212db5b24fcfc228d0155d2c7a77111b71075e63a143254400139a0a3c53",
+        "candidate_bytes": 342865,
+        "candidate_sha256": "382b573d4f508e487a42d03f97ee1582431dc4e7a56d3ca3599fb0ca4348b0ec",
+        "inode": 3338144346,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "top_level_identities": 34,
+        "references": [
+          {
+            "record_type": "Immutable historical receipt reference; not current acceptance",
+            "git_commit": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+            "git_path": "provenance/skill-stack-doctor/native-three-creative-research-sources-20261013.json",
+            "git_blob": "b800e9170361902e1a0b0ac884ab190f0719de5f",
+            "json_pointer": "/complete_public_records",
+            "complete_record_sha256": "4216dd6b5c760145ffc365e6a0b1621bcad57a5c88541aa40146fc3fc130da39",
+            "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+            "complete_record_count": 202,
+            "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/d9a500c9904ac196a5eae7d150a7969b3a5f777b/provenance/skill-stack-doctor/native-three-creative-research-sources-20261013.json"
+          }
+        ],
+        "complete_original_reconstruction_equal": true
+      }
+    ],
+    "protected": [
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/evidence",
+        "inode": 3213813393,
+        "mode": 493,
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/native-official-import-replacement-20261014-publication.json",
+        "inode": 3387866371,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "sha256": "1dfe98789e78c993d5d1ace004bad820174f955015cdd1288ffc74e0129bdfd1"
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/skills-manager-1421-native-pilot-20261017/native-recovery",
+        "inode": 3555383972,
+        "mode": 448,
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/deployment-targets.json",
+        "inode": 3590644846,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "sha256": "9182e13a455385c69fa6e5ce624ed4d53cd04aa33e7012d449f1fffadf1e0389"
+      }
+    ],
+    "Skill_tree_sha256": "cfac101df595a0df298e04b87b4ef1f26272f816bfed5e4f8acd65b6e84b7ec5",
+    "retention": "Complete required originals, successful and failed native records remain at the named signed Git commit and freshly fetched remote history. References identify exact original file/blob/JSON pointer and content digest; no history rewriting or loss of custody.",
+    "runtime_and_consumer_effect": "None. All central IDs, sources, selections, map, complete publisher package bytes, native services, models and credentials are preserved.",
+    "native_read_and_reconstruction": "Every complete current file equaled its native git-show preimage; replacing exactly the declared collections with compact native Git references reconstructed every complete JSON value.",
+    "housekeeping": {
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/provenance-capture-compaction-20261018T1223Z",
+      "consumer": "This single source compaction, quality, signed publication, full remote reconstruction/readback and exact cleanup batch",
+      "exit_condition": "After complete reconstruction/unchanged-field equality, native quality, signed commit/publication and full remote readback, remove only hash/mode-qualified stage files and its empty directory."
+    },
+    "owner": "Existing personal-agent-skills maintenance thread",
+    "next_action": "Complete original format/check/test, signed ordinary publication, full remote tree/changed-blob reconstruction and exact qualified stage cleanup; then advance a materially changed native consumer boundary.",
+    "review_date": "2026-10-18 Asia/Shanghai",
+    "unproved": [
+      "Whole-workstation runtime and supply convergence",
+      "Useful all-package natural triggering",
+      "Full rendered Manager tail and warm consumer update/withdrawal/refusal/restoration",
+      "Fully qualified unified MCP GUI/marketplace owner"
+    ],
+    "whole_goal_complete": false,
+    "implementation_acceptance": {
+      "complete_file_reconstruction_equal": 18,
+      "complete_collection_reconstruction_equal": 25,
+      "all_other_original_values_preserved": true,
+      "all_protected_files_and_Skill_tree_equal": true,
+      "all_file_inodes_modes_owners_equal": true,
+      "native_fmt_check_passed": true,
+      "native_second_formatter_pass_unchanged": true,
+      "native_real_file_regressions_passed": 20,
+      "native_test_wall_seconds": 28,
+      "source_reduction_bytes": 126669243
+    },
+    "single_service_transition_boundary": {
+      "REA": "Installed npm 6.7.0 versus retained native Codex MCP 6.5.0; no analysis and no configuration or lifecycle mutation.",
+      "official_Codex_documentation": "https://learn.chatgpt.com/docs/app-server",
+      "official_reloaded_scope": "config/mcpServer/reload reloads MCP configuration from disk and queues a refresh for loaded threads, not a qualified server-only active-client action exposed here.",
+      "installed_Codex_mcp_commands": [
+        "list",
+        "get",
+        "add",
+        "remove",
+        "login",
+        "logout"
+      ],
+      "installed_MCPorter_daemon_commands": [
+        "start",
+        "status",
+        "stop",
+        "restart",
+        "migrate"
+      ],
+      "admission": "No scoped reconnect command qualified; preserve existing hold. Do not restart protected sessions or the whole daemon, call private app-server, edit config or repeat setup."
+    }
   }
 }

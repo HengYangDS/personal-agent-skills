@@ -444,7 +444,13 @@ bulk captures in current source. The
 [accepted compaction](agents-installed-2026-09-30.json#native_20261018_forward_provenance_bulk_compaction)
 and [latest catalog cleanup](skill-stack-doctor/catalog-qualification-20261018.json)
 preserve original parent/foreign sibling identities and consumed Manager recovery.
-The current document compaction changes no package, map, service or Git history.
+The [second exact capture compaction](agents-installed-2026-09-30.json#native_20261018_second_forward_provenance_capture_compaction)
+removes 126,669,243 redundant working-tree bytes from 25 collections in 18
+existing receipts. Every complete original JSON value reconstructs from signed
+`d9a500c` originals; all other fields, identities, failed evidence, file owners
+and modes are preserved. Publisher packages, IDs, map, selections, services
+and Git history are unchanged. Native quality, signed publication and exact
+stage cleanup remain pending until their observed acceptance.
 The older public URL-token sanitization is not proved credential rotation/
 revocation or authorized historical rewriting.
 
