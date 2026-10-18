@@ -24447,5 +24447,188 @@
     "review_date": "2026-10-19",
     "same_eight_outcomes_preserved": true,
     "whole_goal_complete": false
+  },
+  "native_20261019_RepoWise_connected_reference_recovery": {
+    "record_type": "Actual retained Codex MCP declared-reference recovery and current-source verification; not exhaustive semantic or warm Hermes lifecycle acceptance",
+    "at_utc": "2026-10-18T18:29:17Z",
+    "source_preimage_HEAD": "d6a9d3068aabdbfcf3a8ca205697194fe6df8647",
+    "frozen_write_scope": [
+      "provenance/agents-installed-2026-09-30.md",
+      "provenance/agents-installed-2026-09-30.json"
+    ],
+    "complete_peer_original": {
+      "owner_thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/Phoenix20212-Hindsight100-official-admission-20261013T1720Z/uv0131-hermes022-native-stable-20261014T0840Z/RepoWise-current-Skills-reload-semantic-journey-20261015/RepoWise-current-original-reference-recovery-exact-source-20261018T1753Z.json",
+      "bytes": 229723,
+      "sha256": "adf96f43be1e46db9e9dd01fc0d026ffe3ec6e00eebc13e33fef70fc9ef4cfe0",
+      "complete_body_parsed": true,
+      "original_outputs_source_manifest_failures_and_register_acceptance_preserved_at_owner": true
+    },
+    "actual_connected_native_result": {
+      "consumer": "This existing Codex conversation, retained MCPorter-managed repowise-hermes-readonly connection",
+      "tool": "repowise-hermes-readonly.get_context",
+      "arguments": {
+        "targets": [
+          "hermes_constants.py::get_hermes_home"
+        ],
+        "include": [
+          "references"
+        ]
+      },
+      "complete_original_result": {
+        "targets": {
+          "hermes_constants.py::get_hermes_home": {
+            "type": "symbol",
+            "docs": {
+              "name": "get_hermes_home",
+              "kind": "function",
+              "file_path": "hermes_constants.py",
+              "qualified_name": "hermes_constants.get_hermes_home",
+              "signature": "def get_hermes_home() -> Path",
+              "docstring": "Hermes home: context-local override → ``HERMES_HOME`` env var → platform default.",
+              "used_by": [
+                "hermes_cli/config.py",
+                "gateway/config.py",
+                "hermes_state.py",
+                "gateway/run.py",
+                "run_agent.py",
+                "tui_gateway/server.py",
+                "hermes_cli/auth.py",
+                "gateway/session.py",
+                "cli.py",
+                "hermes_cli/plugins.py",
+                "gateway/platforms/base.py",
+                "agent/auxiliary_client.py",
+                "tools/registry.py",
+                "providers/__init__.py",
+                "hermes_cli/models.py",
+                "agent/model_metadata.py",
+                "hermes_cli/profiles.py",
+                "hermes_cli/main.py",
+                "agent/i18n.py",
+                "hermes_cli/gateway.py"
+              ],
+              "used_by_total": 506,
+              "used_by_emitted": 20,
+              "used_by_truncated": true,
+              "used_by_reduced_reason": "construction_cap",
+              "used_by_omitted": 486
+            },
+            "hotspot": false,
+            "freshness": {
+              "confidence_score": 1,
+              "freshness_status": "fresh",
+              "is_stale": false
+            }
+          }
+        },
+        "_meta": {
+          "index_age_days": 0,
+          "indexed_commit": "2cde9522c6fa",
+          "embedder_degraded": false,
+          "omitted": {
+            "refs": [
+              "repowise#c0f22c112228",
+              "repowise#19a2d553b507"
+            ],
+            "tokens": 30861,
+            "restore": "`repowise expand <ref>`, or get_symbol(\"repowise#<ref>\", query=...)"
+          },
+          "state": {
+            "truncated": true
+          },
+          "response_budget": {
+            "limit_chars": 32000,
+            "tier": "expanded",
+            "serialized_chars": 1720
+          },
+          "completeness": {
+            "capped": true,
+            "shown": 20,
+            "total": 506,
+            "reason": "construction_cap"
+          }
+        },
+        "omission_marker": "[repowise#19a2d553b507: 1353 lines omitted (~9062 tokens); restore: repowise expand 19a2d553b507]",
+        "truncated": true,
+        "dropped_targets": [],
+        "dropped_symbols": {},
+        "dropped_blocks": {
+          "hermes_constants.py::get_hermes_home": [
+            "references"
+          ]
+        }
+      },
+      "transport_error": false,
+      "shown_20_is_not_complete_result": true
+    },
+    "original_native_expand": [
+      {
+        "ref": "c0f22c112228",
+        "exit": 0,
+        "complete_stdout_bytes": 87200,
+        "sha256": "e494b52dd1ae49b2fb33bb00317ddfe87938618ed63c2744bf87acb04a3a513c"
+      },
+      {
+        "ref": "19a2d553b507",
+        "exit": 0,
+        "complete_stdout_bytes": 36250,
+        "sha256": "001eab06de17e9422afe1d04aeae31c98083ec94a615596172e0e119539c7a12"
+      }
+    ],
+    "source_verification": {
+      "source_root": "/Users/yheng/.hermes/hermes-agent",
+      "HEAD": "2cde9522c6fa764c5dab65408aa1727031fefbf2",
+      "all_196_complete_files_equal_peer_manifest": true,
+      "all_645_exact_current_lines_and_paths_equal": true,
+      "declared_used_by_unique": 506,
+      "declared_sites_unique": 645,
+      "site_kinds": {
+        "import": 244,
+        "call": 353,
+        "reference": 48
+      },
+      "native_complete": false,
+      "native_reasons": [
+        "working tree status unknown",
+        "over 300 candidate files",
+        "definition not found at its indexed line",
+        "over 200 sites",
+        "3 references past 3 per file not shown: sites_omitted_by_file; the full list is under _meta.omitted"
+      ],
+      "CLI_expansion_complete_stdout_equal_peer_original": true,
+      "recovered_returned_projection_not_complete_semantic_universe": true
+    },
+    "scope_limits": {
+      "whole_repository_semantic_or_dynamic_call_completeness": false,
+      "actual_Hermes_model_use_or_warm_catalog": false,
+      "same_connection_withdraw_refusal_restore": false,
+      "model_advantage": false,
+      "full_GUI_and_professional_MCP_manager": false,
+      "private_runtime_store_preservation": "Owner-reported public receipt only; no Root read or independent private-store acceptance"
+    },
+    "preservation_and_housekeeping": {
+      "root_source_configuration_index_service_credentials_models_Skills_map_and_consumer_choices_changed": false,
+      "no_new_scratch_file_service_cache_mount_or_controller": true,
+      "original_expand_only_no_refresh_or_reindex": true,
+      "both_owned_original_commands_terminal": true,
+      "manager_source_closure": "Signed published d6a9d3068aabdbfcf3a8ca205697194fe6df8647; exact preceding custody/cleanup unchanged",
+      "whole_Goal_remains_active": true
+    },
+    "caller_qualifications": {
+      "historical_peer_query_help_error": "Original query --help is not a supported command; retained peer failure, not vendor defect",
+      "Root_structured_projection_corrections": "List-valued native inventory, optional ref field and plain-text file_summary required type-aware parsing. Assertions failed read-only; no consumer or source mutation."
+    },
+    "last_active_work_retrospective": {
+      "at_utc": "2026-10-18T18:29:17Z",
+      "facts": "Manager supply publication and exact cleanup close; current retained Codex MCP now has complete native omission recovery with all declared source sites verified.",
+      "evidence": "Signed d6a9d30 full remote readback; unchanged 262 physical package manifests/3,285 entries and 41 target roots; actual get_context and two original expands, all 196 current source files.",
+      "unproved": "Manager running activation/full tail, Hermes warm lifecycle, canonical export, unified MCP GUI/production consent, current ETHOS receiving acceptance, remaining MEMORY and all-host currency.",
+      "next_action": "Publish only this changed two-file acceptance; independently inspect the existing harness oracle contract after closure, with no new model comparison or framework."
+    },
+    "owner": "Existing Root acceptance/source owner; Fleet remains unique Hermes runtime/configuration and RepoWise writer",
+    "review_date": "2026-10-19",
+    "same_eight_outcomes_preserved": true,
+    "whole_goal_complete": false
   }
 }

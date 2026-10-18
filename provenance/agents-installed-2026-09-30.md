@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 17:43 UTC on 18 October. The same eight-outcome Goal
+The latest safe-boundary review was at 18:29 UTC on 18 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -390,6 +390,18 @@ result, not Hermes model use, complete-tail retrieval or lifecycle acceptance.
 The earlier 707-second cost
 plan writes derived cache/episode state; `Writes no wiki` never meant no writes.
 Do not rerun refresh, replay health or restore a private database to hide effects.
+
+The [current connected reference recovery](agents-installed-2026-09-30.json#native_20261019_RepoWise_connected_reference_recovery)
+closes a narrower practical gap. This same Codex MCP connection returned
+`get_hermes_home` with 20 of 506 declared usage paths and native omission refs.
+Both original `repowise expand` results were completely recovered and matched
+Fleet's retained originals. Root verified all 645 unique sites (244 imports,
+353 calls, 48 references) against exact current lines in 196 complete source
+files at `2cde9522c6fa`, and recovered all 506 declared usage paths. Native
+`complete=false`, unknown working-tree status, candidate/site caps and indexed
+definition-line mismatch remain explicit. Complete returned-result recovery is
+not exhaustive semantic coverage, warm Hermes use or lifecycle acceptance.
+No refresh, reindex, source/configuration write, new service or scratch remains.
 
 The [changed original Junie result](agents-installed-2026-09-30.json#native_20261018_Junie_actual_module_result_acceptance)
 is accepted through its complete 528,590-byte public receipt, not a repeated
