@@ -22,8 +22,11 @@ That is not universal publisher currency, model benefit or warm-UI acceptance.
 The complete preceding checkpoint remains in
 [signed Git history](https://github.com/HengYangDS/personal-agent-skills/blob/65fe7122d3916516cad54af73d7911aa51b1866a/provenance/agents-installed-2026-09-30.md).
 
-The current native resolver reports 262 IDs and 693 explicit pairs across 16
-consumers. Preserve Claude's withdrawn `design-sync` and `release-notes`, Hermes'
+At 08:31 UTC on 18 October, the original native resolver reported 262 IDs and
+570 explicit pairs across 16 consumers: Claude Code 46, Codex 120 and Hermes 137. Claude's authorized catalog curation is still in progress; its recovery
+map records the affected per-consumer choices. Catalog completeness, useful
+native substitutes and warm-session adoption remain separate acceptance.
+Preserve Claude's withdrawn `design-sync` and `release-notes`, Hermes'
 three manual-only withdrawals, Junie/Qoder's `i-have-adhd` withdrawal and the
 human's `humanizer-2` deletion. The original recovery map already records these
 choices; they are not uniform-distribution gaps. Native owners and intentionally
@@ -169,6 +172,18 @@ top-level identities, unchanged status fields and file modes/ownership.
 No evidence was deleted or rewritten in Git history. No package, deployment,
 runtime, configuration or current acceptance changed; the reduction removes
 repeated historical payloads from the current source, not a consumer blocker.
+
+The next bounded forward compaction replaces eight bulk public-record
+collections in five historical Skill-maintenance receipts with exact
+`d43793e4e5129e020691ab214da92bdbc734165f` Git references. The five files fall
+from 145,737,139 to 10,624,202 bytes. Complete original blobs are present in
+the freshly fetched remote main; native reconstruction restores every original
+JSON value, record identity, failure and status. No Skill, notice, deployment,
+model, service or Git history is changed. The
+[compact acceptance record](agents-installed-2026-09-30.json#native_20261018_forward_provenance_bulk_compaction)
+owns this storage repair; the original records remain durable, not disposable
+ignored captures. Future receipts reference existing originals instead of
+embedding predecessor snapshots again.
 
 ## Facts
 
