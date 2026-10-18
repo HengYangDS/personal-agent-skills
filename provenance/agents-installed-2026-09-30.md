@@ -146,6 +146,16 @@ are unchanged. This repairs evidence-storage overhead, not a Skill capability,
 GUI or warm-consumer result. New evidence remains with its existing subject;
 do not re-embed full predecessor snapshots to prove closure.
 
+The same declared historical-reference contract now reduces the two older
+currency/supply indexes from 156,531,232 to 9,621,107 bytes. Fifty-four large
+nested payloads reference complete signed `fd7a6a7` Git originals by exact path,
+JSON pointer and record hash. Root read both complete original remote blobs
+before changing the indexes and verified full reconstruction, all 86/46
+top-level identities, unchanged status fields and file modes/ownership.
+No evidence was deleted or rewritten in Git history. No package, deployment,
+runtime, configuration or current acceptance changed; the reduction removes
+repeated historical payloads from the current source, not a consumer blocker.
+
 ## Facts
 
 At 00:08-00:30 UTC on 18 October, the original `manage-skills` resolver,
