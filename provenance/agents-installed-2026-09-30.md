@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest activity-bound retrospective was at 09:53 UTC. The root causes of
+The latest activity-bound retrospective was at 10:54 UTC. The root causes of
 unfinished work are unsupported warm-consumer controls, failed actual-task
 prerequisites, unqualified MCP management/permission boundaries and outstanding
 owner deliveries. Advance one changed acceptance batch, finish its publication
@@ -128,6 +128,17 @@ short-description prefix. No publisher procedure was shortened. All selected
 Codex alias bytes/modes and absent withdrawn aliases retain their exact receipt.
 Claude's fresh 78/78 described catalog is owner-reported; its later 0.04 budget
 is foreign-owned and not overwritten.
+
+The [complete dated Skills reference](skill-stack-doctor/skills-reference-20261018.zip)
+contains a read-only HTML catalog and a 58-page PDF: all 262 native IDs, original
+descriptions, source references and 584 explicit selections are preserved.
+Its nine in-memory filter cases pass; no browser navigation or GUI acceptance
+is inferred. All PDF pages were inspected in contact sheets, with larger cover,
+writing and Hindsight views. One unsupported original emoji is rendered as an
+embedded native font image, not searchable PDF text; HTML and JSON retain the
+exact Unicode description. The failed first-font PDF remains in the same
+subject archive. This qualifies one actual Chinese reference/PDF task, not
+all-package usefulness, reliable triggering or a new management authority.
 
 Selected Chinese editing preserved declared facts and qualifications. Archify,
 Fireworks, HumanLayer show-me, Matt Pocock domain-modeling, bilingual Humanizer,

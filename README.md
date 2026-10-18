@@ -15,6 +15,8 @@ This repository maintains complete selected Skill sources and their provenance f
 
 The current consumer inventory is the sole progress owner for installed versions, source choices, deployments and unfinished acceptance. Its [Facts](provenance/agents-installed-2026-09-30.md#facts) and [Next actions](provenance/agents-installed-2026-09-30.md#next-actions) govern those changing facts. Version and count observations in the linked tests below describe their original test inputs; they do not select a current runtime or reopen a closed trial.
 
+The [complete dated Skills reference](provenance/skill-stack-doctor/skills-reference-20261018.zip) contains the native catalog as a searchable offline HTML and a visually reviewed PDF, including original descriptions, sources and selected Agents. It is a read-only task deliverable, not another manager or progress owner; running-session availability and current upstream currency remain separate acceptance.
+
 [Current original software acceptance](provenance/native-stable-supply-20261006.json#native_20261009_independent_seven_tools_and_three_Apps) distinguishes the full verified native installation/tool/readback batch from current running GUI, MCP refresh and retained older-process limits. It does not turn every installed Agent into a configured everyday consumer.
 
 The exact source and native acceptance evidence live with those existing owners. Follow a linked fixed source/test before acting; do not reproduce old package counts, version assumptions or failed test budgets as present state.
