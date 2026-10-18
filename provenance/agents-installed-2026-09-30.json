@@ -23645,14 +23645,19 @@
           "sha256": "d471f9d3edfca968bccb95ea67cb96d90fc9dc2ef233bca94466ca7a9f473f4b"
         }
       ],
-      "stage_absent": false,
+      "stage_absent": true,
       "holder_check": {
         "operation": "exact lsof +D through caller-owned 10-second deadline",
         "exit": 1,
         "stdout_bytes": 0,
         "stderr_bytes": 0,
         "no_observed_holder": true
-      }
+      },
+      "removed_regular_files": 8,
+      "removed_regular_file_bytes": 15090123,
+      "complete_identity_bound_no_follow_cleanup": true,
+      "protected_reverified_equal": true,
+      "at_utc": "2026-10-18T14:56:20.744809+00:00"
     },
     "quality": {
       "native_check": true,
@@ -23661,7 +23666,7 @@
       "git_diff_check": true
     },
     "owner": "Root; existing source and provenance owners",
-    "next_action": "Complete signed normal publication, exact remote tree/blob readback and exact staged-file cleanup. Preserve all eight required capability outcomes; accept changed native-owner delivery only once.",
+    "next_action": "This exact forward-reference batch is accepted, published and cleaned. Preserve its complete signed Git preimage. All eight capability outcomes remain active; accept materially changed native-owner deliveries without repeating completed or unchanged failed trials.",
     "review_date": "2026-10-18",
     "whole_goal_complete": false,
     "last_active_work_retrospective": {
@@ -23670,6 +23675,23 @@
       "evidence": "Seven whole native and remote original readbacks, complete JSON reconstruction, original declared formatter check and unchanged second pass; exact no-holder staging check.",
       "unproved": "All eight full capability outcomes stay active, including original Manager/Hermes warm lifecycle, unified MCP GUI/consent, current ETHOS landing and remaining MEMORY consumer/history gates.",
       "next_action": "Publish and completely read back this nine-file source batch; remove eight hash/mode/inode-bound candidate files and only the empty stage; accept materially changed native-owner results without replaying their work."
+    },
+    "native_closeout": {
+      "commit": "3d1033fdc24158d14a219c7ad212123543329737",
+      "forge_signature": {
+        "verified": true,
+        "reason": "valid"
+      },
+      "complete_remote_tree_objects_equal": 6294,
+      "complete_changed_blobs_equal": 9,
+      "complete_changed_bytes_equal": 16843429,
+      "fresh_remote_main_equal": true,
+      "retained_signed_preimage": "9770dec80db87e4df84e9a489edd2f35d328fc85",
+      "unmodified_Skill_tree": true,
+      "exact_stage_absent": true,
+      "exact_qualified_regular_files_removed": 8,
+      "deployment_map_equal": true,
+      "history_rewrite": false
     }
   }
 }

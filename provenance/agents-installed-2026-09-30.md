@@ -520,8 +520,9 @@ consumer, then proved every replaced collection reconstructs the complete prior
 JSON value. All other fields, failure/status/recovery values, file identities and
 modes remain unchanged. This removes 54,377,595 working-tree bytes, not Git
 history or unique evidence; publisher sources and central choices are untouched.
-Its ordinary signed publication, full remote readback and eight-file exact-stage
-cleanup are required before this batch closes.
+Signed `3d1033f` has complete 6,294-entry remote-tree and nine changed-blob
+readback. Its eight hash/mode/inode-qualified candidate files and empty stage
+are absent; protected evidence, source packages and consumed recovery remain.
 
 The native library's automatic `dc115111` backup was already published. Root
 verified its exact remote ref, all 3,849 tree entries, four changed official
