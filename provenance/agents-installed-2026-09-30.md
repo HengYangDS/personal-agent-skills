@@ -39,8 +39,11 @@ the exact withdrawn path, restored the candidate and rolled back all old bytes
 on the same Codex 0.163.0 connection. The foreign sibling survived. This is a
 native reader/lifecycle correction, not model advantage or warm-session adoption.
 The [source/lifecycle receipt](skill-stack-doctor/retired-owner-reference-20261018.json)
-retains full outputs and the schema-caller correction. Signed publication and
-live native promotion are completed separately before this batch is delivered.
+retains full outputs and the schema-caller correction. Signed source `d04c43a` and native backup `cf5610b` now have complete remote
+tree/blob acceptance; original live same-ID update and all three complete
+filesystem alias reads match. All 262 identities/693 choices, native Agent
+records and 3,280 other package objects are preserved. Exact caller-stage and
+fixture-state retirement is accepted; the consumed recovery sibling remains.
 
 Root verified Fleet's installed Obscura 0.2.5, OMP 18.12.0, pipx 1.18.2,
 PlantUML 1.2026.9, simdutf 9.3.2, Starship 1.27.0 and ty 0.0.89 through their
