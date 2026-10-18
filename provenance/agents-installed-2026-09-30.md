@@ -99,18 +99,24 @@ three source sections without the missing-content warning. Dashboard's recent
 `skill-stack-doctor` button also opened rendered body. Full native CLI/source/
 target equality and the two actual detail journeys retain their exact scope in
 [the existing receipt](agents-installed-2026-09-30.json#native_20261018_Manager_original_Hindsight_detail_and_read_preservation).
-The complete rendered tail and restoration to library/grid/empty search remain
-unproved. The last observed view is Hindsight detail over library/list/search
-`hindsight`; the earlier Claude-workspace route is historical, not current.
-At 06:59 UTC the one original observation following the human's unlock reply
-again returned a locked Mac; independent native session metadata also reported
-`CGSSessionScreenIsLocked=Yes`. No input, restart, authentication or view change
-followed. Earlier coordinate refusals and the accidental deployment toggle/
-immediate exact restoration remain preserved in signed history and the native
-receipts, not accepted refusal tests. The consumed `native-recovery` sibling
-stays bound to the unfinished transition; its review date is not deletion
-authority. Resume only after a material native-access change, without repeating
-unlock requests or unsafe aggregate-card clicks.
+Following the later human unlock reply, the exact original App again rendered
+Hindsight's central path, introductory body and source sections. Background
+Escape, the exact native search field and grid-layout control restored the
+original library/grid/empty-search view; the final native screenshot confirms
+that restoration. All 262 IDs/693 explicit selections and all 18 affected
+literal links and complete target bodies remain equal. Hindsight's full native
+CLI read still matches all 82,037 original publisher bytes. The complete rendered
+tail remains unproved: both original scroll variants returned
+`noWindowsAvailable`, the background end-key produced no visible change, and a
+later command-palette key left the restored view unchanged. These are native
+control failures, not missing-content evidence. Do not replay them unchanged,
+raise the window or bypass the App. Earlier locked observations, coordinate
+refusals and the accidental deployment toggle/immediate exact restoration remain
+historical evidence, not accepted refusal tests. The consumed `native-recovery`
+sibling remains bound to its original unfinished transition; view restoration
+alone does not release its retention contract. The
+[changed restoration receipt](agents-installed-2026-09-30.json#native_20261018_Manager_original_view_restoration_and_preserved_reads)
+keeps full rendering and warm-consumer acceptance separate.
 
 MCP's runtime remains original MCPorter and native service/client owners.
 ToolHive stays intentionally retired. No evaluated candidate currently
@@ -129,10 +135,11 @@ remove administrator/ownerless management-environment inheritance, so this
 image is not installed or promoted. The
 [complete original-image receipt](agents-installed-2026-09-30.json#native_20261018_MCPHub_original_container_admission)
 retains the source, SBOM, warnings and decision; no third-party source patch or
-new runtime hides this result. The latest original CUA window read refused with
-a locked Mac. The remaining complete-rendered-body and original-view restoration
-are held separately from the already observed introductory detail; the refusal
-does not establish that Hindsight content is missing or block independent work.
+new runtime hides this result. The earlier locked CUA observation is historical. The later exact original
+Manager read displayed Hindsight's introductory body and restored the original
+library/grid/empty search. Its complete rendered tail remains unproved under
+the failed native scroll path; this does not establish missing content or block
+independent work.
 
 The original-image decision is signed and published at `922e1dad`; all 6,279
 remote tree objects and four changed complete blobs equal the local source.
@@ -375,13 +382,20 @@ No deployment choice changed in this followthrough. The
 [existing detail/read receipt](agents-installed-2026-09-30.json#native_20261018_Manager_original_Hindsight_detail_and_read_preservation)
 separates that observed GUI result from current byte checks.
 
-The subsequent original observation again reported the Mac locked. The last
-observed view still has Hindsight detail over library/list/search `hindsight`;
-restoration to the original library/grid/empty search remains incomplete.
-Preserve the retained Manager recovery. Resume only through the effective exact
-native control; do not repeat coordinate refusal, guess aggregate card controls,
-ask for screenshots or another unlock, relaunch, call private RPC or take focus.
-Complete rendering and running-consumer lifecycle remain separately unproved.
+The later exact original App read following the human unlock reply displayed
+Hindsight's introductory body. Original background Escape, native search-field
+clear and the grid-layout control restored library/grid/empty search; a fresh
+native screenshot confirms the requested view. All 262 IDs/693 selections, all
+18 affected literal links and complete target bytes, and the recovery map's
+bytes/inode/mode/owner remain unchanged. Both original scroll variants returned
+`noWindowsAvailable`; the end-key did not move the rendered detail and the later
+command-palette key left the restored view unchanged. Thus complete rendering
+and running-consumer lifecycle remain unproved, not missing content. Preserve
+the retained Manager recovery and the
+[changed restoration receipt](agents-installed-2026-09-30.json#native_20261018_Manager_original_view_restoration_and_preserved_reads).
+Resume the tail only after an effective native control change; no unchanged
+scroll/palette loop, aggregate-card click, screenshot/unlock request, private
+RPC, relaunch or focus takeover.
 Qwen's earlier original ACP/source lifecycle remains accepted at its dated
 scope; intentionally unused current Qwen has no authenticated-task requirement.
 The accepted 1.42.0/1.42.1 matched exclusion journey belongs to Root; neither
@@ -404,7 +418,19 @@ MCPHub is the named broader GUI/marketplace backup, not installed takeover.
 Its changed removal-notification module has twelve matched original cases;
 administrator/ownerless stdio parent-environment inheritance remains unchanged
 and does not meet this machine's declared isolation requirement. This is an
-exposure/contract mismatch, not a newly claimed CVE. MCP Linker is the narrower
+exposure/contract mismatch, not a newly claimed CVE. The focused original v1.1.5 ordinary-owner path does not remove this boundary:
+its create/update handlers refuse stdio-shaped configurations for non-admins;
+the registry's package form constructs exactly that stdio configuration.
+`getServerEnvironment` excludes parent environment for ordinary owners but
+retains it for administrator/ownerless servers. The explicit credential-
+encryption key deletion is narrower than all manager-secret isolation. Native
+remote-server network controls and configured CIDR exceptions are distinct;
+no claim that every remote route fails is made. This closes the proposed
+ordinary-owner workaround at its complete stable-source scope, not runtime
+or CVE acceptance. Do not install another container, restrict requested local
+capabilities or relax security to obtain a pass. The
+[stable source-contract receipt](agents-installed-2026-09-30.json#native_20261018_MCPHub_stable_ordinary_owner_path_decision)
+retains exact revisions and excerpts. MCP Linker is the narrower
 licensed registry/configuration-GUI alternative; required Claude Code/Codex
 writes need Pro and Hermes needs Plus. No entitlement or purchase is assumed.
 MCP Bundler is rejected for the full MCP-manager role: its documented/source
@@ -520,6 +546,17 @@ preserved. Native trace, watcher and whole-caller clocks are 163.857,
 207.889882 and 215.826635 seconds respectively. This is complete public-source
 and signed-document acceptance, not installed ETHOS, future cadence, frozen
 history, current Component delivery or whole-program completion.
+
+The existing glossary output is now independently read in full from its
+owner's public export: 3,727 UTF-8 bytes/characters and 552 words, SHA256
+`3f92e973611f2d0b6435ebe5d55ea32e1b54f9497c46d5139a0f030d7f3f92dd`.
+All twenty ordered definitions equal the official revision after only whitespace
+and link-label normalization, with zero differences. Source attribution and
+revision-bound limits remain intact. The
+[complete public-output comparison](agents-installed-2026-09-30.json#native_20261018_MEMORY_complete_public_glossary_output_acceptance)
+closes that semantic comparison without regeneration or private-store reads;
+GUI/runtime facts and the owner's pending Component/Conventions/decisions batch
+remain separate until changed terminal evidence arrives.
 
 Root accepts changed original evidence and actual rule behavior only. Do not
 harvest private sessions, patch vendors, feed handwritten answers to refresh,
