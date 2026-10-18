@@ -476,9 +476,18 @@ The later three-package batch above additionally closes its selected installed
 file/link and exact cleanup acceptance; it does not qualify every host item or
 OMP advisor use. Source-lock advisory and scanner limits remain explicit.
 Retain simdutf 9.3.0/9.3.1 for its unknown Node holders and native cleanup
-coupling. RepoWise's earlier 473.906-second preservation report remains
-historical; the later 707-second run has the qualified five-derived-object
-effect described above, not side-effect-free acceptance. The original
+coupling. RepoWise's current native health operation is terminal at exact Hermes
+HEAD `2cde9522c6fa764c5dab65408aa1727031fefbf2`: exit 0 in 242.925 seconds.
+Root independently verified complete supplied public receipts, all four linked
+health-evidence bodies and stdout/stderr hashes, exact released recovery absence,
+and both foreign sibling identities/modes/owners. The original owner's 13,466
+current metric rows remain its database evidence, not another private-store read.
+Stored MCP health explicitly leaves `source_bytes_verified=false`; graph/docs/
+vectors remain at indexed `5ccb59b09523` and Hermes warm use is unproved.
+The [existing consumer receipt](agents-installed-2026-09-30.json#native_20261018_RepoWise_current_health_peer_acceptance)
+retains the changed scope without replaying health, MCP or model calls.
+The earlier 473.906-second preservation report and 707-second five-derived-object
+cost plan remain historical, not side-effect-free acceptance. The original
 `generate --page ... --cascade none` remains unqualified because it can reuse a stale graph and
 advance `last_sync_commit`. Fleet owns the smallest current useful native
 update, actual Hermes call and complete source/excerpt retrieval. No unchanged
