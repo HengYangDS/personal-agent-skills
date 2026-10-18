@@ -19947,5 +19947,157 @@
       "deno_task_test": "20 passed, 0 failed; original focused suite",
       "git_diff_check": "passed"
     }
+  },
+  "native_20261018_Manager_original_Hindsight_detail_publication_and_housekeeping": {
+    "at_utc": "2026-10-18 06:40:40 UTC",
+    "record_type": "Publication/readback and exact housekeeping for the signed Manager detail acceptance, not universal GUI or whole-goal acceptance",
+    "accepted_commit": "86fe2504af498d01679f0c47982800cf73a299ae",
+    "forge_main": "86fe2504af498d01679f0c47982800cf73a299ae",
+    "forge_signature_verified": true,
+    "all_tree_entries": 6290,
+    "full_tree_paths_modes_types_SHAs_equal": true,
+    "complete_changed_blobs": [
+      {
+        "path": "provenance/agents-installed-2026-09-30.json",
+        "git_blob": "9afb90e5224329fa8dffb2a53d30928f6a83e125",
+        "bytes": 1515714,
+        "sha256": "62c6aa1bd4506d1d1b0e811faca43a0fe8f250e98f02cf66595194a0c7054ff5",
+        "full_remote_working_signed_bytes_equal": true
+      },
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "git_blob": "36b31f7c119767570775395bdb420760215e75ff",
+        "bytes": 65517,
+        "sha256": "478c1ae5581ba6421b30d8cdad44bda2827353fc64663238cb5d57ead9d9d4de",
+        "full_remote_working_signed_bytes_equal": true
+      }
+    ],
+    "native_no_prompt_operations": [
+      {
+        "endpoint": "repos/HengYangDS/personal-agent-skills/git/ref/heads/main",
+        "exit": 0,
+        "stdout_bytes": 362,
+        "stderr": "",
+        "stdin_closed": true
+      },
+      {
+        "endpoint": "repos/HengYangDS/personal-agent-skills/git/commits/86fe2504af498d01679f0c47982800cf73a299ae",
+        "exit": 0,
+        "stdout_bytes": 1844,
+        "stderr": "",
+        "stdin_closed": true
+      },
+      {
+        "endpoint": "repos/HengYangDS/personal-agent-skills/git/trees/86fe2504af498d01679f0c47982800cf73a299ae?recursive=1",
+        "exit": 0,
+        "stdout_bytes": 1852205,
+        "stderr": "",
+        "stdin_closed": true
+      },
+      {
+        "endpoint": "repos/HengYangDS/personal-agent-skills/git/blobs/9afb90e5224329fa8dffb2a53d30928f6a83e125",
+        "exit": 0,
+        "stdout_bytes": 2088619,
+        "stderr": "",
+        "stdin_closed": true
+      },
+      {
+        "endpoint": "repos/HengYangDS/personal-agent-skills/git/blobs/36b31f7c119767570775395bdb420760215e75ff",
+        "exit": 0,
+        "stdout_bytes": 90567,
+        "stderr": "",
+        "stdin_closed": true
+      }
+    ],
+    "caller_deadline_seconds": 120,
+    "duration_seconds": 8.208,
+    "transport": {
+      "original_configured_SSH_probe": {
+        "exit": 128,
+        "result": "Permission denied (publickey)",
+        "unchanged_retry": false
+      },
+      "original_supported_alternative": "Original gh auth git-credential invocation-only helper over HTTPS for the same existing GitHub repository; dry-run then no-force native Git push",
+      "remote_configuration_credential_stores_models_and_trust_unchanged": true
+    },
+    "exact_disposable_readback_scratch": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/manager-hindsight-native-readback-20261018",
+    "deletion_preview": [
+      {
+        "name": "blob-0.stderr.txt",
+        "inode": 3619629497,
+        "mode": 420,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "blob-0.stdout.json",
+        "inode": 3619629496,
+        "mode": 420,
+        "bytes": 2088619,
+        "sha256": "94f1412d17499386f1c40bd547e2b3b23c5bf323c0cc1c51bac5ab1e20c459db"
+      },
+      {
+        "name": "blob-1.stderr.txt",
+        "inode": 3619629556,
+        "mode": 420,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "blob-1.stdout.json",
+        "inode": 3619629555,
+        "mode": 420,
+        "bytes": 90567,
+        "sha256": "ef03398ecfbe6ab9729f4575869cf66f5d466c54d2101d1c5d3516e761f7e1a9"
+      },
+      {
+        "name": "commit.stderr.txt",
+        "inode": 3619629251,
+        "mode": 420,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "commit.stdout.json",
+        "inode": 3619629250,
+        "mode": 420,
+        "bytes": 1844,
+        "sha256": "601c13157675688c4dd22b4faefd13bead4adec28895f2ea65cd9180a7651d1f"
+      },
+      {
+        "name": "ref.stderr.txt",
+        "inode": 3619629197,
+        "mode": 420,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "ref.stdout.json",
+        "inode": 3619629196,
+        "mode": 420,
+        "bytes": 362,
+        "sha256": "7dcf413144eb576d614184994467c7d90caff884a6de977f6f233fa46d52cbaf"
+      },
+      {
+        "name": "tree.stderr.txt",
+        "inode": 3619629436,
+        "mode": 420,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "tree.stdout.json",
+        "inode": 3619629435,
+        "mode": 420,
+        "bytes": 1852205,
+        "sha256": "5e5229a4ce9cd1f09903a5092b8bda14d90720c6ebc7140b306efc9a8216cf9c"
+      }
+    ],
+    "deletion_basis": "Public signed source bytes and complete remote object equality retained in Git and this existing evidence owner; native API response duplicates, no active holder, no private state",
+    "housekeeping_state": "Accepted: all 10 exact hash/inode/mode-qualified public readback duplicates and their empty owned directory retired; native recovery preserved",
+    "whole_goal_complete": false,
+    "exact_readback_scratch_absent": true,
+    "preserved_native_recovery": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/skills-manager-1421-native-pilot-20261017/native-recovery",
+    "public_source_duplicate_bytes_retired": 4033597
   }
 }
