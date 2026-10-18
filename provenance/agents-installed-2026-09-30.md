@@ -7,7 +7,7 @@ running-session effects and recovery have separate acceptance.
 
 ## Current checkpoint
 
-On 18 October 2026, the existing Skills Manager and physical library remain
+On 19 October 2026 Asia/Shanghai, the existing Skills Manager and physical library remain
 the selected Skills owner. Current work closes changed consumer and recovery
 boundaries; it does not minimize the package count, repeat source inventories
 or treat an installed tool as a useful task result.
@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 15:55 UTC. The same eight-outcome Goal
+The latest safe-boundary review was at 16:48 UTC on 18 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -43,9 +43,16 @@ Search was restored; full detail still could not open. Complete native Hindsight
 reads and all central choices remain equal. MEMORY's new signed local source
 `8e64533e` supplies complete public handoff bytes for one source-attributed
 four-paragraph page/browser journey; its seven mandatory tasks remain open.
-ETHOS's earlier installation acceptance stays at its exact `67ce03fb7` source;
-the current owner is handing unfinished development to its existing Claude owner.
-Commentary does not qualify later source landing, proof or distribution.
+ETHOS's earlier installation acceptance stays at its exact `67ce03fb7` source.
+The [changed source/owner checkpoint](agents-installed-2026-09-30.json#native_20261019_scoped_upstream_and_ETHOS_handoff_acceptance)
+verifies complete preservation of seven dirty files and twelve outputs at
+`cc15a58d`. The original owner reports a verified native Lease transfer to the
+existing Claude coordinator, generation 33. The receiving message remains
+`held_not_delivered`; actual reading and takeover are not proved. Do not repeat
+the transfer or bypass recipient authorization. Root did not edit or test ETHOS.
+Three original upstream checks need no package update; Archify remains 3.1.0.
+The cross-renderer export failure is a compatibility mismatch, not a proved
+vendor defect. Neither handoff nor diagnosis qualifies later task closure.
 Warm-consumer controls and MCP GUI/permission/lifecycle remain unfinished.
 MCP's terminal handoff retracts App-restart advice; no restart is arranged.
 Accept changed native deliveries once. Unchanged failed routes stay closed;
@@ -93,7 +100,7 @@ directory/name specification mismatch remains separate from content availability
 
 Each unchanged outcome below retains accepted scope, remaining acceptance,
 its existing owner and one executable action or material reopening condition.
-Review at the next safe active-work boundary on 18 October Asia/Shanghai;
+Review at the next safe active-work boundary on 19 October Asia/Shanghai;
 an unavailable native interface holds only its dependent claim. Optional
 candidate installation is not another completion prerequisite.
 
@@ -115,6 +122,15 @@ does not claim a tagged stable release, useful new design or warm lifecycle.
 vendor original or a novelty claim; its
 [creation/rendered-review correction](mermaid-design-review/provenance-ya-correction-20261009.json)
 retains that scope.
+
+At 16:30 UTC on 18 October, one original uncached `skills check <ID> --force`
+per package reports `up_to_date`, `skipped=false` and no error for English
+Humanizer, Matt Pocock domain-modeling and HumanLayer show-me. The later original
+`skills show` confirms their direct author Git sources, same IDs and selected
+consumers. This `--force` only bypasses check caching; no update or destructive
+source switch ran. At 16:31 UTC, the official forge still identifies Archify
+v3.1.0 as stable and Diagram Design main as `550fd66e`, manifest 2.6.110.
+These are scoped currency observations, not all-publisher acceptance.
 
 Remaining: maintain complete direct official sources where packaging and native
 same-ID recovery qualify; retain distinct import semantics and unresolved ancestry.
@@ -406,14 +422,26 @@ package-manager uninstall qualification, and `retained=false`/`published=false`
 distribution fields remain unchanged. This is installed-workload acceptance,
 not source landing, current proof, production deployment or whole-task closure.
 
-Remaining: the owner's current `2654b4fc` source proof/landing, retained
+Remaining: the current preserved `cc15a58d` lane and seven dirty files need
+source validation, proof/landing, retained
 distributable supply, installation cutover, exact task effect, repository
 unbind/shared garbage collection and whole adopter/task closure. The complete
 `67ce03fb7` predecessor result does not qualify those later-source outcomes.
 
-Owner/next action: ETHOS alone owns its admitted Change/lane and native
-continuation. Freeze the current delivery input through that owner, then accept
-one changed installed-CLI/task/refusal/recovery and full handoff receipt.
+Owner/next action: the original ETHOS writer stopped on the human's full-Claude
+takeover instruction. Its native terminal handoff transfers the same lane to
+existing Claude session `a225c731-efe7-4454-ba1f-83c252478c8d`, actor
+`claude:desktop:session:local_bada936e-3518-4407-b376-fbbe51276333`.
+The complete later native transfer receipt reports generation 33 and target
+authority PASS; it supersedes only the older packet's transfer status.
+The message is still held, with no proved recipient reading or acceptance.
+The receiving owner must release it through supported authorization and
+acknowledge the exact packet before continuing. No resend, permission-mode
+change, repeated transfer or competing Root writer follows. Current dirty
+refactoring remains unvalidated; the preceding 53 tests do not qualify it,
+and two formatter production regressions remain RED. Then the receiving owner
+freezes one delivery input and supplies changed installed-CLI/task/refusal/
+recovery evidence through the existing native task contract.
 Do not reinstall its candidate, edit dirty paths, repeat accepted full proof,
 weaken task acceptance or add another progress owner. Shared `tasks.md`
 semantics stay with OpenSpec/ETHOS, not new per-Skill policy.
@@ -515,6 +543,14 @@ executes, but its PNG includes controls/background and clips the legend;
 librsvg's dimension/transparency pass does not preserve visible style/text.
 Neither cross-renderer output is an accepted useful canonical export.
 IAB file navigation was policy-refused; no alternate HTTP/CDP/browser bypass.
+
+Complete original export procedures and the unchanged HTML/helper explain the
+failure: Diagram Design's SVG screenshot workflow does not remove Archify's
+interactive chrome or guarantee inherited theme styles. Archify's canonical
+export is its own Viewer Export menu; its CLI has no export command. This
+closes the cause qualification, not the required faithful export. Keep the
+original failed images and acceptance. Resume only through an already-authorized,
+policy-permitted native Viewer control; no DOM patch or custom exporter follows.
 
 Current OMX 0.21.18 complete source/cache equality, isolated full-read/withdrawal/
 refusal/restore and exact fixture cleanup are accepted in its
