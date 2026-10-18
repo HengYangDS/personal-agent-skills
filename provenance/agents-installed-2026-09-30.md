@@ -173,7 +173,7 @@ No evidence was deleted or rewritten in Git history. No package, deployment,
 runtime, configuration or current acceptance changed; the reduction removes
 repeated historical payloads from the current source, not a consumer blocker.
 
-The next bounded forward compaction replaces eight bulk public-record
+The accepted bounded forward compaction replaces eight bulk public-record
 collections in five historical Skill-maintenance receipts with exact
 `d43793e4e5129e020691ab214da92bdbc734165f` Git references. The five files fall
 from 145,737,139 to 10,624,202 bytes. Complete original blobs are present in
@@ -184,6 +184,14 @@ model, service or Git history is changed. The
 owns this storage repair; the original records remain durable, not disposable
 ignored captures. Future receipts reference existing originals instead of
 embedding predecessor snapshots again.
+
+Signed `25e1d21` is published and completely read back: all 6,290 remote tree
+objects and eight changed blobs match. Original fix/check, unchanged second
+pass and all 20 native regressions pass. The six exact temporary candidates
+and empty stage are removed; the existing evidence parent and consumed Manager
+recovery remain. A bounded base64 capture exceeded its caller buffer; the
+corrected complete read passed without source or permission changes. This
+closes this storage batch, not the remaining consumer capability outcomes.
 
 ## Facts
 
