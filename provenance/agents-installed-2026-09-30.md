@@ -240,8 +240,17 @@ qualifications, not proof of damaged short cards or local invention.
 a vendor original and carries no novelty claim. Its
 [creation and aesthetic correction](mermaid-design-review/provenance-ya-correction-20261009.json)
 and scoped Codex rendered review remain accepted; general publication quality
-and natural triggering do not. Diagram Design belongs to another authorized
-writer; retain its foreign changes and unproved official-source qualification.
+and natural triggering do not. Diagram Design's 287 installed publisher files
+and modes now match official main `550fd66edff058bc73056c3416b76d69cfe865ba`
+exactly, including the earlier questioned edits and PNG helper. Its two complete
+ancestor notices are restored unchanged in the existing physical library and
+recovery map. Signed library `8b9da5ba0ad5a1c4a938096893eb0adbb3d00778` has
+full 3,849-object remote tree and all three changed-blob equality; all prior map
+fields, 262 IDs/693 selections and three alias inodes remain preserved. This
+closes current source/notice qualification without changing its skills.sh binding
+or publisher package. The [existing receipt](capability-admission/diagram-design-20261013/receipt.json#current_official_distribution_20261018)
+retains tagless-main, filesystem-read and unproved useful-design/warm-lifecycle
+boundaries; do not reopen the old source uncertainty without changed evidence.
 The data-cleaner correctness contribution
 [PR 6](https://github.com/xcrrr/claude-skills/pull/6) is open, not draft, and not
 merged. Preserve that distinction and unresolved predecessor ancestry.

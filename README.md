@@ -56,11 +56,16 @@ shows `diagram-design` (ID `46a15f99-fcfc-4c3a-85d2-0aaa9c676a42`) installed
 from `cathrynlavery/diagram-design/diagram-design` through skills.sh and explicitly
 deployed to Claude Code, Codex and Hermes. These facts do not prove warm GUI
 detail, retained-session lifecycle, design quality or reliable natural triggering.
-Eight modified files and one added PNG helper were subsequently captured by the
-original Manager's automatic backup `9f4714f5bb70e24f374bc5d5ee61cfa4dbb9bbd2`.
-Their author and official-source qualification remain unproved; this document
-correction neither edits nor publishes those package files. The earlier
-uninstalled-candidate results remain dated evidence, not the current installation state.
+On 18 October, all 287 installed publisher files and modes match official main
+`550fd66edff058bc73056c3416b76d69cfe865ba` at `skills/diagram-design` exactly,
+including the previously questioned edits and PNG helper. The publisher commit
+declares plugin version 2.6.110; no tagged stable release is claimed. The two
+complete ancestor notices were added unchanged, yielding a 289-file distribution.
+Signed library `8b9da5ba0ad5a1c4a938096893eb0adbb3d00778` has complete remote
+tree and changed-blob readback. Package IDs, sources, selections and existing
+aliases are preserved. This closes source/notice qualification, not warm GUI,
+natural triggering or useful new design acceptance. Earlier pilot results remain
+dated evidence, not the current installation state.
 
 ## Use the installed native owner
 
