@@ -181,7 +181,7 @@ The ordinary external namespace is native state, not another library.
 
 | Subject                        | Observed state                                                                                                                                                                                             | Acceptance boundary                                                                                                                                        |
 | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills owner                   | Original Homebrew Skills Manager App/stamped CLI 1.42.1; matched original CLI lifecycle and approved risk                                                                                                  | Active upgrade and introductory Hindsight detail observed; full rendered tail, original-view restoration and warm-Agent lifecycle remain unverified.       |
+| Skills owner                   | Original Homebrew Skills Manager App/stamped CLI 1.42.1; matched original CLI lifecycle and approved risk                                                                                                  | Active upgrade, introductory Hindsight detail and original-view restoration observed; full rendered tail and warm-Agent lifecycle remain unverified.       |
 | Physical library and Git root  | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                                                 | Its parent and `$HOME/.skills-manager/external/skills-f329e13aba` namespace are not the package root.                                                      |
 | Sources                        | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                                                 | Acquisition labels do not prove authorship, current upstream revision or complete historical ancestry.                                                     |
 | Explicit deployment            | 693 pairs across 16 selected consumers; 56 native Agent records                                                                                                                                            | Nine native-adopted existing Mem0 paths are not nine new human choices, configured-Agent or useful-task counts.                                            |
@@ -554,9 +554,39 @@ All twenty ordered definitions equal the official revision after only whitespace
 and link-label normalization, with zero differences. Source attribution and
 revision-bound limits remain intact. The
 [complete public-output comparison](agents-installed-2026-09-30.json#native_20261018_MEMORY_complete_public_glossary_output_acceptance)
-closes that semantic comparison without regeneration or private-store reads;
-GUI/runtime facts and the owner's pending Component/Conventions/decisions batch
-remain separate until changed terminal evidence arrives.
+closes that semantic comparison without regeneration or private-store reads.
+
+The changed Component/Conventions/Decisions batch is now independently accepted
+at its complete public-source boundary. Canonical MEMORY source
+`76940744f1859bfd7be090f89f69e78a658d3dde` is clean and has a valid signature;
+all three changed document blobs equal their complete working bytes and modes.
+It has no remote. Root read the three complete public exports and official
+references at `adda1acb49fc0f787c39b682ab6c8be54d7a33a3`. Component's six table
+rows, complete pipeline and five functional relationships compare equal.
+Conventions' eight four-column rows compare equal; configuration placement,
+Attestation/coordination and optional `system/` limits remain intact. Decisions
+retains the thirteen-repository historical inventory, ten concern groups,
+conditional ecosystem modules, four rejected alternatives with their reasons,
+and complete revisit/retirement boundary. The reference's obligations are not
+implementation, current-installation or verified Windows claims. The public
+outputs are 3462/5047/4680 UTF-8 bytes and 465/677/628 words respectively;
+677 words do not violate a hard ceiling because `aim 384-640` is soft guidance.
+The [complete public three-reference comparison](agents-installed-2026-09-30.json#native_20261018_MEMORY_complete_public_three_reference_output_acceptance)
+retains exact source/output hashes and the independent semantic boundary.
+
+Native generation, current authenticated body/source equality, same-app
+content/source/config/history/Errors acceptance and exact caller/tab cleanup
+remain the original owner's reports, not independently repeated runtime or GUI
+journeys here. Initial page repair does not close later cadence: automatic
+operation `fa697f04-9745-477c-b463-9bdf60abb762` still has the owner-reported
+300-second DELTA/backoff failure. The accepted predecessor and original cadence
+remain preserved; no retry, timeout increase, history erasure or regeneration
+was submitted. The owner's 31 task identities/24 checked states, frozen 556
+spans, 517 pending candidates and 548 failure markers remain open at their
+reported scope. MEMORY owns the exact failed operation's model/input/trace
+diagnosis and a changed-cause native repair; Root next accepts its changed
+public terminal evidence. This batch adds no duplicate original, runtime,
+controller, deployment change or private-store read.
 
 Root accepts changed original evidence and actual rule behavior only. Do not
 harvest private sessions, patch vendors, feed handwritten answers to refresh,
