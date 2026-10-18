@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 13:41 UTC. The same eight-outcome Goal
+The latest safe-boundary review was at 14:19 UTC. The same eight-outcome Goal
 is active with the 18 October input boundary. The new English README task
 removes repeated delivery narratives while preserving native operations and
 evidence; original no-prune Git maintenance closes a concrete disk burden.
@@ -37,7 +37,8 @@ Current warm-consumer controls, MCP management/permission and owner-delivery
 gaps remain unfinished. This batch has signed full remote readback and exact
 temporary cleanup. The changed ETHOS installation result now has complete
 native-custody readback, qualified only at its exact `67ce03fb7` source.
-Accept changed native deliveries once. Unchanged
+Fleet's changed pipx, Otty and Stats batch now has complete public-result and
+exact-root cleanup acceptance. Accept changed native deliveries once. Unchanged
 failed routes stay closed; no scheduler, new manager, controller, vendor patch
 or model change follows from this review.
 
@@ -426,6 +427,20 @@ Starship/ty, later mise 2026.10.13/OMP 18.12.1/pkgconf 3.0.9 and
 CC Switch 4.0.15/Cursor 3.25.9. Full file/link/signature/cleanup checks retain
 their exact receipts; owner-reported reclaimed bytes, CC Switch candidate parity
 and runtime/model use are not independently inferred.
+
+The [latest changed Fleet batch](agents-installed-2026-09-30.json#native_20261018_Pipx_Otty_Stats_changed_peer_acceptance)
+accepts original Homebrew pipx 1.18.3, Otty 1.6.1 and Stats 3.0.22. Root completely
+read the public receipt and eighteen selected original members, verified current
+native versions/links, both exact staging-root removals and three predecessor-root
+removals. Pipx's offline isolated script and Otty's original-window IPC succeed;
+the owner reports restored terminal and actual Stats CPU-metric GUI use. The
+initial widget-stop check still found a zombie; its later settled check and
+current exact PID read prove absence. Sparse App scan coverage, private-store
+preservation and GUI observations retain their exact owner-reported scope.
+The retained tar contains 47 declared evidence members and 47 unlisted macOS
+AppleDouble sidecars; none was extracted or copied into another archive.
+The owner's empty default Brew outdated result at 14:05 UTC is not all-host
+currency, every installed cask channel or actual Agent-use acceptance.
 
 Original Playwright 1.64.0 and its compatible headless browser are qualified
 through the existing uv owner with Python 3.12 and older supplies preserved.
