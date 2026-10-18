@@ -22798,7 +22798,129 @@
       "preserved_foreign_evidence_inode": 3387866371,
       "preserved_Manager_recovery_inode": 3555383972,
       "Manager_recovery_retained_for_unfinished_transition": true,
-      "exact_cleanup_pending": true
+      "exact_cleanup_pending": false,
+      "exact_stage_absent": true,
+      "exact_qualified_files_removed": [
+        {
+          "path": "git-count-after.txt",
+          "bytes": 110,
+          "sha256": "53b87202fe2bce7e69037222cf7355a66d280c63997a5ac6600051a4fd05bc8e",
+          "inode": 3638681196,
+          "mode": "0600"
+        },
+        {
+          "path": "git-count-before.txt",
+          "bytes": 111,
+          "sha256": "616df15095ebe37fcff021d113167d233774ad534cb58ac67bf995aac06742cb",
+          "inode": 3638673066,
+          "mode": "0600"
+        },
+        {
+          "path": "git-disk-after.txt",
+          "bytes": 12,
+          "sha256": "b729bed3a062465cc2b7587fa004f3151f2f67f497de398aa1a5167cc8ac965a",
+          "inode": 3638681201,
+          "mode": "0600"
+        },
+        {
+          "path": "git-disk-before.txt",
+          "bytes": 13,
+          "sha256": "8ef6322f8015d3c62c2f04bde0c659f6fd3cab44c23a053753ab7af10f0b5844",
+          "inode": 3638673070,
+          "mode": "0600"
+        },
+        {
+          "path": "git-objects-after.txt",
+          "bytes": 684970,
+          "sha256": "b29ce64515792475443ee17ef02ae0e3cd7185b3f03def50869c3de28946d09b",
+          "inode": 3638681175,
+          "mode": "0600"
+        },
+        {
+          "path": "git-objects-before.txt",
+          "bytes": 684970,
+          "sha256": "b29ce64515792475443ee17ef02ae0e3cd7185b3f03def50869c3de28946d09b",
+          "inode": 3638673018,
+          "mode": "0600"
+        },
+        {
+          "path": "git-reflogs-after.txt",
+          "bytes": 261613,
+          "sha256": "6b894f65d02f09a38c6fd00432e54453c43ef402e47d4f76c770d7f0022cd0a9",
+          "inode": 3638681192,
+          "mode": "0600"
+        },
+        {
+          "path": "git-reflogs-before.txt",
+          "bytes": 261613,
+          "sha256": "6b894f65d02f09a38c6fd00432e54453c43ef402e47d4f76c770d7f0022cd0a9",
+          "inode": 3638673060,
+          "mode": "0600"
+        },
+        {
+          "path": "git-refs-after.txt",
+          "bytes": 298,
+          "sha256": "38f1da4bf045402c27450387e660d1d9ac9c22e7ceb69f01d76e6d759197d74f",
+          "inode": 3638681185,
+          "mode": "0600"
+        },
+        {
+          "path": "git-refs-before.txt",
+          "bytes": 298,
+          "sha256": "38f1da4bf045402c27450387e660d1d9ac9c22e7ceb69f01d76e6d759197d74f",
+          "inode": 3638673057,
+          "mode": "0600"
+        },
+        {
+          "path": "record.json",
+          "bytes": 9041,
+          "sha256": "697d47d94027610376a5b9fd8d851882d52004cb8fb472eb1f581017b148fde8",
+          "inode": 3638715694,
+          "mode": "0600"
+        },
+        {
+          "path": "remote-README.base64",
+          "bytes": 50782,
+          "sha256": "62c73e6493363bee857f6d92ce5d3e480adec7fc2131f9b5195293e36e53f229",
+          "inode": 3638735255,
+          "mode": "0600"
+        },
+        {
+          "path": "remote-commit.json",
+          "bytes": 206,
+          "sha256": "19ed77e55a281650d74aa93513e7592ee59893625a36bc601f31d06952c8226d",
+          "inode": 3638729303,
+          "mode": "0600"
+        },
+        {
+          "path": "remote-evidence.base64",
+          "bytes": 2258104,
+          "sha256": "c256be74487c2b6ca9287a49dbef5803a4822b1e305e8846ad838d1f3e67f7c8",
+          "inode": 3638735383,
+          "mode": "0600"
+        },
+        {
+          "path": "remote-manifests.base64",
+          "bytes": 1134943,
+          "sha256": "23ab3f8ae9a765b61b3162ab32eb805d80c80c373390be58504a0c8d9f04f6df",
+          "inode": 3638735501,
+          "mode": "0600"
+        },
+        {
+          "path": "remote-progress.base64",
+          "bytes": 79846,
+          "sha256": "2ea1e27515c51b99f8ebf4dcbeeb49854d40febf14039aff4390cc25d2044022",
+          "inode": 3638735303,
+          "mode": "0600"
+        },
+        {
+          "path": "remote-tree.json",
+          "bytes": 1853356,
+          "sha256": "9a0188e880b609ec840d6c646fe8b6549baf49f7259ee37cf529088486c719e6",
+          "inode": 3638729385,
+          "mode": "0600"
+        }
+      ]
     },
     "same_eight_outcomes_preserved": true,
     "unproved": [
@@ -22809,8 +22931,141 @@
       "Every host dependency latest stable"
     ],
     "owner": "Root; existing README, consumer inventory and Git object owner",
-    "next_action": "Complete ordinary signed publication/full remote blob readback and exact stage cleanup, then accept changed actual native task/owner delivery. Keep required unavailable capabilities unfinished.",
+    "next_action": "This native English-index and no-prune Git-storage batch is accepted and cleaned. Preserve its signed full preimage/manifests, and accept changed useful native consumer or unique-owner delivery without repeated unchanged trials.",
     "review_date": "2026-10-18 Asia/Shanghai",
+    "whole_goal_complete": false,
+    "native_closeout": {
+      "at_utc": "2026-10-18T13:48:34.702516+00:00",
+      "signed_commit": "6178746880d2783a6ca8224db6e56cec3970c0f9",
+      "forge_signature_valid": true,
+      "complete_remote_tree_entries_equal": 6294,
+      "complete_remote_changed_blobs_equal": [
+        {
+          "path": "README.md",
+          "git_blob": "0e9f91e788f8c2c9da06878edac4ec7218a95b4a",
+          "bytes": 37460,
+          "sha256": "89931a5a10d7bf8d0f1dce41a682bbca3319e08f4c9eb1aa01185c6bbee732e8"
+        },
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "git_blob": "4067923190a43a5489e24f30ad1f29e34040b34b",
+          "bytes": 58900,
+          "sha256": "a114ed4e97054afba921d5f79cf4db9154a9511974355e250e59893f397ba0ca"
+        },
+        {
+          "path": "provenance/agents-installed-2026-09-30.json",
+          "git_blob": "45df28a9818c6b091c9d5d6fdbfcc2c1b14db5ac",
+          "bytes": 1665813,
+          "sha256": "d1e80036020d1cd47a7b10baa3ad55d0638decd1fb81de9a4031cebd8c1a717c"
+        },
+        {
+          "path": "provenance/skill-stack-doctor/bounded-native-closeout-20261018.zip",
+          "git_blob": "5deef63d8ec0e69dc8afcbfdf80500b82d1710d2",
+          "bytes": 837252,
+          "sha256": "b12fa52cb0aa252cf4cb307893374b51c3c0632a18fadaba4fbd49d1ee9a17b5"
+        }
+      ],
+      "exact_stage_absent": true,
+      "protected_parent_foreign_evidence_and_consumed_recovery_equal": true,
+      "recovery_map_equal": true,
+      "history_rewritten": false
+    },
+    "later_original_Manager_selector_observation": {
+      "source": "Original cua_repl; cua.getApp('com.agentskills.desktop')",
+      "result": "Computer Use server error -10005: timeoutReached",
+      "observation_inherited_from_same_turn_handoff": true,
+      "GUI_action_launch_restart_or_focus_takeover": false,
+      "complete_rendered_tail_qualified": false,
+      "unchanged_retry_requested": false
+    }
+  },
+  "native_20261018_ETHOS_exact_custody_installation_acceptance": {
+    "record_type": "Independent complete public-result and native-custody acceptance of one changed source-free ETHOS installation workload",
+    "at_utc": "2026-10-18T14:04:06Z",
+    "source": {
+      "commit": "67ce03fb7d09658798990591adb79366fcd7446c",
+      "tree": "d6470025d0fc84ba19155999e8d2f22cca4a7396",
+      "native_signature_verified": true,
+      "wheel_sha256": "2c993db08e452aa5c67697afdb12ec3fedb6a1d25c90f815efd47b74f8e5e0cc",
+      "runtime_digest": "5382fa639d7e3b2a0d36e4ca86c632ddbb5367d27a5dca4317c87997ddd60cd0"
+    },
+    "native_evidence_owner": {
+      "Git_common_directory": "/Users/yheng/projects/ethos/.git",
+      "custody_directory": "/Users/yheng/projects/ethos/.git/ethos/custody/sha256",
+      "attestation_ID": "eda9609bc4896d1eff9dc2f2c53c883cff41aba6668e9d1ba794a86bda85c765",
+      "subject": "repository:ethos:retained-install-67ce03fb7",
+      "kind": "quality:installed-acceptance",
+      "authorizes_effects": false,
+      "exact_attestation_and_custody_apply_outputs_completely_read": true,
+      "files": [
+        {
+          "name": "smoke.json",
+          "custody": "custody:sha256:5b4e15fe842e04c852cea8e326cc5c7ae52ed6c6c2552e1ac8ae745d221b211f",
+          "bytes": 14938,
+          "complete_original_result_read_and_parsed": true,
+          "SHA256_equals_exact_native_custody_basename": true
+        },
+        {
+          "name": "smoke.events.jsonl",
+          "custody": "custody:sha256:50b7fea913f9d619d1afd17d37d2fe8dcd2115de561961e00702d18457f92fc6",
+          "bytes": 83230,
+          "complete_native_read_and_parse": true,
+          "event_count": 333,
+          "SHA256_equals_exact_native_custody_basename": true
+        },
+        {
+          "name": "delivery-67ce03fb7-real-retained-install.log",
+          "custody": "custody:sha256:025dbbe94437e57867ed5110ae6e1d9e4f4a15e90a0847f8781991115bb4ebb4",
+          "bytes": 15037,
+          "complete_native_read": true,
+          "SHA256_equals_exact_native_custody_basename": true
+        }
+      ],
+      "current_consumer": "ETHOS installed-product task 3.2 and exact-source delivery/retirement; this independently accepted Skills handoff",
+      "release_condition": "The ETHOS delivery owner transfers every still-consumed reference to its final native evidence owner; required failed originals retain separate conditions",
+      "review_date": "2026-10-19"
+    },
+    "accepted_exact_result": {
+      "fresh_installation": "passed",
+      "CLI_SDK_MCP": "passed",
+      "formation_and_native_formatting": "passed",
+      "retained_state_upgrade": "passed",
+      "exact_rollback_and_reactivation": "passed",
+      "cross_repository_activation": "passed",
+      "shared_supply_repository_count": 2,
+      "shared_supply_source_removal_preserves_consumers": true,
+      "owner_execution_report_success": true,
+      "package_acceptance_seconds": 546.523199917021,
+      "owned_cleanup_seconds": 10.446117749990663,
+      "event_duration_semantics": "inclusive_nested_non_additive"
+    },
+    "preserved_unqualified_fields": {
+      "interruption_recovery": "not_qualified",
+      "live_consumer_safe_uninstall": "not_qualified",
+      "shared_supply_package_manager_uninstall_qualified": false,
+      "distribution_retained": false,
+      "distribution_published": false,
+      "registry_publication_claimed": false,
+      "remote_publication_claimed": false
+    },
+    "housekeeping": {
+      "owner_smoke_workspace": "/Users/yheng/projects/ethos-worktrees/20261002-native-trust-closure/build/runtime/work/local-install-smoke",
+      "exact_workspace_absent_at_readback": true,
+      "native_custody_preserved": true,
+      "Root_reran_installation_or_modified_ETHOS": false,
+      "new_duplicate_bulk_capture_created": false
+    },
+    "unproved": [
+      "Current 2654b4fc source proof, source landing or actual adopter migration",
+      "Retained distribution or package-manager channel",
+      "Interrupted recovery or live-consumer-safe uninstall",
+      "Linux/Windows complete runtime journey",
+      "Repository unbind, shared garbage collection and whole adopter/task closure"
+    ],
+    "owner": "ETHOS sole writer; Root independently accepts exact unchanged public result and native-custody bytes",
+    "next_action": "Accept only a materially changed current-source native proof/landing/distribution handoff from ETHOS; do not rerun this accepted 67ce installation workload or qualify later sources from it",
+    "review_date": "2026-10-19",
+    "same_eight_outcomes_preserved": true,
     "whole_goal_complete": false
   }
 }

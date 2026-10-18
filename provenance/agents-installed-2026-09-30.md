@@ -34,8 +34,10 @@ is active with the 18 October input boundary. The new English README task
 removes repeated delivery narratives while preserving native operations and
 evidence; original no-prune Git maintenance closes a concrete disk burden.
 Current warm-consumer controls, MCP management/permission and owner-delivery
-gaps remain unfinished. Publish and read back this changed batch, retire its
-exact temporary files, then accept changed native deliveries once. Unchanged
+gaps remain unfinished. This batch has signed full remote readback and exact
+temporary cleanup. The changed ETHOS installation result now has complete
+native-custody readback, qualified only at its exact `67ce03fb7` source.
+Accept changed native deliveries once. Unchanged
 failed routes stay closed; no scheduler, new manager, controller, vendor patch
 or model change follows from this review.
 
@@ -214,6 +216,11 @@ their limits. These failures do not prove missing source content. No unchanged
 control loop, aggregate-card click, private RPC, screenshot/unlock request,
 new window, session restart or focus takeover is admitted.
 
+The later original Computer Use App selector returned
+`-10005: timeoutReached` without a GUI action, launch or restart. This preserves
+an unavailable native-control observation, not a new missing-source diagnosis
+or permission to repeat the same selector or bypass it.
+
 Hermes requires exact selected profile-relative refs plus preserved native extras
 through its original complete-state writer; direct central paths/caches can
 outlive Manager link removal. Manager
@@ -333,9 +340,21 @@ required modes and both exact generated-root removals; their existing native
 custody and attestation retain the full record in the
 [pinned outcome](https://github.com/HengYangDS/personal-agent-skills/blob/c9b3845f0c7c87db8c2ff095a298572e9462d30f/provenance/agents-installed-2026-09-30.md#one-native-task-artifact-completion-contract).
 
-Remaining: current new `d88b8531` supply, installation cutover, exact task effect,
-repository unbind/shared garbage collection and whole adopter/task closure.
-Predecessor source/retained-carrier acceptance does not prove those outcomes.
+The changed [source-free installation result](agents-installed-2026-09-30.json#native_20261018_ETHOS_exact_custody_installation_acceptance)
+is independently accepted at signed source `67ce03fb7`: complete original
+result, 333 events and native log match the three exact immutable custody
+digests. Fresh install, CLI/SDK/MCP, formation, retained-state upgrade, exact
+rollback/reactivation and two-repository shared supply pass. The owner cleaned
+its exact smoke workspace; the original result remains in native ETHOS custody.
+Its `not_qualified` interruption and live-consumer-safe uninstall fields, false
+package-manager uninstall qualification, and `retained=false`/`published=false`
+distribution fields remain unchanged. This is installed-workload acceptance,
+not source landing, current proof, production deployment or whole-task closure.
+
+Remaining: the owner's current `2654b4fc` source proof/landing, retained
+distributable supply, installation cutover, exact task effect, repository
+unbind/shared garbage collection and whole adopter/task closure. The complete
+`67ce03fb7` predecessor result does not qualify those later-source outcomes.
 
 Owner/next action: ETHOS alone owns its admitted Change/lane and native
 continuation. Freeze the current delivery input through that owner, then accept
@@ -474,8 +493,10 @@ refs and 2,164 reflog records are equal before and after; original full fsck
 passes. No object, history, reference or recovery is discarded. The
 [complete public native manifests](skill-stack-doctor/bounded-native-closeout-20261018.zip)
 retain comparison evidence. Original source packages, central choices, foreign
-evidence and consumed Manager recovery remain unchanged; exact temporary
-cleanup follows signed publication/readback in this batch.
+evidence and consumed Manager recovery remain unchanged. Signed `6178746`
+has complete 6,294-entry remote tree and four changed-blob readback; all
+seventeen hash/mode/inode-qualified temporary files and their exact stage
+are absent.
 
 Remaining/owner: Root closes each changed source/consumer batch's full bytes,
 modes, acceptance, ordinary signed publication/readback and exact no-follow
