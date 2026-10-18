@@ -29,13 +29,15 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest activity-bound retrospective was at 11:51 UTC. The root causes of
-unfinished work are unsupported warm-consumer controls, failed actual-task
-prerequisites, unqualified MCP management/permission boundaries and outstanding
-owner deliveries. Advance one changed acceptance batch, finish its publication
-and exact cleanup, then select the next executable gap. A closed failed route
-reopens only when its relevant prerequisite changes. No scheduler, new manager,
-controller, vendor patch or model change follows from this review.
+The latest safe-boundary review was at 13:41 UTC. The same eight-outcome Goal
+is active with the 18 October input boundary. The new English README task
+removes repeated delivery narratives while preserving native operations and
+evidence; original no-prune Git maintenance closes a concrete disk burden.
+Current warm-consumer controls, MCP management/permission and owner-delivery
+gaps remain unfinished. Publish and read back this changed batch, retire its
+exact temporary files, then accept changed native deliveries once. Unchanged
+failed routes stay closed; no scheduler, new manager, controller, vendor patch
+or model change follows from this review.
 
 ## Facts
 
@@ -174,6 +176,14 @@ broad natural triggering remain unproved. Understand-Anything v2.9.0 stays
 `defer`, uninstalled; its requested graph/incremental/Dashboard capability is
 not closed. Another authorized writer retired `mac-computer-use`; accepted
 successor coverage of that original request remains unresolved.
+
+The [bounded English operational-index task](agents-installed-2026-09-30.json#native_20261018_bounded_native_README_and_Git_storage_closeout)
+uses the complete current technical-writing, Humanizer and Strunk procedures
+against this repository's actual README. The revised reference keeps all
+21 headings, both code bodies and 85 original link targets; six scoped lookup
+checks and original native selected-writing filtering pass. Historical detail
+remains in its signed full predecessor. This is one maintained-document task,
+not cold-user readability, broad triggering or measured model superiority.
 
 Owner/next action: Root and the actual permitted consumer complete one genuinely
 unfinished task only after a materially changed prerequisite. Bind complete
@@ -456,6 +466,16 @@ hash/mode-qualified staging files and exact empty stage are absent. Existing
 foreign evidence, central choices and consumed Manager recovery are preserved.
 The older public URL-token sanitization is not proved credential rotation/
 revocation or authorized historical rewriting.
+
+The [original no-prune Git storage operation](agents-installed-2026-09-30.json#native_20261018_bounded_native_README_and_Git_storage_closeout)
+reduces allocated `.git` storage from 1,459,792 to 988,980 KiB, releasing
+482,111,488 bytes. The complete 13,410-object identity/type/size list, four
+refs and 2,164 reflog records are equal before and after; original full fsck
+passes. No object, history, reference or recovery is discarded. The
+[complete public native manifests](skill-stack-doctor/bounded-native-closeout-20261018.zip)
+retain comparison evidence. Original source packages, central choices, foreign
+evidence and consumed Manager recovery remain unchanged; exact temporary
+cleanup follows signed publication/readback in this batch.
 
 Remaining/owner: Root closes each changed source/consumer batch's full bytes,
 modes, acceptance, ordinary signed publication/readback and exact no-follow
