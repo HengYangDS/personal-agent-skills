@@ -180,9 +180,9 @@ Evidence and boundary: [Current retirement and preserved native owners](provenan
 
 ### MCPHub / 1MCP
 
-Decision: MCPHub 1.1.1 is the current bounded MCP backup candidate, not globally installed or ready unrestricted takeover. 1MCP 0.38.2 is not selected.
+Decision: MCPHub 1.1.5 remains the conditional MCP backup candidate, not installed or ready takeover. Its original stable container is not admitted for live use. 1MCP 0.38.2 is not selected.
 
-Evidence and boundary: [Original 1.1.1 changed-boundary qualification](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-checkpoint--9-october-2026) verifies complete supply, signatures, actual ordinary-owner isolation and native buffer enforcement. Admin/ownerless management-secret inheritance remains unchanged. Four public catalog token-like findings are unproved and unused. Original 1.1.0 dual-protocol lifecycle is historical, not 1.1.1 acceptance; secure listening, persistent credentials and actual consent remain unqualified. ToolHive retirement does not automatically promote this candidate; preserve the current native owners until a complete takeover qualifies.
+Evidence and boundary: [Current original-container admission](provenance/agents-installed-2026-09-30.json#native_20261018_MCPHub_original_container_admission) scans the exact official Linux arm64 image before execution: 2,716 components and 1,293 advisory matches, including 31 Critical and 248 High matches. These are matching findings, not proof that every vulnerability is exploitable. Official container isolation protects host stores only when mounts and environment are restricted; it does not remove MCPHub's administrator/ownerless management-environment inheritance. No container, image installation, local patch or client migration follows. Earlier ordinary-owner isolation and dual-protocol lifecycle retain their dated scope. Preserve original MCPorter and service/client owners; a unified GUI/catalog remains unqualified until a materially changed native supply and complete consumer journey pass.
 
 ### SkillAlchemy
 

@@ -76,6 +76,19 @@ is a narrower licensed alternative, not a ready replacement. Stop unchanged
 source-only comparison; reopen for a relevant supported release or qualified
 original consumer operation.
 
+One materially different native alternative was assessed before execution:
+MCPHub's documented original Docker distribution on the existing OrbStack owner.
+The exact stable Linux arm64 image contains 2,716 identified components; original
+Grype reports 1,293 advisory matches, including 31 Critical and 248 High matches.
+Not every match is necessarily exploitable. The supported container does not
+remove administrator/ownerless management-environment inheritance, so this
+image is not installed or promoted. The
+[complete original-image receipt](agents-installed-2026-09-30.json#native_20261018_MCPHub_original_container_admission)
+retains the source, SBOM, warnings and decision; no third-party source patch or
+new runtime hides this result. Original CUA currently refuses window reads
+because the Mac is locked. This is a new execution blocker, not evidence that
+Hindsight detail is missing; one unlock request was sent and other work continues.
+
 ## Facts
 
 At 00:08-00:30 UTC on 18 October, the original `manage-skills` resolver,
@@ -286,6 +299,10 @@ alternative qualifies the same declared journey. Current Codex App has no
 qualified supported live MCP-reload control; do not start another private
 app-server, attach anonymous channels, reset caches or restart the protected
 App to conceal that gap. Stop reopening source-only finalist comparisons.
+The original stable container alternative is now closed as a non-admitted
+deployment at its exact image/advisory scope. A container is not a fix for a
+secret passed into that container's own manager environment. Do not repeat
+its scan, build a modified image or install its vulnerable supply to reach a GUI.
 
 ### One native task-artifact completion contract
 
@@ -295,9 +312,17 @@ task `3.2`: source-free retained upgrade, interruption, rollback and
 live-consumer-safe uninstall. It reported qualified isolated retained-carrier
 lifecycle and exact cleanup at `1f041a94` / source `7b457b27`; this does not
 qualify current `198a` supply, repository unbind or shared garbage collection.
-The five-path target-bound repair is prewrite-accepted but not yet applied or
-published. The old task `1.5` and earlier DDWG failures are retained history,
-not the current executable plan.
+The owning thread applied the five-path target-bound repair and accepted the
+retained `198a0be4` lifecycle evidence at its declared scope. Source publication
+and current-supply acceptance remain separate; old task `1.5` and earlier DDWG
+failures are retained history, not the current executable plan. Root independently
+verified all 977 complete archived originals and modes against native custody
+`65bd028e6dc0f9dcb79b6912bc14c5aa3342ca0df897ac03e1e04124106cfae8`,
+plus both exact generated-root removals totaling 1,265,545,791 logical bytes.
+Native attestation `e26c9fa2ecdcfaf15318e181357b569d006a37caf18ee96b0bad76a076b15f85`
+retains the evidence owner. New `d88b8531` supply, installation cutover and whole
+task `3.2` are not accepted from that predecessor result; freeze the current
+delivery input through its sole writer before another lifecycle journey.
 
 ETHOS remains the sole admitted Change/lane writer. Accept its changed current
 installed CLI, task effect, refusal/recovery, full handoff and native continuation
