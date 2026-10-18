@@ -352,23 +352,35 @@ and [portable-guidance attribution](agents-installed-2026-09-30.json#native_2026
 retain original IDs, clocks, failures, historical inventory and revision limits.
 MEMORY source has no remote; local signed source is not publication.
 
-Remaining: automatic DELTA/backoff operation
-`fa697f04-9745-477c-b463-9bdf60abb762` has the owner-reported 300-second
-failure; initial page repair does not close cadence. The reported 31 task
-identities/24 checked states, frozen 556 spans, 517 pending candidates and 548
-failure markers remain open at their scope. Earlier three-source RED, raw-ID
-history, remaining pages, current-source lifecycle, all-consumer behavior and
-incident closure are not accepted. Ranking/order improvements and manual sync
-do not settle queue/model/source-faithfulness requirements.
+The [changed automatic DELTA handoff](agents-installed-2026-09-30.json#native_20261018_MEMORY_original_automatic_DELTA_public_handoff_acceptance)
+is accepted through the complete signed public source section at canonical
+Agent Memory `0222e130`. Root verified its full document/commit bytes and
+signature; the private runtime/SQL/browser receipts remain the original owner's
+evidence, not independently read production acceptance here. The same original
+operation `fa697f04-9745-477c-b463-9bdf60abb762` retains its 300-second failed
+predecessor and later completes one native retry after Reflect-specific
+`keep_alive:0 -> "5m"`: 90.937127 processing seconds and 112.206 caller seconds.
+It parses an empty DELTA, applies zero edits and uses no full fallback.
+The original complete 5,079-character body, sources/query/cron, failures and
+histories are reported preserved; this transition also crosses Ollama 0.40.6,
+so it is not an isolated cache-causation or speedup experiment.
 
-The latest owner reports that refresh inherits `REFLECT_LLM_EXTRA_BODY`, so
-changing a global field alone would be ineffective. Its original-field
-idempotence/rollback test is reported; production cutover and actual DELTA
-remain unaccepted while the native Ollama maintenance writer holds the service.
+The owner reports complete same-app source/config/history/Errors acceptance
+and a later null failure clock with `is_stale:true`. Its native credential
+origin, permanent passwordless access and original-tab recovery remain unproved.
+This thread's knowledge-page reader cannot find that bank-specific page;
+the refusal does not prove the page is absent from its owning bank. MEMORY
+source still has no remote. The shared maintenance window is now released;
+Fleet owns exact old Ollama recovery cleanup, with no competing writer here.
 
-Owner/next action: MEMORY diagnoses the exact failed operation's input/model/
-trace, changes its owning cause, then supplies source-faithful public terminal
-evidence and exact recovery release. Root accepts changed originals once.
+Remaining: all-page/future-cron reliability, frozen 556 spans, 517 pending
+derived candidates, 548 failure markers, earlier RED/raw-ID recovery,
+current-source lifecycle and other consumers. The 31 task identities and
+24 checked states are preserved, not whole-goal completion.
+
+Owner/next action: MEMORY closes the remaining source/history/consumer tasks
+and supplies changed complete public originals through its existing native
+owner. Root accepts those originals once without replaying generation.
 Preserve cadence and failed receipts; no timeout expansion, handwritten answers,
 regeneration, private-session harvesting, vendor patch, bus or externally paused
 model-service restart.
