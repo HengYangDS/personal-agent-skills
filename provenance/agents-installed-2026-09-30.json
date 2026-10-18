@@ -22316,10 +22316,192 @@
     "housekeeping": {
       "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/provenance-capture-compaction-20261018T1223Z",
       "consumer": "This single source compaction, quality, signed publication, full remote reconstruction/readback and exact cleanup batch",
-      "exit_condition": "After complete reconstruction/unchanged-field equality, native quality, signed commit/publication and full remote readback, remove only hash/mode-qualified stage files and its empty directory."
+      "exit_condition": "After complete reconstruction/unchanged-field equality, native quality, signed commit/publication and full remote readback, remove only hash/mode-qualified stage files and its empty directory.",
+      "exact_removed_files": [
+        {
+          "path": "candidate-00.json",
+          "bytes": 206594,
+          "sha256": "40f809df57609a4f14130710f745bc02d1ad9eb07d3bef812034e022a1040f28",
+          "inode": 3635622696,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-01.json",
+          "bytes": 7165309,
+          "sha256": "fa79517dfbfe10ae632c446a050617c01eaa2f4505feb23e2f67707ed4e6da1b",
+          "inode": 3635623627,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-02.json",
+          "bytes": 3521173,
+          "sha256": "c308af46c4f1b55e145679059e1e890c9cccdb7c6bbb00473a1eab602a00b67a",
+          "inode": 3635623884,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-03.json",
+          "bytes": 1210533,
+          "sha256": "1f31def6c4e3bf3ee1de8bfa79e5b4f7a4a1e8dafd1d9dece37ad5f56d1175f3",
+          "inode": 3635624146,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-04.json",
+          "bytes": 532765,
+          "sha256": "563ccfb920ebaccad4d1d74509d985dd73a17750d967e100b19d054a1f2dd5a3",
+          "inode": 3635624254,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-05.json",
+          "bytes": 3873266,
+          "sha256": "e7e65ccdf4cfc966ff011f98e7d6c5d8921ba6d747b890655896f76173680716",
+          "inode": 3635624710,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-06.json",
+          "bytes": 39665,
+          "sha256": "f99ac029b4d17409dfe974daf7c7a1c3cbf24db960ad5e42e0ddc2a279267ef3",
+          "inode": 3635625169,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-07.json",
+          "bytes": 114829,
+          "sha256": "0e23cf2a3ebe89dc9618a217d88a821bc270070f7b8c74790b7b68042a668c03",
+          "inode": 3635625590,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-08.json",
+          "bytes": 791117,
+          "sha256": "26b75adff8bb6234c7248c527ee32e71f19e1c62c132d0e051deefcc8b1cbebc",
+          "inode": 3635626085,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-09.json",
+          "bytes": 1237345,
+          "sha256": "a4cbc88480e2a3c09e5abd3e86a2b7f2886c80bd823e8d651fe352b588d85455",
+          "inode": 3635628397,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-10.json",
+          "bytes": 228371,
+          "sha256": "e972e9980de66fe44d8ad21451b1304cd08b2809e8287c85cc1a2d4406ac2891",
+          "inode": 3635628710,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-11.json",
+          "bytes": 107334,
+          "sha256": "70adfcf20f00e13b44695c9415f4f31ed41aeee1838dc1a4e16c867cf8a6f1aa",
+          "inode": 3635629099,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-12.json",
+          "bytes": 13151,
+          "sha256": "9d65410ef93a7c1d92ad8f1018f133b7763de6ff7505a92c74679d7942a2c98c",
+          "inode": 3635629852,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-13.json",
+          "bytes": 1746505,
+          "sha256": "153b4dbfc38b6b93777a29622db16c7c089cda5a68614ad6042aad11603a5330",
+          "inode": 3635630258,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-14.json",
+          "bytes": 142921,
+          "sha256": "e6d729f03ad22780a5ea7d7cd6fd6cc9bd8c8e779f5ed6bacead53ac59e547bd",
+          "inode": 3635630851,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-15.json",
+          "bytes": 653373,
+          "sha256": "6d817abefc3fd509c5e15cac30a0e6752dc990ac90a93cc24fa28922706220fb",
+          "inode": 3635631473,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-16.json",
+          "bytes": 6563441,
+          "sha256": "7da2eb31ded7eed3794f245c7c533775b4ae2d2f93e1f4651fa8065b6e9cd788",
+          "inode": 3635632118,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "candidate-17.json",
+          "bytes": 342865,
+          "sha256": "382b573d4f508e487a42d03f97ee1582431dc4e7a56d3ca3599fb0ca4348b0ec",
+          "inode": 3635632674,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "plan.json",
+          "bytes": 35091,
+          "sha256": "39757011b5efba6fe38adfd019a91b8733ad148b7e7d4284c92ff5353b52e590",
+          "inode": 3635632756,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "remote-acceptance.json",
+          "bytes": 6522,
+          "sha256": "a0060ff6a8563f51d791396514ca9109a74f218e5f2a8481af64ddc3e04851f9",
+          "inode": 3636348863,
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        }
+      ]
     },
     "owner": "Existing personal-agent-skills maintenance thread",
-    "next_action": "Complete original format/check/test, signed ordinary publication, full remote tree/changed-blob reconstruction and exact qualified stage cleanup; then advance a materially changed native consumer boundary.",
+    "next_action": "This forward source-compaction batch is complete. Preserve the pinned complete signed originals; advance a materially changed useful-task, Manager/Hermes native warm-control, MCP management or current stable owner delivery.",
     "review_date": "2026-10-18 Asia/Shanghai",
     "unproved": [
       "Whole-workstation runtime and supply convergence",
@@ -22360,6 +22542,25 @@
         "migrate"
       ],
       "admission": "No scoped reconnect command qualified; preserve existing hold. Do not restart protected sessions or the whole daemon, call private app-server, edit config or repeat setup."
+    },
+    "native_closeout": {
+      "commit": "26c706015c2d2f4bc5c4ce5edfa3678a7e81261f",
+      "forge_signature": {
+        "verified": true,
+        "reason": "valid"
+      },
+      "complete_remote_tree_objects_equal": 6293,
+      "complete_changed_blobs_equal": 20,
+      "complete_changed_bytes_equal": 30197745,
+      "fresh_remote_main_equal": true,
+      "retained_signed_preimage": "d9a500c9904ac196a5eae7d150a7969b3a5f777b",
+      "unmodified_Skill_tree": true,
+      "exact_stage_absent": true,
+      "exact_qualified_regular_files_removed": 20,
+      "exact_removed_stage_bytes": 28532170,
+      "protected_parent_foreign_sibling_and_consumed_recovery_equal": true,
+      "deployment_map_equal": true,
+      "history_rewrite": false
     }
   }
 }

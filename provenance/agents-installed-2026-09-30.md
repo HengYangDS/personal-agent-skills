@@ -449,8 +449,11 @@ removes 126,669,243 redundant working-tree bytes from 25 collections in 18
 existing receipts. Every complete original JSON value reconstructs from signed
 `d9a500c` originals; all other fields, identities, failed evidence, file owners
 and modes are preserved. Publisher packages, IDs, map, selections, services
-and Git history are unchanged. Native quality, signed publication and exact
-stage cleanup remain pending until their observed acceptance.
+and Git history are unchanged. All 20 original real-file regressions and
+unchanged second-pass formatting pass. Signed `26c7060` has complete
+6,293-object remote tree and twenty full changed-blob readback; the 20
+hash/mode-qualified staging files and exact empty stage are absent. Existing
+foreign evidence, central choices and consumed Manager recovery are preserved.
 The older public URL-token sanitization is not proved credential rotation/
 revocation or authorized historical rewriting.
 
