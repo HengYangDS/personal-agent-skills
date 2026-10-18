@@ -29,37 +29,36 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 14:54 UTC. The same eight-outcome Goal
-is active with the 18 October input boundary. The new English README task
-removes repeated delivery narratives while preserving native operations and
-evidence; original no-prune Git maintenance closes a concrete disk burden.
-Current warm-consumer controls, MCP management/permission and owner-delivery
-gaps remain unfinished. This batch has signed full remote readback and exact
-temporary cleanup. The changed ETHOS installation result now has complete
-native-custody readback, qualified only at its exact `67ce03fb7` source.
-Fleet's changed pipx, Otty and Stats batch now has complete public-result and
-exact-root cleanup acceptance. Fourteen further historical capture collections
-now reference their complete signed and remote-reverified Git originals, removing
-54,377,595 working-tree bytes while preserving every other recorded value.
-This is maintenance progress, not new GUI or capability acceptance. The new six-slide
-editable management brief now has complete frozen-source, native package/layout,
-full-render and refusal-control acceptance. Signed `9c03511` has complete
-6,295-entry remote-tree and three changed-blob readback; every original archive
-member and mode matches. Its 21 qualified temporary files, exact module symlink
-and two empty build directories are removed; the human output stays intact.
-MCP's terminal handoff retracts its earlier App-restart
-advice: original stop/control refusals stay preserved, and no restart is arranged.
-Accept changed native deliveries once. Unchanged
-failed routes stay closed; no scheduler, new manager, controller, vendor patch
-or model change follows from this review.
+The latest safe-boundary review was at 15:55 UTC. The same eight-outcome Goal
+is active with the 18 October input boundary. The English README, Chinese
+HTML/PDF reference and six-slide editable management brief are useful delivered
+tasks with their exact evidence and limits below. Signed source `80b07e7` closes
+the presentation publication and temporary cleanup; the human output remains.
+Native no-prune Git maintenance and forward-only capture compaction reduce
+concrete storage burden without discarding originals, history or recovery.
+
+The [changed-state checkpoint](agents-installed-2026-09-30.json#native_20261018_Manager_changed_state_and_MEMORY_signed_public_handoff)
+records one original background Manager followthrough after it was found stopped.
+Search was restored; full detail still could not open. Complete native Hindsight
+reads and all central choices remain equal. MEMORY's new signed local source
+`8e64533e` supplies complete public handoff bytes for one source-attributed
+four-paragraph page/browser journey; its seven mandatory tasks remain open.
+ETHOS's earlier installation acceptance stays at its exact `67ce03fb7` source;
+the current owner is handing unfinished development to its existing Claude owner.
+Commentary does not qualify later source landing, proof or distribution.
+Warm-consumer controls and MCP GUI/permission/lifecycle remain unfinished.
+MCP's terminal handoff retracts App-restart advice; no restart is arranged.
+Accept changed native deliveries once. Unchanged failed routes stay closed;
+no scheduler, new manager, controller, vendor patch or model change follows.
 
 ## Facts
 
-At 09:50 UTC on 18 October, the installed original `manage-skills` resolver
-and its stamped CLI revalidated `repo status`, `agents list` and
-`skills list --json` against the physical package root. The public
-[current checkpoint receipt](agents-installed-2026-09-30.json#native_20261018_progress_compaction_and_changed_peer_acceptance)
-records the observation. Dated source/task evidence is not universal current
+At the 15:42 UTC postflight on 18 October, the installed original `manage-skills`
+resolver and its stamped CLI revalidated `repo status` and `skills list --json`
+against the physical package root. This continuation's complete native reread,
+including `agents list`, confirms the same IDs, source and selections. The public
+[changed-state receipt](agents-installed-2026-09-30.json#native_20261018_Manager_changed_state_and_MEMORY_signed_public_handoff)
+records both observations. Dated source/task evidence is not universal current
 publisher currency or all-Agent acceptance.
 
 | Subject                             | Observed state                                                                                                                                                            | Acceptance boundary                                                                                                                                                 |
@@ -252,6 +251,17 @@ The later original Computer Use App selector returned
 `-10005: timeoutReached` without a GUI action, launch or restart. This preserves
 an unavailable native-control observation, not a new missing-source diagnosis
 or permission to repeat the same selector or bypass it.
+
+After original Computer Use found Manager not running, Fleet released shared
+GUI control for one changed-state background followthrough. The original App
+opened without foreground takeover; native search found Hindsight. A current
+palette attempt made no panel, and one exact title-only click refused
+`-10005: noWindowsAvailable`. The search was restored to empty on the same
+`tauri://localhost/my-skills` grid, without deployment or configuration changes.
+Fleet again owns GUI control; Manager stays running. Complete central/Codex/Claude
+Hindsight reads remain 82,037 bytes and byte-equal. This is restored-view and
+source preservation, not complete detail or warm lifecycle acceptance; no
+unchanged controls, daemon start, App quit or retry loop follows.
 
 Hermes requires exact selected profile-relative refs plus preserved native extras
 through its original complete-state writer; direct central paths/caches can
@@ -446,6 +456,18 @@ This thread's knowledge-page reader cannot find that bank-specific page;
 the refusal does not prove the page is absent from its owning bank. MEMORY
 source still has no remote. The shared maintenance window is now released;
 Fleet owns exact old Ollama recovery cleanup, with no competing writer here.
+
+The [new Publisher-decisions public handoff](agents-installed-2026-09-30.json#native_20261018_Manager_changed_state_and_MEMORY_signed_public_handoff)
+is independently accepted only as complete public source bytes and a valid local
+signature at canonical Agent Memory `8e64533e`. The original owner reports one
+four-paragraph source-attributed synthesis, native operation
+`1d1e88a7-9309-4083-9442-e0c2d21b0615`, 38.383 native/40.588 caller seconds,
+596 words/4,670 characters, and four exact fact/chunk/document plus
+Content/Configuration/History/Errors journeys. Original failures and observer
+refusals remain with that owner; its private runtime/browser/body receipts were
+not independently read here. Source/model/provider/budgets/cadence are reported
+unchanged; owned callers/tab are reported absent. Agent Memory has no remote,
+so this is local source commitment, not remote publication or seven-task closure.
 
 Remaining: all-page/future-cron reliability, frozen 556 spans, 517 pending
 derived candidates, 548 failure markers, earlier RED/raw-ID recovery,
