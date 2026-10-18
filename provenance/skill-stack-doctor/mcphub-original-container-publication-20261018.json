@@ -1,0 +1,125 @@
+{
+  "at_utc": "2026-10-18T01:38:10.199409+00:00",
+  "record_type": "Current original-image publication and native byte-safe readback, not another progress owner",
+  "source_commit": "922e1dad9ee2fc00e89d3441f18cf8ee34386296",
+  "signature": "Verified G using existing SSH maintainer key",
+  "remote": "https://github.com/HengYangDS/personal-agent-skills",
+  "remote_main_and_complete_tree_equal": true,
+  "remote_tree_entries": 6279,
+  "affected_complete_blobs": {
+    "README.md": {
+      "bytes": 62601,
+      "sha256": "0c10ccc40f003965883415ec1cebd153c4dc7237595262bc77c36703916b48ce",
+      "git_blob": "1553b010d9002f006a61d725dc4f0933536dcb26",
+      "full_remote_equal": true
+    },
+    "provenance/agents-installed-2026-09-30.md": {
+      "bytes": 53347,
+      "sha256": "56c5130e1b9f63c35d55665c61ecf558fb28e87247f5c5e69926ae332b60a0ab",
+      "git_blob": "dda8bb7242c0e56b1ce62526248639f1ef529a00",
+      "full_remote_equal": true
+    },
+    "provenance/agents-installed-2026-09-30.json": {
+      "bytes": 73433837,
+      "sha256": "ce630158d77f607c2728ea6a5b384d5e4330cba1d9f7f681317890d24c66f01d",
+      "git_blob": "4a6d3669a6d2637b5135ccbbb3e96bc7ceb1df4b",
+      "full_remote_equal": true
+    },
+    "provenance/skill-stack-doctor/mcphub-original-container-20261018-public-evidence.tar.gz": {
+      "bytes": 3471212,
+      "sha256": "5309588fb9f2deb2dd5d0133f066967f1b2057daf970547d5d8f13fded644edc",
+      "git_blob": "55fa2c187ead2d5e49a0bb77e455b1b98abba93b",
+      "full_remote_equal": true
+    }
+  },
+  "native_transport": {
+    "SSH": "One BatchMode attempt refused; no unchanged retry or authentication prompt",
+    "HTTPS": "Original gh credential helper, existing keyring consumer, process-only Git option; no secret extraction or stored configuration change"
+  },
+  "raw_response_failure": {
+    "native_exit_code": 0,
+    "method": "Original gh contents raw media response",
+    "bytes": 73433226,
+    "sha256": "1b8112e834d9abe1769a1e31025328536f097c78c6730a430355a7eb9cb3c28c",
+    "actual_difference": "Control-character display normalization inside four historical JSON string fields; regular-file capture unchanged, not truncation",
+    "failed_original": "provenance/skill-stack-doctor/mcphub-original-container-raw-readback-20261018.patch.gz",
+    "failed_archive_bytes": 86829,
+    "failed_archive_sha256": "5a6dd48f021e851812a9ed7d525afb1589ad0394056353ebc7b4ff60574d2ad7",
+    "correction": "Original Git blob API .content base64 response decoded in caller memory; exact whole blob bytes and Git object hashes verified",
+    "no_vendor_patch": true,
+    "no_original_rewrite": true,
+    "representation": "Lossless original native unified delta against immutable Git baseline, not a shortened original",
+    "baseline_commit": "922e1dad9ee2fc00e89d3441f18cf8ee34386296",
+    "baseline_path": "provenance/agents-installed-2026-09-30.json",
+    "baseline_blob": "4a6d3669a6d2637b5135ccbbb3e96bc7ceb1df4b",
+    "delta_uncompressed_bytes": 550131,
+    "native_reconstruction": "Original /usr/bin/diff -a -U 0; original git apply --check and apply --unidiff-zero in exact owned fixture; full result equality and SHA256 verified",
+    "superseded_full_copy_bytes_removed": 27656132,
+    "reconstruction_fixture_root_absent": true,
+    "reconstruction_fixture_original": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mcphub-readback-delta-20261018/agents-installed-2026-09-30.json",
+      "inode": 3599513744,
+      "mode": 420,
+      "bytes": 73433226,
+      "sha256": "1b8112e834d9abe1769a1e31025328536f097c78c6730a430355a7eb9cb3c28c"
+    }
+  },
+  "readback_housekeeping": {
+    "exact_stage": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mcphub-publication-readback-20261018",
+    "stage_inode": 3598939460,
+    "parent_inode": 3212766736,
+    "files": {
+      "remote-inventory-base64.txt": {
+        "inode": 3599299083,
+        "mode": 420,
+        "bytes": 99543649,
+        "sha256": "49c1126afc7e672d44b826e585ce6478193634a8b07b3b74e84bdca9992657d1"
+      },
+      "remote-errors.txt": {
+        "inode": 3598939461,
+        "mode": 420,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "remote-inventory.json": {
+        "inode": 3598939462,
+        "mode": 420,
+        "bytes": 73433226,
+        "sha256": "1b8112e834d9abe1769a1e31025328536f097c78c6730a430355a7eb9cb3c28c"
+      },
+      "remote-archive-base64.txt": {
+        "inode": 3599342801,
+        "mode": 420,
+        "bytes": 4705424,
+        "sha256": "0e1b069c53d5763d35a08ffb4c91a7ad63eba6310be5be71b80feecc30384593"
+      }
+    },
+    "durable_failed_original": "provenance/skill-stack-doctor/mcphub-original-container-raw-readback-20261018.patch.gz",
+    "preserved_sibling": "skills-manager-1421-native-pilot-20261017",
+    "root_absent": true,
+    "regular_files_removed": 4,
+    "logical_regular_bytes_removed": 177682299,
+    "parent_and_recovery_sibling_preserved": true
+  },
+  "evidence_reference_cleanup": {
+    "original_index_bytes": 73433837,
+    "current_index_bytes": 1476388,
+    "active_index_bytes_removed": 71957449,
+    "top_level_record_IDs_preserved": 185,
+    "unchanged_other_records": 175,
+    "large_historical_records_referenced": 10,
+    "immutable_complete_original": "922e1dad9ee2fc00e89d3441f18cf8ee34386296:provenance/agents-installed-2026-09-30.json",
+    "validation": "All ten exact JSON pointers and compact sorted-record SHA256 values recover the complete original objects. All other records are equal. Original source commit/blob was fully read back from GitHub before replacement.",
+    "actual_input_consumer": "No repository code/configuration consumes this evidence index; source lineage and Markdown links retain the same filename and top-level IDs.",
+    "publisher_Skill_files_changed": 0,
+    "native_library_or_configuration_effect": "None",
+    "existing_formatter_check": "deno task check passed; unchanged formatter and 20 accepted regressions reused",
+    "no_parallel_ledger_or_new_resolver": true
+  },
+  "unproved": [
+    "Current Manager Hindsight complete-detail GUI while Mac is locked",
+    "Whole eight-outcome goal and current warm-consumer/task/peer terminal acceptance"
+  ],
+  "owner": "Existing personal-agent-skills source/provenance owner",
+  "next_action": "This source publication, complete remote readback and exact readback cleanup are accepted; current progress stays in the existing consumer inventory. Do not create a recursive closure receipt."
+}

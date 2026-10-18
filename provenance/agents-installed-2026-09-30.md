@@ -89,6 +89,25 @@ new runtime hides this result. Original CUA currently refuses window reads
 because the Mac is locked. This is a new execution blocker, not evidence that
 Hindsight detail is missing; one unlock request was sent and other work continues.
 
+The original-image decision is signed and published at `922e1dad`; all 6,279
+remote tree objects and four changed complete blobs equal the local source.
+One SSH attempt refused, so the existing original `gh` credential consumer
+published through process-only HTTPS configuration without copying secrets or
+changing remotes. Raw API output normalized control characters in earlier
+evidence; the original Git blob's base64 operation proved the exact bytes.
+The [publication and cleanup receipt](skill-stack-doctor/mcphub-original-container-publication-20261018.json)
+retains that failed original as a lossless native delta against the immutable
+source, with complete reconstruction and both exact scratch-root removals.
+
+The historical JSON index had grown to 73,433,837 bytes because whole command
+outputs, remote trees and prior snapshots were repeatedly embedded. Ten large
+historical records now reference their complete signed `922e1dad` Git originals
+by exact path, JSON pointer and record hash. Every original field and failed
+receipt remains recoverable; all other records and all 185 top-level identities
+are unchanged. This repairs evidence-storage overhead, not a Skill capability,
+GUI or warm-consumer result. New evidence remains with its existing subject;
+do not re-embed full predecessor snapshots to prove closure.
+
 ## Facts
 
 At 00:08-00:30 UTC on 18 October, the original `manage-skills` resolver,
