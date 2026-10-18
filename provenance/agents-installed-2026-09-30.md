@@ -220,7 +220,15 @@ OMX 0.21.17 publication and lifecycle retain their dated acceptance. Current
 0.21.18 source/cache equality, isolated full-read/withdrawal/refusal/restoration
 and exact fixture/reader cleanup pass in the
 [changed native receipt](oh-my-codex/omx-02118-native-plugin-20261018.json).
-Its signed publication/readback remains pending. Preserve failed transports and fixed-source read reuse; do
+Signed source `aacf9d6` is now published: all 6,289 remote tree objects and four
+changed complete blobs match, with the forge signature verified. The
+[publication receipt](oh-my-codex/omx-02118-publication-20261018.json) records the
+exact readback and retired scratch. Root also verified all 3,784 installed
+publisher files and 68 complete Fleet evidence-archive members, without
+reinstalling the already-current native cache. The later exact cleanup receipt
+supersedes the immutable runtime receipt's pending flag; neither is rewritten.
+All 628 test objects and owned readers are retired; the Manager recovery stays.
+Preserve failed transports and fixed-source read reuse; do
 not repeat the accepted Manager upgrade or unchanged README fetch. Current
 OMX model benefit, hook execution and warm-consumer lifecycle remain distinct
 unproved requirements, not another source inventory.
