@@ -57,6 +57,16 @@ adopter closeout. MEMORY's source-faithful successor remains accepted only at
 its small tested scope; the changed ordering improvement does not close model
 queue timeout, raw-ID history or whole-page lifecycle.
 
+The later three-package Fleet batch is now independently accepted in the
+[existing consumer evidence](agents-installed-2026-09-30.json#native_20261018_three_stable_owner_independent_acceptance):
+mise 2026.10.13, OMP 18.12.1 and pkgconf 3.0.9 match their original Brew stable
+owners and CLI versions. All 47 selected installed file hashes, declared native
+mode deltas, 11 link targets and 50 complete source-archive members match.
+The 22 exact retired paths remain absent and two foreign sibling inodes remain
+unchanged. Native recipe tests and earlier caller failures are retained, not
+replayed. OMP advisor/workflow compatibility, physical reclaimed bytes and
+RepoWise freshness or actual Hermes model use remain unproved.
+
 Manager's original background coordinate input still refuses with
 `noWindowsAvailable`. Its aggregate list-row click again selected a deployment
 toggle rather than opening Hindsight detail. Original same-ID dry-run/deploy
@@ -392,6 +402,9 @@ current original-stable comparison, complete source preservation, exact
 consumer task/refusal/recovery and cleanup. The changed 18 October receipt reports
 seven original stable upgrades and exact cleanup; Root independently verified
 the installed versions above, not every reclaimed byte or risk assertion.
+The later three-package batch above additionally closes its selected installed
+file/link and exact cleanup acceptance; it does not qualify every host item or
+OMP advisor use. Source-lock advisory and scanner limits remain explicit.
 Retain simdutf 9.3.0/9.3.1 for its unknown Node holders and native cleanup
 coupling. RepoWise's 473.906-second dry-run completed without changing state;
 `generate --page ... --cascade none` remains unqualified because it can reuse a
