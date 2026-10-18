@@ -41,8 +41,13 @@ Fleet's changed pipx, Otty and Stats batch now has complete public-result and
 exact-root cleanup acceptance. Fourteen further historical capture collections
 now reference their complete signed and remote-reverified Git originals, removing
 54,377,595 working-tree bytes while preserving every other recorded value.
-This is maintenance progress, not new GUI or capability acceptance. Accept changed
-native deliveries once. Unchanged
+This is maintenance progress, not new GUI or capability acceptance. The new six-slide
+editable management brief now has complete frozen-source, native package/layout,
+full-render and refusal-control acceptance. Its full public originals are verified
+in one archive; signed publication and archive-qualified temporary cleanup remain
+this batch's exit condition. MCP's terminal handoff retracts its earlier App-restart
+advice: original stop/control refusals stay preserved, and no restart is arranged.
+Accept changed native deliveries once. Unchanged
 failed routes stay closed; no scheduler, new manager, controller, vendor patch
 or model change follows from this review.
 
@@ -192,6 +197,22 @@ checks and original native selected-writing filtering pass. Historical detail
 remains in its signed full predecessor. This is one maintained-document task,
 not cold-user readability, broad triggering or measured model superiority.
 
+The [native presentation task](agents-installed-2026-09-30.json#native_20261018_native_presentation_task_and_MCP_owner_acceptance)
+adds a six-slide editable English management brief of the frozen `a70e6e0` progress
+source. The original bundled Presentations Skill and Artifact Tool retain four
+native tables on slides 2, 3, 4 and 6, with pinned source citations in every note.
+All six final slides were individually inspected; original package/layout/font
+policy and first-party import checks pass with zero findings or warnings. Original
+overwrite and missing-candidate controls refuse without changing the output.
+The first caller omitted `RUNTIME_NODE_MODULES`; its unchanged complete draft and
+failure remain in the [complete public archive](skill-stack-doctor/native-presentation-task-20261018.zip).
+The corrected supported environment produced identical final bytes: 38,960 bytes,
+SHA256 `ce7d0ef84b1e1da4db402a7e4efe2ab1c39b287eb4cdec786c8880b5bf3efe36`.
+All 27 archive members, full bytes and original modes match. This closes one real
+presentation task, not PowerPoint/Google Slides GUI, broad triggering or warm
+consumer acceptance. Publication and exact temporary cleanup remain this batch's
+exit condition; the human PPTX is retained under `build/artifacts/`.
+
 Owner/next action: Root and the actual permitted consumer complete one genuinely
 unfinished task only after a materially changed prerequisite. Bind complete
 inputs, native HOME/cwd, current selected model/provider/effort, permissions,
@@ -330,14 +351,20 @@ config/index writer. MEMORY owns Semantica's source/result/lifecycle work.
 The human's new exact REA/Codebase restart authorization and Fleet handoff name
 `[专题] MCP` as the sole lifecycle writer. Root does not restart those services.
 The original single-service stop was refused by ten connected clients. A later
-direct human answer in the MCP conversation permits a brief ChatGPT/Codex App
-restart for this exact transition; that authority belongs only to the sole MCP
-writer, not Root or a host/IDE/MCPorter restart. Its original Computer Use route
-then refused control of the Codex host App, so no restart or current-version
-connection acceptance occurred. Preserve that changed authorization and tool
-refusal, old readers and required recovery; a supported native restart and exact
-post-restart checks remain unfinished. No strong kill, private app-server,
-anonymous channel or cache reset bypass follows. Reopen unified-GUI
+direct human answer broadened restart authorization in that conversation, but
+the original Computer Use route refused control of its own Codex host App.
+The owner's subsequent native final explicitly retracts its earlier Quit/reopen
+advice; no App restart, strong kill or unchanged retry is now arranged. Root
+completely parsed the 331,851-byte public terminal receipt, verified its exact
+final plan bytes/mode/owner and removed-candidate absence, and accepts only
+refusal, preservation and documentary cleanup. The
+[changed owner acceptance](agents-installed-2026-09-30.json#native_20261018_native_presentation_task_and_MCP_owner_acceptance)
+does not qualify private-store equality or replay the lifecycle operations.
+REA stays disabled; its old binding's exit, Codebase's retained caller loading
+0.12.1, all reader refresh and recovery release remain unproved. Preserve old
+readers and consumed recovery until the sole owner has a changed effective native
+single-service path. No private app-server, anonymous channel or cache-reset
+bypass follows. Reopen unified-GUI
 selection only for changed supported isolation/supply/takeover or an explicitly
 available licensed alternative that passes the same declared journey.
 
