@@ -71,6 +71,13 @@ Do not equate installation with running activation, repeat the locked selector,
 manually copy the bridge, kill the App or start a second instance. The supplied
 complete public archive retains the tested source, outputs and caller failures.
 
+Signed `1fc9e25` has exact remote-ref/signature, all 6,296 tree entries and four
+changed complete blobs verified, including every one of the 177 archive members
+and its original mode. After that custody check, 188 exact owned files and 45
+directories (2,777,860 file bytes) were removed no-follow. Only consumed
+`native-recovery` remains in the batch; the prior 1.42.0 recovery is unchanged.
+This closes publication and temporary residue, not running activation or GUI.
+
 ## Facts
 
 At the 15:42 UTC postflight on 18 October, the installed original `manage-skills`
