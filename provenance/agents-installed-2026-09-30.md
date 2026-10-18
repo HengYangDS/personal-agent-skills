@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest activity-bound retrospective was at 10:54 UTC. The root causes of
+The latest activity-bound retrospective was at 11:51 UTC. The root causes of
 unfinished work are unsupported warm-consumer controls, failed actual-task
 prerequisites, unqualified MCP management/permission boundaries and outstanding
 owner deliveries. Advance one changed acceptance batch, finish its publication
@@ -139,6 +139,12 @@ embedded native font image, not searchable PDF text; HTML and JSON retain the
 exact Unicode description. The failed first-font PDF remains in the same
 subject archive. This qualifies one actual Chinese reference/PDF task, not
 all-package usefulness, reliable triggering or a new management authority.
+
+Signed source `298ef6d` and its four changed complete remote blobs match;
+all 6,293 remote tree entries agree with the source. Exact cleanup removed
+68 qualified render previews and nine archived duplicate inputs/receipts,
+leaving the human HTML/PDF and complete signed archive. Publisher packages,
+IDs, bindings, selections and consumed Manager recovery remain unchanged.
 
 Selected Chinese editing preserved declared facts and qualifications. Archify,
 Fireworks, HumanLayer show-me, Matt Pocock domain-modeling, bilingual Humanizer,
@@ -273,6 +279,21 @@ result, not Hermes model use, complete-tail retrieval or lifecycle acceptance.
 The earlier 707-second cost
 plan writes derived cache/episode state; `Writes no wiki` never meant no writes.
 Do not rerun refresh, replay health or restore a private database to hide effects.
+
+The [changed original Junie result](agents-installed-2026-09-30.json#native_20261018_Junie_actual_module_result_acceptance)
+is accepted through its complete 528,590-byte public receipt, not a repeated
+IDE request. Its actual `jetbrains_air_ide/execute_tool` call runs
+`get_project_modules --projectPath /Users/yheng/projects/ethos` and returns
+`ethos`, `quality-sample` and `gyp-next`, all `PYTHON_MODULE`. The original
+task completes in 39.131 caller seconds within its 150-second boundary;
+native task duration is 29.383 seconds, not a measured performance saving.
+The two earlier supplied `aigw-cli/build/evidence` paths are absent and their
+custody is unproved. The retained native receipt identifies the real session,
+task and single tool step. A prior `/mcp` zero-tool response did not establish
+transport failure: the original task attachment connected the IDE tool.
+This closes one useful native module read; selected models/permissions,
+private originals, whole IDE/MCP lifecycle and MEMORY's requested result retain
+their separate boundaries.
 
 REA's current retained Codex connection reports version/catalog mismatch and
 `mcp_server_restart_required`, despite complete installed-source parity in
