@@ -212,9 +212,13 @@ retains complete public originals separately from the summary. A distinct native
 app-server reader timed out during initialization, so this batch has zero RPC
 package-read or refusal passes. Its exact owned child is absent. Natural Skill
 selection, paid task outcomes, complete descriptions and warm-session adoption
-remain unproved. Original quality gates, publication/readback and exact generated-
-state cleanup are still required to close this batch; generated native stores
-remain metadata-only, not evidence-archive inputs.
+remain unproved. Original fix/check, unchanged second pass, 20 spacing regressions
+and twelve messaging regressions pass. Signed `8757632` is published with all
+6,292 remote tree objects and four changed blobs equal. All 31 exact temporary
+files and their empty stage are removed: 1,093,068 public duplicate bytes and
+28,781,496 metadata-only generated-store bytes. The existing parent, foreign
+sibling and consumed Manager recovery remain. This closes the catalog evidence
+and housekeeping batch, not the remaining model or warm-consumer outcomes.
 
 ## Facts
 
