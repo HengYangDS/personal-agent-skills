@@ -7,255 +7,78 @@ The eight outcome groups in [Next actions](#next-actions) retain the full scope.
 
 ## Current checkpoint
 
-The 17 October 14:36 UTC closeout review keeps the whole goal active and separates source
-delivery from everyday consumer reliability. The human's ToolHive retirement
-overrides the stale primary clause in the persisted native goal. The approved
-official Homebrew Manager upgrade is now active: App, original App-published CLI
-and version stamp all report 1.42.1. All 262 package IDs, 2,763 complete regular
-files, one package-internal symlink, package root modes and owner/group agree
-with the complete pre-upgrade capture. These are accepted source/installation
-boundaries, not universal publisher currency, useful triggering or warm-Agent
-acceptance. The 75 maintained-package/744-file source comparison remains the
-separately dated accepted source boundary.
-The complete chronological predecessor remains in
-[existing signed Git history](https://github.com/HengYangDS/personal-agent-skills/blob/3deee46667a287c0593bc1bcee2d7b9ec371389a/provenance/agents-installed-2026-09-30.md).
-Full inputs, originals, failures and qualified acceptance remain with the linked
-receipts; their historical observations are not present-tense inventory.
+The 18 October bounded execution keeps the same eight outcomes and one progress
+owner. Every batch must change an accepted source, consumer effect or exact
+closeout state. Reuse complete accepted inputs; do not repeat unchanged failed
+routes, closed model trials, the accepted Manager upgrade or long RepoWise
+refreshes. A missing native GUI or consumer operation holds that dependent
+acceptance, not independent work.
 
-The latest closed native batch installed the human-approved original Homebrew
-Muse and Helmfile releases. Complete binaries equal the original candidates;
-Muse's Meta signature and Helmfile's offline selected-release/refusal journey
-passed. No Kubernetes connection or model task was inferred. Grype matches
-fell from 21 to one without a new advisory ID. The complete Govulncheck output
-has 385 records and fifteen GO-2026-5932 findings, including seven OpenPGP
-wildcard-symbol reports. Muse scanners identify no embedded components, so
-advisory completeness remains unproved. The approved risks remain disclosed.
+The original Homebrew Skills Manager App and stamped CLI are 1.42.1. Its
+matched upgrade, complete 262-package preservation, native fixture lifecycle,
+signed publication and exact cleanup retain their accepted scope in the
+[existing upgrade receipt](agents-installed-2026-09-30.json#native_20261017_Manager_1421_original_upgrade_and_actual_acceptance).
+That is not universal publisher currency, model benefit or warm-UI acceptance.
+The complete preceding checkpoint remains in
+[signed Git history](https://github.com/HengYangDS/personal-agent-skills/blob/65fe7122d3916516cad54af73d7911aa51b1866a/provenance/agents-installed-2026-09-30.md).
 
-That batch retired 124 qualified scratch files, 18 subdirectories and the exact
-owned root, releasing 780,756,669 regular bytes. The root
-`build/runtime/work/20261017-muse-native-consumer` is independently absent.
-All 121 complete public originals remain in the
-[existing native receipt](agents-installed-2026-09-30.json#native_20261017_original_Muse_and_current_import_source_convergence).
-Homebrew predecessor recovery remains bound to its unfinished consumer
-transition and 18 October review. A review date is not deletion authority.
+The current native resolver reports 262 IDs and 693 explicit pairs across 16
+consumers. Preserve Claude's withdrawn `design-sync` and `release-notes`, Hermes'
+three manual-only withdrawals, Junie/Qoder's `i-have-adhd` withdrawal and the
+human's `humanizer-2` deletion. The original recovery map already records these
+choices; they are not uniform-distribution gaps. Native owners and intentionally
+unused Qwen/Cursor remain unchanged. Original no-prompt GitHub readback confirms
+source preimage `65fe7122d3916516cad54af73d7911aa51b1866a` is the remote main;
+the preceding authentication failure is historical, not a current publish hold.
 
-This changed batch started from signed, clean source
-`a0546107b7d89627ac06c456962e1be85a429ab6` and central preimage
-`78b317a91530670619fb776d6a1e68907b07e432`. The corrected central commit
-`89b85d6c2f245ecd653aa4e90b37932209168d9e` is signed and clean; original
-no-prompt GitHub reads confirm its remote main, full tree and complete changed
-blob equal local. Source publication is accepted at that earlier batch's exact
-scope, not inferred from a stale tracking ref.
-The preceding TLS/EOF failures and deadline remain historical failed evidence,
-not present publication status. Claude's earlier central commit updates
-open-code-review to v1.13.1 and manage-skills' source pin to v1.42.1. The source
-pin did not itself upgrade the App; this batch separately qualified and applied
-the official Homebrew upgrade and the original background App restart.
+One stale `skill-stack-doctor` clause treated retired SkillsGate operations as
+pending qualification. The owning complete entry now respects the human's
+retirement choice; all remaining instructions are unchanged. The original
+same-ID fixture updated and read the full 18,306-byte candidate, then refused
+the exact withdrawn path, restored the candidate and rolled back all old bytes
+on the same Codex 0.163.0 connection. The foreign sibling survived. This is a
+native reader/lifecycle correction, not model advantage or warm-session adoption.
+The [source/lifecycle receipt](skill-stack-doctor/retired-owner-reference-20261018.json)
+retains full outputs and the schema-caller correction. Signed publication and
+live native promotion are completed separately before this batch is delivered.
 
-The original 1.42.0 CLI completed one isolated five-file domain-modeling journey:
-install, full read, withdrawal/refusal, native reindex and exact restoration,
-with the foreign sibling preserved. The post-withdrawal legacy sync preview reoffers
-the pair because its exclusion is not persisted in active-preset toggle data.
-Actual resync after withdrawal and App startup were not executed. A caller
-assertion misread the dry-run schema and its shell continued into the already
-qualified fixture-only withdrawal; this is preserved as a caller failure, not
-a vendor failure. The [existing receipt](agents-installed-2026-09-30.json#native_20261017_Manager_1421_baseline_and_full_retrospective)
-retains every complete native baseline output and these qualifications.
+Root verified Fleet's installed Obscura 0.2.5, OMP 18.12.0, pipx 1.18.2,
+PlantUML 1.2026.9, simdutf 9.3.2, Starship 1.27.0 and ty 0.0.89 through their
+native installation owners. Fleet owns the candidate/risk/cleanup receipt;
+reported reclaimed bytes and model benefit are not independently inferred here.
+Its changed OMP complete-reader receipt covers ten entries and three references,
+plus refusal of withdrawn memory paths; actual triggering and warm sessions
+remain separate. ETHOS now owns installed-product task `3.2`, not stale `1.5`;
+its retained-carrier lifecycle is scoped evidence, not current-supply or whole
+adopter closeout. MEMORY's source-faithful successor remains accepted only at
+its small tested scope; the changed ordering improvement does not close model
+queue timeout, raw-ID history or whole-page lifecycle.
 
-The human explicitly approved the disclosed risk and matched isolated
-qualification, also relayed by Claude under `mgr1421-risk-20261017`. Original
-1.42.1 passed the same complete five-file journey and the installed App-shipped
-CLI passed independently: withdrawal survived native reindex and actual sync,
-supporting-file update and exact same-ID rollback worked, the removal guard
-held, and the foreign sibling survived. This improves the observed 1.42.0
-withdrawal-reindex behavior without claiming universal lifecycle reliability.
-Official supply digest, strict signature and Gatekeeper acceptance passed.
-The original App quit normally and restarted in the background; old PID 958
-was absent and PID 6436 started at 16:37:10 local time. No manual bridge swap,
-vendor patch, forced termination or user-session restart was used.
+Manager's original background coordinate input still refuses with
+`noWindowsAvailable`. Its aggregate list-row click again selected a deployment
+toggle rather than opening Hindsight detail. Original same-ID dry-run/deploy
+immediately restored Claude's selection, full source and all 693 pairs. The
+recreated link inode and mistake remain evidence, not a planned refusal test.
+Empty search and the original grid view are restored; no more aggregate clicks,
+new GUI daemon, vendor patch, foreground takeover or user-session restart follow.
+Hindsight GUI detail remains unproved. The consumed `native-recovery` sibling
+remains bound to this unfinished transition; its review date is not deletion
+authority.
 
-The same Rust/npm locks still yield 22 Rust matches/21 advisory IDs and two
-production frontend packages/12 advisory IDs. The known sets are unchanged,
-not fixed. Binary scanning does not enumerate every embedded dependency;
-approved residual risks remain disclosed rather than relabelled safe.
-
-Startup backfill registered nine already-existing Mem0 target paths, increasing
-explicit pairs from 688 to 697 and selected consumers from 15 to 16. Eight
-captured literal links moved from native source to central; Pi's pre-restart
-literal was not captured. The native source binding and complete 3,804-byte
-entry remain unchanged and all ten selected aliases read the same full source.
-The existing recovery map now records those Manager pairs and preserves the
-superseded native-direct snapshots as history; it does not instruct recovery
-to recreate competing active links. Other 261 package records and unrelated
-recovery data are preserved. This is native adoption, not nine new human
-deployment choices, source ownership takeover or warm-session refresh.
-The preserved shared `.agents` Mem0 reference still points directly to its native
-source. Its stale recovery-only snapshot now names the complete current entry
-and source revision while retaining every predecessor; no source, service,
-setting or literal reference was changed. Native automatic backup committed both
-map deltas before the manual-record step; neither backup identity was rewritten.
-
-A list-card aggregate click accidentally withdrew Hindsight from Claude.
-Original same-ID dry-run/deploy immediately restored its full package, modes,
-selection and literal target; the recreated link has a different inode. This
-mistake is retained in the receipt, not counted as a planned refusal test.
-The original grid, empty search and multi-select-off view were restored.
-Precise background coordinate input still returned `noWindowsAvailable`.
-Current 1.42.1 full-detail rendering remains unverified; no unchanged retry,
-foreground takeover or another restart follows. The
-[existing upgrade receipt](agents-installed-2026-09-30.json#native_20261017_Manager_1421_original_upgrade_and_actual_acceptance)
-owns complete native outputs, failures, risk and recovery/cleanup boundaries.
-
-Signed upgrade evidence `24857d554a5b323d6d146bc9f604498e920dcd29` was
-published through the existing native Git owner. Independent complete remote
-tree and full JSON/Markdown blob reads agree byte-for-byte. Native central
-automatic backup `c4445b33b45a989dddfe989f8b1e0d7f55c31afa` likewise has
-complete tree and 575,971-byte map acceptance; its device-local unsigned
-history is preserved rather than rewritten. Exact no-follow cleanup retired
-857 files and 1,034 directories, releasing 164,180,827 regular bytes. Every
-retired path is absent and all 262 package paths/bytes/modes are unchanged. Only
-`native-recovery` remains in the pilot root for the named unfinished GUI/native-
-reference transition, with its existing 18 October review and release condition.
-This retained recovery is not discarded to claim whole-goal closure.
-
-The changed installed Muse 1.4.10 reader completed one original no-model MSP
-qualification at 07:19 UTC. Its memory-only host advertised 85,301 full output
-bytes but delivered a 65,536-byte truncated agent-message view; original
-`session/read`, `view/page` and `item/readOutput` each refused with
-`methodNotFound`. Unknown Skill selection correctly refused `skillNotFound`.
-The native echo turn completed, while two blocking reminder children failed
-because echo does not support base instructions. Neither result qualifies a
-useful model task, complete output retrieval or running-App rule loading.
-All 22 complete public captures, including the corrected initialization caller
-failure, remain in the [existing receipt](agents-installed-2026-09-30.json#native_20261017_Muse_1410_complete_reader_qualification).
-Both owned processes are terminal and absent. All 22 manifest-qualified scratch
-files and the schema subdirectory were retired after complete preservation,
-releasing 1,099,138 regular bytes. The exact owned root is absent; its parent
-and complete publisher source are unchanged.
-Do not repeat this unchanged refusal, shorten publisher content or inspect
-private logs. Reopen only for a materially changed supported original reader.
-
-The 07:45 UTC retrospective closed one confirmed recovery-description residue:
-`deployment-targets.json.count_boundary` now describes 262 IDs and 688 explicit
-pairs, replacing obsolete 277/686 prose. All 262 complete recovery identities,
-source syntax, tags, presets, physical names and consumer sets agree with the
-original native resolver. Every other complete JSON field, publisher package,
-selection, file inode, mode and owner/group is preserved. The explicit push saw
-a remote CAS conflict because the same signed commit was already remote; no
-force or unchanged retry was used. Independent original GitHub commit, full
-tree and 564,083-byte Git-blob reads accepted the published correction.
-The [existing receipt](agents-installed-2026-09-30.json#native_20261017_recovery_count_correction_and_global_retrospective)
-retains the exact correction, caller source-object comparison error, recovery
-preimage and qualifications. No scratch or native configuration was created.
-
-Changed peer snapshots are still commentary, not terminal acceptance:
-Hermes reports current CLI/tool upgrades while RepoWise full refresh remains
-unfinished; ETHOS reports aligned provider refs and successful GitHub CI while
-independent install/upgrade/rollback/adopter closeout remain unfinished; MEMORY
-reports one source-faithful Attestation page synced with five original anchors,
-but other failures remain. Keep each sole writer and accept its changed complete
-terminal receipt, not this aggregate description.
-
-The current original OMX npm runtime and native Codex plugin both report
-0.21.17. Root independently compared all 3,784 official archive files with the
-installed publisher source, verified registry SHA1/SHA512 integrity, and checked
-all 30 plugin files, 24 Skills and 254,276 bytes against the live native cache.
-Relative paths and modes match; npm source group 80 and native cache group 20
-remain their original ownership, not a content difference. Official latest
-stable metadata also reports 0.21.17. Fresh registry public-key retrieval failed
-with TLS 35, so this batch does not claim fresh signature verification.
-
-Original Codex 0.163.0 in an owned no-model fixture read all 30 complete files.
-On the same connection, original plugin uninstall removed the cache and all 24
-entries, every one of the 30 old paths refused reading, and original reconcile
-did not re-expose them. Original install restored the same ID, full catalog,
-bytes and modes; native idempotent add, exact config restoration and the
-preserved 0600 sibling passed. All eight current hooks stayed untrusted and
-six MCP companions stayed disabled. No hook/model/thread ran and neither live
-plugin settings nor the global npm runtime was changed by Root.
-
-This conversation loaded the complete current doctor/skill entries, shared
-template and manifest. Native source/discovery and isolated reader lifecycle
-are accepted; actual model benefit, natural triggering, eight-hook execution
-and warm-session withdrawal remain unproved. The original seven-hook acceptance
-and 0.21.7 dependency lock remain historical. The
-[current original plugin receipt](agents-installed-2026-09-30.json#native_20261017_OMX_02117_original_plugin_and_consumer_acceptance)
-preserves complete publisher manifests, inputs, native results and caller
-failures. Exact no-follow cleanup retired 966 files and 87 directories,
-releasing 9,578,012 regular bytes; the owned fixture is absent. Both native
-readers exited normally and are absent. The existing Manager recovery,
-all 262 packages and the full deployment map remain unchanged. Signed source
-`38a30a23200726e3c6ccfaf046193e50fef0c412` was pushed and its exact remote
-main read in the preceding native Git turn. This continuation recovered the
-complete remote commit, root tree and three complete affected blobs from the
-interrupted independent fetch; README and the full JSON/Markdown records agree
-byte-for-byte. The fourth lineage blob and complete descendant enumeration
-remain unverified. Native hostname/API, resolved SSH and HTTPS routes failed
-within caller deadlines; no unchanged authentication retry, DNS/trust change
-or credential extraction follows. The existing receipt preserves these exact
-failures and qualified reads. Identical no-follow manifests and empty holder
-checks qualified retirement of 1,271 files and 265 directories, releasing
-103,376,420 regular bytes. The exact readback root is absent; all 262 complete
-packages, native plugin source/cache, the deployment map and the consumed
-Manager recovery sibling are unchanged.
-
-The source-native route then recovered: signed correction
-`173af94ea7fc56c53ee5c77dda0de1ce054406bd` was pushed, and its complete
-remote commit and 4,777-entry tree agree with local. Complete native reads of
-the changed JSON/Markdown and previously missing lineage blob match their
-immutable Git hashes; unchanged README reuses its already accepted exact
-remote blob. The final redundant README fetch timed out and remains failed
-evidence, not a successful batch. The caller also proved that native exec
-preserves the existing SSH-agent environment while Node/context-mode children
-do not; no key, credential value, DNS or trust was changed. The second reader's
-27 files and nine directories were retired no-follow after complete evidence
-preservation, releasing 102,049,741 regular bytes. Its exact root is absent and
-the required Manager recovery remains. OMX source publication/readback is now
-accepted; current hook execution, model benefit and warm-user lifecycle remain
-unproved.
-
-At 13:12-13:18 UTC, the native Manager and signed central recovery commit
-`f637166ae91e89cf7fd6b7ec55186f06da2be875` show 695 explicit pairs, including
-138 for Claude Code. Another authorized owner withdrew only Claude Code's
-`design-sync` and `release-notes`, whose names shadow native commands. Their
-complete central sources, Codex and Hermes targets remain; Root did not restore
-the withdrawn choices. Earlier 697-pair preservation is timestamped history,
-not the latest count.
-
-The final source correction `7bc0ce1e8251675182ffca79234fe24633d95741` is
-signed and locally clean, but its publication is **not verified**. The latest
-original Git push ended with `Permission denied (publickey)`; the current native
-SSH-agent lacks the configured GitHub transport identity. Earlier successful
-`173af94` remote acceptance is preserved and does not prove this successor.
-Root awaits the one-time native-authentication decision, then ordinary push and
-complete independent ref/tree/changed-blob readback. No unchanged authentication
-retry, credential export or trust change is admitted. The current Mac is locked;
-the original GUI tool refused before an action, so Manager detail waits for
-human unlock and a safely addressable background control. The accepted 1.42.1
-upgrade is not repeated. Both dependent scopes retain the 18 October review.
-
-A changed MEMORY source receipt at signed revision
-`d026ccc3b4725218d3e8f794110c727306d0dcf2` now has independent complete
-quotation and grounding-text readback: its 85-word initial document preserves
-two originals, and its 137-word native automatic successor preserves all three
-in chronological order. Both refresh operations completed; prior grounding IDs
-remain present. The independent consolidation remained pending beyond its
-256-second queue bound, then was cancelled. All owned operations and LLM
-requests ended, the synthetic bank is absent, and peer configurations are
-preserved. This accepts that small changed-source/full-result and cleanup
-subboundary, not current production cadence, raw-bank ID retrieval, frozen
-history or whole MEMORY completion. Reuse the
-[original source-bound acceptance](https://github.com/HengYangDS/agent-memory/blob/d026ccc3b4725218d3e8f794110c727306d0dcf2/docs/acceptance.md#native-changed-source-cadence-and-independent-consolidation-refusal-2026-10-17)
-and retained private owner receipts; do not copy their bodies or rerun generation.
-The original peer snapshots still show unfinished Fleet restoration/index use,
-ETHOS installed-state delivery and MEMORY source/queue repair. No new terminal
-whole-consumer acceptance is inferred from their commentary.
+MCP's runtime remains original MCPorter and native service/client owners.
+ToolHive stays intentionally retired. No evaluated candidate currently
+qualifies the whole required unified GUI/marketplace, credential-isolation and
+consumer-lifecycle contract. MCPHub 1.1.5 remains conditional and MCP Linker 2.7.0
+is a narrower licensed alternative, not a ready replacement. Stop unchanged
+source-only comparison; reopen for a relevant supported release or qualified
+original consumer operation.
 
 ## Facts
 
-At 09:15-09:35 UTC on 17 October, the installed original `manage-skills` resolver,
-`repo status`, `skills list --json`, `agents list --json` and a complete
-source/central file comparison produced the following observations.
+At 00:08-00:30 UTC on 18 October, the original `manage-skills` resolver,
+`repo status` and `skills list --json` revalidated current identities and choices.
+Complete package/source and upgrade evidence below retains its stated earlier
+observation scope; it is not a fresh universal file or latest-release comparison.
 All CLI operations use the physical package root with `--json --skills-root`.
 The ordinary external namespace is native state, not another library.
 
@@ -264,8 +87,8 @@ The ordinary external namespace is native state, not another library.
 | Skills owner                   | Original Homebrew Skills Manager App/stamped CLI 1.42.1; matched original CLI lifecycle and approved risk                                                                                                  | Active upgrade verified; complete current GUI detail and warm-Agent lifecycle remain unverified.                                                           |
 | Physical library and Git root  | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                                                 | Its parent and `$HOME/.skills-manager/external/skills-f329e13aba` namespace are not the package root.                                                      |
 | Sources                        | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                                                 | Acquisition labels do not prove authorship, current upstream revision or complete historical ancestry.                                                     |
-| Explicit deployment            | 697 pairs across 16 selected consumers; 56 native Agent records                                                                                                                                            | Nine native-adopted existing Mem0 paths are not nine new human choices, configured-Agent or useful-task counts.                                            |
-| Selected pairs                 | Codex 151; Claude Code 140; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Junie/Qwen 8 each; JetBrains Codex/Muse/Qoder/TRAE CN/WorkBuddy 7 each; Pi 1                               | Preserve native specialties and original source ownership; warm refresh is not inferred from links.                                                        |
+| Explicit deployment            | 693 pairs across 16 selected consumers; 56 native Agent records                                                                                                                                            | Nine native-adopted existing Mem0 paths are not nine new human choices, configured-Agent or useful-task counts.                                            |
+| Selected pairs                 | Codex 151; Claude Code 138; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1                                 | Preserve native specialties and original source ownership; warm refresh is not inferred from links.                                                        |
 | Source checkout                | 75 maintained packages and 744 regular package files at source preimage `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git repository bindings                                                  | Complete maintained-source/central path, byte and mode equality; bindings are not local checkout counts or universal publisher currency.                   |
 | Entry and category diagnostics | Every current ID has SKILL.md and one ordinary category tag; no entry at or below 800 bytes                                                                                                                | Resolve native record.path, not a display-name-derived directory. Size and tags do not prove source completeness or reliable selection.                    |
 | Native central backup          | Original device-local automatic backups `692d99dcb15ddf106ca19c320c8d0bd735ecabc3` then `c4445b33b45a989dddfe989f8b1e0d7f55c31afa`; working tree clean, current full remote tree and map bytes equal local | Both automatic commits remain unsigned and unrewritten; this batch preserves their native identity and records the complete map in signed source evidence. |
@@ -301,7 +124,7 @@ manual-only policy. Central copies and other selected consumers are preserved.
 Each group below states accepted scope, remaining acceptance and the existing
 owner's next executable action. Unsupported effects stay incomplete; they do
 not block independent authorized work. Review at the next safe active-work
-boundary on 17 October Asia/Shanghai, unless an existing exact recovery or
+boundary on 18 October Asia/Shanghai, unless an existing exact recovery or
 external-response condition below applies. No scheduler is authorized.
 
 The original Manager upgrade, recovery-map correction, signed
@@ -463,23 +286,20 @@ App to conceal that gap. Stop reopening source-only finalist comparisons.
 
 ### One native task-artifact completion contract
 
-OpenSpec native task identity/hierarchy/apply/strict-validation/archive and
-installed ETHOS discovery/refusal/handoff have qualified scopes. A valid
-checkbox parser and OpenSpec ready state do not prove installation, useful
-side effects, failure recovery or Agent continuation. At the latest retained
-17 October read, the installed-product plan is `planned` and task `1.5` is
-unchecked. This remains an incomplete installed-product journey.
+OpenSpec identity/hierarchy/apply/strict-validation/archive and installed ETHOS
+scopes remain separately qualified. The latest owner advances installed-product
+task `3.2`: source-free retained upgrade, interruption, rollback and
+live-consumer-safe uninstall. It reported qualified isolated retained-carrier
+lifecycle and exact cleanup at `1f041a94` / source `7b457b27`; this does not
+qualify current `198a` supply, repository unbind or shared garbage collection.
+The five-path target-bound repair is prewrite-accepted but not yet applied or
+published. The old task `1.5` and earlier DDWG failures are retained history,
+not the current executable plan.
 
-ETHOS alone writes its admitted Change/lane and finishes installed-state
-transition, task effects, refusal/recovery, full handoff and native continuation.
-Its retained native proof-readiness result remains unaccepted. The 17 October
-06:00 UTC owner snapshot reports a smaller semantic/Attestation workload, but
-the independent DDWG proof stopped after 63 seconds with five direct gate
-failures; dependent tests, build and installation did not run. This is faster
-failure detection, not complete proof or installed task `1.5` acceptance. Test
-cost, batch integration and original installation belong to that owner. Receive its changed
-complete terminal receipt once; do not rerun unchanged proof, install its
-candidate by hand, water down the task contract or create another ledger.
+ETHOS remains the sole admitted Change/lane writer. Accept its changed current
+installed CLI, task effect, refusal/recovery, full handoff and native continuation
+receipt once. Do not rerun accepted full proof, install its candidate by hand,
+change its dirty paths, relax the task contract or create another progress owner.
 
 ### Active-work retrospective and MEMORY incident closure
 
@@ -494,8 +314,11 @@ changed actual-consumer acceptance over more records.
 MEMORY remains the owner of source-policy/result/HTTP/CLI corrections,
 necessary official contribution, clean-source installed transition, finite
 source-faithful pages/history and exact recovery/residue release. Its changed
-06:00 UTC snapshot continues native automatic queue-refresh acceptance, then
-the still-paused knowledge pages; accepted originals and failures are preserved.
+18 October report preserves all 269 candidate scores and identical ordering,
+reducing the measured average from 4.57 to 2.28 seconds. This is owner-reported
+ranking performance, not closure of the 300-second model-call queue failure.
+Accepted originals and failures remain preserved; queue/release and complete
+source-faithful page/history acceptance remain with that original owner.
 Earlier 91-second/manual synced results remain scoped history, not automatic
 incident or source-faithful lifecycle acceptance. Preserve selected page
 readbacks, original records and failure history; receive changed terminal
@@ -519,11 +342,15 @@ accepted scope. The Python 3.12 line and project locks/pins remain protected.
 Fleet/native installation owners finish remaining applicable Claude/IDE/CLI,
 consumed predecessor, iTerm, guest/job and toolchain boundaries, each with a
 current original-stable comparison, complete source preservation, exact
-consumer task/refusal/recovery and cleanup. Fleet's 06:00 UTC snapshot reports
-CC Switch CLI 5.11.2 and pnpm 12.14.0 upgraded and temporary recovery copies
-removed. RepoWise's model binding is corrected, but full refresh still times
-out and its generation phases are being isolated. These remain owner reports,
-not Root-accepted useful retrieval or complete live lifecycle. Do not reopen an
+consumer task/refusal/recovery and cleanup. The changed 18 October receipt reports
+seven original stable upgrades and exact cleanup; Root independently verified
+the installed versions above, not every reclaimed byte or risk assertion.
+Retain simdutf 9.3.0/9.3.1 for its unknown Node holders and native cleanup
+coupling. RepoWise's 473.906-second dry-run completed without changing state;
+`generate --page ... --cascade none` remains unqualified because it can reuse a
+stale graph and advance `last_sync_commit`. Its smallest current useful native
+update, actual Hermes call and full source/excerpt retrieval still belong to
+Fleet. No third unchanged long refresh is admitted. Do not reopen an
 already-current Raycast installation because an older receipt differs.
 Do not duplicate its upgrades, log into intentionally unused agents, change
 models, force quota-refused Context7 calls or interpret borrowed-HOME AIGW
