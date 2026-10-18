@@ -27,9 +27,10 @@ consumers. Preserve Claude's withdrawn `design-sync` and `release-notes`, Hermes
 three manual-only withdrawals, Junie/Qoder's `i-have-adhd` withdrawal and the
 human's `humanizer-2` deletion. The original recovery map already records these
 choices; they are not uniform-distribution gaps. Native owners and intentionally
-unused Qwen/Cursor remain unchanged. Original no-prompt GitHub readback confirms
-source preimage `65fe7122d3916516cad54af73d7911aa51b1866a` is the remote main;
-the preceding authentication failure is historical, not a current publish hold.
+unused Qwen/Cursor remain unchanged. The earlier original no-prompt GitHub
+readback confirmed source preimage `65fe7122d3916516cad54af73d7911aa51b1866a`
+as remote main at that observation, not a current remote pin. The preceding
+authentication failure is historical, not a current publish hold.
 
 One stale `skill-stack-doctor` clause treated retired SkillsGate operations as
 pending qualification. The owning complete entry now respects the human's
@@ -67,6 +68,20 @@ unchanged. Native recipe tests and earlier caller failures are retained, not
 replayed. OMP advisor/workflow compatibility, physical reclaimed bytes and
 RepoWise freshness or actual Hermes model use remain unproved.
 
+The later original RepoWise 0.57.0 cost run took approximately 707 seconds for
+16,149 source files and proposed 15,735 pages. Its documented dry-run contract
+is "Writes no wiki", not "writes nothing". State/config/wiki/vector preservation
+is owner-reported at that observation; five derived objects changed, including
+the episode store and a same-byte parse-cache inode replacement. Root verified
+the complete receipt hashes and all five original source files with twelve
+exact declared excerpts. Those excerpts explain native cache and structural-
+episode writes, not transcript-tier invariance or an official regression.
+The [qualified contract correction](agents-installed-2026-09-30.json#native_20261018_RepoWise_dryrun_contract_correction)
+preserves the earlier run and caller failure as history. A complete current
+`get_hermes_home` body is useful scoped evidence; capped references, persisted
+index freshness and actual warm Hermes model use remain unproved. Do not rerun
+the cost plan or restore a private database to conceal a native derived effect.
+
 Manager's original background coordinate input still refuses with
 `noWindowsAvailable`. Its aggregate list-row click again selected a deployment
 toggle rather than opening Hindsight detail. Original same-ID dry-run/deploy
@@ -74,7 +89,9 @@ immediately restored Claude's selection, full source and all 693 pairs. The
 recreated link inode and mistake remain evidence, not a planned refusal test.
 Empty search and the original grid view are restored; no more aggregate clicks,
 new GUI daemon, vendor patch, foreground takeover or user-session restart follow.
-Hindsight GUI detail remains unproved. The consumed `native-recovery` sibling
+Root's latest original CUA window read on 18 October returned a locked Mac and
+no screenshot or accessibility state; no input was sent. Hindsight GUI detail
+remains unproved. The consumed `native-recovery` sibling
 remains bound to this unfinished transition; its review date is not deletion
 authority.
 
@@ -96,8 +113,8 @@ image is not installed or promoted. The
 [complete original-image receipt](agents-installed-2026-09-30.json#native_20261018_MCPHub_original_container_admission)
 retains the source, SBOM, warnings and decision; no third-party source patch or
 new runtime hides this result. Original CUA currently refuses window reads
-because the Mac is locked. This is a new execution blocker, not evidence that
-Hindsight detail is missing; one unlock request was sent and other work continues.
+because the Mac is locked. This holds the personally verified detail journey,
+not independent work, and does not establish that Hindsight content is missing.
 
 The original-image decision is signed and published at `922e1dad`; all 6,279
 remote tree objects and four changed complete blobs equal the local source.
@@ -275,14 +292,15 @@ window at v0.22.2+1/ready; this is owner-reported availability, not Root-verifie
 RepoWise model-use or lifecycle closure.
 
 Root owns the separate Manager detail read through the already authorized
-supported background path. The user unlocked the Mac and authorized the one
-normal Manager restart; the official 1.42.1 installation and original library
+supported background path. The earlier user unlock and one authorized normal
+Manager restart qualified the official 1.42.1 installation and original library
 grid/empty-search restoration are now accepted. Background coordinate input
 still returned `noWindowsAvailable`, and an AX aggregate hit caused the recorded
 immediate Hindsight rollback. Current full-detail rendering is therefore held,
-not proved by complete backend reads. Reopen only for a materially changed
-safely addressable background control or the human's direct detail observation;
-do not repeat the same refusal, guess a card hit, relaunch or take focus.
+not proved by complete backend reads. The current Mac is locked; reopen after
+a material unlock with a safely addressable supported background control.
+Root personally verifies the requested detail rather than asking for a screenshot.
+Do not repeat the same refusal, guess a card hit, relaunch or take focus.
 Qwen's earlier original ACP/source lifecycle remains accepted at its dated
 scope; intentionally unused current Qwen has no authenticated-task requirement.
 The accepted 1.42.0/1.42.1 matched exclusion journey belongs to Root; neither
@@ -406,11 +424,13 @@ The later three-package batch above additionally closes its selected installed
 file/link and exact cleanup acceptance; it does not qualify every host item or
 OMP advisor use. Source-lock advisory and scanner limits remain explicit.
 Retain simdutf 9.3.0/9.3.1 for its unknown Node holders and native cleanup
-coupling. RepoWise's 473.906-second dry-run completed without changing state;
-`generate --page ... --cascade none` remains unqualified because it can reuse a
-stale graph and advance `last_sync_commit`. Its smallest current useful native
-update, actual Hermes call and full source/excerpt retrieval still belong to
-Fleet. No third unchanged long refresh is admitted. Do not reopen an
+coupling. RepoWise's earlier 473.906-second preservation report remains
+historical; the later 707-second run has the qualified five-derived-object
+effect described above, not side-effect-free acceptance. The original
+`generate --page ... --cascade none` remains unqualified because it can reuse a stale graph and
+advance `last_sync_commit`. Fleet owns the smallest current useful native
+update, actual Hermes call and complete source/excerpt retrieval. No unchanged
+long refresh is admitted. Do not reopen an
 already-current Raycast installation because an older receipt differs.
 Do not duplicate its upgrades, log into intentionally unused agents, change
 models, force quota-refused Context7 calls or interpret borrowed-HOME AIGW
