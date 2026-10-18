@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 16:48 UTC on 18 October. The same eight-outcome Goal
+The latest safe-boundary review was at 17:43 UTC on 18 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -58,6 +58,19 @@ MCP's terminal handoff retracts App-restart advice; no restart is arranged.
 Accept changed native deliveries once. Unchanged failed routes stay closed;
 no scheduler, new manager, controller, vendor patch or model change follows.
 
+The [official Manager supply receipt](agents-installed-2026-09-30.json#native_20261019_Manager_1422_official_supply_and_preservation)
+qualifies the original stable 1.42.2 App through Homebrew. The exact author DMG,
+strict signature, notarization and complete installed bundle match. Both 1.42.1
+and 1.42.2 pass the same native five-file update/withdraw/refusal/restore/removal
+journey. The complete dependency locks differ only in the root App version;
+the approved advisory sets and binary-scan limitation remain. The stale Homebrew
+API was resolved through its original official cask tap, then the temporary tap
+and candidate disk were removed through their native owners. The old App process
+and stamped bridge remain 1.42.1: original Cua control reports a locked console.
+Do not equate installation with running activation, repeat the locked selector,
+manually copy the bridge, kill the App or start a second instance. The supplied
+complete public archive retains the tested source, outputs and caller failures.
+
 ## Facts
 
 At the 15:42 UTC postflight on 18 October, the installed original `manage-skills`
@@ -68,18 +81,24 @@ including `agents list`, confirms the same IDs, source and selections. The publi
 records both observations. Dated source/task evidence is not universal current
 publisher currency or all-Agent acceptance.
 
-| Subject                             | Observed state                                                                                                                                                            | Acceptance boundary                                                                                                                                                 |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills owner                        | Original Homebrew App/stamped CLI 1.42.1                                                                                                                                  | Matched upgrade, native fixture lifecycle and introductory Hindsight detail accepted; complete rendered tail and warm-Agent lifecycle remain unverified.            |
-| Physical library/Git root           | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                | The parent library and external state namespace are not the package root.                                                                                           |
-| Sources                             | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                | Acquisition labels do not establish authorship, full ancestry, current upstream revision or automatic maintenance.                                                  |
-| Explicit selections                 | 584 pairs across 16 consumers; 101 undeployed central packages retained                                                                                                   | Current native selections match the signed recovery map; native exports and compatibility discovery are separate.                                                   |
-| Selected pairs                      | Codex 125; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1 | Preserve Agent specialties and denied/manual-only choices. Links do not prove warm-session refresh.                                                                 |
-| Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                          | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                            |
-| Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                   | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                   |
-| Native central backup               | Signed curation `f719bf241fafd29702145d5fa2877a92b7a46cec`; later original automatic HEAD `dc1151116ec04421cb19c8dc8387715116b30e06` already equals remote main           | Complete 3,849-entry remote tree, four changed official REA Skill blobs and unchanged recovery map match. Preserve automatic identity/history; no new backup write. |
-| Dated runtime observations          | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX/plugin 0.21.18                                                                      | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                          |
-| REA installed/connected distinction | Original npm 6.7.0 and all seven Skill files/modes equal across publisher, central, Codex and Claude paths; current retained Codex MCP reports 6.5.0                      | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                              |
+At the 17:29 UTC postflight, the official 1.42.2 App and shipped CLI match the
+qualified original bundle. The still-current stamped 1.42.1 CLI reports exactly
+the same complete repo, Agent, Skill and preset output as before installation.
+Every physical package and target-root link, mode, owner and inode is preserved;
+the running App transition remains unqualified.
+
+| Subject                             | Observed state                                                                                                                                                            | Acceptance boundary                                                                                                                                                                  |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Skills owner                        | Original Homebrew App/shipped CLI 1.42.2; running App/stamped bridge 1.42.1                                                                                               | Matched native fixtures and complete installation pass; original locked-console refusal holds activation. Historical introductory detail does not qualify new App or warm lifecycle. |
+| Physical library/Git root           | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                | The parent library and external state namespace are not the package root.                                                                                                            |
+| Sources                             | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                | Acquisition labels do not establish authorship, full ancestry, current upstream revision or automatic maintenance.                                                                   |
+| Explicit selections                 | 584 pairs across 16 consumers; 101 undeployed central packages retained                                                                                                   | Current native selections match the signed recovery map; native exports and compatibility discovery are separate.                                                                    |
+| Selected pairs                      | Codex 125; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1 | Preserve Agent specialties and denied/manual-only choices. Links do not prove warm-session refresh.                                                                                  |
+| Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                          | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                                             |
+| Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                   | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                                    |
+| Native central backup               | Signed curation `f719bf241fafd29702145d5fa2877a92b7a46cec`; later original automatic HEAD `dc1151116ec04421cb19c8dc8387715116b30e06` already equals remote main           | Complete 3,849-entry remote tree, four changed official REA Skill blobs and unchanged recovery map match. Preserve automatic identity/history; no new backup write.                  |
+| Dated runtime observations          | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX/plugin 0.21.18                                                                      | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                           |
+| REA installed/connected distinction | Original npm 6.7.0 and all seven Skill files/modes equal across publisher, central, Codex and Claude paths; current retained Codex MCP reports 6.5.0                      | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                                               |
 
 Four local bindings retain native source owners: Hindsight's npm Skill,
 OpenMontage, REA's npm Skill and canonical Agent Memory. They are not four
@@ -244,7 +263,7 @@ Architecture Publisher owns its actual integration, not this maintenance source.
 
 ### Actual Hermes update/withdrawal/refusal/restoration and Manager complete-body GUI
 
-Accepted: original Manager 1.42.1 matched installation/lifecycle, native complete
+Accepted historically: original Manager 1.42.1 matched installation/lifecycle, native complete
 CLI/file reads, two actual detail journeys and original-view restoration.
 Its Cmd+K route rendered Hindsight's central path, introduction and source
 sections without the reported missing-content warning; Dashboard opened
@@ -254,6 +273,16 @@ reads matched their exact selected targets. The
 and [view-restoration receipt](agents-installed-2026-09-30.json#native_20261018_Manager_original_view_restoration_and_preserved_reads)
 preserve their historical selection snapshots; the current choices are in
 [Facts](#facts).
+
+The later original 1.42.2 Homebrew installation and matched CLI-only journey
+pass in the [supply receipt](agents-installed-2026-09-30.json#native_20261019_Manager_1422_official_supply_and_preservation).
+Homebrew did not exit old PID 6436. The original background App binding reports
+the console locked, so normal quit/relaunch and App-published bridge refresh have
+not run. The complete previous App and original cask remain in the new batch's
+exact `native-recovery` directory until that activation and preserved-state
+acceptance release them. Root owns this Manager transition; Fleet remains the
+Hermes configuration/lifecycle writer. A lock report does not contradict the
+human's earlier unlock action or authorize another request or bypass.
 
 Remaining: full rendered tail, effective changed-body reading, withdrawal refusal
 and restoration on the actual authorized warm consumer. The two scroll controls
@@ -559,6 +588,15 @@ refusal/restore and exact fixture cleanup are accepted in its
 Root verified 3,784 publisher files and 68 archive members. Hook execution,
 model benefit and warm-user lifecycle remain unproved.
 
+The [Manager 1.42.2 original supply](agents-installed-2026-09-30.json#native_20261019_Manager_1422_official_supply_and_preservation)
+adds one qualified stable installation. Original Homebrew source mode resolves
+the stale API without a cask patch, second installation or persistent API-mode
+configuration. Complete locks cover 729 Cargo packages and 431 npm entries with
+no dependency changes; the previously approved risks remain. Both versions pass
+the matched original CLI journey, and all current package IDs, full files,
+source choices and explicit selections remain unchanged. Running activation,
+new-version GUI and all-host currency remain unfinished.
+
 Remaining: all applicable latest-stable items, actual CLI/IDE/Agent use, consumed
 predecessors, iTerm/guest/job/toolchain boundaries and exact recovery. A general
 upgrade instruction does not change project locks, Python 3.12 or chosen models.
@@ -568,7 +606,10 @@ OMP advisor/workflow compatibility and all-host currency are not closed.
 Owner/next action: Fleet and each installation owner compare current official
 stable supply, qualify the smallest changed useful native task/refusal/recovery,
 then retire exact released predecessors. Root reads changed public receipts
-once. Do not repeat current Raycast/Manager/OMX installation, force Context7
+once. Root completes the original Manager background quit/relaunch only after
+the actual native control becomes usable, then verifies the published bridge,
+complete state and affected GUI without another session. Do not reinstall
+accepted Raycast/Manager/OMX supply, force Context7
 quota calls, infer live AIGW drift from borrowed HOME, log into unused Agents
 or repeat RepoWise cost/refresh/health work.
 

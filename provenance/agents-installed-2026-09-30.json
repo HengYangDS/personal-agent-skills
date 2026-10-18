@@ -24278,5 +24278,148 @@
     "review_date": "2026-10-19",
     "same_eight_outcomes_preserved": true,
     "whole_goal_complete": false
+  },
+  "native_20261019_Manager_1422_official_supply_and_preservation": {
+    "record_type": "Matched original Manager supply and preserved native state; installed acceptance is separate from running App, bridge and warm-consumer acceptance",
+    "at_utc": "2026-10-18T17:43:00Z",
+    "source_preimage_HEAD": "6bd01567a4f14547252fdee0796efa366a73c97c",
+    "frozen_write_scope": [
+      "provenance/agents-installed-2026-09-30.md",
+      "provenance/agents-installed-2026-09-30.json",
+      "provenance/restore-file-modes.json",
+      "provenance/skill-stack-doctor/manager-1422-official-native-20261019.zip"
+    ],
+    "complete_public_originals": {
+      "path": "provenance/skill-stack-doctor/manager-1422-official-native-20261019.zip",
+      "bytes": 506653,
+      "sha256": "9624bc9a4272f020078d47785fbc4cff0f9c3005c281534c5e9a39684eb8d5a2",
+      "git_blob": "215522aeb7215d88d0c562895adda4560fe37387",
+      "mode": "0600",
+      "members": 177,
+      "uncompressed_bytes": 2482531,
+      "manifest_member": "evidence/complete-public-archive-manifest.json",
+      "all_176_manifest_originals_and_ZIP_modes_equal": true,
+      "ZIP_test_pass": true,
+      "redacted_original_Gitleaks_scans_pass": true,
+      "excluded": "Native fixture account/config/database bodies and retained recovery App binary; no live private store or credential capture"
+    },
+    "official_supply": {
+      "release": "https://github.com/xingkongliang/skills-manager/releases/tag/v1.42.2",
+      "published_at": "2026-10-18T14:06:11Z",
+      "draft": false,
+      "prerelease": false,
+      "source_commit": "7f92c21882456f6b801884818dd898d19bc20ff9",
+      "baseline_source_commit": "8949627f9020c010f4141bdb74350b5b1ee4267e",
+      "original_arm64_DMG_bytes": 20175885,
+      "original_arm64_DMG_sha256": "6e7fe31b6ab4d806c703c9d7a3dae7e9cba9e982f7c7a1806e1bdcace687f180",
+      "official_cask_blob": "d3af0c121650152224f92087055ce24c9836dd59",
+      "official_cask_update_commit": "9425966de12342757a147a4385c30e41de56cccb",
+      "temporary_original_tap_HEAD": "786477f03e65d4b80df6cbe2374bfb15fc5686b8",
+      "original_Homebrew_upgrade_exit": 0,
+      "original_Homebrew_upgrade_seconds": 5.949,
+      "HOMEBREW_NO_INSTALL_FROM_API": "Invocation-only original source mode after stale API; no persistent configuration or modified cask",
+      "strict_deep_signature_and_notarization": true,
+      "complete_candidate_installed_bundle_equal_entries": 10,
+      "installed_App_and_shipped_CLI_version": "1.42.2",
+      "installed_shipped_CLI_sha256": "b9c8a886b0cb5a0885f69610551c558b45a36f222dbd535fe08a38883fea86b4",
+      "archive_members": [
+        "evidence/official-supply-and-locks-qualification.json",
+        "evidence/original-brew-upgrade.exit.json",
+        "evidence/installed-preservation-acceptance.json"
+      ]
+    },
+    "complete_dependency_comparison": {
+      "Cargo_packages": 729,
+      "npm_entries": 431,
+      "only_difference": "Root App versions 1.42.1 -> 1.42.2; all other complete parsed values equal",
+      "prior_explicit_risk_approval_preserved": {
+        "Rust_matches": 22,
+        "Rust_IDs": 21,
+        "production_frontend_packages": 2,
+        "production_frontend_IDs": 12,
+        "binary_scan_blind_spot": true
+      },
+      "repeated_advisory_scan_or_vulnerability_free_claim": false
+    },
+    "matched_original_lifecycle": {
+      "versions": ["1.42.1", "1.42.2"],
+      "complete_fixed_input": "domain-modeling: five unchanged complete package files",
+      "native_operations_each": 26,
+      "initial_and_final_original_repo_status_retained": true,
+      "baseline_fixture_ID": "a1601b3c-c40a-424e-989d-e02861ba498c",
+      "candidate_fixture_ID": "861f44ca-b8df-4d62-9b1d-18558772a75b",
+      "complete_files_and_original_show": true,
+      "withdrawal_all_five_reads_refused": true,
+      "native_reindex_and_sync_do_not_resurrect": true,
+      "same_ID_supporting_file_update_full_rollback_and_restoration": true,
+      "removal_guard_preserves_complete_content": true,
+      "foreign_fixture_sibling_preserved": true,
+      "native_removal_zero_fixture_IDs": true,
+      "model_or_fixture_App_startup": false,
+      "archive_member": "evidence/matched-original-journey.json",
+      "archive_member_sha256": "51c1f9d8592b1e74b5b51137094f305d4f1618dc9663155657401e0eef32e709"
+    },
+    "protected_postflight": {
+      "at_utc": "2026-10-18T17:29:00Z",
+      "original_resolver_version": "1.42.1; current stamped bridge, not new running App acceptance",
+      "physical_package_and_Git_root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+      "native_state_namespace": "/Users/yheng/.skills-manager/external/skills-f329e13aba",
+      "central_HEAD": "dc1151116ec04421cb19c8dc8387715116b30e06",
+      "source_Skill_tree": "12e0fe0c10e97e3d313d93b1406886bd1d530b7c",
+      "IDs": 262,
+      "pairs": 584,
+      "selected_consumers": 16,
+      "undeployed_retained": 101,
+      "complete_package_manifest_entries": 3285,
+      "complete_files_modes_owners_equal": true,
+      "target_root_inventories": 41,
+      "literal_links_modes_owners_inodes_equal": true,
+      "complete_native_repo_agents_skills_presets_outputs_byte_equal": true,
+      "recovery_map_sha256": "9182e13a455385c69fa6e5ce624ed4d53cd04aa33e7012d449f1fffadf1e0389",
+      "source_choices_models_credentials_Python_312_locks_manual_only_and_foreign_work_preserved": true
+    },
+    "unfinished_running_boundary": {
+      "old_App_PID": 6436,
+      "running_App_and_stamped_bridge_version": "1.42.1",
+      "current_original_Cua_result": "The Mac is locked and automatic unlock could not unlock it.",
+      "new_running_App_bridge_full_GUI_and_warm_lifecycle_accepted": false,
+      "no_repeated_locked_control_unlock_request_forcekill_bridge_copy_or_second_instance": true,
+      "owner": "Root; Fleet remains unique Hermes writer",
+      "next_action": "After an actual supported console-control change, use original normal background quit/relaunch, then verify App-published bridge, complete preserved state and affected real GUI. Do not reinstall or bypass Cua."
+    },
+    "housekeeping": {
+      "original_brew_untap_homebrew_cask_exit": 0,
+      "temporary_tap_absent": true,
+      "original_diskutil_eject_device": "/dev/disk4",
+      "original_diskutil_eject_exit": 0,
+      "owned_candidate_mount_absent": true,
+      "exact_workspace": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/skills-manager-1422-official-supply-20261019",
+      "filesystem_cleanup_preview": ["evidence", "baseline-1421", "candidate-1422"],
+      "filesystem_cleanup_complete": false,
+      "cleanup_condition": "Signed publication and complete remote ref/tree/blob/member readback; recheck exact metadata and holders; no-follow remove only owned archived fixtures/captures",
+      "metadata_only_native_cleanup_manifest_member": "evidence/owned-fixture-cleanup-metadata.json",
+      "retained_recovery": "native-recovery/skills-manager-1.42.1.app, exact original cask and original empty installed carrier",
+      "retained_recovery_consumer_and_exit": "Unfinished current running Manager/App-bridge transition; release after accepted native activation, preservation and GUI boundary",
+      "protected_prior_recovery": "skills-manager-1421-native-pilot-20261017/native-recovery; complete 1.42.0 App/cask/DMG remains consumed by original GUI/reference transition"
+    },
+    "quality": {
+      "original_formatter": "Prettier 3.9.10",
+      "native_fix_and_check": "deno task fmt and deno task check pass on the same five declared owned inputs",
+      "existing_twenty_regressions_reused_without_test_or_formatter_changes": true,
+      "publisher_sources_not_formatter_inputs": true,
+      "all_215_prior_top_level_values_and_all_previous_mode_entries_preserved": true
+    },
+    "last_active_work_retrospective": {
+      "at_utc": "2026-10-18T17:43:00Z",
+      "facts": "Original stable Manager supply and matched no-model native lifecycle are accepted; live App/bridge remain previous version. Complete physical packages, target-root metadata and native choices are unchanged.",
+      "evidence": "Complete original locks, cask, DMG integrity/signature, 52 native fixture operations and full installed/protected manifests in the exact public archive.",
+      "unproved": "Running Manager bridge, full rendered tail/warm lifecycle, canonical export, MCP GUI/production permissions, receiving ETHOS acceptance, remaining MEMORY and all-host currency.",
+      "next_action": "Publish the frozen four-file batch with original no-prompt HTTPS Git, complete remote readback, then exact filesystem cleanup with consumed recovery retained. Accept only changed native-owner deliveries."
+    },
+    "publication_and_cleanup": "Pending current signed batch; not claimed from file creation or native installation",
+    "owner": "Existing Root source/provenance; other native task owners unchanged",
+    "review_date": "2026-10-19",
+    "same_eight_outcomes_preserved": true,
+    "whole_goal_complete": false
   }
 }
