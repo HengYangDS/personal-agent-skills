@@ -485,6 +485,19 @@ The earlier three-source RED, frozen-history coverage, remaining pages and
 all-consumer closure remain open. No private receipt, production database or
 configuration is read and no model operation or GUI journey is repeated.
 
+MEMORY's later signed local source `705f8d4` closes its selected portable-
+guidance edition, not the whole program. Root verified all three complete
+changed document blobs and ten fact/qualification checks in the
+[existing evidence](agents-installed-2026-09-30.json#native_20261018_MEMORY_portable_guidance_changed_source_attribution).
+The original owner reports seven complete selected records, all seventeen
+originals preserved, eighteen native checks and fifteen same-browser checks.
+Its native operation is 147.832 seconds; the watcher is 154.127 seconds.
+Underlying private originals, production body and GUI are not independently
+read here. Rejected ordering and earlier Errors remain evidence. The source
+has no Git remote; no remote publication is inferred. Original-tab recovery,
+future cadence, frozen history and remaining consumers keep the program open.
+No accepted page or native model operation is repeated.
+
 Root accepts changed original evidence and actual rule behavior only. Do not
 harvest private sessions, patch vendors, feed handwritten answers to refresh,
 create a bus or restart an externally paused model service. Keep memory recall
