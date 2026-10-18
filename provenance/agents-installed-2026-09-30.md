@@ -68,6 +68,17 @@ unchanged. Native recipe tests and earlier caller failures are retained, not
 replayed. OMP advisor/workflow compatibility, physical reclaimed bytes and
 RepoWise freshness or actual Hermes model use remain unproved.
 
+The changed CC Switch 4.0.15 and Cursor 3.25.9 App-only delivery is independently
+accepted at its [exact recorded boundaries](agents-installed-2026-09-30.json#native_20261018_changed_cask_and_MEMORY_evidence_acceptance).
+Current Brew stable/installed and bundle versions agree; both original App
+signatures and notarization pass. Cursor's 18,104 full regular-file hashes,
+15 links and all 22,627 child objects match its candidate manifest with native
+modes and ownership. CC Switch's five-file publisher-byte equality remains
+the original owner's report, not an independent complete-candidate comparison.
+Nine exact superseded paths remain absent; all 33 complete source/risk archive
+members and two preserved sibling identities match. No App/CLI launch, login,
+model routing or GUI acceptance is inferred; Cursor remains intentionally unused.
+
 The later original RepoWise 0.57.0 cost run took approximately 707 seconds for
 16,149 source files and proposed 15,735 pages. Its documented dry-run contract
 is "Writes no wiki", not "writes nothing". State/config/wiki/vector preservation
@@ -248,6 +259,13 @@ retained assessment violated output limits and made an unsupported original-
 source claim. Other OMP/Prime/Claude misses, malformed outcomes and timeouts
 remain failures. Broad natural selection or superiority is unproved.
 
+The earlier English Humanizer task remains a historical report. Its five
+task/output/preflight/cleanup/GUI files and one caller-ownership correction
+still point to the retired records family without verified original custody.
+DDWG's bounded own-actor query finds no exact pointer; that does not establish
+loss elsewhere. Preserve those reports and do not use them as current full-
+output acceptance, recreate their originals or repeat the same custody search.
+
 `codex-thread-messaging` keeps ID
 `94e457b1-186e-4059-a6c5-6876ad1891d7`, Claude Code only. Complete source,
 native read/withdraw/refusal/restore and twelve regressions are accepted.
@@ -398,6 +416,21 @@ Earlier 91-second/manual synced results remain scoped history, not automatic
 incident or source-faithful lifecycle acceptance. Preserve selected page
 readbacks, original records and failure history; receive changed terminal
 source/consumer results without another unchanged trial or budget expansion.
+
+The changed MEMORY safe handoff now resolves Contended and Attestation-reuse
+to `coding-agent::ethos`, not this conversation's fixed bank. Its complete
+public receipt and signed source `730a6b7` match current source files. Root
+independently verifies the supplied synthetic original and output hashes and
+all seven dated fact/qualification checks; the recorded native operation is
+9.388 seconds, distinct from the 12.922-second fixture. Source-linked operation,
+LLM completion and exact bank teardown remain the original owner's reports.
+The two production page bodies and GUI checks are not supplied for independent
+complete-body acceptance and remain owner-reported. Contended's native clock
+is 38.707 seconds, not its 40.380-second watcher; Attestation's clocks are
+71.030 and 73.106 seconds. Preserve bytes/characters/words as different measures.
+The earlier three-source RED, frozen-history coverage, remaining pages and
+all-consumer closure remain open. No private receipt, production database or
+configuration is read and no model operation or GUI journey is repeated.
 
 Root accepts changed original evidence and actual rule behavior only. Do not
 harvest private sessions, patch vendors, feed handwritten answers to refresh,
