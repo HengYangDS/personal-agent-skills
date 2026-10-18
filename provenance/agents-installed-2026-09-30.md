@@ -22,10 +22,12 @@ That is not universal publisher currency, model benefit or warm-UI acceptance.
 The complete preceding checkpoint remains in
 [signed Git history](https://github.com/HengYangDS/personal-agent-skills/blob/65fe7122d3916516cad54af73d7911aa51b1866a/provenance/agents-installed-2026-09-30.md).
 
-At 08:31 UTC on 18 October, the original native resolver reported 262 IDs and
-570 explicit pairs across 16 consumers: Claude Code 46, Codex 120 and Hermes 137. Claude's authorized catalog curation is still in progress; its recovery
-map records the affected per-consumer choices. Catalog completeness, useful
-native substitutes and warm-session adoption remain separate acceptance.
+At 09:11 UTC on 18 October, the original native resolver reported 262 IDs and
+584 explicit pairs across 16 consumers: Claude Code 55, Codex 125 and Hermes 137.
+The later 09:27 native read still matched every ID, name and selected consumer.
+Claude's authorized curation keeps all 101 undeployed central packages and exact
+per-consumer recovery choices. Catalog completeness, useful native substitutes
+and warm-session adoption remain separate acceptance.
 Preserve Claude's withdrawn `design-sync` and `release-notes`, Hermes'
 three manual-only withdrawals, Junie/Qoder's `i-have-adhd` withdrawal and the
 human's `humanizer-2` deletion. The original recovery map already records these
@@ -193,26 +195,47 @@ recovery remain. A bounded base64 capture exceeded its caller buffer; the
 corrected complete read passed without source or permission changes. This
 closes this storage batch, not the remaining consumer capability outcomes.
 
+The changed original Codex 0.163.0 catalog qualification is accepted only at its
+no-model prompt boundary. With the existing 10,000-token Skill budget, all 177
+visible entries have descriptions; their median length is 190 characters, versus
+56 in the same-catalog 5,440-token control. Complete descriptions rise from eight
+to 75, but 102 are still truncated. Every visible description matches publisher
+metadata or its declared short-description prefix. Disabled Figma/security plugin
+entries are absent; no publisher procedure is shortened. All 125 selected Codex
+packages and 1,832 regular source/alias files match completely, while the 26
+curated-away aliases are absent and their central packages remain.
+Signed library `f719bf241fafd29702145d5fa2877a92b7a46cec` has independent complete
+3,849-object tree and recovery-map blob equality. Claude's fresh 78/78 described
+catalog is owner-reported; its changing foreign-owned budget is not overwritten.
+The [compact qualification receipt](skill-stack-doctor/catalog-qualification-20261018.json)
+retains complete public originals separately from the summary. A distinct native
+app-server reader timed out during initialization, so this batch has zero RPC
+package-read or refusal passes. Its exact owned child is absent. Natural Skill
+selection, paid task outcomes, complete descriptions and warm-session adoption
+remain unproved. Original quality gates, publication/readback and exact generated-
+state cleanup are still required to close this batch; generated native stores
+remain metadata-only, not evidence-archive inputs.
+
 ## Facts
 
-At 00:08-00:30 UTC on 18 October, the original `manage-skills` resolver,
+At 09:11 and 09:27 UTC on 18 October, the original `manage-skills` resolver,
 `repo status` and `skills list --json` revalidated current identities and choices.
-Complete package/source and upgrade evidence below retains its stated earlier
-observation scope; it is not a fresh universal file or latest-release comparison.
+Complete source/upgrade evidence below retains its stated observation scope;
+it is not a fresh universal publisher-file or latest-release comparison.
 All CLI operations use the physical package root with `--json --skills-root`.
 The ordinary external namespace is native state, not another library.
 
-| Subject                        | Observed state                                                                                                                                                                                             | Acceptance boundary                                                                                                                                        |
-| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills owner                   | Original Homebrew Skills Manager App/stamped CLI 1.42.1; matched original CLI lifecycle and approved risk                                                                                                  | Active upgrade, introductory Hindsight detail and original-view restoration observed; full rendered tail and warm-Agent lifecycle remain unverified.       |
-| Physical library and Git root  | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                                                 | Its parent and `$HOME/.skills-manager/external/skills-f329e13aba` namespace are not the package root.                                                      |
-| Sources                        | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                                                 | Acquisition labels do not prove authorship, current upstream revision or complete historical ancestry.                                                     |
-| Explicit deployment            | 693 pairs across 16 selected consumers; 56 native Agent records                                                                                                                                            | Nine native-adopted existing Mem0 paths are not nine new human choices, configured-Agent or useful-task counts.                                            |
-| Selected pairs                 | Codex 151; Claude Code 138; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1                                 | Preserve native specialties and original source ownership; warm refresh is not inferred from links.                                                        |
-| Source checkout                | 75 maintained packages and 744 regular package files at source preimage `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git repository bindings                                                  | Complete maintained-source/central path, byte and mode equality; bindings are not local checkout counts or universal publisher currency.                   |
-| Entry and category diagnostics | Every current ID has SKILL.md and one ordinary category tag; no entry at or below 800 bytes                                                                                                                | Resolve native record.path, not a display-name-derived directory. Size and tags do not prove source completeness or reliable selection.                    |
-| Native central backup          | Original device-local automatic backups `692d99dcb15ddf106ca19c320c8d0bd735ecabc3` then `c4445b33b45a989dddfe989f8b1e0d7f55c31afa`; working tree clean, current full remote tree and map bytes equal local | Both automatic commits remain unsigned and unrewritten; this batch preserves their native identity and records the complete map in signed source evidence. |
-| Current runtime versions       | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX 0.21.18 / native plugin same version                                                                                 | Individually observed original runtimes, not a fresh all-host latest-stable or model-use verdict.                                                          |
+| Subject                        | Observed state                                                                                                                                                                | Acceptance boundary                                                                                                                                  |
+| ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Skills owner                   | Original Homebrew Skills Manager App/stamped CLI 1.42.1; matched original CLI lifecycle and approved risk                                                                     | Active upgrade, introductory Hindsight detail and original-view restoration observed; full rendered tail and warm-Agent lifecycle remain unverified. |
+| Physical library and Git root  | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                    | Its parent and `$HOME/.skills-manager/external/skills-f329e13aba` namespace are not the package root.                                                |
+| Sources                        | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                    | Acquisition labels do not prove authorship, current upstream revision or complete historical ancestry.                                               |
+| Explicit deployment            | 584 pairs across 16 selected consumers; 101 undeployed packages retained                                                                                                      | Original native selections and recovery map agree; unused central copies are not automatically disposable.                                           |
+| Selected pairs                 | Codex 125; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1     | Preserve native specialties and original source ownership; warm refresh is not inferred from links.                                                  |
+| Source checkout                | 75 maintained packages and 744 regular package files at source preimage `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git repository bindings                     | Complete maintained-source/central path, byte and mode equality; bindings are not local checkout counts or universal publisher currency.             |
+| Entry and category diagnostics | Every current ID has SKILL.md and one ordinary category tag; no entry at or below 800 bytes                                                                                   | Resolve native record.path, not a display-name-derived directory. Size and tags do not prove source completeness or reliable selection.              |
+| Native central backup          | Signed curation `f719bf241fafd29702145d5fa2877a92b7a46cec` has complete remote tree/map equality; automatic HEAD later observed at `dc1151116ec04421cb19c8dc8387715116b30e06` | Preserve native automatic identity/history; the signed curation readback is not a claim that a later automatic HEAD was independently published.     |
+| Current runtime versions       | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX 0.21.18 / native plugin same version                                                    | Individually observed original runtimes, not a fresh all-host latest-stable or model-use verdict.                                                    |
 
 Claude's authorized source commit absorbed
 `agent-workstation-status/SKILL.md`, `automation-governance/SKILL.md` and
@@ -331,6 +354,15 @@ its writer's transition. An unchanged notice hold does not justify another
 failed source switch or a local updater.
 
 ### Useful selected native Skills and triggering
+
+The current original Codex prompt qualification improves description visibility
+without changing sources or user-selected models. Its same-catalog budget control,
+125 complete filesystem alias reads and retained central packages are in the
+[changed qualification](skill-stack-doctor/catalog-qualification-20261018.json).
+This is not actual model Skill loading, reliable natural selection or warm
+withdrawal/refusal. Do not repeat the closed initialization timeout, shorten
+publisher descriptions or treat Claude's reported fresh catalog as independent
+actual-consumer acceptance.
 
 Archify, Fireworks, HumanLayer show-me, Matt Pocock domain-modeling, bilingual
 Humanizer, media packages and native document plugins retain complete-source/
