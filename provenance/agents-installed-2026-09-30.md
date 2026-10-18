@@ -93,22 +93,24 @@ preserves the earlier run and caller failure as history. A complete current
 index freshness and actual warm Hermes model use remain unproved. Do not rerun
 the cost plan or restore a private database to conceal a native derived effect.
 
-Manager's original background coordinate input still refuses with
-`noWindowsAvailable`. Its aggregate list-row click again selected a deployment
-toggle rather than opening Hindsight detail. Original same-ID dry-run/deploy
-immediately restored Claude's selection, full source and all 693 pairs. The
-recreated link inode and mistake remain evidence, not a planned refusal test.
-The later authorized route attempt left the view at
-`tauri://localhost/global-workspace/claude_code`, with empty search, grid view
-and 138 managed/synced entries; the original library route is not restored.
-After the human unlocked the Mac, the original CUA screenshot succeeded but
-the AX page controls remained absent. The native File menu offered only
-window-closing commands and was cancelled. A later native Tab attempt reported
-a locked Mac again; no unlock loop, card hit, new daemon, vendor patch, focus
-takeover or restart followed. Hindsight GUI detail remains unproved.
-The consumed `native-recovery` sibling
-remains bound to this unfinished transition; its review date is not deletion
-authority.
+Manager's original Cmd+K route reached Hindsight detail. Its preceding native
+screenshot showed the physical central path, heading, introductory body and
+three source sections without the missing-content warning. Dashboard's recent
+`skill-stack-doctor` button also opened rendered body. Full native CLI/source/
+target equality and the two actual detail journeys retain their exact scope in
+[the existing receipt](agents-installed-2026-09-30.json#native_20261018_Manager_original_Hindsight_detail_and_read_preservation).
+The complete rendered tail and restoration to library/grid/empty search remain
+unproved. The last observed view is Hindsight detail over library/list/search
+`hindsight`; the earlier Claude-workspace route is historical, not current.
+At 06:59 UTC the one original observation following the human's unlock reply
+again returned a locked Mac; independent native session metadata also reported
+`CGSSessionScreenIsLocked=Yes`. No input, restart, authentication or view change
+followed. Earlier coordinate refusals and the accidental deployment toggle/
+immediate exact restoration remain preserved in signed history and the native
+receipts, not accepted refusal tests. The consumed `native-recovery` sibling
+stays bound to the unfinished transition; its review date is not deletion
+authority. Resume only after a material native-access change, without repeating
+unlock requests or unsafe aggregate-card clicks.
 
 MCP's runtime remains original MCPorter and native service/client owners.
 ToolHive stays intentionally retired. No evaluated candidate currently
@@ -127,9 +129,10 @@ remove administrator/ownerless management-environment inheritance, so this
 image is not installed or promoted. The
 [complete original-image receipt](agents-installed-2026-09-30.json#native_20261018_MCPHub_original_container_admission)
 retains the source, SBOM, warnings and decision; no third-party source patch or
-new runtime hides this result. Original CUA currently refuses window reads
-because the Mac is locked. This holds the personally verified detail journey,
-not independent work, and does not establish that Hindsight content is missing.
+new runtime hides this result. The latest original CUA window read refused with
+a locked Mac. The remaining complete-rendered-body and original-view restoration
+are held separately from the already observed introductory detail; the refusal
+does not establish that Hindsight content is missing or block independent work.
 
 The original-image decision is signed and published at `922e1dad`; all 6,279
 remote tree objects and four changed complete blobs equal the local source.
@@ -171,7 +174,7 @@ The ordinary external namespace is native state, not another library.
 
 | Subject                        | Observed state                                                                                                                                                                                             | Acceptance boundary                                                                                                                                        |
 | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills owner                   | Original Homebrew Skills Manager App/stamped CLI 1.42.1; matched original CLI lifecycle and approved risk                                                                                                  | Active upgrade verified; complete current GUI detail and warm-Agent lifecycle remain unverified.                                                           |
+| Skills owner                   | Original Homebrew Skills Manager App/stamped CLI 1.42.1; matched original CLI lifecycle and approved risk                                                                                                  | Active upgrade and introductory Hindsight detail observed; full rendered tail, original-view restoration and warm-Agent lifecycle remain unverified.       |
 | Physical library and Git root  | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                                                 | Its parent and `$HOME/.skills-manager/external/skills-f329e13aba` namespace are not the package root.                                                      |
 | Sources                        | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                                                 | Acquisition labels do not prove authorship, current upstream revision or complete historical ancestry.                                                     |
 | Explicit deployment            | 693 pairs across 16 selected consumers; 56 native Agent records                                                                                                                                            | Nine native-adopted existing Mem0 paths are not nine new human choices, configured-Agent or useful-task counts.                                            |
@@ -504,6 +507,19 @@ read here. Rejected ordering and earlier Errors remain evidence. The source
 has no Git remote; no remote publication is inferred. Original-tab recovery,
 future cadence, frozen history and remaining consumers keep the program open.
 No accepted page or native model operation is repeated.
+
+The later signed MEMORY source `b941d8f` has all three complete document blobs
+equal to its working tree. Root also read the complete official ETHOS glossary
+at `adda1acb49fc0f787c39b682ab6c8be54d7a33a3`: all twenty definitions, 472 words
+and 3609 bytes match its committed original. Ten public-record qualification
+checks agree. The owner reports one source capture, one implicit refresh,
+definition-equivalent output, twelve same-app checks and exact caller/tab
+cleanup; production body, GUI and private receipts are not independently read
+here. The initial checker false positive and native read refusals remain
+preserved. Native trace, watcher and whole-caller clocks are 163.857,
+207.889882 and 215.826635 seconds respectively. This is complete public-source
+and signed-document acceptance, not installed ETHOS, future cadence, frozen
+history, current Component delivery or whole-program completion.
 
 Root accepts changed original evidence and actual rule behavior only. Do not
 harvest private sessions, patch vendors, feed handwritten answers to refresh,
