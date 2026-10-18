@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 18:51 UTC on 18 October. The same eight-outcome Goal
+The latest safe-boundary review was at 19:03 UTC on 18 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -662,8 +662,24 @@ retain exact trees, refs and limits.
 
 Forward-only provenance compaction retains complete historical JSON values,
 IDs, status fields and failures in signed Git originals, rather than duplicating
-bulk captures in current source. The
-[accepted compaction](agents-installed-2026-09-30.json#native_20261018_forward_provenance_bulk_compaction)
+bulk captures in current source.
+
+The [bounded convergence capture closeout](agents-installed-2026-09-30.json#native_20261019_convergence_capture_reference_closeout)
+replaces one three-record historical collection in the existing
+`convergence-engine-source-reconciliation-20261005.json` with its immutable
+`dbe2c227` Git/blob/pointer reference. The complete local and remote original
+match; reconstruction preserves all original values and every acceptance,
+failure and recovery field. The receipt falls from 868,669 to 6,868 bytes,
+removing 861,801 redundant working-tree bytes without losing history or
+changing source packages. Its inode, mode and owner remain equal. No scratch,
+new manager, model run or service is created. Native postflight still matches
+262 IDs, 584 selections, 16 consumers and all 101 retained undeployed packages.
+Original Manager is installed at 1.42.2 but running PID 6436 and its bridge
+remain 1.42.1. Both exact recovery identities remain consumed; neither is
+deleted to manufacture closeout. Final three-file publication is a separate
+exact remote-ref/signature/full-blob check, not another progress ledger.
+
+The [accepted compaction](agents-installed-2026-09-30.json#native_20261018_forward_provenance_bulk_compaction)
 and [latest catalog cleanup](skill-stack-doctor/catalog-qualification-20261018.json)
 preserve original parent/foreign sibling identities and consumed Manager recovery.
 The [second exact capture compaction](agents-installed-2026-09-30.json#native_20261018_second_forward_provenance_capture_compaction)
