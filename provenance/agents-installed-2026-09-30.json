@@ -24342,7 +24342,10 @@
       "repeated_advisory_scan_or_vulnerability_free_claim": false
     },
     "matched_original_lifecycle": {
-      "versions": ["1.42.1", "1.42.2"],
+      "versions": [
+        "1.42.1",
+        "1.42.2"
+      ],
       "complete_fixed_input": "domain-modeling: five unchanged complete package files",
       "native_operations_each": 26,
       "initial_and_final_original_repo_status_retained": true,
@@ -24394,7 +24397,11 @@
       "original_diskutil_eject_exit": 0,
       "owned_candidate_mount_absent": true,
       "exact_workspace": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/skills-manager-1422-official-supply-20261019",
-      "filesystem_cleanup_preview": ["evidence", "baseline-1421", "candidate-1422"],
+      "filesystem_cleanup_preview": [
+        "evidence",
+        "baseline-1421",
+        "candidate-1422"
+      ],
       "filesystem_cleanup_complete": true,
       "exact_removed_regular_files": 188,
       "exact_removed_directories": 45,
@@ -24959,5 +24966,282 @@
     },
     "same_eight_outcomes_preserved": true,
     "whole_goal_complete": false
+  },
+  "native_20261019_MEMORY_changed_public_source_native_guards_and_release_acceptance": {
+    "record_type": "Changed signed public-source and original installed-guard acceptance; private runtime scopes remain owner-reported",
+    "at_utc": "2026-10-18T19:35:58.838402+00:00",
+    "source_preimage_HEAD": "25de14afa590cfaa74893308c5669e3214babf4f",
+    "controlled_inputs": [
+      "provenance/agents-installed-2026-09-30.md",
+      "provenance/agents-installed-2026-09-30.json"
+    ],
+    "preimage_refs": {
+      "commit": "25de14afa590cfaa74893308c5669e3214babf4f",
+      "markdown_sha256": "70e02976b09ff750d90d43dfc8a038323eada8eed014c5ddce0c49cabfc6d02c",
+      "json_sha256": "dd2be075f2284de01b0781ba30d68c5666ed1dd854984bc520f68ee61d9f6344"
+    },
+    "frozen_MEMORY_source": {
+      "root": "/Users/yheng/projects/agent-memory",
+      "commit": "c9016b07721947e61eecb6ef967076354ba29ff1",
+      "previous_accepted_commit": "8e64533e53a703b06a96c62fdd844672b335020a",
+      "local_signature_valid": true,
+      "working_tree_clean_at_freeze": true,
+      "remote_names": [],
+      "complete_changed_file_manifests": [
+        {
+          "path": "docs/acceptance.md",
+          "blob": "1fa5dfdf7b3d2b8780945509d2bff072536f9cac",
+          "bytes": 1048439,
+          "sha256": "6635286569ff2bddbd5320aa5af080bd9fe970d45ac6a40df79b23b2a5be2278",
+          "complete_current_file_equal_at_freeze": true
+        },
+        {
+          "path": "docs/runbook.md",
+          "blob": "185f88defc8b37f01b27743417079f5089871e60",
+          "bytes": 275915,
+          "sha256": "78660f229c7b1d65dbd9078c9eab1bb86d42f3ac7da0ee4139c66ccb49dbda9b",
+          "complete_current_file_equal_at_freeze": true
+        },
+        {
+          "path": "docs/superpowers/plans/2026-10-01-mem0-runtime.md",
+          "blob": "2b3b7d7f4a6000de2c651c8374c3fe0208f64629",
+          "bytes": 132566,
+          "sha256": "c53103ffb4092015a2b2f9b51b22826e791c61f2e337c62ac7727155761cde41",
+          "complete_current_file_equal_at_freeze": false
+        },
+        {
+          "path": "integrations/hindsight/tests/test_official_native_outcomes_postgres.py",
+          "blob": "7e451be15ba47e3f0d081dbe07d3fe235139048c",
+          "bytes": 46265,
+          "sha256": "2faa925c971a775379a85f44542c361ad6ca343f23f1cfd1e045da9d197fd071",
+          "complete_current_file_equal_at_freeze": true
+        },
+        {
+          "path": "integrations/hindsight/tests/test_official_control_plane.py",
+          "blob": "c3c9639f9deb3a6b73263b871c9e9c28f8420a4c",
+          "bytes": 12421,
+          "sha256": "4baa28f0b0b6c9a5ae967f4f776502a74901cb7706a19023f4daf77f1d978317",
+          "complete_current_file_equal_at_freeze": true
+        }
+      ],
+      "complete_selected_acceptance_sections": [
+        {
+          "heading": "Native CLI lifecycle and installed-history test binding (2026-10-18)",
+          "lines": [
+            3373,
+            3420
+          ],
+          "bytes": 3259,
+          "sha256": "c8322d8abfa82b88dc10d4b53791c3f6cb66e26147c2a033afb9b1d156d0c25d",
+          "complete_selected_section_read": true
+        },
+        {
+          "heading": "Original HTTP source-reset characterization and official report (2026-10-18)",
+          "lines": [
+            3421,
+            3469
+          ],
+          "bytes": 3300,
+          "sha256": "5614346582cb58aa4467d5875ebf07d4e00155413b508336c3a5bcd11dbef0de",
+          "complete_selected_section_read": true
+        },
+        {
+          "heading": "Official Control Plane 5452 merge and release boundary (2026-10-18)",
+          "lines": [
+            3470,
+            3556
+          ],
+          "bytes": 5786,
+          "sha256": "a19b9ee1c7c635335aabac6d73a224af6f167082189679f4f4aa990550b81352",
+          "complete_selected_section_read": true
+        },
+        {
+          "heading": "Changed-Node native Control Plane ingress qualification (2026-10-18)",
+          "lines": [
+            3557,
+            3590
+          ],
+          "bytes": 2246,
+          "sha256": "b0d5e134482280931f794c83bdbf49c674182aba73f6776c4bdd65dff33bc5d9",
+          "complete_selected_section_read": true
+        },
+        {
+          "heading": "Original Skills Manager and physical operator-route consumption (2026-10-18)",
+          "lines": [
+            3591,
+            3627
+          ],
+          "bytes": 2366,
+          "sha256": "a4bae011f74597a3f064bc4a2fb435540536c090c79d502a0c3780e15a6cf5af",
+          "complete_selected_section_read": true
+        }
+      ],
+      "complete_file_equality_not_private_runtime_acceptance": true,
+      "task_identities": 31,
+      "checked_task_states": 24,
+      "all_task_checkbox_lines_equal_previous_accepted_source": true
+    },
+    "independent_original_installed_source": {
+      "native_owner": "Existing uv hindsight-embed 1.0.0",
+      "resolved_site_packages": "/Users/yheng/Library/Application Support/uv/tools/hindsight-embed/lib/python3.13/site-packages",
+      "three_original_files": [
+        {
+          "path": "hindsight_api/engine/memory_engine.py",
+          "bytes": 1178915,
+          "sha256": "4dccbd28798f05791071959aaa6c832e51ca7138c1fb6b3b122997682340c4e2",
+          "original_RECORD_hash_and_size_equal": true
+        },
+        {
+          "path": "hindsight_api/engine/reflect/agent.py",
+          "bytes": 116049,
+          "sha256": "cc81c33c2038d734c46a684d99d0f583088820fd48be3217e55e9cddd6fff680",
+          "original_RECORD_hash_and_size_equal": true
+        },
+        {
+          "path": "hindsight_api/engine/reflect/tools.py",
+          "bytes": 30231,
+          "sha256": "e1ef6d5e63bf3f5afd7ce8aee7db939449c5f4c0c6abc75d62952d0b8e790078",
+          "original_RECORD_hash_and_size_equal": true
+        }
+      ],
+      "no_import_server_start_or_private_config_read": true,
+      "complete_clear_observations_for_memory_lines": [
+        11825,
+        11883
+      ],
+      "reset_contract": "Source requeue requires deleted_count > 0; job submission additionally requires enabled auto-consolidation. Zero count resets neither source nor job.",
+      "reflect_contract": "agent.py returns final synthesis before retrieval in the last iteration; memory_engine.py applies LOW multiplier 0.5. The public owner reports the configured four-iteration base, hence two iterations; global configuration was not read.",
+      "expand_contract": "Complete tool_expand lines 542-714 filter facts and source documents independently before fetching source text; a missing scoped document identity fails closed.",
+      "token_qualification": "Owner-reported four-original 11361 tokens and serialized 12240 exceed its cited 8192 recalled-chunk allocation, not a proved global-context limit. No production tokenization or expansion replay.",
+      "witness_cleanup_source": "NativeSourceRequeueHttpTests delegates to NativeDiagnosticsLifecycleTests.asyncSetUp. The original addAsyncCleanup is registered before generated role/database creation, checks their absence and closes admin. Test finally closes engine/connection and restores environment/config cache.",
+      "cleanup_source_is_not_current_private_store_inspection": true
+    },
+    "official_forge_observation": {
+      "native_tool": "Original gh api; no prompt, closed stdin, per-call 30-second subprocess deadline",
+      "latest_stable": "v1.0.0",
+      "published_at": "2026-10-13T14:08:48Z",
+      "draft_or_prerelease": false,
+      "annotated_tag": "07505046ca6df09e3792e03d63a6c52f28248c10",
+      "exact_tag_source": "39c65ffe2f140d0c84cee58566cad8900c5b9908",
+      "tag_signature": "unsigned; source identity is not a signature claim",
+      "original_PRs": [
+        {
+          "URL": "https://github.com/vectorize-io/hindsight/pull/5667",
+          "merged": true,
+          "draft": false,
+          "merge": "e6620f6bce9df412c19619d598cdfe2d2b742821",
+          "merged_at": "2026-10-16T12:05:21Z",
+          "ahead_of_stable": 50,
+          "behind_stable": 0,
+          "scope": "UI-session-required header; forwarded data-plane 401 stays 401, not outer-502 equivalence"
+        },
+        {
+          "URL": "https://github.com/vectorize-io/hindsight/pull/5677",
+          "merged": true,
+          "draft": false,
+          "merge": "45616ffe315202fec256659d234c524bfd3a5f69",
+          "merged_at": "2026-10-16T13:55:05Z",
+          "ahead_of_stable": 56,
+          "behind_stable": 0,
+          "scope": "Expanded-only facts become citable/public based_on; all-invalid-ID fallback separate"
+        }
+      ],
+      "stable_includes_either_merge": false,
+      "installed_adoption_claimed": false,
+      "source_reset_issue": {
+        "URL": "https://github.com/vectorize-io/hindsight/issues/5731",
+        "state": "open",
+        "author": "HengYangDS",
+        "scope": "Explicit operator source reset, not indefinite automatic retries"
+      },
+      "new_forge_mutation_clone_or_installation": false
+    },
+    "actual_selected_knowledge_read": {
+      "consumer": "This existing Codex conversation",
+      "complete_Skill": "/Users/yheng/.codex/skills/knowledge-base/SKILL.md",
+      "physical_target": "/Users/yheng/Library/Application Support/Semantica/README.md",
+      "bytes": 57458,
+      "sha256": "1e7e8d0ebc92c841f61aa44bd48d6065979ea3242d121c1e4446c8b9c5755c8a",
+      "mode": "0644",
+      "inode": 3208902867,
+      "uid": 501,
+      "gid": 20,
+      "complete_original_read": true,
+      "routing": "Native harness transcripts, both Codex roots and preserved source-missing export; old Episodic indexing/cache instructions historical only",
+      "new_graph_edition_transcript_lookup_or_all_consumer_reload": false,
+      "Root_changed_target_store_or_service": false
+    },
+    "changed_original_owner_reports_not_replayed": {
+      "native_CLI": "Original 1.0.0/Python3.13.16 provisioning, authentication and two shutdown cycles",
+      "fixed_offline_gate": "21 passing cases; moved ExistingChunk import and candidate loader corrected in owned test only",
+      "source_reset_witness": "HTTPX ASGI/isolated PostgreSQL;47.775 native seconds;HTTP200 deleted_count0 with unchanged target/peer rows and no job. Characterization, not history recovery.",
+      "changed_Node": "Node26.12.0; six composed native-HTTP cases pass; full thirteen-case module remains RED with five assertion failures across three original policy IDs",
+      "private_custody": "Original agent-memory reflect-capacity-20261007T0700Z owner retains logs, SQL, browser, failed and cleanup receipts. Not read, hashed, indexed or copied here.",
+      "composed_HTTP_not_browser_or_interposition_removal": true,
+      "MEMORY_consumed_Manager_evidence_without_replay": true,
+      "fourth_Hermes_Decisions_candidate": "Rejected for paragraph ceilings and useful synthesis; complete original retrieval unproved. No fifth prompt-only trial."
+    },
+    "preserved_current_boundaries": {
+      "native_Manager_reads": "Original resolver, physical root, complete repo status/agents list/skills list JSON parsed",
+      "IDs": 262,
+      "pairs": 584,
+      "consumers": 16,
+      "retained_undeployed": 101,
+      "central_HEAD": "dc1151116ec04421cb19c8dc8387715116b30e06",
+      "recovery_map_sha256": "9182e13a455385c69fa6e5ce624ed4d53cd04aa33e7012d449f1fffadf1e0389",
+      "source_Skill_tree": "12e0fe0c10e97e3d313d93b1406886bd1d530b7c",
+      "Manager_installed": "1.42.2",
+      "Manager_running_PID": 6436,
+      "published_bridge": "1.42.1",
+      "native_session_metadata": "CGSSessionScreenIsLocked=Yes; no repeated GUI control or unlock request",
+      "consumed_recovery_inodes": [
+        3646485979,
+        3555383972
+      ],
+      "all_219_prior_top_level_values_equal": true,
+      "same_eight_outcomes_preserved": true,
+      "models_credentials_locks_stores_deployments_foreign_work_not_changed": true
+    },
+    "observer_errors": [
+      {
+        "native_read": "First context-mode CLI parsing assumed a data envelope; original agents list and skills list are top-level arrays. Shape correction yielded complete 262/584/16/101 without state repair.",
+        "effect": "No package, DB or settings write"
+      },
+      {
+        "native_write": "First apply_patch rejected a context match before mutation; exact current source was reread and the narrow hunk applied.",
+        "effect": "Only the two admitted progress files change"
+      }
+    ],
+    "housekeeping": {
+      "new_scratch_sessions_services_controllers_schedulers_or_model_inference": false,
+      "no_consumed_or_foreign_state_deleted": true,
+      "unique_evidence_retained_at_fixed_original_owners": true
+    },
+    "owner": "Root current source/acceptance; MEMORY exclusive runtime/test/source writer; Fleet Hermes/shared GUI owner",
+    "next_action": "Publish and completely read back this exact two-file batch. MEMORY advances independent Q5/Q7; Q1.4/Q1.5 require supported exact-scope complete-source fixed-iteration preflight before generation. Accept changed owner deliveries once; no unchanged retry or new evaluator.",
+    "review_date": "2026-10-19",
+    "unproved": [
+      "Underlying private runtime/SQL/browser and production cleanup independently accepted here",
+      "Exact-source recovery and seven mandatory MEMORY tasks",
+      "Manager actual activation/tail and Hermes warm lifecycle",
+      "Faithful canonical export and unified MCP GUI/marketplace/production consent/retained-client lifecycle",
+      "Current ETHOS receiving acceptance and all-host latest-stable currency"
+    ],
+    "same_eight_outcomes_preserved": true,
+    "whole_goal_complete": false,
+    "quality": {
+      "native_fmt": "deno task fmt",
+      "native_check": "deno task check",
+      "original_Prettier": "3.9.10",
+      "exit_codes": [
+        0,
+        0
+      ],
+      "unchanged_second_formatter_pass": true,
+      "git_diff_check": true,
+      "all_219_prior_values_and_22_headings_equal": true,
+      "publisher_originals_outside_formatter_scope": true,
+      "regressions": "Same formatter/tests/declared inputs; accepted 20 real-file cases reused, not replayed"
+    }
   }
 }

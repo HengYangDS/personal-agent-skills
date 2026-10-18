@@ -42,7 +42,9 @@ records one original background Manager followthrough after it was found stopped
 Search was restored; full detail still could not open. Complete native Hindsight
 reads and all central choices remain equal. MEMORY's new signed local source
 `8e64533e` supplies complete public handoff bytes for one source-attributed
-four-paragraph page/browser journey; its seven mandatory tasks remain open.
+four-paragraph page/browser journey. The [changed native-source acceptance](agents-installed-2026-09-30.json#native_20261019_MEMORY_changed_public_source_native_guards_and_release_acceptance)
+at fixed `c9016b07` additionally verifies original installed-source guards and the
+corrected physical knowledge route; its seven mandatory tasks remain open.
 ETHOS's earlier installation acceptance stays at its exact `67ce03fb7` source.
 The [changed source/owner checkpoint](agents-installed-2026-09-30.json#native_20261019_scoped_upstream_and_ETHOS_handoff_acceptance)
 verifies complete preservation of seven dirty files and twelve outputs at
@@ -566,9 +568,47 @@ derived candidates, 548 failure markers, earlier RED/raw-ID recovery,
 current-source lifecycle and other consumers. The 31 task identities and
 24 checked states are preserved, not whole-goal completion.
 
+The [changed MEMORY acceptance](agents-installed-2026-09-30.json#native_20261019_MEMORY_changed_public_source_native_guards_and_release_acceptance)
+freezes signed `c9016b07` rather than following every later edit. Root compares
+all five changed complete public files with that commit and reads each relevant
+acceptance section, both affected test procedures and their native cleanup owner.
+The original uv-installed Hindsight 1.0.0 source matches its RECORD for the three
+inspected engine files. Its source reset and job submission both require a positive
+deleted-observation count. Reflect's final iteration permits no retrieval; the
+owner's four-iteration base with LOW permits only two iterations. Fact and source
+document visibility are checked independently before chunk text is fetched.
+These original guards explain why another prompt-only retry cannot repair the
+retained exact-source gap. No fifth generation or policy/model/budget change follows.
+
+The owner reports one passing 47.775-second HTTP/isolated-PostgreSQL characterization,
+not history recovery. Root verifies that its actual test expects HTTP 200 with
+`deleted_count:0`, unchanged target/peer rows and no consolidation job; registered
+async cleanup removes only the generated database and role. The changed Node
+qualification reports six composed native-HTTP passes while the full thirteen-case
+module retains three RED policy IDs and five assertion failures. Its private
+runtime/log/SQL/browser receipts were not read or replayed here. Those results do
+not qualify browser recovery or removal of existing interpositions.
+
+Fresh official forge reads prove PR5667 and PR5677 merged, respectively 50 and 56
+commits beyond the exact latest-stable v1.0.0 source `39c65ffe`. Neither merge is
+included in that stable source; no unreleased-main installation follows.
+[Issue5731](https://github.com/vectorize-io/hindsight/issues/5731) remains open and
+requests explicit operator source reset, not automatic repeated retries.
+
+Root's complete actual `knowledge-base` read resolves the physical Semantica
+operator guide: 57,458 bytes, SHA256
+`1e7e8d0ebc92c841f61aa44bd48d6065979ea3242d121c1e4446c8b9c5755c8a`.
+Its current conversation route names both native Codex transcript roots and the
+preserved source-missing export; old Episodic indexing/cache instructions are
+historical. This accepts the changed physical source and one actual selected
+Skill read, not a new graph edition, transcript ingestion or every running
+consumer's reload. No source, store or service was changed by Root.
+
 Owner/next action: MEMORY closes the remaining source/history/consumer tasks
 and supplies changed complete public originals through its existing native
-owner. Root accepts those originals once without replaying generation.
+owner. Q1.4/Q1.5 stay open until a supported exact-scope, complete-source,
+fixed-iteration route passes preflight; independent Q5/Q7 work advances instead.
+Root accepts changed originals once without replaying generation.
 Preserve cadence and failed receipts; no timeout expansion, handwritten answers,
 regeneration, private-session harvesting, vendor patch, bus or externally paused
 model-service restart.
