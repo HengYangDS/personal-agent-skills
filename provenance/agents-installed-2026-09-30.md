@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 18:29 UTC on 18 October. The same eight-outcome Goal
+The latest safe-boundary review was at 18:51 UTC on 18 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -217,6 +217,22 @@ an unsupported original-source claim. OMP/Prime/Claude misses, malformed results
 and timeouts stay failed closed trials. A separate Codex app-server initialization
 timed out; it adds zero RPC read/refusal passes. Do not force Skill loading,
 repeat unchanged model attempts, shorten descriptions or infer model advantage.
+
+The [bounded harness-oracle review](agents-installed-2026-09-30.json#native_20261019_harness_oracle_source_owner_decision)
+preserves the complete unchanged 10,102-byte `convergence-engine` source and
+both original native streams. Deterministic rereading reproduces the frozen
+8/10 versus 7/10 totals and 6/8 versus 5/8 held-out totals without inference.
+The prompt enumerates labels but does not bind a focal operation, causal actor
+or claimed acceptance: `lock_proved`, `read_not_use` and `foreign_dirty` can
+refer to different operations in the same observation. A successful read and
+absence of a state mutation are different facts, not competing verdicts.
+This is a diagnosed attribution-scope gap, not evidence of Skill superiority
+or a vendor defect. Keep every old input, label, score and failure unchanged;
+the candidate remains held and undeployed. Root's source-owner decision is
+no change to the installed recipe. Before a new independent comparison, the
+existing evaluation owner must bind each focal operation/subject, causal actor,
+permitted effect and observable acceptance in its current task contract,
+then freeze fresh independent cases. No new evaluator or model run follows.
 
 The English Humanizer report lacks verified custody of five original files and
 one caller correction at retired paths. Preserve the report as unverified;
