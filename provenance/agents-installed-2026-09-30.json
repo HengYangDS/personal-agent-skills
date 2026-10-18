@@ -23852,13 +23852,27 @@
         "archive": "provenance/skill-stack-doctor/native-presentation-task-20261018.zip",
         "member": "manifest.json"
       },
-      "exact_cleanup_pending": true,
+      "exact_cleanup_pending": false,
       "regular_files_to_remove": 21,
       "literal_module_symlink_to_remove": 1,
       "empty_directories_to_remove": 2,
       "keep": "output/skills-management-brief.pptx",
       "current_consumer": "This signed publication, full remote readback and exact archive-backed task cleanup",
-      "exit_condition": "After complete remote archive/source equality, remove only manifest-hash/mode/inode-qualified temporary files, exact module symlink and proved-empty .codex-build/.codex-finalizer; keep human output and all foreign/recovery state"
+      "exit_condition": "After complete remote archive/source equality, remove only manifest-hash/mode/inode-qualified temporary files, exact module symlink and proved-empty .codex-build/.codex-finalizer; keep human output and all foreign/recovery state",
+      "at_utc": "2026-10-18T15:29:55.527834+00:00",
+      "exact_manifest_qualified_regular_files_removed": 21,
+      "regular_file_bytes_removed": 1019301,
+      "exact_literal_module_symlink_removed": true,
+      "two_exact_empty_temporary_directories_absent": true,
+      "final_human_output_preserved_with_original_bytes_inode_mode_owner": true,
+      "foreign_evidence_parent_and_consumed_recovery_equal": true,
+      "owned_holder_check": {
+        "native_command": "deadline-bound lsof +D <exact task workspace>",
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr_bytes": 0
+      },
+      "published_manifest_retained": "9c035115e3d5a44f1e89a843a5e39eb481ec6d2b:provenance/skill-stack-doctor/native-presentation-task-20261018.zip#manifest.json"
     },
     "protected": {
       "source_Skill_tree": "12e0fe0c10e97e3d313d93b1406886bd1d530b7c",
@@ -23877,7 +23891,7 @@
       "all-host latest-stable and all eight complete outcomes"
     ],
     "owner": "Existing Root source task; each consumer/config/runtime remains with its sole original owner",
-    "next_action": "Signed publish and completely read back these exact three source files; perform manifest-qualified temporary cleanup, retain original outputs and failures, then accept only materially changed peer deliveries once",
+    "next_action": "Publish the compact cleanup closure, verify its complete two changed remote blobs; accept only materially changed sole-owner deliveries without replaying accepted tasks or unchanged failures. All eight required outcomes stay active.",
     "review_date": "2026-10-19",
     "same_eight_outcomes_preserved": true,
     "whole_goal_complete": false,
@@ -23888,6 +23902,21 @@
       "existing_twenty_real_file_regressions": "Previously qualified and reused: no formatter/test/declared-input-contract change",
       "git_diff_check": true,
       "publisher_sources_not_formatter_inputs": true
+    },
+    "native_closeout": {
+      "signed_commit": "9c035115e3d5a44f1e89a843a5e39eb481ec6d2b",
+      "forge_verified": true,
+      "forge_reason": "valid",
+      "complete_remote_tree_entries_equal": 6295,
+      "complete_changed_blobs_equal": 3,
+      "complete_remote_archive_members_bytes_and_modes_equal": 27,
+      "fresh_remote_main_equal": true,
+      "original_no_prompt_forge_caller_deadline_seconds": 45,
+      "new_remote_bulk_files": 0,
+      "source_Skill_tree_preserved": true,
+      "recovery_map_preserved": true,
+      "exact_cleanup_accepted": true,
+      "history_rewritten": false
     }
   }
 }

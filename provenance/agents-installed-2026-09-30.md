@@ -43,9 +43,11 @@ now reference their complete signed and remote-reverified Git originals, removin
 54,377,595 working-tree bytes while preserving every other recorded value.
 This is maintenance progress, not new GUI or capability acceptance. The new six-slide
 editable management brief now has complete frozen-source, native package/layout,
-full-render and refusal-control acceptance. Its full public originals are verified
-in one archive; signed publication and archive-qualified temporary cleanup remain
-this batch's exit condition. MCP's terminal handoff retracts its earlier App-restart
+full-render and refusal-control acceptance. Signed `9c03511` has complete
+6,295-entry remote-tree and three changed-blob readback; every original archive
+member and mode matches. Its 21 qualified temporary files, exact module symlink
+and two empty build directories are removed; the human output stays intact.
+MCP's terminal handoff retracts its earlier App-restart
 advice: original stop/control refusals stay preserved, and no restart is arranged.
 Accept changed native deliveries once. Unchanged
 failed routes stay closed; no scheduler, new manager, controller, vendor patch
@@ -210,8 +212,12 @@ The corrected supported environment produced identical final bytes: 38,960 bytes
 SHA256 `ce7d0ef84b1e1da4db402a7e4efe2ab1c39b287eb4cdec786c8880b5bf3efe36`.
 All 27 archive members, full bytes and original modes match. This closes one real
 presentation task, not PowerPoint/Google Slides GUI, broad triggering or warm
-consumer acceptance. Publication and exact temporary cleanup remain this batch's
-exit condition; the human PPTX is retained under `build/artifacts/`.
+consumer acceptance. Signed `9c03511` has complete 6,295-entry remote-tree and
+three changed-blob readback, including every original archive member and mode.
+Its 21 manifest-qualified temporary files (1,019,301 bytes), exact module symlink
+and two empty build directories are absent. The human PPTX remains with the same
+bytes, inode, `0600` mode and owner under `build/artifacts/`; foreign evidence,
+central choices and consumed Manager recovery remain unchanged.
 
 Owner/next action: Root and the actual permitted consumer complete one genuinely
 unfinished task only after a materially changed prerequisite. Bind complete
