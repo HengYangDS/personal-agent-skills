@@ -98,11 +98,15 @@ Manager's original background coordinate input still refuses with
 toggle rather than opening Hindsight detail. Original same-ID dry-run/deploy
 immediately restored Claude's selection, full source and all 693 pairs. The
 recreated link inode and mistake remain evidence, not a planned refusal test.
-Empty search and the original grid view are restored; no more aggregate clicks,
-new GUI daemon, vendor patch, foreground takeover or user-session restart follow.
-Root's latest original CUA window read on 18 October returned a locked Mac and
-no screenshot or accessibility state; no input was sent. Hindsight GUI detail
-remains unproved. The consumed `native-recovery` sibling
+The later authorized route attempt left the view at
+`tauri://localhost/global-workspace/claude_code`, with empty search, grid view
+and 138 managed/synced entries; the original library route is not restored.
+After the human unlocked the Mac, the original CUA screenshot succeeded but
+the AX page controls remained absent. The native File menu offered only
+window-closing commands and was cancelled. A later native Tab attempt reported
+a locked Mac again; no unlock loop, card hit, new daemon, vendor patch, focus
+takeover or restart followed. Hindsight GUI detail remains unproved.
+The consumed `native-recovery` sibling
 remains bound to this unfinished transition; its review date is not deletion
 authority.
 
@@ -175,7 +179,7 @@ The ordinary external namespace is native state, not another library.
 | Source checkout                | 75 maintained packages and 744 regular package files at source preimage `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git repository bindings                                                  | Complete maintained-source/central path, byte and mode equality; bindings are not local checkout counts or universal publisher currency.                   |
 | Entry and category diagnostics | Every current ID has SKILL.md and one ordinary category tag; no entry at or below 800 bytes                                                                                                                | Resolve native record.path, not a display-name-derived directory. Size and tags do not prove source completeness or reliable selection.                    |
 | Native central backup          | Original device-local automatic backups `692d99dcb15ddf106ca19c320c8d0bd735ecabc3` then `c4445b33b45a989dddfe989f8b1e0d7f55c31afa`; working tree clean, current full remote tree and map bytes equal local | Both automatic commits remain unsigned and unrewritten; this batch preserves their native identity and records the complete map in signed source evidence. |
-| Current runtime versions       | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX 0.21.17 / native plugin same version                                                                                 | Individually observed original runtimes, not a fresh all-host latest-stable or model-use verdict.                                                          |
+| Current runtime versions       | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX 0.21.18 / native plugin same version                                                                                 | Individually observed original runtimes, not a fresh all-host latest-stable or model-use verdict.                                                          |
 
 Claude's authorized source commit absorbed
 `agent-workstation-status/SKILL.md`, `automation-governance/SKILL.md` and
@@ -211,10 +215,12 @@ boundary on 18 October Asia/Shanghai, unless an existing exact recovery or
 external-response condition below applies. No scheduler is authorized.
 
 The original Manager upgrade, recovery-map correction, signed
-publication/readback and its fixture/npm cleanup are accepted. The current
-OMX native plugin source, isolated full-read/withdrawal/refusal/restoration
-journey, signed source publication/full readback and exact fixture/reader cleanup
-are accepted. Preserve the failed transports and fixed-source read reuse; do
+publication/readback and its fixture/npm cleanup are accepted. The earlier
+OMX 0.21.17 publication and lifecycle retain their dated acceptance. Current
+0.21.18 source/cache equality, isolated full-read/withdrawal/refusal/restoration
+and exact fixture/reader cleanup pass in the
+[changed native receipt](oh-my-codex/omx-02118-native-plugin-20261018.json).
+Its signed publication/readback remains pending. Preserve failed transports and fixed-source read reuse; do
 not repeat the accepted Manager upgrade or unchanged README fetch. Current
 OMX model benefit, hook execution and warm-consumer lifecycle remain distinct
 unproved requirements, not another source inventory.
@@ -351,8 +357,11 @@ Manager restart qualified the official 1.42.1 installation and original library
 grid/empty-search restoration are now accepted. Background coordinate input
 still returned `noWindowsAvailable`, and an AX aggregate hit caused the recorded
 immediate Hindsight rollback. Current full-detail rendering is therefore held,
-not proved by complete backend reads. The current Mac is locked; reopen after
-a material unlock with a safely addressable supported background control.
+not proved by complete backend reads. The later unlocked read confirmed the
+Claude workspace, not Hindsight detail; its page controls were not safely
+addressable. Original library-page restoration is still incomplete. Reopen
+only when the exact native background control is effective, not by repeating
+coordinate refusal or asking the human for screenshots.
 Root personally verifies the requested detail rather than asking for a screenshot.
 Do not repeat the same refusal, guess a card hit, relaunch or take focus.
 Qwen's earlier original ACP/source lifecycle remains accepted at its dated
