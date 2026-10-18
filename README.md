@@ -51,7 +51,13 @@ On this host the resolved interpreter is
 This is destination-discovered configuration, not a portable hard-coded
 runtime. [Complete qualification](provenance/capability-admission/diagram-design-20261013/receipt.json)
 records stable Playwright 1.63.0, the original backend export and its exact
-pixel/transparency limits. Original Manager metadata on 16 October 2026 UTC
+pixel/transparency limits as the 13 October observation. The later
+[original export trial](provenance/capability-admission/diagram-design-20261013/results/export-20261018/acceptance.json)
+verifies current stable Playwright 1.64.0 and repairs its compatible headless
+browser through the same native installation owner. The tested Archify-to-
+Diagram-Design export fails visible fidelity despite successful execution;
+do not treat that cross-renderer trial as a new design or usable canonical
+export. Original Manager metadata on 16 October 2026 UTC
 shows `diagram-design` (ID `46a15f99-fcfc-4c3a-85d2-0aaa9c676a42`) installed
 from `cathrynlavery/diagram-design/diagram-design` through skills.sh and explicitly
 deployed to Claude Code, Codex and Hermes. These facts do not prove warm GUI

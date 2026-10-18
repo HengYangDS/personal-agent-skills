@@ -1,0 +1,138 @@
+{
+  "schema": "bounded-native-export-acceptance-v1",
+  "observed_at_utc": "2026-10-18T04:33:00Z",
+  "status": "Native browser prerequisite repaired; cross-renderer export fidelity not accepted",
+  "scope": "Export an unchanged existing Archify diagram through the complete original Diagram Design helpers; no new drawing, editorial redesign, profile change or model trial",
+  "source": {
+    "relative_path": "../practical-20261014/current/skills-architecture.html",
+    "bytes": 759526,
+    "sha256": "94f6c85dcfec68ad767a052b1b7a48113f838221924e1a3720206b568f246a5a",
+    "viewBox": [0, 0, 1212, 732],
+    "unchanged": true
+  },
+  "native_evidence": {
+    "path": "native-execution-records.json",
+    "source": "Complete original app-server thread/items/list records selected by six exact operation IDs; native null aggregatedOutput stays null",
+    "missing_browser_record": "exec-2e5aa854-0838-4931-80d9-f768e0cac5e3",
+    "first_svg_exit": 0,
+    "first_png_exit": 1,
+    "initial_shell_exit": 0,
+    "initial_shell_qualification": "The final printf returned zero; its retained png-native-exit=1 and original traceback prove PNG failure",
+    "browser_install_record": "exec-f5d015d7-410e-4016-9994-7663ce552b7e",
+    "rerun_png_record": "exec-61a0db99-59d0-4a9b-95fd-5157ee3558f7",
+    "rerun_png_exit": 0
+  },
+  "runtime": {
+    "owner": "Existing original uv tool environment; no Homebrew Playwright formula",
+    "python": "3.12.15",
+    "playwright": "1.64.0",
+    "official_latest_release": "https://github.com/microsoft/playwright-python/releases/tag/v1.64.0",
+    "release_draft": false,
+    "release_prerelease": false,
+    "release_published_at": "2026-10-13T23:32:18Z",
+    "native_dependency_check": "uv pip check passed all four installed packages",
+    "compatible_headless_shell": "156.0.8078.4 / Playwright revision 1248",
+    "browser_install": "Original playwright install --only-shell --no-remove --no-progress chromium, native exit 0, 180-second caller deadline",
+    "ffmpeg": "1013",
+    "native_supply_retained": true,
+    "older_shells_preserved": [
+      {"revision": 1223, "files": 19, "root_inode": 2930637542, "manifest_sha256": "0b7876038d3060765da7d1150639ec8241c4b71cffa9769054438b7714a74c32"},
+      {"revision": 1234, "files": 20, "root_inode": 2941491543, "manifest_sha256": "4faacab437b57f742b7b0b6d9f515f0f518ec4879b738459d70a2147b68bd3f2"},
+      {"revision": 1243, "files": 20, "root_inode": 3362327799, "manifest_sha256": "edfcdbc363f5592b105d91b6fb60fce17632c12d9e5def7ab596a13786768d7d"}
+    ],
+    "new_shell": {"revision": 1248, "files": 18, "root_inode": 3610902750, "manifest_sha256": "d0e0a98bcb5b991e53c72615cbb20834acbefcff338defa75cc92af3d9b22246"},
+    "old_ffmpeg_1011_manifest_sha256": "a95e4d7577b38c8b72074950860b07ac3e8132eeb46acaf78f0d4bc26dbbbafd",
+    "manifest_algorithm": "Relative regular-file path maps to sha256 and stat.S_IMODE; JSON sorted keys and compact separators, then SHA256",
+    "source_project_locks_default_python_and_live_models_changed": false
+  },
+  "svg": {
+    "path": "original-helper.svg",
+    "bytes": 307287,
+    "sha256": "4337b76b9283bdeb6b15b144a45ef413268a4d9a658ac15a956ba03caed311d8",
+    "command": "Original export_svg.py with --system-fonts",
+    "xml_and_root_namespace": "passed",
+    "source_title_desc_role_and_aria_references": "preserved and resolved",
+    "text_labels": 31,
+    "duplicate_ids": 0,
+    "local_reference_count": 9,
+    "unresolved_local_references": 0,
+    "referenceable_defs_ids": "All five marker/pattern IDs carry the skills-architecture prefix",
+    "external_font_import": false,
+    "standalone_perceptual_fidelity": "not accepted; successful extraction and XML do not prove cross-renderer style inheritance"
+  },
+  "png": {
+    "path": "original-helper.png",
+    "bytes": 301467,
+    "sha256": "c2c48f1fe3e07431e6dd1bbddf89097f019221bdf013e57827ac4682c3079a10",
+    "scale": 2,
+    "nominal_dimensions": [2424, 1464],
+    "actual_dimensions": [2426, 1466],
+    "png_color_type": 2,
+    "mode": "RGB",
+    "transparent": false,
+    "perceptual_review": "failed",
+    "observed_defects": [
+      "Two extra pixels on each axis",
+      "Opaque page/panel background despite omit_background=True",
+      "Archify floating Path/Lens/zoom controls overlap the diagram crop",
+      "The bottom legend is clipped"
+    ],
+    "native_stderr_warning_reported": false,
+    "exact_font_fidelity": "not verified"
+  },
+  "offline_native_control": {
+    "path": "offline-native-static.png",
+    "bytes": 35958,
+    "sha256": "90bd96b07810d21425be569a19865526dc5ff70db4ac479574a3270119fa883e",
+    "owner": "Existing Homebrew librsvg 2.63.3, original rsvg-convert --zoom 2",
+    "native_exit": 0,
+    "dimensions": [2424, 1464],
+    "mode": "RGBA",
+    "alpha_min_max": [0, 255],
+    "fully_transparent_pixels": 2555210,
+    "opaque_pixels": 426928,
+    "perceptual_review": "failed; labels and styling collapse into black/yellow blocks",
+    "qualification": "Exact size/transparency alone is not useful rendered fidelity; no alternate controller, CSS patch or browser-policy bypass follows"
+  },
+  "refusals": [
+    {"case": "Missing source for SVG export", "exit": 2, "record": "exec-8d99e08b-6455-4b6a-bca2-c30824a22804", "output_created": false},
+    {"case": "PNG scale zero", "exit": 2, "record": "exec-46570c3e-d109-4d55-bdf9-6b4d4b43acee", "output_created": false}
+  ],
+  "browser_route": {
+    "supported_native_alternative": "Archify's own Viewer Export menu is documented for canonical full-diagram exports",
+    "attempted": "One hidden IAB tab for the exact existing HTML file",
+    "result": "Browser URL policy refused file protocol before navigation; no tab was created",
+    "preserved_boundary": "No HTTP proxy, alternate browser surface, raw CDP, local HTML execution or vendor patch is used to bypass that refusal",
+    "native_canonical_export": "not verified"
+  },
+  "cleanup": {
+    "receipt": "cleanup.json",
+    "exact_generated_directory_absent": true,
+    "complete_failed_and_successful_native_evidence_retained": true,
+    "retained_outputs": "All three exact bodies and modes remain in this original result owner",
+    "removed_proved_disposable_regular_files": 3,
+    "removed_regular_file_bytes": 644712,
+    "native_browser_supplies_and_foreign_sibling_preserved": true
+  },
+  "preservation": {
+    "diagram_design_package_files": 289,
+    "package_manifest_sha256": "b01c519ff1e38359c624990507337c6503f760cc152be6c4c8e5a50926426648",
+    "package_and_modes_unchanged": true,
+    "complete_three_filesystem_alias_manifests_equal": true,
+    "alias_inodes": [3387289351, 3387292226, 3387292933],
+    "recovery_map_sha256": "82d422db090b899e828bdec63b8c7bccc572543d6dcc61a4288ae3d3b8d7a3fe",
+    "map_ids_choices_source_bindings_and_notices_unchanged": true,
+    "foreign_artifact_sibling_inode": 3213771625,
+    "foreground_credentials_models_settings_and_official_sources_changed": false
+  },
+  "decision": {
+    "prerequisite": "accepted native runtime repair",
+    "cross_renderer_export": "defer; not accepted as a useful delivery",
+    "responsibility": "Use each renderer's native canonical export for its own output; Diagram Design export remains for its supported source grammar",
+    "upstream_bug": "not established; this is an Archify-to-Diagram-Design compatibility test, not proof of a Diagram Design defect",
+    "next_action": "At an already authorized policy-permitted native viewer, verify Archify's original canonical export against the unchanged source; useful Diagram Design editorial redraw remains a separate first-use/style and task gate",
+    "owner": "Existing Skills maintenance thread with original installed renderer owners",
+    "review_date": "2026-10-18",
+    "whole_goal_complete": false
+  }
+}

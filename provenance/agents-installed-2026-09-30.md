@@ -251,6 +251,23 @@ closes current source/notice qualification without changing its skills.sh bindin
 or publisher package. The [existing receipt](capability-admission/diagram-design-20261013/receipt.json#current_official_distribution_20261018)
 retains tagless-main, filesystem-read and unproved useful-design/warm-lifecycle
 boundaries; do not reopen the old source uncertainty without changed evidence.
+
+The unchanged Archify source now has a completed original Diagram Design export
+trial in the [existing receipt](capability-admission/diagram-design-20261013/results/export-20261018/acceptance.json).
+Its missing compatible browser was repaired through the existing original uv
+owner; Playwright 1.64.0 is the verified official latest stable, with Python
+3.12 and all older browser supplies preserved. Native PNG execution now exits
+zero, but the observed RGB image is 2426x1466 rather than 2424x1464, retains
+reader controls/background and clips the legend. Original SVG extraction
+preserves text and accessible structure; the installed native librsvg control
+matches dimensions/transparency but fails visible style/text fidelity. Neither
+is accepted as a useful cross-renderer export. Preserve the initial failure and
+complete outputs, keep vendor bytes/choices unchanged, and use the source
+renderer's native canonical export rather than patching another renderer.
+Its exact IAB file-navigation attempt was policy-refused; no bypass follows.
+This closes a runtime prerequisite and a finite experiment, not useful new
+editorial design, native viewer export or warm-consumer acceptance.
+
 The data-cleaner correctness contribution
 [PR 6](https://github.com/xcrrr/claude-skills/pull/6) is open, not draft, and not
 merged. Preserve that distinction and unresolved predecessor ancestry.
