@@ -360,18 +360,25 @@ window at v0.22.2+1/ready; this is owner-reported availability, not Root-verifie
 RepoWise model-use or lifecycle closure.
 
 Root owns the separate Manager detail read through the already authorized
-supported background path. The earlier user unlock and one authorized normal
-Manager restart qualified the official 1.42.1 installation and original library
-grid/empty-search restoration are now accepted. Background coordinate input
-still returned `noWindowsAvailable`, and an AX aggregate hit caused the recorded
-immediate Hindsight rollback. Current full-detail rendering is therefore held,
-not proved by complete backend reads. The later unlocked read confirmed the
-Claude workspace, not Hindsight detail; its page controls were not safely
-addressable. Original library-page restoration is still incomplete. Reopen
-only when the exact native background control is effective, not by repeating
-coordinate refusal or asking the human for screenshots.
-Root personally verifies the requested detail rather than asking for a screenshot.
-Do not repeat the same refusal, guess a card hit, relaunch or take focus.
+supported background path. The original 1.42.1 Cmd+K command palette now reached
+the exact Hindsight detail: the preceding native screenshot showed the physical
+central path, heading, introductory body and three source sections, without the
+reported missing-content warning. The Dashboard's recent `skill-stack-doctor`
+button also opened its rendered body. These are two actual detail journeys, not
+proof of every package or the complete rendered tail. Fresh original CLI reads
+match all 82,037 Hindsight bytes to its installed source and all 15 selected
+target files; the full 18,306-byte doctor entry and its three targets also agree.
+No deployment choice changed in this followthrough. The
+[existing detail/read receipt](agents-installed-2026-09-30.json#native_20261018_Manager_original_Hindsight_detail_and_read_preservation)
+separates that observed GUI result from current byte checks.
+
+The subsequent original observation again reported the Mac locked. The last
+observed view still has Hindsight detail over library/list/search `hindsight`;
+restoration to the original library/grid/empty search remains incomplete.
+Preserve the retained Manager recovery. Resume only through the effective exact
+native control; do not repeat coordinate refusal, guess aggregate card controls,
+ask for screenshots or another unlock, relaunch, call private RPC or take focus.
+Complete rendering and running-consumer lifecycle remain separately unproved.
 Qwen's earlier original ACP/source lifecycle remains accepted at its dated
 scope; intentionally unused current Qwen has no authenticated-task requirement.
 The accepted 1.42.0/1.42.1 matched exclusion journey belongs to Root; neither
