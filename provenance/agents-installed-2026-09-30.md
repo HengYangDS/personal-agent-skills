@@ -51,18 +51,18 @@ and its stamped CLI revalidated `repo status`, `agents list` and
 records the observation. Dated source/task evidence is not universal current
 publisher currency or all-Agent acceptance.
 
-| Subject                             | Observed state                                                                                                                                                              | Acceptance boundary                                                                                                                                      |
-| ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills owner                        | Original Homebrew App/stamped CLI 1.42.1                                                                                                                                    | Matched upgrade, native fixture lifecycle and introductory Hindsight detail accepted; complete rendered tail and warm-Agent lifecycle remain unverified. |
-| Physical library/Git root           | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                  | The parent library and external state namespace are not the package root.                                                                                |
-| Sources                             | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                  | Acquisition labels do not establish authorship, full ancestry, current upstream revision or automatic maintenance.                                       |
-| Explicit selections                 | 584 pairs across 16 consumers; 101 undeployed central packages retained                                                                                                     | Current native selections match the signed recovery map; native exports and compatibility discovery are separate.                                        |
-| Selected pairs                      | Codex 125; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1   | Preserve Agent specialties and denied/manual-only choices. Links do not prove warm-session refresh.                                                      |
-| Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                            | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                 |
-| Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                     | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                        |
-| Native central backup               | Signed curation `f719bf241fafd29702145d5fa2877a92b7a46cec`; complete 3,849-object remote tree/map equality; local automatic HEAD `dc1151116ec04421cb19c8dc8387715116b30e06` | Preserve automatic identity/history. Later local automatic HEAD is not independently accepted remote publication.                                        |
-| Dated runtime observations          | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX/plugin 0.21.18                                                                        | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                               |
-| REA installed/connected distinction | Original npm 6.7.0 and all seven Skill files/modes equal across publisher, central, Codex and Claude paths; current retained Codex MCP reports 6.5.0                        | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                   |
+| Subject                             | Observed state                                                                                                                                                            | Acceptance boundary                                                                                                                                                 |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Skills owner                        | Original Homebrew App/stamped CLI 1.42.1                                                                                                                                  | Matched upgrade, native fixture lifecycle and introductory Hindsight detail accepted; complete rendered tail and warm-Agent lifecycle remain unverified.            |
+| Physical library/Git root           | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                | The parent library and external state namespace are not the package root.                                                                                           |
+| Sources                             | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                | Acquisition labels do not establish authorship, full ancestry, current upstream revision or automatic maintenance.                                                  |
+| Explicit selections                 | 584 pairs across 16 consumers; 101 undeployed central packages retained                                                                                                   | Current native selections match the signed recovery map; native exports and compatibility discovery are separate.                                                   |
+| Selected pairs                      | Codex 125; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1 | Preserve Agent specialties and denied/manual-only choices. Links do not prove warm-session refresh.                                                                 |
+| Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                          | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                            |
+| Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                   | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                   |
+| Native central backup               | Signed curation `f719bf241fafd29702145d5fa2877a92b7a46cec`; later original automatic HEAD `dc1151116ec04421cb19c8dc8387715116b30e06` already equals remote main           | Complete 3,849-entry remote tree, four changed official REA Skill blobs and unchanged recovery map match. Preserve automatic identity/history; no new backup write. |
+| Dated runtime observations          | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX/plugin 0.21.18                                                                      | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                          |
+| REA installed/connected distinction | Original npm 6.7.0 and all seven Skill files/modes equal across publisher, central, Codex and Claude paths; current retained Codex MCP reports 6.5.0                      | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                              |
 
 Four local bindings retain native source owners: Hindsight's npm Skill,
 OpenMontage, REA's npm Skill and canonical Agent Memory. They are not four
@@ -323,8 +323,10 @@ No analysis ran. Its restricted predecessor recovery remains consumed.
 Owner/next action: Hermes/Fleet finishes RepoWise's actual useful original-model
 call, complete results, consent and retained-connection recovery without another
 config/index writer. MEMORY owns Semantica's source/result/lifecycle work.
-Root and native MCP owners qualify a materially changed supported single-service
-REA transition without restarting Codex/ChatGPT or the whole MCPorter daemon.
+The human's new exact REA/Codebase restart authorization and Fleet handoff name
+`[专题] MCP` as the sole lifecycle writer. Root does not restart those services.
+That owner qualifies the changed single-service transition on the retained
+connection without restarting Codex/ChatGPT, IDEs or the whole MCPorter daemon.
 Codex has no qualified live-reload control; no private app-server, anonymous
 channel, cache reset or protected restart conceals that gap. Reopen unified-GUI
 selection only for changed supported isolation/supply/takeover or an explicitly
@@ -500,6 +502,12 @@ hash/mode-qualified staging files and exact empty stage are absent. Existing
 foreign evidence, central choices and consumed Manager recovery are preserved.
 The older public URL-token sanitization is not proved credential rotation/
 revocation or authorized historical rewriting.
+
+The native library's automatic `dc115111` backup was already published. Root
+verified its exact remote ref, all 3,849 tree entries, four changed official
+REA Skill bodies and complete unchanged recovery map. No additional backup
+commit/push, package/source/selection write or automatic-identity rewrite was
+needed. This closes current remote backup acceptance, not service reload.
 
 The [original no-prune Git storage operation](agents-installed-2026-09-30.json#native_20261018_bounded_native_README_and_Git_storage_closeout)
 reduces allocated `.git` storage from 1,459,792 to 988,980 KiB, releasing
