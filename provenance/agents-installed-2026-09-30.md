@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 14:19 UTC. The same eight-outcome Goal
+The latest safe-boundary review was at 14:54 UTC. The same eight-outcome Goal
 is active with the 18 October input boundary. The new English README task
 removes repeated delivery narratives while preserving native operations and
 evidence; original no-prune Git maintenance closes a concrete disk burden.
@@ -38,7 +38,11 @@ gaps remain unfinished. This batch has signed full remote readback and exact
 temporary cleanup. The changed ETHOS installation result now has complete
 native-custody readback, qualified only at its exact `67ce03fb7` source.
 Fleet's changed pipx, Otty and Stats batch now has complete public-result and
-exact-root cleanup acceptance. Accept changed native deliveries once. Unchanged
+exact-root cleanup acceptance. Fourteen further historical capture collections
+now reference their complete signed and remote-reverified Git originals, removing
+54,377,595 working-tree bytes while preserving every other recorded value.
+This is maintenance progress, not new GUI or capability acceptance. Accept changed
+native deliveries once. Unchanged
 failed routes stay closed; no scheduler, new manager, controller, vendor patch
 or model change follows from this review.
 
@@ -325,10 +329,15 @@ call, complete results, consent and retained-connection recovery without another
 config/index writer. MEMORY owns Semantica's source/result/lifecycle work.
 The human's new exact REA/Codebase restart authorization and Fleet handoff name
 `[专题] MCP` as the sole lifecycle writer. Root does not restart those services.
-That owner qualifies the changed single-service transition on the retained
-connection without restarting Codex/ChatGPT, IDEs or the whole MCPorter daemon.
-Codex has no qualified live-reload control; no private app-server, anonymous
-channel, cache reset or protected restart conceals that gap. Reopen unified-GUI
+The original single-service stop was refused by ten connected clients. A later
+direct human answer in the MCP conversation permits a brief ChatGPT/Codex App
+restart for this exact transition; that authority belongs only to the sole MCP
+writer, not Root or a host/IDE/MCPorter restart. Its original Computer Use route
+then refused control of the Codex host App, so no restart or current-version
+connection acceptance occurred. Preserve that changed authorization and tool
+refusal, old readers and required recovery; a supported native restart and exact
+post-restart checks remain unfinished. No strong kill, private app-server,
+anonymous channel or cache reset bypass follows. Reopen unified-GUI
 selection only for changed supported isolation/supply/takeover or an explicitly
 available licensed alternative that passes the same declared journey.
 
@@ -502,6 +511,17 @@ hash/mode-qualified staging files and exact empty stage are absent. Existing
 foreign evidence, central choices and consumed Manager recovery are preserved.
 The older public URL-token sanitization is not proved credential rotation/
 revocation or authorized historical rewriting.
+
+The [bounded capture-reference closeout](agents-installed-2026-09-30.json#native_20261018_native_capture_reference_closeout)
+replaces fourteen complete historical command/public-record collections in seven
+existing receipts with immutable references to signed `9770dec8` originals. Root
+completely read all seven originals through Git and the existing no-prompt forge
+consumer, then proved every replaced collection reconstructs the complete prior
+JSON value. All other fields, failure/status/recovery values, file identities and
+modes remain unchanged. This removes 54,377,595 working-tree bytes, not Git
+history or unique evidence; publisher sources and central choices are untouched.
+Its ordinary signed publication, full remote readback and eight-file exact-stage
+cleanup are required before this batch closes.
 
 The native library's automatic `dc115111` backup was already published. Root
 verified its exact remote ref, all 3,849 tree entries, four changed official
