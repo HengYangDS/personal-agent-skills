@@ -981,6 +981,28 @@ real Chinese input acceptance, preserving the working IME. Do not repeat
 unchanged risk questions or force these transitions. ChatGPT stays held and
 OMX 0.21.21 still lacks qualified official native assets; retain 0.21.20.
 
+The [changed Claude native-owner acceptance](agents-installed-2026-09-30.json#native_20261020_Claude_original_latest_owner_recovery_and_cleanup_acceptance)
+closes installation/channel drift: the actual predecessor was Brew 2.1.292,
+not the historical npm 2.1.302 observation. Sole current owner is original
+Homebrew `claude-code@latest` 2.1.303, retaining the human's latest-channel choice.
+The complete 267,973,136-byte binary, literal link and strict signature match.
+All 124 public archive members and 35 original operation/stream digests pass.
+
+Three complete original no-tool requests succeed on 2.1.303, native rollback
+2.1.292 and forward 2.1.303 with the existing model/helper. This qualifies
+authenticated native version recovery, not useful Skill/MCP work, hooks,
+GUI, warm-user refresh or measured savings. Six protected carrier metadata
+bindings match; private config/history contents were not read or restored.
+
+The old stable/npm installation, exact temporary stage and old CLI download
+are absent. The owner's 738,096,520 retired logical bytes are not physical
+reclamation. Original Brew cleanup additionally removed an old Claude Desktop
+download cache; its prior hash/holder/alias target were not captured. Complete
+preservation is therefore unproved for that effect; current App presence alone
+does not fill the gap. The native estimate is not added to the exact byte scope.
+Unique original failures and this qualification stay retained. Empty scans do
+not prove complete compiled dependency safety; no further request follows.
+
 Remaining: all applicable latest-stable items, actual CLI/IDE/Agent use, consumed
 predecessors, iTerm/guest/job/toolchain boundaries and exact recovery. A general
 upgrade instruction does not change project locks, Python 3.12 or chosen models.
