@@ -7,7 +7,7 @@ running-session effects and recovery have separate acceptance.
 
 ## Current checkpoint
 
-On 19 October 2026 Asia/Shanghai, the existing Skills Manager and physical library remain
+On 20 October 2026 Asia/Shanghai, the existing Skills Manager and physical library remain
 the selected Skills owner. Current work closes changed consumer and recovery
 boundaries; it does not minimize the package count, repeat source inventories
 or treat an installed tool as a useful task result.
@@ -903,6 +903,19 @@ has independent exact source/native-version and cleanup acceptance. Keep its
 dated OMX 0.21.20 result separate from the unchanged 0.21.18 native plugin and
 Fleet's newer 0.21.21 qualification. No setup, hook activation or second upgrade
 is performed by this maintenance thread.
+
+The [complete Archify 3.2.0 isolated qualification](agents-installed-2026-09-30.json#native_20261020_Archify_320_original_isolated_lifecycle_qualification)
+verifies all 203 official package files and executable bits, same-ID native
+upgrade/tag rollback/reindex, withdrawal read refusal and complete restoration.
+The original explainer finalizer delivers a source-choice page with no writing
+warnings; its documented browser gate is not run. Complete native originals,
+failed caller receipts and snapshot history remain in the
+[public evidence archive](archify/stable-3.2.0-20261020.zip).
+Live Archify remains 3.1.0 with seven unchanged choices and existing command
+links. The already-issued explicit wholesale replacement choice is pending;
+this fixture does not qualify live cutover, warm-Agent refresh, visual quality
+or the held canonical export. No vendor code, development dependencies,
+Hermes configuration, model, foreground or recovery-map selection changes.
 
 Owner/next action: Fleet and each installation owner compare current official
 stable supply, qualify the smallest changed useful native task/refusal/recovery,
