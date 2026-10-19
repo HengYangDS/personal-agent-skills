@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 07:44 UTC on 19 October. The same eight-outcome Goal
+The latest safe-boundary review was at 08:47 UTC on 19 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -241,8 +241,22 @@ is foreign-owned and not overwritten.
 The [complete dated Skills reference](skill-stack-doctor/skills-reference-20261018.zip)
 contains a read-only HTML catalog and a 58-page PDF: all 262 native IDs, original
 descriptions, source references and 584 explicit selections are preserved.
-Its nine in-memory filter cases pass; no browser navigation or GUI acceptance
-is inferred. All PDF pages were inspected in contact sheets, with larger cover,
+Its nine in-memory filter cases passed in the original task. The later
+[browser correction](agents-installed-2026-09-30.json#native_20261019_reference_browser_correction_and_acceptance)
+now qualifies the actual delivered HTML in original independent headless Chromium:
+all 262 complete card DOMs are unchanged; all 264 local links exist; combined
+search/category/Agent filtering, zero results, 101 undeployed packages and
+keyboard order pass. The broken footer now opens the complete original ZIP,
+three table columns and nine row headers have explicit scope, and the
+320-by-568 keyboard focus is no longer covered by sticky controls. Desktop,
+390px and 320px have no observed horizontal overflow. A real entry opens its
+complete 14,886-byte source body; the original 807,077-byte ZIP downloads
+byte-exactly. Its expected navigation abort during successful download is
+retained, with no unexpected failed requests or page errors. Complete source,
+patch, diagnosed baseline, actual output, failed caller controls and reviewed
+screenshots remain in the [correction archive](skill-stack-doctor/skills-reference-browser-20261019.zip).
+This is HTML/browser acceptance, not running Manager GUI, screen-reader
+conformance, all-package usefulness or warm-consumer closure. All PDF pages were inspected in contact sheets, with larger cover,
 writing and Hindsight views. One unsupported original emoji is rendered as an
 embedded native font image, not searchable PDF text; HTML and JSON retain the
 exact Unicode description. The failed first-font PDF remains in the same
