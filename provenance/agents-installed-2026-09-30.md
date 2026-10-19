@@ -517,7 +517,17 @@ existing Claude session `a225c731-efe7-4454-ba1f-83c252478c8d`, actor
 The complete later native transfer receipt reports generation 33 and target
 authority PASS; it supersedes only the older packet's transfer status.
 The message is still held, with no proved recipient reading or acceptance.
-The receiving owner must release it through supported authorization and
+The [new bounded adopter feedback](agents-installed-2026-09-30.json#native_20261019_ETHOS_bounded_adopter_feedback_and_locked_UI_boundary)
+does not resend that handoff: one original native message entered the existing
+Claude coordinator's inbox with ID `58da37fe-426b-4257-b36f-6e820cf670af`.
+Root completely read its 5,970-byte public receipt and the bound 608,489-byte
+original `lane prewrite` result. The exact generated CI paths are blocked only
+by `product_reference_not_admitted_at_baseline:executable:apt-get`; lease,
+mutation authority, material scope and OpenSpec checks pass. Sender causal
+analysis and a second reported `git` refusal are not independently accepted.
+Inbox entry is not recipient reading, takeover or a fixed product boundary.
+Root writes no ETHOS/Proxy source or policy and does not repeat the courier.
+The receiving owner must release the held packet through supported authorization and
 acknowledge the exact packet before continuing. No resend, permission-mode
 change, repeated transfer or competing Root writer follows. Current dirty
 refactoring remains unvalidated; the preceding 53 tests do not qualify it,
