@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review is recorded in the Cua receipt below. The same eight-outcome Goal
+The latest safe-boundary review is recorded in the changed-supply/capture receipt below. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -148,6 +148,19 @@ Signed `0ac5882` has full 6,312-entry remote-tree, four changed-blob and
 records exact no-follow removal of 27 temporary files and the empty stage.
 Shared Cua, Manager, foreign evidence, consumed recovery and selected sources
 remain preserved. No further GUI operation follows this batch.
+
+The [changed Fleet supply and capture closeout](agents-installed-2026-09-30.json#native_20261019_four_tools_changed_acceptance_and_inventory_capture_closeout)
+accepts the completed official OMH 4.0.0, pipx 1.18.4, SonarScanner 8.2.0.6438
+and OMX 0.21.20 command-package batch. Root verifies complete publisher bytes,
+native version results, preserved configuration metadata and exact predecessor
+and stage absence. Original pipx offline install/use/uninstall works; OMH's
+recommendation remains routing guidance, not completed review. All 5,298 original
+archive files are complete; no evidence archive is duplicated here. Sonar's two
+unchanged advisory IDs remain. OMX 0.21.21 arrived after the frozen cutover and
+is being qualified by Fleet; 0.21.20 is not claimed latest today. Native plugin,
+hook and warm-session acceptance remain separate. Two historical inventory
+captures now use fixed, fully reconstructable signed Git references instead
+of repeated bodies. All other fields, eight outcomes, sources and choices stay.
 
 ## Facts
 
@@ -885,6 +898,12 @@ upgrade instruction does not change project locks, Python 3.12 or chosen models.
 Retain simdutf 9.3.0/9.3.1 for unknown Node holders/native cleanup coupling.
 OMP advisor/workflow compatibility and all-host currency are not closed.
 
+The [completed four-package batch](agents-installed-2026-09-30.json#native_20261019_four_tools_changed_acceptance_and_inventory_capture_closeout)
+has independent exact source/native-version and cleanup acceptance. Keep its
+dated OMX 0.21.20 result separate from the unchanged 0.21.18 native plugin and
+Fleet's newer 0.21.21 qualification. No setup, hook activation or second upgrade
+is performed by this maintenance thread.
+
 Owner/next action: Fleet and each installation owner compare current official
 stable supply, qualify the smallest changed useful native task/refusal/recovery,
 then retire exact released predecessors. Root reads changed public receipts
@@ -910,6 +929,14 @@ retain exact trees, refs and limits.
 Forward-only provenance compaction retains complete historical JSON values,
 IDs, status fields and failures in signed Git originals, rather than duplicating
 bulk captures in current source.
+
+The [inventory capture closeout](agents-installed-2026-09-30.json#native_20261019_four_tools_changed_acceptance_and_inventory_capture_closeout)
+replaces only the historical Manager baseline's three native observations and
+32 complete public records with fixed `4aeefb1` Git/blob/JSON-pointer references.
+The complete remote original matches local bytes and both collections reconstruct
+every prior value. Unselected fields remain equal. No history, publisher source,
+consumer choice, unique evidence or recovery is discarded; no temporary file,
+new ledger or controller is created.
 
 The [bounded convergence capture closeout](agents-installed-2026-09-30.json#native_20261019_convergence_capture_reference_closeout)
 replaces one three-record historical collection in the existing
