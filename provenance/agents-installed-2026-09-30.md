@@ -195,18 +195,18 @@ recreated Claude Hindsight link retains its recorded replacement inode; do not
 claim uninterrupted inode equality. Dated source/task evidence is not universal
 publisher currency, full GUI rendering or all-Agent acceptance.
 
-| Subject                             | Observed state                                                                                                                                                            | Acceptance boundary                                                                                                                                                                         |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills owner                        | Original Homebrew App, latest observed PID 18963 and stamped resolver-selected CLI 1.42.2                                                                                 | Native fixtures, installation, Hindsight GUI headings/tail, Doctor changed-body visibility and background search pass; full rendered-character and warm lifecycle coverage remain unproved. |
-| Physical library/Git root           | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                | The parent library and external state namespace are not the package root.                                                                                                                   |
-| Sources                             | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                | Acquisition labels do not establish authorship, full ancestry, current upstream revision or automatic maintenance.                                                                          |
-| Explicit selections                 | 584 pairs across 16 consumers; 101 undeployed central packages retained                                                                                                   | Current native selections match the signed recovery map; native exports and compatibility discovery are separate.                                                                           |
-| Selected pairs                      | Codex 125; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1 | Preserve Agent specialties and denied/manual-only choices. Links do not prove warm-session refresh.                                                                                         |
-| Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                          | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                                                    |
-| Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                   | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                                           |
-| Native central backup               | Original device-local backup `c24c2da091b12f935b1c03e10a2acd6a1b8962fb` equals verified remote main                                                                       | Remotion receipt verifies all 3,852 remote tree entries and 146 affected package/map blobs. Native backup identity remains unsigned; signed source publication is separate.                 |
-| Dated runtime observations          | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX/plugin 0.21.18                                                                      | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                                  |
-| REA installed/connected distinction | Original npm 6.7.0 and all seven Skill files/modes equal across publisher, central, Codex and Claude paths; current retained Codex MCP reports 6.5.0                      | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                                                      |
+| Subject                             | Observed state                                                                                                                                                                              | Acceptance boundary                                                                                                                                                                         |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Skills owner                        | Original Homebrew App, latest observed PID 18963 and stamped resolver-selected CLI 1.42.2                                                                                                   | Native fixtures, installation, Hindsight GUI headings/tail, Doctor changed-body visibility and background search pass; full rendered-character and warm lifecycle coverage remain unproved. |
+| Physical library/Git root           | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                                  | The parent library and external state namespace are not the package root.                                                                                                                   |
+| Sources                             | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                                  | Acquisition labels do not establish authorship, full ancestry, current upstream revision or automatic maintenance.                                                                          |
+| Explicit selections                 | 584 pairs across 16 consumers; 101 undeployed central packages retained                                                                                                                     | Current native selections match the signed recovery map; native exports and compatibility discovery are separate.                                                                           |
+| Selected pairs                      | Codex 125; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1                   | Preserve Agent specialties and denied/manual-only choices. Links do not prove warm-session refresh.                                                                                         |
+| Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                                            | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                                                    |
+| Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                                     | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                                           |
+| Native central backup               | Original device-local backup `c24c2da091b12f935b1c03e10a2acd6a1b8962fb` equals verified remote main                                                                                         | Remotion receipt verifies all 3,852 remote tree entries and 146 affected package/map blobs. Native backup identity remains unsigned; signed source publication is separate.                 |
+| Dated runtime observations          | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX/plugin 0.21.18                                                                                        | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                                  |
+| REA installed/connected distinction | Original npm 6.7.0 and seven-file source parity accepted; earlier retained Codex MCP reported 6.5.0; later MCP-owner observation preserves disk disabled with no scoped entry-process match | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                                                      |
 
 Four local bindings retain native source owners: Hindsight's npm Skill,
 OpenMontage, REA's npm Skill and canonical Agent Memory. They are not four
@@ -612,7 +612,7 @@ This closes one useful native module read; selected models/permissions,
 private originals, whole IDE/MCP lifecycle and MEMORY's requested result retain
 their separate boundaries.
 
-REA's current retained Codex connection reports version/catalog mismatch and
+REA's earlier retained Codex connection reported version/catalog mismatch and
 `mcp_server_restart_required`, despite complete installed-source parity in
 [Facts](#facts). Its actual combined catalog is
 `405725e736ec8dc8483435b970acbf20f9f26b9f1fd25203b992f5ab4cd2a4f4`,
@@ -651,6 +651,27 @@ owner supplies a changed effective lifecycle path. No private app-server,
 anonymous channel or cache-reset bypass follows. Reopen unified-GUI
 selection only for changed supported isolation/supply/takeover or an explicitly
 available licensed alternative that passes the same declared journey.
+
+The [changed MCP closeout and native recovery acceptance](agents-installed-2026-09-30.json#native_20261020_MCP_native_recovery_custody_and_historical_REA_boundary)
+verifies the original owner's complete 438,426-byte public receipt, all 104
+current public file/mode/owner bindings, the exact 35,582-byte native plan,
+its full 33,374-byte preimage and both unchanged consumed recovery archives.
+The nine native action contracts remain. Exact temporary candidate absence
+is verified; neither the MCP plan nor its native configuration is edited here.
+
+The original MCPorter recovery receipt and complete preview/result/read/baseline
+match their digests. Independently parsed returned overview (9,922 bytes) and
+platform page (5,507 bytes) equal the retained baseline in full. The original
+top-level result-envelope errors stay preserved; no call or restart was replayed.
+This is dated successful native recovery and full returned-body custody, not
+complete omissions, fresh source, all-client health or Hermes model acceptance.
+
+The later MCP-owner observation binds original REA 6.7.0, disk-disabled selection
+and zero scoped exact-entry process matches. It does not bind the historical
+original PID or establish retirement, effective refusal/restoration or recovery
+release. Earlier 6.5.0/catalog mismatch remains historical evidence, not a current
+connection diagnosis. The original MCP chat is not loaded after its completed
+documentary batch; it is not a live process to poll or a restart instruction.
 
 ### One native task-artifact completion contract
 
