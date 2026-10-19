@@ -100,5 +100,41 @@
     "cursor_native_disableModelInvocation": true,
     "gemini_command_file": "publisher-original/agents/gemini.toml",
     "gemini_command_projection_installed_by_this_batch": false
+  },
+  "distribution_notice_repair_20261019": {
+    "record_type": "Forward distribution correction; preceding source observations and historical selections are unchanged",
+    "at_utc": "2026-10-19T03:20:37Z",
+    "manager_id": "58e3f1c3-750e-46f2-a4da-4f5c9d82623d",
+    "fixed_official_observation": {
+      "repository": "ayghri/i-have-adhd",
+      "commit": "1ecea1993b7fce257ffbd686c070948b5e07eda6",
+      "package_path": "skills/i-have-adhd",
+      "all_three_complete_original_package_blobs_equal": true,
+      "current_SKILL_md_bytes": 7201,
+      "current_SKILL_md_sha256": "88955c019bbb1419ff4b49dbb1f80a867467de6233d7865af2e06a7d7b76c7d3",
+      "observed_revision_is_not_a_new_user_selected_pin": true
+    },
+    "only_added_distribution_file": {
+      "relative_path": "LICENSE",
+      "original_publisher_path": "LICENSE",
+      "git_blob": "19db5f1b0ca65e277c158bd4c4263139ccfd859c",
+      "bytes": 1069,
+      "sha256": "8acbb618089b738404f76ac60fca1aaa995d9a87995eddf95f0b777acd7f7d2c",
+      "mode": "0644",
+      "complete_original_source": "provenance/i-have-adhd/LICENSE"
+    },
+    "existing_owner_acceptance": {
+      "complete_receipt": "provenance/agents-installed-2026-09-30.json#/native_20261019_ADHD_original_notice_distribution_and_recovery",
+      "original_native_export_contains_all_four_complete_files": true,
+      "original_update_result": "refreshed=false, error=null, held_back_removals=[library: LICENSE]",
+      "source_rebind_or_publisher_mirror": false,
+      "original_files_modes_owners_inodes_and_twelve_links_unchanged": true,
+      "manual_only_policy_and_withdrawn_Hermes_Junie_Qoder_preserved": true,
+      "Skill_activated_or_model_called": false,
+      "library_commit": "75650674abe8ec742e6fc10fe96ca346ce823b11",
+      "all_3850_remote_tree_entries_and_changed_complete_blobs_equal": true
+    },
+    "rollback": "A plain unexposed native export qualified exact hash/mode-checked removal of only the added notice, absence and byte-exact native copy restoration. Production kept the notice after restoration; no package reimport, source switch, deployment or database edit occurred.",
+    "remaining_limit": "Original Manager guards notice removal but does not import or merge ancestor notices automatically. Warm-user-session body refresh and activation were not tested."
   }
 }

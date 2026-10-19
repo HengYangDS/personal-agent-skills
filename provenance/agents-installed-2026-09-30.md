@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 01:12 UTC on 19 October. The same eight-outcome Goal
+The latest safe-boundary review was at 03:20 UTC on 19 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -105,7 +105,7 @@ the running App transition remains unqualified.
 | Selected pairs                      | Codex 125; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1 | Preserve Agent specialties and denied/manual-only choices. Links do not prove warm-session refresh.                                                                                  |
 | Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                          | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                                             |
 | Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                   | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                                    |
-| Native central backup               | Signed curation `f719bf241fafd29702145d5fa2877a92b7a46cec`; later original automatic HEAD `dc1151116ec04421cb19c8dc8387715116b30e06` already equals remote main           | Complete 3,849-entry remote tree, four changed official REA Skill blobs and unchanged recovery map match. Preserve automatic identity/history; no new backup write.                  |
+| Native central backup               | Original notice auto-backup `81a41443`; signed recovery `75650674abe8ec742e6fc10fe96ca346ce823b11` equals remote main                                                     | Complete 3,850-entry remote tree, original ADHD notice and exact recovery map match. Device-local automatic identity/history and all selections remain preserved.                    |
 | Dated runtime observations          | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX/plugin 0.21.18                                                                      | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                           |
 | REA installed/connected distinction | Original npm 6.7.0 and all seven Skill files/modes equal across publisher, central, Codex and Claude paths; current retained Codex MCP reports 6.5.0                      | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                                               |
 
@@ -139,6 +139,18 @@ adaptations preserve full originals, references, notices, modes, IDs and native
 rollback. Local/import labels no longer imply local invention. The six imports
 in [Facts](#facts) are explicit maintenance qualifications, not proof of damaged
 short cards. Content restoration does not require performance superiority.
+
+The [original ADHD notice repair](agents-installed-2026-09-30.json#native_20261019_ADHD_original_notice_distribution_and_recovery)
+adds only the missing 1,069-byte publisher MIT `LICENSE`. The complete three-file
+package matches upstream observation `1ecea1993b7f`; that observation is not a
+new selected pin. All original file bytes, modes, owners and inodes, twelve
+literal deployment links, manual-only metadata and withdrawn consumers remain
+unchanged. Original Manager export returns all four complete files. The original
+update refuses only removal of `library: LICENSE`, so the notice stays and the
+direct author binding is preserved. Signed library `7565067` and all 3,850 remote
+tree entries, the exact notice and its recovery declaration are independently
+verified. No publisher mirror, source switch, style activation or model run
+follows. Warm App behavior and automatic future notice merging remain unproved.
 
 Diagram Design's 287 publisher files match official main
 `550fd66edff058bc73056c3416b76d69cfe865ba`; both unchanged ancestor notices
