@@ -806,17 +806,40 @@ Preserve cadence and failed receipts; no timeout expansion, handwritten answers,
 regeneration, private-session harvesting, vendor patch, bus or externally paused
 model-service restart.
 
-The earlier cursor `8677fc8f:56` blocked state remains a historical expired
-window. The current original task is active; its owner reports renewal through
-02:16 Asia/Shanghai on 20 October. Root neither extends that window nor repeats
-failed trials. The owner reports newly completed RepoWise query/refusal and
-Hermes full-Skill use; exact public originals were requested once, with duplicate
-counting excluded if this is Fleet's same journey. Root independently confirms
-the new official merge/closed issue and its absence from stable v1.0.0; no
-installed stable upgrade or production-history recovery is qualified here.
-All seven mandatory outcomes, ControlPlane failed controls, streaming cancellation,
-same-session continuation and warm recovery remain unfinished. Accept changed
-complete public originals through the existing owner only.
+The [changed signed public evidence](agents-installed-2026-09-30.json#native_20261020_MEMORY_public_RepoWise_evidence_and_expired_window_acceptance)
+freezes Agent Memory `28193347`. Root reads the complete 5,413-byte acceptance
+section and verifies its fixed Git blobs and signature; original private tool
+receipts remain with MEMORY. The owner reports one direct Codex RepoWise skeleton
+with 110 source-equal nonempty lines and eleven valid omission ranges, its one-hop
+dependency and all nine stored-health findings through native continuation.
+Root independently reads the complete current Hermes entry and verifies the lazy
+`hermes_cli.mcp_startup` import at line 80 through its AST. This accepts public
+custody and source-bound structural linkage, not complete source delivery through
+RepoWise, recomputed health or current functional defects. The larger overview
+remains omitted; the missing target's precise path is not public, so independent
+physical absence is unproved. Preserved observer and query-selection mistakes
+are caller errors, not upstream defects.
+
+The reported Hermes session, marker, message IDs and Fleet receipt digest match
+the already-accepted task exactly. It is not a second success. Native compaction
+flags and usage-anchor changes remain qualified; complete Dashboard reading,
+Hermes MCP use and warm withdrawal/restoration remain open.
+
+The original task's current cursor `8677fc8f:70` is idle after a completed final
+explicitly marked its goal blocked: the execution window expired without
+confirmed renewal. This supersedes the earlier active window through 02:16
+Asia/Shanghai on 20 October, not the immutable historical receipts. All seven
+mandatory outcomes, ControlPlane failed controls, streaming cancellation,
+same-session continuation and warm recovery remain unfinished. The existing
+human-authorized native owner must resolve a bounded renewal before execution;
+Root does not renew, send unchanged prompts or take over MEMORY.
+
+Signed Agent Memory `3cc28121` additionally reports failed exact repair-head CI
+run `39283079108`: 50 successful, two failed and 65 skipped jobs. Root reads its
+complete public section but does not independently query that CI or read private
+logs. Reset-test execution is unproved. The earlier independent official merge
+and stable-exclusion acceptance remains; merged source is not green whole-suite
+qualification, an installed stable upgrade or production-history recovery.
 
 ### Remaining latest-stable maintenance
 
