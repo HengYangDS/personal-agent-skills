@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 07:28 UTC on 19 October. The same eight-outcome Goal
+The latest safe-boundary review was at 07:44 UTC on 19 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -859,6 +859,16 @@ receipt verifies original App/bridge 1.42.2. Both exact recovery identities rema
 consumed by unfinished GUI/warm acceptance; neither is deleted to manufacture
 closeout. Final three-file publication is a separate
 exact remote-ref/signature/full-blob check, not another progress ledger.
+
+The [three historical capture-reference closeout](agents-installed-2026-09-30.json#native_20261019_three_historical_capture_reference_closeout)
+replaces three complete bulk collections in the existing Kimi retirement, Canvas
+restoration and Office restoration receipts with fixed `7fd6b7b` Git/blob/pointer
+references. All 317 original records remain in signed Git and independently
+read complete remote blobs. Full reconstruction preserves every former JSON
+value, including failures, status and recovery; all other receipt fields remain
+unchanged. The working tree loses 15,099,826 duplicate bytes, not unique evidence
+or Git history. No Skill, central choice, runtime or consumed recovery changes;
+this housekeeping does not close warm-consumer or other product acceptance.
 
 The [accepted compaction](agents-installed-2026-09-30.json#native_20261018_forward_provenance_bulk_compaction)
 and [latest catalog cleanup](skill-stack-doctor/catalog-qualification-20261018.json)
