@@ -938,6 +938,11 @@ every prior value. Unselected fields remain equal. No history, publisher source,
 consumer choice, unique evidence or recovery is discarded; no temporary file,
 new ledger or controller is created.
 
+This frozen batch is signed and published at `ab7f21b`; the complete remote
+main, all 6,313 tree entries and both full changed blobs match local bytes.
+The source and index are clean after readback. Accept only a materially changed
+original-owner delivery next; no recursive publication-only record follows.
+
 The [bounded convergence capture closeout](agents-installed-2026-09-30.json#native_20261019_convergence_capture_reference_closeout)
 replaces one three-record historical collection in the existing
 `convergence-engine-source-reconciliation-20261005.json` with its immutable
