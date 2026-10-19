@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 05:59 UTC on 19 October. The same eight-outcome Goal
+The latest safe-boundary review was at 07:04 UTC on 19 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -39,8 +39,13 @@ concrete storage burden without discarding originals, history or recovery.
 
 The [changed-state checkpoint](agents-installed-2026-09-30.json#native_20261018_Manager_changed_state_and_MEMORY_signed_public_handoff)
 records one original background Manager followthrough after it was found stopped.
-Search was restored; full detail still could not open. Complete native Hindsight
-reads and all central choices remain equal. MEMORY's new signed local source
+That earlier search was restored but its detail route failed. The newer
+[native detail acceptance](agents-installed-2026-09-30.json#native_20261019_Manager_native_detail_and_doctor_reference_acceptance)
+now verifies all 27 Hindsight source headings and its complete final paragraph,
+without a missing-content warning. The same running Manager detail also displays
+the added Doctor paragraph immediately after original same-ID update, without
+a restart. Individual AX nodes clip; this is not every-rendered-character proof.
+Complete native Hindsight reads and all central choices remain equal. MEMORY's new signed local source
 `8e64533e` supplies complete public handoff bytes for one source-attributed
 four-paragraph page/browser journey. The [changed native-source acceptance](agents-installed-2026-09-30.json#native_20261019_MEMORY_changed_public_source_native_guards_and_release_acceptance)
 at fixed `c9016b07` additionally verifies original installed-source guards and the
@@ -94,7 +99,9 @@ is the recreated Claude link's inode; its literal target, mode and owner match.
 Current verification matches all 3,548 package entries and 667 declared entries
 across 54 target roots, not unlisted foreign descendants. Full 82,037-byte original,
 central, Claude and native-show bodies match. Search and grid were restored;
-full rendered body and warm withdrawal/refusal/restoration remain unaccepted.
+that historical attempt did not accept full detail or warm withdrawal/refusal/restoration.
+The newer native palette route below supersedes only the heading/tail and changed-body
+visibility gaps, not warm consumer revocation or every-rendered-character coverage.
 Do not repeat a compound-row click or describe this incident as a successful
 consumer withdrawal test.
 
@@ -119,18 +126,18 @@ recreated Claude Hindsight link retains its recorded replacement inode; do not
 claim uninterrupted inode equality. Dated source/task evidence is not universal
 publisher currency, full GUI rendering or all-Agent acceptance.
 
-| Subject                             | Observed state                                                                                                                                                            | Acceptance boundary                                                                                                                                               |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills owner                        | Original Homebrew App, running PID 34048 and stamped resolver-selected CLI 1.42.2                                                                                         | Matched native fixtures, installation and current running-version parity pass; full GUI body and warm lifecycle remain unfinished.                                |
-| Physical library/Git root           | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                | The parent library and external state namespace are not the package root.                                                                                         |
-| Sources                             | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                | Acquisition labels do not establish authorship, full ancestry, current upstream revision or automatic maintenance.                                                |
-| Explicit selections                 | 584 pairs across 16 consumers; 101 undeployed central packages retained                                                                                                   | Current native selections match the signed recovery map; native exports and compatibility discovery are separate.                                                 |
-| Selected pairs                      | Codex 125; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1 | Preserve Agent specialties and denied/manual-only choices. Links do not prove warm-session refresh.                                                               |
-| Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                          | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                          |
-| Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                   | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                 |
-| Native central backup               | Original notice auto-backup `81a41443`; signed recovery `75650674abe8ec742e6fc10fe96ca346ce823b11` equals remote main                                                     | Complete 3,850-entry remote tree, original ADHD notice and exact recovery map match. Device-local automatic identity/history and all selections remain preserved. |
-| Dated runtime observations          | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX/plugin 0.21.18                                                                      | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                        |
-| REA installed/connected distinction | Original npm 6.7.0 and all seven Skill files/modes equal across publisher, central, Codex and Claude paths; current retained Codex MCP reports 6.5.0                      | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                            |
+| Subject                             | Observed state                                                                                                                                                            | Acceptance boundary                                                                                                                                                      |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Skills owner                        | Original Homebrew App, running PID 34048 and stamped resolver-selected CLI 1.42.2                                                                                         | Native fixtures, installation, Hindsight GUI headings/tail and Doctor changed-body visibility pass; full rendered-character and warm lifecycle coverage remain unproved. |
+| Physical library/Git root           | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                | The parent library and external state namespace are not the package root.                                                                                                |
+| Sources                             | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                | Acquisition labels do not establish authorship, full ancestry, current upstream revision or automatic maintenance.                                                       |
+| Explicit selections                 | 584 pairs across 16 consumers; 101 undeployed central packages retained                                                                                                   | Current native selections match the signed recovery map; native exports and compatibility discovery are separate.                                                        |
+| Selected pairs                      | Codex 125; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1 | Preserve Agent specialties and denied/manual-only choices. Links do not prove warm-session refresh.                                                                      |
+| Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                          | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                                 |
+| Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                   | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                        |
+| Native central backup               | Native Doctor auto-backup `d6c1442`; signed recovery `c7eddb8a33f532ab707f3d1825fb3acfc33b9fe4` equals verified remote main                                               | Complete 3,850-entry remote tree, original ADHD notice and exact recovery map match. Device-local automatic identity/history and all selections remain preserved.        |
+| Dated runtime observations          | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX/plugin 0.21.18                                                                      | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                               |
+| REA installed/connected distinction | Original npm 6.7.0 and all seven Skill files/modes equal across publisher, central, Codex and Claude paths; current retained Codex MCP reports 6.5.0                      | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                                   |
 
 Four local bindings retain native source owners: Hindsight's npm Skill,
 OpenMontage, REA's npm Skill and canonical Agent Memory. They are not four
@@ -361,8 +368,31 @@ The complete previous App and original cask remain in the exact `native-recovery
 directory until unfinished GUI and warm-consumer acceptance release them.
 Root owns Manager acceptance; Fleet remains Hermes' configuration/lifecycle writer.
 
-Remaining: full rendered tail, effective changed-body reading, withdrawal refusal
-and restoration on the actual authorized warm consumer. The two scroll controls
+The newer [native detail and maintained-source acceptance](agents-installed-2026-09-30.json#native_20261019_Manager_native_detail_and_doctor_reference_acceptance)
+closes two narrow actual-window gaps. Hindsight renders all 27 source headings
+and its complete final paragraph without the missing-content warning. Original
+1.42.2 ignores Cmd+K while an input is focused; the expanded sidebar also causes
+AX pagination to omit detail nodes. Moving focus to the observed non-effectful
+All control, then using the exact-name native palette and temporarily collapsing
+the sidebar exposes the detail without touching compound deployment controls.
+Search, grid and sidebar are restored afterward.
+
+The complete existing `skill-stack-doctor` now preserves this method in one
+added paragraph: 19,211 bytes, same ID and three choices. Original isolated
+same-ID update, complete read, withdrawal refusal, restoration and old-byte
+rollback pass. Signed source `8ea0972` was fully published/read back before the
+original live check/update; native show and all three aliases equal the complete
+source. The same already-open Manager detail immediately shows the added
+paragraph without restart or cache reset. Signed library `c7eddb8` has its complete
+remote tree and both affected blobs verified. All 262 IDs and 584 pairs stay.
+The [80-member public archive](skill-stack-doctor/manager-native-detail-doctor-20261019.zip)
+retains 79 complete originals and modes, including the three native AX trees.
+No private fixture database/account/configuration body is included; complete
+recovery maps are retained at their existing immutable library commits.
+
+Remaining: individual AX nodes still clip; every rendered character, complete
+warm Hermes/Claude changed-body reading and actual withdrawal/refusal/restoration
+are not accepted. Earlier failed native routes remain historical: two scroll controls
 returned `noWindowsAvailable`; end-key/palette alternatives made no visible
 progress. Parked path metadata, clamped AX text and foreground continuity retain
 their limits. These failures do not prove missing source content. No unchanged
@@ -405,8 +435,9 @@ and current selection rather than rename/reimport the ID.
 Owner/next action: Hermes/Fleet is the sole configuration/lifecycle writer;
 Root does not write its configuration. The owner completes complete native
 Dashboard reading and supported same-connection slash/catalog refusal/restoration
-when the actual consumer offers an effective authorized control. Root resumes
-Manager's tail only after such a native control changes. Existing consumed
+when the actual consumer offers an effective authorized control. Root has accepted Manager's narrow heading/tail and changed-body visibility
+through the changed native palette route; do not repeat it as if warm Hermes
+withdrawal/refusal/restoration or every rendered character were accepted. Existing consumed
 `build/runtime/work/skills-manager-1421-native-pilot-20261017/native-recovery`
 is retained until its unfinished transition releases it.
 Qwen's earlier ACP/source lifecycle stays dated acceptance; intentionally unused
