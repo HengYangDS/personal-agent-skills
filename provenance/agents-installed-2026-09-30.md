@@ -50,19 +50,13 @@ Complete native Hindsight reads and all central choices remain equal. MEMORY's n
 four-paragraph page/browser journey. The [changed native-source acceptance](agents-installed-2026-09-30.json#native_20261019_MEMORY_changed_public_source_native_guards_and_release_acceptance)
 at fixed `c9016b07` additionally verifies original installed-source guards and the
 corrected physical knowledge route; its seven mandatory tasks remain open.
-ETHOS's earlier installation acceptance stays at its exact `67ce03fb7` source.
-The [changed source/owner checkpoint](agents-installed-2026-09-30.json#native_20261019_scoped_upstream_and_ETHOS_handoff_acceptance)
-verifies complete preservation of seven dirty files and twelve outputs at
-`cc15a58d`. The original owner reports a verified native Lease transfer to the
-existing Claude coordinator, generation 33. The later complete native receipt
-verifies that the recipient independently read the full main packet and explicitly
-accepted ownership; the original message itself remains `held_not_delivered`.
-The separate supplementary packet and later adopter reports are inbox-accepted,
-without proved recipient reading. Do not repeat the transfer, resend those
-messages or bypass recipient authorization. Root did not edit or test ETHOS.
-Three original upstream checks need no package update; Archify remains 3.1.0.
-The cross-renderer export failure is a compatibility mismatch, not a proved
-vendor defect. Neither handoff nor diagnosis qualifies later task closure.
+Earlier ETHOS installation and takeover records remain dated acceptance, not
+current unfinished-lane instructions. The [new owner-delivery acceptance](agents-installed-2026-09-30.json#native_20261020_Hermes_use_ETHOS_retirement_and_owner_next_action_acceptance)
+now verifies accepted `b8bc29ee`, runtime selection `6ccd99eb`, equal GitHub/GitLab
+`dev/main`, and both exact old work-lane path/ref retirements. Actual adopter
+and portable CLI delivery remain open at their existing native tasks below.
+Archify 3.2.0 isolated qualification is complete; live remains 3.1.0 pending the
+already-issued wholesale source-cutover choice. No repeated fixture follows.
 Warm-consumer controls and MCP GUI/permission/lifecycle remain unfinished.
 MCP's terminal handoff retracts App-restart advice; no restart is arranged.
 Accept changed native deliveries once. Unchanged failed routes stay closed;
@@ -162,6 +156,17 @@ hook and warm-session acceptance remain separate. Two historical inventory
 captures now use fixed, fully reconstructable signed Git references instead
 of repeated bodies. All other fields, eight outcomes, sources and choices stay.
 
+The [new Hermes task and owner-state acceptance](agents-installed-2026-09-30.json#native_20261020_Hermes_use_ETHOS_retirement_and_owner_next_action_acceptance)
+accepts one real existing-session `agent-workstation-status` journey: full
+3,660-byte Skill read, one original Homebrew command and normal truthful final.
+Root verifies the complete public receipt, all 33 archive originals, its identical
+safe extract, current Skill/central bytes and native Hermes version. Private
+transcript bodies remain with Fleet; native compaction changes flags and usage
+anchor, so history is not byte-identical. This is explicit routed use, not warm
+update/withdrawal/refusal/restoration or natural-trigger reliability. OMX 0.21.21
+has qualified npm source but lacks official native assets at the frozen observation;
+0.21.20 stays. The exact 4,121-file Fleet stage is absent; no archive is copied.
+
 ## Facts
 
 The [current-facts correction](agents-installed-2026-09-30.json#native_20261019_current_facts_and_next_action_owner_repair)
@@ -221,7 +226,7 @@ directory/name specification mismatch remains separate from content availability
 
 Each unchanged outcome below retains accepted scope, remaining acceptance,
 its existing owner and one executable action or material reopening condition.
-Review at the next safe active-work boundary on 19 October Asia/Shanghai;
+Review at the next safe active-work boundary on 20 October Asia/Shanghai;
 an unavailable native interface holds only its dependent claim. Optional
 candidate installation is not another completion prerequisite.
 
@@ -668,47 +673,32 @@ package-manager uninstall qualification, and `retained=false`/`published=false`
 distribution fields remain unchanged. This is installed-workload acceptance,
 not source landing, current proof, production deployment or whole-task closure.
 
-Remaining: the current preserved `cc15a58d` lane and seven dirty files need
-source validation, proof/landing, retained
-distributable supply, installation cutover, exact task effect, repository
-unbind/shared garbage collection and whole adopter/task closure. The complete
-`67ce03fb7` predecessor result does not qualify those later-source outcomes.
+Current change: the receiving owner has completed landing and publication of
+`b8bc29ee4b04fb55b3d403cf702722e42ecce4bb`. Root independently reads matching
+local `dev/main/candidate`, both remote `dev/main` refs and selected runtime
+`6ccd99eb9c4f4a5901ab7f183224d7f4e5e19d3bc31816e6b6dbc7ebddf063a6`.
+The `20261002-native-trust-closure` and `20261007-history-repair-chain` exact
+paths, worktree registrations and branches are absent. Their complete earlier
+transfer, seven dirty files, RED tests and retained failures remain historical
+originals in [signed preimage `23fa71e`](https://github.com/HengYangDS/personal-agent-skills/blob/23fa71ede967e5cc18c29d31541173b082cab028/provenance/agents-installed-2026-09-30.md#one-native-task-artifact-completion-contract);
+do not recreate the paths or re-request the old transfer/proof.
 
-Owner/next action: the original ETHOS writer stopped on the human's full-Claude
-takeover instruction. Its native terminal handoff transfers the same lane to
-existing Claude session `a225c731-efe7-4454-ba1f-83c252478c8d`, actor
-`claude:desktop:session:local_bada936e-3518-4407-b376-fbbe51276333`.
-The complete later native transfer receipt reports generation 33 and target
-authority PASS; it supersedes only the older packet's transfer status.
-The original message is still held. The complete later
-`recipient-acknowledgment-verified.json` receipt verifies the recipient's
-independent full Read at 00:23:18.856 UTC and explicit ownership acceptance at
-01:16:19.155 UTC on 19 October. This closes main-packet reading/takeover without
-claiming that the held courier was released or that product delivery completed.
-The [new bounded adopter feedback](agents-installed-2026-09-30.json#native_20261019_ETHOS_bounded_adopter_feedback_and_locked_UI_boundary)
-does not resend that handoff: one original native message entered the existing
-Claude coordinator's inbox with ID `58da37fe-426b-4257-b36f-6e820cf670af`.
-Root completely read its 5,970-byte public receipt and the bound 608,489-byte
-original `lane prewrite` result. The exact generated CI paths are blocked only
-by `product_reference_not_admitted_at_baseline:executable:apt-get`; lease,
-mutation authority, material scope and OpenSpec checks pass. Sender causal
-analysis and a second reported `git` refusal are not independently accepted.
-Inbox entry alone is not reading or a fixed product boundary. The distinct
-supplementary packet and later Proxy/DDWG intake remain inbox-accepted, without
-proved full supplementary Read or acceptance as of the owner's 04:35 UTC check.
-Root writes no ETHOS/Proxy source or policy and does not repeat the courier.
-The receiving Claude owner reads the complete supplementary packet and confirms
-inherited unfinished duties in its existing session, then supplies current-source
-product acceptance. Release of the original held main message is no longer a
-prerequisite. No resend, permission-mode change, repeated transfer or competing
-Root writer follows. Current dirty
-refactoring remains unvalidated; the preceding 53 tests do not qualify it,
-and two formatter production regressions remain RED. Then the receiving owner
-freezes one delivery input and supplies changed installed-CLI/task/refusal/
-recovery evidence through the existing native task contract.
-Do not reinstall its candidate, edit dirty paths, repeat accepted full proof,
-weaken task acceptance or add another progress owner. Shared `tasks.md`
-semantics stay with OpenSpec/ETHOS, not new per-Skill policy.
+Remaining: supplier reports shared floors now compose into the adopter's own
+declaration, but installed-product `4.5.2` still requires typed development-only
+gate refusal and DDWG's actual public installed selection. Native supply `11.4.1`
+(Vale equivalence), `11.4.2` (hosted entry/supply), quality admission `11.9.2.5–7`
+(binding, named identity, predecessor preview), audit renewal `11.3.4.1` and
+portable CLI installation/upgrade/rollback and actual migration remain open.
+Later DDWG direct-provider controls and configuration diagnostics are sender
+reports, not Root public-CLI or full migration acceptance. Source/ref and CURRENT
+parity do not qualify the complete wheel, every adopter or cross-platform service.
+
+Owner/next action: the existing ETHOS coordinator and its admitted
+`20261019-adopter-admission` / `20261019-supply-refresh` lanes deliver their native
+task acceptance. Root accepts changed complete public originals once and adjusts
+Skill references only if required. Preserve foreign detached Claude work, installed
+predecessors and consumed custody. No source/configuration write, full proof replay,
+new courier, parallel writer or per-Skill `tasks.md` convention follows.
 
 ### Active-work retrospective and MEMORY incident closure
 
@@ -790,8 +780,13 @@ not qualify browser recovery or removal of existing interpositions.
 Fresh official forge reads prove PR5667 and PR5677 merged, respectively 50 and 56
 commits beyond the exact latest-stable v1.0.0 source `39c65ffe`. Neither merge is
 included in that stable source; no unreleased-main installation follows.
-[Issue5731](https://github.com/vectorize-io/hindsight/issues/5731) remains open and
-requests explicit operator source reset, not automatic repeated retries.
+The [changed official boundary](agents-installed-2026-09-30.json#native_20261020_Hermes_use_ETHOS_retirement_and_owner_next_action_acceptance)
+now supersedes that open-issue follow-up: original GitHub reads verify Issue5731
+closed and [PR5775](https://github.com/vectorize-io/hindsight/pull/5775) merged on
+19 October at `4ad3ec69`. The merge is 122 commits beyond stable `39c65ffe`;
+latest stable is still v1.0.0 and excludes it. This is upstream delivery, not a
+qualified installed reset or production history repair. MEMORY owns changed-stable
+preflight and retained-state recovery; do not install `main` or repeat v1.0.0.
 
 Root's complete actual `knowledge-base` read resolves the physical Semantica
 operator guide: 57,458 bytes, SHA256
@@ -811,12 +806,17 @@ Preserve cadence and failed receipts; no timeout expansion, handwritten answers,
 regeneration, private-session harvesting, vendor patch, bus or externally paused
 model-service restart.
 
-The later original task snapshot at cursor `8677fc8f:56` reports that MEMORY
-marked its goal `blocked`: its bounded execution window expired and renewal
-was not confirmed. All seven unfinished requirements and evidence remain.
-This is a stopped owning task, not completed capability or a newly proved
-technical impossibility. Resume requires a new confirmed bounded window at
-that existing owner; Root neither extends it nor sends another unchanged retry.
+The earlier cursor `8677fc8f:56` blocked state remains a historical expired
+window. The current original task is active; its owner reports renewal through
+02:16 Asia/Shanghai on 20 October. Root neither extends that window nor repeats
+failed trials. The owner reports newly completed RepoWise query/refusal and
+Hermes full-Skill use; exact public originals were requested once, with duplicate
+counting excluded if this is Fleet's same journey. Root independently confirms
+the new official merge/closed issue and its absence from stable v1.0.0; no
+installed stable upgrade or production-history recovery is qualified here.
+All seven mandatory outcomes, ControlPlane failed controls, streaming cancellation,
+same-session continuation and warm recovery remain unfinished. Accept changed
+complete public originals through the existing owner only.
 
 ### Remaining latest-stable maintenance
 
