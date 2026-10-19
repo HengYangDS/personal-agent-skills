@@ -798,6 +798,13 @@ Preserve cadence and failed receipts; no timeout expansion, handwritten answers,
 regeneration, private-session harvesting, vendor patch, bus or externally paused
 model-service restart.
 
+The later original task snapshot at cursor `8677fc8f:56` reports that MEMORY
+marked its goal `blocked`: its bounded execution window expired and renewal
+was not confirmed. All seven unfinished requirements and evidence remain.
+This is a stopped owning task, not completed capability or a newly proved
+technical impossibility. Resume requires a new confirmed bounded window at
+that existing owner; Root neither extends it nor sends another unchanged retry.
+
 ### Remaining latest-stable maintenance
 
 Accepted: selected original stable host/Agent/MCP/Skill upgrades and exact
