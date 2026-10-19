@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 19:03 UTC on 18 October. The same eight-outcome Goal
+The latest safe-boundary review was at 00:28 UTC on 19 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -235,6 +235,22 @@ no change to the installed recipe. Before a new independent comparison, the
 existing evaluation owner must bind each focal operation/subject, causal actor,
 permitted effect and observable acceptance in its current task contract,
 then freeze fresh independent cases. No new evaluator or model run follows.
+
+The [changed focal-operation contract acceptance](agents-installed-2026-09-30.json#native_20261019_focal_operation_contract_changed_delivery_acceptance)
+closes that owning contract correction, not a fresh model comparison. Root
+parsed the complete original Promptfoo 0.124.1 echo preview: six exact positives
+pass, six intentionally wrong labels refuse and there are zero errors/model
+tokens. Expected exit 100 retains the refused controls; original logger/WAL
+and shutdown warnings remain, so clean lifecycle is not claimed. The complete
+Claude Code 2.1.302 final native stream has no tools, MCP, Skills or persisted
+session and returns `accept_contract`. All 63 original files and six
+source/library/Codex package files retain complete bytes, modes and owners;
+seven exact owned callers are absent. The old scores and held-out cases remain
+unchanged; the installed Skill is not updated and the candidate stays held.
+Only a fresh independently frozen observation set and admitted hypothesis can
+reopen matched model comparison. These six declarative design controls are not
+held-out work, runtime effects, natural triggering or RSI promotion; no further
+unchanged QA or inference follows their acceptance.
 
 The English Humanizer report lacks verified custody of five original files and
 one caller correction at retired paths. Preserve the report as unverified;

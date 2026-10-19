@@ -25243,5 +25243,156 @@
       "publisher_originals_outside_formatter_scope": true,
       "regressions": "Same formatter/tests/declared inputs; accepted 20 real-file cases reused, not replayed"
     }
+  },
+  "native_20261019_focal_operation_contract_changed_delivery_acceptance": {
+    "record_type": "Changed native evaluation-owner delivery accepted without rerunning inference or changing installed Skills",
+    "at_utc": "2026-10-19T00:28:01Z",
+    "source_preimage_HEAD": "ff6e463924f7dc8f683176bd16922d5081f76810",
+    "frozen_write_scope": [
+      "provenance/agents-installed-2026-09-30.json",
+      "provenance/agents-installed-2026-09-30.md"
+    ],
+    "source_owner_decision": {
+      "existing_pointer": "/native_20261019_harness_oracle_source_owner_decision/source_owner_decision",
+      "verdict": "Accept the corrected finite focal-operation contract; current installed source and held candidate remain unchanged",
+      "closed_scope": "Operation, exact subject, causal executor, separate permission/allowed effects, observed acceptance and ordered next triggers agree in the declared six cases and original native assertions",
+      "not_closed": "Fresh independently frozen real model comparison, full trigger coverage, natural routing, real native effects or RSI promotion"
+    },
+    "fixed_originals": {
+      "base": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/Harness-native-outcome-attribution-20261013T0735Z",
+      "receipt": {
+        "relative_path": "native-focal-operation-contract-accepted-20261019.json",
+        "bytes": 32713,
+        "sha256": "842e0c90d821f6958eea4068125fad192f437a60792e46e6aeb478a9129fd3e2",
+        "inode": 3649273321,
+        "mode": "0600"
+      },
+      "contract": {
+        "relative_path": "native-focal-operation-contract-20261019.json",
+        "bytes": 23073,
+        "sha256": "f2eb27303209778dfa69c57b6f1ffdfd86af50e80b25e2a216ee0d608ed1dd72",
+        "inode": 3649061166,
+        "mode": "0600"
+      },
+      "native_preview": {
+        "relative_path": "native-focal-operation-schema-preview-20261019.json",
+        "bytes": 278937,
+        "sha256": "1c333f06f8c78a4c0206d36757a67b2c0b5071b7cf7d90e0c31ef1d2b308bf91",
+        "inode": 3649062420,
+        "mode": "0644"
+      },
+      "independent_review": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/Phoenix20212-Hindsight100-official-admission-20261013T1720Z/uv0131-hermes022-native-stable-20261014T0840Z/RepoWise-current-Skills-reload-semantic-journey-20261015/.omx/artifacts/ask-claude-focal-operation-contract-20261019.md",
+        "bytes": 992185,
+        "sha256": "55d7a285270d55676b8b1bac64549ce3a2dd2ee0dcac13083cbe237b41d595db",
+        "inode": 3649162796,
+        "mode": "0600",
+        "native_object_lines": "11964-11996",
+        "complete_readable_final_verdict_lines": "11999-12043"
+      },
+      "uid": 501,
+      "gid": 20,
+      "all_complete_bytes_and_current_metadata_verified": true,
+      "custody": "Complete originals remain in the existing Fleet evaluation/.omx artifact owners; this receipt references them instead of copying bulk streams"
+    },
+    "independent_native_readback": {
+      "Promptfoo": "Original 0.124.1 echo/is-json JSON-schema output; complete twelve rows and assertions parsed",
+      "positive_passes": 6,
+      "wrong_label_refusals": 6,
+      "errors": 0,
+      "model_tokens": 0,
+      "expected_exit": 100,
+      "lifecycle_limits": "Retain original out-of-owner logger deletion refusals, readonly WAL checkpoint warnings and shutdown timeouts; no clean lifecycle or permission relaxation claimed",
+      "Claude_Code": "Original 2.1.302, existing claude-opus-5-5 model, low effort, no tools/MCP/Skills/slash commands/session persistence",
+      "final_native_PID": 26054,
+      "final_native_exit": 0,
+      "final_native_timed_out": false,
+      "final_verdict": "accept_contract",
+      "complete_final_JSONL_events": 268,
+      "native_final_duration_ms": 23940,
+      "caller_final_seconds": 24.889,
+      "reported_final_cost_usd": 0.087581,
+      "reported_successful_reviews_total_usd": 0.378878,
+      "cost_basis": "Native list-price estimates, not proved actual billing; original high-effort timeout and two correction-required reviews remain preserved",
+      "reasoning_and_signature_blobs_emitted": false,
+      "missing_positive_trigger_coverage": [
+        "wait_same_handle",
+        "preserve_current"
+      ]
+    },
+    "preservation_and_housekeeping": {
+      "original_manifest_pointer": "Fixed receipt /preservation/original_objects",
+      "original_files": 63,
+      "original_file_bytes": 388219,
+      "all_original_complete_bodies_modes_owners_literal_links_equal": true,
+      "package_manifest_pointer": "Fixed receipt /preservation/complete_source_library_and_selected_consumer",
+      "source_library_Codex_package_files": 6,
+      "all_package_complete_bodies_modes_equal": true,
+      "source_Skill_tree": "12e0fe0c10e97e3d313d93b1406886bd1d530b7c",
+      "Skill_ID": "8e29919d-bdb8-4486-ab20-a3ea3e720c0b",
+      "selected_consumer": "codex only",
+      "old_8_of_10_vs_7_of_10_and_6_of_8_vs_5_of_8_scores_and_labels_unchanged": true,
+      "candidate_held_undeployed_and_source_unchanged": true,
+      "owned_callers": [
+        64102,
+        71944,
+        92016,
+        95339,
+        96122,
+        25914,
+        26054
+      ],
+      "current_bin_ps_probe": "Exact seven PIDs absent; no process killed or restarted",
+      "native_Manager": "Original resolver and complete repo status/agents list/skills list JSON at exact physical root",
+      "IDs": 262,
+      "pairs": 584,
+      "consumers": 16,
+      "retained_undeployed": 101,
+      "central_HEAD": "dc1151116ec04421cb19c8dc8387715116b30e06",
+      "recovery_map_sha256": "9182e13a455385c69fa6e5ce624ed4d53cd04aa33e7012d449f1fffadf1e0389",
+      "Manager_installed": "1.42.2",
+      "Manager_running_PID": 6436,
+      "published_bridge": "1.42.1",
+      "new_models_services_controllers_schedulers_subagents_sessions_or_scratch": false,
+      "protected_recovery_and_foreign_work_not_deleted": true
+    },
+    "observer_errors": [
+      "Native session plist was initially treated as an array and yielded a caller-only shape error; corrected metadata read exposes no lock key, which is not proof of usable UI input. No GUI action followed.",
+      "Whole-document fenced-block matching missed the final native object because the prompt contains embedded fences; the exact declared object range and its complete JSONL were parsed without reasoning/signature dumps.",
+      "Recovery map was initially addressed at the parent library instead of the physical Git/package root; ENOENT caused no write. Native repo status bound the exact corrected root."
+    ],
+    "last_active_work_retrospective": {
+      "at_utc": "2026-10-19T00:28:01Z",
+      "previous_goal_turn": "progress: signed MEMORY source/guard/knowledge-route acceptance and exact two-file remote closeout; no unchanged replay",
+      "current_progress": "Independently accepted the changed finite native contract and complete final review; preserved originals, live selections and installed source",
+      "root_remaining_gaps": "Required warm GUI/consumer/native management and outstanding unique-owner deliveries, not this corrected oracle or lack of another evaluator",
+      "next_strategy": "Publish and completely read back this two-file batch, then accept only materially changed native owner deliveries; no unchanged model or GUI retry"
+    },
+    "owner": "Fleet existing evaluation writer; Root source-owner acceptance and publication",
+    "next_action": "Close the exact two-file signed publication/readback. Keep installed source and held candidate unchanged; a fresh independent case set and admitted hypothesis are prerequisites for any later matched comparison. Advance independent changed owner deliveries within the same eight outcomes.",
+    "review_date": "2026-10-19",
+    "unproved": [
+      "Fresh held-out real-model labels, natural Skill selection, runtime effects and RSI improvement",
+      "Actual Manager activation/rendered-tail and Hermes warm withdrawal/restoration",
+      "Unified MCP GUI/marketplace, production identity/consent and retained-client lifecycle",
+      "Seven mandatory MEMORY tasks, current ETHOS receiving acceptance and all-host currency"
+    ],
+    "quality": {
+      "original_commands": [
+        "deno task fmt",
+        "deno task check",
+        "git diff --check"
+      ],
+      "exit_codes": [
+        0,
+        0,
+        0
+      ],
+      "all_220_prior_values_and_22_headings_equal": true,
+      "same_formatter_inputs_and_20_accepted_spacing_regressions_reused": true,
+      "publisher_originals_outside_formatter_scope": true
+    },
+    "same_eight_outcomes_preserved": true,
+    "whole_goal_complete": false
   }
 }
