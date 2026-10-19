@@ -143,6 +143,11 @@ library searches and restores the original empty-search view. All 262 IDs,
 584 selections and 101 undeployed packages remain unchanged. Complete public
 originals are preserved in the [28-member archive](cua-driver/native-readiness-originals-20261019.zip).
 This is not full Cua CLI input, warm lifecycle or complete successor coverage.
+Signed `0ac5882` has full 6,312-entry remote-tree, four changed-blob and
+28-member archive byte/mode custody. The [closeout](cua-driver/native-readiness-closeout-20261019.json)
+records exact no-follow removal of 27 temporary files and the empty stage.
+Shared Cua, Manager, foreign evidence, consumed recovery and selected sources
+remain preserved. No further GUI operation follows this batch.
 
 ## Facts
 

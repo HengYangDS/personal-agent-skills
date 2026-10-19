@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "record_type": "Exact signed remote custody and manifest-qualified Cua batch closeout",
+  "at_utc": "2026-10-19T13:27:26.596181+00:00",
+  "acceptance_receipt": "provenance/cua-driver/native-readiness-20261019.json",
+  "source_publication": {
+    "commit": "0ac588272545d5f9ef95611627b20b2d1a10a5a2",
+    "remote_ref_equal": true,
+    "GitHub_signature_verified": true,
+    "author": {
+      "name": "HengYang",
+      "email": "hengyang.2003@tsinghua.org.cn",
+      "date": "2026-10-19T13:25:25Z"
+    },
+    "complete_remote_tree_entries": 6312,
+    "all_tree_paths_modes_types_blobs_equal": true,
+    "changed_complete_blobs": [
+      {
+        "path": "provenance/agents-installed-2026-09-30.json",
+        "git_blob": "9947928556022d9fe696a097b743830858067194",
+        "git_mode": "100644",
+        "bytes": 1875544,
+        "sha256": "3467d201cb951fa9950f511207e93c4ecd2b57c8ec4d84fb22ef083fdbc97957"
+      },
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "git_blob": "9084a76687e202e810ee93db5dd0ae8372d979e0",
+        "git_mode": "100644",
+        "bytes": 96632,
+        "sha256": "9eef9449cbb986998fc6ad9a3e8f230d7b201cb742df2fd070be445062dfe69e"
+      },
+      {
+        "path": "provenance/cua-driver/native-readiness-20261019.json",
+        "git_blob": "7388f7f6efb264ed9db534b73a31a17cab3a9278",
+        "git_mode": "100644",
+        "bytes": 8967,
+        "sha256": "93e6db6801ed8927ae1c61a640b52e7f9bb8e0c3b6efca26bbc26816cb757818"
+      },
+      {
+        "path": "provenance/cua-driver/native-readiness-originals-20261019.zip",
+        "git_blob": "af9819d57f9813b7f16730aee808cd6db7d18b20",
+        "git_mode": "100644",
+        "bytes": 96458,
+        "sha256": "403dd693b411a266830c422916e2f51fa3bebcc129db8be3c36bb6accaa63f58",
+        "complete_original_members_verified": 28
+      }
+    ],
+    "stored_origin_unchanged": "git@github.com:HengYangDS/personal-agent-skills.git"
+  },
+  "cleanup": {
+    "status": "Accepted exact no-follow cleanup after signed full remote custody",
+    "stage": "build/evidence/cua-successor-20261019",
+    "manifest_owner": {
+      "commit": "0ac588272545d5f9ef95611627b20b2d1a10a5a2",
+      "path": "provenance/cua-driver/native-readiness-originals-20261019.zip",
+      "member": "manifest.json"
+    },
+    "at_utc": "2026-10-19T13:28:22.742202+00:00",
+    "removed_regular_files": 27,
+    "removed_empty_directories": 1,
+    "removed_file_bytes": 370470,
+    "exact_stage_absent": true,
+    "all_archived_complete_originals_retained": true,
+    "foreign_sibling_and_consumed_recovery_metadata_preserved": true,
+    "shared_Cua_and_Manager_processes_preserved": "18963     1 Mon Oct 19 20:22:39 2026     /Applications/skills-manager.app/Contents/MacOS/skills-manager\n66579     1 Mon Oct 19 20:18:48 2026     /Applications/CuaDriver.app/Contents/MacOS/cua-driver serve\n",
+    "native_library_clean_HEAD_preserved": "c24c2da091b12f935b1c03e10a2acd6a1b8962fb",
+    "complete_12_file_Cua_packages_at_three_literal_aliases_preserved": true
+  },
+  "whole_goal_complete": false
+}
