@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 09:11 UTC on 19 October. The same eight-outcome Goal
+The latest safe-boundary review was at 10:11 UTC on 19 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -114,6 +114,16 @@ It also accepts Codebase's actual retained-session `list_projects` result from
 superseded daemon to reach zero clients. REA's disabled old binding, all-reader
 withdrawal/refusal/restoration and consumed recovery release remain unfinished;
 neither a successful call nor a main-packet takeover closes those boundaries.
+
+The [changed official Remotion source](remotion-best-practices/native-current-maintenance-20261019/acceptance.json)
+advances the complete publisher from 4.0.534 to observed stable 4.0.536 at fixed
+`1441a11e`. All 143 publisher files and the two existing distribution notices are
+preserved, including new timeline-structure and color-correction references.
+The original isolated same-ID update, complete reads, withdrawal/refusal,
+restoration and full-old rollback pass. Live update and remote custody are
+pending this batch. Native maintained-distribution `up_to_date` checks did not
+reveal this publisher drift; primary-source currency is verified separately.
+No project runtime, lockfile, model or consumer selection is changed.
 
 ## Facts
 

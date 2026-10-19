@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "subject": "Complete maintained Remotion publisher update 4.0.534 to 4.0.536",
+  "recorded_at_utc": "2026-10-19T10:08:09.731003+00:00",
+  "preimage_commit": "3e92feae529d3ed1a338f3c34b3344fc46574ff3",
+  "publisher_commit": "1441a11e95db35443bd76bb318386c0d3ca00053",
+  "publisher_manifest_owner": "provenance/remotion-best-practices/lineage.json#/publisher_file_manifest",
+  "selected_manifest_owner": "provenance/remotion-best-practices/lineage.json#/selected_file_manifest",
+  "source_binding_and_choices_preserved": {
+    "skill_id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
+    "source_type": "git",
+    "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "subpath": "skills/remotion-best-practices",
+    "selected_agents": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ]
+  },
+  "publisher_review": {
+    "26_changed_files": true,
+    "15_material_changes_read": true,
+    "11_version_only_changes_verified": true,
+    "removed_files": [],
+    "relative_markdown_links": 137,
+    "missing_relative_links": [],
+    "no_new_installed_dependencies_runtime_or_model_trial": true,
+    "references_unmodified": true,
+    "root_adaptation_preserved_except_version": true,
+    "license_preserved": true
+  },
+  "native_all_check": {
+    "exit_code": 124,
+    "deadline_seconds": 150,
+    "stdout_bytes": 0,
+    "stderr_bytes": 0,
+    "owned_process_absent": true,
+    "no_package_update": true
+  },
+  "fixture": {
+    "accepted": true,
+    "at_utc": "2026-10-19T10:06:54.589771+00:00",
+    "fixture_id": "bf64f8a5-48a3-4b95-a399-52a049de7e0a",
+    "states": [
+      {
+        "label": "old",
+        "full_manifest_equal": true,
+        "files": 143,
+        "native_body_equal": true
+      },
+      {
+        "label": "candidate",
+        "full_manifest_equal": true,
+        "files": 145,
+        "native_body_equal": true
+      },
+      {
+        "label": "withdraw",
+        "complete_read_refused": true
+      },
+      {
+        "label": "restored",
+        "full_manifest_equal": true,
+        "files": 145,
+        "native_body_equal": true
+      },
+      {
+        "label": "rollback",
+        "full_manifest_equal": true,
+        "files": 143,
+        "native_body_equal": true
+      },
+      {
+        "label": "final",
+        "full_manifest_equal": true,
+        "files": 145,
+        "native_body_equal": true
+      }
+    ],
+    "qualified_rollback_additions": [
+      {
+        "path": "remotion-interactivity/timeline-structure.md",
+        "bytes": 4140,
+        "sha256": "e3a747829f1b167447310a4265a17e55844ef387d7f0f02c590d82efe19bcfea",
+        "git_blob": "d7cf02ed14c4a027add202e10a60b6c83e5bbebd",
+        "git_mode": "100644",
+        "mode": "0o644"
+      },
+      {
+        "path": "remotion-markup/color-correction.md",
+        "bytes": 4396,
+        "sha256": "0cab0efa3cc9bce42f136e4f22f58d7f332ba229997bb8b79dbdb923b5bb59f9",
+        "git_blob": "18a3b5614d9d6b269349aae919604c84cd483b9d",
+        "git_mode": "100644",
+        "mode": "0o644"
+      }
+    ],
+    "removed_id_refused": true,
+    "refusal_exit": 1,
+    "caller_correction": "Candidate native update succeeded; caller expected a dict instead of native list and stopped. Saved successful update was parsed correctly, then read back without repeating update.",
+    "limits": "Original Manager and exact isolated target reader; no warm user-agent, model task, live configuration or user session effects."
+  },
+  "live_update": "pending",
+  "publication": "pending",
+  "housekeeping": "pending",
+  "limits": [
+    "Source update does not upgrade any project runtime or lockfile.",
+    "Complete source/read/fixture acceptance is not natural triggering, model superiority or a warm user-session transaction.",
+    "Fleet is the sole Hermes configuration and lifecycle writer; no direct configuration mutation."
+  ],
+  "complete_rehearsal_originals": {
+    "path": "provenance/remotion-best-practices/native-current-maintenance-20261019/native-rehearsal-originals.zip",
+    "bytes": 96152,
+    "sha256": "75401e7d6900e4b28e6b68d99f14a091638d88eb80c2ee24b4aacfc1dee45cd7",
+    "members": 67,
+    "all_bytes_and_modes_verified": true
+  },
+  "execution_review": {
+    "at_utc": "2026-10-19T10:10:34.744903+00:00",
+    "facts": "Finished exact publisher comparison, full candidate/notice/reference closure and original isolated same-ID update/withdraw/refuse/restore/old rollback. Native all-check timeout is closed; no repeat.",
+    "evidence": "Current receipt and complete native originals archive; fixed source preimage.",
+    "unproved": "Live native deployment, current consumer full reads and remote custody; warm sessions/GUI/model gain remain distinct.",
+    "next_action": "Signed source publication and complete remote readback before one original live same-ID update; Fleet owns Hermes reader/config lifecycle."
+  }
+}
