@@ -673,10 +673,16 @@ package-manager uninstall qualification, and `retained=false`/`published=false`
 distribution fields remain unchanged. This is installed-workload acceptance,
 not source landing, current proof, production deployment or whole-task closure.
 
-Current change: the receiving owner has completed landing and publication of
-`b8bc29ee4b04fb55b3d403cf702722e42ecce4bb`. Root independently reads matching
-local `dev/main/candidate`, both remote `dev/main` refs and selected runtime
-`6ccd99eb9c4f4a5901ab7f183224d7f4e5e19d3bc31816e6b6dbc7ebddf063a6`.
+The [changed installed supply identity](agents-installed-2026-09-30.json#native_20261020_ETHOS_changed_installed_supply_identity_acceptance)
+now binds source `e2afc30f1c12141e3ba7ca8e5b1aa138c247c22d` and selected runtime
+`e6d90c0ad99ef23bf7daf4f51f85a6c206acc1b12dd6dc7796fd6ed97cf5b1db`.
+Root verifies the signature, matching local `dev/main/candidate` and both remote
+`dev/main` refs. The installed original `require_selected_runtime` validates all
+13,655 inventory entries; the complete 91,686,572-byte local wheel matches its
+manifest digest. Original installed `ethos --version` reports this source and
+OpenSpec 1.14.3. This supersedes the current `b8bc29ee` / `6ccd99eb` coordinates,
+not their historical provider acceptance or failures. Product implementation
+bytes under `src/ethos` are unchanged from that predecessor.
 The `20261002-native-trust-closure` and `20261007-history-repair-chain` exact
 paths, worktree registrations and branches are absent. Their complete earlier
 transfer, seven dirty files, RED tests and retained failures remain historical
@@ -689,13 +695,22 @@ gate refusal and DDWG's actual public installed selection. Native supply `11.4.1
 (Vale equivalence), `11.4.2` (hosted entry/supply), quality admission `11.9.2.5–7`
 (binding, named identity, predecessor preview), audit renewal `11.3.4.1` and
 portable CLI installation/upgrade/rollback and actual migration remain open.
-Later DDWG direct-provider controls and configuration diagnostics are sender
-reports, not Root public-CLI or full migration acceptance. Source/ref and CURRENT
-parity do not qualify the complete wheel, every adopter or cross-platform service.
+Later DDWG direct-provider controls are sender reports, not Root public-CLI or
+full migration acceptance. The preserved native Windows diagnosis identifies
+missing POSIX primitives in the shared content reader, not an unsafe Mise file;
+the repair belongs to that reader and still needs actual Windows acceptance.
+Formatter-error propagation, declared-peer Changelog navigation and the reported
+DDWG Markdownlint 0.42.0 versus installed 0.41.1 remain unresolved. The corrected
+CI image smoke-test selector is source-verified; no hosted rerun is inferred.
+Supply task `11.3.6` stays unchecked until GitLab validates the rebound image's
+inputs. Native inventory and full local wheel integrity do not prove remote
+artifact delivery, every provider, actual migration or cross-platform lifecycle.
 
 Owner/next action: the existing ETHOS coordinator and its admitted
-`20261019-adopter-admission` / `20261019-supply-refresh` lanes deliver their native
-task acceptance. Root accepts changed complete public originals once and adjusts
+`20261019-adopter-admission` lane and native supply owner deliver their task
+acceptance. The observed supply-refresh/supply-image paths, branches and worktree
+registrations are now absent; do not request work on those old lanes. Root accepts
+changed complete public originals once and adjusts
 Skill references only if required. Preserve foreign detached Claude work, installed
 predecessors and consumed custody. No source/configuration write, full proof replay,
 new courier, parallel writer or per-Skill `tasks.md` convention follows.
