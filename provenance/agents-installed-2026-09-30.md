@@ -318,20 +318,34 @@ The source-free install/CLI/SDK/MCP/formation/two-repository workload is accepte
 with its original not-qualified interruption/uninstall and unpublished/
 nonretained distribution fields unchanged. Local acceptance is not delivery.
 
-[Current installed binding and projection custody](agents-installed-2026-09-30.json#native_20261020_ETHOS_changed_projection_custody_and_installed_risk_acceptance)
-binds signed source `5567b2e1`, selected runtime `156ddd0a`, all 13,655 native
-inventory entries, complete local wheel and matching GitHub/GitLab dev/main.
-The dated `e2afc30f`/`e6d90c0a` receipt remains historical, not current health.
-Seven complete projection originals now live in ETHOS native custody; Root
-checked all hashes/sizes and nine inputs against signed `75b664343`, without
-replaying CUE, image or proof. This qualifies its local projection increment,
-not locked CUE, actual GitLab bootstrap, full CI, landing or DDWG migration.
+[Actual DDWG installed runtime and native format entry](agents-installed-2026-09-30.json#native_20261020_DDWG_actual_installed_runtime_and_minimal_composition_acceptance)
+binds ETHOS source `034145d6`, supplier runtime `51800a6e` and DDWG's own
+common-dir runtime `604ecba3`. The original validator passed all 13,655 file/mode
+entries and target scope. Both native installations share source, tree and wheel;
+only `RECORD`, `direct_url.json` and `uv_cache.json` differ. The private-repository
+flag permits this own-common installation, not a cross-family bypass.
+The unapplied 414-byte profile composes seven roots and eight closure gates,
+with no authored gates and each provider reference once. No new composition
+framework, provider list or quota is required; no gate execution is inferred.
+
+DDWG signed `767408bb` now binds maintenance check/fix to installed ETHOS.
+Root read and preserved complete original drift detection, stale-HEAD refusal,
+one-file repair, passing check and unchanged second repair, plus final checks.
+This is accepted actual entry consumption, not full migration or formal delivery.
+The new-HEAD repository proof retains six supply/offline configuration, pipeline,
+bootstrap and inline-Shell gaps. Do not weaken them to admit the format slice.
+
+The [earlier binding and projection custody](agents-installed-2026-09-30.json#native_20261020_ETHOS_changed_projection_custody_and_installed_risk_acceptance)
+retains `5567b2e1`/`156ddd0a` as dated identities, not current health. Its seven
+complete projection originals and nine signed `75b664343` inputs remain in
+native custody. That local increment is not locked CUE, actual GitLab bootstrap,
+full CI, current landing or DDWG migration. No compiler, image or proof is replayed.
 Exact old trust/history/supply paths, branches and registrations are absent;
 retain their transferred inputs, RED tests and failures. Do not recreate them
 or request work on retired lanes.
 
 The existing native tasks still require installed-product `4.5.2` development-only
-refusal and actual DDWG public installed selection; `11.4.1` Vale equivalence;
+refusal and remaining public-consumer selection; `11.4.1` Vale equivalence;
 `11.4.2` hosted entry/supply; `11.9.2.5–7` binding/named identity/predecessor
 preview; `11.3.4.1` audit renewal; and portable CLI installation, upgrade, rollback
 and actual migration. Hosted `11.3.6` stays unchecked until GitLab verifies the
@@ -344,9 +358,11 @@ This is a reproduced source risk, not native Windows execution, macOS branch
 use or observed private-data disclosure. The shared content-reader owner must
 remove that bypass or safely refuse unsupported guarantees, then qualify
 the actual target; a passing source/proof cannot establish that repair.
-DDWG also reports overlapping shared-provider selection, not duplicate execution
-verified by Root. The existing composition owner must resolve it without a
-second provider list. Sender-reported controls are not migration acceptance.
+The earlier overlapping selection concerned another unapplied aggregate profile,
+not Root-observed duplicate execution. The minimal native composition above
+resolves that premise without another mechanism. Shared Vale/config/link/history
+and task equivalence, hosted supply and predecessor retirement still need their
+actual owner acceptance; passing current predecessor checks do not prove replacement.
 
 The ETHOS coordinator, admitted `20261019-adopter-admission` lane and supply
 owner deliver these tasks through their original contracts.
