@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 00:28 UTC on 19 October. The same eight-outcome Goal
+The latest safe-boundary review was at 01:12 UTC on 19 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -697,6 +697,19 @@ no dependency changes; the previously approved risks remain. Both versions pass
 the matched original CLI journey, and all current package IDs, full files,
 source choices and explicit selections remain unchanged. Running activation,
 new-version GUI and all-host currency remain unfinished.
+
+The [changed official Pants supply](agents-installed-2026-09-30.json#native_20261019_Pants_original_Brew_changed_supply_acceptance)
+closes the user-approved launcher installation through `pantsbuild/tap/pants`
+at official immutable v0.13.2. Root read the complete original install/version/
+metadata/Doctor records, approved risk report and existing-register publication;
+the installed 8,834,509-byte binary, native link, official release digest and
+cask agree. Both complete register postimages and archived preimages match;
+the original callers are absent and no predecessor Pants version remains.
+All sixteen advisory records, including aliases, are retained for the four
+approved Cargo dependency identities. Complete compiled-composite reachability,
+project builds and all-host currency are not proved. The same-version original
+Homebrew download remains a native reinstall input, not superseded residue.
+No install, scan, Doctor or model trial was replayed by Root.
 
 Remaining: all applicable latest-stable items, actual CLI/IDE/Agent use, consumed
 predecessors, iTerm/guest/job/toolchain boundaries and exact recovery. A general

@@ -25492,5 +25492,113 @@
     "review_date": "2026-10-19",
     "same_eight_outcomes_preserved": true,
     "whole_goal_complete": false
+  },
+  "native_20261019_Pants_original_Brew_changed_supply_acceptance": {
+    "record_type": "Changed approved original supply delivery independently accepted without installation or QA replay",
+    "at_utc": "2026-10-19T01:15:23Z",
+    "source_preimage_HEAD": "0c647d60410b5854dbe286179a99fffa41bde4c6",
+    "frozen_write_scope": [
+      "provenance/agents-installed-2026-09-30.json",
+      "provenance/agents-installed-2026-09-30.md"
+    ],
+    "fixed_original_owner": {
+      "base": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/AIGW-dadc-native-Linux-20261008T1043Z/hermes-v0216-official-runtime-qualification-20261009/Phoenix20212-Hindsight100-official-admission-20261013T1720Z/uv0131-hermes022-native-stable-20261014T0840Z/RepoWise-current-Skills-reload-semantic-journey-20261015",
+      "approval": "call_a0usa27raZW7GxUyKJgxhHcm",
+      "receipt": {
+        "relative_path": "Pants0132-original-Brew-authorized-20261019T0010Z-accepted.json",
+        "bytes": 5733,
+        "sha256": "8e99df07cfb41d055f7469482fdc9c7e37a0891e8a2cfa4e2f40a89cae270320"
+      },
+      "register_acceptance": {
+        "relative_path": "Pants0132-original-Brew-authorized-20261019T0010Z-register-accepted.json",
+        "bytes": 5570,
+        "sha256": "4c6b425d2aaad78cc94edf602ff790e2e2fc654cdcca64d35ef558070991338f"
+      },
+      "complete_native_source_and_operations": {
+        "relative_path": "Pants0132-original-Brew-authorized-20261019T0010Z-official-source-and-native-receipts.json",
+        "bytes": 110516,
+        "sha256": "63e2d458b443ed2dbc9df244219923d5dcb67d10582c1af27da503699dbcfff4"
+      },
+      "approved_risk": {
+        "relative_path": "Pants0132-original-Brew-authorized-20261019T0010Z-complete-approved-risk-report.json",
+        "bytes": 113610,
+        "sha256": "d5cacef295086b392815f9b6eb8426ea7d96ebcea3a883ecd9b5dc2f341c0ce4"
+      },
+      "complete_original_files_parsed": true,
+      "original_fixed_source_commit": "None: native supply operation, not a product source change"
+    },
+    "actual_installed_and_native_source": {
+      "single_owner": "pantsbuild/tap/pants",
+      "version": "0.13.2",
+      "official_release": "https://github.com/pantsbuild/scie-pants/releases/tag/v0.13.2",
+      "official_immutable_stable": true,
+      "tap_HEAD": "308217a86e464cc89c1c8778768da86e4ef253df",
+      "cask_bytes": 1241,
+      "cask_sha256": "467f05f926ab78528b44a10b00900b7553d8d2e0fc060b91556f88d7f64be8e2",
+      "complete_current_native_cask_equal": true,
+      "installed_binary": "/opt/homebrew/Caskroom/pants/0.13.2/scie-pants-macos-aarch64",
+      "bytes": 8834509,
+      "sha256": "a6f3231413ca1f793caffa621171a4b1a0158e7488cd0b5bb3e742cb99cc72a8",
+      "binary_inode": 3656238775,
+      "binary_mode_owner": "0755 uid501 gid20",
+      "native_link": "/opt/homebrew/bin/pants",
+      "literal_target": "/opt/homebrew/Caskroom/pants/0.13.2/scie-pants-macos-aarch64",
+      "official_asset_digest_and_full_binary_equal": true,
+      "version_native_stdout": "0.13.2",
+      "original_Brew_Doctor": "Your system is ready to brew; exit0 empty stderr, three reported deprecation warnings absent",
+      "acceptance_scope": "Launcher installation, exact version and original native metadata only; not project builds or current complete dependency reachability"
+    },
+    "retained_risk": {
+      "complete_original_Cargo_lock_bytes": 34547,
+      "sha256": "3c06be29b1a7486f17101b54bccaaf8d382a5fd6566c742b02e6e2585ff1f8ba",
+      "approved_exact_pairs": [
+        "anyhow 1.0.102",
+        "bytes 1.11.0",
+        "rustls 0.23.35",
+        "rustls-webpki 0.103.8"
+      ],
+      "complete_advisory_records": 16,
+      "alias_records_not_deduplicated_as_distinct_vulnerabilities": true,
+      "compiled_composite_presence_and_reachability": "unproved",
+      "dependency_or_vendor_patch": false
+    },
+    "register_and_housekeeping": {
+      "original_register_P_sha256": "93dbac52ad41b46d6a64dc5d7d2c6c79e6fa8f20719b558bc8168928b8d7ee4f",
+      "original_register_M_sha256": "5a7ede9590c08e3fc2d744bcc1e3c089e6669dd67da7a6b248a687cd95fa4b7d",
+      "both_complete_postimages_equal": true,
+      "preimage_archive_bytes": 1475702,
+      "preimage_archive_sha256": "305ac3c0c9332592d53501ecc754aa84a9ecbda297b2793f1a47bbaa7feacd1d",
+      "both_complete_original_archive_bodies_equal": true,
+      "archive_extract_to_disk": false,
+      "native_original_formatter_check_and_unchanged_second_pass": "Three original exit0 records read; not replayed",
+      "exact_callers": [
+        7125,
+        7254,
+        7816,
+        15262,
+        15264,
+        15266,
+        5420,
+        5430,
+        5440
+      ],
+      "current_bin_ps_all_exact_callers_absent": true,
+      "only_installed_Pants_version": "0.13.2; native .metadata preserved",
+      "native_current_download_inode": 3656238560,
+      "native_current_download_consumer": "Original same-version Homebrew reinstall input; no superseded candidate tree",
+      "Root_install_build_model_service_or_private_store_calls": false,
+      "all_prior_222_values_and_22_headings_preserved": true
+    },
+    "last_active_work_retrospective": {
+      "at_utc": "2026-10-19T01:12:40Z",
+      "progress": "Corrected contract and new adopter feedback batches signed, published and completely read back; changed Pants supply independently accepted",
+      "root_gaps": "Locked native GUI, safe retained-client transition, exact receiving/native MEMORY deliveries; a newly verified missing package notice has a concrete existing-owner correction",
+      "next_strategy": "Publish this scoped source batch, then repair only the exact missing original notice through current source/distribution owners; no new mirrors or inference retries"
+    },
+    "owner": "Fleet and original Homebrew supply owner; Root public-source acceptance",
+    "next_action": "Publish and completely read back this two-file batch; preserve approved residual risks and native same-version reinstall input. Advance the independently verified notice gap without changing publisher instructions or explicit consumers.",
+    "review_date": "2026-10-19",
+    "same_eight_outcomes_preserved": true,
+    "whole_goal_complete": false
   }
 }
