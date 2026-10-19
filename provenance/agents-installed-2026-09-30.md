@@ -306,10 +306,14 @@ The source-free install/CLI/SDK/MCP/formation/two-repository workload is accepte
 with its original not-qualified interruption/uninstall and unpublished/
 nonretained distribution fields unchanged. Local acceptance is not delivery.
 
-[Changed installed supply](agents-installed-2026-09-30.json#native_20261020_ETHOS_changed_installed_supply_identity_acceptance)
-binds source `e2afc30f` and selected runtime `e6d90c0a`, complete native
-inventory/wheel and matching GitHub/GitLab dev/main. It supersedes earlier
-current coordinates, not historical provider failures.
+[Current installed binding and projection custody](agents-installed-2026-09-30.json#native_20261020_ETHOS_changed_projection_custody_and_installed_risk_acceptance)
+binds signed source `5567b2e1`, selected runtime `156ddd0a`, all 13,655 native
+inventory entries, complete local wheel and matching GitHub/GitLab dev/main.
+The dated `e2afc30f`/`e6d90c0a` receipt remains historical, not current health.
+Seven complete projection originals now live in ETHOS native custody; Root
+checked all hashes/sizes and nine inputs against signed `75b664343`, without
+replaying CUE, image or proof. This qualifies its local projection increment,
+not locked CUE, actual GitLab bootstrap, full CI, landing or DDWG migration.
 Exact old trust/history/supply paths, branches and registrations are absent;
 retain their transferred inputs, RED tests and failures. Do not recreate them
 or request work on retired lanes.
@@ -321,9 +325,16 @@ preview; `11.3.4.1` audit renewal; and portable CLI installation, upgrade, rollb
 and actual migration. Hosted `11.3.6` stays unchecked until GitLab verifies the
 rebound image inputs. Formatter-error propagation, declared-peer Changelog
 navigation and reported DDWG Markdownlint mismatch remain open.
-The Windows shared-content reader needs actual Windows acceptance;
-missing POSIX primitives are not proof of unsafe Mise input.
-Sender-reported provider controls are not Root's public-CLI/migration acceptance.
+The previously reviewed private Mise check-then-read fallback is now present
+byte-for-byte in accepted source and installed runtime, not only an unlanded lane.
+Its retained synthetic swap returns outside-root bytes after inspection.
+This is a reproduced source risk, not native Windows execution, macOS branch
+use or observed private-data disclosure. The shared content-reader owner must
+remove that bypass or safely refuse unsupported guarantees, then qualify
+the actual target; a passing source/proof cannot establish that repair.
+DDWG also reports overlapping shared-provider selection, not duplicate execution
+verified by Root. The existing composition owner must resolve it without a
+second provider list. Sender-reported controls are not migration acceptance.
 
 The ETHOS coordinator, admitted `20261019-adopter-admission` lane and supply
 owner deliver these tasks through their original contracts.
