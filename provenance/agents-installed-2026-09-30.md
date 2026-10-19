@@ -124,8 +124,9 @@ restoration and full-old rollback pass. Live same-ID update and all 145-file
 original Codex, Claude and Hermes native reads now pass. Signed source `b2a83f8`
 and original native backup `c24c2da` have full affected remote tree/blob/mode
 readback; the native device backup identity stays unsigned and unchanged.
-All 262 IDs and 584 selections remain. Final acceptance publication and exact
-stage cleanup follow in this batch; warm-session refresh remains unproved. Native maintained-distribution `up_to_date` checks did not
+All 262 IDs and 584 selections remain. The complete acceptance archive is published at `ba89891`; the released clone,
+fixture, derived captures and exact stage are now absent. Warm-session refresh
+remains unproved. Native maintained-distribution `up_to_date` checks did not
 reveal this publisher drift; primary-source currency is verified separately.
 No project runtime, lockfile, model or consumer selection is changed.
 

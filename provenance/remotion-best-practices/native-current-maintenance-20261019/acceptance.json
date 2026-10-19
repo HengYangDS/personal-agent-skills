@@ -116,8 +116,13 @@
     "no_Hermes_config_or_model_or_runtime_effect": true,
     "limits": "Full filesystem reads at selected aliases and original Manager, not native Agent task or warm-session refresh."
   },
-  "publication": "signed distribution and native backup remote full tree/changed blob readback accepted; final acceptance publication pending",
-  "housekeeping": "Exact preview completed; current accepted-source and native-reader evidence promoted. Stage removal follows verified acceptance publication and unique writer release.",
+  "publication": "Signed source b2a83f8, native backup c24c2da and acceptance ba89891 fully read back; final scanner classification and cleanup receipt publication follows.",
+  "housekeeping": {
+    "accepted": true,
+    "evidence": "provenance/remotion-best-practices/native-current-maintenance-20261019/closeout.json",
+    "exact_stage_absent": true,
+    "complete_live_source_and_links_preserved": true
+  },
   "limits": [
     "Source update does not upgrade any project runtime or lockfile.",
     "Complete source/read/fixture acceptance is not natural triggering, model superiority or a warm user-session transaction.",
@@ -270,5 +275,33 @@
     "sha256": "2bffdb414a349b9f3554aea93bc244569928787dfa4c06a82ad174465b70f348",
     "members": 34,
     "complete_member_bytes_modes_verified": true
+  },
+  "public_originals_scan": {
+    "scanner": "Original Gitleaks directory scan with complete archive depth 2 and redact=100",
+    "exit_code": 1,
+    "findings": 2,
+    "classification": "Two generic-api-key false positives on the same publicly recorded native_key_executable_SHA256. These are executable binary digests, not secret values or hashes of credentials. The complete original map preimage is already public in native library Git. No token/key value was read or captured.",
+    "exact_source_field": "native_key_executable_SHA256",
+    "known_public_binary_digest": "ebfa87754f19c0302eb4e37ebf0eb2762dd0f3a57f2251aca833348b036027ce",
+    "affected_archive": "native-live-originals.zip!deployment-map-preimage.json",
+    "no_secret_or_global_allowlist_or_source_mutation": true,
+    "caller_failure": "Combined shell continued after scanner exit 1. The full redacted findings were immediately read and classified against the exact archived public field; no clean-scan claim is made.",
+    "complete_redacted_originals": {
+      "live-gitleaks-redacted.json": {
+        "encoding": "gzip+base64",
+        "bytes": 1535,
+        "content": "H4sIAAAAAAAA/+1SwW7bMAy9+ys0n+PUTposzS2Is63YCgxtb00RsArhcpUlQaKDesP+vZLdwF2w+zCgFwF8etR7pN5dIn4lQqTXjcLLMl2KtEKNjmQGlrInbNNRvC7RS0eWyejIKZFRMu4FiM89Xay+X4qv2I6ENYyaCZRqBT5b40lXAqRE7wUbcQBHpvHCoztQAAXofSi0J6YDCmPRQZTx4175hsHxN9IYdBf5fNaBG70/hTre2qimjg6L4sgboPxjh10By8c4hIaouAsz7vAZZcPwoHB382U1mc23gbBNrzflan27KbfpqxeUDjn2Hm96/BOp6CW1zhxQg5Z45rA2cYzsAT1n1oHkOO1ZL5rJxrmwpawG0ty3ZJN8Mi/y4uLIUfEwjirSoPz4J9kPe7TKtHXfacOzSDVUOP7hw7/0FttakX46OurBtalr4qHeaHbGtgGYjhfn54vZtINXDT8a94YW3KmhLIHfvHkV/jNID8AtVD5Ud/evK9EVOuvCeP98M8uTSC9jaNJE/B79T+Evinw6PUn/gP0Z/4u/pH/2nv739Mf0d6GJ8U/ukxdtPiaF/wUAAA=="
+      },
+      "live-gitleaks.stdout.txt": {
+        "encoding": "gzip+base64",
+        "bytes": 0,
+        "content": "H4sIAAAAAAAA/wMAAAAAAAAAAAA="
+      },
+      "live-gitleaks.stderr.txt": {
+        "encoding": "gzip+base64",
+        "bytes": 79,
+        "content": "H4sIAAAAAAAA/zO3MjQI8FXw9HNTKE5OzMtLTVGoMzQyM7QwMlRIqixJLVbQMNQzMlPwddJUyMxTMDUzyC3mModoCg/yU8hJTcwuVkjLL81LsVIw4gIAF6Ywj08AAAA="
+      }
+    }
   }
 }
