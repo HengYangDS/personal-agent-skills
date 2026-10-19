@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 03:20 UTC on 19 October. The same eight-outcome Goal
+The latest safe-boundary review was at 04:42 UTC on 19 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -49,9 +49,12 @@ ETHOS's earlier installation acceptance stays at its exact `67ce03fb7` source.
 The [changed source/owner checkpoint](agents-installed-2026-09-30.json#native_20261019_scoped_upstream_and_ETHOS_handoff_acceptance)
 verifies complete preservation of seven dirty files and twelve outputs at
 `cc15a58d`. The original owner reports a verified native Lease transfer to the
-existing Claude coordinator, generation 33. The receiving message remains
-`held_not_delivered`; actual reading and takeover are not proved. Do not repeat
-the transfer or bypass recipient authorization. Root did not edit or test ETHOS.
+existing Claude coordinator, generation 33. The later complete native receipt
+verifies that the recipient independently read the full main packet and explicitly
+accepted ownership; the original message itself remains `held_not_delivered`.
+The separate supplementary packet and later adopter reports are inbox-accepted,
+without proved recipient reading. Do not repeat the transfer, resend those
+messages or bypass recipient authorization. Root did not edit or test ETHOS.
 Three original upstream checks need no package update; Archify remains 3.1.0.
 The cross-renderer export failure is a compatibility mismatch, not a proved
 vendor defect. Neither handoff nor diagnosis qualifies later task closure.
@@ -79,6 +82,16 @@ and its original mode. After that custody check, 188 exact owned files and 45
 directories (2,777,860 file bytes) were removed no-follow. Only consumed
 `native-recovery` remains in the batch; the prior 1.42.0 recovery is unchanged.
 This closes publication and temporary residue, not running activation or GUI.
+
+The [changed recipient and original-reader acceptance](agents-installed-2026-09-30.json#native_20261019_notice_closeout_and_changed_owning_consumer_acceptance)
+closes the ADHD original-notice batch at signed source `9e6b695`: complete remote
+custody was verified, its 17-member archive is intact and the exact disposable
+fixture is absent. Original instructions, ID, source and twelve choices remain.
+It also accepts Codebase's actual retained-session `list_projects` result from
+0.12.1 and the owner's 104 preserved public files. Do not keep waiting for the
+superseded daemon to reach zero clients. REA's disabled old binding, all-reader
+withdrawal/refusal/restoration and consumed recovery release remain unfinished;
+neither a successful call nor a main-packet takeover closes those boundaries.
 
 ## Facts
 
@@ -486,11 +499,21 @@ final plan bytes/mode/owner and removed-candidate absence, and accepts only
 refusal, preservation and documentary cleanup. The
 [changed owner acceptance](agents-installed-2026-09-30.json#native_20261018_native_presentation_task_and_MCP_owner_acceptance)
 does not qualify private-store equality or replay the lifecycle operations.
-REA stays disabled; its old binding's exit, Codebase's retained caller loading
-0.12.1, all reader refresh and recovery release remain unproved. Preserve old
-readers and consumed recovery until the sole owner has a changed effective native
-single-service path. No private app-server, anonymous channel or cache-reset
-bypass follows. Reopen unified-GUI
+The later original-reader receipt supersedes the Codebase loading hold: the
+original session's `mcp__codebase_memory__list_projects` returned a complete
+successful result at 03:30:17 UTC on 19 October, with matching content and
+structured JSON, 73 projects total and two requested entries returned. The
+receipt observes daemon build 0.12.1 with nine committed clients, absence of five
+superseded bound PIDs and eleven readers of the current inode. Root compared all
+104 public file bodies/modes/owners, the final plan and both consumed recovery
+archives. Transition operator/mechanism and private-store equality are unproved;
+Root did not restart, reconnect or stop a service. Do not repeat the successful
+call or wait for the superseded daemon's zero-client boundary.
+REA stays disabled; its old binding's exact retirement, all-reader refresh and
+same-connection withdrawal/refusal/restoration, and recovery release remain
+unproved. Preserve consumed recovery and healthy readers until their native
+owner supplies a changed effective lifecycle path. No private app-server,
+anonymous channel or cache-reset bypass follows. Reopen unified-GUI
 selection only for changed supported isolation/supply/takeover or an explicitly
 available licensed alternative that passes the same declared journey.
 
@@ -528,7 +551,11 @@ existing Claude session `a225c731-efe7-4454-ba1f-83c252478c8d`, actor
 `claude:desktop:session:local_bada936e-3518-4407-b376-fbbe51276333`.
 The complete later native transfer receipt reports generation 33 and target
 authority PASS; it supersedes only the older packet's transfer status.
-The message is still held, with no proved recipient reading or acceptance.
+The original message is still held. The complete later
+`recipient-acknowledgment-verified.json` receipt verifies the recipient's
+independent full Read at 00:23:18.856 UTC and explicit ownership acceptance at
+01:16:19.155 UTC on 19 October. This closes main-packet reading/takeover without
+claiming that the held courier was released or that product delivery completed.
 The [new bounded adopter feedback](agents-installed-2026-09-30.json#native_20261019_ETHOS_bounded_adopter_feedback_and_locked_UI_boundary)
 does not resend that handoff: one original native message entered the existing
 Claude coordinator's inbox with ID `58da37fe-426b-4257-b36f-6e820cf670af`.
@@ -537,11 +564,15 @@ original `lane prewrite` result. The exact generated CI paths are blocked only
 by `product_reference_not_admitted_at_baseline:executable:apt-get`; lease,
 mutation authority, material scope and OpenSpec checks pass. Sender causal
 analysis and a second reported `git` refusal are not independently accepted.
-Inbox entry is not recipient reading, takeover or a fixed product boundary.
+Inbox entry alone is not reading or a fixed product boundary. The distinct
+supplementary packet and later Proxy/DDWG intake remain inbox-accepted, without
+proved full supplementary Read or acceptance as of the owner's 04:35 UTC check.
 Root writes no ETHOS/Proxy source or policy and does not repeat the courier.
-The receiving owner must release the held packet through supported authorization and
-acknowledge the exact packet before continuing. No resend, permission-mode
-change, repeated transfer or competing Root writer follows. Current dirty
+The receiving Claude owner reads the complete supplementary packet and confirms
+inherited unfinished duties in its existing session, then supplies current-source
+product acceptance. Release of the original held main message is no longer a
+prerequisite. No resend, permission-mode change, repeated transfer or competing
+Root writer follows. Current dirty
 refactoring remains unvalidated; the preceding 53 tests do not qualify it,
 and two formatter production regressions remain RED. Then the receiving owner
 freezes one delivery input and supplies changed installed-CLI/task/refusal/
