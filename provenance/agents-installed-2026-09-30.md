@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 11:08 UTC on 19 October. The same eight-outcome Goal
+The latest safe-boundary review is recorded in the Cua receipt below. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -130,6 +130,20 @@ remains unproved. Native maintained-distribution `up_to_date` checks did not
 reveal this publisher drift; primary-source currency is verified separately.
 No project runtime, lockfile, model or consumer selection is changed.
 
+The [Cua readiness and background-query receipt](cua-driver/native-readiness-20261019.json)
+adds an actual computer-use result. Original Cua 0.36.0 started through the
+exact App path after bundle-ID ambiguity. The startup call timed out, but an
+independent native process/status check proved the effect; it was not repeated.
+Daemon-specific Accessibility and Screen Recording booleans are true, while
+direct capture is unchecked and the CLI authorization host is unavailable.
+The original CLI reads the exact off-Space Manager window's library label;
+its first partial tree and later `elements_complete:false` remain explicit.
+The current Computer Use tool separately completes positive and no-result
+library searches and restores the original empty-search view. All 262 IDs,
+584 selections and 101 undeployed packages remain unchanged. Complete public
+originals are preserved in the [28-member archive](cua-driver/native-readiness-originals-20261019.zip).
+This is not full Cua CLI input, warm lifecycle or complete successor coverage.
+
 ## Facts
 
 The [current-facts correction](agents-installed-2026-09-30.json#native_20261019_current_facts_and_next_action_owner_repair)
@@ -140,6 +154,14 @@ only `origin/main`, without pruning or changing tags; the earlier ahead-of-remot
 display was stale tracking, not an unpublished branch. No package, choice or runtime
 is changed by this records repair.
 
+The [later Cua postflight](cua-driver/native-readiness-20261019.json) observes
+Manager PID 18963, started at 20:22:39 Asia/Shanghai, and Cua PID 66579,
+started at 20:18:48. Root did not quit or restart Manager; its process
+transition actor is unknown. Original repo/Agent/Skill output bodies remain
+byte-equal before and after the query. Current library HEAD is `c24c2da`,
+already accepted with complete remote custody in the Remotion receipt;
+no new backup was created. The earlier process observation below remains dated.
+
 At the 05:59 UTC postflight on 19 October, the original `manage-skills` resolver
 selects the App-published 1.42.2 CLI and matching stamp. Original App PID 34048
 started at 13:17:44 Asia/Shanghai. Complete native repo, Agent, Skill and preset
@@ -149,18 +171,18 @@ recreated Claude Hindsight link retains its recorded replacement inode; do not
 claim uninterrupted inode equality. Dated source/task evidence is not universal
 publisher currency, full GUI rendering or all-Agent acceptance.
 
-| Subject                             | Observed state                                                                                                                                                            | Acceptance boundary                                                                                                                                                      |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Skills owner                        | Original Homebrew App, running PID 34048 and stamped resolver-selected CLI 1.42.2                                                                                         | Native fixtures, installation, Hindsight GUI headings/tail and Doctor changed-body visibility pass; full rendered-character and warm lifecycle coverage remain unproved. |
-| Physical library/Git root           | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                | The parent library and external state namespace are not the package root.                                                                                                |
-| Sources                             | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                | Acquisition labels do not establish authorship, full ancestry, current upstream revision or automatic maintenance.                                                       |
-| Explicit selections                 | 584 pairs across 16 consumers; 101 undeployed central packages retained                                                                                                   | Current native selections match the signed recovery map; native exports and compatibility discovery are separate.                                                        |
-| Selected pairs                      | Codex 125; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1 | Preserve Agent specialties and denied/manual-only choices. Links do not prove warm-session refresh.                                                                      |
-| Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                          | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                                 |
-| Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                   | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                        |
-| Native central backup               | Native Doctor auto-backup `d6c1442`; signed recovery `c7eddb8a33f532ab707f3d1825fb3acfc33b9fe4` equals verified remote main                                               | Complete 3,850-entry remote tree, original ADHD notice and exact recovery map match. Device-local automatic identity/history and all selections remain preserved.        |
-| Dated runtime observations          | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX/plugin 0.21.18                                                                      | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                               |
-| REA installed/connected distinction | Original npm 6.7.0 and all seven Skill files/modes equal across publisher, central, Codex and Claude paths; current retained Codex MCP reports 6.5.0                      | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                                   |
+| Subject                             | Observed state                                                                                                                                                            | Acceptance boundary                                                                                                                                                                         |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Skills owner                        | Original Homebrew App, latest observed PID 18963 and stamped resolver-selected CLI 1.42.2                                                                                 | Native fixtures, installation, Hindsight GUI headings/tail, Doctor changed-body visibility and background search pass; full rendered-character and warm lifecycle coverage remain unproved. |
+| Physical library/Git root           | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                | The parent library and external state namespace are not the package root.                                                                                                                   |
+| Sources                             | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                | Acquisition labels do not establish authorship, full ancestry, current upstream revision or automatic maintenance.                                                                          |
+| Explicit selections                 | 584 pairs across 16 consumers; 101 undeployed central packages retained                                                                                                   | Current native selections match the signed recovery map; native exports and compatibility discovery are separate.                                                                           |
+| Selected pairs                      | Codex 125; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1 | Preserve Agent specialties and denied/manual-only choices. Links do not prove warm-session refresh.                                                                                         |
+| Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                          | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                                                    |
+| Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                   | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                                           |
+| Native central backup               | Original device-local backup `c24c2da091b12f935b1c03e10a2acd6a1b8962fb` equals verified remote main                                                                       | Remotion receipt verifies all 3,852 remote tree entries and 146 affected package/map blobs. Native backup identity remains unsigned; signed source publication is separate.                 |
+| Dated runtime observations          | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX/plugin 0.21.18                                                                      | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                                  |
+| REA installed/connected distinction | Original npm 6.7.0 and all seven Skill files/modes equal across publisher, central, Codex and Claude paths; current retained Codex MCP reports 6.5.0                      | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                                                      |
 
 Four local bindings retain native source owners: Hindsight's npm Skill,
 OpenMontage, REA's npm Skill and canonical Agent Memory. They are not four
@@ -343,7 +365,11 @@ Correlation requires an earlier `[msg:marker]` and later final beginning
 broad natural triggering remain unproved. Understand-Anything v2.9.0 stays
 `defer`, uninstalled; its requested graph/incremental/Dashboard capability is
 not closed. Another authorized writer retired `mac-computer-use`; accepted
-successor coverage of that original request remains unresolved.
+successor coverage of that original request is now partly accepted through the
+[Cua receipt](cua-driver/native-readiness-20261019.json): native startup and
+scoped CLI reading, plus the separate current Computer Use search/restoration
+task. CLI input authorization host, capture and full successor coverage remain
+unproved; do not repeat this accepted search to stand in for those boundaries.
 
 The [bounded English operational-index task](agents-installed-2026-09-30.json#native_20261018_bounded_native_README_and_Git_storage_closeout)
 uses the complete current technical-writing, Humanizer and Strunk procedures
