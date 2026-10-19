@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 07:04 UTC on 19 October. The same eight-outcome Goal
+The latest safe-boundary review was at 07:28 UTC on 19 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -116,6 +116,14 @@ withdrawal/refusal/restoration and consumed recovery release remain unfinished;
 neither a successful call nor a main-packet takeover closes those boundaries.
 
 ## Facts
+
+The [current-facts correction](agents-installed-2026-09-30.json#native_20261019_current_facts_and_next_action_owner_repair)
+replaces the stale machine-readable 4 October summary with original native
+262-ID/584-pair metadata, equal to the existing signed recovery map. The complete
+old summary remains at its immutable Git pointer. Original Git now also refreshes
+only `origin/main`, without pruning or changing tags; the earlier ahead-of-remote
+display was stale tracking, not an unpublished branch. No package, choice or runtime
+is changed by this records repair.
 
 At the 05:59 UTC postflight on 19 October, the original `manage-skills` resolver
 selects the App-published 1.42.2 CLI and matching stamp. Original App PID 34048
@@ -787,8 +795,9 @@ configuration. Complete locks cover 729 Cargo packages and 431 npm entries with
 no dependency changes; the previously approved risks remain. Both versions pass
 the matched original CLI journey, and all current package IDs, full files,
 source choices and explicit selections remain unchanged. Current running App and
-bridge are independently verified at 1.42.2; full new-version GUI, warm-consumer
-lifecycle and all-host currency remain unfinished.
+bridge are independently verified at 1.42.2. The actual running-window Hindsight
+heading/tail and same-open Doctor update are accepted above; every rendered
+character, warm-consumer lifecycle and all-host currency remain unfinished.
 
 The [changed official Pants supply](agents-installed-2026-09-30.json#native_20261019_Pants_original_Brew_changed_supply_acceptance)
 closes the user-approved launcher installation through `pantsbuild/tap/pants`
@@ -812,10 +821,10 @@ OMP advisor/workflow compatibility and all-host currency are not closed.
 Owner/next action: Fleet and each installation owner compare current official
 stable supply, qualify the smallest changed useful native task/refusal/recovery,
 then retire exact released predecessors. Root reads changed public receipts
-once. Root completes the original Manager background quit/relaunch only after
-the actual native control becomes usable, then verifies the published bridge,
-complete state and affected GUI without another session. Do not reinstall
-accepted Raycast/Manager/OMX supply, force Context7
+once. Manager activation and the stated running-window detail acceptance are
+complete; do not quit/relaunch it again for those closed prerequisites. Preserve
+the remaining rendered-character and warm-consumer boundaries at their existing
+owners. Do not reinstall accepted Raycast/Manager/OMX supply, force Context7
 quota calls, infer live AIGW drift from borrowed HOME, log into unused Agents
 or repeat RepoWise cost/refresh/health work.
 

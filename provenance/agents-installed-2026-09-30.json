@@ -1,230 +1,133 @@
 {
-  "observed_at_utc": "2026-10-04T19:59:00+00:00",
+  "observed_at_utc": "2026-10-19T07:28:09.223294+00:00",
   "facts": {
-    "manager_packages": 151,
-    "source_types": {
-      "local": 125,
-      "git": 26
+    "scope": "Current original Manager metadata at observed_at_utc; historical consumer_inventory, evidence, limits and dated acceptance records retain their own dates. Metadata is not running-consumer, task, whole-host currency or full GUI acceptance.",
+    "manager": {
+      "installation_owner": "Official Homebrew cask and original App-published resolver",
+      "version": "1.42.2",
+      "running_PID": 34048,
+      "running_executable": "/Applications/skills-manager.app/Contents/MacOS/skills-manager",
+      "CLI": "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "state_namespace": "/Users/yheng/.skills-manager/external/skills-f329e13aba",
+      "physical_library": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills"
     },
-    "explicit_deployments": 715,
+    "manager_packages": 262,
+    "source_types": {
+      "git": 251,
+      "import": 6,
+      "local": 4,
+      "skillssh": 1
+    },
+    "explicit_deployments": 584,
     "explicit_agent_keys": [
       "claude_code",
       "codex",
-      "hermes",
       "cursor",
       "gemini_cli",
       "github_copilot",
-      "kimi",
-      "opencode",
-      "omp_agent",
+      "hermes",
       "jetbrains_codex",
       "junie",
       "muse_code",
+      "omp_agent",
+      "opencode",
+      "pi",
       "qoder",
       "qwen_code",
       "trae_cn",
       "workbuddy"
     ],
-    "selected_common_packages": [
-      "codebase-design",
-      "domain-modeling",
-      "find-skills"
-    ],
-    "new_since_278_link_snapshot": [
-      "Native profiles and previous accepted central cutovers retained as exact historical evidence.",
-      "Three unchanged complete Codex local exceptions now versioned and centrally managed.",
-      "Concurrent official OCR and npm Hindsight packages preserved; their original introduction was not performed by this batch.",
-      "Three new GitLab native exports use existing official Manager, not global symlink links."
-    ],
     "explicit_counts": {
-      "claude_code": 131,
-      "codex": 144,
-      "hermes": 127,
-      "cursor": 51,
-      "gemini_cli": 51,
+      "claude_code": 55,
+      "codex": 125,
+      "cursor": 52,
+      "gemini_cli": 52,
       "github_copilot": 51,
-      "kimi": 51,
-      "opencode": 51,
-      "omp_agent": 9,
+      "hermes": 137,
       "jetbrains_codex": 7,
       "junie": 7,
       "muse_code": 7,
-      "qoder": 7,
-      "qwen_code": 7,
+      "omp_agent": 10,
+      "opencode": 52,
+      "pi": 1,
+      "qoder": 6,
+      "qwen_code": 8,
       "trae_cn": 7,
       "workbuddy": 7
     },
-    "count_boundary": "151 current central packages and 715 verified literal native Manager links across 16 existing target keys. Original App and stamped CLI are 1.40.3. This refresh verifies all selected complete entry reads, not every package reference, running session, task, profile or GUI.",
+    "retained_undeployed": 101,
     "native_manager_detection_entries": 56,
-    "native_gitlab_export_packages": 3,
-    "native_export_files": 12,
-    "additional_unique_hindsight_projections": 4,
-    "codex_physical_user_packages": 0,
-    "source_type_boundary": "125 local maintenance bindings:123versioned complete publisher distributions/adaptations plus original npm Hindsight/native OpenMontage entry;26Git bindings retain their exact choices. Local maintenance is not original authorship.",
-    "consumer_classification_rows": 76,
-    "consumer_count_boundary": "76 exact/native/classification rows include App/CLI/SDK/IDE, engines/helpers/packs, utilities, disabled/unconfigured profiles, caches and guests; not independent installed or task-accepted Agent count.",
-    "consumer_deployment_reference_boundary": "manager_target_refs identifies the existing deployment key/root, not a unique per-consumer deployment. native_reader_reference describes inherited or isolated discovery. facts.explicit_counts plus native Manager deployed_to and exact links remain the unique deployment accounting.",
-    "native_qoder_enabled_plugin_packages": 4,
-    "native_muse_physical_packages": 27,
-    "native_muse_catalog_bundled_packages": 21,
-    "central_file_count_boundary": {
-      "observed_at_utc": "2026-10-04T02:31:36.008174+00:00",
-      "verified_source_HEAD": "ee9e81614d5b1cf74dfd81595449467471840397",
-      "verified_library_HEAD": "08d3cba53574c1343e7bde53ec430e5ae2521d06",
-      "complete_source_tracked_paths": 2126,
-      "complete_library_tracked_paths": 1910,
-      "current_local_source_files": 876,
-      "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1024-original-Claude-explicit-review/current-source-native-links-andfull876-preservation.json",
-      "scope": "Fresh pre-document complete tracked index/blob/executable-mode verification and full versioned-package parity. New descriptive documents are separate; not another recovery rehearsal or allconsumer runtime proof."
-    },
-    "source_content_boundary": "Current original Manager metadata preserves 151 package IDs, 715 literal links and explicit consumer choices after the approved three-pair Hermes withdrawal. The 125 local / 26 Git maintenance bindings include 123 versioned complete distributions/adaptations with 876 maintained regular files; local maintenance does not establish authorship. Full publisher/role-matched repair, native source loading and task/GUI acceptance keep separate evidence.",
-    "current_short_maintenance_entry_count": 7,
-    "codex_immediate_user_entries": 145,
-    "codex_foreign_native_mem0_packages": 1,
-    "codex_selected_manager_packages": 144,
-    "foreign_native_memory_projection_count_in_checked_roots": 21,
-    "foreign_native_memory_projection_count_boundary": "21 Mem0/Episodic links in the previously checked roots after explicit Goose retirement. This summary refresh does not re-enumerate foreign memory projections. Their complete shared sources and other consumers remain intact; they are separate from the 715 current Manager links.",
-    "current_supported_original_projection_recovery": {
-      "native_version": "1.40.3 original installed App and stamped bridge",
-      "package_IDs": 149,
-      "exact_selected_link_pairs": 710,
-      "original_custom_pairs": 14,
-      "current_live_original_version": "1.40.3",
-      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/native-custom-GUI-and-task-closure-20261002/native1403-original-current710-recovery-acceptance.json",
-      "complete_all_runtime_or_independent_host_recovery": false,
-      "rehearsed_snapshot_package_IDs": 149,
-      "rehearsed_snapshot_exact_selected_link_pairs": 710,
-      "current_package_IDs": 151,
-      "current_exact_selected_link_pairs": 715,
-      "interpretation": "The original isolated full custom/builtin recovery rehearsal covers the retained 149-package / 710-link snapshot. Current 151-package / 715-link metadata and complete entry/literal target reads are verified after the approved three-pair Hermes withdrawal. Subsequent source/native lifecycle deltas remain separately accepted; this is not a repeated full recovery or an independent-host requirement."
-    },
-    "current_under25_maintenance_review_count": 1,
-    "short_entry_review_denominator": "123 current versioned maintenance/distribution source packages: one complete entry below 25 lines and seven entries below 28 lines. These are diagnostic thresholds, not content-completeness or authorship criteria. The only under-25 entry is original gh-address-comments: six complete files including its 340-line helper. The native central library has 151 packages; this is not task/GUI evidence.",
-    "current_original_native_tool_read_lifecycle": {
-      "OMP": "18.4.9 actual HOME 9 packages / 30 files complete native read; original Manager nine-package withdrawal/restore exact",
-      "OpenCode": "1.18.34 original SkillTool allow/deny and two-package Manager withdrawal/restore in owned HOME; actual 51 links/six central allows preserved",
-      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/OMP-current9-native-read-20261002/native-tool-current-record-update-dry-run.json",
-      "not_model_GUI_orreliable_trigger_acceptance": true
-    },
-    "current_remaining_short_source_boundary": "All known damaged short-card substitutes have accepted complete publisher or declared role-matched repairs in their original lineage/native-lifecycle records. The seven under-28 entries are not seven unresolved defects; length does not establish sufficiency. The complete 22-line gh-address-comments entry is preserved with all six files.",
-    "current_actual_home_domain_task": "Original OpenCode naturally read full domain-modeling and all three real project inputs, but the positive task timed out at 300.053 seconds. The no-Skill near-miss completed in 168.184 seconds; two-attempt budget closed. See domain-modeling lineage for exact native evidence.",
-    "current_full_source_repair": "Complete publisher/role-matched source, reference, notice and helper repairs remain accepted. This records-only refresh preserves 151 IDs and 715 choices/links after the approved Hermes withdrawal; it does not change package content or reopen closed task trials. Native reads, useful tasks, natural triggering and running-session adoption keep their own scopes.",
-    "current_Hermes_selected_complete_source_read": {
-      "actual_HOME": true,
-      "selected_packages": 127,
-      "native_CLI": 127,
-      "native_Dashboard_GET_handlers": 127,
-      "complete_regular_source_files": 1464,
-      "regular_source_bytes": 30262707,
-      "native_source_HEAD": "75e983671a840a1adcf249ab524d3c7847105489",
-      "three_withdrawn_entries_refused": true,
-      "fresh_process_slash_commands_absent_and_refused": true,
-      "cache_resets": false,
-      "model_calls": 0,
-      "running_GUI_acceptance": false,
-      "same_authorized_existing_session_refresh": false,
-      "observed_at_utc": "2026-10-04T17:53:26.948057+00:00",
-      "evidence": "hermes-manual-only-disposition-2026-10-05.json",
-      "scope": "Fresh original installed actual-HOME CLI/Dashboard/GET/slash reader acceptance. Not already-running session reload or GUI proof."
-    },
-    "current_original_Qwen_CLI_EOF_boundary": "Original0.24.7 CLI exits0 onEOF with actualHOME and native private-state overrides; prior direct-bootstrap EOF failure is historical. Automatic directory-link watching, actual-user model/approval/UI remain unproved.",
-    "current_native_Hermes_provider_boundary": {
-      "original_model": "gpt-6.1-sol",
-      "original_provider": "aigw-ucloud-openai-responses",
-      "original_key_executable": "/opt/homebrew/bin/aigw",
-      "version": "0.3.1",
-      "native_configured_projection_ready": true,
-      "exact_credential_metadata_present": true,
-      "prompt_free_value_authorization": false,
-      "no_original_keycmd_orinference_attempted": true,
-      "scope": "Current original native metadata only; historical failure remains unproved causal attribution."
-    },
-    "current_native_caller_reference_bytes": 14793,
-    "current_original_Claude_structured_task": {
-      "native_cli": "2.1.289",
-      "native_sdk": "0.3.285",
-      "native_model": "claude-opus-5-5",
-      "all6_input_fullbytes_model_read": true,
-      "natural_full_Skill": "evidence-auditor",
-      "original_structured_output_success": true,
-      "raw_prose_words": 383,
-      "word_limit": 450,
-      "duration_ms": 51005,
-      "estimated_cost_usd": 0.6804718,
-      "allAgent_reliability_claim": false
-    },
-    "native_ToolHive_live_workloads": {
-      "name": "openai-docs",
-      "group": "public-reference",
-      "upstream": "https://developers.openai.com/mcp",
-      "native_url": "http://127.0.0.1:58419/mcp",
-      "original_Codex_config_key": "mcp_servers.openaiDeveloperDocs.url",
-      "native_global_client_registrations": 0,
-      "explicit_original_Codex_projection": true,
-      "same5tools3331byte_originals": true,
-      "full_ownership_orGUI_allAgent_claim": false,
-      "current_live_Codex_native_connection": {
-        "observed_at_utc": "2026-10-04T14:40:41.454857+00:00",
-        "native_tool_names": [
-          "mcp__openaiDeveloperDocs__search_openai_docs",
-          "mcp__openaiDeveloperDocs__fetch_openai_doc"
-        ],
-        "full_fetch_bytes": 3331,
-        "full_fetch_characters": 3323,
-        "listener_PID": 85274,
-        "read_andconfig_url_equal": true,
-        "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-2008-native-Manager-content/native-Manager-Hindsight-GUI-andlivecodex-acceptance-20261004-2230.json",
-        "scope": "Current active Codex chat public documentation; not other Agent or secret/approval qualification"
+    "presets": 1,
+    "count_boundary": "Original skills list.deployed_to is the explicit 584-pair account. All 262 IDs, names and choices match the signed library deployment-targets.json; exports, compatibility roots and native plugins are separate consumers, not additional pairs.",
+    "source_type_boundary": "Git and skills.sh are acquisition syntax, not publisher authenticity. The six retained imports have distinct source/semantic limits; the four local bindings retain original npm, OpenMontage and Agent Memory source owners. Local does not mean invented.",
+    "retained_imports": [
+      {
+        "id": "da3db68a-1a78-4b09-9fe6-45e4888bd7ec",
+        "name": "communication-preferences",
+        "source_ref": "/Users/yheng/.hermes/skills/.archive/communication-preferences"
+      },
+      {
+        "id": "00d55470-9f68-4849-aa25-b3d67ab70441",
+        "name": "nano-pdf",
+        "source_ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/nano-pdf"
+      },
+      {
+        "id": "0168c835-5fa7-4a34-9aab-07e3ef76f4a2",
+        "name": "ocr-and-documents",
+        "source_ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ocr-and-documents"
+      },
+      {
+        "id": "8f997cee-edbe-4dd1-ae67-064bebd8822f",
+        "name": "petdex",
+        "source_ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/petdex"
+      },
+      {
+        "id": "41d0ff4e-b090-4d5c-bc72-155a1e8418a3",
+        "name": "plan",
+        "source_ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/plan"
+      },
+      {
+        "id": "6d195798-2fef-4187-8c6d-cd66733674dc",
+        "name": "session-librarian",
+        "source_ref": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/session-librarian"
       }
-    },
-    "current_Claude_persistent_publicdocs": {
-      "server": "openai-docs",
-      "url": "http://127.0.0.1:58419/mcp",
-      "scope": "user",
-      "full_native_read_bytes": 3331,
-      "five_tools": true,
-      "all_unrelated_fields_preserved": true,
-      "not_model_orliveuser_reload": true
-    },
-    "current_GUI_scope": "Original Manager 1.40.3 native Hindsight detail is accepted: correct package/source, first and final paragraphs and all 27 Markdown headings, with no content-unavailable message. Complete AX has 67,131 UTF-16 characters; individual long AX units remain truncated, not source truncation. Original native CLI reads all 82,043 publisher-identical bytes. The user's backup page and empty search are restored; a655f6e3 remains backed up. ToolHive's original retained group/workload/URL and Registry acceptance remain separate.",
-    "current_original_Manager_GUI_acceptance": {
-      "observed_at_utc": "2026-10-04T14:40:41.454857+00:00",
-      "Hindsight_detail_accepted": true,
-      "complete_27_headings_first_final_paragraphs": true,
-      "content_unavailable": false,
-      "complete_AX_UTF16_characters": 67131,
-      "bytewise_allsource_GUI_rendering_proved": false,
-      "user_backup_restored": true,
-      "backup_HEAD": "a655f6e3eb04745d758899fa1a3d639b91d74d19",
-      "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-2008-native-Manager-content/native-Manager-Hindsight-GUI-andlivecodex-acceptance-20261004-2230.json"
-    },
-    "current_native_acceptance_receipts": {
-      "native_task_artifact": {
-        "evidence": "native-task-artifact-ownership-2026-10-05.json",
-        "owner": "Existing ETHOS product Change / Work Lane / OpenSpec adapter",
-        "accepted_scope": "Original OpenSpec mechanism boundary and complete Qwen/Hermes shared-rule source loading; shared source is 13,341 bytes.",
-        "unproved": "Unified ETHOS installed/adopter completion contract and necessary same-ID Skill reference alignment remain required."
+    ],
+    "native_local_owners": [
+      {
+        "id": "0484b15d-7b3f-4837-9606-0dfa358cc806",
+        "name": "hindsight-coding-agent",
+        "source_ref": "/opt/homebrew/lib/node_modules/@vectorize-io/hindsight-coding-agents/skill"
       },
-      "Hermes_manual_only": {
-        "evidence": "hermes-manual-only-disposition-2026-10-05.json",
-        "housekeeping": "hermes-manual-only-disposition-2026-10-05-housekeeping.json",
-        "user_choice": "Withdraw only prototype, pick-ui-library and i-have-adhd from Hermes until original manual-only support qualifies.",
-        "accepted_scope": "127 selected complete packages; three original view/GET/slash readers refuse withdrawn entries; complete-state writer rollback and unrelated configuration preservation accepted.",
-        "unproved": "Exact authorized existing-connection refresh/refusal/restoration; no new session, cache reset or automatic reinstall."
+      {
+        "id": "aa7345b3-2cc6-4165-b23a-bc0f253055ab",
+        "name": "local-mem0-memory",
+        "source_ref": "/Users/yheng/projects/agent-memory/skills/local-mem0-memory"
       },
-      "ToolHive_native_secrets": {
-        "evidence": "toolhive-native-secrets-2026-10-05.json",
-        "accepted_scope": "Original App-shipped thv 0.50.0 encrypted provider and existing Keychain use; isolated fresh-process set/get/delete/refusal/same-name restoration/final deletion and exact cleanup accepted.",
-        "closed_authentication_trial": true,
-        "unproved": "Actual professional identity, secret-consuming workload, per-tool approval and same-connection revocation/refusal/restoration. Existing secret values were not read or exported."
+      {
+        "id": "9a135173-5f2d-4eec-8777-bd12c03ba0c4",
+        "name": "openmontage",
+        "source_ref": "/Users/yheng/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.runtime/agent-skill"
       },
-      "OMP_native_default_context": {
-        "evidence": "omp-native-default-context-2026-10-05.json",
-        "housekeeping": "omp-native-default-context-2026-10-05-housekeeping.json",
-        "publication": "omp-native-default-context-2026-10-05-publication.json",
-        "accepted_scope": "Original Homebrew 18.6.1 asset and same-version SDK default-source discovery/full native assembly of the 13,341-byte shared source; original rendering and protected-state preservation.",
-        "unproved": "Normal shipped CLI/account/model startup, all profiles, running-user-session adoption and actual activity-bound hourly behavior."
+      {
+        "id": "d68c641f-ef84-4f9f-9217-7b02d312f214",
+        "name": "reverse-engineer-anything",
+        "source_ref": "/opt/homebrew/lib/node_modules/rea-agents/skills/reverse-engineer-anything"
       }
+    ],
+    "native_library": {
+      "HEAD": "c7eddb8a33f532ab707f3d1825fb3acfc33b9fe4",
+      "recovery_map_sha256": "e2e54d6e3f14220cf5f06040b3d48a71da2293695e3149cc9dcaebeda414de2e",
+      "bindings_and_choices_equal": true,
+      "working_tree_clean": true
+    },
+    "current_acceptance_pointer": "/native_20261019_current_facts_and_next_action_owner_repair",
+    "superseded_summary": {
+      "repository": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "commit": "ad5cd6de15e0b36673131f93b4c257833a31f7d9",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "json_pointer": "/facts",
+      "canonical_JSON_sha256": "0c0fa496be3dda16c1299c0b159f4fa095f75901c0f5e76bc9497b28c0d0cf8b",
+      "reason": "The formerly current /facts still stated 4 October 151 IDs / 715 pairs and obsolete local/Git source counts. Full original bodies remain immutable in Git; later accepted outcomes are not rewritten."
     }
   },
   "consumer_inventory": [
@@ -1524,7 +1427,7 @@
     "Complete MCP results, consent and lifecycle: original MCPorter plus service/client owners remain the execution owners; ToolHive is retired. Accept the original retained-session Codebase 0.12.1 useful read and supersede the old zero-client/loading hold. The existing MCP task alone owns exact disabled REA binding retirement, all-reader refresh, same-connection argument consent/withdrawal/refusal/restoration and consumed recovery release through a supported native path. Preserve healthy readers and siblings; do not repeat the successful Codebase call or restart the App. MCPHub 1.1.5 remains a conditional broader backup and MCP Linker a narrower licensed GUI alternative, neither ready takeover. Reopen unified GUI/marketplace selection only for a material supported isolation/supply/takeover change or available required entitlement.",
     "One native task-artifact completion contract: accept the existing ETHOS/Claude recipient's complete main-packet Read and explicit takeover at generation 33; the original held courier need not be released. The same receiving owner reads the distinct pending supplement and acknowledges inherited duties, then completes current source validation, proof/landing, retained distribution, installation/task effect and unbind/shared-cleanup acceptance. Later Proxy/DDWG reports are inbox-accepted only. Root accepts changed complete public originals and aligns Skill references only if necessary. Preserve source-free predecessor acceptance and current dirty foreign work; no duplicate courier, Lease transfer, policy writer or per-Skill tasks.md convention.",
     "Active-work retrospective and MEMORY closure: MEMORY alone completes the existing seven-part source/history/consumer work. Preserve fixed c9016b07 acceptance, closed RED/failed originals and source-faithful retrieval limits; accept only a changed complete public delivery, not another unchanged prompt-only retry. Root reviews its existing task after approximately sixty active minutes and before closeout, changes ineffective approaches and retains one existing progress owner. No scheduler, idle wakeup, memory/private-store writes or unsupported model-service restart.",
-    "Remaining latest-stable maintenance: Fleet and native installation owners qualify changed official stable supply, actual affected consumer and recovery; Root independently accepts exact changed public receipts once. Original Manager running App, CLI and stamp are now verified at 1.42.2; only its GUI and warm-consumer boundaries remain open, not an activation prerequisite. Preserve Python 3.12, project constraints/locks, models, credentials, ChatGPT, whole-machine sessions and unknown holders. Latest-stable is a bounded dated observation, not an obligation to chase every new release before finishing.",
+    "Remaining latest-stable maintenance: Fleet and native installation owners qualify changed official stable supply, actual affected consumer and recovery; Root independently accepts exact changed public receipts once. Original Manager running App, CLI and stamp are now verified at 1.42.2; Manager heading/tail and same-open-detail update acceptance are separately recorded; every rendered character and warm-consumer lifecycle remain open. Activation is complete; no further Manager restart follows. Preserve Python 3.12, project constraints/locks, models, credentials, ChatGPT, whole-machine sessions and unknown holders. Latest-stable is a bounded dated observation, not an obligation to chase every new release before finishing.",
     "Exact local and remote closeout: Root completes each changed batch's full-byte/mode/link acceptance, signed ordinary publication, complete affected remote tree/blob readback and no-follow removal of manifest-qualified disposable files in the same batch. Retain unique failed originals, foreign state and exact consumed recovery until its named current consumer releases it. ToolHive, SkillsGate, Goose and selected Kernel roots remain retired; preserve OrbStack. Review these same eight outcomes at the next safe active-work boundary or changed owner delivery on 2026-10-19; no parallel ledger, history rewrite, blanket purge or physical/offsite-host recovery requirement."
   ],
   "expanded_risk_classification": {
@@ -26153,5 +26056,114 @@
       "cleanup_after_remote_custody": true,
       "closure_note": "Compact existing-record follow-up only; its own signed publication/readback is verified in the conversation without recursively copying receipts."
     }
+  },
+  "native_20261019_current_facts_and_next_action_owner_repair": {
+    "record_type": "Repair the existing sole current facts and executable next action; native metadata and Git tracking only, not new capability acceptance",
+    "at_utc": "2026-10-19T07:28:09.223294+00:00",
+    "source_preimage_HEAD": "ad5cd6de15e0b36673131f93b4c257833a31f7d9",
+    "frozen_write_scope": [
+      "provenance/agents-installed-2026-09-30.json",
+      "provenance/agents-installed-2026-09-30.md"
+    ],
+    "diagnosed_gap": {
+      "machine_readable_facts": "The root current /facts remained at 4 October 151 IDs / 715 pairs while current Markdown and native owner agree on 262 / 584. Some current_* fields still named retired ToolHive and old GUI holds.",
+      "stale_next_action": "The latest-stable prose still requested Manager quit/relaunch after original 1.42.2 running and heading/tail/update acceptance.",
+      "source_tracking": "HTTPS publication was accepted, but SSH origin/main still pointed at db528edb1559e01d501e354e661e8e55b1b62a3c, producing a false ahead-4 display."
+    },
+    "native_evidence": {
+      "existing_complete_public_archive": {
+        "path": "provenance/skill-stack-doctor/manager-native-detail-doctor-20261019.zip",
+        "custody_commit": "d721b895f19e55b065b304f60ab54f98bdeb2d98",
+        "sha256": "42e81085b0381f8a608248fc0ad2feef094781cd97ee21615249328df994867c"
+      },
+      "complete_native_output_comparison": {
+        "repo": {
+          "member": "evidence/post-repo.json",
+          "bytes": 426,
+          "sha256": "e65a45250388c237aad33dfd9119e618697ea9665573f3416cd8693bb96958d9",
+          "complete_current_bytes_equal_archived_original": true
+        },
+        "agents": {
+          "member": "evidence/post-agents.json",
+          "bytes": 15031,
+          "sha256": "b0be3e7971ed8d50e858d50200eac6d60c6770712e62c05dd94deb51983be5d4",
+          "complete_current_bytes_equal_archived_original": true
+        },
+        "skills": {
+          "member": "evidence/post-skills.json",
+          "bytes": 152194,
+          "sha256": "f31fb0127bc54a8723c9af7a0f965aa3a2449ec2d7df7c4958627097b8fb2f8d",
+          "complete_current_bytes_equal_archived_original": true
+        },
+        "presets": {
+          "member": "evidence/post-presets.json",
+          "bytes": 163,
+          "sha256": "41b995f69cbb8828ae19ebedbd0337539413457d03d57dc952fe6ea0ba597a69",
+          "complete_current_bytes_equal_archived_original": true
+        }
+      },
+      "same_262_IDs_names_and_584_choices_equal_signed_map": true,
+      "all_262_native_record_path_SKILL_entries_exist": true,
+      "full_package_sources_and_runtime_acceptance": "Reuse unchanged previous accepted complete-body manifests and actual GUI originals. Entry existence is not a new full-read or warm-consumer claim."
+    },
+    "native_tracking_operation": {
+      "owner": "Original Git; process-local no-prompt HTTPS credential consumer",
+      "deadline_seconds": 30,
+      "exact_fetch": "git fetch --no-prune --no-prune-tags --no-tags --no-write-fetch-head https://github.com/HengYangDS/personal-agent-skills.git refs/heads/main:refs/remotes/origin/main",
+      "dry_run_before_apply": true,
+      "remote_main_and_updated_tracking_before_doc_commit": "ad5cd6de15e0b36673131f93b4c257833a31f7d9",
+      "heads_and_two_tags_preserved": true,
+      "global_prune_configuration_unchanged": true,
+      "source_working_tree_and_index_unchanged_by_fetch": true,
+      "qualification": "Explicit no-prune/no-prune-tags suppress existing global pruning. The first dry-run exposed that inherited behavior; it was not applied."
+    },
+    "preservation": {
+      "all_other_historical_top_level_values_equal": true,
+      "other_seven_next_actions_equal": true,
+      "same_eight_outcome_headings_and_acceptance": true,
+      "old_complete_facts_preserved": {
+        "repository": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "commit": "ad5cd6de15e0b36673131f93b4c257833a31f7d9",
+        "path": "provenance/agents-installed-2026-09-30.json",
+        "json_pointer": "/facts",
+        "canonical_JSON_sha256": "0c0fa496be3dda16c1299c0b159f4fa095f75901c0f5e76bc9497b28c0d0cf8b",
+        "reason": "The formerly current /facts still stated 4 October 151 IDs / 715 pairs and obsolete local/Git source counts. Full original bodies remain immutable in Git; later accepted outcomes are not rewritten."
+      },
+      "Skill_sources_library_config_private_stores_and_consumer_choices_written": false,
+      "new_manager_controller_scheduler_agent_session_or_stage": false
+    },
+    "validation_contract": {
+      "native_formatter": "deno task fmt and deno task check on existing declared inputs only; unchanged second-pass output",
+      "semantic_regression": "Current original native four-output equality, all IDs/name/choice-map equality; JSON current facts exactly derive native counts/types; complete preimage reconstruction; only declared root fields change; all eight outcome headings remain; superseded Manager quit/relaunch instruction absent",
+      "quality_execution": {
+        "at_utc": "2026-10-19T07:29:17.154783+00:00",
+        "deno_task_fmt": 0,
+        "deno_task_check": 0,
+        "git_diff_check": 0,
+        "unchanged_second_pass_all_five_declared_formatter_inputs": true,
+        "semantic_regression": "PASS: all native-derived counts/types, complete immutable old /facts reconstruction, unchanged prior historical sections, other seven next_actions and all 8 outcome headings; obsolete activation instruction absent; only two declared files change",
+        "unchanged_tests_reused": "Previous complete 20 Markdown real-file regressions and 12 thread-messaging regressions retained at d721b895f19e55b065b304f60ab54f98bdeb2d98 /native_20261019_Manager_native_detail_and_doctor_reference_acceptance/quality; source/test/config inputs unchanged, not rerun",
+        "publisher_Skills_outside_formatter_inputs": true
+      }
+    },
+    "retained_recovery": {
+      "owner": "Existing unfinished Manager/warm-consumer transition; same two native-recovery roots",
+      "inodes": [
+        3646485979,
+        3555383972
+      ],
+      "mode": "0700 uid501 gid20",
+      "release": "Only after named current consumers release unfinished acceptance; no cleanup from age or this facts correction."
+    },
+    "remaining": "Full rendered-character and warm Hermes/Claude lifecycle, MCP GUI/consent/all-reader retirement, ETHOS supplementary/product acceptance, MEMORY seven mandatory tasks and scoped changed supply retain their existing owners and unfinished states.",
+    "last_active_work_retrospective": {
+      "at_utc": "2026-10-19T07:28:09.223294+00:00",
+      "previous_goal_turn": "progress: actual running Manager Hindsight heading/final-paragraph acceptance, same-ID Doctor source update and same-open-detail changed-body visibility, signed full remote custody and exact owned cleanup",
+      "current_progress": "Diagnosed current-facts/next-action contradictions at the sole progress owner; original Git tracking now matches already-published source without touching branch, tags or history.",
+      "strategy": "Repair those exact stale authority-facing fields once, publish/read back the two-file batch, then accept only materially changed supported consumer or unique-owner delivery. No unchanged model/GUI trial."
+    },
+    "next_action": "Native quality and focused semantic regression passed. Complete exact signed two-file publication and independent full remote tree/blob readback; preserve all eight outcomes and source/caller holds.",
+    "review_date": "2026-10-19",
+    "whole_goal_complete": false
   }
 }
