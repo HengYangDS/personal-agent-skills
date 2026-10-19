@@ -10,7 +10,10 @@ separate acceptance.
 The original Skills Manager and its physical library remain the selected Skills
 owner. On 20 October 2026 Asia/Shanghai, original native inventory agrees with
 all 262 IDs and 584 explicit selections in the existing recovery map.
-No package, source binding, preset or consumer choice changes in this closure.
+The human-approved Archify cutover now installs official full v3.2.0 under the
+same ID. Its 203 original files and exact modes match; all seven choices, global
+command links, other IDs and presets remain unchanged. Native backup `6da4089`
+has complete remote readback and preserved v3.1.0 rollback custody.
 
 [The complete signed predecessor](https://github.com/HengYangDS/personal-agent-skills/blob/6badf73712030bf3607c5510e9064770347d20dd/provenance/agents-installed-2026-09-30.md)
 retains every previous sentence, source link, invocation, count, failure and
@@ -58,9 +61,10 @@ The [later Cua postflight](cua-driver/native-readiness-20261019.json) observes
 Manager PID 18963, started at 20:22:39 Asia/Shanghai, and Cua PID 66579,
 started at 20:18:48. Root did not quit or restart Manager; its process
 transition actor is unknown. Original repo/Agent/Skill output bodies remain
-byte-equal before and after the query. Current library HEAD is `c24c2da`,
-already accepted with complete remote custody in the Remotion receipt;
-no new backup was created. The earlier process observation below remains dated.
+byte-equal before and after the query. That query's library HEAD was `c24c2da`,
+accepted with complete remote custody in the Remotion receipt; it created no
+backup. The later Archify cutover publishes `6da4089`. Process observations below
+remain dated; the source upgrade does not prove warm Agent refresh.
 
 At the 05:59 UTC postflight on 19 October, the original `manage-skills` resolver
 selects the App-published 1.42.2 CLI and matching stamp. Original App PID 34048
@@ -80,8 +84,8 @@ publisher currency, full GUI rendering or all-Agent acceptance.
 | Selected pairs                      | Codex 125; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1                   | Preserve Agent specialties and denied/manual-only choices. Links do not prove warm-session refresh.                                                                                         |
 | Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                                            | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                                                    |
 | Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                                     | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                                           |
-| Native central backup               | Original device-local backup `c24c2da091b12f935b1c03e10a2acd6a1b8962fb` equals verified remote main                                                                                         | Remotion receipt verifies all 3,852 remote tree entries and 146 affected package/map blobs. Native backup identity remains unsigned; signed source publication is separate.                 |
-| Dated runtime observations          | Archify 3.1.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX/plugin 0.21.18                                                                                        | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                                  |
+| Native central backup               | Original device-local backup `6da4089a98a5d40a70494f1a9739e8f811214a9d` equals verified remote main                                                                                         | Archify receipt verifies all 3,904 remote tree entries and 93 affected package/map blobs. Native backup identity remains unsigned; signed source publication is separate.                   |
+| Dated runtime observations          | Archify 3.2.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX/plugin 0.21.18                                                                                        | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                                  |
 | REA installed/connected distinction | Original npm 6.7.0 and seven-file source parity accepted; earlier retained Codex MCP reported 6.5.0; later MCP-owner observation preserves disk disabled with no scoped entry-process match | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                                                      |
 
 Four local bindings retain native source owners: Hindsight's npm Skill,
@@ -132,16 +136,24 @@ open, ready for review and unmerged; ancestry is not thereby established.
 [Archify 3.2.0 qualification](agents-installed-2026-09-30.json#native_20261020_Archify_320_original_isolated_lifecycle_qualification)
 accepts all 203 official package files/modes, original isolated same-ID upgrade,
 tag rollback/reindex, withdrawal refusal, full restoration and native explainer.
-Live stays 3.1.0, same ID and seven choices. The already-issued wholesale
-replacement choice is pending; a tool submission is not a human answer.
+The human subsequently approved the exact wholesale replacement.
+[Live source acceptance](agents-installed-2026-09-30.json#native_20261020_Archify_320_official_live_same_ID_acceptance)
+verifies full official v3.2.0, the same ID, seven choices, 3,402 preserved
+non-Archify public entries and all 590 observed link literals. Manager reads
+the complete new body; seven selected filesystem paths return that same body.
+The existing global command passes original doctor and the preserved historical
+explainer task. That smoke output is not a new current-state page or model benefit.
 Warm-Agent refresh, all diagram types, perceptual review and canonical export
 remain unproved. Its release ZIP is not the complete Git package.
 
 Root follows the unchanged [source priority](#source-and-acquisition-priority).
-On the existing Archify decision, either retain the qualified pilot or freeze
-the full live baseline/targets/siblings and run the original same-ID cutover.
-Publish the recovery source revision only after actual change; Hermes lifecycle
-remains Fleet-owned. Manager
+The original native backup publishes `6da4089`; all 3,904 tree entries and 93
+changed bodies match remote. All 157 predecessor files retain verified native
+Git and remote custody. The existing map changes only Archify's source revision;
+no duplicate npm package, vendor edit or new installer was used.
+Fleet owns supported already-authorized Hermes changed-body refresh and warm
+lifecycle. Do not repeat the isolated fixture or infer invocation from a link.
+Manager
 [Issue 572](https://github.com/xingkongliang/skills-manager/issues/572)
 has no accepted automatic ancestor-notice remedy. No unchanged failed source
 switch, notice removal, mirror, reimport, unreleased installation or forced update
@@ -416,12 +428,14 @@ removed an old Desktop cache without prior target hash/holder/alias evidence;
 complete preservation for that effect remains unproved. Retain that limitation.
 No installation or successful request is repeated.
 
-Mise 2026.10.14 to 2026.10.15 awaits the existing exact advisory answer.
+Fleet now reports mise 2026.10.15 and an actual native task; Root has not yet
+accepted its complete public receipt. Do not repeat its risk question or upgrade.
 Sogou 625a to 625b requires its original manual installer and immediate real
 Chinese-input acceptance, preserving the working IME.
 OMX 0.21.21 is held for missing qualified official native assets; retain 0.21.20.
-ChatGPT remains protected. Live Archify 3.2.0 cutover awaits the source choice
-in the first outcome. Unknown Node holders/native cleanup coupling retain
+ChatGPT remains protected. Archify's official full 3.2.0 live cutover and native
+backup are accepted in the first outcome; warm refresh is separate.
+Unknown Node holders/native cleanup coupling retain
 simdutf 9.3.0/9.3.1. OMP advisor/workflow compatibility, actual CLI/IDE/Agent use,
 iTerm/guest/job/toolchain boundaries, consumed predecessors and exact recovery
 remain unfinished. Do not alter Python 3.12 or project locks/models.
