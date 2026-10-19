@@ -29,7 +29,8 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review is recorded in the changed-supply/capture receipt below. The same eight-outcome Goal
+The latest safe-boundary review and six-product native supply closure are recorded in the
+[six-product acceptance](agents-installed-2026-09-30.json#native_20261020_six_stable_owner_consumers_and_housekeeping_acceptance). The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -929,6 +930,35 @@ approved Cargo dependency identities. Complete compiled-composite reachability,
 project builds and all-host currency are not proved. The same-version original
 Homebrew download remains a native reinstall input, not superseded residue.
 No install, scan, Doctor or model trial was replayed by Root.
+
+The [completed six-product native batch](agents-installed-2026-09-30.json#native_20261020_six_stable_owner_consumers_and_housekeeping_acceptance)
+accepts LuaJIT 2.1.1792349434, CC Switch 4.0.16, JetBrains Toolbox 3.9.0.88839,
+RabbitMQ 4.4.0, mlx-audio 0.6.0 and mlx-vlm 0.7.9 through their original
+Homebrew/UV owners. Root verifies both complete installed cask manifests
+(9/944 objects), current strict/deep signatures, all 56/73 UV distribution
+identities and current native versions. Complete original formula output
+accepts Neovim JIT/FFI and RabbitMQ start/wait/status/stop; tests were not replayed.
+
+This closes that bounded supply batch, not cask GUI/account use, MLX model
+inference or all-host currency. RabbitMQ remains nonpersistent; two config
+mtimes changed and byte equality is unproved. LuaJIT relocation/generated SPDX
+prevent a full machine-code parity claim. Toolbox's initial timeout and unchanged
+970-object predecessor, first LuaJIT failure and existing scan risks remain
+in the complete originals. No empty scan is a vulnerability-free verdict.
+
+The existing public archive preserves all 293 complete regular members
+(10,294,769 uncompressed bytes), with no extraction or binary/private-state
+copies. Root verifies the exact 10,310-file stage is absent and only current
+LuaJIT/RabbitMQ/cask generations remain; unused Erlang 28 is absent while
+Erlang 29.1.2 stays. The owner's 1,062,536,869 retired logical stage bytes
+are not measured physical reclamation. Unique failures and consumed recovery
+remain with the existing evidence owner; no new scratch or archive is created.
+
+Mise 2026.10.14 to 2026.10.15 awaits the already-issued exact advisory decision.
+Sogou 625a to 625b still needs the original manual installer and immediate
+real Chinese input acceptance, preserving the working IME. Do not repeat
+unchanged risk questions or force these transitions. ChatGPT stays held and
+OMX 0.21.21 still lacks qualified official native assets; retain 0.21.20.
 
 Remaining: all applicable latest-stable items, actual CLI/IDE/Agent use, consumed
 predecessors, iTerm/guest/job/toolchain boundaries and exact recovery. A general
