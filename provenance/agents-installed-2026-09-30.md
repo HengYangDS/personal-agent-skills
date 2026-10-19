@@ -29,7 +29,7 @@ unused. ToolHive, SkillsGate and Goose remain retired. Preserve OrbStack,
 ChatGPT, the whole Mac session, selected models, credentials, Python 3.12,
 repository pins/locks and foreign writers.
 
-The latest safe-boundary review was at 10:11 UTC on 19 October. The same eight-outcome Goal
+The latest safe-boundary review was at 11:08 UTC on 19 October. The same eight-outcome Goal
 is active with the 18 October input boundary. The English README, Chinese
 HTML/PDF reference and six-slide editable management brief are useful delivered
 tasks with their exact evidence and limits below. Signed source `80b07e7` closes
@@ -120,8 +120,12 @@ advances the complete publisher from 4.0.534 to observed stable 4.0.536 at fixed
 `1441a11e`. All 143 publisher files and the two existing distribution notices are
 preserved, including new timeline-structure and color-correction references.
 The original isolated same-ID update, complete reads, withdrawal/refusal,
-restoration and full-old rollback pass. Live update and remote custody are
-pending this batch. Native maintained-distribution `up_to_date` checks did not
+restoration and full-old rollback pass. Live same-ID update and all 145-file
+original Codex, Claude and Hermes native reads now pass. Signed source `b2a83f8`
+and original native backup `c24c2da` have full affected remote tree/blob/mode
+readback; the native device backup identity stays unsigned and unchanged.
+All 262 IDs and 584 selections remain. Final acceptance publication and exact
+stage cleanup follow in this batch; warm-session refresh remains unproved. Native maintained-distribution `up_to_date` checks did not
 reveal this publisher drift; primary-source currency is verified separately.
 No project runtime, lockfile, model or consumer selection is changed.
 
