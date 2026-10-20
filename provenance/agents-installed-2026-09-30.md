@@ -484,6 +484,12 @@ does not prove credential rotation/revocation or authorize history rewriting.
 All released stages have their recorded exact absence checks; foreign state
 and required failures are not disposable by age or by lack of a process.
 
+The [messaging manifest compaction](agents-installed-2026-09-30.json#native_20261020_messaging_historical_manifest_compaction)
+replaces only three historical cleanup arrays with pinned complete Git/blob/pointer
+references. All 1,521 original rows reconstruct exactly; the receipt shrinks from
+490,072 to 41,671 bytes without changing Skill content, acceptance, failed
+results, consumer choices or history. No scratch file or new controller is added.
+
 This forward readability closure uses the complete signed `6badf737` predecessor
 as the sole full prose history, preserves all eight headings and the evaluation
 suffix, and adds one compact receipt to the unchanged machine-readable history.

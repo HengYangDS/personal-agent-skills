@@ -28347,5 +28347,83 @@
     },
     "review_date": "2026-10-20",
     "whole_goal_complete": false
+  },
+  "native_20261020_messaging_historical_manifest_compaction": {
+    "observed_at_utc": "2026-10-19T23:59:27.947692+00:00",
+    "owner": "Existing personal-agent-skills maintenance thread",
+    "scope": "Forward compaction of exactly three historical cleanup arrays; not Skill content or runtime acceptance",
+    "source_preimage_HEAD": "d2d1d46ea65d3557b6ed9a0f9864c5a39748be50",
+    "original_signed_commit": "b973d3ad68051c5d257beb9b041b449a92de849a",
+    "remote_original_signature": "GitHub valid and local G; full original remote blob equals local Git and file",
+    "original_blob": "0013cad70636fb6dc61b4275b99c37f0dd55e9fe",
+    "path": "provenance/codex-thread-messaging/native-admission.json",
+    "original_bytes": 490072,
+    "original_sha256": "034e473dd98f9c8dc715970e150d16e49b65933316168eb0c8588db0bda7524b",
+    "compacted_bytes": 41671,
+    "compacted_sha256": "cd9b8d1f35f4d0cc037d0d33f42129b3f96c126d8653d3a3cd188296e3532c6f",
+    "source_reduction_bytes": 448401,
+    "references": [
+      {
+        "record_type": "Immutable historical receipt reference; not current acceptance",
+        "git_commit": "b973d3ad68051c5d257beb9b041b449a92de849a",
+        "git_path": "provenance/codex-thread-messaging/native-admission.json",
+        "git_blob": "0013cad70636fb6dc61b4275b99c37f0dd55e9fe",
+        "json_pointer": "/cleanup/public_file_manifest",
+        "complete_record_sha256": "001bff362a37ae684ac709a3dbf304ddb37ca5db9e2077bc1210796f38aa9f8e",
+        "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+        "complete_record_count": 470,
+        "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/b973d3ad68051c5d257beb9b041b449a92de849a/provenance/codex-thread-messaging/native-admission.json"
+      },
+      {
+        "record_type": "Immutable historical receipt reference; not current acceptance",
+        "git_commit": "b973d3ad68051c5d257beb9b041b449a92de849a",
+        "git_path": "provenance/codex-thread-messaging/native-admission.json",
+        "git_blob": "0013cad70636fb6dc61b4275b99c37f0dd55e9fe",
+        "json_pointer": "/cleanup/native_generated_metadata",
+        "complete_record_sha256": "acdcdd2619e2bfefa2750604c68d3572739441d84e3b72681e1d01fdea247a87",
+        "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+        "complete_record_count": 800,
+        "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/b973d3ad68051c5d257beb9b041b449a92de849a/provenance/codex-thread-messaging/native-admission.json"
+      },
+      {
+        "record_type": "Immutable historical receipt reference; not current acceptance",
+        "git_commit": "b973d3ad68051c5d257beb9b041b449a92de849a",
+        "git_path": "provenance/codex-thread-messaging/native-admission.json",
+        "git_blob": "0013cad70636fb6dc61b4275b99c37f0dd55e9fe",
+        "json_pointer": "/cleanup/directory_manifest",
+        "complete_record_sha256": "b6831d68b2fcfc990c5ca6924afe4b6d1a56b8a42b418167061cb0e8b824ea93",
+        "hash_encoding": "UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false",
+        "complete_record_count": 251,
+        "source_url": "https://github.com/HengYangDS/personal-agent-skills/blob/b973d3ad68051c5d257beb9b041b449a92de849a/provenance/codex-thread-messaging/native-admission.json"
+      }
+    ],
+    "full_original_reconstruction_equal": true,
+    "all_45_original_root_values_and_nonselected_cleanup_values_preserved": true,
+    "all_244_prior_progress_values_preserved": true,
+    "retention": "Complete immutable original remains in signed Git and verified GitHub blob; no history rewrite or evidence deletion",
+    "method": "Original git show/rev-parse and standard-library JSON pointer/hash/equality; same already-established reference schema, no persistent helper",
+    "private_generated_stores": "Only their already-captured historical metadata is referenced; no private store opened, hashed or exported",
+    "housekeeping": "No new temporary file, stage, service, controller, checkout or package was created. Preserve both existing Manager work siblings and their native owners",
+    "next_action": "Run original quality gates, signed publication and full remote changed-blob/tree readback; then advance changed consumer-owner deliveries. Keep warm Agent, MCP GUI/consent/export and other outstanding requirements uncompleted",
+    "whole_goal_complete": false,
+    "implementation_acceptance": {
+      "native_fmt": "PASS, declared files only; publisher Skills excluded",
+      "native_check": "PASS",
+      "native_test": "20 passed, 0 failed in 22 seconds",
+      "native_second_fmt": "All five declared files unchanged",
+      "git_diff_check": "PASS",
+      "complete_reconstruction": "All three original arrays / 1521 rows and every other original value equal",
+      "previous_progress_values": "All 244 previous root values unchanged",
+      "review": "Self-review against complete originals and existing reference contract; no independent reviewer claimed"
+    },
+    "same_batch_housekeeping": {
+      "new_scratch_files": 0,
+      "remaining_work_siblings_preserved": [
+        "skills-manager-1421-native-pilot-20261017",
+        "skills-manager-1422-official-supply-20261019"
+      ],
+      "native_test_fixtures_absent": true,
+      "history_objects_pruned": false
+    }
   }
 }
