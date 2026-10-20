@@ -467,15 +467,31 @@ raw coverage hashes. The first unused-import failure remains preserved.
 
 ETHOS's original custody query resolves `dee5a856` from the ETHOS set,
 not DDWG's set: all 21 bindings and 15 unique original objects pass full
-size/hash readback. The final nine-gate result is a separate retained producer
-original, not a member of that earlier custody. The current-lock scan records
-62 identities and zero raw findings; its complete lock matches the committed
-source. Neither result guarantees universal compiled safety. No repository
+size/hash readback. The final nine-gate result and current-lock scan were
+not members of that earlier custody. The later native member `ac82d170`
+now preserves both results and their complete originals: all 16 bindings,
+13 unique objects and 9,159,926 bytes pass independent complete size/hash reads.
+The scan retains 62 identities and zero raw findings; its complete lock matches
+the committed source. Neither result guarantees universal compiled safety. No repository
 Attestation or formal landing is inferred; `main`, `dev` and `candidate/dev`
 remain `aaeac49c`. Shared Vale, literal links, configuration/supply/hosted CI,
 warm consumers and the separate portable root-swap finding remain open.
-Existing custodians retain unique failures and recovery through actual
-migration; Root copies no bulk, reruns no gate and releases no foreign state.
+[Native custody and exact cleanup](agents-installed-2026-09-30.json#native_20261020_DDWG_supplement_native_custody_and_exact_cleanup_acceptance)
+records the released duplicates: all 15 exact local paths and their empty scan
+directory are absent, removing 1,105,040 logical bytes. All 1,017 preserved
+sibling identities and the complete original execution ZIP remain unchanged.
+The former live capture paths now resolve through native member/name/digest
+bindings; the complete prior bindings remain in signed `ee475e157`.
+Existing custodians retain unique failures and recovery through actual migration.
+The complete cleanup original also passes native readback under member
+`5f9c0ce1`. All 13 released control copies and seven newly produced native
+transfer controls are now absent, removing another 437,564 logical bytes.
+All three native custody members, their full objects and the original ZIP
+remain intact. Root confirms stable metadata for 1,017 prior siblings; exact
+post-control nanosecond equality is owner-reported only because transient
+JavaScript transport rounded those integers. The owner has since committed
+`4c5d2bb9`; this does not change the historical cleanup subject or qualify
+that later source increment. No gate or scan is rerun.
 
 The shared links trial is not qualified: native selection expects three files,
 but Lychee omits the valid literal name `selected [literal]*.md`. Its provider
