@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "at_utc": "2026-10-20T18:20:42.811435+00:00",
+  "owner_thread": "019f746f-26be-7f11-965a-4f75e4a8e257",
+  "kind": "Actual original-FFmpeg local subtitle packaging; not new composition, player appearance or model benefit",
+  "status": "Accepted complete six-cue embedded subtitle track and unchanged complete encoded/decoded video; visual player display remains unproved",
+  "source": {
+    "video": "/Users/yheng/Movies/OpenMontage/answer-me-with-html-walkthrough/exports/local/walkthrough.mp4",
+    "video_bytes": 707221,
+    "video_sha256": "fbb8040034324be59ac0c3e122382f4aaa877f02e76ee96bee88acccd3cddbaa",
+    "subtitles": "/Users/yheng/Movies/OpenMontage/answer-me-with-html-walkthrough/exports/local/walkthrough.srt",
+    "subtitles_bytes": 394,
+    "subtitles_sha256": "0f5bb8e4db00f87287ca0b636273ea029ebe49a6e926e84f249964257cc1f560",
+    "interpretation": "Historical Answer Me With HTML 0.4.9 synthetic silent walkthrough, not current software behavior or a real screen capture"
+  },
+  "delivery": {
+    "path": "/Users/yheng/Movies/OpenMontage/answer-me-with-html-walkthrough/exports/local/walkthrough-with-subtitles.mp4",
+    "bytes": 708067,
+    "mode": 420,
+    "sha256": "0903293559e74cdac351179d4e252a5fb6180b7188f7f1d66cc25c3e76fb3ee7",
+    "duration_seconds": 42,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "video": "h264 stream copy",
+    "subtitles": "mov_text; eng; default optional track; no SRT sidecar required",
+    "deliberately_silent": true
+  },
+  "native_operation": {
+    "executable": "/opt/homebrew/bin/ffmpeg",
+    "version": "9.0.2 / Homebrew 9.0.2_1",
+    "arguments": [
+      "-hide_banner",
+      "-nostdin",
+      "-n",
+      "-i",
+      "<original-video>",
+      "-i",
+      "<original-SRT>",
+      "-map",
+      "0:v:0",
+      "-map",
+      "1:s:0",
+      "-c:v",
+      "copy",
+      "-c:s",
+      "mov_text",
+      "-metadata:s:s:0",
+      "language=eng",
+      "-metadata:s:s:0",
+      "handler_name=English explanatory captions",
+      "-disposition:s:0",
+      "default",
+      "-movflags",
+      "+faststart",
+      "<exact-new-output>"
+    ],
+    "deadline_seconds": 30,
+    "mux_exit": 0,
+    "demux_exit": 0,
+    "decode_exit": 0,
+    "processes": "All original bounded calls terminal; no service or GUI launch"
+  },
+  "acceptance": {
+    "all_1260_video_packets_equal": true,
+    "packet_fields": [
+      "pts",
+      "dts",
+      "duration",
+      "size",
+      "flags",
+      "data_hash"
+    ],
+    "complete_decoded_video_sha256": "52ec5cc9287f13a9d5c0386f074b99b2359932c58f104449b963abb162ea8500",
+    "complete_decoded_video_equal": true,
+    "all_six_cue_text_and_millisecond_times_equal": true,
+    "roundtrip_normalization": "Trailing end-of-file separator only",
+    "original_video_subtitles_and_other_41_files_identity_mode_owner_mtime_hash_preserved": true,
+    "original_publish_entries_and_metadata_preserved": true,
+    "native_checkpoint_schema_valid": true,
+    "native_checkpoint_artifact_equals_current_log": true,
+    "native_checkpoint_predecessor_byte_exact_history": "/Users/yheng/Movies/OpenMontage/answer-me-with-html-walkthrough/history/checkpoint_publish_20261012T0627423409260000.json",
+    "no_overwrite_control": "Native original refusal body retained; post-control candidate bytes equal expected digest. The caller failed before preserving the numeric exit, so no exit assertion follows.",
+    "caller_failures": [
+      "First caller incorrectly required a nonzero -n exit.",
+      "Second caller asserted an invented exact refusal phrase. Tool transcript preserves both failed checks; no third unchanged refusal call."
+    ]
+  },
+  "original_approval": {
+    "basis": "Existing local-only full-run authorization; current user asks completion of the media/capability scope",
+    "native_preimage": "publish-log-before.json and checkpoint-publish-before.json in archive",
+    "new_individual_human_creative_approval_claim": false,
+    "no_upload_payment_model_credential_or_user_session_change": true
+  },
+  "limits": [
+    "No native player launched; all-six-cue on-screen display and player subtitle styling unproved.",
+    "No audio, narration, new creative design, modern software re-demonstration or natural Skill triggering claim.",
+    "Soft subtitles require a player supporting the standard mov_text track; not every browser player does.",
+    "Archify original canonical export remains held after unchanged IAB file-scheme refusal; no alternate browser, DOM patch or custom exporter was used."
+  ],
+  "evidence": {
+    "archive": "provenance/openmontage/walkthrough-embedded-subtitles-20261021.zip",
+    "bytes": 629918,
+    "sha256": "17ac75a4b85f10e0bf1b3f04dbe0afada856c6917809bd93a07529e11785ff21",
+    "members": 25,
+    "complete_member_bytes_modes_verified": true,
+    "consumer": "Existing OpenMontage export, native publish checkpoint and this Skills progress outcome",
+    "retention_exit": "Retain complete output and failed controls as durable published evidence; release only through their current owner."
+  },
+  "remaining_action": {
+    "owner": "Root / permitted native player consumer",
+    "action": "When an effective authorized quiet player control is available, verify six cue displays against this exact delivered file without remux/recomposition or user-session takeover.",
+    "review_date": "2026-10-22"
+  },
+  "housekeeping": {
+    "exact_stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/walkthrough-embedded-subtitles-20261021",
+    "status": "Awaiting signed complete remote archive/receipt custody, then remove only exact manifest-qualified scratch.",
+    "no_other_cleanup_target": true
+  },
+  "whole_goal_complete": false
+}

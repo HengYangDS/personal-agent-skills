@@ -374,6 +374,19 @@ original integers. All-six-phrase audiovisual quality and the later seek effect
 remain unproved; neither the later refusal nor process exit invalidates the
 accepted launch. No Root UI input or lifecycle change follows.
 
+[The self-contained subtitle export](openmontage/walkthrough-embedded-subtitles-20261021.json)
+adds an optional English timed-text track to the existing 42-second walkthrough.
+Original FFmpeg stream-copy preserves all 1,260 encoded video packets and the
+complete decoded picture stream; subtitle readback preserves all six texts and
+millisecond cue times. The new MP4 needs no SRT sidecar in a player supporting
+`mov_text`. Original video, subtitles and other 41 project files retain exact
+bodies, modes, owners, inodes and nanosecond mtimes. The original publish writer
+archives its checkpoint and appends the export without changing prior entries.
+This is a historical silent synthetic tutorial, not a current software demo.
+Six-cue player display and styling remain unproved; no player, foreground window,
+model call or new renderer was started. The complete export and failed caller
+controls remain in its linked archive.
+
 The original Codex catalog qualification retains all described entries and
 measured description truncation without shortened publisher bodies.
 Claude's fresh described catalog is owner-reported; its later budget remains
