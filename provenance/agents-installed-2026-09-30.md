@@ -343,9 +343,33 @@ come from selected policy, not parser versions. Official MD033 is an optional
 pure-Markdown restriction; MD036 is a single-line emphasis heuristic with a
 punctuation exception that also rejects ordinary emphasis. Prettier preserves these valid paragraphs; only real
 Markdown headings enter the native outline. ETHOS must decide the shared policy
-while preserving actual template/media obligations. DDWG retains the predecessor
-lint until the installed replacement meets those obligations. No local policy
+while preserving actual template/media obligations. DDWG's subsequently qualified
+native lint replacement is recorded below. No local policy
 increment, broader negative-case catalog or quality weakening follows.
+
+[Actual formatter replacement and literal-link failure](agents-installed-2026-09-30.json#native_20261020_DDWG_formatter_replacement_and_literal_links_acceptance)
+accepts signed `bd2882a7` and the full original combined host result: native
+formatting, static analysis and behavior pass together after the local formatter,
+CLI/npm entry and generic tests are retired. The failed unused-import result and
+its signed correction remain preserved. This is actual source-bound consumption,
+not repository Attestation, formal landing or the entire shared migration.
+
+[Actual shared lint replacement](agents-installed-2026-09-30.json#native_20261020_DDWG_lint_replacement_actual_combination_acceptance)
+accepts signed `9087b98c`: the local lint driver, compatibility-style policy,
+CLI call and three generic tests are retired. Its five-gate committed-source
+combination passes with 36 lint files, 96 formatter inputs and 286 behavior tests.
+The working-edit journey includes the literal candidate, rejects MD042/MD024
+despite inline suppression, restores corrected content and leaves all inputs
+unchanged. Exact fixture absence and full native artifact custody are verified.
+`markdownlint` still serves Vale's suppression parser; its entire dependency is
+not retired. Host-local acceptance is not formal landing or the whole migration.
+
+The shared links trial is not qualified: native selection expects three files,
+but Lychee omits the valid literal name `selected [literal]*.md`. Its provider
+correctly refuses unproved input coverage. DDWG keeps its current link checker
+until the existing ETHOS owner qualifies literal inputs and working-edit scope.
+Do not rename valid inputs, add a wrapper or wait on this gap to advance the
+independent lint, Vale and supply work.
 
 The [earlier binding and projection custody](agents-installed-2026-09-30.json#native_20261020_ETHOS_changed_projection_custody_and_installed_risk_acceptance)
 retains `5567b2e1`/`156ddd0a` as dated identities, not current health. Its seven
@@ -361,8 +385,9 @@ refusal and remaining public-consumer selection; `11.4.1` Vale equivalence;
 `11.4.2` hosted entry/supply; `11.9.2.5–7` binding/named identity/predecessor
 preview; `11.3.4.1` audit renewal; and portable CLI installation, upgrade, rollback
 and actual migration. Hosted `11.3.6` stays unchecked until GitLab verifies the
-rebound image inputs. Formatter-error propagation, declared-peer Changelog
-navigation and reported DDWG Markdownlint mismatch remain open.
+rebound image inputs. Formatter-error propagation and declared-peer Changelog
+navigation remain open; the dated DDWG Markdownlint mismatch is superseded only
+by the qualified source-bound replacement above.
 The previously reviewed private Mise check-then-read fallback is now present
 byte-for-byte in accepted source and installed runtime, not only an unlanded lane.
 Its retained synthetic swap returns outside-root bytes after inspection.
