@@ -61,6 +61,26 @@ to repeat an accepted upgrade or renew a closed execution window.
 
 ## Facts
 
+The [current complete Skills reference](agents-installed-2026-09-30.json#native_20261020_current_complete_skills_reference_task_and_exact_closeout)
+now delivers the 20 October searchable HTML and 58-page PDF. All 262 complete
+publisher descriptions, names, IDs, sources and 584 explicit selections match
+the original native catalog and current full-entry read manifest. Search and
+combined filters, unique-negative results, complete-entry navigation, all 264
+local links, table headers and visible keyboard focus at 1280/390/320 widths pass.
+The current sealed source archive downloads byte-for-byte through the native
+headless browser. All pages were inspected in contact sheets, with selected
+full pages; this is not universal accessibility or fine-grained all-page design
+acceptance. Original methods, complete results and two caller path-binding
+failures remain in the archive. Redacted public scans have no matches.
+The exact stage and two superseded derived outputs are absent after verified
+archive custody and no-holder checks; both predecessor archives remain.
+No Skill source, configuration, selection or user session changed.
+
+Evidence compaction and publication are housekeeping, not runtime repair.
+This reference closes one useful output task; Hermes warm lifecycle,
+context-mode's deleted database handle and full MCP consent/lifecycle stay open.
+Do not regenerate an unchanged directory or replay closed failed attempts.
+
 The [two-receipt forward compaction](agents-installed-2026-09-30.json#native_20261020_two_historical_capture_compaction_and_original_reconstruction)
 removes 12,646,894 bytes of duplicated historical captures from the current
 source working set. Nine exact nested values now point to complete immutable
@@ -326,7 +346,7 @@ is authorized by this index.
 ### Useful selected native Skills and triggering
 
 Useful delivered outcomes include the complete Chinese
-[HTML/PDF reference](skill-stack-doctor/skills-reference-20261018.zip),
+[current HTML/PDF reference](skill-stack-doctor/skills-reference-current-20261020.zip),
 its [actual-browser correction](agents-installed-2026-09-30.json#native_20261019_reference_browser_correction_and_acceptance),
 the maintained English README and the
 [editable presentation](agents-installed-2026-09-30.json#native_20261018_native_presentation_task_and_MCP_owner_acceptance).
