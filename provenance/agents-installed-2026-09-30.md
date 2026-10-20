@@ -391,6 +391,21 @@ is authorized by this index.
 
 ### Useful selected native Skills and triggering
 
+[The real recruitment meeting extract](agents-installed-2026-09-30.json#native_20261021_recruitment_selected_PDF_independent_task_acceptance)
+is accepted for internal use only: four pages from three complete selected sheets.
+Root independently matches all 139 nonempty source cells to their selected PDF
+pages, preserving punctuation and numbers; the original action-column extraction
+resolves interleaved table text. All four archived page images are visually read,
+and their decoded pixels and complete native text match original pages 1/8/9/10.
+The source workbook and private output retain their full hashes and observed
+metadata; the original archive remains in restrictive private custody. The exact
+conversion stage and LibreOffice root processes are absent; no new export follows.
+This delivers one useful office result, not a complete workbook conversion,
+natural Skill selection, original App GUI acceptance or department adoption.
+Two omitted long-text sheets still clip; their print geometry remains with the
+recruitment source owner. Do not rerun the unchanged conversion or call this a
+complete workbook. Private cell bodies and artifacts are not published here.
+
 [The current native operating guide](agents-installed-2026-09-30.json#native_20261021_current_README_operating_guide_and_real_native_task_acceptance)
 turns the existing README into a task entry: selected-Skill discovery, complete
 reading, official-source maintenance, explicit Agent projection and recovery.
