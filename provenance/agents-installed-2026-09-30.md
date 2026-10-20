@@ -407,10 +407,10 @@ store. Fleet remains the sole RepoWise writer. No external-output option is
 supported by the inspected original 0.57.0 CLI. Its bounded dry run timed out
 at twenty seconds (exit 124); the only generated 9,189-byte Git cache and empty
 store were removed after exact body/inode/owner and no-holder checks.
-Complete `init` remains unadmitted: its original completion path unconditionally
+Complete CLI `init` remains unadmitted: its original completion path unconditionally
 calls `_catch_up_savings`, which scans private Agent history. `--no-prose` and
-`--no-editor-setup` do not prove source-only execution. Fleet must first qualify
-an original source-only route; no history permission, wrapper, vendor patch or
+`--no-editor-setup` do not prove source-only execution. The later public SDK
+route below closes source-only indexing, not this CLI path; no history permission, wrapper, vendor patch or
 parallel indexer follows. Complete overview/module reading, changed-source use
 and connected withdrawal/refusal/restoration stay open. The native commands,
 source locations, failed deadline and exact cleanup are retained in this
@@ -428,6 +428,18 @@ module was produced. Fleet still owns the useful complete overview/module and
 actual Hermes project binding. The store stays at the native `.repowise/`
 location and is excluded from source Git; no source copy, second indexer or
 vendor modification was introduced. The exact temporary invocation is removed.
+
+The two generated pages did not pass the bounded workflow. The module has wrong
+source paths and language; overview metadata records truncated README/AGENTS
+inputs. Original 0.57.0 supports complete selection at a larger budget, but that
+input is not the current configuration or an accepted generated result.
+Its notes patch does not replace/version the generated body; regeneration needs
+another model job. The admitted retry budget is exhausted. Keep this workflow
+unqualified, its native history/index/recovery intact, and the original source-only
+index closed. No third generation, manual database edit or adapter follows.
+The [complete original mechanism inquiry](agents-installed-2026-09-30.json#native_20261021_Codex_01630_reader_and_closed_RepoWise_workflow)
+supplies the reopening conditions; RepoWise is not a prerequisite for independent
+Skills delivery or a completed Hermes project connection.
 
 Engineering, bilingual writing, domain/architecture, media and computer-use
 tasks still need complete same-environment instructions/inputs and relevant
@@ -485,6 +497,16 @@ by Root. The comparison is closed without claiming the whole goal achieved.
 twelve regressions and its historical deployed correlated final.
 An earlier exact `[msg:marker]` and later final beginning `[re:marker]`
 correlate across turns; commentary is not completion.
+The changed installed CLI is now 0.163.0. Its original schemas preserve every
+field used by the reader, adding optional metadata read state only. The actual
+Claude deployment path reads the complete 13,164-byte latest matching historical
+final with exit zero; absent-thread and bounded missing-marker controls refuse.
+The default thirty-page window returns exit three; a declared three-hundred-page
+window reaches the historical marker without changing the helper or its default.
+All twelve focused regressions pass. This qualifies current native reading,
+not the truth of the old answer, a new send-to-final exchange or wider triggering.
+The [complete bounded original results](codex-thread-messaging/native-cli-01630-20261021.tar.gz)
+retain both the initial window miss and successful expanded-window result.
 Sender-wait, warm withdrawal and broad triggering remain unproved.
 The English Humanizer report's missing original custody remains unverified;
 do not recreate it or repeat the unchanged custody search.
