@@ -517,13 +517,25 @@ complete publisher bodies and executable modes equal to the official wheels,
 excluding each installer-generated RECORD. All other versions in their 86/79-package
 environments remain unchanged. The original Inspect one-sample mockllm evaluation
 and scoring pass; this is a native pipeline control, not real-model Skill benefit.
-Serena correctly includes the actual Hermes source and excludes its Git configuration;
-four stale project warnings remain with its native owner. Original UV transitions
+Serena correctly includes the actual Hermes source and excludes its Git configuration.
+Its four historical stale-project warnings are superseded by the native repair below.
+Original UV transitions
 retire released scratch find-links while preserving dependencies and the native
 proxy-tools cache. All 13,242 predecessor manifest rows match their retained recovery
 archives. No installation or successful operation is repeated; original runtime
 rollback and warm MCP refresh remain unproved. The existing Fleet archive retains
 custody, with its original consumer and 21 October review.
+
+[Serena stale-registration repair](agents-installed-2026-09-30.json#native_20261020_Serena_exact_stale_registration_native_repair_acceptance)
+accepts Fleet's exact four-line native configuration correction, from 34 to 30
+registered projects. All eight original before/forward/rollback/forward command
+results are read completely: rollback restores the four warnings, the final
+forward removes them, and source inclusion/Git-config exclusion stays unchanged.
+No repository is deleted. Current target absence and 0600 configuration metadata
+pass. Fleet proved exact unrelated private-byte/comment preservation; this task
+does not independently read or hash that private configuration. The used private
+preimage is released and absent, not current recovery material. Already-running
+MCP refresh and general project health remain unproved.
 
 [Mise original task/source acceptance](agents-installed-2026-09-30.json#native_20261020_Mise_original_reviewed_task_source_and_cleanup_acceptance)
 accepts the independent original Brew 2026.10.15 batch. All 14 publisher files and
