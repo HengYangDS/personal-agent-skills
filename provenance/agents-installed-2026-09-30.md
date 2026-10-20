@@ -91,7 +91,7 @@ publisher currency, full GUI rendering or all-Agent acceptance.
 | Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                                            | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                                                    |
 | Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                                     | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                                           |
 | Native central backup               | Original device-local backup `6da4089a98a5d40a70494f1a9739e8f811214a9d` equals verified remote main                                                                                         | Archify receipt verifies all 3,904 remote tree entries and 93 affected package/map blobs. Native backup identity remains unsigned; signed source publication is separate.                   |
-| Dated runtime observations          | Archify 3.2.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX/plugin 0.21.18                                                                                        | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                                  |
+| Dated runtime observations          | Archify 3.2.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX npm 0.21.23 / selected plugin 0.21.18                                                                 | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                                  |
 | REA installed/connected distinction | Original npm 6.7.0 and seven-file source parity accepted; earlier retained Codex MCP reported 6.5.0; later MCP-owner observation preserves disk disabled with no scoped entry-process match | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                                                      |
 
 Four local bindings retain native source owners: Hindsight's npm Skill,
@@ -500,10 +500,21 @@ Fleet now reports mise 2026.10.15 and an actual native task; Root has not yet
 accepted its complete public receipt. Do not repeat its risk question or upgrade.
 Sogou 625a to 625b requires its original manual installer and immediate real
 Chinese-input acceptance, preserving the working IME.
-The earlier OMX 0.21.21 missing-assets hold is historical. Current original npm
-is 0.21.23, while this Codex consumer still exposes its selected cached plugin
-0.21.18. Installed npm source does not prove supported plugin cutover or warm
-hook refresh; no setup, config rewrite or user-session restart was performed.
+The earlier OMX 0.21.21 missing-assets hold is historical. Original npm is
+0.21.23; the selected Codex plugin remains 0.21.18 after a reverted native
+upgrade. The [complete native candidate and rollback](agents-installed-2026-09-30.json#native_20261020_OMX_original_plugin_cache_preservation_refusal_and_rollback)
+qualify same-ID isolated upgrade/rollback, 30 full reads, 30 withdrawal refusals
+and 30 restored reads on one connection. Only the descriptor version differs;
+all 29 Skill, Hook and other files are unchanged. Live original `plugin add`
+pruned the old cache still referenced by warm sessions, so native same-ID
+rollback restored all 30 predecessor files/modes and the exact installed catalog.
+The candidate cache is absent. No setup, vendor patch, persisted source override
+or protected-App restart occurred; full private config/history-byte parity
+and warm refresh remain unproved. Preserve the selected old cache until the
+original affected-session refresh can qualify a safe promotion; do not repeat
+the same CLI upgrade or manually copy cache paths. Root reviews this exact
+consumer boundary on 21 October 2026. Complete public originals and failures
+are retained in the 79-member archive; the exact 313-object stage is retired.
 ChatGPT remains protected. Archify's official full 3.2.0 live cutover and native
 backup are accepted in the first outcome; warm refresh is separate.
 Unknown Node holders/native cleanup coupling retain
