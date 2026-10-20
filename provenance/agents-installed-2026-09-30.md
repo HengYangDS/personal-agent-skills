@@ -55,6 +55,39 @@ controller, scheduler, vendor patch or blanket Skill formatter follows.
 
 ## Facts
 
+The [once-only original MCP Linker GUI journey](agents-installed-2026-09-30.json#native_20261020_MCPLinker_280_original_GUI_marketplace_and_exact_cleanup)
+now passes actual Discover navigation, curated collections, registry-feed
+rendering and positive Mermaid Chart search/details. The original detail shows
+Remote/OFFICIAL, Streamable HTTP and `https://mcp.mermaidchart.com/mcp`;
+no installation, login, purchase, connection or configuration effect was selected.
+The original Manage view also displayed Codex's 14 servers, 13 enabled and one
+disabled. Root did not select the changed client. The last unique-negative search
+remained loading; the next observation timed out, then the exact test App and
+PID were absent. Root sent no quit, kill or restart; the exit cause and negative
+terminal result are unproved. This is a GUI/marketplace pilot, not reliable
+repeat-use or live withdrawal/takeover acceptance. Four protected configuration
+carriers retain all observed metadata; their contents and secret hashes were not
+read, so full byte equality is not claimed. All 125 exact newly generated App
+objects, the detached mount, test stage and verified Brew DMG are absent.
+Complete original UI outputs remain in this thread; the compact metadata and
+observation archive preserves the limits without copying private App stores.
+
+The [OMX 0.21.25 final delivery](agents-installed-2026-09-30.json#native_20261020_OMX_02125_final_original_delivery_acceptance)
+qualifies the official stable global npm replacement and its exact retained
+no-model Team state. Root independently reads all 56 archived originals,
+compares all 3,792 current publisher files/executable bits and verifies nine
+postinstall plus three mailbox-hardening passes. Current/predecessor/current
+replay retains the original delivery timestamp and sibling Team row; wrong-Team
+refusal preserves all eleven state files/modes. The 108 installed dependency
+names match the audited resolution; npm and 18 Cargo advisory queries report
+zero matches. Physical scanning identifies zero compiled packages and is not
+exhaustive safety. Nine other global manifests, three protected metadata rows,
+30 selected-plugin files and 24 earlier-runtime cache files remain unchanged.
+The selected plugin manifest is 0.21.24, not the earlier copied 0.21.18 label;
+warm refresh and real Team dispatch remain separate. Fleet's exact 12,564-file
+stage is absent; its full predecessor recovery remains consumer-bound, with
+review on 21 October. No setup, plugin reload or user-session change follows.
+
 The [DDWG committed-link replacement](agents-installed-2026-09-30.json#native_20261020_DDWG_committed_link_retirement_and_candidate_scope_gap)
 accepts signed `6a88fc0` only for its demonstrated source scope. Twelve files
 change, retiring 426 net lines of duplicate local link code and generic tests.
@@ -89,9 +122,10 @@ qualifies MCP Linker 2.8.0's exact official Homebrew download, strict signature
 and notarized Gatekeeper acceptance. Production frontend advisory queries have
 no matches; the full lock has known matches and compiled dependencies remain
 unidentified. This is not a complete binary-safety or GUI verdict.
-The original App defaults to reading the existing Claude Desktop configuration.
-Its content was not read, no isolated initial selector is established, and the
-already-issued human decision remains pending. No App was installed or launched.
+That preflight established a possible existing Claude Desktop configuration read
+and no qualified isolated initial selector. The human later approved one bounded
+original launch; the changed GUI result and exact cleanup are recorded above.
+No global App installation or client configuration mutation follows.
 Complete source/scan/signature originals are archived; the detached mount,
 owned stage, exact DMG and Brew alias are removed after custody and holder checks.
 
@@ -152,7 +186,7 @@ publisher currency, full GUI rendering or all-Agent acceptance.
 | Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                                            | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                                                    |
 | Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                                     | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                                           |
 | Native central backup               | Original device-local backup `6da4089a98a5d40a70494f1a9739e8f811214a9d` equals verified remote main                                                                                         | Archify receipt verifies all 3,904 remote tree entries and 93 affected package/map blobs. Native backup identity remains unsigned; signed source publication is separate.                   |
-| Dated runtime observations          | Archify 3.2.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX npm 0.21.24 / selected plugin 0.21.18                                                                 | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                                  |
+| Dated runtime observations          | Archify 3.2.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX npm 0.21.25 / selected plugin manifest 0.21.24                                                        | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                                  |
 | REA installed/connected distinction | Original npm 6.7.0 and seven-file source parity accepted; earlier retained Codex MCP reported 6.5.0; later MCP-owner observation preserves disk disabled with no scoped entry-process match | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                                                      |
 
 Four local bindings retain native source owners: Hindsight's npm Skill,
@@ -406,13 +440,16 @@ ToolHive stays retired. MCPHub 1.1.7 is the named conditional broader backup:
 ordinary-owner stdio admission fails, administrator/ownerless children inherit
 the manager environment, and the original image has retained advisory matches.
 A host-mount restriction does not repair that secret boundary.
-MCP Linker 2.8.0 is the narrower GUI pilot: basic management is now free;
-cross-client sync and Codex tool policy remain paid. Original App preflight
-passes its signature boundary, not complete dependency safety. Its default
-Claude Desktop config read awaits the already-issued human decision before
-one quiet original GUI/catalog journey. Actual takeover and same-running-client
-withdrawal/refusal/restoration remain unproved. Neither candidate is installed
-or ready failover.
+MCP Linker 2.8.0 remains the narrower GUI pilot: basic management is now free;
+cross-client sync and Codex tool policy remain paid. Its human-authorized original
+GUI now renders curated and registry catalogs plus a relevant search/detail
+journey. The unique-negative search ended without a final result and the App
+then exited for an unproved reason. Its once-only trial is closed and exact
+generated state is removed; do not relaunch unchanged or call it ready failover.
+Actual takeover and same-running-client withdrawal/refusal/restoration remain
+unproved. Neither candidate is globally installed or ready failover. The existing
+MCP owner decides only a materially changed supported native next journey;
+this GUI result does not transfer production ownership.
 1MCP's connected withdrawal fails; recorded other candidates do not meet
 the required management/catalog role. Full losing-candidate facts remain in the
 [complete predecessor comparison](https://github.com/HengYangDS/personal-agent-skills/blob/6badf73712030bf3607c5510e9064770347d20dd/provenance/agents-installed-2026-09-30.md#complete-mcp-results-consent-and-lifecycle).
@@ -1117,13 +1154,13 @@ comparisons and losing-candidate evidence remain in the
 Version observations live in [Facts](#facts); selected alternatives are not
 installed ready failover.
 
-| Role                         | Selected owner                                                                                    | Reason and unresolved boundary                                                                                                                                                         |
-| ---------------------------- | ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills primary               | [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager)                   | Native one-library, source/update, explicit Agent selection, GUI and marketplace. Parked GUI metadata, direct-edit overwrite and warm-consumer integration remain qualified.           |
-| Skills backup                | [jiweiyeah/Skills-Manager 2.2.0](https://github.com/jiweiyeah/Skills-Manager/releases/tag/v2.2.0) | Original local-link/full-read/withdrawal candidate; broad adoption/selection, supported trust and complete takeover are not qualified.                                                 |
-| MCP current operating owners | Original MCPorter plus affected services/clients                                                  | Preserve working native surfaces; unified GUI/catalog, identity/consent and complete warm lifecycle are not accepted.                                                                  |
-| MCP conditional backup       | [samanhappy/mcphub 1.1.7](https://github.com/samanhappy/mcphub/releases/tag/v1.1.7)               | Broader GUI/marketplace candidate; required administrator/ownerless child-isolation and connected takeover remain unqualified.                                                         |
-| MCP narrower GUI alternative | [MCP Linker 2.8.0](https://github.com/milisp/mcp-linker/releases/tag/v2.8.0)                      | Priority next GUI pilot: free basic management and isolated native CLI lifecycle pass; sync/tool-policy remain paid. GUI, live consent/lifecycle and App admission remain unqualified. |
+| Role                         | Selected owner                                                                                    | Reason and unresolved boundary                                                                                                                                                                               |
+| ---------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Skills primary               | [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager)                   | Native one-library, source/update, explicit Agent selection, GUI and marketplace. Parked GUI metadata, direct-edit overwrite and warm-consumer integration remain qualified.                                 |
+| Skills backup                | [jiweiyeah/Skills-Manager 2.2.0](https://github.com/jiweiyeah/Skills-Manager/releases/tag/v2.2.0) | Original local-link/full-read/withdrawal candidate; broad adoption/selection, supported trust and complete takeover are not qualified.                                                                       |
+| MCP current operating owners | Original MCPorter plus affected services/clients                                                  | Preserve working native surfaces; unified GUI/catalog, identity/consent and complete warm lifecycle are not accepted.                                                                                        |
+| MCP conditional backup       | [samanhappy/mcphub 1.1.7](https://github.com/samanhappy/mcphub/releases/tag/v1.1.7)               | Broader GUI/marketplace candidate; required administrator/ownerless child-isolation and connected takeover remain unqualified.                                                                               |
+| MCP narrower GUI alternative | [MCP Linker 2.8.0](https://github.com/milisp/mcp-linker/releases/tag/v2.8.0)                      | Original CLI lifecycle and actual GUI/catalog/positive detail pilot pass; sync/tool-policy remain paid. Negative terminal, exit cause, repeat-use reliability and live consent/lifecycle remain unqualified. |
 
 ToolHive, SkillsGate and Goose remain retired. Vercel skills complements
 source discovery/acquisition, not GUI management. SkillKit is not the selected
