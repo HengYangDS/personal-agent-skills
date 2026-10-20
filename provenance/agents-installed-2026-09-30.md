@@ -638,13 +638,18 @@ withdrawal/refusal/restoration and departmental adoption remain unproved.
 
 [The new historical di-effect draft](agents-installed-2026-09-30.json#native_20261021_real_draft_canonical_and_connected_reader_gap)
 is stored by its existing writer with its complete 7,147-byte source and draft
-qualifiers. Root's original connected `query_graph` returns `node: null` for
-that exact new ID, although the canonical node's body equals the source.
-This disproves automatic visibility of that new node on this connection; the
-earlier selected-document read remains accepted. The existing Semantica writer
-must qualify a supported effective reader refresh before the new task can be
-accepted. Private originals and recovery stay with that owner. No restart,
-repeated unchanged lookup, graph rewrite or new reader follows.
+qualifiers. The retained first connected `query_graph` returned `node: null`.
+At the native thirty-minute idle boundary, the exact daemon-owned Semantica
+process exited and connection generation six became disconnected. One subsequent
+call through this same original bridge loaded generation seven and returned
+the new draft. Both complete content fields equal the current source; all
+returned metadata equals the canonical node properties. This closes the
+selected-draft reading task, not immediate or universal automatic freshness.
+The source remains a historical draft: focused repair does not qualify the
+unpublished candidate, failed CI or missing independent review for release.
+The native idle lifecycle required no restart, kill, graph write, TTL change,
+replacement reader or vendor patch. Preserve private originals, recovery and
+the first failed visibility result; do not replay this accepted document.
 
 Original context-mode is installed and used here for public structured
 derivation; its native lifecycle pilot is accepted. Automatic all-project use,
