@@ -53,6 +53,12 @@ released residue. Reuse unchanged accepted evidence. Closed failed trials
 reopen only for a materially changed prerequisite. No additional manager,
 controller, scheduler, vendor patch or blanket Skill formatter follows.
 
+The [current action-owner repair](agents-installed-2026-09-30.json#native_20261020_current_action_owner_reconciliation)
+now reconciles the existing JSON next actions with this readable view. It replaces
+four stale executable entries, retaining their complete immutable preimage and
+the same eight outcome identities. Receipt history does not remain an instruction
+to repeat an accepted upgrade or renew a closed execution window.
+
 ## Facts
 
 The [once-only original MCP Linker GUI journey](agents-installed-2026-09-30.json#native_20261020_MCPLinker_280_original_GUI_marketplace_and_exact_cleanup)
@@ -99,9 +105,16 @@ Root reads the complete originals and 7,078,922-byte native artifact; both
 fixture directories are absent. All 73 task identities/status/nesting stay.
 The unchanged specification still requires non-ignored candidate source, but
 the new procedure qualifies committed links only. That remaining semantic
-gap is handed to the existing DDWG/ETHOS owner; no spec narrowing, duplicate
-checker restoration or whole-contract acceptance follows. Original custody
-and foreign recovery remain with that active writer, not released by Root.
+gap remains with the existing DDWG/ETHOS owner; no spec narrowing, duplicate
+checker restoration or whole-contract acceptance follows. Signed correction
+`3db8c2e` explicitly retains working/candidate link acceptance in five owning
+documents, with the normative specification and all 73 task tuples unchanged.
+Native member `32f69e40` now preserves all 135 originals, 5,777,314 bytes and 75
+distinct digests; Root verifies complete source/custody equality and the original
+native query. Its unknown verdict, no-authority fields and lifetime-reachability
+warning remain explicit. Only the original custodian can release these objects
+after the named review and failed-evidence consumers finish; Root copies or
+deletes no foreign evidence.
 
 The [original context-mode active-WAL reproduction](agents-installed-2026-09-30.json#native_20261020_context_mode_original_active_WAL_deletion_reproduction)
 now proves one causal failure in unchanged official 1.0.169. Full npm release
@@ -222,6 +235,8 @@ before closeout or on materially changed delivery; idle time needs no scheduler.
 A missing required interface holds its dependent effect, not independent work.
 The scoped latest-stable boundary is the existing frozen batch, not endless
 chasing of releases published while acceptance runs.
+The companion JSON's current next actions carry the same owner and unfinished
+effect; complete earlier wording remains at signed `3a95efd9`, not a second ledger.
 
 ### Complete useful Skill sources
 
@@ -459,8 +474,10 @@ historical, not a current diagnosis. The later original-owner 6.7.0/zero scoped
 entry-process observation does not bind the old PID, prove effective refusal/
 restoration or release recovery. Codebase's existing-reader 0.12.1 result
 supersedes its old loading hold; transition actor and private-store equality
-remain unproved. The original MCP chat completed a documentary batch and is not
-loaded; it is not a live process or instruction to restart the host App.
+remain unproved. The original MCP owner's current turn completed on 20 October
+and its final reports the goal blocked, not complete. The owner still observes
+deleted context-mode database/WAL handles and no qualified safe per-service
+refresh. The thread is idle; that is not permission to restart the host App.
 Original stop refusal and retracted Quit/reopen advice remain preserved.
 
 Fleet owns actual Hermes RepoWise work and warm lifecycle; the existing MCP
@@ -657,12 +674,14 @@ No gate is replayed or prose replacement/formal landing inferred. Existing
 suppression, configuration/cache, CI and five readiness gaps remain with
 ETHOS/DDWG; review changed supported delivery on 21 October.
 
-The shared links trial is not qualified: native selection expects three files,
-but Lychee omits the valid literal name `selected [literal]*.md`. Its provider
-correctly refuses unproved input coverage. DDWG keeps its current link checker
-until the existing ETHOS owner qualifies literal inputs and working-edit scope.
-Do not rename valid inputs, add a wrapper or wait on this gap to advance the
-independent lint, Vale and supply work.
+The earlier literal-input refusal remains historical evidence. The later
+committed-source increment above qualifies literal inputs and retires the
+duplicate local checker; it does not qualify tracked working edits or non-ignored
+candidate links. Signed `3db8c2e` preserves that obligation at the actual task,
+design and contributor owners, with native custody bound to the same review.
+Do not restore the duplicate checker, rename valid inputs or add a wrapper.
+The shared owner must qualify the missing selection boundary while independent
+Vale, configuration and supply work continues.
 
 The [earlier binding and projection custody](agents-installed-2026-09-30.json#native_20261020_ETHOS_changed_projection_custody_and_installed_risk_acceptance)
 retains `5567b2e1`/`156ddd0a` as dated identities, not current health. Its seven
@@ -793,6 +812,20 @@ calls may retain stale stdio configuration and require their original owner.
 Root reads no credential value or private evidence, renews no window and starts
 no runtime, generation or unchanged trial. Existing owners resume deferred work
 only on a material supported input/authority change.
+
+The original MEMORY owner has now closed the human-approved two-hour stage-1
+repair-path admission in about 77 minutes, without renewal. Root verifies signed
+local canonical `e5e6fd7` and all three complete public plan/runbook/acceptance
+bodies, plus absence of the exactly owned lane/branch and continued foreign-lane
+and `semantica.log` presence. No remote exists. The owner's private preservation
+counts and cleanup bodies are not independently reread here.
+
+This is admission and documentation delivery, not production repair. Its same
+six-stage plan now binds complete Hermes originals, AIGW preserved facets,
+Film/Ollama serving authority, source-local recording time, aggregate history
+chain limits and per-layer official replacement to distinct next operations.
+The full predecessor remains not delivered. A plan table or upstream merge
+does not authorize generation, runtime startup, historical reset or guard removal.
 
 ### Remaining latest-stable maintenance
 
