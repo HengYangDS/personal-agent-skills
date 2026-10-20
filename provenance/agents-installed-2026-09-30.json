@@ -31482,5 +31482,584 @@
     "review_date": "2026-10-21",
     "eight_Skills_MCP_outcomes_unchanged": true,
     "whole_goal_complete": false
+  },
+  "native_20261020_MCPLinker_280_free_management_CLI_010_original_PoC": {
+    "record_type": "Changed official MCP Linker free management and native isolated lifecycle; original add-json failure; MCPHub unchanged secret isolation",
+    "observed_at_utc": "2026-10-20T10:12:24.524896+00:00",
+    "source_preimage_HEAD": "ec132b6df0cbe0f367c87c1df8ba3ca1518074e4",
+    "native_owner": "Original mcpl CLI 0.1.0 public isolated no-model PoC; Root does not become live MCP configuration owner",
+    "app": {
+      "repository": "https://github.com/milisp/mcp-linker",
+      "tag": "v2.8.0",
+      "revision": "b68ccfd599b180d31447b19e0087cc09844f522d",
+      "official_Brew_cask": "mcplinker",
+      "Brew_version": "2.8.0",
+      "Brew_ARM64_DMG_SHA256": "932690f181dfab8140238f7f18577dbd2d65d6b7be5dfd8c13e49e164ca0a1ac",
+      "global_install": false,
+      "GUI_acceptance": false,
+      "changed_required_capability": "Basic add/edit/enable/disable/remove now free including Claude Code and Codex; registry viewing free. Cross-client sync including these clients and Codex tool policy still Pro."
+    },
+    "cli": {
+      "tag": "mcpl-v0.1.0",
+      "archive_SHA256": "5ee824692567866f24d9d9b9008771fd57ec96702547ed959ca6ec30f09e4007",
+      "archive_bytes": 2944580,
+      "binary_SHA256": "e68146ef6046d643b208cffb01894c92c426aef955e0e5db3edf137a4c527bd0",
+      "binary_bytes": 7498624,
+      "codesign_strict": "valid",
+      "Developer_ID": "Yongwei Chen (268NNH9T4Z)",
+      "Gatekeeper_result": "Rejected: code valid but does not seem to be an app; no notarization acceptance inferred",
+      "no_Brew_formula": "Native mcpl formula refusal observed in previous resumed batch; no parallel global install"
+    },
+    "risk": {
+      "scanner": "Grype 0.121.0",
+      "database_built": "2026-10-19T06:39:15Z",
+      "db_auto_update": false,
+      "full_lock_packages": 668,
+      "full_lock_matches": [
+        {
+          "name": "glib",
+          "version": "0.18.5",
+          "id": "GHSA-wrw7-89jp-8q8g",
+          "severity": "Medium"
+        },
+        {
+          "name": "rand",
+          "version": "0.7.3",
+          "id": "GHSA-cq8v-f236-94qc",
+          "severity": "Low"
+        }
+      ],
+      "CLI_optional_Tauri_excluded_conservative_dependency_graph": 232,
+      "both_known_match_packages_absent_from_cli_graph": true,
+      "physical_binary_packages_identified": 0,
+      "physical_matches": 0,
+      "complete_compiled_dependency_safety": "Not established; zero identified packages cannot prove absence",
+      "no_dependency_install_build_vendor_patch": true
+    },
+    "native_journey": {
+      "archive_member": "journey-original.json",
+      "operations": 13,
+      "assertions": {
+        "complete_lifecycle_smaller_native_add": true,
+        "HOME_license_path_isolated": true,
+        "no_secret_server_GUI_model_execution": true,
+        "dry_run_byte_equal": true,
+        "conflict_no_mutation": true,
+        "sibling_preserved": true,
+        "disable_enable_remove_refusal_restore": true,
+        "paid_sync_refused_no_destination_created": true,
+        "add_json_documented_route_failed": true
+      }
+    },
+    "Codex_isolated_config_original": {
+      "archive_member": "Codex-fixture-original.json",
+      "original_command": "mcpl --json add policy -c codex --force -- /usr/bin/false after",
+      "exit": 0,
+      "disabled_server_tool_model_timeout_preserved": true,
+      "scope": "isolated CODEX_HOME; no Agent or server invocation"
+    },
+    "original_parser_failure": {
+      "archive_member": "failed-add-json-original.json",
+      "original_command": "mcpl --json --dry-run add-json probe <public-json> -c custom@<exact-public-file>",
+      "exit": 101,
+      "error": "clap_builder 4.6.7: Mismatch between definition and access of json; conflicting bool/String argument IDs",
+      "fixture_unchanged": true,
+      "smaller_supported_route_used": "original add command, not a local patch"
+    },
+    "upstream_issue": {
+      "URL": "https://github.com/milisp/mcp-linker/issues/98",
+      "state": "open",
+      "author": "HengYangDS",
+      "readback_verified": true,
+      "fix_or_merge": false
+    },
+    "MCPHub": {
+      "tag": "v1.1.7",
+      "revision": "09fc35b4b323497104627bf50bdbcf0d1dc43580",
+      "changed_capabilities": "Optional high-risk pattern guard, group instructions, metrics and settings pruning; not comprehensive consent or secret isolation",
+      "complete_environment_bytes": 1134,
+      "complete_validation_bytes": 821,
+      "required_boundary_unchanged": "Admin/ownerless children inherit process.env; ordinary owner uses empty source and cannot manage privileged local command servers",
+      "runtime_or_container_retrial": false
+    },
+    "complete_original_custody": {
+      "archive": "provenance/mcp-gateway-pilot-doctor/mcpl-010-native-originals-20261020.tar.gz",
+      "bytes": 218004,
+      "sha256": "3d1a71f718942b9b5eb01a93fe24c64a0d8258e85d4cfb71f6146ae24e818af6",
+      "files": [
+        {
+          "path": "Cargo.lock",
+          "bytes": 173768,
+          "sha256": "a607fe8a3dae454fd5a4cf7b6d15a2484d6e3169f823372e54f5a3ac4c4eab9d",
+          "mode": "0o644"
+        },
+        {
+          "path": "Cargo.toml",
+          "bytes": 709,
+          "sha256": "000be2f0cc7ab88482de96b62f4fc121d824370a735f492d41f606a625ecf249",
+          "mode": "0o644"
+        },
+        {
+          "path": "Codex-fixture-original.json",
+          "bytes": 1484,
+          "sha256": "ddfb59ed5f1a347fb06c6785c4af231356c3bb79f11d9436c3462119ef130a0c",
+          "mode": "0o644"
+        },
+        {
+          "path": "app-release.json",
+          "bytes": 37979,
+          "sha256": "3f0b8cde15e0b574a1f9c84ff96d866db35ab613cb7f5c3bd088b2f14554b332",
+          "mode": "0o644"
+        },
+        {
+          "path": "binary-grype.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": "0o644"
+        },
+        {
+          "path": "binary-syft.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": "0o644"
+        },
+        {
+          "path": "binary-syft.stdout",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": "0o644"
+        },
+        {
+          "path": "binary.grype.json",
+          "bytes": 5759,
+          "sha256": "fce06bd7d99ff388d80d9ddc5ab8610d3016871fec82168a90ce41c91566f7a7",
+          "mode": "0o644"
+        },
+        {
+          "path": "binary.sbom.json",
+          "bytes": 5936,
+          "sha256": "9b197e77577b83a5654772f1833bc8e8a8287ec3be58a4379ed821bbfa27be7f",
+          "mode": "0o644"
+        },
+        {
+          "path": "brew-cask.json",
+          "bytes": 2442,
+          "sha256": "d8f68063b59a383d07aa3bab08e7fbeb69aedc4089078d3367c9ab5e433884ea",
+          "mode": "0o644"
+        },
+        {
+          "path": "cli-release.json",
+          "bytes": 22310,
+          "sha256": "d21ad12f1632ef873732a598b833f67481ecec5975f17301e99439e26a9a2e71",
+          "mode": "0o644"
+        },
+        {
+          "path": "core-Cargo.toml",
+          "bytes": 1055,
+          "sha256": "5e5943666bd33629c4ccaf378a8d63930c4fe827d8ae60d25a27e0a64cb44aab",
+          "mode": "0o644"
+        },
+        {
+          "path": "failed-add-json-original.json",
+          "bytes": 934,
+          "sha256": "e5852e7370631a1ab973645f536bd63256a7ffbbec017344000a1ed3b0a2e25f",
+          "mode": "0o644"
+        },
+        {
+          "path": "grype.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": "0o644"
+        },
+        {
+          "path": "hub-release.json",
+          "bytes": 6520,
+          "sha256": "aff81ce62bf25b266645c9c907569a3b736680bc523d891d27726130a058baf0",
+          "mode": "0o644"
+        },
+        {
+          "path": "journey-original.json",
+          "bytes": 8244,
+          "sha256": "b41dada06517a11b1b02c27d8c9c278a59d0d6a07e45195e238f88c52642027a",
+          "mode": "0o644"
+        },
+        {
+          "path": "license.md",
+          "bytes": 7571,
+          "sha256": "0ccb11c07c609e7aa32bc16b999765d75c1eef0e0528bf93845b6a1c56c02792",
+          "mode": "0o644"
+        },
+        {
+          "path": "license.rs",
+          "bytes": 15711,
+          "sha256": "d37aa1c129323c00cd4ed19fee6380dab23fb2c7cccde85433606e1878cf0c6a",
+          "mode": "0o644"
+        },
+        {
+          "path": "lock.grype.json",
+          "bytes": 8338,
+          "sha256": "d51b6a64cfce236ee14da615ccc9aa004c06984d8e6e07cdc164ad1dca6bf8f7",
+          "mode": "0o644"
+        },
+        {
+          "path": "lock.sbom.json",
+          "bytes": 1167285,
+          "sha256": "08105d136c64d85653fe4303d3b0229613cd93fc88ff96acfa1173a0a5d49801",
+          "mode": "0o644"
+        },
+        {
+          "path": "main.rs",
+          "bytes": 32541,
+          "sha256": "37c4ed8ce32558e07c9c43fe4b1cc649fc2183fd9d55b7503447842de8f201dd",
+          "mode": "0o644"
+        },
+        {
+          "path": "mcpl-0.1.0-aarch64-apple-darwin/LICENSE",
+          "bytes": 34523,
+          "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+          "mode": "0o644"
+        },
+        {
+          "path": "mcpl-0.1.0-aarch64-apple-darwin/cli.md",
+          "bytes": 8260,
+          "sha256": "eb38e97d64eb3d55ef916b92fbd7ceb5e3f9f6fd338f40845f7f5d40c70def54",
+          "mode": "0o644"
+        },
+        {
+          "path": "serverConfigEnvironment.ts",
+          "bytes": 1134,
+          "sha256": "5d2d7fc3fa4e29c8cc682109cb4cddad02f1e08c7484957809be7e4d942b6441",
+          "mode": "0o644"
+        },
+        {
+          "path": "serverConfigValidation.ts",
+          "bytes": 821,
+          "sha256": "a205e2733545290502e55ae968aa00a73fa8aa5a09f03a0de1f135b35b3e2e3d",
+          "mode": "0o644"
+        },
+        {
+          "path": "syft.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": "0o644"
+        },
+        {
+          "path": "syft.stdout",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": "0o644"
+        },
+        {
+          "path": "target.rs",
+          "bytes": 16551,
+          "sha256": "cefe370951f5d68de8b008924c1477dc9d80f8880f3fc4f0b199680e346ca034",
+          "mode": "0o644"
+        }
+      ],
+      "all_complete_archive_file_hashes_readback_equal": true,
+      "consumer": "Root current MCP GUI decision and upstream issue98 failure reconstruction",
+      "release_condition": "Retain original failure and scan evidence through decision/upstream resolution; no digest-only custody"
+    },
+    "housekeeping": {
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/mcpl-010-native-20261020T0944Z",
+      "preimage_manifest": [
+        {
+          "path": "home/Library/Application Support/dev.milisp.mcplinker",
+          "kind": "dir",
+          "mode": "0o755",
+          "bytes": 64,
+          "sha256": null
+        },
+        {
+          "path": "home/Library/Application Support",
+          "kind": "dir",
+          "mode": "0o755",
+          "bytes": 96,
+          "sha256": null
+        },
+        {
+          "path": "home/Library",
+          "kind": "dir",
+          "mode": "0o755",
+          "bytes": 96,
+          "sha256": null
+        },
+        {
+          "path": "mcpl-0.1.0-aarch64-apple-darwin/mcpl",
+          "kind": "file",
+          "mode": "0o755",
+          "bytes": 7498624,
+          "sha256": "e68146ef6046d643b208cffb01894c92c426aef955e0e5db3edf137a4c527bd0"
+        },
+        {
+          "path": "mcpl-0.1.0-aarch64-apple-darwin/LICENSE",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 34523,
+          "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+        },
+        {
+          "path": "mcpl-0.1.0-aarch64-apple-darwin/cli.md",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 8260,
+          "sha256": "eb38e97d64eb3d55ef916b92fbd7ceb5e3f9f6fd338f40845f7f5d40c70def54"
+        },
+        {
+          "path": "codex-fixture/config.toml",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 225,
+          "sha256": "30b89aea7e6491f05c061975febf4950d3afcb1003cd0795037f5e0826f6ad24"
+        },
+        {
+          "path": "binary-grype.stderr",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "Codex-fixture-original.json",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 1484,
+          "sha256": "ddfb59ed5f1a347fb06c6785c4af231356c3bb79f11d9436c3462119ef130a0c"
+        },
+        {
+          "path": "home",
+          "kind": "dir",
+          "mode": "0o700",
+          "bytes": 96,
+          "sha256": null
+        },
+        {
+          "path": "Cargo.toml",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 709,
+          "sha256": "000be2f0cc7ab88482de96b62f4fc121d824370a735f492d41f606a625ecf249"
+        },
+        {
+          "path": "license.md",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 7571,
+          "sha256": "0ccb11c07c609e7aa32bc16b999765d75c1eef0e0528bf93845b6a1c56c02792"
+        },
+        {
+          "path": "syft.stderr",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "cleanup-preimage.json",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 6641,
+          "sha256": "7329e35aed392b847e1b7cce02ff074b1def978f1ace4bb9c58833ae85ed0648"
+        },
+        {
+          "path": "official-cli.tar.gz",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 2944580,
+          "sha256": "5ee824692567866f24d9d9b9008771fd57ec96702547ed959ca6ec30f09e4007"
+        },
+        {
+          "path": "grype.stderr",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "cli-release.json",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 22310,
+          "sha256": "d21ad12f1632ef873732a598b833f67481ecec5975f17301e99439e26a9a2e71"
+        },
+        {
+          "path": "app-release.json",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 37979,
+          "sha256": "3f0b8cde15e0b574a1f9c84ff96d866db35ab613cb7f5c3bd088b2f14554b332"
+        },
+        {
+          "path": "binary.grype.json",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 5759,
+          "sha256": "fce06bd7d99ff388d80d9ddc5ab8610d3016871fec82168a90ce41c91566f7a7"
+        },
+        {
+          "path": "Cargo.lock",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 173768,
+          "sha256": "a607fe8a3dae454fd5a4cf7b6d15a2484d6e3169f823372e54f5a3ac4c4eab9d"
+        },
+        {
+          "path": "core-Cargo.toml",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 1055,
+          "sha256": "5e5943666bd33629c4ccaf378a8d63930c4fe827d8ae60d25a27e0a64cb44aab"
+        },
+        {
+          "path": "brew-cask.json",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 2442,
+          "sha256": "d8f68063b59a383d07aa3bab08e7fbeb69aedc4089078d3367c9ab5e433884ea"
+        },
+        {
+          "path": "binary.sbom.json",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 5936,
+          "sha256": "9b197e77577b83a5654772f1833bc8e8a8287ec3be58a4379ed821bbfa27be7f"
+        },
+        {
+          "path": "syft.stdout",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "binary-syft.stderr",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "serverConfigEnvironment.ts",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 1134,
+          "sha256": "5d2d7fc3fa4e29c8cc682109cb4cddad02f1e08c7484957809be7e4d942b6441"
+        },
+        {
+          "path": "journey-original.json",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 8244,
+          "sha256": "b41dada06517a11b1b02c27d8c9c278a59d0d6a07e45195e238f88c52642027a"
+        },
+        {
+          "path": "lock.grype.json",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 8338,
+          "sha256": "d51b6a64cfce236ee14da615ccc9aa004c06984d8e6e07cdc164ad1dca6bf8f7"
+        },
+        {
+          "path": "public.json",
+          "kind": "file",
+          "mode": "0o600",
+          "bytes": 180,
+          "sha256": "7300a82ff09cd2a8a4d04499fe0b687787bd799d569176b0cb5d5f4f846982ff"
+        },
+        {
+          "path": "lock.sbom.json",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 1167285,
+          "sha256": "08105d136c64d85653fe4303d3b0229613cd93fc88ff96acfa1173a0a5d49801"
+        },
+        {
+          "path": "main.rs",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 32541,
+          "sha256": "37c4ed8ce32558e07c9c43fe4b1cc649fc2183fd9d55b7503447842de8f201dd"
+        },
+        {
+          "path": "serverConfigValidation.ts",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 821,
+          "sha256": "a205e2733545290502e55ae968aa00a73fa8aa5a09f03a0de1f135b35b3e2e3d"
+        },
+        {
+          "path": "mcpl-0.1.0-aarch64-apple-darwin",
+          "kind": "dir",
+          "mode": "0o755",
+          "bytes": 160,
+          "sha256": null
+        },
+        {
+          "path": "license.rs",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 15711,
+          "sha256": "d37aa1c129323c00cd4ed19fee6380dab23fb2c7cccde85433606e1878cf0c6a"
+        },
+        {
+          "path": "failed-add-json-original.json",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 934,
+          "sha256": "e5852e7370631a1ab973645f536bd63256a7ffbbec017344000a1ed3b0a2e25f"
+        },
+        {
+          "path": "target.rs",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 16551,
+          "sha256": "cefe370951f5d68de8b008924c1477dc9d80f8880f3fc4f0b199680e346ca034"
+        },
+        {
+          "path": "codex-fixture",
+          "kind": "dir",
+          "mode": "0o700",
+          "bytes": 96,
+          "sha256": null
+        },
+        {
+          "path": "hub-release.json",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 6520,
+          "sha256": "aff81ce62bf25b266645c9c907569a3b736680bc523d891d27726130a058baf0"
+        },
+        {
+          "path": "binary-syft.stdout",
+          "kind": "file",
+          "mode": "0o644",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "protected_live_app_absent": true,
+      "protected_live_account_state_absent": true,
+      "no_private_license_read": true,
+      "no_secret_server_model_GUI_execution": true,
+      "exact_cleanup": "PASS: all exact owned files/empty directories and parent absent after complete original archive readback; lsof shows no holders",
+      "owned_regular_bytes_removed": 12010125,
+      "remaining_trial_processes": 0,
+      "current_native_app_still_absent": true,
+      "current_native_license_state_still_absent": true
+    },
+    "decision": "MCP Linker 2.8.0 is the priority next GUI configuration-management pilot, not promoted primary; MCPHub1.1.7 remains conditional backup with its required secret-bearing local-server route unqualified; MCPorter/current clients remain operating owners",
+    "unproved": [
+      "GUI marketplace journey",
+      "actual configured Agent MCP task",
+      "same-running-connection withdrawal/restoration",
+      "argument consent",
+      "App risk/signature/rollback",
+      "all eight outcomes"
+    ],
+    "owner": "Root for candidate decision; existing MCP thread for native services and context-mode disk-I/O",
+    "next_action": "One closed official Brew App/no-foreground GUI qualification after App exact advisory/signature preflight; then same-connected public MCP task/withdraw/refuse/restore through original client. Do not retry unchanged add-json or existing context-mode disk-I/O.",
+    "review_date": "2026-10-21",
+    "whole_goal_complete": false,
+    "closure_deadline_adjustment": "Frozen batch0930–1000Z; source/download and diagnostic PoC completed0959Z. Post-diagnostic closeout deadlines were amended to1010Z, then1015Z, then1030Z while preserving originals and publishing. No further candidate trial after1010Z. Planning overrun is not goal completion."
   }
 }

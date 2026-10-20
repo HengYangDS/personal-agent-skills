@@ -55,6 +55,17 @@ controller, scheduler, vendor patch or blanket Skill formatter follows.
 
 ## Facts
 
+The [changed MCP Linker original pilot](agents-installed-2026-09-30.json#native_20261020_MCPLinker_280_free_management_CLI_010_original_PoC)
+qualifies the free basic-management CLI route in isolated public configuration.
+Its 13 native operations pass, with a separate Codex disabled-tool/model/timeout
+preservation check. The documented `add-json` route instead panics before writes;
+[official issue 98](https://github.com/milisp/mcp-linker/issues/98) is open.
+No App installation, server execution, model task, GUI, live takeover or
+warm-consumer withdrawal is proved. The complete original failure and scans
+remain in the linked evidence archive; the official binary remains redownloadable
+from its exact release and digest. MCPHub 1.1.7 retains the required administrator
+child-environment isolation gap despite its new optional argument-pattern guard.
+
 The [current-facts correction](agents-installed-2026-09-30.json#native_20261019_current_facts_and_next_action_owner_repair)
 replaces the stale machine-readable 4 October summary with original native
 262-ID/584-pair metadata, equal to the existing signed recovery map. The complete
@@ -1042,13 +1053,13 @@ comparisons and losing-candidate evidence remain in the
 Version observations live in [Facts](#facts); selected alternatives are not
 installed ready failover.
 
-| Role                         | Selected owner                                                                                    | Reason and unresolved boundary                                                                                                                                               |
-| ---------------------------- | ------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills primary               | [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager)                   | Native one-library, source/update, explicit Agent selection, GUI and marketplace. Parked GUI metadata, direct-edit overwrite and warm-consumer integration remain qualified. |
-| Skills backup                | [jiweiyeah/Skills-Manager 2.2.0](https://github.com/jiweiyeah/Skills-Manager/releases/tag/v2.2.0) | Original local-link/full-read/withdrawal candidate; broad adoption/selection, supported trust and complete takeover are not qualified.                                       |
-| MCP current operating owners | Original MCPorter plus affected services/clients                                                  | Preserve working native surfaces; unified GUI/catalog, identity/consent and complete warm lifecycle are not accepted.                                                        |
-| MCP conditional backup       | [samanhappy/mcphub 1.1.5](https://github.com/samanhappy/mcphub/releases/tag/v1.1.5)               | Broader GUI/marketplace candidate; required administrator/ownerless child-isolation and connected takeover remain unqualified.                                               |
-| MCP narrower GUI alternative | [MCP Linker 2.7.0](https://github.com/milisp/mcp-linker)                                          | Official registry/configuration GUI, with required paid-client coverage and actual-consumer lifecycle still unqualified. No purchase or installation.                        |
+| Role                         | Selected owner                                                                                    | Reason and unresolved boundary                                                                                                                                                         |
+| ---------------------------- | ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Skills primary               | [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager)                   | Native one-library, source/update, explicit Agent selection, GUI and marketplace. Parked GUI metadata, direct-edit overwrite and warm-consumer integration remain qualified.           |
+| Skills backup                | [jiweiyeah/Skills-Manager 2.2.0](https://github.com/jiweiyeah/Skills-Manager/releases/tag/v2.2.0) | Original local-link/full-read/withdrawal candidate; broad adoption/selection, supported trust and complete takeover are not qualified.                                                 |
+| MCP current operating owners | Original MCPorter plus affected services/clients                                                  | Preserve working native surfaces; unified GUI/catalog, identity/consent and complete warm lifecycle are not accepted.                                                                  |
+| MCP conditional backup       | [samanhappy/mcphub 1.1.7](https://github.com/samanhappy/mcphub/releases/tag/v1.1.7)               | Broader GUI/marketplace candidate; required administrator/ownerless child-isolation and connected takeover remain unqualified.                                                         |
+| MCP narrower GUI alternative | [MCP Linker 2.8.0](https://github.com/milisp/mcp-linker/releases/tag/v2.8.0)                      | Priority next GUI pilot: free basic management and isolated native CLI lifecycle pass; sync/tool-policy remain paid. GUI, live consent/lifecycle and App admission remain unqualified. |
 
 ToolHive, SkillsGate and Goose remain retired. Vercel skills complements
 source discovery/acquisition, not GUI management. SkillKit is not the selected
