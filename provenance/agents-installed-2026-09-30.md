@@ -888,6 +888,25 @@ does not authorize generation, runtime startup, historical reset or guard remova
 
 ### Remaining latest-stable maintenance
 
+[Original Mac guest UV local closeout](agents-installed-2026-09-30.json#native_20261020_MacGuest_UV_0133_original_consumer_local_closeout_acceptance)
+accepts original Homebrew 0.12.21 to 0.13.3 under the existing `parallels` owner.
+The two official Formula tests and fourteen distinct ordinary version reads pass.
+All twelve registration controls were restored before intranet loss; the three
+originally paused registrations stay paused. Root's one exact native read
+confirms all thirty current installation objects, eight released-path absences
+and ten unchanged Runner process rows. Fourteen publisher file bodies/modes
+match the accepted host bottle; the five original test files retain full archive
+custody. The offline fixture uses system Python 3.9.6, not an accepted guest
+Python 3.12 journey. Complete source CI, compiled security and current remote
+controls after network loss remain unproved. No upgrade or test is replayed.
+
+The human's 20 October network instruction now selects local closeout first:
+stop GitLab-dependent reads, writes and retries until intranet access returns.
+GitLab publication/synchronization/hosted CI remain unfinished; GitHub is a
+separate boundary. Do not change VPN, credentials or peers. The original MCP
+owner confirms that the documented refresh method still lacks a supported
+current-host entry; no repeated GUI or failed-index attempt follows.
+
 [UV 0.13.3 native task and released-housekeeping acceptance](agents-installed-2026-09-30.json#native_20261020_UV_0133_original_task_and_released_housekeeping_acceptance)
 qualifies Fleet's original Homebrew upgrade, offline Python 3.12.15 environment
 creation and empty-package read. Root verifies all 26 current keg objects,
