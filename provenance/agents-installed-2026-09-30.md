@@ -450,6 +450,33 @@ five readiness gaps remain. Root neither reruns gates nor deletes foreign
 originals. Existing DDWG custody remains bound to actual migration and native
 transfer before retirement, with review on 21 October.
 
+[Duplicate OpenSpec supply retirement](agents-installed-2026-09-30.json#native_20261020_DDWG_OpenSpec_duplicate_supply_retirement_and_native_custody_acceptance)
+accepts signed `2c4e38ef` and its unused-import correction `80d52d71`.
+The repository's duplicate OpenSpec dependency and generic apply test are
+removed: 52 dependency records disappear, from 115 to 63, with no added or
+changed retained dependency records. Five source paths change with four
+additions and 907 deletions; department-specific task and practice checks stay.
+
+The original installed ETHOS-supplied OpenSpec apply reads all 73 tasks,
+with every native ID, status, line and complete source description preserved.
+Only native row 51 gains the truthful retirement explanation; 18 tasks remain
+open. Nine explicit source-bound host gates pass, including 281 tests, 96
+formatter inputs, 36 lint files and eight strict OpenSpec items. Root reads
+the complete 117-member behavior artifact, 1,613 journal events and all 113
+raw coverage hashes. The first unused-import failure remains preserved.
+
+ETHOS's original custody query resolves `dee5a856` from the ETHOS set,
+not DDWG's set: all 21 bindings and 15 unique original objects pass full
+size/hash readback. The final nine-gate result is a separate retained producer
+original, not a member of that earlier custody. The current-lock scan records
+62 identities and zero raw findings; its complete lock matches the committed
+source. Neither result guarantees universal compiled safety. No repository
+Attestation or formal landing is inferred; `main`, `dev` and `candidate/dev`
+remain `aaeac49c`. Shared Vale, literal links, configuration/supply/hosted CI,
+warm consumers and the separate portable root-swap finding remain open.
+Existing custodians retain unique failures and recovery through actual
+migration; Root copies no bulk, reruns no gate and releases no foreign state.
+
 The shared links trial is not qualified: native selection expects three files,
 but Lychee omits the valid literal name `selected [literal]*.md`. Its provider
 correctly refuses unproved input coverage. DDWG keeps its current link checker
@@ -671,6 +698,18 @@ archive. Both released stage paths are currently absent; their reported
 133,305,388 logical bytes are not measured physical reclamation.
 Archive custody is not an executed rollback. Natural Skills/hooks, retained
 Team operation and warm plugin refresh remain unfinished with existing owners.
+
+[Original OMX production resolution](agents-installed-2026-09-30.json#native_20261020_OMX_02124_production_resolution_scope_acceptance)
+compares the complete installed package-local `npm ls --all --omit=dev` output
+with the exact previously audited lock. All 187 versioned dependency nodes,
+covering 108 unique dependency names, match that lock's name/version sets;
+109 includes the root package. Native problems and stderr are empty.
+Twenty-two unversioned optional placeholders do not prove installed versions.
+The earlier filtered global root and absent source-dev packages are not
+transitive production evidence or runtime failures. This closes resolution
+consistency, not per-dependency file parity, universal security or an executed
+rollback. The post-archive production output remains its own registered
+original, not a member of the earlier archive. No install or audit is replayed.
 
 Unknown Node holders/native cleanup coupling retain
 simdutf 9.3.0/9.3.1. OMP advisor/workflow compatibility, actual CLI/IDE/Agent use,
