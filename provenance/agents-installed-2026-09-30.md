@@ -882,9 +882,10 @@ successful task is repeated.
 
 Sogou 625a to 625b requires its original manual installer and immediate real
 Chinese-input acceptance, preserving the working IME.
-The earlier OMX 0.21.21 missing-assets hold is historical. Original npm is
-now 0.21.24; the selected Codex plugin remains 0.21.18 after a reverted native
-plugin upgrade. The [complete native candidate and rollback](agents-installed-2026-09-30.json#native_20261020_OMX_original_plugin_cache_preservation_refusal_and_rollback)
+The earlier OMX 0.21.21 missing-assets hold and the following early-20-October
+0.21.18/0.21.24 transition are historical. Current original npm is 0.21.25 and
+the retained selected-plugin manifest is 0.21.24, as independently qualified in
+[Facts](#facts). The earlier [complete native candidate and rollback](agents-installed-2026-09-30.json#native_20261020_OMX_original_plugin_cache_preservation_refusal_and_rollback)
 qualify same-ID isolated upgrade/rollback, 30 full reads, 30 withdrawal refusals
 and 30 restored reads on one connection. Only the descriptor version differs;
 all 29 Skill, Hook and other files are unchanged. Live original `plugin add`
@@ -901,7 +902,7 @@ ChatGPT remains protected. Archify's official full 3.2.0 live cutover and native
 backup are accepted in the first outcome; warm refresh is separate.
 
 [Original OMX 0.21.24 CLI and preserved warm plugin](agents-installed-2026-09-30.json#native_20261020_OMX_02124_official_CLI_and_preserved_warm_plugin_acceptance)
-accepts Fleet's separate official CLI update through its existing global npm
+records the preceding dated official CLI update through its existing global npm
 owner, not a Codex plugin refresh. Root independently compares all 3,792
 published files and executable modes to the registry-integrity-qualified
 tarball. The actual ARM64 native runtime's full digest matches, and original
