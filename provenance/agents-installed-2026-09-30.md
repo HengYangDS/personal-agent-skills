@@ -207,8 +207,42 @@ Complete native outputs match semantically, not serialized JSON byte-for-byte.
 The original public logs, terminal process and exact scratch absence are verified.
 This checks rendered input, not forced pre-provider enforcement or answer quality.
 The installed convergence recipe remains unchanged and its candidate held.
-Fresh independently frozen cases and an admitted causal hypothesis are required
-before another comparison. Do not force a Skill or change its model/policy.
+The subsequent finite frozen-case result below closes this admitted comparison
+without promoting the candidate. A materially changed causal hypothesis and
+independent unexposed cases are required before reopening; do not force a Skill
+or change its model/policy.
+
+[Finite four-case comparison and exact sample closeout](agents-installed-2026-09-30.json#native_20261020_finite_four_atomic_comparison_no_promotion_and_exact_cleanup_acceptance)
+now accepts the two actual model calls after complete-input preflight, not a
+new native Skill trigger or improvement claim. Original Claude Code 2.1.304
+uses the same `claude-opus-5-5`/low with tools, MCP, Slash and persistence
+disabled, ninety seconds and USD 0.25 per arm. Both original terminal streams,
+answers and full inputs are frozen before the sealed expectation is opened.
+Both arms give all four correct semantic rows. The baseline wraps JSON in a
+Markdown fence and fails strict whole-answer JSON; its disclosed fence removal
+is confined to per-row semantic scoring, not a repair of the original answer.
+The candidate passes full JSON but does not improve correctness and reports
+USD 0.049316 versus 0.048151, despite 8.171 versus 9.716 seconds.
+Native Promptfoo echo scoring records nine passes, one intended format failure,
+zero errors and no grader calls. The two-arm preflight passes completely;
+native defaults and JSON-variable serialization differ, not the recipe,
+operation roles, observations or assertion meaning.
+
+The source recipe remains unchanged and candidate unpromoted under the
+predeclared rule; do not tune or rerun these now-exposed cases. Four independently
+authored samples are not candidate-blind: the author had read both recipes,
+and the two formatting cases share one producer. Fixed order and one call
+per arm do not prove general cost, latency or self-improvement.
+Root fully reads all 29 comparison originals and the transferred three exact
+sample files plus eight unique selected members from the three source ZIPs.
+Every member mode/body/hash and the sealed expectation match; the original
+source ZIPs and all prior controls remain unchanged.
+After the existing consumer releases these samples, Root removes only the
+three same-inode/mode/hash-qualified files and their empty ignored directory.
+The exact directory is absent, its parent and sibling identity/modes/owners
+are preserved, and both full archives remain with the original harness owner.
+No model call, Skill change, extra controller or foreign cleanup was performed
+by Root. The comparison is closed without claiming the whole goal achieved.
 
 `codex-thread-messaging` retains ID
 `94e457b1-186e-4059-a6c5-6876ad1891d7`, Claude Code only, with
