@@ -32411,5 +32411,226 @@
     "next_action": "Await already-issued exact GUI boundary decision without repeated questions; admit one original quiet GUI/catalog journey only if approved. Accept changed owner delivery, not unchanged test replay. Preserve full same-running-client lifecycle requirement.",
     "review_date": "2026-10-21",
     "whole_goal_complete": false
+  },
+  "native_20261020_context_mode_original_active_WAL_deletion_reproduction": {
+    "record_type": "Official installed context-mode active WAL cleanup defect reproduced; no production repair or deletion actor attribution",
+    "at_utc": "2026-10-20T11:18:16.612280+00:00",
+    "source_preimage_HEAD": "ad79bee0b1adcef1f21c1a49fc66f0d987083689",
+    "native_source": {
+      "package": "context-mode",
+      "version": "1.0.169",
+      "repository": "https://github.com/mksglu/context-mode",
+      "official_registry_url": "https://registry.npmjs.org/context-mode/1.0.169",
+      "official_tar_url": "https://registry.npmjs.org/context-mode/-/context-mode-1.0.169.tgz",
+      "integrity": "sha512-94JIaFuLjF9SO2BsGTrbGtyT44K95+9OC8BdbaL/UT76xOkanJLfUR5CzmNw+GELXZQqH4nBrKg9wjBnSFkVnQ==",
+      "complete_release_integrity": true,
+      "five_official_installed_source_bodies_equal": true,
+      "source_objects": [
+        {
+          "path": "package.json",
+          "sha256": "f0a96c5affd66f5334f2f4cd5a1270e65018a0b83317b4e752cd6f60cdba8680",
+          "bytes": 5495,
+          "official_installed_full_bytes_equal": true
+        },
+        {
+          "path": "build/store.js",
+          "sha256": "c00a7014bcd7dadd9aee2586975b4cee915f4ceae923104c048610ca6a9fdd05",
+          "bytes": 74096,
+          "official_installed_full_bytes_equal": true
+        },
+        {
+          "path": "build/db-base.js",
+          "sha256": "1f02ca5c499661f9458374fa33627ab6be661fe2a7911fd4548eea8fc76b9452",
+          "bytes": 24401,
+          "official_installed_full_bytes_equal": true
+        },
+        {
+          "path": "build/store-directory.js",
+          "sha256": "8b6842b74a2797df41233617ac0861ac9e36f5f13a8abd203c0948c03649f821",
+          "bytes": 8730,
+          "official_installed_full_bytes_equal": true
+        },
+        {
+          "path": "build/server.js",
+          "sha256": "e7162fe44bc899b6a8582864b47d3e00e5f84fa3098022226a5725b3822709ec",
+          "bytes": 229512,
+          "official_installed_full_bytes_equal": true
+        }
+      ],
+      "original_cleanup_entry": "build/store.js:180-218 cleanupStaleContentDBs",
+      "original_server_call": "build/server.js:656 invokes cleanup after opening ContentStore; legacyDir call at661; no invocation against production state"
+    },
+    "frozen_test_contract": {
+      "consumer": "Original installed ContentStore, cleanupStaleContentDBs and Bun1.4.3",
+      "actor": "Exact owned Bun PID46070, remains live throughout both operations",
+      "input": "Two isolated public-only FTS5 databases; fresh-WAL control versus same open owner and WAL mtime two hours old",
+      "effect": "Native index/search and cleanup only in exact stage",
+      "expected_positive": "Fresh live WAL preserved, next original index succeeds",
+      "defect_characterization": "Old active WAL causes native cleanup deletion and subsequent native disk-I/O error; expected application contract would preserve active consumers",
+      "deadline_seconds": 20,
+      "exit": 0,
+      "stdout_complete": true,
+      "stderr_empty": true,
+      "no_private_index_or_server_or_hook_or_config_access": true
+    },
+    "native_result": {
+      "package": "context-mode",
+      "version": "1.0.169",
+      "runtime": "Bun 1.4.3",
+      "results": [
+        {
+          "case": "fresh WAL with live same-process store",
+          "liveOwnerPID": 46070,
+          "before": {
+            "db": true,
+            "wal": true,
+            "shm": true,
+            "walBytes": 135992
+          },
+          "cleaned": 0,
+          "after": {
+            "db": true,
+            "wal": true,
+            "shm": true
+          },
+          "subsequentWrite": {
+            "success": true,
+            "totalChunks": 1
+          }
+        },
+        {
+          "case": "two-hour-old WAL with live same-process store",
+          "liveOwnerPID": 46070,
+          "before": {
+            "db": true,
+            "wal": true,
+            "shm": true,
+            "walBytes": 135992
+          },
+          "cleaned": 1,
+          "after": {
+            "db": false,
+            "wal": false,
+            "shm": false
+          },
+          "subsequentWrite": {
+            "success": false,
+            "error": "disk I/O error"
+          }
+        }
+      ],
+      "allFixtureDatabasesAbsent": true,
+      "scope": "Official installed functions, isolated public fixture only; not attribution of the real deleted index actor or a production repair."
+    },
+    "interpretation": "A supported reconnection may trigger the original startup cleanup branch and repeat deletion. Reconnection alone cannot establish recurrence repair. Isolated original-function evidence does not establish which actor unlinked the real database or current connected-tool recovery.",
+    "official_reporting": {
+      "full_name": "mksglu/context-mode",
+      "html_url": "https://github.com/mksglu/context-mode",
+      "has_issues": false,
+      "has_discussions": false,
+      "default_branch": "main",
+      "archived": false
+    },
+    "official_issue_filed": false,
+    "reporting_limit": "Official repository disables Issues and Discussions; no alternate publisher, fork, PR patch, or bypass is used. Complete public reproducer is retained for the existing owner/upstream intake.",
+    "MCP_peer_reference": {
+      "path": "/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/native-store-lifecycle-refinement-20261020T1101Z.json",
+      "scope": "Changed original source finding independently reproduced here, not adoption of private/runtime claims"
+    },
+    "complete_original_custody": {
+      "archive": "provenance/mcp-gateway-pilot-doctor/context-mode-10169-active-WAL-originals-20261020.tar.gz",
+      "bytes": 102745,
+      "sha256": "56d945155f7a95ac4f2a260a07963e7a5b8ae874764a318905f4b626c0b3572f",
+      "objects": [
+        {
+          "path": "LICENSE",
+          "bytes": 3840,
+          "mode": "0o644",
+          "sha256": "92f11a867c41c9e575ccb978ff205ae2011c244a14aa3c576e914e537105caa0"
+        },
+        {
+          "path": "active-wal-repro.mjs",
+          "bytes": 2465,
+          "mode": "0o644",
+          "sha256": "e3607a702fb637abb0395795506f50249e14cf770f79d3ee5a1cffc553256d73"
+        },
+        {
+          "path": "db-base.js",
+          "bytes": 24401,
+          "mode": "0o644",
+          "sha256": "1f02ca5c499661f9458374fa33627ab6be661fe2a7911fd4548eea8fc76b9452"
+        },
+        {
+          "path": "native-repro.stderr",
+          "bytes": 0,
+          "mode": "0o644",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "native-repro.stdout",
+          "bytes": 1116,
+          "mode": "0o644",
+          "sha256": "351436e1ce6c3eba4a0d503e12e164691b5ebe6e24f99ae6375d6aec62e52128"
+        },
+        {
+          "path": "official-registry.json",
+          "bytes": 5467,
+          "mode": "0o644",
+          "sha256": "295cc412a9689e7733b7c83edca857d987dff4d44712c2da120e871caff745d3"
+        },
+        {
+          "path": "package.json",
+          "bytes": 5495,
+          "mode": "0o644",
+          "sha256": "f0a96c5affd66f5334f2f4cd5a1270e65018a0b83317b4e752cd6f60cdba8680"
+        },
+        {
+          "path": "server.js",
+          "bytes": 229512,
+          "mode": "0o644",
+          "sha256": "e7162fe44bc899b6a8582864b47d3e00e5f84fa3098022226a5725b3822709ec"
+        },
+        {
+          "path": "source-parity-original.json",
+          "bytes": 1175,
+          "mode": "0o644",
+          "sha256": "a5affd55f09769df8b870b46c5c49dc490959ee8ad08b7f5f592ccd93fdbe94e"
+        },
+        {
+          "path": "store-directory.js",
+          "bytes": 8730,
+          "mode": "0o644",
+          "sha256": "8b6842b74a2797df41233617ac0861ac9e36f5f13a8abd203c0948c03649f821"
+        },
+        {
+          "path": "store.js",
+          "bytes": 74096,
+          "mode": "0o644",
+          "sha256": "c00a7014bcd7dadd9aee2586975b4cee915f4ceae923104c048610ca6a9fdd05"
+        },
+        {
+          "path": "upstream-reporting-metadata.json",
+          "bytes": 197,
+          "mode": "0o644",
+          "sha256": "b6ddb973525afdfa2b04e6261324ae5db5867654986d3240303c34c48704a7b4"
+        }
+      ],
+      "all_complete_bytes_modes_readback_equal": true,
+      "consumer": "Root defect decision and existing MCP native-service recovery owner; upstream reproducibility",
+      "release_condition": "Retain required reproduced failure and source identity through native fix/upgrade acceptance."
+    },
+    "housekeeping": {
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/context-mode-active-WAL-20261020T1112Z",
+      "stage_and_both_fixture_dirs_absent": true,
+      "owned_Bun_PID_absent": true,
+      "no_stage_holders": true,
+      "regular_bytes_removed": 1523381,
+      "official_release_redownloadable_by_integrity": true,
+      "no_foreign_or_shared_service_touched": true
+    },
+    "owner": "Existing MCP task owns original connection/recovery; Root publishes this isolated source-qualified failure only",
+    "next_action": "Qualify a supported original connection replacement that preserves active stores, or await a native upstream cleanup remedy. Verify original exact-file output plus formerly failing automatic index/search; do not SIGTERM a shared child, reset a DB, patch source or retry unchanged large output.",
+    "review_date": "2026-10-21",
+    "whole_goal_complete": false
   }
 }

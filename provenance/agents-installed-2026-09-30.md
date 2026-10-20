@@ -55,6 +55,20 @@ controller, scheduler, vendor patch or blanket Skill formatter follows.
 
 ## Facts
 
+The [original context-mode active-WAL reproduction](agents-installed-2026-09-30.json#native_20261020_context_mode_original_active_WAL_deletion_reproduction)
+now proves one causal failure in unchanged official 1.0.169. Full npm release
+integrity and five installed source bodies match. In isolated public-only data,
+the same live Bun process opens/indexes/searches a ContentStore. Fresh WAL cleanup
+preserves all three files and the next write succeeds. With only WAL mtime set
+two hours old, original `cleanupStaleContentDBs` deletes the open database,
+WAL and SHM; the next original index reports `disk I/O error`.
+The server calls that cleanup after opening a store. This changes the native
+replacement safety prerequisite, not the real deletion actor's attribution.
+No live index, connection, hook, configuration or vendor source is changed.
+The official repository disables Issues and Discussions; no issue was filed.
+Complete originals and reproducer remain archived; both fixture directories,
+owned Bun PID and exact stage are absent after readback and holder checks.
+
 The [original App preflight and DDWG acceptance](agents-installed-2026-09-30.json#native_20261020_MCPLinker_280_App_original_preflight_and_DDWG_Taplo_acceptance)
 qualifies MCP Linker 2.8.0's exact official Homebrew download, strict signature
 and notarized Gatekeeper acceptance. Production frontend advisory queries have
@@ -356,6 +370,11 @@ all-client health or Hermes model use. Do not replay accepted calls.
 Original context-mode is installed and used here for public structured
 derivation; its native lifecycle pilot is accepted. Automatic all-project use,
 Hermes integration, current-user withdrawal and model savings remain unproved.
+The MCP owner's original automatic-indexing failure remains unresolved.
+Root's isolated active-WAL reproduction above shows why reconnect alone is not
+recurrence repair: qualify a supported native replacement that preserves active
+stores, then test the original file-analysis and formerly failing index/search
+paths. The official report intake is unavailable; retained evidence is not a fix.
 RepoWise's same-Codex-connection platform read and native omission expansion
 accept the declared recovered paths/sites, not exhaustive semantic coverage.
 Partial-clone history, 16,000-character embedding clips, missing onboarding
