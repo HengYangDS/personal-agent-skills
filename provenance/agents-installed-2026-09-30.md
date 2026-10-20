@@ -332,8 +332,20 @@ DDWG signed `767408bb` now binds maintenance check/fix to installed ETHOS.
 Root read and preserved complete original drift detection, stale-HEAD refusal,
 one-file repair, passing check and unchanged second repair, plus final checks.
 This is accepted actual entry consumption, not full migration or formal delivery.
-The new-HEAD repository proof retains six supply/offline configuration, pipeline,
-bootstrap and inline-Shell gaps. Do not weaken them to admit the format slice.
+[Signed DDWG bootstrap and native policy evidence](agents-installed-2026-09-30.json#native_20261020_DDWG_bootstrap_and_Markdown_policy_native_disposition)
+accepts changed `96bb89cc` locked-Mise Node/npm warm preparation, complete
+26-object native custody and the exact new-HEAD proof. Only the bootstrap gap
+disappears; five supply/offline configuration, pipeline and inline-Shell gaps
+remain. Cold/offline supply, whole replacement and formal publication are unproved.
+
+Five original formatter/linter/outline cases show that MD033/MD036 differences
+come from selected policy, not parser versions. Official MD033 is an optional
+pure-Markdown restriction; MD036 is a single-line emphasis heuristic with a
+punctuation exception that also rejects ordinary emphasis. Prettier preserves these valid paragraphs; only real
+Markdown headings enter the native outline. ETHOS must decide the shared policy
+while preserving actual template/media obligations. DDWG retains the predecessor
+lint until the installed replacement meets those obligations. No local policy
+increment, broader negative-case catalog or quality weakening follows.
 
 The [earlier binding and projection custody](agents-installed-2026-09-30.json#native_20261020_ETHOS_changed_projection_custody_and_installed_risk_acceptance)
 retains `5567b2e1`/`156ddd0a` as dated identities, not current health. Its seven
