@@ -508,6 +508,13 @@ files are absent from its source bindings. These concrete gaps hold only
 prose replacement; DDWG retains its current consumer while the existing ETHOS
 owner repairs F10 and configuration binding.
 
+The severity interpretation is narrower than that observation: native
+`diagnostic_gaps_for` promotes warnings and errors, not notes merely because
+stdout is nonempty. The quality contract requires unapproved warnings to fail;
+it does not declare every suggestion a failure. Preserve the suggestion result
+without counting it as a third proved defect. Effective suppression and missing
+policy bindings still require repair under the existing owner.
+
 Native member `7c8080d8` preserves five objects and 54,821 complete bytes;
 UNKNOWN and `mints_authority=false` mean custody, not migration approval.
 Its `source_commit` belongs to ETHOS, not the DDWG corpus. Later signed
