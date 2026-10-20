@@ -432,11 +432,37 @@ Exact old trust/history/supply paths, branches and registrations are absent;
 retain their transferred inputs, RED tests and failures. Do not recreate them
 or request work on retired lanes.
 
+[Actual Proxy console selection, closeout and both-peer publication](agents-installed-2026-09-30.json#native_20261020_Proxy_actual_console_closeout_and_both_peer_publication_acceptance)
+now accepts the previously blocked F3 increment, not only a helper or preview.
+The actual Proxy common-dir selects runtime `2a682982` from accepted ETHOS
+source `846b529ac`; its original complete 13,656-entry type/mode/content/link
+inventory validation and native status pass. Four complete original effect
+receipts show accepted `dev`/`main` moving from `042e1f02` to signed
+`5aa6acef`, both declared peers published and the absorbed proposal retired.
+Fresh original Git reads independently confirm GitHub and GitLab `dev`/`main`
+at that object and no remote proposal refs. The earlier all-equal local
+snapshot is not current: `candidate/dev` has advanced to `92204ece`.
+Root executed no installation, closeout, proof, publication or retirement.
+The raw-byte manifest comparison was a caller error: native entry digests include
+type and permissions, plus file bytes or the relative symlink target; the original
+validator, not an invented SHA rule, qualifies the complete immutable inventory.
+The first GitLab query discarded its configured helper and refused without a
+prompt; its exact existing GLab helper subsequently succeeds without persistent
+configuration changes. No product or credential failure is inferred.
+The native effect's external independent-verification mode remains disabled;
+Root's readback is independent acceptance, not a newly minted product proof.
+Wider Proxy obligations, current candidate delivery, full hosted/release planes,
+Windows safe reads, loose-list semantics and shared Vale remain unfinished.
+The original adopter writer retains all unique success/failure and rollback
+material through its existing native transfer and retirement; review 21 October.
+No foreign original or newly active work is released by this acceptance.
+
 The existing native tasks still require installed-product `4.5.2` development-only
 refusal and remaining public-consumer selection; `11.4.1` Vale equivalence;
-`11.4.2` hosted entry/supply; `11.9.2.5–7` binding/named identity/predecessor
-preview; `11.3.4.1` audit renewal; and portable CLI installation, upgrade, rollback
-and actual migration. Hosted `11.3.6` stays unchecked until GitLab verifies the
+`11.4.2` hosted entry/supply; remaining `11.9.2.5–7` public binding/identity/
+predecessor coverage beyond the accepted actual Proxy increment; `11.3.4.1`
+audit renewal; and remaining portable CLI installation, upgrade and rollback
+qualification. Hosted `11.3.6` stays unchecked until GitLab verifies the
 rebound image inputs. Formatter-error propagation and declared-peer Changelog
 navigation remain open; the dated DDWG Markdownlint mismatch is superseded only
 by the qualified source-bound replacement above.
