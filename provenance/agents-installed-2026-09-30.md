@@ -55,6 +55,21 @@ controller, scheduler, vendor patch or blanket Skill formatter follows.
 
 ## Facts
 
+The [DDWG committed-link replacement](agents-installed-2026-09-30.json#native_20261020_DDWG_committed_link_retirement_and_candidate_scope_gap)
+accepts signed `6a88fc0` only for its demonstrated source scope. Twelve files
+change, retiring 426 net lines of duplicate local link code and generic tests.
+Both native floors contain one shared link provider. Eleven installed host
+checks and 270 tests pass; seven same-committed-input predecessor/installed
+cases agree. A full-graph bad fragment exits one, blocks the link gate and
+dependent behavior/integrity checks, and leaves source bytes and HEAD unchanged.
+Root reads the complete originals and 7,078,922-byte native artifact; both
+fixture directories are absent. All 73 task identities/status/nesting stay.
+The unchanged specification still requires non-ignored candidate source, but
+the new procedure qualifies committed links only. That remaining semantic
+gap is handed to the existing DDWG/ETHOS owner; no spec narrowing, duplicate
+checker restoration or whole-contract acceptance follows. Original custody
+and foreign recovery remain with that active writer, not released by Root.
+
 The [original context-mode active-WAL reproduction](agents-installed-2026-09-30.json#native_20261020_context_mode_original_active_WAL_deletion_reproduction)
 now proves one causal failure in unchanged official 1.0.169. Full npm release
 integrity and five installed source bodies match. In isolated public-only data,
@@ -670,6 +685,10 @@ actual owner acceptance; passing current predecessor checks do not prove replace
 
 The ETHOS coordinator, admitted `20261019-adopter-admission` lane and supply
 owner deliver these tasks through their original contracts.
+The latest native link increment above preserves bad-fragment refusal on
+committed source, not the existing working/candidate-source link requirement.
+DDWG remains responsible for resolving that exact selection boundary through
+the shared owner and native custody. Full shared-floor completion stays open.
 Root accepts changed complete public originals once and changes a Skill reference
 only if actually required. Preserve foreign detached Claude work, installed
 predecessors and native custody. No ETHOS source/config write, full proof replay,
