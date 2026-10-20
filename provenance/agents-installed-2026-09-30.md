@@ -533,6 +533,22 @@ retains the DDWG owner's failed wrong-set query and its resolved ETHOS scope.
 Absence in DDWG's set is not lost ETHOS custody. DDWG owns any exact released
 transport-control cleanup; Root does not delete its originals or controls.
 
+[Changed DDWG severity source and released-control custody](agents-installed-2026-09-30.json#native_20261020_DDWG_severity_source_custody_and_released_control_acceptance)
+accepts signed `60650da`: task `2.33` retains all native diagnostics, blocks
+under native severity and identifies ETHOS custody. All 73 task markers,
+states and nesting remain, with 55 checked and 18 open. The exact native ETHOS
+query resolves the five complete originals; all 54,821 bytes still match custody.
+Seven released transport-control paths are absent; the owner reports 20,726
+logical bytes removed and 16,722 siblings preserved. Root verifies absence and
+original equality, not an independently reconstructed sibling preimage map.
+The candidate's later 36-file prose, 96-file format, eight strict-item and
+29-reading-test successes are owner-reported only: complete new gate originals
+were not located, and the oversized native thread read refused twice.
+The explicit task-format route remains blocked on another-owner input.
+No gate is replayed or prose replacement/formal landing inferred. Existing
+suppression, configuration/cache, CI and five readiness gaps remain with
+ETHOS/DDWG; review changed supported delivery on 21 October.
+
 The shared links trial is not qualified: native selection expects three files,
 but Lychee omits the valid literal name `selected [literal]*.md`. Its provider
 correctly refuses unproved input coverage. DDWG keeps its current link checker
@@ -679,6 +695,20 @@ formula-test acceptance is not claimed. Both official locks retain the same
 compiled-Mac reachability is unproved. The 122 private tool metadata bindings
 are Fleet-proved, not independently read here. No upgrade or successful task is
 replayed; installed UV currency does not prove retained MCP process refresh.
+
+[Orca official installation and exact housekeeping](agents-installed-2026-09-30.json#native_20261020_Orca_14232_original_installation_and_housekeeping_acceptance)
+accepts Fleet's original Homebrew `stablyai/orca/orca` transition from
+1.4.230 to stable 1.4.232. All 7,644 installed objects match the full official
+candidate's bytes, modes and link targets; original signature and Gatekeeper
+results pass. Four complete native SBOM/physical scans have zero matches under
+the same full database binding, not exhaustive compiled-safety proof.
+Six exact released recovery/cache/mount paths are absent; the owner reports
+578,313,425 logical bytes removed, with physical reclamation unmeasured.
+The first Brew refusal came from its own read-only mount; old source and failed
+streams remain, and a changed-input retry succeeded. The released predecessor
+archive is not current rollback material. The 704 private-state metadata entries
+are Fleet-proved only. GUI/model use and native runtime rollback remain unproved;
+Root does not repeat installation, scans or launch the App.
 
 The [six-product acceptance](agents-installed-2026-09-30.json#native_20261020_six_stable_owner_consumers_and_housekeeping_acceptance)
 and [four-product acceptance](agents-installed-2026-09-30.json#native_20261019_four_tools_changed_acceptance_and_inventory_capture_closeout)
