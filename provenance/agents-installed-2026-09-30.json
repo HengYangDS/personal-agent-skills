@@ -28615,7 +28615,17 @@
       "foreign_DDWG_work_and_native_custody": "Preserve; no own cleanup authority",
       "parent_inode": 3213813393,
       "stage_dev": 16777230,
-      "stage_inode": 3710114333
+      "stage_inode": 3710114333,
+      "actual_cleanup": {
+        "at_utc": "2026-10-20T00:36:09.790036+00:00",
+        "after_full_signed_remote_readback": "093fcd5c52442f04114a3e512901a7505cac384c",
+        "regular_files_removed": 13,
+        "bytes_removed": 29018,
+        "exact_stage_absent": true,
+        "parent_and_siblings_identities_preserved": true,
+        "foreign_DDWG_and_custody_untouched": true,
+        "holders": "Original lsof +D exited1 with empty stdout/stderr"
+      }
     },
     "next_action": "Native owner disposition and actual DDWG check-chain replacement, complete changed Fleet receipts; do not repeat unchanged bootstrap/36-corpus/five-case trials or claim full goal complete",
     "whole_goal_complete": false,
@@ -28631,8 +28641,15 @@
       "publisher_sources_or_deployments_changed": false
     },
     "publication": {
-      "status": "pending signed publication and complete remote readback",
-      "release_scope": "exact four changed source paths; no history rewrite"
+      "content_commit": "093fcd5c52442f04114a3e512901a7505cac384c",
+      "github_main_equal": true,
+      "github_signature_reason": "valid",
+      "complete_tree_entries": 6317,
+      "all_remote_modes_types_SHAs_equal": true,
+      "complete_affected_blobs_equal": 4,
+      "archive_complete_bytes_equal": true,
+      "archive_SHA256": "044f455b36fc58c0745bcba8037e6720592c106377ef1fa716d866df410f3fb9",
+      "closeout_record": "This receipt adds observed exact cleanup; its final signed publication is verified through the native remote readback in the existing conversation."
     }
   }
 }
