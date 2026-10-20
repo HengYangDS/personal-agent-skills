@@ -69,6 +69,26 @@ an execution projection; it is not a new Skill or runtime repair.
 
 ## Facts
 
+The [changed OpenCLI/OMX delivery](agents-installed-2026-09-30.json#native_20261021_finite_npm_delivery_and_native_refresh_disposition)
+accepts the existing npm owner's OpenCLI 2.0.2 and OMX 0.21.26 installations.
+Root independently compares all 1,579 and 3,792 publisher files and execute bits,
+reads all 53 archived originals, verifies the current native binary and confirms
+the exact temporary stage is absent. Four original tests and retained fake-Team
+upgrade/rollback/refusal pass; the mixed dispatch case uses JS fallback, not
+complete native dispatch. No tests, installation or user-session refresh are
+repeated. Warm plugin transition and its consumed recovery remain unfinished.
+
+The same changed disposition closes two unsupported routes without weakening
+their acceptance. Hermes Capabilities' bare `r` invalidates frontend queries
+and completion state but does not reload the backend command cache; it is not
+a proved warm withdrawal/refusal operation. Context-mode's current official
+repository also disables pull requests, not only Issues and Discussions.
+Stable 1.0.169 and main `a1712dbb` retain the reproduced aged-WAL deletion.
+No fork, patch, install or live-index experiment follows. The existing MCP
+owner confirms preservation; reopen only for an effective official remedy or
+available official contribution route. These are verified limits and finite
+supply acceptance, not a new useful Skill task or whole-goal completion.
+
 The [current complete Skills reference](agents-installed-2026-09-30.json#native_20261020_current_complete_skills_reference_task_and_exact_closeout)
 now delivers the 20 October searchable HTML and 58-page PDF. All 262 complete
 publisher descriptions, names, IDs, sources and 584 explicit selections match
