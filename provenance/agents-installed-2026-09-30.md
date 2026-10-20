@@ -69,6 +69,22 @@ an execution projection; it is not a new Skill or runtime repair.
 
 ## Facts
 
+[Graphify native-owner acceptance and historical receipt compaction](agents-installed-2026-09-30.json#native_20261021_pipx_historical_capture_compaction_and_Graphify_owner_acceptance)
+accepts the existing UV Graphify 0.9.93 installation: all 239 publisher bodies
+and execute bits, 2,564 installation objects and 43 complete archive members
+match. The exact stage is absent; no installation or native test is repeated.
+The central Manager has no Graphify package. Its prior assumed same-ID update
+dependency is withdrawn; original failure/package/recovery custody remains,
+not a pending Skill upgrade. The two-node GraphML fixture is not a new useful task.
+
+The same batch replaces six exact nested historical values in the pipx receipt
+with fixed Git/blob/JSON-pointer references. Its source working set falls from
+7,952,904 to 1,054,070 bytes; all eighteen root values reconstruct exactly.
+Complete original remote bytes were verified before mutation. Failed results,
+operation arguments/status/stderr and every other value remain unchanged.
+This is evidence housekeeping, not runtime repair or model benefit. No new
+helper, manager, source file, consumer change or history rewrite is introduced.
+
 The [changed OpenCLI/OMX delivery](agents-installed-2026-09-30.json#native_20261021_finite_npm_delivery_and_native_refresh_disposition)
 accepts the existing npm owner's OpenCLI 2.0.2 and OMX 0.21.26 installations.
 Root independently compares all 1,579 and 3,792 publisher files and execute bits,
