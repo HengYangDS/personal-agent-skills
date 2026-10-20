@@ -59,6 +59,14 @@ four stale executable entries, retaining their complete immutable preimage and
 the same eight outcome identities. Receipt history does not remain an instruction
 to repeat an accepted upgrade or renew a closed execution window.
 
+The [actionable eight-outcome correction](agents-installed-2026-09-30.json#native_20261021_actionable_eight_outcome_owner_and_changed_acceptance_closeout)
+replaces the eight historical next-action paragraphs with bounded owner/action/
+acceptance entries. All original requirements and complete former actions remain
+at fixed source `20784ab`; no outcome is dropped or marked complete. Closed
+acceptance is reused, unsupported repeated routes stay closed, and Fleet's
+already-started finite batch ends before another version survey. This corrects
+an execution projection; it is not a new Skill or runtime repair.
+
 ## Facts
 
 The [current complete Skills reference](agents-installed-2026-09-30.json#native_20261020_current_complete_skills_reference_task_and_exact_closeout)
@@ -356,6 +364,16 @@ Their original source, output, failure controls, visual checks and cleanup remai
 accepted only at their recorded scope. The PDF's unsupported emoji is an image,
 not searchable text. These artifacts are not new management authorities.
 
+[IINA's original human-accepted launch](agents-installed-2026-09-30.json#native_20261021_actionable_eight_outcome_owner_and_changed_acceptance_closeout)
+opens the canonical walkthrough with its subtitle. The original view visibly
+shows "Keep factual claims under your control." and the human confirms the
+operation succeeded before taking over. Root checks all 45 current project
+file bodies/types/modes/owners without reopening the player. Nanosecond mtime
+identity is not proved because the receipt's JavaScript numbers round the
+original integers. All-six-phrase audiovisual quality and the later seek effect
+remain unproved; neither the later refusal nor process exit invalidates the
+accepted launch. No Root UI input or lifecycle change follows.
+
 The original Codex catalog qualification retains all described entries and
 measured description truncation without shortened publisher bodies.
 Claude's fresh described catalog is owner-reported; its later budget remains
@@ -364,6 +382,15 @@ The newly accepted
 [Hermes existing-session task](agents-installed-2026-09-30.json#native_20261020_Hermes_use_ETHOS_retirement_and_owner_next_action_acceptance)
 completely reads one Skill, runs one native command and returns a truthful final.
 It is explicit routed use, not global triggering reliability.
+
+[The original Hermes RepoWise call and two real followups](agents-installed-2026-09-30.json#native_20261021_actionable_eight_outcome_owner_and_changed_acceptance_closeout)
+now close the previous "not connected" claim for that original session only.
+The returned health is stored analysis of Hermes installation-managed source,
+not a current business-project overview or source recomputation. Fleet preserves
+all 130 original exported rows; Root verifies its public receipt, not the private
+export. ETHOS has no admitted current index in Fleet's observation, so it does
+not create one or manufacture business usefulness. Complete overview/modules,
+changed-source reading and connected withdrawal/refusal/restoration stay open.
 
 Engineering, bilingual writing, domain/architecture, media and computer-use
 tasks still need complete same-environment instructions/inputs and relevant
@@ -506,6 +533,18 @@ performed by Root. Functional recovery is accepted; the isolated active-WAL
 reproduction still leaves recurrence prevention and historical-index recovery
 unproved. The original publisher/native and index owners retain those duties.
 Do not repeat the three passing calls or treat reconnect as a prevention fix.
+
+[The completed original follow-on](agents-installed-2026-09-30.json#native_20261021_actionable_eight_outcome_owner_and_changed_acceptance_closeout)
+releases all nine recorded old context-mode holders. Root checks their exact
+absence and the same current reader's positive-link-count DB/WAL/SHM binding,
+without replaying its functional calls. Official 1.0.169 still deletes live
+DB/sidecars solely for an aged nonempty WAL; prevention remains unresolved.
+The sanitized report is prepared but not submitted: original Issues/Discussions
+and PR contact attempts do not provide a supported submission route. Codebase/
+REA rollback archives are not historical-index backups. No local snapshot was
+listed; complete restoration and total loss are both unproved. Five independent
+Hindsight/Hermes mappings remain outside this operation's lifecycle authority.
+
 RepoWise's same-Codex-connection platform read and native omission expansion
 accept the declared recovered paths/sites, not exhaustive semantic coverage.
 Partial-clone history, 16,000-character embedding clips, missing onboarding
