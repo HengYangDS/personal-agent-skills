@@ -399,11 +399,23 @@ It is explicit routed use, not global triggering reliability.
 [The original Hermes RepoWise call and two real followups](agents-installed-2026-09-30.json#native_20261021_actionable_eight_outcome_owner_and_changed_acceptance_closeout)
 now close the previous "not connected" claim for that original session only.
 The returned health is stored analysis of Hermes installation-managed source,
-not a current business-project overview or source recomputation. Fleet preserves
+not a current user-project overview or source recomputation. Fleet preserves
 all 130 original exported rows; Root verifies its public receipt, not the private
-export. ETHOS has no admitted current index in Fleet's observation, so it does
-not create one or manufacture business usefulness. Complete overview/modules,
-changed-source reading and connected withdrawal/refusal/restoration stay open.
+export. ETHOS is not a necessary prerequisite: Root now admits this maintained
+repository as the real source, with RepoWise's native project-local `.repowise/`
+store. Fleet remains the sole RepoWise writer. No external-output option is
+supported by the inspected original 0.57.0 CLI. Its bounded dry run timed out
+at twenty seconds (exit 124); the only generated 9,189-byte Git cache and empty
+store were removed after exact body/inode/owner and no-holder checks.
+Complete `init` remains unadmitted: its original completion path unconditionally
+calls `_catch_up_savings`, which scans private Agent history. `--no-prose` and
+`--no-editor-setup` do not prove source-only execution. Fleet must first qualify
+an original source-only route; no history permission, wrapper, vendor patch or
+parallel indexer follows. Complete overview/module reading, changed-source use
+and connected withdrawal/refusal/restoration stay open. The native commands,
+source locations, failed deadline and exact cleanup are retained in this
+thread's 20 October 18:50–19:05 UTC tool records; this is target admission,
+not indexing or useful-answer acceptance.
 
 Engineering, bilingual writing, domain/architecture, media and computer-use
 tasks still need complete same-environment instructions/inputs and relevant
