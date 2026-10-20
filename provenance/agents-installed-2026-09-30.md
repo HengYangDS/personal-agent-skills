@@ -511,6 +511,20 @@ removed an old Desktop cache without prior target hash/holder/alias evidence;
 complete preservation for that effect remains unproved. Retain that limitation.
 No installation or successful request is repeated.
 
+[Inspect and Serena original task/source acceptance](agents-installed-2026-09-30.json#native_20261020_Inspect_and_Serena_original_tasks_source_and_binding_acceptance)
+accepts the existing UV batch: Inspect 0.3.282 and Serena 2.1.0 have 903/248
+complete publisher bodies and executable modes equal to the official wheels,
+excluding each installer-generated RECORD. All other versions in their 86/79-package
+environments remain unchanged. The original Inspect one-sample mockllm evaluation
+and scoring pass; this is a native pipeline control, not real-model Skill benefit.
+Serena correctly includes the actual Hermes source and excludes its Git configuration;
+four stale project warnings remain with its native owner. Original UV transitions
+retire released scratch find-links while preserving dependencies and the native
+proxy-tools cache. All 13,242 predecessor manifest rows match their retained recovery
+archives. No installation or successful operation is repeated; original runtime
+rollback and warm MCP refresh remain unproved. The existing Fleet archive retains
+custody, with its original consumer and 21 October review.
+
 Fleet now reports mise 2026.10.15 and an actual native task; Root has not yet
 accepted its complete public receipt. Do not repeat its risk question or upgrade.
 Sogou 625a to 625b requires its original manual installer and immediate real
