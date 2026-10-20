@@ -712,8 +712,9 @@ missing compiled-test-path refusal remain in the complete original archive.
 Root reads all fifty unique originals and the complete predecessor recovery
 archive. Both released stage paths are currently absent; their reported
 133,305,388 logical bytes are not measured physical reclamation.
-Archive custody is not an executed rollback. Natural Skills/hooks, retained
-Team operation and warm plugin refresh remain unfinished with existing owners.
+The retained original fake-Team transition below now qualifies native state
+reload and predecessor return only. Natural Skills/hooks, real worker dispatch
+and warm plugin/user-session recovery remain unfinished with existing owners.
 
 [Original OMX production resolution](agents-installed-2026-09-30.json#native_20261020_OMX_02124_production_resolution_scope_acceptance)
 compares the complete installed package-local `npm ls --all --omit=dev` output
@@ -724,8 +725,28 @@ Twenty-two unversioned optional placeholders do not prove installed versions.
 The earlier filtered global root and absent source-dev packages are not
 transitive production evidence or runtime failures. This closes resolution
 consistency, not per-dependency file parity, universal security or an executed
-rollback. The post-archive production output remains its own registered
-original, not a member of the earlier archive. No install or audit is replayed.
+whole-runtime rollback. The post-archive production output remains its own
+registered original, not a member of the earlier archive. No install or audit is
+replayed. The separate retained fake-state transition is qualified below.
+
+[Retained original OMX native state](agents-installed-2026-09-30.json#native_20261020_OMX_retained_native_state_reload_rollback_and_scope_acceptance)
+qualifies the existing fake-Team mailbox across original 0.21.18, current
+0.21.24, predecessor return and current restoration. Root reads all eleven
+archived initial files and eleven complete final files. The 631-byte mailbox,
+its original alpha delivery time and the complete beta row remain unchanged.
+The six original events remain a full prefix; four intended alpha delivery
+events append. Seven original commands finish: two schema calls, four successful
+confirmations and one wrong-team refusal with exit 1.
+
+The immediate refusal-time before/after manifests were compared in execution
+memory but not preserved. Their independent whole-state reconstruction remains
+unproved; final-state equality cannot replace that missing intermediate evidence.
+The original report stays unchanged. Its 58 plugin descendants exclude the root
+directory, while the prior 59-object manifest includes it. All thirty file bodies
+and all inclusive objects retain bytes, modes, owners, sizes and inodes.
+The eleven-file scratch is absent and the complete final native-state archive
+remains retained. This is isolated retained-state acceptance, not real Team
+dispatch, warm hooks, natural triggering or user-session recovery.
 
 Unknown Node holders/native cleanup coupling retain
 simdutf 9.3.0/9.3.1. OMP advisor/workflow compatibility, actual CLI/IDE/Agent use,
