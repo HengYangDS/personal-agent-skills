@@ -525,8 +525,18 @@ archives. No installation or successful operation is repeated; original runtime
 rollback and warm MCP refresh remain unproved. The existing Fleet archive retains
 custody, with its original consumer and 21 October review.
 
-Fleet now reports mise 2026.10.15 and an actual native task; Root has not yet
-accepted its complete public receipt. Do not repeat its risk question or upgrade.
+[Mise original task/source acceptance](agents-installed-2026-09-30.json#native_20261020_Mise_original_reviewed_task_source_and_cleanup_acceptance)
+accepts the independent original Brew 2026.10.15 batch. All 14 publisher files and
+executable modes are verified: eleven full-byte matches, two native prefix
+relocations and one SBOM with its original entries retained. The original
+reviewed printf task passes both dry-run and execution; configuration/task listing
+and linkage also pass. This is not project-task, AWS, inference or Skill benefit.
+The exact old keg, fixture and released recovery archive are now absent; that
+archive must not be presented as current rollback material. Keep the approved
+aws-smithy-json/lru risk and unproved compiled-Mac applicability, private-byte
+parity, runtime rollback and separate failed-probe raw custody. No upgrade or
+successful task is repeated.
+
 Sogou 625a to 625b requires its original manual installer and immediate real
 Chinese-input acceptance, preserving the working IME.
 The earlier OMX 0.21.21 missing-assets hold is historical. Original npm is
