@@ -1038,6 +1038,18 @@ aws-smithy-json/lru risk and unproved compiled-Mac applicability, private-byte
 parity, runtime rollback and separate failed-probe raw custody. No upgrade or
 successful task is repeated.
 
+[The completed finite NSS/CC Switch/Cursor delivery](agents-installed-2026-09-30.json#native_20261021_finite_NSS_CCSwitch_Cursor_original_delivery_acceptance)
+installs original Homebrew NSS 3.131.1, CC Switch 4.0.17 and Cursor 3.26.13.
+Root reads the original certutil/linkage and App signature/Gatekeeper results,
+then checks all 217/9/25,742 installed objects against their complete manifests.
+All 69 archive members and the three retained official cache bodies match.
+The old NSS keg, CC Switch old cache alias/target and exact scratch are absent.
+The 1,401,432,976 removed logical file bytes are not measured physical recovery.
+Neither App was launched; account/model configuration is unchanged. Cursor's
+three new dependency advisories retain explicit human App-only authorization;
+exploitability and complete binary safety remain unproved. This finite batch
+leaves the pending list and is not repeated or expanded into a new survey.
+
 Sogou 625a to 625b requires its original manual installer and immediate real
 Chinese-input acceptance, preserving the working IME.
 The earlier OMX 0.21.21 missing-assets hold and the following early-20-October
