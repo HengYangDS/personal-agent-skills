@@ -61,6 +61,37 @@ to repeat an accepted upgrade or renew a closed execution window.
 
 ## Facts
 
+The [changed Multica native delivery](agents-installed-2026-09-30.json#native_20261020_Multica_064_original_CLI_existing_daemon_and_custody_acceptance)
+now qualifies original Brew CLI 0.6.4, its complete binary and three native
+courtesy documents against the official release, and all 15 retained original
+archive members. Homebrew's 0555 mode preserves the publisher's execute bits;
+the full Chinese README remains in the archive, not the native installation.
+The original Desktop daemon PID 214 remains on bundled 0.6.4. Nine exact runtime
+IDs are online, the profile/workspace is unchanged, task/report counters are zero
+and native autostart remains disabled. Native agent-list order changed only;
+set membership and exact runtime identities are preserved. Original module
+scans have zero findings, not exhaustive compiled safety. Two test roots,
+the candidate/register stages and old 0.6.3 keg are absent; current Brew cache
+and original custody remain. Full backend/Web 0.6.4, App data transition and
+new model/department work remain with Fleet, not qualified by this CLI closure.
+
+The [DDWG local desktop journey](agents-installed-2026-09-30.json#native_20261020_DDWG_local_desktop_routes_original_custody_and_cleanup_acceptance)
+binds all 36 complete source blobs and original renders to signed `3db8c2e`.
+Fourteen actual native click routes have matching URLs/fragments without reported
+horizontal overflow. A separate original root-README click and task-map title
+qualify the earlier unsupported boolean. Root reads both native custody groups:
+98 originals/27,950,292 bytes and five closeout originals/185,723 bytes, with full
+digest and 0600-mode equality. The five-member fresh query matches its original;
+the 98-member fresh query reached its bounded deadline, so current membership
+query success is unproved despite complete current object reads.
+Two directly inspected contact sheets show no evident overlap or horizontal
+clipping in that scope only. All 43 declared screenshot transport paths and
+the 124-file preview root are absent; original PID 94018 and its listener are
+absent. Tab preservation is original-owner evidence, not an independent live
+check here. Signed `30071571` changes the current task evidence reference only;
+all 73 identities/states/nesting remain, and final migrated/hosted tasks 2.40
+and 3.5 stay open. No preview, screenshot, route or full suite is replayed.
+
 The [once-only original MCP Linker GUI journey](agents-installed-2026-09-30.json#native_20261020_MCPLinker_280_original_GUI_marketplace_and_exact_cleanup)
 now passes actual Discover navigation, curated collections, registry-feed
 rendering and positive Mermaid Chart search/details. The original detail shows
