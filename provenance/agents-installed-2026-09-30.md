@@ -493,6 +493,33 @@ JavaScript transport rounded those integers. The owner has since committed
 `4c5d2bb9`; this does not change the historical cleanup subject or qualify
 that later source increment. No gate or scan is rerun.
 
+[Actual shared prose execution and diagnosed gaps](agents-installed-2026-09-30.json#native_20261020_DDWG_shared_prose_real_defects_and_dependency_acceptance)
+accepts the five complete native originals, not the prose replacement.
+The candidate runtime `6c461df8` passes Codespell, shipped Vale and the
+Department increment on all 36 Markdown files at DDWG `4c5d2bb9`.
+All 125 recorded source hashes match that commit, and the before/after maps
+and common runtime binding remain equal.
+
+The real repeated-word, filler and terminology control fails as intended.
+Adding `<!-- vale off -->` makes the same defects pass both prose and
+Markdownlint. A real suggestion appears on stdout with exit zero, yet the
+prose result reports PASS. All four actual Vale configuration/rule/vocabulary
+files are absent from its source bindings. These concrete gaps hold only
+prose replacement; DDWG retains its current consumer while the existing ETHOS
+owner repairs F10 and configuration binding.
+
+Native member `7c8080d8` preserves five objects and 54,821 complete bytes;
+UNKNOWN and `mints_authority=false` mean custody, not migration approval.
+Its `source_commit` belongs to ETHOS, not the DDWG corpus. Later signed
+DDWG `6b4b4e7d` changes only dependencies in tasks `2.33` and `2.46.2`;
+all 73 task markers, states and nesting remain, with 55 complete and 18 open.
+The retained official apply parser and strict Change/seven-spec results agree.
+The supplied `lane format` original actually refuses another-owner input;
+it is not a passing Prettier or unchanged-second-pass result.
+Keep that refusal and the five still-consumed original paths. All three
+prose-control scratch directories are absent; Root reruns no gate and writes
+no DDWG source, configuration or custody object.
+
 The shared links trial is not qualified: native selection expects three files,
 but Lychee omits the valid literal name `selected [literal]*.md`. Its provider
 correctly refuses unproved input coverage. DDWG keeps its current link checker
