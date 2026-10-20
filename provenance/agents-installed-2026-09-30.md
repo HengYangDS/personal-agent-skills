@@ -78,7 +78,9 @@ No Skill source, configuration, selection or user session changed.
 
 Evidence compaction and publication are housekeeping, not runtime repair.
 This reference closes one useful output task; Hermes warm lifecycle,
-context-mode's deleted database handle and full MCP consent/lifecycle stay open.
+context-mode historical-index recovery and cleanup recurrence risk, and full MCP
+consent/lifecycle stay open. The original consumer's functional recovery is
+accepted below; this reference did not repair it.
 Do not regenerate an unchanged directory or replay closed failed attempts.
 
 The [two-receipt forward compaction](agents-installed-2026-09-30.json#native_20261020_two_historical_capture_compaction_and_original_reconstruction)
@@ -493,11 +495,17 @@ all-client health or Hermes model use. Do not replay accepted calls.
 Original context-mode is installed and used here for public structured
 derivation; its native lifecycle pilot is accepted. Automatic all-project use,
 Hermes integration, current-user withdrawal and model savings remain unproved.
-The MCP owner's original automatic-indexing failure remains unresolved.
-Root's isolated active-WAL reproduction above shows why reconnect alone is not
-recurrence repair: qualify a supported native replacement that preserves active
-stores, then test the original file-analysis and formerly failing index/search
-paths. The official report intake is unavailable; retained evidence is not a fix.
+[Original same-chat recovery after the human's manual restart](agents-installed-2026-09-30.json#native_20261020_context_mode_original_post_manual_restart_functional_acceptance)
+accepts exact-file analysis, an 8,283-byte automatic-index result and source-bound
+search on unchanged 1.0.169. Root read the complete original calls and verified
+the source/plan digests, five installed source bodies/modes and actual new
+DB/WAL/SHM inode bindings. The three old exact PIDs are absent; current PID 16083
+holds existing files with link count one. The original MCP Goal is absent, not
+currently blocked. No restart, configuration change or passing-call replay was
+performed by Root. Functional recovery is accepted; the isolated active-WAL
+reproduction still leaves recurrence prevention and historical-index recovery
+unproved. The original publisher/native and index owners retain those duties.
+Do not repeat the three passing calls or treat reconnect as a prevention fix.
 RepoWise's same-Codex-connection platform read and native omission expansion
 accept the declared recovered paths/sites, not exhaustive semantic coverage.
 Partial-clone history, 16,000-character embedding clips, missing onboarding
@@ -533,11 +541,11 @@ historical, not a current diagnosis. The later original-owner 6.7.0/zero scoped
 entry-process observation does not bind the old PID, prove effective refusal/
 restoration or release recovery. Codebase's existing-reader 0.12.1 result
 supersedes its old loading hold; transition actor and private-store equality
-remain unproved. The original MCP owner's current turn completed on 20 October
-and its final reports the goal blocked, not complete. The owner still observes
-deleted context-mode database/WAL handles and no qualified safe per-service
-refresh. The thread is idle; that is not permission to restart the host App.
-Original stop refusal and retracted Quit/reopen advice remain preserved.
+remain unproved. The MCP owner's completed post-restart functional acceptance
+supersedes only the earlier failed connection state. Complete old-index
+reconstruction, source-safe cleanup and universal original-reader release remain
+open. Original stop refusal, failed results and retracted Quit/reopen advice
+remain preserved; no further host restart is required for the accepted calls.
 
 Fleet owns actual Hermes RepoWise work and warm lifecycle; the existing MCP
 task alone owns admitted REA/Codebase lifecycle, MEMORY owns Semantica.
