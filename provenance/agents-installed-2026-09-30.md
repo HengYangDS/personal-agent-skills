@@ -417,6 +417,18 @@ source locations, failed deadline and exact cleanup are retained in this
 thread's 20 October 18:50–19:05 UTC tool records; this is target admission,
 not indexing or useful-answer acceptance.
 
+The subsequent original public SDK source-only run completed on that frozen
+source without invoking the CLI savings scanner or a model. It persists 193
+structural template pages from 575 parsed files and 1,905 symbols; all 4,828
+tracked input bodies remain unchanged. The original persistence receipt and
+complete operation archive are linked in
+[the changed acceptance](agents-installed-2026-09-30.json#native_20261021_changed_source_reader_and_native_index_boundary).
+This is not complete semantic coverage: no distinct `codex-thread-messaging`
+module was produced. Fleet still owns the useful complete overview/module and
+actual Hermes project binding. The store stays at the native `.repowise/`
+location and is excluded from source Git; no source copy, second indexer or
+vendor modification was introduced. The exact temporary invocation is removed.
+
 Engineering, bilingual writing, domain/architecture, media and computer-use
 tasks still need complete same-environment instructions/inputs and relevant
 non-route/refusal controls at their declared scope. Failed OMP/Prime/Claude
@@ -543,6 +555,16 @@ file/mode/owner bindings and both consumed recovery archives.
 Original result-envelope caller failures remain preserved.
 This is successful dated recovery/custody, not fresh exhaustive source,
 all-client health or Hermes model use. Do not replay accepted calls.
+
+The current Root conversation now returns the corrected 7,750-byte research
+draft through its existing Semantica bridge. Both complete content fields equal
+the current source, every property equals the canonical node, and the previous
+edition remains. This closes this consumer's selected-document freshness gap.
+The source-qualified conclusion is to reuse existing task/result/review
+boundaries; the cited server benchmark and DAG do not establish a local speedup,
+recursive self-improvement or a need for another framework. No restart, graph
+write, model call or duplicated receipt was used. Automatic future freshness,
+withdrawal/refusal/restoration and departmental adoption remain unproved.
 
 Original context-mode is installed and used here for public structured
 derivation; its native lifecycle pilot is accepted. Automatic all-project use,
