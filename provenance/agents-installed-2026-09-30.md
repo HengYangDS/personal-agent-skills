@@ -91,7 +91,7 @@ publisher currency, full GUI rendering or all-Agent acceptance.
 | Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                                            | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                                                    |
 | Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                                     | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                                           |
 | Native central backup               | Original device-local backup `6da4089a98a5d40a70494f1a9739e8f811214a9d` equals verified remote main                                                                                         | Archify receipt verifies all 3,904 remote tree entries and 93 affected package/map blobs. Native backup identity remains unsigned; signed source publication is separate.                   |
-| Dated runtime observations          | Archify 3.2.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX npm 0.21.23 / selected plugin 0.21.18                                                                 | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                                  |
+| Dated runtime observations          | Archify 3.2.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX npm 0.21.24 / selected plugin 0.21.18                                                                 | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                                  |
 | REA installed/connected distinction | Original npm 6.7.0 and seven-file source parity accepted; earlier retained Codex MCP reported 6.5.0; later MCP-owner observation preserves disk disabled with no scoped entry-process match | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                                                      |
 
 Four local bindings retain native source owners: Hindsight's npm Skill,
@@ -634,8 +634,8 @@ successful task is repeated.
 Sogou 625a to 625b requires its original manual installer and immediate real
 Chinese-input acceptance, preserving the working IME.
 The earlier OMX 0.21.21 missing-assets hold is historical. Original npm is
-0.21.23; the selected Codex plugin remains 0.21.18 after a reverted native
-upgrade. The [complete native candidate and rollback](agents-installed-2026-09-30.json#native_20261020_OMX_original_plugin_cache_preservation_refusal_and_rollback)
+now 0.21.24; the selected Codex plugin remains 0.21.18 after a reverted native
+plugin upgrade. The [complete native candidate and rollback](agents-installed-2026-09-30.json#native_20261020_OMX_original_plugin_cache_preservation_refusal_and_rollback)
 qualify same-ID isolated upgrade/rollback, 30 full reads, 30 withdrawal refusals
 and 30 restored reads on one connection. Only the descriptor version differs;
 all 29 Skill, Hook and other files are unchanged. Live original `plugin add`
@@ -650,6 +650,28 @@ consumer boundary on 21 October 2026. Complete public originals and failures
 are retained in the 79-member archive; the exact 313-object stage is retired.
 ChatGPT remains protected. Archify's official full 3.2.0 live cutover and native
 backup are accepted in the first outcome; warm refresh is separate.
+
+[Original OMX 0.21.24 CLI and preserved warm plugin](agents-installed-2026-09-30.json#native_20261020_OMX_02124_official_CLI_and_preserved_warm_plugin_acceptance)
+accepts Fleet's separate official CLI update through its existing global npm
+owner, not a Codex plugin refresh. Root independently compares all 3,792
+published files and executable modes to the registry-integrity-qualified
+tarball. The actual ARM64 native runtime's full digest matches, and original
+CLI version and native schema return successfully. All 59 selected 0.21.18
+cache objects retain full bodies, modes, owners, sizes and inodes.
+
+The original publisher's nine postinstall controls pass without failure or
+skip. Its staged npm dependency audit and scoped official-source/native-binary
+scans have zero matches, not a guarantee of universal compiled safety.
+The original postinstall is explicit opt-in for setup; five unrelated packages'
+scripts remain refused. No setup, plugin add/update, native Skill/hook change
+or user-session restart follows. The earlier wrong-cwd zero-package audit and
+missing compiled-test-path refusal remain in the complete original archive.
+Root reads all fifty unique originals and the complete predecessor recovery
+archive. Both released stage paths are currently absent; their reported
+133,305,388 logical bytes are not measured physical reclamation.
+Archive custody is not an executed rollback. Natural Skills/hooks, retained
+Team operation and warm plugin refresh remain unfinished with existing owners.
+
 Unknown Node holders/native cleanup coupling retain
 simdutf 9.3.0/9.3.1. OMP advisor/workflow compatibility, actual CLI/IDE/Agent use,
 iTerm/guest/job/toolchain boundaries, consumed predecessors and exact recovery
