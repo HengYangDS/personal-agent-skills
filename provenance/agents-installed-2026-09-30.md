@@ -379,6 +379,21 @@ unchanged. Exact fixture absence and full native artifact custody are verified.
 `markdownlint` still serves Vale's suppression parser; its entire dependency is
 not retired. Host-local acceptance is not formal landing or the whole migration.
 
+[Actual metadata, common-binding and repeated-format retirement](agents-installed-2026-09-30.json#native_20261020_DDWG_metadata_common_and_format_retirement_original_acceptance)
+accepts signed `44d6559e`/`682d0063`, `a310b422` and `a1b27049`.
+The duplicate metadata parser/calls and five generic tests, repository registry/lint
+descriptors and repeated source-format provider are retired. Complete original
+host proofs pass 12/11/11 checks and 281 tests each, with no failures or skips.
+Registry and formatter executions each fall from two to one; the same 96 formatter
+inputs, 36 lint files, static provider and eight strict OpenSpec items remain.
+All three native artifacts' complete observation, journal, raw coverage hashes and
+coverage reports match their proofs. Their original writer retains custody;
+Root does not rerun gates, copy bulk proof or release foreign recovery.
+The YAML dependency is not claimed retired. Host-only acceptance issues no repository
+Attestation and does not prove formal landing. Both preserved readiness reports
+remain blocked by the same five supply/offline configuration, pipeline and inline-Shell
+gaps. Review exact original-owner custody and next changed delivery on 21 October.
+
 The shared links trial is not qualified: native selection expects three files,
 but Lychee omits the valid literal name `selected [literal]*.md`. Its provider
 correctly refuses unproved input coverage. DDWG keeps its current link checker
