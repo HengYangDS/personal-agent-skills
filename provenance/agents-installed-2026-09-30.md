@@ -200,6 +200,12 @@ non-route/refusal controls at their declared scope. Failed OMP/Prime/Claude
 loading, malformed answers, timeouts and over-limit/unsupported-source results
 retain closed budgets. The harness's corrected focal-operation contract has
 deterministic controls, not a new held-out model comparison or superiority proof.
+[Complete native input rendering and schema refusal](agents-installed-2026-09-30.json#native_20261020_harness_complete_input_rendering_and_schema_refusal_acceptance)
+now verifies full recipes, output rules and atomic executor roles in two valid
+echo inputs; five invalid inputs are refused with no model/grader calls.
+Complete native outputs match semantically, not serialized JSON byte-for-byte.
+The original public logs, terminal process and exact scratch absence are verified.
+This checks rendered input, not forced pre-provider enforcement or answer quality.
 The installed convergence recipe remains unchanged and its candidate held.
 Fresh independently frozen cases and an admitted causal hypothesis are required
 before another comparison. Do not force a Skill or change its model/policy.
