@@ -394,6 +394,22 @@ Attestation and does not prove formal landing. Both preserved readiness reports
 remain blocked by the same five supply/offline configuration, pipeline and inline-Shell
 gaps. Review exact original-owner custody and next changed delivery on 21 October.
 
+[Actual governance deduplication and original host evidence](agents-installed-2026-09-30.json#native_20261020_DDWG_governance_deduplication_source_and_originals_acceptance)
+accepts signed `60156546`: only governance guidance and Changelog change,
+with 56 additions and 79 deletions. Six retained governance blocks and seven
+normative sources remain byte-identical. The guidance routes shared rules to
+version-matched installed contracts while retaining local prose, links, history,
+supply and CI duties until their actual successors qualify.
+Seven committed-source host gates pass with 282 tests, no failures or skips,
+96 formatter inputs, 36 lint files and eight clean OpenSpec items.
+The complete native artifact, observation, journal and 114 raw coverage hashes
+match the original result; an empty overall Attestation does not negate that
+nested custody. These are selected-host results, not repository proof.
+`main`/`dev` remain `aaeac49c`; formal landing is not observed, and the same
+five readiness gaps remain. Root neither reruns gates nor deletes foreign
+originals. Existing DDWG custody remains bound to actual migration and native
+transfer before retirement, with review on 21 October.
+
 The shared links trial is not qualified: native selection expects three files,
 but Lychee omits the valid literal name `selected [literal]*.md`. Its provider
 correctly refuses unproved input coverage. DDWG keeps its current link checker
