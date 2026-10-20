@@ -61,6 +61,14 @@ to repeat an accepted upgrade or renew a closed execution window.
 
 ## Facts
 
+The [two-receipt forward compaction](agents-installed-2026-09-30.json#native_20261020_two_historical_capture_compaction_and_original_reconstruction)
+removes 12,646,894 bytes of duplicated historical captures from the current
+source working set. Nine exact nested values now point to complete immutable
+Git originals at `93e386f`; both original remote bodies were read back before
+replacement and all values reconstruct exactly. Every other acceptance, failure
+and recovery field stays unchanged. No Skill, runtime, consumer choice, private
+store or Git history changes; this is housekeeping, not new runtime capability.
+
 The [changed Multica native delivery](agents-installed-2026-09-30.json#native_20261020_Multica_064_original_CLI_existing_daemon_and_custody_acceptance)
 now qualifies original Brew CLI 0.6.4, its complete binary and three native
 courtesy documents against the official release, and all 15 retained original

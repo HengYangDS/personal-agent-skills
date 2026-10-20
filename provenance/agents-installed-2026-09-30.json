@@ -33401,5 +33401,100 @@
     "next_action": "Existing DDWG/ETHOS owner completes shared successor and final delivered-source review before marking2.40/3.5; Root accepts only changed exact source/custody/consumer delivery. No screenshot/route/suite replay or foreign cleanup.",
     "review_date": "2026-10-21",
     "whole_goal_complete": false
+  },
+  "native_20261020_two_historical_capture_compaction_and_original_reconstruction": {
+    "record_type": "Forward-only historical bulk compaction; actual source working-set reduction, not runtime capability completion",
+    "at_utc": "2026-10-20T13:47:55.530560+00:00",
+    "source_preimage_HEAD": "93e386fb523ebafa9e5c3311569183fa7c27baea",
+    "controlled_files": [
+      {
+        "path": "provenance/toolhive-live-secret-revocation-20261005.json",
+        "original_blob": "2eb0b3e00b1bdd9087abbe264c7161e5e181885d",
+        "original_bytes": 9492363,
+        "original_sha256": "0d0f3f1b63f23fd81013e1ddc7f5e334a3a72de5202417d01ce0c30e726dd865",
+        "candidate_bytes": 374549,
+        "candidate_sha256": "f40ecae70dc404f6e596977d2346738a3580e00ef25d7fe576ed02693271ec11",
+        "references": [
+          {
+            "pointer": "/attempts/0/complete_public_files",
+            "type": "list",
+            "digest": "05be86c6fdc5a4627bd09b703c3612ae0e4c6fb19fb758ea995121ddaed57451",
+            "count": 3
+          },
+          {
+            "pointer": "/attempts/1/complete_public_files",
+            "type": "list",
+            "digest": "ff19cd69a68ee9f31423abefa41e28b1826dab779919e97fe3fc29691bec943b",
+            "count": 4
+          },
+          {
+            "pointer": "/attempts/2/complete_public_files",
+            "type": "list",
+            "digest": "12567ae17e82f1afe71e9ec60437f5a32c726c6aead82909c2123acb6a4c4701",
+            "count": 3
+          },
+          {
+            "pointer": "/attempts/3/complete_public_files",
+            "type": "list",
+            "digest": "9b8373e9f74af67763fa93863f43aed0b3d75d9403e22a0042ae8b93cfd6fba0",
+            "count": 4
+          },
+          {
+            "pointer": "/original_native_lifecycle_qualification/complete_source_tree/tree",
+            "type": "list",
+            "digest": "961f41141481bdb5d1d09d74910a6c01e0bfc7820b278eb8fd234f079224512d",
+            "count": 3256
+          }
+        ],
+        "all_other_values_equal": true,
+        "complete_original_reconstruction_equal": true,
+        "original_remote_complete_readback": "exec session40704 terminal exit0, two full original gh Git/blob reads"
+      },
+      {
+        "path": "provenance/skill-stack-doctor/native-official-import-replacement-20261014.json",
+        "original_blob": "fd690695cbba6f83fb13dac00950649aade5fc7b",
+        "original_bytes": 8012303,
+        "original_sha256": "4db8271b8897ffa1b4eeee2a1548854f54b31a8a090ccb194ee7b660d8efe771",
+        "candidate_bytes": 4483223,
+        "candidate_sha256": "3d90bb986512bfef9889b177f08d6b81283d6d9c72c43dfb6111cb76aa23cccc",
+        "references": [
+          {
+            "pointer": "/before/complete_package_manifest",
+            "type": "list",
+            "digest": "c566c852bc0fb3eb2abd856266afd8b64d2224f17ab4e7d60088b6d741ce25e8",
+            "count": 3124
+          },
+          {
+            "pointer": "/before/deployment_map_body",
+            "type": "str",
+            "digest": "b50dd17fd1ca5ce20423a5ed065c42657992b5f96915a8d657c4b1e11ae1cde5",
+            "count": 523702
+          },
+          {
+            "pointer": "/superseded_notice_only_preflight/before/complete_package_manifest",
+            "type": "list",
+            "digest": "c566c852bc0fb3eb2abd856266afd8b64d2224f17ab4e7d60088b6d741ce25e8",
+            "count": 3124
+          },
+          {
+            "pointer": "/superseded_notice_only_preflight/before/deployment_map_body",
+            "type": "str",
+            "digest": "b50dd17fd1ca5ce20423a5ed065c42657992b5f96915a8d657c4b1e11ae1cde5",
+            "count": 523702
+          }
+        ],
+        "all_other_values_equal": true,
+        "complete_original_reconstruction_equal": true,
+        "original_remote_complete_readback": "exec session40704 terminal exit0, two full original gh Git/blob reads"
+      }
+    ],
+    "source_reduction_bytes": 12646894,
+    "compact_reference_count": 9,
+    "whole_goal_complete": false,
+    "source_Skills_consumers_selections_configs_credentials_and_history_unchanged": true,
+    "scope": "Replace only nine named nested bulk values in two historical public JSON receipts with existing fixed Git/blob/JSON-pointer references. Preserve all acceptance, failures, recovery metadata and every other value. No new files, service, runtime or history rewrite.",
+    "original_custody": "Complete originals stay reachable through main ancestor93e386f, with both full remote bodies read back before edits. Required failed receipts are not deleted.",
+    "next_action": "Use the same immutable original for detailed recovery; do not re-expand bulk into the source working tree. Hermes running-Desktop warm refresh remains with Fleet and unproved; no unchanged stale command is retried.",
+    "review_date": "2026-10-21"
   }
 }
