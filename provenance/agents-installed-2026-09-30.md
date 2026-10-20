@@ -391,6 +391,18 @@ is authorized by this index.
 
 ### Useful selected native Skills and triggering
 
+[The current native operating guide](agents-installed-2026-09-30.json#native_20261021_current_README_operating_guide_and_real_native_task_acceptance)
+turns the existing README into a task entry: selected-Skill discovery, complete
+reading, official-source maintenance, explicit Agent projection and recovery.
+All 21 original headings/anchors and complete signed predecessor remain.
+The four literal native commands pass at the real physical root; thirteen
+selected writing entries, complete Skill body, unchanged deployment dry-run
+and unknown-reference refusal are verified. All library metadata/choices stay.
+Local links/fragments and twenty unchanged real-file regressions pass.
+This is a completed writing/operating-guide task in the current Codex consumer,
+not measured model advantage, universal triggering or warm-session acceptance.
+No new artifact tree, helper, install, deployment or policy is introduced.
+
 Useful delivered outcomes include the complete Chinese
 [current HTML/PDF reference](skill-stack-doctor/skills-reference-current-20261020.zip),
 its [actual-browser correction](agents-installed-2026-09-30.json#native_20261019_reference_browser_correction_and_acceptance),

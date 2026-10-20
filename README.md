@@ -1,183 +1,196 @@
 # Personal Agent Skills
 
-This repository maintains selected complete Skill sources, publisher provenance and necessary host adaptations. The original Skills Manager owns the installed central library and explicit Agent deployments. Native plugins and independently maintained capabilities keep their own installation owners.
+Use the original Skills Manager to keep one central library and choose which Agents receive each complete Skill. This repository owns selected maintained sources and their provenance. Native plugins and independently installed tools keep their own owners.
 
-Current versions, source choices, selections and unfinished work live in the [consumer inventory](provenance/agents-installed-2026-09-30.md), the sole progress owner. Start with its [Facts](provenance/agents-installed-2026-09-30.md#facts) and [Next actions](provenance/agents-installed-2026-09-30.md#next-actions). A source file, a deployment link, a complete read and a useful running-Agent task have separate acceptance.
+For daily work, [find a selected Skill](#task-selected-capabilities), [inspect its complete source](#use-the-installed-native-owner), or [maintain one package](#add-update-or-retire-one-package). Current versions, selections and unfinished acceptance belong to the [consumer inventory](provenance/agents-installed-2026-09-30.md), not this guide.
 
 ## Find the right record
 
-- Read a maintained procedure in `skills/<name>/SKILL.md` and its complete resources.
-- Check publisher identity, revisions and adaptations in `provenance/<name>/lineage.json`, originals and reversible patches. A `local` acquisition label does not establish first authorship.
-- Follow [AGENTS.md](AGENTS.md) and the complete installed `manage-skills` procedure before changing packages. Preserve IDs, selections and recovery.
-- Resolve Apps, CLIs, IDE engines and readers through the [existing consumer inventory](provenance/agents-installed-2026-09-30.md).
-- Recover bindings and selections from the physical library's `deployment-targets.json`; recover [restrictive file modes](provenance/restore-file-modes.json) separately. The map is recovery data, not runtime authority.
-- Compare a candidate through the [dated portfolio](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#writingmedia-batch-and-modern-capability-research), [manager/MCP comparison](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#matt-pocock-source-selection-and-toolhive-current-boundary) and the current evaluation owner. Popularity does not establish local benefit.
+| Need                              | Open                                                                                                                                | Use it for                                                            |
+| --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| Choose a Skill for a task         | [Task-selected capabilities](#task-selected-capabilities)                                                                           | Find a narrow procedure already selected for your Agent               |
+| Browse the installed collection   | [Searchable HTML/PDF reference](provenance/skill-stack-doctor/skills-reference-current-20261020.zip)                                | Read the dated catalog; check live selections in Manager              |
+| Inspect procedure and resources   | `skills/<name>/SKILL.md` and the complete package                                                                                   | Load instructions, references and helper limits                       |
+| Verify publisher and adaptations  | `provenance/<name>/lineage.json`                                                                                                    | Separate original content, maintained changes and unresolved ancestry |
+| Change installation or deployment | [AGENTS.md](AGENTS.md) and original `manage-skills`                                                                                 | Preserve IDs, notices, explicit choices and recovery                  |
+| Check accepted or unfinished work | [Facts](provenance/agents-installed-2026-09-30.md#facts) and [Next actions](provenance/agents-installed-2026-09-30.md#next-actions) | Find the existing owner, evidence and next permitted action           |
 
-The [current complete Skills reference](provenance/skill-stack-doctor/skills-reference-current-20261020.zip) contains the 20 October searchable HTML and 58-page PDF: all 262 complete descriptions, sources and explicit Agent selections match the original native catalog. Search, Agent/category filters, full-entry navigation, source-archive download and desktop/small-screen keyboard visibility pass in the independent headless browser. Complete generator, inputs, minimal changes, results and caller failures remain in the archive. The [18 October original](provenance/skill-stack-doctor/skills-reference-20261018.zip) and [19 October browser correction](provenance/skill-stack-doctor/skills-reference-browser-20261019.zip) remain historical custody. This is a read-only dated reference, not running-session or universal capability acceptance.
-
-The [original software acceptance](provenance/native-stable-supply-20261006.json#native_20261009_independent_seven_tools_and_three_Apps) separates installation/tool/readback results from running GUI, MCP refresh and retained-process limits. Historical versions in a receipt identify its tested input; they do not select today's runtime.
-
-[Agent Reach lineage](provenance/agent-reach/lineage.json) and its [complete source/native receipt](provenance/agent-reach/original-source-restoration-20261009.json) distinguish unchanged publisher resources from the retained local companion. Setup and authentication examples grant no operation authority. For an actual task, follow the [native preflight and task boundary](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#actual-home-domain-task-and-native-preflight-reference) and the complete installed `skill-stack-doctor` entry.
+Library presence, deployment, complete reading, useful task results and natural triggering are different states. A deployment count does not prove a running Agent has loaded a Skill. An import or `local` label does not prove local authorship.
 
 ## Check operational Markdown
 
-Run `deno task fmt`, `deno task check` and `deno task test` from this repository. The [declared tasks](deno.jsonc) use original Prettier for fixing and checking the same explicit owned files, with width 100, preserved prose wrapping, and ambient configuration, EditorConfig and ignore discovery disabled. Deno supplies the task/test runner. If Prettier is absent, use its original stable Homebrew owner: `brew install prettier`.
+From this checkout, run:
 
-The shared HOME `Language and spacing` clause owns layout. Publisher packages, shared references, captured originals and generated evidence are outside the formatter inputs. Long prose, URLs and literals remain complete. Use `<!-- prettier-ignore -->` only for a byte-exact embedded example.
+```bash
+deno task fmt
+deno task check
+deno task test
+```
 
-The [real-file regression](tests/markdown-spacing_test.ts) checks canonical output, refusal without mutation and unchanged second-pass output. It covers conflicting ambient configuration, tight and multi-paragraph lists, independent/nested quotes and untouched original sources. On this macOS/POSIX host, original Homebrew `coreutils` supplies `gtimeout` to bound owned task process groups; the test permits only `gtimeout` and `ps`. Its deadline regression checks that the child starts, the command fails at its deadline and the exact child is absent. This does not qualify Windows or detached processes.
+The [declared tasks](deno.jsonc) use original Prettier on the same explicit owned files, with width 100, preserved prose wrapping and ambient configuration disabled. Publisher Skills, shared references, captured originals and generated evidence are excluded. Do not format them to satisfy this guide.
+
+The [real-file regression](tests/markdown-spacing_test.ts) covers structural spacing, unchanged second-pass output, refusal without mutation and owned-process deadlines. Its current acceptance is macOS/POSIX, not Windows or detached processes.
 
 ## Original Python Playwright runtime
 
-The diagram-export dependency uses one original `uv tool` installation and the existing Homebrew Python 3.12 line. Homebrew has no Playwright formula; the official stable PyPI package and compatible headless browser supply this verified gap. Resolve the interpreter through `uv tool dir`, then use that environment's `bin/python3` for the unchanged publisher import check and PNG snippet. Preserve default Python, project locks and global PATH.
+Python Playwright belongs to its original UV tool environment on the Homebrew Python 3.12 line. Resolve its destination environment before using a publisher's Python export example:
 
 ```bash
 uv tool dir
 playwright --version
 ```
 
-The destination-discovered interpreter on this host is `/Users/yheng/Library/Application Support/uv/tools/playwright/bin/python3`; portable instructions must resolve it again. [Original qualification](provenance/capability-admission/diagram-design-20261013/receipt.json) and the [later export trial](provenance/capability-admission/diagram-design-20261013/results/export-20261018/acceptance.json) retain exact source/runtime identities and results. The Archify-to-Diagram-Design export executes but fails visible fidelity. Use each renderer's original canonical export; execution and correct dimensions do not establish a useful design or usable export.
+Use that environment's `bin/python3`, not a guessed default interpreter. Keep project locks, default Python and global PATH unchanged. The [original qualification](provenance/capability-admission/diagram-design-20261013/receipt.json) records the installation gap and accepted runtime.
 
-Diagram Design's complete publisher/ancestor-notice comparison and native source choices are in the [current source outcome](provenance/agents-installed-2026-09-30.md#complete-useful-skill-sources). Keep its existing ID, source and selections. Source parity does not establish rendered-tail GUI, warm lifecycle or natural triggering.
+An export that executes can still lose labels, style or layout. The [recorded cross-renderer export](provenance/capability-admission/diagram-design-20261013/results/export-20261018/acceptance.json) failed visual fidelity. Use the renderer's supported canonical export and review the actual output; do not add a converter to conceal that failure.
 
 ## Use the installed native owner
 
-Read the [complete installed manager procedure](/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/manage-skills/SKILL.md). Run its unmodified resolver, then use the printed executable with `--json` for parsed output. Set `--skills-root` to the physical package directory reported by `repo status.skills_dir`, not its parent library or the external-state namespace reported as `base_dir`. Confirm it against an actual managed link.
+Read the complete installed `manage-skills/SKILL.md` before a package change. Run its resolver and use the printed executable. An incomplete App-published stamp/binary pair returns `BRIDGE_BROKEN`: stop rather than selecting a different binary.
 
-On this host the physical root is `/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills`. Native configuration lives in `~/Library/Application Support/skills-manager/repo-config.json`. Resolve both on the destination. The PATH entry points to the App-published stamped bridge. `BRIDGE_BROKEN` requires stopping; do not replace the bridge or choose another binary. The [installation-owner closure](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#native-cli-installation-owner-convergence) retains its original validation and rollback.
+Resolve one actual managed Skill link to its canonical package parent. Pass that physical directory as `--skills-root`; require `repo status.skills_dir` to resolve to the same location. The parent library and the external state namespace are not the package root.
 
-Start with native `repo status`, `agents list` and `skills list`. Library installation, preset membership and deployment are separate states. Use explicit additive `skills deploy/undeploy --agent` with dry-runs. Legacy exclusive sync/apply does not own independent selections. Detection directories and `deployed_to` are not permission filters. Preserve the App, models, backup choice, foreign roots and native plugin/hook exports.
+On the current host, the verified resolver and physical root are shown below. Resolve them again on another destination; do not copy this username into portable behavior.
 
-Use the CLI for inventory: opening an inactive App may start it and change deployment state through import backfill. The [original startup/full-read/recovery record](provenance/claude-native-evidence-review-20261005.json#native_20261013_Manager_GUI_startup_backfill_and_full_read_boundary) preserves that effect. Inspect GUI detail only through an exact supported control; sortable cards may include Update. Registered imports do not imply a new human choice or warm refresh. The [current Manager/Hermes outcome](provenance/agents-installed-2026-09-30.md#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) accepts Hindsight's rendered heading sequence and complete final paragraph plus Doctor changed-body visibility in the same running Manager. Individual AX clipping and warm-consumer withdrawal/refusal/restoration remain separate unfinished boundaries. Use the complete installed `skill-stack-doctor` for the qualified native palette route; never click a compound deployment card to open detail.
+```bash
+/Users/yheng/.skills-manager/bin/skills-manager-cli --skills-root /Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills --json repo status
+/Users/yheng/.skills-manager/bin/skills-manager-cli --skills-root /Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills --json agents list
+/Users/yheng/.skills-manager/bin/skills-manager-cli --skills-root /Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills --json skills show technical-writing-architect
+```
+
+These operations read native metadata and the selected full Markdown body; they do not deploy a package. Parse `--json`, nonzero exit codes and structured stderr. Do not infer content availability from a link alone.
+
+For GUI detail inspection, use the supported command palette described in the complete installed `skill-stack-doctor`. A sortable card can contain Update or deployment actions. Opening an inactive App can also trigger import backfill; use the CLI for an unattended inventory. Preserve the user's view and focus.
 
 ## Check complete maintenance sources
 
-Prefer a complete direct official Git source when it retains every required procedure, resource and applicable notice. Compare the latest stable publisher release separately from selected branch/pin freshness. Names, import paths and acquisition labels do not settle ancestry. Record immutable comparisons and necessary adaptations at the existing lineage owner.
+Prefer the author's complete official Git package when it includes all required instructions, resources and applicable notices. Verify exact and similar names against full content and history. A marketplace URL helps discovery; it does not establish publisher identity.
 
-Preserve license and attribution files outside a selected Skill subtree. The original Manager's removal guard can hold an update that would delete an added ancestor notice; it does not merge that notice automatically. Keep the notice and source binding. Follow the [executed notice recovery](provenance/agents-installed-2026-09-30.json#native_20261017_original_notice_recovery_and_preservation) and [official integration request](https://github.com/xingkongliang/skills-manager/issues/572). Do not force removal, install unreleased source, recreate publisher mirrors or add an updater.
+Check latest stable publisher content separately from the selected branch or pin. A native revision check can report no change while a different stable release exists. Keep a maintained distribution only for a demonstrated packaging, integration or continuity need; a `skills.sh` binding is not inherently incorrect.
 
-Use this repository's exact `skills/<name>` distribution for an owned package or justified maintained adaptation. Compare full primary-publisher changes, publish normally with signed full remote readback, then use original same-ID `skills update`. Verify full bytes/modes, affected readers, stricter policies, withdrawal and recovery. Native Hindsight, OpenMontage, REA and Agent Memory keep their separate source owners. Binding changes do not refresh running Hermes/Qwen sessions. Current choices belong to the [checkpoint](provenance/agents-installed-2026-09-30.md#current-checkpoint) and [native inventory](provenance/agents-installed-2026-09-30.md#facts); historical rollback remains in the [Git-maintenance acceptance](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#original-complete-distribution-native-git-maintenance).
+Keep licenses and notices from shared parent directories. An update with `held_back_removals` leaves the old package unchanged: preserve the listed paths rather than forcing deletion. [Manager Issue 572](https://github.com/xingkongliang/skills-manager/issues/572) remains the recorded ancestor-notice dependency.
 
-For structured public evidence, use original `ctx_execute_file` on the exact absolute input and explicitly project needed fields. Use complete native reads for Skills, required references and content to edit. Property-name matching can accidentally print an entire nested collection. The [original caller correction](provenance/native-stable-currency-20261006.json#native_20261008_lossless_receipt_and_context_caller_closeout) retains that failure and complete equality check. Keep input size, projected output, child timeout and whole-request deadline separate. No vendor patch, service restart or model-savings claim follows.
+For an owned package or justified adaptation, maintain changes here, retain publisher originals, publish the complete source, then update the same Manager ID. Hindsight, OpenMontage, REA and Agent Memory retain their native source owners. Do not edit central publisher content in place: an update can silently overwrite surviving paths.
 
-```javascript
-const d = JSON.parse(FILE_CONTENT);
-const a = d.native_20261008_original_manual_architecture_delivery_and_closeout;
-console.log(
-  JSON.stringify({
-    wholeGoalComplete: d.whole_goal_complete,
-    selectedAgents: a.selected_agents,
-    manualOnly: a.original_policies,
-    exactStageAbsent: a.exact_cleanup_accepted.exact_stage_absent,
-  }),
-);
-```
-
-[RepoWise readiness](provenance/agents-installed-2026-09-30.md#facts) distinguishes local indexing, useful retrieval, structural MCP and actual Hermes consent. Retain MCPorter and original services/clients; ToolHive is deliberately retired. Stored health does not verify current source bytes. The closed semantic miss and historical missing `readOnlyHint` retain their own scope. Use the actual consumer's native per-call consent or hold that call. Do not relabel trust, patch annotations, expand tools/network or rebuild a foreign index.
+For large public JSON evidence, use original `ctx_execute_file` with the exact absolute input and selected fields. Read Skills, required references and content to edit in full. Neither truncation nor a token score authorizes shortening a publisher package.
 
 ## Add, update or retire one package
 
-1. Identify the real task and selected consumer. Search exact/similar names in relevant catalogs, native marketplaces, publishers and installation history. A missed result does not prove absent upstream.
-2. Read the fixed complete package, references, notices, dependencies and effects. Preserve publisher identity, full originals and any justified reversible adaptation. Historical restoration and forward replacement are distinct claims.
-3. Preserve the full preimage and recovery choices. Missing content needs role-matched source/reference/notice/read/rollback qualification, not performance superiority. New workflows need useful tasks and relevant refusal controls; model-quality or reliability claims need matched comparisons.
-4. Preview and apply through the native owner. Check stable releases separately from selected-ref freshness. Version maintained changes because updates can overwrite them. Same-ID results must have no error or held removal. Never force away notices or reimport a renamed duplicate for rollback.
-5. Verify full files/modes, source selections, native references, exact readers/targets and unchanged foreign state. Reconcile and publish the existing recovery map in the same batch. Finish signed remote readback and exact owned disposable cleanup after holder checks.
+1. Name the real task, intended Agent and existing package owner. Check that a built-in tool or selected Skill does not already meet the need.
+2. Read the complete fixed source, resources, notices, dependencies and effects. Compare upstream changes with the current full preimage; preserve IDs, source bindings, choices, foreign siblings and rollback.
+3. Preview the native operation. Missing content needs complete-source and recovery acceptance; a new workflow also needs a useful task and relevant failure controls. Popularity is not that evidence.
+4. Apply only the admitted change through the printed original Manager executable. Installation defaults to library-only. Explicit `skills deploy <reference> --agent <key> --dry-run` previews an additive projection; `skills undeploy` withdraws it without removing the central package.
+5. Reconcile the affected consumer's native references, exports and stricter policies. Verify complete reads, withdrawal refusal and exact restoration. Update the existing `deployment-targets.json` and finish publication/readback and exact cleanup in the same batch.
 
-Inspect full same-task procedures before closing a short-card concern. Size, historical-capture parity, static grades and a manifest are diagnostics, not completeness or usefulness. The [short-entry recheck](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#remaining-short-entry-source-and-native-manager-strategy) retains those limits.
+For updates, `skills check <reference>` probes the selected source and `skills update <reference>` applies it. Review complete changes first; do not use `update --all` as a substitute for source and notice qualification.
 
-Complete historical content repairs remain in their original [evidence/worktree](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#complete-evidence-and-worktree-procedure-repair), [refactor/design/screenshot](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#complete-refactor-design-and-screenshot-procedure-repair), [governance/security/closeout](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#complete-governance-security-and-closeout-procedure-repair) and [evidence/data/quant/router/review](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#complete-remaining-evidence-data-quant-and-review-procedures) records. The [eight-repair reconciliation](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-eight-repair-reconciliation-and-new-omp-task-boundary) includes complete analysis/writing restorations, native delivery, recovery and exact cleanup. Read each receipt's full source, paths and limits; none proves universal content, natural triggering or all-Agent GUI completion.
+For an imported/local package with a verified upstream, use `skills set-source <reference> --git-url <url> --subpath <path> --dry-run`. A content-identical binding can retain the ID and choices. A changed source requires its separately authorized full replacement and rollback; do not force it or remove/reinstall to evade the guard.
+
+Keep installation, preset membership and deployment separate. Presets organize reusable groups. Legacy exclusive sync/apply is not the daily owner of independent Agent choices. Removing a package deletes its central copy and managed projections; withdrawing one Agent is the smaller operation.
 
 ## Task-selected capabilities
 
-Use native `skills list --tag <tag>` and `--deployed-to <agent>` to find the selected task subset. Current tags are `architecture`, `engineering`, `testing-review`, `security`, `operations`, `agent-tooling`, `research`, `writing`, `design`, `media`, `data-quant`, `machine-learning`, `productivity` and `planning`. Tags classify tasks; they do not rate quality or deploy packages. [Native tag/filter/recovery evidence](provenance/skill-stack-doctor/native-task-category-organization-20261016.json) preserves source and selection choices.
+Filter the original catalog by the actual Agent and task, then read the selected complete entry and its required resources:
 
-Apply MECE to responsibilities, defaults and uncovered needs, not publisher paragraphs. Useful specialists may overlap. SSOT names the existing owner of each fact. DRY removes independently maintained copies of knowledge, rules or execution logic; full publisher copies, exports, notices and recovery/evidence can legitimately repeat bytes. Use native operations and retain Agent-specific differences without a new router or shortened originals.
+```bash
+/Users/yheng/.skills-manager/bin/skills-manager-cli --skills-root /Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills --json skills list --deployed-to codex --tag writing
+```
 
-- Software/domain work uses complete `domain-modeling`, `codebase-design`, `grill-me` and engineering/review/testing procedures. [Matt Pocock selection](provenance/matt-pocock-collection/review.json) distinguishes stable formal sources from main/in-progress work. Selected `improve-codebase-architecture` keeps both manual-only policies. Its [native lifecycle/manual review](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-checkpoint--9-october-2026) does not prove running refresh or implemented refactor benefit.
-- `technical-writing-architect` owns shared truth/style/prose review. Documentation, changelog, dependency, API, issue, incident, risk and test packages retain their distinct procedures; author/project/schema authority governs style and effects.
-- Migration and SQL source tracing retain complete publisher resources and native `oasdiff`, SQLMesh/SQLGlot methods. Their [source/native record](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#complete-migration-and-native-sql-lineage-source-integration) separates useful local tracing from live data, migrations and optional services.
-- [market-data-contract-test](provenance/market-data-contract-test/lineage.json) and [manual-csv-lane](provenance/manual-csv-lane/lineage.json) use complete DuckDB originals for lexical preservation, full-cell CSV/Parquet parity and invalid-value checks. Point-in-time, calendar, adjustment, provenance and quant admission remain separate. Remote/state/extension examples grant no effects.
-- English `humanizer` and `writing-clearly-and-concisely`, Chinese `humanizer-zh`, presentation, PDF and video procedures support editing and media tasks. Native Codex Presentations/PDF remain primary; standalone PDF is selected for Claude/Hermes. [Artifact examples](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#writingmedia-batch-and-modern-capability-research) and the [matched writing task](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-bilingual-writing-task-and-exact-trial-closeout) retain scoped artifact/cost results, not detector guarantees, commercial eligibility or reliable global triggering.
-- [Archify lineage](provenance/archify/lineage.json) and `mermaid-design-review` support complete-source rendering with semantic and pixel review. New modes need their own useful-task acceptance. Architecture Publisher owns its adapter. Routine maintenance requires no diagram; historical Atlas input does not authorize foreign-lane migration.
-- HumanLayer's [original show-me](provenance/show-me/lineage.json) remains explicit opt-in for Codex/Claude. Preserve both original invocation-policy fields. Hermes lacks that policy and has no direct/shared projection; Muse retains user-invocable-only compatibility discovery. Installation grants no automatic diagram or browser opening.
-- Native memory/plugin owners retain storage and effect authority. Hindsight text does not prove automatic retention health. ADHD remains manual opt-in; OCR delegation is on-demand. Do not import native packages merely to simplify counts.
+Use the relevant native Agent key from `agents list`. Tags classify work; they do not deploy or rate quality. The current native filter and complete-read journey is linked from [Facts](provenance/agents-installed-2026-09-30.md#facts).
 
-The [native entry audit](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-native-entry-audit) records each reader and source. Compatibility roots can expose more than explicit projections; selections are not security filters. Natural triggering and actual App/IDE tasks need separate evidence.
+- Software and domain work: `domain-modeling`, `codebase-design` and the relevant engineering, review or testing procedure. Keep `improve-codebase-architecture` manual-only.
+- Technical documents: `technical-writing-architect`; use the document-specific specialist for an analysis, incident, changelog or research result.
+- Existing English/Chinese prose: `humanizer` or `humanizer-zh`. Preserve facts, qualifiers and the author's voice; neither proves authorship or detector evasion.
+- Diagrams: `archify`, `diagram-design` or `mermaid-design-review` according to the requested format. Load the real source and inspect the render; routine maintenance needs no diagram.
+- Presentations/PDF/video: the permitted native artifact Skill, or the selected standalone media procedure. Rendering and playback quality have their own acceptance.
+- Data and quant work: the selected source/contract procedure; use `quant-experiment-admission` before real-market or live-pilot conclusions.
+- Computer use: the actual authorized native Cua surface. An installed driver does not grant input, capture, authentication or foreground takeover.
+- Memory: the native memory/plugin owner. A Skill describing it does not prove retention or serving health.
+
+Use MECE for responsibilities, defaults and uncovered needs, not to rewrite publisher paragraphs. SSOT names the owner of each fact. DRY removes independently maintained duplicate knowledge or execution logic; complete publisher copies, notices, exports and recovery can legitimately repeat bytes.
+
+HumanLayer `show-me` and ADHD workflows stay opt-in. Preserve manual-only and disabled choices, including withdrawn Hermes projections where its native policy cannot enforce them. Natural selection and actual running-session refresh require evidence beyond complete reading.
 
 ## Ecosystem decisions
 
-Use the [current evaluation rules and primary/backup decisions](provenance/agents-installed-2026-09-30.md#evaluation-rules-and-primarybackup-decisions) for ranking and switching. Apply the same declared task and hard requirements to incumbent and candidates. A named backup becomes ready failover only after its exact takeover qualifies. The records below retain historical PoC limits; no new installation or untested current-release claim follows.
+The [current primary/backup decisions](provenance/agents-installed-2026-09-30.md#current-choices-and-reasons) own tool selection. Compare the same real task, source, permissions, lifecycle and operating burden for each candidate. A named backup is not ready failover until its exact takeover passes.
 
 ### Original Skills Manager GUI/CLI
 
-Skills primary. Retain the sole central owner, full versioned adaptations and preimages. The [current Manager outcome](provenance/agents-installed-2026-09-30.md#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) owns installed/detail/restoration acceptance. [Original content/Hermes recovery](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#original-manager-gui-recovery-and-exact-hermes-native-rollback) and [Qwen's isolated lifecycle](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#original-qwen-0250-complete-native-source-and-lifecycle-acceptance) retain their narrower scopes. Warm refresh and all-consumer automatic adoption remain unproved; Qwen remains intentionally unused.
+Selected Skills primary: one central library, source metadata, explicit Agent deployments, GUI and marketplace. Use its original CLI for maintenance and retain the user's App/backup choices.
+
+Manager does not automatically finish Hermes reference and warm-command transactions. [Current consumer acceptance](provenance/agents-installed-2026-09-30.md#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) names the accepted GUI/read scope and remaining limits.
 
 ### jiweiyeah/Skills-Manager
 
-Conditional local-link backup, uninstalled and not ready takeover. Its [original 2.2.0 qualification](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#original-skills-backup-native-qualification) passes a domain package's full lifecycle but broad adoption moves a non-Skill directory and repeated init re-enables a withdrawn companion. Acquisition/update/pin and current UUID/preset migration are unqualified. Advisories and ad-hoc/non-notarized distribution prevent silent promotion or quarantine removal.
+Conditional backup, not installed or ready takeover. Its recorded local-link lifecycle passed, while broad adoption, repeated init, UUID/preset migration and trust limits prevent promotion.
+
+Do not remove the incumbent or silently strip quarantine to make a candidate work. Reopen only for a relevant changed requirement or supported remedy.
 
 ### SkillsGate
 
-Retired: overlapping writers had no demonstrated configured remote-marketplace benefit. The [content repair/retirement record](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#official-skills-manager-gui-and-manager-consolidation) preserves recovery, not a new whole-host erasure claim.
+Retired because it added overlapping writes without demonstrated configured marketplace benefit. Preserve its dated recovery evidence.
+
+Its retirement does not authorize a new installer, another writer or blanket deletion of unrelated state.
 
 ### SkillKit / cc-skills
 
-Keep Manager. SkillKit's recorded nested-source update/withdrawal failures do not qualify central ownership. The human explicitly deferred cc-skills. Neither needs another installation.
+SkillKit is not the selected replacement; recorded nested-source update/withdrawal failures remain. The user deferred cc-skills.
+
+Use the existing Manager rather than install another management stack for feature counts.
 
 ### ToolHive Studio
 
-Deliberately retired by the human on 15 October. Do not reinstall or retain a cutover obligation. Preserve OrbStack and shared Docker CLI/configuration. [Current MCP choices](provenance/agents-installed-2026-09-30.md#complete-mcp-results-consent-and-lifecycle) supersede historical ToolHive-primary wording. MCPorter owns working execution/configuration, not a qualified unified GUI/marketplace.
+Deliberately retired. Do not reinstall or keep a pending cutover to it. Preserve OrbStack and shared Docker.
+
+Current MCP execution belongs to MCPorter and affected native services/clients; this is not an accepted unified GUI/marketplace.
 
 ### MCPHub / 1MCP
 
-MCPHub is the conditional broader candidate, uninstalled and not ready takeover. Its [original container admission](provenance/agents-installed-2026-09-30.json#native_20261018_MCPHub_original_container_admission) retains supply findings and management-environment inheritance; vulnerability matches do not all establish exploitability. Restricting host mounts does not remove the manager-secret boundary. No image install, patch or migration follows. 1MCP is not selected. Reopen only for a materially changed supported supply/isolation/takeover route that meets the same task and consumer requirements.
+MCPHub is the conditional broader candidate, not ready takeover. Recorded ordinary-owner admission, manager-environment inheritance, supply and connected-lifecycle limits remain. Host-mount restrictions do not remove the secret boundary.
+
+1MCP is not selected after connected withdrawal failed. MCP Linker is a narrower GUI/catalog pilot, not proven production takeover; some sync/tool-policy features remain paid. Full comparisons and exact limits stay in [the MCP outcome](provenance/agents-installed-2026-09-30.md#complete-mcp-results-consent-and-lifecycle).
 
 ### SkillAlchemy
 
-Uninstalled. The retained stable-source PoC fails format/prerequisite requirements and has no accepted creator-versus-creator benefit. Unreleased master is not stable.
+Uninstalled. Its retained stable-source PoC failed format/prerequisite requirements and did not establish useful creator-versus-creator benefit.
+
+Do not promote unreleased master as stable or introduce it merely to automate local rewrites.
 
 ### SkillOpt
 
-Deferred until a measured recurring failure warrants a trial. It optimizes strategies, not source/deployment management. A trial needs reviewed tasks, the current fixed model/endpoint, untouched holdout and full rollback. Private-session harvesting, scheduled optimization and short-card rewrites are excluded.
+Deferred until a measured recurring failure warrants a bounded trial. It optimizes strategies, not source or deployment management.
+
+A trial needs the fixed authorized model/endpoint, reviewed tasks, independent unexposed cases and rollback. No private-history harvesting, scheduler or short-card rewrite follows.
 
 ### Property-based testing and other modern sources
 
-Use task-fit pilots instead of bulk installation. The [retained testing reference](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#supported-native-custom-registration-and-current-projection-recovery) addresses nonvacuous properties/oracles; effort and triggering still need current-model acceptance. `to-questionnaire` has no accepted candidate inference after a timed-out control. Matt's historical `prototype` and the independently selected Emil same-name package are different sources. `writing-for-agents` and `retro` grant no whole-plugin setup or automatic policy edits. The [retained source portfolio](/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/modern-skills-portfolio/report.md) has the full counterexamples and prerequisites.
+Use task-fit pilots instead of bulk installation. A nonvacuous property needs an independent oracle and a real failure case; diagnostics and static grades are not model-task acceptance.
 
-The [original Hermes transaction](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-selection-bound-hermes-reference-transaction) and [source/read/closeout](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#bounded-native-task-rule-entry-and-closeout) retain selected reference repair and scoped withdrawal. Warm Dashboard/slash remains unfinished. Deployment includes native refs/exports/policies and refusal/restoration; Manager does not automate Hermes reconciliation. Its [original stable strategy/copy-mode test](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#remaining-short-entry-source-and-native-manager-strategy) is no shortcut to automatic integration.
-
-[OMP/OpenCode tool acceptance](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-original-omp-and-opencode-native-tool-boundary), [OMP 18.6.0 reading/manual policy](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-original-omp-1860-complete-reading-and-manual-policy) and [Qwen state/CLI lifecycle](https://github.com/HengYangDS/personal-agent-skills/blob/7be4642f7525b498732de94609dbcbaa5816521a/provenance/agents-installed-2026-09-30.md#original-qwen-state-separation-and-clean-cli-lifecycle) qualify their exact no-inference tools and sources. They do not configure everyday models or prove current automatic adoption. Later versions belong to [current maintenance](provenance/agents-installed-2026-09-30.md#remaining-latest-stable-maintenance).
-
-Cisco scanner and `plugin-eval` are on-demand diagnostics, not hooks or admission owners. `prompt-harness` retains complete Promptfoo resources; [prompt-red-team lineage](provenance/prompt-red-team/lineage.json) separates native fixed-code/echo controls from arbitrary LLM quality. Complete onboarding/research restorations retain known advisories and closed model budgets; a failed model attempt is no content-restoration veto.
+Cisco scanning, `plugin-eval` and `prompt-harness` are on-demand aids. Preserve their effect boundaries and closed budgets. The [evaluation rules](provenance/agents-installed-2026-09-30.md#evaluation-rules-and-primarybackup-decisions) and complete historical README retain source portfolios, examples and losing-candidate evidence.
 
 ## Complete publisher distribution sources
 
-The [original publisher-distribution recovery](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#complete-publisher-distribution-source-recovery) binds full procedures, references, notices, modes and original publisher identity. The historical signed `skills-source-2026-10-03` tag resolves to `264a1baba1d77c10dd5ace75b58a0ca038149885`. Its native same-ID recovery is dated evidence, not today's source selection. Preserve complete scenario metadata and full preimages for reindex/recovery. Current direct-publisher choices and notice limitations remain with the existing checkpoint and lineage owners.
+Read each package's existing lineage and the full original before an update. Preserve exact resources, shared notices, modes and necessary reversible adaptations.
+
+The historical source tag and recovery demonstrations do not select today's pin. Current source bindings and official-content obligations belong to the native Manager and [source outcome](provenance/agents-installed-2026-09-30.md#complete-useful-skill-sources).
 
 ## Recovery and acceptance
 
-Resolve destination HOME, source checkout, physical library and native installation owner. Read [AGENTS.md](AGENTS.md), the existing map and full package/native procedures before exposure. Recover sources/settings separately from credentials; preserve destination models, comments, stricter policies, disabled choices and extra roots.
+Resolve destination HOME, checkout, physical library, installation owner and actual reader. Restore configuration separately from credentials. Keep destination models, comments, stricter policies, disabled choices and native extras.
 
-Rebind local packages individually without sync. Restore exact selected Git sources with no-force preview/apply; a probe's observed revision is not a user-selected pin. Restore full original notices/shared sources and recorded restrictive modes from verified identities. Preserve custom definitions and complete scenario metadata, including intentionally empty membership directories, before native startup. Verify full reads, effective withdrawal refusal and exact restoration on the actual selected consumer. A clone or link alone cannot recover runtime state.
+Rebind local packages individually without sync; restore exact selected Git bindings with no-force preview/apply. Preserve full package preimages, notices, custom definitions, preset metadata and restrictive modes from the physical library's `deployment-targets.json` and [restrictive-mode record](provenance/restore-file-modes.json).
 
-The [same-Mac recovery](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#complete-current149-source-and-native-skill-setting-recovery), [separate macOS guest rehearsal](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#separate-macos-guest-source-and-native-binding-recovery), [credential-free fixed-source recovery](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#credential-free-fixed-source-recovery-on-separate-macos) and [engineering stable-reference recovery](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#official-engineering-stable-reference-recovery) retain their exact tested input sets and limits. A guest is not another physical host. The requested isolated lifecycle does not require independent-host/offsite recovery or every-plugin benchmarks.
+A clone restores files, not runtime availability. On each affected consumer, verify complete reads, withdrawal refusal and exact restoration. Hermes requires exact selected profile-relative references, the original complete-state writer and an effective supported command refresh; current Desktop warm refresh remains unproved. Qwen remains intentionally unused.
 
-Dependency and plugin recovery retain distinct owners: [Birdview](provenance/birdview/lineage.json), [OpenMontage](provenance/openmontage/lineage.json), [OMX](provenance/oh-my-codex/lineage.json), [primary-runtime plugins](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#original-primary-runtime-five-plugin-source-recovery) and [whole-bundle dependencies/bilingual rendering](https://github.com/HengYangDS/personal-agent-skills/blob/7be4642f7525b498732de94609dbcbaa5816521a/provenance/agents-installed-2026-09-30.md#original-dependency-recovery-and-bilingual-rendering). Read complete lock, payload/mode/link and rollback evidence before reuse. Preserve original sources and installation owners. Accounts, providers, audio/commercial eligibility, model tasks, user-session effects and design quality retain separate acceptance.
-
-[Original Ollama acceptance](provenance/native-stable-supply-20261006.json#native_20261009_1042_independent_original_Ollama_0402_current_body_and_consumer) does not select today's serving version; Fleet owns changed supply and service cutovers. [API integration](provenance/api-stitcher/lineage.json), [configuration diagnosis](provenance/config-doctor/lineage.json), [memory curation](provenance/memory-curator/lineage.json) and [native import](provenance/migrate-to-codex/lineage.json) retain complete source/native recovery. Memory writes need a direct human request. Native product Import remains default; the historical script is only for separately qualified offline use, not a central projector.
-
-The [configured-task/shared-rule trial](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-native-config-writer-task-and-shared-routing-rule), [context investigation](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#original-native-context-diagnostic-boundary), [bounded task/closeout](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#bounded-native-task-rule-entry-and-closeout) and [same-cwd preflight repair](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#same-cwd-native-task-preflight-repair) separate full reads from failed/unfinished natural tasks. Shared rules do not prove that running Agents loaded them. Preserve closed budgets; do not repeat unchanged inference or expand private access.
-
-The [Hermes provider prerequisite](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-native-hermes-provider-prerequisite-boundary), [Qwen 0.25.0 native acceptance](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#original-qwen-0250-complete-native-source-and-lifecycle-acceptance), [Qwen maintenance/Kernel closure](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#qwen-native-maintenance-reference-and-kernel-closure) and [dual-forge closeout](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#original-kernel-dual-forge-route-and-native-claude-context-closure) retain exact endpoint, identity, source and lifecycle limits. Prompt-free credential authorization and warm GUI/model use remain separate. Preserve other writers' current runtime changes.
+Dependency, plugin, service, model and GUI recovery have distinct owners. Do not restart a user session, reset a live cache, widen access or copy secrets to hide a failed lifecycle. Isolated native recovery is required; another physical/offsite host is not.
 
 ## History and housekeeping
 
-The complete pre-edit README is preserved in [signed source 96957ad](https://github.com/HengYangDS/personal-agent-skills/blob/96957ad2a74eafd5872901f1899bb28d9adf8389/README.md). Earlier complete maintenance rules are at `git show cce26faa1b3beee431ab38885a00e0fdcb8b9b9c:AGENTS.md` and `:README.md`; the older README log is at `git show 1bf44dc:README.md`. Historical numbers, failures and recovery keep their original scope. Follow current progress and the complete immutable original before repeating a procedure.
+The [complete prior README](https://github.com/HengYangDS/personal-agent-skills/blob/daec1c5a17c392775cacf55c4cca326233942d4a/README.md) preserves every former paragraph, reference, source portfolio, failed result and recovery qualification. Current operations follow [AGENTS.md](AGENTS.md) and the consumer inventory. Historical commands are evidence, not instructions to rerun.
 
-Classify durable evidence, active owned runtime, foreign/unknown state and proved disposable residue before cleanup. Preserve full originals, uniquely consumed recovery and required failures in their existing owner; remove only exact authorized disposable objects after full manifests/holder checks, without following links or touching user windows, models, credentials or foreign tasks. Kernel is retired recovery material, not a live manager. [Archive custody/public recoverability](provenance/kernel-current-native-retirement-20261005.json#native_20261009_original_archive_custody_and_public_recoverability) retains source/refs/mode evidence without claiming private SQLite integrity or runnable retired-runtime recovery.
+Classify durable evidence, active owned state, foreign/unknown state and proved disposable residue before cleanup. Keep complete originals and uniquely consumed recovery at their existing owner; delete only exact authorized disposable objects after holder and preservation checks.
 
-The [35-package maintenance closure](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#original-35-package-complete-maintenance-source-closure) and historical native Git-maintenance record retain publisher identity and complete resources. Current counts belong only to the native inventory. CLI-Anything packages retain separate complete commitments. Source/read/recovery evidence does not establish all-Agent usefulness or natural triggering.
+Kernel, Goose, SkillsGate, ToolHive and old Docker Desktop data have dated retirement evidence in [the closeout outcome](provenance/agents-installed-2026-09-30.md#exact-local-and-remote-closeout). Preserve OrbStack, native application roots, user windows, models, credentials and foreign work. Retired recovery is not a live manager.
 
-[Retained public MCP](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#native-retained-public-mcp-and-exact-codex-configuration) and [persistent public MCP/GUI recovery](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#original-claude-persistent-publicdocs-and-retained-gui-recovery) remain historical after ToolHive retirement. They do not authorize reinstalling it or certify current production identity, secret-bearing servers or running-session refresh.
-
-[Native execution repair](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#original-native-execution-and-complete-publisher-helper-preservation) and [independent review/headless task](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#original-native-review-correction-and-real-headless-session-task) preserve complete original helpers while retiring unnecessary host orchestration. The [hourly retrospective rule](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#activity-bound-hourly-agent-retrospective) is an active-work habit in the existing task owner, not a scheduler or proof of all-running-Agent compliance.
+Review after about sixty minutes of active work and before closeout in the existing task context. If work yields no meaningful progress, change the approach. This is an execution habit, not a scheduler, notification or proof that every running Agent has loaded the rule.
