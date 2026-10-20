@@ -32061,5 +32061,355 @@
     "review_date": "2026-10-21",
     "whole_goal_complete": false,
     "closure_deadline_adjustment": "Frozen batch0930–1000Z; source/download and diagnostic PoC completed0959Z. Post-diagnostic closeout deadlines were amended to1010Z, then1015Z, then1030Z while preserving originals and publishing. No further candidate trial after1010Z. Planning overrun is not goal completion."
+  },
+  "native_20261020_MCPLinker_280_App_original_preflight_and_DDWG_Taplo_acceptance": {
+    "record_type": "Original App security/signature preflight and precise sensitive-default GUI boundary; DDWG native source/custody/cache acceptance",
+    "observed_at_utc": "2026-10-20T10:56:19.060337+00:00",
+    "source_preimage_HEAD": "10667a1dd750f4556a63e5313b5308623bebf698",
+    "App": {
+      "tag": "v2.8.0",
+      "revision": "b68ccfd599b180d31447b19e0087cc09844f522d",
+      "official_Brew_cask": "mcplinker",
+      "dmg_sha256": "932690f181dfab8140238f7f18577dbd2d65d6b7be5dfd8c13e49e164ca0a1ac",
+      "bundle_id": "dev.milisp.mcplinker",
+      "codesign_deep_strict": "PASS",
+      "Gatekeeper": "accepted; Notarized Developer ID",
+      "full_manifest_objects": 9,
+      "full_manifest_regular_bytes": 22496406,
+      "installed_or_executed": false,
+      "production_frontend_packages": 148,
+      "production_registry_advisories": {},
+      "full_Bun_lock_packages": 396,
+      "full_Bun_audit_matches": [
+        "Babel",
+        "Browserslist",
+        "js-yaml",
+        "picomatch"
+      ],
+      "Rust_matches": {
+        "glib_0_18_5": "GTK non-Mac path",
+        "rand_0_7_3": "selectors build-dependency path; conditional advisory, complete binary impact not established"
+      },
+      "physical_scan_identified": "1 Apple App bundle only; compiled dependencies unidentified",
+      "zero_physical_matches_do_not_prove_safety": true,
+      "GUI_boundary": "Official initial selected client is claude (Claude Desktop). Existing config exists; content not read. No supported isolated initial client/HOME selector established. Pending human answer; no launch, config read, credential access, localStorage seed, vendor patch or global install."
+    },
+    "DDWG": {
+      "writer_root": "/Users/yheng/projects/data-department-work-guidelines-worktrees/20261004-20261005-quality-closeout",
+      "HEAD": "26a7ff96a99ecf2e736d96b23b4536802cb35b2b",
+      "source_change": "11 files; remove unused Taplo binary acquisition, GitHub/GitLab wiring and gzip-only branch; preserve TOML formatter",
+      "all73task_identity_status_nesting_tuples_unchanged": true,
+      "task_2_38": "open",
+      "package_lock_and_Taplo_formatter_config_unchanged": true,
+      "mise_lock": "absent at both revisions, not a changed lock",
+      "custody_member": "cd9e3d576ca43409e2f4dd08964fe5287cfd072722bd557eabcc893d0cb93693",
+      "six_complete_originals_bytes": 1054664,
+      "six_complete_originals_equal_native_custody": true,
+      "native_custody_mints_authority": false,
+      "member_verdict": "unknown",
+      "host_checks": "11/11 pass",
+      "OpenSpec_original_validate_all_strict": "8/8 pass",
+      "cache_absent_formatter": "96 files, zero changes, pass",
+      "artifact": {
+        "path": "/Users/yheng/projects/data-department-work-guidelines/.git/ethos/artifacts/d1673d32bfe1e86b9150c3c6682ddec5c5a547c332c9176df963ebd2d5746071.zip",
+        "bytes": 8020245,
+        "sha256": "d1673d32bfe1e86b9150c3c6682ddec5c5a547c332c9176df963ebd2d5746071",
+        "complete_zip_CRC_read": true,
+        "journal_rows": 1603,
+        "journal_sha256": "4e5c6aed7bb701e708ebf3c71cc61c0133bcbbd92f5cd374dc5d4ab2168fd5de",
+        "summary": {
+          "success": true,
+          "counts": {
+            "tests": 279,
+            "failed": 0,
+            "passed": 279,
+            "cancelled": 0,
+            "skipped": 0,
+            "todo": 0,
+            "topLevel": 279,
+            "suites": 0
+          },
+          "duration_ms": 8426.860667
+        },
+        "focused_141_claim": "Not independently established; full native journal proves 279/279 selected cases instead."
+      },
+      "cleanup": "four exact Taplo cache paths absent; 10,522,288-byte binary retired; four sibling metadata preimages preserved",
+      "formal_landing_hosted_CI_remote_retirement": "Not accepted. Older published proposals still consume Taplo; GitLab package329 remains consumed; no remote package deletion."
+    },
+    "complete_original_custody": {
+      "path": "provenance/mcp-gateway-pilot-doctor/mcplinker-280-App-preflight-originals-20261020.tar.gz",
+      "bytes": 582534,
+      "sha256": "e9e141ac1b0753c89f3188139ad2b7487461dae0ec692ab027ca3b5e94608fb0",
+      "files": [
+        {
+          "path": "App.grype.json",
+          "bytes": 5768,
+          "mode": "0o644",
+          "sha256": "6171e3d73139cc5090b577cdc27dfc8774c78e93d966c9cc2afb1cec073fcbe8"
+        },
+        {
+          "path": "App.sbom.json",
+          "bytes": 7936,
+          "mode": "0o644",
+          "sha256": "601a4b2828b15e2c185bb07bb9fa252df68fb980dc881bbea5e808a76e396e2b"
+        },
+        {
+          "path": "DDWG-artifact-complete-acceptance.json",
+          "bytes": 776,
+          "mode": "0o644",
+          "sha256": "ba9e451d908c3664ad9e66771bd0097c9d441b924345c2f77c956df39553b717"
+        },
+        {
+          "path": "DDWG-current-six-custody-acceptance.json",
+          "bytes": 4743,
+          "mode": "0o644",
+          "sha256": "cb9ee33c7d1a9c6bbb10ce6e1ea9811fe8be69a0eee9093d5ac929e6cf2d0802"
+        },
+        {
+          "path": "DDWG-native-custody-query-current.json",
+          "bytes": 4601,
+          "mode": "0o644",
+          "sha256": "60f15aa00f712af4949f9e2590fa61eb5ef10522c175548bc5985349360f6509"
+        },
+        {
+          "path": "DDWG-native-custody-query-current.stderr",
+          "bytes": 0,
+          "mode": "0o644",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "app_settings.rs",
+          "bytes": 1219,
+          "mode": "0o644",
+          "sha256": "0ca43ae8cae2b4e6c9b386d5ef3a3845d240813996fd41b82f7327a1e68b2902"
+        },
+        {
+          "path": "brew-fetch.stderr",
+          "bytes": 30,
+          "mode": "0o644",
+          "sha256": "856355cfc667095e9e0b8eedf159eaf7caa9f0ef746dc843240f061288c78181"
+        },
+        {
+          "path": "brew-fetch.stdout",
+          "bytes": 42,
+          "mode": "0o644",
+          "sha256": "6f572489a7d588b765a83d0176d75e471bd44be605a2441ec43a3f779b664720"
+        },
+        {
+          "path": "bun-audit-original.json",
+          "bytes": 2031,
+          "mode": "0o644",
+          "sha256": "af0e2a0e2154a030c23706529fcdd80a40d17103036e13f8b350012c5f4da51e"
+        },
+        {
+          "path": "bun-audit.stderr",
+          "bytes": 0,
+          "mode": "0o644",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "bun.lock",
+          "bytes": 127558,
+          "mode": "0o644",
+          "sha256": "2fddaf11d7ace14a3a1b71d3b06ec6398b0b9346b407d950b9ed8b9b850115a0"
+        },
+        {
+          "path": "client.rs",
+          "bytes": 20314,
+          "mode": "0o644",
+          "sha256": "f70841b293542ac5995adbdb11bf606564e080df5207ebd041134ac598fef610"
+        },
+        {
+          "path": "clientPathStore.ts",
+          "bytes": 2891,
+          "mode": "0o644",
+          "sha256": "0782173c89aa3220273d791385906f8c766e5e06e52210421a076d698debb411"
+        },
+        {
+          "path": "clients.rs",
+          "bytes": 8501,
+          "mode": "0o644",
+          "sha256": "d82f1b2d40ef67c760343b95fbd92857dc55ea07c4ac217203e71f18a9c643a6"
+        },
+        {
+          "path": "codesign.stderr",
+          "bytes": 227,
+          "mode": "0o644",
+          "sha256": "420b9385c0eed1508d38a6541086aed7fa0ab822f7fb1817756e0a9f708d983a"
+        },
+        {
+          "path": "codesign.stdout",
+          "bytes": 0,
+          "mode": "0o644",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "complete-original-App-manifest.json",
+          "bytes": 1289,
+          "mode": "0o644",
+          "sha256": "6802bf94fb9f15afa09c591ec414d088b0da84228b16eef0878a85f3c3322ca9"
+        },
+        {
+          "path": "cua-launch-current-schema.txt",
+          "bytes": 3433,
+          "mode": "0o644",
+          "sha256": "5761d75385a28bb2884e86eff3856ed71518234351e1db8af993845e7e737a9d"
+        },
+        {
+          "path": "cua-launch-schema.txt",
+          "bytes": 3433,
+          "mode": "0o644",
+          "sha256": "5761d75385a28bb2884e86eff3856ed71518234351e1db8af993845e7e737a9d"
+        },
+        {
+          "path": "detach.stderr",
+          "bytes": 95,
+          "mode": "0o644",
+          "sha256": "dd2e6d5d2227b9d3236b0a0f6cfe0fb59d68b9c29c990f4763c4a19ca9f7ae44"
+        },
+        {
+          "path": "detach.stdout",
+          "bytes": 17,
+          "mode": "0o644",
+          "sha256": "7a042615bf3722a3771413c5ae0834a1153311a88abad4deef4d8ad80a5c7273"
+        },
+        {
+          "path": "gatekeeper.stderr",
+          "bytes": 127,
+          "mode": "0o644",
+          "sha256": "add655ca2fc4a0fecfb2c9d46f9e0d3f3f2cac3a585133ca8048df9a348f0ef8"
+        },
+        {
+          "path": "gatekeeper.stdout",
+          "bytes": 0,
+          "mode": "0o644",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "grype.stderr",
+          "bytes": 0,
+          "mode": "0o644",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "lib.rs",
+          "bytes": 4701,
+          "mode": "0o644",
+          "sha256": "6c882c40ac8c4e221b11bad4e2cb312218930260401d49c55f4ce029dad15971"
+        },
+        {
+          "path": "mount.stderr",
+          "bytes": 182,
+          "mode": "0o644",
+          "sha256": "397cc021abd54dbd1c3b21133b76451ecfb23c1f78937dd2b27fbfcb841fcd7e"
+        },
+        {
+          "path": "mount.stdout",
+          "bytes": 1284,
+          "mode": "0o644",
+          "sha256": "d87c8460714049eb6af474ca13c9b6964080c0f1b426e914558814987ce0eccf"
+        },
+        {
+          "path": "official-tree.json",
+          "bytes": 124592,
+          "mode": "0o644",
+          "sha256": "5919f7834407dd9e3f557cbb73faf7673318f72820313a224ee7409fcc051f3f"
+        },
+        {
+          "path": "package.json",
+          "bytes": 2068,
+          "mode": "0o644",
+          "sha256": "3bf8ee65ad07ed027f2e7bc8c5e4d6f7cccfeb04ef656be65bebb2138d02913e"
+        },
+        {
+          "path": "production-advisories-original.json",
+          "bytes": 2,
+          "mode": "0o644",
+          "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+        },
+        {
+          "path": "production-advisory-query.json",
+          "bytes": 4094,
+          "mode": "0o644",
+          "sha256": "c6ce0e0bfb1c7b20006dc160cce26c46fd089e33847a8b120af242ccc5781979"
+        },
+        {
+          "path": "production-package-selection.json",
+          "bytes": 5568,
+          "mode": "0o644",
+          "sha256": "6319b75e92f1937bb0defd13c3ee3faa0d8d7abdddc58d20581f5e80e005efba"
+        },
+        {
+          "path": "rand-advisory.md",
+          "bytes": 1874,
+          "mode": "0o644",
+          "sha256": "2d3a02f38b5bf832ee640cf39d6e00c416f0a676881a0712ea792c9323dfbebd"
+        },
+        {
+          "path": "syft.stderr",
+          "bytes": 135,
+          "mode": "0o644",
+          "sha256": "70da49eb9c58b592b2a2dea2326245505ac096ed0f2312ff8282cb36afe9066c"
+        },
+        {
+          "path": "syft.stdout",
+          "bytes": 0,
+          "mode": "0o644",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "tauri-2.12.4-Cargo.toml",
+          "bytes": 9218,
+          "mode": "0o644",
+          "sha256": "0226bd683231ce3d1599d504ac85bbec1250ae2ff16078ed00f17ecb3fe62683"
+        },
+        {
+          "path": "tauri-2.12.4.crate",
+          "bytes": 329333,
+          "mode": "0o644",
+          "sha256": "f316751027fc2644221d1a448564d519efb07067fda584879d9cda966391d212"
+        },
+        {
+          "path": "tauri-utils-2.10.2-Cargo.toml",
+          "bytes": 3942,
+          "mode": "0o644",
+          "sha256": "e528ed648e4fdf92f34ea6390c15e0585dda3025f1f79c11bde1f7f225f6fc66"
+        },
+        {
+          "path": "tauri-utils-2.10.2.crate",
+          "bytes": 160193,
+          "mode": "0o644",
+          "sha256": "362ab21cd4cc713f2a02b1a9b5688198b1541cfb6907c4281e9190e0f0ef4aa3"
+        },
+        {
+          "path": "tauri.conf.json",
+          "bytes": 2263,
+          "mode": "0o644",
+          "sha256": "f0c3a763f460f8b698701cddbac2f55d337e3d406590f4ee4323b3fad1fcce64"
+        }
+      ],
+      "complete_original_readback_equal": true,
+      "consumer": "Root MCP GUI decision; complete scan/signature/source/failed-boundary evidence",
+      "release_condition": "Retain through GUI candidate decision and risk/upstream resolution."
+    },
+    "housekeeping": {
+      "exact_stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/mcplinker-280-App-preflight-20261020T1025Z",
+      "preimage_objects": 42,
+      "stage_regular_bytes": 844480,
+      "brew_download": "/Users/yheng/Library/Caches/Homebrew/downloads/50364c753553a2a516f6734e5c233298c860228cb86367901ec441fc3ee14cf6--MCPLinker_2.8.0_aarch64.dmg",
+      "brew_download_bytes": 7889483,
+      "brew_alias": "/Users/yheng/Library/Caches/Homebrew/Cask/mcplinker--2.8.0.dmg",
+      "dmg_release": "https://github.com/milisp/mcp-linker/releases/download/v2.8.0/MCPLinker_2.8.0_aarch64.dmg",
+      "sha256": "932690f181dfab8140238f7f18577dbd2d65d6b7be5dfd8c13e49e164ca0a1ac",
+      "holders_absent": true,
+      "stage_and_download_and_alias_absent": true,
+      "mounted_volume_detached": true,
+      "live_App_and_account_state_remain_absent": true,
+      "shared_Cua_daemon_preserved": true
+    },
+    "owner": "Root acceptance and candidate decision; DDWG remains unique shared migration/remote-aftercare writer; MCP remains service writer",
+    "next_action": "Await already-issued exact GUI boundary decision without repeated questions; admit one original quiet GUI/catalog journey only if approved. Accept changed owner delivery, not unchanged test replay. Preserve full same-running-client lifecycle requirement.",
+    "review_date": "2026-10-21",
+    "whole_goal_complete": false
   }
 }

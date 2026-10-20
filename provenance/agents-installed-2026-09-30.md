@@ -55,6 +55,27 @@ controller, scheduler, vendor patch or blanket Skill formatter follows.
 
 ## Facts
 
+The [original App preflight and DDWG acceptance](agents-installed-2026-09-30.json#native_20261020_MCPLinker_280_App_original_preflight_and_DDWG_Taplo_acceptance)
+qualifies MCP Linker 2.8.0's exact official Homebrew download, strict signature
+and notarized Gatekeeper acceptance. Production frontend advisory queries have
+no matches; the full lock has known matches and compiled dependencies remain
+unidentified. This is not a complete binary-safety or GUI verdict.
+The original App defaults to reading the existing Claude Desktop configuration.
+Its content was not read, no isolated initial selector is established, and the
+already-issued human decision remains pending. No App was installed or launched.
+Complete source/scan/signature originals are archived; the detached mount,
+owned stage, exact DMG and Brew alias are removed after custody and holder checks.
+
+DDWG's signed source `26a7ff9` retires unused Taplo binary acquisition while
+preserving its TOML formatter. Root independently reads all six native custody
+objects and the complete 8,020,245-byte test artifact: the original journal
+reports 279/279 selected cases, zero failures. Eleven host checks, eight strict
+OpenSpec validations and the 96-file cache-absent formatter pass. All 73 task
+identity/status/nesting tuples stay unchanged; task 2.38 stays open. Four exact
+cache paths are absent with sibling metadata preserved. This does not accept
+formal landing or hosted CI; older remote proposals still consume Taplo, so
+their package remains. Custody has unknown verdict and mints no authority.
+
 The [changed MCP Linker original pilot](agents-installed-2026-09-30.json#native_20261020_MCPLinker_280_free_management_CLI_010_original_PoC)
 qualifies the free basic-management CLI route in isolated public configuration.
 Its 13 native operations pass, with a separate Codex disabled-tool/model/timeout
@@ -347,12 +368,17 @@ accepted; absent old supplied receipts are not recreated or called preserved.
 A fully qualified unified MCP GUI/marketplace, production identity,
 argument consent, selected-tool enforcement and same-connected-caller
 withdrawal/refusal/restoration remain required. MCPorter is not that GUI.
-ToolHive stays retired. MCPHub 1.1.5 is the named conditional broader backup:
+ToolHive stays retired. MCPHub 1.1.7 is the named conditional broader backup:
 ordinary-owner stdio admission fails, administrator/ownerless children inherit
 the manager environment, and the original image has retained advisory matches.
 A host-mount restriction does not repair that secret boundary.
-MCP Linker is the narrower licensed GUI alternative; required Pro/Plus
-entitlements and actual takeover are unproved. Neither is installed or ready.
+MCP Linker 2.8.0 is the narrower GUI pilot: basic management is now free;
+cross-client sync and Codex tool policy remain paid. Original App preflight
+passes its signature boundary, not complete dependency safety. Its default
+Claude Desktop config read awaits the already-issued human decision before
+one quiet original GUI/catalog journey. Actual takeover and same-running-client
+withdrawal/refusal/restoration remain unproved. Neither candidate is installed
+or ready failover.
 1MCP's connected withdrawal fails; recorded other candidates do not meet
 the required management/catalog role. Full losing-candidate facts remain in the
 [complete predecessor comparison](https://github.com/HengYangDS/personal-agent-skills/blob/6badf73712030bf3607c5510e9064770347d20dd/provenance/agents-installed-2026-09-30.md#complete-mcp-results-consent-and-lifecycle).
