@@ -515,7 +515,8 @@ it does not declare every suggestion a failure. Preserve the suggestion result
 without counting it as a third proved defect. Effective suppression and missing
 policy bindings still require repair under the existing owner.
 
-Native member `7c8080d8` preserves five objects and 54,821 complete bytes;
+Native member `7c8080d8` in ETHOS's Git-common custody, not DDWG's,
+preserves five objects and 54,821 complete bytes;
 UNKNOWN and `mints_authority=false` mean custody, not migration approval.
 Its `source_commit` belongs to ETHOS, not the DDWG corpus. Later signed
 DDWG `6b4b4e7d` changes only dependencies in tasks `2.33` and `2.46.2`;
@@ -526,6 +527,11 @@ it is not a passing Prettier or unchanged-second-pass result.
 Keep that refusal and the five still-consumed original paths. All three
 prose-control scratch directories are absent; Root reruns no gate and writes
 no DDWG source, configuration or custody object.
+
+The [forward custody-scope clarification](agents-installed-2026-09-30.json#native_20261020_DDWG_prose_custody_authority_clarification)
+retains the DDWG owner's failed wrong-set query and its resolved ETHOS scope.
+Absence in DDWG's set is not lost ETHOS custody. DDWG owns any exact released
+transport-control cleanup; Root does not delete its originals or controls.
 
 The shared links trial is not qualified: native selection expects three files,
 but Lychee omits the valid literal name `selected [literal]*.md`. Its provider
@@ -632,23 +638,47 @@ Native compaction changes flags/usage anchors; private history-byte parity is
 not asserted. Repair-head CI failure stays owner-reported, not independently
 queried or rewritten as whole-suite qualification.
 
-All seven MEMORY outcomes remain open, including all-page/future-cron reliability,
-frozen 556 spans, 517 pending derived candidates, 548 failure markers, earlier
-RED/raw-ID recovery, current-source lifecycle, other consumers, streaming
-cancellation and same-session continuation/warm recovery.
-The recorded 31 identities/24 checked states are not completion.
-Q1.4/Q1.5 require a supported exact-scope/full-source/fixed-iteration preflight;
-independent Q5/Q7 work does not waive it.
+[MEMORY's scoped R1 source and terminal acceptance](agents-installed-2026-09-30.json#native_20261020_MEMORY_R1_local_canonical_scope_and_retirement_acceptance)
+now supersedes the expired 24-of-31 snapshot only for the explicitly versioned
+R1 successor. The original owner completed all seven R1 actions, finalized and
+published signed local canonical `cd14686c`; Agent Memory has no remote.
+Root reads the complete public plan/acceptance against those signed blobs and
+verifies all 31 stable markers, retired owned lane/branch, and preserved foreign
+Claude checkout and `semantica.log`. Private receipts remain with their owner;
+the reported sixteen-root cleanup and private preservation are not repeated or
+independently reread here.
 
-The original owner is idle with its goal blocked after expiry without confirmed
-renewal. Its newer final explicitly rejects interpreting a notification as
-renewal, collection, ingestion or private-byte preservation authority.
-Only that human-authorized native owner resolves renewal and resumes.
-Root preserves cadence and failed receipts; it does not renew, send unchanged
-prompts, harvest private sessions, take over stores/configuration or restart an
-externally paused model service.
+R1 delivers source-preserving read-only history, reviewed knowledge and selected
+code context. The exact Mem0 scope is empty, not useful fact retrieval.
+The original owner accounts for 556 spans and retains 548 failure markers;
+derived consolidation, generation fidelity and the 517 historical pending
+candidates are not thereby repaired. Broader desktop/model, current-source
+lifecycle, warm continuation and official guard/stable replacement remain
+not delivered. The seven original program outcomes are not replaced by R1.
+
+The diagnostic credential disclosure stays a failed historical incident with
+unknown external consequences. Human-authorized one-field Serena rotation and
+current admitted-path acceptance permit the scoped release; history erasure,
+certainty about external retention or an incident waiver were never required
+prerequisites. No live project server needed reconnection. Future cross-project
+calls may retain stale stdio configuration and require their original owner.
+Root reads no credential value or private evidence, renews no window and starts
+no runtime, generation or unchanged trial. Existing owners resume deferred work
+only on a material supported input/authority change.
 
 ### Remaining latest-stable maintenance
+
+[UV 0.13.3 native task and released-housekeeping acceptance](agents-installed-2026-09-30.json#native_20261020_UV_0133_original_task_and_released_housekeeping_acceptance)
+qualifies Fleet's original Homebrew upgrade, offline Python 3.12.15 environment
+creation and empty-package read. Root verifies all 26 current keg objects,
+complete old/current/final tool-list equality, exact command links and absence
+of the released 0.13.2 keg, recovery archive and test environment.
+The original formula-test routes refused; their failures remain, and full
+formula-test acceptance is not claimed. Both official locks retain the same
+654 external dependency versions and fourteen advisory IDs across eleven packages;
+compiled-Mac reachability is unproved. The 122 private tool metadata bindings
+are Fleet-proved, not independently read here. No upgrade or successful task is
+replayed; installed UV currency does not prove retained MCP process refresh.
 
 The [six-product acceptance](agents-installed-2026-09-30.json#native_20261020_six_stable_owner_consumers_and_housekeeping_acceptance)
 and [four-product acceptance](agents-installed-2026-09-30.json#native_20261019_four_tools_changed_acceptance_and_inventory_capture_closeout)
