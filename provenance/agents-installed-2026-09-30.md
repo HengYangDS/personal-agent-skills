@@ -15,6 +15,12 @@ same ID. Its 203 original files and exact modes match; all seven choices, global
 command links, other IDs and presets remain unchanged. Native backup `6da4089`
 has complete remote readback and preserved v3.1.0 rollback custody.
 
+The original Manager now also updates Hindsight's complete official npm Skill
+to 0.8.2 under its existing ID. All 15 choices, 262 IDs and 584 pairs remain;
+the 82,447-byte body matches the official Git blob. Native backup `c3dd8e48`
+has complete remote source/map readback and predecessor custody. The update
+does not prove warm user-session refresh or changed model behavior.
+
 [The complete signed predecessor](https://github.com/HengYangDS/personal-agent-skills/blob/6badf73712030bf3607c5510e9064770347d20dd/provenance/agents-installed-2026-09-30.md)
 retains every previous sentence, source link, invocation, count, failure and
 recovery condition. Its companion JSON retains all 240 existing root records.
@@ -95,6 +101,15 @@ invented Skills. Six retained imports are `communication-preferences`,
 `session-librarian`. The complete Hermes v0.22.2 comparison found consolidated
 PDF references and different same-name semantics; no safe automatic standalone
 replacement is proved. Preserve their originals, notices, IDs and choices.
+
+[Hindsight official 0.8.2 source acceptance](agents-installed-2026-09-30.json#native_20261020_Hindsight_082_official_same_ID_source_acceptance)
+verifies the complete one-file publisher package, native isolated same-ID
+update/rollback/withdrawal/refusal/restoration, full Manager and 15 target reads,
+and 3,601 unchanged other public package entries. Only the official gitlog
+append/reseed explanation and exact recovery-map source row change. Keep the
+native npm source owner, publisher bytes, models, configuration and user choices.
+The full 3,904-entry backup tree, both changed blobs and full predecessor match
+remote. Source reading is not natural triggering or warm-session revocation.
 
 The three concurrent maintained-source differences were closed by their
 original writer's signed transition and independent complete parity check.
@@ -485,7 +500,10 @@ Fleet now reports mise 2026.10.15 and an actual native task; Root has not yet
 accepted its complete public receipt. Do not repeat its risk question or upgrade.
 Sogou 625a to 625b requires its original manual installer and immediate real
 Chinese-input acceptance, preserving the working IME.
-OMX 0.21.21 is held for missing qualified official native assets; retain 0.21.20.
+The earlier OMX 0.21.21 missing-assets hold is historical. Current original npm
+is 0.21.23, while this Codex consumer still exposes its selected cached plugin
+0.21.18. Installed npm source does not prove supported plugin cutover or warm
+hook refresh; no setup, config rewrite or user-session restart was performed.
 ChatGPT remains protected. Archify's official full 3.2.0 live cutover and native
 backup are accepted in the first outcome; warm refresh is separate.
 Unknown Node holders/native cleanup coupling retain
