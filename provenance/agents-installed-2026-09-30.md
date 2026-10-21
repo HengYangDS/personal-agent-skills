@@ -320,14 +320,16 @@ publisher currency, full GUI rendering or all-Agent acceptance.
 | Dated runtime observations          | Archify 3.2.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX npm 0.21.25 / selected plugin manifest 0.21.24                                                        | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                                  |
 | REA installed/connected distinction | Original npm 6.7.0 and seven-file source parity accepted; earlier retained Codex MCP reported 6.5.0; later MCP-owner observation preserves disk disabled with no scoped entry-process match | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                                                      |
 
-[Current OMX native selection](agents-installed-2026-09-30.json#native_20261021_current_OMX_plugin_catalog_full_source_and_Root_read_acceptance)
-supersedes only the dated selected-plugin observation: original `codex plugin
-list` reports enabled 0.21.25, and all 30 cache files/execute bits equal the
-retained official npm 0.21.25 package. This Root's native catalog exposes its
-24 Skills and its complete Doctor entry is read from that exact cache.
-The global npm runtime is separately 0.21.26, already accepted in the finite
-npm batch. Installation actor and all earlier warm-session/hook refresh remain
-unproved; Root installs nothing and releases no consumed recovery.
+[The selected OMX follow-on](agents-installed-2026-09-30.json#native_20261021_OMX_Trivy_Container_changed_native_delivery)
+supersedes the earlier 0.21.25/0.21.26 observation on 21 October at 15:55 UTC.
+The original native catalog reports enabled plugin 0.21.27; its 29 complete
+Skill/hook/resource bodies and modes equal official 0.21.28, with only the
+descriptor version different. This Root reads the complete current Doctor.
+Global npm separately installs 0.21.28 with all 3,796 published files/modes
+and its original runtime binary equal to retained official inputs. Do not
+reinstall a content-identical plugin merely to change its label while original
+warm-cache pruning remains unresolved. Installation actor and earlier warm
+Skill/hook refresh remain unproved; Root changes no cache or user session.
 
 Four local bindings retain native source owners: Hindsight's npm Skill,
 OpenMontage, REA's npm Skill and canonical Agent Memory. They are not four
@@ -1260,6 +1262,23 @@ private preservation/cleanup; Root does not certify those uninspected bodies.
 
 ### Remaining latest-stable maintenance
 
+[The completed three-package batch](agents-installed-2026-09-30.json#native_20261021_OMX_Trivy_Container_changed_native_delivery)
+accepts original npm OMX 0.21.28 and Homebrew Trivy 0.76.1 / Apple Container
+1.6.0, without replaying installation or tests. Root verifies official OMX
+bytes/modes, all 113 preserved dependency metadata paths and its native binary;
+110 complete name/version identities include nested versions, while native
+production resolution has 109. The earlier 108-name projection was incomplete.
+All 47 installed Brew manifest files match; their prefix, read-only binary and
+SBOM transformations remain explicitly owner-proved. All 132 Trivy offline
+package identity rows agree across original baseline, candidate and installation.
+Container's original Formula test passes with its API server stopped; 67
+private-store metadata bindings are owner-proved only. Trivy's installed
+vulnerability database is dated 10 October, not current security coverage.
+The old kegs, both stages and eight exact download/alias paths are absent;
+complete originals and consumed recovery remain with their existing owners.
+Container real VM use, full Trivy remote-image/DB work and warm plugin/hook
+refresh remain unfinished. This batch ends before another version survey.
+
 [The changed RepoWise/MLX Audio installation](agents-installed-2026-09-30.json#native_20261021_RepoWise_MLXAudio_changed_installed_owner_acceptance)
 now independently resolves to the original sole UV environments: 0.58.0 and
 0.6.1, both Python 3.12.15, with all nine native exports intact. All 2,241 and
@@ -1389,8 +1408,8 @@ leaves the pending list and is not repeated or expanded into a new survey.
 Sogou 625a to 625b requires its original manual installer and immediate real
 Chinese-input acceptance, preserving the working IME.
 The earlier OMX 0.21.21 missing-assets hold and the following early-20-October
-0.21.18/0.21.24 transition are historical. Current original npm is 0.21.26 and
-selected plugin is 0.21.25, independently qualified in [Facts](#facts).
+0.21.18/0.21.24 transition and earlier 0.21.25/0.21.26 selection are historical.
+The changed 0.21.28 CLI / 0.21.27 plugin scope is qualified in [Facts](#facts).
 The earlier [complete native candidate and rollback](agents-installed-2026-09-30.json#native_20261020_OMX_original_plugin_cache_preservation_refusal_and_rollback)
 qualify same-ID isolated upgrade/rollback, 30 full reads, 30 withdrawal refusals
 and 30 restored reads on one connection. Only the descriptor version differs;
