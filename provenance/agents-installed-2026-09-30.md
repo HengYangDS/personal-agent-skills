@@ -493,6 +493,18 @@ The newly accepted
 completely reads one Skill, runs one native command and returns a truthful final.
 It is explicit routed use, not global triggering reliability.
 
+[Retained Hermes navigation and continuation](agents-installed-2026-09-30.json#native_20261021_Hermes_retained_navigation_continuation_acceptance)
+now accepts the original runtime owner's exact away/back journey on session
+`20261014_034809_b91d65`, followed by one no-tool answer referring to its earlier
+tool result. Root verifies the complete 3,097-byte public receipt, its digest,
+the same live process identity, native version and both restrictive export
+metadata. The owner reports all 130 prior complete messages and the system
+prompt unchanged; only two new messages and native usage accounting are added.
+Root does not read private exports or repeat GUI input. The receipt records
+native Raise as the input recovery, so this is not quiet-background-control
+qualification. Warm changed-Skill read/withdraw/refusal/restore, crash recovery
+and a useful business-project RepoWise answer remain unfinished.
+
 [The original Hermes RepoWise call and two real followups](agents-installed-2026-09-30.json#native_20261021_actionable_eight_outcome_owner_and_changed_acceptance_closeout)
 now close the previous "not connected" claim for that original session only.
 The returned health is stored analysis of Hermes installation-managed source,
