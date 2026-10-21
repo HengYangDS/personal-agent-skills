@@ -635,10 +635,12 @@ remain unaccepted. Preserve its foreign preimage and ID.
 Fleet is the sole Hermes configuration/lifecycle writer. It must demonstrate
 the complete Dashboard read and supported same-connection refusal/restoration
 when an effective authorized native control exists. Root accepts changed
-complete public evidence without configuration takeover. Keep consumed
-`build/runtime/work/skills-manager-1421-native-pilot-20261017/native-recovery`
-until that transition releases it. Qwen's earlier isolated lifecycle remains
-dated acceptance; intentionally unused Qwen has no login/model-task obligation.
+complete public evidence without configuration takeover. The old Manager
+upgrade recovery is now released at the [exact closeout](#exact-local-and-remote-closeout):
+its App/bridge and original GUI consumers already passed, while unfinished
+Hermes/Claude warm refresh remains a distinct native-consumer duty.
+Qwen's earlier isolated lifecycle remains dated acceptance; intentionally unused
+Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
 
@@ -1348,8 +1350,21 @@ and clean/no-scratch postflight; local editing alone does not qualify it.
 Root closes each changed batch's full-source/mode/target acceptance, ordinary
 publication/readback and exact no-follow cleanup before starting another.
 Fleet, MEMORY and Kernel custodians release their own consumed recovery.
-Manager native recovery, RepoWise cutover material and REA's restricted predecessor
-remain until the named consumer releases them. Separate physical/offsite-host
+[Expired Manager upgrade recovery retirement](agents-installed-2026-09-30.json#native_20261021_expired_Manager_recovery_native_retirement)
+removes the old 1.42.0/1.42.1 Apps, installer and exact support files:
+16 files, 14 directories and 127,529,404 logical bytes are absent. Physical
+reclamation is not measured. The current official 1.42.2 App, CLI and stamp,
+library selections and protected original evidence keep complete bytes and
+metadata. The first preflight refused rounded nanoseconds before deletion;
+decimal-string metadata corrected that caller defect. No App, session or
+configuration was restarted or changed.
+
+The original Ruff native clean also retires the sole unused 910-byte cache.
+These are real housekeeping closures, not new Skill capability or warm-refresh
+acceptance. The retained signed source and complete archives preserve failures
+and prior consumer evidence; the released old binaries are not copied into
+another archive. RepoWise cutover material and REA's restricted predecessor
+remain until their actual named consumer releases them. Separate physical/offsite-host
 recovery is excluded; isolated native lifecycle remains required.
 An unresolved recovery keeps its exact binding, exit condition and review date.
 No blanket purge, revived Kernel, wrong-network intranet probe or foreign cleanup.
