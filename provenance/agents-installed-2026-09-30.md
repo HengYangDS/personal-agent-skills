@@ -7,6 +7,17 @@ separate acceptance.
 
 ## Current checkpoint
 
+[Actionable identifier-migration guidance](agents-installed-2026-09-30.json#native_20261022_DDWG_identifier_migration_content_and_exact_cleanup_acceptance)
+now has independent content acceptance at signed DDWG `8ca0c894`.
+The real department document adds same-snapshot/cutoff comparison, entity/grain/time
+rules, old/new match status, duplication and row-level identity checks. Review
+corrects the mistaken instruction to find new matches among unmatched rows.
+All five original document gates and OpenSpec 8/8 pass; no suite or rendering
+is replayed. The native owner retains 40 originals in 19 complete custody blobs.
+All 47 released transport files and the empty render directory are absent;
+17,422 declared sibling entries remain unchanged. This is useful policy writing,
+not a validated dataset, team adoption, formal landing or full migration.
+
 [Two actual duplicate retirements](agents-installed-2026-09-30.json#native_20261022_DDWG_two_duplicate_retirements_original_acceptance)
 now have independent local acceptance at signed DDWG `7aed5d2e` and `afc83f42`.
 The existing writer removes obsolete metadata-coordinate mapping and duplicate
