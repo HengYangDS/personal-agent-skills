@@ -1009,6 +1009,18 @@ is authorized by this summary.
 
 ### One native task-artifact completion contract
 
+[The original-consumer evidence transport closure](agents-installed-2026-09-30.json#native_20261022_DDWG_original_consumer_transport_and_exact_closeout_acceptance)
+replaces one 14,651,103-byte selected member with its 7,525-byte successor.
+Root verifies the complete original, six stdout streams, exact payload reconstruction
+and historical Git blob through the original DDWG installed reader. The actual
+writer consumer command/output and original release controls agree. All original
+bytes remain in native custody; selected-body reduction is not disk reclamation
+or lifetime repair. The exact 27-file scratch is absent. Original cleanup preserved
+four source roots; current DDWG roots and ETHOS main still match, while the
+independent ETHOS release worktree has since changed to 7c6b8e55. That work is
+preserved, not rolled back to make an old snapshot green. Do not expand this
+acceptance to tools retirement, further transport records or formal landing.
+
 [The independent exact-source editorial review](agents-installed-2026-09-30.json#native_20261022_DDWG_independent_exact_source_editorial_and_released_stage_acceptance)
 passes for DDWG source `e186e99c` and tree `c8bebd90` only. Root accepts the
 original bounded reviewer judgment after complete report/native-member reads,
