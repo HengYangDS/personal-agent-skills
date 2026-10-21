@@ -289,6 +289,87 @@ class ReaderTests(unittest.TestCase):
                         READER.main([THREAD, *args])
                     self.assertEqual(raised.exception.code, 2)
 
+    def cancel_cli(self, mode: str, sig: signal.Signals) -> None:
+        native = "\n".join(
+            [
+                "import json, os, sys, time",
+                "for line in sys.stdin:",
+                "    request = json.loads(line)",
+                "    method = request.get('method')",
+                f"    if method == 'initialize' and {mode!r} == 'initialize':",
+                "        os.write(REPORT_FD, (str(os.getpid()) + chr(10)).encode())",
+                "        time.sleep(30)",
+                "    if method == 'initialize': result = {}",
+                "    elif method == 'thread/read':",
+                "        os.write(REPORT_FD, (str(os.getpid()) + chr(10)).encode())",
+                "        time.sleep(30)",
+                f"    elif method == 'thread/items/list': result = {{'data': [{ASK!r}]}}",
+                "    else: continue",
+                "    print(json.dumps({'id': request['id'], 'result': result}), flush=True)",
+            ]
+        )
+        fixture = "\n".join(
+            [
+                "import os, runpy, subprocess, sys, time",
+                "original = subprocess.Popen",
+                "report = os.dup(sys.stdout.fileno())",
+                f"native = {native!r}.replace('REPORT_FD', str(report))",
+                "def spawn(argv, **kwargs):",
+                "    global child",
+                "    child = original([sys.executable, '-I', '-c', native], pass_fds=(report,), **kwargs)",
+                "    return child",
+                "subprocess.Popen = spawn",
+                "sleep = time.sleep",
+                "def polling_sleep(seconds):",
+                "    os.write(report, (str(child.pid) + chr(10)).encode())",
+                "    sleep(seconds)",
+                "time.sleep = polling_sleep",
+                "sys.argv = sys.argv[1:]",
+                "runpy.run_path(sys.argv[0], run_name='__main__')",
+            ]
+        )
+        args = ["--marker", MARKER, "--wait", "30", "--interval", "10"] if mode == "polling" else ["--meta"]
+        process = ORIGINAL_POPEN(
+            [sys.executable, "-I", "-B", "-c", fixture, str(SCRIPT), THREAD, *args],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            start_new_session=True,
+        )
+        child = None
+        try:
+            self.assertTrue(select.select([process.stdout], [], [], 3)[0])
+            child = int(process.stdout.readline())
+            self.assertEqual(os.getpgid(child), child)
+            process.send_signal(sig)
+            process.wait(timeout=3)
+            deadline = time.monotonic() + 1
+            while time.monotonic() < deadline:
+                try:
+                    os.kill(child, 0)
+                except ProcessLookupError:
+                    break
+                time.sleep(0.01)
+            with self.assertRaises(ProcessLookupError):
+                os.kill(child, 0)
+            self.assertEqual(process.returncode, 128 + sig)
+        finally:
+            if child is not None:
+                try:
+                    os.killpg(child, signal.SIGKILL)
+                except ProcessLookupError:
+                    pass
+            if process.poll() is None:
+                process.kill()
+            process.wait(timeout=3)
+            process.stdout.close()
+            process.stderr.close()
+
+    def test_cli_normal_signals_reap_owned_app_server(self) -> None:
+        for mode in ["initialize", "read", "polling"]:
+            for sig in [signal.SIGINT, signal.SIGTERM]:
+                with self.subTest(mode=mode, signal=sig):
+                    self.cancel_cli(mode, sig)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

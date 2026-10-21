@@ -50,9 +50,9 @@
         "path": "SKILL.md",
         "kind": "file",
         "mode": 420,
-        "bytes": 6142,
-        "sha256": "56661f14539a2033034054728a51ce6803c79712c17716d1715137a9fc1e3114",
-        "git_blob": "90e0fc4794838cb8da878460727d16f710917c0a"
+        "bytes": 6254,
+        "sha256": "f25e0cd503c71b042b1cf5870380ff10d46828fd808d0f40fb031830b4f2b6bd",
+        "git_blob": "19bf3dfa6e318d8e823c9f18eca82182a52df7dc"
       },
       {
         "path": "scripts",
@@ -63,12 +63,12 @@
         "path": "scripts/read_codex_thread.py",
         "kind": "file",
         "mode": 420,
-        "bytes": 11788,
-        "sha256": "572aa0beb9c18b80fd85c775b8ab5506723512fe826544c841f92d19959d20e0",
-        "git_blob": "1fc41c1d4b371687539befbb745e80319b4afbd2"
+        "bytes": 12174,
+        "sha256": "12549fb44b1461f39691b672adb8916af15ec70b8479f8d3f86742461e4c98d1",
+        "git_blob": "3825fdda1c9f6314c84f76f1ded2ff4b003a70bb"
       }
     ],
-    "adaptation": "Full local reader with exact marked-request and later final_answer reply-prefix correlation across turn boundaries, complete text output, absolute request/total deadlines, argument validation and owned process cleanup. The original handoff remains byte-exact in provenance. Cleanup now terminates descendants remaining in the owned process group after its leader exits; escaped sessions are outside scope.",
+    "adaptation": "Full local reader with exact marked-request and later final_answer reply-prefix correlation across turn boundaries, complete text output, absolute request/total deadlines, argument validation and owned process cleanup. The original handoff remains byte-exact in provenance. Cleanup now terminates descendants remaining in the owned process group after its leader exits; escaped sessions are outside scope. CLI SIGINT/SIGTERM cancellation unwinds the same cleanup with exit130/143; SIGKILL is explicitly outside scope.",
     "reversible_patch": "local-maintenance.patch",
     "source_revision": "05e05906a3de50c8944695337158c1850225b1a0",
     "resolved_default_branch": "main"
@@ -136,6 +136,16 @@
         "marker_limit": "Historical marker outside inspected30-page window; no positive reply or regression claim."
       },
       "cleanup": "Exact owned fixture and Manager namespace absent; complete original archive published at4380a32; actual selected package preserved."
+    },
+    "normal_signal_cleanup_20261021": {
+      "preimage_commit": "f3cf525252e7b84988b081b66dae27ece5519a0c",
+      "cause": "CLI default SIGTERM ended the reader without unwinding owned app-server cleanup",
+      "regression": "test_cli_normal_signals_reap_owned_app_server",
+      "scope": "SIGINT/SIGTERM during initialize, active native read and polling sleep; imported module signal handlers unchanged",
+      "predecessor_RED": "observed owned child survives, caller then removes exact child",
+      "candidate_GREEN": "native CLI entry exits130/143 and exact child absent; full Python3.12 suite",
+      "recovery": "complete Git preimage and native same-ID rollback; no added package files",
+      "limits": "SIGKILL, escaped groups, Windows/other hosts and warm user-session refresh remain unproved"
     }
   },
   "external_effects": {

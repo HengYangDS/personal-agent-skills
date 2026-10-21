@@ -64,7 +64,7 @@
   ],
   "baseline_native_meta": {
     "exit_code": 0,
-    "stdout": "{\"id\": \"019f746f-26be-7f11-965a-4f75e4a8e257\", \"name\": \"[专题] SKILLS\", \"preview\": \"盘点本机 SKILLS 完整情况以及涉及到的仓库\", \"cwd\": \"/Users/yheng\", \"source\": \"vscode\"}\n",
+    "stdout": "{\"id\": \"019f746f-26be-7f11-965a-4f75e4a8e257\", \"name\": \"[\u4e13\u9898] SKILLS\", \"preview\": \"\u76d8\u70b9\u672c\u673a SKILLS \u5b8c\u6574\u60c5\u51b5\u4ee5\u53ca\u6d89\u53ca\u5230\u7684\u4ed3\u5e93\", \"cwd\": \"/Users/yheng\", \"source\": \"vscode\"}\n",
     "stderr": ""
   },
   "original_pending_reply_probe": {
@@ -94,8 +94,8 @@
       "stderr": "",
       "identity": {
         "id": "019f746f-26be-7f11-965a-4f75e4a8e257",
-        "name": "[专题] SKILLS",
-        "preview": "盘点本机 SKILLS 完整情况以及涉及到的仓库",
+        "name": "[\u4e13\u9898] SKILLS",
+        "preview": "\u76d8\u70b9\u672c\u673a SKILLS \u5b8c\u6574\u60c5\u51b5\u4ee5\u53ca\u6d89\u53ca\u5230\u7684\u4ed3\u5e93",
         "cwd": "/Users/yheng",
         "source": "vscode"
       },
@@ -946,7 +946,7 @@
       "owned_child_cleanup_bound_seconds": 1,
       "native_execution_session": 10099,
       "exit_code": 0,
-      "complete_stdout": "[re:e7fae35e-codex-thread-messaging-skill]\n\n本 Skill 的收录、发布、部署与清理已闭环。\n\n| 项目 | 最终结果 |\n|---|---|\n| Manager ID | `94e457b1-186e-4059-a6c5-6876ad1891d7` |\n| 包源码提交 | `ad40b6f709f19dab5c97fef3adffa6f0456c1410` |\n| 签名收尾提交 | `8b40ec24a0ce99eae5a0f1407317c61836285ca3` |\n| Library 备份 | `54ee90bb0a5d4bc37436a0ca1f0f9aebaae9908f` |\n| 部署 | 仅 Claude Code；未部署 Codex、Hermes |\n\n**验证结果**\n- 原生安装、同 ID Git 来源绑定和更新通过。\n- Claude 原生全文读取、同连接撤回拒绝与恢复通过。\n- 12 项读取器测试、20 项 Markdown 测试通过。\n- 远端完整树、模式及相关文件逐字节核对一致。\n- 原件和本地维护来源记录完整保留，未冒称厂商 Skill。\n\n**收尾**\n清除 1,031 个本轮测试文件或链接及两个测试目录；保留已部署技能、你的等待进程和原始交接包，未改变其他部署选择。\n\n你的真实会话加载与调用结果已按“对方实测报告”记录。新一轮最终回复读回、自然触发、Windows 和异机使用尚未独立验证。\n\n[完整验收记录](/Users/yheng/projects/personal-agent-skills/provenance/codex-thread-messaging/native-admission.json)\n\n你方读回本条最终回复并确认退出码为 `0` 后，即可删除临时交接包。更大的本机 Skills/MCP 目标未因此标记全部完成。\n",
+      "complete_stdout": "[re:e7fae35e-codex-thread-messaging-skill]\n\n\u672c Skill \u7684\u6536\u5f55\u3001\u53d1\u5e03\u3001\u90e8\u7f72\u4e0e\u6e05\u7406\u5df2\u95ed\u73af\u3002\n\n| \u9879\u76ee | \u6700\u7ec8\u7ed3\u679c |\n|---|---|\n| Manager ID | `94e457b1-186e-4059-a6c5-6876ad1891d7` |\n| \u5305\u6e90\u7801\u63d0\u4ea4 | `ad40b6f709f19dab5c97fef3adffa6f0456c1410` |\n| \u7b7e\u540d\u6536\u5c3e\u63d0\u4ea4 | `8b40ec24a0ce99eae5a0f1407317c61836285ca3` |\n| Library \u5907\u4efd | `54ee90bb0a5d4bc37436a0ca1f0f9aebaae9908f` |\n| \u90e8\u7f72 | \u4ec5 Claude Code\uff1b\u672a\u90e8\u7f72 Codex\u3001Hermes |\n\n**\u9a8c\u8bc1\u7ed3\u679c**\n- \u539f\u751f\u5b89\u88c5\u3001\u540c ID Git \u6765\u6e90\u7ed1\u5b9a\u548c\u66f4\u65b0\u901a\u8fc7\u3002\n- Claude \u539f\u751f\u5168\u6587\u8bfb\u53d6\u3001\u540c\u8fde\u63a5\u64a4\u56de\u62d2\u7edd\u4e0e\u6062\u590d\u901a\u8fc7\u3002\n- 12 \u9879\u8bfb\u53d6\u5668\u6d4b\u8bd5\u300120 \u9879 Markdown \u6d4b\u8bd5\u901a\u8fc7\u3002\n- \u8fdc\u7aef\u5b8c\u6574\u6811\u3001\u6a21\u5f0f\u53ca\u76f8\u5173\u6587\u4ef6\u9010\u5b57\u8282\u6838\u5bf9\u4e00\u81f4\u3002\n- \u539f\u4ef6\u548c\u672c\u5730\u7ef4\u62a4\u6765\u6e90\u8bb0\u5f55\u5b8c\u6574\u4fdd\u7559\uff0c\u672a\u5192\u79f0\u5382\u5546 Skill\u3002\n\n**\u6536\u5c3e**\n\u6e05\u9664 1,031 \u4e2a\u672c\u8f6e\u6d4b\u8bd5\u6587\u4ef6\u6216\u94fe\u63a5\u53ca\u4e24\u4e2a\u6d4b\u8bd5\u76ee\u5f55\uff1b\u4fdd\u7559\u5df2\u90e8\u7f72\u6280\u80fd\u3001\u4f60\u7684\u7b49\u5f85\u8fdb\u7a0b\u548c\u539f\u59cb\u4ea4\u63a5\u5305\uff0c\u672a\u6539\u53d8\u5176\u4ed6\u90e8\u7f72\u9009\u62e9\u3002\n\n\u4f60\u7684\u771f\u5b9e\u4f1a\u8bdd\u52a0\u8f7d\u4e0e\u8c03\u7528\u7ed3\u679c\u5df2\u6309\u201c\u5bf9\u65b9\u5b9e\u6d4b\u62a5\u544a\u201d\u8bb0\u5f55\u3002\u65b0\u4e00\u8f6e\u6700\u7ec8\u56de\u590d\u8bfb\u56de\u3001\u81ea\u7136\u89e6\u53d1\u3001Windows \u548c\u5f02\u673a\u4f7f\u7528\u5c1a\u672a\u72ec\u7acb\u9a8c\u8bc1\u3002\n\n[\u5b8c\u6574\u9a8c\u6536\u8bb0\u5f55](/Users/yheng/projects/personal-agent-skills/provenance/codex-thread-messaging/native-admission.json)\n\n\u4f60\u65b9\u8bfb\u56de\u672c\u6761\u6700\u7ec8\u56de\u590d\u5e76\u786e\u8ba4\u9000\u51fa\u7801\u4e3a `0` \u540e\uff0c\u5373\u53ef\u5220\u9664\u4e34\u65f6\u4ea4\u63a5\u5305\u3002\u66f4\u5927\u7684\u672c\u673a Skills/MCP \u76ee\u6807\u672a\u56e0\u6b64\u6807\u8bb0\u5168\u90e8\u5b8c\u6210\u3002\n",
       "stderr": ""
     },
     "deployed_helper_sha256": "ed63607a78d6a6810ee9df43175e836f192a29b6516bfb51a8874bbb390c3c48",
@@ -1036,5 +1036,46 @@
       "complete_original_custody": "4380a32ecbdbeab358952361f814469e8353ce82:provenance/codex-thread-messaging/native-cli-01630-20261021.tar.gz",
       "actual_selected_live_package_preserved": true
     }
+  },
+  "native_20261021_normal_signal_cleanup_repair": {
+    "observed_at_utc": "2026-10-21T03:13:39.127423+00:00",
+    "preimage_commit": "f3cf525252e7b84988b081b66dae27ece5519a0c",
+    "regression": {
+      "name": "test_cli_normal_signals_reap_owned_app_server",
+      "RED_exit": 1,
+      "GREEN_exit": 0,
+      "scope": [
+        "SIGINT",
+        "SIGTERM",
+        "initialize",
+        "native read",
+        "polling sleep"
+      ],
+      "source_suite": 14,
+      "Python312_suite": 14
+    },
+    "native_fixture": {
+      "manager_id": "1e1ad0ad-db8d-4012-9958-fd5ccdaf6336",
+      "complete_original_Claude_cycle": true,
+      "five_phases": [
+        "candidate",
+        "rollback",
+        "restored",
+        "withdrawn",
+        "restored-final"
+      ],
+      "read_refusal": true,
+      "model_requests": 0,
+      "caller_session": 65130,
+      "terminal_exit": 0
+    },
+    "publication_and_live_update": "pending; do not infer deployment from source acceptance",
+    "limits": [
+      "SIGKILL",
+      "escaped groups",
+      "Windows/other hosts",
+      "warm user-session refresh"
+    ],
+    "whole_goal_complete": false
   }
 }
