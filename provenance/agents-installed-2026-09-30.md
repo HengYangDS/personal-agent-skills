@@ -1320,6 +1320,28 @@ private preservation/cleanup; Root does not certify those uninspected bodies.
 
 ### Remaining latest-stable maintenance
 
+[Five official Python revisions and imported-pip repair](agents-installed-2026-09-30.json#native_20261022_five_Python_native_import_cache_and_exact_cleanup_acceptance)
+now close the original same-version Brew batch: 3.11.17_1, 3.12.15_1,
+3.13.16_1, 3.14.8_3 and 3.15.0_1. All five exact installed Formula tests
+pass in their original execution; Root does not rerun them. Actual isolated
+same-prefix imports now return pip 26.2.2 and certifi 2026.10.19.
+The diagnosed timestamp/size collision kept old bytecode alive after official
+source replacement. Native checked-hash compileall rebuilds exactly 21 stale
+caches without changing source; the original owner verifies all 1,492 pip code
+objects agree. Two CA-file differences are original Homebrew projections,
+not local patches. Six old bundled advisory matches remain; no new match is
+added and the certifi match is removed. Compiled reachability is unproved.
+
+Root independently verifies all 27,359 current objects' full bytes, modes,
+owners and literal links, all 117 archive originals, and exact released-path
+absence. The old 3.11/3.12 kegs and qualification/test scratch are gone;
+loaded 3.13/3.14/3.15 predecessors remain with their actual consumers until
+owner release and no loaded mapping, with review on 23 October. Retired logical
+bytes are not measured physical reclamation. Python compatibility lines,
+project locks, models and services remain unchanged. This is maintenance and
+actual imported-code repair, not original Hermes project use or warm lifecycle.
+The finite batch ends; no rolling survey or unchanged GUI/resume/query follows.
+
 [Multica Desktop 0.6.5 installation](agents-installed-2026-09-30.json#native_20261021_Multica_065_original_Desktop_closeout_acceptance)
 closes its finite official-source batch without launching the App or changing
 models, credentials or services. All current publisher bytes/modes/links and
