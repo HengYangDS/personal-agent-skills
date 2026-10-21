@@ -1004,6 +1004,25 @@ resolves that premise without another mechanism. Shared Vale/config/link/history
 and task equivalence, hosted supply and predecessor retirement still need their
 actual owner acceptance; passing current predecessor checks do not prove replacement.
 
+[Relocated native installed-entry acceptance](agents-installed-2026-09-30.json#native_20261021_DDWG_relocated_installed_entry_and_source_independent_document_acceptance)
+closes the Darwin ARM64 source-independent document task at DDWG `96d4dbf4`
+and runtime `afc110a4`, not the complete supply migration. The real original
+`mise exec --locked -- ethos` entry runs after its installation archive is moved
+away, in an independent no-alternates checkout with no `node_modules`.
+All six selected document checks pass: registry, links, Markdown lint, schemas,
+prose and official OpenSpec. Complete original reports preserve thirteen registry
+entries, thirty-six Markdown inputs and eight strict OpenSpec items.
+Root independently reads and verifies the retained originals; no gate is rerun.
+
+The ninety-seven operation originals and fourteen progress/cleanup originals
+remain in DDWG native custody with complete hash, size and restrictive-mode
+readback. Their exact producer copies and the temporary installed/source/archive
+root are absent. The signed `65dc80a2` task update keeps `2.38` unchecked.
+Native Mise uninstall still fails on sealed runtime directories; public supply,
+Windows, whole-floor equivalence, working/candidate links, repository proof,
+landing and hosted publication remain open with their existing owners.
+The next action omits this accepted journey and retains those exact dependencies.
+
 The ETHOS coordinator, admitted `20261019-adopter-admission` lane and supply
 owner deliver these tasks through their original contracts.
 The latest native link increment above preserves bad-fragment refusal on
