@@ -7,6 +7,32 @@ separate acceptance.
 
 ## Current checkpoint
 
+[The shared text-admission feedback](agents-installed-2026-09-30.json#native_20261022_shared_text_admission_official_feedback_and_exact_closeout)
+is now actually submitted as [ETHOS Issue 16](https://github.com/HengYangDS/ethos/issues/16),
+with a [same-issue requirement/design follow-up](https://github.com/HengYangDS/ethos/issues/16#issuecomment-6329082673).
+Complete original title, body and comment readback agree. The original three
+selected providers admit valid UTF-8 `-text` Markdown and also a 47-byte README
+with NUL at offset 24; they refuse invalid UTF-8. Config-quality selects no
+files. This is a selected-provider defect, not complete-floor acceptance.
+
+Read-only review also finds the proposed requirement, design, task and test
+wrongly making `-text` alone grounds for rejection. Git conversion policy,
+formatter ownership and semantic authored-byte validity must stay separate;
+a valid byte-preserving document is not invalid text. The existing ETHOS
+`11.9.2.9` owner must correct those siblings together and demonstrate the
+changed installed/DDWG outcome. Actual writer consumption and repair are
+unproved. DDWG's signed local `aed441fb` correction preserves the distinction,
+but its raw validation and formal landing are not independently accepted.
+
+The complete original report and two archives remain in native custody.
+Their bytes, digests and restrictive modes agree; the released 144-file stage
+is absent. No fixture, installation or suite was replayed, no foreign source
+or lease was changed, and no bulk evidence copy was added to Git.
+The latest human unlock signal was acted on once; the original GUI inventory
+still returned apps-empty/locked. No input, foreground takeover, restart,
+settings change, new daemon or repeated unlock prompt followed. This tool
+result does not establish that the human failed to unlock.
+
 [The public macOS cold/offline consumer](agents-installed-2026-09-30.json#native_20261022_public_macos_cold_offline_consumer_and_exact_cleanup_acceptance)
 now has independent partial acceptance. The original public alpha.6 package
 installs once into empty owned HOME/cache, passes its complete 13,656-entry
