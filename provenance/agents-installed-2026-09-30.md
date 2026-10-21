@@ -7,6 +7,15 @@ separate acceptance.
 
 ## Current checkpoint
 
+[Original Multica Desktop closeout](agents-installed-2026-09-30.json#native_20261021_Multica_065_original_Desktop_closeout_acceptance)
+now accepts the already-started official 0.6.5 installation at the existing App
+owner. Root independently matches all 608 entries, including 273 full file
+bodies, modes and literal links; native signature and Gatekeeper pass for
+Q85ULLN279. The exact scratch is absent and original custody is retained.
+This is maintenance closeout, not a new useful Skill result. Original Hermes
+actual-project use and consumer lifecycle remain the primary unfinished work;
+no new version survey or unchanged failed route follows.
+
 The [official native management entry](manage-skills/lineage.json#native_Codex_projection_20261021)
 now has one Codex projection, preserving its existing Hermes selection. The
 original 1.42.2 CLI reports 262 IDs and 585 pairs; all 584 prior choices and
@@ -147,14 +156,14 @@ replacement and all values reconstruct exactly. Every other acceptance, failure
 and recovery field stays unchanged. No Skill, runtime, consumer choice, private
 store or Git history changes; this is housekeeping, not new runtime capability.
 
-The [changed Multica native delivery](agents-installed-2026-09-30.json#native_20261020_Multica_064_original_CLI_existing_daemon_and_custody_acceptance)
-now qualifies original Brew CLI 0.6.4, its complete binary and three native
+The [historical Multica 0.6.4 CLI qualification](agents-installed-2026-09-30.json#native_20261020_Multica_064_original_CLI_existing_daemon_and_custody_acceptance)
+qualified original Brew CLI 0.6.4, its complete binary and three native
 courtesy documents against the official release, and all 15 retained original
 archive members. Homebrew's 0555 mode preserves the publisher's execute bits;
 the full Chinese README remains in the archive, not the native installation.
-The original Desktop daemon PID 214 remains on bundled 0.6.4. Nine exact runtime
-IDs are online, the profile/workspace is unchanged, task/report counters are zero
-and native autostart remains disabled. Native agent-list order changed only;
+At that qualification, Desktop daemon PID 214 used bundled 0.6.4. Nine runtime
+IDs were online, the profile/workspace was unchanged, task/report counters were zero
+and native autostart remained disabled. Native agent-list order changed only;
 set membership and exact runtime identities are preserved. Original module
 scans have zero findings, not exhaustive compiled safety. Two test roots,
 the candidate/register stages and old 0.6.3 keg are absent; current Brew cache
@@ -1261,6 +1270,19 @@ the foreign Claude worktree and unread `semantica.log` remain. The owner reports
 private preservation/cleanup; Root does not certify those uninspected bodies.
 
 ### Remaining latest-stable maintenance
+
+[Multica Desktop 0.6.5 installation](agents-installed-2026-09-30.json#native_20261021_Multica_065_original_Desktop_closeout_acceptance)
+closes its finite official-source batch without launching the App or changing
+models, credentials or services. All current publisher bytes/modes/links and
+native signing checks pass. Root verifies the 101-member evidence archive and
+complete official 0.6.4 recovery digest/mode without reading private stores.
+Fleet proves 152 unchanged non-log metadata rows; its daemon log appended with
+unchanged inode/mode/owner. It does not claim all 153 rows equal.
+The bundle and ASAR each retain thirteen Go advisory findings, with none added;
+27 npm advisory responses agree. These scans do not prove exhaustive safety.
+The 105,700-entry scratch is absent; 2,747,644,126 retired logical bytes are not
+measured physical reclamation. The original retained-state GUI/team/model and
+crash-recovery journey remain unaccepted; recovery review is 22 October.
 
 [The completed three-package batch](agents-installed-2026-09-30.json#native_20261021_OMX_Trivy_Container_changed_native_delivery)
 accepts original npm OMX 0.21.28 and Homebrew Trivy 0.76.1 / Apple Container
