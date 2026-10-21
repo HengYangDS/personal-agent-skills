@@ -768,6 +768,17 @@ Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
 
+[The existing Research scope source gap](agents-installed-2026-09-30.json#native_20261022_Research_scope_canonical_increment_and_shared_read_boundary)
+now has a complete 1,142-byte document and the Bubble draft's exact line-39
+reference in the original Semantica graph. Root verifies full source/metadata,
+all 7,442 prior public nodes and 26,226 edges, and thirteen exact scratch paths
+absent; the original owner retains publication recovery. Private provenance-row
+preservation and chain validity remain owner-qualified, not independently reread.
+Both the owner's connection and this Root connection return `node: null` on
+their first read. Persisted source repair is accepted; shared consumption,
+automatic freshness and recovery release are not. Reopen the read only after
+an observed native generation change; do not restart or replay the unchanged call.
+
 [This Skills conversation's original Semantica connection](agents-installed-2026-09-30.json#native_20261021_this_Skills_thread_Semantica_generation_recovery)
 now reads the complete 6,064-byte Airflow and 4,295-byte Bubble research drafts.
 Its first call received the real daemon-generation refusal; the original client
@@ -1208,6 +1219,13 @@ predecessors and native custody. No ETHOS source/config write, full proof replay
 new courier, per-Skill tasks convention or parallel policy follows.
 
 ### Active-work retrospective and MEMORY incident closure
+
+The original MEMORY owner now verifies official Hindsight 1.1.0 release assets
+contain the relevant source-reset, expanded-source reference and 401 redirect
+fixes. Installed adoption remains unproved. The existing owner qualifies a
+native retained-data upgrade/rollback and each changed consumer before cutover
+or dependent guard retirement. This material official remedy does not renew
+the expired generation/history window or authorize foreign service lifecycle.
 
 Activity-bound review, task-selected Skill and large-input rules exist and have
 selected complete-read/prompt-assembly evidence. Files on disk do not prove
