@@ -1089,6 +1089,33 @@ Windows, whole-floor equivalence, working/candidate links, repository proof,
 landing and hosted publication remain open with their existing owners.
 The next action omits this accepted journey and retains those exact dependencies.
 
+[Accepted local binding and data-reader follow-on](agents-installed-2026-09-30.json#native_20261021_DDWG_relocated_installed_entry_and_source_independent_document_acceptance)
+now binds DDWG's native command, CURRENT and manifest to ETHOS `8b767232`
+and runtime `8057420c`. Five original host gates pass; twenty-one complete
+custody originals match their hashes, sizes and restrictive modes, and their
+producer copies are absent. Four declared retired runtime/package paths are
+absent; five retained objects remain. This supersedes the earlier candidate
+binding, not its original failed uninstall or incomplete public/platform supply.
+The UV launcher metadata names an older bootstrap; the current repository's
+native version identifies the selected runtime. No global installation change
+or full runtime-file revalidation is claimed.
+
+Signed `c096c5d9` keeps task `2.38` unchecked. Signed `ba318262` consolidates
+one data section while preserving the full surrounding bytes, six questions,
+worked examples, owner and retirement duties. Root's complete source/diff read
+confirms that operational qualification, permission and observed adoption remain
+distinct. The original new-source links, lint and prose checks, Prettier and
+eight strict OpenSpec items pass. Twenty-nine complete reader originals remain
+in native custody; their producer copies and temporary preview directory are
+absent. The failed formatter-path invocation and browser refusals remain.
+No gate is rerun, DDWG source edited or original evidence copied by Root.
+
+Native members `7b6cb4db` and `1d781ee7` are observations with UNKNOWN verdict,
+not repository proof or effect authority. Desktop/hosted reading, working/candidate
+links, the complete shared floor, public/platform supply and formal landing
+remain with DDWG/ETHOS. The next action now skips both accepted local journeys
+and keeps these unfinished requirements; review is due on 22 October.
+
 The ETHOS coordinator, admitted `20261019-adopter-admission` lane and supply
 owner deliver these tasks through their original contracts.
 The latest native link increment above preserves bad-fragment refusal on
