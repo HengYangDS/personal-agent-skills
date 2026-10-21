@@ -426,8 +426,10 @@ actual deployed reader correctly confirms the specified thread through native
 app-server. Source `b52a832` and library `84d30b5` are signed, published and fully
 read back. This is a delivered engineering repair, not evidence that Codex
 actually returned the wrong thread, model superiority or warm-session refresh.
-Complete public originals remain in the existing reader archive; private
-generated state is not archived.
+Complete public originals remain in the existing reader archive. Both exact
+owned test roots are absent after no-holder and inode/type/mode checks; live
+package, projection and parents remain unchanged. Private generated state is
+not archived.
 
 [Normal-signal reader cleanup](codex-thread-messaging/native-admission.json#native_20261021_normal_signal_cleanup_repair)
 fixes a separate actual defect: SIGTERM previously exited the CLI while its
