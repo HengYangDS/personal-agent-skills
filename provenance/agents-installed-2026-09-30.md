@@ -7,6 +7,30 @@ separate acceptance.
 
 ## Current checkpoint
 
+[The original useful curation output](agents-installed-2026-09-30.json#native_20261022_original_useful_curation_and_media_decode_acceptance)
+is a complete 2,404-byte Obsidian draft on LangGraph's stdin-log and deployment-default
+release statements. Its actual completed dispatch, native run receipt and current
+full source agree. Historical native create/readback and preservation belong to
+the original executor; Root does not replay that task or certify historical
+preimages it cannot read. Current native Obsidian reading refuses because the
+App is not found running; GUI and present CLI availability stay unaccepted.
+
+[The runtime-attribution correction](agents-installed-2026-09-30.json#native_20261022_supplier_witness_and_runtime_attribution_correction)
+prevents publication of a false newer-runtime PASS. The old console command
+silently selected DDWG's bound predecessor. One proper immutable Python module
+invocation stops before providers at five existing carrier/pipeline/GitLab
+obligations. Complete refusal and correcting native custody are accepted; the
+original five passes remain predecessor evidence. Hosted supplier execution
+succeeds but explicitly does not satisfy repository proof. Existing ETHOS/DDWG
+owners finish the shared implementation rather than copy a local pipeline.
+
+[Released Python 3.15 cleanup](agents-installed-2026-09-30.json#native_20261022_released_Python315_exact_native_cleanup_acceptance)
+removes only the old keg and two cache payloads after its actual holder exits.
+Root verifies exact absence and the current opt binding. Current-prefix full
+preservation is the original writer's proof; old 3.13/3.14 stay with their
+consumers. No new upgrade or process signal is involved. MEMORY's official
+1.1.0 startup and original Hermes/GUI lifecycle are still unfinished.
+
 [Actionable identifier-migration guidance](agents-installed-2026-09-30.json#native_20261022_DDWG_identifier_migration_content_and_exact_cleanup_acceptance)
 now has independent content acceptance at signed DDWG `8ca0c894`.
 The real department document adds same-snapshot/cutoff comparison, entity/grain/time
@@ -728,6 +752,15 @@ included interactive chrome/clipped a legend, and the SVG conversion lost style.
 Original IAB navigation refusal remains; no alternate browser bypass, DOM patch
 or custom exporter follows.
 
+[The full-sequence media audit](agents-installed-2026-09-30.json#native_20261022_original_useful_curation_and_media_decode_acceptance)
+accepts continuous decoding and PTS for all 1,260 frames of the existing 42-second
+walkthrough, with no detected black interval. Near-static intervals at
+26.133333-29 seconds and 39.933333-end match authored reading holds; they are
+not reported as absent. Complete six-member original custody and exact temporary
+stage absence pass without a new render or decoder replay. Pixel statistics
+leave all-text contrast, semantic motion, narration/subtitles, continuous human
+approval and taste unproved.
+
 ### Actual Hermes update/withdrawal/refusal/restoration and Manager complete-body GUI
 
 The original Manager 1.42.2 installation, matched native update/withdraw/refuse/
@@ -1207,6 +1240,17 @@ and does not replay the native tests. Shared default-configuration inheritance,
 remaining tools/tests migration, working/candidate links, public/platform supply,
 desktop/hosted acceptance and formal landing still need their existing owners.
 
+[The correct supplier invocation](agents-installed-2026-09-30.json#native_20261022_supplier_witness_and_runtime_attribution_correction)
+uses immutable ccec Python module entry at source 30db. Native successor
+`e7c4a78b` blocks before the five providers on two carrier groups, the shared
+pipeline model and two GitLab bootstrap-shell entries. Complete refusal,
+operation, empty stderr and predecessor originals match native custody.
+The original four transport copies are absent. The predecessor's five PASS
+observations are retained without newer-runtime attribution. Hosted nine-platform
+execution is a supplier witness, not repository proof or DDWG migration.
+Existing owners finish the generic pipeline model/generate/check and installed
+consumer boundaries under their current tasks; no local source takeover follows.
+
 The ETHOS coordinator, admitted `20261019-adopter-admission` lane and supply
 owner deliver these tasks through their original contracts.
 The latest native link increment above preserves bad-fragment refusal on
@@ -1220,12 +1264,15 @@ new courier, per-Skill tasks convention or parallel policy follows.
 
 ### Active-work retrospective and MEMORY incident closure
 
-The original MEMORY owner now verifies official Hindsight 1.1.0 release assets
-contain the relevant source-reset, expanded-source reference and 401 redirect
-fixes. Installed adoption remains unproved. The existing owner qualifies a
-native retained-data upgrade/rollback and each changed consumer before cutover
-or dependent guard retirement. This material official remedy does not renew
-the expired generation/history window or authorize foreign service lifecycle.
+The original MEMORY owner has installed official Hindsight 1.1.0 through its
+native owner and reports preserved migration of 30 tables and withdrawal records.
+The source-reset, expanded-reference and 401 redirect release fixes are relevant.
+The last full startup report names a model-library network check; original Root
+knowledge calls refused port 9077 at 19:32 UTC on 21 October. Complete current
+startup and actual source/reference/login acceptance is pending from the sole
+owner, with full-snapshot rollback if needed; version presence
+does not release the guard. Private data remains owner-qualified, not Root body
+acceptance. The expired generation/history window is not renewed.
 
 Activity-bound review, task-selected Skill and large-input rules exist and have
 selected complete-read/prompt-assembly evidence. Files on disk do not prove
@@ -1335,8 +1382,11 @@ added and the certifi match is removed. Compiled reachability is unproved.
 Root independently verifies all 27,359 current objects' full bytes, modes,
 owners and literal links, all 117 archive originals, and exact released-path
 absence. The old 3.11/3.12 kegs and qualification/test scratch are gone;
-loaded 3.13/3.14/3.15 predecessors remain with their actual consumers until
-owner release and no loaded mapping, with review on 23 October. Retired logical
+the subsequently released 3.15 predecessor and two cache payloads/aliases are
+also absent after [original scoped cleanup](agents-installed-2026-09-30.json#native_20261022_released_Python315_exact_native_cleanup_acceptance).
+Its full current-prefix preservation is issuer-proved; Root verifies exact
+absence and opt identity without replay. Loaded 3.13/3.14 predecessors remain
+until owner release and no loaded mapping, with review on 23 October. Retired logical
 bytes are not measured physical reclamation. Python compatibility lines,
 project locks, models and services remain unchanged. This is maintenance and
 actual imported-code repair, not original Hermes project use or warm lifecycle.
