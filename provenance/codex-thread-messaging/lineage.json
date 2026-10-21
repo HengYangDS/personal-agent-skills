@@ -70,7 +70,7 @@
     ],
     "adaptation": "Full local reader with exact marked-request and later final_answer reply-prefix correlation across turn boundaries, complete text output, absolute request/total deadlines, argument validation and owned process cleanup. The original handoff remains byte-exact in provenance. Cleanup now terminates descendants remaining in the owned process group after its leader exits; escaped sessions are outside scope.",
     "reversible_patch": "local-maintenance.patch",
-    "source_revision": "ad40b6f709f19dab5c97fef3adffa6f0456c1410",
+    "source_revision": "05e05906a3de50c8944695337158c1850225b1a0",
     "resolved_default_branch": "main"
   },
   "consumer_selection": {
@@ -120,8 +120,21 @@
       "RED": "Unchanged reader fails because ProcessLookupError is not raised for the surviving real descendant.",
       "GREEN": "Changed reader passes; whole reader suite 13/13; native Python3.12 installed fixture regression passes.",
       "native_fixture": "Original Manager same ID e440e07e-a088-408a-a70b-f4ddcdcc5b63; original Claude SDK0.3.285/CLI2.1.305 same-connection complete read, upgrade, rollback, restore, withdrawal refusal and final restore pass; no model prompt.",
-      "unproved": "Warm user-session refresh, arbitrary escaped process sessions, Windows and other hosts; live update awaits signed source publication.",
-      "original_streams": "Current thread native executions; fixed complete operation archive in native-cli-01630-20261021.tar.gz before cleanup."
+      "unproved": "Warm user-session refresh, arbitrary escaped process sessions, Windows and other hosts. No new queue/model request or positive final reply claim.",
+      "original_streams": "Current thread native executions; fixed complete operation archive in native-cli-01630-20261021.tar.gz before cleanup.",
+      "live_same_ID": {
+        "id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
+        "source_commit": "05e05906a3de50c8944695337158c1850225b1a0",
+        "library_commit": "1313d374c09c677410f793b26d901c256c8c6482",
+        "selected_consumers": [
+          "claude_code"
+        ],
+        "complete_native_Claude_read": true,
+        "installed_Python312_regression": true,
+        "native_app_server_metadata_exit": 0,
+        "old_marker_probe_exit": 3,
+        "marker_limit": "Historical marker outside inspected30-page window; no positive reply or regression claim."
+      }
     }
   },
   "external_effects": {

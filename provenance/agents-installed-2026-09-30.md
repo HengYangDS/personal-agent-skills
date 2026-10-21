@@ -401,6 +401,18 @@ is authorized by this index.
 
 ### Useful selected native Skills and triggering
 
+[Thread-reader cleanup repair](agents-installed-2026-09-30.json#native_20261021_thread_messaging_real_cleanup_repair_and_same_ID_delivery)
+changes the actual maintained procedure and Claude-only deployment, not merely its
+status. A real descendant survives the predecessor after its leader exits;
+the corrected reader terminates that owned group. The regression fails before
+and passes after; all thirteen reader and twenty Markdown tests pass.
+Original Manager same-ID update/rollback and original Claude same-connection
+full reads, withdrawal refusal and restoration pass in the owned no-model fixture.
+The actual deployed alias returns both complete new files and passes Python 3.12
+cleanup and original app-server identity reading. All other packages and choices
+remain unchanged. Warm user-session refresh, escaped groups and Windows remain
+unproved; the historical reply marker is outside the bounded page window.
+
 [The real recruitment meeting extract](agents-installed-2026-09-30.json#native_20261021_recruitment_selected_PDF_independent_task_acceptance)
 is accepted for internal use only: four pages from three complete selected sheets.
 Root independently matches all 139 nonempty source cells to their selected PDF
