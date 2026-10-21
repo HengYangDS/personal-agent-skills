@@ -68,7 +68,7 @@ Prefer the author's complete official Git package when it includes all required 
 
 Check latest stable publisher content separately from the selected branch or pin. A native revision check can report no change while a different stable release exists. Keep a maintained distribution only for a demonstrated packaging, integration or continuity need; a `skills.sh` binding is not inherently incorrect.
 
-Keep licenses and notices from shared parent directories. An update with `held_back_removals` leaves the old package unchanged: preserve the listed paths rather than forcing deletion. [Manager Issue 572](https://github.com/xingkongliang/skills-manager/issues/572) remains the recorded ancestor-notice dependency.
+Keep licenses and notices from shared parent directories. An update with `held_back_removals` leaves the old package unchanged: preserve the listed paths rather than forcing deletion. [Manager Issue 572](https://github.com/xingkongliang/skills-manager/issues/572) was closed as not planned on 21 October 2026. The maintainer [recommends package-local publisher notices](https://github.com/xingkongliang/skills-manager/issues/572#issuecomment-6317126267); preserve existing notices and the removal guard rather than wait for an automatic ancestor-copy feature.
 
 For an owned package or justified adaptation, maintain changes here, retain publisher originals, publish the complete source, then update the same Manager ID. Hindsight, OpenMontage, REA and Agent Memory retain their native source owners. Do not edit central publisher content in place: an update can silently overwrite surviving paths.
 

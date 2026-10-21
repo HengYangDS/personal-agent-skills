@@ -7,6 +7,17 @@ separate acceptance.
 
 ## Current checkpoint
 
+[The DataSpell GitLab Duo export correction](agents-installed-2026-09-30.json#native_20261022_Duo_official_codebase_export_correction)
+restores the publisher's `GLOSSARY.md` reference in `DESIGN-IT-TWICE.md`.
+The old physical export retained an unnecessary `CONTEXT.md` substitution.
+Original no-force Manager export, all five current file bodies and modes, exact
+rollback and restoration pass; the central package, sibling and Agent choices
+stay unchanged. Native automatic backup `95ea4b1` preserves the device identity;
+all 3,105 remote leaf entries and the complete changed map agree. The original
+offline LSP initializes, then closes before Skill loading with `BrokenPipeError`.
+Native reading, withdrawal refusal and running IDE use remain unproved. Complete
+caller refusals and public preimages are retained; no unchanged probe follows.
+
 [The original useful curation output](agents-installed-2026-09-30.json#native_20261022_original_useful_curation_and_media_decode_acceptance)
 is a complete 2,404-byte Obsidian draft on LangGraph's stdin-log and deployment-default
 release statements. Its actual completed dispatch, native run receipt and current
@@ -463,9 +474,12 @@ Fleet owns supported already-authorized Hermes changed-body refresh and warm
 lifecycle. Do not repeat the isolated fixture or infer invocation from a link.
 Manager
 [Issue 572](https://github.com/xingkongliang/skills-manager/issues/572)
-has no accepted automatic ancestor-notice remedy. No unchanged failed source
-switch, notice removal, mirror, reimport, unreleased installation or forced update
-is authorized by this index.
+was closed as not planned on 21 October 2026. Its maintainer
+[recommends publisher notices inside each package](https://github.com/xingkongliang/skills-manager/issues/572#issuecomment-6317126267).
+Retain existing full notices and the native removal guard. Root pursues
+package-local publisher notices instead of waiting for that feature; no Matt
+Pocock issue or pull request has yet been submitted. Do not repeat a failed source
+switch or use notice removal, reimport, a custom updater or a forced update.
 
 ### Useful selected native Skills and triggering
 
