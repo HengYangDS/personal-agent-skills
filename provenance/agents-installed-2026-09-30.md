@@ -872,15 +872,18 @@ and is not rewritten. This accepts one source edition, not automatic freshness,
 GUI, withdrawal/restoration or an executed logging regression. Reuse it.
 
 [The existing Research scope source gap](agents-installed-2026-09-30.json#native_20261022_Research_scope_canonical_increment_and_shared_read_boundary)
-now has a complete 1,142-byte document and the Bubble draft's exact line-39
-reference in the original Semantica graph. Root verifies full source/metadata,
-all 7,442 prior public nodes and 26,226 edges, and thirteen exact scratch paths
-absent; the original owner retains publication recovery. Private provenance-row
-preservation and chain validity remain owner-qualified, not independently reread.
-Both the owner's connection and this Root connection return `node: null` on
-their first read. Persisted source repair is accepted; shared consumption,
-automatic freshness and recovery release are not. Reopen the read only after
-an observed native generation change; do not restart or replay the unchanged call.
+retains its first `node: null` as historical evidence. The owner subsequently
+accepted complete source/reference/missing-version reads and released its exact
+recovery at 20:44 UTC, before our preceding snapshot. That snapshot's retained
+recovery and unread-owner premise were stale, not a newly missing artifact.
+[This Root connection's changed-input acceptance](agents-installed-2026-09-30.json#native_20261022_Research_scope_original_Root_read_and_prior_release_correction)
+now verifies all 1,142 source bytes in three fields, sixteen nested metadata
+fields and the complete prior native result. The incoming Bubble reference
+returns its complete 4,295-byte source and exact line-39 wikilink; the missing
+edition returns `node: null`. The original terminal receipt, its embedded unique
+originals and current recovery absence match. Private provenance preservation
+remains owner-qualified. No recreation, restart or further read is needed;
+automatic future freshness, general revocation and business adoption remain open.
 
 [This Skills conversation's original Semantica connection](agents-installed-2026-09-30.json#native_20261021_this_Skills_thread_Semantica_generation_recovery)
 now reads the complete 6,064-byte Airflow and 4,295-byte Bubble research drafts.
@@ -1018,6 +1021,18 @@ still reports unavailable lifetime reachability, so evidence pruning is not
 accepted. This is not a third semantic review or mechanical equivalence. Reuse
 the review; supplier/tools retirement, configuration and working-link migration,
 actual readers, shared CI and tasks `2.40`/`3.5` remain open.
+
+[The native lifetime deletion diagnosis](agents-installed-2026-09-30.json#native_20261022_ETHOS_lifetime_deletion_cause_and_original_custody_acceptance)
+identifies twenty-two latest publication deletions selecting an all-zero
+nonexistent commit tip in unchanged installed runtime `3b158a0e`. The original
+counterfactual traverses 784 real commits when tombstones are excluded; that
+isolates the cause, not a repair. Root verifies the complete native report,
+original query and four actual installed/source bodies. The exact supplier
+five-file stage is absent; native evidence remains. ETHOS must select the latest
+acknowledged peer/ref state before interpreting deletion as absence, without
+resurrecting older tips or hiding unknown/failed outcomes. Its existing writer's
+consumption of this, LICENSE and Mise evidence remains unproved. Coordination
+is not consumption; no DDWG filter, second lane or record deletion is authorized.
 
 OpenSpec native identity/hierarchy/apply/strict validation/archive and selected
 ETHOS installed lifecycle scopes retain their exact original acceptance.
