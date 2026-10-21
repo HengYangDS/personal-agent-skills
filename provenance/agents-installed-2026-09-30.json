@@ -34818,7 +34818,17 @@
       "all52_predecessor_members_unchanged": true,
       "sha256": "0fd11dace9b7d08b23942f973547467864a285e7bf2fb8294c6426b4e460e022"
     },
-    "cleanup": "Exact fixture natively removed; original-custody publication then exact stage/namespace disposal pending. Do not infer absence.",
+    "cleanup": {
+      "exact_roots_absent": [
+        "/Users/yheng/projects/personal-agent-skills/build/evidence/thread-cancel-20261021",
+        "/Users/yheng/.skills-manager/external/skills-a588ac92ad"
+      ],
+      "no_holders_checked": true,
+      "removed_entries": 949,
+      "preserved_parent_identity": true,
+      "complete_custody_commit": "d7b31e43060811439e84e6f727bd154a55f93e05",
+      "account_config_session_stores": "metadata-only disposal, never read hashed or exported"
+    },
     "scope_limits": [
       "SIGKILL",
       "escaped process groups",
