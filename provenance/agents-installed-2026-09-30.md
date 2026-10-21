@@ -501,6 +501,19 @@ original integers. All-six-phrase audiovisual quality and the later seek effect
 remain unproved; neither the later refusal nor process exit invalidates the
 accepted launch. No Root UI input or lifecycle change follows.
 
+[Six-cue offline visual review](agents-installed-2026-09-30.json#native_20261021_walkthrough_six_cue_offline_visual_acceptance)
+now checks twelve original-resolution frames from the unchanged 42-second movie:
+one midpoint and one final frame per subtitle interval. The complete commands,
+draft excerpt and result lines are legible at the sampled frames; six cue texts
+and millisecond boundaries equal the original SRT. Strict native decoding reaches
+all 1,260 frames. Typing spans intervals, so a midpoint is not a completed action.
+This closes the offline picture/readability check, not continuous human playback,
+current software behavior or the six-cue original-player display. The original
+Cua call still reports a locked Mac; no player input or workaround follows.
+The twelve reproducible scratch PNGs are absent; all 62 original project objects,
+including 47 file bodies, retain exact identity, modes, owners and nanosecond mtimes.
+Complete source video remains in the existing published subtitle archive.
+
 [The self-contained subtitle export](openmontage/walkthrough-embedded-subtitles-20261021.json)
 adds an optional English timed-text track to the existing 42-second walkthrough.
 Original FFmpeg stream-copy preserves all 1,260 encoded video packets and the
