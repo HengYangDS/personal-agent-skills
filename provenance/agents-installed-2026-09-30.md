@@ -1240,6 +1240,17 @@ private preservation/cleanup; Root does not certify those uninspected bodies.
 
 ### Remaining latest-stable maintenance
 
+[The changed RepoWise/MLX Audio installation](agents-installed-2026-09-30.json#native_20261021_RepoWise_MLXAudio_changed_installed_owner_acceptance)
+now independently resolves to the original sole UV environments: 0.58.0 and
+0.6.1, both Python 3.12.15, with all nine native exports intact. All 2,241 and
+918 installed RECORD hashes match; transient `find-links` is absent and the
+exact qualification stage is gone. Fleet retains complete private originals
+and reports preserved 193 current pages/seven histories plus audio/image tests;
+Root does not replay them or read private bodies. This closes the installed
+successor, not Hermes business use, semantic freshness or pretrained inference.
+Fleet's original project task remains next after actual unlock, not another
+installation, index run or version survey.
+
 [Original Mac guest UV local closeout](agents-installed-2026-09-30.json#native_20261020_MacGuest_UV_0133_original_consumer_local_closeout_acceptance)
 accepts original Homebrew 0.12.21 to 0.13.3 under the existing `parallels` owner.
 The two official Formula tests and fourteen distinct ordinary version reads pass.
@@ -1444,6 +1455,15 @@ Manager/Raycast/OMX/RepoWise operation follows. Freeze each batch rather than
 restart qualification whenever another version appears.
 
 ### Exact local and remote closeout
+
+[Original Git object maintenance](agents-installed-2026-09-30.json#native_20261021_original_Git_loose_object_closeout)
+packs 837 loose objects and removes only their packed duplicates. The source
+Git directory falls from 1,065,840 to 829,620 allocated KiB; all 14,190 objects,
+refs, tracked bytes/modes/owners, index and local configuration remain equal.
+Native full fsck passes. No history, branch or recovery object is deleted and
+no scheduler or evidence directory is added. This is housekeeping, not Skill
+capability acceptance. The original Cua selection reports a locked Mac; no GUI
+input or retry follows, and actual background input/capture remains unfinished.
 
 Selected Goose, SkillsGate, ToolHive, old Docker Desktop data and Kernel
 source/worktree-family paths have their exact dated retirement acceptance.
