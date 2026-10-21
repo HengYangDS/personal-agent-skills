@@ -413,6 +413,22 @@ is authorized by this index.
 
 ### Useful selected native Skills and triggering
 
+[The real thread-reader code review](agents-installed-2026-09-30.json#native_20261021_thread_metadata_identity_review_and_same_ID_delivery)
+uses the complete original Sentry `code-review` procedure in this Codex consumer
+to repair a maintained integration, not to score another candidate. Metadata
+previously returned success for missing, null or different `thread.id`; all
+three native-fixture cases fail before the repair and refuse with exit four
+after it. The complete Python 3.12 suite passes fifteen tests. Original Manager
+same-ID update/rollback and one Claude connection's complete reads, withdrawal
+refusal and restoration pass. The live Claude-only package retains its ID and
+selection; the original Claude read interface returns both full files, and the
+actual deployed reader correctly confirms the specified thread through native
+app-server. Source `b52a832` and library `84d30b5` are signed, published and fully
+read back. This is a delivered engineering repair, not evidence that Codex
+actually returned the wrong thread, model superiority or warm-session refresh.
+Complete public originals remain in the existing reader archive; private
+generated state is not archived.
+
 [Normal-signal reader cleanup](codex-thread-messaging/native-admission.json#native_20261021_normal_signal_cleanup_repair)
 fixes a separate actual defect: SIGTERM previously exited the CLI while its
 owned app-server remained alive. The CLI now unwinds the existing cleanup on

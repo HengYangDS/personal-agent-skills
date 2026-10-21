@@ -35092,5 +35092,111 @@
     "remote_map_blob": "59cb80ed0a6842aaad83f328cb89c46532323280",
     "whole_goal_complete": false,
     "next_action": "Use this original procedure for future Skill operations; do not repeat this accepted projection or unchanged failed source switch. Other eight-outcome duties remain."
+  },
+  "native_20261021_thread_metadata_identity_review_and_same_ID_delivery": {
+    "observed_at_utc": "2026-10-21T13:55:32.053221+00:00",
+    "source_commit": "b52a8320a0fc497f129e1829c7555b6bc6101960",
+    "manager_id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
+    "selected_consumers": [
+      "claude_code"
+    ],
+    "central_files_match_source": true,
+    "same_connection_fixture": [
+      {
+        "phase": "candidate",
+        "catalog_count": 1,
+        "accepted": true
+      },
+      {
+        "phase": "rollback",
+        "catalog_count": 1,
+        "accepted": true
+      },
+      {
+        "phase": "restored",
+        "catalog_count": 1,
+        "accepted": true
+      },
+      {
+        "phase": "withdrawn",
+        "catalog_count": 0,
+        "accepted": true
+      },
+      {
+        "phase": "restored-final",
+        "catalog_count": 1,
+        "accepted": true
+      }
+    ],
+    "live_complete_Claude_read": true,
+    "actual_native_meta": {
+      "command": [
+        "/opt/homebrew/bin/python3.12",
+        "-I",
+        "-B",
+        "/Users/yheng/.claude/skills/codex-thread-messaging/scripts/read_codex_thread.py",
+        "019f746f-26be-7f11-965a-4f75e4a8e257",
+        "--meta",
+        "--timeout",
+        "10"
+      ],
+      "exit": 0,
+      "returned_id": "019f746f-26be-7f11-965a-4f75e4a8e257",
+      "exact_requested_identity": true,
+      "script_sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
+      "no_queue_or_model_request": true,
+      "scope": "Actual current Claude deployment alias invokes original app-server; not warm Claude session refresh."
+    },
+    "tests": {
+      "full_python312_suite": 15,
+      "new_regression_predecessor_failed": 3,
+      "repair_passed": true
+    },
+    "map_change": "Only selected_revision for existing same-ID Claude-only package",
+    "all_current_map_ID_selections_match_native": 262,
+    "pairs": 585,
+    "unproved": [
+      "Warm existing Claude user-session refresh",
+      "Observed native Codex wrong-thread response",
+      "Windows/other hosts",
+      "Model superiority or universal triggering"
+    ],
+    "no_new_manager_model_service_or_vendor_patch": true,
+    "cleanup": "Exact caller-owned stage and original Manager fixture namespace pending release after this complete archive is published.",
+    "source_publication": {
+      "commit": "b52a8320a0fc497f129e1829c7555b6bc6101960",
+      "signature_valid": true,
+      "remote_main_equal": true,
+      "full_tree_entries": 4830,
+      "four_full_changed_blobs_equal": true
+    },
+    "library_publication": {
+      "commit": "84d30b588f02df236ca635e3b0544f3c9c5a19e6",
+      "signature_valid": true,
+      "remote_main_equal": true,
+      "changed_paths": [
+        "codex-thread-messaging/scripts/read_codex_thread.py",
+        "deployment-targets.json"
+      ]
+    },
+    "installed_regression": {
+      "missing_null_mismatch": true,
+      "matching_identity": true,
+      "command": "Python3.12 native unittest loads actual Claude alias reader",
+      "tests_passed": 2
+    },
+    "caller_failure": {
+      "operation": "fixture candidate update",
+      "native_result": "exit0, refreshed true, expected same ID",
+      "caller_result": "TypeError from assuming array native result was object",
+      "recovery": "Parsed the existing original result as an array, verified full source; no repeated candidate mutation"
+    },
+    "originals": {
+      "path": "provenance/codex-thread-messaging/native-cli-01630-20261021.tar.gz",
+      "prefix": "metadata-identity-review/",
+      "complete_predecessor_members_retained": 78,
+      "new_public_members": 16,
+      "sha256": "56f9f577783b231a575ddd7cb360469830d42d4e0c0010fafb0ac7c48d482418"
+    }
   }
 }

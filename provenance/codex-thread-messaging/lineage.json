@@ -70,7 +70,7 @@
     ],
     "adaptation": "Full local reader with exact marked-request and later final_answer reply-prefix correlation across turn boundaries, complete text output, absolute request/total deadlines, argument validation and owned process cleanup. The original handoff remains byte-exact in provenance. Cleanup now terminates descendants remaining in the owned process group after its leader exits; escaped sessions are outside scope. CLI SIGINT/SIGTERM cancellation unwinds the same cleanup with exit130/143; SIGKILL is explicitly outside scope. Metadata success also requires the returned thread id to equal the canonical requested identity; missing or mismatched identity is a schema failure, not recipient confirmation.",
     "reversible_patch": "local-maintenance.patch",
-    "source_revision": "b648c544e95e4c905a0e2fbf743113a2e61e83b0",
+    "source_revision": "b52a8320a0fc497f129e1829c7555b6bc6101960",
     "resolved_default_branch": "main"
   },
   "consumer_selection": {
@@ -169,8 +169,17 @@
       "regression": "test_metadata_refuses_missing_or_different_thread_identity",
       "RED": "All three missing/null/different native-fixture responses incorrectly returned exit0 before repair.",
       "GREEN": "All three responses refuse with exit4; full Python3.12 suite15/15, including existing process cleanup and correlated final controls.",
-      "native_deployment": "Pending same-ID update and affected-consumer acceptance.",
-      "scope": "Current permitted Codex consumer used the complete original Sentry code-review procedure for a real maintained integration review; no model superiority, external native misrouting or warm Claude refresh claim."
+      "native_deployment": "Original Manager same-ID live update; complete original Claude read, actual deployed alias metadata and installed regression pass. Warm original Claude session refresh not tested.",
+      "scope": "Current permitted Codex consumer used the complete original Sentry code-review procedure for a real maintained integration review; no model superiority, external native misrouting or warm Claude refresh claim.",
+      "library_commit": "84d30b588f02df236ca635e3b0544f3c9c5a19e6",
+      "source_commit": "b52a8320a0fc497f129e1829c7555b6bc6101960",
+      "originals": {
+        "path": "provenance/codex-thread-messaging/native-cli-01630-20261021.tar.gz",
+        "prefix": "metadata-identity-review/",
+        "complete_predecessor_members_retained": 78,
+        "new_public_members": 16,
+        "sha256": "56f9f577783b231a575ddd7cb360469830d42d4e0c0010fafb0ac7c48d482418"
+      }
     }
   },
   "external_effects": {
