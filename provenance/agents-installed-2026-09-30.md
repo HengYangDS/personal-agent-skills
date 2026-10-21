@@ -7,6 +7,18 @@ separate acceptance.
 
 ## Current checkpoint
 
+The [official native management entry](manage-skills/lineage.json#native_Codex_projection_20261021)
+now has one Codex projection, preserving its existing Hermes selection. The
+original 1.42.2 CLI reports 262 IDs and 585 pairs; all 584 prior choices and
+2,814 regular package files/modes remain unchanged. On one original Codex
+connection, the entry is discovered and read completely, disappears after
+withdrawal with alias-read refusal, then returns with the same full body.
+All other native catalog rows are unchanged. Library backup `5798d3d` and its
+complete recovery-map bytes are published/read back. This repairs an absent
+maintenance procedure, not natural-triggering or warm-user-UI acceptance.
+Official v1.42.2 has the same complete body; its source switch timed out, so
+the v1.42.1 binding remains. No unchanged retry or vendor modification follows.
+
 The original Skills Manager and its physical library remain the selected Skills
 owner. On 20 October 2026 Asia/Shanghai, original native inventory agrees with
 all 262 IDs and 584 explicit selections in the existing recovery map.

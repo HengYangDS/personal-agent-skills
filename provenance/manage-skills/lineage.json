@@ -1,12 +1,13 @@
 {
   "source_type": "official upstream package, native GUI-selected",
   "repository": "https://github.com/xingkongliang/skills-manager",
-  "fixed_commit": "e6dcedf968f3f0ebf62e24edf5d90ec8cbf23509",
+  "fixed_commit": "8949627f9020c010f4141bdb74350b5b1ee4267e",
   "upstream_path": "skills/manage-skills",
   "license": "MIT; original repository root notice retained",
   "installed_package_id": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
   "installed_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/manage-skills",
   "selected_agents": [
+    "codex",
     "hermes"
   ],
   "upstream_complete_files": [
@@ -35,8 +36,8 @@
   "current_source_recovery": "Original same-ID no-force set-source using the stable ref/subpath/branch; require exact selected commit and complete unchanged bytes/modes. Former main selection is historical, not claimed restored.",
   "original_installation_actor": "Concurrent native UI operation; this batch preserves/classifies, does not claim it installed the package",
   "historical_selected_main_commit": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a",
-  "selected_stable_version": "v1.42.0",
-  "current_source_ref": "https://github.com/xingkongliang/skills-manager/tree/v1.42.0/skills/manage-skills",
+  "selected_stable_version": "v1.42.1",
+  "current_source_ref": "https://github.com/xingkongliang/skills-manager/tree/v1.42.1/skills/manage-skills",
   "maintenance_source_transition": {
     "observed_at_utc": "2026-10-01T19:44:42.771087+00:00",
     "previous_selected_main_commit": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a",
@@ -106,5 +107,113 @@
     "complete_Manager_and_Hermes_native_reads_equal": true,
     "evidence": "../skill-stack-doctor/native-manage-skills-stable-binding-20261015.json",
     "limits": "Source binding and exact recovery alignment only; the full body was already latest. No new capability, model-task, natural-triggering or running-GUI acceptance is claimed."
+  },
+  "native_Codex_projection_20261021": {
+    "at_utc": "2026-10-21T12:46:00Z",
+    "source_preimage_commit": "53bb64835c1212dbd5d3d6a547011eec0d1d8f7e",
+    "library_preimage_commit": "0fd12a12e49fd964b4babe18c401890cee39513e",
+    "library_backup_commit": "5798d3d0e705c6260b06786d654d2a01a722f950",
+    "native_backup_signature": "unsigned device-local identity, unchanged",
+    "official_v1422_complete_blob": "4b7d22316567a87c11b9aa00de703a215f2f6c96",
+    "official_v1422_body_equals_current": true,
+    "native_no_force_source_preview": {
+      "revision": "7f92c21882456f6b801884818dd898d19bc20ff9",
+      "content_changed": false
+    },
+    "source_transition": {
+      "accepted": false,
+      "reason": "original GitHub connection timed out; old v1.42.1 binding unchanged; no retry",
+      "owned_lookup_PIDs_absent": [
+        60927,
+        60945,
+        60954,
+        60955,
+        60957
+      ]
+    },
+    "preservation": {
+      "all_262_IDs": true,
+      "all_2814_regular_file_bytes_modes": true,
+      "all_other_261_metadata_and_choices": true,
+      "agents_presets_unchanged": true,
+      "other_same_connection_catalog_rows_unchanged": true,
+      "Hermes_link_reference_and_source_unchanged": true
+    },
+    "remote_map": {
+      "blob": "59cb80ed0a6842aaad83f328cb89c46532323280",
+      "bytes": 662650,
+      "sha256": "1f51ed1bde74a244b143a3cb288b6144871f761729619339590259e058262d5a",
+      "complete_equal": true
+    },
+    "rollback": "Original skills undeploy manage-skills --agent codex after dry-run; reconcile the existing recovery row to Hermes-only and publish. No source replacement is needed.",
+    "limits": [
+      "Same-connection native catalog and alias full-file refusal/restoration, not warm user-UI revocation or model superiority",
+      "Claude choice preserved; not deployed",
+      "v1.42.2 binding unaccepted; body already complete and byte-identical"
+    ],
+    "originals": "Complete native invocations and results are in this Skills thread on 2026-10-21 12:30-12:47 UTC; full unchanged package and map preimages remain in the fixed library/source commits.",
+    "original_archive": {
+      "path": "native-Codex-projection-20261021.tar.gz",
+      "bytes": 413865,
+      "sha256": "baff69295a402fab2a31a9ef935813968a27802ab1c7ac159a4657052511ca3b",
+      "members": {
+        "native-before.json": {
+          "bytes": 209663,
+          "sha256": "23313bbd4340c1ded26162ef8399ccb29a12580ca960b53c2b34b6aa71193e9f",
+          "mode": 420
+        },
+        "native-after.json": {
+          "bytes": 209680,
+          "sha256": "1fc2fd64b542fcab5252e01cce644aeea55da7ec7f99f1574476545845b5035f",
+          "mode": 420
+        },
+        "package-manifest-before.json": {
+          "bytes": 487332,
+          "sha256": "2c82cd7a1fabf583f73d405f207912879c39e1d25927b3e359b71d37cb5cfe62",
+          "mode": 420
+        },
+        "deployment-targets-before.json": {
+          "bytes": 662461,
+          "sha256": "b753e0e6d890130f773a7a04737b124e4b230594b6aa32e027b03138fe97cb4f",
+          "mode": 420
+        },
+        "present-catalog.json": {
+          "bytes": 131200,
+          "sha256": "91a50a8b7ed00023cbf22b7f9b19967023fb71c113845c68f98bdcba01901cf1",
+          "mode": 420
+        },
+        "withdrawn-catalog.json": {
+          "bytes": 130385,
+          "sha256": "8510ad77c07f8f87d6bbee2a2af2240fc22ec5b65b505b5360f9d327759f9ecc",
+          "mode": 420
+        },
+        "restored-catalog.json": {
+          "bytes": 131200,
+          "sha256": "91a50a8b7ed00023cbf22b7f9b19967023fb71c113845c68f98bdcba01901cf1",
+          "mode": 420
+        },
+        "native-transaction.json": {
+          "bytes": 3060,
+          "sha256": "38308516f7ab5f5e4c90fa3942ff4a1ccf6dc97f92beeee64b9f53da79044c64",
+          "mode": 420
+        },
+        "five-retained-full-Git-matches.json": {
+          "bytes": 2170,
+          "sha256": "4ff9e7d25662c3eb11bf1fbbaabac95ccf51acefe823c97ca863ddd9de62f483",
+          "mode": 420
+        },
+        "schema/v2/SkillsListParams.json": {
+          "bytes": 453,
+          "sha256": "1d245374e64c5acc9739dfc68a4fe5114c6c9147af04c480886f1846d2ca6239",
+          "mode": 420
+        },
+        "schema/v2/SkillsListResponse.json": {
+          "bytes": 5358,
+          "sha256": "d11084bd4bfa50f747e880ab9a08eb8e8073c67d67c79907f4cff090db7b48f4",
+          "mode": 420
+        }
+      },
+      "consumer": "Native transaction rollback and source maintenance; retained until equivalent original consumer acceptance releases it"
+    }
   }
 }
