@@ -859,6 +859,18 @@ Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
 
+[The reviewed LangGraph note's original shared read](agents-installed-2026-09-30.json#native_20261022_LangGraph_reviewed_note_original_shared_read_and_released_recovery_acceptance)
+now returns the complete 4,124-byte source through this Root conversation's
+original Semantica tool. Both content fields, all 26 nested metadata fields,
+title, ID and type match the issuer's complete result; the same URI with an
+all-zero edition digest returns `node: null`. The saved original tool returns
+were compared without another consumer call. Graph/database and full provenance
+preservation remain issuer-qualified; exact Root-to-UUID attribution is unproved.
+Both released LangGraph recovery archives are now absent, while required source,
+review and failed receipts remain. The immutable receipt predates that cleanup
+and is not rewritten. This accepts one source edition, not automatic freshness,
+GUI, withdrawal/restoration or an executed logging regression. Reuse it.
+
 [The existing Research scope source gap](agents-installed-2026-09-30.json#native_20261022_Research_scope_canonical_increment_and_shared_read_boundary)
 now has a complete 1,142-byte document and the Bubble draft's exact line-39
 reference in the original Semantica graph. Root verifies full source/metadata,
@@ -993,6 +1005,19 @@ cache reset, healthy-daemon stop, REA enablement, unchanged trial or App restart
 is authorized by this summary.
 
 ### One native task-artifact completion contract
+
+[The independent exact-source editorial review](agents-installed-2026-09-30.json#native_20261022_DDWG_independent_exact_source_editorial_and_released_stage_acceptance)
+passes for DDWG source `e186e99c` and tree `c8bebd90` only. Root accepts the
+original bounded reviewer judgment after complete report/native-member reads,
+nine current source-file/blob comparisons and original-source verification.
+It covers 62 original clauses, five surrounding groups, seven topics and ten
+adverse reasoning cases, with no unexplained substantive duty loss or material
+contradiction found. The 26,592-byte report and six-file controls archive remain
+in native custody; the exact eleven-file review stage is absent. Native recording
+still reports unavailable lifetime reachability, so evidence pruning is not
+accepted. This is not a third semantic review or mechanical equivalence. Reuse
+the review; supplier/tools retirement, configuration and working-link migration,
+actual readers, shared CI and tasks `2.40`/`3.5` remain open.
 
 OpenSpec native identity/hierarchy/apply/strict validation/archive and selected
 ETHOS installed lifecycle scopes retain their exact original acceptance.
