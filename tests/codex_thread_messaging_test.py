@@ -8,6 +8,8 @@ import io
 import json
 import os
 from pathlib import Path
+import select
+import signal
 import subprocess
 import sys
 import time
@@ -218,6 +220,57 @@ class ReaderTests(unittest.TestCase):
         self.assertEqual((code, output), (4, ""))
         self.assertIn("timed out", errors)
         self.assertLess(elapsed, 1.5)
+
+    def test_close_reaps_owned_descendant_after_leader_exits(self) -> None:
+        fixture = "\n".join(
+            [
+                "import os, signal, time",
+                "child = os.fork()",
+                "if child == 0:",
+                "    signal.signal(signal.SIGTERM, signal.SIG_IGN)",
+                "    print(os.getpid(), flush=True)",
+                "    time.sleep(10)",
+                "else:",
+                "    os._exit(0)",
+            ]
+        )
+        process = ORIGINAL_POPEN(
+            [sys.executable, "-I", "-c", fixture],
+            stdin=subprocess.PIPE,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.DEVNULL,
+            start_new_session=True,
+        )
+        self.children.append(process)
+        server = READER.AppServer.__new__(READER.AppServer)
+        server.process = process
+        try:
+            self.assertTrue(select.select([process.stdout], [], [], 2)[0])
+            descendant = int(process.stdout.readline())
+            self.assertEqual(os.getpgid(descendant), process.pid)
+            process.wait(timeout=2)
+            started = time.monotonic()
+            server.close()
+            self.assertLess(time.monotonic() - started, 1.5)
+            deadline = time.monotonic() + 1
+            while time.monotonic() < deadline:
+                try:
+                    os.kill(descendant, 0)
+                except ProcessLookupError:
+                    break
+                time.sleep(0.01)
+            with self.assertRaises(ProcessLookupError):
+                os.kill(descendant, 0)
+            self.assertTrue(process.stdin.closed)
+            self.assertTrue(process.stdout.closed)
+        finally:
+            try:
+                os.killpg(process.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            process.wait(timeout=2)
+            process.stdin.close()
+            process.stdout.close()
 
     def test_invalid_id_and_arguments_do_not_start_app_server(self) -> None:
         with patch.object(READER.subprocess, "Popen", side_effect=AssertionError("must not start")):

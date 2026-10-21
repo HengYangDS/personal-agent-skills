@@ -50,9 +50,9 @@
         "path": "SKILL.md",
         "kind": "file",
         "mode": 420,
-        "bytes": 5995,
-        "sha256": "022789d3c14a4b5e97babcfd662833fb3f2fc70fec59364d657d4c5dcbe1cef3",
-        "git_blob": "c459d9ebd8a01b5f81add0a055ff2399105cc867"
+        "bytes": 6142,
+        "sha256": "56661f14539a2033034054728a51ce6803c79712c17716d1715137a9fc1e3114",
+        "git_blob": "90e0fc4794838cb8da878460727d16f710917c0a"
       },
       {
         "path": "scripts",
@@ -63,12 +63,12 @@
         "path": "scripts/read_codex_thread.py",
         "kind": "file",
         "mode": 420,
-        "bytes": 11743,
-        "sha256": "ed63607a78d6a6810ee9df43175e836f192a29b6516bfb51a8874bbb390c3c48",
-        "git_blob": "7b44c019dbc02dba5acaa5348076d2f097a1716f"
+        "bytes": 11788,
+        "sha256": "572aa0beb9c18b80fd85c775b8ab5506723512fe826544c841f92d19959d20e0",
+        "git_blob": "1fc41c1d4b371687539befbb745e80319b4afbd2"
       }
     ],
-    "adaptation": "Full local reader with exact marked-request and later final_answer reply-prefix correlation across turn boundaries, complete text output, absolute request/total deadlines, argument validation and owned process cleanup. The original handoff remains byte-exact in provenance.",
+    "adaptation": "Full local reader with exact marked-request and later final_answer reply-prefix correlation across turn boundaries, complete text output, absolute request/total deadlines, argument validation and owned process cleanup. The original handoff remains byte-exact in provenance. Cleanup now terminates descendants remaining in the owned process group after its leader exits; escaped sessions are outside scope.",
     "reversible_patch": "local-maintenance.patch",
     "source_revision": "ad40b6f709f19dab5c97fef3adffa6f0456c1410",
     "resolved_default_branch": "main"
@@ -112,7 +112,17 @@
     "backup_revision": "54ee90bb0a5d4bc37436a0ca1f0f9aebaae9908f",
     "source_and_backup_full_remote_acceptance": true,
     "peer_running_session_discovery": "local_e7fae35e reports corrected native catalog discovery, complete Skill-tool entry load and actual deployed-helper pending result. Root now independently retrieved the complete correlated final through the unchanged deployed helper; the sender's own waiting-reader completion and warm withdrawal remain unproved.",
-    "exact_fixture_cleanup": "Both exact owned roots removed after signed complete public preimage preservation; deployed alias, sender handoff and foreign reader retained."
+    "exact_fixture_cleanup": "Both exact owned roots removed after signed complete public preimage preservation; deployed alias, sender handoff and foreign reader retained.",
+    "owned_group_cleanup_20261021": {
+      "preimage_commit": "87528b07afffbc898763b750544460f58149f2c6",
+      "root_cause": "close skipped group signaling when its original leader had exited; a same-group SIGTERM-ignoring descendant survived.",
+      "regression": "test_close_reaps_owned_descendant_after_leader_exits",
+      "RED": "Unchanged reader fails because ProcessLookupError is not raised for the surviving real descendant.",
+      "GREEN": "Changed reader passes; whole reader suite 13/13; native Python3.12 installed fixture regression passes.",
+      "native_fixture": "Original Manager same ID e440e07e-a088-408a-a70b-f4ddcdcc5b63; original Claude SDK0.3.285/CLI2.1.305 same-connection complete read, upgrade, rollback, restore, withdrawal refusal and final restore pass; no model prompt.",
+      "unproved": "Warm user-session refresh, arbitrary escaped process sessions, Windows and other hosts; live update awaits signed source publication.",
+      "original_streams": "Current thread native executions; fixed complete operation archive in native-cli-01630-20261021.tar.gz before cleanup."
+    }
   },
   "external_effects": {
     "reader": "Starts one original app-server over stdio; reads one specified local thread; no resume, turn start, model call, credential extraction or queue mutation.",
