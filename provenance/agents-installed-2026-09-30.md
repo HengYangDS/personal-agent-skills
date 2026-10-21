@@ -194,8 +194,9 @@ names match the audited resolution; npm and 18 Cargo advisory queries report
 zero matches. Physical scanning identifies zero compiled packages and is not
 exhaustive safety. Nine other global manifests, three protected metadata rows,
 30 selected-plugin files and 24 earlier-runtime cache files remain unchanged.
-The selected plugin manifest is 0.21.24, not the earlier copied 0.21.18 label;
-warm refresh and real Team dispatch remain separate. Fleet's exact 12,564-file
+That batch observed selected plugin manifest 0.21.24, not the earlier copied
+0.21.18 label; the current selected plugin is qualified below.
+Warm refresh and real Team dispatch remain separate. Fleet's exact 12,564-file
 stage is absent; its full predecessor recovery remains consumer-bound, with
 review on 21 October. No setup, plugin reload or user-session change follows.
 
@@ -306,6 +307,15 @@ publisher currency, full GUI rendering or all-Agent acceptance.
 | Native central backup               | Original device-local backup `6da4089a98a5d40a70494f1a9739e8f811214a9d` equals verified remote main                                                                                         | Archify receipt verifies all 3,904 remote tree entries and 93 affected package/map blobs. Native backup identity remains unsigned; signed source publication is separate.                   |
 | Dated runtime observations          | Archify 3.2.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX npm 0.21.25 / selected plugin manifest 0.21.24                                                        | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                                  |
 | REA installed/connected distinction | Original npm 6.7.0 and seven-file source parity accepted; earlier retained Codex MCP reported 6.5.0; later MCP-owner observation preserves disk disabled with no scoped entry-process match | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                                                      |
+
+[Current OMX native selection](agents-installed-2026-09-30.json#native_20261021_current_OMX_plugin_catalog_full_source_and_Root_read_acceptance)
+supersedes only the dated selected-plugin observation: original `codex plugin
+list` reports enabled 0.21.25, and all 30 cache files/execute bits equal the
+retained official npm 0.21.25 package. This Root's native catalog exposes its
+24 Skills and its complete Doctor entry is read from that exact cache.
+The global npm runtime is separately 0.21.26, already accepted in the finite
+npm batch. Installation actor and all earlier warm-session/hook refresh remain
+unproved; Root installs nothing and releases no consumed recovery.
 
 Four local bindings retain native source owners: Hindsight's npm Skill,
 OpenMontage, REA's npm Skill and canonical Agent Memory. They are not four
@@ -1216,18 +1226,18 @@ leaves the pending list and is not repeated or expanded into a new survey.
 Sogou 625a to 625b requires its original manual installer and immediate real
 Chinese-input acceptance, preserving the working IME.
 The earlier OMX 0.21.21 missing-assets hold and the following early-20-October
-0.21.18/0.21.24 transition are historical. Current original npm is 0.21.25 and
-the retained selected-plugin manifest is 0.21.24, as independently qualified in
-[Facts](#facts). The earlier [complete native candidate and rollback](agents-installed-2026-09-30.json#native_20261020_OMX_original_plugin_cache_preservation_refusal_and_rollback)
+0.21.18/0.21.24 transition are historical. Current original npm is 0.21.26 and
+selected plugin is 0.21.25, independently qualified in [Facts](#facts).
+The earlier [complete native candidate and rollback](agents-installed-2026-09-30.json#native_20261020_OMX_original_plugin_cache_preservation_refusal_and_rollback)
 qualify same-ID isolated upgrade/rollback, 30 full reads, 30 withdrawal refusals
 and 30 restored reads on one connection. Only the descriptor version differs;
 all 29 Skill, Hook and other files are unchanged. Live original `plugin add`
 pruned the old cache still referenced by warm sessions, so native same-ID
 rollback restored all 30 predecessor files/modes and the exact installed catalog.
-The candidate cache is absent. No setup, vendor patch, persisted source override
+At that rollback the candidate cache was absent. No setup, vendor patch, persisted source override
 or protected-App restart occurred; full private config/history-byte parity
-and warm refresh remain unproved. Preserve the selected old cache until the
-original affected-session refresh can qualify a safe promotion; do not repeat
+and warm refresh remain unproved. Preserve consumed predecessor recovery until
+the original affected-session refresh can qualify its release; do not repeat
 the same CLI upgrade or manually copy cache paths. Root reviews this exact
 consumer boundary on 21 October 2026. Complete public originals and failures
 are retained in the 79-member archive; the exact 313-object stage is retired.
