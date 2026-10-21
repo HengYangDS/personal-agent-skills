@@ -7,213 +7,62 @@ separate acceptance.
 
 ## Current checkpoint
 
-[The shared text-admission feedback](agents-installed-2026-09-30.json#native_20261022_shared_text_admission_official_feedback_and_exact_closeout)
-is now actually submitted as [ETHOS Issue 16](https://github.com/HengYangDS/ethos/issues/16),
-with a [same-issue requirement/design follow-up](https://github.com/HengYangDS/ethos/issues/16#issuecomment-6329082673).
-Complete original title, body and comment readback agree. The original three
-selected providers admit valid UTF-8 `-text` Markdown and also a 47-byte README
-with NUL at offset 24; they refuse invalid UTF-8. Config-quality selects no
-files. This is a selected-provider defect, not complete-floor acceptance.
+The eight outcome groups remain incomplete. The original Skills Manager and
+physical central library own Skills acquisition and selected Agent deployment.
+MCPorter and each service/client remain the operating owners; a unified MCP
+GUI/marketplace with accepted consent and live withdrawal is still missing.
 
-Read-only review also finds the proposed requirement, design, task and test
-wrongly making `-text` alone grounds for rejection. Git conversion policy,
-formatter ownership and semantic authored-byte validity must stay separate;
-a valid byte-preserving document is not invalid text. The existing ETHOS
-`11.9.2.9` owner must correct those siblings together and demonstrate the
-changed installed/DDWG outcome. Actual writer consumption and repair are
-unproved. DDWG's signed local `aed441fb` correction preserves the distinction,
-but its raw validation and formal landing are not independently accepted.
+### Accepted work to reuse
 
-The complete original report and two archives remain in native custody.
-Their bytes, digests and restrictive modes agree; the released 144-file stage
-is absent. No fixture, installation or suite was replayed, no foreign source
-or lease was changed, and no bulk evidence copy was added to Git.
-The latest human unlock signal was acted on once; the original GUI inventory
-still returned apps-empty/locked. No input, foreground takeover, restart,
-settings change, new daemon or repeated unlock prompt followed. This tool
-result does not establish that the human failed to unlock.
+- Complete-source/same-ID maintenance and native recovery retain their original
+  scopes. [Archify 3.2.0](agents-installed-2026-09-30.json#native_20261020_Archify_320_official_live_same_ID_acceptance)
+  and the complete Hindsight Skill are installed; their warm-Agent effects
+  are not implied by filesystem or Manager reading.
+- [Manager Hindsight detail and changed Doctor body](agents-installed-2026-09-30.json#native_20261019_Manager_native_detail_and_doctor_reference_acceptance)
+  passed on the original open App. [Duo's cold loader](agents-installed-2026-09-30.json#native_20261022_Duo_native_liveness_and_cold_loader_acceptance)
+  now passes withdrawal/restoration; full resources, authenticated IDE use and
+  warm-session behavior remain unproved.
+- Useful delivered results include the
+  [thread-reader engineering repair](agents-installed-2026-09-30.json#native_20261021_thread_metadata_identity_review_and_same_ID_delivery),
+  [complete recruitment HTML](agents-installed-2026-09-30.json#native_20261022_recruitment_complete_HTML_task_acceptance),
+  the Chinese catalog, editable presentation and existing media walkthrough.
+  Their detailed acceptance stays in [the task section](#useful-selected-native-skills-and-triggering).
+- [Official Hindsight 1.1.0](agents-installed-2026-09-30.json#native_20261022_Hindsight110_original_consumer_and_closeout_acceptance)
+  installation, retained data and original native reads are accepted.
+  Original browser/GUI, guard equivalence and six Repair2 actions remain open.
+- [The public macOS alpha.6 consumer](agents-installed-2026-09-30.json#native_20261022_public_macos_cold_offline_consumer_and_exact_cleanup_acceptance)
+  has partial cold/offline and exact-cleanup acceptance. Full floor,
+  CI-equivalent execution, final migration and Linux/Windows are unproved.
+  This prerelease is not a stable host upgrade.
+- [ETHOS Issue 16](https://github.com/HengYangDS/ethos/issues/16) and its
+  [requirement/design follow-up](https://github.com/HengYangDS/ethos/issues/16#issuecomment-6329082673)
+  are delivered, with complete native readback. The shared text-admission
+  repair, actual writer consumption and installed successor are unproved.
 
-[The public macOS cold/offline consumer](agents-installed-2026-09-30.json#native_20261022_public_macos_cold_offline_consumer_and_exact_cleanup_acceptance)
-now has independent partial acceptance. The original public alpha.6 package
-installs once into empty owned HOME/cache, passes its complete 13,656-entry
-native inventory, formats seven real DDWG topics online and offline, and runs
-36-file Markdown lint/links plus 85-file source formatting. Native uninstall
-passes. The exact 264-file temporary tree is absent; its 264,176,912 logical
-bytes and preserved source changes are reconciled with the original inventory
-and later controls. Full originals remain in native DDWG custody, not another
-Git capture. Copied-lane proof refuses before providers; complete floor,
-CI-equivalent execution, final migration and Linux/Windows remain unproved.
-This prerelease test is not a stable host upgrade. Do not replay the accepted
-installation, download or suites.
+### Next operations and completion evidence
 
-Current native ETHOS source `7c6b8e55` and runtime `8a45566f` pass status.
-The release lane's valid holder is `local_bada936e`, not the historical a225
-sole-writer projection. Actual receipt of the license, Mise and lifetime
-diagnostics and their repaired successor remain unproved. Preserve the active
-lane; coordination does not transfer ownership or prove implementation.
+| Outcome                                                                                                             | Existing owner                                  | Next operation and acceptance                                                                                                                                                                                                       |
+| ------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Complete sources](#complete-useful-skill-sources)                                                                  | Root; Fleet for deployment                      | Apply only a demonstrated gap or material official remedy through the same ID; prove complete content/notices, selected-reader refusal/restoration and rollback. Keep publisher PR/notice requests open.                            |
+| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                        | Fleet for Hermes/RepoWise; Root for other tasks | Use an effective supported original Hermes connection to read the existing PAS module and answer from it. Other task/routing duties retain their full inputs, outcome and non-route/refusal acceptance; no repeat of closed trials. |
+| [Manager and warm Agent lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Fleet                                           | Reconcile exact selected links/references/extras, then prove changed-body read, native withdrawal/refusal and full restoration on the affected running connection.                                                                  |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                           | Existing MCP and service/client owners          | Qualify GUI/catalog, identity/argument consent, selected tools and connected withdrawal/restoration. Context-mode prevention/history and REA/Codebase lifecycle remain separate open duties.                                        |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                                     | ETHOS writer; DDWG owners                       | Repair the shared admission/pipeline/config/lifetime owners, accept the changed installed/adopter consumer and actual readers, then complete formal landing. Keep all original task identities and full commitments.                |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                             | MEMORY owner                                    | Finish the original GUI and six Repair2 duties on materially changed supported inputs; retain full recovery and failed evidence. Review at active-work boundaries, without scheduler.                                               |
+| [Frozen stable-maintenance batch](#remaining-latest-stable-maintenance)                                             | Fleet and selected source/plugin owners         | Finish already-started warm-hook/session, Sogou/Multica/guest and recovery-release acceptance while preserving project constraints and intentional non-use.                                                                         |
+| [Local and remote closeout](#exact-local-and-remote-closeout)                                                       | Root and every changed operation owner          | Verify each changed batch's accepted effect, preserved state, signed full remote bytes and exact released residue before another batch.                                                                                             |
 
-The [nano-pdf upstream correction](agents-installed-2026-09-30.json#native_20261022_nano_PDF_official_upstream_guidance_submission)
-is submitted and ready for review, not merged or deployed. Its single-reference
-change corrects paid PDF editing guidance without changing the complete historical
-central package, its Hermes-only choice, or any runtime. GUI acceptance still
-refuses at the original native surface after the new unlock signal.
+The full preceding actions, checkpoint, receipts and recovery conditions are
+preserved at [signed `78b93a6`](https://github.com/HengYangDS/personal-agent-skills/blob/78b93a6fb16ee36010129d2ecd37d0477d4bd033/provenance/agents-installed-2026-09-30.md).
+The matching sections below and unchanged JSON receipt fields retain the full
+scope. This checkpoint routes work; it does not supersede an acceptance contract.
 
-[The DataSpell GitLab Duo export correction](agents-installed-2026-09-30.json#native_20261022_Duo_official_codebase_export_correction)
-restores the publisher's `GLOSSARY.md` reference in `DESIGN-IT-TWICE.md`.
-The old physical export retained an unnecessary `CONTEXT.md` substitution.
-Original no-force Manager export, all five current file bodies and modes, exact
-rollback and restoration pass; the central package, sibling and Agent choices
-stay unchanged. Native automatic backup `95ea4b1` preserves the device identity;
-all 3,105 remote leaf entries and the complete changed map agree.
-
-[The diagnosed native caller correction](agents-installed-2026-09-30.json#native_20261022_Duo_native_liveness_and_cold_loader_acceptance)
-closes the early-exit cause: the diagnostic sandbox denied the original LSP
-a liveness check on its own live parent. This was not a vendor or Skill defect.
-The matched control changes only the owned sandbox's same-sandbox signal rule.
-Original LSP 9.15.0 now loads `find-skills` and `codebase-design`, loads only
-`find-skills` while the physical export is withdrawn, and loads both after exact
-restoration. All three original processes terminate; source, export, sibling,
-map, package ID and consumer choices remain unchanged. Complete public receipts
-and prior failures are retained in the signed, fully published 23,299-byte
-archive at `9cdde2e`; all 4,832 remote leaf entries and four changed blobs agree.
-All 24 qualified temporary-stage objects are absent: 22 archived manifest
-objects plus the manifest itself and the later archive receipt. The two extra
-files were guarded in the terminal cleanup operation, not separately recorded
-with durable inode preimages. Full live source, export, sibling and map
-preservation pass. A wrong-parent cleanup preflight refused
-before mutation and was corrected to the actual native physical map.
-
-Cold native source loading is accepted, not full native body/resource output,
-model invocation refusal, natural triggering, authenticated IDE use or warm
-refresh. No-token shutdown still returns 1; no login or authentication retry
-was performed. Keep this cold transaction closed instead of repeating probes.
-
-[The original useful curation output](agents-installed-2026-09-30.json#native_20261022_original_useful_curation_and_media_decode_acceptance)
-is a complete 2,404-byte Obsidian draft on LangGraph's stdin-log and deployment-default
-release statements. Its actual completed dispatch, native run receipt and current
-full source agree. Historical native create/readback and preservation belong to
-the original executor; Root does not replay that task or certify historical
-preimages it cannot read. Current native Obsidian reading refuses because the
-App is not found running; GUI and present CLI availability stay unaccepted.
-
-[The runtime-attribution correction](agents-installed-2026-09-30.json#native_20261022_supplier_witness_and_runtime_attribution_correction)
-prevents publication of a false newer-runtime PASS. The old console command
-silently selected DDWG's bound predecessor. One proper immutable Python module
-invocation stops before providers at five existing carrier/pipeline/GitLab
-obligations. Complete refusal and correcting native custody are accepted; the
-original five passes remain predecessor evidence. Hosted supplier execution
-succeeds but explicitly does not satisfy repository proof. Existing ETHOS/DDWG
-owners finish the shared implementation rather than copy a local pipeline.
-
-[Released Python 3.15 cleanup](agents-installed-2026-09-30.json#native_20261022_released_Python315_exact_native_cleanup_acceptance)
-removes only the old keg and two cache payloads after its actual holder exits.
-Root verifies exact absence and the current opt binding. Current-prefix full
-preservation is the original writer's proof; old 3.13/3.14 stay with their
-consumers. No new upgrade or process signal is involved. MEMORY's official
-1.1.0 startup has its separate original-consumer acceptance; original GUI and
-Repair2 lifecycle duties remain unfinished.
-
-[Actionable identifier-migration guidance](agents-installed-2026-09-30.json#native_20261022_DDWG_identifier_migration_content_and_exact_cleanup_acceptance)
-now has independent content acceptance at signed DDWG `8ca0c894`.
-The real department document adds same-snapshot/cutoff comparison, entity/grain/time
-rules, old/new match status, duplication and row-level identity checks. Review
-corrects the mistaken instruction to find new matches among unmatched rows.
-All five original document gates and OpenSpec 8/8 pass; no suite or rendering
-is replayed. The native owner retains 40 originals in 19 complete custody blobs.
-All 47 released transport files and the empty render directory are absent;
-17,422 declared sibling entries remain unchanged. This is useful policy writing,
-not a validated dataset, team adoption, formal landing or full migration.
-
-[Two actual duplicate retirements](agents-installed-2026-09-30.json#native_20261022_DDWG_two_duplicate_retirements_original_acceptance)
-now have independent local acceptance at signed DDWG `7aed5d2e` and `afc83f42`.
-The existing writer removes obsolete metadata-coordinate mapping and duplicate
-CI Vale/Lychee acquisition: net 92 lines removed, with native parser, packaged
-tools, OSV audit and offline supply retained. Original tests pass 202/202 and
-201/201; Root reads their existing evidence without rerunning the suites.
-Complete custody and exact released transport absence pass; required failed
-prewrite/preview originals remain. This is local simplification, not hosted CI,
-formal landing, full migration or a new useful Skills task. Those claims stay open.
-
-[Original Multica Desktop closeout](agents-installed-2026-09-30.json#native_20261021_Multica_065_original_Desktop_closeout_acceptance)
-now accepts the already-started official 0.6.5 installation at the existing App
-owner. Root independently matches all 608 entries, including 273 full file
-bodies, modes and literal links; native signature and Gatekeeper pass for
-Q85ULLN279. The exact scratch is absent and original custody is retained.
-This is maintenance closeout, not a new useful Skill result. Original Hermes
-actual-project use and consumer lifecycle remain the primary unfinished work;
-no new version survey or unchanged failed route follows.
-
-The [official native management entry](manage-skills/lineage.json#native_Codex_projection_20261021)
-now has one Codex projection, preserving its existing Hermes selection. The
-original 1.42.2 CLI reports 262 IDs and 585 pairs; all 584 prior choices and
-2,814 regular package files/modes remain unchanged. On one original Codex
-connection, the entry is discovered and read completely, disappears after
-withdrawal with alias-read refusal, then returns with the same full body.
-All other native catalog rows are unchanged. Library backup `5798d3d` and its
-complete recovery-map bytes are published/read back. This repairs an absent
-maintenance procedure, not natural-triggering or warm-user-UI acceptance.
-Official v1.42.2 has the same complete body; its source switch timed out, so
-the v1.42.1 binding remains. No unchanged retry or vendor modification follows.
-
-The original Skills Manager and its physical library remain the selected Skills
-owner. On 20 October 2026 Asia/Shanghai, original native inventory agrees with
-all 262 IDs and 584 explicit selections in the existing recovery map.
-The human-approved Archify cutover now installs official full v3.2.0 under the
-same ID. Its 203 original files and exact modes match; all seven choices, global
-command links, other IDs and presets remain unchanged. Native backup `6da4089`
-has complete remote readback and preserved v3.1.0 rollback custody.
-
-The original Manager now also updates Hindsight's complete official npm Skill
-to 0.8.2 under its existing ID. All 15 choices, 262 IDs and 584 pairs remain;
-the 82,447-byte body matches the official Git blob. Native backup `c3dd8e48`
-has complete remote source/map readback and predecessor custody. The update
-does not prove warm user-session refresh or changed model behavior.
-
-[The complete signed predecessor](https://github.com/HengYangDS/personal-agent-skills/blob/6badf73712030bf3607c5510e9064770347d20dd/provenance/agents-installed-2026-09-30.md)
-retains every previous sentence, source link, invocation, count, failure and
-recovery condition. Its companion JSON retains all 240 existing root records.
-The section map and exact full-blob identities are in the
-[forward readability receipt](agents-installed-2026-09-30.json#native_20261020_progress_readability_and_source_fidelity_closeout).
-This current view carries decisions and unfinished acceptance; the pinned
-predecessor carries detailed execution history. No Git history is rewritten.
-
-Recent delivered work includes complete-source and notice repairs, the Chinese
-HTML/PDF catalog, an editable six-slide brief, native reference recovery,
-Manager Hindsight detail and same-open Doctor changed-body visibility.
-The latest Claude batch qualifies original installation and authenticated
-rollback/forward, not useful Skill/MCP work or warm-session recovery.
-Its signed commit and complete remote tree/blob equality are accepted at
-`6badf73712030bf3607c5510e9064770347d20dd`; no repeated request follows.
-
-Preserve the human's selections: all 101 undeployed central packages stay;
-`humanizer-2` stays deleted; Claude's `design-sync` and `release-notes`
-withdrawals stay. Hermes' `prototype`, `pick-ui-library` and `i-have-adhd`,
-and Junie/Qoder's `i-have-adhd`, stay withdrawn to preserve manual-only policy.
-`improve-codebase-architecture` remains manual-only in selected Codex/Claude
-consumers. Qwen and Cursor stay installed but intentionally unused.
-ToolHive, SkillsGate and Goose remain retired; preserve OrbStack, ChatGPT,
-the whole Mac session, selected models, credentials, Python 3.12,
-project pins/locks, native extras and foreign writers.
-
-The finite execution order is to accept changed owner deliveries, complete
-their exact native consumer transaction, publish/read back and retire only
-released residue. Reuse unchanged accepted evidence. Closed failed trials
-reopen only for a materially changed prerequisite. No additional manager,
-controller, scheduler, vendor patch or blanket Skill formatter follows.
-
-The [current action-owner repair](agents-installed-2026-09-30.json#native_20261020_current_action_owner_reconciliation)
-now reconciles the existing JSON next actions with this readable view. It replaces
-four stale executable entries, retaining their complete immutable preimage and
-the same eight outcome identities. Receipt history does not remain an instruction
-to repeat an accepted upgrade or renew a closed execution window.
-
-The [actionable eight-outcome correction](agents-installed-2026-09-30.json#native_20261021_actionable_eight_outcome_owner_and_changed_acceptance_closeout)
-replaces the eight historical next-action paragraphs with bounded owner/action/
-acceptance entries. All original requirements and complete former actions remain
-at fixed source `20784ab`; no outcome is dropped or marked complete. Closed
-acceptance is reused, unsupported repeated routes stay closed, and Fleet's
-already-started finite batch ends before another version survey. This corrects
-an execution projection; it is not a new Skill or runtime repair.
+Preserve undeployed central packages, deleted `humanizer-2`, explicit disabled
+and manual-only choices, native extras and foreign work. ToolHive, SkillsGate
+and Goose stay retired; OrbStack stays. Preserve ChatGPT/Codex and the Mac
+session, models, credentials, Python 3.12 and project locks. The last GUI
+inventory returned apps-empty/locked after a human unlock signal; that result
+does not prove the human failed to unlock or authorize repeated prompts.
 
 ## Facts
 
