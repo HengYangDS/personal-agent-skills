@@ -7,6 +7,25 @@ separate acceptance.
 
 ## Current checkpoint
 
+[The public macOS cold/offline consumer](agents-installed-2026-09-30.json#native_20261022_public_macos_cold_offline_consumer_and_exact_cleanup_acceptance)
+now has independent partial acceptance. The original public alpha.6 package
+installs once into empty owned HOME/cache, passes its complete 13,656-entry
+native inventory, formats seven real DDWG topics online and offline, and runs
+36-file Markdown lint/links plus 85-file source formatting. Native uninstall
+passes. The exact 264-file temporary tree is absent; its 264,176,912 logical
+bytes and preserved source changes are reconciled with the original inventory
+and later controls. Full originals remain in native DDWG custody, not another
+Git capture. Copied-lane proof refuses before providers; complete floor,
+CI-equivalent execution, final migration and Linux/Windows remain unproved.
+This prerelease test is not a stable host upgrade. Do not replay the accepted
+installation, download or suites.
+
+Current native ETHOS source `7c6b8e55` and runtime `8a45566f` pass status.
+The release lane's valid holder is `local_bada936e`, not the historical a225
+sole-writer projection. Actual receipt of the license, Mise and lifetime
+diagnostics and their repaired successor remain unproved. Preserve the active
+lane; coordination does not transfer ownership or prove implementation.
+
 The [nano-pdf upstream correction](agents-installed-2026-09-30.json#native_20261022_nano_PDF_official_upstream_guidance_submission)
 is submitted and ready for review, not merged or deployed. Its single-reference
 change corrects paid PDF editing guidance without changing the complete historical
@@ -1036,9 +1055,10 @@ and historical Git blob through the original DDWG installed reader. The actual
 writer consumer command/output and original release controls agree. All original
 bytes remain in native custody; selected-body reduction is not disk reclamation
 or lifetime repair. The exact 27-file scratch is absent. Original cleanup preserved
-four source roots; current DDWG roots and ETHOS main still match, while the
-independent ETHOS release worktree has since changed to 7c6b8e55. That work is
-preserved, not rolled back to make an old snapshot green. Do not expand this
+four source roots. Concurrent ETHOS main has since advanced to 7c6b8e55 and
+the DDWG writer has new dirty source/test files; the release worktree remains
+at 7c6b8e55. Those changes are preserved, not rolled back to make an old
+snapshot green. Do not expand this
 acceptance to tools retirement, further transport records or formal landing.
 
 [The independent exact-source editorial review](agents-installed-2026-09-30.json#native_20261022_DDWG_independent_exact_source_editorial_and_released_stage_acceptance)
