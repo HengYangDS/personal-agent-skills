@@ -595,9 +595,16 @@ fingerprints from content hashes, thread reading from sending, and generic
 examples from verified backend commands. Native index freshness remains stale
 and its preserved eight-dimensional mock vectors are not semantic embeddings.
 The current Docker MCP binds only the Hermes repository, not these two pages.
-Actual original Hermes project binding and useful followup remain Fleet's next
-action; no new generation, database edit, index replay or source takeover follows.
-RepoWise remains optional for independent Skills delivery.
+The finite 0.58.0 graph-refresh batch ended without live apply after two failed
+SDK backup rehearsals. The [complete public result](agents-installed-2026-09-30.json#native_20261021_RepoWise_two_page_editorial_and_original_read_acceptance)
+records owner-proved preservation and cleanup, not capability acceptance; Root
+did not inspect private SQL rows. Source freezing is released. No third attempt
+or narrowed promotion follows. Fleet next uses the supported exact-root CLI
+content route in the original authorized Hermes session when its native control
+is available, then returns a source-bound useful followup. Index refresh is not
+a prerequisite. Existing source/vector recovery remains with Root until that
+transition releases it; review is due 22 October. RepoWise remains optional for
+independent Skills delivery.
 
 Engineering, bilingual writing, domain/architecture, media and computer-use
 tasks still need complete same-environment instructions/inputs and relevant
