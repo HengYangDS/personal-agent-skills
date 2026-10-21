@@ -40,7 +40,7 @@
     "publisher": "https://github.com/gavrielc/Nano-PDF",
     "installed_or_executed_this_batch": false,
     "secret_or_document_upload_authorized": false,
-    "risk": "Paid Gemini image generation may upload PDF page images and optional text. The historical entry page \u00b11 retry and file-size-only checks do not qualify safe editing; preserve them as original content, not acceptance rules."
+    "risk": "Paid Gemini image generation may upload PDF page images and optional text. The historical entry page ±1 retry and file-size-only checks do not qualify safe editing; preserve them as original content, not acceptance rules."
   },
   "native_qualification": "notice-repair-20261014.json",
   "unproved": [
@@ -65,5 +65,14 @@
     "full_current_reference_bytes": 1342,
     "content_comparison": "Full historical procedure body differs only by an added merger heading. Page-index and size-only verification limitations remain; no new useful behavior proved.",
     "decision": "Retain complete existing original standalone source and import identity; do not replace it with a larger second PDF owner or call a reference file a native standalone package."
+  },
+  "official_guidance_correction_20261022": {
+    "evidence": "../agents-installed-2026-09-30.json#native_20261022_nano_PDF_official_upstream_guidance_submission",
+    "official_current_stable": "v0.22.4",
+    "same_current_reference_blob": "44ecde5d906e4b134503de9431a8f1f6bddfad8d",
+    "upstream_PR": "https://github.com/NousResearch/hermes-agent/pull/142786",
+    "state": "open, non-draft; not merged/released/deployed",
+    "central_source_ID_and_selection_unchanged": true,
+    "policy": "Existing historical page retry/size-only guidance remains unqualified; no paid upload or automatic retry is authorized. Preserve complete original until an official role-matched source and native consumer transaction qualify."
   }
 }

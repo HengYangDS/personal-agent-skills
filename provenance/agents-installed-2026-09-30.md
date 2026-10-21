@@ -7,6 +7,12 @@ separate acceptance.
 
 ## Current checkpoint
 
+The [nano-pdf upstream correction](agents-installed-2026-09-30.json#native_20261022_nano_PDF_official_upstream_guidance_submission)
+is submitted and ready for review, not merged or deployed. Its single-reference
+change corrects paid PDF editing guidance without changing the complete historical
+central package, its Hermes-only choice, or any runtime. GUI acceptance still
+refuses at the original native surface after the new unlock signal.
+
 [The DataSpell GitLab Duo export correction](agents-installed-2026-09-30.json#native_20261022_Duo_official_codebase_export_correction)
 restores the publisher's `GLOSSARY.md` reference in `DESIGN-IT-TWICE.md`.
 The old physical export retained an unnecessary `CONTEXT.md` substitution.
@@ -453,6 +459,20 @@ The companion JSON's current next actions carry the same owner and unfinished
 effect; complete earlier wording remains at signed `3a95efd9`, not a second ledger.
 
 ### Complete useful Skill sources
+
+[nano-pdf PR 142786](https://github.com/NousResearch/hermes-agent/pull/142786)
+corrects the current official PDF reference against released tool source 0.2.1:
+edit pages are 1-based; insertion position zero is a different command. It removes
+wrong-page retry guidance, makes paid Google uploads explicit, and requires
+rendered/content verification rather than file size or a partial-success message.
+The full 3,979-byte candidate and single changed file are read back at
+`3a05dbdb1b88444f96448566f4e3e1b0362e2050`; the PR is open and non-draft,
+not merged, released, or installed. Current standalone bytes equal the complete
+historical official source. The tool author has no standalone Skill in the checked
+tree; the consolidated reference cannot replace that package under the same ID.
+No package, dependency, credential, PDF, Hermes configuration, or projection changed.
+Root next checks a materially changed official remedy; Fleet remains the native
+consumer writer. No paid task or unchanged source survey is admitted by this PR.
 
 Accepted complete publisher restorations and maintained adaptations retain
 procedures, references, helpers, notices, modes, IDs and rollback.
