@@ -23,8 +23,11 @@ Original LSP 9.15.0 now loads `find-skills` and `codebase-design`, loads only
 `find-skills` while the physical export is withdrawn, and loads both after exact
 restoration. All three original processes terminate; source, export, sibling,
 map, package ID and consumer choices remain unchanged. Complete public receipts
-and prior failures have a verified 23,299-byte archive; signed remote custody
-and its exact 24-object temporary-stage retirement are pending.
+and prior failures are retained in the signed, fully published 23,299-byte
+archive at `9cdde2e`; all 4,832 remote leaf entries and four changed blobs agree.
+All 24 qualified temporary-stage objects are absent; full live source, export,
+sibling and map preservation pass. A wrong-parent cleanup preflight refused
+before mutation and was corrected to the actual native physical map.
 
 Cold native source loading is accepted, not full native body/resource output,
 model invocation refusal, natural triggering, authenticated IDE use or warm

@@ -36444,9 +36444,19 @@
       "exact_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/gitlab-duo-native-client-liveness-20261022",
       "manifest_member": "cleanup-manifest.json",
       "release_condition": "Signed source/archive and complete remote tree/blob custody before exact inode/type/mode/hash-qualified retirement; retain live source/export/sibling/map and foreign native state.",
-      "cleanup_completed": false,
+      "cleanup_completed": true,
       "generated_native_storage_metadata_only": true,
-      "Root_processes_terminal": true
+      "Root_processes_terminal": true,
+      "exact_objects_absent": 24,
+      "source_custody_commit": "9cdde2e944690efd1f8cf894c6ed0f849da03a43",
+      "complete_remote_tree_entries": 4832,
+      "all_four_changed_blobs_complete_readback_equal": true,
+      "source_export_sibling_map_preserved_after_cleanup": true,
+      "cleanup_preflight_caller_refusal": {
+        "cause": "First cleanup preflight checked deployment-targets.json at the repository parent instead of its actual physical skills root.",
+        "effect": "Assertion stopped before any mutation; exact native physical map and unchanged preflight digest resolved the binding before cleanup.",
+        "actual_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/deployment-targets.json"
+      }
     },
     "next_action": "Keep the accepted cold source-loader transaction closed. Root only reopens full native body/invocation/IDE duties on an authorized original consumer with an effective supported interface. Follow official publisher issue1318 for package-local notices; retain current notices and native removal guard until released supported package content passes same-ID qualification. Do not replay accepted probes.",
     "review_date": "2026-10-23",
