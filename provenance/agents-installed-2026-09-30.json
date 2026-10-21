@@ -36366,7 +36366,16 @@
     "housekeeping": {
       "exact_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/gitlab-duo-codebase-original-export-20261022",
       "manifest_member": "cleanup-manifest.json",
-      "release_condition": "After signed source/archive full remote tree/blob readback, remove only exact inode/type/mode/hash-qualified scratch. Preserve live source, export, sibling, native lock, foreign state and full failures in Git. Generated native storage is metadata-only and excluded from archive."
+      "release_condition": "After signed source/archive full remote tree/blob readback, remove only exact inode/type/mode/hash-qualified scratch. Preserve live source, export, sibling, native lock, foreign state and full failures in Git. Generated native storage is metadata-only and excluded from archive.",
+      "cleanup_completed": true,
+      "exact_objects_absent": 27,
+      "live_source_target_sibling_unchanged_after_cleanup": true,
+      "required_public_failures_preimages_and_operations_in_signed_published_archive": true,
+      "generated_native_state_not_read_or_archived": true,
+      "Root_processes_terminal": true,
+      "source_custody_commit": "3bff22676aeddd90cf15953f80d939fb325aaa93",
+      "complete_remote_tree_entries": 4831,
+      "five_changed_blobs_full_readback_equal": true
     },
     "eight_outcomes_preserved": true,
     "whole_goal_complete": false
