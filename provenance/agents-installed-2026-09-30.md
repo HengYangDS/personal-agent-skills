@@ -538,17 +538,23 @@ actual Hermes project binding. The store stays at the native `.repowise/`
 location and is excluded from source Git; no source copy, second indexer or
 vendor modification was introduced. The exact temporary invocation is removed.
 
-The two generated pages did not pass the bounded workflow. The module has wrong
-source paths and language; overview metadata records truncated README/AGENTS
-inputs. Original 0.57.0 supports complete selection at a larger budget, but that
-input is not the current configuration or an accepted generated result.
-Its notes patch does not replace/version the generated body; regeneration needs
-another model job. The admitted retry budget is exhausted. Keep this workflow
-unqualified, its native history/index/recovery intact, and the original source-only
-index closed. No third generation, manual database edit or adapter follows.
-The [complete original mechanism inquiry](agents-installed-2026-09-30.json#native_20261021_Codex_01630_reader_and_closed_RepoWise_workflow)
-supplies the reopening conditions; RepoWise is not a prerequisite for independent
-Skills delivery or a completed Hermes project connection.
+The two original generated pages failed the bounded workflow: module language
+and paths were wrong, and the overview used truncated README/AGENTS inputs.
+Those complete failed originals and generation accounting remain preserved.
+The [source-bound official editorial repair](agents-installed-2026-09-30.json#native_20261021_RepoWise_two_page_editorial_and_original_read_acceptance)
+now replaces both current bodies through the original public SDK, not the notes
+patch or a third provider generation. The overview is version four, 4,555 bytes;
+the module is version five, 5,479 bytes. All thirteen selected full source files
+equal frozen Git `896e65f`, and this Skills thread independently reads the complete
+module through the original CLI and both pages/history through the official SDK.
+The revised prose accurately separates token estimates from trimming, metadata
+fingerprints from content hashes, thread reading from sending, and generic
+examples from verified backend commands. Native index freshness remains stale
+and its preserved eight-dimensional mock vectors are not semantic embeddings.
+The current Docker MCP binds only the Hermes repository, not these two pages.
+Actual original Hermes project binding and useful followup remain Fleet's next
+action; no new generation, database edit, index replay or source takeover follows.
+RepoWise remains optional for independent Skills delivery.
 
 Engineering, bilingual writing, domain/architecture, media and computer-use
 tasks still need complete same-environment instructions/inputs and relevant
