@@ -526,6 +526,16 @@ Two omitted long-text sheets still clip; their print geometry remains with the
 recruitment source owner. Do not rerun the unchanged conversion or call this a
 complete workbook. Private cell bodies and artifacts are not published here.
 
+[The complete native workbook HTML](agents-installed-2026-09-30.json#native_20261022_recruitment_complete_HTML_task_acceptance)
+now preserves all 215 nonempty cells across five sheets, including both long-text
+sheets. Root compares complete XLSX XML coordinates with native HTML values; all
+values match exactly and display-text strings match with whitespace normalization only.
+The private 75,901-byte output, five archive originals and all three source-folder
+files retain their declared bytes and metadata. The exact conversion stage is
+absent. This closes complete cell-body export, not PDF clipping, browser geometry,
+GUI visibility or recruitment approval. Use the existing result without another
+export; private cells remain outside this public record.
+
 [The current native operating guide](agents-installed-2026-09-30.json#native_20261021_current_README_operating_guide_and_real_native_task_acceptance)
 turns the existing README into a task entry: selected-Skill discovery, complete
 reading, official-source maintenance, explicit Agent projection and recovery.
@@ -648,8 +658,19 @@ equal frozen Git `896e65f`, and this Skills thread independently reads the compl
 module through the original CLI and both pages/history through the official SDK.
 The revised prose accurately separates token estimates from trimming, metadata
 fingerprints from content hashes, thread reading from sending, and generic
-examples from verified backend commands. Native index freshness remains stale
-and its preserved eight-dimensional mock vectors are not semantic embeddings.
+examples from verified backend commands.
+
+[The changed single-page successor](agents-installed-2026-09-30.json#native_20261022_RepoWise_single_page_identity_delta_acceptance)
+is version six, 5,821 bytes, with corrected returned-thread identity and line
+ranges. The sole writer uses original page/FTS/vector APIs, preserves complete
+history and unselected state, and proves full native CLI reading and idempotence.
+Root reads the complete original receipt, verifies all eight current source bodies
+and exact scratch absence without writing the store or replaying its CLI.
+The 77-object temporary stage is absent; source and store holds are released.
+Original source/vector recovery still has its affected-consumer owner. This is
+not graph freshness, semantic embeddings or useful original-session Hermes use.
+
+Native index freshness remains stale and its preserved eight-dimensional mock vectors are not semantic embeddings.
 The current Docker MCP binds only the Hermes repository, not these two pages.
 The finite 0.58.0 graph-refresh batch ended without live apply after two failed
 SDK backup rehearsals. The [complete public result](agents-installed-2026-09-30.json#native_20261021_RepoWise_two_page_editorial_and_original_read_acceptance)
@@ -1251,6 +1272,15 @@ execution is a supplier witness, not repository proof or DDWG migration.
 Existing owners finish the generic pipeline model/generate/check and installed
 consumer boundaries under their current tasks; no local source takeover follows.
 
+[Installed package-free license checking](agents-installed-2026-09-30.json#native_20261022_ETHOS_package_free_license_native_acceptance)
+accepts the actual DDWG MIT grant and a valid LICENSE/README-only package, while
+a broken grant returns the native refusal without source writes. Root verifies
+the complete ETHOS-owned member/custody and installed source digest for runtime
+`e39ef652`. This is a narrow changed implementation, not repository proof or
+runtime rebind. Required named-holder and empty custom-term checks remain with
+the existing ETHOS implementer; candidate source observations do not close them.
+No repeated provider suite, fixture or Root source takeover follows.
+
 The ETHOS coordinator, admitted `20261019-adopter-admission` lane and supply
 owner deliver these tasks through their original contracts.
 The latest native link increment above preserves bad-fragment refusal on
@@ -1264,15 +1294,30 @@ new courier, per-Skill tasks convention or parallel policy follows.
 
 ### Active-work retrospective and MEMORY incident closure
 
-The original MEMORY owner has installed official Hindsight 1.1.0 through its
-native owner and reports preserved migration of 30 tables and withdrawal records.
-The source-reset, expanded-reference and 401 redirect release fixes are relevant.
-The last full startup report names a model-library network check; original Root
-knowledge calls refused port 9077 at 19:32 UTC on 21 October. Complete current
-startup and actual source/reference/login acceptance is pending from the sole
-owner, with full-snapshot rollback if needed; version presence
-does not release the guard. Private data remains owner-qualified, not Root body
-acceptance. The expired generation/history window is not renewed.
+[Official Hindsight 1.1.0 native recovery](agents-installed-2026-09-30.json#native_20261022_Hindsight110_original_consumer_and_closeout_acceptance)
+now completes original startup, full source/history/accounting reads and native
+login/redirect controls. Root independently verifies all 455 wheel RECORD files,
+all 2,625 Control Plane publisher objects and the complete signed public blobs at
+local canonical `276e0ac3`. Current native knowledge search and complete page
+reading succeed. The earlier 19:32 port refusal is historical, not current state.
+
+The original owner qualifies migration of 30 stopped-writer tables with declared
+schema exceptions, four package deltas, 207 unchanged packages, five executable
+links and native HTTP/MCP controls. Only supported `HF_HUB_OFFLINE=1` changes
+the API LaunchAgent; private store bodies are not independently read by Root.
+Operational/source tables can change after reopening. The three original
+documents retain their full predecessor prefixes, and the owned test preserves
+native case-insensitive HTTP headers without a vendor patch. Agent Memory has
+no Git remote.
+
+The exact qualification scratch is absent; complete failed originals and
+restrictive full-snapshot recovery remain. Original GUI visibility, retained
+guard equivalence and all six Repair2 actions are still unfinished. A fresh
+native inventory after the human reports unlock still says Mac locked and
+contains no original Hindsight tab; no input, Raise, new tab, repeated unlock
+request or bypass follows. Recovery waits for its original GUI/transition
+consumer and must protect writes made since reopening. Package-only downgrade
+is insufficient. The expired generation/history window is not renewed.
 
 Activity-bound review, task-selected Skill and large-input rules exist and have
 selected complete-read/prompt-assembly evidence. Files on disk do not prove
