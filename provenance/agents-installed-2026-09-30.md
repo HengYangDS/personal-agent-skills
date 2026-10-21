@@ -25,8 +25,11 @@ restoration. All three original processes terminate; source, export, sibling,
 map, package ID and consumer choices remain unchanged. Complete public receipts
 and prior failures are retained in the signed, fully published 23,299-byte
 archive at `9cdde2e`; all 4,832 remote leaf entries and four changed blobs agree.
-All 24 qualified temporary-stage objects are absent; full live source, export,
-sibling and map preservation pass. A wrong-parent cleanup preflight refused
+All 24 qualified temporary-stage objects are absent: 22 archived manifest
+objects plus the manifest itself and the later archive receipt. The two extra
+files were guarded in the terminal cleanup operation, not separately recorded
+with durable inode preimages. Full live source, export, sibling and map
+preservation pass. A wrong-parent cleanup preflight refused
 before mutation and was corrected to the actual native physical map.
 
 Cold native source loading is accepted, not full native body/resource output,
@@ -1314,6 +1317,18 @@ the complete ETHOS-owned member/custody and installed source digest for runtime
 runtime rebind. Required named-holder and empty custom-term checks remain with
 the existing ETHOS implementer; candidate source observations do not close them.
 No repeated provider suite, fixture or Root source takeover follows.
+
+[The changed installed-license assay](agents-installed-2026-09-30.json#native_20261022_ETHOS_installed_license_failure_and_original_custody_acceptance)
+still incorrectly admits an empty holder, an alternate holder placeholder and
+an empty custom grant in installed runtime `3b158a0e`. Root completely reads
+the 4,266-byte original report and 22-file native TAR custody, checks their
+digests and restrictive modes, and matches the exact installed module. Native
+attestation retrieval passes; its diagnostic is **block**, not a green license
+check. The original released transport root is absent. Initial ZIP-format
+assumption refused without mutation; the original TAR was not repackaged.
+Actual implementer consumption, required-grant repair and successor/adopter
+acceptance remain unproved. Keep the failed originals with their native owner
+until changed successor acceptance; no new fixture or source owner follows.
 
 The ETHOS coordinator, admitted `20261019-adopter-admission` lane and supply
 owner deliver these tasks through their original contracts.
