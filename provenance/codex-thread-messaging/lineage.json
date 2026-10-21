@@ -70,7 +70,7 @@
     ],
     "adaptation": "Full local reader with exact marked-request and later final_answer reply-prefix correlation across turn boundaries, complete text output, absolute request/total deadlines, argument validation and owned process cleanup. The original handoff remains byte-exact in provenance. Cleanup now terminates descendants remaining in the owned process group after its leader exits; escaped sessions are outside scope. CLI SIGINT/SIGTERM cancellation unwinds the same cleanup with exit130/143; SIGKILL is explicitly outside scope.",
     "reversible_patch": "local-maintenance.patch",
-    "source_revision": "05e05906a3de50c8944695337158c1850225b1a0",
+    "source_revision": "b648c544e95e4c905a0e2fbf743113a2e61e83b0",
     "resolved_default_branch": "main"
   },
   "consumer_selection": {
@@ -145,7 +145,21 @@
       "predecessor_RED": "observed owned child survives, caller then removes exact child",
       "candidate_GREEN": "native CLI entry exits130/143 and exact child absent; full Python3.12 suite",
       "recovery": "complete Git preimage and native same-ID rollback; no added package files",
-      "limits": "SIGKILL, escaped groups, Windows/other hosts and warm user-session refresh remain unproved"
+      "limits": "SIGKILL, escaped groups, Windows/other hosts and warm user-session refresh remain unproved",
+      "actual_native_cancel": {
+        "at_utc": "2026-10-21T03:17:09.934636+00:00",
+        "deployed_script": "/Users/yheng/.claude/skills/codex-thread-messaging/scripts/read_codex_thread.py",
+        "complete_sha256": "12549fb44b1461f39691b672adb8916af15ec70b8479f8d3f86742461e4c98d1",
+        "reader_pid": 91124,
+        "app_server_pid": 91126,
+        "reader_exit": 143,
+        "stdout": "",
+        "stderr": "",
+        "original_child_absent": true,
+        "no_queue_or_model_request": true,
+        "scope": "actual original native app-server cancellation, not final reply or warm Claude refresh"
+      },
+      "native_fixture": "Original Manager same-ID update/rollback; original Claude SDK0.3.285 same-connection full read/withdraw/refusal/restore; current deployed alias read and cancellation accepted"
     }
   },
   "external_effects": {

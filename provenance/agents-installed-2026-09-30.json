@@ -34775,5 +34775,83 @@
     },
     "prior_turn": "No new capability repair; previous turn only signed existing acceptance records. This batch changes actual maintained source and deployed behavior.",
     "whole_goal_complete": false
+  },
+  "native_20261021_reader_normal_signal_cancel_and_same_ID_acceptance": {
+    "observed_at_utc": "2026-10-21T03:22:29.995505+00:00",
+    "owner": "019f746f-26be-7f11-965a-4f75e4a8e257",
+    "changed_user_effect": "Normal CLI cancellation now terminates its owned app-server rather than leaving it running",
+    "source_commit": "b648c544e95e4c905a0e2fbf743113a2e61e83b0",
+    "source": "skills/codex-thread-messaging",
+    "manager_ID": "94e457b1-186e-4059-a6c5-6876ad1891d7",
+    "selected_consumers": [
+      "claude_code"
+    ],
+    "details": "provenance/codex-thread-messaging/native-admission.json#/native_20261021_normal_signal_cleanup_repair",
+    "tests": {
+      "predecessor_RED": 1,
+      "candidate_GREEN": 0,
+      "Python312_and_native_suite": 14,
+      "six_signal_stage_controls": true,
+      "installed_regression": true
+    },
+    "actual_original_native_cancel": {
+      "reader_pid": 91124,
+      "app_server_pid": 91126,
+      "exit": 143,
+      "owned_child_absent": true,
+      "model_queue_or_resume": false
+    },
+    "native_consumer": {
+      "complete_Claude_read": true,
+      "same_connection_fixture_update_rollback_withdraw_refuse_restore": true,
+      "original_user_session_refresh": false
+    },
+    "preservation": {
+      "all262_rows_equal": true,
+      "other_public_files_modes_equal": 2813,
+      "observed_literal_links_equal": 431,
+      "only_map_source_revision_changed": true
+    },
+    "originals": {
+      "path": "provenance/codex-thread-messaging/native-cli-01630-20261021.tar.gz",
+      "prefix": "normal-signal-cleanup/",
+      "all52_predecessor_members_unchanged": true,
+      "sha256": "0fd11dace9b7d08b23942f973547467864a285e7bf2fb8294c6426b4e460e022"
+    },
+    "cleanup": "Exact fixture natively removed; original-custody publication then exact stage/namespace disposal pending. Do not infer absence.",
+    "scope_limits": [
+      "SIGKILL",
+      "escaped process groups",
+      "warm original Claude session",
+      "Windows/other hosts",
+      "new final exchange"
+    ],
+    "whole_goal_complete": false,
+    "library_publication": {
+      "commit": "0fd12a12e49fd964b4babe18c401890cee39513e",
+      "signature": "N",
+      "source_revision": "b648c544e95e4c905a0e2fbf743113a2e61e83b0",
+      "native_automatic_backup": true,
+      "complete_remote_blobs": [
+        {
+          "path": "codex-thread-messaging/SKILL.md",
+          "sha256": "f25e0cd503c71b042b1cf5870380ff10d46828fd808d0f40fb031830b4f2b6bd",
+          "bytes": 6254,
+          "remote_full_equal": true
+        },
+        {
+          "path": "codex-thread-messaging/scripts/read_codex_thread.py",
+          "sha256": "12549fb44b1461f39691b672adb8916af15ec70b8479f8d3f86742461e4c98d1",
+          "bytes": 12174,
+          "remote_full_equal": true
+        },
+        {
+          "path": "deployment-targets.json",
+          "sha256": "b753e0e6d890130f773a7a04737b124e4b230594b6aa32e027b03138fe97cb4f",
+          "bytes": 662461,
+          "remote_full_equal": true
+        }
+      ]
+    }
   }
 }

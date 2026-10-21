@@ -401,6 +401,18 @@ is authorized by this index.
 
 ### Useful selected native Skills and triggering
 
+[Normal-signal reader cleanup](codex-thread-messaging/native-admission.json#native_20261021_normal_signal_cleanup_repair)
+fixes a separate actual defect: SIGTERM previously exited the CLI while its
+owned app-server remained alive. The CLI now unwinds the existing cleanup on
+SIGINT/SIGTERM and exits 130/143. Six initialization/read/polling cancellation
+controls fail on the predecessor and pass on the correction; all fourteen
+reader tests pass. The actual Claude-only deployed reader exits 143 and its
+observed original app-server child is absent. Original same-ID update/rollback
+and Claude same-connection complete reads, withdrawal refusal and restoration
+pass. No model request, new service or vendor patch was introduced. SIGKILL,
+escaped groups, other hosts and warm user-session refresh remain outside this
+acceptance. Complete originals stay in the existing reader archive.
+
 [Thread-reader cleanup repair](agents-installed-2026-09-30.json#native_20261021_thread_messaging_real_cleanup_repair_and_same_ID_delivery)
 changes the actual maintained procedure and Claude-only deployment, not merely its
 status. A real descendant survives the predecessor after its leader exits;
