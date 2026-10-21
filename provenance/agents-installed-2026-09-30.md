@@ -7,6 +7,16 @@ separate acceptance.
 
 ## Current checkpoint
 
+[Two actual duplicate retirements](agents-installed-2026-09-30.json#native_20261022_DDWG_two_duplicate_retirements_original_acceptance)
+now have independent local acceptance at signed DDWG `7aed5d2e` and `afc83f42`.
+The existing writer removes obsolete metadata-coordinate mapping and duplicate
+CI Vale/Lychee acquisition: net 92 lines removed, with native parser, packaged
+tools, OSV audit and offline supply retained. Original tests pass 202/202 and
+201/201; Root reads their existing evidence without rerunning the suites.
+Complete custody and exact released transport absence pass; required failed
+prewrite/preview originals remain. This is local simplification, not hosted CI,
+formal landing, full migration or a new useful Skills task. Those claims stay open.
+
 [Original Multica Desktop closeout](agents-installed-2026-09-30.json#native_20261021_Multica_065_original_Desktop_closeout_acceptance)
 now accepts the already-started official 0.6.5 installation at the existing App
 owner. Root independently matches all 608 entries, including 273 full file
@@ -1164,6 +1174,16 @@ not repository proof or effect authority. Desktop/hosted reading, working/candid
 links, the complete shared floor, public/platform supply and formal landing
 remain with DDWG/ETHOS. The next action now skips both accepted local journeys
 and keeps these unfinished requirements; review is due on 22 October.
+
+[Original duplicate-retirement acceptance](agents-installed-2026-09-30.json#native_20261022_DDWG_two_duplicate_retirements_original_acceptance)
+now verifies both exact source trees, native host-gate reports, complete
+27-row custody and the two 90-member archives. All selected originals match
+size, digest and restrictive mode; successful declared transport copies and
+native raw directories are absent. The failed prewrite and custody-preview
+pairs remain with their original consumer. Root makes no DDWG source changes
+and does not replay the native tests. Shared default-configuration inheritance,
+remaining tools/tests migration, working/candidate links, public/platform supply,
+desktop/hosted acceptance and formal landing still need their existing owners.
 
 The ETHOS coordinator, admitted `20261019-adopter-admission` lane and supply
 owner deliver these tasks through their original contracts.
