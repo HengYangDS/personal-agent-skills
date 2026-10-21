@@ -13,10 +13,23 @@ The old physical export retained an unnecessary `CONTEXT.md` substitution.
 Original no-force Manager export, all five current file bodies and modes, exact
 rollback and restoration pass; the central package, sibling and Agent choices
 stay unchanged. Native automatic backup `95ea4b1` preserves the device identity;
-all 3,105 remote leaf entries and the complete changed map agree. The original
-offline LSP initializes, then closes before Skill loading with `BrokenPipeError`.
-Native reading, withdrawal refusal and running IDE use remain unproved. Complete
-caller refusals and public preimages are retained; no unchanged probe follows.
+all 3,105 remote leaf entries and the complete changed map agree.
+
+[The diagnosed native caller correction](agents-installed-2026-09-30.json#native_20261022_Duo_native_liveness_and_cold_loader_acceptance)
+closes the early-exit cause: the diagnostic sandbox denied the original LSP
+a liveness check on its own live parent. This was not a vendor or Skill defect.
+The matched control changes only the owned sandbox's same-sandbox signal rule.
+Original LSP 9.15.0 now loads `find-skills` and `codebase-design`, loads only
+`find-skills` while the physical export is withdrawn, and loads both after exact
+restoration. All three original processes terminate; source, export, sibling,
+map, package ID and consumer choices remain unchanged. Complete public receipts
+and prior failures have a verified 23,299-byte archive; signed remote custody
+and its exact 24-object temporary-stage retirement are pending.
+
+Cold native source loading is accepted, not full native body/resource output,
+model invocation refusal, natural triggering, authenticated IDE use or warm
+refresh. No-token shutdown still returns 1; no login or authentication retry
+was performed. Keep this cold transaction closed instead of repeating probes.
 
 [The original useful curation output](agents-installed-2026-09-30.json#native_20261022_original_useful_curation_and_media_decode_acceptance)
 is a complete 2,404-byte Obsidian draft on LangGraph's stdin-log and deployment-default
@@ -40,7 +53,8 @@ removes only the old keg and two cache payloads after its actual holder exits.
 Root verifies exact absence and the current opt binding. Current-prefix full
 preservation is the original writer's proof; old 3.13/3.14 stay with their
 consumers. No new upgrade or process signal is involved. MEMORY's official
-1.1.0 startup and original Hermes/GUI lifecycle are still unfinished.
+1.1.0 startup has its separate original-consumer acceptance; original GUI and
+Repair2 lifecycle duties remain unfinished.
 
 [Actionable identifier-migration guidance](agents-installed-2026-09-30.json#native_20261022_DDWG_identifier_migration_content_and_exact_cleanup_acceptance)
 now has independent content acceptance at signed DDWG `8ca0c894`.
@@ -476,10 +490,13 @@ Manager
 [Issue 572](https://github.com/xingkongliang/skills-manager/issues/572)
 was closed as not planned on 21 October 2026. Its maintainer
 [recommends publisher notices inside each package](https://github.com/xingkongliang/skills-manager/issues/572#issuecomment-6317126267).
-Retain existing full notices and the native removal guard. Root pursues
-package-local publisher notices instead of waiting for that feature; no Matt
-Pocock issue or pull request has yet been submitted. Do not repeat a failed source
-switch or use notice removal, reimport, a custom updater or a forced update.
+Retain existing full notices and the native removal guard. Root submitted
+[Matt Pocock Issue 1318](https://github.com/mattpocock/skills/issues/1318),
+requesting package-local notices through the publisher. Its complete official
+title and body readback agree; the issue is open, not accepted or released.
+Official v1.3.1 has 37 Skill directories and no package-local notice files.
+Do not repeat a failed source switch or use notice removal, reimport, a custom
+updater or a forced update.
 
 ### Useful selected native Skills and triggering
 
