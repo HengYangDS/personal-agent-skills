@@ -1080,6 +1080,22 @@ chain limits and per-layer official replacement to distinct next operations.
 The full predecessor remains not delivered. A plan table or upstream merge
 does not authorize generation, runtime startup, historical reset or guard removal.
 
+[The changed useful-memory implementation](agents-installed-2026-09-30.json#native_20261021_MEMORY_changed_native_effect_and_exact_consumer_read_acceptance)
+is now source-qualified at signed local canonical `7be201b`, not admission only.
+Root reads the complete changed plan, acceptance and runbook, matching all three
+current signed blobs and preserving the entire original plan/task suffix.
+This exact Root Mem0 consumer now lists the useful retained source-linked
+decision in its project scope; the withdrawn lifecycle ID's history refuses.
+The decision's source reference resolves to the complete original Git entry.
+That proves current useful retrieval and exact-ID refusal, not a replay of
+create/correct/revoke or original Desktop stream/cancel/continuation acceptance.
+The six Repair2 actions remain unchecked: Hermes/Film output rules, complete
+browser acceptance, AIGW durable page ownership, released reset/time/whole-chain
+support and guard-equivalence remain unresolved. No execution window is renewed.
+Native registration and branch checks show the absorbed repair lane is absent;
+the foreign Claude worktree and unread `semantica.log` remain. The owner reports
+private preservation/cleanup; Root does not certify those uninspected bodies.
+
 ### Remaining latest-stable maintenance
 
 [Original Mac guest UV local closeout](agents-installed-2026-09-30.json#native_20261020_MacGuest_UV_0133_original_consumer_local_closeout_acceptance)
