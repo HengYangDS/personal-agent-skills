@@ -680,6 +680,18 @@ Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
 
+[This Skills conversation's original Semantica connection](agents-installed-2026-09-30.json#native_20261021_this_Skills_thread_Semantica_generation_recovery)
+now reads the complete 6,064-byte Airflow and 4,295-byte Bubble research drafts.
+Its first call received the real daemon-generation refusal; the original client
+retired its cached epoch, and a newly admitted read registered successfully.
+Both returned content fields equal each original file, with exact ID, URI,
+SHA256, byte and line bounds. This is thread `019f746f-26be-7f11-965a-4f75e4a8e257`,
+not the Hermes writer's separately accepted connection. No restart, graph write,
+new helper or old-edition replay occurred. Draft qualifiers remain: no local
+Airflow workload or original academic-paper/market acceptance is proved.
+The complete failure and successful returns remain in this conversation's native
+tool records; the existing MCP owner can close only this consumer's recovery gap.
+
 Original MCPorter and affected service/client owners remain the operating
 owners. Its
 [complete native recovery](agents-installed-2026-09-30.json#native_20261020_MCP_native_recovery_custody_and_historical_REA_boundary)
