@@ -63,12 +63,12 @@
         "path": "scripts/read_codex_thread.py",
         "kind": "file",
         "mode": 420,
-        "bytes": 12174,
-        "sha256": "12549fb44b1461f39691b672adb8916af15ec70b8479f8d3f86742461e4c98d1",
-        "git_blob": "3825fdda1c9f6314c84f76f1ded2ff4b003a70bb"
+        "bytes": 12336,
+        "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
+        "git_blob": "1898a6fd86e08301901a7fe84d6ee86734d70a41"
       }
     ],
-    "adaptation": "Full local reader with exact marked-request and later final_answer reply-prefix correlation across turn boundaries, complete text output, absolute request/total deadlines, argument validation and owned process cleanup. The original handoff remains byte-exact in provenance. Cleanup now terminates descendants remaining in the owned process group after its leader exits; escaped sessions are outside scope. CLI SIGINT/SIGTERM cancellation unwinds the same cleanup with exit130/143; SIGKILL is explicitly outside scope.",
+    "adaptation": "Full local reader with exact marked-request and later final_answer reply-prefix correlation across turn boundaries, complete text output, absolute request/total deadlines, argument validation and owned process cleanup. The original handoff remains byte-exact in provenance. Cleanup now terminates descendants remaining in the owned process group after its leader exits; escaped sessions are outside scope. CLI SIGINT/SIGTERM cancellation unwinds the same cleanup with exit130/143; SIGKILL is explicitly outside scope. Metadata success also requires the returned thread id to equal the canonical requested identity; missing or mismatched identity is a schema failure, not recipient confirmation.",
     "reversible_patch": "local-maintenance.patch",
     "source_revision": "b648c544e95e4c905a0e2fbf743113a2e61e83b0",
     "resolved_default_branch": "main"
@@ -160,6 +160,17 @@
         "scope": "actual original native app-server cancellation, not final reply or warm Claude refresh"
       },
       "native_fixture": "Original Manager same-ID update/rollback; original Claude SDK0.3.285 same-connection full read/withdraw/refusal/restore; current deployed alias read and cancellation accepted"
+    },
+    "metadata_identity_review_20261021": {
+      "preimage_commit": "c03777e06eeea5f05dc60023b98811a649e699a5",
+      "observed_at_utc": "2026-10-21T13:47:31.298204+00:00",
+      "finding": "--meta returned exit0 for missing/null or different returned thread.id; this is a reproduced boundary failure, not an observed Codex cross-thread response.",
+      "repair": "Check exact canonical requested id before printing identity metadata; mismatch returns exit4 with no stdout.",
+      "regression": "test_metadata_refuses_missing_or_different_thread_identity",
+      "RED": "All three missing/null/different native-fixture responses incorrectly returned exit0 before repair.",
+      "GREEN": "All three responses refuse with exit4; full Python3.12 suite15/15, including existing process cleanup and correlated final controls.",
+      "native_deployment": "Pending same-ID update and affected-consumer acceptance.",
+      "scope": "Current permitted Codex consumer used the complete original Sentry code-review procedure for a real maintained integration review; no model superiority, external native misrouting or warm Claude refresh claim."
     }
   },
   "external_effects": {

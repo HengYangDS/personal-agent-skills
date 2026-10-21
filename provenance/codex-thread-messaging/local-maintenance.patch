@@ -50,15 +50,16 @@
 +Use the current authorized execution surface. A sandbox, authentication or
 +receiver-control refusal stops that dependent action; do not switch surfaces,
 +relax policy or inject into a private socket to bypass it.
-@@ -33,7 +51 @@
+@@ -33 +51 @@
 -Write each message so it stands alone:
--
++## Read the correlated final answer
+@@ -35,6 +52,0 @@
 -- Start with the sending session's title and id and a unique marker such as `[msg:<session>-<topic>]`, and ask for `[re:<marker>]` at the start of the reply.
 -- Say that the user's instructions to the thread take precedence over the message.
 -- Keep one topic per message, state exactly what you need answered, and never include credentials or tokens.
 -
 -## Read the reply
-+## Read the correlated final answer
+-
 @@ -46 +58,8 @@
 -The script starts a short-lived `codex app-server`, pages `thread/items/list` newest first until the user message that carries the marker, and prints only user and agent messages from there. Tool calls, their output and reasoning are never printed. Exit code 0 means a reply was found, 2 that the deadline passed without one, 3 that the marked message is not delivered yet and 4 that the app-server failed.
 +The helper opens one short-lived `codex app-server` connection, reads persisted
@@ -132,9 +133,10 @@
 +  JSON into inbox sockets or share messaging tokens.
 --- a/scripts/read_codex_thread.py
 +++ b/scripts/read_codex_thread.py
-@@ -1,14 +1,4 @@
+@@ -1 +1 @@
 -"""Read a Codex thread's messages, or await its reply to a marked message, through app-server.
--
++"""Read identity or a marked final reply through the original Codex app-server.
+@@ -3,12 +3,2 @@
 -Usage:
 -  read_codex_thread.py THREAD --meta
 -  read_codex_thread.py THREAD --marker TEXT [--pages N] [--wait SECONDS] [--interval SECONDS]
@@ -147,8 +149,6 @@
 -
 -Exit codes: 0 reply found or plain read, 2 deadline passed without a reply, 3 marked
 -message not delivered yet, 4 app-server failure.
-+"""Read identity or a marked final reply through the original Codex app-server.
-+
 +Only a later final_answer starting with [re:MARKER] qualifies. This reader
 +does not send messages, resume a thread, invoke a model or print tool output.
 @@ -20 +9,0 @@
@@ -167,9 +167,10 @@
 @@ -29 +24 @@
 -    """The app-server closed, timed out or answered with an error."""
 +    """A bounded native request failed or its schema is unsupported."""
-@@ -33,9 +28,152 @@
+@@ -33 +28 @@
 -    """One short-lived `codex app-server` session over stdio."""
--
++    """One caller-owned POSIX stdio connection with an absolute deadline."""
+@@ -35,12 +30,3 @@
 -    def __init__(self, deadline_seconds: float = 120) -> None:
 -        self.process = subprocess.Popen(
 -            ["codex", "app-server"],
@@ -177,12 +178,17 @@
 -            stdout=subprocess.PIPE,
 -            stderr=subprocess.DEVNULL,
 -            text=True,
-+    """One caller-owned POSIX stdio connection with an absolute deadline."""
-+
+-        )
+-        assert self.process.stdin is not None and self.process.stdout is not None
+-        self.stdin, self.stdout = self.process.stdin, self.process.stdout
+-        self.timer = threading.Timer(deadline_seconds, self.process.kill)
+-        self.timer.start()
 +    def __init__(self, deadline: float, request_timeout: float) -> None:
 +        self.deadline = deadline
 +        self.request_timeout = request_timeout
-+        self.next_id = 1
+@@ -48,2 +34,26 @@
+-        self.call("initialize", {"clientInfo": {"name": "codex-thread-messaging", "version": "1"}})
+-        self.send({"method": "initialized"})
 +        self.buffer = b""
 +        self.process: subprocess.Popen[bytes] | None = None
 +        try:
@@ -209,14 +215,17 @@
 +            if isinstance(error, (OSError, ValueError, AppServerError)):
 +                raise AppServerError(str(error)) from error
 +            raise
-+
+@@ -51,3 +61,6 @@
+-    def send(self, message: dict) -> None:
+-        self.stdin.write(json.dumps(message) + "\n")
+-        self.stdin.flush()
 +    @staticmethod
 +    def remaining(deadline: float) -> float:
 +        remaining = deadline - time.monotonic()
 +        if remaining <= 0:
 +            raise AppServerError("caller or native request deadline expired")
 +        return remaining
-+
+@@ -54,0 +68,30 @@
 +    def send(self, message: dict, deadline: float) -> None:
 +        body = (json.dumps(message, ensure_ascii=False) + "\n").encode("utf-8")
 +        while body:
@@ -247,7 +256,16 @@
 +                raise AppServerError("app-server closed before responding")
 +            self.buffer += chunk
 +
-+    def call(self, method: str, params: dict) -> dict:
+@@ -56,9 +99,19 @@
+-        request_id, self.next_id = self.next_id, self.next_id + 1
+-        self.send({"id": request_id, "method": method, "params": params})
+-        for line in self.stdout:
+-            reply = json.loads(line)
+-            if reply.get("id") == request_id:
+-                if "error" in reply:
+-                    raise AppServerError(json.dumps(reply["error"])[:800])
+-                return reply.get("result") or {}
+-        raise AppServerError("app-server closed before responding; run from a terminal that can write ~/.codex")
 +        deadline = min(self.deadline, time.monotonic() + self.request_timeout)
 +        request_id = self.next_id
 +        self.next_id += 1
@@ -267,8 +285,10 @@
 +            if not isinstance(result, dict):
 +                raise AppServerError("native result is not an object")
 +            return result
-+
-+    def close(self) -> None:
+@@ -67,3 +120,18 @@
+-        self.timer.cancel()
+-        self.process.kill()
+-        self.process.wait()
 +        process = self.process
 +        if process is None:
 +            return
@@ -287,7 +307,7 @@
 +        finally:
 +            if process.stdout is not None:
 +                process.stdout.close()
-+
+@@ -70,0 +139,10 @@
 +    @staticmethod
 +    def signal_owned_group(process: subprocess.Popen[bytes], sig: int) -> None:
 +        try:
@@ -298,7 +318,12 @@
 +            # macOS can return EPERM when the child exits before killpg.
 +            if process.poll() is None:
 +                raise
-+
+@@ -72,5 +150,20 @@
+-def message(entry: dict) -> tuple[str, str, str, str] | None:
+-    """Return (role, phase, text, time) for a user or agent message item, else None."""
+-    item = entry.get("item") or {}
+-    stamp = entry.get("startedAtMs")
+-    when = datetime.datetime.fromtimestamp(stamp / 1000).strftime("%H:%M:%S") if stamp else "?"
 +    def __enter__(self) -> AppServer:
 +        return self
 +
@@ -319,7 +344,9 @@
 +    turn_id = entry.get("turnId")
 +    if not isinstance(item, dict) or not isinstance(turn_id, str):
 +        raise AppServerError("item/turnId schema is unsupported")
-+    if item.get("type") == "userMessage":
+@@ -78,2 +171,11 @@
+-        text = "".join(str(part.get("text", "")) for part in item.get("content") or [])
+-        return "user", "", text, when
 +        content = item.get("content")
 +        if not isinstance(content, list):
 +            raise AppServerError("user content schema is unsupported")
@@ -329,51 +356,14 @@
 +            if isinstance(part, dict)
 +            and part.get("type") == "text"
 +            and isinstance(part.get("text"), str)
-@@ -43,37 +181 @@
--        assert self.process.stdin is not None and self.process.stdout is not None
--        self.stdin, self.stdout = self.process.stdin, self.process.stdout
--        self.timer = threading.Timer(deadline_seconds, self.process.kill)
--        self.timer.start()
--        self.next_id = 1
--        self.call("initialize", {"clientInfo": {"name": "codex-thread-messaging", "version": "1"}})
--        self.send({"method": "initialized"})
--
--    def send(self, message: dict) -> None:
--        self.stdin.write(json.dumps(message) + "\n")
--        self.stdin.flush()
--
--    def call(self, method: str, params: dict) -> dict:
--        request_id, self.next_id = self.next_id, self.next_id + 1
--        self.send({"id": request_id, "method": method, "params": params})
--        for line in self.stdout:
--            reply = json.loads(line)
--            if reply.get("id") == request_id:
--                if "error" in reply:
--                    raise AppServerError(json.dumps(reply["error"])[:800])
--                return reply.get("result") or {}
--        raise AppServerError("app-server closed before responding; run from a terminal that can write ~/.codex")
--
--    def close(self) -> None:
--        self.timer.cancel()
--        self.process.kill()
--        self.process.wait()
--
--
--def message(entry: dict) -> tuple[str, str, str, str] | None:
--    """Return (role, phase, text, time) for a user or agent message item, else None."""
--    item = entry.get("item") or {}
--    stamp = entry.get("startedAtMs")
--    when = datetime.datetime.fromtimestamp(stamp / 1000).strftime("%H:%M:%S") if stamp else "?"
--    if item.get("type") == "userMessage":
--        text = "".join(str(part.get("text", "")) for part in item.get("content") or [])
--        return "user", "", text, when
++        )
 +        return Message(turn_id, "user", None, text)
 @@ -81 +183,3 @@
 -        return "agent", item.get("phase") or "", str(item.get("text", "")), when
 +        if not isinstance(item.get("text"), str):
 +            raise AppServerError("agent text schema is unsupported")
 +        return Message(turn_id, "agent", item.get("phase"), item["text"])
-@@ -85,39 +189,56 @@
+@@ -85,24 +189,28 @@
 -def since_marker(thread: str, marker: str, pages: int) -> list[tuple[str, str, str, str]] | None:
 -    """Page newest first until the marked user message; None when it is not delivered."""
 -    server = AppServer()
@@ -398,21 +388,6 @@
 -        return None
 -    finally:
 -        server.close()
--
--
--def meta(thread: str) -> dict:
--    """Return the thread's name, preview, working directory and source."""
--    server = AppServer()
--    try:
--        result = server.call("thread/read", {"threadId": thread, "includeTurns": False})
--    finally:
--        server.close()
--    data = result.get("thread") or result
--    return {key: data.get(key) for key in ("id", "name", "preview", "cwd", "source")}
--
--
--def main() -> int:
--    parser = argparse.ArgumentParser(description="Read a Codex thread through app-server.")
 +def since_marker(server: AppServer, thread: str, marker: str, pages: int) -> list[Message] | None:
 +    """Return the latest marked user and later agent messages across turns."""
 +    newer: list[Message] = []
@@ -441,16 +416,25 @@
 +            raise AppServerError("invalid or repeated pagination cursor")
 +        seen_cursors.add(cursor)
 +    return None
-+
-+
+@@ -111,9 +219,6 @@
+-def meta(thread: str) -> dict:
+-    """Return the thread's name, preview, working directory and source."""
+-    server = AppServer()
+-    try:
+-        result = server.call("thread/read", {"threadId": thread, "includeTurns": False})
+-    finally:
+-        server.close()
+-    data = result.get("thread") or result
+-    return {key: data.get(key) for key in ("id", "name", "preview", "cwd", "source")}
 +def final_reply(selected: list[Message] | None, marker: str) -> Message | None:
 +    if selected:
 +        for item in reversed(selected[1:]):
 +            if item.phase == "final_answer" and item.text.lstrip().startswith(f"[re:{marker}]"):
 +                return item
 +    return None
-+
-+
+@@ -122,2 +227,18 @@
+-def main() -> int:
+-    parser = argparse.ArgumentParser(description="Read a Codex thread through app-server.")
 +def finite_number(value: str, *, positive: bool = False) -> float:
 +    number = float(value)
 +    if not math.isfinite(number) or number < 0 or (positive and number == 0):
@@ -485,7 +469,7 @@
 +        parser.error(
 +            "--marker is required and must contain only letters, digits, dots, underscores or hyphens"
 +        )
-@@ -132,13 +260,35 @@
+@@ -132,13 +260,37 @@
 -        if options.meta:
 -            print(json.dumps(meta(options.thread), ensure_ascii=False))
 -            return 0
@@ -514,6 +498,8 @@
 +                ).get("thread")
 +                if not isinstance(data, dict):
 +                    raise AppServerError("thread/read schema is unsupported")
++                if data.get("id") != options.thread.lower():
++                    raise AppServerError("thread/read identity does not match the requested thread")
 +                print(
 +                    json.dumps(
 +                        {key: data.get(key) for key in ("id", "name", "preview", "cwd", "source")},
@@ -534,16 +520,16 @@
 +                if time.monotonic() >= deadline:
 +                    break
 +    except (AppServerError, OSError) as error:
-@@ -148 +298 @@
+@@ -148 +300 @@
 -        print(f"no delivered user message contains {options.marker!r} in {options.pages} pages")
 +        print(f"marker not found in the inspected {options.pages}-page window", file=sys.stderr)
-@@ -150,3 +300,2 @@
+@@ -150,3 +302,2 @@
 -    for role, phase, text, when in selected:
 -        print(f"--- {role} {phase} {when} ({len(text)} chars)\n{text[:3000]}")
 -    return 0 if replied or not options.wait else 2
 +    print("marked message delivered; no matching final_answer yet", file=sys.stderr)
 +    return 2
-@@ -155,0 +305,8 @@
+@@ -155,0 +307,8 @@
 +    def exit_on_signal(signum: int, _frame: object) -> None:
 +        # Let the existing finally blocks finish before another normal signal.
 +        signal.signal(signal.SIGINT, signal.SIG_IGN)

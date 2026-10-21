@@ -146,6 +146,13 @@ class ReaderTests(unittest.TestCase):
         )
         self.assertEqual(errors, "")
 
+    def test_metadata_refuses_missing_or_different_thread_identity(self) -> None:
+        for data in [{}, {"id": None}, {"id": THREAD.replace("001", "002")}]:
+            with self.subTest(data=data):
+                code, output, errors, _ = self.run_transport([{"thread": data}], ["--meta"])
+                self.assertEqual((code, output), (4, ""))
+                self.assertIn("thread/read identity does not match", errors)
+
     def test_pagination_correlated_later_turn_and_exact_tokens(self) -> None:
         wrong_turn = entry("agent", "[re:other-marker] unrelated", "final_answer", "other")
         later_turn = entry("agent", f"[re:{MARKER}] after interruption", "final_answer", "turn-2")
