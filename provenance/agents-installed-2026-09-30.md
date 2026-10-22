@@ -166,15 +166,22 @@ does not prove the human failed to unlock or authorize repeated prompts.
 
 ## Facts
 
-[Graphify native-owner acceptance and historical receipt compaction](agents-installed-2026-09-30.json#native_20261021_pipx_historical_capture_compaction_and_Graphify_owner_acceptance)
-accepts the existing UV Graphify 0.9.93 installation: all 239 publisher bodies
-and execute bits, 2,564 installation objects and 43 complete archive members
-match. The exact stage is absent; no installation or native test is repeated.
-The central Manager has no Graphify package. Its prior assumed same-ID update
-dependency is withdrawn; original failure/package/recovery custody remains,
-not a pending Skill upgrade. The two-node GraphML fixture is not a new useful task.
+[Graphify original useful-task acceptance](agents-installed-2026-09-30.json#native_20261023_Graphify0994_original_owner_useful_task_acceptance)
+accepts the existing UV Graphify 0.9.94 installation: all 239 comparable full
+publisher files and 2,565 installation objects match bytes, modes, owners and
+literal links. Its original installed SQL producer correctly reads MarketData
+and writes Factors; the predecessor missed those edges. Original code extraction,
+changed-content update, exact-name refusal and restored-predecessor graph reads
+pass. All 28 complete fixture originals match their retained ZIP; the exact stage
+is absent. No installation or task replay occurred. The persistent UV receipt
+still names that absent temporary find-links source: Fleet owns its supported
+correction or exact future-update effect before housekeeping can close.
+The central Manager has no Graphify package; no same-ID Skill update is pending.
+[Preceding 0.9.93 acceptance and historical compaction](agents-installed-2026-09-30.json#native_20261021_pipx_historical_capture_compaction_and_Graphify_owner_acceptance)
+remain valid in their recorded scopes. Broad semantic coverage, real user-graph
+rollback, warm MCP/hooks and RSI are unproved; a two-node export is not those tasks.
 
-The same batch replaces six exact nested historical values in the pipx receipt
+That preceding batch replaces six exact nested historical values in the pipx receipt
 with fixed Git/blob/JSON-pointer references. Its source working set falls from
 7,952,904 to 1,054,070 bytes; all eighteen root values reconstruct exactly.
 Complete original remote bytes were verified before mutation. Failed results,
