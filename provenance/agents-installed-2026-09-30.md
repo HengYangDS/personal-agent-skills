@@ -121,8 +121,14 @@ the matching JSON `/next_actions/3`. All eight outcomes and writers remain activ
   the native effects. Complete originals and the first caller-fixture failure
   remain in native custody. These are host/installed-reader and local-landing
   results, not public publication or full semantic/platform acceptance.
+  [The paired DDWG retirement and supplier-lane closeout](agents-installed-2026-09-30.json#native_20261023_DDWG_paired_retirement_and_native_housekeeping_acceptance)
+  are now accepted by the existing independent verifier. Signed `2de09008`
+  retires duplicate byte/MIT implementations, callers and self-tests; its
+  eleven host checks pass. Native evidence remains while exact duplicate
+  captures and the isolated Mise supply are removed. The ETHOS worktree and
+  local branch are retired, not the retained supply archive.
   Retained-state upgrade, interruption recovery, live-consumer uninstall,
-  shared CI/history, paired retirement and formal migration remain unproved.
+  shared CI/history and formal migration remain unproved.
 
 ### Next operations and completion evidence
 
@@ -1054,10 +1060,24 @@ all six current hook bindings match. The 16-member terminal custody archive
 preserves complete proof, events, landing/install originals and their manifest.
 Two reported superseded generations are absent, while retained and unproved
 generations stay intact. This is local source landing, not public delivery.
-The existing DDWG writer and independent quality verifier own paired retirement,
-its diff/evidence and native sync/archive. Root does not duplicate that work.
+The existing DDWG writer and independent quality verifier own paired retirement
+and native sync/archive. Root does not duplicate their source-diff or test work.
 History, shared CI/executor, non-host/full-floor and lifecycle commitments remain
 open; accepted source proof and installed-reader cases are not repeated actions.
+
+[The completed paired retirement](agents-installed-2026-09-30.json#native_20261023_DDWG_paired_retirement_and_native_housekeeping_acceptance)
+now removes four duplicate implementation/self-test files with caller/guidance
+corrections at signed, clean `2de09008`; the existing independent verifier accepts
+the source delta and eleven new-HEAD host checks. Root consumes that judgment
+and complete native retirement/terminal members, without another source review
+or test replay. Both custody archives match their complete member manifests.
+All 91 duplicate originals and seven terminal controls are absent, while their
+native originals stay. The isolated native Mise uninstall completed and its
+exact stage is absent; current `f777` and rollback `966` supply stay intact.
+The supplier worktree/local branch are absent; its complete 255,460,510-byte
+archive still matches native custody. Formal DDWG acceptance, sync/archive,
+public delivery and remaining shared CI/history/platform/lifecycle duties are
+not implied. Reuse this retirement rather than leave it as another next action.
 
 [The single VERSION-carrier acceptance](agents-installed-2026-09-30.json#native_20261022_DDWG_single_VERSION_carrier_and_exact_custody_acceptance)
 qualifies DDWG signed `e1be7242` only: the charter links to `VERSION`, and
@@ -1590,6 +1610,26 @@ the foreign Claude worktree and unread `semantica.log` remain. The owner reports
 private preservation/cleanup; Root does not certify those uninspected bodies.
 
 ### Remaining latest-stable maintenance
+
+[Original Blender and Cursor changed installation closeout](agents-installed-2026-09-30.json#native_20261023_Blender_Cursor_changed_native_installation_and_closeout_acceptance)
+adds two bounded accepted transitions: official Brew Blender 5.2.2 to 5.2.3
+and Cursor 3.26.16 to 3.27.6. Root verifies every current package entry against
+the complete candidate/installed manifests: 7,544 Blender and 25,934 Cursor
+objects, including full regular-file hashes, permission/owner fields and literal
+links. Native installed versions/command links agree. Original Blender synthetic
+old-file read/render/save, predecessor reopen and installed-wrapper render pass;
+this is not real user-project or GUI acceptance. Cursor was not launched, and
+its account/GUI issue is not repaired by installation. Private-state preservation
+is Fleet-proved metadata only; Root reads no private bodies.
+
+The original seven-file Blender fixture and four Cursor completion resources
+match their complete retained archives. Exact stages/mount/old casks are absent;
+native caches and evidence stay. Both scans retain their old advisory sets;
+matches are not exploitability or exhaustive-safety proof. Blender's first busy
+mount failure is preserved and its single changed-state native retry succeeded.
+DuckDB remains uninstalled because the nominal stable bottle reports a development
+runtime; Claude Desktop's changed artifact still fails native transport. No
+unchanged retry, installation, scan or GUI launch follows these observations.
 
 [Five official Python revisions and imported-pip repair](agents-installed-2026-09-30.json#native_20261022_five_Python_native_import_cache_and_exact_cleanup_acceptance)
 now close the original same-version Brew batch: 3.11.17_1, 3.12.15_1,
