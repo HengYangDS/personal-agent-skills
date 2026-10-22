@@ -40,10 +40,14 @@ GUI/marketplace with accepted consent and live withdrawal is still missing.
   uninstall and exact cleanup. The earlier unsuitable-Mise failure remains preserved.
   Windows, full floor, hosted/guest-native CI and final migration remain unproved;
   these prereleases are not stable host upgrades.
-- [ETHOS Issue 16](https://github.com/HengYangDS/ethos/issues/16) and its
+- [ETHOS Issue 16](https://github.com/HengYangDS/ethos/issues/16), its
   [requirement/design follow-up](https://github.com/HengYangDS/ethos/issues/16#issuecomment-6329082673)
-  are delivered, with complete native readback. The shared text-admission
-  repair, actual writer consumption and installed successor are unproved.
+  and the [actual installed regression](https://github.com/HengYangDS/ethos/issues/16#issuecomment-6329829613)
+  are delivered with complete native readback. The [accepted original evidence](agents-installed-2026-09-30.json#native_20261022_installed_text_regression_and_existing_Issue16_acceptance)
+  proves valid byte-preserving UTF-8 is falsely rejected only for its Git attribute.
+  Complete custody and exact scratch cleanup are verified without replay.
+  Corrective implementation, actual writer consumption and the installed successor
+  remain unproved; coordinator receipt and alpha.7 version changes are not repair.
 
 ### Next operations and completion evidence
 
