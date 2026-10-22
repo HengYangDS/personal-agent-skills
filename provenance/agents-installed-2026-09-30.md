@@ -19,14 +19,24 @@ and all fifteen public synthetic Library/web/CLI checks: complete Git packages,
 references/modes, foreign conflicts, explicit selection, update/local-edit
 refusal, withdrawal/restoration, encrypted no-keys recovery and MCP Registry
 search. This is not running-Agent, Hermes, desktop or production-secret
-acceptance. Magpie is the priority consolidated challenger; Manager remains
-the sole operating Skills owner until exact migration and rollback qualify.
+acceptance. Magpie is the selected consolidated alternative; **production
+takeover is deferred after the finite startup/migration gate**. Original
+`magpie library` on 0.1.1322 changed a synthetic legacy model-provider field:
+three of four field-preservation checks pass, one fails. Latest stable
+0.1.1323 retains all twenty-three reviewed source blobs. Its binary is not
+tested; do not replay the unchanged boundary or claim production damage.
+Manager remains the sole operating Skills owner.
 
-Magpie GUI/web startup includes Codex daemon and rollout-maintenance logic.
-A supported production-safe Library boundary must precede any live launch,
-then incumbent identities/sources/pins/presets/choices and Hermes native
-reference/policy/read/refusal/restoration must be preserved. Do not transfer
-AIGW, models, credentials or session ownership to make consolidation work.
+Current native Manager metadata matches the recovery map: 262 packages,
+585 selections, sixteen consumer classes and no ID/name/source/tag/preset
+or choice mismatch. Default is the only preset and is empty. Magpie's visual
+groups are not presets, but no nonempty preset migration is needed here.
+Source bindings, tags, three physical-name aliases and native policies still
+need a lossless supported mapping. Hermes fixture calls failed before reader
+acceptance because of caller flags and missing native dependencies; the last
+exit-zero invocation contains a traceback. Stop this prerequisite loop,
+retain complete failures and leave runtime/connection work with Fleet.
+Do not transfer AIGW, models, credentials or session ownership to consolidate.
 Toolport remains the separate connected-runtime candidate, not a proved
 winner; its closed protocol/Claude cases are retained without replay.
 
@@ -43,9 +53,12 @@ retains source manifests, full inputs/results/caller failures, fixture Git
 history and original binary scans/advisories, without private/native stores
 or vendor mirrors. Stable and installed Magpie match the same fifteen unique
 advisory IDs; reachability and exploitability remain unproved. The comparison's
-`magpie_descriptor_delta` owns exact limits and cleanup. Complete preceding
-checkpoint and action remain at signed `a16b98e5`, this path and the matching
-JSON `/next_actions/3`. All eight outcomes and existing writers remain active.
+`magpie_descriptor_delta` owns its exact limits and cleanup. The
+[finite safety/migration evidence](capability-admission/management-magpie-safety-20261022-public-results.tar.gz)
+and comparison `magpie_safety_migration_delta` retain the changed gate,
+current metadata, full failed calls and fixed-source manifests. Complete
+preceding checkpoint and action remain at signed `3b4cad85`, this path and
+the matching JSON `/next_actions/3`. All eight outcomes and writers remain active.
 
 ### Accepted work to reuse
 
@@ -1974,8 +1987,8 @@ Operational verdicts retain the existing `admit / pilot / on-demand / defer / re
 ### Current choices and reasons
 
 Skills Manager remains the sole operating Skills source/selection owner.
-**Magpie is now the priority consolidated challenger and conditional
-replacement**, not yet ready failover. Toolport remains a separate MCP runtime
+**Magpie is the selected consolidated alternative, but production takeover
+is deferred after the finite gate**, not ready failover. Toolport remains a separate MCP runtime
 candidate; ContextForge loses backup status after two actual native failures.
 This corrects an important omission without claiming global optimality.
 Complete preceding decisions remain at signed `a16b98e5`, this section and the
@@ -1983,15 +1996,15 @@ Complete preceding decisions remain at signed `a16b98e5`, this section and the
 `magpie_descriptor_delta.preimage`. Apply the same preservation, actual-use
 and recovery contract to the incumbent and every alternative.
 
-| Role                                                              | Choice                                                                                                                                                                                  | Decision and remaining acceptance                                                                                                                                                                                                                   |
-| ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills operating primary                                          | [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager)                                                                                                         | Preserve complete sources, package IDs, selected consumers and the original physical library. Warm-client transactions and native maintenance remain its duties.                                                                                    |
-| Priority consolidated challenger / conditional Skills replacement | [yetone/magpie 0.1.1322](https://github.com/yetone/magpie/releases/tag/v0.1.1322)                                                                                                       | Original full-package/update/selection/foreign-preservation/recovery and web Library/MCP Registry checks pass 15/15. Exact incumbent identity/pin/preset/selection migration, Hermes policy and production-safe Library startup remain unqualified. |
-| Simplified combined alternative                                   | [CC Switch 4.0.18](https://github.com/farion1231/cc-switch/releases/tag/v4.0.18)                                                                                                        | Real complete Skills and MCP configuration manager, not only a provider switcher. Its fixed native columns do not cover ten retained consumer classes; migration and live-call refusal remain unqualified.                                          |
-| MCP operating owners                                              | Original MCPorter and service/client owners                                                                                                                                             | Preserve existing accepted execution. No unified production manager is qualified; Magpie's configuration catalog is not runtime approval/revocation.                                                                                                |
-| Separate MCP runtime candidate                                    | [Toolport 2.3.0](https://github.com/btsouth/toolport/releases/tag/v2.3.0)                                                                                                               | Original stdio/modern-protocol and actual Claude public read scopes pass. Missing supported GUI/client/config/version and actual-consumer consent remain; no unchanged unavailable GUI probes.                                                      |
-| Demoted MCP alternative                                           | [ContextForge 1.1.0](https://github.com/IBM/mcp-context-forge/releases/tag/v1.1.0)                                                                                                      | Prior authenticated catalog and scopes pass, but new descriptor/recovery checks have two actual failures. Not ready backup; reopen after a relevant official fix.                                                                                   |
-| Other retained source-qualified alternatives                      | [jiweiyeah/Skills-Manager](https://github.com/jiweiyeah/Skills-Manager), [yibie/skills-manager](https://github.com/yibie/skills-manager), [Obot](https://github.com/obot-platform/obot) | Keep full fixed-source and earlier pilot evidence. Trust/takeover, retained-consumer coverage or runtime/recovery remain unqualified; do not repeat broad discovery before the decisive Magpie gates.                                               |
+| Role                                                            | Choice                                                                                                                                                                                  | Decision and remaining acceptance                                                                                                                                                                                                                  |
+| --------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Skills operating primary                                        | [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager)                                                                                                         | Preserve complete sources, package IDs, selected consumers and the original physical library. Warm-client transactions and native maintenance remain its duties.                                                                                   |
+| Selected consolidated alternative; production takeover deferred | [yetone/magpie](https://github.com/yetone/magpie)                                                                                                                                       | Original 0.1.1322 full Library checks pass 15/15, but no-model field preservation fails 1/4. Latest stable 0.1.1323 retains 23 reviewed boundary blobs; binary not tested. Safe production scope and lossless native migration remain unqualified. |
+| Simplified combined alternative                                 | [CC Switch 4.0.18](https://github.com/farion1231/cc-switch/releases/tag/v4.0.18)                                                                                                        | Real complete Skills and MCP configuration manager, not only a provider switcher. Its fixed native columns do not cover ten retained consumer classes; migration and live-call refusal remain unqualified.                                         |
+| MCP operating owners                                            | Original MCPorter and service/client owners                                                                                                                                             | Preserve existing accepted execution. No unified production manager is qualified; Magpie's configuration catalog is not runtime approval/revocation.                                                                                               |
+| Separate MCP runtime candidate                                  | [Toolport 2.3.0](https://github.com/btsouth/toolport/releases/tag/v2.3.0)                                                                                                               | Original stdio/modern-protocol and actual Claude public read scopes pass. Missing supported GUI/client/config/version and actual-consumer consent remain; no unchanged unavailable GUI probes.                                                     |
+| Demoted MCP alternative                                         | [ContextForge 1.1.0](https://github.com/IBM/mcp-context-forge/releases/tag/v1.1.0)                                                                                                      | Prior authenticated catalog and scopes pass, but new descriptor/recovery checks have two actual failures. Not ready backup; reopen after a relevant official fix.                                                                                  |
+| Other retained source-qualified alternatives                    | [jiweiyeah/Skills-Manager](https://github.com/jiweiyeah/Skills-Manager), [yibie/skills-manager](https://github.com/yibie/skills-manager), [Obot](https://github.com/obot-platform/obot) | Keep full fixed-source and earlier pilot evidence. Trust/takeover, retained-consumer coverage or runtime/recovery remain unqualified; do not repeat broad discovery before the decisive Magpie gates.                                              |
 
 Magpie is a genuine complete Skills/MCP configuration contender, not merely a
 model gateway. Original Git/local sources retain the entire package; update
@@ -2009,10 +2022,37 @@ The current signed App is 0.1.1250; the official stable 0.1.1322 release/hash
 and signature are independently verified, but no live upgrade occurred.
 Original GUI/web `startBackend()` starts Codex daemon and rollout maintenance.
 The fixture uses a separate empty `CODEX_HOME`; it does not qualify production
-"Library only" startup. Prove a supported safe scope before launch or migration,
-then preserve incumbent UUID/source/pin/preset/selection mapping and exact
-native consumer read/refusal/restoration. Do not rewrite session models or
-history, seize AIGW, copy credentials, patch the vendor or create a controller.
+"Library only" startup. The changed original CLI fixture also shows that
+`magpie library` can remove a synthetic legacy `model_provider = "dial"`
+field; `--help` preserves it and an ordinary fixture remains unchanged.
+Three preservation checks pass, one fails. This is an intentional upstream
+migration, not proof the actual user configuration would change. Latest
+stable 0.1.1323 was released at 15:03:27 UTC; its fixed complete tree confirms
+all twenty-three reviewed source blobs are identical. The new binary was
+not tested. No relevant source remedy qualifies reopening this boundary.
+
+The original Manager 1.42.2 metadata and recovery map agree on all 262 IDs,
+names, sources, tags, presets and 585 choices across sixteen consumer classes.
+Its sole Default preset is empty. Do not require nonexistent nonempty preset
+migration or equate Magpie's visual one-group-per-Skill with additive presets.
+Magpie can represent repository/ref/path sources, but linked-source import
+does not automatically recover the incumbent Git identity. Its reviewed
+schema has no incumbent UUID or tag fields. These omissions do not prove
+migration impossible: qualify traceable identities, full source bindings,
+tags, the three physical-name aliases and explicit native policies instead.
+
+The attempted synthetic original Hermes reader journey did not reach its
+checks. Caller module flags and missing `yaml` dependencies caused four
+closed invocations; exit zero from the interactive module still contains a
+traceback and is not acceptance. Complete public calls are retained. Do not
+reset caches, patch dependencies or repeat the unchanged runtime route.
+Fleet retains native Hermes runtime and actual-connection ownership.
+
+The finite decision is **defer Magpie production takeover**, keep Manager
+operating and retain Magpie as the selected combined alternative. Reopen only
+for a relevant supported safe Library-only boundary and exact native migration
+mechanism. Do not rewrite models/history, seize AIGW, copy credentials, patch
+the vendor or create a controller. No production configuration changed.
 
 Original binary scans find fifteen matches installed and twenty stable,
 covering the same fifteen unique advisory IDs. Duplicate module matching is
@@ -2182,12 +2222,13 @@ service, selected package or credential store was changed.
 | Production safety and actual use                   | Warm-client duties remain                           | Startup includes Codex daemon/rollout maintenance; safe Library-only route, Hermes and actual Agent refusal unproved | Takeover and GUI unqualified                                             | Actual public Claude read and synthetic consent pass; real-secret/config/UI limits remain | Prior scope/catalog passes are not production-secret or actual-Agent acceptance        |
 | Operator burden                                    | Existing workflow, not zero upkeep                  | Potential consolidation; no lifetime superiority measurement                                                         | Potential subset consolidation; unmeasured                               | Another runtime owner; unmeasured                                                         | Python/data/auth upkeep; actual recovery failures                                      |
 
-Finish the decision-changing **Magpie** gates first: supported production-safe
-Library startup without Codex session/daemon or AIGW/model/account effects,
-then exact incumbent identities/full sources/pins/presets/choices and Hermes
-native references/policy/read/refusal/restoration with rollback. Reuse the
-fifteen accepted fixture checks instead of rerunning them. Magpie is the
-conditional replacement, not a parallel live library or ready failover.
+The finite **Magpie** startup/migration gate is closed for this versioned
+decision. Production takeover is deferred: the original status command
+changes a synthetic legacy model-provider field and latest stable 0.1.1323
+retains the reviewed boundary sources. No safe Library-only route or exact
+native migration is qualified. Reopen only for a relevant supported change;
+do not repeat the fifteen accepted checks or failed Hermes runtime attempts.
+Manager stays operating; Magpie is the selected alternative, not ready failover.
 
 Toolport remains a separate connected-runtime candidate if the actual workload
 needs it. Keep its accepted descriptor/env/protocol/Claude cases closed and

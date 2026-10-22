@@ -123,7 +123,7 @@ Manager does not automatically finish Hermes reference and warm-command transact
 
 ### jiweiyeah/Skills-Manager
 
-Conditional backup, not installed or ready takeover. Its recorded local-link lifecycle passed, while broad adoption, repeated init, UUID/preset migration and trust limits prevent promotion.
+Retained earlier alternative, not the selected backup, installed or ready takeover. Its recorded local-link lifecycle passed, while broad adoption, repeated init, identity migration and trust limits prevent promotion. Magpie is the selected consolidated alternative under the current decision.
 
 Do not remove the incumbent or silently strip quarantine to make a candidate work. Reopen only for a relevant changed requirement or supported remedy.
 
@@ -147,7 +147,13 @@ Current MCP execution belongs to MCPorter and affected native services/clients; 
 
 ### ContextForge / Obot / MCP alternatives
 
-Toolport 2.3.0 is the next desktop MCP qualification candidate; ContextForge 1.1.0 is its qualification backup. Obot 0.27.0 remains a source-qualified unified/shared-service alternative. None is the production owner or ready failover. The [current comparison and public results](provenance/capability-admission/management-comparison-20261022.json) separate original SDK tests, one actual Claude Code read task, required GUI/catalog acceptance, argument consent, schema updates, secret isolation and recovery. Toolport and the direct server both completed that task; this does not prove an advantage.
+Toolport 2.3.0 is the selected separate MCP runtime/GUI candidate, not a production owner or ready failover. ContextForge 1.1.0 lost backup status after two actual descriptor/recovery failures. Obot remains a source-qualified unified/shared-service alternative. The [current comparison and public results](provenance/capability-admission/management-comparison-20261022.json) separate original SDK tests, one actual Claude Code read task, required GUI/catalog acceptance, argument consent, schema updates, secret isolation and recovery. Toolport and the direct server both completed that task; this does not prove an advantage. Reopen closed failures only for a relevant supported change.
+
+### Magpie
+
+The selected consolidated alternative is [yetone/magpie](https://github.com/yetone/magpie), not only a model gateway. Its complete Skills sources, Git updates, Agent selections, native backup and web MCP Registry passed fifteen original public fixture checks on 0.1.1322. Production takeover is deferred: even `magpie library` changed a synthetic legacy model-provider field, and GUI/web startup includes model/session maintenance. Latest stable 0.1.1323 retains all twenty-three reviewed boundary blobs; its binary was not tested. No production configuration was changed.
+
+Keep Skills Manager as the sole operating Skills owner. Magpie's name/source schema and visual groups do not establish lossless migration of the current IDs, tags, aliases and native policies. The incumbent has one empty Default preset, so do not invent a nonempty preset-migration requirement. Reopen only after a supported safe Library-only boundary and exact source/selection/consumer recovery qualify; do not create a wrapper or another live library.
 
 MCPHub is no longer the selected backup: reviewed manager-environment inheritance and connected-takeover limits remain. MCP Switchboard has an original dependency advisory; MCPX's fixed control-plane documentation is beta with unresolved stable/version and OSS/paid boundaries. Do not patch dependencies or reintroduce retired tools to promote them.
 
