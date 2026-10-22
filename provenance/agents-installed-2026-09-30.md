@@ -19,10 +19,17 @@ is a credible simplified alternative for its supported client subset. Ten
 classes and 162 dated selections describe full-takeover impact, not active
 workload demand. Toolport is the preferred next desktop MCP qualification;
 ContextForge is the qualification backup. Neither is a production takeover.
-Original Toolport stdio scope withdrawal/restoration passes; HTTP tool-granular
-scopes are explicitly unsupported. GUI, actual Agent use, argument consent,
-secret isolation and cross-version recovery remain unproved. No optimality
-claim follows from these public transport tests.
+Original Toolport stdio scope withdrawal/restoration and one actual Claude
+public task pass; the direct-server baseline is equally correct. HTTP
+tool-granular scopes are explicitly unsupported. GUI, production Agent
+lifecycle, argument consent, secret isolation and cross-version recovery
+remain unproved. The comparison now includes CC Switch with a gateway and
+Manager with CC Switch configuration, not only competing standalone Apps.
+Its fixed source exposes a same-name takeover risk requiring isolated
+preservation acceptance. No optimality claim follows from these results.
+The complete preceding checkpoint remains at signed `60803d28`, this path,
+`#current-checkpoint`; its earlier unproved actual-Agent clause is superseded
+only for the public Claude task below.
 
 ### Accepted work to reuse
 
@@ -905,10 +912,13 @@ accepted; absent old supplied receipts are not recreated or called preserved.
 A fully qualified unified MCP GUI/marketplace, production identity,
 argument consent, selected-tool enforcement and same-connected-caller
 withdrawal/refusal/restoration remain required. MCPorter is not that GUI.
-ToolHive stays retired. The [changed original management comparison](capability-admission/management-comparison-20261022.json)
-selects ContextForge 1.1.0 for the next bounded qualification and Obot 0.27.0
-as backup, replacing the earlier MCPHub ranking without transferring production
-ownership. ContextForge's original wheel and SDK prove complete reads, access
+ToolHive stays retired. The earlier comparison selected ContextForge 1.1.0
+and Obot 0.27.0, replacing MCPHub without transferring production ownership.
+That selection is superseded by [current choices](#current-choices-and-reasons):
+Toolport is next desktop qualification, ContextForge the qualification backup,
+and Obot the unexecuted unified/shared-service alternative. The complete
+predecessor remains at signed `60803d28`, this section. ContextForge's original
+wheel and SDK prove complete reads, access
 refusal, same-connection withdrawal/restoration, sibling preservation, updated
 file reads and token revocation. Its official catalog API returns 135 entries.
 Authenticated GUI, actual configured Agent use, schema updates, management-secret
@@ -1957,7 +1967,7 @@ Version observations are dated; selected alternatives are not ready failover.
 | Skills conditional broad backup    | [jiweiyeah/Skills-Manager 2.2.0](https://github.com/jiweiyeah/Skills-Manager/releases/tag/v2.2.0) | Original local-link/full-read/withdrawal pilot exists. Supported trust, broad adoption, source/update and selection takeover remain unqualified; not ready failover.                                                                                    |
 | Simplified combined alternative    | [CC Switch 4.0.18](https://github.com/farion1231/cc-switch/releases/tag/v4.0.18)                  | Real complete central Skills, Git/skills.sh discovery, whole-package hash updates and backup plus MCP configuration matrices. Full selected-client coverage and same-connected-caller MCP refusal are not delivered by the documented path.             |
 | MCP current operating owners       | Original MCPorter and service/client owners                                                       | Preserve accepted existing services. The requested unified GUI/catalog and complete live governance remain unfinished.                                                                                                                                  |
-| MCP next desktop qualification     | [Toolport 2.3.0](https://github.com/btsouth/toolport/releases/tag/v2.3.0)                         | Original notarized Mac gateway, local-first GUI/catalog and broad client adapters. Public stdio scope/refusal/restoration passes; actual GUI/Agents, argument approval, secrets and config/version recovery remain unproved.                            |
+| MCP next desktop qualification     | [Toolport 2.3.0](https://github.com/btsouth/toolport/releases/tag/v2.3.0)                         | Original notarized Mac gateway; public stdio scope/refusal/restoration and one actual Claude Code task pass. GUI/catalog, production client lifecycle, argument approval, secrets and config/version recovery remain unproved.                          |
 | MCP qualification backup           | [ContextForge 1.1.0](https://github.com/IBM/mcp-context-forge/releases/tag/v1.1.0)                | Actual original SDK scoped-token and same-connection lifecycle evidence. Broader HTTP identity/RBAC is relevant, but GUI, actual clients, consent, secrets and recovery remain unproved.                                                                |
 | Unified shared-service alternative | [Obot 0.27.0](https://github.com/obot-platform/obot/releases/tag/v0.27.0)                         | Credible MCP/Skills registries, OAuth and hosting. Source-only comparison cannot rank runtime or lifetime cost; registry withdrawal does not remove installed Skill copies.                                                                             |
 | Native Skills alternative          | [yibie/skills-manager 2.0.0](https://github.com/yibie/skills-manager/releases/tag/v2.0.0)         | Complete GitHub acquisition, durable IDs, Collections/Mount and provider recovery. Scan support is not installation support, Hermes is absent from its registry, auto-update detection remains roadmap, and takeover/state-path isolation are untested. |
@@ -1970,6 +1980,25 @@ store avoids the separate shared-root switch limitation. The 4.0.18 release
 adds Antigravity CLI and changes database schema 20 to 21; rollback requires
 the database preimage, not merely the older App. The manuals' eight-column list
 is older than that addition, not proof that the ninth is absent.
+
+The complete release source confirms nine selectable Skills flags and fixed
+App types, rather than an arbitrary consumer registry. Path overrides for
+known App types are not additional independent consumer columns. The reviewed
+Claude/Codex/Hermes sync and removal paths also lack the destination-ownership
+checks applied to Pi/MiniMax/Antigravity. They can replace or remove a same-name
+entry without those checks. This is a source-qualified migration risk, not a
+runtime reproduction or an assertion that user data was lost. Do not let a
+trial import or resync touch the existing library or Agent directories.
+
+Three responsibilities must be compared independently: complete Skills source
+and selection ownership, MCP configuration projection, and connected runtime
+governance. CC Switch plus Toolport is therefore a genuine combined candidate;
+keeping Manager for Skills and using CC Switch only for supported MCP
+configuration is another. Neither has passed the combined transaction. A
+gateway does not inherently replace a configuration GUI, and a configuration
+GUI does not inherently enforce connected calls. Avoid overlapping writers,
+not every additional application. The fixed-source paths and full-byte blob
+identities are in the existing comparison receipt.
 
 Keeping Skills Manager with a separate MCP gateway preserves its accepted
 source/selection owner. Toolport is the closer desktop candidate because its
@@ -1993,6 +2022,25 @@ counted native helper tools as forbidden upstream tools and rejected added
 provenance metadata despite byte-equal text and structured content. They were
 reassessed without runtime replay, not erased or attributed to the product.
 
+An actual original Claude Code 2.1.306 invocation now connects through
+Toolport 2.3.0 using the existing selected model and native authentication.
+With only the scoped public read tool allowed, it completely reads a public
+requirements file and preserves all four requirements and its nonce in the
+final checklist. The direct official filesystem server completes the same
+task with the same selected model. Each makes one actual read; returned
+content equals the full input. Four existing Agent configuration files remain
+byte/mode-equal, no session is persisted, and the exact pilot daemon/server
+are stopped with no remaining stage holders. This is an explicit task, not
+natural activation, a production-config migration or a reliability estimate.
+
+The single sequential samples are not a speed or savings proof. Toolport's
+reported model journey is 59,479 ms / USD 0.1255524; direct is 35,813 ms /
+USD 0.193421. Tool inventories differ, prompt labels name the real transport,
+and no noise control or counterbalancing ran. Both are correct; lower cost in
+one sample does not establish causality or offset unaccepted management
+boundaries. GUI inspection was refused because the Mac was locked; no
+background input, automatic unlock or foreground workaround followed.
+
 The [comparison receipt](capability-admission/management-comparison-20261022.json)
 retains all previous candidates, including MCPHub, MCP Linker, MCPX, MetaMCP,
 1MCP, SkillKit and the other Skills managers, with their dated limits. New
@@ -2001,14 +2049,17 @@ failures; no private registry, credential or rendezvous state is published.
 ToolHive, SkillsGate and Goose stay retired. Vercel skills complements
 discovery; SkillAlchemy remains uninstalled and cc-skills/SkillOpt deferred.
 
-Next qualify Toolport's original GUI/catalog and one permitted actual Agent
-stdio connection, then complete schema/annotation change, argument/identity
-approval, management-secret isolation, connected refusal/restoration and exact
-configuration/upgrade rollback. Apply the same requirements to ContextForge
-before substituting it. Do not rerun accepted public transport cases, install
-a colliding Skills manager or change Hermes/Brew state owned by Fleet. Only
-that completed journey can justify production adoption; measured task and
-operating-burden comparisons are still needed for a superiority claim.
+Next qualify the original Toolport GUI/catalog and native client-config
+transaction, including schema/annotation change, argument/identity approval,
+management-secret isolation, connected refusal/restoration and exact
+configuration/upgrade rollback. Keep the accepted public actual-Claude read
+closed. For CC Switch, qualify the isolated same-name foreign-target and
+configuration-preservation journey before any takeover; evaluate its optional
+combination with a gateway, not an automatic replacement. Apply the same
+requirements to ContextForge before substituting it. Do not install a colliding
+Skills manager or change Hermes/Brew state owned by Fleet. Only the completed
+applicable journey can justify production adoption; useful outcomes and total
+operating burden still need comparison before a superiority claim.
 
 ### Switching, iteration and closeout
 

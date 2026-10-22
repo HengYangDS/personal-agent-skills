@@ -147,7 +147,7 @@ Current MCP execution belongs to MCPorter and affected native services/clients; 
 
 ### ContextForge / Obot / MCP alternatives
 
-ContextForge 1.1.0 is the first qualification candidate; Obot 0.27.0 is the backup candidate. Neither is installed as the production owner or ready failover. The [current comparison and complete public PoC results](provenance/capability-admission/management-comparison-20261022.json) distinguish original SDK acceptance from required authenticated GUI, actual Agent integration, argument consent, schema updates, secret isolation and recovery.
+Toolport 2.3.0 is the next desktop MCP qualification candidate; ContextForge 1.1.0 is its qualification backup. Obot 0.27.0 remains a source-qualified unified/shared-service alternative. None is the production owner or ready failover. The [current comparison and public results](provenance/capability-admission/management-comparison-20261022.json) separate original SDK tests, one actual Claude Code read task, required GUI/catalog acceptance, argument consent, schema updates, secret isolation and recovery. Toolport and the direct server both completed that task; this does not prove an advantage.
 
 MCPHub is no longer the selected backup: reviewed manager-environment inheritance and connected-takeover limits remain. MCP Switchboard has an original dependency advisory; MCPX's fixed control-plane documentation is beta with unresolved stable/version and OSS/paid boundaries. Do not patch dependencies or reintroduce retired tools to promote them.
 
@@ -155,7 +155,9 @@ MCPHub is no longer the selected backup: reviewed manager-environment inheritanc
 
 ### CC Switch
 
-CC Switch 4.0.18 genuinely supplies central complete Skills, Git/skills.sh discovery, hash updates, backup and client matrices. It is not dismissed as only a provider switcher. Ten current consumer classes and 162 selections lack native Skills coverage; shared-folder mode weakens some per-app choices. Its MCP panel writes next-start client configuration rather than proving current-connection revocation. Keep it outside the central Skills/MCP write path; a core-client subset alternative is not full-workstation takeover.
+CC Switch 4.0.18 genuinely supplies central complete Skills, Git/skills.sh discovery, hash updates, backup and client matrices. It is not dismissed as only a provider switcher. Ten dated consumer classes and 162 selections lack native Skills columns; these are migration impact, not active demand. Shared-folder mode weakens some per-app choices. Fixed release source also gives Pi/MiniMax/Antigravity destination-ownership checks that are absent from the reviewed Claude/Codex/Hermes paths; this is a source-reviewed takeover risk, not a reproduced user-data-loss incident.
+
+Skills ownership, MCP configuration and MCP runtime governance are separate responsibilities. CC Switch can provide configuration without owning Skills, and can complement a gateway; its next-start toggles are not live-call revocation. Compare those combinations as well as one-App solutions. Keep it outside production write paths until its exact migration, foreign-state preservation, consumer agreement and rollback qualify. An extra GUI is not automatically waste, and fewer windows do not establish a better outcome.
 
 ### SkillAlchemy
 
