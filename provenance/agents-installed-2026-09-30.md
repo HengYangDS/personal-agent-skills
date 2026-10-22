@@ -1030,15 +1030,22 @@ temporary evidence copies are absent; their 32 unique native originals match
 full bytes, sizes and `0600`. The seven terminal control files stay with DDWG.
 No source, test, installation or deletion is repeated by Root.
 
-Two declarations remain unresolved at that commit: `CONTRIBUTING.md` still
-requires aligning the charter version, and the publication spec still names
-charter as a selected release-source input after its reader/test removal.
-The existing DDWG writer owns both follow-ups under `2.46.2`; Root has delivered
-the exact source locations. Retained tests do not authorize weakening that
-requirement. Installed MIT/history/text/lifetime/CI/full-floor migration,
-formal landing, remote publication and department adoption remain unproved.
-The preceding action is preserved at signed `ba53c97c`, the matching JSON
-`/next_actions/4`; the other seven actions remain unchanged.
+The changed owner follow-up at signed `63397b11` corrects the contributor
+instruction: prepare the release by updating the single `VERSION` value.
+Root verifies the complete changed blob and original one-file format/prose
+and exact-HEAD 83-file source-format results. Its 29 redundant evidence copies
+are absent; all 21 unique originals match full bytes, sizes and `0600`.
+The complete native Change also resolves the earlier declaration assessment:
+it explicitly removes the old charter-input requirement, retains shared
+exact-source/history/signature/tag/download contracts, and requires actual
+consumer qualification before paired retirement. Main-spec convergence is
+pending native sync/archive, not another wording fix. `2.46.2` stays open.
+
+Installed MIT/history/text/lifetime/CI/full-floor migration, formal landing,
+remote publication and department adoption remain unproved. The predecessor
+assessment and action remain at signed `01251372`, this path and the matching
+JSON receipt and `/next_actions/4`; the other seven actions remain unchanged.
+No source/test replay, runtime takeover or cleanup by Root follows acceptance.
 
 [The original-consumer evidence transport closure](agents-installed-2026-09-30.json#native_20261022_DDWG_original_consumer_transport_and_exact_closeout_acceptance)
 replaces one 14,651,103-byte selected member with its 7,525-byte successor.
