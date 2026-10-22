@@ -23,8 +23,9 @@ acceptance. Magpie is the selected consolidated alternative; **production
 takeover is deferred after the finite startup/migration gate**. Original
 `magpie library` on 0.1.1322 changed a synthetic legacy model-provider field:
 three of four field-preservation checks pass, one fails. Latest stable
-0.1.1323 retains all twenty-three reviewed source blobs. Its binary is not
-tested; do not replay the unchanged boundary or claim production damage.
+0.1.1325 retains twenty-two of the twenty-three reviewed source blobs; only
+gateway prose changed. The startup/Library/configuration paths are unchanged.
+Its binary is not tested; do not replay the boundary or claim production damage.
 Manager remains the sole operating Skills owner.
 
 Root has submitted [Magpie Issue 3291](https://github.com/yetone/magpie/issues/3291)
@@ -792,6 +793,22 @@ The exact directory is absent, its parent and sibling identity/modes/owners
 are preserved, and both full archives remain with the original harness owner.
 No model call, Skill change, extra controller or foreign cleanup was performed
 by Root. The comparison is closed without claiming the whole goal achieved.
+
+[The finite Laya task decision](agents-installed-2026-09-30.json#native_20261023_Laya_finite_task_no_automation_promotion_decision)
+closes this proposed automation route without promotion. Original Laya 1.7.0
+uses the pinned checkpoint on MLX GPU/float32. On two held-out then-current
+workstation cases, owner and urgency each match one label, readiness both;
+the fixed 0.8 gate accepts none of the six answers. Root independently
+recomputes those metrics from the five hash/mode-verified originals. Every
+action head reports 1.0, including absent permission or work; it never grants
+authority. Keep the original on-demand tool, not an autonomous maintenance or
+Skill-deployment classifier. Eight investigator-labelled calibration inputs
+and two task inputs do not establish population reliability or self-improvement.
+The later RepoWise configuration qualification supersedes that input premise,
+not the fixed pilot. Reopen only with a changed checkpoint or distinct useful
+domain and independent reliable nonzero coverage, not exposed-case tuning.
+Complete evidence stays with the existing Fleet/Jev/Laya owner; no bulk copy,
+new inference, service, source or selection change follows.
 
 `codex-thread-messaging` retains ID
 `94e457b1-186e-4059-a6c5-6876ad1891d7`, Claude Code only, with
@@ -2149,15 +2166,15 @@ Complete preceding decisions remain at signed `a16b98e5`, this section and the
 `magpie_descriptor_delta.preimage`. Apply the same preservation, actual-use
 and recovery contract to the incumbent and every alternative.
 
-| Role                                                            | Choice                                                                                                                                                                                  | Decision and remaining acceptance                                                                                                                                                                                                                  |
-| --------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills operating primary                                        | [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager)                                                                                                         | Preserve complete sources, package IDs, selected consumers and the original physical library. Warm-client transactions and native maintenance remain its duties.                                                                                   |
-| Selected consolidated alternative; production takeover deferred | [yetone/magpie](https://github.com/yetone/magpie)                                                                                                                                       | Original 0.1.1322 full Library checks pass 15/15, but no-model field preservation fails 1/4. Latest stable 0.1.1323 retains 23 reviewed boundary blobs; binary not tested. Safe production scope and lossless native migration remain unqualified. |
-| Simplified combined alternative                                 | [CC Switch 4.0.18](https://github.com/farion1231/cc-switch/releases/tag/v4.0.18)                                                                                                        | Real complete Skills and MCP configuration manager, not only a provider switcher. Its fixed native columns do not cover ten retained consumer classes; migration and live-call refusal remain unqualified.                                         |
-| MCP operating owners                                            | Original MCPorter and service/client owners                                                                                                                                             | Preserve existing accepted execution. No unified production manager is qualified; Magpie's configuration catalog is not runtime approval/revocation.                                                                                               |
-| Separate MCP runtime candidate                                  | [Toolport 2.3.0](https://github.com/btsouth/toolport/releases/tag/v2.3.0)                                                                                                               | Original stdio/modern-protocol and actual Claude public read scopes pass. Missing supported GUI/client/config/version and actual-consumer consent remain; no unchanged unavailable GUI probes.                                                     |
-| Demoted MCP alternative                                         | [ContextForge 1.1.0](https://github.com/IBM/mcp-context-forge/releases/tag/v1.1.0)                                                                                                      | Prior authenticated catalog and scopes pass, but new descriptor/recovery checks have two actual failures. Not ready backup; reopen after a relevant official fix.                                                                                  |
-| Other retained source-qualified alternatives                    | [jiweiyeah/Skills-Manager](https://github.com/jiweiyeah/Skills-Manager), [yibie/skills-manager](https://github.com/yibie/skills-manager), [Obot](https://github.com/obot-platform/obot) | Keep full fixed-source and earlier pilot evidence. Trust/takeover, retained-consumer coverage or runtime/recovery remain unqualified; do not repeat broad discovery before the decisive Magpie gates.                                              |
+| Role                                                            | Choice                                                                                                                                                                                  | Decision and remaining acceptance                                                                                                                                                                                                                 |
+| --------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Skills operating primary                                        | [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager)                                                                                                         | Preserve complete sources, package IDs, selected consumers and the original physical library. Warm-client transactions and native maintenance remain its duties.                                                                                  |
+| Selected consolidated alternative; production takeover deferred | [yetone/magpie](https://github.com/yetone/magpie)                                                                                                                                       | Original 0.1.1322 Library checks pass 15/15, but field preservation fails 1/4. Stable 0.1.1325 retains 22/23 reviewed blobs; only gateway prose changed, binary untested. Safe production scope and lossless native migration remain unqualified. |
+| Simplified combined alternative                                 | [CC Switch 4.0.18](https://github.com/farion1231/cc-switch/releases/tag/v4.0.18)                                                                                                        | Real complete Skills and MCP configuration manager, not only a provider switcher. Its fixed native columns do not cover ten retained consumer classes; migration and live-call refusal remain unqualified.                                        |
+| MCP operating owners                                            | Original MCPorter and service/client owners                                                                                                                                             | Preserve existing accepted execution. No unified production manager is qualified; Magpie's configuration catalog is not runtime approval/revocation.                                                                                              |
+| Separate MCP runtime candidate                                  | [Toolport 2.3.0](https://github.com/btsouth/toolport/releases/tag/v2.3.0)                                                                                                               | Original stdio/modern-protocol and actual Claude public read scopes pass. Missing supported GUI/client/config/version and actual-consumer consent remain; no unchanged unavailable GUI probes.                                                    |
+| Demoted MCP alternative                                         | [ContextForge 1.1.0](https://github.com/IBM/mcp-context-forge/releases/tag/v1.1.0)                                                                                                      | Prior authenticated catalog and scopes pass, but new descriptor/recovery checks have two actual failures. Not ready backup; reopen after a relevant official fix.                                                                                 |
+| Other retained source-qualified alternatives                    | [jiweiyeah/Skills-Manager](https://github.com/jiweiyeah/Skills-Manager), [yibie/skills-manager](https://github.com/yibie/skills-manager), [Obot](https://github.com/obot-platform/obot) | Keep full fixed-source and earlier pilot evidence. Trust/takeover, retained-consumer coverage or runtime/recovery remain unqualified; do not repeat broad discovery before the decisive Magpie gates.                                             |
 
 Magpie is a genuine complete Skills/MCP configuration contender, not merely a
 model gateway. Original Git/local sources retain the entire package; update
@@ -2180,9 +2197,13 @@ The fixture uses a separate empty `CODEX_HOME`; it does not qualify production
 field; `--help` preserves it and an ordinary fixture remains unchanged.
 Three preservation checks pass, one fails. This is an intentional upstream
 migration, not proof the actual user configuration would change. Latest
-stable 0.1.1323 was released at 15:03:27 UTC; its fixed complete tree confirms
-all twenty-three reviewed source blobs are identical. The new binary was
-not tested. No relevant source remedy qualifies reopening this boundary.
+stable 0.1.1325 was released at 18:06:31 UTC; its complete fixed tree
+(`8278fd9b`, 6,084 entries) confirms twenty-two of the twenty-three reviewed
+blobs are identical. Only gateway prose changed; the startup, Library,
+configuration, migration and reference paths are unchanged. The new binary
+was not tested. Issue 3291 is still open with no response. The existing
+comparison receipt records the exact source delta; no relevant remedy
+qualifies reopening this boundary.
 
 The original Manager 1.42.2 metadata and recovery map agree on all 262 IDs,
 names, sources, tags, presets and 585 choices across sixteen consumer classes.

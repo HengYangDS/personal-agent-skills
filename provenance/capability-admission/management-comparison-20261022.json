@@ -1122,6 +1122,37 @@
         "publisher_Skills_formatted": false,
         "regression_or_code_added": false
       }
+    },
+    "latest_source_refresh": {
+      "observed_at_utc": "2026-10-22T18:15:00Z",
+      "release": "v0.1.1325",
+      "published_at_utc": "2026-10-22T18:06:31Z",
+      "prerelease": false,
+      "commit": "8278fd9b0ce1083e71ae4651bce5d138f940d95e",
+      "tree": "6e3f33a2efed34d8e731ad2642f337678ae62792",
+      "complete_tree_entries": 6084,
+      "comparison_manifest": "provenance/capability-admission/management-magpie-safety-20261022-public-results.tar.gz /source-manifest-1323.json",
+      "comparison_manifest_sha256": "9219c3945c0d1da24c31b5fc7f37e63283015e31573e972b45b54cb7de66fc1d",
+      "unchanged_reviewed_source_paths": 22,
+      "reviewed_paths": 23,
+      "only_changed_reviewed_path": {
+        "path": "docs/subsystems/gateway-routing.md",
+        "old_blob": "77c891d0aef707d2ed83b0b4f3c20796d5f321a4",
+        "new_blob": "faa19cb643745f51ca9618762f4b369a9ef7b73a",
+        "classification": "Gateway prose changed; startup/Library/configuration/migration code and reference blobs unchanged"
+      },
+      "issue": {
+        "url": "https://github.com/yetone/magpie/issues/3291",
+        "state": "open",
+        "comments": 0,
+        "updated_at_utc": "2026-10-22T15:34:24Z",
+        "complete_body_read": true
+      },
+      "conclusion": "No relevant remedy in the reviewed 22 unchanged code/configuration/reference paths. Keep original 0.1.1322 runtime result version-bound; 0.1.1325 binary and GUI untested. Do not replay startup or promote takeover from a version label.",
+      "runtime_replayed": false,
+      "production_changes": false,
+      "new_stage": false,
+      "prior_public_originals_preserved": true
     }
   }
 }
