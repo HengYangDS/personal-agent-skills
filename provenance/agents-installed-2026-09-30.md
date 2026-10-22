@@ -13,13 +13,16 @@ MCPorter and each service/client remain the operating owners; a unified MCP
 GUI/marketplace with accepted consent and live withdrawal is still missing.
 
 The [22 October management comparison](capability-admission/management-comparison-20261022.json)
-retains Skills Manager as primary and jiweiyeah/Skills-Manager as a conditional
-backup. CC Switch is a strong core-client alternative, not full takeover:
-ten deployed consumer classes and 162 selections lack native coverage.
-ContextForge is now the first MCP qualification candidate and Obot the backup;
-neither is a qualified production owner. Original ContextForge SDK calls prove
-same-connection withdrawal/restoration and scoped-token refusal, not authenticated
-GUI, actual Agent integration, argument consent or cross-version recovery.
+now compares combined solutions, including previously missed Toolport and
+yibie/skills-manager. Skills Manager remains the operating primary; CC Switch
+is a credible simplified alternative for its supported client subset. Ten
+classes and 162 dated selections describe full-takeover impact, not active
+workload demand. Toolport is the preferred next desktop MCP qualification;
+ContextForge is the qualification backup. Neither is a production takeover.
+Original Toolport stdio scope withdrawal/restoration passes; HTTP tool-granular
+scopes are explicitly unsupported. GUI, actual Agent use, argument consent,
+secret isolation and cross-version recovery remain unproved. No optimality
+claim follows from these public transport tests.
 
 ### Accepted work to reuse
 
@@ -1940,39 +1943,72 @@ Operational verdicts retain the existing `admit / pilot / on-demand / defer / re
 
 ### Current choices and reasons
 
-Current choices follow the unchanged contract above. Complete original
+Skills Manager remains the operating choice; Toolport is the preferred next
+desktop MCP qualification, with ContextForge as its qualification backup.
+This is a scoped decision, not proof that any complete solution is optimal.
+The unchanged contract applies to the incumbent and alternatives. Original
 comparisons and losing-candidate evidence remain in the
 [pinned decision preimage](https://github.com/HengYangDS/personal-agent-skills/blob/ea9f1c8dbc8a01788c434803a841ed48114785b0/provenance/agents-installed-2026-09-30.md#current-choices-and-reasons).
-Version observations live in [Facts](#facts); selected alternatives are not
-installed ready failover.
+Version observations are dated; selected alternatives are not ready failover.
 
-| Role                         | Selected owner                                                                                    | Reason and unresolved boundary                                                                                                                                                                                        |
-| ---------------------------- | ------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Skills primary               | [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager)                   | Native one-library, source/update, explicit Agent selection, GUI and marketplace. Parked GUI metadata, direct-edit overwrite and warm-consumer integration remain qualified.                                          |
-| Skills backup                | [jiweiyeah/Skills-Manager 2.2.0](https://github.com/jiweiyeah/Skills-Manager/releases/tag/v2.2.0) | Original local-link/full-read/withdrawal candidate; broad adoption/selection, supported trust and complete takeover are not qualified.                                                                                |
-| MCP current operating owners | Original MCPorter plus affected services/clients                                                  | Preserve working native surfaces; unified GUI/catalog, identity/consent and complete warm lifecycle are not accepted.                                                                                                 |
-| MCP first qualification      | [IBM ContextForge 1.1.0](https://github.com/IBM/mcp-context-forge/releases/tag/v1.1.0)            | Original SDK same-connection withdrawal/restoration, token refusal and catalog pass. Authenticated GUI, actual Agent use, argument consent, schema update, secret isolation and recovery remain unproved; pilot only. |
-| MCP backup candidate         | [Obot 0.27.0](https://github.com/obot-platform/obot/releases/tag/v0.27.0)                         | Strong unified MCP/Skills registries, OAuth and sandboxed hosting. Matched runtime/GUI/recovery not tested; client Skill withdrawal is local, not registry revocation.                                                |
-| MCP narrower GUI alternative | [MCP Linker 2.8.0](https://github.com/milisp/mcp-linker/releases/tag/v2.8.0)                      | Original CLI lifecycle and actual GUI/catalog/positive detail pilot pass; sync/tool-policy remain paid. Negative terminal, exit cause, repeat-use reliability and live consent/lifecycle remain unqualified.          |
+| Role                               | Choice                                                                                            | Decision and remaining acceptance                                                                                                                                                                                                                       |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Skills operating primary           | [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager)                   | The original physical library, complete-source/same-ID operations, custom selections and GUI have the strongest local acceptance. Source edits and warm-consumer reconciliation still need their native transactions; the incumbent is not exempt.      |
+| Skills conditional broad backup    | [jiweiyeah/Skills-Manager 2.2.0](https://github.com/jiweiyeah/Skills-Manager/releases/tag/v2.2.0) | Original local-link/full-read/withdrawal pilot exists. Supported trust, broad adoption, source/update and selection takeover remain unqualified; not ready failover.                                                                                    |
+| Simplified combined alternative    | [CC Switch 4.0.18](https://github.com/farion1231/cc-switch/releases/tag/v4.0.18)                  | Real complete central Skills, Git/skills.sh discovery, whole-package hash updates and backup plus MCP configuration matrices. Full selected-client coverage and same-connected-caller MCP refusal are not delivered by the documented path.             |
+| MCP current operating owners       | Original MCPorter and service/client owners                                                       | Preserve accepted existing services. The requested unified GUI/catalog and complete live governance remain unfinished.                                                                                                                                  |
+| MCP next desktop qualification     | [Toolport 2.3.0](https://github.com/btsouth/toolport/releases/tag/v2.3.0)                         | Original notarized Mac gateway, local-first GUI/catalog and broad client adapters. Public stdio scope/refusal/restoration passes; actual GUI/Agents, argument approval, secrets and config/version recovery remain unproved.                            |
+| MCP qualification backup           | [ContextForge 1.1.0](https://github.com/IBM/mcp-context-forge/releases/tag/v1.1.0)                | Actual original SDK scoped-token and same-connection lifecycle evidence. Broader HTTP identity/RBAC is relevant, but GUI, actual clients, consent, secrets and recovery remain unproved.                                                                |
+| Unified shared-service alternative | [Obot 0.27.0](https://github.com/obot-platform/obot/releases/tag/v0.27.0)                         | Credible MCP/Skills registries, OAuth and hosting. Source-only comparison cannot rank runtime or lifetime cost; registry withdrawal does not remove installed Skill copies.                                                                             |
+| Native Skills alternative          | [yibie/skills-manager 2.0.0](https://github.com/yibie/skills-manager/releases/tag/v2.0.0)         | Complete GitHub acquisition, durable IDs, Collections/Mount and provider recovery. Scan support is not installation support, Hermes is absent from its registry, auto-update detection remains roadmap, and takeover/state-path isolation are untested. |
 
-ToolHive, SkillsGate and Goose remain retired. Vercel skills complements
-source discovery/acquisition, not GUI management. SkillKit is not the selected
-replacement; SkillAlchemy is uninstalled; cc-skills and SkillOpt remain deferred.
-CC Switch 4.0.18 has a complete central library, discovery, hash updates and
-backups, but ten current consumer classes / 162 selections lack native coverage.
-Its shared-folder mode also bypasses some per-app switches; MCP changes apply at
-next CLI start, not proven current-connection revocation. It is the strongest
-core-client subset alternative, not the full-workstation Skills backup.
-MCPHub is compared but no longer the selected backup. 1MCP failed connected withdrawal;
-MCPManager lacked demonstrated manager operations; MCP Bundler does not meet
-the required MCP marketplace role. Full current evidence and limits are in the
-[compact comparison receipt](capability-admission/management-comparison-20261022.json)
-and its complete public originals. Keep the same requirements for the incumbent
-and alternatives. A single remaining matched ContextForge/Obot qualification
-must decide authenticated GUI/catalog, selected actual clients, schema/annotation
-updates, identity/argument controls, connected withdrawal/restoration, preservation
-and native recovery. Do not rerun passing SDK cases or expand the shortlist
-without a material changed required capability. No global-optimality claim follows.
+The comparison covers complete solutions, not feature totals. CC Switch alone
+can reduce management surfaces for a consciously selected supported-client set.
+It cannot win by silently removing other selections or treating Qwen/Cursor
+intentional non-use as permission to delete them. Its default private master
+store avoids the separate shared-root switch limitation. The 4.0.18 release
+adds Antigravity CLI and changes database schema 20 to 21; rollback requires
+the database preimage, not merely the older App. The manuals' eight-column list
+is older than that addition, not proof that the ninth is absent.
+
+Keeping Skills Manager with a separate MCP gateway preserves its accepted
+source/selection owner. Toolport is the closer desktop candidate because its
+original signed local gateway and stdio control now have direct evidence,
+not because of a measured cost advantage. It adds a shared host daemon and
+client adapters; resource use, end-to-end latency and operator burden remain
+unmeasured. ContextForge offers a different HTTP/RBAC route without mandatory
+Kubernetes. Obot remains a credible combined enterprise option, not a losing
+runtime result from an unexecuted test. No eligible full solution dominates
+every required dimension on current evidence.
+
+Toolport HTTP returned a complete 78,116-byte public fixture with the original
+result budget set to zero, refused a disabled tool and revoked bearer, and
+restored reads while preserving the other caller. One of twelve checks did
+not satisfy the required granular scope: HTTP still allowed the call under
+an empty tool allow-list. Official documentation explicitly limits that
+tool policy to stdio. The focused original stdio run did refuse the same
+connected caller and restore its full result. Five semantic checks pass from
+the saved complete events. Original assertion failures remain: they wrongly
+counted native helper tools as forbidden upstream tools and rejected added
+provenance metadata despite byte-equal text and structured content. They were
+reassessed without runtime replay, not erased or attributed to the product.
+
+The [comparison receipt](capability-admission/management-comparison-20261022.json)
+retains all previous candidates, including MCPHub, MCP Linker, MCPX, MetaMCP,
+1MCP, SkillKit and the other Skills managers, with their dated limits. New
+public originals retain exact locks, signature checks, complete results and
+failures; no private registry, credential or rendezvous state is published.
+ToolHive, SkillsGate and Goose stay retired. Vercel skills complements
+discovery; SkillAlchemy remains uninstalled and cc-skills/SkillOpt deferred.
+
+Next qualify Toolport's original GUI/catalog and one permitted actual Agent
+stdio connection, then complete schema/annotation change, argument/identity
+approval, management-secret isolation, connected refusal/restoration and exact
+configuration/upgrade rollback. Apply the same requirements to ContextForge
+before substituting it. Do not rerun accepted public transport cases, install
+a colliding Skills manager or change Hermes/Brew state owned by Fleet. Only
+that completed journey can justify production adoption; measured task and
+operating-burden comparisons are still needed for a superiority claim.
 
 ### Switching, iteration and closeout
 

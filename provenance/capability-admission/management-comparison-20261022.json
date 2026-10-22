@@ -1,7 +1,7 @@
 {
-  "observed_at_utc": "2026-10-22T01:59:48Z",
+  "observed_at_utc": "2026-10-22T05:36:39.979068+00:00",
   "decision_owner": "provenance/agents-installed-2026-09-30.md#current-choices-and-reasons",
-  "claim": "Best-supported workstation choice among the compared candidates, not proven global optimality or production takeover.",
+  "claim": "Scope-corrected decision across unified and separate-owner solutions. No candidate or combined solution has demonstrated global or complete workstation optimality.",
   "contract": "Existing outcome, hard-requirement and matched-lifecycle contract; failed hard requirements cannot be offset by feature counts. Unknown is not failure and does not qualify exposure.",
   "predecessor": {
     "commit": "d3e511cdeb1da6ef9b7190f9668b7783f9b4d499",
@@ -24,7 +24,7 @@
     },
     "deployed_consumers": 16,
     "deployment_pairs": 585,
-    "scope": "Original current metadata, not running-client acceptance. An earlier handoff's 586 total was incorrect; the current native list yields 585.",
+    "scope": "Dated original metadata only, not running-client acceptance or a mandatory active-demand list. Later native repo status again yields262, but skills list hit its20-second caller deadline and was terminated; pair/source counts are not recertified after that timeout.",
     "CC_Switch_unsupported_selections": {
       "cursor": 52,
       "github_copilot": 51,
@@ -37,17 +37,26 @@
       "trae_cn": 7,
       "workbuddy": 7
     },
-    "unsupported_pairs": 162
+    "unsupported_pairs": 162,
+    "observed_at_utc": "2026-10-22T01:59:48Z",
+    "CC_Switch_unsupported_selections_boundary": "Ten classes and162 pairs are the impact of replacing all recorded selections with native CC Switch columns, not162 active workload needs. Qwen/Cursor intentional non-use is preserved; lack of use does not authorize deleting selections.",
+    "latest_App_file_observation": {
+      "Skills_Manager": "1.43.0",
+      "CC_Switch": "4.0.18",
+      "Manager_CLI": "1.42.2",
+      "boundary": "App-file versions, not running cutover or full acceptance. Fleet is the existing Brew cutover owner; Root did not upgrade or restart either."
+    }
   },
   "selections": {
     "skills_primary": "xingkongliang/skills-manager; preserve the sole installed owner",
-    "skills_backup": "jiweiyeah/Skills-Manager 2.2.0; conditional broad GUI alternative, not ready failover",
+    "skills_backup": "jiweiyeah/Skills-Manager 2.2.0 conditional broad GUI alternative; trust and takeover unresolved, not ready failover. CC Switch is the alternative only for a consciously narrowed supported-client set.",
     "skills_strongest_core_subset_alternative": "CC Switch 4.0.18; complete central packages, discovery, hash updates and backup, but ten deployed consumer classes lack native coverage",
-    "MCP_first_qualification_candidate": "IBM ContextForge 1.1.0; pilot only",
-    "MCP_backup_candidate": "Obot 0.27.0; source-qualified only, no matched runtime PoC",
+    "MCP_first_qualification_candidate": "Toolport 2.3.0 original local stdio gateway; pilot only. Closer desktop integration fit and newly observed live scope/refusal/restoration, not qualified production ownership or measured optimum.",
+    "MCP_backup_candidate": "IBM ContextForge 1.1.0; original SDK scoped-token and connected lifecycle evidence, but GUI/actual-client/upgrade qualification still required.",
     "MCP_current_owners": "MCPorter and existing native services/clients; no unified production manager qualified",
     "MCPHub_previous_backup_superseded": true,
-    "no_ready_failover": true
+    "no_ready_failover": true,
+    "Obot": "Source-qualified unified/enterprise alternative, not demonstrated ready desktop backup."
   },
   "decisive_comparisons": [
     {
@@ -60,13 +69,19 @@
       "candidate": "CC Switch 4.0.18",
       "evidence": "Complete fixed official Skills/MCP manuals",
       "fit": "Real central library and Git/skills.sh discovery, whole-package hash updates, backups, symlink/copy and matrices",
-      "limits": "Ten classes / 162 existing selections have no native Skills column. Shared ~/.agents/skills defeats some per-app switches. MCP toggles apply at next CLI start, not proven same-connection revocation. Independent cc-switch-cli is not the App's same-core CLI"
+      "limits": "Ten classes / 162 dated selections lack native columns, not 162 active needs. Default private central store differs from the shared-root switch limitation. MCP config toggles apply on the next CLI start. 4.0.18 adds Antigravity CLI; schema 20-to-21 needs DB-preimage rollback. Independent cc-switch-cli is not the same App core."
     },
     {
       "candidate": "jiweiyeah/Skills-Manager 2.2.0",
       "evidence": "Complete official README and pinned local-link/full-read/withdrawal pilot",
       "fit": "32 tools, custom paths, central GUI/marketplace and original skm",
       "limits": "Broad takeover, source-update CLI and repeated-init/UUID/preset migration unqualified. Official README says ad-hoc signed, not Apple-notarized, with cask quarantine removal; no trust bypass authorized"
+    },
+    {
+      "candidate": "yibie/skills-manager 2.0.0",
+      "evidence": "Complete fixed README and 2.0.0 upgrade/rollback guide at 505d1ffe2f2364c378063db2ef2813183f948b5d",
+      "fit": "Native SwiftUI GUI, Library/Collection/Mount, durable IDs, complete direct GitHub package acquisition and recoverable provider takeover",
+      "limits": "No Hermes registry entry. Scan-only entries are not install targets. Auto-update discovery remains roadmap. Incumbent state namespace overlap and takeover are unqualified; official notarization is a publisher claim only."
     },
     {
       "candidate": "SkillKit 1.24.0",
@@ -83,6 +98,12 @@
       "evidence": "Original wheel runtime and official SDK connected lifecycle below",
       "fit": "GUI/catalog, scoped tokens/RBAC and governed aggregation; native Python 3.12 installation without Kubernetes",
       "limits": "Authenticated GUI, actual Codex/Claude/Hermes integrations, gateway argument consent, schema-update fidelity, management-secret isolation and upgrade/rollback remain unqualified"
+    },
+    {
+      "candidate": "Toolport 2.3.0",
+      "evidence": "Complete original fixed docs and actual signed/notarized Mac release; original HTTP/stdio gateway tests below",
+      "fit": "Local-first GUI/catalog, broad native MCP client adapters, Keychain and live stdio tool scoping",
+      "limits": "Skills inventory is not an acquisition owner. HTTP tool-granular scope limitation and default result shaping remain. Actual Agents/GUI/argument approval/secret isolation/config and version rollback are unqualified."
     },
     {
       "candidate": "Obot 0.27.0",
@@ -121,6 +142,11 @@
       "candidate": "ToolHive / Docker MCP Gateway / MCPM / Unla / Vercel skills / OpenSkills",
       "evidence": "User retirement and previous native scope comparison",
       "limits": "ToolHive and Docker Desktop may not be reintroduced; Docker CLI need not require Desktop, but requested GUI route does. MCPM and discovery CLIs are not equivalent GUI managers; Unla's API-to-MCP direction is different"
+    },
+    {
+      "candidate": "ASM (luongnv89/asm), skillfish, Bifrost, agentic-community/mcp-gateway-registry",
+      "evidence": "Supplementary source-discovery review, not runtime qualification",
+      "limits": "ASM/skillfish CLI/TUI are not demonstrated GUI-manager replacements. Model/enterprise gateways can overlap AIGW or require multi-component operation. No installation or superiority claim."
     }
   ],
   "ContextForge_PoC": {
@@ -161,7 +187,11 @@
     "MCPX": "https://github.com/TheLunarCompany/lunar/tree/0b2560610fd8fa44156fb362494d06b998f40167/mcpx",
     "MCPX_linked_doc_effective_URL": "https://help.boomi.com/docs/Atomsphere/AIGateway/aigateway_overview",
     "Skills_Manager": "https://github.com/xingkongliang/skills-manager/tree/06b99d42b590efb62b26071075fbba993211eaa4",
-    "Skills_backup": "https://github.com/jiweiyeah/Skills-Manager/tree/e866b018dd5db3bf72fb90d824a7c12ef352b613"
+    "Skills_backup": "https://github.com/jiweiyeah/Skills-Manager/tree/e866b018dd5db3bf72fb90d824a7c12ef352b613",
+    "Toolport": "https://github.com/btsouth/toolport/tree/19a04ce2ccca4b0fb164c6235872f3f5972f234f",
+    "Toolport_HTTP_limit": "https://github.com/btsouth/toolport/blob/19a04ce2ccca4b0fb164c6235872f3f5972f234f/docs/clients.md#client-access-in-20",
+    "yibie_Skills_Manager": "https://github.com/yibie/skills-manager/tree/505d1ffe2f2364c378063db2ef2813183f948b5d",
+    "CC_Switch_release": "https://github.com/farion1231/cc-switch/blob/cb90a2440d1a771d67f46b65b2e0f2ea5106ce85/docs/release-notes/v4.0.18-en.md"
   },
   "public_custody": {
     "archive": "provenance/capability-admission/management-comparison-20261022-public-results.tar.gz",
@@ -198,7 +228,164 @@
     "scratch_removed": true,
     "execution_note": "Force-delete command was refused before execution; revalidated full custody and zero holders, then native non-force removal of this exact scratch succeeded."
   },
-  "next_action": "One remaining matched qualification for ContextForge and Obot: authenticated GUI/catalog, actual selected original clients, schema update and annotations, gateway parameter/identity controls, current-client withdrawal and restoration, sibling/secret preservation, original recovery and exact cleanup. Stop or select at the closed boundary; do not repeat passing SDK cases or add candidates without a material gap.",
+  "next_action": "Root next qualifies original Toolport GUI/catalog and one permitted actual Agent stdio connection with complete results, identity/argument approval, management-secret isolation, changed schema/annotations, connected withdrawal/refusal/restoration, exact config preservation and native upgrade/rollback. Use the same requirements for ContextForge backup. Fleet retains Hermes/Brew ownership. Do not rerun accepted public transport cases, launch a colliding Skills manager, add a permanent controller or promote before required boundaries pass.",
   "production_changes": false,
-  "whole_goal_complete": false
+  "whole_goal_complete": false,
+  "decision_correction": {
+    "preimage": {
+      "commit": "58c66545dc51571c70380139f1ec64f8b39d791b",
+      "path": "provenance/capability-admission/management-comparison-20261022.json"
+    },
+    "reason": "The prior comparison omitted Toolport and yibie/skills-manager, treated deployment counts as active requirements, and ranked ContextForge against an unexecuted Obot candidate. Those comparisons did not prove superiority.",
+    "unchanged_requirements": "Complete official Skills, one physical library and deployment owner, real GUI/marketplaces, useful actual-consumer outcomes, effective permission/withdrawal/restoration, minimal native maintenance and full recovery.",
+    "not_an_optimality_proof": "Native public/synthetic tests are decisive mechanism evidence, not configured-agent takeover, authenticated GUI, complete lifetime burden or model-benefit measurements.",
+    "document_kind": "Descriptive comparison and current decision; historical acceptance retained by immutable predecessor and complete public originals. Audience: workstation owner and native maintainers. Purpose: choose the next admitted management solution, not rewrite requirements or certify global optimality."
+  },
+  "solution_comparisons": [
+    {
+      "solution": "CC Switch alone for Skills and MCP",
+      "advantage": "One GUI and real complete central Skills acquisition/update/backup plus MCP config matrix; it must not be dismissed as only a provider switcher.",
+      "decisive_limits": [
+        "Skills manuals lack native columns for ten recorded consumer classes; latest4.0.18 adds Antigravity CLI but does not establish the missing selected classes.",
+        "MCP matrix changes the next CLI start; same-current-caller refusal is not a documented outcome.",
+        "MCP templates are not proved equivalent to the required full professional runtime/catalog.",
+        "Default private central store avoids the shared-root toggle limitation; choosing ~/.agents/skills loses some per-client switches.",
+        "Schema20-to21 rollback needs the original DB backup, not only the old App."
+      ],
+      "verdict": "Strong simplified subset option, not qualified full-workstation takeover. Do not reduce the user outcome or remove choices to make it win.",
+      "actual_cost": "No end-to-end operator/resource cost measurement; no added manager daemon if used only as config editor, but each client still owns server execution.",
+      "evidence_scope": "Complete fixed official Skills/MCP manuals and current release notes; current App-file4.0.18, no matched takeover PoC."
+    },
+    {
+      "solution": "Current Skills Manager plus Toolport for MCP",
+      "advantage": "Keeps accepted source IDs/physical library/full packages and custom-consumer choices. Toolport is a native local-first GUI/catalog gateway with original notarized Mac release, broad client adapters, Keychain and live stdio tool scopes.",
+      "decisive_limits": [
+        "Toolport Skills inventory/toggles are not a proved acquisition/update owner; keep those controls with Manager to avoid overlapping writes.",
+        "HTTP tool-granular profiles are explicitly unsupported even though server scopes and token revocation work.",
+        "Default result budget49152 can shape results; original budget0 fully returns78116 bytes in the isolated HTTP test.",
+        "GUI/catalog, actual Agent integration, argument approval, secret isolation and exact config/upgrade recovery remain unproved."
+      ],
+      "verdict": "Preferred next desktop MCP qualification solution; production adoption remains pilot-only, not an optimality claim.",
+      "actual_cost": "Would add one shared host daemon and client stdio adapters; original scope trial observed native daemon idle clean exit. End-to-end memory/latency/operator cost unknown.",
+      "evidence_scope": "Complete fixed docs; signed original Mac gateway HTTP12cases with11passes and one documented limitation; stdio5semantic cases pass from saved complete originals."
+    },
+    {
+      "solution": "Current Skills Manager plus ContextForge for MCP",
+      "advantage": "Keeps the accepted Skills owner; strong scoped-token/RBAC mechanism and same-connection disabled/revoked/restored calls were actually observed through original SDK.",
+      "decisive_limits": [
+        "Authenticated GUI, actual Agents, argument policy, management-secret isolation, schema updates and cross-version rollback remain unproved.",
+        "Official catalog must be supplied with wheel installation; first wheel-only catalog was empty.",
+        "Registration SSRF policy correctly refused loopback until an isolated test-only supported configuration permitted it; not a production permission relaxation."
+      ],
+      "verdict": "MCP qualification backup; prefer it when the actual workload requires broader HTTP identity/RBAC and it passes the full same-contract journey.",
+      "actual_cost": "A Python3.12 service and data/auth/catalog maintenance, not mandatory Kubernetes. Actual lifetime cost/resource advantage over Toolport unmeasured.",
+      "evidence_scope": "Original wheel/runtime and official SDK lifecycle PoC; GUI reached Sign In only."
+    },
+    {
+      "solution": "Obot as a unified MCP/Skills service",
+      "advantage": "Real unified registries, OAuth, scoped permissions, filters and sandboxed hosting; a credible combined alternative rather than an ignored enterprise label.",
+      "decisive_limits": [
+        "No matched original runtime/GUI/withdrawal/recovery PoC.",
+        "Registry grant removal stops future discovery, not installed local Skill copies.",
+        "Bootstrap target support does not establish retained workstation-wide selected projections."
+      ],
+      "verdict": "Retain source-qualified enterprise/shared-service alternative; not current desktop primary or ready failover.",
+      "actual_cost": "Documented hosted-server evaluation includes container runtime/socket and persistent service state; not claimed universally mandatory. No matched cost measurement.",
+      "evidence_scope": "Complete fixed original source documentation only."
+    },
+    {
+      "solution": "Replace Skills Manager with yibie/skills-manager2.0.0, keep a separate MCP owner",
+      "advantage": "Native SwiftUI local-first GUI, complete direct GitHub acquisition, stableIDs, Collections/Mount, provider ownership and recoverable takeover; official release guide states notarized universal App.",
+      "decisive_limits": [
+        "Scanning support is broader than installation-target support; the official registry does not list Hermes.",
+        "Discover auto-update detection remains an unchecked roadmap item in the fixed README.",
+        "Uses some ~/.skills-manager state paths also used by the incumbent; no isolated coexistence or same-ID takeover is qualified.",
+        "No matched native source-update/selected-consumer/withdrawal/recovery PoC here."
+      ],
+      "verdict": "Meaningful missed Skills candidate, not ready backup or replacement on source claims alone.",
+      "actual_cost": "NativeApp/TUI and provider/library takeover; migration and operational burden unmeasured.",
+      "evidence_scope": "Complete fixedREADME and2.0 upgrade/rollback guide; publisher trust claim, not locally validated App."
+    }
+  ],
+  "Toolport_PoC": {
+    "release": "2.3.0",
+    "commit": "19a04ce2ccca4b0fb164c6235872f3f5972f234f",
+    "release_tar_sha256": "6a40cf35a87580b2b6b0507fca8334ea3453782a6a30103920b2e418582d7196",
+    "license": "MIT",
+    "trust": "Original App codesign deep/strict and Gatekeeper notarization exit 0; Team ID V4YZPC7T6G; source tag unsigned. No quarantine bypass or vendor edits.",
+    "runtime": "Original Mac gateway and official filesystem 2.0.0 installed locally with ignore-scripts after lock scan; public fixtures/synthetic bearers only, clean child env, Safety ask, Code Mode false, result budget 0. Not actual Codex/Claude/Hermes or GUI.",
+    "HTTP": {
+      "original_result": "toolport-runtime-results.json",
+      "checks": 12,
+      "passes": 11,
+      "observed_passes": [
+        "Unauthenticated 401",
+        "Two readers initialize and read the complete 78,116-byte v1 body",
+        "Same-connection server disabledTool refusal",
+        "Complete restoration and supporting-file v2",
+        "Bearer A revoked with 401 while B continues"
+      ],
+      "observed_unmet_requirement": "Profile toolScope fs=[] does not refuse HTTP read on the same session; registry reload observed.",
+      "cause": "Explicit official docs/clients.md: named access sets narrow HTTP servers; tool restrictions apply to stdio. Documented limitation, not a claimed security vulnerability. Restrict eligible transport instead of declaring full pass."
+    },
+    "stdio": {
+      "original_result": "stdio-scope-results.json",
+      "assessment": "stdio-scope-assessment.json",
+      "semantic_checks": 5,
+      "passes": 5,
+      "observed": "Only selected downstream read tool listed alongside native helpers; full text and structuredContent equal fixture; same-session empty tool scope isError=true; restoration full read and native change notifications.",
+      "caller_errors": "Original assertions mistakenly rejected native helpers and added provenance _meta; original false checks retained. Saved complete events reassessed without rerun or outcome amendment."
+    },
+    "supply_scan": {
+      "cataloged_packages": 979,
+      "npm": 202,
+      "rust": 777,
+      "matching_advisory": "glib 0.18.5 / GHSA-wrw7-89jp-8q8g / RUSTSEC-2024-0429, Medium, fixed 0.20.0",
+      "scope": "Official Linux GTK stack; Mac compiled impact not fully established. No match does not prove safe; wrong-filename zero-package first scan invalid; filesystem npm audit timed out."
+    },
+    "not_proved": [
+      "GUI/catalog",
+      "Actual selected Agent/model integration",
+      "Real credential-store access and management-secret isolation",
+      "Destructive argument approval",
+      "Client config preservation and exact disconnect/rollback",
+      "Cross-version upgrade/rollback",
+      "End-to-end resource/operator burden or model savings"
+    ],
+    "no_vendor_patch": true,
+    "no_global_install": true
+  },
+  "scope_delta_custody": {
+    "archive": "provenance/capability-admission/management-required-scope-20261022-public-results.tar.gz",
+    "bytes": 574122,
+    "sha256": "1711d1f697276836acc8dd63f2b9bb5d32f277686f23c0666b460bc23ca7c56a",
+    "members": 42,
+    "complete_member_byte_readback": true,
+    "consumer": "Current management selection, native qualification and public failure/recovery witnesses",
+    "exit_condition": "Preserve until successor qualification retains complete original inputs/results/failures through the same durable evidence owner.",
+    "excluded": "Official App/download/cache/node_modules and all synthetic auth registries, secret/rendezvous/native private state; release is reacquirable by exact URL/digest.",
+    "predecessor_custody": "Existing ContextForge archive unchanged; do not copy earlier history."
+  },
+  "scope_delta_cleanup": {
+    "scratch": "/Users/yheng/projects/personal-agent-skills/build/evidence/management-required-scope-20261022-7dqe6u15",
+    "original_HTTP_gateway_exit": -15,
+    "original_stdio_adapter_exit": -15,
+    "original_owned_PIDs": [
+      65972,
+      14282,
+      14283,
+      14284
+    ],
+    "open_scratch_holders": 0,
+    "old_HTTP_listener_present": false,
+    "old_HTTP_port_rebindable": true,
+    "stdio_daemon_exit": "Original native daemon.log records clean exit after its own idle lifetime; no unknown process killed.",
+    "earlier_port_released_false": "Immediate bind check was inconclusive; current listener absence and SO_REUSEADDR bind prove release.",
+    "removed": true,
+    "removed_at_utc": "2026-10-22T05:43:09.484614+00:00",
+    "method": "Native rm -r of the exact zero-holder, owned released stage; no force, no globs or other target.",
+    "disposable_entries": 1727,
+    "foreign_entries": 0,
+    "public_custody_verified_before_removal": true
+  }
 }
