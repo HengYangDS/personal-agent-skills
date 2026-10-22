@@ -27,7 +27,7 @@ refuses destructive writes when no approval broker is available. Those scopes
 are closed, not real Keychain isolation or human GUI consent. HTTP tool-granular
 scopes remain explicitly unsupported. ContextForge's original isolated login,
 135-entry/44-category registry, Canva detail and terminal no-match search now
-pass. Actual selected-client use, approved argument consent, real-secret
+pass. Actual selected-client use, human Agent/UI consent, real-secret
 boundaries and configuration/version recovery remain unproved. Toolport's
 GUI/catalog remains unqualified; its desktop ranking is a trial priority,
 not established superiority.
@@ -42,6 +42,18 @@ originals and exact cleanup are in `contextforge_GUI_delta`; no earlier result
 was replayed or erased. The original Manager's exact-root status invocation
 exceeded its fifteen-second deadline; that result is not a returned inventory
 or a reliability estimate. The incumbent remains subject to the same criteria.
+
+The new original Toolport modern-protocol journey accepts nine semantic cases:
+full reads, exact-argument approval without an early write, allowed/declined
+writes, changed-argument rejection, pending-approval withdrawal, restoration
+and outside-root refusal with the foreign sibling unchanged. Three overly strict
+caller assertions were corrected from the unchanged full events; no runtime
+case was replayed. This is synthetic-client protocol acceptance, not an actual
+Agent or GUI consent claim. `TOOLPORT_DATA_DIR` does not isolate Keychain:
+desktop startup still considers the reserved team token for native migration.
+No desktop or secret read was attempted. The new originals, six additional
+fixed-source reviews and exact process cleanup are bound by the comparison's
+`modern_consent_delta`; the preceding complete checkpoint is signed `20de10cf`.
 
 ### Accepted work to reuse
 
@@ -1976,6 +1988,9 @@ Version observations are dated; selected alternatives are not ready failover.
 The user's latest correction remains valid: the current record does not prove
 the optimal full solution. The decisive deficits are equal native lifecycle
 evidence and measured maintenance cost, not merely a longer candidate list.
+The new bounded original consent journey closes its protocol gap, while six
+additional fixed-source reviews widen discovery without pretending source
+claims or unexecuted alternatives are tested winners.
 
 | Role                               | Choice                                                                                            | Decision and remaining acceptance                                                                                                                                                                                                                       |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1983,10 +1998,26 @@ evidence and measured maintenance cost, not merely a longer candidate list.
 | Skills conditional broad backup    | [jiweiyeah/Skills-Manager 2.2.0](https://github.com/jiweiyeah/Skills-Manager/releases/tag/v2.2.0) | Original local-link/full-read/withdrawal pilot exists. Supported trust, broad adoption, source/update and selection takeover remain unqualified; not ready failover.                                                                                    |
 | Simplified combined alternative    | [CC Switch 4.0.18](https://github.com/farion1231/cc-switch/releases/tag/v4.0.18)                  | Real complete central Skills, Git/skills.sh discovery, whole-package hash updates and backup plus MCP configuration matrices. Full selected-client coverage and same-connected-caller MCP refusal are not delivered by the documented path.             |
 | MCP current operating owners       | Original MCPorter and service/client owners                                                       | Preserve accepted existing services. The requested unified GUI/catalog and complete live governance remain unfinished.                                                                                                                                  |
-| MCP next desktop qualification     | [Toolport 2.3.0](https://github.com/btsouth/toolport/releases/tag/v2.3.0)                         | Original notarized Mac gateway; public stdio scope/refusal/restoration and one actual Claude Code task pass. GUI/catalog, production client lifecycle, argument approval, secrets and config/version recovery remain unproved.                          |
+| MCP next desktop qualification     | [Toolport 2.3.0](https://github.com/btsouth/toolport/releases/tag/v2.3.0)                         | Original notarized Mac gateway; public stdio scope/refusal/restoration, synthetic modern exact-argument consent and one actual Claude Code read pass. GUI/catalog, actual Agent consent, secrets and config/version recovery remain unproved.           |
 | MCP qualification backup           | [ContextForge 1.1.0](https://github.com/IBM/mcp-context-forge/releases/tag/v1.1.0)                | Original SDK connected lifecycle and authenticated isolated GUI/catalog pass. Broader HTTP identity/RBAC is relevant; actual selected clients, changed descriptors, consent, secrets and recovery remain unproved.                                      |
 | Unified shared-service alternative | [Obot 0.27.0](https://github.com/obot-platform/obot/releases/tag/v0.27.0)                         | Credible MCP/Skills registries, OAuth and hosting. Source-only comparison cannot rank runtime or lifetime cost; registry withdrawal does not remove installed Skill copies.                                                                             |
 | Native Skills alternative          | [yibie/skills-manager 2.0.0](https://github.com/yibie/skills-manager/releases/tag/v2.0.0)         | Complete GitHub acquisition, durable IDs, Collections/Mount and provider recovery. Scan support is not installation support, Hermes is absent from its registry, auto-update detection remains roadmap, and takeover/state-path isolation are untested. |
+
+The [new public source review](capability-admission/management-comparison-20261022.json#modern_consent_delta)
+also distinguishes six previously omitted candidates. Rito-w's manager offers
+aggregated markets and custom IDEs, but its reviewed source states unsigned
+Mac distribution and unresolved licensing. tddworks' native manager covers
+Claude/Codex; Zuna's latest official assets cover Windows/Linux, with Mac still
+in preparation. Skills-ContextManager is a different MCP-mediated dynamic
+loading architecture, not accepted native projection. MCPHub-desktop is a
+genuine desktop variant, separate from the evaluated MCPHub server, but its
+latest official packaged release is Windows-only. Archestra has a stable
+combined MCP/Skills platform and remains a shared-service challenger beside
+Obot; its documented socket/persistent-state and AGPL/enterprise boundaries
+need scoped acceptance. These are source-qualified limitations, not runtime
+failures or proof that no other distributions exist. Full fixed commits/blobs,
+release metadata and search failures are retained; no vendor build, trust
+bypass, new manager or production configuration was introduced.
 
 The comparison covers complete solutions, not feature totals. CC Switch alone
 can reduce management surfaces for a consciously selected supported-client set.
