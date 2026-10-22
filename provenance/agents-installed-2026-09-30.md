@@ -112,8 +112,17 @@ the matching JSON `/next_actions/3`. All eight outcomes and writers remain activ
   7,527 passes and three skips. Native risk acceptance covers the remaining
   dependency findings; the audit is not clean. The retained offline macOS
   package matches every sealed file, permission and link in its manifest.
-  Actual DDWG consumption, retained-state upgrade, interruption recovery,
-  live-consumer uninstall, shared CI/history and formal migration remain unproved.
+  [The actual DDWG installed cutover and adverse inputs](agents-installed-2026-09-30.json#native_20261023_DDWG_installed_text_license_and_ETHOS_native_landing_acceptance)
+  now pass: four family worktrees use the selected supply, all eleven post-cutover
+  host checks pass, six malformed carriers are refused before writes, and the
+  package-free MIT reader accepts the real holder while refusing a placeholder
+  and altered grant. Input/index preservation and exact license restoration
+  are verified. ETHOS local accepted refs and all six hook bindings also match
+  the native effects. Complete originals and the first caller-fixture failure
+  remain in native custody. These are host/installed-reader and local-landing
+  results, not public publication or full semantic/platform acceptance.
+  Retained-state upgrade, interruption recovery, live-consumer uninstall,
+  shared CI/history, paired retirement and formal migration remain unproved.
 
 ### Next operations and completion evidence
 
@@ -1026,6 +1035,29 @@ cache reset, healthy-daemon stop, REA enablement, unchanged trial or App restart
 is authorized by this summary.
 
 ### One native task-artifact completion contract
+
+[Actual installed text/license and local supplier landing](agents-installed-2026-09-30.json#native_20261023_DDWG_installed_text_license_and_ETHOS_native_landing_acceptance)
+advance the existing acceptance without replaying tests. DDWG selected runtime
+`f777c143`, exact source `e3813cc59`, tree `f0c7c1c` and wheel `faba4836`
+match the native installation and four checked family worktrees. Original
+before/after host results both have eleven passing checks and no repository
+proof. The installed SDK's six invalid carriers are refused without changing
+files/index; real Unicode and package-free MIT pass, both license adverse cases
+refuse, and the original LICENSE is restored exactly. Its first incorrect-holder
+fixture remains preserved. All 39 original evidence rows match 29 unique native
+custody objects, including failed streams, with full bytes and restrictive modes;
+the two exact fixtures and their processes are absent.
+
+ETHOS `dev`, `main` and `candidate/dev` equal the accepted source. Both original
+Git-ref effects and the terminal member read back exactly through native queries;
+all six current hook bindings match. The 16-member terminal custody archive
+preserves complete proof, events, landing/install originals and their manifest.
+Two reported superseded generations are absent, while retained and unproved
+generations stay intact. This is local source landing, not public delivery.
+The existing DDWG writer and independent quality verifier own paired retirement,
+its diff/evidence and native sync/archive. Root does not duplicate that work.
+History, shared CI/executor, non-host/full-floor and lifecycle commitments remain
+open; accepted source proof and installed-reader cases are not repeated actions.
 
 [The single VERSION-carrier acceptance](agents-installed-2026-09-30.json#native_20261022_DDWG_single_VERSION_carrier_and_exact_custody_acceptance)
 qualifies DDWG signed `e1be7242` only: the charter links to `VERSION`, and
