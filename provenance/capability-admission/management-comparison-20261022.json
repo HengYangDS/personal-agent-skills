@@ -1,0 +1,204 @@
+{
+  "observed_at_utc": "2026-10-22T01:59:48Z",
+  "decision_owner": "provenance/agents-installed-2026-09-30.md#current-choices-and-reasons",
+  "claim": "Best-supported workstation choice among the compared candidates, not proven global optimality or production takeover.",
+  "contract": "Existing outcome, hard-requirement and matched-lifecycle contract; failed hard requirements cannot be offset by feature counts. Unknown is not failure and does not qualify exposure.",
+  "predecessor": {
+    "commit": "d3e511cdeb1da6ef9b7190f9668b7783f9b4d499",
+    "path": "provenance/agents-installed-2026-09-30.md",
+    "sections": [
+      "current-choices-and-reasons",
+      "complete-mcp-results-consent-and-lifecycle"
+    ]
+  },
+  "native_catalog": {
+    "CLI": "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+    "version": "1.42.2",
+    "physical_library": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+    "packages": 262,
+    "source_types": {
+      "git": 251,
+      "import": 6,
+      "local": 4,
+      "skillssh": 1
+    },
+    "deployed_consumers": 16,
+    "deployment_pairs": 585,
+    "scope": "Original current metadata, not running-client acceptance. An earlier handoff's 586 total was incorrect; the current native list yields 585.",
+    "CC_Switch_unsupported_selections": {
+      "cursor": 52,
+      "github_copilot": 51,
+      "omp_agent": 10,
+      "jetbrains_codex": 7,
+      "junie": 7,
+      "muse_code": 7,
+      "qoder": 6,
+      "qwen_code": 8,
+      "trae_cn": 7,
+      "workbuddy": 7
+    },
+    "unsupported_pairs": 162
+  },
+  "selections": {
+    "skills_primary": "xingkongliang/skills-manager; preserve the sole installed owner",
+    "skills_backup": "jiweiyeah/Skills-Manager 2.2.0; conditional broad GUI alternative, not ready failover",
+    "skills_strongest_core_subset_alternative": "CC Switch 4.0.18; complete central packages, discovery, hash updates and backup, but ten deployed consumer classes lack native coverage",
+    "MCP_first_qualification_candidate": "IBM ContextForge 1.1.0; pilot only",
+    "MCP_backup_candidate": "Obot 0.27.0; source-qualified only, no matched runtime PoC",
+    "MCP_current_owners": "MCPorter and existing native services/clients; no unified production manager qualified",
+    "MCPHub_previous_backup_superseded": true,
+    "no_ready_failover": true
+  },
+  "decisive_comparisons": [
+    {
+      "candidate": "xingkongliang/skills-manager 1.42.2 installed / 1.43.0 stable",
+      "evidence": "Current native inventory plus pinned full-package, same-ID and actual GUI lifecycle evidence",
+      "fit": "Central complete packages, same-core CLI/GUI, source rebinding, selections and custom consumers",
+      "limits": "Same-path edits can be overwritten; force rebinding is destructive; warm consumer transactions remain native-client duties; 1.43.0 upgrade not qualified"
+    },
+    {
+      "candidate": "CC Switch 4.0.18",
+      "evidence": "Complete fixed official Skills/MCP manuals",
+      "fit": "Real central library and Git/skills.sh discovery, whole-package hash updates, backups, symlink/copy and matrices",
+      "limits": "Ten classes / 162 existing selections have no native Skills column. Shared ~/.agents/skills defeats some per-app switches. MCP toggles apply at next CLI start, not proven same-connection revocation. Independent cc-switch-cli is not the App's same-core CLI"
+    },
+    {
+      "candidate": "jiweiyeah/Skills-Manager 2.2.0",
+      "evidence": "Complete official README and pinned local-link/full-read/withdrawal pilot",
+      "fit": "32 tools, custom paths, central GUI/marketplace and original skm",
+      "limits": "Broad takeover, source-update CLI and repeated-init/UUID/preset migration unqualified. Official README says ad-hoc signed, not Apple-notarized, with cask quarantine removal; no trust bypass authorized"
+    },
+    {
+      "candidate": "SkillKit 1.24.0",
+      "evidence": "Previous fixed-source comparison",
+      "limits": "TUI is not the requested GUI; nested update/withdrawal failure remains historical, not a fresh current-version result"
+    },
+    {
+      "candidate": "HarnessKit 1.14.0 / Hccake skill-deck 1.8.0 / crossoverJie SkillDeck 0.0.28 / tudorturcanu SkillHub",
+      "evidence": "Previous fixed-source comparison",
+      "limits": "Respectively in-place client directories rather than the required physical hub; multi-library/rebinding burden; narrow/trust-unqualified route; SKILL.md-only update incompatible with full-package upkeep"
+    },
+    {
+      "candidate": "ContextForge 1.1.0",
+      "evidence": "Original wheel runtime and official SDK connected lifecycle below",
+      "fit": "GUI/catalog, scoped tokens/RBAC and governed aggregation; native Python 3.12 installation without Kubernetes",
+      "limits": "Authenticated GUI, actual Codex/Claude/Hermes integrations, gateway argument consent, schema-update fidelity, management-secret isolation and upgrade/rollback remain unqualified"
+    },
+    {
+      "candidate": "Obot 0.27.0",
+      "evidence": "Complete fixed README, CLI setup and Skills registry documentation",
+      "fit": "MCP/Skills Git registries, GUI, OAuth, scoped permissions, tool filters and sandboxed hosting; LLM gateway/provider and Sentry are optional",
+      "limits": "No matched runtime/GUI/withdrawal PoC. Skills grants/sources prevent future discovery but do not remove installed copies. Bootstrap targets agents and claude-code do not demonstrate the workstation's 16-consumer projection. Docker socket is in the documented hosted-server evaluation recipe, not asserted mandatory for every deployment"
+    },
+    {
+      "candidate": "MCP Switchboard 1.5.2",
+      "evidence": "Official package/source and isolated lockfile-only audit; not installed",
+      "fit": "Lighter runtime permissions/matrix; default child environment is narrower than MCPHub's reviewed path",
+      "limits": "Original resolution matches drizzle-orm GHSA-gpj5-g38j-94v9; two high audit rows represent one advisory, not two independent vulnerabilities. Templates are not a fully qualified marketplace. No dependency override"
+    },
+    {
+      "candidate": "MCPHub 1.1.8",
+      "evidence": "Fixed official child-environment implementation; earlier 1.1.0 runtime pilot retained",
+      "limits": "Reviewed trusted administrator/ownerless child path inherits process.env; not a claim all paths leaked. Required current isolation and connected takeover remain unqualified"
+    },
+    {
+      "candidate": "MCP Linker 2.8.0",
+      "evidence": "Pinned original CLI/GUI/catalog pilot",
+      "limits": "Basic management free; cross-client sync and Codex tool policy paid. Unique-negative GUI result/exit cause and current-client lifecycle unqualified"
+    },
+    {
+      "candidate": "MCPX",
+      "evidence": "Fixed official repository, README, UI.md, .version and package.json",
+      "fit": "Dynamic aggregation and graphical control plane",
+      "limits": "UI.md labels control plane beta; .version v0.2.9-fix2 conflicts with README v0.2.28-0afe9d8 and no MCPX tag was found in the first 100 repository tags. Linked docs now redirect to Boomi AI Gateway, not the requested versioned OSS guide. Current stable GUI, OSS/paid boundaries, catalog and actual same-client lifecycle unqualified"
+    },
+    {
+      "candidate": "MetaMCP 2.4.22 / MCPMate 0.3.7-beta / MCP Router 0.6.4 / 1MCP 0.39.3",
+      "evidence": "Previous fixed official comparison",
+      "limits": "MetaMCP current stable support/takeover not demonstrated; MCPMate prerelease; MCP Router ended development/security support; 1MCP historical connected withdrawal failed"
+    },
+    {
+      "candidate": "ToolHive / Docker MCP Gateway / MCPM / Unla / Vercel skills / OpenSkills",
+      "evidence": "User retirement and previous native scope comparison",
+      "limits": "ToolHive and Docker Desktop may not be reintroduced; Docker CLI need not require Desktop, but requested GUI route does. MCPM and discovery CLIs are not equivalent GUI managers; Unla's API-to-MCP direction is different"
+    }
+  ],
+  "ContextForge_PoC": {
+    "release": "1.1.0",
+    "commit": "cd7e9256e2ba9c1d1dccf01565041bfd12ceeb1c",
+    "wheel_sha256": "c940c461c96d8401f35706af92d60e31af12bd0028fd4dfc562654853f61fca8",
+    "runtime": "Independent original Python 3.12 venv; 92 exact hashed wheel packages; MCP Python SDK 2.3.0; original translate and official filesystem 2.0.0",
+    "observed_passes": [
+      "Two readers receive complete v1 body",
+      "Caller without tools.execute gets Access denied",
+      "Disabled tool is refused by the same connected caller and listing becomes empty",
+      "Restoration succeeds without reconnect; sibling reader preserved",
+      "Supporting file v2 returned completely",
+      "Revoked reader refused on next connected call; unrevoked sibling still succeeds",
+      "Official catalog API returns 135 entries after same-version catalog supplied"
+    ],
+    "observed_failures": [
+      "Default localhost upstream registration refused HTTP 422 by SSRF protection",
+      "Wheel-only cwd without official catalog returns zero entries"
+    ],
+    "qualified_test_configuration": "SSRF_ALLOW_LOCALHOST=true in isolated loopback-only test, authentication retained; not a production admission decision",
+    "upstream_not_gateway_policy": "Out-of-root path denial comes from official filesystem server; gateway parameter-policy acceptance is unproved",
+    "GUI": "Original background tab reached Sign In only; authenticated details/catalog unproved; no weakened cookie/auth settings; test tab closed",
+    "not_proved": [
+      "Actual configured Agent/model use",
+      "Complete schema/annotation update preservation",
+      "Gateway parameter consent and management-secret isolation",
+      "Authenticated GUI/catalog journey",
+      "Cross-version restoration",
+      "End-to-end latency, operating burden and model savings"
+    ],
+    "caller_errors": "SDK tuple/API/isError access mistakes corrected; not attributed to the product"
+  },
+  "official_source_refs": {
+    "CC_Switch": "https://github.com/farion1231/cc-switch/tree/cb90a2440d1a771d67f46b65b2e0f2ea5106ce85/docs/user-manual/en/3-extensions",
+    "ContextForge": "https://github.com/IBM/mcp-context-forge/tree/cd7e9256e2ba9c1d1dccf01565041bfd12ceeb1c",
+    "Obot": "https://github.com/obot-platform/obot/tree/a6070110d55b67681945f1a34d3f6376f297b0cd",
+    "MCPX": "https://github.com/TheLunarCompany/lunar/tree/0b2560610fd8fa44156fb362494d06b998f40167/mcpx",
+    "MCPX_linked_doc_effective_URL": "https://help.boomi.com/docs/Atomsphere/AIGateway/aigateway_overview",
+    "Skills_Manager": "https://github.com/xingkongliang/skills-manager/tree/06b99d42b590efb62b26071075fbba993211eaa4",
+    "Skills_backup": "https://github.com/jiweiyeah/Skills-Manager/tree/e866b018dd5db3bf72fb90d824a7c12ef352b613"
+  },
+  "public_custody": {
+    "archive": "provenance/capability-admission/management-comparison-20261022-public-results.tar.gz",
+    "bytes": 24035,
+    "sha256": "ffc847b6042ca420ea1cef9068eff15257faeede977fcab3fb11d7e47a1b62ba",
+    "members": [
+      "runtime-results.json",
+      "audit.json",
+      "package-lock.json",
+      "contextforge-osv.json",
+      "contextforge-exact.txt",
+      "official-source-refs.json"
+    ],
+    "complete_member_byte_readback": true,
+    "consumer": "Existing MCP selection and remaining native acceptance",
+    "exit_condition": "Preserve until a superseding qualified selection retains original passes, failures and supply inputs through the same evidence owner",
+    "secret_values_or_auth_stores_in_archive": false,
+    "scan_scope": "92 ContextForge resolved packages had no OSV match; absence of matches is not proof of no vulnerabilities",
+    "native_failed_command_streams": "Original tool records in this conversation; not recopied as another bulky ledger"
+  },
+  "cleanup": {
+    "exact_scratch": "/var/folders/sq/_3r9tn5n579fvx8x1y_r9wfr0000gn/T/mcp-selection-20261022-q3q5d23y",
+    "owned_groups_stopped": [
+      24602,
+      30510
+    ],
+    "ports_released": [
+      18844,
+      18845
+    ],
+    "open_scratch_holders_after_stop": 0,
+    "public_custody_verified_before_removal": true,
+    "synthetic_auth_and_db": "Disposable test-only state; never hashed or exported for custody",
+    "scratch_removed": true,
+    "execution_note": "Force-delete command was refused before execution; revalidated full custody and zero holders, then native non-force removal of this exact scratch succeeded."
+  },
+  "next_action": "One remaining matched qualification for ContextForge and Obot: authenticated GUI/catalog, actual selected original clients, schema update and annotations, gateway parameter/identity controls, current-client withdrawal and restoration, sibling/secret preservation, original recovery and exact cleanup. Stop or select at the closed boundary; do not repeat passing SDK cases or add candidates without a material gap.",
+  "production_changes": false,
+  "whole_goal_complete": false
+}
