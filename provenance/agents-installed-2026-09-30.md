@@ -1070,19 +1070,31 @@ remain preserved; no further host restart is required for the accepted calls.
 removes configuration writing as a RepoWise cutover blocker. Official JSONC
 supports replacing only the selected image argument; the complete preview retains
 all other bytes and fields and reverses exactly. No live edit follows.
-The remaining prerequisite is a supported quiet release of the original App and
-Hermes holders, followed by their original reconnect and rollback. The tested App
-schema has an all-server reload and event-subscription stop, not a selected
-transport stop; Hermes reload immediately rediscovers. This is not resolved by
-another config writer, shared-daemon restart or repeating Linux-copy qualification.
+The later [selected-disable and native-reload qualification](agents-installed-2026-09-30.json#native_20261023_RepoWise_selected_disable_composed_route_acceptance)
+corrects the release premise: a dedicated pause API is unnecessary. Preserve the
+complete original entry, set only RepoWise `enabled=false`, then use the original
+consumer's supported reload/reconcile to exclude it. Hermes' native flag write
+alone does not disconnect; reconciliation must settle pending connects and shut
+down stale entries. Codex reload covers all live threads with their per-session
+layers preserved; old model-step bindings may retain connections until release.
+Neither reload acknowledgement nor consumer-view release proves old-holder exit
+or retirement of MCPorter's pooled transport. Restore the exact original
+enabled-or-absent flag and obtain the original full useful connected result.
+The existing Fleet/Hermes writer has one bounded reversible transaction request;
+effective loaded control, actual refusal/restoration and production cutover remain
+unaccepted. No config-only experiment, shared restart or repeated Linux-copy test
+substitutes for that transaction.
 Root verifies the native plan, all nine original commitments, 452 public schema
 payloads and exact scratch absence. The native archive also contains 455 macOS
 AppleDouble provenance records; they are metadata, not missing or extra schemas.
 At the owner's observation there are fifteen bridges, not the prior fourteen;
 that dated count is not a refreshed current inventory or exact chat attribution.
 Production cutover, live rollback and original-consumer use remain unaccepted.
-The existing lifecycle/window owners supply the effective original release and
-reconnect entrance before Fleet's source/database/image maintenance batch.
+The existing lifecycle/window owners must prove actual original-holder quiet and
+exact restoration before Fleet's source/database/image maintenance batch. The
+read-only composed-route receipt preserves all nine original commitments; Root
+verified its full bytes/mode and exact embedded predecessor reconstruction, not
+private configuration bodies or a live production transition.
 
 Fleet owns actual Hermes RepoWise work and warm lifecycle; the existing MCP
 task alone owns admitted REA/Codebase lifecycle, MEMORY owns Semantica.
@@ -2398,9 +2410,10 @@ service, selected package or credential store was changed.
 
 The finite **Magpie** startup/migration gate is closed for this versioned
 decision. Production takeover is deferred: the original status command
-changes a synthetic legacy model-provider field and latest stable 0.1.1323
-retains the reviewed boundary sources. No safe Library-only route or exact
-native migration is qualified. Reopen only for a relevant supported change;
+changes a synthetic legacy model-provider field. The latest reviewed stable
+0.1.1325 retains twenty-two reviewed boundary blobs; only gateway prose changed.
+Its binary/GUI are untested. No safe Library-only route or exact native migration
+is qualified. Reopen only for a relevant supported change;
 do not repeat the fifteen accepted checks or failed Hermes runtime attempts.
 Manager stays operating; Magpie is the selected alternative, not ready failover.
 

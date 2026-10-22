@@ -151,7 +151,7 @@ Toolport 2.3.0 is the selected separate MCP runtime/GUI candidate, not a product
 
 ### Magpie
 
-The selected consolidated alternative is [yetone/magpie](https://github.com/yetone/magpie), not only a model gateway. Its complete Skills sources, Git updates, Agent selections, native backup and web MCP Registry passed fifteen original public fixture checks on 0.1.1322. Production takeover is deferred: even `magpie library` changed a synthetic legacy model-provider field, and GUI/web startup includes model/session maintenance. Latest stable 0.1.1323 retains all twenty-three reviewed boundary blobs; its binary was not tested. No production configuration was changed.
+The selected consolidated alternative is [yetone/magpie](https://github.com/yetone/magpie), not only a model gateway. Its complete Skills sources, Git updates, Agent selections, native backup and web MCP Registry passed fifteen original public fixture checks on 0.1.1322. Production takeover is deferred: even `magpie library` changed a synthetic legacy model-provider field, and GUI/web startup includes model/session maintenance. The latest reviewed stable release, 0.1.1325, retains twenty-two of the twenty-three reviewed boundary blobs; only gateway prose changed. Its binary and GUI were not tested. No production configuration was changed.
 
 Keep Skills Manager as the sole operating Skills owner. Magpie's name/source schema and visual groups do not establish lossless migration of the current IDs, tags, aliases and native policies. The incumbent has one empty Default preset, so do not invent a nonempty preset-migration requirement. Reopen only after a supported safe Library-only boundary and exact source/selection/consumer recovery qualify; do not create a wrapper or another live library.
 
