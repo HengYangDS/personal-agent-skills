@@ -838,8 +838,14 @@
         18857
       ],
       "open_stage_holders": 0,
-      "current_consumer": "Public custody complete;retain exact stage only until signed full remote archive readback",
-      "exit_condition": "Signed complete remote custody,zero holders,and exact disposable inventory;preserve publication sibling and other writers"
+      "current_consumer": "Stage consumer released after signed complete remote custody and zero-holder checks; remaining acceptance uses immutable public archive/source manifests",
+      "exit_condition": "Signed complete remote custody,zero holders,and exact disposable inventory;preserve publication sibling and other writers",
+      "scratch_removed": true,
+      "verified_at_utc": "2026-10-22T14:43:17.163005+00:00",
+      "public_custody_commit": "586a7bb92ab6fb25eb25b1a633a391fa32ec4e21",
+      "remote_custody_readback": "GitHub main and signature verified; all four changed tree modes and complete blob bytes equal local; archive44members fully read and matched43payloads plus manifest before exact removal",
+      "preserved_sibling": "build/evidence/native-official-import-replacement-20261014-publication.json",
+      "removal": "Native rm -r of the exact owned path, no force or glob; no-follow inventory8590entries/4links, no foreign sibling or production state touched"
     },
     "production_changes": false,
     "whole_goal_complete": false
