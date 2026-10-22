@@ -635,6 +635,24 @@ Six-cue player display and styling remain unproved; no player, foreground window
 model call or new renderer was started. The complete export and failed caller
 controls remain in its linked archive.
 
+[The native burned-caption derivative](agents-installed-2026-09-30.json#native_20261023_OpenMontage_burned_caption_task_and_native_closeout_acceptance)
+delivers a new self-contained 1920x1080, 30-fps MP4 with all six explanatory
+sentences rendered into the picture. Root independently reviews the six actual
+compositor midpoint images: each complete caption is readable below the terminal,
+without covering commands. All 1,260 video frames decode; the picture is exactly
+42 seconds, while the original silent AAC padding extends the container to 42.048
+seconds. Exact cue text/timing and original cuts are preserved. Original native
+artifact and compose/publish checkpoint schemas pass; the earlier checkpoints
+and all three prior publication entries remain. Only five of 61 original project
+objects change through the native artifact/checkpoint owner; other original
+bodies, links, modes and owners retain their identity. Six disposable decoded
+PNGs are absent and the owned render group is terminal.
+This accepts the original Remotion 4.0.484 compositor and bounded local export,
+not the separately installed 4.0.536 Skill's runtime, IINA optional-subtitle
+placement, continuous human viewing, narration, real capture or artistic approval.
+Reuse the delivered movie; preserve the original player hold and all eight
+outcomes. No new renderer, model request, vendor modification or Root stage follows.
+
 The original Codex catalog qualification retains all described entries and
 measured description truncation without shortened publisher bodies.
 Claude's fresh described catalog is owner-reported; its later budget remains
