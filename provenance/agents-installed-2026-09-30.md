@@ -663,6 +663,27 @@ The newly accepted
 completely reads one Skill, runs one native command and returns a truthful final.
 It is explicit routed use, not global triggering reliability.
 
+[Original OMP prompt and complete-reader acceptance](agents-installed-2026-09-30.json#native_20261023_OMP_original_catalog_complete_read_acceptance)
+now closes its no-model default-profile assembly boundary on official Brew
+18.12.6. Root verifies all three complete original receipts, current native
+binary/recipe identities, fifteen normalized rule paragraphs and complete RTK
+import. The native read-enabled catalog includes all nine selected model-visible
+Skills; `i-have-adhd` is correctly omitted under its manual-only constraint.
+Its explicit native read returns all 7,201 bytes, while `codebase-design` returns
+all 6,446 bytes; both equal the actual physical central sources. All twelve
+public instruction/Skill bodies, literal links and recorded lstat modes remain
+equal, and both exact owned reader PIDs are absent. A link's mode is not its
+target's mode; no permission change was needed.
+
+The original processes exit normally without inference. Native initialization
+still connects configured Agent Memory and changes DB/cache metadata despite
+`--no-session`; store-value preservation is unproved. Cloud projection, model
+use, natural triggering, warm withdrawal/restoration and retained-store rollback
+remain unfinished. Keep the paused local model and existing configuration intact.
+False catalog assertions and two Root parsing/link-mode assertions remain caller
+evidence, not product defects. No native trial, source update or private-store
+read is repeated by Root.
+
 [Retained Hermes navigation and continuation](agents-installed-2026-09-30.json#native_20261021_Hermes_retained_navigation_continuation_acceptance)
 now accepts the original runtime owner's exact away/back journey on session
 `20261014_034809_b91d65`, followed by one no-tool answer referring to its earlier
@@ -1080,10 +1101,12 @@ layers preserved; old model-step bindings may retain connections until release.
 Neither reload acknowledgement nor consumer-view release proves old-holder exit
 or retirement of MCPorter's pooled transport. Restore the exact original
 enabled-or-absent flag and obtain the original full useful connected result.
-The existing Fleet/Hermes writer has one bounded reversible transaction request;
-effective loaded control, actual refusal/restoration and production cutover remain
-unaccepted. No config-only experiment, shared restart or repeated Linux-copy test
-substitutes for that transaction.
+The existing Fleet/Hermes writer has acknowledged the bounded request and
+confirmed that the supported control of the original authorized window is still
+unavailable. No flag-only write or unchanged GUI retry occurred. Effective loaded
+control, actual refusal/restoration and production cutover remain unaccepted.
+Resume only when that original entrance is effective; a config-only experiment,
+shared restart or repeated Linux-copy test does not substitute for the transaction.
 Root verifies the native plan, all nine original commitments, 452 public schema
 payloads and exact scratch absence. The native archive also contains 455 macOS
 AppleDouble provenance records; they are metadata, not missing or extra schemas.
