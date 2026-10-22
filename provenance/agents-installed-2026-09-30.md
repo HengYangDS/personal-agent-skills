@@ -1020,6 +1020,26 @@ is authorized by this summary.
 
 ### One native task-artifact completion contract
 
+[The single VERSION-carrier acceptance](agents-installed-2026-09-30.json#native_20261022_DDWG_single_VERSION_carrier_and_exact_custody_acceptance)
+qualifies DDWG signed `e1be7242` only: the charter links to `VERSION`, and
+the duplicate edition parser and fixture literals are retired. Root verifies
+all nine changed blobs/modes, complete native member readback and retained
+RED/GREEN originals. The original suite has 29 passing tests; all eight
+exact-HEAD host gates pass, not six as the handoff summary stated. All 47
+temporary evidence copies are absent; their 32 unique native originals match
+full bytes, sizes and `0600`. The seven terminal control files stay with DDWG.
+No source, test, installation or deletion is repeated by Root.
+
+Two declarations remain unresolved at that commit: `CONTRIBUTING.md` still
+requires aligning the charter version, and the publication spec still names
+charter as a selected release-source input after its reader/test removal.
+The existing DDWG writer owns both follow-ups under `2.46.2`; Root has delivered
+the exact source locations. Retained tests do not authorize weakening that
+requirement. Installed MIT/history/text/lifetime/CI/full-floor migration,
+formal landing, remote publication and department adoption remain unproved.
+The preceding action is preserved at signed `ba53c97c`, the matching JSON
+`/next_actions/4`; the other seven actions remain unchanged.
+
 [The original-consumer evidence transport closure](agents-installed-2026-09-30.json#native_20261022_DDWG_original_consumer_transport_and_exact_closeout_acceptance)
 replaces one 14,651,103-byte selected member with its 7,525-byte successor.
 Root verifies the complete original, six stdout streams, exact payload reconstruction
