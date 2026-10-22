@@ -1,0 +1,321 @@
+{
+  "record_type": "Complete official OMH core packages with unchanged publisher root notice",
+  "publisher": {
+    "repo": "https://github.com/rlaope/oh-my-hermes",
+    "tag": "v4.0.1",
+    "commit": "7ceaf060795b4ca24cd51215dfff79d1b641dc33",
+    "tree": "6e2d75b2ef940d51462816e774e65970c11dcca6"
+  },
+  "package_names": [
+    "omh-agent-ops-review",
+    "omh-buzz",
+    "omh-cancel",
+    "omh-doctor",
+    "omh-executor-runtime-readiness",
+    "omh-gateway-intent-card",
+    "omh-ops-observability-card",
+    "omh-plan",
+    "omh-routing",
+    "omh-skill"
+  ],
+  "reason_for_maintained_distribution": "All ten official standalone subdirectories lack a package-local notice; original Skills Manager copies only the selected directory. Keep original MIT notice alongside unchanged complete publisher content so native updates preserve portable notice custody. No alternate generator, runtime, controller or vendor behavior patch.",
+  "publisher_content": [
+    {
+      "path": "skills/omh-agent-ops-review/SKILL.md",
+      "git_blob": "3894f70958ad6cbc5a55ef2b6422369f15a56bbb",
+      "bytes": 7821,
+      "sha256": "e4b75aeb9801a16acf95ffb36b45c169bb3106638f0e4f89a6a3432c3f1c2e90",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-agent-ops-review/references/instrumentation-ladder.md",
+      "git_blob": "1a5a0189ceb05df43b8e9aed49e8d23a139e5cf2",
+      "bytes": 3615,
+      "sha256": "d9dab70027ab489a122df7e5814e9580e6bc1cc1899fa70da680ef54bfd65291",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-buzz/SKILL.md",
+      "git_blob": "06746475569810220ecb195fc7a9084f0cafa068",
+      "bytes": 8068,
+      "sha256": "93115bce99b1e659d46104eede7b95a572814ba298bb132657711bcb2c75c858",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-buzz/references/media.md",
+      "git_blob": "635096d6cad6752fadf2e1087ea3e21718a0527d",
+      "bytes": 2571,
+      "sha256": "1ff204a5b3af778a3ceac191fee9c50ee3c75f0b121a25a0e77ff2558522698c",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-buzz/references/self-host.md",
+      "git_blob": "762c1dc80443dbb227fde99a8670312e90132b46",
+      "bytes": 1835,
+      "sha256": "d506e144000563805d1cf14daedfccab5a36520fd7dc8469aaf13bf79627df58",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-buzz/references/setup.md",
+      "git_blob": "9c8972f1202925deb871f6ae459e21dcab27fb6d",
+      "bytes": 2967,
+      "sha256": "8e9df8bf368176a94c09f032a2f05acc667b6b5e05fc1456319e3a6fe05a6aaf",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-cancel/SKILL.md",
+      "git_blob": "ef08a8630df4456ee557b03d116b0743e5d4272e",
+      "bytes": 6424,
+      "sha256": "9ec24c347005a3a0e90dc29e06d9cf8bbe6de683514f88b44cc703ad473895b2",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-doctor/SKILL.md",
+      "git_blob": "2a06b89fc3af70054567ef5540b5f787bfe636ee",
+      "bytes": 5426,
+      "sha256": "9e585f726d848ca9c1825d7d2db8ab41a617703292c537f11e16f8253c676a8c",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-executor-runtime-readiness/SKILL.md",
+      "git_blob": "8e7f14c7895235cc6346ef5392bde752996728af",
+      "bytes": 10324,
+      "sha256": "3ad53e78c47fe0d477235c0b1a5faddbd4494ef0292822f71c6767ab0576b10b",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-gateway-intent-card/SKILL.md",
+      "git_blob": "a65d1f06db5f22ea8bf8033889d320d5ab1ac94b",
+      "bytes": 6424,
+      "sha256": "943cd0df354cfaea5d99df5750f12d0cbe5fb4021046b3100eb3f0885762216e",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-routing/SKILL.md",
+      "git_blob": "9ccbb71941956576041166611495563b41c97620",
+      "bytes": 13377,
+      "sha256": "4fbd679275372eb3ffe3a484e235546b2c611bbc5e79f0a18df4d9c55a5d7869",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-routing/references/catalog-index.md",
+      "git_blob": "5d5650141776d43748081c360f9d313b585cf137",
+      "bytes": 31651,
+      "sha256": "1c5b84289284c48994c0c2a530695c5ac4690cb139556b002997d519448f9366",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-routing/references/coding-handoff-progress-reporting.md",
+      "git_blob": "562d65c679793116675d8443a798e886aca29626",
+      "bytes": 4945,
+      "sha256": "cf94a7b2323fbac781a547eb2a943badc251f5b7f0c354e108da8235454de935",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-routing/references/evidence-boundaries.md",
+      "git_blob": "fcd8b73334eca8c8deca977d4ca97a316db74db0",
+      "bytes": 2670,
+      "sha256": "c6e78af8780252fc4e51375db53d6654c7b706f287380ffb1596fbc2b8ad867f",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-routing/references/harness-registry.md",
+      "git_blob": "dc75fbbb4f299e19ad02d6ddd8aed9e2ec0fb8ed",
+      "bytes": 21855,
+      "sha256": "a47a3406ed3b09e6b7a5992bc48b0382e6488e616e4d2cf021a79119103cbf96",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-routing/references/jev-rail.md",
+      "git_blob": "dd4160ee6f2845d5557dabdcd0469f6821e7ebbe",
+      "bytes": 5954,
+      "sha256": "f9a0ab1a4f0f3e1de411cd3b3312500a9565fbb0a9d1fd1a020c738315ba859e",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-routing/references/operator-maintenance.md",
+      "git_blob": "2e2f898880aef9a06e2fdae728eea62f71071baa",
+      "bytes": 1631,
+      "sha256": "fc3b2b011885f3c1bdb0307241e88f557c2f4e37e9518ac56ee972b034dc39b2",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-routing/references/skill-common-rail.md",
+      "git_blob": "6301e4a2f7f8e8f314ff77dc29fbdc1707995e6f",
+      "bytes": 14285,
+      "sha256": "5154dcac9a90eec203cb9fab292f7c508b414188f94adf6965f5a2ac9d1d52b9",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-routing/references/structural-code-search.md",
+      "git_blob": "4f930ca74707b25b3d20ae8a4909ca9ecd9cf987",
+      "bytes": 3848,
+      "sha256": "cbfa8b5985a0fb4fe4b02a45121aa88f61772c9a28b5f67f330ea6677031f05e",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-routing/references/workflow-artifacts.md",
+      "git_blob": "84117a04f6654887267cdf898833465ad77f1d48",
+      "bytes": 2640,
+      "sha256": "515e25ae5b3a2bb54e099590cb59975e7bc5fe49e1458f4e94ac3be0b8990116",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-routing/references/workflow-registry.md",
+      "git_blob": "f3785b9af60d63d4b39c269114e31e6637f6b672",
+      "bytes": 32171,
+      "sha256": "6f9e40085551f1556ea9e78c29218c03f150f768bc24cd9acf88f71dc89ba0fe",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-routing/references/wrapper-routing.md",
+      "git_blob": "118e280ce36266751e407de05123323258ea233c",
+      "bytes": 10343,
+      "sha256": "6000c582baee76d55361e66ed5c34ae0a5a77ec76579e0621e54be11e3dbd6bf",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-ops-observability-card/SKILL.md",
+      "git_blob": "0aca4deef255421017fa3259939876da0e632bac",
+      "bytes": 8924,
+      "sha256": "fc61840b47c4faebb2f71c9cfb5bbb747e6635704602ae1e10993ffc057a60e5",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-plan/SKILL.md",
+      "git_blob": "143350061ebee5032ae09796b644ba92b9d758e2",
+      "bytes": 9477,
+      "sha256": "06dca4aaa1412c24f66f70c473071e3284dd2cb044271def48ebc4ccc2df0fca",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-plan/references/hermes-plan-mode.md",
+      "git_blob": "91dcf14d14b045061f056a7ed0728d988ad11022",
+      "bytes": 1997,
+      "sha256": "8dbd588559d0f5d25a5800c8b58ac7f3a3d5fe8139b945d9fac751c615bcbee1",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-plan/references/project-constitution.md",
+      "git_blob": "f02e0d2f1cd6c7ab2c2214d20ca5e677798efd7d",
+      "bytes": 3427,
+      "sha256": "577991e718cf3e1d62ce93704d4a734f7e058a3d516b0722c636cc8cf7a519da",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/omh-skill/SKILL.md",
+      "git_blob": "1e28d3e66fa0d48c0bdb3f8377dcd22892e99863",
+      "bytes": 6590,
+      "sha256": "02337973a69de38cecb44ebfefb1734ac93e00439224a20d00717a1555906cfd",
+      "mode": "100644"
+    }
+  ],
+  "notice": {
+    "path": "LICENSE",
+    "git_blob": "2005d1b4d4f2b2fb31b6ee359c6da1ec4ca8f3c6",
+    "sha256": "51a61c8602b3b1ae26985cc16b90adfe3f98c9791b7d22e296f385aa6c85971a",
+    "bytes": 1082
+  },
+  "adaptations": "Only one unchanged official root LICENSE copied into each standalone package. No instruction, reference, helper, name or source path modification.",
+  "source_update_policy": "At the original OMH stable source owner, compare complete core file sets and blobs against the installed original native producer; preserve the explicit core profile. Publish changed complete distributions and native same-ID update. Do not use a latest-ref check as upstream currency proof. Remove this distribution if official per-package notices and a qualified native direct-source lifecycle become available.",
+  "deployment": "Library-only source intake; retain existing OMH managed runtime and Hermes references. No Codex/Claude/other Agent selections. Hermes migration is separately gated on same-connection complete read/withdraw/refusal/restore.",
+  "license_compliance_not_legal_advice": true,
+  "original_runtime_owner": "Original Homebrew OMH and its managed manifest; no live install/setup/update or plugin/config mutation in this source-intake batch.",
+  "central_intake": {
+    "Manager": "Original stamped1.42.2 resolver",
+    "library": "~/.skills-manager/external/library-0e7f75ac1f/skills",
+    "rows": [
+      {
+        "id": "2c5328cc-94b7-48bb-a751-c6073ff31627",
+        "name": "omh-agent-ops-review",
+        "selected_agents": [],
+        "initial_source": "local",
+        "source_path": "skills/omh-agent-ops-review"
+      },
+      {
+        "id": "d5a4ace9-7837-401b-93d3-600190777118",
+        "name": "omh-buzz",
+        "selected_agents": [],
+        "initial_source": "local",
+        "source_path": "skills/omh-buzz"
+      },
+      {
+        "id": "497e6616-62c5-415e-a0d6-84ad2c0d0c2a",
+        "name": "omh-cancel",
+        "selected_agents": [],
+        "initial_source": "local",
+        "source_path": "skills/omh-cancel"
+      },
+      {
+        "id": "b5992d53-d5a6-43ef-9bfc-c6a2185204ee",
+        "name": "omh-doctor",
+        "selected_agents": [],
+        "initial_source": "local",
+        "source_path": "skills/omh-doctor"
+      },
+      {
+        "id": "a12564b1-4770-41c7-967d-d020e9bd8062",
+        "name": "omh-executor-runtime-readiness",
+        "selected_agents": [],
+        "initial_source": "local",
+        "source_path": "skills/omh-executor-runtime-readiness"
+      },
+      {
+        "id": "4685378d-6e22-4faf-8de0-62302cddcfc2",
+        "name": "omh-gateway-intent-card",
+        "selected_agents": [],
+        "initial_source": "local",
+        "source_path": "skills/omh-gateway-intent-card"
+      },
+      {
+        "id": "7b5fef48-edb0-42b0-b558-0cb9d30140bb",
+        "name": "omh-ops-observability-card",
+        "selected_agents": [],
+        "initial_source": "local",
+        "source_path": "skills/omh-ops-observability-card"
+      },
+      {
+        "id": "dbd12118-1baf-4e2e-afbe-7b9b0d2b006e",
+        "name": "omh-plan",
+        "selected_agents": [],
+        "initial_source": "local",
+        "source_path": "skills/omh-plan"
+      },
+      {
+        "id": "6c942654-0396-4bf5-8e84-126f9fb4c033",
+        "name": "omh-routing",
+        "selected_agents": [],
+        "initial_source": "local",
+        "source_path": "skills/omh-routing"
+      },
+      {
+        "id": "cf207d53-88e4-468c-b082-2311df3dee50",
+        "name": "omh-skill",
+        "selected_agents": [],
+        "initial_source": "local",
+        "source_path": "skills/omh-skill"
+      }
+    ],
+    "preservation": "262 existing full native metadata rows and585 deployment pairs unchanged; all3338 package objects and54 immediate target roots retain bytes/modes/owners/literal links/inodes. Existing core3.0.0 pack and manifest unchanged.",
+    "native_complete_reads": "All ten Manager show.markdown bodies equal the full source; all37 source/notice files equal.",
+    "fixture": {
+      "accepted": true,
+      "ID": "b10354b0-c5ce-4e08-81f1-0b9714915165",
+      "files": 4,
+      "native_calls": 17,
+      "source": "Complete original omh-plan4.0.1 plus unchanged MIT notice",
+      "full_show_equal": true,
+      "withdrawal_all_file_reads_refused": true,
+      "restoration_equal": true,
+      "same_ID_update_and_full_rollback": true,
+      "foreign_preserved": true,
+      "live_consumer": "None; original Manager fixture only, not warm Hermes/model acceptance"
+    },
+    "unproved": [
+      "Hermes warm/current connection migration",
+      "Natural triggering or model advantage",
+      "Other Agent deployment or effective usage"
+    ],
+    "source_binding_next": "Publish unchanged complete notice distributions, then original no-force same-ID set-source against exact public subpaths. No projection or preset sync."
+  }
+}

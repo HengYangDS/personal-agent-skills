@@ -447,6 +447,18 @@ effect; complete earlier wording remains at signed `3a95efd9`, not a second ledg
 
 ### Complete useful Skill sources
 
+[OMH core source intake](agents-installed-2026-09-30.json#native_20261023_OMH401_complete_core_source_library_intake)
+adds ten library-only packages from official stable 4.0.1. All 27 publisher
+files match fixed commit `7ceaf060`; ten unchanged root MIT notices make the
+standalone packages portable. No publisher paragraph or reference is edited.
+The original Manager reads all ten complete bodies. Its representative fixture
+proves full update, withdrawal file-read refusal, restoration and same-ID rollback.
+The 262 previous IDs and 585 deployment pairs, complete package files and immediate
+consumer targets are unchanged. No new package is deployed. The original OMH
+core 3.0.0 runtime pack and Hermes references remain intact; live migration and
+use are unproved and remain with Fleet. Finish public source binding and the
+existing recovery-map publication before treating central maintenance as closed.
+
 [nano-pdf PR 142786](https://github.com/NousResearch/hermes-agent/pull/142786)
 corrects the current official PDF reference against released tool source 0.2.1:
 edit pages are 1-based; insertion position zero is a different command. It removes
