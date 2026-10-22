@@ -456,8 +456,13 @@ proves full update, withdrawal file-read refusal, restoration and same-ID rollba
 The 262 previous IDs and 585 deployment pairs, complete package files and immediate
 consumer targets are unchanged. No new package is deployed. The original OMH
 core 3.0.0 runtime pack and Hermes references remain intact; live migration and
-use are unproved and remain with Fleet. Finish public source binding and the
-existing recovery-map publication before treating central maintenance as closed.
+use are unproved and remain with Fleet. Signed source `add7bb6` and library
+backup `6114aa9` pass full remote tree, complete package/metadata/map readback.
+The public equal-content preview passes; an independent original Git-binding
+fixture times out after 90 seconds before mutation. Keep the ten original local
+bindings and failed receipt, without repeated cloning or an automatic-update
+claim. Reopen Git binding only after a relevant transport change and same-ID
+no-force rollback acceptance, or complete publisher package-local notices.
 
 [nano-pdf PR 142786](https://github.com/NousResearch/hermes-agent/pull/142786)
 corrects the current official PDF reference against released tool source 0.2.1:
