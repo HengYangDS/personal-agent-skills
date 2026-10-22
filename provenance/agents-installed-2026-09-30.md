@@ -20,16 +20,20 @@ classes and 162 dated selections describe full-takeover impact, not active
 workload demand. Toolport is the preferred next desktop MCP qualification;
 ContextForge is the qualification backup. Neither is a production takeover.
 Original Toolport stdio scope withdrawal/restoration and one actual Claude
-public task pass; the direct-server baseline is equally correct. HTTP
-tool-granular scopes are explicitly unsupported. GUI, production Agent
-lifecycle, argument consent, secret isolation and cross-version recovery
-remain unproved. The comparison now includes CC Switch with a gateway and
+public task pass; the direct-server baseline is equally correct. The new public
+boundary trial also preserves complete changed schemas/annotations on the same
+connection, excludes synthetic ambient/control credentials from children, and
+refuses destructive writes when no approval broker is available. Those scopes
+are closed, not real Keychain isolation or human GUI consent. HTTP tool-granular
+scopes remain explicitly unsupported. Production GUI/catalog, approved argument
+consent, real-secret boundaries and configuration/version recovery remain unproved.
+The comparison now includes CC Switch with a gateway and
 Manager with CC Switch configuration, not only competing standalone Apps.
 Its fixed source exposes a same-name takeover risk requiring isolated
 preservation acceptance. No optimality claim follows from these results.
-The complete preceding checkpoint remains at signed `60803d28`, this path,
-`#current-checkpoint`; its earlier unproved actual-Agent clause is superseded
-only for the public Claude task below.
+The complete preceding checkpoint remains at signed `8a78d414`, this path,
+`#current-checkpoint`. The new complete public original, not a repeated trial,
+is linked from the existing comparison's `boundary_delta` field.
 
 ### Accepted work to reuse
 
@@ -2038,8 +2042,13 @@ reported model journey is 59,479 ms / USD 0.1255524; direct is 35,813 ms /
 USD 0.193421. Tool inventories differ, prompt labels name the real transport,
 and no noise control or counterbalancing ran. Both are correct; lower cost in
 one sample does not establish causality or offset unaccepted management
-boundaries. GUI inspection was refused because the Mac was locked; no
-background input, automatic unlock or foreground workaround followed.
+boundaries. The earlier locked GUI attempt remains historical. A subsequent
+original background Manager search rendered the Hindsight title, introduction
+and guidance, but clipping and stale accessibility content did not qualify a
+complete-body read. Library navigation and search were restored; the final
+visual check was refused by the Mac lock. CC Switch exposed only its menu/window
+and black content, so its GUI remains unqualified, not proved defective.
+No deployment toggle, foreground raise, second instance or restart was used.
 
 The [comparison receipt](capability-admission/management-comparison-20261022.json)
 retains all previous candidates, including MCPHub, MCP Linker, MCPX, MetaMCP,
@@ -2049,17 +2058,64 @@ failures; no private registry, credential or rendezvous state is published.
 ToolHive, SkillsGate and Goose stay retired. Vercel skills complements
 discovery; SkillAlchemy remains uninstalled and cc-skills/SkillOpt deferred.
 
-Next qualify the original Toolport GUI/catalog and native client-config
-transaction, including schema/annotation change, argument/identity approval,
-management-secret isolation, connected refusal/restoration and exact
-configuration/upgrade rollback. Keep the accepted public actual-Claude read
-closed. For CC Switch, qualify the isolated same-name foreign-target and
-configuration-preservation journey before any takeover; evaluate its optional
-combination with a gateway, not an automatic replacement. Apply the same
-requirements to ContextForge before substituting it. Do not install a colliding
-Skills manager or change Hermes/Brew state owned by Fleet. Only the completed
-applicable journey can justify production adoption; useful outcomes and total
-operating burden still need comparison before a superiority claim.
+The [complete public boundary original](capability-admission/management-boundaries-20261022-public-results.tar.gz)
+adds twelve passing checks in 3.20 seconds. Initial and changed input/output
+schemas, title, description, annotations and `_meta` equal the direct official
+SDK on the same connection, apart from normal namespacing. The updated tool
+works; missing new required arguments are refused by the downstream SDK.
+The original filesystem refuses an outside path. Safety Ask refuses a destructive
+write without its approval broker and leaves the public file byte-equal.
+Explicit public environment markers reach the child; synthetic ambient/control
+credential variables do not. Do not credit the downstream checks as gateway
+argument-policy enforcement, synthetic values as real Keychain isolation, or
+fail-closed behavior as a successful human approval journey.
+
+Default original stdio uses the native shared daemon. Both adapter/direct
+parents exited normally; the exact stage daemon and its two children were
+stopped, and all owned processes are absent in the original cleanup record.
+The native disconnect dry-run returned no client entries because none was
+connected; it does not prove restoration. Twenty public archive members retain
+full input/results/failures; nineteen payloads match their manifest. The exact
+1,624-entry stage is absent after custody and zero-holder checks. No production
+service, selected package or credential store was changed.
+
+#### Decisive comparison and bounded finish
+
+| Decision boundary                                     | Skills Manager                                                   | CC Switch                                                                                                      | Toolport stdio                                                    | ContextForge                                                                 |
+| ----------------------------------------------------- | ---------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Complete Skills source/update and retained selections | Strongest scoped native acceptance; original owner remains       | Complete native capabilities, but ten retained consumer classes lack native columns; full takeover unqualified | Not the acquisition owner                                         | Not the acquisition owner                                                    |
+| Required MCP configuration GUI                        | Not its role                                                     | Real native matrix; takeover/foreign-state recovery unqualified                                                | Native adapters documented; actual config round-trip unqualified  | Native service integrations documented; actual client round-trip unqualified |
+| MCP catalog/details                                   | Not its role                                                     | Templates do not yet qualify the requested marketplace                                                         | Source-supported GUI/catalog; actual journey unqualified          | Original catalog API passes; authenticated GUI unqualified                   |
+| Same-connected call withdrawal/refusal/restoration    | Client transaction remains required for Skills                   | MCP next-start toggle is not live-call enforcement                                                             | Original stdio pass; HTTP granular tool scope excluded            | Original SDK scoped-token/disabled/revoked/restored pass                     |
+| Complete changed schema/annotation fidelity           | Not its MCP role                                                 | Config UI is not a gateway                                                                                     | Original full-descriptor pass                                     | Not verified                                                                 |
+| Human argument approval and real-secret isolation     | Native source/consumer duties, not MCP governance                | Config projection does not establish runtime consent                                                           | Synthetic child-env isolation and no-broker fail-closed pass only | Not verified                                                                 |
+| Exact full takeover/version recovery                  | Strongest scoped source/ID recovery; warm clients still separate | TEST_HOME source-qualified, not executed isolation or migration                                                | Not verified                                                      | Not verified                                                                 |
+| Lifetime operator burden                              | Existing owner and accepted workflows, not zero upkeep           | Potential consolidation; actual benefit unmeasured                                                             | Native daemon/adapters and another owner; advantage unmeasured    | Python3.12/data/auth/catalog upkeep; advantage unmeasured                    |
+
+The official latest-stable API still reports Manager1.43.0, CC Switch4.0.18,
+Toolport2.3.0 and ContextForge1.1.0. The current original Manager resolver reports
+CLI1.42.2 and 262 packages at the physical library. This is not running-App
+cutover acceptance; Fleet remains the Brew/CLI owner.
+
+Finish only three decision-changing native journeys: Toolport's GUI/catalog,
+public allow/refuse approval and fixture client/foreign-state/version recovery;
+CC Switch's fully qualified original isolated same-name/config/source-backup
+preservation; then ContextForge under the same applicable gates. The original
+CC_SWITCH_TEST_HOME override is fixed-source evidence, not authorization to run
+a second instance or claim isolated App acceptance. If the supported route is
+unavailable, stop that dependent journey rather than compile or patch the vendor.
+Keep schema, synthetic-env, connected public and actual-Claude cases closed.
+
+Compare the eligible complete solutions and both CC Switch combinations by
+accepted useful outcome and native operator actions for setup, official update,
+per-agent selection, revoke and restore. A capability count, arbitrary score or
+one model sample does not establish the winner. Skills Manager remains the
+best-supported choice for preserving this workstation's retained selections;
+CC Switch is the strongest consolidation challenger, not dismissed. Toolport
+is first MCP qualification, ContextForge second. No full production MCP GUI
+solution yet qualifies. If none passes, report exact missing requirements and
+preserve current owners instead of declaring an unproved winner or expanding
+the market indefinitely. None of this marks the eight-outcome goal complete.
 
 ### Switching, iteration and closeout
 
