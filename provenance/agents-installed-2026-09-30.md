@@ -173,9 +173,12 @@ literal links. Its original installed SQL producer correctly reads MarketData
 and writes Factors; the predecessor missed those edges. Original code extraction,
 changed-content update, exact-name refusal and restored-predecessor graph reads
 pass. All 28 complete fixture originals match their retained ZIP; the exact stage
-is absent. No installation or task replay occurred. The persistent UV receipt
-still names that absent temporary find-links source: Fleet owns its supported
-correction or exact future-update effect before housekeeping can close.
+is absent. No installation or task replay occurred. The original UV no-force,
+same-version offline operation now removes the absent temporary find-links
+binding without reinstalling packages. Every other receipt field, all 2,570
+nonreceipt objects and both launcher targets are preserved. All sixteen complete
+binding-rehearsal originals match their retained archive; that exact stage is
+also absent. The first offline-cache refusal remains evidence, not a package defect.
 The central Manager has no Graphify package; no same-ID Skill update is pending.
 [Preceding 0.9.93 acceptance and historical compaction](agents-installed-2026-09-30.json#native_20261021_pipx_historical_capture_compaction_and_Graphify_owner_acceptance)
 remain valid in their recorded scopes. Broad semantic coverage, real user-graph
