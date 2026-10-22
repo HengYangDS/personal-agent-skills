@@ -75,6 +75,13 @@ the matching JSON `/next_actions/3`. All eight outcomes and writers remain activ
 
 ### Accepted work to reuse
 
+- [Original Playwright patch and OMH native boundary](agents-installed-2026-09-30.json#native_20261023_Playwright1641_OMH_original_owner_delivery_acceptance)
+  are independently accepted from changed Fleet delivery. Playwright
+  passes the original headless task and restored-predecessor test; its current
+  complete installation and exact temporary-stage absence are verified.
+  OMH's updated plugin passes fresh-process dispatch/refusal/restoration,
+  while its official package-managed Hermes backend remains unavailable.
+  The complete backend and warm-session migration remain unfinished.
 - Complete-source/same-ID maintenance and native recovery retain their original
   scopes. [Archify 3.2.0](agents-installed-2026-09-30.json#native_20261020_Archify_320_official_live_same_ID_acceptance)
   and the complete Hindsight Skill are installed; their warm-Agent effects
@@ -463,6 +470,15 @@ fixture times out after 90 seconds before mutation. Keep the ten original local
 bindings and failed receipt, without repeated cloning or an automatic-update
 claim. Reopen Git binding only after a relevant transport change and same-ID
 no-force rollback acceptance, or complete publisher package-local notices.
+
+[Original OMH plugin and backend qualification](agents-installed-2026-09-30.json#native_20261023_Playwright1641_OMH_original_owner_delivery_acceptance)
+accepts the separate native plugin update and fresh-process fallback only.
+The complete official installation document explicitly has no supported
+package-backend addition for PM-managed Hermes; its actual native probe
+reports that absence. Do not install dependencies by hand or add import-path
+shims. The original explicit-home CLI reads the same Loop store, but its
+empty status does not prove execution. Fleet retains the complete predecessor
+and owns the same-connection warm acceptance; central presence removes no refs.
 
 [nano-pdf PR 142786](https://github.com/NousResearch/hermes-agent/pull/142786)
 corrects the current official PDF reference against released tool source 0.2.1:
@@ -1716,6 +1732,17 @@ the foreign Claude worktree and unread `semantica.log` remain. The owner reports
 private preservation/cleanup; Root does not certify those uninspected bodies.
 
 ### Remaining latest-stable maintenance
+
+[Original Python Playwright safety-patch closure](agents-installed-2026-09-30.json#native_20261023_Playwright1641_OMH_original_owner_delivery_acceptance)
+accepts 1.64.1 through its existing UV owner on unchanged Python 3.12.
+All 193 comparable official wheel files and 398 installation objects match
+complete bytes, modes, owners and literal links. Its bundled Node reports
+24.22.1. The original no-network headless input/save/HTML-reread task and
+complete 1.64.0 restored-predecessor fixture pass; no real browser profile
+is used. All six retained fixture originals match their archive manifest.
+The exact stage is absent; Fleet records 657,067,667 logical bytes removed,
+not measured physical reclamation. Browser-cache preservation is top-level
+metadata only. Full live rollback and compiled safety remain unproved.
 
 [Original Blender and Cursor changed installation closeout](agents-installed-2026-09-30.json#native_20261023_Blender_Cursor_changed_native_installation_and_closeout_acceptance)
 adds two bounded accepted transitions: official Brew Blender 5.2.2 to 5.2.3
