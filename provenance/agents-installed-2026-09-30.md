@@ -105,8 +105,15 @@ the matching JSON `/next_actions/3`. All eight outcomes and writers remain activ
   are delivered with complete native readback. The [accepted original evidence](agents-installed-2026-09-30.json#native_20261022_installed_text_regression_and_existing_Issue16_acceptance)
   proves valid byte-preserving UTF-8 is falsely rejected only for its Git attribute.
   Complete custody and exact scratch cleanup are verified without replay.
-  Corrective implementation, actual writer consumption and the installed successor
-  remain unproved; coordinator receipt and alpha.7 version changes are not repair.
+  The [changed source and retained installation](agents-installed-2026-09-30.json#native_20261023_ETHOS_complete_text_source_proof_and_retained_install_acceptance)
+  are independently accepted: complete authored UTF-8/NUL admission, shared safe
+  input reading, a named MIT holder and nested GitLab script observation.
+  The full repository proof passes all 36 gates; unit/architecture tests report
+  7,527 passes and three skips. Native risk acceptance covers the remaining
+  dependency findings; the audit is not clean. The retained offline macOS
+  package matches every sealed file, permission and link in its manifest.
+  Actual DDWG consumption, retained-state upgrade, interruption recovery,
+  live-consumer uninstall, shared CI/history and formal migration remain unproved.
 
 ### Next operations and completion evidence
 
