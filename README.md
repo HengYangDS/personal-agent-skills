@@ -155,6 +155,8 @@ The selected consolidated alternative is [yetone/magpie](https://github.com/yeto
 
 Keep Skills Manager as the sole operating Skills owner. Magpie's name/source schema and visual groups do not establish lossless migration of the current IDs, tags, aliases and native policies. The incumbent has one empty Default preset, so do not invent a nonempty preset-migration requirement. Reopen only after a supported safe Library-only boundary and exact source/selection/consumer recovery qualify; do not create a wrapper or another live library.
 
+[Official Issue 3291](https://github.com/yetone/magpie/issues/3291) requests that Library-only boundary with a public reproduction. It is open, not an implemented remedy; the existing comparison owns its complete readback and next action.
+
 MCPHub is no longer the selected backup: reviewed manager-environment inheritance and connected-takeover limits remain. MCP Switchboard has an original dependency advisory; MCPX's fixed control-plane documentation is beta with unresolved stable/version and OSS/paid boundaries. Do not patch dependencies or reintroduce retired tools to promote them.
 
 1MCP is not selected after connected withdrawal failed. MCP Linker is a narrower GUI/catalog pilot, not proven production takeover; some sync/tool-policy features remain paid. Full comparisons and exact limits stay in [the MCP outcome](provenance/agents-installed-2026-09-30.md#complete-mcp-results-consent-and-lifecycle).

@@ -27,6 +27,17 @@ three of four field-preservation checks pass, one fails. Latest stable
 tested; do not replay the unchanged boundary or claim production damage.
 Manager remains the sole operating Skills owner.
 
+Root has submitted [Magpie Issue 3291](https://github.com/yetone/magpie/issues/3291)
+with the complete public reproduction and a request for supported Library-only
+inspection/use without model or session ownership. The official issue title,
+body and reporter read back exactly; it is open, not accepted or implemented.
+Eight freshly verified stable source blobs still equal the tested predecessor.
+The [public feedback originals](capability-admission/management-magpie-library-feedback-20261022-public-results.tar.gz)
+retain the issue, source identities, scoped duplicate searches and caller failures.
+No startup experiment, installation, vendor patch or production write followed.
+The next action is a material upstream response or supported boundary change,
+then exact migration acceptance; filing the request does not qualify takeover.
+
 Current native Manager metadata matches the recovery map: 262 packages,
 585 selections, sixteen consumer classes and no ID/name/source/tag/preset
 or choice mismatch. Default is the only preset and is empty. Magpie's visual
@@ -2229,6 +2240,16 @@ retains the reviewed boundary sources. No safe Library-only route or exact
 native migration is qualified. Reopen only for a relevant supported change;
 do not repeat the fifteen accepted checks or failed Hermes runtime attempts.
 Manager stays operating; Magpie is the selected alternative, not ready failover.
+
+The supported separation request is now [official Issue 3291](https://github.com/yetone/magpie/issues/3291),
+open with exact complete-body readback. It distinguishes the observed legacy
+CLI migration from source-only daemon/session effects and asks for preservation
+plus selected-package lifecycle acceptance. The existing gateway-only mode
+omits the Library; it is not the requested alternative. No exact duplicate was
+found in four scoped searches and the two reviewed related issues, not a claim
+of exhaustive tracker coverage. Follow a material native remedy rather than
+repeat the fixture or create a wrapper. Full public feedback and source
+identities stay in the existing comparison's `upstream_feedback` receipt.
 
 Toolport remains a separate connected-runtime candidate if the actual workload
 needs it. Keep its accepted descriptor/env/protocol/Claude cases closed and
