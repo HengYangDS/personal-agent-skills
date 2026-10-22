@@ -1049,6 +1049,24 @@ reconstruction, source-safe cleanup and universal original-reader release remain
 open. Original stop refusal, failed results and retracted Quit/reopen advice
 remain preserved; no further host restart is required for the accepted calls.
 
+[The new original-owner prerequisite qualification](agents-installed-2026-09-30.json#native_20261023_RepoWise_supported_owner_entry_and_precise_next_action_acceptance)
+removes configuration writing as a RepoWise cutover blocker. Official JSONC
+supports replacing only the selected image argument; the complete preview retains
+all other bytes and fields and reverses exactly. No live edit follows.
+The remaining prerequisite is a supported quiet release of the original App and
+Hermes holders, followed by their original reconnect and rollback. The tested App
+schema has an all-server reload and event-subscription stop, not a selected
+transport stop; Hermes reload immediately rediscovers. This is not resolved by
+another config writer, shared-daemon restart or repeating Linux-copy qualification.
+Root verifies the native plan, all nine original commitments, 452 public schema
+payloads and exact scratch absence. The native archive also contains 455 macOS
+AppleDouble provenance records; they are metadata, not missing or extra schemas.
+At the owner's observation there are fifteen bridges, not the prior fourteen;
+that dated count is not a refreshed current inventory or exact chat attribution.
+Production cutover, live rollback and original-consumer use remain unaccepted.
+The existing lifecycle/window owners supply the effective original release and
+reconnect entrance before Fleet's source/database/image maintenance batch.
+
 Fleet owns actual Hermes RepoWise work and warm lifecycle; the existing MCP
 task alone owns admitted REA/Codebase lifecycle, MEMORY owns Semantica.
 Accept only changed effective owner-bound controls, complete public outputs
