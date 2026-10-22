@@ -32,8 +32,12 @@ GUI/marketplace with accepted consent and live withdrawal is still missing.
   Original browser/GUI, guard equivalence and six Repair2 actions remain open.
 - [The public macOS alpha.6 consumer](agents-installed-2026-09-30.json#native_20261022_public_macos_cold_offline_consumer_and_exact_cleanup_acceptance)
   has partial cold/offline and exact-cleanup acceptance. Full floor,
-  CI-equivalent execution, final migration and Linux/Windows are unproved.
-  This prerelease is not a stable host upgrade.
+  CI-equivalent execution and final migration are unproved.
+  [The public Linux ARM64 offline consumer](agents-installed-2026-09-30.json#native_20261022_public_linux_offline_consumer_and_exact_cleanup_acceptance)
+  passed native document checks and exact cleanup; cold package-manager installation
+  remains unaccepted because the first trial used Mise below the declared minimum.
+  The original reviewer owns the changed compatible-Mise trial. Windows and the
+  full floor remain unproved; these prereleases are not stable host upgrades.
 - [ETHOS Issue 16](https://github.com/HengYangDS/ethos/issues/16) and its
   [requirement/design follow-up](https://github.com/HengYangDS/ethos/issues/16#issuecomment-6329082673)
   are delivered, with complete native readback. The shared text-admission
