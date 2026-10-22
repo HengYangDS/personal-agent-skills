@@ -34,10 +34,12 @@ GUI/marketplace with accepted consent and live withdrawal is still missing.
   has partial cold/offline and exact-cleanup acceptance. Full floor,
   CI-equivalent execution and final migration are unproved.
   [The public Linux ARM64 offline consumer](agents-installed-2026-09-30.json#native_20261022_public_linux_offline_consumer_and_exact_cleanup_acceptance)
-  passed native document checks and exact cleanup; cold package-manager installation
-  remains unaccepted because the first trial used Mise below the declared minimum.
-  The original reviewer owns the changed compatible-Mise trial. Windows and the
-  full floor remain unproved; these prereleases are not stable host upgrades.
+  passed native document checks and exact cleanup. The changed
+  [declared-Mise cold Linux consumer](agents-installed-2026-09-30.json#native_20261022_public_linux_declared_Mise_cold_install_and_terminal_acceptance)
+  also passed offline native installation, console, complete runtime integrity,
+  uninstall and exact cleanup. The earlier unsuitable-Mise failure remains preserved.
+  Windows, full floor, hosted/guest-native CI and final migration remain unproved;
+  these prereleases are not stable host upgrades.
 - [ETHOS Issue 16](https://github.com/HengYangDS/ethos/issues/16) and its
   [requirement/design follow-up](https://github.com/HengYangDS/ethos/issues/16#issuecomment-6329082673)
   are delivered, with complete native readback. The shared text-admission
