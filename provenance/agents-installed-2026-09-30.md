@@ -138,6 +138,10 @@ the matching JSON `/next_actions/3`. All eight outcomes and writers remain activ
   local branch are retired, not the retained supply archive.
   Retained-state upgrade, interruption recovery, live-consumer uninstall,
   shared CI/history and formal migration remain unproved.
+  [The installed e355 CI-compatibility and exact stage closure](agents-installed-2026-09-30.json#native_20261023_DDWG_e355_installed_CI_compatibility_and_terminal_custody_acceptance)
+  are accepted from the completed owner delivery; current and rollback manifests
+  validate and full native originals remain. Public/platform supply and actual
+  CI/offline migration are the next dependencies, not another installation test.
 
 ### Next operations and completion evidence
 
@@ -1173,6 +1177,22 @@ cache reset, healthy-daemon stop, REA enablement, unchanged trial or App restart
 is authorized by this summary.
 
 ### One native task-artifact completion contract
+
+[Installed e355 compatibility and terminal custody](agents-installed-2026-09-30.json#native_20261023_DDWG_e355_installed_CI_compatibility_and_terminal_custody_acceptance)
+qualify the completed local macOS ARM64 development-supply batch. The original
+eleven-host-check result passes; native Mise install/uninstall and post-uninstall
+status succeed. Root validates the actual Git-common selection, complete current
+and rollback manifests, both original native members and all 45 installation
+originals plus 13 terminal controls. The exact owner stage is absent; originals
+and failures remain in native custody. The private flag passes the original
+standalone-payload scope gate and does not establish public supply.
+
+The existing writers next deliver qualified public or preprovisioned per-platform
+supply and an offline exact-release contract, then native admission and formal
+publication. Keep the existing offline bundle tools until their actual successor
+qualifies. Shared verification-model installation alone does not replace their
+trusted-source, full-supply, empty-cache and disconnected-install obligations.
+History, full-floor/platform and lifecycle acceptance remain open.
 
 [Actual installed text/license and local supplier landing](agents-installed-2026-09-30.json#native_20261023_DDWG_installed_text_license_and_ETHOS_native_landing_acceptance)
 advance the existing acceptance without replaying tests. DDWG selected runtime
