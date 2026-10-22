@@ -1812,7 +1812,26 @@ The 105,700-entry scratch is absent; 2,747,644,126 retired logical bytes are not
 measured physical reclamation. The original retained-state GUI/team/model and
 crash-recovery journey remain unaccepted; recovery review is 22 October.
 
-[The completed three-package batch](agents-installed-2026-09-30.json#native_20261021_OMX_Trivy_Container_changed_native_delivery)
+[Original OMX 0.21.31 supply and recovery](agents-installed-2026-09-30.json#native_20261023_OMX02131_original_supply_recovery_and_cache_retirement_acceptance)
+accepts the sole npm CLI/native transition without changing the selected
+0.21.28 plugin. All 3,804 publisher bodies/executable bits, 8,478 installed objects,
+five native-cache objects and 59 selected-plugin objects match. Seven public
+sibling manifests and three private metadata bindings are preserved. The complete
+original candidate, installed and scratch-predecessor streams each pass ten
+version/postinstall tests; this is not Team, hook or warm-session acceptance.
+
+Actual global resolution advances two indirect packages that the reused isolated
+lock did not predict. Complete 113-root/110-identity inspection and fresh native
+resolution correct that premise; scoped npm and eighteen Cargo queries have no
+matches. Grype timed out, so compiled safety is unproved. Root reruns no tests.
+All 63 required original package, native, resolver, test and failure members
+match the compact 20,815,887-byte recovery archive. Only the reproducible failed
+scan-download cache is omitted; the exact superseded archive and 13,829-object
+stage are absent. Current and consumed predecessor caches stay. Warm plugin
+update, actual invocation, withdrawal/refusal/restoration and recovery remain
+unfinished; review the retained predecessor on 24 October UTC.
+
+[The preceding three-package batch](agents-installed-2026-09-30.json#native_20261021_OMX_Trivy_Container_changed_native_delivery)
 accepts original npm OMX 0.21.28 and Homebrew Trivy 0.76.1 / Apple Container
 1.6.0, without replaying installation or tests. Root verifies official OMX
 bytes/modes, all 113 preserved dependency metadata paths and its native binary;
