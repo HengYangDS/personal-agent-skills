@@ -123,6 +123,11 @@ compliance fails, the index is stale and production rollback/shared-holder
 release remain open. Reuse this result; do not turn its pass into whole-goal
 completion or repeat the paid call.
 
+The [complete readable recruitment PDF](agents-installed-2026-09-30.json#native_20261023_recruitment_complete_readable_PDF_task_and_exact_closeout_acceptance)
+adds one accepted eleven-page, 215-cell internal derivative with exact private
+custody and cleanup. Full scope and retained limitations are in the existing
+[useful-task section](#useful-selected-native-skills-and-triggering).
+
 ### Accepted work to reuse
 
 - [Obsidian 1.14.5 and the selected Semantica source reads](agents-installed-2026-09-30.json#native_20261023_Obsidian1145_Semantica_current_source_independent_acceptance)
@@ -762,6 +767,16 @@ a useful internal browser-reading result, not PDF clipping repair, the original
 user-browser GUI journey, every scroll position, accessibility conformance,
 recruitment approval or natural Skill triggering. Private cells remain outside
 this public record; reuse the accepted HTML without another export.
+
+The [complete readable recruitment PDF](agents-installed-2026-09-30.json#native_20261023_recruitment_complete_readable_PDF_task_and_exact_closeout_acceptance)
+now closes one useful internal derivative: eleven pages preserve all 215 nonempty
+cell bodies across five sheets. Native raw extraction matches every complete body,
+and all eleven rendered page images are individually inspected without observed
+clipping or overlap. The immutable HTML and original selected PDF are unchanged.
+Complete private originals, including both failed diagnostics, retain restrictive
+custody; all 28 exact stage files and their empty directory are absent. This does
+not repair workbook row heights or prove user-App GUI, department adoption, natural
+triggering or model advantage. No new package, service or deployment is introduced.
 
 [The current native operating guide](agents-installed-2026-09-30.json#native_20261021_current_README_operating_guide_and_real_native_task_acceptance)
 turns the existing README into a task entry: selected-Skill discovery, complete
