@@ -43151,7 +43151,7 @@
         "stderr": "7:39AM INF scanned ~12303 bytes (12.30 KB) in 34.6ms\n7:39AM INF no leaks found\n",
         "no_suppressions": true
       },
-      "scope": "Static public-secret scan, not universal security or runtime repair; formatter and preservation acceptance follow before publication.",
+      "scope": "Static public-secret scan and original operational formatter/preservation acceptance only; not universal security or production runtime repair.",
       "operational_formatter": "Original deno task fmt and check pass; all unchanged declared inputs remain byte-equal.",
       "git_diff_check": "pass",
       "historical_JSON_fields_preserved": 393,
@@ -43171,10 +43171,24 @@
       "exact_stage": "build/evidence/cli-hub-native-production-20261024",
       "files": 10,
       "release_after": "Signed source publication, full remote tree and archive body custody; then zero-holder no-follow inode/mode/owner/hash qualified exact cleanup.",
-      "stage_release_complete": false,
-      "preserve": "Original failed evidence, application cache/lock, shared daemon/containers, full production predecessor, native selections and foreign state."
+      "stage_release_complete": true,
+      "preserve": "Original failed evidence, application cache/lock, shared daemon/containers, full production predecessor, native selections and foreign state.",
+      "acceptance": {
+        "at_utc": "2026-10-23T23:43:19.719108+00:00",
+        "published_commit": "1bc68612c79c46d30fb0c444e3dbcd011fdb94e4",
+        "GitHub_signature": "valid",
+        "full_remote_tree_entries": 6408,
+        "all_three_remote_bodies_equal": true,
+        "archive_sha256": "10eeca668c2f9f1358eddea6c9361e28ffd97191d2e332520127ebdb21af4901",
+        "zero_holders": true,
+        "files_removed": 10,
+        "directories_removed": 1,
+        "hash_mode_inode_owner_no_follow_checked": true,
+        "exact_stage_absent": true,
+        "no_package_native_store_or_shared_daemon_change": true
+      }
     },
-    "next_action": "Close this evidence batch; no unchanged fetch/protocol/anonymous/update replay. Reopen original same-ID production update only after a materially effective supported route. All source, runtime, GUI/consent, ETHOS, MEMORY, maintenance and remote duties remain in the existing eight sections.",
+    "next_action": "This exact evidence batch is published and its stage released. No unchanged fetch/protocol/anonymous/update replay. Reopen original same-ID production update only after a materially effective supported route; all eight source/runtime/GUI/MCP/ETHOS/MEMORY/maintenance/remote duties remain open.",
     "review_date": "2026-10-25 or earlier on materially changed native entry",
     "eight_outcomes_preserved": true,
     "whole_goal_complete": false
