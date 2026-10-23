@@ -28,11 +28,13 @@ refused entrance. The complete original qualification remains in
 [the Manager section](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui).
 
 CLI-Hub and `review-animations` have published complete-source repairs; their
-central entries still retain their predecessors. CLI-Hub's deadline-bounded
-native source check ended without a result. Fleet alone closes the actual
-Hermes warm-policy release; Root then completes the admitted same-ID source
-transaction on a materially effective native route. Full content, notice,
-reference and rollback duties stay in [the source section](#complete-useful-skill-sources).
+central entries still retain their predecessors. CLI-Hub's original revision
+check now succeeds with process-only HTTP/1.1, but its native fetch/update still
+fails before changing production content. The [complete diagnosis](agents-installed-2026-09-30.json#native_20261024_CLI_Hub_native_fetch_handshake_diagnosis_and_closed_retry_boundary)
+changes the next action, not the repair status. Fleet alone closes the actual
+Hermes warm-policy release; Root completes the admitted same-ID source
+transaction only on a materially effective supported route. Full content,
+notice, reference and rollback duties stay in [the source section](#complete-useful-skill-sources).
 
 Skills Manager stays the sole operating library owner. Magpie is the selected
 consolidated alternative, not ready failover; CC Switch is a genuine
@@ -385,11 +387,19 @@ subprocess does not inherit the existing global Mise opt-out; explicit original
 `CLI_HUB_NO_ANALYTICS=1` remains required. No runtime or configuration changes.
 The signed source is published at `09d3ca5`; the original Manager same-ID fixture
 passes full three-file read/update/withdrawn-file refusal/restore/rollback.
-One production source check ends at its 45-second deadline without output;
-all 3,651 pre-existing package entries remain unchanged. This is not production
-promotion, warm-consumer acceptance or a source transport repair. Stop unchanged
-checks; reopen native update only after a materially effective acquisition route.
-The full originals and terminal controls remain in the two package archives.
+The [changed native acquisition diagnosis](agents-installed-2026-09-30.json#native_20261024_CLI_Hub_native_fetch_handshake_diagnosis_and_closed_retry_boundary)
+qualifies the original revision check with process-only HTTP/1.1: it returns
+`update_available` in 3.056 seconds. The following original update reaches its
+60-second caller deadline; all 3,651 package objects, 272 rows, 584 choices and
+two selected target links remain unchanged. The no-write native fetch reports
+an RPC/curl timeout and missing ref-list flush. Protocol-v0 and anonymous-helper
+controls also end without a result; neither proves the cause or a repair.
+
+Retain the complete ten-member [diagnosis archive](cli-hub-meta-skill/native-fetch-handshake-diagnosis-20261024.zip)
+and the earlier full preimage and fixture archives. Stop unchanged checks,
+fetch controls and update attempts. Reopen the original same-ID transaction only
+for a materially effective supported acquisition route; do not seed the native
+cache, alter credentials, patch the vendor or force a replacement.
 
 [Independent recovery-map acceptance](agents-installed-2026-09-30.json#native_20261024_recovery_map_acceptance_and_current_checkpoint_compaction)
 now closes Fleet's exact native Hermes withdrawal/reference map correction.
@@ -1105,6 +1115,13 @@ Qwen's earlier isolated lifecycle remains dated acceptance; intentionally unused
 Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
+
+[The actual Root-call bracket](agents-installed-2026-09-30.json#native_20261024_CLI_Hub_native_fetch_handshake_diagnosis_and_closed_retry_boundary)
+correlates one native RepoWise health call with the only daemon connection whose
+`lastUsedAt` changes. The stored index is five days old and no coverage report
+was ingested; this is neither current-source verification nor proof of absent
+tests. Multiple same-label containers prevent exact call-to-container acceptance.
+Preserve those holders; Fleet remains the sole configuration/lifecycle writer.
 
 [The original Codex MCP connection result](agents-installed-2026-09-30.json#native_20261023_original_Codex_MCP_complete_essay_and_loaded_definition_gap_acceptance)
 retains its accepted 9,922-byte stored essay and original failed connection.
