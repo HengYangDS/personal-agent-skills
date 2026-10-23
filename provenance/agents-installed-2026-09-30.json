@@ -42936,7 +42936,40 @@
     "cleanup": {
       "fixture_generated_namespace_absent": true,
       "stage": "build/evidence/cli-hub-source-native-20261024",
-      "release_after": "Signed full remote body/archive readback and exact no-holder manifest cleanup in this batch"
+      "release_after": "Signed full remote body/archive readback and exact no-holder manifest cleanup in this batch",
+      "acceptance": {
+        "at_utc": "2026-10-23T22:09:20.359878+00:00",
+        "publication_commit": "c26b74cc5e9cd7e29cdd8a4bc5563b22a76e53ca",
+        "full_remote_tree_and_four_bodies_verified": true,
+        "remote_tree_entries": 6407,
+        "exact_stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/cli-hub-source-native-20261024",
+        "objects_removed": 47,
+        "files_removed": 26,
+        "directories_removed": 21,
+        "public_files_reconstructed_from_complete_archives": 24,
+        "generated_native_fixture_metadata_files_released": 2,
+        "metadata_files_body_not_read_or_hashed": true,
+        "predelete_lsof_zero_holders": true,
+        "no_follow_inode_mode_owner_manifest_checked": true,
+        "stage_absent": true,
+        "fixture_namespace_absent": true,
+        "central_predecessor_entries_unchanged": true,
+        "archives_preserved": [
+          {
+            "path": "provenance/cli-hub-meta-skill/native-guidance-reconciliation-20261024.zip",
+            "sha256": "c070abff8d9aaf9893e252b81e81c8508ecbae0c7b5daeb418994d813a2ad432",
+            "bytes": 34587
+          },
+          {
+            "path": "provenance/cli-hub-meta-skill/native-guidance-production-boundary-20261024.zip",
+            "sha256": "205a5026dde56d238d558e8c63f058d36370e42d61ad94121e4eb924495e98f1",
+            "bytes": 213887
+          }
+        ],
+        "production_update_applied": false,
+        "whole_goal_complete": false
+      },
+      "next_action": "None for this exact owned stage; production source and warm consumer duties remain open."
     },
     "validation": "Original deno fmt/check pass;20 tests pass. No publisher formatting. Scoped original Gitleaks public/candidate checks have no matches.",
     "eight_outcomes_preserved": true,
