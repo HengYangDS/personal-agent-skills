@@ -673,9 +673,21 @@ sheets. Root compares complete XLSX XML coordinates with native HTML values; all
 values match exactly and display-text strings match with whitespace normalization only.
 The private 75,901-byte output, five archive originals and all three source-folder
 files retain their declared bytes and metadata. The exact conversion stage is
-absent. This closes complete cell-body export, not PDF clipping, browser geometry,
-GUI visibility or recruitment approval. Use the existing result without another
-export; private cells remain outside this public record.
+absent. This originally closed complete cell-body export, not browser geometry. The
+[new original-browser acceptance](agents-installed-2026-09-30.json#native_20261023_existing_recruitment_HTML_original_browser_geometry_acceptance)
+now reads the same existing HTML through original UV Python 3.12 Playwright 1.64.1
+and isolated headless Chromium, with no web server or user-browser takeover.
+All 226 cells, including 215 nonempty cells across five sheets, equal the source
+after whitespace normalization only. At widths 1280 and 390 the document has no
+horizontal overflow and text ranges stay inside their cells. All five complete
+desktop table images and two narrow viewport images are visually inspected.
+The source keeps its complete digest and identity; no conversion or source edit
+is repeated. Eight complete private originals retain restrictive archive custody;
+the exact temporary stage and original headless processes are absent. This accepts
+a useful internal browser-reading result, not PDF clipping repair, the original
+user-browser GUI journey, every scroll position, accessibility conformance,
+recruitment approval or natural Skill triggering. Private cells remain outside
+this public record; reuse the accepted HTML without another export.
 
 [The current native operating guide](agents-installed-2026-09-30.json#native_20261021_current_README_operating_guide_and_real_native_task_acceptance)
 turns the existing README into a task entry: selected-Skill discovery, complete
