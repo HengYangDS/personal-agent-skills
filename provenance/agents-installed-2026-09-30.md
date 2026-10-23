@@ -7,7 +7,13 @@ separate acceptance.
 
 ## Current checkpoint
 
-The 23 October original native read now confirms **272 IDs, 585 selected pairs,
+The current CLI-Hub source batch is published, not production-applied: one
+original source check reached its 45-second deadline without a result and all
+package entries remain unchanged. Fleet's exact `review-animations` Hermes
+withdrawal changes the current native count to 584 pairs; the 585-pair recovery
+map awaits that owner's reconciliation. Warm Desktop release remains unproved.
+
+The retained 23 October original native read confirmed **272 IDs, 585 selected pairs,
 sixteen consumer classes and 111 undeployed packages**. All map IDs, names and
 choices match native state; all 272 entry paths exist. This is not a complete
 read of every package or proof that all running Agents can invoke them.
@@ -567,6 +573,24 @@ The companion JSON's current next actions carry the same owner and unfinished
 effect; complete earlier wording remains at signed `3a95efd9`, not a second ledger.
 
 ### Complete useful Skill sources
+
+[CLI-Hub complete-source guidance reconciliation](agents-installed-2026-09-30.json#native_20261024_CLI_Hub_complete_publisher_guidance_and_native_failure_closeout)
+preserves the full 5,477-byte publisher entry and notice, replacing a duplicate
+1,451-byte host block with a 478-byte necessary invocation note. The actual Agent
+subprocess does not inherit the existing global Mise opt-out; explicit original
+`CLI_HUB_NO_ANALYTICS=1` remains required. No runtime or configuration changes.
+The signed source is published at `09d3ca5`; the original Manager same-ID fixture
+passes full three-file read/update/withdrawn-file refusal/restore/rollback.
+One production source check ends at its 45-second deadline without output;
+all 3,651 pre-existing package entries remain unchanged. This is not production
+promotion, warm-consumer acceptance or a source transport repair. Stop unchanged
+checks; reopen native update only after a materially effective acquisition route.
+The full originals and terminal controls remain in the two package archives.
+
+Fleet's exact native Hermes withdrawal now leaves 584 pairs, while the recovery
+map still records 585. Fleet owns this map reconciliation and actual Desktop
+release; central `review-animations` remains unchanged. Do not report current map
+agreement or three selected consumers from the preceding historical record.
 
 [The complete official animation-review source restoration](agents-installed-2026-09-30.json#native_20261024_review_animations_complete_official_source_and_original_fixture_acceptance)
 corrects a verified old import defect: the publisher description and
