@@ -460,12 +460,12 @@ publisher currency, full GUI rendering or all-Agent acceptance.
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Skills owner                        | Original Homebrew App, latest observed PID 18963 and stamped resolver-selected CLI 1.42.2                                                                                                   | Native fixtures, installation, Hindsight GUI headings/tail, Doctor changed-body visibility and background search pass; full rendered-character and warm lifecycle coverage remain unproved. |
 | Physical library/Git root           | `$HOME/.skills-manager/external/library-0e7f75ac1f/skills`                                                                                                                                  | The parent library and external state namespace are not the package root.                                                                                                                   |
-| Sources                             | 262 IDs: 251 Git, six import, one skills.sh and four local                                                                                                                                  | Acquisition labels do not establish authorship, full ancestry, current upstream revision or automatic maintenance.                                                                          |
-| Explicit selections                 | 584 pairs across 16 consumers; 101 undeployed central packages retained                                                                                                                     | Current native selections match the signed recovery map; native exports and compatibility discovery are separate.                                                                           |
-| Selected pairs                      | Codex 125; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1                   | Preserve Agent specialties and denied/manual-only choices. Links do not prove warm-session refresh.                                                                                         |
+| Sources                             | 272 IDs: 251 Git, six import, one skills.sh and fourteen local                                                                                                                              | Acquisition labels do not establish authorship, full ancestry, current upstream revision or automatic maintenance.                                                                          |
+| Explicit selections                 | 585 pairs across 16 consumers; 111 undeployed central packages retained                                                                                                                     | Current native selections match the signed recovery map; native exports and compatibility discovery are separate.                                                                           |
+| Selected pairs                      | Codex 126; Claude Code 55; Hermes 137; Cursor/Gemini CLI/OpenCode 52 each; Copilot 51; OMP 10; Qwen 8; Junie/JetBrains Codex/Muse/TRAE CN/WorkBuddy 7 each; Qoder 6; Pi 1                   | Preserve Agent specialties and denied/manual-only choices. Links do not prove warm-session refresh.                                                                                         |
 | Maintained source preimage          | 75 packages / 744 regular files at `a0546107b7d89627ac06c456962e1be85a429ab6`; 33 normalized Git source bindings                                                                            | Dated full maintained-source/central byte/mode parity, not a fresh all-publisher comparison or a local repository count.                                                                    |
 | Entry diagnostics                   | Every ID has SKILL.md and one conventional task tag; no entry at or below 800 bytes at the preceding qualified snapshot                                                                     | Resolve native `record.path`; size and tags alone do not prove completeness or useful triggering.                                                                                           |
-| Native central backup               | Original device-local backup `6da4089a98a5d40a70494f1a9739e8f811214a9d` equals verified remote main                                                                                         | Archify receipt verifies all 3,904 remote tree entries and 93 affected package/map blobs. Native backup identity remains unsigned; signed source publication is separate.                   |
+| Native central backup               | Dated Archify backup `6da4089`; current signed library `6114aa9` equals freshly observed remote main                                                                                        | Dated Archify receipt verifies its 3,904 entries/93 blobs. Current library custody is separate; native backup identity and signed maintainer records remain distinct.                       |
 | Dated runtime observations          | Archify 3.2.0; MCPorter 0.15.0; Muse 1.4.10-R6427.1; Helmfile 1.8.2; Qwen 0.25.2; OMX npm 0.21.25 / selected plugin manifest 0.21.24                                                        | Selected original runtime observations, not a fresh all-host latest-stable guarantee or model-use verdict.                                                                                  |
 | REA installed/connected distinction | Original npm 6.7.0 and seven-file source parity accepted; earlier retained Codex MCP reported 6.5.0; later MCP-owner observation preserves disk disabled with no scoped entry-process match | Package installation and complete-source parity pass; retained connection needs a supported single-service transition.                                                                      |
 
@@ -1868,6 +1868,23 @@ equivalence still require their named native owners and material entry gates.
 This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
+
+[Original Ruff and Git LFS changed delivery](agents-installed-2026-09-30.json#native_20261023_Ruff0172_GitLFS381_original_changed_supply_and_cleanup_acceptance)
+now accepts Homebrew Ruff 0.17.2 and Git LFS 3.8.1. Current native versions
+and all 21/97 installed objects match complete bytes, modes, owners and links.
+Complete original Formula tests and retained-object successor/predecessor reads
+pass; the invalid pointer refuses. Ruff preserves all six existing source
+diagnostics and three source bodies; its formatter second pass is unchanged.
+The complete original LFS symbol scans reduce advisory IDs from 18 to 10
+with none added, not a no-vulnerability or exploitability result.
+
+All 212 complete, eleven unique-terminal and four predecessor-cache archive
+members match their retained manifests. Exact source/member aliases preserve
+all 163 originals from the retired duplicate archive; the old kegs, eight
+named cache paths, duplicate archive and exact stage are absent. Recovery
+stays with its existing consumer. No new archive, installation, scan, source
+edit, service or App lifecycle follows. This closes changed tool maintenance,
+not Manager production activation, warm Skills or the whole eight-outcome goal.
 
 [Original Python Playwright safety-patch closure](agents-installed-2026-09-30.json#native_20261023_Playwright1641_OMH_original_owner_delivery_acceptance)
 accepts 1.64.1 through its existing UV owner on unchanged Python 3.12.
