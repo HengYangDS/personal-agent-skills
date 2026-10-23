@@ -2246,6 +2246,15 @@ does not prove credential rotation/revocation or authorize history rewriting.
 All released stages have their recorded exact absence checks; foreign state
 and required failures are not disposable by age or by lack of a process.
 
+[Six historical capture references](agents-installed-2026-09-30.json#native_20261023_six_historical_capture_references_and_exact_preservation)
+replace only two frozen cleanup manifests, three historical full-tree payloads
+and one old inventory output with the existing immutable Git/blob/pointer contract.
+The complete original remote blob equals signed `7e22a68`; all 86 root values
+and 1,811 manifest rows reconstruct exactly. The historical working file falls
+from 8,193,612 to 6,798,428 bytes. Failures, metadata, source bodies, recovery and
+history are preserved. This is working-set housekeeping, not reclaimed Git-history
+space or new Skill capability. No new stage, helper, source or consumer is created.
+
 The [messaging manifest compaction](agents-installed-2026-09-30.json#native_20261020_messaging_historical_manifest_compaction)
 replaces only three historical cleanup arrays with pinned complete Git/blob/pointer
 references. All 1,521 original rows reconstruct exactly; the receipt shrinks from
