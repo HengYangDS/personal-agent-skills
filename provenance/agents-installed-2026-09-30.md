@@ -17,8 +17,13 @@ closes the fixed official artifact and original CLI fixture, not production
 activation. The installed bundle is 1.43.0; the active stamped bridge is 1.42.2
 and the running App still maps the predecessor. Root owns its source/upgrade;
 Fleet remains the sole Hermes/RepoWise configuration and lifecycle writer.
-An original GUI control timed out; driver daemon absence and unknown TCC do
-not prove the Mac is locked. Stop unchanged probes. The next dependent action
+The [source-bound CLI diagnosis](agents-installed-2026-09-30.json#native_20261023_Manager_CLI_transient_lock_diagnosis_and_exact_custody)
+now localizes the native twenty-second busy error to repository-lock waiting
+during background operations. After independent contention release, native
+status and the complete 17,998-byte Skill read pass. This is transient
+contention, not proved permanent deadlock, database corruption or a repair.
+The original GUI entrance still times out. Preserve backup preference and the
+original lock inode; no unchanged list or GUI replay. The next dependent action
 is supported quiet native cutover with complete preservation and actual App,
 bridge and library readback, not another version survey or manual bridge copy.
 
@@ -1008,6 +1013,16 @@ leave all-text contrast, semantic motion, narration/subtitles, continuous human
 approval and taste unproved.
 
 ### Actual Hermes update/withdrawal/refusal/restoration and Manager complete-body GUI
+
+[The complete 23 October CLI diagnosis originals](skill-stack-doctor/manager-cli-lock-20261023.zip)
+retain the native failure, exact owned-process sample, released-lock status and
+complete Skill response. All sixteen stage members reconstruct through this
+archive and two identical fixed predecessor source members. The native CLI
+failed after 20.0327 seconds, then status and a full read passed after observed
+contention release. No production source, configuration, selection, backup
+preference or lock-file change occurred. This changes the diagnosis and next
+action; it closes no new runtime gap. The original GUI entrance remains
+unavailable and Manager 1.43.0 live activation remains unaccepted.
 
 [The complete public 1.43.0 original](skill-stack-doctor/manager-1430-retained-native-20261023.zip)
 retains 75 members, including fifteen fixed official blobs, full native inputs,
