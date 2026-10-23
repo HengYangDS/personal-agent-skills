@@ -117,6 +117,14 @@ signed `fee33132`, this path, `Current checkpoint`.
 
 ### Accepted work to reuse
 
+- [Obsidian 1.14.5 and the selected Semantica source reads](agents-installed-2026-09-30.json#native_20261023_Obsidian1145_Semantica_current_source_independent_acceptance)
+  are independently accepted from the completed Fleet delivery. All 634 current
+  Obsidian objects match the retained native manifest; original CLI version and
+  loaded executable agree. The saved complete 8,830/7,894-byte note reads and
+  five Semantica neighbor bodies equal their current sources. Both original
+  archives retain their complete digests; the two stages and old cask/cache
+  paths are absent. GUI/private-state recovery, automatic freshness and general
+  revocation remain unaccepted. No upgrade, model task or restart was replayed.
 - [Original Playwright patch and OMH native boundary](agents-installed-2026-09-30.json#native_20261023_Playwright1641_OMH_original_owner_delivery_acceptance)
   are independently accepted from changed Fleet delivery. Playwright
   passes the original headless task and restored-predecessor test; its current
@@ -1939,6 +1947,18 @@ equivalence still require their named native owners and material entry gates.
 This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
+
+[Obsidian's changed native delivery](agents-installed-2026-09-30.json#native_20261023_Obsidian1145_Semantica_current_source_independent_acceptance)
+now closes the installed 1.14.5 and original restarted-reader boundary, not its
+GUI or complete private-state recovery. All 634 installed objects match current
+bytes, modes, owners and literal links with no missing or extra path. The two
+saved full note reads remain equal to their current sources. Semantica's saved
+current node and five related-source bodies also match; neighbor metadata was
+not returned. The two complete original archives and retained predecessor
+digest pass; exact temporary stages and old cask/cache paths are absent. Their
+current archive modes are 0644, not a restrictive-private-custody claim. Fleet
+retains custody and recovery ownership. These completed reads need no replay;
+warm Agent, MCP consent, Manager activation and all eight outcomes remain open.
 
 [Original Ruff and Git LFS changed delivery](agents-installed-2026-09-30.json#native_20261023_Ruff0172_GitLFS381_original_changed_supply_and_cleanup_acceptance)
 now accepts Homebrew Ruff 0.17.2 and Git LFS 3.8.1. Current native versions
