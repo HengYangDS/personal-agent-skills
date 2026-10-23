@@ -655,6 +655,24 @@ updater or a forced update.
 
 ### Useful selected native Skills and triggering
 
+[Two current-source editorial pages](agents-installed-2026-09-30.json#native_20261023_two_editorial_current_source_same_ID_complete_native_read_acceptance)
+now preserve their original IDs at overview v7 and module v9. All thirteen
+fixed-source inputs match signed `3572c8c`; six overview and two module
+replacements preserve every unselected paragraph and the existing thread-reader
+repair. Root completely reads the original 193-page export's two selected bodies,
+the 5,216-byte overview through the original read-only SDK, and the 6,105-byte
+module through the native CLI. Original SDK rehearsal/history/restoration and
+non-target SQL/vector preservation remain issuer-qualified. Full source, candidate,
+export, failure and recovery originals retain restricted archive custody.
+The original Hermes MCP call instead returns `CONNECTION_CLOSED` / `-32603`;
+Fleet hands that changed connection boundary to its existing native owner.
+No model/embedding call or index rebuild is performed. Structural indexing
+remains at `3a6b77a` with semantic search off; native `index_behind=true` is not
+contradicted by this prose repair or grounds for a receipt-only update.
+Warm Skill lifecycle, current-rule runtime uptake, user-App GUI, semantic coverage,
+natural routing and actual MCP recovery remain unfinished. Released candidate
+scratch is retired only after complete archive parity and zero-holder verification.
+
 [The frozen business-source index refresh](agents-installed-2026-09-30.json#native_20261023_RepoWise_business_current_index_complete_public_read_and_exact_closeout_acceptance)
 now accepts original RepoWise 0.58 update at signed `3a6b77a`: exit zero in
 133.54 seconds, 193 structural pages rebuilt and no model calls. Root reads all
@@ -669,11 +687,12 @@ without repeating the live mutation. Private SQL/config/vector preservation
 remains issuer-qualified. Eleven native-store archive members are not decoded.
 The exact scratch and native update lock are absent; consumed full recovery
 remains with Fleet through its 24 October review and declared release condition.
-Both editorial bodies remain stale and semantic search is false. Hermes'
-production index is unchanged; warm Skill lifecycle, current-rule loading,
-semantic coverage and user-App acceptance remain unfinished. This supersedes
-only the old business-index freshness hold. Publication advances HEAD, so
-this receipt is not latest-HEAD acceptance or reason to repeat the update.
+The prose was stale at this structural-index observation; the later two-page
+acceptance above supersedes that prose hold only. Semantic search remains false
+and Hermes' production index is unchanged. Warm Skill lifecycle, current-rule
+loading, semantic coverage and user-App acceptance remain unfinished. Publication
+advances HEAD; neither receipt is latest-HEAD acceptance or reason to repeat
+the index update.
 
 [The complete original-session project overview](agents-installed-2026-09-30.json#native_20261023_Hermes_complete_project_overview_and_native_compaction_scope_acceptance)
 now returns all 4,555 source bytes through the existing official single-page
