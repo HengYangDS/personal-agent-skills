@@ -2242,6 +2242,21 @@ This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
 
+[Independent three-product installed-source acceptance](agents-installed-2026-09-30.json#native_20261024_three_original_stable_installed_and_changed_metadata_acceptance)
+closes complete WeCom 5.0.13/build 95049 files, links and directories, and the
+original Claude Code 2.1.309 binary and native version. MacTools 2.1.0 content
+matches, but all 410 group owners differ (20 to 80) and its public
+THIRD_PARTY_NOTICES.txt mode differs (0600 to 0644); do not claim complete
+metadata parity or change App permissions to hide it. WeCom's original manifest
+has no mode/owner fields. All 176 unique archive bodies read completely and
+its digest and restrictive mode agree. The stage and old cask directories are
+absent; the owner's 179 removed files lack a complete archive/disposable mapping.
+Fleet owns those explanations and actual post-upgrade consumers; the three
+named code recoveries remain. This Root performed no install, scan, model call,
+service change or cleanup. Manager cutover, warm Skills and the remaining
+five Brew gaps, three MAS updates and Hermes transition stay unfinished.
+Reuse the accepted scope; all eight outcomes and seven other actions remain.
+
 [The completed five-tool native batch](agents-installed-2026-09-30.json#native_20261023_five_tool_original_installed_and_exact_closeout_acceptance)
 accepts Homebrew JupyterLab 4.6.4_3, kubeseal 0.41.0, AWS CLI 2.38.5,
 GoReleaser 2.19.0 and Qwen Code 0.26.0. Root independently stream-compares all
