@@ -7,6 +7,21 @@ separate acceptance.
 
 ## Current checkpoint
 
+The 23 October original native read now confirms **272 IDs, 585 selected pairs,
+sixteen consumer classes and 111 undeployed packages**. All map IDs, names and
+choices match native state; all 272 entry paths exist. This is not a complete
+read of every package or proof that all running Agents can invoke them.
+
+[Manager 1.43.0 retained-state qualification](agents-installed-2026-09-30.json#native_20261023_Manager1430_retained_CLI_qualification_and_closeout)
+closes the fixed official artifact and original CLI fixture, not production
+activation. The installed bundle is 1.43.0; the active stamped bridge is 1.42.2
+and the running App still maps the predecessor. Root owns its source/upgrade;
+Fleet remains the sole Hermes/RepoWise configuration and lifecycle writer.
+An original GUI control timed out; driver daemon absence and unknown TCC do
+not prove the Mac is locked. Stop unchanged probes. The next dependent action
+is supported quiet native cutover with complete preservation and actual App,
+bridge and library readback, not another version survey or manual bridge copy.
+
 The eight outcome groups remain incomplete. The original Skills Manager and
 physical central library own Skills acquisition and selected Agent deployment.
 MCPorter and each service/client remain the operating owners; a unified MCP
@@ -177,16 +192,16 @@ signed `fee33132`, this path, `Current checkpoint`.
 
 ### Next operations and completion evidence
 
-| Outcome                                                                                                             | Existing owner                                  | Next operation and acceptance                                                                                                                                                                                                       |
-| ------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Complete sources](#complete-useful-skill-sources)                                                                  | Root; Fleet for deployment                      | Apply only a demonstrated gap or material official remedy through the same ID; prove complete content/notices, selected-reader refusal/restoration and rollback. Keep publisher PR/notice requests open.                            |
-| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                        | Fleet for Hermes/RepoWise; Root for other tasks | Use an effective supported original Hermes connection to read the existing PAS module and answer from it. Other task/routing duties retain their full inputs, outcome and non-route/refusal acceptance; no repeat of closed trials. |
-| [Manager and warm Agent lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Fleet                                           | Reconcile exact selected links/references/extras, then prove changed-body read, native withdrawal/refusal and full restoration on the affected running connection.                                                                  |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                           | Existing MCP and service/client owners          | Qualify GUI/catalog, identity/argument consent, selected tools and connected withdrawal/restoration. Context-mode prevention/history and REA/Codebase lifecycle remain separate open duties.                                        |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                                     | ETHOS writer; DDWG owners                       | Repair the shared admission/pipeline/config/lifetime owners, accept the changed installed/adopter consumer and actual readers, then complete formal landing. Keep all original task identities and full commitments.                |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                             | MEMORY owner                                    | Finish the original GUI and six Repair2 duties on materially changed supported inputs; retain full recovery and failed evidence. Review at active-work boundaries, without scheduler.                                               |
-| [Frozen stable-maintenance batch](#remaining-latest-stable-maintenance)                                             | Fleet and selected source/plugin owners         | Finish already-started warm-hook/session, Sogou/Multica/guest and recovery-release acceptance while preserving project constraints and intentional non-use.                                                                         |
-| [Local and remote closeout](#exact-local-and-remote-closeout)                                                       | Root and every changed operation owner          | Verify each changed batch's accepted effect, preserved state, signed full remote bytes and exact released residue before another batch.                                                                                             |
+| Outcome                                                                                                             | Existing owner                                   | Next operation and acceptance                                                                                                                                                                                                       |
+| ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Complete sources](#complete-useful-skill-sources)                                                                  | Root; Fleet for deployment                       | Apply only a demonstrated gap or material official remedy through the same ID; prove complete content/notices, selected-reader refusal/restoration and rollback. Keep publisher PR/notice requests open.                            |
+| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                        | Fleet for Hermes/RepoWise; Root for other tasks  | Use an effective supported original Hermes connection to read the existing PAS module and answer from it. Other task/routing duties retain their full inputs, outcome and non-route/refusal acceptance; no repeat of closed trials. |
+| [Manager and warm Agent lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root for Manager; Fleet alone for Hermes         | Complete supported quiet Manager cutover and affected readback; separately reconcile selected Hermes references/extras and prove changed-body read, withdrawal/refusal and restoration on its running connection.                   |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                           | Existing MCP and service/client owners           | Qualify GUI/catalog, identity/argument consent, selected tools and connected withdrawal/restoration. Context-mode prevention/history and REA/Codebase lifecycle remain separate open duties.                                        |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                                     | ETHOS writer; DDWG owners                        | Repair the shared admission/pipeline/config/lifetime owners, accept the changed installed/adopter consumer and actual readers, then complete formal landing. Keep all original task identities and full commitments.                |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                             | MEMORY owner                                     | Finish the original GUI and six Repair2 duties on materially changed supported inputs; retain full recovery and failed evidence. Review at active-work boundaries, without scheduler.                                               |
+| [Frozen stable-maintenance batch](#remaining-latest-stable-maintenance)                                             | Root for Manager; Fleet and source/plugin owners | Finish already-started Manager cutover, warm-hook/session, Sogou/Multica/guest and recovery-release acceptance while preserving project constraints and intentional non-use.                                                        |
+| [Local and remote closeout](#exact-local-and-remote-closeout)                                                       | Root and every changed operation owner           | Verify each changed batch's accepted effect, preserved state, signed full remote bytes and exact released residue before another batch.                                                                                             |
 
 The full preceding actions, checkpoint, receipts and recovery conditions are
 preserved at [signed `78b93a6`](https://github.com/HengYangDS/personal-agent-skills/blob/78b93a6fb16ee36010129d2ecd37d0477d4bd033/provenance/agents-installed-2026-09-30.md).
@@ -961,6 +976,28 @@ leave all-text contrast, semantic motion, narration/subtitles, continuous human
 approval and taste unproved.
 
 ### Actual Hermes update/withdrawal/refusal/restoration and Manager complete-body GUI
+
+[The complete public 1.43.0 original](skill-stack-doctor/manager-1430-retained-native-20261023.zip)
+retains 75 members, including fifteen fixed official blobs, full native inputs,
+results, failures and the member manifest. Official DMG identity, installed
+ten-entry bundle parity, strict signing and notarization pass. All retained
+production dependency values equal the accepted predecessor; advisory risks
+remain and binary reachability is unproved. New development dependencies were
+not installed.
+
+One native store passes 1.42.2 -> 1.43.0 -> 1.42.2 with the same package ID:
+full five-file update/rollback, withdrawal file-read refusal, reindex without
+resurrection, restoration, old-reader reopening and final native removal.
+All three original `show` outputs return the exact complete 3,346-byte body.
+The foreign fixture survives; the zero-Skill generated namespace is absent.
+Generated key/database/config values are excluded from evidence and hashing.
+The temporary public stage is released only after signed complete remote custody.
+
+This does not qualify GUI startup migration, changed-target copy-move behavior,
+production cutover or warm Agent refresh. Root owns the unfinished Manager
+lifecycle; Fleet owns only the Hermes/RepoWise transaction. Preserve the old
+active bridge and recovery until an effective supported native control completes
+quiet cutover, original bridge publication and affected GUI/library acceptance.
 
 The original Manager 1.42.2 installation, matched native update/withdraw/refuse/
 restore/removal journey and complete package/selected-target reading are accepted.
