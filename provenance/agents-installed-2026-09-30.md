@@ -655,6 +655,26 @@ updater or a forced update.
 
 ### Useful selected native Skills and triggering
 
+[The frozen business-source index refresh](agents-installed-2026-09-30.json#native_20261023_RepoWise_business_current_index_complete_public_read_and_exact_closeout_acceptance)
+now accepts original RepoWise 0.58 update at signed `3a6b77a`: exit zero in
+133.54 seconds, 193 structural pages rebuilt and no model calls. Root reads all
+24 public archive members, verifies all 4,885 complete source-manifest rows,
+and compares the original native symbol result to its complete current source.
+The issuer compares 1,876 keyed symbols from 1,910 parser tuples; last-ID-wins
+storage explains the earlier caller assertion, not a proved upstream defect.
+The original update replaced editorial prose with templates. Original SDK
+restoration returns both complete 4,555-byte overview and 5,821-byte module
+bodies; failed FTS-shadow-row and owning-lock assertions remain preserved,
+without repeating the live mutation. Private SQL/config/vector preservation
+remains issuer-qualified. Eleven native-store archive members are not decoded.
+The exact scratch and native update lock are absent; consumed full recovery
+remains with Fleet through its 24 October review and declared release condition.
+Both editorial bodies remain stale and semantic search is false. Hermes'
+production index is unchanged; warm Skill lifecycle, current-rule loading,
+semantic coverage and user-App acceptance remain unfinished. This supersedes
+only the old business-index freshness hold. Publication advances HEAD, so
+this receipt is not latest-HEAD acceptance or reason to repeat the update.
+
 [The complete original-session project overview](agents-installed-2026-09-30.json#native_20261023_Hermes_complete_project_overview_and_native_compaction_scope_acceptance)
 now returns all 4,555 source bytes through the existing official single-page
 RepoWise SDK and original Hermes terminal. Both complete saved terminal bodies
