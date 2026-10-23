@@ -27,14 +27,15 @@ bridge, alter native stores, restart protected sessions or replay an unchanged
 refused entrance. The complete original qualification remains in
 [the Manager section](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui).
 
-CLI-Hub and `review-animations` have published complete-source repairs; their
-central entries still retain their predecessors. CLI-Hub's original revision
-check now succeeds with process-only HTTP/1.1, but its native fetch/update still
-fails before changing production content. The [complete diagnosis](agents-installed-2026-09-30.json#native_20261024_CLI_Hub_native_fetch_handshake_diagnosis_and_closed_retry_boundary)
-changes the next action, not the repair status. Fleet alone closes the actual
-Hermes warm-policy release; Root completes the admitted same-ID source
-transaction only on a materially effective supported route. Full content,
-notice, reference and rollback duties stay in [the source section](#complete-useful-skill-sources).
+CLI-Hub's complete published source now reaches the central package through
+[the original same-ID update](agents-installed-2026-09-30.json#native_20261024_CLI_Hub_original_same_ID_production_update_and_native_video_selection).
+A native process-only Git transport uses the existing source checkout after full
+remote custody; it changes no permanent source binding or configuration.
+The complete source, Manager read and library publication pass. Running-Agent
+invocation/withdrawal remain unproved. Central `review-animations` still retains
+its predecessor; Fleet alone completes the actual Hermes warm-policy release
+before Root's admitted update. Full source, notice and recovery duties stay in
+[the source section](#complete-useful-skill-sources).
 
 Skills Manager stays the sole operating library owner. Magpie is the selected
 consolidated alternative, not ready failover; CC Switch is a genuine
@@ -379,6 +380,30 @@ The companion JSON's current next actions carry the same owner and unfinished
 effect; complete earlier wording remains at signed `3a95efd9`, not a second ledger.
 
 ### Complete useful Skill sources
+
+[CLI-Hub production source repair](agents-installed-2026-09-30.json#native_20261024_CLI_Hub_original_same_ID_production_update_and_native_video_selection)
+completes the original same-ID update in 7.008 seconds. Native Git `insteadOf`
+is process-only and uses the existing source checkout whose full signed remote
+tree and bodies were verified. The unchanged public URL/subpath and null branch
+remain; no mirror, controller, credential change, vendor patch or cache seed
+is added. The complete 5,955-byte entry, 5,477-byte publisher reference and
+Apache notice match all three published source files and modes.
+
+All 272 native rows, 584 choices and both selected target links are preserved;
+3,645 unrelated public objects pass executed byte/mode/owner/inode comparison.
+The transient raw inode preimage vector was not retained during compaction;
+full content/mode/owner/link originals reconstruct from the fixed predecessor.
+The complete Manager read and current-source check pass. Signed library
+`4b517a0` has complete remote tree, entry and recovery-map readback; the map
+records the acquired revision without inventing an immutable pin.
+
+The [twenty-member complete original](cli-hub-meta-skill/native-verified-local-source-update-20261024.zip)
+retains native results, current public manifest and the useful video-provider
+selection. Root loads the full installed entry and the original CLI-Hub selects
+existing FFmpeg for offline assembly and encoding. No new harness is needed
+for those two capabilities; no video or aesthetic quality is claimed.
+Running-Agent invocation, withdrawal and restoration remain unproved. The
+preceding network failures remain evidence; do not repeat them unchanged.
 
 [CLI-Hub complete-source guidance reconciliation](agents-installed-2026-09-30.json#native_20261024_CLI_Hub_complete_publisher_guidance_and_native_failure_closeout)
 preserves the full 5,477-byte publisher entry and notice, replacing a duplicate
