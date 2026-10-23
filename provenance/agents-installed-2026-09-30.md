@@ -26,8 +26,15 @@ three of four field-preservation checks pass, one fails. Latest reviewed stable
 0.1.1326 changes Skills update/CLI handling for upstream removal and adds WSL
 MCP health checks. Twenty of the twenty-three baseline blobs still match;
 the reviewed startup, model/session migration and Hermes target paths are unchanged.
-Its binary is not tested; do not replay the boundary or claim production damage.
-Manager remains the sole operating Skills owner.
+The 23 October source-only refresh finds stable 0.1.1327 at fixed commit
+`398803e3`, with seven new commits and 37 changed paths. Twenty-one of the
+twenty-three scoped baseline paths still match 0.1.1326. Complete changed
+settings, Claude adapter, GUI API/shell and provider-migration bodies show
+proxy retention, subagent-effort and model-editor changes, not a supported
+Library-only startup or Hermes reference transaction. The reviewed startup,
+Codex session and Hermes target blobs still match. Issue 3291 remains open
+without comments. Neither new binary nor GUI was run; do not replay the
+boundary or claim production damage. Manager remains the sole operating owner.
 
 Root has submitted [Magpie Issue 3291](https://github.com/yetone/magpie/issues/3291)
 with the complete public reproduction and a request for supported Library-only
@@ -72,6 +79,21 @@ and comparison `magpie_safety_migration_delta` retain the changed gate,
 current metadata, full failed calls and fixed-source manifests. Complete
 preceding checkpoint and action remain at signed `3b4cad85`, this path and
 the matching JSON `/next_actions/3`. All eight outcomes and writers remain active.
+
+The 23 October retrospective distinguishes useful delivery from maintenance:
+more sources, tests, custody or candidates do not by themselves finish the
+user's Skills/MCP system. The remaining critical boundaries are native running
+consumer reading/withdrawal/restoration, MCP identity/argument consent and
+GUI/marketplace use, MEMORY output/lifecycle quality, and actual shared CI/offline
+migration. Stop unchanged assays and rolling release surveys. Keep complete
+publisher sources, one operating library and native agent-specific capabilities;
+apply MECE to task ownership and DRY to duplicated implementation or policy,
+not to shortening independent publisher procedures. Finish one changed user
+outcome and its exact recovery/cleanup before starting another batch.
+The current recovery map contains 272 rows and 585 choices, including ten
+undeployed OMH packages; this is a full map observation, not fresh DB or
+all-running-Agent availability acceptance. Complete previous checkpoint:
+signed `fee33132`, this path, `Current checkpoint`.
 
 ### Accepted work to reuse
 
@@ -142,6 +164,16 @@ the matching JSON `/next_actions/3`. All eight outcomes and writers remain activ
   are accepted from the completed owner delivery; current and rollback manifests
   validate and full native originals remain. Public/platform supply and actual
   CI/offline migration are the next dependencies, not another installation test.
+  [The accepted ETHOS supplier retirement and native custody](agents-installed-2026-09-30.json#native_20261023_ETHOS_supplier_retirement_and_complete_native_custody_acceptance)
+  now closes the exact `20261022-installed-ci-projection` worktree, local branch
+  and lease. Native terminal effects are complete with none remaining. Root
+  verifies all 207 qualification files, 59,106 report files and 19 terminal
+  controls against complete retained inventories and CRC, plus the full
+  development-supply archive digest and restrictive archive modes. Per-file
+  mode parity is not asserted because the report inventories lack that field.
+  The exact 27 temporary paths and two directories are absent; immutable
+  originals remain with their named supply, CI and recovery consumers.
+  This is supplier retirement, not public/platform delivery or DDWG CI migration.
 
 ### Next operations and completion evidence
 
@@ -1643,6 +1675,15 @@ only if actually required. Preserve foreign detached Claude work, installed
 predecessors and native custody. No ETHOS source/config write, full proof replay,
 new courier, per-Skill tasks convention or parallel policy follows.
 
+The [exact installed-CI supplier retirement](agents-installed-2026-09-30.json#native_20261023_ETHOS_supplier_retirement_and_complete_native_custody_acceptance)
+is accepted once: complete native controls, qualification/report archives and
+retained supply match their declared original bytes; selected supplier path,
+branch and lease are absent. The remaining dependency is qualified public or
+preprovisioned per-platform supply, then actual DDWG CI/offline consumption
+and native admission/sync/archive/publication. Task ownership alone is not
+evidence that public supply is executing. Do not revive the retired lane or
+retire still-consumed offline tools before their replacement is accepted.
+
 ### Active-work retrospective and MEMORY incident closure
 
 [Official Hindsight 1.1.0 native recovery](agents-installed-2026-09-30.json#native_20261022_Hindsight110_original_consumer_and_closeout_acceptance)
@@ -2336,6 +2377,16 @@ Library-only startup or migration remedy. The reviewed startup, model/session
 migration and Hermes target blobs remain unchanged. The new binary/GUI were
 not tested; Issue 3291 remains open with no response. The existing comparison
 records exact full-blob identities and the unchanged takeover decision.
+
+The [23 October 0.1.1327 source-only refresh](agents-installed-2026-09-30.json#native_20261023_Magpie1327_source_boundary_and_retrospective_decision)
+adds seven commits and 37 changed paths at `398803e3`; the full fixed tree
+has 6,109 entries. Twenty-one of the twenty-three scoped baseline paths are
+unchanged from 0.1.1326. Complete changed settings, Claude adapter, GUI API/shell
+and provider-migration bodies show proxy retention, subagent-effort, model-editor
+and provider changes. The reviewed CLI/backend/Codex-session/Hermes target
+paths still match; no safe Library-only or lossless native migration remedy
+is qualified. Issue 3291 is open with no comments. Retain the decision without
+another startup, binary, GUI or failed Hermes fixture trial.
 
 The original Manager 1.42.2 metadata and recovery map agree on all 262 IDs,
 names, sources, tags, presets and 585 choices across sixteen consumer classes.
