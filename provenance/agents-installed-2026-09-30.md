@@ -134,7 +134,10 @@ signed `fee33132`, this path, `Current checkpoint`.
   Their detailed acceptance stays in [the task section](#useful-selected-native-skills-and-triggering).
 - [Official Hindsight 1.1.0](agents-installed-2026-09-30.json#native_20261022_Hindsight110_original_consumer_and_closeout_acceptance)
   installation, retained data and original native reads are accepted.
-  Original browser/GUI, guard equivalence and six Repair2 actions remain open.
+  [The bounded local-use trust repair](agents-installed-2026-09-30.json#native_20261023_MEMORY_local_use_trust_native_read_and_retrospective_acceptance)
+  now corrects the original GUI History notice and separates original, generated
+  and curated content. Current native recall/history and existing owner screenshots
+  are independently read; all six full Repair2 duties remain open.
 - [The public macOS alpha.6 consumer](agents-installed-2026-09-30.json#native_20261022_public_macos_cold_offline_consumer_and_exact_cleanup_acceptance)
   has partial cold/offline and exact-cleanup acceptance. Full floor,
   CI-equivalent execution and final migration are unproved.
@@ -199,7 +202,7 @@ signed `fee33132`, this path, `Current checkpoint`.
 | [Manager and warm Agent lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root for Manager; Fleet alone for Hermes         | Complete supported quiet Manager cutover and affected readback; separately reconcile selected Hermes references/extras and prove changed-body read, withdrawal/refusal and restoration on its running connection.                   |
 | [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                           | Existing MCP and service/client owners           | Qualify GUI/catalog, identity/argument consent, selected tools and connected withdrawal/restoration. Context-mode prevention/history and REA/Codebase lifecycle remain separate open duties.                                        |
 | [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                                     | ETHOS writer; DDWG owners                        | Repair the shared admission/pipeline/config/lifetime owners, accept the changed installed/adopter consumer and actual readers, then complete formal landing. Keep all original task identities and full commitments.                |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                             | MEMORY owner                                     | Finish the original GUI and six Repair2 duties on materially changed supported inputs; retain full recovery and failed evidence. Review at active-work boundaries, without scheduler.                                               |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                             | MEMORY owner                                     | Reuse the accepted local-use trust/read repair; finish six full Repair2 duties only on materially changed native inputs. Preserve original Desktop/guard/history limits and recovery; no unchanged GUI replay or scheduler.         |
 | [Frozen stable-maintenance batch](#remaining-latest-stable-maintenance)                                             | Root for Manager; Fleet and source/plugin owners | Finish already-started Manager cutover, warm-hook/session, Sogou/Multica/guest and recovery-release acceptance while preserving project constraints and intentional non-use.                                                        |
 | [Local and remote closeout](#exact-local-and-remote-closeout)                                                       | Root and every changed operation owner           | Verify each changed batch's accepted effect, preserved state, signed full remote bytes and exact released residue before another batch.                                                                                             |
 
@@ -1740,13 +1743,13 @@ native case-insensitive HTTP headers without a vendor patch. Agent Memory has
 no Git remote.
 
 The exact qualification scratch is absent; complete failed originals and
-restrictive full-snapshot recovery remain. Original GUI visibility, retained
-guard equivalence and all six Repair2 actions are still unfinished. A fresh
-native inventory after the human reports unlock still says Mac locked and
-contains no original Hindsight tab; no input, Raise, new tab, repeated unlock
-request or bypass follows. Recovery waits for its original GUI/transition
-consumer and must protect writes made since reopening. Package-only downgrade
-is insufficient. The expired generation/history window is not renewed.
+restrictive full-snapshot recovery remain. That batch's lock/tab refusal is
+historical, not a current lock or universal GUI failure claim. The changed
+bounded local-use release below accepts a specific original browser/read slice;
+retained guard equivalence and all six complete Repair2 actions remain unfinished.
+Recovery still protects writes made since reopening and waits for its exact
+transition consumer. Package-only downgrade is insufficient, and the expired
+generation/history window is not renewed.
 
 Activity-bound review, task-selected Skill and large-input rules exist and have
 selected complete-read/prompt-assembly evidence. Files on disk do not prove
@@ -1792,7 +1795,8 @@ the reported sixteen-root cleanup and private preservation are not repeated or
 independently reread here.
 
 R1 delivers source-preserving read-only history, reviewed knowledge and selected
-code context. The exact Mem0 scope is empty, not useful fact retrieval.
+code context. At that R1 checkpoint the exact Mem0 scope was empty; the later
+useful fact retrieval below supersedes only that dated empty-scope observation.
 The original owner accounts for 556 spans and retains 548 failure markers;
 derived consolidation, generation fidelity and the 517 historical pending
 candidates are not thereby repaired. Broader desktop/model, current-source
@@ -1838,6 +1842,30 @@ support and guard-equivalence remain unresolved. No execution window is renewed.
 Native registration and branch checks show the absorbed repair lane is absent;
 the foreign Claude worktree and unread `semantica.log` remain. The owner reports
 private preservation/cleanup; Root does not certify those uninspected bodies.
+
+[Bounded local-use trust/read acceptance](agents-installed-2026-09-30.json#native_20261023_MEMORY_local_use_trust_native_read_and_retrospective_acceptance)
+now verifies signed canonical `c6bd13d8` and all eight selected public blobs.
+The actual History code no longer calls a scoped history read source-checked;
+its HTML visibly separates original source, generated knowledge requiring review
+and curated Mem0 facts. Root reads the complete original RED/default test logs:
+the old notice fails its regression; the source batch records 586 passes and
+16 integration exclusions. No unchanged full suite is replayed.
+
+This Root native consumer returns the complete retained decision and single
+ADD history at the same project scope/revision, and its complete immutable Git
+source is reopened. Both existing original-owner screenshots visibly show the
+corrected History/trust notices and matching record. This is independent public
+source/log/image and native-Mem0 acceptance, not a new Root operation of that
+browser. Authenticated Hindsight original/chunk equality, private preservation
+and five cache removals remain owner-qualified. The exact absorbed lane and
+branch are absent; the foreign worktree and unread `semantica.log` remain.
+No service restart, fact write, new stage or production mutation follows.
+
+All six complete Repair2 checkboxes remain unchecked. Useful Hermes/Film
+synthesis, safe AIGW source/page ownership, actual historical recovery with
+whole-chain bounds, original Desktop lifecycle and individual official guard
+equivalence still require their named native owners and material entry gates.
+This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
 
