@@ -1308,12 +1308,30 @@ payloads and exact scratch absence. The native archive also contains 455 macOS
 AppleDouble provenance records; they are metadata, not missing or extra schemas.
 At the owner's observation there are fifteen bridges, not the prior fourteen;
 that dated count is not a refreshed current inventory or exact chat attribution.
-Production cutover, live rollback and original-consumer use remain unaccepted.
+Production cutover and live rollback remain unaccepted; the restored compact
+call below closes only the earlier original-consumer invocation gap.
 The existing lifecycle/window owners must prove actual original-holder quiet and
 exact restoration before Fleet's source/database/image maintenance batch. The
 read-only composed-route receipt preserves all nine original commitments; Root
 verified its full bytes/mode and exact embedded predecessor reconstruction, not
 private configuration bodies or a live production transition.
+
+[The restored original-session MCP result](agents-installed-2026-09-30.json#native_20261023_Hermes_restored_MCP_compact_result_and_refusal_scope_acceptance)
+now accepts native discovery, full schema reading and both saved nested tool
+results without another model or tool call. The default returns a 1,573-byte
+historical Hermes summary, indexed five days earlier at `2cde9522c6fa`. Its
+omitted reference and `truncated=true` leave the full overview unaccepted;
+`completeness.capped=false` does not restore those 77 lines. The other result
+says `Repository not found` for the Skills source root. This is unavailable
+repository handling, not security authorization or withdrawn-tool refusal.
+Stored health/security suggestions are not current independently verified facts.
+The caller observation timed out, but both final native receipts are completed
+and the subscription is detached. The saved events are labels, not full deltas;
+complete tool rows and the final answer remain with Fleet. The separate CLI
+preview exits zero with `Target not found`, not a successful overview.
+Batch-array compliance, freshness, semantic search, GUI and exact private
+recovery remain unproved. Fleet alone restores required omitted content and
+proves actual withdrawn invocation refusal before migration. Reuse these calls.
 
 Fleet owns actual Hermes RepoWise work and warm lifecycle; the existing MCP
 task alone owns admitted REA/Codebase lifecycle, MEMORY owns Semantica.
