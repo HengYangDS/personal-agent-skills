@@ -149,6 +149,11 @@ rollback remain. Full publication and caller-failure scope is in the receipt's
 
 ### Accepted work to reuse
 
+- [Codex 0.164.0 and complete Skills reference closeout](agents-installed-2026-09-30.json#native_20261024_Codex0164_complete_owner_delivery_and_reference_closeout_acceptance)
+  have independent current executable/completion, full-original custody and exact
+  released-path acceptance. Reuse the native qualification without another
+  install, app-server probe or render; production Manager and warm Agent duties
+  remain open.
 - [Obsidian 1.14.5 and the selected Semantica source reads](agents-installed-2026-09-30.json#native_20261023_Obsidian1145_Semantica_current_source_independent_acceptance)
   are independently accepted from the completed Fleet delivery. All 634 current
   Obsidian objects match the retained native manifest; original CLI version and
@@ -692,9 +697,12 @@ All sixty pages have overview-sheet inspection; selected detailed pages and
 browser views show no evident clipping or overlap in that scope. The PDF is
 untagged; fine typography of every character, screen-reader and WCAG acceptance
 are not asserted. No publisher Skill, ID, source, tag, preset, selection, model,
-credential or user foreground changed. Root finishes signed publication and
-exact stage/superseded-derived-output cleanup in the same batch; complete old
-originals remain in their published archive. The same eight outcomes stay open.
+credential or user foreground changed. Signed `9f59551` publication and exact
+stage/superseded-output cleanup are complete: all 6,402 remote tree entries and
+three changed blobs match, the 106-file stage and two old derived outputs are
+absent, and complete originals remain in their published archives. The
+[closeout acceptance](agents-installed-2026-09-30.json#native_20261024_Codex0164_complete_owner_delivery_and_reference_closeout_acceptance)
+records independent current digest/path checks. The same eight outcomes stay open.
 
 [Two current-source editorial pages](agents-installed-2026-09-30.json#native_20261023_two_editorial_current_source_same_ID_complete_native_read_acceptance)
 now preserve their original IDs at overview v7 and module v9. All thirteen
@@ -888,7 +896,7 @@ not measured model advantage, universal triggering or warm-session acceptance.
 No new artifact tree, helper, install, deployment or policy is introduced.
 
 Useful delivered outcomes include the complete Chinese
-[current HTML/PDF reference](skill-stack-doctor/skills-reference-current-20261020.zip),
+[historical 20 October HTML/PDF reference](skill-stack-doctor/skills-reference-current-20261020.zip),
 its [actual-browser correction](agents-installed-2026-09-30.json#native_20261019_reference_browser_correction_and_acceptance),
 the maintained English README and the
 [editable presentation](agents-installed-2026-09-30.json#native_20261018_native_presentation_task_and_MCP_owner_acceptance).
@@ -2265,6 +2273,15 @@ equivalence still require their named native owners and material entry gates.
 This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
+
+[Changed official Codex CLI 0.164.0 delivery](agents-installed-2026-09-30.json#native_20261024_Codex0164_complete_owner_delivery_and_reference_closeout_acceptance)
+now has independent complete-original and current-installation acceptance. All
+101 manifest payloads plus the manifest are read; current executable and three
+native completion digests match. The exact old 0.163 keg, owned cutover stage and
+released predecessor code recovery are absent. Complete original version, help,
+signature and isolated app-server controls retain their scoped acceptance; no
+upgrade, model call or protected Desktop restart is replayed. Manager production
+cutover, warm consumers and all other maintenance duties remain unfinished.
 
 [Changed Graphify and native-prefix acceptance](agents-installed-2026-09-30.json#native_20261024_Graphify095_prefix_housekeeping_and_maintenance_correction_acceptance)
 now closes original UV Graphify 0.9.95 installation and exact six-link cleanup.
