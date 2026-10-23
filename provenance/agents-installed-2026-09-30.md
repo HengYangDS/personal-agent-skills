@@ -672,6 +672,30 @@ updater or a forced update.
 
 ### Useful selected native Skills and triggering
 
+[The complete 24 October Skills reference](agents-installed-2026-09-30.json#native_20261024_complete_current_Skills_reference_and_retrospective_delivery)
+now presents all 272 actual central packages, 585 choices and sixteen consumer
+classes as a searchable HTML reference and sixty-page PDF. All names, IDs and
+complete descriptions agree with the native catalog; 111 undeployed entries
+remain clearly unselected. Combined task/Agent search, native table headers,
+keyboard navigation, 1280/390/320 layouts, the complete 14,886-byte entry click
+and all 274 local links pass in original independent headless Chromium. The
+sealed archive downloads byte-for-byte. This is a useful reference, not proof
+of upstream authenticity, every required resource, natural triggering or warm
+Agent availability. Raw Gitleaks reports two public executable-identity fields,
+not secret values; the complete redacted report and classification are retained.
+
+Complete sources, native input/map, producer, outputs, screenshots and both
+caller corrections remain in the 47-member
+[dated original archive](skill-stack-doctor/skills-reference-current-20261024.zip).
+The final PDF refers to this durable input owner, not retiring staging paths.
+All sixty pages have overview-sheet inspection; selected detailed pages and
+browser views show no evident clipping or overlap in that scope. The PDF is
+untagged; fine typography of every character, screen-reader and WCAG acceptance
+are not asserted. No publisher Skill, ID, source, tag, preset, selection, model,
+credential or user foreground changed. Root finishes signed publication and
+exact stage/superseded-derived-output cleanup in the same batch; complete old
+originals remain in their published archive. The same eight outcomes stay open.
+
 [Two current-source editorial pages](agents-installed-2026-09-30.json#native_20261023_two_editorial_current_source_same_ID_complete_native_read_acceptance)
 now preserve their original IDs at overview v7 and module v9. All thirteen
 fixed-source inputs match signed `3572c8c`; six overview and two module
