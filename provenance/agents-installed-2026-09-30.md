@@ -214,7 +214,7 @@ signed `fee33132`, this path, `Current checkpoint`.
 | [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                        | Fleet for Hermes/RepoWise; Root for other tasks  | Reuse the accepted original-session module read and answer. Fleet next proves connected MCP refusal/restored query and warm changed-Skill lifecycle. Other full task/routing duties remain; no module-query or closed-trial replay. |
 | [Manager and warm Agent lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root for Manager; Fleet alone for Hermes         | Complete supported quiet Manager cutover and affected readback; separately reconcile selected Hermes references/extras and prove changed-body read, withdrawal/refusal and restoration on its running connection.                   |
 | [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                           | Existing MCP and service/client owners           | Qualify GUI/catalog, identity/argument consent, selected tools and connected withdrawal/restoration. Context-mode prevention/history and REA/Codebase lifecycle remain separate open duties.                                        |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                                     | ETHOS writer; DDWG owners                        | Repair the shared admission/pipeline/config/lifetime owners, accept the changed installed/adopter consumer and actual readers, then complete formal landing. Keep all original task identities and full commitments.                |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                                     | ETHOS writer; DDWG owners                        | Finish same-lane CI/public supply and exact release/offline acceptance; separately qualify working/candidate link inputs. Reuse completed e355/cold-custody evidence, preserve full tasks and native landing authority.             |
 | [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                             | MEMORY owner                                     | Reuse the accepted local-use trust/read repair; finish six full Repair2 duties only on materially changed native inputs. Preserve original Desktop/guard/history limits and recovery; no unchanged GUI replay or scheduler.         |
 | [Frozen stable-maintenance batch](#remaining-latest-stable-maintenance)                                             | Root for Manager; Fleet and source/plugin owners | Finish already-started Manager cutover, warm-hook/session, Sogou/Multica/guest and recovery-release acceptance while preserving project constraints and intentional non-use.                                                        |
 | [Local and remote closeout](#exact-local-and-remote-closeout)                                                       | Root and every changed operation owner           | Verify each changed batch's accepted effect, preserved state, signed full remote bytes and exact released residue before another batch.                                                                                             |
@@ -1402,6 +1402,36 @@ is authorized by this summary.
 
 ### One native task-artifact completion contract
 
+[Complete cold-member custody and installed link-input diagnosis](agents-installed-2026-09-30.json#native_20261023_DDWG_complete_cold_custody_and_installed_link_input_gap_acceptance)
+close one historical transport duty, not the shared product migration. Root
+reads the original native successor, controls and terminal bodies; the old
+member is absent. All sixteen embedded originals, 95,091 decoded bytes, and
+thirty-eight declared control payloads retain exact lengths and digests. The
+two actual consumer readbacks and original release preview/apply remain in
+restrictive custody. The exact retired stage is absent; source, failures and
+historical obligations remain. No test or native release is replayed.
+
+The complete e355 link-input originals confirm an unresolved implementation
+boundary: a valid tracked working edit returns UNKNOWN with a committed-size
+error, while a non-ignored broken candidate is omitted and the provider reports
+PASS for only two files. All twenty-three original ZIP entries match the native
+member manifest, and its exact fixture stage is absent. The existing shared
+owner must qualify these input modes without weakening committed SourceTree
+proof, enlarging its size allowance or adding another checker. This gap does
+not expand alpha.8 prerequisites. Preserve newly active DDWG source work;
+current canonical main remains distinct from its advancing writer.
+
+The source-bound supplier proof at `1df17459` has thirty-six passing original
+checks, 7,550 passing unit/architecture tests and three skips. Its raw npm
+audit still blocks on six package matches and two advisory IDs; the existing
+native risk decision permits the scope. This is not a clean audit, current-HEAD
+proof, hosted CI or public release. Reuse its e355 installation/compatibility
+acceptance. The existing writers first finish same-lane CI composition and
+qualified public or preprovisioned per-platform supply, then the separate
+exact-release/offline and native landing gates. Root supplies no actor or
+human merge approval. Complete prior action and prose remain at signed
+`57ee36ccb5a6a6ac82ebc7f3f4a3732efdb8e0cd`, this path and JSON `/next_actions/4`.
+
 [Changed data-page reader and exact terminal custody](agents-installed-2026-09-30.json#native_20261023_DDWG_changed_data_reader_and_terminal_custody_acceptance)
 close the new local preview slice at signed `a32b3c9`: the existing independent
 verifier accepts all eight conjunctive admission conditions and the illustrative
@@ -1414,9 +1444,9 @@ Final Forge reading, light/dark parity, whole-document semantics, team adoption,
 public/platform supply and tasks 2.40/3.5 remain unfinished. Root changes no DDWG
 source, native record, task state or custody and grants no evidence release.
 
-[Current supplier gate and delivery boundaries](agents-installed-2026-09-30.json#native_20261023_ETHOS_current_landing_gate_and_delivery_boundary)
-bind the next operation to the existing release writer, not another source survey.
-The original exact-worktree status reports `candidate_base_stale` at signed
+[Earlier release-lane gate and preserved delivery boundaries](agents-installed-2026-09-30.json#native_20261023_ETHOS_current_landing_gate_and_delivery_boundary)
+retain their original release-lane qualification, not current whole-supplier status.
+That exact-worktree observation reported `candidate_base_stale` at signed
 `efc4986a3`; the writer confirms this known baseline gate and must obtain a fresh
 exact-HEAD preview under its own identity before the human merge decision.
 Root's missing invocation identity is a caller limitation, not a writer defect.
