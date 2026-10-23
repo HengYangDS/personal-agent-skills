@@ -1128,6 +1128,27 @@ Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
 
+[The complete original omission recovery and withdrawn-call refusal](agents-installed-2026-09-30.json#native_20261023_Hermes_complete_omission_and_same_connection_withdrawal_acceptance)
+now close two distinct original Hermes boundaries without replay. All 77 historical
+navigation lines equal the original reference; the sole byte difference is the
+final LF removed by original terminal `output.strip()`. This restores 73 omitted
+module-name/path entries, not full overview prose or a fresh semantic index.
+The exact previously discovered tool then refuses through the same retained
+session's original `tool_call` after selected disable and native reconciliation.
+Its native unknown-registered-name error means the withdrawn entry is unavailable,
+not identity or permission denial. Both first false comparisons remain intact;
+the original source and complete public results qualify the correction.
+
+The old selected bridge is absent, its replacement has the unchanged gateway
+as parent, and unselected children remain. Complete configuration bytes, comments,
+mode and owner restore in the issuer's public result; Root does not read private
+configuration or secret hashes. A useful call after this exact restore, all old
+definition/pool release, identity/argument consent and production migration remain
+unaccepted. Fleet alone completes those native effects and warm changed-Skill
+lifecycle. Reuse the completed omission and refusal calls. Complete preceding
+action remains at signed `81f070ab`, JSON `/next_actions/3`; all eight outcomes
+and seven other actions stay active.
+
 [The reviewed LangGraph note's original shared read](agents-installed-2026-09-30.json#native_20261022_LangGraph_reviewed_note_original_shared_read_and_released_recovery_acceptance)
 now returns the complete 4,124-byte source through this Root conversation's
 original Semantica tool. Both content fields, all 26 nested metadata fields,
@@ -1348,8 +1369,9 @@ and the subscription is detached. The saved events are labels, not full deltas;
 complete tool rows and the final answer remain with Fleet. The separate CLI
 preview exits zero with `Target not found`, not a successful overview.
 Batch-array compliance, freshness, semantic search, GUI and exact private
-recovery remain unproved. Fleet alone restores required omitted content and
-proves actual withdrawn invocation refusal before migration. Reuse these calls.
+recovery remain unproved. The new complete omission and withdrawn-call acceptance above supersedes
+those two earlier open boundaries only. Full prose/freshness, useful call after
+the exact restore and all-holder release remain unfinished. Reuse these calls.
 
 Fleet owns actual Hermes RepoWise work and warm lifecycle; the existing MCP
 task alone owns admitted REA/Codebase lifecycle, MEMORY owns Semantica.
