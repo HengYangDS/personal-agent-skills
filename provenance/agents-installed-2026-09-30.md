@@ -655,8 +655,9 @@ all-prior-byte preservation remains unaccepted. Keep the original failure and
 correction; no history rewrite, model call or SDK replay resolves this by force.
 Both final receipts are completed and the subscription is detached. Root reads
 public originals and both recovery members; exact register candidates are absent.
-MCP omitted-content recovery, actual withdrawn invocation refusal, warm Skills,
-GUI and migration remain with Fleet. Reuse the complete project and module reads.
+MCP omitted-content recovery, actual withdrawn invocation refusal and one
+complete post-restoration useful read are now accepted in the MCP section below.
+Warm Skills, GUI and migration remain with Fleet. Reuse all accepted reads.
 
 [The original-session module task](agents-installed-2026-09-30.json#native_20261023_original_Hermes_module_task_independent_acceptance)
 now returns the complete 5,821-byte editorial page and a correct bounded answer
@@ -671,8 +672,8 @@ configuration and prior-history preservation are issuer-qualified, not Root
 private-store reads. The answer reports stale index and mock/nonsemantic search
 accurately. Current AGENTS differs from the historical page source; this task
 does not qualify complete current-rule loading or natural Skill selection.
-GUI, restored MCP query/refusal, all-holder migration, warm Skill lifecycle and
-full recovery remain open. Reuse the accepted task; Fleet remains sole writer.
+GUI, all-holder migration, warm Skill lifecycle and full recovery remain open.
+The restored MCP read/refusal is accepted below; Fleet remains sole writer.
 Complete predecessor: signed `063729a7c5d73ad6a7b7b1a2b1cb9a141307fceb`, JSON `/next_actions/1`.
 
 [The real thread-reader code review](agents-installed-2026-09-30.json#native_20261021_thread_metadata_identity_review_and_same_ID_delivery)
@@ -1142,12 +1143,29 @@ the original source and complete public results qualify the correction.
 The old selected bridge is absent, its replacement has the unchanged gateway
 as parent, and unselected children remain. Complete configuration bytes, comments,
 mode and owner restore in the issuer's public result; Root does not read private
-configuration or secret hashes. A useful call after this exact restore, all old
-definition/pool release, identity/argument consent and production migration remain
-unaccepted. Fleet alone completes those native effects and warm changed-Skill
+configuration or secret hashes. The useful call after this exact restore is
+accepted below; all old definition/pool release, identity/argument consent and
+production migration remain unaccepted. Fleet alone completes those native effects and warm changed-Skill
 lifecycle. Reuse the completed omission and refusal calls. Complete preceding
 action remains at signed `81f070ab`, JSON `/next_actions/3`; all eight outcomes
 and seven other actions stay active.
+
+[The complete post-restoration useful read](agents-installed-2026-09-30.json#native_20261023_Hermes_postrestore_complete_useful_read_acceptance)
+now returns all 9,922 essay bytes through one original `tool_call` on the same
+retained Hermes session. Complete text and structured results equal the original
+public reference. The answer identifies source-supported CLI/TUI entries,
+profile/session/tool ownership and one next navigation. Native tool search and
+complete schema reading precede the call; its admission is terminal/completed.
+The original null matcher missed the untrusted envelope and nested JSON string;
+decoding those same rows qualifies the result without another model/tool call.
+Stored page `fresh` does not override the five-day index at `2cde9522c6fa`.
+The essay is complete, while separate navigation remains omitted; current-source
+freshness, semantic coverage and security findings are not accepted. Gateway
+identity is unchanged; complete private configuration preservation remains
+issuer-qualified. Warm Skills, all old definitions/pools, consent, GUI and
+production migration remain open. Reuse this read; preserve the complete public
+originals with Fleet rather than duplicate them. Complete predecessor actions
+are fixed at signed `24d68506`, JSON `/next_actions/1` and `/next_actions/3`.
 
 [The reviewed LangGraph note's original shared read](agents-installed-2026-09-30.json#native_20261022_LangGraph_reviewed_note_original_shared_read_and_released_recovery_acceptance)
 now returns the complete 4,124-byte source through this Root conversation's
