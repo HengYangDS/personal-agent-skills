@@ -518,6 +518,15 @@ effect; complete earlier wording remains at signed `3a95efd9`, not a second ledg
 
 ### Complete useful Skill sources
 
+[One changed native source-preview attempt](agents-installed-2026-09-30.json#native_20261023_OMH_recovered_transport_original_preview_and_native_retirement)
+used the recovered exact Git transport, then terminated at its 45-second caller
+deadline without a Manager result. Full package/body parity and original
+remove, empty-list and read refusal pass. Production sources, 272 IDs and
+585 choices are unchanged. Stop unchanged previews; retain the complete
+[public originals](oh-my-hermes/native-source-recovery-20261023.zip) and reopen
+only for a relevant supported remedy. The previous full action remains at
+signed `c8134306`, JSON `/next_actions/0`; all eight outcomes remain active.
+
 [OMH core source intake](agents-installed-2026-09-30.json#native_20261023_OMH401_complete_core_source_library_intake)
 adds ten library-only packages from official stable 4.0.1. All 27 publisher
 files match fixed commit `7ceaf060`; ten unchanged root MIT notices make the
