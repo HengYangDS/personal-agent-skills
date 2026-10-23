@@ -2242,20 +2242,42 @@ This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
 
-[Independent three-product installed-source acceptance](agents-installed-2026-09-30.json#native_20261024_three_original_stable_installed_and_changed_metadata_acceptance)
-closes complete WeCom 5.0.13/build 95049 files, links and directories, and the
-original Claude Code 2.1.309 binary and native version. MacTools 2.1.0 content
-matches, but all 410 group owners differ (20 to 80) and its public
-THIRD_PARTY_NOTICES.txt mode differs (0600 to 0644); do not claim complete
-metadata parity or change App permissions to hide it. WeCom's original manifest
-has no mode/owner fields. All 176 unique archive bodies read completely and
-its digest and restrictive mode agree. The stage and old cask directories are
-absent; the owner's 179 removed files lack a complete archive/disposable mapping.
-Fleet owns those explanations and actual post-upgrade consumers; the three
-named code recoveries remain. This Root performed no install, scan, model call,
-service change or cleanup. Manager cutover, warm Skills and the remaining
-five Brew gaps, three MAS updates and Hermes transition stay unfinished.
-Reuse the accepted scope; all eight outcomes and seven other actions remain.
+[Changed Graphify and native-prefix acceptance](agents-installed-2026-09-30.json#native_20261024_Graphify095_prefix_housekeeping_and_maintenance_correction_acceptance)
+now closes original UV Graphify 0.9.95 installation and exact six-link cleanup.
+All 240 comparable complete publisher files and all 32 candidate/installed
+package versions agree; Python 3.12.15, SQL extras and both native launchers
+remain. The candidate and installed offline graphs agree on six nodes and
+five edges. This is not broad project, model, warm-MCP or all-Agent acceptance.
+The original UV receipt changes requirements, constraints and omission of
+explicit keyring-provider; its documented default remains disabled. Do not
+claim an unchanged receipt or alter credentials to restore its spelling.
+
+All 49 safe archive members are fully read, including 48 hash-equal durable
+originals and their index. Generated candidate-code reproducibility is not
+independently proved. Native Homebrew preview/exit identify exactly six dead
+npm man links; those paths are absent, and all 19,765 other share-link literals,
+modes and owners match their preimage. All 33 cleanup archive members are
+fully read, including 32 indexed hash-equal originals. No upgrade, extraction
+or cleanup was replayed; predecessor recovery release remains owner-reported.
+
+The retained native MAS output is empty: the former three-update claim is
+obsolete. UV reports one pending Phoenix 20.25.0 -> 20.26.0 update, not zero.
+The corrected owner registers match their recorded full hashes; complete
+preimages remain in the three-member restrictive archive. Five Brew objects
+and the Hermes stable transition remain with their native owners. New releases
+do not reopen a frozen completed batch. Manager quiet cutover, warm selected
+consumer transactions, Sogou/Multica/guest and service restoration remain open.
+
+[Three-product acceptance](agents-installed-2026-09-30.json#native_20261024_three_original_stable_installed_and_changed_metadata_acceptance)
+remains valid in its declared scope. MacTools' 410 group-owner and one
+notice-mode differences are disclosed; their exclusive writer/cause is unproved.
+The 176 diagnostic originals do not reconstruct all 179 retired files; exact
+mapping remains unproved. These limits are not another repeated explanation
+or permission-rewrite task. Preserve the named code recoveries, Jupyter's failed
+cleanup gate and all earlier failures. Complete previous section and action:
+signed `268fd9a2`, this path and JSON `/next_actions/6`. All eight outcomes
+and seven other actions remain unchanged; this is maintenance/record closure,
+not completion of the Skills/MCP system.
 
 [The completed five-tool native batch](agents-installed-2026-09-30.json#native_20261023_five_tool_original_installed_and_exact_closeout_acceptance)
 accepts Homebrew JupyterLab 4.6.4_3, kubeseal 0.41.0, AWS CLI 2.38.5,
