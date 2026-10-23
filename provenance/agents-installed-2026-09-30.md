@@ -530,10 +530,18 @@ core 3.0.0 runtime pack and Hermes references remain intact; live migration and
 use are unproved and remain with Fleet. Signed source `add7bb6` and library
 backup `6114aa9` pass full remote tree, complete package/metadata/map readback.
 The public equal-content preview passes; an independent original Git-binding
-fixture times out after 90 seconds before mutation. Keep the ten original local
-bindings and failed receipt, without repeated cloning or an automatic-update
-claim. Reopen Git binding only after a relevant transport change and same-ID
-no-force rollback acceptance, or complete publisher package-local notices.
+fixture times out after 90 seconds before mutation. The
+[changed diagnosis and exact fixture closeout](agents-installed-2026-09-30.json#native_20261023_OMH_remote_resolution_diagnosis_and_exact_fixture_closeout)
+narrows failure to native remote-revision resolution before scoped cloning.
+Selected stores have no proxy setting or proxy environment; the actual fixture
+cache is empty. The transient Git error and libgit2 wait remain unproved.
+Original removal, empty catalog, read refusal and generated namespace retirement
+pass; the [complete public failure archive](oh-my-hermes/git-binding-diagnosis-20261023.zip)
+preserves the diagnosis without private store bodies. Keep the ten local bindings
+and unknown native temporary directories. Do not repeat unchanged cloning or
+claim automatic Git tracking. Reopen only for a material native remedy and
+same-ID no-force rollback acceptance, or complete publisher package-local notices.
+Complete predecessor: signed `189bc7d7`, this section and JSON `/next_actions/0`.
 
 [Original OMH plugin and backend qualification](agents-installed-2026-09-30.json#native_20261023_Playwright1641_OMH_original_owner_delivery_acceptance)
 accepts the separate native plugin update and fresh-process fallback only.
