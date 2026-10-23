@@ -130,6 +130,17 @@ adds one accepted eleven-page, 215-cell internal derivative with exact private
 custody and cleanup. Full scope and retained limitations are in the existing
 [useful-task section](#useful-selected-native-skills-and-triggering).
 
+The [24 October canonical workbook repair](agents-installed-2026-09-30.json#native_20261024_recruitment_source_row_height_preservation_and_actual_path_acceptance)
+now closes one real source-file defect: only 22 row-height attributes change,
+all 215 nonempty cell bodies render fully from the saved path, and all original
+features, metadata and two sibling files are preserved. Full private originals
+and rollback remain in restrictive custody; the exact stage is absent. The fresh
+original Manager read reconfirms 272 IDs, 585 pairs and recovery-map agreement.
+These are source/task and metadata results, not natural triggering, Excel/WPS GUI
+or all-Agent acceptance. Existing GitHub API heads match source `2c07b37` and
+library `6114aa9`; failed Git transport is not an API authentication failure.
+This new receipt still requires signed publication and full remote readback.
+
 ### Accepted work to reuse
 
 - [Obsidian 1.14.5 and the selected Semantica source reads](agents-installed-2026-09-30.json#native_20261023_Obsidian1145_Semantica_current_source_independent_acceptance)
@@ -818,6 +829,21 @@ Complete private originals, including both failed diagnostics, retain restrictiv
 custody; all 28 exact stage files and their empty directory are absent. This does
 not repair workbook row heights or prove user-App GUI, department adoption, natural
 triggering or model advantage. No new package, service or deployment is introduced.
+
+[The canonical workbook row-height repair](agents-installed-2026-09-30.json#native_20261024_recruitment_source_row_height_preservation_and_actual_path_acceptance)
+now closes the source defect, separately from those accepted derivatives. The
+original LibreOffice baseline exposed 14 incomplete cell bodies; the saved
+source now matches all 215 across five sheets, on twelve pages. Only 22 `ht`
+attributes in the two long-text sheets change. All ten original ZIP part bodies
+restore exactly; styles, values, filters, panes, print setup/titles and remaining
+metadata are preserved. Bundled Artifact Tool independently rereads all five
+sheets and renders both changed views. Canonical owner/mode/inode/xattrs and
+two sibling documents remain unchanged. Full failed originals and recovery
+stay in private custody; 154 exact stage files/links and 79 directories are
+absent, with the shared dependency target preserved. Excel/WPS GUI, department
+adoption, natural triggering and measured model benefit remain unproved.
+The rejected generic export and caller failures are retained, not promoted.
+No package, service, model, credential or Agent selection changed.
 
 [The current native operating guide](agents-installed-2026-09-30.json#native_20261021_current_README_operating_guide_and_real_native_task_acceptance)
 turns the existing README into a task entry: selected-Skill discovery, complete
