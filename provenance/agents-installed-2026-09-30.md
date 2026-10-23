@@ -137,9 +137,15 @@ features, metadata and two sibling files are preserved. Full private originals
 and rollback remain in restrictive custody; the exact stage is absent. The fresh
 original Manager read reconfirms 272 IDs, 585 pairs and recovery-map agreement.
 These are source/task and metadata results, not natural triggering, Excel/WPS GUI
-or all-Agent acceptance. Existing GitHub API heads match source `2c07b37` and
-library `6114aa9`; failed Git transport is not an API authentication failure.
-This new receipt still requires signed publication and full remote readback.
+or all-Agent acceptance. The exact signed source record `b5a0d744` now matches
+GitHub main, all 6,401 recursive tree entries and both complete changed bodies
+through the original installed `gh` Git-object API. The original SSH signature,
+actors, dates, message, parent and tree are preserved; no force, credential or
+remote configuration change is used. Native Git upload authentication remains
+unresolved, not a reason to replay this accepted publication. Library `6114aa9`
+is unchanged. No readback scratch was created; private originals and named
+rollback remain. Full publication and caller-failure scope is in the receipt's
+`native_publication`; all eight outcomes and seven other actions remain open.
 
 ### Accepted work to reuse
 
