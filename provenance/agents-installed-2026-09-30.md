@@ -568,6 +568,25 @@ effect; complete earlier wording remains at signed `3a95efd9`, not a second ledg
 
 ### Complete useful Skill sources
 
+[The complete official animation-review source restoration](agents-installed-2026-09-30.json#native_20261024_review_animations_complete_official_source_and_original_fixture_acceptance)
+corrects a verified old import defect: the publisher description and
+`disable-model-invocation: true` were changed, three references were relocated,
+and a local footer was added. The complete 8,407-byte entry and root 9,801-byte
+standards now match official `emilkowalski/skills` commit `2d228630` byte-for-byte.
+The unchanged MIT notice and old-path standards remain for existing loaded
+consumers; the latter retires only after actual reference migration.
+
+The original Manager fixture passes complete five-file same-ID update,
+withdrawal file-read refusal, restoration, rollback/forward and final removal.
+Complete preimage, candidate and native results remain in the
+[verified archive](review-animations/official-source-restoration-20261024.zip).
+This is source restoration, not production activation or manual-only enforcement.
+Production ID `1e981cb0-b8b7-4238-a826-31e5c95e4376`, central files, source
+binding and Claude/Codex/Hermes choices are unchanged. Fleet alone verifies
+Hermes support or native withdrawal/reference/refusal; only then does Root
+complete the original production update and actual selected-consumer acceptance.
+No vendor procedure is reformatted, force replacement or Hermes write occurs.
+
 [One changed native source-preview attempt](agents-installed-2026-09-30.json#native_20261023_OMH_recovered_transport_original_preview_and_native_retirement)
 used the recovered exact Git transport, then terminated at its 45-second caller
 deadline without a Manager result. Full package/body parity and original

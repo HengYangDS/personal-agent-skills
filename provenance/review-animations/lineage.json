@@ -119,5 +119,111 @@
     "reviewed_entry_sha256": "b19131a853c3d371bbf3eb6184a8644cd3dc24997387bc6fa5f43ac9e0dfdaf2",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "official_source_restoration_2026_10_24": {
+    "observed_at_utc": "2026-10-23T21:05:50.025746+00:00",
+    "claim": "Complete official source restoration and original same-ID Manager fixture qualification; production central cutover not performed",
+    "publisher": {
+      "repository": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "package_tree": "0e0d3cb3e07ca307fe946ccaf57f6c82eb75124a",
+      "complete_files": {
+        "SKILL.md": {
+          "publisher_path": "skills/review-animations/SKILL.md",
+          "blob": "577a64397267ce20960de2202950594d5bd6f9b6",
+          "sha256": "6ff590d29e436766135aa3d137be1fac2a867165c7257fc315b189361f1873af",
+          "bytes": 8407
+        },
+        "STANDARDS.md": {
+          "publisher_path": "skills/review-animations/STANDARDS.md",
+          "blob": "863ea12ea94c1f7a47b5f7e1019e976aa82bd4cd",
+          "sha256": "e7d3605034acda54ca13e43aec9e64d65b53de20f75b11b8d694e373012fbe07",
+          "bytes": 9801
+        },
+        "LICENSE": {
+          "publisher_path": "LICENSE",
+          "blob": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+          "bytes": 1070
+        }
+      }
+    },
+    "source_manifest": {
+      "SKILL.md": {
+        "sha256": "6ff590d29e436766135aa3d137be1fac2a867165c7257fc315b189361f1873af",
+        "bytes": 8407,
+        "mode": 420
+      },
+      "STANDARDS.md": {
+        "sha256": "e7d3605034acda54ca13e43aec9e64d65b53de20f75b11b8d694e373012fbe07",
+        "bytes": 9801,
+        "mode": 420
+      },
+      "references/UPSTREAM.md": {
+        "sha256": "ffec7c20df9b7e3701bd9f66aee8316fc64ffa9cf3365b3e2583399ad003c13c",
+        "bytes": 1410,
+        "mode": 420
+      },
+      "references/LICENSE": {
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "bytes": 1070,
+        "mode": 420
+      },
+      "references/STANDARDS.md": {
+        "sha256": "e7d3605034acda54ca13e43aec9e64d65b53de20f75b11b8d694e373012fbe07",
+        "bytes": 9801,
+        "mode": 420
+      }
+    },
+    "corrected": {
+      "description": "Original publisher bytes restored",
+      "disable-model-invocation": "Original true restored; never silently weaken to preserve a projection",
+      "reference_path": "Original root STANDARDS.md restored",
+      "entry_footer": "Local footer removed from official entry; lineage stays outside it"
+    },
+    "retained_compatibility": {
+      "path": "skills/review-animations/references/STANDARDS.md",
+      "same_bytes_as_official": true,
+      "consumer": "Previously loaded Claude/Codex/Hermes entries referencing this exact path",
+      "owner": "Root source; Fleet actual consumer migration",
+      "release_condition": "Actual loaded-body/path migration and same-ID rollback accepted; remove only after old reference has no current consumer"
+    },
+    "fixture_acceptance": {
+      "observed_at": "2026-10-23T21:03:34.192988+00:00",
+      "fixture_ID": "0a0a5431-8175-4766-a5e5-7efdfa127caa",
+      "complete_baseline_read": true,
+      "complete_candidate_read": true,
+      "full_candidate_files_and_modes_equal": true,
+      "withdrawn_file_read_refused": true,
+      "restoration_complete": true,
+      "same_ID_source_rollback_and_forward": true,
+      "tag_and_consumer_preserved": true,
+      "literal_link_preserved": true,
+      "native_remove_and_ID_refusal": true,
+      "claim_limits": "Original Manager and filesystem-reader fixture only, not running Agent/GUI or manual-only enforcement; production unchanged"
+    },
+    "production": {
+      "ID": "1e981cb0-b8b7-4238-a826-31e5c95e4376",
+      "selected": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "central_unchanged": true,
+      "source_binding_unchanged": true,
+      "model_config_and_hermes_untouched": true,
+      "manual_only_enforcement": "Unproved for current Hermes; Fleet native verification required before cutover"
+    },
+    "archive": {
+      "path": "provenance/review-animations/official-source-restoration-20261024.zip",
+      "sha256": "6d4a07ca2c5ed149a6ba8512152726badc3e066edc5137204e723f3b45aafdff",
+      "bytes": 32186,
+      "members": 13,
+      "all_complete_members_read_equal": true,
+      "fixture_private_state_excluded": true
+    },
+    "next_action": "Fleet alone verifies current Hermes manual-only enforcement or original undeploy plus exact native-reference/refusal transaction. Then Root freezes same ID and selected state, applies original update against this published complete distribution and verifies actual selected consumers. No production update before that boundary. Preserve full baseline in this archive.",
+    "review_date": "2026-10-24",
+    "whole_goal_complete": false
   }
 }
