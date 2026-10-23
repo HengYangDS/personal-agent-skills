@@ -211,7 +211,7 @@ signed `fee33132`, this path, `Current checkpoint`.
 | Outcome                                                                                                             | Existing owner                                   | Next operation and acceptance                                                                                                                                                                                                       |
 | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Complete sources](#complete-useful-skill-sources)                                                                  | Root; Fleet for deployment                       | Apply only a demonstrated gap or material official remedy through the same ID; prove complete content/notices, selected-reader refusal/restoration and rollback. Keep publisher PR/notice requests open.                            |
-| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                        | Fleet for Hermes/RepoWise; Root for other tasks  | Use an effective supported original Hermes connection to read the existing PAS module and answer from it. Other task/routing duties retain their full inputs, outcome and non-route/refusal acceptance; no repeat of closed trials. |
+| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                        | Fleet for Hermes/RepoWise; Root for other tasks  | Reuse the accepted original-session module read and answer. Fleet next proves connected MCP refusal/restored query and warm changed-Skill lifecycle. Other full task/routing duties remain; no module-query or closed-trial replay. |
 | [Manager and warm Agent lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root for Manager; Fleet alone for Hermes         | Complete supported quiet Manager cutover and affected readback; separately reconcile selected Hermes references/extras and prove changed-body read, withdrawal/refusal and restoration on its running connection.                   |
 | [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                           | Existing MCP and service/client owners           | Qualify GUI/catalog, identity/argument consent, selected tools and connected withdrawal/restoration. Context-mode prevention/history and REA/Codebase lifecycle remain separate open duties.                                        |
 | [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                                     | ETHOS writer; DDWG owners                        | Repair the shared admission/pipeline/config/lifetime owners, accept the changed installed/adopter consumer and actual readers, then complete formal landing. Keep all original task identities and full commitments.                |
@@ -640,6 +640,23 @@ updater or a forced update.
 
 ### Useful selected native Skills and triggering
 
+[The original-session module task](agents-installed-2026-09-30.json#native_20261023_original_Hermes_module_task_independent_acceptance)
+now returns the complete 5,821-byte editorial page and a correct bounded answer
+through one original Hermes terminal call and the exact-root RepoWise CLI.
+The child removes only its inherited `PYTHONPATH`; no global or vendor change
+is needed. Root reads all four public originals, verifies the full page digest
+and seven related scripts against the page source, and checks the retained
+gateway and selected bridge identities. The initial escaped-JSON check and
+extra-data parse failure remain; correct native envelope decoding verifies
+the full body without another tool or model request. Model, route, private
+configuration and prior-history preservation are issuer-qualified, not Root
+private-store reads. The answer reports stale index and mock/nonsemantic search
+accurately. Current AGENTS differs from the historical page source; this task
+does not qualify complete current-rule loading or natural Skill selection.
+GUI, restored MCP query/refusal, all-holder migration, warm Skill lifecycle and
+full recovery remain open. Reuse the accepted task; Fleet remains sole writer.
+Complete predecessor: signed `063729a7c5d73ad6a7b7b1a2b1cb9a141307fceb`, JSON `/next_actions/1`.
+
 [The real thread-reader code review](agents-installed-2026-09-30.json#native_20261021_thread_metadata_identity_review_and_same_ID_delivery)
 uses the complete original Sentry `code-review` procedure in this Codex consumer
 to repair a maintained integration, not to score another candidate. Metadata
@@ -898,12 +915,13 @@ The finite 0.58.0 graph-refresh batch ended without live apply after two failed
 SDK backup rehearsals. The [complete public result](agents-installed-2026-09-30.json#native_20261021_RepoWise_two_page_editorial_and_original_read_acceptance)
 records owner-proved preservation and cleanup, not capability acceptance; Root
 did not inspect private SQL rows. Source freezing is released. No third attempt
-or narrowed promotion follows. Fleet next uses the supported exact-root CLI
-content route in the original authorized Hermes session when its native control
-is available, then returns a source-bound useful followup. Index refresh is not
-a prerequisite. Existing source/vector recovery remains with Root until that
-transition releases it; review is due 22 October. RepoWise remains optional for
-independent Skills delivery.
+or narrowed promotion follows. The original-session exact-root CLI task
+is now accepted in the task section above; do not replay it or make index refresh
+a prerequisite. Fleet next proves connected MCP invocation refusal and restored
+query, then completes the remaining warm Skill transaction and recovery release.
+Existing source/vector recovery remains bound to its actual consumer until
+rollback qualification and explicit release; review is due 24 October. RepoWise
+remains optional for independent Skills delivery.
 
 Engineering, bilingual writing, domain/architecture, media and computer-use
 tasks still need complete same-environment instructions/inputs and relevant
