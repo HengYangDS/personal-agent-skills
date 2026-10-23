@@ -640,6 +640,24 @@ updater or a forced update.
 
 ### Useful selected native Skills and triggering
 
+[The complete original-session project overview](agents-installed-2026-09-30.json#native_20261023_Hermes_complete_project_overview_and_native_compaction_scope_acceptance)
+now returns all 4,555 source bytes through the existing official single-page
+RepoWise SDK and original Hermes terminal. Both complete saved terminal bodies
+match the public reference; the answer correctly separates shared source and
+selection ownership from each native Agent, complete reading, useful outcomes,
+natural routing and warm refresh. Its version-four editorial page remains stale
+and bound to source `896e65f0`; current graph/index health is not accepted.
+The original receipt counted carried tool rows as new effects and failed its
+preservation check. The canonical current-turn result instead identifies one
+terminal invocation; that effect count and private mapping are issuer-qualified.
+Native in-place compaction changes row layout and some carried fields, so
+all-prior-byte preservation remains unaccepted. Keep the original failure and
+correction; no history rewrite, model call or SDK replay resolves this by force.
+Both final receipts are completed and the subscription is detached. Root reads
+public originals and both recovery members; exact register candidates are absent.
+MCP omitted-content recovery, actual withdrawn invocation refusal, warm Skills,
+GUI and migration remain with Fleet. Reuse the complete project and module reads.
+
 [The original-session module task](agents-installed-2026-09-30.json#native_20261023_original_Hermes_module_task_independent_acceptance)
 now returns the complete 5,821-byte editorial page and a correct bounded answer
 through one original Hermes terminal call and the exact-root RepoWise CLI.
