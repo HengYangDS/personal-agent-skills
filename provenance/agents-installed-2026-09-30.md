@@ -2260,13 +2260,19 @@ modes and owners match their preimage. All 33 cleanup archive members are
 fully read, including 32 indexed hash-equal originals. No upgrade, extraction
 or cleanup was replayed; predecessor recovery release remains owner-reported.
 
-The retained native MAS output is empty: the former three-update claim is
-obsolete. UV reports one pending Phoenix 20.25.0 -> 20.26.0 update, not zero.
-The corrected owner registers match their recorded full hashes; complete
-preimages remain in the three-member restrictive archive. Five Brew objects
-and the Hermes stable transition remain with their native owners. New releases
-do not reopen a frozen completed batch. Manager quiet cutover, warm selected
-consumer transactions, Sogou/Multica/guest and service restoration remain open.
+The earlier retained MAS 0 / UV 1 correction remains dated evidence, not current
+Phoenix status. [The changed Phoenix 20.26.0 delivery](agents-installed-2026-09-30.json#native_20261024_Phoenix20260_changed_owner_acceptance_and_retrospective_correction)
+now closes same-owner installation: all 825 complete comparable publisher files
+and all 150 current package versions agree with the saved native candidate.
+Only Phoenix and evals change; the existing Python 3.14.9 tool line, pg extras
+and launchers remain owner-qualified. All 68 safe diagnostic archive members
+are fully read, and the exact stage is absent. Original retrieval-metric and
+rollback/forward results pass their bounded controls; no task or upgrade is replayed.
+The later original UV output is empty, exit 0, so Phoenix installation is no longer
+pending. Persistent service use remains unqualified; preserve its named code
+recovery and existing OTEL advisory. Five Brew objects, Hermes transition,
+Manager quiet cutover, warm consumer transactions and Sogou/Multica/guest duties
+remain with their native owners. New releases do not reopen frozen completed batches.
 
 [Three-product acceptance](agents-installed-2026-09-30.json#native_20261024_three_original_stable_installed_and_changed_metadata_acceptance)
 remains valid in its declared scope. MacTools' 410 group-owner and one
