@@ -13,7 +13,7 @@
     "publisher_entry": "skills/cli-hub-meta-skill/SKILL.md",
     "original_entry": "references/upstream/entry.md",
     "preserved_original_sha256": "66a65c056120d50d0e4e9cfd87187504b47b82bd08233f2401d5920b76af2558",
-    "adapted_entry_sha256": "66061da90aa99dccfc93e7e9874b3a7c4e33222bc89ca43f74299a90d6ca0bec",
+    "adapted_entry_sha256": "f040e9413e740858900cd7c12dc293a4274525ffead85deed7e4dd9b17fe9cd0",
     "adaptation": "Native single-owner installation and per-invocation telemetry opt-out; original full instructions retained. Generator discovery description made consumer-neutral; original Codex adapter metadata retained. Original reference carrier renamed to entry.md to avoid duplicate native Skill discovery; original publisher bytes unchanged."
   },
   "complete_files": [
@@ -25,8 +25,8 @@
     },
     {
       "path": "SKILL.md",
-      "bytes": 6928,
-      "sha256": "66061da90aa99dccfc93e7e9874b3a7c4e33222bc89ca43f74299a90d6ca0bec",
+      "bytes": 5955,
+      "sha256": "f040e9413e740858900cd7c12dc293a4274525ffead85deed7e4dd9b17fe9cd0",
       "mode": "0644"
     },
     {
@@ -60,5 +60,22 @@
   },
   "scope": "Version complete currently selected content and move native update checking off the protected Documents source capture. No content, IDs, preset, consumer, plugin, model, credential or session change.",
   "preserved_original": "skills/cli-hub-meta-skill/references/upstream/entry.md",
-  "retained_adoption_receipt": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.json"
+  "retained_adoption_receipt": "/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/cli-anything-official-adoption-20261005.json",
+  "native_guidance_reconciliation_2026_10_24": {
+    "observed_at_utc": "2026-10-23T21:52:54.525804+00:00",
+    "preimage_commit": "0cdfb2ab7311539280043a581d659bd55c53df1c",
+    "preimage_path": "skills/cli-hub-meta-skill/SKILL.md",
+    "publisher_entry": "skills/cli-hub-meta-skill/SKILL.md",
+    "publisher_blob": "30b23a290996981376bfc6de6ac1a7d3acbdf794",
+    "publisher_release": "v0.4.0",
+    "full_publisher_prefix_and_body_unchanged": true,
+    "preimage_entry_sha256": "66061da90aa99dccfc93e7e9874b3a7c4e33222bc89ca43f74299a90d6ca0bec",
+    "current_entry_sha256": "f040e9413e740858900cd7c12dc293a4274525ffead85deed7e4dd9b17fe9cd0",
+    "change": "Replace1451-byte duplicate host block with478-byte invocation note; preserve complete5477-byte official entry and Apache notice. No native runtime/config changes.",
+    "necessity": "Official analytics opt-out is process environment only. Existing native Mise global setting is1,but this actual Agent subprocess does not inherit it. Explicit CLI_HUB_NO_ANALYTICS=1 remains necessary; the original installed predicate isFalse under Mise or the per-call setting.",
+    "original_analytics_blob": "714304ccbc1766ae17eca292cb78e8eff9612ea8",
+    "original_optout_documentation_blob": "933edcc9c340e5f5df60ea598cf806aa82ee5438",
+    "native_fixture": "provenance/cli-hub-meta-skill/native-guidance-reconciliation-20261024.zip",
+    "limits": "Same-ID Manager/complete filesystem-reader acceptance; natural triggering, model advantage and warm-session revocation remain unproved."
+  }
 }
