@@ -1262,6 +1262,21 @@ is authorized by this summary.
 
 ### One native task-artifact completion contract
 
+[Current supplier gate and delivery boundaries](agents-installed-2026-09-30.json#native_20261023_ETHOS_current_landing_gate_and_delivery_boundary)
+bind the next operation to the existing release writer, not another source survey.
+The original exact-worktree status reports `candidate_base_stale` at signed
+`efc4986a3`; the writer confirms this known baseline gate and must obtain a fresh
+exact-HEAD preview under its own identity before the human merge decision.
+Root's missing invocation identity is a caller limitation, not a writer defect.
+After qualified landing, accept source CI and signed-release offline delivery
+separately: preserve the original platform/Runner, protection, review, complete
+checks and retained audit outputs under the 20-minute CI contract; preserve the
+exact signed tag, source/archive digests, no-remote-install/full-check conditions
+and protected candidate under the 25-minute offline contract. These are reported
+requirements, not executed acceptance. Alpha.8 stays bounded; old DDWG tools
+remain until their actual successor qualifies. No refresh, merge, new test or
+foreign cleanup was executed by Root.
+
 [Installed e355 compatibility and terminal custody](agents-installed-2026-09-30.json#native_20261023_DDWG_e355_installed_CI_compatibility_and_terminal_custody_acceptance)
 qualify the completed local macOS ARM64 development-supply batch. The original
 eleven-host-check result passes; native Mise install/uninstall and post-uninstall
