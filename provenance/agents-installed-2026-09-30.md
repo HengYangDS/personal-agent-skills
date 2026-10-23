@@ -1258,22 +1258,37 @@ Qwen has no login/model-task obligation.
 ### Complete MCP results, consent and lifecycle
 
 [The original Codex MCP connection result](agents-installed-2026-09-30.json#native_20261023_original_Codex_MCP_complete_essay_and_loaded_definition_gap_acceptance)
-now closes its stored-essay read after the MCP owner's separately authorized
-native OrbStack start. Root independently reads all 9,922 UTF-8 essay bytes,
-compares the complete original text and structured result, and verifies exact
-reference equality. Earlier `CONNECTION_CLOSED` remains a failed observation.
-The original invocation still creates RepoWise 0.56 although disk configuration
-selects 0.58. Seventy-seven navigation lines are omitted; the structural index
-remains five days old at `2cde9522c6fa`. Complete essay reading does not qualify
-the whole response, source freshness, semantic coverage or loaded-version uptake.
+retains its accepted 9,922-byte stored essay and original failed connection.
+Its old loaded-version/container observation is historical, not current runtime truth.
 
-The existing original App owner next supplies a supported loaded-definition
-refresh and exact former-holder release, followed by one separately admitted
-0.58 original read. This acceptance does not authorize a protected App restart,
-repeat the engine start or cycle MCPorter. Private configuration and native
-container preservation remain issuer-qualified; the retained live old reader
-is not disposable residue. Keep consumed originals and recovery with their
-current owners through the 24 October review and declared release conditions.
+[The changed native omission recovery](agents-installed-2026-09-30.json#native_20261024_original_RepoWise_omission_recovery_and_current_labeled_runtime_acceptance)
+now closes the previous 77-line navigation omission through original
+`repowise expand`, including all 73 module entries. Root's original namespaced
+MCP call also yields two recoverable refs. Full native outputs, not just digests,
+are preserved in the [seven-member public archive](skill-stack-doctor/native-repowise-omission-recovery-20261024.zip).
+Original text and structured results agree. Recovered navigation covers all
+93 numbered top-level entries, 27 child groups with 1,961 entries, four enabled
+tools, twelve unique recipes and twelve ordered tour steps. The first forty
+outline entries retain structured metadata; the final fifty-three retain only
+the original navigation projection. Separate reduction stages are preserved,
+not blindly merged. This is useful stored-index navigation recovery, not fresh
+architecture, full function bodies or complete original response reconstruction.
+
+Current native OrbStack inspection proves former container `15b0ed33` absent.
+The exact `mcporter.server=repowise-hermes-readonly` owner label resolves
+`67b72dac`, whose original in-container command reports 0.58.0 with network
+`none`. Root's tool-to-holder mapping and the other MCP conversation's catalog
+remain unproved; an opaque name or image does not establish runtime absence.
+The index remains five days old at `2cde9522c6fa`, while the source is now
+`5edc9636`. Stored claims, links and diagram semantics are not independently
+accepted as current architecture.
+
+The existing MCP owner next verifies its exact consumer and Root call/version
+binding from this changed evidence; Fleet alone retains source-index, warm Skill
+and recovery duties. Do not recreate the absent old container, cycle MCPorter,
+restart protected Apps or repeat accepted navigation reads. Complete predecessor
+action: signed `2d17dd59`, JSON `/next_actions/3`; its full hash is in the new
+receipt. All eight outcomes and the seven other actions remain open.
 
 [The changed RepoWise 0.58 production read](agents-installed-2026-09-30.json#native_20261023_RepoWise058_production_useful_read_and_native_transition_acceptance)
 now closes one new original Hermes consumer boundary. Fleet executed the official
