@@ -115,6 +115,14 @@ undeployed OMH packages; this is a full map observation, not fresh DB or
 all-running-Agent availability acceptance. Complete previous checkpoint:
 signed `fee33132`, this path, `Current checkpoint`.
 
+The [changed original RepoWise 0.58 production result](agents-installed-2026-09-30.json#native_20261023_RepoWise058_production_useful_read_and_native_transition_acceptance)
+adds one complete useful connected skeleton after native schema/definition
+transition. Root independently reads the full original result and reference;
+Fleet's private-state comparisons remain issuer-qualified. Strict no-commands
+compliance fails, the index is stale and production rollback/shared-holder
+release remain open. Reuse this result; do not turn its pass into whole-goal
+completion or repeat the paid call.
+
 ### Accepted work to reuse
 
 - [Obsidian 1.14.5 and the selected Semantica source reads](agents-installed-2026-09-30.json#native_20261023_Obsidian1145_Semantica_current_source_independent_acceptance)
@@ -208,16 +216,16 @@ signed `fee33132`, this path, `Current checkpoint`.
 
 ### Next operations and completion evidence
 
-| Outcome                                                                                                             | Existing owner                                   | Next operation and acceptance                                                                                                                                                                                                       |
-| ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Complete sources](#complete-useful-skill-sources)                                                                  | Root; Fleet for deployment                       | Apply only a demonstrated gap or material official remedy through the same ID; prove complete content/notices, selected-reader refusal/restoration and rollback. Keep publisher PR/notice requests open.                            |
-| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                        | Fleet for Hermes/RepoWise; Root for other tasks  | Reuse the accepted original-session module read and answer. Fleet next proves connected MCP refusal/restored query and warm changed-Skill lifecycle. Other full task/routing duties remain; no module-query or closed-trial replay. |
-| [Manager and warm Agent lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root for Manager; Fleet alone for Hermes         | Complete supported quiet Manager cutover and affected readback; separately reconcile selected Hermes references/extras and prove changed-body read, withdrawal/refusal and restoration on its running connection.                   |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                           | Existing MCP and service/client owners           | Qualify GUI/catalog, identity/argument consent, selected tools and connected withdrawal/restoration. Context-mode prevention/history and REA/Codebase lifecycle remain separate open duties.                                        |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                                     | ETHOS writer; DDWG owners                        | Finish same-lane CI/public supply and exact release/offline acceptance; separately qualify working/candidate link inputs. Reuse completed e355/cold-custody evidence, preserve full tasks and native landing authority.             |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                             | MEMORY owner                                     | Reuse the accepted local-use trust/read repair; finish six full Repair2 duties only on materially changed native inputs. Preserve original Desktop/guard/history limits and recovery; no unchanged GUI replay or scheduler.         |
-| [Frozen stable-maintenance batch](#remaining-latest-stable-maintenance)                                             | Root for Manager; Fleet and source/plugin owners | Finish already-started Manager cutover, warm-hook/session, Sogou/Multica/guest and recovery-release acceptance while preserving project constraints and intentional non-use.                                                        |
-| [Local and remote closeout](#exact-local-and-remote-closeout)                                                       | Root and every changed operation owner           | Verify each changed batch's accepted effect, preserved state, signed full remote bytes and exact released residue before another batch.                                                                                             |
+| Outcome                                                                                                             | Existing owner                                   | Next operation and acceptance                                                                                                                                                                                                                              |
+| ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Complete sources](#complete-useful-skill-sources)                                                                  | Root; Fleet for deployment                       | Apply only a demonstrated gap or material official remedy through the same ID; prove complete content/notices, selected-reader refusal/restoration and rollback. Keep publisher PR/notice requests open.                                                   |
+| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                        | Fleet for Hermes/RepoWise; Root for other tasks  | Reuse complete original overview/module/essay and the changed0.58 connected skeleton; strict no-commands remains failed. Fleet next closes production rollback/holders and warm changed-Skill lifecycle. Other full task/routing duties remain; no replay. |
+| [Manager and warm Agent lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root for Manager; Fleet alone for Hermes         | Complete supported quiet Manager cutover and affected readback; separately reconcile selected Hermes references/extras and prove changed-body read, withdrawal/refusal and restoration on its running connection.                                          |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                           | Existing MCP and service/client owners           | Reuse the accepted original0.58 connected skeleton. Fleet next finishes actual production rollback, exact holders/recovery and warm changed-Skill lifecycle; GUI/catalog and identity/argument consent remain open.                                        |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                                     | ETHOS writer; DDWG owners                        | Finish same-lane CI/public supply and exact release/offline acceptance; separately qualify working/candidate link inputs. Reuse completed e355/cold-custody evidence, preserve full tasks and native landing authority.                                    |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                             | MEMORY owner                                     | Reuse the accepted local-use trust/read repair; finish six full Repair2 duties only on materially changed native inputs. Preserve original Desktop/guard/history limits and recovery; no unchanged GUI replay or scheduler.                                |
+| [Frozen stable-maintenance batch](#remaining-latest-stable-maintenance)                                             | Root for Manager; Fleet and source/plugin owners | Finish already-started Manager cutover, warm-hook/session, Sogou/Multica/guest and recovery-release acceptance while preserving project constraints and intentional non-use.                                                                               |
+| [Local and remote closeout](#exact-local-and-remote-closeout)                                                       | Root and every changed operation owner           | Verify each changed batch's accepted effect, preserved state, signed full remote bytes and exact released residue before another batch.                                                                                                                    |
 
 The full preceding actions, checkpoint, receipts and recovery conditions are
 preserved at [signed `78b93a6`](https://github.com/HengYangDS/personal-agent-skills/blob/78b93a6fb16ee36010129d2ecd37d0477d4bd033/provenance/agents-installed-2026-09-30.md).
@@ -1129,6 +1137,35 @@ Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
 
+[The changed RepoWise 0.58 production read](agents-installed-2026-09-30.json#native_20261023_RepoWise058_production_useful_read_and_native_transition_acceptance)
+now closes one new original Hermes consumer boundary. Fleet executed the official
+additive migration and selected MCPorter definition change; its complete native
+receipts report all 63 original tables and 1,404,086 original-column rows equal.
+Root inspected those public receipts and completed command results, not private
+database or configuration bodies. Exact process observation proves old Hermes
+bridge 80011 absent and successor 6639 under unchanged gateway 33324.
+
+The retained session completes one `get_context` invocation in generation 10.
+Root binds the current turn at user row 5741, reads its complete descriptor,
+19,928-byte body-elided skeleton and final answer, and compares the entire
+skeleton with the original native reference. The result explains profile-aware
+home resolution and bounded source navigation; native subscription detach passes.
+This is useful connected read acceptance, **not strict no-commands acceptance**:
+the model used a local `execute_code` spillover parse despite that instruction,
+and disclosed it. No paid query is replayed to hide the deviation.
+
+The index remains five days old at `2cde9522c6fa`; complete function bodies and
+current-source freshness are unproved. Fleet's full private recovery rehearsal
+is issuer-qualified, not actual production rollback. Root verifies exact recovery
+scratch and two old-container absence, while the original recovery archive
+stays with Fleet for rollback and holder closure. Logical retired file bytes
+are not measured physical reclamation. Actual production rollback, all Codex
+old-definition/shared-pool release, warm changed-Skill lifecycle, identity/argument
+consent and unified GUI/marketplace remain open. Fleet owns the next native
+rollback/holder operation; the Codex owner keeps the protected App/session boundary.
+Complete predecessor actions are signed `eeb02f21`, JSON `/next_actions/1`
+and `/next_actions/3`.
+
 [The complete original omission recovery and withdrawn-call refusal](agents-installed-2026-09-30.json#native_20261023_Hermes_complete_omission_and_same_connection_withdrawal_acceptance)
 now close two distinct original Hermes boundaries without replay. All 77 historical
 navigation lines equal the original reference; the sole byte difference is the
@@ -1144,9 +1181,11 @@ The old selected bridge is absent, its replacement has the unchanged gateway
 as parent, and unselected children remain. Complete configuration bytes, comments,
 mode and owner restore in the issuer's public result; Root does not read private
 configuration or secret hashes. The useful call after this exact restore is
-accepted below; all old definition/pool release, identity/argument consent and
-production migration remain unaccepted. Fleet alone completes those native effects and warm changed-Skill
-lifecycle. Reuse the completed omission and refusal calls. Complete preceding
+accepted below. The later 0.58 schema/definition and original useful read above
+supersede only the migration/read hold; old definition/pool release, actual
+production rollback, identity/argument consent and warm changed-Skill lifecycle
+remain unaccepted. Fleet alone completes those native effects. Reuse the
+completed omission and refusal calls. Complete preceding
 action remains at signed `81f070ab`, JSON `/next_actions/3`; all eight outcomes
 and seven other actions stay active.
 
@@ -1163,7 +1202,9 @@ The essay is complete, while separate navigation remains omitted; current-source
 freshness, semantic coverage and security findings are not accepted. Gateway
 identity is unchanged; complete private configuration preservation remains
 issuer-qualified. Warm Skills, all old definitions/pools, consent, GUI and
-production migration remain open. Reuse this read; preserve the complete public
+production migration were open at that receipt. The later 0.58 transition above
+supersedes its schema/definition/read hold only. Reuse this read; preserve the
+complete public
 originals with Fleet rather than duplicate them. Complete predecessor actions
 are fixed at signed `24d68506`, JSON `/next_actions/1` and `/next_actions/3`.
 
@@ -1357,18 +1398,21 @@ current parent/executable identities, old absence, siblings and config metadata.
 Complete semantic mapping, mode and owner restore in the issuer's record, but
 configuration bytes differ. Comments/byte recovery, actual rollback, connected
 invocation refusal and a full useful restored query remain unproved. Fleet alone
-completes those native consumer checks and all old-definition/pool release before
-production DB/image migration. No private ticket/config read, shared restart or
+completes the remaining warm changed-Skill and old-definition/pool checks. The
+later 0.58 transition above supersedes the earlier production schema/definition
+hold, not actual production rollback. No private ticket/config read, shared restart or
 second writer follows this acceptance.
 Root verifies the native plan, all nine original commitments, 452 public schema
 payloads and exact scratch absence. The native archive also contains 455 macOS
 AppleDouble provenance records; they are metadata, not missing or extra schemas.
 At the owner's observation there are fifteen bridges, not the prior fourteen;
 that dated count is not a refreshed current inventory or exact chat attribution.
-Production cutover and live rollback remain unaccepted; the restored compact
-call below closes only the earlier original-consumer invocation gap.
-The existing lifecycle/window owners must prove actual original-holder quiet and
-exact restoration before Fleet's source/database/image maintenance batch. The
+At that dated receipt, production cutover and live rollback were unaccepted;
+the later 0.58 transition above supersedes only schema/definition/useful-read
+holds. Actual production rollback and all shared holders remain unaccepted.
+The existing lifecycle/window owners still prove original-holder quiet and
+exact restoration; the completed 0.58 transition above does not close all shared
+holders or actual production rollback. The
 read-only composed-route receipt preserves all nine original commitments; Root
 verified its full bytes/mode and exact embedded predecessor reconstruction, not
 private configuration bodies or a live production transition.
