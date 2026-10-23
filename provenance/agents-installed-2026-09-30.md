@@ -1273,12 +1273,18 @@ layers preserved; old model-step bindings may retain connections until release.
 Neither reload acknowledgement nor consumer-view release proves old-holder exit
 or retirement of MCPorter's pooled transport. Restore the exact original
 enabled-or-absent flag and obtain the original full useful connected result.
-The existing Fleet/Hermes writer has acknowledged the bounded request and
-confirmed that the supported control of the original authorized window is still
-unavailable. No flag-only write or unchanged GUI retry occurred. Effective loaded
-control, actual refusal/restoration and production cutover remain unaccepted.
-Resume only when that original entrance is effective; a config-only experiment,
-shared restart or repeated Linux-copy test does not substitute for the transaction.
+[Fleet's changed original native transaction](agents-installed-2026-09-30.json#native_20261023_Fleet_selected_RepoWise_release_LuaJIT_consumer_independent_acceptance)
+now qualifies selected bridge release/recreation without that GUI prerequisite.
+The original same-user native entry disables only RepoWise and restores its
+explicit enabled=true flag; old bridge 33885 leaves after 45.324 seconds, and
+replacement 33524 returns under the preserved gateway. Root independently checks
+current parent/executable identities, old absence, siblings and config metadata.
+Complete semantic mapping, mode and owner restore in the issuer's record, but
+configuration bytes differ. Comments/byte recovery, actual rollback, connected
+invocation refusal and a full useful restored query remain unproved. Fleet alone
+completes those native consumer checks and all old-definition/pool release before
+production DB/image migration. No private ticket/config read, shared restart or
+second writer follows this acceptance.
 Root verifies the native plan, all nine original commitments, 452 public schema
 payloads and exact scratch absence. The native archive also contains 455 macOS
 AppleDouble provenance records; they are metadata, not missing or extra schemas.
@@ -1947,6 +1953,18 @@ equivalence still require their named native owners and material entry gates.
 This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
+
+[Original LuaJIT's changed installed-consumer batch](agents-installed-2026-09-30.json#native_20261023_Fleet_selected_RepoWise_release_LuaJIT_consumer_independent_acceptance)
+now accepts sole Homebrew stable 2.1.1792588164, its ARM64 FFI and Neovim
+results, and the explicit installed-successor Formula test. The generic Brew
+test exercised the predecessor; its green result is not successor proof.
+Root verifies the current stable poured-bottle receipt and canonical command
+target, then absence of the old keg, two aliases and exact download payloads.
+The complete six originals and register-preimage members remain with their
+existing custody; the register and selected manifest binding agree. Required
+failed scan evidence remains. Zero detected archive packages is not compiled
+safety coverage; full recovery rehearsal stays unaccepted. No repeated upgrade,
+test, new archive, stage or runtime write occurs. Reuse this closed scope.
 
 [Obsidian's changed native delivery](agents-installed-2026-09-30.json#native_20261023_Obsidian1145_Semantica_current_source_independent_acceptance)
 now closes the installed 1.14.5 and original restarted-reader boundary, not its
