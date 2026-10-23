@@ -2153,6 +2153,20 @@ This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
 
+[HarfBuzz’s completed native font/rendering batch](agents-installed-2026-09-30.json#native_20261023_HarfBuzz1500_complete_original_installed_and_exact_closeout_acceptance)
+accepts sole Homebrew stable 15.0.0. Root reads all 80 archived members
+(40 complete originals and 40 preserved AppleDouble metadata members), verifies
+87 current installed payload hashes and eight literal links, and compares all
+four complete numeric shaping results, both font subsets and both Pango images.
+Original cross-version subset reading, Formula shaping and nine selected linkage
+checks pass. The old keg, released code recovery and exact 4,529-object stage
+are absent. Current native bottle and required failed originals remain.
+No upgrade, render, model task, service or cleanup is replayed by Root.
+Compiled safety, the optional Python GObject test, full version rollback and
+all GUI workflows remain unproved; broader producer preservation is issuer-qualified.
+Manager’s original Cua service is not running, so its offline launch/menu schema
+is no effective quiet cutover entrance. No daemon, foreground or GUI retry follows.
+
 [Agent Browser's completed original delivery](agents-installed-2026-09-30.json#native_20261023_AgentBrowser0392_complete_installed_interaction_and_custody_acceptance)
 accepts Homebrew 0.39.2, the full 77-object bottle comparison and original
 open/snapshot/fill/click/result/close journey. Thirty-eight regular files are
