@@ -118,10 +118,12 @@ signed `fee33132`, this path, `Current checkpoint`.
 The [changed original RepoWise 0.58 production result](agents-installed-2026-09-30.json#native_20261023_RepoWise058_production_useful_read_and_native_transition_acceptance)
 adds one complete useful connected skeleton after native schema/definition
 transition. Root independently reads the full original result and reference;
-Fleet's private-state comparisons remain issuer-qualified. Strict no-commands
-compliance fails, the index is stale and production rollback/shared-holder
-release remain open. Reuse this result; do not turn its pass into whole-goal
-completion or repeat the paid call.
+Fleet's private-state comparisons remain issuer-qualified. The subsequent
+[actual production rollback/forward](agents-installed-2026-09-30.json#native_20261023_RepoWise058_actual_production_rollback_forward_original_consumer_acceptance)
+and original generation-eleven result now close those changed native boundaries.
+The earlier strict no-commands failure remains; the new task explicitly permits
+read-only decoding. The index, shared holders and warm Skills remain unfinished.
+Reuse both results without a paid replay or whole-goal completion claim.
 
 The [complete readable recruitment PDF](agents-installed-2026-09-30.json#native_20261023_recruitment_complete_readable_PDF_task_and_exact_closeout_acceptance)
 adds one accepted eleven-page, 215-cell internal derivative with exact private
@@ -1169,17 +1171,31 @@ This is useful connected read acceptance, **not strict no-commands acceptance**:
 the model used a local `execute_code` spillover parse despite that instruction,
 and disclosed it. No paid query is replayed to hide the deviation.
 
-The index remains five days old at `2cde9522c6fa`; complete function bodies and
-current-source freshness are unproved. Fleet's full private recovery rehearsal
-is issuer-qualified, not actual production rollback. Root verifies exact recovery
-scratch and two old-container absence, while the original recovery archive
-stays with Fleet for rollback and holder closure. Logical retired file bytes
-are not measured physical reclamation. Actual production rollback, all Codex
-old-definition/shared-pool release, warm changed-Skill lifecycle, identity/argument
-consent and unified GUI/marketplace remain open. Fleet owns the next native
-rollback/holder operation; the Codex owner keeps the protected App/session boundary.
-Complete predecessor actions are signed `eeb02f21`, JSON `/next_actions/1`
-and `/next_actions/3`.
+The [actual retained-production rollback and forward](agents-installed-2026-09-30.json#native_20261023_RepoWise058_actual_production_rollback_forward_original_consumer_acceptance)
+now closes a different boundary from the earlier private rehearsal. Five complete
+original commands exit zero; native SQLite restore, old-version connected read,
+forward schema and selected definition restoration complete in 118.14 seconds.
+The issuer reports all 63 tables and 1,404,086 original-column rows equal in both
+directions. Root inspects complete public originals, not private DB/config bodies.
+
+Generation eleven then invokes `get_context` exactly once through the original
+Hermes session. Root compares the entire 19,928-byte skeleton from its native
+event, structured content and retained spillover with the actual old-version
+reference. Native discovery and read-only decoding are explicitly permitted in
+this new task; all three calls complete without tool errors, and the subscription
+is detached. This does not overwrite generation ten's strict no-commands failure.
+The complete final answer preserves the five-day-old index limitation. The original
+hook display is truncated, so complete current-rule loading remains unproved.
+
+The exact 1,270,018,048-byte rollback scratch is absent; physical reclamation is
+not measured. Required failures and private source/vector recovery stay with Fleet.
+Exact process metadata observes selected bridge 45922 under retained gateway 33324;
+prior bridges 26514 and 6639 are absent, not all shared Codex readers. Current-source
+freshness, complete function bodies, all old-definition/image holder release, warm
+changed-Skill lifecycle, identity/argument consent and unified GUI/marketplace remain
+open. The Codex native owner releases shared holders without protected restart;
+Fleet next completes warm Skills. Complete pre-transition actions remain at signed
+`c396d4cc`, JSON `/next_actions/1` and `/next_actions/3`.
 
 [The complete original omission recovery and withdrawn-call refusal](agents-installed-2026-09-30.json#native_20261023_Hermes_complete_omission_and_same_connection_withdrawal_acceptance)
 now close two distinct original Hermes boundaries without replay. All 77 historical
