@@ -1972,6 +1972,21 @@ This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
 
+[Agent Browser's completed original delivery](agents-installed-2026-09-30.json#native_20261023_AgentBrowser0392_complete_installed_interaction_and_custody_acceptance)
+accepts Homebrew 0.39.2, the full 77-object bottle comparison and original
+open/snapshot/fill/click/result/close journey. Thirty-eight regular files are
+byte-equal; six complete native diffs contain regenerated SBOM metadata and
+five installation-prefix replacements. Regular files/directories keep modes,
+and both link literals match; platform symlink-mode equality is not asserted.
+The exact installed-successor Formula test passes in the original transcript.
+The first overlong-socket refusal remains; the supported short socket path
+resolves that input without a vendor edit. Current old keg/cache aliases,
+85-object stage and socket directory are absent. The official bottle and
+79-member predecessor archive retain complete digests and readable bodies.
+Actual version rollback, compiled safety and broad dependent health remain
+unproved; Fleet retains the named recovery through its 24 October review.
+No upgrade, browser journey, source copy or service was replayed by Root.
+
 [Original LuaJIT's changed installed-consumer batch](agents-installed-2026-09-30.json#native_20261023_Fleet_selected_RepoWise_release_LuaJIT_consumer_independent_acceptance)
 now accepts sole Homebrew stable 2.1.1792588164, its ARM64 FFI and Neovim
 results, and the explicit installed-successor Formula test. The generic Brew
