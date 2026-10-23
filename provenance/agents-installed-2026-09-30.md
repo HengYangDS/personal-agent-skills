@@ -2192,6 +2192,32 @@ This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
 
+[The completed five-tool native batch](agents-installed-2026-09-30.json#native_20261023_five_tool_original_installed_and_exact_closeout_acceptance)
+accepts Homebrew JupyterLab 4.6.4_3, kubeseal 0.41.0, AWS CLI 2.38.5,
+GoReleaser 2.19.0 and Qwen Code 0.26.0. Root independently stream-compares all
+five complete official bottles with their current installations. Payload bytes,
+regular modes and link literals match apart from exact native text-prefix
+replacement, regenerated SBOMs and five changed Mach-O files whose strict
+signatures pass. Full relocated Mach-O byte equivalence remains unproved.
+Native install receipts and 482 runtime-generated cache objects are preserved.
+Both complete recovery archive digests, restrictive modes and member lists pass;
+the five embedded predecessor-keg archives are not decoded or newly qualified.
+Complete saved Formula, notebook, version, linkage and cleanup outputs are read.
+The notebook is a synthetic sum-ten kernel test, not real Skill or GUI acceptance.
+Qwen remains intentionally unused. No upgrade, test, model task or cleanup is replayed.
+
+The Jupyter first-use marker broke a protected-state assertion, but separately
+queued Brew cleanup still executed without success gating. Later exact marker
+restoration does not erase that failure or prove immediate pre-cleanup holder
+review. The unencrypted-TCP kernel warning and incomplete scan coverage remain.
+Saved package/advisory sets add no new pair; Qwen's explicit npm graph retains
+sharp 0.35.4 / GHSA-wq5f-xc86-pv6w despite Syft's zero-package result.
+All five old kegs and both exact scratch roots are absent. Fleet keeps the
+existing full recoveries and required failed originals through the 24 October
+review and their named native-consumer release conditions. Manager's supported
+quiet cutover and warm Agent lifecycle remain the next duties; this maintenance
+acceptance closes neither GUI nor the eight-outcome goal.
+
 [HarfBuzz’s completed native font/rendering batch](agents-installed-2026-09-30.json#native_20261023_HarfBuzz1500_complete_original_installed_and_exact_closeout_acceptance)
 accepts sole Homebrew stable 15.0.0. Root reads all 80 archived members
 (40 complete originals and 40 preserved AppleDouble metadata members), verifies
