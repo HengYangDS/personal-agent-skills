@@ -1262,6 +1262,18 @@ is authorized by this summary.
 
 ### One native task-artifact completion contract
 
+[Changed data-page reader and exact terminal custody](agents-installed-2026-09-30.json#native_20261023_DDWG_changed_data_reader_and_terminal_custody_acceptance)
+close the new local preview slice at signed `a32b3c9`: the existing independent
+verifier accepts all eight conjunctive admission conditions and the illustrative
+issuer migration/retirement content in three desktop viewports. Root queries the
+original acceptance and terminal members, verifies the current full topic digest,
+all eight original archive members and their modes, and the six recording outputs.
+Both restrictive custody archives remain; the exact fifteen-file preview stage
+is absent. Reuse this source-bound local witness without another render or review.
+Final Forge reading, light/dark parity, whole-document semantics, team adoption,
+public/platform supply and tasks 2.40/3.5 remain unfinished. Root changes no DDWG
+source, native record, task state or custody and grants no evidence release.
+
 [Current supplier gate and delivery boundaries](agents-installed-2026-09-30.json#native_20261023_ETHOS_current_landing_gate_and_delivery_boundary)
 bind the next operation to the existing release writer, not another source survey.
 The original exact-worktree status reports `candidate_base_stale` at signed
