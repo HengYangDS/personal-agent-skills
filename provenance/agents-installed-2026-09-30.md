@@ -383,6 +383,21 @@ effect; complete earlier wording remains at signed `3a95efd9`, not a second ledg
 
 ### Complete useful Skill sources
 
+[Official manage-skills stable-source maintenance](agents-installed-2026-09-30.json#native_20261024_manage_skills_official1430_same_ID_source_binding_acceptance)
+now selects v1.43.0 through the original same-ID no-force binding. The full
+17,998-byte publisher body was already current and remains unchanged. Actual
+v1.42.1 -> v1.43.0 -> v1.42.1 -> v1.43.0 source rollback/restoration preserves
+all 272 IDs, 584 choices, 3,683 public package objects and 630 immediate native
+target metadata objects. Three original Manager full reads and both selected
+filesystem paths match. Existing unchanged Codex/Hermes reader and refusal
+acceptance is reused, not replayed. This is maintenance closure, not Manager
+1.43.0 App activation, warm-Agent refresh, new capability or model advantage.
+The complete thirty-two-member public archive retains original operations,
+preimages, the refused caller comparison and redacted scan findings. Signed
+library 9108deaf has full remote tree and both complete changed-blob acceptance.
+Source archive publication and exact stage release remain pending in the linked
+receipt; private stores and credentials were not captured.
+
 [Ten original same-ID OMH Git bindings](agents-installed-2026-09-30.json#native_20261024_OMH_original_same_ID_Git_binding_and_full_native_update_acceptance)
 close the acquisition gap without changing a publisher instruction, reference
 or helper. All 27 official v4.0.1 files and ten unchanged MIT notices remain
