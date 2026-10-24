@@ -2518,6 +2518,21 @@ and live cutover remain pending, followed by Fleet-owned warm acceptance and
 content-identical no-force public Git binding. No force, template rewrite,
 installer setup/link/update, login or service change was performed.
 
+[Hermes native supersession and exact retirement](agents-installed-2026-09-30.json#native_20261025_Hermes_official_supersession_and_qualified_retirement_acceptance)
+now confirms upstream commit `0bc8789d` and closed-as-superseded PR #135580;
+the PR was not merged. Root reads the native shared-identity implementation,
+selected real factory/database fixture and complete saved RED/GREEN outputs.
+The logs record two failures on official v0.22.5, two passes on qualified main
+and 109 related passes; no tests are rerun. Different retained interpreter
+environments and unqualified main locks prevent broader causal/deployment claims.
+Both exact v0.22.4/v0.22.5 qualification worktrees are absent from disk and native
+Git registration. Six unique metadata/debug files remain in their bound archive;
+its bytes and member metadata pass, not independent member-body reconstruction.
+Latest stable remains v0.22.5, and installed one-commit carry `57fd07fb` is unchanged.
+Its existing owner removes it only after equivalent stable and affected-client
+recovery acceptance, with source review on 26 October. Original warm lifecycle,
+Skills/MCP refusal/restoration and broader recovery remain unaccepted.
+
 [Changed original OMX 0.21.35 delivery](agents-installed-2026-09-30.json#native_20261024_OMX02135_original_complete_delivery_and_cache_acceptance)
 now passes independent complete-package, native-runtime and plugin-cache
 acceptance. All 3,812 package files and thirty publisher plugin files match
