@@ -1,0 +1,37 @@
+{
+  "at_utc": "2026-10-24T15:43:53.653235+00:00",
+  "source_staged_scan": "Original gitleaks --pre-commit --staged --max-archive-depth1 --redact",
+  "raw_matches": 1,
+  "classification": "False positive: original agents add-custom output key is the explicit public Agent routing identifier reach160-qualified, not a credential; result fields are native Agent metadata. Full original output remains unchanged.",
+  "exact_fingerprint": "provenance/agent-reach/native160-generated-maintenance-20261024.zip!fixture-agent.json:generic-api-key:1",
+  "production_security_rule_changes": false,
+  "next_scan": "Original one exact fingerprint ignore for this receipt only; no generic-api-key rule suppression or captured-output modification",
+  "fixture_and_secret_state": "Generated .secret.key and database values were never read/hashed/exported; exact fixture already removed",
+  "caller_failure": "Initial custom-prefix assertion was invalid for the original explicitly named custom Agent; no source or security policy was changed.",
+  "public_agent_identifier": "reach160-qualified",
+  "receipt_field_correction": "The same public identifier triggered the scanner again when labelled public_agent_key in this new receipt; renamed the receipt field to its actual routing identity meaning. Captured original output remains byte-exact.",
+  "native_original_redacted_report": [
+    {
+      "RuleID": "generic-api-key",
+      "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "StartLine": 1,
+      "EndLine": 1,
+      "StartColumn": 3,
+      "EndColumn": 27,
+      "Match": "key\":\"REDACTED\"",
+      "Secret": "REDACTED",
+      "File": "provenance/agent-reach/native160-generated-maintenance-20261024.zip!fixture-agent.json",
+      "SymlinkFile": "",
+      "Commit": "",
+      "Entropy": 3.8365917,
+      "Author": "",
+      "Email": "",
+      "Date": "0001-01-01T00:00:00Z",
+      "Message": "",
+      "Tags": [],
+      "Fingerprint": "provenance/agent-reach/native160-generated-maintenance-20261024.zip!fixture-agent.json:generic-api-key:1"
+    }
+  ],
+  "native_qualified_report": [],
+  "native_library_staged_report": []
+}

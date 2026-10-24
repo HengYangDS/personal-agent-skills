@@ -454,26 +454,39 @@ effect; complete earlier wording remains at signed `3a95efd9`, not a second ledg
 
 ### Complete useful Skill sources
 
-[Finite official Agent-Reach qualification](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout) accepts the complete official 1.6.0 generated
-candidate and publisher sources, not a live Skill upgrade. All five source blobs,
-fifty-five wheel payloads and the original LICENSE match; original `render_skill`
-produces complete Chinese and English entries without handwritten substitution.
-The live same ID remains on official 1.5.0 with all seven consumer choices.
+[Complete generated-source maintenance](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_generated_distribution_fixture_and_native_binding)
+qualifies the official six-file 1.6.0 candidate, original generator, and native
+same-ID candidate-to-baseline rollback. Full candidate reading, withdrawal,
+filesystem refusal and restoration pass in the isolated original Manager.
+Its package was removed natively; all thirty-two owned residual objects and the
+fixture root are absent. The complete public archives retain originals and failures.
 
-The original isolated Manager holds six removed predecessor references without
-applying the update. Nine baseline files, modes and full Manager body remain equal;
-filesystem withdrawal/read refusal/restoration and exact fixture removal pass.
-This is not warm-Agent acceptance or qualified upgrade rollback. Direct human
-confirmation is now recorded in
-[the bounded GUI/recovery receipt](agents-installed-2026-09-30.json#native_20261024_Agent_Reach_direct_confirmation_GUI_attempt_and_exact_recovery);
-no further confirmation is pending. The attempted original GUI source/update
-entry remains unavailable. Continue only through a distinct supported control,
-then qualify same-ID generated-source upgrade/rollback and actual selected-consumer
-acceptance. No force, compound-row replay or unchanged refused retry.
-The [85-member complete public archive](agent-reach/native160-source-task-qualification-20261024.zip)
-retains templates, generator, complete baseline/candidate, task, native operations
-and failures, including first signed publication and the exact API-carrier correction.
-Original Gitleaks reports zero matches; private stores are excluded.
+The actual same ID now has a necessary local generated-distribution binding to
+`skills/agent-reach`, applied while its full source matched the live baseline.
+All nine live 1.5.0 files, modes, seven literal links and consumer choices remain
+unchanged. The source candidate is 1.6.0; the live update is not applied. Official
+Git entries are templates, and the original setup/link/update installer would
+create another owner or projections, so neither is a valid central upgrade.
+
+The human has confirmed the six removed predecessor references; no further
+consent is pending. The original single-package More control is visible, but one
+fresh-screenshot background input returned `noWindowsAvailable`; AX remained
+unchanged. Grid, empty search and workspace expansion were restored, and shared
+GUI ownership was explicitly released to Fleet. Continue only through a distinct
+supported original single-package reimport, then verify six complete live files
+and actual warm consumers. Public Git rebinding must be content-identical and
+no-force after cutover. Local `check` skips local sources. Do not replay a compound
+row, manually delete references, install raw templates or request approval again.
+
+The [85-member publisher archive](agent-reach/native160-source-task-qualification-20261024.zip)
+retains the complete generator, templates, baseline, candidate and useful task.
+The [54-member maintenance archive](agent-reach/native160-generated-maintenance-20261024.zip)
+retains native rollback, identical bind, live reads, timeout/refusal and GUI facts.
+[Exact cleanup](agent-reach/native160-generated-maintenance-20261024-cleanup.json)
+preserves the protected sibling and the caller's post-cleanup count error.
+Lineage and the one existing recovery-map row now distinguish current source,
+installed version, full predecessor and unfinished acceptance. Warm lifecycle,
+natural triggering, model advantage and all other source/notice duties remain open.
 
 [Official manage-skills stable-source maintenance](agents-installed-2026-09-30.json#native_20261024_manage_skills_official1430_same_ID_source_binding_acceptance)
 now selects v1.43.0 through the original same-ID no-force binding. The full
@@ -2464,13 +2477,13 @@ This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
 
-Agent-Reach's original installed CLI is 1.6.0; complete publisher payload and
-the new useful native task pass [Finite official Agent-Reach qualification](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout). Its central Skill stays
-1.5.0. The human directly approved the six predecessor-reference removals,
-but the original GUI has not completed source/update selection. Latest-version
-installation or this exact baseline recovery is not same-ID source upgrade,
-qualified rollback or warm-consumer acceptance.
-No force, template patch, login or service change was performed.
+Agent-Reach's original CLI is 1.6.0, and its complete generated source and native
+fixture rollback are qualified by [the changed maintenance receipt](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_generated_distribution_fixture_and_native_binding).
+The central Skill remains the nine-file 1.5.0 baseline under the same ID and seven
+choices. The human approved six removals; only original single-package GUI input
+and live cutover remain pending, followed by Fleet-owned warm acceptance and
+content-identical no-force public Git binding. No force, template rewrite,
+installer setup/link/update, login or service change was performed.
 
 [Changed original OMX 0.21.35 delivery](agents-installed-2026-09-30.json#native_20261024_OMX02135_original_complete_delivery_and_cache_acceptance)
 now passes independent complete-package, native-runtime and plugin-cache

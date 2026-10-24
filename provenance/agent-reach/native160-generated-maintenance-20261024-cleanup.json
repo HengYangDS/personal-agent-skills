@@ -1,0 +1,34 @@
+{
+  "at_utc": "2026-10-24T15:40:28.668435+00:00",
+  "fixture_root": "/Users/yheng/projects/personal-agent-skills/build/evidence/agent-reach160-generated-maintenance-20261024/fixture",
+  "fixture_root_and_all_manifest_objects_absent": true,
+  "removed_objects_excluding_root": 32,
+  "no_follow_cleanup": true,
+  "native_package_previously_removed": true,
+  "complete_preview": "fixture-residual-cleanup-preview.json in complete54-member archive",
+  "precleanup_native_no_holder_check": true,
+  "generated_secrets_databases_not_read_hashed_or_exported": true,
+  "full_public_archive": {
+    "path": "provenance/agent-reach/native160-generated-maintenance-20261024.zip",
+    "sha256": "afc1c124b5f585b6e61c586b8715e1b6790d61a8215274608f12317949bc4839",
+    "members": 54
+  },
+  "retained_caller_failures": [
+    {
+      "operation": "post-cleanup count assertion",
+      "result": "All objects already removed; caller asserted31 while exact inventory contains32. No cleanup was retried."
+    },
+    {
+      "operation": "metadata diagnostic after count failure",
+      "result": "First preview path already absent; corrected to independent absence verification for all exact paths."
+    }
+  ],
+  "protected_sibling_unchanged": {
+    "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/native-official-import-replacement-20261014-publication.json",
+    "sha256": "1dfe98789e78c993d5d1ace004bad820174f955015cdd1288ffc74e0129bdfd1",
+    "bytes": 27627670,
+    "mode": "0o644"
+  },
+  "GUI_restored_and_released": true,
+  "live_update_applied": false
+}
