@@ -101,9 +101,13 @@ No export, private-store read, output or credential operation was performed.
 The existing Fleet consumer retains the three-page authenticated read duty.
 
 [The exact ETHOS write boundary](agents-installed-2026-09-30.json#native_20261024_complete_Manager_read_and_exact_ETHOS_write_boundary_closeout)
-confirms that the former writer has no admitted lane; the existing Claude holder
-must accept the same repair. Root does not write protected source or replay
-the refused prewrite. The unavailable existing GUI route holds only dependent
+retains the former writer's historical refusal. The existing Claude holder has
+now landed the repair locally at `e63903a38` and installed runtime `9a42fe21`.
+[Independent current acceptance](agents-installed-2026-09-30.json#native_20261025_ETHOS_local_landing_and_installed_source_acceptance)
+verifies clean accepted source, native status PASS and exact installed repair
+bytes. GitHub still held `ffac2ffa8` at the recorded observation; remote delivery
+and owner retirement were not yet accepted. Root changes no ETHOS source,
+runtime, identity or lane. The unavailable GUI route holds only dependent
 operations; accepted Manager GUI evidence remains valid in its recorded scope.
 The human has now directly confirmed Agent-Reach's six predecessor removals.
 [The bounded original GUI attempt and exact recovery](agents-installed-2026-09-30.json#native_20261024_Agent_Reach_direct_confirmation_GUI_attempt_and_exact_recovery)
@@ -1793,15 +1797,23 @@ Committed-source reads, byte bounds, aliases and genuine I/O/type refusal are
 unchanged. Root read the complete changed source and relevant regression bodies,
 verified both local signatures and frozen blob bytes, and ran no ETHOS tests.
 
-Accepted `dev`/`main` and installed runtime remain `ffac2ffa8`/`61a7c2e9`.
-This is source review, not production repair, passing tests or native landing.
-Original status confirms the current foreign holder and blocks Root for missing
-invocation identity; no actor export or source/runtime write follows. The existing
-holder next qualifies changed native proof, retained-state installation, landing,
-publication/readback and exact cleanup. Do not repeat the old unconditional-lstat
-diagnosis. General retained-topic migration and all shared CI/platform/lifetime/
-DDWG duties remain open. The complete prior review and action remain at signed
-`fea62b83eb6d7c5f2defc14fe617d8460af9dae3`, this file and JSON `/next_actions/4`.
+[Independent local landing and installed-source acceptance](agents-installed-2026-09-30.json#native_20261025_ETHOS_local_landing_and_installed_source_acceptance)
+now verifies `dev`, `main` and `candidate/dev` at signed `e63903a38` and selected
+runtime `9a42fe21`, bound to that same source. The accepted root is clean and
+original status returns PASS without gaps. Its installed 8,320-byte source
+matches the complete reviewed Git blob and runtime manifest, with immutable
+`0444` mode. Root ran no ETHOS tests, installation or lane effect.
+
+GitHub `dev` and `main` still held `ffac2ffa8` at the frozen observation, and
+its exact successor lookup returned 422. The original lane reports
+`accepted_integrated`, with retirement assigned to its existing holder; Root's
+missing actor does not authorize impersonation. The holder completes native
+publication/readback and exact retirement. DR-0016 preserves withdrawn task
+identities without checkboxes: archived tasks are not delivered capabilities.
+General retained-topic migration, installed adopter enforcement and all shared
+CI/platform/lifetime/DDWG duties remain open. The complete preceding action is
+retained at signed `d1827de`, this file and JSON `/next_actions/4`. Reuse the
+accepted source review; do not replay the old lstat diagnosis or unchanged tests.
 
 [Signed shared-link candidate and exact native custody](agents-installed-2026-09-30.json#native_20261024_ETHOS_shared_link_candidate_custody_and_exact_final_coverage_acceptance)
 now close the candidate transport/read boundary, not production repair. Root
