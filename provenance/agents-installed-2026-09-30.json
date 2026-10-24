@@ -41935,10 +41935,126 @@
       "No new model,credential,service,package binding,selection,vendor modification or source formatting"
     ],
     "housekeeping": {
-      "owner": "Root current ignored public capture",
+      "owner": "Root exact public capture",
       "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/import-owner-transition-20261025",
-      "exit_condition": "Signed full remote tree/blob/archive readback, then exact ten-file no-follow cleanup and preserved sibling/native state verification",
-      "state": "Pending publication and exact cleanup"
+      "state": "Complete exact cleanup after signed full remote tree/blob/archive custody",
+      "files_removed": 10,
+      "logical_bytes_removed": 20576,
+      "physical_reclamation_claimed": false,
+      "zero_holders_checked_before_removal": true,
+      "exact_absence_verified": true,
+      "archive_preserved": "provenance/session-librarian/native-publisher-retirement-20261025.zip",
+      "no_foreign_immutable_or_native_state_removed": true,
+      "at_utc": "2026-10-24T21:40:39.005069+00:00",
+      "controlled_public_file_manifest": [
+        {
+          "name": "caller-refusal.json",
+          "bytes": 458,
+          "sha256": "a03d4074e80fcd11914318fc4bbd7135c447e993564ee474c55ff5d1f9189835",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": "3967488563"
+        },
+        {
+          "name": "curation-comments.json",
+          "bytes": 1605,
+          "sha256": "1f6f62a9de75465d26d1ac3b256a51ba6cac0aa6859ad02373f96079d0b36f93",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": "3967335472"
+        },
+        {
+          "name": "curation-metadata.json",
+          "bytes": 4161,
+          "sha256": "7509c1f02644f0e770d2bcd5b560819f6f22cd1177a5775ee94b8755fee5ceaa",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": "3967331453"
+        },
+        {
+          "name": "curation-pr.json",
+          "bytes": 6038,
+          "sha256": "896acacf5b7ea315d4e964c0d66d0dfddc91ac7cfcf3b21c51690c27499d585e",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": "3967142987"
+        },
+        {
+          "name": "curation-pr.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": "3967142988"
+        },
+        {
+          "name": "nano-guidance-pr.json",
+          "bytes": 3398,
+          "sha256": "548f742ef8dadf8463f905899b26ed9a96e825f25c765ce69590cba89011e6f5",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": "3967149543"
+        },
+        {
+          "name": "nano-guidance-pr.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": "3967149544"
+        },
+        {
+          "name": "nano-metadata.json",
+          "bytes": 3094,
+          "sha256": "d81328b6b9e52acd5f8c97599ac5e2de3f1ff19643e6b0d2b088b96648cf8dab",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": "3967336243"
+        },
+        {
+          "name": "scope.json",
+          "bytes": 506,
+          "sha256": "7737728f5059a6fc509788715b084b3d1ff417fa63646d082a25765980b026f2",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": "3967142986"
+        },
+        {
+          "name": "task-acceptance.json",
+          "bytes": 1316,
+          "sha256": "d07ee395952f79f43ba13a688a1bf3cb2111859ad71508800e84fcb63f52dd55",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": "3967488564"
+        }
+      ]
+    },
+    "publication": {
+      "method": "Original Git SSH push through existing loaded native transport key; invocation-only BatchMode/ConnectTimeout,40-second caller deadline",
+      "commit": "e6994ae74deeb213a8fe3d98a73741eb50284d37",
+      "valid_GitHub_signature": true,
+      "tree": "4c6364769748341df4d8ccec03c3399e0a1f00ac",
+      "complete_remote_leaves": 4915,
+      "changed_full_blobs": 4,
+      "complete_archive_remote_bytes_equal": true,
+      "preceding_API_refusal": {
+        "remote_object": "bc08e66fdb0992d6a0c3c1bc9f73706ea0ba00e3",
+        "expected_object": "e6994ae74deeb213a8fe3d98a73741eb50284d37",
+        "reason": "Different signed commit object despite valid signature and equal unsigned payload; strict exact-SHA guard stopped before ref update. No reset,history rewrite,force or deleted immutable failure.",
+        "exact_failed_commit_source": "e6994ae74deeb213a8fe3d98a73741eb50284d37",
+        "remote_main_moved_by_failed_attempt": false
+      },
+      "credential_values_read_copied_or_logged": false
     }
   }
 }
