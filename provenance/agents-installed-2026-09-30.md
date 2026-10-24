@@ -38,9 +38,13 @@ CLI-Hub's complete published source now reaches the central package through
 A native process-only Git transport uses the existing source checkout after full
 remote custody; it changes no permanent source binding or configuration.
 The complete source, Manager read and library publication pass. Running-Agent
-invocation/withdrawal remain unproved. Central `review-animations` still retains
-its predecessor; Fleet alone completes the actual Hermes warm-policy release
-before Root's admitted update. Full source, notice and recovery duties stay in
+invocation/withdrawal remain unproved. A concurrent library update now leaves
+central `review-animations` equal to all five maintained official files and modes;
+the original Manager reads its complete 8,407-byte entry under the same ID.
+Root did not perform or attribute that update. Its source revision snapshot is
+still `98de21ef`; the original Hermes refusal exited with a `TypeError`, and warm
+policy/refusal and rollback remain unaccepted. Fleet verifies those boundaries;
+Root does not repeat the update. Full source, notice and recovery duties stay in
 [the source section](#complete-useful-skill-sources).
 
 Skills Manager stays the sole operating library owner. Magpie is the selected
@@ -52,12 +56,15 @@ ContextForge's actual descriptor/recovery failures prevent ready-backup status.
 Use the existing [comparison](#evaluation-rules-and-primarybackup-decisions),
 not another candidate survey or an unsupported global-optimum claim.
 
-The changed RepoWise structural receipt now binds source `57fd07fb`, reports
-zero stale structural pages and records original native hybrid retrieval. Root
-verifies seven complete public references, not private SQL/vector state. Repeated
-private restoration and five native page/stored-vector reads are issuer-qualified;
-warm recovery, restored natural-language retrieval, seven truncated embedding inputs
-and tombstone-inclusive Doctor scope remain open. See
+The [new actual RepoWise task](agents-installed-2026-09-30.json#native_20261024_RepoWise_actual_navigation_task_and_onboarding_refusal_acceptance)
+reads the complete current overview, equal to the retained native version-10 original,
+and resolves every file target in its twelve-step tour. Both advertised selector
+forms for the three onboarding pages return `Target not found`. Stored complete
+bodies are not current MCP reads. Keep useful code navigation; the existing owner
+must qualify a supported full-page route without another wrapper. Repeated private
+restoration remains issuer-qualified; warm recovery, restored natural-language
+retrieval, seven truncated embedding inputs and tombstone-inclusive Doctor scope
+remain open. See
 [the changed evidence](#complete-mcp-results-consent-and-lifecycle); the earlier
 old-index/eight-relationship diagnosis is historical, not the current next action.
 
@@ -635,6 +642,14 @@ Do not repeat a failed source switch or use notice removal, reimport, a custom
 updater or a forced update.
 
 ### Useful selected native Skills and triggering
+
+[The actual RepoWise navigation task](agents-installed-2026-09-30.json#native_20261024_RepoWise_actual_navigation_task_and_onboarding_refusal_acceptance)
+uses the current Codex MCP to read a complete source-bound overview, resolve all
+eleven tour file targets and recover every emitted omission reference. Its retained
+decision keeps code navigation and refuses to call the broken onboarding chain
+accepted. Full issuer pages were read, but neither their page IDs nor target paths
+resolve through the advertised `get_context` full-document route. This is a useful
+task and an actionable consumer gap, not natural triggering or model advantage.
 
 The new original `agent-reach github read` task retrieves the complete
 1,723-byte body of [PR 838](https://github.com/Panniantong/Agent-Reach/pull/838),
@@ -1243,6 +1258,15 @@ Qwen's earlier isolated lifecycle remains dated acceptance; intentionally unused
 Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
+
+[Actual current consumer acceptance](agents-installed-2026-09-30.json#native_20261024_RepoWise_actual_navigation_task_and_onboarding_refusal_acceptance)
+binds the 12,170-byte overview to its complete native original and verifies eleven
+tour file targets. The three onboarding page IDs and target paths all fail through
+the advertised full-document MCP reader. The 25-member [complete original archive](skill-stack-doctor/repowise-navigation-task-20261024.zip)
+retains both failures, recovered omissions, source-backed originals and the task
+decision. The Fleet/RepoWise owner next qualifies a supported complete-page entry
+on this consumer. No database-loss, credential-rotation, GUI or whole-chain
+acceptance follows from this task; no private stores or native configuration changed.
 
 [Changed structural and recovery evidence](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout)
 supersedes the old-index/eight-relationship next action below. The original receipt
