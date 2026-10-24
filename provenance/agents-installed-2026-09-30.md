@@ -124,12 +124,22 @@ Native status and lane status pass; selected runtime `ddfc868d` names this
 exact source and the alpha13 development distribution. Root did not run
 ETHOS tests, land, tag, restart or alter either foreign Work Lane.
 
-This closes the stale source/version/archival prerequisite, not release
-qualification. The exact alpha13 tag query is empty, and the public release
-list still names **alpha12** as its latest entry. The existing alpha13 holder
-finishes hosted verification, the release-build audit, signed tag/assets and
-the published-asset adopter upgrade. Its Lease remains valid; all prior
-proof, adopter, DDWG and recovery obligations remain with their original owners.
+[Exact hosted-source acceptance](agents-installed-2026-09-30.json#native_20261025_ETHOS_exact_source_host_CI_and_local_tag_release_boundary)
+now closes the source-CI prerequisite at `640dec808`: all nine Linux/macOS/Windows
+and Python 3.12/3.13/3.14 conformance pairs succeed, including their wheel, npm
+launcher, native npm tests and receipt-upload steps. Quality, package-artifact
+and repository-proof jobs also succeed. Root read the original hosted results;
+no test or workflow was rerun.
+
+The local signed `v0.2.0-alpha.13` tag now binds that same source. During this
+reading, the exact public tag and release endpoints still returned 404. The
+tag-specific four-platform runtime and publication jobs were skipped on the
+source push; green source CI does not qualify released assets or adopters.
+The existing holder finishes its exact-head audit and native tag-driven release
+workflow, then the public-asset and adopter acceptance. Preserve every platform,
+lifetime, DDWG, retained migration and recovery duty; Root does not dispatch,
+publish the tag or take over either foreign Work Lane.
+
 The locked GUI holds its dependent Agent-Reach operation only; approval remains valid.
 The human has now directly confirmed Agent-Reach's six predecessor removals.
 [The bounded original GUI attempt and exact recovery](agents-installed-2026-09-30.json#native_20261024_Agent_Reach_direct_confirmation_GUI_attempt_and_exact_recovery)
