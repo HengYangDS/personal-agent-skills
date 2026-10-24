@@ -2874,11 +2874,14 @@ restart qualification whenever another version appears.
 
 ### Exact local and remote closeout
 
-Manager's current activation/read/GUI batch retains
-[the complete twenty-member original archive](skill-stack-doctor/manager1430-activation-20261024.zip).
-Its current receipt owns signed publication/readback and exact stage release.
-Local acceptance alone does not complete remote custody or cleanup; native
-stores, active App and consumed recovery remain protected.
+Manager's current activation/read/GUI batch has signed `1373871` publication,
+complete 4,900-leaf remote-tree equality and all three changed full-blob readbacks.
+[The complete twenty-member original archive](skill-stack-doctor/manager1430-activation-20261024.zip)
+is remotely equal. All twenty-one temporary files and two subdirectories are
+absent after body, mode, owner, inode and no-holder checks. The protected sibling,
+native library, active App and consumed recovery remain unchanged. The current
+receipt retains the complete publication original and exact cleanup acceptance;
+physical disk reclamation and the whole eight-outcome goal are not claimed.
 
 The finite Agent-Reach/source-task and changed RepoWise/ETHOS review batch
 now has [complete signed custody and exact cleanup](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout).
