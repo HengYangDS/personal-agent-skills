@@ -102,17 +102,20 @@ The existing Fleet consumer retains the three-page authenticated read duty.
 
 [The prior ETHOS source/lane closure](agents-installed-2026-09-30.json#native_20261025_ETHOS_GitHub_source_and_native_retirement_acceptance)
 remains accepted at its exact historical `e63903a38` subject.
-[Changed accepted source and release-holder discovery](agents-installed-2026-09-30.json#native_20261025_ETHOS_changed_source_runtime_and_alpha13_release_owner)
-now verifies clean `dev`, `main` and `candidate/dev` at `fe2fc7b5d`, selected
-immutable runtime `713a2d9a`, both complete changed installed source bodies,
-and GitHub's valid signature, full 1,781-leaf tree and thirteen changed blobs.
-The existing original release holder has committed `0.2.0-alpha.13` at
-`9ca1d5fc`; Root observes its valid bounded Lease and reads its complete
-proposal, design and tasks without writing or running ETHOS tests. This removes
-the obsolete unknown-version/holder prerequisite, not the remaining proof,
-hosted audit, signed release or adopter qualification. The accepted runtime is
-still an alpha12 development distribution, not a published alpha13 artifact.
-Both current foreign Work Lanes and the prior unique evidence are preserved.
+[Alpha13 source landing and public-release boundary](agents-installed-2026-09-30.json#native_20261025_ETHOS_alpha13_landed_source_and_authorized_GUI_boundary)
+now verifies clean `dev`, `main` and `candidate/dev` at `640dec808`, GitHub's
+valid signature, the full **1,785-leaf tree** and all **eleven changed blobs**.
+The four archived Change files equal their complete prearchive originals.
+Native status and lane status pass; selected runtime `ddfc868d` names this
+exact source and the alpha13 development distribution. Root did not run
+ETHOS tests, land, tag, restart or alter either foreign Work Lane.
+
+This closes the stale source/version/archival prerequisite, not release
+qualification. The exact alpha13 tag query is empty, and the public release
+list still names **alpha12** as its latest entry. The existing alpha13 holder
+finishes hosted verification, the release-build audit, signed tag/assets and
+the published-asset adopter upgrade. Its Lease remains valid; all prior
+proof, adopter, DDWG and recovery obligations remain with their original owners.
 The locked GUI holds its dependent Agent-Reach operation only; approval remains valid.
 The human has now directly confirmed Agent-Reach's six predecessor removals.
 [The bounded original GUI attempt and exact recovery](agents-installed-2026-09-30.json#native_20261024_Agent_Reach_direct_confirmation_GUI_attempt_and_exact_recovery)
@@ -1921,19 +1924,24 @@ installed modules equal their complete immutable source blobs. Native status
 and lane status pass; no behavior tests, foreign-lane effect or release command
 was run by Root. This does not independently certify the native Mise retirement.
 
-The existing `work/20261024-alpha-13-release` holder is
+[The changed alpha13 landing boundary](agents-installed-2026-09-30.json#native_20261025_ETHOS_alpha13_landed_source_and_authorized_GUI_boundary)
+supersedes that source/version prerequisite at `640dec808`. Root completely
+compares GitHub's 1,785-leaf tree and eleven changed blobs with the local
+immutable Git objects, including all four archived originals. The native
+accepted root, main and candidate agree; runtime `ddfc868d` binds this exact
+source and reports the alpha13 development identity. Source integration and
+Change archival are observed; the checked release-entry tasks do not prove
+Root reran their tests or independently read the holder's exact-head proof.
+
+The original `work/20261024-alpha-13-release` holder remains
 `claude:desktop:session:local_bada936e-3518-4407-b376-fbbe51276333`, with a valid
-bounded native Lease at the observation. Signed `9ca1d5fc` explicitly prepares
-`0.2.0-alpha.13`. Root reads its complete immutable proposal, design and tasks;
-the holder's checked local entry/tests are source claims, not a repeated Root
-qualification. Its own workflow still requires exact-head proof and archival,
-landing/bootstrap/publication, all-platform hosted verification and a clean
-release-build dependency audit before the signed new tag, hosted assets and
-published-asset adopter upgrade journey. Follow that existing owner and workflow,
-not another lane or an invented version. Accepted `VERSION` remains alpha12;
-no alpha13 public release or artifact has been verified. Preserve current foreign
-holders, all adopter/platform/lifetime/DDWG duties, DR-0016 and general retained-topic
-obligations. Do not rerun the unchanged alpha12 preview or old source tests.
+Lease. The public alpha13 tag query returns no refs, and no alpha13 release
+appears in GitHub's complete current release response. The holder must complete
+the original all-platform hosted verification, clean exact-head release audit,
+signed tag, hosted assets and published-asset adopter upgrade. Root neither
+creates another lane nor changes the foreign clean/dirty lanes or their leases.
+Preserve all proof, adopter/platform/lifetime/DDWG duties, DR-0016 and general
+retained-topic obligations. Do not rerun old alpha12 previews or unchanged tests.
 
 [Signed shared-link candidate and exact native custody](agents-installed-2026-09-30.json#native_20261024_ETHOS_shared_link_candidate_custody_and_exact_final_coverage_acceptance)
 now close the candidate transport/read boundary, not production repair. Root
