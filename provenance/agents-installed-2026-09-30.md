@@ -742,6 +742,21 @@ updater or a forced update.
 
 ### Useful selected native Skills and triggering
 
+[Current department documents and source associations](agents-installed-2026-09-30.json#native_20261025_current_department_Semantica_complete_read_and_relationship_acceptance)
+now pass three actual Root Semantica MCP calls: two complete department notes
+(**16,171** and **8,658 bytes**) and six one-hop intelligence/case neighbors.
+Both returned body fields, canonical properties and all **22** source metadata
+fields per note match current files. All six complete neighbor bodies and
+recorded edges also match. The earlier source-correction verdicts and each
+draft's role remain intact; association is not causality or business completion.
+
+Complete decoded Root responses equal the original owner's retained private
+responses; no private prose or graph is copied into public Git. A local verifier
+initially used the wrong graph edge field names. It was corrected to the original
+`source_id`/`target_id` contract without another MCP call or source change.
+This accepts actual complete reading and navigation, not natural Skill selection,
+Hermes-runtime invocation, model advantage, GUI or source withdrawal/recovery.
+
 [The independently read private knowledge task](agents-installed-2026-09-30.json#native_20261025_private_knowledge_task_independent_source_and_note_acceptance)
 preserves an unapproved draft's five core ideas, caveats and exact terminal
 source identity. Root reads the complete 9,172-byte native final and 5,414-byte
@@ -1388,6 +1403,20 @@ Qwen's earlier isolated lifecycle remains dated acceptance; intentionally unused
 Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
+
+[The current Semantica complete-read boundary](agents-installed-2026-09-30.json#native_20261025_current_department_Semantica_complete_read_and_relationship_acceptance)
+now includes two source-corrected department documents and six exact current
+one-hop associations through this Root consumer's existing shared bridge.
+Complete content, source hashes, properties and metadata agree with current
+files and the issuer's full native results. The CoreGraphics session observation
+at **2026-10-24 20:36:01 UTC** is `locked: true, onConsole: false`; no Manager or
+Obsidian input, App launch or control-daemon start was attempted.
+
+Source-local withdrawal/refusal/restoration, all-consumer refresh, permissions,
+GUI/catalog and whole-corpus freshness remain with their existing native owners.
+Reuse these closed reads; do not repeat them or treat returned draft metadata as
+institutional approval, completed delivery or fresh upstream verification. The
+existing RepoWise authenticated complete-page and warm-consumer gates stay open.
 
 [Actual current consumer acceptance](agents-installed-2026-09-30.json#native_20261024_RepoWise_actual_navigation_task_and_onboarding_refusal_acceptance)
 binds the 12,170-byte overview to its complete native original and verifies eleven
