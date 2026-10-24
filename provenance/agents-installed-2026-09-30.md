@@ -7,6 +7,20 @@ separate acceptance.
 
 ## Current checkpoint
 
+[Original import-source transition review](agents-installed-2026-09-30.json#native_20261025_Hermes_import_publisher_retirement_and_complete_native_source_task)
+confirms that all five retained Hermes workflow imports match complete official
+historical packages, including every OCR helper and the original notices. The
+original Agent-Reach GitHub reads return the full curation PR and comment, plus
+the complete Nano-PDF corrective PR body with only its terminal newline omitted.
+The latter PR remains open and non-draft; unsafe historical guidance is not promoted.
+
+The publisher explicitly retired `session-librarian` because native
+`session_search` covers discovery. This closes an upstream-disposition ambiguity,
+not a same-workflow or running-consumer migration. Keep all selected originals;
+do not repeat broad name searches, bind deleted current paths, or relabel
+imports as local inventions. PDF/hub references and built-in `/plan` remain
+distinct interfaces until the actual native transaction is qualified.
+
 The same eight outcomes remain incomplete. The current native inventory and
 recovery map agree on **272 IDs, 584 selected pairs, sixteen consumer classes
 and 111 undeployed packages**. This is metadata and recovery acceptance, not
