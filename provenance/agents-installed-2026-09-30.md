@@ -2852,6 +2852,17 @@ restart qualification whenever another version appears.
 
 ### Exact local and remote closeout
 
+The finite Agent-Reach/source-task and changed RepoWise/ETHOS review batch
+now has [complete signed custody and exact cleanup](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout).
+The eighty-five-member archive retains full publisher/baseline/candidate sources,
+native operations, task and failures. Signed `35f240ba` and `d8197e2b` have exact
+6,415-entry remote trees and three complete changed-blob readbacks. The exact
+eighty-six-file stage is absent after fresh no-holder/metadata checks; its last
+complete publication receipt remains in the existing JSON owner. The protected
+27,627,670-byte sibling, live library, choices and private issuer evidence stay.
+Original format/check and twenty tests pass; this closes the finite batch, not
+the eight-outcome goal or unproved warm/GUI/service transitions.
+
 [Original Git object maintenance](agents-installed-2026-09-30.json#native_20261021_original_Git_loose_object_closeout)
 packs 837 loose objects and removes only their packed duplicates. The source
 Git directory falls from 1,065,840 to 829,620 allocated KiB; all 14,190 objects,
