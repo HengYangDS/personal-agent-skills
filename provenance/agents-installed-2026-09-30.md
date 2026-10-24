@@ -401,8 +401,10 @@ library-only; the separate OMH runtime and Hermes configuration are untouched.
 The [24-member complete public original](oh-my-hermes/native-git-binding-20261024.zip)
 retains all commands/results, complete preimages and redacted scan reports.
 Gitleaks reports two unchanged public executable SHA256 fields; they are not
-secret values, and the findings are not suppressed. The required archive is
-sealed for source publication and exact temporary namespace/stage release.
+secret values, and the findings are not suppressed. Signed source28b8241 has
+complete remote tree/five-body/archive readback. The exact 34-object stage and
+54-object generated native namespace are absent after fresh custody and
+zero-holder acceptance; private native store bodies were never captured.
 Earlier failed network receipts remain intact. The following local-binding
 hold descriptions are historical and superseded only for these ten bindings;
 warm consumer, direct-publisher currency and runtime duties remain open.
