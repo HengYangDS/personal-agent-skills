@@ -30,5 +30,209 @@
     "mode": "0o644"
   },
   "GUI_restored_and_released": true,
-  "live_update_applied": false
+  "live_update_applied": false,
+  "publication_and_full_affected_readback": {
+    "at_utc": "2026-10-24T15:49:01.465733+00:00",
+    "source": {
+      "head": "a0e10df237ece02b782260fba19276b2f319a417",
+      "forge_signature": {
+        "verified": true,
+        "reason": "valid"
+      },
+      "complete_tree_not_truncated": true,
+      "affected_leaves": [
+        {
+          "path": "provenance/agent-reach/lineage.json",
+          "bytes": 7100,
+          "git_blob": "9b9522bd73fa3fbd0cad17498e50622bdf6ac565",
+          "sha256": "a5ef3abc45cd530864d86b1886d71aa373e707f24536b3ddb5a65e1fbf9f0113",
+          "mode": "100644",
+          "complete_remote_bytes_equal": true
+        },
+        {
+          "path": "provenance/agent-reach/native160-generated-maintenance-20261024-cleanup.json",
+          "bytes": 1561,
+          "git_blob": "ec9acd0cba182c1280c87491f81990b602bbca94",
+          "sha256": "752fa71a7e1ca91a4709671957c84c56e638c6a88d96d84de46849247343d0a7",
+          "mode": "100644",
+          "complete_remote_bytes_equal": true
+        },
+        {
+          "path": "provenance/agent-reach/native160-generated-maintenance-20261024-scan.json",
+          "bytes": 2195,
+          "git_blob": "54cac27384cb989732f73c7f54640674ab9a2df2",
+          "sha256": "9f4234c86c6842f0fc176ca29d74b1246d464c045d612f9fe2f60d5238672963",
+          "mode": "100644",
+          "complete_remote_bytes_equal": true
+        },
+        {
+          "path": "provenance/agent-reach/native160-generated-maintenance-20261024.zip",
+          "bytes": 31767,
+          "git_blob": "9e8b5f7d4c85749351c2609ca7dd355556677629",
+          "sha256": "afc1c124b5f585b6e61c586b8715e1b6790d61a8215274608f12317949bc4839",
+          "mode": "100644",
+          "complete_remote_bytes_equal": true
+        },
+        {
+          "path": "provenance/agents-installed-2026-09-30.json",
+          "bytes": 2468340,
+          "git_blob": "610ee5e414dabcf22c131de4fb04b98ed47532fd",
+          "sha256": "d854cf42ff9cd61fd1d16cfa204c32c2a1d7c23d73ea910ca93763e64a0fe9e9",
+          "mode": "100644",
+          "complete_remote_bytes_equal": true
+        },
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "bytes": 280533,
+          "git_blob": "05b4454e105efa601eaafc5e30dc002d7243f6aa",
+          "sha256": "ff4dc8ca473e0c7a792157debc035f5846ec3c3212cbc4103545e3a6cefc343f",
+          "mode": "100644",
+          "complete_remote_bytes_equal": true
+        },
+        {
+          "path": "skills/agent-reach/LICENSE",
+          "bytes": 1067,
+          "git_blob": "85cfac9168cbcc87f55dc3939311e7f612e5c648",
+          "sha256": "e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402",
+          "mode": "100644",
+          "complete_remote_bytes_equal": true
+        },
+        {
+          "path": "skills/agent-reach/SKILL.md",
+          "bytes": 8097,
+          "git_blob": "73dc967e586537e0415c0bd3438e4950dc8ddb0d",
+          "sha256": "60d0dffaa5355836f109959c227ba6c187075dee7fe6c65beb1fd3d18354bc67",
+          "mode": "100644",
+          "complete_remote_bytes_equal": true
+        },
+        {
+          "path": "skills/agent-reach/SKILL_en.md",
+          "bytes": 8842,
+          "git_blob": "8c0e706350d4a13fe65eb9d5bd920664fc835ca3",
+          "sha256": "58c58dfff1832785ac604c5a45e00fbfcd34666af5f2e7c2db14b806b1a1d647",
+          "mode": "100644",
+          "complete_remote_bytes_equal": true
+        },
+        {
+          "path": "skills/agent-reach/references/capabilities.md",
+          "bytes": 3431,
+          "git_blob": "024b78ea286936e5452babdec3687cd9e622ba9b",
+          "sha256": "36105d4686493e67eb2f6d7cb47479e06bef6fbfe7159f08d3a6b64314b1cd79",
+          "mode": "100644",
+          "complete_remote_bytes_equal": true
+        },
+        {
+          "path": "skills/agent-reach/references/maintenance.md",
+          "bytes": 1390,
+          "git_blob": "19958f21302ca202d795016636dd85f7d7ba35f8",
+          "sha256": "f1bc13d07c631cfe00ebaf69bc0a3243f84b2ffb905d4620c62edcd5644d61f2",
+          "mode": "100644",
+          "complete_remote_bytes_equal": true
+        },
+        {
+          "path": "skills/agent-reach/references/sessions.md",
+          "bytes": 3754,
+          "git_blob": "80708ace2ce9f79402c332915847dfcb49e09a7d",
+          "sha256": "433c54d462e83ff1255d4d294c4bd6457028ccf3dbbe16c325837d46c336fa0e",
+          "mode": "100644",
+          "complete_remote_bytes_equal": true
+        }
+      ]
+    },
+    "library": {
+      "head": "d64f8c97a91b811487049807e09aaa8457dcd1df",
+      "forge_signature": {
+        "verified": false,
+        "reason": "unsigned"
+      },
+      "complete_tree_not_truncated": true,
+      "affected_leaves": [
+        {
+          "path": "deployment-targets.json",
+          "bytes": 681551,
+          "git_blob": "0cc69064e9d89af8af88c62319dd2fce01c8a3cb",
+          "sha256": "d8a4ee0de77524ec5c0b09988441ff57506df21c874e907f9801c92d514fb9d2",
+          "mode": "100644",
+          "complete_remote_bytes_equal": true
+        }
+      ]
+    },
+    "library_owner": "Original Manager auto backup; native device-local identity preserved, not rewritten as maintainer",
+    "library_transport": "Configured HTTPS ls-remote terminated at caller45-second deadline without result; distinct verified GitHub SSH read returned exact25f58543 predecessor, then native fast-forward push published d64f8c97. No remote/config/credential/trust changes or repeated authentication.",
+    "scope": "Complete affected current source blobs/modes and original library recovery map only; no whole fleet live acceptance or live1.6.0 upgrade"
+  },
+  "public_stage_cleanup_preview": {
+    "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/agent-reach160-generated-maintenance-20261024",
+    "exact_owned_public_files": [
+      "GUI-final-boundary.json",
+      "changed-lock-live-bind.json",
+      "changed-lock-live-bind.stderr",
+      "changed-lock-preflight.json",
+      "current-agents.json",
+      "current-agents.stderr",
+      "current-preservation-acceptance.json",
+      "current-repo.json",
+      "current-repo.stderr",
+      "current-show.json",
+      "current-show.stderr",
+      "first-publication-readback.json",
+      "fixture-acceptance.json",
+      "fixture-agent.json",
+      "fixture-agent.stderr",
+      "fixture-approved-forward-guard.json",
+      "fixture-approved-forward-guard.stderr",
+      "fixture-candidate-show.json",
+      "fixture-candidate-show.stderr",
+      "fixture-deploy-preview.json",
+      "fixture-deploy-preview.stderr",
+      "fixture-deploy.json",
+      "fixture-deploy.stderr",
+      "fixture-identical-rebind.json",
+      "fixture-identical-rebind.stderr",
+      "fixture-install.json",
+      "fixture-install.stderr",
+      "fixture-remove-preview.json",
+      "fixture-remove-preview.stderr",
+      "fixture-remove.json",
+      "fixture-remove.stderr",
+      "fixture-removed-show.json",
+      "fixture-removed-show.stderr",
+      "fixture-residual-cleanup-preview.json",
+      "fixture-restoration.json",
+      "fixture-restoration.stderr",
+      "fixture-rollback-removal-preview.json",
+      "fixture-rollback-update.json",
+      "fixture-rollback-update.stderr",
+      "fixture-withdraw-preview.json",
+      "fixture-withdraw-preview.stderr",
+      "fixture-withdraw.json",
+      "fixture-withdraw.stderr",
+      "freeze.json",
+      "gitleaks-exact-public-agent.ignore",
+      "gitleaks-map-staged.json",
+      "gitleaks-source-qualified.json",
+      "gitleaks-source-staged.json",
+      "live-forward-removal-guard.json",
+      "live-forward-removal-guard.stderr",
+      "live-generated-source-check.json",
+      "live-generated-source-check.stderr",
+      "live-identical-bind-acceptance.json",
+      "live-identical-bind-preview.json",
+      "live-identical-bind-timeout.json",
+      "live-local-bound-show.json",
+      "live-prebind-show.json",
+      "live-prebind-show.stderr",
+      "record-write-preview.json"
+    ],
+    "full_custody": "54 unchanged archive members plus exact scan-report/fingerprint and complete publication readback in existing durable receipts",
+    "no_file_holder": true,
+    "secret_or_database_values_present": false,
+    "exit_condition": "Remove only manifest-qualified files and exact empty stage; preserve protected sibling and current live source/library"
+  },
+  "public_stage_cleanup_acceptance": {
+    "exact_stage_absent": true,
+    "removed_public_files": 59,
+    "protected_sibling_unchanged": true,
+    "full_public_custody_verified_before_removal": true
+  }
 }

@@ -485,7 +485,11 @@ retains native rollback, identical bind, live reads, timeout/refusal and GUI fac
 [Exact cleanup](agent-reach/native160-generated-maintenance-20261024-cleanup.json)
 preserves the protected sibling and the caller's post-cleanup count error.
 Lineage and the one existing recovery-map row now distinguish current source,
-installed version, full predecessor and unfinished acceptance. Warm lifecycle,
+installed version, full predecessor and unfinished acceptance. Signed source
+`a0e10df237ece02b782260fba19276b2f319a417` has valid forge verification and full
+readback of all twelve changed blobs and modes. Original native library backup
+`d64f8c97a91b811487049807e09aaa8457dcd1df` has complete map readback; its unsigned
+device-local identity is preserved, not claimed as a maintainer signature. Warm lifecycle,
 natural triggering, model advantage and all other source/notice duties remain open.
 
 [Official manage-skills stable-source maintenance](agents-installed-2026-09-30.json#native_20261024_manage_skills_official1430_same_ID_source_binding_acceptance)
