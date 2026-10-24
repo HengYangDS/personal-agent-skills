@@ -92,6 +92,14 @@ output/cache bytes were retired. This closes one useful code-navigation task,
 not warm Skill/MCP/GUI use, natural triggering, user-graph rollback or the eight outcomes.
 Do not repeat its extraction, queries or cleanup.
 
+[Graphify publication closeout](agents-installed-2026-09-30.json#native_20261024_Graphify_published_closeout_and_RepoWise_native_alternative_boundary)
+verifies signed `40b6ee0`, remote main, all 4,901 tree leaves and both complete
+progress bodies. This publication is closed, not another pending action.
+Original RepoWise 0.58.0 `export` reads the whole repository wiki and has no
+page-ID selection; it is not an equivalent scoped HTTP or warm-consumer read.
+No export, private-store read, output or credential operation was performed.
+The existing Fleet consumer retains the three-page authenticated read duty.
+
 [The exact ETHOS write boundary](agents-installed-2026-09-30.json#native_20261024_complete_Manager_read_and_exact_ETHOS_write_boundary_closeout)
 confirms that the former writer has no admitted lane; the existing Claude holder
 must accept the same repair. Root does not write protected source or replay
