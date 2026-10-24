@@ -406,9 +406,10 @@ filesystem withdrawal/read refusal/restoration and exact fixture removal pass.
 This is not warm-Agent acceptance or qualified upgrade rollback. Reopen through
 the original desktop confirmation, then same-ID generated-source upgrade/rollback
 and actual selected-consumer acceptance. No force or unchanged refused retry.
-The [80-member complete public archive](agent-reach/native160-source-task-qualification-20261024.zip)
+The [85-member complete public archive](agent-reach/native160-source-task-qualification-20261024.zip)
 retains templates, generator, complete baseline/candidate, task, native operations
-and failures. Original Gitleaks reports zero matches; private stores are excluded.
+and failures, including first signed publication and the exact API-carrier correction.
+Original Gitleaks reports zero matches; private stores are excluded.
 
 [Official manage-skills stable-source maintenance](agents-installed-2026-09-30.json#native_20261024_manage_skills_official1430_same_ID_source_binding_acceptance)
 now selects v1.43.0 through the original same-ID no-force binding. The full
