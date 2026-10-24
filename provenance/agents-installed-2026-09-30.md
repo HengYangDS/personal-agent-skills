@@ -131,20 +131,21 @@ launcher, native npm tests and receipt-upload steps. Quality, package-artifact
 and repository-proof jobs also succeed. Root read the original hosted results;
 no test or workflow was rerun.
 
-[The public-tag and live-release acceptance](agents-installed-2026-09-30.json#native_20261025_ETHOS_public_signed_tag_and_original_release_live_handle)
-now verifies the same complete signed `v0.2.0-alpha.13` tag on GitHub. The existing
-holder started native release workflow `40135770545` at the exact source head.
-Its Linux x64, Linux ARM64 and macOS jobs complete every native step successfully;
-Windows is still qualifying the wheel. The public release endpoint still returns
-404 at this reading, so assets and adopters remain unaccepted.
+[Terminal alpha13 public-supply acceptance](agents-installed-2026-09-30.json#native_20261025_ETHOS_terminal_release_public_bytes_and_exact_cleanup)
+verifies the original release workflow's success, including every Windows step
+and native publication. The public pre-release contains ten complete objects;
+Root downloaded and checked all **1,695,890,180 bytes** against the frozen and
+current GitHub digests. The eight runtime/wheel checksums, four native mise
+URL/checksum bindings and all wheel versions agree. The source tag is signed;
+separate artifact signatures or attestations were not observed.
 
-Root's original `gh run watch` reached its 300-second observation deadline;
-the exact run and Windows job were independently rechecked as still in progress.
-This ends only the local observer, not the remote job. Reuse the three accepted
-platform jobs and follow the same live handle to terminal qualification and
-public-asset/adopter acceptance. Preserve Windows, lifetime, DDWG, retained
-migration and recovery duties. Root does not dispatch, restart, publish or take
-over either foreign Work Lane.
+Five complete metadata originals and the corrected caller checksum-scope refusal
+have signed remote custody. After exact hash/mode and zero-holder checks, Root
+removed the twelve-file **1,695,919,413-byte** temporary stage and verified its
+absence; the small archive and public assets remain. Reuse this completed release,
+download and cleanup. The existing owners next qualify installed adopter state,
+lifetime and recovery. Preserve retained migration, DDWG and every platform duty;
+Root did not install, dispatch, restart or take over either foreign Work Lane.
 
 The human has confirmed Agent-Reach's six predecessor removals; consent is complete.
 [The generated-distribution qualification](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_generated_distribution_fixture_and_native_binding)
