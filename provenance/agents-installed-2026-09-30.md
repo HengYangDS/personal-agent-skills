@@ -12,12 +12,14 @@ recovery map agree on **272 IDs, 584 selected pairs, sixteen consumer classes
 and 111 undeployed packages**. This is metadata and recovery acceptance, not
 proof that every running Agent loads or invokes the packages.
 
-[Changed recovery-map acceptance](agents-installed-2026-09-30.json#native_20261024_recovery_map_acceptance_and_current_checkpoint_compaction)
-closes Fleet's exact `review-animations` Hermes selection/reference correction.
-The complete remote map equals the local map at library `ed3ddb1e`; its native
-automatic backup is unsigned. Warm Desktop lookup/invocation refusal remains
-unproved. Preserve the original backup identity; do not relabel this as a signed
-manual publication or a completed runtime migration.
+[Current OMH binding acceptance](agents-installed-2026-09-30.json#native_20261024_OMH_original_same_ID_Git_binding_and_full_native_update_acceptance)
+verifies **261 Git, six import, four independent local-owner and one skills.sh**
+bindings. Ten complete OMH packages moved from local paths to the necessary
+maintained distribution under the same IDs; no package or selection changed.
+Signed library 585a809a and its complete remote tree and eleven changed bodies
+match. The unchanged native automatic-backup identity is retained.
+Eighty-five Git bindings now use this maintained distribution; they are not
+direct primary-author sources. Full predecessor facts remain at signed 999e7819.
 
 Manager's installed bundle is **1.43.0**, while the active stamped bridge remains
 **1.42.2**. The native GUI entrance reports the Mac locked, so no production
@@ -381,6 +383,30 @@ effect; complete earlier wording remains at signed `3a95efd9`, not a second ledg
 
 ### Complete useful Skill sources
 
+[Ten original same-ID OMH Git bindings](agents-installed-2026-09-30.json#native_20261024_OMH_original_same_ID_Git_binding_and_full_native_update_acceptance)
+close the acquisition gap without changing a publisher instruction, reference
+or helper. All 27 official v4.0.1 files and ten unchanged MIT notices remain
+complete. Equal-content previews and ten no-force applies pass in 85.137 seconds;
+all 272 IDs, 584 choices, 3,651 public package objects and 671 immediate native
+target metadata objects are preserved. Full before/after vectors are retained.
+
+Original Manager fixtures pass Git binding, native update, same-ID local-source
+rollback, forward restoration, withdrawal file-read refusal and exact-ID refusal
+after removal. Fresh production listing equals every accepted after-row.
+The original Git transport is invocation-only and uses the already fully
+remote-verified source checkout. It is not network repair, a permanent redirect,
+a new mirror or automatic primary-publisher tracking. The ten packages remain
+library-only; the separate OMH runtime and Hermes configuration are untouched.
+
+The [24-member complete public original](oh-my-hermes/native-git-binding-20261024.zip)
+retains all commands/results, complete preimages and redacted scan reports.
+Gitleaks reports two unchanged public executable SHA256 fields; they are not
+secret values, and the findings are not suppressed. The required archive is
+sealed for source publication and exact temporary namespace/stage release.
+Earlier failed network receipts remain intact. The following local-binding
+hold descriptions are historical and superseded only for these ten bindings;
+warm consumer, direct-publisher currency and runtime duties remain open.
+
 [CLI-Hub production source repair](agents-installed-2026-09-30.json#native_20261024_CLI_Hub_original_same_ID_production_update_and_native_video_selection)
 completes the original same-ID update in 7.008 seconds. Native Git `insteadOf`
 is process-only and uses the existing source checkout whose full signed remote
@@ -479,9 +505,10 @@ Selected stores have no proxy setting or proxy environment; the actual fixture
 cache is empty. The transient Git error and libgit2 wait remain unproved.
 Original removal, empty catalog, read refusal and generated namespace retirement
 pass; the [complete public failure archive](oh-my-hermes/git-binding-diagnosis-20261023.zip)
-preserves the diagnosis without private store bodies. Keep the ten local bindings
-and unknown native temporary directories. Do not repeat unchanged cloning or
-claim automatic Git tracking. Reopen only for a material native remedy and
+preserves the diagnosis without private store bodies. Its dated local-binding hold
+is superseded by the current original same-ID result above; unknown native
+temporary directories remain preserved. Do not repeat unchanged network cloning or
+claim automatic primary-publisher tracking. Reopen only for a material native remedy and
 same-ID no-force rollback acceptance, or complete publisher package-local notices.
 Complete predecessor: signed `189bc7d7`, this section and JSON `/next_actions/0`.
 
