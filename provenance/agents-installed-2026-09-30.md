@@ -131,14 +131,20 @@ launcher, native npm tests and receipt-upload steps. Quality, package-artifact
 and repository-proof jobs also succeed. Root read the original hosted results;
 no test or workflow was rerun.
 
-The local signed `v0.2.0-alpha.13` tag now binds that same source. During this
-reading, the exact public tag and release endpoints still returned 404. The
-tag-specific four-platform runtime and publication jobs were skipped on the
-source push; green source CI does not qualify released assets or adopters.
-The existing holder finishes its exact-head audit and native tag-driven release
-workflow, then the public-asset and adopter acceptance. Preserve every platform,
-lifetime, DDWG, retained migration and recovery duty; Root does not dispatch,
-publish the tag or take over either foreign Work Lane.
+[The public-tag and live-release acceptance](agents-installed-2026-09-30.json#native_20261025_ETHOS_public_signed_tag_and_original_release_live_handle)
+now verifies the same complete signed `v0.2.0-alpha.13` tag on GitHub. The existing
+holder started native release workflow `40135770545` at the exact source head.
+Its Linux x64, Linux ARM64 and macOS jobs complete every native step successfully;
+Windows is still qualifying the wheel. The public release endpoint still returns
+404 at this reading, so assets and adopters remain unaccepted.
+
+Root's original `gh run watch` reached its 300-second observation deadline;
+the exact run and Windows job were independently rechecked as still in progress.
+This ends only the local observer, not the remote job. Reuse the three accepted
+platform jobs and follow the same live handle to terminal qualification and
+public-asset/adopter acceptance. Preserve Windows, lifetime, DDWG, retained
+migration and recovery duties. Root does not dispatch, restart, publish or take
+over either foreign Work Lane.
 
 The human has confirmed Agent-Reach's six predecessor removals; consent is complete.
 [The generated-distribution qualification](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_generated_distribution_fixture_and_native_binding)
