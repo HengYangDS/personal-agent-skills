@@ -1600,6 +1600,25 @@ is authorized by this summary.
 
 ### One native task-artifact completion contract
 
+[Signed shared-link candidate and exact native custody](agents-installed-2026-09-30.json#native_20261024_ETHOS_shared_link_candidate_custody_and_exact_final_coverage_acceptance)
+now close the candidate transport/read boundary, not production repair. Root
+verifies the `11ef36584` signature and complete nine-path patch, all forty-nine
+original archive members and exact native custody bytes. The original installed
+`attestation query` returns the stored observation: recording/query succeed,
+while the observation remains BLOCK and authorizes no effects.
+
+The original Python 3.12 wheel-console records accept tracked/new valid links,
+reject missing targets and reject dirty input under exact HEAD. Final source
+and read runs each pass sixty tests. An earlier related run passes 146, but
+the later focused-final run fails the head-change diagnostic: actual
+`quality_input_inventory_unavailable:markdown-links` differs from the expected
+`source_tree_changed`. Preserve that failure rather than calling the final
+related suite green. The native source budget also blocks at 70,209 / 70,000.
+The existing writer next closes exact final coverage and the budget through
+necessary simplification, without lifting limits; then finishes native proof,
+retained-state installation, landing/publication/readback and exact cleanup.
+All shared CI, platform, lifetime and DDWG obligations below remain unfinished.
+
 [Complete cold-member custody and installed link-input diagnosis](agents-installed-2026-09-30.json#native_20261023_DDWG_complete_cold_custody_and_installed_link_input_gap_acceptance)
 close one historical transport duty, not the shared product migration. Root
 reads the original native successor, controls and terminal bodies; the old
@@ -1609,13 +1628,14 @@ two actual consumer readbacks and original release preview/apply remain in
 restrictive custody. The exact retired stage is absent; source, failures and
 historical obligations remain. No test or native release is replayed.
 
-The complete e355 link-input originals confirm an unresolved implementation
-boundary: a valid tracked working edit returns UNKNOWN with a committed-size
+The complete e355 link-input originals retain the predecessor implementation
+defects: a valid tracked working edit returns UNKNOWN with a committed-size
 error, while a non-ignored broken candidate is omitted and the provider reports
 PASS for only two files. All twenty-three original ZIP entries match the native
 member manifest, and its exact fixture stage is absent. The existing shared
-owner must qualify these input modes without weakening committed SourceTree
-proof, enlarging its size allowance or adding another checker. This gap does
+owner has qualified the candidate input modes above, but must complete delivery
+without weakening committed SourceTree proof, enlarging its size allowance or
+adding another checker. This gap does
 not expand alpha.8 prerequisites. Preserve newly active DDWG source work;
 current canonical main remains distinct from its advancing writer.
 
