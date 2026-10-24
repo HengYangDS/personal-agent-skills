@@ -745,8 +745,14 @@ saved note, verifies matching hashes and mode 0600, resolves three existing
 wikilinks, and confirms all sixty earlier Vault documents unchanged.
 Private prose and its full receipt stay with the existing knowledge owner;
 this public record contains only acceptance metadata. This is a useful source-faithful
-knowledge result, not actual Hermes-runtime invocation, natural triggering,
-Obsidian GUI, Semantica publication, investment validation or whole-goal completion.
+knowledge result. The retained Root Semantica MCP subsequently reads the exact
+single node's complete 5,414-byte, 52-line body and source properties, equal to the
+saved note. Original generation 4 returned `node: null`; generation 5 reads it
+after the native idle connection expires, without restarting the shared daemon.
+The original failed response and connection observations remain in native custody.
+This accepts that actual Root single-node read, not actual Hermes-runtime invocation,
+natural triggering, Obsidian GUI, all-consumer refresh, source withdrawal/recovery,
+investment validation or whole-goal completion.
 
 [The actual RepoWise navigation task](agents-installed-2026-09-30.json#native_20261024_RepoWise_actual_navigation_task_and_onboarding_refusal_acceptance)
 uses the current Codex MCP to read a complete source-bound overview, resolve all
