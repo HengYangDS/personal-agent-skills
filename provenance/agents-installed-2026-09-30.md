@@ -112,8 +112,12 @@ the Claude selection; original Manager dry-run and deploy restored it immediatel
 Central and all seven selected paths match every byte and mode of the nine-file
 baseline. Grid, empty search and Dashboard are restored and shared GUI control
 is released. No source, configuration, cache or user session was changed.
-Candidate upgrade/rollback and warm consumer recovery remain unaccepted;
-use a distinct supported source control, not the same generic row or coordinates.
+Candidate upgrade/rollback and warm consumer recovery remain unaccepted.
+The official 1.6.0 Git entries are templates: original `render_skill` supplies
+the version and channel table. A bare branch switch would not install the
+qualified generated package. Manager source grouping is display-only, not a
+maintenance route. Resolve this boundary at the existing native source owner
+before another mutation; do not repeat generic-row or coordinate dispatch.
 
 ### Accepted work to reuse
 
