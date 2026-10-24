@@ -1842,7 +1842,7 @@ Remote `dev` and `main` now equal `e63903a38`; GitHub validates its signature.
 All 1,774 source-tree leaves and five complete repair/decision/task blobs match.
 The original request binds the exact branch and workspace; its terminal receipt
 confirms worktree removal, ref deletion and Lease revocation with no remaining
-effects. Current native status passes with zero foreign Work Lanes. The prior
+effects. That dated native observation passed with zero foreign Work Lanes. The prior
 unique shared-link custody remains intact, and the App-managed detached workspace
 is preserved. This closes source publication and this lane, not public release
 assets, adopted-consumer qualification or the eight outcomes. DR-0016 preserves withdrawn task
@@ -1851,6 +1851,24 @@ General retained-topic migration, installed adopter enforcement and all shared
 CI/platform/lifetime/DDWG duties remain open. The complete preceding action is
 retained at signed `d1827de`, this file and JSON `/next_actions/4`. Reuse the
 accepted source review; do not replay the old lstat diagnosis or unchanged tests.
+
+[The native release-gate follow-up](agents-installed-2026-09-30.json#native_20261025_ETHOS_GitHub_source_and_native_retirement_acceptance)
+preserves that completed source/lane transaction while separating the unfinished
+successor release. A subsequent native observation found one new foreign Mise
+lane with observe-only authority; its holder is not a confirmed release owner.
+Current read-only version/ref checks still show `VERSION=0.2.0-alpha.12`, accepted
+`e63903a38`, and the original alpha12 tag peeled to `4cf39e4a8`. The original
+read-only `land --release` preview refuses tag reuse with
+`release_tag_already_exists`; no release request or effect was applied. Its
+envelope and gap were read, not the truncated nested historical Attestations;
+the compound shell's exit does not establish the release command's exit.
+The existing ETHOS reviewer completed its reply: review-only authority and no
+confirmed current successor-release coordinator. The existing coordinator must
+confirm ownership and an explicit committed new version/changelog before one
+native exact-head successor preview with qualified platform artifacts. Do not
+invent a version, relabel alpha12, take over Mise or repeat the unchanged preview.
+All adopter, platform/lifetime, retained-topic and DDWG obligations remain open.
+The complete predecessor is signed `b19b12d`, this path and JSON `/next_actions/4`.
 
 [Signed shared-link candidate and exact native custody](agents-installed-2026-09-30.json#native_20261024_ETHOS_shared_link_candidate_custody_and_exact_final_coverage_acceptance)
 now close the candidate transport/read boundary, not production repair. Root
