@@ -105,9 +105,10 @@ retains the former writer's historical refusal. The existing Claude holder has
 now landed the repair locally at `e63903a38` and installed runtime `9a42fe21`.
 [Independent current acceptance](agents-installed-2026-09-30.json#native_20261025_ETHOS_local_landing_and_installed_source_acceptance)
 verifies clean accepted source, native status PASS and exact installed repair
-bytes. GitHub still held `ffac2ffa8` at the recorded observation; remote delivery
-and owner retirement were not yet accepted. Root changes no ETHOS source,
-runtime, identity or lane. The unavailable GUI route holds only dependent
+bytes. [Changed source publication and retirement](agents-installed-2026-09-30.json#native_20261025_ETHOS_GitHub_source_and_native_retirement_acceptance)
+now close the earlier pending GitHub and Work Lane duties: both remote branches
+equal `e63903a38`, and the exact lane, ref and Lease are retired. Root changes
+no ETHOS source, runtime, identity or lane. The unavailable GUI route holds only dependent
 operations; accepted Manager GUI evidence remains valid in its recorded scope.
 The human has now directly confirmed Agent-Reach's six predecessor removals.
 [The bounded original GUI attempt and exact recovery](agents-installed-2026-09-30.json#native_20261024_Agent_Reach_direct_confirmation_GUI_attempt_and_exact_recovery)
@@ -1804,11 +1805,16 @@ original status returns PASS without gaps. Its installed 8,320-byte source
 matches the complete reviewed Git blob and runtime manifest, with immutable
 `0444` mode. Root ran no ETHOS tests, installation or lane effect.
 
-GitHub `dev` and `main` still held `ffac2ffa8` at the frozen observation, and
-its exact successor lookup returned 422. The original lane reports
-`accepted_integrated`, with retirement assigned to its existing holder; Root's
-missing actor does not authorize impersonation. The holder completes native
-publication/readback and exact retirement. DR-0016 preserves withdrawn task
+[Changed GitHub source publication and native retirement](agents-installed-2026-09-30.json#native_20261025_ETHOS_GitHub_source_and_native_retirement_acceptance)
+supersede the earlier `ffac2ffa8`/422 observation without deleting that failure.
+Remote `dev` and `main` now equal `e63903a38`; GitHub validates its signature.
+All 1,774 source-tree leaves and five complete repair/decision/task blobs match.
+The original request binds the exact branch and workspace; its terminal receipt
+confirms worktree removal, ref deletion and Lease revocation with no remaining
+effects. Current native status passes with zero foreign Work Lanes. The prior
+unique shared-link custody remains intact, and the App-managed detached workspace
+is preserved. This closes source publication and this lane, not public release
+assets, adopted-consumer qualification or the eight outcomes. DR-0016 preserves withdrawn task
 identities without checkboxes: archived tasks are not delivered capabilities.
 General retained-topic migration, installed adopter enforcement and all shared
 CI/platform/lifetime/DDWG duties remain open. The complete preceding action is
