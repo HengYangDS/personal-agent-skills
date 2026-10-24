@@ -1773,17 +1773,24 @@ is authorized by this summary.
 
 ### One native task-artifact completion contract
 
-[Exact candidate/prose static review](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout)
-withholds approval at `ffac2ffa8`: candidate membership includes cached paths
-already deleted from the worktree, and unconditional `lstat` aborts before authored
-input filtering. The existing ETHOS writer must exclude initially absent members
-consistently at observation/recheck while retaining post-observation deletion,
-broken-target and genuine I/O/type refusal. Runner forwarding, copied-prose
-stderr/byte/Vale-control parity and scoped docs/task alignment have no additional
-required findings. Root ran no tests or edits; reported budget 69,692/70,000 and
-ninety-two tests are submitter claims. General retained-topic migration stays
-open/deferred with signed history/custody preserved. Native proof, installation,
-publication and cleanup remain separate. Earlier failures below are retained history.
+[Changed candidate-deletion source acceptance](agents-installed-2026-09-30.json#native_20261025_ETHOS_candidate_initial_deletion_read_only_source_acceptance)
+now approves the narrow repair at signed `fb3c46d754fd448dd7fd4dda400d9bde0d33216d` in candidate
+`24f4acd5e33d9fe0b7e20b2c156cde9dc0bcc3e4`. The same present-member helper serves observation and
+recheck: initially absent cached members are excluded, while a deleted target
+and post-observation disappearance/restoration still refuse qualification.
+Committed-source reads, byte bounds, aliases and genuine I/O/type refusal are
+unchanged. Root read the complete changed source and relevant regression bodies,
+verified both local signatures and frozen blob bytes, and ran no ETHOS tests.
+
+Accepted `dev`/`main` and installed runtime remain `ffac2ffa8`/`61a7c2e9`.
+This is source review, not production repair, passing tests or native landing.
+Original status confirms the current foreign holder and blocks Root for missing
+invocation identity; no actor export or source/runtime write follows. The existing
+holder next qualifies changed native proof, retained-state installation, landing,
+publication/readback and exact cleanup. Do not repeat the old unconditional-lstat
+diagnosis. General retained-topic migration and all shared CI/platform/lifetime/
+DDWG duties remain open. The complete prior review and action remain at signed
+`fea62b83eb6d7c5f2defc14fe617d8460af9dae3`, this file and JSON `/next_actions/4`.
 
 [Signed shared-link candidate and exact native custody](agents-installed-2026-09-30.json#native_20261024_ETHOS_shared_link_candidate_custody_and_exact_final_coverage_acceptance)
 now close the candidate transport/read boundary, not production repair. Root

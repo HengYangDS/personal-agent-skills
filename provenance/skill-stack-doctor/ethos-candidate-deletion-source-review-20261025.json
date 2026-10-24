@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-10-24T16:20:45.493081+00:00",
+  "scope": "Independent read-only review of the changed initial-candidate-deletion repair; no ETHOS tests or edits.",
+  "owner": {
+    "source": "/Users/yheng/projects/ethos-worktrees/20261024-change-closure",
+    "branch": "work/20261024-change-closure",
+    "holder": "claude:desktop:session:local_bada936e-3518-4407-b376-fbbe51276333",
+    "root_role": "independent reader only"
+  },
+  "source": {
+    "candidate": "24f4acd5e33d9fe0b7e20b2c156cde9dc0bcc3e4",
+    "repair_commit": "fb3c46d754fd448dd7fd4dda400d9bde0d33216d",
+    "accepted_dev_main": "ffac2ffa8ee4d87d4dc9f64bfd9fac25f621bc6f",
+    "runtime_digest": "61a7c2e999bf50b9814085a84a6e292cb765ee80a9adf1b6481a106d3fe227ae",
+    "manifest": [
+      {
+        "path": "src/ethos/adapters/repo/content/source.py",
+        "commit": "24f4acd5e33d9fe0b7e20b2c156cde9dc0bcc3e4",
+        "git_blob": "b77cabaf5346c9ff291485c5b3ab437e63c6409b",
+        "sha256": "f3fbd8ac1c1cd1e0ad1fa6cdca4a021cfd533bf6024f4416edf80d588f4e0bf0",
+        "bytes": 8320,
+        "mode": "0644"
+      },
+      {
+        "path": "tests/unit/adapters/gates/test_markdown_links.py",
+        "commit": "24f4acd5e33d9fe0b7e20b2c156cde9dc0bcc3e4",
+        "git_blob": "c4bfe62e0ecae8db304dc2e6cd4ace8e2ed903f3",
+        "sha256": "7826903bd32264f9d93efb280b13940533e1738b9259208286e9c1cf6a955400",
+        "bytes": 23294,
+        "mode": "0644"
+      }
+    ],
+    "candidate_and_repair_local_git_signature": "Good git signature for hengyang.2003@tsinghua.org.cn under the existing allowed-signers trust.",
+    "candidate_git_status": "clean"
+  },
+  "review": {
+    "decision": "approve the narrowly changed source implementation; installed-runtime and delivery acceptance remain unproved",
+    "required_findings": [],
+    "observations": [
+      "The shared _candidate_members helper omits only FileNotFoundError members already absent from the worktree, rather than treating cached index names as present delivery.",
+      "observe(candidate=True) and recheck use the same membership derivation. An initially absent unrelated cached path no longer aborts observation; a referenced absent target remains unavailable.",
+      "Post-observation disappearance or restoration changes the selected member set and retains source_candidate_membership_changed refusal.",
+      "The committed-source branch, byte comparison, bounded regular/link reader, alias handling and genuine non-FileNotFound I/O/type failures are not weakened by this two-file delta."
+    ],
+    "regression_source_read": "The complete relevant bodies declare initially deleted unrelated/target cases plus inflight bytes, membership, alias, head, disappearance and restoration cases. Assertions retain HEAD/tree/index checks in the initial-deletion journey.",
+    "test_execution": "not run by Root; source assertions are not passing-test evidence",
+    "prior_unchanged_scope": "No other src/tests paths changed from the prior reviewed 101a1750755c4f13bc482f1b2069a4df5202e63b snapshot."
+  },
+  "native_status": {
+    "command": "ethos status --json",
+    "exit_code": 0,
+    "verdict": "block",
+    "required_gaps": [
+      "invocation_actor_missing:work/20261024-change-closure"
+    ],
+    "head": "24f4acd5e33d9fe0b7e20b2c156cde9dc0bcc3e4",
+    "role": "work_lane",
+    "dirty": false,
+    "landing_readiness": "candidate_base_current",
+    "interpretation": "Root lacks this foreign holder identity; no ETHOS_ACTOR export, source mutation, proof, landing or runtime write was attempted."
+  },
+  "unproved": [
+    "Execution of the changed regression suite and final native proof",
+    "Retained-state installed-runtime qualification",
+    "Native landing, forge publication/full readback and exact source-owner cleanup",
+    "General retained-topic migration and all remaining shared CI/platform/lifetime/DDWG duties"
+  ],
+  "next_action": {
+    "owner": "existing ETHOS holder and native verifier",
+    "action": "Qualify the changed regression/native proof and retained-state installation, then execute native landing/publication/readback/cleanup under the current holder. Do not repeat the previously disproved unconditional-lstat diagnosis.",
+    "review_after": "materially changed native delivery or the next owner checkpoint"
+  },
+  "preservation": {
+    "predecessor_progress": {
+      "commit": "fea62b83eb6d7c5f2defc14fe617d8460af9dae3",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/4"
+    },
+    "changed_native_state": "none",
+    "scratch_or_owned_processes_created": "none",
+    "all_other_seven_actions": "unchanged",
+    "scope_remains_eight_outcomes": true
+  },
+  "operational_document_checks": {
+    "owner": "personal-agent-skills original deno tasks",
+    "fmt": "pass; all declared inputs unchanged by formatter",
+    "check": "pass",
+    "test": "20 passed, 0 failed; Markdown spacing/deadline regressions only",
+    "ETHOS_tests": "not executed"
+  }
+}
