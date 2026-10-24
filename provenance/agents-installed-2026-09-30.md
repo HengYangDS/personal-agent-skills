@@ -49,6 +49,11 @@ ContextForge's actual descriptor/recovery failures prevent ready-backup status.
 Use the existing [comparison](#evaluation-rules-and-primarybackup-decisions),
 not another candidate survey or an unsupported global-optimum claim.
 
+The latest independent RepoWise function read passes, while complete recovery
+exposes **eight deleted relationship paths**. Fleet owns reconciliation;
+[the exact current-source failure](#complete-mcp-results-consent-and-lifecycle)
+is not a whole-index pass.
+
 ### Accepted work to reuse
 
 Reuse unchanged full-source, native recovery and useful-task receipts in
@@ -1187,6 +1192,22 @@ Qwen's earlier isolated lifecycle remains dated acceptance; intentionally unused
 Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
+
+[The independent current-symbol acceptance](agents-installed-2026-09-30.json#native_20261024_RepoWise_current_symbol_and_stale_relationship_independent_acceptance)
+verifies the complete original live `get_hermes_home` body at source `57fd07fb`,
+lines 188–195, and restores all 506 stored relationship paths through original
+`repowise expand`. **Eight paths are deleted from both the current filesystem
+and committed tree: relationship freshness fails.** The per-symbol `fresh` flag
+does not qualify the five-day-old overall index. All original outputs, the failed
+assertion and the complete six-member public issuer archive are retained in
+[the independent public archive](skill-stack-doctor/repowise-current-symbol-independent-20261024.zip).
+Fleet owns reconciliation and its active bounded health work. Its symbol-write
+receipt uses original internal APIs through a temporary adapter, not a supported
+public CLI-only update; necessity and supported-extension status remain unproved.
+No Root write/reparse, private SQL scan or protected restart follows from
+this acceptance. Reuse the complete function read; close the diagnosed relation
+defect rather than repeat it. Full predecessor action remains at signed
+`d3b4c9d`, JSON `/next_actions/3`.
 
 [The actual Root-call bracket](agents-installed-2026-09-30.json#native_20261024_CLI_Hub_native_fetch_handshake_diagnosis_and_closed_retry_boundary)
 correlates one native RepoWise health call with the only daemon connection whose
