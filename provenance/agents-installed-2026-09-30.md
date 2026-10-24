@@ -77,6 +77,21 @@ remain open. See
 [the changed evidence](#complete-mcp-results-consent-and-lifecycle); the earlier
 old-index/eight-relationship diagnosis is historical, not the current next action.
 
+[The new Graphify real-project navigation](agents-installed-2026-09-30.json#native_20261024_Graphify095_real_MCP_navigation_independent_acceptance_and_closeout)
+qualifies original 0.9.95 code-only extraction of the current Hermes tools:
+13,264 nodes and 29,032 raw edges in 5.8 seconds, without a model call.
+Seven native explain/path/query/affected/diagnostic commands complete.
+All eight selected calls match archived source AST and current coordinates;
+two module-alias calls are absent, so full MCP lifecycle coverage is not claimed.
+Root reads all 759 archive payloads plus the complete manifest and verifies
+bytes, modes and owners. All 367 archived source bodies match current files;
+the 366 predeclared source/rule objects preserve their complete metadata.
+The extra shell input lacks a pre-extraction SHA256 and stays separately qualified.
+The exact scratch and all eight native PIDs are absent; 27,705,400 logical
+output/cache bytes were retired. This closes one useful code-navigation task,
+not warm Skill/MCP/GUI use, natural triggering, user-graph rollback or the eight outcomes.
+Do not repeat its extraction, queries or cleanup.
+
 [The exact ETHOS write boundary](agents-installed-2026-09-30.json#native_20261024_complete_Manager_read_and_exact_ETHOS_write_boundary_closeout)
 confirms that the former writer has no admitted lane; the existing Claude holder
 must accept the same repair. Root does not write protected source or replay
