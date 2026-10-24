@@ -23,11 +23,12 @@ Eighty-five Git bindings now use this maintained distribution; they are not
 direct primary-author sources. Full predecessor facts remain at signed 999e7819.
 
 Manager's installed bundle is **1.43.0**, while the active stamped bridge remains
-**1.42.2**. The native GUI entrance reports the Mac locked, so no production
-cutover occurs. Root next uses an effective supported quiet native entrance,
-then verifies App-published bridge and affected full-body reads. Do not copy a
-bridge, alter native stores, restart protected sessions or replay an unchanged
-refused entrance. The complete original qualification remains in
+**1.42.2**. The latest original GUI entrance returned **-10005 timeoutReached**;
+that result does not establish a current lockscreen. Production cutover remains
+unaccepted. Root next uses an effective supported quiet native entrance, then
+verifies App-published bridge and affected full-body reads. Do not copy a bridge,
+alter native stores, restart protected sessions or replay an unchanged refused
+entrance. The complete original qualification remains in
 [the Manager section](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui).
 
 CLI-Hub's complete published source now reaches the central package through
@@ -2295,6 +2296,26 @@ equivalence still require their named native owners and material entry gates.
 This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
+
+[Changed original OMX 0.21.35 delivery](agents-installed-2026-09-30.json#native_20261024_OMX02135_original_complete_delivery_and_cache_acceptance)
+now passes independent complete-package, native-runtime and plugin-cache
+acceptance. All 3,812 package files and thirty publisher plugin files match
+complete original bytes and modes. The original Codex marketplace lists the
+same enabled ID/version; this Codex reads the complete current Doctor source.
+The saved original ten tests pass; Doctor retains twenty passes and four
+warnings. Those warnings do not authorize setup or user-configuration changes.
+
+The [complete public originals](oh-my-codex/omx-02135-native-plugin-20261024.zip)
+retain all 51 safe archive members, 42 full original payloads and the initial
+wrong-directory test failure. The original install touches 113 objects but
+changes only OMX's package version; there are no transitive additions/removals.
+Exact baseline/candidate npm audits report no matches, and eighteen external
+Cargo pins are unchanged. Compiled exploitability remains unproved. The
+manifest-qualified scratch is absent; active native live pins stay. Fleet
+retains the complete 0.21.34 recovery until warm-consumer/recovery acceptance,
+with review on 25 October. Full hooks, Team, RSI and running-session refresh
+remain unaccepted. No installation, setup, service or protected-session replay
+was performed for this acceptance.
 
 [Changed official Codex CLI 0.164.0 delivery](agents-installed-2026-09-30.json#native_20261024_Codex0164_complete_owner_delivery_and_reference_closeout_acceptance)
 now has independent complete-original and current-installation acceptance. All
