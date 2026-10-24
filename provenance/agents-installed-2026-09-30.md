@@ -46,8 +46,10 @@ still `98de21ef`. The 03:16 original refusal exited with a `TypeError`; the
 separate 03:19 original records native lookup, Skill-call and Dashboard-handler
 refusal after the caller correction. Its complete retained output is verified in
 [the directive correction](agents-installed-2026-09-30.json#native_20261024_review_animations_current_directive_and_ETHOS_handoff_correction),
-not a fresh execution, HTTP or warm Desktop acceptance. Warm policy/refusal and
-rollback remain unaccepted. Fleet verifies those boundaries;
+not a fresh execution, HTTP or warm Desktop acceptance.
+[The changed original Manager read](agents-installed-2026-09-30.json#native_20261024_complete_Manager_read_and_exact_ETHOS_write_boundary_closeout)
+returns every entry byte and closes the historical busy-reader gap only for this read.
+Warm policy/refusal and rollback remain unaccepted. Fleet verifies those boundaries;
 Root does not repeat the update. Full source, notice and recovery duties stay in
 [the source section](#complete-useful-skill-sources).
 
@@ -75,6 +77,14 @@ remain open. See
 [the changed evidence](#complete-mcp-results-consent-and-lifecycle); the earlier
 old-index/eight-relationship diagnosis is historical, not the current next action.
 
+[The exact ETHOS write boundary](agents-installed-2026-09-30.json#native_20261024_complete_Manager_read_and_exact_ETHOS_write_boundary_closeout)
+confirms that the former writer has no admitted lane; the existing Claude holder
+must accept the same repair. Root does not write protected source or replay
+the refused prewrite. The unavailable existing GUI route holds only dependent
+operations, including Agent-Reach removal confirmation; accepted Manager GUI
+evidence remains valid in its recorded scope. No daemon, unlock or foreground
+operation was added.
+
 ### Accepted work to reuse
 
 Reuse unchanged full-source, native recovery and useful-task receipts in
@@ -87,16 +97,16 @@ these results do not establish universal natural triggering or model advantage.
 
 ### Next operations and completion evidence
 
-| Outcome                                                                                                             | Existing owner                                      | Next action and acceptance                                                                                                                                                                               |
-| ------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Complete sources](#complete-useful-skill-sources)                                                                  | Root; Fleet for actual policies                     | Finish the admitted same-ID repairs on effective native routes; verify complete notices/resources, selected reads/refusal/restoration and rollback. Preserve imports, OMH duties and publisher requests. |
-| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                        | Fleet for Hermes/RepoWise; Root otherwise           | Complete changed-body warm reads and exact lookup/invocation refusal/restoration. Reuse unchanged useful tasks; keep full semantic and routing duties open.                                              |
-| [Manager and warm Agent lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root for Manager; Fleet alone for Hermes            | Reuse accepted Manager activation/full readback; Fleet completes Hermes selected refs, extras, stricter policies and warm refusal/restoration on the actual running connection.                          |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                           | Existing MCP/service/client owners; Fleet for index | Finish call/version binding, tombstone scope and warm/restored retrieval; retain full metadata, consent, GUI/catalog and connected refusal/restoration duties.                                           |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                                     | Existing ETHOS supplier and DDWG writers            | Fix the reviewed initially-deleted candidate boundary, then native proof/install/publication. Preserve general retained-topic migration as open/deferred and all shared CI/platform duties.              |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                             | Existing MEMORY owner                               | Finish all six Repair2 duties at changed native gates, including actual historical recovery, Desktop lifecycle and equivalent official guard replacement. No scheduler.                                  |
-| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                                   | Root for Manager; Fleet/native owners               | Finish started runtime cutovers, warm hooks/session, guest and recovery-release duties. Preserve Python3.12, project locks, models, credentials and intentional non-use.                                 |
-| [Local and remote closeout](#exact-local-and-remote-closeout)                                                       | Every changed operation owner                       | Verify each admitted effect and preserved state; publish/read back exact bytes and release only manifest-qualified residue after its consumer releases it.                                               |
+| Outcome                                                                                                             | Existing owner                                      | Next action and acceptance                                                                                                                                                                                                          |
+| ------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Complete sources](#complete-useful-skill-sources)                                                                  | Root; Fleet for actual policies                     | Finish the admitted same-ID repairs on effective native routes; verify complete notices/resources, selected reads/refusal/restoration and rollback. Preserve imports, OMH duties and publisher requests.                            |
+| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                        | Fleet for Hermes/RepoWise; Root otherwise           | Complete changed-body warm reads and exact lookup/invocation refusal/restoration. Reuse unchanged useful tasks; keep full semantic and routing duties open.                                                                         |
+| [Manager and warm Agent lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root for Manager; Fleet alone for Hermes            | Reuse accepted Manager activation/full readback; Fleet completes Hermes selected refs, extras, stricter policies and warm refusal/restoration on the actual running connection.                                                     |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                           | Existing MCP/service/client owners; Fleet for index | Finish call/version binding, tombstone scope and warm/restored retrieval; retain full metadata, consent, GUI/catalog and connected refusal/restoration duties.                                                                      |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                                     | Existing ETHOS holder and DDWG writers              | Former writer lane is retired; exact prewrite refuses protected writes. Existing Claude holder accepts the reviewed repair, then qualifies native proof/install/publication. Preserve open/deferred migration and shared CI duties. |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                             | Existing MEMORY owner                               | Finish all six Repair2 duties at changed native gates, including actual historical recovery, Desktop lifecycle and equivalent official guard replacement. No scheduler.                                                             |
+| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                                   | Root for Manager; Fleet/native owners               | Finish started runtime cutovers, warm hooks/session, guest and recovery-release duties. Preserve Python3.12, project locks, models, credentials and intentional non-use.                                                            |
+| [Local and remote closeout](#exact-local-and-remote-closeout)                                                       | Every changed operation owner                       | Verify each admitted effect and preserved state; publish/read back exact bytes and release only manifest-qualified residue after its consumer releases it.                                                                          |
 
 The complete removed checkpoint, accepted-work detail and all prior actions
 remain at [signed `c31fbfa6`](https://github.com/HengYangDS/personal-agent-skills/blob/c31fbfa6ced65833f1ab8eeec304eef6db81ddf1/provenance/agents-installed-2026-09-30.md).
