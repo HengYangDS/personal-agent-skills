@@ -16,8 +16,9 @@ proof that every running Agent loads or invokes the packages.
 verifies **261 Git, six import, four independent local-owner and one skills.sh**
 bindings. Ten complete OMH packages moved from local paths to the necessary
 maintained distribution under the same IDs; no package or selection changed.
-Signed library 585a809a and its complete remote tree and eleven changed bodies
-match. The unchanged native automatic-backup identity is retained.
+The later signed library 9108deaf records official manage-skills v1.43.0
+source maintenance with full remote tree and exact metadata/map body agreement.
+The unchanged native automatic-backup identity is retained.
 Eighty-five Git bindings now use this maintained distribution; they are not
 direct primary-author sources. Full predecessor facts remain at signed 999e7819.
 
@@ -395,8 +396,10 @@ acceptance is reused, not replayed. This is maintenance closure, not Manager
 The complete thirty-two-member public archive retains original operations,
 preimages, the refused caller comparison and redacted scan findings. Signed
 library 9108deaf has full remote tree and both complete changed-blob acceptance.
-Source archive publication and exact stage release remain pending in the linked
-receipt; private stores and credentials were not captured.
+Signed source 7e2eecff has complete 6,411-entry remote tree and all five changed
+blob readbacks, including the complete archive. The exact thirty-three-file stage
+is absent after fresh custody, metadata and zero-holder checks; siblings and
+active native caches remain. Private stores and credentials were not captured.
 
 [Ten original same-ID OMH Git bindings](agents-installed-2026-09-30.json#native_20261024_OMH_original_same_ID_Git_binding_and_full_native_update_acceptance)
 close the acquisition gap without changing a publisher instruction, reference
