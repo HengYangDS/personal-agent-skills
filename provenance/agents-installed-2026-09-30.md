@@ -2613,6 +2613,34 @@ This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
 
+[Changed original Certifi and Grok Bot maintenance](agents-installed-2026-09-30.json#native_20261025_Certifi_GrokBot_original_native_supply_and_exact_cleanup_acceptance)
+now accepts two native Homebrew updates: Certifi **2026.10.23** and Grok Bot
+**0.75.8**. Both current installation-owner inventories agree and are not outdated.
+Root verifies all 682 current App objects against the complete publisher and
+issuer manifests, including bytes, modes, kinds and literal links. Original
+candidate/installed signature and notarization results pass; no App launch,
+authentication, model or GUI acceptance is claimed.
+
+All 68 non-SBOM Certifi payload/link pairs and modes equal the official bottle.
+Root parses both complete SBOMs instead of relying on the issuer's truncated
+package display: the original package object is unchanged; native creation,
+relationships and three installation metadata records account for the differences.
+The original formula test and four Python 3.12–3.15 SSL outputs pass and load
+189 CA certificates. Their source bytes and the original trust store are still
+equal; tests are reused, not rerun. No project constraint or interpreter was upgraded.
+The exact original Certifi advisory response has no matches. Grok's six detected
+App bundles also have none, but ASAR detection catalogs zero packages, so complete
+embedded dependency security remains unproved. Private preservation remains
+issuer-qualified, not a fresh Root private-store read.
+
+The original owner has retired its extraction, qualification mount, old native
+versions and failed empty mount parents; Root independently verifies all six exact
+paths absent. The complete 1,040-object disposable manifest and original failures
+remain in existing custody. The exact official predecessor Grok DMG is still
+hash-equal and bound to unfinished App/state-preserving recovery, with review on
+26 October. Do not delete it or repeat the completed updates, scans and tests.
+These are two closed maintenance slices, not all-software currency or the eight outcomes.
+
 Agent-Reach's original CLI is 1.6.0, and its complete generated source and native
 fixture rollback are qualified by [the changed maintenance receipt](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_generated_distribution_fixture_and_native_binding).
 The central Skill remains the nine-file 1.5.0 baseline under the same ID and seven
@@ -3125,6 +3153,12 @@ Manager/Raycast/OMX/RepoWise operation follows. Freeze each batch rather than
 restart qualification whenever another version appears.
 
 ### Exact local and remote closeout
+
+[The new two-supply cleanup](agents-installed-2026-09-30.json#native_20261025_Certifi_GrokBot_original_native_supply_and_exact_cleanup_acceptance)
+closes six exact released paths while retaining the complete originals, failure
+receipts and App-bound predecessor recovery. It does not release warm-consumer
+or GUI rollback duties. Root creates no capture, mount, temporary file or service;
+only the existing two-file progress owner changes in this acceptance batch.
 
 [The directive correction's signed publication](agents-installed-2026-09-30.json#native_20261024_RepoWise_official_page_route_and_prior_publication_closeout)
 is independently accepted at `ee2991c`: all 4,901 remote leaves and both complete
