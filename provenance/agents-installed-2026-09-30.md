@@ -140,26 +140,23 @@ workflow, then the public-asset and adopter acceptance. Preserve every platform,
 lifetime, DDWG, retained migration and recovery duty; Root does not dispatch,
 publish the tag or take over either foreign Work Lane.
 
-The locked GUI holds its dependent Agent-Reach operation only; approval remains valid.
-The human has now directly confirmed Agent-Reach's six predecessor removals.
-[The bounded original GUI attempt and exact recovery](agents-installed-2026-09-30.json#native_20261024_Agent_Reach_direct_confirmation_GUI_attempt_and_exact_recovery)
-did not reach an update/source control. A compound-row action instead withdrew
-the Claude selection; original Manager dry-run and deploy restored it immediately.
-Central and all seven selected paths match every byte and mode of the nine-file
-baseline. Grid, empty search and Dashboard are restored and shared GUI control
-is released. No source, configuration, cache or user session was changed.
-Candidate upgrade/rollback and warm consumer recovery remain unaccepted.
-The official 1.6.0 Git entries are templates: original `render_skill` supplies
-the version and channel table. A bare branch switch would not install the
-qualified generated package. Manager source grouping is display-only, not a
-maintenance route. Resolve this boundary at the existing native source owner
-before another mutation; do not repeat generic-row or coordinate dispatch.
+The human has confirmed Agent-Reach's six predecessor removals; consent is complete.
+[The generated-distribution qualification](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_generated_distribution_fixture_and_native_binding)
+accepts the original fixture's complete candidate reads, deployment, withdrawal,
+refusal, restoration and same-ID rollback. Central remains the complete nine-file
+1.5.0 package, while the source holds the qualified six-file 1.6.0 candidate;
+all seven selections are preserved. Live upgrade and warm consumer recovery
+remain unaccepted. The original `render_skill` is required because upstream
+Git entries are templates; a bare branch switch is not this distribution.
 
-The latest original Manager read still refuses because the Mac is locked.
-The human's Agent-Reach removal confirmation remains valid; no update is applied
-or guard bypassed. The subsequent temporary File menu, list view and search
-have not yet been restored. Root owns this GUI; restore them through fresh
-native controls after unlock, then use the exact admitted package update.
+The earlier failed GUI attempt and its exact recovery remain historical evidence.
+The later `GUI-final-boundary.json` in the qualification archive records restored
+grid, empty search and preserved workspace expansion, then explicit GUI release
+to Fleet. It supersedes the stale restoration and Root-control instructions in
+[the preserved checkpoint](agents-installed-2026-09-30.json#native_20261025_Agent_Reach_checkpoint_authority_correction).
+Root has requested control back; release and a fresh authorized window must be
+verified before a distinct original single-package update. Do not replay the
+failed compound-row or coordinate routes, repeat consent, or bypass the removal guard.
 
 [The new original-answer memory acceptance](agents-installed-2026-09-30.json#native_20261025_MEMORY_original_selected_answer_read_acceptance)
 closes one real fact/source/history/use/display journey. Root independently
