@@ -2613,6 +2613,24 @@ This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
 
+[OpenJDK and sccache native maintenance, with CC Switch held](agents-installed-2026-09-30.json#native_20261025_OpenJDK_Sccache_original_native_supply_and_CCSwitch_hold_closeout)
+accepts OpenJDK **27.0.1.0.3** and sccache **0.19.0**. The original formula
+compile/run and isolated two-compilation, one-cache-hit journeys passed.
+Root independently verifies 492 equal OpenJDK payload/link pairs, all regular
+modes and 42 native installation transformations, plus six equal sccache
+payloads. Complete native SBOMs preserve original packages, source relationships
+and files. Registered system Java **21** remains selected; Root repeats no tests.
+
+CC Switch remains **4.0.19**, not an accepted 4.0.20 upgrade. Two distinct bounded
+native Brew metadata attempts stopped at their deadlines. The verified original
+4.0.20 DMG stays with its existing recovery consumer, reviewed on **2026-10-26 UTC**;
+resume only on a materially changed supported route. All 540 original source
+advisory queries and responses agree: 30 package/version pairs match 60 advisory
+IDs. The remaining `tar 0.4.45` advisory also affected `0.4.40`; it is fixed in
+`0.4.46`. Compiled inclusion, reachability and exhaustive security remain
+unproved. Agent-Reach confirmation is already granted; actual original GUI and
+same-ID live-consumer recovery still determine completion.
+
 [Changed original Certifi and Grok Bot maintenance](agents-installed-2026-09-30.json#native_20261025_Certifi_GrokBot_original_native_supply_and_exact_cleanup_acceptance)
 now accepts two native Homebrew updates: Certifi **2026.10.23** and Grok Bot
 **0.75.8**. Both current installation-owner inventories agree and are not outdated.
@@ -3153,6 +3171,16 @@ Manager/Raycast/OMX/RepoWise operation follows. Freeze each batch rather than
 restart qualification whenever another version appears.
 
 ### Exact local and remote closeout
+
+[The OpenJDK/sccache and CC Switch closeout](agents-installed-2026-09-30.json#native_20261025_OpenJDK_Sccache_original_native_supply_and_CCSwitch_hold_closeout)
+independently confirms four exact released roots/kegs, both owned timeout groups
+and sccache processes absent. The complete 682-object scratch manifest and
+failed native receipts remain at their original owner. Brew's approximately
+**629.3 MB** is its cleanup estimate, not a Root physical-disk measurement.
+The CC Switch candidate remains hash-equal for finite acquisition recovery;
+private-state preservation is issuer-only proof. Root creates no scratch or
+service, changes only this existing two-file progress owner, and keeps all eight
+outcomes and other consumer recovery duties open.
 
 [The new two-supply cleanup](agents-installed-2026-09-30.json#native_20261025_Certifi_GrokBot_original_native_supply_and_exact_cleanup_acceptance)
 closes six exact released paths while retaining the complete originals, failure
