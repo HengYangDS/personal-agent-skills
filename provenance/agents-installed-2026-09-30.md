@@ -64,9 +64,12 @@ The [new actual RepoWise task](agents-installed-2026-09-30.json#native_20261024_
 reads the complete current overview, equal to the retained native version-10 original,
 and resolves every file target in its twelve-step tour. Both advertised selector
 forms for the three onboarding pages return `Target not found`. Stored complete
-bodies are not current MCP reads. Keep useful code navigation; the existing owner
-must qualify a supported full-page route without another wrapper. Repeated private
-restoration remains issuer-qualified; warm recovery, restored natural-language
+bodies are not current MCP reads. [The verified original page route](agents-installed-2026-09-30.json#native_20261024_RepoWise_official_page_route_and_prior_publication_closeout)
+is `GET /api/pages/lookup`, with the exact `page_id` and known workspace `repo_id`.
+Fleet receives one bounded complete-read handoff through its existing authorized
+consumer; authentication and actual HTTP results remain unproved. No new wrapper,
+service or repeated `get_context` selector is needed. Repeated private restoration
+remains issuer-qualified; warm recovery, restored natural-language
 retrieval, seven truncated embedding inputs and tombstone-inclusive Doctor scope
 remain open. See
 [the changed evidence](#complete-mcp-results-consent-and-lifecycle); the earlier
@@ -2908,6 +2911,13 @@ Manager/Raycast/OMX/RepoWise operation follows. Freeze each batch rather than
 restart qualification whenever another version appears.
 
 ### Exact local and remote closeout
+
+[The directive correction's signed publication](agents-installed-2026-09-30.json#native_20261024_RepoWise_official_page_route_and_prior_publication_closeout)
+is independently accepted at `ee2991c`: all 4,901 remote leaves and both complete
+changed bodies equal their local Git objects, and GitHub verifies the signature.
+The original no-prompt API batch finishes in 4.498 seconds with no scratch or
+owned processes remaining. This closes that record's pending publication, not
+warm Skills, authenticated onboarding reads or the eight-outcome goal.
 
 Manager's current activation/read/GUI batch has signed `1373871` publication,
 complete 4,900-leaf remote-tree equality and all three changed full-blob readbacks.
