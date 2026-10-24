@@ -754,6 +754,13 @@ This accepts that actual Root single-node read, not actual Hermes-runtime invoca
 natural triggering, Obsidian GUI, all-consumer refresh, source withdrawal/recovery,
 investment validation or whole-goal completion.
 
+That edition's two released rollback files and two reader sidecars, totalling
+49,816,647 logical bytes, are removed by their existing owner. Root independently
+verifies all four paths and their parent absent, the source note unchanged, and
+the complete registered originals and failed preflight retained with mode 0600.
+This closes those exact disposable copies, not whole-store lifecycle or measured
+physical disk reclamation.
+
 [The actual RepoWise navigation task](agents-installed-2026-09-30.json#native_20261024_RepoWise_actual_navigation_task_and_onboarding_refusal_acceptance)
 uses the current Codex MCP to read a complete source-bound overview, resolve all
 eleven tour file targets and recover every emitted omission reference. Its retained
@@ -761,6 +768,14 @@ decision keeps code navigation and refuses to call the broken onboarding chain
 accepted. Full issuer pages were read, but neither their page IDs nor target paths
 resolve through the advertised `get_context` full-document route. This is a useful
 task and an actionable consumer gap, not natural triggering or model advantage.
+
+The complete installed RepoWise 0.58.0 callbacks confirm that `fulltext` and
+`semantic` use fused retrieval and the root callback does not load project model
+dotenv. Its retained Hermes MCP is configured for four structural/context tools
+with no container network; no labelled container is running at this check.
+Supported host CLI model environment is not a durable Hermes semantic cutover.
+Keep that selected policy and qualify the outstanding real full-page and warm
+consumer boundaries, rather than widening permissions or repeating the failed lookup.
 
 The new original `agent-reach github read` task retrieves the complete
 1,723-byte body of [PR 838](https://github.com/Panniantong/Agent-Reach/pull/838),
