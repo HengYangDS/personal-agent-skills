@@ -22,13 +22,15 @@ The unchanged native automatic-backup identity is retained.
 Eighty-five Git bindings now use this maintained distribution; they are not
 direct primary-author sources. Full predecessor facts remain at signed 999e7819.
 
-Manager's installed bundle is **1.43.0**, while the active stamped bridge remains
-**1.42.2**. The latest original GUI entrance returned **-10005 timeoutReached**;
-that result does not establish a current lockscreen. Production cutover remains
-unaccepted. Root next uses an effective supported quiet native entrance, then
-verifies App-published bridge and affected full-body reads. Do not copy a bridge,
-alter native stores, restart protected sessions or replay an unchanged refused
-entrance. The complete original qualification remains in
+Manager's running App and original App-published bridge are **1.43.0**.
+[Actual activation and read acceptance](agents-installed-2026-09-30.json#native_20261024_Manager1430_actual_activation_complete_read_GUI_and_preservation)
+binds the running executable to the complete official installed payload. Native
+Hindsight and manage-skills reads return every source byte. Hindsight's 27
+rendered headings and complete final paragraph match; Dashboard, empty search
+and navigation expansion are restored. Complete package bytes, modes, links,
+IDs and selections are preserved. This supersedes the pending cutover; it does
+not prove every GUI character, warm Agent lifecycle or private settings parity.
+Reuse the original fixture rollback and keep unfinished native duties in
 [the Manager section](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui).
 
 CLI-Hub's complete published source now reaches the central package through
@@ -75,7 +77,7 @@ these results do not establish universal natural triggering or model advantage.
 | ------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Complete sources](#complete-useful-skill-sources)                                                                  | Root; Fleet for actual policies                     | Finish the admitted same-ID repairs on effective native routes; verify complete notices/resources, selected reads/refusal/restoration and rollback. Preserve imports, OMH duties and publisher requests. |
 | [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                        | Fleet for Hermes/RepoWise; Root otherwise           | Complete changed-body warm reads and exact lookup/invocation refusal/restoration. Reuse unchanged useful tasks; keep full semantic and routing duties open.                                              |
-| [Manager and warm Agent lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root for Manager; Fleet alone for Hermes            | Finish supported quiet Manager cutover and affected full readback; reconcile Hermes selected refs, extras and stricter policies on the actual running connection.                                        |
+| [Manager and warm Agent lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root for Manager; Fleet alone for Hermes            | Reuse accepted Manager activation/full readback; Fleet completes Hermes selected refs, extras, stricter policies and warm refusal/restoration on the actual running connection.                          |
 | [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                           | Existing MCP/service/client owners; Fleet for index | Finish call/version binding, tombstone scope and warm/restored retrieval; retain full metadata, consent, GUI/catalog and connected refusal/restoration duties.                                           |
 | [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                                     | Existing ETHOS supplier and DDWG writers            | Fix the reviewed initially-deleted candidate boundary, then native proof/install/publication. Preserve general retained-topic migration as open/deferred and all shared CI/platform duties.              |
 | [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                             | Existing MEMORY owner                               | Finish all six Repair2 duties at changed native gates, including actual historical recovery, Desktop lifecycle and equivalent official guard replacement. No scheduler.                                  |
@@ -1153,6 +1155,25 @@ approval and taste unproved.
 
 ### Actual Hermes update/withdrawal/refusal/restoration and Manager complete-body GUI
 
+[Actual Manager 1.43.0 activation](agents-installed-2026-09-30.json#native_20261024_Manager1430_actual_activation_complete_read_GUI_and_preservation)
+qualifies the original running App, App-published CLI and affected native reads.
+All ten installed official bundle entries remain equal to their fixed originals;
+the running executable inode matches that payload. Complete native Hindsight
+and manage-skills bodies contain 82,447 and 17,998 bytes. An original export
+preserves Hindsight bytes and mode. The actual GUI renders all 27 headings and
+the complete final paragraph without the missing-content warning. The original
+Dashboard, empty search and expanded navigation are restored.
+
+All 2,875 selected package manifest entries retain bytes, modes and literal
+links; all 272 IDs and 584 choices match the original recovery map. This is
+before/after the finite read/GUI batch, not a private pre-startup database or
+settings comparison. Native `agents list` now has 58 detection rows, distinct
+from sixteen selected consumer classes and the GUI's forty connected Agents.
+[Twenty complete public originals](skill-stack-doctor/manager1430-activation-20261024.zip)
+retain the native reads, rendered heading/tail comparison, restoration and
+preservation manifests. Per-node clipping does not prove every GUI character.
+Warm Hermes/Claude and changed-target copy-move migration remain unfinished.
+
 [The complete 23 October CLI diagnosis originals](skill-stack-doctor/manager-cli-lock-20261023.zip)
 retain the native failure, exact owned-process sample, released-lock status and
 complete Skill response. All sixteen stage members reconstruct through this
@@ -1160,8 +1181,8 @@ archive and two identical fixed predecessor source members. The native CLI
 failed after 20.0327 seconds, then status and a full read passed after observed
 contention release. No production source, configuration, selection, backup
 preference or lock-file change occurred. This changes the diagnosis and next
-action; it closes no new runtime gap. The original GUI entrance remains
-unavailable and Manager 1.43.0 live activation remains unaccepted.
+action; it closes no new runtime gap. That earlier GUI refusal is retained as
+history; the current activation above supersedes its pending next action.
 
 [The complete public 1.43.0 original](skill-stack-doctor/manager-1430-retained-native-20261023.zip)
 retains 75 members, including fifteen fixed official blobs, full native inputs,
@@ -1179,11 +1200,11 @@ The foreign fixture survives; the zero-Skill generated namespace is absent.
 Generated key/database/config values are excluded from evidence and hashing.
 The temporary public stage is released only after signed complete remote custody.
 
-This does not qualify GUI startup migration, changed-target copy-move behavior,
-production cutover or warm Agent refresh. Root owns the unfinished Manager
-lifecycle; Fleet owns only the Hermes/RepoWise transaction. Preserve the old
-active bridge and recovery until an effective supported native control completes
-quiet cutover, original bridge publication and affected GUI/library acceptance.
+That retained fixture does not qualify production activation or warm Agent
+refresh. Current App/bridge and affected GUI/library acceptance are proved above;
+changed-target copy-move behavior and warm Agent refresh remain separate.
+Fleet alone owns the Hermes/RepoWise transaction. Retain exact recovery until
+its current consumer releases it; acceptance does not authorize blanket cleanup.
 
 The original Manager 1.42.2 installation, matched native update/withdraw/refuse/
 restore/removal journey and complete package/selected-target reading are accepted.
@@ -2389,8 +2410,9 @@ now has independent complete-original and current-installation acceptance. All
 native completion digests match. The exact old 0.163 keg, owned cutover stage and
 released predecessor code recovery are absent. Complete original version, help,
 signature and isolated app-server controls retain their scoped acceptance; no
-upgrade, model call or protected Desktop restart is replayed. Manager production
-cutover, warm consumers and all other maintenance duties remain unfinished.
+upgrade, model call or protected Desktop restart is replayed. Manager activation
+is accepted separately above; warm consumers and all other maintenance duties
+remain unfinished.
 
 [Changed Graphify and native-prefix acceptance](agents-installed-2026-09-30.json#native_20261024_Graphify095_prefix_housekeeping_and_maintenance_correction_acceptance)
 now closes original UV Graphify 0.9.95 installation and exact six-link cleanup.
@@ -2421,7 +2443,7 @@ rollback/forward results pass their bounded controls; no task or upgrade is repl
 The later original UV output is empty, exit 0, so Phoenix installation is no longer
 pending. Persistent service use remains unqualified; preserve its named code
 recovery and existing OTEL advisory. Five Brew objects, Hermes transition,
-Manager quiet cutover, warm consumer transactions and Sogou/Multica/guest duties
+warm consumer transactions and Sogou/Multica/guest duties
 remain with their native owners. New releases do not reopen frozen completed batches.
 
 [Three-product acceptance](agents-installed-2026-09-30.json#native_20261024_three_original_stable_installed_and_changed_metadata_acceptance)
@@ -2851,6 +2873,12 @@ Manager/Raycast/OMX/RepoWise operation follows. Freeze each batch rather than
 restart qualification whenever another version appears.
 
 ### Exact local and remote closeout
+
+Manager's current activation/read/GUI batch retains
+[the complete twenty-member original archive](skill-stack-doctor/manager1430-activation-20261024.zip).
+Its current receipt owns signed publication/readback and exact stage release.
+Local acceptance alone does not complete remote custody or cleanup; native
+stores, active App and consumed recovery remain protected.
 
 The finite Agent-Reach/source-task and changed RepoWise/ETHOS review batch
 now has [complete signed custody and exact cleanup](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout).
