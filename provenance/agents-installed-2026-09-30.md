@@ -114,6 +114,17 @@ page-ID selection; it is not an equivalent scoped HTTP or warm-consumer read.
 No export, private-store read, output or credential operation was performed.
 The existing Fleet consumer retains the three-page authenticated read duty.
 
+[Current RepoWise file-page native acceptance](agents-installed-2026-09-30.json#native_20261025_RepoWise_two_new_file_page_source_and_full_native_read_acceptance)
+reads two complete newly generated pages through Root's retained read-only MCP.
+Their 1,236 and 739 UTF-8 bytes equal the current stored bodies; all six source
+symbols and coordinates match the complete committed files at `57fd07fbf9e3`.
+This closes selected code navigation, not the entire 705-page batch, natural
+Skill triggering or warm Hermes execution. Both native provenance results say
+`no_git_history`; the stored `source_hash` hashes rendered document bytes, not
+code. Independent code digests bind this acceptance without treating the native
+freshness flag as proof. Existing source-index and consumer owners retain
+whole-source freshness, onboarding reads, refusal/restoration and recovery.
+
 [The prior ETHOS source/lane closure](agents-installed-2026-09-30.json#native_20261025_ETHOS_GitHub_source_and_native_retirement_acceptance)
 remains accepted at its exact historical `e63903a38` subject.
 [Alpha13 source landing and public-release boundary](agents-installed-2026-09-30.json#native_20261025_ETHOS_alpha13_landed_source_and_authorized_GUI_boundary)

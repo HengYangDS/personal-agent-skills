@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-10-24 22:44:29 UTC",
+  "scope": "Independent retained Root MCP full-document read and current source-location acceptance after the native owner's new missing-file-page batch; not 705-page freshness, original Hermes warm execution, natural triggering or recovery acceptance.",
+  "native_operation": "mcp__repowise_hermes_readonly__repowise_hermes_readonly__get_context",
+  "request": {
+    "targets": [
+      "acp_adapter/catalog.py",
+      "apps/desktop/electron/backend-spawn-env.ts"
+    ],
+    "include": [
+      "full_doc",
+      "provenance"
+    ],
+    "repo": "/Users/yheng/.hermes/hermes-agent",
+    "compact": false
+  },
+  "raw_response_text": "{\"targets\":{\"acp_adapter/catalog.py\":{\"type\":\"file\",\"path\":\"acp_adapter/catalog.py\",\"docs\":{\"title\":\"File: acp_adapter/catalog.py\",\"summary\":\"ACP historical catalog without storage initialization or an execution owner.\",\"content_md\":\"# acp_adapter/catalog.py\\n\\n## Overview\\n\\nACP historical catalog without storage initialization or an execution owner.\\n\\nIt defines `read_catalog_rows`, `read_local_owners`, `logical_session_id` and `catalog_sessions`. It is imported by 4 files (2 of them tests). Of the others, 2 are in `acp_adapter`. It imports `acp_adapter/session.py`, `hermes_state.py` and `hermes_state_local.py`. It belongs to the Hermes 核心运行时 layer.\\n\\n## Public API\\n\\n- `def read_catalog_rows(path)`\\n- `def read_local_owners(path)`\\n- `def logical_session_id(path, session_id)`: The authority's logical id for an id an editor already holds: compression and a canonical reset advance the physical transcript, never the…\\n- `def catalog_sessions(path, cwd=None)`\\n\\n## Used by\\n\\n- `acp_adapter/gateway_server.py`, `acp_adapter/session.py`\\n- `tests/acp_adapter/test_gateway_catalog_cwd.py`, `tests/acp_adapter/test_gateway_catalog_reset_owner.py`\\n\\n## Depends on\\n\\n- `hermes_state.py`, `hermes_state_local.py`\\n- `acp_adapter/session.py`\\n\\n## Questions this page answers\\n\\n- What does `acp_adapter/catalog.py` export?\\n- Where is `read_catalog_rows` defined?\\n- What imports `acp_adapter/catalog.py`?\\n\\n---\\n\\n*Generated from parsed code, the import graph and git history.*\",\"symbols\":[{\"name\":\"read_catalog_rows\",\"kind\":\"function\",\"signature\":\"def read_catalog_rows(path)\",\"start_line\":11,\"end_line\":16,\"symbol_id\":\"acp_adapter/catalog.py::read_catalog_rows\",\"docstring\":\"\"},{\"name\":\"_local_owners\",\"kind\":\"function\",\"signature\":\"def _local_owners(db)\",\"start_line\":19,\"end_line\":37,\"symbol_id\":\"acp_adapter/catalog.py::_local_owners\",\"docstring\":\"Physical id -> retained logical owner, from each private local creation receipt's lineage.\\n    A canonical reset or compression advances the receipt's physical target but keeps policy/FIFO\\n    on the creation id. Legacy reset histories have no receipt and stay independent chats.\"},{\"name\":\"read_local_owners\",\"kind\":\"function\",\"signature\":\"def read_local_owners(path)\",\"start_line\":40,\"end_line\":45,\"symbol_id\":\"acp_adapter/catalog.py::read_local_owners\",\"docstring\":\"\"},{\"name\":\"logical_session_id\",\"kind\":\"function\",\"signature\":\"def logical_session_id(path, session_id)\",\"start_line\":48,\"end_line\":58,\"symbol_id\":\"acp_adapter/catalog.py::logical_session_id\",\"docstring\":\"The authority's logical id for an id an editor already holds: compression and a canonical\\n    reset advance the physical transcript, never the session identity (the local receipt's owner,\\n    else ``SessionAuthority.logical_owner``'s compression root).\"},{\"name\":\"catalog_sessions\",\"kind\":\"function\",\"signature\":\"def catalog_sessions(path, cwd=None)\",\"start_line\":61,\"end_line\":79,\"symbol_id\":\"acp_adapter/catalog.py::catalog_sessions\",\"docstring\":\"\"}],\"structure\":{\"classes\":[],\"functions\":[\"read_catalog_rows\",\"_local_owners\",\"read_local_owners\",\"logical_session_id\",\"catalog_sessions\"],\"symbol_count\":5,\"total_loc\":79,\"avg_complexity\":5.6},\"imported_by\":[\"acp_adapter/gateway_server.py\",\"acp_adapter/session.py\",\"tests/acp_adapter/test_gateway_catalog_cwd.py\",\"tests/acp_adapter/test_gateway_catalog_reset_owner.py\"],\"community\":{\"id\":1,\"label\":\"hermes_cli, agent\"}},\"hotspot\":false,\"provenance\":{\"unavailable\":\"no_git_history\"},\"freshness\":{\"confidence_score\":1.0,\"freshness_status\":\"fresh\",\"is_stale\":false},\"architectural_layer\":{\"name\":\"Hermes 核心运行时\",\"description\":\"涵盖 Hermes 代理核心、CLI 配置、网关运行、状态管理与桌面应用 SDK/i18n 等主体应用代码。\",\"role\":\"edge_connector\"}},\"apps/desktop/electron/backend-spawn-env.ts\":{\"type\":\"file\",\"path\":\"apps/desktop/electron/backend-spawn-env.ts\",\"docs\":{\"title\":\"File: apps/desktop/electron/backend-spawn-env.ts\",\"summary\":\"`backend-spawn-env.ts` defines `desktopBackendSpawnEnv`. It is imported by `apps/desktop/electron/backend-spawn-env.test.ts` and `apps/desktop/electron/main.ts`.\",\"content_md\":\"# apps/desktop/electron/backend-spawn-env.ts\\n\\n## Overview\\n\\n`backend-spawn-env.ts` defines `desktopBackendSpawnEnv`. It is imported by `apps/desktop/electron/backend-spawn-env.test.ts` and `apps/desktop/electron/main.ts`.\\n\\nIt belongs to the Hermes 核心运行时 layer.\\n\\n## Public API\\n\\n- `function desktopBackendSpawnEnv(base: NodeJS.ProcessEnv) -> NodeJS.ProcessEnv`\\n\\n## Used by\\n\\n- `apps/desktop/electron/backend-spawn-env.test.ts`, `apps/desktop/electron/main.ts`\\n\\n## Questions this page answers\\n\\n- What does `apps/desktop/electron/backend-spawn-env.ts` export?\\n- Where is `desktopBackendSpawnEnv` defined?\\n- What imports `apps/desktop/electron/backend-spawn-env.ts`?\\n\\n---\\n\\n*Generated from parsed code, the import graph and git history.*\",\"symbols\":[{\"name\":\"desktopBackendSpawnEnv\",\"kind\":\"function\",\"signature\":\"function desktopBackendSpawnEnv(base: NodeJS.ProcessEnv) -> NodeJS.ProcessEnv\",\"start_line\":1,\"end_line\":12,\"symbol_id\":\"apps/desktop/electron/backend-spawn-env.ts::desktopBackendSpawnEnv\",\"docstring\":\"\"}],\"structure\":{\"classes\":[],\"functions\":[\"desktopBackendSpawnEnv\"],\"symbol_count\":1,\"total_loc\":12,\"avg_complexity\":1.0},\"imported_by\":[\"apps/desktop/electron/backend-spawn-env.test.ts\",\"apps/desktop/electron/main.ts\"],\"community\":{\"id\":4,\"label\":\"desktop/electron\"}},\"hotspot\":false,\"provenance\":{\"unavailable\":\"no_git_history\"},\"freshness\":{\"confidence_score\":1.0,\"freshness_status\":\"fresh\",\"is_stale\":false},\"architectural_layer\":{\"name\":\"Hermes 核心运行时\",\"description\":\"涵盖 Hermes 代理核心、CLI 配置、网关运行、状态管理与桌面应用 SDK/i18n 等主体应用代码。\",\"role\":\"edge_connector\"}}},\"_meta\":{\"index_age_days\":0,\"indexed_commit\":\"57fd07fbf9e3\",\"embedder_degraded\":false}}",
+  "canonical_source": {
+    "root": "/Users/yheng/.hermes/hermes-agent",
+    "head": "57fd07fbf9e3b5151ab285526e4a88d95f972935",
+    "selected_sources_equal_complete_committed_blobs": true
+  },
+  "selected_pages": [
+    {
+      "path": "acp_adapter/catalog.py",
+      "page_id": "file_page:acp_adapter/catalog.py",
+      "body_bytes": 1236,
+      "body_sha256": "ffc5a2b7ee0d05c7faf1f707b5b19c174a273328aeb2602194c10132cf69b5cd",
+      "actual_source_sha256": "e90587d5e9bf02bef6c2c383a378c2d645ff3c943380322f41f00535c7d1f206",
+      "current_native_body_equal_stored_complete_body": true,
+      "current_source_symbol_coordinates_equal": true
+    },
+    {
+      "path": "apps/desktop/electron/backend-spawn-env.ts",
+      "page_id": "file_page:apps/desktop/electron/backend-spawn-env.ts",
+      "body_bytes": 739,
+      "body_sha256": "f762eb529e0227ba1306c33d39d58b4c8ae9f70bcf54a43eca29327fc8551ddf",
+      "actual_source_sha256": "a0a6ceaa257d35ab4706c5cd5073bacb2dccd0ff00e1f6537967b9e82ae29ba6",
+      "current_native_body_equal_stored_complete_body": true,
+      "current_source_symbol_coordinates_equal": true
+    }
+  ],
+  "useful_task": {
+    "question": "Locate the current ACP logical-session catalog and desktop gateway-lifetime environment entrypoints without reading private transcripts or changing the runtime.",
+    "answer": "The original retained MCP now returns both complete generated file pages. Their six source symbols and coordinates match the current files. Reading those complete committed files shows read-only SessionDB use and logical-session catalog projection in acp_adapter/catalog.py, and a last-written GATEWAY_ON_ALL_ADAPTERS_DOWN='stay_alive' value in desktopBackendSpawnEnv. This is source-backed navigation and static behavior reading, not execution or a claimed model benefit.",
+    "model_calls": 0,
+    "private_session_reads": 0
+  },
+  "limits": {
+    "native_provenance_for_both": "unavailable/no_git_history",
+    "stored_source_hash_is_rendered_document_sha256_not_actual_code_sha256": true,
+    "independent_actual_source_digests_bound_above": true,
+    "second_page_metadata_sources_field_present": false,
+    "do_not_infer_freshness_from_native_flag_alone": true,
+    "all_importers_or_graph_edges_independently_verified": false,
+    "all705_new_pages_independently_verified": false,
+    "original_warm_Hermes_invocation": false,
+    "source_local_withdrawal_refusal_restoration": false,
+    "natural_skill_triggering": false,
+    "model_advantage": false,
+    "whole_goal_complete": false
+  },
+  "preservation": {
+    "no_source_library_agent_config_service_credentials_or_model_mutation": true,
+    "no_new_service_controller_or_test": true,
+    "no_generated_scratch": true
+  },
+  "next_owner": "Existing RepoWise/Fleet source-index and consumer owners finish supported scope metadata, exact warmed-consumer reads and source-local refusal/recovery; Root does not repeat accepted selected reads."
+}
