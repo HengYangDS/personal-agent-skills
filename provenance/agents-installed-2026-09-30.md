@@ -42,8 +42,12 @@ invocation/withdrawal remain unproved. A concurrent library update now leaves
 central `review-animations` equal to all five maintained official files and modes;
 the original Manager reads its complete 8,407-byte entry under the same ID.
 Root did not perform or attribute that update. Its source revision snapshot is
-still `98de21ef`; the original Hermes refusal exited with a `TypeError`, and warm
-policy/refusal and rollback remain unaccepted. Fleet verifies those boundaries;
+still `98de21ef`. The 03:16 original refusal exited with a `TypeError`; the
+separate 03:19 original records native lookup, Skill-call and Dashboard-handler
+refusal after the caller correction. Its complete retained output is verified in
+[the directive correction](agents-installed-2026-09-30.json#native_20261024_review_animations_current_directive_and_ETHOS_handoff_correction),
+not a fresh execution, HTTP or warm Desktop acceptance. Warm policy/refusal and
+rollback remain unaccepted. Fleet verifies those boundaries;
 Root does not repeat the update. Full source, notice and recovery duties stay in
 [the source section](#complete-useful-skill-sources).
 
@@ -510,8 +514,10 @@ cache, alter credentials, patch the vendor or force a replacement.
 
 [Independent recovery-map acceptance](agents-installed-2026-09-30.json#native_20261024_recovery_map_acceptance_and_current_checkpoint_compaction)
 now closes Fleet's exact native Hermes withdrawal/reference map correction.
-All IDs and choices match native state and the full remote map. Fleet still owns
-actual Desktop release; central `review-animations` remains unchanged.
+All IDs and choices matched native state and the full remote map at that acceptance.
+Fleet still owns actual Desktop release. The later
+[current-source observation](agents-installed-2026-09-30.json#native_20261024_RepoWise_actual_navigation_task_and_onboarding_refusal_acceptance)
+supersedes its unchanged-central-package snapshot; do not repeat the update.
 
 [The complete official animation-review source restoration](agents-installed-2026-09-30.json#native_20261024_review_animations_complete_official_source_and_original_fixture_acceptance)
 corrects a verified old import defect: the publisher description and
@@ -525,13 +531,18 @@ The original Manager fixture passes complete five-file same-ID update,
 withdrawal file-read refusal, restoration, rollback/forward and final removal.
 Complete preimage, candidate and native results remain in the
 [verified archive](review-animations/official-source-restoration-20261024.zip).
-This is source restoration, not production activation or manual-only enforcement.
-Production ID `1e981cb0-b8b7-4238-a826-31e5c95e4376`, central files and source
-binding are unchanged. Fleet has withdrawn Hermes natively and reconciled the
-reference/map; Claude Code and Codex remain selected. Actual warm Hermes release
-remains unproved. Root completes production update only after that boundary,
-then verifies the actual selected consumers.
-No vendor procedure is reformatted, force replacement or Hermes write occurs.
+That fixture qualified source restoration, not production activation or manual-only
+enforcement. Its unchanged-central-package claim describes the fixture's earlier
+production snapshot, not current state. The later complete observation above
+confirms the same ID and five official maintained files; Claude Code and Codex
+remain selected. Root neither performed nor attributed the concurrent update.
+Fleet verifies its authorized operation, source revision, actual loaded-body/path
+migration, stricter policy, withdrawal/refusal and rollback. Warm Hermes release
+remains unproved. Do not repeat the update, roll back another writer or remove
+the retained compatibility reference before that consumer accepts migration.
+The [current directive correction](agents-installed-2026-09-30.json#native_20261024_review_animations_current_directive_and_ETHOS_handoff_correction)
+preserves the complete prior wording through signed Git. No publisher procedure,
+package, selection or Hermes configuration is changed by this correction.
 
 [One changed native source-preview attempt](agents-installed-2026-09-30.json#native_20261023_OMH_recovered_transport_original_preview_and_native_retirement)
 used the recovered exact Git transport, then terminated at its 45-second caller
