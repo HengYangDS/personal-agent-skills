@@ -738,6 +738,16 @@ updater or a forced update.
 
 ### Useful selected native Skills and triggering
 
+[The independently read private knowledge task](agents-installed-2026-09-30.json#native_20261025_private_knowledge_task_independent_source_and_note_acceptance)
+preserves an unapproved draft's five core ideas, caveats and exact terminal
+source identity. Root reads the complete 9,172-byte native final and 5,414-byte
+saved note, verifies matching hashes and mode 0600, resolves three existing
+wikilinks, and confirms all sixty earlier Vault documents unchanged.
+Private prose and its full receipt stay with the existing knowledge owner;
+this public record contains only acceptance metadata. This is a useful source-faithful
+knowledge result, not actual Hermes-runtime invocation, natural triggering,
+Obsidian GUI, Semantica publication, investment validation or whole-goal completion.
+
 [The actual RepoWise navigation task](agents-installed-2026-09-30.json#native_20261024_RepoWise_actual_navigation_task_and_onboarding_refusal_acceptance)
 uses the current Codex MCP to read a complete source-bound overview, resolve all
 eleven tour file targets and recover every emitted omission reference. Its retained
