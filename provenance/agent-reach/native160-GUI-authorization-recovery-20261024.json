@@ -1,0 +1,214 @@
+{
+  "at_utc": "2026-10-24T14:43:00.661572+00:00",
+  "scope": "Direct human authorization, bounded original Manager GUI attempt and immediate exact recovery; no source upgrade or whole-goal completion",
+  "preimage": {
+    "commit": "7707a25221f23726164cc618f631a891bb4e4a0a",
+    "progress_path": "provenance/agents-installed-2026-09-30.json",
+    "progress_sha256": "5548d111761f68084f927970ab6e168c9e63eac0c455465209a511a375154da8",
+    "markdown_path": "provenance/agents-installed-2026-09-30.md",
+    "markdown_sha256": "72cbf3aaf994bf731c5844fce12455784433614991696eedcb2ade5fdecb513d",
+    "changed_actions": {
+      "0": {
+        "pointer": "/next_actions/0",
+        "utf8_sha256": "714cdd277d69471d3169ca813198ae6486bcb966cc61f44ce1e32b442d068365"
+      },
+      "2": {
+        "pointer": "/next_actions/2",
+        "utf8_sha256": "86ecf5ecca019a2c95e7ccb6d221a9e8c473585fc98d4b2592b7eb1f726d821e"
+      },
+      "6": {
+        "pointer": "/next_actions/6",
+        "utf8_sha256": "a4dc0fd0a16fced19f195d640b5e365901530b946698bd55b05f0e012bd1e231"
+      }
+    },
+    "all_eight_outcomes_preserved": true
+  },
+  "human_authorization": {
+    "direct_messages": [
+      "你操作吧",
+      "就当我确认过了"
+    ],
+    "approved_removed_paths": [
+      "references/career.md",
+      "references/dev.md",
+      "references/search.md",
+      "references/social.md",
+      "references/video.md",
+      "references/web.md"
+    ],
+    "no_new_confirmation_required": true,
+    "boundary": "Original same-ID desktop confirmation only; no force, database edit or vendor patch."
+  },
+  "source_recovery": {
+    "archive": "provenance/agent-reach/native160-source-task-qualification-20261024.zip",
+    "archive_sha256": "26325be39f3d4b343a1ddaa4d9afa52dd76350d9c13f926ceef3310e0cd422d1",
+    "archive_members": 85,
+    "baseline_manifest_pointer": "plan.json#/baseline",
+    "candidate_manifest_pointer": "plan.json#/candidate",
+    "same_ID": "c4fb3761-6157-4e42-b60c-5ef63c79d157",
+    "selected_source": {
+      "type": "git",
+      "ref": "https://github.com/Panniantong/Agent-Reach.git",
+      "subpath": "agent_reach/skill",
+      "branch": "v1.5.0",
+      "selected_revision": "f65526cbaaad3879473acc1ba6dbefd195caf2be"
+    },
+    "selected_agents": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "opencode"
+    ],
+    "presets": [],
+    "tags": [
+      "agent-tooling"
+    ],
+    "candidate_branch": "v1.6.0",
+    "candidate_commit": "beabda7486e9a666360b18cdb5c0e759c2c4d20f",
+    "candidate_upgrade_and_rollback_unaccepted": true
+  },
+  "native_GUI": {
+    "bundle": "com.agentskills.desktop",
+    "version": "1.43.0",
+    "observed_PID": 70217,
+    "original_executable_inode": 3800602144,
+    "executable_sha256": "e267f466da9f6eabbc2425d3ace9710f04cabca2c827cca1bbfdda6714bdbee2",
+    "initial_view": "tauri://localhost/global-workspace/claude_code; changed since predecessor snapshot; not attributed to an actor",
+    "actual_operations": [
+      "AX search reduced the current consumer view and exposed Library navigation.",
+      "AX Library navigation and search agent-reach succeeded.",
+      "List view exposed only one compound sortable row, not individual source/update controls.",
+      "Clicking that row unexpectedly undeployed agent-reach from Claude Code instead of opening detail.",
+      "Original canonical-root Manager deploy dry-run and apply restored exactly that selection.",
+      "A title coordinate click changed a filter instead of opening detail; Clear filters restored it.",
+      "Native Tab/Return on the compound row did not expose source/update controls.",
+      "Grid, empty search and Dashboard restored; shared GUI reservation released."
+    ],
+    "failure_boundary": "Two noWindowsAvailable returns and wrong/control-collapsed interactions do not establish a locked Mac, upstream bug or upgrade acceptance. No unchanged coordinate/compound-row replay.",
+    "final_view": "tauri://localhost/",
+    "source_binding_unchanged": true,
+    "approved_removal_not_performed": true
+  },
+  "exact_recovery": {
+    "resolver": "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+    "canonical_root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+    "deploy_preview": {
+      "action": "deploy",
+      "agents": [
+        "claude_code"
+      ],
+      "dry_run": true,
+      "skill_count": 1,
+      "pair_count": 1,
+      "changed_pairs": 1,
+      "skills": [
+        "agent-reach"
+      ],
+      "ok": true
+    },
+    "deploy_apply": {
+      "action": "deploy",
+      "agents": [
+        "claude_code"
+      ],
+      "dry_run": false,
+      "skill_count": 1,
+      "pair_count": 1,
+      "changed_pairs": 1,
+      "skills": [
+        "agent-reach"
+      ],
+      "ok": true
+    },
+    "successful_native_show": "Same ID, all seven deployed_to selections, nine files and full5624-byte baseline entry returned after restoration.",
+    "native_status_qualifications": [
+      "Default alias-root status/show returned reindex busy before the admitted explicit canonical-root operation.",
+      "Canonical-root status and show each succeeded once; a subsequent12-second canonical status timed out and its owned process was terminated by subprocess.run. No retry or foreign process termination."
+    ],
+    "full_filesystem_reads": [
+      {
+        "key": "library",
+        "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach",
+        "literal_link": null,
+        "all_nine_files_bytes_modes_equal": true
+      },
+      {
+        "key": "claude_code",
+        "path": "/Users/yheng/.claude/skills/agent-reach",
+        "literal_link": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach",
+        "all_nine_files_bytes_modes_equal": true
+      },
+      {
+        "key": "codex",
+        "path": "/Users/yheng/.codex/skills/agent-reach",
+        "literal_link": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach",
+        "all_nine_files_bytes_modes_equal": true
+      },
+      {
+        "key": "cursor",
+        "path": "/Users/yheng/.cursor/skills/agent-reach",
+        "literal_link": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach",
+        "all_nine_files_bytes_modes_equal": true
+      },
+      {
+        "key": "gemini_cli",
+        "path": "/Users/yheng/.gemini/skills/agent-reach",
+        "literal_link": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach",
+        "all_nine_files_bytes_modes_equal": true
+      },
+      {
+        "key": "github_copilot",
+        "path": "/Users/yheng/.copilot/skills/agent-reach",
+        "literal_link": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach",
+        "all_nine_files_bytes_modes_equal": true
+      },
+      {
+        "key": "hermes",
+        "path": "/Users/yheng/.hermes/skills/agent-reach",
+        "literal_link": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach",
+        "all_nine_files_bytes_modes_equal": true
+      },
+      {
+        "key": "opencode",
+        "path": "/Users/yheng/.config/opencode/skills/agent-reach",
+        "literal_link": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach",
+        "all_nine_files_bytes_modes_equal": true
+      }
+    ],
+    "native_recovery_map_sha256": "c154f79f9ea7d3e4414fa445430a7b4995a9df2ee796c7c715014012af95b676",
+    "map_row_equal_selection_source": true,
+    "warm_Claude_or_Hermes_refusal_restoration_not_proved": true,
+    "no_config_export_cache_session_or_credential_mutation": true
+  },
+  "housekeeping": {
+    "new_runtime_or_scratch_created": false,
+    "owned_exec_handles_terminal": [
+      46414,
+      89710,
+      91628
+    ],
+    "preserved_sibling": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/native-official-import-replacement-20261014-publication.json",
+      "bytes": 27627670,
+      "mode": "0644",
+      "sha256": "1dfe98789e78c993d5d1ace004bad820174f955015cdd1288ffc74e0129bdfd1"
+    },
+    "library_clean_HEAD": "b5b0faeb9e0f092abd6e39456cbe7b6a735ed94d"
+  },
+  "next_action": {
+    "owner": "Root, original Manager GUI; Fleet alone for native consumer policies",
+    "action": "Use a materially different supported source/update control; source-group navigation is a bounded unattempted candidate, not acceptance. Qualify original same-ID candidate/rollback and all selected reads before exposure. Do not repeat whole-row or failed coordinate input, ask for confirmation again, use force or bypass the GUI.",
+    "review_date": "2026-10-25",
+    "complete_when": "Original v1.6.0 same-ID upgrade/rollback, full file/mode/notice fidelity, preserved seven choices and actual affected-consumer acceptance are verified."
+  },
+  "closeout_retrospective": {
+    "facts": "Direct confirmation received; the attempted GUI operation did not upgrade. One wrong consumer withdrawal was restored immediately through its original owner and full eight-path file/mode reads match the complete baseline.",
+    "root_cause_boundary": "The compound sortable AX representation hides different controls and dispatches its first nested deployment action; screenshot coordinate delivery was not a reliable title selector. Do not equate a successful generic click with semantic action.",
+    "strategy": "Stop unsafe generic dispatch. Preserve baseline and use only a distinct supported source control. No additional survey, controller or repeated approval.",
+    "unproved": "Candidate cutover/rollback, warm consumer acceptance and all eight complete goal outcomes."
+  },
+  "whole_goal_complete": false
+}

@@ -104,9 +104,16 @@ The existing Fleet consumer retains the three-page authenticated read duty.
 confirms that the former writer has no admitted lane; the existing Claude holder
 must accept the same repair. Root does not write protected source or replay
 the refused prewrite. The unavailable existing GUI route holds only dependent
-operations, including Agent-Reach removal confirmation; accepted Manager GUI
-evidence remains valid in its recorded scope. No daemon, unlock or foreground
-operation was added.
+operations; accepted Manager GUI evidence remains valid in its recorded scope.
+The human has now directly confirmed Agent-Reach's six predecessor removals.
+[The bounded original GUI attempt and exact recovery](agents-installed-2026-09-30.json#native_20261024_Agent_Reach_direct_confirmation_GUI_attempt_and_exact_recovery)
+did not reach an update/source control. A compound-row action instead withdrew
+the Claude selection; original Manager dry-run and deploy restored it immediately.
+Central and all seven selected paths match every byte and mode of the nine-file
+baseline. Grid, empty search and Dashboard are restored and shared GUI control
+is released. No source, configuration, cache or user session was changed.
+Candidate upgrade/rollback and warm consumer recovery remain unaccepted;
+use a distinct supported source control, not the same generic row or coordinates.
 
 ### Accepted work to reuse
 
@@ -452,9 +459,13 @@ The live same ID remains on official 1.5.0 with all seven consumer choices.
 The original isolated Manager holds six removed predecessor references without
 applying the update. Nine baseline files, modes and full Manager body remain equal;
 filesystem withdrawal/read refusal/restoration and exact fixture removal pass.
-This is not warm-Agent acceptance or qualified upgrade rollback. Reopen through
-the original desktop confirmation, then same-ID generated-source upgrade/rollback
-and actual selected-consumer acceptance. No force or unchanged refused retry.
+This is not warm-Agent acceptance or qualified upgrade rollback. Direct human
+confirmation is now recorded in
+[the bounded GUI/recovery receipt](agents-installed-2026-09-30.json#native_20261024_Agent_Reach_direct_confirmation_GUI_attempt_and_exact_recovery);
+no further confirmation is pending. The attempted original GUI source/update
+entry remains unavailable. Continue only through a distinct supported control,
+then qualify same-ID generated-source upgrade/rollback and actual selected-consumer
+acceptance. No force, compound-row replay or unchanged refused retry.
 The [85-member complete public archive](agent-reach/native160-source-task-qualification-20261024.zip)
 retains templates, generator, complete baseline/candidate, task, native operations
 and failures, including first signed publication and the exact API-carrier correction.
@@ -2451,8 +2462,10 @@ This changed visible defect is delivered; broad MEMORY repair is not.
 
 Agent-Reach's original installed CLI is 1.6.0; complete publisher payload and
 the new useful native task pass [Finite official Agent-Reach qualification](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout). Its central Skill stays
-1.5.0 because the original removal guard holds six references. Latest-version
-installation is not same-ID source upgrade, rollback or warm-consumer acceptance.
+1.5.0. The human directly approved the six predecessor-reference removals,
+but the original GUI has not completed source/update selection. Latest-version
+installation or this exact baseline recovery is not same-ID source upgrade,
+qualified rollback or warm-consumer acceptance.
 No force, template patch, login or service change was performed.
 
 [Changed original OMX 0.21.35 delivery](agents-installed-2026-09-30.json#native_20261024_OMX02135_original_complete_delivery_and_cache_acceptance)
