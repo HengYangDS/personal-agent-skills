@@ -1394,6 +1394,29 @@ decision. The Fleet/RepoWise owner next qualifies a supported complete-page entr
 on this consumer. No database-loss, credential-rotation, GUI or whole-chain
 acceptance follows from this task; no private stores or native configuration changed.
 
+[The changed original offline-reader and exact cleanup acceptance](agents-installed-2026-09-30.json#native_20261024_RepoWise_actual_navigation_task_and_onboarding_refusal_acceptance)
+now qualifies the selected 0.58.0 container slice. Root reads the complete
+57,753-byte original, its full 12,170-byte essay and the native expansion restoring
+all 69 omitted module labels. Their complete bytes and captured canonical hashes
+agree. The canonical SQL comparison remains the original owner's proof, not a
+new Root private-store read. Full original container inspection binds both query
+objects to the qualified image, network-none and read-only repository/database
+mounts; the native omission store keeps its declared writable mount.
+
+Root independently verifies both exact query containers are absent, their two
+connections are not connected, and shared daemon PID/generation and source HEAD
+are preserved. Complete original cleanup states change only those two owned
+connection flags. The first alias call's exit zero contained a native error;
+only its prescribed changed default-repository call succeeded. The initial
+truncation marker remains recorded: recovered labels are not 69 page bodies.
+Heuristic health/actions are not validated security findings or instructions.
+Reuse this read/reference/cleanup closure without another overview query.
+Original Hermes warm use, every-client migration, authenticated onboarding,
+source/vector freshness and recovery remain open. Preserve the old image and
+retained definitions until their exact consumers qualify migration. Complete
+predecessor actions remain at signed `52a3e08`, this path and JSON
+`/next_actions/1`, `/next_actions/3` and `/next_actions/7`.
+
 [Changed structural and recovery evidence](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout)
 supersedes the old-index/eight-relationship next action below. The original receipt
 reports current source `57fd07fb`, zero stale structural pages, 15,569 active SQL
