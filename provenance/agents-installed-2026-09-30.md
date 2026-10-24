@@ -50,12 +50,14 @@ ContextForge's actual descriptor/recovery failures prevent ready-backup status.
 Use the existing [comparison](#evaluation-rules-and-primarybackup-decisions),
 not another candidate survey or an unsupported global-optimum claim.
 
-The changed public RepoWise health analysis and actual Root target read now pass
-[independent custody](#complete-mcp-results-consent-and-lifecycle). The public
-output has 15,305 scored rows and 35,955 findings; its 15,307 SQL rows and all
-source stamps remain issuer-qualified. The structural index is still old and
-**eight deleted relationship paths remain unresolved**. Fleet owns reconciliation;
-health success is not a whole-index pass.
+The changed RepoWise structural receipt now binds source `57fd07fb`, reports
+zero stale structural pages and records original native hybrid retrieval. Root
+verifies seven complete public references, not private SQL/vector state. Repeated
+private restoration and five native page/stored-vector reads are issuer-qualified;
+warm recovery, restored natural-language retrieval, seven truncated embedding inputs
+and tombstone-inclusive Doctor scope remain open. See
+[the changed evidence](#complete-mcp-results-consent-and-lifecycle); the earlier
+old-index/eight-relationship diagnosis is historical, not the current next action.
 
 ### Accepted work to reuse
 
@@ -74,8 +76,8 @@ these results do not establish universal natural triggering or model advantage.
 | [Complete sources](#complete-useful-skill-sources)                                                                  | Root; Fleet for actual policies                     | Finish the admitted same-ID repairs on effective native routes; verify complete notices/resources, selected reads/refusal/restoration and rollback. Preserve imports, OMH duties and publisher requests. |
 | [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                        | Fleet for Hermes/RepoWise; Root otherwise           | Complete changed-body warm reads and exact lookup/invocation refusal/restoration. Reuse unchanged useful tasks; keep full semantic and routing duties open.                                              |
 | [Manager and warm Agent lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root for Manager; Fleet alone for Hermes            | Finish supported quiet Manager cutover and affected full readback; reconcile Hermes selected refs, extras and stricter policies on the actual running connection.                                        |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                           | Existing MCP/service/client owners; Fleet for index | Finish exact call/version binding and fresh index; retain full result/metadata, identity/argument consent, GUI/catalog and connected refusal/restoration duties.                                         |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                                     | Existing ETHOS supplier and DDWG writers            | Finish shared CI/public or preprovisioned platform supply and formal migration; qualify legal working/candidate inputs and retained topic/index/Lease without clearing old lanes.                        |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                           | Existing MCP/service/client owners; Fleet for index | Finish call/version binding, tombstone scope and warm/restored retrieval; retain full metadata, consent, GUI/catalog and connected refusal/restoration duties.                                           |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                                     | Existing ETHOS supplier and DDWG writers            | Fix the reviewed initially-deleted candidate boundary, then native proof/install/publication. Preserve general retained-topic migration as open/deferred and all shared CI/platform duties.              |
 | [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                             | Existing MEMORY owner                               | Finish all six Repair2 duties at changed native gates, including actual historical recovery, Desktop lifecycle and equivalent official guard replacement. No scheduler.                                  |
 | [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                                   | Root for Manager; Fleet/native owners               | Finish started runtime cutovers, warm hooks/session, guest and recovery-release duties. Preserve Python3.12, project locks, models, credentials and intentional non-use.                                 |
 | [Local and remote closeout](#exact-local-and-remote-closeout)                                                       | Every changed operation owner                       | Verify each admitted effect and preserved state; publish/read back exact bytes and release only manifest-qualified residue after its consumer releases it.                                               |
@@ -392,6 +394,22 @@ effect; complete earlier wording remains at signed `3a95efd9`, not a second ledg
 
 ### Complete useful Skill sources
 
+[Finite official Agent-Reach qualification](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout) accepts the complete official 1.6.0 generated
+candidate and publisher sources, not a live Skill upgrade. All five source blobs,
+fifty-five wheel payloads and the original LICENSE match; original `render_skill`
+produces complete Chinese and English entries without handwritten substitution.
+The live same ID remains on official 1.5.0 with all seven consumer choices.
+
+The original isolated Manager holds six removed predecessor references without
+applying the update. Nine baseline files, modes and full Manager body remain equal;
+filesystem withdrawal/read refusal/restoration and exact fixture removal pass.
+This is not warm-Agent acceptance or qualified upgrade rollback. Reopen through
+the original desktop confirmation, then same-ID generated-source upgrade/rollback
+and actual selected-consumer acceptance. No force or unchanged refused retry.
+The [80-member complete public archive](agent-reach/native160-source-task-qualification-20261024.zip)
+retains templates, generator, complete baseline/candidate, task, native operations
+and failures. Original Gitleaks reports zero matches; private stores are excluded.
+
 [Official manage-skills stable-source maintenance](agents-installed-2026-09-30.json#native_20261024_manage_skills_official1430_same_ID_source_binding_acceptance)
 now selects v1.43.0 through the original same-ID no-force binding. The full
 17,998-byte publisher body was already current and remains unchanged. Actual
@@ -614,6 +632,14 @@ Do not repeat a failed source switch or use notice removal, reimport, a custom
 updater or a forced update.
 
 ### Useful selected native Skills and triggering
+
+The new original `agent-reach github read` task retrieves the complete
+1,723-byte body of [PR 838](https://github.com/Panniantong/Agent-Reach/pull/838),
+independently equal to the GitHub API body. Its contributor reports experimental
+Instagram search/profile/posts failures; Root did not reproduce those site calls.
+The useful decision is to keep them unqualified and not enable, re-login or retry
+them. Current native GitHub reading passes; natural triggering and model advantage
+are unproved. [Finite official Agent-Reach qualification](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout) owns the complete result and bounded call.
 
 [The complete 24 October Skills reference](agents-installed-2026-09-30.json#native_20261024_complete_current_Skills_reference_and_retrospective_delivery)
 presents a dated pre-withdrawal snapshot of 272 central packages, 585 choices
@@ -1196,6 +1222,27 @@ Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
 
+[Changed structural and recovery evidence](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout)
+supersedes the old-index/eight-relationship next action below. The original receipt
+reports current source `57fd07fb`, zero stale structural pages, 15,569 active SQL
+pages plus three decisions and 15,572 vectors, preserved eighty-five model pages
+and original native semantic/hybrid retrieval. Root independently verifies all
+seven complete public references. Private state parity remains issuer-qualified.
+
+The final private restoration receipt reports repeated equality of 1,719 files,
+Lance version 455, five complete native page bodies and stored-vector rank-one
+reads. This is not restored natural-language embedding/search: no embedding
+provider was contacted. Root reads only the public metadata projection and verifies
+the exact scratch is absent; private archives, SQL and vectors stay with their owner.
+Earlier failed restores remain evidence, not acceptance. Fleet next closes warm
+consumer recovery, restored natural-language retrieval, the seven 16,000-character
+embedding truncations and Doctor's tombstone-inclusive 6.3% drift interpretation.
+Original internal-API adapter necessity/support and unified MCP GUI/consent/lifecycle
+remain unproved. Do not replay accepted structural generation or private scans.
+
+The following health, current-symbol and call-bracket records are historical
+pre-reconciliation observations; their complete originals and failure limits stay intact.
+
 [Independent changed-health acceptance](agents-installed-2026-09-30.json#native_20261024_RepoWise_public_health_changed_consumer_independent_acceptance)
 compares every byte of the six public issuer originals with their archive and
 the actual Root MCP target metric with the public result. Original public health
@@ -1600,6 +1647,18 @@ cache reset, healthy-daemon stop, REA enablement, unchanged trial or App restart
 is authorized by this summary.
 
 ### One native task-artifact completion contract
+
+[Exact candidate/prose static review](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout)
+withholds approval at `ffac2ffa8`: candidate membership includes cached paths
+already deleted from the worktree, and unconditional `lstat` aborts before authored
+input filtering. The existing ETHOS writer must exclude initially absent members
+consistently at observation/recheck while retaining post-observation deletion,
+broken-target and genuine I/O/type refusal. Runner forwarding, copied-prose
+stderr/byte/Vale-control parity and scoped docs/task alignment have no additional
+required findings. Root ran no tests or edits; reported budget 69,692/70,000 and
+ninety-two tests are submitter claims. General retained-topic migration stays
+open/deferred with signed history/custody preserved. Native proof, installation,
+publication and cleanup remain separate. Earlier failures below are retained history.
 
 [Signed shared-link candidate and exact native custody](agents-installed-2026-09-30.json#native_20261024_ETHOS_shared_link_candidate_custody_and_exact_final_coverage_acceptance)
 now close the candidate transport/read boundary, not production repair. Root
@@ -2296,6 +2355,12 @@ equivalence still require their named native owners and material entry gates.
 This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
+
+Agent-Reach's original installed CLI is 1.6.0; complete publisher payload and
+the new useful native task pass [Finite official Agent-Reach qualification](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout). Its central Skill stays
+1.5.0 because the original removal guard holds six references. Latest-version
+installation is not same-ID source upgrade, rollback or warm-consumer acceptance.
+No force, template patch, login or service change was performed.
 
 [Changed original OMX 0.21.35 delivery](agents-installed-2026-09-30.json#native_20261024_OMX02135_original_complete_delivery_and_cache_acceptance)
 now passes independent complete-package, native-runtime and plugin-cache
