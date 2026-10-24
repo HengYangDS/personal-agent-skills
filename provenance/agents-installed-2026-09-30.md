@@ -119,6 +119,17 @@ qualified generated package. Manager source grouping is display-only, not a
 maintenance route. Resolve this boundary at the existing native source owner
 before another mutation; do not repeat generic-row or coordinate dispatch.
 
+The latest original Manager read still refuses because the Mac is locked.
+The human's Agent-Reach removal confirmation remains valid; no update is applied
+or guard bypassed. The subsequent temporary File menu, list view and search
+have not yet been restored. Root owns this GUI; restore them through fresh
+native controls after unlock, then use the exact admitted package update.
+
+[The new original-answer memory acceptance](agents-installed-2026-09-30.json#native_20261025_MEMORY_original_selected_answer_read_acceptance)
+closes one real fact/source/history/use/display journey. Root independently
+reads the exact final answer and the human's same-thread acknowledgement;
+the six full Repair2 duties and broader Desktop lifecycle remain unfinished.
+
 ### Accepted work to reuse
 
 Reuse unchanged full-source, native recovery and useful-task receipts in
@@ -2479,6 +2490,17 @@ browser. Authenticated Hindsight original/chunk equality, private preservation
 and five cache removals remain owner-qualified. The exact absorbed lane and
 branch are absent; the foreign worktree and unread `semantica.log` remain.
 No service restart, fact write, new stage or production mutation follows.
+
+[Original selected-answer acceptance](agents-installed-2026-09-30.json#native_20261025_MEMORY_original_selected_answer_read_acceptance)
+now binds signed local canonical `4a50998e` and both complete changed public
+documents. Root's scoped native recall and complete single-ADD history match
+the original Git source. The exact native final answer correctly distinguishes
+transcripts, Hindsight and Mem0; the human's `看到了` in that same original
+conversation accepts visibility of this selected answer. This is human-witnessed
+display acceptance, not Root GUI proof, an application repair or universal
+Desktop lifecycle acceptance. Private receipt bodies remain owner-qualified.
+The original execution and closeout stops are not renewed, and unchanged source
+or runtime suites are not replayed. Agent Memory has no configured Git remote.
 
 All six complete Repair2 checkboxes remain unchecked. Useful Hermes/Film
 synthesis, safe AIGW source/page ownership, actual historical recovery with
