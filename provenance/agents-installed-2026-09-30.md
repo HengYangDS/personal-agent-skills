@@ -2976,6 +2976,14 @@ does not prove credential rotation/revocation or authorize history rewriting.
 All released stages have their recorded exact absence checks; foreign state
 and required failures are not disposable by age or by lack of a process.
 
+[Three frozen consumer-manifest references](agents-installed-2026-09-30.json#native_20261024_three_frozen_consumer_manifests_forward_reference_closeout)
+replace only the September30 Hermes package manifests, Multica Claude plugin
+manifests and Manager detection rows with the existing signed Git/blob/pointer
+contract. All 133 rows and every predecessor value reconstruct exactly. This
+reduces the historical working set, not runtime capability or Git history.
+Current actions, complete publisher sources, native library selections and
+required recovery are preserved; no helper, stage or service is created.
+
 [Six historical capture references](agents-installed-2026-09-30.json#native_20261023_six_historical_capture_references_and_exact_preservation)
 replace only two frozen cleanup manifests, three historical full-tree payloads
 and one old inventory output with the existing immutable Git/blob/pointer contract.
