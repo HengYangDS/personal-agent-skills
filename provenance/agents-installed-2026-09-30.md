@@ -49,10 +49,12 @@ ContextForge's actual descriptor/recovery failures prevent ready-backup status.
 Use the existing [comparison](#evaluation-rules-and-primarybackup-decisions),
 not another candidate survey or an unsupported global-optimum claim.
 
-The latest independent RepoWise function read passes, while complete recovery
-exposes **eight deleted relationship paths**. Fleet owns reconciliation;
-[the exact current-source failure](#complete-mcp-results-consent-and-lifecycle)
-is not a whole-index pass.
+The changed public RepoWise health analysis and actual Root target read now pass
+[independent custody](#complete-mcp-results-consent-and-lifecycle). The public
+output has 15,305 scored rows and 35,955 findings; its 15,307 SQL rows and all
+source stamps remain issuer-qualified. The structural index is still old and
+**eight deleted relationship paths remain unresolved**. Fleet owns reconciliation;
+health success is not a whole-index pass.
 
 ### Accepted work to reuse
 
@@ -1193,6 +1195,31 @@ Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
 
+[Independent changed-health acceptance](agents-installed-2026-09-30.json#native_20261024_RepoWise_public_health_changed_consumer_independent_acceptance)
+compares every byte of the six public issuer originals with their archive and
+the actual Root MCP target metric with the public result. Original public health
+output has **15,305 scored rows and 35,955 findings**, with two unsupported files;
+the issuer's SQL receipt has 15,307 metric rows. Public metric rows omit source
+stamps, so all-row stamping, 59-table preservation and native backup/restore are
+issuer-qualified, not independently proved SQL facts. The selected actual call
+reports health commit `57fd07fb`, score 5.43 and CCN 16; its three shown accuracy
+findings match the public original, and thirteen remaining findings keep their
+native recovery. Coverage is null, not proof of absent tests. The older structural
+commit is still `2cde9522`; current source-byte verification remains unavailable.
+
+[The seven-member complete public archive](skill-stack-doctor/repowise-health-independent-20261024.zip)
+retains the complete six-member issuer archive, Root response, independent receipt,
+scan and manifest. All six released scratch paths are independently absent;
+2,569,011,200 logical retired bytes are issuer-reported, not measured physical
+reclamation. Private recovery stays with Fleet through its 25 October review and
+relation/source/vector/consumer release condition; Root neither opens nor hashes it.
+Do not repeat the accepted health recomputation or function reads. Fleet next
+reconciles the eight stale relations and qualifies source/pages/vectors, warm
+consumer lifecycle and the preceding internal-API write's necessity/support.
+The existing MCP owner still owes exact connected version, real argument/identity
+consent, unified GUI/catalog and same-connection refusal/restoration. Full preceding
+action remains at signed `853f1ba`, JSON `/next_actions/3`; all eight outcomes stay open.
+
 [The independent current-symbol acceptance](agents-installed-2026-09-30.json#native_20261024_RepoWise_current_symbol_and_stale_relationship_independent_acceptance)
 verifies the complete original live `get_hermes_home` body at source `57fd07fb`,
 lines 188–195, and restores all 506 stored relationship paths through original
@@ -1201,7 +1228,8 @@ and committed tree: relationship freshness fails.** The per-symbol `fresh` flag
 does not qualify the five-day-old overall index. All original outputs, the failed
 assertion and the complete six-member public issuer archive are retained in
 [the independent public archive](skill-stack-doctor/repowise-current-symbol-independent-20261024.zip).
-Fleet owns reconciliation and its active bounded health work. Its symbol-write
+Fleet owns reconciliation; the changed health acceptance above closes only
+recomputation and the selected read. Its symbol-write
 receipt uses original internal APIs through a temporary adapter, not a supported
 public CLI-only update; necessity and supported-extension status remain unproved.
 No Root write/reparse, private SQL scan or protected restart follows from
