@@ -46,6 +46,19 @@ the complete 181-member recovery stays with its owner. Original warm dispatch an
 plugin downgrade/use recovery remain open in the retained Hermes conversation.
 Do not replay the accepted installation or substitute a fresh session.
 
+[The original Hermes Desktop renderer recovery](agents-installed-2026-09-30.json#native_20261026_Hermes_original_Desktop_renderer_recovery_and_reset_boundary)
+now has a complete native capture showing the rendered shell and OMH 4.0.2 global
+panel. Root inspected that image, which explicitly says no focused session. The
+normal Desktop-only recovery, unchanged Gateway identity, 44 session rows and
+1,606 message rows remain issuer-qualified; full message-content parity was not
+tested. No model prompt or history restoration was submitted. The native owner
+reports an empty reset child, not compression lineage, and has already asked the
+human whether reset was intended. Resolve that clarification before selecting an
+eligible original conversation for warm dispatch or RepoWise cutover. Do not
+compress zero messages, restore history by assumption or repeat failed refreshes.
+The private original receipt/draft and native image stay with their owner; they
+are not copied into this public repository.
+
 [Agent-Reach 1.6.0's original Gateway transaction](agents-installed-2026-09-30.json#native_20261026_Agent_Reach_connected_lifecycle_independent_acceptance)
 accepts full read, withdrawal, native reload, refusal and restoration on the retained
 connection. Its complete returned bodies and restored selections are independently
