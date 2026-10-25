@@ -56,16 +56,28 @@ the complete 181-member recovery stays with its owner. Original warm dispatch an
 plugin downgrade/use recovery remain open in the retained Hermes conversation.
 Do not replay the accepted installation or substitute a fresh session.
 
+[The actual retained Hermes Hello task](agents-installed-2026-09-30.json#native_20261026_Hermes_retained_Hello_actual_Skill_and_Semantica_task_independent_acceptance)
+now has independent complete-native-export acceptance: one 8,703-byte selected
+Skill, the exact 4,704-byte current document and its recorded outgoing source
+relationship. The Chinese handoff preserves source, causal and HR-authority
+limits. Its prompt explicitly names the Skill, so this proves useful instructed
+use, not natural triggering or model advantage. The initial source manifest is
+reused from the first same-session attempt, not a second fresh node read. All
+four package files/modes, native choices and seven disposable-path absences agree.
+Private source, answer and export bodies stay with their original owner.
+RepoWise 0.59, full warm lifecycle and older reset-route recovery remain open.
+
 [The original Hermes Desktop renderer recovery](agents-installed-2026-09-30.json#native_20261026_Hermes_original_Desktop_renderer_recovery_and_reset_boundary)
 now has a complete native capture showing the rendered shell and OMH 4.0.2 global
 panel. Root inspected that image, which explicitly says no focused session. The
 normal Desktop-only recovery, unchanged Gateway identity, 44 session rows and
 1,606 message rows remain issuer-qualified; full message-content parity was not
-tested. No model prompt or history restoration was submitted. The native owner
-reports an empty reset child, not compression lineage, and has already asked the
-human whether reset was intended. Resolve that clarification before selecting an
-eligible original conversation for warm dispatch or RepoWise cutover. Do not
-compress zero messages, restore history by assumption or repeat failed refreshes.
+tested. That renderer-recovery operation submitted no model prompt or history
+restoration. The native owner reports an empty reset child, not compression lineage, and has already asked the
+human whether reset was intended. That clarification still governs operations
+dependent on the older empty/reset route; the accepted surviving Hello consumer
+does not prove that route recovered. Do not compress zero messages, restore
+history by assumption or repeat failed refreshes.
 The private original receipt/draft and native image stay with their owner; they
 are not copied into this public repository.
 
@@ -155,11 +167,12 @@ admitted.
 
 ### Next operations and completion evidence
 
-Fleet owns the pending Hermes reset-intent clarification and eligible original
-conversation selection in the JSON inventory's `/next_actions/1`. That dependency
-precedes the warm Skill, history and RepoWise operations below; an empty reset
-child or substitute session does not satisfy it. Completed package, reader and
-fixture checks need no replay.
+Fleet owns eligible original-consumer selection in the JSON inventory's
+`/next_actions/1`. Reuse the accepted surviving Hello conversation for its
+remaining admitted gates; pending reset-intent clarification still governs any
+operation dependent on the older empty/reset route. This scoped task does not
+restore that route or qualify general history recovery. Completed package,
+reader and fixture checks need no replay.
 
 | Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                         |
 | ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
