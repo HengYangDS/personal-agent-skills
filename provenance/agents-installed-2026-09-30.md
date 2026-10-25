@@ -32,8 +32,19 @@ are independently accepted: 37 complete central source files and their modes agr
 with the fixed signed source; all 27 native returned files equal the current full
 projection, totaling 233,441 bytes. Ten central IDs/source choices and all four
 owned scratch removals agree. The original input uses 37 file links, not copied
-source bodies. Warm GUI/model use, complete runtime-state parity, latest catalog
-equality and managed-plugin acceptance remain open with the existing Hermes owner.
+source bodies. Warm GUI/model use, complete runtime-state parity and latest catalog
+equality remain open with the existing Hermes owner.
+
+[The original OMH managed-plugin acceptance](agents-installed-2026-09-30.json#native_20261026_OMH402_managed_plugin_official_wheel_and_original_registration_independent_acceptance)
+independently verifies all 188 managed files, 4,209,186 bytes and actual modes against
+the fixed official wheel and Brew package. The complete original Hermes Doctor
+returns exit 0 with 24 tools and 10 hooks. Brew installer import/register smoke
+remain false; that interpreter lacks the Hermes dependency environment. Installed
+RECORD is unavailable, not an integrity pass. Private complete-state preservation
+is issuer-qualified. Exact transaction, fixture and download absence are verified;
+the complete 181-member recovery stays with its owner. Original warm dispatch and
+plugin downgrade/use recovery remain open in the retained Hermes conversation.
+Do not replay the accepted installation or substitute a fresh session.
 
 [Agent-Reach 1.6.0's original Gateway transaction](agents-installed-2026-09-30.json#native_20261026_Agent_Reach_connected_lifecycle_independent_acceptance)
 accepts full read, withdrawal, native reload, refusal and restoration on the retained
