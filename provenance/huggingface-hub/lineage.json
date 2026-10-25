@@ -1,4 +1,35 @@
 {
+  "notice_preserving_update_20261025": {
+    "at_utc": "2026-10-25T15:47:19.822553+00:00",
+    "publisher_repository": "huggingface/skills",
+    "publisher_commit": "fabc634a893f62ad5c2039830397efa35fa62715",
+    "publisher_subpath": "skills/hf-cli",
+    "publisher_release_boundary": "No published releases found; this is the complete checked default-branch content, not an invented release tag.",
+    "distribution_path": "skills/hf-cli",
+    "manager_id": "2f4ecde5-45ff-4927-b8dc-2a2e3cbdfbad",
+    "packaging_only": true,
+    "publisher_content_changes": [],
+    "unchanged_parent_notices": [
+      "LICENSE"
+    ],
+    "complete_manifest": {
+      "LICENSE": {
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "bytes": 11357,
+        "mode": "0644"
+      },
+      "SKILL.md": {
+        "sha256": "7cb0219c5d9b2beeaae97fe3efb4fc890e8e1869a150b7c0a5e5a0d85202b51c",
+        "bytes": 34199,
+        "mode": "0644"
+      }
+    },
+    "necessity": "The original Manager updates only the selected subtree and correctly holds removal of parent notices. Manager Issue572 is closed as not planned; package-local notices are the maintainer-recommended distribution.",
+    "maintenance_owner": "Existing personal-agent-skills source owner; original Manager remains the only installer. Recheck the exact primary publisher at each maintenance; native checks of this distribution alone do not prove primary currency.",
+    "removal_condition": "Return to direct publisher source when its selected package includes these complete notices and original same-ID update/recovery is qualified.",
+    "native_qualification": "Original isolated same-ID full update, rollback, snapshot restore, complete read and unexposed projection withdrawal/refusal/restoration. hf-cli physical-name mismatch requires original install --name huggingface-hub for an identical baseline, followed by original update restoring canonical display name.",
+    "live_state": "Complete identical baseline bound locally under the preserved ID; candidate source published before live native update. Final live acceptance belongs to the consumer inventory."
+  },
   "schema_version": 1,
   "package": "huggingface-hub",
   "source_class": "Qualified complete unchanged official same-task replacement, not a claimed historical restoration. Manager retains the human import ID and physical basename; its display name follows original hf-cli frontmatter.",
