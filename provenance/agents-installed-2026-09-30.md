@@ -106,6 +106,18 @@ module-surface checks. Root verified the complete original receipts and exact
 released-target absence without tests or writes in the foreign workspace. Full
 coverage, dated-Change migration, activation and hosted delivery remain unaccepted.
 
+[The changed original alpha14 retained-package journey](agents-installed-2026-09-30.json#native_20261026_ETHOS_alpha14_retained_installed_package_snapshot_independent_acceptance)
+is independently accepted for its macOS ARM64 package-only upgrade, rollback and
+reactivation. Root verifies the complete 273,942,925-byte archive, 100,814,478-byte
+wheel, original report and 176 terminal timing spans. The three changed runtime
+bodies match signed `8c98ae3`; the captured source tree differs only in the later
+task completion update. The build-base commit label alone is not byte parity.
+The exact original test workspace is absent. Retained-state preservation is
+native-assertion qualified, not a fresh read of the removed fixture. Tasks
+`2.1`, `2.2`, `3.1` and `3.2` remain open: legacy identities, renewed authoring,
+review/archive and actual release/adopter/lifetime acceptance are not complete.
+Reuse this package-only result rather than repeat it.
+
 [The Cua release/source qualification](agents-installed-2026-09-30.json#native_20261026_Cua_original_release_contract_and_notice_preserving_source_gate)
 classifies the executable's 0.38.0 version as stable; the installer pin of 0.37.0 is not a
 downgrade instruction. The current complete Skill retains its MIT notice, which
@@ -125,7 +137,7 @@ admitted.
 | [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet Hermes/RepoWise; Root otherwise   | Complete selected changed-body GUI/model and onboarding gates through native controls. Reuse accepted tasks; preserve unproved advantage, freshness and triggering limits.                 |
 | [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                               |
 | [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Qualify the permitted original-host exact-service refresh, identify its holder, verify the 0.59 runtime and full connected recovery, then release old holders/recovery.                    |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Finish changed release/installed adoption, lifetime, interruption/recovery and exact retirement. Root observes foreign lanes; preserve all earlier migration and platform duties.          |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Finish native topic/Change migration and retained authoring, then release/installed adoption, lifetime/recovery and exact retirement. Root observes; preserve earlier duties.              |
 | [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Resolve permitted native continuation and evidence/resource custody, then qualify all six Repair2 duties and original-client recovery.                                                     |
 | [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Finish remaining admitted hooks, guests, services and recovery; keep Python 3.12, locks, models, credentials, accepted risks and intentional non-use.                                      |
 | [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.                     |
@@ -1891,6 +1903,14 @@ cache reset, healthy-daemon stop, REA enablement, unchanged trial or App restart
 is authorized by this summary.
 
 ### One native task-artifact completion contract
+
+The changed alpha14 package-only transition is now accepted in
+[its exact original scope](agents-installed-2026-09-30.json#native_20261026_ETHOS_alpha14_retained_installed_package_snapshot_independent_acceptance).
+The existing native writer next completes retained topic and Change identity
+migration (`2.1`/`2.2`), then public retained authoring and quality/archive
+(`3.1`/`3.2`). Publication, current installed adopters, interruption and live
+uninstall remain unproved. The dated predecessor slices below remain history;
+they do not require another unchanged test or installation run.
 
 [Original retained-state lifecycle acceptance](agents-installed-2026-09-30.json#native_20261025_ETHOS_retained_dirty_fixture_original_lifecycle_and_exact_evidence_binding_acceptance)
 qualifies a real distinct predecessor/successor package transition in the original

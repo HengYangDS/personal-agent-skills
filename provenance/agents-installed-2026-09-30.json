@@ -1,4 +1,181 @@
 {
+  "native_20261026_ETHOS_alpha14_retained_installed_package_snapshot_independent_acceptance": {
+    "observed_at_utc": "2026-10-25T21:05:31.913771+00:00",
+    "kind": "Independent read-only acceptance of the original macOS ARM64 package-only retained upgrade, rollback and reactivation; no foreign tests or installation replay",
+    "issuer": {
+      "thread_id": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+      "completed_turn": "01a17482-0fcc-7641-99eb-1291e753f06a",
+      "local_signed_source_commit": "8c98ae367dd3d414292ad53654e2fd27b6cc89ca",
+      "local_signature": "G"
+    },
+    "source_binding": {
+      "report_build_base_commit": "dbeb9620ff44150c751670aecafde1455f615255",
+      "actual_build_tree": "cec5d6c6c538b7d06fb782c3151c257c5604cb39",
+      "signed_source_tree": "730b7cbbf1af27ffc90e5b1a171f31cd04a5274a",
+      "complete_tree_delta_to_signed_source": [
+        "openspec/changes/retained-adopter-migration/tasks.md"
+      ],
+      "qualification": "The report records its pre-commit base and captured candidate tree separately. All three changed runtime bodies in the real wheel equal the signed repair and differ from the base. The only captured-tree/signed-tree delta is the task completion update; do not infer package bytes from the base-commit label.",
+      "runtime_source_parity": [
+        {
+          "path": "src/ethos/adapters/repo/hook/activation.py",
+          "sha256": "d16a23cd8d05846b6a30752b6ea363da3104d25703c3008050550da9a6070db3"
+        },
+        {
+          "path": "src/ethos/adapters/repo/runtime/authority.py",
+          "sha256": "4470aa5b3e0d637fae32232b5499539adb8c6d4ad3a947363c6f14bf29b4a413"
+        },
+        {
+          "path": "src/ethos/adapters/repo/runtime/materialization/effect.py",
+          "sha256": "8e44fd450728c6ee70297450e1566c0967be2424a2f0ddfe3c673b9f8d88dde9"
+        }
+      ]
+    },
+    "original_native_command": "uv run --frozen --offline python -m nox -s install_smoke",
+    "qualification": {
+      "cross_repository_activation": "passed",
+      "fresh_installation": "passed",
+      "interruption_recovery": "not_qualified",
+      "live_consumer_safe_uninstall": "not_qualified",
+      "retained_state_upgrade": "passed"
+    },
+    "four_stages": {
+      "predecessor": {
+        "runtime_digest": "87c331e0352bc4cca1f8fc6fee4b55d4d68ff913f11fa090a306b6f91fe97064",
+        "source_commit": "30c30e2b25df1fb734ecf2d036eb3faca8633b6b",
+        "source_tree": "931050195e02f9493d19193c2e156a1d7b0bce77",
+        "state": "passed",
+        "wheel_sha256": "091c34717f560d25fee8f249cf2d062fe72c47bd22f3a78198ff08245bb1e97b"
+      },
+      "successor": {
+        "runtime_digest": "d348dd09880b996162523baf8418c1ac4e0f9fd3cad6c28f5b0ecf2f5d417958",
+        "source_commit": "dbeb9620ff44150c751670aecafde1455f615255",
+        "source_tree": "cec5d6c6c538b7d06fb782c3151c257c5604cb39",
+        "state": "passed",
+        "wheel_sha256": "1f73bced9188a81f76b8a8232ef8e4785b935323107b68b1998a7d9930abcdb7"
+      },
+      "rollback": {
+        "runtime_digest": "87c331e0352bc4cca1f8fc6fee4b55d4d68ff913f11fa090a306b6f91fe97064",
+        "source_commit": "30c30e2b25df1fb734ecf2d036eb3faca8633b6b",
+        "source_tree": "931050195e02f9493d19193c2e156a1d7b0bce77",
+        "state": "passed",
+        "wheel_sha256": "091c34717f560d25fee8f249cf2d062fe72c47bd22f3a78198ff08245bb1e97b"
+      },
+      "reactivated": {
+        "runtime_digest": "d348dd09880b996162523baf8418c1ac4e0f9fd3cad6c28f5b0ecf2f5d417958",
+        "source_commit": "dbeb9620ff44150c751670aecafde1455f615255",
+        "source_tree": "cec5d6c6c538b7d06fb782c3151c257c5604cb39",
+        "state": "passed",
+        "wheel_sha256": "1f73bced9188a81f76b8a8232ef8e4785b935323107b68b1998a7d9930abcdb7"
+      }
+    },
+    "native_retained_state_assertions": {
+      "configuration_preserved": true,
+      "file_modes_preserved": true,
+      "index_preserved": true,
+      "lease_count": 1,
+      "lease_rows_preserved": true,
+      "linked_worktrees_preserved": true,
+      "state_schema_preserved": true,
+      "user_files_preserved": true
+    },
+    "original_events": {
+      "records": 353,
+      "terminal_spans": 176,
+      "states": {
+        "completed": 176
+      },
+      "header": {
+        "schema_version": 1,
+        "kind": "package_acceptance_events",
+        "head": "dbeb9620ff44150c751670aecafde1455f615255",
+        "wheel_sha256": "1f73bced9188a81f76b8a8232ef8e4785b935323107b68b1998a7d9930abcdb7",
+        "claim": "execution_timing_only",
+        "duration_semantics": "inclusive_nested_non_additive"
+      },
+      "qualification": "Original timing spans are terminal; semantic acceptance comes from the complete native report and its inspected assertion owner, not timings."
+    },
+    "artifact": {
+      "path": "/Users/yheng/projects/ethos-worktrees/20261024-retained-runtime-upgrade/build/artifacts/native/d348dd09880b996162523baf8418c1ac4e0f9fd3cad6c28f5b0ecf2f5d417958/ethos-0.2.0a14.dev0+gdbeb9620ff44150c751670aecafde1455f615255.tcec5d6c6c538b7d06fb782c3151c257c5604cb39.tar.gz",
+      "bytes": 273942925,
+      "sha256": "9807f27d685604312cabe061cc7d35960914a670f66aaed2eeac3788f789dc01",
+      "complete_body_equal": true,
+      "retained": true,
+      "runtime_digest": "d348dd09880b996162523baf8418c1ac4e0f9fd3cad6c28f5b0ecf2f5d417958",
+      "wheel_bytes": 100814478,
+      "wheel_sha256": "1f73bced9188a81f76b8a8232ef8e4785b935323107b68b1998a7d9930abcdb7",
+      "complete_wheel_body_equal": true,
+      "manifest_member": "ethos/runtime/d348dd09880b996162523baf8418c1ac4e0f9fd3cad6c28f5b0ecf2f5d417958/manifest.json",
+      "manifest_bytes": 2166127,
+      "manifest_sha256": "c13ca5c38d87d63aeb28a864e2b02e610582309e7ce35a9443a727ee081e9f12"
+    },
+    "semantic_source_read": "The signed four-path diff preserves manifest and repository scope checks, separates the invoking coordinator from the explicitly selected runtime, removes one redundant activation and reuses native rollback_supply. Root read the complete diff and native retained-upgrade task contract; it did not execute the code.",
+    "issuer_qualified_only": [
+      "88 regression passes and Ruff/ty/OpenSpec execution; complete new gate originals not independently consumed",
+      "Retained fixture bytes/index/Lease/linked-worktree preservation assertions; the removed fixture cannot be freshly reread",
+      "Protected host state, current installed consumers and all unselected sources"
+    ],
+    "exact_cleanup": {
+      "path": "/Users/yheng/projects/ethos-worktrees/20261024-retained-runtime-upgrade/build/runtime/work/local-install-smoke",
+      "current_absence_independently_verified": true,
+      "foreign_cleanup_by_Root": false
+    },
+    "remaining_native_tasks": [
+      "retained-adopter-migration 2.1: owned-topic migration",
+      "retained-adopter-migration 2.2: OpenSpec Change identity migration",
+      "retained-adopter-migration 3.1: public retained authoring with legacy identities",
+      "retained-adopter-migration 3.2: focused quality/review, strict validation and archive simulation"
+    ],
+    "unproved": [
+      "Protected-branch integration and hosted release of this repair",
+      "Actual current installed/adopted consumer transition",
+      "Legacy topic/Change identity migration and renewed authoring",
+      "Interruption recovery and live-consumer safe uninstall",
+      "Full runtime-file semantic manifest validation by Root",
+      "Cross-platform or full-source coverage",
+      "Natural Skill triggering or model benefit"
+    ],
+    "native_supply_custody": {
+      "owner": "Existing retained-adopter-migration native runtime holder 019f4fbf-b0b7-7e22-85ea-9c546512972e",
+      "consumer": "Changed successor release/adopter and retained-state recovery qualification",
+      "review_date": "2026-10-27",
+      "release_condition": "The existing native owner preserves complete original supply and required failures through exact successor/adopter qualification; no date-based deletion or release by Root.",
+      "qualification": "Current complete retained archive is observed in native custody; its remote publication and future retention are not independently certified."
+    },
+    "complete_prior_action": {
+      "signed_commit": "782a7c440ccad432b4c683f3ca5eab912cb95bde",
+      "git_path": "provenance/agents-installed-2026-09-30.json",
+      "json_pointer": "/next_actions/4",
+      "utf8_sha256": "36f82949e3a075d41a1a2c210ca05795ae041b1a472355ed5aef785c9194709a"
+    },
+    "effects": {
+      "Root_foreign_source_tests_install_cleanup": false,
+      "models_credentials_locks_services_sessions_changed": false,
+      "whole_goal_complete": false
+    },
+    "complete_public_originals": {
+      "path": "provenance/skill-stack-doctor/native-ethos-alpha14-retained-package-20261026.zip",
+      "bytes": 15730,
+      "sha256": "89734649e21c37dc872a7de343a7e06c39c42256e4c83f75dbf9da53440c3410",
+      "mode": "0644",
+      "members": [
+        {
+          "name": "smoke.json",
+          "bytes": 24494,
+          "sha256": "ed0a534f5468a512a89a7628d56e9c506200ac676c3d6c4118baf426a7ec94c9",
+          "mode": "0644"
+        },
+        {
+          "name": "smoke.events.jsonl",
+          "bytes": 88478,
+          "sha256": "373f92bbf15606008190d49d950bb32c547cf82e41baf2dc3e77a45c9b1a4986",
+          "mode": "0644"
+        }
+      ],
+      "all_complete_member_bodies_equal": true,
+      "scope": "Only the original public package-test report and timing events. No source checkout, runtime binary, credentials, private store or user conversation is published."
+    }
+  },
   "native_20261026_Hermes_original_Desktop_renderer_recovery_and_reset_boundary": {
     "at_utc": "2026-10-25T20:24:03.076952+00:00",
     "original_observed_at_utc": "2026-10-25T20:19:56.477649+00:00",
@@ -1731,7 +1908,7 @@
     "Useful native tasks and triggering | Fleet Hermes/RepoWise; Root otherwise | Reuse the accepted complete Hermes/Root/Wiki essay and Agent-Reach connected dispatcher transaction at /native_20261026_Agent_Reach_connected_lifecycle_independent_acceptance. The latter submitted no model prompt and does not qualify natural triggering or retained-history recovery. Reuse the captured-renderer/reset-boundary correction at /native_20261026_Hermes_original_Desktop_renderer_recovery_and_reset_boundary. The original screen now renders the OMH4.0.2 global panel but has no focused session. The existing human reset-intent clarification must determine eligible original conversation selection before any warm-use/history action; do not compress the empty reset child or restore historical state by assumption. Fleet next completes the selected changed-body GUI/model gates and remaining authenticated onboarding through supported native controls, without repeating unchanged accepted tasks or the refused long-history request. Preserve advantage, freshness and every earlier task duty. Complete predecessor: signed d1917326703a0cd762ca571ef98e137d31e6d16b, this path, /next_actions/1.",
     "Actual Manager/Hermes read/withdraw/refuse/restore | Root Manager; Fleet alone Hermes/Claude | Agent-Reach existing Gateway lifecycle is independently accepted at /native_20261026_Agent_Reach_connected_lifecycle_independent_acceptance: both full8097-byte dispatch bodies, exact withdrawal/reload/refusal/restoration, six source files and seven selections agree; the original group32435 is absent. Configuration restoration and unchanged runtime identity are issuer-qualified, not Root private-store reads. Original OMH core full-reader/source acceptance is now independently qualified at /native_20261026_OMH402_original_projection_complete_reader_independent_acceptance; it is a no-model original-reader slice, not warm GUI or full-state parity. Original managed-plugin source/current-byte and Hermes registration are now accepted at /native_20261026_OMH402_managed_plugin_official_wheel_and_original_registration_independent_acceptance; protected complete-state parity remains issuer-qualified. Reuse the captured-renderer/reset-boundary correction at /native_20261026_Hermes_original_Desktop_renderer_recovery_and_reset_boundary. The original screen now renders the OMH4.0.2 global panel but has no focused session. The existing human reset-intent clarification must determine eligible original conversation selection before any warm-use/history action; do not compress the empty reset child or restore historical state by assumption. Fleet next qualifies original warm plugin dispatch and downgrade/use recovery, other selected changed packages, actual GUI-loaded bodies and native retained-history/window recovery. No replay of the accepted transaction, refused primary request, new session or fixture substitution. Complete predecessor: signed d1917326703a0cd762ca571ef98e137d31e6d16b, this path, /next_actions/2.",
     "Complete MCP results, consent and lifecycle | Fleet RepoWise source/store; existing MCP and native host owners; Root accepts public originals | Reuse /native_20261026_RepoWise_authoritative_definition_and_retained_original_health_delivery: the authoritative 0.59 definition is delivered and the original stored-health read succeeds without recomputation, but the source/store-bound original runtime is still 0.58 (issuer-qualified). Reuse the captured-renderer/reset-boundary correction at /native_20261026_Hermes_original_Desktop_renderer_recovery_and_reset_boundary. The original screen now renders the OMH4.0.2 global panel but has no focused session. The existing human reset-intent clarification must determine eligible original conversation selection before any warm-use/history action; do not compress the empty reset child or restore historical state by assumption. Next qualify a permitted exact-service original-host refresh with its current-chat holder bound, then verify 0.59 image, complete useful read and connected withdrawal/refusal/restoration before releasing old holders/recovery. No repeated scans, idle-reconnect assumption, rejected GUI bypass, unknown-PID signals or global restart. Preserve source/template freshness, consent, GUI/catalog and earlier duties. Complete predecessor: signed c9efe0ab49b85a247e0f4b9b604add6e6087f934, this path, /next_actions/3.",
-    "One native task-artifact completion contract | Existing ETHOS release/adopter holders, retained-runtime owner019f4fbf-b0b7-7e22-85ea-9c546512972e, adopters and DDWG | Reuse accepted alpha13 source/hosted/ten-object publication. Reuse the separate seven-path local source-retirement receipt at /native_20261026_ETHOS_delegated_ELOC_source_retirement_and_terminal_receipt_acceptance: native ETHOS ELOC replaces the duplicate physical counter; fixed signed source delta, 89-test original XML and exact released-target absence are qualified. This does not qualify the active dated-Change migration, current installed state or hosted source-retirement delivery. The original a3d9f72d4 package-only dirty-fixture upgrade, rollback and reactivation are independently qualified at /native_20261025_ETHOS_retained_dirty_fixture_original_lifecycle_and_exact_evidence_binding_acceptance: complete retained archive/wheel/manifest identity and fixed-source native assertions agree; all178 original timing spans are terminal. Use the attempt-specific357-event original, not the overwritten333-event shared pointer. Full report has byte-exact custody here; complete events and273313977-byte supply remain with their native owner and release condition. This is not public-release adoption, current installed-state proof, interruption recovery or live-consumer safe uninstall. Existing holders next finish changed successor release/installed adopter/lifetime/recovery and exact retirement; Root observes only, with no tests, installs, tags, lanes or replay. Preserve general retained-topic migration, DR-0016, DDWG/tasks2.40/3.5 and every earlier platform/attestation/recovery duty. Complete predecessor: signed f0215a9af94c1b7ea13b47deed2604830e59862a, this path,/next_actions/4; no scheduler.",
+    "One native task-artifact completion contract | Existing ETHOS holders, retained-runtime owner019f4fbf-b0b7-7e22-85ea-9c546512972e, adopters and DDWG | Reuse alpha13 publication, the seven-path ELOC retirement and the prior a3d9f72d4 package fixture. The changed original alpha14 package-only upgrade/rollback/reactivation is independently accepted at /native_20261026_ETHOS_alpha14_retained_installed_package_snapshot_independent_acceptance: complete report/events,273942925-byte archive and100814478-byte wheel agree; the real changed runtime bodies match signed8c98ae3. This is not published/current installed-adopter or legacy-identity authoring acceptance. The existing native writer next completes retained-adopter-migration2.1/2.2, then3.1/3.2 through the original owners, followed by exact release/installed-consumer/lifetime/recovery and retirement. Do not rerun the accepted package-only journey. Root observes only, with no foreign tests, installs, tags, lanes or cleanup. Preserve general retained-topic migration,DR-0016,DDWG/tasks2.40/3.5, source coverage and every earlier platform/attestation/recovery duty. Complete predecessor: signed782a7c440ccad432b4c683f3ca5eab912cb95bde,this path,/next_actions/4; no scheduler.",
     "Active-work retrospective and MEMORY closure | Existing MEMORY owner | Reuse the accepted History UI and transition release; retain all six Repair2 duties, strict synthesis/history admission and original-client recovery. The current native owner turn is failed/systemError after a platform safety rejection, recorded at /native_20261026_MEMORY_owner_turn_failure_preserved_runtime_boundary; this does not prove a deployed service failure. Its reported real transport/database-disconnection race remains issuer-qualified and unaccepted; no partial guard is promoted. The existing owner next resolves a permitted continuation and exact test-resource/evidence custody before equivalent native repair acceptance. Do not retry the unchanged rejected request, reroute to evade it, restart services, release protection or recreate old recovery. Review at about 60 active minutes and before closeout without a scheduler. Complete predecessor: signed 4564ba19e44517cfc7af1238b51a360b5f94c321, this path, /next_actions/5.",
     "Latest-stable maintenance | Root/native installation owners; Fleet warm consumers | Reuse accepted btop1.4.8 and yt-dlp2026.10.21_1/Brotli1.2.1, native old-keg release and preserved Python cache boundaries. Cua stable/nightly and installer-version authority is now qualified at /native_20261026_Cua_original_release_contract_and_notice_preserving_source_gate; native latest0.37 is the published installer pin, while current0.38 has the stable version shape. Do not downgrade, alter the channel, promote a notice-less package or add automatic agent links. The requested full-Skill replacement decision is separate from executable lifecycle. Reuse original OMH4.0.2 managed-plugin wheel/current-byte and native registration acceptance at /native_20261026_OMH402_managed_plugin_official_wheel_and_original_registration_independent_acceptance; the remaining plugin duty is warm dispatch and downgrade/use recovery, not installation replay. Existing owners finish remaining frozen hooks/guest/service/recovery duties without release chasing, changing Python3.12, locks, models, credentials, accepted risk or intentional non-use. Complete predecessor: signed6b3220f93d857f4f7f0ae0c5da544681d6f2cd81, this path, /next_actions/6.",
     "Exact local and remote closeout | Root and each changed native owner | Reuse accepted source/store and lifecycle receipts and /native_20261026_existing_historical_capture_reference_closeout. Root preserves full immutable originals and closes only manifest-qualified disposable resources; large required evidence is not garbage. Existing MCP/source owners retain connected-recovery and source/template duties. The MEMORY repair turn's safety failure is not authority to delete/restart deployed state or promote a partial guard. Progress stays in the two existing files; no new ledger, service or controller. Warm Skills, full source/history/template, six MEMORY Repair2, adopter and supplier duties remain incomplete. Complete predecessor: signed f6d80cc29d7516febe03ab2f9ffb0c9f462157fd, this path, /next_actions/7. The original25702-row housekeeping manifest now resolves through immutable Git at /native_20261026_manifest_reference_closeout_and_Cua_channel_boundary; complete reconstruction and unchanged acceptance fields passed. Preserve this custody and use only changed owner deliveries, not another cleanup replay."
