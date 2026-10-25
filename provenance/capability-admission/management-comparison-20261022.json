@@ -1347,6 +1347,42 @@
       "previous_goal_turn": "no progress: revalidated/restated completed cutover; no new authoritative state or next action",
       "current_change": "Changed current publisher contract removes incorrect unsupported-consumer claim and binds next GUI/recovery gate to schema23 instead of old schema21 assumption.",
       "whole_goal_complete": false
+    },
+    "startup_preflight_20261025": {
+      "at_utc": "2026-10-25T12:03:30.949841+00:00",
+      "scope": "Read-only official startup and original CUA launch boundary, not GUI or isolated runtime qualification.",
+      "complete_fixed_sources": [
+        {
+          "path": "src-tauri/src/app_store.rs",
+          "declared_git_blob": "a1333c9004b13c4e3d48c69b11138711fa943c39",
+          "bytes": 4253,
+          "sha256": "9e6424064410b3720a05bbd3c5aa8a97980810577181a05486f1413f2dbcfe6e"
+        },
+        {
+          "path": "src-tauri/src/lib.rs",
+          "declared_git_blob": "9645507f9e277c22b8d3838442182bd813fd1f82",
+          "bytes": 117470,
+          "sha256": "8826c81352bc89cce2c96676bf5a255013308620054816ac8b31aba5c215a813"
+        },
+        {
+          "path": "src-tauri/src/settings.rs",
+          "declared_git_blob": "f9a6a46e851dbb17d6cd0528dbc65b522b9b0722",
+          "bytes": 69735,
+          "sha256": "c2860403dd50102bf5b8e1d9755ebb7916a8bfb33f34c8cbe10c5dcbb79548a4"
+        },
+        {
+          "path": "src-tauri/tauri.conf.json",
+          "declared_git_blob": "b54608c0b38c43b173e67a1424b507a412aa555c",
+          "bytes": 1954,
+          "sha256": "ac0042b477a60cdff9578f56a6ba69433eb1aa3797adba77ad269992ad5016a1"
+        }
+      ],
+      "native_non_secret_path_carrier": "Existing /Users/yheng/Library/Application Support/com.ccswitch.desktop/app_paths.json is an empty object, no override, mode0644. No private database/configuration/credential store read.",
+      "observed_source_startup_effects": "app-store override loads before database/logging; startup imports provider/MCP/prompt configs. lib.rs1350-1403 also schedules Gemini common-config scrub, original mode-controller startup, legacy agy launcher/shell migration and maintenance. A separate DB path alone does not establish protected Agent/shell/session isolation.",
+      "supported_UI_launch_boundary": "Original current CUA getApp/launch_app has no declared per-launch environment option. Original CC_SWITCH_TEST_HOME source capability remains present, but no complete admitted CUA launch/store/profile isolation has been demonstrated. No shell/UI bypass, production launch, second instance, permission change or copied credentials.",
+      "visibility_source": "silent_startup keeps the original hidden window; otherwise the macOS branch calls show, while the set_focus workaround is Linux-only. This is not actual quiet/background GUI acceptance.",
+      "decision": "Do not blindly launch/import/resync production to get a screenshot. Keep the original current operating owners; reopen only for a supported bounded launch that accounts for all relevant paths and startup effects. Existing GUI/catalog/recovery duties remain incomplete.",
+      "housekeeping": "No App launch, native carrier edit, temporary profile/store, vendor checkout, patch or foreground action; exact-name pgrep cc-switch returns1."
     }
   }
 }

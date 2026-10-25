@@ -1,0 +1,542 @@
+{
+  "at_utc": "2026-10-25T12:01:10.136652+00:00",
+  "scope": "Two existing native Homebrew packages; installed complete-source readback, exact Python advisory delta, native CLI task and original btop Formula test. No GUI, model, cookie, login, project-runtime or warm Agent claim.",
+  "native_owner": "Existing official Homebrew core bottles; brew upgrade btop yt-dlp installed no added native dependency and used existing dependency versions; old installation receipts can describe earlier versions.",
+  "baseline": [
+    {
+      "name": "btop",
+      "version": "1.4.7"
+    },
+    {
+      "name": "yt-dlp",
+      "version": "2026.10.21",
+      "brotli": "1.2.0"
+    }
+  ],
+  "installed": [
+    {
+      "name": "btop",
+      "version": "1.4.8"
+    },
+    {
+      "name": "yt-dlp",
+      "version": "2026.10.21_1",
+      "publisher_version": "2026.10.21",
+      "brotli": "1.2.1"
+    }
+  ],
+  "official_bottles": [
+    {
+      "name": "btop",
+      "native_cache": "/Users/yheng/Library/Caches/Homebrew/downloads/62c178251524be37a2ee8073eb3d4eb56f8650d50230a0b926ceca7ba7ef4c1a--btop--1.4.8.arm64_golden_gate.bottle.tar.gz",
+      "sha256": "8414523e63c686c1e33e8ccaf225e64e49b98e7c93a36f00ae385b630853227b",
+      "bytes": 540708,
+      "members": 69
+    },
+    {
+      "name": "yt-dlp",
+      "native_cache": "/Users/yheng/Library/Caches/Homebrew/downloads/1f56bc08b31f92d10fb0f4e890fb5ebcd1a3f2b4e8d6272b3ed2063f2d375668--yt-dlp--2026.10.21_1.arm64_golden_gate.bottle.tar.gz",
+      "sha256": "eac4270f1c4f8cef92f89d02bc97437ee7dde7f0d3b8dc303830effbdb82883e",
+      "bytes": 8177009,
+      "members": 1850
+    }
+  ],
+  "qualification": {
+    "native_dry_run": "Exactly btop1.4.7->1.4.8 and yt-dlp2026.10.21->2026.10.21_1; no added runtime Homebrew dependency",
+    "exact_Python_package_metadata": [
+      {
+        "name": "brotli",
+        "version": "1.2.1",
+        "vulnerability_ids": []
+      },
+      {
+        "name": "charset-normalizer",
+        "version": "3.5.2",
+        "vulnerability_ids": []
+      },
+      {
+        "name": "curl_cffi",
+        "version": "0.16.3",
+        "vulnerability_ids": []
+      },
+      {
+        "name": "idna",
+        "version": "3.20",
+        "vulnerability_ids": []
+      },
+      {
+        "name": "mutagen",
+        "version": "1.48.1",
+        "vulnerability_ids": []
+      },
+      {
+        "name": "pycryptodomex",
+        "version": "3.24.1",
+        "vulnerability_ids": []
+      },
+      {
+        "name": "requests",
+        "version": "2.34.2",
+        "vulnerability_ids": []
+      },
+      {
+        "name": "urllib3",
+        "version": "2.8.0",
+        "vulnerability_ids": []
+      },
+      {
+        "name": "websockets",
+        "version": "17.3",
+        "vulnerability_ids": []
+      },
+      {
+        "name": "yt-dlp",
+        "version": "2026.10.21",
+        "vulnerability_ids": []
+      },
+      {
+        "name": "yt-dlp-ejs",
+        "version": "0.8.0",
+        "vulnerability_ids": []
+      },
+      {
+        "name": "brotli",
+        "version": "1.2.0",
+        "vulnerability_ids": [
+          "GHSA-9v8h-qqgm-4m35",
+          "PYSEC-2026-4322"
+        ]
+      }
+    ],
+    "component_delta": "Same11 bundled Python package identities; only Brotli1.2.0->1.2.1 changes. Existing native Python3.15.1 is reused; Python3.12.15 remains unchanged.",
+    "security_gain": {
+      "advisory": "https://osv.dev/vulnerability/GHSA-9v8h-qqgm-4m35",
+      "CVE": "CVE-2026-111497",
+      "effect": "Brotli decoder out-of-bounds write; original1.2.0 matches, fixed1.2.1 has no matching OSV record. Two original IDs are aliases of one finding, not two independent vulnerabilities."
+    },
+    "original_Grype": "Version0.121.0; databasev6.1.10 built2026-10-24T17:45:29Z. Four original Homebrew SBOM scans exit0 with zero matches.",
+    "scanner_limit": "Both candidate Homebrew SBOMs list only one main package. Their zero Grype matches do not cover bundled Python dependencies. Exact native METADATA->OSV query covers all11 Python packages. btop has no runtime Homebrew dependency and no published publisher advisories; full compiled/embedded exploitability is not proved.",
+    "refused_preflight": "A generic archive-containment preflight refused the original Homebrew Python link to ../../../../../opt/python@3.15. Nothing was extracted or launched. Recovery used complete regular native SBOM and METADATA reads directly from the verified bottle, not a relaxed boundary or patched package."
+  },
+  "native_upgrade": {
+    "exit": 0,
+    "seconds": 2.76,
+    "complete_original": "archive:native-upgrade.log"
+  },
+  "complete_installed_readback": {
+    "btop": {
+      "complete_non_directory_entries": 53,
+      "full_candidate_inventory_preserved": true,
+      "only_extra": "INSTALL_RECEIPT.json",
+      "regular_modes_match": true,
+      "literal_links_match": true,
+      "native_symlink_mode_difference": null,
+      "transformations": [
+        {
+          "path": "sbom.spdx.json",
+          "effect": "Native creationInfo, compiler/bottle/dependency installation records; complete original source packages/files/relationships remain exact",
+          "original_source_package_count": 1,
+          "native_package_count": 3,
+          "native_bytes": 3003,
+          "native_sha256": "845392ccfacda6fb739f9eef2af9dc60d9a959c0a731e08cf1563ac89e351abd"
+        }
+      ],
+      "receipt": {
+        "homebrew_version": "7.0.10-104-gc5b9f65",
+        "used_options": [],
+        "unused_options": [],
+        "built_as_bottle": true,
+        "poured_from_bottle": true,
+        "loaded_from_api": true,
+        "loaded_from_internal_api": true,
+        "installed_on_request": true,
+        "changed_files": [],
+        "linkage_files": [],
+        "binary_relocation_files": [],
+        "time": 1792929437,
+        "source_modified_time": 1792915322,
+        "compiler": "clang",
+        "aliases": [],
+        "runtime_dependencies": [],
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "1.4.8",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/yheng/Library/Caches/Homebrew/api/internal/packages.arm64_golden_gate.jws.json",
+          "tap_git_head": "a4bd2b23ab503a34583ad1b4c40185d833f74b6b",
+          "tap": "homebrew/core"
+        },
+        "arch": "arm64",
+        "built_on": {
+          "os": "Macintosh",
+          "os_version": "macOS 27.0",
+          "cpu_family": "dunno",
+          "xcode": "27.0",
+          "clt": "27.0.0.0.1788430756",
+          "preferred_perl": "5.34"
+        }
+      }
+    },
+    "yt-dlp": {
+      "complete_non_directory_entries": 1736,
+      "full_candidate_inventory_preserved": true,
+      "only_extra": "INSTALL_RECEIPT.json",
+      "regular_modes_match": true,
+      "literal_links_match": true,
+      "native_symlink_mode_difference": "Five yt-dlp symlinks have755 versus777 archived mode; original native pour, regular modes unchanged",
+      "transformations": [
+        {
+          "path": "libexec/bin/curl-cffi",
+          "effect": "Exact original Homebrew prefix/Cellar token replacement",
+          "native_sha256": "a84ba71c0cdabc0f817f31b8a67c245d7fa1dd7e96abca041d7d1ad1a127766b"
+        },
+        {
+          "path": "libexec/bin/idna",
+          "effect": "Exact original Homebrew prefix/Cellar token replacement",
+          "native_sha256": "5dd1b553b9fdffc933de0c51f757d9dc2f06b038feccb6a7c7a4a91c5e4c9451"
+        },
+        {
+          "path": "libexec/bin/mid3cp",
+          "effect": "Exact original Homebrew prefix/Cellar token replacement",
+          "native_sha256": "e11a350b4c3b7fb620795dc709637dda22a12b33be21b84e45f1b1b2d8fdad4c"
+        },
+        {
+          "path": "libexec/bin/mid3iconv",
+          "effect": "Exact original Homebrew prefix/Cellar token replacement",
+          "native_sha256": "ae947d9a8832b83d0bee60d3b14135a194844fe0e0b3aa2327fd7b312ab2e184"
+        },
+        {
+          "path": "libexec/bin/mid3v2",
+          "effect": "Exact original Homebrew prefix/Cellar token replacement",
+          "native_sha256": "1269f0a43069c2e4280105a4b9b2e051c6dfc70bb2d038808676624bde7cfa86"
+        },
+        {
+          "path": "libexec/bin/moggsplit",
+          "effect": "Exact original Homebrew prefix/Cellar token replacement",
+          "native_sha256": "9f59c733d1fba7a3eeaeda51089508cb207d2cceac2b07d7f8e586c8da12fd5d"
+        },
+        {
+          "path": "libexec/bin/mutagen-inspect",
+          "effect": "Exact original Homebrew prefix/Cellar token replacement",
+          "native_sha256": "3fe4c72cbbfef8fa271c0bab449834d06cdbb001595e2a2e43accf82d4a8c579"
+        },
+        {
+          "path": "libexec/bin/mutagen-pony",
+          "effect": "Exact original Homebrew prefix/Cellar token replacement",
+          "native_sha256": "2b4abddc2c4e85aec420937615303d44e0dc96388c1885b8c2a55e4cbb98873c"
+        },
+        {
+          "path": "libexec/bin/normalizer",
+          "effect": "Exact original Homebrew prefix/Cellar token replacement",
+          "native_sha256": "88e2ae399e23995fa4c06d8245090689d4af9877870ea1394a4f615dedaf47e0"
+        },
+        {
+          "path": "libexec/bin/websockets",
+          "effect": "Exact original Homebrew prefix/Cellar token replacement",
+          "native_sha256": "f48b2aa79c1bec04f558063f83e2f014afe114220f4b15594635b46d8467f73e"
+        },
+        {
+          "path": "libexec/bin/yt-dlp",
+          "effect": "Exact original Homebrew prefix/Cellar token replacement",
+          "native_sha256": "27f7782b4125aba5043de741ca303cd6b9957edfdc2190ca7d391ef5935a4a82"
+        },
+        {
+          "path": "libexec/lib/python3.15/site-packages/homebrew_deps.pth",
+          "effect": "Exact original Homebrew prefix/Cellar token replacement",
+          "native_sha256": "96453f07ec13c69d3119cfed92ebfed881e409a1c7251bb8ab57af647492fd85"
+        },
+        {
+          "path": "libexec/pyvenv.cfg",
+          "effect": "Exact original Homebrew prefix/Cellar token replacement",
+          "native_sha256": "bf07ebaadc2f935a2c22207a94c4a6168b59d92e55179b193f6474b0675c4b7a"
+        },
+        {
+          "path": "sbom.spdx.json",
+          "effect": "Native creationInfo, compiler/bottle/dependency installation records; complete original source packages/files/relationships remain exact",
+          "original_source_package_count": 1,
+          "native_package_count": 22,
+          "native_bytes": 23111,
+          "native_sha256": "26bb56444bf62d658c8eebab891479b715c578f06910d0cca3a33fc225efa8df"
+        }
+      ],
+      "receipt": {
+        "homebrew_version": "7.0.10-104-gc5b9f65",
+        "used_options": [],
+        "unused_options": [],
+        "built_as_bottle": true,
+        "poured_from_bottle": true,
+        "loaded_from_api": true,
+        "loaded_from_internal_api": true,
+        "installed_on_request": true,
+        "changed_files": [
+          "libexec/bin/curl-cffi",
+          "libexec/bin/idna",
+          "libexec/bin/mid3cp",
+          "libexec/bin/mid3iconv",
+          "libexec/bin/mid3v2",
+          "libexec/bin/moggsplit",
+          "libexec/bin/mutagen-inspect",
+          "libexec/bin/mutagen-pony",
+          "libexec/bin/normalizer",
+          "libexec/bin/websockets",
+          "libexec/bin/yt-dlp",
+          "libexec/lib/python3.15/site-packages/homebrew_deps.pth",
+          "libexec/pyvenv.cfg"
+        ],
+        "linkage_files": [],
+        "binary_relocation_files": [],
+        "time": 1792929437,
+        "source_modified_time": 1792619695,
+        "compiler": "clang",
+        "aliases": [],
+        "runtime_dependencies": [
+          {
+            "full_name": "ca-certificates",
+            "version": "2026-10-20",
+            "revision": 0,
+            "bottle_rebuild": 0,
+            "pkg_version": "2026-10-20",
+            "declared_directly": false,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "certifi",
+            "version": "2026.10.23",
+            "revision": 0,
+            "bottle_rebuild": 0,
+            "pkg_version": "2026.10.23",
+            "declared_directly": true,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "pycparser",
+            "version": "3.12",
+            "revision": 0,
+            "bottle_rebuild": 0,
+            "pkg_version": "3.12",
+            "declared_directly": true,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "cffi",
+            "version": "2.1.1",
+            "revision": 1,
+            "bottle_rebuild": 0,
+            "pkg_version": "2.1.1_1",
+            "declared_directly": true,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "jpeg-turbo",
+            "version": "3.2.0",
+            "revision": 0,
+            "bottle_rebuild": 1,
+            "pkg_version": "3.2.0",
+            "declared_directly": false,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "giflib",
+            "version": "6.1.3",
+            "revision": 0,
+            "bottle_rebuild": 1,
+            "pkg_version": "6.1.3",
+            "declared_directly": false,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "libpng",
+            "version": "1.6.59",
+            "revision": 0,
+            "bottle_rebuild": 0,
+            "pkg_version": "1.6.59",
+            "declared_directly": false,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "webp",
+            "version": "1.6.0",
+            "revision": 0,
+            "bottle_rebuild": 1,
+            "pkg_version": "1.6.0",
+            "declared_directly": false,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "xz",
+            "version": "5.8.4",
+            "revision": 0,
+            "bottle_rebuild": 0,
+            "pkg_version": "5.8.4",
+            "declared_directly": false,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "lz4",
+            "version": "1.10.0",
+            "revision": 0,
+            "bottle_rebuild": 3,
+            "pkg_version": "1.10.0",
+            "declared_directly": false
+          },
+          {
+            "full_name": "zstd",
+            "version": "1.5.7",
+            "revision": 1,
+            "bottle_rebuild": 0,
+            "pkg_version": "1.5.7_1",
+            "declared_directly": false,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "libtiff",
+            "version": "4.7.2",
+            "revision": 0,
+            "bottle_rebuild": 2,
+            "pkg_version": "4.7.2",
+            "declared_directly": false,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "little-cms2",
+            "version": "2.19.1",
+            "revision": 0,
+            "bottle_rebuild": 1,
+            "pkg_version": "2.19.1",
+            "declared_directly": false,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "readline",
+            "version": "8.3.6",
+            "revision": 0,
+            "bottle_rebuild": 0,
+            "pkg_version": "8.3.6",
+            "declared_directly": false,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "sqlite",
+            "version": "3.54.1",
+            "revision": 0,
+            "bottle_rebuild": 0,
+            "pkg_version": "3.54.1",
+            "declared_directly": false,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "deno",
+            "version": "2.9.8",
+            "revision": 0,
+            "bottle_rebuild": 0,
+            "pkg_version": "2.9.8",
+            "declared_directly": true,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "mpdecimal",
+            "version": "4.0.1",
+            "revision": 0,
+            "bottle_rebuild": 1,
+            "pkg_version": "4.0.1",
+            "declared_directly": false,
+            "compatibility_version": 1
+          },
+          {
+            "full_name": "openssl@4",
+            "version": "4.1.0",
+            "revision": 0,
+            "bottle_rebuild": 0,
+            "pkg_version": "4.1.0",
+            "declared_directly": false
+          },
+          {
+            "full_name": "python@3.15",
+            "version": "3.15.1",
+            "revision": 0,
+            "bottle_rebuild": 0,
+            "pkg_version": "3.15.1",
+            "declared_directly": true
+          }
+        ],
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "2026.10.21",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/yheng/Library/Caches/Homebrew/api/internal/packages.arm64_golden_gate.jws.json",
+          "tap_git_head": "a4bd2b23ab503a34583ad1b4c40185d833f74b6b",
+          "tap": "homebrew/core"
+        },
+        "arch": "arm64",
+        "built_on": {
+          "os": "Macintosh",
+          "os_version": "macOS 27.0",
+          "cpu_family": "dunno",
+          "xcode": "27.0",
+          "clt": "27.0.0.0.1788430756",
+          "preferred_perl": "5.34"
+        }
+      }
+    },
+    "old_preimages": "69 btop and2158 yt-dlp entries, exact complete bytes, modes and link literals remain unchanged in retained native old kegs; full per-entry manifests in the archive."
+  },
+  "useful_acceptance": {
+    "public_media_task": {
+      "effect": "Original installed yt-dlp performs one real HTTP download of the frozen official Homebrew GIF fixture. All35 bytes equal independently decoded GitHub source; this is the original Formula media fixture, not a broad video-channel or Skill/model-triggering benchmark.",
+      "source": {
+        "commit": "c5b9f65d0b679d719545df334e8d433a5b6ded3f",
+        "path": "Library/Homebrew/test/support/fixtures/test.gif",
+        "URL": "https://raw.githubusercontent.com/Homebrew/brew/c5b9f65d0b679d719545df334e8d433a5b6ded3f/Library/Homebrew/test/support/fixtures/test.gif",
+        "declared_git_blob": "5f28612cbd4834a5993ce7fbee110d8feab1adbe",
+        "bytes": 35,
+        "sha256": "842a9c9028965c18a597ee6bb8116083bce4b8a65d16cd71f5b13c10124248c2"
+      },
+      "complete_original": "archive:native-media-task.log",
+      "warnings": "Native generic extractor emits its two expected direct-link fallback warnings; exit0 and full bytes verified."
+    },
+    "Brotli": "Installed native libexec Python loads1.2.1 from the new keg; original compress/decompress roundtrip preserves3900 bytes. This does not test malicious exploit payloads.",
+    "btop": "Original brew test btop passes, exit0, using its isolated native PTY/config fixture. Exact-name pgrep finds neither btop nor yt-dlp after the bounded tests."
+  },
+  "current_installation_boundary": {
+    "brew_outdated": "Formulae=[] and casks=[] at2026-10-25T11:59:06Z; native current catalog boundary, not every Skill, Python environment, repository lock, service or warm consumer.",
+    "command_links": {
+      "btop": "../Cellar/btop/1.4.8/bin/btop",
+      "yt-dlp": "../Cellar/yt-dlp/2026.10.21_1/bin/yt-dlp"
+    },
+    "Python3.12": "3.12.15; no project constraint changed"
+  },
+  "complete_original_custody": {
+    "archive": "provenance/capability-admission/native-maintenance-btop-ytdlp-20261025.zip",
+    "bytes": 138999,
+    "sha256": "c6d79f43ee70207230e49801dbccb1c10f5505d9e654e2ac2890d302afd1d233",
+    "members": 35,
+    "all_member_bytes_modes_and_CRC_readback": true,
+    "manifest": "archive-manifest.json"
+  },
+  "recovery": {
+    "native_old_kegs": [
+      "/opt/homebrew/Cellar/btop/1.4.7",
+      "/opt/homebrew/Cellar/yt-dlp/2026.10.21"
+    ],
+    "owner": "Root/native Homebrew maintenance",
+    "consumer": "Immediate post-publication recovery and next admitted maintenance preimage. Old yt-dlp contains known vulnerable Brotli: not automatic or safe fallback.",
+    "exit_condition": "Release exact old kegs through native dry-run/holder-checked cleanup after this batch has complete publication and recovery custody; otherwise keep the current consumer binding.",
+    "review_date": "2026-10-26"
+  },
+  "housekeeping": {
+    "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/native-maintenance-20261025-btop-ytdlp",
+    "classification": "Exact public audit/task scratch removed after complete unique originals entered the verified archive; native old kegs retain the bounded recovery binding.",
+    "preserved": "Manager IDs, source bindings,584 selected pairs, native Agent choices, private stores, user windows, models, credentials and project locks are not write targets. No package source patch, controller, new service, foreground or restart.",
+    "stage_state": "Absent after complete archive CRC, member-byte, mode and exact controlled-inventory checks; no-follow file removal and empty-directory removal. All35 unique original audit/task/preimage files retain archive custody.",
+    "removed_scratch_files": 35
+  },
+  "whole_eight_outcome_goal_complete": false
+}

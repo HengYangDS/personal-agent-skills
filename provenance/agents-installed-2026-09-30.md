@@ -60,6 +60,14 @@ remain with the existing holder, adopters and DDWG. Completed CC Switch,
 OpenJDK, sccache, Certifi and Grok Bot supply/cleanup stay closed; warm/runtime
 recovery and accepted-risk limits remain separate.
 
+The [additional native maintenance slice](capability-admission/native-maintenance-btop-ytdlp-20261025.json)
+now closes btop 1.4.8 and yt-dlp 2026.10.21_1, including the observed Brotli
+vulnerability fix, original runtime tasks, complete package readback and exact
+scratch cleanup. This is real changed maintenance, not another Agent-Reach
+cutover replay or whole-goal completion. CC Switch startup preflight also
+exposes live-config and legacy-shell migration effects; an isolated DB alone
+does not qualify an isolated GUI launch. No current App launch was performed.
+
 ### Next operations and completion evidence
 
 | Outcome                                                                                                       | Existing owner                              | Next action and acceptance                                                                                                                                                   |
@@ -2566,6 +2574,26 @@ equivalence still require their named native owners and material entry gates.
 This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
+
+[Two additional native updates and exact closure](capability-admission/native-maintenance-btop-ytdlp-20261025.json)
+now accepts btop **1.4.8** and yt-dlp **2026.10.21_1**. The latter is the same
+publisher release, rebuilt with Brotli **1.2.1**; it removes the observed
+[CVE-2026-111497](https://osv.dev/vulnerability/GHSA-9v8h-qqgm-4m35) match in
+Brotli 1.2.0. Native bottle identities, all 53/1,736 current entries, literal
+links and regular modes agree; only the declared native text/SBOM and symlink
+mode transformations differ. The original btop Formula test, a complete frozen
+35-byte public media download and a 3,900-byte Brotli roundtrip pass.
+
+Both candidate Homebrew SBOMs list only their main package. Their zero Grype
+matches are not transitive coverage: full native package metadata and OSV
+queries separately cover all eleven bundled Python packages, with no current
+match. Full compiled/embedded exploitability remains unproved. Current Brew
+reports no outdated formula or cask at **2026-10-25 11:59:06 UTC**; this does not
+prove every Skill, Python environment, service or running Agent is current.
+All 35 unique public originals retain complete archive custody; the exact audit
+and task scratch is absent. Native old kegs have one bounded recovery consumer
+and 26 October review, not an automatic vulnerable yt-dlp fallback. Python 3.12,
+project locks, models, credentials and user windows were not write targets.
 
 [OpenJDK and sccache native maintenance](agents-installed-2026-09-30.json#native_20261025_OpenJDK_Sccache_original_native_supply_and_CCSwitch_hold_closeout)
 accepts OpenJDK **27.0.1.0.3** and sccache **0.19.0**. The original formula
