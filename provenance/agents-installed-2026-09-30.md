@@ -37,6 +37,12 @@ are restored, with **All updates (0)**. The private preference entry is excluded
 This closes those Manager detail/read gaps, not successor equivalence, every
 rendered character, actual Skill execution or warm Hermes lifecycle.
 
+[The fixed Magpie 0.1.1549 source decision](agents-installed-2026-09-30.json#native_20261026_Magpie1549_changed_native_startup_and_protected_session_boundary)
+still defers takeover: Library runs model migrations, and GUI startup now adds
+guarded automatic Mac App reopening for an exhausted account using Magpie.
+No candidate App was launched or installed. This source gate does not qualify
+unified production GUI/marketplace, consumer migration or runtime recovery.
+
 Actual warm-session reload, withdrawal/refusal and restoration remain with the
 existing consumer owners. Source equality and the cleared update prompt do not
 close those gates or the other eight-outcome obligations.

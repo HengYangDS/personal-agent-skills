@@ -1,4 +1,84 @@
 {
+  "native_20261026_Magpie1549_changed_native_startup_and_protected_session_boundary": {
+    "at_utc": "2026-10-25T16:37:44Z",
+    "scope": "Fixed latest stable Magpie source delta for the existing takeover boundary; no new runtime or GUI replay.",
+    "predecessor": {
+      "commit": "948b45b3cdbb83fcc95fefbd24120249035247a4",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "next_action_pointer": "/next_actions/3",
+      "complete_value_sha256": "2654e37fd0eb54b48f56e61e57dbfdf01d14310c334d8ccba59486d6de7f48ba"
+    },
+    "official_release": {
+      "repository": "https://github.com/yetone/magpie",
+      "version": "v0.1.1549",
+      "published_at_utc": "2026-10-25T15:53:20Z",
+      "prerelease": false,
+      "draft": false,
+      "tag_object": "e04e34e13259984ca36655c1582d9d85b4c7f7bb",
+      "tag_signature_verified": false,
+      "commit": "091153bf71c6548e4920d60c3e9fa4ff317bfd8e",
+      "tree": "a0b8237ba1fcd0519ce28988a77967dbf22738cc",
+      "complete_tree_entries": 6437,
+      "tree_truncated": false
+    },
+    "baseline": {
+      "path": "provenance/capability-admission/management-magpie-safety-20261022-public-results.tar.gz",
+      "member": "source-manifest-1323.json",
+      "sha256": "9219c3945c0d1da24c31b5fc7f37e63283015e31573e972b45b54cb7de66fc1d",
+      "compared_paths": 23,
+      "unchanged_paths": 13,
+      "changed_paths": 10,
+      "entire_repository_audit": false
+    },
+    "complete_current_blobs": [
+      {
+        "path": "internal/cli/main.go",
+        "blob": "bc8dc1dc3f0947e5c626e5988664c800563cca1d",
+        "bytes": 34861,
+        "sha256": "683c446c2fac9424e537ab8f048d82b50af6f1deefb6e7437f53142628ce909f"
+      },
+      {
+        "path": "internal/gui/backend.go",
+        "blob": "d5911ed31cf86ea32ec6b546ba16fa41b7075437",
+        "bytes": 5679,
+        "sha256": "8d634d5ca6b2062dd86812aa4ae5025b0f8b3cc27b337728ab9c476d827aed4d"
+      },
+      {
+        "path": "internal/gui/codex_app_out.go",
+        "blob": "f55412ced99b9982ed92e41bca2122f2325ea011",
+        "bytes": 3580,
+        "sha256": "0bc0ac2176b71ef97ff7f2c3b617d020fc081542a10887e49d5273492e49a38d"
+      },
+      {
+        "path": "internal/gui/codex_app_out_test.go",
+        "blob": "16827b962793488075801b0807512f6ec46014ce",
+        "bytes": 3496,
+        "sha256": "67d05c472738960414f28f0dc7914b28318efa466d81e3c5d3432059751ed3d6"
+      }
+    ],
+    "native_source_result": [
+      "The changed CLI factors migrations into startUp but still calls it at line304 before library/lib dispatch at lines446-447; RenameLegacy remains inside startUp at line243. Only mcp, claude-mcp-helper and statusline receive the new early dispatch, not Library.",
+      "GUI startBackend still starts native Codex daemon and rollout maintenance and catalog/provider refresh. It now also starts keepCodexAppSending.",
+      "Complete codex_app_out source conditions automatic Mac App reopening on a known exhausted account, Magpie being the provider for it, an old App still open, no busy/recent gateway turn, and a once-per-exhaustion guard. This is guarded intentional source behavior, not a claim of unconditional restart or an observed host incident.",
+      "The original test stubs reopening; its source checks the guards but does not execute the real App lifecycle. No test or candidate binary was run."
+    ],
+    "issue": {
+      "url": "https://github.com/yetone/magpie/issues/3291",
+      "state": "open",
+      "comments": 0,
+      "updated_at_utc": "2026-10-22T15:34:24Z",
+      "complete_body_read": true
+    },
+    "decision": "Do not promote or launch Magpie1549 against the live Library. It still does not qualify the selected Library-only ownership boundary and adds a guarded App-reopen responsibility conflicting with the current protected-session policy. Retain original Manager as operating Skills owner, current MCP/service owners and Toolport as the separate unpromoted candidate; Magpie remains the consolidated alternative, not ready failover.",
+    "next_action": "Reopen only for a supported Library-only route excluding model/session/App lifecycle maintenance and qualified same-ID selection/consumer rollback. Do not use another HOME, wrapper, source patch or repeated unchanged startup as a production substitute. Fleet alone completes its newly observed RepoWise0.59.0 qualification and existing warm lifecycle; Root waits for exact final evidence, not commentary.",
+    "limits": [
+      "This is complete fixed-blob source review at the declared boundary, not full application/binary/GUI acceptance or exhaustive-market optimality.",
+      "Original1322runtime results remain version-bound; no1549binary execution, advisory scan, installation or production takeover is claimed.",
+      "All eight goal outcomes and existing consent, GUI/catalog, secret-isolation and warm-consumer recovery duties remain."
+    ],
+    "preservation_and_housekeeping": "No installed source, Manager package/choice, models, credentials, user session, service, vendor code or runtime was changed. No source checkout, temp root, binary download, controller or scheduler was created; complete public code remains at exact original Git blobs.",
+    "whole_goal_complete": false
+  },
   "native_20261025_Manager_single_package_AX_guard_boundary_and_upstream_request": {
     "at_utc": "2026-10-25T09:18:39Z",
     "scope": "Original single-package GUI reachability and removal-guard source review, public upstream request, and forward-only checkpoint compaction; not a live package upgrade or whole-goal completion.",
@@ -1559,7 +1639,7 @@
     "Reuse five accepted retained-import actual Manager details and complete native reads at /native_20261025_Hermes_import_publisher_retirement_and_complete_native_source_task/follow_up_20261026_local; no repeated GUI/source-discovery trial. Reuse three newly completed original-source updates and the Manager All updates (0) acceptance at /native_20261025_three_held_updates_complete_sources_and_notice_preservation. Complete useful Skill sources | Root source/Manager; Fleet warm consumers | Reuse accepted Agent-Reach official generated1.6.0 same-ID cutover, full six-file bytes/modes/notices and seven choices. The subsequent original retained CLI read was refused before withdrawal at /native_20261025_Agent_Reach_Hermes_original_context_refusal_and_preserved_selection. Fleet first verifies native session state and window authority, then uses an effective supported persistent read/dispatch/reload or qualified retained recovery for changed-body read/refusal/restoration. Root retains all import/OMH, source and publisher-notice duties. Do not repeat accepted cutover/isolated rollback or the unchanged failed model request. Complete predecessor: signed59400be8416ac42f2a922e37923f629e8f10bbdd,this path,/next_actions/0; every earlier commitment remains. Also preserve the three affected source IDs and current chosen consumers in the existing warm lifecycle; no accepted source-update replay.",
     "Useful native tasks and triggering | Fleet Hermes/RepoWise; Root otherwise | The original Hermes session now completes an actual selected Skill read and RepoWise task at /native_20261025_Hermes_retained_native_Skill_and_three_way_RepoWise_essay_acceptance. Its entire 3,660-byte Skill body equals the central source; Hermes, Root MCP and canonical Wiki have identical complete 12,170-byte essay content at current HEAD. Reuse this gate and earlier accepted tasks, without model/read replay. Fleet next proves warm changed-body/refusal/restoration and authenticated onboarding; natural selection, advantage, revocation, whole-source freshness and all other task duties remain. Complete predecessor: signed 380bdbe6664d21b73b85b7f01a270441ff9e8f0c, this path, /next_actions/1.",
     "Reuse five accepted retained-import actual Manager details and complete native reads at /native_20261025_Hermes_import_publisher_retirement_and_complete_native_source_task/follow_up_20261026_local; no repeated GUI/source-discovery trial. Reuse three newly completed original-source updates and the Manager All updates (0) acceptance at /native_20261025_three_held_updates_complete_sources_and_notice_preservation. Actual Manager/Hermes read/withdraw/refuse/restore | Root Manager; Fleet alone Hermes/Claude | Agent-Reach retained CLI request was refused before its primary model call or Skill withdrawal at /native_20261025_Agent_Reach_Hermes_original_context_refusal_and_preserved_selection; process group83810 is absent and all seven selected public entries remain equal. Exact automatic-reset effects, auxiliary compression and window authority remain unproved. Fleet first checks native session state, then prefers an effective supported existing persistent read/dispatch/reload without requiring the entire long-history primary request; otherwise qualifies retained-session recovery before another model-bound gate. No new session, adapter, guessed window or direct-file/fixture substitution. Reuse accepted Manager GUI and earlier complete logical-session reads; persistent GUI/socket, full withdrawal/refusal/restoration and all other lifecycle duties remain. Complete predecessor: signed59400be8416ac42f2a922e37923f629e8f10bbdd,this path,/next_actions/2. Also preserve the three affected source IDs and current chosen consumers in the existing warm lifecycle; no accepted source-update replay.",
-    "Complete MCP results, consent and lifecycle | Root existing MCP/client owners; Fleet alone Hermes/RepoWise | Original separate300s health recomputation is terminal, not refreshed, at /native_20261025_RepoWise_original_health_timeout_and_preserved_SQL_boundary. Root verifies process group64533 absent and actual stored24October health still has no current-source byte verification. Issuer's complete SQL comparison preserves85model pages, FTS/page versions and all rows except repository timestamp; this does not prove whole-store/cache/vector equality. Fleet next diagnoses the existing generation/history-analysis bottlenecks and retains exact recovery; prioritize effective warm Skill changed-body read/refusal/restoration before any supported full-scope reopening. No identical preview/update/health, deadline escalation, reduced-history workaround or vendor patch. Preserve consent/authentication, GUI/catalog, full-source freshness and connected refusal/restoration duties. Complete predecessor: signed 073bcfb4b5b75d87b8714a92410f74c41aad9a2c,this path,/next_actions/3.",
+    "Reuse the fixed Magpie1549 source decision at /native_20261026_Magpie1549_changed_native_startup_and_protected_session_boundary: Library still runs migrations and GUI adds guarded native App reopening; no production launch or unchanged startup replay. Complete MCP results, consent and lifecycle | Root existing MCP/client owners; Fleet alone Hermes/RepoWise | Original separate300s health recomputation is terminal, not refreshed, at /native_20261025_RepoWise_original_health_timeout_and_preserved_SQL_boundary. Root verifies process group64533 absent and actual stored24October health still has no current-source byte verification. Issuer's complete SQL comparison preserves85model pages, FTS/page versions and all rows except repository timestamp; this does not prove whole-store/cache/vector equality. Fleet next diagnoses the existing generation/history-analysis bottlenecks and retains exact recovery; prioritize effective warm Skill changed-body read/refusal/restoration before any supported full-scope reopening. No identical preview/update/health, deadline escalation, reduced-history workaround or vendor patch. Preserve consent/authentication, GUI/catalog, full-source freshness and connected refusal/restoration duties. Complete predecessor: signed 073bcfb4b5b75d87b8714a92410f74c41aad9a2c,this path,/next_actions/3.",
     "One native task-artifact completion contract | Existing ETHOS release/adopter holders, retained-runtime owner019f4fbf-b0b7-7e22-85ea-9c546512972e, adopters and DDWG | Reuse accepted alpha13 source/hosted/ten-object publication. The original a3d9f72d4 package-only dirty-fixture upgrade, rollback and reactivation are independently qualified at /native_20261025_ETHOS_retained_dirty_fixture_original_lifecycle_and_exact_evidence_binding_acceptance: complete retained archive/wheel/manifest identity and fixed-source native assertions agree; all178 original timing spans are terminal. Use the attempt-specific357-event original, not the overwritten333-event shared pointer. Full report has byte-exact custody here; complete events and273313977-byte supply remain with their native owner and release condition. This is not public-release adoption, current installed-state proof, interruption recovery or live-consumer safe uninstall. Existing holders next finish changed successor release/installed adopter/lifetime/recovery and exact retirement; Root observes only, with no tests, installs, tags, lanes or replay. Preserve general retained-topic migration, DR-0016, DDWG/tasks2.40/3.5 and every earlier platform/attestation/recovery duty. Complete predecessor: signed f0215a9af94c1b7ea13b47deed2604830e59862a, this path,/next_actions/4; no scheduler.",
     "Active-work retrospective and MEMORY closure | Existing MEMORY owner | The original 390x568 History initial-focus defect is independently accepted at /native_20261025_MEMORY_original_short_screen_history_focus_and_exact_native_closeout_acceptance: native heading attributes, complete actual served HTML/JS/CSS equality, red/green full-history equality and original screenshot review. Signed local canonical17e519b6 and exact owned lane/ref/parent absence pass; all50 prior native task states are identical and the six Repair 2.x actions remain unchecked. Keep private originals with the native owner; no image/body export, source/test/browser replay, memory write or protection release. Reuse this concrete UI gate and all earlier selected-answer/trust/read acceptance, without claiming broad Desktop or long-history recovery. Existing owner next completes the six original Hermes/Film/AIGW synthesis, source-history/whole-chain recovery, original-client lifecycle and equivalent official guard duties only at materially changed supported gates. Review after about60 active minutes and before closeout, no scheduler. Complete predecessor: signed d38dadd924ec2dfcef4184a3b7316a9b4a470fad,this path,/next_actions/5; original guards/recovery and all eight outcomes remain.",
     "Latest-stable maintenance | Root/native installation owners; Fleet warm consumers | Reuse accepted btop 1.4.8 and yt-dlp 2026.10.21_1 / Brotli 1.2.1 maintenance. The original owner has released both obsolete kegs through native no-holder/dry-run cleanup; Root confirms both absent and complete current inventories/source parity at /native_20261025_Btop_YtDlp_original_old_keg_release_and_current_source_preservation. Keep 228 native Python 3.15 bytecode caches; their source/header identity is accepted, semantic execution equivalence is not re-proved. The old-keg recovery consumer is released, not a pending 26 October review; archived manifests do not retain old executable rollback. The last Brew currency observation remains 2026-10-25T11:59:06Z, not every environment, Skill, service or warm consumer. Existing owners next complete remaining frozen hooks/guest/service and recovery duties without replay or release chasing; preserve Python 3.12, locks, models, credentials, accepted risks and intentional non-use. Complete predecessor: signed f8b052b17762b3f71e31f0346e41144c7934ac9b, this path, /next_actions/6.",
