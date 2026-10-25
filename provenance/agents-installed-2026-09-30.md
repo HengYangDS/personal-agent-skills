@@ -214,9 +214,10 @@ reader and fixture checks need no replay.
 
 Skills Manager is the sole operating Skills owner. Magpie is the selected
 consolidated alternative, not ready failover; its
-[fixed source gate](agents-installed-2026-09-30.json#native_20261026_Magpie1549_changed_native_startup_and_protected_session_boundary)
-still defers takeover because Library migrates models and guarded GUI startup can
-reopen a Mac App. CC Switch remains a supported-subset candidate. MCPorter and
+[latest stable 0.1.1559 source gate](agents-installed-2026-09-30.json#native_20261026_Magpie1559_unchanged_native_ownership_gate)
+reuses the three complete unchanged native owners: Library still runs model
+migrations, and guarded GUI startup can reopen a Mac App. The new release number
+alone does not admit takeover or another startup trial. CC Switch remains a supported-subset candidate. MCPorter and
 native services retain MCP execution ownership; this does not qualify a unified
 production GUI/marketplace replacement.
 
