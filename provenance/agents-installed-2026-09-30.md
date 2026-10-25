@@ -43,30 +43,35 @@ guarded automatic Mac App reopening for an exhausted account using Magpie.
 No candidate App was launched or installed. This source gate does not qualify
 unified production GUI/marketplace, consumer migration or runtime recovery.
 
-Actual warm-session reload, withdrawal/refusal and restoration remain with the
-existing consumer owners. Source equality and the cleared update prompt do not
-close those gates or the other eight-outcome obligations.
+Agent-Reach's existing Gateway read/withdraw/refuse/restore is accepted below.
+The three newly updated packages still require their selected warm-consumer
+acceptance. Source equality and the cleared update prompt do not close those
+remaining gates or the other eight-outcome obligations.
 
 The same eight outcomes remain incomplete. Reuse accepted Agent-Reach 1.6.0
 same-ID foreground cutover, Manager 1.43.0 full reads, Archify 3.2.0, the complete
 Hermes/Root/Wiki essay, MEMORY short-screen History repair and ETHOS alpha13
 publication within their recorded boundaries. Do not repeat unchanged acceptance.
 
-[The original retained Hermes read attempt](agents-installed-2026-09-30.json#native_20261025_Agent_Reach_Hermes_original_context_refusal_and_preserved_selection)
-was refused before the selected Skill read or withdrawal: the native result reports
-about 95,691 tokens against a 65,536-token window. Its primary provider request was
-not sent; auxiliary compression effects remain unproved. Root read all three
-complete public originals and verifies that process group 83810 is absent. The
-current six-file official package and all seven selected literal links still agree.
+[The connected Agent-Reach lifecycle](agents-installed-2026-09-30.json#native_20261026_Agent_Reach_connected_lifecycle_independent_acceptance)
+closes the existing Gateway's full read, withdrawal, refusal and restoration gap.
+The original consumer owner used one connection and the retained session ID;
+`command.dispatch` returned the entire current 8,097-byte entry before and after
+the transaction. Original Manager withdrew only the Hermes pair, the complete-state
+config writer removed its exact reference, and `skills.reload` removed Agent-Reach.
+The same dispatcher then refused it with `unsupported_command`, code 4001.
+After native restoration and reload, the complete entry returned again.
 
-The result also reports automatic session reset. Fleet first verifies its exact
-native session effects and the window's source; the existing AIGW owner checks
-authoritative route metadata without blind synchronization. Prefer a supported
-read/dispatch/reload control on the existing persistent connection if it removes
-the full-primary-request prerequisite. Otherwise qualify native retained-session
-recovery before repeating that model-bound gate. Persistent GUI/socket reads,
-withdrawal refusal and restoration remain unproved; a direct file read, offline
-fixture or replacement session cannot close them.
+The 12.158-second operation ended with exit 0. Root independently verified its
+terminal process-group absence, both complete returned bodies, all six source
+file hashes/modes/owners and the seven restored selections and literal links.
+The consumer owner's complete configuration restoration and unchanged Gateway
+identity are receipt-qualified, not Root reads of private configuration.
+No model prompt or session resume occurred. The older
+[context-window refusal](agents-installed-2026-09-30.json#native_20261025_Agent_Reach_Hermes_original_context_refusal_and_preserved_selection)
+remains preserved; its reset effects, long-history recovery, natural model triggering
+and actual GUI-loaded body are still unproved. Do not repeat that refused request
+or the now accepted connected transaction.
 
 [Complete native Git history coverage](agents-installed-2026-09-30.json#native_20261025_Hermes_complete_native_Git_history_hydration_independent_acceptance)
 closes a real RepoWise prerequisite. The first download reduced missing objects
@@ -107,8 +112,8 @@ of the entire store or complete vector recovery.
 
 Fleet alone finishes native preservation/recovery and diagnoses the existing
 generation and history-analysis bottlenecks before any supported reopening.
-Root has handed off these exact terminal results and prioritized effective warm
-Skill changed-body read, withdrawal refusal and restoration. Do not repeat
+Root has handed off these exact terminal results. Agent-Reach's connected lifecycle
+is accepted; the other selected changed packages remain with Fleet. Do not repeat
 unchanged preview/update/health commands, increase deadlines, disable required
 history or patch a vendor. All other consent, GUI/catalog, MEMORY Repair 2.x,
 ETHOS/adopter, supplier and recovery duties remain open as declared below.
@@ -123,9 +128,9 @@ Python 3.12, project locks, models, credentials, foreign work and original evide
 
 | Outcome                                                                                                       | Existing owner                              | Next action and acceptance                                                                                                                                          |
 | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Complete sources](#complete-useful-skill-sources)                                                            | Root; Fleet for policies                    | Reuse accepted Agent-Reach cutover and complete rollback; finish actual warm reads/refusal/restoration and remaining import/OMH, notices and publisher obligations. |
+| [Complete sources](#complete-useful-skill-sources)                                                            | Root; Fleet for policies                    | Reuse accepted Agent-Reach cutover and connected lifecycle; finish the other selected changed packages and remaining import/OMH, notices and publisher obligations. |
 | [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet for Hermes/RepoWise; Root otherwise   | Complete warm changed-body reads and exact lookup/invocation refusal/restoration; reuse accepted tasks without claiming universal selection.                        |
-| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude     | Check reported native reset and window authority; use supported persistent controls or qualified retained recovery, then finish selected read/refusal/restoration.  |
+| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude     | Reuse accepted Agent-Reach Gateway lifecycle; finish the other selected changed packages, actual GUI body and retained-history recovery at supported changed gates. |
 | [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Native MCP/client owners; Fleet for indexes | Fleet diagnoses stopped generation/history analysis and verifies recovery; prioritize warm Skill lifecycle, then reopen MCP only for a supported change.            |
 | [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holder, adopters and DDWG          | Reuse accepted release and isolated dirty-state upgrade/rollback; finish published-runtime adoption, interruption and safe removal with existing owners.            |
 | [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                       | Reuse accepted short-screen History repair; complete all six Repair 2.x duties at changed native recovery/client/official-guard gates; no scheduler.                |
