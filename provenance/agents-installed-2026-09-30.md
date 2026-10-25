@@ -52,13 +52,16 @@ withdrawal are unaccepted. Use the existing comparison, not another survey.
 The dated inventory/recovery boundary records 272 IDs and 584 selected pairs;
 counts do not prove warm availability or natural invocation.
 
-Fleet alone owns actual Hermes/Claude/RepoWise warm recovery. Its dated native
-observation records an in-progress task and a Gateway configuration-loading gap;
-restart-only recovery is not accepted. Root preserves that writer boundary.
-Reuse the two complete newly generated RepoWise page reads and Graphify task;
-whole-source freshness, onboarding HTTP reads, natural triggering and
-same-connection refusal/restoration remain open. The six MEMORY Repair2 duties
-also remain open at their original owner.
+Fleet alone owns actual Hermes/Claude/RepoWise warm recovery.
+[Its new original-session CLI task](agents-installed-2026-09-30.json#native_20261025_Hermes_retained_native_Skill_and_three_way_RepoWise_essay_acceptance)
+now has one terminal admission and a complete selected Skill read. Root independently
+matches the entire 12,170-byte RepoWise essay across Hermes' actual tool result,
+this retained MCP connection and the canonical Wiki row at current source HEAD.
+Native omission expansion restores 69 module-page labels, not missing essay prose.
+This closes the complete-field read gap, not graph degradation, persistent GUI
+refresh, warm changed-body/refusal/restoration or historical-message equality.
+Reuse this task and earlier page/Graphify reads; authenticated onboarding, natural
+triggering, source revocation and all six MEMORY Repair2 duties remain open.
 
 ETHOS alpha13 source, hosted qualification and ten complete public objects are
 accepted at their fixed receipts. Do not repeat release/download QA. Installed
@@ -1250,6 +1253,13 @@ approval and taste unproved.
 
 ### Actual Hermes update/withdrawal/refusal/restoration and Manager complete-body GUI
 
+[The original Hermes session's new native read](agents-installed-2026-09-30.json#native_20261025_Hermes_retained_native_Skill_and_three_way_RepoWise_essay_acceptance)
+qualifies one complete 3,660-byte selected Skill body on the original logical
+session and a terminal admission. Its official CLI attachment avoids unusable
+GUI input without a Root lifecycle/configuration change. It does not prove warm
+changed-body update, withdrawal/refusal/restoration, every historical message
+field or the original GUI's new response. Fleet remains the only runtime writer.
+
 [Actual Manager 1.43.0 activation](agents-installed-2026-09-30.json#native_20261024_Manager1430_actual_activation_complete_read_GUI_and_preservation)
 qualifies the original running App, App-published CLI and affected native reads.
 All ten installed official bundle entries remain equal to their fixed originals;
@@ -1338,6 +1348,16 @@ Qwen's earlier isolated lifecycle remains dated acceptance; intentionally unused
 Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
+
+[Current three-way RepoWise essay parity](agents-installed-2026-09-30.json#native_20261025_Hermes_retained_native_Skill_and_three_way_RepoWise_essay_acceptance)
+now qualifies all 12,170 bytes of content_md: Hermes' correlated tool message,
+Root's actual MCP response and the canonical public Wiki row are identical.
+The initial generation guard is retained; a distinct native stored-health read
+registers the original connection, then the full overview passes. Native expansion
+restores 69 omitted module labels, not missing essay prose. Stored health has no
+coverage report and graph scope is still degraded. Authenticated onboarding,
+GUI/argument consent and connected revocation stay open; no source patch,
+model replay or service restart follows.
 
 [The new retained-reader acceptance](agents-installed-2026-09-30.json#native_20261025_Semantica_retained_Root_reregistration_and_released_recovery_acceptance)
 closes two complete new source editions and four directed associations through
