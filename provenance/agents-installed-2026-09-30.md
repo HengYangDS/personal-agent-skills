@@ -75,6 +75,13 @@ publication plus the [isolated retained dirty-state lifecycle](agents-installed-
 published-runtime adoption, interruption, safe removal and other adopter duties
 remain with their existing owners.
 
+[The separate signed ELOC source retirement](agents-installed-2026-09-30.json#native_20261026_ETHOS_delegated_ELOC_source_retirement_and_terminal_receipt_acceptance)
+accepts a seven-path local change, 89 original passing tests and the native 512/513
+admission boundary. It removes duplicate physical-line counting, not the semantic
+module-surface checks. Root verified the complete original receipts and exact
+released-target absence without tests or writes in the foreign workspace. Full
+coverage, dated-Change migration, activation and hosted delivery remain unaccepted.
+
 [The Cua release/source qualification](agents-installed-2026-09-30.json#native_20261026_Cua_original_release_contract_and_notice_preserving_source_gate)
 classifies the executable's 0.38.0 version as stable; the installer pin of 0.37.0 is not a
 downgrade instruction. The current complete Skill retains its MIT notice, which
