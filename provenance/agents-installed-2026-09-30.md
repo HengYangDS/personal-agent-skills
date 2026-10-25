@@ -69,11 +69,14 @@ read its complete public output, verified group 70766 absent and confirmed 58
 unchanged table maps at this later boundary. Its three native cache views and
 production preservation remain source-owner qualified. The changed source-store
 receipt only appended two read-result fields; Root reconstructed its exact prior
-digest before accepting the current body. The source owner released the cutover,
-and the existing MCP task is active on the single-service transition. Complete
-original-tool recovery and full source/template freshness remain. Observe each
-operation rather than await its owner's whole thread. Retain originals/recovery;
-do not repeat accepted health, cache or copy commands.
+digest before accepting the current body. The source owner released the cutover.
+The MCP owner's bounded turn then ended without a configuration write: its native
+consumer exposes no supported single-service bridge rebuild, and the current-chat
+holder remains unproved among fourteen bridges. Root read the complete new owner
+record and verified its retained predecessor; no refresh trial is repeated.
+Original-tool recovery awaits that native capability or explicitly revised lifecycle
+scope, not another scan or container stop. Full source/template freshness also
+remains. Retain originals/recovery and preserve all other sessions.
 
 Agent-Reach's existing Gateway read/withdraw/refuse/restore is accepted below.
 The three newly updated packages still require their selected warm-consumer
