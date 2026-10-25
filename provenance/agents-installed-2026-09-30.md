@@ -11,24 +11,24 @@ The same eight outcomes remain incomplete. This checkpoint routes changed work;
 the matching scope sections below and the fixed JSON receipts retain full
 requirements, original failures, accepted tasks and recovery conditions.
 
-[The original single-package entry review](agents-installed-2026-09-30.json#native_20261025_Manager_single_package_AX_guard_boundary_and_upstream_request)
-confirms that Agent-Reach remains the complete nine-file **1.5.0** package under
-the same ID and seven selections. The full six-file generated official **1.6.0**
-candidate and rollback are already qualified, and the human approved the six
-obsolete-reference removals. The inspected background AX snapshots do not
-expose distinct single-package controls; the off-Space window also prevents
-coordinate input. The post-unlock read confirms the same boundary, not a lock
-refusal; the user window and seven choices are unchanged. The original
-selected-batch handler only warns about held-back packages, so it is not a
-confirmation workaround.
+[Original single-package GUI acceptance](agent-reach/native160-live-GUI-acceptance-20261025.json)
+now closes the approved Agent-Reach **1.6.0** cutover. Manager's existing removal
+dialog exposed the exact six approved paths and its native confirmation button.
+The 34-second authorized GUI journey applied the update, displayed the complete
+new rendered body and restored the original filtered library. All six files,
+modes, unchanged MIT notice, same ID and seven literal selected links agree with
+the complete official generated distribution. Content-identical no-force Git
+rebinding passed; native source checking no longer skips this package. The
+original UV-owned CLI also reports distribution version **1.6.0**. These are
+source, GUI and filesystem acceptance, not warm-session or natural-triggering proof.
 
 [Manager Issue 609](https://github.com/xingkongliang/skills-manager/issues/609)
 contains the fixed-source evidence and a request for distinct accessible actions
 without weakening the guard. Its corrected complete body was read back exactly.
-It is **open, not an implemented fix**. Root next uses an actionable original
-single-package GUI, verifies live bytes/modes and preserved choices, then
-completes the content-identical no-force public Git binding. No vendor patch,
-private RPC, database edit, new controller or repeated approval replaces this.
+It is **open, not an implemented fix**. The now-accepted explicitly authorized
+foreground journey is not a background-accessibility fix. Fleet next qualifies
+changed-body reads and native refusal/restoration on its existing warm consumers.
+No vendor patch, private RPC, database edit or new controller was used.
 
 Skills Manager remains the sole operating Skills owner. Magpie is the selected
 consolidated alternative, not ready failover; CC Switch is a genuine
@@ -55,19 +55,19 @@ recovery and accepted-risk limits remain separate.
 
 ### Next operations and completion evidence
 
-| Outcome                                                                                                       | Existing owner                              | Next action and acceptance                                                                                                                                                     |
-| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Complete sources](#complete-useful-skill-sources)                                                            | Root; Fleet for policies                    | Finish the authorized original Agent-Reach same-ID transaction, full notices/resources, reads/refusal/restoration and rollback; preserve import/OMH and publisher obligations. |
-| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet for Hermes/RepoWise; Root otherwise   | Complete warm changed-body reads and exact lookup/invocation refusal/restoration; reuse accepted tasks without claiming universal selection.                                   |
-| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude     | Reuse qualified activation/full reads; finish effective original GUI and actual selected refs, extras, stricter policies and warm recovery.                                    |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Native MCP/client owners; Fleet for indexes | Finish call/version/argument consent, whole-source freshness, GUI/catalog and connected withdrawal/refusal/restoration.                                                        |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holder, adopters and DDWG          | Reuse accepted source/release supply; qualify installed published-runtime state, lifetime and restoration without taking foreign lanes or promoting a pre-release as stable.   |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                       | Complete all six Repair2 duties at changed native gates, including historical recovery, Desktop lifecycle and equivalent official guard replacement; no scheduler.             |
-| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root Manager/Agent-Reach; native owners     | Finish admitted cutovers and warm/hook/guest/recovery duties; preserve Python3.12, locks, models, credentials, accepted risks and intentional non-use.                         |
-| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed owner                         | Verify actual effects and preserved state, signed full publication/readback, then exact consumer-released cleanup.                                                             |
+| Outcome                                                                                                       | Existing owner                              | Next action and acceptance                                                                                                                                                   |
+| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Complete sources](#complete-useful-skill-sources)                                                            | Root; Fleet for policies                    | Reuse accepted Agent-Reach cutover and complete rollback; finish actual warm reads/refusal/restoration and remaining import/OMH, notices and publisher obligations.          |
+| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet for Hermes/RepoWise; Root otherwise   | Complete warm changed-body reads and exact lookup/invocation refusal/restoration; reuse accepted tasks without claiming universal selection.                                 |
+| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude     | Reuse qualified activation/full reads; finish effective original GUI and actual selected refs, extras, stricter policies and warm recovery.                                  |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Native MCP/client owners; Fleet for indexes | Finish call/version/argument consent, whole-source freshness, GUI/catalog and connected withdrawal/refusal/restoration.                                                      |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holder, adopters and DDWG          | Reuse accepted source/release supply; qualify installed published-runtime state, lifetime and restoration without taking foreign lanes or promoting a pre-release as stable. |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                       | Complete all six Repair2 duties at changed native gates, including historical recovery, Desktop lifecycle and equivalent official guard replacement; no scheduler.           |
+| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root Manager/Agent-Reach; native owners     | Finish admitted cutovers and warm/hook/guest/recovery duties; preserve Python3.12, locks, models, credentials, accepted risks and intentional non-use.                       |
+| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed owner                         | Verify actual effects and preserved state, signed full publication/readback, then exact consumer-released cleanup.                                                           |
 
 The complete preceding checkpoint and all eight prior actions remain at
-[signed `de667efa`](https://github.com/HengYangDS/personal-agent-skills/blob/de667efa89ec6de4d6bb34f2e773407fadc1f392/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+[signed `6ca831dc`](https://github.com/HengYangDS/personal-agent-skills/blob/6ca831dc3ec6a56f2c5b94a06613573ac99a5e14/provenance/agents-installed-2026-09-30.md#current-checkpoint)
 and its complete JSON `/next_actions`. Their earlier fixed predecessors remain
 reachable there. This forward-only compaction changes no acceptance, history,
 publisher package or consumer choice.
@@ -385,22 +385,22 @@ filesystem refusal and restoration pass in the isolated original Manager.
 Its package was removed natively; all thirty-two owned residual objects and the
 fixture root are absent. The complete public archives retain originals and failures.
 
-The actual same ID now has a necessary local generated-distribution binding to
-`skills/agent-reach`, applied while its full source matched the live baseline.
-All nine live 1.5.0 files, modes, seven literal links and consumer choices remain
-unchanged. The source candidate is 1.6.0; the live update is not applied. Official
-Git entries are templates, and the original setup/link/update installer would
-create another owner or projections, so neither is a valid central upgrade.
+The same ID now contains the complete six-file official generated **1.6.0**
+distribution. The exact six approved obsolete references were removed through
+the original confirmation dialog; all seven selected literal links and choices
+remain unchanged. Manager's native reader returns the complete new Markdown,
+and its GUI displays the new body through the final read-only rules. All selected
+filesystem reads agree on every file's bytes and modes. The existing source was
+rebound without force to this repository's `main` / `skills/agent-reach`; native
+`check` reports `up_to_date`, not `skipped`. Official raw Git entries remain
+templates, so the necessary maintained distribution contains only original
+generator output, all three references and the unchanged MIT notice.
 
-The human has confirmed the six removed predecessor references; no further
-consent is pending. The original single-package More control is visible, but one
-fresh-screenshot background input returned `noWindowsAvailable`; AX remained
-unchanged. Grid, empty search and workspace expansion were restored, and shared
-GUI ownership was explicitly released to Fleet. Continue only through a distinct
-supported original single-package reimport, then verify six complete live files
-and actual warm consumers. Public Git rebinding must be content-identical and
-no-force after cutover. Local `check` skips local sources. Do not replay a compound
-row, manually delete references, install raw templates or request approval again.
+[Current cutover receipt](agent-reach/native160-live-GUI-acceptance-20261025.json)
+preserves the full predecessor and records the 34-second native GUI journey.
+Fleet alone next verifies actual warm changed-body reads, policies and
+lookup/invocation refusal/restoration. Reuse the accepted isolated rollback;
+do not repeat the completed GUI upgrade, force a source change or add an owner.
 
 The [85-member publisher archive](agent-reach/native160-source-task-qualification-20261024.zip)
 retains the complete generator, templates, baseline, candidate and useful task.
@@ -2571,9 +2571,8 @@ Current package cache belongs to Homebrew, not a pending candidate. Both earlier
 failed attempts remain in immutable predecessor evidence. Source/advisory and
 compiled-reachability limits stay explicit: the earlier 540-source-pair check
 matched 30 package/version pairs and 60 advisory IDs; the remaining `tar 0.4.45`
-advisory already affected `0.4.40` and is fixed in `0.4.46`. Agent-Reach approval
-is already granted; actual original GUI and same-ID live-consumer recovery still
-determine completion.
+advisory already affected `0.4.40` and is fixed in `0.4.46`. Agent-Reach's original
+GUI cutover is now accepted; actual warm-consumer recovery remains separate.
 
 [Changed original Certifi and Grok Bot maintenance](agents-installed-2026-09-30.json#native_20261025_Certifi_GrokBot_original_native_supply_and_exact_cleanup_acceptance)
 now accepts two native Homebrew updates: Certifi **2026.10.23** and Grok Bot
@@ -2605,11 +2604,11 @@ These are two closed maintenance slices, not all-software currency or the eight 
 
 Agent-Reach's original CLI is 1.6.0, and its complete generated source and native
 fixture rollback are qualified by [the changed maintenance receipt](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_generated_distribution_fixture_and_native_binding).
-The central Skill remains the nine-file 1.5.0 baseline under the same ID and seven
-choices. The human approved six removals; only original single-package GUI input
-and live cutover remain pending, followed by Fleet-owned warm acceptance and
-content-identical no-force public Git binding. No force, template rewrite,
-installer setup/link/update, login or service change was performed.
+The central Skill is now the six-file **1.6.0** official generated distribution
+under the same ID and seven choices, with original GUI and content-identical
+no-force public Git binding accepted at the current cutover receipt. Fleet-owned
+warm acceptance remains open. No force, template rewrite, installer
+setup/link/update, login or service change was performed.
 
 [Hermes native supersession and exact retirement](agents-installed-2026-09-30.json#native_20261025_Hermes_official_supersession_and_qualified_retirement_acceptance)
 now confirms upstream commit `0bc8789d` and closed-as-superseded PR #135580;

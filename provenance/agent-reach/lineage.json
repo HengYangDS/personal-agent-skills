@@ -1,8 +1,8 @@
 {
   "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
   "package": "agent-reach",
-  "observed_at_utc": "2026-10-24T15:39:32.945098+00:00",
-  "source_class": "Complete official generated distribution candidate; not local invention, live upgrade, reconstructed first-install ancestry or a vendor patch",
+  "observed_at_utc": "2026-10-25T11:13:47.042954+00:00",
+  "source_class": "Complete official generated distribution, installed through original same-ID Manager update; not local invention or a vendor patch",
   "publisher": {
     "repository": "Panniantong/Agent-Reach",
     "release_tag": "v1.6.0",
@@ -58,9 +58,9 @@
     "root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach",
     "current_cli_version": "1.6.0",
     "cli_owner": "uv tool; unchanged existing owner",
-    "live_skill_version": "1.5.0",
-    "source_type": "local",
-    "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/agent-reach",
+    "live_skill_version": "1.6.0",
+    "source_type": "git",
+    "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
     "source_candidate_version": "1.6.0",
     "selected_consumers": [
       "claude_code",
@@ -73,16 +73,15 @@
     ],
     "files_sha256": {
       "LICENSE": "e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402",
-      "SKILL.md": "a9a3ffa3efe24f0d2f52595de2fb1d9d0bea3e36a6caea58eb4e7f752186c8d2",
-      "SKILL_en.md": "4055eaef1f60f5accb8b53622f25507616185ae03a973992de6ee4c14fdc4e07",
-      "references/search.md": "8eabfb645505148ea32e22e372c6d5a48615fba2e2f00eb8590e07464833851b",
-      "references/video.md": "f4b58c88f877b53e259fecbedc5ac5e111dd3403afebd1f86c45027af3fe099f",
-      "references/dev.md": "f6f91107557eacf1d28a023d597eb5a61353a8a6ede286c3c0a4888d274df9fe",
-      "references/career.md": "e70badf6c860a55cc049c15cc5cef31ca0fa2a2ae9ae1f72ade24b91844c1a2f",
-      "references/social.md": "4226d43a3c1b3d6c9ab312e86d08b93da4493cc6232ffacc308596582a0abc48",
-      "references/web.md": "2495c2e290508b5b98337db679d5b2ff30314aa5b20243c7ff44486a72c3eff2"
+      "SKILL.md": "60d0dffaa5355836f109959c227ba6c187075dee7fe6c65beb1fd3d18354bc67",
+      "SKILL_en.md": "58c58dfff1832785ac604c5a45e00fbfcd34666af5f2e7c2db14b806b1a1d647",
+      "references/capabilities.md": "36105d4686493e67eb2f6d7cb47479e06bef6fbfe7159f08d3a6b64314b1cd79",
+      "references/sessions.md": "433c54d462e83ff1255d4d294c4bd6457028ccf3dbbe16c325837d46c336fa0e",
+      "references/maintenance.md": "f1bc13d07c631cfe00ebaf69bc0a3243f84b2ffb905d4620c62edcd5644d61f2"
     },
-    "candidate_applied": false
+    "candidate_applied": true,
+    "source_branch": "main",
+    "source_subpath": "skills/agent-reach"
   },
   "native_lifecycle_acceptance": {
     "fixture_same_ID_rollback": true,
@@ -91,8 +90,12 @@
     "live_all_seven_literal_links_and_complete_baseline_files_modes_preserved": true,
     "forward_update_held_six_removals": true,
     "direct_human_confirmation_recorded": true,
-    "GUI_update_applied": false,
-    "warm_selected_consumers": "Fleet-owned; unproved by fixture and filesystem equality"
+    "GUI_update_applied": true,
+    "warm_selected_consumers": "Fleet-owned; unproved by fixture and filesystem equality",
+    "live_all_six_files_modes_notice_equal": true,
+    "live_all_seven_literal_links_and_choices_preserved": true,
+    "no_force_public_Git_binding": true,
+    "native_check_not_skipped": true
   },
   "evidence": {
     "complete_official_source_baseline_candidate_and_useful_task": {
@@ -105,6 +108,10 @@
       "sha256": "afc1c124b5f585b6e61c586b8715e1b6790d61a8215274608f12317949bc4839",
       "members": 54,
       "bytes": 31767
+    },
+    "live_cutover": {
+      "path": "provenance/agent-reach/native160-live-GUI-acceptance-20261025.json",
+      "sha256": "196be35a9fde9725dfaa5657e1e19de256eaec21d0747155f3f844f1184bab07"
     }
   },
   "history": {
@@ -113,9 +120,14 @@
       "path": "provenance/agent-reach/lineage.json",
       "sha256": "b35e9cce98b25173667faf536c642228338c5227a3b03e5341d0c1b2599e5c12"
     },
-    "status": "Historical claims, companion-removal duties and prior pins are preserved verbatim in immutable Git; current observed fields above supersede outdated installed and pending-consent statements"
+    "status": "Historical claims, companion-removal duties and prior pins are preserved verbatim in immutable Git; current observed fields above supersede outdated installed and pending-consent statements",
+    "latest_complete_predecessor": {
+      "commit": "6ca831dc3ec6a56f2c5b94a06613573ac99a5e14",
+      "path": "provenance/agent-reach/lineage.json",
+      "sha256": "a5ef3abc45cd530864d86b1886d71aa373e707f24536b3ddb5a65e1fbf9f0113"
+    }
   },
-  "update_boundary": "Apply already-approved six removals only through original single-package GUI reimport; verify complete six-file1.6.0 bytes/modes, sameID, seven choices and actual consumers. Then use content-identical dry-run and original no-force set-source to this repository exact skills/agent-reach distribution. Local sources are skipped by CLI check; do not claim automated upstream checks or use raw templates, setup, direct deletion or force as substitutes. Retain full baseline and binding preimage until qualified cutover/rollback and Fleet release.",
+  "update_boundary": "Original same-ID1.6.0 GUI cutover and content-identical no-force main/skills/agent-reach Git binding are accepted. Check latest stable primary publisher independently of this necessary generated distribution. Preserve all original resources/notices and existing consumers; native source checking is not universal warm refresh.",
   "recovery": {
     "live_binding_preimage": {
       "type": "git",
@@ -126,12 +138,12 @@
     },
     "full_baseline": "Complete85-member archive/plan.json and baseline/ members; read exact existing member names before restoration",
     "owner": "Root source/native Manager; Fleet actual warm lifecycle",
-    "next_action": "Distinct supported original GUI reimport of the existing local source, verify exact six removals and apply approved update; no repeated human question",
-    "review_date": "2026-10-25"
+    "next_action": "Fleet verifies existing warm changed-body reads, native policies and lookup/invocation refusal/restoration; reuse accepted complete isolated rollback",
+    "review_date": "2026-10-26"
   },
   "limits": [
-    "The complete current source candidate is not the installed live package.",
-    "Original generator and fixture acceptance do not prove every route, warm-session refresh, natural triggering or causal model benefit.",
-    "No original source formatting, credential access, services, model changes or retired ToolHive restoration."
+    "Complete official generated1.6.0 is installed and native GUI/static reads are accepted; warm-session refresh, natural triggering and causal model benefit remain unproved.",
+    "The source tracks the necessary generated distribution main branch, not a new immutable publisher pin; raw official Git entries are templates.",
+    "No source formatting, credential access, service/model/session changes or retired ToolHive restoration."
   ]
 }
