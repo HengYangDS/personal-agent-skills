@@ -2614,9 +2614,12 @@ match. Full compiled/embedded exploitability remains unproved. Current Brew
 reports no outdated formula or cask at **2026-10-25 11:59:06 UTC**; this does not
 prove every Skill, Python environment, service or running Agent is current.
 All 35 unique public originals retain complete archive custody; the exact audit
-and task scratch is absent. Native old kegs have one bounded recovery consumer
-and 26 October review, not an automatic vulnerable yt-dlp fallback. Python 3.12,
-project locks, models, credentials and user windows were not write targets.
+and task scratch is absent. [Both old kegs are now natively released](agents-installed-2026-09-30.json#native_20261025_Btop_YtDlp_original_old_keg_release_and_current_source_preservation):
+Root confirms both exact roots absent and all current file/hash/mode/link inventories
+preserved. Complete old manifests remain, not old executable rollback. The 228
+additional yt-dlp files are native Python 3.15 bytecode caches with matching source
+and headers; execution equivalence was not re-proved. Python 3.12, project locks,
+models, credentials and user windows were not write targets.
 
 [OpenJDK and sccache native maintenance](agents-installed-2026-09-30.json#native_20261025_OpenJDK_Sccache_original_native_supply_and_CCSwitch_hold_closeout)
 accepts OpenJDK **27.0.1.0.3** and sccache **0.19.0**. The original formula
@@ -3181,6 +3184,15 @@ Manager/Raycast/OMX/RepoWise operation follows. Freeze each batch rather than
 restart qualification whenever another version appears.
 
 ### Exact local and remote closeout
+
+[The two original Homebrew keg releases](agents-installed-2026-09-30.json#native_20261025_Btop_YtDlp_original_old_keg_release_and_current_source_preservation)
+close the former bounded recovery consumer: **2,049 regular files / 35,354,464
+logical bytes**, with both exact roots independently absent. The complete native
+cleanup original has byte-exact custody in the existing JSON; historical manifests
+remain in their original archive. Current official source/mode/link inventories
+are preserved, including legitimate native bytecode caches. Physical reclamation
+and old executable rollback are not claimed. Root does no cleanup or test replay;
+all other warm-consumer, MCP, adopter, MEMORY and recovery duties stay open.
 
 [The CC Switch native configuration and upgrade cleanup](agents-installed-2026-09-30.json#native_20261025_CCSwitch4020_effective_native_config_upgrade_and_cleanup_acceptance)
 closes the exact temporary config directory, old **4.0.19** Caskroom and cache link,
