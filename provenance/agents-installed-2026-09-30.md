@@ -11,6 +11,13 @@ The same eight outcomes remain incomplete. This checkpoint routes changed work;
 the matching scope sections below and the fixed JSON receipts retain full
 requirements, original failures, accepted tasks and recovery conditions.
 
+[The retained Root MCP refresh](agents-installed-2026-09-30.json#native_20261025_Semantica_retained_Root_reregistration_and_released_recovery_acceptance)
+now reads both new policy/Agent-Skills draft bodies and four exact selected
+relationships after the native generation guard re-registers the original bridge.
+The initial refusal remains recorded; Root did not restart a service. The issuer's
+released recovery archive is absent. Reuse this accepted slice; universal
+freshness, warm Skills, permissions and GUI/catalog remain unfinished.
+
 [Original single-package GUI acceptance](agent-reach/native160-live-GUI-acceptance-20261025.json)
 now closes the approved Agent-Reach **1.6.0** cutover. Manager's existing removal
 dialog exposed the exact six approved paths and its native confirmation button.
@@ -1331,6 +1338,22 @@ Qwen's earlier isolated lifecycle remains dated acceptance; intentionally unused
 Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
+
+[The new retained-reader acceptance](agents-installed-2026-09-30.json#native_20261025_Semantica_retained_Root_reregistration_and_released_recovery_acceptance)
+closes two complete new source editions and four directed associations through
+this actual Root connection. The first generation-change request was refused
+without replay; a subsequent operation registered the original bridge, then
+all four selected reads passed. Both full node properties equal the issuer;
+five neighbor bodies match their edition hashes, including one historical policy.
+The issuer's elided neighbor-content projection is not a full original body;
+Root's complete responses remain in this native conversation.
+
+Original daemon 14452 and the exact released 7,587,827-byte recovery archive are
+absent. Current daemon 43306/generation and the only changed last-used connection
+bind this Root call bracket; no Root restart or graph/private-store write occurred.
+Whole-graph preservation is issuer-qualified. Source revocation, edge provenance
+transport, all-client refresh, natural triggering and unified GUI/argument policy
+remain unaccepted. Do not repeat this read or the issuer's completed native drain.
 
 [The current Semantica complete-read boundary](agents-installed-2026-09-30.json#native_20261025_current_department_Semantica_complete_read_and_relationship_acceptance)
 now includes two source-corrected department documents and six exact current
