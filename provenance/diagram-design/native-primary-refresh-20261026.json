@@ -1,0 +1,91 @@
+{
+  "observed_at_utc": "2026-10-25T21:30:12.351999+00:00",
+  "scope": "One changed official package within the three held-update request. No publisher modifications.",
+  "publisher_repository": "cathrynlavery/diagram-design",
+  "publisher_commit": "10cfad6a7be7f734a92d3d628e5fa344685d4f01",
+  "publisher_package": "skills/diagram-design",
+  "version_boundary": "Official plugin manifests identify 2.6.128; SKILL metadata remains 2.6. This is current default-branch content, not an invented published release.",
+  "manager_id": "46a15f99-fcfc-4c3a-85d2-0aaa9c676a42",
+  "source_preimage": {
+    "commit": "c0e3010ff307b00b251f533006fe8677e3e2d403",
+    "package": "skills/diagram-design"
+  },
+  "library_preimage": {
+    "repository": "HengYangDS/personal-agent-skills-library",
+    "commit": "ce8df49c519e61e906c8bbef40925844209668a7"
+  },
+  "changes": {
+    "modified": {
+      "references/import-mermaid.md": {
+        "sha256": "e94d8342c9bf4514bcace5422d29eb72cd17a23c49c13bc3ba1dea6e59036db3",
+        "bytes": 11943,
+        "mode": "0644"
+      },
+      "references/style-guide.md": {
+        "sha256": "74345f14edd26a69da6be3b619bfece61229f2873e6fbae17a39bb2503b7a7a4",
+        "bytes": 20692,
+        "mode": "0644"
+      },
+      "SKILL.md": {
+        "sha256": "f11aeec988fc5c690f6cdd279ec1f790279622dc1e07356c467af2311542cb7e",
+        "bytes": 30821,
+        "mode": "0644"
+      },
+      "scripts/mermaid_extract.py": {
+        "sha256": "fd176d5c616e49bc923fc271e0a14b022674e204d39b46673824db44f647b042",
+        "bytes": 60813,
+        "mode": "0644"
+      },
+      "scripts/self_check.py": {
+        "sha256": "444851f6e53f83d50920381df17cdd5f1b7a23cfba9c0ddda27786d78e53e2de",
+        "bytes": 34000,
+        "mode": "0644"
+      }
+    },
+    "added": [],
+    "removed": [],
+    "full_distribution_file_count": 289,
+    "publisher_body_local_edits": [],
+    "unchanged_official_parent_notices": [
+      "LICENSE",
+      "THIRD_PARTY_LICENSES.md"
+    ]
+  },
+  "qualification": {
+    "runtime": "Homebrew Python 3.12.15",
+    "original_test_self_check_exit": 0,
+    "original_verify_mermaid_import_exit": 0,
+    "original_same_id_fixture_update_exact_rollback_restoration": true,
+    "unexposed_fixture_projection_full_read_withdraw_refusal_restore": true,
+    "fixture_scope": "Original Manager local-source operation and filesystem reader, not a running user Agent or a new model task."
+  },
+  "evidence": {
+    "archive": "provenance/diagram-design/native-primary-refresh-20261026.zip",
+    "sha256": "54a923d8aba6685c0c1b339294e8fb5b37038c9d38d87d3bb571298229461ac8",
+    "bytes": 66122,
+    "members": 6
+  },
+  "promotion": "Qualified source only; publication and live same-ID update not yet accepted.",
+  "preserve": {
+    "selected_agents": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "tags": [
+      "design"
+    ],
+    "presets": [],
+    "Hallmark_id": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
+    "hf_cli_id": "2f4ecde5-45ff-4927-b8dc-2a2e3cbdfbad",
+    "hf_cli_selected_agents": []
+  },
+  "unproved": [
+    "Changed body loading, native withdrawal/refusal/restoration and natural triggering on every running Agent."
+  ],
+  "housekeeping": {
+    "exact_owned_root": "build/evidence/diagram-design-20261026-current",
+    "release_condition": "Remove after full signed source/archive remote custody and exact native live acceptance; preserve existing native caches, sessions and recovery."
+  },
+  "whole_goal_complete": false
+}
