@@ -22,6 +22,10 @@ is deleted.
 
 [Hallmark 2.0.0, diagram-design 2.6 and hf-cli](skill-stack-doctor/native-three-notice-updates-20261025.json)
 have complete official-content updates, preserved IDs, notices and selections.
+The [26 October primary-publisher refresh](diagram-design/native-primary-refresh-20261026.json)
+advances diagram-design to the unchanged official 2.6.128 source: five modified
+files, no additions or removals. Native distribution checks and actual publisher
+currency remain separate; all 289 package files include the unchanged notices.
 Hallmark uses its direct publisher; the other packages retain complete unchanged
 publisher procedures and parent notices. Original Manager reads match their full
 entries, and its accepted GUI checks clear the held updates. hf-cli remains
