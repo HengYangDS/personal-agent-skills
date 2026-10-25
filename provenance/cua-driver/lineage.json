@@ -156,5 +156,31 @@
     },
     "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
     "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "native_release_policy_20261026": {
+    "at_utc": "2026-10-25T18:44:25.587655+00:00",
+    "evidence": "provenance/cua-driver/native-release-policy-20261026.zip",
+    "archive_bytes": 53845,
+    "archive_sha256": "7def8906716eb8845e095b605bc76aa96771fd355d45de2bb00f47a2db23dc29",
+    "source_revision": "85e2b1318bd77ccf3cfa88ccdf875a4bb7eaed19",
+    "source_contract": "ReleaseChannel::from_version uses exact x.y.z for stable, canonical -nightly.date.run for nightly. version_check explicitly ignores GitHub prerelease flags while this pre1.0 project publishes ordinary releases that way.",
+    "installer_contract": "release_source resolves the installer baked version first, then API/feed fallbacks, excluding explicitly withdrawn versions. The current installer pins0.37.0 and withdraws only0.28.3; it was read, not executed.",
+    "current_runtime": "Native original program0.38.0 is a stable-shaped version; latest_version0.37.0 is the published installer selection, not a reason to invent a beta defect or downgrade.",
+    "native_preview": {
+      "skill_id": "d6f4b572-e20c-4939-ad75-18f8d364a00c",
+      "name": "cua-driver",
+      "previous_source_type": "git",
+      "previous_source_ref": "https://github.com/trycua/cua.git",
+      "clone_url": "https://github.com/trycua/cua.git",
+      "subpath": "libs/cua-driver/rust/Skills/cua-driver",
+      "branch": "cua-driver-rs-v0.38.0",
+      "revision": "85e2b1318bd77ccf3cfa88ccdf875a4bb7eaed19",
+      "content_changed": true,
+      "dry_run": true
+    },
+    "notice_and_same_ID_boundary": "The candidate Git subtree has11 publisher files while the current12-file complete package also retains the root MIT notice. Direct wholesale force would not preserve that added notice under the documented resolver contract; no force/apply occurred. The complete release-package workflow requires explicit replacement confirmation and normal same-ID fixture/update/rollback with the notice and four selections preserved.",
+    "next_action": "Await the exact human source-replacement decision. On approval, qualify the complete notice-preserving normal same-ID update and rollback before any central cutover, then reconcile actual selected consumers through their existing writers. On refusal, preserve the current complete0.36 source and0.38 program. No unchanged updater/GUI trials, runtime downgrade, new daemon or automatic extra links.",
+    "review_date": "2026-10-27",
+    "whole_goal_complete": false
   }
 }

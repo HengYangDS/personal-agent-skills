@@ -99,16 +99,23 @@ The current carrier falls from 7,310,166 to 4,755 bytes, a 7,305,411-byte logica
 working-tree reduction. This does not replay cleanup, retire original history,
 measure physical disk reclamation or qualify another consumer.
 
-The same receipt records a distinct Cua maintenance boundary: the original
-program reports 0.38.0 and selected `stable`, while a forced fresh native check
-selects 0.37.0 with no update. GitHub marks both releases as prereleases. The
-current full Skill entry declares 0.36.0; its dated source-binding record is not
-a fresh native-row read. Preserve the current owner, channel, binding and four
-consumers. Root next resolves the supported release contract before qualifying
-any full same-ID source replacement and rollback. No executable downgrade,
-force rebind, new daemon or rejected GUI bypass is authorized by this diagnosis.
-The six imports retain their already-reviewed complete original workflows; this
-read did not establish new upstream currency or replacement equivalence.
+[The original Cua release contract](agents-installed-2026-09-30.json#native_20261026_Cua_original_release_contract_and_notice_preserving_source_gate)
+now resolves the version distinction. Its fixed source treats exact `x.y.z`
+as stable and canonical nightly suffixes separately; GitHub prerelease flags
+are intentionally ignored while this project is pre-1.0. The original installer
+pin is 0.37.0 and withdraws only 0.28.3. Current 0.38.0 is stable-shaped; no
+executable downgrade, channel change or installer execution occurred.
+
+The original Manager preview resolves the exact 0.38.0 commit with changed
+content. Its eleven-file Git subtree omits the root MIT notice retained in the
+current twelve-file package. A blind force rebind is not a licensed full-package
+update. The exact human replacement decision is pending; on approval Root next
+qualifies the complete notice-preserving normal same-ID update and rollback,
+then the existing writers finish the four selected consumers. Complete public
+source originals are retained in the linked archive. No new daemon, automatic
+extra agent links or rejected GUI route is used. The six imports retain their
+already-reviewed complete original workflows; no new upstream currency or
+replacement equivalence is inferred from their unchanged read.
 
 Agent-Reach's existing Gateway read/withdraw/refuse/restore is accepted below.
 The three newly updated packages still require their selected warm-consumer
