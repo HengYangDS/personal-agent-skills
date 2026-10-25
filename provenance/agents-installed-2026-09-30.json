@@ -99,7 +99,7 @@
       "running_Hermes_or_Claude_acceptance": false
     },
     "preservation": "Only the two declared progress files change. Preserve complete predecessor records, all other JSON values, official packages, central IDs/source/selections, native models/credentials/services and foreign work.",
-    "publication_and_cleanup": "Same-batch signed source publication, exact remote readback and native formatter/test cleanup remain required; no new execution directory or source copy is introduced.",
+    "publication_and_cleanup": "Same-batch signed source publication, exact remote readback and native formatter/test cleanup remain required. Unauthenticated raw HTTP returned 404 after the verified native Git push; it is not a missing-commit or authentication finding. Use the existing authenticated native Git transport and one bounded temporary bare readback peer under build/runtime/work; verify complete remote trees and both changed blob bodies, then retire only that exact peer. No persistent source copy is introduced.",
     "whole_goal_complete": false
   },
   "native_20261026_diagram_design_primary_publisher_refresh": {
