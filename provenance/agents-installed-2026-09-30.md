@@ -22,6 +22,13 @@ rebinding passed; native source checking no longer skips this package. The
 original UV-owned CLI also reports distribution version **1.6.0**. These are
 source, GUI and filesystem acceptance, not warm-session or natural-triggering proof.
 
+[One actual updated-Skill GitHub task](agents-installed-2026-09-30.json#native_20261025_Agent_Reach160_Manager609_complete_live_read_task_acceptance)
+reads Issue 609 through original Agent-Reach 1.6.0 in 2.178 seconds. Its complete
+body matches the independent native GitHub API and the preserved original,
+apart from exactly one terminal newline. The issue remains open with zero
+comments: the accepted foreground cutover does not fix background accessibility.
+No new controller, patch, channel installation or model call follows this result.
+
 [Manager Issue 609](https://github.com/xingkongliang/skills-manager/issues/609)
 contains the fixed-source evidence and a request for distinct accessible actions
 without weakening the guard. Its corrected complete body was read back exactly.
@@ -707,6 +714,15 @@ Instagram search/profile/posts failures; Root did not reproduce those site calls
 The useful decision is to keep them unqualified and not enable, re-login or retry
 them. Current native GitHub reading passes; natural triggering and model advantage
 are unproved. [Finite official Agent-Reach qualification](agents-installed-2026-09-30.json#native_20261024_Agent_Reach160_complete_source_useful_task_and_guarded_lifecycle_closeout) owns the complete result and bounded call.
+
+[The post-cutover native task](agents-installed-2026-09-30.json#native_20261025_Agent_Reach160_Manager609_complete_live_read_task_acceptance)
+now retrieves the complete Manager Issue 609 through the installed 1.6.0 Skill
+and original GitHub channel. Full API comparison accepts precisely one terminal
+newline normalization, not arbitrary trimming. Keep the issue's background-AX
+request open while reusing the completed local foreground cutover. This accepts
+an actual useful Root retrieval and decision; natural triggering, model advantage
+and warm Hermes use remain unproved. The full original issue body stays at its
+fixed Git/JSON pointer instead of another copied capture.
 
 [The complete 24 October Skills reference](agents-installed-2026-09-30.json#native_20261024_complete_current_Skills_reference_and_retrospective_delivery)
 presents a dated pre-withdrawal snapshot of 272 central packages, 585 choices
