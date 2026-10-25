@@ -43,6 +43,17 @@ guarded automatic Mac App reopening for an exhausted account using Magpie.
 No candidate App was launched or installed. This source gate does not qualify
 unified production GUI/marketplace, consumer migration or runtime recovery.
 
+[The MEMORY transition-material release](agents-installed-2026-09-30.json#native_20261026_MEMORY_transition_recovery_release_and_native_reader_boundary)
+closes five original-owner reversal-artifact retention duties. Root verifies those
+exact paths absent, the unique 0600 migration-failure receipt retained, and all
+three selected native documents equal signed `d55f078`. The owner records
+4,399,165,395 logical regular bytes retired; physical APFS reclamation is not
+measured. The corrected original AIGW bridge reader is accepted by its native owner.
+All six Repair2 actions remain unaccepted: native send termination and strict
+synthesis/history admission are still missing at the inspected gates. Keep the
+existing protections and required originals; do not recreate released backups,
+repeat accepted reads or promote a partial guard.
+
 Agent-Reach's existing Gateway read/withdraw/refuse/restore is accepted below.
 The three newly updated packages still require their selected warm-consumer
 acceptance. Source equality and the cleared update prompt do not close those
