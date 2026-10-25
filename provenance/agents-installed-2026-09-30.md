@@ -171,10 +171,26 @@ now has independent acceptance: the native returned paragraph matches the curren
 and the daemon is again stopped. The original owner preserves the complete private
 read and lifecycle results; its registration stage is absent. This accepts one
 bounded text-read task, not the entire document or visual/input capability.
-Permanent startup, native authorization/TCC integration, effectful UI and old
-runtime release remain open. The installed Skill is still 0.36; neither its
+Permanent startup, native authorization/TCC integration, broader visual/input
+workflows and old runtime release remain open. The installed Skill is still 0.36; neither its
 source replacement nor the RepoWise 0.59 transition follows from this task.
 Reuse the accepted read/stop result rather than start another runtime to repeat it.
+
+[The original CuaDriver source-navigation batch](agents-installed-2026-09-30.json#native_20261026_Cua038_original_source_navigation_independent_acceptance)
+also has bounded independent acceptance: the original Obsidian file link opens
+its exact source workbook, and the native WPS window's selected A4 literal matches
+the complete unchanged XLSX source. The successful evidence is
+`wps-workbook-current.json`, window 6647; the earlier empty degraded read of
+window 6643 remains a failure. The returned tree is not truncated but declares
+`elements_complete: false`, so it does not prove the whole workbook or document.
+One original Open Link press is verified without pressing the persistent-consent
+checkbox. The original final WPS window list is empty, Obsidian reading mode is
+restored, and the current daemon is stopped. All 24 complete native payloads and
+24 AppleDouble metadata members remain in the private archive, including the
+first deadline failure and successful bounded recovery. This finalized batch can
+be accepted while its parent task continues. Exact pixels, scroll/frontmost state,
+HR actions, broader authorization/input and source/runtime replacement remain
+unproved. Reuse this navigation; no GUI replay or private-body publication.
 
 ### Next operations and completion evidence
 
