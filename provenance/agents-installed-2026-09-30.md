@@ -21,10 +21,25 @@ objects for all 557,699 preserved-ref rows, the installed HEAD and frozen offici
 ancestry, with unchanged HEAD, references and worktree status. No Root download,
 configuration write, service restart or vendor patch occurred.
 
-This is Git object-availability acceptance, not completed RepoWise index/history
-analysis, graph completeness, argument consent or warm Skill recovery. Fleet alone
-next completes the original full index refresh and proves actual current-source
-history/churn/ownership results. All other lifecycle, MEMORY Repair 2.x,
+[Original Git object-store housekeeping](agents-installed-2026-09-30.json#native_20261025_Hermes_native_pack_deduplication_and_RepoWise_deadline_boundary_acceptance)
+is independently accepted: all 561,253 reachable and unreachable object IDs,
+references and worktree state are preserved; 69 obsolete pack members are absent
+and all seven current members match native metadata. Logical pack-store use fell
+by 380,791,337 bytes. Physical disk reclamation is not independently measured.
+The issuer's original two-pack validation is retained without a Root replay.
+
+The original 600-second preview and 2,400-second full RepoWise update both stopped
+at their caller-owned deadlines; their recorded processes are absent. Actual retained
+MCP calls recognize full Git tier and report 5,731 generated file pages, but
+history coverage is null, the native commit cap is 500, graph scope still carries
+its unavailable notice and stored health dates from 24 October. Counts, a rebuilt
+graph plan and available search metadata do not qualify complete persistence,
+current-source health or warm recovery.
+
+Fleet alone now verifies partial-write/recovery boundaries and diagnoses the
+original generation bottleneck before a supported full-scope reopening. Do not
+repeat the unchanged update, keep increasing its timeout, disable required history
+or patch a vendor. All other consent, GUI/catalog, warm Skill, MEMORY Repair 2.x,
 ETHOS/adopter, supplier and recovery duties remain open as declared below.
 
 Skills Manager remains the sole operating Skills owner. Magpie is the selected
@@ -35,19 +50,19 @@ Python 3.12, project locks, models, credentials, foreign work and original evide
 
 ### Next operations and completion evidence
 
-| Outcome                                                                                                       | Existing owner                              | Next action and acceptance                                                                                                                                          |
-| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Complete sources](#complete-useful-skill-sources)                                                            | Root; Fleet for policies                    | Reuse accepted Agent-Reach cutover and complete rollback; finish actual warm reads/refusal/restoration and remaining import/OMH, notices and publisher obligations. |
-| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet for Hermes/RepoWise; Root otherwise   | Complete warm changed-body reads and exact lookup/invocation refusal/restoration; reuse accepted tasks without claiming universal selection.                        |
-| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude     | Reuse qualified activation/full reads; finish effective original GUI and actual selected refs, extras, stricter policies and warm recovery.                         |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Native MCP/client owners; Fleet for indexes | Fleet completes original full RepoWise refresh and history/churn/ownership reads; finish consent, GUI/catalog and connected recovery gates.                         |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holder, adopters and DDWG          | Reuse accepted release and isolated dirty-state upgrade/rollback; finish published-runtime adoption, interruption and safe removal with existing owners.            |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                       | Reuse accepted short-screen History repair; complete all six Repair 2.x duties at changed native recovery/client/official-guard gates; no scheduler.                |
-| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root Manager/Agent-Reach; native owners     | Finish admitted cutovers and warm/hook/guest/recovery duties; preserve Python3.12, locks, models, credentials, accepted risks and intentional non-use.              |
-| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed owner                         | Verify actual effects and preserved state, signed full publication/readback, then exact consumer-released cleanup.                                                  |
+| Outcome                                                                                                       | Existing owner                              | Next action and acceptance                                                                                                                                             |
+| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Complete sources](#complete-useful-skill-sources)                                                            | Root; Fleet for policies                    | Reuse accepted Agent-Reach cutover and complete rollback; finish actual warm reads/refusal/restoration and remaining import/OMH, notices and publisher obligations.    |
+| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet for Hermes/RepoWise; Root otherwise   | Complete warm changed-body reads and exact lookup/invocation refusal/restoration; reuse accepted tasks without claiming universal selection.                           |
+| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude     | Reuse qualified activation/full reads; finish effective original GUI and actual selected refs, extras, stricter policies and warm recovery.                            |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Native MCP/client owners; Fleet for indexes | Fleet verifies partial writes/recovery and the native generation bottleneck; reopen full scope only after a supported change, then finish consent/GUI/connected gates. |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holder, adopters and DDWG          | Reuse accepted release and isolated dirty-state upgrade/rollback; finish published-runtime adoption, interruption and safe removal with existing owners.               |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                       | Reuse accepted short-screen History repair; complete all six Repair 2.x duties at changed native recovery/client/official-guard gates; no scheduler.                   |
+| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root Manager/Agent-Reach; native owners     | Finish admitted cutovers and warm/hook/guest/recovery duties; preserve Python3.12, locks, models, credentials, accepted risks and intentional non-use.                 |
+| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed owner                         | Verify actual effects and preserved state, signed full publication/readback, then exact consumer-released cleanup.                                                     |
 
 The complete predecessor checkpoint and all eight prior actions remain at
-[signed 86da1db6](https://github.com/HengYangDS/personal-agent-skills/blob/86da1db684f248bfc84fb4cbf1954937d7787f57/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+[signed dc34d4f2](https://github.com/HengYangDS/personal-agent-skills/blob/dc34d4f2d5d833a95850d656650529055b35dd8e/provenance/agents-installed-2026-09-30.md#current-checkpoint)
 and its complete JSON /next_actions. The new receipt binds their exact digest
 and preserves all unchanged action values; this is forward-only compaction.
 
