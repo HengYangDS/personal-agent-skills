@@ -118,6 +118,16 @@ native-assertion qualified, not a fresh read of the removed fixture. Tasks
 review/archive and actual release/adopter/lifetime acceptance are not complete.
 Reuse this package-only result rather than repeat it.
 
+[Two current publisher-signed Apps](agents-installed-2026-09-30.json#native_20261026_Typora_Stats_original_bundle_and_native_owner_version_acceptance)
+now independently match their fixed stable cask versions: Typora **1.14.15**
+and Stats **3.0.23**. Both original deep/strict code-seal checks pass. The Stats
+main process maps the exact current executable inode; no Typora main process
+was observed. Brew records Typora 1.14.15 but still records Stats 3.0.22, with
+native auto-updates declared. Do not label the earlier hung Brew command passed
+or reinstall/edit its receipt merely for equality. Root ran no installer, GUI
+test, restart or private-state read. Functional GUI results remain native-owner
+qualified; this is not whole-machine or all-consumer currency.
+
 [The Cua release/source qualification](agents-installed-2026-09-30.json#native_20261026_Cua_original_release_contract_and_notice_preserving_source_gate)
 classifies the executable's 0.38.0 version as stable; the installer pin of 0.37.0 is not a
 downgrade instruction. The current complete Skill retains its MIT notice, which
@@ -2710,6 +2720,13 @@ equivalence still require their named native owners and material entry gates.
 This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
+
+Reuse the [exact-two-App current-version acceptance](agents-installed-2026-09-30.json#native_20261026_Typora_Stats_original_bundle_and_native_owner_version_acceptance).
+Typora 1.14.15 agrees with its native Brew record. Stats is actually 3.0.23,
+with a valid publisher seal and exact current main-file mapping, while Brew
+still records 3.0.22. Keep these authorities separate; do not repeat the failed
+service-query upgrade or edit native metadata to make a label green. No broader
+frozen hook, guest, service or running-Agent duty is completed by these reads.
 
 [Two additional native updates and exact closure](capability-admission/native-maintenance-btop-ytdlp-20261025.json)
 now accepts btop **1.4.8** and yt-dlp **2026.10.21_1**. The latter is the same

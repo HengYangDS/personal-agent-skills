@@ -1,4 +1,98 @@
 {
+  "native_20261026_Typora_Stats_original_bundle_and_native_owner_version_acceptance": {
+    "observed_at_utc": "2026-10-25T21:20:23.931662+00:00",
+    "kind": "Read-only exact-two-App stable-version and native owner acceptance; no installation or GUI replay",
+    "native_owner": "Original /opt/homebrew/bin/brew and each unmodified publisher-signed App",
+    "native_commands": [
+      "brew info --cask --json=v2 stats typora (HOMEBREW_NO_AUTO_UPDATE=1, closed stdin,35-second native deadline)",
+      "codesign --verify --deep --strict <exact App>",
+      "codesign --display --verbose=4 <exact App>; selected public publisher identity only",
+      "ps exact main-executable match; lsof -a -p4707 -d txt -Ffni; no private environment, account, state or helper inventory"
+    ],
+    "exact_results": [
+      {
+        "cask": "stats",
+        "installed_version_record": "3.0.22",
+        "stable_cask_version": "3.0.23",
+        "bundle": "/Applications/Stats.app",
+        "bundle_id": "eu.exelban.Stats",
+        "actual_bundle_version": "3.0.23",
+        "bundle_build": "851",
+        "auto_updates": true,
+        "publisher_url": "https://github.com/exelban/stats/releases/download/v3.0.23/Stats.dmg",
+        "cask_sha256": "016517d559251f486aa0a47549de34c7dff56102392fa6273a58b0b2b815f392",
+        "publisher_team": "RP2S87B72W",
+        "codesign_deep_strict_exit": 0,
+        "info_sha256": "4f7c11cfa61816a33d8cc008d889c17e342ec6d0b41788542933a5a6a234cb82",
+        "executable_sha256": "0c7a3090bef94f28135f39acdd2fc4a251f6e409557139d8a615d3eee5df8e8e",
+        "executable_bytes": 801040,
+        "executable_mode": "0755",
+        "observed_main_process": {
+          "pid": 4707,
+          "loaded_text_inode": 4002822770,
+          "current_executable_inode": 4002822770,
+          "literal_loaded_text": "/Applications/Stats.app/Contents/MacOS/Stats",
+          "lsof_exit": 0,
+          "exact_loaded_file_matches": true
+        }
+      },
+      {
+        "cask": "typora",
+        "installed_version_record": "1.14.15",
+        "stable_cask_version": "1.14.15",
+        "bundle": "/Applications/Typora.app",
+        "bundle_id": "abnerworks.Typora",
+        "actual_bundle_version": "1.14.15",
+        "bundle_build": "7789",
+        "auto_updates": true,
+        "publisher_url": "https://downloads.typora.io/mac/Typora-1.14.15.dmg",
+        "cask_sha256": "6f376ef9a61f06470650d24c2e6478947a9a5dc4e30fe641ae266b06bd892451",
+        "publisher_team": "9HWK5273G4",
+        "codesign_deep_strict_exit": 0,
+        "info_sha256": "782336524860def03bf34837fe51621748c21ef4f5be0d6898f51ca7df2535df",
+        "executable_sha256": "036737946036784f539a3554716f23954e3fe2b7a6c819dd7fb41fcff0943875",
+        "executable_bytes": 3324464,
+        "executable_mode": "0755",
+        "observed_main_process": null
+      }
+    ],
+    "qualified": [
+      "Both current on-disk App versions equal the fixed stable cask versions",
+      "Both complete signed App seal checks return zero and identify the expected publisher",
+      "Stats main process maps the exact current main executable inode",
+      "Typora installed version record agrees with its current App; no Typora main process was observed"
+    ],
+    "issuer_qualified_only": {
+      "thread_id": "019f73f9-9810-7360-ae11-9a4068acf718",
+      "completed_turn": "01a174bf-9c1d-7680-ac1c-907a2e48aea3",
+      "claims": [
+        "Original Typora render/edit/save and exact test-instance exit",
+        "Original Stats real CPU-display acceptance",
+        "Private App-state before/after metadata preservation"
+      ]
+    },
+    "stats_owner_boundary": "The App is3.0.23 while Brew records3.0.22. auto_updates is true. This is not proof that the previous Brew upgrade completed, nor authority to edit its receipt or reinstall merely for label equality. The current exact main-file mapping is independently observed; private state and whole process memory are not read.",
+    "unproved": [
+      "Complete original-DMG/current-App file parity by Root",
+      "Functional GUI requalification by Root",
+      "Stats Brew upgrade transaction completion or receipt reconciliation",
+      "Whole workstation, all running Agents/hooks/plugins or remaining frozen services currency",
+      "Absence of all binary dependency vulnerabilities"
+    ],
+    "complete_prior_action": {
+      "signed_commit": "0921990502da79cde04d0a0be79eb881e64d3edc",
+      "git_path": "provenance/agents-installed-2026-09-30.json",
+      "json_pointer": "/next_actions/6",
+      "utf8_sha256": "f8604b85b8a19100b9c05457a72d4a30f280fc3091f9f288614ce32a79b52a00"
+    },
+    "effects": {
+      "software_install_upgrade_reinstall_restart": false,
+      "receipt_or_private_state_edits": false,
+      "models_credentials_project_locks_or_user_focus_changes": false,
+      "new_scratch_or_controller": false,
+      "whole_goal_complete": false
+    }
+  },
   "native_20261026_ETHOS_alpha14_retained_installed_package_snapshot_independent_acceptance": {
     "observed_at_utc": "2026-10-25T21:05:31.913771+00:00",
     "kind": "Independent read-only acceptance of the original macOS ARM64 package-only retained upgrade, rollback and reactivation; no foreign tests or installation replay",
@@ -1910,7 +2004,7 @@
     "Complete MCP results, consent and lifecycle | Fleet RepoWise source/store; existing MCP and native host owners; Root accepts public originals | Reuse /native_20261026_RepoWise_authoritative_definition_and_retained_original_health_delivery: the authoritative 0.59 definition is delivered and the original stored-health read succeeds without recomputation, but the source/store-bound original runtime is still 0.58 (issuer-qualified). Reuse the captured-renderer/reset-boundary correction at /native_20261026_Hermes_original_Desktop_renderer_recovery_and_reset_boundary. The original screen now renders the OMH4.0.2 global panel but has no focused session. The existing human reset-intent clarification must determine eligible original conversation selection before any warm-use/history action; do not compress the empty reset child or restore historical state by assumption. Next qualify a permitted exact-service original-host refresh with its current-chat holder bound, then verify 0.59 image, complete useful read and connected withdrawal/refusal/restoration before releasing old holders/recovery. No repeated scans, idle-reconnect assumption, rejected GUI bypass, unknown-PID signals or global restart. Preserve source/template freshness, consent, GUI/catalog and earlier duties. Complete predecessor: signed c9efe0ab49b85a247e0f4b9b604add6e6087f934, this path, /next_actions/3.",
     "One native task-artifact completion contract | Existing ETHOS holders, retained-runtime owner019f4fbf-b0b7-7e22-85ea-9c546512972e, adopters and DDWG | Reuse alpha13 publication, the seven-path ELOC retirement and the prior a3d9f72d4 package fixture. The changed original alpha14 package-only upgrade/rollback/reactivation is independently accepted at /native_20261026_ETHOS_alpha14_retained_installed_package_snapshot_independent_acceptance: complete report/events,273942925-byte archive and100814478-byte wheel agree; the real changed runtime bodies match signed8c98ae3. This is not published/current installed-adopter or legacy-identity authoring acceptance. The existing native writer next completes retained-adopter-migration2.1/2.2, then3.1/3.2 through the original owners, followed by exact release/installed-consumer/lifetime/recovery and retirement. Do not rerun the accepted package-only journey. Root observes only, with no foreign tests, installs, tags, lanes or cleanup. Preserve general retained-topic migration,DR-0016,DDWG/tasks2.40/3.5, source coverage and every earlier platform/attestation/recovery duty. Complete predecessor: signed782a7c440ccad432b4c683f3ca5eab912cb95bde,this path,/next_actions/4; no scheduler.",
     "Active-work retrospective and MEMORY closure | Existing MEMORY owner | Reuse the accepted History UI and transition release; retain all six Repair2 duties, strict synthesis/history admission and original-client recovery. The current native owner turn is failed/systemError after a platform safety rejection, recorded at /native_20261026_MEMORY_owner_turn_failure_preserved_runtime_boundary; this does not prove a deployed service failure. Its reported real transport/database-disconnection race remains issuer-qualified and unaccepted; no partial guard is promoted. The existing owner next resolves a permitted continuation and exact test-resource/evidence custody before equivalent native repair acceptance. Do not retry the unchanged rejected request, reroute to evade it, restart services, release protection or recreate old recovery. Review at about 60 active minutes and before closeout without a scheduler. Complete predecessor: signed 4564ba19e44517cfc7af1238b51a360b5f94c321, this path, /next_actions/5.",
-    "Latest-stable maintenance | Root/native installation owners; Fleet warm consumers | Reuse accepted btop1.4.8 and yt-dlp2026.10.21_1/Brotli1.2.1, native old-keg release and preserved Python cache boundaries. Cua stable/nightly and installer-version authority is now qualified at /native_20261026_Cua_original_release_contract_and_notice_preserving_source_gate; native latest0.37 is the published installer pin, while current0.38 has the stable version shape. Do not downgrade, alter the channel, promote a notice-less package or add automatic agent links. The requested full-Skill replacement decision is separate from executable lifecycle. Reuse original OMH4.0.2 managed-plugin wheel/current-byte and native registration acceptance at /native_20261026_OMH402_managed_plugin_official_wheel_and_original_registration_independent_acceptance; the remaining plugin duty is warm dispatch and downgrade/use recovery, not installation replay. Existing owners finish remaining frozen hooks/guest/service/recovery duties without release chasing, changing Python3.12, locks, models, credentials, accepted risk or intentional non-use. Complete predecessor: signed6b3220f93d857f4f7f0ae0c5da544681d6f2cd81, this path, /next_actions/6.",
+    "Latest-stable maintenance | Root/native installation owners; Fleet warm consumers | Reuse /native_20261026_Typora_Stats_original_bundle_and_native_owner_version_acceptance: current Typora1.14.15 matches Brew; current signed Stats App3.0.23 and its exact main-file mapping are accepted, while Brew still records3.0.22. Do not count the prior hung Brew command as passed or reinstall/edit metadata just for labels. Reuse accepted btop1.4.8 and yt-dlp2026.10.21_1/Brotli1.2.1, native old-keg release and preserved Python cache boundaries. Cua stable/nightly and installer-version authority is now qualified at /native_20261026_Cua_original_release_contract_and_notice_preserving_source_gate; native latest0.37 is the published installer pin, while current0.38 has the stable version shape. Do not downgrade, alter the channel, promote a notice-less package or add automatic agent links. The requested full-Skill replacement decision is separate from executable lifecycle. Reuse original OMH4.0.2 managed-plugin wheel/current-byte and native registration acceptance at /native_20261026_OMH402_managed_plugin_official_wheel_and_original_registration_independent_acceptance; the remaining plugin duty is warm dispatch and downgrade/use recovery, not installation replay. Existing owners finish remaining frozen hooks/guest/service/recovery duties without release chasing, changing Python3.12, locks, models, credentials, accepted risk or intentional non-use. Complete predecessor: signed6b3220f93d857f4f7f0ae0c5da544681d6f2cd81, this path, /next_actions/6.",
     "Exact local and remote closeout | Root and each changed native owner | Reuse accepted source/store and lifecycle receipts and /native_20261026_existing_historical_capture_reference_closeout. Root preserves full immutable originals and closes only manifest-qualified disposable resources; large required evidence is not garbage. Existing MCP/source owners retain connected-recovery and source/template duties. The MEMORY repair turn's safety failure is not authority to delete/restart deployed state or promote a partial guard. Progress stays in the two existing files; no new ledger, service or controller. Warm Skills, full source/history/template, six MEMORY Repair2, adopter and supplier duties remain incomplete. Complete predecessor: signed f6d80cc29d7516febe03ab2f9ffb0c9f462157fd, this path, /next_actions/7. The original25702-row housekeeping manifest now resolves through immutable Git at /native_20261026_manifest_reference_closeout_and_Cua_channel_boundary; complete reconstruction and unchanged acceptance fields passed. Preserve this custody and use only changed owner deliveries, not another cleanup replay."
   ],
   "expanded_risk_classification": {
