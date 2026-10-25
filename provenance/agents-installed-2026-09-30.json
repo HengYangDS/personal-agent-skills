@@ -44627,5 +44627,38 @@
     "recovery_released": false,
     "review_date": "2026-10-27 or earlier changed native-owner delivery; no automatic retry",
     "whole_goal_complete": false
+  },
+  "native_20261026_current_checkpoint_history_and_action_alignment": {
+    "observed_at_utc": "2026-10-25T19:18:36.843262+00:00",
+    "kind": "Current checkpoint factual correction and forward-only history custody; no runtime upgrade or policy change",
+    "diagnosed_gap": "Current-checkpoint prose and its MCP next-operation row still described superseded health timeout/date state after the accepted 0.59 source/cache/definition delivery; they contradicted the current JSON action 3",
+    "source_owner": "provenance/agents-installed-2026-09-30.json#/next_actions; eight unchanged owner/action/acceptance contracts",
+    "complete_predecessor": {
+      "git_commit": "8b8dbb6884c617a4dff9bfa77a875428a43cc02d",
+      "git_path": "provenance/agents-installed-2026-09-30.md",
+      "git_blob": "b1ea7695be55ebf7af0609bcba9b35e7314d9219",
+      "full_bytes": 312169,
+      "full_sha256": "99dbd965e00db5ecc95b7301d9cd5ef992e0eaa05da4df4b7712564868e2cb83",
+      "section": "Complete ## Current checkpoint, before ## Facts",
+      "section_start_byte": 301,
+      "section_end_byte_exclusive": 19657,
+      "section_bytes": 19356,
+      "section_sha256": "bc86af3c5e7144ac44ef1eb962005115064620bfeac3208647a2b01bea0f581c",
+      "full_remote_body_already_verified": true
+    },
+    "changed_scope": {
+      "current_checkpoint_bytes": 10166,
+      "prior_lines": 233,
+      "current_lines": 102,
+      "prefix_and_suffix_byte_equal": true,
+      "eight_actions_unchanged": true,
+      "all_selected_record_links_resolve": true,
+      "facts_detailed_next_actions_and_evaluation_sections_unchanged": true,
+      "current_checkpoint_sha256": "f905f488573ed905c19b3e5ce068a082b748662b702c4830da93efeb779ec801"
+    },
+    "acceptance": "Current summary preserves the original0.58 runtime gap separately from accepted0.59 definition/stored-health delivery; eight next operations agree with the unchanged native JSON actions. Full old timeout/history observations and all outcome duties remain in the signed complete predecessor and existing receipts",
+    "review_scope": "Self-reviewed exact checkpoint against fixed accepted originals and current JSON actions; no independent reviewer, universal trigger guarantee or new lifecycle acceptance",
+    "preservation": "Only the current checkpoint in the existing Markdown progress owner and this small receipt in its existing JSON sibling change. No source/library/configuration/runtime/model/credential/session/lock or vendor writes; no new controller, ledger, scheduler or disposable artifact",
+    "whole_goal_complete": false
   }
 }

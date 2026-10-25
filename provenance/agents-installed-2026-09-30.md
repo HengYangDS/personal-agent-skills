@@ -7,236 +7,105 @@ separate acceptance.
 
 ## Current checkpoint
 
-[The three held Skill updates](skill-stack-doctor/native-three-notice-updates-20261025.json)
-are now applied: Hallmark 2.0.0, current official diagram-design 2.6 and hf-cli
-generated with Hugging Face Hub 2.3.0. All complete bytes/modes, three original IDs,
-notices and nine selected pairs agree; hf-cli remains undeployed. Original Manager
-checks report `up_to_date`, and its GUI shows disabled **All updates (0)**.
-Hallmark uses its direct official source; the other two use complete unchanged
-publisher packages plus their original parent notices, not shortened or edited
-procedures. Signed source publication and native backup readbacks passed.
+The eight Skills/MCP outcomes remain open. The executable owner/action/acceptance
+contract is the [JSON inventory](agents-installed-2026-09-30.json), `/next_actions`.
+The accepted slices below do not establish whole-machine currency, universal
+triggering or every running consumer's adoption.
 
-The same receipt's `follow_up_20261026_local` now accepts Hallmark's actual
-changed Manager detail: all twelve headings and the complete final paragraph
-match the original, with no content-unavailable warning. The original CLI returns
-all 18,239 bytes. Search and Library view are restored without foreground activation.
-Six later update indicators referred to unchanged complete distribution files;
-original forced checks return `up_to_date` and the actual GUI again shows
-disabled **All updates (0)**. This clears stale indicators, not six content upgrades
-or a claim that every upstream or running environment is current.
+The former checkpoint mixed superseded timeout observations with newer health
+acceptance. Its complete body remains in [the signed predecessor](https://github.com/HengYangDS/personal-agent-skills/blob/8b8dbb6884c617a4dff9bfa77a875428a43cc02d/provenance/agents-installed-2026-09-30.md#current-checkpoint).
+[The correction receipt](agents-installed-2026-09-30.json#native_20261026_current_checkpoint_history_and_action_alignment)
+binds its exact section, bytes and digest; no failed evidence or outcome commitment
+is deleted.
 
-[The five retained official-history imports](agents-installed-2026-09-30.json#native_20261025_Hermes_import_publisher_retirement_and_complete_native_source_task)
-now have actual original Manager detail acceptance: nano-pdf, ocr-and-documents,
-petdex, plan and session-librarian show all 5/8/9/31/7 source headings and their
-complete rendered final paragraphs, without a content-unavailable warning.
-Original native reads equal all 1,605/5,784/3,534/8,903/4,827 entry bytes.
-All fourteen package files/modes still equal the accepted native backup; the
-original status resolves the preserved categorized Hermes links. IDs, notices,
-import bindings and Hermes-only choices are unchanged. Search and Library view
-are restored, with **All updates (0)**. The private preference entry is excluded.
-This closes those Manager detail/read gaps, not successor equivalence, every
-rendered character, actual Skill execution or warm Hermes lifecycle.
+### Accepted slices and remaining limits
 
-[The fixed Magpie 0.1.1549 source decision](agents-installed-2026-09-30.json#native_20261026_Magpie1549_changed_native_startup_and_protected_session_boundary)
-still defers takeover: Library runs model migrations, and GUI startup now adds
-guarded automatic Mac App reopening for an exhausted account using Magpie.
-No candidate App was launched or installed. This source gate does not qualify
-unified production GUI/marketplace, consumer migration or runtime recovery.
+[Hallmark 2.0.0, diagram-design 2.6 and hf-cli](skill-stack-doctor/native-three-notice-updates-20261025.json)
+have complete official-content updates, preserved IDs, notices and selections.
+Hallmark uses its direct publisher; the other packages retain complete unchanged
+publisher procedures and parent notices. Original Manager reads match their full
+entries, and its accepted GUI checks clear the held updates. hf-cli remains
+undeployed. Running-consumer loading and useful natural selection remain separate.
 
-[The MEMORY transition-material release](agents-installed-2026-09-30.json#native_20261026_MEMORY_transition_recovery_release_and_native_reader_boundary)
-closes five original-owner reversal-artifact retention duties. Root verifies those
-exact paths absent, the unique 0600 migration-failure receipt retained, and all
-three selected native documents equal signed `d55f078`. The owner records
-4,399,165,395 logical regular bytes retired; physical APFS reclamation is not
-measured. The corrected original AIGW bridge reader is accepted by its native owner.
-All six Repair2 actions remain unaccepted. The
-[native MEMORY owner turn is now failed](agents-installed-2026-09-30.json#native_20261026_MEMORY_owner_turn_failure_preserved_runtime_boundary)
-after a platform safety rejection; this does not prove deployed service failure.
-Keep protections, required originals and exact test-resource custody. The existing
-owner must resolve a permitted continuation; do not repeat the unchanged rejection,
-route around it, recreate released backups or promote a partial guard.
+[Agent-Reach 1.6.0's original Gateway transaction](agents-installed-2026-09-30.json#native_20261026_Agent_Reach_connected_lifecycle_independent_acceptance)
+accepts full read, withdrawal, native reload, refusal and restoration on the retained
+connection. Its complete returned bodies and restored selections are independently
+checked. Configuration/Gateway preservation remains consumer-owner qualified.
+The earlier context-window refusal, long-history recovery, natural model triggering
+and actual GUI-loaded body remain unproved; neither the refused request nor this
+accepted transaction needs another replay. The
+[five retained historical imports](agents-installed-2026-09-30.json#native_20261025_Hermes_import_publisher_retirement_and_complete_native_source_task)
+also have complete Manager reads and detail acceptance. Preserve all six import
+choices, including the undeployed preference entry; historical source fit is not
+latest-source or successor-equivalence acceptance.
 
-[The fixed RepoWise 0.59 candidate and isolated native schema migration](agents-installed-2026-09-30.json#native_20261026_RepoWise059_fixed_image_and_original_copy_schema_independent_acceptance)
-retain independent image/copy acceptance. The original whole-health command has now
-ended successfully in 1,533.221 seconds, before its fixed deadline; Root read its
-complete report and verified group 16857 absent. It analysed 15,303 of 15,305 code
-files; two languages are unsupported. Root confirms all 59 unaffected original
-table maps equal. Only the native health/read-cache maps changed; the source owner
-accepts analyzer-43 persistence in the exact original store and preservation of
-fourteen older snapshots. Root did not read private database/configuration bodies.
-The original read-cache producer also ended successfully in 22.013 seconds; Root
-read its complete public output, verified group 70766 absent and confirmed 58
-unchanged table maps at this later boundary. Its three native cache views and
-production preservation remain source-owner qualified. The changed source-store
-receipt only appended two read-result fields; Root reconstructed its exact prior
-digest before accepting the current body. The source owner released the cutover.
+[RepoWise 0.59's fixed image, native source/store and cache production](agents-installed-2026-09-30.json#native_20261026_RepoWise059_fixed_image_and_original_copy_schema_independent_acceptance)
+are accepted in their recorded scopes. The
+[distinct definition and original-reader delivery](agents-installed-2026-09-30.json#native_20261026_RepoWise_authoritative_definition_and_retained_original_health_delivery)
+accepts the native owner's two scalar definition changes to 0.59 and the original
+stored-health view without recomputation. Root read the complete public originals;
+private configuration/store preservation remains issuer-qualified. The limited
+health result does not verify current source bytes or all findings.
 
-[The distinct authoritative-definition delivery](agents-installed-2026-09-30.json#native_20261026_RepoWise_authoritative_definition_and_retained_original_health_delivery)
-now supersedes the earlier no-write checkpoint. The original MCP owner accepted
-only the image and version-description changes to 0.59; native parsing and lossless
-checks passed. Root read the complete public receipt and all 3,267 appended plan
-bytes, verifying the unchanged 234,607-byte predecessor. Configuration preservation,
-daemon identity and fourteen retained holders remain issuer-qualified; Root did not
-read the private configuration or perform a live rollback.
+The original consumer owner reports that its source/store-bound container still
+runs 0.58. The remaining cutover requires an invocable, scope-qualified native
+refresh with the current-chat holder identified, then an exact 0.59 image and the
+full connected useful-read/withdraw/refuse/restore transaction. Keep the previous
+image and source/vector recovery until that acceptance releases them. Source/template
+freshness, consent and earlier MCP duties remain open. Preserve the original
+mutable-register inverse failure and its withdrawn byte-parity claim. The Codex
+CUA safety refusal is not permission for an alternate driver, new control service,
+unknown-PID signal or global restart.
 
-The original consumer also returned its stored-health view in about 6.5 seconds
-without recomputation. Root read the complete result and confirmed text/structured
-agreement. This limit-one result is capped and does not verify current source bytes
-or all findings. The consumer owner confirms that the source/store-bound original
-container still runs 0.58 despite the 0.59 definition. Its mutable-register raw-byte
-inverse remains unproved; both failed caller checks and that qualification are
-preserved, not converted into product failures or omitted from acceptance.
+[MEMORY's released transition material](agents-installed-2026-09-30.json#native_20261026_MEMORY_transition_recovery_release_and_native_reader_boundary)
+and accepted short-screen History repair remain qualified; physical disk reclamation
+is not measured. All six Repair2 actions remain unaccepted. Their existing owner
+needs a permitted native continuation and exact resource/evidence custody; the
+[failed repair turn](agents-installed-2026-09-30.json#native_20261026_MEMORY_owner_turn_failure_preserved_runtime_boundary)
+does not prove a deployed service failure. Reuse accepted ETHOS alpha13 source and
+publication plus the [isolated retained dirty-state lifecycle](agents-installed-2026-09-30.json#native_20261025_ETHOS_retained_dirty_fixture_original_lifecycle_and_exact_evidence_binding_acceptance);
+published-runtime adoption, interruption, safe removal and other adopter duties
+remain with their existing owners.
 
-The native host/lifecycle owner must qualify an invocable exact-service refresh
-with the original current-chat holder bound, then verify the 0.59 runtime and full
-connected useful-read/withdraw/refuse/restore transaction. No further scan, idle
-reconnect assumption or container stop substitutes for that outcome. Retain the
-previous image, complete evidence and source/vector recovery until its consumer
-releases them. Full source/template, consent and earlier MCP duties remain open.
-
-Root also tested the original Codex GUI entry once: Cua refused access to
-`com.openai.codex` for safety reasons. That refusal does not prove the GUI lacks a
-reconnect control. No alternate access path, daemon, permission change, foreground
-action or MCP call was used to bypass it. The exact-service native refresh remains
-the required changed input.
-
-[One historical repeated-body collection](agents-installed-2026-09-30.json#native_20261026_existing_historical_capture_reference_closeout)
-now uses the existing immutable Git-reference format. Its 20 complete records were
-verified against the full remote original and reconstruct exactly; all other values,
-literal prefix/suffix and inode/mode/owner are preserved. Working-tree content falls
-by 298,235 bytes; required originals and failed receipts are retained. This is a
-bounded evidence-carrier cleanup, not a new consumer result or complete housekeeping.
-
-[The historical OMP cleanup manifest](agents-installed-2026-09-30.json#native_20261026_manifest_reference_closeout_and_Cua_channel_boundary)
-now uses the same existing immutable Git-reference contract. All 25,702 rows
-remain in the complete verified remote original and reconstruct exactly; every
-other acceptance value, literal prefix/suffix and inode/mode/owner is preserved.
-The current carrier falls from 7,310,166 to 4,755 bytes, a 7,305,411-byte logical
-working-tree reduction. This does not replay cleanup, retire original history,
-measure physical disk reclamation or qualify another consumer.
-
-[The original Cua release contract](agents-installed-2026-09-30.json#native_20261026_Cua_original_release_contract_and_notice_preserving_source_gate)
-now resolves the version distinction. Its fixed source treats exact `x.y.z`
-as stable and canonical nightly suffixes separately; GitHub prerelease flags
-are intentionally ignored while this project is pre-1.0. The original installer
-pin is 0.37.0 and withdraws only 0.28.3. Current 0.38.0 is stable-shaped; no
-executable downgrade, channel change or installer execution occurred.
-
-The original Manager preview resolves the exact 0.38.0 commit with changed
-content. Its eleven-file Git subtree omits the root MIT notice retained in the
-current twelve-file package. A blind force rebind is not a licensed full-package
-update. The exact human replacement decision is pending; on approval Root next
-qualifies the complete notice-preserving normal same-ID update and rollback,
-then the existing writers finish the four selected consumers. Complete public
-source originals are retained in the linked archive. No new daemon, automatic
-extra agent links or rejected GUI route is used. The six imports retain their
-already-reviewed complete original workflows; no new upstream currency or
-replacement equivalence is inferred from their unchanged read.
-
-Agent-Reach's existing Gateway read/withdraw/refuse/restore is accepted below.
-The three newly updated packages still require their selected warm-consumer
-acceptance. Source equality and the cleared update prompt do not close those
-remaining gates or the other eight-outcome obligations.
-
-The same eight outcomes remain incomplete. Reuse accepted Agent-Reach 1.6.0
-same-ID foreground cutover, Manager 1.43.0 full reads, Archify 3.2.0, the complete
-Hermes/Root/Wiki essay, MEMORY short-screen History repair and ETHOS alpha13
-publication within their recorded boundaries. Do not repeat unchanged acceptance.
-
-[The connected Agent-Reach lifecycle](agents-installed-2026-09-30.json#native_20261026_Agent_Reach_connected_lifecycle_independent_acceptance)
-closes the existing Gateway's full read, withdrawal, refusal and restoration gap.
-The original consumer owner used one connection and the retained session ID;
-`command.dispatch` returned the entire current 8,097-byte entry before and after
-the transaction. Original Manager withdrew only the Hermes pair, the complete-state
-config writer removed its exact reference, and `skills.reload` removed Agent-Reach.
-The same dispatcher then refused it with `unsupported_command`, code 4001.
-After native restoration and reload, the complete entry returned again.
-
-The 12.158-second operation ended with exit 0. Root independently verified its
-terminal process-group absence, both complete returned bodies, all six source
-file hashes/modes/owners and the seven restored selections and literal links.
-The consumer owner's complete configuration restoration and unchanged Gateway
-identity are receipt-qualified, not Root reads of private configuration.
-No model prompt or session resume occurred. The older
-[context-window refusal](agents-installed-2026-09-30.json#native_20261025_Agent_Reach_Hermes_original_context_refusal_and_preserved_selection)
-remains preserved; its reset effects, long-history recovery, natural model triggering
-and actual GUI-loaded body are still unproved. Do not repeat that refused request
-or the now accepted connected transaction.
-
-[Complete native Git history coverage](agents-installed-2026-09-30.json#native_20261025_Hermes_complete_native_Git_history_hydration_independent_acceptance)
-closes a real RepoWise prerequisite. The first download reduced missing objects
-from 176,255 to 5,821 but did not complete history. The existing Hermes writer
-then fetched the exact missing objects and removed four partial-clone metadata
-keys only after zero-missing verification. Root independently finds zero missing
-objects for all 557,699 preserved-ref rows, the installed HEAD and frozen official
-ancestry, with unchanged HEAD, references and worktree status. No Root download,
-configuration write, service restart or vendor patch occurred.
-
-[Original Git object-store housekeeping](agents-installed-2026-09-30.json#native_20261025_Hermes_native_pack_deduplication_and_RepoWise_deadline_boundary_acceptance)
-is independently accepted: all 561,253 reachable and unreachable object IDs,
-references and worktree state are preserved; 69 obsolete pack members are absent
-and all seven current members match native metadata. Logical pack-store use fell
-by 380,791,337 bytes. Physical disk reclamation is not independently measured.
-The issuer's original two-pack validation is retained without a Root replay.
-
-The original 600-second preview and 2,400-second full RepoWise update both stopped
-at their caller-owned deadlines; their recorded processes are absent. Actual retained
-MCP calls recognize full Git tier and report 5,731 generated file pages, but
-history coverage is null, the native commit cap is 500, graph scope still carries
-its unavailable notice and stored health dates from 24 October. Counts, a rebuilt
-graph plan and available search metadata do not qualify complete persistence,
-current-source health or warm recovery.
-
-[The separately bounded native health recomputation](agents-installed-2026-09-30.json#native_20261025_RepoWise_original_health_timeout_and_preserved_SQL_boundary)
-also stopped after 300.098 seconds, exit -15. Root independently verifies that
-process group 64533 is absent and the actual retained MCP still returns the
-24 October stored analysis with no current-source byte verification. This is a
-failed refresh, not repaired health or complete generation.
-
-The original writer compared every SQL row and column with the full-refresh
-preimage: only the repository timestamp differs; all 85 model pages, FTS and
-page versions are preserved, with native quick-check passing. These are
-issuer-qualified private-store results, not Root database reads. Earlier graph
-and health cache differences remain; SQL equality does not establish equality
-of the entire store or complete vector recovery.
-
-Fleet alone finishes native preservation/recovery and diagnoses the existing
-generation and history-analysis bottlenecks before any supported reopening.
-Root has handed off these exact terminal results. Agent-Reach's connected lifecycle
-is accepted; the other selected changed packages remain with Fleet. Do not repeat
-unchanged preview/update/health commands, increase deadlines, disable required
-history or patch a vendor. All other consent, GUI/catalog, MEMORY Repair 2.x,
-ETHOS/adopter, supplier and recovery duties remain open as declared below.
-
-Skills Manager remains the sole operating Skills owner. Magpie is the selected
-consolidated alternative, not ready failover; CC Switch is a supported-subset
-candidate. MCPorter and native services retain MCP execution ownership. Preserve
-complete publisher sources, IDs, consumer choices, stricter/manual-only policies,
-Python 3.12, project locks, models, credentials, foreign work and original evidence.
+[The Cua release/source qualification](agents-installed-2026-09-30.json#native_20261026_Cua_original_release_contract_and_notice_preserving_source_gate)
+classifies the executable's 0.38.0 version as stable; the installer pin of 0.37.0 is not a
+downgrade instruction. The current complete Skill retains its MIT notice, which
+the proposed eleven-file subtree omits. The exact human replacement decision is
+pending. After approval, Root qualifies the complete notice-preserving normal
+same-ID update/rollback; the native writers then finish the four selected consumers.
+No bare force rebind, automatic extra projection, daemon or channel change is
+admitted.
 
 ### Next operations and completion evidence
 
-| Outcome                                                                                                       | Existing owner                              | Next action and acceptance                                                                                                                                          |
-| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Complete sources](#complete-useful-skill-sources)                                                            | Root; Fleet for policies                    | Reuse accepted Agent-Reach cutover and connected lifecycle; finish the other selected changed packages and remaining import/OMH, notices and publisher obligations. |
-| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet for Hermes/RepoWise; Root otherwise   | Complete warm changed-body reads and exact lookup/invocation refusal/restoration; reuse accepted tasks without claiming universal selection.                        |
-| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude     | Reuse accepted Agent-Reach Gateway lifecycle; finish the other selected changed packages, actual GUI body and retained-history recovery at supported changed gates. |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Native MCP/client owners; Fleet for indexes | Fleet diagnoses stopped generation/history analysis and verifies recovery; prioritize warm Skill lifecycle, then reopen MCP only for a supported change.            |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holder, adopters and DDWG          | Reuse accepted release and isolated dirty-state upgrade/rollback; finish published-runtime adoption, interruption and safe removal with existing owners.            |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                       | Reuse accepted short-screen History repair; complete all six Repair 2.x duties at changed native recovery/client/official-guard gates; no scheduler.                |
-| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root Manager/Agent-Reach; native owners     | Finish admitted cutovers and warm/hook/guest/recovery duties; preserve Python3.12, locks, models, credentials, accepted risks and intentional non-use.              |
-| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed owner                         | Verify actual effects and preserved state, signed full publication/readback, then exact consumer-released cleanup.                                                  |
+| Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                         |
+| ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [Complete sources](#complete-useful-skill-sources)                                                            | Root source/Manager; native consumers   | Await the pending Cua decision, then qualify the notice-preserving same-ID transaction. Finish remaining source/notice/publisher and import/OMH duties without replacing intact originals. |
+| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet Hermes/RepoWise; Root otherwise   | Complete selected changed-body GUI/model and onboarding gates through native controls. Reuse accepted tasks; preserve unproved advantage, freshness and triggering limits.                 |
+| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                               |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Qualify the permitted original-host exact-service refresh, identify its holder, verify the 0.59 runtime and full connected recovery, then release old holders/recovery.                    |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Finish changed release/installed adoption, lifetime, interruption/recovery and exact retirement. Root observes foreign lanes; preserve all earlier migration and platform duties.          |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Resolve permitted native continuation and evidence/resource custody, then qualify all six Repair2 duties and original-client recovery.                                                     |
+| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Finish remaining admitted hooks, guests, services and recovery; keep Python 3.12, locks, models, credentials, accepted risks and intentional non-use.                                      |
+| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.                     |
 
-The complete predecessor checkpoint and all eight prior actions remain at
-[signed dc34d4f2](https://github.com/HengYangDS/personal-agent-skills/blob/dc34d4f2d5d833a95850d656650529055b35dd8e/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-and its complete JSON /next_actions. The new receipt binds their exact digest
-and preserves all unchanged action values; this is forward-only compaction.
+Skills Manager is the sole operating Skills owner. Magpie is the selected
+consolidated alternative, not ready failover; its
+[fixed source gate](agents-installed-2026-09-30.json#native_20261026_Magpie1549_changed_native_startup_and_protected_session_boundary)
+still defers takeover because Library migrates models and guarded GUI startup can
+reopen a Mac App. CC Switch remains a supported-subset candidate. MCPorter and
+native services retain MCP execution ownership; this does not qualify a unified
+production GUI/marketplace replacement.
 
-Preserve undeployed central packages and the user's deletion of humanizer-2.
-ToolHive, SkillsGate and Goose remain retired; preserve OrbStack, ChatGPT/Codex
-and the Mac session. Reopen unchanged failures only for a materially relevant
-supported change. Review after about sixty active minutes and before closeout,
-without a scheduler or new management/controller layer.
+Preserve complete publisher sources, IDs, undeployed central packages, explicit
+consumer/manual-only choices, the user's deletion of humanizer-2, foreign work and
+original evidence. ToolHive, SkillsGate and Goose remain retired; keep OrbStack,
+ChatGPT/Codex and the Mac session. The
+[repeated-body history](agents-installed-2026-09-30.json#native_20261026_existing_historical_capture_reference_closeout)
+and [OMP cleanup manifest](agents-installed-2026-09-30.json#native_20261026_manifest_reference_closeout_and_Cua_channel_boundary)
+retain complete verified Git custody; no cleanup replay or physical-reclamation
+claim follows from carrier compaction. Review active work after about sixty minutes
+and before closeout, without a scheduler or new manager/controller.
 
 ## Facts
 
