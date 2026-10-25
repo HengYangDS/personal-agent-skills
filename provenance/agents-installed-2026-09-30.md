@@ -12,6 +12,12 @@ contract is the [JSON inventory](agents-installed-2026-09-30.json), `/next_actio
 The accepted slices below do not establish whole-machine currency, universal
 triggering or every running consumer's adoption.
 
+The [original Codex handoff task](agents-installed-2026-09-30.json#native_20261026_Root_actionable_handoff_real_task)
+preserves all eight ordered actions and their complete signed predecessors while
+separating the next operation, dependency and acceptance from repeated history.
+The MEMORY repair remains failed; its later public qualification, signed local
+closeout and independent upstream observation have their own completed scope.
+
 The former checkpoint mixed superseded timeout observations with newer health
 acceptance. Its complete body remains in [the signed predecessor](https://github.com/HengYangDS/personal-agent-skills/blob/8b8dbb6884c617a4dff9bfa77a875428a43cc02d/provenance/agents-installed-2026-09-30.md#current-checkpoint).
 [The correction receipt](agents-installed-2026-09-30.json#native_20261026_current_checkpoint_history_and_action_alignment)
@@ -95,10 +101,14 @@ unknown-PID signal or global restart.
 
 [MEMORY's released transition material](agents-installed-2026-09-30.json#native_20261026_MEMORY_transition_recovery_release_and_native_reader_boundary)
 and accepted short-screen History repair remain qualified; physical disk reclamation
-is not measured. All six Repair2 actions remain unaccepted. Their existing owner
-needs a permitted native continuation and exact resource/evidence custody; the
+is not measured. All six Repair2 actions remain unaccepted. The
 [failed repair turn](agents-installed-2026-09-30.json#native_20261026_MEMORY_owner_turn_failure_preserved_runtime_boundary)
-does not prove a deployed service failure. Reuse accepted ETHOS alpha13 source and
+does not prove a deployed service failure. Its
+[later public qualification and local closeout](agents-installed-2026-09-30.json#native_20261026_Root_actionable_handoff_real_task)
+match signed Agent Memory source; private transport/resource checks remain
+owner-qualified. The existing MEMORY plan admits reopening only for a materially
+changed supported capability or an explicitly admitted original-client event.
+Reuse accepted ETHOS alpha13 source and
 publication plus the [isolated retained dirty-state lifecycle](agents-installed-2026-09-30.json#native_20261025_ETHOS_retained_dirty_fixture_original_lifecycle_and_exact_evidence_binding_acceptance);
 published-runtime adoption, interruption, safe removal and other adopter duties
 remain with their existing owners.
@@ -145,6 +155,12 @@ admitted.
 
 ### Next operations and completion evidence
 
+Fleet owns the pending Hermes reset-intent clarification and eligible original
+conversation selection in the JSON inventory's `/next_actions/1`. That dependency
+precedes the warm Skill, history and RepoWise operations below; an empty reset
+child or substitute session does not satisfy it. Completed package, reader and
+fixture checks need no replay.
+
 | Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                         |
 | ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [Complete sources](#complete-useful-skill-sources)                                                            | Root source/Manager; native consumers   | Await the pending Cua decision, then qualify the notice-preserving same-ID transaction. Finish remaining source/notice/publisher and import/OMH duties without replacing intact originals. |
@@ -152,7 +168,7 @@ admitted.
 | [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                               |
 | [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Qualify the permitted original-host exact-service refresh, identify its holder, verify the 0.59 runtime and full connected recovery, then release old holders/recovery.                    |
 | [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Finish native topic/Change migration and retained authoring, then release/installed adoption, lifetime/recovery and exact retirement. Root observes; preserve earlier duties.              |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Resolve permitted native continuation and evidence/resource custody, then qualify all six Repair2 duties and original-client recovery.                                                     |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Consume a materially changed supported capability or explicitly admitted original-client event through the original plan; preserve all six Repair2 and recovery gates.                     |
 | [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Finish remaining admitted hooks, guests, services and recovery; keep Python 3.12, locks, models, credentials, accepted risks and intentional non-use.                                      |
 | [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.                     |
 
