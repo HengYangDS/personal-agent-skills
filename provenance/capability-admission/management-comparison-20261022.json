@@ -1215,5 +1215,138 @@
       "scope": "Fixed complete primary blobs/tree and unchanged takeover decision; no duplicated source capture",
       "binding": "Same signed publication as this comparison; fixed upstream commit and predecessor are in the referenced receipt"
     }
+  },
+  "cc_switch_4020_native_contract_delta": {
+    "at_utc": "2026-10-25T11:37:35Z",
+    "scope": "Current installed official CC Switch Skills contract and recovery decision; source-only capability, not GUI, takeover, model/session or running-consumer acceptance.",
+    "predecessor": {
+      "commit": "160afa541316bac2ac5dc471b6654bc81836bb8d",
+      "path": "provenance/capability-admission/management-comparison-20261022.json",
+      "pointers": [
+        "/native_catalog/CC_Switch_unsupported_selections",
+        "/official_source_refs/CC_Switch_release",
+        "/finite_decision_completion"
+      ]
+    },
+    "official_release": {
+      "repository": "https://github.com/farion1231/cc-switch",
+      "URL": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.20",
+      "tag": "v4.0.20",
+      "draft": false,
+      "prerelease": false,
+      "published_at": "2026-10-24T15:32:07Z",
+      "annotated_tag": "79738d9bf9fe846f698fe3586ba5b7b75309649c",
+      "commit": "85ad4969b3399500baaea9d46b1e08f87aba80e1",
+      "API_tag_signature": "unsigned; no maintainer-signature claim"
+    },
+    "native_installation": {
+      "owner": "Existing official Homebrew cc-switch cask",
+      "installed": "4.0.20",
+      "outdated": false,
+      "App": "/Applications/CC Switch.app",
+      "bundle_ID": "com.ccswitch.desktop",
+      "native_process_observation": "pgrep -x cc-switch returned1 with no PID; exact-name observation, not universal process inventory"
+    },
+    "complete_decoded_primary_sources": [
+      {
+        "path": "README.md",
+        "declared_git_blob": "1b6834e472097826d05f8c911e970f586650227d",
+        "bytes": 69850,
+        "sha256": "f57d7e8afdf076af8f8dd59cca72f69186222db82ab8ece6255bbbbb7f723a33"
+      },
+      {
+        "path": "src-tauri/src/app_config.rs",
+        "declared_git_blob": "a50aa16fc99fa7623435fb5b5dab8a760b80a879",
+        "bytes": 48003,
+        "sha256": "cd0f79c27b1196a2e36539dd9e40fd10035214bfd79e213d013c446480477820"
+      },
+      {
+        "path": "src-tauri/src/config.rs",
+        "declared_git_blob": "d22dba46f40d7d22ec9b4ec100f8153714fe166f",
+        "bytes": 38728,
+        "sha256": "1aee665255c30029528c3b38b1f241cd4bf0e06d766a5135c3c836ae4e878b61"
+      },
+      {
+        "path": "src-tauri/src/services/skill.rs",
+        "declared_git_blob": "baa20d49b278cdd773cb72a2bcbe30d115ec074d",
+        "bytes": 325188,
+        "sha256": "3600be23a7cebfab29533a57d710006540d1be58e3b99fe07f7537117137f36f"
+      }
+    ],
+    "source_custody": "Complete originals remain at the fixed public publisher commit/path above. API-declared blob IDs and computed decoded-body SHA256 are distinct. No vendor checkout, local patch or copied implementation.",
+    "current_contract": {
+      "AppType_count": 13,
+      "SkillApps_flags": [
+        "mcode",
+        "kimi",
+        "agy",
+        "claude",
+        "codex",
+        "gemini",
+        "grokbuild",
+        "opencode",
+        "hermes",
+        "pi",
+        "omp"
+      ],
+      "SkillApps_count": 11,
+      "source_excerpt": "Complete SkillApps declaration and sync_to_app_dir lines2718-2798 read from fixed source.",
+      "new_relevant_capability": "Oh My Pi is now distinct supported target; old unsupported omp_agent row is historical.",
+      "current_Manager": {
+        "resolver": "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+        "physical_root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+        "IDs": 272,
+        "selected_pairs": 584
+      },
+      "source_capable_selected_pairs": 432,
+      "source_capability_is_not_loaded_or_lossless_migration": true,
+      "remaining_unsupported_selected_consumers": {
+        "cursor": 52,
+        "github_copilot": 51,
+        "jetbrains_codex": 7,
+        "junie": 7,
+        "muse_code": 7,
+        "qoder": 6,
+        "qwen_code": 8,
+        "trae_cn": 7,
+        "workbuddy": 7
+      },
+      "remaining_consumer_classes": 9,
+      "remaining_selected_pairs": 152,
+      "exact_current_native_default_roots": {
+        "omp_agent": "/Users/yheng/.omp/agent/skills",
+        "pi": "/Users/yheng/.pi/agent/skills"
+      },
+      "selection_counts_are_not_active_demand": true,
+      "source_sync_guard_scope": "sync_to_app_dir applies ensure_pi_skill_destination_matches to Pi/Omp/Mcode/Agy/Kimi. That conditional excludes Claude/Codex/Hermes. Direct source-path observation does not characterize every install path or reproduce data loss."
+    },
+    "native_recovery_boundary": {
+      "release_documented_schema_transition": "22 ->23; an older App alone cannot open upgraded database",
+      "official_behavior": "Release documents automatic database backup before migration.",
+      "actual_existing_store_migration_backup_and_return": "Unqualified; no private database read, launch, migration, backup copy or rollback in this operation.",
+      "original_isolation_capability": "get_home_dir honors CC_SWITCH_TEST_HOME; get_app_config_dir can first honor configured app-store override. Source existence is not every native store, agent path and GUI startup isolation proof.",
+      "GUI_remedy": "Reviewed notes do not establish macOS background AX/blank-window fix. Prior blank-content observations stay older-version scoped; current GUI not declared defective.",
+      "next_executable_gate": "Root qualifies original current GUI/automatic backup-and-return only after exact supported launch, settings override, Agent destinations and protected-store bounds are proved. No blind production launch/resync, second instance, copied credentials, vendor patch or extra manager."
+    },
+    "decision": "Keep original Skills Manager as operating source/selection owner. CC Switch4.0.20 remains genuine supported-subset MCP/configuration or combined candidate, not complete lossless takeover or connected runtime enforcement. Magpie stays selected consolidated alternative, not ready failover.",
+    "housekeeping": {
+      "new_App_launch_or_foreground_action": false,
+      "package_IDs_sources_selections_or_private_configuration_mutated": false,
+      "new_vendor_checkout_or_model_task_or_stage": false,
+      "native_API_calls": "Terminal, closed stdin, GH_PROMPT_DISABLED=1, per-call25-second deadlines; no unchanged auth retry. Existing context-mode cache keeps native owner."
+    },
+    "validation": {
+      "original_operational_formatter_fix_check": "pass",
+      "git_diff_check": "pass",
+      "preservation": "All original comparison fields, all unrelated progress fields and7 other actions unchanged; eight outcomes retained.",
+      "unchanged_regressions": "Reuse20 accepted original Markdown tests; no formatter or runtime mechanism changed.",
+      "initial_redacted_diff_scan": "4 generic-api-key matches; each is the exact public Git blob ID declared in the four source records, not a credential. Original redacted results remain in this conversation.",
+      "field_identity_correction": "Use conventional declared_git_blob instead of ambiguous API_blob; no scanner rule, source bytes or advisory finding suppressed."
+    },
+    "retrospective": {
+      "previous_goal_turn": "no progress: revalidated/restated completed cutover; no new authoritative state or next action",
+      "current_change": "Changed current publisher contract removes incorrect unsupported-consumer claim and binds next GUI/recovery gate to schema23 instead of old schema21 assumption.",
+      "whole_goal_complete": false
+    }
   }
 }

@@ -3511,6 +3511,21 @@ failures or proof that no other distributions exist. Full fixed commits/blobs,
 release metadata and search failures are retained; no vendor build, trust
 bypass, new manager or production configuration was introduced.
 
+[The installed CC Switch 4.0.20 contract](capability-admission/management-comparison-20261022.json#cc_switch_4020_native_contract_delta)
+now corrects the dated coverage assessment: the fixed source has thirteen App
+types and eleven Skills flags, including Oh My Pi. Against the unchanged original
+Manager's 272 IDs and 584 selections, nine consumer classes and 152 pairs still
+lack columns. The other 432 pairs are source-capable, not proved migrated or
+loaded. Current native OMP/Pi roots match the documented default destinations.
+
+The release documents database schema **22 to 23** and automatic backup before
+migration. Exact existing-store backup-and-return is unqualified; an old App is
+not sufficient rollback. The source exposes CC_SWITCH_TEST_HOME, but full
+settings-override, destination and GUI isolation remain unproved. No current App
+launch, production import, resync or extra manager was performed. Qualify those
+native bounds before a GUI transaction; do not repeat older blank-window probes
+or invent that the new release repairs them.
+
 The comparison covers complete solutions, not feature totals. CC Switch alone
 can reduce management surfaces for a consciously selected supported-client set.
 It cannot win by silently removing other selections or treating Qwen/Cursor
@@ -3520,7 +3535,7 @@ adds Antigravity CLI and changes database schema 20 to 21; rollback requires
 the database preimage, not merely the older App. The manuals' eight-column list
 is older than that addition, not proof that the ninth is absent.
 
-The complete release source confirms nine selectable Skills flags and fixed
+The earlier 4.0.18 source confirmed nine selectable Skills flags and fixed
 App types, rather than an arbitrary consumer registry. Path overrides for
 known App types are not additional independent consumer columns. The reviewed
 Claude/Codex/Hermes sync and removal paths also lack the destination-ownership
@@ -3639,14 +3654,14 @@ service, selected package or credential store was changed.
 
 #### Decisive comparison and bounded finish
 
-| Decision boundary                                  | Skills Manager                                      | Magpie 0.1.1322                                                                                                      | CC Switch                                                                | Toolport stdio                                                                            | ContextForge                                                                           |
-| -------------------------------------------------- | --------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| Complete Skills source/update and retained choices | Strongest scoped native acceptance; operating owner | Full public package/update/selection checks pass; incumbent identity/preset/policy migration unproved                | Complete capabilities; ten retained consumer classes lack native columns | Not the acquisition owner                                                                 | Not the acquisition owner                                                              |
-| MCP configuration and catalog                      | Not its role                                        | Original synthetic config add/remove preserves foreign state; web Registry search passes                             | Real config matrix; marketplace/takeover unqualified                     | Supported adapters/catalog; actual config roundtrip unproved                              | Authenticated isolated catalog passes; client roundtrip unproved                       |
-| Same-connected runtime refusal/restoration         | Native Skill consumer duty                          | Config projection is not runtime enforcement                                                                         | Next-start toggle is not live enforcement                                | Original stdio and modern-protocol pass in declared scopes                                | Original scopes pass; descriptor/restore failures below remain                         |
-| Full changed descriptors / recovery                | Scoped complete source/ID recovery                  | Synthetic native no-keys source/selection recovery passes; full migration/version recovery unproved                  | Foreign preservation and schema rollback unproved                        | Full descriptor pass; config/version recovery unproved                                    | Stale annotation title and failed same-version server-description restoration observed |
-| Production safety and actual use                   | Warm-client duties remain                           | Startup includes Codex daemon/rollout maintenance; safe Library-only route, Hermes and actual Agent refusal unproved | Takeover and GUI unqualified                                             | Actual public Claude read and synthetic consent pass; real-secret/config/UI limits remain | Prior scope/catalog passes are not production-secret or actual-Agent acceptance        |
-| Operator burden                                    | Existing workflow, not zero upkeep                  | Potential consolidation; no lifetime superiority measurement                                                         | Potential subset consolidation; unmeasured                               | Another runtime owner; unmeasured                                                         | Python/data/auth upkeep; actual recovery failures                                      |
+| Decision boundary                                  | Skills Manager                                      | Magpie 0.1.1322                                                                                                      | CC Switch                                                                        | Toolport stdio                                                                            | ContextForge                                                                           |
+| -------------------------------------------------- | --------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Complete Skills source/update and retained choices | Strongest scoped native acceptance; operating owner | Full public package/update/selection checks pass; incumbent identity/preset/policy migration unproved                | Eleven Skills flags; nine selected consumer classes/152 pairs still lack columns | Not the acquisition owner                                                                 | Not the acquisition owner                                                              |
+| MCP configuration and catalog                      | Not its role                                        | Original synthetic config add/remove preserves foreign state; web Registry search passes                             | Real config matrix; marketplace/takeover unqualified                             | Supported adapters/catalog; actual config roundtrip unproved                              | Authenticated isolated catalog passes; client roundtrip unproved                       |
+| Same-connected runtime refusal/restoration         | Native Skill consumer duty                          | Config projection is not runtime enforcement                                                                         | Next-start toggle is not live enforcement                                        | Original stdio and modern-protocol pass in declared scopes                                | Original scopes pass; descriptor/restore failures below remain                         |
+| Full changed descriptors / recovery                | Scoped complete source/ID recovery                  | Synthetic native no-keys source/selection recovery passes; full migration/version recovery unproved                  | Foreign preservation and schema rollback unproved                                | Full descriptor pass; config/version recovery unproved                                    | Stale annotation title and failed same-version server-description restoration observed |
+| Production safety and actual use                   | Warm-client duties remain                           | Startup includes Codex daemon/rollout maintenance; safe Library-only route, Hermes and actual Agent refusal unproved | Takeover and GUI unqualified                                                     | Actual public Claude read and synthetic consent pass; real-secret/config/UI limits remain | Prior scope/catalog passes are not production-secret or actual-Agent acceptance        |
+| Operator burden                                    | Existing workflow, not zero upkeep                  | Potential consolidation; no lifetime superiority measurement                                                         | Potential subset consolidation; unmeasured                                       | Another runtime owner; unmeasured                                                         | Python/data/auth upkeep; actual recovery failures                                      |
 
 The finite **Magpie** startup/migration gate is closed for this versioned
 decision. Production takeover is deferred: the original status command
