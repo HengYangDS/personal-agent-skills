@@ -16,6 +16,15 @@ Hallmark uses its direct official source; the other two use complete unchanged
 publisher packages plus their original parent notices, not shortened or edited
 procedures. Signed source publication and native backup readbacks passed.
 
+The same receipt's `follow_up_20261026_local` now accepts Hallmark's actual
+changed Manager detail: all twelve headings and the complete final paragraph
+match the original, with no content-unavailable warning. The original CLI returns
+all 18,239 bytes. Search and Library view are restored without foreground activation.
+Six later update indicators referred to unchanged complete distribution files;
+original forced checks return `up_to_date` and the actual GUI again shows
+disabled **All updates (0)**. This clears stale indicators, not six content upgrades
+or a claim that every upstream or running environment is current.
+
 Actual warm-session reload, withdrawal/refusal and restoration remain with the
 existing consumer owners. Source equality and the cleared update prompt do not
 close those gates or the other eight-outcome obligations.
