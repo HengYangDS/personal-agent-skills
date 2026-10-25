@@ -7,90 +7,31 @@ separate acceptance.
 
 ## Current checkpoint
 
-The same eight outcomes remain incomplete. This checkpoint routes changed work;
-the matching scope sections below and the fixed JSON receipts retain full
-requirements, original failures, accepted tasks and recovery conditions.
+The same eight outcomes remain incomplete. Reuse accepted Agent-Reach 1.6.0
+same-ID foreground cutover, Manager 1.43.0 full reads, Archify 3.2.0, the complete
+Hermes/Root/Wiki essay, MEMORY short-screen History repair and ETHOS alpha13
+publication within their recorded boundaries. Do not repeat unchanged acceptance.
 
-[The retained Root MCP refresh](agents-installed-2026-09-30.json#native_20261025_Semantica_retained_Root_reregistration_and_released_recovery_acceptance)
-now reads both new policy/Agent-Skills draft bodies and four exact selected
-relationships after the native generation guard re-registers the original bridge.
-The initial refusal remains recorded; Root did not restart a service. The issuer's
-released recovery archive is absent. Reuse this accepted slice; universal
-freshness, warm Skills, permissions and GUI/catalog remain unfinished.
+[Complete native Git history coverage](agents-installed-2026-09-30.json#native_20261025_Hermes_complete_native_Git_history_hydration_independent_acceptance)
+closes a real RepoWise prerequisite. The first download reduced missing objects
+from 176,255 to 5,821 but did not complete history. The existing Hermes writer
+then fetched the exact missing objects and removed four partial-clone metadata
+keys only after zero-missing verification. Root independently finds zero missing
+objects for all 557,699 preserved-ref rows, the installed HEAD and frozen official
+ancestry, with unchanged HEAD, references and worktree status. No Root download,
+configuration write, service restart or vendor patch occurred.
 
-[Original single-package GUI acceptance](agent-reach/native160-live-GUI-acceptance-20261025.json)
-now closes the approved Agent-Reach **1.6.0** cutover. Manager's existing removal
-dialog exposed the exact six approved paths and its native confirmation button.
-The 34-second authorized GUI journey applied the update, displayed the complete
-new rendered body and restored the original filtered library. All six files,
-modes, unchanged MIT notice, same ID and seven literal selected links agree with
-the complete official generated distribution. Content-identical no-force Git
-rebinding passed; native source checking no longer skips this package. The
-original UV-owned CLI also reports distribution version **1.6.0**. These are
-source, GUI and filesystem acceptance, not warm-session or natural-triggering proof.
-
-[One actual updated-Skill GitHub task](agents-installed-2026-09-30.json#native_20261025_Agent_Reach160_Manager609_complete_live_read_task_acceptance)
-reads Issue 609 through original Agent-Reach 1.6.0 in 2.178 seconds. Its complete
-body matches the independent native GitHub API and the preserved original,
-apart from exactly one terminal newline. The issue remains open with zero
-comments: the accepted foreground cutover does not fix background accessibility.
-No new controller, patch, channel installation or model call follows this result.
-
-[Manager Issue 609](https://github.com/xingkongliang/skills-manager/issues/609)
-contains the fixed-source evidence and a request for distinct accessible actions
-without weakening the guard. Its corrected complete body was read back exactly.
-It is **open, not an implemented fix**. The now-accepted explicitly authorized
-foreground journey is not a background-accessibility fix. Fleet next qualifies
-changed-body reads and native refusal/restoration on its existing warm consumers.
-No vendor patch, private RPC, database edit or new controller was used.
+This is Git object-availability acceptance, not completed RepoWise index/history
+analysis, graph completeness, argument consent or warm Skill recovery. Fleet alone
+next completes the original full index refresh and proves actual current-source
+history/churn/ownership results. All other lifecycle, MEMORY Repair 2.x,
+ETHOS/adopter, supplier and recovery duties remain open as declared below.
 
 Skills Manager remains the sole operating Skills owner. Magpie is the selected
-consolidated alternative, not ready failover; CC Switch is a genuine
-supported-subset/combined candidate. MCPorter and native services remain the
-MCP execution owners; unified GUI/catalog, real argument consent and connected
-withdrawal are unaccepted. Use the existing comparison, not another survey.
-The dated inventory/recovery boundary records 272 IDs and 584 selected pairs;
-counts do not prove warm availability or natural invocation.
-
-Fleet alone owns actual Hermes/Claude/RepoWise warm recovery.
-[Its new original-session CLI task](agents-installed-2026-09-30.json#native_20261025_Hermes_retained_native_Skill_and_three_way_RepoWise_essay_acceptance)
-now has one terminal admission and a complete selected Skill read. Root independently
-matches the entire 12,170-byte RepoWise essay across Hermes' actual tool result,
-this retained MCP connection and the canonical Wiki row at current source HEAD.
-Native omission expansion restores 69 module-page labels, not missing essay prose.
-This closes the complete-field read gap, not graph degradation, persistent GUI
-refresh, warm changed-body/refusal/restoration or historical-message equality.
-Reuse this task and earlier page/Graphify reads; authenticated onboarding, natural
-triggering, source revocation and all six MEMORY Repair2 duties remain open.
-
-[The original short-screen History repair](agents-installed-2026-09-30.json#native_20261025_MEMORY_original_short_screen_history_focus_and_exact_native_closeout_acceptance)
-now closes a concrete GUI defect: at 390x568, the same real history opens at its
-visible heading instead of scrolling 203.5 pixels past it. Root compares the
-complete unchanged raw history, original short-screen image and all three live
-served static bodies. Signed local canonical 17e519b6 and exact owned lane/ref/
-parent absence pass; all fifty prior task states remain equal. This is not long
-historical recovery, universal Desktop or any of the six unchecked Repair 2.x
-passes. Private originals remain with MEMORY; no browser/test replay follows.
-
-[The original retained dirty-fixture lifecycle](agents-installed-2026-09-30.json#native_20261025_ETHOS_retained_dirty_fixture_original_lifecycle_and_exact_evidence_binding_acceptance)
-now independently qualifies the macOS ARM64 package-only upgrade, rollback and
-reactivation at exact source a3d9f72d4. Native assertions preserve staged,
-unstaged, deleted and untracked bytes, modes, index, linked worktrees and leases.
-The retained complete archive and wheel agree with the report; use its original
-357-event attempt, not the overwritten shared event pointer. This is not public
-alpha13 adopter, interruption or live-consumer safe-uninstall acceptance.
-Reuse accepted alpha13 release/download evidence; existing holders, adopters and
-DDWG finish the remaining installed-state/lifetime/recovery obligations.
-Completed CC Switch, OpenJDK, sccache, Certifi and Grok Bot supply/cleanup stay
-closed; warm/runtime recovery and accepted-risk limits remain separate.
-
-The [additional native maintenance slice](capability-admission/native-maintenance-btop-ytdlp-20261025.json)
-now closes btop 1.4.8 and yt-dlp 2026.10.21_1, including the observed Brotli
-vulnerability fix, original runtime tasks, complete package readback and exact
-scratch cleanup. This is real changed maintenance, not another Agent-Reach
-cutover replay or whole-goal completion. CC Switch startup preflight also
-exposes live-config and legacy-shell migration effects; an isolated DB alone
-does not qualify an isolated GUI launch. No current App launch was performed.
+consolidated alternative, not ready failover; CC Switch is a supported-subset
+candidate. MCPorter and native services retain MCP execution ownership. Preserve
+complete publisher sources, IDs, consumer choices, stricter/manual-only policies,
+Python 3.12, project locks, models, credentials, foreign work and original evidence.
 
 ### Next operations and completion evidence
 
@@ -99,23 +40,22 @@ does not qualify an isolated GUI launch. No current App launch was performed.
 | [Complete sources](#complete-useful-skill-sources)                                                            | Root; Fleet for policies                    | Reuse accepted Agent-Reach cutover and complete rollback; finish actual warm reads/refusal/restoration and remaining import/OMH, notices and publisher obligations. |
 | [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet for Hermes/RepoWise; Root otherwise   | Complete warm changed-body reads and exact lookup/invocation refusal/restoration; reuse accepted tasks without claiming universal selection.                        |
 | [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude     | Reuse qualified activation/full reads; finish effective original GUI and actual selected refs, extras, stricter policies and warm recovery.                         |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Native MCP/client owners; Fleet for indexes | Finish call/version/argument consent, whole-source freshness, GUI/catalog and connected withdrawal/refusal/restoration.                                             |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Native MCP/client owners; Fleet for indexes | Fleet completes original full RepoWise refresh and history/churn/ownership reads; finish consent, GUI/catalog and connected recovery gates.                         |
 | [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holder, adopters and DDWG          | Reuse accepted release and isolated dirty-state upgrade/rollback; finish published-runtime adoption, interruption and safe removal with existing owners.            |
 | [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                       | Reuse accepted short-screen History repair; complete all six Repair 2.x duties at changed native recovery/client/official-guard gates; no scheduler.                |
 | [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root Manager/Agent-Reach; native owners     | Finish admitted cutovers and warm/hook/guest/recovery duties; preserve Python3.12, locks, models, credentials, accepted risks and intentional non-use.              |
 | [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed owner                         | Verify actual effects and preserved state, signed full publication/readback, then exact consumer-released cleanup.                                                  |
 
-The complete preceding checkpoint and all eight prior actions remain at
-[signed `6ca831dc`](https://github.com/HengYangDS/personal-agent-skills/blob/6ca831dc3ec6a56f2c5b94a06613573ac99a5e14/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-and its complete JSON `/next_actions`. Their earlier fixed predecessors remain
-reachable there. This forward-only compaction changes no acceptance, history,
-publisher package or consumer choice.
+The complete predecessor checkpoint and all eight prior actions remain at
+[signed 86da1db6](https://github.com/HengYangDS/personal-agent-skills/blob/86da1db684f248bfc84fb4cbf1954937d7787f57/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+and its complete JSON /next_actions. The new receipt binds their exact digest
+and preserves all unchanged action values; this is forward-only compaction.
 
-Preserve undeployed central packages, deleted `humanizer-2`, denied/manual-only
-choices, native extras, evidence/recovery and foreign work. ToolHive, SkillsGate
-and Goose stay retired; OrbStack stays. Preserve ChatGPT/Codex and the Mac
-session. Review after about sixty active minutes and before closeout; reopen
-unchanged failures only for a materially relevant supported change.
+Preserve undeployed central packages and the user's deletion of humanizer-2.
+ToolHive, SkillsGate and Goose remain retired; preserve OrbStack, ChatGPT/Codex
+and the Mac session. Reopen unchanged failures only for a materially relevant
+supported change. Review after about sixty active minutes and before closeout,
+without a scheduler or new management/controller layer.
 
 ## Facts
 
