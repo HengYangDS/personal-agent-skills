@@ -7,6 +7,19 @@ separate acceptance.
 
 ## Current checkpoint
 
+[The three held Skill updates](skill-stack-doctor/native-three-notice-updates-20261025.json)
+are now applied: Hallmark 2.0.0, current official diagram-design 2.6 and hf-cli
+generated with Hugging Face Hub 2.3.0. All complete bytes/modes, three original IDs,
+notices and nine selected pairs agree; hf-cli remains undeployed. Original Manager
+checks report `up_to_date`, and its GUI shows disabled **All updates (0)**.
+Hallmark uses its direct official source; the other two use complete unchanged
+publisher packages plus their original parent notices, not shortened or edited
+procedures. Signed source publication and native backup readbacks passed.
+
+Actual warm-session reload, withdrawal/refusal and restoration remain with the
+existing consumer owners. Source equality and the cleared update prompt do not
+close those gates or the other eight-outcome obligations.
+
 The same eight outcomes remain incomplete. Reuse accepted Agent-Reach 1.6.0
 same-ID foreground cutover, Manager 1.43.0 full reads, Archify 3.2.0, the complete
 Hermes/Root/Wiki essay, MEMORY short-screen History repair and ETHOS alpha13
