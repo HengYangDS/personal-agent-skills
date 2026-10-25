@@ -54,6 +54,15 @@ synthesis/history admission are still missing at the inspected gates. Keep the
 existing protections and required originals; do not recreate released backups,
 repeat accepted reads or promote a partial guard.
 
+[The fixed RepoWise 0.59 candidate and isolated native schema migration](agents-installed-2026-09-30.json#native_20261026_RepoWise059_fixed_image_and_original_copy_schema_independent_acceptance)
+now have independent identity/result acceptance. Both installed image IDs and their
+original non-secret runtime selectors agree. All 63 table digest maps and 1,560,704
+original-column rows survive the copy migration; the second native initialization
+passes. Four qualification containers and process group 4728 are absent. This does
+not close production health/store persistence or the original MCP bridge cutover.
+Those existing owners retain the full originals and recovery and finish the
+single-service transition before retiring its material; no accepted test is replayed.
+
 Agent-Reach's existing Gateway read/withdraw/refuse/restore is accepted below.
 The three newly updated packages still require their selected warm-consumer
 acceptance. Source equality and the cleared update prompt do not close those
