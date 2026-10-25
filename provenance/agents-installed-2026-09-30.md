@@ -27,6 +27,14 @@ publisher procedures and parent notices. Original Manager reads match their full
 entries, and its accepted GUI checks clear the held updates. hf-cli remains
 undeployed. Running-consumer loading and useful natural selection remain separate.
 
+[OMH 4.0.2 original core projection and complete reading](agents-installed-2026-09-30.json#native_20261026_OMH402_original_projection_complete_reader_independent_acceptance)
+are independently accepted: 37 complete central source files and their modes agree
+with the fixed signed source; all 27 native returned files equal the current full
+projection, totaling 233,441 bytes. Ten central IDs/source choices and all four
+owned scratch removals agree. The original input uses 37 file links, not copied
+source bodies. Warm GUI/model use, complete runtime-state parity, latest catalog
+equality and managed-plugin acceptance remain open with the existing Hermes owner.
+
 [Agent-Reach 1.6.0's original Gateway transaction](agents-installed-2026-09-30.json#native_20261026_Agent_Reach_connected_lifecycle_independent_acceptance)
 accepts full read, withdrawal, native reload, refusal and restoration on the retained
 connection. Its complete returned bodies and restored selections are independently
