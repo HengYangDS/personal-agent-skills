@@ -165,6 +165,17 @@ same-ID update/rollback; the native writers then finish the four selected consum
 No bare force rebind, automatic extra projection, daemon or channel change is
 admitted.
 
+[The original CuaDriver 0.38 background read task](agents-installed-2026-09-30.json#native_20261026_Cua038_original_background_read_task_independent_acceptance)
+now has independent acceptance: the native returned paragraph matches the current
+4,704-byte Obsidian source, the installed App passes its strict code-seal check,
+and the daemon is again stopped. The original owner preserves the complete private
+read and lifecycle results; its registration stage is absent. This accepts one
+bounded text-read task, not the entire document or visual/input capability.
+Permanent startup, native authorization/TCC integration, effectful UI and old
+runtime release remain open. The installed Skill is still 0.36; neither its
+source replacement nor the RepoWise 0.59 transition follows from this task.
+Reuse the accepted read/stop result rather than start another runtime to repeat it.
+
 ### Next operations and completion evidence
 
 Fleet owns eligible original-consumer selection in the JSON inventory's
