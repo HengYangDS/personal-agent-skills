@@ -26,6 +26,16 @@ is deleted.
 
 ### Accepted slices and remaining limits
 
+[The 26 October native recovery reconciliation](agents-installed-2026-09-30.json#native_20261026_original_recovery_source_boundary_and_current_facts_alignment)
+aligns the current summary with all 272 original Manager packages and 584 explicit
+selections across 16 consumers: 262 Git, six import and four local bindings, with
+111 packages undeployed. The sole recovery-map correction is its source-count
+description; package IDs, complete content, source choices, tags and presets remain
+unchanged. The signed native backup and its complete remote tree/map were read
+back equal. Acquisition type does not establish publisher identity. This metadata
+snapshot does not renew the dated 24 October GUI acceptance or close the eight
+remaining outcomes.
+
 [Hallmark 2.0.0, diagram-design 2.6 and hf-cli](skill-stack-doctor/native-three-notice-updates-20261025.json)
 have complete official-content updates, preserved IDs, notices and selections.
 The [26 October primary-publisher refresh](diagram-design/native-primary-refresh-20261026.json)
