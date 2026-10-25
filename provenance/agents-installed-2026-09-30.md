@@ -49,19 +49,31 @@ exact paths absent, the unique 0600 migration-failure receipt retained, and all
 three selected native documents equal signed `d55f078`. The owner records
 4,399,165,395 logical regular bytes retired; physical APFS reclamation is not
 measured. The corrected original AIGW bridge reader is accepted by its native owner.
-All six Repair2 actions remain unaccepted: native send termination and strict
-synthesis/history admission are still missing at the inspected gates. Keep the
-existing protections and required originals; do not recreate released backups,
-repeat accepted reads or promote a partial guard.
+All six Repair2 actions remain unaccepted. The
+[native MEMORY owner turn is now failed](agents-installed-2026-09-30.json#native_20261026_MEMORY_owner_turn_failure_preserved_runtime_boundary)
+after a platform safety rejection; this does not prove deployed service failure.
+Keep protections, required originals and exact test-resource custody. The existing
+owner must resolve a permitted continuation; do not repeat the unchanged rejection,
+route around it, recreate released backups or promote a partial guard.
 
 [The fixed RepoWise 0.59 candidate and isolated native schema migration](agents-installed-2026-09-30.json#native_20261026_RepoWise059_fixed_image_and_original_copy_schema_independent_acceptance)
-now have independent identity/result acceptance. Both installed image IDs and their
-original non-secret runtime selectors agree. All 63 table digest maps and 1,560,704
-original-column rows survive the copy migration; the second native initialization
-passes. Four qualification containers and process group 4728 are absent. This does
-not close production health/store persistence or the original MCP bridge cutover.
-Those existing owners retain the full originals and recovery and finish the
-single-service transition before retiring its material; no accepted test is replayed.
+retain independent image/copy acceptance. The original whole-health command has now
+ended successfully in 1,533.221 seconds, before its fixed deadline; Root read its
+complete report and verified group 16857 absent. It analysed 15,303 of 15,305 code
+files; two languages are unsupported. Root confirms all 59 unaffected original
+table maps equal. Only the native health/read-cache maps changed; the source owner
+accepts analyzer-43 persistence in the exact original store and preservation of
+fourteen older snapshots. Root did not read private database/configuration bodies.
+The original read-cache producer also ended successfully in 22.013 seconds; Root
+read its complete public output, verified group 70766 absent and confirmed 58
+unchanged table maps at this later boundary. Its three native cache views and
+production preservation remain source-owner qualified. The changed source-store
+receipt only appended two read-result fields; Root reconstructed its exact prior
+digest before accepting the current body. The source owner released the cutover,
+and the existing MCP task is active on the single-service transition. Complete
+original-tool recovery and full source/template freshness remain. Observe each
+operation rather than await its owner's whole thread. Retain originals/recovery;
+do not repeat accepted health, cache or copy commands.
 
 Agent-Reach's existing Gateway read/withdraw/refuse/restore is accepted below.
 The three newly updated packages still require their selected warm-consumer
