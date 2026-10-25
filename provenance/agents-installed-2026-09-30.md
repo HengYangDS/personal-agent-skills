@@ -70,13 +70,29 @@ unchanged table maps at this later boundary. Its three native cache views and
 production preservation remain source-owner qualified. The changed source-store
 receipt only appended two read-result fields; Root reconstructed its exact prior
 digest before accepting the current body. The source owner released the cutover.
-The MCP owner's bounded turn then ended without a configuration write: its native
-consumer exposes no supported single-service bridge rebuild, and the current-chat
-holder remains unproved among fourteen bridges. Root read the complete new owner
-record and verified its retained predecessor; no refresh trial is repeated.
-Original-tool recovery awaits that native capability or explicitly revised lifecycle
-scope, not another scan or container stop. Full source/template freshness also
-remains. Retain originals/recovery and preserve all other sessions.
+
+[The distinct authoritative-definition delivery](agents-installed-2026-09-30.json#native_20261026_RepoWise_authoritative_definition_and_retained_original_health_delivery)
+now supersedes the earlier no-write checkpoint. The original MCP owner accepted
+only the image and version-description changes to 0.59; native parsing and lossless
+checks passed. Root read the complete public receipt and all 3,267 appended plan
+bytes, verifying the unchanged 234,607-byte predecessor. Configuration preservation,
+daemon identity and fourteen retained holders remain issuer-qualified; Root did not
+read the private configuration or perform a live rollback.
+
+The original consumer also returned its stored-health view in about 6.5 seconds
+without recomputation. Root read the complete result and confirmed text/structured
+agreement. This limit-one result is capped and does not verify current source bytes
+or all findings. The consumer owner confirms that the source/store-bound original
+container still runs 0.58 despite the 0.59 definition. Its mutable-register raw-byte
+inverse remains unproved; both failed caller checks and that qualification are
+preserved, not converted into product failures or omitted from acceptance.
+
+The native host/lifecycle owner must qualify an invocable exact-service refresh
+with the original current-chat holder bound, then verify the 0.59 runtime and full
+connected useful-read/withdraw/refuse/restore transaction. No further scan, idle
+reconnect assumption or container stop substitutes for that outcome. Retain the
+previous image, complete evidence and source/vector recovery until its consumer
+releases them. Full source/template, consent and earlier MCP duties remain open.
 
 Root also tested the original Codex GUI entry once: Cua refused access to
 `com.openai.codex` for safety reasons. That refusal does not prove the GUI lacks a
