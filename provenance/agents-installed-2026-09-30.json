@@ -1,4 +1,135 @@
 {
+  "native_20261025_Manager_single_package_AX_guard_boundary_and_upstream_request": {
+    "at_utc": "2026-10-25T09:18:39Z",
+    "scope": "Original single-package GUI reachability and removal-guard source review, public upstream request, and forward-only checkpoint compaction; not a live package upgrade or whole-goal completion.",
+    "complete_predecessor": {
+      "signed_commit": "de667efa89ec6de4d6bb34f2e773407fadc1f392",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/0",
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+      "checkpoint_heading": "Current checkpoint",
+      "checkpoint_utf8_bytes": 18845,
+      "checkpoint_sha256": "31f8a934a9f3abaa0f23aa8ffe8fea98b546d4b441082b5319e6ab593ee12308",
+      "checkpoint_digest_boundary": "Current checkpoint heading through its final content line with one final newline; the separator blank line before Facts is excluded."
+    },
+    "official_source": {
+      "release": "v1.43.0",
+      "latest_stable_verified": true,
+      "path": "src/views/MySkills.tsx",
+      "url": "https://github.com/xingkongliang/skills-manager/blob/v1.43.0/src/views/MySkills.tsx",
+      "git_blob": "e1ec916e67fd4f0ee70a1f228807b2fb1d1a1557",
+      "bytes": 87413,
+      "sha256": "6c3fedb6a8a2472ee7717a9b95a014cc4ffea159dd173a91be079d093c54c021",
+      "single_handler_lines": [
+        888,
+        925
+      ],
+      "selected_batch_lines": [
+        773,
+        803
+      ],
+      "sortable_container_lines": [
+        92,
+        135
+      ]
+    },
+    "qualified_boundary": {
+      "background_AX": "Inspected native snapshots expose a compound sortable/AXButton label, not distinct single-package Update/Re-import and More action tokens. This is scoped observation, not proof of foreground VoiceOver or whole AX-tree completeness.",
+      "window": "Exact window753 remained off the current Space; coordinate input returned noWindowsAvailable. No foreground fallback, desktop switching or permission changes were used.",
+      "source": "The outer sortable container spreads useSortable attributes around interactive children. A resulting accessibility collapse is a hypothesis, not a proved or applied vendor fix.",
+      "single_package_guard": "Original GUI handler retains pending removals and its explicit approval. Current original update help has no CLI guard override.",
+      "selected_batch": "Original source only warns for held_back packages and does not open single-package pendingRemoval confirmation. The batch was not executed as a substitute."
+    },
+    "upstream_issue": {
+      "number": 609,
+      "url": "https://github.com/xingkongliang/skills-manager/issues/609",
+      "state": "OPEN",
+      "author": "HengYangDS",
+      "complete_body_readback_exact": true,
+      "body_chars": 2881,
+      "body": "## Observed scope\n\nOfficial Skills Manager v1.43.0 on macOS, using its original App-published CLI and central library. In background native accessibility snapshots, both grid and list Skill entries are exposed as a single sortable/AXButton whose label contains the Skill description, Update, deployment controls, More actions and preset toggle. Independent Update/Re-import and More buttons are not addressable in those snapshots.\n\nThis report does not establish foreground VoiceOver behavior or a general inability to use the GUI. Coordinate input to an off-Space window was unavailable, so it is not a proposed workaround.\n\n## Owning source\n\nThe fixed v1.43.0 source has an outer `SortableSkillItem` spreading `useSortable().attributes` on the container:\nhttps://github.com/xingkongliang/skills-manager/blob/v1.43.0/src/views/MySkills.tsx#L92-L135\n\nIts children include separately intended Update/Re-import, `CardActionMenu`, deployment and toggle controls:\nhttps://github.com/xingkongliang/skills-manager/blob/v1.43.0/src/views/MySkills.tsx#L1647-L1699\nhttps://github.com/xingkongliang/skills-manager/blob/v1.43.0/src/views/MySkills.tsx#L1936-L2040\n\nPossible cause: the outer button role collapses descendant interactive controls in macOS/WKWebView accessibility. This remains a hypothesis, not a locally applied fix.\n\n## Why the existing alternatives do not complete this transaction\n\nA local package update legitimately removes old references. The original CLI leaves the package untouched with `held_back_removals`; there is intentionally no override flag. The GUI single-package handler has the correct pending-removal confirmation flow (lines 888-925).\n\nThe selected-package batch handler instead displays held-back warnings and does not open that confirmation flow (lines 773-803). Selecting only one package therefore does not resolve the missing single-package accessibility entry.\n\n## Requested behavior\n\nExpose the single-package Update/Re-import and More controls individually to native accessibility while retaining usable keyboard sorting, exact package identity, existing deployment choices and the original removal confirmation. Please do not remove the guard or add an unconditional force update to solve this.\n\nA compact acceptance journey is: one local Skill, one approved obsolete reference, native AX access to its distinct Re-import action, exact pending-removal display, explicit confirmation, same-ID update and unchanged deployment choices. Also check refusal without confirmation. No live credentials or model/session settings need to change.\n\n## Source binding\n\nComplete `src/views/MySkills.tsx` at v1.43.0: Git blob `e1ec916e67fd4f0ee70a1f228807b2fb1d1a1557`, 87,413 bytes, SHA-256 `6c3fedb6a8a2472ee7717a9b95a014cc4ffea159dd173a91be079d093c54c021`. No vendor code, database, removal approvals or deployment state was modified to produce this report.\n"
+    },
+    "publication_correction": {
+      "initial": "Initial shell double-quoting interpreted code-span backticks, losing spans from the issued body. Native stderr reported missing commands/path; that first body was not separately read back.",
+      "correction": "Edited the same issue through original gh with a literal quoted body; all2881 remote characters exactly match the complete request. No duplicate issue or vendor patch was created."
+    },
+    "preservation": {
+      "package_id": "c4fb3761-6157-4e42-b60c-5ef63c79d157",
+      "central_version": "1.5.0",
+      "complete_nine_files_and_modes_match_retained_baseline": true,
+      "source_type": "local",
+      "seven_selections": [
+        "claude_code",
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "opencode"
+      ],
+      "complete_candidate_and_rollback": "Reuse /native_20261024_Agent_Reach160_generated_distribution_fixture_and_native_binding; six-file generated official1.6.0 candidate stays unchanged.",
+      "six_removals_already_authorized": true,
+      "live_update_applied": false,
+      "library_DB_or_config_edited": false,
+      "source_or_publisher_skill_edited": false
+    },
+    "foreign_owner_boundary": {
+      "Fleet_thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+      "native_cursor": "f58b70ff-1d43-4f7f-8ab7-23326219948f:202",
+      "native_turn": "01a170b8-7955-7031-8b5d-ad23b191e1ec",
+      "status_at_observation": "inProgress",
+      "reported_gap": "Gateway YAML loading omits the configured route-cleanup parameter; restart recovery did not survive the native cleanup interval. Fleet is checking an original Gateway configuration entry.",
+      "Root_acceptance": "No warm restoration accepted; Root does not write Hermes configuration or restart its service."
+    },
+    "next_owner": "Root original Manager/source; Fleet alone actual Hermes/Claude/RepoWise warm lifecycle; upstream maintainer owns any accessibility remedy.",
+    "next_action": "Use only a distinct original single-package GUI action when the exact authorized background target is actionable. Reuse fixed candidate/rollback, verify complete live bytes/modes and seven choices, then no-force content-identical public Git binding and actual warm-consumer acceptance. Do not replay missing AX/pixel targets, selected-batch holds, repeated consent or private RPC.",
+    "review_date": "2026-10-26",
+    "cleanup": {
+      "new_source_checkout_or_runtime_controller": false,
+      "new_bulk_evidence_or_background_service": false,
+      "owned_native_commands_terminal": true,
+      "previous_GUI_session_ended": true,
+      "temporary_details_closed_and_workspace_expansion_restored": true,
+      "foreign_user_window_preserved": true
+    },
+    "eight_outcomes_preserved": true,
+    "whole_goal_complete": false,
+    "recheck_after_user_unlock": {
+      "at_utc": "2026-10-25T09:26:58Z",
+      "native_window": {
+        "pid": 70217,
+        "window_id": 753,
+        "window_space": 1,
+        "current_space": 86,
+        "on_current_space": false,
+        "bounds": {
+          "x": 15,
+          "y": 435,
+          "width": 159,
+          "height": 154
+        }
+      },
+      "native_AX_snapshot": "s00000022: agent-reach search field and compound Skill AXButton remain readable; no distinct single-package action in the inspected query; no lock-screen refusal.",
+      "effects": "Read only. No click, geometry change, Space switch, foreground fallback, new GUI session, source rebind or live upgrade.",
+      "full_preservation": "Retained ZIP baseline digest verified; all nine central files/modes and all seven literal selected links match its complete baseline. All six generated candidate files/bytes/modes match the existing official-generation manifest.",
+      "Fleet_native_observation": {
+        "cursor": "f58b70ff-1d43-4f7f-8ab7-23326219948f:203",
+        "turn": "01a1725a-60d9-7193-aedc-0f99b99bab66",
+        "status": "inProgress",
+        "acceptance": "No warm repair accepted; original owner remains responsible."
+      }
+    },
+    "operational_validation": {
+      "original_formatter": "Original deno task fmt and check on the five declared operational inputs; no publisher packages are formatter inputs.",
+      "unchanged_test_acceptance": "Reuse the completed original deno task test result: 20 passed, 0 failed, 11 seconds; test/runtime/formatter sources unchanged in this two-document continuation.",
+      "exact_test_scratch_absence": {
+        "parent": "build/runtime/work",
+        "parent_preserved": true,
+        "markdown-spacing-test-*": []
+      },
+      "preservation_contract": "Only this new receipt and next_actions[0] change in JSON. Every other value and all seven other actions equal signed de667efa; Markdown changes only within Current checkpoint."
+    }
+  },
   "observed_at_utc": "2026-10-24T11:55:17.028550+00:00",
   "facts": {
     "scope": "Current original Manager metadata and narrowly qualified live App/bridge/full-reader/GUI acceptance at observed_at_utc. Historical consumer_inventory,evidence,limits and receipts keep their own dates; not every warm Agent,trigger,host or GUI character is accepted.",
@@ -1425,7 +1556,7 @@
     "The earlier MCPHub 1.0.45 owner failure remains historical. Original 1.1.0 qualifies explicit ordinary-owned synthetic principal isolation and modern/legacy same-connection lifecycle in its retained 529-file receipt. Admin/ownerless child management-secret inheritance and secure persistent wildcard-listener deployment remain limits, so it is a bounded backup, not unconditional migration. Actual configured Agent identity/model/approval and user-session integration remain unproved. Original 1MCP server-disable refusal failure remains a separate rejected boundary."
   ],
   "next_actions": [
-    "Complete useful Skill sources | Root source/Manager; Fleet warm consumers | Apply the already-approved official six-file generated Agent-Reach1.6.0 through a distinct supported original single-package GUI reimport when its exact authorized window is available. Reuse candidate rollback/full-read/withdraw/refusal/restore and same-ID baseline rebind at /native_20261024_Agent_Reach160_generated_distribution_fixture_and_native_binding; verify live full bytes/modes,seven choices,warm policies and no-force content-identical publicGit binding. Central stays nine-file1.5.0; Mac lock/noWindowsAvailable holds only GUI effect,not consent. Five remaining historical Hermes imports now have exact full publisher identity and explicit successor/retirement disposition at /native_20261025_Hermes_import_publisher_retirement_and_complete_native_source_task; preserve selected full packages,not an unqualified current deleted-path binding or generic replacement. Do not repeat broad name discovery or treat import as originality. All complete source,notice,recovery and eight-outcome duties remain at signed b57703516b76d5bbd7a6e6a24910b515b3c15bf5,this path,/next_actions/0 and the source section. No force,raw templates,manual deletion,repeated consent or unchanged GUI replay.",
+    "Complete useful Skill sources | Root source/Manager; Fleet warm consumers | Apply the already-approved complete generated Agent-Reach1.6.0 through a distinct original same-ID single-package GUI when the exact authorized background target is actionable. Preserve seven choices and the original six-removal confirmation; selected-batch source only warns and cannot supply this approval flow. Native AX/source/guard evidence, complete public Issue609 and reopening conditions are at /native_20261025_Manager_single_package_AX_guard_boundary_and_upstream_request. Reuse candidate/full-read/withdraw/refuse/restore/rollback at /native_20261024_Agent_Reach160_generated_distribution_fixture_and_native_binding, then qualify live bytes/modes,warm policies and no-force content-identical public Git binding. Central stays nine-file1.5.0; consent is settled. Do not replay unavailable input,force,raw templates or broad discovery. Five import dispositions and all source/notice/recovery/eight-outcome duties remain in signed de667efa89ec6de4d6bb34f2e773407fadc1f392,this path,/next_actions/0 and the matching source section; upstream request is not an implemented remedy.",
     "Useful native tasks and triggering | Fleet for warm Hermes/RepoWise; Root otherwise | Root's retained read-only MCP now reads two complete newly generated RepoWise file pages; all six named source symbols and coordinates match current complete committed files at /native_20261025_RepoWise_two_new_file_page_source_and_full_native_read_acceptance. This is selected navigation/static-source acceptance, not natural Skill triggering, warm Hermes invocation, whole-index freshness or model advantage. Earlier two-note/six-neighbor Semantica and Graphify/RepoWise overview acceptance remain closed. Fleet next completes the three authenticated onboarding GET /api/pages/lookup reads and warm changed-body/refusal/restoration through existing consumers. Preserve full semantic, source, freshness, selection and recovery duties; do not replay accepted selected reads or add a model/controller. Complete predecessor: signed a978270d6f15e578319c6e596db107a149d12903, this path, /next_actions/1; all eight outcomes remain.",
     "Actual Manager/Hermes read/withdraw/refuse/restore | Root Manager; Fleet alone Hermes/Claude | Reuse accepted Manager1.43.0 activation and complete Hindsight/manage-skills bodies. This continuation verifies all nine Agent-Reach baseline files/modes and seven literal links after native same-ID local rebind,not a live1.6.0 update. Native GUI grid/empty-search/expanded-workspace restoration and explicit release qualify at /native_20261024_Agent_Reach160_generated_distribution_fixture_and_native_binding. Fleet completes actual warm changed-body reads,selected-profile refs/native extras,lookup/invocation refusal and exact restoration on existing connections. Preserve stricter manual/disabled policies; every GUI character,copy-move migration and alias Dashboard/slash/name conformity remain unaccepted. Complete predecessor:signed3a28185decf0abae4aaf73af525ed4766f6ae3b6,this path,/next_actions; other outcome obligations remain available verbatim.",
     "Complete MCP results, consent and lifecycle | Existing MCP/client owners; Fleet alone for Hermes/RepoWise | Root independently accepts both complete new RepoWise file-page bodies and current source coordinates through the retained actual read-only MCP at /native_20261025_RepoWise_two_new_file_page_source_and_full_native_read_acceptance; earlier Semantica complete-document/association acceptance remains closed. Native stored source_hash is the rendered-document digest, not the code digest; both no_git_history provenance states remain explicit, and independent current code hashes bind this selected acceptance. Fleet next finishes supported native scope normalization, authenticated three-page onboarding reads, whole-source freshness and source-local same-connection withdrawal/refusal/restoration through original owners. Warm invocation, all-consumer refresh, GUI/catalog, argument consent and production recovery remain open. Do not retry unchanged read/auth failures, alter credentials/configuration/services, replay accepted queries or use flags as freshness proof. Complete predecessor: signed a978270d6f15e578319c6e596db107a149d12903, this path, /next_actions/3; full earlier semantic fusion, four-tool network-none projection, embedding and eight-outcome duties remain.",
