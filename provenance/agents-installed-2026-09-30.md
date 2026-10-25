@@ -63,12 +63,17 @@ refresh, warm changed-body/refusal/restoration or historical-message equality.
 Reuse this task and earlier page/Graphify reads; authenticated onboarding, natural
 triggering, source revocation and all six MEMORY Repair2 duties remain open.
 
-ETHOS alpha13 source, hosted qualification and ten complete public objects are
-accepted at their fixed receipts. Do not repeat release/download QA. Installed
-adopter state, lifetime, recovery and all deferred/shared platform commitments
-remain with the existing holder, adopters and DDWG. Completed CC Switch,
-OpenJDK, sccache, Certifi and Grok Bot supply/cleanup stay closed; warm/runtime
-recovery and accepted-risk limits remain separate.
+[The original retained dirty-fixture lifecycle](agents-installed-2026-09-30.json#native_20261025_ETHOS_retained_dirty_fixture_original_lifecycle_and_exact_evidence_binding_acceptance)
+now independently qualifies the macOS ARM64 package-only upgrade, rollback and
+reactivation at exact source a3d9f72d4. Native assertions preserve staged,
+unstaged, deleted and untracked bytes, modes, index, linked worktrees and leases.
+The retained complete archive and wheel agree with the report; use its original
+357-event attempt, not the overwritten shared event pointer. This is not public
+alpha13 adopter, interruption or live-consumer safe-uninstall acceptance.
+Reuse accepted alpha13 release/download evidence; existing holders, adopters and
+DDWG finish the remaining installed-state/lifetime/recovery obligations.
+Completed CC Switch, OpenJDK, sccache, Certifi and Grok Bot supply/cleanup stay
+closed; warm/runtime recovery and accepted-risk limits remain separate.
 
 The [additional native maintenance slice](capability-admission/native-maintenance-btop-ytdlp-20261025.json)
 now closes btop 1.4.8 and yt-dlp 2026.10.21_1, including the observed Brotli
@@ -80,16 +85,16 @@ does not qualify an isolated GUI launch. No current App launch was performed.
 
 ### Next operations and completion evidence
 
-| Outcome                                                                                                       | Existing owner                              | Next action and acceptance                                                                                                                                                   |
-| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Complete sources](#complete-useful-skill-sources)                                                            | Root; Fleet for policies                    | Reuse accepted Agent-Reach cutover and complete rollback; finish actual warm reads/refusal/restoration and remaining import/OMH, notices and publisher obligations.          |
-| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet for Hermes/RepoWise; Root otherwise   | Complete warm changed-body reads and exact lookup/invocation refusal/restoration; reuse accepted tasks without claiming universal selection.                                 |
-| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude     | Reuse qualified activation/full reads; finish effective original GUI and actual selected refs, extras, stricter policies and warm recovery.                                  |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Native MCP/client owners; Fleet for indexes | Finish call/version/argument consent, whole-source freshness, GUI/catalog and connected withdrawal/refusal/restoration.                                                      |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holder, adopters and DDWG          | Reuse accepted source/release supply; qualify installed published-runtime state, lifetime and restoration without taking foreign lanes or promoting a pre-release as stable. |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                       | Complete all six Repair2 duties at changed native gates, including historical recovery, Desktop lifecycle and equivalent official guard replacement; no scheduler.           |
-| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root Manager/Agent-Reach; native owners     | Finish admitted cutovers and warm/hook/guest/recovery duties; preserve Python3.12, locks, models, credentials, accepted risks and intentional non-use.                       |
-| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed owner                         | Verify actual effects and preserved state, signed full publication/readback, then exact consumer-released cleanup.                                                           |
+| Outcome                                                                                                       | Existing owner                              | Next action and acceptance                                                                                                                                          |
+| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Complete sources](#complete-useful-skill-sources)                                                            | Root; Fleet for policies                    | Reuse accepted Agent-Reach cutover and complete rollback; finish actual warm reads/refusal/restoration and remaining import/OMH, notices and publisher obligations. |
+| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet for Hermes/RepoWise; Root otherwise   | Complete warm changed-body reads and exact lookup/invocation refusal/restoration; reuse accepted tasks without claiming universal selection.                        |
+| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude     | Reuse qualified activation/full reads; finish effective original GUI and actual selected refs, extras, stricter policies and warm recovery.                         |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Native MCP/client owners; Fleet for indexes | Finish call/version/argument consent, whole-source freshness, GUI/catalog and connected withdrawal/refusal/restoration.                                             |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holder, adopters and DDWG          | Reuse accepted release and isolated dirty-state upgrade/rollback; finish published-runtime adoption, interruption and safe removal with existing owners.            |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                       | Complete all six Repair2 duties at changed native gates, including historical recovery, Desktop lifecycle and equivalent official guard replacement; no scheduler.  |
+| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root Manager/Agent-Reach; native owners     | Finish admitted cutovers and warm/hook/guest/recovery duties; preserve Python3.12, locks, models, credentials, accepted risks and intentional non-use.              |
+| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed owner                         | Verify actual effects and preserved state, signed full publication/readback, then exact consumer-released cleanup.                                                  |
 
 The complete preceding checkpoint and all eight prior actions remain at
 [signed `6ca831dc`](https://github.com/HengYangDS/personal-agent-skills/blob/6ca831dc3ec6a56f2c5b94a06613573ac99a5e14/provenance/agents-installed-2026-09-30.md#current-checkpoint)
@@ -1846,6 +1851,20 @@ cache reset, healthy-daemon stop, REA enablement, unchanged trial or App restart
 is authorized by this summary.
 
 ### One native task-artifact completion contract
+
+[Original retained-state lifecycle acceptance](agents-installed-2026-09-30.json#native_20261025_ETHOS_retained_dirty_fixture_original_lifecycle_and_exact_evidence_binding_acceptance)
+qualifies a real distinct predecessor/successor package transition in the original
+macOS ARM64 isolated fixture. Root reads the complete fixed-source report and
+assertion owners, verifies the full **273,313,977-byte** retained archive and
+**100,612,282-byte** embedded wheel, and matches the source/runtime identities.
+The original **357 events / 178 terminal spans** include the 41.280-second
+retained-state stage; timings are inclusive and not added. The report's generic
+event pointer now names a later run, so acceptance binds its preserved
+attempt-specific original. Complete report custody is in this JSON; complete
+events and supply remain with the existing native owner, review 26 October.
+No test, installation, activation or native retirement is replayed by Root.
+Actual published-runtime adopters, interruption recovery and safe live uninstall
+remain unaccepted; preserve all following commitments and earlier failed receipts.
 
 [Changed candidate-deletion source acceptance](agents-installed-2026-09-30.json#native_20261025_ETHOS_candidate_initial_deletion_read_only_source_acceptance)
 now approves the narrow repair at signed `fb3c46d754fd448dd7fd4dda400d9bde0d33216d` in candidate
