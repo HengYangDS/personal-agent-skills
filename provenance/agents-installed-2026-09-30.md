@@ -25,6 +25,18 @@ original forced checks return `up_to_date` and the actual GUI again shows
 disabled **All updates (0)**. This clears stale indicators, not six content upgrades
 or a claim that every upstream or running environment is current.
 
+[The five retained official-history imports](agents-installed-2026-09-30.json#native_20261025_Hermes_import_publisher_retirement_and_complete_native_source_task)
+now have actual original Manager detail acceptance: nano-pdf, ocr-and-documents,
+petdex, plan and session-librarian show all 5/8/9/31/7 source headings and their
+complete rendered final paragraphs, without a content-unavailable warning.
+Original native reads equal all 1,605/5,784/3,534/8,903/4,827 entry bytes.
+All fourteen package files/modes still equal the accepted native backup; the
+original status resolves the preserved categorized Hermes links. IDs, notices,
+import bindings and Hermes-only choices are unchanged. Search and Library view
+are restored, with **All updates (0)**. The private preference entry is excluded.
+This closes those Manager detail/read gaps, not successor equivalence, every
+rendered character, actual Skill execution or warm Hermes lifecycle.
+
 Actual warm-session reload, withdrawal/refusal and restoration remain with the
 existing consumer owners. Source equality and the cleared update prompt do not
 close those gates or the other eight-outcome obligations.
