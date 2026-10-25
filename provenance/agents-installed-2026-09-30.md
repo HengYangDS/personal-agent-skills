@@ -63,6 +63,15 @@ refresh, warm changed-body/refusal/restoration or historical-message equality.
 Reuse this task and earlier page/Graphify reads; authenticated onboarding, natural
 triggering, source revocation and all six MEMORY Repair2 duties remain open.
 
+[The original short-screen History repair](agents-installed-2026-09-30.json#native_20261025_MEMORY_original_short_screen_history_focus_and_exact_native_closeout_acceptance)
+now closes a concrete GUI defect: at 390x568, the same real history opens at its
+visible heading instead of scrolling 203.5 pixels past it. Root compares the
+complete unchanged raw history, original short-screen image and all three live
+served static bodies. Signed local canonical 17e519b6 and exact owned lane/ref/
+parent absence pass; all fifty prior task states remain equal. This is not long
+historical recovery, universal Desktop or any of the six unchecked Repair 2.x
+passes. Private originals remain with MEMORY; no browser/test replay follows.
+
 [The original retained dirty-fixture lifecycle](agents-installed-2026-09-30.json#native_20261025_ETHOS_retained_dirty_fixture_original_lifecycle_and_exact_evidence_binding_acceptance)
 now independently qualifies the macOS ARM64 package-only upgrade, rollback and
 reactivation at exact source a3d9f72d4. Native assertions preserve staged,
@@ -92,7 +101,7 @@ does not qualify an isolated GUI launch. No current App launch was performed.
 | [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude     | Reuse qualified activation/full reads; finish effective original GUI and actual selected refs, extras, stricter policies and warm recovery.                         |
 | [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Native MCP/client owners; Fleet for indexes | Finish call/version/argument consent, whole-source freshness, GUI/catalog and connected withdrawal/refusal/restoration.                                             |
 | [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holder, adopters and DDWG          | Reuse accepted release and isolated dirty-state upgrade/rollback; finish published-runtime adoption, interruption and safe removal with existing owners.            |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                       | Complete all six Repair2 duties at changed native gates, including historical recovery, Desktop lifecycle and equivalent official guard replacement; no scheduler.  |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                       | Reuse accepted short-screen History repair; complete all six Repair 2.x duties at changed native recovery/client/official-guard gates; no scheduler.                |
 | [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root Manager/Agent-Reach; native owners     | Finish admitted cutovers and warm/hook/guest/recovery duties; preserve Python3.12, locks, models, credentials, accepted risks and intentional non-use.              |
 | [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed owner                         | Verify actual effects and preserved state, signed full publication/readback, then exact consumer-released cleanup.                                                  |
 
@@ -2482,6 +2491,20 @@ evidence that public supply is executing. Do not revive the retired lane or
 retire still-consumed offline tools before their replacement is accepted.
 
 ### Active-work retrospective and MEMORY incident closure
+
+[Original short-screen History acceptance](agents-installed-2026-09-30.json#native_20261025_MEMORY_original_short_screen_history_focus_and_exact_native_closeout_acceptance)
+qualifies the existing real single-ADD record at 390x568: native heading focus,
+zero initial scroll, visible title and complete unchanged raw history. Root
+independently reads all three original running-GUI static files, matches their
+complete canonical bytes and reviews the original corrected short-screen image.
+The exact removed lane/ref/new parent are absent; native signature verification
+passes at local canonical 17e519b6. Agent Memory has no Git remote, so this is
+local canonical publication, not forge delivery. The issuer preserves its native
+keyboard/network/source/failure evidence; Root does not replay those tests.
+All fifty original checkbox items remain byte-equal and the six original
+Repair 2.x items are still unchecked. Foreign/private preservation remains
+issuer-qualified. This refinement releases no historical guard or recovery;
+complete private originals stay with the existing native owner.
 
 [Official Hindsight 1.1.0 native recovery](agents-installed-2026-09-30.json#native_20261022_Hindsight110_original_consumer_and_closeout_acceptance)
 now completes original startup, full source/history/accounting reads and native
