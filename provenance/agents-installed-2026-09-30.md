@@ -78,6 +78,19 @@ Original-tool recovery awaits that native capability or explicitly revised lifec
 scope, not another scan or container stop. Full source/template freshness also
 remains. Retain originals/recovery and preserve all other sessions.
 
+Root also tested the original Codex GUI entry once: Cua refused access to
+`com.openai.codex` for safety reasons. That refusal does not prove the GUI lacks a
+reconnect control. No alternate access path, daemon, permission change, foreground
+action or MCP call was used to bypass it. The exact-service native refresh remains
+the required changed input.
+
+[One historical repeated-body collection](agents-installed-2026-09-30.json#native_20261026_existing_historical_capture_reference_closeout)
+now uses the existing immutable Git-reference format. Its 20 complete records were
+verified against the full remote original and reconstruct exactly; all other values,
+literal prefix/suffix and inode/mode/owner are preserved. Working-tree content falls
+by 298,235 bytes; required originals and failed receipts are retained. This is a
+bounded evidence-carrier cleanup, not a new consumer result or complete housekeeping.
+
 Agent-Reach's existing Gateway read/withdraw/refuse/restore is accepted below.
 The three newly updated packages still require their selected warm-consumer
 acceptance. Source equality and the cleared update prompt do not close those
