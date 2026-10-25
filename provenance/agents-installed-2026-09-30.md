@@ -78,8 +78,10 @@ remain with their existing owners.
 [The Cua release/source qualification](agents-installed-2026-09-30.json#native_20261026_Cua_original_release_contract_and_notice_preserving_source_gate)
 classifies the executable's 0.38.0 version as stable; the installer pin of 0.37.0 is not a
 downgrade instruction. The current complete Skill retains its MIT notice, which
-the proposed eleven-file subtree omits. The exact human replacement decision is
-pending. After approval, Root qualifies the complete notice-preserving normal
+the proposed eleven-file subtree omits. The [fixed eleven-file source comparison](agents-installed-2026-09-30.json#native_20261026_Cua038_complete_official_tree_and_preserved_notice_readonly_acceptance)
+accepts eight changed files, three unchanged files and no publisher path deletion;
+the complete twelve-file current preimage matches its native backup. The extra MIT
+notice must survive. The exact human replacement decision is pending. After approval, Root qualifies the complete notice-preserving normal
 same-ID update/rollback; the native writers then finish the four selected consumers.
 No bare force rebind, automatic extra projection, daemon or channel change is
 admitted.
