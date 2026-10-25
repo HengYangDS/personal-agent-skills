@@ -12,6 +12,22 @@ same-ID foreground cutover, Manager 1.43.0 full reads, Archify 3.2.0, the comple
 Hermes/Root/Wiki essay, MEMORY short-screen History repair and ETHOS alpha13
 publication within their recorded boundaries. Do not repeat unchanged acceptance.
 
+[The original retained Hermes read attempt](agents-installed-2026-09-30.json#native_20261025_Agent_Reach_Hermes_original_context_refusal_and_preserved_selection)
+was refused before the selected Skill read or withdrawal: the native result reports
+about 95,691 tokens against a 65,536-token window. Its primary provider request was
+not sent; auxiliary compression effects remain unproved. Root read all three
+complete public originals and verifies that process group 83810 is absent. The
+current six-file official package and all seven selected literal links still agree.
+
+The result also reports automatic session reset. Fleet first verifies its exact
+native session effects and the window's source; the existing AIGW owner checks
+authoritative route metadata without blind synchronization. Prefer a supported
+read/dispatch/reload control on the existing persistent connection if it removes
+the full-primary-request prerequisite. Otherwise qualify native retained-session
+recovery before repeating that model-bound gate. Persistent GUI/socket reads,
+withdrawal refusal and restoration remain unproved; a direct file read, offline
+fixture or replacement session cannot close them.
+
 [Complete native Git history coverage](agents-installed-2026-09-30.json#native_20261025_Hermes_complete_native_Git_history_hydration_independent_acceptance)
 closes a real RepoWise prerequisite. The first download reduced missing objects
 from 176,255 to 5,821 but did not complete history. The existing Hermes writer
@@ -69,7 +85,7 @@ Python 3.12, project locks, models, credentials, foreign work and original evide
 | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Complete sources](#complete-useful-skill-sources)                                                            | Root; Fleet for policies                    | Reuse accepted Agent-Reach cutover and complete rollback; finish actual warm reads/refusal/restoration and remaining import/OMH, notices and publisher obligations. |
 | [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet for Hermes/RepoWise; Root otherwise   | Complete warm changed-body reads and exact lookup/invocation refusal/restoration; reuse accepted tasks without claiming universal selection.                        |
-| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude     | Reuse qualified activation/full reads; finish effective original GUI and actual selected refs, extras, stricter policies and warm recovery.                         |
+| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude     | Check reported native reset and window authority; use supported persistent controls or qualified retained recovery, then finish selected read/refusal/restoration.  |
 | [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Native MCP/client owners; Fleet for indexes | Fleet diagnoses stopped generation/history analysis and verifies recovery; prioritize warm Skill lifecycle, then reopen MCP only for a supported change.            |
 | [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holder, adopters and DDWG          | Reuse accepted release and isolated dirty-state upgrade/rollback; finish published-runtime adoption, interruption and safe removal with existing owners.            |
 | [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                       | Reuse accepted short-screen History repair; complete all six Repair 2.x duties at changed native recovery/client/official-guard gates; no scheduler.                |
