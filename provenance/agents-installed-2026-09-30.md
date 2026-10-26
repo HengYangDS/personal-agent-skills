@@ -2792,6 +2792,16 @@ This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
 
+[The exact original Hermes PM retirement](agents-installed-2026-09-30.json#native_20261026_Hermes_PM_exact_released_Node_UV_independent_acceptance)
+is now independently accepted: old Node **26.7.0** and UV **0.12.3** roots are
+absent. All 13,752 original objects across eleven preserved software roots retain
+their metadata; 11,359 complete regular-file hashes agree, and all six existing
+Python **3.14.7** links still resolve unchanged. The original terminal operation
+and complete compressed inventory remain with their named audit consumer.
+Root performed no deletion or global GC. Private facts and project locks remain
+issuer-qualified only; physical space reclamation, Cua migration and RepoWise
+retained-transport cutover are not proved by this cleanup.
+
 Reuse the [exact-two-App current-version acceptance](agents-installed-2026-09-30.json#native_20261026_Typora_Stats_original_bundle_and_native_owner_version_acceptance).
 Typora 1.14.15 agrees with its native Brew record. Stats is actually 3.0.23,
 with a valid publisher seal and exact current main-file mapping, while Brew
