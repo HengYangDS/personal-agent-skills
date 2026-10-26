@@ -378,6 +378,29 @@ The writer reports seven mismatched CI-supply inputs and pauses further landing
 for peer coordination. Its four remaining native Changes, general retained-topic
 migration, DR-0016 and DDWG commitments remain open. Root runs no foreign effects.
 
+[The original three Python patches and source publication](agents-installed-2026-09-30.json#native_20261026_Python31410_Runner_retention_and_ETHOS_public_source_independent_acceptance)
+now qualify Brew Python/Tk/GDBM **3.14.10**, all three native tests and five
+unchanged default/other-line bindings. The two old module kegs, three candidate
+downloads and two scan stages are absent; all nine recipe/SBOM archive members
+retain complete bytes, modes and ownership. Logical totals do not prove physical
+space reclamation. The older interpreter remains preserved for native consumers.
+The human retains Linux Runner **19.4.1** and rejects **19.5.1** pending official
+fixes. OpenPGP is module-only matching; HTTP/2 symbol matching is not current
+exploitability proof. No whole-machine or current guest-service verdict follows.
+
+Both existing configured ETHOS remotes return **3764e94c** for dev/main; GitHub's
+complete **2,534-entry** tree and all **1,830** source blob hashes/modes match, with
+valid commit verification. GitLab's full platform tree, hosted CI, release and
+current retained-adopter recovery remain unaccepted. The source writer reports
+stopping development for a Claude handoff; complete native handoff/custody is
+still required, not a Root assignment or lifecycle action.
+
+The native register's **83** new complete bindings per array and **986** prior
+terminal rows agree. The plan matches its native accepted hash. Current additive
+closeout metadata has advanced the manifest beyond its earlier terminal hash;
+that old hash is not current whole-file equality. No native register is rewritten
+by Root; the complete preimage and unchanged prior acceptance remain preserved.
+
 [Two current publisher-signed Apps](agents-installed-2026-09-30.json#native_20261026_Typora_Stats_original_bundle_and_native_owner_version_acceptance)
 now independently match their fixed stable cask versions: Typora **1.14.15**
 and Stats **3.0.23**. Both original deep/strict code-seal checks pass. The Stats
@@ -2273,9 +2296,12 @@ predecessor remains at signed **029805e**, this section. All seven bounded tasks
 stay checked; all **36 post-archive gates**, accepted-root closeout, bootstrap and
 immutable hook activation now pass on **3764e94c**. Do not replay those effects.
 
-The existing native writer next qualifies changed publication and hosted supply,
-current-artifact retained upgrade/rollback and two actual adopters, then release,
-the four remaining native Change archives and exactly admitted retirement.
+The current source writer first completes its reported native Claude handoff and
+custody. The admitted source owner then qualifies remaining GitLab platform/hosted
+supply, current-artifact retained upgrade/rollback and two actual adopters, release,
+four remaining native Change archives and exactly admitted retirement. Complete
+GitHub source acceptance now passes at the linked current publication receipt;
+source publication is not hosted, release or adopted-runtime acceptance.
 Its current peer-coordination hold on further landing/closeout remains with that
 owner. Fresh install/cross-repository activation and full preserved rollback supply
 do not prove an exercised retained transition. Keep nested audit block, two npm
