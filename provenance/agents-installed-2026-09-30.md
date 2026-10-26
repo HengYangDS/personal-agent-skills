@@ -27,6 +27,34 @@ is deleted.
 
 ### Accepted slices and remaining limits
 
+[The native MEMORY blocked disposition](agents-installed-2026-09-30.json#native_20261026_MEMORY_blocked_native_disposition_and_public_task_preservation)
+is now recorded explicitly, not inferred from an idle App. Its completed owner
+reports BLOCKED after three consecutive audits and stops automatic continuation;
+there is no reported live owned job. Root independently verifies signed
+`c0bfd0748` and `e06f72a5`, the complete **184,799-byte** public plan/blob,
+its sole changed disposition paragraph and all **54 unchanged task statements**.
+The nine-original import stays accepted only in its prior scope. Source-based
+generation and terminal final-candidate rejection preserving the prior page
+remain unqualified; native generation, browser/citation and all six Repair2
+duties remain incomplete. Reopening requires materially changed supported entries
+from the original AIGW/Hindsight source/page owner, not an unchanged retry,
+manual manuscript, replacement controller or renewed window. Private receipts,
+whole-store preservation and implementation findings remain owner-qualified;
+their bodies and digests were not read. Remote Agent Memory publication is not
+established. Earlier idle/active observations below are historical, not the
+current native disposition.
+
+[The Root native incremental Git packing](agents-installed-2026-09-30.json#native_20261026_Root_incremental_Git_pack_complete_preservation_and_exact_closeout)
+reduces native object-storage statistics by **209,951 KiB** (about **205 MiB**).
+The complete **15,687-object** identity/type/size set, refs, reflog identities,
+index, HEAD/tree, all six prior pack files and all **5,241 tracked worktree
+entries** retain their verified bytes, modes, links and ownership. The new
+native index passes original `git verify-pack`; temporary pack/lock state is
+absent. This was one bounded incremental repack, not history rewriting,
+unreachable-object expiry, general pruning or source cleanup. Physical
+filesystem reclamation was not measured. No accepted source/GUI/runtime
+journey is repeated.
+
 [The six-version native Mise retirement](agents-installed-2026-09-30.json#native_20261026_Mise_six_version_exact_retirement_independent_acceptance)
 now has independent current readback: all ten exact old-version/cache paths are
 absent; the eight retained runtime inventories match all 34,983 objects, including
@@ -262,7 +290,8 @@ the named private receipt's regular-file metadata, not its body or digest.
 The original deadline was exceeded; observed background automatic refresh and
 118 missing call-log rows remain exceptions, not preserved-state acceptance.
 The admitted import is closed, not automatic synthesis, GUI or all six Repair2
-duties. The completed turn's idle App status does not establish whole-goal status.
+duties. That earlier completed turn's idle App status did not establish whole-goal
+status; the later explicit blocked disposition above supersedes this observation.
 
 Root read the complete original source log: 604 cases passed with 16 declared
 exclusions; no tests were rerun. The original MEMORY consumer reports a complete
@@ -566,16 +595,16 @@ The actual Skills-Root read/omission recovery now works on the changed native
 route; `/next_actions/3` retains actual0.59 holder attribution and connected
 recovery as the next gates. Completed package, reader and fixture checks need no replay.
 
-| Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                                        |
-| ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Complete sources](#complete-useful-skill-sources)                                                            | Root source/Manager; native consumers   | Qualify the four selected warm Cua 0.38 consumers; reuse the approved same-ID source transaction. Preserve remaining source, notice, import and OMH duties.                                               |
-| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet Hermes/RepoWise; Root otherwise   | Finish changed-body lifecycle, original input/composer cleanup and recovery; reuse the accepted CLI Release task. Preserve original selection and unproved natural triggering.                            |
-| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                                              |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Bind the changed original route to its actual 0.59 holder/image, then qualify connected withdrawal/refusal/restoration. Reuse the accepted Root orientation and native omission recovery.                 |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Finish complete exact-source proof after accepted focused installation, then qualify archive/integration and live adopter cutover. Preserve residual dependency findings and seven checked bounded tasks. |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Accept remaining original-plan preservation, retention and logged exceptions after the owner-qualified nine-original import; do not repeat it. All six composite Repair2 gates remain open.               |
-| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Reuse accepted old-Python absence; qualify existing successor publication and guest CI. Preserve WorkBuddy App-only risk/non-use and remaining warm-consumer, hook, service and recovery duties.          |
-| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.                                    |
+| Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                                                              |
+| ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Complete sources](#complete-useful-skill-sources)                                                            | Root source/Manager; native consumers   | Qualify the four selected warm Cua 0.38 consumers; reuse the approved same-ID source transaction. Preserve remaining source, notice, import and OMH duties.                                                                     |
+| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet Hermes/RepoWise; Root otherwise   | Finish changed-body lifecycle, original input/composer cleanup and recovery; reuse the accepted CLI Release task. Preserve original selection and unproved natural triggering.                                                  |
+| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                                                                    |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Bind the changed original route to its actual 0.59 holder/image, then qualify connected withdrawal/refusal/restoration. Reuse the accepted Root orientation and native omission recovery.                                       |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Finish complete exact-source proof after accepted focused installation, then qualify archive/integration and live adopter cutover. Preserve residual dependency findings and seven checked bounded tasks.                       |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY/AIGW-Hindsight owner    | Preserve the stopped BLOCKED disposition. Reopen only on supported exact-source retrieval and final-candidate rejection preserving the old page, then qualify native generation/browser use. All six Repair2 gates remain open. |
+| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Reuse accepted old-Python absence; qualify existing successor publication and guest CI. Preserve WorkBuddy App-only risk/non-use and remaining warm-consumer, hook, service and recovery duties.                                |
+| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.                                                          |
 
 Skills Manager is the sole operating Skills owner. Magpie is the selected
 consolidated alternative, not ready failover. [The complete official channel responses](agents-installed-2026-09-30.json#native_20261026_Magpie_official_Stable_Every_channel_and_Library_only_boundary)
