@@ -619,6 +619,16 @@ The actual Skills-Root read/omission recovery now works on the changed native
 route; `/next_actions/3` retains actual0.59 holder attribution and connected
 recovery as the next gates. Completed package, reader and fixture checks need no replay.
 
+[The original RepoWise index preview](agents-installed-2026-09-30.json#native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance)
+now has a native terminal exit of **0** after about **16 minutes**, with both complete
+public outputs read. It generated **no pages**: **18,155 regenerations / 14 decays**
+are plans, not effects. The full stderr reports a cascade budget of **21** skipping
+**13 dependent files**, with **3 structural / 6 model-written pages** still awaiting
+refresh. `degraded: []` does not erase those warnings. The existing sole writer
+next closes the session/register, verifies preparation/cache preservation and
+qualifies the fuller native update; actual freshness and connected lifecycle remain open.
+Complete originals stay with their native owner; no unchanged preview or Root index write follows.
+
 | Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                                                              |
 | ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Complete sources](#complete-useful-skill-sources)                                                            | Root source/Manager; native consumers   | Qualify the four selected warm Cua 0.38 consumers; reuse the approved same-ID source transaction. Preserve remaining source, notice, import and OMH duties.                                                                     |
