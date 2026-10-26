@@ -395,10 +395,23 @@ literal and resolved target retain **3.14.10**; all **120** selected native Pyth
 resolutions agree. The **4,431** current objects include the keg root: counting
 only descendants caused a caller refusal, not native source drift. Complete
 before/after identity and process release remain owner-qualified; counts and a
-successful Semble import do not prove MCP recovery. The original owner's receipt
-registration and affected connection recovery remain required. The **82,377,478**
-retired logical bytes are not independently measured physical reclamation.
-Root performs no cleanup, process effect, foreign tests or session restart.
+successful Semble import do not prove MCP recovery. The **82,377,478** retired
+logical bytes are not independently measured physical reclamation.
+
+[The combined native closeout](agents-installed-2026-09-30.json#native_20261026_Python_registration_Ruby_cache_and_Parallels_exact_closeout_acceptance)
+now verifies the Python receipt's exact named registration and the complete
+Ruby/cache and Parallels registration rows; this is not whole-manifest parity.
+All six retired Ruby/cache targets and two redundant Parallels installers are
+absent. The complete current **Ruby 4.0.9** tree and original formula inventory
+remain equal. The native owner reports **69,716,939** further retired logical
+bytes, not independently measured physical reclamation. Parallels App, VM and
+unrelated-archive preservation remain owner-qualified.
+
+The original MCP owner still reports **`Transport closed`** on its Semble
+connection. A supported refresh of that original host is required but has no
+reachable control entry in that owner's current surface. Entry/version success
+is not MCP recovery. Root does not restart protected ChatGPT/Codex or the Mac,
+create a replacement client, replay failed calls or repeat completed cleanup.
 
 Both existing configured ETHOS remotes return **3764e94c** for dev/main; GitHub's
 complete **2,534-entry** tree and all **1,830** source blob hashes/modes match, with
