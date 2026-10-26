@@ -340,21 +340,21 @@ current when the owner inspected it, so the installation actor and prior private
 preservation remain unproved. This is payload/cleanup acceptance, not App launch,
 account, GUI/model use or whole-host completion.
 
-[The finalized Fleet host-Runner/source-contract diagnosis](agents-installed-2026-09-30.json#native_20261026_Fleet_native_host_Runner_and_source_contract_terminal_acceptance)
-binds original native metadata showing **Runner 127 / manager 196 on macOS ARM64**,
-not a registered VM successor. Docker executor/name does not establish manager
-residency or job containment. The original project inventory lists only Runner 127.
-The two failed policy/precommit jobs on reported dev **8a168b6** contain the same
-tracked Skill activation-contract refusal for **.serena/.gitignore**. These are
-**9 October executions read on 26 October**, not new CI runs or authentication/
-Guest Tools failures. Root's current local dev is **5c57713**, not failed CI
-**8a168b6**; current forge/local equivalence and current-source failure are unproved.
-The source writer first binds the actual current SHA and checks whether that
-refusal still applies, repairing only the current owner if needed. Fleet then
-qualifies an exact-current-SHA guest successor before exact host-route retirement.
-The native eight-contract/71-identity register inverse and original formatter
-recovery remain owner-qualified. Root reads no private config or credentials,
-replays no jobs and does not migrate the deferred historical repository family.
+[The existing signed adopter successor and exact source-age acceptance](agents-installed-2026-09-30.json#native_20261026_existing_signed_adopter_successor_and_current_remote_age_acceptance)
+now confirms clean, signed local HEAD/dev **5c57713** and actual original SSH
+remote dev **8a168b6**, with the remote an ancestor of the local source.
+The local 11 October successor already admits **.serena/** and **.ethos/**
+activation globs and adds native ETHOS bindings. These are existing source changes,
+not effective policy, landing, publication or VM CI acceptance.
+The **9 October** failed jobs remain remote-predecessor evidence, not failure of
+the local successor. The original source owner qualifies and publishes that
+existing successor through its native task/admission/landing rules, then verifies
+its exact published SHA and guest-native CI before Fleet withdraws host Runner 127.
+Do not recreate the contract or replay old jobs as current-successor proof.
+[The native host-Runner qualification](agents-installed-2026-09-30.json#native_20261026_Fleet_native_host_Runner_and_source_contract_terminal_acceptance)
+and eight-contract/71-identity register recovery keep their original scope.
+Root does not mutate foreign source, historical lockfile changes, services,
+Runner registrations or the deferred historical family layout.
 
 [The Cua release/source qualification](agents-installed-2026-09-30.json#native_20261026_Cua_original_release_contract_and_notice_preserving_source_gate)
 classifies the executable's 0.38.0 version as stable; the installer pin of 0.37.0 is not a
