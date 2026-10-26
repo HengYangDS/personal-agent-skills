@@ -626,13 +626,15 @@ are plans, not proof of completed updates or an unchanged store. The full stderr
 **13 dependent files**, with **3 structural / 6 model-written pages** still awaiting
 refresh. `degraded: []` does not erase those warnings. The native owner has now
 sealed the public receipt and moved the unique operation from live to terminal.
-Its receipt reports **17,314 SQL pages**, versus **16,274** in the older status,
-with preservation explicitly **false**. That difference does not establish causality.
-Root verifies the public source's unchanged HEAD and clean tracked state only;
-private store/content/history and volatile-cache preservation remain unproved.
-The sole writer next resolves the exact preimage and difference before any fuller
-native update; no automatic overwrite/rollback follows. Actual freshness and
-connected lifecycle remain open.
+The owner's [scope-count correction](agents-installed-2026-09-30.json#native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance)
+reports **17,314 physical / 16,274 active / 1,040 tombstone rows**.
+Matching pre/post counts agree; the earlier preservation-false comparison mixed
+physical rows with active status rows. This metadata correction does not prove
+private content, history or vector preservation.
+The sole writer next freezes consistent current SQL/vector/control state and
+qualifies retained content/history/vector before the fuller native update.
+No automatic old-store restoration follows. Actual freshness and connected
+lifecycle remain open.
 Complete originals stay with their native owner; no unchanged preview or Root index write follows.
 
 | Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                                                              |
