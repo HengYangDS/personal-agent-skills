@@ -1,4 +1,123 @@
 {
+  "native_20261027_Scanner232_official_upgrade_static_controls_and_exact_closeout": {
+    "observed_at_utc": "2026-10-26T22:47:47.063980+00:00",
+    "scope": "Accepted original UV official stable upgrade and actual static consumer only; no whole-machine or comprehensive security claim.",
+    "complete_predecessor": {
+      "commit": "601fe5684f8e26c5f3953ec2e8bfcbd9b8afbed8",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "sha256": "0c6d9a6f2880f8611a0bcfcdb327f761921735ea7c9e251fe45ecd39bbf25d1e",
+      "maintenance_action_pointer": "/next_actions/6",
+      "historical_scanner_pointer": "/Cisco_native_static_scanner_2026_10_01"
+    },
+    "native_owner": {
+      "installation": "Existing UV tool owner, no additional Brew installation or migration",
+      "root": "/Users/yheng/Library/Application Support/uv/tools/cisco-ai-skill-scanner",
+      "python": "Original managed CPython3.12.14",
+      "original_three_entrypoints_bytes_and_literal_targets_equal": true,
+      "current_entrypoint_mode": "0755",
+      "current_uid": 501,
+      "current_gid": 20,
+      "original_policy_preserved": [
+        "Python3.12",
+        "PyPI HTTPS",
+        "no-build",
+        "prerelease disallow",
+        "keyring disabled"
+      ]
+    },
+    "official_source": {
+      "repository": "https://github.com/cisco-ai-defense/skill-scanner",
+      "stable_tag": "2.3.2",
+      "brew_tap": "cisco-ai-defense/skill-scanner/skill-scanner",
+      "wheel_sha256": "dcc22928431cf570285b3de874adec9f5e43b7dfa207a9b259b6f9e9489f34e4",
+      "complete_non_generated_files_verified": 224,
+      "full_bytes_and_execute_bits_equal": true,
+      "native_generated_RECORD_exception": true,
+      "pyvenv_installer_uv_field": [
+        "0.13.1",
+        "0.13.5"
+      ],
+      "original_runtime_and_isolation_fields_preserved": true
+    },
+    "dependency_delta": {
+      "changed": {
+        "cisco-ai-skill-scanner": [
+          "2.3.1",
+          "2.3.2"
+        ],
+        "filelock": [
+          "4.0.9",
+          "4.2.4"
+        ],
+        "opentelemetry-api": [
+          "1.45.0",
+          "1.45.1"
+        ]
+      },
+      "actual_and_candidate_version_counts": 100,
+      "exact_versions_equal": true,
+      "other97_versions_unchanged": true,
+      "full_OSV_queries": 200,
+      "no_pagination": true,
+      "baseline_advisory_ids": [
+        "GHSA-567q-5qvw-pf92",
+        "GHSA-9vhv-jxww-xfm5",
+        "GHSA-v4x8-3wr5-3wq8",
+        "GHSA-xcq7-p3pf-p88h"
+      ],
+      "candidate_advisory_ids": [],
+      "qualification": "Known advisory comparison for these exact versions only; unknown vulnerability and binary safety not guaranteed."
+    },
+    "native_rehearsal": {
+      "upgrade_exit": 0,
+      "safe_root_rollback_exit": 0,
+      "reapply_exit": 0,
+      "safe_rollback": "Scanner2.3.1 with filelock4.2.4 and opentelemetry-api1.45.1; vulnerable dependency preimage not promoted"
+    },
+    "actual_static_consumer": {
+      "malicious_script_exit": 1,
+      "malicious_script_maximum": "CRITICAL",
+      "actual_skill": "convergence-engine",
+      "full_two_file_input_preserved": true,
+      "actual_skill_findings": "One INFO MANIFEST_MISSING_LICENSE finding; no blanket safety conclusion.",
+      "native_rule_validation_exit": 0,
+      "signature_rules": 47,
+      "manifest_rules": 932,
+      "CEL_expressions": 8,
+      "pure_text_prompt_false_negative_preserved": true,
+      "fixtures_scanned_never_executed": true
+    },
+    "complete_public_custody": {
+      "path": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/cisco-native-static-scan-poc/official232-native-upgrade-20261027.tar.gz",
+      "bytes": 10199500,
+      "sha256": "7c42805eee38aa1122ae001d7f51da41f52c43bdb3130c0ab8bf7e9f3aa2799c",
+      "complete_file_count": 93,
+      "full_body_size_hash_mode_owner_equal": true
+    },
+    "acceptance_receipt": {
+      "path": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/cisco-native-static-scan-poc/official232-native-upgrade-20261027-acceptance.json",
+      "bytes": 1130,
+      "sha256": "360c2d59445b54f40d69ae37ac461478aab073823aaddec518bcad8db9f3d556",
+      "whole_body_read": true
+    },
+    "cleanup": {
+      "original_trial_native_uninstall_exit": 0,
+      "trial_tool_three_exports_and_namespaces_absent": true,
+      "exact_lab_absent": true,
+      "shared_uv_cache_other_tools_and_sources_untouched": true
+    },
+    "limits": [
+      "Static-only scope; LLM/VirusTotal/AI Defense/API server untested",
+      "No new credential, model, service, hook, scheduler, manager or vendor patch",
+      "Whole-machine stable currency and all earlier warm-consumer/recovery duties remain open"
+    ],
+    "custody": {
+      "owner": "Existing Cisco native scanner evidence owner",
+      "consumer": "Historical security decision, static false-negative disclosure and exact upgrade/safe rollback acceptance in the existing consumer inventory.",
+      "release_condition": "Retain the required original failures and completed native acceptance until the owning evidence contract releases them; this archive is historical, not active runtime or another progress ledger."
+    },
+    "whole_goal_complete": false
+  },
   "native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance": {
     "observed_at_utc": "2026-10-26T15:58:13Z",
     "scope": "Accepted original native dry-run execution and complete public outputs only; not preparation/cache preservation, actual update, source/index/template freshness or connected consumer acceptance.",
@@ -88,7 +207,7 @@
     },
     "next_action": {
       "owner": "Existing Hermes/RepoWise sole writer",
-      "action": "The failed full-docs run, complete preserved originals and native terminal register are sealed. The sole writer next diagnoses original run_scoped_generation -> rehydrate_repo preparation before page selection, where even the120-second exact single-model dry-run did not reach a plan. Prove one changed supported native input on a bounded representative page before another effectful run; retain all85approved model pages, unchanged provider/model, native session/discovery choices and recovery. One synthetic embedding readiness pass does not prove large-batch capacity. Full freshness and original-connection lifecycle remain required; do not claim all model-decision capture is disabled.",
+      "action": "The complete original85-page CLI dry-run and native selector are now accepted; do not repeat preparation or either preview. The sole writer next qualifies native vector synchronization and complete affected-page/history/vector recovery, then executes one exact85-page applied refresh within the original3600-second hard upper bound. Keep cascade none, original provider/model, native capture/session/discovery choices and frozen source. Root accepts public terminal originals, complete85 generated bodies and retained history/vector qualification without private-store reads. Actual freshness, restore and same-connection instance/read/withdrawal/refusal/restoration remain open. Complete earlier action and failed-run qualifications remain at601fe5684f8e26c5f3953ec2e8bfcbd9b8afbed8:provenance/agents-installed-2026-09-30.json#/native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance/next_action.",
       "constraints": "No unchanged preview replay, vendor patch, model change, unbounded generation, protected App restart or replacement connection. Keep stale model-written pages and the original same-connection/instance/lifecycle obligations explicit."
     },
     "whole_goal_complete": false,
@@ -465,6 +584,79 @@
         "full_refresh_accepted": false,
         "release_review_utc": "2026-10-28T00:00:00Z"
       }
+    },
+    "current_preparation_and_exact85_preview_20261027": {
+      "observed_at_utc": "2026-10-26T22:49:39.147773+00:00",
+      "complete_predecessor": {
+        "commit": "601fe5684f8e26c5f3953ec2e8bfcbd9b8afbed8",
+        "path": "provenance/agents-installed-2026-09-30.json",
+        "pointer": "/native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance",
+        "complete_action_pointer": "/next_actions/3"
+      },
+      "native_owner": "Existing sole Hermes/RepoWise writer019f73f9-9810-7360-ae11-9a4068acf718",
+      "scope": "Original native preparation and complete exact85-page CLI dry-run, not applied generation or general timeout-cause repair",
+      "single_original_instrumented_terminal": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-native-structural-refresh-20261026/native-original-cli-instrumented120-20261027.terminal.json",
+        "bytes": 1630,
+        "sha256": "3cff18e65fa29960860eabca44297b7323b08251cf1238275947b667e1f22fe1",
+        "whole_public_body_read": true
+      },
+      "exact_selection": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-native-structural-refresh-20261026/native-85-model-page-selection-20261027.json",
+        "bytes": 38421,
+        "sha256": "7a3d70514c5cc4776996e65655cac2a5f38c5487b6ae92f50b367c194110410c",
+        "whole_public_body_read": true
+      },
+      "complete_original85_terminal": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-native-structural-refresh-20261026/native-85-model-CLI120-preview-20261027.terminal.json",
+        "bytes": 6634,
+        "sha256": "52a0ef3d7da9ee50444a543321aea506905077bbbe38076899256f3ee07bd697",
+        "whole_public_body_read": true
+      },
+      "requested_native_contract": {
+        "source": "/Users/yheng/.hermes/hermes-agent",
+        "head": "57fd07fbf9e3b5151ab285526e4a88d95f972935",
+        "provider": "claude_cli",
+        "model": "claude-opus-5-5",
+        "cascade": "none",
+        "concurrency": 1,
+        "unique_page_ids_and_repeated_native_selectors_equal": 85,
+        "module_page": 81,
+        "repo_overview": 1,
+        "onboarding": 3,
+        "unexpected_decision_tasks": 0,
+        "preview_caller_deadline_seconds": 120,
+        "applied_upper_deadline_seconds": 3600
+      },
+      "native_terminal_result": {
+        "exit": 0,
+        "original_command_seconds": 106.13596979199792,
+        "wrapper_and_SQL_comparison_seconds": 108.08072325002286,
+        "complete_stdout_says_dry_run_nothing_generated": true,
+        "diagnostic_stack_qualification": "Single-page90-second faulthandler trace samples parser ast.walk, not terminal exit124; later complete native CLI passed within unchanged120-second deadline."
+      },
+      "native_owner_qualified_private_preservation": {
+        "complete_page_rows": 18706,
+        "complete_version_rows": 26827,
+        "complete_rows_equal": {
+          "wiki_pages": true,
+          "wiki_page_versions": true
+        },
+        "state_config_and_frozen_source_equal": true,
+        "Root_private_store_body_history_vector_reads_or_hashes": 0
+      },
+      "public_registration_and_closeout": {
+        "native_manifest": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/manifest.json",
+        "complete_selected_originals_matching_files_and_artifacts": 11,
+        "full_hash_size_mode_uid_gid_equal": true,
+        "timers39237_and83576_absent": true,
+        "live_operations_at_verification": 0,
+        "older_failed_originals_preserved": true
+      },
+      "next_action": "The complete original85-page CLI dry-run and native selector are now accepted; do not repeat preparation or either preview. The sole writer next qualifies native vector synchronization and complete affected-page/history/vector recovery, then executes one exact85-page applied refresh within the original3600-second hard upper bound. Keep cascade none, original provider/model, native capture/session/discovery choices and frozen source. Root accepts public terminal originals, complete85 generated bodies and retained history/vector qualification without private-store reads. Actual freshness, restore and same-connection instance/read/withdrawal/refusal/restoration remain open.",
+      "actual85_refresh_accepted": false,
+      "actual_restore_accepted": false,
+      "whole_goal_complete": false
     }
   },
   "native_20261026_Root_original_host_native_control_audit": {
@@ -4066,10 +4258,10 @@
     "Complete useful Skill sources | Root source/Manager; Fleet warm consumers | Next: Fleet qualifies eligible selected warm Cua0.38 bodies, native references/policies and update/rollback through existing controls. The approved complete12-file same-ID cutover, MIT notice, full Manager/original Codex read, four unchanged choices, signed source/library readback and exact fixture cleanup are accepted at /native_20261026_Cua038_approved_complete_same_ID_cutover_and_exact_closeout. Do not repeat source replacement or ask the already answered decision. Preserve runtime/permission/PM choices, complete recovery and every remaining full-source obligation. Complete predecessor scope: aa97df48fe90db1297bf380d8ea68ecaa9d8c5e9:provenance/agents-installed-2026-09-30.json#/next_actions/0.",
     "Useful native tasks and triggering | Fleet current Hermes/RepoWise; Root otherwise | Next: Fleet completes remaining changed-body lifecycle, original input/composer cleanup and native recovery in the human-selected current logical conversation. Reuse the newly qualified official CLI Agent-Reach/LikeC4 release task and actual OMH4.0.2 dispatch at /native_20261026_Hermes_actual_release_task_ETHOS_fixture_and_terminal_dependencies_acceptance; no replacement session, old-history restoration, model/configuration change or accepted-task replay. Root verifies complete publisher identity/current source/Manager reads and released snapshot absence; private native model/export/history/UI parity stays owner-qualified. Natural triggering, freshness, advantage, warm plugin downgrade/use and all earlier useful-task duties remain open. Complete predecessor scope: 01bbb781028a9ddff313a0e10f119901e8579971:provenance/agents-installed-2026-09-30.json#/next_actions/1.",
     "Actual Manager/Hermes read/withdraw/refuse/restore | Root Manager; Fleet alone Hermes/Claude | Next: Fleet qualifies warm Claude re-discovery and complete Cua0.38 native reading after the unintended single withdrawal restored by the original Manager. Actual Manager Cua detail rendering now passes all8 headings plus complete final paragraph, no missing-content warning and exact view restoration at /native_20261026_Cua038_actual_Manager_detail_heading_tail_and_restoration_acceptance; do not repeat this unchanged GUI task. Same-ID four choices, all12 file bytes/modes, literal links and native clean backup retain their accepted recovery scope; this incident was not a planned withdrawal/refusal rehearsal. Then finish the remaining changed bodies, same-connection withdrawal/refusal/restoration, warm plugin downgrade/use and retained-history/window recovery through supported original controls. Original-conversation eligibility follows /next_actions/1. Preserve exact sources, references and stricter policies; reuse Agent-Reach and OMH no-model acceptance without substituting a new session or fixture. Complete predecessor scope: 1802240c55fb75161b9c9682bc7686f3b2dec2d2:provenance/agents-installed-2026-09-30.json#/next_actions/2.",
-    "Complete MCP results, consent and lifecycle | Existing sole RepoWise/native owners; Root accepts public originals | Next: isolate original run_scoped_generation -> rehydrate_repo preparation before page selection and qualify one changed supported native input on a bounded representative page before further approved 85-page refresh. Full-docs exit124 and single-model preview exit124 are preserved at /native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance/native_full_docs_timeout_and_preservation_20261027; original85 bodies,22049 prior versions and85 model vectors are preserved, not refreshed. Keep recovery and unchanged provider/model. Native session/discovery are disabled; the former abstract model_capture_enabled:false preflight is not current decision-capture proof. Separately obtain the supported actual0.59 same-connection route/instance witness and full read/withdrawal/refusal/restoration; joining different consumers is not that witness. Reuse accepted Root69-page expansion and do not repeat its three-read batch, opaque daemon or CLI/HEAD checks. Preserve source/index/template freshness, consent, GUI/marketplace, Magpie ownership and null-parameter/connection-reload limits; use Magpie official Stable feed and retain both Library-only source gates. No new client/controller, vendor patch, shared-model restart, automatic old-store restore or unchanged retry. Complete predecessor commitments, receipts and unresolved boundaries: cc8ccc8ef631ee77666b20e77cee967c6d531e43:provenance/agents-installed-2026-09-30.json#/next_actions/3. Full MCP capability remains incomplete. Native timeout register and20complete public originals now accepted at /native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance/native_full_docs_timeout_and_preservation_20261027/native_terminal_register_acceptance; retain the exact failed120-second single-model selector. Immediate predecessor: 4182ee9db221b0cec3fb84196a4e1bb1a08899cc:provenance/agents-installed-2026-09-30.json#/next_actions/3.",
+    "Complete MCP results, consent and lifecycle | Existing sole RepoWise/native owners; Root accepts public originals | Next: after accepted exact85-page original CLI qualification, the sole writer qualifies native vector synchronization and complete recovery, then executes one original85-page refresh within3600seconds; Root verifies public terminal/generated-body/history/vector qualification. Do not replay either accepted preview. Full-docs exit124 and single-model preview exit124 are preserved at /native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance/native_full_docs_timeout_and_preservation_20261027; original85 bodies,22049 prior versions and85 model vectors are preserved, not refreshed. Keep recovery and unchanged provider/model. Native session/discovery are disabled; the former abstract model_capture_enabled:false preflight is not current decision-capture proof. Separately obtain the supported actual0.59 same-connection route/instance witness and full read/withdrawal/refusal/restoration; joining different consumers is not that witness. Reuse accepted Root69-page expansion and do not repeat its three-read batch, opaque daemon or CLI/HEAD checks. Preserve source/index/template freshness, consent, GUI/marketplace, Magpie ownership and null-parameter/connection-reload limits; use Magpie official Stable feed and retain both Library-only source gates. No new client/controller, vendor patch, shared-model restart, automatic old-store restore or unchanged retry. Complete predecessor commitments, receipts and unresolved boundaries: cc8ccc8ef631ee77666b20e77cee967c6d531e43:provenance/agents-installed-2026-09-30.json#/next_actions/3. Full MCP capability remains incomplete. Native timeout register and20complete public originals now accepted at /native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance/native_full_docs_timeout_and_preservation_20261027/native_terminal_register_acceptance; retain the exact failed120-second single-model selector. Immediate predecessor: 4182ee9db221b0cec3fb84196a4e1bb1a08899cc:provenance/agents-installed-2026-09-30.json#/next_actions/3. Current accepted preparation/selection and immediate full predecessor are bound at /native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance/current_preparation_and_exact85_preview_20261027; all connected/lifecycle and earlier commitments remain required.",
     "One native task-artifact completion contract | Existing ETHOS source/native-handoff owner, adopters and DDWG | Next: the current source writer completes and verifies its reported Claude handoff/custody, then the admitted source owner qualifies remaining platform/hosted supply, current-artifact retained upgrade/rollback and two-adopter delivery, release, four remaining native Change archives and exact retirement. Reuse /native_20261026_Python31410_Runner_retention_and_ETHOS_public_source_independent_acceptance for native source publication, both configured dev/main ref pairs on3764e94c and the complete signed GitHub2534-entry tree/all1830 blob modes and hashes. GitLab platform-tree, hosted CI and downstream delivery remain unaccepted; a source ref does not finish them. No repeat GitHub source publication or full-tree inventory absent changed inputs. Reuse /native_20261026_ETHOS_accepted_root_bootstrap_runtime_and_exact_cleanup_acceptance for local closeout/bootstrap/runtime9ee5611a and full predecessor supply; no proof/landing/bootstrap/install replay. Preserve peer coordination, current-artifact-versus-ancestor27f575058 distinction, one unproven generation/85 unknown installations, two npm findings/three advisories/nested audit block, every failed original, seven bounded task completions, general retained-topic task3.2, DR-0016 and DDWG2.40/3.5. Root performs no foreign source/test/Lease/lifecycle/tag/cleanup or policy/lock effect and does not invent the new writer. Complete predecessor scope: bc9274c8efce578d5b3cd246c8caab7aefe3b8ae:provenance/agents-installed-2026-09-30.json#/next_actions/4.",
     "Active-work retrospective and MEMORY closure | Existing MEMORY/AIGW-Hindsight source/page owner; Root public-source and report qualification | Next: preserve the stopped BLOCKED disposition, not a live wait. Reopen production only when the original owner supplies materially changed supported exact-source retrieval and terminal final-candidate rejection preserving the prior page; then qualify at most one native generation and actual-browser/citation acceptance. /native_20261026_MEMORY_blocked_native_disposition_and_public_task_preservation binds signed c0bfd0748/e06f72a5, the complete 184,799-byte public plan/blob and all 54 unchanged task statements. The nine-original import retains its prior accepted scope; synthesis, GUI and all six Repair2 duties remain incomplete. Private source/history/retention, whole-chain budget/membership, individual official guard-equivalence and concurrent global-row preservation remain owner-qualified or unproved. Preserve the exceeded deadline, background automatic refresh and 118 missing call-log rows. No Root resume, renewal, restart, unchanged tests/reimport/synthesis or replacement mechanism. Review about 60 active minutes and before closeout without a scheduler. Complete predecessor scope: a50e20d7d86450b444c586ed8ec93cef847e5cb9:provenance/agents-installed-2026-09-30.json#/next_actions/5.",
-    "Latest-stable maintenance | Existing native installation owners/Hermes maintenance writer; Fleet warm consumers; Root delivery acceptance | Next: the original MCP owner019f741e-bf00-78a2-a5b3-169c934c805f qualifies a supported refresh and useful call on the affected original Semble connection. Its completed turn reports Transport closed and no reachable original-host refresh entry; Root does not restart protected ChatGPT/Codex, create a replacement client or retry unchanged calls. Receipt registration, six exact Ruby/cache retirements and two redundant Parallels installers are accepted at /native_20261026_Python_registration_Ruby_cache_and_Parallels_exact_closeout_acceptance; do not replay cleanup or native tests. Reuse /native_20261026_Python3149_exact_native_retirement_independent_acceptance for the old-keg/cache absence, opt literal/target and120 selected resolutions, and /native_20261026_Python31410_Runner_retention_and_ETHOS_public_source_independent_acceptance for original3.14.10 tests, five other bindings and nine-member custody. Process release and full Python pre/post identity remain owner-qualified, not MCP recovery. Preserve Linux Runner19.4.1/rejected19.5.1, official-fix reopening and2026-11-02 review. For project389, its source owner qualifies/publishes signed local5c57713; Fleet verifies exact published-SHA guest CI before host127 withdrawal. All prior Qwen, warm/guest/service/recovery, security, project389 source/CI/host127, failed-original, historical-layout, Python312/project-lock/model/credential and intentional-nonuse duties remain at f3b7b7021628820a6e96e759d8c1d01c043b6b08:provenance/agents-installed-2026-09-30.json#/next_actions/6. Whole-machine currency and general service health remain unproved. Supported-control reopening is now bound to /native_20261026_Root_original_host_native_control_audit: official methods exist, but the original host UI target is explicitly safety-denied; no bypass or replacement connection qualifies.",
+    "Latest-stable maintenance | Existing native installation owners/Hermes maintenance writer; Fleet warm consumers; Root delivery acceptance | Next: the original MCP owner019f741e-bf00-78a2-a5b3-169c934c805f qualifies a supported refresh and useful call on the affected original Semble connection. Its completed turn reports Transport closed and no reachable original-host refresh entry; Root does not restart protected ChatGPT/Codex, create a replacement client or retry unchanged calls. Receipt registration, six exact Ruby/cache retirements and two redundant Parallels installers are accepted at /native_20261026_Python_registration_Ruby_cache_and_Parallels_exact_closeout_acceptance; do not replay cleanup or native tests. Reuse /native_20261026_Python3149_exact_native_retirement_independent_acceptance for the old-keg/cache absence, opt literal/target and120 selected resolutions, and /native_20261026_Python31410_Runner_retention_and_ETHOS_public_source_independent_acceptance for original3.14.10 tests, five other bindings and nine-member custody. Process release and full Python pre/post identity remain owner-qualified, not MCP recovery. Preserve Linux Runner19.4.1/rejected19.5.1, official-fix reopening and2026-11-02 review. For project389, its source owner qualifies/publishes signed local5c57713; Fleet verifies exact published-SHA guest CI before host127 withdrawal. All prior Qwen, warm/guest/service/recovery, security, project389 source/CI/host127, failed-original, historical-layout, Python312/project-lock/model/credential and intentional-nonuse duties remain at f3b7b7021628820a6e96e759d8c1d01c043b6b08:provenance/agents-installed-2026-09-30.json#/next_actions/6. Whole-machine currency and general service health remain unproved. Supported-control reopening is now bound to /native_20261026_Root_original_host_native_control_audit: official methods exist, but the original host UI target is explicitly safety-denied; no bypass or replacement connection qualifies. Scoped Scanner2.3.2 plus two patched dependencies, original100pins/Python312, actual static controls, safe root rollback and exact93-original custody/cleanup are now accepted at /native_20261027_Scanner232_official_upgrade_static_controls_and_exact_closeout; do not replay the completed upgrade or equate static scans with universal prompt-injection protection. Immediate full maintenance predecessor: 601fe5684f8e26c5f3953ec2e8bfcbd9b8afbed8:provenance/agents-installed-2026-09-30.json#/next_actions/6.",
     "Exact local and remote closeout | Root and each changed native owner | Next: accept only newly changed completed receipts; finish their signed publication, full affected remote readback, preservation and exact consumer-released cleanup in the same batch. Reuse /native_20261026_Root_incremental_Git_pack_complete_preservation_and_exact_closeout and /native_20261026_Mise_six_version_exact_retirement_independent_acceptance and /native_20261026_Mise_unselected_npm1220_exact_retirement_independent_acceptance; do not repeat accepted packing, uninstall, rendering or recovery journeys. Preserve full immutable originals and native registers. Remaining warm Skills, source/history/template, all six MEMORY Repair2 duties, adopter/supplier delivery and Cua old-runtime release require their own acceptance; owner-qualified project/private claims and unmeasured physical reclamation stay qualified. No gc, history rewrite or blanket prune. Every earlier detailed result, preserved recovery contract and unfulfilled closeout duty remains in the complete predecessor: ae932591af2ee26661048bd35fb6f73802763013:provenance/agents-installed-2026-09-30.json#/next_actions/7."
   ],
   "expanded_risk_classification": {

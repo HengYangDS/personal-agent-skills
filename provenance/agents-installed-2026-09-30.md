@@ -656,11 +656,21 @@ not prove zero model resource cost. No configuration was changed to hide the mis
 The proposed single-model dry-run also exited **124**, with startup output only.
 Its exact selector never reached a plan within **120 seconds**. A single synthetic
 embedding passes in **2.157 seconds**; this is readiness, not large-batch capacity.
-Next diagnose original `run_scoped_generation` -> `rehydrate_repo` preparation before
-page selection, then qualify one changed supported native input on a bounded page
-before another effectful run. Preserve complete failure
-originals and recovery; no automatic restoration, shared-model restart or unchanged
-retry. Actual 85-page freshness, restore and connected lifecycle remain open.
+The later [original preparation and exact 85-page preflight](agents-installed-2026-09-30.json#native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance/current_preparation_and_exact85_preview_20261027)
+passes: the diagnostic single-page CLI exits **0**, and the complete native plan
+selects exactly **81 module pages / 1 overview / 3 onboarding pages**, exits **0**
+in **106.136 seconds** and says `Dry run, nothing generated`. The 90-second diagnostic
+stack sampled a parser worker in `ast.walk`; it is not a terminal timeout or proved
+deadlock. All 11 selected public originals now match both native registration
+collections; the two original timer processes are absent at acceptance.
+The native owner qualifies all **18,706 page rows / 26,827 version rows**, state,
+configuration and frozen source as unchanged; Root reads public originals only.
+The complete plan is accepted, not actual refresh or general root-cause repair.
+Next the sole writer qualifies native vector synchronization and recovery, then
+executes the approved exact 85-page refresh within the existing **3,600-second**
+upper bound. Preserve failed originals, unchanged provider/model/capture and all
+remaining freshness, restore and connected-lifecycle obligations; no preview replay,
+automatic restoration, shared-model restart or vendor patch.
 
 Complete originals stay with their native owner; no unchanged preview or Root index write follows.
 
@@ -3271,6 +3281,31 @@ equivalence still require their named native owners and material entry gates.
 This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
+
+[The official Scanner 2.3.2 native upgrade](agents-installed-2026-09-30.json#native_20261027_Scanner232_official_upgrade_static_controls_and_exact_closeout)
+is accepted through the existing UV owner and Python **3.12.14**. The root package,
+filelock **4.2.4** and opentelemetry-api **1.45.1** changed; the other **97** versions
+did not. All **100** installed versions match the qualified pins, **224** complete
+publisher files match bytes and execute bits, and all three original CLI targets
+and bodies remain equal. UV regenerated its own RECORD and installer-version field;
+this is not a vendor patch. The complete 200-query OSV comparison has **4** baseline
+advisory IDs and **0** candidate matches, not a guarantee against unknown defects.
+
+The original static consumer detects the inert exfiltration script as **CRITICAL**
+and refuses it with exit **1**. The actual unchanged convergence-engine input has
+only an **INFO** missing-license-field finding. The baseline pure-text exfiltration
+prompt was missed; preserve that failure and do not claim universal prompt-injection
+protection. Native upgrade, safe root-version rollback and reapplication passed;
+rollback kept both patched dependencies. LLM, VirusTotal, AI Defense and API-server
+boundaries remain untested; no credential, model, service or source change follows.
+
+The isolated tool and its three exports were natively uninstalled. All **93** public
+originals, required failures, complete official wheels and recovery pins have
+byte/mode/owner-equal archive custody in the existing scanner evidence owner; the
+exact trial namespaces and temporary lab are absent. Shared UV caches, other tools
+and Skills were not cleanup targets. The observed official Brew tap exists, but no
+second installation or owner migration was needed. Reuse this acceptance, not an
+unchanged scan or upgrade replay; whole-machine currency remains open.
 
 [Stats registration and selected Semantica runtime closure](agents-installed-2026-09-30.json#native_20261026_Stats_original_registration_and_Semantica_native_consumer_release_independent_acceptance)
 now close two changed native boundaries. Stats App, stable cask and installation
