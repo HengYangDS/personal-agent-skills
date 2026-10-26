@@ -1467,6 +1467,18 @@ placement, continuous human viewing, narration, real capture or artistic approva
 Reuse the delivered movie; preserve the original player hold and all eight
 outcomes. No new renderer, model request, vendor modification or Root stage follows.
 
+[The repaired complete native export package](agents-installed-2026-09-30.json#native_20261026_OpenMontage_complete_existing_export_package_independent_acceptance)
+now registers all **nine** existing deliverables, including both embedded-subtitle
+and burned-caption MP4s. Every member name, complete body/hash, mode and owner
+matches; all seven prior inventory values remain unchanged. The native publication
+artifact agrees with its completed checkpoint, and original version history
+reconstructs the complete predecessor. All **61** unaffected prior project objects
+and nine selected toolkit sources retain their checked scope. Only the two
+publication files and their container metadata change, with one native history
+file added and no owned temporary residue. Native schema/stage acceptance remains
+owner-qualified; Root ran no renderer, foreign tests, player or model. This closes
+package membership, not the remaining media/runtime or warm-consumer duties.
+
 The original Codex catalog qualification retains all described entries and
 measured description truncation without shortened publisher bodies.
 Claude's fresh described catalog is owner-reported; its later budget remains
