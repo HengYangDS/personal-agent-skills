@@ -337,14 +337,27 @@ complete native artifact's bytes match its digest, and the original repository
 attestation is bound to that exact source. Installation succeeds in **621.373
 seconds**. Admission waited for the existing load limit of nine without widening
 it. The nested dependency audit still retains two npm findings and a block
-verdict; this proof is not zero-vulnerability acceptance. The original writer's
-signed, clean archive commit **3764e94c** requires its own repository proof before
-landing, release/adopter cutover, lifetime/recovery and retirement. Root does not
-rerun foreign proof or replay the already-applied archive. The same receipt also
+verdict; this proof is not zero-vulnerability acceptance. This pre-archive receipt
+does not qualify the archived source or downstream delivery; the separate current
+acceptance follows below. Root does not rerun foreign proof or replay the
+already-applied archive. The same receipt also
 qualifies the native Inspect/Phoenix plan/register integration: all 51 new evidence
 bindings per array agree, all eight contracts and 71 named rows retain their
 complete predecessor, and twenty retired paths plus both temporary candidates
 are absent. Required original failures and native evidence remain preserved.
+
+[The complete post-archive proof and candidate landing](agents-installed-2026-09-30.json#native_20261026_ETHOS_post_archive_proof_and_candidate_land_acceptance)
+now qualify signed **3764e94c**: all **36 native gates** pass with exit zero,
+**7,672 tests pass**, three skip, and coverage remains **95.03%**. All complete
+artifact records agree with the native wrapper and content-addressed digest.
+Installation succeeds in **617.876 seconds**; admission waits **1,428.7 seconds**
+without widening the load limit of nine. The original landing succeeds and the
+actual `candidate/dev` ref equals that same source. Its work-lane closeout preview
+requires the declared accepted root; that continuation, publication, release,
+adopter cutover, recovery and retirement remain with the original writer. The
+nested audit still reports two npm findings, three decision advisories and a block
+verdict; native outer pass does not establish zero vulnerabilities. Root accepts
+the complete originals without executing foreign tests or lifecycle effects.
 
 [Two current publisher-signed Apps](agents-installed-2026-09-30.json#native_20261026_Typora_Stats_original_bundle_and_native_owner_version_acceptance)
 now independently match their fixed stable cask versions: Typora **1.14.15**
