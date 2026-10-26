@@ -46,6 +46,9 @@ complete affected blobs agree remotely. Exact newborn fixture/stage state is
 removed; its generated key/database was not read or exported. Cua program,
 permissions and sessions remain unchanged. Complete baseline recovery stays
 with the four warm owners; their GUI/model lifecycle is not this source acceptance.
+[The lineage clarification](agents-installed-2026-09-30.json#native_20261026_Cua_lineage_current_and_historical_scope_alignment)
+explicitly scopes its 0.34 manifest and pre-approval next action as history. The
+current entry points to the accepted 0.38 record without changing package content.
 
 [The subsequent Cua GUI-check recovery](agents-installed-2026-09-30.json#native_20261026_Cua038_GUI_misdirected_withdrawal_recovery)
 records an unintended Claude Code withdrawal caused by a sortable-row click.
