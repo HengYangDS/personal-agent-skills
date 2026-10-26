@@ -53,9 +53,21 @@ files, modes, literal links and the recovery map agree. The native backup remain
 clean at its accepted commit. Fresh GUI state shows Claude Code count 55 again;
 the temporary search is cleared and the original library view restored. This is
 incident recovery, not a planned withdrawal/refusal qualification. Warm Claude
-discovery and invocation after restoration, and GUI detail-body rendering, remain
-unproved. The standalone Cua daemon remains stopped; no runtime or permission
-change is part of this recovery.
+discovery and invocation after restoration remain unproved. GUI detail rendering
+was unproved at that incident's closeout; the subsequent acceptance below closes
+that narrower gap. The standalone Cua daemon remains stopped; no runtime or
+permission change is part of this recovery.
+
+[The actual Cua detail-rendering task](agents-installed-2026-09-30.json#native_20261026_Cua038_actual_Manager_detail_heading_tail_and_restoration_acceptance)
+now verifies all eight source headings and the complete final paragraph in the
+running Manager, without the missing-content warning. The full native tree is
+not paginated. The complete installed Doctor's existing palette procedure worked
+after narrowing the search and collapsing navigation to release input focus;
+earlier row, coordinate and incomplete-focus attempts did not qualify it.
+Detail, search and navigation are restored, and all 12 files, modes and four
+consumer choices remain equal. Per-node clipping still prevents an every-character
+claim. This closes the actual Manager Cua GUI gap, not warm Agent invocation,
+withdrawal/refusal/restoration or standalone Cua runtime acceptance.
 
 [The 26 October native recovery reconciliation](agents-installed-2026-09-30.json#native_20261026_original_recovery_source_boundary_and_current_facts_alignment)
 aligns the current summary with all 272 original Manager packages and 584 explicit
