@@ -621,12 +621,18 @@ recovery as the next gates. Completed package, reader and fixture checks need no
 
 [The original RepoWise index preview](agents-installed-2026-09-30.json#native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance)
 now has a native terminal exit of **0** after about **16 minutes**, with both complete
-public outputs read. It generated **no pages**: **18,155 regenerations / 14 decays**
-are plans, not effects. The full stderr reports a cascade budget of **21** skipping
+public outputs read. It reported `pages_generated: 0`; **18,155 regenerations / 14 decays**
+are plans, not proof of completed updates or an unchanged store. The full stderr reports a cascade budget of **21** skipping
 **13 dependent files**, with **3 structural / 6 model-written pages** still awaiting
-refresh. `degraded: []` does not erase those warnings. The existing sole writer
-next closes the session/register, verifies preparation/cache preservation and
-qualifies the fuller native update; actual freshness and connected lifecycle remain open.
+refresh. `degraded: []` does not erase those warnings. The native owner has now
+sealed the public receipt and moved the unique operation from live to terminal.
+Its receipt reports **17,314 SQL pages**, versus **16,274** in the older status,
+with preservation explicitly **false**. That difference does not establish causality.
+Root verifies the public source's unchanged HEAD and clean tracked state only;
+private store/content/history and volatile-cache preservation remain unproved.
+The sole writer next resolves the exact preimage and difference before any fuller
+native update; no automatic overwrite/rollback follows. Actual freshness and
+connected lifecycle remain open.
 Complete originals stay with their native owner; no unchanged preview or Root index write follows.
 
 | Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                                                              |
