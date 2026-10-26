@@ -306,10 +306,15 @@ passing full attestation. The current **19,003,552-byte** Python 3.14.9 executab
 already exists in the original UV supply directory; its digest equals both
 its original Syft file and the source-binding record. The native writer diagnoses a missing
 `UV_PYTHON_INSTALL_DIR` binding; no additional Python installation is needed.
-The four-gate preview is readiness only: `executed=false`, all gate results unknown.
-The native writer now binds that existing supply and executes installation/full
-proof before archive, integration, publication and admitted adopter/lifetime
-recovery or retirement. Root does not run foreign tests or lifecycle effects.
+[The subsequent existing-supply installation acceptance](agents-installed-2026-09-30.json#native_20261026_ETHOS_existing_supply_install_gate_terminal_acceptance)
+actually executes four focused gates, all with native pass and exit zero on the
+same **06a0b791** source. The original `install_smoke` report ends successfully;
+its gate takes **353.901 seconds**. This supersedes the preview-only installation
+status. The complete nested dependency audit still reports **two npm findings**
+and a block verdict; the outer gate's pass is not a zero-vulnerability claim.
+The original writer obtains complete exact-source proof before archive,
+integration and admitted publication/adopter/lifetime recovery or retirement.
+No passing full attestation is accepted; Root runs no foreign tests or lifecycle effects.
 
 [Two current publisher-signed Apps](agents-installed-2026-09-30.json#native_20261026_Typora_Stats_original_bundle_and_native_owner_version_acceptance)
 now independently match their fixed stable cask versions: Typora **1.14.15**
@@ -426,16 +431,16 @@ The actual Skills-Root read/omission recovery now works on the changed native
 route; `/next_actions/3` retains actual0.59 holder attribution and connected
 recovery as the next gates. Completed package, reader and fixture checks need no replay.
 
-| Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                                    |
-| ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Complete sources](#complete-useful-skill-sources)                                                            | Root source/Manager; native consumers   | Qualify the four selected warm Cua 0.38 consumers; reuse the approved same-ID source transaction. Preserve remaining source, notice, import and OMH duties.                                           |
-| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet Hermes/RepoWise; Root otherwise   | Finish changed-body lifecycle, original input/composer cleanup and recovery; reuse the accepted CLI Release task. Preserve original selection and unproved natural triggering.                        |
-| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                                          |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Bind the changed original route to its actual 0.59 holder/image, then qualify connected withdrawal/refusal/restoration. Reuse the accepted Root orientation and native omission recovery.             |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Finish current exact-source full proof after the native supply selection, then qualify archive/integration and live adopter cutover. Seven tasks are checked; reuse the 83-case source qualification. |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Reopen for changed official capability or admitted original-client event only; owner blocked/idle. Reuse qualified POST repair; all six composite Repair2 gates remain open.                          |
-| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Reuse accepted old-Python absence; qualify existing successor publication and guest CI. Preserve WorkBuddy App-only risk/non-use and remaining warm-consumer, hook, service and recovery duties.      |
-| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.                                |
+| Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                                        |
+| ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Complete sources](#complete-useful-skill-sources)                                                            | Root source/Manager; native consumers   | Qualify the four selected warm Cua 0.38 consumers; reuse the approved same-ID source transaction. Preserve remaining source, notice, import and OMH duties.                                               |
+| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet Hermes/RepoWise; Root otherwise   | Finish changed-body lifecycle, original input/composer cleanup and recovery; reuse the accepted CLI Release task. Preserve original selection and unproved natural triggering.                            |
+| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                                              |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Bind the changed original route to its actual 0.59 holder/image, then qualify connected withdrawal/refusal/restoration. Reuse the accepted Root orientation and native omission recovery.                 |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Finish complete exact-source proof after accepted focused installation, then qualify archive/integration and live adopter cutover. Preserve residual dependency findings and seven checked bounded tasks. |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Reopen for changed official capability or admitted original-client event only; owner blocked/idle. Reuse qualified POST repair; all six composite Repair2 gates remain open.                              |
+| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Reuse accepted old-Python absence; qualify existing successor publication and guest CI. Preserve WorkBuddy App-only risk/non-use and remaining warm-consumer, hook, service and recovery duties.          |
+| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.                                    |
 
 Skills Manager is the sole operating Skills owner. Magpie is the selected
 consolidated alternative, not ready failover; its
@@ -2210,10 +2215,11 @@ now passes **35 of 36 executed gates**, including current source budget,
 schemas/OpenSpec, repository-audit, build and full source tests. Its sole failure
 is in installation; the native writer diagnoses missing UV supply binding. Supply
 already exists and equals its scanned original. No new installation is required.
-The original writer executes install acceptance with that binding and obtains
-exact-current full proof before archive/integration. The four-gate preview does
-not execute any gate and proves no installation. Preserve all passed and failed
-originals; reuse only through a supported native exact-input contract.
+[Focused installation is now accepted](agents-installed-2026-09-30.json#native_20261026_ETHOS_existing_supply_install_gate_terminal_acceptance)
+on that exact source and existing supply. The original writer obtains complete
+exact-source proof before archive/integration; a focused pass does not settle
+full repository proof, remaining dependency findings or live adopter acceptance.
+Preserve all passed and failed originals through the native exact-input contract.
 All seven bounded tasks remain checked. Full proof, publication, current installed
 adopters, interruption, live uninstall and broader retained-topic duties stay open.
 
