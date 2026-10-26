@@ -27,6 +27,25 @@ is deleted.
 
 ### Accepted slices and remaining limits
 
+[The original OMH organization and gh maintenance batch](agents-installed-2026-09-30.json#native_20261027_OMH_native_tags_and_GH21033_exact_closeout)
+closes ten missing native tags: five operations, four agent-tooling and one
+planning. All **272 packages, 584 deployment pairs and 111 library-only choices**
+remain; the other 262 native rows and all 3,728 package objects retain their
+complete bytes, modes, ownership and literal links. Native filters and a tag
+remove/restore pass. This is classification, not Skill withdrawal or invocation.
+The recovery map omitted by the first native commit is corrected in the same
+batch. Library `64c6b1b` has complete 3,221-entry tree and eleven changed-blob
+readback with its original unsigned device-backup identity. Twelve complete
+public originals retain the initial AppleDouble assertion failure and correction.
+
+The existing Hermes owner completed official **gh 2.103.3**; Root confirms the
+actual version and all 255 public comparison rows. Native authenticated-consumer,
+private-metadata and holder/cleanup claims remain owner-qualified. The old/new
+scan retains `GO-2026-5932` without a new ID; trusted-repository use and no
+OpenPGP input remain required. This does not prove every tool or service current.
+Root next qualifies Browser-use 0.13.14; the existing MCP writer alone qualifies
+Graphify 0.9.96. All eight outcomes and earlier acceptance limits remain open.
+
 [The native MEMORY blocked disposition](agents-installed-2026-09-30.json#native_20261026_MEMORY_blocked_native_disposition_and_public_task_preservation)
 is now recorded explicitly, not inferred from an idle App. Its completed owner
 reports BLOCKED after three consecutive audits and stops automatic continuation;
