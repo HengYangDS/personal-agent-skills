@@ -185,6 +185,17 @@ consent and earlier MCP duties stay open. Preserve the mutable-register inverse
 failure and its withdrawn byte-parity claim; no protected ChatGPT control,
 alternate driver, unknown-PID signal or global restart is authorized.
 
+[The original MCP owner's completed three-read batch](agents-installed-2026-09-30.json#native_20261026_original_MCP_three_read_terminal_output_independent_acceptance)
+now independently qualifies one official Docs search result, the exact complete
+**1,338-character** dated Semantica node and the complete **12,162-character**
+stored RepoWise overview. Both Semantica bodies and RepoWise raw/structured values
+agree. Reported index/live HEAD equality is not full source-byte freshness or
+actual **0.59** holder attribution. RepoWise's projection omission remains; reuse
+the already accepted Root expansion rather than repeat either call.
+The complete **340,911-byte**, **0600** original stays with the MCP owner.
+Its 162-receipt and task/formatter preservation remains owner-qualified.
+Connected withdrawal/refusal/restoration, GUI and recovery release remain open.
+
 [MEMORY's released transition material](agents-installed-2026-09-30.json#native_20261026_MEMORY_transition_recovery_release_and_native_reader_boundary)
 and accepted short-screen History repair remain qualified; physical disk reclamation
 is not measured. All six Repair2 actions remain unaccepted. The
@@ -270,6 +281,19 @@ lifetime/recovery and retirement remain open. This corrects stale Root current
 status; it does not rewrite dated failures or close broader task obligations.
 The older GitLab timeout has no proof artifact or known stalled gate and does
 not establish current-source failure. Root runs no foreign tests or merge.
+
+[The latest 971c2b19 native full-proof boundary](agents-installed-2026-09-30.json#native_20261026_ETHOS_locked_source_proof_two_root_gates_and_terminal_boundary)
+now separates invocation binding from product qualification. The console entry
+stopped before quality gates on **18 provider-source mismatches**. The original
+locked Python module journey removes those mismatches and completes **36 gate
+events**: **27 pass**, two execute and block, and seven dependencies do not execute.
+The two root gaps are generated Ruff root-cache drift and product budget
+**70,017/70,000**. Dependent build, tests and installation are not reported as
+executed failures. No passing attestation exists. The native writer repairs those
+two exact owners before current-source proof and release/adopter work; Root
+does not clean the foreign cache, change its code or rerun tests.
+Complete failed stdout/stderr, preview and the nominated native proof artifact
+remain with that owner. Root has not independently read the nominated artifact.
 
 [Two current publisher-signed Apps](agents-installed-2026-09-30.json#native_20261026_Typora_Stats_original_bundle_and_native_owner_version_acceptance)
 now independently match their fixed stable cask versions: Typora **1.14.15**
@@ -2144,13 +2168,18 @@ is authorized by this summary.
 
 ### One native task-artifact completion contract
 
-The changed alpha14 package-only transition is now accepted in
-[its exact original scope](agents-installed-2026-09-30.json#native_20261026_ETHOS_alpha14_retained_installed_package_snapshot_independent_acceptance).
-The existing native writer next completes retained topic and Change identity
-migration (`2.1`/`2.2`), then public retained authoring and quality/archive
-(`3.1`/`3.2`). Publication, current installed adopters, interruption and live
-uninstall remain unproved. The dated predecessor slices below remain history;
-they do not require another unchanged test or installation run.
+The changed alpha14 package-only transition retains
+[its exact accepted scope](agents-installed-2026-09-30.json#native_20261026_ETHOS_alpha14_retained_installed_package_snapshot_independent_acceptance).
+All seven bounded tasks in the exact native Change are checked at
+[the signed alignment](agents-installed-2026-09-30.json#native_20261026_Cursor_Orca_complete_installed_custody_and_ETHOS_native_task_alignment_acceptance);
+the older generic `2.1`/`2.2`/`3.1`/`3.2` pending assertion is superseded.
+The native writer now repairs the two root gates from
+[the latest full-proof attempt](agents-installed-2026-09-30.json#native_20261026_ETHOS_locked_source_proof_two_root_gates_and_terminal_boundary):
+generated Ruff root-cache drift and product budget **70,017/70,000**.
+Use the declared locked module entry, not the family-installed console route.
+Publication, current installed adopters, interruption and live uninstall remain
+unproved. Preserve dated failures and broader retained-topic commitments without
+repeating accepted tests or installations.
 
 [Original retained-state lifecycle acceptance](agents-installed-2026-09-30.json#native_20261025_ETHOS_retained_dirty_fixture_original_lifecycle_and_exact_evidence_binding_acceptance)
 qualifies a real distinct predecessor/successor package transition in the original
