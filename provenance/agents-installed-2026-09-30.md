@@ -168,15 +168,22 @@ stored-health view without recomputation. Root read the complete public original
 private configuration/store preservation remains issuer-qualified. The limited
 health result does not verify current source bytes or all findings.
 
-The retained Codex-specific connection remains the old-holder cutover boundary,
-not the now-accepted original Hermes connector. Its owner must first establish a
-supported exact original-consumer refresh, then qualify current-image full useful
-read and the same-connection withdrawal/refusal/restoration before retirement. Keep the previous
-image and source/vector recovery until that acceptance releases them. Source/template
-freshness, consent and earlier MCP duties remain open. Preserve the original
-mutable-register inverse failure and its withdrawn byte-parity claim. The Codex
-CUA safety refusal is not permission for an alternate driver, new control service,
-unknown-PID signal or global restart.
+The retained Codex-specific connection remains the old-holder attribution and
+connected-lifecycle boundary, not the now-accepted original Hermes connector.
+[The changed original Skills-Root read](agents-installed-2026-09-30.json#native_20261026_Root_original_RepoWise_read_and_native_omission_recovery_acceptance)
+now succeeds after the native MCP owner's direct human restart report: original
+`get_overview` returns the stored Hermes orientation through the permitted bridge.
+The full structured overview prose is read, and original `repowise expand`
+recovers all **69** omitted module-page names/paths in **3,641 bytes**; this is
+transport projection recovery, not missing overview prose or provider recomputation.
+The current CLI reports **0.59.0**, but it does not establish the MCP holder/image.
+Complete current-source byte/index freshness and generated findings remain unproved.
+The native owner must bind that actual holder, then qualify same-connection
+withdrawal/refusal/restoration before releasing old image/source/vector recovery.
+Do not replay this now-accepted read or recovery. Source/template freshness,
+consent and earlier MCP duties stay open. Preserve the mutable-register inverse
+failure and its withdrawn byte-parity claim; no protected ChatGPT control,
+alternate driver, unknown-PID signal or global restart is authorized.
 
 [MEMORY's released transition material](agents-installed-2026-09-30.json#native_20261026_MEMORY_transition_recovery_release_and_native_reader_boundary)
 and accepted short-screen History repair remain qualified; physical disk reclamation
@@ -358,16 +365,17 @@ Its original official CLI Release-page task and OMH dispatch now have scoped
 acceptance above; do not replay them. Complete remaining changed-body lifecycle,
 input/composer cleanup and recovery separately. Retain accepted Hello results and
 original history without replay, restoration or a substitute session. The
-current embedded Codex schema provides no per-server reload selector;
-`/next_actions/3` names the required changed native capability or admitted
-reconnection event. Completed package, reader and fixture checks need no replay.
+current embedded Codex schema still provides no per-server reload selector.
+The actual Skills-Root read/omission recovery now works on the changed native
+route; `/next_actions/3` retains actual0.59 holder attribution and connected
+recovery as the next gates. Completed package, reader and fixture checks need no replay.
 
 | Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                                    |
 | ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Complete sources](#complete-useful-skill-sources)                                                            | Root source/Manager; native consumers   | Qualify the four selected warm Cua 0.38 consumers; reuse the approved same-ID source transaction. Preserve remaining source, notice, import and OMH duties.                                           |
 | [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet Hermes/RepoWise; Root otherwise   | Finish changed-body lifecycle, original input/composer cleanup and recovery; reuse the accepted CLI Release task. Preserve original selection and unproved natural triggering.                        |
 | [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                                          |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Reopen only for admitted original-consumer reconnection or changed native exact-service refresh; then qualify current-runtime full read and connected recovery before retirement.                     |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Bind the changed original route to its actual 0.59 holder/image, then qualify connected withdrawal/refusal/restoration. Reuse the accepted Root orientation and native omission recovery.             |
 | [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Resolve current same-lane authority/admission, then exact-current full proof before archive/integration and admitted adopter cutover. Seven native Change tasks are checked; reuse the 78-case scope. |
 | [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Reopen for changed official capability or admitted original-client event only; owner blocked/idle. Reuse qualified POST repair; all six composite Repair2 gates remain open.                          |
 | [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Release qualified old Python holders; preserve WorkBuddy App-only risk and runtime non-use. Reuse three complete App deliveries; preserve warm-consumer, hook, guest, service and recovery duties.    |
