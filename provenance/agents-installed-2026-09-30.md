@@ -27,6 +27,18 @@ is deleted.
 
 ### Accepted slices and remaining limits
 
+[The six-version native Mise retirement](agents-installed-2026-09-30.json#native_20261026_Mise_six_version_exact_retirement_independent_acceptance)
+now has independent current readback: all ten exact old-version/cache paths are
+absent; the eight retained runtime inventories match all 34,983 objects, including
+complete file bytes, recorded modes and literal links. All 132 removed native
+configuration references are absent; the 41 live references retain targets,
+ownership and modes. Root read the eight original successful version-control
+results without rerunning them. Seven project-config preservation claims remain
+owner-qualified; their bodies were not reopened. The 413,788,742 removed file
+bytes are logical size, not measured physical disk reclamation. The sole owner's
+complete original and existing native register remain the evidence owner; no
+bulk copy, second uninstall, process signal or source/configuration change follows.
+
 [The original Inspect/Phoenix maintenance](agents-installed-2026-09-30.json#native_20261026_Inspect_and_Phoenix_original_stable_package_and_retained_fixture_acceptance)
 qualifies stable **Inspect 0.3.285** and **Phoenix 20.26.1** through their existing
 UV owners. Root independently verifies every non-RECORD wheel file against the
