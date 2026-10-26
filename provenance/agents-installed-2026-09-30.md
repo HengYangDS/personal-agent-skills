@@ -26,6 +26,14 @@ is deleted.
 
 ### Accepted slices and remaining limits
 
+[The current RepoWise image attribution check](agents-installed-2026-09-30.json#native_20261026_RepoWise_dual_images_and_original_consumer_attribution)
+finds both the qualified **0.59** and preceding **0.58** image containers running
+in the original OrbStack context. This corrects a blanket old-version premise,
+not the original-call acceptance. Fleet must bind each eligible call to its actual
+connection/container, refresh only a remaining old holder, then qualify complete
+use and withdrawal/refusal/restoration before retirement. Root inspected identity
+metadata only; no container or daemon was executed, restarted or removed.
+
 [The 26 October native recovery reconciliation](agents-installed-2026-09-30.json#native_20261026_original_recovery_source_boundary_and_current_facts_alignment)
 aligns the current summary with all 272 original Manager packages and 584 explicit
 selections across 16 consumers: 262 Git, six import and four local bindings, with
