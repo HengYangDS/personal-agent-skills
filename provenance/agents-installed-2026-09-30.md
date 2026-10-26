@@ -223,10 +223,11 @@ wheel, original report and 176 terminal timing spans. The three changed runtime
 bodies match signed `8c98ae3`; the captured source tree differs only in the later
 task completion update. The build-base commit label alone is not byte parity.
 The exact original test workspace is absent. Retained-state preservation is
-native-assertion qualified, not a fresh read of the removed fixture. Tasks
-`2.1`, `2.2`, `3.1` and `3.2` remain open: legacy identities, renewed authoring,
-review/archive and actual release/adopter/lifetime acceptance are not complete.
-Reuse this package-only result rather than repeat it.
+native-assertion qualified, not a fresh read of the removed fixture. Its earlier
+generic Root task-status wording is superseded by the exact native Change below;
+the dated original receipt remains unchanged. Full proof, integration and actual
+release/adopter/lifetime acceptance are not complete. Reuse this package-only
+result rather than repeat it.
 
 [The subsequent e4df319 source proof](agents-installed-2026-09-30.json#native_20261026_completed_ETHOS_proof_and_changed_Hermes_route_dependency)
 has ended with `block`, not a passing attestation or continued queue wait. Root
@@ -249,6 +250,20 @@ original writer must qualify any required precise same-lane refresh authority an
 fresh native admission before one current full proof, release/adoption and retirement.
 Required old failures and complete current originals remain with their native owner.
 
+[The current signed native Change alignment](agents-installed-2026-09-30.json#native_20261026_Cursor_Orca_complete_installed_custody_and_ETHOS_native_task_alignment_acceptance)
+verifies `retained-adopter-migration/tasks.md` at signed **0f220358**: all seven
+bounded tasks `1.1`, `1.2`, `2.1`, `2.2`, `3.1`, `3.2` and `3.3` are checked.
+The original pure-archive scope has **78 cases with no failures/errors/skips**,
+product budget **69,995/70,000**, test budget **88,793/90,000** and strict
+OpenSpec **17/17** pass. The two-product-file review and 32 equivalence cases
+remain native-owner engineering qualification, not Root semantic replay.
+The host-only log begins mid-JSON and is not full proof. Exact-current proof
+before archive/integration on alpha.14 and separately admitted adopter cutover,
+lifetime/recovery and retirement remain open. This corrects stale Root current
+status; it does not rewrite dated failures or close broader task obligations.
+The older GitLab timeout has no proof artifact or known stalled gate and does
+not establish current-source failure. Root runs no foreign tests or merge.
+
 [Two current publisher-signed Apps](agents-installed-2026-09-30.json#native_20261026_Typora_Stats_original_bundle_and_native_owner_version_acceptance)
 now independently match their fixed stable cask versions: Typora **1.14.15**
 and Stats **3.0.23**. Both original deep/strict code-seal checks pass. The Stats
@@ -259,6 +274,25 @@ supersedes it with Stats 3.0.23. The earlier hung transaction remains failed
 evidence; do not replay the accepted native repair merely for equality. Root ran no installer, GUI
 test, restart or private-state read. Functional GUI results remain native-owner
 qualified; this is not whole-machine or all-consumer currency.
+
+[The original Cursor/Orca stable delivery](agents-installed-2026-09-30.json#native_20261026_Cursor_Orca_complete_installed_custody_and_ETHOS_native_task_alignment_acceptance)
+now has independent complete installed-payload equality: Cursor **3.27.14**
+(**25,933 objects**) and Orca **1.4.241** (**7,950 objects**). Every relative
+path, type, mode, regular-file bytes/hash and literal link matches the fixed
+candidate manifests. Brew and App versions agree; original notarization and
+private preservation stay native-owner qualified. Cursor's shared Preferences
+parent timestamp changed with an unproved actor; whole metadata equality is not
+claimed. All **17** released preview targets/cache links and the qualification
+parent are absent; the two cleanup receipts total **5,015,010,536 logical bytes**,
+not measured physical reclamation. All **819** complete shipped `package.json`
+originals match their retained **0600** archive, which is descriptor custody,
+not full predecessor App binary rollback. Native register selected-span inverse,
+eight contracts, 71 identities and unchanged formatter second fix remain
+owner-qualified; its earlier Unicode/ASCII inverse failure is preserved.
+WorkBuddy stays **5.8.3**: its candidate awaits the owner's existing precise
+`undici 8.11.2 / GHSA-f72v-6w45-q472` decision. The official held cache and
+unique failures remain. This batch launches neither App, reads no private store
+and does not qualify authentication, runtime use or whole-host currency.
 
 [The Cua release/source qualification](agents-installed-2026-09-30.json#native_20261026_Cua_original_release_contract_and_notice_preserving_source_gate)
 classifies the executable's 0.38.0 version as stable; the installer pin of 0.37.0 is not a
@@ -313,16 +347,16 @@ current embedded Codex schema provides no per-server reload selector;
 `/next_actions/3` names the required changed native capability or admitted
 reconnection event. Completed package, reader and fixture checks need no replay.
 
-| Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                |
-| ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Complete sources](#complete-useful-skill-sources)                                                            | Root source/Manager; native consumers   | Qualify the four selected warm Cua 0.38 consumers; reuse the approved same-ID source transaction. Preserve remaining source, notice, import and OMH duties.                       |
-| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet Hermes/RepoWise; Root otherwise   | Finish changed-body lifecycle, original input/composer cleanup and recovery; reuse the accepted CLI Release task. Preserve original selection and unproved natural triggering.    |
-| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                      |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Reopen only for admitted original-consumer reconnection or changed native exact-service refresh; then qualify current-runtime full read and connected recovery before retirement. |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Qualify required same-lane refresh authority and fresh admission, then current full proof before migration/release/adoption. Reuse the signed fixture and 57-case regression.     |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Reopen for changed official capability or admitted original-client event only; owner blocked/idle. Reuse qualified POST repair; all six composite Repair2 gates remain open.      |
-| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Finish remaining admitted hooks, guests, services and recovery; keep Python 3.12, locks, models, credentials, accepted risks and intentional non-use.                             |
-| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.            |
+| Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                                    |
+| ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Complete sources](#complete-useful-skill-sources)                                                            | Root source/Manager; native consumers   | Qualify the four selected warm Cua 0.38 consumers; reuse the approved same-ID source transaction. Preserve remaining source, notice, import and OMH duties.                                           |
+| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet Hermes/RepoWise; Root otherwise   | Finish changed-body lifecycle, original input/composer cleanup and recovery; reuse the accepted CLI Release task. Preserve original selection and unproved natural triggering.                        |
+| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                                          |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Reopen only for admitted original-consumer reconnection or changed native exact-service refresh; then qualify current-runtime full read and connected recovery before retirement.                     |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Resolve current same-lane authority/admission, then exact-current full proof before archive/integration and admitted adopter cutover. Seven native Change tasks are checked; reuse the 78-case scope. |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Reopen for changed official capability or admitted original-client event only; owner blocked/idle. Reuse qualified POST repair; all six composite Repair2 gates remain open.                          |
+| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Release qualified old Python holders; resolve the existing precise WorkBuddy risk decision. Reuse Cursor/Orca complete delivery; preserve warm-consumer, hook, guest, service and recovery duties.    |
+| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.                                |
 
 Skills Manager is the sole operating Skills owner. Magpie is the selected
 consolidated alternative, not ready failover; its
