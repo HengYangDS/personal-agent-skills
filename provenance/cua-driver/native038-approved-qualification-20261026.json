@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "scope": "Approved complete source and unexposed original same-ID update/rollback qualification, not live consumer acceptance",
+  "publisher": {
+    "repository": "https://github.com/trycua/cua.git",
+    "revision": "85e2b1318bd77ccf3cfa88ccdf875a4bb7eaed19",
+    "subpath": "libs/cua-driver/rust/Skills/cua-driver"
+  },
+  "package_files": 12,
+  "package_bytes": 267252,
+  "fixture_same_ID": "6c281bfc-00be-4554-b750-f8a353fbe975",
+  "native_upgrade_rollback_restoration_pass": true,
+  "MIT_notice_preserved": true,
+  "source_baseline_commit": "29561af1da667c17d8c16454beeb9e7b6b72bcd9",
+  "native_library_baseline_commit": "ce8df49c519e61e906c8bbef40925844209668a7",
+  "originals_archive": "native038-approved-originals-20261026.zip",
+  "live_cutover_accepted": false,
+  "warm_consumers_accepted": false,
+  "runtime_permissions_modified": false,
+  "whole_goal_complete": false,
+  "originals_archive_sha256": "a9c23cfcfbe17d386076a203550f95daf141a77cdb1c3ec5bee2ebe1663651f5",
+  "originals_archive_bytes": 204110,
+  "originals_archive_complete_members": 26,
+  "recovery_consumer": "Current four warm consumers; retain complete0.36 baseline until their current-source update/rollback acceptance releases recovery"
+}
