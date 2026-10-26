@@ -636,8 +636,13 @@ now qualifies the copied state/graph and **1,694 vector files**, complete native
 SQL dump equality and full snapshot integrity. Root verifies this public
 qualification without reading or hashing private stores. An actual restore
 journey remains unaccepted; failed `sha3sum` output is retained, not acceptance.
-The sole writer next validates the frozen cascade-34 scope and runs the original
-index/template refresh, followed by changed-data preservation and consumer checks.
+The [complete native preflight](agents-installed-2026-09-30.json#native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance)
+invalidates the index-only plan: its deterministic stubs do not generally preserve
+existing model prose. The human approved refresh of all **85 existing model pages**.
+After current binding and exact native authentication checks, the sole writer runs
+original `--docs` with unchanged `claude_cli/claude-opus-5-5`, cascade budget **34**
+and a **3,600-second caller deadline**. Preserve disabled capture gates and qualify
+real prose/history/vector and affected-consumer preservation before release.
 No automatic old-store restoration follows. Actual freshness and connected
 lifecycle remain open.
 Complete originals stay with their native owner; no unchanged preview or Root index write follows.
