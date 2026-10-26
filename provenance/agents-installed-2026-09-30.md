@@ -44,6 +44,22 @@ their bodies and digests were not read. Remote Agent Memory publication is not
 established. Earlier idle/active observations below are historical, not the
 current native disposition.
 
+[The final exact npm-backend retirement](agents-installed-2026-09-30.json#native_20261026_Mise_unselected_npm1220_exact_retirement_independent_acceptance)
+now has independent current acceptance: the sole unselected
+`installs/npm/12.2.0` target is absent. All six retained runtime inventories,
+**11,896 objects**, match complete bytes, modes, ownership and literal links.
+This preserves current npm 12.2.1 and the distinct Publisher-pinned
+`installs/npm-npm/12.2.0`, Python 3.12.15 and Prettier 3.9.10.
+Root fully read the four original successful version-control results without
+replaying their commands. The newly deleted **1,942 regular files /
+12,397,700 logical bytes** bind the complete prior target inventory; physical
+filesystem reclamation was not measured. The existing native register's exact
+receipt relation and counts agree. Twelve project-config preservation claims
+and no-holder/no-signal history remain owner-qualified; their bodies or process
+diagnostics were not reopened. The sole native owner retains the complete
+3,670,694-byte original. No bulk copy, further uninstall or runtime/configuration
+change follows.
+
 [The Root native incremental Git packing](agents-installed-2026-09-30.json#native_20261026_Root_incremental_Git_pack_complete_preservation_and_exact_closeout)
 reduces native object-storage statistics by **209,951 KiB** (about **205 MiB**).
 The complete **15,687-object** identity/type/size set, refs, reflog identities,
