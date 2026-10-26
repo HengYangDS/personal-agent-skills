@@ -2841,6 +2841,37 @@ This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
 
+[Six original Homebrew maintenance deliveries](agents-installed-2026-09-30.json#native_20261026_six_original_Brew_stable_delivery_and_complete_custody_independent_acceptance)
+now have independent installation and complete public-custody acceptance:
+RTK **1.1.0**, gitlab-ci-local **4.77.0**, Qwen Code **0.26.1**, and Python
+**3.11.18 / 3.12.16 / 3.13.18**. Exact current Brew records and all six command
+links agree; Root verifies 234 explicitly recorded regular-file hashes, not
+another whole-bottle comparison. Original Formula tests passed within their
+version/listing/import/venv/pip scopes and are not replayed.
+
+The combined gitlab-ci-local/Qwen upgrade exited **1** because Brew could not
+relocate the original `libopentui.dylib` ID without more header padding.
+Successful native dlopen, version and MCP listing do not close that transaction
+or qualify interactive Qwen TUI. Keep Qwen installed but intentionally unused;
+its original owners await an applicable official fix, not another unchanged
+reinstall or vendor patch. Full original failures remain preserved.
+
+The 125 complete public originals, source locks, SBOMs, scans, test streams and
+initial refusals are retained in the 126-member archive with source mode/byte
+bindings and a native no-match secret scan. Its local **0600** mode has an exact
+Git-blob recovery record. Source-lock matches remain 6/125 for the two CLIs;
+RTK retains two. Python advisory-ID sets are unchanged at 8/8/3, while raw tuples
+change with package versions. Complete signatures, compiler provenance and
+compiled-Mac applicability remain unproved.
+
+All 18 selected released paths are independently absent. Old Python
+**3.13.17** remains present and bound to native consumers; their owners must
+qualify replacements and release mappings before exact Brew cleanup, with
+review on **27 October 2026 UTC**. No Root deletion, repeated upgrade/test or
+service change occurred. Physical reclamation, whole-host currency and the
+remaining warm-hook/Agent/MCP/guest/job/service/recovery duties are not completed
+by this batch. The existing multi-batch audit root is not a cleanup target.
+
 [Dekit's original Homebrew maintenance](agents-installed-2026-09-30.json#native_20261026_Dekit_original_Brew_supply_test_and_exact_cleanup_independent_acceptance)
 is accepted at **0.10.3**. The exact formula's stable and installed versions
 agree; all seven official regular payloads and the literal `mprocs -> dekit`
