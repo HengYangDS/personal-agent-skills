@@ -26,13 +26,25 @@ is deleted.
 
 ### Accepted slices and remaining limits
 
-[The current RepoWise image attribution check](agents-installed-2026-09-30.json#native_20261026_RepoWise_dual_images_and_original_consumer_attribution)
-finds both the qualified **0.59** and preceding **0.58** image containers running
-in the original OrbStack context. This corrects a blanket old-version premise,
-not the original-call acceptance. Fleet must bind each eligible call to its actual
-connection/container, refresh only a remaining old holder, then qualify complete
-use and withdrawal/refusal/restoration before retirement. Root inspected identity
-metadata only; no container or daemon was executed, restarted or removed.
+[The original Hermes RepoWise acceptance](agents-installed-2026-09-30.json#native_20261026_Hermes_RepoWise059_original_consumer_independent_acceptance)
+now independently verifies the complete **12,246-byte** generated document,
+original request/result correlation, connector withdrawal refusal and restoration.
+All 204 pre-operation exported messages retain six declared fields; the older
+160-message baseline is their preserved subset. All nine complete original
+bodies and modes agree. Container **0.59** attribution and canonical SQL equality
+remain native-owner qualified; Root did not replay calls or inspect private stores.
+The retained Codex connection, graph/source/template freshness and broader lifecycle
+remain unaccepted. No public control endpoint was found for the original embedded
+ChatGPT Codex; another CLI or absent daemon cannot substitute for it.
+
+[The approved complete Cua 0.38 cutover](agents-installed-2026-09-30.json#native_20261026_Cua038_approved_complete_same_ID_cutover_and_exact_closeout)
+qualifies all **12 unchanged publisher/notice files**, same ID, four existing
+selections and complete original Manager/Codex reading. Normal same-ID fixture
+upgrade, rollback and restoration pass. Signed source and library trees plus
+complete affected blobs agree remotely. Exact newborn fixture/stage state is
+removed; its generated key/database was not read or exported. Cua program,
+permissions and sessions remain unchanged. Complete baseline recovery stays
+with the four warm owners; their GUI/model lifecycle is not this source acceptance.
 
 [The 26 October native recovery reconciliation](agents-installed-2026-09-30.json#native_20261026_original_recovery_source_boundary_and_current_facts_alignment)
 aligns the current summary with all 272 original Manager packages and 584 explicit
@@ -83,7 +95,8 @@ use, not natural triggering or model advantage. The initial source manifest is
 reused from the first same-session attempt, not a second fresh node read. All
 four package files/modes, native choices and seven disposable-path absences agree.
 Private source, answer and export bodies stay with their original owner.
-RepoWise 0.59, full warm lifecycle and older reset-route recovery remain open.
+The original Hermes RepoWise lifecycle is accepted above; other changed-Skill/plugin
+lifecycle and older reset-route recovery remain open.
 
 [The original Hermes Desktop renderer recovery](agents-installed-2026-09-30.json#native_20261026_Hermes_original_Desktop_renderer_recovery_and_reset_boundary)
 now has a complete native capture showing the rendered shell and OMH 4.0.2 global
@@ -119,10 +132,10 @@ stored-health view without recomputation. Root read the complete public original
 private configuration/store preservation remains issuer-qualified. The limited
 health result does not verify current source bytes or all findings.
 
-The original consumer owner reports that its source/store-bound container still
-runs 0.58. The remaining cutover requires an invocable, scope-qualified native
-refresh with the current-chat holder identified, then an exact 0.59 image and the
-full connected useful-read/withdraw/refuse/restore transaction. Keep the previous
+The retained Codex-specific connection remains the old-holder cutover boundary,
+not the now-accepted original Hermes connector. Its owner must first establish a
+supported exact original-consumer refresh, then qualify current-image full useful
+read and the same-connection withdrawal/refusal/restoration before retirement. Keep the previous
 image and source/vector recovery until that acceptance releases them. Source/template
 freshness, consent and earlier MCP duties remain open. Preserve the original
 mutable-register inverse failure and its withdrawn byte-parity claim. The Codex
