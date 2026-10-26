@@ -233,12 +233,25 @@ owner-qualified. Those failed-attempt records remain historical.
 [The later MCP request-to-sender repair](agents-installed-2026-09-30.json#native_20261026_MEMORY_native_MCP_handoff_source_and_qualified_consumer_acceptance)
 has two verified local signatures and complete five-file signed Git custody at
 Agent Memory closeout `ab136847`; its current implementation and test still agree.
-The native owner has now marked its full goal blocked and unfinished and stopped
-automatic continuation; the original thread is idle. [The terminal dependency](agents-installed-2026-09-30.json#native_20261026_Hermes_actual_release_task_ETHOS_fixture_and_terminal_dependencies_acceptance)
+The earlier native-owner observation marked its full goal blocked and unfinished
+and stopped automatic continuation. [That historical dependency](agents-installed-2026-09-30.json#native_20261026_Hermes_actual_release_task_ETHOS_fixture_and_terminal_dependencies_acceptance)
 requires materially changed official prior-content preservation on unqualified
 generation and shared recovery-chain budget/membership, or an admitted original-client
 event. These capabilities are not supplied by unchanged retries. Accepted product
 bytes and all six composite Repair2 commitments remain unchanged.
+
+[The later admitted nine-original import](agents-installed-2026-09-30.json#native_20261026_MEMORY_nine_original_terminal_owner_report_and_remaining_acceptance)
+has a completed native-owner report: nine originals and nine chunks read back
+equal to Git, with source count 7 to 16. The owner reports preservation of the
+original sources, 277 facts, pages and history, no AIGW generation caused by the
+import, one API restart and exact temporary/test cleanup. These private-body
+claims and signed local closeout remain owner-qualified; Root inspected only
+the named private receipt's regular-file metadata, not its body or digest.
+The original deadline was exceeded; observed background automatic refresh and
+118 missing call-log rows remain exceptions, not preserved-state acceptance.
+The admitted import is closed, not automatic synthesis, GUI or all six Repair2
+duties. The completed turn's idle App status does not establish whole-goal status.
+
 Root read the complete original source log: 604 cases passed with 16 declared
 exclusions; no tests were rerun. The original MEMORY consumer reports a complete
 1,518-character body, one durable admission insert/delete and no leftover record.
@@ -548,16 +561,20 @@ recovery as the next gates. Completed package, reader and fixture checks need no
 | [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                                              |
 | [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Bind the changed original route to its actual 0.59 holder/image, then qualify connected withdrawal/refusal/restoration. Reuse the accepted Root orientation and native omission recovery.                 |
 | [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Finish complete exact-source proof after accepted focused installation, then qualify archive/integration and live adopter cutover. Preserve residual dependency findings and seven checked bounded tasks. |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Reopen for changed official capability or admitted original-client event only; owner blocked/idle. Reuse qualified POST repair; all six composite Repair2 gates remain open.                              |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Accept remaining original-plan preservation, retention and logged exceptions after the owner-qualified nine-original import; do not repeat it. All six composite Repair2 gates remain open.               |
 | [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Reuse accepted old-Python absence; qualify existing successor publication and guest CI. Preserve WorkBuddy App-only risk/non-use and remaining warm-consumer, hook, service and recovery duties.          |
 | [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.                                    |
 
 Skills Manager is the sole operating Skills owner. Magpie is the selected
-consolidated alternative, not ready failover; its
-[latest stable 0.1.1559 source gate](agents-installed-2026-09-30.json#native_20261026_Magpie1559_unchanged_native_ownership_gate)
-reuses the three complete unchanged native owners: Library still runs model
-migrations, and guarded GUI startup can reopen a Mac App. The new release number
-alone does not admit takeover or another startup trial. CC Switch remains a supported-subset candidate. MCPorter and
+consolidated alternative, not ready failover. [The complete official channel responses](agents-installed-2026-09-30.json#native_20261026_Magpie_official_Stable_Every_channel_and_Library_only_boundary)
+distinguish **Stable 0.1.1327** from **Every 0.1.1602** at the recorded observation.
+GitHub's latest non-prerelease tag is not the product's Stable-channel authority;
+the earlier 0.1.1559 source gate is retained as dated evidence, not current Stable.
+Both fixed main sources still dispatch Library after model migrations. Every's
+new early tools dispatch requires a running gateway and does not isolate Library.
+Source review does not qualify either binary, GUI, security or safe takeover;
+newer channel-setting support is not proved present in the older Stable binary.
+No channel setting or startup was executed. CC Switch remains a supported-subset candidate. MCPorter and
 native services retain MCP execution ownership; this does not qualify a unified
 production GUI/marketplace replacement.
 
