@@ -37,8 +37,9 @@ span. These are package and fixture results, not real-account, production-servic
 or RSI acceptance. Both products retain three advisory matches without new
 matches; compatibility checks do not prove zero vulnerabilities. The complete
 21-member fixture archive preserves byte, mode and owner equality, and its
-released original paths are absent. Small public receipts remain with the native
-writer until its own immutable publication and release; Root does not clean them.
+released original paths are absent. The subsequent native closeout below verifies
+the original plan/register integration and twenty retired paths; retained small
+originals are registered native evidence, not disposable scratch.
 
 [The original Hermes RepoWise acceptance](agents-installed-2026-09-30.json#native_20261026_Hermes_RepoWise059_original_consumer_independent_acceptance)
 now independently verifies the complete **12,246-byte** generated document,
@@ -313,8 +314,8 @@ All eleven direct original digests agree; 83 focused cases and source budget
 **69,995/70,000** pass without raising the ceiling. The native cache recovery and
 its complete failed predecessor remain preserved.
 
-[The completed clean-cache proof](agents-installed-2026-09-30.json#native_20261026_ETHOS_35_gate_terminal_and_existing_supply_next_action_acceptance)
-now executes all **36 gates**, with **35 passing** and the sole failure in
+[The earlier clean-cache attempt](agents-installed-2026-09-30.json#native_20261026_ETHOS_35_gate_terminal_and_existing_supply_next_action_acceptance)
+executed all **36 gates**, with **35 passing** and the sole failure in
 `local-install-smoke`: `hook_runtime_interpreter_source_unavailable`.
 The original unit output has **7,672 passed, 3 skipped** and **95.03% coverage**.
 The complete **1,407,157-byte** immutable artifact binds **06a0b791** and has no
@@ -328,9 +329,22 @@ same **06a0b791** source. The original `install_smoke` report ends successfully;
 its gate takes **353.901 seconds**. This supersedes the preview-only installation
 status. The complete nested dependency audit still reports **two npm findings**
 and a block verdict; the outer gate's pass is not a zero-vulnerability claim.
-The original writer obtains complete exact-source proof before archive,
-integration and admitted publication/adopter/lifetime recovery or retirement.
-No passing full attestation is accepted; Root runs no foreign tests or lifecycle effects.
+
+[The complete existing-supply proof](agents-installed-2026-09-30.json#native_20261026_ETHOS_complete_supply_proof_and_native_maintenance_closeout_acceptance)
+now qualifies repository execution on **06a0b791**: all **36 gates** pass with
+exit zero, **7,672 tests pass**, three skip, and coverage is **95.03%**. The
+complete native artifact's bytes match its digest, and the original repository
+attestation is bound to that exact source. Installation succeeds in **621.373
+seconds**. Admission waited for the existing load limit of nine without widening
+it. The nested dependency audit still retains two npm findings and a block
+verdict; this proof is not zero-vulnerability acceptance. The original writer's
+signed, clean archive commit **3764e94c** requires its own repository proof before
+landing, release/adopter cutover, lifetime/recovery and retirement. Root does not
+rerun foreign proof or replay the already-applied archive. The same receipt also
+qualifies the native Inspect/Phoenix plan/register integration: all 51 new evidence
+bindings per array agree, all eight contracts and 71 named rows retain their
+complete predecessor, and twenty retired paths plus both temporary candidates
+are absent. Required original failures and native evidence remain preserved.
 
 [Two current publisher-signed Apps](agents-installed-2026-09-30.json#native_20261026_Typora_Stats_original_bundle_and_native_owner_version_acceptance)
 now independently match their fixed stable cask versions: Typora **1.14.15**

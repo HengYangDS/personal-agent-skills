@@ -1,4 +1,154 @@
 {
+  "native_20261026_ETHOS_complete_supply_proof_and_native_maintenance_closeout_acceptance": {
+    "observed_at_utc": "2026-10-26T07:37:19.316549+00:00",
+    "scope": "Independent terminal repository proof acceptance on frozen06a0b791 plus the now-completed native Inspect/Phoenix registration and exact-cleanup boundary. No Root foreign test, source, archive, install, landing, service or lifecycle effect.",
+    "source_preimage": {
+      "commit": "11ec4f3648de0da1bb7c0de77dd21b0ca2787c95",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "sha256": "cce227a42ad62617d9d3f39788c5a14acf28c95cf10a8b370042f75bffd4374f",
+      "complete_prior_action_pointer": "/next_actions/4"
+    },
+    "complete_original_bindings": [
+      {
+        "path": "/Users/yheng/projects/ethos-worktrees/20261024-retained-runtime-upgrade/build/evidence/retained-runtime-preservation/focused/full-source-proof-native-supply-bound.json",
+        "bytes": 603729,
+        "sha256": "3316bcfa5063ae6092f5eedb6f8df5a56486f029e7d6ea97049dbb283becad32",
+        "mode": "0644"
+      },
+      {
+        "path": "/Users/yheng/projects/ethos/.git/ethos/artifacts/b0ff5bca343c85775212aaeda925044c80af908ef87db66530327e2a46c9dc17.json",
+        "bytes": 1417056,
+        "sha256": "b0ff5bca343c85775212aaeda925044c80af908ef87db66530327e2a46c9dc17",
+        "mode": "0600"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Native-UV-two-patches-20261026-acceptance.json",
+        "bytes": 9237,
+        "sha256": "b12f2c1421f15446b4d09df17c67b756e138dbc4fceae2dd647d09ba0d9fdb65",
+        "mode": "0644"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Native-UV-two-patches-20261026-housekeeping-acceptance.json",
+        "bytes": 13980,
+        "sha256": "533ba0ea7158f1d4b80f0217ac47c211418f12b69a963bc22d01c11af2ef0af6",
+        "mode": "0644"
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Native-UV-two-patches-20261026-register-integration-acceptance.json",
+        "bytes": 3349,
+        "sha256": "49264cd6d119b26081b977133f5b428329631113743b2943d583267b74f6ad93",
+        "mode": "0644"
+      }
+    ],
+    "ETHOS": {
+      "native_writer": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+      "frozen_head": "06a0b7917777951d2f3f75745c94974c36c1f17e",
+      "executed": true,
+      "boundary": "repository",
+      "native_verdict": "pass",
+      "native_required_gaps": [],
+      "gate_count": 36,
+      "all_original_gate_verdicts_pass_and_exit_zero": true,
+      "gate_names": [
+        "architecture-projection",
+        "asset-validation",
+        "dependency-vulnerabilities",
+        "ruff",
+        "ci-projection",
+        "config-quality",
+        "dependency-hygiene",
+        "docs-registry",
+        "docstrings",
+        "format-selection",
+        "import-boundaries",
+        "javascript-lint",
+        "markdown-links",
+        "markdown-lint",
+        "module-layout",
+        "schemas",
+        "product-boundary",
+        "prose",
+        "python-types",
+        "repository-audit",
+        "repository-hygiene",
+        "secrets",
+        "shell-lint",
+        "skills",
+        "source-budget",
+        "source-format",
+        "svg-format",
+        "build",
+        "github-workflow-syntax",
+        "javascript-tests",
+        "openspec",
+        "unit-architecture",
+        "local-install-smoke",
+        "release-sbom",
+        "coverage-floor",
+        "generated-artifacts"
+      ],
+      "attestation": {
+        "id": "6535f3d104cb77cd531e70e37ae63ddb782fa03ebb6d888c78f5dd8555ec3eef",
+        "predicate": "proof:execution",
+        "subject": "git:commit:06a0b7917777951d2f3f75745c94974c36c1f17e",
+        "verdict": "pass",
+        "issued_at": "2026-10-26T07:29:39.780295Z",
+        "wrapper_pointer": "/data/attestation",
+        "complete_artifact_digest_matches_filename": true
+      },
+      "native_original_unit_summary": "7672 passed, 3 skipped in1018.18s;95.03% coverage",
+      "local_install_smoke_seconds": 621.3726792909729,
+      "original_install_stderr_ends_successful_nox_session": true,
+      "existing_supply_admission": {
+        "waited_seconds": 1684.8,
+        "load": 8.83642578125,
+        "limit": 9
+      },
+      "residual_dependency_boundary": {
+        "native_outer_gate_and_repository_proof": "pass",
+        "complete_nested_audit_verdict": "block",
+        "required_gaps": [
+          "npm:vulnerabilities_or_adverse_statuses"
+        ],
+        "npm_findings": 2,
+        "native_decision_verdict": "pass",
+        "zero_vulnerability_claim": false
+      },
+      "old_proof_processes_35222_35239_35240_absent": true,
+      "observed_successor": {
+        "archive_commit": "3764e94c12ee78480d70f3bfc2d768c31dc6eb14",
+        "local_signature_verified": true,
+        "worktree_clean": true,
+        "archive_effect": "Native writer reports completed effect and proof_not_proven continuation; Root did not independently execute or replay the archive.",
+        "post_archive_repository_proof_and_landing_not_accepted": true
+      },
+      "whole_release_adopter_and_retirement_complete": false
+    },
+    "native_maintenance": {
+      "prior_root_acceptance_pointer": "/native_20261026_Inspect_and_Phoenix_original_stable_package_and_retained_fixture_acceptance",
+      "native_writer_completed_turn": "01a176da-50dc-7071-a450-136dcc6abd08",
+      "terminal_operation": "native-UV-two-official-patches-20261026",
+      "same_original_plan_and_manifest_bytes_digest_equal": "2489c5ae782b0cc9967d27e8e26e4e503427c143feac46d2bee31f32acf8b3be / b4ee8266d81454dc4a304ce2846a376ffc7730a6b02001d7547e7a945b594622",
+      "all_51_new_evidence_entries_in_each_native_array_bytes_modes_owner_verified": true,
+      "eight_contract_body_and71_named_rows_equal_complete_preimage": true,
+      "previous_terminal_operations_unchanged_one_added": true,
+      "all20_native_exact_retired_paths_absent": true,
+      "both_temporary_register_candidates_absent": true,
+      "remaining_small_originals": "Registered durable native evidence, not Root-owned disposable scratch; native archive and public originals remain retained.",
+      "supersedes": "Only the previously unproved native registration/cleanup boundary; no production, real-account, RSI or warm-consumer promotion."
+    },
+    "preservation": {
+      "changed_action_indices": [
+        4
+      ],
+      "all_other_seven_actions_equal": true,
+      "eight_outcomes_unchanged": true,
+      "complete_failed_proofs_and_prior_focused_receipts_preserved": true,
+      "no_bulk_original_copy_or_foreign_cleanup": true
+    },
+    "next_action": "The original ETHOS writer follows the already-applied archive continuation: qualify repository proof on3764e94c, then admitted landing, release/adopter cutover and lifetime/recovery/retirement. Root accepts changed complete originals without replaying foreign proof or archive effects.",
+    "whole_goal_complete": false
+  },
   "native_20261026_Inspect_and_Phoenix_original_stable_package_and_retained_fixture_acceptance": {
     "observed_at_utc": "2026-10-26T07:24:18.784536+00:00",
     "scope": "Independent official package, complete original no-model/synthetic fixture and retained-log recovery acceptance. No Root installation, repeated evaluation, foreign cleanup or consumer/session mutation.",
@@ -2671,7 +2821,7 @@
     "Useful native tasks and triggering | Fleet current Hermes/RepoWise; Root otherwise | Next: Fleet completes remaining changed-body lifecycle, original input/composer cleanup and native recovery in the human-selected current logical conversation. Reuse the newly qualified official CLI Agent-Reach/LikeC4 release task and actual OMH4.0.2 dispatch at /native_20261026_Hermes_actual_release_task_ETHOS_fixture_and_terminal_dependencies_acceptance; no replacement session, old-history restoration, model/configuration change or accepted-task replay. Root verifies complete publisher identity/current source/Manager reads and released snapshot absence; private native model/export/history/UI parity stays owner-qualified. Natural triggering, freshness, advantage, warm plugin downgrade/use and all earlier useful-task duties remain open. Complete predecessor scope: 01bbb781028a9ddff313a0e10f119901e8579971:provenance/agents-installed-2026-09-30.json#/next_actions/1.",
     "Actual Manager/Hermes read/withdraw/refuse/restore | Root Manager; Fleet alone Hermes/Claude | Next: Fleet qualifies warm Claude re-discovery and complete Cua0.38 native reading after the unintended single withdrawal restored by the original Manager. Actual Manager Cua detail rendering now passes all8 headings plus complete final paragraph, no missing-content warning and exact view restoration at /native_20261026_Cua038_actual_Manager_detail_heading_tail_and_restoration_acceptance; do not repeat this unchanged GUI task. Same-ID four choices, all12 file bytes/modes, literal links and native clean backup retain their accepted recovery scope; this incident was not a planned withdrawal/refusal rehearsal. Then finish the remaining changed bodies, same-connection withdrawal/refusal/restoration, warm plugin downgrade/use and retained-history/window recovery through supported original controls. Original-conversation eligibility follows /next_actions/1. Preserve exact sources, references and stricter policies; reuse Agent-Reach and OMH no-model acceptance without substituting a new session or fixture. Complete predecessor scope: 1802240c55fb75161b9c9682bc7686f3b2dec2d2:provenance/agents-installed-2026-09-30.json#/next_actions/2.",
     "Complete MCP results, consent and lifecycle | Existing sole RepoWise/native owners; Root accepts public originals | Next: the sole native owner obtains a supported same-connection route/instance witness under its own authorization, then qualifies the actual0.59 route and connected full read/withdrawal/refusal/restoration before releasing holders/recovery. Its completed read-only answer confirms no existing joint witness among its public originals at /native_20261026_ETHOS_35_gate_terminal_and_existing_supply_next_action_acceptance: one proves this MCP chat and returned bodies, another proves a different0.59 consumer; they cannot prove the missing relation by being joined. Do not repeat either three-read batch, opaque-daemon status or prior CLI/HEAD checks as a substitute. Reuse the accepted Skills-Root69-page expansion. Preserve source/index/template freshness, consent, GUI/marketplace, Magpie ownership and earlier null-parameter/connection reload limitations. No new client/controller, unauthorized native mutation or protected-session restart. Full MCP capability remains incomplete. Complete predecessor scope: c02971e70aedb02bf307773041fb795c3a96f357:provenance/agents-installed-2026-09-30.json#/next_actions/3.",
-    "One native task-artifact completion contract | Existing ETHOS retained-runtime writer019f4fbf-b0b7-7e22-85ea-9c546512972e, adopters and DDWG | Next: obtain the exact-source complete native proof before archive/integration, release/adopter cutover, lifetime/recovery and retirement. The original existing-supply installation scope now actually executes four gates with pass/exit0 on06a0b791 at /native_20261026_ETHOS_existing_supply_install_gate_terminal_acceptance; local-install-smoke takes353.901 seconds and no new Python supply is needed. Native outer dependency pass is not zero vulnerabilities: the complete nested audit retains two npm findings and a block verdict. Keep its original risk/policy boundary, the35/36 failed full attempt, all seven bounded task completions, general retained-topic migration, DR-0016 and DDWG2.40/3.5. No complete full-proof or downstream delivery acceptance follows from focused installation. Root runs no foreign tests, code/cache/lease/landing/install/tag effects or policy/lock changes. Complete predecessor scope: beee01a7d039c46d92fec2d20c4a01c07726bbaa:provenance/agents-installed-2026-09-30.json#/next_actions/4.",
+    "One native task-artifact completion contract | Existing ETHOS retained-runtime writer019f4fbf-b0b7-7e22-85ea-9c546512972e, adopters and DDWG | Next: the original writer follows the already-applied archive continuation to qualify repository proof on signed clean3764e94c, then admitted landing, release/adopter cutover, lifetime/recovery and retirement. Complete same-source repository proof now passes36 original gates/exit0 on06a0b791 at /native_20261026_ETHOS_complete_supply_proof_and_native_maintenance_closeout_acceptance; the complete content-addressed artifact and repository Attestation agree. Do not repeat the completed pre-archive proof or replay the archive effect. Native outer pass still retains two npm findings and a block verdict in the original nested audit; preserve that risk and policy boundary, the earlier35/36 failure, focused supply proof, all seven bounded task completions, general retained-topic migration, DR-0016 and DDWG2.40/3.5. No post-archive proof, downstream delivery or retirement acceptance follows from this completed source proof. Root runs no foreign tests, code/cache/lease/landing/install/tag effects or policy/lock changes. Complete predecessor scope: 11ec4f3648de0da1bb7c0de77dd21b0ca2787c95:provenance/agents-installed-2026-09-30.json#/next_actions/4.",
     "Active-work retrospective and MEMORY closure | Existing MEMORY owner; Root source acceptance | Next: reopen only for a materially changed official native capability or admitted original-client event under the unchanged original plan. The native owner has authoritatively marked its goal blocked/unfinished and stopped automatic continuation; thread idle at /native_20261026_Hermes_actual_release_task_ETHOS_fixture_and_terminal_dependencies_acceptance. Official prior-content preservation on unqualified generation and shared whole-recovery-chain budget/membership remain unqualified. Reuse the accepted signed POST/source/604-case evidence at /native_20261026_MEMORY_native_MCP_handoff_source_and_qualified_consumer_acceptance without unchanged restart/tests/ingestion/synthesis. Preserve all six composite Repair2 duties, private originals and unproved concurrent global-row preservation; no Root resume or replacement mechanism. Review about60 active minutes and before closeout without a scheduler. Complete predecessor scope: 01bbb781028a9ddff313a0e10f119901e8579971:provenance/agents-installed-2026-09-30.json#/next_actions/5.",
     "Latest-stable maintenance | Existing native installation owners/Hermes maintenance writer; Fleet warm consumers; Root delivery acceptance | Next: retain the original Qwen header-padding/linkage hold and complete remaining warm/guest/service/recovery boundaries. The exact old Python3.13.17 keg/framework is absent and Brew retains3.13.18; native-owner original loaded-prefix/UV-link checks report no old or broken Python bindings at /native_20261026_original_Python_absence_and_ETHOS_cache_recovery_dependency_acceptance. Do not schedule another absent-keg cleanup or old-Python restart; removal actor and general service/UI/data health remain unproved. For remaining CI, source owner019f4fbf qualifies and publishes the already-existing signed local5c57713 successor through its original task/admission/landing rules, then verifies effective policy and exact published-SHA guest-native CI before Fleet withdraws the superseded host127 route. /native_20261026_existing_signed_adopter_successor_and_current_remote_age_acceptance independently binds clean signed local HEAD/dev5c57713, native ancestry and actual SSH remote dev8a168b6: the local successor already adds .serena/** activation and ETHOS bindings. Do not recreate the fix or replay Oct9 predecessor failures as successor evidence; source existence is not gate/landing/CI acceptance. Preserve original host Runner127 qualification, all accepted stable supplies and their use/security/recovery limits without replay; hook/guest/job/service/recovery, Cua permanent auth/capture/input and old-runtime release, warm Agent/MCP reads/refusal/restoration and earlier full source duties remain open. Preserve failed originals, historical family-layout deferral, Python3.12/project locks/models/credentials and intentional Qwen non-use. Complete predecessor scope: 353a7bfeb6753bcce49841ac7d0d8cd939ccd642:provenance/agents-installed-2026-09-30.json#/next_actions/6.",
     "Exact local and remote closeout | Root and each changed native owner | Next: each changed owner finishes exact same-batch publication/readback, preservation and consumer-released disposable cleanup. Root accepts changed completed receipts, not repeated inventories or cleanup. Reuse /native_20261026_Restrictive_source_mode_registry_repair_and_native_recovery_acceptance for the complete 141-entry source-mode record, native three-source restoration and exact rehearsal cleanup; checkout alone does not restore 0600 or runtime availability. Reuse /native_20261026_Hermes_PM_exact_released_Node_UV_independent_acceptance for accepted old Node26.7.0/UV0.12.3 retirement; exact old Python3.13.17 absence is now accepted at /native_20261026_original_Python_absence_and_ETHOS_cache_recovery_dependency_acceptance; its removal actor is unproved and Cua old-runtime release remains open. Preserve complete immutable originals and the referenced housekeeping manifest. Warm Skills, full source/history/template, six MEMORY Repair2, adopter and supplier duties stay incomplete until their own gates pass; a handoff or hold does not complete them. Complete predecessor scope: 353a7bfeb6753bcce49841ac7d0d8cd939ccd642:provenance/agents-installed-2026-09-30.json#/next_actions/7."
