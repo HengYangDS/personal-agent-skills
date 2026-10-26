@@ -2852,6 +2852,10 @@ The preceding failed transaction and caller-owned cancellation remain originals.
 The existing Semantica native MCP route returned **7,453 nodes, 2 decisions,
 and `graph_ready=true`**. Its current managed PID 8782 loads Python **3.13.18**;
 old PID 4107 is absent. No shared restart or substituted reader was required.
+This Skills Codex conversation also called its own originally exposed native
+summary tool once and received the complete same three result fields. This
+qualifies this selected Root summary consumer, not full source freshness or
+all-consumer recovery.
 The complete original result, observations and failures retain 30-original,
 31-member archive custody with an exact **0600** recovery entry. Root repeats
 neither the upgrade nor the MCP/GUI task. The old Caskroom, two released previews
