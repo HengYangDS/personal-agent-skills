@@ -631,8 +631,13 @@ reports **17,314 physical / 16,274 active / 1,040 tombstone rows**.
 Matching pre/post counts agree; the earlier preservation-false comparison mixed
 physical rows with active status rows. This metadata correction does not prove
 private content, history or vector preservation.
-The sole writer next freezes consistent current SQL/vector/control state and
-qualifies retained content/history/vector before the fuller native update.
+The owner's [complete recovery receipt](agents-installed-2026-09-30.json#native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance)
+now qualifies the copied state/graph and **1,694 vector files**, complete native
+SQL dump equality and full snapshot integrity. Root verifies this public
+qualification without reading or hashing private stores. An actual restore
+journey remains unaccepted; failed `sha3sum` output is retained, not acceptance.
+The sole writer next validates the frozen cascade-34 scope and runs the original
+index/template refresh, followed by changed-data preservation and consumer checks.
 No automatic old-store restoration follows. Actual freshness and connected
 lifecycle remain open.
 Complete originals stay with their native owner; no unchanged preview or Root index write follows.
