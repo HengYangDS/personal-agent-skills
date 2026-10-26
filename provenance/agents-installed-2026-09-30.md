@@ -46,6 +46,17 @@ removed; its generated key/database was not read or exported. Cua program,
 permissions and sessions remain unchanged. Complete baseline recovery stays
 with the four warm owners; their GUI/model lifecycle is not this source acceptance.
 
+[The subsequent Cua GUI-check recovery](agents-installed-2026-09-30.json#native_20261026_Cua038_GUI_misdirected_withdrawal_recovery)
+records an unintended Claude Code withdrawal caused by a sortable-row click.
+Original Manager deployment restored the same ID and all four choices; all 12
+files, modes, literal links and the recovery map agree. The native backup remains
+clean at its accepted commit. Fresh GUI state shows Claude Code count 55 again;
+the temporary search is cleared and the original library view restored. This is
+incident recovery, not a planned withdrawal/refusal qualification. Warm Claude
+discovery and invocation after restoration, and GUI detail-body rendering, remain
+unproved. The standalone Cua daemon remains stopped; no runtime or permission
+change is part of this recovery.
+
 [The 26 October native recovery reconciliation](agents-installed-2026-09-30.json#native_20261026_original_recovery_source_boundary_and_current_facts_alignment)
 aligns the current summary with all 272 original Manager packages and 584 explicit
 selections across 16 consumers: 262 Git, six import and four local bindings, with
