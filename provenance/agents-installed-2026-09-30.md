@@ -130,10 +130,13 @@ normal Desktop-only recovery, unchanged Gateway identity, 44 session rows and
 tested. That renderer-recovery operation submitted no model prompt or history
 restoration. The [current dependency correction](agents-installed-2026-09-30.json#native_20261026_action_dependency_and_current_prose_correction)
 records the human's confirmation of the reset and selection of the current successor.
-That successor is the native owner's next warm-consumer target; the recorded
-`noWindowsAvailable` input refusal is not a submitted task. Preserve the old
-records and current conversation without restoring history or repeating failed
-input/refresh routes. Intentional reset does not qualify history recovery.
+That successor remains the native owner's selected consumer. Its
+[changed official CLI route](agents-installed-2026-09-30.json#native_20261026_completed_ETHOS_proof_and_changed_Hermes_route_dependency)
+is being qualified independently of the GUI-only `noWindowsAvailable` refusal.
+The owner reports a same-logical-session Skill/tool invocation; the complete
+Release-page result, original-session export and recovery are not yet accepted.
+Preserve current selection and old records without restoring history, creating a
+substitute session or repeating failed GUI input. Reset is not history recovery.
 The private original receipt/draft and native image stay with their owner; they
 are not copied into this public repository.
 
@@ -212,6 +215,16 @@ native-assertion qualified, not a fresh read of the removed fixture. Tasks
 review/archive and actual release/adopter/lifetime acceptance are not complete.
 Reuse this package-only result rather than repeat it.
 
+[The subsequent e4df319 source proof](agents-installed-2026-09-30.json#native_20261026_completed_ETHOS_proof_and_changed_Hermes_route_dependency)
+has ended with `block`, not a passing attestation or continued queue wait. Root
+read the complete report and digest-bound 1,294,299-byte native artifact: 32 gates
+pass; unit tests and local installation fail; coverage and generated artifacts
+are blocked by the unit-test dependency without execution. The native output
+records one archive-recovery failure after 4,868 passing tests, plus unavailable
+interpreter-image supply. The existing writer qualifies its fixture and original
+supply binding before another full proof and actual adopter/release work. Root
+does not run foreign tests, change leases or release the complete failed artifact.
+
 [Two current publisher-signed Apps](agents-installed-2026-09-30.json#native_20261026_Typora_Stats_original_bundle_and_native_owner_version_acceptance)
 now independently match their fixed stable cask versions: Typora **1.14.15**
 and Stats **3.0.23**. Both original deep/strict code-seal checks pass. The Stats
@@ -267,23 +280,24 @@ navigation; no GUI replay or private-body publication.
 ### Next operations and completion evidence
 
 Fleet owns eligible original-consumer selection in the JSON inventory's
-`/next_actions/1`. The human-confirmed current Hermes successor is selected for
-its next admitted warm gates when original native input is available. Retain the
-accepted Hello results and original history without replay or restoration. The
+`/next_actions/1`. The human-confirmed current Hermes successor remains selected.
+Its original official CLI continuation and useful full-read task are now being
+qualified; GUI-only gates remain separate. Retain accepted Hello results and
+original history without replay, restoration or a substitute session. The
 current embedded Codex schema provides no per-server reload selector;
 `/next_actions/3` names the required changed native capability or admitted
 reconnection event. Completed package, reader and fixture checks need no replay.
 
-| Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                    |
-| ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Complete sources](#complete-useful-skill-sources)                                                            | Root source/Manager; native consumers   | Qualify the four selected warm Cua 0.38 consumers; reuse the approved same-ID source transaction. Preserve remaining source, notice, import and OMH duties.                           |
-| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet Hermes/RepoWise; Root otherwise   | Complete selected changed-body GUI/model and onboarding gates through native controls. Reuse accepted tasks; preserve unproved advantage, freshness and triggering limits.            |
-| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                          |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Reopen only for admitted original-consumer reconnection or changed native exact-service refresh; then qualify current-runtime full read and connected recovery before retirement.     |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Finish native topic/Change migration and retained authoring, then release/installed adoption, lifetime/recovery and exact retirement. Root observes; preserve earlier duties.         |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Receive changed terminal source/history/client and equivalence evidence under the original plan; reuse the qualified native POST repair and preserve all six composite Repair2 gates. |
-| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Finish remaining admitted hooks, guests, services and recovery; keep Python 3.12, locks, models, credentials, accepted risks and intentional non-use.                                 |
-| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.                |
+| Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                        |
+| ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Complete sources](#complete-useful-skill-sources)                                                            | Root source/Manager; native consumers   | Qualify the four selected warm Cua 0.38 consumers; reuse the approved same-ID source transaction. Preserve remaining source, notice, import and OMH duties.                               |
+| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet Hermes/RepoWise; Root otherwise   | Qualify current original CLI continuation and useful full-read result; finish GUI/model/onboarding separately. Preserve original selection, recovery and unproved natural triggering.     |
+| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                              |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Reopen only for admitted original-consumer reconnection or changed native exact-service refresh; then qualify current-runtime full read and connected recovery before retirement.         |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Qualify corrected fixture and native interpreter supply through full proof before migration/authoring, release, installed adoption and retirement. Root accepts completed originals only. |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Receive changed terminal source/history/client and equivalence evidence under the original plan; reuse the qualified native POST repair and preserve all six composite Repair2 gates.     |
+| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Finish remaining admitted hooks, guests, services and recovery; keep Python 3.12, locks, models, credentials, accepted risks and intentional non-use.                                     |
+| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.                    |
 
 Skills Manager is the sole operating Skills owner. Magpie is the selected
 consolidated alternative, not ready failover; its
