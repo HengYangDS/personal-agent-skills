@@ -639,12 +639,24 @@ journey remains unaccepted; failed `sha3sum` output is retained, not acceptance.
 The [complete native preflight](agents-installed-2026-09-30.json#native_20261026_RepoWise_original_index_preview_exit_and_complete_output_acceptance)
 invalidates the index-only plan: its deterministic stubs do not generally preserve
 existing model prose. The human approved refresh of all **85 existing model pages**.
-After current binding and exact native authentication checks, the sole writer runs
-original `--docs` with unchanged `claude_cli/claude-opus-5-5`, cascade budget **34**
-and a **3,600-second caller deadline**. Preserve disabled capture gates and qualify
-real prose/history/vector and affected-consumer preservation before release.
-No automatic old-store restoration follows. Actual freshness and connected
-lifecycle remain open.
+The authenticated original `--docs` run used unchanged `claude_cli/claude-opus-5-5`,
+cascade budget **34** and a **3,600-second caller deadline**. It exited **124** at
+**2026-10-27 05:39 Asia/Shanghai**; no complete refresh was accepted. The native owner
+qualifies preservation of all **85 original model pages**, **22,049 prior versions**
+and their **85 original vectors**, SQLite integrity and a complete **12,170-byte**
+original-consumer overview equal to current SQL. Root verifies the public originals,
+not private content. Structural/version/graph writes are partial, not full freshness.
+The original process group is empty and native abandoned-lock cleanup is qualified.
+The preflight's abstract `model_capture_enabled: false` was not current native policy
+proof: session/discovery remain disabled, but default model-decision sources are allowed.
+The three prior inline-marker records and prior cost rows remain unchanged; this does
+not prove zero model resource cost. No configuration was changed to hide the mismatch.
+The proposed single-model dry-run also exited **124**, with startup output only.
+Next diagnose that original pre-generation wait and qualify one changed supported
+native input on a bounded page before another effectful run. Preserve complete failure
+originals and recovery; no automatic restoration, shared-model restart or unchanged
+retry. Actual 85-page freshness, restore and connected lifecycle remain open.
+
 Complete originals stay with their native owner; no unchanged preview or Root index write follows.
 
 | Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                                                              |
