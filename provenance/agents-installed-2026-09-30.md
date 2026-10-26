@@ -196,6 +196,15 @@ The complete **340,911-byte**, **0600** original stays with the MCP owner.
 Its 162-receipt and task/formatter preservation remains owner-qualified.
 Connected withdrawal/refusal/restoration, GUI and recovery release remain open.
 
+[The native owner's completed witness answer](agents-installed-2026-09-30.json#native_20261026_ETHOS_35_gate_terminal_and_existing_supply_next_action_acceptance)
+confirms no joint route/instance witness in its held public originals. One binds
+this MCP chat and returned content; another binds a different 0.59 consumer.
+They cannot be joined to prove the missing relationship. The next required
+acceptance is a supported same-connection execution/lifecycle witness within
+that owner's authorization, not another read or opaque-daemon status query.
+This is an evidence-availability statement, not a current backend-version or
+universal absence claim; existing services and full MCP duties remain unchanged.
+
 [MEMORY's released transition material](agents-installed-2026-09-30.json#native_20261026_MEMORY_transition_recovery_release_and_native_reader_boundary)
 and accepted short-screen History repair remain qualified; physical disk reclamation
 is not measured. All six Repair2 actions remain unaccepted. The
@@ -285,20 +294,22 @@ not establish current-source failure. Root runs no foreign tests or merge.
 [The current source qualification](agents-installed-2026-09-30.json#native_20261026_ETHOS_terminal_budget_originals_and_current_proof_dependency_acceptance)
 retains signed **05143a47**, its tree and the signed **06a0b791** task-only follow-up.
 All eleven direct original digests agree; 83 focused cases and source budget
-**69,995/70,000** pass without raising the ceiling.
+**69,995/70,000** pass without raising the ceiling. The native cache recovery and
+its complete failed predecessor remain preserved.
 
-[The subsequent exact-source proof and cache recovery](agents-installed-2026-09-30.json#native_20261026_original_Python_absence_and_ETHOS_cache_recovery_dependency_acceptance)
-now binds **06a0b791**: **28 gates pass**, one repository-audit gate executes and
-blocks, and seven dependent gates do not execute. Current schemas/OpenSpec
-**17/17** and source budget pass. The sole root blocker is the focused test's
-undeclared `.pytest_cache`, not a remaining budget failure. The native writer
-removed only its four-file cache and preserved the complete **1,280,134-byte**
-content-addressed failed artifact. Exact-source repository-audit then passes
-with matching source/index trees; both root caches are currently absent.
-The clean-cache complete proof is still running and has no accepted terminal
-result. Preserve the earlier failures and qualification originals. Archive,
-integration, publication, installed/adopter/lifetime recovery and retirement
-remain open; Root runs no foreign test, cleanup or lifecycle operation.
+[The completed clean-cache proof](agents-installed-2026-09-30.json#native_20261026_ETHOS_35_gate_terminal_and_existing_supply_next_action_acceptance)
+now executes all **36 gates**, with **35 passing** and the sole failure in
+`local-install-smoke`: `hook_runtime_interpreter_source_unavailable`.
+The original unit output has **7,672 passed, 3 skipped** and **95.03% coverage**.
+The complete **1,407,157-byte** immutable artifact binds **06a0b791** and has no
+passing full attestation. The current **19,003,552-byte** Python 3.14.9 executable
+already exists in the original UV supply directory; its digest equals both
+its original Syft file and the source-binding record. The native writer diagnoses a missing
+`UV_PYTHON_INSTALL_DIR` binding; no additional Python installation is needed.
+The four-gate preview is readiness only: `executed=false`, all gate results unknown.
+The native writer now binds that existing supply and executes installation/full
+proof before archive, integration, publication and admitted adopter/lifetime
+recovery or retirement. Root does not run foreign tests or lifecycle effects.
 
 [Two current publisher-signed Apps](agents-installed-2026-09-30.json#native_20261026_Typora_Stats_original_bundle_and_native_owner_version_acceptance)
 now independently match their fixed stable cask versions: Typora **1.14.15**
@@ -421,7 +432,7 @@ recovery as the next gates. Completed package, reader and fixture checks need no
 | [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet Hermes/RepoWise; Root otherwise   | Finish changed-body lifecycle, original input/composer cleanup and recovery; reuse the accepted CLI Release task. Preserve original selection and unproved natural triggering.                        |
 | [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                                          |
 | [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Bind the changed original route to its actual 0.59 holder/image, then qualify connected withdrawal/refusal/restoration. Reuse the accepted Root orientation and native omission recovery.             |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Finish current exact-source full proof after the native cache correction, then qualify archive/integration and live adopter cutover. Seven tasks are checked; reuse the 83-case source qualification. |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Finish current exact-source full proof after the native supply selection, then qualify archive/integration and live adopter cutover. Seven tasks are checked; reuse the 83-case source qualification. |
 | [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Reopen for changed official capability or admitted original-client event only; owner blocked/idle. Reuse qualified POST repair; all six composite Repair2 gates remain open.                          |
 | [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Reuse accepted old-Python absence; qualify existing successor publication and guest CI. Preserve WorkBuddy App-only risk/non-use and remaining warm-consumer, hook, service and recovery duties.      |
 | [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.                                |
@@ -2194,15 +2205,17 @@ The changed alpha14 package-only transition retains
 All seven bounded tasks in the exact native Change are checked at
 [the signed alignment](agents-installed-2026-09-30.json#native_20261026_Cursor_Orca_complete_installed_custody_and_ETHOS_native_task_alignment_acceptance);
 the older generic `2.1`/`2.2`/`3.1`/`3.2` pending assertion is superseded.
-The [qualified successor and cache recovery](agents-installed-2026-09-30.json#native_20261026_original_Python_absence_and_ETHOS_cache_recovery_dependency_acceptance)
-now pass current source budget **69,995/70,000**, schemas/OpenSpec **17/17** and
-exact-source repository-audit after the native writer's four-file cache correction.
-Its failed full proof and all seven unexecuted dependent gates remain preserved.
-The original writer finishes the ongoing clean-cache complete proof before
-archive and integration; no passing full attestation is accepted.
-Publication, current installed adopters, interruption and live uninstall remain
-unproved. Preserve all seven bounded task completions, dated failures and broader
-retained-topic commitments without replaying accepted tests or installations.
+The [completed clean-cache proof](agents-installed-2026-09-30.json#native_20261026_ETHOS_35_gate_terminal_and_existing_supply_next_action_acceptance)
+now passes **35 of 36 executed gates**, including current source budget,
+schemas/OpenSpec, repository-audit, build and full source tests. Its sole failure
+is in installation; the native writer diagnoses missing UV supply binding. Supply
+already exists and equals its scanned original. No new installation is required.
+The original writer executes install acceptance with that binding and obtains
+exact-current full proof before archive/integration. The four-gate preview does
+not execute any gate and proves no installation. Preserve all passed and failed
+originals; reuse only through a supported native exact-input contract.
+All seven bounded tasks remain checked. Full proof, publication, current installed
+adopters, interruption, live uninstall and broader retained-topic duties stay open.
 
 [Original retained-state lifecycle acceptance](agents-installed-2026-09-30.json#native_20261025_ETHOS_retained_dirty_fixture_original_lifecycle_and_exact_evidence_binding_acceptance)
 qualifies a real distinct predecessor/successor package transition in the original
