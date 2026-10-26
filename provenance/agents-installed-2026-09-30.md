@@ -3463,6 +3463,19 @@ restart qualification whenever another version appears.
 
 ### Exact local and remote closeout
 
+[The source-mode recovery correction](agents-installed-2026-09-30.json#native_20261026_Restrictive_source_mode_registry_repair_and_native_recovery_acceptance)
+completes the existing [restrictive-mode record](restore-file-modes.json).
+Nine current files lacked entries; one changed source had an old digest, and
+one absent source still had a row. Only these bindings change; no original
+package is edited or removed. Every current tracked `0600` source has an exact
+file/hash/mode/Git-blob binding.
+
+The native Git/tar/chmod rehearsal restores the selected archive, lineage and
+Skill source to `0600`, preserving complete bytes. All original source bodies
+and modes stay unchanged; the exact rehearsal root is absent. Git exports
+`0644` and does not apply the record automatically. Source-mode restoration
+does not complete native library, running-Agent, model or service recovery.
+
 [The two original Homebrew keg releases](agents-installed-2026-09-30.json#native_20261025_Btop_YtDlp_original_old_keg_release_and_current_source_preservation)
 close the former bounded recovery consumer: **2,049 regular files / 35,354,464
 logical bytes**, with both exact roots independently absent. The complete native

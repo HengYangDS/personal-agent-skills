@@ -1,4 +1,34 @@
 {
+  "native_20261026_Restrictive_source_mode_registry_repair_and_native_recovery_acceptance": {
+    "observed_at_utc": "2026-10-26T01:58:53Z",
+    "scope": "Existing exact-source restrictive-mode record and original Git/tar/chmod recovery; no publisher-content, native library, Agent, service or session mutation",
+    "owner": "Root source owner; provenance/restore-file-modes.json remains the only source-mode recovery record",
+    "preimage": {
+      "commit": "90cfb337ede01c14315bb60abea8a1b492dd6d64",
+      "path": "provenance/restore-file-modes.json",
+      "sha256": "0a3abcda922341bb67d3d4bafeb43ab956e1c472fd0e6d313ae7a1a89c64e3bf"
+    },
+    "repair": "Added 9 missing current 0600 source records; rebound only agent-workstation-status's changed Git blob/digest; removed only the stale skills/excalidraw/SKILL.md record, whose source path is absent from this exact checkout. No package or source was removed. All 131 other existing rows are unchanged.",
+    "current_record": {
+      "path": "provenance/restore-file-modes.json",
+      "sha256": "979f9484185a22e1905c30e42c44a610fa9a898cd4c86773dc366455dbf70822",
+      "unique_entries": 141,
+      "acceptance": "All 141 full file hashes, native modes and exact Git-blob identities agree; no current tracked 0600 file is omitted or stale source path remains."
+    },
+    "native_recovery": {
+      "selected_complete_sources": [
+        "provenance/capability-admission/dekit-native-originals-20261026.zip",
+        "provenance/oh-my-codex/lineage.json",
+        "skills/agent-workstation-status/SKILL.md"
+      ],
+      "operations": "Original git -c tar.umask=0022 archive of the exact predecessor; original tar extraction; original chmod 600 on only these three qualified copies. All native commands return 0.",
+      "observed_result": "The original Git export supplies 0644, not the record's 0600. Applying the existing mode record restores 0600 on all 3 complete copies with identical full hashes. This is native macOS source recovery, not runtime/Agent availability.",
+      "preservation_and_cleanup": "All 141 source bodies/modes remain unchanged. All 11 exact manifest-qualified rehearsal objects under build/evidence/restrictive-mode-recovery-20261026 are retired; that root is absent. Complete original native output is retained in this conversation; no new helper/controller is installed."
+    },
+    "qualification": "Git does not encode 0600, and checkout alone does not apply this record. A destination must restore its declared modes after verifying exact content. Original-consumer/model/service and other platform recovery remain separate unfinished duties.",
+    "complete_predecessor_action": "90cfb337ede01c14315bb60abea8a1b492dd6d64:provenance/agents-installed-2026-09-30.json#/next_actions/7",
+    "whole_goal_complete": false
+  },
   "native_20261026_Dekit_original_Brew_supply_test_and_exact_cleanup_independent_acceptance": {
     "observed_at_utc": "2026-10-26T01:46:05Z",
     "scope": "Original dekit0.10.3 Homebrew installation, complete public evidence custody and released-cleanup acceptance; not a repeated upgrade or user-task/service qualification",
@@ -2307,7 +2337,7 @@
     "One native task-artifact completion contract | Existing ETHOS holders, retained-runtime owner019f4fbf-b0b7-7e22-85ea-9c546512972e, adopters and DDWG | Next: the retained-runtime writer completes native adopter tasks 2.1/2.2 before 3.1/3.2, then qualifies actual release/installed adoption, lifetime/recovery and exact retirement. Root accepts only changed completed originals, without foreign tests, installs, tags, lanes or cleanup. Reuse the alpha14 package-only journey; retain general retained-topic migration, DR-0016, DDWG 2.40/3.5 and all earlier platform/attestation/source-coverage duties. Complete scope and evidence: 23ed9ebf9433036dfb03af1b2fe75c732d3ba54b:provenance/agents-installed-2026-09-30.json#/next_actions/4.",
     "Active-work retrospective and MEMORY closure | Existing MEMORY owner | Next: follow the original Agent Memory plan's permitted entry conditions. Reopen repair only for a materially changed supported capability or an explicitly admitted original-client event; resolve any platform boundary without evasion. Reuse the signed public qualification and completed closeout at /native_20261026_Root_actionable_handoff_real_task/memory_owner. The failed repair remains failed; six Repair2 duties, complete-source admission, delivery equivalence and original-client recovery remain unaccepted. Preserve every protection and unique original/error; do not replay the expired tests. Review at about 60 active minutes and before closeout without a scheduler. Complete scope and evidence: 23ed9ebf9433036dfb03af1b2fe75c732d3ba54b:provenance/agents-installed-2026-09-30.json#/next_actions/5.",
     "Latest-stable maintenance | Root/native installation owners; Fleet warm consumers | Next: the existing Hermes maintenance owner finishes only unfinished admitted candidates from its dated snapshot; Root accepts changed complete terminal originals. Existing owners retain the maintenance section's frozen hook/guest/service/recovery duties. Accept official stable source integrity, actual installation ownership, affected-consumer use and exact recovery while preserving Python 3.12, locks, models, credentials, accepted risks and intentional non-use. Reuse /native_20261026_Dekit_original_Brew_supply_test_and_exact_cleanup_independent_acceptance, accepted Typora/Stats, btop, yt-dlp, OMH and both accepted Cua background-read/source-navigation tasks without replay. Fleet retains Cua permanent startup, native authorization/capture/input and old-runtime release gates; those bounded tasks and the accepted same-ID Skill/Manager GUI update do not finish broader warm/runtime gates. Cua source replacement is accepted in /next_actions/0; installer-pin labels alone justify neither downgrade nor channel change. Complete predecessor action: b71a0e8588443fec5ce88983cd00a62961f8811a:provenance/agents-installed-2026-09-30.json#/next_actions/6.",
-    "Exact local and remote closeout | Root and each changed native owner | Next: each changed owner finishes its exact same-batch publication/readback, preservation and consumer-released disposable cleanup. Root accepts changed completed receipts, not repeated inventories or cleanup. Reuse /native_20261026_Hermes_PM_exact_released_Node_UV_independent_acceptance for the accepted exact old Node26.7.0/UV0.12.3 retirement; retained Python and Cua are not released. Preserve complete immutable originals and the existing referenced housekeeping manifest. Warm Skills, full source/history/template, six MEMORY Repair2, adopter and supplier duties remain incomplete until their own gates pass; a handoff or hold does not complete them. Complete scope and evidence: 23ed9ebf9433036dfb03af1b2fe75c732d3ba54b:provenance/agents-installed-2026-09-30.json#/next_actions/7."
+    "Exact local and remote closeout | Root and each changed native owner | Next: each changed owner finishes exact same-batch publication/readback, preservation and consumer-released disposable cleanup. Root accepts changed completed receipts, not repeated inventories or cleanup. Reuse /native_20261026_Restrictive_source_mode_registry_repair_and_native_recovery_acceptance for the complete 141-entry source-mode record, native three-source restoration and exact rehearsal cleanup; checkout alone does not restore 0600 or runtime availability. Reuse /native_20261026_Hermes_PM_exact_released_Node_UV_independent_acceptance for accepted old Node26.7.0/UV0.12.3 retirement; retained Python and Cua are not released. Preserve complete immutable originals and the referenced housekeeping manifest. Warm Skills, full source/history/template, six MEMORY Repair2, adopter and supplier duties stay incomplete until their own gates pass; a handoff or hold does not complete them. Complete predecessor scope: 90cfb337ede01c14315bb60abea8a1b492dd6d64:provenance/agents-installed-2026-09-30.json#/next_actions/7."
   ],
   "expanded_risk_classification": {
     "entries": 329,
