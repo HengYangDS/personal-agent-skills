@@ -647,13 +647,18 @@ and their **85 original vectors**, SQLite integrity and a complete **12,170-byte
 original-consumer overview equal to current SQL. Root verifies the public originals,
 not private content. Structural/version/graph writes are partial, not full freshness.
 The original process group is empty and native abandoned-lock cleanup is qualified.
+The native register is sealed: **0 live / 1 terminal**, with **20 complete public
+originals** matched in both registration collections.
 The preflight's abstract `model_capture_enabled: false` was not current native policy
 proof: session/discovery remain disabled, but default model-decision sources are allowed.
 The three prior inline-marker records and prior cost rows remain unchanged; this does
 not prove zero model resource cost. No configuration was changed to hide the mismatch.
 The proposed single-model dry-run also exited **124**, with startup output only.
-Next diagnose that original pre-generation wait and qualify one changed supported
-native input on a bounded page before another effectful run. Preserve complete failure
+Its exact selector never reached a plan within **120 seconds**. A single synthetic
+embedding passes in **2.157 seconds**; this is readiness, not large-batch capacity.
+Next diagnose original `run_scoped_generation` -> `rehydrate_repo` preparation before
+page selection, then qualify one changed supported native input on a bounded page
+before another effectful run. Preserve complete failure
 originals and recovery; no automatic restoration, shared-model restart or unchanged
 retry. Actual 85-page freshness, restore and connected lifecycle remain open.
 
