@@ -2841,6 +2841,28 @@ This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
 
+[Stats registration and selected Semantica runtime closure](agents-installed-2026-09-30.json#native_20261026_Stats_original_registration_and_Semantica_native_consumer_release_independent_acceptance)
+now close two changed native boundaries. Stats App, stable cask and installation
+record all agree at **3.0.23**; all 270 complete publisher/current objects retain
+bytes, modes, owners and literal links. The original invocation-scoped
+`HOMEBREW_NO_SUDO=1` operation passed after exact helper/service absence;
+no privilege policy, vendor source or manual Brew receipt edit followed.
+The preceding failed transaction and caller-owned cancellation remain originals.
+
+The existing Semantica native MCP route returned **7,453 nodes, 2 decisions,
+and `graph_ready=true`**. Its current managed PID 8782 loads Python **3.13.18**;
+old PID 4107 is absent. No shared restart or substituted reader was required.
+The complete original result, observations and failures retain 30-original,
+31-member archive custody with an exact **0600** recovery entry. Root repeats
+neither the upgrade nor the MCP/GUI task. The old Caskroom, two released previews
+and empty diagnostic log are independently absent; no Root deletion occurs.
+
+The exact connection UUID-to-PID binding, old exit actor/time, native-server
+startup effects and broad source/edition freshness remain unproved. Other old
+Python consumers, original RepoWise refresh, warm Agent/MCP refusal/restoration,
+GUI/state/service recovery and compiled safety still require their own gates.
+The prior App/Brew mismatch below is historical, not current Stats state.
+
 [Six original Homebrew maintenance deliveries](agents-installed-2026-09-30.json#native_20261026_six_original_Brew_stable_delivery_and_complete_custody_independent_acceptance)
 now have independent installation and complete public-custody acceptance:
 RTK **1.1.0**, gitlab-ci-local **4.77.0**, Qwen Code **0.26.1**, and Python
