@@ -289,10 +289,25 @@ originals match their retained **0600** archive, which is descriptor custody,
 not full predecessor App binary rollback. Native register selected-span inverse,
 eight contracts, 71 identities and unchanged formatter second fix remain
 owner-qualified; its earlier Unicode/ASCII inverse failure is preserved.
-WorkBuddy stays **5.8.3**: its candidate awaits the owner's existing precise
-`undici 8.11.2 / GHSA-f72v-6w45-q472` decision. The official held cache and
-unique failures remain. This batch launches neither App, reads no private store
-and does not qualify authentication, runtime use or whole-host currency.
+Its earlier WorkBuddy **5.8.3** pending-risk/cache snapshot is now superseded by
+the finalized current-payload acceptance below; the original receipt is unchanged.
+This batch launches neither App, reads no private store and does not qualify
+authentication, runtime use or whole-host currency.
+
+[The newly finalized WorkBuddy current-payload acceptance](agents-installed-2026-09-30.json#native_20261026_WorkBuddy592_current_full_original_payload_and_exact_cleanup_acceptance)
+independently verifies **5.9.2**, current stable Brew **5.9.2.42136757-0b5051be**,
+and all **4,492 objects** against the complete official candidate and installed
+manifests. Paths, types, content and literal links agree. Disclosed native metadata
+differences are **60 modes 0744 to 0755** and **4,492 groups 20 to 80**; they
+were not concealed or rewritten. Four original signature/notarization checks pass;
+Root did not rerun them. The complete **923,002-byte** receipt is preserved in
+lossless gzip. All three preview-selected cache/duplicate/temp targets are absent,
+with **374,410,568 logical bytes** removed and physical reclamation unmeasured.
+The direct human App-only approval is read from the native owner thread; the
+`undici 8.11.2 / GHSA-f72v-6w45-q472` risk remains disclosed. The App was already
+current when the owner inspected it, so the installation actor and prior private
+preservation remain unproved. This is payload/cleanup acceptance, not App launch,
+account, GUI/model use or whole-host completion.
 
 [The Cua release/source qualification](agents-installed-2026-09-30.json#native_20261026_Cua_original_release_contract_and_notice_preserving_source_gate)
 classifies the executable's 0.38.0 version as stable; the installer pin of 0.37.0 is not a
@@ -355,7 +370,7 @@ reconnection event. Completed package, reader and fixture checks need no replay.
 | [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Reopen only for admitted original-consumer reconnection or changed native exact-service refresh; then qualify current-runtime full read and connected recovery before retirement.                     |
 | [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Resolve current same-lane authority/admission, then exact-current full proof before archive/integration and admitted adopter cutover. Seven native Change tasks are checked; reuse the 78-case scope. |
 | [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Reopen for changed official capability or admitted original-client event only; owner blocked/idle. Reuse qualified POST repair; all six composite Repair2 gates remain open.                          |
-| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Release qualified old Python holders; resolve the existing precise WorkBuddy risk decision. Reuse Cursor/Orca complete delivery; preserve warm-consumer, hook, guest, service and recovery duties.    |
+| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Release qualified old Python holders; preserve WorkBuddy App-only risk and runtime non-use. Reuse three complete App deliveries; preserve warm-consumer, hook, guest, service and recovery duties.    |
 | [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.                                |
 
 Skills Manager is the sole operating Skills owner. Magpie is the selected
