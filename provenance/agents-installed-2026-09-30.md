@@ -383,10 +383,22 @@ now qualify Brew Python/Tk/GDBM **3.14.10**, all three native tests and five
 unchanged default/other-line bindings. The two old module kegs, three candidate
 downloads and two scan stages are absent; all nine recipe/SBOM archive members
 retain complete bytes, modes and ownership. Logical totals do not prove physical
-space reclamation. The older interpreter remains preserved for native consumers.
+space reclamation. The older interpreter was retained at that observation;
+its subsequent native retirement is qualified below.
 The human retains Linux Runner **19.4.1** and rejects **19.5.1** pending official
 fixes. OpenPGP is module-only matching; HTTP/2 symbol matching is not current
 exploitability proof. No whole-machine or current guest-service verdict follows.
+
+[The changed old-Python retirement](agents-installed-2026-09-30.json#native_20261026_Python3149_exact_native_retirement_independent_acceptance)
+now confirms the exact **3.14.9** keg and declared cache are absent. The opt link's
+literal and resolved target retain **3.14.10**; all **120** selected native Python
+resolutions agree. The **4,431** current objects include the keg root: counting
+only descendants caused a caller refusal, not native source drift. Complete
+before/after identity and process release remain owner-qualified; counts and a
+successful Semble import do not prove MCP recovery. The original owner's receipt
+registration and affected connection recovery remain required. The **82,377,478**
+retired logical bytes are not independently measured physical reclamation.
+Root performs no cleanup, process effect, foreign tests or session restart.
 
 Both existing configured ETHOS remotes return **3764e94c** for dev/main; GitHub's
 complete **2,534-entry** tree and all **1,830** source blob hashes/modes match, with
