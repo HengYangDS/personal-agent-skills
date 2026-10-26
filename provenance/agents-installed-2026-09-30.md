@@ -2841,6 +2841,24 @@ This changed visible defect is delivered; broad MEMORY repair is not.
 
 ### Remaining latest-stable maintenance
 
+[Dekit's original Homebrew maintenance](agents-installed-2026-09-30.json#native_20261026_Dekit_original_Brew_supply_test_and_exact_cleanup_independent_acceptance)
+is accepted at **0.10.3**. The exact formula's stable and installed versions
+agree; all seven official regular payloads and the literal `mprocs -> dekit`
+link match. The native-installed SBOM preserves the original source package,
+relationships and other fields while adding installation metadata. Original
+formula tests pass for version/help only; Root repeats no upgrade or test.
+The complete predecessor/candidate scans retain the same seven advisory tuples.
+Original bottle-mode parity, compiler provenance, compiled exploitability and
+actual user-task/service recovery remain unproved.
+
+All 32 complete public originals, including the first SBOM-parity failure,
+are preserved in the referenced archive. Root verifies all current installed
+objects and the absence of the 23 exact released paths; old executable rollback
+and physical space reclamation are not claimed. The existing Hermes maintenance
+owner retains the dated snapshot's unfinished candidates. That snapshot does
+not prove their present versions, and the multi-batch audit root still has
+consumers. Remaining warm-hook, guest, service and recovery work stays open.
+
 [The exact original Hermes PM retirement](agents-installed-2026-09-30.json#native_20261026_Hermes_PM_exact_released_Node_UV_independent_acceptance)
 is now independently accepted: old Node **26.7.0** and UV **0.12.3** roots are
 absent. All 13,752 original objects across eleven preserved software roots retain
