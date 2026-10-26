@@ -606,7 +606,15 @@ Its original official CLI Release-page task and OMH dispatch now have scoped
 acceptance above; do not replay them. Complete remaining changed-body lifecycle,
 input/composer cleanup and recovery separately. Retain accepted Hello results and
 original history without replay, restoration or a substitute session. The
-current embedded Codex schema still provides no per-server reload selector.
+[official app-server documentation](https://learn.chatgpt.com/docs/app-server#api-overview)
+provides MCP configuration reload and thread-bound server status/tool calls;
+their existence does not prove access to this embedded consumer. The
+[bounded native-entry audit](agents-installed-2026-09-30.json#native_20261026_Root_original_host_native_control_audit)
+identifies the running host as `com.openai.codex`, but the original UI tool
+explicitly denies that App for safety. No App binding or UI action occurred.
+The standalone Cua 0.38.0 daemon is not running; the integrated UI tool's refusal
+is a separate boundary. Reopening requires a permitted native control on the
+existing affected connection, not a new app-server, safety bypass or protected restart.
 The actual Skills-Root read/omission recovery now works on the changed native
 route; `/next_actions/3` retains actual0.59 holder attribution and connected
 recovery as the next gates. Completed package, reader and fixture checks need no replay.
