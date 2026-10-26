@@ -104,11 +104,12 @@ panel. Root inspected that image, which explicitly says no focused session. The
 normal Desktop-only recovery, unchanged Gateway identity, 44 session rows and
 1,606 message rows remain issuer-qualified; full message-content parity was not
 tested. That renderer-recovery operation submitted no model prompt or history
-restoration. The native owner reports an empty reset child, not compression lineage, and has already asked the
-human whether reset was intended. That clarification still governs operations
-dependent on the older empty/reset route; the accepted surviving Hello consumer
-does not prove that route recovered. Do not compress zero messages, restore
-history by assumption or repeat failed refreshes.
+restoration. The [current dependency correction](agents-installed-2026-09-30.json#native_20261026_action_dependency_and_current_prose_correction)
+records the human's confirmation of the reset and selection of the current successor.
+That successor is the native owner's next warm-consumer target; the recorded
+`noWindowsAvailable` input refusal is not a submitted task. Preserve the old
+records and current conversation without restoring history or repeating failed
+input/refresh routes. Intentional reset does not qualify history recovery.
 The private original receipt/draft and native image stay with their owner; they
 are not copied into this public repository.
 
@@ -191,8 +192,9 @@ downgrade instruction. The current complete Skill retains its MIT notice, which
 the proposed eleven-file subtree omits. The [fixed eleven-file source comparison](agents-installed-2026-09-30.json#native_20261026_Cua038_complete_official_tree_and_preserved_notice_readonly_acceptance)
 accepts eight changed files, three unchanged files and no publisher path deletion;
 the complete twelve-file current preimage matches its native backup. The extra MIT
-notice must survive. The exact human replacement decision is pending. After approval, Root qualifies the complete notice-preserving normal
-same-ID update/rollback; the native writers then finish the four selected consumers.
+notice survives in the [approved complete cutover](agents-installed-2026-09-30.json#native_20261026_Cua038_approved_complete_same_ID_cutover_and_exact_closeout).
+Reuse that accepted same-ID upgrade/rollback and signed publication; only the
+four selected warm-consumer gates remain. The human decision is settled.
 No bare force rebind, automatic extra projection, daemon or channel change is
 admitted.
 
@@ -203,8 +205,9 @@ and the daemon is again stopped. The original owner preserves the complete priva
 read and lifecycle results; its registration stage is absent. This accepts one
 bounded text-read task, not the entire document or visual/input capability.
 Permanent startup, native authorization/TCC integration, broader visual/input
-workflows and old runtime release remain open. The installed Skill is still 0.36; neither its
-source replacement nor the RepoWise 0.59 transition follows from this task.
+workflows and old runtime release remain open. The subsequent complete Skill
+update is accepted above; this text-read task alone qualifies neither that source
+replacement nor the retained Codex RepoWise transition.
 Reuse the accepted read/stop result rather than start another runtime to repeat it.
 
 [The original CuaDriver source-navigation batch](agents-installed-2026-09-30.json#native_20261026_Cua038_original_source_navigation_independent_acceptance)
@@ -220,28 +223,30 @@ restored, and the current daemon is stopped. All 24 complete native payloads and
 24 AppleDouble metadata members remain in the private archive, including the
 first deadline failure and successful bounded recovery. This finalized batch can
 be accepted while its parent task continues. Exact pixels, scroll/frontmost state,
-HR actions, broader authorization/input and source/runtime replacement remain
-unproved. Reuse this navigation; no GUI replay or private-body publication.
+HR actions, broader authorization/input and runtime replacement remain unproved.
+The subsequent Skill-source update has separate acceptance above. Reuse this
+navigation; no GUI replay or private-body publication.
 
 ### Next operations and completion evidence
 
 Fleet owns eligible original-consumer selection in the JSON inventory's
-`/next_actions/1`. Reuse the accepted surviving Hello conversation for its
-remaining admitted gates; pending reset-intent clarification still governs any
-operation dependent on the older empty/reset route. This scoped task does not
-restore that route or qualify general history recovery. Completed package,
-reader and fixture checks need no replay.
+`/next_actions/1`. The human-confirmed current Hermes successor is selected for
+its next admitted warm gates when original native input is available. Retain the
+accepted Hello results and original history without replay or restoration. The
+current embedded Codex schema provides no per-server reload selector;
+`/next_actions/3` names the required changed native capability or admitted
+reconnection event. Completed package, reader and fixture checks need no replay.
 
-| Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                         |
-| ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Complete sources](#complete-useful-skill-sources)                                                            | Root source/Manager; native consumers   | Await the pending Cua decision, then qualify the notice-preserving same-ID transaction. Finish remaining source/notice/publisher and import/OMH duties without replacing intact originals. |
-| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet Hermes/RepoWise; Root otherwise   | Complete selected changed-body GUI/model and onboarding gates through native controls. Reuse accepted tasks; preserve unproved advantage, freshness and triggering limits.                 |
-| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                               |
-| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Qualify the permitted original-host exact-service refresh, identify its holder, verify the 0.59 runtime and full connected recovery, then release old holders/recovery.                    |
-| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Finish native topic/Change migration and retained authoring, then release/installed adoption, lifetime/recovery and exact retirement. Root observes; preserve earlier duties.              |
-| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Consume a materially changed supported capability or explicitly admitted original-client event through the original plan; preserve all six Repair2 and recovery gates.                     |
-| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Finish remaining admitted hooks, guests, services and recovery; keep Python 3.12, locks, models, credentials, accepted risks and intentional non-use.                                      |
-| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.                     |
+| Outcome                                                                                                       | Existing owner                          | Next bounded action and acceptance                                                                                                                                                |
+| ------------------------------------------------------------------------------------------------------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Complete sources](#complete-useful-skill-sources)                                                            | Root source/Manager; native consumers   | Qualify the four selected warm Cua 0.38 consumers; reuse the approved same-ID source transaction. Preserve remaining source, notice, import and OMH duties.                       |
+| [Useful tasks and triggering](#useful-selected-native-skills-and-triggering)                                  | Fleet Hermes/RepoWise; Root otherwise   | Complete selected changed-body GUI/model and onboarding gates through native controls. Reuse accepted tasks; preserve unproved advantage, freshness and triggering limits.        |
+| [Manager and warm lifecycle](#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui) | Root Manager; Fleet alone Hermes/Claude | Finish the other changed packages, actual GUI-loaded bodies and native retained-history/window recovery; do not repeat the accepted Agent-Reach transaction.                      |
+| [MCP management and consent](#complete-mcp-results-consent-and-lifecycle)                                     | Existing MCP/native host owners; Fleet  | Reopen only for admitted original-consumer reconnection or changed native exact-service refresh; then qualify current-runtime full read and connected recovery before retirement. |
+| [ETHOS/OpenSpec](#one-native-task-artifact-completion-contract)                                               | Existing holders, adopters and DDWG     | Finish native topic/Change migration and retained authoring, then release/installed adoption, lifetime/recovery and exact retirement. Root observes; preserve earlier duties.     |
+| [MEMORY and active-work review](#active-work-retrospective-and-memory-incident-closure)                       | Existing MEMORY owner                   | Consume a materially changed supported capability or explicitly admitted original-client event through the original plan; preserve all six Repair2 and recovery gates.            |
+| [Frozen stable maintenance](#remaining-latest-stable-maintenance)                                             | Root and native installation/consumers  | Finish remaining admitted hooks, guests, services and recovery; keep Python 3.12, locks, models, credentials, accepted risks and intentional non-use.                             |
+| [Local and remote closeout](#exact-local-and-remote-closeout)                                                 | Every changed native owner              | Verify exact effects and preserved state, signed complete publication/readback, and only consumer-released disposable cleanup. Retain required originals and failures.            |
 
 Skills Manager is the sole operating Skills owner. Magpie is the selected
 consolidated alternative, not ready failover; its
