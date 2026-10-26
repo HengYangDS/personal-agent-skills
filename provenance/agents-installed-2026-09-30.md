@@ -359,6 +359,25 @@ nested audit still reports two npm findings, three decision advisories and a blo
 verdict; native outer pass does not establish zero vulnerabilities. Root accepts
 the complete originals without executing foreign tests or lifecycle effects.
 
+[The accepted-root bootstrap and runtime acceptance](agents-installed-2026-09-30.json#native_20261026_ETHOS_accepted_root_bootstrap_runtime_and_exact_cleanup_acceptance)
+now closes the local continuation on **3764e94c**: accepted-root closeout passes
+without self-approval; **HEAD/dev/main/candidate-dev agree**, and the tree is clean.
+Original bootstrap exits zero with all seven protected preimages unchanged.
+The original hook installs immutable **9ee5611a**, bound to that source, exact wheel
+and ready native status. All **13,637** declared entries match type, mode and full
+content; the complete predecessor's **13,638** entries remain available for recovery.
+This is owned alpha.15 development supply, not latest-stable host software.
+Fresh installation and cross-repository activation do not qualify current
+retained-state upgrade/rollback; the older **27f575058** journey is not this artifact.
+Six exact retired paths are absent and fourteen retained paths present. One
+unproven generation and **85 unrecorded installations** remain preserved/unknown;
+native cleanup complete is not whole-host housekeeping acceptance.
+New native publication is reported pass/published, but full remote-tree, hosted
+CI, release and two-adopter recovery remain independently unaccepted here.
+The writer reports seven mismatched CI-supply inputs and pauses further landing
+for peer coordination. Its four remaining native Changes, general retained-topic
+migration, DR-0016 and DDWG commitments remain open. Root runs no foreign effects.
+
 [Two current publisher-signed Apps](agents-installed-2026-09-30.json#native_20261026_Typora_Stats_original_bundle_and_native_owner_version_acceptance)
 now independently match their fixed stable cask versions: Typora **1.14.15**
 and Stats **3.0.23**. Both original deep/strict code-seal checks pass. The Stats
@@ -2248,23 +2267,21 @@ is authorized by this summary.
 
 ### One native task-artifact completion contract
 
-The changed alpha14 package-only transition retains
-[its exact accepted scope](agents-installed-2026-09-30.json#native_20261026_ETHOS_alpha14_retained_installed_package_snapshot_independent_acceptance).
-All seven bounded tasks in the exact native Change are checked at
-[the signed alignment](agents-installed-2026-09-30.json#native_20261026_Cursor_Orca_complete_installed_custody_and_ETHOS_native_task_alignment_acceptance);
-the older generic `2.1`/`2.2`/`3.1`/`3.2` pending assertion is superseded.
-The [completed clean-cache proof](agents-installed-2026-09-30.json#native_20261026_ETHOS_35_gate_terminal_and_existing_supply_next_action_acceptance)
-now passes **35 of 36 executed gates**, including current source budget,
-schemas/OpenSpec, repository-audit, build and full source tests. Its sole failure
-is in installation; the native writer diagnoses missing UV supply binding. Supply
-already exists and equals its scanned original. No new installation is required.
-[Focused installation is now accepted](agents-installed-2026-09-30.json#native_20261026_ETHOS_existing_supply_install_gate_terminal_acceptance)
-on that exact source and existing supply. The original writer obtains complete
-exact-source proof before archive/integration; a focused pass does not settle
-full repository proof, remaining dependency findings or live adopter acceptance.
-Preserve all passed and failed originals through the native exact-input contract.
-All seven bounded tasks remain checked. Full proof, publication, current installed
-adopters, interruption, live uninstall and broader retained-topic duties stay open.
+[Current accepted-root and runtime acceptance](agents-installed-2026-09-30.json#native_20261026_ETHOS_accepted_root_bootstrap_runtime_and_exact_cleanup_acceptance)
+supersedes the former focused-only/full-proof-pending introduction. Its complete
+predecessor remains at signed **029805e**, this section. All seven bounded tasks
+stay checked; all **36 post-archive gates**, accepted-root closeout, bootstrap and
+immutable hook activation now pass on **3764e94c**. Do not replay those effects.
+
+The existing native writer next qualifies changed publication and hosted supply,
+current-artifact retained upgrade/rollback and two actual adopters, then release,
+the four remaining native Change archives and exactly admitted retirement.
+Its current peer-coordination hold on further landing/closeout remains with that
+owner. Fresh install/cross-repository activation and full preserved rollback supply
+do not prove an exercised retained transition. Keep nested audit block, two npm
+findings, three advisories, all complete original failures, general retained-topic
+task **3.2**, DR-0016 and DDWG **2.40/3.5**. Root accepts changed public originals;
+it does not change foreign source, policy, locks, leases, services or lifecycle.
 
 [Original retained-state lifecycle acceptance](agents-installed-2026-09-30.json#native_20261025_ETHOS_retained_dirty_fixture_original_lifecycle_and_exact_evidence_binding_acceptance)
 qualifies a real distinct predecessor/successor package transition in the original
