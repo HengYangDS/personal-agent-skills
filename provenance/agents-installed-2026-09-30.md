@@ -27,6 +27,19 @@ is deleted.
 
 ### Accepted slices and remaining limits
 
+[The original Inspect/Phoenix maintenance](agents-installed-2026-09-30.json#native_20261026_Inspect_and_Phoenix_original_stable_package_and_retained_fixture_acceptance)
+qualifies stable **Inspect 0.3.285** and **Phoenix 20.26.1** through their existing
+UV owners. Root independently verifies every non-RECORD wheel file against the
+installed bytes: **913** and **755**, respectively. The actual Inspect command
+reports the new version. Its original mock evaluation and both-version reading
+of three logs pass; Phoenix's four original CLI phases return the same synthetic
+span. These are package and fixture results, not real-account, production-service
+or RSI acceptance. Both products retain three advisory matches without new
+matches; compatibility checks do not prove zero vulnerabilities. The complete
+21-member fixture archive preserves byte, mode and owner equality, and its
+released original paths are absent. Small public receipts remain with the native
+writer until its own immutable publication and release; Root does not clean them.
+
 [The original Hermes RepoWise acceptance](agents-installed-2026-09-30.json#native_20261026_Hermes_RepoWise059_original_consumer_independent_acceptance)
 now independently verifies the complete **12,246-byte** generated document,
 original request/result correlation, connector withdrawal refusal and restoration.
