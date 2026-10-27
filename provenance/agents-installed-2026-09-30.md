@@ -27,12 +27,45 @@ is deleted.
 
 ### Accepted slices and remaining limits
 
+[Four original native upgrades and Root MCP recovery](agents-installed-2026-09-30.json#native_20261027_Four_native_upgrade_original_MCP_recovery_and_exact_closeout_independent_acceptance)
+now have final native receipts. MCPorter **0.16.1** matches all **6,747** installed
+objects and **6,533** files; diff-cover **11.0.0** matches all **667** objects and
+**621** files, including modes, owners and literal links. Python **3.15.2** now
+matches all **4,661** current objects and **4,170** files. Its **4,660** initial
+objects remain unchanged; the one extra `difflib` bytecode cache matches native
+compilation of the installed source and is preserved. The initial extra-object
+failure and the native owner's separate marshal-comparison limit remain recorded.
+The original installed-formula test passed; plain-name Brew latest selection was
+not repaired. Claude **2.1.311** matches the complete official platform archive
+member and Brew digest. Binary/help/signature acceptance does not prove a running
+model session adopted it; embedded dependency security remains unproved.
+
+The original Semantica, RepoWise and OpenAI Docs connections rejected their old
+daemon generation without replay, then recovered through the next new operation.
+Root did not register another client, alter configuration or restart an App.
+The complete RepoWise omission expansion restored **67 module titles**, not missing
+overview paragraphs. All three hinted onboarding targets still return **Target
+not found**; the exposed read-only bridge lacks the hinted `get_symbol` tool.
+Original-ID freshness remains **79/85**. The Docs video route returned 404; the
+known official MCP guide returned all **64,179** characters. Complete retained
+tool replies are in [the byte/mode-verified archive](skill-stack-doctor/original-mcp-bridges-20261027.zip),
+not a claim that a truncated display was a complete substantive model read.
+
+Both old kegs and the two released Claude acquisition paths are independently
+absent; the original verified Brew Claude cache remains. Reported acquisition
+removal is **399,130,261 logical bytes**, not measured physical reclamation.
+Predecessor rollback was not executed and complete predecessor dependency trees
+were not preserved. Current verified native caches support reinstall; exact
+official predecessor reacquisition and actual acceptance remain conditional on a
+real regression. All eight outcomes and unqualified consumer/GUI/recovery duties
+stay open. Accepted tests, downloads and cleanup are not repeated.
+
 [Diff-cover 11.0.0](agents-installed-2026-09-30.json#native_20261027_Diff_cover110_complete_official_acceptance_and_CC_Switch_caller_closeout)
 now has independent equality for all 35 official non-RECORD files, the six-package
 native graph and all 516 recorded file hashes. Root read the complete original
 missing-line threshold refusal and covered-line acceptance without replaying them.
 Twelve frozen OSV queries have no matches, not a comprehensive security verdict.
-Final native upgrade-wide recovery and cleanup remain with the original writer.
+The new four-upgrade receipt closes the final native scope with explicit recovery limits.
 The linked CC Switch record corrects an inadvertent real-App launch; its GUI,
 startup store and credential boundaries remain unproved. The unchanged launch
 route is stopped, not accepted. All eight outcomes remain open.
