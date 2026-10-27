@@ -1,4 +1,283 @@
 {
+  "cc_switch_4021_native_gui_caller_error_closeout": {
+    "observed_at_utc": "2026-10-27T03:50:38.277691+00:00",
+    "scope": "Caller-error correction and reproducible public-source custody; not GUI, credential, store preservation or startup acceptance",
+    "predecessor": {
+      "commit": "b2a9a1c0286303a1776edf55afdacc54af9b450d",
+      "path": "provenance/capability-admission/management-comparison-20261022.json",
+      "pointer": "/cc_switch_4021_current_native_and_supported_launcher_observation"
+    },
+    "predecessor_task_report": {
+      "thread": "019f746f-26be-7f11-965a-4f75e4a8e257",
+      "operation": "cua.getApp('/Applications/CC Switch.app')",
+      "error": "Assumed app selection was inert; macOS getApp started the actual installed App in the background",
+      "observed_surface": "Original 4.0.21 update dialog",
+      "terminal_action": "ccApp.pressKey('super+q')",
+      "terminal_tool_result": "Computer Use server error -10005: App quit",
+      "evidence_boundary": "Original tool responses remain in the existing conversation. This continuation does not independently replay them or infer startup effects."
+    },
+    "current_native_check": {
+      "bundle_executable": "cc-switch",
+      "command": "pgrep -f '^/Applications/CC Switch.app/Contents/MacOS/'",
+      "matching_processes": 0,
+      "check_only": true
+    },
+    "unproved": [
+      "Actual startup reads/writes to existing stores",
+      "Any native credential lookup",
+      "Private-state preservation; no pre-start preimage exists",
+      "GUI/marketplace usefulness, client migration or rollback"
+    ],
+    "original_contract_text": "{\n  \"at_utc\": \"2026-10-27T03:25:52.379360+00:00\",\n  \"claim\": \"Qualify supported per-launch environment isolation before one original background CC Switch GUI and Skills/MCP catalog journey\",\n  \"owner\": \"Root existing comparison; installed Homebrew owner unchanged\",\n  \"target\": \"/Users/yheng/projects/personal-agent-skills/build/evidence/cc-switch4021-native-launcher-20261027\",\n  \"source_commit\": \"c4db63c60d2a1ddcb4bd9f81152b9c6126413659\",\n  \"preserve\": \"All native consumer configs, credentials, models, sessions, central library and user foreground\",\n  \"hard_failure\": \"Any unqualified real store/credential reader or foreground requirement stops startup; no patch, new controller or test cache reset\",\n  \"rollback\": \"If admitted, normally quit only exact owned pilot; preserve full public evidence and retire exact released stage\"\n}\n",
+    "source_custody": {
+      "owner": "Unmodified farion1231/cc-switch fixed official Git commit and complete blobs",
+      "commit": "c4db63c60d2a1ddcb4bd9f81152b9c6126413659",
+      "raw_url_prefix": "https://raw.githubusercontent.com/farion1231/cc-switch/c4db63c60d2a1ddcb4bd9f81152b9c6126413659/",
+      "all_eight_complete_remote_bodies_status": 200,
+      "selected_files": [
+        {
+          "path": "src/components/SubscriptionQuotaFooter.tsx",
+          "bytes": 12937,
+          "sha256": "fb06b6ee9749fcb700e52b8e3a029ec845712388f1bee8c7f53e796a54892ca4",
+          "git_blob": "4a87477d7ce9f3d254074d28c382dd40a781f345",
+          "complete_fixed_remote_body_equal": true
+        },
+        {
+          "path": "src/lib/api/subscription.ts",
+          "bytes": 1875,
+          "sha256": "8b44c90c111c9d28a9dc27f033b083e4921cd947638ae7ca84e93e0391457414",
+          "git_blob": "1d5adb5daeceb1a7efaa73eede96a7181f14faa6",
+          "complete_fixed_remote_body_equal": true
+        },
+        {
+          "path": "src/lib/query/subscription.ts",
+          "bytes": 11676,
+          "sha256": "7f6a1c2f8de4acfd1ef52c740f4bc5415ede449f20fa534567e09768fedd8692",
+          "git_blob": "1cf8de173d9ecf394a6e2df79a992ce081c71cea",
+          "complete_fixed_remote_body_equal": true
+        },
+        {
+          "path": "src-tauri/src/app_store.rs",
+          "bytes": 4253,
+          "sha256": "9e6424064410b3720a05bbd3c5aa8a97980810577181a05486f1413f2dbcfe6e",
+          "git_blob": "a1333c9004b13c4e3d48c69b11138711fa943c39",
+          "complete_fixed_remote_body_equal": true
+        },
+        {
+          "path": "src-tauri/src/config.rs",
+          "bytes": 38728,
+          "sha256": "1aee665255c30029528c3b38b1f241cd4bf0e06d766a5135c3c836ae4e878b61",
+          "git_blob": "d22dba46f40d7d22ec9b4ec100f8153714fe166f",
+          "complete_fixed_remote_body_equal": true
+        },
+        {
+          "path": "src-tauri/src/lib.rs",
+          "bytes": 119263,
+          "sha256": "bf33f7401f3f160db1b44251e5248d76f28ccb8eb9dedcaf87ec968e8b2a65ff",
+          "git_blob": "b00c97b0b174a2a283f2c70186d10662a4dbe819",
+          "complete_fixed_remote_body_equal": true
+        },
+        {
+          "path": "src-tauri/src/services/claude_account/mod.rs",
+          "bytes": 28969,
+          "sha256": "dc3e97e9e8b42501345982b77f1de7be830b31b733d57d13369d2a76a1a3d513",
+          "git_blob": "713bc15788460aca396898e994760b2b937bc472",
+          "complete_fixed_remote_body_equal": true
+        },
+        {
+          "path": "src-tauri/src/services/subscription.rs",
+          "bytes": 85008,
+          "sha256": "91e3e936e8f5d9f764a2015470ca19dc8b59af43225410c0b1bdc3c740d6be0b",
+          "git_blob": "f9bff79780ce6b4b128c8a62c2a60dc4403f52eb",
+          "complete_fixed_remote_body_equal": true
+        }
+      ],
+      "archive_sha256": "d069d93d2634ce7bd0ba35b5fefe9f4451b3508ed0fb366ded41b100fade4224",
+      "archive_bytes": 35729870,
+      "archive_entries": 1927,
+      "selected_files_equal_downloaded_archive": true,
+      "released_scope": "Reproducible full-repository download and eight temporary source copies; unique contract preserved above, actual caller evidence remains in the existing conversation. No private state is a cleanup input."
+    },
+    "source_observation": "Original app_store.rs independently loads persisted Tauri app_paths.json override; subscription.rs tries USER-qualified Keychain lookup then service-only fallback. A temporary HOME is not a proved credential/store isolation boundary. These source paths do not establish actual startup credential access.",
+    "decision": "Stop this unchanged GUI route. Keep Skills Manager and MCPorter/native services as operating owners. Reopen only for a materially changed supported safe store/credential/foreground and recovery boundary; do not relaunch, inspect private stores, alter permissions, invent rollback, or patch vendors.",
+    "cleanup": {
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/cc-switch4021-native-launcher-20261027",
+      "classification": "Root-owned reproducible public-source staging; not a user/Agent/runtime store",
+      "inventory": [
+        {
+          "path": "contract.json",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "bytes": 838,
+          "sha256": "a493bab7ae0b65e2715ec45b3049fe2db3093533343d3830e84a6f12c1c59472"
+        },
+        {
+          "path": "official-source.tar.gz",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "bytes": 35729870,
+          "sha256": "d069d93d2634ce7bd0ba35b5fefe9f4451b3508ed0fb366ded41b100fade4224"
+        },
+        {
+          "path": "source",
+          "type": "directory",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "source/src",
+          "type": "directory",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "source/src/components",
+          "type": "directory",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "source/src/components/SubscriptionQuotaFooter.tsx",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "bytes": 12937,
+          "sha256": "fb06b6ee9749fcb700e52b8e3a029ec845712388f1bee8c7f53e796a54892ca4"
+        },
+        {
+          "path": "source/src/lib",
+          "type": "directory",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "source/src/lib/api",
+          "type": "directory",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "source/src/lib/api/subscription.ts",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "bytes": 1875,
+          "sha256": "8b44c90c111c9d28a9dc27f033b083e4921cd947638ae7ca84e93e0391457414"
+        },
+        {
+          "path": "source/src/lib/query",
+          "type": "directory",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "source/src/lib/query/subscription.ts",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "bytes": 11676,
+          "sha256": "7f6a1c2f8de4acfd1ef52c740f4bc5415ede449f20fa534567e09768fedd8692"
+        },
+        {
+          "path": "source/src-tauri",
+          "type": "directory",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "source/src-tauri/src",
+          "type": "directory",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "source/src-tauri/src/app_store.rs",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "bytes": 4253,
+          "sha256": "9e6424064410b3720a05bbd3c5aa8a97980810577181a05486f1413f2dbcfe6e"
+        },
+        {
+          "path": "source/src-tauri/src/config.rs",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "bytes": 38728,
+          "sha256": "1aee665255c30029528c3b38b1f241cd4bf0e06d766a5135c3c836ae4e878b61"
+        },
+        {
+          "path": "source/src-tauri/src/lib.rs",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "bytes": 119263,
+          "sha256": "bf33f7401f3f160db1b44251e5248d76f28ccb8eb9dedcaf87ec968e8b2a65ff"
+        },
+        {
+          "path": "source/src-tauri/src/services",
+          "type": "directory",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "source/src-tauri/src/services/claude_account",
+          "type": "directory",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "source/src-tauri/src/services/claude_account/mod.rs",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "bytes": 28969,
+          "sha256": "dc3e97e9e8b42501345982b77f1de7be830b31b733d57d13369d2a76a1a3d513"
+        },
+        {
+          "path": "source/src-tauri/src/services/subscription.rs",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "bytes": 85008,
+          "sha256": "91e3e936e8f5d9f764a2015470ca19dc8b59af43225410c0b1bdc3c740d6be0b"
+        }
+      ],
+      "holders_check": "Original lsof +D returned 1, no holder; no shared service stopped",
+      "state": "accepted: exact stage absent, complete fixed official source and unique contract custody retained",
+      "retired_files": 10,
+      "retired_descendant_directories": 10,
+      "retired_root_directories": 1,
+      "retired_logical_bytes": 36033417,
+      "physical_reclamation_not_measured": true,
+      "preserved_sibling_entries": 2,
+      "sibling_metadata_equal": true,
+      "absence_verified_at_utc": "2026-10-27T03:51:25.236001+00:00"
+    },
+    "whole_goal_complete": false
+  },
   "Magpie1549_native_boundary_ref": {
     "path": "provenance/agents-installed-2026-09-30.json",
     "pointer": "/native_20261026_Magpie1549_changed_native_startup_and_protected_session_boundary",

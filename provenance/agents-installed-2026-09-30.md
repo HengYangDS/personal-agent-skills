@@ -27,6 +27,16 @@ is deleted.
 
 ### Accepted slices and remaining limits
 
+[Diff-cover 11.0.0](agents-installed-2026-09-30.json#native_20261027_Diff_cover110_complete_official_acceptance_and_CC_Switch_caller_closeout)
+now has independent equality for all 35 official non-RECORD files, the six-package
+native graph and all 516 recorded file hashes. Root read the complete original
+missing-line threshold refusal and covered-line acceptance without replaying them.
+Twelve frozen OSV queries have no matches, not a comprehensive security verdict.
+Final native upgrade-wide recovery and cleanup remain with the original writer.
+The linked CC Switch record corrects an inadvertent real-App launch; its GUI,
+startup store and credential boundaries remain unproved. The unchanged launch
+route is stopped, not accepted. All eight outcomes remain open.
+
 [The original RepoWise 85-page batch](agents-installed-2026-09-30.json#native_20261027_RepoWise_original85_terminal_and_native_batch_strategy)
 ended at its hard deadline with **zero new bodies**, according to its sole writer.
 The reported native mechanism saves bodies only after the full generation batch.
