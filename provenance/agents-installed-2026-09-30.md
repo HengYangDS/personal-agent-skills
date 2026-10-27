@@ -115,6 +115,16 @@ The production `manage-skills` source remains **v1.43.0**: the new complete
 publisher body differs by one paragraph and its replacement has not been applied.
 No source overwrite, forced recovery or deployment mutation was concealed.
 
+The [exact qualification-stage closeout](capability-admission/manager1431-native-20261027-closeout.json)
+now verifies the signed source commit and every changed remote blob, including all
+**68** complete archived public originals. The exact **79-file / 30-directory**
+fixture is absent after no-follow identity, preservation and holder checks.
+Six generated native-state files were checked by metadata only; no private contents
+were read, exported or hashed. The first nanosecond-serialization guard refusal
+was before deletion and remains recorded; decimal-string metadata repaired the
+caller without weakening the guard. This closes the prior fixture, not the
+pending production source replacement or warm-Agent acceptance.
+
 Archify's current global directory is a physical copy, not the earlier central
 symlink. All **203** central files match the fixed official **3.2.0** Git blobs
 and modes; all **202** global files match the complete native npm pack output.

@@ -1,0 +1,139 @@
+{
+  "at_utc": "2026-10-27T08:00:45.163540+00:00",
+  "scope": "Close prior original Manager1.43.1 and Archify no-model qualification staging after signed complete remote custody; not production Skill update",
+  "source_commit": "4f69107a541b9667f144e84f340f11489f9b7dee",
+  "remote_verification": {
+    "signature_verified": true,
+    "remote_main_equal": true,
+    "complete_leaf_entries": 5259,
+    "all_local_remote_modes_types_blobs_equal": true,
+    "all5_changed_blobs_full_bytes_equal": true,
+    "archive_sha256": "0f66de2d29a6aca3566c8877cc110c5119774eaff32298b72d520b52583f6dcd"
+  },
+  "originals": {
+    "path": "/Users/yheng/projects/personal-agent-skills/provenance/capability-admission/manager1431-archify-native-20261027-public-results.tar.gz",
+    "public_members": 68,
+    "all_live_public_original_bytes_modes_match": true,
+    "archive_unchanged": true
+  },
+  "retired_root": "/Users/yheng/projects/personal-agent-skills/build/evidence/manager1431-native-local-source-20261027",
+  "retired_files": 79,
+  "retired_directories_including_root": 30,
+  "retired_logical_bytes": 4680356,
+  "physical_reclamation_measured": false,
+  "root_absent": true,
+  "no_holders": true,
+  "private_state_policy": "6 generated native fixture files checked only by type/inode/owner/mode/size/mtime; contents not read, exported or hashed",
+  "non_archive_disposable_paths": {
+    "library/skills/.skills-manager/scenarios/d4548244-d018-4b8e-8f3e-416ac0076d2f.json": {
+      "type": "file",
+      "inode": 4071545237,
+      "uid": 501,
+      "gid": 20,
+      "mode": 420,
+      "bytes": 184,
+      "class": "generated-native-state",
+      "mtime_ns": "1793087065186541975"
+    },
+    "library/skills/.skills-manager/schema.json": {
+      "type": "file",
+      "inode": 4071545236,
+      "uid": 501,
+      "gid": 20,
+      "mode": 420,
+      "bytes": 90,
+      "class": "generated-native-state",
+      "mtime_ns": "1793087065178176702"
+    },
+    "native-home/.skills-manager/external/skills-6c92cc4424/.secret.key": {
+      "type": "file",
+      "inode": 4071542859,
+      "uid": 501,
+      "gid": 20,
+      "mode": 384,
+      "bytes": 32,
+      "class": "generated-native-state",
+      "mtime_ns": "1793086920076840479"
+    },
+    "native-home/.skills-manager/external/skills-6c92cc4424/.skills-manager.lock": {
+      "type": "file",
+      "inode": 4071542865,
+      "uid": 501,
+      "gid": 20,
+      "mode": 420,
+      "bytes": 103,
+      "class": "generated-native-state",
+      "mtime_ns": "1793087065217996560"
+    },
+    "native-home/.skills-manager/external/skills-6c92cc4424/skills-manager.db": {
+      "type": "file",
+      "inode": 4071542855,
+      "uid": 501,
+      "gid": 20,
+      "mode": 420,
+      "bytes": 147456,
+      "class": "generated-native-state",
+      "mtime_ns": "1793087065218463228"
+    },
+    "native-home/Library/Application Support/skills-manager/library.lock": {
+      "type": "file",
+      "inode": 4071542848,
+      "uid": 501,
+      "gid": 20,
+      "mode": 420,
+      "bytes": 0,
+      "class": "generated-native-state",
+      "mtime_ns": "1793086920068633166"
+    },
+    "npm-public-cache/_cacache/CACHEDIR.TAG": {
+      "type": "file",
+      "inode": 4071566752,
+      "uid": 501,
+      "gid": 20,
+      "mode": 420,
+      "bytes": 180,
+      "sha256": "cb36ce48ef59c0894428c2926d6b77ebde06d58c0015bd788894eb216411ffb6",
+      "class": "derived-public-npm-cache"
+    },
+    "npm-public-cache/_cacache/content-v2/sha512/9b/7f/4615f8659e25f3d0d832d806094c2495dcdc6fea562afafd6ef5e88b1c5b0f039d1ace11bd4f3e1e2299f6b8626010b9bb09d5ee33971ddc124846adfe92": {
+      "type": "file",
+      "inode": 4071566754,
+      "uid": 501,
+      "gid": 20,
+      "mode": 420,
+      "bytes": 4370812,
+      "sha256": "0081ae1026d42fd41e38010356f3beac42f9bbb782e00d4fab42f13e6535d736",
+      "class": "derived-public-npm-cache"
+    },
+    "npm-public-cache/_cacache/index-v5/b8/9b/914009bef4853cd0abae3aae18098677208f63510baaa00d1611ffa31f21": {
+      "type": "file",
+      "inode": 4071566842,
+      "uid": 501,
+      "gid": 20,
+      "mode": 420,
+      "bytes": 289,
+      "sha256": "69f0279ffa2fee705788332a8587f52d852292e929dba172ea6c520e439929f0",
+      "class": "derived-public-npm-cache"
+    },
+    "npm-public-cache/_logs/2026-10-27T07_49_02_175Z-debug-0.log": {
+      "type": "file",
+      "inode": 4071566716,
+      "uid": 501,
+      "gid": 20,
+      "mode": 420,
+      "bytes": 1290,
+      "sha256": "ac47660ae97b324f3d5da7dbd78f13eae9d6d5bf7e82810d39f7f767fa07c9fd",
+      "class": "derived-public-npm-cache"
+    }
+  },
+  "directory_guard_policy": "no-follow exact identity/owner/mode plus empty rmdir; child-derived size/mtime excluded",
+  "first_prewrite_refusal": {
+    "failed_path": "library/skills/.skills-manager/scenarios/d4548244-d018-4b8e-8f3e-416ac0076d2f.json",
+    "mutation_before_failure": false,
+    "cause": "Python nanosecond integers lost precision through JSON.parse/JSON.stringify in the JavaScript orchestration",
+    "qualification": "All6 current original-native mtime integers produce the same IEEE754 value as the first transported observations; no exact first integer is recovered or assumed",
+    "correction": "Fresh complete preflight keeps nanosecond metadata as decimal strings; unchanged full public bytes and all exact native object identity/owner/mode/size guards retained"
+  },
+  "remaining_source_update": "manage-skills v1.43.0 retained; explicit original overwrite decision requested",
+  "whole_goal_complete": false
+}
