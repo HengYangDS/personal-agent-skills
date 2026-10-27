@@ -105,6 +105,24 @@ currency. Complete public originals were signed and fully read back remotely
 before the exact nineteen-file Root stage was retired. Foreign originals remain
 unchanged; no cleanup or empty preview was repeated.
 
+[Manager native activation and source regression](agents-installed-2026-09-30.json#native_20261027_Manager1431_actual_startup_local_source_lifecycle_and_Archify_primary_identity)
+now qualify the actual **1.43.1** App, native-published CLI and restored Dashboard.
+The original local-source journey correctly reports `up_to_date`,
+`update_available` and `source_missing`, reads both complete original bodies,
+then performs same-ID update, rollback, forward restoration and exact-ID refusal
+after native removal. This is a no-model fixture, not warm-Agent adoption.
+The production `manage-skills` source remains **v1.43.0**: the new complete
+publisher body differs by one paragraph and its replacement has not been applied.
+No source overwrite, forced recovery or deployment mutation was concealed.
+
+Archify's current global directory is a physical copy, not the earlier central
+symlink. All **203** central files match the fixed official **3.2.0** Git blobs
+and modes; all **202** global files match the complete native npm pack output.
+Only `package-lock.json` is omitted by that original packaging operation. Missing
+repository metadata does not negate this content proof. The complete copy and
+command are retained; conversion actor/time and future automatic refresh remain
+unproved. No registry homonym or unnecessary reinstall is introduced.
+
 [The frozen Toolport GUI trial](agents-installed-2026-09-30.json#native_20261027_original_Toolport_GUI_and_UV_cache_qualification_and_exact_closeout)
 passed official-payload signature and notarization checks, but its hidden-window
 native read timed out. No GUI/catalog navigation or human argument approval

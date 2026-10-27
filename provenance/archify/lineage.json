@@ -230,5 +230,31 @@
     "evidence": "stable-3.2.0-live-20261020.zip",
     "sole_progress_receipt": "../agents-installed-2026-09-30.json#native_20261020_Archify_320_official_live_same_ID_acceptance",
     "whole_workstation_goal_complete": false
+  },
+  "current_global_projection_20261027": {
+    "at_utc": "2026-10-27T07:52:58.965863+00:00",
+    "official_publisher": "https://github.com/tt-a1i/archify",
+    "official_commit": "208acba8d412335185b2056fedf54b3405df43fb",
+    "selected_tag": "v3.2.0",
+    "central_complete_primary_blob_mode_matches": 203,
+    "observed_global_copy": "/opt/homebrew/lib/node_modules/archify",
+    "global_copy_is_symlink": false,
+    "global_files_match_primary_bytes_modes": 202,
+    "native_npm_pack_dry_run202_names_equal_global_copy": true,
+    "native_npm_version": "12.2.1",
+    "only_primary_file_absent_from_native_pack": "package-lock.json",
+    "native_pack_no_tar_file_created": true,
+    "global_command_literal": "../lib/node_modules/archify/bin/archify.mjs",
+    "global_command_resolves_to": "/opt/homebrew/lib/node_modules/archify/bin/archify.mjs",
+    "current_package_version": "3.2.0",
+    "package_has_publisher_repository_metadata": false,
+    "global_lock_receipt_exists": false,
+    "source_identity": "Confirmed by all203 central Git blobs/modes and202 global full bytes/modes, not by name or missing repository field.",
+    "global_install_actor_and_conversion_time": "unproved; current copy is not the historical central-directory symlink",
+    "decision": "Preserve the complete official3.2.0 global copy and command; no content defect justifies reinstall or a registry homonym. Requalify/refresh the global runtime through its actual native installation owner when selected source changes; a Manager source update alone is not global-copy refresh.",
+    "no_current_runtime_or_code_mutation": true,
+    "latest_stable_scope": "Frozen selected3.2.0 source identity, not a new latest-publisher release scan or warm task.",
+    "historical_predecessor": "34df5f32a7678c22ad3eb8b68416748272799b26:provenance/archify/lineage.json#/stable_upgrade_2026_10_20/runtime_owner",
+    "public_evidence": "provenance/capability-admission/manager1431-archify-native-20261027-public-results.tar.gz"
   }
 }
