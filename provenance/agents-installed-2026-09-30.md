@@ -55,7 +55,8 @@ errors and independent review remain in 88 complete public originals, alongside
 the full 14,141-object historical runtime. Generated HOME/profile values are
 not archived. Four earlier failed observers lost their random copied-profile
 paths: exact ownership/absence is **unproved**, so no name-based deletion occurs.
-The current temporary stage retires only after signed receipt readback.
+The exact 116-object temporary stage is now absent after signed source
+`8df2fc9` and complete remote receipt/custody-binding readback; siblings remain.
 The native Codex feed is up to date; no App update or restart was performed.
 
 [The original OMH organization and gh maintenance batch](agents-installed-2026-09-30.json#native_20261027_OMH_native_tags_and_GH21033_exact_closeout)
