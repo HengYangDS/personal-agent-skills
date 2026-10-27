@@ -24,7 +24,8 @@ current facts. Twelve complete public custody members retain the source
 preimages, native recovery/publication, original reads and Root results. Native
 history and private-conversation preservation remain writer-qualified, not
 Root private-preimage reconstruction. The foreign stage and released sidecars
-are absent; Root's temporary copy is released after complete remote custody.
+are absent. Complete signed remote tree and four-body custody precede exact
+Root twelve-file scratch retirement; its parent and all siblings remain.
 Full-corpus freshness, vector/memory recovery, automatic import prevention,
 unmediated restore and all eight inherited outcomes remain open. Do not repeat
 this closed source operation or reinstall the already-current OrbStack/Setapp.
