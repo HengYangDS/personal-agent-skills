@@ -82,6 +82,15 @@ qualified limits and custody remain in the receipts and immutable predecessor:
   warm model-use limits remain; current manifests do not prove past preservation.
   All 37 complete public originals/inputs/Root projections are retained, without
   private-store metadata, another installation owner or a Root temporary directory.
+- [Original OpenAI App installed-source acceptance](capability-admission/native-approved-supply-20261027.json#chatgpt_app_20261028):
+  all 5,089 objects in `/Applications/ChatGPT.app` match complete native candidate
+  bytes/modes/links and current native owners; deep signature and notarization pass.
+  Its actual identity is `com.openai.codex`, version 26.1023.50603/build 22391.
+  Five released targets are absent. Grype finds no pairs among eighteen discovered
+  components in either version; this is not complete dependency or security coverage.
+  The archive retains 54 complete public members and the initial staging-signature
+  failure, excluding private stores, App/window bodies and their hashes. Root performs
+  no quit/reopen. Original running-App/thread and full rollback remain unproved.
 
 ### Unproved scope and next actions
 
@@ -117,9 +126,11 @@ Facts and all subsequent historical outcome sections are unchanged. This forward
 compaction creates no parallel ledger, rewrites no historical Git object and changes no
 publisher Skill, native selection, model, credential, session or evidence owner.
 
-The immediate prior batch completed native Cua execution/single-owner retirement and original
-GLab access. This batch independently qualifies newly delivered OMP/Vim current installed
-bytes, official OMP asset identity and exact released-state absence, not a whole-goal completion. The next strategy is to
+The immediate prior batch qualified original OMP/Vim source and exact released state.
+This batch independently qualifies the newly installed full OpenAI App payload, signer
+and five released targets, without claiming original running-thread recovery. Actions
+6 and 7 retain their complete predecessors at signed `669a955`; all other actions and
+historical sections are unchanged. The next strategy is to
 consume changed source/consumer results at their existing owners and close their exact
 acceptance, rather than replay successful reads, unresolved GUI routes or bulk indexing.
 Review after about sixty active minutes and before closeout; no scheduler or catch-all sweep.
