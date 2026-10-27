@@ -15,6 +15,17 @@ local/remote closeout remain separate gates.
 
 ### Latest qualified changes
 
+[The two native ETHOS supply retirements](capability-admission/ethos-runtime-supply-retirement-native-20261028.json)
+now have independent Root acceptance: 48 plus 37 exact old installation paths
+are absent; all 33 families and 66 complete current/rollback selector states
+match their preimages, and six referenced runtimes plus the original executable
+remain. The retired logical size is 50,559,985,843 bytes; physical APFS
+reclamation is unmeasured. Nine complete native originals are retained in the
+receipt-bound archive. Historical source/index/refs/lease fields agree between
+owner records, not a new independent full preimage comparison. No source, Lease,
+Runner, VM, credentials, user session or foreign evidence was changed; ETHOS
+adopter and all eight outcome groups remain open. No retirement replay follows.
+
 [The complete official Hallmark update](skill-stack-doctor/hallmark-official-update-20261028.json)
 now reaches the same ID and six selected consumers: 182 files and 50 themes,
 with four additions, six changes and no removals. The full entry and license

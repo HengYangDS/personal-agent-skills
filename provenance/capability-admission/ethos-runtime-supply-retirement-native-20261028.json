@@ -1,0 +1,99 @@
+{
+  "observed_at_utc": "2026-10-27T16:55:55.695614+00:00",
+  "scope": "Independent read-only acceptance of two already-applied native ETHOS installation retirement plans; no deletion replay or source/lane/service mutation",
+  "source_owner": {
+    "thread": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+    "evidence_parent": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/runtime-binding-20261027",
+    "native_command": "hook retire-supply",
+    "acceptance_consumer": "019f73f9-9810-7360-ae11-9a4068acf718"
+  },
+  "root_predecessor": "78dcbd298ca6ede084c1194d9bef8a3f1601c148",
+  "checks": {
+    "native_both_pass_no_gaps": true,
+    "exact_disjoint_48_plus_37_sets": true,
+    "previous_recent_kept_set_equals_second_retired_set": true,
+    "both_native_plan_digests_bound": true,
+    "second_apply_full_digest_matches_owner_acceptance": true,
+    "all_85_exact_paths_currently_absent": true,
+    "all_33_families_66_selector_states_match_complete_preimages": true,
+    "all_6_selected_runtime_targets_remain": true,
+    "original_entrypoint_executable_and_full_digest_match": true,
+    "historical_source_scalar_fields_match_between_records": true,
+    "historical_second_batch_lease_fields_match_between_records": true,
+    "all_9_complete_original_bytes_and_archive_modes_match": true
+  },
+  "retired_count": 85,
+  "logical_bytes_retired": 50559985843,
+  "physical_space_reclaimed": "Not measured; APFS sharing, clones and snapshots may differ",
+  "selector_state_count": 66,
+  "selected_runtime_count": 6,
+  "original_custody": {
+    "archive": "provenance/capability-admission/ethos-runtime-supply-retirement-native-20261028-public-originals.tar.gz",
+    "sha256": "bb754dfe61810e1fc62ce1662ae16861bddf15d9ae84767175ff033e375e916e",
+    "members": [
+      {
+        "name": "runtime-supply-retirement-before-20261028.json",
+        "bytes": 19368,
+        "mode": "0o644",
+        "sha256": "e3cd2dea83ea0601fa7bdbe5e647a2f5c3d2f70fbd2b0e1e6a23ee78962577ab"
+      },
+      {
+        "name": "runtime-supply-retirement-repreview-20261028.json",
+        "bytes": 16143,
+        "mode": "0o644",
+        "sha256": "423e9fe8344c9853af84227dd7c4fb1db1dc81f29f000f21a68c2dcaaaa4935a"
+      },
+      {
+        "name": "runtime-supply-retirement-apply-20261028.json",
+        "bytes": 20059,
+        "mode": "0o644",
+        "sha256": "bbf1b6db2b30755deb6e2dea0ea6a0968c7a6a31e5142e1529243a9a4691fd3d"
+      },
+      {
+        "name": "runtime-supply-retirement-acceptance-20261028.json",
+        "bytes": 10739,
+        "mode": "0o644",
+        "sha256": "e442088a5bab4accde6cbc4bb6104bbcd52d677247d0e54effcd47819167f1fa"
+      },
+      {
+        "name": "runtime-supply-recent-terminal-before-20261028.json",
+        "bytes": 28519,
+        "mode": "0o644",
+        "sha256": "fa34d24c9e65527773578d8625f1149cbff7c8e3a69dc0857f93766cb9257d8f"
+      },
+      {
+        "name": "runtime-supply-recent-terminal-preview-20261028.json",
+        "bytes": 8098,
+        "mode": "0o644",
+        "sha256": "57e41c43cdff0003aeb9122dd80109963e9166a4e3f0d819b16fc771703e64b9"
+      },
+      {
+        "name": "runtime-supply-recent-terminal-repreview-20261028.json",
+        "bytes": 8098,
+        "mode": "0o644",
+        "sha256": "57e41c43cdff0003aeb9122dd80109963e9166a4e3f0d819b16fc771703e64b9"
+      },
+      {
+        "name": "runtime-supply-recent-terminal-apply-20261028.json",
+        "bytes": 11057,
+        "mode": "0o644",
+        "sha256": "989a93a7436902cd07a89101fd61b6ddf4e3bb0df379331bf0f3542fb1913994"
+      },
+      {
+        "name": "runtime-supply-recent-terminal-acceptance-20261028.json",
+        "bytes": 13053,
+        "mode": "0o644",
+        "sha256": "c3e65e8a75e9dfd5a58d501d91c10964eaff6d7aeaf7e0a4061e26632b08e1f1"
+      }
+    ],
+    "consumer": "Existing Skills/MCP supply and closeout acceptance",
+    "exit_condition": "Retain complete native plan/preimage/results until accepted successor custody preserves this exact scope; foreign evidence parent is not released by this receipt"
+  },
+  "limits": [
+    "Live selected references, targets and entrypoint are independently read; this does not execute every runtime or prove warm Agent use.",
+    "Historical source/index/refs digests and lease fields are compared between original owner records, not independently recreated full preimage bytes. Later legitimate owner changes are not preservation failures.",
+    "No source, Git refs/index, Lease, credentials, Runner, VM, user sessions or foreign evidence were modified.",
+    "All eight workstation Skills/MCP outcomes remain open. This bounded supply retirement is not ETHOS/adopter or whole-goal completion."
+  ],
+  "retrospective": "Accept changed native results once, preserve complete compact originals, and stop unchanged retirement replay. Toolport remains retired; only exact unmet consumer requirements can reopen a manager pilot."
+}
