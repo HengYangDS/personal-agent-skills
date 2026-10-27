@@ -15,6 +15,17 @@ local/remote closeout remain separate gates.
 
 ### Latest qualified changes
 
+[The current Manager Hindsight detail](agents-installed-2026-09-30.json#native_20261027_Manager1431_Hindsight_rendered_detail_and_exact_recovery)
+now renders all 27 source headings and the complete final paragraph in the original
+1.43.1 App, without the missing-content warning. The native command palette opens
+the exact package; Dashboard and empty search are restored. Root first repeated a
+compound-card mistake and unintentionally withdrew Claude's selection, then restored
+that same ID through the original CLI. All 272 complete native rows and 584 choices
+match the retained post-upgrade original; all fifteen Hindsight targets match the
+82,447-byte installed publisher source. This is GUI and filesystem acceptance, not
+warm Claude re-discovery or deliberate withdrawal/refusal qualification. The already
+accepted official manage-skills1.43.1 source is unchanged; no overwrite was repeated.
+
 [The original warm manage-skills task](manage-skills/native-warm1431-public-20261027.json)
 now qualifies one actual Hermes read/use: the complete 18,351-byte official 1.43.1
 body equals the central, Codex and Hermes sources, and the full answer correctly
