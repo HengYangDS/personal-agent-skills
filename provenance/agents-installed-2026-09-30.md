@@ -15,6 +15,19 @@ local/remote closeout remain separate gates.
 
 ### Latest qualified changes
 
+[Toolport retirement](agents-installed-2026-09-30.json#native_20261027_Toolport_retirement_and_exact_generated_state_cleanup)
+is now implemented on the user's instruction. Its documented connected-runtime
+controls did not demonstrate a necessary incremental benefit over the current
+complete architecture. No Toolport App, Homebrew/PATH entry, matching executable
+or named MCPorter view is found in the inspected native inventories. The exact
+released Cache/WebKit roots are absent after metadata-only holder checks,
+17 file removals and 24 native empty-directory removals; all 198 neighboring
+entry identities/modes and both parent identities/modes are preserved.
+Three exact trial stages remain absent. Complete public historical evidence
+is retained; generated private contents were not read, hashed or archived,
+and Keychain was not touched. No Toolport trial or installation remains pending.
+Unified GUI/catalog and all eight outcomes remain open.
+
 [The original Codex MCP control check](agents-installed-2026-09-30.json#native_20261027_original_Codex_MCP_control_and_operational_guidance_alignment)
 finds that the installed 0.164.0 CLI's default control socket is absent. The
 Desktop server's inspected Unix descriptors do not supply a named listener;
@@ -28,8 +41,8 @@ existing necessity-first decision rather than directing another Toolport trial.
 [The management-necessity reassessment](agents-installed-2026-09-30.json#native_20261027_management_necessity_reassessment_and_temporary_GUI_closeout)
 retains Skills Manager and the current native MCP owners. CC Switch and Magpie
 both manage Skills/MCP configuration; neither is merely a model switcher.
-No additional Toolport runtime is admitted without a demonstrated requirement
-that the existing complete architecture cannot meet. Marketplace discovery
+Toolport is now retired; a new demonstrated requirement would be needed to
+reconsider it. Marketplace discovery
 does not itself require another permanent gateway. Unified GUI/catalog,
 actual-consumer permission and recovery acceptance remain open.
 
@@ -1855,8 +1868,8 @@ ToolHive stays retired. The earlier comparison selected ContextForge 1.1.0
 and Obot 0.27.0, replacing MCPHub without transferring production ownership.
 That selection is superseded by [current choices](#current-choices-and-reasons):
 Magpie remains a named consolidated alternative, but no extra manager is
-admitted without a demonstrated unmet requirement. Toolport has no default
-production-introduction priority, and ContextForge is no ready backup
+admitted without a demonstrated unmet requirement. Toolport is retired from
+the current plan, and ContextForge is no ready backup
 after actual descriptor/recovery failures. Obot remains an unexecuted shared-service
 alternative. The complete predecessors remain at signed `60803d28` and
 `a16b98e5`, this section. ContextForge's original wheel/SDK complete reads,
@@ -3799,8 +3812,9 @@ then compare actual use, permission/refusal, recovery and total upkeep.
 CC Switch and Magpie both provide Skills/MCP configuration management, with
 additional model-routing responsibilities. Avoid overlapping writers, not
 every additional application. Magpie remains a named consolidated alternative,
-not ready failover. Toolport's runtime safety features are relevant only to a
-demonstrated unmet runtime need. Preserve all eight outcome groups, including
+not ready failover. Toolport is retired, with no pending GUI or installation;
+its documented runtime controls did not establish necessary host benefit.
+Preserve all eight outcome groups, including
 the still-unqualified unified GUI/catalog and actual-consumer lifecycle.
 
 The [current comparison receipt](capability-admission/management-comparison-20261022.json#management_necessity_20261027)
@@ -3809,15 +3823,15 @@ foreground trial. Complete preceding choices remain at signed `52ee008e`,
 this section and the receipt's `selections`/`next_action`; versioned observations
 below remain historical evidence, not current release or takeover acceptance.
 
-| Role                                       | Choice                                                                                                                                                                                                     | Decision and remaining acceptance                                                                                                                                                                                                          |
-| ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Skills operating primary                   | [Skills Manager](https://github.com/xingkongliang/skills-manager)                                                                                                                                          | Preserve complete sources, IDs, physical library and selected consumers; remaining warm-client and recovery duties stay open.                                                                                                              |
-| Existing configuration alternative         | [CC Switch 4.0.21](https://github.com/farion1231/cc-switch/releases/tag/v4.0.21)                                                                                                                           | Real Skills/MCP configuration and model-routing manager; supported-client coverage, existing-store backup/return and actual GUI still require separate acceptance. No parallel Skills writer.                                              |
-| Consolidated alternative; no takeover      | [Magpie](https://github.com/yetone/magpie)                                                                                                                                                                 | Model gateway plus Library; the accepted historical fixture does not establish safe live migration. GitHub latest is not the product Stable feed. Preserve existing model/session owners.                                                  |
-| MCP operating owners                       | Original MCPorter and service/client owners                                                                                                                                                                | Retain current execution; this does not fulfill the unified GUI/catalog requirement or prove every native client's consent policy.                                                                                                         |
-| Optional runtime alternative; not required | [Toolport 2.3.1](https://github.com/btsouth/toolport/releases/tag/v2.3.1)                                                                                                                                  | Public retained-state/quarantine cases pass; the foreground GUI trial does not qualify catalog/approval. Do not repeat it or install without a demonstrated unmet runtime requirement.                                                     |
-| Demoted alternative                        | [ContextForge 1.1.0](https://github.com/IBM/mcp-context-forge/releases/tag/v1.1.0)                                                                                                                         | Preserve complete actual descriptor/recovery failures and accepted catalog scope; not ready backup.                                                                                                                                        |
-| Other reviewed alternatives                | [MCPHub](https://github.com/samanhappy/mcphub), [ToolHive](https://github.com/stacklok/toolhive), [SkillKit](https://github.com/rohitg00/skillkit), [MCP Router](https://github.com/mcp-router/mcp-router) | Shared-service/container requirements can justify the first two; ToolHive stays deliberately retired. SkillKit does not justify a second Skills owner; MCP Router is currently archived. Community activity is not reliability acceptance. |
+| Role                                  | Choice                                                                                                                                                                                                     | Decision and remaining acceptance                                                                                                                                                                                                          |
+| ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Skills operating primary              | [Skills Manager](https://github.com/xingkongliang/skills-manager)                                                                                                                                          | Preserve complete sources, IDs, physical library and selected consumers; remaining warm-client and recovery duties stay open.                                                                                                              |
+| Existing configuration alternative    | [CC Switch 4.0.21](https://github.com/farion1231/cc-switch/releases/tag/v4.0.21)                                                                                                                           | Real Skills/MCP configuration and model-routing manager; supported-client coverage, existing-store backup/return and actual GUI still require separate acceptance. No parallel Skills writer.                                              |
+| Consolidated alternative; no takeover | [Magpie](https://github.com/yetone/magpie)                                                                                                                                                                 | Model gateway plus Library; the accepted historical fixture does not establish safe live migration. GitHub latest is not the product Stable feed. Preserve existing model/session owners.                                                  |
+| MCP operating owners                  | Original MCPorter and service/client owners                                                                                                                                                                | Retain current execution; this does not fulfill the unified GUI/catalog requirement or prove every native client's consent policy.                                                                                                         |
+| Retired runtime candidate             | [Toolport 2.3.1](https://github.com/btsouth/toolport/releases/tag/v2.3.1)                                                                                                                                  | Necessary incremental host benefit was not demonstrated. Exact trial/cache/WebKit state is retired; public originals remain. No GUI/install pending; unproved capabilities are not accepted.                                               |
+| Demoted alternative                   | [ContextForge 1.1.0](https://github.com/IBM/mcp-context-forge/releases/tag/v1.1.0)                                                                                                                         | Preserve complete actual descriptor/recovery failures and accepted catalog scope; not ready backup.                                                                                                                                        |
+| Other reviewed alternatives           | [MCPHub](https://github.com/samanhappy/mcphub), [ToolHive](https://github.com/stacklok/toolhive), [SkillKit](https://github.com/rohitg00/skillkit), [MCP Router](https://github.com/mcp-router/mcp-router) | Shared-service/container requirements can justify the first two; ToolHive stays deliberately retired. SkillKit does not justify a second Skills owner; MCP Router is currently archived. Community activity is not reliability acceptance. |
 
 Magpie is a genuine complete Skills/MCP configuration contender, not merely a
 model gateway. Original Git/local sources retain the entire package; update
@@ -3950,9 +3964,10 @@ trial import or resync touch the existing library or Agent directories.
 
 Three responsibilities must be compared independently: complete Skills source
 and selection ownership, MCP configuration projection, and connected runtime
-governance. CC Switch plus Toolport is therefore a genuine combined candidate;
-keeping Manager for Skills and using CC Switch only for supported MCP
-configuration is another. Neither has passed the combined transaction. A
+governance. The earlier comparison considered CC Switch plus Toolport as a
+combined candidate; Toolport is now retired for unproved necessary host benefit.
+Keeping Manager for Skills and using CC Switch only for supported MCP
+configuration remains an alternative, not an accepted combined transaction. A
 gateway does not inherently replace a configuration GUI, and a configuration
 GUI does not inherently enforce connected calls. Avoid overlapping writers,
 not every additional application. The fixed-source paths and full-byte blob
@@ -3968,9 +3983,10 @@ state, update/recovery, licensing and paid limits before total operator burden.
 No invented weighted score or installation advantage replaces these checks.
 
 Keeping Skills Manager preserves its accepted source/selection owner while
-Magpie's safe consolidated migration is qualified. Add a separate MCP gateway
-only for a demonstrated runtime need: Toolport's original stdio evidence is
-relevant, not a measured cost advantage or configuration-manager replacement.
+Magpie's safe consolidated migration remains unqualified. A separate MCP gateway
+requires a demonstrated runtime need. Toolport's historical stdio evidence is
+retained, not a current installation priority, measured cost advantage or
+configuration-manager replacement.
 ContextForge offers HTTP/RBAC without mandatory Kubernetes, but its actual
 recovery failures prevent ready-backup status. Obot remains a source-qualified
 shared-service alternative, not a losing unexecuted runtime test. Resource use,
@@ -4087,10 +4103,10 @@ of exhaustive tracker coverage. Follow a material native remedy rather than
 repeat the fixture or create a wrapper. Full public feedback and source
 identities stay in the existing comparison's `upstream_feedback` receipt.
 
-Toolport remains a separate connected-runtime candidate if the actual workload
-needs it. Keep its accepted descriptor/env/protocol/Claude cases closed and
-reopen GUI/client/version operations only when their supported isolation or
-execution prerequisite changes. ContextForge's two actual descriptor/recovery
+Toolport is retired from the current plan, not waiting for a GUI/client/version
+trial. Preserve its accepted descriptor/env/protocol/Claude evidence and all
+unproved limits. Reconsideration requires a new demonstrated unmet requirement;
+an available installer or quiet window alone is insufficient. ContextForge's two actual descriptor/recovery
 failures are closed; a relevant official change is the next prerequisite.
 CC Switch remains a fair supported-subset/combined alternative, not dismissed
 or silently made to win by deleting retained selections. Source-only support
