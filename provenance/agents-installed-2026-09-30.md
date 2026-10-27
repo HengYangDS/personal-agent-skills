@@ -41,8 +41,12 @@ complete public original, verified both full output-body digests, string/structu
 MCP result equality, the current complete Skill bytes, unchanged installed source
 and exact scratch absence. Actual private-session/GUI/source-page parity remains
 native-owner-qualified. Compression copies are not extra executions or history
-restoration. Do not repeat these accepted reads; six original IDs, 14 retired-body
-obligations and **79/85** original-page freshness remain open.
+restoration. Do not repeat these accepted reads. The [current corpus correction](agents-installed-2026-09-30.json#native_20261027_RepoWise83_public_reconciliation_and_stale_membership_correction)
+qualifies **83** complete existing original MCP bodies through their native owner;
+Root verifies the complete public receipts, **179** current source blobs and lossless
+cleanup. The prior 79-body acceptance count was unsupported: its unique set was **77**.
+One page still says `fresh` although all **five** source members are absent;
+two retired original IDs, 14 history obligations and full semantic freshness remain open.
 
 The adopter's eight selected source files and staged blobs match its current
 receipt. Root read the complete native fast output: **3,487 passed, one failed**,
@@ -111,9 +115,14 @@ The original local-source journey correctly reports `up_to_date`,
 `update_available` and `source_missing`, reads both complete original bodies,
 then performs same-ID update, rollback, forward restoration and exact-ID refusal
 after native removal. This is a no-model fixture, not warm-Agent adoption.
-The production `manage-skills` source remains **v1.43.0**: the new complete
-publisher body differs by one paragraph and its replacement has not been applied.
-No source overwrite, forced recovery or deployment mutation was concealed.
+The [official `manage-skills` source upgrade](agents-installed-2026-09-30.json#native_20261027_manage_skills1431_official_source_upgrade_and_native_read_acceptance)
+now binds **v1.43.1** under the same ID. The complete **18,351-byte** publisher
+body is returned by the original Manager, Codex file reader and Hermes native
+bootstrap/Skill reader. All 272 IDs, the other 271 rows, both selected consumers
+and literal links are preserved; only the one official body changes in the
+3,728-object package manifest. The recovery map and complete source/metadata
+blobs were signed and fully read back remotely. No source edit, reimport, new
+consumer, warm-App refresh, model triggering or new live rollback is claimed.
 
 The [exact qualification-stage closeout](capability-admission/manager1431-native-20261027-closeout.json)
 now verifies the signed source commit and every changed remote blob, including all
@@ -123,7 +132,7 @@ Six generated native-state files were checked by metadata only; no private conte
 were read, exported or hashed. The first nanosecond-serialization guard refusal
 was before deletion and remains recorded; decimal-string metadata repaired the
 caller without weakening the guard. This closes the prior fixture, not the
-pending production source replacement or warm-Agent acceptance.
+production source-update acceptance or warm-Agent acceptance.
 
 Archify's current global directory is a physical copy, not the earlier central
 symlink. All **203** central files match the fixed official **3.2.0** Git blobs
@@ -184,7 +193,9 @@ overview paragraphs. All three hinted onboarding targets returned **Target
 not found** under a code-entity triage contract; the exposed read-only bridge lacks
 the hinted `get_symbol` tool. The caller correction above stops that mistaken
 operation from becoming a prerequisite to supported native document reading.
-Original-ID freshness remains **79/85**. The Docs video route returned 404; the
+The earlier **79/85** freshness/body shorthand is superseded by the exact
+83-body and false-membership qualification above, not promoted to semantic
+acceptance. The Docs video route returned 404; the
 known official MCP guide returned all **64,179** characters. Complete retained
 tool replies are in [the byte/mode-verified archive](skill-stack-doctor/original-mcp-bridges-20261027.zip),
 not a claim that a truncated display was a complete substantive model read.

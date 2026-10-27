@@ -1,7 +1,7 @@
 {
   "source_type": "official upstream package, native GUI-selected",
   "repository": "https://github.com/xingkongliang/skills-manager",
-  "fixed_commit": "06b99d42b590efb62b26071075fbba993211eaa4",
+  "fixed_commit": "d523742bd2c39daf52cc1741977bb2ca2f498807",
   "upstream_path": "skills/manage-skills",
   "license": "MIT; original repository root notice retained",
   "installed_package_id": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
@@ -13,8 +13,8 @@
   "upstream_complete_files": [
     {
       "path": "SKILL.md",
-      "sha256": "3e93398da4af5b14da9ca05ab1306dc7be43b7227596a0c19c9a0189c53c99f7",
-      "bytes": 17998,
+      "sha256": "5b991143dfed26d9c56ed83f65547f691f824bbcead09be2c9679ba304e018ec",
+      "bytes": 18351,
       "mode": "0644"
     }
   ],
@@ -36,8 +36,8 @@
   "current_source_recovery": "Original same-ID no-force set-source using the stable ref/subpath/branch; require exact selected commit and complete unchanged bytes/modes. Former main selection is historical, not claimed restored.",
   "original_installation_actor": "Concurrent native UI operation; this batch preserves/classifies, does not claim it installed the package",
   "historical_selected_main_commit": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a",
-  "selected_stable_version": "v1.43.0",
-  "current_source_ref": "https://github.com/xingkongliang/skills-manager/tree/v1.43.0/skills/manage-skills",
+  "selected_stable_version": "v1.43.1",
+  "current_source_ref": "https://github.com/xingkongliang/skills-manager/tree/v1.43.1/skills/manage-skills",
   "maintenance_source_transition": {
     "observed_at_utc": "2026-10-01T19:44:42.771087+00:00",
     "previous_selected_main_commit": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a",
@@ -255,5 +255,25 @@
     "native_GUI_source_panel_read_only_scope": "source type/URL/tag/subpath/revision and source read tabs; no tested overwrite control in this journey",
     "public_evidence": "provenance/capability-admission/manager1431-archify-native-20261027-public-results.tar.gz",
     "whole_goal_complete": false
+  },
+  "native_official_stable1431_source_update_20261027": {
+    "at_utc": "2026-10-27T08:14:45.597917+00:00",
+    "package_ID": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
+    "previous_current_source": "097bec59503df4cccbccecb7efa327355da5c0f3:provenance/manage-skills/lineage.json",
+    "official_whole_package_unmodified": true,
+    "same272_IDs_other271_rows_and_Codex_Hermes_choices_preserved": true,
+    "complete_original_Manager_Codex_Hermes_reader_body_equal": true,
+    "library_signed_commit": "46c114abfd3062e833b551ec214c5a68fe7b5b28",
+    "library_full_remote_tree_and_selected_blobs_equal": true,
+    "archive": {
+      "path": "provenance/manage-skills/native-stable1431-update-20261027.tar.gz",
+      "bytes": 638446,
+      "sha256": "75f6651e769a8491cef16d53b07c4b0bc848b2b495617aa6bc389671677bfeef",
+      "members": 29,
+      "full_bytes_modes_equal": true,
+      "current_consumer": "complete source-update/read/preservation/failure/recovery evidence; exact stage released only after signed full remote custody"
+    },
+    "original_native_confirmation": "same-ID set-source --force after exact one-file dry-run and existing human all-stable upgrade approval",
+    "actual_warm_App_revocation_model_triggering_or_new_live_rollback": false
   }
 }
