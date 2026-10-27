@@ -82,6 +82,33 @@ output from the successful final Brew cleanup preview. The original Serena publi
 reply and final cleanup originals are archived. This does not prove whole-host
 residue absence. All eight outcomes, original-conversation and recovery duties remain open.
 
+[The further native cache closure](agents-installed-2026-09-30.json#native_20261027_original_Toolport_GUI_and_UV_cache_qualification_and_exact_closeout)
+qualifies the original Pyright-only cleanup and all **50** current metadata
+checks for **25** native tools, nine old-PID absences, three preserved Serena
+parents and the exact new process loading uv **0.13.6**. The full cache prune
+remains failed at **300 seconds / exit 124**; **30.4 MiB** is a native cleanup
+estimate, not measured disk reclamation. This current preservation scope does
+not explain the three earlier Phoenix/Hindsight metadata differences. No cache
+sweep, service restart or original MCP call was repeated by Root.
+
+[The frozen Toolport GUI trial](agents-installed-2026-09-30.json#native_20261027_original_Toolport_GUI_and_UV_cache_qualification_and_exact_closeout)
+passed official-payload signature and notarization checks, but its hidden-window
+native read timed out. No GUI/catalog navigation or human argument approval
+was performed. The full original source confirms that showing the main window
+calls `set_focus`; isolated data does not by itself isolate Team-token Keychain
+migration. The two complete public packets were signed and read back remotely
+before both exact trial roots were retired. Failed native packaging and cleanup
+caller assumptions remain recorded; the corrected cleanup passed fresh review.
+Only a newly eligible supported quiet-window or explicitly approved timed
+foreground trial may advance GUI acceptance. No staged App remains.
+
+[The received native Semantica characterization](agents-installed-2026-09-30.json#native_20261027_received_original_Semantica_source_lifecycle_boundary)
+separates activity retraction, graph-only erasure and intentional old-snapshot
+restoration. Root verified all six source/output manifests and exact fixture
+absence, not production graph preservation or same-live-MCP withdrawal.
+The original private-preservation evidence stays local; corpus/memory/vector
+revocation and monotonic recovery remain with their existing owners.
+
 [The further frozen Ruff/Grok batch](agents-installed-2026-09-30.json#native_20261027_Ruff0173_Grok0770_complete_native_payload_and_exact_closeout_independent_acceptance)
 is terminal. Ruff **0.17.3** matches all **22** installed objects and retains the
 same six existing source findings; native valid/refusal and formatter-idempotence

@@ -1,0 +1,662 @@
+{
+  "at_utc": "2026-10-27T06:53:32.991463+00:00",
+  "publication": {
+    "published_head": "44a81e07ab27f252c285dcc32d7266d251a37095",
+    "forge_signature_verified": true,
+    "complete_remote_tree_entries": 6780,
+    "remote_tree_truncated": false,
+    "blobs": [
+      {
+        "path": "provenance/capability-admission/toolport231-native-GUI-20261027-public-results.tar.gz",
+        "mode": "100644",
+        "bytes": 185824,
+        "sha256": "3e3640867706f6fe7602bea9e2e6877f16a832495029c3fe7ea23a8cc3d9d067",
+        "full_remote_bytes_equal": true
+      },
+      {
+        "path": "provenance/capability-admission/uv-native-cache-maintenance-20261027-public-results.tar.gz",
+        "mode": "100644",
+        "bytes": 7829,
+        "sha256": "7b927d28a3edd4b95c9fc6ce880932919f441ac8e4aba0cfe61c754ae842062c",
+        "full_remote_bytes_equal": true
+      }
+    ]
+  },
+  "failed_cleanup_before_completion": {
+    "first_raw_terminal": "Traceback (most recent call last):\n  File \"<stdin>\", line 24, in <module>\nAssertionError: Toolport.app/Contents/Helpers/ToolportGateway.app/Contents/_CodeSignature\n",
+    "cause": "Caller compared directory mtime/size after removing three admitted children. The exact prefix was independently observed before resuming.",
+    "second_readonly_refusal": "Caller guessed one missing file; the exact three-file set contradicted it. No mutation in this second attempt.",
+    "derived_exact_removed_prefix": [
+      "Toolport.app/Contents/Helpers/ToolportGateway.app/Contents/_CodeSignature/CodeResources",
+      "Toolport.app/Contents/Helpers/ToolportGateway.app/Contents/MacOS/toolport-gateway",
+      "Toolport.app/Contents/Helpers/ToolportGateway.app/Contents/embedded.provisionprofile"
+    ],
+    "removed_preimages": [
+      {
+        "path": "Toolport.app/Contents/Helpers/ToolportGateway.app/Contents/_CodeSignature/CodeResources",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 4070221047,
+        "bytes": 2355,
+        "mtime_ns": 1792890466000000000,
+        "type": "file",
+        "sha256": "03fee039d9de6e68856d5cfbde90cf42caf64b5d70eebaeebcb32932d28b8534"
+      },
+      {
+        "path": "Toolport.app/Contents/Helpers/ToolportGateway.app/Contents/MacOS/toolport-gateway",
+        "mode": "0o711",
+        "uid": 501,
+        "gid": 20,
+        "inode": 4070221043,
+        "bytes": 103658032,
+        "mtime_ns": 1792890467000000000,
+        "type": "file",
+        "sha256": "2dabeb854db4e8cbde3c3e16166826a64fd08ea530cfcf96e2d427182c794c48"
+      },
+      {
+        "path": "Toolport.app/Contents/Helpers/ToolportGateway.app/Contents/embedded.provisionprofile",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "inode": 4070221041,
+        "bytes": 12623,
+        "mtime_ns": 1792890466000000000,
+        "type": "file",
+        "sha256": "6ba7e04b66c9a5ebf59a14044328d090e32d1ded98c6c7c13889b9391bcd7baf"
+      }
+    ],
+    "fresh_readonly_review": "/root/cleanup_guard_review APPROVE: exact prefix/current missing set, no unknown paths, root/parent inodes and unweakened file guards",
+    "correction": "Files retain exact immutable metadata guards. Directories retain inode/owner/mode and native rmdir emptiness; child removal legitimately changes directory size/time."
+  },
+  "cleanup": [
+    {
+      "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/toolport231-native-GUI-20261027",
+      "files_removed_by_final_pass": 35,
+      "links": 2,
+      "directories": 13,
+      "logical_regular_bytes_final_pass": 126933813,
+      "metadata_manifest": [
+        {
+          "path": "Toolport.app",
+          "type": "dir",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221028,
+          "bytes": 96,
+          "mtime_ns": 1792890461000000000
+        },
+        {
+          "path": "Toolport.app/Contents",
+          "type": "dir",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221029,
+          "bytes": 288,
+          "mtime_ns": 1792890515000000000
+        },
+        {
+          "path": "Toolport.app/Contents/CodeResources",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221030,
+          "bytes": 1674,
+          "mtime_ns": 1792890515000000000
+        },
+        {
+          "path": "Toolport.app/Contents/Helpers",
+          "type": "dir",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221035,
+          "bytes": 96,
+          "mtime_ns": 1792890466000000000
+        },
+        {
+          "path": "Toolport.app/Contents/Helpers/ToolportGateway.app",
+          "type": "dir",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221037,
+          "bytes": 96,
+          "mtime_ns": 1792890466000000000
+        },
+        {
+          "path": "Toolport.app/Contents/Helpers/ToolportGateway.app/Contents",
+          "type": "dir",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221038,
+          "bytes": 160,
+          "mtime_ns": 1793083787135317962
+        },
+        {
+          "path": "Toolport.app/Contents/Helpers/ToolportGateway.app/Contents/Info.plist",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221042,
+          "bytes": 727,
+          "mtime_ns": 1792890466000000000
+        },
+        {
+          "path": "Toolport.app/Contents/Helpers/ToolportGateway.app/Contents/MacOS",
+          "type": "dir",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221040,
+          "bytes": 64,
+          "mtime_ns": 1793083787126732977
+        },
+        {
+          "path": "Toolport.app/Contents/Helpers/ToolportGateway.app/Contents/_CodeSignature",
+          "type": "dir",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221039,
+          "bytes": 64,
+          "mtime_ns": 1793083787126661018
+        },
+        {
+          "path": "Toolport.app/Contents/Info.plist",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221036,
+          "bytes": 1279,
+          "mtime_ns": 1792890461000000000
+        },
+        {
+          "path": "Toolport.app/Contents/MacOS",
+          "type": "dir",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221032,
+          "bytes": 160,
+          "mtime_ns": 1792890467000000000
+        },
+        {
+          "path": "Toolport.app/Contents/MacOS/conduit",
+          "type": "file",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221049,
+          "bytes": 38265840,
+          "mtime_ns": 1792890467000000000
+        },
+        {
+          "path": "Toolport.app/Contents/MacOS/conduit-gateway",
+          "type": "symlink",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221051,
+          "bytes": 62,
+          "mtime_ns": 1792890466000000000
+        },
+        {
+          "path": "Toolport.app/Contents/MacOS/toolport-gateway",
+          "type": "symlink",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221050,
+          "bytes": 62,
+          "mtime_ns": 1792890466000000000
+        },
+        {
+          "path": "Toolport.app/Contents/Resources",
+          "type": "dir",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221033,
+          "bytes": 96,
+          "mtime_ns": 1792890461000000000
+        },
+        {
+          "path": "Toolport.app/Contents/Resources/icon.icns",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221048,
+          "bytes": 282968,
+          "mtime_ns": 1792889447000000000
+        },
+        {
+          "path": "Toolport.app/Contents/_CodeSignature",
+          "type": "dir",
+          "mode": "0o755",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221031,
+          "bytes": 96,
+          "mtime_ns": 1792890467000000000
+        },
+        {
+          "path": "Toolport.app/Contents/_CodeSignature/CodeResources",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221052,
+          "bytes": 3326,
+          "mtime_ns": 1792890467000000000
+        },
+        {
+          "path": "Toolport.app/Contents/embedded.provisionprofile",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221034,
+          "bytes": 12567,
+          "mtime_ns": 1792890467000000000
+        },
+        {
+          "path": "Toolport_aarch64-apple-darwin.app.tar.gz",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070206528,
+          "bytes": 87914455,
+          "mtime_ns": 1793082577112936737
+        },
+        {
+          "path": "archive-failure.json",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4071229271,
+          "bytes": 5219,
+          "mtime_ns": 1793083431718523458
+        },
+        {
+          "path": "contract.json",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070206514,
+          "bytes": 1246,
+          "mtime_ns": 1793082566743104801
+        },
+        {
+          "path": "data",
+          "type": "dir",
+          "mode": "0o700",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070206506,
+          "bytes": 448,
+          "mtime_ns": 1793082810729076423
+        },
+        {
+          "path": "data/.keychain-dpk-migrated",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221727,
+          "bytes": 1,
+          "mtime_ns": 1793082810322221718
+        },
+        {
+          "path": "data/approval-endpoint.json",
+          "type": "file",
+          "mode": "0o600",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221793,
+          "bytes": 89,
+          "mtime_ns": 1793082810543864276
+        },
+        {
+          "path": "data/broker",
+          "type": "dir",
+          "mode": "0o700",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221791,
+          "bytes": 96,
+          "mtime_ns": 1793082810543473649
+        },
+        {
+          "path": "data/broker/owner.lock",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221792,
+          "bytes": 0,
+          "mtime_ns": 1793082810543470483
+        },
+        {
+          "path": "data/gateway.log",
+          "type": "file",
+          "mode": "0o600",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221837,
+          "bytes": 357,
+          "mtime_ns": 1793082810728796630
+        },
+        {
+          "path": "data/gateway.log.lock",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221836,
+          "bytes": 0,
+          "mtime_ns": 1793082810728619255
+        },
+        {
+          "path": "data/registry.json",
+          "type": "file",
+          "mode": "0o600",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070206513,
+          "bytes": 838,
+          "mtime_ns": 1793082566743017051
+        },
+        {
+          "path": "data/registry.json.lock",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221724,
+          "bytes": 0,
+          "mtime_ns": 1793082810303217114
+        },
+        {
+          "path": "data/savings-v2.jsonl.lock",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221838,
+          "bytes": 0,
+          "mtime_ns": 1793082810728862047
+        },
+        {
+          "path": "data/savings-v3.jsonl.lock",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221839,
+          "bytes": 0,
+          "mtime_ns": 1793082810728958506
+        },
+        {
+          "path": "data/savings-v4.jsonl.lock",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221840,
+          "bytes": 0,
+          "mtime_ns": 1793082810729071131
+        },
+        {
+          "path": "data/ui-settings.json",
+          "type": "file",
+          "mode": "0o600",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221725,
+          "bytes": 59,
+          "mtime_ns": 1793082810304222367
+        },
+        {
+          "path": "data/ui-settings.lock",
+          "type": "file",
+          "mode": "0o600",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221723,
+          "bytes": 0,
+          "mtime_ns": 1793082810303098905
+        },
+        {
+          "path": "effects.txt",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070206512,
+          "bytes": 2,
+          "mtime_ns": 1793082566742940009
+        },
+        {
+          "path": "first-publication-readback.json",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4071291991,
+          "bytes": 767,
+          "mtime_ns": 1793083618804220055
+        },
+        {
+          "path": "native-GUI-results.json",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070373193,
+          "bytes": 1524,
+          "mtime_ns": 1793082922381335795
+        },
+        {
+          "path": "native-first-archive-with-Apple-metadata.tar.gz",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4071171086,
+          "bytes": 92348,
+          "mtime_ns": 1793083349888910117
+        },
+        {
+          "path": "native-stage-metadata.json",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4071171085,
+          "bytes": 14636,
+          "mtime_ns": 1793083431813394393
+        },
+        {
+          "path": "official-desktop.rs",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4071125017,
+          "bytes": 297195,
+          "mtime_ns": 1793083315620201388
+        },
+        {
+          "path": "official-signature-results.json",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221340,
+          "bytes": 2873,
+          "mtime_ns": 1793082796096450144
+        },
+        {
+          "path": "pre-launch-public-manifest.json",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070221341,
+          "bytes": 6492,
+          "mtime_ns": 1793082796181047212
+        },
+        {
+          "path": "process-release.json",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070373191,
+          "bytes": 657,
+          "mtime_ns": 1793082922381117378
+        },
+        {
+          "path": "public-document.md",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070206509,
+          "bytes": 23875,
+          "mtime_ns": 1793082566742752092
+        },
+        {
+          "path": "public-fixture.py",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070206508,
+          "bytes": 2743,
+          "mtime_ns": 1793082566742652216
+        },
+        {
+          "path": "revision.txt",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070206511,
+          "bytes": 2,
+          "mtime_ns": 1793082566742886342
+        },
+        {
+          "path": "test-home",
+          "type": "dir",
+          "mode": "0o700",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070206507,
+          "bytes": 64,
+          "mtime_ns": 1793082566741458421
+        },
+        {
+          "path": "unowned-sibling.txt",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070206510,
+          "bytes": 54,
+          "mtime_ns": 1793082566742815675
+        }
+      ],
+      "native_holder_check": {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--kill-after=3s",
+          "20s",
+          "/usr/sbin/lsof",
+          "-nP",
+          "-t",
+          "+D",
+          "/Users/yheng/projects/personal-agent-skills/build/evidence/toolport231-native-GUI-20261027"
+        ],
+        "exit": 1,
+        "stdout": "",
+        "stderr": ""
+      },
+      "exact_root_absent": true,
+      "parent_inode_preserved": true,
+      "private_native_state_metadata_only": true,
+      "physical_disk_reclamation_unmeasured": true
+    },
+    {
+      "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/uv-native-cache-independent-20261027",
+      "files_removed_by_final_pass": 3,
+      "links": 0,
+      "directories": 0,
+      "logical_regular_bytes_final_pass": 7017,
+      "metadata_manifest": [
+        {
+          "path": "first-publication-readback.json",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4071291992,
+          "bytes": 767,
+          "mtime_ns": 1793083618804523509
+        },
+        {
+          "path": "original-source-manifest.json",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070877485,
+          "bytes": 1988,
+          "mtime_ns": 1793083159251856298
+        },
+        {
+          "path": "root-current-readback.json",
+          "type": "file",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20,
+          "inode": 4070877484,
+          "bytes": 4262,
+          "mtime_ns": 1793083159251216046
+        }
+      ],
+      "native_holder_check": {
+        "command": [
+          "/opt/homebrew/bin/gtimeout",
+          "--kill-after=3s",
+          "20s",
+          "/usr/sbin/lsof",
+          "-nP",
+          "-t",
+          "+D",
+          "/Users/yheng/projects/personal-agent-skills/build/evidence/uv-native-cache-independent-20261027"
+        ],
+        "exit": 1,
+        "stdout": "",
+        "stderr": ""
+      },
+      "exact_root_absent": true,
+      "parent_inode_preserved": true,
+      "private_native_state_metadata_only": true,
+      "physical_disk_reclamation_unmeasured": true
+    }
+  ],
+  "GUI_next_operation": "Fresh frozen trial only after materially eligible supported native foreground/quiet-window boundary; complete public inputs are published. No staged App or services remain waiting indefinitely.",
+  "global_native_runtime_configuration_and_credentials_not_cleanup_targets": true
+}
