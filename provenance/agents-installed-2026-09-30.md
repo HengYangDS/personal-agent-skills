@@ -15,6 +15,19 @@ local/remote closeout remain separate gates.
 
 ### Latest qualified changes
 
+[The complete official Hallmark update](skill-stack-doctor/hallmark-official-update-20261028.json)
+now reaches the same ID and six selected consumers: 182 files and 50 themes,
+with four additions, six changes and no removals. The full entry and license
+are unchanged. Original Manager update/withdrawal/refusal/restoration and guarded
+same-ID rollback pass in the owned no-model projection fixture. All 272 native
+rows/choices, six parent identities/modes and 496 sibling identities/modes remain.
+Signed native backup `84cd9f4` has all 3,225 remote leaf identities and eleven
+complete changed bodies verified; its native unsigned automatic predecessor is
+preserved, not rewritten. The stage, generated namespace and two metadata
+sidecars are retired after complete source custody and 29 public-original checks.
+Warm original-session changed-reference use and lifecycle remain unqualified;
+neither the unchanged GUI nor installer/hooks/models/sessions were replayed.
+
 [Complete RepoWise timeout recovery](agents-installed-2026-09-30.json#native_20261027_RepoWise_complete_recovery_and_official_bounded_path_gate)
 now has independent Root acceptance: all 1,723 original graph/state/vector files
 and their 1,612,941,684 bytes per copy match full hashes, modes and ownership;

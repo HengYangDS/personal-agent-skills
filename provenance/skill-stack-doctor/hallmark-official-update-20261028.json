@@ -1,0 +1,363 @@
+{
+  "at_utc": "2026-10-27T16:25:53.021027+00:00",
+  "scope": "Original Manager same-ID complete official Hallmark update with unchanged six consumer choices; no vendor adaptations or runtime/session changes.",
+  "publisher": {
+    "repository": "Nutlope/hallmark",
+    "subpath": "skills/hallmark",
+    "commit": "6033bab2a8051b5454552d2e8e6cb8f27c483a42",
+    "native_branch": null,
+    "version": "2.0.0",
+    "source_identity": "Current official default-branch revision; no new stable release tag is claimed and no immutable user pin is invented.",
+    "complete_files": 182,
+    "theme_entries": 50,
+    "all_official_git_blob_modes_equal": true,
+    "all_theme_reference_files_and_images_exist": true,
+    "added": [
+      "references/themes/refract.jpg",
+      "references/themes/refract.md",
+      "references/themes/vantage.jpg",
+      "references/themes/vantage.md"
+    ],
+    "changed": [
+      "references/fonts.md",
+      "references/layout.md",
+      "references/themes/bloom.md",
+      "references/themes/index.json",
+      "scripts/sloplint.mjs",
+      "scripts/theme.mjs"
+    ],
+    "removed": [],
+    "mode_changes": [],
+    "SKILL_and_LICENSE_unchanged": true,
+    "helpers": "Original sloplint missing top-level input now exits2; theme index omits generated date. Complete syntax checks pass; helpers/installers/hooks were not executed."
+  },
+  "live_acceptance": {
+    "at_utc": "2026-10-27T16:17:10.097991+00:00",
+    "native_update": [
+      {
+        "skill_id": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
+        "name": "hallmark",
+        "source_type": "git",
+        "refreshed": true,
+        "error": null
+      }
+    ],
+    "same_id": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
+    "all_272_complete_native_rows_equal": true,
+    "all_six_explicit_choices_unchanged": true,
+    "source_binding_unchanged": true,
+    "native_show_complete_SKILL_bytes": 18239,
+    "selected_ref_force_check": [
+      {
+        "skill_id": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
+        "name": "hallmark",
+        "source_type": "git",
+        "update_status": "up_to_date",
+        "last_check_error": null,
+        "skipped": false
+      }
+    ],
+    "complete_source_and_filesystem_reads": [
+      {
+        "agent": "codex",
+        "complete_files": 182,
+        "full_sha256_modes_equal": true,
+        "literal_link_mode_owner_equal": true
+      },
+      {
+        "agent": "cursor",
+        "complete_files": 182,
+        "full_sha256_modes_equal": true,
+        "literal_link_mode_owner_equal": true
+      },
+      {
+        "agent": "github_copilot",
+        "complete_files": 182,
+        "full_sha256_modes_equal": true,
+        "literal_link_mode_owner_equal": true
+      },
+      {
+        "agent": "gemini_cli",
+        "complete_files": 182,
+        "full_sha256_modes_equal": true,
+        "literal_link_mode_owner_equal": true
+      },
+      {
+        "agent": "hermes",
+        "complete_files": 182,
+        "full_sha256_modes_equal": true,
+        "literal_link_mode_owner_equal": true
+      },
+      {
+        "agent": "opencode",
+        "complete_files": 182,
+        "full_sha256_modes_equal": true,
+        "literal_link_mode_owner_equal": true
+      }
+    ],
+    "preserved_sibling_identity_mode_count": 496,
+    "preserved_parent_identity_mode_count": 6,
+    "warm_native_catalog_invocation_acceptance": false,
+    "package_helpers_executed_or_hooks_dependencies_models_credentials_sessions_changed": false
+  },
+  "qualification": {
+    "fixture_id": "3a138de1-5d8d-479b-9062-c8ca986b47c6",
+    "same_id_native_update": true,
+    "complete_candidate_projection_files": 182,
+    "native_undeploy_and_original_filesystem_reader_refusal": {
+      "reader": "/bin/cat",
+      "exit": 1,
+      "scope": "Owned no-model projection fixture, not an active Agent model/GUI"
+    },
+    "same_id_deploy_restore_complete_files_modes": 182,
+    "native_rollback_hold_exact_four_paths": true,
+    "rollback_strategy": "Only four hash/mode-qualified candidate additions removed from the owned fixture, then original same-ID update; no force or reimport.",
+    "complete_baseline_rollback_files": 178,
+    "final_native_fixture_library_empty": true
+  },
+  "recovery_map": {
+    "changed_row_id": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
+    "source_revision": "6033bab2a8051b5454552d2e8e6cb8f27c483a42",
+    "all_raw_bytes_outside_Hallmark_row_preserved": true,
+    "explicit_choices_unchanged": true,
+    "predecessor_native_backup_commit": "46c114abfd3062e833b551ec214c5a68fe7b5b28"
+  },
+  "native_backup_publication": {
+    "at_utc": "2026-10-27T16:21:47.059529+00:00",
+    "remote_repository": "HengYangDS/personal-agent-skills-library",
+    "commit": "84cd9f41ad7230e0f25a59b8f00c7737920fb812",
+    "all_remote_leaf_paths_types_modes_blobs_equal": 3225,
+    "all_changed_remote_git_worktree_complete_bodies_equal": 11,
+    "changed_paths": [
+      "deployment-targets.json",
+      "hallmark/references/fonts.md",
+      "hallmark/references/layout.md",
+      "hallmark/references/themes/bloom.md",
+      "hallmark/references/themes/index.json",
+      "hallmark/references/themes/refract.jpg",
+      "hallmark/references/themes/refract.md",
+      "hallmark/references/themes/vantage.jpg",
+      "hallmark/references/themes/vantage.md",
+      "hallmark/scripts/sloplint.mjs",
+      "hallmark/scripts/theme.mjs"
+    ],
+    "all_178_baseline_remote_blobs_equal": true,
+    "all_182_current_official_publisher_and_native_git_blobs_equal": true,
+    "commits": [
+      {
+        "commit": "84cd9f41ad7230e0f25a59b8f00c7737920fb812",
+        "verified": true,
+        "reason": "valid",
+        "author_name": "HengYang",
+        "author_email": "hengyang.2003@tsinghua.org.cn"
+      },
+      {
+        "commit": "14dc47af96e4ba3ff808118305d28714bdc89694",
+        "verified": false,
+        "reason": "unsigned",
+        "author_name": "yheng-macbook-pro",
+        "author_email": "yheng-macbook-pro@skills-manager.local"
+      },
+      {
+        "commit": "46c114abfd3062e833b551ec214c5a68fe7b5b28",
+        "verified": true,
+        "reason": "valid",
+        "author_name": "HengYang",
+        "author_email": "hengyang.2003@tsinghua.org.cn"
+      }
+    ],
+    "worktree_clean": true,
+    "scope": "Full tree identity and complete changed blob bytes; preserves native automatic-backup history/identity without rewrite."
+  },
+  "public_custody": {
+    "at_utc": "2026-10-27T16:24:11.768356+00:00",
+    "archive": "provenance/skill-stack-doctor/hallmark-official-update-20261028-public-originals.tar.gz",
+    "sha256": "8f8b2a3aab13f08de9a9485ed8fe5b2d19b330ee39f2be0c64da23ceebbe6536",
+    "bytes": 464300,
+    "mode": "0o644",
+    "original_public_members": {
+      "live-preservation.json": {
+        "sha256": "c35aed404069cffb58b94dc17592ec96b3b3eae7308621ef25e604e5798e20ae",
+        "bytes": 61630,
+        "mode": "0o644"
+      },
+      "live-show-after.json": {
+        "sha256": "7f3a6a6c6aa849eb155a133ea8e6f2013f53a1f0f04f9e6eeb0b50101966251a",
+        "bytes": 25130,
+        "mode": "0o644"
+      },
+      "upstream-before-cutover.txt": {
+        "sha256": "c34db31785fae1f9388239422e607146271d9a7f8f61d7f58eea6b545a541de6",
+        "bytes": 57,
+        "mode": "0o644"
+      },
+      "fixture-show-candidate.json": {
+        "sha256": "1ca99714d82efac19f212fc5227ccf43acca3f692b29b34e2a2ada382a30b82b",
+        "bytes": 25234,
+        "mode": "0o644"
+      },
+      "fixture-deploy-preview.json": {
+        "sha256": "58d740ba2a0998a4d9fefd798f107ffb1225951f47d88f203cfaba7fe9d7404d",
+        "bytes": 152,
+        "mode": "0o644"
+      },
+      "fixture-repo-status.json": {
+        "sha256": "881e90641c42585ff48b8d055862d5b8dd9af0d3ae250a42ee0a95bf3505009f",
+        "bytes": 512,
+        "mode": "0o644"
+      },
+      "fixture-rollback.json": {
+        "sha256": "144373f6b4ecf1b4ebeeb906509cc3bc1b60b4701d1875d6c571c756a5745ac3",
+        "bytes": 124,
+        "mode": "0o644"
+      },
+      "fixture-update.json": {
+        "sha256": "144373f6b4ecf1b4ebeeb906509cc3bc1b60b4701d1875d6c571c756a5745ac3",
+        "bytes": 124,
+        "mode": "0o644"
+      },
+      "deployment-targets-after.json": {
+        "sha256": "269dce5894701e763322c87d73a2686615b3a6cbcf73ec894ff67a62628b476e",
+        "bytes": 685937,
+        "mode": "0o644"
+      },
+      "live-check-after.json": {
+        "sha256": "e392dd29dd5675751d68548ed38b983c2c6cc7d001d05e40a9a6593c6fc2d954",
+        "bytes": 161,
+        "mode": "0o644"
+      },
+      "fixture-final-undeploy.json": {
+        "sha256": "76ca49aa2834bf062c321481159b826bbd41a1373495c01aa1b16be5957b5bbb",
+        "bytes": 155,
+        "mode": "0o644"
+      },
+      "fixture-refusal.json": {
+        "sha256": "fb7e593db2a213a15db87dae57d1eab2dfb3ff111fe33e184597ec575ef7979b",
+        "bytes": 356,
+        "mode": "0o644"
+      },
+      "library-remote-accepted.json": {
+        "sha256": "a7c07687f1830f5169ca54ed03d5e9deada8fe6901c0dde3c3ef9a8587a4dede",
+        "bytes": 1712,
+        "mode": "0o644"
+      },
+      "upstream-tree.json": {
+        "sha256": "4c055eacb3d9a6c5746658024ffa7dd542bac7fd1c72eaebd785d85eeb2b47e9",
+        "bytes": 242596,
+        "mode": "0o644"
+      },
+      "live-update.json": {
+        "sha256": "d119bc91ea067631d905978850a0906cc5dfbff15e92ac622e43dad81348bd62",
+        "bytes": 122,
+        "mode": "0o644"
+      },
+      "live-after-list.json": {
+        "sha256": "8e57e897be73a78d64e89630713e37bcb8d50ca1dd946d38fb4097337f3ae26e",
+        "bytes": 158231,
+        "mode": "0o644"
+      },
+      "fixture-rollback-held.json": {
+        "sha256": "8528ce39af515cc3a85bf580e8222d86310a254261ef743bb803f82456e924a8",
+        "bytes": 310,
+        "mode": "0o644"
+      },
+      "fixture-restore-projection.json": {
+        "sha256": "8b052ef53f6c816cae8e908166205ed6fb637d8fea84ed4f3135f207354c283d",
+        "bytes": 153,
+        "mode": "0o644"
+      },
+      "fixture-final-remove-preview.json": {
+        "sha256": "b9e08480368e36b93e061c284d23d213a0a7d691add1fcef76b740f8020bc6f5",
+        "bytes": 51,
+        "mode": "0o644"
+      },
+      "live-accepted.json": {
+        "sha256": "0321ca6085398002e5f6a1d6b7e3febed5962aef9b7f90ca37f055728dbbe296",
+        "bytes": 1928,
+        "mode": "0o644"
+      },
+      "preflight.json": {
+        "sha256": "c9953f7c62f246cf39212dcd918d20d75a94d0f88db2e13e9b8cfd7a30fa370b",
+        "bytes": 86042,
+        "mode": "0o644"
+      },
+      "deployment-targets-before.json": {
+        "sha256": "2fde15341047dfdeb77fef66a3ea2cdad29a33e0a0e4925934472c89502e8aeb",
+        "bytes": 685036,
+        "mode": "0o644"
+      },
+      "fixture-final-list.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "bytes": 3,
+        "mode": "0o644"
+      },
+      "fixture-show-rollback.json": {
+        "sha256": "a7cb66402732b1c99ae0f979889ef2272689c0e8c0a0550c50edf399ee57d494",
+        "bytes": 25108,
+        "mode": "0o644"
+      },
+      "fixture-final-remove.json": {
+        "sha256": "75dbc451e0a3f1a349a29411df8b741a6c342f9436bc3cb6253ba64cb84146d9",
+        "bytes": 52,
+        "mode": "0o644"
+      },
+      "live-precutover-list.json": {
+        "sha256": "8e57e897be73a78d64e89630713e37bcb8d50ca1dd946d38fb4097337f3ae26e",
+        "bytes": 158231,
+        "mode": "0o644"
+      },
+      "fixture-withdraw.json": {
+        "sha256": "76ca49aa2834bf062c321481159b826bbd41a1373495c01aa1b16be5957b5bbb",
+        "bytes": 155,
+        "mode": "0o644"
+      },
+      "live-before-list.json": {
+        "sha256": "8e57e897be73a78d64e89630713e37bcb8d50ca1dd946d38fb4097337f3ae26e",
+        "bytes": 158231,
+        "mode": "0o644"
+      },
+      "hallmark-official-update-20261028-cleanup-preview.json": {
+        "sha256": "35cfc610ee9ef3b3570202061697b536cc7c30e03d1e87708a382a6b32d22607",
+        "bytes": 191443,
+        "mode": "0o644"
+      }
+    },
+    "all_original_members_bytes_modes_equal": true,
+    "full_old_and_new_sources_custody": "Complete immutable native library commits 46c114abfd3062e833b551ec214c5a68fe7b5b28 and 84cd9f41ad7230e0f25a59b8f00c7737920fb812; all 178 original and 182 current package blobs verified against full manifests and official source tree.",
+    "private_generated_state_content_hashed_or_archived": false
+  },
+  "cleanup": {
+    "at_utc": "2026-10-27T16:25:53.021206+00:00",
+    "roots": [
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/hallmark-official-update-20261028",
+        "regular_files_removed": 569,
+        "directory_members_removed": 52,
+        "links_removed_no_follow": 0,
+        "exact_root_absent": true,
+        "preserved_parent_and_sibling_identities_modes": true
+      },
+      {
+        "path": "/Users/yheng/.skills-manager/external/skills-5dd84de1ee",
+        "regular_files_removed": 3,
+        "directory_members_removed": 3,
+        "links_removed_no_follow": 0,
+        "exact_root_absent": true,
+        "preserved_parent_and_sibling_identities_modes": true
+      }
+    ],
+    "two_owned_metadata_sidecars_absent": true,
+    "private_generated_contents_read_hashed_archived": false,
+    "existing_library_and_other_namespaces_preserved": true,
+    "broad_cache_keychain_or_foreign_cleanup": false,
+    "owned_commands_terminal": true
+  },
+  "retrospective": {
+    "previous_turn": "No progress: repeated verification of already closed Toolport state.",
+    "strategy_change": "Advance one observed changed input through the original source/update owner; complete full source and recovery acceptance, publication and exact cleanup rather than repeat inventories.",
+    "verified_progress": "Official 6033bab package and fifty complete themes now reach the same live ID and six selections; native update/refusal/restoration/rollback fixture and signed full native-backup readback pass.",
+    "unproved": "Warm original-session selection, changed reference reads, useful task outcomes and withdrawal/refusal/restoration remain at their existing consumer owners; remaining eight goal groups are not complete.",
+    "next_action": "Existing authorized consumer owners qualify the changed Hallmark references in their original logical sessions, without replaying the unchanged entry/GUI or restarting user sessions."
+  },
+  "whole_goal_complete": false
+}
