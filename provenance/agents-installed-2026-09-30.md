@@ -15,6 +15,27 @@ local/remote closeout remain separate gates.
 
 ### Latest qualified changes
 
+[Complete RepoWise timeout recovery](agents-installed-2026-09-30.json#native_20261027_RepoWise_complete_recovery_and_official_bounded_path_gate)
+now has independent Root acceptance: all 1,723 original graph/state/vector files
+and their 1,612,941,684 bytes per copy match full hashes, modes and ownership;
+no extra vector files remain. Original Brew SQLite compares all table content
+and schema, including 18,692 pages and 26,910 history rows, without emitting
+private bodies/hashes or creating backup sidecars. All ten complete failed
+produced payloads match their original bytes/modes/owners in the retained
+130,229,575-byte archive. Ten paired native AppleDouble headers are retained;
+their independent pre-archive body identity is unproved. No archive was rebuilt,
+extracted or deleted.
+
+[Official RepoWise Issue 4811](https://github.com/repowise-dev/repowise/issues/4811)
+is published and open; its complete body equals the original owner record.
+It requests a supported bounded separation of source indexing, full rendering
+and configured embeddings. This is a support request, not an implemented fix
+or maintainer acknowledgment of a defect. Fleet alone consumes a supported
+operation or qualified stable remedy before exact preview/current-source/reader
+acceptance. The 85-page refresh, false-fresh module, retired history and original
+Desktop connection remain unqualified. Preserve original preimages and failures;
+do not relabel recovered old data as current or repeat the 18,157-page run.
+
 [Toolport retirement](agents-installed-2026-09-30.json#native_20261027_Toolport_retirement_and_exact_generated_state_cleanup)
 is now implemented on the user's instruction. Its documented connected-runtime
 controls did not demonstrate a necessary incremental benefit over the current
@@ -34,8 +55,8 @@ Desktop server's inspected Unix descriptors do not supply a named listener;
 this does not prove every possible endpoint is absent or establish original-thread
 ownership. No replacement daemon, thread resume, global reload or configuration
 change follows. The actual RepoWise connection remains unqualified. Fleet alone
-investigates its native delta path after qualified timeout recovery; Root does
-not repeat that investigation or the 90-minute update. README now follows the
+consumes the supported-operation gate in official Issue 4811 after complete
+timeout recovery; Root does not repeat its source investigation or the update. README now follows the
 existing necessity-first decision rather than directing another Toolport trial.
 
 [The management-necessity reassessment](agents-installed-2026-09-30.json#native_20261027_management_necessity_reassessment_and_temporary_GUI_closeout)
