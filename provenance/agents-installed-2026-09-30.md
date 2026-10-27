@@ -39,6 +39,12 @@ defect is established. Do not repeat or extend either unchanged input; the origi
 owner must establish a materially changed supported prerequisite before another
 bounded write/readback. Full 85-page freshness, connection and GUI duties stay open.
 
+[The new original scalar provider control](agents-installed-2026-09-30.json#native_20261027_RepoWise_original_scalar_provider_boundary)
+returned READY in 5.7566 seconds with a 45-second deadline, no tools and no
+persisted session. This narrows the failure, but does not qualify complete page
+generation, embedding or original permission equivalence. The sole writer now
+separates those boundaries; neither failed input receives an unchanged retry.
+
 [The official Browser-use stable upgrade](agents-installed-2026-09-30.json#native_20261027_Browser_use_official_stable_and_owned_native_task)
 now matches the full **107-package** native graph. Original Python 3.14.10, five
 export targets and their bytes/modes/ownership remain. All 186 non-RECORD
@@ -98,15 +104,34 @@ owner-qualified. The recorded 33-query audit has no matches, not a zero-risk cla
 No full-project, MCP or hook acceptance follows from the fixture.
 
 [ETHOS alpha.16 publication](agents-installed-2026-09-30.json#native_20261027_ETHOS_alpha16_published_identity_and_adopter_receipt_dependency)
-now has current original GitHub evidence: non-draft **prerelease**, a verified
-signed tag resolving to `d03b2379`, ten uploaded assets and eight checksum rows.
-It is not a general host stable release or platform/hosted-CI proof. The adopter
-owner's complete original output reports all six worktree bindings current,
-target-current and gap-free at the exact source/runtime. Root reads all six rows,
-both live family selectors and the exact installed alpha.16/OpenSpec 1.15.0
-version. Broader content preservation, migration, rollback and closeout are
-not established by this binding check. All eight outcomes and earlier acceptance
-limits remain open.
+retains its signed non-draft **prerelease**, ten assets and six current native
+bindings. The new [complete hosted/payload acceptance](agents-installed-2026-09-30.json#native_20261027_alpha16_complete_hosted_records_and_published_payload_acceptance)
+reads all four original release-runtime results, nine development-host receipts,
+and the exact-source **36-gate** hosted artifact. Its 7,680 tests have zero failures
+and errors, three skips and 95.070785% combined coverage. Root hashes all eight
+published archives/wheels: **1,700,443,804 complete bytes**, all matching both
+original receipt and forge digests. Development artifacts are not release wheels;
+the hosted receipt explicitly does **not** satisfy canonical repository proof.
+
+Fresh installation, cross-repository activation, original command/formation,
+SDK/MCP and recorded native lifecycle/supply journeys passed in their declared
+fixtures. All four release receipts still mark retained-state upgrade, interruption
+recovery and live-consumer-safe uninstall **not qualified**; Windows native Git
+loss is also unqualified. Its workflow allows Windows failure, but this actual job
+and complete native result passed. These are exact boundaries, not a universal
+platform claim. Broader adopter preservation/migration/rollback, selected guest and
+GitLab supply, four native archives and remote cleanup remain required. No accepted
+fresh-install journey is replayed; all eight outcomes remain open.
+
+[Orca's original Brew upgrade](agents-installed-2026-09-30.json#native_20261027_Orca14242_complete_installed_and_exact_cleanup_acceptance)
+is now 1.4.242. Root verifies the actual 7,964-object full file/mode/link set,
+original strict signature and notarization, all 41 preserved public archive members,
+and absence of both exact qualification directories, the download and old Cask
+generation. Reported retirement is 3,145,445,730 logical bytes, not measured disk
+reclamation. The original owner qualifies 614 private metadata rows and isolated
+predecessor recovery; Root does not read private contents or launch the App.
+Full security, runtime/model use and original-session Skill acceptance remain
+unproved. Complete failed originals remain with their native evidence owner.
 
 [The native MEMORY blocked disposition](agents-installed-2026-09-30.json#native_20261026_MEMORY_blocked_native_disposition_and_public_task_preservation)
 is now recorded explicitly, not inferred from an idle App. Its completed owner
