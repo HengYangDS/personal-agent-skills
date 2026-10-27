@@ -46,7 +46,11 @@ three parent consumers remain idle and their future calls are not accepted.
 Root did not terminate or restart those trees. Of 52 native-store protection
 checks, the owner reports **48 unchanged and four changed** in Phoenix/Hindsight
 environments; their cause and writer remain unproved, and no rollback overwrote
-them. All eight outcomes, original-conversation and recovery duties remain open.
+them. Final native cleanup also removed **88** qualified test-cache and broken-alias
+objects; Root verified exact absence, unchanged current uv and complete empty
+output from the successful final Brew cleanup preview. The original Serena public
+reply and final cleanup originals are archived. This does not prove whole-host
+residue absence. All eight outcomes, original-conversation and recovery duties remain open.
 
 [The further frozen Ruff/Grok batch](agents-installed-2026-09-30.json#native_20261027_Ruff0173_Grok0770_complete_native_payload_and_exact_closeout_independent_acceptance)
 is terminal. Ruff **0.17.3** matches all **22** installed objects and retains the
