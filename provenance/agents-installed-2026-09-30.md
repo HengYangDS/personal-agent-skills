@@ -112,9 +112,19 @@ the four projections to `gitlab-ci-local 4.77.0`. Root verifies both signatures,
 the exact four-path commit delta, 38-test output and three transient absences.
 Three full working bodies differ from that isolated commit because unrelated
 hunks are preserved; this is not coherent-source equality or full HEAD proof.
-Python 3.12 editable-build input, native configuration migration, Docker/actual
-CI/hosted acceptance and closeout remain with the original adopter. Its large
-prewrite and required support stay at the native retention owner, not another copy.
+[The signed native composition review](agents-installed-2026-09-30.json#native_20261027_Alphasim_daily_native_composition_read_only_review)
+now approves the scoped `9a868425` source change: ordinary inheritance replaces
+runtime method copying and typing bridges; table execution failures propagate
+without eager replay. Root completed the remaining test/docs review and tracked
+local hook-call audit, and independently read Python **3.12.16** from its original
+tool-cache executable. The native owner's complete receipt binds the qualified
+editable-build input, 25 focused and 1,092 domain tests, ty and strict Ruff;
+these tests were not replayed. External unbound/keyword-call compatibility and
+full raw/cache parity remain unproved. Native configuration migration, coherent
+source/full HEAD proof, Docker/actual CI/hosted acceptance and closeout remain
+with the original adopter. Its large prewrite, full logs, failed evidence and
+required support stay at the native retention owner, not another copy. The complete
+predecessor remains at signed `f2ee33b5`, this section and JSON `/next_actions/4`.
 
 [The original legacy-environment closeout](capability-admission/legacy-venv-native-20261027.json)
 now qualifies exact Hermes cleanup: all 6,414 target-relative manifest objects,
