@@ -27,6 +27,20 @@ is deleted.
 
 ### Accepted slices and remaining limits
 
+[The core caller/adopter correction](agents-installed-2026-09-30.json#native_20261027_RepoWise_original_contract_correction_and_adopter_dependency_binding)
+removes a false prerequisite: current `get_context` documents code-entity targets,
+not arbitrary onboarding wiki IDs. The retained three misses do not prove a
+connection, permission or source defect. Existing supported SDK/file body reads
+remain separate from same-MCP-connection acceptance; no tool or permission was added.
+
+The adopter's eight selected source files and staged blobs match its current
+receipt. Root read the complete native fast output: **3,487 passed, one failed**,
+with type checking successful. Fast is still failed because onboarding names the
+old Python version, while generic ETHOS reference admission blocks its correction.
+The complete local handoff binds four native owner repairs, but delivery to Claude
+is not established. Root neither changes that foreign lane nor publishes its
+source to GitHub. Signed/full, installed, hosted and recovery acceptance remain open.
+
 [The frozen original uv upgrade](agents-installed-2026-09-30.json#native_20261027_UV0136_complete_official_native_upgrade_and_exact_scratch_independent_acceptance)
 is accepted at **0.13.6**: all **26** installed objects match the complete native
 manifest, and all **15** unchanged official regular payload files match the bottle.
@@ -81,8 +95,10 @@ The original Semantica, RepoWise and OpenAI Docs connections rejected their old
 daemon generation without replay, then recovered through the next new operation.
 Root did not register another client, alter configuration or restart an App.
 The complete RepoWise omission expansion restored **67 module titles**, not missing
-overview paragraphs. All three hinted onboarding targets still return **Target
-not found**; the exposed read-only bridge lacks the hinted `get_symbol` tool.
+overview paragraphs. All three hinted onboarding targets returned **Target
+not found** under a code-entity triage contract; the exposed read-only bridge lacks
+the hinted `get_symbol` tool. The caller correction above stops that mistaken
+operation from becoming a prerequisite to supported native document reading.
 Original-ID freshness remains **79/85**. The Docs video route returned 404; the
 known official MCP guide returned all **64,179** characters. Complete retained
 tool replies are in [the byte/mode-verified archive](skill-stack-doctor/original-mcp-bridges-20261027.zip),

@@ -1,0 +1,22 @@
+{
+  "observed_at_utc": "2026-10-27 06:01:12 UTC",
+  "authority": "Current permitted native MCP tool metadata; not an upstream source change",
+  "get_context": {
+    "name": "mcp__repowise_hermes_readonly__repowise_hermes_readonly__get_context",
+    "description": "[repowise-hermes-readonly] Triage card for files / modules / symbols — relationships, not source bytes.\n\n    Returns title, summary, signatures with lines, hotspot bit and\n    decision_record titles. A symbol row without symbol_id is path::name.\n    fix_history (count, age, bug_magnet) appears only on files with counted\n    bug fixes; hotspot is churn. Either is a cue to call get_risk. episodes\n    counts the dated records bound to a target (absent at zero); get_why serves\n    the bodies. A symbol target counts as its file; a module aggregates all\n    beneath it. Batch targets in one call. No source bytes by default:\n    include=[\"skeleton\"] gives the whole file body-elided and line-verified in\n    ONE call, or Read it. Do not call get_symbol per signature.\n    For a rename or update-all-callers task, include=[\"references\"] is the\n    whole edit set when complete.\n\n    Defaults fit 24,000 serialized chars; nonempty ``include`` uses\n    32,000. Reductions carry counts and ``_meta.omitted`` recovery refs;\n    ``_meta.recovery_unavailable`` names a storage failure.\n    Include-gated blocks are projections, not omissions.\n\n    Args:\n        targets: paths, \"path::Symbol\" ids, \"component:<name>\",\n            \"change:<id>\" (pr-123 or a sha), \"package:<name>\".\n        include: opt-in blocks: full_doc | ownership | last_change | callers\n            | callees | references | metrics | community | decisions | skeleton\n            | skeleton+ | health | doc_drift (docs naming it) | symbols\n            (all, not top 15) | changes | provenance | suspects.\n        compact: False adds structure+imports+docstrings.\n        repo: usually omitted.\n        symptom: issue text, error or stack trace suspects ranks on.\n    \n\nMCPorter bridge exposing daemon-managed MCP servers. Tool names are namespaced as server__tool.\n\nexec tool declaration:\n```ts\ndeclare const tools: { mcp__repowise_hermes_readonly__repowise_hermes_readonly__get_context(args: { compact?: boolean; include?: Array<string> | null; repo?: string | null; symptom?: string | null; targets: Array<string>; }): Promise<CallToolResult<{ result: { [key: string]: unknown; }; }>>; };\n```"
+  },
+  "available_repoWise_tool_names": [
+    "mcp__repowise_hermes_readonly__repowise_hermes_readonly__get_context",
+    "mcp__repowise_hermes_readonly__repowise_hermes_readonly__get_dependency_path",
+    "mcp__repowise_hermes_readonly__repowise_hermes_readonly__get_health",
+    "mcp__repowise_hermes_readonly__repowise_hermes_readonly__get_overview"
+  ],
+  "qualification": "Documented get_context targets are code entities. The three onboarding page IDs were outside its documented input contract; their retained Target not found results do not establish permission, transport or document damage. Undocumented page-ID support is not asserted.",
+  "previous_complete_response": {
+    "git_commit": "af11646cbc8fe03f2264d3b88ebbac2c27c5f3cf",
+    "path": "provenance/skill-stack-doctor/original-mcp-bridges-20261027.zip",
+    "member": "repowise-three-onboarding-refusals.json",
+    "archive_sha256": "133357ce2eed938e2702b6669e972417c3b3cee443c6969f75e48f2d1ac237f1"
+  },
+  "scope": "No new get_context call, tool exposure, permission, vendor, reader, service or runtime change; existing native SDK/file body acceptance is separate from same-MCP-connection acceptance."
+}
