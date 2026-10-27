@@ -15,6 +15,20 @@ local/remote closeout remain separate gates.
 
 ### Latest qualified changes
 
+[The mutable operational-source closure](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
+now has independent Root acceptance on the original shared Semantica connection:
+all 34 selected stale node reads refuse; all three complete original-file
+locators and three exact URI searches match the native writer. The locators
+contain no copied status and require reading their actual source files for
+current facts. Twelve complete public custody members retain the source
+preimages, native recovery/publication, original reads and Root results. Native
+history and private-conversation preservation remain writer-qualified, not
+Root private-preimage reconstruction. The foreign stage and released sidecars
+are absent; Root's temporary copy is released after complete remote custody.
+Full-corpus freshness, vector/memory recovery, automatic import prevention,
+unmediated restore and all eight inherited outcomes remain open. Do not repeat
+this closed source operation or reinstall the already-current OrbStack/Setapp.
+
 [Root's original embedded GUI route](cua-driver/root-native-GUI-route-20261028.json)
 reads the current Manager Dashboard through native `com.agentskills.desktop`.
 Its library coverage and all sixteen selected-agent counts agree with native
