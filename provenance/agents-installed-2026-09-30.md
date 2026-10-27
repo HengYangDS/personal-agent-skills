@@ -33,6 +33,17 @@ not arbitrary onboarding wiki IDs. The retained three misses do not prove a
 connection, permission or source defect. Existing supported SDK/file body reads
 remain separate from same-MCP-connection acceptance; no tool or permission was added.
 
+[The complete onboarding consumer packet](agents-installed-2026-09-30.json#native_20261027_RepoWise_complete_public_onboarding_warm_consumer_independent_acceptance)
+now qualifies three full native reads (v11/v14/v12), the visible source-limited guide
+and explicit `freshness_status` correction, plus one restored **8.313-second**
+stored-health MCP call in the original Hermes logical conversation. Root read the
+complete public original, verified both full output-body digests, string/structured
+MCP result equality, the current complete Skill bytes, unchanged installed source
+and exact scratch absence. Actual private-session/GUI/source-page parity remains
+native-owner-qualified. Compression copies are not extra executions or history
+restoration. Do not repeat these accepted reads; six original IDs, 14 retired-body
+obligations and **79/85** original-page freshness remain open.
+
 The adopter's eight selected source files and staged blobs match its current
 receipt. Root read the complete native fast output: **3,487 passed, one failed**,
 with type checking successful. Fast is still failed because onboarding names the
