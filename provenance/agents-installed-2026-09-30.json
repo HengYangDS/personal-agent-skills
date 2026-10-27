@@ -1,4 +1,212 @@
 {
+  "native_20261027_Ruff0173_Grok0770_complete_native_payload_and_exact_closeout_independent_acceptance": {
+    "observed_at_utc": "2026-10-27T04:40:00Z",
+    "scope": "New frozen Ruff/Grok native batch only; no replay of the accepted preceding four upgrades",
+    "complete_predecessor": {
+      "commit": "af11646cbc8fe03f2264d3b88ebbac2c27c5f3cf",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "action_pointers": [
+        "/next_actions/6",
+        "/next_actions/7"
+      ]
+    },
+    "native_owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "native_terminal_receipt": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Brew-stable-candidates-20261027T0420Z/two-native-upgrades-current-stable-and-housekeeping-acceptance.json",
+      "bytes": 6611,
+      "sha256": "43369423ddc80fde80202e08190055b70de2fe0601fdaa532daf930fa3037759",
+      "all_eight_complete_original_ref_bindings_equal": true
+    },
+    "Ruff": {
+      "version": "0.17.3",
+      "original_owner": "Homebrew core",
+      "actual_destination": {
+        "root": "/opt/homebrew/Cellar/ruff/0.17.3",
+        "manifest_sha256": "eded8fdf5098c7683ae6acbb06b6129b9ce2664e765700ab487fc7e78076c928",
+        "expected_objects": 22,
+        "actual_objects": 22,
+        "complete_file_bytes_modes_owners_literal_links_equal": true,
+        "differences": []
+      },
+      "official_bottle_payload_files_owner_verified": 10,
+      "original_installed_formula_test_exit": 0,
+      "complete_native_consumer_receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Brew-stable-candidates-20261027T0420Z/ruff-original-source-and-native-contract.json",
+      "consumer_receipt_sha256": "ba557251eaaced32524d93bcc57837f36a0d94ed06b5a2ba0ec12d8e2ee497fe",
+      "actual_source_diagnostics": {
+        "baseline_exit": 1,
+        "candidate_exit": 1,
+        "equal_existing_findings": 6,
+        "existing_source_fixed": false,
+        "three_complete_original_source_hashes_unchanged": true,
+        "valid_input_exit": 0,
+        "unused_import_refusal_exit": 1,
+        "format_idempotence": true,
+        "py312_target_preserved": true
+      },
+      "tasks_replayed": false
+    },
+    "Grok": {
+      "version": "0.77.0",
+      "original_owner": "Homebrew grok-bot cask",
+      "actual_destination": {
+        "root": "/Applications/Grok Bot.app",
+        "manifest_sha256": "99cc13c2f9f9bf04e86c99e1de17d0a11b3d91998ba4b4a15ab1a3bc924f640f",
+        "expected_objects": 693,
+        "actual_objects": 693,
+        "complete_file_bytes_modes_owners_literal_links_equal": true,
+        "differences": [],
+        "schema_mapping": {
+          "native_manifest_link": "filesystem symbolic link verified by lstat/readlink",
+          "original_literal_type_label_mismatch_retained": 14
+        }
+      },
+      "initial_caller_result": {
+        "root": "/Applications/Grok Bot.app",
+        "manifest_sha256": "99cc13c2f9f9bf04e86c99e1de17d0a11b3d91998ba4b4a15ab1a3bc924f640f",
+        "expected_objects": 693,
+        "actual_objects": 693,
+        "complete_file_bytes_modes_owners_literal_links_equal": false,
+        "differences": [
+          {
+            "path": "Contents/Frameworks/Electron Framework.framework/Electron Framework",
+            "field": "type",
+            "expected": "link",
+            "actual": "symlink"
+          },
+          {
+            "path": "Contents/Frameworks/Electron Framework.framework/Helpers",
+            "field": "type",
+            "expected": "link",
+            "actual": "symlink"
+          },
+          {
+            "path": "Contents/Frameworks/Electron Framework.framework/Libraries",
+            "field": "type",
+            "expected": "link",
+            "actual": "symlink"
+          },
+          {
+            "path": "Contents/Frameworks/Electron Framework.framework/Resources",
+            "field": "type",
+            "expected": "link",
+            "actual": "symlink"
+          },
+          {
+            "path": "Contents/Frameworks/Electron Framework.framework/Versions/Current",
+            "field": "type",
+            "expected": "link",
+            "actual": "symlink"
+          },
+          {
+            "path": "Contents/Frameworks/Mantle.framework/Mantle",
+            "field": "type",
+            "expected": "link",
+            "actual": "symlink"
+          },
+          {
+            "path": "Contents/Frameworks/Mantle.framework/Resources",
+            "field": "type",
+            "expected": "link",
+            "actual": "symlink"
+          },
+          {
+            "path": "Contents/Frameworks/Mantle.framework/Versions/Current",
+            "field": "type",
+            "expected": "link",
+            "actual": "symlink"
+          },
+          {
+            "path": "Contents/Frameworks/ReactiveObjC.framework/ReactiveObjC",
+            "field": "type",
+            "expected": "link",
+            "actual": "symlink"
+          },
+          {
+            "path": "Contents/Frameworks/ReactiveObjC.framework/Resources",
+            "field": "type",
+            "expected": "link",
+            "actual": "symlink"
+          },
+          {
+            "path": "Contents/Frameworks/ReactiveObjC.framework/Versions/Current",
+            "field": "type",
+            "expected": "link",
+            "actual": "symlink"
+          },
+          {
+            "path": "Contents/Frameworks/Squirrel.framework/Resources",
+            "field": "type",
+            "expected": "link",
+            "actual": "symlink"
+          },
+          {
+            "path": "Contents/Frameworks/Squirrel.framework/Squirrel",
+            "field": "type",
+            "expected": "link",
+            "actual": "symlink"
+          },
+          {
+            "path": "Contents/Frameworks/Squirrel.framework/Versions/Current",
+            "field": "type",
+            "expected": "link",
+            "actual": "symlink"
+          }
+        ]
+      },
+      "schema_correction": "Original manifest uses type=link for filesystem symbolic links. All14 initial differences are label-only; every observed path/file byte/mode/owner/literal target matched. Explicit schema mapping uses the retained result, not another relaxed hash replay or installation mutation.",
+      "official_signature_and_Gatekeeper": "Native owner verified; no Root App launch",
+      "model_login_GUI_business_use_accepted": false
+    },
+    "native_recovery": {
+      "initial_Brew_exit": 1,
+      "cause": "Same batch owned read-only Grok image mount caused resource busy; Ruff already installed",
+      "only_owned_mount_ejected": true,
+      "Grok_only_changed_input_retry_exit": 0,
+      "initial_failure_preserved": true,
+      "vendor_or_security_settings_changed": false
+    },
+    "exact_cleanup": {
+      "Root_independent_absent": [
+        "/private/tmp/native-stable-20261027T0420Z",
+        "/opt/homebrew/Cellar/ruff/0.17.2",
+        "/opt/homebrew/Caskroom/grok-bot/0.75.8"
+      ],
+      "native_owned_scratch_objects_removed": 2015,
+      "native_logical_regular_bytes_removed": 118651293,
+      "physical_reclamation_measured": false,
+      "raw_originals_and_Brew_archives_preserved": true,
+      "predecessor_rollback_executed": false,
+      "complete_predecessor_binary_backup": false
+    },
+    "security_limits": {
+      "Ruff_Cargo_registry_packages": 502,
+      "Ruff_new_advisory_pairs": 0,
+      "Ruff_existing_advisories_retained": true,
+      "Grok_identified_native_packages": 6,
+      "Grok_asar_packages_identified": 0,
+      "Grok_identified_package_matches": 0,
+      "exhaustive_embedded_or_exploitability_proof": false
+    },
+    "existing_auto_updated_Apps": {
+      "OrbStack": "Native owner actual2.2.5/21124 and strict signature accepted; Brew receipt still2.2.4/21120",
+      "Setapp": "Native owner actual3.57.2/162 and strict signature accepted; Brew receipt still3.57.0/160",
+      "redundant_reinstall_or_service_restart": false,
+      "metadata_drift_and_workload_reacceptance": "Retained separately; Root does not treat cask receipt equality as actual installed-bundle currency"
+    },
+    "scoped_currency": "Native frozen batch reports no actual pending Brew formula/UV direct/Mise/MAS same-product upgrade. Two greedy cask rows are already auto-updated App receipt drift; same-name public archify is a different publisher. This is not every project/guest/service workflow or whole Goal acceptance.",
+    "preserved_prior_closure": {
+      "commit": "af11646cbc8fe03f2264d3b88ebbac2c27c5f3cf",
+      "remote_complete_tree_entries": 6773,
+      "complete_changed_blobs": 3,
+      "Root_source_temporary_files_retired": 9,
+      "logical_bytes": 123320,
+      "source_stage_absent": true,
+      "full_ten_member_public_archive_preserved": true,
+      "Markdown_regressions_passed": 20
+    },
+    "remaining_scope": "All eight outcomes remain active; configured useful tasks, natural triggering, warm-consumer lifecycle, original onboarding route/remaining6 RepoWise IDs/history, unifiedGUI/consent, MEMORY sixRepair2, ETHOS/adopter/archive/supplier/retained recovery and exact final closure remain with their existing owners",
+    "whole_goal_complete": false
+  },
   "native_20261027_Four_native_upgrade_original_MCP_recovery_and_exact_closeout_independent_acceptance": {
     "observed_at_utc": "2026-10-27T04:33:00Z",
     "scope": "Close the accepted four native host upgrades and Root original-connection recovery; preserve all eight outcomes and every unqualified consumer/recovery duty",
@@ -4592,8 +4800,8 @@
     "Complete MCP results, consent and lifecycle | Sole Hermes/RepoWise/native owners; Root public-original acceptance | Next: the native owner resolves the exact three onboarding target mismatch using an already exposed supported route, then qualifies complete original-connection reads; no guessed get_symbol, permission widening or repeated failed targets. Root original overview transport recovery, all67 omitted module-title expansion and full64179-character official Docs guide are accepted at /native_20261027_Four_native_upgrade_original_MCP_recovery_and_exact_closeout_independent_acceptance; all three onboarding targets returned Target not found. Keep exact remaining6 source-semantic dispositions/14 retired-history-prose recovery and original-ID79/85 freshness open; do not replay75 or count regenerated summaries twice. Preserve current0.59 same-connection withdrawal/refusal/restoration, consent/marketplace/unifiedGUI, CC Switch4021 supported store/credential isolation and recovery, MagpieStable/Library-only and null/reload duties. Complete original calls and failed routes have full archive custody; no DB edit, vendor patch, protected restart or unchanged retry. Full predecessor scope: 74c96fac30a922a61408d068aebb401c619ec536:provenance/agents-installed-2026-09-30.json#/next_actions/3. Review2026-10-28.",
     "One native task-artifact completion contract | Existing ETHOS source/native-handoff writer, adopter owner019f4fbf-b0b7-7e22-85ea-9c546512972e and DDWG; Root public acceptance | Next: finish changed remaining adopter preservation/migration/recovery, remaining platform/supplier transitions, current-artifact retained upgrade/rollback, four native Change archives and exact retirement through current owners. /native_20261027_ETHOS_alpha16_published_identity_and_adopter_receipt_dependency now accepts official prerelease tag3c94af0f/source d03b2379/10 assets/8 checksum rows, complete native six-worktree current/target_current observations and both live family selectors plus exact installed alpha.16/OpenSpec1.15.0 identity. /native_20261027_alpha16_complete_hosted_records_and_published_payload_acceptance additionally accepts four release-runtime receipts, all8 actual published payload digests, nine complete development-host receipts and36-gate hosted evidence. Original receipts leave retained upgrade/interruption/safe-uninstall and Windows native-Git-loss unqualified; hosted evidence explicitly does not satisfy repository proof. Do not repeat accepted fresh installation or unchanged bindings. Broader migration/rollback, GitLab/guest supply and native archives remain required. Preserve source/handoff custody, one unproven generation/85 installation duties outside accepted scope, npm/advisory/nested-audit limits, failed originals, seven bounded completions, general retained-topic task3.2, DR-0016 and DDWG2.40/3.5. Prior3764e94c/bootstrap9ee5611a/GitHub1830-blob proof remain dated predecessor scope, not alpha.16 source proof. Root performs no foreign source/test/Lease/lifecycle/tag/cleanup or lock effect. Complete predecessor obligations: ba14152b24bb2ae4890c2f7ad29e278e74b31536:provenance/agents-installed-2026-09-30.json#/next_actions/4.",
     "Active-work retrospective and MEMORY closure | Existing MEMORY/AIGW-Hindsight source/page owner; Root public-source and report qualification | Next: preserve the stopped BLOCKED disposition, not a live wait. Reopen production only when the original owner supplies materially changed supported exact-source retrieval and terminal final-candidate rejection preserving the prior page; then qualify at most one native generation and actual-browser/citation acceptance. /native_20261026_MEMORY_blocked_native_disposition_and_public_task_preservation binds signed c0bfd0748/e06f72a5, the complete 184,799-byte public plan/blob and all 54 unchanged task statements. The nine-original import retains its prior accepted scope; synthesis, GUI and all six Repair2 duties remain incomplete. Private source/history/retention, whole-chain budget/membership, individual official guard-equivalence and concurrent global-row preservation remain owner-qualified or unproved. Preserve the exceeded deadline, background automatic refresh and 118 missing call-log rows. No Root resume, renewal, restart, unchanged tests/reimport/synthesis or replacement mechanism. Review about 60 active minutes and before closeout without a scheduler. Complete predecessor scope: a50e20d7d86450b444c586ed8ec93cef847e5cb9:provenance/agents-installed-2026-09-30.json#/next_actions/5.",
-    "Latest-stable maintenance | Existing native installation owners; Hermes Graphify/RepoWise writer; Fleet warm consumers; Root acceptance | Next: native writer completes the newly frozen Ruff0.17.3/Grok0.77.0 original acceptance and cleanup, then remaining supplier/Runner/warm/guest/service duties. Root independently accepts the current Python4661/4170 full objects/files and exact one-cache delta, MCPorter6747/6533 and diff-cover667/621; the valid bytecode cache remains and the original extra-object failure is preserved; original four-upgrade native tests, Claude official276185504-byte member parity, three original MCP connection recovery and exact old-keg/acquisition cleanup are accepted at /native_20261027_Four_native_upgrade_original_MCP_recovery_and_exact_closeout_independent_acceptance. Predecessor rollback and complete predecessor dependency custody remain unproved; preserve those limits and current native reinstall caches. Do not replay accepted tasks or endlessly chase releases published during acceptance. Preserve Graphify/Orca/Browser-use/Scanner/diff-cover accepted scope, security and four failed-profile witness gaps, Semble Transport/safety-denied hold, Runner19.4.1/rejected19.5.1 and2026-11-02 review, project389 published-SHA guest-CI/host127, Python312/project locks, Qwen nonuse, models, credentials and every prior recovery/failed-original obligation. Whole-machine currency remains unproved. Complete predecessor obligations: 74c96fac30a922a61408d068aebb401c619ec536:provenance/agents-installed-2026-09-30.json#/next_actions/6.",
-    "Exact local and remote closeout | Root and every changed native owner | Next: close the remaining warm/source/recovery/adopter duties through their named owners. This batch publishes the four-upgrade/original-MCP acceptance and complete output archive, verifies affected remote blobs/tree/modes, and retires only nine qualified temporary source files; final command evidence remains in the original conversation. Native oldPython3.15.1/MCPorter0.16.0 kegs and both Claude acquisition paths are independently absent; the original verified Brew Claude cache remains. Accepted local cleanup is not completed predecessor rollback or all-consumer recovery. The new receipt /native_20261027_Four_native_upgrade_original_MCP_recovery_and_exact_closeout_independent_acceptance preserves these limits, all eight outcomes and predecessor obligations. Keep remaining warm Skills/plugins, source/history/templates, six MEMORY Repair2, adopter/supplier delivery, Cua runtime release, native registers, original three-onboarding route and consent/marketplace/GUI acceptance open with existing owners. Preserve previous complete custody/private limits, four unwitnessed copied-profile effects and2026-10-28 review. Do not repeat74c96fac publication, its CC Switch stage cleanup, Browser-use/OMH/Orca/Alpha16 accepted closure or unchanged tests. No history rewrite, gc, blanket prune, retired fixture or App launch. Complete predecessor obligations: 74c96fac30a922a61408d068aebb401c619ec536:provenance/agents-installed-2026-09-30.json#/next_actions/7."
+    "Latest-stable maintenance | Existing native installation owners; Fleet warm/guest/service consumers; Root acceptance | Next: advance the remaining native supplier/Runner/warm/guest/service and actual-workload obligations at their original owners, not accepted frozen host upgrade replay. Current Ruff0.17.3/Grok0.77.0 native tests/full22/693-object binding/exact cleanup are terminal at /native_20261027_Ruff0173_Grok0770_complete_native_payload_and_exact_closeout_independent_acceptance; the preceding four native upgrades and valid Python cache delta remain accepted. Preserve existing-source findings, embedded-security/predecessor rollback limits, OrbStack/Setapp actual stable bundles and separate receipt drift, all earlier Graphify/Orca/Browser-use/Scanner acceptance and four unwitnessed profile effects. Keep Semble Transport/safety-denied hold, Runner19.4.1/rejected19.5.1 and2026-11-02 review, project389 guest-CI/host127, Python312/project locks, Qwen nonuse, original models/credentials and every recovery/failed-original duty. Do not endlessly chase releases arriving during acceptance. Full predecessor obligations: af11646cbc8fe03f2264d3b88ebbac2c27c5f3cf:provenance/agents-installed-2026-09-30.json#/next_actions/6.",
+    "Exact local and remote closeout | Root and each changed native owner | Next: finish the remaining warm Skills/plugins, source/history/template, sixMEMORY Repair2, adopter/supplier, Cua runtime release, native registers, original three-onboarding route and consent/marketplace/GUI duties through existing owners, publishing full affected changes and removing only released exact effects. Reuse af11646 complete remote6773-tree/three-blob/ten-member archive and nine-file temporary-source retirement plus the new Ruff/Grok terminal acceptance; do not repeat accepted publication, tests, old-keg/acquisition/stage cleanup, App launches or retired fixtures. Preserve complete evidence/recovery, private-owner qualifications, four unwitnessed copied-profile effects and2026-10-28 review. No history rewrite, gc or blanket prune. Full predecessor obligations: af11646cbc8fe03f2264d3b88ebbac2c27c5f3cf:provenance/agents-installed-2026-09-30.json#/next_actions/7."
   ],
   "expanded_risk_classification": {
     "entries": 329,

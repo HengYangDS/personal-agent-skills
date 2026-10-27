@@ -27,6 +27,18 @@ is deleted.
 
 ### Accepted slices and remaining limits
 
+[The further frozen Ruff/Grok batch](agents-installed-2026-09-30.json#native_20261027_Ruff0173_Grok0770_complete_native_payload_and_exact_closeout_independent_acceptance)
+is terminal. Ruff **0.17.3** matches all **22** installed objects and retains the
+same six existing source findings; native valid/refusal and formatter-idempotence
+controls passed without changing publisher code. Grok Bot **0.77.0** matches all
+**693** objects, with the original manifest's `link` label mapped explicitly to
+filesystem symbolic links; the caller's initial label mismatch remains recorded.
+Official signature acceptance is owner-qualified, not a launched or authenticated
+Grok workflow. The old keg, old cask and exact scratch root are independently absent.
+OrbStack and Setapp already have current stable bundles; their stale Brew receipt
+metadata is not repaired by redundant installation or service restart. Recovery,
+embedded-security and running-workload limits remain explicit.
+
 [Four original native upgrades and Root MCP recovery](agents-installed-2026-09-30.json#native_20261027_Four_native_upgrade_original_MCP_recovery_and_exact_closeout_independent_acceptance)
 now have final native receipts. MCPorter **0.16.1** matches all **6,747** installed
 objects and **6,533** files; diff-cover **11.0.0** matches all **667** objects and
