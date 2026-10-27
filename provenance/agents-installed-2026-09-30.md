@@ -27,6 +27,37 @@ is deleted.
 
 ### Accepted slices and remaining limits
 
+[The original RepoWise 85-page batch](agents-installed-2026-09-30.json#native_20261027_RepoWise_original85_terminal_and_native_batch_strategy)
+ended at its hard deadline with **zero new bodies**, according to its sole writer.
+The reported native mechanism saves bodies only after the full generation batch;
+Root does not repeat that batch. The writer verifies preserved pages/history/
+vectors, then attempts one original small write/readback with a 300-second
+caller deadline inside the unchanged first execution window. Full 85-page
+freshness and connected/GUI acceptance remain open; a single page cannot replace
+them. Private preservation and source diagnosis remain owner-qualified pending
+complete public originals.
+
+[The official Browser-use stable upgrade](agents-installed-2026-09-30.json#native_20261027_Browser_use_official_stable_and_owned_native_task)
+now matches the full **107-package** native graph. Original Python 3.14.10, five
+export targets and their bytes/modes/ownership remain. All 186 non-RECORD
+publisher files match; 89 unchanged distributions retain all 6,019 recorded
+files. The original CLI reports its Harness backend 0.1.13; this is distinct
+from the independently verified Browser-use package 0.13.14. Known advisory
+identifier matches fall **81 to 73**, with no additional identifier, not zero
+vulnerabilities or an exploitability claim.
+
+Candidate, safe root rollback retaining patched dependencies, and the actual
+installed package read the complete public DOM in a real headless browser.
+Native spawned PID, executable/arguments and CDP browser PID agree; recorded
+process cohorts and three witnessed temporary profiles are absent. No model,
+account, user browser/profile or Manager selection was changed. Earlier caller
+errors and independent review remain in 88 complete public originals, alongside
+the full 14,141-object historical runtime. Generated HOME/profile values are
+not archived. Four earlier failed observers lost their random copied-profile
+paths: exact ownership/absence is **unproved**, so no name-based deletion occurs.
+The current temporary stage retires only after signed receipt readback.
+The native Codex feed is up to date; no App update or restart was performed.
+
 [The original OMH organization and gh maintenance batch](agents-installed-2026-09-30.json#native_20261027_OMH_native_tags_and_GH21033_exact_closeout)
 closes ten missing native tags: five operations, four agent-tooling and one
 planning. All **272 packages, 584 deployment pairs and 111 library-only choices**
@@ -43,8 +74,9 @@ actual version and all 255 public comparison rows. Native authenticated-consumer
 private-metadata and holder/cleanup claims remain owner-qualified. The old/new
 scan retains `GO-2026-5932` without a new ID; trusted-repository use and no
 OpenPGP input remain required. This does not prove every tool or service current.
-Root next qualifies Browser-use 0.13.14; the existing MCP writer alone qualifies
-Graphify 0.9.96. All eight outcomes and earlier acceptance limits remain open.
+Root now accepts original UV **Browser-use 0.13.14** below; the Hermes writer
+alone completed Graphify 0.9.96 and its complete public receipt remains to be
+accepted. All eight outcomes and earlier acceptance limits remain open.
 
 [The native MEMORY blocked disposition](agents-installed-2026-09-30.json#native_20261026_MEMORY_blocked_native_disposition_and_public_task_preservation)
 is now recorded explicitly, not inferred from an idle App. Its completed owner
