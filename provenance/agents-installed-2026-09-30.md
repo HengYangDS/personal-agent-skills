@@ -91,6 +91,19 @@ estimate, not measured disk reclamation. This current preservation scope does
 not explain the three earlier Phoenix/Hindsight metadata differences. No cache
 sweep, service restart or original MCP call was repeated by Root.
 
+[The original Brew cache cleanup](agents-installed-2026-09-30.json#native_20261027_original_Brew_cleanup_independent_current_readback_and_closeout)
+completed through its native owner with a **90-second deadline / exit zero**, with about
+**2.23 GB of selected logical bytes** retired; physical reclamation is unmeasured.
+Root independently verifies all **149** nested npm-cache paths absent and all
+**60** original log hashes, modes and owners equal. Three generated cache paths
+are now present, three API metadata files changed and eight new cache objects
+are retained. Their old-object identity and causal writer are unproved. The
+complete native version read differs only for the later AWS S3/AWS CLI/ty batch
+reported by its existing owner; Root has not replayed those functional tests.
+This is scoped housekeeping acceptance, not unchanged-current-cache or whole-host
+currency. Complete public originals are retained; no cleanup or empty preview
+was repeated.
+
 [The frozen Toolport GUI trial](agents-installed-2026-09-30.json#native_20261027_original_Toolport_GUI_and_UV_cache_qualification_and_exact_closeout)
 passed official-payload signature and notarization checks, but its hidden-window
 native read timed out. No GUI/catalog navigation or human argument approval
