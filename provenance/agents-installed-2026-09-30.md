@@ -101,8 +101,9 @@ are retained. Their old-object identity and causal writer are unproved. The
 complete native version read differs only for the later AWS S3/AWS CLI/ty batch
 reported by its existing owner; Root has not replayed those functional tests.
 This is scoped housekeeping acceptance, not unchanged-current-cache or whole-host
-currency. Complete public originals are retained; no cleanup or empty preview
-was repeated.
+currency. Complete public originals were signed and fully read back remotely
+before the exact nineteen-file Root stage was retired. Foreign originals remain
+unchanged; no cleanup or empty preview was repeated.
 
 [The frozen Toolport GUI trial](agents-installed-2026-09-30.json#native_20261027_original_Toolport_GUI_and_UV_cache_qualification_and_exact_closeout)
 passed official-payload signature and notarization checks, but its hidden-window
