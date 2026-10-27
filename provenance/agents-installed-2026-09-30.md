@@ -105,6 +105,23 @@ Python 3.12 editable-build input, native configuration migration, Docker/actual
 CI/hosted acceptance and closeout remain with the original adopter. Its large
 prewrite and required support stay at the native retention owner, not another copy.
 
+[The original legacy-environment closeout](capability-admission/legacy-venv-native-20261027.json)
+now qualifies exact Hermes cleanup: all 6,414 target-relative manifest objects,
+fourteen empty parents and one Brew cache target are absent. The manifest contains
+5,842 regular files and 126,149,398 logical bytes, not measured disk reclamation.
+Root preserves both complete original records and verifies their declared namespace
+before accepting absence. The original owner qualifies all 13,256 current PM
+objects, launchers, configuration metadata and Git preservation; Root does not
+infer that guarantee from directory existence or inspect private configuration.
+No Root deletion, signal, native restart or shared-register write occurred.
+
+The same closeout identifies three exact UV predecessor bindings from the complete
+original witness. Neither older public Phoenix receipt matches its 9,006-byte
+preimage, so neither is a recovery input. All three Phoenix/Hindsight differences
+remain unresolved; their original owner must retrieve legitimate matching originals
+before native recovery and affected-consumer acceptance. No guessed restoration,
+unknown-state overwrite or repeated global inventory is justified.
+
 ### Remaining acceptance and execution
 
 Follow `/next_actions` for warm Cua/Hermes/Claude full-body and reversible lifecycle,
