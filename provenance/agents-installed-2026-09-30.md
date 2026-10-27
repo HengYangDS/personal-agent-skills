@@ -772,11 +772,9 @@ collections; the two original timer processes are absent at acceptance.
 The native owner qualifies all **18,706 page rows / 26,827 version rows**, state,
 configuration and frozen source as unchanged; Root reads public originals only.
 The complete plan is accepted, not actual refresh or general root-cause repair.
-Next the sole writer qualifies native vector synchronization and recovery, then
-executes the approved exact 85-page refresh within the existing **3,600-second**
-upper bound. Preserve failed originals, unchanged provider/model/capture and all
-remaining freshness, restore and connected-lifecycle obligations; no preview replay,
-automatic restoration, shared-model restart or vendor patch.
+The [two-page native result and complete original bridge readback](agents-installed-2026-09-30.json#native_20261027_RepoWise_two_original_pages_complete_bridge_and_forward83_acceptance) now pass. Root independently reads both complete current bodies through the existing MCP connection: **5,249 / 5,844 bytes**, equal to the preserved original responses, indexed/live commit **57fd07fbf9e3** and fresh metadata. The owner qualifies both prior bodies in native history, all **26,827** earlier history rows and **83** unselected vectors. Native outline placement and post-generation state change by design; whole-row or state-byte equality is not claimed. The first rejected verifier remains with the complete public originals. Source-semantic accuracy, private-store recovery and original Hermes GUI remain separate unproved scopes.
+
+The remaining exact **83 pages** are executing once through the original owner, exec **5789** / native timeout PID **34686**, with a fixed deadline of **2026-10-27 02:30:23 UTC**. The original model and saved configuration stay unchanged; documented single-call low effort and a concurrency cap of four are explicitly changed inputs, not measured throughput or a user-selected stored policy. The original failed **3,600 / 300 / 600-second** attempts remain preserved. Resolve the existing handle, verify every remaining body/history/vector and original consumer, then release only qualified recovery; no accepted-page replay, renewed failed budget, automatic restoration, shared-model restart or vendor patch. All **85** pages and connected-lifecycle/GUI obligations remain required.
 
 Complete originals stay with their native owner; no unchanged preview or Root index write follows.
 
