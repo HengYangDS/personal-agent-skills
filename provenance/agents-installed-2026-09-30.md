@@ -52,10 +52,22 @@ keg/cache/released-recovery paths are absent. Original native tests remain
 owner-qualified, not replayed. This is not vulnerability-free, backward-reinstall,
 whole-cache equality or universal latest-stable acceptance.
 
-The MEMORY owner separately resumed bounded read-only Semantica mapping/closeout
-under signed `ff7abdc`; the historical whole-roadmap goal remains BLOCKED. None of
-the six Repair2 obligations, production restoration safety or generated-quality
-acceptance is completed by that owner-entry correction.
+[The MEMORY source-map closeout and Hermes reopening boundary](capability-admission/memory-source-map-and-Hermes-reopen-20261027.json)
+now correct two native-owner prerequisites. MEMORY completes its bounded read-only
+map/closeout under signed `7abba26`; all three public documents match that commit,
+and all 54 original task statements/states and six unchecked repairs are preserved.
+Its owner resolves 27 identity ambiguities and four lossless URI equivalents;
+7,303 nodes have complete version bindings, while eight mapped roles remain
+incomplete and 142 unmatched nodes retain structural classification. Root does not
+read the private mapping or infer lost originals. A separately current withdrawal
+authority, production-safe restoration and all six Repair2 remain unqualified.
+
+The original Hermes away/reopen journey failed to retain the selected reset child:
+async load returned to its parent without the warm final marker. Its native owner
+retains the final row; neither data loss nor a cause is proved. The 146,969 ms
+journey exceeded its planned 120,000 ms; this is not deadline-compliant acceptance.
+Fleet alone diagnoses native identity/recovery. The earlier complete warm Skill
+read/use remains accepted, not original-window persistence or full recovery.
 
 ### Remaining acceptance and execution
 
