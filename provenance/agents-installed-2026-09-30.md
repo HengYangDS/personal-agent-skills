@@ -15,6 +15,18 @@ local/remote closeout remain separate gates.
 
 ### Latest qualified changes
 
+[The original warm manage-skills task](manage-skills/native-warm1431-public-20261027.json)
+now qualifies one actual Hermes read/use: the complete 18,351-byte official 1.43.1
+body equals the central, Codex and Hermes sources, and the full answer correctly
+distinguishes CLI bridge selection, update removal holds and destructive source
+force. Root retains both complete public outputs with exact bytes/modes. The
+native owner qualifies the original logical conversation, visible response and
+43 session/1,672 message ID-length preservation after correcting its compression
+classification; Root does not inspect private history or claim byte preservation.
+General natural selection, remaining Skill withdrawal/refusal/restoration and new
+live source/history/vector rollback remain open. No test, source update, GUI
+journey or session restart was replayed by this qualification.
+
 [The original Semantica offline route](capability-admission/semantica-original-offline-route-20261027.json)
 now passes one explicit four-node fixture: replaying complete historical withdrawals
 on an unpublished native graph removes the old document/chunk and preserves the
