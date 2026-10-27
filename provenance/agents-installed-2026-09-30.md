@@ -13,7 +13,18 @@ They do not replace the complete inherited requirements. Full publisher sources,
 actual consumer use, withdrawal/refusal/restoration, consent, recovery and exact
 local/remote closeout remain separate gates.
 
-### Verified changes in this batch
+### Latest qualified changes
+
+[The original Semantica offline route](capability-admission/semantica-original-offline-route-20261027.json)
+now passes one explicit four-node fixture: replaying complete historical withdrawals
+on an unpublished native graph removes the old document/chunk and preserves the
+new version and unrelated peer. Original in-process MCP node/search/neighbors and
+native reload refuse the removed members. Retracking clears the latest invalidated
+flag, so that flag alone cannot govern restoration. Root verifies all five complete
+originals, seven current native source bodies and exact fixture absence without
+replaying the case. Production aliases/support, a separately current trusted
+withdrawal authority, publication/live-reader recovery and memory/vector revocation
+remain unqualified; the fixture implements no automatic guard or production change.
 
 [The compact supply receipt](capability-admission/native-approved-supply-20261027.json)
 qualifies existing Homebrew gitlab-ci-local **4.77.0**: five installed files,
