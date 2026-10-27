@@ -1,4 +1,195 @@
 {
+  "native_20261027_UV_managed31216_original_memory_services_independent_acceptance": {
+    "observed_at_utc": "2026-10-27T12:32:32.242261+00:00",
+    "scope": "Independent current native service/runtime and exact custody acceptance of the existing Fleet upgrade; no Root service, store, source, model, credential or session mutation.",
+    "native_owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "complete_predecessor": {
+      "commit": "c00803a8dd40a317668242a6fb6a882fa0f82a79",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "action_pointers": [
+        "/next_actions/6",
+        "/next_actions/7"
+      ]
+    },
+    "original_public_custody": {
+      "path": "provenance/skill-stack-doctor/UV-managed31216-native-services-20261027.zip",
+      "bytes": 7252,
+      "sha256": "3fed49294f9569db79aa320ef2fa46d8b3c9357903e6079bc937d18625de427b",
+      "complete_members": 11,
+      "logical_original_bytes": 16800,
+      "members": [
+        {
+          "member": "preflight.json",
+          "bytes": 2429,
+          "sha256": "a3d180a9bff70e217f72354d6075a80b59c69515b1e39cc6ab26bfe47af7c3d8",
+          "mode": "0644"
+        },
+        {
+          "member": "native-upgrade.stdout",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": "0644"
+        },
+        {
+          "member": "native-upgrade.stderr",
+          "bytes": 198,
+          "sha256": "a7ad2ab4389667f4dba9f7a57e3cb11b3a0ca7f774b883745855a58ff1ea7ac9",
+          "mode": "0644"
+        },
+        {
+          "member": "original-env-package-inventory.json",
+          "bytes": 2323,
+          "sha256": "25849194f03fa93add5a3859ea80b1a16c1d91af565dbe34d98006f0b2721a02",
+          "mode": "0644"
+        },
+        {
+          "member": "upgraded-env-package-inventory.json",
+          "bytes": 2323,
+          "sha256": "93735afbe0cfb3baff729ac6df0429a29ceeb312042ca2bdd2c1300170397ec2",
+          "mode": "0644"
+        },
+        {
+          "member": "original-consumer-native-runtime-acceptance.json",
+          "bytes": 923,
+          "sha256": "af3194e93c5d3e297eaf649ea3cea10227e8e77b41c786510640508050348856",
+          "mode": "0644"
+        },
+        {
+          "member": "exact-old-python-retirement-preview.json",
+          "bytes": 6267,
+          "sha256": "5dab4bf46448263ba2cc0488e1675bf8b7f203ae33741f76f1cff46c2687acf3",
+          "mode": "0644"
+        },
+        {
+          "member": "native-exact-retirement.stdout",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": "0644"
+        },
+        {
+          "member": "native-exact-retirement.stderr",
+          "bytes": 129,
+          "sha256": "88e01e494cbdc33b59985adbf31002042d902ffcccd3ba963d9e0b93a8a7750a",
+          "mode": "0644"
+        },
+        {
+          "member": "acceptance-and-exact-cleanup.json",
+          "bytes": 875,
+          "sha256": "266f5d2aabfb4e9b1952d17bbb34e552d3b2a65468bcf87cd45c1b03abd1ae5d",
+          "mode": "0644"
+        },
+        {
+          "member": "current-original-mcp-readback.json",
+          "bytes": 1333,
+          "sha256": "29654496cac0c4a3f602a1d11eb1fb3a6e81032740a6b358bd3d825ade9ba9d5",
+          "mode": "0644"
+        }
+      ],
+      "source_originals_preserved": true,
+      "foreign_register_recovery_preserved": true
+    },
+    "independent_current_qualification": {
+      "observed_at_utc": "2026-10-27T12:32:32.242261+00:00",
+      "qualification": "Current independent native service/runtime and exact preservation checks; no restart/write/private memory reads",
+      "source_environment_checks": [
+        {
+          "path": "/Users/yheng/projects/agent-memory/uv.lock",
+          "sha256": "3f290ff316da6a48ece46b5535d8726164c9bd17246899a4bcd75a5dfe9f8388",
+          "mode": 33188,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/projects/agent-memory/pyproject.toml",
+          "sha256": "f964b00c6f94779fd16938ef6af97f7a1eac69f3d799c40df46b38b7605dc856",
+          "mode": 33188,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/projects/agent-memory/.venv/pyvenv.cfg",
+          "sha256": "198f540086810b6b4c843fcf038a3837308b782e9fce9f19feb9335f04483d81",
+          "mode": 33188,
+          "uid": 501,
+          "gid": 20
+        }
+      ],
+      "original_context": {
+        "cwd": "/Users/yheng/.hermes/hermes-agent",
+        "isolated": false,
+        "python": "3.12.16 (main, Oct 26 2026, 13:59:40) [Clang 23.1.3 ]",
+        "metadata_pair_count": 89,
+        "exact_pre_and_post_pair_equality": true
+      },
+      "isolated_environment": {
+        "cwd": "/Users/yheng/projects/agent-memory",
+        "isolated": true,
+        "python": "3.12.16 (main, Oct 26 2026, 13:59:40) [Clang 23.1.3 ]",
+        "metadata_pair_count": 88,
+        "ambient_metadata_excluded": [
+          [
+            "hermes-agent",
+            "0.0.0"
+          ]
+        ]
+      },
+      "services": [
+        {
+          "label": "local.agent-memory.gui",
+          "pid": 79399,
+          "loaded_runtime": [
+            "/Users/yheng/projects/agent-memory",
+            "/Users/yheng/Library/Application Support/uv/python/cpython-3.12.16-macos-aarch64-none/bin/python3.12"
+          ],
+          "plist_metadata_equal": true
+        },
+        {
+          "label": "local.agent-memory.mem0",
+          "pid": 79020,
+          "loaded_runtime": [
+            "/Users/yheng/projects/agent-memory",
+            "/Users/yheng/Library/Application Support/uv/python/cpython-3.12.16-macos-aarch64-none/bin/python3.12"
+          ],
+          "plist_metadata_equal": true
+        }
+      ],
+      "exact_old_python_absent": "/Users/yheng/Library/Application Support/uv/python/cpython-3.12.15-macos-aarch64-none",
+      "owner_witnessed_retired_regular_files": 1913,
+      "owner_witnessed_retired_logical_bytes": 71364905,
+      "old_pids": {
+        "1346": "absent",
+        "58512": "absent"
+      },
+      "preserved_native_python_object_count": 11,
+      "gui_http": {
+        "status": 200,
+        "bytes": 21405,
+        "title": "Agent Memory · Mem0"
+      },
+      "limits": [
+        "The original doctor reports process metadata, not provider, populated-memory or all-consumer health.",
+        "No GUI interaction or private recall/list reads repeated.",
+        "Plist size/mode/owner and native entry metadata do not prove complete plist-byte equality.",
+        "Deleted historical file count/bytes are owner-witnessed; Root verifies exact root absence.",
+        "The initial isolated comparison used a different context; its refusal was caller-side package-count mismatch, not a product defect."
+      ]
+    },
+    "native_doctor_observation": {
+      "tool": "mcp__agent_memory__memory_doctor",
+      "workspace": "/Users/yheng/.hermes/hermes-agent",
+      "scope_id": "project:0c8963c718682d804cbf1c5f",
+      "observed_at_utc": "2026-10-27T12:30:43.502901+00:00",
+      "process_id": 79020,
+      "python": "3.12.16",
+      "configured": true,
+      "backend_initialized": true,
+      "backend_health": "unverified",
+      "qualification": "Original MCP call completed; current installed/runtime fields only. Its dated embedded snapshot is not refreshed acceptance; no private list or recall was repeated."
+    },
+    "native_owner_version_boundary": "Preflight says uv0.13.5; current original Homebrew executable independently reports0.13.6. Preserve that dated field unchanged; executable version used by the historical subprocess is not independently recoverable from its recorded stderr.",
+    "remaining": "Three separately bound Phoenix/Hindsight UV-generated preimages, useful populated-memory and GUI/whole-consumer recovery, supplier/Runner/warm/guest acceptance and all other eight-outcome duties remain open.",
+    "whole_goal_complete": false
+  },
   "native_20261027_received_original_Semantica_source_lifecycle_boundary": {
     "at_utc": "2026-10-27T06:57:24.694503+00:00",
     "native_owner": "019f73f9-9810-7360-ae11-9a4068acf718",
@@ -5162,7 +5353,7 @@
     "Complete MCP results, consent and lifecycle | Native MCP/services; Fleet; Root comparison | Next: MEMORY/provenance owner binds exact authorized source versions, all affected aliases/descendants and independent support, plus a trusted current withdrawal authority not restored with the old graph; restoration/MCP owners then qualify unpublished candidate publication and affected original-reader refresh/refusal/restoration. The conditional native offline graph route now passes at /native_20261027_Semantica_original_offline_historical_withdrawal_route_acceptance; use complete historical withdrawals, not latest invalidated flags. Automatic guarding and corpus/memory/vector revocation remain unqualified. Preserve RepoWise retired history, CC Switch4021 store recovery and Magpie Stable/Library-only limits. Toolport GUI still needs a supported quiet route or specific timed foreground choice; no hidden-startup replay. Complete inherited scope: d8f4efe234731f5e3d8dd3d255e1f843f061a928:provenance/agents-installed-2026-09-30.json#/next_actions/3. Review2026-10-28.",
     "One native task-artifact completion contract | Claude-only ETHOS source writer; existing adopter/DDWG owners; Root public acceptance | Next: existing adopter finishes native configuration/semantic migration, then coherent-source/full HEAD proof, Docker/actual CI/hosted acceptance and closeout; ETHOS owner resolves inherited generic input/floor/reference/recovery gates. Accept: all inherited exact-source and original-adopter gates. Reuse qualified Python3.12.16 editable-build input and signed daily native composition9a868425 at /native_20261027_Alphasim_daily_native_composition_read_only_review; Root approves the scoped source review, not external class-level/keyword-call parity or full proof. Preserve signed supply6e86c72/f31f555 and advisory expiry2026-11-13, foreign working hunks and all125 prior regressions. Root never writes foreign source/index/Lease; native handoff delivery and di-effect admission remain unproved. Complete predecessor duties: f2ee33b5f59155f34f8f1ae2fa90790e98d0baf1:provenance/agents-installed-2026-09-30.json#/next_actions/4.",
     "Active-work retrospective and MEMORY closure | Existing MEMORY/AIGW-Hindsight owner; Root public qualification | Next: original Semantica source/restoration owner resolves the authorized version/support and separately current withdrawal input before one admitted unserved candidate and original-reader recovery. The bounded read-only mapping/closeout now passes at /native_20261027_MEMORY_positive_source_map_and_original_Hermes_reopen_boundary; eight incomplete source-role fields are not invented. Historical whole-roadmap BLOCKED remains, not a production repair entry. Reopen generation only after supported exact-source retrieval and terminal bad-candidate rejection preserving the old page qualify. Accept: all six Repair2, original browser/citations, whole-chain identity/budget and individual official replacement gates. Source import/read/finite R1 acceptance does not complete them. Preserve failures and private history; no Root resume/reimport/retry/controller. Complete inherited scope: e9e717e1049515e8b2ba46921dd8a6160d1da163:provenance/agents-installed-2026-09-30.json#/next_actions/5.",
-    "Latest-stable maintenance | Original installation/cache owners; Fleet warm/guest/service consumers; Root qualification | Next: original owner retrieves legitimate complete preimages matching the three fixed Phoenix/Hindsight witness bindings, then original recovery and affected-consumer acceptance; finish inherited supplier/Runner/warm/guest/service/runtime gates. Accept: exact installed publisher bytes and native use/recovery, preserved constraints and risk scope. The older Phoenix20260 public receipts are not matching preimages; reuse /native_20261027_selected_UV_metadata_structural_disposition and its linked fixed-source boundary, not guessing/reinstallation. Preserve Python312/locks, models/auth, Runner19.4.1/rejected19.5.1 review and four unwitnessed Browser-use profiles; do not replay frozen accepted supplies or cleanup. Complete inherited scope: d7be02863de00a762afbb468827beabf6b2e4f45:provenance/agents-installed-2026-09-30.json#/next_actions/6.",
+    "Latest-stable maintenance | Original installation/cache owners; Fleet warm/guest/service consumers; Root qualification | Next: original owner retrieves legitimate complete preimages matching the three fixed Phoenix/Hindsight witness bindings, then original recovery and affected-consumer acceptance; finish inherited supplier/Runner/warm/guest/service/runtime gates. Accept: exact installed publisher bytes and native use/recovery, preserved constraints and risk scope. Reuse /native_20261027_UV_managed31216_original_memory_services_independent_acceptance for the accepted original two-service3.12.16 cutover and exact old-tree retirement. The three missing UV-generated installation/environment preimages are not publisher wheel METADATA; older Phoenix20260 public receipts are not matching preimages; reuse /native_20261027_selected_UV_metadata_structural_disposition and its linked fixed-source boundary, not guessing/reinstallation. Preserve Python312/locks, models/auth, Runner19.4.1/rejected19.5.1 review and four unwitnessed Browser-use profiles; do not replay frozen accepted supplies or cleanup. Complete inherited scope: d7be02863de00a762afbb468827beabf6b2e4f45:provenance/agents-installed-2026-09-30.json#/next_actions/6.",
     "Exact local and remote closeout | Root and every changed native owner | Next: close remaining source/consumer/MCP/MEMORY/adopter/supplier duties at their original owners; publish only changed acceptance and retire exact released resources after full custody. Accept: current bytes/modes/links, native refusal/restoration, signed remote readback, terminal owned handles and preserved foreign/session/security state. Reuse /native_20261027_historical_publication_original_custody_and_released_copy_retirement for the complete historical publication archive and two released-copy absences; preserve the separately consumed RepoWise outputs. Hermes legacy6414-object/fifteen-target absence remains accepted and PM13256 preservation issuer-qualified. No unchanged cleanup replay or broad sweep. Complete predecessor duties: 581919c368797bc7b5b2b68aadb28f89e28b3c31:provenance/agents-installed-2026-09-30.json#/next_actions/7. All eight outcomes remain required. Review2026-10-28."
   ],
   "expanded_risk_classification": {

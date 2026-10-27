@@ -15,6 +15,25 @@ local/remote closeout remain separate gates.
 
 ### Latest qualified changes
 
+[The original memory-service runtime cutover](agents-installed-2026-09-30.json#native_20261027_UV_managed31216_original_memory_services_independent_acceptance)
+now passes Root's current independent acceptance: both original launchd services
+load actual Python **3.12.16**, both replaced PIDs and the exact released 3.12.15
+tree are absent, and eleven other native Python objects retain their selected
+hashes, modes, owners and literal links. All three source/environment files
+match the original full hashes and modes. The original MCP doctor reports the
+new process/runtime; the original GUI HTTP root returns 200, not visual acceptance.
+
+The same original working context preserves all 89 distribution/version pairs;
+an isolated query lists 88 environment pairs and excludes only ambient
+`hermes-agent 0.0.0` metadata. This corrects the count boundary, not a missing
+dependency or product defect. Eleven complete public originals, including the
+native upgrade/retirement streams and preservation witnesses, match the retained
+7,252-byte archive. The old tree's 1,913 files and 71,364,905 logical bytes are
+owner-witnessed; Root verifies its exact absence, not physical disk reclamation.
+No service restart, private recall/list, model change or source edit was repeated.
+Complete plist-byte equality, populated-memory health, GUI interaction and the
+three unrelated Phoenix/Hindsight preimages remain unproved.
+
 [The current Manager Hindsight detail](agents-installed-2026-09-30.json#native_20261027_Manager1431_Hindsight_rendered_detail_and_exact_recovery)
 now renders all 27 source headings and the complete final paragraph in the original
 1.43.1 App, without the missing-content warning. The native command palette opens
