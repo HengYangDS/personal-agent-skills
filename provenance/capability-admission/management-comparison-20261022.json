@@ -1390,5 +1390,53 @@
       "housekeeping": "No App launch, native carrier edit, temporary profile/store, vendor checkout, patch or foreground action; exact-name pgrep cc-switch returns1."
     }
   },
-  "Toolport231_native_boundary_ref": "../agents-installed-2026-09-30.json#native_20261027_Toolport231_stable_source_and_preserved_Magpie_boundary/native_runtime_boundary"
+  "Toolport231_native_boundary_ref": "../agents-installed-2026-09-30.json#native_20261027_Toolport231_stable_source_and_preserved_Magpie_boundary/native_runtime_boundary",
+  "cc_switch_4021_current_native_and_supported_launcher_observation": {
+    "at_utc": "2026-10-27T01:44:14.939206+00:00",
+    "scope": "Current original installation/publisher and supported platform launch observation only; no GUI/startup/config/authentication acceptance",
+    "installation": {
+      "owner": "Existing official Homebrew cask cc-switch",
+      "Brew_installed": "4.0.21",
+      "App": "/Applications/CC Switch.app",
+      "bundle_ID": "com.ccswitch.desktop",
+      "App_version": "4.0.21",
+      "exact_native_process_check_exit": 1,
+      "Root_did_not_upgrade_or_launch": true
+    },
+    "publisher": {
+      "release": "v4.0.21",
+      "URL": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.21",
+      "draft": false,
+      "prerelease": false,
+      "published_at": "2026-10-26T13:47:11Z",
+      "commit": "c4db63c60d2a1ddcb4bd9f81152b9c6126413659"
+    },
+    "publisher_reported_MCP_delta": "Codex export now removes foreign timeout/autoApprove fields; SSE transport support warnings added. Release notes are not actual current-config/export acceptance.",
+    "reviewed_original_paths": {
+      "app_store.rs": {
+        "path": "src-tauri/src/app_store.rs",
+        "blob": "a1333c9004b13c4e3d48c69b11138711fa943c39",
+        "bytes": 4253,
+        "equal_to_prior_startup_source": true
+      },
+      "config.rs": {
+        "path": "src-tauri/src/config.rs",
+        "blob": "d22dba46f40d7d22ec9b4ec100f8153714fe166f",
+        "bytes": 38728,
+        "equal_to_prior_source": true,
+        "actual_read_scope": "get_home_dir/get_app_config_dir and complete app-store reader; not every startup/credential path"
+      }
+    },
+    "new_supported_launcher_boundary": {
+      "observed_command": "/usr/bin/open -h",
+      "documented_original_options": [
+        "--env VAR",
+        "-g/--background",
+        "-j/--hide"
+      ],
+      "meaning": "Original macOS LaunchServices has per-launch environment injection; the earlier CUA API lacks it, not every native launcher. No bypass/wrapper, launch or permission change performed.",
+      "not_proved": "Complete native store/Agent/saved-state/credential isolation, effective hidden/background rendering and exact rollback remain unqualified."
+    },
+    "decision": "Keep original operating SkillsManager/MCPorter/native services. Preserve4.0.20 assessments as dated source/runtime boundaries, not current4.0.21 proof. Next supported GUI gate may use the original OS launcher only after complete startup, override, Agent and credential bounds qualify. No blind production import/sync, copied credentials, foreground takeover or second instance."
+  }
 }
