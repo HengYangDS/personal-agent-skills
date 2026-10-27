@@ -42,8 +42,9 @@ remain unqualified; the fixture implements no automatic guard or production chan
 qualifies existing Homebrew gitlab-ci-local **4.77.0**: five installed files,
 three embedded sources and thirteen evidence digests match; its exact scratch is
 absent. The four recorded fast-uri advisories are approved only for named Alphasim
-purposes through **2026-11-13**. Project pin alignment is still refused by generic
-ETHOS reference admission; no CI job or foreign source/index write is accepted.
+purposes through **2026-11-13**. The new signed Alphasim pin increment is qualified
+below; Docker, actual CI and hosted acceptance remain open. Root performs no
+foreign source/index write.
 
 The same receipt qualifies the frozen AWS C-S3 **1.4.0**, AWS CLI **2.38.6_1** and
 **ty 0.0.92**: all 14,774 regular files, eight links, 21 public originals and 62
@@ -65,18 +66,26 @@ authority, production-safe restoration and all six Repair2 remain unqualified.
 [The original history repair and scoped adopter receipt](capability-admission/native-source-window-and-adopter-20261027.json)
 now qualifies the original Hermes history reopen and one no-new-tool continuation
 through its native owner: reopen took 1,146 ms; selected prior session/message
-metadata is preserved, not full private byte equality. Root verifies the installed
-three-file stable fix against `9f06c164`, the retained source refs, public receipt
+metadata is preserved, not full private byte equality. Root qualified the
+three-file stable fix at `9f06c164`, the retained source refs, public receipt
 bindings and exact test-worktree absence. The earlier failed journey, caller route
 and source tests remain preserved. Root does not inspect private UI/history or
 operate the installation, model, configuration or shared global registers.
 
-Requested-provider identity and toolbar freshness remain **unqualified** after
-continuation. Native metadata reports the same model, endpoint and protocol, but
-that proves neither wire routing nor identity preservation. Fleet alone resolves
-the original native policy/producer/display boundary; do not infer source rollback
-from the stale toolbar or rewrite history to conceal it. General crash/source
-rollback and remaining warm Skill lifecycle duties stay open.
+[The official provider-source increment](capability-admission/native-provider-and-adopter-increments-20261027.json)
+now qualifies named-provider preservation in the original continuation through its
+native owner. Root independently verifies that official commit `0bc8789` is merged
+upstream but absent from stable `v0.22.5`, reviews the scoped backport and reads all
+seven installed bodies equal to `01f2a05`. The owner reports 72 tests, twelve native
+checks and preservation of the prior 43 session identities and message ID/role/length
+fields. Root retains the complete public qualification, failure and continuation
+records without inspecting private history. The same model, endpoint and protocol
+are reported; wire routing and full private byte equality are not proved.
+
+Toolbar freshness remains **unqualified**. Fleet alone resolves its original
+version source, then completes warm Cua/Claude and withdrawal/refusal/restoration.
+General crash/source rollback remains open; do not replay the accepted history
+journey, infer rollback from the stale toolbar or replace the upstream repair.
 
 The same receipt preserves Alphasim's complete local contraction: fifteen unused
 forwarders retired, 125 scoped regressions, 44 equal report fields and preserved
@@ -85,6 +94,16 @@ sources and eighteen linked public originals. SCC reports thirty fewer code line
 and three fewer complexity units, not ETHOS eLOC. No coherent-source commit, full
 repository proof, hosted publication or native closeout is accepted. Existing
 ETHOS/adopter owners finish admission and reuse this scope instead of repeating it.
+
+The provider-source increment also retains the complete signed Alphasim supply
+receipt: `6e86c72` migrates Gitleaks without changing policy bytes; `f31f555` updates
+the four projections to `gitlab-ci-local 4.77.0`. Root verifies both signatures,
+the exact four-path commit delta, 38-test output and three transient absences.
+Three full working bodies differ from that isolated commit because unrelated
+hunks are preserved; this is not coherent-source equality or full HEAD proof.
+Python 3.12 editable-build input, native configuration migration, Docker/actual
+CI/hosted acceptance and closeout remain with the original adopter. Its large
+prewrite and required support stay at the native retention owner, not another copy.
 
 ### Remaining acceptance and execution
 

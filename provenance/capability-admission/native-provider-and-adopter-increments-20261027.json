@@ -1,0 +1,237 @@
+{
+  "observed_at_utc": "2026-10-27T11:06:39.593252+00:00",
+  "scope": "Forward-only public source/acceptance increment at the existing owners. No Root source patch, native lifecycle operation, foreign lane write, private store read or full-goal completion.",
+  "complete_predecessor": {
+    "commit": "2bf5afa3be8eaad972b5a0019ce773fde0720032",
+    "progress_path": "provenance/agents-installed-2026-09-30.json",
+    "pointers": [
+      "/next_actions/2",
+      "/next_actions/4",
+      "/native_20261027_original_Hermes_history_source_and_Alphasim_reader_contraction_public_acceptance"
+    ],
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "sections": [
+      "Current checkpoint / Latest qualified changes / approved supply pin hold",
+      "Current checkpoint / Latest qualified changes / Hermes identity boundary"
+    ]
+  },
+  "public_originals": {
+    "path": "provenance/capability-admission/native-provider-and-adopter-increments-20261027-public-originals.tar.gz",
+    "bytes": 5811,
+    "mode": "0600",
+    "sha256": "b41b1e17cb1b31134644a4e1b226ec8a9379f97d9d85e45916b39b988b6134a6",
+    "members": [
+      {
+        "name": "provider-surface-native-qualification.json",
+        "bytes": 1800,
+        "mode": "0644",
+        "sha256": "e5a9238ce12b42ed7970309dfdbb32f2668145652eb66379a18f2f7770af0851"
+      },
+      {
+        "name": "provider-surface-post-cutover-native-preservation.json",
+        "bytes": 155,
+        "mode": "0644",
+        "sha256": "da156683daa931e21ba069f613fb64a1d5de2e71fb930e285e1e2aeb962f1a08"
+      },
+      {
+        "name": "provider-surface-original-native-continuation-acceptance.json",
+        "bytes": 369,
+        "mode": "0644",
+        "sha256": "b939cbd34cbeb18589898b5c67baf3e4ef1089d520c149b72bb0ab37e823be4e"
+      },
+      {
+        "name": "provider-surface-original-continuation-policy-preserved.log",
+        "bytes": 264,
+        "mode": "0644",
+        "sha256": "bd19fc50dcf0e0224021de6c3a453629b0a5e103f81651fc5bc1156a656525d2"
+      },
+      {
+        "name": "provider-surface-stable-RED.log",
+        "bytes": 15529,
+        "mode": "0644",
+        "sha256": "dfe523ab6f852838d8b91d180fcd755a6383826bcc793998436c335ad9e2247e"
+      },
+      {
+        "name": "provider-surface-stable-final-GREEN.log",
+        "bytes": 1736,
+        "mode": "0644",
+        "sha256": "3d6948475e8b7080954362ec53d44139bf44a358b41e0e87b015f209db33fd10"
+      },
+      {
+        "name": "provider-surface-stable-native-check.log",
+        "bytes": 443,
+        "mode": "0644",
+        "sha256": "5024865847a2a9c9f3a7fe0bc9bd1d6a82e4ad1addebd267d40b0611f554f8d1"
+      },
+      {
+        "name": "gitlab-ci-local-477-signed-source-acceptance.json",
+        "bytes": 1912,
+        "mode": "0644",
+        "sha256": "7d7bc1be014acac2f4fe4bb93082190c364de714bd98957087d8f8421965794e"
+      },
+      {
+        "name": "gitlab-ci-local-477-final-focused-tests.log",
+        "bytes": 99,
+        "mode": "0644",
+        "sha256": "d52f91be02a39c83c93d658099807bfdef521f13f55f1afa44b87dda5584820c"
+      },
+      {
+        "name": "gitlab-ci-local-477-isolated-signature.log",
+        "bytes": 123,
+        "mode": "0644",
+        "sha256": "99c21cac83558f72e8998f120c8d6547d119190675d5425a823b6b958feee8ff"
+      }
+    ],
+    "all10_complete_native_bodies_and_modes_equal": true,
+    "capture": "Original tar --no-mac-metadata --no-xattrs --no-acls --no-fflags; no extraction or temporary Root stage.",
+    "consumer": "Selected original failure, source qualification and retained-client preservation evidence for the still-open native lifecycle and adopter proof."
+  },
+  "Hermes": {
+    "native_owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "official_stable": "v0.22.5",
+    "official_source_fix": "0bc8789d9a28d1d8ebe06ff5ed39c999a737788d",
+    "official_PR": "https://github.com/NousResearch/hermes-agent/pull/143660",
+    "Root_forge_readback": {
+      "PR_merged_at": "2026-10-23T19:27:09Z",
+      "PR_merge_commit": "f3b5b980d6158794beb3d1044fd7b8ca4b8f0b23",
+      "source_fix_ancestor_of_current_official_main": true,
+      "source_fix_not_in_latest_stable": true,
+      "source_fix_author": "yoniebans",
+      "source_fix_committer": "jonny"
+    },
+    "installed_preimage": "9f06c164612129238a38320e1f96d1197218d598",
+    "installed_candidate": "01f2a05a4eddcaf11ff8db4002fb312646b093a3",
+    "Root_independent_selected_source_readback": [
+      {
+        "path": "gateway/run_turn_prepare.py",
+        "bytes": 44197,
+        "sha256": "11bbbc3928caf0f397bdb13353f7b3fd2fe5796cf31a79f0a02f6605cebb6c09",
+        "mode": "0644"
+      },
+      {
+        "path": "gateway/session_local_inventory.py",
+        "bytes": 14721,
+        "sha256": "5e821e49c50d5038d83c62ce0c41f74cd7c534133ac650ba02491438920789be",
+        "mode": "0644"
+      },
+      {
+        "path": "hermes_cli/runtime_provider_custom.py",
+        "bytes": 40317,
+        "sha256": "f57c66667dba79c8b6864810c0dce01d0937468ae7b0fecc570c1485a11f0652",
+        "mode": "0644"
+      },
+      {
+        "path": "tests/gateway/test_named_custom_provider_session_identity.py",
+        "bytes": 9435,
+        "sha256": "a1bc4da0b45305fb5b36209450d7b20f97edfaa237ecb386f7c37d70dbfc2991",
+        "mode": "0644"
+      },
+      {
+        "path": "tests/tui_gateway/test_custom_provider_session_persistence.py",
+        "bytes": 46273,
+        "sha256": "a33622f4bbc0f28ce5ee05006276e6a1be620fe22a0b2e2d796933e7f7834584",
+        "mode": "0644"
+      },
+      {
+        "path": "tui_gateway/agent_factory.py",
+        "bytes": 37913,
+        "sha256": "e3f7cf2dca4992925575d28b8daefed269c4e724160c881e99abcd339eee8568",
+        "mode": "0644"
+      },
+      {
+        "path": "tui_gateway/server.py",
+        "bytes": 116855,
+        "sha256": "90bca7ccbc46c58dadc2485c085c00f850aa8dedae11576cf39252953cf513c2",
+        "mode": "0644"
+      }
+    ],
+    "all7_complete_installed_bodies_equal_candidate": true,
+    "source_review": "No blocking finding in the five product-file delta and complete changed functions. The session identity, inventory, scoped provider, live identity/info and durable writer match official ASTs. _runtime_model_config intentionally preserves stable conditional/catch compatibility rather than claiming whole-function upstream equality. No Root tests or model call.",
+    "native_owner_qualified": {
+      "focused_tests_passed": 72,
+      "native_checks_passed": 12,
+      "original_logical_session": "20260716_113442_a98f5a",
+      "original_continuation_reply": "HERMES-NAMED-PROVIDER-CONTINUATION-20261027",
+      "requested_provider": "aigw-dmxapi-anthropic",
+      "requested_provider_identity_preserved": true,
+      "model": "claude-opus-5-5",
+      "reported_endpoint": "https://www.dmxapi.cn",
+      "protocol": "anthropic_messages",
+      "prior43_sessions_and_message_ID_role_length_fields_preserved": true,
+      "private_config_metadata_preserved": true,
+      "added_messages": 2,
+      "added_roles": [
+        "user",
+        "assistant"
+      ],
+      "full_private_byte_equality": false
+    },
+    "Root_independent_UI_or_private_history_acceptance": false,
+    "toolbar_version_freshness": false,
+    "wire_routing_proved": false,
+    "general_crash_and_source_rollback_accepted": false,
+    "exact_provider_test_worktree_absent": true,
+    "removal_condition": "Native owner removes the selected backport once a stable release containing 0bc8789 passes original retained-client provider identity/persistence/resume and recovery acceptance. Preserve the separately qualified history fix.",
+    "next": "Fleet alone resolves the original toolbar/version source, then remaining warm Cua/Claude refresh and withdrawal/refusal/restoration; no accepted history/task replay."
+  },
+  "Alphasim": {
+    "native_owner": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+    "root": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715",
+    "signed_Gitleaks_migration_commit": "6e86c72c7180e6f3f65d82296b5dd1e13717d3a8",
+    "signed_pin_projection_commit": "f31f5555a3a2d0f973703824d08156f013e22e5d",
+    "Root_both_native_signatures_valid": true,
+    "Root_exact_four_path_commit_delta_and_pin_values_read": true,
+    "frozen_committed_source_files": [
+      {
+        "path": "pyproject.toml",
+        "bytes": 57297,
+        "sha256": "3352828ea503eacfc0577b1924c118331a7a6e232c176a1cf85defcbabf45a6b",
+        "git_blob": "d4ef3d58eb70e8f33171c657757627aca3c9151e",
+        "full_current_working_body_equal": false
+      },
+      {
+        "path": "tools/ci/Dockerfile",
+        "bytes": 2093,
+        "sha256": "2e8a94203a9e4b521e272a89c9a38b446774baaa5544286e2f75c145e95f0256",
+        "git_blob": "8213bcb695359e678b0238815a8dacb04d47c647",
+        "full_current_working_body_equal": false
+      },
+      {
+        "path": "tools/ci/gitlab_local.py",
+        "bytes": 16341,
+        "sha256": "a5412b09a61275c690a899aa26915f6ba4201d6d35f4b9ecf28e4a78fdb53738",
+        "git_blob": "0f79b92a6fd27943634543e95dda0986629bdb96",
+        "full_current_working_body_equal": true
+      },
+      {
+        "path": "tests/unit/tools/test_tools_test_platform_panel.py",
+        "bytes": 19064,
+        "sha256": "10aaddcb479ad828fbbf7cc4d9a88959dd3b1cf5c7dcb849ec2e1a578c16459c",
+        "git_blob": "33c7193a40414a57a3a307a239156eb4bca469c5",
+        "full_current_working_body_equal": false
+      }
+    ],
+    "Root_all4_full_working_bodies_equal_commit": false,
+    "interpretation": "The native increment isolates the four pin changes while preserving unrelated staged hunks, including inside selected paths. Three full working bodies therefore differ from the committed increment; no coherent-source equality, loss, publication or HEAD proof is inferred.",
+    "native_owner_qualified": {
+      "Gitleaks_policy_original_bytes_preserved": true,
+      "four_projection_value": "gitlab-ci-local@4.77.0",
+      "focused_working_tree_tests_passed": 38,
+      "normal_git_hooks": "passed",
+      "outside_and_unrelated_inside_staged_hunks_preserved": true,
+      "approval_expiry": "2026-11-13",
+      "approval_scope": "Exact approved artifact and four fast-uri advisories for named Alphasim use only."
+    },
+    "Root_exact_three_native_transients_absent": true,
+    "remaining": "Python 3.12 editable-build prerequisite, remaining native configuration/semantic migration, full coherent HEAD proof, Docker/actual CI/hosted acceptance and closeout. The local reader contraction remains separately qualified and uncommitted in this scope.",
+    "support_custody": "All five support originals named by the complete signed-source receipt remain with its native retention task and must survive until that task releases full proof/hosted/recovery obligations; Root does not duplicate or delete the large prewrite."
+  },
+  "housekeeping": {
+    "Root_created_temporary_files": [],
+    "native_private_state_and_other_agents_untouched": true,
+    "native_public_originals_and_failure_support_retained": true,
+    "review_on": "2026-10-28",
+    "publication_and_complete_remote_readback_required": true
+  },
+  "all_eight_outcomes_complete": false
+}
