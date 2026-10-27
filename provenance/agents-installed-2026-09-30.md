@@ -143,6 +143,18 @@ remain unresolved; their original owner must retrieve legitimate matching origin
 before native recovery and affected-consumer acceptance. No guessed restoration,
 unknown-state overwrite or repeated global inventory is justified.
 
+[Historical publication custody and released-copy retirement](agents-installed-2026-09-30.json#native_20261027_historical_publication_original_custody_and_released_copy_retirement)
+now closes the Root-owned 27,627,670-byte working capture. Its complete 74 original
+GitHub command returns, including the historical unsigned library verdict, are
+preserved in the 6,517,494-byte archive at signed `581919c`. Original tar restoration
+and complete remote archive/member readback match every byte and the original
+`0644` mode. Only after that gate were the old working copy, equal restore control
+and its owned empty directory removed. Five parent/RepoWise identities remain
+unchanged. The separately consumed `0600` RepoWise outputs and full publisher
+originals remain; equal content alone does not authorize their disposal. This is
+exact historical custody and local-copy retirement, not whole-workstation cleanup
+or any remaining Skill/MCP/adopter acceptance.
+
 ### Remaining acceptance and execution
 
 Follow `/next_actions` for warm Cua/Hermes/Claude full-body and reversible lifecycle,
