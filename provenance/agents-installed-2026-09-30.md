@@ -29,13 +29,15 @@ is deleted.
 
 [The original RepoWise 85-page batch](agents-installed-2026-09-30.json#native_20261027_RepoWise_original85_terminal_and_native_batch_strategy)
 ended at its hard deadline with **zero new bodies**, according to its sole writer.
-The reported native mechanism saves bodies only after the full generation batch;
-Root does not repeat that batch. The writer verifies preserved pages/history/
-vectors, then attempts one original small write/readback with a 300-second
-caller deadline inside the unchanged first execution window. Full 85-page
-freshness and connected/GUI acceptance remain open; a single page cannot replace
-them. Private preservation and source diagnosis remain owner-qualified pending
-complete public originals.
+The reported native mechanism saves bodies only after the full generation batch.
+The subsequent original single-page selector also ended **124 after 300 seconds**,
+with **zero new bodies**. Root read the complete public start/output/exit and
+preservation receipts; the sole writer reports all 18,706 page rows, 26,827 history
+rows and 85 selected vectors preserved. Private-store equality remains
+owner-qualified, not independently replayed. No authentication failure or upstream
+defect is established. Do not repeat or extend either unchanged input; the original
+owner must establish a materially changed supported prerequisite before another
+bounded write/readback. Full 85-page freshness, connection and GUI duties stay open.
 
 [The official Browser-use stable upgrade](agents-installed-2026-09-30.json#native_20261027_Browser_use_official_stable_and_owned_native_task)
 now matches the full **107-package** native graph. Original Python 3.14.10, five
@@ -75,9 +77,36 @@ actual version and all 255 public comparison rows. Native authenticated-consumer
 private-metadata and holder/cleanup claims remain owner-qualified. The old/new
 scan retains `GO-2026-5932` without a new ID; trusted-repository use and no
 OpenPGP input remain required. This does not prove every tool or service current.
-Root now accepts original UV **Browser-use 0.13.14** below; the Hermes writer
-alone completed Graphify 0.9.96 and its complete public receipt remains to be
-accepted. All eight outcomes and earlier acceptance limits remain open.
+Root accepts original UV **Browser-use 0.13.14** above. For
+[Graphify 0.9.96](agents-installed-2026-09-30.json#native_20261027_Graphify_complete_installed_publisher_and_preserved_dependencies),
+Root verifies all 240 official payload files and modes, the exact 233-module file
+set without extra non-cache files, all 2,017 unchanged dependency files and the
+32-package native graph. Only Graphify's version changed; Python 3.12 remains.
+The original/candidate task graphs are equal at six nodes and five edges, both
+exit zero; no accepted task was replayed. Root also reads the final native
+Python/SQL fixture and recovery results, verifies all 244 installed RECORD hashes,
+the complete actual/candidate graph and the full 65-member public archive.
+The final native temporary stage is absent; its reported 5,349 retired files
+account for 269,741,109 logical bytes, not measured physical reclamation.
+The different earlier `qualification/` is also now absent: all 263 files and
+49 descendant directories have verified archive content/modes/owners; all 27
+public sibling evidence files retain their hashes. Its 5,746,702 logical bytes
+are retired without a physical-reclamation claim. Both archives and required
+failures retain the existing evidence owner and release condition.
+Native entrypoint/constraint and predecessor-recovery results remain
+owner-qualified. The recorded 33-query audit has no matches, not a zero-risk claim.
+No full-project, MCP or hook acceptance follows from the fixture.
+
+[ETHOS alpha.16 publication](agents-installed-2026-09-30.json#native_20261027_ETHOS_alpha16_published_identity_and_adopter_receipt_dependency)
+now has current original GitHub evidence: non-draft **prerelease**, a verified
+signed tag resolving to `d03b2379`, ten uploaded assets and eight checksum rows.
+It is not a general host stable release or platform/hosted-CI proof. The adopter
+owner's complete original output reports all six worktree bindings current,
+target-current and gap-free at the exact source/runtime. Root reads all six rows,
+both live family selectors and the exact installed alpha.16/OpenSpec 1.15.0
+version. Broader content preservation, migration, rollback and closeout are
+not established by this binding check. All eight outcomes and earlier acceptance
+limits remain open.
 
 [The native MEMORY blocked disposition](agents-installed-2026-09-30.json#native_20261026_MEMORY_blocked_native_disposition_and_public_task_preservation)
 is now recorded explicitly, not inferred from an idle App. Its completed owner
