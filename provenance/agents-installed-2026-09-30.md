@@ -62,12 +62,29 @@ incomplete and 142 unmatched nodes retain structural classification. Root does n
 read the private mapping or infer lost originals. A separately current withdrawal
 authority, production-safe restoration and all six Repair2 remain unqualified.
 
-The original Hermes away/reopen journey failed to retain the selected reset child:
-async load returned to its parent without the warm final marker. Its native owner
-retains the final row; neither data loss nor a cause is proved. The 146,969 ms
-journey exceeded its planned 120,000 ms; this is not deadline-compliant acceptance.
-Fleet alone diagnoses native identity/recovery. The earlier complete warm Skill
-read/use remains accepted, not original-window persistence or full recovery.
+[The original history repair and scoped adopter receipt](capability-admission/native-source-window-and-adopter-20261027.json)
+now qualifies the original Hermes history reopen and one no-new-tool continuation
+through its native owner: reopen took 1,146 ms; selected prior session/message
+metadata is preserved, not full private byte equality. Root verifies the installed
+three-file stable fix against `9f06c164`, the retained source refs, public receipt
+bindings and exact test-worktree absence. The earlier failed journey, caller route
+and source tests remain preserved. Root does not inspect private UI/history or
+operate the installation, model, configuration or shared global registers.
+
+Requested-provider identity and toolbar freshness remain **unqualified** after
+continuation. Native metadata reports the same model, endpoint and protocol, but
+that proves neither wire routing nor identity preservation. Fleet alone resolves
+the original native policy/producer/display boundary; do not infer source rollback
+from the stale toolbar or rewrite history to conceal it. General crash/source
+rollback and remaining warm Skill lifecycle duties stay open.
+
+The same receipt preserves Alphasim's complete local contraction: fifteen unused
+forwarders retired, 125 scoped regressions, 44 equal report fields and preserved
+copy semantics are native-owner-qualified. Root reads back all seven selected
+sources and eighteen linked public originals. SCC reports thirty fewer code lines
+and three fewer complexity units, not ETHOS eLOC. No coherent-source commit, full
+repository proof, hosted publication or native closeout is accepted. Existing
+ETHOS/adopter owners finish admission and reuse this scope instead of repeating it.
 
 ### Remaining acceptance and execution
 

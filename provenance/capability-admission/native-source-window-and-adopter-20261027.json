@@ -1,0 +1,207 @@
+{
+  "observed_at_utc": "2026-10-27T10:41:12.663516+00:00",
+  "scope": "Root public-source qualification and forward-only acceptance correction; not foreign source publication, full runtime recovery or workstation completion.",
+  "complete_predecessor": {
+    "commit": "c6ae86245bb8a7391a13e99e5c3cfac561b2ba6f",
+    "progress_path": "provenance/agents-installed-2026-09-30.json",
+    "affected_action_pointers": [
+      "/next_actions/2",
+      "/next_actions/4"
+    ],
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "removed_paragraph": "Current checkpoint / Latest qualified changes / original Hermes away-reopen failure"
+  },
+  "public_originals": {
+    "path": "provenance/capability-admission/native-source-window-and-adopter-20261027-public-originals.tar.gz",
+    "bytes": 7734,
+    "mode": "0600",
+    "sha256": "bbdeafbe6eddaf942d961aa6515822aaf3acfd25f2c1e626058893bf6a0868b1",
+    "members": [
+      {
+        "name": "reset-history-native-qualification-20261027.json",
+        "bytes": 5589,
+        "mode": "0600",
+        "sha256": "e2912191b3d53a0712a6d007d9112aa32911411f4843cf3ec80ae036435526ca"
+      },
+      {
+        "name": "reset-history-original-cutover-acceptance.json",
+        "bytes": 5645,
+        "mode": "0600",
+        "sha256": "6ca1f217a817879b4b8fc0da2c695bb27388a2e671ad58cef3df7f03532ff421"
+      },
+      {
+        "name": "reset-history-post-continuation-identity-boundary.json",
+        "bytes": 2723,
+        "mode": "0600",
+        "sha256": "e40a682894861eab3c2df2d7d24498460d8b52256f390872e5412f2eb66fd1d2"
+      },
+      {
+        "name": "quality-panel-snapshot-retirement-acceptance.json",
+        "bytes": 11282,
+        "mode": "0644",
+        "sha256": "95d2b6af8d02cc54d780bb56eb1fd30c8b0caa968ac196016e769c5f1d6a461e"
+      }
+    ]
+  },
+  "rejected_native_capture": {
+    "archive": {
+      "path": "provenance/capability-admission/native-source-window-and-adopter-20261027-rejected-mac-metadata.tar.gz",
+      "bytes": 8197,
+      "mode": "0600",
+      "sha256": "1361fb25da8c62d1964e481872038987197f257f746a41094630660ab6972b8f",
+      "members": [
+        {
+          "name": "._reset-history-native-qualification-20261027.json",
+          "bytes": 163,
+          "mode": "0600",
+          "sha256": "dde26f6138e4380f3ec8d5524786d24206bdd8a4561a807f163bb90b7d00c1e5"
+        },
+        {
+          "name": "reset-history-native-qualification-20261027.json",
+          "bytes": 5589,
+          "mode": "0600",
+          "sha256": "e2912191b3d53a0712a6d007d9112aa32911411f4843cf3ec80ae036435526ca"
+        },
+        {
+          "name": "._reset-history-original-cutover-acceptance.json",
+          "bytes": 163,
+          "mode": "0600",
+          "sha256": "dde26f6138e4380f3ec8d5524786d24206bdd8a4561a807f163bb90b7d00c1e5"
+        },
+        {
+          "name": "reset-history-original-cutover-acceptance.json",
+          "bytes": 5645,
+          "mode": "0600",
+          "sha256": "6ca1f217a817879b4b8fc0da2c695bb27388a2e671ad58cef3df7f03532ff421"
+        },
+        {
+          "name": "._reset-history-post-continuation-identity-boundary.json",
+          "bytes": 163,
+          "mode": "0600",
+          "sha256": "dde26f6138e4380f3ec8d5524786d24206bdd8a4561a807f163bb90b7d00c1e5"
+        },
+        {
+          "name": "reset-history-post-continuation-identity-boundary.json",
+          "bytes": 2723,
+          "mode": "0600",
+          "sha256": "e40a682894861eab3c2df2d7d24498460d8b52256f390872e5412f2eb66fd1d2"
+        },
+        {
+          "name": "._quality-panel-snapshot-retirement-acceptance.json",
+          "bytes": 163,
+          "mode": "0644",
+          "sha256": "dde26f6138e4380f3ec8d5524786d24206bdd8a4561a807f163bb90b7d00c1e5"
+        },
+        {
+          "name": "quality-panel-snapshot-retirement-acceptance.json",
+          "bytes": 11282,
+          "mode": "0644",
+          "sha256": "95d2b6af8d02cc54d780bb56eb1fd30c8b0caa968ac196016e769c5f1d6a461e"
+        }
+      ]
+    },
+    "acceptance": false,
+    "cause": "Original BSD tar default Mac metadata produced four unintended AppleDouble members. All four public JSON bodies were intact, but exact-four-member acceptance failed.",
+    "correction": "Same original tar with --no-mac-metadata --no-xattrs --no-acls --no-fflags passed exact names, complete bodies and modes.",
+    "consumer": "Complete caller-failure evidence only; never a restore or capability input."
+  },
+  "Hermes": {
+    "native_owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "native_owner_qualified": {
+      "original_UI_history_reopen": true,
+      "reopen_elapsed_ms": 1146,
+      "original_logical_address": "20260716_113442_a98f5a",
+      "current_physical_target": "20261025_225853_343c4f5a",
+      "original_no_new_tool_continuation": true,
+      "prior_selected_session_count": 43,
+      "prior_selected_message_count": 1685,
+      "prior_selected_session_and_message_metadata_preserved": true,
+      "full_private_byte_equality": false
+    },
+    "Root_independent_readback": {
+      "installed_source_root": "/Users/yheng/.hermes/hermes-agent",
+      "installed_commit": "9f06c164612129238a38320e1f96d1197218d598",
+      "selected_exception_files": [
+        {
+          "path": "hermes_cli/web_routers/sessions.py",
+          "bytes": 50436,
+          "sha256": "98b1b4228340ea4785030858250ba39dc561043c142b732a4d8788ddae89d580",
+          "mode": "0644"
+        },
+        {
+          "path": "tests/hermes_cli/test_history_commentary_display.py",
+          "bytes": 18458,
+          "sha256": "5c23c4231ef9a283d9ec5b4d7dc020ebc1cbe5d4bb6045e41abdb4593990adc9",
+          "mode": "0644"
+        },
+        {
+          "path": "tests/hermes_cli/test_local_reset_transcript.py",
+          "bytes": 5309,
+          "sha256": "0f596b8c28eff61c8ab7796d9b0ee1bac3c449782b8ac6b929ae5bdc0f527f64",
+          "mode": "0644"
+        }
+      ],
+      "all_three_full_bodies_equal_fixed_candidate": true,
+      "native_test_worktree": "/Users/yheng/projects/hermes-agent-worktrees/20261027-local-reset-history",
+      "exact_worktree_absent": true,
+      "retained_upstream_and_stable_source_refs_equal": true,
+      "public_qualification_and_identity_receipt_digests_equal": true,
+      "private_UI_history_configuration_or_secret_files_read_hashed_or_copied": false
+    },
+    "official_exception": {
+      "stable": "v0.22.5",
+      "upstream_base": "69f73ec5f11f5a945cc864f29c4e2ad2307eaec3",
+      "upstream_candidate": "eebc95f330e0177f8e920f570ee8189538a027be",
+      "PR": "https://github.com/NousResearch/hermes-agent/pull/145459",
+      "fixed_public_three_file_diff_and_complete_changed_function_review": "No blocking finding; source-only scope. No Root tests or runtime operation.",
+      "complete_native_necessity_preimage_checks_recovery_and_removal_contract": "reset-history-native-qualification-20261027.json in public_originals",
+      "remote_merge_or_full_runtime_recovery_claimed": false
+    },
+    "post_continuation_identity": {
+      "requested_provider_UI_preservation": false,
+      "toolbar_version_freshness": false,
+      "native_reported_model_endpoint_and_protocol_unchanged": true,
+      "wire_routing_proved": false,
+      "source_version_rollback_inferred": false,
+      "next_operation": "Fleet alone qualifies the exact native requested-entry policy, stable/shared-helper identity contract and original toolbar/runtime source. Preserve the accepted history repair and all models, transport, credentials and retained history."
+    },
+    "still_unproved": [
+      "General crash and source rollback in the original UI",
+      "Warm Cua/Claude refresh and remaining withdrawal/refusal/restoration",
+      "Whole corpus, vector and independent source-revocation recovery"
+    ]
+  },
+  "adopter": {
+    "native_owner": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+    "root": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715",
+    "qualified_head": "03fc0661a24fa481ca071c4082f719f5342d872e",
+    "Root_complete_readback": "All seven selected source hashes and all eighteen linked public-original digests equal the complete archived native acceptance at the independent readback; no index, history or foreign-source write.",
+    "native_owner_qualified": {
+      "retired_forwarders": 15,
+      "scoped_regressions_passed": 125,
+      "report_fields_equal": 44,
+      "copy_semantics_preserved": true,
+      "scc_code_delta": -30,
+      "scc_complexity_delta": -3,
+      "scc_is_not_ETHOS_eloc": true,
+      "full_repository_proof": false,
+      "signed_commit": false,
+      "publication": false,
+      "native_closeout": false
+    },
+    "next_operation": "Reuse the local contraction; existing ETHOS/adopter owners complete native input/reference/recovery admission, coherent source, full proof, hosted CI and closeout. No Root repair of foreign source or deferred directory migration."
+  },
+  "housekeeping": {
+    "private_originals_and_required_native_failures_retained_with_original_owners": true,
+    "original_eighteen_adopter_support_records_retained_by_native_task": "external-ethos-profile-migration tasks 3.0.8 and 3.1; source/hosted acceptance release condition in archived original",
+    "Root_temporary_archives": [
+      "build/evidence/native-public-closure-20261027-plain.tar.gz",
+      "build/evidence/native-public-closure-20261027.tar.gz"
+    ],
+    "temporary_archive_consumer": "Signed complete public-original and rejected-capture publication",
+    "temporary_release_condition": "After full signed remote trees and changed archive blobs equal local accepted bytes, remove only these two exact hash/mode-qualified ignored files.",
+    "review_on": "2026-10-28",
+    "shared_global_registers_installation_sources_native_consumers_or_choices_modified": false
+  },
+  "all_eight_outcomes_complete": false
+}
