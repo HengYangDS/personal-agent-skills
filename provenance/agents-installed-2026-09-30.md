@@ -15,6 +15,16 @@ local/remote closeout remain separate gates.
 
 ### Latest qualified changes
 
+[The original Codex MCP control check](agents-installed-2026-09-30.json#native_20261027_original_Codex_MCP_control_and_operational_guidance_alignment)
+finds that the installed 0.164.0 CLI's default control socket is absent. The
+Desktop server's inspected Unix descriptors do not supply a named listener;
+this does not prove every possible endpoint is absent or establish original-thread
+ownership. No replacement daemon, thread resume, global reload or configuration
+change follows. The actual RepoWise connection remains unqualified. Fleet alone
+investigates its native delta path after qualified timeout recovery; Root does
+not repeat that investigation or the 90-minute update. README now follows the
+existing necessity-first decision rather than directing another Toolport trial.
+
 [The management-necessity reassessment](agents-installed-2026-09-30.json#native_20261027_management_necessity_reassessment_and_temporary_GUI_closeout)
 retains Skills Manager and the current native MCP owners. CC Switch and Magpie
 both manage Skills/MCP configuration; neither is merely a model switcher.
