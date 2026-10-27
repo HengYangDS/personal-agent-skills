@@ -27,6 +27,25 @@ is deleted.
 
 ### Accepted slices and remaining limits
 
+[The frozen original uv upgrade](agents-installed-2026-09-30.json#native_20261027_UV0136_complete_official_native_upgrade_and_exact_scratch_independent_acceptance)
+is accepted at **0.13.6**: all **26** installed objects match the complete native
+manifest, and all **15** unchanged official regular payload files match the bottle.
+Homebrew generates its own installation receipt and enriches SPDX provenance;
+the original source-package row and relationship remain unchanged. Original
+formula and linkage tests exited zero. The exact **654-package** source-lock
+queries show **44 to 43** advisory matches, with no new pair, not an exhaustive
+compiled-security verdict. The complete **34-member** public archive preserves
+original bytes, modes, failed boundaries and command outcomes.
+
+The native owner removed only its qualified **28-object** bottle scratch; Root
+independently verified absence. Of 52 native-store protection checks, the owner
+reports **48 unchanged and four changed** in Phoenix/Hindsight environments;
+their cause and writer remain unproved, and no rollback overwrote them. The old
+uv keg was loaded at that snapshot. The native owner now reports new human
+authorization for exact interruption, supported consumer recovery and retirement;
+that transition is pending, not complete. Root does not operate those process
+trees. All eight outcomes, original-conversation and recovery duties remain open.
+
 [The further frozen Ruff/Grok batch](agents-installed-2026-09-30.json#native_20261027_Ruff0173_Grok0770_complete_native_payload_and_exact_closeout_independent_acceptance)
 is terminal. Ruff **0.17.3** matches all **22** installed objects and retains the
 same six existing source findings; native valid/refusal and formatter-idempotence
