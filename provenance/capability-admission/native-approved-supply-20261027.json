@@ -134,5 +134,185 @@
     "current_checkpoint_bytes": 3251,
     "current_checkpoint_lines": 49,
     "current_checkpoint_sha256": "d410ad523122c40e8d6adbbecd9271c48e473c9012bb5e847947288b7abc76c4"
+  },
+  "omp_vim_20261028": {
+    "observed_at_utc": "2026-10-27T20:06:33.115815+00:00",
+    "scope": "Current original Brew OMP18.13.2 and Vim9.2.1250 installed-source/command/exact-retirement acceptance; not full warm model or pre-cleanup preservation recovery",
+    "source_owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "source_receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Brew-stable-candidates-20261027T0120Z/omp18132-vim921250-native-acceptance-and-exact-cleanup-20261028.json",
+    "source_receipt_sha256": "b3c0957cc1341bf3bd31f3e2d6cd3399a957a139a939094663f35cda70a8def7",
+    "complete_predecessor": {
+      "commit": "0378c659975c1f10c31f425e6763ed38afb28cc4",
+      "supply_path": "provenance/capability-admission/native-approved-supply-20261027.json",
+      "json_path": "provenance/agents-installed-2026-09-30.json",
+      "next_actions_pointers": [
+        "/next_actions/6",
+        "/next_actions/7"
+      ],
+      "Markdown_path": "provenance/agents-installed-2026-09-30.md",
+      "section": "Current checkpoint"
+    },
+    "official_OMP_asset": {
+      "native_command": [
+        "gh",
+        "api",
+        "repos/can1357/oh-my-pi/releases/tags/v18.13.2"
+      ],
+      "source_scope": "Complete selected public GitHub asset/release metadata projection observed by Root; no credential/store read",
+      "tag_name": "v18.13.2",
+      "draft": false,
+      "prerelease": false,
+      "published_at": "2026-10-27T18:07:53Z",
+      "asset": {
+        "name": "omp-darwin-arm64",
+        "size": 217260176,
+        "digest": "sha256:38c3645283ceba06f66462830ae15f27270cc7f84575e40a4c6bd68452a63d0f",
+        "browser_download_url": "https://github.com/can1357/oh-my-pi/releases/download/v18.13.2/omp-darwin-arm64"
+      }
+    },
+    "Root_current_executable_and_artifact_acceptance": {
+      "at_utc": "2026-10-27T20:03:49.015755+00:00",
+      "scope": "Independent Root original artifact/current executable identity and complete read-only bottle comparison; no native install/cleanup/session/model action",
+      "artifact_rows": [
+        {
+          "package": "omp",
+          "cache_exists": false,
+          "expected_sha256": "38c3645283ceba06f66462830ae15f27270cc7f84575e40a4c6bd68452a63d0f"
+        },
+        {
+          "package": "vim",
+          "cache_exists": false,
+          "expected_sha256": "3cefaac11c2b36454174f10f57ec8bc2624637b5234acb7da2b5f558c1d2962e"
+        }
+      ],
+      "OMP_complete_binary_equal": true,
+      "OMP_mode": "0o555",
+      "omp_codesign_exit": 0,
+      "vim_codesign_exit": 0,
+      "current_entrypoints": {
+        "omp": {
+          "literal_link": "../Cellar/omp/18.13.2/bin/omp",
+          "resolved": "/opt/homebrew/Cellar/omp/18.13.2/bin/omp"
+        },
+        "vim": {
+          "literal_link": "../Cellar/vim/9.2.1250/bin/vim",
+          "resolved": "/opt/homebrew/Cellar/vim/9.2.1250/bin/vim"
+        }
+      },
+      "legacy_roots_currently_absent": {
+        "omp18131": true,
+        "vim921200": true
+      },
+      "whole_goal_complete": false
+    },
+    "Root_full_current_package_and_retirement_acceptance": {
+      "observed_at_utc": "2026-10-27T20:06:33.115815+00:00",
+      "current_manifests": {
+        "omp": {
+          "all_objects": 17,
+          "regular_files": 7,
+          "links": 0,
+          "directories": 10,
+          "logical_regular_bytes": 217382942,
+          "all_current_bytes_modes_owners_and_literal_links_equal": true,
+          "no_extra_current_objects": true,
+          "not_pre_cleanup_comparison": true
+        },
+        "vim": {
+          "all_objects": 2835,
+          "regular_files": 2490,
+          "links": 102,
+          "directories": 243,
+          "logical_regular_bytes": 45043716,
+          "all_current_bytes_modes_owners_and_literal_links_equal": true,
+          "no_extra_current_objects": true,
+          "not_pre_cleanup_comparison": true
+        }
+      },
+      "retired_paths": [
+        {
+          "path": "/opt/homebrew/Cellar/omp/18.13.1",
+          "absent": true
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/omp--18.13.2",
+          "absent": true
+        },
+        {
+          "path": "/opt/homebrew/Cellar/vim/9.2.1200",
+          "absent": true
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/vim--9.2.1250",
+          "absent": true
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/vim_bottle_manifest--9.2.1250",
+          "absent": true
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/downloads/ab5e79c6e734cc8b2905e971670d7cb1ec54b51ab179f0b96195d2463e71ea9e--omp-darwin-arm64",
+          "absent": true
+        },
+        {
+          "path": "/Users/yheng/Library/Caches/Homebrew/downloads/65c2338c92bdf0accb6124620a2af60c509a711bf10fa4a163adf89ffe0db748--vim--9.2.1250.arm64_golden_gate.bottle.tar.gz",
+          "absent": true
+        }
+      ],
+      "private_store_and_all_unselected_cache_preimages": "Native-owner-qualified metadata only; Root does not reconstruct private stores or the failed pre-cleanup snapshot.",
+      "whole_goal_complete": false
+    },
+    "native_formula_tests_and_upgrade_cleanup_exit": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "tests": "Complete original native formula streams retained and accepted, not replayed by Root",
+    "advisories": {
+      "baseline_and_candidate_package_ID_pairs": 31,
+      "all_pair_sets_equal": true,
+      "additional": [],
+      "Vim_exact_version_primary_queries": {
+        "9.2.1200": {},
+        "9.2.1250": {}
+      },
+      "limits": "Source lock/exact-version index scope only; not full compiled inclusion, exploitability or vulnerability-free verdict"
+    },
+    "cleanup": {
+      "all7_exact_released_targets_absent": true,
+      "native_reported_estimate_MB": 493.8,
+      "native_owner_reported_old_regular_logical_bytes": 493603906,
+      "physical_reclamation_independently_measured": false,
+      "Root_deleted_foreign_or_native_resources": false,
+      "Root_scratch_created": false
+    },
+    "public_custody": {
+      "path": "provenance/capability-admission/omp-vim-root-native-20261028.zip",
+      "bytes": 594492,
+      "sha256": "f602b723cc75c0386a78659ea345ab94e8f5d0c2d8519694895740fba31b2056",
+      "members": 37,
+      "complete_members_bytes_and_modes_equal": true,
+      "native_complete_public_originals": 29,
+      "complete_publisher_source_inputs": 4,
+      "full_private_preflight_or_private_store_metadata_published_or_hashed": false,
+      "all_foreign_originals_retained": true,
+      "consumer": "Independent Root current native OMP/Vim source/risk/executable/retirement qualification",
+      "exit_condition": "Retain these complete public originals until an accepted successor preserves exact source, native test, failure and recovery boundaries"
+    },
+    "unproved": [
+      "Complete current or unselected-cache byte preservation across the earlier cleanup: the additional pre-cleanup snapshot failed; later current manifests cannot recreate it",
+      "Complete Vim publisher-bottle body equality after native cache release; current installed full manifests/native tests/signature are independently qualified instead",
+      "Private user-data preservation beyond native-owner metadata qualification",
+      "General original OMP Agent/model/account/Skill use, warm lifecycle and full source/configuration rollback",
+      "All three exact missing UV preimages, Runner/guest/service and all remaining eight-outcome obligations"
+    ],
+    "retrospective": {
+      "previous_goal_turn": "Progress: Cua/GLab native acceptance plus signed complete remote custody and exact scratch closeout",
+      "current_turn": "Progress: newly delivered original native OMP/Vim upgrade consumed; complete current2852-object and exact seven-target retirement independently qualified, with the failed pre-cleanup scope preserved",
+      "source_rechecks": "Hermes import publisher retirement and unchanged stable/PR status provide no new restoration input; no blind source replacement or repeated full search",
+      "next_action": "Consume a materially changed original warm-consumer/source-recovery result. Do not reinstall/retest the closed OMP/Vim/Archify/Manager supplies or use current snapshots as past preservation evidence."
+    },
+    "whole_goal_complete": false
   }
 }

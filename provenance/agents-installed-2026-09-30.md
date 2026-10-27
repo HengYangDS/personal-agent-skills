@@ -74,6 +74,14 @@ qualified limits and custody remain in the receipts and immutable predecessor:
   and [Python 3.12.16 service cutover](agents-installed-2026-09-30.json#native_20261027_UV_managed31216_original_memory_services_independent_acceptance)
   have their scoped current-source/retirement acceptance. They do not prove universal
   latest-stable, populated-service health or general rollback.
+- [Original OMP/Vim native patch acceptance](capability-admission/native-approved-supply-20261027.json#omp_vim_20261028):
+  Brew serves OMP18.13.2 and Vim9.2.1250; all 2,852 current installed objects match
+  full bytes/modes/owners/links and seven released targets are absent. The complete OMP
+  binary matches its official release-asset digest. Original formula tests pass.
+  The failed extra pre-cleanup snapshot, unselected-cache/private/full rollback and
+  warm model-use limits remain; current manifests do not prove past preservation.
+  All 37 complete public originals/inputs/Root projections are retained, without
+  private-store metadata, another installation owner or a Root temporary directory.
 
 ### Unproved scope and next actions
 
@@ -109,8 +117,9 @@ Facts and all subsequent historical outcome sections are unchanged. This forward
 compaction creates no parallel ledger, rewrites no historical Git object and changes no
 publisher Skill, native selection, model, credential, session or evidence owner.
 
-Actual progress in this batch is native Cua execution/single-owner retirement and original
-GLab access, not another inventory or a whole-goal completion. The next strategy is to
+The immediate prior batch completed native Cua execution/single-owner retirement and original
+GLab access. This batch independently qualifies newly delivered OMP/Vim current installed
+bytes, official OMP asset identity and exact released-state absence, not a whole-goal completion. The next strategy is to
 consume changed source/consumer results at their existing owners and close their exact
 acceptance, rather than replay successful reads, unresolved GUI routes or bulk indexing.
 Review after about sixty active minutes and before closeout; no scheduler or catch-all sweep.
