@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-10-27T19:39:47.141314+00:00",
+  "scope": "Original standalone Cua0.38 native Manager navigation and independently verified Fleet single-runtime-owner retirement; not warm Agent lifecycle or full settings recovery",
+  "predecessor": {
+    "commit": "8c53189f9872db91e3646a0a0638219f4a7ee7e8",
+    "json_path": "provenance/agents-installed-2026-09-30.json",
+    "pointer": "/next_actions",
+    "Markdown_path": "provenance/agents-installed-2026-09-30.md",
+    "heading": "Current checkpoint",
+    "checkpoint_bytes": 23023,
+    "checkpoint_sha256": "a70e0dab39a859c0fa445ec28b5bb1bcb40c0b2a4d3b6b4f321dd0c90acbb557"
+  },
+  "same_Skill_ID": "d6f4b572-e20c-4939-ad75-18f8d364a00c",
+  "complete_package_binding": "aa97df48fe90db1297bf380d8ea68ecaa9d8c5e9:provenance/cua-driver/native038-live-acceptance-20261026.json",
+  "complete_selected_sources": [
+    {
+      "path": "/Users/yheng/.codex/skills/cua-driver/SKILL.md",
+      "physical_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/cua-driver/SKILL.md",
+      "bytes": 13421,
+      "mode": "0o644",
+      "sha256": "f771345ea9656ce7e2ace7a5940ef325e8eea3e4eada316cbeeea62747d540fd"
+    },
+    {
+      "path": "/Users/yheng/.codex/skills/cua-driver/RUNTIME.md",
+      "physical_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/cua-driver/RUNTIME.md",
+      "bytes": 10310,
+      "mode": "0o644",
+      "sha256": "b62dd42b3628792bc30e17b8052ece4b8442160d4e71893e927d0d3d996c6509"
+    },
+    {
+      "path": "/Users/yheng/.codex/skills/cua-driver/WORKFLOW.md",
+      "physical_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/cua-driver/WORKFLOW.md",
+      "bytes": 25727,
+      "mode": "0o644",
+      "sha256": "1e3d2ed4751af6983ce0858d176db0acb977fe0cf02f3e38bcad5a3568b91be8"
+    }
+  ],
+  "native_runtime": {
+    "owner": "Official Homebrew cuadriver0.38.0",
+    "CLI": "/opt/homebrew/bin/cua-driver",
+    "executable": "/Applications/CuaDriver.app/Contents/MacOS/cua-driver",
+    "PID": 30696,
+    "socket": "/Users/yheng/Library/Caches/cua-driver/cua-driver.sock",
+    "permission_mode": "standard (built_in_default)",
+    "accessibility": true,
+    "screen_recording": true,
+    "direct_capture": "not_checked",
+    "authorization_host": "unavailable",
+    "user_managed_policy_or_manifest_configured": false,
+    "startup_result": "Exact official App selection timed out; independent original status/permissions proved actual launch. No launch retry."
+  },
+  "actual_original_session": {
+    "session": "skills-root-cua038-20261028",
+    "Manager_PID": 86906,
+    "window": 10910,
+    "operations": [
+      "Original native check_permissions, prompt:false and probe_direct_capture:false",
+      "Background AX Settings navigation",
+      "Exact storage field read: ~/.skills-manager/external/library-0e7f75ac1f",
+      "Background AX Dashboard restoration",
+      "Original end_session:active:false"
+    ],
+    "AX_elements_complete": false,
+    "storage_field_navigation_and_return_accepted": true,
+    "session_terminal": true,
+    "production_daemon_retained": true,
+    "frontmost_preimage_measured": false
+  },
+  "Manager_preservation": {
+    "baseline_library_commit": "84cd9f41ad7230e0f25a59b8f00c7737920fb812",
+    "physical_Git_and_package_root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+    "baseline_map": "deployment-targets.json",
+    "native_rows": 272,
+    "selected_pairs": 584,
+    "compared_fields": [
+      "name",
+      "source_type",
+      "source_ref",
+      "tags",
+      "preset_ids",
+      "agents",
+      "physical_path"
+    ],
+    "changes": [],
+    "missing_or_extra_IDs": [],
+    "native_library_worktree_clean": true,
+    "not_full_package_revision_or_settings_comparison": true
+  },
+  "Fleet_single_owner_retirement": {
+    "observed_at_utc": "2026-10-27T19:39:47.141314+00:00",
+    "legacy_root": "/Users/yheng/.hermes/tools/cua-driver-0.21.0-darwin-arm64",
+    "all_old_manifest_paths_absent": 17,
+    "old_regular_files": 12,
+    "old_logical_file_bytes": 186088579,
+    "current_App": "/Applications/CuaDriver.app",
+    "all_current_descendant_bytes_modes_owners_equal": 11,
+    "no_extra_current_objects": true,
+    "original_Hermes_computer_use_status_equal": true,
+    "native_daemon_PID_preserved": 30696,
+    "private_env_and_PM_preservation": "Native-owner qualified only; Root did not read private stores or credentials.",
+    "warm_Hermes_GUI_task_accepted": false,
+    "public_preflight_projection_bytes": 6788,
+    "public_preflight_projection_sha256": "184e779321e0a42148b9c0640fc3d19e0f4debe53847bfcf5758539518a2e5bd",
+    "source_receipt_sha256": "dd589de940452c62693d80fce20e495dc40d497b8b276b7ef0268a62f9215fc5",
+    "all_foreign_originals_retained": true
+  },
+  "native_Hermes_current_status": {
+    "command": [
+      "hermes",
+      "computer-use",
+      "status"
+    ],
+    "exit": 0,
+    "stdout": "cua-driver: installed at /opt/homebrew/bin/cua-driver [custom binary from HERMES_CUA_DRIVER_CMD] (0.38.0)\n  ✓ Runtime contract ready (externally managed).\n",
+    "stderr": "",
+    "caller_corrections": [
+      {
+        "command": [
+          "hermes",
+          "tools",
+          "status",
+          "--help"
+        ],
+        "exit": 2,
+        "stderr": "hermes tools: 'status' is not a `hermes tools` command.\nRun `hermes tools --help` to see all commands.\n",
+        "recovery": "Original help advertises computer-use status; no installer or permission action."
+      },
+      {
+        "operation": "Whole preflight publication preview",
+        "result": "AssertionError before any archive or native-command effect",
+        "recovery": "Publish only complete required public manifests and selectors; exclude old_fact environment fields and their hashes."
+      }
+    ]
+  },
+  "Fleet_native_writer_qualification": {
+    "owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "complete_acceptance_member": "fleet-single-owner/acceptance-and-exact-cleanup.json",
+    "original_native_config_and_PM_GC_used": true,
+    "unrelated_private_env_PM_facts_and_modes_preserved": "Qualified by native writer; Root did not reconstruct/read private stores"
+  },
+  "public_custody": {
+    "path": "provenance/cua-driver/root-standalone-runtime-glab-host-20261028.zip",
+    "bytes": 28482,
+    "sha256": "22603ad2c2566fed00935f1901d50d58593e3bfe793a01c714a4ca2387367cc1",
+    "members": 22,
+    "original16_members_unchanged": true,
+    "first_signed_remote_custody": "d1cd0b8358158e131125fef8bd25c72e3bf97e1b",
+    "complete_remote16_archive_proof": {
+      "tree": "7df81d738b85096a1ff9dd7c9e3006b5302fe50e",
+      "all5287_leaf_modes_types_SHAs_equal": true,
+      "complete_remote_Git_filesystem_archive_equal": true,
+      "original_archive_bytes": 24038,
+      "original_archive_sha256": "8dda6435753e9d8def6c68928e098245c1896142a63b0addb40be2057fe5f4f7"
+    },
+    "complete22_local_member_decoding_and_CRC": true,
+    "consumer": "Current Root Cua execution, exact runtime-owner retirement, GLab authentication and recovery qualifications",
+    "exit_condition": "Retain complete public originals until an accepted successor preserves these exact task/refusal/source/recovery boundaries",
+    "excluded": "Private API bodies/configuration/credentials and Fleet old_fact environment are not copied or hashed."
+  },
+  "exact_Root_cleanup": {
+    "observed_at_utc": "2026-10-27T19:31:40.449878+00:00",
+    "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/cua038-native-runtime-and-glab-host-root-20261028",
+    "signed_complete_remote_custody_before_removal": "d1cd0b8358158e131125fef8bd25c72e3bf97e1b",
+    "files_removed": 16,
+    "logical_bytes_removed": 142597,
+    "stage_absent": true,
+    "zero_holders_before_removal": true,
+    "parent_inode_mode_and_one_original_sibling_identity_preserved": true,
+    "symlinks_or_foreign_state_removed": false,
+    "physical_reclamation_measured": false,
+    "Cua_production_daemon_stopped": false
+  },
+  "unproved": [
+    "Warm Hermes computer_use GUI task and Claude changed-source discovery/full reading",
+    "Same-original-connection Skill and MCP withdrawal/refusal/restoration",
+    "Full Settings/GUI/version/crash/source recovery",
+    "Direct screen capture and initial/final frontmost equality",
+    "Private-state byte preservation beyond native-writer qualification"
+  ],
+  "retrospective": {
+    "root_cause": "Bundle-ID ambiguity came from the superseded Hermes Cua0.21 copy. A timed-out background selection was incorrectly usable as neither success nor failure; exact native effect resolved it without retry.",
+    "changed_strategy": "Select the official full App path, prove the actual effect, use original bounded native AX; native owner retires the released duplicate, Root independently verifies absence and preserved current bytes.",
+    "next_action": "Fleet qualifies warm original Agent changed-source/use and reversible lifecycle; Root accepts changed public results without replaying the closed Manager navigation."
+  },
+  "whole_goal_complete": false
+}

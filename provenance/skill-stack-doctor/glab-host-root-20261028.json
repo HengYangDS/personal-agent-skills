@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-10-27T19:14:25.012Z",
+  "scope": "independent native read-only authentication, project and latest pipeline visibility; not hosted exact-head acceptance",
+  "predecessor": {
+    "commit": "8c53189f9872db91e3646a0a0638219f4a7ee7e8",
+    "json_path": "provenance/agents-installed-2026-09-30.json",
+    "pointer": "/next_actions",
+    "Markdown_path": "provenance/agents-installed-2026-09-30.md",
+    "heading": "Current checkpoint",
+    "checkpoint_bytes": 23023,
+    "checkpoint_sha256": "a70e0dab39a859c0fa445ec28b5bb1bcb40c0b2a4d3b6b4f321dd0c90acbb557"
+  },
+  "native_configuration_writer": "Existing adopter task, not Root",
+  "native_configuration_correction": "Original glab config set removes :1122 from ssh_host; value192.168.64.101. SSH transport port1122 is preserved by writer.",
+  "GLab_version": "glab 1.125.0 (685c1cbd7)",
+  "independent_reads": [
+    {
+      "root": "/Users/yheng/projects/alphasim-dmgr-fix-b3",
+      "expected_project": 410,
+      "expected_path": "dig/engineering/alphasim-data-manager/alphasim-dmgr",
+      "route": "original GLab repository resolution; no host overrides",
+      "reads": [
+        {
+          "endpoint": "user",
+          "exit": 0,
+          "identity": {
+            "id": 45,
+            "username": "hengyang",
+            "state": "active"
+          }
+        },
+        {
+          "endpoint": "projects/:fullpath",
+          "exit": 0,
+          "project": {
+            "id": 410,
+            "path_with_namespace": "dig/engineering/alphasim-data-manager/alphasim-dmgr",
+            "web_url": "http://192.168.64.101:18086/dig/engineering/alphasim-data-manager/alphasim-dmgr"
+          }
+        },
+        {
+          "endpoint": "projects/:fullpath/pipelines?per_page=1",
+          "exit": 0,
+          "pipelines": [
+            {
+              "id": 9201,
+              "sha": "67bcc1e28577b49c5a043b282a8c8be4782209fe",
+              "ref": "main",
+              "status": "success",
+              "web_url": "http://192.168.64.101:18086/dig/engineering/alphasim-data-manager/alphasim-dmgr/-/pipelines/9201"
+            }
+          ]
+        }
+      ],
+      "head_before": "513211af9e31482a649c98746e14c5dc115f5def",
+      "head_after": "513211af9e31482a649c98746e14c5dc115f5def"
+    },
+    {
+      "root": "/Users/yheng/projects/di-effect",
+      "expected_project": 389,
+      "expected_path": "cfi-data-foundation/di-effect",
+      "route": "original GLab repository resolution; no host overrides",
+      "reads": [
+        {
+          "endpoint": "user",
+          "exit": 0,
+          "identity": {
+            "id": 45,
+            "username": "hengyang",
+            "state": "active"
+          }
+        },
+        {
+          "endpoint": "projects/:fullpath",
+          "exit": 0,
+          "project": {
+            "id": 389,
+            "path_with_namespace": "cfi-data-foundation/di-effect",
+            "web_url": "http://192.168.64.101:18086/cfi-data-foundation/di-effect"
+          }
+        },
+        {
+          "endpoint": "projects/:fullpath/pipelines?per_page=1",
+          "exit": 0,
+          "pipelines": [
+            {
+              "id": 2855,
+              "sha": "8a168b6b9c6933c30ab2ea25e60cac8a54212566",
+              "ref": "dev",
+              "status": "failed",
+              "web_url": "http://192.168.64.101:18086/cfi-data-foundation/di-effect/-/pipelines/2855"
+            }
+          ]
+        }
+      ],
+      "head_before": "5c5771334d5bc6639bc28a2507e9150e289fd959",
+      "head_after": "5c5771334d5bc6639bc28a2507e9150e289fd959"
+    }
+  ],
+  "successful_original_API_calls": 6,
+  "original_repository_host_resolution": true,
+  "host_override_used": false,
+  "GLAB_NO_PROMPT_and_closed_stdin_and_owned_deadlines": true,
+  "checkout_HEADs_preserved": true,
+  "authentication_project_latest_pipeline_visibility_accepted": true,
+  "retrieved_latest_pipelines_match_observed_checkout_HEADs": false,
+  "exact_current_lane_hosted_acceptance": false,
+  "public_custody": {
+    "path": "provenance/cua-driver/root-standalone-runtime-glab-host-20261028.zip",
+    "member": "glab-root-projected-native-results.json",
+    "member_bytes": 2887,
+    "member_sha256": "794fcf5e5190cf65ddd74116377995b47e85b78f2a0b73a284380af804305ec4",
+    "archive_sha256": "22603ad2c2566fed00935f1901d50d58593e3bfe793a01c714a4ca2387367cc1",
+    "first_signed_remote_custody": "d1cd0b8358158e131125fef8bd25c72e3bf97e1b",
+    "private_API_bodies_config_credentials_exported_or_hashed": false
+  },
+  "unproved": [
+    "Current-lane exact-source hosted pipeline success and absence of other pipelines",
+    "Adopter coherent signed source/full repository proof, actual CI/Docker/admission/closeout",
+    "Private credential/configuration-byte preservation beyond native writer qualification",
+    "All remaining ETHOS generic task-artifact and eight-outcome duties"
+  ],
+  "next_action": "Existing adopter completes coherent signed source and exact HEAD proof, then checks/qualifies matching actual CI/hosted pipeline through the now-working original GLab consumer. Do not repeat unchanged authentication reads.",
+  "whole_goal_complete": false
+}

@@ -7,319 +7,113 @@ separate acceptance.
 
 ## Current checkpoint
 
-The same eight Skills/MCP outcomes remain **open**. The [eight current actions](agents-installed-2026-09-30.json)
-(`/next_actions`) select the existing owner, next operation and observable acceptance.
-They do not replace the complete inherited requirements. Full publisher sources,
-actual consumer use, withdrawal/refusal/restoration, consent, recovery and exact
-local/remote closeout remain separate gates.
+All eight Skills/MCP outcomes remain **open**. The [eight current actions](agents-installed-2026-09-30.json)
+(`/next_actions`) retain each existing owner, next operation and observable acceptance.
+Complete sources, useful work, effective selection, actual withdrawal/refusal/restoration,
+consent, recovery and local/remote closeout remain independent requirements.
 
-### Latest qualified changes
+### Facts and evidence
 
-[The mutable operational-source closure](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
-now has independent Root acceptance on the original shared Semantica connection:
-all 34 selected stale node reads refuse; all three complete original-file
-locators and three exact URI searches match the native writer. The locators
-contain no copied status and require reading their actual source files for
-current facts. Twelve complete public custody members retain the source
-preimages, native recovery/publication, original reads and Root results. Native
-history and private-conversation preservation remain writer-qualified, not
-Root private-preimage reconstruction. The foreign stage and released sidecars
-are absent. Complete signed remote tree and four-body custody precede exact
-Root twelve-file scratch retirement; its parent and all siblings remain.
-Full-corpus freshness, vector/memory recovery, automatic import prevention,
-unmediated restore and all eight inherited outcomes remain open. Do not repeat
-this closed source operation or reinstall the already-current OrbStack/Setapp.
+[Original standalone Cua 0.38 execution](cua-driver/root-standalone-runtime-20261028.json)
+now qualifies one bounded native task: the official Brew App's daemon reads Manager,
+opens Settings by background AX, reads its exact library storage field and returns to
+Dashboard. Original session closure reports `active:false`; the production daemon is
+retained. A timed-out App selection actually launched the daemon; independent native
+status/permissions resolved that effect without retry. The earlier embedded Dashboard
+acceptance remains dated history, not evidence that the standalone daemon is still stopped.
+All 272 IDs and 584 choices match the signed library's seven declared fields; this is
+not full settings/source-revision equality. Filtered AX reads are not complete trees;
+direct capture and initial/final foreground equality were not independently measured.
 
-[Root's original embedded GUI route](cua-driver/root-native-GUI-route-20261028.json)
-reads the current Manager Dashboard through native `com.agentskills.desktop`.
-Its library coverage and all sixteen selected-agent counts agree with native
-metadata; all 272 rows and 584 choices match the signed library snapshot in
-the seven declared fields. The full Cua 0.38 entry, runtime/workflow references
-and needed macOS sections were read. This is a Skill-guided embedded GUI task;
-the embedded runtime version is unadvertised and the standalone CLI daemon
-remains stopped. No source/deployment edits, clicks, foreground activation or
-trial were requested; actual frontmost equality was not measured. Warm source
-reading, natural invocation and withdrawal/refusal/restoration remain separate.
-Do not replay the unchanged Dashboard task or infer embedded-GUI absence from
-the stopped CLI daemon.
+The same receipt independently qualifies Fleet's original Hermes Cua owner cutover:
+all 17 superseded paths, including twelve regular files and 186,088,579 logical bytes,
+are absent; all eleven current App descendants retain complete bytes, modes and owners.
+Original `hermes computer-use status` resolves Brew Cua 0.38 and reports its runtime
+contract ready. Private environment/PM preservation is native-writer-qualified.
+Warm Hermes GUI use and Claude changed-source discovery remain unproved.
 
-[Original Claude Desktop 4.29.0](capability-admission/claude-desktop429-native-20261028.json)
-now has independent Root installed-source and cleanup acceptance: all 665
-paths, types, complete file bytes, link targets, modes and owners match the
-original candidate manifest. Native signature and notarization identify
-Anthropic; current Brew version equals installed version. Saved native and ASAR
-package/advisory pairs fall from 33 to 23 without introduced pairs; this is not
-complete vulnerability coverage or exploitability proof. Nineteen complete
-public originals are retained. Exact inspection, native candidate and download
-paths are absent. Same-ETHOS-window/model preservation remains owner-qualified,
-not Root private-state equality or general rollback. No upgrade, GUI, session
-or cleanup replay follows; all eight outcomes remain open.
+[Original-host GLab acceptance](skill-stack-doctor/glab-host-root-20261028.json)
+closes authentication/project/latest-pipeline visibility: six original API reads succeed
+for Alphasim project 410 and di-effect project 389 with no host override or prompt.
+The native adopter corrected `ssh_host`; Root did not write private configuration.
+Neither returned latest pipeline matches its observed checkout HEAD. This removes the
+authentication blocker, not the coherent-source, actual CI or hosted acceptance gates.
 
-[The two native ETHOS supply retirements](capability-admission/ethos-runtime-supply-retirement-native-20261028.json)
-now have independent Root acceptance: 48 plus 37 exact old installation paths
-are absent; all 33 families and 66 complete current/rollback selector states
-match their preimages, and six referenced runtimes plus the original executable
-remain. The retired logical size is 50,559,985,843 bytes; physical APFS
-reclamation is unmeasured. Nine complete native originals are retained in the
-receipt-bound archive. Historical source/index/refs/lease fields agree between
-owner records, not a new independent full preimage comparison. No source, Lease,
-Runner, VM, credentials, user session or foreign evidence was changed; ETHOS
-adopter and all eight outcome groups remain open. No retirement replay follows.
+The runtime receipt binds all 22 complete public archive members. Its original sixteen
+members reached signed remote custody at `d1cd0b8358158e131125fef8bd25c72e3bf97e1b`
+before the exact sixteen-file, 142,597-byte Root scratch was removed. The stage is absent;
+its parent and original sibling are preserved. Six complete public Fleet/Root retirement
+records extend that archive without changing the original members. Private API bodies,
+configuration, credentials and unnecessary Fleet environment fields are excluded.
+Physical reclamation is unmeasured; production state and foreign originals remain.
 
-[The complete official Hallmark update](skill-stack-doctor/hallmark-official-update-20261028.json)
-now reaches the same ID and six selected consumers: 182 files and 50 themes,
-with four additions, six changes and no removals. The full entry and license
-are unchanged. Original Manager update/withdrawal/refusal/restoration and guarded
-same-ID rollback pass in the owned no-model projection fixture. All 272 native
-rows/choices, six parent identities/modes and 496 sibling identities/modes remain.
-Signed native backup `84cd9f4` has all 3,225 remote leaf identities and eleven
-complete changed bodies verified; its native unsigned automatic predecessor is
-preserved, not rewritten. The stage, generated namespace and two metadata
-sidecars are retired after complete source custody and 29 public-original checks.
-Warm original-session changed-reference use and lifecycle remain unqualified;
-neither the unchanged GUI nor installer/hooks/models/sessions were replayed.
+The following accepted results are reused, not replayed. Their full sources, failures,
+qualified limits and custody remain in the receipts and immutable predecessor:
 
-[Complete RepoWise timeout recovery](agents-installed-2026-09-30.json#native_20261027_RepoWise_complete_recovery_and_official_bounded_path_gate)
-now has independent Root acceptance: all 1,723 original graph/state/vector files
-and their 1,612,941,684 bytes per copy match full hashes, modes and ownership;
-no extra vector files remain. Original Brew SQLite compares all table content
-and schema, including 18,692 pages and 26,910 history rows, without emitting
-private bodies/hashes or creating backup sidecars. All ten complete failed
-produced payloads match their original bytes/modes/owners in the retained
-130,229,575-byte archive. Ten paired native AppleDouble headers are retained;
-their independent pre-archive body identity is unproved. No archive was rebuilt,
-extracted or deleted.
+- [Complete official Hallmark](skill-stack-doctor/hallmark-official-update-20261028.json):
+  182 files/50 themes, same ID and six choices; native no-model update/withdrawal/rollback
+  fixture passes. Warm changed-reference use and original-session lifecycle remain open.
+- [Manager Hindsight GUI detail](agents-installed-2026-09-30.json#native_20261027_Manager1431_Hindsight_rendered_detail_and_exact_recovery):
+  all 27 headings and final paragraph render; an accidental Claude withdrawal was restored.
+  Filesystem/selection recovery is accepted, warm Claude re-discovery is not.
+- [Original warm manage-skills task](manage-skills/native-warm1431-public-20261027.json):
+  complete official body read and one useful Hermes response qualify; general triggering
+  and reversible original-session recovery remain separate.
+- [Semantica operational-source withdrawal](skill-stack-doctor/semantica-operational-locators-root-20261028.json):
+  34 stale reads refuse and three complete locators point to their actual source files.
+  Full-corpus freshness and vector/memory restoration remain open.
+- [Complete RepoWise timeout recovery](agents-installed-2026-09-30.json#native_20261027_RepoWise_complete_recovery_and_official_bounded_path_gate):
+  full 1,723-file and SQLite recovery plus ten failed payloads qualify. Recovered old data
+  is not current; [official Issue 4811](https://github.com/repowise-dev/repowise/issues/4811)
+  is a published support request, not an implemented bounded fix.
+- [Toolport retirement](agents-installed-2026-09-30.json#native_20261027_Toolport_retirement_and_exact_generated_state_cleanup):
+  exact released application/generated/trial state is absent; immutable evidence and
+  Keychain remain. No new manager trial or installation is pending.
+- [ETHOS supply retirement](capability-admission/ethos-runtime-supply-retirement-native-20261028.json),
+  [Claude Desktop 4.29 source](capability-admission/claude-desktop429-native-20261028.json)
+  and [Python 3.12.16 service cutover](agents-installed-2026-09-30.json#native_20261027_UV_managed31216_original_memory_services_independent_acceptance)
+  have their scoped current-source/retirement acceptance. They do not prove universal
+  latest-stable, populated-service health or general rollback.
 
-[Official RepoWise Issue 4811](https://github.com/repowise-dev/repowise/issues/4811)
-is published and open; its complete body equals the original owner record.
-It requests a supported bounded separation of source indexing, full rendering
-and configured embeddings. This is a support request, not an implemented fix
-or maintainer acknowledgment of a defect. Fleet alone consumes a supported
-operation or qualified stable remedy before exact preview/current-source/reader
-acceptance. The 85-page refresh, false-fresh module, retired history and original
-Desktop connection remain unqualified. Preserve original preimages and failures;
-do not relabel recovered old data as current or repeat the 18,157-page run.
+### Unproved scope and next actions
 
-[Toolport retirement](agents-installed-2026-09-30.json#native_20261027_Toolport_retirement_and_exact_generated_state_cleanup)
-is now implemented on the user's instruction. Its documented connected-runtime
-controls did not demonstrate a necessary incremental benefit over the current
-complete architecture. No Toolport App, Homebrew/PATH entry, matching executable
-or named MCPorter view is found in the inspected native inventories. The exact
-released Cache/WebKit roots are absent after metadata-only holder checks,
-17 file removals and 24 native empty-directory removals; all 198 neighboring
-entry identities/modes and both parent identities/modes are preserved.
-Three exact trial stages remain absent. Complete public historical evidence
-is retained; generated private contents were not read, hashed or archived,
-and Keychain was not touched. No Toolport trial or installation remains pending.
-Unified GUI/catalog and all eight outcomes remain open.
+Follow all eight `/next_actions`; the full inherited commitments remain unchanged:
 
-[The original Codex MCP control check](agents-installed-2026-09-30.json#native_20261027_original_Codex_MCP_control_and_operational_guidance_alignment)
-finds that the installed 0.164.0 CLI's default control socket is absent. The
-Desktop server's inspected Unix descriptors do not supply a named listener;
-this does not prove every possible endpoint is absent or establish original-thread
-ownership. No replacement daemon, thread resume, global reload or configuration
-change follows. The actual RepoWise connection remains unqualified. Fleet alone
-consumes the supported-operation gate in official Issue 4811 after complete
-timeout recovery; Root does not repeat its source investigation or the update. README now follows the
-existing necessity-first decision rather than directing another Toolport trial.
+1. Root/Fleet finish complete official/import sources and changed Cua/Hallmark useful use.
+2. Fleet completes useful natural selection, RepoWise false-fresh membership and its two
+   retired IDs/fourteen history obligations in the original logical conversation.
+3. Fleet reconciles native references, policies and exports, then proves complete changed
+   reads, same-connection withdrawal/refusal/restoration and original-window recovery.
+4. Native MCP/MEMORY owners qualify exact source versions, aliases/support and a trusted
+   current withdrawal authority separate from restored old graphs, then publication and
+   affected-reader recovery. Unified GUI/catalog, consent and original Codex connection
+   remain required. Do not repeat the unchanged 18,157-page RepoWise run.
+5. Existing ETHOS/adopter owners finish generic input/floor/reference/recovery gates,
+   coherent signed source/full HEAD proof, actual CI/hosted acceptance and closeout.
+6. MEMORY finishes all six Repair2, original browser/citations, whole-chain identity/budget
+   and individual official replacement gates; source mapping alone does not complete them.
+7. Native suppliers finish three exact missing Phoenix/Hindsight UV preimages and remaining
+   Runner, guest, service, warm-use and rollback gates. Keep Python 3.12/project locks,
+   approved risk expiries, models, credentials, disabled and manual-only choices.
+8. Each changed owner closes publication/readback and exact released residue after complete
+   original/recovery custody. Required failed evidence, foreign work and production state
+   are not disposable. No protected session restart, vendor patch or new controller follows.
 
-[The management-necessity reassessment](agents-installed-2026-09-30.json#native_20261027_management_necessity_reassessment_and_temporary_GUI_closeout)
-retains Skills Manager and the current native MCP owners. CC Switch and Magpie
-both manage Skills/MCP configuration; neither is merely a model switcher.
-Toolport is now retired; a new demonstrated requirement would be needed to
-reconsider it. Marketplace discovery
-does not itself require another permanent gateway. Unified GUI/catalog,
-actual-consumer permission and recovery acceptance remain open.
+### Complete predecessor and retrospective
 
-The one authorized Toolport 2.3.1 foreground trial reads the initial Clients
-window only. Navigation is refused after a state change; one refreshed read
-times out. Catalog navigation, human argument approval and exact foreground
-occupancy duration are unproved. The original launch handle is terminal; native
-App/process/holder checks find no continuing trial. Five complete public inputs
-match the prior immutable archive, with zero effects and revision one. The exact
-temporary App registration and stage are retired, while nine complete public
-evidence members are retained. Generated private native state is not read,
-hashed or archived; the user's current Codex foreground is preserved.
+The [complete predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/8c53189f9872db91e3646a0a0638219f4a7ee7e8/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+and [eight full predecessor actions](https://github.com/HengYangDS/personal-agent-skills/blob/8c53189f9872db91e3646a0a0638219f4a7ee7e8/provenance/agents-installed-2026-09-30.json)
+preserve every removed paragraph, source/refusal/recovery commitment and failure. The new
+runtime receipt fixes their exact path/pointer and 23,023-byte checkpoint digest.
+Facts and all subsequent historical outcome sections are unchanged. This forward
+compaction creates no parallel ledger, rewrites no historical Git object and changes no
+publisher Skill, native selection, model, credential, session or evidence owner.
 
-[The original memory-service runtime cutover](agents-installed-2026-09-30.json#native_20261027_UV_managed31216_original_memory_services_independent_acceptance)
-now passes Root's current independent acceptance: both original launchd services
-load actual Python **3.12.16**, both replaced PIDs and the exact released 3.12.15
-tree are absent, and eleven other native Python objects retain their selected
-hashes, modes, owners and literal links. All three source/environment files
-match the original full hashes and modes. The original MCP doctor reports the
-new process/runtime; the original GUI HTTP root returns 200, not visual acceptance.
-
-The same original working context preserves all 89 distribution/version pairs;
-an isolated query lists 88 environment pairs and excludes only ambient
-`hermes-agent 0.0.0` metadata. This corrects the count boundary, not a missing
-dependency or product defect. Eleven complete public originals, including the
-native upgrade/retirement streams and preservation witnesses, match the retained
-7,252-byte archive. The old tree's 1,913 files and 71,364,905 logical bytes are
-owner-witnessed; Root verifies its exact absence, not physical disk reclamation.
-No service restart, private recall/list, model change or source edit was repeated.
-Complete plist-byte equality, populated-memory health, GUI interaction and the
-three unrelated Phoenix/Hindsight preimages remain unproved.
-
-[The current Manager Hindsight detail](agents-installed-2026-09-30.json#native_20261027_Manager1431_Hindsight_rendered_detail_and_exact_recovery)
-now renders all 27 source headings and the complete final paragraph in the original
-1.43.1 App, without the missing-content warning. The native command palette opens
-the exact package; Dashboard and empty search are restored. Root first repeated a
-compound-card mistake and unintentionally withdrew Claude's selection, then restored
-that same ID through the original CLI. All 272 complete native rows and 584 choices
-match the retained post-upgrade original; all fifteen Hindsight targets match the
-82,447-byte installed publisher source. This is GUI and filesystem acceptance, not
-warm Claude re-discovery or deliberate withdrawal/refusal qualification. The already
-accepted official manage-skills1.43.1 source is unchanged; no overwrite was repeated.
-
-[The original warm manage-skills task](manage-skills/native-warm1431-public-20261027.json)
-now qualifies one actual Hermes read/use: the complete 18,351-byte official 1.43.1
-body equals the central, Codex and Hermes sources, and the full answer correctly
-distinguishes CLI bridge selection, update removal holds and destructive source
-force. Root retains both complete public outputs with exact bytes/modes. The
-native owner qualifies the original logical conversation, visible response and
-43 session/1,672 message ID-length preservation after correcting its compression
-classification; Root does not inspect private history or claim byte preservation.
-General natural selection, remaining Skill withdrawal/refusal/restoration and new
-live source/history/vector rollback remain open. No test, source update, GUI
-journey or session restart was replayed by this qualification.
-
-[The original Semantica offline route](capability-admission/semantica-original-offline-route-20261027.json)
-now passes one explicit four-node fixture: replaying complete historical withdrawals
-on an unpublished native graph removes the old document/chunk and preserves the
-new version and unrelated peer. Original in-process MCP node/search/neighbors and
-native reload refuse the removed members. Retracking clears the latest invalidated
-flag, so that flag alone cannot govern restoration. Root verifies all five complete
-originals, seven current native source bodies and exact fixture absence without
-replaying the case. Production aliases/support, a separately current trusted
-withdrawal authority, publication/live-reader recovery and memory/vector revocation
-remain unqualified; the fixture implements no automatic guard or production change.
-
-[The compact supply receipt](capability-admission/native-approved-supply-20261027.json)
-qualifies existing Homebrew gitlab-ci-local **4.77.0**: five installed files,
-three embedded sources and thirteen evidence digests match; its exact scratch is
-absent. The four recorded fast-uri advisories are approved only for named Alphasim
-purposes through **2026-11-13**. The new signed Alphasim pin increment is qualified
-below; Docker, actual CI and hosted acceptance remain open. Root performs no
-foreign source/index write.
-
-The same receipt qualifies the frozen AWS C-S3 **1.4.0**, AWS CLI **2.38.6_1** and
-**ty 0.0.92**: all 14,774 regular files, eight links, 21 public originals and 62
-original log bodies/modes match; 14,782 exact retired-stage paths and selected old
-keg/cache/released-recovery paths are absent. Original native tests remain
-owner-qualified, not replayed. This is not vulnerability-free, backward-reinstall,
-whole-cache equality or universal latest-stable acceptance.
-
-[The MEMORY source-map closeout and Hermes reopening boundary](capability-admission/memory-source-map-and-Hermes-reopen-20261027.json)
-now correct two native-owner prerequisites. MEMORY completes its bounded read-only
-map/closeout under signed `7abba26`; all three public documents match that commit,
-and all 54 original task statements/states and six unchecked repairs are preserved.
-Its owner resolves 27 identity ambiguities and four lossless URI equivalents;
-7,303 nodes have complete version bindings, while eight mapped roles remain
-incomplete and 142 unmatched nodes retain structural classification. Root does not
-read the private mapping or infer lost originals. A separately current withdrawal
-authority, production-safe restoration and all six Repair2 remain unqualified.
-
-[The original history repair and scoped adopter receipt](capability-admission/native-source-window-and-adopter-20261027.json)
-now qualifies the original Hermes history reopen and one no-new-tool continuation
-through its native owner: reopen took 1,146 ms; selected prior session/message
-metadata is preserved, not full private byte equality. Root qualified the
-three-file stable fix at `9f06c164`, the retained source refs, public receipt
-bindings and exact test-worktree absence. The earlier failed journey, caller route
-and source tests remain preserved. Root does not inspect private UI/history or
-operate the installation, model, configuration or shared global registers.
-
-[The official provider-source increment](capability-admission/native-provider-and-adopter-increments-20261027.json)
-now qualifies named-provider preservation in the original continuation through its
-native owner. Root independently verifies that official commit `0bc8789` is merged
-upstream but absent from stable `v0.22.5`, reviews the scoped backport and reads all
-seven installed bodies equal to `01f2a05`. The owner reports 72 tests, twelve native
-checks and preservation of the prior 43 session identities and message ID/role/length
-fields. Root retains the complete public qualification, failure and continuation
-records without inspecting private history. The same model, endpoint and protocol
-are reported; wire routing and full private byte equality are not proved.
-
-Toolbar freshness remains **unqualified**. Fleet alone resolves its original
-version source, then completes warm Cua/Claude and withdrawal/refusal/restoration.
-General crash/source rollback remains open; do not replay the accepted history
-journey, infer rollback from the stale toolbar or replace the upstream repair.
-
-The same receipt preserves Alphasim's complete local contraction: fifteen unused
-forwarders retired, 125 scoped regressions, 44 equal report fields and preserved
-copy semantics are native-owner-qualified. Root reads back all seven selected
-sources and eighteen linked public originals. SCC reports thirty fewer code lines
-and three fewer complexity units, not ETHOS eLOC. No coherent-source commit, full
-repository proof, hosted publication or native closeout is accepted. Existing
-ETHOS/adopter owners finish admission and reuse this scope instead of repeating it.
-
-The provider-source increment also retains the complete signed Alphasim supply
-receipt: `6e86c72` migrates Gitleaks without changing policy bytes; `f31f555` updates
-the four projections to `gitlab-ci-local 4.77.0`. Root verifies both signatures,
-the exact four-path commit delta, 38-test output and three transient absences.
-Three full working bodies differ from that isolated commit because unrelated
-hunks are preserved; this is not coherent-source equality or full HEAD proof.
-[The signed native composition review](agents-installed-2026-09-30.json#native_20261027_Alphasim_daily_native_composition_read_only_review)
-now approves the scoped `9a868425` source change: ordinary inheritance replaces
-runtime method copying and typing bridges; table execution failures propagate
-without eager replay. Root completed the remaining test/docs review and tracked
-local hook-call audit, and independently read Python **3.12.16** from its original
-tool-cache executable. The native owner's complete receipt binds the qualified
-editable-build input, 25 focused and 1,092 domain tests, ty and strict Ruff;
-these tests were not replayed. External unbound/keyword-call compatibility and
-full raw/cache parity remain unproved. Native configuration migration, coherent
-source/full HEAD proof, Docker/actual CI/hosted acceptance and closeout remain
-with the original adopter. Its large prewrite, full logs, failed evidence and
-required support stay at the native retention owner, not another copy. The complete
-predecessor remains at signed `f2ee33b5`, this section and JSON `/next_actions/4`.
-
-[The original legacy-environment closeout](capability-admission/legacy-venv-native-20261027.json)
-now qualifies exact Hermes cleanup: all 6,414 target-relative manifest objects,
-fourteen empty parents and one Brew cache target are absent. The manifest contains
-5,842 regular files and 126,149,398 logical bytes, not measured disk reclamation.
-Root preserves both complete original records and verifies their declared namespace
-before accepting absence. The original owner qualifies all 13,256 current PM
-objects, launchers, configuration metadata and Git preservation; Root does not
-infer that guarantee from directory existence or inspect private configuration.
-No Root deletion, signal, native restart or shared-register write occurred.
-
-The same closeout identifies three exact UV predecessor bindings from the complete
-original witness. Neither older public Phoenix receipt matches its 9,006-byte
-preimage, so neither is a recovery input. All three Phoenix/Hindsight differences
-remain unresolved; their original owner must retrieve legitimate matching originals
-before native recovery and affected-consumer acceptance. No guessed restoration,
-unknown-state overwrite or repeated global inventory is justified.
-
-[Historical publication custody and released-copy retirement](agents-installed-2026-09-30.json#native_20261027_historical_publication_original_custody_and_released_copy_retirement)
-now closes the Root-owned 27,627,670-byte working capture. Its complete 74 original
-GitHub command returns, including the historical unsigned library verdict, are
-preserved in the 6,517,494-byte archive at signed `581919c`. Original tar restoration
-and complete remote archive/member readback match every byte and the original
-`0644` mode. Only after that gate were the old working copy, equal restore control
-and its owned empty directory removed. Five parent/RepoWise identities remain
-unchanged. The separately consumed `0600` RepoWise outputs and full publisher
-originals remain; equal content alone does not authorize their disposal. This is
-exact historical custody and local-copy retirement, not whole-workstation cleanup
-or any remaining Skill/MCP/adopter acceptance.
-
-### Remaining acceptance and execution
-
-Follow `/next_actions` for warm Cua/Hermes/Claude full-body and reversible lifecycle,
-useful triggering, RepoWise false-fresh membership and two retired IDs/14 history
-obligations, MCP consent/GUI/source recovery, the four ETHOS generic repairs and
-adopter gates, six MEMORY Repair2, three exact UV metadata changes, supplier/Runner
-and original-consumer recovery, and each owner's local/remote closeout. Do not
-replay unchanged accepted tests or hidden GUI failures; do not replace sessions,
-copy credentials, patch vendors, create another controller or erase unknown state.
-
-### Complete historical evidence
-
-The [complete signed predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/e9e717e1049515e8b2ba46921dd8a6160d1da163/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-and its [eight complete predecessor actions](https://github.com/HengYangDS/personal-agent-skills/blob/e9e717e1049515e8b2ba46921dd8a6160d1da163/provenance/agents-installed-2026-09-30.json)
-retain every prior paragraph, accepted/failed scope, requirement, source link and
-recovery qualification. The supply receipt binds their exact section/pointer and
-digests; this forward-only compaction changes no historical Git object, publisher
-Skill, native source, choice or evidence owner. Detailed outcome sections below
-remain unchanged. Review after about sixty active minutes and before closeout,
-without a scheduler; evidence retention review is not deletion authority.
+Actual progress in this batch is native Cua execution/single-owner retirement and original
+GLab access, not another inventory or a whole-goal completion. The next strategy is to
+consume changed source/consumer results at their existing owners and close their exact
+acceptance, rather than replay successful reads, unresolved GUI routes or bulk indexing.
+Review after about sixty active minutes and before closeout; no scheduler or catch-all sweep.
 
 ## Facts
 
