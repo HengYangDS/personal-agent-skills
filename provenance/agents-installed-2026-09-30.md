@@ -71,7 +71,12 @@ three parent consumers remain idle and their future calls are not accepted.
 Root did not terminate or restart those trees. Of 52 native-store protection
 checks, the owner reports **48 unchanged and four changed** in Phoenix/Hindsight
 environments; their cause and writer remain unproved, and no rollback overwrote
-them. Final native cleanup also removed **88** qualified test-cache and broken-alias
+them. The later [read-only metadata disposition](agents-installed-2026-09-30.json#native_20261027_selected_UV_metadata_structural_disposition)
+reconstructs the complete Phoenix `pyvenv.cfg` predecessor: only its uv installer
+marker changed from 0.13.5 to 0.13.6; CPython 3.14.10 and every other byte, mode
+and owner remain equal. The two tool receipts and Hindsight `pyvenv.cfg` remain
+unresolved. Marker/interpreter guesses failed and authorize no rollback.
+Final native cleanup also removed **88** qualified test-cache and broken-alias
 objects; Root verified exact absence, unchanged current uv and complete empty
 output from the successful final Brew cleanup preview. The original Serena public
 reply and final cleanup originals are archived. This does not prove whole-host
