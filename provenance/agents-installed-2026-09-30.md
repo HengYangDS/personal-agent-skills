@@ -15,6 +15,18 @@ local/remote closeout remain separate gates.
 
 ### Latest qualified changes
 
+[Original Claude Desktop 4.29.0](capability-admission/claude-desktop429-native-20261028.json)
+now has independent Root installed-source and cleanup acceptance: all 665
+paths, types, complete file bytes, link targets, modes and owners match the
+original candidate manifest. Native signature and notarization identify
+Anthropic; current Brew version equals installed version. Saved native and ASAR
+package/advisory pairs fall from 33 to 23 without introduced pairs; this is not
+complete vulnerability coverage or exploitability proof. Nineteen complete
+public originals are retained. Exact inspection, native candidate and download
+paths are absent. Same-ETHOS-window/model preservation remains owner-qualified,
+not Root private-state equality or general rollback. No upgrade, GUI, session
+or cleanup replay follows; all eight outcomes remain open.
+
 [The two native ETHOS supply retirements](capability-admission/ethos-runtime-supply-retirement-native-20261028.json)
 now have independent Root acceptance: 48 plus 37 exact old installation paths
 are absent; all 33 families and 66 complete current/rollback selector states

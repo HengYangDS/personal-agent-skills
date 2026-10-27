@@ -1,0 +1,198 @@
+{
+  "observed_at_utc": "2026-10-27T17:21:19.320660+00:00",
+  "scope": "Independent acceptance of the original owner completed Homebrew Claude Desktop 4.29.0 installation, public risk records and exact released-state cleanup; no upgrade/GUI/restart replay",
+  "source_owner": {
+    "thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "native_owner": "Homebrew cask claude",
+    "evidence_parent": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Brew-stable-candidates-20261027T0120Z"
+  },
+  "root_predecessor": "aac9cd224bd7ff515295015cd3894e4302452b58",
+  "publisher": {
+    "version": "4.29.0,2609742292f7dbce2e259e76f53620cac4da9002",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/4.29.0/Claude-2609742292f7dbce2e259e76f53620cac4da9002.zip",
+    "zip_sha256": "f80607aa32ba5594bcd0e32c434067401f505531f4be5079d997d684b5b49a28",
+    "TeamIdentifier": "Q6L2SF6YDW",
+    "stable_authority": "Current original Homebrew cask version equals installed version and is not outdated; packed ZIP digest retained from the original owner and current cask metadata, not a new Root download"
+  },
+  "checks": {
+    "all_665_installed_relative_paths_types_bytes_link_targets_modes_owners_match_original_candidate_manifest": true,
+    "native_codesign_deep_strict": true,
+    "native_spctl_Notarized_Developer_ID_Anthropic_PBC": true,
+    "original_19_complete_public_results_archive_bytes_and_modes": true,
+    "exact_released_inspection_native_stage_candidate_and_download_absent": true,
+    "native_caskroom_has_only_429_version_and_native_metadata": true
+  },
+  "saved_risk_comparisons": [
+    {
+      "surface": "native",
+      "old_matches": 83,
+      "new_matches": 56,
+      "old_package_advisory_pairs": 33,
+      "new_package_advisory_pairs": 23,
+      "introduced_package_advisory_pairs": [],
+      "comparison": "Exact package-name/advisory-ID pairs from retained original scans, not complete vulnerability coverage or exploitability"
+    },
+    {
+      "surface": "ASAR",
+      "old_matches": 69,
+      "new_matches": 42,
+      "old_package_advisory_pairs": 33,
+      "new_package_advisory_pairs": 23,
+      "introduced_package_advisory_pairs": [],
+      "comparison": "Exact package-name/advisory-ID pairs from retained original scans, not complete vulnerability coverage or exploitability"
+    }
+  ],
+  "cleanup": [
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Brew-stable-candidates-20261027T0120Z/claude429-inspection-20261028",
+      "absent": true
+    },
+    {
+      "path": "/private/tmp/claude429-native-20261028-019f73f9",
+      "absent": true
+    },
+    {
+      "path": "/private/tmp/claude429-native-20261028-019f73f9/claude-4.29.0,2609742292f7dbce2e259e76f53620cac4da9002/Claude.app",
+      "absent": true
+    },
+    {
+      "path": "/Users/yheng/Library/Caches/Homebrew/Cask/claude--4.29.0,2609742292f7dbce2e259e76f53620cac4da9002.zip",
+      "absent": true
+    }
+  ],
+  "original_custody": {
+    "archive": "provenance/capability-admission/claude-desktop429-native-20261028-public-originals.tar.gz",
+    "sha256": "4c81bcba289f6daf855ed2a15e4a73ca71ea2d15ad2e99c04ad24377b57b694f",
+    "members": [
+      {
+        "name": "claude429-native-cutover-preflight.json",
+        "bytes": 158459,
+        "mode": "0o644",
+        "sha256": "313e6a5e84fa58b187b053c436a0d11e6938a701bc31d98a28245a608b2f3d8b"
+      },
+      {
+        "name": "claude429-installed-file-acceptance.json",
+        "bytes": 540,
+        "mode": "0o644",
+        "sha256": "b7304e8edd5881ad58dd9645af0f53fe0ef563703d98d11332c4987096b38d51"
+      },
+      {
+        "name": "claude429-baseline.grype.json",
+        "bytes": 295320,
+        "mode": "0o644",
+        "sha256": "718a9f8233489a3308993d853385285f2bfe4cae0693751cfa1d5255f91a0e52"
+      },
+      {
+        "name": "claude429-candidate.grype.json",
+        "bytes": 200212,
+        "mode": "0o644",
+        "sha256": "c1e5e424ee7f3099b2f8b20e3073445b45a3cd664bab9596a05a7cdfd8e744fc"
+      },
+      {
+        "name": "claude429-asar-baseline.grype.json",
+        "bytes": 244147,
+        "mode": "0o644",
+        "sha256": "9aabccd572be2579a1deb9edb979349fd07dc90220cac712663c3d48f9822128"
+      },
+      {
+        "name": "claude429-asar-candidate.grype.json",
+        "bytes": 150950,
+        "mode": "0o644",
+        "sha256": "47c19fda6f582e74b3a05bbc4321625cfdcd7a05d44375f685f330003dd607ff"
+      },
+      {
+        "name": "claude429-baseline.grype.stderr.txt",
+        "bytes": 256,
+        "mode": "0o644",
+        "sha256": "39ce423cc92c818027a353b516b13695c289c47593a5bf776f5d67c3d3839063"
+      },
+      {
+        "name": "claude429-candidate.grype.stderr.txt",
+        "bytes": 256,
+        "mode": "0o644",
+        "sha256": "39ce423cc92c818027a353b516b13695c289c47593a5bf776f5d67c3d3839063"
+      },
+      {
+        "name": "claude429-asar-baseline.grype.stderr.txt",
+        "bytes": 256,
+        "mode": "0o644",
+        "sha256": "39ce423cc92c818027a353b516b13695c289c47593a5bf776f5d67c3d3839063"
+      },
+      {
+        "name": "claude429-asar-candidate.grype.stderr.txt",
+        "bytes": 256,
+        "mode": "0o644",
+        "sha256": "39ce423cc92c818027a353b516b13695c289c47593a5bf776f5d67c3d3839063"
+      },
+      {
+        "name": "claude429-upgrade-native.status.txt",
+        "bytes": 2,
+        "mode": "0o644",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "name": "claude429-upgrade-native.stderr.txt",
+        "bytes": 314,
+        "mode": "0o644",
+        "sha256": "2e375be444afb268ead8c3df84573e9f8bb7535a49d5b8204dd96a50a0fc4bbf"
+      },
+      {
+        "name": "claude429-upgrade-native.stdout.txt",
+        "bytes": 550,
+        "mode": "0o644",
+        "sha256": "02de9ced1b4e65a91e250d995b0ac9af966fe3fb10c18fb198f6e16d4ade31a5"
+      },
+      {
+        "name": "claude429-native-cleanup.stdout.txt",
+        "bytes": 191,
+        "mode": "0o644",
+        "sha256": "4e4f8690bb0fcfa3bfa8b01b719e97bdfb0439e25aecabd27de1abb1dbd40549"
+      },
+      {
+        "name": "claude429-native-cleanup.stderr.txt",
+        "bytes": 0,
+        "mode": "0o644",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "claude429-installed-codesign.status.txt",
+        "bytes": 2,
+        "mode": "0o644",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "name": "claude429-installed-codesign.txt",
+        "bytes": 2893,
+        "mode": "0o644",
+        "sha256": "c919e009a1c6f46229b0a64d80b3da97d77293af7d2134a89cb912f8b1b9e1f1"
+      },
+      {
+        "name": "claude429-installed-spctl.status.txt",
+        "bytes": 2,
+        "mode": "0o644",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "name": "claude429-installed-spctl.txt",
+        "bytes": 125,
+        "mode": "0o644",
+        "sha256": "03925a5682f18fa9db9074d1e09697a859311d018737fae75346bb7d189c2a12"
+      }
+    ],
+    "consumer": "Existing latest-stable supply, risk and closeout acceptance",
+    "exit_condition": "Preserve full candidate object manifest, old/new risk scans, warnings and native results until accepted successor custody preserves this exact scope. Foreign evidence owner is not released by this receipt."
+  },
+  "limits": [
+    "Root does not repeat the owner original same-ETHOS-window reopen or inspect private credentials, configuration, account stores or history; those preservation observations remain owner-qualified, not complete byte equality.",
+    "Complete binary/embedded-JS vulnerability coverage, actual exploitability and all-client source/version/crash rollback remain unproved; residual advisory pairs remain.",
+    "No model, credential, permissions, ChatGPT/Codex session, whole-machine state, foreign source/index/Lease or live service was modified by Root.",
+    "All eight user outcome groups remain open; latest stable installation acceptance is not whole-system completion."
+  ],
+  "root_tracking_repair": {
+    "ref": "refs/remotes/origin/main",
+    "before": "86498d733d4ec576f28c7ca6a83a6f9967ea9f0b",
+    "verified_after_before_this_record": "aac9cd224bd7ff515295015cd3894e4302452b58",
+    "other_three_refs_preserved": true,
+    "native_operation": "Exact native HTTPS fetch after dry-run; original remote URL and source HEAD unchanged. Future publication uses original named origin with invocation-only HTTPS push URL, avoiding stale tracking."
+  }
+}
