@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-10-27T18:03:47Z",
+  "scope": "Original Root Skill-guided embedded GUI task and current Manager/native metadata agreement; not Cua Driver daemon or warm withdrawal qualification",
+  "predecessor": {
+    "source_commit": "20eaa5ac7e3fda1ec564d71886dcd3b4f2b15846",
+    "path": "provenance/agents-installed-2026-09-30.json",
+    "pointer": "/next_actions/0",
+    "native_library_commit": "84cd9f41ad7230e0f25a59b8f00c7737920fb812"
+  },
+  "task": "Read the original Manager Dashboard through the current Codex embedded GUI consumer and distinguish actual deployment counts from installed-Agent claims.",
+  "complete_source_read": {
+    "same_ID": "d6f4b572-e20c-4939-ad75-18f8d364a00c",
+    "path": "/Users/yheng/.codex/skills/cua-driver/SKILL.md",
+    "physical": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/cua-driver/SKILL.md",
+    "version": "0.38.0",
+    "bytes": 13421,
+    "sha256": "f771345ea9656ce7e2ace7a5940ef325e8eea3e4eada316cbeeea62747d540fd",
+    "mode": "0644",
+    "complete_references": [
+      "RUNTIME.md (10310 bytes)",
+      "WORKFLOW.md (25727 bytes)"
+    ],
+    "selected_reference_sections": [
+      "MACOS.md lines 1-118",
+      "MACOS.md lines 576-608"
+    ],
+    "not_full_MACOS_read": true,
+    "immutable_complete_package": "aa97df48fe90db1297bf380d8ea68ecaa9d8c5e9:provenance/cua-driver/native038-live-acceptance-20261026.json"
+  },
+  "original_UI_calls": [
+    "await cua.rewriteDocumentation()",
+    "await cua.listApps({emit:false})",
+    "await cua.getApp('com.agentskills.desktop')",
+    "await mgrCua038.getAXState({emit:false, disableDiffing:true})"
+  ],
+  "application_inventory_original": {
+    "id": "com.agentskills.desktop",
+    "displayName": "skills-manager",
+    "isRunning": false
+  },
+  "application_result": {
+    "window": "Skills Manager",
+    "bundle_ID": "com.agentskills.desktop",
+    "installed_version": "1.43.1",
+    "native_bridge_stamp": "1.43.1",
+    "initial_view": "Dashboard",
+    "final_view": "Dashboard",
+    "background_launch_requested_through_original_API": true,
+    "foreground_activation_requested": false
+  },
+  "original_AX_state": "Window: \"Skills Manager\", App: skills-manager.\n0 standard window Skills Manager, Secondary Actions: Raise\n\t1 scroll area\n\t\t2 HTML content Description: Skills Manager, URL: tauri://localhost/\n\t\t\t3 image logo\n\t\t\t4 text Skills Manager\n\t\t\t5 link Dashboard, Value: tauri://localhost/\n\t\t\t6 link 技能库, Value: tauri://localhost/my-skills\n\t\t\t7 link 安装 Skills, Value: tauri://localhost/install\n\t\t\t8 link 备份, Value: tauri://localhost/backup\n\t\t\t9 button Preset\n\t\t\t10 button default, Help: Default startup scenario\n\t\t\t11 button 新建 Preset\n\t\t\t12 button 全局工作区\n\t\t\t13 link 全部 Agents, Value: tauri://localhost/global-workspace\n\t\t\t14 button Claude Code 55\n\t\t\t15 button Codex 126\n\t\t\t16 button Cursor 52\n\t\t\t17 button GitHub Copilot 51\n\t\t\t18 button Gemini CLI 52\n\t\t\t19 button OpenCode 52\n\t\t\t20 button OpenHands\n\t\t\t21 button Windsurf\n\t\t\t22 button Continue\n\t\t\t23 button Grok\n\t\t\t24 button Qwen Code 8\n\t\t\t25 button Crush\n\t\t\t26 button Roo Code\n\t\t\t27 button Kiro CLI\n\t\t\t28 button OMP Agent 10\n\t\t\t29 button TRAE IDE\n\t\t\t30 button Augment\n\t\t\t31 button IBM Bob\n\t\t\t32 button CodeBuddy\n\t\t\t33 button Command Code\n\t\t\t34 button Cortex Code\n\t\t\t35 button iFlow CLI\n\t\t\t36 button Junie 7\n\t\t\t37 button Kode\n\t\t\t38 button MCPJam\n\t\t\t39 button Mistral Vibe\n\t\t\t40 button Mux\n\t\t\t41 button Neovate\n\t\t\t42 button Pi 1\n\t\t\t43 button Pochi\n\t\t\t44 button Qoder 6\n\t\t\t45 button TRAE CN 7\n\t\t\t46 button Zencoder\n\t\t\t47 button GitLab Duo\n\t\t\t48 button MiniMax Code\n\t\t\t49 button JetBrains Codex ACP 7\n\t\t\t50 button Muse Code 7\n\t\t\t51 button 龙虾 Agent\n\t\t\t52 link 全部龙虾 Agent, Value: tauri://localhost/lobster-workspace\n\t\t\t53 button OpenClaw\n\t\t\t54 button Hermes Agent 136\n\t\t\t55 button WorkBuddy 7\n\t\t\t56 button 项目工作区\n\t\t\t57 button 关联项目\n\t\t\t58 link 设置, Value: tauri://localhost/settings\n\t\t\t59 heading 你好！, Value: 1\n\t\t\t\t60 text 你好！\n\t\t\t61 text Library 中 272 个 Skills · 已接入 40 个 Agent · 0 个 Project\n\t\t\t62 text LIBRARY SKILLS\n\t\t\t63 heading 272, Value: 3\n\t\t\t\t64 text 272\n\t\t\t65 text 同步覆盖\n\t\t\t66 heading 161/272, Value: 3\n\t\t\t\t67 text 161/272\n\t\t\t68 text 已接入 AGENT\n\t\t\t69 heading 40, Value: 3\n\t\t\t\t70 text 40\n\t\t\t71 button 扫描本地 Skills 导入\n\t\t\t72 button 安装新 Skills\n\t\t\t73 heading 近期动态, Value: 2\n\t\t\t\t74 text 近期动态\n\t\t\t75 button H hallmark git 已同步 → codex, cursor, gemini_cli, github_copilot, hermes, opencode\n\t\t\t76 button M manage-skills git 已同步 → hermes, codex\n\t\t\t77 button C cua-driver git 已同步 → codex, hermes, omp_agent, claude_code\n\t\t\t78 button D diagram-design git 已同步 → codex, hermes, claude_code\n\t\t\t79 button A automation-governance git 已同步 → codex, claude_code, hermes\n\t\t\t80 container Notifications alt+T\n\t81 close button\n\t82 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window\n\t83 minimize button\n84 menu bar\n\t85 skills-manager\n\t86 File\n\t87 Edit\n\t88 View\n\t89 Window\n\t90 Help\n\nThe focused UI element is 5 link Dashboard, Value: tauri://localhost/",
+  "native_comparison_original": {
+    "baseline_library_commit": "84cd9f41ad7230e0f25a59b8f00c7737920fb812",
+    "baseline_map_path": "deployment-targets.json",
+    "command": "/Users/yheng/.skills-manager/bin/skills-manager-cli --json --skills-root /Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills skills list",
+    "native_list_exit": 0,
+    "baseline_rows": 272,
+    "native_rows": 272,
+    "compared_fields": [
+      "name",
+      "source_type",
+      "source_ref",
+      "tags",
+      "preset_ids",
+      "agents",
+      "physical_path"
+    ],
+    "changes": [],
+    "extra_ids": [],
+    "pairs": 584,
+    "per_agent": {
+      "codex": 126,
+      "hermes": 136,
+      "claude_code": 55,
+      "cursor": 52,
+      "gemini_cli": 52,
+      "github_copilot": 51,
+      "opencode": 52,
+      "omp_agent": 10,
+      "jetbrains_codex": 7,
+      "junie": 7,
+      "muse_code": 7,
+      "qoder": 6,
+      "qwen_code": 8,
+      "trae_cn": 7,
+      "workbuddy": 7,
+      "pi": 1
+    },
+    "deployed_packages": 161,
+    "source_counts": {
+      "git": 262,
+      "import": 6,
+      "local": 4
+    },
+    "not_full_source_revision_or_settings_comparison": true
+  },
+  "useful_result": "The original Dashboard's 272 library packages, 161/272 deployed-package coverage and every one of the 16 selected-agent counts agree with the native metadata. The displayed 40 connected Agents is not a count of independently installed, running or task-qualified Agents.",
+  "runtime_boundary": {
+    "version_command": "/opt/homebrew/bin/cua-driver --version",
+    "version_stdout": "cua-driver 0.38.0\n",
+    "status_command": "/opt/homebrew/bin/cua-driver status",
+    "status_stdout": "Cua Driver daemon is not running\n",
+    "no_daemon_started": true,
+    "embedded_GUI_runtime_version": "Not advertised; not inferred from the Skill or CLI version"
+  },
+  "caller_corrections": [
+    "The earlier display-name selection 'Skills Manager' was Invalid app; the current native inventory supplied com.agentskills.desktop and the original API then returned its actual Dashboard.",
+    "The attempted references/RUNTIME.md, references/WORKFLOW.md and references/MACOS.md paths do not exist; complete entry links resolve those files at the package root. No file or vendor change was needed.",
+    "The first local inventory append omitted a closing brace; the complete parser result was: JSON parse FAIL Expecting ',' delimiter line 53844 column 1. It was repaired before commit/publication, then full predecessor-value equality passed."
+  ],
+  "preservation": {
+    "source_package_edited": false,
+    "Manager_deploy_or_undeploy": false,
+    "GUI_click_or_key_or_view_change": false,
+    "new_daemon_or_service": false,
+    "credential_or_model_or_session_mutation_by_Root": false,
+    "native_library_worktree_clean": true,
+    "actual_frontmost_equality": "Not independently measured; no activation or desktop-input call was made."
+  },
+  "housekeeping": {
+    "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/cua038-root-background-consumer-20261028",
+    "stage_lexists": false,
+    "download_screenshot_recording_or_trial_created": false,
+    "original_App": "Retained as installed production state; not quit as trial cleanup.",
+    "source_and_library_predecessors_retained": true
+  },
+  "unproved": [
+    "Cua Driver 0.38 actual daemon/MCP identity and execution",
+    "Warm Claude/Hermes changed-source reading and natural invocation",
+    "Same-original-connection withdrawal/refusal/restoration",
+    "Foreground preservation beyond the documented background API",
+    "General App/settings/version/crash recovery"
+  ],
+  "retrospective": {
+    "previous_goal_turn": "No progress: requested retrospective and unchanged status checks; no new delivery.",
+    "current_goal_turn": "Progress: corrected the exact native app binding, selected and read the original Dashboard, and completed its full selected-count/metadata agreement rather than treating a stopped CLI daemon as a global GUI failure.",
+    "next_action": "Use the verified original embedded Manager identity for eligible native work; leave separate Cua runtime and warm-reader/lifecycle duties with their existing owners. Do not repeat this unchanged Dashboard task."
+  },
+  "whole_goal_complete": false
+}

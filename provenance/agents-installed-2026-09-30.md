@@ -15,6 +15,19 @@ local/remote closeout remain separate gates.
 
 ### Latest qualified changes
 
+[Root's original embedded GUI route](cua-driver/root-native-GUI-route-20261028.json)
+reads the current Manager Dashboard through native `com.agentskills.desktop`.
+Its library coverage and all sixteen selected-agent counts agree with native
+metadata; all 272 rows and 584 choices match the signed library snapshot in
+the seven declared fields. The full Cua 0.38 entry, runtime/workflow references
+and needed macOS sections were read. This is a Skill-guided embedded GUI task;
+the embedded runtime version is unadvertised and the standalone CLI daemon
+remains stopped. No source/deployment edits, clicks, foreground activation or
+trial were requested; actual frontmost equality was not measured. Warm source
+reading, natural invocation and withdrawal/refusal/restoration remain separate.
+Do not replay the unchanged Dashboard task or infer embedded-GUI absence from
+the stopped CLI daemon.
+
 [Original Claude Desktop 4.29.0](capability-admission/claude-desktop429-native-20261028.json)
 now has independent Root installed-source and cleanup acceptance: all 665
 paths, types, complete file bytes, link targets, modes and owners match the
