@@ -1,0 +1,132 @@
+{
+  "record_type": "Human-approved original Homebrew Raycast installed-source upgrade; not full Skills/MCP or functional/MCP/security acceptance",
+  "observed_at_utc": "2026-10-28T17:34:41.158899+00:00",
+  "predecessor": {
+    "commit": "08bb4c31744033b0be49894cc61aa8611ae5b1d6",
+    "path": "provenance/agents-installed-2026-09-30.json",
+    "original_actions": [
+      "/next_actions/0",
+      "/next_actions/6"
+    ],
+    "same_batch_complete_preparation": "provenance/capability-admission/native-source-boundaries-20261029.json",
+    "preparation_sha256": "b9cea1e31a85e4638bbed1663d4aff2392a4e547d78fa7db9cd512bb228b9468",
+    "complete_preparation_archive": "provenance/capability-admission/native-source-boundaries-20261029.zip",
+    "preparation_archive_sha256": "178550e3e502c55ffba264a09f3a7d4b6741873bbfd3c65cfb52a9b998cc0045"
+  },
+  "authorization": {
+    "question_call": "call_DHL9C0ZN0SQgzlwIXHHKteTJ",
+    "human_answer": "Accept scanner limitations and upgrade the official stable release, retaining complete old recovery materials; application quit/replacement authorized, not ChatGPT/Codex/whole-host/model/credential changes"
+  },
+  "installation": {
+    "owner": "homebrew/cask raycast",
+    "before": "2.9.0.0",
+    "after": "2.10.0.0",
+    "target": "/Applications/Raycast.app",
+    "native_command": "HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALL_CLEANUP=1 HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK=1 gtimeout --signal=TERM --kill-after=5s 180s brew upgrade --cask --no-ask --require-sha raycast < /dev/null",
+    "native_exit": 0,
+    "native_preview": "Exactly raycast2.9.0.0 ->2.10.0.0; no other package selected",
+    "native_application_quit_succeeded": true,
+    "native_reopen_reported": true,
+    "reopened_pid": 20609,
+    "reopened_exact_mapped_executable": "/Applications/Raycast.app/Contents/MacOS/Raycast",
+    "original_running_pid": 1367,
+    "file_bytes_modes_literal_links_equal_official_payload": true,
+    "complete_object_count": 1730,
+    "root_modes_equal": true,
+    "codesign_deep_strict_exit": 0,
+    "spctl_exit": 0,
+    "publisher": "Raycast Technologies Inc",
+    "team_identifier": "SY64MV22J9",
+    "Brew_and_App_version_equal": true,
+    "native_prior_Caskroom_version_purged": true,
+    "native_payload_sha256": "c00c64d44a456a8233c4ca9209c2cb5a89ea980552730bd201ae3e80d9548e82"
+  },
+  "security_limit": "Only Raycast and Raycast Palette App identities; embedded dependencies and whole-binary security remain unproved. Zero matches is not a clean-security verdict.",
+  "recovery": {
+    "complete_old_payload": {
+      "bytes": 146226329,
+      "sha256": "73a26f251745a28002723c9e0c3363f835bcde0b122e19e42a6d3fddd3ee23c5",
+      "current_recovery_path": "/Users/yheng/projects/personal-agent-skills/build/evidence/raycast210-source-20261029/Raycast-2.9.0.0-arm64.dmg",
+      "source": "Exact official versioned URL from the complete fixed Homebrew cask; direct download only after original Brew refused an untapped historical recipe. No manual installation.",
+      "codesign_deep_strict_and_spctl_exit": 0,
+      "complete_objects_equal_installed": 1725,
+      "differing_paths": 0,
+      "archive_member": "raycast/old-full-source-parity.json"
+    },
+    "current_consumer": "Raycast source rollback and affected-consumer acceptance",
+    "review_date": "2026-10-30",
+    "release_condition": "Retain the exact complete official2.9.0.0 DMG until original source rollback and affected-consumer acceptance release it",
+    "original_native_downgrade_qualified": false,
+    "native_historical_file_refusal_preserved": {
+      "command": "brew fetch --cask <complete historical raycast.rb path>",
+      "exit_code": 1,
+      "result": "Homebrew requires casks to be in a tap, rejecting the exact local historical file.",
+      "tap_created_or_vendor_guard_bypassed": false,
+      "in_place_native_rollback_qualified": false
+    },
+    "new_tap_manual_install_or_package_manager_metadata_repair": false
+  },
+  "continued_Cua_background_qualification": {
+    "original_CLI_version": "0.38.0",
+    "session": "humanizer-upload-20261029",
+    "native_AX_click": "Acknowledged without Customize navigation",
+    "native_pixel_click": "Hit-test routed to the same AX action without navigation; not an independent route",
+    "exact_typed_browser_bind": "browser_route_unavailable: target pid not a recognized browser process",
+    "external_composer_changed_between_captures": true,
+    "further_input_stopped": true,
+    "uploaded": false,
+    "complete_approved_14_file_ZIP_and_license_equal_physical_library": true,
+    "foreground_authentication_permission_or_restart_requested": false,
+    "named_session_ended_active_false": true,
+    "private_original_custody": "/private/tmp/humanizer-cua-20261029.jKxjNh/receipt.json",
+    "private_screenshot_or_message_body_published": false,
+    "next": "Do not repeat ineffective AX/hit-test or unavailable typed-browser binding. Actual approved upload requires a materially changed effective supported original UI route or separately admitted nonconflicting interaction, followed by exact account scope/full read/useful task/withdrawal/refusal/restoration.",
+    "initial_batch_shape_refusal": "invalid_action_target: exact target combined with inherited legacy fields; the caller corrected the advertised batch shape before the AX attempt; no vendor patch or policy change"
+  },
+  "complete_public_custody": {
+    "path": "provenance/capability-admission/raycast210-native-cutover-20261029.zip",
+    "bytes": 101807,
+    "sha256": "6bee2735193885d59b8055b30fcc2556f20e1bfca6da97aaa2b64f0e5847a343",
+    "members": [
+      {
+        "path": "upgrade.stdout",
+        "bytes": 501,
+        "sha256": "0e3e58c749c1dea12f6f70eb5fd512d5c8dd7172b495dddf7070260d1643ba1d",
+        "mode": 420,
+        "inode": 4139169596
+      },
+      {
+        "path": "upgrade.stderr",
+        "bytes": 67,
+        "sha256": "99cc48a132a773b06a4a40b44cbcdb838dff9828ba98db1e3dd21a11a435b30e",
+        "mode": 420,
+        "inode": 4139169597
+      },
+      {
+        "path": "installed-source-parity.json",
+        "bytes": 478964,
+        "sha256": "c4867c8fa19049ab7a1197582b1a67f9726400a355ca586d6fba976145780f85",
+        "mode": 420,
+        "inode": 4139181094
+      }
+    ],
+    "complete_bytes_modes_CRC_verified": true
+  },
+  "housekeeping": {
+    "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/raycast210-cutover-20261029",
+    "only_cleanup_after_signed_complete_remote_readback": true,
+    "controlled_files": [
+      "upgrade.stdout",
+      "upgrade.stderr",
+      "installed-source-parity.json"
+    ],
+    "controlled_empty_directory": "new-mounted",
+    "mount_device": "/dev/disk4",
+    "mount_ejected": true,
+    "diskutil_rejected_absent_device": true,
+    "raycast_named_session_ended_active_false": true,
+    "preserve_prior_DMG_source_parent_siblings_private_GUI_evidence_and_native_Homebrew_cache": true
+  },
+  "whole_goal_complete": false,
+  "all_eight_acceptance_groups_retained": true
+}

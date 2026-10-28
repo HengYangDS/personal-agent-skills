@@ -1,0 +1,244 @@
+{
+  "record_type": "Current source and installation readback; no new product repair, Skill upgrade or runtime promotion",
+  "observed_at_utc": "2026-10-28T17:18:00.487504+00:00",
+  "predecessor": {
+    "git_commit": "08bb4c31744033b0be49894cc61aa8611ae5b1d6",
+    "git_path": "provenance/agents-installed-2026-09-30.json",
+    "actions": {
+      "0": {
+        "json_pointer": "/next_actions/0",
+        "utf8_sha256": "f5adf71ae563bb25c25175b445e4209bdb4edd9e0acf31877afd2eac239463e2"
+      },
+      "6": {
+        "json_pointer": "/next_actions/6",
+        "utf8_sha256": "f40e4e80d97ffb77457b4339cf894639d8a8b0629a1a4180c2857c6a973bb24e"
+      }
+    }
+  },
+  "cua_background_trial": {
+    "authorization": "Human reply to call_QuKw9GBOIyjjISV7I99XIy14: original CLI background only; stop for foreground/authentication/permission",
+    "original_version": "0.38.0",
+    "shared_daemon_pid": 30696,
+    "session": "humanizer-bg-20261029-0049",
+    "observed_result": "One background AXPress returned success but did not reach the approved upload destination. The subsequent read showed a changed conversation and Space; no cause or original-page restoration is asserted.",
+    "upload_completed": false,
+    "session_ended_and_post_end_access_refused": true,
+    "no_foreground_fallback_authentication_permission_or_restart": true,
+    "private_window_account_and_message_bodies_included": false,
+    "next": "Do not replay this ineffective route; use only a materially changed supported interface or separately available authorized interaction."
+  },
+  "raycast": {
+    "installation_owner": "Original Homebrew cask raycast; running installed2.9.0.0 remains untouched",
+    "native_metadata": "brew update completed, updating andyyyy64/whichllm and openclaw/tap; subsequent brew outdated --json=v2: no formulae, only raycast2.9.0.0 ->2.10.0.0. No pins returned. This is not every non-Brew supplier currency.",
+    "official_changelog": "https://www.raycast.com/changelog; public2.10 release dated2026-10-28 includes streaming-HTTP MCP timeout fix, not actual MCP acceptance",
+    "fixed_cask_sources": {
+      "old_commit": "5e875a4d1d504d55d05e0de2a09181029125cc19",
+      "new_commit": "e9cb331101883eea8aedf090890c3fa1523a2070",
+      "path": "Casks/r/raycast.rb",
+      "delta": "Only macOS Tahoe-or-newer version and SHA256 change; all other recipe bytes identical"
+    },
+    "official_new_payload": {
+      "bytes": 153042053,
+      "sha256": "c00c64d44a456a8233c4ca9209c2cb5a89ea980552730bd201ae3e80d9548e82",
+      "native_cache": "/Users/yheng/Library/Caches/Homebrew/downloads/a90b3ff2f1e9c8814bb3b65dcbd0a3b9ea707c9933b8c158f1ce1864f54c4c67--Raycast_2.10.0.0_db1dbf4f80_arm64.dmg",
+      "codesign_deep_strict_exit": 0,
+      "spctl_exit": 0,
+      "team_identifier": "SY64MV22J9",
+      "publisher": "Raycast Technologies Inc"
+    },
+    "official_old_payload": {
+      "bytes": 146226329,
+      "sha256": "73a26f251745a28002723c9e0c3363f835bcde0b122e19e42a6d3fddd3ee23c5",
+      "current_recovery_path": "/Users/yheng/projects/personal-agent-skills/build/evidence/raycast210-source-20261029/Raycast-2.9.0.0-arm64.dmg",
+      "source": "Exact official versioned URL from the complete fixed Homebrew cask; direct download only after original Brew refused an untapped historical recipe. No manual installation.",
+      "codesign_deep_strict_and_spctl_exit": 0,
+      "complete_objects_equal_installed": 1725,
+      "differing_paths": 0,
+      "archive_member": "raycast/old-full-source-parity.json"
+    },
+    "scanner": {
+      "syft": "1.55.0",
+      "grype": "0.121.0",
+      "all_four_commands_exit": 0,
+      "old_and_new_identified_packages": 2,
+      "old_and_new_matches": 0,
+      "coverage_limit": "Only Raycast and Raycast Palette App identities; embedded dependencies and whole-binary security remain unproved. Zero matches is not a clean-security verdict.",
+      "database_built": "2026-10-28T06:23:30Z"
+    },
+    "native_rollback_boundary": {
+      "command": "brew fetch --cask <complete historical raycast.rb path>",
+      "exit_code": 1,
+      "result": "Homebrew requires casks to be in a tap, rejecting the exact local historical file.",
+      "tap_created_or_vendor_guard_bypassed": false,
+      "in_place_native_rollback_qualified": false
+    },
+    "risk_question": "A fresh exact-version scanner-limit question is pending; no answer or upgrade is inferred.",
+    "next": "Keep installed source and process unchanged until the risk choice and effective native rollback qualify; no new tap or manual package-manager metadata repair is admitted by this receipt."
+  },
+  "magpie": {
+    "producer_owner": "Hermes Agent; original human-approved App-only operation",
+    "complete_producer_receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Magpie-official1927-native-20261028T162508Z/native-current-readback.json",
+    "complete_producer_receipt_sha256": "99a377396d3cbf9bc11e47448113021d90d1b7780b6cbfe8cd8521b3871ce3b4",
+    "archive_member": "Magpie-native-current-readback.json",
+    "actual_app": "/Applications/magpie.app",
+    "actual_version": "0.1.1927",
+    "complete_original_objects_equal": 12,
+    "literal_CLI_link_modes_and_owners_equal": true,
+    "four_exact_superseded_paths_absent": true,
+    "codesign_deep_strict_and_spctl_exit": 0,
+    "current_process_snapshot": "No matching App executable returned; this is not proof it was never run.",
+    "Brew_current_metadata": {
+      "token": "magpie",
+      "version": "0.1.1900",
+      "installed": null,
+      "homepage": "https://usemagpie.ai/",
+      "disposition": "Native cask exists but is older than the approved actual App; do not downgrade or install in parallel."
+    },
+    "Root_installation_execution_account_credential_route_or_model_effects": false,
+    "qualification_limit": "App-only physical/source qualification does not qualify GUI/catalog, Library-only startup safety, current source migration or production takeover; existing comparison and exact original-consumer acceptance remain open."
+  },
+  "public_archive": {
+    "path": "provenance/capability-admission/native-source-boundaries-20261029.zip",
+    "bytes": 223796,
+    "sha256": "178550e3e502c55ffba264a09f3a7d4b6741873bbfd3c65cfb52a9b998cc0045",
+    "members": 16,
+    "complete_bytes_modes_and_CRC_verified": true,
+    "no_DMG_private_store_window_message_or_credential_values": true
+  },
+  "housekeeping": {
+    "owner": "Root exact public captures; native candidate cache remains Homebrew-owned",
+    "controlled_stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/raycast210-source-20261029",
+    "public_capture_manifest": [
+      {
+        "member": "raycast/new-grype.json",
+        "stage_relative": "new-grype.json",
+        "bytes": 5809,
+        "sha256": "cdac046cd4a68881b2b3631d68668d1a226e46afaf0fbdc538f53f54a5665d63",
+        "mode": 420,
+        "inode": 4137453483
+      },
+      {
+        "member": "raycast/new-grype.stderr",
+        "stage_relative": "new-grype.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": 420,
+        "inode": 4137453333
+      },
+      {
+        "member": "raycast/new-grype.stdout",
+        "stage_relative": "new-grype.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": 420,
+        "inode": 4137453332
+      },
+      {
+        "member": "raycast/new-sbom.json",
+        "stage_relative": "new-sbom.json",
+        "bytes": 32779,
+        "sha256": "e5025c6e890201d54b52247b13ef7113ea5068360831195d01af0837246350ad",
+        "mode": 420,
+        "inode": 4137448879
+      },
+      {
+        "member": "raycast/new-syft.stderr",
+        "stage_relative": "new-syft.stderr",
+        "bytes": 135,
+        "sha256": "70da49eb9c58b592b2a2dea2326245505ac096ed0f2312ff8282cb36afe9066c",
+        "mode": 420,
+        "inode": 4137443567
+      },
+      {
+        "member": "raycast/new-syft.stdout",
+        "stage_relative": "new-syft.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": 420,
+        "inode": 4137443566
+      },
+      {
+        "member": "raycast/old-cask/raycast.rb",
+        "stage_relative": "old-cask/raycast.rb",
+        "bytes": 2837,
+        "sha256": "3c7001d8214b3620bb1c791fe48a36898867a5a3a670920609d7d1bf600d2399",
+        "mode": 420,
+        "inode": 4137606497
+      },
+      {
+        "member": "raycast/old-full-source-parity.json",
+        "stage_relative": "old-full-source-parity.json",
+        "bytes": 954582,
+        "sha256": "2bd4758af65e42759767b75c19a3c9668daa5bc0244b228c9ba8a974b9e9106d",
+        "mode": 420,
+        "inode": 4138436125
+      },
+      {
+        "member": "raycast/old-grype.json",
+        "stage_relative": "old-grype.json",
+        "bytes": 5806,
+        "sha256": "d78c22e8c01e3537fc3e51ba4bd3c2b3b139247d6a403af8d840baf2cef885e1",
+        "mode": 420,
+        "inode": 4137451860
+      },
+      {
+        "member": "raycast/old-grype.stderr",
+        "stage_relative": "old-grype.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": 420,
+        "inode": 4137451809
+      },
+      {
+        "member": "raycast/old-grype.stdout",
+        "stage_relative": "old-grype.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": 420,
+        "inode": 4137451808
+      },
+      {
+        "member": "raycast/old-sbom.json",
+        "stage_relative": "old-sbom.json",
+        "bytes": 32843,
+        "sha256": "d37bbb65b73fae38652b974049a2ff341948b32cd4511cf3c7c0dd23bd78e666",
+        "mode": 420,
+        "inode": 4137440294
+      },
+      {
+        "member": "raycast/old-syft.stderr",
+        "stage_relative": "old-syft.stderr",
+        "bytes": 135,
+        "sha256": "6ebbd9248b9b02d917b22eafae89f079c8e6d2c863f1ebfa9e049f9b9329c699",
+        "mode": 420,
+        "inode": 4137430586
+      },
+      {
+        "member": "raycast/old-syft.stdout",
+        "stage_relative": "old-syft.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": 420,
+        "inode": 4137430585
+      },
+      {
+        "member": "raycast/raycast-2.10.0.0.rb",
+        "stage_relative": "raycast-2.10.0.0.rb",
+        "bytes": 2838,
+        "sha256": "0851436e1afc0b76a766381d5e3feb08fe022deac7d041baa69a71d9820d9ece",
+        "mode": 420,
+        "inode": 4138436433
+      }
+    ],
+    "public_release_condition": "Remove these exact15 hash/mode/inode-qualified files and proved-empty child directories only after signed full remote tree/blob/archive readback. Keep the stage parent and all siblings.",
+    "retained_recovery": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/raycast210-source-20261029/Raycast-2.9.0.0-arm64.dmg",
+      "consumer": "Original Raycast source rollback and upgrade acceptance",
+      "review_date": "2026-10-29",
+      "release_condition": "On a skip decision, retain the unchanged installed source and release only after source owner approval; on upgrade, keep until exact native rollback and affected-consumer acceptance release this predecessor."
+    },
+    "mounted_candidate_and_preimage": "Both exact owned /dev/disk4 mounts were ejected; immediate diskutil queries refused the absent device. No App was launched."
+  },
+  "whole_goal_complete": false,
+  "all_eight_acceptance_groups_retained": true
+}

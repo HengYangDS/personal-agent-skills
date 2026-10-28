@@ -21,11 +21,33 @@ and the latest returned release is alpha.17. The existing ETHOS writer must diag
 the exact manifest rejection and qualify the repair before dependent adopter upgrades.
 Complete failed originals are preserved; no ETHOS source edit, CI retry or release ran here.
 
-The same receipt records the later 79.381-second Humanizer continuation, still without upload.
-The original page and empty prompt remain; prior foreground is unproved. Current lock
-metadata is false, and the repeated approval ID does not establish fresh foreground consent.
-Do not repeat that workflow. The original Cua daemon is available, but current Claude
-operation through it remains unqualified. All eight acceptance groups stay open.
+The [newly authorized original Cua CLI background trial](capability-admission/native-source-boundaries-20261029.json#cua_background_trial)
+returned AXPress success but did not reach the approved upload destination. A later read
+showed another conversation and Space; its cause and original-page restoration are unproved.
+The named session ended and refused further access; no foreground fallback, authentication,
+permission change or restart occurred. Humanizer is still not uploaded. Do not replay this
+ineffective route. The complete earlier continuation remains in the signed predecessor.
+A [continued original CLI qualification](capability-admission/raycast210-native-cutover-20261029.json#continued_Cua_background_qualification)
+confirms the pixel hit-test uses the same ineffective AX path; exact typed-browser binding
+refuses with `browser_route_unavailable`. The composer changes externally between snapshots,
+so input stops and the named session ends. The approved complete14-file ZIP still equals the
+physical central package. No upload, foreground request, authentication or permission change
+occurs. Further upload requires a materially changed supported, nonconflicting native route.
+
+The [current supplier source qualification](capability-admission/native-source-boundaries-20261029.json)
+independently reads actual Magpie0.1.1927: all12 publisher objects, the literal CLI link,
+modes/owners and exact prior cleanup match; native signature and notarization pass. Root
+neither installs nor executes it. Brew now has Magpie0.1.1900, so no downgrade or parallel
+installation follows. App presence does not qualify GUI, Library-only safety or takeover.
+The [human-approved Raycast native cutover](capability-admission/raycast210-native-cutover-20261029.json)
+now installs official stable2.10.0.0 through Homebrew, which quits and reopens the existing
+App. All1730 installed objects, bytes, modes and literal links equal the official payload;
+signature, notarization, Brew/App versions and the reopened process image pass. The human
+explicitly accepts that scanners identify only two App envelopes, not embedded dependencies.
+The complete official2.9.0.0 DMG remains bound to source rollback and affected-consumer
+acceptance. Native in-place downgrade, functional/MCP use and full-binary security remain
+unproved; no new tap, vendor change, manual install or package-manager metadata repair follows.
+The exact owned candidate mount is ejected; original scanner/cask evidence remains complete.
 
 [Current Codex changed-example checks](diagram-design/codex-warm-render-check-20261028.json)
 load the updated full diagram-design entry and required references in this original
