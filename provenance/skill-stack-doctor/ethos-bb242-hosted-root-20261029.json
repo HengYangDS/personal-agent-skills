@@ -301,5 +301,202 @@
     "foreign_ETHOS_work_lanes_index_refs_and_live_jobs_untouched": true
   },
   "all_eight_acceptance_groups_retained": true,
-  "whole_goal_complete": false
+  "whole_goal_complete": false,
+  "terminal_CI_followup": {
+    "observed_at_utc": "2026-10-28T18:09:34.110885+00:00",
+    "predecessor": {
+      "commit": "529cd5eeddfc511f2eef870b8eb3d848f45a6bd2",
+      "path": "provenance/skill-stack-doctor/ethos-bb242-hosted-root-20261029.json",
+      "pointer": "/"
+    },
+    "run": {
+      "id": 40733383259,
+      "html_url": "https://github.com/HengYangDS/ethos/actions/runs/40733383259",
+      "head_sha": "bb242fd35214f2b029f8d742801d98805baaed99",
+      "status": "completed",
+      "conclusion": "success",
+      "run_attempt": 1,
+      "updated_at": "2026-10-28T17:58:16Z"
+    },
+    "all_returned_jobs": 16,
+    "Windows_originals": [
+      {
+        "python": "3.12",
+        "job_id": 122975362860,
+        "job_URL": "https://github.com/HengYangDS/ethos/actions/runs/40733383259/job/122975362860",
+        "state": "passed",
+        "verdict": "pass",
+        "head": "bb242fd35214f2b029f8d742801d98805baaed99",
+        "source_tree": "ec7cd9d2118963b7cf9ce10d156685004e27b306",
+        "shared_supply_state": "passed",
+        "runtime_lifecycle_states": {
+          "development_dependencies": "passed",
+          "hook_activation": "passed",
+          "immutable_identity": "passed",
+          "lane_bootstrap": "passed",
+          "native_merge": "passed",
+          "relocation_repair": "passed",
+          "repository_activation": "passed",
+          "retirement_recovery": "passed",
+          "signature_repair": "passed"
+        },
+        "unqualified_native_fields": {
+          "interruption_recovery": "not_qualified",
+          "live_consumer_safe_uninstall": "not_qualified",
+          "retained_state_upgrade": "not_qualified"
+        },
+        "native_git_loss": "not_qualified",
+        "publication_claimed": false,
+        "complete_original": "windows-py312.zip",
+        "smoke_bytes": 10895,
+        "smoke_sha256": "67a36bde5631ff3d4791f66811ae0d3d7e7321f2f1ed4735621a3b793d7970f0"
+      },
+      {
+        "python": "3.13",
+        "job_id": 122975362845,
+        "job_URL": "https://github.com/HengYangDS/ethos/actions/runs/40733383259/job/122975362845",
+        "state": "passed",
+        "verdict": "pass",
+        "head": "bb242fd35214f2b029f8d742801d98805baaed99",
+        "source_tree": "ec7cd9d2118963b7cf9ce10d156685004e27b306",
+        "shared_supply_state": "passed",
+        "runtime_lifecycle_states": {
+          "development_dependencies": "passed",
+          "hook_activation": "passed",
+          "immutable_identity": "passed",
+          "lane_bootstrap": "passed",
+          "native_merge": "passed",
+          "relocation_repair": "passed",
+          "repository_activation": "passed",
+          "retirement_recovery": "passed",
+          "signature_repair": "passed"
+        },
+        "unqualified_native_fields": {
+          "interruption_recovery": "not_qualified",
+          "live_consumer_safe_uninstall": "not_qualified",
+          "retained_state_upgrade": "not_qualified"
+        },
+        "native_git_loss": "not_qualified",
+        "publication_claimed": false,
+        "complete_original": "windows-py313.zip",
+        "smoke_bytes": 10895,
+        "smoke_sha256": "f1d2037be2e6b0baab878082a8cb447d3e76d7e8cb8f5aa37b8bcbe2b5a82039"
+      },
+      {
+        "python": "3.14",
+        "job_id": 122975363025,
+        "job_URL": "https://github.com/HengYangDS/ethos/actions/runs/40733383259/job/122975363025",
+        "state": "passed",
+        "verdict": "pass",
+        "head": "bb242fd35214f2b029f8d742801d98805baaed99",
+        "source_tree": "ec7cd9d2118963b7cf9ce10d156685004e27b306",
+        "shared_supply_state": "passed",
+        "runtime_lifecycle_states": {
+          "development_dependencies": "passed",
+          "hook_activation": "passed",
+          "immutable_identity": "passed",
+          "lane_bootstrap": "passed",
+          "native_merge": "passed",
+          "relocation_repair": "passed",
+          "repository_activation": "passed",
+          "retirement_recovery": "passed",
+          "signature_repair": "passed"
+        },
+        "unqualified_native_fields": {
+          "interruption_recovery": "not_qualified",
+          "live_consumer_safe_uninstall": "not_qualified",
+          "retained_state_upgrade": "not_qualified"
+        },
+        "native_git_loss": "not_qualified",
+        "publication_claimed": false,
+        "complete_original": "windows-py314.zip",
+        "smoke_bytes": 10895,
+        "smoke_sha256": "55567177fdebf36540db8b0814787bdc8db9180e72cc5615a1e357f29dbed6f6"
+      }
+    ],
+    "qualified_independent_same_head_run_count": 1,
+    "second_same_head_pass_release_and_original_adopters": "Still required; three Python jobs in one attempt do not establish two independent runs. Original ETHOS writer owns the next hosted run and release. Root did not rerun or cancel CI.",
+    "native_repository_proof_boundary": "Previous complete hosted proof remains host/optional_host_readiness, satisfies_repository_proof=false and proof_attestation_issued=false; this pass does not change it.",
+    "latest_returned_release": "v0.2.0-alpha.17",
+    "alpha18_returned_release": false,
+    "authorized_handoff": {
+      "thread": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+      "title": "[专题] 规范驱动",
+      "marker": "skills-ethos-bb242-first-windows-pass-20261029",
+      "native_send_delivered": true,
+      "recipient_completion_or_source_mutation_not_claimed": true
+    },
+    "complete_original_archive": {
+      "path": "provenance/skill-stack-doctor/ethos-bb242-first-windows-pass-20261029.zip",
+      "bytes": 22724,
+      "sha256": "8c2a77f52da4cb767db6b2e077d56192dc7acf85156aaaef4b68dae41bd73cfe",
+      "members": [
+        {
+          "path": "terminal-run.json",
+          "bytes": 11981,
+          "mode": 420,
+          "inode": 4140610638,
+          "sha256": "efc7b1b9af54853152aed9a3c9433c91a458d3f550589f9b58abb1df2201c0ed"
+        },
+        {
+          "path": "terminal-jobs.json",
+          "bytes": 45159,
+          "mode": 420,
+          "inode": 4140614542,
+          "sha256": "f4839ea93a2d461f308b695c327762eea05155ae41e58d2603012e8b1d0899bd"
+        },
+        {
+          "path": "terminal-artifacts.json",
+          "bytes": 8335,
+          "mode": 420,
+          "inode": 4140615904,
+          "sha256": "17026d7bfa0f4d7451ca3102f387e1ae7fb17ae2ef4a63175b91e7d297520dcc"
+        },
+        {
+          "path": "terminal-releases.json",
+          "bytes": 61804,
+          "mode": 420,
+          "inode": 4140617736,
+          "sha256": "b592a2d0af3a23b820b887cc0dbb9090e50314cdd4f6a865e1b9af87877bced4"
+        },
+        {
+          "path": "windows-py312.zip",
+          "bytes": 3064,
+          "mode": 420,
+          "inode": 4140676752,
+          "sha256": "ba85607353975c76b284a57430f6d8d3d17c037d96bbf0cab93d1b32de0bce34"
+        },
+        {
+          "path": "windows-py313.zip",
+          "bytes": 3066,
+          "mode": 420,
+          "inode": 4140682051,
+          "sha256": "c6ab913e0f238b1b429d01debfff7ee8943b263d502301c92f1df4a4abcf1fdc"
+        },
+        {
+          "path": "windows-py314.zip",
+          "bytes": 3060,
+          "mode": 420,
+          "inode": 4140685959,
+          "sha256": "7fea545907799fe63132758d55fd65d142c1a10d404560d12d280c8619d71d92"
+        }
+      ],
+      "complete_bytes_modes_CRC_verified": true
+    },
+    "housekeeping": {
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/ethos-bb242-hosted-root-20261029",
+      "stage_inode": 4139436890,
+      "remove_only_after_signed_complete_remote_parity": [
+        "terminal-run.json",
+        "terminal-jobs.json",
+        "terminal-artifacts.json",
+        "terminal-releases.json",
+        "windows-py312.zip",
+        "windows-py313.zip",
+        "windows-py314.zip"
+      ],
+      "preserve_full_prior_proof_zip_parent_and_all_siblings": true
+    },
+    "whole_goal_complete": false
+  }
 }

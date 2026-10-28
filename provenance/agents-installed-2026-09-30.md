@@ -20,8 +20,11 @@ the retention-selection-window Change is archived. Same-head Linux/macOS checks 
 36 hosted checks pass. The complete native report nevertheless declares boundary `host`,
 `optional_host_readiness`, `satisfies_repository_proof=false` and no issued attestation.
 A green Job named repository proof does not establish the native repository-proof boundary.
-The exact current Windows run is live and the archived source requires it to pass twice on
-the same landed head before release. Alpha.18 still has no returned public tag/release;
+[The first exact-head Windows run now passes](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_CI_followup):
+all three original Python3.12/3.13/3.14 smoke receipts match the source HEAD/tree and retain
+their narrower unqualified lifecycle fields. The archived source still requires a second
+independent same-head pass before release; three matrix jobs are not two runs. The existing
+adopter task has received the exact terminal result. Alpha.18 has no returned public tag/release;
 alpha.17 is the latest returned release. Original ETHOS/source and adopter owners finish
 those distinct gates; Root does not mutate their source, jobs, releases or sessions.
 The bounded local watcher ended at its deadline, not the remote CI. Preserve complete
