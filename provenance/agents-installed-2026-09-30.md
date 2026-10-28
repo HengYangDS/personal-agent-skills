@@ -14,6 +14,27 @@ consent, recovery and local/remote closeout remain independent requirements.
 
 ### Facts and evidence
 
+[Original OMX cache-only alignment](skill-stack-doctor/omx-native-cache-only-20261028.json)
+now reports native installed/enabled `0.21.38`, matching the observed stable registry tag.
+All 30 publisher files and 24 Skill entries pass complete original cache-reader checks;
+the owned fixture refuses all 30 files after withdrawal and restores them unchanged.
+Original plugin add removed generated cache assets in the fixture, so that route and
+full setup were not promoted. The original cache operation preserves both older cache
+roots and their 33 public files each; no configuration writer or user-session operation
+ran. Complete public originals reached signed remote custody before all 98 exact owned
+fixture objects were removed; parent and sibling identities are preserved. Warm registry,
+callback, invocation and rollback on the actual user session remain unproved.
+
+The current Manager map retains 272 packages and 584 explicit pairs. Complete selected
+entry bodies agree for Codex 126, Claude Code 55 and Hermes 136, including six categorized
+Hermes targets; this is not supporting-resource, warm-discovery or full five-consumer
+acceptance. Reassess historical Claude capability cuts against current work and native
+bundles. ChatGPT and Claude Desktop have no independent native Manager registration;
+do not infer their coverage from Claude Code. The 111 unselected packages require
+reserve/bundled/needed classification, not blanket deployment. The native all-bound-source
+check ended at its 180-second deadline without JSON and has no remaining matching process;
+it proves neither update availability nor publisher latest-stable currency.
+
 [Original standalone Cua 0.38 execution](cua-driver/root-standalone-runtime-20261028.json)
 now qualifies one bounded native task: the official Brew App's daemon reads Manager,
 opens Settings by background AX, reads its exact library storage field and returns to
