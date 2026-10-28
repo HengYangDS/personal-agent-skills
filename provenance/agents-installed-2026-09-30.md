@@ -14,17 +14,20 @@ consent, recovery and local/remote closeout remain independent requirements.
 
 ### Facts and evidence
 
-[Current Root RepoWise route and source identity](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_root_route_and_file_identity_20261029)
-qualifies one distinct native context call, operationally correlated with original MCPorter
-0.16.1 and the labelled RepoWise 0.59.0 container. The repository and Wiki mounts are
-read-only; the native omission store remains writable. Only one daemon connection changes,
-while the daemon itself and other connections remain unchanged. The exact indexed, current-Git
-and working-file bytes of `hermes_constants.py` agree. Global index lag does not establish
-a false-fresh defect for this unchanged file. This does not qualify whole-reference reading,
-the exact 85-page refresh, causal registration recovery or connected revocation/restoration.
-Complete public originals remain source-bound; the native on-demand container is active
-managed state, not disposable residue. Action 3 reflects this acceptance; the other seven
-actions and all inherited outcomes remain open.
+[Current official RepoWise CLI admission](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_CLI_admission_20261029)
+does not qualify a small current-index refresh. In the retained deterministic state,
+`update --index-only` still selects full template rendering and the configured real
+embedding store. The CLI source calls database initialization and repository upsert
+before the `generate --dry-run` gate; `--page --cascade none` retains broader native
+sweep and tree effects. Root verified the complete original-owner receipt, all four
+source digests and the current repository HEAD. Neither candidate ran in production
+in this qualification.
+[Issue 4811](https://github.com/repowise-dev/repowise/issues/4811) remains open with no
+maintainer response at this observation. The existing writer must identify a shipped
+supported remedy or qualify an official public SDK boundary before the exact 85-page
+refresh and original-consumer recovery; absence across all SDK paths is not established.
+Reuse the preceding Root route/unchanged-file and live-health acceptance, not another
+unchanged CLI or full-graph attempt. Action 3 changes; all eight outcomes remain open.
 
 [Independent current-file RepoWise qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json)
 reads the original ten-file live-health task completely and verifies every current source against Git.
