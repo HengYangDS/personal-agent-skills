@@ -42,7 +42,14 @@ confirms the pixel hit-test uses the same ineffective AX path; exact typed-brows
 refuses with `browser_route_unavailable`. The composer changes externally between snapshots,
 so input stops and the named session ends. The approved complete14-file ZIP still equals the
 physical central package. No upload, foreground request, authentication or permission change
-occurs. Further upload requires a materially changed supported, nonconflicting native route.
+occurs. [Current candidate and route qualification](capability-admission/raycast210-native-cutover-20261029.json#continued_Cua_background_qualification)
+now selects the mode-qualified `claude-cowork-humanizer-v3.1.0-20261028-native.zip`: all14
+files, root entry and original license match current central bytes and POSIX modes. The
+non-native ZIP remains failed-mode evidence, not the next upload candidate. Original source
+confirms a distinct native-menu background branch, but Claude is currently frontmost and
+no exact Customize menu path is proved; no UI input occurred. A new60-second original
+foreground-pixel question is pending, not granted or performed. Preserve the current draft,
+view, credentials and sessions; upload/read/use/lifecycle/account coverage stays open.
 
 The [current supplier source qualification](capability-admission/native-source-boundaries-20261029.json)
 independently reads actual Magpie0.1.1927: all12 publisher objects, the literal CLI link,
