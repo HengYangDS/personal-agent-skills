@@ -143,6 +143,16 @@ withdrawal/refusal/restoration, general crash recovery and exact prior-window re
 remain unproved. Only complete public call/result/reply fields enter durable custody;
 private session, reasoning, configuration, credentials and window captures are excluded.
 
+[Original Root RepoWise MCP reading](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_root_Codex_MCP_call_20261028)
+now independently qualifies one complete bounded `get_health(limit=10)` call through the
+current Codex native tool. Text and structured results agree, and the live Git HEAD matches
+the reported source identity. This is not inferred from the earlier Hermes result. The
+stored analysis still belongs to `57fd07fbf9e3`, behind live `01f2a05a4edd`; no recomputation
+or source-byte verification occurs. Complete public call/result custody preserves all
+returned fields and the explicit output cap. Current-index freshness, the exact85-page
+refresh, transport identity, connected withdrawal/refusal/restoration and GUI consent
+remain unproved. Root neither reloads a service nor changes an existing session.
+
 Earlier [Alphasim publication-planner retirement](skill-stack-doctor/adopter-release-root-20261028.json)
 qualified nine exact candidate files and all twenty retained business definitions
 against its unchanged source HEAD. Root independently verified full file digests,
