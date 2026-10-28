@@ -49,15 +49,17 @@ qualifies all 14 official Humanizer v3.1.0 files against their publisher Git blo
 then passes the original Manager export and native mode-exact ZIP checks with full SKILL.md
 and license. The redundant export directory is removed after complete archive parity;
 accepted and failed packaging evidence retain their named consumers and release conditions.
-The earlier Customize/Skills read shows ten built-ins and no personal Skills. The human
-confirmed the exact Humanizer upload and one two-minute foreground window. That attempt
-reached the upload page but did not select or upload the ZIP: the standalone driver could
-not resolve the native file panel. The alternative original App reader then read and
-cancelled that exact panel and verified the original AIGW chat was restored. The foreground
-limit was exceeded; no new window is inferred from that approval. The complete14-file ZIP
-still matches the current central package. Installation, complete
-native reading, useful task, same-consumer withdrawal/refusal/restoration and actual
-account synchronization remain unproved.
+The earlier attempt reached the upload page but did not select the ZIP; its complete
+record remains in the linked preparation receipt. A [second specifically authorized attempt](skill-stack-doctor/claude-humanizer-upload-route-20261028.json)
+still did not upload: Customize AX clicks left the original page unchanged, and the original
+App's coordinate input refused with `noWindowsAvailable`. The native Go menu opened and
+was cancelled; no file panel or selection resulted. Closeout finished after 143.537 seconds,
+exceeding the agreed 120-second window by 23.537 seconds. The original page and empty prompt
+remain verified; exact prior-foreground restoration is unproved. Root must qualify a
+materially changed supported UI route before another attempt, not repeat these unchanged
+calls or infer further foreground consent. The complete 14-file ZIP still equals the
+current central source. Installation, complete native reading, useful task, same-consumer
+withdrawal/refusal/restoration and actual account synchronization remain unproved.
 No publisher file, Manager ID/selection, model, credential or existing conversation changes.
 
 [The complete diagram-design update](diagram-design/native-primary-refresh-20261028.json)
