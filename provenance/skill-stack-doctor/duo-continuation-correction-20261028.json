@@ -1,0 +1,302 @@
+{
+  "observed_at_utc": "2026-10-28T09:14:55.098175+00:00",
+  "owner": "Root Skills/MCP",
+  "scope": "Stop a resumed duplicate diagnostic, point to already accepted cold-loader correction, preserve current failed public streams and close exact scratch; no new LSP capability acceptance",
+  "existing_authority": {
+    "commit": "9cdde2e944690efd1f8cf894c6ed0f849da03a43",
+    "record": "provenance/agents-installed-2026-09-30.json#/native_20261022_Duo_native_liveness_and_cold_loader_acceptance",
+    "originals": "provenance/skill-stack-doctor/native-duo-liveness-acceptance-20261022.zip",
+    "complete_archive_sha256": "2278e094dd7b4614bda35ee56418ec19edaba9ed99fad070e730c83ec82ae742",
+    "supersedes_earlier_failure_attribution": true
+  },
+  "continuation_defect": "Resumption chose the superseded early-exit failure instead of the later accepted same-binary caller correction. Repeated terminal-drain and liveness diagnosis added no cold-loader capability acceptance.",
+  "current_observation": {
+    "complete_terminal_streams_exit": 1,
+    "elapsed_seconds": 3.892,
+    "parent_signal0_controls": "Both alive parent envelopes reject with EPERM under the unchanged earlier diagnostic profile; no signal is delivered.",
+    "same_binary_watcher_already_accepted": true,
+    "hidden_fatal_error_hypothesis_not_confirmed": true,
+    "public_sources_at_fixed_commit": "51a5d5f9943f542dc450c5fed5243b904a1f3040"
+  },
+  "preserved_originals": {
+    "path": "provenance/skill-stack-doctor/duo-continuation-correction-originals-20261028.zip",
+    "bytes": 43714,
+    "sha256": "2827695ed38fc6615c8943b6427dded2f838928426a5857d7f6e6787e714c444",
+    "members": 10,
+    "all_complete_members_equal": true,
+    "mode": "0600",
+    "private_or_generated_store_contents_read_hashed_or_exported": false
+  },
+  "housekeeping": {
+    "exact_scratch": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/gitlab-duo-complete-terminal-output-20261028",
+    "manifest": [
+      {
+        "path": ".",
+        "kind": "directory",
+        "device": 16777230,
+        "inode": 4118299245,
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 352,
+        "generated_store_metadata_only": false
+      },
+      {
+        "path": "complete-native-result.json",
+        "kind": "file",
+        "device": 16777230,
+        "inode": 4118306814,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 4669,
+        "generated_store_metadata_only": false,
+        "sha256": "044ead69d0d3fc94219a610f407e7cb7b0e24cae7f36c254f35b45ea0bc3eb54"
+      },
+      {
+        "path": "initialize.json",
+        "kind": "file",
+        "device": 16777230,
+        "inode": 4118299280,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 647,
+        "generated_store_metadata_only": false,
+        "sha256": "d4816d0d59f76fd0e43f9f46eb51734825d0b24030d02bd2f1ce1c2dddc16c04"
+      },
+      {
+        "path": "native-binary-source-observation.json",
+        "kind": "file",
+        "device": 16777230,
+        "inode": 4119243736,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 1347,
+        "generated_store_metadata_only": false,
+        "sha256": "e582bbeec0d55e565cab23d0776be09f2b862b10a133f6f1b4ceb8798e042210"
+      },
+      {
+        "path": "official-public-originals",
+        "kind": "directory",
+        "device": 16777230,
+        "inode": 4118964613,
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 192,
+        "generated_store_metadata_only": false
+      },
+      {
+        "path": "official-public-originals/LICENSE",
+        "kind": "file",
+        "device": 16777230,
+        "inode": 4118968131,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 1076,
+        "generated_store_metadata_only": false,
+        "sha256": "42cf2b572122b0fce090df5bbadd3444098275b8f6d09acd5e6da8d90e9e179a"
+      },
+      {
+        "path": "official-public-originals/package.json",
+        "kind": "file",
+        "device": 16777230,
+        "inode": 4118965959,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 10304,
+        "generated_store_metadata_only": false,
+        "sha256": "6f6e71990554981efc7180eff06878f5e021d0b637ecc36419119ebc6d7ce692"
+      },
+      {
+        "path": "official-public-originals/src",
+        "kind": "directory",
+        "device": 16777230,
+        "inode": 4118969397,
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 96,
+        "generated_store_metadata_only": false
+      },
+      {
+        "path": "official-public-originals/src/node",
+        "kind": "directory",
+        "device": 16777230,
+        "inode": 4118969398,
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 96,
+        "generated_store_metadata_only": false
+      },
+      {
+        "path": "official-public-originals/src/node/node_connection_service.ts",
+        "kind": "file",
+        "device": 16777230,
+        "inode": 4118969399,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 5405,
+        "generated_store_metadata_only": false,
+        "sha256": "983c9f461a89590b2219f3d68e54d9c4a406cea17e63b8c5872a54a2b7dbf6c1"
+      },
+      {
+        "path": "official-public-originals/vscode-languageserver-9.0.1.tgz",
+        "kind": "file",
+        "device": 16777230,
+        "inode": 4118971520,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 32720,
+        "generated_store_metadata_only": false,
+        "sha256": "6cd7f463ae7872e588a4dd5ed5149475fe32e53517509a81e715eb0540602412"
+      },
+      {
+        "path": "official-source-custody.json",
+        "kind": "file",
+        "device": 16777230,
+        "inode": 4118971524,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 1834,
+        "generated_store_metadata_only": false,
+        "sha256": "b2d987fcf0a6f4a75d910c86759a45651c0d855f2332db2bbe1b2f6c57cf8b59"
+      },
+      {
+        "path": "parent-liveness-controls.json",
+        "kind": "file",
+        "device": 16777230,
+        "inode": 4118842768,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 858,
+        "generated_store_metadata_only": false,
+        "sha256": "5942fc01fcdf710ed10b1cfc5bec405d8aab9d8835a5c7deafbb99f2c3efddd3"
+      },
+      {
+        "path": "reader-home",
+        "kind": "directory",
+        "device": 16777230,
+        "inode": 4118299246,
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 128,
+        "generated_store_metadata_only": true
+      },
+      {
+        "path": "reader-home/.gitlab",
+        "kind": "directory",
+        "device": 16777230,
+        "inode": 4118300129,
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 128,
+        "generated_store_metadata_only": true
+      },
+      {
+        "path": "reader-home/.gitlab/duo",
+        "kind": "directory",
+        "device": 16777230,
+        "inode": 4118300135,
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 96,
+        "generated_store_metadata_only": true
+      },
+      {
+        "path": "reader-home/.gitlab/duo/flows",
+        "kind": "directory",
+        "device": 16777230,
+        "inode": 4118300136,
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 96,
+        "generated_store_metadata_only": true
+      },
+      {
+        "path": "reader-home/.gitlab/duo/flows/.snapshots",
+        "kind": "directory",
+        "device": 16777230,
+        "inode": 4118300272,
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 64,
+        "generated_store_metadata_only": true
+      },
+      {
+        "path": "reader-home/.gitlab/storage.json",
+        "kind": "file",
+        "device": 16777230,
+        "inode": 4118300130,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 2,
+        "generated_store_metadata_only": true
+      },
+      {
+        "path": "reader-home/tmp",
+        "kind": "directory",
+        "device": 16777230,
+        "inode": 4118299248,
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 64,
+        "generated_store_metadata_only": true
+      },
+      {
+        "path": "reader-workspace",
+        "kind": "directory",
+        "device": 16777230,
+        "inode": 4118299247,
+        "mode": "0o700",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 64,
+        "generated_store_metadata_only": false
+      },
+      {
+        "path": "same-original-policy.sb",
+        "kind": "file",
+        "device": 16777230,
+        "inode": 4118299272,
+        "mode": "0o600",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 1090,
+        "generated_store_metadata_only": false,
+        "sha256": "b9cc91e6d955d118bbe44af5f5e922fd87ca7015e9eee5ed1583a2bbd4a520a1"
+      }
+    ],
+    "release_condition": "Complete public originals have verified byte-identical custody in the existing durable source owner; remove exact manifest-qualified scratch, retain historical failed/corrected originals and actual source/library/export/foreign state. Publish complete custody in the same batch.",
+    "cleanup_completed": true,
+    "observed_at_utc": "2026-10-28T09:15:40.634088+00:00",
+    "exact_objects_absent": 22,
+    "parent_and_all_original_sibling_identities_preserved": true,
+    "original_native_processes_absent": true,
+    "generated_state_metadata_only": true,
+    "archive_complete_digest_retained": true
+  },
+  "next_action": "Keep accepted cold loader and its exact sandbox correction closed. Only remaining complete native body/resources, actual invocation/refusal, natural triggering, authenticated running IDE and warm-session recovery may reopen through an authorized effective original interface. No unchanged early-exit probe.",
+  "not_proved": [
+    "Full native body/resource response and actual model invocation/refusal",
+    "Authenticated original IDE use, natural triggering and warm-session refresh",
+    "Full reproducible binary build and latest plugin version"
+  ],
+  "whole_goal_complete": false
+}

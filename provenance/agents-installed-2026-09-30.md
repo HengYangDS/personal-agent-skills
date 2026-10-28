@@ -86,6 +86,14 @@ operation. Strict OpenSpec and exact-file Prettier checks pass. Markdownlint sel
 zero files, so it does not qualify the active task. Actual provider execution, Python
 3.12, full proof, signed source and exact-HEAD CI remain open; Root replays no tests.
 
+[The Duo continuation correction](skill-stack-doctor/duo-continuation-correction-20261028.json)
+stops a repeated diagnosis of the already accepted 22 October cold-loader sandbox issue.
+The original binary is unchanged; complete current failure streams have durable public
+custody, and all 22 owned scratch objects are absent with parent/siblings preserved.
+This interval added no native capability acceptance. Reuse the existing cold-loader
+correction; full native body/resources, actual invocation/refusal, natural triggering
+and original IDE/warm-session recovery remain open.
+
 The following accepted results are reused, not replayed. Their full sources, failures,
 qualified limits and custody remain in the receipts and immutable predecessor:
 
