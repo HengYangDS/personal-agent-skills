@@ -14,6 +14,17 @@ consent, recovery and local/remote closeout remain independent requirements.
 
 ### Facts and evidence
 
+[The completed source-record closeout and bounded maintenance](capability-admission/native-source-boundaries-20261029.json#continued_bounded_maintenance_20261029)
+verify signed commit `742fbc4` and all four complete remote blobs/modes. Nine temporary
+CI originals are absent; the full source-bound proof archive remains preserved.
+Current Raycast native Homebrew/App metadata agree at `2.10.1.0`; no additional install
+or restart was performed. Archify `3.2.0`, Humanizer `3.1.0` and Manager `1.43.1` match
+their returned official stable releases. The three selected native source checks pass,
+not an all-Skills currency gate. The full context-mode call lost its result at the
+30-second RPC boundary; the cached native fallback terminated with exit `124` at its
+25-second deadline and produced empty output. Use bounded identified-source operations
+instead of repeating either full-library route. All eight outcome groups remain open.
+
 [The earlier signed ETHOS repair and hosted boundary](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json)
 remain complete historical acceptance for `bb242fd` and its first Windows run, not the
 current source. [The current signed archive and native runtime](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#current_source_revision_20261029)
