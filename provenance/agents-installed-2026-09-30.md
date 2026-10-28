@@ -14,6 +14,14 @@ consent, recovery and local/remote closeout remain independent requirements.
 
 ### Facts and evidence
 
+[Independent current-file RepoWise qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json)
+reads the original ten-file live-health task completely and verifies every current source against Git.
+Both added files have true absent predecessors. All 18,157 selected paths belong to the current
+Git tree; no extra exclusion was introduced. CLI 0.59.0 matches the official stable version.
+The interrupted all-cache-hit graph/framework diagnostic is not a completed index refresh;
+profiling is not a baseline benchmark. Reuse these results, not another unchanged full run.
+Exact 85-page refresh, history/vector recovery and original-consumer lifecycle remain required.
+
 [Selected primary-source currency and complete distribution checks](skill-stack-doctor/selected-primary-currency-20261029.zip)
 qualify 89 maintained packages and all 1,096 files against the physical central library,
 including bytes, modes and links. This does not establish their separate primary-publisher
