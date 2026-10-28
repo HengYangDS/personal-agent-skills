@@ -14,6 +14,19 @@ consent, recovery and local/remote closeout remain independent requirements.
 
 ### Facts and evidence
 
+[Three common Claude capability projections](skill-stack-doctor/claude-common-capabilities-20261028.json)
+add original manage-skills, UI/UX guidance and clear writing without changing their
+complete sources. Claude Code now selects 62 packages; all 272 IDs and prior 588 choices
+remain, with exactly three added pairs and 591 total. All 74 package files pass complete
+source/projection byte and mode reads; the owned original-Manager fixture reads, withdraws
+and refuses, then restores the same 74 files. One original UI/UX helper query through the
+actual Claude projection returns the exact enhanced focus criterion; it is not a native
+SkillTool invocation or a UI-conformance verdict. Signed map and four complete public
+original archive members pass authenticated full remote readback before all 117 owned
+fixture objects are removed; parent and sibling identities remain. Warm Claude catalog
+fit, SkillTool/reference invocation and same-session recovery remain unproved. Independent
+ChatGPT and Claude Desktop coverage remains required; neither is inferred from Claude Code.
+
 [Original OMX cache-only alignment](skill-stack-doctor/omx-native-cache-only-20261028.json)
 now reports native installed/enabled `0.21.38`, matching the observed stable registry tag.
 All 30 publisher files and 24 Skill entries pass complete original cache-reader checks;
