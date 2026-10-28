@@ -25,11 +25,22 @@ ran. Complete public originals reached signed remote custody before all 98 exact
 fixture objects were removed; parent and sibling identities are preserved. Warm registry,
 callback, invocation and rollback on the actual user session remain unproved.
 
-The current Manager map retains 272 packages and 584 explicit pairs. Complete selected
-entry bodies agree for Codex 126, Claude Code 55 and Hermes 136, including six categorized
-Hermes targets; this is not supporting-resource, warm-discovery or full five-consumer
-acceptance. Reassess historical Claude capability cuts against current work and native
-bundles. ChatGPT and Claude Desktop have no independent native Manager registration;
+[Four Claude capability projections](skill-stack-doctor/claude-capability-restore-20261028.json)
+restore Hallmark, Sentry code review, accessibility audit and data cleaning through the
+original Manager. Claude Code increases from 55 to 59 selections; all original 272 IDs
+and 584 choices remain, with exactly four added pairs. The map now records 588 pairs.
+All 189 files pass complete byte/mode reads through the real new projections; the owned
+Manager fixture reads, withdraws/refuses and restores all 189 unchanged files. The signed
+library map is published and fetched back equal. Four complete public archive members reached
+signed remote custody before all 244 exact fixture objects were removed; parent and
+sibling identities are preserved. No package, plugin, permission, model
+or user session is changed. Codex retains 126 and Hermes 136 selections, including six
+categorized Hermes targets.
+Warm discovery, native invocation and catalog fit are unproved. Canvas Design native
+bundle/reader overlap needs separate verification; a Codex owner is not a Claude Desktop
+session and has no such native Skill reader or resumable handle. Do not invent or wait on
+an unverified consumer handle. Full five-consumer acceptance remains open.
+ChatGPT and Claude Desktop have no independent native Manager registration;
 do not infer their coverage from Claude Code. The 111 unselected packages require
 reserve/bundled/needed classification, not blanket deployment. The native all-bound-source
 check ended at its 180-second deadline without JSON and has no remaining matching process;
@@ -42,8 +53,8 @@ Dashboard. Original session closure reports `active:false`; the production daemo
 retained. A timed-out App selection actually launched the daemon; independent native
 status/permissions resolved that effect without retry. The earlier embedded Dashboard
 acceptance remains dated history, not evidence that the standalone daemon is still stopped.
-All 272 IDs and 584 choices match the signed library's seven declared fields; this is
-not full settings/source-revision equality. Filtered AX reads are not complete trees;
+At that Cua acceptance, all 272 IDs and 584 choices matched the signed library's seven
+declared fields; this is not full settings/source-revision equality. Filtered AX reads are not complete trees;
 direct capture and initial/final foreground equality were not independently measured.
 
 The same receipt independently qualifies Fleet's original Hermes Cua owner cutover:
@@ -119,8 +130,8 @@ The following accepted results are reused, not replayed. Their full sources, fai
 qualified limits and custody remain in the receipts and immutable predecessor:
 
 - [Complete official Hallmark](skill-stack-doctor/hallmark-official-update-20261028.json):
-  182 files/50 themes, same ID and six choices; native no-model update/withdrawal/rollback
-  fixture passes. Warm changed-reference use and original-session lifecycle remain open.
+  182 files/50 themes; its update preserved the same ID and then-existing six choices.
+  Native no-model update/withdrawal/rollback fixture passes. Warm changed-reference use and original-session lifecycle remain open.
 - [Manager Hindsight GUI detail](agents-installed-2026-09-30.json#native_20261027_Manager1431_Hindsight_rendered_detail_and_exact_recovery):
   all 27 headings and final paragraph render; an accidental Claude withdrawal was restored.
   Filesystem/selection recovery is accepted, warm Claude re-discovery is not.
