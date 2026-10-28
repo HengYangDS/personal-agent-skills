@@ -1,0 +1,60 @@
+{
+  "observed_at_utc": "2026-10-28T07:41:41.616107+00:00",
+  "owner": "Root public acceptance; Hermes Agent native writer",
+  "source_base": "6b4496b3610afdcd4e5e421fe5e7c798e870a9ae",
+  "producer_acceptance": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Brew-stable-candidates-20261027T0120Z/Hermes-original-MCP-native-epoch-recovery-and-original-visible-acceptance-20261028.json",
+  "complete_public_original": {
+    "path": "provenance/skill-stack-doctor/hermes-warm-repowise-public-original-20261028.json.gz",
+    "bytes": 5089,
+    "sha256": "2f4abc9bb42ee0c76b4c07b78dc70d74c1d62c9b3a0aa2065e5610d27ef3322e",
+    "decoded_bytes": 22696,
+    "decoded_sha256": "d2a07b0a7fbe6aa9ebf7c1af7f463e57bb7935a14a4a77f6585158d4af4c5b69"
+  },
+  "source_head": "01f2a05a4eddcaf11ff8db4002fb312646b093a3",
+  "original_native_call": {
+    "name": "mcp__repowise_hermes_readonly__repowise_hermes_readonly_ae200acf",
+    "arguments": {
+      "targets": [
+        "apps/desktop/src/app/gateway/hooks/use-gateway-boot.ts"
+      ]
+    },
+    "exactly_one": true,
+    "complete_text_and_structured_result_equal": true,
+    "complete_metrics": 1,
+    "complete_findings": 10,
+    "complete_trends": 1,
+    "indexed_commit": "57fd07fbf9e3",
+    "live_head": "01f2a05a4edd",
+    "index_behind": true,
+    "recomputed_this_call": false,
+    "source_bytes_verified": false
+  },
+  "native_registration_recovery": {
+    "producer_statement": "Existing MCPorter DaemonClient retires a stale epoch after daemon_generation_changed. The next explicitly requested read-only operation registers a new view; no failed call is replayed.",
+    "actual_subsequent_original_call_complete": true,
+    "implementation_causality_independently_reproduced": false,
+    "producer_reports_no_gate_bypass_or_daemon_restart": true
+  },
+  "visible_reply": {
+    "complete_original_body_independently_read": true,
+    "correctly_discloses_stale_analysis": true,
+    "rendered_UI_acceptance": "Original Hermes writer qualified; Root did not repeat GUI operation",
+    "exact_prior_window_restoration_unproved": true
+  },
+  "unchanged_scope": [
+    "No Root model request, re-registration, refresh, service restart or configuration/credential write",
+    "No Cua/Hallmark source, ID, selection or reference mutation",
+    "No private producer archive copied or hashed"
+  ],
+  "unproved": [
+    "full RepoWise current graph/document/vector index freshness",
+    "changed-Skill/MCP withdrawal-refusal-restoration",
+    "general crash/rollback recovery",
+    "whole-workstation goal",
+    "independent rendered-window verification",
+    "all-consumer MCP revocation and restoration"
+  ],
+  "custody_consumer": "Current original-MCP-call acceptance and future regression/recovery comparison; retain the complete public original with this receipt",
+  "Root_temporary_stages_or_running_handles": [],
+  "whole_goal_complete": false
+}

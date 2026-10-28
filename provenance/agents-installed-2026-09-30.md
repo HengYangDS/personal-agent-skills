@@ -54,6 +54,18 @@ records extend that archive without changing the original members. Private API b
 configuration, credentials and unnecessary Fleet environment fields are excluded.
 Physical reclamation is unmeasured; production state and foreign originals remain.
 
+[Original warm Hermes RepoWise recovery](skill-stack-doctor/hermes-warm-repowise-root-20261028.json)
+now qualifies one complete subsequent `get_health` call on the retained connection.
+Root reads its full original call, result and visible reply; text and structured result
+agree, including all ten findings. The reply explicitly preserves the stale-analysis
+qualification: indexed `57fd07fbf9e3`, live `01f2a05a4edd`, no recomputation or source-byte
+verification. The original writer qualifies rendered UI and native registration recovery
+without a global reload, bypass, daemon restart or replacement conversation; Root does
+not repeat that operation. Full current-index freshness, Cua/Hallmark and MCP
+withdrawal/refusal/restoration, general crash recovery and exact prior-window restoration
+remain unproved. Only complete public call/result/reply fields enter durable custody;
+private session, reasoning, configuration, credentials and window captures are excluded.
+
 The following accepted results are reused, not replayed. Their full sources, failures,
 qualified limits and custody remain in the receipts and immutable predecessor:
 
@@ -1399,6 +1411,10 @@ Qwen's earlier isolated lifecycle remains dated acceptance; intentionally unused
 Qwen has no login/model-task obligation.
 
 ### Complete MCP results, consent and lifecycle
+
+Reuse the [original warm Hermes complete-call recovery](skill-stack-doctor/hermes-warm-repowise-root-20261028.json).
+It closes the observed call failure, not current-index freshness or connected revocation.
+The complete public original is retained; no unchanged model request or reload follows.
 
 [Current three-way RepoWise essay parity](agents-installed-2026-09-30.json#native_20261025_Hermes_retained_native_Skill_and_three_way_RepoWise_essay_acceptance)
 now qualifies all 12,170 bytes of content_md: Hermes' correlated tool message,
