@@ -99,5 +99,72 @@
     },
     "scratch_created": false,
     "foreign_or_native_state_deleted": false
+  },
+  "current_complete_public_retrieval_20261028": {
+    "observed_at_utc": "2026-10-28T06:24:37.487386+00:00",
+    "scope": "Original current Codex context-mode complete public action retrieval. Seven bodies returned in one native search result each; the longest required exact overlapping native search continuation. This is not a single-response completeness claim.",
+    "source": {
+      "commit": "650dc276d6a669dd17b1d5922e8d1d799c4579c0",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions",
+      "file_sha256": "8a1663a6a3c2512941e0b62b46f53d079e9c025f49d828906b9e311341e0ff62",
+      "tool_version": "1.0.169",
+      "native_source_label": "file:/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.json"
+    },
+    "preserved_complete_predecessor": {
+      "commit": "650dc276d6a669dd17b1d5922e8d1d799c4579c0",
+      "path": "provenance/capability-admission/context-mode-native-index-recovery-20261028.json",
+      "file_sha256": "6d6c2d6e32694e99f4136c14e8772d3a78b33931fe6c2405d392b7054a3ff29b",
+      "action_pointer": "/next_actions/3",
+      "historical_acceptance_unchanged": true
+    },
+    "native_result": {
+      "indexed_sections": 8,
+      "first_search_complete_body_mask": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "longest_body_characters": 2671,
+      "all_eight_complete_current_bodies_retrieved_and_equal": true,
+      "longest_body_returned_complete_in_one_response": false,
+      "native_search_calls": 3,
+      "search_queries": 12,
+      "longest_exact_reconstruction_sha256": "2025673d48db8f14a851cfca13132896084c13eb3e5b61774c82b6d090cc3e0b",
+      "longest_exact_coverage": [
+        0,
+        2671
+      ]
+    },
+    "custody": {
+      "path": "provenance/capability-admission/context-mode-current-complete-retrieval-20261028.zip",
+      "bytes": 15129,
+      "sha256": "26f85d66fbb910d799c8ce66c7230ba6ea636c06cd0e6b0799b49dd1fba00d6d",
+      "initial_truncation_and_followup_originals_preserved": true,
+      "complete_member_count": 10,
+      "independent_native_validation_exit": 0
+    },
+    "limits": {
+      "durable_recurrence_fix": false,
+      "same_server_withdrawal_refusal_restoration": false,
+      "cross_project_isolation_and_model_savings": false,
+      "all_eight_goal_outcomes_complete": false
+    },
+    "effects_and_housekeeping": {
+      "native_effect": "Refreshed the existing public file source label through original ctx_execute_file; queried that label through original ctx_search. No new source label, probe, service, controller, hook or private-store read.",
+      "scratch_created": false,
+      "runtime_or_session_restart": false,
+      "configuration_vendor_or_credential_change": false,
+      "exact_deleted_resources": [],
+      "current_public_index_consumer": "Revision-bound full retrieval witness for source650dc276d6a669dd17b1d5922e8d1d799c4579c0, not an authoritative current operational-status copy.",
+      "release_condition": "The original source/index owner releases the source when its current consumer no longer needs it; removal remains through a supported native operation, not database edits or cache deletion.",
+      "review_date": "2026-10-29"
+    },
+    "next_action": "Original native owner qualifies supported exact-source withdrawal/refusal/restoration and durable recurrence separately. Reuse this closed complete-retrieval result until relevant source or consumer changes."
   }
 }
