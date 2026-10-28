@@ -1728,6 +1728,15 @@ the first failed visibility result; do not replay this accepted document.
 Original context-mode is installed and used here for public structured
 derivation; its native lifecycle pilot is accepted. Automatic all-project use,
 Hermes integration, current-user withdrawal and model savings remain unproved.
+
+[The original public-source transaction on 2026-10-28](capability-admission/context-mode-native-index-recovery-20261028.json#current_public_source_lifecycle_20261028)
+accepts empty replacement, refusal of both former-body queries and complete
+restoration on the same original Codex MCP server. The temporary file and its
+owned directory are absent; complete public originals remain in the linked
+receipt. This does not qualify service withdrawal, production-corpus recovery,
+cross-project isolation or recurrence prevention. Reuse the accepted transaction
+rather than replaying it.
+
 [Original same-chat recovery after the human's manual restart](agents-installed-2026-09-30.json#native_20261020_context_mode_original_post_manual_restart_functional_acceptance)
 accepts exact-file analysis, an 8,283-byte automatic-index result and source-bound
 search on unchanged 1.0.169. Root read the complete original calls and verified
