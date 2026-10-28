@@ -40,10 +40,24 @@ qualifies all 14 official Humanizer v3.1.0 files against their publisher Git blo
 then passes the original Manager export and native mode-exact ZIP checks with full SKILL.md
 and license. The redundant export directory is removed after complete archive parity;
 accepted and failed packaging evidence retain their named consumers and release conditions.
-Current Customize/Skills shows ten built-ins and no personal Skills. Exact-file upload
-confirmation is pending; installation, complete native reading, useful task, same-consumer
-withdrawal/refusal/restoration and actual account synchronization remain unproved.
+The earlier Customize/Skills read shows ten built-ins and no personal Skills. The human
+has confirmed the exact Humanizer upload; original background navigation has not opened
+the upload surface, and one bounded foreground request is pending. Installation, complete
+native reading, useful task, same-consumer withdrawal/refusal/restoration and actual
+account synchronization remain unproved.
 No publisher file, Manager ID/selection, model, credential or existing conversation changes.
+
+[Complete Canvas preparation and intentional projection boundaries](skill-stack-doctor/claude-common-capabilities-20261028.json#native_canvas_preparation_and_intentional_projection_boundary_20261028)
+qualify all 83 Canvas Design files against the fixed Anthropic Git blobs and modes.
+The original Manager export and native ZIP preserve all 54 fonts, 28 notices and full
+entry bytes; CRC and every source/export/archive file and mode match. All 85 redundant
+export objects are removed after archive parity and no-holder checks; the parent and
+both Humanizer archives remain unchanged. Canvas is a separate prepared candidate,
+not installed or covered by the Humanizer upload approval. CLI enabled plugins do not
+list Canvas, but Desktop native overlap remains unproved. The source-owned Mermaid
+lineage establishes intentional Hermes withdrawal after false visual-target claims;
+preserve it until the declared bounded rendered-review readmission passes. A native
+one-pair deploy preview is not runtime acceptance or grounds to bypass that constraint.
 
 [Original OMX cache-only alignment](skill-stack-doctor/omx-native-cache-only-20261028.json)
 now reports native installed/enabled `0.21.38`, matching the observed stable registry tag.
