@@ -1,0 +1,172 @@
+{
+  "observed_at_utc": "2026-10-28T08:37:22.500410+00:00",
+  "source_base": "29f21f41add4d6c3fb08e129fd188107a76a3106",
+  "owner": "Root public qualification; existing adopter is sole source writer",
+  "original_producer": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/evidence/quality/structure/semantic-owner/native-openspec-owner-closure-acceptance-20261028.json",
+  "adopter_HEAD": "0053d307af1e2786ea6ccdc14fc6325582ad158f",
+  "current_four_candidate_files_equal_producer": [
+    {
+      "path": ".ethos/profile.toml",
+      "bytes": 5575,
+      "sha256": "28d3f03c2718fbed547a09cde72e61e5164a4d3559373654ef2bf719c6aecf7d",
+      "mode": 420
+    },
+    {
+      "path": ".ethos/rules.toml",
+      "bytes": 4086,
+      "sha256": "ae5c81d660502991bf03cd06d608f232fac4ac7860dba6ee3ab207db8a3eec9b",
+      "mode": 420
+    },
+    {
+      "path": "tests/architecture/test_external_ethos_adoption_architecture.py",
+      "bytes": 15894,
+      "sha256": "154a00486f7bf970fa0ea39b9895bbc043ee97147036ff9cb59284c7a6067d51",
+      "mode": 420
+    },
+    {
+      "path": "openspec/changes/external-ethos-profile-migration/tasks.md",
+      "bytes": 5742,
+      "sha256": "bdc94a5a3c17788f5b31d0b74fe75a89d5022774d5136a793a0dd92254827ec8",
+      "mode": 420
+    }
+  ],
+  "complete_public_originals": {
+    "path": "provenance/skill-stack-doctor/adopter-openspec-public-originals-20261028.zip",
+    "bytes": 9310,
+    "sha256": "1dea1836b8d0005c67a50367f13c6d4ab10d91a50ad5fc88f160aa7c6de19b94",
+    "members": [
+      {
+        "name": "native-openspec-owner-closure-acceptance-20261028.json",
+        "bytes": 3713,
+        "sha256": "c2ec37ebc0523c43ede04a810fb87328646eb0f622ec8d8425182ae9dcced650",
+        "original_mode": 420
+      },
+      {
+        "name": "native-openspec-owner-composition-acceptance-20261028.json",
+        "bytes": 1024,
+        "sha256": "cbab7f4c32f19352000aab0353652dbcfbdfdca15d2f08e2bd78b8810696a3e1",
+        "original_mode": 420
+      },
+      {
+        "name": "native-openspec-owner-strict-validation-20261028.json",
+        "bytes": 1093,
+        "sha256": "9cb8624eeea0715c6131e514801e3fe9c35bc43c32753370913c31269580c9ce",
+        "original_mode": 420
+      },
+      {
+        "name": "native-openspec-owner-original-markdown-check-20261028.json",
+        "bytes": 1200,
+        "sha256": "a14355d0602a30403064850328a248c235a50f6cfd79f7f7fc07c2d8333c4feb",
+        "original_mode": 420
+      },
+      {
+        "name": "native-openspec-owner-regression-red-20261028.json",
+        "bytes": 422,
+        "sha256": "5c64b08358f30526cb8ee4cac807e1437fae35a76766899e5b518913da65c15e",
+        "original_mode": 420
+      },
+      {
+        "name": "native-release-recovery-placement-acceptance-20261028.json",
+        "bytes": 693,
+        "sha256": "c3f3047ef04b9ff824478f3734ae8dfc4c76c5b138c51c47fd2c103dfcb84694",
+        "original_mode": 420
+      },
+      {
+        "name": "native-openspec-conflict-adoption-binding-tests-20261028.json",
+        "bytes": 8846,
+        "sha256": "b21f8421fcd77bc7f89e0474ea4e371ad55613d7ab7a07fb33047a4a766bd6d9",
+        "original_mode": 420
+      },
+      {
+        "name": "native-adoption-tests27-complete-public-output.json",
+        "bytes": 2089,
+        "sha256": "6add63beab4a5fb02d6ebeab877faa9d8cf7f5cbb21a2fc415526f1aa7e602cd",
+        "origin": "Complete original public native tool item; no reasoning or private stores"
+      },
+      {
+        "name": "native-related-tests37-complete-public-output.json",
+        "bytes": 5198,
+        "sha256": "673748168bb8fd21614a2454a22780daf39cb1b3f63ebbaf3e2ffd0aa1decec1",
+        "origin": "Complete original public native tool item; no reasoning or private stores"
+      }
+    ]
+  },
+  "independently_reviewed_scope": "OpenSpec local duplicate descriptor/correctness-list/rule removal only. All retained gate definitions remain equal to HEAD; previously qualified Backlog retirement and other prior foreign edits are outside this incremental review.",
+  "native_composition": {
+    "old_HEAD_refused": "common_gate_execution_conflict:openspec",
+    "candidate_product_providers_with_schema_prerequisite": {
+      "schemas": {
+        "id": "schemas",
+        "providers": [
+          "ethos.repository.policy.schema:schema_validation_report"
+        ],
+        "depends_on": []
+      },
+      "openspec": {
+        "id": "openspec",
+        "providers": [
+          "ethos.adapters.openspec.governance:openspec_validation_report"
+        ],
+        "depends_on": [
+          "schemas"
+        ]
+      }
+    },
+    "remaining_low_level_gaps": [
+      "gate_policy_source_missing:schemas:@ethos/repository/policy/schema.py",
+      "gate_policy_source_missing:openspec:@ethos/adapters/openspec/governance.py",
+      "quality_obligation_unproven:behavior",
+      "quality_obligation_unproven:static-analysis"
+    ],
+    "actual_complete_provider_execution": false
+  },
+  "matching_original_outputs": {
+    "architecture_tests": 27,
+    "related_tests": 37,
+    "Ruff_check_and_format": true,
+    "actual_runtime": "Existing Pixi Python 3.14.8",
+    "Root_tests_replayed": false,
+    "old_HEAD_regression_control_rejected": true,
+    "full_failed_setup_and_compound_caller_ValidationError_preserved": true,
+    "compound_exit_zero_not_treated_as_whole_command_success": true
+  },
+  "original_checks": {
+    "OpenSpec_pinned_1_15_strict": true,
+    "Prettier_exact_active_task": true,
+    "Markdownlint_active_task": false,
+    "Markdownlint_limit": "Configured ignore selected zero files; not lint acceptance"
+  },
+  "native_prewrite_original_custody": {
+    "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/evidence/quality/structure/semantic-owner/native-openspec-source-closure-prewrite-20261028.json",
+    "bytes": 470919,
+    "sha256": "0a9beb42d3809f43332e9ce1730a549f8ed4c30c15c745628c90f04448593d43",
+    "selected_current_decision_fields_read": true,
+    "verdict": "pass",
+    "full_original_retained_by": "external-ethos-profile-migration task 3.0.6",
+    "exit_condition": "Keep complete native original until durable owner promotion and consumer release; no Root deletion"
+  },
+  "recovery": {
+    "old_path_absent": true,
+    "current_original_sha256_equal": true,
+    "mode_preservation": "Native-writer-qualified; Root verifies current mode only",
+    "current_mode": 420,
+    "exact_target": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/runtime/work/native-release-retirement-preexisting-20261028.patch",
+    "retention": {
+      "consumer": "external-ethos-profile-migration task 3.0.6",
+      "exit_condition": "Release through native durable evidence owner after signed/hosted closure",
+      "review_at": "Next signed successor availability; 2026-10-29"
+    }
+  },
+  "unproved": [
+    "Coherent signed source and index promotion",
+    "Executed original OpenSpec provider with complete source binding",
+    "Full-source and hosted acceptance",
+    "Final archive, candidate/accepted/remote convergence and lane retirement",
+    "Markdownlint acceptance for active OpenSpec tasks: target excluded by existing native ignore contract",
+    "Actual Python 3.12 execution; original selected tests used existing Python 3.14.8",
+    "Claude-owned indexed root-deletion and di-effect invalid-Change self-repair",
+    "Running original Cua/Hallmark Skill/MCP consumer lifecycles and all other eight-outcome obligations"
+  ],
+  "Root_mutations": "Source provenance only; no adopter/config/index/Lease/window/library writes, no native test replay or temporary stages",
+  "whole_goal_complete": false
+}
