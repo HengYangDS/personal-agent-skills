@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "scope": "Original context-mode 1.0.169 current Codex MCP execution, file derivation, indexing and scoped search after externally observed process replacement.",
+  "source": {
+    "owner": "existing native context-mode installation and Codex MCP client",
+    "package": "/opt/homebrew/lib/node_modules/context-mode",
+    "version": "1.0.169",
+    "input_commit": "f27941940614ec73e102b87dd87196be50ff4c38",
+    "input_path": "provenance/agents-installed-2026-09-30.json",
+    "input_pointer": "/next_actions"
+  },
+  "earlier_observations": {
+    "source": "Complete preceding native tool results remain in thread 019f746f-26be-7f11-965a-4f75e4a8e257; the values below are transcript-observed metadata, not a copied database or lifecycle receipt.",
+    "execute_file_errors": [
+      "Runtime error: disk I/O error"
+    ],
+    "index_error": "Index error: disk I/O error",
+    "small_execute_and_file_derivation": "Both returned all eight action titles.",
+    "holders": [
+      {
+        "pid": 42911,
+        "db_inode": 3885528317,
+        "wal_inode": 3885528319,
+        "shm_inode": 3885528320
+      },
+      {
+        "pid": 52755,
+        "db_inode": 4108423598,
+        "wal_inode": 4108423600,
+        "shm_inode": 4108423601
+      }
+    ],
+    "current_path_inodes_at_failure": {
+      "db": 4108423598,
+      "wal": 4108423600,
+      "shm": 4108423601
+    },
+    "free_space_observation": "4.2 TiB available on /System/Volumes/Data; this is not a filesystem-health test."
+  },
+  "changed_state": {
+    "observed_at": "2026-10-28 04:57:11 UTC",
+    "old_pids": "42911 and 52755 absent in native ps output",
+    "current_index_holder": {
+      "pid": 69058,
+      "parent_pid": 63724,
+      "db_inode": 4108423598,
+      "wal_inode": 4108423600,
+      "shm_inode": 4108423601
+    },
+    "root_effects": "No process termination, App/session restart, cache/database removal, hook, configuration, credential, model or vendor-source change."
+  },
+  "complete_current_tool_results": {
+    "index": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Indexed 1 sections (0 with code) from: skills-mcp-public-index-probe-20261028\nUse ctx_search(queries: [\"...\"]) to query this content. Use source: \"skills-mcp-public-index-probe-20261028\" to scope results."
+        }
+      ]
+    },
+    "scoped_probe_readback": {
+      "content": [
+        {
+          "type": "text",
+          "text": "## Public native probe eight outcome groups\n\n--- [current-session | 2026-10-28 04:57 | skills-mcp-public-index-probe-20261028] ---\n### Untitled\n\nPublic native probe: the current Skills/MCP goal retains eight outcome groups. A small structured read succeeds; large-output indexing is under diagnostic qualification.\n\n> Throttle: call #1/8 in this window. 2 call(s) before soft cap. Prefer ctx_search(queries: [...]) array form for multi-query workloads — it counts as a single call."
+        }
+      ]
+    },
+    "large_public_file_derivation": {
+      "content": [
+        {
+          "type": "text",
+          "text": "path=/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.json\n```python\nimport json\nx=json.loads(FILE_CONTENT)\nfor i,action in enumerate(x['next_actions']):\n title=action.split('|',1)[0].strip()\n print(f'## Outcome {i+1}: {title}\\n{action}\\n')\n```\n\nIndexed 8 sections from \"file:/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.json\" into knowledge base.\n5 sections matched \"complete MCP results consent and lifecycle RepoWise exact recovery unchanged retry original connection; latest stable maintenance missing UV preimages and original OpenAI App recovery\" (25 lines, 10.4KB):\n\n  - ## Outcome 4: Complete MCP results, consent and lifecycle: ## Outcome 4: Complete MCP results, consent and lifecycle\n  - ## Outcome 7: Latest-stable maintenance: ## Outcome 7: Latest-stable maintenance\n  - ## Outcome 8: Exact local and remote closeout: ## Outcome 8: Exact local and remote closeout\n  - ## Outcome 5: One native task-artifact completion contract: ## Outcome 5: One native task-artifact completion contract\n  - ## Outcome 6: Active-work retrospective and MEMORY closure: ## Outcome 6: Active-work retrospective and MEMORY closure\n\nSearchable terms: native_20261028_mutable_operational_source_locator_withdrawal_independent_acceptance, chatgpt_app_20261028, affected-consumer, 8c53189f9872db91e3646a0a0638219f4a7ee7e8, e9e717e1049515e8b2ba46921dd8a6160d1da163, original-reader, independently, review2026-10-28, operational-source, original-file, exact-source, capability-admission, native-approved-supply-20261027, 669a95518d5f4b94920f1eb66177333154a00b7f, qualification, references, retirement, authorized, publication, historical, withdrawals, replacement, accepted34, full-corpus, permitted, lifecycle, publisher, resources, selection, hindsight, candidate, operation, unchanged, python312, semantica, hallmark, outcomes, identity, rollback, admitted\n\nUse ctx_search(queries: [...]) to retrieve full content of any section."
+        }
+      ]
+    }
+  },
+  "acceptance": {
+    "current_index_and_exact_public_probe_readback": true,
+    "large_public_derivation_indexes_eight_sections": true,
+    "complete_all_section_search_bodies": false,
+    "same_server_withdrawal_refusal_restoration": false,
+    "root_causation_or_durable_recurrence_fix": false,
+    "all_eight_goal_outcomes_complete": false
+  },
+  "limits": [
+    "The native process replacement was observed, not performed or causally explained by Root.",
+    "One long scoped search result included an ellipsis; complete retrieval of every long section is not qualified.",
+    "No private database bodies, hashes, credentials or App/window contents were read or published.",
+    "This does not qualify cross-project isolation, production consent, GUI/catalog or original-connection lifecycle."
+  ],
+  "custody_and_housekeeping": {
+    "receipt_owner": "personal-agent-skills/provenance/capability-admission",
+    "active_native_probe": {
+      "source": "skills-mcp-public-index-probe-20261028",
+      "consumer": "Current native index/readback recovery qualification; historical test payload, not an operational source.",
+      "exit_condition": "The native owner releases the recovery witness and provides a supported exact-source removal; no direct database edit or whole-cache removal.",
+      "review_date": "2026-10-29"
+    },
+    "scratch_created": false,
+    "foreign_or_native_state_deleted": false
+  }
+}
