@@ -66,6 +66,16 @@ withdrawal/refusal/restoration, general crash recovery and exact prior-window re
 remain unproved. Only complete public call/result/reply fields enter durable custody;
 private session, reasoning, configuration, credentials and window captures are excluded.
 
+[Alphasim publication-planner retirement](skill-stack-doctor/adopter-release-root-20261028.json)
+now qualifies nine exact working-candidate files and all twenty retained business
+definitions against the unchanged source HEAD. Root independently verifies full file
+digests, native receipt custody and AST equality, then reads the complete matching
+producer output: 21 tests on existing Pixi Python 3.14.8. No tests are replayed.
+The obsolete planner is removed from the candidate, not signed or shipped; actual
+Python 3.12, whole-source proof, native integration and exact-HEAD CI remain open.
+Both native admission blockers remain at their ETHOS owner; Root neither mutates
+the adopter index nor invents a bypass, effect dictionary or replacement controller.
+
 The following accepted results are reused, not replayed. Their full sources, failures,
 qualified limits and custody remain in the receipts and immutable predecessor:
 

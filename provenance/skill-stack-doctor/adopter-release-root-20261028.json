@@ -1,0 +1,177 @@
+{
+  "observed_at_utc": "2026-10-28T08:16:25.695016+00:00",
+  "source_base": "9a7f1c46d884cf8d0e9e7c816265e81d4deca705",
+  "owner": "Root public qualification; existing native adopter remains the sole writer",
+  "original_producer": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/evidence/quality/structure/semantic-owner/native-release-retirement-acceptance-20261028.json",
+  "adopter_head": "0053d307af1e2786ea6ccdc14fc6325582ad158f",
+  "adopter_branch": "work/refresh-external-parity-20260715",
+  "native_runtime_digest": "ff4aeac62acca2a3e24bde00d90a589ca85c3ce152c4fb816515f25a8133fb64",
+  "complete_public_originals": {
+    "path": "provenance/skill-stack-doctor/adopter-release-public-originals-20261028.zip",
+    "bytes": 4420,
+    "sha256": "2de91ba4566a08d74edac926b2a921b06ace32bf4e36a3df47c45d41e3158ec1",
+    "members": [
+      {
+        "name": "native-release-retirement-acceptance-20261028.json",
+        "bytes": 5525,
+        "sha256": "b5e087cb5c7a6c23a1a0f09aee5f4c349856eafe7dbc52fa49822a2ece4fc84d",
+        "mode": 420
+      },
+      {
+        "name": "native-release-retirement-core-preservation-20261028.json",
+        "bytes": 1189,
+        "sha256": "65ccfb34de056555c4adbaf30b9d825414bf519862798a602ce5ed01fdc83d9f",
+        "mode": 420
+      },
+      {
+        "name": "native-release-retirement-focused-acceptance-20261028.json",
+        "bytes": 1257,
+        "sha256": "90b063aaa9782d09947a58a107bb259a7bca762e733cbc32c6dad9ce6c2346eb",
+        "mode": 420
+      },
+      {
+        "name": "native-release-retirement-final-plan-20261028.json",
+        "bytes": 796,
+        "sha256": "c544dc65f42e2d73983ce4cd2a6ecb97a184fa358fc3326d15486b2c7de58b40",
+        "mode": 420
+      }
+    ]
+  },
+  "current_nine_files_equal_producer_checked_candidate": [
+    {
+      "path": "tools/release/versioning/workflow.py",
+      "bytes": 4168,
+      "sha256": "edc3986f915a8f2236c550916157ef1c933d91c0f4425c3c06ffa9e1fb2d8b3e",
+      "mode": 420
+    },
+    {
+      "path": "tools/release/versioning/bump.py",
+      "bytes": 7956,
+      "sha256": "68f335e58e979d8016ce6897205383f6d1ae58576c85fa7b880aca1d5c7f4948",
+      "mode": 420
+    },
+    {
+      "path": "tools/release/versioning/models.py",
+      "bytes": 2057,
+      "sha256": "41f20b3c03f1575f8ea81dbeee8286fa2172b995d6da9084a5bc434543aba69b",
+      "mode": 420
+    },
+    {
+      "path": "tools/release/versioning/constants.py",
+      "bytes": 1640,
+      "sha256": "a8302305d46c3548cd5e48be931ddb71e6d2060a98febfc8edc45652f93553c2",
+      "mode": 420
+    },
+    {
+      "path": "tests/unit/tools/test_tools_release_versioning.py",
+      "bytes": 8460,
+      "sha256": "cdc3ed3aaa2f3f2a630796554e32b95b6918212243f877037b93e242fe1d1ed3",
+      "mode": 420
+    },
+    {
+      "path": "tests/packaging/test_release_metadata.py",
+      "bytes": 11070,
+      "sha256": "64fb0c92f3dc4593b0ee794b9d32feb682a210703d245cab96a6ca0050646b65",
+      "mode": 420
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 6309,
+      "sha256": "8a630fff433cb5792c67456ba41a0c0c203d1c2ec3bbd5a7fbc19e2c32590c0a",
+      "mode": 420
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 32260,
+      "sha256": "22fd58a1122ee2b7e0291c4b9432b9d570e4669221d89bc843cc401cd3cd5b83",
+      "mode": 420
+    },
+    {
+      "path": "openspec/changes/external-ethos-profile-migration/tasks.md",
+      "bytes": 5691,
+      "sha256": "39c5910d91b6a2eae7e9459b9f73b03f5ac27401bfed92185ed9299466cfd379",
+      "mode": 420
+    }
+  ],
+  "all_seventeen_producer_receipt_digests_verified": true,
+  "all_twenty_retained_source_definitions_AST_equal": [
+    "tools/release/versioning/workflow.py:run_check",
+    "tools/release/versioning/workflow.py:run_bump",
+    "tools/release/versioning/workflow.py:run_finalize",
+    "tools/release/versioning/workflow.py:run_start_development",
+    "tools/release/versioning/bump.py:BumpCliOptions",
+    "tools/release/versioning/bump.py:FinalizeCliOptions",
+    "tools/release/versioning/bump.py:StartDevelopmentCliOptions",
+    "tools/release/versioning/bump.py:main",
+    "tools/release/versioning/bump.py:check_release_metadata",
+    "tools/release/versioning/bump.py:bump_patch",
+    "tools/release/versioning/bump.py:bump_minor",
+    "tools/release/versioning/bump.py:bump_major",
+    "tools/release/versioning/bump.py:finalize_release",
+    "tools/release/versioning/bump.py:start_development",
+    "tools/release/versioning/bump.py:normalize_cli_tokens",
+    "tools/release/versioning/bump.py:_run_bump_options",
+    "tools/release/versioning/models.py:ProjectPaths",
+    "tools/release/versioning/models.py:BumpRequest",
+    "tools/release/versioning/models.py:FinalizeReleaseRequest",
+    "tools/release/versioning/models.py:StartDevelopmentRequest"
+  ],
+  "matching_original_tests": {
+    "complete_original_output_read": true,
+    "passed": 21,
+    "native_runtime": "Existing Pixi Python 3.14.8",
+    "Root_tests_rerun": false,
+    "actual_Python312_execution": false
+  },
+  "scope": "Removal of the obsolete local publication planner and preservation of its retained business definitions; not whole-repository or release acceptance",
+  "measurements": {
+    "focused_tests_passed": 21,
+    "scc_before_code": 732,
+    "scc_after_code": 392,
+    "scc_before_complexity": 51,
+    "scc_after_complexity": 32,
+    "qualification": "SCC lexical counts and estimated complexity, not ETHOS ELOC or measured performance"
+  },
+  "native_failure_owner": {
+    "ETHOS_source": "f699fa6cca18c9eb0c11424cba07cdee4f8a0d0c",
+    "installed_and_current_prewrite_owner_files_equal": true,
+    "Alphasim_original_refusal": "effect=unspecified; no patch requested; absent paths classified as creation before indexed-effect admission",
+    "di_effect_original_refusal": "Patch admission passes, but old invalid Change still blocks overall admission",
+    "handoff": "Root exact contract follow-up delivered to the already-authorized native adopter thread; no vendor/source patch or alternate transport"
+  },
+  "unproved": [
+    "Actual Python 3.12 execution; scoped tests ran on existing Pixi Python 3.14.8",
+    "Whole-workspace and independent review, full required quality proof and coverage",
+    "Native publication readiness: common_gate_execution_conflict:openspec",
+    "Native admission of retained indexed root deletions and di-effect invalid-Change self-repair",
+    "Signed source, remote-alias cutover, candidate/accepted integration, hosted acceptance, publication, archive and lane retirement"
+  ],
+  "preservation_boundary": "Other index entries, protected roots and production-side preservation are native-writer-qualified; Root did not mutate or independently hash private stores",
+  "remaining_originals_custody": {
+    "source_owner_directory": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/evidence/quality/structure/semantic-owner",
+    "complete_remaining_receipts": {
+      "native-release-planner-red-20261028.json": "ed5cbfd2fb7cc64dce2d419a9fa25948d46a328d1c1ecc8d5885ed90d003e202",
+      "native-release-retirement-static-and-metadata-20261028.json": "29941a086b35c9742887a767540c269f0b2cfa9671a7c96a25e999811d1ea2b5",
+      "native-release-retirement-guidance-formatting-20261028.json": "00088a95c3abe08886217bbe1558cb334ed92a35b0f07eaf0f31f11e4e7d47ff",
+      "native-release-retirement-task-formatting-20261028.json": "21617f1db44bb1c2a3bf622dbb7031e86f308a812ae490adb95e7563f8f644fd",
+      "native-release-retirement-openspec-20261028.json": "fed44f6b0b7b4c6209fa4c6d11ce69d7e01278dc0bf2668e8d6e141d9b51f403",
+      "native-release-retirement-staging-20261028.json": "434eae094731469217f090379b9974b8c4497d4d3dec7dd612061708a7ac0e86",
+      "native-release-retirement-ocr-preview-20261028.json": "45c7adfcac904823a0cdc42e938c59e7bb7349f5ef9ede59c4fc01e57f4bf4d4",
+      "native-release-retirement-ocr-rules-20261028.json": "858bb71976bf4c1a99d5bed2646534369907bc0d9b15c08722b9c0f2e1a10ef6",
+      "native-release-retirement-ocr-review-20261028.json": "a2407dde229df7c1b95e731be8530277fbef323dcfd878f47d662230d30ff2fc",
+      "native-release-retirement-publication-readiness-20261028.json": "d7875a4a25dfc8627984fd6f7dc7edfd8b30b9f9cc65a6f51cd0c87e6c1f33df",
+      "native-release-retirement-registered-commands-20261028.json": "00869b6be6cbf41462c61c0a70c31916245b1ef0d1220db65ae8c4ec7fe33ed1",
+      "native-release-planner-scc-before-20261028.json": "8470976d5f664aa278ccd1c422bc638467febdc1f8b7b7f60ff7a73280b2ddb2",
+      "native-release-planner-scc-after-20261028.json": "e46cb99db66a998d0c5fad068a04d08d0e2dc63ca3a1e410f060ff08ebb6268a",
+      "native-release-retirement-diff-check-20261028.json": "a7e82c5d412c5342f55edeb31eab3cce987659ff0fa261264a0b7bb76b55e15e"
+    },
+    "native_retention": {
+      "consumer": "external-ethos-profile-migration tasks 3.0.4 and 3.1",
+      "next_action": "Consume Claude-owned signed native admission repair, then finish coherent-source proof and governed integration",
+      "review_date": "2026-10-28",
+      "exit_condition": "Promote required unique evidence through existing native durable owner before retirement; keep required failed receipts until consumer release"
+    }
+  },
+  "Root_temporary_stages_or_running_handles": [],
+  "whole_goal_complete": false
+}
