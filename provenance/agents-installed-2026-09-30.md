@@ -14,6 +14,19 @@ consent, recovery and local/remote closeout remain independent requirements.
 
 ### Facts and evidence
 
+[The updated searchable Skills reference](skill-stack-doctor/skills-reference-current-20261029.zip)
+preserves all 272 complete native names, IDs and descriptions, all 591 choices and 111
+retained undeployed packages. Current native catalog and recovery map agree; all 272 entry
+bytes and modes remain unchanged. The 61-page PDF and independent headless HTML checks pass,
+including combined search/filter, negative results, complete entry navigation and keyboard
+use at 1280/390/320 widths. Final visual review fixes an orphan task heading and empty
+category page. The complete 50-member archive and its download agree; full originals, two
+failed render captures and complete post-seal records remain preserved. This is a useful
+dated reference, not all-source currency, natural triggering or warm-consumer acceptance.
+The [current receipt](agents-installed-2026-09-30.json) at
+`/native_20261029_complete_current_Skills_reference_and_exact_closeout` owns publication
+and precise temporary-output cleanup. All eight next actions remain unchanged and open.
+
 [Current OMX `0.21.39` source qualification](skill-stack-doctor/omx-native-cache-only-20261028.json#current02139_original_source_qualification_20261029)
 matches all 3,812 declared installed files and all 30 cache publisher files to the complete
 original npm package, including modes. Its original native check passes 24 canonical
