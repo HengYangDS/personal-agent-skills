@@ -14,6 +14,19 @@ consent, recovery and local/remote closeout remain independent requirements.
 
 ### Facts and evidence
 
+[Selected primary-source currency and complete distribution checks](skill-stack-doctor/selected-primary-currency-20261029.zip)
+qualify 89 maintained packages and all 1,096 files against the physical central library,
+including bytes, modes and links. This does not establish their separate primary-publisher
+or warm-consumer currency. Original bounded checks pass for find-skills, show-me and
+humanizer-zh. The official find-skills stable release is `v1.7.4`; its full procedure and
+root MIT notice already equal the installed package bound to `v1.7.2`. The intervening
+14 commits change CLI/docs, not this Skill. Native no-force retarget reports a difference
+because the required root notice is outside the Skill subtree. No force, license loss,
+mirror reinstatement or unnecessary reinstall follows. The [corrected lineage](find-skills/lineage.json)
+distinguishes the current primary-author binding from its retired historical distribution.
+Action 6 now uses actual package-content currency, not unmoved-tag checks; the other seven
+actions and every inherited supplier/consumer/recovery duty remain unchanged.
+
 [The updated searchable Skills reference](skill-stack-doctor/skills-reference-current-20261029.zip)
 preserves all 272 complete native names, IDs and descriptions, all 591 choices and 111
 retained undeployed packages. Current native catalog and recovery map agree; all 272 entry
