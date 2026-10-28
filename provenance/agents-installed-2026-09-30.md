@@ -28,9 +28,11 @@ The original Windows3.13 artifact matches the current HEAD/tree and passes its d
 fresh installation and runtime lifecycle. Retained-state upgrade, interruption recovery,
 live-consumer safe uninstall and native Git loss remain explicitly unqualified.
 The exact current [CI run40744277353](https://github.com/HengYangDS/ethos/actions/runs/40744277353)
-is still live: Linux/macOS and Windows3.13 pass; Windows3.12/3.14 remain in progress.
-Both bounded local observers ended at their deadlines, not the remote run. No CI rerun,
-cancellation, source mutation or release was performed by Root.
+has now completed successfully. [All three original Windows receipts](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_current_source_CI_20261029)
+pass on Python3.12/3.13/3.14 with matching HEAD/tree; this is one complete same-head run,
+not three runs or two when combined with old `bb242fd`. Both bounded local observers
+ended at their deadlines; the later original API independently proves remote completion.
+No CI rerun, cancellation, source mutation or release was performed by Root.
 
 The retained selection-window follow-up says Windows twice on the landed head; the new
 retention-observes-consumers follow-up says archived-head proof once and a landed-head

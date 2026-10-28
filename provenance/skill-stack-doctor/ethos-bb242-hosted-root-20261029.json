@@ -863,5 +863,176 @@
     },
     "whole_goal_complete": false,
     "all_eight_acceptance_groups_retained": true
+  },
+  "terminal_current_source_CI_20261029": {
+    "scope": "Terminal exact-source CI and all three original Windows host-conformance receipts; not release, repository attestation or original-adopter completion",
+    "observed_at_utc": "2026-10-28T19:14:11.318188+00:00",
+    "predecessor": {
+      "commit": "b289ffef075fc314e291df081dd95fa408c4dac5",
+      "path": "provenance/skill-stack-doctor/ethos-bb242-hosted-root-20261029.json",
+      "pointer": "/current_source_revision_20261029"
+    },
+    "run": {
+      "id": 40744277353,
+      "html_url": "https://github.com/HengYangDS/ethos/actions/runs/40744277353",
+      "head_sha": "2c6018b27c491ea736600143f52f7bea8c9e96db",
+      "status": "completed",
+      "conclusion": "success",
+      "run_attempt": 1,
+      "updated_at": "2026-10-28T19:07:55Z"
+    },
+    "all_returned_jobs": 16,
+    "all_jobs_terminal": true,
+    "Windows312_and314_originals": [
+      {
+        "python": "3.12",
+        "artifact_id": 12843049172,
+        "artifact_digest": "sha256:3eec2913b6367c431893d759338e294fdbf128d0a82a041f53d82aee07b61e32",
+        "job_id": 123013788732,
+        "state": "passed",
+        "verdict": "pass",
+        "build_identity": {
+          "distribution_version": "0.2.0a18.dev0+g2c6018b27c491ea736600143f52f7bea8c9e96db.t5ba938fcef40c0ed3b1d4d1f9e353b578b2c38a7",
+          "product_version": "0.2.0-alpha.18",
+          "schema_version": 2,
+          "source_commit": "2c6018b27c491ea736600143f52f7bea8c9e96db",
+          "source_tree": "5ba938fcef40c0ed3b1d4d1f9e353b578b2c38a7"
+        },
+        "qualification": {
+          "cross_repository_activation": "passed",
+          "fresh_installation": "passed",
+          "interruption_recovery": "not_qualified",
+          "live_consumer_safe_uninstall": "not_qualified",
+          "retained_state_upgrade": "not_qualified"
+        },
+        "native_git_loss": "not_qualified",
+        "remote_publication_claimed": false,
+        "registry_publication_claimed": false
+      },
+      {
+        "python": "3.14",
+        "artifact_id": 12842889120,
+        "artifact_digest": "sha256:2c53890ddd6efc486b6bfbf2737eb3f398e5a2e77fb971123745bd92501e8510",
+        "job_id": 123013789183,
+        "state": "passed",
+        "verdict": "pass",
+        "build_identity": {
+          "distribution_version": "0.2.0a18.dev0+g2c6018b27c491ea736600143f52f7bea8c9e96db.t5ba938fcef40c0ed3b1d4d1f9e353b578b2c38a7",
+          "product_version": "0.2.0-alpha.18",
+          "schema_version": 2,
+          "source_commit": "2c6018b27c491ea736600143f52f7bea8c9e96db",
+          "source_tree": "5ba938fcef40c0ed3b1d4d1f9e353b578b2c38a7"
+        },
+        "qualification": {
+          "cross_repository_activation": "passed",
+          "fresh_installation": "passed",
+          "interruption_recovery": "not_qualified",
+          "live_consumer_safe_uninstall": "not_qualified",
+          "retained_state_upgrade": "not_qualified"
+        },
+        "native_git_loss": "not_qualified",
+        "remote_publication_claimed": false,
+        "registry_publication_claimed": false
+      }
+    ],
+    "Windows313_original": {
+      "commit": "b289ffef075fc314e291df081dd95fa408c4dac5",
+      "path": "provenance/skill-stack-doctor/ethos-bb242-hosted-root-20261029.json",
+      "pointer": "/current_source_revision_20261029/Windows313_original",
+      "same_exact_HEAD_and_tree": true,
+      "terminal_job_conclusion": "success"
+    },
+    "qualified_complete_independent_same_HEAD_run_count": 1,
+    "three_matrix_jobs_not_three_runs_and_old_bb242_not_counted": true,
+    "native_host_boundary_and_unqualified_lifecycle_limits_unchanged": true,
+    "source_release_followup_conflict_still_requires_original_source_owner": true,
+    "latest_returned_release": "v0.2.0-alpha.17",
+    "alpha18_returned_release": false,
+    "authorized_handoff": {
+      "thread": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+      "title": "[专题] 规范驱动",
+      "marker": "skills-ethos-current2c6018-terminal-20261029",
+      "native_send_delivered": true,
+      "source_owner_answer_or_source_release_not_claimed": true
+    },
+    "complete_selected_original_custody": {
+      "path": "provenance/skill-stack-doctor/ethos2c6018-terminal-CI-20261029.zip",
+      "bytes": 26575,
+      "sha256": "76d2a9912b2d37711c4fe13d0f2fe9a6b01de5525a64e740ac1aa896724aa816",
+      "members": [
+        {
+          "path": "terminal-artifacts.json",
+          "bytes": 8335,
+          "sha256": "fe1c95d705bf04bf6432f63ee88d2d022408fc12792eb0e985a5eb96d2ccca2d",
+          "mode": 420
+        },
+        {
+          "path": "terminal-jobs.json",
+          "bytes": 45159,
+          "sha256": "538fba8faffd6be6fcea12c901c243c887b74b0e01e59e929cd1019797f2a216",
+          "mode": 420
+        },
+        {
+          "path": "terminal-releases.json",
+          "bytes": 61804,
+          "sha256": "b592a2d0af3a23b820b887cc0dbb9090e50314cdd4f6a865e1b9af87877bced4",
+          "mode": 420
+        },
+        {
+          "path": "terminal-run.json",
+          "bytes": 11985,
+          "sha256": "b34e2d8082e0e61a13554eb4e406906b5f5aa255e8c288638a1290fecd735274",
+          "mode": 420
+        },
+        {
+          "path": "terminal-source-summary.json",
+          "bytes": 2470,
+          "sha256": "ea774a113a8b38555275c770078de79a31c6e76ded1675a117d88f44449c3fbd",
+          "mode": 420
+        },
+        {
+          "path": "terminal-windows-py312-smoke.json",
+          "bytes": 10895,
+          "sha256": "1dbdd9679529a71b77a84813938ccf21d9b8fbdbbcad2371185fb10dcdac937b",
+          "mode": 420
+        },
+        {
+          "path": "terminal-windows-py312.zip",
+          "bytes": 3062,
+          "sha256": "3eec2913b6367c431893d759338e294fdbf128d0a82a041f53d82aee07b61e32",
+          "mode": 420
+        },
+        {
+          "path": "terminal-windows-py314-smoke.json",
+          "bytes": 10895,
+          "sha256": "a5363657d78a8384a2874e5b4887087f883acc967943e833549414962fd89852",
+          "mode": 420
+        },
+        {
+          "path": "terminal-windows-py314.zip",
+          "bytes": 3062,
+          "sha256": "2c53890ddd6efc486b6bfbf2737eb3f398e5a2e77fb971123745bd92501e8510",
+          "mode": 420
+        }
+      ],
+      "complete_CRC_bytes_modes_readback_verified": true
+    },
+    "housekeeping": {
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/ethos2c6018-current-root-20261029",
+      "remove_only_after_signed_complete_remote_parity": [
+        "terminal-artifacts.json",
+        "terminal-jobs.json",
+        "terminal-releases.json",
+        "terminal-run.json",
+        "terminal-source-summary.json",
+        "terminal-windows-py312-smoke.json",
+        "terminal-windows-py312.zip",
+        "terminal-windows-py314-smoke.json",
+        "terminal-windows-py314.zip"
+      ],
+      "preserve_source_bound_full_proof_zip_and_all_siblings": true
+    },
+    "whole_goal_complete": false,
+    "all_eight_acceptance_groups_retained": true
   }
 }
