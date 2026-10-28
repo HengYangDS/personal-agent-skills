@@ -57,9 +57,11 @@ modes/owners and exact prior cleanup match; native signature and notarization pa
 neither installs nor executes it. Brew now has Magpie0.1.1900, so no downgrade or parallel
 installation follows. App presence does not qualify GUI, Library-only safety or takeover.
 The [human-approved Raycast native cutover](capability-admission/raycast210-native-cutover-20261029.json)
-now installs official stable2.10.0.0 through Homebrew, which quits and reopens the existing
-App. All1730 installed objects, bytes, modes and literal links equal the official payload;
-signature, notarization, Brew/App versions and the reopened process image pass. The human
+installed official stable2.10.0.0 through Homebrew and reopened the existing App; that
+complete1730-object acceptance remains historical. The [current source readback](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
+now verifies already-installed2.10.1.0 against Homebrew stable and all1731 official objects:
+bytes, modes, literal links, signature, notarization and the exact mapped executable inode
+agree. No second install or restart occurred; the intervening upgrade actor is unproved. The human
 explicitly accepts that scanners identify only two App envelopes, not embedded dependencies.
 The complete official2.9.0.0 DMG remains bound to source rollback and affected-consumer
 acceptance. Native in-place downgrade, functional/MCP use and full-binary security remain

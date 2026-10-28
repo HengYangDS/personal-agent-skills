@@ -189,5 +189,78 @@
     "preserve_prior_DMG_source_parent_siblings_private_GUI_evidence_and_native_Homebrew_cache": true
   },
   "whole_goal_complete": false,
-  "all_eight_acceptance_groups_retained": true
+  "all_eight_acceptance_groups_retained": true,
+  "current_source_readback_20261029": {
+    "record_type": "Current already-installed stable source qualification; no second install or inferred cutover actor",
+    "observed_at_utc": "2026-10-28T18:41:59.429037+00:00",
+    "predecessor": {
+      "commit": "2bed3fd31ebe2bcb5ca89e92936fcbf5e8c60127",
+      "path": "provenance/capability-admission/raycast210-native-cutover-20261029.json",
+      "pointer": "/installation"
+    },
+    "first_current_installed_version": "2.10.1.0",
+    "Homebrew_current_stable_and_installed": "2.10.1.0",
+    "upgrade_from_2_10_0_actor_or_mechanism_unproved": true,
+    "original_native_fetch": {
+      "command": "HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALL_CLEANUP=1 HOMEBREW_NO_ANALYTICS=1 gtimeout --signal=TERM --kill-after=5s 180s brew fetch --cask raycast < /dev/null",
+      "exit": 0,
+      "official_source": "https://x.raycast-releases.com/download?platform=macos&architecture=arm64&version=2.10.1.0",
+      "sha256": "b634cf2b317f16672b781673495dd790b29530095129df5091bba6c3c7bdbbfd",
+      "actual_sha256_equal": true
+    },
+    "complete_source": {
+      "objects": 1731,
+      "all_bytes_modes_literal_links_and_root_modes_equal": true,
+      "signature_and_notarization_exits": [
+        0,
+        0,
+        0
+      ],
+      "mapped_current_pid": 91182,
+      "mapped_inode_equals_current_executable": true
+    },
+    "previous_complete_2_9_0_recovery_present_and_digest_equal": true,
+    "actual_downgrade_functional_MCP_and_embedded_security_not_qualified": true,
+    "installation_restart_UI_session_model_credential_or_permission_mutation": false,
+    "complete_public_custody": {
+      "path": "provenance/capability-admission/raycast2101-current-source-20261029.zip",
+      "bytes": 204171,
+      "sha256": "cac4b9f28a7ac3812160708102f303f09320ad4c5c4f8b0ac605f828752968a6",
+      "members": [
+        {
+          "path": "mount.plist",
+          "bytes": 970,
+          "sha256": "e21c1de1903c83f3db9856f11af4ff0d3e0e9db1f39343757d53f91ccd48f096",
+          "mode": 420
+        },
+        {
+          "path": "native-cask.json",
+          "bytes": 3262,
+          "sha256": "c3facebef2d78687a765940ceda6061c39a246750e7c2f915b36893e352e215c",
+          "mode": 420
+        },
+        {
+          "path": "full-official-installed-parity.json",
+          "bytes": 944501,
+          "sha256": "38f367b4325906a6bc5a7252358072fe0e2d86027042ed627f7726c83a378559",
+          "mode": 420
+        }
+      ],
+      "complete_readback_CRC_and_modes_pass": true
+    },
+    "housekeeping": {
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/raycast2101-readback-20261029",
+      "controlled_files": [
+        "mount.plist",
+        "native-cask.json",
+        "full-official-installed-parity.json"
+      ],
+      "controlled_empty_directory": "mounted",
+      "native_mount_device": "/dev/disk4s1",
+      "native_mount_ejected": true,
+      "cleanup_only_after_signed_remote_custody_readback": true,
+      "preserve_native_Homebrew_cache_prior_recovery_and_foreign_siblings": true
+    },
+    "whole_goal_complete": false
+  }
 }
