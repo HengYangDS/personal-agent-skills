@@ -14,22 +14,32 @@ consent, recovery and local/remote closeout remain independent requirements.
 
 ### Facts and evidence
 
-[The current signed ETHOS repair and hosted boundary](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json)
-now binds clean dev `bb242fd35214` and its installed runtime to signed repair `b41ecb49d`;
-the retention-selection-window Change is archived. Same-head Linux/macOS checks and the
-36 hosted checks pass. The complete native report nevertheless declares boundary `host`,
-`optional_host_readiness`, `satisfies_repository_proof=false` and no issued attestation.
-A green Job named repository proof does not establish the native repository-proof boundary.
-[The first exact-head Windows run now passes](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_CI_followup):
-all three original Python3.12/3.13/3.14 smoke receipts match the source HEAD/tree and retain
-their narrower unqualified lifecycle fields. The archived source still requires a second
-independent same-head pass before release; three matrix jobs are not two runs. The existing
-adopter task has received the exact terminal result. Alpha.18 has no returned public tag/release;
-alpha.17 is the latest returned release. Original ETHOS/source and adopter owners finish
-those distinct gates; Root does not mutate their source, jobs, releases or sessions.
-The bounded local watcher ended at its deadline, not the remote CI. Preserve complete
-current native originals and [the superseded failure](skill-stack-doctor/ethos-alpha18-hosted-root-20261029.json);
-do not repeat that obsolete source diagnosis or infer release from host readiness.
+[The earlier signed ETHOS repair and hosted boundary](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json)
+remain complete historical acceptance for `bb242fd` and its first Windows run, not the
+current source. [The current signed archive and native runtime](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#current_source_revision_20261029)
+now agree with GitHub dev at `2c6018b27c49` / tree `5ba938fcef40`: native status is clean
+`accepted_root`, with no required gaps and an installed runtime from that exact source.
+The original hosted report passes all36 checks and reports7,699 tests with zero errors or
+failures and three skips. Its native boundary remains `host` / `optional_host_readiness`,
+`satisfies_repository_proof=false`, with no issued attestation; a green repository-proof
+Job name does not change that boundary.
+
+The original Windows3.13 artifact matches the current HEAD/tree and passes its declared
+fresh installation and runtime lifecycle. Retained-state upgrade, interruption recovery,
+live-consumer safe uninstall and native Git loss remain explicitly unqualified.
+The exact current [CI run40744277353](https://github.com/HengYangDS/ethos/actions/runs/40744277353)
+is still live: Linux/macOS and Windows3.13 pass; Windows3.12/3.14 remain in progress.
+Both bounded local observers ended at their deadlines, not the remote run. No CI rerun,
+cancellation, source mutation or release was performed by Root.
+
+The retained selection-window follow-up says Windows twice on the landed head; the new
+retention-observes-consumers follow-up says archived-head proof once and a landed-head
+Windows pass before refreshing alpha.18. The existing source owner has received the exact
+authority question. Root neither discards the prior commitment nor invents a new gate.
+Alpha.17 remains the latest returned release; alpha.18 has no returned release. Original
+source and adopter owners finish the applicable exact-source gates. Preserve complete
+current originals and the superseded failed receipts; do not apply old green evidence to
+a new source or repeat obsolete source diagnosis and unchanged authentication.
 
 The [newly authorized original Cua CLI background trial](capability-admission/native-source-boundaries-20261029.json#cua_background_trial)
 returned AXPress success but did not reach the approved upload destination. A later read

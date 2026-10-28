@@ -498,5 +498,370 @@
       "preserve_full_prior_proof_zip_parent_and_all_siblings": true
     },
     "whole_goal_complete": false
+  },
+  "current_source_revision_20261029": {
+    "scope": "Current same-source installed/native status, hosted gates and original Windows3.13 evidence; not terminal full CI, source release contract, repository proof attestation or adopter completion",
+    "observed_at_utc": "2026-10-28T19:05:55.190304+00:00",
+    "predecessor": {
+      "commit": "0bec849b2dc5b5a4bb07050f4d10d547fc56e086",
+      "path": "provenance/skill-stack-doctor/ethos-bb242-hosted-root-20261029.json",
+      "pointer": "/terminal_CI_followup"
+    },
+    "source": {
+      "observed_at_utc": "2026-10-28T18:53:26.339955+00:00",
+      "head": "2c6018b27c491ea736600143f52f7bea8c9e96db",
+      "tree": "5ba938fcef40c0ed3b1d4d1f9e353b578b2c38a7",
+      "native_status_exit": 0,
+      "verdict": "pass",
+      "role": "accepted_root",
+      "clean": true,
+      "native_runtime_digest": "ab4cfee4ac5eac8048654257c3d011cb5e18e6867c850ad58ecb26d433374ae5",
+      "native_runtime_tree_equal_current_tree": true,
+      "remote_dev": "2c6018b27c491ea736600143f52f7bea8c9e96db",
+      "forge_verification": {
+        "verified": true,
+        "reason": "valid"
+      },
+      "exact_run": {
+        "id": 40744277353,
+        "status": "in_progress",
+        "conclusion": null,
+        "head_sha": "2c6018b27c491ea736600143f52f7bea8c9e96db",
+        "run_attempt": 1,
+        "html_url": "https://github.com/HengYangDS/ethos/actions/runs/40744277353",
+        "updated_at": "2026-10-28T18:21:18Z"
+      },
+      "source_mutation_CI_rerun_cancel_release_or_user_session_change_performed": false,
+      "archived_followup_conflict": "Previous retained workflow says Windows twice on landed head; new current Change says archived head proof once and landed-head Windows pass. Existing source owner asked to state the current applicable release contract; Root neither discards the old obligation nor invents a replacement."
+    },
+    "current_run": {
+      "id": 40744277353,
+      "html_url": "https://github.com/HengYangDS/ethos/actions/runs/40744277353",
+      "head_sha": "2c6018b27c491ea736600143f52f7bea8c9e96db",
+      "status": "in_progress",
+      "conclusion": null,
+      "run_attempt": 1,
+      "updated_at": "2026-10-28T18:55:53Z"
+    },
+    "current_jobs": [
+      {
+        "id": 123013788184,
+        "name": "quality gates",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 123013788598,
+        "name": "external link health",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 123013788732,
+        "name": "windows-latest / Python 3.12",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 123013788757,
+        "name": "ubuntu-latest / Python 3.13",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 123013788803,
+        "name": "ubuntu-latest / Python 3.14",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 123013788821,
+        "name": "ubuntu-latest / Python 3.12",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 123013788891,
+        "name": "macos-latest / Python 3.12",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 123013788932,
+        "name": "macos-latest / Python 3.13",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 123013788971,
+        "name": "macos-latest / Python 3.14",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 123013789007,
+        "name": "windows-latest / Python 3.13",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 123013789183,
+        "name": "windows-latest / Python 3.14",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 123013790323,
+        "name": "locked Linux ARM64 supply",
+        "status": "completed",
+        "conclusion": "skipped"
+      },
+      {
+        "id": 123013791554,
+        "name": "release runtime ${{ matrix.os }}",
+        "status": "completed",
+        "conclusion": "skipped"
+      },
+      {
+        "id": 123013792088,
+        "name": "release publication",
+        "status": "completed",
+        "conclusion": "skipped"
+      },
+      {
+        "id": 123032614771,
+        "name": "package artifacts",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 123032614800,
+        "name": "repository proof",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "new_hosted_scope": {
+      "official_artifact_id": 12843596034,
+      "official_artifact_sha256": "88ee80eedb2f905a5c8da7bca7fca6774e9300e843d90ea2783465d954e478f4",
+      "official_artifact_bytes": 56416602,
+      "members": 60107,
+      "complete_CRC_verified": true,
+      "gate_count": 36,
+      "all_checks_verdict_pass_and_exit_zero": true,
+      "exact_HEAD_index_worktree_and_runtime_source_tree_equal": true,
+      "boundary": "host",
+      "evidence_class": "optional_host_readiness",
+      "satisfies_repository_proof": false,
+      "proof_attestation_issued": false,
+      "tests": {
+        "errors": 0,
+        "failures": 0,
+        "skipped": 3,
+        "total": 7699
+      },
+      "coverage": {
+        "combined_percent": 95.09184785962603,
+        "covered": 46227,
+        "total": 48613
+      },
+      "original_report_digest_verified": true
+    },
+    "Windows313_original": {
+      "official_artifact_id": 12843401611,
+      "artifact_sha256": "15c902125db278d6d28a5dfb3e1bedcde38f399a3033432b20e181b4256ac747",
+      "artifact_CRC_verified": true,
+      "verdict": "pass",
+      "state": "passed",
+      "build_identity": {
+        "distribution_version": "0.2.0a18.dev0+g2c6018b27c491ea736600143f52f7bea8c9e96db.t5ba938fcef40c0ed3b1d4d1f9e353b578b2c38a7",
+        "product_version": "0.2.0-alpha.18",
+        "schema_version": 2,
+        "source_commit": "2c6018b27c491ea736600143f52f7bea8c9e96db",
+        "source_tree": "5ba938fcef40c0ed3b1d4d1f9e353b578b2c38a7"
+      },
+      "runtime_lifecycle_states": {
+        "development_dependencies": "passed",
+        "hook_activation": "passed",
+        "immutable_identity": "passed",
+        "lane_bootstrap": "passed",
+        "native_merge": "passed",
+        "relocation_repair": "passed",
+        "repository_activation": "passed",
+        "retirement_recovery": "passed",
+        "signature_repair": "passed"
+      },
+      "qualification": {
+        "cross_repository_activation": "passed",
+        "fresh_installation": "passed",
+        "interruption_recovery": "not_qualified",
+        "live_consumer_safe_uninstall": "not_qualified",
+        "retained_state_upgrade": "not_qualified"
+      },
+      "native_git_loss": "not_qualified",
+      "remote_publication_claimed": false,
+      "registry_publication_claimed": false
+    },
+    "full_same_head_CI_pass_count": 0,
+    "native_wait": {
+      "original_run_id": 40744277353,
+      "initial_observer_seconds": 180,
+      "initial_observer_exit": 124,
+      "later_observer_seconds": 300,
+      "later_observer_exit": 124,
+      "both_local_observers_terminal": true,
+      "remote_CI_authoritatively_still_in_progress": true,
+      "CI_restarted_rerun_cancelled_or_inferred_failed": false
+    },
+    "release": {
+      "latest_returned": "v0.2.0-alpha.17",
+      "alpha18_release_returned": false,
+      "source_followup_conflict_not_resolved_by_Root": true,
+      "authorized_handoff": {
+        "thread": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+        "title": "[专题] 规范驱动",
+        "marker": "skills-ethos-current2c6018-20261029",
+        "native_send_delivered": true,
+        "source_owner_answer_or_mutation_not_claimed": true
+      }
+    },
+    "complete_selected_original_custody": {
+      "path": "provenance/skill-stack-doctor/ethos2c6018-current-root-20261029.zip",
+      "bytes": 132388,
+      "sha256": "677dcdffc1d2a12fecb034256eaabd9e9cb557ce82f203f3122086f1e7db0428",
+      "members": [
+        {
+          "path": "current-artifacts.json",
+          "bytes": 6943,
+          "sha256": "f862b7b63aef75cf3def6b680cd65eb3be1fbe7ed4b3b5e6cb947aab50b0b452",
+          "mode": 420
+        },
+        {
+          "path": "current-jobs.json",
+          "bytes": 41204,
+          "sha256": "c3a8446affba8318b09bff632acb550b32c179c832268dae53aa972f52ab6cdb",
+          "mode": 420
+        },
+        {
+          "path": "current-run.json",
+          "bytes": 13311,
+          "sha256": "b53ac9ebd0e6748b43f7192ea01f635be0c28ffb23804e8ac72677d2667395c6",
+          "mode": 420
+        },
+        {
+          "path": "current-tasks.md",
+          "bytes": 1192,
+          "sha256": "e6f537f232fbb2f61065bd24c68c96bfa5f4549e9ab858f5ddafc538bfbe0dac",
+          "mode": 420
+        },
+        {
+          "path": "executed-proof.json",
+          "bytes": 1454238,
+          "sha256": "0d0d9eb5b373dace06a1ae620b9d3697556ca878522b7eff73dadfb7b649f67d",
+          "mode": 420
+        },
+        {
+          "path": "final-jobs.json",
+          "bytes": 44337,
+          "sha256": "042614206233a86661f29a0a868861b78888d6886932eb43bd54f78433f8f8fc",
+          "mode": 420
+        },
+        {
+          "path": "final-releases.json",
+          "bytes": 61804,
+          "sha256": "b592a2d0af3a23b820b887cc0dbb9090e50314cdd4f6a865e1b9af87877bced4",
+          "mode": 420
+        },
+        {
+          "path": "final-run.json",
+          "bytes": 11982,
+          "sha256": "35ed4c6a566a8867fbb046e57624a07d62eaa13ff0f293bf36cb596bc607f215",
+          "mode": 420
+        },
+        {
+          "path": "final-watch.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": 420
+        },
+        {
+          "path": "final-watch.stdout",
+          "bytes": 24084,
+          "sha256": "e5116f2c443e23c8994f33ee66c7167c3f036e17645b08324a012a52d32cc285",
+          "mode": 420
+        },
+        {
+          "path": "hosted-verification.json",
+          "bytes": 684,
+          "sha256": "850ceace8084363a99b8ca1056b8937ddc32c116289160b6ca1b3ce27ae669cc",
+          "mode": 420
+        },
+        {
+          "path": "native-status.json",
+          "bytes": 10592,
+          "sha256": "50ea00e5f66c85d673cfebfc8446919ae6eb1fb5381b1da64157e612806c39e7",
+          "mode": 420
+        },
+        {
+          "path": "previous-tasks.md",
+          "bytes": 1569,
+          "sha256": "3a45bdd32d82f76b505a41409bb34d4f2012d8dc2a24d8a99438cc84ddf982f2",
+          "mode": 420
+        },
+        {
+          "path": "source.json",
+          "bytes": 1248,
+          "sha256": "cc150729245117128bb9cd395270551b3fafa7b1217df8bdfd398d4ac061498e",
+          "mode": 420
+        },
+        {
+          "path": "windows-py313-smoke.json",
+          "bytes": 10895,
+          "sha256": "002fd7abd969ec2ea4d0a2b115e8d1fea6988a989fc08ef380215e3defd5635a",
+          "mode": 420
+        },
+        {
+          "path": "windows-py313.zip",
+          "bytes": 3063,
+          "sha256": "15c902125db278d6d28a5dfb3e1bedcde38f399a3033432b20e181b4256ac747",
+          "mode": 420
+        }
+      ],
+      "complete_CRC_bytes_modes_readback_verified": true
+    },
+    "retained_full_original_custody": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/ethos2c6018-current-root-20261029/ethos-proof-receipt.zip",
+      "bytes": 56416602,
+      "sha256": "88ee80eedb2f905a5c8da7bca7fca6774e9300e843d90ea2783465d954e478f4",
+      "current_consumer": "Exact2c6018 source/release/adopter and native proof-boundary acceptance",
+      "review_date": "2026-10-30",
+      "release_condition": "Retain until exact-source release/adopter acceptance or verified complete original CI custody releases this independent full copy; previous unique and failed evidence remains preserved"
+    },
+    "housekeeping": {
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/ethos2c6018-current-root-20261029",
+      "remove_only_after_signed_complete_remote_parity": [
+        "current-artifacts.json",
+        "current-jobs.json",
+        "current-run.json",
+        "current-tasks.md",
+        "executed-proof.json",
+        "final-jobs.json",
+        "final-releases.json",
+        "final-run.json",
+        "final-watch.stderr",
+        "final-watch.stdout",
+        "hosted-verification.json",
+        "native-status.json",
+        "previous-tasks.md",
+        "source.json",
+        "windows-py313-smoke.json",
+        "windows-py313.zip"
+      ],
+      "preserve_full_proof_zip_and_parent_siblings": true,
+      "no_full60107_member_extraction": true,
+      "no_ETHOS_lane_index_ref_service_or_user_session_mutation": true
+    },
+    "whole_goal_complete": false,
+    "all_eight_acceptance_groups_retained": true
   }
 }
