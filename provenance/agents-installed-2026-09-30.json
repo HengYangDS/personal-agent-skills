@@ -54186,7 +54186,8 @@
         "tests_failed": 0,
         "publisher_sources_excluded": true,
         "inputs": "Original deno.jsonc explicit fix/check/test contract; unchanged test/config and publisher bytes."
-      }
+      },
+      "stage_holder_boundary": "First lsof sees only its own recorded gtimeout51848/lsof51849 redirected logs; both processes ended. Fresh unredirected lsof reports no holders. Old output has no holders. No process/session was killed."
     },
     "post_seal_complete_originals": {
       "render-preimage.stderr": {
@@ -54260,6 +54261,30 @@
         "sha256": "e9a9f61213823832ba1111016e47ff5e6cb687ef66ef07db5ac869828cf44701",
         "mode": "0644",
         "text": "Task test deno test --allow-run=gtimeout,ps --allow-read=build,deno.jsonc --allow-write=build tests/markdown-spacing_test.ts\n"
+      },
+      "holders-stage.stdout": {
+        "bytes": 729,
+        "sha256": "84bc3cf1491cca432f86bba92adb6bfb0768820a1a01f93de87a315fa22a7ce0",
+        "mode": "0644",
+        "text": "COMMAND    PID  USER   FD   TYPE DEVICE SIZE/OFF       NODE NAME\ngtimeout 51848 yheng    1w   REG   1,14        0 4146776402 /Users/yheng/projects/personal-agent-skills/build/evidence/skills-reference-20261029/holders-stage.stdout\ngtimeout 51848 yheng    2w   REG   1,14        0 4146776403 /Users/yheng/projects/personal-agent-skills/build/evidence/skills-reference-20261029/holders-stage.stderr\nlsof     51849 yheng    1w   REG   1,14        0 4146776402 /Users/yheng/projects/personal-agent-skills/build/evidence/skills-reference-20261029/holders-stage.stdout\nlsof     51849 yheng    2w   REG   1,14        0 4146776403 /Users/yheng/projects/personal-agent-skills/build/evidence/skills-reference-20261029/holders-stage.stderr\n"
+      },
+      "holders-stage.stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0644",
+        "text": ""
+      },
+      "holders-old-output.stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0644",
+        "text": ""
+      },
+      "holders-old-output.stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0644",
+        "text": ""
       }
     },
     "preservation": {
@@ -54275,9 +54300,88 @@
       "old_output_release": "Only the two full-byte archive-equal files and empty directory, after no-holder checks and accepted successor publication; retain original20261024 archive.",
       "current_outputs": "Keep both current HTML/PDF until accepted replacement or explicit human release."
     },
-    "next_action": "Finish this exact signed publication and cleanup, then remaining native consumer/source/MCP/ETHOS/MEMORY/maintenance outcomes at the preserved eight actions.",
+    "next_action": "This reference source/archive publication, full remote readback and exact cleanup are complete. Keep the two current deliverables; finish only remaining original source/consumer/MCP/ETHOS/MEMORY/maintenance obligations at the eight unchanged actions, on relevant native evidence or direct approval.",
     "eight_outcomes_preserved": true,
     "whole_goal_complete": false,
-    "review_date": "2026-10-29 on a materially changed source, original-consumer result or direct approval."
+    "review_date": "2026-10-29 on a materially changed source, original-consumer result or direct approval.",
+    "publication_acceptance": {
+      "at_utc": "2026-10-28T20:51:55.845330+00:00",
+      "HEAD": "ee8e4e1171b83ba879dc9bffd2ed3cf59cf1c0fe",
+      "remote_main_equal": true,
+      "forge_signature_verified": true,
+      "signature_reason": "valid",
+      "full_tree_nontruncated_equal": true,
+      "tree_entries": 6859,
+      "affected_blobs": [
+        {
+          "path": "README.md",
+          "git_mode": "100644",
+          "git_blob": "0520c165202eb7cc0bfbb157acf170cd95c5a054",
+          "bytes": 26583,
+          "sha256": "975df84578358161a45a2487d46ccffa53f5cddd7bc98353f344295d6115da3f",
+          "complete_remote_Git_disk_equal": true
+        },
+        {
+          "path": "provenance/agents-installed-2026-09-30.md",
+          "git_mode": "100644",
+          "git_blob": "ae912663f44cf82a1e3871362f905dd93a0ce9b0",
+          "bytes": 339088,
+          "sha256": "ab284e11dec318459c2f62f331b799c896c9f01a511cbaf64e2dd8eabf77b5dc",
+          "complete_remote_Git_disk_equal": true
+        },
+        {
+          "path": "provenance/agents-installed-2026-09-30.json",
+          "git_mode": "100644",
+          "git_blob": "0d66e53bdb72705e030c9a40d2bc4de6abb352b4",
+          "bytes": 3355101,
+          "sha256": "7f4426dc17bfc587bc0c45dd885b32f313529d3e54c628234f357db5c4233ce0",
+          "complete_remote_Git_disk_equal": true
+        },
+        {
+          "path": "provenance/restore-file-modes.json",
+          "git_mode": "100644",
+          "git_blob": "c8c1c3651d8b2858e2fa1a330867e74ef490ee98",
+          "bytes": 46465,
+          "sha256": "d9264a8b8adcc560bc55229b1db0fc733666009e50099ac7cf1aa5b3ded01c5e",
+          "complete_remote_Git_disk_equal": true
+        },
+        {
+          "path": "provenance/skill-stack-doctor/skills-reference-current-20261029.zip",
+          "git_mode": "100644",
+          "git_blob": "f62054dcbe3f90665ffd61df47067bc66c8fa3a5",
+          "bytes": 7761908,
+          "sha256": "acda2b9d7ecd00e8f218be9fc33e0357d6fde7a85e1411577f89afc0bf91f33f",
+          "complete_remote_Git_disk_equal": true
+        }
+      ],
+      "native_authenticated_API": "Original gh api;GH_PROMPT_DISABLED=1,closed stdin,30s caller deadlines; no login/scopes/credential changes."
+    },
+    "closeout_preview": {
+      "planned_at_utc": "2026-10-28T20:53:25.648259+00:00",
+      "roots": [
+        "/Users/yheng/projects/personal-agent-skills/build/evidence/skills-reference-20261029",
+        "/Users/yheng/projects/personal-agent-skills/build/artifacts/skills-usage-reference-20261024"
+      ],
+      "exact_files": 220,
+      "old_output_files": 2,
+      "bytes": 39891728,
+      "plan_sha256": "f24a3e21866f08c048d0b6ad87e39deaa090f70a3ce31780f11ad41d4ac0f364",
+      "full_predecessor_custody_and_no_follow_manifest": true
+    },
+    "closeout_acceptance": {
+      "at_utc": "2026-10-28T20:54:31.890096+00:00",
+      "published_reference_commit": "ee8e4e1171b83ba879dc9bffd2ed3cf59cf1c0fe",
+      "retired_exact_files": 220,
+      "retired_bytes": 39891728,
+      "retired_roots": [
+        "/Users/yheng/projects/personal-agent-skills/build/evidence/skills-reference-20261029",
+        "/Users/yheng/projects/personal-agent-skills/build/artifacts/skills-usage-reference-20261024"
+      ],
+      "no_follow_inodes_bytes_modes_and_ownership_verified_before_each_unlink": true,
+      "all220_paths_and_both_roots_absent": true,
+      "temporary_plan_absent": true,
+      "current_HTML_PDF_old_archive_and_OMX_TGZ_preserved": true,
+      "no_foreign_or_native_session_changes": true
+    }
   }
 }
