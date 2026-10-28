@@ -24,6 +24,15 @@ The separate read-only Claude menu check sent no input and ended its session: an
 in-window Customize control was visible, but a native menu path remains unproved.
 Humanizer remains not uploaded; the separate foreground question is unanswered.
 
+[The exact published temporary-source closeout](skill-stack-doctor/omx-native-cache-only-20261028.json#current02139_original_source_qualification_20261029)
+removes only the seven inode/mode/byte-qualified originals after live remote main
+matched signed commit `3c01c6e` and complete published ZIP parity passed. Their exact
+paths are absent; the stage retains only the full source-bound OMX TGZ. Current
+Raycast App and Homebrew both remain `2.10.1.0`, so no repeat upgrade or restart follows.
+Agent Reach's native selected-source check, installed UV metadata and latest official
+stable release agree at `1.6.0`; no update or channel/browser operation was performed.
+All eight outcomes and their warm-consumer, recovery and security limits remain open.
+
 [The completed source-record closeout and bounded maintenance](capability-admission/native-source-boundaries-20261029.json#continued_bounded_maintenance_20261029)
 verify signed commit `742fbc4` and all four complete remote blobs/modes. Nine temporary
 CI originals are absent; the full source-bound proof archive remains preserved.

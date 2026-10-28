@@ -265,6 +265,52 @@
       },
       "old_caches_dependencies_user_state_and_unknown_resources_not_cleanup_targets": true
     },
+    "exact_published_temporary_retirement_20261029": {
+      "observed_at_utc": "2026-10-28T20:14:27Z",
+      "published_original_custody": {
+        "commit": "3c01c6ed4ab7a12c2f0b23779f77721b8e5ba89a",
+        "path": "provenance/skill-stack-doctor/omx-native-cache-only-20261028.json",
+        "json_pointer": "/current02139_original_source_qualification_20261029/complete_public_original_custody",
+        "live_remote_main_matched_before_cleanup": true
+      },
+      "dry_run": "All seven no-follow regular files matched their recorded inodes, modes, lengths and hashes and the complete published ZIP members; archive bytes matched the signed Git blob and CRC verification passed. The stage contained exactly those seven originals and the retained TGZ.",
+      "removed_exact_manifest_files": 7,
+      "post_cleanup": "All seven exact paths are absent. The stage contains only oh-my-codex-0.21.39.tgz; its complete length and SHA-256 still match the recorded retained original. Git remained clean immediately after cleanup.",
+      "retained_consumer_and_exit_condition": "/current02139_original_source_qualification_20261029/housekeeping/preserve_full_original_package",
+      "selected_native_maintenance": {
+        "Raycast_App_and_Homebrew_version": "2.10.1.0",
+        "Raycast_repeat_install_or_restart": false,
+        "Agent_Reach_native_check": {
+          "deadline_seconds": 18,
+          "force": true,
+          "stdout": "[{\"skill_id\":\"c4fb3761-6157-4e42-b60c-5ef63c79d157\",\"name\":\"agent-reach\",\"source_type\":\"git\",\"update_status\":\"up_to_date\",\"last_check_error\":null,\"skipped\":false}]\n"
+        },
+        "Agent_Reach_primary_release": {
+          "repository": "Panniantong/Agent-Reach",
+          "release_id": 421526768,
+          "tag": "v1.6.0",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-10-23T06:45:50Z",
+          "url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.0"
+        },
+        "Agent_Reach_actual_installed_metadata": {
+          "native_command": "uv pip show --python '/Users/yheng/Library/Application Support/uv/tools/agent-reach/bin/python3' agent-reach",
+          "stdout": "Name: agent-reach\nVersion: 1.6.0\nLocation: /Users/yheng/Library/Application Support/uv/tools/agent-reach/lib/python3.14/site-packages\nRequires: loguru, pyyaml, requests, yt-dlp\nRequired-by:\n",
+          "runtime_and_project_constraints_unchanged": true
+        },
+        "native_caller_correction": "Agent Reach does not support --version: its original JSON returned ok=false / BAD_INPUT despite the process exit being zero. The original help confirmed the command contract; actual installed version was read through original UV metadata, not an invented flag or a retried update.",
+        "remaining_limits": "Selected source/version checks do not prove all Skills current, every native channel usable, warm consumer refresh, functional/MCP recovery or full embedded-dependency security. No install, update, browser, foreground, account or credential operation occurred."
+      },
+      "validation": {
+        "original_fmt_and_check": "PASS on the five declared owned inputs; publisher sources excluded and formatter output unchanged",
+        "original_native_regression": "deno task test: 20 passed / 0 failed (11s), within its 45-second caller deadline",
+        "focused_preservation": "PASS: removing only this forward increment reconstructs the complete predecessor JSON; the companion JSON and all eight next_actions remain unchanged",
+        "diff_check": "PASS"
+      },
+      "whole_goal_complete": false,
+      "all_eight_acceptance_groups_retained": true
+    },
     "execution_checkpoint": {
       "previous_turn": "Progress: signed complete remote CI-source custody and exact disposable cleanup",
       "this_batch": "Progress: 3,812 complete current installed publisher files and 30 complete current cache publisher files match original 0.21.39 package; original native 24-skill mirror/metadata check passes",
