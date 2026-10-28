@@ -81,11 +81,24 @@
   ],
   "evidence": {
     "archive": "provenance/diagram-design/native-primary-refresh-20261028.zip",
-    "sha256": "8bfccb485567676b8ead2eed2b8e6425f43f1b72f5da170f9ceccc478fbba5c3",
-    "bytes": 21483913,
+    "sha256": "6bd477a96ea1660159f955712aded2e1ff1bdb88f26a68bf37bbbc60f4cacccd",
+    "bytes": 21484306,
     "original_codeload_archive_sha256": "e70b0ea37928040cddfcd30ef9f1d63b90c4dbf042cfeb7be66b94ab62cb6873"
   },
-  "production_acceptance": "Pending signed source publication, original same-ID update and complete exact selected-consumer filesystem readback.",
+  "production_acceptance": "Original same-ID update returned refreshed=true after signed source publication; all292 files pass complete byte/mode reads through the physical central library and the three unchanged Claude Code/Codex/Hermes links. Warm-session discovery, invocation and lifecycle are not inferred.",
+  "native_cutover_20261028": {
+    "published_source_commit": "bc76005c283642ba06183e80d395f57f3412fda8",
+    "source_remote_main_readback_equal": true,
+    "preimage_library_commit": "315c1636502adaa894523a6bba990b3f5cebc440",
+    "signed_library_commit": "836f9df72818e9632f8dd81925231a24b3eb6dd9",
+    "original_manager_update": "refreshed=true, error=null",
+    "complete_source292_and_preimage289_manifest_checks": true,
+    "complete_central_and_three_selected_link_reads": true,
+    "native_full_SKILL_md_equal": true,
+    "same_id_source_tags_presets_selections_and_literal_links": true,
+    "removed_production_files": [],
+    "archive_correction": "The earlier signed receipt retained an obsolete ZIP digest/size. The existing unchanged five-member archive passes CRC; all original members remain complete, including the identical official TAR digest and complete292/289 manifests. This forward correction preserves the full predecessor at bc76005c283642ba06183e80d395f57f3412fda8."
+  },
   "unproved": [
     "Original warm consumer changed-body discovery, actual invocation, useful task, withdrawal/refusal/restoration and natural triggering remain with existing sole consumer owners."
   ],

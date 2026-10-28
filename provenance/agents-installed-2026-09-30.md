@@ -41,11 +41,24 @@ then passes the original Manager export and native mode-exact ZIP checks with fu
 and license. The redundant export directory is removed after complete archive parity;
 accepted and failed packaging evidence retain their named consumers and release conditions.
 The earlier Customize/Skills read shows ten built-ins and no personal Skills. The human
-has confirmed the exact Humanizer upload; original background navigation has not opened
-the upload surface, and one bounded foreground request is pending. Installation, complete
+confirmed the exact Humanizer upload and one two-minute foreground window. That attempt
+reached the upload page but did not select or upload the ZIP: the standalone driver could
+not resolve the native file panel. The alternative original App reader then read and
+cancelled that exact panel and verified the original AIGW chat was restored. The foreground
+limit was exceeded; no new window is inferred from that approval. The complete14-file ZIP
+still matches the current central package. Installation, complete
 native reading, useful task, same-consumer withdrawal/refusal/restoration and actual
 account synchronization remain unproved.
 No publisher file, Manager ID/selection, model, credential or existing conversation changes.
+
+[The complete diagram-design update](diagram-design/native-primary-refresh-20261028.json)
+now passes original same-ID production update after signed source publication. All 292
+files, including both parent notices, read back byte/mode-identical through the physical
+library and its unchanged Claude Code, Codex and Hermes links. The native full entry,
+ID, source binding, tags, presets and three selections are preserved. The earlier receipt's
+obsolete ZIP digest/size is corrected against the unchanged complete five-member archive;
+the signed predecessor retains its original values. Warm-session discovery, invocation,
+useful-task selection and same-session withdrawal/refusal/restoration remain unproved.
 
 [Complete Canvas preparation and intentional projection boundaries](skill-stack-doctor/claude-common-capabilities-20261028.json#native_canvas_preparation_and_intentional_projection_boundary_20261028)
 qualify all 83 Canvas Design files against the fixed Anthropic Git blobs and modes.
