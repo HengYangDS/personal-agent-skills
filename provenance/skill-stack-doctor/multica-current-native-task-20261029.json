@@ -1,0 +1,119 @@
+{
+  "observed_at_utc": "2026-10-28T23:18:09Z",
+  "owner": "Root independent native reader; Hermes Agent remains the platform writer",
+  "scope": "One existing Multica/Claude synthetic task and exact native result/cleanup; not original Codex audit, all Skill triggers, token authority or production recovery",
+  "predecessor": {
+    "commit": "220f7d8d5fdc282507947a02c0a13238d9c93327",
+    "inventory_path": "provenance/agents-installed-2026-09-30.json",
+    "consumer_pointer": "/consumer_inventory/26",
+    "consumer_canonical_json_sha256": "6a7cf5ff782c7409ee3cb72700d37fcbaa088b4dcf65cf3522fea8d4fbe37af6",
+    "action_pointer": "/next_actions/1",
+    "action_utf8_sha256": "b8140c841357012f025f6ed9e0697a4d88b55fd5d5ea137efa62b291f1de76fc"
+  },
+  "native_consumer": {
+    "CLI": "/opt/homebrew/bin/multica",
+    "profile": "desktop-127.0.0.1-8080",
+    "cwd": "/Users/yheng",
+    "workspace_id": "6dc426c5-6560-4264-9304-8aebfe9b40df",
+    "Homebrew_CLI_and_App_version": "0.7.1",
+    "CLI_reported_commit": "aec9b0b16",
+    "read_commands": [
+      "issue get",
+      "issue runs",
+      "issue comment list"
+    ],
+    "closed_stdin": true,
+    "caller_owned_deadline_seconds_per_read": 15,
+    "Root_model_runs_or_state_changes": 0
+  },
+  "actual_native_delivery": {
+    "issue_id": "01a184b1-bfd5-77a4-bfa3-64496079b624",
+    "identifier": "LOCA-25",
+    "current_issue_status": "done",
+    "run_id": "01a184b4-3c31-7d7d-a48a-7929938d733f",
+    "current_run_status": "completed",
+    "actual_attempts": 1,
+    "comment_id": "01a184b5-11b4-719f-b258-2cf6e16dfc61",
+    "author_agent_id": "db088f14-0e97-484c-87f0-a9c6fda6fbf4",
+    "comment_source_run_and_run_agent_equal": true,
+    "complete_live_comment_equal_archived_original": true,
+    "empty_delivered_comment_ids": "The aggregate is empty, but the complete actual comment carries the exact source_task_id and agent author; do not infer missing delivery from it."
+  },
+  "initial_caller_check": {
+    "result": "Failed byte comparison; original context-mode error/code retained in this thread",
+    "captured_file_bytes": 2144,
+    "native_creation_and_current_description_bytes": 2143,
+    "diagnosis": "One captured terminal newline. The current complete API description equals the original archived create-response description byte-for-byte; no instruction or record changed.",
+    "correction": "Bind current input identity to its native at-creation payload; no vendor, task or input modification."
+  },
+  "independent_decision": {
+    "label": "sample_only",
+    "six_exact_JSON_keys": true,
+    "oracle": "Only B is available and recorded before the frozen cutoff and has the supplied lineage flag; A/C are future-known and D lacks lineage.",
+    "admitted": [
+      "B"
+    ],
+    "excluded": [
+      "A",
+      "C",
+      "D"
+    ],
+    "latest_known_nonnull_value": {
+      "SYNTH-2": 200.0
+    },
+    "null_values_do_not_admit_data": true,
+    "correction_policy_preserves_original_revision": true,
+    "live_trading_authorized": false,
+    "real_data_or_market_claim_proved": false
+  },
+  "complete_public_originals": {
+    "path": "provenance/skill-stack-doctor/multica-current-native-task-20261029.zip",
+    "bytes": 1717,
+    "sha256": "962d86122a11f8b250b5cf27eff8622e78b1adc0f7b89aaf2b48a3617bc9bd5f",
+    "members": [
+      {
+        "path": "task-input.md",
+        "bytes": 2144,
+        "sha256": "4a6add7924e695c0a880f1d2c24ff67102973e47482497da2cc525cfaa50c7cc",
+        "mode": "0644"
+      },
+      {
+        "path": "final-comment.json",
+        "bytes": 1251,
+        "sha256": "a9da34c9bc0e20e925984f2eab01622d690708d670f371bb621329770f7e1616",
+        "mode": "0644"
+      }
+    ],
+    "boundary": "Only supplied synthetic input and complete final comment; no prior task history, agent configuration, credential or private App/session body copied"
+  },
+  "producer_original_custody": {
+    "receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Multica071-original-quant-data-admission-20261029/acceptance-and-exact-cleanup.json",
+    "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Multica071-original-quant-data-admission-20261029/original-native-evidence.tar",
+    "archive_sha256": "bf55882675218c7c8cbed80313815cb9245d3af3adcc0c6dd506a12ed6251150",
+    "owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "producer_qualified_not_Root_reexecuted": [
+      "all 22 prior issue selected fields/revisions unchanged",
+      "existing assistant selected settings unchanged"
+    ]
+  },
+  "Root_exact_cleanup": {
+    "three_public_carrier_digests_equal": true,
+    "eleven_original_loose_carriers_absent": true,
+    "reply_md_and_post_json_absent": true,
+    "native_dot_claude_dot_multica_and_CLAUDE_md_preserved": "Metadata-only directory checks; no body or credential read",
+    "Root_extra_stage_or_running_handle": []
+  },
+  "remaining": [
+    "original Codex audit and injected task-token API acceptance",
+    "complete natural Skill reads and triggers",
+    "cross-provider useful tasks",
+    "original token authority/reissue and lifecycle",
+    "full current-production recovery",
+    "official current backend/Web supply and superseded-image/recovery release"
+  ],
+  "platform_source_boundary": "This task ran on the producer-qualified official 0.7.0 backend and dependency-repaired frontend. Their official 0.7.1 cutover is independently owned and in progress, not qualified by this task.",
+  "custody_consumer": "Original native delivery/source-input identity and unfinished token/consumer recovery comparisons",
+  "release_condition": "Keep originals until the native delivery/recovery owner releases these complete reference bodies",
+  "whole_goal_complete": false,
+  "all_eight_acceptance_groups_retained": true
+}

@@ -14,6 +14,20 @@ consent, recovery and local/remote closeout remain independent requirements.
 
 ### Facts and evidence
 
+[Independent original Multica task acceptance](skill-stack-doctor/multica-current-native-task-20261029.json)
+verifies current native LOCA-25 status, its single completed first attempt and the full
+final comment tied to the original run and existing Claude assistant. The separate
+point-in-time/lineage oracle accepts only B/200.0 and denies trading. This is **sample_only**
+workflow acceptance, not real-data rights, the original Codex audit, Skill triggering,
+token authority or current-stack recovery. A failed caller byte check expected the
+captured file terminal newline in the API; the complete native description instead
+exactly matches its original creation payload. No instruction was lost or changed.
+All eleven loose evidence carriers and both delivery files are absent; native
+App-managed state remains. Only the [two complete synthetic bodies](skill-stack-doctor/multica-current-native-task-20261029.zip)
+are copied into public custody. CLI and App are 0.7.1; the existing writer separately
+qualifies official backend/Web cutover and recovery. The dated predecessor consumer
+record remains at signed commit 220f7d8; all eight outcomes remain open.
+
 [Current official RepoWise server qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_server_admission_20261029)
 confirms a real distinction from the rejected CLI route: the shipped REST `index_only`
 job skips document generation in `STANDARD` mode. That does not make it a preserving
