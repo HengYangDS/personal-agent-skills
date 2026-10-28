@@ -14,6 +14,18 @@ consent, recovery and local/remote closeout remain independent requirements.
 
 ### Facts and evidence
 
+[Current Root RepoWise route and source identity](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_root_route_and_file_identity_20261029)
+qualifies one distinct native context call, operationally correlated with original MCPorter
+0.16.1 and the labelled RepoWise 0.59.0 container. The repository and Wiki mounts are
+read-only; the native omission store remains writable. Only one daemon connection changes,
+while the daemon itself and other connections remain unchanged. The exact indexed, current-Git
+and working-file bytes of `hermes_constants.py` agree. Global index lag does not establish
+a false-fresh defect for this unchanged file. This does not qualify whole-reference reading,
+the exact 85-page refresh, causal registration recovery or connected revocation/restoration.
+Complete public originals remain source-bound; the native on-demand container is active
+managed state, not disposable residue. Action 3 reflects this acceptance; the other seven
+actions and all inherited outcomes remain open.
+
 [Independent current-file RepoWise qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json)
 reads the original ten-file live-health task completely and verifies every current source against Git.
 Both added files have true absent predecessors. All 18,157 selected paths belong to the current
