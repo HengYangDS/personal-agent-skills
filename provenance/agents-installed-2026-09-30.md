@@ -14,12 +14,19 @@ consent, recovery and local/remote closeout remain independent requirements.
 
 ### Facts and evidence
 
-[The current hosted release boundary](skill-stack-doctor/ethos-alpha18-hosted-root-20261029.json)
-binds ETHOS dev `a6ad56b67df3` to its failed Windows installed-wheel conformance.
-Local runtime/source agreement does not qualify release: alpha.18 has no public tag,
-and the latest returned release is alpha.17. The existing ETHOS writer must diagnose
-the exact manifest rejection and qualify the repair before dependent adopter upgrades.
-Complete failed originals are preserved; no ETHOS source edit, CI retry or release ran here.
+[The current signed ETHOS repair and hosted boundary](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json)
+now binds clean dev `bb242fd35214` and its installed runtime to signed repair `b41ecb49d`;
+the retention-selection-window Change is archived. Same-head Linux/macOS checks and the
+36 hosted checks pass. The complete native report nevertheless declares boundary `host`,
+`optional_host_readiness`, `satisfies_repository_proof=false` and no issued attestation.
+A green Job named repository proof does not establish the native repository-proof boundary.
+The exact current Windows run is live and the archived source requires it to pass twice on
+the same landed head before release. Alpha.18 still has no returned public tag/release;
+alpha.17 is the latest returned release. Original ETHOS/source and adopter owners finish
+those distinct gates; Root does not mutate their source, jobs, releases or sessions.
+The bounded local watcher ended at its deadline, not the remote CI. Preserve complete
+current native originals and [the superseded failure](skill-stack-doctor/ethos-alpha18-hosted-root-20261029.json);
+do not repeat that obsolete source diagnosis or infer release from host readiness.
 
 The [newly authorized original Cua CLI background trial](capability-admission/native-source-boundaries-20261029.json#cua_background_trial)
 returned AXPress success but did not reach the approved upload destination. A later read

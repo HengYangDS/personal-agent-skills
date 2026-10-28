@@ -1,0 +1,305 @@
+{
+  "scope": "Current signed ETHOS source/archive, exact HEAD-bound hosted checks and live Windows wait; not repository proof attestation, release, adopter upgrade or full-goal acceptance",
+  "observed_at_utc": "2026-10-28T17:52:18.072261+00:00",
+  "predecessor": {
+    "commit": "9126bd89d0679a8c1de2fa30bc32f4689b2ff2b0",
+    "path": "provenance/agents-installed-2026-09-30.json",
+    "full_action_pointer": "/next_actions/4",
+    "prior_failed_originals": "provenance/skill-stack-doctor/ethos-alpha18-hosted-root-20261029.json"
+  },
+  "source": {
+    "root": "/Users/yheng/projects/ethos",
+    "head": "bb242fd35214f2b029f8d742801d98805baaed99",
+    "tree": "ec7cd9d2118963b7cf9ce10d156685004e27b306",
+    "repair_commit": "b41ecb49dab836f237cece233bc0bb92d9a9d8c3",
+    "repair_signature": "G",
+    "native_status": "pass; accepted_root; clean; current installed runtime equals exact HEAD/tree",
+    "runtime_product_version": "0.2.0-alpha.18",
+    "runtime_digest": "078ba4b0cc1a004c8bb20e83dcee133553eb9e8bbdd44a9fc18141421e521be0",
+    "GitHub_dev": "bb242fd35214f2b029f8d742801d98805baaed99",
+    "GitHub_main": "ebe90676a7922844bb8ccdc277385336a6e6f593",
+    "alpha18_tag_returned": false,
+    "archived_change": "openspec/changes/archive/2026-10-28-retention-selection-window",
+    "archive_tasks_all_four_implementation_boxes_checked": true,
+    "archive_follow_up": "Hosted Windows host conformance passes twice on the landed head before a release Change refreshes0.2.0-alpha.18; not yet qualified"
+  },
+  "current_CI": {
+    "id": 40733383259,
+    "URL": "https://github.com/HengYangDS/ethos/actions/runs/40733383259",
+    "head_sha": "bb242fd35214f2b029f8d742801d98805baaed99",
+    "status": "in_progress",
+    "conclusion": null,
+    "run_attempt": 1,
+    "jobs": [
+      {
+        "id": 122975362141,
+        "name": "quality gates",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-10-28T17:12:00Z",
+        "completed_at": "2026-10-28T17:44:48Z",
+        "current_steps": []
+      },
+      {
+        "id": 122975362719,
+        "name": "macos-latest / Python 3.14",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-10-28T17:22:01Z",
+        "completed_at": "2026-10-28T17:38:01Z",
+        "current_steps": []
+      },
+      {
+        "id": 122975362758,
+        "name": "ubuntu-latest / Python 3.14",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-10-28T17:11:59Z",
+        "completed_at": "2026-10-28T17:24:23Z",
+        "current_steps": []
+      },
+      {
+        "id": 122975362762,
+        "name": "ubuntu-latest / Python 3.13",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-10-28T17:11:58Z",
+        "completed_at": "2026-10-28T17:25:26Z",
+        "current_steps": []
+      },
+      {
+        "id": 122975362781,
+        "name": "macos-latest / Python 3.13",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-10-28T17:22:01Z",
+        "completed_at": "2026-10-28T17:37:49Z",
+        "current_steps": []
+      },
+      {
+        "id": 122975362784,
+        "name": "external link health",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-10-28T17:11:59Z",
+        "completed_at": "2026-10-28T17:13:03Z",
+        "current_steps": []
+      },
+      {
+        "id": 122975362804,
+        "name": "ubuntu-latest / Python 3.12",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-10-28T17:12:00Z",
+        "completed_at": "2026-10-28T17:24:56Z",
+        "current_steps": []
+      },
+      {
+        "id": 122975362845,
+        "name": "windows-latest / Python 3.13",
+        "status": "in_progress",
+        "conclusion": null,
+        "started_at": "2026-10-28T17:11:59Z",
+        "completed_at": null,
+        "current_steps": [
+          {
+            "number": 9,
+            "name": "Execute wheel conformance",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
+      },
+      {
+        "id": 122975362860,
+        "name": "windows-latest / Python 3.12",
+        "status": "in_progress",
+        "conclusion": null,
+        "started_at": "2026-10-28T17:11:59Z",
+        "completed_at": null,
+        "current_steps": [
+          {
+            "number": 9,
+            "name": "Execute wheel conformance",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
+      },
+      {
+        "id": 122975362987,
+        "name": "macos-latest / Python 3.12",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-10-28T17:12:00Z",
+        "completed_at": "2026-10-28T17:28:39Z",
+        "current_steps": []
+      },
+      {
+        "id": 122975363025,
+        "name": "windows-latest / Python 3.14",
+        "status": "in_progress",
+        "conclusion": null,
+        "started_at": "2026-10-28T17:11:58Z",
+        "completed_at": null,
+        "current_steps": [
+          {
+            "number": 9,
+            "name": "Execute wheel conformance",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
+      },
+      {
+        "id": 122975364776,
+        "name": "locked Linux ARM64 supply",
+        "status": "completed",
+        "conclusion": "skipped",
+        "started_at": "2026-10-28T17:11:55Z",
+        "completed_at": "2026-10-28T17:11:55Z",
+        "current_steps": []
+      },
+      {
+        "id": 122975364946,
+        "name": "release runtime ${{ matrix.os }}",
+        "status": "completed",
+        "conclusion": "skipped",
+        "started_at": "2026-10-28T17:11:56Z",
+        "completed_at": "2026-10-28T17:11:55Z",
+        "current_steps": []
+      },
+      {
+        "id": 122975366076,
+        "name": "release publication",
+        "status": "completed",
+        "conclusion": "skipped",
+        "started_at": "2026-10-28T17:11:56Z",
+        "completed_at": "2026-10-28T17:11:55Z",
+        "current_steps": []
+      },
+      {
+        "id": 122993853321,
+        "name": "package artifacts",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-10-28T17:44:52Z",
+        "completed_at": "2026-10-28T17:44:54Z",
+        "current_steps": []
+      },
+      {
+        "id": 122993853385,
+        "name": "repository proof",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-10-28T17:44:51Z",
+        "completed_at": "2026-10-28T17:44:54Z",
+        "current_steps": []
+      }
+    ]
+  },
+  "original_hosted_proof": {
+    "artifact_id": 12838116804,
+    "artifact_name": "ethos-proof-receipt",
+    "artifact_sha256": "e1f41742f9953c2edb23cddd94c242530deb82aabe63da2f23f9c3d9fe915cc3",
+    "artifact_bytes": 56469569,
+    "artifact_members": 60100,
+    "all_CRC_verified": true,
+    "exact_head_and_index_worktree_tree_equal": true,
+    "gate_count": 36,
+    "all_checks_pass_exit_zero": true,
+    "boundary": "host",
+    "evidence_class": "optional_host_readiness",
+    "satisfies_repository_proof": false,
+    "proof_attestation_issued": false,
+    "attestation": {},
+    "tests": {
+      "errors": 0,
+      "failures": 0,
+      "skipped": 3,
+      "total": 7698
+    },
+    "coverage": {
+      "combined_percent": 95.09174689377109,
+      "covered": 46226,
+      "total": 48612
+    },
+    "policy_digest": "b2d5d26e73d09a6c7df09d387e472cdaf3c7a012fddde2afae6debaf3148ffd0",
+    "report_digest_verified": true
+  },
+  "native_wait": {
+    "command": "gh run watch40733383259 --repo HengYangDS/ethos --exit-status --interval30 --compact; gtimeout180s; stdin closed; GH_PROMPT_DISABLED=1",
+    "local_exit": 124,
+    "local_watch_terminal": true,
+    "not_remote_CI_failure_or_termination": true,
+    "authoritative_remote_status_after_wait": "in_progress",
+    "rerun_cancel_source_mutation_or_release_performed": false
+  },
+  "release_metadata": [
+    {
+      "tag_name": "v0.2.0-alpha.17",
+      "draft": false,
+      "prerelease": true,
+      "published_at": "2026-10-28T00:45:13Z",
+      "URL": "https://github.com/HengYangDS/ethos/releases/tag/v0.2.0-alpha.17"
+    },
+    {
+      "tag_name": "v0.2.0-alpha.16",
+      "draft": false,
+      "prerelease": true,
+      "published_at": "2026-10-26T23:33:17Z",
+      "URL": "https://github.com/HengYangDS/ethos/releases/tag/v0.2.0-alpha.16"
+    },
+    {
+      "tag_name": "v0.2.0-alpha.15",
+      "draft": false,
+      "prerelease": true,
+      "published_at": "2026-10-26T05:47:55Z",
+      "URL": "https://github.com/HengYangDS/ethos/releases/tag/v0.2.0-alpha.15"
+    }
+  ],
+  "qualification_limit": "The green repository-proof Job name and36 passing optional host-readiness checks do not establish a native repository proof attestation. Current source owner must supply the declared repository-proof boundary separately, unless the original source contract proves a different required claim. Windows twice, official release and original adopters remain open.",
+  "complete_selected_originals": {
+    "archive": "provenance/skill-stack-doctor/ethos-bb242-hosted-root-20261029.zip",
+    "bytes": 102213,
+    "sha256": "62f3e3db4b052d8f1b512008abecbec0b518d2edb142bf9919369dea6ab6e22f",
+    "members": [
+      {
+        "path": "executed-proof.json",
+        "bytes": 1451500,
+        "sha256": "b4be61e0bd032d24c84bdc02ff0722cc4d0f442d4fee1dde73b42fd2ff3d21a4",
+        "mode": 420,
+        "inode": 4139439422
+      },
+      {
+        "path": "hosted-verification.json",
+        "bytes": 684,
+        "sha256": "7a2022ca277cd0cafbb0425f75f035413e84fa436d36c4434acfb9c5ed6d2923",
+        "mode": 420,
+        "inode": 4139439423
+      }
+    ],
+    "complete_bytes_modes_CRC_verified": true
+  },
+  "retained_full_original_custody": {
+    "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/ethos-bb242-hosted-root-20261029/ethos-proof-receipt.zip",
+    "bytes": 56469569,
+    "sha256": "e1f41742f9953c2edb23cddd94c242530deb82aabe63da2f23f9c3d9fe915cc3",
+    "owner": "Existing Root Skills acceptance; original ETHOS CI artifact owner",
+    "consumer": "Exact source/release/adopter acceptance and boundary qualification for bb242fd35214f2b029f8d742801d98805baaed99",
+    "review_date": "2026-10-30",
+    "exit_condition": "Release only after accepted exact-source release/adopter qualification or equivalent verified complete original CI custody releases this independent full-archive copy; never treat failed/unfinished records as disposable"
+  },
+  "housekeeping": {
+    "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/ethos-bb242-hosted-root-20261029",
+    "after_signed_full_remote_readback_remove_only": [
+      "executed-proof.json",
+      "hosted-verification.json"
+    ],
+    "preserve_full_original_zip_and_parent_siblings": true,
+    "no_full_60100_member_extraction": true,
+    "foreign_ETHOS_work_lanes_index_refs_and_live_jobs_untouched": true
+  },
+  "all_eight_acceptance_groups_retained": true,
+  "whole_goal_complete": false
+}
