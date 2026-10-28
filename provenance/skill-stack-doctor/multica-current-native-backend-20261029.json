@@ -1,0 +1,130 @@
+{
+  "observed_at_utc": "2026-10-28T23:38:42.068651+00:00",
+  "owner": "Root independent read-only qualification; Hermes Agent remains the sole runtime writer",
+  "scope": "Official backend 0.7.1 cutover preservation through the existing authenticated native consumer; not frontend promotion, new model task or whole production recovery",
+  "predecessor": {
+    "commit": "05d8029df5963b1753dc88919173ee05c5905c63",
+    "inventory_path": "provenance/agents-installed-2026-09-30.json",
+    "consumer_pointer": "/consumer_inventory/26",
+    "consumer_canonical_json_sha256": "03b31d2481301b55c608d905ce39065828fd8e0d059e1dc42ae473dd40b2d6fe",
+    "action_pointer": "/next_actions/6",
+    "action_utf8_sha256": "0e9dc30749fd1ce710ed5df1e7cde3315301093231e14d11a08f7e8d8bd21628"
+  },
+  "native_consumer": {
+    "CLI": "/opt/homebrew/bin/multica",
+    "profile": "desktop-127.0.0.1-8080",
+    "cwd": "/Users/yheng/projects/personal-agent-skills",
+    "closed_stdin": true,
+    "owned_deadline_seconds_per_call": 15,
+    "read_commands": [
+      "issue list --limit 100 --fields id,title,status,revision,assignee_id,assignee_type --output json",
+      "runtime list --output json",
+      "daemon status --output json",
+      "issue comment list LOCA-25 --output json"
+    ],
+    "Root_model_runs_or_runtime_writes": 0
+  },
+  "independent_acceptance": {
+    "all23issue_ids_selected_fields_revisions_equal_complete_preimage": true,
+    "all9runtime_pairs_online_equal_complete_preimage": true,
+    "daemon_pid": 13272,
+    "daemon_version": "0.7.1",
+    "complete_original_LOCA25_comments_equal": true,
+    "actual_backend_id": "6450d1a5255d1b44ed69a1c4699f1a89a53a8a1ea7192a08b33fab4ed28f09d8",
+    "actual_image_id": "sha256:9bf26dda6fdd6e37fb24ab8331e7422d876e3bfcfea793d405c6b5abdf8d0509",
+    "actual_image_original_OCI_labels_equal": true,
+    "official_version": "v0.7.1",
+    "official_revision": "aec9b0b1699939a6d993da9ca2ebd2c62900a8e0",
+    "official_RepoDigests_namespace": "ghcr.io/multica-ai/multica-backend@sha256",
+    "backend_running_without_restart_or_oom": true,
+    "readyz": {
+      "status": "ok",
+      "checks": {
+        "db": "ok",
+        "migrations": "ok"
+      }
+    },
+    "frontend_and_postgres_exact_id_image_starttime_equal_preimage": true
+  },
+  "producer_only_not_Root_reexecuted": [
+    "consistent native snapshot/restore and all 128 public table counts",
+    "all 7 upload members bytes,modes,owners preserved",
+    "existing assistant selected settings preserved",
+    "619 applied migrations and current-production restore recipe"
+  ],
+  "complete_native_originals": {
+    "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Multica071-official-app-layer-cutover-20261029/native-originals.tar.gz",
+    "bytes": 3112929,
+    "sha256": "2db897477935a5f9e4b932b0efe94b80999a55317ffe0c80b722e52d64a782fe",
+    "source_objects": {
+      "regular_files": 1290,
+      "directories": 1
+    },
+    "AppleDouble_regular_files": 1291,
+    "all_member_bodies_read_and_declared_sizes_equal": true,
+    "selected_complete_members": {
+      "production-preflight.json": {
+        "bytes": 11509,
+        "mode": "0644",
+        "sha256": "37fb0ee74521bb0289a1fba390aa9e738fd6f049f566a87a1b11be1a715a76a9"
+      },
+      "native-backend-actual-consumer-acceptance.json": {
+        "bytes": 2607,
+        "mode": "0644",
+        "sha256": "3020c688accd96606f7076bbd42def5442861f1ea6bd145b569b27523241319f"
+      },
+      "retained-LOCA25-comments-preimage.json": {
+        "bytes": 1861,
+        "mode": "0644",
+        "sha256": "1a77194e2c2e176e9d908885e834112f164b8dbb7f66f5038434ea561f800ba6"
+      },
+      "private-native-recovery-preflight.json": {
+        "bytes": 4918,
+        "mode": "0644",
+        "sha256": "db9717411d416bd815d30bee4b372535a4175481ff1856a72cdbb2d5218d0528"
+      }
+    },
+    "custody_owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "consumer": "Exact-source/backend preservation and unfinished frontend/current-production recovery",
+    "release_condition": "Retain until the sole native recovery owner releases these original inputs and results"
+  },
+  "caller_corrections": [
+    {
+      "native_root_chunk": "b40a9f",
+      "complete_terminal_error": "Traceback (most recent call last):\n  File \"<stdin>\", line 16, in <module>\nAssertionError\n",
+      "cause": "Compared whole container labels including native Compose metadata with image-only OCI labels",
+      "resolution": "Compare exact underlying image labels; container state and RepoDigests qualify distinct boundaries"
+    },
+    {
+      "native_root_chunk": "b65c22",
+      "complete_terminal_error": "Traceback (most recent call last):\n  File \"<stdin>\", line 12, in <module>\nAssertionError\n",
+      "cause": "Misread 1291 source objects as 1291 regular files; the original count includes one directory",
+      "resolution": "Full archive reads qualify 1290 regular files, 1 directory and 1291 AppleDouble files"
+    }
+  ],
+  "already_passed_API_image_readiness_checks_repeated": false,
+  "exact_cleanup": {
+    "all53declared_loose_carriers_absent": true,
+    "old_recovery_root_absent": "/Users/yheng/.config/multica/selfhost/backups/pre-v070-20261025T1600Z",
+    "current_private_recovery_path": "/Users/yheng/.config/multica/selfhost/backups/pre-v071-20261028T231739Z",
+    "dump_and_uploads_regular_files_present_mode0600": true,
+    "private_values_or_backup_hashes_read": false,
+    "Root_extra_stage_or_running_handle": []
+  },
+  "remaining": [
+    "official frontend successor risk decision and native cutover/recovery",
+    "original Codex audit and injected task-token API",
+    "complete Skill reads, useful triggering and original-consumer lifecycle",
+    "original current-production application/state recovery",
+    "all other seven goal groups"
+  ],
+  "local_verification": {
+    "original_deno_task_fmt_and_check": "Passed; declared publisher exclusions and all protected files preserved",
+    "original_deno_task_test": "20 passed, 0 failed",
+    "changed_operational_fields": ["/consumer_inventory/26", "/next_actions/6"],
+    "all_other_consumer_action_and_root_values_unchanged": true,
+    "complete_signed_predecessor_digests_verified": true
+  },
+  "review_date_UTC": "2026-10-30",
+  "whole_goal_complete": false
+}

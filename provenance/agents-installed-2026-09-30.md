@@ -24,9 +24,24 @@ captured file terminal newline in the API; the complete native description inste
 exactly matches its original creation payload. No instruction was lost or changed.
 All eleven loose evidence carriers and both delivery files are absent; native
 App-managed state remains. Only the [two complete synthetic bodies](skill-stack-doctor/multica-current-native-task-20261029.zip)
-are copied into public custody. CLI and App are 0.7.1; the existing writer separately
-qualifies official backend/Web cutover and recovery. The dated predecessor consumer
+are copied into public custody. CLI and App are 0.7.1; this task ran on the earlier
+backend/frontend stack. The newer backend is independently qualified below; frontend
+promotion and production recovery remain open. The dated predecessor consumer
 record remains at signed commit 220f7d8; all eight outcomes remain open.
+
+[Independent official Multica backend preservation](skill-stack-doctor/multica-current-native-backend-20261029.json)
+qualifies the actual `v0.7.1` image and existing authenticated native consumer after
+cutover. All 23 task identities, selected fields and revisions, nine online runtime
+pairs and the complete original LOCA-25 comments match their full preimages. Native
+readiness passes; the daemon, frontend and PostgreSQL identities remain unchanged.
+Two caller errors confused container/image labels and object/file counts; corrected
+native reads changed no software or task, and passed checks were not replayed.
+All 53 declared loose carriers and the released old recovery root are absent. The
+complete original archive is preserved; current private recovery was checked by
+metadata only. Snapshot restoration and upload equality remain native-owner evidence,
+not Root re-execution. This closes backend preservation only: the frontend successor
+risk decision, original Codex audit, Skill triggering and current-production recovery
+remain required. Action 6 retains these boundaries and the complete signed predecessor.
 
 [Current official RepoWise server qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_server_admission_20261029)
 confirms a real distinction from the rejected CLI route: the shipped REST `index_only`
