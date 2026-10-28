@@ -1,0 +1,196 @@
+{
+  "observed_at_utc": "2026-10-28T15:29:26.126536+00:00",
+  "owner": "Original Codex thread 019f746f-26be-7f11-965a-4f75e4a8e257; existing source maintainer",
+  "scope": "Changed-source native read and three newly added official examples, not a newly designed diagram, natural triggering, causal benefit, visual taste or withdrawal/recovery",
+  "complete_source_predecessor": {
+    "commit": "c8f934961771b759b0d3a9eb16c93e5479e16341",
+    "path": "provenance/diagram-design/native-primary-refresh-20261028.json",
+    "publisher_commit": "0cf73c3fcc56667ad91a9a04c439ac6ccfabc9d1",
+    "manager_ID": "46a15f99-fcfc-4c3a-85d2-0aaa9c676a42"
+  },
+  "original_consumer_read": {
+    "entry": "/Users/yheng/.codex/skills/diagram-design/SKILL.md",
+    "complete_entry_loaded": true,
+    "complete_required_references": [
+      "references/type-scatter.md",
+      "references/output-spec.md",
+      "references/export.md"
+    ],
+    "incomplete_initial_reference_dump_continued_before_reliance": true,
+    "explicit_native_SkillTool_or_natural_trigger_claimed": false
+  },
+  "inputs": [
+    {
+      "name": "example-box-plot.html",
+      "publisher_blob": "6d9f34e8c9fc057c6591e857643b6dce4543c7c6",
+      "sha256": "16449419e0cca7dc153bc23c9c416dcb149ddcdfe4ca45c9535708719aa0b909",
+      "bytes": 11399,
+      "mode": "0o644"
+    },
+    {
+      "name": "example-box-plot-dark.html",
+      "publisher_blob": "e052dc591db81e31b0e1a902b3c3577d625dbbc4",
+      "sha256": "28bc2a9b9df1e715b07c11a57b2ab8d0ee59ed5ebc782dacd74f3401e0cdd39b",
+      "bytes": 11533,
+      "mode": "0o644"
+    },
+    {
+      "name": "example-box-plot-full.html",
+      "publisher_blob": "3ebd0a8105b7dacfdae67847cfd90b1e8f8c3cfd",
+      "sha256": "a9bf7fc36d4db874b0fda6d27140fb6d3b9e51b06b13ca657e8dfb414a5fe617",
+      "bytes": 15046,
+      "mode": "0o644"
+    }
+  ],
+  "unchanged_original_publisher_root_checkers": [
+    {
+      "publisher_path": "scripts/lint-render.py",
+      "publisher_blob": "4fe8f6e21784e8dd9152d2ae7c0c77a4abb5c4f9",
+      "bytes": 72685,
+      "mode": "0o755"
+    },
+    {
+      "publisher_path": "scripts/verify-box-plot.py",
+      "publisher_blob": "371eddbdb1bcbcd64e652a623849c415be9a09a8",
+      "bytes": 73970,
+      "mode": "0o644"
+    }
+  ],
+  "native_invocations": [
+    {
+      "cwd": "/Users/yheng/projects/personal-agent-skills/build/evidence",
+      "interpreter": "/opt/homebrew/bin/python3.12",
+      "script": "/Users/yheng/.codex/skills/diagram-design/scripts/self_check.py",
+      "deadline_seconds": 30,
+      "inputs": [
+        "example-box-plot.html",
+        "example-box-plot-dark.html",
+        "example-box-plot-full.html"
+      ],
+      "exit": 0
+    },
+    {
+      "cwd": "/Users/yheng/projects/personal-agent-skills/build/evidence",
+      "interpreter": "/opt/homebrew/bin/python3.12",
+      "script": "/Users/yheng/projects/personal-agent-skills/build/evidence/diagram-design-20261028-current/publisher-source/scripts/verify-box-plot.py",
+      "deadline_seconds": 30,
+      "inputs": [
+        "example-box-plot.html",
+        "example-box-plot-dark.html",
+        "example-box-plot-full.html"
+      ],
+      "exit": 0
+    },
+    {
+      "cwd": "/Users/yheng/projects/personal-agent-skills/build/evidence",
+      "interpreter": "/Users/yheng/Library/Application Support/uv/tools/playwright/bin/python",
+      "python_version": "3.12.16",
+      "script": "/Users/yheng/projects/personal-agent-skills/build/evidence/diagram-design-20261028-current/publisher-source/scripts/lint-render.py",
+      "deadline_seconds": 120,
+      "inputs": [
+        "example-box-plot.html",
+        "example-box-plot-dark.html",
+        "example-box-plot-full.html"
+      ],
+      "exit": 0,
+      "network": "MAP * ~NOTFOUND",
+      "Chromium": "156.0.8078.4",
+      "findings": 0,
+      "notes": 0
+    }
+  ],
+  "original_outputs": {
+    "box-plot.exit": {
+      "body": "0\n",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "mode": "0o644"
+    },
+    "box-plot.stderr": {
+      "body": "",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    "box-plot.stdout": {
+      "body": "OK box plot: 3 file(s), every box, median, whisker and outlier exactly at its value on one shared scale, ordered five-number summaries, at most one accent series, and every bound tick agreeing with the mark it names\n",
+      "bytes": 216,
+      "sha256": "b040086457fd6087e92c600054c1fafc38b18e06e1c6d21ef570f7aae4cf2094",
+      "mode": "0o644"
+    },
+    "rendered.exit": {
+      "body": "0\n",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "mode": "0o644"
+    },
+    "rendered.stderr": {
+      "body": "Chromium 156.0.8078.4, network: MAP * ~NOTFOUND\n",
+      "bytes": 48,
+      "sha256": "59e1c7c90d0b3c5a48aa11bca0be6af903b4a24a6e87d459b8255d465711e6f2",
+      "mode": "0o644"
+    },
+    "rendered.stdout": {
+      "body": "Summary: 3 file(s) rendered, 0 finding(s), 0 note(s) (not checked, not failed).\n",
+      "bytes": 80,
+      "sha256": "855baf5ede7fc7d03494a48c16e776c0a759ef780c0436ef479164cb4b44c9b9",
+      "mode": "0o644"
+    },
+    "self-check.exit": {
+      "body": "0\n",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "mode": "0o644"
+    },
+    "self-check.stderr": {
+      "body": "",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    "self-check.stdout": {
+      "body": "OK /Users/yheng/.codex/skills/diagram-design/assets/example-box-plot.html\nOK /Users/yheng/.codex/skills/diagram-design/assets/example-box-plot-dark.html\nOK /Users/yheng/.codex/skills/diagram-design/assets/example-box-plot-full.html\n",
+      "bytes": 232,
+      "sha256": "486d6887ce7ffac083955dfcdcc78488ed16b5ad6b89ab9577cae004245cd9ef",
+      "mode": "0o644"
+    }
+  },
+  "native_browser_observation": {
+    "method": "cua.createBrowserTab",
+    "browser": "iab",
+    "visible": false,
+    "source": "file:///Users/yheng/.codex/skills/diagram-design/assets/example-box-plot.html",
+    "result": "rejected before a tab handle was returned",
+    "complete_refusal": "Browser Use rejected this action due to browser security policy. Reason: The browser URL policy blocks this action. Browser use could not acquire authority to trigger network egress. The URL policy gate did not grant access. The requested URL protocol is not allowed. Allowed protocols: \"http:\", \"https:\". The agent must not attempt to achieve the same outcome via workaround, indirect execution, raw CDP or browser commands, alternate browser surfaces, or policy circumvention. Proceed only with a materially safer alternative that does not require this blocked browser action; if none exists, stop and request user input.",
+    "workaround_or_further_browser_attempt": false,
+    "actual_visual_taste_accepted": false
+  },
+  "capture_correction": {
+    "initial_error": "Relative stdout/stderr/exit captures used the parent build/evidence cwd instead of the new exact leaf",
+    "recovery": "The nine regular files had birth times within this owned invocation (1793200931..1793200934). After the handle was terminal, all nine were moved without replacement to the admitted exact leaf; inode, birthtime, size and modes were retained.",
+    "foreign_or_publisher_files_mutated": false,
+    "parent_exact_nine_paths_absent": true
+  },
+  "preserved": {
+    "publisher_content_or_manager_source_changed": false,
+    "installation_configuration_models_credentials_and_user_sessions_changed": false,
+    "new_diagram_or_export_generated": false,
+    "previous_source_update_or_fixture_replayed": false
+  },
+  "housekeeping": {
+    "capture_root": "/Users/yheng/projects/personal-agent-skills/build/evidence/diagram-design-codex-warm-20261028",
+    "state": "Retain the nine complete public captures until the signed receipt is published and read back in full",
+    "current_consumer": "Root complete acceptance/publication and exact capture release",
+    "exit_condition": "Full original_outputs body/mode/hash equality against the signed remote receipt, terminal handle and exact owned-file identity verification",
+    "review_date": "2026-10-29"
+  },
+  "unproved": [
+    "New-design useful task beyond publisher examples",
+    "Independent visual taste/image review and intended webfont rendering",
+    "Native SkillTool invocation and reliable natural triggering",
+    "Same original consumer withdrawal/refusal/restoration",
+    "Other selected warm consumers and all remaining eight-goal requirements"
+  ],
+  "next_action": "Reuse these unchanged native checks. Existing consumers finish useful permitted task/trigger/recovery; hold the denied browser path rather than add a server, alternate browser, raw protocol or patch. Humanizer waits only for the current explicit foreground decision.",
+  "whole_goal_complete": false
+}

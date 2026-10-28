@@ -14,6 +14,15 @@ consent, recovery and local/remote closeout remain independent requirements.
 
 ### Facts and evidence
 
+[Current Codex changed-example checks](diagram-design/codex-warm-render-check-20261028.json)
+load the updated full diagram-design entry and required references in this original
+conversation. The three newly added official box-plot examples pass the packaged
+self-check, original publisher five-number validator and offline headless-render oracle.
+All source bytes and selections remain unchanged. The native hidden browser rejects the
+local-file URL before returning a tab handle; no workaround follows. This is not an
+independent visual-taste verdict, new-design task, natural-trigger or withdrawal/recovery
+acceptance. Reuse the completed checks; keep those original-consumer duties open.
+
 [Three common Claude capability projections](skill-stack-doctor/claude-common-capabilities-20261028.json)
 add original manage-skills, UI/UX guidance and clear writing without changing their
 complete sources. Claude Code now selects 62 packages; all 272 IDs and prior 588 choices
