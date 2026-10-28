@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-10-28T16:31:58.974265+00:00",
+  "scope": "Current public ETHOS alpha.18 hosted failure and finite root execution correction; not a product repair, release, consumer upgrade or whole-goal acceptance",
+  "predecessor": {
+    "commit": "09b12aa274db82216fae99854dbcdf04dcb3baea",
+    "path": "provenance/agents-installed-2026-09-30.json",
+    "complete_prior_actions": [
+      "/next_actions/0",
+      "/next_actions/4",
+      "/next_actions/6"
+    ],
+    "Markdown_path": "provenance/agents-installed-2026-09-30.md",
+    "complete_checkpoint_heading": "Current checkpoint"
+  },
+  "ETHOS": {
+    "root": "/Users/yheng/projects/ethos",
+    "head": "a6ad56b67df37e856b8c3c56edabad4cdf082392",
+    "tree": "e61f2433fa3bdb909f34a47849d0f8bd9c3409b9",
+    "native_status": "pass; accepted_root; clean; local current runtime source equals HEAD",
+    "runtime_version": "0.2.0-alpha.18",
+    "GitHub_dev": "a6ad56b67df37e856b8c3c56edabad4cdf082392",
+    "GitHub_main": "ebe90676a7922844bb8ccdc277385336a6e6f593",
+    "alpha18_tag_returned": false,
+    "latest_returned_release": "v0.2.0-alpha.17",
+    "latest_returned_release_is_prerelease": true
+  },
+  "hosted_failure": {
+    "run": 40707829154,
+    "URL": "https://github.com/HengYangDS/ethos/actions/runs/40707829154",
+    "status": "completed",
+    "conclusion": "failure",
+    "job": 122884623884,
+    "job_name": "windows-latest / Python3.13",
+    "failed_steps": [
+      "Execute wheel conformance",
+      "Upload host conformance receipt"
+    ],
+    "reported_boundary": "installed_first_change_handoff_failed: hook_runtime_manifest_invalid",
+    "secondary_failure": "Missing build/evidence/local-install/smoke.json after the conformance failure",
+    "manifest_rejection_cause": "unproved",
+    "unchanged_rerun_started": false
+  },
+  "bounded_read_only_review": {
+    "source_commit": "a6ad56b67df37e856b8c3c56edabad4cdf082392",
+    "files": [
+      {
+        "path": "src/ethos/adapters/repo/runtime/selection.py",
+        "sha256": "0d4740c9ba192ec937c32944ba840d05ffd6ea43b7f7853c9a8ec2edabc18f04"
+      },
+      {
+        "path": "src/ethos/adapters/repo/runtime/manifest.py",
+        "sha256": "0ec694cd2a73072cc5c15342cdd9f7de14c039d8ab3a8b1064b129ce55ea08f0"
+      },
+      {
+        "path": "src/ethos/adapters/repo/runtime/materialization/effect.py",
+        "sha256": "8e44fd450728c6ee70297450e1566c0967be2424a2f0ddfe3c673b9f8d88dde9"
+      }
+    ],
+    "facts": [
+      "pin_installed_runtime completes the staged runtime and validates its manifest before staging.rename(installation).",
+      "publish_runtime_generation finalizes the manifest before staging.rename(target).",
+      "The selected-runtime reader merges file/read/schema/digest/platform/architecture/build rejection into hook_runtime_manifest_invalid."
+    ],
+    "qualification": "Normal staged publication alone does not establish a partially-written-manifest race. Retention or other lifecycle effects and the exact Windows rejection still require the existing source writer to diagnose.",
+    "source_or_test_edits": false,
+    "tests_or_CI_reruns": false,
+    "foreign_lanes_preserved": true
+  },
+  "finite_UI_continuation": {
+    "same_received_approval_question_call": "call_rq4dU44i2RnA1nbnKRMnBawE",
+    "same_call_was_already_recorded_in_predecessor": true,
+    "fresh_independent_foreground_approval_not_established": true,
+    "started_utc": "2026-10-28T16:16:20.296Z",
+    "closed_utc": "2026-10-28T16:17:39.677Z",
+    "elapsed_milliseconds": 79381,
+    "native_Go_Home_effect": "The exact original Claude Code page did not change.",
+    "upload_or_file_selection": false,
+    "original_page_and_empty_prompt_verified": true,
+    "exact_previous_foreground_restoration_proved": false,
+    "current_IOConsoleLocked": false,
+    "lesson": "Do not re-enter a failed foreground workflow from a replayed approval identifier. Qualify an effective supported route before seeking any additional bounded takeover.",
+    "existing_original_Cua_daemon_status": {
+      "PID": 30696,
+      "permission_mode": "standard (built_in_default)",
+      "running": true,
+      "user_or_managed_policy_configured": false,
+      "authorization_host": "unavailable"
+    },
+    "original_Cua_Claude_task_accepted": false
+  },
+  "supply_and_recovery": {
+    "original_Manager_packages": 272,
+    "native_Brew_outdated_result": {
+      "formulae": [],
+      "casks": []
+    },
+    "Brew_boundary": "Current cached native metadata only; not proof of all public suppliers or warm runtimes.",
+    "three_missing_UV_preimages": "Previous exact bindings and digests remain unchanged; no guessed reconstruction or reinstall.",
+    "native_TimeMachine_listbackups": "No machine directory found for host; exit1.",
+    "native_TimeMachine_local_snapshots": "No entries returned for disk /.",
+    "backup_search_boundary": "This proves only the two original native queries, not global absence of every recovery source."
+  },
+  "complete_public_custody": {
+    "archive": "provenance/skill-stack-doctor/ethos-alpha18-hosted-root-20261029.zip",
+    "bytes": 15258,
+    "sha256": "deeec9f4bc0102028212458b1c2675b5548566adbdc8c53abb79bbec4d5e1872",
+    "members": [
+      {
+        "path": "public-refs.txt",
+        "bytes": 113,
+        "sha256": "057cf0545ab1ba6f2ba8bca9e528f3853707a572d1d3bd309ca1f1bee67938ee"
+      },
+      {
+        "path": "release-metadata.json",
+        "bytes": 433,
+        "sha256": "d647318ededa2f0bd1e03716a36b6dbe14e659e440906eca7a2c7a78805dd752"
+      },
+      {
+        "path": "run.json",
+        "bytes": 35333,
+        "sha256": "5a25e861422881a1f887274857fea7e0aba83c7c0b717bfad74c152d984ba867"
+      },
+      {
+        "path": "windows-failed-steps.log",
+        "bytes": 71403,
+        "sha256": "0dbc16bbb6d5a494bb85ad3136fa966c8f585cb9fed66330529d352aaebeabe1"
+      }
+    ],
+    "consumer": "The existing ETHOS writer and Root qualifier need the exact failed hosted input while repairing and qualifying alpha.18 release/adopter closure.",
+    "exit_condition": "Preserve these complete failed originals in signed Git; discard only the identical ignored staging copy after full remote archive readback. The successor does not erase the required failed receipt."
+  },
+  "next_action": "Existing ETHOS source writer diagnoses the exact installed Windows manifest rejection, repairs its demonstrated owner, then qualifies the release contract. Root verifies matching hosted results and actual published tag/release before dependent adopter upgrades. Keep all eight goal outcomes open; no unchanged retry or parallel writer.",
+  "whole_goal_complete": false
+}

@@ -14,6 +14,19 @@ consent, recovery and local/remote closeout remain independent requirements.
 
 ### Facts and evidence
 
+[The current hosted release boundary](skill-stack-doctor/ethos-alpha18-hosted-root-20261029.json)
+binds ETHOS dev `a6ad56b67df3` to its failed Windows installed-wheel conformance.
+Local runtime/source agreement does not qualify release: alpha.18 has no public tag,
+and the latest returned release is alpha.17. The existing ETHOS writer must diagnose
+the exact manifest rejection and qualify the repair before dependent adopter upgrades.
+Complete failed originals are preserved; no ETHOS source edit, CI retry or release ran here.
+
+The same receipt records the later 79.381-second Humanizer continuation, still without upload.
+The original page and empty prompt remain; prior foreground is unproved. Current lock
+metadata is false, and the repeated approval ID does not establish fresh foreground consent.
+Do not repeat that workflow. The original Cua daemon is available, but current Claude
+operation through it remains unqualified. All eight acceptance groups stay open.
+
 [Current Codex changed-example checks](diagram-design/codex-warm-render-check-20261028.json)
 load the updated full diagram-design entry and required references in this original
 conversation. The three newly added official box-plot examples pass the packaged
