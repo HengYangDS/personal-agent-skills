@@ -14,20 +14,24 @@ consent, recovery and local/remote closeout remain independent requirements.
 
 ### Facts and evidence
 
-[Current official RepoWise CLI admission](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_CLI_admission_20261029)
-does not qualify a small current-index refresh. In the retained deterministic state,
-`update --index-only` still selects full template rendering and the configured real
-embedding store. The CLI source calls database initialization and repository upsert
-before the `generate --dry-run` gate; `--page --cascade none` retains broader native
-sweep and tree effects. Root verified the complete original-owner receipt, all four
-source digests and the current repository HEAD. Neither candidate ran in production
-in this qualification.
-[Issue 4811](https://github.com/repowise-dev/repowise/issues/4811) remains open with no
-maintainer response at this observation. The existing writer must identify a shipped
-supported remedy or qualify an official public SDK boundary before the exact 85-page
-refresh and original-consumer recovery; absence across all SDK paths is not established.
-Reuse the preceding Root route/unchanged-file and live-health acceptance, not another
-unchanged CLI or full-graph attempt. Action 3 changes; all eight outcomes remain open.
+[Current official RepoWise server qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_server_admission_20261029)
+confirms a real distinction from the rejected CLI route: the shipped REST `index_only`
+job skips document generation in `STANDARD` mode. That does not make it a preserving
+refresh. Native persistence reconciles the whole traversal/Git scope, deletes matching
+retired pages **and their PageVersion history**, removes their real vectors, and rebuilds
+the page tree. Six installed source modules match fixed official v0.59.0.
+
+The existing writer has not qualified an admitted REST/executor entrance bound to the
+production repository and store. Its scoped listener check is not exhaustive service
+absence. Root read the [complete original admission](skill-stack-doctor/repowise-server-admission-20261029.json.gz)
+and verified both native source archives without extracting or copying them.
+No POST, new server, manufactured Job/SQL/state, production retry or model request ran.
+The current decision is **not admitted for production**, not an upstream-defect verdict
+or completion of the exact 85-page refresh. Original history/vector recovery and every
+other MCP/GUI/consent duty remain open. Action 3 now waits for a materially changed
+supported entrance or remedy at its existing owner; do not repeat unchanged CLI,
+full-graph or service-discovery attempts. The complete preceding checkpoint and action
+remain at signed `658bfa468482e6eb9e8179caaa11fa270e6ceccc`.
 
 [Independent current-file RepoWise qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json)
 reads the original ten-file live-health task completely and verifies every current source against Git.
