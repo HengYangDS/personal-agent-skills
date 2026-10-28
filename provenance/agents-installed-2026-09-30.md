@@ -27,6 +27,14 @@ fixture objects are removed; parent and sibling identities remain. Warm Claude c
 fit, SkillTool/reference invocation and same-session recovery remain unproved. Independent
 ChatGPT and Claude Desktop coverage remains required; neither is inferred from Claude Code.
 
+[The original Claude scope and queued task](skill-stack-doctor/claude-common-capabilities-20261028.json#consumer_scope_qualification_20261028)
+bind one read-only manage-skills request to the existing adopter consumer. The native App
+recognizes its Skill pill but still marks the message unread; complete SkillTool use is pending.
+Official source distinguishes local personal skills from account-enabled Cowork/cloud skills
+and states that local files are never uploaded by sync. Qualify the current Desktop mode/account
+and upload scope separately. Original DDWG view and empty composer are restored; no forced send,
+new session, deployment, upload or configuration change occurs.
+
 [Original OMX cache-only alignment](skill-stack-doctor/omx-native-cache-only-20261028.json)
 now reports native installed/enabled `0.21.38`, matching the observed stable registry tag.
 All 30 publisher files and 24 Skill entries pass complete original cache-reader checks;

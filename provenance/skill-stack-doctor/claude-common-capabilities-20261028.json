@@ -81,5 +81,41 @@
       "Claude_Code_selected": 62
     },
     "publisher_Skills_formatted": false
+  },
+  "consumer_scope_qualification_20261028": {
+    "observed_at_utc": "2026-10-28T11:48:27.669022+00:00",
+    "official_document": {
+      "url": "https://code.claude.com/docs/en/skills.md",
+      "complete_selected_original_quotes": [
+        "### Use skills in Cowork and cloud sessions\n\n[Cowork](https://claude.com/product/cowork) sessions and [cloud sessions](https://code.claude.com/docs/en/cloud-environments.md#what-carries-over-from-your-setup), including [cloud scheduled tasks](https://code.claude.com/docs/en/routines.md), don't read `~/.claude/skills/` on your machine. Both interactive and scheduled Cowork sessions load the skills enabled for your claude.ai account, synced at session start. Manage them from **Customize** in the Desktop app sidebar or from the skills settings on claude.ai.\n\nIf a skill exists only in `~/.claude/skills/` on your machine, Claude Code reports that the skill was not found when a [cloud scheduled task](https://code.claude.com/docs/en/routines.md) invokes it. This happens because each run starts as a fresh cloud session. To make a personal skill available in these sessions:\n\n* For Cowork sessions, cloud sessions, and cloud threads in a [project](https://code.claude.com/docs/en/claude-projects.md#what-threads-pick-up-from-your-repositories), enable the skill for your claude.ai account. In a project's cloud thread, skills committed to a repository's `.claude/skills/` aren't available. [Some sessions in a self-hosted environment](https://code.claude.com/docs/en/self-hosted-environments-configuration.md#how-each-session’s-config-is-assembled) don't load your account's skills.\n* For cloud sessions other than project threads, you can instead commit the skill to the repository's `.claude/skills/`. Plugins declared in the repository's `.claude/settings.json` and plugins enabled only in your user settings [don't load in cloud sessions](https://code.claude.com/docs/en/cloud-environments.md#what-carries-over-from-your-setup).\n\n[Desktop scheduled tasks](https://code.claude.com/docs/en/desktop-scheduled-tasks.md) run locally on your machine, so they do load `~/.claude/skills/`.\n",
+        "### Edit a skill during a session\n\nClaude Code watches skill directories for file changes, except in [bare mode](https://code.claude.com/docs/en/headless.md#start-faster-with-bare-mode). When you add, edit, or remove a skill under `~/.claude/skills/`, the project `.claude/skills/`, or a `.claude/skills/` inside an `--add-dir` directory, Claude Code picks up the change within the current session, without a restart.\n\nIf you create a top-level skills directory that didn't exist when the session started, run [`/reload-skills`](https://code.claude.com/docs/en/commands#all-commands) to pick up the skills you put there. Claude Code isn't watching that directory yet, so run `/reload-skills` again after each later change there.\n\nLive change detection covers `SKILL.md` text only. For a skill folder that is also a [plugin](https://code.claude.com/docs/en/plugins/loading.md#plugins-shared-through-a-repository), changes to `hooks/`, `.mcp.json`, `agents/`, and `output-styles/` need `/reload-plugins` to take effect.\n",
+        "Claude Code downloads synced skills and never uploads them. If you or Claude edit a file under `~/.claude/skills/synced/`, the change isn't saved to your claude.ai account, and a later sync can overwrite or remove it. To change a synced skill, update it on claude.ai; the next sync downloads the new version.\n"
+      ],
+      "scope": "Documented local/Cowork/cloud behavior; not current Desktop mode/account or warm consumer acceptance."
+    },
+    "context7_lookup": "Monthly quota refused; original public vendor Markdown read succeeded with a caller-owned deadline; no new key, service or retry loop.",
+    "original_request": {
+      "marker": "skills-warm-manage-20261028",
+      "consumer": {
+        "pid": 79456,
+        "cwd": "/Users/yheng",
+        "kind": "interactive",
+        "startedAt": 1793121391771,
+        "sessionId": "ec9049f0-f731-454d-ba0a-32c0cf58c87f",
+        "name": "ETHOS 纳管仓库范式迁移：adopter 批次（影片、publications…）",
+        "status": "busy"
+      },
+      "native_App_session": "app://localhost/epitaxy/local_e7fae35e-8ecf-411d-b8c2-f434313f5e62",
+      "native_CUA_observation": "Message 12 shows manage-skills pill, unread, Cancel and edit message, Send now and Claude is responding. The request is queued, not consumed.",
+      "effects": "One authorized read-only request to an existing Claude consumer. No new session, forced Send now, stop, restart, model/credential/configuration/deployment change, Raise, upload, private RPC or frontend screenshot. Original DDWG URL and empty composer restored; system foreground equality was not independently measured."
+    },
+    "unproved": [
+      "Complete native Skill-tool body/Base directory and actual Manager task result",
+      "Seven-name warm catalog fit and remaining real use/natural triggering",
+      "Same-running-session withdrawal/refusal/restoration",
+      "Current Desktop mode/account upload and independent ChatGPT coverage"
+    ],
+    "next_condition": "Read the final reply correlated to the existing marker through the original consumer; do not resend or substitute another session. Qualify current account/mode and full upload package scope before a supported Cowork projection.",
+    "preserved_predecessor": "5f217993f28a7d45e03c67555c494151f504ccf5:provenance/skill-stack-doctor/claude-common-capabilities-20261028.json"
   }
 }
