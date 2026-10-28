@@ -35,6 +35,16 @@ and states that local files are never uploaded by sync. Qualify the current Desk
 and upload scope separately. Original DDWG view and empty composer are restored; no forced send,
 new session, deployment, upload or configuration change occurs.
 
+[The original Cowork package preparation](skill-stack-doctor/claude-common-capabilities-20261028.json#native_cowork_public_package_preparation_20261028)
+qualifies all 14 official Humanizer v3.1.0 files against their publisher Git blobs and modes,
+then passes the original Manager export and native mode-exact ZIP checks with full SKILL.md
+and license. The redundant export directory is removed after complete archive parity;
+accepted and failed packaging evidence retain their named consumers and release conditions.
+Current Customize/Skills shows ten built-ins and no personal Skills. Exact-file upload
+confirmation is pending; installation, complete native reading, useful task, same-consumer
+withdrawal/refusal/restoration and actual account synchronization remain unproved.
+No publisher file, Manager ID/selection, model, credential or existing conversation changes.
+
 [Original OMX cache-only alignment](skill-stack-doctor/omx-native-cache-only-20261028.json)
 now reports native installed/enabled `0.21.38`, matching the observed stable registry tag.
 All 30 publisher files and 24 Skill entries pass complete original cache-reader checks;

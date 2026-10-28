@@ -117,5 +117,161 @@
     ],
     "next_condition": "Read the final reply correlated to the existing marker through the original consumer; do not resend or substitute another session. Qualify current account/mode and full upload package scope before a supported Cowork projection.",
     "preserved_predecessor": "5f217993f28a7d45e03c67555c494151f504ccf5:provenance/skill-stack-doctor/claude-common-capabilities-20261028.json"
+  },
+  "native_cowork_public_package_preparation_20261028": {
+    "observed_at_utc": "2026-10-28T12:22:56Z",
+    "predecessor": "0cef4ddbbc3cf22f4498a7f4c8cac313ed59da39:provenance/skill-stack-doctor/claude-common-capabilities-20261028.json",
+    "current_native_scope": {
+      "page": "app://localhost/customize/skills/yours",
+      "account_display": "yheng Gateway",
+      "personal_catalog": "Add your first skills",
+      "builtin_count": 10,
+      "account_sync_scope_unproved": true,
+      "original_view_restored": "app://localhost/epitaxy/local_c3e6349f-97be-43d8-b1fb-7de45f11457d",
+      "composer_empty": true,
+      "foreground_equality_unproved": true
+    },
+    "official_package": {
+      "ID": "b0c2af1d-a465-42e4-bb07-cce0e36918cf",
+      "publisher": "https://github.com/blader/humanizer.git",
+      "version": "v3.1.0",
+      "revision": "225a6f39ac85f76ee48dbad772ea4abe4ed6c9d8",
+      "official_tree_API": "repos/blader/humanizer/git/trees/225a6f39ac85f76ee48dbad772ea4abe4ed6c9d8?recursive=1",
+      "all14_publisher_blobs_and_git_modes_equal": true,
+      "source_files_unchanged": true,
+      "native_export_command": "skills export --dest <new owned destination> b0c2af1d-a465-42e4-bb07-cce0e36918cf",
+      "native_export_terminal_exit": 0,
+      "native_export_full_bytes_and_modes_equal": true,
+      "manifest": [
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "bytes": 521,
+          "mode": "0o644",
+          "sha256": "e539740285b660d2288a38b6d9b237396c6769828c671c46b9f91e760db6cc29"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "bytes": 526,
+          "mode": "0o644",
+          "sha256": "054c0afeeb03c12f01a7f156da949edfdec3a2b756588f5ff4ee7357b0c07f6a"
+        },
+        {
+          "path": ".cursor-plugin/plugin.json",
+          "bytes": 388,
+          "mode": "0o644",
+          "sha256": "d1e0b50594cf4bbe57fd164b771b401713a91b76b5a213ebe8f4558bb2036546"
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/config.yml",
+          "bytes": 393,
+          "mode": "0o644",
+          "sha256": "cb7e95de7606d07654024c8d47916796b307033e23ddb2b0a821a9bf89e999ef"
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/new-pattern.yml",
+          "bytes": 681,
+          "mode": "0o644",
+          "sha256": "7436d578fa0056a09da5da6da950a03cb49f3ce27cf268ae295eb3d7ca19f604"
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/rewrite-problem.yml",
+          "bytes": 1286,
+          "mode": "0o644",
+          "sha256": "ecfe5e82c5b6d44683e0cb63cfad117dfdd16e30cc6f03510ef335414eea4947"
+        },
+        {
+          "path": ".github/workflows/validate.yml",
+          "bytes": 815,
+          "mode": "0o644",
+          "sha256": "f2d6a8780fb0b3cf6fa7d2ffccd72d0fc8bee29b4e63ea0fd65924712c9055fd"
+        },
+        {
+          "path": "AGENTS.md",
+          "bytes": 3439,
+          "mode": "0o644",
+          "sha256": "de84a449da400454df1225ddb1ced728c35bf0be7811b239e3370c7dbe1f4e69"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "bytes": 5922,
+          "mode": "0o644",
+          "sha256": "b3591fe203429f1a6bd2f713c79272e9a8e58a487843d0908d2bbe0700722afa"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1066,
+          "mode": "0o644",
+          "sha256": "4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96"
+        },
+        {
+          "path": "README.md",
+          "bytes": 12884,
+          "mode": "0o644",
+          "sha256": "a07a054f230dca1e3d25e32ba6c808905b743cc6fa56bf8b6868cee0b12a0432"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 32348,
+          "mode": "0o644",
+          "sha256": "0612f1dfb1672b0ea9b97e139bf1f06cabe98d8b27424fe8ff01e1fb4cc99cad"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 201,
+          "mode": "0o644",
+          "sha256": "9d87ff83149a04f86a372948b8ee35fa249de20923867bbc2a49304290aad736"
+        },
+        {
+          "path": "scripts/validate-package.py",
+          "bytes": 5418,
+          "mode": "0o755",
+          "sha256": "941bd99e52b2ba21449719bb7969607ac8117e3dc173d0c9dfe64fd274c65938"
+        }
+      ]
+    },
+    "upload_archive": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/claude-cowork-humanizer-v3.1.0-20261028-native.zip",
+      "native_packager": "/usr/bin/ditto -c -k --norsrc --noextattr <complete native export> <new archive>",
+      "bytes": 30481,
+      "sha256": "12aa7dbf57a869453edb21ad7fbfbc14c8c88e709f3f1e6c350cebeb58255fab",
+      "files": 14,
+      "root_SKILL_md_bytes": 32348,
+      "license_preserved": true,
+      "all_bytes_and_modes_equal": true,
+      "consumer": "Pending explicit native upload confirmation for current Customize/Skills workspace",
+      "release_condition": "After accepted native upload/read/lifecycle or human decline; preserve required failed evidence before exact cleanup",
+      "review_date": "2026-10-29"
+    },
+    "failed_archive": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/claude-cowork-humanizer-v3.1.0-20261028.zip",
+      "producer": "git archive --format=zip --prefix=humanizer/ HEAD:humanizer at central HEAD315c1636502adaa894523a6bba990b3f5cebc440",
+      "sha256": "f637bb79e8319656704d8e8bee169c71f8e6d36fea905886c3afeff2ce9dfdb8",
+      "native_archive_exit": 0,
+      "independent_mode_check": "AssertionError: LICENSE; 13 regular entries have no POSIX mode metadata, executable entry retains0755",
+      "qualified_limit": "Not a source defect; unsuitable for this mode-exact packaging criterion. Original ditto output passed.",
+      "consumer": "Exact failed package evidence for the current native upload qualification",
+      "release_condition": "Preserve complete failed bytes in existing durable evidence owner before retirement; not the upload candidate"
+    },
+    "cleanup": {
+      "native_export_intermediate_removed_objects": 22,
+      "exact_root_absent": true,
+      "lsof_no_holder": true,
+      "parent_identity_preserved": true,
+      "accepted_and_failed_archives_retained": true
+    },
+    "preserved_manager": {
+      "packages": 272,
+      "pairs": 591,
+      "native_list_equals_existing_map": true,
+      "no_source_ID_selection_or_plugin_changes": true
+    },
+    "unproved": [
+      "Native upload/install and complete Skill body/resource read",
+      "Useful task and natural triggering",
+      "Same-consumer withdrawal/refusal/restoration",
+      "Actual workspace/account synchronization and other requested consumers"
+    ],
+    "next_action": "Use only the current native Customize/Skills upload after the pending exact-file confirmation; verify full original content and useful same-consumer lifecycle. Do not infer cloud/account coverage or resend the queued Claude Code task.",
+    "whole_goal_complete": false
   }
 }
