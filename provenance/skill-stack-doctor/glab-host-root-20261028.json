@@ -122,5 +122,104 @@
     "All remaining ETHOS generic task-artifact and eight-outcome duties"
   ],
   "next_action": "Existing adopter completes coherent signed source and exact HEAD proof, then checks/qualifies matching actual CI/hosted pipeline through the now-working original GLab consumer. Do not repeat unchanged authentication reads.",
-  "whole_goal_complete": false
+  "whole_goal_complete": false,
+  "current_selector_control_20261028": {
+    "observed_at_utc": "2026-10-28T07:18:17Z",
+    "scope": "Root original same-cwd selector controls plus independently read complete adopter native user/project acceptance. Authentication at the selected operation is qualified; no credential repair or hosted-source acceptance is claimed.",
+    "complete_predecessor": {
+      "commit": "db3e7eabbfb70dd39fa5622e4af867c00b7a8c23",
+      "path": "provenance/skill-stack-doctor/glab-host-root-20261028.json",
+      "sha256": "c6d10c64639ae559ff32532e2f09b9a0ea1ad213e6f7e77b027c50af908f0508"
+    },
+    "native_executable": {
+      "path": "/opt/homebrew/Cellar/glab/1.125.0/bin/glab",
+      "version": "glab 1.125.0 (685c1cbd7)",
+      "sha256": "7a41551e86377ac3fba8968e384a8f5223f5f82c6862e81c28cfaa28c8567e22"
+    },
+    "complete_public_result_projection": [
+      {
+        "cwd": "/Users/yheng/projects/alphasim-dmgr-fix-b3",
+        "command": [
+          "/opt/homebrew/bin/glab",
+          "api",
+          "user"
+        ],
+        "exit": 0,
+        "identity": {
+          "id": 45,
+          "username": "hengyang",
+          "state": "active"
+        },
+        "HEAD_before_and_after": "513211af9e31482a649c98746e14c5dc115f5def"
+      },
+      {
+        "cwd": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715",
+        "command": [
+          "/opt/homebrew/bin/glab",
+          "api",
+          "user"
+        ],
+        "exit": 0,
+        "identity": {
+          "id": 45,
+          "username": "hengyang",
+          "state": "active"
+        },
+        "HEAD_before_and_after": "0053d307af1e2786ea6ccdc14fc6325582ad158f"
+      },
+      {
+        "cwd": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715",
+        "command": [
+          "/opt/homebrew/bin/glab",
+          "api",
+          "user",
+          "--hostname",
+          "192.168.64.101"
+        ],
+        "exit": 1,
+        "identity": null,
+        "native_error": "glab: 401 Unauthorized (HTTP 401)"
+      },
+      {
+        "cwd": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715",
+        "command": [
+          "/opt/homebrew/bin/glab",
+          "api",
+          "projects/:fullpath"
+        ],
+        "exit": 0,
+        "project": {
+          "id": 410,
+          "path_with_namespace": "dig/engineering/alphasim-data-manager/alphasim-dmgr",
+          "web_url": "http://192.168.64.101:18086/dig/engineering/alphasim-data-manager/alphasim-dmgr"
+        }
+      }
+    ],
+    "native_contract": "Original glab api --help selects the authenticated repository host from an existing Git cwd; --hostname overrides that choice. The recorded adopter failure used that explicit override. No underlying host-store or keyring mapping cause is inferred.",
+    "caller_correction": "The preceding six-read receipt already includes successful user identity queries. Root's suspicion that it proved only project visibility was disproved; preserve that receipt unchanged rather than retract valid authentication evidence.",
+    "effect_boundary": {
+      "GLAB_NO_PROMPT_closed_stdin_20_second_owned_deadlines": true,
+      "unchanged_401_retries": 0,
+      "credential_value_copy_log_hash_or_change": false,
+      "interactive_login_or_OAuth_setup": false,
+      "configuration_source_index_or_service_mutation": false,
+      "private_full_API_body_saved_or_hashed": false,
+      "temporary_files_or_running_handles_created": false
+    },
+    "handoff": "Delivered the exact no-override user/project operation and selector control to existing authorized adopter thread019f4fbf-b0b7-7e22-85ea-9c546512972e; no cross-owner write.",
+    "next_action": "Reuse the accepted Root selector control and actual adopter user/project acceptance; do not repeat authentication or request OAuth setup. Existing adopter completes coherent signed migration, exact-HEAD CI/hosted proof and native closeout; underlying host-store mapping remains unproved and is not needed for this qualified operation.",
+    "review_date": "2026-10-29",
+    "whole_goal_complete": false,
+    "adopter_original_envelope_acceptance": {
+      "source_owner": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+      "original_path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/evidence/quality/structure/semantic-owner/native-glab-context-acceptance-20261028.json",
+      "bytes": 1364,
+      "sha256": "140c2576cd9fc767916f254526b9ce802bdf2337da76c7bdcf80955b122dc23e",
+      "complete_original_UTF8": "{\n  \"schema_version\": 1,\n  \"subject\": {\n    \"root\": \"/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715\",\n    \"head\": \"0053d307af1e2786ea6ccdc14fc6325582ad158f\"\n  },\n  \"operation\": \"native_glab_cwd_resolution_read\",\n  \"records\": [\n    {\n      \"command\": [\n        \"/opt/homebrew/bin/glab\",\n        \"api\",\n        \"user\"\n      ],\n      \"cwd\": \"/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715\",\n      \"deadline_seconds\": 20,\n      \"elapsed_seconds\": 0.277,\n      \"exit_code\": 0,\n      \"selection\": {\n        \"id\": 45,\n        \"username\": \"hengyang\",\n        \"state\": \"active\"\n      }\n    },\n    {\n      \"command\": [\n        \"/opt/homebrew/bin/glab\",\n        \"api\",\n        \"projects/:fullpath\"\n      ],\n      \"cwd\": \"/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715\",\n      \"deadline_seconds\": 20,\n      \"elapsed_seconds\": 1.551,\n      \"exit_code\": 0,\n      \"selection\": {\n        \"id\": 410,\n        \"path_with_namespace\": \"dig/engineering/alphasim-data-manager/alphasim-dmgr\",\n        \"web_url\": \"http://192.168.64.101:18086/dig/engineering/alphasim-data-manager/alphasim-dmgr\",\n        \"default_branch\": \"main\"\n      }\n    }\n  ],\n  \"limits\": [\n    \"No explicit hostname override; no login or credential changes\",\n    \"API access does not prove hosted acceptance\"\n  ]\n}\n",
+      "Root_complete_source_and_identity_project_controls_verified": true,
+      "actual_adopter_no_override_identity_project_reads_accepted": true,
+      "coherent_dirty_source_or_hosted_CI_accepted": false,
+      "retention_consumer": "Exact native authentication-call correction and original-adopter proof; complete public original preserved here without private API/configuration or credential bodies."
+    }
+  }
 }

@@ -33,11 +33,18 @@ contract ready. Private environment/PM preservation is native-writer-qualified.
 Warm Hermes GUI use and Claude changed-source discovery remain unproved.
 
 [Original-host GLab acceptance](skill-stack-doctor/glab-host-root-20261028.json)
-closes authentication/project/latest-pipeline visibility: six original API reads succeed
-for Alphasim project 410 and di-effect project 389 with no host override or prompt.
+qualifies six dated Root API reads, including authenticated user identity, for
+Alphasim project 410 and di-effect project 389 without host override or prompt.
 The native adopter corrected `ssh_host`; Root did not write private configuration.
-Neither returned latest pipeline matches its observed checkout HEAD. This removes the
-authentication blocker, not the coherent-source, actual CI or hosted acceptance gates.
+Neither returned latest pipeline matches its observed checkout HEAD.
+[The current same-cwd selector control](skill-stack-doctor/glab-host-root-20261028.json#current_selector_control_20261028)
+also authenticates the actual adopter directory and resolves project 410 without
+`--hostname`, while adding the explicit host returns 401. This identifies a smaller
+supported operation, not a repaired credential. The original adopter subsequently
+passed its own native identity/project reads; Root verified and preserved its complete
+public receipt. Authentication no longer blocks that selected operation. Reuse it
+before coherent signed-source, actual CI and hosted acceptance; no login, OAuth
+setup or token rewrite follows. Underlying host-store mapping remains unproved.
 
 The runtime receipt binds all 22 complete public archive members. Its original sixteen
 members reached signed remote custody at `d1cd0b8358158e131125fef8bd25c72e3bf97e1b`
