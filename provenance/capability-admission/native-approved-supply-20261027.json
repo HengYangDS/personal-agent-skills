@@ -558,5 +558,140 @@
       "All three exact Phoenix/Hindsight UV preimages and every remaining eight-outcome obligation"
     ],
     "whole_goal_complete": false
+  },
+  "orca14243_20261028": {
+    "observed_at_utc": "2026-10-28T06:01:04.116684+00:00",
+    "scope": "Original installed Orca1.4.243 public publisher parity and exact Root inspection cleanup. No new tool admission, App launch, configured Agent/MCP use, exhaustive security or running-source/rollback acceptance.",
+    "native_installation_owner": "Existing Homebrew stablyai/orca/orca and the installed com.stablyai.orca App; Root does not install or execute it.",
+    "source_owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "complete_predecessor": {
+      "commit": "dba766fa670d1119cac5a3f8d9253129713c3faa",
+      "supply_path": "provenance/capability-admission/native-approved-supply-20261027.json",
+      "inventory_path": "provenance/agents-installed-2026-09-30.json",
+      "next_actions_pointers": [
+        "/next_actions/6",
+        "/next_actions/7"
+      ]
+    },
+    "official_stable_release": {
+      "tag": "v1.4.243",
+      "draft": false,
+      "prerelease": false,
+      "published_at": "2026-10-28T04:08:34Z",
+      "url": "https://github.com/stablyai/orca/releases/tag/v1.4.243",
+      "complete_current_metadata": "latest-stable-release.stdout",
+      "full_frozen_Cask": "original-cask.rb",
+      "native_Cask_sha256": "f05fb12a5d36dd595a83ecca57ea6213e4caaaaf25a4040f560374815e24dacb",
+      "artifact": {
+        "url": "https://github.com/stablyai/orca/releases/download/v1.4.243/orca-macos-arm64.dmg",
+        "bytes": 272931766,
+        "sha256": "b0d030a7f3ba0849677e4efad92c0af63ef268332c24b176df9ddd7a1f5a6551",
+        "Root_complete_download_equal": true
+      }
+    },
+    "Root_complete_current_acceptance": {
+      "at_utc": "2026-10-28T06:01:04.116684+00:00",
+      "publisher_source": "/Users/yheng/projects/personal-agent-skills/build/evidence/orca14243-root-native-20261028/mount/Orca.app",
+      "current_installed_target": "/Applications/Orca.app",
+      "publisher_objects": 8193,
+      "installed_objects": 8193,
+      "counts": {
+        "file": 7280,
+        "directory": 899,
+        "symlink": 14
+      },
+      "missing_installed": [],
+      "extra_installed": [],
+      "content_type_mode_link_differences": [],
+      "native_installation_UID_GID_difference_count": 8193,
+      "current_installed_before_after_full_bytes_modes_owners_links_equal": true,
+      "all_publisher_installed_public_bytes_modes_types_and_literal_links_equal": true,
+      "scope": "Complete public App payload parity; no App launch, user-store read, provider/auth/config/Skill/MCP/GUI or runtime recovery acceptance."
+    },
+    "native_signature": {
+      "current_deep_strict_exit": 0,
+      "publisher_deep_strict_exit": 0,
+      "signer_TeamIdentifier": "6CX3WHS9HZ",
+      "publisher": "Developer ID Application: Lovecast LLC",
+      "stapled_ticket_observed": true,
+      "full_original_outputs": [
+        "current-codesign.stdout",
+        "current-codesign.stderr",
+        "publisher-codesign.stdout",
+        "publisher-codesign.stderr",
+        "current-signer.stdout",
+        "current-signer.stderr"
+      ],
+      "scope": "Original disk signature/requirement and stapled-ticket display only, not Gatekeeper/model/GUI or comprehensive trust admission."
+    },
+    "native_scanners": {
+      "syft": "1.55.0",
+      "grype": "0.121.0",
+      "both_complete_original_commands_exit": 0,
+      "discovered_components": 25,
+      "vulnerability_matches": 0,
+      "db_valid": true,
+      "db_built": "2026-10-27T06:30:41Z",
+      "automatic_scanner_and_database_updates": false,
+      "original_warning": "No explicit source name/version supplied; directory artifact ID is derived from the exact /Applications/Orca.app path. Publisher version/source identity is independently bound above.",
+      "coverage_limit": "No npm dependency artifacts or Electron framework version were detected; nested ASAR/frontend/runtime dependencies, complete compiled inclusion and exploitability remain unproved. Zero matches are not a vulnerability-free verdict. Original SBOM, scan and warning streams remain complete in the public archive."
+    },
+    "public_custody": {
+      "path": "provenance/capability-admission/orca14243-root-native-20261028.zip",
+      "bytes": 1229907,
+      "sha256": "adef1a007b81371c56da574a9ee43ff5756c008a5bee977eb3cdb805a77ed854",
+      "members": 34,
+      "all_complete_public_member_bytes_modes_CRC_equal": true,
+      "private_App_config_history_credentials_or_user_store_bodies_included": false,
+      "consumer": "Independent current Orca publisher/source/scope-limited scan and exact owned cleanup qualification",
+      "exit_condition": "Retain until an accepted successor preserves exact source, warnings, caller failures and recovery limits; this read-only comparison does not claim installed-version rollback custody."
+    },
+    "owned_readonly_image": {
+      "native": "diskutil image attach --readOnly --nobrowse; original diskutil eject",
+      "device": "/dev/disk4",
+      "child_device": "/dev/disk4s1",
+      "exact_mountpoint": "/Users/yheng/projects/personal-agent-skills/build/evidence/orca14243-root-native-20261028/mount",
+      "actual_disk_image_bus_and_Writable_false": true,
+      "eject_exit": 0,
+      "mount_and_child_device_absent": true,
+      "no_force_or_foreign_device_ejection": true
+    },
+    "cleanup": {
+      "exact_owned_stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/orca14243-root-native-20261028",
+      "status": "Complete public custody verified; all exact owned stage and probe files removed and current installed public App preserved",
+      "no_global_Homebrew_cache_or_user_store_scope": true,
+      "physical_reclamation_measured": false,
+      "controlled_manifest": "cleanup-controlled-manifest.json in the complete public archive",
+      "native_holder_probe": {
+        "tool": "original lsof +D exact owned stage",
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr_bytes": 0,
+        "full_originals": [
+          "cleanup-lsof.stdout",
+          "cleanup-lsof.stderr"
+        ],
+        "scope": "No visible open file holder at this exact probe, not a whole-host state claim."
+      },
+      "at_utc": "2026-10-28T06:12:01.734286+00:00",
+      "exact_owned_regular_files_retired": 35,
+      "exact_owned_directories_retired": 1,
+      "all_exact_owned_stage_probe_and_mount_paths_absent": true,
+      "logical_regular_bytes_retired": 279582724,
+      "all8193_installed_public_objects_bytes_modes_owners_and_literal_links_unchanged_after_cleanup": true,
+      "Root_App_install_launch_restart_or_private_store_scope": false
+    },
+    "retention": {
+      "owner": "Root public supplier acceptance; Fleet original Orca runtime owner",
+      "review_on": "2026-10-29",
+      "next_action": "Existing native Orca owner qualifies permitted original CLI/Agent/GUI/MCP use and actual update/withdraw/refuse/restore/version/configuration/crash recovery; no repeated publisher download or payload/signature scan after unchanged input."
+    },
+    "unproved": [
+      "Long-lived existing Orca App/Agent uses this installed source and keeps original user state",
+      "Original configured Agent/Skill/MCP consent, GUI/use and exact withdrawal/refusal/restoration",
+      "Full original source-version/configuration/window/crash rollback and all three exact Phoenix/Hindsight UV preimages",
+      "Complete ASAR/frontend/runtime dependency security and all remaining eight-outcome obligations"
+    ],
+    "whole_goal_complete": false
   }
 }
