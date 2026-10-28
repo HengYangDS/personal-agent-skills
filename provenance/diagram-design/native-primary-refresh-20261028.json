@@ -97,7 +97,36 @@
     "native_full_SKILL_md_equal": true,
     "same_id_source_tags_presets_selections_and_literal_links": true,
     "removed_production_files": [],
-    "archive_correction": "The earlier signed receipt retained an obsolete ZIP digest/size. The existing unchanged five-member archive passes CRC; all original members remain complete, including the identical official TAR digest and complete292/289 manifests. This forward correction preserves the full predecessor at bc76005c283642ba06183e80d395f57f3412fda8."
+    "archive_correction": "The earlier signed receipt retained an obsolete ZIP digest/size. The existing unchanged five-member archive passes CRC; all original members remain complete, including the identical official TAR digest and complete292/289 manifests. This forward correction preserves the full predecessor at bc76005c283642ba06183e80d395f57f3412fda8.",
+    "publication_readback": {
+      "source_commit": "b4eb4f22a1a9363fe41328159ee46c8c0fcb47f9",
+      "source_complete_remote_blobs": 297,
+      "library_commit": "836f9df72818e9632f8dd81925231a24b3eb6dd9",
+      "library_complete_remote_blobs": 293,
+      "complete_native_git_body_readback_equal": true,
+      "both_signatures": "G",
+      "deployment_targets_sha256": "947d11da631a9630ea6a814cafca903898e3f81d16143d8b6e82128d01a316fb"
+    },
+    "housekeeping": {
+      "removed_exact_regular_files": 585,
+      "removed_logical_bytes": 32354519,
+      "removed_package_directories_and_empty_candidate_parent": 9,
+      "full_manifest_or_archive_members_equal_before_removal": true,
+      "original_fixture_catalog_empty": true,
+      "native_lsof_no_holders_on_removed_subtrees": true,
+      "all_exact_removed_paths_absent": true,
+      "retained_unique_roots_and_files": [
+        "build/evidence/diagram-design-20261028-current/fixture",
+        "build/evidence/diagram-design-20261028-current/publisher.tar.gz",
+        "build/evidence/diagram-design-20261028-current/publisher-tree.json",
+        "build/evidence/diagram-design-20261028-current/publisher-source",
+        "build/evidence/diagram-design-20261028-current/native-all-selections-preimage.json"
+      ],
+      "retained_root_inode_mode_owner_equal": true,
+      "custody_owner": "Existing Root source qualification and original same-ID recovery owner",
+      "current_consumer": "Complete native fixture snapshot history, earlier immutable publisher original/tree and original all-selection preimage for review of the retained qualification and rollback. They are evidence/recovery, not an active installation.",
+      "release_condition": "Retire only after complete successor custody covers these unique originals; do not infer release from the accepted production update. Review2026-10-29."
+    }
   },
   "unproved": [
     "Original warm consumer changed-body discovery, actual invocation, useful task, withdrawal/refusal/restoration and natural triggering remain with existing sole consumer owners."
