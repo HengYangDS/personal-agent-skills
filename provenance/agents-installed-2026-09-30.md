@@ -182,6 +182,18 @@ natural selection, running-session effects and recovery are separate claims.
   Current valid migration requests still refuse `import:yaml` and
   `value:DI_EFFECT_TAPLO_BIN`. Full proof, current-source CI, source retirement and
   executed rollback remain open. Prerelease binding is not latest-stable qualification.
+  [Two official stable supply closures](capability-admission/native-approved-supply-20261027.json#native_20261029_Mise20261023_LibreOffice2682_public_Root_acceptance)
+  now qualify Mise **2026.10.23** and LibreOffice **26.8.2** (actual App 26.8.2.2)
+  through their original Homebrew owners. Root verifies 49 complete archived public
+  originals and their loose-file absences, all 62 unchanged tool-path bindings and
+  the original current selection. Two inactive Aube version-display suffix changes
+  are preserved, not concealed or treated as tool replacements. Current Mise bytes
+  match the original candidate; old versions, selected cache aliases and payloads,
+  inspection mount and headless profile are absent. Original Node/Python use and
+  LibreOffice PDF text readback pass; no GUI or user-profile acceptance is claimed.
+  Comparable scans add no package/advisory ID, but six LibreOffice matches remain.
+  Full C/binary reachability is unproved. Reclaimed sizes are native estimates,
+  not physical measurement. Do not repeat these closed upgrades or tests.
   [Node/npm native closeout](capability-admission/native-approved-supply-20261027.json#/node_npm_native_closeout_and_Hermes_PDF_boundary_20261029) now independently qualifies
   all 26 complete archive originals, 26 native AppleDouble pairs and both exact backup
   symlink preimages with their metadata. All named loose originals and duplicate links
