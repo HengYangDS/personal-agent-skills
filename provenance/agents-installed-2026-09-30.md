@@ -80,8 +80,14 @@ natural selection, running-session effects and recovery are separate claims.
   logs match, four failures remain preserved, and the caller-created invalid runtime
   directory is absent. This does not prove Python 3.12, full source, executed rollback
   or CI. The separate local approval retains 61 advisory pairs/41 Go IDs; it does
-  not extend to other platforms or waive newly found risks. di-effect retains 14
-  native gaps and its existing Change/candidate/scoped-consumer work.
+  not extend to other platforms or waive newly found risks. The [two-design conformance repair](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#native_alpha18_di_effect_two_design_independent_acceptance_20261029)
+  now passes full current-body, original-patch and reconstructed-preimage comparison.
+  Both native prewrites pass; the logical index equals its initial snapshot. Original
+  strict validation passes six Changes and eleven template-heading gaps are gone.
+  The 04:30 plan still blocks on eleven separate config/verifier/Skill gaps; status retains
+  candidate_base_stale and refresh preview refuses the dirty lane. Broader tracked-diff
+  preservation is original-writer-reported, not independently re-proved. Host Prettier
+  3.9.10 does not qualify repo-pinned 3.9.9 or hosted execution.
   [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
   has source/signature acceptance, not complete dependency scanning or actual downgrade.
   ToolHive and Toolport remain retired; preserve OrbStack and all named recovery owners.
@@ -100,8 +106,8 @@ natural selection, running-session effects and recovery are separate claims.
   Preserve their originals and references; resolve them through the existing owner,
   not deletion by assumption or relaxed layout.
 - **Closeout:** signed `19c683c` retains this increment's complete predecessor.
-  Only action 4 changes: exact local alpha.18 binding, native payload/admission and
-  original output-owner acceptance. No source/index/Lease, model, credential, Skill,
+  Only action 4 changes: two current design repairs, original native admission and
+  remaining plan/base dependencies. Signed 8b796b7 preserves the complete prior action. No source/index/Lease, model, credential, Skill,
   deployment choice, user session or foreground changes are made by Root. All prior
   complete failures and unproved obligations remain available. No temporary stage,
   archive, source clone, download, service or memo-cache writer is created. Root does
@@ -139,9 +145,10 @@ natural selection, running-session effects and recovery are separate claims.
    qualify exact release assets/runtime and native provider/admission, Python 3.12,
    coherent signed adopter source, exact-head CI and archive/Runner recovery. Do not
    replay historical CI as proof of either current source or treat prerelease as stable.
-   Reuse the accepted local two-adopter binding/27-test originals. Resolve di-effect
-   native gaps, Change selection, stale candidate and scoped consumers without repeated
-   activation; remaining Python 3.12/full-source/hosted/rollback duties stay open.
+   Reuse the accepted local two-adopter binding/27-test originals and two-design repair.
+   Resolve eleven plan gaps through native configuration/verifier/Skill owners, then
+   obtain fresh candidate/base admission. No repeated activation or tests; Python 3.12,
+   full-source/hosted/rollback and scoped-consumer duties stay open.
 6. **MEMORY — its original owner; action 5:** finish all six Repair2, original browser
    citations, whole-chain identity/budget and each official replacement/recovery gate.
    Positive source mapping and stale-source withdrawal do not complete these duties.
@@ -181,6 +188,12 @@ binding and native output-owner closure. Raw SHA256 is not the runtime entry con
 the original mode/type-aware reader resolves Root's initial comparison mistake and
 qualifies the complete payload without a memo write. This is native local acceptance,
 not a stable-release claim or waiver of full-source/CI/recovery requirements.
+
+The current two-design acceptance reads complete unchanged postimages and reconstructs
+both original preimages from qualified patches without writing the foreign lane.
+Eleven heading gaps are closed, not the separate eleven plan blockers. Keep the original
+writer-only broader diff claim distinct. Next is native config/verifier/Skill reconciliation,
+not another inventory. Required originals/failures remain with the source-closeout owner.
 
 ## Facts
 
