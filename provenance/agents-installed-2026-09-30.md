@@ -18,6 +18,10 @@ natural selection, running-session effects and recovery are separate claims.
   retains 272 IDs and 591 selections. [Full distribution checks](skill-stack-doctor/selected-primary-currency-20261029.zip)
   qualify 89 maintained packages, not every primary publisher or running consumer.
   Complete Hallmark and diagram-design updates are accepted; their warm use remains open.
+  [Hindsight 0.8.3](hindsight-coding-agent/lineage.json#native_20261029_official_083_same_ID_source_update)
+  has the complete official source through its original Manager ID. All 15 selected disk
+  reads, source rollback and fixture withdrawal/refusal/restoration pass; its signed
+  library backup is read back completely. Warm-Agent reading/use/recovery remain open.
   The [five retained import sources](skill-stack-doctor/retained-import-official-sources-20261029.json)
   now match complete historical official Hermes packages: eight original files and six
   retained notices. They are not proved local creations. Their old standalone paths are
