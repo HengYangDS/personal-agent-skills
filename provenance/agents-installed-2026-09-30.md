@@ -49,9 +49,13 @@ natural selection, running-session effects and recovery are separate claims.
   is unproved. [Current full-body reading](skill-stack-doctor/repowise-current-root-full-reader-20261029.json)
   now qualifies all 75 module bodies and the complete overview (76 of 79 restored bodies)
   against their exact originals. Large responses use their original same-response omission
-  expansion; every module is correctly stale. Three onboarding bodies remain unqualified
-  through this file/module entrance, which returns `Target not found`, not proof of lost
-  content. All-79 MCP enumeration, vectors, the exact 85-page refresh, two original IDs,
+  expansion; every module is correctly stale. The [three original Page-ID reads](skill-stack-doctor/repowise-onboarding-native-reader-20261029.json)
+  now pass complete 28,080-byte body, version and metadata comparison with the restored
+  originals. Root read all three complete bodies. This completes **79-body combined original-reader coverage**,
+  not direct Root MCP coverage beyond its accepted 76. Native resource listings returned
+  no resources or templates; the successful Page-ID API is a separate original entrance.
+  Database preservation remains native-writer-qualified. All-79 MCP enumeration, vectors,
+  the exact 85-page refresh, two original IDs,
   fourteen retired-history obligations remain open. The [suggestion-provider correction](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#/RepoWise) now returns its complete unchanged 5,517-byte body with `stale/is_stale=true`; version 2 and complete one-row history remain equal. Five cited files are absent at current HEAD and physically. This unchanged original is not added to the 76-of-79 restored-body coverage. Source/graph/vector freshness remains open.
   [Semantica's 34 stale-source refusals and three locators](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
   are accepted; full-corpus recovery and all six MEMORY Repair2 duties are not.
@@ -65,10 +69,11 @@ natural selection, running-session effects and recovery are separate claims.
   The stale cache descriptors, old launcher and exact obsolete cache are gone;
   all 12 selected source bindings match, and complete 19-failure originals remain.
   Ruff/Taplo pass. The original aggregate Markdown counters did not prove both bodies were inspected: `Linting` is printed before actual linting and effective ignores; `Summary` correctly counts issue-bearing files. The [active-input repair](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#/Markdown) narrows the native ignore to archived Changes. Actual negative diagnostics name both exact files, fix/check passes, the second pass is byte-identical, and the archive original is preserved. All seven candidate source and eight original evidence hashes match; the original 21 projection checks pass. This is working-candidate qualification only; Python 3.12, native provider and complete signed adopter delivery remain unproved.
-- **Closeout:** signed `095d0c7` preserves the complete previous acceptance. This batch
-  changes actions 1, 3 and 4 only. Complete 18-file public originals are archived with
-  byte/mode qualification and zero-match native Gitleaks output. The exact Root-owned
-  temporary stage is removed only after zero-holder and full-custody verification.
+- **Closeout:** signed `b8c3d20` preserves the complete predecessor. This increment
+  changes actions 1 and 3 only. The complete three-page public native response and bounded
+  resource-discovery result are archived with byte/mode qualification and zero-match
+  native Gitleaks output. No new temporary stage, source clone or service is created.
+  Keep the preceding 18-file custody and exact stage retirement as accepted history.
   Producer originals, foreign source/index/Lease, publisher Skills, IDs, choices,
   models, credentials, sessions and foreground are preserved. Root reruns no tests.
 
@@ -89,9 +94,10 @@ natural selection, running-session effects and recovery are separate claims.
    and exports, then prove complete changed reads, withdrawal/refusal/restoration and
    original-session/window recovery, including the remaining Duo boundary.
 4. **MCP — existing native owners; action 3:** reuse the 75 complete module bodies, full
-   overview and preserved preceding failure; qualify the three remaining onboarding bodies
-   through their supported original reader. Do not replay it or infer checkpoint
-   causality. Preserve history and the remaining recovery owners; qualify
+   overview and three now-qualified original Page-ID bodies. Do not replay their accepted
+   reads or guessed file-slot queries. Complete the separate direct Root MCP/warm-reader
+   boundary through an original supported entrance; preserve failed readers and do not
+   infer checkpoint causality. Preserve history and the remaining recovery owners; qualify
    a production-bound preserving entrance before the exact 85-page refresh,
    page/version/vector recovery, original connection lifecycle, unified GUI/catalog and
    consent. Do not retry unchanged full traversal, service discovery or unqualified

@@ -1,0 +1,169 @@
+{
+  "recorded_at_utc": "2026-10-29T03:04:52.409729+00:00",
+  "scope": "Independent complete-body acceptance of the three original onboarding Page-ID reader results, plus one bounded native resource-discovery control; no runtime, source or foreground mutation",
+  "complete_predecessor": {
+    "commit": "b8c3d20983d9d281e33a69d22f740df81b6137de",
+    "inventory": "provenance/agents-installed-2026-09-30.json",
+    "pointers": [
+      "/next_actions/1",
+      "/next_actions/3"
+    ],
+    "MCP76_receipt": "provenance/skill-stack-doctor/repowise-current-root-full-reader-20261029.json"
+  },
+  "native_writer_original": {
+    "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-original-onboarding-PageID-body-20261029/native-complete-originals.json.gz",
+    "sha256": "01c2f231d8ac10428ed4e3089493d03dfe582e56a7a113be83aa5d8131decaa2",
+    "bytes": 15743,
+    "writer_observation_at_utc": "2026-10-29T02:56:40.828346+00:00",
+    "consumer": "Existing Hermes/RepoWise native-reader and recovery owner",
+    "release_condition": "Preserve until that owner releases the complete native-read, failure and private-store preservation duties; Root does not retire this foreign artifact"
+  },
+  "expected_originals": {
+    "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-original-isolated-prose-restore-20261029/native-originals.tar.gz",
+    "sha256": "178725322e245f9c516d1c74493ebda35ca1597f6946e760c73bbed4896b1b22",
+    "member": "production-restored79-full-pages.json",
+    "existing_full_custody_receipt": "provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_current_restored_reader_and_custody_20261029"
+  },
+  "independent_acceptance": {
+    "complete_bodies_read": 3,
+    "complete_body_bytes": 28080,
+    "pages": [
+      {
+        "id": "onboarding:onboarding/getting_started",
+        "content_bytes": 4926,
+        "content_sha256": "cd9ac568c797eb6ab14c3bfb3c80cd73945fcfa9a61a39f86ac81a84005232fa",
+        "version": 13,
+        "freshness_status": "stale",
+        "all_comparison_values_equal": true,
+        "writer_returned_history_rows": 12
+      },
+      {
+        "id": "onboarding:onboarding/how_it_works",
+        "content_bytes": 13333,
+        "content_sha256": "ff823b365d95ddd03ef5b1f152457ef2160e2d17044066dcbfa1c01c2fc21088",
+        "version": 16,
+        "freshness_status": "stale",
+        "all_comparison_values_equal": true,
+        "writer_returned_history_rows": 15
+      },
+      {
+        "id": "onboarding:onboarding/key_concepts",
+        "content_bytes": 9821,
+        "content_sha256": "bcfe2be2cf1154326dd3051814ffb3b73d741ca63533dfc7a9bed6e04df44ffd",
+        "version": 14,
+        "freshness_status": "stale",
+        "all_comparison_values_equal": true,
+        "writer_returned_history_rows": 13
+      }
+    ],
+    "native_combined_accepted_restored_body_coverage": 79,
+    "current_Root_MCP_restored_body_coverage": 76,
+    "new_direct_Root_MCP_Page_reads": 0,
+    "qualification": "The accepted 75 module bodies and overview remain at their complete predecessor. These three new native Page-ID outputs match their restored originals, including all 22 selected response fields and complete metadata. Root read all complete new bodies. This is composed reader acceptance, not one fresh all-page snapshot, model-use acceptance, or original generation-evidence recovery.",
+    "private_database_preservation": "Qualified by the native writer only; Root neither reads nor hashes the private database",
+    "native_reader_rolled_back_and_disposed": "Qualified by the native writer; both declared true",
+    "comparison_fields": [
+      "id",
+      "repository_id",
+      "page_type",
+      "title",
+      "content",
+      "target_path",
+      "source_hash",
+      "model_name",
+      "provider_name",
+      "input_tokens",
+      "output_tokens",
+      "cached_tokens",
+      "generation_level",
+      "version",
+      "confidence",
+      "freshness_status",
+      "digest",
+      "human_notes",
+      "parent_page_id",
+      "display_order",
+      "section_number",
+      "structural_key",
+      "metadata"
+    ]
+  },
+  "native_reader_initial_failure": {
+    "type": "sqlalchemy.orm.exc.DetachedInstanceError",
+    "reason": "Caller read Repository ORM attributes after rollback and session exit; serialize native identity within its owning session instead. Native engine disposed; no data write.",
+    "retry_changed_contract": "Same existing getter; copy identity before rollback, no vendor modification or session configuration change."
+  },
+  "native_resource_discovery": {
+    "Root_list_mcp_resources": {
+      "resources": []
+    },
+    "Root_list_mcp_resource_templates": {
+      "resourceTemplates": []
+    },
+    "original_mcporter_resource_command": [
+      "mcporter",
+      "resource",
+      "repowise-hermes-readonly",
+      "--no-oauth",
+      "--json"
+    ],
+    "original_mcporter_resource_exit_code": 0,
+    "original_mcporter_resource_stdout": "{\n  \"resources\": []\n}\n",
+    "qualification": "No resources were returned on these exposed entrances. This is not exhaustive native Page-reader absence; the original Page-ID API succeeded. No OAuth, service/configuration change or invented URI."
+  },
+  "archive": {
+    "path": "provenance/skill-stack-doctor/repowise-onboarding-native-reader-20261029.zip",
+    "bytes": 16085,
+    "sha256": "5ac1863f054c90795ef8c6fe4328f58f972b809735a3a2bce66e877af69d2d96",
+    "mode": "0644",
+    "members": {
+      "complete-native-pages.json": {
+        "bytes": 53816,
+        "sha256": "1b0417c410e2cf46dc91f9c29751d43f74c44dfb7c620c35d11c4d16136ca137",
+        "mode": "0600"
+      },
+      "native-resource-discovery.json": {
+        "bytes": 609,
+        "sha256": "3a539aafa312f9c5fa94856e1b9f936f4a89302b3af370dd8b8eab8a7bce2506",
+        "mode": "0600"
+      }
+    },
+    "consumer": "Complete current three-page read, response/history-field comparison and supported-entrance qualification",
+    "release_condition": "Retain until the existing RepoWise source/consumer/recovery owner releases these duties"
+  },
+  "public_scan": {
+    "tool": "gitleaks 8.30.1",
+    "command": "gitleaks stdin --no-banner --redact --ignore-gitleaks-allow --timeout 10",
+    "scope": "Complete two new uncompressed public archive member bodies",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "11:04AM INF scanned ~54426 bytes (54.43 KB) in 45.7ms\n11:04AM INF no leaks found\n",
+    "not_exhaustive_security_proof": true
+  },
+  "unproved": [
+    "Direct full-body read of these three pages through the current Root MCP tool connection",
+    "Current source/graph/vector freshness and exact85 refresh",
+    "Two original retired IDs and fourteen history duties",
+    "Original logical-conversation useful use, triggering and connection/GUI/catalog lifecycle",
+    "Independent whole private-store preservation or restore/crash proof",
+    "Official generation provenance beyond equality with the referenced restored response ancestor"
+  ],
+  "Root_housekeeping": {
+    "no_temporary_stage_or_clone_created": true,
+    "resource_listing_owned_process_terminal_exit_code": 0,
+    "native_libraries_models_credentials_sessions_and_foreground_not_written": true,
+    "foreign_original_and_full_failed_evidence_preserved": true
+  },
+  "whole_goal_complete": false,
+  "validation": {
+    "native_formatter": "deno task fmt",
+    "native_check": "deno task check",
+    "both_exit_codes": 0,
+    "unchanged_native_formatter_second_pass": true,
+    "git_diff_check_exit_code": 0,
+    "all_prior_JSON_root_values_except_actions_and_other_six_actions_preserved": true,
+    "Markdown_Facts_and_later_sections_preserved": true,
+    "complete_saved_archive_bytes_member_hashes_and_modes": true,
+    "unchanged_tests_not_rerun": true
+  }
+}
