@@ -136,10 +136,68 @@
       }
     ],
     "release_condition": "After signed complete remote tree/blob/archive readback, unlink only these exact inode/type/mode/uid/gid/byte-qualified files and their proved-empty original stage. Preserve both source notes, native stores, foreign state and all original recovery.",
-    "completed": false
+    "completed": true,
+    "completed_at_utc": "2026-10-29T07:07:45.893351+00:00",
+    "exact_files_absent": 4,
+    "exact_stage_absent": true,
+    "both_complete_source_notes_modes_and_owners_unchanged": true,
+    "no_follow_and_original_directory_fd_checks": true,
+    "no_exact_stage_file_holders": true,
+    "source_custody_commit": "50960d86f3cb5581e87df9d29642fb9a6a922f04"
   },
   "next_action": "Reuse these two accepted current Root reads. Existing MEMORY and RepoWise owners retain every broader source/replacement, six Repair2, connected lifecycle, freshness and recovery duty; do not replay accepted reading or failed generation/traversal.",
   "review_date": "2026-10-30",
   "all_eight_acceptance_groups_retained": true,
-  "whole_goal_complete": false
+  "whole_goal_complete": false,
+  "source_publication": {
+    "at_utc": "2026-10-29T07:06:23.653999+00:00",
+    "head": "50960d86f3cb5581e87df9d29642fb9a6a922f04",
+    "remote_main_equal": true,
+    "local_signature": "G",
+    "forge_signature_verified": true,
+    "complete_tree_entries": 6880,
+    "complete_tree_modes_types_SHA_equal": true,
+    "blobs": [
+      {
+        "path": "provenance/agents-installed-2026-09-30.json",
+        "bytes": 3392277,
+        "sha256": "23a97b60e577fc4ccd85b754430a41f531d61205efedbef28e8747e13eb9a573",
+        "git_blob": "b3f20f27ca825ac8b03f97764e3f7cf914cf00f6",
+        "mode": "100644",
+        "complete_remote_bytes_equal": true
+      },
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "bytes": 329543,
+        "sha256": "41227168308bff90191af26770f31b673ebcb1fa554d6f2af1dddd6b1b4dba50",
+        "git_blob": "35de7d2ed9857c60553f5403c720f59f3848141c",
+        "mode": "100644",
+        "complete_remote_bytes_equal": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/semantica-two-notes-root-20261029.json",
+        "bytes": 6805,
+        "sha256": "156e8ff7884d95470aa3d84526e7f3af98901dd7048aede8bc99406940cc2b4e",
+        "git_blob": "d84c4626d579d6e3c0b1b44fad7bfeba555d529a",
+        "mode": "100644",
+        "complete_remote_bytes_equal": true
+      },
+      {
+        "path": "provenance/skill-stack-doctor/semantica-two-notes-root-20261029.zip",
+        "bytes": 8081,
+        "sha256": "923ad279e326bec69b6ab810d934b9cf2d2971c609d83a6ad272791d2e728112",
+        "git_blob": "2423c97fd900145124a82a25b320ee28ff56c502",
+        "mode": "100644",
+        "complete_remote_bytes_equal": true
+      }
+    ],
+    "native_readback": "Original GH API, closed stdin, GH_PROMPT_DISABLED=1,25s per call and160s outer deadline",
+    "initial_public_curl_exit56_not_retried": true
+  },
+  "publication_readback_failure": {
+    "observed_exit": 56,
+    "effect": "First unauthenticated public curl reference request failed before any remote body/tree acceptance or cleanup. It was not replayed; original GH API qualified the fixed commit. No HTTP status, authentication failure or vendor defect is inferred.",
+    "complete_observed_tool_exception": "Traceback (most recent call last):\n  File \"<stdin>\", line 9, in <module>\n  File \"<stdin>\", line 7, in get\n  File \"/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/usr/bin/curl', '--fail', '--silent', '--show-error', '--connect-timeout', '5', '--max-time', '20', 'https://api.github.com/repos/HengYangDS/personal-agent-skills/git/ref/heads/main']' returned non-zero exit status 56.\n",
+    "unavailable_detail": "The failed subprocess stderr was captured but not emitted by that caller; no complete curl stderr or transport-cause claim is made."
+  }
 }
