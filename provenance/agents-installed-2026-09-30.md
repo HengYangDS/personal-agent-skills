@@ -21,8 +21,14 @@ natural selection, running-session effects and recovery are separate claims.
   The [five retained import sources](skill-stack-doctor/retained-import-official-sources-20261029.json)
   now match complete historical official Hermes packages: eight original files and six
   retained notices. They are not proved local creations. Their old standalone paths are
-  absent at official stable v0.22.5; current successor/update/lifecycle acceptance remains
-  open. Do not blindly retarget or reinstall them. The undeployed communication-preferences
+  absent at official stable v0.22.5. Its [official lifecycle mapping](skill-stack-doctor/retained-import-official-sources-20261029.json#upstream_lifecycle_20261029)
+  confirms Nano-PDF/OCR joined PDF, Petdex joined the Hermes hub, Plan became native
+  `/plan`, and Session Librarian was deliberately removed. Both new extraction helpers
+  were read completely; eight selected stable files match installed bytes, not the
+  whole runtime. Native successor/use/withdrawal/recovery acceptance remains open.
+  Discovery via `session_search` does not replace all historical mutation safeguards.
+  Preserve the five IDs and choices; do not blindly retarget, delete or reinstall.
+  The undeployed communication-preferences
   capture is personalized; its authorship/ancestry remains unproved.
   Humanizer is **not uploaded**. The user deferred foreground use; its approved full ZIP
   remains prepared. Unchanged AX,
@@ -60,8 +66,14 @@ natural selection, running-session effects and recovery are separate claims.
   [Semantica's 34 stale-source refusals and three locators](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
   are accepted; full-corpus recovery and all six MEMORY Repair2 duties are not.
 - **Governance and maintenance:** [one exact-head ETHOS CI run](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_current_source_CI_20261029)
-  is accepted. Hosted readiness is not repository proof; release, adopter and applicable
-  once/twice follow-up gates remain with their original owners. [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
+  is accepted for historical source 2c6018 only. The [published alpha.18](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#published_release_source_20261029)
+  now binds signed tag/main `a27fd445`; current signed dev is `6186a48c`.
+  Published on 2026-10-28, it is a prerelease, not latest-stable or installed-runtime
+  acceptance. The old run proves neither new source. Its one-proof archive contract
+  does not alone resolve the separate Windows-host-twice release follow-up. Original
+  owners retain that decision, exact-source asset/adopter/proof and rollback duties;
+  the four embedded rustls advisories remain explicitly disclosed.
+  [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
   has source/signature acceptance, not complete dependency scanning or actual downgrade.
   ToolHive and Toolport remain retired; preserve OrbStack and all named recovery owners.
   [The Pants native-owner candidate](skill-stack-doctor/alphasim-pants-native-owner-root-20261029.json)
@@ -69,10 +81,11 @@ natural selection, running-session effects and recovery are separate claims.
   The stale cache descriptors, old launcher and exact obsolete cache are gone;
   all 12 selected source bindings match, and complete 19-failure originals remain.
   Ruff/Taplo pass. The original aggregate Markdown counters did not prove both bodies were inspected: `Linting` is printed before actual linting and effective ignores; `Summary` correctly counts issue-bearing files. The [active-input repair](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#/Markdown) narrows the native ignore to archived Changes. Actual negative diagnostics name both exact files, fix/check passes, the second pass is byte-identical, and the archive original is preserved. All seven candidate source and eight original evidence hashes match; the original 21 projection checks pass. This is working-candidate qualification only; Python 3.12, native provider and complete signed adopter delivery remain unproved.
-- **Closeout:** signed `b8c3d20` preserves the complete predecessor. This increment
-  changes actions 1 and 3 only. The complete three-page public native response and bounded
-  resource-discovery result are archived with byte/mode qualification and zero-match
-  native Gitleaks output. No new temporary stage, source clone or service is created.
+- **Closeout:** signed `3e03c19` preserves this increment's complete predecessor.
+  Only actions 0 and 4 change now: definitive official lifecycle identities and signed
+  forge publication replace stale source-discovery/release next actions. Earlier
+  Page-ID acceptance, complete failures and all other actions are unchanged.
+  No temporary stage, source clone, asset download or service is created.
   Keep the preceding 18-file custody and exact stage retirement as accepted history.
   Producer originals, foreign source/index/Lease, publisher Skills, IDs, choices,
   models, credentials, sessions and foreground are preserved. Root reruns no tests.
@@ -83,8 +96,9 @@ natural selection, running-session effects and recovery are separate claims.
    authorized Humanizer upload and independent account coverage, changed Cua/Hallmark
    useful use, and Canvas/Mermaid admission at their existing owners. Preserve full
    sources, IDs, selections, disabled/manual-only choices and failed upload evidence.
-   Use the qualified five-import ancestry once, then resolve maintained successors and
-   complete native resource/recovery coverage; no blind binding to retired subdirectories.
+   Reuse the five official lifecycle mappings, then qualify the original PDF/hub/native
+   command's complete routing, useful tasks and consumer recovery. Preserve Session
+   Librarian until full lifecycle equivalence is proved; no blind binding or deletion.
 2. **Useful work — Fleet/Root; action 1:** finish natural triggering and source-faithful
    tasks after official recovery of the 79 template-replaced RepoWise bodies, including
    remaining source/vector proof, original retired IDs/history and the original Codex audit.
@@ -102,9 +116,11 @@ natural selection, running-session effects and recovery are separate claims.
    page/version/vector recovery, original connection lifecycle, unified GUI/catalog and
    consent. Do not retry unchanged full traversal, service discovery or unqualified
    generation against production.
-5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** resolve the inherited
-   proof follow-up, finish exact-source release, native provider/admission, Python 3.12,
-   coherent signed adopter source, exact-head CI and archive/Runner closeout.
+5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** use published alpha.18
+   `a27fd445` separately from current dev `6186a48c`. Resolve the inherited host follow-up,
+   qualify exact release assets/runtime and native provider/admission, Python 3.12,
+   coherent signed adopter source, exact-head CI and archive/Runner recovery. Do not
+   replay historical CI as proof of either current source or treat prerelease as stable.
 6. **MEMORY — its original owner; action 5:** finish all six Repair2, original browser
    citations, whole-chain identity/budget and each official replacement/recovery gate.
    Positive source mapping and stale-source withdrawal do not complete these duties.

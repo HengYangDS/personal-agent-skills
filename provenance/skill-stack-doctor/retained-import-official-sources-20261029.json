@@ -248,5 +248,218 @@
     "new_public_receipt_native_Gitleaks": "exit0; no matches",
     "unchanged_tests": "Not rerun; no code, formatter or test changes",
     "self_review_only": true
+  },
+  "upstream_lifecycle_20261029": {
+    "observed_at_utc": "2026-10-29T03:31:26.671656+00:00",
+    "predecessor": {
+      "commit": "3e03c195930d6d8b52eb9be057006fc6d35654ff",
+      "path": "provenance/skill-stack-doctor/retained-import-official-sources-20261029.json",
+      "unchanged_complete_receipt": true
+    },
+    "scope": "Definitive official stable lifecycle mapping for five retained imports; not native invocation, source rebinding, deployment withdrawal or automatic-update acceptance",
+    "official": {
+      "latest_stable_release": {
+        "tag_name": "v0.22.5",
+        "published_at": "2026-10-23T05:28:45Z",
+        "draft": false,
+        "prerelease": false,
+        "html_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.5"
+      },
+      "stable_commit": "bf0203a794a07aac3ff764972ab9087baa4e4f4e",
+      "installed_source_HEAD": "01f2a05a4eddcaf11ff8db4002fb312646b093a3",
+      "lifecycle": [
+        {
+          "commit": "c49fa88b80753071e7b7bb83e2882232e43e87c0",
+          "url": "https://github.com/NousResearch/hermes-agent/commit/c49fa88b80753071e7b7bb83e2882232e43e87c0",
+          "tree": "ba0d474577ef6120f3834191f63bbe156d9b9326",
+          "subject": "refactor(skills): shipped-set slim — 15 to optional, github 6-way merge, pdf absorbs OCR, channel-gated teams pipeline (index −26%) (#98539)",
+          "stable_ancestor": true,
+          "commit_message_sha256": "1cd5642291d639470017fc0819bf4f2dd3aae799f2989235da206ea8ec35c164"
+        },
+        {
+          "commit": "0f3fcacd3f92d02d163789b4c3441b6388f8753d",
+          "url": "https://github.com/NousResearch/hermes-agent/commit/0f3fcacd3f92d02d163789b4c3441b6388f8753d",
+          "tree": "01b68ee2d96457a2c071822358ef1c8bf0336fa0",
+          "subject": "feat: /plan graduates from bundled skill to built-in command on every surface",
+          "stable_ancestor": true,
+          "commit_message_sha256": "0c8930c9b8c3028c45e57b41d9892b1eb14327998b0b2cb33605b9bd5a827d26"
+        },
+        {
+          "commit": "e3d524b482d7111811a884b69a25d3b1f2e87831",
+          "url": "https://github.com/NousResearch/hermes-agent/commit/e3d524b482d7111811a884b69a25d3b1f2e87831",
+          "tree": "74c2247a879cc6d35a69b0807946c62619f5eed7",
+          "subject": "refactor(skills): restructure hermes-agent into a hub + absorb themes, desktop-plugins, tui-widgets, petdex",
+          "stable_ancestor": true,
+          "commit_message_sha256": "09ae5ce50cb73ceac849f4477fcfc6339e8ab83380880527a9282cfa396027d5"
+        }
+      ],
+      "files": [
+        {
+          "path": "skills/productivity/pdf/SKILL.md",
+          "url": "https://github.com/NousResearch/hermes-agent/blob/bf0203a794a07aac3ff764972ab9087baa4e4f4e/skills/productivity/pdf/SKILL.md",
+          "blob": "26e357f93a0784bb4c6928d1a0f4a7a28a0a6475",
+          "bytes": 12489,
+          "sha256": "c16b9c159a3a0b49353bfcd10c498b02aef3d319207b1019aa7dc8db129d06ab",
+          "current_installed_file_equal_to_selected_stable": true
+        },
+        {
+          "path": "skills/productivity/pdf/references/nano-pdf-editing.md",
+          "url": "https://github.com/NousResearch/hermes-agent/blob/bf0203a794a07aac3ff764972ab9087baa4e4f4e/skills/productivity/pdf/references/nano-pdf-editing.md",
+          "blob": "44ecde5d906e4b134503de9431a8f1f6bddfad8d",
+          "bytes": 1342,
+          "sha256": "2f0b15bd1ebbd45cf37ed257723ad63aa70b623b97f5242c886c14f8968cd773",
+          "current_installed_file_equal_to_selected_stable": true
+        },
+        {
+          "path": "skills/productivity/pdf/references/ocr-extraction.md",
+          "url": "https://github.com/NousResearch/hermes-agent/blob/bf0203a794a07aac3ff764972ab9087baa4e4f4e/skills/productivity/pdf/references/ocr-extraction.md",
+          "blob": "416fb6cfeaa5c00c324b7f63a4d32f1c208a0df1",
+          "bytes": 5615,
+          "sha256": "1bba1451fbaa50842890e7b75a1ad226dfe9791619cb4df3d705e2a38b606da6",
+          "current_installed_file_equal_to_selected_stable": true
+        },
+        {
+          "path": "skills/productivity/pdf/scripts/extract_marker.py",
+          "url": "https://github.com/NousResearch/hermes-agent/blob/bf0203a794a07aac3ff764972ab9087baa4e4f4e/skills/productivity/pdf/scripts/extract_marker.py",
+          "blob": "044eda22b07843888e2ad1a0692b1da7cf9e858b",
+          "bytes": 3458,
+          "sha256": "a115ee1da5b88f7ab61c480ef9efb2b371350bed8f1cface7668898ba80aae38",
+          "current_installed_file_equal_to_selected_stable": true
+        },
+        {
+          "path": "skills/productivity/pdf/scripts/extract_pymupdf.py",
+          "url": "https://github.com/NousResearch/hermes-agent/blob/bf0203a794a07aac3ff764972ab9087baa4e4f4e/skills/productivity/pdf/scripts/extract_pymupdf.py",
+          "blob": "0edc2bd51feccf51e0a27b23e18a0d36a106b3a0",
+          "bytes": 3671,
+          "sha256": "784d233ee9849ce78cddc8253c87172c06a0b62c41aff7215fd97b77766babc8",
+          "current_installed_file_equal_to_selected_stable": true
+        },
+        {
+          "path": "skills/autonomous-ai-agents/hermes-agent/SKILL.md",
+          "url": "https://github.com/NousResearch/hermes-agent/blob/bf0203a794a07aac3ff764972ab9087baa4e4f4e/skills/autonomous-ai-agents/hermes-agent/SKILL.md",
+          "blob": "a184b3a47a59848dc015b525d438cc5b2e2dffae",
+          "bytes": 13190,
+          "sha256": "dcdc4b2d232ad415c76e09cc229a2c861f3e1225fd1f1262b33a965ea4732b24",
+          "current_installed_file_equal_to_selected_stable": true
+        },
+        {
+          "path": "skills/autonomous-ai-agents/hermes-agent/references/petdex.md",
+          "url": "https://github.com/NousResearch/hermes-agent/blob/bf0203a794a07aac3ff764972ab9087baa4e4f4e/skills/autonomous-ai-agents/hermes-agent/references/petdex.md",
+          "blob": "4fc564f240a31c3910a8dd4fb8ce88caa81b842e",
+          "bytes": 3244,
+          "sha256": "2254eabf40c360efb54e4df482f3b84820b54a15e6954c4a7e9e7fee4eb90f77",
+          "current_installed_file_equal_to_selected_stable": true
+        },
+        {
+          "path": "agent/plan_prompt.py",
+          "url": "https://github.com/NousResearch/hermes-agent/blob/bf0203a794a07aac3ff764972ab9087baa4e4f4e/agent/plan_prompt.py",
+          "blob": "c9fdfa99968c27d13386cae76b80a81230524d12",
+          "bytes": 3268,
+          "sha256": "81a4ce937a78eb5b766c6ecdc414a7d0570e8875845b46f1a63b5fe70ec1b45b",
+          "current_installed_file_equal_to_selected_stable": true
+        }
+      ],
+      "mapping": [
+        {
+          "name": "nano-pdf",
+          "transition": "Merged into official PDF Skill reference",
+          "successor": "skills/productivity/pdf/references/nano-pdf-editing.md",
+          "lifecycle_commit": "c49fa88b80753071e7b7bb83e2882232e43e87c0",
+          "decision": "Use the original complete PDF parent and reference rather than binding the old ID to an absent standalone subpath. Preserve central original and selection until native successor reading/use/withdrawal/refusal/restoration qualifies replacement."
+        },
+        {
+          "name": "ocr-and-documents",
+          "transition": "Merged into official PDF Skill reference and two original extraction helpers",
+          "successor": "skills/productivity/pdf/references/ocr-extraction.md",
+          "helpers": [
+            "skills/productivity/pdf/scripts/extract_marker.py",
+            "skills/productivity/pdf/scripts/extract_pymupdf.py"
+          ],
+          "lifecycle_commit": "c49fa88b80753071e7b7bb83e2882232e43e87c0",
+          "decision": "The original stable argparse helpers are fully read; they are not executed and optional dependencies are not installed. Preserve full original resources and notices. Native task and lifecycle qualification remain open."
+        },
+        {
+          "name": "plan",
+          "transition": "Official first-class /plan command replaces the bundled entry",
+          "successor": "agent/plan_prompt.py",
+          "lifecycle_commit": "0f3fcacd3f92d02d163789b4c3441b6388f8753d",
+          "decision": "Prefer the original built-in command after native invocation and authoring/recovery equivalence qualify the required task. Maintainer describes a distilled prompt, not byte-exact replacement of all historical Skill instructions."
+        },
+        {
+          "name": "petdex",
+          "transition": "Merged into official Hermes Agent hub reference",
+          "successor": "skills/autonomous-ai-agents/hermes-agent/references/petdex.md",
+          "lifecycle_commit": "e3d524b482d7111811a884b69a25d3b1f2e87831",
+          "decision": "Use the original complete hub and reference once actual native routing and lifecycle qualify them; no new wrapper or duplicate standalone source."
+        },
+        {
+          "name": "session-librarian",
+          "transition": "Deliberately removed by the official maintainer; no maintained standalone successor established",
+          "successor": "session_search for discovery only",
+          "lifecycle_commit": "c49fa88b80753071e7b7bb83e2882232e43e87c0",
+          "decision": "Keep the complete historical original and mutation-confirmation/export safeguards. Discovery replacement does not prove native rename/archive/export/prune equivalence, and upstream deletion alone does not authorize deleting the selected package."
+        }
+      ]
+    },
+    "native_choices": {
+      "ID_count": 272,
+      "selection_count": 591,
+      "canonical_identity_selection_sha256": "683c2c516aab14f3d61d2f862fa1f36ea5226d4bcab20b07ef5d1d44b465b31d",
+      "five_rows": [
+        {
+          "id": "00d55470-9f68-4849-aa25-b3d67ab70441",
+          "name": "nano-pdf",
+          "source_type": "import",
+          "deployed_to": [
+            "hermes"
+          ]
+        },
+        {
+          "id": "0168c835-5fa7-4a34-9aab-07e3ef76f4a2",
+          "name": "ocr-and-documents",
+          "source_type": "import",
+          "deployed_to": [
+            "hermes"
+          ]
+        },
+        {
+          "id": "8f997cee-edbe-4dd1-ae67-064bebd8822f",
+          "name": "petdex",
+          "source_type": "import",
+          "deployed_to": [
+            "hermes"
+          ]
+        },
+        {
+          "id": "41d0ff4e-b090-4d5c-bc72-155a1e8418a3",
+          "name": "plan",
+          "source_type": "import",
+          "deployed_to": [
+            "hermes"
+          ]
+        },
+        {
+          "id": "6d195798-2fef-4187-8c6d-cd66733674dc",
+          "name": "session-librarian",
+          "source_type": "import",
+          "deployed_to": [
+            "hermes"
+          ]
+        }
+      ]
+    },
+    "complete_original_custody": "Fixed official Git commit/path/blob URLs above retain the complete publisher sources; the prior source_proof and native_backup_commit retain all complete legacy files and notices. No copied bulk stream or historical rewrite.",
+    "full_new_helper_read": "Both original stable extraction helpers were read completely; source comparison passes. They were not executed and optional packages/models were not installed.",
+    "remaining_acceptance": "The original Hermes writer must resolve the effective selected PDF-versus-OpenAI-PDF identity and native parent routing, then qualify complete reads, useful tasks, withdrawal/refusal/restoration with preserved refs, policies and history. Session discovery is not full session-lifecycle equivalence.",
+    "supersedes_only": "The earlier unproved.current_successor_and_automatic_update_paths mapping-discovery limit is now closed for official lifecycle identities. All native update/use/consumer duties remain open; historical observations and complete original custody stay unchanged.",
+    "preservation": {
+      "source_or_runtime_mutation": false,
+      "native_IDs_sources_selections_mutation": false,
+      "foreground_input": false,
+      "credentials_models_sessions_changed": false,
+      "new_repository_service_controller_or_scheduler": false,
+      "release_asset_download": false,
+      "all_eight_outcomes_remain_open": true
+    }
   }
 }

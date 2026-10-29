@@ -1034,5 +1034,135 @@
     },
     "whole_goal_complete": false,
     "all_eight_acceptance_groups_retained": true
+  },
+  "published_release_source_20261029": {
+    "observed_at_utc": "2026-10-29T03:31:26.671656+00:00",
+    "predecessor": {
+      "commit": "3e03c195930d6d8b52eb9be057006fc6d35654ff",
+      "path": "provenance/skill-stack-doctor/ethos-bb242-hosted-root-20261029.json",
+      "pointers": [
+        "/source",
+        "/current_source_revision_20261029",
+        "/terminal_current_source_CI_20261029"
+      ]
+    },
+    "scope": "Current signed forge publication/source evidence only; asset body, installed runtime, repository-proof, adopter and rollback qualification remain separate",
+    "release": {
+      "tag_name": "v0.2.0-alpha.18",
+      "published_at": "2026-10-28T21:21:19Z",
+      "draft": false,
+      "prerelease": true,
+      "html_url": "https://github.com/HengYangDS/ethos/releases/tag/v0.2.0-alpha.18"
+    },
+    "release_body_sha256": "8216e19851c8077471915e30eb61a8bacbc751df8c51a5402de5aeb4b259d986",
+    "tag_object": "619628faee41614a2a5a42fdb398fb09a25782d3",
+    "tag_signature": {
+      "verified": true,
+      "reason": "valid"
+    },
+    "branches": {
+      "main": {
+        "commit": "a27fd4454573747700976974df368b012253e8ee",
+        "tree": "8782151dc75bd0d05cd09484028dea39837c0607",
+        "signature": {
+          "verified": true,
+          "reason": "valid"
+        }
+      },
+      "dev": {
+        "commit": "6186a48c40265783cb7e6bc14c9772af8b5257a4",
+        "tree": "7771fd31659c3775eb033a1f220e56b6520c84df",
+        "signature": {
+          "verified": true,
+          "reason": "valid"
+        }
+      }
+    },
+    "assets": [
+      {
+        "name": "ethos-0.2.0-alpha.18-linux-arm64.tar.gz",
+        "size": 362183262,
+        "digest": "sha256:8b371187ad8a535be8e3bfee1fcce639154e217a3270894fdadfa9e0c3060fff"
+      },
+      {
+        "name": "ethos-0.2.0-alpha.18-linux-x64.tar.gz",
+        "size": 382902524,
+        "digest": "sha256:ae587a2222b9b753df4e92bcf207cfb81881412b8d74c76d105f6e5ef7d7280c"
+      },
+      {
+        "name": "ethos-0.2.0-alpha.18-macos-arm64.tar.gz",
+        "size": 273907862,
+        "digest": "sha256:a0506f2e9a52a1bd1ef3228c46bbc561d38e825a04e728a98f148e3105624093"
+      },
+      {
+        "name": "ethos-0.2.0-alpha.18-windows-x64.tar.gz",
+        "size": 270747904,
+        "digest": "sha256:51f5bc37177bab6b4a008f773a68d7990d35a45e201b7f5654eafa4933f019ee"
+      },
+      {
+        "name": "ethos-0.2.0-alpha.18.mise.toml",
+        "size": 1060,
+        "digest": "sha256:b1723863f17d630609ff5167a99b65d34840f6b73fb250aa5745c16d0b1a4cd8"
+      },
+      {
+        "name": "ethos-0.2.0a18-py3-none-linux_aarch64.whl",
+        "size": 104381726,
+        "digest": "sha256:37c0678d08503d997f7627d36a09b92367bca5c5bd14df15b87f2a6941281cc7"
+      },
+      {
+        "name": "ethos-0.2.0a18-py3-none-linux_x86_64.whl",
+        "size": 106477215,
+        "digest": "sha256:221e0c0d433cb7e8e628c9a8aa34335acca74c2c91914ecd8a5356c45874af87"
+      },
+      {
+        "name": "ethos-0.2.0a18-py3-none-macosx_14_0_arm64.whl",
+        "size": 100799192,
+        "digest": "sha256:928eaab442b5321a9469d212943bfde4f0d1b435c4ef9da2c5dae5b588240335"
+      },
+      {
+        "name": "ethos-0.2.0a18-py3-none-win_amd64.whl",
+        "size": 98835835,
+        "digest": "sha256:b4cb458a8ad3d68339acda3dca0fb7523acd4bceb675c177d8c3bc5190c22b39"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 853,
+        "digest": "sha256:60368ec2fd7d83bd5b9e7768a78595b025b8dea07166ee905cdbb2f7e0a29140"
+      }
+    ],
+    "selected_originals": [
+      {
+        "path": "openspec/changes/archive/2026-10-28-one-proof-per-change/tasks.md",
+        "blob": "b199b5d5963599bfc5a12023caa0519b48812e36",
+        "bytes": 1803,
+        "sha256": "52e5fddf9354d9dd8bfa3abb1b6591dd69413be3a84aae3c3da483dc72c4e7d7",
+        "url": "https://github.com/HengYangDS/ethos/blob/a27fd4454573747700976974df368b012253e8ee/openspec/changes/archive/2026-10-28-one-proof-per-change/tasks.md"
+      },
+      {
+        "path": "openspec/changes/archive/2026-10-28-one-proof-per-change/specs/repository-governance/spec.md",
+        "blob": "7ae9b59185b6c1d56a883d43e73b98eb349270be",
+        "bytes": 7798,
+        "sha256": "719b43bed5dbc0c2da712489a20d229cabbb13f2108ccccbe5f4a82504610234",
+        "url": "https://github.com/HengYangDS/ethos/blob/a27fd4454573747700976974df368b012253e8ee/openspec/changes/archive/2026-10-28-one-proof-per-change/specs/repository-governance/spec.md"
+      }
+    ],
+    "interpretation": {
+      "release_publication": "Published alpha.18 is a prerelease, not latest stable; signed tag and main bind a27fd445, while current clean dev binds 6186a48c. The old 2c6018 run proves neither new source.",
+      "one_proof_contract": "The full selected archived specification removes pre-archive proof and requires exact postimage proof. Its scope does not itself cancel the separate retention-selection-window Windows-host-twice release follow-up.",
+      "obligation": "Original source owner must resolve the applicable follow-up using its actual release/source contract; Root neither drops the old obligation nor adds a replacement gate.",
+      "dependency_risk": "Original release states uv0.13.5 embeds rustls0.23.45 with four advisories; reported uv0.13.6 still embeds the same vulnerable rustls. No asset body, installation, complete binary scan or runtime recovery acceptance is inferred from release metadata.",
+      "next": "Use existing source-owned release originals for exact asset/runtime/adopter qualification, preserve Python3.12 and locks, and qualify current dev separately; do not download bulk or replay the obsolete CI run."
+    },
+    "old_source_CI": "The retained 2c6018/40744277353 run stays complete historical same-head evidence; it qualifies neither published a27fd nor current dev6186.",
+    "supersedes_only": "The earlier alpha18_tag_returned=false/alpha18_returned_release=false/no-returned-release observations are historical and no longer current. No earlier original is rewritten.",
+    "preservation": {
+      "source_or_runtime_mutation": false,
+      "native_IDs_sources_selections_mutation": false,
+      "foreground_input": false,
+      "credentials_models_sessions_changed": false,
+      "new_repository_service_controller_or_scheduler": false,
+      "release_asset_download": false,
+      "all_eight_outcomes_remain_open": true
+    }
   }
 }
