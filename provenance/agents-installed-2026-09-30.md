@@ -18,7 +18,8 @@ natural selection, running-session effects and recovery are separate claims.
   retains 272 IDs and 591 selections. [Full distribution checks](skill-stack-doctor/selected-primary-currency-20261029.zip)
   qualify 89 maintained packages, not every primary publisher or running consumer.
   Complete Hallmark and diagram-design updates are accepted; their warm use remains open.
-  Humanizer is **not uploaded**. Its approved full ZIP remains prepared; unchanged AX,
+  Humanizer is **not uploaded**. The user deferred foreground use; its approved full ZIP
+  remains prepared. Unchanged AX,
   pixel-hit-test and typed-browser failures must not be replayed. Canvas is a separate
   prepared candidate, and Hermes Mermaid withdrawal remains intentional.
 - **Useful work and runtime:** [LOCA-25](skill-stack-doctor/multica-current-native-task-20261029.json)
@@ -36,10 +37,11 @@ natural selection, running-session effects and recovery are separate claims.
   acceptance is historical. The [official history-reader custody](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_export_prose_regression_20261029)
   now qualifies all **83 original bodies**: 79 exact matches among 265 history rows plus
   four unchanged current bodies. The [reported production API restoration](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_restoration_projection_failure_20261029)
-  passes the serialized 79-body comparison, but Root's original MCP still returns the
-  complete prior template/fresh record. Actual reader restoration, vectors, the exact
-  85-page refresh, two original IDs, fourteen retired-history obligations and
-  false-fresh source membership remain open.
+  passes the unchanged serialized 79-body comparison. The [subsequent original Root MCP read](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_restored_reader_and_custody_20261029)
+  now returns the exact 4,501-byte original module body and correctly marks it stale.
+  The earlier complete reader failure remains preserved; explicit checkpoint causality
+  is unproved. All-79 MCP enumeration, vectors, the exact 85-page refresh, two original
+  IDs, fourteen retired-history obligations and false-fresh source membership remain open.
   [Semantica's 34 stale-source refusals and three locators](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
   are accepted; full-corpus recovery and all six MEMORY Repair2 duties are not.
 - **Governance and maintenance:** [one exact-head ETHOS CI run](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_current_source_CI_20261029)
@@ -48,10 +50,12 @@ natural selection, running-session effects and recovery are separate claims.
   has source/signature acceptance, not complete dependency scanning or actual downgrade.
   ToolHive and Toolport remain retired; preserve OrbStack and all named recovery owners.
 - **Closeout:** signed `80c9b40` and its three complete remote blobs/modes are verified.
-  The later signed checkpoint compaction preserves all eight actions. This correction
-  changes only current RepoWise facts and actions 1/3; consumers, protected files and
-  complete publisher sources remain unchanged. Original Markdown checks
-  and all 20 tests passed; owned test roots and the ended Cua session are closed.
+  The later signed checkpoint compaction preserves all eight actions. This increment
+  changes current RepoWise facts and actions 0/1/3, including the direct foreground
+  deferral; consumers, protected files and publisher sources remain unchanged. The
+  native owner archived all 46 originals and released two private recovery copies;
+  Root verified their exact absence without reading or hashing their contents. Reuse
+  the unchanged 20-test acceptance; no tests or implementation changed in this increment.
 
 ### Unproved scope and next actions
 
@@ -66,9 +70,9 @@ natural selection, running-session effects and recovery are separate claims.
 3. **Actual consumer lifecycle — Fleet/Root; action 2:** reconcile references, policies
    and exports, then prove complete changed reads, withdrawal/refusal/restoration and
    original-session/window recovery, including the remaining Duo boundary.
-4. **MCP — existing native owners; action 3:** resolve the proved storage/read discrepancy
-   through the exact original binding and supported projection boundary, then prove
-   full original/stale reads on the same consumer. Preserve history and recovery; qualify
+4. **MCP — existing native owners; action 3:** reuse the now-qualified full original/stale
+   module read and preserved preceding failure. Do not replay it or infer checkpoint
+   causality. Preserve history and the remaining recovery owners; qualify
    a production-bound preserving entrance before the exact 85-page refresh,
    page/version/vector recovery, original connection lifecycle, unified GUI/catalog and
    consent. Do not retry unchanged full traversal, service discovery or unqualified
@@ -95,10 +99,12 @@ JSON owner binds the exact section bytes/digest. No historical Git object, follo
 outcome section, original receipt, publisher package, model, credential or consumer
 selection changes. This is forward compaction, not completion or lost evidence.
 
-The last active-work review was 2026-10-29 08:36 Asia/Shanghai. Root independently verified
-the reported 79-body output and actual post-terminal MCP failure. The next action is
-the supported storage/reader boundary, not another export, source search or diagram.
-Preserve original failures and let the sole runtime writer complete that transaction.
+The closeout review was 2026-10-29 08:48 Asia/Shanghai. Root independently verified
+the changed original MCP body/stale result and all 46 complete native-owner archive
+originals, with exact metadata-only absence of its released copies. The reader sample
+closes its former discrepancy, not current graph/vector/85-page or whole-goal acceptance.
+The user deferred foreground Humanizer upload. Continue the existing preserving refresh
+entrance and source/history/vector duties; no repeated export, GUI attempt or diagram.
 Review after about sixty active minutes and before closeout; no scheduler or catch-all sweep.
 
 ## Facts
