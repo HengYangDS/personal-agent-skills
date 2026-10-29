@@ -68,11 +68,20 @@ natural selection, running-session effects and recovery are separate claims.
 - **Governance and maintenance:** [one exact-head ETHOS CI run](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_current_source_CI_20261029)
   is accepted for historical source 2c6018 only. The [published alpha.18](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#published_release_source_20261029)
   now binds signed tag/main `a27fd445`; current signed dev is `6186a48c`.
-  Published on 2026-10-28, it is a prerelease, not latest-stable or installed-runtime
-  acceptance. The old run proves neither new source. Its one-proof archive contract
+  Published on 2026-10-28, it is a prerelease, not latest-stable; publication alone
+  does not prove installed-runtime acceptance. The old run proves neither new source. Its one-proof archive contract
   does not alone resolve the separate Windows-host-twice release follow-up. Original
   owners retain that decision, exact-source asset/adopter/proof and rollback duties;
   the four embedded rustls advisories remain explicitly disclosed.
+  [Local two-adopter acceptance](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#native_alpha18_two_adopter_local_acceptance_20261029)
+  now verifies both exact CURRENT/ROLLBACK/HEAD bindings and all 13,634 original
+  mode/type/byte-aware runtime records, with actual Python 3.14.9 and `0.2.0a18`.
+  The original focused adoption run passes 27 on project Python 3.14.10. Six complete
+  logs match, four failures remain preserved, and the caller-created invalid runtime
+  directory is absent. This does not prove Python 3.12, full source, executed rollback
+  or CI. The separate local approval retains 61 advisory pairs/41 Go IDs; it does
+  not extend to other platforms or waive newly found risks. di-effect retains 14
+  native gaps and its existing Change/candidate/scoped-consumer work.
   [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
   has source/signature acceptance, not complete dependency scanning or actual downgrade.
   ToolHive and Toolport remain retired; preserve OrbStack and all named recovery owners.
@@ -90,14 +99,14 @@ natural selection, running-session effects and recovery are separate claims.
   reports 24 invalid-depth parity evidence files and one invalid-topic directory.
   Preserve their originals and references; resolve them through the existing owner,
   not deletion by assumption or relaxed layout.
-- **Closeout:** signed `ab4fec2` preserves this increment's complete predecessor.
-  Only action 4 changes now: original scanner retirement, actual Python 3.12 reading and
-  exact current layout findings qualify the working candidate without claiming delivery.
-  Earlier source/Page-ID acceptance, complete failures and all other actions are unchanged.
-  No temporary stage, source clone, asset download or service is created.
-  Keep the preceding 18-file custody and exact stage retirement as accepted history.
-  Producer originals, foreign source/index/Lease, publisher Skills, IDs, choices,
-  models, credentials, sessions and foreground are preserved. Root reruns no tests.
+- **Closeout:** signed `19c683c` retains this increment's complete predecessor.
+  Only action 4 changes: exact local alpha.18 binding, native payload/admission and
+  original output-owner acceptance. No source/index/Lease, model, credential, Skill,
+  deployment choice, user session or foreground changes are made by Root. All prior
+  complete failures and unproved obligations remain available. No temporary stage,
+  archive, source clone, download, service or memo-cache writer is created. Root does
+  not replay tests. Native failed logs and active rollback bindings remain with their
+  current named source-closeout consumers; they are not disposable residue.
 
 ### Unproved scope and next actions
 
@@ -130,6 +139,9 @@ natural selection, running-session effects and recovery are separate claims.
    qualify exact release assets/runtime and native provider/admission, Python 3.12,
    coherent signed adopter source, exact-head CI and archive/Runner recovery. Do not
    replay historical CI as proof of either current source or treat prerelease as stable.
+   Reuse the accepted local two-adopter binding/27-test originals. Resolve di-effect
+   native gaps, Change selection, stale candidate and scoped consumers without repeated
+   activation; remaining Python 3.12/full-source/hosted/rollback duties stay open.
 6. **MEMORY — its original owner; action 5:** finish all six Repair2, original browser
    citations, whole-chain identity/budget and each official replacement/recovery gate.
    Positive source mapping and stale-source withdrawal do not complete these duties.
@@ -163,6 +175,12 @@ and notices. Import labels did not establish local authorship. No package or bin
 changes occurred; current successor/update and native-use duties remain open. The original
 RepoWise owner received the typed-slot/Page-ID clarification; no file-target retry or
 MCP permission expansion occurred. Review after about sixty active minutes and before closeout.
+
+The current local closeout review qualifies the newly changed two-adopter alpha.18
+binding and native output-owner closure. Raw SHA256 is not the runtime entry contract:
+the original mode/type-aware reader resolves Root's initial comparison mistake and
+qualifies the complete payload without a memo write. This is native local acceptance,
+not a stable-release claim or waiver of full-source/CI/recovery requirements.
 
 ## Facts
 
