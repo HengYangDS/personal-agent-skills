@@ -21,7 +21,11 @@ natural selection, running-session effects and recovery are separate claims.
   [Hindsight 0.8.3](hindsight-coding-agent/lineage.json#native_20261029_official_083_same_ID_source_update)
   has the complete official source through its original Manager ID. All 15 selected disk
   reads, source rollback and fixture withdrawal/refusal/restoration pass; its signed
-  library backup is read back completely. Warm-Agent reading/use/recovery remain open.
+  library backup is read back completely. [This original Codex thread](hindsight-coding-agent/lineage.json#native_20261029_original_Codex_complete_read_and_metadata_tool_use)
+  now completely reads the 83,037-byte entry and uses native search/list/page-read and
+  safe metadata diagnosis. Its actual bank is `coding-agent::yheng` at the HOME workspace,
+  not a repository inferred from terminal cwd. Other warm-Agent reads/use, natural
+  triggering, automatic retention and same-connection withdrawal/recovery remain open.
   The [five retained import sources](skill-stack-doctor/retained-import-official-sources-20261029.json)
   now match complete historical official Hermes packages: eight original files and six
   retained notices. They are not proved local creations. Their old standalone paths are
