@@ -319,5 +319,68 @@
     },
     "whole_goal_complete": false,
     "all_eight_acceptance_groups_retained": true
+  },
+  "current02140_original_source_qualification_20261029": {
+    "observed_at_utc": "2026-10-29T11:57:51.276680+00:00",
+    "scope": "Independent changed OMX 0.21.40 official installed/package/plugin source qualification and exact public-original closeout; no repeated upgrade or setup",
+    "source_preimage_HEAD": "0f14af5dd20904a51b63c9d3c7e38226f443819e",
+    "complete_qualification": {
+      "commit": "4247e4dfb57dd7817d6163fa7b75f8fadec8f1b1",
+      "path": "provenance/skill-stack-doctor/omx02140-current-originals-20261029.zip",
+      "bytes": 37839,
+      "sha256": "2bea34121c4805a84935c9e96e96121ae5ff77583e652e8b1f01d61833e14f54",
+      "members": 11,
+      "qualification_member": "source-parity.json",
+      "full_remote_tree_entries": 5364,
+      "all_tree_paths_modes_blob_hashes_and_changed_archive_bytes_equal": true,
+      "forge_signature_verified": true,
+      "forge_signature_reason": "valid"
+    },
+    "accepted": "All 3812 declared official package files (43313356 bytes) and 30 official plugin files (254276 bytes) match full original bytes and modes. Native mirror check passes 24 canonical Skills and metadata. Latest npm stable is 0.21.40.",
+    "housekeeping": {
+      "observed_at_utc": "2026-10-29T11:57:51.276680+00:00",
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/omx-02140-current-root-20261029",
+      "dry_run": "All eleven no-follow regular files matched the complete signed/published archive bytes and Unix modes; exact current inodes, sizes and hashes were rechecked before unlink. No other stage child was present apart from the retained original package.",
+      "removed_exact_public_original_files": [
+        "latest.json",
+        "latest.stderr",
+        "registry.json",
+        "registry.stderr",
+        "pack.json",
+        "pack.stderr",
+        "native-plugin-check.stdout",
+        "native-plugin-check.stderr",
+        "cache-clean.stdout",
+        "cache-clean.stderr",
+        "source-parity.json"
+      ],
+      "all_eleven_paths_absent": true,
+      "stage_remaining": [
+        "oh-my-codex-0.21.40.tgz"
+      ],
+      "owned_native_npm_cache_absent": true,
+      "retained_complete_original": {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/omx-02140-current-root-20261029/oh-my-codex-0.21.40.tgz",
+        "bytes": 6795213,
+        "sha256": "83e28ebc3c9685ce20f7f5e9ea4e002db016c268a30867de2307e7ff0b52f5e8",
+        "consumer": "Root thread 019f746f-26be-7f11-965a-4f75e4a8e257: exact-current-source warm plugin callbacks/catalog/invocation and native recovery qualification",
+        "review_date": "2026-10-30",
+        "release_condition": "The original consumer owner accepts or explicitly releases the current-source warm and recovery duties, with complete source reconstruction still available. This tar alone does not prove installation rollback."
+      },
+      "vendor_sources_old_plugin_caches_native_assets_shared_caches_and_user_state_not_cleanup_targets": true
+    },
+    "unproved": [
+      "Global transitive dependencies, fetched native assets and full vulnerability security not independently proved by Root",
+      "Warm original-session callbacks, registry, invocation and recovery remain unproved",
+      "npm registry signature and SLSA attestation presence are not independent cryptographic verification"
+    ],
+    "execution_checkpoint": {
+      "facts": "Progress: current complete source and native plugin checks qualify; signed complete remote custody and exact disposable cleanup are accepted.",
+      "evidence": "provenance/skill-stack-doctor/omx02140-current-originals-20261029.zip#source-parity.json",
+      "caller_corrections": "Use current archived native-writer evidence, exact absolute roots/cwd and observed npm JSON schemas. Directory sizes change after child removal; require exact inode/mode and empty rmdir, not stale directory-size assertions. No failed native invocation was retried.",
+      "next": "Advance original-consumer useful selection/callback/catalog/withdrawal/recovery and changed terminal results from existing RepoWise/adopter owners. Humanizer foreground remains directly deferred. Do not repeat accepted source checks or re-enter failed GUI routes."
+    },
+    "whole_goal_complete": false,
+    "all_eight_acceptance_groups_retained": true
   }
 }

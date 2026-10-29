@@ -185,6 +185,13 @@ natural selection, running-session effects and recovery are separate claims.
   zero-holder, full-preimage and no-follow cleanup. Existing
   real-consumer, warm/guest, version-recovery and named old-keg obligations remain open.
 
+  [OMX 0.21.40 complete-source qualification](skill-stack-doctor/omx-native-cache-only-20261028.json#current02140_original_source_qualification_20261029)
+  now covers all 3,812 installed publisher files and all 30 plugin publisher files,
+  including full bytes and modes. The original 24-Skill mirror/metadata check passes.
+  Complete signed remote custody and this batch's eleven temporary-file/native-cache
+  cleanup pass. No install, setup, live configuration or session operation occurred;
+  warm callbacks, useful invocation, catalog refresh and recovery remain open.
+
   [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
   has source/signature acceptance, not complete dependency scanning or actual downgrade.
   ToolHive and Toolport remain retired; preserve OrbStack and all named recovery owners.
