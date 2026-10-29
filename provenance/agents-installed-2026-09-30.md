@@ -80,6 +80,13 @@ natural selection, running-session effects and recovery are separate claims.
   derived omission reference is released after signed publication/readback. Current
   exact-85 source/graph/document/vector freshness, full crash/version recovery and
   broader warm-consumer lifecycle remain open. The [suggestion-provider correction](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#/RepoWise) now returns its complete unchanged 5,517-byte body with `stale/is_stale=true`; version 2 and complete one-row history remain equal. Five cited files are absent at current HEAD and physically. This unchanged original is not added to restored-body coverage.
+  [Current original Semantica Root reading](skill-stack-doctor/semantica-two-notes-root-20261029.json)
+  now returns both complete dated incident notes: **12,903 UTF-8 bytes** match their
+  literal source files and metadata bodies. One generation-change refusal was followed
+  by original configured MCPorter registration and two successful current Root calls.
+  Root issued no restart or configuration change; the daemon identity changed during
+  the interval, so cause and former-connection continuity remain unproved. This accepts
+  two source-note reads, not every cited claim, six Repair2 or the exact-85 refresh.
   [Semantica's 34 stale-source refusals and three locators](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
   are accepted; full-corpus recovery and all six MEMORY Repair2 duties are not.
 - **Governance and maintenance:** [one exact-head ETHOS CI run](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_current_source_CI_20261029)
