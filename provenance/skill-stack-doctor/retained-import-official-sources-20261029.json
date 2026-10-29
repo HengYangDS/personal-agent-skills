@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-10-29T02:41:58.983904+00:00",
+  "scope": "Five imported packages have exact complete historical official Hermes sources; source ancestry is qualified, not latest-standalone currency, native Git bindings, useful tasks or consumer lifecycle",
+  "owner": "Existing Root source/provenance inventory; native library/runtime and explicit consumer choices remain with their original owners",
+  "predecessor": {
+    "commit": "e128d12e1bb975c435506ae1c2bb0a69d7685028",
+    "progress_path": "provenance/agents-installed-2026-09-30.json",
+    "facts_pointer": "/facts",
+    "facts_canonical_JSON_sha256": "e05e0e16c6df37870a1259e3c4cee8e0c5e03729fe2fe026e8526d353dc574cb",
+    "changed_action_pointers": {
+      "0": {
+        "pointer": "/next_actions/0",
+        "utf8_sha256": "7af24fb999ecb89efeb3e783d11415d18aa6bcee1e5ece0c90ca958fb5e82d70"
+      },
+      "6": {
+        "pointer": "/next_actions/6",
+        "utf8_sha256": "7f52d847ebe4dcd019bdf9d7f38081bbf0c0e8853e20f18ab82e6fbdca811861"
+      }
+    },
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md"
+  },
+  "source_proof": {
+    "official_publisher": "NousResearch/hermes-agent",
+    "native_backup_commit": "836f9df72818e9632f8dd81925231a24b3eb6dd9",
+    "native_backup_root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+    "official_stable": {
+      "tag": "v0.22.5",
+      "commit": "bf0203a794a07aac3ff764972ab9087baa4e4f4e",
+      "tree": "79cfdac56f6c46036c319172fd39678fb8f0c472",
+      "complete_local_and_official_tree_hash_equal": true
+    },
+    "packages": [
+      {
+        "name": "nano-pdf",
+        "official_commit": "4fcbe2d59c6b6daca8d64d67a7f71bb10dd89fa9",
+        "official_subpath": "skills/productivity/nano-pdf",
+        "members": [
+          {
+            "path": "SKILL.md",
+            "blob": "a8022c8185f4f4e7a016437a738090df086ea267",
+            "bytes": 1605,
+            "sha256": "e0bdce5fe2d2c8f657f520337cc1cd8d26b13edb60decaafdd9865d4567289ea",
+            "Git_mode": "100644",
+            "local_mode": "0644",
+            "complete_public_commit_path_and_bytes_equal": true
+          }
+        ],
+        "preserved_notices": [
+          {
+            "path": "LICENSE",
+            "bytes": 1070,
+            "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+            "mode": "0o644",
+            "native_original_backup_equal": true
+          }
+        ],
+        "standalone_absent_at_official_stable_v0225": true
+      },
+      {
+        "name": "ocr-and-documents",
+        "official_commit": "4fcbe2d59c6b6daca8d64d67a7f71bb10dd89fa9",
+        "official_subpath": "skills/productivity/ocr-and-documents",
+        "members": [
+          {
+            "path": "DESCRIPTION.md",
+            "blob": "b74c8a0c6836e903121683047250e4d2ab6ad9f2",
+            "bytes": 147,
+            "sha256": "0da2ba89cf066f7e554dc00fcfa05b2d10c300ec693394a9136d27ce3fc2d1e2",
+            "Git_mode": "100644",
+            "local_mode": "0644",
+            "complete_public_commit_path_and_bytes_equal": true
+          },
+          {
+            "path": "SKILL.md",
+            "blob": "0677b70a1598ff270ce78de2b027ce6dc5162750",
+            "bytes": 5784,
+            "sha256": "856c1bce359ca7da0cc83f06e7b6b59f9445c16084d0510fc1541101af57f263",
+            "Git_mode": "100644",
+            "local_mode": "0644",
+            "complete_public_commit_path_and_bytes_equal": true
+          },
+          {
+            "path": "scripts/extract_marker.py",
+            "blob": "d48fd10bb02cd6abe55bd29a239a2606ce382e76",
+            "bytes": 3034,
+            "sha256": "7e4b66050b61fd50680ab506fcf075441f52d2d43336ca49a662ff19d64d3dbd",
+            "Git_mode": "100644",
+            "local_mode": "0644",
+            "complete_public_commit_path_and_bytes_equal": true
+          },
+          {
+            "path": "scripts/extract_pymupdf.py",
+            "blob": "50cb8ee86c40587ce22835bbf167c64fe3800935",
+            "bytes": 3132,
+            "sha256": "8476bafbf0becc09a74a5329e0c54aeeb92badd4d3eb6ee7a25519656ed8ae60",
+            "Git_mode": "100644",
+            "local_mode": "0644",
+            "complete_public_commit_path_and_bytes_equal": true
+          }
+        ],
+        "preserved_notices": [
+          {
+            "path": "LICENSE",
+            "bytes": 1070,
+            "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+            "mode": "0o644",
+            "native_original_backup_equal": true
+          }
+        ],
+        "standalone_absent_at_official_stable_v0225": true
+      },
+      {
+        "name": "plan",
+        "official_commit": "5c6e5e7ea3a8de511f64b17271fe9b1e1c96b1bb",
+        "official_subpath": "skills/software-development/plan",
+        "members": [
+          {
+            "path": "SKILL.md",
+            "blob": "e97eb6abcd25eb3969ad52a33bb7b207adf350d8",
+            "bytes": 8903,
+            "sha256": "7513da40fbbbf899bc94ffdf05921a8187866745e67e2d81a55790b70daca72c",
+            "Git_mode": "100644",
+            "local_mode": "0644",
+            "complete_public_commit_path_and_bytes_equal": true
+          }
+        ],
+        "preserved_notices": [
+          {
+            "path": "LICENSE",
+            "bytes": 1070,
+            "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+            "mode": "0o644",
+            "native_original_backup_equal": true
+          },
+          {
+            "path": "LICENSE.superpowers",
+            "bytes": 1070,
+            "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+            "mode": "0o644",
+            "native_original_backup_equal": true
+          }
+        ],
+        "standalone_absent_at_official_stable_v0225": true
+      },
+      {
+        "name": "session-librarian",
+        "official_commit": "4fcbe2d59c6b6daca8d64d67a7f71bb10dd89fa9",
+        "official_subpath": "skills/productivity/session-librarian",
+        "members": [
+          {
+            "path": "SKILL.md",
+            "blob": "4e605e0e732d97e21c5c4d81b684e34e9cbcb0dc",
+            "bytes": 4827,
+            "sha256": "9da2d0ba82b771ae83560965ffaa910db01e76bba8c1d914133a0d8c6957f2ba",
+            "Git_mode": "100644",
+            "local_mode": "0644",
+            "complete_public_commit_path_and_bytes_equal": true
+          }
+        ],
+        "preserved_notices": [
+          {
+            "path": "LICENSE",
+            "bytes": 1070,
+            "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+            "mode": "0o644",
+            "native_original_backup_equal": true
+          }
+        ],
+        "standalone_absent_at_official_stable_v0225": true
+      },
+      {
+        "name": "petdex",
+        "official_commit": "d4b61650186d5eaf4eea2d5e44d976e405cb458a",
+        "official_subpath": "skills/productivity/petdex",
+        "members": [
+          {
+            "path": "SKILL.md",
+            "blob": "416e0c6c2ca7900c8867d04bacad12291decd26f",
+            "bytes": 3534,
+            "sha256": "ca52cda72a9c49d60c4a3c2dbfa6c64c87e62562857b598599cc496b30116fd1",
+            "Git_mode": "100644",
+            "local_mode": "0644",
+            "complete_public_commit_path_and_bytes_equal": true
+          }
+        ],
+        "preserved_notices": [
+          {
+            "path": "LICENSE",
+            "bytes": 1070,
+            "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+            "mode": "0o644",
+            "native_original_backup_equal": true
+          }
+        ],
+        "standalone_absent_at_official_stable_v0225": true
+      }
+    ],
+    "original_files": 8,
+    "preserved_notices": 6,
+    "unknown_import": "communication-preferences: personalized session-generated metadata; authorship/ancestry not proved",
+    "source_binding_or_upgrade": false,
+    "no_source_vendor_configuration_session_or_selection_mutation": true
+  },
+  "custody": {
+    "complete_native_source_and_all_notices": "The original native library Git stores all fourteen complete files at its unchanged fixed commit, and those bodies match the current physical packages. No digest-only replacement or source copy/deletion.",
+    "native_backup_commit": "836f9df72818e9632f8dd81925231a24b3eb6dd9",
+    "native_backup_root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+    "consumer": "Original source-intake, maintenance and native same-consumer recovery obligations",
+    "release_condition": "Keep complete original source/notice/recovery custody until the existing source and native consumer owners qualify their transition and release it."
+  },
+  "source_decision": "Do not classify import as local authorship, point these IDs at absent current upstream subdirectories, drop notices, reinstall identical complete sources, create another mirror or promote a historical ref as current stable. Preserve the current five complete packages and selections while choosing an original maintained successor/native integration under the existing source and consumer contracts.",
+  "unproved": {
+    "communication_preferences": "Current content is personalized and metadata says Auto-generated from session; exact-name local Git history has no match. Neither statement proves exclusive local authorship or exhaustive upstream absence. It remains undeployed.",
+    "current_successor_and_automatic_update_paths": "The stable monorepo has retired all five old standalone paths. Nano-PDF and petdex reference filenames are found; this is not complete parent-resource/lifecycle acceptance. Other precise successor mappings and all native source bindings remain open.",
+    "software_vs_skill_publisher": "PyPI nano-pdf0.2.1 points to gavrielc/Nano-PDF; that software publisher is distinct from the confirmed NousResearch Skill package source. No software installation, credential or useful-task acceptance is inferred.",
+    "all_eight_outcomes": true
+  },
+  "RepoWise_slot_reader_boundary": {
+    "installed_version": "0.59.0",
+    "official_latest_stable": "v0.59.0",
+    "reading": "Installed original _page_paths.py defines onboarding target_path as a slot, not a file; tour.py exposes Page identifiers/navigation, not complete article bodies. Original registry_tool_rows returned18 registered tools, none a generic Page-ID body getter; Root live MCP projection remains four tools.",
+    "limits": "A catalog or source-level contract is not an exhaustive runtime reader-absence proof. Preserve actual CLI/Page/GUI versus original Root MCP body-reading distinctions.",
+    "authorized_existing_handoff": "019f73f9-9810-7360-ae11-9a4068acf718; msg:repowise-onboarding-native-slots-20261029; no new service, permission or task requested",
+    "next": "Use the original Page-ID entrance rather than retrying a file/module slot. Three onboarding bodies and the exact85/history/vector/GUI/connection duties remain open."
+  },
+  "preservation": {
+    "native_packages_IDs_sources_selections_not_mutated": true,
+    "no_vendor_configuration_model_credential_session_foreground_write": true,
+    "no_new_repository_installer_controller_service_or_scheduler": true,
+    "no_scratch_or_bulk_capture_created": true,
+    "complete_originals_and_foreign_lanes_preserved": true
+  },
+  "activity_checkpoint": {
+    "start_utc": "2026-10-29T02:10:26Z",
+    "at_utc": "2026-10-29T02:41:58.983904+00:00",
+    "previous_goal_turn": "progress: native correction/negative-control acceptance and exact publication/cleanup",
+    "facts": "Five remaining import origins are now established from complete official commit/path/body comparison, including all helpers and preserved notices; wrong file-target routing for onboarding is closed as an interpretation gap, not as restored body acceptance.",
+    "evidence": "Original Manager read-only catalog, full native package/source/Git comparison, official commit-path payloads and stable tree hash, native registry and exact authorized handoff.",
+    "unproved": "Latest successor/source bindings, useful native triggering and original-consumer lifecycle, three onboarding reads, exact85/history/vector and every inherited eight-outcome duty.",
+    "next": "Publish this compact changed source acceptance once. Original owners finish only remaining native successor/Page-ID and delivery boundaries; do not replay these sources, body reads, failed paths or closed tests."
+  },
+  "whole_goal_complete": false,
+  "validation": {
+    "original_operational_deno_task_fmt": "pass; publisher Skills excluded",
+    "original_operational_deno_task_check": "pass",
+    "git_diff_check": "pass",
+    "new_public_receipt_native_Gitleaks": "exit0; no matches",
+    "unchanged_tests": "Not rerun; no code, formatter or test changes",
+    "self_review_only": true
+  }
+}

@@ -18,6 +18,12 @@ natural selection, running-session effects and recovery are separate claims.
   retains 272 IDs and 591 selections. [Full distribution checks](skill-stack-doctor/selected-primary-currency-20261029.zip)
   qualify 89 maintained packages, not every primary publisher or running consumer.
   Complete Hallmark and diagram-design updates are accepted; their warm use remains open.
+  The [five retained import sources](skill-stack-doctor/retained-import-official-sources-20261029.json)
+  now match complete historical official Hermes packages: eight original files and six
+  retained notices. They are not proved local creations. Their old standalone paths are
+  absent at official stable v0.22.5; current successor/update/lifecycle acceptance remains
+  open. Do not blindly retarget or reinstall them. The undeployed communication-preferences
+  capture is personalized; its authorship/ancestry remains unproved.
   Humanizer is **not uploaded**. The user deferred foreground use; its approved full ZIP
   remains prepared. Unchanged AX,
   pixel-hit-test and typed-browser failures must not be replayed. Canvas is a separate
@@ -72,6 +78,8 @@ natural selection, running-session effects and recovery are separate claims.
    authorized Humanizer upload and independent account coverage, changed Cua/Hallmark
    useful use, and Canvas/Mermaid admission at their existing owners. Preserve full
    sources, IDs, selections, disabled/manual-only choices and failed upload evidence.
+   Use the qualified five-import ancestry once, then resolve maintained successors and
+   complete native resource/recovery coverage; no blind binding to retired subdirectories.
 2. **Useful work — Fleet/Root; action 1:** finish natural triggering and source-faithful
    tasks after official recovery of the 79 template-replaced RepoWise bodies, including
    remaining source/vector proof, original retired IDs/history and the original Codex audit.
@@ -118,7 +126,12 @@ its correct Summary interpretation and complete preceding records remain in sign
 `095d0c7`. No accepted body reading or native test is replayed. The three onboarding
 readers, source/vector/history/85-page duties and signed-adopter obligations remain
 open. Humanizer foreground use remains directly deferred; preserve its prepared full
-ZIP. Review after about sixty active minutes and before closeout.
+ZIP. The current source-only review also qualifies five historical official import
+packages against complete immutable publisher and native-backup bytes, including helpers
+and notices. Import labels did not establish local authorship. No package or binding
+changes occurred; current successor/update and native-use duties remain open. The original
+RepoWise owner received the typed-slot/Page-ID clarification; no file-target retry or
+MCP permission expansion occurred. Review after about sixty active minutes and before closeout.
 
 ## Facts
 
