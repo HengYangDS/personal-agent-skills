@@ -1117,4 +1117,138 @@
     ],
     "whole_goal_complete": false
   }
+,
+  "pipx1189_original_isolated_qualification_20261029": {
+    "observed_utc": "2026-10-29T09:22:13.278040+00:00",
+    "scope": "Original pipx1.18.9 wheel-only isolated source/dependency, retained-state version rollback and package withdrawal/refusal/restoration; no host installation-owner, user data, credential, model, foreground or service change.",
+    "predecessor": {
+      "commit": "00959647494fb20a79b86d9c5962db4522f75c0f",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/6",
+      "complete_utf8_sha256": "1d263e84baac5e0083fb67ef449e446c9a31385b3816ff6cefdbec6fec44a11e"
+    },
+    "decision": "Keep the existing Homebrew installation owner during the verified newly published official distribution lag. Do not patch its formula/libexec or add a parallel global pipx. Existing native supply owner performs the original update when the preferred official stable distribution carries the qualified source, or proposes a separately qualified single-owner official transition if the lag persists materially.",
+    "official_release": {
+      "version": "1.18.9",
+      "publisher": "pypa/pipx",
+      "tag_commit": "8ab8da96cc9b45cd92bfdf472fed550cb73ab88a",
+      "draft": false,
+      "prerelease": false,
+      "published_utc": "2026-10-29T06:37:22Z",
+      "url": "https://github.com/pypa/pipx/releases/tag/1.18.9",
+      "wheel_sha256": "55a473fe741d79d9989cb52079922088845f651122617c37ac115e72fe390112",
+      "PyPI_publisher_metadata": {
+        "kind": "GitHub",
+        "repository": "pypa/pipx",
+        "workflow": "release.yml",
+        "environment": "release"
+      },
+      "attestation_statement_wheel_digest_equal": true,
+      "cryptographic_attestation_verification": "Not performed; HTTPS registry publisher metadata and statement digest inspection are not complete Sigstore verification."
+    },
+    "source_and_dependencies": {
+      "runtime": "Native Python3.12.16; original UV wheel-only offline installation",
+      "resolved_production_packages": 7,
+      "new_dependency_names": 0,
+      "six_existing_dependency_versions_unchanged": true,
+      "exact_query_result_positions": 7,
+      "OSV_selected_matches": 0,
+      "scope": "No matches in the exact queried advisory database, not vulnerability-free or all Homebrew/Python3.15 transitive safety.",
+      "candidate_original_wheel_members": 183,
+      "native_GENERATED_RECORD_rows": 7,
+      "all183_complete_publisher_bytes_and_modes_equal": true,
+      "pipx_member_paths_relocated": "Original PEP427 .data/data entries spread to the owned venv data prefix, not missing source."
+    },
+    "native_lifecycle": {
+      "restored_complete_sources": [
+        {
+          "wheel": "pipx-1.18.9-py3-none-any.whl",
+          "complete_original_members_except_generated_RECORD": 57,
+          "all_complete_bytes_and_modes_equal": true
+        },
+        {
+          "wheel": "userpath-1.9.2-py3-none-any.whl",
+          "complete_original_members_except_generated_RECORD": 11,
+          "all_complete_bytes_and_modes_equal": true
+        },
+        {
+          "wheel": "click-8.5.0-py3-none-any.whl",
+          "complete_original_members_except_generated_RECORD": 21,
+          "all_complete_bytes_and_modes_equal": true
+        }
+      ],
+      "scope": "Isolated original pipx on Python3.12 with offline UV; not host Homebrew cutover or default Python3.15 acceptance.",
+      "withdrawal_native_list_empty": true,
+      "actual_command_refusal_after_withdrawal": true,
+      "restored_actual_command_version": "1.9.2",
+      "version_roundtrip": "1.18.9 -> 1.18.6 -> 1.18.9",
+      "unchanged_retained_payload": {
+        "files": 56,
+        "all_complete_preimage_hashes_equal_after_refusal_and_1189_1186_1189": true
+      },
+      "known_vulnerability_matches": 0,
+      "cryptographic_attestation_verification": "not performed; HTTPS registry publisher metadata and statement digest match only",
+      "all_seven_candidate_wheels_original_acceptance": [
+        {
+          "wheel": "argcomplete-3.7.2-py3-none-any.whl",
+          "complete_original_members_except_generated_RECORD": 22,
+          "all_complete_bytes_modes_equal": true
+        },
+        {
+          "wheel": "click-8.5.0-py3-none-any.whl",
+          "complete_original_members_except_generated_RECORD": 21,
+          "all_complete_bytes_modes_equal": true
+        },
+        {
+          "wheel": "filelock-4.2.4-py3-none-any.whl",
+          "complete_original_members_except_generated_RECORD": 27,
+          "all_complete_bytes_modes_equal": true
+        },
+        {
+          "wheel": "packaging-26.3-py3-none-any.whl",
+          "complete_original_members_except_generated_RECORD": 28,
+          "all_complete_bytes_modes_equal": true
+        },
+        {
+          "wheel": "pipx-1.18.9-py3-none-any.whl",
+          "complete_original_members_except_generated_RECORD": 57,
+          "all_complete_bytes_modes_equal": true
+        },
+        {
+          "wheel": "platformdirs-4.13.6-py3-none-any.whl",
+          "complete_original_members_except_generated_RECORD": 17,
+          "all_complete_bytes_modes_equal": true
+        },
+        {
+          "wheel": "userpath-1.9.2-py3-none-any.whl",
+          "complete_original_members_except_generated_RECORD": 11,
+          "all_complete_bytes_modes_equal": true
+        }
+      ]
+    },
+    "unsafe_recorded_configuration": {
+      "input": "Owned public empty config changed from0600 to0666, then restored0600; no real credential/configuration input.",
+      "upgrade": "Native structured status=error, exit1, refuses recorded --config-file another account can change.",
+      "outdated": "Native structured status=error, exit1, packages_checked=0, environment_outdated_check_failed.",
+      "retained_package_regular_nonbytecode_files_unchanged": 56
+    },
+    "caller_corrections": [
+      "First original UV compile refused simultaneous --no-build/--only-binary before resolution. Corrected by retaining only documented wheel-only selection; original refusal retained.",
+      "The first guessed raw changelog path returned404. Original GitHub latest-release/tag metadata supplied complete official notes; no unchanged request retry.",
+      "The first wheel-spread assertion assumed .data/data lived under site-packages. Native PEP427 prefix mapping corrected the caller; all183 final bytes/modes match. Not upstream corruption."
+    ],
+    "public_custody": {
+      "path": "provenance/capability-admission/pipx1189-original-qualification-20261029.zip",
+      "members": 55,
+      "bytes": 927463,
+      "sha256": "88eff39505482a1efff60fd2f5e29b00491a3fadc49450b7478bf7f6bdf5d717",
+      "all_payload_bytes_modes_and_CRC_equal": true
+    },
+    "next_native_action": "Existing Hermes/supply owner checks materially changed official Homebrew stable source, then qualifies that exact Python3.15/Brew artifact cutover and actual retained-consumer/version recovery. Reuse the accepted1.18.9 original wheel/dependency/lifecycle results while their inputs match; do not repeat unchanged Brew refresh or change project Python3.12 locks.",
+    "cleanup": {
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/pipx1189-qualification-20261029",
+      "status": "Pending only exact zero-holder cleanup after signed complete packet publication/readback; all foreign sources, native caches and user sessions preserved."
+    },
+    "whole_goal_complete": false
+  }
 }

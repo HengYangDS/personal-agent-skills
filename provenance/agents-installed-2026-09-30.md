@@ -149,8 +149,16 @@ natural selection, running-session effects and recovery are separate claims.
   The seven installed-package OSV results have no matches; full compiled safety is not
   proved. Preserve its 33 bytecode caches. Installed 1.18.6 matches the live Homebrew
   catalog, **not newest PyPI 1.18.9**; both official APIs confirm the distribution lag.
-  Newest-source qualification and one native update owner remain required. Do not
-  refresh unchanged metadata, patch Brew libexec or add another pipx installation.
+  [Official 1.18.9 isolated qualification](capability-admission/native-approved-supply-20261027.json#/pipx1189_original_isolated_qualification_20261029)
+  now passes seven wheel-only production packages, unchanged six dependency versions,
+  zero selected OSV matches and all 183 complete publisher bytes/modes. Original
+  Python 3.12/offline UV refuses unsafe recorded configuration, preserves the retained
+  package through 1.18.9 → 1.18.6 → 1.18.9, and withdraws/refuses/restores its actual
+  command. The complete 55-member original packet retains all results and caller failures.
+  Keep Homebrew as the single host owner while its newly published distribution lags;
+  host cutover, Python 3.15 acceptance and full Sigstore verification remain unproved.
+  The existing supplier resumes on a materially changed official distribution; do not
+  refresh unchanged metadata, patch Brew libexec or add another global pipx.
 
   [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
   has source/signature acceptance, not complete dependency scanning or actual downgrade.
