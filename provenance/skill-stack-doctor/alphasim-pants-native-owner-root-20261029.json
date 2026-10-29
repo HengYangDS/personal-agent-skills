@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-10-29T01:17:44.267825+00:00",
+  "owner": "Root independent public acceptance; original adopter is sole source writer",
+  "producer_thread_id": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+  "scope": "One working-candidate Pants native-owner migration, not whole adopter delivery",
+  "predecessor_commit": "724578ca6a48da8b4ef8b68645180cf7731e1f01",
+  "complete_originals": {
+    "path": "provenance/skill-stack-doctor/alphasim-pants-native-owner-originals-20261029.zip",
+    "sha256": "9410367a644b8b46a67dba4e802c46db1d33d2888cae6f90468c2c8fd7cf3a75",
+    "bytes": 105100,
+    "members": 37,
+    "complete_bytes_and_modes_verified": true,
+    "source_binding_member": "native/native-pants-owner-closeout-binding-20261029.json",
+    "root_observations_member": "root-observations.json",
+    "scan_member": "scan.json"
+  },
+  "current_candidate_binding": {
+    "head": "0053d307af1e2786ea6ccdc14fc6325582ad158f",
+    "source_rows": 12,
+    "present_complete_files": 11,
+    "retired_launcher_rows": 1,
+    "current_hash_and_mode_mismatches": [],
+    "binding_captured_at_utc": "2026-10-29T01:10:46.615791+00:00",
+    "source_index_metadata_preserved": true,
+    "not_a_signed_source_or_release": true
+  },
+  "native_execution": {
+    "graph_before_lines": 1179,
+    "initial_native_graph_bytes_equal": true,
+    "candidate_graph_lines": 1178,
+    "removed_targets": [
+      "//tools/quality/gates/pants_runner.py:../../../tools"
+    ],
+    "added_targets": [],
+    "graph_exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "warnings_preserved": "Complete bootstrap, native-install and ignored non-global credential-command warnings remain in the archive; no credential configuration changed.",
+    "final_test_count": 77,
+    "final_test_exit_code": 0,
+    "final_test_runtime": "Python 3.14.10",
+    "final_test_original_member": "native/native-pants-cache-owner-final-acceptance-20261029.stdout.log",
+    "final_test_stdout_sha256": "209dfafc51613395d18383acaf3fd58b752456b8eb7bed192aefa1f1f973784a",
+    "former_failure_count": 19,
+    "former_pass_count": 42,
+    "failure_original_member": "native/native-pants-owner-final-green-20261029.stdout.log",
+    "failure_stdout_sha256": "a1b96a9da4f7420647d04f83921b68ea098469632de2ecb5ce1f1da924ce4bdd",
+    "regression_cause": "Unused pants_cache_dir survived in the local-state path contract/defaults/fixtures after the native cache owner moved. The source writer removed those stale descriptors; neither old cache recreation nor weakened physical validation is the repair.",
+    "ruff_check_and_format_exit_codes": [
+      0,
+      0
+    ],
+    "taplo_exit_code": 0,
+    "static_original_member": "native/native-pants-owner-closeout-static-20261029.json"
+  },
+  "native_markdown_boundary": {
+    "exit_code": 0,
+    "prettier_two_selected_files": "pass",
+    "markdownlint_terminal_text": "Summary: 0 issues in 0 files",
+    "lint_input_coverage": "unproved; exit zero and zero issues do not prove the selected two files were linted",
+    "complete_original_member": "native/native-pants-repository-markdown-check-20261029.stdout.log",
+    "no_new_refusal_or_blanket_pass_inferred": true
+  },
+  "native_owner_retirement": {
+    "successor": "/Users/yheng/.local/share/mise/installs/github-pantsbuild-scie-pants/0.13.2/pants",
+    "successor_sha256": "a6f3231413ca1f793caffa621171a4b1a0158e7488cd0b5bb3e742cb99cc72a8",
+    "successor_mode": "0755",
+    "exact_absent_paths": [
+      "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/tools/quality/gates/pants_runner.py",
+      "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/runtime/tool-cache/pants",
+      "/Users/yheng/.local/share/mise/installs/scie-pants/0.13.2"
+    ],
+    "pants_cache_dir_declaration_absent": true,
+    "old_allowed_build_cache_entries_absent": true
+  },
+  "remaining_acceptance": {
+    "all_eight_goal_groups_open": true,
+    "original_python312_acceptance": "not qualified by this Python3.14.10 test run; retain the independent inherited gate",
+    "alphasim_native_status": "pass is admission, not full repository proof",
+    "di_effect_native_status": "block with 14 exact gaps retained in native/native-pants-owner-closeout-current-status-di-effect-20261029.json",
+    "supply": "Both original runtimes remain alpha.17; preserve direct user alpha.18 deferral",
+    "source_publication_and_exact_HEAD_CI": "unproved",
+    "full_repo_markdown_OpenSpec_and_adopter_closure": "unproved",
+    "humanizer": "not uploaded; direct foreground deferral remains unchanged"
+  },
+  "housekeeping": {
+    "root_stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/alphasim-pants-native-owner-20261029",
+    "exact_files_removed": 37,
+    "exact_child_directories_removed": 18,
+    "root_stage_absent": true,
+    "native_lsof_exit_code": 1,
+    "native_lsof_output_empty": true,
+    "archive_custody_verified_before_removal": true,
+    "producer_originals_source_index_Lease_and_foreign_work_retained": true,
+    "no_source_runtime_session_model_credential_or_skill_selection_write": true
+  },
+  "next_action": "Existing source/adopter owner resolves native lint input coverage and the remaining source/runtime/proof boundaries without replaying this unchanged 77-test/graph acceptance. Root qualifies the next materially changed original receipt."
+}

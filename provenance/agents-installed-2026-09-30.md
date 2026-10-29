@@ -49,13 +49,19 @@ natural selection, running-session effects and recovery are separate claims.
   once/twice follow-up gates remain with their original owners. [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
   has source/signature acceptance, not complete dependency scanning or actual downgrade.
   ToolHive and Toolport remain retired; preserve OrbStack and all named recovery owners.
-- **Closeout:** signed `80c9b40` and its three complete remote blobs/modes are verified.
-  The later signed checkpoint compaction preserves all eight actions. This increment
-  changes current RepoWise facts and actions 0/1/3, including the direct foreground
-  deferral; consumers, protected files and publisher sources remain unchanged. The
-  native owner archived all 46 originals and released two private recovery copies;
-  Root verified their exact absence without reading or hashing their contents. Reuse
-  the unchanged 20-test acceptance; no tests or implementation changed in this increment.
+  [The Pants native-owner candidate](skill-stack-doctor/alphasim-pants-native-owner-root-20261029.json)
+  retains all business graph targets and passes 77 tests on actual Python 3.14.10.
+  The stale cache descriptors, old launcher and exact obsolete cache are gone;
+  all 12 selected source bindings match, and complete 19-failure originals remain.
+  Ruff/Taplo pass. Prettier accepts two files, but native lint reports zero files:
+  input coverage, Python 3.12 and complete signed adopter delivery remain unproved.
+- **Closeout:** signed `724578c` and its complete remote tree/blobs/modes were verified
+  before this batch. This increment changes action 4 only; all other actions, source
+  packages, library IDs, choices and predecessor commitments remain unchanged.
+  The complete 37-member Pants original/candidate archive passes byte/mode and
+  native Gitleaks checks. Its exact Root-owned temporary stage is absent after
+  zero-holder and full-custody verification; producer originals and foreign lanes remain.
+  No tests or vendor/runtime implementation were changed or rerun by Root.
 
 ### Unproved scope and next actions
 
@@ -99,13 +105,13 @@ JSON owner binds the exact section bytes/digest. No historical Git object, follo
 outcome section, original receipt, publisher package, model, credential or consumer
 selection changes. This is forward compaction, not completion or lost evidence.
 
-The closeout review was 2026-10-29 08:48 Asia/Shanghai. Root independently verified
-the changed original MCP body/stale result and all 46 complete native-owner archive
-originals, with exact metadata-only absence of its released copies. The reader sample
-closes its former discrepancy, not current graph/vector/85-page or whole-goal acceptance.
-The user deferred foreground Humanizer upload. Continue the existing preserving refresh
-entrance and source/history/vector duties; no repeated export, GUI attempt or diagram.
-Review after about sixty active minutes and before closeout; no scheduler or catch-all sweep.
+The closeout review was 2026-10-29 09:16 Asia/Shanghai. Root independently accepted
+this scoped Pants correction against its current complete binding, actual Python 3.14.10,
+original graph/test/static output and preserved regression failure. Native lint input
+coverage and full adopter/proof/source delivery remain open; the original writer alone
+handles those boundaries. The complete preceding checkpoint remains at signed `724578c`.
+Humanizer foreground use is still deferred. No repeated export, GUI attempt, unchanged
+test or diagram; review after about sixty active minutes and before closeout.
 
 ## Facts
 
