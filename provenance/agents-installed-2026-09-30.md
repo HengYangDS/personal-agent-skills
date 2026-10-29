@@ -99,7 +99,7 @@ natural selection, running-session effects and recovery are separate claims.
   candidate_base_stale and refresh preview refuses the dirty lane. Broader tracked-diff
   preservation is original-writer-reported, not independently re-proved. Host Prettier
   3.9.10 does not qualify repo-pinned 3.9.9 or hosted execution.
-  [Node/npm native closeout](provenance/capability-admission/native-approved-supply-20261027.json#/node_npm_native_closeout_and_Hermes_PDF_boundary_20261029) now independently qualifies
+  [Node/npm native closeout](capability-admission/native-approved-supply-20261027.json#/node_npm_native_closeout_and_Hermes_PDF_boundary_20261029) now independently qualifies
   all 26 complete archive originals, 26 native AppleDouble pairs and both exact backup
   symlink preimages with their metadata. All named loose originals and duplicate links
   are absent. Initial extra-member rejection was Root ignoring native AppleDouble,
