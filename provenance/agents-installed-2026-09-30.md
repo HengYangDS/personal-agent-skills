@@ -123,6 +123,17 @@ natural selection, running-session effects and recovery are separate claims.
   not archive corruption; exact paired names and native format were qualified unchanged.
   Original Node 26.13.0/npm 12.2.1 installation tests are not replayed. The old Node keg
   still has 59 Root-observed holders and remains retained with its native recovery owner.
+
+  [agent-browser 0.41.0](capability-admission/native-approved-supply-20261027.json#/agent_browser041_native_20261029)
+  is now upgraded through its sole original Homebrew owner. All 344 source packages
+  are covered; six advisory matches/five IDs are unchanged, not fixed. Original offline
+  MCP metadata/access-flag refusal and exact new-keg native tests pass. Default `brew test`
+  selected old 0.40; that preserved result is not 0.41 acceptance. Native prefix/SBOM
+  changes are separately qualified. Complete evidence is preserved; exact temporary
+  cleanup follows signed publication/readback. Retain the unchanged old keg for its
+  named recovery consumer. No browser, foreground, model or user-session operation;
+  warm use, triggering and actual downgrade remain unproved.
+
   [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
   has source/signature acceptance, not complete dependency scanning or actual downgrade.
   ToolHive and Toolport remain retired; preserve OrbStack and all named recovery owners.
@@ -146,6 +157,7 @@ natural selection, running-session effects and recovery are separate claims.
   reports 24 invalid-depth parity evidence files and one invalid-topic directory.
   Preserve their originals and references; resolve them through the existing owner,
   not deletion by assumption or relaxed layout.
+
 - **Closeout:** signed `8c3e243` retains this increment's complete predecessor and
   exact checkpoint/action digests. Only actions 1 and 3 change: accept actual native
   fourteen-Page/two-vector restoration and two additional complete original Root MCP

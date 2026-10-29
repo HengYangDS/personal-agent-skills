@@ -793,5 +793,221 @@
     "next_action": "Reuse this closed26-file/two-link acceptance. Existing native consumer owners release old Node only through already-admitted lifecycles; Hermes resolves remaining original successor/use/withdraw/refuse/restore and RepoWise85 preserving entrance. No unchanged install/reset/repair/test replay.",
     "all_eight_outcomes_open": true,
     "whole_goal_complete": false
+  },
+  "agent_browser041_native_20261029": {
+    "observed_at_utc": "2026-10-29T08:16:24.387838+00:00",
+    "scope": "Original Homebrew agent-browser0.40.0 -> official stable0.41.0; complete public source/security/offline-control/native-test/cutover custody. No foreground, browser/model/user-session/configuration or project dependency changes.",
+    "predecessor": {
+      "commit": "f01588b1773d1093a3d2fd8f4457477db63a22d2",
+      "receipt_path": "provenance/capability-admission/native-approved-supply-20261027.json",
+      "all_existing_values_preserved": true,
+      "progress_path": "provenance/agents-installed-2026-09-30.json",
+      "changed_pointer": "/next_actions/6",
+      "complete_action_utf8_sha256": "bb411e832a162e1b3ec9399002abb4b823102eea7982ad70bd56f1cc5539cc1b"
+    },
+    "native_owner": "homebrew/core; original brew upgrade agent-browser; no source build, browser install/download, second manager or vendor patch",
+    "official_stable": {
+      "url": "https://github.com/vercel-labs/agent-browser/releases/tag/v0.41.0",
+      "tag": "v0.41.0",
+      "published_at": "2026-10-29T02:52:55Z",
+      "draft": false,
+      "prerelease": false,
+      "original": "official-release.json"
+    },
+    "original_bottle": {
+      "path": "/Users/yheng/Library/Caches/Homebrew/downloads/3b08fd33fa5bbd3fe2aaa4fd278aee6c72bd7f9dcf63bcd2a762aab09db9c95c--agent-browser--0.41.0.arm64_golden_gate.bottle.tar.gz",
+      "bytes": 6632377,
+      "sha256": "30dd23fdcfcb6cfc512ad2b139e189c20a85380a972a2562eaceadb370c38744",
+      "members": 78,
+      "source": "homebrew/core official arm64_golden_gate bottle",
+      "extracted_root": "/Users/yheng/projects/personal-agent-skills/build/evidence/agent-browser041-upgrade-20261029/agent-browser/0.41.0"
+    },
+    "original_sources": {
+      "new_sha256": "20b13ab1f5e260f182291200f1e0945202160677f290b2b2fc2626a5f520352e",
+      "old_sha256": "f28a4f0b4d5d6eff4925a2b442d5d930c96ed6932f283f014dd120dc1bc174ef",
+      "complete_consumed_files": [
+        {
+          "path": "old-source/LICENSE",
+          "bytes": 10931,
+          "sha256": "014bb31e83d5c2e76aea1cc6e82217346ab41362f32cb355ad0f5c10aa0aeaff"
+        },
+        {
+          "path": "old-source/cli/Cargo.lock",
+          "bytes": 83234,
+          "sha256": "f35ff4ca8fc710e185627ae033704976711ed2164aa6e4c34fce0a54c0b85a96"
+        },
+        {
+          "path": "old-source/cli/Cargo.toml",
+          "bytes": 2091,
+          "sha256": "47de6d5fd5b48e2923fe31221c1d68a6e72ce343e9617dca5e70004ad1ea1e1c"
+        },
+        {
+          "path": "old-source/package.json",
+          "bytes": 2273,
+          "sha256": "1649d285e324642699b421f53be70371237d8c5b364b501708e34d99bc2efd9c"
+        },
+        {
+          "path": "new-source/LICENSE",
+          "bytes": 10931,
+          "sha256": "014bb31e83d5c2e76aea1cc6e82217346ab41362f32cb355ad0f5c10aa0aeaff"
+        },
+        {
+          "path": "new-source/cli/Cargo.lock",
+          "bytes": 83234,
+          "sha256": "cd3424a81545279477414e913a30d40627586c9f1422f4a228f3f391d14b4302"
+        },
+        {
+          "path": "new-source/cli/Cargo.toml",
+          "bytes": 2091,
+          "sha256": "b1b613ebd6230c8298e17b2fee8e5430e5cfe409c93e4bf4d421a191e0b9f56e"
+        },
+        {
+          "path": "new-source/cli/mcp.rs.original",
+          "bytes": 215830,
+          "sha256": "8a5354d50d6158e17b9f6fb59ae061ed050ada151e958dcc1654f428cadaabef"
+        },
+        {
+          "path": "new-source/package.json",
+          "bytes": 2398,
+          "sha256": "62ace7b2ce6f796ad74bba5a2ce0b85012986db7cfe1bca564bb1f431a569343"
+        }
+      ],
+      "fixed_guard_source": "new-source/cli/mcp.rs.original:2554:2644; argument refusal before run_cli"
+    },
+    "security": {
+      "old_new_Cargo_package_counts": [
+        344,
+        344
+      ],
+      "no_added_or_changed_nonroot_dependency": true,
+      "saved_Syft_all344_name_version_records_equal_new_lock": true,
+      "root_source_normalization": "Syft empty string versus absent Cargo source denotes local root package; no coverage gap",
+      "same_complete_Grype_database_identity": true,
+      "database_status": {
+        "schemaVersion": "v6.1.10",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-10-28T00:24:28Z_1793168610.tar.zst?checksum=sha256%3Ab08902b91738f1a9bc7fd61942f331d8e5e76a5df0c0b5f8c17c18bd787ee278",
+        "built": "2026-10-28T06:23:30Z",
+        "path": "/Users/yheng/Library/Caches/grype/db/6/vulnerability.db",
+        "valid": true
+      },
+      "old_new_each_match_count": 6,
+      "distinct_advisory_ids": 5,
+      "unchanged_advisory_pairs": [
+        [
+          "GHSA-2mjx-qc3c-rqvc",
+          "rustls",
+          "0.23.37"
+        ],
+        [
+          "GHSA-c8m5-c952-6cm4",
+          "rustls",
+          "0.23.37"
+        ],
+        [
+          "GHSA-cq8v-f236-94qc",
+          "rand",
+          "0.8.5"
+        ],
+        [
+          "GHSA-cq8v-f236-94qc",
+          "rand",
+          "0.9.2"
+        ],
+        [
+          "GHSA-h2v8-394m-p7vv",
+          "rustls",
+          "0.23.37"
+        ],
+        [
+          "GHSA-w44r-93j7-qv28",
+          "rustls",
+          "0.23.37"
+        ]
+      ],
+      "new_advisory_pairs": 0,
+      "old_new_binary_package_matches": [
+        0,
+        0
+      ],
+      "limits": "Compiled inclusion/exploitability and complete embedded dependency safety unproved. Four saved Grype outputs are complete valid JSON; prior execution reported exit0. Syft final process exit/assertions at missing50445 are unrecovered; current coverage derives saved complete JSON. No scans repeated. Zero binary matches are not vulnerability-free.",
+      "caller_correction": "Earlier cataloged_packages=0 read a nonexistent Grype field; not zero-package evidence"
+    },
+    "offline_controls": {
+      "complete_originals": "offline-controls.json; profiles/guard/unknown stdout+stderr",
+      "native_exits": [
+        0,
+        2,
+        2
+      ],
+      "version_meta": "0.41.0",
+      "refusal": "Tool arguments may not set --allowed-domains",
+      "scope": "Standalone MCP profile discovery and argument/unknown-tool refusal only; not Root connected MCP, warm Skill use or natural triggering"
+    },
+    "installed": {
+      "version": "0.41.0",
+      "PATH_literal": "../Cellar/agent-browser/0.41.0/bin/agent-browser",
+      "opt_literal": "../Cellar/agent-browser/0.41.0",
+      "all77_bottle_objects_qualified": {
+        "at_utc": "2026-10-29T08:12:39.281311+00:00",
+        "all_candidate_objects": 77,
+        "native_prefix_relocations": [
+          "libexec/lib/node_modules/agent-browser/bin/agent-browser.js",
+          "libexec/lib/node_modules/agent-browser/scripts/check-version-sync.js",
+          "libexec/lib/node_modules/agent-browser/scripts/copy-native.js",
+          "libexec/lib/node_modules/agent-browser/scripts/postinstall.js",
+          "libexec/lib/node_modules/agent-browser/scripts/sync-version.js"
+        ],
+        "all_prefix_relocations_exact": true,
+        "native_SPDX": {
+          "unchanged_primary_source_package": true,
+          "runtime_packages_match_install_receipt": 25,
+          "native_added_compiler_and_bottle": 2,
+          "unchanged_other_fields": true
+        },
+        "two_native_link_modes": "0777 bottle -> 0755 installed; literals unchanged; original native Brew generated these two links",
+        "old_keg_all_manifest_bytes_modes_owners_literals_unchanged": 79,
+        "old_keg_retained": "/opt/homebrew/Cellar/agent-browser/0.40.0",
+        "actual_downgrade_unproved": true,
+        "first_brew_test_wrong_version": "Unqualified0.41 claim: default brew test used0.40 recipe despite current API bottle. Preserved complete original; original exact new-keg .brew path test subsequently used0.41."
+      },
+      "upgrade_exit": 0,
+      "exact_new_recipe_test_exit": 0,
+      "exact_recipe": "brew test /opt/homebrew/Cellar/agent-browser/0.41.0/.brew/agent-browser.rb",
+      "native_tests": "version, no-daemon session list, unknown-command refusal; native formula denies network",
+      "original_test_streams": "brew-test041.out/.err/-exit.json",
+      "caller_discrepancy": "Default brew test selected retained0.40 recipe; preserved complete result is not0.41 evidence. Exact original new-keg recipe test subsequently used0.41."
+    },
+    "public_custody": {
+      "path": "provenance/capability-admission/agent-browser041-native-20261029.zip",
+      "bytes": 200893,
+      "sha256": "4dc19fb37c135adbd7a81acdcfd0641b503f55825ff4a97887317468eb4f9245",
+      "members": 65,
+      "all_complete_bytes_modes_CRC_equal": true,
+      "private_stores_or_credentials": false,
+      "bulk_bottle_and_runtime_copies_in_Git": false,
+      "consumer": "Native source/security/cutover and exact stage-cleanup acceptance",
+      "exit_condition": "Retain unique complete originals, refusals and caller corrections until a successor preserves their full evidence"
+    },
+    "recovery": {
+      "old_keg": "/opt/homebrew/Cellar/agent-browser/0.40.0",
+      "all79_preimage_objects_bytes_modes_owners_literals_unchanged": true,
+      "actual_downgrade_executed": false,
+      "current_consumer": "Existing actual-consumer/native version-recovery follow-up",
+      "next_action": "Qualify remaining original-consumer/use and native version-recovery without user-session restart; release old keg only through original Brew after exact holders and this recovery consumer release. Do not replay accepted offline controls.",
+      "review_on": "2026-10-30",
+      "native_source_bottle_caches": "Preserved under original Homebrew owner, outside stage cleanup"
+    },
+    "cleanup": {
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/agent-browser041-upgrade-20261029",
+      "controlled_manifest": "cleanup-controlled-manifest.json in public archive",
+      "state": "Awaiting signed remote readback; then exact hash/mode-qualified public stage retirement, no-follow",
+      "preserved": "Both native kegs/caches, foreign state, credentials, models, foreground and ChatGPT/Codex sessions"
+    },
+    "other_updates_untouched": [
+      "Atuin18.24.2->18.24.3",
+      "Pandoc3.12.1->3.13",
+      "pipx1.18.5->1.18.6"
+    ],
+    "whole_goal_complete": false
   }
 }
