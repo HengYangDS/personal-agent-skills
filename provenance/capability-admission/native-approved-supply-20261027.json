@@ -1375,6 +1375,65 @@
       "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/pipx1189-native-owner-transition-20261029",
       "status": "Pending only exact zero-holder/manifest no-follow cleanup after complete signed publication/readback"
     },
-    "whole_goal_complete": false
+    "whole_goal_complete": false,
+    "native_exact_cleanup_20261029": {
+      "observed_utc": "2026-10-29T10:11:27.472108+00:00",
+      "subject_commit": "a3d1aeea676e47d7a373a83def688058532dca3a",
+      "publication": {
+        "head": "a3d1aeea676e47d7a373a83def688058532dca3a",
+        "native_push_terminal_exit": 0,
+        "local_signature_valid": true,
+        "GitHub_signature_verified": true,
+        "all_remote_tree_entries_equal": 6885,
+        "all_four_changed_complete_blobs_equal": [
+          {
+            "path": "provenance/agents-installed-2026-09-30.json",
+            "git_blob": "6b13a4f443a8cbf6a764b73760b5d1ad20ee2d3e",
+            "bytes": 3391826,
+            "sha256": "1d200e6a44fecff2afb9a71a1013f0abc8f75499d9ce199dbcd2625403bd0030",
+            "complete_remote_bytes_equal": true
+          },
+          {
+            "path": "provenance/agents-installed-2026-09-30.md",
+            "git_blob": "3960379634aa49c7a46a807aeb924c9569b64d9a",
+            "bytes": 333317,
+            "sha256": "f76fba4b4437e2aba2411b16807ac8729a93088cf9d857d1b290a187ca328408",
+            "complete_remote_bytes_equal": true
+          },
+          {
+            "path": "provenance/capability-admission/native-approved-supply-20261027.json",
+            "git_blob": "9cf122ed4f574dabe5e320654bfea786c3257bb4",
+            "bytes": 79316,
+            "sha256": "5fa7f4f2284c8e3a5a25ceacf6dc5b491548a8e4602f6923b32dbe948e777bdf",
+            "complete_remote_bytes_equal": true
+          },
+          {
+            "path": "provenance/capability-admission/pipx1189-native-owner-transition-20261029.zip",
+            "git_blob": "cfa9e67b98b30dbaebe7a18246d40a45c9a8fb4c",
+            "bytes": 76656,
+            "sha256": "08ac2ee687ee24930abeb4e8ec09ecf32ebd199955074ec29ca08398fed8112b",
+            "complete_remote_bytes_equal": true
+          }
+        ],
+        "source_tree_clean": true
+      },
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/pipx1189-native-owner-transition-20261029",
+      "exact_parent": "/Users/yheng/projects/personal-agent-skills/build/evidence",
+      "zero_holders_lsof_exit": 1,
+      "controlled_objects_including_root": 1210,
+      "regular_files": 1001,
+      "directory_objects": 186,
+      "symlink_objects": 23,
+      "logical_regular_bytes": 19431282,
+      "generated_runtime_metadata_only_objects": 859,
+      "complete_immediate_preimage_type_mode_owner_inode_link_or_public_hash_equal": true,
+      "all_removals_no_follow_deepest_first": true,
+      "stage_absent": true,
+      "both_complete_public_packets_unchanged": true,
+      "physical_reclamation": "Not measured",
+      "preserved_native_pipx_version": "1.18.9",
+      "scope": "Only Root-owned accepted native transition rehearsal; no global UV cache, foreign stage, Skill selection, native data, Agent model/session, credential or foreground operation.",
+      "whole_goal_complete": false
+    }
   }
 }

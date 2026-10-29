@@ -159,8 +159,9 @@ natural selection, running-session effects and recovery are separate claims.
   Original Brew uninstall removes the old keg, opt and five prefix links, retaining Python
   and its dependencies. The complete 106-member new public packet reuses the immutable
   [prior qualification](capability-admission/native-approved-supply-20261027.json#/pipx1189_original_isolated_qualification_20261029)
-  custody; that packet and its accepted 898-object cleanup are unchanged. Only this batch's
-  exact temporary stage awaits signed publication/readback and no-follow cleanup. Existing
+  custody; that packet and its accepted 898-object cleanup are unchanged. Signed publication
+  and complete remote readback now pass; this batch's exact temporary stage is absent after
+  zero-holder, full-preimage and no-follow cleanup. Existing
   real-consumer, warm/guest, version-recovery and named old-keg obligations remain open.
 
   [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
