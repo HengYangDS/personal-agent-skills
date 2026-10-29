@@ -54,8 +54,21 @@ natural selection, running-session effects and recovery are separate claims.
   Root verifies ten complete public recovery originals and exact scratch/sidecar/loose-file
   absence. Full Page/PageVersion/vector restoration remains native-writer-qualified;
   production refresh, post-regrouping history preservation and live recovery remain open.
-  The original source owner is implementing the required upstream archive repair.
-  Reuse this evidence without another calculation, recovery test or private-store read.
+  [The native archive precondition](skill-stack-doctor/repowise-official059-archive-root-20261029.json)
+  now has independent full-source and installed-product qualification: 7,244 fixed
+  source files, 2,375 product files and 135 unchanged native constraints. Official
+  PR 4929 is ready; eleven CI checks succeed and integration is skipped. The local
+  carry is based on exact official 0.59.0, not unreleased main or an upstream release.
+  Three released recovery/build targets are absent; required stock/candidate wheels
+  and complete originals remain with the native writer. Original reports show six
+  missing-archive RED cases, 126 archive-contract passes and 80 sibling passes; Root
+  reruns no tests and does not read private stores. Actual populated recovery remains
+  native-writer-qualified; real annotations were absent, with note coverage fixture-only.
+  The real writer is still live, not accepted complete. Its original caller bound is
+  3,600 seconds, distinct from the read-only full-Git calculation's 1,800 seconds.
+  The former full-docs 1,800-second next action was a source-summary error, not human
+  authority. Preserve the original handle, inputs and both contracts; no restart,
+  new numerical approval or model-timeout change is claimed.
   [Original warm health reading](skill-stack-doctor/hermes-warm-repowise-root-20261028.json)
   is accepted, not a fresh index. [RepoWise REST qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_server_admission_20261029)
   proves generation is skipped but retirement still deletes page history and vectors.
@@ -228,15 +241,14 @@ natural selection, running-session effects and recovery are separate claims.
   Preserve their originals and references; resolve them through the existing owner,
   not deletion by assumption or relaxed layout.
 
-- **Closeout:** this batch advances only stable-supply action 6 from an unknown
-  Haskell build inventory to an exact official-source inventory with two preserved
-  package-level risks. Signed `021acc5` retains the complete predecessor checkpoint
-  and all prior actions. All seven other actions, recovery duties and eight open
-  outcomes remain unchanged. Complete public originals have verified local archive
-  custody. Signed publication and all four complete remote blobs now match; only
-  the 19 exact temporary public files and their directory are retired. No Skill, deployment, vendor source,
-  model, credential, user session or foreground changes are made. Final runtime
-  security remains separate from build-input coverage.
+- **Closeout:** this batch advances only MCP action 3: the source/archive precondition
+  and current installed product are qualified, and the full-writer/read-only budget
+  conflation is corrected at this progress owner. Signed `dd33a06` preserves the
+  complete prior checkpoint and all actions, including accepted Pandoc closeout.
+  All seven other actions and eight open outcomes remain required. No Root service,
+  model, credential, private-store, user-session or foreground mutation occurred.
+  Original source/recovery owners retain the live operation and necessary originals;
+  source parity and CI do not complete actual model-body or warm-consumer acceptance.
 
 ### Unproved scope and next actions
 
@@ -272,8 +284,12 @@ natural selection, running-session effects and recovery are separate claims.
    bodies and three separate Page-ID reads. The native exact fourteen-Page/two-vector
    restoration is accepted, not the broader refresh route. Qualify supported preserving
    current-source/graph/document/vector refresh for the approved current selection,
-   approximately 94 model bodies plus one free template page, then complete
-   warm/connected lifecycle, full crash/version recovery, unified GUI/catalog and consent.
+   approximately 94 model bodies plus one free template page, on the original live
+   writer and its 3,600-second caller deadline. The separate 1,800-second read-only
+   calculation is not its timeout. Reuse the accepted stable archive/source/installed
+   package and ready-PR checks; resolve stale dependents against the approved scope,
+   then complete warm/connected lifecycle, full crash/version recovery,
+   unified GUI/catalog and consent.
    After publication, release only `repowise#1ebb20b72948` for native exact retirement;
    retain full snapshots and failed readers. Do not infer checkpoint causality, repeat
    accepted reads/registration, or retry unchanged traversal or unqualified generation.
