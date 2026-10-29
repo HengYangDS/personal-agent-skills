@@ -1850,15 +1850,69 @@
       ],
       "protected_model_library_boundary_still_unqualified": true,
       "annotated_tag": "35f8aa3b71a0c57e56b2f38e81ce620e7f762188",
-      "tag_target_commit_unverified": "Original gh git/tags request returned TLS handshake timeout. The aggregate shell exit0 belongs to later successful reads, not this request. No unchanged retry or authentication inference."
+      "tag_target_verified": {
+        "commit": "8c63c5b7873c6aa7aa797aa17f481d5fa8301876",
+        "reader": "Anonymous original git ls-remote, annotated tag and peeled target",
+        "signature_unproved": true,
+        "predecessor_failure": "0bef7f04d949837a8fe887517d5ac0d6007deb64:provenance/capability-admission/management-comparison-20261022.json#/native_stable_and_Library_boundary_20261029/fixed_original_source/tag_target_commit_unverified"
+      }
     },
     "upstream_issue": {
       "url": "https://github.com/yetone/magpie/issues/3291",
       "state": "OPEN",
-      "updated_at": "2026-10-22T15:34:24Z",
-      "comments": 0
+      "opening_record_observed_updated_at": "2026-10-22T15:34:24Z",
+      "followup": {
+        "url": "https://github.com/yetone/magpie/issues/3291#issuecomment-6497309698",
+        "created_at": "2026-10-29T12:57:59Z",
+        "author": "HengYangDS",
+        "complete_body_readback_equal": true,
+        "complete_body": "Source-only follow-up, 2026-10-29; no newer binary execution or production incident is claimed.\n\nAt v0.1.2038, peeled commit `8c63c5b7873c6aa7aa797aa17f481d5fa8301876`, the CLI still invokes model migrations before both Library and Update dispatch:\n\n- [`main.go:260`](https://github.com/yetone/magpie/blob/8c63c5b7873c6aa7aa797aa17f481d5fa8301876/internal/cli/main.go#L260): `agent.RenameLegacy()` inside `startUp()`.\n- [`main.go:338`](https://github.com/yetone/magpie/blob/8c63c5b7873c6aa7aa797aa17f481d5fa8301876/internal/cli/main.go#L338): `startUp()` precedes [`update` and `library` dispatch](https://github.com/yetone/magpie/blob/8c63c5b7873c6aa7aa797aa17f481d5fa8301876/internal/cli/main.go#L490-L493).\n\nThis also matters for `update check` / channel inspection: those are not a demonstrated migration-free inspection entrance. Help is handled earlier, but help alone does not supply actual Library/update state.\n\nThe [native Stable-channel source](https://github.com/yetone/magpie/blob/8c63c5b7873c6aa7aa797aa17f481d5fa8301876/internal/update/notes.go#L157-L176) describes a weekly delayed selection plus urgent releases. I am keeping that distinct from GitHub's non-prerelease classification; neither a blind downgrade nor changing a user's channel is an appropriate workaround.\n\nPlease point to a supported migration-free inspection/Library boundary if one exists. Normal intentionally selected model/gateway migrations should remain intact. The runtime reproduction in the opening report remains limited to 0.1.1322; this follow-up is exact-version source evidence only.",
+        "complete_body_sha256": "41fbab2db814281d5f1e2fb9c50b923ea61f4921ce0fbfa198de5b806a12bf93",
+        "scope": "Exact 0.1.2038 source-only update/Library startup and native Stable-channel boundary; no new runtime reproduction or vendor modification."
+      }
     },
     "decision": "Preserve original Skills Manager and all native MCP/model/session owners. Do not equate Brew/GitHub/latest Every with product Stable or launch the installed Magpie to inspect its channel. Original source and installation owner must qualify a supported Stable transition without model/session/App maintenance before changing this installation; no blind downgrade, parallel cask, wrapper or vendor patch. Consolidated takeover remains unqualified.",
+    "native_channel_and_inspection_decision": {
+      "observed_at_utc": "2026-10-29T12:59:23Z",
+      "fixed_commit": "8c63c5b7873c6aa7aa797aa17f481d5fa8301876",
+      "release": {
+        "url": "https://github.com/yetone/magpie/releases/tag/v0.1.2038",
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2026-10-29T10:24:48Z",
+        "qualification": "GitHub non-prerelease status does not select the product Stable channel."
+      },
+      "channel_source": {
+        "path": "internal/update/notes.go",
+        "blob": "d2bcf97210070589abb5988aeb7f809df37769ac",
+        "bytes": 9135,
+        "sha256": "6beda370e9cb40a5e6fd6e216541436a8b065ab1d3203de5affcf1f107afbad9",
+        "lines": [157, 178],
+        "result": "Stable selects the newest release aged three days at Monday 00:00 UTC, plus urgent releases; it is a delayed channel, not the Every feed."
+      },
+      "installed_version_source": {
+        "ref": "v0.1.1927",
+        "path": "internal/cli/main.go",
+        "blob": "b9ea1484f62c2fa0ec1d9dcdc0044f228faf71e7",
+        "sha256": "5a68ec95a723cb60e9a2c233b6fce61518d59f1b184d415fe89ab8144e8d6c56",
+        "startup_line": 327,
+        "update_dispatch_lines": [476, 477],
+        "library_dispatch_lines": [478, 479]
+      },
+      "fixed_latest_source_result": "main.go startUp at line338 runs RenameLegacy at line260 before update at lines490-491 and Library at lines492-493. Update check/channel are therefore not qualified migration-free inspection entrances; help is handled earlier but supplies no actual Library state.",
+      "native_update_source": {
+        "ref": "v0.1.1927",
+        "path": "internal/cli/update_cli.go",
+        "blob": "c107ccede7f7409caccd03d58ea4884b73e046ab",
+        "bytes": 9330,
+        "sha256": "db4ab8473e1713a729f7a5862e2aa7f5b10624d9bdfc6a36833446c9bef9ff67",
+        "complete_read": true,
+        "result": "The native updater refuses a downgrade when the installed version is newer than the selected feed."
+      },
+      "next_action": "Consume a documented native migration-free inspection/Library boundary from existing Issue3291, then qualify the exact installed-owner Stable transition and model/session preservation. Preserve the installed1927 and existing channel until that boundary qualifies; no new binary, unsafe startup, downgrade, parallel Homebrew owner or repeated unchanged fixture.",
+      "limits": "Source-only facts do not reproduce newer runtime migration or prove the installed user's channel. Native authentication, active model/session state and current App runtime were not read or changed.",
+      "predecessor": "0bef7f04d949837a8fe887517d5ac0d6007deb64:provenance/capability-admission/management-comparison-20261022.json#/native_stable_and_Library_boundary_20261029"
+    },
     "browser_prerequisite": {
       "skill": "browser-testing-with-devtools",
       "native_reader": "mcporter config list chrome-devtools --source local/import from /Users/yheng",
