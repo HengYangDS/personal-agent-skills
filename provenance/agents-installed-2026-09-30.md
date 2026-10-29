@@ -53,8 +53,10 @@ natural selection, running-session effects and recovery are separate claims.
   retains all business graph targets and passes 77 tests on actual Python 3.14.10.
   The stale cache descriptors, old launcher and exact obsolete cache are gone;
   all 12 selected source bindings match, and complete 19-failure originals remain.
-  Ruff/Taplo pass. Prettier accepts two files, but native lint reports zero files:
-  input coverage, Python 3.12 and complete signed adopter delivery remain unproved.
+  Ruff/Taplo and the selected two-file Prettier/lint checks pass. The original
+  `Linting: 2 files` counts inspected files; its zero-file summary counts files
+  with issues. Root's earlier omission diagnosis was wrong, not a caller defect.
+  Python 3.12 and complete signed adopter delivery remain unproved.
 - **Closeout:** signed `724578c` and its complete remote tree/blobs/modes were verified
   before this batch. This increment changes action 4 only; all other actions, source
   packages, library IDs, choices and predecessor commitments remain unchanged.
@@ -105,11 +107,11 @@ JSON owner binds the exact section bytes/digest. No historical Git object, follo
 outcome section, original receipt, publisher package, model, credential or consumer
 selection changes. This is forward compaction, not completion or lost evidence.
 
-The closeout review was 2026-10-29 09:16 Asia/Shanghai. Root independently accepted
+The closeout review was 2026-10-29 09:28 Asia/Shanghai. Root independently accepted
 this scoped Pants correction against its current complete binding, actual Python 3.14.10,
-original graph/test/static output and preserved regression failure. Native lint input
-coverage and full adopter/proof/source delivery remain open; the original writer alone
-handles those boundaries. The complete preceding checkpoint remains at signed `724578c`.
+original graph/test/static output and preserved regression failure. Exact official
+CLI field semantics now correct Root's false zero-file interpretation; the original
+two-file lint passed. Full adopter/proof/source delivery remains open at its owner. The complete preceding checkpoint remains at signed `724578c`.
 Humanizer foreground use is still deferred. No repeated export, GUI attempt, unchanged
 test or diagram; review after about sixty active minutes and before closeout.
 
