@@ -120,9 +120,9 @@ natural selection, running-session effects and recovery are separate claims.
   reports 24 invalid-depth parity evidence files and one invalid-topic directory.
   Preserve their originals and references; resolve them through the existing owner,
   not deletion by assumption or relaxed layout.
-- **Closeout:** signed `45e3d58` retains this increment's complete predecessor.
-  Only action 4 changes: the newly qualified retained macOS alpha.18 release-body
-  boundary. Every other action, full predecessor and recovery duty remains unchanged. No source/index/Lease, model, credential, Skill,
+- **Closeout:** signed `7b5a858` retains this increment's complete predecessor.
+  Only action 2 changes: remove the obsolete toolbar prerequisite against its
+  existing native acceptance, without repeating a product journey. Every other action, full predecessor and recovery duty remains unchanged. No source/index/Lease, model, credential, Skill,
   deployment choice, user session or foreground changes are made by Root. All prior
   complete failures and unproved obligations remain available. No temporary stage,
   archive, source clone, download, service or memo-cache writer is created. Root does
@@ -143,9 +143,12 @@ natural selection, running-session effects and recovery are separate claims.
    remaining source/vector proof, original retired IDs/history and the original Codex audit.
    Reuse the accepted single-page false-fresh correction; do not repeat it.
    Do not substitute LOCA-25 or replay accepted tasks.
-3. **Actual consumer lifecycle — Fleet/Root; action 2:** reconcile references, policies
-   and exports, then prove complete changed reads, withdrawal/refusal/restoration and
-   original-session/window recovery, including the remaining Duo boundary.
+3. **Actual consumer lifecycle — Fleet/Root; action 2:** reuse the [native accepted toolbar](capability-admission/native-provider-and-adopter-increments-20261027.json#toolbar_prerequisite_reconciliation_20261029);
+   the older resolution prerequisite was stale. Root checked the complete status receipt
+   and two exact raw-carrier absences, not private UI/history or full archive custody.
+   Reconcile references, policies and exports, then prove complete changed reads,
+   withdrawal/refusal/restoration and original-session/window recovery, including Duo.
+   No toolbar/Fireworks, model or failed GUI journey is repeated.
 4. **MCP — existing native owners; action 3:** reuse the 75 complete module bodies, full
    overview and three now-qualified original Page-ID bodies. Do not replay their accepted
    reads or guessed file-slot queries. Complete the separate direct Root MCP/warm-reader
