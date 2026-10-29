@@ -89,22 +89,24 @@ natural selection, running-session effects and recovery are separate claims.
   before this limited generation. Their omission refs work from the actual Hermes
   repository, not HOME: the refusal was a caller-directory defect. This adds no new
   distinct-page coverage.
-  [Four further real bodies](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261029_explicit_four_body_original_Root_reader_retirement_and_public_custody)
-  now qualify `apps/shared`, `scripts/ci`, `ui-tui/src/domain` and the Signal adapter:
-  25,225 complete body bytes, versions 3/2/2/2, with all eight body/digest fields equal
-  the public originals. Root verifies all 17 public archive members, full modes and
-  exact loose-file absences; the private preimage is not read or hashed. The complete
-  old `code_health` body remains readable in its native supersession archive. The
-  native writer qualifies 32,013 pre-existing version rows and unselected bodies/vectors
-  preserved. Exact historical metadata deltas across 6,227 changed row hashes remain
-  unproved: body equality is not full-row equality. Before the next effect, the native
-  owner must retain a complete native SQLite preimage. Stored graph/Git was reused;
-  seven bounded generated bodies do not qualify the whole approximately 94+1 scope.
-  Root reporting used the wrong retired-body field once; the corrected complete native
-  payload comparison passes without changing source bytes or restoring the old live ID. After signed publication/readback, Root released exactly
-  three omission refs to their native owner. Their original readers still resolve,
-  so actual absence/refusal remains unaccepted. Resume that cleanup only on changed
-  native-owner evidence; active references, failed originals and recovery stay protected.
+  [Eleven bounded generated bodies](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261030_next_four_original_Root_reader_metadata_and_public_closeout)
+  are now accepted through the original reader. The latest four cover the installer
+  native host, installer overview, Kanban/Radio and provider-wire evals: 23,673 full
+  body bytes and 15,504 digest bytes, with all eight fields equal the public originals.
+  Root verifies 72 current Git-equal source files, 19 complete public archive members
+  and their exact loose-file absences. The public 383 unselected-row deltas change only
+  navigation order, section numbers and related pages. The native writer qualifies
+  32,017 original version rows, 17,720 unselected vectors and the retired replay page's
+  full 26 fields and native480 vector. Private stores are not Root-read inputs.
+  This new metadata classification does not close the older 6,227-row historical gap.
+  [The complete prior acceptance](https://github.com/HengYangDS/personal-agent-skills/blob/b3cf14c8ff63a166e48ba908ea89d7321d94abd3/provenance/skill-stack-doctor/repowise-official059-archive-root-20261029.json)
+  preserves all earlier body, retirement, failure and recovery qualifications. Source
+  graph fidelity, complete approximately94+1 membership and warm lifecycle remain open.
+  The summary-reported template rewrite means `--index-only` is not qualified here as
+  a pure graph refresh. Root releases its prior `eade8069d7ac` reference after signed
+  complete remote readback, not by deleting the native cache; actual refusal remains
+  unproved. Shared `8b9dc1010073`, active/unknown refs, failed originals and native
+  SQLite/vector recovery remain retained. No generation or user foreground is replayed.
   [Original warm health reading](skill-stack-doctor/hermes-warm-repowise-root-20261028.json)
   is accepted, not a fresh index. [RepoWise REST qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_server_admission_20261029)
   proves generation is skipped but retirement still deletes page history and vectors.
