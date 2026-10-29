@@ -1030,5 +1030,91 @@
       "pipx1.18.5->1.18.6"
     ],
     "whole_goal_complete": false
+  },
+  "pipx1186_original_owner_root_acceptance_20261029": {
+    "observed_at_utc": "2026-10-29T08:59:54.879313+00:00",
+    "scope": "Independent original-owner pipx1.18.6 installed-source, exact seven-package advisory and ten-original custody/cleanup qualification. This matches current Homebrew, not newest PyPI. No second upgrade or runtime/configuration/credential operation.",
+    "predecessor": {
+      "commit": "8090a8750fb54c13113afdb6db5bd8baed18898e",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/6",
+      "complete_utf8_sha256": "2fecb8caea3aae2064c8b1c5e659cafd8c1790e476a78a6f257d8f05d3fecba0"
+    },
+    "native_owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "original_acceptance": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Native-five-stable-20261029T0815Z/pipx-native-acceptance-and-housekeeping.json",
+      "bytes": 3296,
+      "sha256": "13ec7805d2d6266639204c6b2a047b9cfb292c90bf3a36e59e1dafa9e4e720ad"
+    },
+    "current_version_boundaries": {
+      "native_installed": "1.18.6",
+      "live_Homebrew_stable": "1.18.6",
+      "live_Homebrew_API": "https://formulae.brew.sh/api/formula/pipx.json",
+      "Homebrew_source_sha256": "09af52e9b12c2b005a8d26c29c0e7da74d9690f3e47f6166d561733d35ffe736",
+      "live_PyPI_latest": "1.18.9",
+      "PyPI_latest_API": "https://pypi.org/pypi/pipx/json",
+      "exact_latest_API": "https://pypi.org/pypi/pipx/1.18.9/json",
+      "requires_python": ">=3.11",
+      "latest_release_yanked": false,
+      "latest_wheel_uploaded": "2026-10-29T06:36:56.150656Z",
+      "latest_wheel_sha256": "55a473fe741d79d9989cb52079922088845f651122617c37ac115e72fe390112",
+      "publisher": "pypa/pipx; confirmed by PyPI Source Code URL",
+      "observed_by_Root_utc": "2026-10-29T08:57:24Z",
+      "effect": "Real Homebrew distribution lag, not stale local metadata; do not claim newest upstream or repeat an unchanged cache refresh."
+    },
+    "current_PATH_literal": "../Cellar/pipx/1.18.6/bin/pipx",
+    "actual_resolved_launcher": "/opt/homebrew/Cellar/pipx/1.18.6/libexec/bin/pipx",
+    "all210_current_original_regular_bytes_modes_uid_gid_equal": true,
+    "archive_manifest_member": "pipx-installed-native-comparison.json",
+    "complete_manifest_sha256": "ac2ab063023cac1c47a13752ded0394eaa9f6488e94585f85308a68db310d86f",
+    "original_bottle_acceptance": {
+      "unchanged_regular": 202,
+      "exact_native_prefix_relocated": 7,
+      "Brew_generated_SBOM": 1,
+      "scope": "Native-owner original bottle comparison; Root independently verifies210 current recorded postimages without repeating installation or old/bottle tests."
+    },
+    "extra_current_paths": {
+      "Brew_INSTALL_RECEIPT": 1,
+      "Python_bytecode_cache": 33,
+      "other": 0,
+      "scope": "Outside210-row manifest; preserved, not source corruption or cleanup targets. Writer attribution and binary-wide parity unproved."
+    },
+    "advisories": {
+      "exact_seven_current_production_versions_match_original_queries": true,
+      "all748_original_batch_argument_result_positions_equal": true,
+      "selected_installed_pipx_matches": 0,
+      "native_owner_unchanged_six_dependencies": true,
+      "scope": "Original1.18.6 OSV results only; latest1.18.9 dependency/security, Python3.15 and complete Homebrew compiled/transitive safety unproved."
+    },
+    "public_custody": {
+      "path": "provenance/capability-admission/pipx1186-native-originals-20261029.tar.gz",
+      "original_owner_archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Native-five-stable-20261029T0815Z/pipx-native-originals.tar.gz",
+      "sha256": "31c7d6daf506b83f60963b1a8d789c68431c095185155d7159cc60af74f28b94",
+      "bytes": 13337,
+      "members": 10,
+      "all_complete_bytes_modes_uid_gid_gzip_CRC_equal": true,
+      "original_failure_preserved": true,
+      "reason": "Small unique public native evidence lacked fixed Git custody; preserve unchanged archive, not an install tree or private database.",
+      "consumer": "Root supplier/RepoWise acceptance and the existing Hermes native source owner; current eight-outcome goal",
+      "exit_condition": "Retain complete unique originals until a source/consumer successor preserves cutover, refusals, failures, budget and recovery qualifications through immutable Git/native custody. No history rewrite or foreign cleanup."
+    },
+    "exact_cleanup": {
+      "all_ten_named_loose_originals_absent": true,
+      "old_keg1_18_5_absent": true,
+      "Root_removed_nothing": true,
+      "broader_cache_reclamation": "Native-owner reported; not Root whole-cache/physical-reclamation audit."
+    },
+    "compatibility": {
+      "actual_pipx_default_python": "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "predecessor_same_default": "Native owner reports no default/runtime change; host pipx interpreter is not a project Python constraint. Preserve Python3.12 line and all locks.",
+      "native_managed_apps_preserved_empty": true
+    },
+    "next_action": "Existing native supply owner qualifies newest1.18.9 and a supported single-owner official update path for the verified Homebrew lag. Never mutate Brew libexec with pip/uv, install a parallel pipx or change the default Python to manufacture currency.",
+    "limits": [
+      "Newest upstream1.18.9 and actual reinstall/downgrade unaccepted",
+      "Atuin exact risk decision and Pandoc Haskell transitive inventory remain with existing Hermes owner",
+      "No source/helper/policy, service, model, credential or foreground change by Root"
+    ],
+    "whole_goal_complete": false
   }
 }

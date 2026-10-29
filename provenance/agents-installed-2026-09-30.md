@@ -80,6 +80,15 @@ natural selection, running-session effects and recovery are separate claims.
   derived omission reference is released after signed publication/readback. Current
   exact-85 source/graph/document/vector freshness, full crash/version recovery and
   broader warm-consumer lifecycle remain open. The [suggestion-provider correction](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#/RepoWise) now returns its complete unchanged 5,517-byte body with `stale/is_stale=true`; version 2 and complete one-row history remain equal. Five cited files are absent at current HEAD and physically. This unchanged original is not added to restored-body coverage.
+
+  [Original full-Git calculation](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_full_Git_calculation_root_20261029)
+  reports 20,560 rows in 856.477 seconds. Current Hermes runtime HEAD matches its source;
+  both original root processes are absent. The complete mixed JSON/native-log stream
+  is preserved. Outer exit status is unrecovered, not exit 0. This completes only
+  the read-only calculation: production persistence and exact-85 freshness remain open.
+  Reuse the result for the original preserving docs plan; do not restart it for a missing
+  observation handle. Private snapshots and preservation remain with the native writer.
+
   [Current original Semantica Root reading](skill-stack-doctor/semantica-two-notes-root-20261029.json)
   now returns both complete dated incident notes: **12,903 UTF-8 bytes** match their
   literal source files and metadata bodies. One generation-change refusal was followed
@@ -89,6 +98,7 @@ natural selection, running-session effects and recovery are separate claims.
   two source-note reads, not every cited claim, six Repair2 or the exact-85 refresh.
   [Semantica's 34 stale-source refusals and three locators](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
   are accepted; full-corpus recovery and all six MEMORY Repair2 duties are not.
+
 - **Governance and maintenance:** [one exact-head ETHOS CI run](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_current_source_CI_20261029)
   is accepted for historical source 2c6018 only. The [published alpha.18](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#published_release_source_20261029)
   now binds signed tag/main `a27fd445`; current signed dev is `6186a48c`.
@@ -133,6 +143,14 @@ natural selection, running-session effects and recovery are separate claims.
   match signed publication; the exact 150-object temporary stage is absent. Retain the
   unchanged old keg for its named recovery consumer. No browser, foreground, model or user-session operation;
   warm use, triggering and actual downgrade remain unproved.
+
+  [pipx native-owner acceptance](capability-admission/native-approved-supply-20261027.json#/pipx1186_original_owner_root_acceptance_20261029)
+  now independently verifies 210 recorded files and all ten complete archived originals.
+  The seven installed-package OSV results have no matches; full compiled safety is not
+  proved. Preserve its 33 bytecode caches. Installed 1.18.6 matches the live Homebrew
+  catalog, **not newest PyPI 1.18.9**; both official APIs confirm the distribution lag.
+  Newest-source qualification and one native update owner remain required. Do not
+  refresh unchanged metadata, patch Brew libexec or add another pipx installation.
 
   [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
   has source/signature acceptance, not complete dependency scanning or actual downgrade.

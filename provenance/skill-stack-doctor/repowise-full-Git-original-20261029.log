@@ -1,0 +1,33 @@
+{"event": "owned_native_start", "wall_seconds": 0.003, "pid": 42251, "pgid": 42250, "full_tier": "full", "read_only": true, "commit_limit": 5000, "follow_renames": false}
+2026-10-29 16:11:52 [debug    ] repo_commit_index_built        commits_parsed=5000 files_with_history=5551 indexable_files=20560
+2026-10-29 16:12:07 [debug    ] deep_commit_index_built        commits_parsed=20000 files_bucketed=14420 skip=5000 wanted_files=20560
+2026-10-29 16:12:28 [debug    ] deep_commit_index_built        commits_parsed=20000 files_bucketed=10241 skip=25000 wanted_files=20560
+2026-10-29 16:12:36 [debug    ] deep_commit_index_built        commits_parsed=9126 files_bucketed=3685 skip=45000 wanted_files=20560
+{"event": "full_git_start", "wall_seconds": 44.896, "total": 20560, "workers": 8}
+{"event": "co_change_start", "wall_seconds": 45.605, "commits": 5000}
+2026-10-29 16:12:37 [debug    ] co_change_skip_oversized_commit files_in_commit=561 threshold=200
+2026-10-29 16:12:37 [debug    ] co_change_computed             commit_limit=5000 commits=5000 files_at_partner_cap=334 files_with_entropy=3957 files_with_partners=2205 max_partners=25 min_support=2 pairs_above_support=16362 pairs_considered=96263 tracked_files=20801
+{"event": "co_change_done", "wall_seconds": 45.841}
+{"event": "full_git_progress", "wall_seconds": 97.807, "done": 1000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 156.359, "done": 2000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 198.649, "done": 3000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 230.393, "done": 4000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 269.9, "done": 5000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 312.026, "done": 6000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 361.432, "done": 7000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 431.913, "done": 8000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 474.866, "done": 9000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 532.308, "done": 10000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 591.088, "done": 11000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 666.106, "done": 12000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 713.067, "done": 13000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 775.816, "done": 14000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 833.034, "done": 15000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 855.19, "done": 16000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 855.259, "done": 17000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 855.323, "done": 18000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 855.375, "done": 19000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 855.447, "done": 20000, "total": 20560}
+{"event": "full_git_progress", "wall_seconds": 855.576, "done": 20560, "total": 20560}
+2026-10-29 16:26:07 [info     ] Git indexing complete          duration=856.1s files=20560 history_coverage={'eligible_files': 15367, 'files_with_history': 15351, 'unavailable_files': 0, 'retained_commits': 165525, 'per_file_limit': 5000, 'global_commits': 5000, 'deep_commits': 49126, 'recent_files': 4587, 'deep_files': 13817, 'fallback_files': 0, 'complete_through_depth': 54126, 'workers': 8} hotspots=3754 stable=7 tier=full
+{"event": "full_git_done", "wall_seconds": 856.477, "files_indexed": 20560, "rows": 20560, "hotspots": 3754, "stable_files": 7, "history_coverage": {"eligible_files": 15367, "files_with_history": 15351, "unavailable_files": 0, "retained_commits": 165525, "per_file_limit": 5000, "global_commits": 5000, "deep_commits": 49126, "recent_files": 4587, "deep_files": 13817, "fallback_files": 0, "complete_through_depth": 54126, "workers": 8}, "phase_timings": {"git.commit_index": 44.11, "git.fix_walk": 67.49, "git.repo_totals": 4.55, "git.files": 810.67, "git.release": 0.0, "git.fix_events": 0.28, "git.episodes": 0.0}, "progress": {"done": 20560, "total": 20560}, "all_rows_unique": true, "native_summary_seconds": 856.115}
