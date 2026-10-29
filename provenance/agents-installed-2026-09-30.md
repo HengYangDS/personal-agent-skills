@@ -32,16 +32,21 @@ natural selection, running-session effects and recovery are separate claims.
   human deferred foreground use. Preserve its approved full ZIP and failed paths;
   do not repeat AX, pixel-hit-test or browser attempts. Canvas remains separate,
   and the Hermes Mermaid withdrawal remains intentional.
-- [RepoWise's latest accepted batch](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261030_next_four_original_Root_reader_metadata_and_public_closeout)
-  adds four complete original-reader bodies and digests, exact public archive custody
-  and 72 current Git-equal source files. Eleven bounded generated bodies are accepted;
-  full approximately 94 model bodies plus one template page are not. The human-approved
-  [scope](capability-admission/native-approved-supply-20261027.json#native_20261029_Atuin_Pandoc_and_RepoWise_scope_Root_acceptance)
-  supersedes the earlier 85, not 100/101 or 483. New navigation-only metadata deltas
-  do not close the older 6,227-row gap. Private SQLite/vector preservation remains
-  native-writer-qualified; `--index-only` is not qualified as pure graph refresh.
-  Root released `eade8069d7ac` for native TTL/size retirement, not actual cache deletion
-  or refusal; shared `8b9dc1010073`, active/unknown refs and recovery remain retained.
+- [RepoWise's next twelve original-reader transports](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261030_next12_original_Root_reader_and_quality_boundary)
+  qualify 66,373 body bytes, 41,458 digest bytes and 296 current Git-equal source files.
+  The twelve complete transports are **not semantic acceptance**: the CJK page omits
+  implemented segmentation, and the platforms graph maps standard-library signal
+  to a same-name plugin. The existing native writer owns supported-input/graph repair
+  with no page replay. Root accepts 29 native archived originals, preserved paired
+  metadata and exact two released recovery-directory absences; full recovery stays open.
+  Root's five complete reader originals have exact public archive custody. Native
+  preservation and 22.78-second isolated recovery remain writer-qualified, not actual
+  UI-crash/full-graph recovery. Earlier eleven reads retain their accepted scopes.
+  Full approximately 94 model bodies plus one deterministic page, warm consumers and
+  the older 6,227-row metadata gap stay open. New navigation-only changes do not close them.
+  The human-approved [scope](capability-admission/native-approved-supply-20261027.json#native_20261029_Atuin_Pandoc_and_RepoWise_scope_Root_acceptance)
+  supersedes 85, not 100/101 or 483. Preserve shared/active/unknown refs and native recovery;
+  index-only remains unqualified as pure graph refresh.
 - [Earlier restored-body reading](skill-stack-doctor/repowise-current-root-full-reader-20261029.json),
   [three separate Page-ID reads](skill-stack-doctor/repowise-onboarding-native-reader-20261029.json)
   and [fourteen-Page/two-vector restoration](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#retired14_native_restoration_and_Root_reader_acceptance_20261029)
@@ -57,13 +62,16 @@ natural selection, running-session effects and recovery are separate claims.
   [Native source/Markdown repair](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json)
   has scoped acceptance; its broader source/adopter obligations stay open.
 - [Accepted native supply and exact cleanup](capability-admission/native-approved-supply-20261027.json)
-  retain complete original versions, source scans, advisory limits and recovery owners.
-  Reuse Mise/LibreOffice, Node/npm, agent-browser, pipx, Act/GLab and earlier stock
-  acceptance without reinstalling or replaying tests. [Pandoc's complete build-input
-  inventory](skill-stack-doctor/pandoc-haskell-security-root-20261029.json) leaves parsing,
-  final linked-runtime and RTS reachability unproved. Magpie's supported Stable and
-  migration-free Library entrance remain unqualified. ToolHive and Toolport are retired;
-  preserve OrbStack, held old kegs and all named recovery.
+  now include [official Dev Containers 0.90.0](capability-admission/native-approved-supply-20261027.json#native_20261030_DevContainers090_complete_native_pour_and_public_closeout).
+  Original parse/up/exec and exact container/old-keg/stage retirement pass. Root
+  qualifies 24 unchanged bottle objects and both native-pour effects: exact prefix
+  replacement and official SBOM supplementation, not local source modification.
+  Complete 80-object original custody passes; diff@7.0.0 remains one advisory
+  match and full runtime reachability is unproved. Reuse other accepted upgrades
+  without replay. [Pandoc's build-input inventory](skill-stack-doctor/pandoc-haskell-security-root-20261029.json)
+  leaves final runtime/RTS reachability unproved. Magpie's supported Stable and
+  migration-free Library entrance remain unqualified. ToolHive and Toolport are
+  retired; preserve OrbStack, held old kegs and all named recovery.
 
 ### Unproved scope and next actions
 
@@ -81,9 +89,11 @@ natural selection, running-session effects and recovery are separate claims.
    and original-session/window/crash recovery. Reuse accepted Manager detail/toolbar and
    Duo cold-loader checks; Cua failed detail and off-Space Duo controls require a materially
    changed supported entrance, not another unchanged GUI or shortcut attempt.
-4. **MCP — existing native owners; action 3:** finish the already approved preserving
-   current-source/graph/document/vector refresh in bounded original-owner operations,
-   then independently qualify complete original-reader results and public custody.
+4. **MCP — existing native owners; action 3:** close the CJK input and false signal
+   edge at the supported native boundary. Reuse the accepted native next12 scoped
+   recovery/housekeeping rather than repeating it.
+   Continue the approved current-source/graph/document/vector refresh in bounded
+   original-owner operations; independently qualify changed results and public custody.
    Keep all approved bodies, connected useful lifecycle, consent/annotations, unified
    GUI/catalog and full version/crash/tombstone/unselected-data recovery required.
    Reuse accepted reads and native recovery; retain failures, snapshots and active refs.
@@ -110,16 +120,19 @@ The [complete 408-line predecessor checkpoint](https://github.com/HengYangDS/per
 retains every removed paragraph, acceptance limit, commitment and failure: 37,180 UTF-8
 bytes; SHA-256 `466e9237d692c54bdb71b633671ce4dca3d24cb17fba50484ba13653e71c3d1b`.
 The [eight full actions at that same immutable commit](https://github.com/HengYangDS/personal-agent-skills/blob/b889441a40f720f47a991f78f1362a868e41f82b/provenance/agents-installed-2026-09-30.json)
-remain at `/next_actions`; the current JSON is byte-identical. Git preserves the complete
-original, not only its digest. Prefix, following sections and three subheading identities
-are unchanged. Publisher Skills, Manager/library, failures and rollback are not cleanup targets.
+remain at `/next_actions`; that compaction left JSON byte-identical. This batch changes
+only actions 3 and 6, with complete immediate predecessors in the linked receipts.
+Git preserves the complete originals, not only their digests. Prefix, following sections
+and three subheading identities are unchanged. Publisher Skills, Manager/library, failures and rollback are not cleanup targets.
 
 The 2026-10-30 review fixes repeated historical receipts obscuring current actions by
 replacing this section with current routing and fixed complete-original references.
-This is operational-document housekeeping, not a new source/runtime delivery or closure
-of any outcome. No JSON schema/value, acceptance, Git history or consumer changes.
-Humanizer remains explicitly deferred; no foreground, service, model, credential or
-session operation is performed. Review after about sixty active minutes and before closeout.
+That operation was document housekeeping, not runtime delivery or closure. This batch
+publishes new twelve-body transport/quality boundaries and Dev Containers native-pour
+and closeout acceptance in the existing receipts/actions; it adds no schema, controller
+or outcome. Humanizer remains deferred. Root performs no foreground, private-store,
+service, model, credential or user-session operation. Review after about sixty active
+minutes and before closeout.
 
 ## Facts
 
