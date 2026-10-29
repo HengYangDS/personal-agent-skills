@@ -1000,8 +1000,29 @@
     "cleanup": {
       "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/agent-browser041-upgrade-20261029",
       "controlled_manifest": "cleanup-controlled-manifest.json in public archive",
-      "state": "Awaiting signed remote readback; then exact hash/mode-qualified public stage retirement, no-follow",
-      "preserved": "Both native kegs/caches, foreign state, credentials, models, foreground and ChatGPT/Codex sessions"
+      "state": "Complete after signed full remote readback; exact no-follow stage removed",
+      "preserved": "Both native kegs/caches, foreign state, credentials, models, foreground and ChatGPT/Codex sessions",
+      "at_utc": "2026-10-29T08:20:49.962667+00:00",
+      "manifest_qualified_objects_removed": 150,
+      "regular_or_link_paths_removed": 109,
+      "directories_removed": 41,
+      "logical_regular_bytes_retired": 15438432,
+      "exact_all_manifest_paths_absent": true,
+      "parent_sibling_identities_modes_preserved": true,
+      "all79_old_preimage_objects_preserved": true,
+      "all77_current_bottle_objects_and_install_receipt_preserved": true,
+      "PATH_opt_literals_unchanged": true,
+      "fresh_holder_probe": {
+        "exit": 1,
+        "stdout_bytes": 0,
+        "stderr_bytes": 0,
+        "deadline_seconds": 20
+      },
+      "publication_subject": "ec7914a74685a4c2ee4e6314d40aa265dc1dfeb0",
+      "remote_signature_verified": true,
+      "full_remote_tree_entries_equal": 6881,
+      "full_changed_remote_blobs_equal": 4,
+      "physical_reclamation_measured": false
     },
     "other_updates_untouched": [
       "Atuin18.24.2->18.24.3",

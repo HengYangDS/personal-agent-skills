@@ -129,9 +129,9 @@ natural selection, running-session effects and recovery are separate claims.
   are covered; six advisory matches/five IDs are unchanged, not fixed. Original offline
   MCP metadata/access-flag refusal and exact new-keg native tests pass. Default `brew test`
   selected old 0.40; that preserved result is not 0.41 acceptance. Native prefix/SBOM
-  changes are separately qualified. Complete evidence is preserved; exact temporary
-  cleanup follows signed publication/readback. Retain the unchanged old keg for its
-  named recovery consumer. No browser, foreground, model or user-session operation;
+  changes are separately qualified. All 6,881 remote tree entries and four changed blobs
+  match signed publication; the exact 150-object temporary stage is absent. Retain the
+  unchanged old keg for its named recovery consumer. No browser, foreground, model or user-session operation;
   warm use, triggering and actual downgrade remain unproved.
 
   [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
