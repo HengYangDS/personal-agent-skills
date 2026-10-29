@@ -109,6 +109,12 @@ natural selection, running-session effects and recovery are separate claims.
   [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
   has source/signature acceptance, not complete dependency scanning or actual downgrade.
   ToolHive and Toolport remain retired; preserve OrbStack and all named recovery owners.
+  [Act/GLab terminal acceptance](skill-stack-doctor/native-supply-and-cua-terminal-root-20261029.json#Act_GLab)
+  now verifies current original Brew Act 0.2.92 and GLab 1.126.0 bytes, native links,
+  versions and selected stable metadata. Ten complete upgrade/archive originals pass;
+  eight loose operation carriers and sixteen old-keg/cache paths are absent. The retained
+  native workflow listing and original project-389 read pass, not full CI execution
+  or an independently repeated API call. GO-2026-5932 and actual downgrade remain open.
   [The Pants native-owner candidate](skill-stack-doctor/alphasim-pants-native-owner-root-20261029.json)
   retains all business graph targets and passes 77 tests on actual Python 3.14.10.
   The stale cache descriptors, old launcher and exact obsolete cache are gone;
@@ -123,9 +129,9 @@ natural selection, running-session effects and recovery are separate claims.
   reports 24 invalid-depth parity evidence files and one invalid-topic directory.
   Preserve their originals and references; resolve them through the existing owner,
   not deletion by assumption or relaxed layout.
-- **Closeout:** signed `9b6a4a0` retains this increment's complete predecessor.
-  Only actions 1 and 3 change: bind the actual retired-Page recovery inputs and
-  original store candidate without inventing missing versions or vectors. Every other action, full predecessor and recovery duty remains unchanged. No source/index/Lease, model, credential, Skill,
+- **Closeout:** signed `02b19ed` retains this increment's complete predecessor.
+  Only actions 2 and 6 change: independently accept original Act/GLab delivery and
+  exact Cua failed-journey custody without claiming warm reader or UI success. Every other action, full predecessor and recovery duty remains unchanged. No source/index/Lease, model, credential, Skill,
   deployment choice, user session or foreground changes are made by Root. All prior
   complete failures and unproved obligations remain available. No temporary stage,
   archive, source clone, download, service or memo-cache writer is created. Root does
@@ -153,6 +159,10 @@ natural selection, running-session effects and recovery are separate claims.
    Reconcile references, policies and exports, then prove complete changed reads,
    withdrawal/refusal/restoration and original-session/window recovery, including Duo.
    No toolbar/Fireworks, model or failed GUI journey is repeated.
+   [Cua failed-detail custody](skill-stack-doctor/native-supply-and-cua-terminal-root-20261029.json#Cua_failed_detail)
+   now passes all ten archived originals and exact loose-directory absence. The native
+   session-end original is terminal; visible detail and full Cua use/lifecycle remain
+   unproved. Humanizer foreground is explicitly deferred; do not repeat either GUI path.
 4. **MCP — existing native owners; action 3:** reuse the 75 complete module bodies, full
    overview and three now-qualified original Page-ID bodies. Do not replay their accepted
    reads or guessed file-slot queries. Complete the separate direct Root MCP/warm-reader

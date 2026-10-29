@@ -1,0 +1,125 @@
+{
+  "observed_at_utc": "2026-10-29T05:40:15.279943+00:00",
+  "scope": "Independent original-supply byte/version/selected native-log and exact cleanup acceptance; Cua failed-journey custody only",
+  "native_owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+  "predecessor": {
+    "commit": "02b19ede992371ef01733726f73627a9034075ec",
+    "inventory_path": "provenance/agents-installed-2026-09-30.json",
+    "actions": {
+      "2": {
+        "pointer": "/next_actions/2",
+        "utf8_sha256": "a608455c56c08e01e630bd2598dbbeed6a2a0f3228565c8e426cb32b0908c645"
+      },
+      "6": {
+        "pointer": "/next_actions/6",
+        "utf8_sha256": "5d0094e1d9040d3a1341d5a5f2f6f832043b64e8eb1e96ffcae2ba411cd4838a"
+      }
+    },
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_body_utf8_sha256": "db816c52f2b5a9296592dd28dc424a1b94e08e67180c3593c1696b297e768f8e"
+  },
+  "Act_GLab": {
+    "original_receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Act-Glab-official-native-20261029T0342Z/approved-native-acceptance-and-housekeeping.json",
+    "receipt_sha256": "4d55b47daf802042edb23a093220dae630854f7b17a2b8d9e3632a37aa0207d0",
+    "complete_receipt_read": true,
+    "installed_binaries": {
+      "act": {
+        "version": "0.2.92",
+        "path": "/opt/homebrew/Cellar/act/0.2.92/bin/act",
+        "bytes": 30916066,
+        "sha256": "9dc09d16cbb8b6714350b97225dc9ff71810f6f0da3e21ea1cde16a92e8ac026",
+        "approved_candidate_exact": true
+      },
+      "glab": {
+        "version": "1.126.0",
+        "path": "/opt/homebrew/Cellar/glab/1.126.0/bin/glab",
+        "bytes": 47583058,
+        "sha256": "e080dca3d7b690e931fa5d82922734c0247d351c8a18ef9553c7c40017abb469",
+        "approved_candidate_exact": true
+      }
+    },
+    "current_native_versions": {
+      "act": "act version 0.2.92",
+      "glab": "glab 1.126.0 (4dd0d32d1)"
+    },
+    "both_binary_modes_uid_gid": {
+      "mode": "0555",
+      "uid": 501,
+      "gid": 80
+    },
+    "command_links_match_exact_Brew_kegs": true,
+    "selected_Brew_stable_versions_equal_installed": true,
+    "selected_Brew_outdated": false,
+    "complete_upgrade_archive": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Act-Glab-official-native-20261029T0342Z/native-approved-upgrade-originals.tar.gz",
+      "sha256": "479c5b22eecd39f15441c709b370e87018d23f5e9c0a3fe13bde02f13e06cecd",
+      "exact_bytes_modes_uid_gid_members": 10,
+      "complete_upgrade_workflow_project_and_cleanup_logs_read": true,
+      "native_AppleDouble_header_metadata_pairs": 10,
+      "full_archive_headers_match_no_extra_members": true
+    },
+    "selected_original_consumer_acceptance": {
+      "act": {
+        "exit": 0,
+        "operation": "Original act workflow_call --list --pull=false --workflows exact current Hermes blob-size-check.yml",
+        "actual_job": "check-blob-size",
+        "name": "Reject large binaries",
+        "event": "workflow_call",
+        "jobs_executed": false,
+        "containers_started": false
+      },
+      "glab": {
+        "exit": 0,
+        "cwd": "/Users/yheng/projects/di-effect",
+        "operation": "Original glab api --method GET projects/:fullpath, native repository host resolution",
+        "actual_project": {
+          "id": 389,
+          "path_with_namespace": "cfi-data-foundation/di-effect",
+          "default_branch": "master"
+        },
+        "no_prompt": true,
+        "deadline_seconds": 30
+      },
+      "installed_recipe_tests": "Not repeated: their public cloned fixtures are different from this approval’s selected existing-project acceptance; no full CI execution claim"
+    },
+    "underlying_first_404_cause_unproved": true,
+    "remaining_vulnerability": "GO-2026-5932",
+    "security_qualification": "Existing native reports retained; no new scan, no full security or actual downgrade acceptance",
+    "exact_absent_paths": {
+      "owner_receipt_pointer": "/native_cleanup/exact_paths_and_cache_targets_absent",
+      "count": 16,
+      "includes_old_kegs_and_literal_cache_targets": true
+    },
+    "eight_exact_loose_operation_originals_absent": true,
+    "reported_reclamation_MB": 127.1,
+    "independent_physical_space_measurement": false,
+    "Root_project_API_and_workflow_not_replayed": true
+  },
+  "Cua_failed_detail": {
+    "original_receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes-original-input-and-Manager1431-warm-20261027/20261029-Cua038-native-detail-failed-boundary-and-housekeeping.json",
+    "receipt_sha256": "18e1e85175a3812fee6a5f700c5539b420b3f78b5a81962501c5a02b1719445a",
+    "complete_receipt_read": true,
+    "archive": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes-original-input-and-Manager1431-warm-20261027/20261029-Cua038-native-detail.tar.gz",
+      "sha256": "a9e00700a12264b723b12c32c33bcc707e276abf278d3ec0ad773c4a1fdb1905",
+      "bytes": 3854916,
+      "exact_complete_members_bytes_modes_uid_gid_verified": 10,
+      "composition": "Nine operation originals plus manifest preimage",
+      "native_AppleDouble_header_metadata_pairs": 10,
+      "full_archive_headers_match_no_extra_members": true
+    },
+    "complete_original_end_session_read": {
+      "exit": 0,
+      "active": false,
+      "session": "hermes-cua038-detail-20261029"
+    },
+    "native_owner_session_end_not_Root_live_UI_acceptance": true,
+    "all_nine_exact_loose_originals_and_raw_directory_absent": true,
+    "three_screenshot_equality": "Retained native evidence only; no image or UI replay",
+    "visible_detail_complete_Cua_read_use_lifecycle_actor_cause_logical_session_effects": "Unproved; no unchanged GUI retry"
+  },
+  "Humanizer": "User expressly deferred foreground in this turn; not uploaded; existing approved native ZIP preserved",
+  "Root_effects": "Public evidence and existing progress owner only; no installation, source/store write, foreground, model, credential, user-session or test changes",
+  "whole_goal_complete": false,
+  "all_eight_outcomes_open": true
+}
