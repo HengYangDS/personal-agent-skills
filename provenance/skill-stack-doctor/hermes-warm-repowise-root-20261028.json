@@ -758,5 +758,84 @@
       "tests": "Reuse unchanged prior20-test acceptance; no test, formatter or validator implementation changed; not rerun in this increment",
       "independent_review": "Root exact native-reader/archive/public-preservation qualification; no new reviewer or subagent"
     }
+  },
+  "retired_page_recovery_input_20261029": {
+    "observed_at_utc": "2026-10-29T05:32:04.011440+00:00",
+    "scope": "Exact preexisting recovery input and installed original store-method qualification; no native restoration, source-freshness or production-write acceptance",
+    "predecessor": {
+      "commit": "9b6a4a01892c19da0cc9af114f230367011673af",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/native_20261027_RepoWise_two_original_pages_complete_bridge_and_forward83_acceptance"
+    },
+    "native_owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "original_custody": {
+      "archive": "provenance/capability-admission/repowise059-native75-terminal-retired14-custody-20261027.tar.gz",
+      "previous_complete_custody_reused": true,
+      "headers_observed_members": 7,
+      "complete_acceptance_member": "native-retired14-lossless-native-custody-accepted-20261027.json",
+      "Page_rows_member": "native-retired14-complete-page-history-custody-20261027.json.gz",
+      "real_vectors_member": "native-retired14-native461-vector-custody-20261027.arrow",
+      "new_capture_extract_or_replay_body_vector_hash_checks": false
+    },
+    "actual_baseline": {
+      "Page_rows": 14,
+      "selected_original85_ids": [
+        "module_page:apps/desktop/src/app/context-menu",
+        "module_page:apps/desktop/src/sdk"
+      ],
+      "unselected_retired_rows": 12,
+      "all_Page_versions": 1,
+      "prior_PageVersion_rows": 0,
+      "all_human_notes_null": true,
+      "real_vector_rows": 2,
+      "real_vector_page_ids": [
+        "module_page:apps/desktop/src/app/context-menu",
+        "module_page:apps/desktop/src/sdk"
+      ],
+      "other12_prior_vector_rows": 0,
+      "original_vector_table_version": 461,
+      "reported_forward_table_version_at_prior_capture": 464,
+      "repository_id": "3b48f8ad119248238bde5688208c1fc1"
+    },
+    "premise_correction": "Fourteen retired Page/native-history obligations do not mean fourteen missing PageVersion rows. All14 Page/prose/source/consumer obligations and both actual vectors remain required; preserve the genuinely empty prior-version population and absent twelve vector rows rather than fabricate them.",
+    "installed_original_source": {
+      "root": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise",
+      "files": [
+        {
+          "path": "server/routers/pages.py",
+          "bytes": 12806,
+          "sha256": "ba25d2e462fc65dc36f3db0ec6b0ecbe935a4737c33ebb3a1a213695064fccb5"
+        },
+        {
+          "path": "core/persistence/crud/pages.py",
+          "bytes": 35235,
+          "sha256": "d9c9c5256355952b8632646082d1864ca65b1d0dacfe08bb9f61b3cb0cf37984"
+        },
+        {
+          "path": "core/persistence/_interfaces/_meta.py",
+          "bytes": 5546,
+          "sha256": "da6a1656c03bfc95f5dd207266e7c57019be65c393287f6acbf209055ac92621"
+        },
+        {
+          "path": "core/persistence/stores/_sql_meta.py",
+          "bytes": 7011,
+          "sha256": "df10cef945f58d709b51c42767f9c75e1288fb41ff35c16c1a0c5e6fc2f3ce02"
+        }
+      ],
+      "complete_selected_upsert_insert_branch_and_Page_router_read": true,
+      "source_symbols": [
+        "MetaIndexStore.upsert_page",
+        "_SqlMetaMixin.upsert_page",
+        "SqlIndexStore",
+        "crud.pages.upsert_page",
+        "crud.pages._apply_page_upsert"
+      ],
+      "observed_semantics": "Absent-row native upsert uses the exact page_id and supplied timestamps, inserts version1 without a PageVersion snapshot. The original Page router examined here has listing/lookup/version/notes/regeneration, not a create/import route there.",
+      "qualification_limit": "Installed source observation, not complete upstream-byte parity, exhaustive application/SDK absence, caller authority or real persistent recovery. Exact metadata/remaining fields, two real vectors, unselected rows and native effect/rollback admission still require original-writer qualification."
+    },
+    "next_action": "The sole native writer qualifies the original exact-ID store/import entrance against these existing inputs and the two actual vectors, without model regeneration, manual SQL/Jobs, a fresh DB/controller or production retry. Keep both full snapshots until complete native restoration and original-consumer acceptance.",
+    "no_native_store_API_SQL_Job_model_service_or_foreground_effect": true,
+    "all_eight_outcomes_open": true,
+    "whole_goal_complete": false
   }
 }

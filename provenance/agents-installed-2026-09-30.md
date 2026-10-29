@@ -65,8 +65,11 @@ natural selection, running-session effects and recovery are separate claims.
   not direct Root MCP coverage beyond its accepted 76. Native resource listings returned
   no resources or templates; the successful Page-ID API is a separate original entrance.
   Database preservation remains native-writer-qualified. All-79 MCP enumeration, vectors,
-  the exact 85-page refresh, two original IDs,
-  fourteen retired-history obligations remain open. The [suggestion-provider correction](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#/RepoWise) now returns its complete unchanged 5,517-byte body with `stale/is_stale=true`; version 2 and complete one-row history remain equal. Five cited files are absent at current HEAD and physically. This unchanged original is not added to the 76-of-79 restored-body coverage. Source/graph/vector freshness remains open.
+  the exact 85-page refresh and [all 14 retired Page obligations](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#retired_page_recovery_input_20261029) remain open.
+  Exact original inputs are now bound: 14 version-1 Pages, zero prior PageVersions,
+  and two actual vectors, both for the two retired IDs selected in the original 85.
+  The other twelve Pages had no vectors. Native store upsert is a source-qualified
+  candidate only; no restoration is claimed and no absent history/vector is invented. The [suggestion-provider correction](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#/RepoWise) now returns its complete unchanged 5,517-byte body with `stale/is_stale=true`; version 2 and complete one-row history remain equal. Five cited files are absent at current HEAD and physically. This unchanged original is not added to the 76-of-79 restored-body coverage. Source/graph/vector freshness remains open.
   [Semantica's 34 stale-source refusals and three locators](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
   are accepted; full-corpus recovery and all six MEMORY Repair2 duties are not.
 - **Governance and maintenance:** [one exact-head ETHOS CI run](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_current_source_CI_20261029)
@@ -120,9 +123,9 @@ natural selection, running-session effects and recovery are separate claims.
   reports 24 invalid-depth parity evidence files and one invalid-topic directory.
   Preserve their originals and references; resolve them through the existing owner,
   not deletion by assumption or relaxed layout.
-- **Closeout:** signed `7b5a858` retains this increment's complete predecessor.
-  Only action 2 changes: remove the obsolete toolbar prerequisite against its
-  existing native acceptance, without repeating a product journey. Every other action, full predecessor and recovery duty remains unchanged. No source/index/Lease, model, credential, Skill,
+- **Closeout:** signed `9b6a4a0` retains this increment's complete predecessor.
+  Only actions 1 and 3 change: bind the actual retired-Page recovery inputs and
+  original store candidate without inventing missing versions or vectors. Every other action, full predecessor and recovery duty remains unchanged. No source/index/Lease, model, credential, Skill,
   deployment choice, user session or foreground changes are made by Root. All prior
   complete failures and unproved obligations remain available. No temporary stage,
   archive, source clone, download, service or memo-cache writer is created. Root does
@@ -140,7 +143,8 @@ natural selection, running-session effects and recovery are separate claims.
    Librarian until full lifecycle equivalence is proved; no blind binding or deletion.
 2. **Useful work — Fleet/Root; action 1:** finish natural triggering and source-faithful
    tasks after official recovery of the 79 template-replaced RepoWise bodies, including
-   remaining source/vector proof, original retired IDs/history and the original Codex audit.
+   remaining source/vector proof, all 14 original retired Pages with their actual
+   empty prior-version population/two vectors, and the original Codex audit.
    Reuse the accepted single-page false-fresh correction; do not repeat it.
    Do not substitute LOCA-25 or replay accepted tasks.
 3. **Actual consumer lifecycle — Fleet/Root; action 2:** reuse the [native accepted toolbar](capability-admission/native-provider-and-adopter-increments-20261027.json#toolbar_prerequisite_reconciliation_20261029);
