@@ -61,7 +61,15 @@ natural selection, running-session effects and recovery are separate claims.
   copies and six released clone files/two roots are independently absent. Preservation
   of 18,713 Pages, 32,033 versions, five archives and 1,795 vector/state files, plus actual
   eight-table/parser-stamp clone rollback, remain native-writer-qualified. Root did not
-  read or replay private stores. The sole writer now completes remaining module prose.
+  read or replay private stores. The sole writer completes remaining module prose.
+  [Three changed core modules now pass independent full reading](skill-stack-doctor/repowise-core3-native-root-20261030.json):
+  agent, gateway and tools prose plus their digest fields are complete through the current
+  original MCP and its advertised omission expansion. Three representative CLI/config/OSV
+  control flows match fixed-source functions; static diagrams are not recorded execution.
+  Seven public originals retain complete native archive custody, modes and owners.
+  Writer-qualified unselected/history/vector preservation is separate; actual postwrite
+  rollback and writer-stage cleanup are still pending. This does not qualify remaining
+  module prose, full graph/vector fidelity or the whole approximately94-body outcome.
   [Upstream PR 4937](https://github.com/repowise-dev/repowise/pull/4937) is open,
   non-draft and unmerged: twelve checks succeeded, while Integration tests was skipped.
   Local carry and stock-release acceptance remain distinct. Sixteen complete public
@@ -135,8 +143,9 @@ natural selection, running-session effects and recovery are separate claims.
    changed supported entrance, not another unchanged GUI or shortcut attempt.
 4. **MCP — existing native owners; action 3:** complete remaining module prose through
    the sole native writer's supported full-source input. Reuse the accepted stored
-   import adjacency, CJK file note, next12 transports and scoped recovery/housekeeping
-   rather than repeating them. Full graph/semantic and original-consumer duties stay open.
+   import adjacency, CJK file note, next12 transports, three changed core-body/digest reads
+   and scoped recovery/housekeeping rather than repeating them. The sole writer finishes
+   current3 postwrite recovery/custody/cleanup; full graph/semantic and consumer duties stay open.
    Continue the approved current-source/graph/document/vector refresh in bounded
    original-owner operations; independently qualify changed results and public custody.
    Keep all approved bodies, connected useful lifecycle, consent/annotations, unified
@@ -172,6 +181,9 @@ Earlier source maintenance and independent RepoWise acceptance keep their comple
 predecessors at signed commits caf2ad0 and fbedfba. This native Pandoc batch changes
 only action 6 and the checkpoint; their complete immediate preimages remain in
 [signed commit 9076981](https://github.com/HengYangDS/personal-agent-skills/blob/9076981102def373833855f9403f3ac046efd1ff/provenance/agents-installed-2026-09-30.json).
+The current three-core-body readback changes only action 3 and this checkpoint;
+complete immediate preimages remain in [signed commit f05ef77](https://github.com/HengYangDS/personal-agent-skills/blob/f05ef77078aa7a51b09dbb4b52ca4390ec8b432f/provenance/agents-installed-2026-09-30.json)
+and its matching Markdown. The new receipt binds both full preimages by digest.
 Git retains full originals, not only digests. Prefix, following sections and three
 subheading identities are unchanged. Publisher Skills, native stores, Manager/library,
 failures and recovery are not cleanup targets.
@@ -186,6 +198,13 @@ Native tar mode masking and the unavailable Context7 route retain their exact
 qualifications and failures. Full public source and native originals have custody;
 exact own stage retirement follows signed remote acceptance. No new framework,
 wrapper, installation, global policy, credential or user-session operation is added.
+This changed batch completes independent core3 body/digest reading and three source-bound
+control-flow witnesses without another model generation or unchanged native rollback.
+The previous large-response lookup showed that native omission expansion is framed text,
+not a JSON envelope. Read the advertised framing; do not misclassify a caller decoder
+error as a product outage. Preserve its original owner failure and current recovery.
+Only Root's exact public temporary copies are released after signed readback; the original
+Hermes writer keeps global progress, private recovery and active producer state exclusive.
 All eight outcomes remain open. Humanizer foreground stays directly deferred.
 Review after about sixty active minutes and before closeout.
 

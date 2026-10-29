@@ -1,0 +1,156 @@
+{
+  "at_utc": "2026-10-29T20:47:38.449027+00:00",
+  "owner": "Root current original MCP reader; original Hermes source/install/store task remains sole writer",
+  "base_HEAD": "f05ef77078aa7a51b09dbb4b52ca4390ec8b432f",
+  "source_root": "/Users/yheng/.hermes/hermes-agent",
+  "source_commit": "01f2a05a4eddcaf11ff8db4002fb312646b093a3",
+  "native_reader": {
+    "tool": "mcp__repowise_hermes_readonly__repowise_hermes_readonly__get_context",
+    "targets": [
+      "agent",
+      "gateway",
+      "tools"
+    ],
+    "include": [
+      "full_doc"
+    ],
+    "compact": false,
+    "repo": "/Users/yheng/.hermes/hermes-agent",
+    "saved_and_current_complete_results_equal": true,
+    "native_omission_ref": "repowise#edf1d7103992",
+    "advertised_restore": "repowise expand edf1d7103992",
+    "complete_native_expand_bytes": 237114,
+    "complete_native_expand_SHA256": "c8e1139539b78ff78b79d406c0a983a36052bc20928bbdf1e085006db6fd678a",
+    "expand_exit": 0,
+    "stderr_bytes": 0,
+    "full_body_and_digest_reads": [
+      {
+        "target": "agent",
+        "field": "content_md",
+        "bytes_with_original_framing_separator": 6088,
+        "UTF8_SHA256": "bee5e84ec3cf1e85bffe90eb27d59729476b69a647e2941715ed7049ea77b8fc",
+        "complete_native_field_read": true,
+        "whole_corpus_acceptance": false
+      },
+      {
+        "target": "agent",
+        "field": "digest_md",
+        "bytes_with_original_framing_separator": 4364,
+        "UTF8_SHA256": "bdb696122fac990ee5ae065f025d812b228d2e995383e12cae23b5788e2d3d4e",
+        "complete_native_field_read": true,
+        "whole_corpus_acceptance": false
+      },
+      {
+        "target": "gateway",
+        "field": "content_md",
+        "bytes_with_original_framing_separator": 6550,
+        "UTF8_SHA256": "dacc31c37ae489bed2af8830ad0cbd57641aa2112c0eaf634cdda92fe977a222",
+        "complete_native_field_read": true,
+        "whole_corpus_acceptance": false
+      },
+      {
+        "target": "gateway",
+        "field": "digest_md",
+        "bytes_with_original_framing_separator": 4682,
+        "UTF8_SHA256": "a0c92f0ab629f25b47efd9b2ccdbcc0c7737704d7490d1c37c0382c780e9adbb",
+        "complete_native_field_read": true,
+        "whole_corpus_acceptance": false
+      },
+      {
+        "target": "tools",
+        "field": "content_md",
+        "bytes_with_original_framing_separator": 6318,
+        "UTF8_SHA256": "f2ca0c8f766f4c6d8ea0232773ba2504279a647bc5e8534f4f419461a09387d3",
+        "complete_native_field_read": true,
+        "whole_corpus_acceptance": false
+      },
+      {
+        "target": "tools",
+        "field": "digest_md",
+        "bytes_with_original_framing_separator": 3808,
+        "UTF8_SHA256": "7c499bd122196765d3d4d314f68335841911770991f7726eaaefcf3d018fe49f",
+        "complete_native_field_read": true,
+        "whole_corpus_acceptance": false
+      }
+    ],
+    "generic_fresh_flag_is_not_whole_source_graph_or_vector_acceptance": true
+  },
+  "source_supported_representative_claims": [
+    {
+      "target": "agent",
+      "claim": "One-shot CLI rejects duplicate queries, avoids runner without query/tool listing, lazily imports runner and returns0 independently of runner return.",
+      "source": {
+        "path": "agent/legacy_cli.py",
+        "symbol": "main",
+        "first_line": 60,
+        "last_line": 94,
+        "source_commit": "01f2a05a4eddcaf11ff8db4002fb312646b093a3",
+        "full_file_SHA256": "d641b8f7e5e0affd0996dca4c02fc0ce6e5f05a68f9b72540d5e00a7974516e4",
+        "exact_function_SHA256": "95e6a4822edd8d745c0e397df1f6f4a51b15bf773b6f5e3156191ffd0d9e84d6",
+        "source_bytes_equal_fixed_Git_blob": true
+      }
+    },
+    {
+      "target": "gateway",
+      "claim": "Environment overrides the YAML/legacy/default layers; YAML failure warns then proceeds; validation follows native config construction.",
+      "source": {
+        "path": "gateway/config.py",
+        "symbol": "load_gateway_config",
+        "first_line": 825,
+        "last_line": 851,
+        "source_commit": "01f2a05a4eddcaf11ff8db4002fb312646b093a3",
+        "full_file_SHA256": "81eafc6a1f56d0185685bc4683fd859b23aa4d4a759e4fabbf018feab9bd1f2f",
+        "exact_function_SHA256": "6d8e371d7862009ca094b32a13136b25778e5460370c6a5eb3a7f0ab27ef19b2",
+        "source_bytes_equal_fixed_Git_blob": true
+      }
+    },
+    {
+      "target": "tools",
+      "claim": "OSV preflight sees original command before cached/packaged-npx rewrite; timeout warns and proceeds, malware refuses.",
+      "source": {
+        "path": "tools/mcp_tool.py",
+        "symbol": "_preflight_stdio_command",
+        "first_line": 39,
+        "last_line": 71,
+        "source_commit": "01f2a05a4eddcaf11ff8db4002fb312646b093a3",
+        "full_file_SHA256": "0d4f2a29e4fea798df27a0c7aaf92befaf5ef6e49b17a5ff8cedd9ae067189fa",
+        "exact_function_SHA256": "02bca616318faa73e5a69e1463da74aab8166da3157af5c0b083160322dc5cd4",
+        "source_bytes_equal_fixed_Git_blob": true
+      }
+    }
+  ],
+  "semantic_review_scope": "Complete selected three prose bodies and their digest fields; three source-bound algorithm/control-flow witnesses. No exhaustive correctness claim for every body, graph edge or stored file table. Static diagrams remain static observations, not executed lifecycles.",
+  "private_store_or_vector_read_by_Root": false,
+  "native_generation_or_rollback_replayed_by_Root": false,
+  "publisher_Skills_or_models_credentials_sessions_or_UI_changed": false,
+  "remaining_acceptance": [
+    "Remaining approved approximately94 model bodies plus one deterministic page, including complete generated CJK segmentation prose.",
+    "Full current-source graph/metrics/document/vector fidelity and useful original warm consumers.",
+    "Consent/annotations/GUI/catalog and same-connection withdrawal/refusal/restoration.",
+    "Older6227-row metadata and full version/crash/tombstone/unselected-data recovery; native writer current3 postwrite rollback/custody/cleanup still pending.",
+    "All seven other outcome groups; Humanizer remains not uploaded and foreground explicitly deferred."
+  ],
+  "whole_goal_complete": false,
+  "complete_public_original_custody": {
+    "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-native-structural-refresh-20261026/native-core3-Root-reader-originals-20261030.tar",
+    "archive_bytes": 282624,
+    "archive_SHA256": "9813d7cd84e2c2d32b371f2c088aa93093becd7afbf9a062c43ceabb6064eb8b",
+    "all7_complete_payload_bytes_modes_uid_gid_equal": true,
+    "all7_native_AppleDouble_headers_preserved": true,
+    "manifest": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-native-structural-refresh-20261026/native-core3-Root-reader-custody-20261030.json",
+    "manifest_SHA256": "a9aca858d362731439d31b6228bccc2bdcb6a0991c63d29e617aab8715982b03",
+    "consumer": "Current3 native-reader/source-claim acceptance, remaining current-source/full-consumer/recovery verification",
+    "release_condition": "Durable originals stay until their declared consumers release them. Only these exact stage copies may retire after source publication/readback and no-holder verification."
+  },
+  "complete_predecessor": {
+    "commit": "f05ef77078aa7a51b09dbb4b52ca4390ec8b432f",
+    "progress_path": "provenance/agents-installed-2026-09-30.json",
+    "action_pointer": "/next_actions/3",
+    "action_UTF8_SHA256": "054cda884c9819fd01ec3ac93318ca3cd2fc4a9108aa4e33ad1917b1713aaf8e",
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "section": "Current checkpoint",
+    "checkpoint_UTF8_SHA256": "b5bedc9a94a3a20712cdf1f394d382dc2febed9792f17ed2133b4b2da4af6583"
+  },
+  "native_writer_postwrite_preservation_and_full_recovery": "Current native writer message qualifies 18710 unselected bodies/digests,32033 original versions,archives,17720 unselected vectors and three native prior-body histories. Actual postwrite clone rollback and exact writer-stage cleanup remain pending and are not independently proved by Root.",
+  "exact_Root_housekeeping": "The seven public originals have complete durable archive custody. Retire only their exact ignored stage copies after signed remote source readback and no-holder verification; preserve durable originals and the native writer active stage."
+}
