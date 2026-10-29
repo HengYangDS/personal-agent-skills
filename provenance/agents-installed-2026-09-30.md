@@ -28,6 +28,10 @@ natural selection, running-session effects and recovery are separate claims.
   whole runtime. Native successor/use/withdrawal/recovery acceptance remains open.
   Discovery via `session_search` does not replace all historical mutation safeguards.
   Preserve the five IDs and choices; do not blindly retarget, delete or reinstall.
+  Current native Hermes help and four HEAD-equal source files now show why PDF restore
+  is held: repair-official handles only optional Skills; install pdf accepts the selected
+  same-name OpenAI PDF as present, and reset restore calls whole sync. Keep both original
+  PDF-related import IDs and OpenAI selection; do not treat these as equivalent packages.
   The undeployed communication-preferences
   capture is personalized; its authorship/ancestry remains unproved.
   Humanizer is **not uploaded**. The user deferred foreground use; its approved full ZIP
@@ -88,6 +92,13 @@ natural selection, running-session effects and recovery are separate claims.
   candidate_base_stale and refresh preview refuses the dirty lane. Broader tracked-diff
   preservation is original-writer-reported, not independently re-proved. Host Prettier
   3.9.10 does not qualify repo-pinned 3.9.9 or hosted execution.
+  [Node/npm native closeout](provenance/capability-admission/native-approved-supply-20261027.json#/node_npm_native_closeout_and_Hermes_PDF_boundary_20261029) now independently qualifies
+  all 26 complete archive originals, 26 native AppleDouble pairs and both exact backup
+  symlink preimages with their metadata. All named loose originals and duplicate links
+  are absent. Initial extra-member rejection was Root ignoring native AppleDouble,
+  not archive corruption; exact paired names and native format were qualified unchanged.
+  Original Node 26.13.0/npm 12.2.1 installation tests are not replayed. The old Node keg
+  still has 59 Root-observed holders and remains retained with its native recovery owner.
   [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
   has source/signature acceptance, not complete dependency scanning or actual downgrade.
   ToolHive and Toolport remain retired; preserve OrbStack and all named recovery owners.
@@ -106,8 +117,8 @@ natural selection, running-session effects and recovery are separate claims.
   Preserve their originals and references; resolve them through the existing owner,
   not deletion by assumption or relaxed layout.
 - **Closeout:** signed `19c683c` retains this increment's complete predecessor.
-  Only action 4 changes: two current design repairs, original native admission and
-  remaining plan/base dependencies. Signed 8b796b7 preserves the complete prior action. No source/index/Lease, model, credential, Skill,
+  Only actions 0, 6 and 7 change: the qualified PDF operation boundary and exact
+  Node/npm archive/retirement result. Signed 9e23494 preserves every complete prior action. No source/index/Lease, model, credential, Skill,
   deployment choice, user session or foreground changes are made by Root. All prior
   complete failures and unproved obligations remain available. No temporary stage,
   archive, source clone, download, service or memo-cache writer is created. Root does
@@ -194,6 +205,13 @@ both original preimages from qualified patches without writing the foreign lane.
 Eleven heading gaps are closed, not the separate eleven plan blockers. Keep the original
 writer-only broader diff claim distinct. Next is native config/verifier/Skill reconciliation,
 not another inventory. Required originals/failures remain with the source-closeout owner.
+
+The current review closes the changed native26-file/two-link housekeeping boundary,
+not broad host cleanup or authenticated memory/GUI recovery. The sole Hermes writer
+received the precise PDF source-owner conflict. No selected source, package ID, native
+reference, model, credential, foreground, user session or foreign process was changed.
+Duo cold-loader diagnostics remain closed; its original native body/invocation/IDE
+duties still require an effective authorized consumer, not another offline probe.
 
 ## Facts
 
