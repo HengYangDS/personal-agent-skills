@@ -1279,5 +1279,102 @@
         "scope": "Only Root-owned published qualification stage; no global tool/update, native cache, foreign stage, source/Skill selection, user session, model, credential or foreground operation. Physical reclamation unmeasured.",
         "whole_goal_complete": false
     }
+  },
+  "pipx1189_native_single_owner_transition_20261029": {
+    "observed_utc": "2026-10-29T10:07:10.762625+00:00",
+    "scope": "Latest official pipx1.18.9 original UV/Python3.15 qualification, native Homebrew-to-UV single-owner cutover, exact fallback and old-keg retirement. No Skill, source selection, Agent session, model, credential, foreground or project Python/lock change.",
+    "complete_predecessor": {
+      "commit": "50af0bdac2da5031a028efe1dfc241004d5b00c0",
+      "path": "provenance/capability-admission/native-approved-supply-20261027.json",
+      "pointer": "/pipx1189_original_isolated_qualification_20261029"
+    },
+    "action_preimage": {
+      "commit": "50af0bdac2da5031a028efe1dfc241004d5b00c0",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/6",
+      "complete_utf8_sha256": "78aaab4a415aff2af9fc4356768760dc295103f2f239686784544b16aed0a821"
+    },
+    "decision": "Original Homebrew metadata refresh passed and native dry-run selected1.18.7, not upstream stable1.18.9. Use the already installed original UV as one unpinned official PyPI owner after the exact runtime/source/lifecycle qualification; no formula patch, wrapper or second live installation.",
+    "source_and_runtime": {
+      "Python": "Existing original Homebrew3.15.2, no host default/project3.12 change",
+      "pipx": "1.18.9 at original accepted pypa/pipx8ab8da96cc9b45cd92bfdf472fed550cb73ab88a",
+      "production_packages": 7,
+      "new_dependency_names": 0,
+      "native_unpinned_resolution_change": "platformdirs4.13.6 ->4.14.0; other five dependency versions unchanged",
+      "new_original_platformdirs_wheel": {
+        "version": "4.14.0",
+        "publisher": "tox-dev/platformdirs",
+        "sha256": "1dadfc59a8a5d7565b3d9270ae8fa71c065595352c4277b41c11ee6c222c4b91",
+        "original_members": 17,
+        "Requires-Dist": []
+      },
+      "complete_candidate_original_members": 183,
+      "all_complete_original_bytes_and_modes_equal_in_isolated_and_actual_native_tool": true,
+      "selected_OSV_queries": 7,
+      "selected_OSV_matches": 0,
+      "unproved": "No known matches in the exact advisory database is not vulnerability-free; full compiled-runtime and cryptographic Sigstore verification not performed."
+    },
+    "original_isolated_lifecycle": {
+      "version_roundtrip": "1.18.9 -> 1.18.6 -> 1.18.9",
+      "retained_regular_nonbytecode_files": 56,
+      "all_retained_bytes_modes_equal_through_tool_rollback_and_withdrawal": true,
+      "original_UV_withdrawal_actual_command_refusal_and_restoration": true,
+      "original_pipx_application_withdrawal_actual_command_refusal_and_restoration": true,
+      "restored_actual_userpath_output_complete_equal": true,
+      "restored_original_userpath_click_members": 32,
+      "runtime": "Python3.15.2",
+      "caller_correction": "The last caller assertion incorrectly expected bare version1.9.2; saved original userpath output is userpath, version1.9.2. Preserved failure, compared complete original pre/post stdout, no native journey retry.",
+      "scope": "Owned isolated native UV tool and pipx application states; live Homebrew installation remains unchanged."
+    },
+    "actual_native_acceptance": {
+      "observed_utc": "2026-10-29T10:03:39.198892+00:00",
+      "installed_version": "1.18.9",
+      "native_owner": "Original UV tool, official unpinned PyPI requirement",
+      "runtime": "Python3.15.2 (unchanged original host Python line)",
+      "PATH": "/Users/yheng/.local/bin/pipx",
+      "literal_target": "/Users/yheng/Library/Application Support/uv/tools/pipx/bin/pipx",
+      "complete_original_members": 183,
+      "all_complete_bytes_modes_equal": true,
+      "all_preserved_native_objects": 129,
+      "all_preserved_native_metadata_and_existing_catalog_bytes_equal": true,
+      "unpinned_official_source_no_scratch_binding": true,
+      "live_Brew_unlink_UV_withdraw_Brew_link_fallback_exact_after_OS_link_mode_restoration": true,
+      "live_native_catalog_unchanged_empty": true,
+      "known_OSV_matches_for_seven_resolved_packages": 0,
+      "native_catalog_caller_correction": "First filter treated unindented native - entrypoint lines as package headers. No native operation repeated; inspect exact new two-line stanza, parse only native package headers, compare every existing complete catalog byte. Prior all183 source/mode and129 object assertions passed before the unrelated filter assertion.",
+      "Homebrew_old_keg_retirement": {
+        "native_exit": 0,
+        "five_old_prefix_links_absent": true,
+        "old_keg_and_opt_absent": true,
+        "preserved_native_Python315_and_other_dependencies": true,
+        "physical_reclamation": "Not measured"
+      },
+      "whole_goal_complete": false
+    },
+    "public_custody": {
+      "path": "provenance/capability-admission/pipx1189-native-owner-transition-20261029.zip",
+      "bytes": 76656,
+      "members": 106,
+      "sha256": "08ac2ee687ee24930abeb4e8ec09ecf32ebd199955074ec29ca08398fed8112b",
+      "all_complete_public_original_bytes_modes_CRC_equal": true,
+      "predecessor_custody": {
+        "commit": "50af0bdac2da5031a028efe1dfc241004d5b00c0",
+        "path": "provenance/capability-admission/pipx1189-original-qualification-20261029.zip",
+        "sha256": "88eff39505482a1efff60fd2f5e29b00491a3fadc49450b7478bf7f6bdf5d717"
+      }
+    },
+    "native_update": "Original uv tool upgrade pipx; native receipt requires unpinned pipx at https://pypi.org/simple with no-build, disabled keyring and stable-only selection. No dependency constraints, find-links, no-index or disposable-stage path in production receipt.",
+    "native_recovery": "Original UV tool downgrade/restore and exact live Brew unlink/relink fallback qualified; full predecessor1.18.6 wheel/dependencies retained at immutable original packet. Post-retirement recovery uses original UV and that complete packet, not unproved reinstall of the retired Brew keg.",
+    "caller_corrections": [
+      "Saved original userpath version output includes its command name; compare complete pre/post bytes rather than require bare version spelling. No native journey replay.",
+      "Native brew link recreated all five0700 link modes as0755; verified exact target/publisher bytes, restored only symlink metadata no-follow, then accepted exact recovery.",
+      "Live-source verifier initially refused absent UV input after the interrupted fallback, before writes. Later complete actual source and preserved-object checks passed.",
+      "First native catalog filter misclassified - entrypoint lines as headers. Native full before/after difference contained only the new two-line pipx stanza; changed parser and compared all existing bytes, without repeating native operations."
+    ],
+    "cleanup": {
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/pipx1189-native-owner-transition-20261029",
+      "status": "Pending only exact zero-holder/manifest no-follow cleanup after complete signed publication/readback"
+    },
+    "whole_goal_complete": false
   }
 }

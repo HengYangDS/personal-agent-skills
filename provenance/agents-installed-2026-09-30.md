@@ -144,24 +144,24 @@ natural selection, running-session effects and recovery are separate claims.
   unchanged old keg for its named recovery consumer. No browser, foreground, model or user-session operation;
   warm use, triggering and actual downgrade remain unproved.
 
-  [pipx native-owner acceptance](capability-admission/native-approved-supply-20261027.json#/pipx1186_original_owner_root_acceptance_20261029)
-  now independently verifies 210 recorded files and all ten complete archived originals.
-  The seven installed-package OSV results have no matches; full compiled safety is not
-  proved. Preserve its 33 bytecode caches. Installed 1.18.6 matches the live Homebrew
-  catalog, **not newest PyPI 1.18.9**; both official APIs confirm the distribution lag.
-  [Official 1.18.9 isolated qualification](capability-admission/native-approved-supply-20261027.json#/pipx1189_original_isolated_qualification_20261029)
-  now passes seven wheel-only production packages, unchanged six dependency versions,
-  zero selected OSV matches and all 183 complete publisher bytes/modes. Original
-  Python 3.12/offline UV refuses unsafe recorded configuration, preserves the retained
-  package through 1.18.9 → 1.18.6 → 1.18.9, and withdraws/refuses/restores its actual
-  command. The complete 55-member original packet retains all results and caller failures.
-  Its signed complete remote readback passes; the exact 898-object temporary environment
-  is absent after zero-holder, full-preimage and no-follow cleanup. The original packet
-  and unchanged native Homebrew installation remain preserved.
-  Keep Homebrew as the single host owner while its newly published distribution lags;
-  host cutover, Python 3.15 acceptance and full Sigstore verification remain unproved.
-  The existing supplier resumes on a materially changed official distribution; do not
-  refresh unchanged metadata, patch Brew libexec or add another global pipx.
+  [Original pipx 1.18.9 single-owner delivery](capability-admission/native-approved-supply-20261027.json#/pipx1189_native_single_owner_transition_20261029)
+  now completes the actual host update on unchanged Python 3.15.2. Native Homebrew metadata
+  refresh and preview selected 1.18.7, still behind upstream 1.18.9; original UV is the sole
+  installed pipx owner, with unpinned official PyPI updates and no scratch constraint/binding.
+  Seven wheel-only packages, all 183 complete publisher bytes/modes and seven exact OSV
+  queries pass without matches; newly resolved platformdirs 4.14.0 has 17 original members
+  and no dependencies. Full compiled safety and cryptographic Sigstore verification are
+  not proved. Original Python 3.15 tool/app withdrawal, command refusal, restoration and
+  1.18.9 → 1.18.6 → 1.18.9 preserve all 56 retained package files. Actual native Brew fallback
+  restores all five original targets and 0700 link modes; its native relink mode change
+  and the two caller-output assertion corrections remain in complete public evidence.
+  All 129 prior UV object metadata and every existing native catalog byte are preserved.
+  Original Brew uninstall removes the old keg, opt and five prefix links, retaining Python
+  and its dependencies. The complete 106-member new public packet reuses the immutable
+  [prior qualification](capability-admission/native-approved-supply-20261027.json#/pipx1189_original_isolated_qualification_20261029)
+  custody; that packet and its accepted 898-object cleanup are unchanged. Only this batch's
+  exact temporary stage awaits signed publication/readback and no-follow cleanup. Existing
+  real-consumer, warm/guest, version-recovery and named old-keg obligations remain open.
 
   [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
   has source/signature acceptance, not complete dependency scanning or actual downgrade.
