@@ -52,9 +52,16 @@ natural selection, running-session effects and recovery are separate claims.
   and unchanged 687-byte template match original CLI/REST. Current C and installed
   resolver bytes/hashes match the public writer records. Native UV/importer and
   private-store preservation remain writer-qualified; Root did not read those stores.
-  The generated module still omits implemented segmentation, and the prior original
-  graph query retains the false standard-library signal/plugin path. The sole native
-  writer continues stored-graph and module-prose repair; neither gap is closed by the note.
+  The generated module still omits implemented segmentation; the file note does not
+  replace it. [Stored import adjacency now passes the original Root MCP](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261030_stored_adjacency_original_Root_MCP_and_public_custody):
+  Photon imports the standard-library signal node in one hop. Neither the false local
+  Signal import nor the previous three-hop adapter path remains. This is structural
+  import evidence, not runtime behavior or whole KG/metrics/semantic acceptance.
+  All 26 native archived originals match complete bytes, modes and owners; their loose
+  copies and six released clone files/two roots are independently absent. Preservation
+  of 18,713 Pages, 32,033 versions, five archives and 1,795 vector/state files, plus actual
+  eight-table/parser-stamp clone rollback, remain native-writer-qualified. Root did not
+  read or replay private stores. The sole writer now completes remaining module prose.
   [Upstream PR 4937](https://github.com/repowise-dev/repowise/pull/4937) is open,
   non-draft and unmerged: twelve checks succeeded, while Integration tests was skipped.
   Local carry and stock-release acceptance remain distinct. Sixteen complete public
@@ -126,10 +133,10 @@ natural selection, running-session effects and recovery are separate claims.
    and original-session/window/crash recovery. Reuse accepted Manager detail/toolbar and
    Duo cold-loader checks; Cua failed detail and off-Space Duo controls require a materially
    changed supported entrance, not another unchanged GUI or shortcut attempt.
-4. **MCP — existing native owners; action 3:** refresh the stored graph and remaining
-   module prose through the sole native writer's repaired resolver and supported
-   full-source input. Reuse the accepted CJK file note, next12 transports and scoped
-   recovery/housekeeping rather than repeating them.
+4. **MCP — existing native owners; action 3:** complete remaining module prose through
+   the sole native writer's supported full-source input. Reuse the accepted stored
+   import adjacency, CJK file note, next12 transports and scoped recovery/housekeeping
+   rather than repeating them. Full graph/semantic and original-consumer duties stay open.
    Continue the approved current-source/graph/document/vector refresh in bounded
    original-owner operations; independently qualify changed results and public custody.
    Keep all approved bodies, connected useful lifecycle, consent/annotations, unified
