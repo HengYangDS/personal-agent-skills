@@ -148,8 +148,9 @@ That operation was document housekeeping, not runtime delivery or closure. This 
 publishes Hallmark's complete official maintenance and Pandoc's bounded YAML acceptance
 in the existing source and supply owners. The whole-library deadline is not retried;
 single-package checks lead to a real update. Complete sources, failures and original
-rollback remain in the qualified public archive; exact stage/fixture retirement follows
-signed readback. Accepted checks are not replayed. This adds no schema, controller or
+rollback remain in the qualified public archive. After signed complete readback, exact
+retirement of 1,206 public files and the isolated native fixture namespace passes;
+production sources, selections and user sessions are preserved. Accepted checks are not replayed. This adds no schema, controller or
 outcome. Humanizer remains deferred. Root performs no foreground,
 private-store, model, credential or user-session operation. Review after about sixty active
 minutes and before closeout.
