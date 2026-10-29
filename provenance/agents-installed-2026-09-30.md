@@ -44,7 +44,15 @@ natural selection, running-session effects and recovery are separate claims.
   preserves all 23 selected task records, nine runtime pairs and the original comments.
   Frontend promotion and full production recovery remain open. Reuse the accepted
   [original Hermes manage-skills task](manage-skills/native-warm1431-public-20261027.json).
-- **MCP and memory:** [original warm health reading](skill-stack-doctor/hermes-warm-repowise-root-20261028.json)
+- **MCP and memory:** the [current native recovery and scope qualification](capability-admission/native-approved-supply-20261027.json#native_20261029_Atuin_Pandoc_and_RepoWise_scope_Root_acceptance)
+  follows the human's direct answer in the original Hermes Agent thread: approximately
+  94 model bodies plus one free template page supersede the earlier 85-page plan.
+  Root verifies ten complete public recovery originals and exact scratch/sidecar/loose-file
+  absence. Full Page/PageVersion/vector restoration remains native-writer-qualified;
+  production refresh, post-regrouping history preservation and live recovery remain open.
+  The original source owner is implementing the required upstream archive repair.
+  Reuse this evidence without another calculation, recovery test or private-store read.
+  [Original warm health reading](skill-stack-doctor/hermes-warm-repowise-root-20261028.json)
   is accepted, not a fresh index. [RepoWise REST qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_server_admission_20261029)
   proves generation is skipped but retirement still deletes page history and vectors.
   The [complete current Page export](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_export_prose_regression_20261029)
@@ -78,14 +86,14 @@ natural selection, running-session effects and recovery are separate claims.
   write. Root's one-newline framing error was corrected with the original renderer,
   not by changing prose or vendor code. Complete snapshots remain retained; only the
   derived omission reference is released after signed publication/readback. Current
-  exact-85 source/graph/document/vector freshness, full crash/version recovery and
+  approved current-scope source/graph/document/vector freshness, full crash/version recovery and
   broader warm-consumer lifecycle remain open. The [suggestion-provider correction](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#/RepoWise) now returns its complete unchanged 5,517-byte body with `stale/is_stale=true`; version 2 and complete one-row history remain equal. Five cited files are absent at current HEAD and physically. This unchanged original is not added to restored-body coverage.
 
   [Original full-Git calculation](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_full_Git_calculation_root_20261029)
   reports 20,560 rows in 856.477 seconds. Current Hermes runtime HEAD matches its source;
   both original root processes are absent. The complete mixed JSON/native-log stream
   is preserved. Outer exit status is unrecovered, not exit 0. This completes only
-  the read-only calculation: production persistence and exact-85 freshness remain open.
+  the read-only calculation: production persistence and current-scope freshness remain open.
   Reuse the result for the original preserving docs plan; do not restart it for a missing
   observation handle. Private snapshots and preservation remain with the native writer.
 
@@ -95,7 +103,7 @@ natural selection, running-session effects and recovery are separate claims.
   by original configured MCPorter registration and two successful current Root calls.
   Root issued no restart or configuration change; the daemon identity changed during
   the interval, so cause and former-connection continuity remain unproved. This accepts
-  two source-note reads, not every cited claim, six Repair2 or the exact-85 refresh.
+  two source-note reads, not every cited claim, six Repair2 or the current-scope refresh.
   [Semantica's 34 stale-source refusals and three locators](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
   are accepted; full-corpus recovery and all six MEMORY Repair2 duties are not.
 
@@ -242,7 +250,8 @@ natural selection, running-session effects and recovery are separate claims.
 4. **MCP — existing native owners; action 3:** reuse the accepted 76+2 complete Root MCP
    bodies and three separate Page-ID reads. The native exact fourteen-Page/two-vector
    restoration is accepted, not the broader refresh route. Qualify supported preserving
-   current-source/graph/document/vector refresh for the exact 85 selection, then complete
+   current-source/graph/document/vector refresh for the approved current selection,
+   approximately 94 model bodies plus one free template page, then complete
    warm/connected lifecycle, full crash/version recovery, unified GUI/catalog and consent.
    After publication, release only `repowise#1ebb20b72948` for native exact retirement;
    retain full snapshots and failed readers. Do not infer checkpoint causality, repeat
@@ -259,7 +268,11 @@ natural selection, running-session effects and recovery are separate claims.
 6. **MEMORY — its original owner; action 5:** finish all six Repair2, original browser
    citations, whole-chain identity/budget and each official replacement/recovery gate.
    Positive source mapping and stale-source withdrawal do not complete these duties.
-7. **Stable supply — original installation owners; action 6:** finish identified
+7. **Stable supply — original installation owners; action 6:** reuse the [current
+   Atuin/Pandoc native qualification](capability-admission/native-approved-supply-20261027.json#native_20261029_Atuin_Pandoc_and_RepoWise_scope_Root_acceptance):
+   both installed versions match native stable metadata, original tests passed, and
+   their old exact kegs are absent. Preserve Atuin's four retained advisory records;
+   Pandoc's Haskell transitive security coverage is incomplete. Finish identified
    frontend, UV preimage, service, guest, warm-use and rollback boundaries with current
    advisory decisions. Preserve Python 3.12/project locks, models and credentials.
 8. **Housekeeping — every changed owner; action 7:** preserve complete originals and
@@ -281,7 +294,7 @@ active-Change Markdown exclusion repair qualified by negative diagnostics and na
 fix/check. Root's prior counter-only coverage inference is explicitly superseded;
 its correct Summary interpretation and complete preceding records remain in signed
 `095d0c7`. No accepted body reading or native test is replayed. The three onboarding
-readers, source/vector/history/85-page duties and signed-adopter obligations remain
+readers, current approved source/vector/history duties and signed-adopter obligations remain
 open. Humanizer foreground use remains directly deferred; preserve its prepared full
 ZIP. The current source-only review also qualifies five historical official import
 packages against complete immutable publisher and native-backup bytes, including helpers
