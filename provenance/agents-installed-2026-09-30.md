@@ -101,9 +101,9 @@ natural selection, running-session effects and recovery are separate claims.
 
 - **Governance and maintenance:** [one exact-head ETHOS CI run](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_current_source_CI_20261029)
   is accepted for historical source 2c6018 only. The [published alpha.18](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#published_release_source_20261029)
-  now binds signed tag/main `a27fd445`; current signed dev is `6186a48c`.
+  review binds signed tag/main `a27fd445` and the then-observed dev `6186a48c`.
   Published on 2026-10-28, it is a prerelease, not latest-stable. The [retained macOS wheel](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#retained_release_wheel_integrity_20261029)
-  now matches the current release digest for all 100,799,192 bytes. All 9,113 members
+  matches its alpha.18 release digest for all 100,799,192 bytes. All 9,113 members
   are covered by RECORD; 9,112 file hashes, sizes and CRCs pass, with only RECORD itself
   unhashed. Complete distribution metadata was read; no download, extraction, install
   or runtime replay occurred. This does not qualify other release assets, exhaustive
@@ -112,7 +112,7 @@ natural selection, running-session effects and recovery are separate claims.
   owners retain that decision, exact-source asset/adopter/proof and rollback duties;
   the four embedded rustls advisories remain explicitly disclosed.
   [Local two-adopter acceptance](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#native_alpha18_two_adopter_local_acceptance_20261029)
-  now verifies both exact CURRENT/ROLLBACK/HEAD bindings and all 13,634 original
+  retains the earlier exact CURRENT/ROLLBACK/HEAD bindings and all 13,634 original
   mode/type/byte-aware runtime records, with actual Python 3.14.9 and `0.2.0a18`.
   The original focused adoption run passes 27 on project Python 3.14.10. Six complete
   logs match, four failures remain preserved, and the caller-created invalid runtime
@@ -126,6 +126,15 @@ natural selection, running-session effects and recovery are separate claims.
   candidate_base_stale and refresh preview refuses the dirty lane. Broader tracked-diff
   preservation is original-writer-reported, not independently re-proved. Host Prettier
   3.9.10 does not qualify repo-pinned 3.9.9 or hosted execution.
+  [Current alpha.19 binding readback](skill-stack-doctor/alpha19-binding-root-20261029.json)
+  now independently verifies all seven selected worktree hook paths, both complete
+  CURRENT/ROLLBACK selectors, four executable hooks per family and the shared native
+  manifest. Both families select source `80cce952` / `0.2.0-alpha.19`; alpha.18 remains
+  their exact rollback supply. The original writer qualifies activation, full payload
+  and preservation; Root did not rerun those operations or inspect private lease stores.
+  Current valid migration requests still refuse `import:yaml` and
+  `value:DI_EFFECT_TAPLO_BIN`. Full proof, current-source CI, source retirement and
+  executed rollback remain open. Prerelease binding is not latest-stable qualification.
   [Node/npm native closeout](capability-admission/native-approved-supply-20261027.json#/node_npm_native_closeout_and_Hermes_PDF_boundary_20261029) now independently qualifies
   all 26 complete archive originals, 26 native AppleDouble pairs and both exact backup
   symlink preimages with their metadata. All named loose originals and duplicate links
@@ -238,16 +247,15 @@ natural selection, running-session effects and recovery are separate claims.
    After publication, release only `repowise#1ebb20b72948` for native exact retirement;
    retain full snapshots and failed readers. Do not infer checkpoint causality, repeat
    accepted reads/registration, or retry unchanged traversal or unqualified generation.
-5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** use published alpha.18
-   `a27fd445` separately from current dev `6186a48c`. Resolve the inherited host follow-up,
-   reuse the now-qualified macOS wheel and runtime; qualify remaining release assets,
-   native provider/admission, Python 3.12,
-   coherent signed adopter source, exact-head CI and archive/Runner recovery. Do not
-   replay historical CI as proof of either current source or treat prerelease as stable.
-   Reuse the accepted local two-adopter binding/27-test originals and two-design repair.
-   Resolve eleven plan gaps through native configuration/verifier/Skill owners, then
-   obtain fresh candidate/base admission. No repeated activation or tests; Python 3.12,
-   full-source/hosted/rollback and scoped-consumer duties stay open.
+5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** reuse the current
+   alpha.19 seven-worktree binding readback, preserved alpha.18 rollback supply and
+   complete earlier wheel/adoption/design evidence. The existing source owner resolves
+   the signed-baseline `import:yaml` and `DI_EFFECT_TAPLO_BIN` migration boundary, including
+   native `.pixi` dependency discovery; the adopter owner then continues coherent source
+   retirement and fresh candidate/base admission. Qualify full source, Python 3.12,
+   95-percent coverage, exact-head CI, applicable Windows-host follow-up and executed
+   rollback/archive/Runner recovery separately. No activation, accepted test or historical
+   CI replay; prerelease, current binding and source-owner preservation are not full proof.
 6. **MEMORY — its original owner; action 5:** finish all six Repair2, original browser
    citations, whole-chain identity/budget and each official replacement/recovery gate.
    Positive source mapping and stale-source withdrawal do not complete these duties.
