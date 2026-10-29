@@ -68,7 +68,14 @@ natural selection, running-session effects and recovery are separate claims.
   missing-archive RED cases, 126 archive-contract passes and 80 sibling passes; Root
   reruns no tests and does not read private stores. Actual populated recovery remains
   native-writer-qualified; real annotations were absent, with note coverage fixture-only.
-  The real writer is still live, not accepted complete. Its original caller bound is
+  [The real refresh reached its deadline](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261029_real_refresh_terminal_public_boundary)
+  and ended with **exit 124**, not accepted completion. Its full 11,339-line public
+  stream records 11,333 page-done events, not model-body quality or coverage. Root
+  verifies the three previously observed PIDs and progress-file holders are absent.
+  The native writer reports an embedding-service wait; its cause, exact lock cleanup
+  and preserved current body/history state remain with that owner. It will use one
+  supported bounded remaining-body operation, not repeat the whole structural update
+  or raise the approved cascade. Its original caller bound is
   3,600 seconds, distinct from the read-only full-Git calculation's 1,800 seconds.
   The former full-docs 1,800-second next action was a source-summary error, not human
   authority. Preserve the original handle, inputs and both contracts; no restart,
