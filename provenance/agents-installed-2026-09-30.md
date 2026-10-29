@@ -45,21 +45,26 @@ natural selection, running-session effects and recovery are separate claims.
   human deferred foreground use. Preserve its approved full ZIP and failed paths;
   do not repeat AX, pixel-hit-test or browser attempts. Canvas remains separate,
   and the Hermes Mermaid withdrawal remains intentional.
-- [RepoWise's next twelve original-reader transports](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261030_next12_original_Root_reader_and_quality_boundary)
-  qualify 66,373 body bytes, 41,458 digest bytes and 296 current Git-equal source files.
-  The twelve complete transports are **not semantic acceptance**: the CJK page omits
-  implemented segmentation, and the platforms graph maps standard-library signal
-  to a same-name plugin. The existing native writer owns supported-input/graph repair
-  with no page replay. Root accepts 29 native archived originals, preserved paired
-  metadata and exact two released recovery-directory absences; full recovery stays open.
-  Root's five complete reader originals have exact public archive custody. Native
-  preservation and 22.78-second isolated recovery remain writer-qualified, not actual
-  UI-crash/full-graph recovery. Earlier eleven reads retain their accepted scopes.
-  Full approximately 94 model bodies plus one deterministic page, warm consumers and
-  the older 6,227-row metadata gap stay open. New navigation-only changes do not close them.
+- [RepoWise's next twelve transports](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261030_next12_original_Root_reader_and_quality_boundary)
+  retain their accepted full-body/source and scoped-recovery boundaries, not semantic acceptance.
+  [The CJK source-file annotation](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261030_CJK_file_annotation_installed_resolver_and_official_PR_Root_acceptance)
+  now passes the actual Root MCP entrance: its complete 2,146-byte source-backed note
+  and unchanged 687-byte template match original CLI/REST. Current C and installed
+  resolver bytes/hashes match the public writer records. Native UV/importer and
+  private-store preservation remain writer-qualified; Root did not read those stores.
+  The generated module still omits implemented segmentation, and the prior original
+  graph query retains the false standard-library signal/plugin path. The sole native
+  writer continues stored-graph and module-prose repair; neither gap is closed by the note.
+  [Upstream PR 4937](https://github.com/repowise-dev/repowise/pull/4937) is open,
+  non-draft and unmerged: twelve checks succeeded, while Integration tests was skipped.
+  Local carry and stock-release acceptance remain distinct. Sixteen complete public
+  originals and seventeen native metadata members have durable archive custody;
+  the native root-directory metadata validation failure is preserved, not concealed.
+  All approximately 94 model bodies plus one deterministic page, warm consumers,
+  older 6,227-row metadata and full graph/version/crash recovery remain required.
   The human-approved [scope](capability-admission/native-approved-supply-20261027.json#native_20261029_Atuin_Pandoc_and_RepoWise_scope_Root_acceptance)
-  supersedes 85, not 100/101 or 483. Preserve shared/active/unknown refs and native recovery;
-  index-only remains unqualified as pure graph refresh.
+  supersedes 85. Preserve native snapshots and active references; do not replay
+  accepted transports, annotation, resolver tests or scoped recovery/housekeeping.
 - [Earlier restored-body reading](skill-stack-doctor/repowise-current-root-full-reader-20261029.json),
   [three separate Page-ID reads](skill-stack-doctor/repowise-onboarding-native-reader-20261029.json)
   and [fourteen-Page/two-vector restoration](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#retired14_native_restoration_and_Root_reader_acceptance_20261029)
@@ -111,9 +116,10 @@ natural selection, running-session effects and recovery are separate claims.
    and original-session/window/crash recovery. Reuse accepted Manager detail/toolbar and
    Duo cold-loader checks; Cua failed detail and off-Space Duo controls require a materially
    changed supported entrance, not another unchanged GUI or shortcut attempt.
-4. **MCP — existing native owners; action 3:** close the CJK input and false signal
-   edge at the supported native boundary. Reuse the accepted native next12 scoped
-   recovery/housekeeping rather than repeating it.
+4. **MCP — existing native owners; action 3:** refresh the stored graph and remaining
+   module prose through the sole native writer's repaired resolver and supported
+   full-source input. Reuse the accepted CJK file note, next12 transports and scoped
+   recovery/housekeeping rather than repeating them.
    Continue the approved current-source/graph/document/vector refresh in bounded
    original-owner operations; independently qualify changed results and public custody.
    Keep all approved bodies, connected useful lifecycle, consent/annotations, unified
@@ -145,24 +151,25 @@ The [eight full actions at that same immutable commit](https://github.com/HengYa
 remain at `/next_actions`; that compaction left JSON byte-identical. The earlier batch changed
 only actions 0 and 6. Their complete immediate predecessors remain at those same pointers
 in [signed commit 1848287](https://github.com/HengYangDS/personal-agent-skills/blob/1848287766eebb15809f0585e82426edb03ddc2a/provenance/agents-installed-2026-09-30.json).
-This source-maintenance batch changes only action 0; its complete immediate preimage
-and the previous checkpoint remain in [signed commit caf2ad0](https://github.com/HengYangDS/personal-agent-skills/blob/caf2ad04f9ea28ccc04dbdcb3a011d212ae92dfa/provenance/agents-installed-2026-09-30.json).
-Git preserves the complete originals, not only their digests. Prefix, following sections
-and three subheading identities are unchanged. Publisher Skills, Manager/library, failures and rollback are not cleanup targets.
+The earlier source-maintenance batch changed only action 0; its complete preimage
+remains in signed commit caf2ad0. This independent RepoWise acceptance changes only
+action 3 and this checkpoint; both complete preimages remain in
+[signed commit fbedfba](https://github.com/HengYangDS/personal-agent-skills/blob/fbedfba007c64d747344755134744e2659faaf57/provenance/agents-installed-2026-09-30.json).
+Git preserves their full originals, not only digests. Prefix, following sections
+and three subheading identities remain unchanged. Publisher Skills, native stores,
+Manager/library, failures and rollback are not cleanup targets.
 
-The earlier 2026-10-30 review compacted copied history and closed the Hallmark maintenance,
-bounded Pandoc YAML test and their exact released-capture cleanup. Those accepted inputs
-are not replayed. The current batch instead resolves a real stable-release binding gap:
-OCR's runtime was already 1.13.3, while its two complete Skills still selected 1.13.1.
-Complete publisher comparison proved no body or mode changes, so original no-force
-source operations preserve every selection without rebuilding or rewriting Skills.
-The original isolated source/lifecycle journey and actual three-file delegate review
-qualify their stated scopes. Full originals and the caller's wrong-field failure remain
-with the existing evidence owner; exact stage and fixture retirement follow complete
-archive and signed source acceptance. This adds no schema, controller or outcome.
-Humanizer remains directly deferred; no GUI attempt or foreground takeover is repeated.
-Models, credentials and user sessions stay unchanged. Review after about sixty active
-minutes and before closeout.
+The prior OCR source-maintenance and exact fixture/capture retirement are closed;
+unchanged source checks and model budgets are not replayed. This batch instead
+independently qualifies the new CJK file note through the actual connected MCP,
+checks its complete source and original CLI/REST fields, and separates the installed
+resolver from the still-wrong stored graph and incomplete generated module prose.
+The sole native writer continues those repairs. Precise upstream check states replace
+an overbroad all-CI claim. Public originals and the native tar caller failure remain
+with the existing durable owner; exact stage retirement follows signed source readback.
+All eight outcomes stay open. Humanizer remains directly deferred; no foreground,
+authentication, model, credential or user-session operation is performed. Review
+after about sixty active minutes and before closeout.
 
 ## Facts
 
