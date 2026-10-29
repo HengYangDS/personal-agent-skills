@@ -18,6 +18,13 @@ natural selection, running-session effects and recovery are separate claims.
   retains 272 IDs and 591 selections; [distribution checks](skill-stack-doctor/selected-primary-currency-20261029.zip)
   qualify 89 maintained packages, not every primary publisher or running consumer.
   Complete Hallmark and diagram-design updates are accepted; warm use remains open.
+  [Hallmark's latest official maintenance](hallmark/lineage.json#native_20261030_official_200_maintenance_same_ID)
+  changes three scripts and adds one original test, with no removals. All 183 files
+  match the publisher; seven complete filesystem-alias reads preserve the same ID,
+  272 packages and 591 choices. Original checks and isolated upgrade/rollback/restore
+  pass; native-library signature and five complete remote blobs are verified.
+  These are source and fixture results, not warm Agent invocation. Six targeted native
+  checks track configured refs; the whole-library check timed out without a result.
   [Official Hindsight 0.8.3](hindsight-coding-agent/lineage.json#native_20261029_official_083_same_ID_source_update)
   passes same-ID source, all 15 selected disk reads and fixture recovery. Its
   [original Codex read and native metadata-tool use](hindsight-coding-agent/lineage.json#native_20261029_original_Codex_complete_read_and_metadata_tool_use)
@@ -72,9 +79,14 @@ natural selection, running-session effects and recovery are separate claims.
   of 1,022 stage/cache objects passes after signed readback; native mount and old cask
   are absent. Native `brew outdated` is empty within its own
   scope, not all-host currency. Reuse accepted Dev Containers, Mise/LibreOffice and
-  other supply without replay. [Pandoc's build-input inventory](skill-stack-doctor/pandoc-haskell-security-root-20261029.json)
-  leaves final runtime/RTS reachability unproved. Magpie's supported Stable and
-  migration-free Library entrance remain unqualified. ToolHive and Toolport are
+  other supply without replay. [Pandoc's bounded native YAML check](skill-stack-doctor/pandoc-haskell-security-root-20261029.json#native_20261030_exact_YAML_exponent_boundary)
+  accepts `1.5e3` and `1e1000`, and rejects `1e1001` and `1e999999999` with exit 64;
+  the last refusal takes 0.09122 seconds. Its complete Yamlet source bounds its own
+  `readFloat` before value construction. This qualifies that YAML entrance only:
+  generic `Numeric.readFloat`, other readers and final runtime/RTS reachability stay
+  unproved. Magpie's original Stable feed remains 0.1.1327; no materially changed
+  migration-free Library entrance is established, so its accepted failed paths are
+  not replayed. ToolHive and Toolport are
   retired; preserve OrbStack, held old kegs and all named recovery.
 
 ### Unproved scope and next actions
@@ -109,7 +121,7 @@ natural selection, running-session effects and recovery are separate claims.
 6. **MEMORY — its original owner; action 5:** finish all six Repair2, original browser/citations,
    whole-chain identity/budget and each official replacement/recovery gate. Positive
    source mapping, finite reads and stale-source withdrawals do not complete these duties.
-7. **Stable supply — original installation owners; action 6:** close Pandoc runtime/linker
+7. **Stable supply — original installation owners; action 6:** close Pandoc's remaining runtime/linker
    and Magpie's supported preservation boundary, then remaining service, warm/guest,
    callback, version and rollback duties. Retire only released exact kegs; preserve
    current advisory decisions, Python 3.12/project constraints, models and credentials.
@@ -125,19 +137,20 @@ retains every removed paragraph, acceptance limit, commitment and failure: 37,18
 bytes; SHA-256 `466e9237d692c54bdb71b633671ce4dca3d24cb17fba50484ba13653e71c3d1b`.
 The [eight full actions at that same immutable commit](https://github.com/HengYangDS/personal-agent-skills/blob/b889441a40f720f47a991f78f1362a868e41f82b/provenance/agents-installed-2026-09-30.json)
 remain at `/next_actions`; that compaction left JSON byte-identical. This batch changes
-only action 6, with its complete immediate predecessor in the linked receipt.
+only actions 0 and 6. Their complete immediate predecessors remain at those same pointers
+in [signed commit 1848287](https://github.com/HengYangDS/personal-agent-skills/blob/1848287766eebb15809f0585e82426edb03ddc2a/provenance/agents-installed-2026-09-30.json).
 Git preserves the complete originals, not only their digests. Prefix, following sections
 and three subheading identities are unchanged. Publisher Skills, Manager/library, failures and rollback are not cleanup targets.
 
 The 2026-10-30 review fixes repeated historical receipts obscuring current actions by
 replacing this section with current routing and fixed complete-original references.
 That operation was document housekeeping, not runtime delivery or closure. This batch
-publishes Bitwarden stock-bundle/stable-transition acceptance in the existing supply
-action and receipt. Caller mount-busy, group-equality and native metadata assumptions
-were corrected without vendor changes. Exact stage/cache retirement follows signed
-readback with complete source/failure/recovery custody; accepted checks are not replayed.
-This adds no
-schema, controller or outcome. Humanizer remains deferred. Root performs no foreground,
+publishes Hallmark's complete official maintenance and Pandoc's bounded YAML acceptance
+in the existing source and supply owners. The whole-library deadline is not retried;
+single-package checks lead to a real update. Complete sources, failures and original
+rollback remain in the qualified public archive; exact stage/fixture retirement follows
+signed readback. Accepted checks are not replayed. This adds no schema, controller or
+outcome. Humanizer remains deferred. Root performs no foreground,
 private-store, model, credential or user-session operation. Review after about sixty active
 minutes and before closeout.
 

@@ -1912,5 +1912,166 @@
     "natural_triggering": false,
     "useful_model_task_this_batch": false,
     "no_dependency_examples_or_models_executed": true
+  },
+  "native_20261030_official_200_maintenance_same_ID": {
+    "at_utc": "2026-10-29T18:48:36.815406+00:00",
+    "publisher": "https://github.com/Nutlope/hallmark",
+    "publisher_commit": "4f6a46c6dc325d40ab268c93e25c7b96676ebccd",
+    "publisher_subpath": "skills/hallmark",
+    "version": "2.0.0",
+    "release_channel_boundary": "Publisher declares 2.0.0; no tags or published latest release returned. This is the currently selected main/HEAD official maintenance commit, not a claimed new tagged release.",
+    "preimage_publisher_commit": "6033bab2a8051b5454552d2e8e6cb8f27c483a42",
+    "complete_preimage_Git_equal_files": 182,
+    "complete_official_files": 183,
+    "delta": {
+      "added": [
+        "scripts/theme.test.mjs"
+      ],
+      "changed": [
+        "scripts/refcheck.mjs",
+        "scripts/sloplint.mjs",
+        "scripts/theme.mjs"
+      ],
+      "removed": [],
+      "entry_and_LICENSE_unchanged": true
+    },
+    "native_tests": {
+      "original_refcheck_exit": 0,
+      "errors": 0,
+      "warnings": 0,
+      "new_original_theme_test_passed": 1,
+      "conditions": "LF/CRLF acceptance and original directory-symlink cycle/unique-real-file fixture; no browser/model/network/install-hook invoked"
+    },
+    "native_same_ID": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
+    "native_update_and_seven_full_alias_read_acceptance": {
+      "same_id": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
+      "native_update": [
+        {
+          "skill_id": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
+          "name": "hallmark",
+          "source_type": "git",
+          "refreshed": true,
+          "error": null
+        }
+      ],
+      "full_official_files_equal": 183,
+      "complete_seven_alias_reads": 7,
+      "complete_alias_file_reads": 1281,
+      "all_native_rows_and_choices_unchanged": true,
+      "packages": 272,
+      "pairs": 591,
+      "native_Manager_complete_entry_read_equal": true,
+      "entry_and_license_unchanged": true,
+      "native_source_binding_unchanged": true,
+      "warm_running_consumer_and_natural_triggering": "not proved; source scripts maintenance only",
+      "native_tracked_diff_before_commit": "M\thallmark/scripts/refcheck.mjs\nM\thallmark/scripts/sloplint.mjs\nM\thallmark/scripts/theme.mjs\n",
+      "native_diff_scope": "The original tracked diff excludes the one then-untracked test; complete183-file inventory and signed5-blob publication independently include it."
+    },
+    "isolated_original_update_rollback_restore": "Same fixture ID 04ee111c-f665-41f7-9646-fdc20067067a throughout 182 -> 183 -> 182 -> 183; original removal guard correctly withheld only scripts/theme.test.mjs before exact hash/mode-qualified candidate-only rollback disposal. Full sources and restored alias reads pass.",
+    "isolated_withdraw_refusal": "Original Manager custom consumer plus complete filesystem-alias read/refusal/restoration only, not live Agent invocation. Fixture package removed with native remove and terminal native list [].",
+    "native_library_publication": {
+      "commit": "4fb547a95f233c4e82903c113739103e4a9b9540",
+      "GitHub_signature_verified": true,
+      "full_non_tree_entries_equal": 3229,
+      "changed_complete_blobs_equal": [
+        {
+          "path": "deployment-targets.json",
+          "git_blob": "ee0ebc5ce9457f0f58bf7d2eb0f741d320dceb9b",
+          "mode": "100644",
+          "bytes": 689596,
+          "sha256": "dc6fd99f26a3e877a8af5a04f0226fee9d108ce4292897d1fb336b087ffd78ff",
+          "complete_remote_body_equal": true
+        },
+        {
+          "path": "hallmark/scripts/refcheck.mjs",
+          "git_blob": "c7b641dc3e501a1a6305f500356e75e23966ffc7",
+          "mode": "100644",
+          "bytes": 22414,
+          "sha256": "1ef973e33a21411505349779dfc37e417d39418d8e566cf197585b5c2b0d7e16",
+          "complete_remote_body_equal": true
+        },
+        {
+          "path": "hallmark/scripts/sloplint.mjs",
+          "git_blob": "1b6ab1dde6ebafb23074195519233f5f88537146",
+          "mode": "100644",
+          "bytes": 231704,
+          "sha256": "530b8d5a5ad0bb19b3e06a74600523bef3f3397de47e43de045e7862d73ca11e",
+          "complete_remote_body_equal": true
+        },
+        {
+          "path": "hallmark/scripts/theme.mjs",
+          "git_blob": "9d15276a15f27b9a04099a76f344d83aa60ea925",
+          "mode": "100644",
+          "bytes": 58940,
+          "sha256": "246f8773c5772986c1f382a8c60e7e2194df4b8c04851f59fd4ff216accd158f",
+          "complete_remote_body_equal": true
+        },
+        {
+          "path": "hallmark/scripts/theme.test.mjs",
+          "git_blob": "53e6fcc4eac9ebeb05892073281ada07dc3496a5",
+          "mode": "100644",
+          "bytes": 1223,
+          "sha256": "ce427fdd47290584c6707ff2a14db978db8a40c3fbd9f8fb19cc34bb823d1edc",
+          "complete_remote_body_equal": true
+        }
+      ],
+      "native_owner_push": {
+        "is_repo": true,
+        "remote_url": "https://github.com/HengYangDS/personal-agent-skills-library.git",
+        "branch": "main",
+        "has_changes": false,
+        "changed_skill_count": 0,
+        "ahead": 0,
+        "behind": 0,
+        "last_commit": "Update complete official Hallmark maintenance and preserve native recovery",
+        "last_commit_time": "2026-10-30T02:45:01+08:00",
+        "current_snapshot_tag": null,
+        "restored_from_tag": null,
+        "upstream_health": "healthy"
+      },
+      "unrelated_tree_preserved": true
+    },
+    "complete_originals_custody": {
+      "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/primary-skill-currency-20261030/complete-public-originals.tar",
+      "archive_bytes": 150657536,
+      "archive_sha256": "04a5a04db603ba9c99597fddd59640a24a00ac4571419cf02c066178d782c407",
+      "all_complete_file_bodies_sizes_modes_owners_equal": true,
+      "complete_regular_originals": 1206,
+      "complete_directories": 196,
+      "native_AppleDouble_metadata_records_preserved": 1403,
+      "unexpected_non_native_entries": [],
+      "preimage_package_and_complete_official_repo_and_native_failures_retained": true,
+      "private_state_excluded": true
+    },
+    "native_check_scope": {
+      "targeted_names": [
+        "humanizer",
+        "archify",
+        "diagram-design",
+        "hallmark",
+        "domain-modeling",
+        "agent-reach"
+      ],
+      "now_up_to_date_for_configured_refs": true,
+      "whole_library_original_check_deadline_exit": 124,
+      "whole_library_original_check_stdout_bytes": 0,
+      "whole_library_original_check_deadline_seconds": 90,
+      "policy": "Do not repeat unchanged whole-library timeout; bounded single-package checks do not establish every primary publisher latest stable or warm availability."
+    },
+    "all_inherited_scope_preserved": {
+      "Git": "1848287766eebb15809f0585e82426edb03ddc2a",
+      "path": "provenance/hallmark/lineage.json"
+    },
+    "unproved": "Natural triggering/use, seven running consumers and original-session withdrawal/refusal/recovery remain at existing native owners; no foreground, credential/model or user-session operation.",
+    "whole_goal_complete": false,
+    "exact_temporary_retirement": {
+      "status": "held until this source publication and complete remote readback",
+      "roots": [
+        "/Users/yheng/projects/personal-agent-skills/build/evidence/primary-skill-currency-20261030",
+        "/Users/yheng/.skills-manager/external/hallmark-fixture-library-30cdf5c8d9"
+      ],
+      "original_fixture_package_terminal_native_list": [],
+      "private_fixture_state": "metadata-only; no body, credentials or secret hashes exported"
+    }
   }
 }

@@ -363,5 +363,109 @@
     },
     "native_gh_no_prompt": true,
     "per_call_deadline_seconds": 35
+  },
+  "native_20261030_exact_YAML_exponent_boundary": {
+    "at_utc": "2026-10-29T18:46:27.005460+00:00",
+    "owner": "Root original installed Pandoc YAML metadata admission",
+    "binary": {
+      "path": "/opt/homebrew/Cellar/pandoc/3.13/bin/pandoc",
+      "version": "3.13",
+      "sha256": "6b5b3b2bf3c002186ad4a12dfb4c9689649cad48fe87520986ec8a397c98b4c3",
+      "native_supplier_unchanged": true
+    },
+    "source": {
+      "publisher": "https://hackage.haskell.org/package/yamlet-1.0.0.1",
+      "publication_metadata": "yamlet-official-package-target.json",
+      "original_tar": "yamlet-1.0.0.1-official.tar.gz",
+      "tar_bytes": 286983,
+      "tar_sha256": "615cd15d49adc828d5a509c007a8cf91e9f0b4695e1a2eab7059b1913e29eeea",
+      "module": "yamlet-1.0.0.1/src/Yamlet/Internal/Schema.hs",
+      "module_bytes": 18779,
+      "module_sha256": "3902b98ff279c7a201ff79ac3498981bd2190fe249eeccb669ad8e4e8e20089f",
+      "complete_module_read": true,
+      "local_readFloat_is_not_Numeric_readFloat": true,
+      "max_absolute_leading_exponent": 1000,
+      "constructs_Data_Scientific_only_after_limit": true
+    },
+    "native_command": [
+      "/opt/homebrew/bin/gtimeout",
+      "-k",
+      "3",
+      "10",
+      "/opt/homebrew/Cellar/pandoc/3.13/bin/pandoc",
+      "--sandbox",
+      "--from=markdown",
+      "--to=json"
+    ],
+    "public_stdin_only": true,
+    "cases": [
+      {
+        "case": "ordinary",
+        "input_scientific": "1.5e3",
+        "native_exit": 0,
+        "seconds": 0.10202633298467845,
+        "complete_stdout_utf8": "{\"pandoc-api-version\":[1,23,1,2],\"meta\":{\"measured\":{\"t\":\"MetaInlines\",\"c\":[{\"t\":\"Str\",\"c\":\"1500\"}]}},\"blocks\":[{\"t\":\"Para\",\"c\":[{\"t\":\"Str\",\"c\":\"Native\"},{\"t\":\"Space\"},{\"t\":\"Str\",\"c\":\"metadata\"},{\"t\":\"Space\"},{\"t\":\"Str\",\"c\":\"boundary.\"}]}]}\n",
+        "complete_stderr_utf8": ""
+      },
+      {
+        "case": "edge1000",
+        "input_scientific": "1e1000",
+        "native_exit": 0,
+        "seconds": 0.042519584007095546,
+        "complete_stdout_utf8": "{\"pandoc-api-version\":[1,23,1,2],\"meta\":{\"measured\":{\"t\":\"MetaInlines\",\"c\":[{\"t\":\"Str\",\"c\":\"1.0e1000\"}]}},\"blocks\":[{\"t\":\"Para\",\"c\":[{\"t\":\"Str\",\"c\":\"Native\"},{\"t\":\"Space\"},{\"t\":\"Str\",\"c\":\"metadata\"},{\"t\":\"Space\"},{\"t\":\"Str\",\"c\":\"boundary.\"}]}]}\n",
+        "complete_stderr_utf8": ""
+      },
+      {
+        "case": "out1001",
+        "input_scientific": "1e1001",
+        "native_exit": 64,
+        "seconds": 0.03930445801233873,
+        "complete_stdout_utf8": "",
+        "complete_stderr_utf8": "Error parsing YAML metadata at (line 1, column 1):\n:2:11: measured: the exponent of the number is out of the range from -1000 to 1000, quote the value if it is a string, e.g. '1e1001'\n  |\n2 | measured: 1e1001\n  |           ^\n"
+      }
+    ],
+    "reported_exponent": {
+      "value": "1e999999999",
+      "native_exit": 64,
+      "seconds": 0.0912218340090476,
+      "complete_stdout": "",
+      "complete_stderr": "Error parsing YAML metadata at (line 1, column 1):\n:2:11: measured: the exponent of the number is out of the range from -1000 to 1000, quote the value if it is a string, e.g. '1e999999999'\n  |\n2 | measured: 1e999999999\n  |           ^\n",
+      "scope": "Specific YAML metadata entrance, not generic Numeric.readFloat or whole binary reachability"
+    },
+    "scope": "The installed native Markdown YAML metadata entrance rejects these two out-of-range inputs and accepts the two boundary/control inputs; no generic routine patch, no exhaustive reader or global runtime safety claim",
+    "still_unproved": [
+      "Other reader paths and generic Numeric.readFloat reachability",
+      "Complete final static/runtime/RTS component closure",
+      "Cabal absence from the final executable",
+      "Unpublished original linker response-file bodies"
+    ],
+    "nm_diagnostic_custody": "Earlier original nm output was not saved; do not claim complete symbol-output custody or call reachability from similar names",
+    "loader_original": "native-Pandoc-loader.stdout",
+    "full_goal_complete": false,
+    "complete_originals_custody": {
+      "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/primary-skill-currency-20261030/complete-public-originals.tar",
+      "archive_bytes": 150657536,
+      "archive_sha256": "04a5a04db603ba9c99597fddd59640a24a00ac4571419cf02c066178d782c407",
+      "all_complete_file_bodies_sizes_modes_owners_equal": true,
+      "complete_regular_originals": 1206,
+      "complete_directories": 196,
+      "native_AppleDouble_metadata_records_preserved": 1403,
+      "unexpected_non_native_entries": [],
+      "preimage_package_and_complete_official_repo_and_native_failures_retained": true,
+      "private_state_excluded": true
+    },
+    "prior_complete_receipt": {
+      "Git": "1848287766eebb15809f0585e82426edb03ddc2a",
+      "path": "provenance/skill-stack-doctor/pandoc-haskell-security-root-20261029.json"
+    },
+    "exact_temporary_retirement": {
+      "status": "held until this source publication and complete remote readback",
+      "roots": [
+        "/Users/yheng/projects/personal-agent-skills/build/evidence/primary-skill-currency-20261030",
+        "/Users/yheng/.skills-manager/external/hallmark-fixture-library-30cdf5c8d9"
+      ],
+      "original_fixture_package_terminal_native_list": [],
+      "private_fixture_state": "metadata-only; no body, credentials or secret hashes exported"
+    }
   }
 }
