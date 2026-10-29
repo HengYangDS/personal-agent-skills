@@ -1,0 +1,323 @@
+{
+  "at_utc": "2026-10-29T13:51:32.454619+00:00",
+  "owner": "Root public native-supply qualification",
+  "scope": "Exact current Pandoc 3.13 official Homebrew build-input Haskell inventory and OSV matches; no installation, rebuild, parser attack, GUI operation or security guarantee",
+  "base_HEAD": "021acc547d2b11672f33c8b5c7f631a3d34a3c72",
+  "installed_source": {
+    "owner": "Homebrew/homebrew-core",
+    "version": "3.13",
+    "channel": "stable",
+    "platform": "arm64_golden_gate",
+    "bottle_sha256": "4c42d151fdb351ebe1bcc26dad05f7235b8cbf383ed07f82ca34603b75bb2022",
+    "bottle_url": "https://ghcr.io/v2/homebrew/core/pandoc/blobs/sha256:4c42d151fdb351ebe1bcc26dad05f7235b8cbf383ed07f82ca34603b75bb2022",
+    "recipe_sha256": "6c30644260590119ec84ea33fe4816ad06bcb1806960199d0484bf855c0d8a46",
+    "installed_payload_sha256": "6b5b3b2bf3c002186ad4a12dfb4c9689649cad48fe87520986ec8a397c98b4c3",
+    "matches_prior_native_owner_qualified_payload": true,
+    "prior_original_receipt": "../capability-admission/native-approved-supply-20261027.json#/native_20261029_Atuin_Pandoc_and_RepoWise_scope_Root_acceptance"
+  },
+  "official_build": {
+    "build_url": "https://github.com/Homebrew/homebrew-core/actions/runs/40822414371/job/123279331473",
+    "upload_url": "https://github.com/Homebrew/homebrew-core/actions/runs/40831167951/job/123305557011",
+    "original_logs_artifact": "https://github.com/Homebrew/homebrew-core/actions/runs/40822414371/artifacts/12877397461",
+    "build_bottle_hash_line": 801,
+    "upload_bottle_hash_line": 633,
+    "both_hashes_equal_current_native_Brew": true,
+    "native_Cabal_log_archive_member": "pandoc/02.cabal.log",
+    "native_Cabal_CC_log_archive_member": "pandoc/02.cabal.cc.log",
+    "compiler": "GHC 9.14.1",
+    "original_Cabal_entry": "v2-install --allow-newer=base,containers,template-haskell --constraint=pandoc +http --jobs=4 --max-backjumps=100000 --install-method=copy --installdir=/opt/homebrew/Cellar/pandoc/3.13/bin pandoc-cli",
+    "successful_original_terminal_line": "Copying 'pandoc' to '/opt/homebrew/Cellar/pandoc/3.13/bin/pandoc'",
+    "rebuild_performed_by_Root": false
+  },
+  "inventory": {
+    "resolved_build_packages": 239,
+    "exact_plan_query_equality": true,
+    "observed_GHC_boot_packages_queried": 19,
+    "distinct_observed_Hackage_pairs_queried": 258,
+    "RTS_observed": {
+      "name": "rts",
+      "version": "1.0.3",
+      "Hackage_identity_proved": false,
+      "guessed_query_submitted": false
+    },
+    "build_plan_regex": "^ - ([A-Za-z0-9][A-Za-z0-9-]*?)-([0-9]+(?:\\.[0-9]+)*)\\s+\\(",
+    "compiler_path_regex": "/aarch64-osx-ghc-9\\.14\\.1-[^/\\s]+/([^/\\s]+)",
+    "complete_current_pairs": "archive:hackage-observed258-querybatch-input.json#/queries",
+    "initial_query_scope_correction": "The preserved earlier 20-entry boot query includes ghc 9.14.1 as a compiler query; only its other 19 pairs are observed boot dependencies. The authoritative changed-input query contains those 19 plus the 239 exact build-plan packages."
+  },
+  "advisory_query": {
+    "endpoint": "https://api.osv.dev/v1/querybatch",
+    "method": "POST",
+    "ecosystem": "Hackage",
+    "curl_max_time_seconds": 30,
+    "caller_deadline_seconds": 35,
+    "exit": 0,
+    "complete_results": 258,
+    "matching_packages": 2,
+    "matches": [
+      {
+        "package": "Cabal",
+        "version": "3.18.2.0",
+        "advisories": [
+          "HSEC-2026-0006"
+        ]
+      },
+      {
+        "package": "base",
+        "version": "4.22.0.0",
+        "advisories": [
+          "HSEC-2023-0007"
+        ]
+      }
+    ],
+    "full_advisory_bodies": [
+      "archive:HSEC-2023-0007.json",
+      "archive:HSEC-2026-0006.json"
+    ]
+  },
+  "risk_scope": {
+    "HSEC-2023-0007": "base 4.22.0.0: Numeric.readFloat can exhaust time/memory on inputs with very large scientific-notation exponents. The generic routine is affected; the advisory distinguishes bounded Float/Double Read instances. No safe runtime reachability or exploitability conclusion for Pandoc is established.",
+    "HSEC-2026-0006": "Cabal 3.18.2.0: checkDuplicateHeaders can delete source headers during configure. The complete official xml-conduit 1.10.1.0 manifest explicitly places Cabal in custom-setup, not its library build-depends. This establishes a build-stage occurrence, not complete proof that Cabal is absent from the final executable. No build was run here.",
+    "xml_conduit_source": "https://hackage.haskell.org/package/xml-conduit-1.10.1.0/xml-conduit.cabal",
+    "final_runtime_component_closure_proved": false,
+    "final_linker_response_file_contents_in_uploaded_logs": false,
+    "linker_commands_use_unpublished_rsp_files": true,
+    "full_binary_dependency_or_platform_safety_proved": false,
+    "zero_other_OSV_matches_not_a_no_vulnerability_guarantee": true,
+    "installed_stable_version_changed": false,
+    "advisories_fixed": false
+  },
+  "decision": "Keep the already installed unmodified official stable binary; this operation changes only inventory/evidence. The native supplier must assess reachable base parsing and preserve the Cabal build-stage risk before a new affected build or update. Exact final runtime closure requires a supported original compiler/linker manifest, not guessed versions or a rebuild.",
+  "original_custody": {
+    "archive": "pandoc-haskell-security-root-20261029-originals.zip",
+    "archive_sha256": "a1133f362a033072e0a1f10aa0fa41e50e1c9d170230993269950ae81dd9e3f3",
+    "archive_bytes": 437096,
+    "direct_members": 17,
+    "complete_reconstructable_originals": 19,
+    "all_original_bytes_independently_reconstructed": true,
+    "members": {
+      "HSEC-2023-0007.json": {
+        "bytes": 4263,
+        "sha256": "7a3bf57683fcd30d3cc959fad40795ebc87485be6636f994c528c5322784c6c6",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "HSEC-2023-0007.json"
+        }
+      },
+      "HSEC-2026-0006.json": {
+        "bytes": 2316,
+        "sha256": "94731caf31574e3a74a10fd865a3c200b0b45dda6fb8881a493f72bfa33159c7",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "HSEC-2026-0006.json"
+        }
+      },
+      "Homebrew-build-40822414371-123279331473.log": {
+        "bytes": 78487,
+        "sha256": "e4a3999232f76d4aa8ca9f5036782a5e9c9179f3fc357acbbe5699be8e27dcda",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "Homebrew-build-40822414371-123279331473.log"
+        }
+      },
+      "Homebrew-logs-27-arm64-40822414371.zip": {
+        "bytes": 436303,
+        "sha256": "91b64ead2edb678a981df693838369d1e926bf1a44b3b99a3e76b7dcc3ff4312",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "Homebrew-logs-27-arm64-40822414371.zip"
+        }
+      },
+      "Homebrew-upload-40831167951-123305557011.log": {
+        "bytes": 83467,
+        "sha256": "06dca6b2d8b2dbc5ed6bbcf9d6a96c3455708247fea4200878e1bc10cc23dc3b",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "Homebrew-upload-40831167951-123305557011.log"
+        }
+      },
+      "hackage-boot-querybatch-input.json": {
+        "bytes": 2546,
+        "sha256": "27a50e16261f5935f1204c40ff795ed511fb8770ec828e4954511605b2963c11",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "hackage-boot-querybatch-input.json"
+        }
+      },
+      "hackage-boot-querybatch-response.json": {
+        "bytes": 147,
+        "sha256": "cf4dca3e25ef986e901bd9f1627e60950c9a66ea0c352d21002092111c78b805",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "hackage-boot-querybatch-response.json"
+        }
+      },
+      "hackage-build-querybatch-input.json": {
+        "bytes": 30822,
+        "sha256": "d42c200098d8bc79fd47fe29d108241954fce1291ef399e5c74739555c35f5a0",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "hackage-build-querybatch-input.json"
+        }
+      },
+      "hackage-build-querybatch-response.json": {
+        "bytes": 804,
+        "sha256": "fc5caeb485de49602808a7a564f89d6f683366650cd1e9bfd08e079622df244c",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "hackage-build-querybatch-response.json"
+        }
+      },
+      "hackage-observed258-querybatch-input.json": {
+        "bytes": 33225,
+        "sha256": "b6330884907a4998bd6bdcc4d1a9fac228ffca29ce5270a5ec9c6c3e8d9c1b3b",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "hackage-observed258-querybatch-input.json"
+        }
+      },
+      "hackage-observed258-querybatch-response.json": {
+        "bytes": 935,
+        "sha256": "ae3a4a2c5d86fa137d5c857192e29b763eda7c183c7f449b1e679cc3ce8eaf52",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "hackage-observed258-querybatch-response.json"
+        }
+      },
+      "hackage-observed258-querybatch.exit": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "hackage-observed258-querybatch.exit"
+        }
+      },
+      "operation-preimage.json": {
+        "bytes": 740,
+        "sha256": "e6ed150ab6874ef0d1b7861a475d1895d2b65b8516e3d47a97d709b0c4d28cf3",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "operation-preimage.json"
+        }
+      },
+      "pandoc-02.cabal.cc.log": {
+        "bytes": 12314192,
+        "sha256": "39bcea2acb06f5800217d45c76010bb0d253c3c5b47b8663a9b63ee272544b8d",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "Homebrew-logs-27-arm64-40822414371.zip",
+          "inner_member": "pandoc/02.cabal.cc.log"
+        }
+      },
+      "pandoc-02.cabal.log": {
+        "bytes": 84710,
+        "sha256": "cc8b5e791ab429fe282bedd8de856cbe0d9b746df61beef1ab23b1a1f6983d2f",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "Homebrew-logs-27-arm64-40822414371.zip",
+          "inner_member": "pandoc/02.cabal.log"
+        }
+      },
+      "pandoc-current-Brew-info.exit": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "pandoc-current-Brew-info.exit"
+        }
+      },
+      "pandoc-current-Brew-info.json": {
+        "bytes": 3752,
+        "sha256": "0d879c5841de2d26f419a42b9dc10e0407c89c312addd152fb4e56bb9b9ea578",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "pandoc-current-Brew-info.json"
+        }
+      },
+      "xml-conduit-1.10.1.0.cabal": {
+        "bytes": 3058,
+        "sha256": "0e2416a214a326298df596f255c16acd6da69a9b14d5726c2b8fb7b8156765fe",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "xml-conduit-1.10.1.0.cabal"
+        }
+      },
+      "xml-conduit-source.exit": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "custody": {
+          "archive_member": "xml-conduit-source.exit"
+        }
+      }
+    }
+  },
+  "temporary_cleanup": {
+    "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/pandoc-haskell-security-root-20261029",
+    "zero_holder_observation": {
+      "lsof_exit": 1,
+      "stdout_bytes": 0,
+      "stderr_bytes": 0
+    },
+    "qualified_files": 19,
+    "native_source_or_library_or_credentials_or_foreground_changed": false,
+    "status": "held until signed publication and complete remote readback"
+  },
+  "progress_preimages": {
+    "provenance/agents-installed-2026-09-30.json": {
+      "bytes": 3393284,
+      "sha256": "9f0beef1bb47d49e876e2eddea660fc0d37ea6316d047fde435f854373c4b023"
+    },
+    "provenance/agents-installed-2026-09-30.md": {
+      "bytes": 332590,
+      "sha256": "ecaf479048d7a6d374a139f2d362f3faa545834ebd38666b3d15a6bfa2c5733f"
+    }
+  },
+  "whole_goal_complete": false,
+  "checkpoint_preimage": {
+    "Git": "021acc547d2b11672f33c8b5c7f631a3d34a3c72",
+    "path": "provenance/agents-installed-2026-09-30.md",
+    "start_line": 219,
+    "end_line": 229,
+    "sha256": "803bb0d6b88f826c2baf1034b4476725c616d2eae0b60ca2e5a5560a70d7d7f4",
+    "selector": "Exact start marker through the byte before newline preceding ### Unproved scope and next actions"
+  }
+}

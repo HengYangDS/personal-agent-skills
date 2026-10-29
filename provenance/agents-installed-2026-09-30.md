@@ -192,6 +192,18 @@ natural selection, running-session effects and recovery are separate claims.
   cleanup pass. No install, setup, live configuration or session operation occurred;
   warm callbacks, useful invocation, catalog refresh and recovery remain open.
 
+  [Pandoc official build-input security inventory](skill-stack-doctor/pandoc-haskell-security-root-20261029.json)
+  now matches the current 3.13 ARM64 Homebrew bottle to its actual official build and
+  upload jobs. All 239 resolved build packages and 19 observed GHC boot packages are
+  queried at exact versions: 258 pairs, with two package-level advisory matches.
+  `base 4.22.0.0 / HSEC-2023-0007` concerns resource exhaustion in `Numeric.readFloat`;
+  `Cabal 3.18.2.0 / HSEC-2026-0006` concerns configure-time source-header deletion.
+  The official xml-conduit manifest demonstrates Cabal in custom setup, not a runtime
+  exploit. Pandoc runtime reachability, complete final linked components and RTS
+  advisory mapping remain unproved: uploaded clang logs reference omitted response
+  files. Complete originals are retained without duplicate loose compiler logs.
+  No install, rebuild, unsafe parsing test or foreground operation occurred.
+
   [Raycast 2.10.1.0](capability-admission/raycast210-native-cutover-20261029.json#current_source_readback_20261029)
   has source/signature acceptance, not complete dependency scanning or actual downgrade.
   ToolHive and Toolport remain retired; preserve OrbStack and all named recovery owners.
@@ -216,17 +228,15 @@ natural selection, running-session effects and recovery are separate claims.
   Preserve their originals and references; resolve them through the existing owner,
   not deletion by assumption or relaxed layout.
 
-- **Closeout:** signed `8c3e243` retains this increment's complete predecessor and
-  exact checkpoint/action digests. Only actions 1 and 3 change: accept actual native
-  fourteen-Page/two-vector restoration and two additional complete original Root MCP
-  bodies, then advance to remaining current-source and consumer recovery. Do not
-  repeat accepted restoration, body reads, source qualification or registration.
-  Every other action and recovery duty remains unchanged. No source/index/Lease, model, credential, Skill,
-  deployment choice, user session or foreground changes are made by Root. All prior
-  complete failures and unproved obligations remain available. No temporary stage,
-  archive, source clone, download, service or memo-cache writer is created. Root does
-  not replay tests. Native failed logs and active rollback bindings remain with their
-  current named source-closeout consumers; they are not disposable residue.
+- **Closeout:** this batch advances only stable-supply action 6 from an unknown
+  Haskell build inventory to an exact official-source inventory with two preserved
+  package-level risks. Signed `021acc5` retains the complete predecessor checkpoint
+  and all prior actions. All seven other actions, recovery duties and eight open
+  outcomes remain unchanged. Complete public originals have verified local archive
+  custody; signed publication, full remote readback and release of only the exact
+  temporary source stage complete this batch. No Skill, deployment, vendor source,
+  model, credential, user session or foreground changes are made. Final runtime
+  security remains separate from build-input coverage.
 
 ### Unproved scope and next actions
 
@@ -282,8 +292,11 @@ natural selection, running-session effects and recovery are separate claims.
 7. **Stable supply — original installation owners; action 6:** reuse the [current
    Atuin/Pandoc native qualification](capability-admission/native-approved-supply-20261027.json#native_20261029_Atuin_Pandoc_and_RepoWise_scope_Root_acceptance):
    both installed versions match native stable metadata, original tests passed, and
-   their old exact kegs are absent. Preserve Atuin's four retained advisory records;
-   Pandoc's Haskell transitive security coverage is incomplete. Finish identified
+   their old exact kegs are absent. Preserve Atuin's four retained advisory records
+   and [Pandoc's two exact Haskell advisory matches](skill-stack-doctor/pandoc-haskell-security-root-20261029.json).
+   Its official 258-package build-input inventory is complete; reachable parsing,
+   final linked-runtime closure and RTS advisory mapping remain unproved. Do not
+   repeat the inventory or rebuild merely to infer versions. Finish identified
    frontend, UV preimage, service, guest, warm-use and rollback boundaries with current
    advisory decisions. Preserve Python 3.12/project locks, models and credentials.
 8. **Housekeeping — every changed owner; action 7:** preserve complete originals and
