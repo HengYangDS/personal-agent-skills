@@ -61,14 +61,17 @@ natural selection, running-session effects and recovery are separate claims.
   CI, applicable Windows-host follow-up or executed rollback/archive.
   [Native source/Markdown repair](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json)
   has scoped acceptance; its broader source/adopter obligations stay open.
-- [Accepted native supply and exact cleanup](capability-admission/native-approved-supply-20261027.json)
-  now include [official Dev Containers 0.90.0](capability-admission/native-approved-supply-20261027.json#native_20261030_DevContainers090_complete_native_pour_and_public_closeout).
-  Original parse/up/exec and exact container/old-keg/stage retirement pass. Root
-  qualifies 24 unchanged bottle objects and both native-pour effects: exact prefix
-  replacement and official SBOM supplementation, not local source modification.
-  Complete 80-object original custody passes; diff@7.0.0 remains one advisory
-  match and full runtime reachability is unproved. Reuse other accepted upgrades
-  without replay. [Pandoc's build-input inventory](skill-stack-doctor/pandoc-haskell-security-root-20261029.json)
+- [Accepted native supply](capability-admission/native-approved-supply-20261027.json) now includes
+  [official Bitwarden 2026.10.2](capability-admission/native-approved-supply-20261027.json#native_20261030_Bitwarden2026102_original_bundle_and_stable_transition).
+  Homebrew install, signature and notarization pass. All 1,041 objects retain complete
+  publisher bytes, modes, UID and literal links; the original App artifact alone changes
+  group 20 to 80. Native restore matches all 898 predecessor objects. Complete custody
+  retains 121 public originals and 121 paired native metadata records, not a vault backup.
+  Source advisory pairs fall 37 to 21 and 27 to 24 with no new pair; binary coverage,
+  actual App/vault use and full runtime recovery remain unproved. Exact temporary
+  retirement follows signed readback. Native `brew outdated` is empty within its own
+  scope, not all-host currency. Reuse accepted Dev Containers, Mise/LibreOffice and
+  other supply without replay. [Pandoc's build-input inventory](skill-stack-doctor/pandoc-haskell-security-root-20261029.json)
   leaves final runtime/RTS reachability unproved. Magpie's supported Stable and
   migration-free Library entrance remain unqualified. ToolHive and Toolport are
   retired; preserve OrbStack, held old kegs and all named recovery.
@@ -105,8 +108,9 @@ natural selection, running-session effects and recovery are separate claims.
 6. **MEMORY — its original owner; action 5:** finish all six Repair2, original browser/citations,
    whole-chain identity/budget and each official replacement/recovery gate. Positive
    source mapping, finite reads and stale-source withdrawals do not complete these duties.
-7. **Stable supply — original installation owners; action 6:** close Pandoc runtime/linker
-   and Magpie's supported preservation boundary, then remaining service, warm/guest,
+7. **Stable supply — original installation owners; action 6:** retire released Bitwarden
+   preparation after signed readback, then close Pandoc runtime/linker and Magpie's
+   supported preservation boundary, followed by remaining service, warm/guest,
    callback, version and rollback duties. Retire only released exact kegs; preserve
    current advisory decisions, Python 3.12/project constraints, models and credentials.
 8. **Housekeeping — every changed owner; action 7:** publish qualified changes with full
@@ -121,17 +125,18 @@ retains every removed paragraph, acceptance limit, commitment and failure: 37,18
 bytes; SHA-256 `466e9237d692c54bdb71b633671ce4dca3d24cb17fba50484ba13653e71c3d1b`.
 The [eight full actions at that same immutable commit](https://github.com/HengYangDS/personal-agent-skills/blob/b889441a40f720f47a991f78f1362a868e41f82b/provenance/agents-installed-2026-09-30.json)
 remain at `/next_actions`; that compaction left JSON byte-identical. This batch changes
-only actions 3 and 6, with complete immediate predecessors in the linked receipts.
+only action 6, with its complete immediate predecessor in the linked receipt.
 Git preserves the complete originals, not only their digests. Prefix, following sections
 and three subheading identities are unchanged. Publisher Skills, Manager/library, failures and rollback are not cleanup targets.
 
 The 2026-10-30 review fixes repeated historical receipts obscuring current actions by
 replacing this section with current routing and fixed complete-original references.
 That operation was document housekeeping, not runtime delivery or closure. This batch
-publishes new twelve-body transport/quality boundaries and Dev Containers native-pour
-and closeout acceptance in the existing receipts/actions; it adds no schema, controller
-or outcome. Humanizer remains deferred. Root performs no foreground, private-store,
-service, model, credential or user-session operation. Review after about sixty active
+publishes Bitwarden stock-bundle/stable-transition acceptance in the existing supply
+action and receipt. Caller mount-busy, group-equality and native metadata assumptions
+were corrected without vendor changes; accepted checks are not replayed. This adds no
+schema, controller or outcome. Humanizer remains deferred. Root performs no foreground,
+private-store, model, credential or user-session operation. Review after about sixty active
 minutes and before closeout.
 
 ## Facts
