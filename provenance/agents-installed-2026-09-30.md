@@ -73,6 +73,14 @@ natural selection, running-session effects and recovery are separate claims.
   are byte-equal. The original writer qualifies its 65-table/17,723-vector clone rollback
   and unselected preservation; Root did not read private stores or replay recovery.
   Remaining module prose, graph/vector fidelity and original warm/crash recovery stay open.
+  [Final consumer release](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_independent_consumer_release_20261030)
+  also verifies absence of the last 237,114-byte loose expansion and unchanged archive
+  and reader-closeout hashes; accepted core3 work is not replayed.
+  [Remaining72 generation ended](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_remaining72_terminal_observation_20261030)
+  with exit zero: 68 generated, two selected retired and two not produced. The exact
+  partition is checked. Fourteen new archive rows and unselected metadata changes need
+  native preservation/recovery qualification. Changed-body MCP reading, source fidelity
+  and semantic acceptance remain open.
   [Upstream PR 4937](https://github.com/repowise-dev/repowise/pull/4937) is open,
   non-draft and unmerged: twelve checks succeeded, while Integration tests was skipped.
   Local carry and stock-release acceptance remain distinct. Sixteen complete public
@@ -97,6 +105,12 @@ natural selection, running-session effects and recovery are separate claims.
   CI, applicable Windows-host follow-up or executed rollback/archive.
   [Native source/Markdown repair](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json)
   has scoped acceptance; its broader source/adopter obligations stay open.
+  [Native parser isolation](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#native_parser_isolation_independent_acceptance_20261030)
+  removes the 194-line monkey patch, dedicated runner and tests through original Tox.
+  Root checks all 18 current source bindings, reuses its 190 installed RECORD-hash checks
+  and verifies ten exact cleanup absences. Native focused, CLI, cache and rebuild gates
+  pass their scope. Full-source proof, CI/publication, stale-base admission and old
+  mixed-parser rollback stay open; alpha.20 needs its own risk/admission.
 - [Accepted native supply](capability-admission/native-approved-supply-20261027.json) now includes
   [official Bitwarden 2026.10.2](capability-admission/native-approved-supply-20261027.json#native_20261030_Bitwarden2026102_original_bundle_and_stable_transition).
   Homebrew install, signature and notarization pass. All 1,041 objects retain complete
@@ -148,16 +162,18 @@ natural selection, running-session effects and recovery are separate claims.
    the sole native writer's supported full-source input. Reuse the accepted stored
    import adjacency, CJK file note, next12 transports, three changed core-body/digest reads
    and current3 scoped recovery/public closeout rather than repeating them. The sole writer
-   now performs one bounded native preview of all remaining exact active stale IDs, excluding
-   retained tombstones, then one admitted native writer batch. Full graph/semantic and consumer duties stay open.
+   qualifies the completed remaining72 batch, fourteen new archive rows and unselected
+   metadata changes, then closes deterministic/missing-source duties. Root accepts
+   changed68 complete original-MCP bodies and fixed-source claims. Full graph, semantic
+   and consumer duties stay open.
    Continue the approved current-source/graph/document/vector refresh in bounded
    original-owner operations; independently qualify changed results and public custody.
    Keep all approved bodies, connected useful lifecycle, consent/annotations, unified
    GUI/catalog and full version/crash/tombstone/unselected-data recovery required.
    Reuse accepted reads and native recovery; retain failures, snapshots and active refs.
-5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** resolve the signed-baseline
-   `import:yaml` and `DI_EFFECT_TAPLO_BIN` boundary including native `.pixi` discovery,
-   then finish coherent source retirement and fresh candidate/base admission. Qualify
+5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** reuse accepted native
+   parser isolation; resolve `candidate_base_stale` and retained tool-carrier/verifier
+   admission, then finish source retirement and fresh candidate/base admission. Qualify
    full source, Python 3.12, coverage, exact-head CI and actual rollback/archive separately;
    preserve locks and failed evidence without repeat activation or historical CI.
 6. **MEMORY — its original owner; action 5:** finish all six Repair2, original browser/citations,
@@ -216,7 +232,13 @@ loose-file lookup failed with ENOENT and was resolved through the observed compl
 not another retry or generation. Root releases its fully consumed loose expansion to the
 original owner and reuses prior accepted reads. Only Root's exact public temporary copies
 are released after signed readback; Hermes retains global progress and private recovery.
-All eight outcomes remain open. Humanizer foreground stays directly deferred.
+This batch independently accepts native parser isolation and final core3 release.
+The remaining72 writer has a terminal result, not complete semantic acceptance. Only
+actions 3 and 4 and this checkpoint change; complete immediate predecessors remain
+in [signed commit 2f5f5ca](https://github.com/HengYangDS/personal-agent-skills/blob/2f5f5ca88a1f3ed87a198fe442cf2b2ea29b01b4/provenance/agents-installed-2026-09-30.json)
+and its matching Markdown. Native source owners retain unfinished proof, original
+recovery and full public custody. No source test, model generation or failed GUI route
+is replayed. All eight outcomes remain open. Humanizer foreground stays directly deferred.
 Review after about sixty active minutes and before closeout.
 
 ## Facts
