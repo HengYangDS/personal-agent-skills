@@ -68,8 +68,9 @@ natural selection, running-session effects and recovery are separate claims.
   group 20 to 80. Native restore matches all 898 predecessor objects. Complete custody
   retains 121 public originals and 121 paired native metadata records, not a vault backup.
   Source advisory pairs fall 37 to 21 and 27 to 24 with no new pair; binary coverage,
-  actual App/vault use and full runtime recovery remain unproved. Exact temporary
-  retirement follows signed readback. Native `brew outdated` is empty within its own
+  actual App/vault use and full runtime recovery remain unproved. Exact retirement
+  of 1,022 stage/cache objects passes after signed readback; native mount and old cask
+  are absent. Native `brew outdated` is empty within its own
   scope, not all-host currency. Reuse accepted Dev Containers, Mise/LibreOffice and
   other supply without replay. [Pandoc's build-input inventory](skill-stack-doctor/pandoc-haskell-security-root-20261029.json)
   leaves final runtime/RTS reachability unproved. Magpie's supported Stable and
@@ -108,9 +109,8 @@ natural selection, running-session effects and recovery are separate claims.
 6. **MEMORY — its original owner; action 5:** finish all six Repair2, original browser/citations,
    whole-chain identity/budget and each official replacement/recovery gate. Positive
    source mapping, finite reads and stale-source withdrawals do not complete these duties.
-7. **Stable supply — original installation owners; action 6:** retire released Bitwarden
-   preparation after signed readback, then close Pandoc runtime/linker and Magpie's
-   supported preservation boundary, followed by remaining service, warm/guest,
+7. **Stable supply — original installation owners; action 6:** close Pandoc runtime/linker
+   and Magpie's supported preservation boundary, then remaining service, warm/guest,
    callback, version and rollback duties. Retire only released exact kegs; preserve
    current advisory decisions, Python 3.12/project constraints, models and credentials.
 8. **Housekeeping — every changed owner; action 7:** publish qualified changes with full
@@ -134,7 +134,9 @@ replacing this section with current routing and fixed complete-original referenc
 That operation was document housekeeping, not runtime delivery or closure. This batch
 publishes Bitwarden stock-bundle/stable-transition acceptance in the existing supply
 action and receipt. Caller mount-busy, group-equality and native metadata assumptions
-were corrected without vendor changes; accepted checks are not replayed. This adds no
+were corrected without vendor changes. Exact stage/cache retirement follows signed
+readback with complete source/failure/recovery custody; accepted checks are not replayed.
+This adds no
 schema, controller or outcome. Humanizer remains deferred. Root performs no foreground,
 private-store, model, credential or user-session operation. Review after about sixty active
 minutes and before closeout.
