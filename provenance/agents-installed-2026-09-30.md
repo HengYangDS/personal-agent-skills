@@ -35,9 +35,11 @@ natural selection, running-session effects and recovery are separate claims.
   four remain equal and eight added concept pages are templates. The previous 83-body
   acceptance is historical. The [official history-reader custody](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_export_prose_regression_20261029)
   now qualifies all **83 original bodies**: 79 exact matches among 265 history rows plus
-  four unchanged current bodies. Production restoration, vectors, the exact 85-page
-  refresh, two original IDs, fourteen retired-history obligations and false-fresh
-  source membership remain open.
+  four unchanged current bodies. The [reported production API restoration](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_restoration_projection_failure_20261029)
+  passes the serialized 79-body comparison, but Root's original MCP still returns the
+  complete prior template/fresh record. Actual reader restoration, vectors, the exact
+  85-page refresh, two original IDs, fourteen retired-history obligations and
+  false-fresh source membership remain open.
   [Semantica's 34 stale-source refusals and three locators](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
   are accepted; full-corpus recovery and all six MEMORY Repair2 duties are not.
 - **Governance and maintenance:** [one exact-head ETHOS CI run](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_current_source_CI_20261029)
@@ -64,8 +66,9 @@ natural selection, running-session effects and recovery are separate claims.
 3. **Actual consumer lifecycle — Fleet/Root; action 2:** reconcile references, policies
    and exports, then prove complete changed reads, withdrawal/refusal/restoration and
    original-session/window recovery, including the remaining Duo boundary.
-4. **MCP — existing native owners; action 3:** first qualify supported historical-prose
-   recovery on retained isolated evidence and restore the actual consumer; then qualify
+4. **MCP — existing native owners; action 3:** resolve the proved storage/read discrepancy
+   through the exact original binding and supported projection boundary, then prove
+   full original/stale reads on the same consumer. Preserve history and recovery; qualify
    a production-bound preserving entrance before the exact 85-page refresh,
    page/version/vector recovery, original connection lifecycle, unified GUI/catalog and
    consent. Do not retry unchanged full traversal, service discovery or unqualified
@@ -92,10 +95,10 @@ JSON owner binds the exact section bytes/digest. No historical Git object, follo
 outcome section, original receipt, publisher package, model, credential or consumer
 selection changes. This is forward compaction, not completion or lost evidence.
 
-The last active-work review was 2026-10-29 08:11 Asia/Shanghai. Root verified the prose
-regression and complete original-body custody without replaying native queries or
-writing runtime state. Continue official isolated restoration and actual-consumer
-acceptance at the existing writer; do not substitute custody for recovery.
+The last active-work review was 2026-10-29 08:36 Asia/Shanghai. Root independently verified
+the reported 79-body output and actual post-terminal MCP failure. The next action is
+the supported storage/reader boundary, not another export, source search or diagram.
+Preserve original failures and let the sole runtime writer complete that transaction.
 Review after about sixty active minutes and before closeout; no scheduler or catch-all sweep.
 
 ## Facts

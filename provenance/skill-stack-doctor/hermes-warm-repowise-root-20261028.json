@@ -654,5 +654,46 @@
       "native_query_or_service_not_retried": true,
       "not_a_native_history_API_or_data_failure": true
     }
+  },
+  "native_current_restoration_projection_failure_20261029": {
+    "scope": "Root actual same native MCP read after reported official production restoration; failure, not restoration completion",
+    "complete_predecessor": {
+      "commit": "e094ac1fc5ac659692d87abc1991b5e11be079ac",
+      "path": "provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json",
+      "pointer": "/native_current_export_prose_regression_20261029"
+    },
+    "archive": {
+      "path": "provenance/skill-stack-doctor/repowise-root-MCP-restoration-readback-20261029.zip",
+      "bytes": 4122,
+      "sha256": "04e798ebe335c34ff0c879abf3f52554ce4bef32afdfae8deb16f8c8d2e11f11",
+      "mode": "0644",
+      "members": {
+        "pre-terminal-get-context-native.json": {
+          "bytes": 2793,
+          "sha256": "ab3f1ba462fbcce590559eca30cc03179adf50f8ccf2561d512facbf74e0fc00",
+          "mode": "0644"
+        },
+        "post-terminal-get-context-native.json": {
+          "bytes": 2793,
+          "sha256": "ab3f1ba462fbcce590559eca30cc03179adf50f8ccf2561d512facbf74e0fc00",
+          "mode": "0644"
+        },
+        "complete-Root-native-comparison.json": {
+          "bytes": 2660,
+          "sha256": "34b8782cc49a0af590b40117e2c208425c4e112c97afef9e1446746bd58b1f5a",
+          "mode": "0644"
+        }
+      },
+      "consumer": "Actual native-reader failure and original recovery acceptance",
+      "release_condition": "Preserve complete failure after supported native reader restoration; no removal authorized"
+    },
+    "comparison_pointer": "complete-Root-native-comparison.json",
+    "issuer_qualified_only": "Original isolated restore and native production API all79 selected/unselected/history preservation; Root did not open isolated/production recovery DB copies",
+    "Root_independently_qualified": "All79 serialized restored body hashes equal the accepted originals and all79 serialized records are stale/non-template; actual original MCP still returns the complete prior template/fresh record",
+    "native_reader_restoration_accepted": false,
+    "cause_or_upstream_defect_proved": false,
+    "next_action": "The sole original runtime writer qualifies exact Page/source/WAL and original MCP binding plus the supported projection/read boundary; then returns actual same-reader full original/stale acceptance. No unchanged query replay, raw SQL/state edits, regeneration, wrapper, new service or protected-session restart. Preserve all79 bodies, two retired IDs, fourteen history duties and vectors.",
+    "no_Root_private_recovery_value_hash_source_runtime_consumer_or_service_write": true,
+    "whole_goal_complete": false
   }
 }
