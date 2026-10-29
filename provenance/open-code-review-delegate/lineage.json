@@ -25,15 +25,15 @@
   },
   "current_maintenance": {
     "owner": "Existing official Skills Manager",
-    "native_manager_version": "1.40.3",
+    "native_manager_version": "1.43.1",
     "manager_id": "36f8c297-51ff-4e0b-84a7-f443dbacdfff",
     "source_type": "git",
-    "source_ref": "https://github.com/alibaba/open-code-review/tree/v1.12.13/plugins/open-code-review/skills/open-code-review-delegate",
-    "selected_revision": "fabbdb296b0d97e2140ada8d54ca7d6d6d1d7ad4",
+    "source_ref": "https://github.com/alibaba/open-code-review/tree/v1.13.3/plugins/open-code-review/skills/open-code-review-delegate",
+    "selected_revision": "375f64cd6f67a48a135da83cfcf59c52669a09cb",
     "library_package": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/open-code-review-delegate",
-    "library_head_before_audit": "3ecb041b5764721470628c54b90a573b4fb804a2",
-    "native_list_evidence": "provenance/native-ocr-stable-source-20261011.json",
-    "external_revision_metadata_evidence": "provenance/native-ocr-stable-source-20261011.json",
+    "library_head_before_audit": "4fb547a95f233c4e82903c113739103e4a9b9540",
+    "native_list_evidence": "provenance/open-code-review/lineage.json#native_20261030_official_1133_source_only_same_ID",
+    "external_revision_metadata_evidence": "provenance/open-code-review/lineage.json#native_20261030_official_1133_source_only_same_ID",
     "content_or_deployment_changed_by_this_batch": false,
     "introduction_owner": "Concurrent foreign installer/agent; preserved, not installed by this batch"
   },
@@ -165,5 +165,17 @@
     "exact_native_source_rollback_and_final_restoration_passed": true,
     "native_backup_complete_remote_tree_and_changed_bodies_equal": true,
     "receipt": "provenance/native-ocr-stable-source-20261011.json"
+  },
+  "native_20261030_official_1133_source_only_same_ID": {
+    "receipt": "provenance/open-code-review/lineage.json#native_20261030_official_1133_source_only_same_ID",
+    "package": "open-code-review-delegate",
+    "manager_id": "36f8c297-51ff-4e0b-84a7-f443dbacdfff",
+    "same_ID_official_1133_source_binding": true,
+    "complete_bytes": 9345,
+    "sha256": "26b5badb00381839f0b25e6cdb5bad4a44dbb10b58fd49ebafd697fda461628f",
+    "predecessor": {
+      "commit": "caf2ad04f9ea28ccc04dbdcb3a011d212ae92dfa",
+      "path": "provenance/open-code-review-delegate/lineage.json"
+    }
   }
 }

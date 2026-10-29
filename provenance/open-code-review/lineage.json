@@ -25,15 +25,15 @@
   },
   "current_maintenance": {
     "owner": "Existing official Skills Manager",
-    "native_manager_version": "1.40.3",
+    "native_manager_version": "1.43.1",
     "manager_id": "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
     "source_type": "git",
-    "source_ref": "https://github.com/alibaba/open-code-review/tree/v1.12.13/plugins/open-code-review/skills/open-code-review",
-    "selected_revision": "fabbdb296b0d97e2140ada8d54ca7d6d6d1d7ad4",
+    "source_ref": "https://github.com/alibaba/open-code-review/tree/v1.13.3/plugins/open-code-review/skills/open-code-review",
+    "selected_revision": "375f64cd6f67a48a135da83cfcf59c52669a09cb",
     "library_package": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/open-code-review",
-    "library_head_before_audit": "3ecb041b5764721470628c54b90a573b4fb804a2",
-    "native_list_evidence": "provenance/native-ocr-stable-source-20261011.json",
-    "external_revision_metadata_evidence": "provenance/native-ocr-stable-source-20261011.json",
+    "library_head_before_audit": "4fb547a95f233c4e82903c113739103e4a9b9540",
+    "native_list_evidence": "provenance/open-code-review/lineage.json#native_20261030_official_1133_source_only_same_ID",
+    "external_revision_metadata_evidence": "provenance/open-code-review/lineage.json#native_20261030_official_1133_source_only_same_ID",
     "content_or_deployment_changed_by_this_batch": false,
     "introduction_owner": "Concurrent foreign installer/agent; preserved, not installed by this batch"
   },
@@ -101,5 +101,125 @@
     "exact_native_source_rollback_and_final_restoration_passed": true,
     "native_backup_complete_remote_tree_and_changed_bodies_equal": true,
     "receipt": "provenance/native-ocr-stable-source-20261011.json"
+  },
+  "native_20261030_official_1133_source_only_same_ID": {
+    "observed_at_utc": "2026-10-29T19:18:19.776118+00:00",
+    "owner": "Original Skills Manager 1.43.1 and publisher alibaba/open-code-review",
+    "stable_release": {
+      "tag": "v1.13.3",
+      "commit": "375f64cd6f67a48a135da83cfcf59c52669a09cb",
+      "published_at": "2026-10-22T04:38:25Z",
+      "url": "https://github.com/alibaba/open-code-review/releases/tag/v1.13.3",
+      "draft": false,
+      "prerelease": false
+    },
+    "native_operation": "Same-ID no-force set-source after complete unchanged-content dry-run; no source file written or deleted. Original native checks are up_to_date.",
+    "packages": {
+      "open-code-review": {
+        "path": "plugins/open-code-review/skills/open-code-review/SKILL.md",
+        "git_blob": "66a09c01e43f0858b02badfced6eb1d74a4fb268",
+        "sha256": "916934dc1626090d63ef8bd213b7513df24fe7d2a6f2d6d2dfe7b3de8210b778",
+        "bytes": 12891,
+        "mode": "0644",
+        "complete_old_new_native_equal": true
+      },
+      "open-code-review-delegate": {
+        "path": "plugins/open-code-review/skills/open-code-review-delegate/SKILL.md",
+        "git_blob": "7648afd6563a27b662cbe2166c3c3a654ec26064",
+        "sha256": "26b5badb00381839f0b25e6cdb5bad4a44dbb10b58fd49ebafd697fda461628f",
+        "bytes": 9345,
+        "mode": "0644",
+        "complete_old_new_native_equal": true
+      }
+    },
+    "preservation": {
+      "IDs": 272,
+      "deployment_choices": 591,
+      "complete_alias_reads": 28,
+      "complete_alias_bytes": 311304,
+      "native_Manager_complete_body_reads": 2,
+      "root_publisher_LICENSE_and_existing_notices_equal": true,
+      "all_other_native_list_fields_unchanged": true,
+      "Claude_Code_withdrawal_preserved": true
+    },
+    "recovery": {
+      "isolated_original_source_journey": [
+        "v1.13.1",
+        "v1.13.3",
+        "v1.13.1",
+        "v1.13.3"
+      ],
+      "same_ID": true,
+      "all_content_changed_values": false,
+      "complete_deploy_read_withdraw_FileNotFoundError_restore": true,
+      "scope": "Original Manager unexposed fixture and filesystem consumer; not a running user session or Agent natural triggering."
+    },
+    "native_library_publication": {
+      "HEAD": "1b18f87795c6562c6905328d871811cf28f2d604",
+      "repo": "HengYangDS/personal-agent-skills-library",
+      "native_push_exit": 0,
+      "remote_main_equal": true,
+      "GitHub_signature_verified": true,
+      "complete_non_tree_entries": 3229,
+      "full_tree_equal": true,
+      "complete_changed_blobs": [
+        {
+          "path": ".skills-manager/skills/36f8c297-51ff-4e0b-84a7-f443dbacdfff.json",
+          "mode": "100644",
+          "git_blob": "bde224cc6ff94e37ed006b7655859eb76c9e4f21",
+          "bytes": 486,
+          "sha256": "2b21c0f11e72994330e03fe76194b518388e215bfdf6cdd462765679dbd0931e"
+        },
+        {
+          "path": ".skills-manager/skills/e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc.json",
+          "mode": "100644",
+          "git_blob": "518f95cd89e5217f1fb7ee2d9e21dcd290fe4480",
+          "bytes": 450,
+          "sha256": "f4178e47424d5d321e966761ba1415458b065d9aa462021ceef9bb2766a4ffeb"
+        },
+        {
+          "path": "deployment-targets.json",
+          "mode": "100644",
+          "git_blob": "5e9b6518c34782611d6943a59ec889da5597384e",
+          "bytes": 691498,
+          "sha256": "4b01ca8a718809558cc07fb6399c8642f99c7ae58b46e4eb85c004c14b24bf98"
+        }
+      ]
+    },
+    "actual_native_task": {
+      "runtime": "Existing Homebrew OCR 1.13.3; delegate mode is LLM-free on the OCR side.",
+      "reviewed_library_files": 3,
+      "skipped": 0,
+      "findings": [],
+      "scope": "Original deterministic preview/rules plus complete host review of all three actual source/recovery diffs; no alternate model endpoint."
+    },
+    "complete_original_custody": {
+      "owner": "Existing runner-capacity durable evidence",
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/open-code-review-official-1133-20261030/complete-public-originals.tar",
+      "manifest": "complete-public-original-manifest.json",
+      "consumer": "Exact source/recovery acceptance and later official maintenance; includes complete selected publisher bodies/notices, native commands, source preimages, failures and remote responses.",
+      "temporary_stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/open-code-review-official-1133-20261030",
+      "release_condition": "After complete archive equality and signed source readback, retire exact owned stage and terminal fixture namespace; preserve production and foreign roots.",
+      "archive_sha256": "6a334e206918a4217e8be672224c6f88d9ad10eb048ec4e3f761471aefddf41f",
+      "archive_bytes": 8340480,
+      "complete_regular_originals": 160,
+      "preserved_native_AppleDouble_members": 163,
+      "publication_companion": "publication-originals.tar and publication-original-manifest.json retain later signed-source readback; exact-housekeeping-acceptance.json records terminal cleanup."
+    },
+    "caller_failure": "First acceptance caller selected nonexistent path/skills_path fields. Corrected to observed original skills_dir, without repeating native mutations or accepted checks; original native streams and failure fact retained.",
+    "unchanged_source_predecessor": {
+      "commit": "caf2ad04f9ea28ccc04dbdcb3a011d212ae92dfa",
+      "paths": [
+        "provenance/open-code-review/lineage.json",
+        "provenance/open-code-review-delegate/lineage.json",
+        "provenance/agents-installed-2026-09-30.json#/next_actions/0",
+        "provenance/agents-installed-2026-09-30.md#current-checkpoint"
+      ]
+    },
+    "limits": [
+      "Publisher release changed while both complete Skill bodies and modes stayed equal; frontmatter version remains its original 1.0.0.",
+      "No default OCR provider/model/credential call; no cross-agent natural-trigger or running-session lifecycle claim.",
+      "All eight outcome groups remain open; Humanizer foreground upload remains directly deferred."
+    ]
   }
 }

@@ -25,6 +25,12 @@ natural selection, running-session effects and recovery are separate claims.
   pass; native-library signature and five complete remote blobs are verified.
   These are source and fixture results, not warm Agent invocation. Six targeted native
   checks track configured refs; the whole-library check timed out without a result.
+  [Both OCR Skills now bind official stable 1.13.3](open-code-review/lineage.json#native_20261030_official_1133_source_only_same_ID)
+  through original same-ID, no-force operations. Their complete publisher bodies and
+  modes are unchanged; 28 complete alias reads preserve all 272 IDs and 591 choices.
+  Isolated source rollback and filesystem withdrawal/refusal/restoration pass their
+  exact boundaries. Three complete library changes have signed remote readback.
+  This corrects tagged acquisition bindings, not every warm consumer or natural trigger.
   [Official Hindsight 0.8.3](hindsight-coding-agent/lineage.json#native_20261029_official_083_same_ID_source_update)
   passes same-ID source, all 15 selected disk reads and fixture recovery. Its
   [original Codex read and native metadata-tool use](hindsight-coding-agent/lineage.json#native_20261029_original_Codex_complete_read_and_metadata_tool_use)
@@ -136,25 +142,27 @@ The [complete 408-line predecessor checkpoint](https://github.com/HengYangDS/per
 retains every removed paragraph, acceptance limit, commitment and failure: 37,180 UTF-8
 bytes; SHA-256 `466e9237d692c54bdb71b633671ce4dca3d24cb17fba50484ba13653e71c3d1b`.
 The [eight full actions at that same immutable commit](https://github.com/HengYangDS/personal-agent-skills/blob/b889441a40f720f47a991f78f1362a868e41f82b/provenance/agents-installed-2026-09-30.json)
-remain at `/next_actions`; that compaction left JSON byte-identical. This batch changes
+remain at `/next_actions`; that compaction left JSON byte-identical. The earlier batch changed
 only actions 0 and 6. Their complete immediate predecessors remain at those same pointers
 in [signed commit 1848287](https://github.com/HengYangDS/personal-agent-skills/blob/1848287766eebb15809f0585e82426edb03ddc2a/provenance/agents-installed-2026-09-30.json).
+This source-maintenance batch changes only action 0; its complete immediate preimage
+and the previous checkpoint remain in [signed commit caf2ad0](https://github.com/HengYangDS/personal-agent-skills/blob/caf2ad04f9ea28ccc04dbdcb3a011d212ae92dfa/provenance/agents-installed-2026-09-30.json).
 Git preserves the complete originals, not only their digests. Prefix, following sections
 and three subheading identities are unchanged. Publisher Skills, Manager/library, failures and rollback are not cleanup targets.
 
-The 2026-10-30 review fixes repeated historical receipts obscuring current actions by
-replacing this section with current routing and fixed complete-original references.
-That operation was document housekeeping, not runtime delivery or closure. This batch
-publishes Hallmark's complete official maintenance and Pandoc's bounded YAML acceptance
-in the existing source and supply owners. The whole-library deadline is not retried;
-single-package checks lead to a real update. Complete sources, failures and original
-rollback remain in the qualified public archive. After signed complete readback, exact
-retirement of 1,206 public files and the isolated native fixture namespace passes;
-production sources, selections and user sessions are preserved. Accepted checks are not replayed. This adds no schema, controller or
-outcome. Humanizer remains deferred. Root does not occupy the foreground, change models
-or alter user sessions. Production private-store bodies and credential values are not
-exported; the isolated native fixture is retired using metadata-only checks. Review
-after about sixty active minutes and before closeout.
+The earlier 2026-10-30 review compacted copied history and closed the Hallmark maintenance,
+bounded Pandoc YAML test and their exact released-capture cleanup. Those accepted inputs
+are not replayed. The current batch instead resolves a real stable-release binding gap:
+OCR's runtime was already 1.13.3, while its two complete Skills still selected 1.13.1.
+Complete publisher comparison proved no body or mode changes, so original no-force
+source operations preserve every selection without rebuilding or rewriting Skills.
+The original isolated source/lifecycle journey and actual three-file delegate review
+qualify their stated scopes. Full originals and the caller's wrong-field failure remain
+with the existing evidence owner; exact stage and fixture retirement follow complete
+archive and signed source acceptance. This adds no schema, controller or outcome.
+Humanizer remains directly deferred; no GUI attempt or foreground takeover is repeated.
+Models, credentials and user sessions stay unchanged. Review after about sixty active
+minutes and before closeout.
 
 ## Facts
 
