@@ -68,18 +68,29 @@ natural selection, running-session effects and recovery are separate claims.
   missing-archive RED cases, 126 archive-contract passes and 80 sibling passes; Root
   reruns no tests and does not read private stores. Actual populated recovery remains
   native-writer-qualified; real annotations were absent, with note coverage fixture-only.
-  [The real refresh reached its deadline](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261029_real_refresh_terminal_public_boundary)
-  and ended with **exit 124**, not accepted completion. Its full 11,339-line public
-  stream records 11,333 page-done events, not model-body quality or coverage. Root
-  verifies the three previously observed PIDs and progress-file holders are absent.
-  The native writer reports an embedding-service wait; its cause, exact lock cleanup
-  and preserved current body/history state remain with that owner. It will use one
-  supported bounded remaining-body operation, not repeat the whole structural update
-  or raise the approved cascade. Its original caller bound is
-  3,600 seconds, distinct from the read-only full-Git calculation's 1,800 seconds.
-  The former full-docs 1,800-second next action was a source-summary error, not human
-  authority. Preserve the original handle, inputs and both contracts; no restart,
-  new numerical approval or model-timeout change is claimed.
+  [The real whole refresh reached its deadline](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261029_real_refresh_terminal_public_boundary)
+  and ended with **exit 124**, not accepted completion. Its 11,333 page-done events
+  do not prove model-body coverage. The original 3,600-second full-docs caller remains
+  distinct from the 1,800-second read-only Git calculation; the earlier summary error
+  grants no new authority. The native writer then completed one limited, model-only
+  operation: **three real bodies** for `hermes_cli`, `hermes_platform` and `pm`,
+  with versions 6, 7 and 5. [Independent original Root reading](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261029_explicit_three_body_original_Root_reader_and_public_custody)
+  now covers all three complete bodies (19,116 bytes); all six full body/digest fields
+  equal the immutable public originals. Ten complete public archived members match
+  bytes, hashes and modes, and their loose files are absent. Root does not read the
+  private preimage. The writer qualifies preservation of 18,715 unselected bodies,
+  32,010 original version rows and 17,723 unselected complete vectors. The original
+  recovery binding remains retained. Matching index/HEAD stamps are not independent
+  full-graph freshness: this generation reused stored graph/Git. The complete approved
+  approximately 94+1, actual warm lifecycle and recovery remain open; do not repeat
+  the whole update or enlarge to the 100/101 preview or 483 cascade.
+  [Post-timeout preservation reading](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261029_explicit_three_body_original_Root_reader_and_public_custody)
+  also confirms the two restored desktop bodies and complete digests remained exact
+  before this limited generation. Their omission refs work from the actual Hermes
+  repository, not HOME: the refusal was a caller-directory defect. This adds no new
+  distinct-page coverage. Only the three Root omission refs await their native
+  owner's exact cleanup after signed publication/readback; active references, failed
+  originals and recovery remain protected.
   [Original warm health reading](skill-stack-doctor/hermes-warm-repowise-root-20261028.json)
   is accepted, not a fresh index. [RepoWise REST qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_server_admission_20261029)
   proves generation is skipped but retirement still deletes page history and vectors.
