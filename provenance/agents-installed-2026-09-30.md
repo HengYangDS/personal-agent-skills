@@ -72,8 +72,12 @@ natural selection, running-session effects and recovery are separate claims.
 - **Governance and maintenance:** [one exact-head ETHOS CI run](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_current_source_CI_20261029)
   is accepted for historical source 2c6018 only. The [published alpha.18](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#published_release_source_20261029)
   now binds signed tag/main `a27fd445`; current signed dev is `6186a48c`.
-  Published on 2026-10-28, it is a prerelease, not latest-stable; publication alone
-  does not prove installed-runtime acceptance. The old run proves neither new source. Its one-proof archive contract
+  Published on 2026-10-28, it is a prerelease, not latest-stable. The [retained macOS wheel](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#retained_release_wheel_integrity_20261029)
+  now matches the current release digest for all 100,799,192 bytes. All 9,113 members
+  are covered by RECORD; 9,112 file hashes, sizes and CRCs pass, with only RECORD itself
+  unhashed. Complete distribution metadata was read; no download, extraction, install
+  or runtime replay occurred. This does not qualify other release assets, exhaustive
+  source mapping, dependency safety, Python 3.12 execution or rollback. The old CI run proves neither new source. Its one-proof archive contract
   does not alone resolve the separate Windows-host-twice release follow-up. Original
   owners retain that decision, exact-source asset/adopter/proof and rollback duties;
   the four embedded rustls advisories remain explicitly disclosed.
@@ -116,9 +120,9 @@ natural selection, running-session effects and recovery are separate claims.
   reports 24 invalid-depth parity evidence files and one invalid-topic directory.
   Preserve their originals and references; resolve them through the existing owner,
   not deletion by assumption or relaxed layout.
-- **Closeout:** signed `19c683c` retains this increment's complete predecessor.
-  Only actions 0, 6 and 7 change: the qualified PDF operation boundary and exact
-  Node/npm archive/retirement result. Signed 9e23494 preserves every complete prior action. No source/index/Lease, model, credential, Skill,
+- **Closeout:** signed `45e3d58` retains this increment's complete predecessor.
+  Only action 4 changes: the newly qualified retained macOS alpha.18 release-body
+  boundary. Every other action, full predecessor and recovery duty remains unchanged. No source/index/Lease, model, credential, Skill,
   deployment choice, user session or foreground changes are made by Root. All prior
   complete failures and unproved obligations remain available. No temporary stage,
   archive, source clone, download, service or memo-cache writer is created. Root does
@@ -153,7 +157,8 @@ natural selection, running-session effects and recovery are separate claims.
    generation against production.
 5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** use published alpha.18
    `a27fd445` separately from current dev `6186a48c`. Resolve the inherited host follow-up,
-   qualify exact release assets/runtime and native provider/admission, Python 3.12,
+   reuse the now-qualified macOS wheel and runtime; qualify remaining release assets,
+   native provider/admission, Python 3.12,
    coherent signed adopter source, exact-head CI and archive/Runner recovery. Do not
    replay historical CI as proof of either current source or treat prerelease as stable.
    Reuse the accepted local two-adopter binding/27-test originals and two-design repair.

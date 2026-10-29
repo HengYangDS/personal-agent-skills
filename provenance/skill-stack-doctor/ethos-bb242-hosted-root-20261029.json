@@ -1164,5 +1164,89 @@
       "release_asset_download": false,
       "all_eight_outcomes_remain_open": true
     }
+  },
+  "retained_release_wheel_integrity_20261029": {
+    "observed_at_utc": "2026-10-29T05:07:25.820497+00:00",
+    "path": "/Users/yheng/Library/Application Support/ethos/installations/1e94d15c3bd4e06f/packages/928eaab442b5321a9469d212943bfde4f0d1b435c4ef9da2c5dae5b588240335/ethos-0.2.0a18-py3-none-macosx_14_0_arm64.whl",
+    "bytes": 100799192,
+    "sha256": "928eaab442b5321a9469d212943bfde4f0d1b435c4ef9da2c5dae5b588240335",
+    "mode": "0o644",
+    "archive_members": 9113,
+    "record_rows": 9113,
+    "sha256_size_and_CRC_verified_members": 9112,
+    "blank_self_record_rows": 1,
+    "uncompressed_member_bytes": 343444150,
+    "record_bytes": 1110245,
+    "record_sha256": "eab644a1265a37e29defdb908ac52073cbabd68fa4a1a16801a6a09621ff40c4",
+    "archive_name_and_record_set_valid": true,
+    "duplicate_or_unsafe_names": 0,
+    "all_reads_complete": true,
+    "metadata_sha256": "8902557082c236ad31bc6b8e33f7c6bc977929852f62cd848225c16af23e3c7f",
+    "wheel_metadata_sha256": "1287434671537c51db9839127f87bfcef2c3a4fbfe169319f1235636d0437177",
+    "entry_points_sha256": "ff12989a379ea82e00d182e98b144ccb10a18465e975c08c4196e39ffc986fa3",
+    "mode_counts": {
+      "0o100644": 8983,
+      "0o100755": 125,
+      "0o644": 5
+    },
+    "artifact_stat_unchanged": true,
+    "extract_install_execute_download": false,
+    "owner": "Root independent public release-body acceptance; existing ETHOS native installation owner retains the artifact",
+    "scope": "Complete retained macOS alpha.18 wheel body and wheel RECORD integrity only; not installed-runtime replay, full-source proof, security clearance, rollback or stable-release qualification",
+    "predecessor": {
+      "commit": "45e3d582b875027731cbc5822b6547ff417f30c2",
+      "path": "provenance/skill-stack-doctor/ethos-bb242-hosted-root-20261029.json",
+      "pointer": "/published_release_source_20261029"
+    },
+    "current_release_asset": {
+      "tag": "v0.2.0-alpha.18",
+      "prerelease": true,
+      "draft": false,
+      "url": "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-alpha.18/ethos-0.2.0a18-py3-none-macosx_14_0_arm64.whl",
+      "bytes": 100799192,
+      "digest": "sha256:928eaab442b5321a9469d212943bfde4f0d1b435c4ef9da2c5dae5b588240335",
+      "reader": "Original gh release view with GH_PROMPT_DISABLED=1, closed stdin and caller-owned 20-second deadline; exit0",
+      "recorded_at_utc": "2026-10-29 05:09:48 UTC"
+    },
+    "complete_metadata": {
+      "distribution": "ethos",
+      "version": "0.2.0a18",
+      "requires_python": "<3.15,>=3.12",
+      "wheel_version": "1.0",
+      "generator": "hatchling 1.32.4",
+      "root_is_purelib": false,
+      "tag": "py3-none-macosx_14_0_arm64",
+      "console_script": "ethos = ethos.cli:console_main",
+      "complete_bodies_read": [
+        "ethos-0.2.0a18.dist-info/METADATA",
+        "ethos-0.2.0a18.dist-info/WHEEL",
+        "ethos-0.2.0a18.dist-info/entry_points.txt"
+      ]
+    },
+    "accepted_runtime_reference": {
+      "commit": "45e3d582b875027731cbc5822b6547ff417f30c2",
+      "path": "provenance/skill-stack-doctor/native-recovery-and-active-markdown-20261029.json",
+      "pointer": "/native_alpha18_two_adopter_local_acceptance_20261029/native_runtime",
+      "source_commit": "a27fd4454573747700976974df368b012253e8ee",
+      "wheel_sha256": "928eaab442b5321a9469d212943bfde4f0d1b435c4ef9da2c5dae5b588240335",
+      "not_replayed": true
+    },
+    "limitations": [
+      "Release metadata and RECORD parity do not prove exhaustive source-resource mapping or transitive dependency security.",
+      "The wheel declares Python3.12 compatibility; this read does not execute the full product on Python3.12.",
+      "Other platform wheels and native archives are not qualified here.",
+      "Adopter admission, current-source CI, inherited Windows-host follow-up, rollback/archive and warm consumers remain open."
+    ],
+    "housekeeping": {
+      "new_download_build_extract_or_install": false,
+      "new_temp_source_copy_or_capture": false,
+      "artifact_consumer": "Existing content-addressed native installation and rollback owner",
+      "exact_binding": "/Users/yheng/Library/Application Support/ethos/installations/1e94d15c3bd4e06f/packages/928eaab442b5321a9469d212943bfde4f0d1b435c4ef9da2c5dae5b588240335/ethos-0.2.0a18-py3-none-macosx_14_0_arm64.whl",
+      "review_date": "2026-10-30",
+      "exit_condition": "Retain the original wheel until the native installation and recovery owner releases this exact content-addressed package; not a cleanup target.",
+      "foreground_or_session_mutation": false
+    },
+    "all_eight_outcomes_open": true,
+    "whole_goal_complete": false
   }
 }
