@@ -506,5 +506,153 @@
     "whole_goal_complete": false,
     "all_eight_acceptance_groups_retained": true,
     "next_action_pointer": "provenance/agents-installed-2026-09-30.json#/next_actions/3"
+  },
+  "native_current_export_prose_regression_20261029": {
+    "recorded_at_utc": "2026-10-29T00:06:23.826378+00:00",
+    "scope": "Independent complete native export comparison and recovery priority, not production restoration",
+    "complete_predecessor": {
+      "commit": "cc535f15b12732b3f1deccff0b5e5efbe2bc797c",
+      "path": "provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json",
+      "sha256": "bd23b77798f3cefa74c584b6c26dd75b7491cecfad0a08ec334f1a09303d1e3c"
+    },
+    "original_runtime_writer": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "Root_independent_native_read": {
+      "observed_at_utc": "2026-10-29T00:00:08.447723+00:00",
+      "archive": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-native-scoped-generation-and-full-export-20261029/native-originals.tar.gz",
+        "bytes": 11653204,
+        "sha256": "f21a693717c9d366401614079f7d59726acf751c2ee29be26a48cb11cb63de7e"
+      },
+      "current_export": {
+        "member": "native-full-export/wiki_pages.json",
+        "bytes": 64421182,
+        "sha256": "9f8a072a375cb35b5300cc99d5442722068cb9b4a7c0b6ae91be4b99c0396b41",
+        "mode": "0600",
+        "rows": 18704,
+        "unique_ids": 18704,
+        "concept_rows": 111
+      },
+      "baseline": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-native-structural-refresh-20261026/native-current-original-model-corpus-reconciliation-20261027.json",
+        "sha256": "f2ca9ec1f70740c635f6e82fdcb81a3792c3db56e55cbfd68a22e2995d36e80a",
+        "all83accepted_body_comparisons_complete": true
+      },
+      "changed": 79,
+      "unchanged": 4,
+      "changed_provenance": [
+        [
+          "",
+          "template"
+        ]
+      ],
+      "added": 8,
+      "added_provenance": [
+        [
+          "",
+          "template"
+        ]
+      ],
+      "retired_two_IDs_absent_from_current_Page_export": true,
+      "PageVersion_history_and_vectors_not_exported": true,
+      "actor_time_cause_and_original_history_availability_proved": false,
+      "whole_goal_complete": false
+    },
+    "native_custody": {
+      "directory": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-native-scoped-generation-and-full-export-20261029",
+      "archive_digest_rechecked": true,
+      "only_native_archive_and_acceptance_receipt_remain": true,
+      "whole_export_not_copied_to_public_Git": true,
+      "complete_member_read_in_memory_without_extraction": true,
+      "original_failed_and_recovery_material_not_released": true,
+      "consumer": "Existing native writer and Root recovery acceptance",
+      "release_condition": "Release only after original history/vector/current-prose restoration and exact-consumer acceptance"
+    },
+    "representative_complete_reads": [
+      {
+        "page_id": "module_page:.github/actions/setup-pm/prune",
+        "version": 3,
+        "body_sha256": "78c839439b3215d5113e66c5ffc1f6dc0ea5e64c6448b8670e4150cf1d9eff55",
+        "provider_name": "template"
+      },
+      {
+        "page_id": "onboarding:onboarding/active_landscape",
+        "version": 1,
+        "body_sha256": "fc6a4e783452940afe11a409f5f9e3fdd4e40df24957c0a4942aa3052db8d01a",
+        "provider_name": "template"
+      }
+    ],
+    "body_qualification": "Both complete representative bodies state that explanatory prose is a separate model-written layer. This is explanatory-prose regression, not a count-only diagnosis.",
+    "false_fresh_source_membership": {
+      "page_id": "module_page:apps/desktop/src/store/suggestion-providers",
+      "exported_version": 2,
+      "exported_status": "fresh",
+      "unchanged_body_sha256": "25e5ade05bca3c661fae0c2c0339ba80518f820c3286db6151ef0cd8e0508082",
+      "source_root": "/Users/yheng/.hermes/hermes-agent",
+      "source_HEAD": "01f2a05a4eddcaf11ff8db4002fb312646b093a3",
+      "all_five_members_absent_and_untracked": true,
+      "members": [
+        "apps/desktop/src/store/suggestion-providers/cron.ts",
+        "apps/desktop/src/store/suggestion-providers/github.ts",
+        "apps/desktop/src/store/suggestion-providers/mcp.ts",
+        "apps/desktop/src/store/suggestion-providers/repair.ts",
+        "apps/desktop/src/store/suggestion-providers/skill.ts"
+      ]
+    },
+    "initial_loose_path_failure": {
+      "native_tool": "ctx_execute_file",
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-native-scoped-generation-and-full-export-20261029/native-full-export/wiki_pages.json",
+      "isError": true,
+      "stderr": "Traceback (most recent call last):\n  File \"/var/folders/sq/_3r9tn5n579fvx8x1y_r9wfr0000gn/T/.ctx-mode-hotQnY/script.py\", line 3, in <module>\n    with open(FILE_CONTENT_PATH, \"r\", encoding=\"utf-8\") as _f:\n         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-native-scoped-generation-and-full-export-20261029/native-full-export/wiki_pages.json'\n",
+      "interpretation": "Producer had archived and removed the loose export; the complete archive member remains. Not a context-mode defect or lost export; no unchanged retry."
+    },
+    "current_acceptance_correction": "The former 83-body acceptance is historical, not current explanatory-prose availability. Its complete predecessor remains immutable.",
+    "not_proved": [
+      "Mutation actor/time/cause",
+      "Two retired original IDs and fourteen required retired-history obligations",
+      "All required real vectors",
+      "Official production restoration/import and source-faithful exact85 refresh",
+      "Original connected withdrawal/refusal/restoration and GUI/catalog/consent"
+    ],
+    "native_generation_boundary": "No production generation or purported dry-run is admitted by this comparison. Preserve the existing original CLI/server effect gates at /native_current_CLI_admission_20261029 and /native_current_server_admission_20261029.",
+    "next_action": "The sole original writer qualifies supported restoration using retained isolated recovery, then returns complete original custody and actual-consumer restoration; Root independently accepts it. Reuse the passed complete83-body history custody without repeating the query or export. Do not regenerate or edit production DB/state.",
+    "Root_effects": "Only the existing progress/receipt and actions1/3 change. No runtime/source/store/DB/service/config/model/credential/GUI write.",
+    "all_eight_acceptance_groups_retained": true,
+    "whole_goal_complete": false,
+    "subsequent_original_history_custody_independent_acceptance": {
+      "Root_observed_at_utc": "2026-10-29T00:10:16.638880+00:00",
+      "archive": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-original-public-history-custody-20261029/native-originals.tar.gz",
+        "bytes": 2621651,
+        "sha256": "322ce1a1f4e1904f1c9518c8e6a0c9510a07acc85548855314b2b147d7cd0191"
+      },
+      "complete_history_member": {
+        "path": "native-original-PageVersion-83.json",
+        "bytes": 1832245,
+        "sha256": "a5824d1911c10932004ae8f2070c000f0d0a7952bef2df88f3796efc01118fda",
+        "mode": "0644"
+      },
+      "native_selected_pages": 83,
+      "native_history_rows": 265,
+      "selected_query_cap_reached": false,
+      "all79_changed_original_hashes_found_in_history": true,
+      "four_unchanged_original_hashes_equal_current_export": true,
+      "all83_original_bodies_have_complete_custody": true,
+      "current_installed_sources_equal_all_six_selected_originals": true,
+      "native_reader_terminal_issuer_qualified_not_Root_reexecuted": true,
+      "store_config_state_stamp_metadata_only_equal": true,
+      "original_public_reader_functions_read": true,
+      "production_restoration_or_current_index_freshness_accepted": false,
+      "retired_two_IDs_fourteen_history_and_vectors_still_open": true,
+      "all_other_archive_and_production_state_preserved": true,
+      "no_extraction_DB_or_runtime_write": true,
+      "whole_goal_complete": false
+    },
+    "Root_history_validation_caller_correction": {
+      "first_result": "KeyError: original_members",
+      "actual_native_archive_schema_key": "originals",
+      "corrected_complete_archive_member_verification": "PASS",
+      "native_query_or_service_not_retried": true,
+      "not_a_native_history_API_or_data_failure": true
+    }
   }
 }

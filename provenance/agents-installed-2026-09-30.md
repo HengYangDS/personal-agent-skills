@@ -30,8 +30,15 @@ natural selection, running-session effects and recovery are separate claims.
 - **MCP and memory:** [original warm health reading](skill-stack-doctor/hermes-warm-repowise-root-20261028.json)
   is accepted, not a fresh index. [RepoWise REST qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_server_admission_20261029)
   proves generation is skipped but retirement still deletes page history and vectors.
-  The exact 85-page refresh, two original IDs and fourteen history obligations remain
-  open. [Semantica's 34 stale-source refusals and three locators](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
+  The [complete current Page export](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_export_prose_regression_20261029)
+  independently shows **79 of 83 formerly accepted bodies replaced by template content**;
+  four remain equal and eight added concept pages are templates. The previous 83-body
+  acceptance is historical. The [official history-reader custody](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_export_prose_regression_20261029)
+  now qualifies all **83 original bodies**: 79 exact matches among 265 history rows plus
+  four unchanged current bodies. Production restoration, vectors, the exact 85-page
+  refresh, two original IDs, fourteen retired-history obligations and false-fresh
+  source membership remain open.
+  [Semantica's 34 stale-source refusals and three locators](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
   are accepted; full-corpus recovery and all six MEMORY Repair2 duties are not.
 - **Governance and maintenance:** [one exact-head ETHOS CI run](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_current_source_CI_20261029)
   is accepted. Hosted readiness is not repository proof; release, adopter and applicable
@@ -39,8 +46,9 @@ natural selection, running-session effects and recovery are separate claims.
   has source/signature acceptance, not complete dependency scanning or actual downgrade.
   ToolHive and Toolport remain retired; preserve OrbStack and all named recovery owners.
 - **Closeout:** signed `80c9b40` and its three complete remote blobs/modes are verified.
-  The current native consumer record and action 6 changed; all other consumers/actions,
-  protected files and publisher sources remained unchanged. Original Markdown checks
+  The later signed checkpoint compaction preserves all eight actions. This correction
+  changes only current RepoWise facts and actions 1/3; consumers, protected files and
+  complete publisher sources remain unchanged. Original Markdown checks
   and all 20 tests passed; owned test roots and the ended Cua session are closed.
 
 ### Unproved scope and next actions
@@ -50,15 +58,18 @@ natural selection, running-session effects and recovery are separate claims.
    useful use, and Canvas/Mermaid admission at their existing owners. Preserve full
    sources, IDs, selections, disabled/manual-only choices and failed upload evidence.
 2. **Useful work — Fleet/Root; action 1:** finish natural triggering and source-faithful
-   tasks, including false-fresh RepoWise membership, original retired IDs/history and
-   the original Codex audit. Do not substitute LOCA-25 or replay accepted tasks.
+   tasks after official recovery of the 79 template-replaced RepoWise bodies, including
+   false-fresh membership, original retired IDs/history and the original Codex audit.
+   Do not substitute LOCA-25 or replay accepted tasks.
 3. **Actual consumer lifecycle — Fleet/Root; action 2:** reconcile references, policies
    and exports, then prove complete changed reads, withdrawal/refusal/restoration and
    original-session/window recovery, including the remaining Duo boundary.
-4. **MCP — existing native owners; action 3:** qualify a production-bound preserving
-   entrance before the exact 85-page refresh, page/version/vector recovery, original
-   connection lifecycle, unified GUI/catalog and consent. Do not retry unchanged full
-   traversal, service discovery or unqualified generation against production.
+4. **MCP — existing native owners; action 3:** first qualify supported historical-prose
+   recovery on retained isolated evidence and restore the actual consumer; then qualify
+   a production-bound preserving entrance before the exact 85-page refresh,
+   page/version/vector recovery, original connection lifecycle, unified GUI/catalog and
+   consent. Do not retry unchanged full traversal, service discovery or unqualified
+   generation against production.
 5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** resolve the inherited
    proof follow-up, finish exact-source release, native provider/admission, Python 3.12,
    coherent signed adopter source, exact-head CI and archive/Runner closeout.
@@ -81,9 +92,10 @@ JSON owner binds the exact section bytes/digest. No historical Git object, follo
 outcome section, original receipt, publisher package, model, credential or consumer
 selection changes. This is forward compaction, not completion or lost evidence.
 
-The last active-work review was 2026-10-29 07:37 Asia/Shanghai. Source and native
-preservation acceptance made progress; unchanged upload routes were stopped. Consume
-materially changed results at the existing owners and close their exact effects.
+The last active-work review was 2026-10-29 08:11 Asia/Shanghai. Root verified the prose
+regression and complete original-body custody without replaying native queries or
+writing runtime state. Continue official isolated restoration and actual-consumer
+acceptance at the existing writer; do not substitute custody for recovery.
 Review after about sixty active minutes and before closeout; no scheduler or catch-all sweep.
 
 ## Facts
