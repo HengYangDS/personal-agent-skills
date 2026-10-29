@@ -64,12 +64,22 @@ natural selection, running-session effects and recovery are separate claims.
   originals. Root read all three complete bodies. This completes **79-body combined original-reader coverage**,
   not direct Root MCP coverage beyond its accepted 76. Native resource listings returned
   no resources or templates; the successful Page-ID API is a separate original entrance.
-  Database preservation remains native-writer-qualified. All-79 MCP enumeration, vectors,
-  the exact 85-page refresh and [all 14 retired Page obligations](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#retired_page_recovery_input_20261029) remain open.
-  Exact original inputs are now bound: 14 version-1 Pages, zero prior PageVersions,
-  and two actual vectors, both for the two retired IDs selected in the original 85.
-  The other twelve Pages had no vectors. Native store upsert is a source-qualified
-  candidate only; no restoration is claimed and no absent history/vector is invented. The [suggestion-provider correction](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#/RepoWise) now returns its complete unchanged 5,517-byte body with `stale/is_stale=true`; version 2 and complete one-row history remain equal. Five cited files are absent at current HEAD and physically. This unchanged original is not added to the 76-of-79 restored-body coverage. Source/graph/vector freshness remains open.
+  Database preservation remains native-writer-qualified. The [original-store restoration](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#retired14_native_restoration_and_Root_reader_acceptance_20261029)
+  now restores all **14 version-1 Pages / 77,964 body bytes** and exactly two original
+  4,096-dimensional vectors. Zero prior PageVersions and the other twelve absent vector
+  populations remain exact. Twelve original tombstones are preserved; both selected
+  source directories still exist, so their old prose is correctly **stale**, not deleted
+  or fresh. Root independently read both complete 6,827/5,618-byte originals and their
+  complete digests through the original MCP and advertised omission expansion: **two
+  additional MCP bodies**, not repeated acceptance of the earlier 76. The three
+  onboarding Page-ID reads remain a separate original entrance. All eleven archived
+  data members and eleven native AppleDouble headers pass exact qualification; nine
+  loose originals are absent. The first source-absence assertion failed before any
+  write. Root's one-newline framing error was corrected with the original renderer,
+  not by changing prose or vendor code. Complete snapshots remain retained; only the
+  derived omission reference is released after signed publication/readback. Current
+  exact-85 source/graph/document/vector freshness, full crash/version recovery and
+  broader warm-consumer lifecycle remain open. The [suggestion-provider correction](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#/RepoWise) now returns its complete unchanged 5,517-byte body with `stale/is_stale=true`; version 2 and complete one-row history remain equal. Five cited files are absent at current HEAD and physically. This unchanged original is not added to restored-body coverage.
   [Semantica's 34 stale-source refusals and three locators](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
   are accepted; full-corpus recovery and all six MEMORY Repair2 duties are not.
 - **Governance and maintenance:** [one exact-head ETHOS CI run](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_current_source_CI_20261029)
@@ -129,9 +139,12 @@ natural selection, running-session effects and recovery are separate claims.
   reports 24 invalid-depth parity evidence files and one invalid-topic directory.
   Preserve their originals and references; resolve them through the existing owner,
   not deletion by assumption or relaxed layout.
-- **Closeout:** signed `02b19ed` retains this increment's complete predecessor.
-  Only actions 2 and 6 change: independently accept original Act/GLab delivery and
-  exact Cua failed-journey custody without claiming warm reader or UI success. Every other action, full predecessor and recovery duty remains unchanged. No source/index/Lease, model, credential, Skill,
+- **Closeout:** signed `8c3e243` retains this increment's complete predecessor and
+  exact checkpoint/action digests. Only actions 1 and 3 change: accept actual native
+  fourteen-Page/two-vector restoration and two additional complete original Root MCP
+  bodies, then advance to remaining current-source and consumer recovery. Do not
+  repeat accepted restoration, body reads, source qualification or registration.
+  Every other action and recovery duty remains unchanged. No source/index/Lease, model, credential, Skill,
   deployment choice, user session or foreground changes are made by Root. All prior
   complete failures and unproved obligations remain available. No temporary stage,
   archive, source clone, download, service or memo-cache writer is created. Root does
@@ -148,11 +161,10 @@ natural selection, running-session effects and recovery are separate claims.
    command's complete routing, useful tasks and consumer recovery. Preserve Session
    Librarian until full lifecycle equivalence is proved; no blind binding or deletion.
 2. **Useful work — Fleet/Root; action 1:** finish natural triggering and source-faithful
-   tasks after official recovery of the 79 template-replaced RepoWise bodies, including
-   remaining source/vector proof, all 14 original retired Pages with their actual
-   empty prior-version population/two vectors, and the original Codex audit.
-   Reuse the accepted single-page false-fresh correction; do not repeat it.
-   Do not substitute LOCA-25 or replay accepted tasks.
+   tasks, including the original Codex audit and changed Cua/Hallmark use. Reuse the
+   restored fourteen Pages/two vectors and earlier complete reader acceptance; finish
+   current-source/vector/version/crash and warm-consumer proof. Preserve original
+   failures and full snapshots. Do not substitute LOCA-25 or replay accepted tasks.
 3. **Actual consumer lifecycle — Fleet/Root; action 2:** reuse the [native accepted toolbar](capability-admission/native-provider-and-adopter-increments-20261027.json#toolbar_prerequisite_reconciliation_20261029);
    the older resolution prerequisite was stale. Root checked the complete status receipt
    and two exact raw-carrier absences, not private UI/history or full archive custody.
@@ -163,15 +175,14 @@ natural selection, running-session effects and recovery are separate claims.
    now passes all ten archived originals and exact loose-directory absence. The native
    session-end original is terminal; visible detail and full Cua use/lifecycle remain
    unproved. Humanizer foreground is explicitly deferred; do not repeat either GUI path.
-4. **MCP — existing native owners; action 3:** reuse the 75 complete module bodies, full
-   overview and three now-qualified original Page-ID bodies. Do not replay their accepted
-   reads or guessed file-slot queries. Complete the separate direct Root MCP/warm-reader
-   boundary through an original supported entrance; preserve failed readers and do not
-   infer checkpoint causality. Preserve history and the remaining recovery owners; qualify
-   a production-bound preserving entrance before the exact 85-page refresh,
-   page/version/vector recovery, original connection lifecycle, unified GUI/catalog and
-   consent. Do not retry unchanged full traversal, service discovery or unqualified
-   generation against production.
+4. **MCP — existing native owners; action 3:** reuse the accepted 76+2 complete Root MCP
+   bodies and three separate Page-ID reads. The native exact fourteen-Page/two-vector
+   restoration is accepted, not the broader refresh route. Qualify supported preserving
+   current-source/graph/document/vector refresh for the exact 85 selection, then complete
+   warm/connected lifecycle, full crash/version recovery, unified GUI/catalog and consent.
+   After publication, release only `repowise#1ebb20b72948` for native exact retirement;
+   retain full snapshots and failed readers. Do not infer checkpoint causality, repeat
+   accepted reads/registration, or retry unchanged traversal or unqualified generation.
 5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** use published alpha.18
    `a27fd445` separately from current dev `6186a48c`. Resolve the inherited host follow-up,
    reuse the now-qualified macOS wheel and runtime; qualify remaining release assets,

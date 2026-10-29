@@ -837,5 +837,127 @@
     "no_native_store_API_SQL_Job_model_service_or_foreground_effect": true,
     "all_eight_outcomes_open": true,
     "whole_goal_complete": false
+  },
+  "retired14_native_restoration_and_Root_reader_acceptance_20261029": {
+    "recorded_at_utc": "2026-10-29T06:10:47Z",
+    "scope": "Actual original-store restoration and two additional complete original Root MCP bodies; not current-source refresh or whole-goal completion",
+    "predecessor": {
+      "commit": "8c3e24354511f1a931e37ce232194b1775102ce4",
+      "receipt": "provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json",
+      "receipt_sha256": "199784d02ea3700724f61955b4f6793340d5b16a9a548fc411fc04ac8aad7acf",
+      "inventory": "provenance/agents-installed-2026-09-30.json",
+      "complete_action_pointers": ["/next_actions/1", "/next_actions/3"],
+      "action_utf8_sha256": {
+        "1": "3e58a9089ca4e1b4b422585c66a45a626595b03da094bc951f87d3cd8ea4c135",
+        "3": "326e24e7f66b045220767528bf6d93752b59b85c11ca5ae76e595bd4ab0fc037"
+      },
+      "checkpoint": "provenance/agents-installed-2026-09-30.md#current-checkpoint",
+      "checkpoint_bytes": 21485,
+      "checkpoint_utf8_sha256": "e0f30b0021c9ab9ec839f4b9eba88ca588314b681e0f7a785228316d2852ac90"
+    },
+    "original_native_writer": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "complete_native_receipt": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-native-structural-refresh-20261026/native-retired14-exact-native-store-and-reader-accepted-20261029.json",
+      "sha256": "771cbb34356f5d992ffd8837ec0dec3cf85c7fac5dd1d9f6d4a0cfbed7c60368",
+      "complete_body_read_by_Root": true
+    },
+    "native_store_acceptance": {
+      "committed_at_utc": "2026-10-29T05:51:13.567213+00:00",
+      "methods": ["SqlIndexStore.upsert_page", "LanceDBVectorStore.upsert_vectors"],
+      "repository_id": "3b48f8ad119248238bde5688208c1fc1",
+      "SQL": "/Users/yheng/.hermes/hermes-agent/.repowise/wiki.db",
+      "vectors": "/Users/yheng/.hermes/hermes-agent/.repowise/lancedb/wiki_pages.lance",
+      "restored_Page_rows": 14,
+      "original_body_UTF8_bytes": 77964,
+      "all_original_versions": 1,
+      "genuinely_empty_selected_PageVersions": 0,
+      "exact_original_vectors": {"rows": 2, "dimension": 4096, "type": "float32"},
+      "other_twelve_original_vector_rows": 0,
+      "Page_field_preservation": "All original fields, timestamps and metadata except two truthful freshness corrections; original twelve tombstones remain unchanged",
+      "freshness_correction": "Both selected source directories still exist at HEAD 01f2a05a4eddcaf11ff8db4002fb312646b093a3; restore their old prose as stale, not tombstone or fresh",
+      "first_absent_source_assertion_failure": "Preserved before engine construction or any write; exactly one corrected attempt succeeded",
+      "unselected_preservation": {
+        "Pages": 18704,
+        "all_PageVersions": 32010,
+        "vectors": 17724,
+        "Root_verified_complete_before_after_event_fingerprints_equal": true,
+        "private_persistent_store_preservation": "Native-writer-qualified; not an independent Root whole-database audit"
+      },
+      "no_model_generation_vendor_patch_manual_SQL_new_DB_controller_restart_or_foreground": true,
+      "original_engine_and_vector_handles_disposed": true
+    },
+    "Root_original_MCP_acceptance": {
+      "consumer": "Existing Codex Desktop Root thread 019f746f-26be-7f11-965a-4f75e4a8e257",
+      "tool": "mcp__repowise_hermes_readonly__repowise_hermes_readonly__get_context",
+      "arguments": {
+        "targets": ["apps/desktop/src/app/context-menu", "apps/desktop/src/sdk"],
+        "include": ["full_doc"],
+        "repo": "3b48f8ad119248238bde5688208c1fc1"
+      },
+      "initial_native_refusal": "-32603: Daemon generation changed; register before a new operation. The request was not replayed.",
+      "changed_state_recovery": "Original native writer registered the current view with mcporter list; one subsequent original Root tool call succeeded without daemon restart or credential change",
+      "advertised_omission_reference": "repowise#1ebb20b72948",
+      "original_complete_reader": "repowise expand 1ebb20b72948",
+      "complete_bodies": [
+        {"target": "apps/desktop/src/app/context-menu", "bytes": 6827, "sha256": "089893fc6af6c84743db2c2858c1b760b3ba6dc949a65963fba85b59c9f0bb56"},
+        {"target": "apps/desktop/src/sdk", "bytes": 5618, "sha256": "de5b117dabf13200dfed87ce5daa5c43bf48b6fb5f0b68793d1c11c076fc7b45"}
+      ],
+      "both_full_bodies_read_and_equal_complete_originals": true,
+      "both_native_response_freshness_fields": {"freshness_status": "stale", "is_stale": true},
+      "both_complete_digest_md_fields_equal_originals": true,
+      "coverage_delta": "Two newly restored original MCP bodies in addition to earlier accepted76; three onboarding Page-ID reads remain a separate native entrance",
+      "caller_framing_correction": "Initial regex digest assertion missed one newline. Existing original OmissionCollector._render_doc plus one final newline matched all four complete fields exactly, without attach or opening a store; caller defect, not damaged prose or vendor failure",
+      "accepted_reads_must_not_be_replayed": true
+    },
+    "complete_native_archive_custody": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise059-native-structural-refresh-20261026/native-retired14-exact-native-store-and-reader-20261029.tar.gz",
+      "bytes": 2138687,
+      "sha256": "f0b6911fe041c59971aa3632e5846a4323b9c23cfdf517a824c3781e1b64e7f0",
+      "all_eleven_complete_data_members_bytes_digests_modes_uid_gid_verified": true,
+      "all_eleven_exact_native_AppleDouble_headers_verified": true,
+      "extra_members": 0,
+      "expanded_response_member": "native-retired14-native-expanded-get-context-20261029.txt",
+      "expanded_response_bytes": 46951,
+      "expanded_response_sha256": "7b2b0bcdc5994f61abb910a6dd45269d4f0680fcdfbbb326f70779ff090b60f6",
+      "nine_exact_loose_originals_independently_absent": true,
+      "consumer": "Original-store/reader restoration acceptance, preserved failed attempt and remaining current-source/version/vector/crash recovery",
+      "release_condition": "Retain native originals and full recovery snapshots until their existing recovery consumer releases them; publication does not release snapshots",
+      "derived_runtime_reference_release": "After signed publication/readback, Root releases only repowise#1ebb20b72948 to its native owner for exact retirement and absence verification; no shared cache deletion"
+    },
+    "original_source_and_pure_contract_qualification": {
+      "installed_version": "0.59.0",
+      "actual_Python": "3.12.16",
+      "official_stable_tag": "v0.59.0",
+      "official_published_at_utc": "2026-10-25T15:43:44Z",
+      "official_commit": "c50bff8323d7590c24eaee2cfe15f6691a6a9384",
+      "publisher": "https://github.com/repowise-dev/repowise",
+      "installed_root": "/Users/yheng/Library/Application Support/uv/tools/repowise/lib/python3.12/site-packages/repowise",
+      "all_eight_complete_installed_files_equal_immutable_official_Git_blobs": true,
+      "files": [
+        {"path": "core/persistence/models.py", "bytes": 154802, "sha256": "9d470a7105bffc7e2f017a031a2773f270855de9373df42eb41c336b35447407"},
+        {"path": "core/persistence/crud/pages.py", "bytes": 35235, "sha256": "d9c9c5256355952b8632646082d1864ca65b1d0dacfe08bb9f61b3cb0cf37984"},
+        {"path": "core/persistence/vector_store/lancedb_store.py", "bytes": 23349, "sha256": "c4fcc6485b1a61841f5a23f9da33d3a005ec4b21800ef5acd5d12413598b5486"},
+        {"path": "core/persistence/vector_store/_base.py", "bytes": 17716, "sha256": "0a9043afdf7386168d36718368bcad0f99dfb76e377e4001fbdcad8a295d7a24"},
+        {"path": "core/persistence/stores/_sql_meta.py", "bytes": 7011, "sha256": "df10cef945f58d709b51c42767f9c75e1288fb41ff35c16c1a0c5e6fc2f3ce02"},
+        {"path": "core/persistence/_interfaces/_meta.py", "bytes": 5546, "sha256": "da6a1656c03bfc95f5dd207266e7c57019be65c393287f6acbf209055ac92621"},
+        {"path": "server/routers/pages.py", "bytes": 12806, "sha256": "ba25d2e462fc65dc36f3db0ec6b0ecbe935a4737c33ebb3a1a213695064fccb5"},
+        {"path": "core/persistence/coordinator.py", "bytes": 13312, "sha256": "01275c83d48dcf6d4880caa4a5cc82acc792873079601db652bca214aad3a396"}
+      ],
+      "pure_checks": "All14 rows match exactly26 native Page columns; upsert parameters cover original fields except native version1/null notes; all metadata_json default round-trips byte-identically; original raw-vector _row/schema reconstruct both complete Arrow rows and original2000-character snippets exactly",
+      "necessary_source_boundaries": "Dimension mismatch can drop/recreate the original table. AtomicStorageCoordinator.add_vector re-embeds text, so it is not a qualified raw-vector recovery transaction; the accepted writer used original raw upsert instead",
+      "Root_opened_persistent_store_table_session_or_provider": false,
+      "full_package_security_or_new_platform_qualification": false
+    },
+    "remaining": "Exact85 current-source/graph/document/vector freshness, full version/crash recovery and snapshot release, useful natural-triggered tasks, original warm/connected withdrawal-refusal-restoration, unified GUI/catalog/consent and every other inherited outcome",
+    "Root_publication_scope": "Only this receipt, actions1/3 and their matching checkpoint; unchanged complete predecessor fields, all other actions, official packages, IDs, selections, services, models, credentials and user sessions remain preserved",
+    "validation": {
+      "native_deno_task_fmt_and_check": "PASS; the five declared files needed no formatter changes",
+      "git_diff_check": "PASS",
+      "exact_predecessor_and_unaffected_preservation": "PASS; complete old receipt prefix/fields, JSON outer bytes/six actions, checkpoint outer bytes, full predecessor digests and modes",
+      "tests": "Reuse unchanged prior20-test acceptance; no test/formatter/validator implementation changed or reran"
+    },
+    "Root_new_temporary_stages_or_running_handles": [],
+    "all_eight_outcomes_open": true,
+    "whole_goal_complete": false
   }
 }
