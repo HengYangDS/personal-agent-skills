@@ -67,9 +67,12 @@ natural selection, running-session effects and recovery are separate claims.
   original MCP and its advertised omission expansion. Three representative CLI/config/OSV
   control flows match fixed-source functions; static diagrams are not recorded execution.
   Seven public originals retain complete native archive custody, modes and owners.
-  Writer-qualified unselected/history/vector preservation is separate; actual postwrite
-  rollback and writer-stage cleanup are still pending. This does not qualify remaining
-  module prose, full graph/vector fidelity or the whole approximately94-body outcome.
+  [Current3 scoped recovery and public closeout now pass](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_writer_closeout_20261030):
+  all 18 native archived originals and paired metadata match full bytes, modes and owners;
+  17 released loose paths and two clone roots are absent. Producer and Root MCP expansion
+  are byte-equal. The original writer qualifies its 65-table/17,723-vector clone rollback
+  and unselected preservation; Root did not read private stores or replay recovery.
+  Remaining module prose, graph/vector fidelity and original warm/crash recovery stay open.
   [Upstream PR 4937](https://github.com/repowise-dev/repowise/pull/4937) is open,
   non-draft and unmerged: twelve checks succeeded, while Integration tests was skipped.
   Local carry and stock-release acceptance remain distinct. Sixteen complete public
@@ -144,8 +147,9 @@ natural selection, running-session effects and recovery are separate claims.
 4. **MCP — existing native owners; action 3:** complete remaining module prose through
    the sole native writer's supported full-source input. Reuse the accepted stored
    import adjacency, CJK file note, next12 transports, three changed core-body/digest reads
-   and scoped recovery/housekeeping rather than repeating them. The sole writer finishes
-   current3 postwrite recovery/custody/cleanup; full graph/semantic and consumer duties stay open.
+   and current3 scoped recovery/public closeout rather than repeating them. The sole writer
+   now performs one bounded native preview of all remaining exact active stale IDs, excluding
+   retained tombstones, then one admitted native writer batch. Full graph/semantic and consumer duties stay open.
    Continue the approved current-source/graph/document/vector refresh in bounded
    original-owner operations; independently qualify changed results and public custody.
    Keep all approved bodies, connected useful lifecycle, consent/annotations, unified
@@ -184,6 +188,9 @@ only action 6 and the checkpoint; their complete immediate preimages remain in
 The current three-core-body readback changes only action 3 and this checkpoint;
 complete immediate preimages remain in [signed commit f05ef77](https://github.com/HengYangDS/personal-agent-skills/blob/f05ef77078aa7a51b09dbb4b52ca4390ec8b432f/provenance/agents-installed-2026-09-30.json)
 and its matching Markdown. The new receipt binds both full preimages by digest.
+The subsequent current3 scoped recovery/public closeout changes only action 3, this
+checkpoint and its existing receipt. Their complete immediate preimages remain in
+[signed commit 6c0c00e](https://github.com/HengYangDS/personal-agent-skills/blob/6c0c00ea38e45c349044edf1bf910be8e0821f7c/provenance/agents-installed-2026-09-30.json).
 Git retains full originals, not only digests. Prefix, following sections and three
 subheading identities are unchanged. Publisher Skills, native stores, Manager/library,
 failures and recovery are not cleanup targets.
@@ -203,8 +210,12 @@ control-flow witnesses without another model generation or unchanged native roll
 The previous large-response lookup showed that native omission expansion is framed text,
 not a JSON envelope. Read the advertised framing; do not misclassify a caller decoder
 error as a product outage. Preserve its original owner failure and current recovery.
-Only Root's exact public temporary copies are released after signed readback; the original
-Hermes writer keeps global progress, private recovery and active producer state exclusive.
+The new native archive closes declared public custody and exact loose/root absences;
+its stored source/clone recovery assertions remain native-writer-qualified. A retired
+loose-file lookup failed with ENOENT and was resolved through the observed complete archive,
+not another retry or generation. Root releases its fully consumed loose expansion to the
+original owner and reuses prior accepted reads. Only Root's exact public temporary copies
+are released after signed readback; Hermes retains global progress and private recovery.
 All eight outcomes remain open. Humanizer foreground stays directly deferred.
 Review after about sixty active minutes and before closeout.
 
