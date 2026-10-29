@@ -151,9 +151,10 @@ single-package checks lead to a real update. Complete sources, failures and orig
 rollback remain in the qualified public archive. After signed complete readback, exact
 retirement of 1,206 public files and the isolated native fixture namespace passes;
 production sources, selections and user sessions are preserved. Accepted checks are not replayed. This adds no schema, controller or
-outcome. Humanizer remains deferred. Root performs no foreground,
-private-store, model, credential or user-session operation. Review after about sixty active
-minutes and before closeout.
+outcome. Humanizer remains deferred. Root does not occupy the foreground, change models
+or alter user sessions. Production private-store bodies and credential values are not
+exported; the isolated native fixture is retired using metadata-only checks. Review
+after about sixty active minutes and before closeout.
 
 ## Facts
 
