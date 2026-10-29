@@ -229,5 +229,388 @@
     "retained_native_producer_archive_digest_equal": true,
     "no_native_tests_replayed": true,
     "self_review_only": true
+  },
+  "native_log_scanner_retirement_20261029": {
+    "scope": "Original working-candidate redundant log_hygiene retirement and single-observation counting; complete original focused61+61 and Python312 fast3484/type_full results, not full-source proof, deployed runtime, hosted delivery or all closeout acceptance",
+    "predecessor": {
+      "commit": "ab4fec2807dce2a7b00d9645432cb18ace1401f9",
+      "path": "provenance/skill-stack-doctor/native-recovery-and-active-markdown-20261029.json",
+      "complete_prior_values_unchanged": true
+    },
+    "producer_thread": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+    "observed_at_utc": "2026-10-29T03:47:38.716851+00:00",
+    "subject_root": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715",
+    "HEAD": "0053d307af1e2786ea6ccdc14fc6325582ad158f",
+    "native_finalization": {
+      "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/evidence/quality/structure/semantic-owner/native-log-hygiene-retirement-finalization-20261029.json",
+      "bytes": 9490,
+      "sha256": "07d9e9c68d6944a2938c17ed51fd19e7ea5c117339d149bbda61dc22f878d9a6",
+      "mode": "0644"
+    },
+    "source_postimages": {
+      "pyproject.toml": "30b7237710d53da83e1b1d327f894d9fbf888ee6fe3f2e690817d78ca0f97838",
+      "justfile": "e0b2c907541d02ed0801741834985fd6c07b3cf80b73fb05ae9da4750dd70cbb",
+      "tools/quality/config/artifacts.py": "f65c0d5bfef67f70243848c8ff97b81ffa5e0efff5756049a6280f3a4a983b4a",
+      "tools/quality/gates/closeout_doctor.py": "76eed5f8ca9cd71fce379be4890b7834243830d40339bb59fd7413b7c408ea38",
+      "tools/quality/gates/local_closeout.py": "9a36481ea52aca07f9723b7ef1ceb71d78c01381a1c7fa2551e3e94a020a9af0",
+      "tools/quality/gates/retained_evidence_manifest.py": "736983dd26ab873269a662ab2439ab6f074c9f67f3a505b384d18f0444edde7d",
+      "tools/quality/gates/log_hygiene.py": null,
+      "tests/unit/tools/test_tools_log_hygiene.py": null,
+      "tests/unit/tools/test_noxfile_closeout_evidence.py": "9060491c518524d6e8a12963a0caade2c5812a40397de5957bde15e4bf9641b5",
+      "tests/unit/tools/test_tools_test_platform_panel.py": "a5f74e7106a6c15ce91d207e8aaf7325db582ccf0ca833d190571610a599bfcc",
+      "tests/packaging/test_supply_policy.py": "f6ea6632ac35d51ec159469a159117c9113b3522c6b911f0f2db49eddb4eeebd",
+      "tests/architecture/test_tooling_tree_architecture.py": "a38d193f798cb6d1c75b44b4c19c06f0c9189390d8245c9c6ce3679bea862e44",
+      "tests/unit/tools/test_tools_local_closeout.py": "432ef4a54a641a5d27b7f6e66dc37802575ea2689e581ac6a40bc092a8b8d1b6",
+      "tests/unit/tools/test_tools_closeout_doctor.py": "dee2ac6b56da67d7d6d8404deaf5a080bd08ebd4a3dca1e59f61940d7d99cb71",
+      "docs/current/development/quality/testing-and-quality.md": "455748c8319ebe77e9e3805375c48121de215c3fb6aeb193b78d648fe60c7245",
+      "docs/current/development/workflow/local-ci-contract.md": "c88cbb30ac419991b2d408f13781bd8035c768c5271e483bc16e2cd0396d4f69",
+      "CHANGELOG.md": "46d80f09cf33e7bec956dbcaaae145b86941a2d4b664d7a0f2fbc3ae1ffb5034",
+      "openspec/changes/external-ethos-profile-migration/tasks.md": "ff919b0ad20a12d61b3762c92c0e0772970d5741a6ac8288f4fbda1def382780",
+      ".config/interfaces/dmgr-package-impact-inventory.toml": "0d2a1fd5229c7f40c0fcd10b27da599e6305ea9d97a8a8d99ca8f5bd083e68b2"
+    },
+    "source_index_status": "All19 full physical body/deletion and same actual index blob checks passed",
+    "native_originals": [
+      {
+        "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/evidence/quality/structure/semantic-owner/native-log-hygiene-retirement-green-py312-owner-correction-20261029.json",
+        "bytes": 1062,
+        "sha256": "6524cdc34a9f4e00620d9808acc7ff4eb09ad5b977f71f3af627d7f76b4d2da6",
+        "mode": "0644"
+      },
+      {
+        "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/evidence/quality/structure/semantic-owner/native-log-hygiene-retirement-green-py312-owner-correction-20261029.log",
+        "bytes": 100,
+        "sha256": "65a7afc2330aa115e1930a4ee7136ca7b1aee7b71ecad2259e457bdf4b9d3347",
+        "mode": "0644"
+      },
+      {
+        "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/evidence/quality/structure/semantic-owner/native-log-hygiene-retirement-green-pixi-py314-owner-correction-20261029.json",
+        "bytes": 1034,
+        "sha256": "ce30670f6cbb070b6439ec00a82ff91359530de95ce1cec6cc332643b72d35be",
+        "mode": "0644"
+      },
+      {
+        "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/evidence/quality/structure/semantic-owner/native-log-hygiene-retirement-green-pixi-py314-owner-correction-20261029.log",
+        "bytes": 100,
+        "sha256": "647f65312f69d37f5d78116adf27a21672bfa3c140c7b41d6ae515e47b784455",
+        "mode": "0644"
+      },
+      {
+        "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/evidence/quality/structure/semantic-owner/native-log-hygiene-retirement-fast-py312-impact-correction-20261029.json",
+        "bytes": 1109,
+        "sha256": "8c2755c6ef47089fa6c11bff872d8706e1abbcfb7f651e9dd541f2d9741d1df9",
+        "mode": "0644"
+      },
+      {
+        "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/evidence/quality/structure/semantic-owner/native-log-hygiene-retirement-fast-py312-impact-correction-20261029.log",
+        "bytes": 6133,
+        "sha256": "fc26abbc99ec9955bb5fcb7e8141b31aa39f2b571a3ade97b4ba47fa75100370",
+        "mode": "0644"
+      },
+      {
+        "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/evidence/quality/structure/semantic-owner/native-log-hygiene-retirement-scc-20261029.json",
+        "bytes": 1324,
+        "sha256": "0fc504b857d294ee088e2bbf95ba3b7b445e58aefa8638b60a2caf5f7f73f5a8",
+        "mode": "0644"
+      },
+      {
+        "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/evidence/quality/structure/semantic-owner/native-log-hygiene-retirement-live-consumer-acceptance-20261029.json",
+        "bytes": 811,
+        "sha256": "1c6bbfc14109f670202b8afc4882dbbfe980f4727e7cda2ec280fb0c46fcb62e",
+        "mode": "0644"
+      }
+    ],
+    "native_retention": {
+      "owner": "This chat / existing external-ethos-profile-migration task 3.0.8 and closeout task 3.1",
+      "review_date": "2026-10-30",
+      "next_action": "After accepted successor admission, finish the existing native/full-source acceptance; retire precise recovery patches only after their unlanded recovery consumer is released.",
+      "runtime_recovery_patches": [
+        {
+          "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/runtime/work/native-log-hygiene-retirement-followup-20261029.patch",
+          "sha256": "b38f792986e6798ee72f6fa4770f6f9d691338fcbe95bb69868bf4a55a43ef89"
+        },
+        {
+          "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/runtime/work/native-log-hygiene-retirement-impact-inventory-20261029.patch",
+          "sha256": "cd89e3c37afceee9328b5ad84391ec9a17af7830ec727ebd586b08bdfc1e8556"
+        },
+        {
+          "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/runtime/work/native-log-hygiene-retirement-owner-20261029.patch",
+          "sha256": "570b6710aaa666a119054cb716baeb452c08e3ad8017ffd103a1f838db4412c8"
+        },
+        {
+          "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/runtime/work/native-log-hygiene-retirement-red-20261029.patch",
+          "sha256": "84e9c03fb62f1699830117d58b0a6b7972d9e1bca087b56d64fe950034cfe769"
+        },
+        {
+          "path": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/runtime/work/native-log-hygiene-retirement-red-native-20261029.patch",
+          "sha256": "5a77630905f103ac5c3b8aa709e60e4f125850d74805c75adbcf2c8ef7a6f624"
+        }
+      ],
+      "failed_receipts": "Preserved; a passing successor is not deletion authority."
+    },
+    "scoped_scc": {
+      "before": [
+        {
+          "Name": "Python",
+          "Bytes": 68273,
+          "CodeBytes": 0,
+          "Lines": 1852,
+          "Code": 1600,
+          "Comment": 48,
+          "Blank": 204,
+          "Complexity": 327,
+          "Count": 5,
+          "WeightedComplexity": 0,
+          "Files": [],
+          "LineLength": null,
+          "ULOC": 0
+        }
+      ],
+      "after": [
+        {
+          "Name": "Python",
+          "Bytes": 64531,
+          "CodeBytes": 0,
+          "Lines": 1748,
+          "Code": 1517,
+          "Comment": 44,
+          "Blank": 187,
+          "Complexity": 310,
+          "Count": 4,
+          "WeightedComplexity": 0,
+          "Files": [],
+          "LineLength": null,
+          "ULOC": 0
+        }
+      ],
+      "scope": "Five selected production files only; before includes retired log_hygiene. Not repository-wide ELOC or coverage."
+    },
+    "native_reader": {
+      "actual_Python": "3.12.16",
+      "actual_interpreter": "/Users/yheng/projects/alphasim-dmgr-fix-b3-work-refresh-external-parity-20260715/build/runtime/tool-cache/uv/qualification/python-312/bin/python",
+      "native_manifest_valid": true,
+      "retired_nox_registration_absent": true,
+      "native_log_layout_registration_present": true,
+      "retired_artifact_absent": true,
+      "native_reader_summary_from_same_layout_observation": true,
+      "same_observation_valid_log_count": 6,
+      "native_scoped_report_ok": false,
+      "scope": "Current original read-only native configuration/report reader; not tests, full-source proof, hosted delivery or runtime upgrade."
+    },
+    "native_reader_current_diagnostic": {
+      "components": {
+        "evidence_prune": {
+          "candidate_count": 8,
+          "ok": true,
+          "proof_boundary": "local_evidence_prune"
+        },
+        "log_layout": {
+          "invalid_log_count": 24,
+          "invalid_topic_count": 1,
+          "ok": false,
+          "proof_boundary": "build_log_layout",
+          "valid_log_count": 6
+        },
+        "retained_evidence_manifest": {
+          "directory_count": 8,
+          "file_count": 1540,
+          "ok": true,
+          "proof_boundary": "retained_local_evidence_manifest",
+          "total_bytes": 213711956
+        }
+      },
+      "summary": {
+        "invalid_log_count": 25,
+        "prune_candidate_count": 8,
+        "retained_topic_count": 8,
+        "topic_count": 9,
+        "valid_log_count": 6
+      },
+      "ok": false,
+      "scope": "Current existing evidence state; not a source-retirement regression or permission to delete artifacts."
+    },
+    "current_native_layout_findings": {
+      "invalid_logs": [
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/cache_post_minrun_atol0011.stderr.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/cache_post_minrun_atol0011.stdout.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/cache_post_minrun_left_structure.stderr.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/cache_post_minrun_left_structure.stdout.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/cache_post_minrun_no_csv.stderr.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/cache_post_minrun_no_csv.stdout.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/cache_post_minrun_right_structure.stderr.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/cache_post_minrun_right_structure.stdout.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/command_build_baseline_cache_stderr.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/command_build_baseline_cache_stdout.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/command_build_candidate_cache_stderr.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/command_build_candidate_cache_stdout.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/command_prepare_dirs_stderr.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/command_prepare_dirs_stdout.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/getraw_candidate_mysql_jydb_quote_stderr.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/getraw_candidate_mysql_jydb_quote_stdout.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/parity_validation_evidence.json",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/parity_validation_evidence.md",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/raw_fingerprint_raw_guard_stderr.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/raw_fingerprint_raw_guard_stdout.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/raw_jydb_quote_compare.stderr.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/raw_jydb_quote_compare.stdout.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/sql_smoke_candidate_mysql_jydb_quote_stderr.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        },
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity/20261015-dr-readme-native/sql_smoke_candidate_mysql_jydb_quote_stdout.log",
+          "reasons": [
+            "invalid_depth"
+          ]
+        }
+      ],
+      "invalid_topic_directories": [
+        {
+          "path": "build/evidence/workflow/closeout/logs/parity",
+          "reasons": [
+            "invalid_topic"
+          ]
+        }
+      ],
+      "failure_reasons": [
+        "invalid_topic",
+        "invalid_depth"
+      ],
+      "ok": false
+    },
+    "qualification": {
+      "nineteen_full_postimages_and_actual_staged_blobs_equal": true,
+      "eleven_original_finalization_evidence_hashes_equal": true,
+      "five_full_recovery_patch_bytes_and0644_modes_equal": true,
+      "source_log_layout_fully_read": true,
+      "exact_admitted_patch_separated_from_prior_dirty_diff": true,
+      "original_two61_and_fast3484_type_full_outputs_fully_read": true,
+      "actual_native_reader_Python31216": true,
+      "original_code_reuses_same_observation_counts": true,
+      "old_flat_file_rejection_preserved_by_original_layout_depth_check": true,
+      "Root_tests_rerun": false
+    },
+    "Root_caller_failure": {
+      "call": "closeout_doctor.build_report(refresh_components=False)",
+      "exit": 1,
+      "complete_error": "Traceback (most recent call last):\n  File \"<stdin>\", line 8, in <module>\nTypeError: build_report() got an unexpected keyword argument 'refresh_components'\n",
+      "classification": "Root caller supplied an internal-only parameter to the public read-only API; not a vendor or project regression. Corrected after complete signature read to public build_report(), without source/configuration edits."
+    },
+    "current_false_report_limit": "Actual read-only report is false:24 invalid-depth files under logs/parity/20261015-dr-readme-native and one invalid-topic directory. The existing guard remains effective. This is not proof of a new regression, disposable evidence, source-complete acceptance or housekeeping completion.",
+    "complete_custody": "Complete public native outputs, exact postimages, required failed receipts and recovery patches remain in the existing producer owners identified above; all were present and hash/mode-qualified. They are live unlanded recovery/evidence, not released residue. No copy, deletion or digest-only replacement.",
+    "remaining": "The original source owner reports a newly authorized exact alpha.18 local operation, whose actual result remains unaccepted, then remaining native/provider/Python312/full-source/95percent/hosted/signed delivery and existing task3.0.8/3.1 closeout. Root does not restart, duplicate four retries, relax guards or change model/credentials/sessions.",
+    "all_eight_outcomes_open": true,
+    "whole_goal_complete": false
   }
 }

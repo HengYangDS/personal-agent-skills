@@ -80,11 +80,20 @@ natural selection, running-session effects and recovery are separate claims.
   retains all business graph targets and passes 77 tests on actual Python 3.14.10.
   The stale cache descriptors, old launcher and exact obsolete cache are gone;
   all 12 selected source bindings match, and complete 19-failure originals remain.
-  Ruff/Taplo pass. The original aggregate Markdown counters did not prove both bodies were inspected: `Linting` is printed before actual linting and effective ignores; `Summary` correctly counts issue-bearing files. The [active-input repair](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#/Markdown) narrows the native ignore to archived Changes. Actual negative diagnostics name both exact files, fix/check passes, the second pass is byte-identical, and the archive original is preserved. All seven candidate source and eight original evidence hashes match; the original 21 projection checks pass. This is working-candidate qualification only; Python 3.12, native provider and complete signed adopter delivery remain unproved.
-- **Closeout:** signed `3e03c19` preserves this increment's complete predecessor.
-  Only actions 0 and 4 change now: definitive official lifecycle identities and signed
-  forge publication replace stale source-discovery/release next actions. Earlier
-  Page-ID acceptance, complete failures and all other actions are unchanged.
+  Ruff/Taplo pass. The original aggregate Markdown counters did not prove both bodies were inspected: `Linting` is printed before actual linting and effective ignores; `Summary` correctly counts issue-bearing files. The [active-input repair](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#/Markdown) narrows the native ignore to archived Changes. Actual negative diagnostics name both exact files, fix/check passes, the second pass is byte-identical, and the archive original is preserved. All seven candidate source and eight original evidence hashes match; the original 21 projection checks pass. This is working-candidate qualification only; native provider and complete signed adopter delivery remain unproved.
+  The [original duplicate-scanner retirement](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#native_log_scanner_retirement_20261029)
+  now passes independent 19-postimage/staged-blob and 11-original-evidence comparison.
+  Two focused original runs each pass 61; original Python 3.12 fast passes 3,484 plus
+  `type_full`. Fresh native reading confirms actual Python 3.12.16 and one shared layout
+  observation supplies all reviewer counts; Root reruns no tests. This closes that scoped
+  reader/source check, not full-source proof or coverage. Current native closeout still
+  reports 24 invalid-depth parity evidence files and one invalid-topic directory.
+  Preserve their originals and references; resolve them through the existing owner,
+  not deletion by assumption or relaxed layout.
+- **Closeout:** signed `ab4fec2` preserves this increment's complete predecessor.
+  Only action 4 changes now: original scanner retirement, actual Python 3.12 reading and
+  exact current layout findings qualify the working candidate without claiming delivery.
+  Earlier source/Page-ID acceptance, complete failures and all other actions are unchanged.
   No temporary stage, source clone, asset download or service is created.
   Keep the preceding 18-file custody and exact stage retirement as accepted history.
   Producer originals, foreign source/index/Lease, publisher Skills, IDs, choices,
