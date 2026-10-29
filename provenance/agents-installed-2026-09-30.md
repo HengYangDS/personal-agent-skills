@@ -182,6 +182,12 @@ natural selection, running-session effects and recovery are separate claims.
    now passes all ten archived originals and exact loose-directory absence. The native
    session-end original is terminal; visible detail and full Cua use/lifecycle remain
    unproved. Humanizer foreground is explicitly deferred; do not repeat either GUI path.
+   The [original DataSpell entrance](skill-stack-doctor/duo-continuation-correction-20261028.json#native_DataSpell_UI_boundary_20261029)
+   exposes display-only Duo chat menus on an off-Space window, not a usable background
+   control or qualified action popup. The named Cua session is ended; the restored
+   historical project and IDE are preserved. Full Duo body/use/trigger/lifecycle
+   acceptance remains open. Resume only on a materially changed supported control
+   or direct authorization for that exact foreground workflow, not shortcut replay.
 4. **MCP — existing native owners; action 3:** reuse the accepted 76+2 complete Root MCP
    bodies and three separate Page-ID reads. The native exact fourteen-Page/two-vector
    restoration is accepted, not the broader refresh route. Qualify supported preserving
