@@ -475,5 +475,128 @@
       "receipt_sha256": "cb081543d51136c622581547cf023c0736bf2f0b31ec525a5c0b8ff9e919633a",
       "physical_reclaimed_space_measured": false
     }
+  },
+  "native_20261030_actual_RTS_symbols_and_LaTeX_Double_entrance": {
+    "owner": "Root original native-supply and reader acceptance",
+    "binary": {
+      "path": "/opt/homebrew/Cellar/pandoc/3.13/bin/pandoc",
+      "bytes": 289052912,
+      "SHA256": "6b5b3b2bf3c002186ad4a12dfb4c9689649cad48fe87520986ec8a397c98b4c3",
+      "unchanged": true
+    },
+    "native_RTS": {
+      "GHC_version": "9.14.1",
+      "RTS_way": "rts_thr",
+      "host_platform": "aarch64-apple-darwin",
+      "word_size": 64,
+      "original_heap64MiB_stack8MiB_options_accepted": true,
+      "scope": "Actual installed runtime identity and per-process GHC options; not complete static/runtime dependency closure or a global RSS bound"
+    },
+    "complete_native_symbol_observation": {
+      "bytes": 98255791,
+      "lines": 1984828,
+      "generic_readFloat_info": "_ghczminternal_GHCziInternalziNumeric_readFloat_info",
+      "generic_readFloat_text_address": "0x1080c1218",
+      "generic_readFloat_closure_present": true,
+      "Cabal_name_matches": 19,
+      "Cabal_name_matches_are_Pandoc_state_and_Skylighting_syntax": true,
+      "Distribution_code_symbols": 0,
+      "call_reachability_or_Cabal_absence_proved": false
+    },
+    "fixed_publisher_source": {
+      "URL": "https://github.com/jgm/pandoc/archive/refs/tags/3.13.tar.gz",
+      "SHA256": "fbf6044766b0c9be5ccbf18ffe657124449e8563a177d85662ecb6f031f9c308",
+      "bytes": 9270164,
+      "complete_Haskell_files_scanned": 366,
+      "literal_readFloat_matches": 0,
+      "LaTeX_decimal_branch_uses_Read_Double_not_direct_Numeric_readFloat": true,
+      "complete_extracted_objects_bound": 3147,
+      "all_bodies_and_five_literal_links_equal": true,
+      "native_analysis_copy_modes_apply_0022_umask": true,
+      "full_original_archive_publisher_modes_preserved": true,
+      "no_vendor_or_installation_change": true,
+      "consulted_definition_branches": [
+        "LaTeX/Parsing.hs: fpeval routing branch, complete handleEval/evalFpeval; scoped decimal-literal use",
+        "Shared.hs: safeRead/safeStrRead",
+        "Logging.hs: SkippedContent verbosity"
+      ]
+    },
+    "actual_native_cases": {
+      "command": [
+        "gtimeout",
+        "-k",
+        "2s",
+        "8s",
+        "/usr/bin/time",
+        "-l",
+        "pandoc",
+        "--sandbox",
+        "--from=latex",
+        "--to=json",
+        "+RTS",
+        "-M64m",
+        "-K8m",
+        "-RTS"
+      ],
+      "ordinary": {
+        "input": "\\fpeval{1.5e3}",
+        "exit": 0,
+        "result": "1500",
+        "real_seconds": 0.07
+      },
+      "large": {
+        "input": "\\fpeval{1e999999999}",
+        "exit": 0,
+        "result": "1e999999999",
+        "real_seconds": 0.02,
+        "max_resident_set_size": 42385408,
+        "scope": "Expression evaluation declined; original expression retained. This is not hard input refusal or numeric success."
+      },
+      "changed_verbose": {
+        "only_added_argument": "--verbose",
+        "exit": 0,
+        "complete_output_equal_default": true,
+        "INFO": "Skipped 'evaluation of 1e999999999' at eval line 1 column 1",
+        "real_seconds": 0.03
+      }
+    },
+    "preserved_caller_failures": {
+      "default_warning_expectation": false,
+      "first_admission_remains_not_fully_passed": true,
+      "diagnosis": "SkippedContent is INFO, not WARNING; original --verbose confirms the declared source classification without changing input or vendor code.",
+      "native_tar_mode_expectation_failed_then_bound_to_actual_0022_umask": true,
+      "metadata_members_array_assumption_failed_then_original_object_schema_used": true,
+      "Context7_quota_failed_no_retry_or_key_or_install": true
+    },
+    "decision": "USE EXISTING: retain the unchanged official installed binary; these exact source/RTS/LaTeX observations require no rebuild, vendor patch, alternate dependency or global configuration change. They do not clear the generic advisory or authorize a future affected build.",
+    "unproved_scope": [
+      "Indirect static-dependency call reachability and other reader/evaluator branches.",
+      "Complete final static/runtime component closure, Cabal absence and unpublished linker response-file bodies.",
+      "HSEC-2023-0007 generic routine and HSEC-2026-0006 build-stage risk are not declared fixed.",
+      "Original warm/service/guest/callback/version/rollback duties, Magpie preservation entrance and all eight outcomes remain open."
+    ],
+    "whole_goal_complete": false,
+    "at_utc": "2026-10-29T20:07:01.403994+00:00",
+    "base_HEAD": "9076981102def373833855f9403f3ac046efd1ff",
+    "complete_original_custody": {
+      "manifest": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/pandoc-native-runtime-20261030/complete-public-native-custody.json",
+      "manifest_SHA256": "6aeb38fb1b6d379e59da4820d6cdc23ab9c8b061fbf7e9c85075def97221ca1d",
+      "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/pandoc-native-runtime-20261030/complete-public-native-originals.tar.gz",
+      "archive_SHA256": "7115f1c722135441d1172a42c1088cf061705d754d6c2b02bca8e01118d0fd43",
+      "complete_public_originals": 34,
+      "native_AppleDouble_members": 34,
+      "complete_publisher_source_retained_without_duplicate_extracted_copy": true,
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/pandoc-native-runtime-20261030",
+      "release_condition": "After signed source all3 complete remote blob and full-tree readback, retire exact own source and flat stage only; full publisher and native evidence remain"
+    },
+    "complete_predecessor": {
+      "commit": "9076981102def373833855f9403f3ac046efd1ff",
+      "receipt_path": "provenance/skill-stack-doctor/pandoc-haskell-security-root-20261029.json",
+      "progress_path": "provenance/agents-installed-2026-09-30.json",
+      "action_pointer": "/next_actions/6",
+      "action_UTF8_SHA256": "b98bf8cf538e86696f3866c7eac7d2256ab4b832659607e5d92ef7f114a07283",
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+      "section": "Current checkpoint"
+    }
   }
 }

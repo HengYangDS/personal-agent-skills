@@ -90,12 +90,22 @@ natural selection, running-session effects and recovery are separate claims.
   of 1,022 stage/cache objects passes after signed readback; native mount and old cask
   are absent. Native `brew outdated` is empty within its own
   scope, not all-host currency. Reuse accepted Dev Containers, Mise/LibreOffice and
-  other supply without replay. [Pandoc's bounded native YAML check](skill-stack-doctor/pandoc-haskell-security-root-20261029.json#native_20261030_exact_YAML_exponent_boundary)
-  accepts `1.5e3` and `1e1000`, and rejects `1e1001` and `1e999999999` with exit 64;
-  the last refusal takes 0.09122 seconds. Its complete Yamlet source bounds its own
-  `readFloat` before value construction. This qualifies that YAML entrance only:
-  generic `Numeric.readFloat`, other readers and final runtime/RTS reachability stay
-  unproved. Magpie's original Stable feed remains 0.1.1327; no materially changed
+  other supply without replay. [Pandoc's earlier YAML admission](skill-stack-doctor/pandoc-haskell-security-root-20261029.json#native_20261030_exact_YAML_exponent_boundary)
+  retains its accepted scope without replay. [Actual native RTS and LaTeX admission](skill-stack-doctor/pandoc-haskell-security-root-20261029.json#native_20261030_actual_RTS_symbols_and_LaTeX_Double_entrance)
+  now verifies GHC 9.14.1/rts_thr, original heap/stack options and complete symbol output.
+  The generic readFloat code is linked; that does not prove its runtime callers.
+  Exact official 3.13 source has no literal readFloat in 366 Haskell files. The inspected
+  LaTeX decimal branch uses Read Double: `1.5e3` becomes `1500`, while `1e999999999`
+  retains its text in 0.02 seconds without numeric evaluation. Native `--verbose`
+  reports INFO, not WARNING; the incorrect first warning expectation remains failed
+  and preserved. The observed maximum resident set is 42,385,408 bytes, not a general
+  OS memory bound. This qualifies those cases only, not all reader/evaluator branches.
+  Complete publisher/source/native originals remain retained; extracted modes apply
+  native 0022 umask, while original publisher modes stay intact in the original archive.
+  Retain unchanged official Pandoc: no rebuild, patch, extra dependency or global setting.
+  Indirect/static calls, Cabal absence, full runtime closure and unpublished linker
+  response files remain unproved.
+  Magpie's original Stable feed remains 0.1.1327; no materially changed
   migration-free Library entrance is established, so its accepted failed paths are
   not replayed. ToolHive and Toolport are
   retired; preserve OrbStack, held old kegs and all named recovery.
@@ -151,25 +161,26 @@ The [eight full actions at that same immutable commit](https://github.com/HengYa
 remain at `/next_actions`; that compaction left JSON byte-identical. The earlier batch changed
 only actions 0 and 6. Their complete immediate predecessors remain at those same pointers
 in [signed commit 1848287](https://github.com/HengYangDS/personal-agent-skills/blob/1848287766eebb15809f0585e82426edb03ddc2a/provenance/agents-installed-2026-09-30.json).
-The earlier source-maintenance batch changed only action 0; its complete preimage
-remains in signed commit caf2ad0. This independent RepoWise acceptance changes only
-action 3 and this checkpoint; both complete preimages remain in
-[signed commit fbedfba](https://github.com/HengYangDS/personal-agent-skills/blob/fbedfba007c64d747344755134744e2659faaf57/provenance/agents-installed-2026-09-30.json).
-Git preserves their full originals, not only digests. Prefix, following sections
-and three subheading identities remain unchanged. Publisher Skills, native stores,
-Manager/library, failures and rollback are not cleanup targets.
+Earlier source maintenance and independent RepoWise acceptance keep their complete
+predecessors at signed commits caf2ad0 and fbedfba. This native Pandoc batch changes
+only action 6 and the checkpoint; their complete immediate preimages remain in
+[signed commit 9076981](https://github.com/HengYangDS/personal-agent-skills/blob/9076981102def373833855f9403f3ac046efd1ff/provenance/agents-installed-2026-09-30.json).
+Git retains full originals, not only digests. Prefix, following sections and three
+subheading identities are unchanged. Publisher Skills, native stores, Manager/library,
+failures and recovery are not cleanup targets.
 
-The prior OCR source-maintenance and exact fixture/capture retirement are closed;
-unchanged source checks and model budgets are not replayed. This batch instead
-independently qualifies the new CJK file note through the actual connected MCP,
-checks its complete source and original CLI/REST fields, and separates the installed
-resolver from the still-wrong stored graph and incomplete generated module prose.
-The sole native writer continues those repairs. Precise upstream check states replace
-an overbroad all-CI claim. Public originals and the native tar caller failure remain
-with the existing durable owner; exact stage retirement follows signed source readback.
-All eight outcomes stay open. Humanizer remains directly deferred; no foreground,
-authentication, model, credential or user-session operation is performed. Review
-after about sixty active minutes and before closeout.
+Prior OCR and CJK note/readback/publication/housekeeping are closed within their
+accepted scopes and are not replayed. This batch instead grounds a real Pandoc
+runtime question in the installed RTS, complete symbols and exact publisher source,
+then qualifies the original LaTeX decimal entrance with a control and large exponent.
+The caller's warning assumption failed; source-native INFO classification and one
+changed-verbosity case resolve it without rewriting the predecessor or vendor.
+Native tar mode masking and the unavailable Context7 route retain their exact
+qualifications and failures. Full public source and native originals have custody;
+exact own stage retirement follows signed remote acceptance. No new framework,
+wrapper, installation, global policy, credential or user-session operation is added.
+All eight outcomes remain open. Humanizer foreground stays directly deferred.
+Review after about sixty active minutes and before closeout.
 
 ## Facts
 
