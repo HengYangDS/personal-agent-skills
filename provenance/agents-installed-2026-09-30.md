@@ -88,9 +88,10 @@ natural selection, running-session effects and recovery are separate claims.
   also confirms the two restored desktop bodies and complete digests remained exact
   before this limited generation. Their omission refs work from the actual Hermes
   repository, not HOME: the refusal was a caller-directory defect. This adds no new
-  distinct-page coverage. Only the three Root omission refs await their native
-  owner's exact cleanup after signed publication/readback; active references, failed
-  originals and recovery remain protected.
+  distinct-page coverage. After signed publication/readback, Root released exactly
+  three omission refs to their native owner. Their original readers still resolve,
+  so actual absence/refusal remains unaccepted. Resume that cleanup only on changed
+  native-owner evidence; active references, failed originals and recovery stay protected.
   [Original warm health reading](skill-stack-doctor/hermes-warm-repowise-root-20261028.json)
   is accepted, not a fresh index. [RepoWise REST qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_server_admission_20261029)
   proves generation is skipped but retirement still deletes page history and vectors.
