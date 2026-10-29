@@ -1249,6 +1249,35 @@
       "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/pipx1189-qualification-20261029",
       "status": "Pending only exact zero-holder cleanup after signed complete packet publication/readback; all foreign sources, native caches and user sessions preserved."
     },
-    "whole_goal_complete": false
+    "whole_goal_complete": false,
+    "native_exact_cleanup_20261029": {
+        "observed_utc": "2026-10-29T09:27:44.746432+00:00",
+        "subject_commit": "93fb0cde879bd357070747f4dc1c2739fe7b654c",
+        "original_packet_path": "provenance/capability-admission/pipx1189-original-qualification-20261029.zip",
+        "original_packet_sha256_unchanged": "88eff39505482a1efff60fd2f5e29b00491a3fadc49450b7478bf7f6bdf5d717",
+        "complete_publication_original": "{\n  \"head\": \"93fb0cde879bd357070747f4dc1c2739fe7b654c\",\n  \"GitHub_signature_verified\": true,\n  \"all_remote_tree_entries_equal\": 6884,\n  \"all_four_complete_changed_remote_blobs_equal\": true,\n  \"caller_correction\": \"Initial remote-head assertion was sent before publication handle terminal and was not accepted. This read follows confirmed native push exit0; no vendor or remote state mutation.\"\n}\n",
+        "complete_local_packet_custody_original": "{\n  \"path\": \"/Users/yheng/projects/personal-agent-skills/provenance/capability-admission/pipx1189-original-qualification-20261029.zip\",\n  \"members\": 55,\n  \"bytes\": 927463,\n  \"sha256\": \"88eff39505482a1efff60fd2f5e29b00491a3fadc49450b7478bf7f6bdf5d717\",\n  \"all_payload_bytes_modes_and_CRC_equal\": true\n}\n",
+        "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/pipx1189-qualification-20261029",
+        "exact_parent": "/Users/yheng/projects/personal-agent-skills/build/evidence",
+        "zero_holders_original_lsof_exit": 1,
+        "zero_holders_stdout_bytes": 0,
+        "zero_holders_stderr_bytes": 0,
+        "controlled_objects_including_root": 898,
+        "regular_files": 738,
+        "directory_objects_including_root": 145,
+        "link_objects": 15,
+        "regular_logical_bytes": 9894043,
+        "inventory_and_immediate_preimage_type_mode_owner_inode_link_or_public_hash_equal": true,
+        "generated_store_config_metadata_only": 3,
+        "all_removals_no_follow_deepest_first": true,
+        "stage_absent": true,
+        "preserved_live_native_pipx": {
+            "version": "1.18.6",
+            "PATH_literal": "../Cellar/pipx/1.18.6/bin/pipx",
+            "original_installation_owner": "Homebrew"
+        },
+        "scope": "Only Root-owned published qualification stage; no global tool/update, native cache, foreign stage, source/Skill selection, user session, model, credential or foreground operation. Physical reclamation unmeasured.",
+        "whole_goal_complete": false
+    }
   }
 }

@@ -155,6 +155,9 @@ natural selection, running-session effects and recovery are separate claims.
   Python 3.12/offline UV refuses unsafe recorded configuration, preserves the retained
   package through 1.18.9 → 1.18.6 → 1.18.9, and withdraws/refuses/restores its actual
   command. The complete 55-member original packet retains all results and caller failures.
+  Its signed complete remote readback passes; the exact 898-object temporary environment
+  is absent after zero-holder, full-preimage and no-follow cleanup. The original packet
+  and unchanged native Homebrew installation remain preserved.
   Keep Homebrew as the single host owner while its newly published distribution lags;
   host cutover, Python 3.15 acceptance and full Sigstore verification remain unproved.
   The existing supplier resumes on a materially changed official distribution; do not
