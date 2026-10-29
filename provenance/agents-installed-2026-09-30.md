@@ -233,8 +233,8 @@ natural selection, running-session effects and recovery are separate claims.
   package-level risks. Signed `021acc5` retains the complete predecessor checkpoint
   and all prior actions. All seven other actions, recovery duties and eight open
   outcomes remain unchanged. Complete public originals have verified local archive
-  custody; signed publication, full remote readback and release of only the exact
-  temporary source stage complete this batch. No Skill, deployment, vendor source,
+  custody. Signed publication and all four complete remote blobs now match; only
+  the 19 exact temporary public files and their directory are retired. No Skill, deployment, vendor source,
   model, credential, user session or foreground changes are made. Final runtime
   security remains separate from build-input coverage.
 

@@ -299,7 +299,12 @@
     },
     "qualified_files": 19,
     "native_source_or_library_or_credentials_or_foreground_changed": false,
-    "status": "held until signed publication and complete remote readback"
+    "status": "complete after signed publication and complete remote readback",
+    "removed_files": 19,
+    "removed_directories": 1,
+    "exact_root_absent": true,
+    "all_complete_originals_remain_in_published_archive": true,
+    "retired_loose_bytes": 13079773
   },
   "progress_preimages": {
     "provenance/agents-installed-2026-09-30.json": {
@@ -319,5 +324,44 @@
     "end_line": 229,
     "sha256": "803bb0d6b88f826c2baf1034b4476725c616d2eae0b60ca2e5a5560a70d7d7f4",
     "selector": "Exact start marker through the byte before newline preceding ### Unproved scope and next actions"
+  },
+  "publication_before_release": {
+    "at_utc": "2026-10-29T13:54:22.426718+00:00",
+    "commit": "65bcaa6c5b9ea47323b46648bb7d50a20d910d00",
+    "GitHub_signature_verified": true,
+    "complete_recursive_tree_entries": 6891,
+    "truncated": false,
+    "complete_changed_blob_readback": {
+      "provenance/agents-installed-2026-09-30.json": {
+        "git_blob": "3eccfddd126904972ea5e58378999a7dbfb24334",
+        "bytes": 3394736,
+        "sha256": "a7211776b3bfb8936a60dab45f49376b3ed4aa766b0027fd3ce55c0f27bc4d9f",
+        "mode": "100644",
+        "complete_remote_body_equal": true
+      },
+      "provenance/agents-installed-2026-09-30.md": {
+        "git_blob": "7b8a0a71d9014c7249e6bda91a64da3b4f19fc7b",
+        "bytes": 333586,
+        "sha256": "cff07cf9239427a63e1de4076a0b8318c5d5acf79a5b16ef916e3167373794fe",
+        "mode": "100644",
+        "complete_remote_body_equal": true
+      },
+      "provenance/skill-stack-doctor/pandoc-haskell-security-root-20261029.json": {
+        "git_blob": "a565fd2766d0bee6be3fc23161b1573593d1d525",
+        "bytes": 12985,
+        "sha256": "fa95f76476b0c07353b6e284ea8b42c524b9e174a6034b998f7fa1986b6a90db",
+        "mode": "100644",
+        "complete_remote_body_equal": true
+      },
+      "provenance/skill-stack-doctor/pandoc-haskell-security-root-20261029-originals.zip": {
+        "git_blob": "e91b2e3f4d74a38b3b9d33c6c921ce61864463d1",
+        "bytes": 437096,
+        "sha256": "a1133f362a033072e0a1f10aa0fa41e50e1c9d170230993269950ae81dd9e3f3",
+        "mode": "100644",
+        "complete_remote_body_equal": true
+      }
+    },
+    "native_gh_no_prompt": true,
+    "per_call_deadline_seconds": 35
   }
 }
