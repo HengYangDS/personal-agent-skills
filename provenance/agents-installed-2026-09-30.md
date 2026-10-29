@@ -88,7 +88,20 @@ natural selection, running-session effects and recovery are separate claims.
   also confirms the two restored desktop bodies and complete digests remained exact
   before this limited generation. Their omission refs work from the actual Hermes
   repository, not HOME: the refusal was a caller-directory defect. This adds no new
-  distinct-page coverage. After signed publication/readback, Root released exactly
+  distinct-page coverage.
+  [Four further real bodies](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261029_explicit_four_body_original_Root_reader_retirement_and_public_custody)
+  now qualify `apps/shared`, `scripts/ci`, `ui-tui/src/domain` and the Signal adapter:
+  25,225 complete body bytes, versions 3/2/2/2, with all eight body/digest fields equal
+  the public originals. Root verifies all 17 public archive members, full modes and
+  exact loose-file absences; the private preimage is not read or hashed. The complete
+  old `code_health` body remains readable in its native supersession archive. The
+  native writer qualifies 32,013 pre-existing version rows and unselected bodies/vectors
+  preserved. Exact historical metadata deltas across 6,227 changed row hashes remain
+  unproved: body equality is not full-row equality. Before the next effect, the native
+  owner must retain a complete native SQLite preimage. Stored graph/Git was reused;
+  seven bounded generated bodies do not qualify the whole approximately 94+1 scope.
+  Root reporting used the wrong retired-body field once; the corrected complete native
+  payload comparison passes without changing source bytes or restoring the old live ID. After signed publication/readback, Root released exactly
   three omission refs to their native owner. Their original readers still resolve,
   so actual absence/refusal remains unaccepted. Resume that cleanup only on changed
   native-owner evidence; active references, failed originals and recovery stay protected.
@@ -276,14 +289,16 @@ natural selection, running-session effects and recovery are separate claims.
   Preserve their originals and references; resolve them through the existing owner,
   not deletion by assumption or relaxed layout.
 
-- **Closeout:** this batch advances only MCP action 3: the source/archive precondition
-  and current installed product are qualified, and the full-writer/read-only budget
-  conflation is corrected at this progress owner. Signed `dd33a06` preserves the
-  complete prior checkpoint and all actions, including accepted Pandoc closeout.
-  All seven other actions and eight open outcomes remain required. No Root service,
-  model, credential, private-store, user-session or foreground mutation occurred.
-  Original source/recovery owners retain the live operation and necessary originals;
-  source parity and CI do not complete actual model-body or warm-consumer acceptance.
+- **Closeout:** this batch advances MCP action 3 with four further complete real-body
+  reads, native retirement preservation and independently qualified public custody.
+  Signed `0bcc09d` preserves the complete predecessor checkpoint, all eight actions
+  and prior supply acceptance. The native operation ended 0 within its 1,200-second
+  deadline; its wrapper is absent. Root releases only the new omission reference after
+  signed remote readback. Earlier released references remain subject to the original
+  seven-day TTL/size policy: no safe single-reference deletion is supported, and actual
+  refusal remains unproved. All seven other actions and eight outcomes stay open.
+  No Root service, model, credential, private-store, user-session or foreground
+  mutation occurred. Humanizer remains unuploaded by the current user choice.
 
 ### Unproved scope and next actions
 
