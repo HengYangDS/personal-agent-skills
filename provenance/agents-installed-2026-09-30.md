@@ -40,8 +40,13 @@ natural selection, running-session effects and recovery are separate claims.
   passes the unchanged serialized 79-body comparison. The [subsequent original Root MCP read](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_current_restored_reader_and_custody_20261029)
   now returns the exact 4,501-byte original module body and correctly marks it stale.
   The earlier complete reader failure remains preserved; explicit checkpoint causality
-  is unproved. All-79 MCP enumeration, vectors, the exact 85-page refresh, two original
-  IDs, fourteen retired-history obligations and false-fresh source membership remain open.
+  is unproved. [Current full-body reading](skill-stack-doctor/repowise-current-root-full-reader-20261029.json)
+  now qualifies all 75 module bodies and the complete overview (76 of 79 restored bodies)
+  against their exact originals. Large responses use their original same-response omission
+  expansion; every module is correctly stale. Three onboarding bodies remain unqualified
+  through this file/module entrance, which returns `Target not found`, not proof of lost
+  content. All-79 MCP enumeration, vectors, the exact 85-page refresh, two original IDs,
+  fourteen retired-history obligations and false-fresh source membership remain open.
   [Semantica's 34 stale-source refusals and three locators](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
   are accepted; full-corpus recovery and all six MEMORY Repair2 duties are not.
 - **Governance and maintenance:** [one exact-head ETHOS CI run](skill-stack-doctor/ethos-bb242-hosted-root-20261029.json#terminal_current_source_CI_20261029)
@@ -57,8 +62,8 @@ natural selection, running-session effects and recovery are separate claims.
   `Linting: 2 files` counts inspected files; its zero-file summary counts files
   with issues. Root's earlier omission diagnosis was wrong, not a caller defect.
   Python 3.12 and complete signed adopter delivery remain unproved.
-- **Closeout:** signed `724578c` and its complete remote tree/blobs/modes were verified
-  before this batch. This increment changes action 4 only; all other actions, source
+- **Closeout:** signed `3fe1826` and its complete remote tree/blobs/modes were verified
+  before this batch. This increment changes actions 1 and 3 only; all other actions, source
   packages, library IDs, choices and predecessor commitments remain unchanged.
   The complete 37-member Pants original/candidate archive passes byte/mode and
   native Gitleaks checks. Its exact Root-owned temporary stage is absent after
@@ -78,8 +83,9 @@ natural selection, running-session effects and recovery are separate claims.
 3. **Actual consumer lifecycle — Fleet/Root; action 2:** reconcile references, policies
    and exports, then prove complete changed reads, withdrawal/refusal/restoration and
    original-session/window recovery, including the remaining Duo boundary.
-4. **MCP — existing native owners; action 3:** reuse the now-qualified full original/stale
-   module read and preserved preceding failure. Do not replay it or infer checkpoint
+4. **MCP — existing native owners; action 3:** reuse the 75 complete module bodies, full
+   overview and preserved preceding failure; qualify the three remaining onboarding bodies
+   through their supported original reader. Do not replay it or infer checkpoint
    causality. Preserve history and the remaining recovery owners; qualify
    a production-bound preserving entrance before the exact 85-page refresh,
    page/version/vector recovery, original connection lifecycle, unified GUI/catalog and
@@ -112,8 +118,12 @@ this scoped Pants correction against its current complete binding, actual Python
 original graph/test/static output and preserved regression failure. Exact official
 CLI field semantics now correct Root's false zero-file interpretation; the original
 two-file lint passed. Full adopter/proof/source delivery remains open at its owner. The complete preceding checkpoint remains at signed `724578c`.
-Humanizer foreground use is still deferred. No repeated export, GUI attempt, unchanged
-test or diagram; review after about sixty active minutes and before closeout.
+Humanizer foreground use is still deferred. The 2026-10-29 09:49 closeout review advances
+current Root body coverage from one module sample to 75 complete modules and one overview,
+without replaying the prior sample or accepted tests. The remaining three onboarding reads
+and all source/vector/history/recovery duties stay open at the existing owner. Original
+responses and exact omission expansions are retained; no GUI, model, service or database
+write occurred. Review after about sixty active minutes and before closeout.
 
 ## Facts
 
