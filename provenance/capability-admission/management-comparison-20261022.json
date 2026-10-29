@@ -1799,5 +1799,88 @@
     "complete_prior_action": "3ae05806bc2e337348f9991e7b1a36395afcc664:provenance/capability-admission/management-comparison-20261022.json#/next_action",
     "no_production_owner_or_model_change": true,
     "whole_goal_complete": false
+  },
+  "native_stable_and_Library_boundary_20261029": {
+    "recorded_at_utc": "2026-10-29T10:48:00.081062+00:00",
+    "scope": "Current native installation metadata, complete official Stable feed parity and fixed 0.1.2038 CLI source; no new installation, launch or test",
+    "installed_App": {
+      "executable": "/Applications/magpie.app/Contents/MacOS/magpie",
+      "version": "0.1.1927",
+      "metadata_reader": "Original PlistBuddy, exact CFBundleShortVersionString only",
+      "runtime_or_configured_channel_unproved": true,
+      "not_Homebrew_owned": true
+    },
+    "product_Stable": {
+      "version": "0.1.1327",
+      "url": "https://usemagpie.ai/api/latest?channel=stable",
+      "published_at": "2026-10-22T21:55:58Z",
+      "complete_current_body_sha256": "19af38df572618d6835cd60a676b6f4b6711212747d40d4b6d1b7d37973841b7",
+      "complete_original_custody": {
+        "archive": "provenance/capability-admission/management-native-channels-20261026-public-results.zip",
+        "member": "stable.json",
+        "current_read_equals_original": true
+      }
+    },
+    "dated_other_channel_observations": {
+      "official_Every": "0.1.2038",
+      "published_at": "2026-10-29T10:24:24Z",
+      "feed_bytes": 4076,
+      "feed_sha256": "b3d8c089e36ac34b70fbc273e2ace56826a3eef1110f08599ff14747ffe964ab",
+      "Homebrew_cask": "0.1.2000",
+      "native_brew_outdated_result": {
+        "formulae": [],
+        "casks": []
+      },
+      "qualification": "These selected native observations do not make either release the product Stable feed; no complete Every-feed custody or current running binary acceptance is claimed."
+    },
+    "fixed_original_source": {
+      "repository": "yetone/magpie",
+      "ref": "v0.1.2038",
+      "path": "internal/cli/main.go",
+      "blob": "d1a3408e38dbb23edd3f32d837ac2df5fa75fe85",
+      "bytes": 38907,
+      "sha256": "543b0bd8ca1b65c05ae96ce5384754864067dc8caf746827245b0021d36b007f",
+      "url": "https://github.com/yetone/magpie/blob/v0.1.2038/internal/cli/main.go",
+      "complete_native_blob_read": true,
+      "RenameLegacy_line": 260,
+      "startup_line": 338,
+      "Library_dispatch_lines": [
+        492,
+        493
+      ],
+      "protected_model_library_boundary_still_unqualified": true,
+      "annotated_tag": "35f8aa3b71a0c57e56b2f38e81ce620e7f762188",
+      "tag_target_commit_unverified": "Original gh git/tags request returned TLS handshake timeout. The aggregate shell exit0 belongs to later successful reads, not this request. No unchanged retry or authentication inference."
+    },
+    "upstream_issue": {
+      "url": "https://github.com/yetone/magpie/issues/3291",
+      "state": "OPEN",
+      "updated_at": "2026-10-22T15:34:24Z",
+      "comments": 0
+    },
+    "decision": "Preserve original Skills Manager and all native MCP/model/session owners. Do not equate Brew/GitHub/latest Every with product Stable or launch the installed Magpie to inspect its channel. Original source and installation owner must qualify a supported Stable transition without model/session/App maintenance before changing this installation; no blind downgrade, parallel cask, wrapper or vendor patch. Consolidated takeover remains unqualified.",
+    "browser_prerequisite": {
+      "skill": "browser-testing-with-devtools",
+      "native_reader": "mcporter config list chrome-devtools --source local/import from /Users/yheng",
+      "matching_definition_returned": false,
+      "global_npm_package_returned": false,
+      "scope": "Scoped native definitions/global npm only, not all project/plugin owners. No server was started, no config/Skill choice changed. The source requires Chrome DevTools MCP; existing Playwright and the already accepted catalog browser journey are separate evidence and were not replayed."
+    },
+    "optional_retrieval_failure": "Original Context7 lookup returned Monthly quota exceeded. Primary-source reads remain available; no API key, auth, installation or unchanged retry requested.",
+    "predecessor": {
+      "commit": "e1606b3c73959a8be8999343ea5e4fc4cd98db76",
+      "path": "provenance/capability-admission/management-comparison-20261022.json",
+      "pointers": [
+        "/next_action",
+        "/Magpie1549_native_boundary_ref"
+      ]
+    },
+    "housekeeping": {
+      "new_source_copy_download_runtime_service_stage_or_foreground_input": false,
+      "vendor_models_credentials_sessions_or_choices_mutated": false,
+      "existing_complete_Stable_original_reused": true
+    },
+    "all_eight_outcomes_open": true,
+    "whole_goal_complete": false
   }
 }

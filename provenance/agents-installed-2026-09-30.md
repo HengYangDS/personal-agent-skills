@@ -1471,99 +1471,30 @@ approval and taste unproved.
 
 ### Actual Hermes update/withdrawal/refusal/restoration and Manager complete-body GUI
 
-[The original Hermes session's new native read](agents-installed-2026-09-30.json#native_20261025_Hermes_retained_native_Skill_and_three_way_RepoWise_essay_acceptance)
-qualifies one complete 3,660-byte selected Skill body on the original logical
-session and a terminal admission. Its official CLI attachment avoids unusable
-GUI input without a Root lifecycle/configuration change. It does not prove warm
-changed-body update, withdrawal/refusal/restoration, every historical message
-field or the original GUI's new response. Fleet remains the only runtime writer.
+The accepted Manager body/detail and native recovery results are in the
+[current checkpoint](#current-checkpoint) and its complete original
+[1.43.1 receipt](agents-installed-2026-09-30.json#native_20261027_Manager1431_Hindsight_rendered_detail_and_exact_recovery).
+The installed [Skill Stack Doctor](../skills/skill-stack-doctor/SKILL.md) owns
+complete consumer procedures. A Manager link, rendered heading or isolated
+fixture does not qualify a running Agent's changed body or withdrawal.
 
-[Actual Manager 1.43.0 activation](agents-installed-2026-09-30.json#native_20261024_Manager1430_actual_activation_complete_read_GUI_and_preservation)
-qualifies the original running App, App-published CLI and affected native reads.
-All ten installed official bundle entries remain equal to their fixed originals;
-the running executable inode matches that payload. Complete native Hindsight
-and manage-skills bodies contain 82,447 and 17,998 bytes. An original export
-preserves Hindsight bytes and mode. The actual GUI renders all 27 headings and
-the complete final paragraph without the missing-content warning. The original
-Dashboard, empty search and expanded navigation are restored.
+Fleet remains the sole Hermes configuration/lifecycle writer. Its remaining
+transaction includes exact selected profile-relative references, native extras,
+complete-state configuration, stricter policies, complete changed-body reading,
+supported same-connection catalog refresh, invocation refusal and restoration.
+Direct central references and cached paths can survive link removal. Preserve
+original sessions, source/history/window/crash recovery and failed controls.
+Claude warm re-discovery and changed-body recovery, target copy/move migration,
+and `merge-reconciler` Dashboard/slash/name-directory acceptance remain required.
+Qwen remains intentionally unused; no login or model task is implied.
 
-All 2,875 selected package manifest entries retain bytes, modes and literal
-links; all 272 IDs and 584 choices match the original recovery map. This is
-before/after the finite read/GUI batch, not a private pre-startup database or
-settings comparison. Native `agents list` now has 58 detection rows, distinct
-from sixteen selected consumer classes and the GUI's forty connected Agents.
-[Twenty complete public originals](skill-stack-doctor/manager1430-activation-20261024.zip)
-retain the native reads, rendered heading/tail comparison, restoration and
-preservation manifests. Per-node clipping does not prove every GUI character.
-Warm Hermes/Claude and changed-target copy-move migration remain unfinished.
-
-[The complete 23 October CLI diagnosis originals](skill-stack-doctor/manager-cli-lock-20261023.zip)
-retain the native failure, exact owned-process sample, released-lock status and
-complete Skill response. All sixteen stage members reconstruct through this
-archive and two identical fixed predecessor source members. The native CLI
-failed after 20.0327 seconds, then status and a full read passed after observed
-contention release. No production source, configuration, selection, backup
-preference or lock-file change occurred. This changes the diagnosis and next
-action; it closes no new runtime gap. That earlier GUI refusal is retained as
-history; the current activation above supersedes its pending next action.
-
-[The complete public 1.43.0 original](skill-stack-doctor/manager-1430-retained-native-20261023.zip)
-retains 75 members, including fifteen fixed official blobs, full native inputs,
-results, failures and the member manifest. Official DMG identity, installed
-ten-entry bundle parity, strict signing and notarization pass. All retained
-production dependency values equal the accepted predecessor; advisory risks
-remain and binary reachability is unproved. New development dependencies were
-not installed.
-
-One native store passes 1.42.2 -> 1.43.0 -> 1.42.2 with the same package ID:
-full five-file update/rollback, withdrawal file-read refusal, reindex without
-resurrection, restoration, old-reader reopening and final native removal.
-All three original `show` outputs return the exact complete 3,346-byte body.
-The foreign fixture survives; the zero-Skill generated namespace is absent.
-Generated key/database/config values are excluded from evidence and hashing.
-The temporary public stage is released only after signed complete remote custody.
-
-That retained fixture does not qualify production activation or warm Agent
-refresh. Current App/bridge and affected GUI/library acceptance are proved above;
-changed-target copy-move behavior and warm Agent refresh remain separate.
-Fleet alone owns the Hermes/RepoWise transaction. Retain exact recovery until
-its current consumer releases it; acceptance does not authorize blanket cleanup.
-
-The original Manager 1.42.2 installation, matched native update/withdraw/refuse/
-restore/removal journey and complete package/selected-target reading are accepted.
-[Actual detail acceptance](agents-installed-2026-09-30.json#native_20261019_Manager_native_detail_and_doctor_reference_acceptance)
-verifies all 27 Hindsight headings and the complete final paragraph without the
-missing-content warning. The same open Manager immediately shows Doctor's added
-paragraph after native same-ID update. Search/grid/sidebar are restored.
-Individual AX units clip; every rendered character is not proved.
-
-The complete installed Doctor owns the qualified native palette procedure,
-not this summary. Compound sortable rows contain deployment effects:
-one historical click withdrew Claude Hindsight and restoration recreated only
-its link inode. Same ID, target, mode, owner and choices were restored.
-That incident is not a successful warm withdrawal test. Keep failed scroll,
-no-window, timeout and unavailable-control results; do not replay them unchanged,
-take foreground, add a window, invoke private RPC or restart user sessions.
-
-Complete warm Hermes/Claude changed-body reading and effective withdrawal/
-refusal/restoration remain unfinished. Hermes' selected profile-relative links,
-native extras, original complete-state config writer and same-connection catalog
-are one transaction. Direct central refs and cached paths can survive removal.
-Manager [Issue 535](https://github.com/xingkongliang/skills-manager/issues/535)
-is closed not-planned; it does not perform that transaction.
-The `merge-reconciler` physical alias has a reported matching DB/link/ref and CLI
-enabled entry, but Dashboard GET, slash refresh and name/directory conformance
-remain unaccepted. Preserve its foreign preimage and ID.
-
-Fleet is the sole Hermes configuration/lifecycle writer. It must demonstrate
-the complete Dashboard read and supported same-connection refusal/restoration
-when an effective authorized native control exists. Root accepts changed
-complete public evidence without configuration takeover. The old Manager
-upgrade recovery is now released at the [exact closeout](#exact-local-and-remote-closeout):
-its App/bridge and original GUI consumers already passed, while unfinished
-Hermes/Claude warm refresh remains a distinct native-consumer duty.
-Qwen's earlier isolated lifecycle remains dated acceptance; intentionally unused
-Qwen has no login/model-task obligation.
+Root accepts complete changed public originals without taking over private
+configuration or replaying accepted GUI, fixture, upgrade or unavailable input.
+The [complete former section](https://github.com/HengYangDS/personal-agent-skills/blob/e1606b3c73959a8be8999343ea5e4fc4cd98db76/provenance/agents-installed-2026-09-30.md#actual-hermes-updatewithdrawalrefusalrestoration-and-manager-complete-body-gui)
+retains all 96 original lines, including every byte count, version, fixture,
+preimage, failure, archive and preservation qualification. That signed history
+is evidence, not another current procedure. The complete remaining action and
+inherited obligations stay in [native action 2](agents-installed-2026-09-30.json#next_actions).
 
 ### Complete MCP results, consent and lifecycle
 
@@ -3931,7 +3862,7 @@ The source manifest verifies twenty-seven complete fixed blobs, not the entire
 repository. Hermes adapter source and unchanged fixture config do not prove
 Hermes projection, profile reload or stricter manual-only policy enforcement.
 
-The current signed App is 0.1.1250; the official stable 0.1.1322 release/hash
+The earlier signed-App observation was 0.1.1250; the reviewed 0.1.1322 release/hash
 and signature are independently verified, but no live upgrade occurred.
 Original GUI/web `startBackend()` starts Codex daemon and rollout maintenance.
 The fixture uses a separate empty `CODEX_HOME`; it does not qualify production
@@ -3960,6 +3891,17 @@ and provider changes. The reviewed CLI/backend/Codex-session/Hermes target
 paths still match; no safe Library-only or lossless native migration remedy
 is qualified. Issue 3291 is open with no comments. Retain the decision without
 another startup, binary, GUI or failed Hermes fixture trial.
+
+The [29 October native channel/source review](capability-admission/management-comparison-20261022.json#native_stable_and_Library_boundary_20261029)
+reads installed App metadata 0.1.1927 and the unchanged complete product Stable
+feed 0.1.1327. Homebrew 0.1.2000 and the observed Every 0.1.2038 are separate
+channels; an empty Brew outdated list does not prove whole-host Stable selection.
+The complete fixed 0.1.2038 CLI still runs model migration before Library.
+Installed runtime/channel behavior and the annotated tag's target commit remain
+unproved; one native tag query failed TLS negotiation. Preserve the original
+installation and selected models until its owner qualifies a supported Stable
+transition without model/session/App maintenance. No launch, downgrade, parallel
+cask, vendor patch or unchanged failed trial follows this source review.
 
 The original Manager 1.42.2 metadata and recovery map agree on all 262 IDs,
 names, sources, tags, presets and 585 choices across sixteen consumer classes.
