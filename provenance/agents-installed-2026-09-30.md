@@ -78,9 +78,13 @@ natural selection, running-session effects and recovery are separate claims.
   and reader-closeout hashes; accepted core3 work is not replayed.
   [Remaining72 generation ended](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_remaining72_terminal_observation_20261030)
   with exit zero: 68 generated, two selected retired and two not produced. The exact
-  partition is checked. Fourteen new archive rows and unselected metadata changes need
-  native preservation/recovery qualification. Changed-body MCP reading, source fidelity
-  and semantic acceptance remain open.
+  partition is checked. [All64 changed module native fields now match](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_remaining64_full_fields_and_source_controls_20261030):
+  64 complete bodies and 64 digests equal their originals through the current MCP and
+  native omission expansion. Three representative source controls qualify pruning, LSP
+  lifecycle and locale fallback; seven complete source files match fixed Git blobs.
+  Fourteen new archive rows, unselected metadata, other semantic/source coverage and
+  current overview/onboarding equality still require their original-owner acceptance.
+  Complete native originals and all per-field/source bindings retain ZIP custody.
   [Upstream PR 4937](https://github.com/repowise-dev/repowise/pull/4937) is open,
   non-draft and unmerged: twelve checks succeeded, while Integration tests was skipped.
   Local carry and stock-release acceptance remain distinct. Sixteen complete public
@@ -163,9 +167,10 @@ natural selection, running-session effects and recovery are separate claims.
    import adjacency, CJK file note, next12 transports, three changed core-body/digest reads
    and current3 scoped recovery/public closeout rather than repeating them. The sole writer
    qualifies the completed remaining72 batch, fourteen new archive rows and unselected
-   metadata changes, then closes deterministic/missing-source duties. Root accepts
-   changed68 complete original-MCP bodies and fixed-source claims. Full graph, semantic
-   and consumer duties stay open.
+   metadata changes, then closes deterministic/missing-source and CJK-module duties.
+   Root reuses accepted64 native body/digest fields and three source controls, then
+   qualifies other semantic coverage and original overview/onboarding equality. Full
+   graph, semantic and consumer duties stay open.
    Continue the approved current-source/graph/document/vector refresh in bounded
    original-owner operations; independently qualify changed results and public custody.
    Keep all approved bodies, connected useful lifecycle, consent/annotations, unified
@@ -239,6 +244,13 @@ in [signed commit 2f5f5ca](https://github.com/HengYangDS/personal-agent-skills/b
 and its matching Markdown. Native source owners retain unfinished proof, original
 recovery and full public custody. No source test, model generation or failed GUI route
 is replayed. All eight outcomes remain open. Humanizer foreground stays directly deferred.
+The new64 native-field/source-control acceptance changes only action3, this checkpoint
+and its existing receipt; complete immediate predecessors remain in signed7bc926e.
+The current native64 summary is capped to19 targets, while its original expansion
+returns all128 document fields. A caller initially included dropped-target metadata in
+the last digest; the complete native frame grammar resolves it without a vendor change.
+Retired Page IDs do not prove source removal. Full source/history/recovery duties remain
+with the sole native writer; the authorized handoff is queued, not a final reply.
 Review after about sixty active minutes and before closeout.
 
 ## Facts
