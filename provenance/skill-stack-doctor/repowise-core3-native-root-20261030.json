@@ -546,7 +546,9 @@
     "current_native_reader_acceptance": {
       "source_HEAD": "01f2a05a4eddcaf11ff8db4002fb312646b093a3",
       "Root_original_MCP_tool": "mcp__repowise_hermes_readonly__repowise_hermes_readonly__get_overview",
-      "include": ["content"],
+      "include": [
+        "content"
+      ],
       "overview_complete_body_bytes": 11765,
       "overview_body_SHA256": "f63f14ca6f81236f7ca21e532ef6c094ad968561c3565e7478fac372f3ab20a9",
       "overview_equal_complete_native_generated_original": true,
@@ -606,5 +608,165 @@
     ],
     "all_eight_outcomes_open": true,
     "whole_goal_complete": false
+  },
+  "native_source_coverage_correction_and_CJK_contract_20261030": {
+    "observed_at_utc": "2026-10-30T06:50:08.629909+00:00",
+    "scope": "Changed key_concepts source-conflict correction and original native export equality, plus exact remaining CJK-module implementation contract; no exhaustive semantic or warm/runtime acceptance",
+    "complete_predecessor": {
+      "commit": "6d06ad324352b425c01ddcb9ce0c94eea87356c4",
+      "receipt_path": "provenance/skill-stack-doctor/repowise-core3-native-root-20261030.json",
+      "receipt_SHA256": "531d34cf1e5441dae73e8a0d08a63f699d5e3b3ecddbfb6c624e3c78edaeca5f",
+      "progress_path": "provenance/agents-installed-2026-09-30.json",
+      "action_pointer": "/next_actions/3",
+      "complete_action_SHA256": "f02d38a673cae4e800d166123a1b8660be9a500f50269a009b8f434aeb2834ad",
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+      "section": "Current checkpoint",
+      "complete_checkpoint_bytes": 23635,
+      "complete_checkpoint_SHA256": "c0f1e2c90055e3166cba07756bf91e053832326d7232e4b88c20e358185552a3"
+    },
+    "key_concepts": {
+      "page_id": "onboarding:onboarding/key_concepts",
+      "versions": [
+        15,
+        16
+      ],
+      "native_generation_exit": 0,
+      "native_generation_seconds": 294.4,
+      "native_reported_tokens": 171703,
+      "complete_body_bytes": 10763,
+      "complete_body_SHA256": "41c2e1c0ac564fd82ec4699233b755de6592072c1260d91115acd5bc43ced4ca",
+      "complete_body_read_by_Root": true,
+      "complete_body_and_empty_onboarding_digest_equal_current_native_export": true,
+      "all12_complete_sources_equal_fixed_Git_and_native_capture": true,
+      "source_HEAD": "01f2a05a4eddcaf11ff8db4002fb312646b093a3",
+      "reviewed_source_conflict_corrected": "Default one host gateway multiplexes profiles; old per-profile documentation is explicitly reconciled and --force/temporary standalone exceptions retained. Other prose is read, not exhaustively verified.",
+      "native_source_inputs": {
+        "included": 12,
+        "truncated": 0,
+        "skipped": 0
+      },
+      "direct_Root_MCP": {
+        "inner_error": "Target not found: 'onboarding:onboarding/key_concepts'",
+        "outer_isError": false,
+        "advertised_target_scope": "files/modules/symbols, not a complete Page-ID reader",
+        "complete_read_qualified": false,
+        "no_variants_or_vendor_patch": true
+      }
+    },
+    "native_writer_qualified_only": {
+      "complete_receipt_path": "/Users/yheng/projects/repowise-worktrees/20261029-retired-page-history/build/evidence/official059-stdlib-identity/key-concepts-topology-20261030/native-preservation-and-rollback-accepted.json",
+      "complete_receipt_SHA256": "c7c349337d3054bc58842f6a87f74eac56b7a2bf99e19972de50e746e960ff96",
+      "terminal_native_verifier_exit": 0,
+      "old_versions": 32104,
+      "old_archives": 19,
+      "previous_body15_in_native_history": true,
+      "unselected_pages": 18698,
+      "unselected_related_metadata_changed": 76,
+      "native_new_stale_pages": [
+        "onboarding:onboarding/getting_started",
+        "onboarding:onboarding/how_it_works",
+        "repo_overview:hermes-agent"
+      ],
+      "complete_vectors": 17721,
+      "dimensions": 4096,
+      "only_selected_vector_changed": true,
+      "actual_postwrite_clone_restore_tables": 65,
+      "actual_clone_restore_vectors": 17721,
+      "private_stores_or_clone_read_hashed_or_replayed_by_Root": false,
+      "general_warm_crash_recovery": false,
+      "current_consumer": "Original source/store writer retains preimage, complete results and scoped recovery custody through its public closeout; Root preserves only public qualification"
+    },
+    "CJK_module": {
+      "complete_native_returned_text_archive_member": "native-CJK-current-returned-text.json",
+      "complete_source_contracts_archive_member": "source-contracts.json",
+      "source_path": "native/fts5_cjk/fts5_cjk.c",
+      "source_HEAD": "01f2a05a4eddcaf11ff8db4002fb312646b093a3",
+      "source_bytes": 9634,
+      "source_SHA256": "814e7dd9ab1b4c4f69673715ed147a2f8203e3443661c0152d36ecfabcb4768f",
+      "source_full_read_and_fixed_Git_equal": true,
+      "finding": "The current complete module prose limits facts to forward declarations while source implements struct fields, unicode61 callback/delegation, non-CJK pass-through, CJK bigrams/unigram, offsets/errors and FTS5 registration. Fresh metadata does not prove implementation coverage.",
+      "algorithm_or_upstream_parser_defect_claimed": false,
+      "old_annotation_or_tests_replayed": false,
+      "source_bound_handoff": {
+        "original_writer": "019f73f9-9810-7360-ae11-9a4068acf718",
+        "marker": "root-cjk-module-contract-20261030",
+        "message_id": "01a18b8c-7cf4-7951-a000-d079476334d3",
+        "native_queue_exit": 0,
+        "queued_not_fixed": true
+      },
+      "whole_module_closed": false
+    },
+    "Root_housekeeping": {
+      "exact_stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/repowise-cjk-module-source-root-20261030",
+      "release_condition": "After complete five-member native ZIP custody, signed full remote readback and original no-holder check, retire exactly the five hash/mode/owner-qualified loose files and empty own stage. Preserve all original writer evidence/recovery.",
+      "stage_released": false
+    },
+    "preserved": "All eight outcomes, approximately94 model bodies plus one deterministic page, complete publishers, IDs/choices, models/credentials and original sessions remain unchanged in scope. Humanizer foreground is directly deferred.",
+    "unproved": [
+      "CJK full generated module prose/digest",
+      "Root direct onboarding Page-ID entrance",
+      "Deterministic/missing-source/free-template lifecycle",
+      "Full graph/metrics, older6227 metadata, warm/whole crash/version recovery",
+      "All other source/consumer/MEMORY/adopter/supply/closeout outcomes"
+    ],
+    "all_eight_outcomes_open": true,
+    "whole_goal_complete": false,
+    "complete_Root_public_originals": {
+      "path": "provenance/skill-stack-doctor/repowise-cjk-module-source-root-20261030.zip",
+      "bytes": 10749,
+      "SHA256": "4df1d52adfc05ba396b65cfcc2c90ab8e9a7beaaf92b923c885fa0227c273f8a",
+      "members": [
+        {
+          "path": "native-CJK-current-returned-text.json",
+          "bytes": 5935,
+          "SHA256": "08cc53a73bb2cd01aaf0894a03a89145247d11445d5afe6ff564a18962e0da26",
+          "mode": "0600",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "source-contracts.json",
+          "bytes": 2137,
+          "SHA256": "ad7a62a277553320b6577531420981b9c5941cf2c63f874b37bcae6bcdb7b5f1",
+          "mode": "0600",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "redacted-scan.json",
+          "bytes": 3,
+          "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "mode": "0600",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "new-complete-key-concepts-page.json",
+          "bytes": 13139,
+          "SHA256": "269dd1589d6bca19e08d80b31a06a1e7883e1a0c7ea7f2188b8e96cae61b14f9",
+          "mode": "0600",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "key-concepts-source-bindings.json",
+          "bytes": 3943,
+          "SHA256": "1623c6d6673d3a0100ab97a18cd9120a9b0cdae8b1d7af4812c275276fddb14e",
+          "mode": "0600",
+          "uid": 501,
+          "gid": 20
+        }
+      ],
+      "all_five_complete_bytes_modes_equal": true,
+      "native_Gitleaks": {
+        "version": "8.30.1",
+        "exit": 0,
+        "scanned_bytes": 25154,
+        "matches": 0,
+        "security_exhaustiveness_claimed": false
+      },
+      "consumer": "Current source-conflict/CJK qualification and dependent original-source semantic/consumer recovery",
+      "release_condition": "Durable complete originals remain at the signed source owner; only the exact loose Root stage releases after signed complete remote readback and no-holder check"
+    }
   }
 }

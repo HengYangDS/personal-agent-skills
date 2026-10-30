@@ -89,10 +89,18 @@ natural selection, running-session effects and recovery are separate claims.
   inspect private stores or replay that recovery. The current Root MCP overview equals
   all 11,765 body bytes. Three current onboarding bodies/digests equal the original
   native export and are completely read; direct Root MCP onboarding remains unproved.
-  Semantic review identifies an unqualified per-profile gateway claim in key_concepts:
-  old profiles documentation conflicts with the current default host multiplexer and
-  explicit exceptions. The original writer receives that exact source-bound finding;
-  queued delivery is not a completed correction. Remaining semantic/source coverage,
+  [The key_concepts source conflict now has changed-input acceptance](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_source_coverage_correction_and_CJK_contract_20261030):
+  native version 16 states the default host multiplexer and explicit compatibility exceptions.
+  Root reads all 10,763 body bytes, verifies original native export equality and checks
+  all 12 complete source captures against fixed Git blobs. The native writer qualifies
+  preservation of 32,104 prior versions, 19 archives and 18,698 unselected Pages, plus
+  its actual 65-table/17,721-vector clone rollback. Root does not read private stores
+  or replay recovery. The direct Root MCP Page-ID target is outside its advertised
+  file/module/symbol scope and returns an inner error, not a successful body read.
+  The CJK module's complete prose still omits implemented segmentation. Its full fixed
+  9,634-byte C source supplies five exact implementation contracts, now handed to the
+  existing writer; queued delivery does not close that module. No annotation or old
+  tests are repeated. Remaining semantic/source coverage,
   deterministic/missing-source pages and whole graph/metrics/warm recovery stay open.
   Complete native originals and all per-field/source bindings retain ZIP custody.
   The six exact Root loose captures and their empty stage are now absent. Complete
@@ -181,8 +189,9 @@ natural selection, running-session effects and recovery are separate claims.
    and current3 scoped recovery/public closeout rather than repeating them. The sole writer
    reuses the accepted remaining72 generation and writer-qualified scoped preservation,
    then closes deterministic/missing-source, CJK-module and free-template duties.
-   Reconcile key_concepts with current default gateway ownership and explicit exceptions
-   through its original complete-source input, without a vendor edit or blind regeneration.
+   Reuse accepted key_concepts version 16 and its scoped native recovery. Close the
+   CJK module against the five source-bound contracts through original full-source input,
+   without a vendor edit, parser surgery, repeated annotation or blind regeneration.
    Root reuses accepted64 native fields, three source controls, current overview equality,
    three complete composed onboarding reads and exact public archive/cleanup acceptance.
    Other semantic coverage, direct Root onboarding and full graph/consumer duties stay open.
@@ -266,6 +275,14 @@ returns all128 document fields. A caller initially included dropped-target metad
 the last digest; the complete native frame grammar resolves it without a vendor change.
 Retired Page IDs do not prove source removal. Full source/history/recovery duties remain
 with the sole native writer; the authorized handoff is queued, not a final reply.
+
+This changed batch closes the key_concepts source-conflict witness through complete
+native output/export and fixed sources, then narrows the remaining CJK input deficiency
+to existing implemented contracts. Only action 3, this checkpoint and its existing receipt
+change; their complete immediate predecessors remain in signed `6d06ad324352b425c01ddcb9ce0c94eea87356c4`.
+Full public outputs have native ZIP custody before exact own-stage release. No new model
+trial, foreground operation, source patch, framework or private-state inspection is added.
+All eight outcomes remain open; Humanizer is not uploaded and foreground remains deferred.
 Review after about sixty active minutes and before closeout.
 
 ## Facts
