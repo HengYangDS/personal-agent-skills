@@ -14,6 +14,15 @@ running-session effects and recovery remain separate claims.
 
 ### Facts and evidence
 
+- [Thirteen complete official Addy 0.6.14 updates](native-stable-supply-20261006.json)
+  and three shared references are applied through their original owners. All 272 IDs,
+  591 selections, complete notices, file modes and literal links are preserved. Thirteen
+  original Manager entries and every selected filesystem alias read completely. A focused
+  reference update/rollback/withdraw/refusal/restore passes; all public Git binds use no force.
+  Source 3931669 and library d02b16e have signed full remote readback. Eleven other direct
+  packages already have the complete latest publisher bytes; no mirror or reinstall is added
+  merely to unify labels. The stage is held only until complete archive custody.
+
 - [Official code-simplification 0.6.14](code-simplification/lineage.json#native_20261030_official_0614_complete_package_qualification)
   is now complete in the original Manager: 13,719 entry bytes and the unchanged original
   MIT notice. Same-ID update and no-force Git binding preserve all 272 IDs, 591 choices,
@@ -33,9 +42,9 @@ running-session effects and recovery remain separate claims.
 
 ### Unproved scope and next actions
 
-1. **Sources and five consumers — Root/Fleet; action 0:** resolve remaining 24 Addy
-   bindings against official 0.6.14, including shared references at their actual owner;
-   then finish official/import currency and changed-source original-consumer acceptance.
+1. **Sources and five consumers — Root/Fleet; action 0:** reuse this complete Addy
+   source/shared-reference qualification, then finish remaining official/import currency
+   and changed-source original-consumer acceptance.
    Preserve complete sources, notices, IDs, choices and stricter/manual/disabled policies.
 2. **Useful work — Fleet/Root; action 1:** complete source-faithful tasks and effective
    permitted selection in the original logical conversations; closed model budgets stay closed.
