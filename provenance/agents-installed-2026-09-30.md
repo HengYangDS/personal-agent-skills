@@ -99,8 +99,15 @@ natural selection, running-session effects and recovery are separate claims.
   file/module/symbol scope and returns an inner error, not a successful body read.
   The CJK module's complete prose still omits implemented segmentation. Its full fixed
   9,634-byte C source supplies five exact implementation contracts, now handed to the
-  existing writer; queued delivery does not close that module. No annotation or old
-  tests are repeated. Remaining semantic/source coverage,
+  existing writer; queued delivery does not close that module.
+  [The native module input limit is now independently reviewed](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_CJK_module_input_limit_and_public_custody_20261030):
+  complete-file configuration rejects module keys, and the generator uses symbol
+  excerpts rather than the retained human note. Twelve complete public archive members
+  match their manifest; 21 loose paths and their staging root are absent. Store/history
+  preservation remains writer-qualified. The existing writer is reviewing only already
+  qualified native body-edit/import capabilities; no new write is admitted. CJK prose
+  and digest remain unaccepted. No annotation, blind regeneration or old test is repeated.
+  Remaining semantic/source coverage,
   deterministic/missing-source pages and whole graph/metrics/warm recovery stay open.
   Complete native originals and all per-field/source bindings retain ZIP custody.
   The six exact Root loose captures and their empty stage are now absent. Complete
@@ -283,11 +290,12 @@ the last digest; the complete native frame grammar resolves it without a vendor 
 Retired Page IDs do not prove source removal. Full source/history/recovery duties remain
 with the sole native writer; the authorized handoff is queued, not a final reply.
 
-This changed batch accepts Key Concepts public archive custody and the original writer's
-exact released-path absence. Only action 3, this checkpoint and its existing receipt
-change; their complete immediate predecessors remain in signed `53c329320099d8f16d9eab9ea8d36cae0c54b2d9`.
-No new scratch, model trial, source patch, controller, foreground operation or private-store
-inspection is added. The CJK writer has not supplied an observed terminal result.
+This changed batch qualifies the native CJK module input limit and public custody after
+the signed Key Concepts closeout. Only action 3, this checkpoint and its existing receipt
+change; their complete immediate predecessors remain in signed `6a7457a4d87f7e13a803786cd0a91dd96a44fdec`.
+The required module prose/digest remains unaccepted. Its next step is a bounded review of
+already-qualified native body-edit/import, not another unsupported configuration attempt.
+No model trial, source patch, controller, foreground operation or private-store read is added.
 All eight outcomes remain open; Humanizer is not uploaded and foreground stays deferred.
 Review after about sixty active minutes and before closeout.
 
