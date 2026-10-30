@@ -180,6 +180,157 @@
         "opencode"
       ]
     },
-    "promotion": "Not yet applied. Requires signed complete source publication, original same-ID baseline import/update and no-force source binding, preserved all IDs/choices and full aliases. Warm consumers and original-source snapshot rollback remain separately unproved."
+    "promotion": {
+      "at_utc": "2026-10-30T08:27:11.178393+00:00",
+      "native_ID": "e77d5c8a-8c67-4099-861a-5c62ea929f62",
+      "source_publication": {
+        "commit": "002fec116d44dfee135afeaea7564eabfdfc25ef",
+        "signature": "G",
+        "remote_full_blob_readback": [
+          {
+            "path": "skills/code-simplification/SKILL.md",
+            "blob": "c4f794aa3fc63ea041989b30be7a3887c79c53ed",
+            "bytes": 13719,
+            "sha256": "e13b433345e6bf425c3625442ac1b3507b371c18d7ea3e3db822da7a7f742a29"
+          },
+          {
+            "path": "skills/code-simplification/LICENSE",
+            "blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+            "bytes": 1068,
+            "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7"
+          },
+          {
+            "path": "provenance/code-simplification/lineage.json",
+            "blob": "e181233338bbd4f19c5ccc6336da995963cf7e7d",
+            "bytes": 11064,
+            "sha256": "0899820784b80eee3bb0c65fce0aeb3525a3378f21c4eae36efe81feba49f89f"
+          }
+        ]
+      },
+      "native_public_binding": {
+        "skill_id": "e77d5c8a-8c67-4099-861a-5c62ea929f62",
+        "name": "code-simplification",
+        "previous_source_type": "local",
+        "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/build/evidence/addy-0614-complete-package-pilot-20261030/source/code-simplification",
+        "clone_url": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/code-simplification",
+        "branch": "main",
+        "revision": "002fec116d44dfee135afeaea7564eabfdfc25ef",
+        "content_changed": false,
+        "dry_run": false
+      },
+      "native_source_and_alias_result": {
+        "id": "e77d5c8a-8c67-4099-861a-5c62ea929f62",
+        "package_count": 272,
+        "selection_count": 591,
+        "all_identity_choices_preserved": true,
+        "literal_links": {
+          "/Users/yheng/.codex/skills/code-simplification": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/code-simplification",
+          "/Users/yheng/.cursor/skills/code-simplification": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/code-simplification",
+          "/Users/yheng/.gemini/skills/code-simplification": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/code-simplification",
+          "/Users/yheng/.copilot/skills/code-simplification": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/code-simplification",
+          "/Users/yheng/.hermes/skills/code-simplification": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/code-simplification",
+          "/Users/yheng/.config/opencode/skills/code-simplification": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/code-simplification"
+        },
+        "complete_paths_read": 7,
+        "files_per_path": 2,
+        "native_update": [
+          {
+            "skill_id": "e77d5c8a-8c67-4099-861a-5c62ea929f62",
+            "name": "code-simplification",
+            "source_type": "local",
+            "refreshed": true,
+            "error": null
+          }
+        ],
+        "warm_refresh": "not proved",
+        "source": "temporary local complete package until no-force public Git bind"
+      },
+      "library_publication": {
+        "commit": "5998a709dc9db442e91d3a15daf709daa1b51fc5",
+        "signature": "G",
+        "complete_remote_readback": [
+          {
+            "path": ".skills-manager/skills/e77d5c8a-8c67-4099-861a-5c62ea929f62.json",
+            "bytes": 374,
+            "sha256": "c1f0b7026c715f6bc24fdb795aa845a6bfbd4077a37c50105467088fb31fe1f4",
+            "git_blob": "aee9d2d3a2220e5693d1ec08a984fac8f883a0a9"
+          },
+          {
+            "path": "code-simplification/SKILL.md",
+            "bytes": 13719,
+            "sha256": "e13b433345e6bf425c3625442ac1b3507b371c18d7ea3e3db822da7a7f742a29",
+            "git_blob": "c4f794aa3fc63ea041989b30be7a3887c79c53ed"
+          },
+          {
+            "path": "code-simplification/LICENSE",
+            "bytes": 1068,
+            "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+            "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e"
+          },
+          {
+            "path": "deployment-targets.json",
+            "bytes": 691844,
+            "sha256": "eb0492c99b4b74b65c81d821cb88fd6edb83b150bbfa3c31b66c76670ed4231c",
+            "git_blob": "11cf6ee0bb9eeb485a2eb7c3bd33d803e8507631"
+          }
+        ]
+      },
+      "complete_original_Manager_entry_read": {
+        "bytes": 13719,
+        "sha256": "e13b433345e6bf425c3625442ac1b3507b371c18d7ea3e3db822da7a7f742a29",
+        "complete_public_capture": "captures/production-complete-native-show.json"
+      },
+      "scope": "Full source, LICENSE/modes, native same-ID update/no-force Git binding, 272 IDs/591 choices, seven full filesystem reads, original Manager full-entry read and isolated lifecycle/rollback. No warm Agent invocation, natural triggering or live old-source snapshot rollback is claimed.",
+      "post_public_bind_validation": {
+        "all14_complete_bodies_modes": true,
+        "six_literal_links": true,
+        "every_other_deployment_row_and_top_level_field_unchanged": true
+      }
+    },
+    "public_originals": {
+      "archive": "provenance/code-simplification/native-0614-complete-package-20261030.zip",
+      "bytes": 188728,
+      "sha256": "368985ca8d15c38a357126203ae9223cef6dbea3821f446c4b06d968b3972cfc",
+      "members": 53,
+      "full_member_readback": true,
+      "transport_wrapper_retention": "Successful base64 GitHub blob wrappers are redundant after complete immutable source002fec1/library5998a70 body custody and their recorded independent readback. Full native qualification results and compact publication results remain in this archive; only those temporary wrappers are released."
+    },
+    "progress_preimage": {
+      "commit": "002fec116d44dfee135afeaea7564eabfdfc25ef",
+      "markdown": {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "fragment": "Current checkpoint",
+        "bytes": 27435,
+        "sha256": "2f6629f6eb8c1ac92d915534a0912699b18b3bc629d44dea5451a6c6a52f1008"
+      },
+      "JSON": {
+        "path": "provenance/agents-installed-2026-09-30.json",
+        "pointer": "/next_actions/0",
+        "UTF8_SHA256": "c06a389c336e30b27d4dbdbdf129fc7ceda7ed0dbb8a848e8598073df0d526ad"
+      },
+      "preservation": "All complete predecessor bodies remain in signed Git. Only action0 and Current checkpoint change; actions1..7 and other Markdown sections remain unchanged."
+    },
+    "native_fetch_caller_recovery": {
+      "original_tool_session": 90367,
+      "failed_operation": "Native Git explicit-URL fetch inherited fetch.prune=true; it deleted origin/main and failed recreating it. Root owns this caller defect, not a Manager/vendor defect. Full original tool output remains in the conversation.",
+      "native_error": "error: cannot lock ref 'refs/remotes/origin/main': unable to resolve reference 'refs/remotes/origin/main'",
+      "observed_failed_state": "origin/HEAD remained a symbolic reference to the temporarily absent origin/main.",
+      "recovery": "Original Git fetch with --no-prune --no-prune-tags --no-tags and process-only fetch.prune=false. Global configuration, remote URL, user choices and history are unchanged.",
+      "accepted_refs": {
+        "HEAD": "5998a709dc9db442e91d3a15daf709daa1b51fc5",
+        "origin/main": "5998a709dc9db442e91d3a15daf709daa1b51fc5",
+        "origin/HEAD": "5998a709dc9db442e91d3a15daf709daa1b51fc5"
+      }
+    },
+    "cleanup": {
+      "state": "Prepared, not yet retired",
+      "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/addy-0614-complete-package-pilot-20261030",
+      "manifest_member": "captures/cleanup-preview.json",
+      "objects": 160,
+      "holder_check": "Original lsof exit1, empty stdout; no open holder observed",
+      "private_generated_stores": "Metadata-only cleanup; key values and database bodies are not read or hashed",
+      "release_condition": "After complete signed native archive remote readback; then verify every manifest-qualified object absent and original library/source preserved."
+    }
   }
 }
