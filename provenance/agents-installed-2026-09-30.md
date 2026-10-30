@@ -21,7 +21,8 @@ running-session effects and recovery remain separate claims.
   reference update/rollback/withdraw/refusal/restore passes; all public Git binds use no force.
   Source 3931669 and library d02b16e have signed full remote readback. Eleven other direct
   packages already have the complete latest publisher bytes; no mirror or reinstall is added
-  merely to unify labels. The stage is held only until complete archive custody.
+  merely to unify labels. All 216 archived evidence members have full remote custody;
+  the exact released stage is absent, with its parent, siblings and active caches preserved.
 
 - [Official code-simplification 0.6.14](code-simplification/lineage.json#native_20261030_official_0614_complete_package_qualification)
   is now complete in the original Manager: 13,719 entry bytes and the unchanged original
