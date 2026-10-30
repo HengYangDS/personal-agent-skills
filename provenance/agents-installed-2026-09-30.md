@@ -106,6 +106,13 @@ natural selection, running-session effects and recovery are separate claims.
   The six exact Root loose captures and their empty stage are now absent. Complete
   ZIP/member bytes and modes remain unchanged after signed remote readback; the
   existing receipt now records that completed release, not another deletion.
+  [The writer's Key Concepts public closeout now has independent acceptance](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_key_concepts_writer_public_closeout_20261030):
+  16 complete public members match their manifest, including all 12 fixed-Git source
+  files and LICENSE. All 43 file and 12 directory headers match; 43 loose member paths,
+  both released recovery/scratch roots and their old staging root are absent.
+  The archive remains mode 0600 with its original owner. Full export/private-preimage
+  bodies and outer archive digest remain writer-qualified; Root did not read or replay
+  those bodies. Earlier broader recovery remains retained. No generation is repeated.
   [Upstream PR 4937](https://github.com/repowise-dev/repowise/pull/4937) is open,
   non-draft and unmerged: twelve checks succeeded, while Integration tests was skipped.
   Local carry and stock-release acceptance remain distinct. Sixteen complete public
@@ -276,13 +283,12 @@ the last digest; the complete native frame grammar resolves it without a vendor 
 Retired Page IDs do not prove source removal. Full source/history/recovery duties remain
 with the sole native writer; the authorized handoff is queued, not a final reply.
 
-This changed batch closes the key_concepts source-conflict witness through complete
-native output/export and fixed sources, then narrows the remaining CJK input deficiency
-to existing implemented contracts. Only action 3, this checkpoint and its existing receipt
-change; their complete immediate predecessors remain in signed `6d06ad324352b425c01ddcb9ce0c94eea87356c4`.
-Full public outputs have native ZIP custody before exact own-stage release. No new model
-trial, foreground operation, source patch, framework or private-state inspection is added.
-All eight outcomes remain open; Humanizer is not uploaded and foreground remains deferred.
+This changed batch accepts Key Concepts public archive custody and the original writer's
+exact released-path absence. Only action 3, this checkpoint and its existing receipt
+change; their complete immediate predecessors remain in signed `53c329320099d8f16d9eab9ea8d36cae0c54b2d9`.
+No new scratch, model trial, source patch, controller, foreground operation or private-store
+inspection is added. The CJK writer has not supplied an observed terminal result.
+All eight outcomes remain open; Humanizer is not uploaded and foreground stays deferred.
 Review after about sixty active minutes and before closeout.
 
 ## Facts
