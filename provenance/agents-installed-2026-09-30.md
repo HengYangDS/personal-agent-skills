@@ -9,304 +9,63 @@ separate acceptance.
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
 at `/next_actions/0` through `/next_actions/7` owns their complete actions, dependencies,
-acceptance and preserved predecessors. Installation, source fidelity, useful work,
-natural selection, running-session effects and recovery are separate claims.
+acceptance and preserved predecessors. Source, useful work, natural selection,
+running-session effects and recovery remain separate claims.
 
 ### Facts and evidence
 
-- The [2026-10-29 source and selection reference](skill-stack-doctor/skills-reference-current-20261029.zip)
-  retains 272 IDs and 591 selections; [distribution checks](skill-stack-doctor/selected-primary-currency-20261029.zip)
-  qualify 89 maintained packages, not every primary publisher or running consumer.
-  Complete Hallmark and diagram-design updates are accepted; warm use remains open.
-  [Hallmark's latest official maintenance](hallmark/lineage.json#native_20261030_official_200_maintenance_same_ID)
-  changes three scripts and adds one original test, with no removals. All 183 files
-  match the publisher; seven complete filesystem-alias reads preserve the same ID,
-  272 packages and 591 choices. Original checks and isolated upgrade/rollback/restore
-  pass; native-library signature and five complete remote blobs are verified.
-  These are source and fixture results, not warm Agent invocation. Six targeted native
-  checks track configured refs; the whole-library check timed out without a result.
-  [Both OCR Skills now bind official stable 1.13.3](open-code-review/lineage.json#native_20261030_official_1133_source_only_same_ID)
-  through original same-ID, no-force operations. Their complete publisher bodies and
-  modes are unchanged; 28 complete alias reads preserve all 272 IDs and 591 choices.
-  Isolated source rollback and filesystem withdrawal/refusal/restoration pass their
-  exact boundaries. Three complete library changes have signed remote readback.
-  This corrects tagged acquisition bindings, not every warm consumer or natural trigger.
-  [Official Hindsight 0.8.3](hindsight-coding-agent/lineage.json#native_20261029_official_083_same_ID_source_update)
-  passes same-ID source, all 15 selected disk reads and fixture recovery. Its
-  [original Codex read and native metadata-tool use](hindsight-coding-agent/lineage.json#native_20261029_original_Codex_complete_read_and_metadata_tool_use)
-  do not prove other warm consumers, automatic retention, triggering or live withdrawal.
-- The [five retained imports](skill-stack-doctor/retained-import-official-sources-20261029.json)
-  have complete historical official Hermes sources, not proved local authorship.
-  [Native successor mapping](skill-stack-doctor/retained-import-official-sources-20261029.json#upstream_lifecycle_20261029)
-  still needs useful routing and recovery. Preserve both PDF-related import IDs and
-  the separate selected OpenAI PDF: same-name installation and whole reset/sync do
-  not qualify their coexistence. Session search does not replace all historical
-  Session Librarian mutation safeguards. Humanizer remains **not uploaded**: the
-  human deferred foreground use. Preserve its approved full ZIP and failed paths;
-  do not repeat AX, pixel-hit-test or browser attempts. Canvas remains separate,
-  and the Hermes Mermaid withdrawal remains intentional.
-- [RepoWise's next twelve transports](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261030_next12_original_Root_reader_and_quality_boundary)
-  retain their accepted full-body/source and scoped-recovery boundaries, not semantic acceptance.
-  [The CJK source-file annotation](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261030_CJK_file_annotation_installed_resolver_and_official_PR_Root_acceptance)
-  now passes the actual Root MCP entrance: its complete 2,146-byte source-backed note
-  and unchanged 687-byte template match original CLI/REST. Current C and installed
-  resolver bytes/hashes match the public writer records. Native UV/importer and
-  private-store preservation remain writer-qualified; Root did not read those stores.
-  The generated module still omits implemented segmentation; the file note does not
-  replace it. [Stored import adjacency now passes the original Root MCP](skill-stack-doctor/repowise-official059-archive-root-20261029.json#native_20261030_stored_adjacency_original_Root_MCP_and_public_custody):
-  Photon imports the standard-library signal node in one hop. Neither the false local
-  Signal import nor the previous three-hop adapter path remains. This is structural
-  import evidence, not runtime behavior or whole KG/metrics/semantic acceptance.
-  All 26 native archived originals match complete bytes, modes and owners; their loose
-  copies and six released clone files/two roots are independently absent. Preservation
-  of 18,713 Pages, 32,033 versions, five archives and 1,795 vector/state files, plus actual
-  eight-table/parser-stamp clone rollback, remain native-writer-qualified. Root did not
-  read or replay private stores. The sole writer completes remaining module prose.
-  [Three changed core modules now pass independent full reading](skill-stack-doctor/repowise-core3-native-root-20261030.json):
-  agent, gateway and tools prose plus their digest fields are complete through the current
-  original MCP and its advertised omission expansion. Three representative CLI/config/OSV
-  control flows match fixed-source functions; static diagrams are not recorded execution.
-  Seven public originals retain complete native archive custody, modes and owners.
-  [Current3 scoped recovery and public closeout now pass](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_writer_closeout_20261030):
-  all 18 native archived originals and paired metadata match full bytes, modes and owners;
-  17 released loose paths and two clone roots are absent. Producer and Root MCP expansion
-  are byte-equal. The original writer qualifies its 65-table/17,723-vector clone rollback
-  and unselected preservation; Root did not read private stores or replay recovery.
-  Remaining module prose, graph/vector fidelity and original warm/crash recovery stay open.
-  [Final consumer release](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_independent_consumer_release_20261030)
-  also verifies absence of the last 237,114-byte loose expansion and unchanged archive
-  and reader-closeout hashes; accepted core3 work is not replayed.
-  [Remaining72 generation ended](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_remaining72_terminal_observation_20261030)
-  with exit zero: 68 generated, two selected retired and two not produced. The exact
-  partition is checked. [All64 changed module native fields now match](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_remaining64_full_fields_and_source_controls_20261030):
-  64 complete bodies and 64 digests equal their originals through the current MCP and
-  native omission expansion. Three representative source controls qualify pruning, LSP
-  lifecycle and locale fallback; seven complete source files match fixed Git blobs.
-  [The completed remaining72 native recovery and current overview now have scoped acceptance](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_remaining72_public_closeout_and_current4_20261030).
-  Root verifies all 40 complete native archive members and exact loose/root absences;
-  the native writer qualifies 68 prior-body histories, 14 archives, unselected navigation
-  preservation and its 65-table/17,723-vector postwrite-clone recovery. Root did not
-  inspect private stores or replay that recovery. The current Root MCP overview equals
-  all 11,765 body bytes. Three current onboarding bodies/digests equal the original
-  native export and are completely read; direct Root MCP onboarding remains unproved.
-  [The key_concepts source conflict now has changed-input acceptance](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_source_coverage_correction_and_CJK_contract_20261030):
-  native version 16 states the default host multiplexer and explicit compatibility exceptions.
-  Root reads all 10,763 body bytes, verifies original native export equality and checks
-  all 12 complete source captures against fixed Git blobs. The native writer qualifies
-  preservation of 32,104 prior versions, 19 archives and 18,698 unselected Pages, plus
-  its actual 65-table/17,721-vector clone rollback. Root does not read private stores
-  or replay recovery. The direct Root MCP Page-ID target is outside its advertised
-  file/module/symbol scope and returns an inner error, not a successful body read.
-  The CJK module's complete prose still omits implemented segmentation. Its full fixed
-  9,634-byte C source supplies five exact implementation contracts, now handed to the
-  existing writer; queued delivery does not close that module.
-  [The native module input limit is now independently reviewed](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_CJK_module_input_limit_and_public_custody_20261030):
-  complete-file configuration rejects module keys, and the generator uses symbol
-  excerpts rather than the retained human note. Twelve complete public archive members
-  match their manifest; 21 loose paths and their staging root are absent. Store/history
-  preservation remains writer-qualified. [The native Page-router review is complete](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_Page_route_outcome_boundary_Root_acceptance_20261030):
-  all 13,808 installed source bytes equal their retained public archive member and the
-  six declarations match. Notes and regenerate accept no complete body/digest replacement.
-  This is limited to the inspected owner, not whole-product absence. CJK prose/digest
-  stays unaccepted; only a materially changed supported entrance reopens it. No annotation,
-  blind regeneration or old test is repeated.
-  Remaining semantic/source coverage,
-  deterministic/missing-source pages and whole graph/metrics/warm recovery stay open.
-  Complete native originals and all per-field/source bindings retain ZIP custody.
-  The six exact Root loose captures and their empty stage are now absent. Complete
-  ZIP/member bytes and modes remain unchanged after signed remote readback; the
-  existing receipt now records that completed release, not another deletion.
-  [The writer's Key Concepts public closeout now has independent acceptance](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_key_concepts_writer_public_closeout_20261030):
-  16 complete public members match their manifest, including all 12 fixed-Git source
-  files and LICENSE. All 43 file and 12 directory headers match; 43 loose member paths,
-  both released recovery/scratch roots and their old staging root are absent.
-  The archive remains mode 0600 with its original owner. Full export/private-preimage
-  bodies and outer archive digest remain writer-qualified; Root did not read or replay
-  those bodies. Earlier broader recovery remains retained. No generation is repeated.
-  [Upstream PR 4937](https://github.com/repowise-dev/repowise/pull/4937) is open,
-  non-draft and unmerged: twelve checks succeeded, while Integration tests was skipped.
-  Local carry and stock-release acceptance remain distinct. Sixteen complete public
-  originals and seventeen native metadata members have durable archive custody;
-  the native root-directory metadata validation failure is preserved, not concealed.
-  All approximately 94 model bodies plus one deterministic page, warm consumers,
-  older 6,227-row metadata and full graph/version/crash recovery remain required.
-  The human-approved [scope](capability-admission/native-approved-supply-20261027.json#native_20261029_Atuin_Pandoc_and_RepoWise_scope_Root_acceptance)
-  supersedes 85. Preserve native snapshots and active references; do not replay
-  accepted transports, annotation, resolver tests or scoped recovery/housekeeping.
-- [Earlier restored-body reading](skill-stack-doctor/repowise-current-root-full-reader-20261029.json),
-  [three separate Page-ID reads](skill-stack-doctor/repowise-onboarding-native-reader-20261029.json)
-  and [fourteen-Page/two-vector restoration](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#retired14_native_restoration_and_Root_reader_acceptance_20261029)
-  retain their exact accepted scopes. They do not establish current graph/document/vector
-  freshness or full crash/version recovery. [Semantica's two complete dated notes](skill-stack-doctor/semantica-two-notes-root-20261029.json)
-  and [stale-source refusal/locators](skill-stack-doctor/semantica-operational-locators-root-20261028.json)
-  are accepted, not the six MEMORY Repair2 or whole-chain recovery.
-- [ETHOS alpha.19 bindings](skill-stack-doctor/alpha19-binding-root-20261029.json)
-  qualify seven worktree hooks and CURRENT/ROLLBACK selectors; alpha.18 is retained
-  rollback supply. Prerelease bindings, historical CI, focused tests and writer-qualified
-  preservation do not prove full-source/Python 3.12/95-percent coverage, current exact-head
-  CI, applicable Windows-host follow-up or executed rollback/archive.
-  [Native source/Markdown repair](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json)
-  has scoped acceptance; its broader source/adopter obligations stay open.
-  [Native parser isolation](skill-stack-doctor/native-recovery-and-active-markdown-20261029.json#native_parser_isolation_independent_acceptance_20261030)
-  removes the 194-line monkey patch, dedicated runner and tests through original Tox.
-  Root checks all 18 current source bindings, reuses its 190 installed RECORD-hash checks
-  and verifies ten exact cleanup absences. Native focused, CLI, cache and rebuild gates
-  pass their scope. Full-source proof, CI/publication, stale-base admission and old
-  mixed-parser rollback stay open; alpha.20 needs its own risk/admission.
-- [Accepted native supply](capability-admission/native-approved-supply-20261027.json) now includes
-  [official Bitwarden 2026.10.2](capability-admission/native-approved-supply-20261027.json#native_20261030_Bitwarden2026102_original_bundle_and_stable_transition).
-  Homebrew install, signature and notarization pass. All 1,041 objects retain complete
-  publisher bytes, modes, UID and literal links; the original App artifact alone changes
-  group 20 to 80. Native restore matches all 898 predecessor objects. Complete custody
-  retains 121 public originals and 121 paired native metadata records, not a vault backup.
-  Source advisory pairs fall 37 to 21 and 27 to 24 with no new pair; binary coverage,
-  actual App/vault use and full runtime recovery remain unproved. Exact retirement
-  of 1,022 stage/cache objects passes after signed readback; native mount and old cask
-  are absent. Native `brew outdated` is empty within its own
-  scope, not all-host currency. Reuse accepted Dev Containers, Mise/LibreOffice and
-  other supply without replay. [Pandoc's earlier YAML admission](skill-stack-doctor/pandoc-haskell-security-root-20261029.json#native_20261030_exact_YAML_exponent_boundary)
-  retains its accepted scope without replay. [Actual native RTS and LaTeX admission](skill-stack-doctor/pandoc-haskell-security-root-20261029.json#native_20261030_actual_RTS_symbols_and_LaTeX_Double_entrance)
-  now verifies GHC 9.14.1/rts_thr, original heap/stack options and complete symbol output.
-  The generic readFloat code is linked; that does not prove its runtime callers.
-  Exact official 3.13 source has no literal readFloat in 366 Haskell files. The inspected
-  LaTeX decimal branch uses Read Double: `1.5e3` becomes `1500`, while `1e999999999`
-  retains its text in 0.02 seconds without numeric evaluation. Native `--verbose`
-  reports INFO, not WARNING; the incorrect first warning expectation remains failed
-  and preserved. The observed maximum resident set is 42,385,408 bytes, not a general
-  OS memory bound. This qualifies those cases only, not all reader/evaluator branches.
-  Complete publisher/source/native originals remain retained; extracted modes apply
-  native 0022 umask, while original publisher modes stay intact in the original archive.
-  Retain unchanged official Pandoc: no rebuild, patch, extra dependency or global setting.
-  Indirect/static calls, Cabal absence, full runtime closure and unpublished linker
-  response files remain unproved.
-  Magpie's original Stable feed remains 0.1.1327; no materially changed
-  migration-free Library entrance is established, so its accepted failed paths are
-  not replayed. ToolHive and Toolport are
-  retired; preserve OrbStack, held old kegs and all named recovery.
+- [Official code-simplification 0.6.14](code-simplification/lineage.json#native_20261030_official_0614_complete_package_qualification)
+  is now complete in the original Manager: 13,719 entry bytes and the unchanged original
+  MIT notice. Same-ID update and no-force Git binding preserve all 272 IDs, 591 choices,
+  six literal Agent links and seven complete file reads. The original Manager returns
+  the full entry. Isolated upgrade, rollback, withdrawal/refusal and restoration pass.
+  Source and library have signed complete remote readback. The released fixture and
+  temporary carriers are absent; originals and recovery remain in signed Git. This one packaging-only
+  distribution is necessary because the direct subtree omits LICENSE; publisher
+  instructions are not modified. It is not general warm-session or trigger acceptance.
+- All earlier Hallmark/OCR/Hindsight source qualification, retained-import mapping,
+  RepoWise complete reads and public/scoped recovery, ETHOS parser isolation, Semantica
+  locators and native supply results remain in the complete predecessor and their
+  original linked receipts. Accepted unchanged work is not replayed.
+- Humanizer remains **not uploaded**. The human defers foreground use: no further upload,
+  AX, browser or pixel attempt. Preserve its approved full ZIP and failed originals.
+  Canvas remains separate; the Hermes Mermaid withdrawal remains intentional.
 
 ### Unproved scope and next actions
 
-1. **Sources and five consumers — Root/Fleet; action 0:** finish official/import currency,
-   useful native successors, changed Cua/Hallmark and diagram-design use, and the remaining
-   five-consumer/recovery duties. Resume Humanizer only on a materially changed supported
-   quiet route or direct exact foreground authorization. Preserve complete sources,
-   IDs, choices, notices and stricter/manual/disabled policy; keep Canvas/Mermaid admission separate.
-2. **Useful work — Fleet/Root; action 1:** qualify source-faithful tasks and effective
-   permitted selection in the original logical conversations, including the original
-   Codex audit and changed Cua/Hallmark work. Reuse restored bodies and snapshots;
-   LOCA-25 remains sample-only and accepted tasks are not replayed.
-3. **Actual consumer lifecycle — Fleet/Root; action 2:** reconcile native references,
-   exports and policies, then qualify complete changed reads, withdrawal/refusal/restoration
-   and original-session/window/crash recovery. Reuse accepted Manager detail/toolbar and
-   Duo cold-loader checks; Cua failed detail and off-Space Duo controls require a materially
-   changed supported entrance, not another unchanged GUI or shortcut attempt.
-4. **MCP — existing native owners; action 3:** advance deterministic `active_landscape`,
-   missing-source/free-template and the remaining source/graph/consumer/recovery duties.
-   The native Page-router review is complete, not another pending prerequisite. Reuse the accepted stored
-   import adjacency, CJK file note, next12 transports, three changed core-body/digest reads
-   and current3 scoped recovery/public closeout rather than repeating them. The sole writer
-   reuses the accepted remaining72 generation and writer-qualified scoped preservation,
-   then closes deterministic/missing-source, CJK-module and free-template duties.
-   Reuse accepted key_concepts version 16 and its scoped native recovery. The
-   CJK module remains unaccepted against its five source-bound contracts. Reopen it only
-   when a materially changed supported complete-source or body/digest entrance qualifies;
-   do not repeat the unchanged configuration, notes or regeneration paths.
-   Root reuses accepted64 native fields, three source controls, current overview equality,
-   three complete composed onboarding reads and exact public archive/cleanup acceptance.
-   Other semantic coverage, direct Root onboarding and full graph/consumer duties stay open.
-   Continue the approved current-source/graph/document/vector refresh in bounded
-   original-owner operations; independently qualify changed results and public custody.
-   Keep all approved bodies, connected useful lifecycle, consent/annotations, unified
-   GUI/catalog and full version/crash/tombstone/unselected-data recovery required.
-   Reuse accepted reads and native recovery; retain failures, snapshots and active refs.
-5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** reuse accepted native
-   parser isolation; resolve `candidate_base_stale` and retained tool-carrier/verifier
-   admission, then finish source retirement and fresh candidate/base admission. Qualify
-   full source, Python 3.12, coverage, exact-head CI and actual rollback/archive separately;
-   preserve locks and failed evidence without repeat activation or historical CI.
-6. **MEMORY — its original owner; action 5:** finish all six Repair2, original browser/citations,
-   whole-chain identity/budget and each official replacement/recovery gate. Positive
-   source mapping, finite reads and stale-source withdrawals do not complete these duties.
-7. **Stable supply — original installation owners; action 6:** close Pandoc's remaining runtime/linker
-   and Magpie's supported preservation boundary, then remaining service, warm/guest,
-   callback, version and rollback duties. Retire only released exact kegs; preserve
-   current advisory decisions, Python 3.12/project constraints, models and credentials.
-8. **Housekeeping — every changed owner; action 7:** publish qualified changes with full
-   signed remote byte/mode readback and terminal owned-handle cleanup. Retire only exact
-   released residue after full original/recovery custody; preserve foreign work,
-   protected sessions and active or unknown state.
+1. **Sources and five consumers — Root/Fleet; action 0:** resolve remaining 24 Addy
+   bindings against official 0.6.14, including shared references at their actual owner;
+   then finish official/import currency and changed-source original-consumer acceptance.
+   Preserve complete sources, notices, IDs, choices and stricter/manual/disabled policies.
+2. **Useful work — Fleet/Root; action 1:** complete source-faithful tasks and effective
+   permitted selection in the original logical conversations; closed model budgets stay closed.
+3. **Consumer lifecycle — Fleet/Root; action 2:** finish changed complete reads, native
+   reference/export/policy reconciliation, withdrawal/refusal/restoration and warm/window/crash
+   recovery. Reopen failed GUI paths only on a materially changed supported entrance.
+4. **MCP — existing native owners; action 3:** complete deterministic/missing-source/free-template
+   work and remaining semantic/source/graph/vector, consent, GUI/catalog and full recovery.
+   Preserve approximately 94 model bodies plus one deterministic page and earlier metadata.
+   CJK prose/digest is unaccepted; the completed Page-router review is not another prerequisite.
+5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** resolve stale-base/tool-carrier
+   admission, then finish full source, Python 3.12, coverage, exact-head CI and rollback/archive.
+6. **MEMORY — its original owner; action 5:** complete all six Repair2, original browser/citations,
+   whole-chain identity/budget and each official replacement/recovery gate.
+7. **Stable supply — original installation owners; action 6:** finish remaining Pandoc/runtime/linker,
+   Magpie preservation and service/warm/guest/callback/version/rollback duties.
+8. **Housekeeping — each changed owner; action 7:** complete signed full remote readback and exact
+   released-residue cleanup after custody; preserve protected sessions, foreign work and recovery.
 
 ### Complete predecessor and retrospective
 
-The [complete 408-line predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/b889441a40f720f47a991f78f1362a868e41f82b/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-retains every removed paragraph, acceptance limit, commitment and failure: 37,180 UTF-8
-bytes; SHA-256 `466e9237d692c54bdb71b633671ce4dca3d24cb17fba50484ba13653e71c3d1b`.
-The [eight full actions at that same immutable commit](https://github.com/HengYangDS/personal-agent-skills/blob/b889441a40f720f47a991f78f1362a868e41f82b/provenance/agents-installed-2026-09-30.json)
-remain at `/next_actions`; that compaction left JSON byte-identical. The earlier batch changed
-only actions 0 and 6. Their complete immediate predecessors remain at those same pointers
-in [signed commit 1848287](https://github.com/HengYangDS/personal-agent-skills/blob/1848287766eebb15809f0585e82426edb03ddc2a/provenance/agents-installed-2026-09-30.json).
-Earlier source maintenance and independent RepoWise acceptance keep their complete
-predecessors at signed commits caf2ad0 and fbedfba. This native Pandoc batch changes
-only action 6 and the checkpoint; their complete immediate preimages remain in
-[signed commit 9076981](https://github.com/HengYangDS/personal-agent-skills/blob/9076981102def373833855f9403f3ac046efd1ff/provenance/agents-installed-2026-09-30.json).
-The current three-core-body readback changes only action 3 and this checkpoint;
-complete immediate preimages remain in [signed commit f05ef77](https://github.com/HengYangDS/personal-agent-skills/blob/f05ef77078aa7a51b09dbb4b52ca4390ec8b432f/provenance/agents-installed-2026-09-30.json)
-and its matching Markdown. The new receipt binds both full preimages by digest.
-The subsequent current3 scoped recovery/public closeout changes only action 3, this
-checkpoint and its existing receipt. Their complete immediate preimages remain in
-[signed commit 6c0c00e](https://github.com/HengYangDS/personal-agent-skills/blob/6c0c00ea38e45c349044edf1bf910be8e0821f7c/provenance/agents-installed-2026-09-30.json).
-Git retains full originals, not only digests. Prefix, following sections and three
-subheading identities are unchanged. Publisher Skills, native stores, Manager/library,
-failures and recovery are not cleanup targets.
-
-Prior OCR and CJK note/readback/publication/housekeeping are closed within their
-accepted scopes and are not replayed. This batch instead grounds a real Pandoc
-runtime question in the installed RTS, complete symbols and exact publisher source,
-then qualifies the original LaTeX decimal entrance with a control and large exponent.
-The caller's warning assumption failed; source-native INFO classification and one
-changed-verbosity case resolve it without rewriting the predecessor or vendor.
-Native tar mode masking and the unavailable Context7 route retain their exact
-qualifications and failures. Full public source and native originals have custody;
-exact own stage retirement follows signed remote acceptance. No new framework,
-wrapper, installation, global policy, credential or user-session operation is added.
-This changed batch completes independent core3 body/digest reading and three source-bound
-control-flow witnesses without another model generation or unchanged native rollback.
-The previous large-response lookup showed that native omission expansion is framed text,
-not a JSON envelope. Read the advertised framing; do not misclassify a caller decoder
-error as a product outage. Preserve its original owner failure and current recovery.
-The new native archive closes declared public custody and exact loose/root absences;
-its stored source/clone recovery assertions remain native-writer-qualified. A retired
-loose-file lookup failed with ENOENT and was resolved through the observed complete archive,
-not another retry or generation. Root releases its fully consumed loose expansion to the
-original owner and reuses prior accepted reads. Only Root's exact public temporary copies
-are released after signed readback; Hermes retains global progress and private recovery.
-This batch independently accepts native parser isolation and final core3 release.
-The remaining72 writer has a terminal result, not complete semantic acceptance. Only
-actions 3 and 4 and this checkpoint change; complete immediate predecessors remain
-in [signed commit 2f5f5ca](https://github.com/HengYangDS/personal-agent-skills/blob/2f5f5ca88a1f3ed87a198fe442cf2b2ea29b01b4/provenance/agents-installed-2026-09-30.json)
-and its matching Markdown. Native source owners retain unfinished proof, original
-recovery and full public custody. No source test, model generation or failed GUI route
-is replayed. All eight outcomes remain open. Humanizer foreground stays directly deferred.
-The new64 native-field/source-control acceptance changes only action3, this checkpoint
-and its existing receipt; complete immediate predecessors remain in signed7bc926e.
-The current native64 summary is capped to19 targets, while its original expansion
-returns all128 document fields. A caller initially included dropped-target metadata in
-the last digest; the complete native frame grammar resolves it without a vendor change.
-Retired Page IDs do not prove source removal. Full source/history/recovery duties remain
-with the sole native writer; the authorized handoff is queued, not a final reply.
-
-This batch independently closes the scoped native Page-router outcome review and removes
-the stale review/full-source-input prerequisite from action 3. It does not repair CJK prose
-or digest. Only action 3, this checkpoint and its existing receipt change; complete
-immediate preimages remain in signed `24866f8814fa2b31bbce9510be7ced9cb301ab7b`.
-The first route assertion omitted the shared router prefix; deriving that prefix from
-the original AST corrects the caller without a vendor change. Do not re-open unchanged
-configuration, note or regeneration attempts. The existing writer advances independent
-deterministic/missing-source work. Domain Modeling and Show Me native checks are up to date
-for configured refs; other bounded update checks returned no qualifying result, so no
-package upgrade or all-library currency is claimed. All owned checks are terminal.
-No model trial, source patch, controller, foreground operation or private-store read is added.
-All eight outcomes remain open; Humanizer is not uploaded and foreground stays deferred.
+The [complete predecessor at signed 002fec1](https://github.com/HengYangDS/personal-agent-skills/blob/002fec116d44dfee135afeaea7564eabfdfc25ef/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+retains every removed fact, limit, failure, commitment and earlier predecessor link.
+The [matching complete actions](https://github.com/HengYangDS/personal-agent-skills/blob/002fec116d44dfee135afeaea7564eabfdfc25ef/provenance/agents-installed-2026-09-30.json)
+remain at `/next_actions`. Their exact preimage bindings are in the package's existing lineage.
+Only action 0 and this checkpoint change; the other seven actions and surrounding sections
+are unchanged. No new controller, ledger, vendor patch, scheduler, model trial or foreground
+operation is added. This batch delivers a real complete-source upgrade instead of another
+unchanged inventory. Preserve the official source, required native originals and old-source
+recovery; retire only the released fixture and temporary carriers after complete custody.
 Review after about sixty active minutes and before closeout.
 
 ## Facts

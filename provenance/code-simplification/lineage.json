@@ -324,13 +324,21 @@
       }
     },
     "cleanup": {
-      "state": "Prepared, not yet retired",
-      "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/addy-0614-complete-package-pilot-20261030",
+      "state": "Complete exact retirement",
+      "at_utc": "2026-10-30T08:33:42.257159+00:00",
+      "archive_custody_commit": "efc0fd4d82a2fe23fefc315453f658e1d56905f6",
+      "archive_complete_remote_readback": true,
+      "archive_sha256": "368985ca8d15c38a357126203ae9223cef6dbea3821f446c4b06d968b3972cfc",
       "manifest_member": "captures/cleanup-preview.json",
-      "objects": 160,
-      "holder_check": "Original lsof exit1, empty stdout; no open holder observed",
-      "private_generated_stores": "Metadata-only cleanup; key values and database bodies are not read or hashed",
-      "release_condition": "After complete signed native archive remote readback; then verify every manifest-qualified object absent and original library/source preserved."
+      "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/addy-0614-complete-package-pilot-20261030",
+      "removed_regular_files": 120,
+      "removed_directories_including_root": 42,
+      "every_exact_path_absent": true,
+      "parent_inode_and_siblings_preserved": true,
+      "fixture_ID_native_lookup_refused_before_retirement": true,
+      "private_generated_stores": "Metadata-qualified only; no key/database body or secret hash was read, exported or copied.",
+      "live_source_LIBRARY_ID_choices_and_original_public_archive_preserved": true,
+      "active_real_HOME_native_caches": "Preserved; they are not this released fixture."
     }
   }
 }
