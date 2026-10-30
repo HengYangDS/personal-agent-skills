@@ -85,6 +85,9 @@ natural selection, running-session effects and recovery are separate claims.
   Fourteen new archive rows, unselected metadata, other semantic/source coverage and
   current overview/onboarding equality still require their original-owner acceptance.
   Complete native originals and all per-field/source bindings retain ZIP custody.
+  The six exact Root loose captures and their empty stage are now absent. Complete
+  ZIP/member bytes and modes remain unchanged after signed remote readback; the
+  existing receipt now records that completed release, not another deletion.
   [Upstream PR 4937](https://github.com/repowise-dev/repowise/pull/4937) is open,
   non-draft and unmerged: twelve checks succeeded, while Integration tests was skipped.
   Local carry and stock-release acceptance remain distinct. Sixteen complete public

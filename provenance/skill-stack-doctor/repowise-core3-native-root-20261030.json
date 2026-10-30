@@ -485,7 +485,16 @@
       "exact_owned_stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/repowise-remaining68-native-root-20261030",
       "members": 6,
       "release_condition": "Six complete public originals have verified native archive custody; after signed remote source/archive readback and original no-holder check, release only exact hash/mode-qualified loose own copies and the empty stage",
-      "stage_released": false
+      "stage_released": true,
+      "release_verification": {
+        "record_preimage_commit": "68cf2b10bbece8c4a87e8a6971f1739caccadf71",
+        "record_preimage_SHA256": "578951fbc38a0b7258bb5f6714a948633d71a26b272d42dbdcdcf58e92f3f0ff",
+        "exact_stage_absent_lstat": true,
+        "archive_and_all_six_complete_member_bytes_modes_unchanged": true,
+        "signed_source_and_archive_remote_readback_commit": "68cf2b10bbece8c4a87e8a6971f1739caccadf71",
+        "remote_revalidated_by_native_fetch_and_complete_blob_comparison": true,
+        "scope": "Records the completed six-file unlink and empty-stage removal; no further deletion, original-owner recovery, private-store inspection or whole-goal acceptance"
+      }
     },
     "all_eight_outcomes_open": true,
     "whole_goal_complete": false
