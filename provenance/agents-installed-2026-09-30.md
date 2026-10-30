@@ -82,8 +82,18 @@ natural selection, running-session effects and recovery are separate claims.
   64 complete bodies and 64 digests equal their originals through the current MCP and
   native omission expansion. Three representative source controls qualify pruning, LSP
   lifecycle and locale fallback; seven complete source files match fixed Git blobs.
-  Fourteen new archive rows, unselected metadata, other semantic/source coverage and
-  current overview/onboarding equality still require their original-owner acceptance.
+  [The completed remaining72 native recovery and current overview now have scoped acceptance](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_remaining72_public_closeout_and_current4_20261030).
+  Root verifies all 40 complete native archive members and exact loose/root absences;
+  the native writer qualifies 68 prior-body histories, 14 archives, unselected navigation
+  preservation and its 65-table/17,723-vector postwrite-clone recovery. Root did not
+  inspect private stores or replay that recovery. The current Root MCP overview equals
+  all 11,765 body bytes. Three current onboarding bodies/digests equal the original
+  native export and are completely read; direct Root MCP onboarding remains unproved.
+  Semantic review identifies an unqualified per-profile gateway claim in key_concepts:
+  old profiles documentation conflicts with the current default host multiplexer and
+  explicit exceptions. The original writer receives that exact source-bound finding;
+  queued delivery is not a completed correction. Remaining semantic/source coverage,
+  deterministic/missing-source pages and whole graph/metrics/warm recovery stay open.
   Complete native originals and all per-field/source bindings retain ZIP custody.
   The six exact Root loose captures and their empty stage are now absent. Complete
   ZIP/member bytes and modes remain unchanged after signed remote readback; the
@@ -169,11 +179,13 @@ natural selection, running-session effects and recovery are separate claims.
    the sole native writer's supported full-source input. Reuse the accepted stored
    import adjacency, CJK file note, next12 transports, three changed core-body/digest reads
    and current3 scoped recovery/public closeout rather than repeating them. The sole writer
-   qualifies the completed remaining72 batch, fourteen new archive rows and unselected
-   metadata changes, then closes deterministic/missing-source and CJK-module duties.
-   Root reuses accepted64 native body/digest fields and three source controls, then
-   qualifies other semantic coverage and original overview/onboarding equality. Full
-   graph, semantic and consumer duties stay open.
+   reuses the accepted remaining72 generation and writer-qualified scoped preservation,
+   then closes deterministic/missing-source, CJK-module and free-template duties.
+   Reconcile key_concepts with current default gateway ownership and explicit exceptions
+   through its original complete-source input, without a vendor edit or blind regeneration.
+   Root reuses accepted64 native fields, three source controls, current overview equality,
+   three complete composed onboarding reads and exact public archive/cleanup acceptance.
+   Other semantic coverage, direct Root onboarding and full graph/consumer duties stay open.
    Continue the approved current-source/graph/document/vector refresh in bounded
    original-owner operations; independently qualify changed results and public custody.
    Keep all approved bodies, connected useful lifecycle, consent/annotations, unified
