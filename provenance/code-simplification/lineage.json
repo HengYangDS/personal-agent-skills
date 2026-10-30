@@ -128,5 +128,58 @@
     },
     "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree; ID, tags and deployments unchanged.",
     "supersedes": "distribution_source (this repository's mirror), removed in 8c8543d. Earlier publisher and notice facts remain history."
+  },
+  "native_20261030_official_0614_complete_package_qualification": {
+    "at_utc": "2026-10-30T08:18:32.684230+00:00",
+    "publisher": {
+      "repository": "https://github.com/addyosmani/agent-skills",
+      "stable": "0.6.14",
+      "commit": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
+      "subpath": "skills/code-simplification",
+      "entry_git_blob": "c4f794aa3fc63ea041989b30be7a3887c79c53ed",
+      "license_git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e"
+    },
+    "decision": "One packaging-only complete distribution is necessary because the original Manager replaces the chosen subtree and has no parent-license inclusion option. No publisher procedure is changed; no blanket mirror or vendor patch is introduced. Retire this distribution after a supported original supplier can preserve the complete notice through direct updates.",
+    "candidate_files": {
+      "LICENSE": {
+        "bytes": 1068,
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "mode": 420
+      },
+      "SKILL.md": {
+        "bytes": 13719,
+        "sha256": "e13b433345e6bf425c3625442ac1b3507b371c18d7ea3e3db822da7a7f742a29",
+        "mode": 420
+      }
+    },
+    "change": "Only the official description expands matching to inline working code. The complete procedure body and MIT license are unchanged; no new task benefit or natural triggering is proved.",
+    "qualification": {
+      "id": "36b80d6e-095b-4c4f-a1bf-cc8a4e991874",
+      "same_id_rebind": true,
+      "full_upgrade_license_modes": true,
+      "alias_withdraw_refusal_restore": true,
+      "rollback_and_reupgrade": true,
+      "scope": "Original Manager plus filesystem alias, not live Agent invocation or warm-session refresh"
+    },
+    "production_before": {
+      "library_head": "1b18f87795c6562c6905328d871811cf28f2d604",
+      "source_metadata_path": ".skills-manager/skills/e77d5c8a-8c67-4099-861a-5c62ea929f62.json",
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/addyosmani/agent-skills.git",
+        "subpath": "skills/code-simplification",
+        "branch": "0.6.13"
+      },
+      "id": "e77d5c8a-8c67-4099-861a-5c62ea929f62",
+      "selected_agents": [
+        "codex",
+        "cursor",
+        "gemini_cli",
+        "github_copilot",
+        "hermes",
+        "opencode"
+      ]
+    },
+    "promotion": "Not yet applied. Requires signed complete source publication, original same-ID baseline import/update and no-force source binding, preserved all IDs/choices and full aliases. Warm consumers and original-source snapshot rollback remain separately unproved."
   }
 }
