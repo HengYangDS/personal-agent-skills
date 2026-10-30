@@ -104,9 +104,12 @@ natural selection, running-session effects and recovery are separate claims.
   complete-file configuration rejects module keys, and the generator uses symbol
   excerpts rather than the retained human note. Twelve complete public archive members
   match their manifest; 21 loose paths and their staging root are absent. Store/history
-  preservation remains writer-qualified. The existing writer is reviewing only already
-  qualified native body-edit/import capabilities; no new write is admitted. CJK prose
-  and digest remain unaccepted. No annotation, blind regeneration or old test is repeated.
+  preservation remains writer-qualified. [The native Page-router review is complete](skill-stack-doctor/repowise-core3-native-root-20261030.json#native_Page_route_outcome_boundary_Root_acceptance_20261030):
+  all 13,808 installed source bytes equal their retained public archive member and the
+  six declarations match. Notes and regenerate accept no complete body/digest replacement.
+  This is limited to the inspected owner, not whole-product absence. CJK prose/digest
+  stays unaccepted; only a materially changed supported entrance reopens it. No annotation,
+  blind regeneration or old test is repeated.
   Remaining semantic/source coverage,
   deterministic/missing-source pages and whole graph/metrics/warm recovery stay open.
   Complete native originals and all per-field/source bindings retain ZIP custody.
@@ -197,15 +200,17 @@ natural selection, running-session effects and recovery are separate claims.
    and original-session/window/crash recovery. Reuse accepted Manager detail/toolbar and
    Duo cold-loader checks; Cua failed detail and off-Space Duo controls require a materially
    changed supported entrance, not another unchanged GUI or shortcut attempt.
-4. **MCP — existing native owners; action 3:** complete remaining module prose through
-   the sole native writer's supported full-source input. Reuse the accepted stored
+4. **MCP — existing native owners; action 3:** advance deterministic `active_landscape`,
+   missing-source/free-template and the remaining source/graph/consumer/recovery duties.
+   The native Page-router review is complete, not another pending prerequisite. Reuse the accepted stored
    import adjacency, CJK file note, next12 transports, three changed core-body/digest reads
    and current3 scoped recovery/public closeout rather than repeating them. The sole writer
    reuses the accepted remaining72 generation and writer-qualified scoped preservation,
    then closes deterministic/missing-source, CJK-module and free-template duties.
-   Reuse accepted key_concepts version 16 and its scoped native recovery. Close the
-   CJK module against the five source-bound contracts through original full-source input,
-   without a vendor edit, parser surgery, repeated annotation or blind regeneration.
+   Reuse accepted key_concepts version 16 and its scoped native recovery. The
+   CJK module remains unaccepted against its five source-bound contracts. Reopen it only
+   when a materially changed supported complete-source or body/digest entrance qualifies;
+   do not repeat the unchanged configuration, notes or regeneration paths.
    Root reuses accepted64 native fields, three source controls, current overview equality,
    three complete composed onboarding reads and exact public archive/cleanup acceptance.
    Other semantic coverage, direct Root onboarding and full graph/consumer duties stay open.
@@ -290,11 +295,16 @@ the last digest; the complete native frame grammar resolves it without a vendor 
 Retired Page IDs do not prove source removal. Full source/history/recovery duties remain
 with the sole native writer; the authorized handoff is queued, not a final reply.
 
-This changed batch qualifies the native CJK module input limit and public custody after
-the signed Key Concepts closeout. Only action 3, this checkpoint and its existing receipt
-change; their complete immediate predecessors remain in signed `6a7457a4d87f7e13a803786cd0a91dd96a44fdec`.
-The required module prose/digest remains unaccepted. Its next step is a bounded review of
-already-qualified native body-edit/import, not another unsupported configuration attempt.
+This batch independently closes the scoped native Page-router outcome review and removes
+the stale review/full-source-input prerequisite from action 3. It does not repair CJK prose
+or digest. Only action 3, this checkpoint and its existing receipt change; complete
+immediate preimages remain in signed `24866f8814fa2b31bbce9510be7ced9cb301ab7b`.
+The first route assertion omitted the shared router prefix; deriving that prefix from
+the original AST corrects the caller without a vendor change. Do not re-open unchanged
+configuration, note or regeneration attempts. The existing writer advances independent
+deterministic/missing-source work. Domain Modeling and Show Me native checks are up to date
+for configured refs; other bounded update checks returned no qualifying result, so no
+package upgrade or all-library currency is claimed. All owned checks are terminal.
 No model trial, source patch, controller, foreground operation or private-store read is added.
 All eight outcomes remain open; Humanizer is not uploaded and foreground stays deferred.
 Review after about sixty active minutes and before closeout.
