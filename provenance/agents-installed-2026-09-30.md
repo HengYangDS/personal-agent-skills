@@ -14,6 +14,20 @@ running-session effects and recovery remain separate claims.
 
 ### Facts and evidence
 
+- [Agent Reach 1.6.1 complete native upgrade](native-stable-supply-20261006.json#/native_20261101_AgentReach161_complete_native_acceptance)
+  supplies the original program, generated bilingual Skill, three references and MIT notice.
+  Original UV upgrade and rollback pass with only the selected version changed; fifteen
+  other versions, constraints, Python and native entrypoints remain preserved. The original
+  Manager update keeps the same ID and seven choices; all 42 file reads and the complete
+  8,097-byte native Manager body match. Actual GitHub read returns full repository text.
+  Signed source and library publication are verified. Complete public evidence stays in the
+  bound ignored artifact archive, not another bulk Git capture. Warm-session use and
+  withdrawal/refusal/restoration remain unproved. The active wheel is not disposable.
+- [Manager and bridge 1.43.2](native-stable-supply-20261006.json#/native_20261101_Manager1432_bridge_and_complete_source_acceptance)
+  now match the original App payload. Complete manage-skills instructions remain byte-identical
+  while their official source binding advances to v1.43.2. All 272 IDs and 591 choices agree.
+  Keep the background native App; neither bridge equality nor static reads prove general GUI use.
+
 - [Eight complete official Addy 0.6.15 updates](native-stable-supply-20261006.json#/native_20261101_official_addy0615_complete_supply)
   and two shared originals are applied through their original owners. All 25 Addy packages
   match complete publisher bytes, notices and modes; seventeen unchanged packages stay untouched.
@@ -105,16 +119,16 @@ running-session effects and recovery remain separate claims.
 
 ### Complete predecessor and retrospective
 
-The complete immediate predecessor is signed `3b6823f9543a72175a1d12de171b2de99b85c67b`; its unchanged complete
-receipts, actions 3/6 and checkpoint preserve every earlier obligation. This increment closes
-only Phoenix's public delivery prerequisite and binds the already-enforced current Root MCP
-exposure. No runtime, configuration, vendor source, model, credential or user session changes.
-The native npm global updater has no asserted pin; a policy note is not a hard upgrade block.
-Use the existing source-owned retained-peer gate before deliberate official replacement.
-Complete public originals, failed tests and private recovery remain with their existing owners.
-The failed bulk-check scratch has complete compact custody before exact cleanup; do not retry
-that unchanged bulk operation. All eight outcomes remain open. At the next safe boundary and
-before closeout, advance materially changed operations rather than replay accepted tests.
+The complete immediate predecessor is signed `a55c1784f216a8e03040cd0785557d768ca1e468`; its full checkpoint,
+actions and receipts preserve every inherited obligation. This increment closes the complete
+Agent Reach 1.6.1 source/native upgrade and Manager 1.43.2 bridge binding, not all eight outcomes.
+The original native signer must be used; a per-command override failed before commit creation
+and was removed without changing credentials or signing configuration. Native installer
+metadata regeneration is qualified separately from publisher-file integrity. Original public
+evidence has full archive custody before exact scratch cleanup; its active wheel/archive and
+foreign supplier inputs remain retained. Reuse accepted context-mode regressions; deliberate
+new stable promotion still requires retained-peer qualification. A policy note is not a
+host-wide npm pin. Continue materially changed owner actions rather than repeat accepted tests.
 
 ## Facts
 

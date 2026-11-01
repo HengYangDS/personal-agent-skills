@@ -1,46 +1,46 @@
 {
   "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
   "package": "agent-reach",
-  "observed_at_utc": "2026-10-25T11:13:47.042954+00:00",
+  "observed_at_utc": "2026-11-01T15:10:25.048678+00:00",
   "source_class": "Complete official generated distribution, installed through original same-ID Manager update; not local invention or a vendor patch",
   "publisher": {
     "repository": "Panniantong/Agent-Reach",
-    "release_tag": "v1.6.0",
-    "commit": "beabda7486e9a666360b18cdb5c0e759c2c4d20f",
+    "release_tag": "v1.6.1",
+    "commit": "7a38047acf26a729cbb27851e3cb81639da86b29",
     "package_path": "agent_reach/skill",
     "license": "MIT",
     "root_license_path": "LICENSE",
     "root_license_sha256": "e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402",
-    "generation": "Original installed1.6.0 agent_reach.runtime.manage.render_skill(zh/en), independently matching preserved official candidate; original three references and root LICENSE unchanged",
+    "generation": "Original1.6.1 render_skill(zh/en), complete original three references and unchanged root MIT notice; no source edits",
     "complete_manifest": {
       "LICENSE": {
-        "bytes": 1067,
         "sha256": "e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402",
+        "bytes": 1067,
         "mode": "0o644"
       },
       "SKILL.md": {
+        "sha256": "d1943494db08dd83b6eb6b06c0f3ecbc976222426d0562be8503ecd27d807910",
         "bytes": 8097,
-        "sha256": "60d0dffaa5355836f109959c227ba6c187075dee7fe6c65beb1fd3d18354bc67",
         "mode": "0o644"
       },
       "SKILL_en.md": {
+        "sha256": "a09da70af7de961b81d08ee74ceb112c5e71d9755f8b2c334c5c8cbf64f46298",
         "bytes": 8842,
-        "sha256": "58c58dfff1832785ac604c5a45e00fbfcd34666af5f2e7c2db14b806b1a1d647",
         "mode": "0o644"
       },
       "references/capabilities.md": {
-        "bytes": 3431,
         "sha256": "36105d4686493e67eb2f6d7cb47479e06bef6fbfe7159f08d3a6b64314b1cd79",
+        "bytes": 3431,
         "mode": "0o644"
       },
       "references/sessions.md": {
-        "bytes": 3754,
-        "sha256": "433c54d462e83ff1255d4d294c4bd6457028ccf3dbbe16c325837d46c336fa0e",
+        "sha256": "2b15b340db21838680659b4694a419f6799036e49ddb4b8042e7b893a4dbadd3",
+        "bytes": 3870,
         "mode": "0o644"
       },
       "references/maintenance.md": {
-        "bytes": 1390,
-        "sha256": "f1bc13d07c631cfe00ebaf69bc0a3243f84b2ffb905d4620c62edcd5644d61f2",
+        "sha256": "316585c8837f3e12fd88cb1769cf9b00eed9c83c2fc70f46a6dcb791012121e1",
+        "bytes": 1621,
         "mode": "0o644"
       }
     }
@@ -56,12 +56,12 @@
   "installed_projection": {
     "manager_id": "c4fb3761-6157-4e42-b60c-5ef63c79d157",
     "root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/agent-reach",
-    "current_cli_version": "1.6.0",
+    "current_cli_version": "1.6.1",
     "cli_owner": "uv tool; unchanged existing owner",
-    "live_skill_version": "1.6.0",
+    "live_skill_version": "1.6.1",
     "source_type": "git",
     "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-    "source_candidate_version": "1.6.0",
+    "source_candidate_version": "1.6.1",
     "selected_consumers": [
       "claude_code",
       "codex",
@@ -73,29 +73,30 @@
     ],
     "files_sha256": {
       "LICENSE": "e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402",
-      "SKILL.md": "60d0dffaa5355836f109959c227ba6c187075dee7fe6c65beb1fd3d18354bc67",
-      "SKILL_en.md": "58c58dfff1832785ac604c5a45e00fbfcd34666af5f2e7c2db14b806b1a1d647",
+      "SKILL.md": "d1943494db08dd83b6eb6b06c0f3ecbc976222426d0562be8503ecd27d807910",
+      "SKILL_en.md": "a09da70af7de961b81d08ee74ceb112c5e71d9755f8b2c334c5c8cbf64f46298",
       "references/capabilities.md": "36105d4686493e67eb2f6d7cb47479e06bef6fbfe7159f08d3a6b64314b1cd79",
-      "references/sessions.md": "433c54d462e83ff1255d4d294c4bd6457028ccf3dbbe16c325837d46c336fa0e",
-      "references/maintenance.md": "f1bc13d07c631cfe00ebaf69bc0a3243f84b2ffb905d4620c62edcd5644d61f2"
+      "references/sessions.md": "2b15b340db21838680659b4694a419f6799036e49ddb4b8042e7b893a4dbadd3",
+      "references/maintenance.md": "316585c8837f3e12fd88cb1769cf9b00eed9c83c2fc70f46a6dcb791012121e1"
     },
     "candidate_applied": true,
     "source_branch": "main",
-    "source_subpath": "skills/agent-reach"
+    "source_subpath": "skills/agent-reach",
+    "applied_source_revision": "a55c1784f216a8e03040cd0785557d768ca1e468"
   },
   "native_lifecycle_acceptance": {
-    "fixture_same_ID_rollback": true,
-    "fixture_complete_read_withdraw_refusal_restore": true,
-    "live_same_ID_content_identical_baseline_rebind": true,
-    "live_all_seven_literal_links_and_complete_baseline_files_modes_preserved": true,
-    "forward_update_held_six_removals": true,
-    "direct_human_confirmation_recorded": true,
-    "GUI_update_applied": true,
-    "warm_selected_consumers": "Fleet-owned; unproved by fixture and filesystem equality",
-    "live_all_six_files_modes_notice_equal": true,
-    "live_all_seven_literal_links_and_choices_preserved": true,
-    "no_force_public_Git_binding": true,
-    "native_check_not_skipped": true
+    "current_native_same_ID_update": true,
+    "current_six_complete_source_and_central_files_modes_notice": true,
+    "current_seven_literal_links_and_choices_preserved": true,
+    "current_full_Manager_markdown_read": true,
+    "current_native_program_upgrade_and_rollback": true,
+    "current_Skill_update_removal_guard": "No removals, no force and no GUI confirmation needed.",
+    "previous_Skill_fixture_and_GUI_acceptance": {
+      "commit": "a55c1784f216a8e03040cd0785557d768ca1e468",
+      "path": "provenance/agent-reach/lineage.json",
+      "sha256": "0c1175ca69d80b9f7e374fde4b0c045ff1c180e02506978016ad097f0308a2eb"
+    },
+    "warm_selected_consumers": "Not proved by filesystem or Manager equality; original changed-body use/withdraw/refusal/restoration still required."
   },
   "evidence": {
     "complete_official_source_baseline_candidate_and_useful_task": {
@@ -112,6 +113,21 @@
     "live_cutover": {
       "path": "provenance/agent-reach/native160-live-GUI-acceptance-20261025.json",
       "sha256": "196be35a9fde9725dfaa5657e1e19de256eaec21d0747155f3f844f1184bab07"
+    },
+    "current_complete_native_acceptance": {
+      "path": "provenance/native-stable-supply-20261006.json",
+      "pointer": "/native_20261101_AgentReach161_complete_native_acceptance",
+      "complete_public_custody": {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/artifacts/agent-reach161/native161-complete-acceptance-20261101.zip",
+        "sha256": "0ad494e1d77e4039e469751ab75b104b768f4a09506debebf0c6993a2d86812c",
+        "bytes": 1845247,
+        "verified_complete_files_and_modes": 180,
+        "archive_members": 181,
+        "owner": "Original Agent Reach UV installation / Root source and supply acceptance",
+        "consumer": "Complete 1.6.1 source, native upgrade/rollback and required failed-evidence custody; active wheel remains separately bound by native UV receipt.",
+        "release_condition": "Original supplier explicitly releases only after official replacement and bound rollback/consumer acceptance are complete. Not disposable scratch.",
+        "public_only": true
+      }
     }
   },
   "history": {
@@ -122,12 +138,12 @@
     },
     "status": "Historical claims, companion-removal duties and prior pins are preserved verbatim in immutable Git; current observed fields above supersede outdated installed and pending-consent statements",
     "latest_complete_predecessor": {
-      "commit": "6ca831dc3ec6a56f2c5b94a06613573ac99a5e14",
+      "commit": "a55c1784f216a8e03040cd0785557d768ca1e468",
       "path": "provenance/agent-reach/lineage.json",
-      "sha256": "a5ef3abc45cd530864d86b1886d71aa373e707f24536b3ddb5a65e1fbf9f0113"
+      "sha256": "0c1175ca69d80b9f7e374fde4b0c045ff1c180e02506978016ad097f0308a2eb"
     }
   },
-  "update_boundary": "Original same-ID1.6.0 GUI cutover and content-identical no-force main/skills/agent-reach Git binding are accepted. Check latest stable primary publisher independently of this necessary generated distribution. Preserve all original resources/notices and existing consumers; native source checking is not universal warm refresh.",
+  "update_boundary": "Official complete generated1.6.1 is installed through original same-ID update. The maintained main/skills/agent-reach distribution tracks generated publisher output, not a new immutable pin. Verify the primary stable release separately; do not shorten or reformat official instructions.",
   "recovery": {
     "live_binding_preimage": {
       "type": "git",
@@ -139,11 +155,19 @@
     "full_baseline": "Complete85-member archive/plan.json and baseline/ members; read exact existing member names before restoration",
     "owner": "Root source/native Manager; Fleet actual warm lifecycle",
     "next_action": "Fleet verifies existing warm changed-body reads, native policies and lookup/invocation refusal/restoration; reuse accepted complete isolated rollback",
-    "review_date": "2026-10-26"
+    "review_date": "2026-11-02",
+    "previous_complete_Skill": {
+      "commit": "5d8c3ef8c25aab8c2c9bd45ff53f3979ba877659",
+      "path": "skills/agent-reach",
+      "version": "1.6.0",
+      "manifest": "a55c1784f216a8e03040cd0785557d768ca1e468:provenance/agent-reach/lineage.json#/publisher/complete_manifest"
+    },
+    "current_program_rollback": "Complete original UV1.6.0 requirement/constraints/options and every original supplier wheel remain retained; isolated original upgrade/rollback qualified. Full before/after declarations and outputs are in the bound current archive."
   },
   "limits": [
-    "Complete official generated1.6.0 is installed and native GUI/static reads are accepted; warm-session refresh, natural triggering and causal model benefit remain unproved.",
-    "The source tracks the necessary generated distribution main branch, not a new immutable publisher pin; raw official Git entries are templates.",
-    "No source formatting, credential access, service/model/session changes or retired ToolHive restoration."
+    "Official generated1.6.1 program and full Skill are installed; warm-session refresh, natural triggering, original-session withdrawal/refusal/restoration and causal model benefit remain unproved.",
+    "The source tracks the necessary generated distribution main branch; official Git entries are templates.",
+    "Original UV pins, Python, supplier inputs and native installer metadata semantics are preserved; this is not an assertion that the whole venv stayed byte-identical.",
+    "No publisher source formatting, login, browser, model/session changes or ToolHive restoration."
   ]
 }
