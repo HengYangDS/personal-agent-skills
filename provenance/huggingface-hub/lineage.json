@@ -189,8 +189,90 @@
         "Snapshot-only update reported missing local source; completed original identical-source rebind before restoration"
       ]
     },
-    "live_state": "Pending signed source publication and original same-ID live update; zero existing deployment choices must remain unchanged.",
+    "live_state": "Accepted through original Manager same-ID update: complete34197-byte body, both files/modes/notices, all272 rows/591 selections and the deliberate zero HF deployments unchanged; original force-check reports up_to_date.",
     "maintenance_owner": "Existing PAS source owner; original Manager remains the only installer. Primary publisher currency is checked separately from the distribution ref.",
-    "removal_condition": "Direct publisher package includes full applicable notices and original same-ID recovery is qualified."
+    "removal_condition": "Direct publisher package includes full applicable notices and original same-ID recovery is qualified.",
+    "source_publication": {
+      "head": "d4cee8f4a911b00ea544327963c653a3257eb3be",
+      "complete_files": [
+        {
+          "path": "skills/hf-cli/SKILL.md",
+          "blob": "2a01cd0f144f19d283196b02f3d5726a37733293",
+          "bytes": 34197,
+          "sha256": "a60115f0ca8fa0468e2e7878730925fc4dbf2fffdbed15391d14429a9830c4c1",
+          "mode": "100644"
+        },
+        {
+          "path": "provenance/huggingface-hub/lineage.json",
+          "blob": "3084095b577c3ee7c2d0bc29af135677a571da25",
+          "bytes": 11742,
+          "sha256": "dd71c40be6db2f98a1a10efa3ecd15e096632495d32831639118c8a6e492b464",
+          "mode": "100644"
+        }
+      ]
+    },
+    "library_publication": {
+      "head": "7bb35a6c3d5b5d6f44e1ba16a7fbe3e9a5e44ade",
+      "signature_verified": true,
+      "complete_files": [
+        {
+          "path": "huggingface-hub/SKILL.md",
+          "blob": "2a01cd0f144f19d283196b02f3d5726a37733293",
+          "bytes": 34197,
+          "sha256": "a60115f0ca8fa0468e2e7878730925fc4dbf2fffdbed15391d14429a9830c4c1",
+          "mode": "100644"
+        },
+        {
+          "path": "huggingface-hub/LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "mode": "100644"
+        },
+        {
+          "path": ".skills-manager/skills/2f4ecde5-45ff-4927-b8dc-2a2e3cbdfbad.json",
+          "blob": "fd77a7826aa4f407cabd348a39d6150527b32681",
+          "bytes": 360,
+          "sha256": "323da11299c28c860dcebe60895ff4592e44c9556ba92f51d3ad65a547b3a147",
+          "mode": "100644"
+        },
+        {
+          "path": "deployment-targets.json",
+          "blob": "69e9af4f4e360abc630870029187a170e2924746",
+          "bytes": 699116,
+          "sha256": "7eae26567fcc528c73265f7287f711cceb94c17c56c5aa6c595eea4fa75478b5",
+          "mode": "100644"
+        }
+      ]
+    },
+    "archive": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/artifacts/hf-cli-official24-native-closeout-20261102/public-native-qualification.tar.gz",
+      "bytes": 1035972,
+      "sha256": "9b2bf5528390fb5cfe050c948139166aae1a3808c54334a24bbe6715201bbeb5",
+      "mode": "0600",
+      "members": 114,
+      "all_complete_members_bytes_modes_owners_equal": true,
+      "consumer": "Existing HF CLI Skill source/update owner: complete publisher notice integrity and original same-ID source/snapshot recovery.",
+      "release_condition": "Retain until a qualified successor or the existing source/recovery owner releases this exact evidence and binding.",
+      "excluded_native_private_state": "Generated fixture DB/key/cache/config are metadata-only for cleanup; none is archived, hashed or read."
+    },
+    "cleanup_acceptance": {
+      "at_utc": "2026-11-01T19:15:18.539358+00:00",
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/hf-cli-official24-20261102",
+      "native_namespace": "/Users/yheng/.skills-manager/external/skills-3a786ed8b5",
+      "descendants_removed": 201,
+      "regular_file_bytes": 5929126,
+      "stage_and_native_namespace_absent": true,
+      "no_follow_all_owned_preimages_verified": true,
+      "native_private_state_metadata_only": true,
+      "source_library_parents_recovery_and_foreign_metadata_preserved": true
+    },
+    "progress_preimage": {
+      "commit": "d4cee8f4a911b00ea544327963c653a3257eb3be",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/0",
+      "UTF8_SHA256": "d8e1762bb392e19090223196be1eb3546911750bfc92ba45fe62c4f620e17907"
+    },
+    "whole_goal_complete": false
   }
 }

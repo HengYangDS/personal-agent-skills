@@ -40,6 +40,16 @@ running-session effects and recovery remain separate claims.
   its named recovery owner; both exact owned stage/namespace roots are absent. This one
   packaging-only distribution is necessary because the direct subtree omits the notice;
   no publisher instruction, native runtime or existing consumer choice is modified.
+- [Complete official HF CLI generated 2.4.0 source and recovery](huggingface-hub/lineage.json#notice_preserving_update_20261102)
+  now matches the complete official entry and Apache notice. Original Manager reads all
+  34,197 bytes; both files and modes agree. The same ID, physical storage key, zero HF
+  selections and all 272 package rows/591 choices are preserved. Original isolated update,
+  old-version rollback, removal refusal, snapshot and content-identical source rebind/restoration
+  pass. Source `d4cee8f` and library `7bb35a6` have signed complete remote readback. All 114
+  complete public originals remain in the bound recovery archive; the exact 201 descendant
+  stage/native objects are retired. This is Skill supply, not a Hugging Face runtime upgrade,
+  native Skill dispatch, model use or warm-session acceptance. No publisher instruction
+  modification, formatting, extra installer or consumer deployment is introduced.
 - [Complete official Matt Pocock v1.3.2 source and recovery](native-stable-supply-20261006.json#/native_20261102_Matt132_complete_source_binding_and_recovery)
   remains accepted: complete nine-file licensed sources, 17 literal aliases and 83 file
   objects, original no-force binding, native fixture rollback/refusal/restoration, signed
