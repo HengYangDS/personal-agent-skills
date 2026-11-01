@@ -14,6 +14,18 @@ running-session effects and recovery remain separate claims.
 
 ### Facts and evidence
 
+- [Official OMX 0.21.45 program-only upgrade](skill-stack-doctor/omx-native-cache-only-20261028.json#/native_20261102_OMX02145_original_program_cutover_and_recurrence_acceptance)
+  is installed through the existing npm owner. The new official empty-matcher regression fails
+  on unchanged predecessor product code and passes on the candidate; all 75 original Hook tests
+  pass. Native isolated upgrade and full predecessor rollback match all 3,852 publisher files.
+  Actual global bytes/executable modes, 109 unchanged dependency versions, native hydration
+  checksum and the original 24-Skill mirror check pass. The existing 30-file 0.21.44 plugin,
+  configuration/rules/hooks metadata and user sessions remain preserved; setup is not run.
+  npm advisory checks have zero matches, not complete binary-security assurance. The native
+  runtime does not support `--version`; that failed diagnostic is retained, not reported as success.
+  All 48 complete public originals and native recovery binaries stay in the bound ignored archive.
+  The original owned cache clean and 8,619-object no-follow cleanup leave the exact stage absent.
+  Warm plugin/callback/use/refusal/restoration and all eight outcome groups remain open.
 - [Agent Reach 1.6.1 complete native upgrade](native-stable-supply-20261006.json#/native_20261101_AgentReach161_complete_native_acceptance)
   supplies the original program, generated bilingual Skill, three references and MIT notice.
   Original UV upgrade and rollback pass with only the selected version changed; fifteen

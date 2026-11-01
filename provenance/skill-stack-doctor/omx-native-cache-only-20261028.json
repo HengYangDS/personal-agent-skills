@@ -382,5 +382,108 @@
     },
     "whole_goal_complete": false,
     "all_eight_acceptance_groups_retained": true
+  },
+  "native_20261102_OMX02145_original_program_cutover_and_recurrence_acceptance": {
+    "observed_at_utc": "2026-11-01T21:03:22.299548+00:00",
+    "scope": "Official OMX program-only stable upgrade, exact new regression, original global fixture rollback and released-stage cleanup; not setup, warm-session/plugin refresh or whole-goal acceptance.",
+    "complete_predecessor": "be95252aa1b1176c80f61e120fc954e9a661dcc4:provenance/skill-stack-doctor/omx-native-cache-only-20261028.json",
+    "official_identity": {
+      "package": "oh-my-codex",
+      "repository": "https://github.com/Yeachan-Heo/oh-my-codex",
+      "version_from": "0.21.44",
+      "version_to": "0.21.45",
+      "owner": "Existing global npm prefix /opt/homebrew; no matching Homebrew formula found",
+      "node": "26.13.0",
+      "native_bundled_npm": "11.20.0",
+      "independent_npm1221_selection_unchanged": true,
+      "complete_regular_members_per_version": 3852,
+      "archive_SHA512_matches_registry_integrity": true,
+      "candidate_archive_SHA256": "8f04c1de06b7aec7cdb0e4bdb865dc57ef424fde34d96cdfffba394fbbfa3260",
+      "predecessor_archive_SHA256": "bcc28c26e87c41c9d6dd5a7744b3b1fad306eb6bd660eaee660e2e205a92c53c",
+      "package_diff": "Ten changed files; none added or removed; dependencies, scripts, engines and complete postinstall bytes unchanged."
+    },
+    "root_fix_and_regression": {
+      "official_product_change": "Preserve an explicitly empty string matcher in the foreign-hook canonical trust hash; no inherited trust is weakened.",
+      "original_test": "migrates foreign hook trust when Codex hashes an explicitly empty matcher",
+      "predecessor_with_only_supplied_test_overlay": {
+        "exit": 1,
+        "failed": 1,
+        "error": "unsafe_managed_removal; existing trusted_hash did not match the erroneously shortened hook definition",
+        "product_source_unchanged": true
+      },
+      "candidate_original_complete_hook_module": {
+        "exit": 0,
+        "passed": 75,
+        "failed": 0,
+        "skipped": 0
+      },
+      "actual_global_original_new_regression": {
+        "exit": 0,
+        "passed": 1
+      },
+      "recurrence_scope": "The official packaged regression catches the former defect. Source tests do not establish enforcement by every upstream release or all running consumers."
+    },
+    "native_transition": {
+      "fixture": "Original npm global predecessor -> candidate -> predecessor under exact owned prefix and empty HOME/CODEX_HOME; native postinstall and hydration complete in all three transitions.",
+      "fixture_candidate_and_restored_predecessor_full_members_equal": 3852,
+      "global_command": "npm install --global --prefix /opt/homebrew <complete-official-0.21.45-tgz> --cache <exact-owned-cache> --no-audit --no-fund --foreground-scripts",
+      "global_exit": 0,
+      "actual_omx_version": "0.21.45",
+      "actual_global_full_member_bytes_and_exec_modes_equal": 3852,
+      "unchanged_Mac_dependency_version_pairs_excluding_program": 109,
+      "native_plugin_mirror_check": "24 canonical Skill directories and plugin metadata pass",
+      "native_omx_runtime_SHA256": "5828b34136989f70f721394735ef675468636e7f1dba8c16bb8d38321254f46d",
+      "native_runtime_matches_fixture_and_native_checksum": true,
+      "install_effect": "Reviewed original postinstall hydrates omx-runtime and updates the native install stamp only; setup remains explicit opt-in. No allow-scripts or ignore-scripts policy change."
+    },
+    "preservation": {
+      "config_rules_hooks_old_plugin_root_metadata_unchanged": true,
+      "old02144_plugin_complete_publisher_files_equal": 30,
+      "native_marker_live_pin_and_generated_hook_records": "Preserved; not publisher source or cleanup targets. Metadata only; no account/credential export.",
+      "ChatGPT_Codex_Mac_models_credentials_foreground_and_selected_plugins": "Unchanged; no restart, setup or new-session inference performed."
+    },
+    "advisory_qualification": {
+      "native_installed_pairs_including_program": 110,
+      "candidate_lock_pairs_including_other_platform_optional_packages": 132,
+      "complete_npm_advisory_bulk_installed_matches": 0,
+      "complete_npm_advisory_bulk_candidate_matches": 0,
+      "added_advisory_matches": 0,
+      "actual_Mac_transitive_version_changes": 0,
+      "limits": "npm advisory coverage only; registry signatures/SLSA metadata and complete native-binary safety are not independently verified."
+    },
+    "retained_caller_failure": {
+      "command": "omx-runtime --version",
+      "result": "omx-runtime: unknown subcommand `--version`",
+      "scope": "Unsupported harmless diagnostic; no retry or claimed native --version success. Exact native binary identity is established by package-owned hydration/checksum and full fixture bytes instead."
+    },
+    "custody": {
+      "archive": "build/artifacts/omx02145-native-supply-20261102/public-originals-and-native-recovery.tar.gz",
+      "bytes": 15135671,
+      "SHA256": "bb322edc6f9eb0d23537ec92e1bb697330560a338916cfd62316d27ee132f5ec",
+      "mode": "0600",
+      "complete_verified_members": 48,
+      "consumer": "Root OMX 0.21.45 program cutover and existing warm-plugin/native-asset recovery owners",
+      "release_condition": "Retain until the bound original warm-consumer and native recovery obligations are accepted or explicitly released, preserving complete source reconstruction.",
+      "manifest": "build/artifacts/omx02145-native-supply-20261102/custody-manifest.json",
+      "no_bulk_capture_committed": true
+    },
+    "housekeeping": {
+      "original_native_owned_cache_clean_exit": 0,
+      "exact_stage_absent": true,
+      "initial_preview_objects": 9930,
+      "no_follow_objects_removed_after_native_cache_clean": 8619,
+      "holder_check_exit": 1,
+      "holder_outputs_empty": true,
+      "cleanup_receipt": "build/artifacts/omx02145-native-supply-20261102/exact-cleanup-result.json",
+      "active_global_package_native_cache_and_original_sessions_preserved": true
+    },
+    "progress_preimage": {
+      "commit": "be95252aa1b1176c80f61e120fc954e9a661dcc4",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "action_pointer": "/next_actions/6"
+    },
+    "next_action": "Reuse this accepted program/source/regression/native rollback result; existing original consumer owners qualify warm plugin/callback/use/withdrawal/refusal/restoration separately. Keep the other seven action values and all eight outcome obligations unchanged.",
+    "review_date": "2026-11-03 or changed bound official source/consumer",
+    "whole_goal_complete": false
   }
 }
