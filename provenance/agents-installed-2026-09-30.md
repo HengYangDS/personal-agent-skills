@@ -14,15 +14,17 @@ running-session effects and recovery remain separate claims.
 
 ### Facts and evidence
 
-- [Thirteen complete official Addy 0.6.14 updates](native-stable-supply-20261006.json)
-  and three shared references are applied through their original owners. All 272 IDs,
-  591 selections, complete notices, file modes and literal links are preserved. Thirteen
-  original Manager entries and every selected filesystem alias read completely. A focused
-  reference update/rollback/withdraw/refusal/restore passes; all public Git binds use no force.
-  Source 3931669 and library d02b16e have signed full remote readback. Eleven other direct
-  packages already have the complete latest publisher bytes; no mirror or reinstall is added
-  merely to unify labels. All 216 archived evidence members have full remote custody;
-  the exact released stage is absent, with its parent, siblings and active caches preserved.
+- [Eight complete official Addy 0.6.15 updates](native-stable-supply-20261006.json#/native_20261101_official_addy0615_complete_supply)
+  and two shared originals are applied through their original owners. All 25 Addy packages
+  match complete publisher bytes, notices and modes; seventeen unchanged packages stay untouched.
+  All 272 IDs, 591 selections, tags, presets and literal links are preserved. Eight original
+  Manager bodies and 48 selected filesystem aliases read completely. Original report-helper
+  controls and a focused new-file update/rollback/withdraw/refusal/restore pass. Eight
+  content-identical source previews and five necessary no-force applies pass; three existing
+  bindings are retained. Source a02cfdb and library 69b157d have signed full remote readback.
+  Complete original captures are archived; remote custody and exact stage cleanup finish
+  in this batch. Prior official 0.6.14 updates and their complete 216-member custody remain
+  accepted history, not work to replay. No instruction shortening, formatting or vendor patch.
 
 - [Official code-simplification 0.6.14](code-simplification/lineage.json#native_20261030_official_0614_complete_package_qualification)
   is now complete in the original Manager: 13,719 entry bytes and the unchanged original
@@ -67,10 +69,10 @@ running-session effects and recovery remain separate claims.
 
 ### Complete predecessor and retrospective
 
-The [complete predecessor at signed 002fec1](https://github.com/HengYangDS/personal-agent-skills/blob/002fec116d44dfee135afeaea7564eabfdfc25ef/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-retains every removed fact, limit, failure, commitment and earlier predecessor link.
-The [matching complete actions](https://github.com/HengYangDS/personal-agent-skills/blob/002fec116d44dfee135afeaea7564eabfdfc25ef/provenance/agents-installed-2026-09-30.json)
-remain at `/next_actions`. Their exact preimage bindings are in the package's existing lineage.
+The [complete predecessor at signed a02cfdb](https://github.com/HengYangDS/personal-agent-skills/blob/a02cfdbb7f15c62f4a0dacfe1af5c724442c0d64/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+retains every replaced fact, qualification and inherited commitment. The matching full
+actions remain in that commit at `provenance/agents-installed-2026-09-30.json#/next_actions`.
+Exact preimage bindings are in the existing native supply receipt.
 Only action 0 and this checkpoint change; the other seven actions and surrounding sections
 are unchanged. No new controller, ledger, vendor patch, scheduler, model trial or foreground
 operation is added. This batch delivers a real complete-source upgrade instead of another
