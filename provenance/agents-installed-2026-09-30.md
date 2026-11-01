@@ -15,13 +15,26 @@ loaded-code adoption and recovery are independent.
 
 ### Facts and evidence
 
-- [Independent KPI and aborted-recomputation qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_Root_KPI_projection_and_aborted_recompute_independent_acceptance)
-  accepts the original complete 2,117-byte KPI-only result in 7.463 seconds and verifies
-  all ten public originals. Five released paths and their exact directory are absent;
-  both owned process groups are terminal and 1,687,977,215 logical bytes were released.
-  The original native writer qualifies all 67 tables and 1,810 vectors; Root does not
-  read or hash private stores. Stored health still names 57fd07fbf9e3, with source bytes
-  unverified. Current scoring and the default full dashboard remain unresolved.
+- [Full-Git boundary and archive-mode recovery](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_Root_full_Git_boundary_and_exact_archive_mode_recovery)
+  verifies eight complete native originals, native failed-process absence and five
+  exact released recovery paths totaling 1,687,977,215 bytes. The original owner
+  corrected the archive from 0644 to 0600; bytes, digest, UID/GID and members are unchanged.
+  FULL recomputation exceeded its 600-second bound; logs still show per-file blame.
+  No CPU percentages, current health or default-dashboard repair are accepted.
+  Stock update --index-only is also held: the upgrade branch still rebuilds Git/docs.
+  Qualify a supported public current-source analysis entry preserving stored content
+  and choices, or submit the exact native gap through the existing official owner.
+  Prior writer KPI-only acceptance remains valid and is not replayed. Root now accepts
+  its corrected original `only=["kpis"]` request and complete JSON/structured parity in
+  19.2 seconds. Scores still name the old analyzed commit; Root/writer KPI values differ,
+  so matching refs are not program, consumer or current-score parity.
+- [Ten-file source savepoint and original full-suite failure](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_ten_source_savepoint_and_original_full_suite_failure)
+  independently matches all ten signed `575eedf0a` bodies/modes. Native Python 3.12.15
+  tests end with 9,614 passes and two failures; coverage is 78.20%, below the unchanged 95%.
+  Both failures expose a duplicate README-only CI-layout owner. Source savepoint is
+  not completed behavior, landing, publication or retirement. The existing writer
+  is removing the duplicate mechanism and qualifying native size enforcement;
+  do not rerun the full suite merely to rediscover the unchanged coverage gap.
 - Context-mode's four installed repair files completely match signed `995f50d2`.
   Existing guards prevent age-based shared DB/WAL/SHM unlinking and session-purge
   destruction; the native prepack guard rejects known unsafe packages. Reuse the
@@ -46,15 +59,19 @@ loaded-code adoption and recovery are independent.
 3. **Consumer lifecycle; action 2 — original native owners:** finish changed full
    reads, native references/exports/policies, withdrawal/refusal/restoration and warm,
    window/crash recovery. Unchanged refused GUI routes remain held.
-4. **MCP; action 3 — existing sole source/client/index writers:** complete changed
-   native profiling, then qualify the smallest supported scoring/default-query repair
-   with fresh preimage, caller deadline and exact closeout. Do not repeat bare
-   recomputation or the invalid totals selector. Preserve exact85 freshness, stages2/3,
-   history/consent/GUI/recovery, original Root/Hermes lifecycle, context-mode loaded
-   repair/official contribution/remote CI and PR5207 official release obligations.
-5. **ETHOS/OpenSpec/adopters; action 4 — existing source owners:** finish remaining
-   carrier/verifier/Skill and candidate/base admission, full Python3.12/coverage/exact-head
-   CI, rollback and archive. Preserve foreign lanes and deferred repository families.
+4. **MCP; action 3 — existing sole source/client/index writers:** qualify a supported
+   public current-source analysis entry preserving original graph/Git and content,
+   through a bounded original no-model journey and fresh retained-state preimage.
+   Otherwise submit the native flag/upgrade-flow gap through the existing official owner.
+   Do not repeat FULL recomputation, unsafe index-only upgrade, update --full or upgrade.
+   Preserve exact85 freshness, stages2/3, history/consent/GUI/recovery, original
+   Root/Hermes lifecycle, context-mode loaded repair/official contribution/remote CI
+   and PR5207 official release obligations.
+5. **ETHOS/OpenSpec/adopters; action 4 — existing source owners:** qualify focused
+   CI-policy deduplication and native size enforcement, then remove genuinely redundant
+   semantic families before the unchanged full 95% gate. Preserve all 25 scenario/business/
+   evidence obligations, Python 3.12/exact-head CI, security, recovery, old-role content
+   review, rollback/archive, foreign work and deferred repository families.
 6. **MEMORY; action 5 — original owner:** complete all six Repair2, original browser,
    citations, whole-chain identity/budget and official replacement/recovery gates.
 7. **Stable supply; action 6 — original installation owners:** qualify complete
@@ -67,17 +84,18 @@ loaded-code adoption and recovery are independent.
 ### Complete predecessor and retrospective
 
 The complete predecessor checkpoint is signed
-`8cbd8962c99265e11959687f60de2f123c9c45d5` at this path; its UTF-8 digest and
-the complete action3 locator are in the linked new qualification. Every earlier fact,
-qualification, source link and inherited obligation remains reconstructible there.
-Seven other native actions and all Markdown outside this checkpoint remain unchanged.
+`4b508921333b11abb61f47129773a51e6e3b9987`; its UTF-8 digest and complete action3/action4
+locators are in the linked qualifications. Every earlier fact, qualification and
+inherited outcome remains reconstructible there. Six other native actions and all
+Markdown outside this checkpoint remain exact.
 
-This batch independently closes the KPI/public-evidence and aborted-operation
-resource boundary, not the health backend or whole goal. It replaces accumulated
-checkpoint bodies with the existing eight owner/action boundaries and immutable
-references. The original writer is performing changed native profiling and Playwright
-recovery; wait for terminal evidence before another repair. No new controller,
-scheduler, vendor patch, private-store read, product-query replay or temporary stage.
+This batch closes one concrete custody defect and changes two next actions using
+original source/failure evidence. It does not claim backend scoring or the 95% gate.
+The original owners now avoid frontend detours, unsafe index-only upgrade and unchanged
+whole-suite replay. Root's guessed commit subdirectory failed harmlessly; native parent
+inventory resolved the actual sibling JSON receipt before qualification. Preserve
+failures, original models/choices, source and sessions. No new controller, scheduler,
+vendor patch, private-store read or temporary stage is introduced.
 
 ## Facts
 
