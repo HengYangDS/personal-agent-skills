@@ -941,5 +941,116 @@
     "review_date": "2026-11-03 or changed stable/contribution/client capability",
     "next_action": "Current native client owners finish safe warm-connection acceptance; original index owner admits historical recovery. Qualify the actual next official stable package against both shared-store/session-scope guards before replacing the four-file runtime exception. Native publication gates do not prohibit independent npm-global replacement.",
     "whole_goal_complete": false
+  },
+  "native_20261102_Root_native_pack_recurrence_gate": {
+    "observed_utc": "2026-11-01T18:54:39.278811+00:00",
+    "scope": "Existing native npm packaging guard; not a live installation change or host-wide global npm update lock.",
+    "complete_predecessor": "b6526f3c6ae140b49dc5b182dc58651ec2ad63bf:provenance/capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261102_Root_required_lifecycle_publication_gate",
+    "necessity": {
+      "actual_gap": "prepublishOnly runs only on npm publish; native npm pack accepted known unsafe bundled entries without the lifecycle guard. The baseline preview listed163 members and emitted no archive; it was not a complete build acceptance.",
+      "official_documents": [
+        "https://github.com/npm/cli/blob/latest/docs/lib/content/using-npm/scripts.md",
+        "https://github.com/npm/cli/blob/latest/docs/lib/content/commands/npm-update.md"
+      ],
+      "minimal_generic_change": "Replace the one prepublishOnly key with prepack, retaining the exact build && full test:server command. No second gate command, controller, dependency, product source or test change."
+    },
+    "source": {
+      "head": "995f50d2ce77f9fc95af6d713f3d07131a0d6b35",
+      "signature_verified": true,
+      "ref_equal": true,
+      "package_full_remote_bytes_equal": true,
+      "mode": "100644",
+      "bytes": 5570,
+      "sha256": "bf54e6e2415dcb14a28ce72955a3a368ad7f12b1a820795200ca81f13a590e64",
+      "blob": "5f32f36e78e90781c80c0b03eb72ddd458e68f8c"
+    },
+    "native_qualification": {
+      "runtime": "Original source-owned npm command via Homebrew Node bundled npm11.20.0; not a claim about the independent selected npm12.2.1 owner.",
+      "baseline": {
+        "source": "843570277671ae4df0df9137e8a5b9da2d89171b",
+        "command": "npm pack --dry-run --json",
+        "exit": 0,
+        "guard_executed": false,
+        "members": 163
+      },
+      "unsafe_with_gate": {
+        "command": "npm pack --dry-run --json",
+        "exit": 1,
+        "failed": 10,
+        "passed": 499,
+        "tarball_created": false,
+        "failure_boundary": "Both MCP entries: old active WAL/main DB startup and explicit/inferred/missing-ID session purge."
+      },
+      "repaired_with_gate": {
+        "command": "npm pack --json",
+        "exit": 0,
+        "prepack_executed": true,
+        "full_server_tests_passed": 509,
+        "complete_packed_files_bytes_and_executable_modes_equal": 354,
+        "tarball_bytes": 1165840,
+        "tarball_SHA256": "6a312adbbb447ebc803a8813a7cea9f8c3f5fe460092e302a433cdfcadc7c580"
+      },
+      "caller_output_correction": "The first acceptance parser wrongly treated all lifecycle stdout as pure JSON; the native command already exited0. Parsed the final native pack array and compared every archived file without rerunning pack. Complete stdout/stderr are retained.",
+      "reused_full_source": "Prior4730-pass/24-original-skip and installed Bun evidence retained; unchanged source behavior is not retested.",
+      "installed_four_file_hash_mode_owner_preimage_equal": true
+    },
+    "fork_review": {
+      "url": "https://github.com/HengYangDS/context-mode/pull/1",
+      "state": "open",
+      "draft": false,
+      "body_full_readback_equal": true,
+      "complete_previous_body": "## Scope\n\nQualify the existing signed fix at c038059308b864233875de081c37206e5e21acf8 through this fork's original CI. This is not official upstream merge, a new host updater, or a user-session operation. The original upstream contribution channel currently rejects pull-request access.\n\n## Fix\n\n- Stop age-based unlinking of shared content database/WAL/SHM paths during startup. Keep the existing transactional source expiration and separate explicit project purge.\n- Apply content-store cleanup only to effective project scope. Session purge and missing-session refusal preserve sibling content and the shared store.\n- Keep both shipped MCP entries consistent and cover them through the original server tests.\n- Require the complete native server test in prepublishOnly, CI and automated bundle publication.\n\n## Existing local qualification\n\n- Official unsafe entries: the complete server command detects 10 failures (499 other passes).\n- Native prepublishOnly: build and all 509 server tests pass.\n- Full source suite: 4,730 passes, 24 original skips.\n- Ten installed Bun MCP cases across both entries pass. The four installed exception files retain accepted hashes, modes and ownership.\n- Full originals and failure/recovery evidence are retained. No unchanged local rerun is requested by this PR.\n\n## Remaining boundaries\n\nRemote CI is the purpose of this PR and is not yet accepted. Warm/foreign-client refresh, complete historical recovery, incident-actor attribution and independent global npm replacement remain outside this qualification. No model/credential/session or host installation changes.\n",
+      "new_head_runs": [],
+      "new_head_checks": [],
+      "official_upstream_submission": false,
+      "unchanged_disabled_contribution_boundary": "Reuse predecessor evidence; no new official-channel or dispatch retry."
+    },
+    "custody": {
+      "path": "/Users/yheng/.codex/context-mode/recovery/20261101-root-unlinked-store/public-native-pack-admission-20261102.tar.gz",
+      "bytes": 1209082,
+      "SHA256": "3305379c58909315ae533dac9a947264d45d8ececcb2469f686c3c68fe94215e",
+      "mode": "0600",
+      "members": 12,
+      "all_complete_bytes_modes_owners_equal": true,
+      "consumer": "Existing four-file context-mode source exception and next official-stable retained-state qualification owner",
+      "release_condition": "Accepted complete official replacement passes both entry lifecycle guards and the original recovery owner releases this evidence. Private historical recovery remains independent."
+    },
+    "cleanup": {
+      "exact_stage": "/Users/yheng/projects/context-mode/build/evidence/context-mode-native-pack-gate-20261102",
+      "objects_removed": 1040,
+      "regular_file_bytes": 19853024,
+      "native_home_cache_metadata_only": true,
+      "no_holders": true,
+      "no_follow_dependency_link_only": true,
+      "stage_absent": true,
+      "source_parent_original_dependencies_and_recovery_preserved": true
+    },
+    "limits": [
+      "No installed package, live store, user session, model, credential or foreground mutation.",
+      "No official merge or remote CI qualification; new-head runs/checks remain empty.",
+      "prepack is a native source packing/publication gate, not an OS-wide deny of independent global npm update, ignored scripts or direct replacement.",
+      "Warm-client refresh, complete historical recovery and production incident actor remain unproved."
+    ],
+    "next_action": "Existing original client/index owners finish warm lifecycle and historical recovery. Qualify the actual next complete official stable release through both shipped entries before replacing and retiring the four-file exception.",
+    "review_date": "2026-11-03 or changed official package/contribution capability",
+    "progress_preimage": {
+      "commit": "b6526f3c6ae140b49dc5b182dc58651ec2ad63bf",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "actions": {
+        "2": {
+          "pointer": "/next_actions/2",
+          "UTF8_SHA256": "acf202cfd255e581928c87c0b0ab8f36ed491720486b4e856ddbbc24274da66c"
+        },
+        "3": {
+          "pointer": "/next_actions/3",
+          "UTF8_SHA256": "8b836a6321d82dd02d96f210e27cb2665ddbb497b7bb3a0f8ba183d1c59ef662"
+        },
+        "6": {
+          "pointer": "/next_actions/6",
+          "UTF8_SHA256": "ca15987c2dde6bebf77be138cedf463e59f8e7827631614c8f4b7a3917316e6c"
+        }
+      }
+    },
+    "whole_goal_complete": false
   }
 }

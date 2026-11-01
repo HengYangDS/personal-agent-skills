@@ -93,29 +93,34 @@ running-session effects and recovery remain separate claims.
   RepoWise complete reads and public/scoped recovery, ETHOS parser isolation, Semantica
   locators and native supply results remain in the complete predecessor and their
   original linked receipts. Accepted unchanged work is not replayed.
-- [Required session-scope, shipped-entry and publication guards](capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261102_Root_required_lifecycle_publication_gate)
+- [Required session-scope, shipped-entry and packaging guards](capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261102_Root_native_pack_recurrence_gate)
   preserve the accepted shared-store fix: explicit/inferred session purge leaves sibling content
   and the shared inode intact; a missing ID refuses without unlinking. Both shipped MCP entries
   retain the same session and startup-age safeguards. All four installed repair files still match
   qualified bytes, modes and owners; 350 official files and 4,848 dependencies remain preserved.
   The prior 4,730-pass suite (24 original skips) and ten actual installed Bun cases are reused.
-  Source `c038059` adds one native full-server test command to package prepublication and both
-  existing CI/bundle gates, outside the legacy whole-suite log/teardown workaround. Ten unsafe-entry
-  failures return exit 1; the original prepublication lifecycle builds and passes all 509 server tests.
-  Three native configuration files have signed complete remote body/mode/ref readback; product
-  source, tests, lock and live installation are unchanged. The five-member complete public archive
-  retains new failure/success evidence; predecessor Git and native custody preserve full originals.
+  Source `995f50d` closes a demonstrated packaging bypass: `prepublishOnly` runs only on publication,
+  whereas original `npm pack` admitted known unsafe bundles. The same build/full-server command
+  now runs in native `prepack`, without a duplicate mechanism. The unsafe source fails ten tests,
+  exits 1 and emits no tarball; the repaired source passes all 509 tests and produces a complete
+  354-file package, compared byte-for-byte and executable-mode-for-mode. This one configuration
+  key has signed full remote body/mode/ref readback. Prior CI/bundle guards remain; product source,
+  tests, lock and live installation are unchanged. Twelve complete public originals stay with the
+  native recovery owner. The exact 1,040-object/19,853,024-byte stage is absent; source, dependencies,
+  predecessor Git and private recovery remain preserved. The lifecycle-output parser was corrected
+  from the saved result without rerunning the successful native pack.
   Current Root public search works; warm/foreign refresh, full history recovery and the incident
   actor remain unproved. Official contribution channels are disabled; remote CI is unqualified.
   Native source publication gates do not deny independent global npm replacement or ignored scripts.
   The next stable package must pass both guards before retiring the necessary installed exception.
   Root exposes neither `ctx_purge` nor `ctx_upgrade`. No controller, wrapper, hook or session change.
   The [changed native submission](capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261102_Root_required_lifecycle_publication_gate/verification/remote_workflow_registration_observation_20261102/changed_native_submission)
-  creates ordinary [fork PR 1](https://github.com/HengYangDS/context-mode/pull/1) at the same signed
-  head. It is not draft, merged or an official upstream submission. Default-branch workflow bytes
+  now updates ordinary [fork PR 1](https://github.com/HengYangDS/context-mode/pull/1) to signed
+  `995f50d`, with full body readback. It is not draft, merged or an official upstream submission. Default-branch workflow bytes
   exist and Actions is enabled, but workflow/run/check inventories are empty; one supported
-  native dispatch returns `404`. There is no live job or remote passing test. No unchanged retry,
-  new workflow, permission edit, source change or user-session operation is used to hide that gap.
+  native dispatch returned `404`; the new head also has no runs or checks. There is no live job or
+  remote passing test. No unchanged dispatch retry, new workflow, permission edit or user-session
+  operation is used to hide that gap.
 - [Hermes native configuration recovery](native-stable-supply-20261006.json#/native_20261102_Hermes_public_config_recovery_independent_acceptance)
   has independent complete public-fixture acceptance: all eleven archive members agree in
   bytes, hashes, modes and ownership. The native ZIP and restored `config.yaml`, `SOUL.md`
@@ -139,6 +144,15 @@ running-session effects and recovery remain separate claims.
   full Markdown; both stable IDs and selected profile links agree. The native client is terminal;
   no config/deployment rewrite is needed. This does not prove renderer/physical TCP continuity,
   model use, warm refresh or original logical-session withdrawal/refusal/restoration.
+  The [separate original Manager selected-link recovery](skill-stack-doctor/native-supply-and-cua-terminal-root-20261029.json#/native_20261102_original_Hermes_selected_Manager_recovery_independent_acceptance)
+  now closes that bounded deployment transaction: two original Hermes pairs are withdrawn and
+  redeployed. Root verifies all eleven complete public archive members, both full native package
+  statuses and all their original Agent choices, 195 complete file bodies and the exact 209-object
+  package sets. Both original refusal bodies and complete restored sources match; native HTTP 404
+  and complete private config restoration remain original-writer-qualified, not a Root private-body
+  read. The incorrect `ok`-field assertion is retained and corrected against the native content schema
+  without repeating successful withdrawal. The producer stage is absent; original private preimage
+  and required failures remain. This does not close warm-model/renderer or original-session duties.
 - [Original Codex host contract and schema closeout](native-stable-supply-20261006.json#/native_20261102_Codex_host_contract_and_derived_schema_closeout)
   bind the installed 0.166.0 executable and generated protocol bytes, not a new audit result.
   Host presence/help and 179 method discriminants do not prove host negotiation or Skill use.
