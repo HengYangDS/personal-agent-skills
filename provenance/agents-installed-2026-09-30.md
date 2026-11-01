@@ -22,8 +22,8 @@ running-session effects and recovery remain separate claims.
   controls and a focused new-file update/rollback/withdraw/refusal/restore pass. Eight
   content-identical source previews and five necessary no-force applies pass; three existing
   bindings are retained. Source a02cfdb and library 69b157d have signed full remote readback.
-  Complete original captures are archived; remote custody and exact stage cleanup finish
-  in this batch. Prior official 0.6.14 updates and their complete 216-member custody remain
+  All 229 archived originals have signed full remote custody; the exact released stage is
+  absent, with its parent, siblings, canonical sources and native caches preserved. Prior official 0.6.14 updates and their complete 216-member custody remain
   accepted history, not work to replay. No instruction shortening, formatting or vendor patch.
 
 - [Official code-simplification 0.6.14](code-simplification/lineage.json#native_20261030_official_0614_complete_package_qualification)
