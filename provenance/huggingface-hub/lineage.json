@@ -135,5 +135,62 @@
     },
     "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
     "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "notice_preserving_update_20261102": {
+    "at_utc": "2026-11-01T19:09:22.411360+00:00",
+    "complete_predecessor": "6e8af5f020132c79a16263f865ed207362e55e7b:provenance/huggingface-hub/lineage.json",
+    "publisher_repository": "huggingface/skills",
+    "publisher_commit": "25910b3d0ba31a2ba102f901cdc9e008c278a69c",
+    "publisher_subpath": "skills/hf-cli",
+    "publisher_release_boundary": "Complete current default-branch Skill generated from official huggingface_hub2.4.0; not a fabricated repository release or runtime installation.",
+    "distribution_path": "skills/hf-cli",
+    "manager_id": "2f4ecde5-45ff-4927-b8dc-2a2e3cbdfbad",
+    "physical_storage_key": "huggingface-hub",
+    "publisher_content_changes": [],
+    "upstream_delta": [
+      "Generated version2.3.0 to2.4.0",
+      "Two official webhook domain enums: discussions to discussion"
+    ],
+    "unchanged_parent_notices": [
+      "LICENSE"
+    ],
+    "complete_manifest": {
+      "SKILL.md": {
+        "bytes": 34197,
+        "sha256": "a60115f0ca8fa0468e2e7878730925fc4dbf2fffdbed15391d14429a9830c4c1",
+        "mode": "0644",
+        "publisher_blob": "2a01cd0f144f19d283196b02f3d5726a37733293"
+      },
+      "LICENSE": {
+        "bytes": 11357,
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "mode": "0644",
+        "publisher_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      }
+    },
+    "necessity": "Preserve the applicable complete root Apache notice omitted by the selected upstream subtree; no publisher instruction edits, formatter or extra installer.",
+    "native_qualification": {
+      "original_cli_version": "1.43.2",
+      "fixture_id": "32746cc3-da40-4be2-9212-fa4b9b71c9f5",
+      "old_and_new_complete_native_markdown_reads_bytes": [
+        34199,
+        34197
+      ],
+      "same_id_update_old_version_rollback_and_restoration": true,
+      "full_original_Manager_removal_refusal": "Exit1; COMMAND_FAILED; exact fixture ID not found.",
+      "native_old_version_snapshot": "sm-v-20261101-190813-1d6bbea",
+      "snapshot_and_source_binding_recovery": "Original snapshot restores complete files and ID but omits local source path; original content-identical install --local --name huggingface-hub rebinds that same ID, then update restores canonical hf-cli. No database writes or force.",
+      "complete_two_files_and_modes_equal": true,
+      "explicit_selections": [],
+      "scope": "Owned unserved Manager fixture/library read and recovery, not native Skill dispatch, model use, GUI or warm-session acceptance.",
+      "preserved_caller_failures": [
+        "Initial snapshot commit correctly refused Nothing to commit",
+        "Read parser expected content instead of documented actual markdown; accepted saved full body without rerun",
+        "Snapshot-only update reported missing local source; completed original identical-source rebind before restoration"
+      ]
+    },
+    "live_state": "Pending signed source publication and original same-ID live update; zero existing deployment choices must remain unchanged.",
+    "maintenance_owner": "Existing PAS source owner; original Manager remains the only installer. Primary publisher currency is checked separately from the distribution ref.",
+    "removal_condition": "Direct publisher package includes full applicable notices and original same-ID recovery is qualified."
   }
 }
