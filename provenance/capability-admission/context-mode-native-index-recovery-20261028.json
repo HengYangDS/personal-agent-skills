@@ -460,5 +460,43 @@
       "checkpoint": "provenance/agents-installed-2026-09-30.md#Current checkpoint"
     },
     "whole_goal_complete": false
+  },
+  "native_20261101_Root_native_upgrade_boundary": {
+    "scope": "Current Root native upgrade exposure and retained three-file repair; not host-wide update enforcement.",
+    "native_owner": "Codex config.toml mcp_servers.context-mode.enabled_tools and this running Root MCP consumer",
+    "original_enabled_tools": [
+      "ctx_execute",
+      "ctx_execute_file",
+      "ctx_batch_execute",
+      "ctx_index",
+      "ctx_search",
+      "ctx_fetch_and_index"
+    ],
+    "current_tool_catalog_has_ctx_upgrade": false,
+    "configuration_changed": false,
+    "retained_repair": "All three essential installed files still match prior qualified bytes, modes and owners. Source776994b and626-pass/official-RED acceptance remain unchanged and were not rerun.",
+    "mechanical_scope": "The original whitelist does not expose ctx_upgrade here. Shell access or another installation owner can still replace the global package; this is not an OS-wide deny.",
+    "npm_boundary": {
+      "version": "11.20.0",
+      "documentation": "https://github.com/npm/cli/blob/latest/docs/lib/content/commands/npm-update.md",
+      "finding": "Global packages have no package.json semver range; npm update -g wanted is latest. Git/tarball specs or save-exact are not asserted to enforce a global pin.",
+      "decision": "No wrapper, immutable filesystem flag or parallel installer. Qualify retained peers using the existing source-owned startup regression on the actual next stable package before deliberate cutover."
+    },
+    "not_claimed": [
+      "Automated host-wide updater enforcement",
+      "Official upstream merge",
+      "Complete historical recovery",
+      "Incident deletion actor"
+    ],
+    "original_acceptance": "#native_20261101_Root_functional_recovery_and_minimal_recurrence_guard",
+    "whole_goal_complete": false,
+    "observed_utc": "2026-11-01T14:28:43.166937+00:00",
+    "progress_preimage": {
+      "commit": "3b6823f9543a72175a1d12de171b2de99b85c67b",
+      "progress": "provenance/agents-installed-2026-09-30.json",
+      "checkpoint": "provenance/agents-installed-2026-09-30.md",
+      "action3_UTF8_SHA256": "998b33d01737c9d4ae341db81e9847c87ca044eddf87f5842227dbb8a8be2ed4",
+      "action6_UTF8_SHA256": "a1062bf5d8b40ec2c502315487b31cba0e8518f5f252d67472cc08fe302a2d7b"
+    }
   }
 }

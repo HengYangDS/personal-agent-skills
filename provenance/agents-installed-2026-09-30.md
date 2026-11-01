@@ -36,6 +36,17 @@ running-session effects and recovery remain separate claims.
   native supplier archive; the released scratch root is absent. No duplicate bulk capture,
   private-store operation or runtime write is introduced by this qualification.
 
+- [Native Phoenix 21.0.0 complete delivery](native-stable-supply-20261006.json#/native_20261101_Phoenix21_independent_complete_acceptance)
+  is independently qualified through the existing UV owner. All 14 selected official wheels,
+  6,889 installed wheel bodies and 131 unchanged package versions are reconciled; the 188-member
+  archive retains complete originals and failures. The original installed CLI read both complete
+  synthetic spans. Native package rollback passes, but the predecessor executable needs its
+  predecessor database backup; it cannot directly read the v21 schema. Real private/team state,
+  GUI and model benefit remain unproved. Current native entries, stage absence and both test-port
+  listener absences are checked without restarting or replaying accepted use. The bounded bulk
+  Skill check timed out with no JSON; its complete three-file result is retained before exact
+  scratch cleanup. This is not proof that every Skill is current.
+
 - [Official code-simplification 0.6.14](code-simplification/lineage.json#native_20261030_official_0614_complete_package_qualification)
   is now complete in the original Manager: 13,719 entry bytes and the unchanged original
   MIT notice. Same-ID update and no-force Git binding preserve all 272 IDs, 591 choices,
@@ -49,7 +60,7 @@ running-session effects and recovery remain separate claims.
   RepoWise complete reads and public/scoped recovery, ETHOS parser isolation, Semantica
   locators and native supply results remain in the complete predecessor and their
   original linked receipts. Accepted unchanged work is not replayed.
-- [Current context-mode recovery and source-owned recurrence guard](provenance/capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261101_Root_functional_recovery_and_minimal_recurrence_guard)
+- [Current context-mode recovery and source-owned recurrence guard](capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261101_Root_functional_recovery_and_minimal_recurrence_guard)
   qualifies this Root connection's indexing, retrieval, file derivation and automatic indexing.
   The necessary three-file exception removes automatic shared DB eviction; all 354 package
   members and 4,848 dependency files/links are reconciled. The ordinary source suites pass
@@ -58,7 +69,9 @@ running-session effects and recovery remain separate claims.
   are disabled; upstream submission/merge remains open, not another local repair prerequisite.
   Preserve native recovery snapshots; complete historical retrieval and this incident's actor
   remain unproved. A new official stable package must pass the retained-peer gate before
-  replacing the exception; no automatic host-updater enforcement is claimed.
+  replacing the exception. The current Root native whitelist excludes `ctx_upgrade`;
+  this does not enforce a host-wide npm upgrade lock. No configuration or lifecycle change
+  is added merely to conceal that native limitation.
 - Humanizer remains **not uploaded**. The human defers foreground use: no further upload,
   AX, browser or pixel attempt. Preserve its approved full ZIP and failed originals.
   Canvas remains separate; the Hermes Mermaid withdrawal remains intentional.
@@ -85,23 +98,23 @@ running-session effects and recovery remain separate claims.
 6. **MEMORY — its original owner; action 5:** complete all six Repair2, original browser/citations,
    whole-chain identity/budget and each official replacement/recovery gate.
 7. **Stable supply — original installation owners; action 6:** reuse complete Inspect/Graphify
-   acceptance, qualify changed terminal Phoenix delivery, then finish remaining Pandoc/runtime/linker,
+   and Phoenix acceptance, then finish remaining Pandoc/runtime/linker,
    Magpie preservation and service/warm/guest/callback/version/rollback duties.
 8. **Housekeeping — each changed owner; action 7:** complete signed full remote readback and exact
    released-residue cleanup after custody; preserve protected sessions, foreign work and recovery.
 
 ### Complete predecessor and retrospective
 
-The complete immediate predecessor is signed `7af50bfa61e06307a5a87634516468387d55cdfd`; its unchanged original
-receipt, action 3 and checkpoint retain all earlier failure and recovery commitments.
-This increment changes only that existing MCP prerequisite and this checkpoint. All other
-actions, surrounding sections, IDs, selections, models and credentials remain untouched.
-The source regression owns recurrence detection; no new lock, controller, scheduler or
-blanket update is introduced. The public qualification tree has complete byte/mode custody
-in its native recovery archive before its exact duplicate is retired. Private history
-is preserved, not treated as disposable or as proven recovered. All eight outcomes remain
-open. Review at the next safe boundary after approximately sixty active minutes and before
-closeout; do not replay unchanged successful tests or failed contribution channels.
+The complete immediate predecessor is signed `3b6823f9543a72175a1d12de171b2de99b85c67b`; its unchanged complete
+receipts, actions 3/6 and checkpoint preserve every earlier obligation. This increment closes
+only Phoenix's public delivery prerequisite and binds the already-enforced current Root MCP
+exposure. No runtime, configuration, vendor source, model, credential or user session changes.
+The native npm global updater has no asserted pin; a policy note is not a hard upgrade block.
+Use the existing source-owned retained-peer gate before deliberate official replacement.
+Complete public originals, failed tests and private recovery remain with their existing owners.
+The failed bulk-check scratch has complete compact custody before exact cleanup; do not retry
+that unchanged bulk operation. All eight outcomes remain open. At the next safe boundary and
+before closeout, advance materially changed operations rather than replay accepted tests.
 
 ## Facts
 
