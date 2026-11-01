@@ -46,6 +46,19 @@ loaded-code adoption and recovery are independent.
   global replacement guarantee. Other accepted Skills/native supply remains at its
   complete predecessor references; Humanizer is still **not uploaded** and foreground-deferred.
 
+- [Typed-source public custody and current Root reader](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_Semantica_typed_source_public_custody_and_Root_cached_reader_independent_acceptance)
+  independently verifies the complete public receipt/archive, restrictive outer metadata,
+  all 38 released paths and exactly three retained files. The original writer qualifies
+  the two authorization records and private graph/provenance preservation. Root's current
+  original MCP reader still lacks both new source-record fields: warm freshness is not
+  accepted. The archived publication entry proves one fail-closed operation, not a permanent
+  global enforcement hook. Do not repeat this closed publication or cleanup.
+- Root restored its owned background Manager launch to the pre-launch **not-running**
+  state through the original graceful Quit menu, verified PID/window absence and ended
+  both named Cua sessions. No GUI content, source update or deployment occurred. The failed
+  Git-parent prerequisite did not stop that earlier launch; complete pre/post preservation
+  is **unproved**, so this cleanup does not qualify the Hindsight GUI or the original preflight.
+
 ### Unproved scope and next actions
 
 1. **Sources; action 0 — Root/Fleet:** finish genuinely changed official/import sources
