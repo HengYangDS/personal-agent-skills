@@ -40,7 +40,10 @@ running-session effects and recovery remain separate claims.
   refusals pass in an owned no-model fixture. This is not native Skill dispatch or warm-user
   acceptance. Signed library publication and full remote file/mode readback pass. The 69-member
   public archive remains at its named native recovery owner, not in another bulk Git capture.
-  Source publication/readback and exact owned-stage cleanup are the remaining batch closeout.
+  Source `b222c23` and library `e191ee8` have signed full remote readback. Both exact owned
+  fixture/stage roots are absent; 1,045 objects (11,248,022 regular-file bytes) are retired.
+  Both compact archives retain complete originals and closeout evidence; loose duplicate
+  carriers are removed. Canonical libraries, source roots and native/private recovery remain.
   The pre-existing independent domain-modeling metadata change is preserved, not reset.
 
 - [Eight complete official Addy 0.6.15 updates](native-stable-supply-20261006.json#/native_20261101_official_addy0615_complete_supply)
