@@ -280,5 +280,96 @@
     },
     "all_eight_outcomes_open": true,
     "whole_goal_complete": false
+  },
+  "native_20261102_DI_Effect_Lychee_source_and_native_local_links_independent_acceptance": {
+    "observed_at_utc": "2026-11-01T18:23:35.345267+00:00",
+    "scope": "Independent source/config ownership and original native local-link result acceptance only. No foreign source mutation, repeated tests, runtime activation, rebase or whole-goal completion.",
+    "complete_predecessor": {
+      "commit": "1647530183e5e5d6220d5ba16fb55a2f1a6e8e07",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/4",
+      "action_UTF8_SHA256": "ced7bf31a9ca0de0395242bade48d22567ce5841b5237e2391096d1c20d74f97",
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+      "checkpoint_section": "Current checkpoint"
+    },
+    "source": {
+      "native_owner": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+      "root": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership",
+      "signed_commit": "9b408b3daeb1f84ec3c61f66c71b68fb065094db",
+      "parent": "a42aaced35ffc1316de057954bc00c4904186d67",
+      "signature_independently_verified": true,
+      "complete_committed_patch_SHA256": "32123a54f7474d432c9818326a8689a51bd6b3abdb21a28443474c8ee8a48809",
+      "exact_changed_files": 5,
+      "config_old": ".config/tooling/docs/lychee.toml",
+      "config_new": ".config/checks/lychee/lychee.toml",
+      "config_bytes": 554,
+      "config_SHA256": "7a5c78f441028d253cbb603b2b809d42b0207689612013f4d8f1ec0133ccc466",
+      "config_complete_bytes_and_Git_mode_100644_preserved": true,
+      "obsolete_six_line_sidecar_retired": "Original remains in the parent Git commit; native declaration supplies checker identity.",
+      "existing_production_and_three_test_function_AST_parity": "Exact parity after carrier-path substitution; the new public command-parser regression stubs lychee_links.run and is not the external-binary test."
+    },
+    "original_execution": {
+      "native_command": [
+        "<original selected ETHOS runtime>/python/bin/lychee",
+        "--config",
+        ".config/checks/lychee/lychee.toml",
+        "--format",
+        "json",
+        "--no-progress",
+        "--scheme",
+        "file",
+        "--include-fragments",
+        "docs/guides/reference/documentation-style-guide.md"
+      ],
+      "cwd": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership",
+      "native_exit_0": "Complete original producer command result; independently read, not rerun.",
+      "complete_local_links_stdout": "{\n  \"total\": 25,\n  \"unique\": 19,\n  \"successful\": 25,\n  \"unknown\": 0,\n  \"unsupported\": 0,\n  \"timeouts\": 0,\n  \"redirects\": 0,\n  \"remaps\": 0,\n  \"excludes\": 0,\n  \"errors\": 0,\n  \"cached\": 0,\n  \"success_map\": {},\n  \"error_map\": {},\n  \"timeout_map\": {},\n  \"suggestion_map\": {},\n  \"redirect_map\": {},\n  \"excluded_map\": {},\n  \"duration\": {\n    \"secs\": 0,\n    \"nanos\": 1712250\n  },\n  \"detailed_stats\": false\n}\n",
+      "complete_local_links_stderr": "",
+      "complete_final_pytest_stdout": "Running pytest...\nbringing up nodes...\nbringing up nodes...\n\n....                                                                     [100%]\n4 passed in 0.54s\n\nexit_code=0\n",
+      "configured_project_Python": "3.12.15",
+      "qualification": "25 successful local link checks (19 unique), no errors/cache/exclusions/timeouts; four focused tests pass. This is not remote links, hosted CI, current whole plan, installed runtime admission or exact-HEAD full proof."
+    },
+    "public_originals": [
+      {
+        "path": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/structure/semantic-owner/native-lychee-carrier-local-anchors-20261102.json",
+        "bytes": 400,
+        "sha256": "8edf415091b8db9e7c1350dd196981bb5d42baa14340239c5563d3ff3b96fe9e",
+        "mode": "0o644"
+      },
+      {
+        "path": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/structure/semantic-owner/native-lychee-carrier-local-anchors-20261102.json.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0o644"
+      },
+      {
+        "path": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/structure/semantic-owner/native-lychee-final-tests-20261101T180519Z.log",
+        "bytes": 172,
+        "sha256": "c6ddcbd74a08e456e50154030e4b4e7d86038fefb0e6d8c331d9a961e54efa45",
+        "mode": "0o644"
+      },
+      {
+        "path": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/structure/semantic-owner/native-lychee-complete-review-20261102.json",
+        "bytes": 1697,
+        "sha256": "613f66a46b6b7bc37f124ade92e2107ebd6f1db7328bd434120c4a71637908aa",
+        "mode": "0o644"
+      }
+    ],
+    "custody": {
+      "owner": "Existing DI Effect source/retention owner",
+      "current_consumer": "Native tooling-core-runtime-convergence source acceptance, original failures and pending full proof/recovery/archive.",
+      "exit_condition": "Keep complete original source/evidence and the foreign lane until its native owner releases them after declared proof, recovery and durable archival. Root does not retire, copy or clean that lane.",
+      "Root_temporary_files_created": []
+    },
+    "limits": [
+      "The original public command-parser regression is a stub; the complete real Lychee local-link stdout is a separate acceptance boundary.",
+      "The prior native plan reported eight remaining gaps; it is dated producer evidence, not a fresh plan or a completed goal.",
+      "Rebase authorization, coherent source/remaining carrier and verifier/selected-Skill admission, full Python3.12/coverage/exact-HEAD CI, security/archive/rollback and all inherited outcomes remain open.",
+      "No remote DI Effect publication, current runtime/Windows, complete source or recovery acceptance is inferred.",
+      "Context-mode source c038059 and its accepted runtime/publication regressions are unchanged and not rerun."
+    ],
+    "next_action": "Existing source owner completes remaining native carrier/verifier/Skill and candidate/base admission, then the unchanged full-source/coverage/exact-HEAD proof and recovery/archive commitments. Root accepts changed original results only.",
+    "review_date": "2026-11-03 or materially changed original source/consumer evidence",
+    "whole_goal_complete": false
   }
 }

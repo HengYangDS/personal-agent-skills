@@ -146,6 +146,15 @@ running-session effects and recovery remain separate claims.
   after complete inventory/hash/mode/owner/inode and holder checks. Source, installed supply,
   the parent and unique recovery remain preserved. The exhausted original two-task audit
   limit and pending human decision are unchanged; LOCA-25 remains `sample_only`.
+- [DI Effect native Lychee carrier and local links](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_Lychee_source_and_native_local_links_independent_acceptance)
+  now have independent source and complete-original-result acceptance. Signed `9b408b3`
+  moves the complete 554-byte config without changing its bytes or Git mode; the redundant
+  sidecar is retired, with its original retained in Git. Production and three existing test
+  functions retain exact AST parity after path substitution. The new command-parser test
+  stubs the checker; separately, the original real Lychee command reports 25 successful
+  local links (19 unique), zero failures, and the four focused tests pass. No unchanged test
+  is rerun. Full source, native admission, CI, rebase, recovery and archive remain open;
+  the foreign lane and its complete originals remain with their original owner.
 - Humanizer remains **not uploaded**. The human defers foreground use: no further upload,
   AX, browser or pixel attempt. Preserve its approved full ZIP and failed originals.
   Canvas remains separate; the Hermes Mermaid withdrawal remains intentional.
@@ -167,7 +176,8 @@ running-session effects and recovery remain separate claims.
    free-template work and remaining semantic/source/graph/vector, consent, GUI/catalog and full recovery.
    Preserve approximately 94 model bodies plus one deterministic page and earlier metadata.
    CJK prose/digest is unaccepted; the completed Page-router review is not another prerequisite.
-5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** resolve stale-base/tool-carrier
+5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** reuse the closed Lychee
+   source/local-link increment; resolve remaining carrier/verifier/Skill and candidate/base
    admission, then finish full source, Python 3.12, coverage, exact-head CI and rollback/archive.
 6. **MEMORY — its original owner; action 5:** complete all six Repair2, original browser/citations,
    whole-chain identity/budget and each official replacement/recovery gate.
@@ -179,16 +189,14 @@ running-session effects and recovery remain separate claims.
 
 ### Complete predecessor and retrospective
 
-The complete immediate predecessor is signed `a55c1784f216a8e03040cd0785557d768ca1e468`; its full checkpoint,
-actions and receipts preserve every inherited obligation. This increment closes the complete
-Agent Reach 1.6.1 source/native upgrade and Manager 1.43.2 bridge binding, not all eight outcomes.
-The original native signer must be used; a per-command override failed before commit creation
-and was removed without changing credentials or signing configuration. Native installer
-metadata regeneration is qualified separately from publisher-file integrity. Original public
-evidence has full archive custody before exact scratch cleanup; its active wheel/archive and
-foreign supplier inputs remain retained. Reuse accepted context-mode regressions; deliberate
-new stable promotion still requires retained-peer qualification. A policy note is not a
-host-wide npm pin. Continue materially changed owner actions rather than repeat accepted tests.
+The complete immediate predecessor is signed `1647530183e5e5d6220d5ba16fb55a2f1a6e8e07`; its full checkpoint,
+actions and linked receipts retain all eight outcome commitments. This increment independently
+accepts one changed adopter carrier and the complete original native local-link result. The
+parser regression is not confused with real binary execution. No foreign source, runtime,
+lock, model, credential, private store or session is changed. Existing context-mode production
+repairs and native publication tests remain accepted and are not replayed; neither the native
+source gate nor a policy note is a host-wide npm pin. Preserve original recovery/evidence
+custody and continue only changed remaining owner actions.
 
 ## Facts
 
