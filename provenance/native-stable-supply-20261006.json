@@ -14752,5 +14752,113 @@
       "all_source_library_archive_and_foreign_parents_preserved": true,
       "pending_owned_handles": 0
     }
+  },
+  "native_20261102_Setapp_OrbStack_current_native_versions_and_no_reinstall_admission": {
+    "observed_at_utc": "2026-11-01T18:36:00.230776+00:00",
+    "scope": "Read-only current App/version/signature/native-runtime acceptance and rejection of an unnecessary reinstall premise. Not a new installer, payload-download equality, GUI journey, update actor or whole-goal completion.",
+    "complete_predecessor": {
+      "commit": "6b17756c31dc48bfac0b45001028f6ae6bb8d326",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/6",
+      "action_UTF8_SHA256": "cd5686064b2cebd8ab184c058ed0173f8f67872e8f32b2c98373774bac6ecdc1",
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+      "checkpoint_section": "Current checkpoint"
+    },
+    "source_and_owner": {
+      "native_installation_owner": "Existing Homebrew casks and their declared native auto-updates; no installation-owner migration or receipt edit.",
+      "native_read_only_calls": [
+        "brew outdated --formula --json=v2",
+        "brew outdated --cask --greedy --json=v2",
+        "brew info --cask --json=v2 setapp orbstack"
+      ],
+      "current_catalog_limit": "Current native Homebrew catalog observation; no all-workstation/latest-vendor/zero-vulnerability verdict.",
+      "formula_outdated_entries": 0,
+      "cask_outdated_entries": 2,
+      "diagnosed_boundary": "Both auto-updating Apps already match their current cask version, while Homebrew keeps older installation receipts. An outdated receipt is not evidence that the live executable needs replacement."
+    },
+    "Apps": [
+      {
+        "name": "Setapp",
+        "bundle": "/Applications/Setapp.app",
+        "bundle_id": "com.setapp.DesktopClient",
+        "actual_short_version": "3.58.0",
+        "actual_build": "163",
+        "cask_version": "3.58.0,163,1793295893",
+        "cask_installed_receipt": "3.57.0,160,1791889728",
+        "auto_updates": true,
+        "cask_source_url": "https://dl.devmate.com/com.setapp.DesktopClient/163/1793295893/Setapp-163.zip",
+        "declared_archive_SHA256": "6ba837eb381d25be0b566016d554d60c0b7430bbcf60a33c6658948c646a50f2",
+        "archive_downloaded_or_compared": false,
+        "Info_plist_SHA256": "a9e0eebdae868f4de3c525f317f1875c0aae462e933bcf07947628293ed5bf5d",
+        "main_executable_SHA256": "52fb2595e84b19d38fb9757ed1f3bb266b2157941d9244fdc22aa173eb56b914",
+        "main_executable_bytes": 12199056,
+        "main_executable_inode": 4214155597,
+        "native_codesign_deep_strict_exit": 0,
+        "native_signer": "Developer ID Application: Setapp Limited (MEHY5QF425)",
+        "native_TeamIdentifier": "MEHY5QF425",
+        "native_spctl_exit": 0,
+        "complete_spctl_result": "/Applications/Setapp.app: accepted\nsource=Notarized Developer ID\n",
+        "exact_name_running_processes": 0,
+        "GUI_or_account_use_proved": false
+      },
+      {
+        "name": "OrbStack",
+        "bundle": "/Applications/OrbStack.app",
+        "bundle_id": "dev.kdrag0n.MacVirt",
+        "actual_short_version": "2.2.5",
+        "actual_build": "21124",
+        "cask_version": "2.2.5,21124",
+        "cask_installed_receipt": "2.2.4,21120",
+        "auto_updates": true,
+        "cask_source_url": "https://cdn-updates.orbstack.dev/arm64/OrbStack_v2.2.5_21124_arm64.dmg",
+        "declared_archive_SHA256": "f2b887d26a21e0a12147eb005297782794b26f461f77c6b9cdfb57f576ad5e6d",
+        "archive_downloaded_or_compared": false,
+        "Info_plist_SHA256": "89c51533d9124fd546fa0926e07cc540c4a0a20456d1e4934671fa9908b50559",
+        "main_executable_SHA256": "48e096f309541c42ff9aa029dd1afae06bcae2875aa4a6c1ca273f79d44d9738",
+        "main_executable_bytes": 35278256,
+        "main_executable_inode": 3872042292,
+        "observed_running_pid": 1373,
+        "observed_loaded_main_executable_inode": 3872042292,
+        "native_codesign_deep_strict_exit": 0,
+        "native_signer": "Developer ID Application: Orbital Labs, LLC (U.S.) (HUAQ24HBR6)",
+        "native_TeamIdentifier": "HUAQ24HBR6",
+        "native_spctl_exit": 0,
+        "complete_spctl_result": "/Applications/OrbStack.app: accepted\nsource=Notarized Developer ID\n",
+        "native_version_command": "/opt/homebrew/bin/orbctl version",
+        "complete_native_version_result": "Version: 2.2.5 (2020500)\nCommit: bf842321f95fc3ca7cda3227bf0cd41cb188c471 (v2.2.5)\n",
+        "native_status_command": "/opt/homebrew/bin/orbctl status",
+        "complete_native_status_result": "Running\n",
+        "container_volume_or_private_state_bodies_read": false
+      }
+    ],
+    "decision": {
+      "installer_upgrade_reinstall_restart_stop_or_zap": false,
+      "native_cask_receipts_edited": false,
+      "foreground_or_user_sessions_changed": false,
+      "reason": "No version gap is demonstrated on either actual App. Retain the current native installations and running OrbStack; continue other unaccepted supply/recovery obligations.",
+      "existing_procedure_owner": "skills/agent-workstation-status/SKILL.md already requires exact executable/owner/native-runtime version qualification; no duplicated controller or new policy is added."
+    },
+    "diagnostic_limits": {
+      "one_caller_error": "orbctl --version is unsupported; the original returned help declares version. The corrected documented orbctl version succeeds; no lifecycle effect or retry of the invalid call.",
+      "Brew_cat_result": "Both attempted native cat calls returned {}, not Ruby source. They do not qualify installer behavior; actual brew info cask metadata is used.",
+      "signature_output_boundary": "Native deep/strict verification exits0 on the exact bundles. Verbose verifier output was only partially displayed; no complete verbose-log archive is asserted. Signer and notary results are complete.",
+      "not_proved": [
+        "The identity/time of the updater that replaced either App",
+        "Exact bytes against the currently declared downloadable archives",
+        "Full embedded-dependency vulnerability assessment",
+        "Setapp GUI/account continuity or OrbStack container/volume/history recovery",
+        "All native supply, original-consumer and eight-goal completion"
+      ]
+    },
+    "custody_and_housekeeping": {
+      "source_of_public_observations": "This original Codex turn and the complete compact native version/status/notary/signature metadata in this existing receipt. Native App/cask/runtime/private stores stay with their original owners.",
+      "Root_temporary_files_or_processes_retained": [],
+      "no_private_bodies_secret_values_or_secret_hashes_read": true,
+      "no_App_cask_or_service_mutation_invoked": true,
+      "exit_condition": "Immutable signed receipt retains this dated acceptance; reopen only when the actual package/runtime or selected current source changes, not merely for an old Homebrew receipt."
+    },
+    "next_action": "Reuse this two-App current-version admission without reinstall/restart or metadata surgery. Existing native owners finish remaining genuine source/version, original logical-session use/withdraw/refusal/restore and full recovery duties.",
+    "review_date": "2026-11-03 or changed native package/runtime/source",
+    "whole_goal_complete": false
   }
 }

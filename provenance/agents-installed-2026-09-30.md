@@ -155,6 +155,15 @@ running-session effects and recovery remain separate claims.
   local links (19 unique), zero failures, and the four focused tests pass. No unchanged test
   is rerun. Full source, native admission, CI, rebase, recovery and archive remain open;
   the foreign lane and its complete originals remain with their original owner.
+- [Setapp and OrbStack actual native versions](native-stable-supply-20261006.json#/native_20261102_Setapp_OrbStack_current_native_versions_and_no_reinstall_admission)
+  close two false upgrade candidates, not an installer or recovery journey. Actual Setapp
+  3.58.0/build 163 and OrbStack 2.2.5/build 21124 match their current native casks; both
+  deep/strict signatures and notarization pass. OrbStack native version/status and the
+  loaded main-executable inode agree with the current package. Homebrew retains older
+  installation receipts for these auto-updating Apps. Neither App is reinstalled, receipts
+  are not edited, and OrbStack/container services are not restarted to align metadata.
+  Full archive-byte equality, embedded vulnerabilities, GUI/account and history recovery
+  remain unproved. No private stores, foreground, sessions or source packages are changed.
 - Humanizer remains **not uploaded**. The human defers foreground use: no further upload,
   AX, browser or pixel attempt. Preserve its approved full ZIP and failed originals.
   Canvas remains separate; the Hermes Mermaid withdrawal remains intentional.
@@ -189,14 +198,13 @@ running-session effects and recovery remain separate claims.
 
 ### Complete predecessor and retrospective
 
-The complete immediate predecessor is signed `1647530183e5e5d6220d5ba16fb55a2f1a6e8e07`; its full checkpoint,
-actions and linked receipts retain all eight outcome commitments. This increment independently
-accepts one changed adopter carrier and the complete original native local-link result. The
-parser regression is not confused with real binary execution. No foreign source, runtime,
-lock, model, credential, private store or session is changed. Existing context-mode production
-repairs and native publication tests remain accepted and are not replayed; neither the native
-source gate nor a policy note is a host-wide npm pin. Preserve original recovery/evidence
-custody and continue only changed remaining owner actions.
+The complete immediate predecessor is signed `6b17756c31dc48bfac0b45001028f6ae6bb8d326`; its full checkpoint,
+actions and linked receipts retain all eight outcome commitments. This increment qualifies
+two actual App versions and their native signatures/entrypoints, rejecting a needless
+reinstall based on old Homebrew receipts. No installer, receipt edit, App/service restart,
+private-store access or user-session operation is invoked. This is current-version
+acceptance only; full source, original-consumer lifecycle, recovery and all other duties
+remain open. Reuse unchanged accepted tests and finish only changed remaining owner actions.
 
 ## Facts
 
