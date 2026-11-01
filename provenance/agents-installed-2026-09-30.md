@@ -14,6 +14,19 @@ running-session effects and recovery remain separate claims.
 
 ### Facts and evidence
 
+- [Actual RepoWise 0.60 Linux runtime qualification](provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_RepoWise060_actual_Linux_runtime_and_stale_Root_bridge_independent_acceptance)
+  matches all 2,462 complete official publisher members/execute bits and all 135 exact
+  resolved version pairs. The original writer separately qualifies canonical 67-table,
+  1,810-vector and native-config preservation; Root does not read private stores. Current
+  Root still returns contract 3, so the old bridge and warm Hermes cutover stay unproved.
+  The 12,492-byte constants document and 11,765-byte repository essay are different targets,
+  not a demonstrated truncation. Complete originals and the corrected comparison remain
+  in custody. Six released writer paths and three test containers are independently absent;
+  the original shared predecessor remains for warm recovery. Ten complete public Root
+  originals are archived and the exact 11-object stage is absent. Context-mode
+  source/prepack recurrence guards and four installed file hashes/modes/owners remain
+  accepted, but the original repair reload is not proved. No product call, migration,
+  passing suite, unsafe UI control or whole-daemon restart is repeated.
 - [Official OMX 0.21.45 program-only upgrade](skill-stack-doctor/omx-native-cache-only-20261028.json#/native_20261102_OMX02145_original_program_cutover_and_recurrence_acceptance)
   is installed through the existing npm owner. The new official empty-matcher regression fails
   on unchanged predecessor product code and passes on the candidate; all 75 original Hook tests
@@ -253,32 +266,35 @@ running-session effects and recovery remain separate claims.
 3. **Consumer lifecycle — Fleet/Root; action 2:** finish changed complete reads, native
    reference/export/policy reconciliation, withdrawal/refusal/restoration and warm/window/crash
    recovery. Reopen failed GUI paths only on a materially changed supported entrance.
-4. **MCP — existing native owners; action 3:** preserve native historical recovery and submit
-   the qualified repair when the official channel opens; gate a new stable replacement on
-   retained-peer startup. Independently complete deterministic/missing-source/
-   free-template work and remaining semantic/source/graph/vector, consent, GUI/catalog and full recovery.
-   Preserve approximately 94 model bodies plus one deterministic page and earlier metadata.
-   CJK prose/digest is unaccepted; the completed Page-router review is not another prerequisite.
+4. **MCP — existing native owners; action 3:** refresh the original Root bridge and warm
+   Hermes connection safely to stock060, then complete exact85/current source, graph,
+   document, vector, consent, GUI and recovery acceptance. Preserve private preimages and
+   the still-consumed original fallback. Context-mode source/prepack guards are accepted;
+   original current-code reload, same-connection refusal/restoration, official contribution
+   and remote CI remain unproved. Do not retry unchanged controls or bypass their refusal.
 5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** reuse the closed Lychee
    source/local-link increment; resolve remaining carrier/verifier/Skill and candidate/base
    admission, then finish full source, Python 3.12, coverage, exact-head CI and rollback/archive.
 6. **MEMORY — its original owner; action 5:** complete all six Repair2, original browser/citations,
    whole-chain identity/budget and each official replacement/recovery gate.
-7. **Stable supply — original installation owners; action 6:** reuse complete Inspect/Graphify
-   and Phoenix acceptance, then finish remaining Pandoc/runtime/linker,
-   Magpie preservation and service/warm/guest/callback/version/rollback duties.
+7. **Stable supply — original installation owners; action 6:** reuse the accepted actual
+   stock060 Linux and OMX0.21.45 native program qualification. Finish only remaining
+   Pandoc/runtime/linker, Magpie, service/warm/guest/callback/version/rollback duties;
+   do not replay closed supply, fixtures, setup or exact cleanup.
 8. **Housekeeping — each changed owner; action 7:** complete signed full remote readback and exact
    released-residue cleanup after custody; preserve protected sessions, foreign work and recovery.
 
 ### Complete predecessor and retrospective
 
-The complete immediate predecessor is signed `6b17756c31dc48bfac0b45001028f6ae6bb8d326`; its full checkpoint,
-actions and linked receipts retain all eight outcome commitments. This increment qualifies
-two actual App versions and their native signatures/entrypoints, rejecting a needless
-reinstall based on old Homebrew receipts. No installer, receipt edit, App/service restart,
-private-store access or user-session operation is invoked. This is current-version
-acceptance only; full source, original-consumer lifecycle, recovery and all other duties
-remain open. Reuse unchanged accepted tests and finish only changed remaining owner actions.
+The complete immediate predecessor is signed `01c1d14982049b38bd0ab98d26100291bbf979ce`; its full checkpoint,
+actions and linked receipts preserve every inherited outcome. This increment independently
+qualifies the actual stock060 Linux package, exact versions, public archive custody and
+released residue. A failed comparison was traced to two different document/tool identities,
+not asserted as a product defect; neither native result was rerun. Original Root/warm-client
+cutover and context-mode repair reload remain unproved. Source recurrence guards are real
+native tests/packaging constraints, not OS-wide protection from independent npm replacement.
+Reuse unchanged passing gates, preserve protected sessions/private recovery and advance only
+a materially changed original-consumer entrance. All eight outcomes remain open.
 
 ## Facts
 

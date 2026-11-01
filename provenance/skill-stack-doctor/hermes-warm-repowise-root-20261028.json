@@ -1236,5 +1236,215 @@
     "review_date": "2026-11-03 or materially changed original consumer/source evidence",
     "all_eight_outcomes_open": true,
     "whole_goal_complete": false
+  },
+  "native_20261102_RepoWise060_actual_Linux_runtime_and_stale_Root_bridge_independent_acceptance": {
+    "observed_at_utc": "2026-11-01T21:19:15.204097+00:00",
+    "scope": "Independent actual Linux package/runtime/public custody qualification, not original warm-client cutover, full85 freshness or complete historical recovery.",
+    "predecessor": {
+      "commit": "01c1d14982049b38bd0ab98d26100291bbf979ce",
+      "path": "provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json",
+      "pointer": "/native_20261102_RepoWise060_original_UV_cutover_and_cleanup_independent_acceptance"
+    },
+    "actual_native_runtime": {
+      "container": "4c223658ba65fc76af866943b6fb5ea2928e580670269bd49f1260c648c683a9",
+      "image": "sha256:33b2d74ea7506616bb92ae6a25975acfe916c10f27147c963d60475f71c0014f",
+      "running": true,
+      "network": "none",
+      "capabilities_dropped": [
+        "ALL"
+      ],
+      "no_new_privileges": true,
+      "source_and_canonical_database_mounts": "Read-only; original omissions writable, as observed in selected native Docker inspect.",
+      "complete_official_members": 2462,
+      "all_bytes_and_executable_bits_equal": true,
+      "extra_noncache_source_files": [],
+      "all_exact_versions": 135,
+      "Python_line": "Original Python3.12",
+      "no_product_import_or_private_store_reads": true,
+      "limits": "Publisher comparison independently covered bytes/execute bits, not full Unix modes/UID/GID."
+    },
+    "original_Root_consumer": {
+      "tool": "get_overview",
+      "include": [
+        "content",
+        "scope"
+      ],
+      "bytes": 11765,
+      "sha256": "f63f14ca6f81236f7ca21e532ef6c094ad968561c3565e7478fac372f3ab20a9",
+      "contract_version": 3,
+      "current_code_reloaded": false
+    },
+    "caller_diagnostic": {
+      "wrong_compared_target": {
+        "tool": "get_context",
+        "target": "hermes_constants.py",
+        "include": [
+          "full_doc"
+        ],
+        "bytes": 12492,
+        "sha256": "26713a59ff8140d7ce3c91173937bc3bfa9546c790631bf201a5fc107ebb38ba"
+      },
+      "correction": "The12492-byte result is the hermes_constants.py document from get_context, not the11765-byte repository essay from get_overview. No truncation defect inferred; no repeat tool call or migration.",
+      "complete_full_overview_source_parity": "Not independently compared; the complete native result is retained."
+    },
+    "native_writer_attributed_acceptance": {
+      "complete_public_originals": [
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise060-official-stable-admission-20261102/native-central-stock060-four-tool-invocations.json",
+          "bytes": 1286,
+          "sha256": "d21bbb5e9fc8aabebfdb8655b5ad0196f953455bd976d5657687a29b82f3a189",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise060-official-stable-admission-20261102/native-central-stock060-reader-acceptance.json",
+          "bytes": 2911,
+          "sha256": "b21445138876f7ab0596d945e3e600bb61a47bf9f92ca5481d447a0cae456ac5",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise060-official-stable-admission-20261102/native-central-stock060-get_context-complete-text-content.json",
+          "bytes": 15032,
+          "sha256": "a3122371239f653636634174d73551f67f2da9d94d7d06bff3470df5a91bc5d2",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise060-official-stable-admission-20261102/native-central-stock060-get_overview-complete-text-content.json",
+          "bytes": 8015,
+          "sha256": "70f2fc8fb6f4303e86c5e3ef398adc3495b16d0eabcd28fdbde6d0a28ccc16ac",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise060-official-stable-admission-20261102/native-canonical-stock060-schema-upgrade-acceptance.json",
+          "bytes": 1039,
+          "sha256": "aff8dfb483b088fd236f4191a3557f18768ba7f3d88c10447c5dd0096902a628",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise060-official-stable-admission-20261102/native-central-MCP-config-stock060-acceptance.json",
+          "bytes": 685,
+          "sha256": "1b73354c7b17b2b9cbba032df7fd5289c016db2210a6d2146539d62ae626f306",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise060-official-stable-admission-20261102/native-Hermes-stock060-MCP-test-acceptance.json",
+          "bytes": 613,
+          "sha256": "6f5b1f0d0b8722bd8d1e93bc2fffc9552b1a9b1e6f65e64780eaaa08d338fb10",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise060-official-stable-admission-20261102/native-stock060-runtime-cleanup-acceptance.json",
+          "bytes": 2040,
+          "sha256": "446edacf36a40bd0366eadc9b46c8d1718c3810001dd481db5099cf4e1431ae7",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise060-official-stable-admission-20261102/native-stock060-final-runtime-binding.json",
+          "bytes": 1419,
+          "sha256": "afbba0e306e9347131814863a5b5f418b5371fc7ad41768e576f771f6c6b5798",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise060-official-stable-admission-20261102/native-owned-precutover-reader-retirement-acceptance.json",
+          "bytes": 376,
+          "sha256": "5f74f422121625af69963ae232841e0be4e91203dc7154b546a925e05e842c9a",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise060-official-stable-admission-20261102/actual-Linux-stock060-advisory-admission.json",
+          "bytes": 1880,
+          "sha256": "610946c2ccba75a9a0e0a7366abe643fafb8a5d65d2d3d711edcaacbd9dcc741",
+          "mode": 420,
+          "uid": 501,
+          "gid": 20
+        }
+      ],
+      "canonical_schema": "Original writer reports all67 tables, rows/columns, PageHistory/archives/pending jobs and1810 vectors preserved; only native content_hash/pinned and stamp added. Private preservation is writer-qualified, not a Root DB read.",
+      "central_config": "Original writer changed image/version only with native schema and inverse-byte-exact acceptance; credentials/unrelated fields preserved.",
+      "native_CLI_and_Hermes_MCP_test": "Four original tools and original hermes mcp test pass; not warm renderer acceptance.",
+      "known_advisories": "Six existing OSV metadata matches before/after, none new; not binary reachability or absence of vulnerabilities."
+    },
+    "cleanup_independent": {
+      "six_writer_released_paths_absent": true,
+      "three_retired_test_container_ids_absent": [
+        "200e3b1f39d9dc8578f7d7d99fd7584a99f45cdb6ff316708fc0e63dd3df56d6",
+        "b27308dee55d197196d8475176b34a8eb47722e347cf7d7f02a4bad1827478ac",
+        "7decff7651d53ea8e085b2ed41a6bb923dcf9df52824dfabe1f6d443bff0a74d"
+      ],
+      "private_preimage": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise060-official-stable-admission-20261102/native-canonical-schema-upgrade-recovery/complete-original67-table-preimage.db",
+        "exists": true,
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "body_not_read_or_hashed": true
+      },
+      "public_build_archive": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise060-official-stable-admission-20261102/complete-native-Linux-build-context.tar.gz",
+        "sha256": "12086f3395743ff7dfb5bd0c7b3cb1caa2d7f34bba1a7949cb8c639a5a6dc409",
+        "all_native_archive_members_complete": 16,
+        "official_wheel_sha256": "fe18f010b6b297632d4cabe048fd089274f7893c4ad719ba8cf41e2f2b10516c"
+      },
+      "shared_predecessor_preserved": "95dd77abe31ade866e5bce3e9dcb96152557732c46cb386e987a6c2f0ac57709 remains running for the unaccepted original warm bridge/fallback."
+    },
+    "context_mode_recurrence_boundary": {
+      "current_four_installed_hashes_full_modes_and_owners_equal": true,
+      "source": "995f50d2ce77f9fc95af6d713f3d07131a0d6b35",
+      "native_guard": "Reuse complete predecessor evidence at provenance/capability-admission/context-mode-embedded-native-reload-20261102.json#/recurrence_mechanism: shared-store/session-scope correction and mandatory native prepack regression.",
+      "existing_Root_PID": 95789,
+      "parent_PID": 92612,
+      "original_loaded_repair_proved": false,
+      "not_host_wide_npm_replacement_enforcement": true,
+      "no_safety_refusal_bypass_or_unchanged_reload_retry": true
+    },
+    "custody": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/artifacts/repowise060-current-root-native-acceptance-20261102/public-native-runtime-and-caller-diagnostic.tar.gz",
+      "bytes": 148402,
+      "sha256": "ddd27f358d03d6edaf5783cf3468adc5b6a2fefb03f4543b8e985a4eb6d3e617",
+      "mode": 384,
+      "members": 11,
+      "complete_file_bytes_modes_uid_gid_equal": true,
+      "consumer": "Existing Skills Root stock060 public qualification, original MCP warm cutover and caller-diagnostic custody",
+      "exit_condition": "Retain complete originals until original warm consumer/stock060 preservation closure and its recovery owner release them",
+      "manifest_path": "/Users/yheng/projects/personal-agent-skills/build/artifacts/repowise060-current-root-native-acceptance-20261102/cleanup-manifest.json"
+    },
+    "housekeeping": {
+      "at_utc": "2026-11-01T21:18:08.488630+00:00",
+      "exact_stage_absent": true,
+      "removed_objects": 11,
+      "no_follow_manifest_qualified": true,
+      "lsof_exit": 1,
+      "lsof_stdout_stderr_empty": true,
+      "archive_preserved": true,
+      "protected_parent_and_writer_roots_preserved": true
+    },
+    "unproved": [
+      "Original Root bridge and warm Hermes renderer loaded stock060",
+      "Exact85/source/graph/document/vector and current health recomputation",
+      "Root current context-mode repair reload, original same-connection refusal/restoration",
+      "Official context-mode upstream PR/merge and remote CI acceptance"
+    ],
+    "next_action": "Existing original native client writers complete safe target-scoped stock060/context-mode refresh and current-source/85 acceptance. Root independently qualifies changed public originals. Preserve user sessions, models, credentials, source restrictions, full failures and private recovery; no whole-daemon restart or new controller.",
+    "review_date": "2026-11-03 or materially changed original-client/source evidence",
+    "whole_eight_outcome_goal_complete": false
   }
 }
