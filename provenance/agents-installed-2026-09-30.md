@@ -29,6 +29,20 @@ running-session effects and recovery remain separate claims.
   while their official source binding advances to v1.43.2. All 272 IDs and 591 choices agree.
   Keep the background native App; neither bridge equality nor static reads prove general GUI use.
 
+- [Complete official Matt Pocock v1.3.2 source and recovery](native-stable-supply-20261006.json#/native_20261102_Matt132_complete_source_binding_and_recovery)
+  corrects the active lineage and two stale recovery source rows for codebase-design and
+  improve-codebase-architecture. Both complete packages already matched the current official
+  release on entry; they were not needlessly re-updated. All nine files/notices, 17 literal
+  selected aliases and 83 file objects match; all 272 IDs and 591 choices remain preserved.
+  The original no-force Manager binds the latter package to its necessary complete licensed
+  Git distribution; the former binding is retained. Original update/withdrawal/restoration/old
+  rollback and 36 complete Codex fs/readFile results plus two same-connection filesystem
+  refusals pass in an owned no-model fixture. This is not native Skill dispatch or warm-user
+  acceptance. Signed library publication and full remote file/mode readback pass. The 69-member
+  public archive remains at its named native recovery owner, not in another bulk Git capture.
+  Source publication/readback and exact owned-stage cleanup are the remaining batch closeout.
+  The pre-existing independent domain-modeling metadata change is preserved, not reset.
+
 - [Eight complete official Addy 0.6.15 updates](native-stable-supply-20261006.json#/native_20261101_official_addy0615_complete_supply)
   and two shared originals are applied through their original owners. All 25 Addy packages
   match complete publisher bytes, notices and modes; seventeen unchanged packages stay untouched.
@@ -95,9 +109,9 @@ running-session effects and recovery remain separate claims.
 
 ### Unproved scope and next actions
 
-1. **Sources and five consumers — Root/Fleet; action 0:** reuse this complete Addy
-   source/shared-reference qualification, then finish remaining official/import currency
-   and changed-source original-consumer acceptance.
+1. **Sources and five consumers — Root/Fleet; action 0:** reuse the complete Matt/Addy
+   source, native binding and recovery qualification; finish only remaining genuinely changed
+   official/import sources and changed-source original-consumer acceptance.
    Preserve complete sources, notices, IDs, choices and stricter/manual/disabled policies.
 2. **Useful work — Fleet/Root; action 1:** complete source-faithful tasks and effective
    permitted selection in the original logical conversations; closed model budgets stay closed.

@@ -1,21 +1,21 @@
 {
   "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
   "package": "codebase-design",
-  "observed_at_utc": "2026-10-08T17:47:18.159528+00:00",
+  "observed_at_utc": "2026-11-01T16:25:51.284330+00:00",
   "source_class": "Complete original publisher package; unchanged root MIT notice included. Historical host terminology substitution is retired, not original authorship.",
   "publisher": {
     "repository": "https://github.com/mattpocock/skills",
-    "commit": "24fe0ef7737efae15c87225755e9f6f5965e4888",
+    "commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
     "package_path": "skills/engineering/codebase-design",
     "license": "MIT",
     "root_license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
     "file_git_blobs": {
+      "DESIGN-IT-TWICE.md": "aebdc9f8c05b40d7832de38e2fd8380e1e5507ac",
       "SKILL.md": "3f63c8146dd2604b419c929e9876b90c30d410e9",
       "DEEPENING.md": "cd94075cfd754d147555c5d747a16431ed4c7dd8",
-      "DESIGN-IT-TWICE.md": "d0990138c35c800bd821289a73115e52680c1620",
       "agents/openai.yaml": "3180715edb37f6e96bec42f92f00169faa8886ef"
     },
-    "stable_tag": "v1.3.1"
+    "stable_tag": "v1.3.2"
   },
   "host_adaptation": {
     "selected_package_path": "skills/codebase-design",
@@ -31,19 +31,19 @@
   },
   "selected_package": {
     "files_sha256": {
+      "DESIGN-IT-TWICE.md": "c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a",
+      "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
       "SKILL.md": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
       "DEEPENING.md": "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1",
-      "DESIGN-IT-TWICE.md": "52b52e75655a27aea59c6966b410bac82448968ad46ef1ebb9f07c274e3ae010",
-      "agents/openai.yaml": "edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f",
-      "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+      "agents/openai.yaml": "edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f"
     },
     "file_count": 5,
     "publisher_license_included": true,
     "publisher_sources_byte_exact": true
   },
   "task_baseline": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/mattpocock-migration-2026-09-30/before-task.json",
-  "deployment_plan": "Preserve the current sixteen explicit Manager selections and all independent native references; do not broaden deployment.",
-  "acceptance_limit": "Complete stable publisher source and original native fixture update/withdrawal/refusal/restoration/rollback accepted. Live migration and affected reader acceptance are recorded separately; useful-task benefit, natural triggering and active-user-session refresh are not implied.",
+  "deployment_plan": "Preserve the current 15 explicit Manager selections, literal targets and native references; do not broaden deployment.",
+  "acceptance_limit": "Current v1.3.2 full publisher bytes/modes/notices, original Manager full-entry reads and selected filesystem aliases pass. Original Manager update/withdrawal/restoration/old-package rollback and same-connection Codex fs/readFile complete reads/refusals pass in an owned no-model fixture. Warm user-session Skill discovery, actual invocation/use and current lifecycle remain unproved; historical accepted journeys remain at their original records.",
   "update_boundary": "Compare the complete latest stable publisher package, preserve source notices and explicit choices, and use the original Manager same-ID update. No nonessential publisher edits, force replacement or remove/reinstall. Qualify original native references, complete reads and rollback; retain current project-local policy.",
   "manager_migration_2026_09_30": {
     "accepted_at_utc": "2026-09-30T04:38:48.076878+00:00",
@@ -367,5 +367,23 @@
     },
     "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
     "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "current_source": {
+    "type": "git",
+    "ref": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/codebase-design",
+    "subpath": "skills/codebase-design",
+    "branch": "main",
+    "observed_distribution_revision": "cfbd02f771ae2bcb5b42ea90c3f62de5b93fdcfd",
+    "reason": "The original Git-subdirectory source excludes the root MIT notice. This existing distribution supplies complete unchanged publisher files and that unchanged notice; publisher identity remains mattpocock/skills. No force or publisher edit."
+  },
+  "official_v132_native_acceptance_20261102": {
+    "evidence": "provenance/native-stable-supply-20261006.json#/native_20261102_Matt132_complete_source_binding_and_recovery",
+    "full_predecessor": {
+      "commit": "cfbd02f771ae2bcb5b42ea90c3f62de5b93fdcfd",
+      "path": "provenance/codebase-design/lineage.json"
+    },
+    "publisher_instruction_changes": "Only the official fresh-context wording; no local semantic or formatting changes.",
+    "manual_only_policies_preserved": false,
+    "whole_goal_complete": false
   }
 }

@@ -1,22 +1,22 @@
 {
   "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
   "package": "improve-codebase-architecture",
-  "observed_at_utc": "2026-10-07T10:04:24.543687+00:00",
+  "observed_at_utc": "2026-11-01T16:25:51.284330+00:00",
   "source_class": "Complete unmodified publisher package at the latest verified stable release; prior host terminology adaptation retained only as recovery evidence.",
   "publisher": {
     "repository": "https://github.com/mattpocock/skills",
-    "commit": "24fe0ef7737efae15c87225755e9f6f5965e4888",
+    "commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
     "package_path": "skills/engineering/improve-codebase-architecture",
     "license": "MIT",
     "root_license_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
     "file_git_blobs": {
+      "SKILL.md": "f1eabb568464f03ae79a3346fc1918fdde6d8285",
       "HTML-REPORT.md": "e39e8255b8797cf8257d014fb6658fb533f3a399",
-      "SKILL.md": "44cc7d3136c44534d68ac523fa6cd37e759d2846",
       "agents/openai.yaml": "706fdca096da5937fe57875a9154017d50668c42"
     },
-    "release_tag": "v1.3.1",
-    "release_url": "https://github.com/mattpocock/skills/releases/tag/v1.3.1",
-    "release_published_at_utc": "2026-10-04T12:48:18Z"
+    "release_tag": "v1.3.2",
+    "release_url": "https://github.com/mattpocock/skills/releases/tag/v1.3.2",
+    "release_published_at_utc": "2026-10-29T10:27:41Z"
   },
   "host_adaptation": {
     "selected_package_path": "skills/improve-codebase-architecture",
@@ -33,7 +33,7 @@
   "selected_package": {
     "files_sha256": {
       "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
-      "SKILL.md": "552240a5ab5cec6b67c15dd1ad6e9f6962b1bca6ce870059a8c2713760c20392",
+      "SKILL.md": "35b03a3db61e0f5aa333ea59b54963e45a3d2ace6649b2ef4f9576603e2582a6",
       "HTML-REPORT.md": "581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528",
       "agents/openai.yaml": "c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1"
     },
@@ -42,8 +42,8 @@
     "all_publisher_files_original": true
   },
   "task_baseline": null,
-  "deployment_plan": "Selected for original Manager Codex and Claude consumers; preserve both original manual-only invocation constraints. Hermes has no projection.",
-  "acceptance_limit": "Complete original publisher source, actual-HOME same-connection Codex/Claude catalogs and full-read withdrawal/refusal/restoration, plus root manual architecture-report review are accepted. Running Desktop, natural triggering, the follow-up grilling loop and implemented-refactor benefit are not claimed.",
+  "deployment_plan": "Preserve the current 2 explicit Manager selections, literal targets and native references; do not broaden deployment.",
+  "acceptance_limit": "Current v1.3.2 full publisher bytes/modes/notices, original Manager full-entry reads and selected filesystem aliases pass. Original Manager update/withdrawal/restoration/old-package rollback and same-connection Codex fs/readFile complete reads/refusals pass in an owned no-model fixture. Warm user-session Skill discovery, actual invocation/use and current lifecycle remain unproved; historical accepted journeys remain at their original records.",
   "update_boundary": "Compare the complete latest official stable publisher tree, all files/modes/notices and current native selections before same-ID Manager updates. Preserve Codex/Claude choices and both original manual-only policies.",
   "manager_migration_2026_09_30": {
     "accepted_at_utc": "2026-09-30T04:38:48.076878+00:00",
@@ -58,8 +58,8 @@
     "level": "medium",
     "basis": "The installed instructions may create or edit task-owned local files, code, configuration, or derived artifacts.",
     "controls": "Resolve the exact owner and target before writing; use focused tests, content checks, and a reversible local change.",
-    "reviewed_entry_sha256": "552240a5ab5cec6b67c15dd1ad6e9f6962b1bca6ce870059a8c2713760c20392",
-    "reviewed_at_utc": "2026-10-07T10:04:24.543687+00:00",
+    "reviewed_entry_sha256": "35b03a3db61e0f5aa333ea59b54963e45a3d2ace6649b2ef4f9576603e2582a6",
+    "reviewed_at_utc": "2026-11-01T16:25:51.284330+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
   },
   "original_restoration_20261007": {
@@ -121,5 +121,23 @@
     },
     "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
     "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "current_source": {
+    "type": "git",
+    "ref": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/improve-codebase-architecture",
+    "subpath": "skills/improve-codebase-architecture",
+    "branch": "main",
+    "observed_distribution_revision": "cfbd02f771ae2bcb5b42ea90c3f62de5b93fdcfd",
+    "reason": "The original Git-subdirectory source excludes the root MIT notice. This existing distribution supplies complete unchanged publisher files and that unchanged notice; publisher identity remains mattpocock/skills. No force or publisher edit."
+  },
+  "official_v132_native_acceptance_20261102": {
+    "evidence": "provenance/native-stable-supply-20261006.json#/native_20261102_Matt132_complete_source_binding_and_recovery",
+    "full_predecessor": {
+      "commit": "cfbd02f771ae2bcb5b42ea90c3f62de5b93fdcfd",
+      "path": "provenance/improve-codebase-architecture/lineage.json"
+    },
+    "publisher_instruction_changes": "Only the official fresh-context wording; no local semantic or formatting changes.",
+    "manual_only_policies_preserved": true,
+    "whole_goal_complete": false
   }
 }

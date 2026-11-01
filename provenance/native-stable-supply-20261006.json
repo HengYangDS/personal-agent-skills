@@ -1,4 +1,168 @@
 {
+  "native_20261102_Matt132_complete_source_binding_and_recovery": {
+    "at_utc": "2026-11-01T16:30:13.947284+00:00",
+    "scope": "Complete original Matt Pocock v1.3.2 currency and truthful source/recovery closeout; not a new manager, model comparison or warm-session completion.",
+    "predecessor": {
+      "commit": "cfbd02f771ae2bcb5b42ea90c3f62de5b93fdcfd",
+      "actions_pointer": "provenance/agents-installed-2026-09-30.json#/next_actions/0"
+    },
+    "primary_publisher": {
+      "repository": "https://github.com/mattpocock/skills",
+      "latest_stable_tag": "v1.3.2",
+      "annotated_tag": "85cbec972d7a79c278c793d272f7fc715850fad4",
+      "commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
+      "published_at_utc": "2026-10-29T10:27:41Z",
+      "complete_original_files_and_notices": 9,
+      "packages": [
+        "codebase-design",
+        "improve-codebase-architecture"
+      ],
+      "actual_change": "The official additions require fresh context windows for the already-declared sub-agents. No other instructions/files/modes changed.",
+      "local_entry_fact": "Both library packages already equaled the current published v1.3.2 source on this continuation; native checks correctly returned up_to_date. This batch did not claim an unnecessary re-update."
+    },
+    "native_changes": {
+      "owner": "Original Manager1.43.2 and physical library-0e7f75ac1f/skills",
+      "codebase_design": "Existing complete licensed Git distribution retained.",
+      "improve_codebase_architecture": "Original no-force content-identical set-source changes only local to the existing licensed Git distribution; same ID and both selected consumers preserved.",
+      "packaging_necessity": "Both direct primary Git subdirectories omit the root MIT notice. Complete unchanged publisher bytes plus that unchanged original notice remain in the existing maintained distribution.",
+      "source_recovery": "Exactly two deployment-targets source rows and active lineage fields now reflect actual bindings and v1.3.2; complete predecessor lineage remains in signed Git.",
+      "retired_source_modifications": 0,
+      "new_tools_controllers_or_schedulers": 0
+    },
+    "acceptance": {
+      "native": {
+        "at_utc": "2026-11-01T16:25:51.284330+00:00",
+        "all272_IDs_tags_presets_and591_choices_preserved": true,
+        "only_changed_catalog_fields": "improve-codebase-architecture source_type/source_ref",
+        "all17_literal_aliases_and83_files_preserved": true,
+        "same_ID_no_force_Git_binding_and_native_local_rollback": true,
+        "warm_user_session_acceptance": false
+      },
+      "fixture": {
+        "results": [
+          {
+            "state": "old-full-package",
+            "complete_native_files": 9
+          },
+          {
+            "state": "official-v1.3.2-full-package",
+            "complete_native_files": 9
+          },
+          {
+            "state": "withdrawal-refusal",
+            "name": "codebase-design",
+            "native_error": {
+              "code": -32603,
+              "message": "No such file or directory (os error 2)"
+            }
+          },
+          {
+            "state": "withdrawal-refusal",
+            "name": "improve-codebase-architecture",
+            "native_error": {
+              "code": -32603,
+              "message": "No such file or directory (os error 2)"
+            }
+          },
+          {
+            "state": "restored-official-full-package",
+            "complete_native_files": 9
+          },
+          {
+            "state": "exact-old-full-rollback",
+            "complete_native_files": 9
+          },
+          {
+            "same_fixture_IDs_choices_sources_tags_preserved": true,
+            "new_model_tasks": 0,
+            "user_sessions_changed": false
+          }
+        ],
+        "owned_process": {
+          "pid": 61371,
+          "exit": 0,
+          "terminal": true
+        }
+      },
+      "complete_native_read_boundary": "36 complete original Codex fs/readFile bodies across old/update/restore/rollback, and two same-connection filesystem refusals after original Manager withdrawal; not native Skill dispatcher/catalog refusal.",
+      "current_Root_reads": "Both changed full reference/entry bodies read through the existing permitted Root read tool; original Manager returns both complete SKILL.md bodies.",
+      "selected_aliases": "All17 literal selected links and83 complete file objects remain exact; stricter/manual policies and native reference paths are unchanged."
+    },
+    "library_publication": {
+      "at_utc": "2026-11-01T16:30:13.946008+00:00",
+      "commit": "e191ee860ff954f3e1fe71edf645ff57eb392e6f",
+      "forge_signature_verified": true,
+      "remote_main_equal": true,
+      "complete_tree_modes_types_ids_equal": 4053,
+      "full_affected_blobs": [
+        {
+          "path": ".skills-manager/skills/654e9c47-19fb-471f-b819-3400d5bec4e4.json",
+          "blob": "04f0495e68ba1edf5a4d23cd3a67ee8e76606b2b",
+          "mode": "100644",
+          "bytes": 396,
+          "sha256": "1fdee75f074705cac20b434b04ac4f8f7435366da1acab746705b9f39ddb367b",
+          "complete_remote_Git_disk_equal": true
+        },
+        {
+          "path": ".skills-manager/skills/ab975519-debc-4602-8db5-2a124d4630c6.json",
+          "blob": "977ba83b8b415d40fe8c78adad729dab563e9aa5",
+          "mode": "100644",
+          "bytes": 452,
+          "sha256": "a6197a0541e051fb872bb9674fc1b663d8ef14ada3d4bdd0bc6f3ba4ab8d60d5",
+          "complete_remote_Git_disk_equal": true
+        },
+        {
+          "path": "codebase-design/DESIGN-IT-TWICE.md",
+          "blob": "aebdc9f8c05b40d7832de38e2fd8380e1e5507ac",
+          "mode": "100644",
+          "bytes": 2699,
+          "sha256": "c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a",
+          "complete_remote_Git_disk_equal": true
+        },
+        {
+          "path": "improve-codebase-architecture/SKILL.md",
+          "blob": "f1eabb568464f03ae79a3346fc1918fdde6d8285",
+          "mode": "100644",
+          "bytes": 6028,
+          "sha256": "35b03a3db61e0f5aa333ea59b54963e45a3d2ace6649b2ef4f9576603e2582a6",
+          "complete_remote_Git_disk_equal": true
+        },
+        {
+          "path": "deployment-targets.json",
+          "blob": "0091065a5c2d0b30b8ecae124d1a98ef65f64e3b",
+          "mode": "100644",
+          "bytes": 697990,
+          "sha256": "47494b65c504620172d0b4e6385dc60992eea2c5d288f96aad5ee4583cd03bbb",
+          "complete_remote_Git_disk_equal": true
+        }
+      ],
+      "foreign_domain_modelling_metadata": "Pre-existing unstaged binding is preserved; not published or reset by this batch."
+    },
+    "artifact": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/artifacts/matt132-native-closeout-20261102/public-native-qualification.tar.gz",
+      "bytes": 299158,
+      "sha256": "eb1050a43fb6ec251c0cb9ef0d44dfe367d591bef35abfede93ab25b2131502b",
+      "mode": "0600",
+      "members": 69,
+      "full_original_bytes_and_modes_read_back": true,
+      "consumer": "Original source/update owner: complete native update/refusal/restore and source-binding recovery qualification; warm-consumer follow-up remains separate.",
+      "release_condition": "Keep until a qualified successor or the source owner releases this exact recovery/evidence binding; private generated fixture state is excluded."
+    },
+    "limits": [
+      "Warm user-session discovery, actual invocation/use, native Skill dispatcher refusal and refresh remain required at the existing consumer owners.",
+      "No new model trial, claimed causal benefit or generic natural-trigger completion.",
+      "The independent pre-existing domain-modeling metadata change remains untouched and unstaged.",
+      "Context-mode recurrence source/test/installed-entry acceptance remains the existing verified receipt; no broad client reload or npm-wide hard lock is introduced.",
+      "All eight outcomes remain open; Humanizer upload and foreground remain explicitly deferred."
+    ],
+    "closeout_contract": {
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/matt132-native-closeout-20261102",
+      "native_fixture_base": "/Users/yheng/.skills-manager/external/library-d0f2487970",
+      "release": "After signed source/readback acceptance, retire only exact owned source fixture, generated native state, reconstructible schema/clone and archive-equal public originals; preserve both native libraries, foreign state, source/recovery archive and user sessions."
+    },
+    "next_action": "Finish source publication and exact owned cleanup, then remaining genuinely changed official/import source and warm native-consumer obligations. Do not replay this accepted unchanged fixture, Addy batches or closed model budgets.",
+    "whole_goal_complete": false
+  },
   "kind": "Native latest-stable supply maintenance and complete-source acceptance",
   "observed_at_utc": "2026-10-06T14:38:22.365475+00:00",
   "single_existing_progress_owner": "provenance/agents-installed-2026-09-30.md",
