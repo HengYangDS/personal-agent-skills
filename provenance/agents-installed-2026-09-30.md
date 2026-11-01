@@ -14,6 +14,21 @@ running-session effects and recovery remain separate claims.
 
 ### Facts and evidence
 
+- [Official RepoWise deferred-docs stage1 and hosted CI qualification](provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_RepoWise060_upstream_defer_docs_native_CI_and_shipped_boundary)
+  replaces the obsolete “no maintainer answer / waiting for CI” premise. The maintainer
+  confirms the old native limitation and proposes three official stages. PR5207's
+  `4a0fedd2` head/base and actual merge checkout match the completed hosted matrix:
+  Python 3.12 runs 42,322 passes, 30 skips, four expected failures and 380 warnings;
+  provider tests pass 68 cases. Patch coverage is 95/97 executable lines, 97.9%,
+  passing the original 70% gate with one risky-line warning. Optional API upload
+  fails its 5 MB cap, but the independent downloaded-artifact coverage gate passes;
+  neither permission changes nor test/upload retries are used. Integration is skipped,
+  not claimed passing. All 12 complete candidate source bodies and the original workflow
+  are retained, not installed or claimed as comprehensive code approval. Stock0.60 has
+  no `--defer-docs`; official merge/stable release, retained-state admission, stages2/3
+  and exact85/current-source recovery remain open. The native source owner received
+  the exact readiness evidence. Cold index admission and warm refresh are independent.
+  All 21 complete public files remain in custody; the exact 43-object stage is absent.
 - [Actual RepoWise 0.60 Linux runtime qualification](provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_RepoWise060_actual_Linux_runtime_and_stale_Root_bridge_independent_acceptance)
   matches all 2,462 complete official publisher members/execute bits and all 135 exact
   resolved version pairs. The original writer separately qualifies canonical 67-table,
@@ -266,35 +281,36 @@ running-session effects and recovery remain separate claims.
 3. **Consumer lifecycle — Fleet/Root; action 2:** finish changed complete reads, native
    reference/export/policy reconciliation, withdrawal/refusal/restoration and warm/window/crash
    recovery. Reopen failed GUI paths only on a materially changed supported entrance.
-4. **MCP — existing native owners; action 3:** refresh the original Root bridge and warm
-   Hermes connection safely to stock060, then complete exact85/current source, graph,
-   document, vector, consent, GUI and recovery acceptance. Preserve private preimages and
-   the still-consumed original fallback. Context-mode source/prepack guards are accepted;
-   original current-code reload, same-connection refusal/restoration, official contribution
-   and remote CI remain unproved. Do not retry unchanged controls or bypass their refusal.
+4. **MCP — existing native owners; action 3:** close official PR5207 readiness from its
+   completed exact-head hosted evidence, then admit the eventual released stable
+   deferred-docs workflow against retained graph/document/vector state. Original Root
+   and warm Hermes refresh remain independently required, not an index prerequisite.
+   Preserve exact85, stage2/stage3, forced history, consent, GUI and recovery duties.
+   Context-mode source guards are accepted; its original reload, refusal/restoration,
+   official contribution and remote CI stay unproved. No unchanged retry or bypass.
 5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** reuse the closed Lychee
    source/local-link increment; resolve remaining carrier/verifier/Skill and candidate/base
    admission, then finish full source, Python 3.12, coverage, exact-head CI and rollback/archive.
 6. **MEMORY — its original owner; action 5:** complete all six Repair2, original browser/citations,
    whole-chain identity/budget and each official replacement/recovery gate.
-7. **Stable supply — original installation owners; action 6:** reuse the accepted actual
-   stock060 Linux and OMX0.21.45 native program qualification. Finish only remaining
-   Pandoc/runtime/linker, Magpie, service/warm/guest/callback/version/rollback duties;
-   do not replay closed supply, fixtures, setup or exact cleanup.
+7. **Stable supply — original installation owners; action 6:** retain accepted stock060
+   and OMX0.21.45 supply. Prefer an official stable deferred-docs release, not a local
+   candidate/nightly install; finish only remaining Pandoc/runtime/linker, Magpie,
+   service/warm/guest/callback/version/rollback duties without replaying closed gates.
 8. **Housekeeping — each changed owner; action 7:** complete signed full remote readback and exact
    released-residue cleanup after custody; preserve protected sessions, foreign work and recovery.
 
 ### Complete predecessor and retrospective
 
-The complete immediate predecessor is signed `01c1d14982049b38bd0ab98d26100291bbf979ce`; its full checkpoint,
-actions and linked receipts preserve every inherited outcome. This increment independently
-qualifies the actual stock060 Linux package, exact versions, public archive custody and
-released residue. A failed comparison was traced to two different document/tool identities,
-not asserted as a product defect; neither native result was rerun. Original Root/warm-client
-cutover and context-mode repair reload remain unproved. Source recurrence guards are real
-native tests/packaging constraints, not OS-wide protection from independent npm replacement.
-Reuse unchanged passing gates, preserve protected sessions/private recovery and advance only
-a materially changed original-consumer entrance. All eight outcomes remain open.
+The complete immediate predecessor is signed `a9e6a70dbf115110b6627c52fdb29c6eaa9c8229`; every inherited
+checkpoint/action/receipt remains recoverable. This increment changes the source-admission
+premise: official maintainership has answered and exact-head hosted CI/coverage have
+finished. Native merge-checkout execution is not standalone-head testing; optional coverage
+upload failure is not failure of the separately measured gate. Current stock0.60 does not
+contain the new option, so no candidate installation or original85 completion is claimed.
+Source-index admission and warm refresh are independent and no longer artificially serial.
+The original source owner closes readiness; Root preserves complete originals, checks exact
+cleanup and advances only changed official/native delivery. All eight outcomes remain open.
 
 ## Facts
 
