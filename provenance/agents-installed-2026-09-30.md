@@ -27,7 +27,12 @@ running-session effects and recovery remain separate claims.
   are retained, not installed or claimed as comprehensive code approval. Stock0.60 has
   no `--defer-docs`; official merge/stable release, retained-state admission, stages2/3
   and exact85/current-source recovery remain open. The native source owner received
-  the exact readiness evidence. Cold index admission and warm refresh are independent.
+  the exact readiness evidence. [Independent current readiness](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_RepoWise5207_review_readiness_independent_acceptance)
+  now accepts the original owner's non-draft PR and corrected description at the same head.
+  Of 14 original CI jobs, 13 succeed and integration is skipped; the later review succeeds
+  while code health is neutral. Maintainer review is still required. No local or hosted
+  tests are rerun, and merge, release and installation remain unproved. Cold index
+  admission and warm refresh are independent.
   All 21 complete public files remain in custody; the exact 43-object stage is absent.
 - [Actual RepoWise 0.60 Linux runtime qualification](provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_RepoWise060_actual_Linux_runtime_and_stale_Root_bridge_independent_acceptance)
   matches all 2,462 complete official publisher members/execute bits and all 135 exact
@@ -281,9 +286,9 @@ running-session effects and recovery remain separate claims.
 3. **Consumer lifecycle — Fleet/Root; action 2:** finish changed complete reads, native
    reference/export/policy reconciliation, withdrawal/refusal/restoration and warm/window/crash
    recovery. Reopen failed GUI paths only on a materially changed supported entrance.
-4. **MCP — existing native owners; action 3:** close official PR5207 readiness from its
-   completed exact-head hosted evidence, then admit the eventual released stable
-   deferred-docs workflow against retained graph/document/vector state. Original Root
+4. **MCP — existing native owners; action 3:** readiness is closed at the same PR head.
+   Qualify a supported stock0.60 smaller SDK path against the retained-state contract,
+   or admit the eventual complete official stable deferred-docs release. Original Root
    and warm Hermes refresh remain independently required, not an index prerequisite.
    Preserve exact85, stage2/stage3, forced history, consent, GUI and recovery duties.
    Context-mode source guards are accepted; its original reload, refusal/restoration,
@@ -302,15 +307,18 @@ running-session effects and recovery remain separate claims.
 
 ### Complete predecessor and retrospective
 
-The complete immediate predecessor is signed `a9e6a70dbf115110b6627c52fdb29c6eaa9c8229`; every inherited
-checkpoint/action/receipt remains recoverable. This increment changes the source-admission
-premise: official maintainership has answered and exact-head hosted CI/coverage have
-finished. Native merge-checkout execution is not standalone-head testing; optional coverage
-upload failure is not failure of the separately measured gate. Current stock0.60 does not
-contain the new option, so no candidate installation or original85 completion is claimed.
-Source-index admission and warm refresh are independent and no longer artificially serial.
-The original source owner closes readiness; Root preserves complete originals, checks exact
-cleanup and advances only changed official/native delivery. All eight outcomes remain open.
+The complete immediate predecessor is signed 119e073c467e445a89587797acc61deec7b9e0e6; the linked
+readiness receipt preserves its full checkpoint/action locators and digests. This interval
+closes one changed external state: the original owner submitted PR5207 for formal review,
+and Root independently accepts its complete current body and exact-head checks. This is
+readiness, not another product repair or production deployment. The neutral code-health
+result and skipped integration job prevent an all-green claim. Source/index admission and
+warm refresh remain independent; installed0.60 lacks the named option. Reuse accepted tests
+and context-mode source/packaging guards rather than repeating them. Preserve the original
+connection, source exception and recovery; loaded repair and official replacement remain
+unproved. No new controller, schedule or forced restart is introduced. Complete public
+evidence stays in the existing custody owner; no temporary stage is created. All eight
+outcomes remain open.
 
 ## Facts
 
