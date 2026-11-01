@@ -93,20 +93,23 @@ running-session effects and recovery remain separate claims.
   RepoWise complete reads and public/scoped recovery, ETHOS parser isolation, Semantica
   locators and native supply results remain in the complete predecessor and their
   original linked receipts. Accepted unchanged work is not replayed.
-- [Complete session-scope and shipped-entry recurrence guard](capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261102_Root_complete_session_scope_and_default_CLI_guard)
-  removes the original handler's whole-store deletion before session-scope validation/delegation.
-  Explicit and inferred session purges retain the shared inode and sibling content; a missing ID
-  refuses without unlinking. The default global CLI now includes the same fix and prior age guard.
-  All four essential installed files, 350 unchanged official files and 4,848 dependency files/links
-  are reconciled. The original final Node suite passes 4,730 tests (24 original skips); ten actual
-  installed Bun MCP cases cover both compiled entries, retained peers and post-purge writes.
-  The original test discovery now checks both shipped entries by default. Signed source `7a0e426`
-  has full remote file/mode readback. Complete public originals remain in native recovery custody.
-  Current Root public search works; warm/foreign callers were not reloaded or claimed accepted.
-  Preserve private native history: full historical recovery and the deletion actor remain unproved.
-  Official PR/issues stay disabled. The next stable package must pass both guards before replacing
-  the necessary exception. Current Root exposes neither `ctx_purge` nor `ctx_upgrade`; this is not
-  an OS-wide npm pin. No controller, wrapper, hook, credential/model/config or user-session change.
+- [Required session-scope, shipped-entry and publication guards](capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261102_Root_required_lifecycle_publication_gate)
+  preserve the accepted shared-store fix: explicit/inferred session purge leaves sibling content
+  and the shared inode intact; a missing ID refuses without unlinking. Both shipped MCP entries
+  retain the same session and startup-age safeguards. All four installed repair files still match
+  qualified bytes, modes and owners; 350 official files and 4,848 dependencies remain preserved.
+  The prior 4,730-pass suite (24 original skips) and ten actual installed Bun cases are reused.
+  Source `c038059` adds one native full-server test command to package prepublication and both
+  existing CI/bundle gates, outside the legacy whole-suite log/teardown workaround. Ten unsafe-entry
+  failures return exit 1; the original prepublication lifecycle builds and passes all 509 server tests.
+  Three native configuration files have signed complete remote body/mode/ref readback; product
+  source, tests, lock and live installation are unchanged. The five-member complete public archive
+  retains new failure/success evidence; predecessor Git and native custody preserve full originals.
+  Current Root public search works; warm/foreign refresh, full history recovery and the incident
+  actor remain unproved. Official contribution channels are disabled; remote CI is unqualified.
+  Native source publication gates do not deny independent global npm replacement or ignored scripts.
+  The next stable package must pass both guards before retiring the necessary installed exception.
+  Root exposes neither `ctx_purge` nor `ctx_upgrade`. No controller, wrapper, hook or session change.
 - Humanizer remains **not uploaded**. The human defers foreground use: no further upload,
   AX, browser or pixel attempt. Preserve its approved full ZIP and failed originals.
   Canvas remains separate; the Hermes Mermaid withdrawal remains intentional.
