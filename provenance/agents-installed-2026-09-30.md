@@ -110,6 +110,24 @@ running-session effects and recovery remain separate claims.
   Native source publication gates do not deny independent global npm replacement or ignored scripts.
   The next stable package must pass both guards before retiring the necessary installed exception.
   Root exposes neither `ctx_purge` nor `ctx_upgrade`. No controller, wrapper, hook or session change.
+- [Hermes native configuration recovery](native-stable-supply-20261006.json#/native_20261102_Hermes_public_config_recovery_independent_acceptance)
+  has independent complete public-fixture acceptance: all eleven archive members agree in
+  bytes, hashes, modes and ownership. The native ZIP and restored `config.yaml`, `SOUL.md`
+  and `knowledge.md` agree completely at 381, 82 and 96 bytes with mode `0600`; quotations,
+  comments and disabled choices survive the native round-trip. Complete original command
+  results and failure remain in the producer's archive, not copied into Git. Its stage and
+  eleven loose originals are absent. Native backup excludes deployment links; Manager owns
+  their separate recovery. Whole-runtime official identity, private-history/crash recovery
+  and Cua/Hallmark warm-session acceptance remain unproved. Before another admitted structural
+  live config write, the original writer must preserve a complete durable native preimage.
+  This accepted fixture and the earlier codebase-design withdrawal are not replayed.
+- [Original Codex host contract and schema closeout](native-stable-supply-20261006.json#/native_20261102_Codex_host_contract_and_derived_schema_closeout)
+  bind the installed 0.166.0 executable and generated protocol bytes, not a new audit result.
+  Host presence/help and 179 method discriminants do not prove host negotiation or Skill use.
+  All 472 reproducible schema objects (4,617,815 regular-file bytes) are removed no-follow
+  after complete inventory/hash/mode/owner/inode and holder checks. Source, installed supply,
+  the parent and unique recovery remain preserved. The exhausted original two-task audit
+  limit and pending human decision are unchanged; LOCA-25 remains `sample_only`.
 - Humanizer remains **not uploaded**. The human defers foreground use: no further upload,
   AX, browser or pixel attempt. Preserve its approved full ZIP and failed originals.
   Canvas remains separate; the Hermes Mermaid withdrawal remains intentional.

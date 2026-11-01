@@ -714,6 +714,14 @@
           ".github/workflows/bundle.yml"
         ]
       },
+      "remote_workflow_registration_observation_20261102": {
+        "native_authenticated_reader": "Original gh api with GH_PROMPT_DISABLED=1, closed stdin and gtimeout 25s/5s kill grace",
+        "fork_source_ref_equal": "c038059308b864233875de081c37206e5e21acf8",
+        "workflow_by_path": "404 for actions/workflows/ci.yml",
+        "workflow_inventory": "HTTP success; total_count=0",
+        "actions_permissions": "enabled=true, allowed_actions=all",
+        "boundary": "Published workflow bytes and local schema admission remain accepted; no registered workflow or remote execution was observed. Do not infer disabled Actions or claim remote CI. No dispatch, permission/default-branch edit or repeated test was attempted."
+      },
       "installed_four_file_exception_preserved": [
         {
           "relative_path": "build/server.js",
