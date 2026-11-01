@@ -29,22 +29,23 @@ running-session effects and recovery remain separate claims.
   while their official source binding advances to v1.43.2. All 272 IDs and 591 choices agree.
   Keep the background native App; neither bridge equality nor static reads prove general GUI use.
 
+- [Complete official Hermes v0.22.5 source and recovery](native-stable-supply-20261006.json#/native_20261102_Hermes225_complete_source_and_recovery)
+  updates exactly three references while preserving all 22 publisher files and the root MIT
+  notice. Original Manager same-ID update and no-force licensed Git binding preserve all
+  272 IDs, 591 choices and the core package's zero deployments. The original no-model
+  fixture passes 92 complete Codex fs/readFile results, withdrawal filesystem refusal,
+  restoration, old-version rollback and same-ID source-binding recovery. This is not
+  native Skill dispatch or warm-session acceptance. Source `325a352` and library `5f4a0cb`
+  have signed full remote readback. The 130-member complete public archive remains with
+  its named recovery owner; both exact owned stage/namespace roots are absent. This one
+  packaging-only distribution is necessary because the direct subtree omits the notice;
+  no publisher instruction, native runtime or existing consumer choice is modified.
 - [Complete official Matt Pocock v1.3.2 source and recovery](native-stable-supply-20261006.json#/native_20261102_Matt132_complete_source_binding_and_recovery)
-  corrects the active lineage and two stale recovery source rows for codebase-design and
-  improve-codebase-architecture. Both complete packages already matched the current official
-  release on entry; they were not needlessly re-updated. All nine files/notices, 17 literal
-  selected aliases and 83 file objects match; all 272 IDs and 591 choices remain preserved.
-  The original no-force Manager binds the latter package to its necessary complete licensed
-  Git distribution; the former binding is retained. Original update/withdrawal/restoration/old
-  rollback and 36 complete Codex fs/readFile results plus two same-connection filesystem
-  refusals pass in an owned no-model fixture. This is not native Skill dispatch or warm-user
-  acceptance. Signed library publication and full remote file/mode readback pass. The 69-member
-  public archive remains at its named native recovery owner, not in another bulk Git capture.
-  Source `b222c23` and library `e191ee8` have signed full remote readback. Both exact owned
-  fixture/stage roots are absent; 1,045 objects (11,248,022 regular-file bytes) are retired.
-  Both compact archives retain complete originals and closeout evidence; loose duplicate
-  carriers are removed. Canonical libraries, source roots and native/private recovery remain.
-  The pre-existing independent domain-modeling metadata change is preserved, not reset.
+  remains accepted: complete nine-file licensed sources, 17 literal aliases and 83 file
+  objects, original no-force binding, native fixture rollback/refusal/restoration, signed
+  publication and exact cleanup. Both bound archives and the independent domain-modeling
+  metadata remain preserved. Neither repeated updates nor warm-session acceptance is claimed.
+  The complete predecessor checkpoint remains at signed `9cf6969d`.
 
 - [Eight complete official Addy 0.6.15 updates](native-stable-supply-20261006.json#/native_20261101_official_addy0615_complete_supply)
   and two shared originals are applied through their original owners. All 25 Addy packages

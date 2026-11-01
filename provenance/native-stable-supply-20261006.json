@@ -14481,5 +14481,147 @@
     },
     "native_session_boundary": "Original App was started background without activation to republish its bridge; keep this active native App. No user-session restart or foreground takeover.",
     "whole_goal_complete": false
+  },
+  "native_20261102_Hermes225_complete_source_and_recovery": {
+    "at_utc": "2026-11-01T16:59:28.532956+00:00",
+    "scope": "One genuinely changed Hermes official Skill: full publisher bytes and license, original same-ID update/recovery, source and library publication, and exact owned cleanup. No runtime, vendor behavior, models, credentials, user sessions or selections changed.",
+    "predecessor": {
+      "commit": "9cf6969d35f578a4a389895fc8389b5a65946163",
+      "action_pointer": "provenance/agents-installed-2026-09-30.json#/next_actions/0",
+      "complete_lineage": "provenance/hermes-agent/lineage.json"
+    },
+    "primary_publisher": {
+      "repository": "https://github.com/NousResearch/hermes-agent",
+      "latest_stable": "v0.22.5",
+      "commit": "bf0203a794a07aac3ff764972ab9087baa4e4f4e",
+      "published_at_utc": "2026-10-23T05:28:45Z",
+      "full_official_files": 22,
+      "added_original_notice": "LICENSE.Hermes",
+      "changed_files": [
+        "references/cli-reference.md",
+        "references/configuration.md",
+        "references/contributor-guide.md"
+      ],
+      "deleted_files": 0,
+      "complete_manifest": "provenance/hermes-agent/lineage.json#/distribution/complete_distribution_and_notices_manifest"
+    },
+    "necessary_packaging": "Direct official subdirectory omits the original root MIT notice. Original Manager1.43.2 no-force previews report content_changed=true for both old and new direct official bindings. A single complete23-file licensed distribution preserves the notice through native wholesale updates; publisher instructions remain byte-exact, no broad mirror or source patch.",
+    "native_acceptance": {
+      "all272_IDs_and591_choices_preserved": true,
+      "zero_selections_preserved": true,
+      "exact_agents_preserved": true,
+      "default_and_explicit_root_catalogs_equal": true,
+      "only_catalog_change": [
+        [
+          "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+          "source_ref",
+          "https://github.com/NousResearch/hermes-agent.git",
+          "https://github.com/HengYangDS/personal-agent-skills.git"
+        ]
+      ],
+      "complete_native_Manager_body_bytes": 13190,
+      "source_binding": {
+        "skill_id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+        "name": "hermes-agent",
+        "previous_source_type": "local",
+        "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/build/evidence/hermes225-native-closeout-20261102/live-source/hermes-agent",
+        "clone_url": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/hermes-agent",
+        "branch": null,
+        "revision": "325a3523f4093067a8d38ed9f247336b83e490cd",
+        "content_changed": false,
+        "dry_run": false
+      },
+      "warm_Skill_dispatch_or_user_session_acceptance": false
+    },
+    "fixture_acceptance": {
+      "results": [
+        {
+          "state": "old-full-package",
+          "complete_native_files": 23
+        },
+        {
+          "state": "official-v0.22.5-full-package",
+          "complete_native_files": 23
+        },
+        {
+          "state": "withdrawal-refusal",
+          "name": "hermes-agent",
+          "native_error": {
+            "code": -32603,
+            "message": "No such file or directory (os error 2)"
+          }
+        },
+        {
+          "state": "restored-official-full-package",
+          "complete_native_files": 23
+        },
+        {
+          "state": "exact-old-full-rollback",
+          "complete_native_files": 23
+        },
+        {
+          "same_fixture_IDs_choices_sources_tags_preserved": true,
+          "new_model_tasks": 0,
+          "user_sessions_changed": false
+        }
+      ],
+      "owned_process": {
+        "pid": 8346,
+        "exit": 0,
+        "terminal": true
+      }
+    },
+    "fixture_binding_recovery": {
+      "original_no_force_content_identical_Git_binding": true,
+      "same_ID_Git_to_local_rollback_and_Git_restoration": true,
+      "complete23_files_equal": true,
+      "new_model_tasks": 0
+    },
+    "source_publication": {
+      "commit": "325a3523f4093067a8d38ed9f247336b83e490cd",
+      "forge_signature_verified": true,
+      "remote_main_equal": true,
+      "full_tree_equal": 5457
+    },
+    "library_publication": {
+      "commit": "5f4a0cb0724d5ae6bd7399e8ba64d868b85f7d37",
+      "forge_signature_verified": true,
+      "remote_main_equal": true,
+      "full_tree_equal": 3231
+    },
+    "archive": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/artifacts/hermes225-native-closeout-20261102/public-native-qualification.tar.gz",
+      "bytes": 646708,
+      "sha256": "dc94f5f1c9aeb0bbd7d0d0ce68586446117bfcc1628bf3ed60e3a6d9b96861cb",
+      "mode": "0600",
+      "members": 130,
+      "complete_members_bytes_and_modes_equal": true,
+      "consumer": "Original Hermes Skill source/update owner: publisher integrity, native same-ID update/withdraw/refusal/restore and old-version/source-binding recovery qualification.",
+      "release_condition": "Retain until a qualified successor or the source/recovery owner explicitly releases this exact evidence and recovery binding."
+    },
+    "limits": [
+      "Owned no-model Codex fs/readFile controls prove92 complete bodies and one same-connection filesystem refusal, not natural triggering, native Skill dispatch or warm-user-session refresh.",
+      "The core Skill retains zero consumer selections; the separately installed Hermes runtime and native bundled Skills are not changed.",
+      "All eight goal outcomes remain open; Humanizer upload/foreground remains deferred.",
+      "The previously accepted context-mode four-file recurrence guard remains installed with exact accepted bytes/modes/owners; warm/foreign refresh, historical recovery, upstream merge and npm-wide update enforcement remain unproved.",
+      "Source-binding recovery qualifies the new licensed Git distribution to content-identical local binding and back; reactivation of the prior direct official v0.22.2 binding with the added notice was not exercised. Its complete native snapshot is retained, not called runtime acceptance."
+    ],
+    "next_action": "This one complete-source/update/binding/recovery/publication batch is closed. Preserve its bound archive and foreign metadata; advance only the remaining genuine source and original-consumer full use/trigger/withdraw/refusal/restore duties at action0. Reuse unchanged Hermes source findings and closed Matt/Addy/model trials.",
+    "whole_goal_complete": false,
+    "cleanup_acceptance": {
+      "at_utc": "2026-11-01T16:59:28.557563+00:00",
+      "exact_roots_absent": [
+        "/Users/yheng/projects/personal-agent-skills/build/evidence/hermes225-native-closeout-20261102",
+        "/Users/yheng/.skills-manager/external/library-f5fc0d76c4"
+      ],
+      "objects_retired": 393,
+      "regular_file_bytes_retired": 7033771,
+      "no_follow_inodes_modes_owners_and_public_hashes_verified": true,
+      "generated_native_state_metadata_only": true,
+      "no_own_holders": true,
+      "all_source_library_archive_and_foreign_parents_preserved": true,
+      "pending_owned_handles": 0
+    }
   }
 }
