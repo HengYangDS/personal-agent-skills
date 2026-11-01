@@ -1,4 +1,37 @@
 {
+  "native_20261102_Root_original_health_metadata_and_only_refusal": {
+    "observed_at_utc": "2026-11-01T22:20:30.883Z",
+    "scope": "Complete original Root health metadata and native selector refusal; not a valid dashboard, recomputation, default-query repair, runtime reload or exact85 freshness.",
+    "predecessor": "891bcfdfe15d992752676df7dbffe59baef3334a:provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json",
+    "native_call": {
+      "tool": "mcp__repowise_hermes_readonly__repowise_hermes_readonly__get_health",
+      "request": {
+        "only": [
+          "totals"
+        ],
+        "limit": 0
+      },
+      "started_UTC": "2026-11-01T22:20:30.883Z",
+      "elapsed_ms": 8527,
+      "isError": false,
+      "text_and_structured_content_complete_equal": true,
+      "complete_original_body_json": "{\"mode\":\"dashboard\",\"unknown_only_keys\":[\"totals\"],\"unknown_only_keys_total\":1,\"unknown_only_keys_emitted\":1,\"unknown_only_keys_hint\":\"`only` names response keys, such as fix_first, top_findings, performance_opportunities or refactoring_plans; a dimension such as performance is an `include` value. See docs/agent/MCP_TOOLS.md.\",\"_meta\":{\"index_age_days\":2,\"indexed_commit\":\"01f2a05a4edd\",\"live_head\":\"01f2a05a4edd\",\"index_behind\":false,\"embedder_degraded\":false,\"health_analyzed_at\":\"2026-10-25T17:36:12.690209\",\"health_analyzed_commit\":\"57fd07fbf9e3\",\"health_analysis\":{\"status\":\"available\",\"source\":\"stored_health_analysis\",\"recomputed_this_call\":false,\"live_verification\":{\"basis\":\"index_commit_and_live_git_head\",\"source_bytes_verified\":false},\"refresh\":{\"command\":\"repowise update\",\"precondition\":\"commit health-relevant working-tree changes first\",\"required_before_comparison\":true},\"analyzed_at\":\"2026-10-25T17:36:12.690209\",\"analyzed_commit\":\"57fd07fbf9e3\",\"analyzer_version\":43},\"gated\":{\"health\":{\"test_history\":5727,\"history\":9773,\"estimated\":6528},\"opt_in\":{\"include\":[\"unverified\"]}}}}",
+      "body_UTF8_bytes": 1099,
+      "body_UTF8_SHA256": "04aeacadc5bd1a87bd6b6fb857998042d92b30ecd450532d1ae540b217ff1d60"
+    },
+    "finding": "Indexed/live ref01f2a05a4edd with index_behind=false is distinct from health57fd07fbf9e3 on2026-10-25, analyzer43. Native live verification does not verify source bytes. No score/document/vector/source freshness follows from index-ref equality.",
+    "caller_correction": "totals was an unsupported literal only key, reported in unknown_only_keys. This caller contract-reading error is not an upstream defect or dashboard acceptance. The later local receipt-preparation template had an unescaped delimiter and refused before any tool/write; corrected only the delimiter, without a native call replay.",
+    "ownership": "Original sole native writer019f73f9-9810-7360-ae11-9a4068acf718 received the exact witness and correction. Root changes no stores/source/configuration/services/models/foreground.",
+    "next_action": "Original backend owner qualifies current health refresh and default full-query behavior through supported native operations, preserving canonical state and failure/recovery/cleanup. Root accepts terminal complete originals and actual original-connection evidence, without replaying the qualified slim-query success.",
+    "review_date": "2026-11-03 or changed source/native consumer evidence",
+    "whole_eight_outcome_goal_complete": false,
+    "progress_preimage": {
+      "commit": "891bcfdfe15d992752676df7dbffe59baef3334a",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/3",
+      "UTF8_SHA256": "178c1f325eb579c35e8131f579730dd43bd451f63ee12efda7e075ec14b437ac"
+    }
+  },
   "observed_at_utc": "2026-10-28T07:41:41.616107+00:00",
   "owner": "Root public acceptance; Hermes Agent native writer",
   "source_base": "6b4496b3610afdcd4e5e421fe5e7c798e870a9ae",

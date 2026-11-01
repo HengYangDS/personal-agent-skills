@@ -14,6 +14,14 @@ running-session effects and recovery remain separate claims.
 
 ### Facts and evidence
 
+- [Original Root health metadata and selector refusal](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_Root_original_health_metadata_and_only_refusal)
+  preserve the complete 1,099-byte native response. Index and live refs name
+  01f2a05a4edd, but stored health still names 57fd07fbf9e3 from October 25;
+  source bytes are explicitly unverified. This is not current health, source or
+  exact85 freshness. The totals selector was a caller mistake and natively reported
+  unknown, not a completed dashboard or upstream defect. The original sole writer
+  received the witness; scoring refresh, default-query repair and all lifecycle
+  duties remain open. Root changes no stores/source/services/foreground or retries.
 - [Actual Setapp helper and complete public custody](native-stable-supply-20261006.json#/native_20261102_Setapp_OrbStack_current_native_versions_and_no_reinstall_admission/actual_helper_and_custody_independent_acceptance_20261102)
   now independently verify both 3.58.0/build 163 identities and the running native helper
   device/inode. All four complete archived originals match bytes/modes/owners; exact
