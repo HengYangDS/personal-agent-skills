@@ -9,93 +9,82 @@ separate acceptance.
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
 at `/next_actions/0` through `/next_actions/7` owns their complete actions, dependencies
-and acceptance. Preserve complete sources, explicit choices, native sessions/models,
-foreign work and required recovery. Supply, full reading, useful work, natural selection,
+and acceptance. Preserve full sources, explicit choices, native sessions/models,
+foreign work and required recovery. Source, useful work, natural selection,
 loaded-code adoption and recovery are independent.
 
 ### Facts and evidence
 
-- [Full-Git boundary and archive-mode recovery](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_Root_full_Git_boundary_and_exact_archive_mode_recovery)
-  verifies eight complete native originals, native failed-process absence and five
-  exact released recovery paths totaling 1,687,977,215 bytes. The original owner
-  corrected the archive from 0644 to 0600; bytes, digest, UID/GID and members are unchanged.
-  FULL recomputation exceeded its 600-second bound; logs still show per-file blame.
-  No CPU percentages, current health or default-dashboard repair are accepted.
-  Stock update --index-only is also held: the upgrade branch still rebuilds Git/docs.
-  Qualify a supported public current-source analysis entry preserving stored content
-  and choices, or submit the exact native gap through the existing official owner.
-  Prior writer KPI-only acceptance remains valid and is not replayed. Root now accepts
-  its corrected original `only=["kpis"]` request and complete JSON/structured parity in
-  19.2 seconds. Scores still name the old analyzed commit; Root/writer KPI values differ,
-  so matching refs are not program, consumer or current-score parity.
-- [Ten-file source savepoint and original full-suite failure](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_ten_source_savepoint_and_original_full_suite_failure)
-  independently matches all ten signed `575eedf0a` bodies/modes. Native Python 3.12.15
-  tests end with 9,614 passes and two failures; coverage is 78.20%, below the unchanged 95%.
-  Both failures expose a duplicate README-only CI-layout owner. Source savepoint is
-  not completed behavior, landing, publication or retirement. The existing writer
-  is removing the duplicate mechanism and qualifying native size enforcement;
-  do not rerun the full suite merely to rediscover the unchanged coverage gap.
-- Context-mode's four installed repair files completely match signed `995f50d2`.
-  Existing guards prevent age-based shared DB/WAL/SHM unlinking and session-purge
-  destruction; the native prepack guard rejects known unsafe packages. Reuse the
-  [complete qualification](capability-admission/context-mode-embedded-native-reload-20261102.json).
-  Current Root descriptors match linked disk inodes, but its original PID 95789
-  predates the session-scope repair. Loaded-code adoption is **not proved**. A working
-  query, restart permission or source parity does not establish that adoption.
-  No parent/session restart, safety-refusal bypass or OS-wide replacement guarantee.
-- Previously accepted official Skills, Manager, Agent Reach, Matt/Addy/HF sources,
-  OMX, Setapp/OrbStack and Playwright supply, native link/adopter increments and
-  PR5207 review readiness remain accepted at their complete predecessor references.
-  They are not repeated tests or full consumer/recovery completion. Humanizer is
-  still **not uploaded**; foreground remains deferred. Preserve the approved ZIP.
+- [Signed duplicate-owner retirement](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_signed_duplicate_owner_retirement_independent_acceptance)
+  qualifies both signed local savepoints, four complete postimages/deletion/modes,
+  exact AST removals and full profile parity. Original summary/JUnit agree on 23 passes;
+  both real CLI controls pass. Native prove readiness still exits 1 with verdict block,
+  1,181 gaps and 43 oversized files under the mandatory 500-ELOC owner. It did not execute
+  proof. Last whole coverage remains 78.20%, below unchanged 95%; hosted landing,
+  producer migration and exact retirement remain unproved. Do not replay this increment.
+- [Complete Playwright predecessor custody and mode correction](native-stable-supply-20261006.json#/native_20261102_Playwright_complete_predecessors_and_outer_mode_gap_independent_qualification)
+  independently matches both full official bottles, all 492 native members and both
+  complete remote tap formulas. Sixteen complete original/failure bodies remain archived.
+  The original writer corrected outer archive 0644 to 0600; bytes, members and UID/GID
+  are unchanged. Native Brew still lists CLI 0.1.23 and MCP 0.0.84. Distribution custody
+  is not executed native rollback or warm-consumer recovery. The writer qualifies
+  owner-only creation and both outer/member gates; Root verifies the resulting archive,
+  not an OS-wide prevention hook.
+- [Empty retained Git input and official question](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_Root_empty_Git_input_refusal_original_custody_and_official_question)
+  preserves the original public SDK failure: complete stdout starts with zero Git rows
+  and paths, and later reports zero targeted blame files. The writer qualifies four
+  empty Git tables beside 15,305 old metric rows. No current health report or public
+  persistence was produced. All 15 complete archive originals/modes, six released
+  duplicate SQLite paths and the 1,995-byte official PR5207 question have independent
+  readback. Original 67-table/1,810-vector preservation remains writer-qualified.
+  Matching refs and old scores do not establish reusable Git input or current scoring.
+  Do not repeat FULL, unsafe index-only, this empty-input SDK or frontend detours.
+- Context-mode's accepted source/packaging guards and four-file installation remain
+  qualified at [the existing receipt](capability-admission/context-mode-embedded-native-reload-20261102.json).
+  Root's original process predates the repair; current loaded-code adoption remains
+  **unproved**. No protected parent/session restart, safety-refusal bypass or independent
+  global replacement guarantee. Other accepted Skills/native supply remains at its
+  complete predecessor references; Humanizer is still **not uploaded** and foreground-deferred.
 
 ### Unproved scope and next actions
 
-1. **Sources; action 0 — Root/Fleet:** finish only genuinely changed official/import
-   sources and their complete source/binding/recovery acceptance; preserve IDs,
-   notices and explicit/manual/disabled choices.
-2. **Useful work; action 1 — original consumers:** finish source-faithful tasks and
-   effective permitted selection in the original conversations. Closed budgets stay closed.
-3. **Consumer lifecycle; action 2 — original native owners:** finish changed full
-   reads, native references/exports/policies, withdrawal/refusal/restoration and warm,
-   window/crash recovery. Unchanged refused GUI routes remain held.
-4. **MCP; action 3 — existing sole source/client/index writers:** qualify a supported
-   public current-source analysis entry preserving original graph/Git and content,
-   through a bounded original no-model journey and fresh retained-state preimage.
-   Otherwise submit the native flag/upgrade-flow gap through the existing official owner.
-   Do not repeat FULL recomputation, unsafe index-only upgrade, update --full or upgrade.
-   Preserve exact85 freshness, stages2/3, history/consent/GUI/recovery, original
-   Root/Hermes lifecycle, context-mode loaded repair/official contribution/remote CI
-   and PR5207 official release obligations.
-5. **ETHOS/OpenSpec/adopters; action 4 — existing source owners:** qualify focused
-   CI-policy deduplication and native size enforcement, then remove genuinely redundant
-   semantic families before the unchanged full 95% gate. Preserve all 25 scenario/business/
-   evidence obligations, Python 3.12/exact-head CI, security, recovery, old-role content
-   review, rollback/archive, foreign work and deferred repository families.
-6. **MEMORY; action 5 — original owner:** complete all six Repair2, original browser,
-   citations, whole-chain identity/budget and official replacement/recovery gates.
-7. **Stable supply; action 6 — original installation owners:** qualify complete
-   Playwright predecessor-bottle rollback and remaining native/warm/guest/callback,
-   Magpie/runtime/linker/service/version/recovery duties. No accepted-gate replay,
-   candidate/nightly promotion or overwrite of the context-mode exception.
-8. **Housekeeping; action 7 — each changed owner:** preserve custody, verify signed
-   complete remote bytes/modes and retire exact released residue. No catch-all sweep.
+1. **Sources; action 0 — Root/Fleet:** finish genuinely changed official/import sources
+   through their original same-ID source/binding/recovery owner; preserve notices and choices.
+2. **Useful work; action 1 — original consumers:** finish useful source-faithful tasks and
+   effective permitted selection in original conversations; closed budgets stay closed.
+3. **Consumer lifecycle; action 2 — original owners:** finish remaining complete reads,
+   references/exports/policies, warm withdrawal/refusal/restoration and crash/window recovery.
+4. **MCP; action 3 — original source/client/index owners:** obtain a supported complete-Git-only
+   bootstrap and health refresh through the existing official maintainer channel. Qualify
+   required inputs before heavy work and a changed original retained-state journey before
+   fresh production preimage. Preserve exact85/current-source/default-query/warm/consent/
+   history/vector/GUI/recovery, context-mode loaded repair and official release obligations.
+5. **ETHOS/OpenSpec/adopters; action 4 — original source owners:** collapse genuinely redundant
+   responsibility families and migrate native producers/consumers before the unchanged
+   full 95% gate, Python matrix, whole review, hosted landing and reviewed retirement.
+   Preserve all 25 scenario/business/evidence, security, recovery and deferred-family duties.
+6. **MEMORY; action 5 — original owner:** complete all six Repair2, original browser/citations,
+   whole-chain identity/budget and individual official replacement/recovery gates.
+7. **Stable supply; action 6 — original owners:** qualify required native predecessor rollback
+   and remaining original warm/guest/callback/runtime/service/entitlement/recovery duties.
+   No accepted-test replay, nightly promotion or overwrite of the context-mode exception.
+8. **Housekeeping; action 7 — each changed owner:** preserve complete custody, verify signed
+   remote bytes/modes and retire exact released residue. No catch-all sweep.
 
 ### Complete predecessor and retrospective
 
-The complete predecessor checkpoint is signed
-`4b508921333b11abb61f47129773a51e6e3b9987`; its UTF-8 digest and complete action3/action4
-locators are in the linked qualifications. Every earlier fact, qualification and
-inherited outcome remains reconstructible there. Six other native actions and all
-Markdown outside this checkpoint remain exact.
+The complete predecessor checkpoint and actions are signed at
+`49e181afce5d4aa23599ecb3041b12eefba51fe8`. Their exact digests and locators are in the
+linked empty-Git qualification. All earlier obligations remain reconstructible there;
+five other actions and Markdown outside this checkpoint remain unchanged.
 
-This batch closes one concrete custody defect and changes two next actions using
-original source/failure evidence. It does not claim backend scoring or the 95% gate.
-The original owners now avoid frontend detours, unsafe index-only upgrade and unchanged
-whole-suite replay. Root's guessed commit subdirectory failed harmlessly; native parent
-inventory resolved the actual sibling JSON receipt before qualification. Preserve
-failures, original models/choices, source and sessions. No new controller, scheduler,
-vendor patch, private-store read or temporary stage is introduced.
+This batch qualifies actual source-owner deduplication, complete official predecessor
+custody, a repeated outer-mode defect and its correction, and a new concrete SDK input
+failure with official upstream handoff. It does not claim current scoring, full proof,
+consumer rollback or all-goal completion. Preserve complete failed originals; verify
+semantic prerequisites before expensive work and outer metadata before archive success.
+Root does not mutate foreign lanes, private stores, sessions, models or credentials,
+and introduces no controller, scheduler or temporary stage.
 
 ## Facts
 
