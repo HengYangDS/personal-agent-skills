@@ -26,6 +26,16 @@ running-session effects and recovery remain separate claims.
   absent, with its parent, siblings, canonical sources and native caches preserved. Prior official 0.6.14 updates and their complete 216-member custody remain
   accepted history, not work to replay. No instruction shortening, formatting or vendor patch.
 
+- [Native Inspect 0.3.287 and Graphify 0.9.100](native-stable-supply-20261006.json#/native_20261101_UV_two_tools_independent_complete_acceptance)
+  have complete original publisher payloads and preserve their existing Python, constraints
+  and command entries. All 85 and 31 unrelated package versions, plus 7,987 and 2,034
+  unrelated runtime files, match. Original UV-generated RECORD rows validate completely;
+  public index/stable option serialization changes are explicitly retained. The original
+  supplier's mock/log and partial C-graph use is independently inspected, not replayed or
+  promoted as model benefit or complete semantics. All 93 full originals stay in their
+  native supplier archive; the released scratch root is absent. No duplicate bulk capture,
+  private-store operation or runtime write is introduced by this qualification.
+
 - [Official code-simplification 0.6.14](code-simplification/lineage.json#native_20261030_official_0614_complete_package_qualification)
   is now complete in the original Manager: 13,719 entry bytes and the unchanged original
   MIT notice. Same-ID update and no-force Git binding preserve all 272 IDs, 591 choices,
@@ -62,7 +72,8 @@ running-session effects and recovery remain separate claims.
    admission, then finish full source, Python 3.12, coverage, exact-head CI and rollback/archive.
 6. **MEMORY — its original owner; action 5:** complete all six Repair2, original browser/citations,
    whole-chain identity/budget and each official replacement/recovery gate.
-7. **Stable supply — original installation owners; action 6:** finish remaining Pandoc/runtime/linker,
+7. **Stable supply — original installation owners; action 6:** reuse complete Inspect/Graphify
+   acceptance, qualify changed terminal Phoenix delivery, then finish remaining Pandoc/runtime/linker,
    Magpie preservation and service/warm/guest/callback/version/rollback duties.
 8. **Housekeeping — each changed owner; action 7:** complete signed full remote readback and exact
    released-residue cleanup after custody; preserve protected sessions, foreign work and recovery.
@@ -73,8 +84,9 @@ The [complete predecessor at signed a02cfdb](https://github.com/HengYangDS/perso
 retains every replaced fact, qualification and inherited commitment. The matching full
 actions remain in that commit at `provenance/agents-installed-2026-09-30.json#/next_actions`.
 Exact preimage bindings are in the existing native supply receipt.
-Only action 0 and this checkpoint change; the other seven actions and surrounding sections
-are unchanged. No new controller, ledger, vendor patch, scheduler, model trial or foreground
+This increment changes only action 6 and this checkpoint; the other seven actions and
+surrounding sections remain exact. Its full immediate predecessor is signed `bdf22b599cd634fdaa7e65147a001dab0415f73d`;
+the new native supply receipt binds the original action/checkpoint and supplier custody. No new controller, ledger, vendor patch, scheduler, model trial or foreground
 operation is added. This batch delivers a real complete-source upgrade instead of another
 unchanged inventory. Preserve the official source, required native originals and old-source
 recovery; retire only the released fixture and temporary carriers after complete custody.
