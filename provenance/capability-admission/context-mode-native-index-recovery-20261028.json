@@ -715,6 +715,27 @@
         ]
       },
       "remote_workflow_registration_observation_20261102": {
+        "changed_native_submission": {
+          "observed_utc": "2026-11-01T18:01:04Z",
+          "predecessor": "599616a2f4661b10ecdbf6faa72acd41a5e29706:provenance/capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261102_Root_required_lifecycle_publication_gate/verification/remote_workflow_registration_observation_20261102",
+          "necessity": "The original default branch contains ci.yml and workflow_dispatch; Actions is enabled but native workflow inventory is empty. Use the original PR/dispatch mechanisms, not another workflow, controller or source patch.",
+          "default_main": "843570277671ae4df0df9137e8a5b9da2d89171b",
+          "fork_pull_request": { "url": "https://github.com/HengYangDS/context-mode/pull/1", "number": 1, "state": "open", "draft": false, "head": "c038059308b864233875de081c37206e5e21acf8", "base": "843570277671ae4df0df9137e8a5b9da2d89171b", "attached_to_current_task": true },
+          "workflow_effect_review": "The original PR events select CI on three hosted platforms and OpenClaw synthetic E2E on two. The latter uses a recording proxy and no real gateway/model. Tier-2 model smoke and stats publication are manual-only/scheduled respectively, not this PR event. No host installation, source, credential or permissions changed.",
+          "complete_native_post_submission_observations": { "pull_request_runs": [], "workflows": { "total_count": 0, "workflows": [] }, "head_checks": { "total_count": 0, "checks": [] } },
+          "one_supported_dispatch": {
+            "native_command": "gh api --method POST repos/HengYangDS/context-mode/actions/workflows/ci.yml/dispatches -f ref=fix/preserve-shared-content-stores",
+            "caller_boundary": "GH_PROMPT_DISABLED=1, closed stdin, gtimeout25s/5s kill grace",
+            "exit_code": 1,
+            "complete_response": { "message": "Not Found", "documentation_url": "https://docs.github.com/rest/actions/workflows#create-a-workflow-dispatch-event", "status": "404" },
+            "stderr": "gh: Not Found (HTTP 404)",
+            "repeat": false
+          },
+          "official_documentation": "https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow",
+          "boundary": "Fork PR creation is accepted, not official upstream submission/merge or remote CI execution. No live job handle exists; missing runs are not successful or cancelled tests. Do not retry the unchanged dispatch or claim Actions disabled from this observation.",
+          "consumer_and_exit": "Existing signed shared-store/session-scope source exception owner retains the PR for review; close or supersede through that owner after safe official replacement or accepted source disposition. No merge or auto-merge enabled.",
+          "next_action": "Reopen remote execution only when the original forge registers the existing workflow or the contribution channel changes. Preserve the exact failure; reuse all unchanged local and installed-entry acceptance."
+        },
         "native_authenticated_reader": "Original gh api with GH_PROMPT_DISABLED=1, closed stdin and gtimeout 25s/5s kill grace",
         "fork_source_ref_equal": "c038059308b864233875de081c37206e5e21acf8",
         "workflow_by_path": "404 for actions/workflows/ci.yml",

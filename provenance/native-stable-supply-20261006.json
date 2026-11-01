@@ -1,5 +1,23 @@
 {
   "native_20261102_Hermes_public_config_recovery_independent_acceptance": {
+    "live_preimage_increment": {
+      "observed_utc": "2026-11-01T18:03:52.333746+00:00",
+      "predecessor": "599616a2f4661b10ecdbf6faa72acd41a5e29706:provenance/native-stable-supply-20261006.json#/native_20261102_Hermes_public_config_recovery_independent_acceptance",
+      "complete_public_receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes-native-config-recovery-20261102/live-preimage-acceptance.json",
+      "receipt_bytes": 1637,
+      "receipt_sha256": "a64c3943ba8de892d92d53413c9e22e3e6f71508170fd1e554424195ce00f63a",
+      "native_operation": "hermes_cli.config_backups.backup_config via installation-bound runtime_command",
+      "exact_private_binding": "/Users/yheng/.hermes/backups/config/config.yaml.workstation-preimage.20261102-014253",
+      "current_source_and_preimage_metadata": { "bytes": 21554, "mode": "0600", "uid": 501, "gid": 20, "mtime_ns": 1793546165464743237 },
+      "Root_independent_acceptance": "Complete public receipt hash and both exact current regular-file metadata match; no private body or private hash read/export.",
+      "native_writer_acceptance": "Full live preimage equals source bytes/metadata; file and directory fsynced, all seven existing backups preserved, exactly one new entry, zero moves/prunes and live config unchanged.",
+      "scope": "Actual bound live configuration preimage is now native-writer-qualified, not merely the earlier public fixture. No live restore, private-history/crash recovery or linked-directory deployment recovery is proved.",
+      "owner_window": "Root has no Hermes config/deployment write or pending handle. Existing human-authorized Cua/Hallmark/RepoWise native owner remains sole writer for that admitted transaction; central source maintenance stays independent. No unrelated choices, services or permissions are added.",
+      "release_condition": "Retain this exact native backup until its bound transition and rollback are accepted and the original rollback consumer explicitly releases it.",
+      "next_action": "Original owner completes the admitted original logical-session Skills/MCP read/use/withdraw/refusal/restoration, preserving native extras and explicit disabled/manual-only choices. Root accepts new terminal evidence; do not repeat the public round-trip or codebase-design withdrawal.",
+      "review_date": "2026-11-03 or changed bound transition",
+      "whole_goal_complete": false
+    },
     "at_utc": "2026-11-01T17:49:56Z",
     "scope": "Independent complete public-fixture native configuration backup/import and custody qualification; not live private-history, crash or warm-Skill acceptance.",
     "producer": {
@@ -49,7 +67,7 @@
       "action_pointer": "provenance/agents-installed-2026-09-30.json#/next_actions/6",
       "action_UTF8_SHA256": "ecc6fd52c47edab475d138356d4f64fa3124bf6e52e80532951b3ecb506cafb2"
     },
-    "next_action": "Before the next admitted structural live config write, its original owner preserves a complete durable native preimage and qualifies separate selected-link recovery. Reuse this round-trip; do not rerun the unchanged fixture or accepted codebase-design withdrawal.",
+    "next_action": "The complete live preimage prerequisite is now native-writer-qualified at live_preimage_increment; Root independently verifies only its public receipt/current metadata. The same native owner advances the already admitted original-session transition and separate Manager selected-link recovery. Reuse this public round-trip and live binding; do not rerun the unchanged fixture or accepted codebase-design withdrawal.",
     "review_date": "2026-11-03 or changed native source/consumer",
     "whole_goal_complete": false
   },

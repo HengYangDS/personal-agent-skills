@@ -110,6 +110,12 @@ running-session effects and recovery remain separate claims.
   Native source publication gates do not deny independent global npm replacement or ignored scripts.
   The next stable package must pass both guards before retiring the necessary installed exception.
   Root exposes neither `ctx_purge` nor `ctx_upgrade`. No controller, wrapper, hook or session change.
+  The [changed native submission](capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261102_Root_required_lifecycle_publication_gate/verification/remote_workflow_registration_observation_20261102/changed_native_submission)
+  creates ordinary [fork PR 1](https://github.com/HengYangDS/context-mode/pull/1) at the same signed
+  head. It is not draft, merged or an official upstream submission. Default-branch workflow bytes
+  exist and Actions is enabled, but workflow/run/check inventories are empty; one supported
+  native dispatch returns `404`. There is no live job or remote passing test. No unchanged retry,
+  new workflow, permission edit, source change or user-session operation is used to hide that gap.
 - [Hermes native configuration recovery](native-stable-supply-20261006.json#/native_20261102_Hermes_public_config_recovery_independent_acceptance)
   has independent complete public-fixture acceptance: all eleven archive members agree in
   bytes, hashes, modes and ownership. The native ZIP and restored `config.yaml`, `SOUL.md`
@@ -121,6 +127,18 @@ running-session effects and recovery remain separate claims.
   and Cua/Hallmark warm-session acceptance remain unproved. Before another admitted structural
   live config write, the original writer must preserve a complete durable native preimage.
   This accepted fixture and the earlier codebase-design withdrawal are not replayed.
+  The [actual live preimage increment](native-stable-supply-20261006.json#/native_20261102_Hermes_public_config_recovery_independent_acceptance/live_preimage_increment)
+  now closes the configuration-preimage prerequisite through original `backup_config`: full
+  private-body equality, fsync and seven preserved backups are native-writer-qualified. Root
+  verifies the complete public receipt and both exact current 21,554-byte/mode-`0600` metadata,
+  without reading or exporting private content/hashes. This is not live restore, private-history
+  or linked-directory recovery; original-session Cua/Hallmark acceptance remains required.
+  The [original Cua/Hallmark backend body increment](skill-stack-doctor/native-supply-and-cua-terminal-root-20261029.json#/native_20261102_original_Hermes_Cua_Hallmark_body_independent_acceptance)
+  now qualifies both complete 13,421/18,239-byte native Dashboard sources. Root reads all four
+  originals and compares every character with current canonical sources and original Manager
+  full Markdown; both stable IDs and selected profile links agree. The native client is terminal;
+  no config/deployment rewrite is needed. This does not prove renderer/physical TCP continuity,
+  model use, warm refresh or original logical-session withdrawal/refusal/restoration.
 - [Original Codex host contract and schema closeout](native-stable-supply-20261006.json#/native_20261102_Codex_host_contract_and_derived_schema_closeout)
   bind the installed 0.166.0 executable and generated protocol bytes, not a new audit result.
   Host presence/help and 179 method discriminants do not prove host negotiation or Skill use.
