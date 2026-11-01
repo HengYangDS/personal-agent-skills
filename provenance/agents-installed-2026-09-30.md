@@ -21,7 +21,8 @@ running-session effects and recovery remain separate claims.
   Manager update keeps the same ID and seven choices; all 42 file reads and the complete
   8,097-byte native Manager body match. Actual GitHub read returns full repository text.
   Signed source and library publication are verified. Complete public evidence stays in the
-  bound ignored artifact archive, not another bulk Git capture. Warm-session use and
+  bound ignored artifact archive, not another bulk Git capture. The custody-qualified stage
+  and native fixture are absent; the active wheel/archive remain retained. Warm-session use and
   withdrawal/refusal/restoration remain unproved. The active wheel is not disposable.
 - [Manager and bridge 1.43.2](native-stable-supply-20261006.json#/native_20261101_Manager1432_bridge_and_complete_source_acceptance)
   now match the original App payload. Complete manage-skills instructions remain byte-identical
