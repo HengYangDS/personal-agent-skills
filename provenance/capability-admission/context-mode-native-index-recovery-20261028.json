@@ -498,5 +498,145 @@
       "action3_UTF8_SHA256": "998b33d01737c9d4ae341db81e9847c87ca044eddf87f5842227dbb8a8be2ed4",
       "action6_UTF8_SHA256": "a1062bf5d8b40ec2c502315487b31cba0e8518f5f252d67472cc08fe302a2d7b"
     }
+  },
+  "native_20261102_Root_complete_session_scope_and_default_CLI_guard": {
+    "observed_at_utc": "2026-11-01T16:06:15.606048+00:00",
+    "scope": "Same necessary official1.0.169 exception: correct per-session/invalid-session deletion and cover both shipped native MCP entries; no private history purge/recovery or user/foreign restart.",
+    "complete_predecessor": {
+      "commit": "1788e5dcd69c5198a461a18c036e34b78a52542e",
+      "path": "provenance/capability-admission/context-mode-native-index-recovery-20261028.json",
+      "pointer": "/native_20261101_Root_functional_recovery_and_minimal_recurrence_guard",
+      "action_pointer": "provenance/agents-installed-2026-09-30.json#/next_actions/3",
+      "checkpoint": "provenance/agents-installed-2026-09-30.md#Current checkpoint"
+    },
+    "source": {
+      "official_repository": "https://github.com/mksglu/context-mode",
+      "official_stable": "1.0.169",
+      "repair_commit": "91b6eaf9717d47ef048d4c97d4fe32c8d376e1c4",
+      "signed_automatic_regression_commit": "7a0e426d8ef38a40430160dc56c3588af29054c6",
+      "published_url": "https://github.com/HengYangDS/context-mode/commit/7a0e426d8ef38a40430160dc56c3588af29054c6",
+      "four_affected_remote_files_and_modes_read_back": true
+    },
+    "mechanism": {
+      "root_gap": "The original ctx_purge handler unconditionally removed the shared ContentStore before validating/delegating session scope; even a missing sessionId deleted the entire corpus before returning an error.",
+      "minimal_fix": "The existing handler calls _store.cleanup() only when effectiveScope === project. Session scope keeps the same handle/inode and delegates only selected rows; explicit whole-project deletion retains its original contract.",
+      "sibling_entry_gap": "The installed global context-mode command starts its embedded MCP server. The preceding three-file exception omitted this CLI copy; both compiled entries now contain the same shared-store and session-scope fix.",
+      "original_native_guard": "tests/core/server.test.ts defaults to BOTH server.bundle.mjs and cli.bundle.mjs under the original Vitest include; optional native package/runtime inputs qualify the exact installation, not another product controller."
+    },
+    "installed_exception": {
+      "root": "/opt/homebrew/lib/node_modules/context-mode",
+      "complete_package_members": 354,
+      "other_official_members_equal": 350,
+      "public_dependency_files_and_links_preserved": 4848,
+      "files": [
+        {
+          "relative_path": "build/server.js",
+          "sha256": "f42888f1bc9e80c48c81197a2c8a91f52bc70fd9a3cd7f5b7ab38cbc47cddc59",
+          "mode": 33188,
+          "uid": 501,
+          "gid": 80
+        },
+        {
+          "relative_path": "build/store.js",
+          "sha256": "86e000e60196b2ce8cf0815473153443f26f24ad7c8d447987f32abfbbc8db08",
+          "mode": 33188,
+          "uid": 501,
+          "gid": 80
+        },
+        {
+          "relative_path": "cli.bundle.mjs",
+          "sha256": "b0ebe640ef8fa997e23f1e8508928c15e1781b82e89d03af7f9a959f636bd8ab",
+          "mode": 33261,
+          "uid": 501,
+          "gid": 80
+        },
+        {
+          "relative_path": "server.bundle.mjs",
+          "sha256": "0a1592b16ad6d3ac32b8be6acbb22bd40df6e472554825c544c7361ef946efb2",
+          "mode": 33261,
+          "uid": 501,
+          "gid": 80
+        }
+      ],
+      "global_context_mode_link_preserved": true,
+      "owner": "Existing npm/source owner; Root maintains only this necessary four-file exception.",
+      "removal_condition": "The actual next stable official package passes both retained-peer startup and session-scope/invalid-scope regressions through BOTH shipped entries, then replaces the full package and removes all four local exception files. Private historical recovery custody is independent."
+    },
+    "verification": {
+      "released_official_bundle_same_regression_RED": {
+        "failed": 3,
+        "log": "official-RED.log"
+      },
+      "original_native_build_and_final_Node_suite": {
+        "files": 210,
+        "passed": 4730,
+        "original_skipped": 24,
+        "log": "final-full-suite.log"
+      },
+      "actual_installed_Bun_MCP_both_entries": {
+        "cases": 10,
+        "log": "installed-both-entries-Bun-GREEN.log",
+        "accepted": "Idle WAL and old main DB survive repeated startup, legacy peer remains writable; explicit/inferred session purge removes selected rows only; missing ID refuses without unlinking; sibling content and post-purge peer writes remain searchable."
+      },
+      "current_Root_public_search": "Complete native result remains in current-Root-public-search.json. Original Root search works; new handler reimport into every warm caller is not claimed.",
+      "failed_framework_attempt": "Bun-GREEN.log records a0-test Vitest-on-Bun import failure (z.object); the unchanged original Node framework then qualified real Bun MCP children. This is not a passing run or patched dependency."
+    },
+    "upstream": {
+      "native_repository_settings": "has_issues=false; has_pull_requests=false",
+      "official_PR_or_merge_exists": false,
+      "fork_source_published": true,
+      "next_action": "Submit these signed source commits when the official contribution channel opens; remote merge remains external."
+    },
+    "limits": [
+      "Existing foreign/warm connections were not reloaded; actual client-owner refresh/use/refusal/recovery remains unproved. Current installed Codex CLI has no selective loaded-thread MCP reload; no guessed kill, broad queued reload or session restart was used.",
+      "No complete historical index integrity/retrieval or incident deletion-actor proof. Private native recovery snapshots remain untouched.",
+      "No independently qualified remote CI, Linux or Windows run.",
+      "Current Root whitelist does not expose ctx_purge or ctx_upgrade; shell/global npm updates are not an OS-wide hard lock.",
+      "All eight overall outcomes remain open."
+    ],
+    "custody_and_housekeeping": {
+      "public_archive": {
+        "path": "/Users/yheng/.codex/context-mode/recovery/20261101-root-unlinked-store/public-session-purge-qualification.tar.gz",
+        "sha256": "301129ecbfb04029e8b9d0f4ecc0a91a283d3569163422226a71df15b4574bf7",
+        "bytes": 714571,
+        "members": 34,
+        "mode": "0o600",
+        "complete_regular_files_and_modes_equal": true,
+        "source": {
+          "production_commit": "91b6eaf9717d47ef048d4c97d4fe32c8d376e1c4",
+          "guard_commit": "7a0e426d8ef38a40430160dc56c3588af29054c6",
+          "full_remote_file_reads": 4
+        }
+      },
+      "complete_unique_originals": "34 full public files/modes retain released-bundle RED, all native/failing/passing logs, full native preimages and package preservation. Prior complete official tgz and dependency preimages remain in the predecessor archive.",
+      "discardable_stage": "/Users/yheng/projects/context-mode/build/evidence/context-mode-session-purge-20261101",
+      "stage_release_condition": "Complete unique originals have qualified native archive custody and signed source publication; metadata receipts reconstruct from this record and its immutable predecessor. Exact stage cleanup is observed before final progress publication in this same batch.",
+      "private_siblings_preserved": "No private corpus/content/digest/export/SQL or session/config/model/credential operation; native snapshots retain their independent recovery consumer.",
+      "archive_owner": "Original context-mode source/package owner; retention ends only after accepted official replacement and source/native recovery obligations release it.",
+      "package_staged_files_and_public_test_roots_absent": true,
+      "three_original_full_suite_fixture_files_custody_preserved_then_exact_residue_removed": true,
+      "discardable_stage_absent": true,
+      "exact_cleanup": {
+        "files": 36,
+        "complete_public_originals_in_archive": 34,
+        "derived_receipts": {
+          "archive-custody.json": "Complete values remain at this record /custody_and_housekeeping/public_archive; native JSON serialization reconstructs its full body.",
+          "progress-scoped-change-qualification.json": {
+            "preimage_head": "1788e5dcd69c5198a461a18c036e34b78a52542e",
+            "record_key": "native_20261102_Root_complete_session_scope_and_default_CLI_guard",
+            "only_action_index_changed": 3,
+            "other_fields_actions_and_historical_receipts_preserved": true,
+            "old_markdown_block_sha256": "647b31aa6620350c50d4eaea1963ca2b70430e57719a4aca641b225ae76908b2",
+            "native_archive_custody_preserved_in_Git_record": true
+          }
+        },
+        "no_follow_files_and_empty_directories_only": true,
+        "source_tree_clean": true,
+        "protected_parents_and_siblings_preserved": true
+      }
+    },
+    "next_action": "Reuse this closed source/installed-entry qualification. Original client owners finish safe warm-connection refresh and unchanged authorization boundaries; original index owner admits historical recovery. Qualify the next actual stable package against both guards and all four entries before removing the exception.",
+    "review_date": "2026-11-03 or changed official stable/contribution/client capability",
+    "whole_goal_complete": false
   }
 }

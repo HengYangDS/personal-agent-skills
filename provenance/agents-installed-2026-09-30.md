@@ -75,18 +75,20 @@ running-session effects and recovery remain separate claims.
   RepoWise complete reads and public/scoped recovery, ETHOS parser isolation, Semantica
   locators and native supply results remain in the complete predecessor and their
   original linked receipts. Accepted unchanged work is not replayed.
-- [Current context-mode recovery and source-owned recurrence guard](capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261101_Root_functional_recovery_and_minimal_recurrence_guard)
-  qualifies this Root connection's indexing, retrieval, file derivation and automatic indexing.
-  The necessary three-file exception removes automatic shared DB eviction; all 354 package
-  members and 4,848 dependency files/links are reconciled. The ordinary source suites pass
-  626 regressions, including two native-startup tests that fail on the official predecessor.
-  Signed source `776994b` has complete remote readback. The official PR and issue channels
-  are disabled; upstream submission/merge remains open, not another local repair prerequisite.
-  Preserve native recovery snapshots; complete historical retrieval and this incident's actor
-  remain unproved. A new official stable package must pass the retained-peer gate before
-  replacing the exception. The current Root native whitelist excludes `ctx_upgrade`;
-  this does not enforce a host-wide npm upgrade lock. No configuration or lifecycle change
-  is added merely to conceal that native limitation.
+- [Complete session-scope and shipped-entry recurrence guard](capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261102_Root_complete_session_scope_and_default_CLI_guard)
+  removes the original handler's whole-store deletion before session-scope validation/delegation.
+  Explicit and inferred session purges retain the shared inode and sibling content; a missing ID
+  refuses without unlinking. The default global CLI now includes the same fix and prior age guard.
+  All four essential installed files, 350 unchanged official files and 4,848 dependency files/links
+  are reconciled. The original final Node suite passes 4,730 tests (24 original skips); ten actual
+  installed Bun MCP cases cover both compiled entries, retained peers and post-purge writes.
+  The original test discovery now checks both shipped entries by default. Signed source `7a0e426`
+  has full remote file/mode readback. Complete public originals remain in native recovery custody.
+  Current Root public search works; warm/foreign callers were not reloaded or claimed accepted.
+  Preserve private native history: full historical recovery and the deletion actor remain unproved.
+  Official PR/issues stay disabled. The next stable package must pass both guards before replacing
+  the necessary exception. Current Root exposes neither `ctx_purge` nor `ctx_upgrade`; this is not
+  an OS-wide npm pin. No controller, wrapper, hook, credential/model/config or user-session change.
 - Humanizer remains **not uploaded**. The human defers foreground use: no further upload,
   AX, browser or pixel attempt. Preserve its approved full ZIP and failed originals.
   Canvas remains separate; the Hermes Mermaid withdrawal remains intentional.
