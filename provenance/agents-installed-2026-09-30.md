@@ -49,6 +49,13 @@ running-session effects and recovery remain separate claims.
   RepoWise complete reads and public/scoped recovery, ETHOS parser isolation, Semantica
   locators and native supply results remain in the complete predecessor and their
   original linked receipts. Accepted unchanged work is not replayed.
+- [Current context-mode search failure](capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261101_Root_orphaned_store_current_connection_boundary)
+  is now bound to this original Root connection: it holds zero-link predecessor DB/WAL/SHM
+  files while their paths and other connections bind new inodes. Exact public-file derivation
+  works, but search returns `disk I/O error`. Preserve the old holder until the original index
+  owner qualifies historical custody and supported recovery. Do not disconnect it, export
+  private content, patch the vendor or mistake prior recovery for current health. Seven
+  selected native Manager checks pass; the lost bulk-check result is not an all-package result.
 - Humanizer remains **not uploaded**. The human defers foreground use: no further upload,
   AX, browser or pixel attempt. Preserve its approved full ZIP and failed originals.
   Canvas remains separate; the Hermes Mermaid withdrawal remains intentional.
@@ -64,8 +71,9 @@ running-session effects and recovery remain separate claims.
 3. **Consumer lifecycle — Fleet/Root; action 2:** finish changed complete reads, native
    reference/export/policy reconciliation, withdrawal/refusal/restoration and warm/window/crash
    recovery. Reopen failed GUI paths only on a materially changed supported entrance.
-4. **MCP — existing native owners; action 3:** complete deterministic/missing-source/free-template
-   work and remaining semantic/source/graph/vector, consent, GUI/catalog and full recovery.
+4. **MCP — existing native owners; action 3:** preserve the orphaned Root index holder, then
+   qualify supported same-connection recovery; independently complete deterministic/missing-source/
+   free-template work and remaining semantic/source/graph/vector, consent, GUI/catalog and full recovery.
    Preserve approximately 94 model bodies plus one deterministic page and earlier metadata.
    CJK prose/digest is unaccepted; the completed Page-router review is not another prerequisite.
 5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** resolve stale-base/tool-carrier
@@ -84,12 +92,13 @@ The [complete predecessor at signed a02cfdb](https://github.com/HengYangDS/perso
 retains every replaced fact, qualification and inherited commitment. The matching full
 actions remain in that commit at `provenance/agents-installed-2026-09-30.json#/next_actions`.
 Exact preimage bindings are in the existing native supply receipt.
-This increment changes only action 6 and this checkpoint; the other seven actions and
-surrounding sections remain exact. Its full immediate predecessor is signed `bdf22b599cd634fdaa7e65147a001dab0415f73d`;
-the new native supply receipt binds the original action/checkpoint and supplier custody. No new controller, ledger, vendor patch, scheduler, model trial or foreground
-operation is added. This batch delivers a real complete-source upgrade instead of another
-unchanged inventory. Preserve the official source, required native originals and old-source
-recovery; retire only the released fixture and temporary carriers after complete custody.
+This increment changes only action 3 and this checkpoint; the other seven actions and
+surrounding sections remain exact. Its full immediate predecessor is signed `c819e3c10d52a45ace5d745fa34f3dfd5ac37b7a`;
+the new original-context receipt binds the original action/checkpoint and exact preservation boundary. No new controller, ledger, vendor patch, scheduler, model trial or foreground
+operation is added. This increment binds a changed actual-MCP failure and preserves its
+recovery boundary; no runtime cutover or new complete-source update is claimed. Earlier
+source/supplier acceptance remains reusable. Preserve required native originals and the
+zero-link old index holder; no new scratch, archive, native cleanup or test replay is added.
 Review after about sixty active minutes and before closeout.
 
 ## Facts
