@@ -194,6 +194,14 @@ running-session effects and recovery remain separate claims.
   local links (19 unique), zero failures, and the four focused tests pass. No unchanged test
   is rerun. Full source, native admission, CI, rebase, recovery and archive remain open;
   the foreign lane and its complete originals remain with their original owner.
+- [DI Effect native paradigm bindings](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_native_paradigm_binding_independent_acceptance)
+  now close nine binding gaps at signed `a4837cb`: five redundant ETHOS-owned declarations
+  are removed and eight positive rules use the original OpenSpec configuration owner.
+  Both complete files match the commit; all 781 report-only obligations and the Ruff preview
+  remain unchanged. Original OpenSpec validates the selected Change, and the signed-head
+  native status admits landing. This is not completed landing, CI or mechanical task rejection.
+  Real legacy-consumer migration must preserve all 25 scenario obligations before full proof,
+  rollback and archive. No foreign-lane edit or unchanged test is repeated.
 - [Setapp and OrbStack actual native versions](native-stable-supply-20261006.json#/native_20261102_Setapp_OrbStack_current_native_versions_and_no_reinstall_admission)
   close two false upgrade candidates, not an installer or recovery journey. Actual Setapp
   3.58.0/build 163 and OrbStack 2.2.5/build 21124 match their current native casks; both
