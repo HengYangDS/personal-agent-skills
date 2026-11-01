@@ -14,6 +14,14 @@ running-session effects and recovery remain separate claims.
 
 ### Facts and evidence
 
+- [Actual Setapp helper and complete public custody](native-stable-supply-20261006.json#/native_20261102_Setapp_OrbStack_current_native_versions_and_no_reinstall_admission/actual_helper_and_custody_independent_acceptance_20261102)
+  now independently verify both 3.58.0/build 163 identities and the running native helper
+  device/inode. All four complete archived originals match bytes/modes/owners; exact
+  loose copies are absent and both supplier archives remain. Original deep/strict
+  signatures and main notarization are retained, not replayed. OrbStack remains 2.2.5.
+  An old Brew receipt is not a reason to reinstall an already-current App. Setapp
+  entitlement/GUI use and OrbStack workflow/history recovery remain unproved; no
+  foreground, private store, service, model or installation mutation is performed.
 - [Two official Playwright Brew upgrades](native-stable-supply-20261006.json#/native_20261102_Playwright_two_official_Brew_upgrades_independent_acceptance)
   independently qualify CLI 0.1.23 and MCP 0.0.84. All 375 installed payload hashes,
   complete bottle modes/literal links and native relocation agree. The sole other byte
