@@ -8,344 +8,76 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-at `/next_actions/0` through `/next_actions/7` owns their complete actions, dependencies,
-acceptance and preserved predecessors. Source, useful work, natural selection,
-running-session effects and recovery remain separate claims.
+at `/next_actions/0` through `/next_actions/7` owns their complete actions, dependencies
+and acceptance. Preserve complete sources, explicit choices, native sessions/models,
+foreign work and required recovery. Supply, full reading, useful work, natural selection,
+loaded-code adoption and recovery are independent.
 
 ### Facts and evidence
 
-- [Original Root health metadata and selector refusal](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_Root_original_health_metadata_and_only_refusal)
-  preserve the complete 1,099-byte native response. Index and live refs name
-  01f2a05a4edd, but stored health still names 57fd07fbf9e3 from October 25;
-  source bytes are explicitly unverified. This is not current health, source or
-  exact85 freshness. The totals selector was a caller mistake and natively reported
-  unknown, not a completed dashboard or upstream defect. The original sole writer
-  received the witness; scoring refresh, default-query repair and all lifecycle
-  duties remain open. Root changes no stores/source/services/foreground or retries.
-- [Actual Setapp helper and complete public custody](native-stable-supply-20261006.json#/native_20261102_Setapp_OrbStack_current_native_versions_and_no_reinstall_admission/actual_helper_and_custody_independent_acceptance_20261102)
-  now independently verify both 3.58.0/build 163 identities and the running native helper
-  device/inode. All four complete archived originals match bytes/modes/owners; exact
-  loose copies are absent and both supplier archives remain. Original deep/strict
-  signatures and main notarization are retained, not replayed. OrbStack remains 2.2.5.
-  An old Brew receipt is not a reason to reinstall an already-current App. Setapp
-  entitlement/GUI use and OrbStack workflow/history recovery remain unproved; no
-  foreground, private store, service, model or installation mutation is performed.
-- [Two official Playwright Brew upgrades](native-stable-supply-20261006.json#/native_20261102_Playwright_two_official_Brew_upgrades_independent_acceptance)
-  independently qualify CLI 0.1.23 and MCP 0.0.84. All 375 installed payload hashes,
-  complete bottle modes/literal links and native relocation agree. The sole other byte
-  difference is generated SBOM metadata: its original Brew writer, exact installation
-  time, document identity and preserved original objects are verified separately,
-  not called publisher-source equality. Original Brew and MCP startup/tool-list tests
-  pass without replay. All 20 complete public originals remain in their bound archive;
-  loose copies and old kegs are absent. The archive contains metadata/tests, not full
-  predecessor distributions or a demonstrated rollback; the original supplier owns
-  that recovery gap. Warm browser/client use, withdrawal/refusal/restoration and all
-  eight outcomes remain open. Root changes no browser, private store, service or model.
-- [Official RepoWise deferred-docs stage1 and hosted CI qualification](provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_RepoWise060_upstream_defer_docs_native_CI_and_shipped_boundary)
-  replaces the obsolete “no maintainer answer / waiting for CI” premise. The maintainer
-  confirms the old native limitation and proposes three official stages. PR5207's
-  `4a0fedd2` head/base and actual merge checkout match the completed hosted matrix:
-  Python 3.12 runs 42,322 passes, 30 skips, four expected failures and 380 warnings;
-  provider tests pass 68 cases. Patch coverage is 95/97 executable lines, 97.9%,
-  passing the original 70% gate with one risky-line warning. Optional API upload
-  fails its 5 MB cap, but the independent downloaded-artifact coverage gate passes;
-  neither permission changes nor test/upload retries are used. Integration is skipped,
-  not claimed passing. All 12 complete candidate source bodies and the original workflow
-  are retained, not installed or claimed as comprehensive code approval. Stock0.60 has
-  no `--defer-docs`; official merge/stable release, retained-state admission, stages2/3
-  and exact85/current-source recovery remain open. The native source owner received
-  the exact readiness evidence. [Independent current readiness](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_RepoWise5207_review_readiness_independent_acceptance)
-  now accepts the original owner's non-draft PR and corrected description at the same head.
-  Of 14 original CI jobs, 13 succeed and integration is skipped; the later review succeeds
-  while code health is neutral. Maintainer review is still required. No local or hosted
-  tests are rerun, and merge, release and installation remain unproved. Cold index
-  admission and warm refresh are independent.
-  All 21 complete public files remain in custody; the exact 43-object stage is absent.
-- [Actual RepoWise 0.60 Linux runtime qualification](provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_RepoWise060_actual_Linux_runtime_and_stale_Root_bridge_independent_acceptance)
-  matches all 2,462 complete official publisher members/execute bits and all 135 exact
-  resolved version pairs. The original writer separately qualifies canonical 67-table,
-  1,810-vector and native-config preservation; Root does not read private stores. Current
-  Root still returns contract 3, so the old bridge and warm Hermes cutover stay unproved.
-  The 12,492-byte constants document and 11,765-byte repository essay are different targets,
-  not a demonstrated truncation. Complete originals and the corrected comparison remain
-  in custody. Six released writer paths and three test containers are independently absent;
-  the original shared predecessor remains for warm recovery. Ten complete public Root
-  originals are archived and the exact 11-object stage is absent. Context-mode
-  source/prepack recurrence guards and four installed file hashes/modes/owners remain
-  accepted, but the original repair reload is not proved. No product call, migration,
-  passing suite, unsafe UI control or whole-daemon restart is repeated.
-- [Official OMX 0.21.45 program-only upgrade](skill-stack-doctor/omx-native-cache-only-20261028.json#/native_20261102_OMX02145_original_program_cutover_and_recurrence_acceptance)
-  is installed through the existing npm owner. The new official empty-matcher regression fails
-  on unchanged predecessor product code and passes on the candidate; all 75 original Hook tests
-  pass. Native isolated upgrade and full predecessor rollback match all 3,852 publisher files.
-  Actual global bytes/executable modes, 109 unchanged dependency versions, native hydration
-  checksum and the original 24-Skill mirror check pass. The existing 30-file 0.21.44 plugin,
-  configuration/rules/hooks metadata and user sessions remain preserved; setup is not run.
-  npm advisory checks have zero matches, not complete binary-security assurance. The native
-  runtime does not support `--version`; that failed diagnostic is retained, not reported as success.
-  All 48 complete public originals and native recovery binaries stay in the bound ignored archive.
-  The original owned cache clean and 8,619-object no-follow cleanup leave the exact stage absent.
-  Warm plugin/callback/use/refusal/restoration and all eight outcome groups remain open.
-- [Agent Reach 1.6.1 complete native upgrade](native-stable-supply-20261006.json#/native_20261101_AgentReach161_complete_native_acceptance)
-  supplies the original program, generated bilingual Skill, three references and MIT notice.
-  Original UV upgrade and rollback pass with only the selected version changed; fifteen
-  other versions, constraints, Python and native entrypoints remain preserved. The original
-  Manager update keeps the same ID and seven choices; all 42 file reads and the complete
-  8,097-byte native Manager body match. Actual GitHub read returns full repository text.
-  Signed source and library publication are verified. Complete public evidence stays in the
-  bound ignored artifact archive, not another bulk Git capture. The custody-qualified stage
-  and native fixture are absent; the active wheel/archive remain retained. Warm-session use and
-  withdrawal/refusal/restoration remain unproved. The active wheel is not disposable.
-- [Manager and bridge 1.43.2](native-stable-supply-20261006.json#/native_20261101_Manager1432_bridge_and_complete_source_acceptance)
-  now match the original App payload. Complete manage-skills instructions remain byte-identical
-  while their official source binding advances to v1.43.2. All 272 IDs and 591 choices agree.
-  Keep the background native App; neither bridge equality nor static reads prove general GUI use.
-
-- [Complete official Hermes v0.22.5 source and recovery](native-stable-supply-20261006.json#/native_20261102_Hermes225_complete_source_and_recovery)
-  updates exactly three references while preserving all 22 publisher files and the root MIT
-  notice. Original Manager same-ID update and no-force licensed Git binding preserve all
-  272 IDs, 591 choices and the core package's zero deployments. The original no-model
-  fixture passes 92 complete Codex fs/readFile results, withdrawal filesystem refusal,
-  restoration, old-version rollback and same-ID source-binding recovery. This is not
-  native Skill dispatch or warm-session acceptance. Source `325a352` and library `5f4a0cb`
-  have signed full remote readback. The 130-member complete public archive remains with
-  its named recovery owner; both exact owned stage/namespace roots are absent. This one
-  packaging-only distribution is necessary because the direct subtree omits the notice;
-  no publisher instruction, native runtime or existing consumer choice is modified.
-- [Complete official HF CLI generated 2.4.0 source and recovery](huggingface-hub/lineage.json#notice_preserving_update_20261102)
-  now matches the complete official entry and Apache notice. Original Manager reads all
-  34,197 bytes; both files and modes agree. The same ID, physical storage key, zero HF
-  selections and all 272 package rows/591 choices are preserved. Original isolated update,
-  old-version rollback, removal refusal, snapshot and content-identical source rebind/restoration
-  pass. Source `d4cee8f` and library `7bb35a6` have signed complete remote readback. All 114
-  complete public originals remain in the bound recovery archive; the exact 201 descendant
-  stage/native objects are retired. This is Skill supply, not a Hugging Face runtime upgrade,
-  native Skill dispatch, model use or warm-session acceptance. No publisher instruction
-  modification, formatting, extra installer or consumer deployment is introduced.
-- [Complete official Matt Pocock v1.3.2 source and recovery](native-stable-supply-20261006.json#/native_20261102_Matt132_complete_source_binding_and_recovery)
-  remains accepted: complete nine-file licensed sources, 17 literal aliases and 83 file
-  objects, original no-force binding, native fixture rollback/refusal/restoration, signed
-  publication and exact cleanup. Both bound archives and the independent domain-modeling
-  metadata remain preserved. Neither repeated updates nor warm-session acceptance is claimed.
-  The complete predecessor checkpoint remains at signed `9cf6969d`.
-
-- [Eight complete official Addy 0.6.15 updates](native-stable-supply-20261006.json#/native_20261101_official_addy0615_complete_supply)
-  and two shared originals are applied through their original owners. All 25 Addy packages
-  match complete publisher bytes, notices and modes; seventeen unchanged packages stay untouched.
-  All 272 IDs, 591 selections, tags, presets and literal links are preserved. Eight original
-  Manager bodies and 48 selected filesystem aliases read completely. Original report-helper
-  controls and a focused new-file update/rollback/withdraw/refusal/restore pass. Eight
-  content-identical source previews and five necessary no-force applies pass; three existing
-  bindings are retained. Source a02cfdb and library 69b157d have signed full remote readback.
-  All 229 archived originals have signed full remote custody; the exact released stage is
-  absent, with its parent, siblings, canonical sources and native caches preserved. Prior official 0.6.14 updates and their complete 216-member custody remain
-  accepted history, not work to replay. No instruction shortening, formatting or vendor patch.
-
-- [Native Inspect 0.3.287 and Graphify 0.9.100](native-stable-supply-20261006.json#/native_20261101_UV_two_tools_independent_complete_acceptance)
-  have complete original publisher payloads and preserve their existing Python, constraints
-  and command entries. All 85 and 31 unrelated package versions, plus 7,987 and 2,034
-  unrelated runtime files, match. Original UV-generated RECORD rows validate completely;
-  public index/stable option serialization changes are explicitly retained. The original
-  supplier's mock/log and partial C-graph use is independently inspected, not replayed or
-  promoted as model benefit or complete semantics. All 93 full originals stay in their
-  native supplier archive; the released scratch root is absent. No duplicate bulk capture,
-  private-store operation or runtime write is introduced by this qualification.
-
-- [Native Phoenix 21.0.0 complete delivery](native-stable-supply-20261006.json#/native_20261101_Phoenix21_independent_complete_acceptance)
-  is independently qualified through the existing UV owner. All 14 selected official wheels,
-  6,889 installed wheel bodies and 131 unchanged package versions are reconciled; the 188-member
-  archive retains complete originals and failures. The original installed CLI read both complete
-  synthetic spans. Native package rollback passes, but the predecessor executable needs its
-  predecessor database backup; it cannot directly read the v21 schema. Real private/team state,
-  GUI and model benefit remain unproved. Current native entries, stage absence and both test-port
-  listener absences are checked without restarting or replaying accepted use. The bounded bulk
-  Skill check timed out with no JSON; its complete three-file result is retained before exact
-  scratch cleanup. This is not proof that every Skill is current.
-
-- [Official code-simplification 0.6.14](code-simplification/lineage.json#native_20261030_official_0614_complete_package_qualification)
-  is now complete in the original Manager: 13,719 entry bytes and the unchanged original
-  MIT notice. Same-ID update and no-force Git binding preserve all 272 IDs, 591 choices,
-  six literal Agent links and seven complete file reads. The original Manager returns
-  the full entry. Isolated upgrade, rollback, withdrawal/refusal and restoration pass.
-  Source and library have signed complete remote readback. The released fixture and
-  temporary carriers are absent; originals and recovery remain in signed Git. This one packaging-only
-  distribution is necessary because the direct subtree omits LICENSE; publisher
-  instructions are not modified. It is not general warm-session or trigger acceptance.
-- All earlier Hallmark/OCR/Hindsight source qualification, retained-import mapping,
-  RepoWise complete reads and public/scoped recovery, ETHOS parser isolation, Semantica
-  locators and native supply results remain in the complete predecessor and their
-  original linked receipts. Accepted unchanged work is not replayed.
-- [Required session-scope, shipped-entry and packaging guards](capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261102_Root_native_pack_recurrence_gate)
-  preserve the accepted shared-store fix: explicit/inferred session purge leaves sibling content
-  and the shared inode intact; a missing ID refuses without unlinking. Both shipped MCP entries
-  retain the same session and startup-age safeguards. All four installed repair files still match
-  qualified bytes, modes and owners; 350 official files and 4,848 dependencies remain preserved.
-  The prior 4,730-pass suite (24 original skips) and ten actual installed Bun cases are reused.
-  Source `995f50d` closes a demonstrated packaging bypass: `prepublishOnly` runs only on publication,
-  whereas original `npm pack` admitted known unsafe bundles. The same build/full-server command
-  now runs in native `prepack`, without a duplicate mechanism. The unsafe source fails ten tests,
-  exits 1 and emits no tarball; the repaired source passes all 509 tests and produces a complete
-  354-file package, compared byte-for-byte and executable-mode-for-mode. This one configuration
-  key has signed full remote body/mode/ref readback. Prior CI/bundle guards remain; product source,
-  tests, lock and live installation are unchanged. Twelve complete public originals stay with the
-  native recovery owner. The exact 1,040-object/19,853,024-byte stage is absent; source, dependencies,
-  predecessor Git and private recovery remain preserved. The lifecycle-output parser was corrected
-  from the saved result without rerunning the successful native pack.
-  Current Root public search works; warm/foreign refresh, full history recovery and the incident
-  actor remain unproved. Official contribution channels are disabled; remote CI is unqualified.
-  Native source publication gates do not deny independent global npm replacement or ignored scripts.
-  The next stable package must pass both guards before retiring the necessary installed exception.
-  Root exposes neither `ctx_purge` nor `ctx_upgrade`. No controller, wrapper, hook or session change.
-  The [changed native submission](capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261102_Root_required_lifecycle_publication_gate/verification/remote_workflow_registration_observation_20261102/changed_native_submission)
-  now updates ordinary [fork PR 1](https://github.com/HengYangDS/context-mode/pull/1) to signed
-  `995f50d`, with full body readback. It is not draft, merged or an official upstream submission. Default-branch workflow bytes
-  exist and Actions is enabled, but workflow/run/check inventories are empty; one supported
-  native dispatch returned `404`; the new head also has no runs or checks. There is no live job or
-  remote passing test. No unchanged dispatch retry, new workflow, permission edit or user-session
-  operation is used to hide that gap.
-- [Actual embedded-host reload boundary](capability-admission/context-mode-embedded-native-reload-20261102.json)
-  separates installed repairs from the current original connection: MCP PID 95789 predates
-  the repair files. Its host is ChatGPT's bundled Codex, not PATH Codex; loaded executable
-  identity is verified. The only unlinked descriptor is a macOS log cache, not the content store.
-  The exact native reload request has null params and no per-server target; no exposed original
-  control is available, and native UI observation is explicitly refused. No restart or bypass
-  follows. Complete public schemas and controls are retained; the exact 484-object stage is absent.
-- [RepoWise 0.60.0 original UV cutover and recovery](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_RepoWise060_original_UV_cutover_and_cleanup_independent_acceptance)
-  now qualifies the actual original command installation: version 0.60.0, all 2,462 official
-  package members, 135 exact resolved versions and retained Python 3.12.16 agree. The original
-  persisted 0.59 producer, complete 65-table projection, archive/read/refusal and native UV
-  predecessor recovery pass at their stated fixture boundary, not production-corpus preservation.
-  Six known advisory matches remain before and after, with no newly introduced matches;
-  this is not a claim of no vulnerabilities. All 684 original archive members and 684 native
-  Apple metadata members remain in bound custody; the seven released stage directories are
-  independently absent. Reported logical removal is 2,217,582,845 bytes, not measured disk reclaim.
-  Existing container/MCP/Hermes consumers have not yet been proved upgraded. The sole native
-  writer owns that cutover, preserved-state acceptance and exact 85-page qualification; neither
-  Root nor the writer repeats the closed UV/fixture/recovery/cleanup operations. Cold CJK input
-  still has four exact excerpts totaling 793 bytes but only two of ten complete function spans;
-  names are not complete bodies or production freshness. Preserve all graph/document/metrics/
-  vector/consent/GUI/crash/recovery duties and failures under native actions 3 and 6.
-- [Hermes selected-entry and recovery-map closure](skill-stack-doctor/hermes-selected-native136-20261102.json)
-  independently verifies 299 original archive members, all 136 current selected source bodies
-  and their 1,515,774 bytes. All current Manager rows agree; 134 native bodies match and two
-  unchanged Cua/Hallmark acceptances are reused. The native writer's Mem0 200/404/200 transaction
-  is accepted at its declared scope. Library `9073187` fixes the actual recovery omission: one
-  selected ID and profile-relative ref now restore all 136 selections plus two native extras.
-  Signed full remote map readback passes. Models, private config, sources and choices are untouched;
-  supporting-reference use, logical-session/renderer continuity and general recovery remain open.
-- [Hermes native configuration recovery](native-stable-supply-20261006.json#/native_20261102_Hermes_public_config_recovery_independent_acceptance)
-  has independent complete public-fixture acceptance: all eleven archive members agree in
-  bytes, hashes, modes and ownership. The native ZIP and restored `config.yaml`, `SOUL.md`
-  and `knowledge.md` agree completely at 381, 82 and 96 bytes with mode `0600`; quotations,
-  comments and disabled choices survive the native round-trip. Complete original command
-  results and failure remain in the producer's archive, not copied into Git. Its stage and
-  eleven loose originals are absent. Native backup excludes deployment links; Manager owns
-  their separate recovery. Whole-runtime official identity, private-history/crash recovery
-  and Cua/Hallmark warm-session acceptance remain unproved. Before another admitted structural
-  live config write, the original writer must preserve a complete durable native preimage.
-  This accepted fixture and the earlier codebase-design withdrawal are not replayed.
-  The [actual live preimage increment](native-stable-supply-20261006.json#/native_20261102_Hermes_public_config_recovery_independent_acceptance/live_preimage_increment)
-  now closes the configuration-preimage prerequisite through original `backup_config`: full
-  private-body equality, fsync and seven preserved backups are native-writer-qualified. Root
-  verifies the complete public receipt and both exact current 21,554-byte/mode-`0600` metadata,
-  without reading or exporting private content/hashes. This is not live restore, private-history
-  or linked-directory recovery; original-session Cua/Hallmark acceptance remains required.
-  The [original Cua/Hallmark backend body increment](skill-stack-doctor/native-supply-and-cua-terminal-root-20261029.json#/native_20261102_original_Hermes_Cua_Hallmark_body_independent_acceptance)
-  now qualifies both complete 13,421/18,239-byte native Dashboard sources. Root reads all four
-  originals and compares every character with current canonical sources and original Manager
-  full Markdown; both stable IDs and selected profile links agree. The native client is terminal;
-  no config/deployment rewrite is needed. This does not prove renderer/physical TCP continuity,
-  model use, warm refresh or original logical-session withdrawal/refusal/restoration.
-  The [separate original Manager selected-link recovery](skill-stack-doctor/native-supply-and-cua-terminal-root-20261029.json#/native_20261102_original_Hermes_selected_Manager_recovery_independent_acceptance)
-  now closes that bounded deployment transaction: two original Hermes pairs are withdrawn and
-  redeployed. Root verifies all eleven complete public archive members, both full native package
-  statuses and all their original Agent choices, 195 complete file bodies and the exact 209-object
-  package sets. Both original refusal bodies and complete restored sources match; native HTTP 404
-  and complete private config restoration remain original-writer-qualified, not a Root private-body
-  read. The incorrect `ok`-field assertion is retained and corrected against the native content schema
-  without repeating successful withdrawal. The producer stage is absent; original private preimage
-  and required failures remain. This does not close warm-model/renderer or original-session duties.
-- [Original Codex host contract and schema closeout](native-stable-supply-20261006.json#/native_20261102_Codex_host_contract_and_derived_schema_closeout)
-  bind the installed 0.166.0 executable and generated protocol bytes, not a new audit result.
-  Host presence/help and 179 method discriminants do not prove host negotiation or Skill use.
-  All 472 reproducible schema objects (4,617,815 regular-file bytes) are removed no-follow
-  after complete inventory/hash/mode/owner/inode and holder checks. Source, installed supply,
-  the parent and unique recovery remain preserved. The exhausted original two-task audit
-  limit and pending human decision are unchanged; LOCA-25 remains `sample_only`.
-- [DI Effect native Lychee carrier and local links](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_Lychee_source_and_native_local_links_independent_acceptance)
-  now have independent source and complete-original-result acceptance. Signed `9b408b3`
-  moves the complete 554-byte config without changing its bytes or Git mode; the redundant
-  sidecar is retired, with its original retained in Git. Production and three existing test
-  functions retain exact AST parity after path substitution. The new command-parser test
-  stubs the checker; separately, the original real Lychee command reports 25 successful
-  local links (19 unique), zero failures, and the four focused tests pass. No unchanged test
-  is rerun. Full source, native admission, CI, rebase, recovery and archive remain open;
-  the foreign lane and its complete originals remain with their original owner.
-- [DI Effect native paradigm bindings](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_native_paradigm_binding_independent_acceptance)
-  now close nine binding gaps at signed `a4837cb`: five redundant ETHOS-owned declarations
-  are removed and eight positive rules use the original OpenSpec configuration owner.
-  Both complete files match the commit; all 781 report-only obligations and the Ruff preview
-  remain unchanged. Original OpenSpec validates the selected Change, and the signed-head
-  native status admits landing. This is not completed landing, CI or mechanical task rejection.
-  Real legacy-consumer migration must preserve all 25 scenario obligations before full proof,
-  rollback and archive. No foreign-lane edit or unchanged test is repeated.
-- [Setapp and OrbStack actual native versions](native-stable-supply-20261006.json#/native_20261102_Setapp_OrbStack_current_native_versions_and_no_reinstall_admission)
-  close two false upgrade candidates, not an installer or recovery journey. Actual Setapp
-  3.58.0/build 163 and OrbStack 2.2.5/build 21124 match their current native casks; both
-  deep/strict signatures and notarization pass. OrbStack native version/status and the
-  loaded main-executable inode agree with the current package. Homebrew retains older
-  installation receipts for these auto-updating Apps. Neither App is reinstalled, receipts
-  are not edited, and OrbStack/container services are not restarted to align metadata.
-  Full archive-byte equality, embedded vulnerabilities, GUI/account and history recovery
-  remain unproved. No private stores, foreground, sessions or source packages are changed.
-- Humanizer remains **not uploaded**. The human defers foreground use: no further upload,
-  AX, browser or pixel attempt. Preserve its approved full ZIP and failed originals.
-  Canvas remains separate; the Hermes Mermaid withdrawal remains intentional.
+- [Independent KPI and aborted-recomputation qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_Root_KPI_projection_and_aborted_recompute_independent_acceptance)
+  accepts the original complete 2,117-byte KPI-only result in 7.463 seconds and verifies
+  all ten public originals. Five released paths and their exact directory are absent;
+  both owned process groups are terminal and 1,687,977,215 logical bytes were released.
+  The original native writer qualifies all 67 tables and 1,810 vectors; Root does not
+  read or hash private stores. Stored health still names 57fd07fbf9e3, with source bytes
+  unverified. Current scoring and the default full dashboard remain unresolved.
+- Context-mode's four installed repair files completely match signed `995f50d2`.
+  Existing guards prevent age-based shared DB/WAL/SHM unlinking and session-purge
+  destruction; the native prepack guard rejects known unsafe packages. Reuse the
+  [complete qualification](capability-admission/context-mode-embedded-native-reload-20261102.json).
+  Current Root descriptors match linked disk inodes, but its original PID 95789
+  predates the session-scope repair. Loaded-code adoption is **not proved**. A working
+  query, restart permission or source parity does not establish that adoption.
+  No parent/session restart, safety-refusal bypass or OS-wide replacement guarantee.
+- Previously accepted official Skills, Manager, Agent Reach, Matt/Addy/HF sources,
+  OMX, Setapp/OrbStack and Playwright supply, native link/adopter increments and
+  PR5207 review readiness remain accepted at their complete predecessor references.
+  They are not repeated tests or full consumer/recovery completion. Humanizer is
+  still **not uploaded**; foreground remains deferred. Preserve the approved ZIP.
 
 ### Unproved scope and next actions
 
-1. **Sources and five consumers — Root/Fleet; action 0:** reuse the complete Matt/Addy
-   source, native binding and recovery qualification; finish only remaining genuinely changed
-   official/import sources and changed-source original-consumer acceptance.
-   Preserve complete sources, notices, IDs, choices and stricter/manual/disabled policies.
-2. **Useful work — Fleet/Root; action 1:** complete source-faithful tasks and effective
-   permitted selection in the original logical conversations; closed model budgets stay closed.
-3. **Consumer lifecycle — Fleet/Root; action 2:** finish changed complete reads, native
-   reference/export/policy reconciliation, withdrawal/refusal/restoration and warm/window/crash
-   recovery. Reopen failed GUI paths only on a materially changed supported entrance.
-4. **MCP — existing native owners; action 3:** readiness is closed at the same PR head.
-   Qualify a supported stock0.60 smaller SDK path against the retained-state contract,
-   or admit the eventual complete official stable deferred-docs release. Original Root
-   and warm Hermes refresh remain independently required, not an index prerequisite.
-   Preserve exact85, stage2/stage3, forced history, consent, GUI and recovery duties.
-   Context-mode source guards are accepted; its original reload, refusal/restoration,
-   official contribution and remote CI stay unproved. No unchanged retry or bypass.
-5. **ETHOS/OpenSpec/adopters — existing source owners; action 4:** reuse the closed Lychee
-   source/local-link increment; resolve remaining carrier/verifier/Skill and candidate/base
-   admission, then finish full source, Python 3.12, coverage, exact-head CI and rollback/archive.
-6. **MEMORY — its original owner; action 5:** complete all six Repair2, original browser/citations,
-   whole-chain identity/budget and each official replacement/recovery gate.
-7. **Stable supply — original installation owners; action 6:** retain accepted stock060
-   and OMX0.21.45 supply. Prefer an official stable deferred-docs release, not a local
-   candidate/nightly install; finish only remaining Pandoc/runtime/linker, Magpie,
-   service/warm/guest/callback/version/rollback duties without replaying closed gates.
-8. **Housekeeping — each changed owner; action 7:** complete signed full remote readback and exact
-   released-residue cleanup after custody; preserve protected sessions, foreign work and recovery.
+1. **Sources; action 0 — Root/Fleet:** finish only genuinely changed official/import
+   sources and their complete source/binding/recovery acceptance; preserve IDs,
+   notices and explicit/manual/disabled choices.
+2. **Useful work; action 1 — original consumers:** finish source-faithful tasks and
+   effective permitted selection in the original conversations. Closed budgets stay closed.
+3. **Consumer lifecycle; action 2 — original native owners:** finish changed full
+   reads, native references/exports/policies, withdrawal/refusal/restoration and warm,
+   window/crash recovery. Unchanged refused GUI routes remain held.
+4. **MCP; action 3 — existing sole source/client/index writers:** complete changed
+   native profiling, then qualify the smallest supported scoring/default-query repair
+   with fresh preimage, caller deadline and exact closeout. Do not repeat bare
+   recomputation or the invalid totals selector. Preserve exact85 freshness, stages2/3,
+   history/consent/GUI/recovery, original Root/Hermes lifecycle, context-mode loaded
+   repair/official contribution/remote CI and PR5207 official release obligations.
+5. **ETHOS/OpenSpec/adopters; action 4 — existing source owners:** finish remaining
+   carrier/verifier/Skill and candidate/base admission, full Python3.12/coverage/exact-head
+   CI, rollback and archive. Preserve foreign lanes and deferred repository families.
+6. **MEMORY; action 5 — original owner:** complete all six Repair2, original browser,
+   citations, whole-chain identity/budget and official replacement/recovery gates.
+7. **Stable supply; action 6 — original installation owners:** qualify complete
+   Playwright predecessor-bottle rollback and remaining native/warm/guest/callback,
+   Magpie/runtime/linker/service/version/recovery duties. No accepted-gate replay,
+   candidate/nightly promotion or overwrite of the context-mode exception.
+8. **Housekeeping; action 7 — each changed owner:** preserve custody, verify signed
+   complete remote bytes/modes and retire exact released residue. No catch-all sweep.
 
 ### Complete predecessor and retrospective
 
-The complete immediate predecessor is signed 119e073c467e445a89587797acc61deec7b9e0e6; the linked
-readiness receipt preserves its full checkpoint/action locators and digests. This interval
-closes one changed external state: the original owner submitted PR5207 for formal review,
-and Root independently accepts its complete current body and exact-head checks. This is
-readiness, not another product repair or production deployment. The neutral code-health
-result and skipped integration job prevent an all-green claim. Source/index admission and
-warm refresh remain independent; installed0.60 lacks the named option. Reuse accepted tests
-and context-mode source/packaging guards rather than repeating them. Preserve the original
-connection, source exception and recovery; loaded repair and official replacement remain
-unproved. No new controller, schedule or forced restart is introduced. Complete public
-evidence stays in the existing custody owner; no temporary stage is created. All eight
-outcomes remain open.
+The complete predecessor checkpoint is signed
+`8cbd8962c99265e11959687f60de2f123c9c45d5` at this path; its UTF-8 digest and
+the complete action3 locator are in the linked new qualification. Every earlier fact,
+qualification, source link and inherited obligation remains reconstructible there.
+Seven other native actions and all Markdown outside this checkpoint remain unchanged.
+
+This batch independently closes the KPI/public-evidence and aborted-operation
+resource boundary, not the health backend or whole goal. It replaces accumulated
+checkpoint bodies with the existing eight owner/action boundaries and immutable
+references. The original writer is performing changed native profiling and Playwright
+recovery; wait for terminal evidence before another repair. No new controller,
+scheduler, vendor patch, private-store read, product-query replay or temporary stage.
 
 ## Facts
 
