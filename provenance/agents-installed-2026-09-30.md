@@ -14,6 +14,17 @@ running-session effects and recovery remain separate claims.
 
 ### Facts and evidence
 
+- [Two official Playwright Brew upgrades](native-stable-supply-20261006.json#/native_20261102_Playwright_two_official_Brew_upgrades_independent_acceptance)
+  independently qualify CLI 0.1.23 and MCP 0.0.84. All 375 installed payload hashes,
+  complete bottle modes/literal links and native relocation agree. The sole other byte
+  difference is generated SBOM metadata: its original Brew writer, exact installation
+  time, document identity and preserved original objects are verified separately,
+  not called publisher-source equality. Original Brew and MCP startup/tool-list tests
+  pass without replay. All 20 complete public originals remain in their bound archive;
+  loose copies and old kegs are absent. The archive contains metadata/tests, not full
+  predecessor distributions or a demonstrated rollback; the original supplier owns
+  that recovery gap. Warm browser/client use, withdrawal/refusal/restoration and all
+  eight outcomes remain open. Root changes no browser, private store, service or model.
 - [Official RepoWise deferred-docs stage1 and hosted CI qualification](provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_RepoWise060_upstream_defer_docs_native_CI_and_shipped_boundary)
   replaces the obsolete “no maintainer answer / waiting for CI” premise. The maintainer
   confirms the old native limitation and proposes three official stages. PR5207's

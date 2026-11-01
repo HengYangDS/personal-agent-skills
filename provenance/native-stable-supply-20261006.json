@@ -1,4 +1,72 @@
 {
+  "native_20261102_Playwright_two_official_Brew_upgrades_independent_acceptance": {
+    "observed_at_utc": "2026-11-01T22:08:00Z",
+    "scope": "Independent official Brew stable payload, native generated metadata, original-test and exact-custody acceptance; not warm browser/model use or predecessor rollback.",
+    "predecessor": "e55128b064f2652de95264b044f57d1f1d08efc1:provenance/native-stable-supply-20261006.json",
+    "original_writer": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "native_supply": [
+      {
+        "formula": "playwright-cli",
+        "old_version": "0.1.22",
+        "version": "0.1.23",
+        "payload_files": 192,
+        "bottle_regular_files": 196,
+        "bottle_links": 4,
+        "bottle_sha256": "f36038e6b86257ca84a1d0815f44084b7e01928400416149bb49fb3b88aeea97",
+        "current_manifest_sha256": "60fc6a1441c0d3406341319cce744b11afca9bd7761f0a42cb8a929b8862eb2a"
+      },
+      {
+        "formula": "playwright-mcp",
+        "old_version": "0.0.83",
+        "version": "0.0.84",
+        "payload_files": 183,
+        "bottle_regular_files": 187,
+        "bottle_links": 4,
+        "bottle_sha256": "29d46612899a4652108bd426a384b97f80bceb8688f9b486a7f1dbd3736fd876",
+        "current_manifest_sha256": "a2379ed05e12c5ae13168f39b212df2ba33f38509e87603de161afac7b110ff3"
+      }
+    ],
+    "complete_comparison": "All 375 current payload hashes match; all bottle regular modes and literal links match. Only original Homebrew prefix/Cellar relocation is permitted. The sole other file difference in each keg is sbom.spdx.json, 1903 bottle bytes to 29502 installed metadata bytes.",
+    "native_generated_SBOM": {
+      "owner": "Original FormulaInstaller poured-bottle branch invokes SBOM.update_pour_metadata with selected_bottle.sbom_supplement, updates creation time/creator and atomically merges documentDescribes/packages/relationships.",
+      "Brew_source_HEAD": "c6069d2a943b71b0a90d91fc1ac93cb9c1634dcc",
+      "source": "/opt/homebrew/Library/Homebrew/formula_installer.rb:1101-1110 and /opt/homebrew/Library/Homebrew/sbom.rb; both scoped files clean.",
+      "formula_installer_sha256": "095d36a20b77b98b4d2c791e9f8d76bc6a83d0830a91b81387f49e31752d3147",
+      "sbom_source_sha256": "a5fff4c13f553d085c49a441380fe1122457ea22e34ae5f9e2e46e93e7502f11",
+      "each_document": "SPDX-2.3; exact package/version name and namespace; Tool Homebrew/brew@7.0.11; creation 2026-11-01T21:44:03Z equals native installation receipt time. Every original package and relationship object is preserved; 28 packages versus 1 in the bottle.",
+      "limit": "Native mechanism and structural binding qualified, not byte equality to the original SBOM or regeneration of installed metadata."
+    },
+    "original_tests": "Existing original Brew tests pass, including shipped MCP initialize/tools-list; complete originals retained. Root does not rerun tests or open a browser.",
+    "security_limits": "Exact old/new npm advisory response is {}, not comprehensive dependency/binary assurance. Publisher core 1.65.0-alpha-2026-10-30 remains its chosen dependency, not stable core or a local rewrite.",
+    "custody": {
+      "receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Brew-native-official-delta-20261102/acceptance-and-exact-housekeeping.json",
+      "receipt_sha256": "28b0592719110357b098be95cd84ec9e9cb1d9953949fde3f873a6eef31ab7f2",
+      "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Brew-native-official-delta-20261102/complete-originals.tar.gz",
+      "bytes": 31775,
+      "sha256": "edf2afdbd87cbd9a077fa5ad88d5e506907b4f9b9aa0d95442304b2c09984458",
+      "mode": "0600",
+      "complete_members": 20,
+      "complete_bytes_modes_uid_gid_independently_equal": true,
+      "consumer": "Existing Brew supplier and Root supply/recovery qualification.",
+      "release_condition": "Retain complete metadata/tests and current bottles until original supplier resolves predecessor recovery and releases them; preserve other cask evidence."
+    },
+    "housekeeping": "All 20 released loose originals and old 0.1.22/0.0.83 kegs are absent. 37.7 MB is Brew-reported approximate reclamation, not Root physical measurement. Root creates no stage/cache; current bottles and other cask evidence remain.",
+    "caller_correction": "Initial hash preflight treated keg-relative manifest paths as cwd-relative and refused before any write. Corrected the exact formula/version parent; no native test replay. Use bound Python3.12.16, not ambient Python.",
+    "unproved": [
+      "The 31775-byte metadata/test archive is not a complete predecessor distribution or demonstrated native package rollback. Original supplier has received the exact Brew-bound recovery question; no live downgrade or second installer is requested.",
+      "Original warm Playwright connections, browser/account/model workflows and withdrawal/refusal/restoration.",
+      "Actual Setapp loaded helper and separate cask archive qualification are not accepted here."
+    ],
+    "next_action": "Original supplier identifies exact predecessor-bottle/native recovery and its release condition; original client owner qualifies remaining warm use/lifecycle through an admitted native entrance. Do not replay unchanged complete payload/tests.",
+    "review_date": "2026-11-03 or changed bound recovery/consumer evidence",
+    "whole_eight_outcome_goal_complete": false,
+    "progress_preimage": {
+      "commit": "e55128b064f2652de95264b044f57d1f1d08efc1",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/6",
+      "UTF8_SHA256": "5f97a299cee4bb99018a0db3aa2a4af98cfc5ac1cbf7900ad25851c7c1615f15"
+    }
+  },
   "native_20261102_Hermes_public_config_recovery_independent_acceptance": {
     "live_preimage_increment": {
       "observed_utc": "2026-11-01T18:03:52.333746+00:00",
