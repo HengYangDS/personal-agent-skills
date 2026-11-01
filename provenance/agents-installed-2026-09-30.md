@@ -138,6 +138,15 @@ running-session effects and recovery remain separate claims.
   The exact native reload request has null params and no per-server target; no exposed original
   control is available, and native UI observation is explicitly refused. No restart or bypass
   follows. Complete public schemas and controls are retained; the exact 484-object stage is absent.
+- [RepoWise 0.60.0 official source and CJK input](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_RepoWise060_official_source_and_CJK_input_independent_acceptance)
+  now have independent source-byte qualification: the official wheel and all 2,462 candidate
+  package members agree. The native archive records complete page/version rows, with a 90-day
+  retention limit; this is not indefinite custody or an accepted runtime upgrade. Four cold CJK
+  excerpts total 793 bytes and match the original source, but contain only two of ten complete
+  function spans. Name hits do not prove implementation bodies or production-page freshness.
+  Three old-schema/new-ORM fixture failures occur while seeding, before the intended transition;
+  they do not prove an original startup-migration defect. The native writer owns the retained
+  0.59-to-0.60 upgrade/restore journey and exact 85-page qualification; Root does not replay it.
 - [Hermes selected-entry and recovery-map closure](skill-stack-doctor/hermes-selected-native136-20261102.json)
   independently verifies 299 original archive members, all 136 current selected source bodies
   and their 1,515,774 bytes. All current Manager rows agree; 134 native bodies match and two

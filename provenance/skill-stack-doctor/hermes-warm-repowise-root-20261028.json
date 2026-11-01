@@ -1065,5 +1065,66 @@
       "Full version/crash recovery and unified GUI/catalog/argument-consent; all prior failed/recovery originals remain required"
     ],
     "whole_goal_complete": false
+  },
+  "native_20261102_RepoWise060_official_source_and_CJK_input_independent_acceptance": {
+    "observed_at_utc": "2026-11-01T20:19:47+00:00",
+    "scope": "Independent complete official candidate-package bytes and public cold CJK source-input qualification; no Root install, test replay, production store read, model request or foreign-stage mutation.",
+    "predecessor": {"commit": "154f7bd739f894723b8d382288fedccb05975ba1", "path": "provenance/agents-installed-2026-09-30.json", "pointer": "/next_actions/3", "action_UTF8_SHA256": "2354428960818b4d1037f80c4b527c5e5cf61bd2014b5b38a84fd3d3209b8861"},
+    "native_owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "official_source": {
+      "live_authority": "https://pypi.org/pypi/repowise/json",
+      "live_latest_stable": "0.60.0",
+      "repository": "https://github.com/repowise-dev/repowise",
+      "wheel": "repowise-0.60.0-py3-none-any.whl",
+      "wheel_bytes": 8905552,
+      "wheel_SHA256": "fe18f010b6b297632d4cabe048fd089274f7893c4ad719ba8cf41e2f2b10516c",
+      "published_at_utc": "2026-11-01T19:40:12.384228Z",
+      "all2462_candidate_package_members_equal_official_bytes": true,
+      "package_modes_and_whole_dependency_admission": "Not independently qualified by this source-byte comparison.",
+      "observed_original_UV_runtime": "RepoWise0.59.0 / tree-sitter0.26.0 / Python3.12.16; not upgraded by Root.",
+      "new_parser_constraint": "tree-sitter>=0.25,<0.26",
+      "complete_relevant_source_digests": {
+        "repowise/core/generation/context/assembler.py": "9b6fae5595832748fe3b6c0ec22d04a3648ce8684c5591c7922e43414f220cae",
+        "repowise/core/generation/models.py": "b1e8bd37fbaea3d1cac8cd12e3c84833e9d374c81a3410d927002a0804ab11cf",
+        "repowise/core/persistence/database.py": "1a0c10a036bd0f0afdd0ac08c68b86a7ecd458f543273a0862c68dbf18507976",
+        "repowise/core/persistence/crud/page_archive.py": "9b80fbba2df886e1eb6c5afeac3202ab129304552162cc9b62027a7db102dba3"
+      }
+    },
+    "public_CJK_input": {
+      "source_path": "/Users/yheng/.hermes/hermes-agent/native/fts5_cjk/fts5_cjk.c",
+      "source_bytes": 9634,
+      "source_SHA256": "814e7dd9ab1b4c4f69673715ed147a2f8203e3443661c0152d36ecfabcb4768f",
+      "all4_native_excerpts_equal_complete_current_source_slices": true,
+      "excerpt_bytes": 793,
+      "native_parsed_functions": 10,
+      "complete_function_spans_in_cold_input": ["sqlite3_ftscjk_init", "sqlite3_fts5_cjk_init"],
+      "omitted_complete_function_spans": ["cjk_is_cjk", "cjk_utf8_decode", "cjk_emit", "cjkInnerCallback", "cjkCreate", "cjkDelete", "cjkTokenize", "cjkFts5Api"],
+      "retained_parser_errors": ["Parse error at line228", "Parse error at line230", "Parse error at line248"],
+      "model_requests": 0,
+      "qualification": "Original ASTParser/ContextAssembler cold full-material input, not the current production graph, actual generated prose or whole85 freshness. Name presence is weaker than complete implementation-span equality."
+    },
+    "native_contract_review": {
+      "retirement": "Official retire_pages records every Page/PageVersion column before deleting live rows in the same caller transaction; shared delete_pages delegates to it. Readback returns complete records under page and versions.",
+      "retention": "Official purge_retired_pages deletes this repository's archives strictly older than90 days and the existing full/scoped retirement sweep invokes it. This is not indefinite historical custody or whole-store recovery.",
+      "original_test_result": "154 passed /3 failed /10 warnings; failures use the old worktree Alembic schema with0.60 ORM and reach missing content_hash during seeding, before the intended upgrade transition. Reused producer result, not rerun; do not infer native init_db failure from that mixed fixture.",
+      "predecessor_fixture_failure": "The first actual0.59-to0.60 read assertion requested pinned at the wrong response level and raised KeyError. The retained producer failure is not proof of lost data or completed recovery.",
+      "supported_next_qualification": "Original0.59 persisted producer -> original0.60 init_db schema reconciliation and complete native read/retire -> exact native restore. Preserve original rows, versions, selected/unselected vectors, settings and actual consumer before cutover."
+    },
+    "public_originals": {
+      "parent": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise060-official-stable-admission-20261102",
+      "files": [
+        {"name": "native-stock060-current-CJK-parse-complete.json", "bytes": 3881, "sha256": "92bcf7623c9c0e25dceb06c249710f16113f114b1185ce6913a7a67cc29e0e4b"},
+        {"name": "native-stock060-CJK-module-source-context-complete.json", "bytes": 7444, "sha256": "d91c331ac55b76c0997aef40117ec81a2759ab3d3d913dc7070dc0bb6bafdc2c"},
+        {"name": "native-stock060-existing-selected-tests-stdout.txt", "bytes": 30814, "sha256": "eb432c509dc97ec66744659e9a35b406468f09654c62d24c9cfab969d0b8e8fd"},
+        {"name": "native060-retained-predecessor-use-stderr.txt", "bytes": 785, "sha256": "f9a089d66087085a2f91323af8e930ada99b8fcb2e0bfd3ba67ad7bd31a8e913"}
+      ],
+      "consumer": "Existing native source, predecessor migration, complete85/CJK and original-reader recovery qualification.",
+      "exit_condition": "Original owner retains complete official packages, original failures and public results until durable archival and accepted native upgrade/rollback/consumer qualification release them. Preserve all14-restoration and full historical snapshots separately; Root creates no temporary stage and deletes no foreign object."
+    },
+    "Root_caller_correction": "Initial dry-run refused whole-receipt JSON reserialization because its inline format is noncanonical; no mutation occurred. Exact append preserves predecessor bytes and all existing values.",
+    "next_action": "Existing native writer completes original0.60 qualification and retained-state cutover/recovery, retires only proved superseded patches through that installation owner, then resolves complete current CJK source-input and exact85 freshness through supported native controls. Do not retry accepted snapshots, use name hits as implementation completeness or patch official code to make the mixed fixture pass.",
+    "review_date": "2026-11-03 or materially changed original source/consumer evidence",
+    "all_eight_outcomes_open": true,
+    "whole_goal_complete": false
   }
 }
