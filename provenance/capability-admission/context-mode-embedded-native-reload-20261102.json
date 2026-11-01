@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scope": "Exact original embedded-host reload boundary and recurrence qualification; not a client restart or whole-goal completion.",
+  "predecessor": "24a52c305969d396775a357cff900764c94028f7:provenance/capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261102_Root_native_pack_recurrence_gate",
+  "observed_utc": "2026-11-01T19:51:57.176Z",
+  "native_runtime": {
+    "MCP_PID": 95789,
+    "parent_PID": 92612,
+    "host": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+    "version": "0.166.0-alpha.5.1",
+    "payload_SHA256": "58a91f6ea19bea477ae3a2ec48d619f0039afe75d3476260747e11d201fa7cea",
+    "loaded_and_disk_inode": 4268880592,
+    "MCP_start_UTC": "2026-11-01T12:09:06Z",
+    "disk_repair_mtimes_UTC": ["2026-11-01T13:48:47.356Z", "2026-11-01T15:57:00.756Z", "2026-11-01T15:57:00.758Z"],
+    "current_connection_loaded_repair_proved": false,
+    "unlinked_descriptor": "Only a mapped macOS logd .plist-cache record, not a content DB/WAL/SHM; metadata only, no file contents read.",
+    "prior_public_retrieval_witness": "Same PID functional public retrieval is not current-code reload or complete historical recovery."
+  },
+  "original_reload_contract": {
+    "schema": "schema/ClientRequest.json#/oneOf/134",
+    "aggregate_schema": "schema/codex_app_server_protocol.v2.schemas.json#/definitions/ClientRequest/oneOf/134",
+    "method": "config/mcpServer/reload",
+    "params": null,
+    "effect": "Reloads configuration and queues refresh for loaded threads; no per-server target in this exact embedded schema.",
+    "official_document": "https://learn.chatgpt.com/docs/app-server#api-overview",
+    "original_connection_control_exposed": false,
+    "native_UI_result": "Computer Use is not allowed to use the app 'com.openai.codex' for safety reasons.",
+    "actions_after_UI_refusal": 0,
+    "fresh_app_server_used_as_recovery": false,
+    "service_parent_or_session_restart": false
+  },
+  "recurrence_mechanism": {
+    "source": "995f50d2ce77f9fc95af6d713f3d07131a0d6b35",
+    "source_guards": "Transactional source expiration, no age-based shared-store unlinking, and session purge preserving the shared store; both shipped MCP entries covered.",
+    "native_pack_gate": "Existing build && full test:server runs in prepack; known unsafe source refuses with 10 failures and no tarball, repaired source passes 509 server tests and full 354-file package parity.",
+    "unchanged_qualification_reused": true,
+    "not_OS_wide_enforcement": "Independent global npm replacement, ignored scripts and direct writes are not prevented by prepack.",
+    "official_stable": "1.0.169; next channel is 2.0.0-next.24 and is not promoted.",
+    "official_repository_current_metadata": {"has_issues": false, "has_pull_requests": false},
+    "official_PR_or_merge": false,
+    "fork_PR": "https://github.com/HengYangDS/context-mode/pull/1",
+    "remote_CI_acceptance": false,
+    "unchanged_404_dispatch_or_enable_retried": false
+  },
+  "custody": {
+    "archive": "build/artifacts/context-mode-embedded-native-reload-20261102/public-native-contract-and-controls.tar.gz",
+    "bytes": 716196,
+    "SHA256": "9c06a33735147d0276b7606639b1901cedb2ace095d0a214edd70cd5613368fe",
+    "mode": "0600",
+    "complete_files": 480,
+    "directories_including_root": 4,
+    "complete_bytes_modes_uid_gid_verified": true,
+    "manifest_and_cleanup": "Same ignored artifact directory: cleanup-manifest.json and exact-cleanup-result.json.",
+    "consumer": "Existing context-mode lifecycle/source exception and Hermes native-reference recovery owners.",
+    "exit_condition": "Retain complete public schemas, controls and independent qualification until their respective existing recovery consumers release them. No private stores or credentials included."
+  },
+  "housekeeping": {
+    "exact_stage": "build/evidence/context-mode-embedded-native-reload-20261102",
+    "objects_removed_including_root": 484,
+    "regular_file_bytes": 5409163,
+    "no_follow_manifest_qualified": true,
+    "holder_check_exit": 1,
+    "holder_stdout_stderr_empty": true,
+    "stage_absent": true,
+    "archive_and_protected_parents_preserved": true
+  },
+  "next_action": "Use an admitted control on the original embedded client to reload and prove current-code public use/refusal/restoration without replacing the parent or user session. Submit the signed minimal source fix when the official contribution channel permits it; qualify the next complete stable package against both shipped-entry guards before retiring the runtime exception.",
+  "review_date": "2026-11-03 or changed original-client/contribution capability",
+  "whole_goal_complete": false
+}

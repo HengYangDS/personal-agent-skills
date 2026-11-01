@@ -131,6 +131,21 @@ running-session effects and recovery remain separate claims.
   native dispatch returned `404`; the new head also has no runs or checks. There is no live job or
   remote passing test. No unchanged dispatch retry, new workflow, permission edit or user-session
   operation is used to hide that gap.
+- [Actual embedded-host reload boundary](capability-admission/context-mode-embedded-native-reload-20261102.json)
+  separates installed repairs from the current original connection: MCP PID 95789 predates
+  the repair files. Its host is ChatGPT's bundled Codex, not PATH Codex; loaded executable
+  identity is verified. The only unlinked descriptor is a macOS log cache, not the content store.
+  The exact native reload request has null params and no per-server target; no exposed original
+  control is available, and native UI observation is explicitly refused. No restart or bypass
+  follows. Complete public schemas and controls are retained; the exact 484-object stage is absent.
+- [Hermes selected-entry and recovery-map closure](skill-stack-doctor/hermes-selected-native136-20261102.json)
+  independently verifies 299 original archive members, all 136 current selected source bodies
+  and their 1,515,774 bytes. All current Manager rows agree; 134 native bodies match and two
+  unchanged Cua/Hallmark acceptances are reused. The native writer's Mem0 200/404/200 transaction
+  is accepted at its declared scope. Library `9073187` fixes the actual recovery omission: one
+  selected ID and profile-relative ref now restore all 136 selections plus two native extras.
+  Signed full remote map readback passes. Models, private config, sources and choices are untouched;
+  supporting-reference use, logical-session/renderer continuity and general recovery remain open.
 - [Hermes native configuration recovery](native-stable-supply-20261006.json#/native_20261102_Hermes_public_config_recovery_independent_acceptance)
   has independent complete public-fixture acceptance: all eleven archive members agree in
   bytes, hashes, modes and ownership. The native ZIP and restored `config.yaml`, `SOUL.md`
