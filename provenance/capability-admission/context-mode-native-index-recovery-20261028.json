@@ -307,5 +307,158 @@
       "preserved": "Every previous receipt field, seven other action bodies and all Markdown outside Current checkpoint remain exact. Approximately94 model bodies plus one deterministic page and all eight outcomes remain required."
     },
     "whole_goal_complete": false
+  },
+  "native_20261101_Root_functional_recovery_and_minimal_recurrence_guard": {
+    "observed_utc": "2026-11-01T14:02:53.101435+00:00",
+    "scope": "Current Root context-mode functionality; a necessary minimal shared-store cleanup exception and source-owned regressions. Not complete historical recovery or whole-goal acceptance.",
+    "authority": {
+      "direct_user_instructions": [
+        "For context-mode, service restarts and strong root-level repair are permitted.",
+        "Mechanically prevent recurrence and solve the root problem."
+      ],
+      "necessity": "The current official stable1.0.169 reproducibly deletes a live idle WAL or old project database. Existing SQLite multi-writer ADR rejects treating age as exclusive ownership. Same-version restart alone cannot prevent the defect.",
+      "supported_alternatives": "Official latest remains1.0.169; next2.0.0-next.24 is not stable. Native row retention remains available; no new lock, controller, hook, service, native routing override or package dependency is needed."
+    },
+    "source": {
+      "repository": "https://github.com/mksglu/context-mode",
+      "official_version": "1.0.169",
+      "repair_commit": "2c34bf45e7c2270b2fa4fcf7acc082d856f7ebd0",
+      "signed_regression_commit": "776994b85caf130ca378140e0de3f2d6c2643f30",
+      "published_url": "https://github.com/HengYangDS/context-mode/commit/776994b85caf130ca378140e0de3f2d6c2643f30",
+      "full_remote_bytes_and_modes": "All seven affected source/test/README/bundle files read back at the signed commit; tree clean.",
+      "official_original_archive": "/Users/yheng/.codex/context-mode/recovery/20261101-root-unlinked-store/public-recurrence-qualification.tar.gz!context-mode-recurrence-20261101/context-mode-1.0.169.tgz",
+      "official_npm_integrity": "sha512-94JIaFuLjF9SO2BsGTrbGtyT44K95+9OC8BdbaL/UT76xOkanJLfUR5CzmNw+GELXZQqH4nBrKg9wjBnSFkVnQ==",
+      "classification": "Necessary local exception; not an official merged fix. The unpacked official-release directory was used to assemble the candidate and is NOT the immutable official preimage; use the original tgz."
+    },
+    "mechanism": {
+      "removed": "Automatic project DB/WAL/SHM eviction by main-file age, idle-WAL age and legacy-directory sweep.",
+      "retained": "Fourteen-day source expiration through the existing SQLite transaction; deprecated exported compatibility hook returns0. Explicit user purge remains separate.",
+      "automatic_regression_owner": "tests/store.test.ts and tests/core/server.test.ts, discovered by the original Vitest test include and source CI. No host-updater enforcement is claimed.",
+      "tracked_startup_cases": [
+        "Live two-hour-idle WAL",
+        "Live15-day-old main database",
+        "Live legacy content peer",
+        "Two sequential MCP startups preserve the inode, source retrieval and peer writes"
+      ]
+    },
+    "verification": {
+      "same_test_official_predecessor": "Two direct native-bundle startup tests fail with the DB path deleted; complete log native-startup-direct-RED.log is in the public archive.",
+      "candidate": "node node_modules/vitest/vitest.mjs run tests/store.test.ts tests/core/server.test.ts --maxWorkers=1:626/626 passed. Complete final log native-startup-final-GREEN.log is in the archive.",
+      "typecheck": "npm run typecheck passed.",
+      "prior_native_Bun_qualification": "The earlier two public-only stdio MCP processes retained live peers and passed index/search/automatic-index/reopen. The previously reported three unrelated Bun whole-store adapter failures are not claimed fixed.",
+      "failed_fixture": "Initial startup fixture used start.mjs, which changes cwd and rewrites hooks. It failed and is preserved, not treated as a candidate regression. Binding the direct shipped bundle and exact project corrected the fixture; the hook changes were restored to the accepted bytes.",
+      "platform_limit": "Live qualification was on this Mac. Linux/Windows and a complete remote CI run are not independently qualified."
+    },
+    "installed_exception": {
+      "root": "/opt/homebrew/lib/node_modules/context-mode",
+      "exact_three_files": [
+        {
+          "path": "/opt/homebrew/lib/node_modules/context-mode/build/store.js",
+          "preimage": "c00a7014bcd7dadd9aee2586975b4cee915f4ceae923104c048610ca6a9fdd05",
+          "candidate": "86e000e60196b2ce8cf0815473153443f26f24ad7c8d447987f32abfbbc8db08",
+          "mode": 33188,
+          "uid": 501,
+          "gid": 80,
+          "effect": "replace this exact essential generated file only"
+        },
+        {
+          "path": "/opt/homebrew/lib/node_modules/context-mode/build/server.js",
+          "preimage": "e7162fe44bc899b6a8582864b47d3e00e5f84fa3098022226a5725b3822709ec",
+          "candidate": "a2b79726d601bbdc7bb106a798b402685132429b2b74fd703d250131dc6a6e70",
+          "mode": 33188,
+          "uid": 501,
+          "gid": 80,
+          "effect": "replace this exact essential generated file only"
+        },
+        {
+          "path": "/opt/homebrew/lib/node_modules/context-mode/server.bundle.mjs",
+          "preimage": "c5c36b73505e567034f5dfec0388f3490e8d9bf24d9db79378ebf8c2cc7a45e7",
+          "candidate": "6b7e10bda24397dcef3fb781aa8bf1b9d21c71afbf5a19d85c6636108c13c85c",
+          "mode": 33261,
+          "uid": 501,
+          "gid": 80,
+          "effect": "replace this exact essential generated file only"
+        }
+      ],
+      "complete_payload": "All354 official file members checked;351 are byte-identical and only the declared3 differ.",
+      "preservation": "All4848 existing public dependency files and symlinks match complete bytes, modes, owners and targets.",
+      "owner": "Original npm installation and context-mode source maintainer/Root; no second installation owner.",
+      "removal_condition": "Before promoting a new official stable version, run the retained-peer startup regression on its actual package. Replace the complete official package and remove this three-file exception only after it passes. Do not automatically reapply an old patch or claim the version number proves the fix.",
+      "rollback_limit": "Complete original code preimages and official tgz remain in native recovery. Reverting the exception reintroduces the defect and is not a safe normal-service rollback; actual private-history restoration remains unqualified."
+    },
+    "current_Root_consumer": {
+      "pid": 95789,
+      "parent_pid": 92612,
+      "cwd": "/Users/yheng",
+      "same_current_native_tools": [
+        "ctx_index wrote the public recurrence witness",
+        "ctx_search retrieved its marker",
+        "ctx_execute auto-indexed140 public rows into8 sections",
+        "ctx_search retrieved the automatic-index marker",
+        "ctx_execute_file parsed exact public files"
+      ],
+      "storage_metadata": "DB/WAL/SHM current inodes4278349826/4278349828/4278349829 each have one link; old zero-link descriptors are not the current connection.",
+      "scope_limit": "This turn observed functionality after the preceding cutover; it did not replay the restart. Newly seeded public markers do not prove recovery of every historical source."
+    },
+    "historical_recovery": {
+      "native_directory": "/Users/yheng/.codex/context-mode/recovery/20261101-root-unlinked-store",
+      "metadata_only": {
+        "13ee9cf35395e11c.db-shm": [
+          32768,
+          33152,
+          501,
+          20
+        ],
+        "13ee9cf35395e11c.db-wal": [
+          226632,
+          33152,
+          501,
+          20
+        ],
+        "before-restart-current.db": [
+          4898816,
+          33152,
+          501,
+          20
+        ],
+        "13ee9cf35395e11c.db": [
+          184860672,
+          33152,
+          501,
+          20
+        ]
+      },
+      "preserved": "Old DB/WAL/SHM and before-restart-current.db remain in their native private recovery owner. No private content, SQL, export, digest or credential was read in this turn.",
+      "unproved": "Presence and expected sizes do not prove crash consistency, complete old source retrieval or this incident's deletion actor. Original index owner retains custody until actual restoration/disposition is admitted."
+    },
+    "upstream": {
+      "official_has_pull_requests": false,
+      "official_has_issues": false,
+      "observed_endpoint": "gh api repos/mksglu/context-mode",
+      "status": "Official PR and issue submission are disabled. The signed repair is published on the existing fork, but no official PR/issue URL or upstream merge exists. This blocks upstream acceptance only.",
+      "owner": "mksglu/context-mode maintainers for contribution availability; Root for submission once enabled",
+      "next_action": "Submit the existing signed branch against the current declared contribution target when the official channel opens; no fake PR or alternate shadow tracker.",
+      "review_date": "2026-11-02 or a changed upstream stable release/contribution setting"
+    },
+    "custody_and_housekeeping": {
+      "public_archive": "/Users/yheng/.codex/context-mode/recovery/20261101-root-unlinked-store/public-recurrence-qualification.tar.gz",
+      "sha256": "e6e3a9345f040bbfcf90983a11ee91d2588572b80103376564d7792c3e5b68a1",
+      "bytes": 4896630,
+      "complete_files_and_modes": 373,
+      "includes": "Official full tgz, candidate packages, public dependency/preimage manifests, complete native scripts and every failed/passing log. Private DB bodies are excluded.",
+      "released_build_copy": "/Users/yheng/projects/personal-agent-skills/build/evidence/context-mode-recurrence-20261101",
+      "release_condition": "The verified native recovery archive supplies complete public custody; remove only this unchanged duplicate build tree and publish this signed record in the same batch.",
+      "archive_exit_condition": "Original context-mode owner releases it only after official replacement and any bound recovery obligations complete.",
+      "released_build_copy_absent": true,
+      "native_private_recovery_metadata_preserved": true
+    },
+    "progress_preimage": {
+      "commit": "7af50bfa61e06307a5a87634516468387d55cdfd",
+      "receipt": "provenance/capability-admission/context-mode-native-index-recovery-20261028.json",
+      "action": "provenance/agents-installed-2026-09-30.json#/next_actions/3",
+      "action_UTF8_SHA256": "7ea0769f62b26918bcba430d65efbc183bdcba1237d968bc8b16554b8f621abd",
+      "checkpoint": "provenance/agents-installed-2026-09-30.md#Current checkpoint"
+    },
+    "whole_goal_complete": false
   }
 }

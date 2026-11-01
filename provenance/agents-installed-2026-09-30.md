@@ -49,13 +49,16 @@ running-session effects and recovery remain separate claims.
   RepoWise complete reads and public/scoped recovery, ETHOS parser isolation, Semantica
   locators and native supply results remain in the complete predecessor and their
   original linked receipts. Accepted unchanged work is not replayed.
-- [Current context-mode search failure](capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261101_Root_orphaned_store_current_connection_boundary)
-  is now bound to this original Root connection: it holds zero-link predecessor DB/WAL/SHM
-  files while their paths and other connections bind new inodes. Exact public-file derivation
-  works, but search returns `disk I/O error`. Preserve the old holder until the original index
-  owner qualifies historical custody and supported recovery. Do not disconnect it, export
-  private content, patch the vendor or mistake prior recovery for current health. Seven
-  selected native Manager checks pass; the lost bulk-check result is not an all-package result.
+- [Current context-mode recovery and source-owned recurrence guard](provenance/capability-admission/context-mode-native-index-recovery-20261028.json#/native_20261101_Root_functional_recovery_and_minimal_recurrence_guard)
+  qualifies this Root connection's indexing, retrieval, file derivation and automatic indexing.
+  The necessary three-file exception removes automatic shared DB eviction; all 354 package
+  members and 4,848 dependency files/links are reconciled. The ordinary source suites pass
+  626 regressions, including two native-startup tests that fail on the official predecessor.
+  Signed source `776994b` has complete remote readback. The official PR and issue channels
+  are disabled; upstream submission/merge remains open, not another local repair prerequisite.
+  Preserve native recovery snapshots; complete historical retrieval and this incident's actor
+  remain unproved. A new official stable package must pass the retained-peer gate before
+  replacing the exception; no automatic host-updater enforcement is claimed.
 - Humanizer remains **not uploaded**. The human defers foreground use: no further upload,
   AX, browser or pixel attempt. Preserve its approved full ZIP and failed originals.
   Canvas remains separate; the Hermes Mermaid withdrawal remains intentional.
@@ -71,8 +74,9 @@ running-session effects and recovery remain separate claims.
 3. **Consumer lifecycle — Fleet/Root; action 2:** finish changed complete reads, native
    reference/export/policy reconciliation, withdrawal/refusal/restoration and warm/window/crash
    recovery. Reopen failed GUI paths only on a materially changed supported entrance.
-4. **MCP — existing native owners; action 3:** preserve the orphaned Root index holder, then
-   qualify supported same-connection recovery; independently complete deterministic/missing-source/
+4. **MCP — existing native owners; action 3:** preserve native historical recovery and submit
+   the qualified repair when the official channel opens; gate a new stable replacement on
+   retained-peer startup. Independently complete deterministic/missing-source/
    free-template work and remaining semantic/source/graph/vector, consent, GUI/catalog and full recovery.
    Preserve approximately 94 model bodies plus one deterministic page and earlier metadata.
    CJK prose/digest is unaccepted; the completed Page-router review is not another prerequisite.
@@ -88,18 +92,16 @@ running-session effects and recovery remain separate claims.
 
 ### Complete predecessor and retrospective
 
-The [complete predecessor at signed a02cfdb](https://github.com/HengYangDS/personal-agent-skills/blob/a02cfdbb7f15c62f4a0dacfe1af5c724442c0d64/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-retains every replaced fact, qualification and inherited commitment. The matching full
-actions remain in that commit at `provenance/agents-installed-2026-09-30.json#/next_actions`.
-Exact preimage bindings are in the existing native supply receipt.
-This increment changes only action 3 and this checkpoint; the other seven actions and
-surrounding sections remain exact. Its full immediate predecessor is signed `c819e3c10d52a45ace5d745fa34f3dfd5ac37b7a`;
-the new original-context receipt binds the original action/checkpoint and exact preservation boundary. No new controller, ledger, vendor patch, scheduler, model trial or foreground
-operation is added. This increment binds a changed actual-MCP failure and preserves its
-recovery boundary; no runtime cutover or new complete-source update is claimed. Earlier
-source/supplier acceptance remains reusable. Preserve required native originals and the
-zero-link old index holder; no new scratch, archive, native cleanup or test replay is added.
-Review after about sixty active minutes and before closeout.
+The complete immediate predecessor is signed `7af50bfa61e06307a5a87634516468387d55cdfd`; its unchanged original
+receipt, action 3 and checkpoint retain all earlier failure and recovery commitments.
+This increment changes only that existing MCP prerequisite and this checkpoint. All other
+actions, surrounding sections, IDs, selections, models and credentials remain untouched.
+The source regression owns recurrence detection; no new lock, controller, scheduler or
+blanket update is introduced. The public qualification tree has complete byte/mode custody
+in its native recovery archive before its exact duplicate is retired. Private history
+is preserved, not treated as disposable or as proven recovered. All eight outcomes remain
+open. Review at the next safe boundary after approximately sixty active minutes and before
+closeout; do not replay unchanged successful tests or failed contribution channels.
 
 ## Facts
 
