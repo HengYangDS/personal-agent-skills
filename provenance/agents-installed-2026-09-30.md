@@ -42,6 +42,16 @@ loaded-code adoption and recovery remain separate.
   Central originals remain intentionally readable. This is not protected Desktop hot reload,
   natural triggering, other-consumer or general security revocation. Three redundant loose captures
   are retired after complete four-member custody. No new mirror or controller.
+  The original Claude 2.1.316 and unmodified App-owned SDK 0.3.284 now qualify three already-selected
+  packages on one owned no-model connection: all 13 complete files/notices are read, native reload
+  removes three withdrawn commands and refuses all 13 deployment aliases, then restoration returns
+  the same catalog and complete sources. One known public unselected package is refused outside
+  the exact invocation scope. Saved native permissions, hook selection, all 272 rows, 591 map pairs,
+  15 publisher files/modes and 21 literal links remain preserved. This reader transaction does not
+  qualify warm-user GUI reload, natural triggering, model benefit or general security revocation.
+  Both caller-limited predecessors remain in the complete ten-member archive; ten redundant loose
+  copies and two empty directories are absent. Reuse the receipt; the next work is actual useful
+  original-consumer outcomes, not another catalog/read replay. All eight outcomes remain open.
 - [Nine primary-source currency checks](agents-installed-2026-09-30.json#/native_20261102_nine_primary_source_currency_and_current_lineage_correction)
   find no candidate content update in these nine frequent packages. All 716 stored publisher
   Git blobs/modes match; Agent-Reach's two original generated entries separately match the
