@@ -1088,5 +1088,221 @@
       "action_UTF8SHA256": "402f5ac50ac43878249d7684f7198ff958553e3f04a6912ed485e908f31de002"
     },
     "whole_goal_complete": false
+  },
+  "native_20261102_DDWG_same_source_GitHub_push_and_original_projection_independent_acceptance": {
+    "observed_at_utc": "2026-11-02T11:15:03.821006+00:00",
+    "scope": "Root original GH same-source run/step read, complete public custody and immutable CI/source-parity qualification; no CI replay or source/Runner/VM/runtime mutation",
+    "retained_caller_failure": {
+      "original_output_chunk": "13ea29",
+      "result": "UnicodeDecodeError while JSON-reading native AppleDouble metadata",
+      "correction": "Match exact complete-native-public-results.json member, not a suffix shared by its AppleDouble member; no extraction, archive rewrite or API retry",
+      "corrected_full_read_output_chunk": "c6a711"
+    },
+    "source_sha": "0f8454193b4ce39ac57bd091c3a95de71662c380",
+    "native_GH": {
+      "executable": "/opt/homebrew/bin/gh",
+      "version": "2.103.3",
+      "consumer": "HengYangDS/data-department-work-guidelines",
+      "operation": "gh run view <run> --repo HengYangDS/data-department-work-guidelines --json databaseId,headSha,event,status,conclusion,headBranch,url,jobs",
+      "run_ids": [
+        41370756984,
+        41367983234
+      ],
+      "GH_PROMPT_DISABLED": "1",
+      "stdin": "closed",
+      "caller_owned_deadline_seconds": 20,
+      "root_terminal_session": 4288,
+      "terminal_exit": 0,
+      "complete_returned_output_chunk": "609722",
+      "all8_jobs_and_installed_verification_steps_success": true,
+      "actual_events": [
+        "push"
+      ],
+      "refs": [
+        "main",
+        "proposal/20261101-rebind-ethos-alpha-26"
+      ]
+    },
+    "jobs": [
+      {
+        "run": 41370756984,
+        "id": 125040520238,
+        "name": "verify (ubuntu-latest)",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "installed_verification_step": "success",
+        "url": "https://github.com/HengYangDS/data-department-work-guidelines/actions/runs/41370756984/job/125040520238"
+      },
+      {
+        "run": 41370756984,
+        "id": 125040520416,
+        "name": "verify (macos-latest)",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "installed_verification_step": "success",
+        "url": "https://github.com/HengYangDS/data-department-work-guidelines/actions/runs/41370756984/job/125040520416"
+      },
+      {
+        "run": 41370756984,
+        "id": 125040520595,
+        "name": "verify (ubuntu-24.04-arm)",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "installed_verification_step": "success",
+        "url": "https://github.com/HengYangDS/data-department-work-guidelines/actions/runs/41370756984/job/125040520595"
+      },
+      {
+        "run": 41370756984,
+        "id": 125040520610,
+        "name": "verify (windows-latest)",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "installed_verification_step": "success",
+        "url": "https://github.com/HengYangDS/data-department-work-guidelines/actions/runs/41370756984/job/125040520610"
+      },
+      {
+        "run": 41367983234,
+        "id": 125032148713,
+        "name": "verify (windows-latest)",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "installed_verification_step": "success",
+        "url": "https://github.com/HengYangDS/data-department-work-guidelines/actions/runs/41367983234/job/125032148713"
+      },
+      {
+        "run": 41367983234,
+        "id": 125032148959,
+        "name": "verify (ubuntu-24.04-arm)",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "installed_verification_step": "success",
+        "url": "https://github.com/HengYangDS/data-department-work-guidelines/actions/runs/41367983234/job/125032148959"
+      },
+      {
+        "run": 41367983234,
+        "id": 125032148967,
+        "name": "verify (ubuntu-latest)",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "installed_verification_step": "success",
+        "url": "https://github.com/HengYangDS/data-department-work-guidelines/actions/runs/41367983234/job/125032148967"
+      },
+      {
+        "run": 41367983234,
+        "id": 125032148977,
+        "name": "verify (macos-latest)",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "installed_verification_step": "success",
+        "url": "https://github.com/HengYangDS/data-department-work-guidelines/actions/runs/41367983234/job/125032148977"
+      }
+    ],
+    "immutable_source_parity": {
+      "root": "/Users/yheng/projects/data-department-work-guidelines",
+      "head_equal": true,
+      "clean": true,
+      "all3_complete_Git_blobs_match_original": {
+        ".github/workflows/ci.yml": {
+          "bytes": 1455,
+          "sha256": "45df68f2ed369af1f0cc2120e3ff7c88e065da1f4bd5192c5445714496dbaade",
+          "authority": "Immutable Git blob"
+        },
+        ".gitlab-ci.yml": {
+          "bytes": 9213,
+          "sha256": "d6b417d4f41433965d54fbafb7f3c4be25f7b211c5b4ce35e607ed196f74ecfc",
+          "authority": "Immutable Git blob"
+        },
+        ".ethos/release.toml": {
+          "bytes": 797,
+          "sha256": "f1e80690ce6b4879b0222d7233f637c7734241ce0040003ea180b5c1980feaad",
+          "authority": "Immutable Git blob"
+        }
+      },
+      "both_peers_command": "mise exec --locked -- ethos prove --host --execute --full --json",
+      "GitHub_matrix_labels": [
+        "ubuntu-latest",
+        "ubuntu-24.04-arm",
+        "macos-latest",
+        "windows-latest"
+      ],
+      "boundary": "Declared complete executor plus successful native step; artifact/test-count/coverage/toolchain contents are not independently accepted."
+    },
+    "original_native_projection": {
+      "pointer": "/DDWGNativeProjectionCheckParsed20261102",
+      "command": [
+        "/opt/homebrew/bin/mise",
+        "exec",
+        "--locked",
+        "--",
+        "ethos",
+        "lane",
+        "project",
+        "--check",
+        "--root",
+        "/Users/yheng/projects/data-department-work-guidelines",
+        "--expect-head",
+        "0f8454193b4ce39ac57bd091c3a95de71662c380",
+        "--json"
+      ],
+      "original_terminal_exit": 0,
+      "source_head": "0f8454193b4ce39ac57bd091c3a95de71662c380",
+      "verdict": "pass",
+      "applied": false,
+      "root_replayed": false,
+      "runtime_identity": "Native repository-common alpha27, Mise package entry alpha26; identities retained, not rewritten"
+    },
+    "public_custody": {
+      "producer": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/DDWG-same-SHA-two-peer-20261102-acceptance.json",
+      "producer_bytes": 11620,
+      "producer_SHA256": "5f830a2a6693d4db4b1370589fd2f96f0d69b58c29ddedf156026212624fcd2b",
+      "producer_mode": "0o600",
+      "producer_uid_gid": [
+        501,
+        20
+      ],
+      "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/DDWG-same-SHA-two-peer-20261102-originals.tar.gz",
+      "archive_bytes": 2206233,
+      "archive_SHA256": "deeca0b9b8d034ab0ac6340e52862cfd27153c577d841ca2e4d2bf421ee8bf42",
+      "archive_mode": "0o600",
+      "archive_uid_gid": [
+        501,
+        20
+      ],
+      "all7_complete_file_members_read": true,
+      "all3_named_originals_bytes_modes_owners_equal": true,
+      "4_native_AppleDouble_members_retained": true,
+      "complete_public_native_result_bytes": 73484,
+      "complete_stage_preimages_retained": true,
+      "released_stage_lstat_absent": true,
+      "owner": "Existing Hermes/Fleet source-current CI consumer",
+      "release_condition": "Retain unique native originals/failures/recovery until named consumer releases them; no duplicate bulk capture into Git",
+      "review_date": "2026-11-03"
+    },
+    "original_Runner_routing_boundary": "All6 online/unpaused/project-locked/tag-only values and main/dev/v* protection independently read from complete original producer output, not fresh Root runtime queries; review not_protected is not OS/credential/protected-ref containment.",
+    "complete_predecessor": {
+      "commit": "3d10712edc791405f129e5087121b0f1bfa6fd5c",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/4",
+      "action_UTF8SHA256": "44ed97a1a5d6e2cbb3ac5fac44d8665589574cd96d5e2a6b2b9b2712123636cd"
+    },
+    "remaining": "Actual PR/MR/tag events, artifact/coverage/toolchain, job containment/capacity, source-controlled project389 host127 successor/full proof, unchanged95%/Python3.12/scenario/retirement duties remain open.",
+    "next_action": "Existing writers supply materially new required event/artifact/trust and project389 successor evidence. Reuse all14 same-source successful push jobs and original native projection; do not rerun accepted jobs or take source ownership.",
+    "whole_goal_complete": false
   }
 }

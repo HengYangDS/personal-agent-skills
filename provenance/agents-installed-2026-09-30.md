@@ -76,13 +76,14 @@ loaded-code adoption and recovery remain separate.
   original local evaluation and checkpoint/version rollback are independently read,
   without repeated inference or tests. RSI advantage, normal Skill triggering and
   general recovery remain unproved.
-- [DDWG current-source CI and public custody](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DDWG_current_six_job_and_public_custody_independent_acceptance)
-  now has independent original GitLab confirmation: protected main `0f845419`, all six
-  Linux/macOS/Windows review-push/protected-push jobs and both pipelines succeed, with
-  reported 19.4.1 ARM64 managers. All 18 archive members are read, eight complete originals
-  match bytes/modes/owners and the released stage is absent. No CI rerun, source or Runner
-  write occurs. This is not full coverage/toolchain, GitHub peer/MR/tag/trust containment,
-  di-effect successor or whole-goal acceptance; the existing native owners retain those gates.
+- [DDWG same-source GitHub peer and original projection](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DDWG_same_source_GitHub_push_and_original_projection_independent_acceptance)
+  adds fresh original GitHub confirmation: main/proposal push runs have eight successful
+  jobs and installed-verification steps at exact `0f845419`, supplementing the earlier six
+  GitLab jobs. Both peers declare the same full executor; three immutable source blobs
+  match. The complete original no-apply projection result passes without replay. All seven
+  archive file members are read, three full originals match bytes/modes/owners and the
+  released stage is absent. PR/MR/tag, artifact/coverage/toolchain, containment/capacity,
+  di-effect successor and whole-goal acceptance remain open at their existing owners.
 - [MCPorter original full qualification](mcporter-native-help-recurrence-20261102.json#/full_original_native_qualification_20261102)
   passes the repository-pinned original `pnpm check` and 257-file test suite on macOS
   arm64/Node 26.13.0: 2,323 tests pass, zero fail, 27 skip, and all 26 changed regressions
