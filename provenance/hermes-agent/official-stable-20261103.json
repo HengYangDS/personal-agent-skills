@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-11-02T20:34:29.831624+00:00",
+  "owner": "Existing Root Skills goal and original Manager/source owners",
+  "scope": "One current hermes-agent Skill ID; not Hermes runtime/config/model/session or native seeded Skill",
+  "skill_id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+  "publisher": {
+    "primary_repository": "https://github.com/NousResearch/hermes-agent",
+    "stable_tag": "v0.22.6",
+    "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+    "subpath": "skills/autonomous-ai-agents/hermes-agent",
+    "changed": [
+      "SKILL.md",
+      "references/troubleshooting.md",
+      "references/providers-and-models.md",
+      "references/desktop-plugins.md",
+      "references/background-systems.md",
+      "references/configuration.md",
+      "references/cli-reference.md"
+    ],
+    "added": [
+      "references/projects-and-folders.md"
+    ],
+    "removed": []
+  },
+  "complete_manifest": "lineage.json#/distribution/complete_distribution_and_notices_manifest",
+  "original_complete_predecessor": "e36d9b81bb369f7079ef1074c1ea5f9884972312:skills/hermes-agent and provenance/hermes-agent/lineage.json",
+  "native_fixture": {
+    "results": [
+      {
+        "state": "old-full-package",
+        "complete_native_files": 23
+      },
+      {
+        "state": "official-v0.22.6-full-package",
+        "complete_native_files": 24
+      },
+      {
+        "state": "withdrawal-refusal",
+        "name": "hermes-agent",
+        "native_error": {
+          "code": -32603,
+          "message": "No such file or directory (os error 2)"
+        }
+      },
+      {
+        "state": "restored-official-full-package",
+        "complete_native_files": 24
+      },
+      {
+        "state": "candidate-added-only-rollback-removal",
+        "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/hermes226-skill-source-20261103/fixture-source/hermes-agent",
+        "path": "references/projects-and-folders.md",
+        "sha256": "3ef1588e84a454b4cb3c08dc11519eca3c46208dd4d443124cafbb5d4ec0d55a",
+        "absent": true
+      },
+      {
+        "state": "candidate-added-only-rollback-removal",
+        "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/hermes226-skill-source-20261103/fixture/library/hermes-agent",
+        "path": "references/projects-and-folders.md",
+        "sha256": "3ef1588e84a454b4cb3c08dc11519eca3c46208dd4d443124cafbb5d4ec0d55a",
+        "absent": true
+      },
+      {
+        "state": "exact-old-full-rollback",
+        "complete_native_files": 23
+      },
+      {
+        "same_fixture_IDs_choices_sources_tags_preserved": true,
+        "new_model_tasks": 0,
+        "user_sessions_changed": false
+      }
+    ],
+    "owned_process": {
+      "pid": 83045,
+      "exit": 0,
+      "terminal": true
+    }
+  },
+  "live_acceptance": {
+    "status": "pending signed source publication and native same-ID update",
+    "unchanged_source": {
+      "type": "git",
+      "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/hermes-agent",
+      "branch": null
+    },
+    "zero_deployments": true,
+    "zero_preset_memberships": true,
+    "baseline_IDs": 272,
+    "baseline_pairs": 591
+  },
+  "custody": {
+    "working_owner": "build/evidence/hermes226-skill-source-20261103",
+    "consumer": "Exact original source publication/native update/recovery and stage cleanup",
+    "release_condition": "Complete restrictive original archive, signed receipts/remote full-byte acceptance and exact no-follow cleanup"
+  },
+  "limits": [
+    "Fixture fs/readFile is not a running user-session, natural trigger or useful-model-task test.",
+    "Hermes program/runtime and foreign native seeded sources remain unchanged.",
+    "Publisher release provenance does not establish exclusive local authorship.",
+    "No vendor changes, force, database writes, new controller or installation owner."
+  ]
+}
