@@ -1,4 +1,153 @@
 {
+  "native_20261102_WeChat_current_loaded_supply_and_Doubao_native_stable_delivery": {
+    "observed_utc": "2026-11-02T13:36:02.940564+00:00",
+    "authority": "Original installed Homebrew and native app/code-signature/mtree/process owners; no vendor modification or installation owner change",
+    "base_source_commit": "29ad8d4c956fc7805d73a564d851b48289a2e316",
+    "WeChat": {
+      "version": "4.2.0.15,270351",
+      "official_url": "https://dldir1.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.0.15_270351.dmg",
+      "source_sha256": "4d4e98b26be2e70bc58f03eb233fb349cacf0e7a32f33a0731f0a3bbbab00584",
+      "installed_bundle_version": "270351",
+      "observed_public_processes": 16,
+      "loaded_application_txt_objects": 311,
+      "all_observed_loaded_app_inodes_equal_current_disk": true,
+      "complete_native_source_compare": {
+        "exit": 2,
+        "body": "Contents/MacOS/WeChatAppEx.app/Contents/Resources/WeChatAppEx Framework.framework/Versions/C changed\n\tpermissions expected 0700 found 0755\nContents/MacOS/WeChatAppEx.app/Contents/Resources/WeChatAppEx Framework.framework/Versions/C/_CodeSignature changed\n\tpermissions expected 0700 found 0755\nContents/MacOS/WeChatAppEx.app/Contents/Frameworks/WeChatAppEx Framework.framework/Versions/C/Resources/gpu_shader_cache.bin changed\n\tpermissions expected 0444 found 0644\n",
+        "result": "Only three permission-mode differences. No file-byte/type/size/link differences reported. Complete mode equality is not accepted."
+      },
+      "source_and_installed_deep_strict_signature_and_notary": "All four original checks exit0",
+      "new_upgrade_or_restart_by_this_batch": false,
+      "unknowns": [
+        "Who performed the existing update is not established.",
+        "GUI/account/workflow and private-state/native-owner recovery were not exercised.",
+        "This source-identity check does not establish complete embedded dependency security."
+      ]
+    },
+    "Doubao": {
+      "before": "1.0.2,1000207,20261010_175807_23027789",
+      "installed_stable": "1.0.3,1000302,2",
+      "target": "/Library/Input Methods/DoubaoIme.app",
+      "official_url": "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/macos/DoubaoImeInstaller_v1000302_2_release.zip",
+      "source_sha256": "45c19afc498e3257c9828c4434181cb389b8df4510ea8c063ca02a4ab4a86e31",
+      "nested_zip_sha256": "132ea20cba6c1870a8df19fd313869211230b283b9fcb69eec3ca2ba683ee23c",
+      "outer_members": 70,
+      "inner_members": 241,
+      "source_container_checks": "Complete ZIP identities, safe relative paths/links, original native ditto extraction and publisher deep/strict signature/notary for installer and input method qualify. Installer never executed.",
+      "original_native_scan": {
+        "old_packages": [
+          [
+            "DoubaoIme",
+            "1.0.2"
+          ],
+          [
+            "sqlcipher",
+            "3.27.2"
+          ],
+          [
+            "豆包输入法",
+            "1.0.2"
+          ]
+        ],
+        "new_packages": [
+          [
+            "DoubaoIme",
+            "1.0.3"
+          ],
+          [
+            "sqlcipher",
+            "3.27.2"
+          ],
+          [
+            "豆包输入法",
+            "1.0.3"
+          ]
+        ],
+        "old_matches": 0,
+        "new_matches": 0,
+        "limitation": "Scanner identifies two app markers and sqlcipher3.27.2 only; other embedded dependencies are not completely covered. Zero matches is not a no-vulnerability verdict."
+      },
+      "native_dry_run": "Exactly one requested cask would upgrade; no unrelated dependencies or cleanup",
+      "upgrade": {
+        "command": [
+          "brew",
+          "upgrade",
+          "--cask",
+          "doubaoime",
+          "--no-quit",
+          "--require-sha",
+          "--skip-cask-deps",
+          "--yes"
+        ],
+        "deadline_seconds": 180,
+        "start_utc": "2026-11-02T13:30:33.163462+00:00",
+        "exit": 0,
+        "timeout": false,
+        "no_prompt_askpass": "/usr/bin/false",
+        "stdin": "closed"
+      },
+      "installed_acceptance": {
+        "bundle": {
+          "CFBundleIdentifier": "com.bytedance.inputmethod.doubaoime",
+          "CFBundleShortVersionString": "1.0.3",
+          "CFBundleVersion": "1"
+        },
+        "installed_root": {
+          "uid": 501,
+          "gid": 80,
+          "mode": "0o755"
+        },
+        "source_comparison": "type/mode/link/size/SHA256 equal",
+        "activation": "Unproved; official logout/login requirement not executed; protected session preserved"
+      },
+      "fresh_installed_deep_strict_signature_and_notary": "Both exit0",
+      "matching_app_processes_after_upgrade": 0,
+      "old_app_native_restore": "Original tar --same-owner then mtree validates complete type/mode/uid/gid/link/size/SHA256. Initial plain tar default group20 disagreed with original group80 in250 entries; failed full witness retained, corrected native restoration and unchanged original pre-cutover each exit0.",
+      "activation": "Not proved. The official logout/login caveat remains; this batch sends neither logout/login nor restart/launch.",
+      "remaining": [
+        "Useful native input and ordinary next-login activation at the existing lifecycle owner.",
+        "Live-profile/private-state and old-version Homebrew-receipt recovery remain unproved.",
+        "Release exact recovery/evidence consumers only after their native acceptance."
+      ]
+    },
+    "custody": {
+      "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/native-wechat-doubao-currency-20261102",
+      "manifest": "custody.json",
+      "full_original_archive": {
+        "path": "originals.tar.gz",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "size": 102954,
+        "sha256": "0dd7fdd93198dcc8241ca4c5e3dc102348f2d712450a1cd99309b63ccbbf6c95"
+      },
+      "full_originals": 82,
+      "native_AppleDouble_members": 82,
+      "old_app_recovery": {
+        "path": "doubao-installed-preimage.tar.gz",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20,
+        "size": 174462328,
+        "sha256": "fd0a92d86ad46f811b871303beefd64ae22f1e56cb8e2f26d69c8d467610a2ad"
+      },
+      "cleanup": {
+        "removed_work_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-wechat-doubao-currency-20261102",
+        "removed_objects": 565,
+        "removed_regular_bytes": 931539046,
+        "removed_loose_originals": 82,
+        "work_absent": true,
+        "preserved_parents": true,
+        "source_caches": "Both original Homebrew download files retained",
+        "no_follow": true
+      },
+      "consumer": "Original Doubao useful activation/native-owner/profile recovery and required source/failure custody; Root unresolved WeChat full-mode parity boundary",
+      "release_condition": "Native owners complete required useful activation and recovery, then explicitly release each exact recovery/evidence consumer; date alone never releases it",
+      "review_date": "2026-11-03"
+    },
+    "preservation": "This batch sends no private-store/key read, custom controller, Skill package/Manager/selection write, user-focus input, protected-session/model/credential change, logout/login or App launch. Both declared native source caches remain; global unrelated-state byte equivalence is not claimed. Original full witnesses qualify only their stated boundaries.",
+    "publication_readback": "/Users/yheng/projects/personal-agent-skills/build/evidence/native-wechat-doubao-currency-20261102/publication-readback.json"
+  },
   "native_20261102_Auto_updating_cask_current_package_identity_and_source_scan": {
     "observed_at_utc": "2026-11-02T12:55:36Z",
     "scope": "Original native public package/source/advisory qualification, human-approved official Feishu upgrade, full old-App-only restore and exact cleanup; not GUI/account recovery, original-consumer task, complete vulnerability assessment or whole-host currency.",

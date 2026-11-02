@@ -15,12 +15,23 @@ loaded-code adoption and recovery remain separate.
 
 ### Facts and evidence
 
+- [Current WeChat and native Doubao delivery](native-stable-supply-20261006.json#/native_20261102_WeChat_current_loaded_supply_and_Doubao_native_stable_delivery)
+  verifies that WeChat already has the current official build; no new installation or restart
+  is needed. Its complete source comparison reports only three permission-mode differences,
+  not byte/type/size/link changes. Original Homebrew upgrades Doubao to stable 1.0.3; full
+  publisher bytes/modes/links, installed signature/notary and complete old-App-only native
+  restoration qualify. The scanner returns zero matches but does not cover all embedded
+  dependencies. Official logout/login activation, useful input and live-profile/native-owner
+  recovery remain open; this batch does not end the user session or launch an App. Complete
+  originals and failed witnesses have native archive custody. Exact temporary expansions and
+  redundant loose originals are absent; source caches and old-App recovery remain preserved.
 - [Original auto-updating cask qualification](native-stable-supply-20261006.json#/native_20261102_Auto_updating_cask_current_package_identity_and_source_scan)
   separates five old Homebrew receipts from actual packages: Setapp and OrbStack already match
-  their current stable versions and do not need another installation. Doubao and WeChat have
-  public version/build gaps; their native lifecycle boundaries remain open. The official Feishu
-  8.4.7 source passes its declared hash, publisher signature and notary, but its complete native
-  manifest differs from the installed App. Shared Chromium-level plist values do not establish
+  their current stable versions and do not need another installation. The earlier Doubao and
+  WeChat gaps are superseded by the current delivery/identity record above. The initial official
+  Feishu 8.4.7 source passes its declared hash, publisher signature and notary, but its native
+  manifest differs from the old installed App before the accepted upgrade. Shared Chromium-level
+  plist values do not establish
   product currency. All 214 scanner matches bind to the publisher's FFmpeg 1.0.0 marker; native
   library ABI values differ, and the exact source commit cannot be resolved at the primary
   FFmpeg repository. Neither exploitability nor false-positive clearance is proved. The human
