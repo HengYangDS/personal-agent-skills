@@ -80,6 +80,16 @@ loaded-code adoption and recovery remain separate.
   temporary Git/bin bindings are absent: 28,555 objects/665,709,995 logical regular bytes.
   This is not measured physical disk recovery. Earlier sandbox, umask, ignored-root and
   archive-verifier failures remain complete custody, not upstream defects or approvals.
+- [DI Effect inventory cache single-owner acceptance](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_quality_inventory_cache_single_owner_independent_acceptance)
+  qualifies signed 5f4cd0d0f955ff4f62ceebfbb1dc2324a07494ad: retire the duplicate policy
+  preflight and unread repo-state metadata; keep the original producer, environment,
+  output fingerprints and failure exits. Net reduction is 221 physical lines including tests.
+  Original 179 committed tests pass, all seven signed/current path states and 88 complete
+  evidence hashes match; four selected runtime roots are absent and eight reports survive.
+  The failed Ruff/admission/preimage receipts remain intact with their successful corrections.
+  Root repeats no tests or foreign writes. Warm policy now starts the original producer;
+  latency advantage and predecessor report-mode/owner parity remain unproved.
+  Full proof, unchanged 95% coverage, hosted delivery, landing and retirement stay open.
 - [DI Effect native carrier and Ruff posture retirement](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_Ruff_posture_retirement_and_native_carrier_independent_acceptance)
   qualifies signed cfd7e407d92bb9ad5ff993427fefd5b3601f4744: remove duplicate Ruff
   policy inference, nine derived metrics and exclusive display/helpers; production Python
@@ -157,20 +167,21 @@ loaded-code adoption and recovery remain separate.
 ### Complete predecessor and retrospective
 
 Complete previous checkpoint and all eight action contracts remain at signed
-3a74e5dec806b4e1d1fdae71b8b7edecbb34652d: provenance/agents-installed-2026-09-30.md#current-checkpoint
-(complete UTF-8 SHA256 d748750cb67416c764090d1bfedd01adff3bc684a28bde375b9bd2a90a612dc5) and
+d0c4e1b5aa9a8aa60f8d196ca5a3b2b0e9805107: provenance/agents-installed-2026-09-30.md#current-checkpoint
+(complete UTF-8 SHA256 990df124dd902e3f1f0c305fdf62e2536b84a98784629794b0713e9ade6c5e58) and
 provenance/agents-installed-2026-09-30.json#/next_actions. Action 4 scalar UTF-8 SHA256:
-e2988250135ea78db62d5d69869f55920aeb347978fcf436346f0afa31be602c.
+99c032e5eecb205890286bca054712c13afb8405e7ec40f042afc15fed51b6a9.
 All previous acceptance, failures, outcome commitments and recovery remain reconstructible.
 Markdown outside this checkpoint, seven other actions and unrelated receipt fields retain
 exact bytes/state.
 
-This continuation is progress: independent exact signed/current source, retained AST,
-real native generation, original test/result and reference-closure qualification changes
-action 4 from an unqualified source handoff to its remaining full proof/hosted duties.
-No inference, tests, foreign mutation or unchanged inventory is replayed. Compact receipts
-reference their original source owner; complete failed/successful evidence is preserved.
-Original current-consumer/MCP/Manager/MEMORY and all eight outcome gates remain open.
+This continuation closes the independent inventory-cache ownership review and qualifies
+its original committed results and exact retained report/runtime boundary. The source owner
+has already implemented the named native-tool replacements; action 4 now calls for their
+qualification and remaining CI/tooling responsibility closure, not repeated implementation.
+Use original structured evidence and exact full native bodies, without repeated tests,
+inference, foreign mutation or blanket inventory. Source, loaded consumers and full proof
+remain separate. Original MCP/Manager/MEMORY and all eight outcome gates remain open.
 Next review: after about 60 minutes of further active work or before closeout.
 
 ## Facts
