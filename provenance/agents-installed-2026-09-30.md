@@ -15,6 +15,16 @@ loaded-code adoption and recovery are independent.
 
 ### Facts and evidence
 
+- [Domain-modeling source recovery](domain-modeling/lineage.json#/native_Git_source_recovery_20261102)
+  reconciles the real native local binding and stale direct-official recovery claim.
+  Latest stable v1.3.2 keeps all four complete publisher files unchanged; original
+  no-force Git delivery preserves the root MIT notice, same ID, all 591 choices and
+  15 full targets. Native removal refuses reading; snapshot restoration retains the
+  Git binding without local rebind, full five files and empty Default. Signed library
+  `afda485` has complete remote blob/mode acceptance. All 51 public originals and the
+  verified snapshot bundle remain in bound 0600 custody; exactly 200 stage/namespace
+  objects are retired. This is not Agent dispatch, warm adoption or update of the
+  inherited older GitLab Duo export. Preserve that separate original-consumer duty.
 - [Signed duplicate-owner retirement](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_signed_duplicate_owner_retirement_independent_acceptance)
   qualifies both signed local savepoints, four complete postimages/deletion/modes,
   exact AST removals and full profile parity. Original summary/JUnit agree on 23 passes;
