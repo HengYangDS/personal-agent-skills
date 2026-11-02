@@ -85,6 +85,13 @@ loaded-code adoption and recovery remain separate.
   parity. FULL is not the fix. The existing Hermes owner received the precise official issue #5216
   handoff; no changed implementation/result is accepted. Production complete scoring,
   exact 85/current pages and retained original consumers still require their full gates.
+- [Root original CJK reader and public custody](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_Root_original_CJK_reader_and_Hermes_custody_acceptance)
+  now accepts both original Root MCP results, full file/annotation/module/digest bodies
+  and source-faithful algorithm notes against the unchanged complete C source. The module
+  still lacks implementation information; body availability is not regenerated prose quality.
+  All 28 and 6 original native archive members are read; all 13 original records match full
+  bytes/modes/owners, and both released stages are absent. Full prior manifest prefixes remain
+  intact. Root restarts nothing and repeats no producer tests, inference or private-store read.
 - [Original public custody and exact retirement](mcporter-native-help-recurrence-20261102.json#/full_original_native_qualification_20261102)
   retain the complete 6,645,760-byte native archive: all 55 original members match full
   bytes/modes/owners; all 55 AppleDouble metadata members are read and source-bound.
