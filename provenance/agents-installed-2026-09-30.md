@@ -15,6 +15,17 @@ loaded-code adoption and recovery remain separate.
 
 ### Facts and evidence
 
+- [Original Manager quiet-window restoration](skill-stack-doctor/manager-hindsight-native-rendered-20261102.json#/native_20261102_original_Cua_CLI_offspace_window_read_and_view_restoration)
+  qualifies the original Cua CLI exact-window background route on Manager 1.43.2. Native AX
+  navigation reaches the rendered Dashboard, then returns to the current Claude Code 62 view
+  with the original empty search, tags, preset, grid and sidebar. The foreground App and
+  desktop Space remain unchanged; no source, deployment, setting, foreground or restart
+  operation is sent. The failed mixed-target batch was refused without image changes, and
+  the transient loading-zero response is preserved rather than accepted. Final rendered
+  restoration is checked; exact pixel equality and fresh full-body/Agent transactions are
+  not claimed. Complete response/image custody retains both failures and results; 26 loose
+  files are retired. Use this qualified route instead of retrying the unavailable whole-App
+  REPL binding. The other seven current actions and all eight outcomes remain unchanged.
 - [Claude complete-rule preflight boundary](official-source-updates-20261102.json#/original_Claude0284_public_rule_body_surface_20261102)
   compares all 30 public Query controls in the byte-identical original App-owned SDK 0.3.284
   with the complete official documentation. `readFile` directory scope is independent of
