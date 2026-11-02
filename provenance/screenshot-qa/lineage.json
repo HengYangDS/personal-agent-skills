@@ -115,7 +115,7 @@
         "mode": 420
       },
       "pyproject.toml": {
-        "sha256": "caebcd229781846cf4a93a0cdb8f25b3a12a526cdbfe330408652c23f40619c0",
+        "sha256": "c6dfbc207da34a92345885cf3440375589e726e958c8703b50fdaaf64cc1364e",
         "bytes": 221,
         "mode": 420
       },
@@ -140,8 +140,8 @@
         "mode": 420
       },
       "uv.lock": {
-        "sha256": "e47f46619774a248a3ff755da1444ad3a369c9e5d123ba3c94a8757e8ca2ad39",
-        "bytes": 18123,
+        "sha256": "03f727b89f24c99ccdf2a813b3c7e644986557166435b0f9723529b7deec1278",
+        "bytes": 19729,
         "mode": 420
       }
     },
@@ -282,5 +282,46 @@
       "native_source_content_fields_remain_pinned_to_content_commit": true,
       "whole_goal_complete": false
     }
+  },
+  "runtime_supply_2026_11_03": {
+    "at_utc": "2026-11-02T18:56:00+00:00",
+    "status": "Runtime lock moved to stable fixes; publisher procedure, script and references unchanged",
+    "reason": "OSV reported 59 advisories in Pillow 12.3.0, each fixed in 13.0.0, on the owner's standing direction that a stable fix is adopted at once",
+    "moves": {
+      "pillow": [
+        "12.3.0",
+        "13.0.0"
+      ],
+      "numpy": [
+        "2.5.3",
+        "2.5.4"
+      ],
+      "imageio": [
+        "2.38.0",
+        "2.38.1"
+      ],
+      "tifffile": [
+        "2026.9.20",
+        "2026.10.15"
+      ]
+    },
+    "files": {
+      "pyproject.toml": {
+        "sha256": "c6dfbc207da34a92345885cf3440375589e726e958c8703b50fdaaf64cc1364e",
+        "bytes": 221,
+        "mode": 420
+      },
+      "uv.lock": {
+        "sha256": "03f727b89f24c99ccdf2a813b3c7e644986557166435b0f9723529b7deec1278",
+        "bytes": 19729,
+        "mode": 420
+      }
+    },
+    "acceptance": {
+      "advisories_after": 0,
+      "resolver": "uv lock --upgrade on Python 3.12.16, then uv sync --frozen --no-dev --no-build",
+      "comparison": "scripts/imgdiff.py on one different and one identical pair of 3840x2160 PNG files, on the old and the new runtime: every result field except the output path is equal, and the diff images are equal pixel for pixel"
+    },
+    "limits": "The publisher's reference still names the Pillow 12.3 it was written against and stays unchanged. The two pairs do not cover color profiles, JPEG inputs or size-fit modes."
   }
 }
