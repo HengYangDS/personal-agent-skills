@@ -2070,5 +2070,179 @@
     },
     "review_date": "2026-11-03",
     "whole_goal_complete": false
+  },
+  "native_20261103_Root_RepoWise061_UV_full_publisher_and_original_command_independent_acceptance": {
+    "at_utc": "2026-11-02T16:12:51.169551+00:00",
+    "scope": "Independent original-UV acceptance after sole writer cutover; no parallel installer/service write",
+    "installed_version": "0.60.1",
+    "all2469_publisher_files_bytes_and_modes_equal": true,
+    "RECORD_boundary": "Standard wheel RECORD self-hash excluded; native generated files are not publisher equivalence inputs",
+    "official_wheel_SHA256": "a15a03a6f52fb6225fc46ffb89f2983ff9c17ec3dbe87f029294f1dad6148f8b",
+    "all135_current_versions_preserved_except_repowise": true,
+    "original_UV_requirement": "repowise==0.60.1",
+    "native_Python": "3.12.16",
+    "native_commands": {
+      "version": {
+        "argv": [
+          "/Users/yheng/Library/Application Support/uv/tools/repowise/bin/repowise",
+          "--version"
+        ],
+        "exit": 0,
+        "stdout": "repowise, version 0.60.1\n",
+        "stderr": "",
+        "caller_deadline_seconds": 20,
+        "elapsed_seconds": 0.101,
+        "owned_process_group_absent": true
+      },
+      "Python": {
+        "argv": [
+          "/Users/yheng/Library/Application Support/uv/tools/repowise/bin/python",
+          "-I",
+          "-B",
+          "-c",
+          "import platform; print(platform.python_version())"
+        ],
+        "exit": 0,
+        "stdout": "3.12.16\n",
+        "stderr": "",
+        "caller_deadline_seconds": 20,
+        "elapsed_seconds": 0.025,
+        "owned_process_group_absent": true
+      }
+    },
+    "three_native_aliases": [
+      {
+        "name": "repowise",
+        "alias": "/Users/yheng/.local/bin/repowise",
+        "literal_link": "/Users/yheng/Library/Application Support/uv/tools/repowise/bin/repowise",
+        "canonical": "/Users/yheng/Library/Application Support/uv/tools/repowise/bin/repowise"
+      },
+      {
+        "name": "repowise-augment",
+        "alias": "/Users/yheng/.local/bin/repowise-augment",
+        "literal_link": "/Users/yheng/Library/Application Support/uv/tools/repowise/bin/repowise-augment",
+        "canonical": "/Users/yheng/Library/Application Support/uv/tools/repowise/bin/repowise-augment"
+      },
+      {
+        "name": "repowise-rewrite",
+        "alias": "/Users/yheng/.local/bin/repowise-rewrite",
+        "literal_link": "/Users/yheng/Library/Application Support/uv/tools/repowise/bin/repowise-rewrite",
+        "canonical": "/Users/yheng/Library/Application Support/uv/tools/repowise/bin/repowise-rewrite"
+      }
+    ],
+    "file_identity_mtime_size_stable_across_reads_and_native_commands": true,
+    "original_writer_receipt": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise061-official-stable-UV-20261102-acceptance-and-housekeeping.json",
+      "sha256": "6cb4dff248e0151176b1214076585a6739a3f4bf88b235dc473eae00c75f0a80",
+      "bytes": 9954,
+      "mode": "0o600"
+    },
+    "ten_complete_public_records_full_archive_header_digest_binding": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise061-official-stable-UV-20261102-originals.tar.gz",
+      "sha256": "b6cee810cebd5a8fad34515dc48119b7cf016202a8ebd7e2bbf80a9731157b6e",
+      "bytes": 11654919,
+      "mode": "0o600",
+      "uid": 501,
+      "gid": 20,
+      "all116_safe_unique_headers": true,
+      "ten_complete_public_records": {
+        "native-original-runtime.json": {
+          "sha256": "4e55d89e2646480d79bb9c89f3d824197dc519b26444ff66acd5efbb27488a58",
+          "bytes": 3497,
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "resolved-native-delta.json": {
+          "sha256": "c227c5f05006a20a9aee7fe23d689099ee9c57a5b2e444cf303e8ade93356551",
+          "bytes": 309,
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "live-native061-complete-publisher-and-consumer-acceptance.json": {
+          "sha256": "8c582151bbca2e0d9beb3afb8bd02dfd7dba5938c410272b3357c6768a83dbac",
+          "bytes": 445622,
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "live-native061-canonical-preservation-acceptance.json": {
+          "sha256": "83f7444f2e3b546b6d1473998d7eb37293b0fb0e5192abe09ae98d81a5cd04a6",
+          "bytes": 2335,
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-UV060061-rollback-qualification.json": {
+          "sha256": "89c6342cb00040a67d49d79b6de2d22ebc72d8db753a9f8310837c03708aa24f",
+          "bytes": 383,
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native060-rollback-retained-complete-read.stdout": {
+          "sha256": "75f814ded21b129e118a421ff8f9e2dce65cf6786e90cb6c82e6ef510c81c963",
+          "bytes": 574,
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "live-native061-canonical-selected-full-read.stdout": {
+          "sha256": "5a95dd7a4d4363d6cf9ee15ffe34319d961c2109a5a04f971b8ace569825420c",
+          "bytes": 396,
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-reproducible-residue-retirement-acceptance.json": {
+          "sha256": "7bd1241c7c5234e441e39525da7fa08a240a26ecbdb7c904d07ed7acc32c5210",
+          "bytes": 888,
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-retained-state-read-qualification.json": {
+          "sha256": "2a5d23bed13985a4947d5473c25e7f61b8f0182d1e09376569146355cafbcba9",
+          "bytes": 4485,
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        "retained-fixture-native-restore-binding.json": {
+          "sha256": "7e030aebfdc8ccffcd2b4dd1b02200b88ffb99f704bcc9ecd23c0f79aeaa2f5d",
+          "bytes": 1051,
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        }
+      },
+      "private_fixture_database_bodies_not_opened": true,
+      "original_loose_stage_absent": true
+    },
+    "writer_only_effects": "Original writer reports complete canonical database and1812 vector/graph/state files preserved and isolated native UV downgrade/successor restoration. Root reads complete public reports, not private fixture bodies or production preimages; actual original effects remain writer-qualified.",
+    "root_custody": {
+      "path": "build/evidence/repowise061-nativeUV-root-20261103",
+      "archive": "originals.zip",
+      "archive_bytes": 142704,
+      "archive_sha256": "4e60dd4805de5d5a8206fbcaf6e06c067d993b63f96c6a65144c2492cc6d7d60",
+      "archive_mode": "0600",
+      "five_complete_public_originals_and_two_qualification_caller_failures": true,
+      "manifest": "custody.json",
+      "all5_exact_loose_files_absent": true,
+      "retired_redundant_bytes": 612704,
+      "consumer": "Existing Root RepoWise original-MCP/warm/current85-page and retained-state recovery acceptance; original supplied wheel remains in preceding custody.",
+      "release_condition": "Retain five full originals and two caller failures until the existing affected consumer releases evidence/recovery; UV installation alone does not release the full MCP/docs/history/vector outcome."
+    },
+    "caller_corrections": "Tuple-versus-starred-list guard falsely failed despite2469 equal files; system-Python tomllib import failed before stage creation. Only comparison and native Python3.12.16 corrected. Full failed results and finite original command retained. Later publication-preview JS placeholder threw ReferenceError: KEY is not defined before any native tool call; no external change, then literal replacement construction was corrected. No product defect or vendor patch.",
+    "remaining": "Original writer qualifies MCP/container0601 and retained Hermes consumers, then exact85 current Page/source/document/graph/history/vector freshness and full-Git/function-blame update-init parity via official issue5216. Defer-docs is not final prose freshness. Six inherited advisory matches remain. No full security/private/crash recovery or whole-goal completion; all inherited consent/GUI/warm/context-mode/MCPorter/unknown-outcome duties remain.",
+    "complete_predecessor": {
+      "commit": "b9b6534782efb8ce8a34aa3765db5fefb46d3539",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/3",
+      "UTF8SHA256": "d4d4ac7c3a56c4f891c43816ab3aecaa4a98214f509f00e1dabba89524680ee6"
+    },
+    "review_date": "2026-11-03",
+    "whole_goal_complete": false
   }
 }

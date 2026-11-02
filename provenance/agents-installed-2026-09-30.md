@@ -23,15 +23,17 @@ sessions/models, credentials, foreign work and required recovery.
   is `action_required`; successful dispatch is not matrix, merge, release or installed
   recovery acceptance. Complete original custody retains the caller's pre-cleanup guard
   failure and its exact admitted metadata correction. The 28,938-object fixture is absent.
-- [RepoWise 0.60.1 released-source qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_RepoWise0601_released_complete_wheel_and_relevant_source_independent_acceptance)
-  binds the new official stable release to its full 8,918,208-byte wheel: all 2,470 members,
-  2,469 RECORD hashes and three complete relevant Git modules agree. The 67 dependency
-  declarations match 0.60.0; resolved runtime dependencies and binary security are not tested.
-  The complete release now ships `--index-only --defer-docs` plus health/graph improvements.
-  It does not establish issue 5216 full-history blame/update-init parity or final wiki freshness.
-  The existing RepoWise service writer received the exact new release and retained-state
-  handoff. No parallel installation or production update occurs. All 19 complete originals,
-  including the caller download-path failure, are preserved; exact loose files are absent.
+- [RepoWise 0.60.1 original-UV installation acceptance](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261103_Root_RepoWise061_UV_full_publisher_and_original_command_independent_acceptance)
+  closes the actual native installation gap: all 2,469 publisher files agree in bytes and modes,
+  all 135 resolved versions preserve the predecessor except RepoWise, and native Python 3.12.16,
+  three entrypoint links, persisted requirement and the original version command agree.
+  File identity, size and mtime remain stable across full reads and native commands.
+  Ten complete public writer records and all 116 safe archive headers/full digest are verified.
+  Canonical private-state preservation and isolated UV rollback remain writer-qualified, not repeated.
+  The original MCP/container and retained Hermes cutover remain with the sole service writer;
+  exact 85-page/current-source/prose/graph/history/vector and issue 5216 blame parity stay open.
+  Five complete public originals and both qualification caller failures are preserved in custody;
+  all five redundant loose files are absent. No vendor, store, service or user-session write occurs.
 - [Manager pixel-input failure and current-view closeout](skill-stack-doctor/manager-hindsight-native-rendered-20261102.json#/native_20261102_original_Cua_pixel_input_failure_and_current_view_closeout)
   records the separately advertised background pixel-search form's explicit focus failure;
   the observed search remains empty and no detail is opened. The current Claude Code 62
@@ -55,9 +57,10 @@ sessions/models, credentials, foreign work and required recovery.
 3. **Consumer lifecycle; action 2 — original owners:** use the qualified quiet AX route
    where it meets the remaining task; qualify genuinely required input/body and warm
    withdrawal/refusal/restoration/recovery without repeating failed setters or old views.
-4. **MCP; action 3 — original owners:** qualify newly released RepoWise 0.60.1 in retained
-   native state, close issue 5216 and finish exact 85-page/source/history/vector recovery.
-   Await current-head MCPorter CI authorization, release and actual affected-consumer recovery.
+4. **MCP; action 3 — original owners:** finish original MCP/container and retained Hermes
+   0.60.1 cutover, issue 5216 and exact 85-page/current-source/prose/graph/history/vector recovery.
+   Reuse accepted UV installation and isolated rollback; do not reinstall or rerun them.
+   MCPorter CI authorization, release and retained-consumer recovery remain required.
    Keep every complete result, consent, GUI, provider/model and context-mode adoption duty.
 5. **ETHOS/OpenSpec/adopters; action 4 — original writers:** finish full proof, unchanged
    95% coverage, Python matrix, Attestation, hosted delivery, landing and authorized retirement.
@@ -71,18 +74,19 @@ sessions/models, credentials, foreign work and required recovery.
 ### Complete predecessor and retrospective
 
 The complete preceding checkpoint and all eight contracts remain at signed
-a1d313f862b41f4b30b9793e0e88dcec32054eab: `provenance/agents-installed-2026-09-30.md#current-checkpoint`
-(UTF-8 SHA256 `afa2b08572cd4b7c492d988a8846308a43d607b7ec2f69960a03615f311827ae`) and
+b9b6534782efb8ce8a34aa3765db5fefb46d3539: `provenance/agents-installed-2026-09-30.md#current-checkpoint`
+(selected checkpoint UTF-8 SHA256 `a1358a76e751f9a822a8444dd7c8da22608b41e681ed8f4f3cdf71a1f66d5dde`) and
 `provenance/agents-installed-2026-09-30.json#/next_actions`. Only action 3 changes;
 all other actions and Markdown outside this checkpoint retain exact bytes. No requirement,
-accepted result, caller failure or unique recovery is deleted by this forward compaction.
+accepted result, caller failure or unique recovery is deleted by this forward update.
 
-A fresh official release reopened a real native supply path, so this turn advanced complete
-artifact/source qualification and the existing single-writer handoff instead of repeating
-failed GUI input or accepted tests. Stable publication and exact wheel integrity are not
-actual retained-consumer recovery; deferred prose is not final documentation freshness.
-Continue through the original owner and preserve all unresolved 85-page, blame and consumer gates.
-No new manager, controller, scheduler, vendor patch, model work or foreground takeover occurs.
+The preceding turn rechecked accepted supply without a new cutover. This batch accepts
+a real changed installation through its original writer: complete publisher bytes/modes, native
+Python, versions and entrypoints are independently verified. Diagnosed caller failures are retained
+and corrected without vendor changes. UV acceptance is not original MCP/container, final prose
+freshness or full-history recovery; the next action remains with the sole service writer.
+No accepted model task, rollback or private-store read is replayed. No new manager, controller,
+scheduler, credential or protected lifecycle effect occurs.
 Next review: after about 60 minutes of further active work or before closeout.
 
 ## Facts
