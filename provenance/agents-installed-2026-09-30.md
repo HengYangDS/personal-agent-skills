@@ -9,74 +9,66 @@ separate acceptance.
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
 `/next_actions/0` through `/next_actions/7` owns their complete actions and acceptance.
-Preserve complete sources, IDs, explicit/manual/disabled choices, native sessions/models,
-credentials, foreign work and required recovery. Do not replay accepted unchanged work.
+Preserve full sources, IDs, explicit/manual/disabled choices, models, credentials,
+protected sessions, foreign work and required recovery. Do not replay accepted unchanged work.
 
 ### Facts and evidence
 
-- [Grok Bot 0.78.3 independent native qualification](native-stable-supply-20261006.json#/native_20261103_GrokBot0783_independent_native_source_and_original_code_recovery_acceptance)
-  closes a changed installed-source gap: all 693 public objects and 318 full regular files
-  agree with the captured candidate/installed bytes, types, modes and literal links.
-  Current UID/GID agree with native installed/predecessor ownership, not the mounted
-  candidate's different group. Public Electron remains 42.11.16. All 693 original 0.78.1
-  recovery headers and 318 complete file bodies agree; actual restoration and xattrs do not.
-  Original strict signature, Gatekeeper and after-detach native upgrade exit successfully.
-  Both per-role lists contain 24 pairs, deduplicated into 24 original advisory queries;
-  all identities, versions and responses bind with zero matches, not exhaustive safety.
-  The first full-source command passed its source guards then failed a caller 48-vs-24
-  assertion; the continuation fixes that binding without replaying accepted body hashes.
-  All 26 complete selected originals, failures and recovery remain in exact custody.
-  Original stage, old Caskroom and both Grok download/cache links are absent.
-  Root does not install, start an App, scan, authenticate, mount, restart or read private state.
-- Signed `dffa24333b6451ed13c65c41dcc7f565ecac7e42` already publishes the accepted Semble
-  0.7.1 full-source/CLI/one-query qualification. Independent native filtered fetch verifies
-  all 7,021 remote tree paths/types/modes/OIDs and the three complete changed blobs.
-  Both exact temporary Git stores are absent; the omitted-filter timeout and required
-  originals remain in restrictive custody. This publication acceptance is not repeated.
-- Complete preceding RepoWise, Semantica, MCPorter, Manager and Feishu evidence remains
-  in the [signed predecessor](https://github.com/HengYangDS/personal-agent-skills/blob/dffa24333b6451ed13c65c41dcc7f565ecac7e42/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-  and linked immutable originals. No installation or partial reading becomes warm adoption.
+- [RepoWise original timeout qualification](native-stable-supply-20261006.json#/native_20261103_RepoWise0601_complete_public_timeout_terminal_and_read_hold_independent_qualification)
+  verifies all six complete public original bodies against their recorded lengths,
+  digests and the original manifest. The exact update PID and released stage are absent.
+  Recorded native update exits -15 at its 1,800-second deadline. Status still reports
+  17,718 stale pages and pending health/security rescore; one context returns 15 of 17
+  symbols. These are failure/diagnostic results, not current-index or warm 0.60.1 acceptance.
+- The original writer reports unchanged protected page/history/cost rows and vector
+  members. Root does not independently read private stores or the owner-held archive.
+  Late derived writes remain unattributed, so wholesale restoration and Root live-index
+  reads stay held. Complete public originals and separately owned recovery remain retained.
+- Current Homebrew still registers Feishu 8.4.7; its full old App archive remains present.
+  Existing complete official-source, native upgrade, isolated App-only restore and risk
+  acceptance are retained, not replayed. No App launch, account read or foreground action occurs.
+- Signed `f68cdbe520185d07f21e54983cac426d3a31ac4a` already publishes Grok Bot and Semble's scoped native
+  acceptance. Their full-source/readback/cleanup evidence remains valid in its declared
+  boundaries; actual App use, warm loaded-code adoption and full recovery remain unproved.
 
 ### Unproved scope and next actions
 
-1. **Sources; action 0 — Root/Fleet:** finish changed official/import packages through
-   native same-ID source, binding and recovery owners; preserve notices and selections.
-2. **Useful work; action 1 — original consumers:** finish source-faithful real tasks and
-   effective permitted selection in original conversations; closed budgets remain closed.
-3. **Consumer lifecycle; action 2 — original owners:** qualify remaining full-body/GUI
-   reads and warm withdrawal/refusal/restoration/recovery through materially supported
-   quiet routes; do not repeat failed input or restart protected sessions.
-4. **MCP; action 3 — original owners:** finish original warm RepoWise 0.60.1 cutover,
-   retained-consumer lifecycle, issue 5216 and exact 85-page/current-source/prose/graph/
-   Git-health/history/vector recovery. Reuse accepted source/CLI/mode/isolated rollback.
-   MCPorter CI authorization/release/retained recovery and every complete result, consent,
-   GUI, provider/model and context-mode adoption obligation remain required.
+1. **Sources; action 0 — Root/Fleet:** finish changed complete official/import source,
+   same-ID binding and recovery through existing owners; preserve notices and selections.
+2. **Useful work; action 1 — original consumers:** finish source-faithful tasks and
+   effective permitted selection in original conversations; closed trial budgets stay closed.
+3. **Consumer lifecycle; action 2 — original owners:** finish full-body/GUI reads,
+   warm withdrawal/refusal/restoration and recovery through materially supported quiet routes.
+4. **MCP; action 3 — original owners:** attribute late RepoWise writes and qualify one
+   supported bounded completion or native rollback before releasing Root original reads.
+   Then finish supported selective reconnect, all four full-tool/lifecycle duties, exact
+   85-page/source/prose/graph/Git-health/history/vector and issue 5216 acceptance. Preserve
+   all MCPorter CI/release/recovery, consent, GUI, provider/model and context-mode obligations.
 5. **ETHOS/OpenSpec/adopters; action 4 — original writers:** finish full proof, unchanged
    95% coverage, Python matrix, Attestation, hosted delivery, landing and authorized retirement.
-6. **MEMORY; action 5 — original owner:** finish all six Repair2, unknown-outcome correlation,
-   browser/citations, whole-chain identity/budget, source-version and native recovery gates.
-7. **Stable supply; action 6 — original owners:** qualify actual long-lived Semble MCP,
-   permitted Grok Bot first-use and actual native recovery; preserve all inherited Feishu,
-   Doubao, WeChat, OMX, context-mode, plugins, services, secrets, sessions and global recovery.
-8. **Housekeeping; action 7 — each owner:** retain full required originals, failures and
-   rollback; verify signed remote bytes/modes and exact released-residue absence.
+6. **MEMORY; action 5 — original owner:** finish all six Repair2, unknown-outcome
+   correlation, browser/citations, whole-chain identity/budget and native recovery duties.
+7. **Stable supply; action 6 — original owners:** finish permitted first-use, warm adoption
+   and native recovery without repeating accepted installs, source checks or scanners.
+8. **Housekeeping; action 7 — each owner:** preserve complete originals/failures/recovery,
+   verify signed remote bytes and retire only exact released disposable resources.
 
 ### Complete predecessor and retrospective
 
-Complete prior checkpoint: signed dffa24333b6451ed13c65c41dcc7f565ecac7e42,
+Complete prior checkpoint: signed f68cdbe520185d07f21e54983cac426d3a31ac4a,
 `provenance/agents-installed-2026-09-30.md#current-checkpoint`, UTF-8 SHA256
-`f8f370240e422fbe8ad24ef7eaa130b3534165a6e62cf70790411ceebdd57b54`. Complete prior action 6: that commit's
-`provenance/agents-installed-2026-09-30.json#/next_actions/6`, UTF-8 SHA256
-`9aaee510025619506141472c95517bd67b5e41d1a4f72c04aaac438f383688cd`. Only action 6 and this checkpoint change; other
-actions/fields and Markdown outside the checkpoint preserve exact values/bytes.
-Prior supply bytes/values are preserved by one minimal append, not JSON reformatting.
+`232e91a73bb0b2a55eed6226ce4509a985e135947fd95c5ff1c6de5a4f6e86f8`. Complete prior action 3: that commit's
+`provenance/agents-installed-2026-09-30.json#/next_actions/3`, UTF-8 SHA256
+`fa2c6a2cd91e8ab506ab4c60dbc2e0567f0dc31260931743d3753629e0558656`. Only action 3 and this checkpoint change;
+all seven other actions and Markdown outside this checkpoint preserve exact values/bytes.
+Prior supply bytes/values remain intact apart from the minimal final append.
 
-The previous turn made actual signed publication/readback/cleanup progress. Current
-RepoWise remains with its original active writer, without a duplicate process. This batch
-closes a genuinely unqualified Grok source/recovery-custody boundary, preserves caller
-failures and finishes only their outstanding guards. App use and actual recovery remain
-unproved, as do all other full outcome groups. Next review: after about 60 minutes of
-active work or before closeout; continue only changed evidence or an executable boundary.
+This batch reconciles the actual failed update and prevents duplicate unsafe work;
+it does not claim runtime repair. Feishu's authorized upgrade was already accepted and
+is not repeated. The next actual change remains with the sole index writer. Root holds
+its dependent reads and shared-service lifecycle while closing this public evidence batch.
+Next review: after about 60 minutes of active work or before closeout; unchanged accepted
+work and unsupported routes do not reopen merely because time passes.
 
 ## Facts
 
