@@ -14,51 +14,39 @@ protected sessions, foreign work and required recovery. Do not replay accepted u
 
 ### Facts and evidence
 
-- [RepoWise original timeout qualification](native-stable-supply-20261006.json#/native_20261103_RepoWise0601_complete_public_timeout_terminal_and_read_hold_independent_qualification)
-  verifies all six complete public original bodies against their recorded lengths,
-  digests and the original manifest. The exact update PID and released stage are absent.
-  Recorded native update exits -15 at its 1,800-second deadline. Status still reports
-  17,718 stale pages and pending health/security rescore; one context returns 15 of 17
-  symbols. These are failure/diagnostic results, not current-index or warm 0.60.1 acceptance.
-- The original writer reports unchanged protected page/history/cost rows and vector
-  members. Root does not independently read private stores or the owner-held archive.
-  Late derived writes remain unattributed, so wholesale restoration and Root live-index
-  reads stay held. Complete public originals and separately owned recovery remain retained.
-- Current Homebrew still registers Feishu 8.4.7; its full old App archive remains present.
-  Existing complete official-source, native upgrade, isolated App-only restore and risk
-  acceptance are retained, not replayed. No App launch, account read or foreground action occurs.
-- Signed `f68cdbe520185d07f21e54983cac426d3a31ac4a` already publishes Grok Bot and Semble's scoped native
-  acceptance. Their full-source/readback/cleanup evidence remains valid in its declared
-  boundaries; actual App use, warm loaded-code adoption and full recovery remain unproved.
-
-- [Two changed native Apps and ScreenshotQA distribution](native-stable-supply-20261006.json#/native_20261103_Two_approved_App_and_ScreenshotQA_current_distribution_closeout)
-  closes current supply publication: CC Switch **4.0.25**, WeChat **4.2.0.16** and
-  ScreenshotQA's Python 3.12 lock with Pillow **13.0.0**. Complete App parity and
-  exact released-cache cleanup retain their original acceptance. All nine Skill files
-  match the central copy; Codex/Hermes choices remain unchanged. No tests are replayed.
-  First-use, warm consumer transactions and native/private-state recovery remain open.
-
-- [Current Codex reader and stale recovery-revision repair](skill-stack-doctor/screenshotqa-original-Codex-reader-20261103.json)
-  adds an actual entry/reference read, withdrawal unavailability and full restoration
-  in this original conversation. All 272 rows and 591 selections remain unchanged.
-  Signed library `3ef1d9a` corrects only ScreenshotQA's old-runtime recovery revision;
-  the complete remote map and GitHub signature are verified. All 33 loose originals
-  are retired after full custody. Dynamic catalog/cached-path refusal, useful image
-  tasks, natural triggering and general crash recovery remain unproved.
+- [One actual naturally selected Hermes task](skill-stack-doctor/hermes-natural-management-task-20261103.json)
+  independently qualifies the original oneshot management task: complete 13,814-byte
+  entry/reference reads and a source-faithful 190-word internal decision brief. The
+  prompt did not force a Skill name. Complete originals, closed failures and exact
+  session delete/export-refusal are retained; the released stage is absent. This is
+  useful task acceptance, not broad triggering, a warm-session transaction, RSI benefit,
+  staffing authority or known actual cost. Root did not read private stores.
+- [Three imported packages' official ancestry](skill-stack-doctor/hermes-import-official-ancestry-20261103.json)
+  verifies complete official historical trees and all six original blobs against native
+  Git and central content: `nano-pdf`, `ocr-and-documents` and `plan`. These are upstream
+  imports, not proved local originals. The first two were absorbed into official PDF;
+  plan became a native command. Successor task/consumer equivalence remains unproved;
+  no source, ID, selection, notice or configuration changed.
+- Previously accepted supply and reader work stays accepted in the complete predecessor:
+  Feishu 8.4.7, CC Switch 4.0.25, WeChat 4.2.0.16, ScreenshotQA/Pillow 13.0.0 and its
+  original Codex entry/reference withdrawal/restoration. Source/library publication,
+  preserved old Apps and stated scanner limits do not prove first-use, warm loading,
+  general recovery or vulnerability clearance. No installation or test is repeated.
+- RepoWise's original update still has a recorded deadline failure and unattributed late
+  derived writes. Its sole writer owns attribution/completion or native rollback; Root
+  live-index reads remain held. Complete public originals and both recovery snapshots
+  stay retained. Private-store preservation remains original-writer-qualified.
 
 ### Unproved scope and next actions
 
-1. **Sources; action 0 — Root/Fleet:** finish changed complete official/import source,
-   same-ID binding and recovery through existing owners; preserve notices and selections.
-2. **Useful work; action 1 — original consumers:** finish source-faithful tasks and
-   effective permitted selection in original conversations; closed trial budgets stay closed.
+1. **Sources; action 0 — Root/Fleet:** qualify official PDF/native plan successors and
+   remaining import ancestry, then admitted same-ID complete-source/update transitions.
+2. **Useful work; action 1 — original consumers:** finish remaining original-conversation
+   source-faithful tasks and natural selection; do not replay this accepted oneshot task.
 3. **Consumer lifecycle; action 2 — original owners:** finish full-body/GUI reads,
    warm withdrawal/refusal/restoration and recovery through materially supported quiet routes.
-4. **MCP; action 3 — original owners:** attribute late RepoWise writes and qualify one
-   supported bounded completion or native rollback before releasing Root original reads.
-   Then finish supported selective reconnect, all four full-tool/lifecycle duties, exact
-   85-page/source/prose/graph/Git-health/history/vector and issue 5216 acceptance. Preserve
-   all MCPorter CI/release/recovery, consent, GUI, provider/model and context-mode obligations.
+4. **MCP; action 3 — original owners:** attribute RepoWise writes and release the precise
+   held boundary only after bounded native completion/rollback; all inherited MCP duties remain.
 5. **ETHOS/OpenSpec/adopters; action 4 — original writers:** finish full proof, unchanged
    95% coverage, Python matrix, Attestation, hosted delivery, landing and authorized retirement.
 6. **MEMORY; action 5 — original owner:** finish all six Repair2, unknown-outcome
@@ -70,20 +58,20 @@ protected sessions, foreign work and required recovery. Do not replay accepted u
 
 ### Complete predecessor and retrospective
 
-Complete prior checkpoint: signed f68cdbe520185d07f21e54983cac426d3a31ac4a,
+Complete predecessor: signed `3e403821a29317942759a1bf8242944d2f03eca7`,
 `provenance/agents-installed-2026-09-30.md#current-checkpoint`, UTF-8 SHA256
-`232e91a73bb0b2a55eed6226ce4509a985e135947fd95c5ff1c6de5a4f6e86f8`. Complete prior action 3: that commit's
-`provenance/agents-installed-2026-09-30.json#/next_actions/3`, UTF-8 SHA256
-`fa2c6a2cd91e8ab506ab4c60dbc2e0567f0dc31260931743d3753629e0558656`. Only action 3 and this checkpoint change;
-all seven other actions and Markdown outside this checkpoint preserve exact values/bytes.
-Prior supply bytes/values remain intact apart from the minimal final append.
+`93829ed3b854097c9c2337ce79107d45599581cd2932a3169a840b9c2f4a3630`.
+Its complete JSON actions 0 and 1 remain at their original `/next_actions/0` and
+`/next_actions/1` pointers; raw UTF-8 SHA256 respectively
+`ecc2784feb09e953f9be4add704650ebff770ba0c668e4171ba1f62316e0ea3c` and
+`26cb3734915996fd72384b2187b772a6fbb326df8cdd7595a15176b77c5a702c`.
+Only these two actions and this checkpoint change; the other six actions, JSON fields
+and Markdown outside the checkpoint preserve their exact values/bytes.
 
-This batch reconciles the actual failed update and prevents duplicate unsafe work;
-it does not claim runtime repair. Feishu's authorized upgrade was already accepted and
-is not repeated. The next actual change remains with the sole index writer. Root holds
-its dependent reads and shared-service lifecycle while closing this public evidence batch.
-Next review: after about 60 minutes of active work or before closeout; unchanged accepted
-work and unsupported routes do not reopen merely because time passes.
+This batch adds actual useful-task acceptance and complete primary-source ancestry,
+not another inventory or installer. Remaining work follows exact consumer/successor
+owners rather than retrying closed tasks or unsupported routes. Next review is after
+about 60 minutes of active work, before closeout, or when relevant evidence changes.
 
 ## Facts
 

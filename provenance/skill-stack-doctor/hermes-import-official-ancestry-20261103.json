@@ -1,0 +1,94 @@
+{
+  "recorded_at_utc": "2026-11-02T20:03:14.484525+00:00",
+  "owner": "Root source qualification; native Hermes source owner and original Manager retain runtime/bindings",
+  "finding": "Three imported central packages match complete historical NousResearch/hermes-agent publisher subpaths, not proved local originals or functioning upstream update channels",
+  "official_repository": "https://github.com/NousResearch/hermes-agent",
+  "complete_primary_readback": "Original gh API, closed stdin, GH_PROMPT_DISABLED=1, 25-second per-call deadlines; complete untruncated official trees and decoded blobs equal native historical Git objects and every central source file",
+  "packages": [
+    {
+      "name": "nano-pdf",
+      "revision": "4fcbe2d59c6b6daca8d64d67a7f71bb10dd89fa9",
+      "subpath": "skills/productivity/nano-pdf",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "git_mode": "100644",
+          "git_blob": "a8022c8185f4f4e7a016437a738090df086ea267",
+          "bytes": 1605,
+          "sha256": "e0bdce5fe2d2c8f657f520337cc1cd8d26b13edb60decaafdd9865d4567289ea"
+        }
+      ]
+    },
+    {
+      "name": "ocr-and-documents",
+      "revision": "4fcbe2d59c6b6daca8d64d67a7f71bb10dd89fa9",
+      "subpath": "skills/productivity/ocr-and-documents",
+      "files": [
+        {
+          "path": "DESCRIPTION.md",
+          "git_mode": "100644",
+          "git_blob": "b74c8a0c6836e903121683047250e4d2ab6ad9f2",
+          "bytes": 147,
+          "sha256": "0da2ba89cf066f7e554dc00fcfa05b2d10c300ec693394a9136d27ce3fc2d1e2"
+        },
+        {
+          "path": "SKILL.md",
+          "git_mode": "100644",
+          "git_blob": "0677b70a1598ff270ce78de2b027ce6dc5162750",
+          "bytes": 5784,
+          "sha256": "856c1bce359ca7da0cc83f06e7b6b59f9445c16084d0510fc1541101af57f263"
+        },
+        {
+          "path": "scripts/extract_marker.py",
+          "git_mode": "100644",
+          "git_blob": "d48fd10bb02cd6abe55bd29a239a2606ce382e76",
+          "bytes": 3034,
+          "sha256": "7e4b66050b61fd50680ab506fcf075441f52d2d43336ca49a662ff19d64d3dbd"
+        },
+        {
+          "path": "scripts/extract_pymupdf.py",
+          "git_mode": "100644",
+          "git_blob": "50cb8ee86c40587ce22835bbf167c64fe3800935",
+          "bytes": 3132,
+          "sha256": "8476bafbf0becc09a74a5329e0c54aeeb92badd4d3eb6ee7a25519656ed8ae60"
+        }
+      ]
+    },
+    {
+      "name": "plan",
+      "revision": "5c6e5e7ea3a8de511f64b17271fe9b1e1c96b1bb",
+      "subpath": "skills/software-development/plan",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "git_mode": "100644",
+          "git_blob": "e97eb6abcd25eb3969ad52a33bb7b207adf350d8",
+          "bytes": 8903,
+          "sha256": "7513da40fbbbf899bc94ffdf05921a8187866745e67e2d81a55790b70daca72c"
+        }
+      ]
+    }
+  ],
+  "official_successor_metadata": [
+    {
+      "revision": "c49fa88b80753071e7b7bb83e2882232e43e87c0",
+      "github_signature_verified": true,
+      "observed_change": "nano-pdf and OCR absorbed into productivity/pdf references/scripts; session-librarian deleted",
+      "acceptance": "Publisher change metadata, not successor task/consumer equivalence"
+    },
+    {
+      "revision": "0f3fcacd3f92d02d163789b4c3441b6388f8753d",
+      "github_signature_verified": false,
+      "observed_change": "Standalone plan removed after native /plan and agent/plan_prompt.py introduction",
+      "acceptance": "Publisher change metadata, not proof of the exact supported consumer entrypoint"
+    }
+  ],
+  "preservation": "No package, source binding, ID, selection, config or license changed; current central originals and complete native historical Git objects retained",
+  "unproved": [
+    "Latest successor task/consumer equivalence and update channel",
+    "Complete session-librarian original comparison",
+    "petdex ancestry/current location"
+  ],
+  "next_action": "Qualify official PDF and native plan successors at existing consumer owners before any same-ID source/selection transition; do not pin obsolete subpaths, infer absence or delete explicitly retained central packages",
+  "whole_goal_complete": false
+}
