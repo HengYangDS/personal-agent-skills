@@ -32,6 +32,14 @@ protected sessions, foreign work and required recovery. Do not replay accepted u
 - Five complete public metadata originals are retained in one 41,728-byte restrictive archive,
   with full byte/mode/owner readback and no loose captures. No private store, publisher Skill,
   Agent choice, model, credential, protected session, installation or foreground was changed.
+- [RepoWise 0.60.1 original retained-reader independent qualification](native-stable-supply-20261006.json#native_20261103_RepoWise0601_original_retained_reader_complete_source_and_public_result_independent_qualification)
+  accepts the full 131,928-byte original result and two matching isolated outputs, with native
+  `available` and no unavailable fields. All 46 originals/modes/owners and eight complete
+  installed source files (119,913 bytes) agree with existing custody. This is not a new live read.
+- Both archived 14-line native hash pairs match; actual private-database preservation and
+  child termination remain writer-qualified. The exact 126-object temporary root is absent;
+  five test-database copies are documented as retired. Logical bytes are not measured disk savings.
+  Original timeout/recovery remains. No Root extraction, duplicate archive or live-index read occurred.
 - [MLX Audio 0.6.4 source and original offline ASR](native-stable-supply-20261006.json#native_20261103_MLXAudio064_original_offline_ASR_and_complete_installed_source_independent_qualification),
   the complete Hermes Skill upgrade, five dated import ancestries, natural Hermes task,
   Feishu 8.4.7 and all other accepted scopes remain intact. Do not replay them.
@@ -50,16 +58,19 @@ protected sessions, foreign work and required recovery. Do not replay accepted u
 
 ### Complete predecessor and retrospective
 
-Complete predecessor: signed `c2da9233fc8d140905e0bac3b68bf1427039ce31`,
-`provenance/agents-installed-2026-09-30.md#current-checkpoint`, UTF-8 SHA256 `65b17815e1de71777ebb8b038e309510ca70a14a6113baade4c396034fc96610`.
-Complete preceding facts and action 2 stay at that signed JSON `/facts` and `/next_actions/2`;
-the new receipt retains their exact digests. Seven other actions and all remaining history
-are unchanged. This scoped timestamp does not freshly verify the entire historical inventory.
+Complete predecessor: signed `ffea6f0d488b6594b50420535b7bcff2e282f808`,
+`provenance/agents-installed-2026-09-30.md#current-checkpoint`, UTF-8 SHA256 `6f707c575dceb06acfb336f2f5854b3b44bda2e1beb3d1009a600795904ddbb8`.
+Complete preceding action 3 and every inherited duty stay at that signed JSON `/next_actions/3`;
+the new alignment receipt retains its exact digest. This batch changes only action 3;
+seven other actions, current facts, recovery rows and remaining historical values are unchanged.
 
-This review closes a concrete stale-current-state defect rather than another installation.
-Partial off-Space AX output changes the strategy: no repeated input, Space movement, cache
-reset or protected-session restart. Continue only changed original-consumer evidence;
-review after about 60 active minutes or before closeout. Every outcome remains open.
+The current review advances a changed original-native result, not another installation or index run.
+Complete source confirms why a missing snapshot can write and why this retained-snapshot result
+cannot release the old warm MCP boundary. A Root TarFile lifetime error was corrected only for
+its unexecuted suffix; the writer's missing failed stderr remains an explicit custody limit.
+No live private read, controller, vendor edit, protected-session restart or foreground takeover
+follows. Continue changed original-consumer evidence; review after about 60 active minutes
+or before closeout. Every outcome remains open.
 
 ## Facts
 
