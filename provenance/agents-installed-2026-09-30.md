@@ -8,46 +8,51 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-next_actions/0 through next_actions/7 keeps the existing owner/action/acceptance boundaries.
-Preserve complete publisher sources, IDs, explicit/manual/disabled choices and protected state.
+next_actions/0 through next_actions/7 preserves the existing owner/action/acceptance boundaries.
 
 ### Facts and evidence
 
-- [Two frozen public capture references](agents-installed-2026-09-30.json#native_20261103_two_frozen_public_capture_references)
-  replace only October25's retained-runtime report and Hermes/RepoWise public custody collection.
-  All four complete originals pass full decoded length, SHA256 and JSON parsing; the entire
-  predecessor reconstructs exactly. Acceptance, failures, recovery and ownership are unchanged.
-  This reduces the working JSON, not Git history, producer evidence or unfinished capability work.
-- Feishu's current original Homebrew metadata confirms installed/latest stable **8.4.7**.
-  Its previously accepted full-source/signature/App-only restore and upgrade custody remain
-  at native-stable-supply-20261006.json's existing Feishu receipt. No upgrade, scan, launch,
-  foreground or private-store read is repeated; embedded dependency uncertainty remains.
-- The latest original owner snapshots still show RepoWise and specification work in progress.
-  RepoWise's sole writer is diagnosing an isolated copy; Root live-index reads remain held.
-  The specification owner continues its existing admitted lane. Neither report is Root acceptance.
+- [Official PDF successor qualification](skill-stack-doctor/hermes-import-official-ancestry-20261103.json#native_20261103_official_PDF_stable_full_source_and_original_helper_task)
+  now binds the latest stable NousResearch v0.22.6 package: all 21 complete files and
+  111,294 bytes match the primary tree and every decoded original blob. The 15,308-byte entry
+  includes native dependency ownership; the selected native checkout differs in 15 PDF paths.
+- The original helpers pass a bounded actual digital PDF create/text/table/metadata/render task.
+  All six table cells and the full known paragraph agree. The image-only control returns an
+  explicit OCR warning and empty text layer; invalid page 0 exits 4 without an output directory.
+  Root reviewed the rendered English page. No dependency install or model call occurred.
+- Original Python 3.12.14 already supplies the required libraries, a route explicitly supported
+  by the stable publisher. This is not a new Hermes dev/test environment or production repair.
+- Current native Hermes reports v0.22.5+3.g01f2a05, not the latest stable runtime.
+  Its builtin PDF catalog label does not prove NousResearch content: the actual selected
+  flat PDF link resolves to the central OpenAI source. That package and all five imports remain.
+- All 99 complete public originals and 106 native AppleDouble members remain in one restrictive
+  271,837-byte archive. Exactly 106 stage objects are absent after full preservation, no-holder
+  and no-follow byte/mode/owner/inode checks; only the archive and guard manifest remain.
 
 ### Unproved scope and next actions
 
-- **Action 0; original Hermes source/runtime owner:** qualify supported dependency/state scope,
-  original plan dispatch and useful task/read/withdraw/refuse/restore. The unchanged three
-  fresh-namespace refusals are not replayed or treated as production breakage.
-- **Actions 0–7; original owners:** finish official successors and updates, useful triggering,
-  actual consumer transactions, MCP/85-page RepoWise freshness, ETHOS/OpenSpec/adopter proof,
-  six MEMORY Repair2, stable native recovery and exact local/remote closeout.
-  Pending handoff, protected sessions and deferred foreground boundaries remain unchanged.
+- **Action 0; original Hermes source/runtime owner:** qualify latest stable runtime and actual
+  PDF/plan source/read/task/withdraw/refuse/restore under the existing pending handoff boundary.
+  Keep the selected OpenAI PDF; do not confuse same-name publishers or install another PDF
+  merely to obtain a green count. OCR engines, nano-pdf model editing, natural triggering
+  and warm-user consumer transactions remain unqualified.
+- **Actions 0–7; original owners:** finish the other official successors, consumer transactions,
+  MCP/85-page RepoWise freshness, ETHOS/OpenSpec/adopter proof, six MEMORY Repair2,
+  native stable recovery and exact local/remote closeout. Live-index, deferred foreground,
+  protected sessions and native choices remain unchanged.
 
 ### Complete predecessor and retrospective
 
-Complete preceding checkpoint and action 7: signed 64b7cfce0a6c842f9d72ea77e194b33d614ba1cf,
-provenance/agents-installed-2026-09-30.md#current-checkpoint, UTF-8 SHA256 8e379e830b1e4a678a93a99b03ff69380b9cff2ff02cfd82a7e64d962ae86171;
-provenance/agents-installed-2026-09-30.json /next_actions/7, raw UTF-8 SHA256 fbf11ca927bb4e08ddc762ebd4978a9c51753305cc4c6cec0e8264c3eaf1d2e3.
-Only two frozen custody collections, action 7 and this checkpoint change; every other existing
-value and all seven other actions reconstruct exactly from the fixed original.
+Complete preceding checkpoint and action 0: signed db89f7e1f743a37c7178d75c2e18ffa7f4a250a6,
+provenance/agents-installed-2026-09-30.md#current-checkpoint, UTF-8 SHA256 364f1bd27d49e3bbbb3e49d894d332a7157176040ca67e6dcad3d2e7b8ad5908;
+provenance/agents-installed-2026-09-30.json /next_actions/0, raw UTF-8 SHA256 344a9a411a7625b051932df18e54055b875e909213dfc44d4b3153cc462a6762.
+Only action 0, this checkpoint and the existing ancestry receipt change; all seven other actions,
+prior acceptance, complete originals and unresolved duties remain.
 
-Active-work review at 2026-11-02 23:25:00 UTC stops unchanged prerequisite/GUI retries and duplicate
-Feishu upgrades. Close this exact public compaction through original formatting, signed
-publication, full affected remote blob/mode readback and clean postflight; then advance only
-changed original-owner evidence. No new stage, archive, manager, service or whole-goal claim.
+Active-work review at 2026-11-02 23:38:00 UTC advances a real official-helper task rather than
+replaying blocked namespace/GUI checks. Preserve the distinction between stable source,
+selected native runtime, linked publisher and actual consumer. Complete signed publication,
+full affected remote bytes/modes and clean postflight; no whole-goal completion follows.
 
 ## Facts
 
