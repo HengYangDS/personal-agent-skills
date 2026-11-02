@@ -27,6 +27,16 @@ loaded-code adoption and recovery remain separate.
   mode stay unchanged. One human-authorized Hermes facts sync is delivered to avoid another
   competing reinstall. Enforced coordination, causal prevention, full cold rollback and all
   prior recovery-consumer release remain open; this is not whole native supply acceptance.
+- [OMX original native delivery and exact custody](native-stable-supply-20261006.json#/native_20261102_OMX02146_independent_native_payload_archive_and_exact_closeout)
+  independently qualifies complete official 0.21.46 payloads: 3,852 publisher files,
+  30 native plugin files and the original runtime. Complete native lifecycle/publication/
+  standalone Codex-discovery outputs are read without replay. All 44 originals and 44
+  AppleDouble members match full bytes/modes/owners; their loose paths, stage and npm cache
+  are absent. The complete predecessor archive remains retained. Ten foreign public global
+  manifests preserve full bytes/modes/owners; the sole jose 6.2.15 transition matches the
+  original resolver. Prior-version and lock-path assertion failures remain qualified caller
+  failures, not upstream defects. Current Desktop warm/hook use and retained-state recovery
+  are still open; configuration preservation is writer-qualified, not a Root secret read.
 - [Hindsight original Manager read](skill-stack-doctor/manager-hindsight-native-rendered-20261102.json)
   qualifies the complete official 0.8.3 source and native CLI body across 15 selected
   files. The actual GUI shows all 27 headings and the complete AX final paragraph;
@@ -63,15 +73,16 @@ loaded-code adoption and recovery remain separate.
   temporary Git/bin bindings are absent: 28,555 objects/665,709,995 logical regular bytes.
   This is not measured physical disk recovery. Earlier sandbox, umask, ignored-root and
   archive-verifier failures remain complete custody, not upstream defects or approvals.
-- [DI Effect unused lifecycle retirement](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_unused_lifecycle_retirement_independent_acceptance)
-  independently qualifies signed `508ada41cc77f240da3d4d8d79a6fec5b4790765`: four production
-  and four exclusive-test files removed, 307/335 physical lines, no replacement production
-  code. Original JUnit and log agree on 173 passes with zero failures/errors/skips;
-  all 34 manifest members match and three exact fixture roots remain absent. Retained-test
-  AST changes are only retired path contracts and the directory-absence regression.
-  One preformat capture differs in bytes but has complete AST equality; it is not a
-  final byte-equal postimage. Last full coverage is 78.30%, below unchanged 95%; the
-  Python matrix, hosted delivery, accepted landing and durable custody remain open.
+- [DI Effect two native documents and exact JSONL](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_two_native_docs_and_exact_JSONL_independent_acceptance)
+  independently qualifies signed b602fe369de0d36ab0fe6cf2c5127c2583f91ccf: two review-role
+  prose corrections and four original Prettier-ignore controls preserve four complete
+  one-line JSONL examples. Both signed file bodies/modes, all 13 foreign dirty-path
+  hashes/absence, deferred guide, index and protected refs are preserved. All 21 original
+  evidence members match. The initial formatter failure remains intact; later complete
+  final native prewrite/Prettier/Markdown results pass. Root does not rerun tests or mutate
+  the foreign lane. Earlier unused-family retirement retains its existing acceptance;
+  full 95% coverage, Python matrix, hosted/accepted landing, recovery and reviewed
+  retirement are still open. The deferred guide's native brew/pip admission remains blocked.
 - [LJSpeech isolated research qualification](capability-admission/openmontage-piper-primary-licence-20261102.json#/messaging/isolated_research_pilot_authorization)
   already records the separately human-authorized Hermes trial. Current full receipt
   and retained WAV match their accepted hashes/modes/owners (6,870 and 432,602 bytes).
@@ -125,32 +136,34 @@ loaded-code adoption and recovery remain separate.
    Preserve all 25 scenario/business/evidence, security, recovery and deferred-family duties.
 6. **MEMORY; action 5 — original owner:** complete all six Repair2, original browser/citations,
    whole-chain identity/budget and individual official replacement/recovery gates.
-7. **Stable supply; action 6 — original owners:** reuse accepted Node/npm payload,
-   original offline results and exact custody correction. Preserve the official bottle until
-   its existing consumer releases it; qualify remaining original cold/warm/global recovery
-   and genuinely changed OMX/Agent consumers without another matching reinstall or test replay.
-   Reuse accepted OpenEvolve, Vim and Playwright work; retain the context-mode exception.
+7. **Stable supply; action 6 — original owners:** qualify OMX 0.21.46 in the current
+   original Desktop consumer and retained-state recovery at a safe native boundary.
+   Preserve old 0.21.45, predecessor custody and the required Node bottle until their
+   existing consumers release them. Reuse accepted Node/OpenEvolve/Vim/Playwright and
+   OMX source/runtime/standalone discovery; do not replay tests or reinstall.
+   Complete remaining cold/warm/global recovery and loaded context-mode adoption.
 8. **Housekeeping; action 7 — each changed owner:** preserve complete custody, verify signed
    remote bytes/modes and retire exact released residue. No catch-all sweep.
 
 ### Complete predecessor and retrospective
 
 The complete predecessor checkpoint and all eight action contracts remain at signed
-`62d29f4d86286a04ec5d93a5ea836818a198d952`: `provenance/agents-installed-2026-09-30.md#current-checkpoint`
-(complete UTF-8 SHA256 `bde78ed5777e85572ae49b998d81a5c850b02790729bd2e7223899a6b94be051`) and
-`provenance/agents-installed-2026-09-30.json#/next_actions`. Action 6's complete scalar
-UTF-8 SHA256 is `4a7332f3549c3cba941cbc48990e60320238edf07273bd1fd88994016d6e798e`. Complete previous acceptance, failures,
-all outcome commitments and recovery remain reconstructible through those original references.
-Markdown outside this checkpoint and seven other actions retain their exact source.
+c5a7ac91658028f6b7a4d0ab5da766235b8c22d3: provenance/agents-installed-2026-09-30.md#current-checkpoint
+(complete UTF-8 SHA256 d266400a652908c0ba966af02b877b1b4528671ee58aa6f398d8b3c76aa5beae) and
+provenance/agents-installed-2026-09-30.json#/next_actions. Complete scalar UTF-8 SHA256:
+action 4 d5d62c704091e88db0958bd07597fb9c95ea71a01da7f7a7ad8c27929980d69c;
+action 6 853606192d0512b6dc72d1f35385c563d0015b09166dc6f9694e5ecaabfef93b.
+All previous acceptance, failures, outcome commitments and recovery remain reconstructible.
+Markdown outside this checkpoint and the other six actions retain exact source.
 
-The safe-boundary retrospective at approximately 08:00 UTC qualifies changed current
-Node/npm custody, original offline results and exact required-bottle restoration. The
-previous caller/formatter acceptance remains separate. The next work is genuinely changed
-OMX/Agent native delivery and unresolved original recovery at their existing writers;
-Manager view restoration remains dependent on an effective permitted route. One authorized
-facts sync is delivered, not an enforced lock or proof of future Agent behavior. Preserve
-failed originals, use original fix/check on changed owned inputs, and avoid unchanged tests.
-The next review is after about 60 minutes of further active work or before closeout.
+This batch's safe-boundary review qualifies changed OMX native delivery/custody and
+two signed native-document corrections through their original owners. No tests, inference,
+installations or foreign-lane work are repeated by Root. Two caller assertions assumed
+pre-upgrade versions and universal lock paths; only the observed, original-resolver-bound
+jose transition is accepted, not an unproved all-lock-path claim. Remaining work is actual
+current-consumer use/recovery and materially changed source admission. Manager Dashboard
+restoration still requires an effective permitted route; no unchanged GUI retries.
+Next review: after about 60 minutes of further active work or before closeout.
 
 ## Facts
 

@@ -15591,5 +15591,103 @@
       "new_or_changed_regressions": false,
       "unchanged_heavy_tests_replayed": false
     }
+  },
+  "native_20261102_OMX02146_independent_native_payload_archive_and_exact_closeout": {
+    "observed_at_utc": "2026-11-02T08:29:46.422213+00:00",
+    "scope": "Independent original OMX0.21.46 payload, native public execution receipts, complete source/recovery custody and exact selected cleanup. Standalone CLI discovery is not current Desktop/hook or retained-state acceptance.",
+    "complete_predecessor": {
+      "commit": "c5a7ac91658028f6b7a4d0ab5da766235b8c22d3",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/6",
+      "action_UTF8_SHA256": "853606192d0512b6dc72d1f35385c563d0015b09166dc6f9694e5ecaabfef93b"
+    },
+    "source": {
+      "owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+      "root": "/opt/homebrew/lib/node_modules/oh-my-codex",
+      "official_dist": "https://registry.npmjs.org/oh-my-codex/-/oh-my-codex-0.21.46.tgz",
+      "dist_SHA256": "8e870d63618607e5491adcfaf760758d78cf7a523c490096eceae9f54b8c9226",
+      "full_registry_SHA1_SHA512_equal": true,
+      "publisher_files": 3852,
+      "bytes": 43535431,
+      "complete_installed_bytes_modes_equal": true,
+      "plugin_source_files_equal": 30,
+      "plugin_cache": "/Users/yheng/.codex/plugins/cache/oh-my-codex-local/oh-my-codex/0.21.46",
+      "cache_objects": 61,
+      "native_generated_extras": [
+        ".omx-complete",
+        ".omx-managed",
+        "hooks/omx-command.json"
+      ],
+      "prior63_cache_metadata_and30_public_file_hashes_equal": true,
+      "private_pin_intent_values_read": false
+    },
+    "original_execution": {
+      "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Native-OMX02146-official-20261102/originals.tar.gz",
+      "members": [
+        "native-npm-rebuild-reviewed-lifecycle.json",
+        "original-OMX-version.json",
+        "original-Codex-OMX-plugin-current.json",
+        "original-native-cache-validation.json",
+        "native-installed-plugin-cache-publication.json",
+        "native-runtime-schema.json"
+      ],
+      "all_complete_original_outputs_read": true,
+      "native_rebuild_exit": 0,
+      "package_and_runtime_inspection_exit": 0,
+      "native_plugin_publication_exit": 0,
+      "standalone_Codex_discovery": "Original CLI installed/enabled0.21.46; not running Desktop",
+      "full_setup": false,
+      "Root_tests_inference_reinstall_restart": false,
+      "configuration_and_disabled_MCP_preservation": "Original-writer-qualified; Root does not read or hash private configuration."
+    },
+    "runtime": {
+      "path": "/Users/yheng/.cache/oh-my-codex/native/0.21.46/darwin-arm64/omx-runtime/omx-runtime",
+      "bytes": 1229216,
+      "mode": "0755",
+      "uid": 501,
+      "gid": 20,
+      "SHA256": "d35ebf1d2d5e6d4c35d0e55379e1647fceba1d726f67dffe88966595a9823683",
+      "complete_current_bytes_and_sidecar_equal": true
+    },
+    "public_preservation": {
+      "other_global_root_manifests": 10,
+      "complete_bytes_modes_owners_equal": true,
+      "prior_dependency_snapshot_comparison": "All113 actual identities compared:112 unchanged; sole jose6.2.14->6.2.15 agrees with the original resolver's official URL/integrity.",
+      "advisories": "Original npm133/Cargo18 exact queries report no matches, not exhaustive binary safety."
+    },
+    "custody": {
+      "manifest": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Native-OMX02146-official-20261102/archive-custody.json",
+      "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Native-OMX02146-official-20261102/originals.tar.gz",
+      "SHA256": "e509bbbd931057000fcf80a41f59c3feaf18052e5236de98c2366a64fce6297b",
+      "bytes": 9553892,
+      "complete_originals": 44,
+      "AppleDouble": 44,
+      "all_bytes_modes_uid_gid_equal": true,
+      "predecessor_archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Native-OMX02146-official-20261102/predecessor-native-installation.tar.gz",
+      "predecessor_SHA256": "0288321538c04781ebab6362cf4ae0149de87a103332c603ad620d709a5cbb27",
+      "predecessor_complete_originals": 8531,
+      "predecessor_AppleDouble": 8532,
+      "predecessor_all_bytes_modes_owners_links_equal": true,
+      "consumer": "Original OMX retained-state/native-consumer source and recovery acceptance",
+      "exit_condition": "Retain unique predecessor, source and failed receipts until original consumer qualifies retained state and releases them.",
+      "review_date": "2026-11-03"
+    },
+    "exact_housekeeping": {
+      "all44_loose_original_paths_absent": true,
+      "stage_and_npm_cache_absent": true,
+      "physical_disk_reclamation_measured": false,
+      "broader_lock_and_fixture_absence": "Original writer qualification; Root independently claims only exact selected roots/member absence."
+    },
+    "caller_failures": {
+      "archived_original": "native-rebuild-help-caller-path-failure.json retains missing unshipped npm documentation path; not an upstream defect.",
+      "Root": "First validation incorrectly treated pre-upgrade113 versions as post-upgrade; sole jose transition is resolved by original lock. A subsequent all-dependency lock-key assertion also failed; no all113 lock-path equivalence is claimed. Both failures remain in native conversation evidence; no package repair or test replay."
+    },
+    "limits": [
+      "Current Desktop warm Skill/plugin/hook use, old045 cache-consumer release and full original retained-state/cold/global recovery remain open.",
+      "Installation, runtime hydration, standalone CLI discovery and source parity do not prove actual model advantage or effective natural triggering.",
+      "All other seven outcomes and earlier source/security/entitlement/callback/guest/context-mode obligations remain unchanged."
+    ],
+    "next_action": "Existing original native consumer qualifies current-session safe-boundary use and retained-state recovery without protected-session restart, then releases only exact old cache/recovery. Continue genuinely changed native supply through its single writer; no identical reinstall.",
+    "whole_goal_complete": false
   }
 }
