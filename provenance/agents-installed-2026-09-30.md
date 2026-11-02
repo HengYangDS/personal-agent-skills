@@ -8,46 +8,46 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-`/next_actions/0` through `/next_actions/7` preserves the complete owner/action/acceptance boundaries.
-Preserve full publisher sources, IDs, explicit/manual/disabled choices and protected native state.
+next_actions/0 through next_actions/7 keeps the existing owner/action/acceptance boundaries.
+Preserve complete publisher sources, IDs, explicit/manual/disabled choices and protected state.
 
 ### Facts and evidence
 
-- [Original plan entrypoint prerequisite](skill-stack-doctor/hermes-import-official-ancestry-20261103.json#native_20261103_original_plan_dispatch_isolated_namespace_refusal)
-  now records actual native PM metadata and complete refused controls. The fresh test namespace
-  has no selected test interpreter/dependency generation; the real installation retains its
-  committed runtime. The original launcher refuses before handler/task acceptance. This does
-  not establish a broken production installation or authorize `hermes pm repair`.
-- All five imported publisher entries, IDs and Hermes choices remain. No removed historical
-  source is pinned and the selected OpenAI PDF is not overwritten by a different publisher.
-- Ten complete public originals and ten native AppleDouble members remain in one 3,412-byte
-  restrictive archive. Ten duplicate captures, one generated public default SOUL and twelve
-  empty owned directories are absent. Native source, library and foreign state are preserved.
-- Earlier context-mode three-platform CI and supplier/consumer results remain at their
-  signed original receipts; they were not replayed or expanded into full runtime acceptance.
+- [Two frozen public capture references](agents-installed-2026-09-30.json#native_20261103_two_frozen_public_capture_references)
+  replace only October25's retained-runtime report and Hermes/RepoWise public custody collection.
+  All four complete originals pass full decoded length, SHA256 and JSON parsing; the entire
+  predecessor reconstructs exactly. Acceptance, failures, recovery and ownership are unchanged.
+  This reduces the working JSON, not Git history, producer evidence or unfinished capability work.
+- Feishu's current original Homebrew metadata confirms installed/latest stable **8.4.7**.
+  Its previously accepted full-source/signature/App-only restore and upgrade custody remain
+  at native-stable-supply-20261006.json's existing Feishu receipt. No upgrade, scan, launch,
+  foreground or private-store read is repeated; embedded dependency uncertainty remains.
+- The latest original owner snapshots still show RepoWise and specification work in progress.
+  RepoWise's sole writer is diagnosing an isolated copy; Root live-index reads remain held.
+  The specification owner continues its existing admitted lane. Neither report is Root acceptance.
 
 ### Unproved scope and next actions
 
-- **Action 0; existing Hermes source/runtime owner:** qualify native dependency/state scope,
-  original plan dispatch and useful task/read/withdraw/refuse/restore. The pending exact
-  handoff decision remains; no message was sent. Do not build a larger dev/test environment,
-  bypass the original runner or patch production merely to make this fixture pass.
-- **Actions 0–7; original owners:** complete official successors/update channels, useful
-  triggering, actual consumer transactions, MCP/85-page RepoWise freshness, ETHOS/OpenSpec
-  source/adopter proof, all six MEMORY Repair2, stable native recovery and exact closeout.
-  Live-index and deferred foreground boundaries remain unchanged.
+- **Action 0; original Hermes source/runtime owner:** qualify supported dependency/state scope,
+  original plan dispatch and useful task/read/withdraw/refuse/restore. The unchanged three
+  fresh-namespace refusals are not replayed or treated as production breakage.
+- **Actions 0–7; original owners:** finish official successors and updates, useful triggering,
+  actual consumer transactions, MCP/85-page RepoWise freshness, ETHOS/OpenSpec/adopter proof,
+  six MEMORY Repair2, stable native recovery and exact local/remote closeout.
+  Pending handoff, protected sessions and deferred foreground boundaries remain unchanged.
 
 ### Complete predecessor and retrospective
 
-Complete preceding checkpoint and action 0: signed `0b95532990e93a33264c5260f32c982af546a3fc`,
-`provenance/agents-installed-2026-09-30.md#current-checkpoint`, UTF-8 SHA256 `d11e009fd13618583db4307ef7d49497b29cba940f21d242d4cb137ba7d59d91`;
-`provenance/agents-installed-2026-09-30.json` `/next_actions/0`, raw UTF-8 SHA256 `d8713ac8c0ea9613e8de17c4e32c274d7c093fb9d0d229f17d1f451fc36a83fe`.
-Only action 0 and this checkpoint change; every other action, fact and earlier receipt remains.
+Complete preceding checkpoint and action 7: signed 64b7cfce0a6c842f9d72ea77e194b33d614ba1cf,
+provenance/agents-installed-2026-09-30.md#current-checkpoint, UTF-8 SHA256 8e379e830b1e4a678a93a99b03ff69380b9cff2ff02cfd82a7e64d962ae86171;
+provenance/agents-installed-2026-09-30.json /next_actions/7, raw UTF-8 SHA256 fbf11ca927bb4e08ddc762ebd4978a9c51753305cc4c6cec0e8264c3eaf1d2e3.
+Only two frozen custody collections, action 7 and this checkpoint change; every other existing
+value and all seven other actions reconstruct exactly from the fixed original.
 
-Active-work review at 2026-11-02 23:07:25 UTC distinguishes actual namespace refusal from
-production health. Stop these unchanged entries; the next prerequisite is a qualified native
-owner transaction, not more raw-interpreter controls or an automatic dependency install.
-Review after about 60 active minutes or before closeout; no whole-goal completion is claimed.
+Active-work review at 2026-11-02 23:25:00 UTC stops unchanged prerequisite/GUI retries and duplicate
+Feishu upgrades. Close this exact public compaction through original formatting, signed
+publication, full affected remote blob/mode readback and clean postflight; then advance only
+changed original-owner evidence. No new stage, archive, manager, service or whole-goal claim.
 
 ## Facts
 
