@@ -15,6 +15,15 @@ loaded-code adoption and recovery remain separate.
 
 ### Facts and evidence
 
+- [Claude complete-rule preflight boundary](official-source-updates-20261102.json#/original_Claude0284_public_rule_body_surface_20261102)
+  compares all 30 public Query controls in the byte-identical original App-owned SDK 0.3.284
+  with the complete official documentation. `readFile` directory scope is independent of
+  Read permissions; context and `InstructionsLoaded` expose metadata, not instruction bodies.
+  Runtime-only `getMemoryDialog` is not a declared public API and was not called. No new
+  native query, model task, hook, directory/permission change or accepted reader replay occurs.
+  The dependent model tasks remain held until a supported same-environment complete rule read
+  and negative controls qualify. Complete source custody is retained; seven redundant loose
+  files and one empty work root are absent. This is a clarified boundary, not task acceptance.
 - [Current local Skills reference](agents-installed-2026-09-30.json#/native_20261102_current_local_Skills_reference_and_exact_closeout)
   refreshes the existing searchable HTML and 61-page PDF from the original Manager 1.43.2.
   All 272 complete descriptions, IDs and 591 selected relationships match current native

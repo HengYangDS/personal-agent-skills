@@ -1265,5 +1265,111 @@
       "pointer": "/"
     },
     "whole_goal_complete": false
+  },
+  "original_Claude0284_public_rule_body_surface_20261102": {
+    "observed_at_utc": "2026-11-02T14:16:09Z",
+    "original_owner": "Orca App-owned Claude SDK0.3.284 with CLI2.1.316; no independent installation",
+    "official_npm_full_integrity_and_installed_SDK_equality": true,
+    "public_contract": {
+      "original_Query_methods_reviewed": 30,
+      "full_types_sha256": "048ae2e6c796cc2aa3c423afaad59a08972cb48c271ffcc9847d910ff65f61b2",
+      "type_spans": {
+        "Query": [
+          2833,
+          3230
+        ],
+        "getContextUsage": [
+          3012,
+          3024
+        ],
+        "readFile": [
+          3053,
+          3066
+        ],
+        "InstructionsLoadedHookInput": [
+          1056,
+          1064
+        ],
+        "context_memory_and_sections": [
+          3957,
+          3980
+        ],
+        "SDKControlReadFileResponse": [
+          4810,
+          4818
+        ]
+      },
+      "official_documentation": {
+        "source_url": "https://code.claude.com/docs/en/agent-sdk/typescript.md",
+        "resolved_url": "https://code.claude.com/docs/en/agent-sdk/typescript.md",
+        "http_status": 200,
+        "content_type": "text/markdown; charset=utf-8",
+        "bytes": 329466,
+        "sha256": "2f620629329704487979447ba40ec35a9c04f9226e610e822da7f7bbd0040f7b",
+        "observed_at_utc": "2026-11-02T14:14:23Z"
+      },
+      "official_doc_spans": {
+        "readFile": [
+          1077,
+          1099
+        ],
+        "InstructionsLoaded": [
+          2972,
+          2988
+        ],
+        "context_fields": [
+          964,
+          993
+        ]
+      }
+    },
+    "findings": [
+      "readFile returns full contents only within admitted working directories or limited native session-owned files; Read permissions do not enlarge that path boundary.",
+      "Original getContextUsage memoryFiles and systemPromptSections declare paths/types/names/token counts, not complete rule bodies.",
+      "InstructionsLoaded supplies path/type/load-reason metadata, not instruction bodies. No hook was registered.",
+      "getMemoryDialog exists in original runtime source but is absent from the complete public Query declaration; no internal control was called.",
+      "No admitted complete-rule-body surface was established for the exact current HOME/cwd/settings/rules. This bounded source finding is not an upstream defect or a current native query acceptance."
+    ],
+    "decision": "Keep dependent Claude model tasks held until an original supported same-environment surface qualifies all required rule bodies and negative controls. Do not widen directories, copy rules, change cwd/settings/session, call internal controls or substitute token summaries. Continue independent outcomes.",
+    "native_query_connections_and_model_prompts": 0,
+    "accepted13_file_transaction_not_replayed": true,
+    "not_an_upstream_defect_finding": true,
+    "unproved": [
+      "Configured complete rule-body reads, current warm-user session and useful natural Skill selection.",
+      "Any SDK/runtime beyond original0.3.284 and latest documentation snapshot; newer optional response fields are not attributed to installed version."
+    ],
+    "custody": {
+      "archive": "/Users/yheng/projects/personal-agent-skills/build/evidence/claude-native-rule-surface-20261102/originals.zip",
+      "bytes": 1714116,
+      "sha256": "0c79d95444d2fc9eae3a96cb9bcd534455098e5544da00b273730fb1a5243d53",
+      "members": 8,
+      "complete_original_metadata": "originals.zip#custody-manifest.json",
+      "consumer": "Root remaining full native Claude instruction preflight, source-contract and recovery acceptance",
+      "release_condition": "Retain complete original types/tarball/docs/contract/failures until a supported same-environment read or an accepted successor explicitly releases this source custody. Review date alone is not deletion authority.",
+      "review_date": "2026-11-03",
+      "housekeeping": {
+        "exact_loose_files_absent": 7,
+        "bytes_retired": 2338321,
+        "exact_empty_work_root_absent": true,
+        "lsof_no_holders": true,
+        "archive_and_custody_only": true,
+        "no_follow_inode_owner_mode_size_hash_qualification": true,
+        "no_foreign_or_consumer_changes": true,
+        "observed_at_utc": "2026-11-02T14:17:06Z"
+      }
+    },
+    "complete_prior_action": {
+      "commit": "65c8cc957d27e5766212d57f1dfc052a93353f50",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/0",
+      "UTF8SHA256": "509f80dc23a76bde3d318f5ac934c607561ccd9714f779fba3c39dfb50250ca4"
+    },
+    "complete_predecessor_receipt": {
+      "commit": "65c8cc957d27e5766212d57f1dfc052a93353f50",
+      "path": "provenance/official-source-updates-20261102.json",
+      "pointer": "/"
+    },
+    "whole_goal_complete": false,
+    "no_source_permission_model_credential_selection_or_session_write_by_this_batch": true
   }
 }
