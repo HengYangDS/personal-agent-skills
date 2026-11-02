@@ -450,5 +450,89 @@
       "mechanism": "Existing isHelpToken predicate runs before constructing DaemonClient; no-help start/status/stop/restart/migrate branches are unchanged. Full original regression asserts all lifecycle/helper construction/permission effects remain absent on help, while original controls remain passing.",
       "full_declared_CI_matrices_released_artifact_and_native_package_smokes_unproved": true
     }
+  },
+  "native_20261102_current_head_full_original_qualification": {
+    "observed_at_utc": "2026-11-02T15:10:12.043929+00:00",
+    "scope": "Exact current contribution head complete local native checks/tests, source preservation, upstream evidence and exact fixture closeout; not hosted matrix, merge/release/installation or retained-consumer recovery",
+    "candidate_head": "abc055ddf18c22fa4cf77308dd63b523c93c0bdd",
+    "predecessor_tested_head": "afd5e0bde2cdf59940d8b9a269520b91e0a480ce",
+    "material_change": "One subsequent contribution commit changes daemon-command.ts and daemon-cli-command.test.ts to preserve help-shaped logging values. Older-head2323 tests do not qualify this head. Existing shared logging-flag parsing is reused before help detection; ordinary lifecycle semantics remain unchanged.",
+    "complete_source_files_objects_modes_equal_before_after": 585,
+    "native_runtime": "Original pinned pnpm10.34.6 / Node26.13.0 / macOS arm64; unchanged frozen lock/overrides/publisher SDK patch; fixture-only native Git discovery; original unrestricted context and childumask022",
+    "native_results": {
+      "check_exit": 0,
+      "format_files": 561,
+      "lint_files": 481,
+      "lint_warnings_errors": [
+        0,
+        0
+      ],
+      "typecheck_exit": 0,
+      "test_exit": 0,
+      "test_files": 257,
+      "passed": 2338,
+      "failed": 0,
+      "skipped": 27,
+      "changed_file_tests_passed": 41,
+      "complete_operation_owner": "originals.zip#evidence/operations.json",
+      "operation_exits": [
+        0,
+        0,
+        0
+      ]
+    },
+    "official_PR": {
+      "URL": "https://github.com/openclaw/mcporter/pull/484",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "current_head_CI": {
+        "id": 41441478305,
+        "head": "abc055ddf18c22fa4cf77308dd63b523c93c0bdd",
+        "status": "completed",
+        "conclusion": "action_required",
+        "URL": "https://github.com/openclaw/mcporter/actions/runs/41441478305"
+      },
+      "current_head_workflow_run_count": 15,
+      "current_head_check_count": 10,
+      "dispatch_not_test_matrix": true,
+      "qualification_comment": "https://github.com/openclaw/mcporter/pull/484#issuecomment-6580461879",
+      "complete_remote_comment_body_equal": true,
+      "older_CI_run_41375558958_is_not_current_head": true,
+      "review_boundary": "Existing upstream bot and contributor built-CLI records are preserved, not independently replayed or edited. No new re-review request or maintainer approval is issued."
+    },
+    "preservation": "No installed-package update, shared-daemon lifecycle command, live model/credential/session change or vendor installation patch is issued. Tests use exact fixture HOME/XDG/daemon paths. Both unchanged moderate dependency advisories and complete predecessor failures remain recorded. Whole foreign/private-state and safe unknown-outcome recovery are not newly proved.",
+    "terminal": {
+      "original_native_lsof_exit": 1,
+      "stdout_empty": true,
+      "stderr_empty": true,
+      "owned_native_process_groups": [
+        5085,
+        9053,
+        11790
+      ],
+      "remaining_group_members": [],
+      "scope": "Exact fixture holder and exact owned process-group absence; not foreign-process or whole-daemon lifecycle audit"
+    },
+    "custody": {
+      "archive": "/Users/yheng/projects/personal-agent-skills/build/evidence/mcporter-pr484-current-head-20261102/originals.zip",
+      "bytes": 7695051,
+      "sha256": "808caea9cad83554cdc63592d4a8d7c7672b8e3e029f2756fcb54017d7b220b1",
+      "members": 24,
+      "outer_mode": "0600",
+      "complete_source_files": 585,
+      "retired_fixture_objects": 28938,
+      "retired_regular_bytes": 951538382,
+      "exact_fixture_absent": true,
+      "consumer": "Official MCPorter PR484/current stable package and retained-consumer recovery",
+      "release_condition": "Retain complete exact-head source, original pinned executor/checks/tests, native CI/comment evidence and cleanup metadata until official release and actual affected-consumer recovery release this custody; previous failed receipts remain separately retained",
+      "review_date": "2026-11-03",
+      "comment_URL": "https://github.com/openclaw/mcporter/pull/484#issuecomment-6580461879",
+      "complete_remote_comment_body_equal": true,
+      "failed_guard_and_corrected_preflight_preserved": "/Users/yheng/projects/personal-agent-skills/build/evidence/mcporter-pr484-current-head-20261102/failed-guard-and-correction.json"
+    },
+    "complete_predecessor": "2c9dee8d9e506917891e6bc1f3380eb590f2c087:provenance/mcporter-native-help-recurrence-20261102.json",
+    "next": "Maintainer authorizes current-head native CI41441478305, then reviews/merges/releases through its original owner. Qualify the released stable package and original retained-consumer recovery before installation changes. Do not replay the now-accepted unchanged checks or built-CLI journey.",
+    "whole_goal_complete": false
   }
 }
