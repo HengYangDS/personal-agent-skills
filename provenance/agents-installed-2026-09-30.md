@@ -76,14 +76,19 @@ loaded-code adoption and recovery remain separate.
   original local evaluation and checkpoint/version rollback are independently read,
   without repeated inference or tests. RSI advantage, normal Skill triggering and
   general recovery remain unproved.
-- [DDWG same-source GitHub peer and original projection](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DDWG_same_source_GitHub_push_and_original_projection_independent_acceptance)
-  adds fresh original GitHub confirmation: main/proposal push runs have eight successful
-  jobs and installed-verification steps at exact `0f845419`, supplementing the earlier six
-  GitLab jobs. Both peers declare the same full executor; three immutable source blobs
-  match. The complete original no-apply projection result passes without replay. All seven
-  archive file members are read, three full originals match bytes/modes/owners and the
-  released stage is absent. PR/MR/tag, artifact/coverage/toolchain, containment/capacity,
-  di-effect successor and whole-goal acceptance remain open at their existing owners.
+- [DDWG complete original GitHub artifacts](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DDWG_original_GitHub_eight_artifact_complete_native_gate_acceptance)
+  now qualify eight full producer reports and all 64 declared gates at exact `0f845419`.
+  All eight upstream ZIP digests and decoded JSON bodies match. Each report covers
+  11 configuration files, 14 registered documents, 26 link/lint/prose inputs, 28
+  source-format inputs, 24 product schemas and six OpenSpec specifications. Original
+  nested native tools pass on all four matrix labels for main/proposal push. The reports
+  explicitly classify this as optional host readiness: **not repository proof, with no
+  Attestation**. Product coverage, unexecuted events, containment/capacity and di-effect
+  successor remain open. Native ignore policy keeps 13 complete original/preimage members
+  in existing ignored evidence custody with a named current consumer and release condition.
+  Twenty loose files, 11 unused directories and the wrong-location derived bundle are
+  retired; only the complete original bundle remains. No force-add, ignore-rule change,
+  CI rerun, source/Runner/VM write, duplicated decoded-body capture or new controller occurs.
 - [MCPorter original full qualification](mcporter-native-help-recurrence-20261102.json#/full_original_native_qualification_20261102)
   passes the repository-pinned original `pnpm check` and 257-file test suite on macOS
   arm64/Node 26.13.0: 2,323 tests pass, zero fail, 27 skip, and all 26 changed regressions
