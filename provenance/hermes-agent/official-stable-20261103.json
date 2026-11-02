@@ -78,27 +78,82 @@
     }
   },
   "live_acceptance": {
-    "status": "pending signed source publication and native same-ID update",
-    "unchanged_source": {
-      "type": "git",
-      "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-      "subpath": "skills/hermes-agent",
-      "branch": null
-    },
-    "zero_deployments": true,
-    "zero_preset_memberships": true,
-    "baseline_IDs": 272,
-    "baseline_pairs": 591
+    "status": "accepted",
+    "same_live_id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+    "complete_source_library_file_equality": 24,
+    "all_file_modes": "0644",
+    "all272_rows_identical": true,
+    "all591_pairs_identical": true,
+    "zero_deployments_and_presets_unchanged": true,
+    "native_source_metadata_byte_identical": true,
+    "native_check": [
+      {
+        "skill_id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+        "name": "hermes-agent",
+        "source_type": "git",
+        "update_status": "update_available",
+        "last_check_error": null,
+        "skipped": false
+      }
+    ],
+    "native_update": [
+      {
+        "skill_id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+        "name": "hermes-agent",
+        "source_type": "git",
+        "refreshed": true,
+        "error": null
+      }
+    ],
+    "no_vendor_program_or_session_changes": true
   },
   "custody": {
-    "working_owner": "build/evidence/hermes226-skill-source-20261103",
-    "consumer": "Exact original source publication/native update/recovery and stage cleanup",
-    "release_condition": "Complete restrictive original archive, signed receipts/remote full-byte acceptance and exact no-follow cleanup"
+    "path": "build/artifacts/hermes226-skill-source-20261103/public-native-qualification.tar.gz",
+    "bytes": 2498543,
+    "sha256": "08e020e8d9400887a3338aa98047f5a2e7fac7aa2c302339362ddfba981626b3",
+    "mode": "0600",
+    "members": 188,
+    "every_public_original_full_byte_mode_owner_verified": true,
+    "excluded_native_state_roots": [
+      "fixture",
+      "fixture-source"
+    ],
+    "consumer": "Original source/consumer-recovery acceptance for the existing eight-outcome goal; reconstruct accepted v0.22.6 fixture and required failure evidence",
+    "exit_condition": "Original acceptance owner releases required proof/recovery after remaining consumer/recovery duties or complete successor custody, not merely because this source update succeeds",
+    "source_complete_history": "e36d9b81bb369f7079ef1074c1ea5f9884972312 and 0cbea3b65010df2bff63c34b88858a77b21fbe37",
+    "no_bulk_Git_capture": true
   },
   "limits": [
     "Fixture fs/readFile is not a running user-session, natural trigger or useful-model-task test.",
     "Hermes program/runtime and foreign native seeded sources remain unchanged.",
     "Publisher release provenance does not establish exclusive local authorship.",
     "No vendor changes, force, database writes, new controller or installation owner."
-  ]
+  ],
+  "source_publication": {
+    "head": "0cbea3b65010df2bff63c34b88858a77b21fbe37",
+    "github_signature_verified": true,
+    "entire_remote_leaf_tree_equal": 5468,
+    "push_terminal": 0,
+    "complete_file_bodies": 26
+  },
+  "library_publication": {
+    "head": "989fa98082e26664acdd7df0fa22bbeef5fa4a70",
+    "github_signature_verified": true,
+    "whole_remote_leaf_tree_equal": 3232,
+    "native_push_exit": 0,
+    "native_auto_backup_identity_preserved": true,
+    "no_Git_config_or_history_changes": true,
+    "complete_file_bodies": 25
+  },
+  "housekeeping": {
+    "at_utc": "2026-11-02T20:48:04.328628+00:00",
+    "exact_roots_absent": [
+      "/Users/yheng/projects/personal-agent-skills/build/evidence/hermes226-skill-source-20261103",
+      "/Users/yheng/.skills-manager/external/library-5cd9c1ffbd"
+    ],
+    "exact_objects_removed": 351,
+    "objects_already_removed_by_prior_authorized_step": 39,
+    "private_generated_state": "metadata-only exact retirement after native withdrawal/removal, current-batch birth/owner binding and no-holder checks",
+    "no_foreign_source_runtime_credentials_or_user_session_cleanup": true
+  }
 }

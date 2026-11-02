@@ -433,7 +433,7 @@
   "runtime_acceptance": {
     "native_complete_source_read_in_fixture": true,
     "exact_original_import_rollback_and_complete_restoration_in_fixture": true,
-    "live_native_update": false,
+    "live_native_update": true,
     "running_GUI": false,
     "natural_model_triggering": false,
     "useful_model_task": false,
@@ -495,9 +495,11 @@
       "subpath": "skills/autonomous-ai-agents/hermes-agent"
     },
     "skill_version": "3.3.0",
-    "live_update": "pending native same-ID operation after signed source publication",
+    "live_update": "Accepted same-ID original update; selected source revision 0cbea3b65010df2bff63c34b88858a77b21fbe37; original source metadata bytes and all272 catalog rows/all591 pairs unchanged.",
     "previous_complete_lineage": "e36d9b81bb369f7079ef1074c1ea5f9884972312:provenance/hermes-agent/lineage.json",
     "receipt": "provenance/hermes-agent/official-stable-20261103.json",
-    "supersedes": "Current distribution/maintenance/runtime fields only; complete previous source and lineage remain in signed Git history."
+    "supersedes": "Current distribution/maintenance/runtime fields only; complete previous source and lineage remain in signed Git history.",
+    "source_publication_HEAD": "0cbea3b65010df2bff63c34b88858a77b21fbe37",
+    "library_backup_HEAD": "989fa98082e26664acdd7df0fa22bbeef5fa4a70"
   }
 }

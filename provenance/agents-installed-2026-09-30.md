@@ -8,70 +8,69 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-`/next_actions/0` through `/next_actions/7` owns their complete actions and acceptance.
-Preserve full sources, IDs, explicit/manual/disabled choices, models, credentials,
+`/next_actions/0` through `/next_actions/7` owns complete current actions and acceptance.
+Keep full sources, IDs, explicit/manual/disabled choices, models, credentials,
 protected sessions, foreign work and required recovery. Do not replay accepted unchanged work.
 
 ### Facts and evidence
 
-- [One actual naturally selected Hermes task](skill-stack-doctor/hermes-natural-management-task-20261103.json)
-  independently qualifies the original oneshot management task: complete 13,814-byte
-  entry/reference reads and a source-faithful 190-word internal decision brief. The
-  prompt did not force a Skill name. Complete originals, closed failures and exact
-  session delete/export-refusal are retained; the released stage is absent. This is
-  useful task acceptance, not broad triggering, a warm-session transaction, RSI benefit,
-  staffing authority or known actual cost. Root did not read private stores.
-- [Three imported packages' official ancestry](skill-stack-doctor/hermes-import-official-ancestry-20261103.json)
-  verifies complete official historical trees and all six original blobs against native
-  Git and central content: `nano-pdf`, `ocr-and-documents` and `plan`. These are upstream
-  imports, not proved local originals. The first two were absorbed into official PDF;
-  plan became a native command. Successor task/consumer equivalence remains unproved;
-  no source, ID, selection, notice or configuration changed.
-- Previously accepted supply and reader work stays accepted in the complete predecessor:
-  Feishu 8.4.7, CC Switch 4.0.25, WeChat 4.2.0.16, ScreenshotQA/Pillow 13.0.0 and its
-  original Codex entry/reference withdrawal/restoration. Source/library publication,
-  preserved old Apps and stated scanner limits do not prove first-use, warm loading,
-  general recovery or vulnerability clearance. No installation or test is repeated.
-- RepoWise's original update still has a recorded deadline failure and unattributed late
-  derived writes. Its sole writer owns attribution/completion or native rollback; Root
-  live-index reads remain held. Complete public originals and both recovery snapshots
-  stay retained. Private-store preservation remains original-writer-qualified.
+- [Complete official Hermes Skill v3.3.0 / publisher v0.22.6](hermes-agent/official-stable-20261103.json)
+  is now installed under the same central ID. All 24 source/library files and modes match.
+  Original isolated upgrade, full Codex reads, withdrawal refusal, restoration and exact
+  23-file old rollback pass. Signed source and native-library backups have complete remote
+  byte/tree readback. All 272 catalog IDs/rows and 591 deployment pairs are unchanged;
+  the hub still has zero selections. This is not a Hermes runtime upgrade or warm-session task.
+- [Five imports' complete official ancestry](skill-stack-doctor/hermes-import-official-ancestry-20261103.json)
+  qualifies `nano-pdf`, `ocr-and-documents`, `plan`, `petdex` and `session-librarian`.
+  Original entries and preserved full notices match historical native Git and official sources.
+  Petdex was absorbed into the Hermes hub; session-librarian was removed. They are not
+  proved local originals. Source control of native plan prompts passes, not actual handler,
+  model or warm-consumer acceptance. The selected OpenAI PDF is not Hermes's successor.
+- Complete public originals and caller failures are retained in one restrictive 188-member
+  archive; every byte/mode/owner was verified. The exact loose stage and generated native
+  fixture namespace are absent. No bulk evidence was added to Git; no foreign state was removed.
+- The preceding accepted natural Hermes management task, Feishu 8.4.7 and other supply/reader
+  work remain accepted in their recorded scopes. No useful task, installation or scanner is replayed.
+- RepoWise attribution/completion or native rollback still belongs to its sole writer;
+  Root live-index reads stay held. Preserve full public failures and both recovery snapshots.
 
 ### Unproved scope and next actions
 
-1. **Sources; action 0 — Root/Fleet:** qualify official PDF/native plan successors and
-   remaining import ancestry, then admitted same-ID complete-source/update transitions.
+1. **Sources; action 0 — Root/Fleet:** qualify official PDF/native plan and retained-import
+   successors before admitted same-ID source or consumer transitions; preserve complete notices.
 2. **Useful work; action 1 — original consumers:** finish remaining original-conversation
-   source-faithful tasks and natural selection; do not replay this accepted oneshot task.
+   source-faithful tasks and natural selection without replaying accepted oneshot work.
 3. **Consumer lifecycle; action 2 — original owners:** finish full-body/GUI reads,
    warm withdrawal/refusal/restoration and recovery through materially supported quiet routes.
 4. **MCP; action 3 — original owners:** attribute RepoWise writes and release the precise
-   held boundary only after bounded native completion/rollback; all inherited MCP duties remain.
+   held boundary after bounded native completion/rollback; all inherited MCP duties remain.
 5. **ETHOS/OpenSpec/adopters; action 4 — original writers:** finish full proof, unchanged
    95% coverage, Python matrix, Attestation, hosted delivery, landing and authorized retirement.
 6. **MEMORY; action 5 — original owner:** finish all six Repair2, unknown-outcome
    correlation, browser/citations, whole-chain identity/budget and native recovery duties.
 7. **Stable supply; action 6 — original owners:** finish permitted first-use, warm adoption
    and native recovery without repeating accepted installs, source checks or scanners.
-8. **Housekeeping; action 7 — each owner:** preserve complete originals/failures/recovery,
-   verify signed remote bytes and retire only exact released disposable resources.
+8. **Housekeeping; action 7 — each owner:** preserve unique originals/failures/recovery,
+   verify signed remote bytes and remove only exact released disposable objects.
 
 ### Complete predecessor and retrospective
 
-Complete predecessor: signed `3e403821a29317942759a1bf8242944d2f03eca7`,
+Complete predecessor: signed `e36d9b81bb369f7079ef1074c1ea5f9884972312`,
 `provenance/agents-installed-2026-09-30.md#current-checkpoint`, UTF-8 SHA256
-`93829ed3b854097c9c2337ce79107d45599581cd2932a3169a840b9c2f4a3630`.
-Its complete JSON actions 0 and 1 remain at their original `/next_actions/0` and
-`/next_actions/1` pointers; raw UTF-8 SHA256 respectively
-`ecc2784feb09e953f9be4add704650ebff770ba0c668e4171ba1f62316e0ea3c` and
-`26cb3734915996fd72384b2187b772a6fbb326df8cdd7595a15176b77c5a702c`.
-Only these two actions and this checkpoint change; the other six actions, JSON fields
-and Markdown outside the checkpoint preserve their exact values/bytes.
+`dd0ddeafcb915f6c9ede4b825c32067f40129b0a1c59c381a32740b2a62f7980`.
+The complete preceding JSON action 0 remains at `/next_actions/0`, raw UTF-8 SHA256
+`5087e69246e166653ab68c0ad8127e29b2ac47d9a60c94d88d6bd9d61a1ee246`. Only action 0 and this checkpoint change;
+all seven other actions, other JSON values and Markdown outside the checkpoint are preserved.
 
-This batch adds actual useful-task acceptance and complete primary-source ancestry,
-not another inventory or installer. Remaining work follows exact consumer/successor
-owners rather than retrying closed tasks or unsupported routes. Next review is after
-about 60 minutes of active work, before closeout, or when relevant evidence changes.
+The active-work review at 20:43 UTC records substantive source/update/recovery progress,
+not another inventory. Caller scope assumptions were corrected without weakening native
+removal guards: omitted existing notices and an automatic backup already committed the
+source changes. Exact cleanup also preserves directory identity and emptiness rather than
+an unchanged child-dependent size. All failures and completed effects remain with the
+original evidence owner; no retry of an unchanged failed input or vendor modification follows.
+Next: original-consumer/successor qualification, not bulk installs, new controllers,
+unsupported input retries or foreground takeover. Review after about 60 active minutes,
+before closeout or a material evidence change.
 
 ## Facts
 

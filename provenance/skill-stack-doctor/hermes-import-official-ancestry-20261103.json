@@ -1,7 +1,7 @@
 {
-  "recorded_at_utc": "2026-11-02T20:03:14.484525+00:00",
+  "recorded_at_utc": "2026-11-02T20:48:04.328628+00:00",
   "owner": "Root source qualification; native Hermes source owner and original Manager retain runtime/bindings",
-  "finding": "Three imported central packages match complete historical NousResearch/hermes-agent publisher subpaths, not proved local originals or functioning upstream update channels",
+  "finding": "Five imported central packages match complete historical NousResearch/hermes-agent publisher subpaths; import state is not local authorship or a functioning upstream update channel.",
   "official_repository": "https://github.com/NousResearch/hermes-agent",
   "complete_primary_readback": "Original gh API, closed stdin, GH_PROMPT_DISABLED=1, 25-second per-call deadlines; complete untruncated official trees and decoded blobs equal native historical Git objects and every central source file",
   "packages": [
@@ -67,6 +67,50 @@
           "sha256": "7513da40fbbbf899bc94ffdf05921a8187866745e67e2d81a55790b70daca72c"
         }
       ]
+    },
+    {
+      "name": "petdex",
+      "revision": "d4b61650186d5eaf4eea2d5e44d976e405cb458a",
+      "subpath": "skills/productivity/petdex",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "git_mode": "100644",
+          "git_blob": "416e0c6c2ca7900c8867d04bacad12291decd26f",
+          "bytes": 3534,
+          "sha256": "ca52cda72a9c49d60c4a3c2dbfa6c64c87e62562857b598599cc496b30116fd1"
+        }
+      ],
+      "complete_primary_native_historical_central_originals_equal": true,
+      "preserved_complete_root_notice": {
+        "path": "LICENSE",
+        "git_blob": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "mode": "0644"
+      }
+    },
+    {
+      "name": "session-librarian",
+      "revision": "4fcbe2d59c6b6daca8d64d67a7f71bb10dd89fa9",
+      "subpath": "skills/productivity/session-librarian",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "git_mode": "100644",
+          "git_blob": "4e605e0e732d97e21c5c4d81b684e34e9cbcb0dc",
+          "bytes": 4827,
+          "sha256": "9da2d0ba82b771ae83560965ffaa910db01e76bba8c1d914133a0d8c6957f2ba"
+        }
+      ],
+      "complete_primary_native_historical_central_originals_equal": true,
+      "preserved_complete_root_notice": {
+        "path": "LICENSE",
+        "git_blob": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "mode": "0644"
+      }
     }
   ],
   "official_successor_metadata": [
@@ -81,14 +125,65 @@
       "github_signature_verified": false,
       "observed_change": "Standalone plan removed after native /plan and agent/plan_prompt.py introduction",
       "acceptance": "Publisher change metadata, not proof of the exact supported consumer entrypoint"
+    },
+    {
+      "revision": "e3d524b482d7111811a884b69a25d3b1f2e87831",
+      "github_signature_verified": false,
+      "observed_change": "Standalone petdex absorbed into autonomous-ai-agents/hermes-agent/references/petdex.md",
+      "acceptance": "Complete official rename metadata, not current consumer/task equivalence"
     }
   ],
-  "preservation": "No package, source binding, ID, selection, config or license changed; current central originals and complete native historical Git objects retained",
+  "preservation": "All five package IDs/import sources/complete original bodies/root notices and explicit Hermes selections remain unchanged; all272 live catalog rows and591 pairs are preserved.",
   "unproved": [
-    "Latest successor task/consumer equivalence and update channel",
-    "Complete session-librarian original comparison",
-    "petdex ancestry/current location"
+    "Latest successor task/consumer equivalence and update channels for all five preserved imports",
+    "Exact native /plan handler and warm consumer task/withdrawal acceptance; source prompt control is not dispatch",
+    "Current official session-librarian replacement, rather than inferring one from deletion"
   ],
   "next_action": "Qualify official PDF and native plan successors at existing consumer owners before any same-ID source/selection transition; do not pin obsolete subpaths, infer absence or delete explicitly retained central packages",
-  "whole_goal_complete": false
+  "whole_goal_complete": false,
+  "complete_previous_receipt": "e36d9b81bb369f7079ef1074c1ea5f9884972312:provenance/skill-stack-doctor/hermes-import-official-ancestry-20261103.json",
+  "native_plan_source_control": {
+    "source": "/Users/yheng/.hermes/hermes-agent/agent/plan_prompt.py",
+    "source_bytes": 3268,
+    "source_sha256": "81a4ce937a78eb5b766c6ecdc414a7d0570e8875845b46f1a63b5fe70ec1b45b",
+    "original_interpreter": "python-3.14.9+20261021-darwin-arm64",
+    "flags": [
+      "-I",
+      "-B"
+    ],
+    "outputs": [
+      {
+        "label": "explicit",
+        "task": "  Document the existing module ownership; do not implement changes.  ",
+        "bytes": 2244,
+        "sha256": "ebd4b788c48401d0d5999dce26f1884ba6c37e7cf733ce6dea956866a8847d58"
+      },
+      {
+        "label": "implicit",
+        "task": "   ",
+        "bytes": 2390,
+        "sha256": "1b77631d29eebf30f4d41ff8fb911126c49f92c4692d2362bb0d17f6ecd3006c"
+      }
+    ],
+    "capture_reason": "Preserve complete outputs of preceding source-control check, not another model trial",
+    "limits": "No handler dispatch, model, user session, config or actual plan write; not warm consumer acceptance"
+  },
+  "not_same_PDF_publisher": "Current Manager pdf ID cada786b-f74d-4764-abeb-1039e8466121 is selected OpenAI source in Claude/Hermes. Hermes consolidated productivity/pdf is a different publisher package; do not overwrite the selected OpenAI package.",
+  "custody": {
+    "path": "build/artifacts/hermes226-skill-source-20261103/public-native-qualification.tar.gz",
+    "bytes": 2498543,
+    "sha256": "08e020e8d9400887a3338aa98047f5a2e7fac7aa2c302339362ddfba981626b3",
+    "mode": "0600",
+    "members": 188,
+    "every_public_original_full_byte_mode_owner_verified": true,
+    "excluded_native_state_roots": [
+      "fixture",
+      "fixture-source"
+    ],
+    "consumer": "Original source/consumer-recovery acceptance for the existing eight-outcome goal; reconstruct accepted v0.22.6 fixture and required failure evidence",
+    "exit_condition": "Original acceptance owner releases required proof/recovery after remaining consumer/recovery duties or complete successor custody, not merely because this source update succeeds",
+    "source_complete_history": "e36d9b81bb369f7079ef1074c1ea5f9884972312 and 0cbea3b65010df2bff63c34b88858a77b21fbe37",
+    "no_bulk_Git_capture": true
+  },
+  "caller_correction": "The two-original capture first refused a caller assertion that omitted two existing full LICENSE notices. Original entries and both unchanged publisher-root notices now match; no package, source or selection was changed."
 }
