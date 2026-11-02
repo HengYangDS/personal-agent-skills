@@ -54,7 +54,7 @@ loaded-code adoption and recovery remain separate.
   Root does not repeat download, inference or playback. Subjective voice quality,
   Chinese fitness, alignment, worldwide rights and production promotion remain unproved;
   the current voice and production configuration stay unchanged.
-- [Original Playwright default 1247 cold recovery](native-stable-supply-20261006.json#/native_20261102_Playwright_default 1247_original_cold_recovery_and_exact_closeout)
+- [Original Playwright default 1247 cold recovery](native-stable-supply-20261006.json#/native_20261102_Playwright_default1247_original_cold_recovery_and_exact_closeout)
   now qualifies the missing original default browser, not the earlier explicit 1248 trial.
   CLI native task/close/refusal/clean reopen and MCP eight first-task/four restored calls
   pass; the exact closed stdio sessions refuse with native `Connection closed`.
@@ -66,6 +66,17 @@ loaded-code adoption and recovery remain separate.
   failures and native link-mode differences remain qualified, not upstream defects.
   Host stable versions remain 0.1.23/0.0.84; global rollback, warm user connections,
   comprehensive browser safety and Python 3.12 SDK execution remain unproved.
+
+- [Vim original stable delivery and exact closeout](native-stable-supply-20261006.json#/native_20261102_Vim1276_original_source_selection_and_exact_closeout)
+  qualifies actual 9.2.1276 and its exact original native formula test/UTF-8 edit.
+  Original `brew update --force` corrects default source/info/link selection to 1276;
+  no vendor, database or cache patch is used. All 243 installed directory modes match.
+  Complete old keg, official bottle and 95 public source/result/failure archive members
+  retain restrictive custody. The old keg, four native test roots/16 objects and
+  2,936 staged objects/47,564,254 logical regular bytes are absent. This is not measured
+  physical disk recovery. The premature authorized cutover caller failure is retained:
+  the full upgrade-before user-config preimage was not captured, and post-cutover acceptance cannot
+  reconstruct it. Native global rollback, warm-user/IDE acceptance and full safety stay open.
 
 ### Unproved scope and next actions
 
@@ -89,31 +100,33 @@ loaded-code adoption and recovery remain separate.
    Preserve all 25 scenario/business/evidence, security, recovery and deferred-family duties.
 6. **MEMORY; action 5 — original owner:** complete all six Repair2, original browser/citations,
    whole-chain identity/budget and individual official replacement/recovery gates.
-7. **Stable supply; action 6 — original owners:** reuse accepted default 1247 cold recovery;
-   qualify required native predecessor/global rollback
-   and remaining original warm/guest/callback/runtime/service/entitlement/recovery duties.
-   No accepted-test replay, nightly promotion or overwrite of the context-mode exception.
+7. **Stable supply; action 6 — original owners:** reuse accepted Vim 1276 source/test/cleanup
+   and default 1247 cold recovery; qualify required native global rollback and remaining
+   warm/guest/callback/runtime/service/entitlement/recovery duties. Do not replay accepted
+   tests or relabel post-cutover proof. Preserve the context-mode exception.
 8. **Housekeeping; action 7 — each changed owner:** preserve complete custody, verify signed
    remote bytes/modes and retire exact released residue. No catch-all sweep.
 
 ### Complete predecessor and retrospective
 
-The complete predecessor checkpoint and action6 remain at signed `2e0b5485a61afee6e20abea660a859eb68bbbb08`:
-`provenance/agents-installed-2026-09-30.md#current-checkpoint` and
-`provenance/agents-installed-2026-09-30.json#/next_actions/6` (complete scalar
-UTF-8 SHA256 `48a162a8a61cad10916ac4da7135fb859bedad9b902e8aef76c20addd030e34b`). All prior acceptance,
+The complete predecessor checkpoint and action 6 remain at signed `c445faabad216b69076ec22808555310d852c0b0`:
+`provenance/agents-installed-2026-09-30.md#current-checkpoint` (complete checkpoint UTF-8
+SHA256 `2f6730f514049f9b385096316bc463bb8b9721408ef478a9627c0e3525b69193`) and
+`provenance/agents-installed-2026-09-30.json#/next_actions/6` (complete scalar UTF-8
+SHA256 `8f4e19c7f24a6248e4b3134a7e3f6fc2972377128212f17306b90f8961443ba8`). All prior acceptance,
 failures, full outcome commitments and recovery remain reconstructible there.
-Seven other JSON actions, all prior receipt values and Markdown outside this
+Seven other JSON actions, prior receipt bytes/values and Markdown outside this
 checkpoint remain unchanged.
 
-This batch closes the genuinely missing default 1247 cold task/recovery entrance,
-with complete source custody and exact cleanup. It does not replace warm-consumer
-acceptance or narrow the eight-outcome goal. The existing RepoWise writer continues
-its official persistence repair; no new result or full-suite pass is inferred.
-Current native SDK 2 schemas must be read before reusing SDK 1 recipes; preserve
-caller failures and resume only unfinished stages rather than replay accepted work.
-Directory size changes with children and is not file-content identity; full file/link
-bytes, modes, ownership, inodes and native empty-directory gates remain enforced.
+This batch closes Vim's genuinely stale native source entrance and exact local cleanup,
+not the eight-outcome goal. The premature cutover and cleanup-caller failures remain in
+complete custody. Subsequent effects use separately checked native operations; a failed
+assertion must not fall through to a mutation. Native stat fields and derived extraction
+parents need exact mappings; a directory's timestamp/size changes after its own child
+removal, so gate remaining membership and use original inode/mode/owner plus `rmdir`.
+Do not invent a controller, weaken source integrity or replay unchanged accepted tests.
+The safe-boundary execution retrospective was performed at approximately 06:36 UTC;
+next review is after about 60 minutes of further active work or before closeout.
 
 ## Facts
 
