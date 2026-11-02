@@ -34,6 +34,16 @@ sessions/models, credentials, foreign work and required recovery.
   exact 85-page/current-source/prose/graph/history/vector and issue 5216 blame parity stay open.
   Five complete public originals and both qualification caller failures are preserved in custody;
   all five redundant loose files are absent. No vendor, store, service or user-session write occurs.
+- [RepoWise 0.60.1 original central-MCP qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261103_Root_RepoWise061_central_original_tool_and_current_publisher_modes_independent_acceptance)
+  independently accepts the fixed official wheel and complete original four-tool CLI results.
+  The context, health and path values match; overview differs only in two telemetry fields.
+  The original publisher reader had not checked file modes/types. Both actual 0.60.1 pooled
+  containers now pass all 2,469 type/mode/size checks through their original UV Python, without
+  repeating publisher body hashes. The initial wrong-interpreter failure is retained and corrected
+  only at the caller. All 23 complete public originals are retained; exact loose files are absent.
+  The original Root bridge still lacks warm 0.60.1 acceptance: health explicitly refuses no replay;
+  a distinct README call returns only a preview. Official MCP reload is documented, but its exact
+  original-App calling plane and selective effects are unqualified and no reload is invoked.
 - [Manager pixel-input failure and current-view closeout](skill-stack-doctor/manager-hindsight-native-rendered-20261102.json#/native_20261102_original_Cua_pixel_input_failure_and_current_view_closeout)
   records the separately advertised background pixel-search form's explicit focus failure;
   the observed search remains empty and no detail is opened. The current Claude Code 62
@@ -66,9 +76,10 @@ sessions/models, credentials, foreign work and required recovery.
 3. **Consumer lifecycle; action 2 — original owners:** use the qualified quiet AX route
    where it meets the remaining task; qualify genuinely required input/body and warm
    withdrawal/refusal/restoration/recovery without repeating failed setters or old views.
-4. **MCP; action 3 — original owners:** finish original MCP/container and retained Hermes
-   0.60.1 cutover, issue 5216 and exact 85-page/current-source/prose/graph/history/vector recovery.
-   Reuse accepted UV installation and isolated rollback; do not reinstall or rerun them.
+4. **MCP; action 3 — original owners:** finish the exact original warm-client 0.60.1 reconnect,
+   retained-consumer withdrawal/refusal/restoration, issue 5216 and exact 85-page/current-source/
+   prose/graph/Git-health/history/vector recovery. Reuse accepted UV, central-CLI and source/mode
+   qualification and isolated rollback; do not reinstall or rerun them.
    MCPorter CI authorization, release and retained-consumer recovery remain required.
    Keep every complete result, consent, GUI, provider/model and context-mode adoption duty.
 5. **ETHOS/OpenSpec/adopters; action 4 — original writers:** finish full proof, unchanged
@@ -84,19 +95,20 @@ sessions/models, credentials, foreign work and required recovery.
 ### Complete predecessor and retrospective
 
 The complete preceding checkpoint and all eight contracts remain at signed
-66a192ddc1f89f9b7a704793134f555ed22cc54d: `provenance/agents-installed-2026-09-30.md#current-checkpoint`
-(selected checkpoint UTF-8 SHA256 `cc6a64ea486023b02e99170e4556a5aed300e49d10e66ce013bf23d7f962ab23`) and
-`provenance/agents-installed-2026-09-30.json#/next_actions`. Only action 5 changes;
+2f987df153c0b6b30571cc4c894fdeadf4b1748b: `provenance/agents-installed-2026-09-30.md#current-checkpoint`
+(selected checkpoint UTF-8 SHA256 `6554f7ac0380254f860fa5b3aa16a6218cff80c860783e11067b6e394a56c4ce`) and
+`provenance/agents-installed-2026-09-30.json#/next_actions`. Only action 3 changes;
 all other actions and Markdown outside this checkpoint retain exact bytes. No requirement,
 accepted result, caller failure or unique recovery is deleted by this forward update.
 
-This batch consumes the retained successful original MCP responses instead of repeating them.
-Complete source bodies, metadata and directed references now close the exact current-reader gap;
-private-store preservation and persisted edge properties remain with the canonical writer.
-The first generation refusal and a read-only caller filename error are retained, not concealed.
-Fresh Homebrew metadata confirms the already accepted Feishu installation; it is not reinstalled.
-Two reads and publication do not close MEMORY or the eight-outcome goal. No new manager,
-controller, scheduler, credential, model, foreground or protected lifecycle effect occurs.
+The initial original-bridge refusal is preserved rather than retried. A different call succeeds
+but returns only a README preview, so neither full reading nor warm 0.60.1 is claimed.
+This batch instead closes a real omitted acceptance field: current publisher type/mode/size in
+both existing 0.60.1 containers. The original native interpreter, complete public four-tool values
+and source-wheel hashes are qualified without replaying body hashes or private-store recovery.
+Caller filename and interpreter defects are retained and corrected without vendor changes.
+The next useful write remains with the index owner; the original client needs a scoped supported
+reconnect, not a repeated shared restart. All eight outcomes remain required.
 Next review: after about 60 minutes of further active work or before closeout.
 
 ## Facts
