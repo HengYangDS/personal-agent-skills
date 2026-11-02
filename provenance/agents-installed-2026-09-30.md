@@ -14,6 +14,15 @@ protected sessions, foreign work and required recovery. Do not replay accepted u
 
 ### Facts and evidence
 
+- [Hermes runtime stable gap and original service plan](native-stable-supply-20261006.json#native_20261103_Hermes_runtime_stable_gap_and_original_service_plan)
+  separates the accepted official v0.22.6 Skill from the actual runtime. The official tag
+  dereferences to `f0d9488`; native runtime and live default Gateway PID 5141 remain at
+  `01f2a05`. The original updater's read-only plan identifies this one manual service.
+  A channel-only `update --check` output does not prove latest-version installation.
+- The original runtime has detached source and an untracked foreign `semantica.log`.
+  No update, stash, restart, private read, new model session or service was performed.
+  One exact authorization request is pending for the existing Hermes writer to own the
+  native cutover and recovery, with Root independent acceptance and no competing writes.
 - [Current Manager metadata and complete native catalog reconciliation](agents-installed-2026-09-30.json#native_20261103_Manager1432_current_catalog_and_recovery_metadata_reconciliation)
   corrects stale version, library and observation fields. Homebrew, the actual App bundle
   and published resolver stamp report 1.43.2. The complete native catalog retains 272 IDs,
@@ -46,6 +55,10 @@ protected sessions, foreign work and required recovery. Do not replay accepted u
 
 ### Unproved scope and next actions
 
+- **Action 6; existing Hermes runtime owner:** after exact handoff authorization, preserve
+  foreign/in-flight state and qualify the original stable source/dependency update, one-service
+  cutover, complete recovery and native-client use. Keep model, credentials, policies and
+  all existing supplier duties. Do not confuse this runtime update with the completed Skill update.
 - **Action 2; original consumer owners:** full body/use/trigger/withdrawal/refusal/restoration
   and warm/crash recovery remain required. Native detection is not Agent executable,
   authentication or actual-session proof. Body work resumes only after a materially changed
@@ -58,19 +71,20 @@ protected sessions, foreign work and required recovery. Do not replay accepted u
 
 ### Complete predecessor and retrospective
 
-Complete predecessor: signed `ffea6f0d488b6594b50420535b7bcff2e282f808`,
-`provenance/agents-installed-2026-09-30.md#current-checkpoint`, UTF-8 SHA256 `6f707c575dceb06acfb336f2f5854b3b44bda2e1beb3d1009a600795904ddbb8`.
-Complete preceding action 3 and every inherited duty stay at that signed JSON `/next_actions/3`;
-the new alignment receipt retains its exact digest. This batch changes only action 3;
-seven other actions, current facts, recovery rows and remaining historical values are unchanged.
+Complete predecessor: signed `597ccab6c0b7352d306cb98739e74d580d75bd1a`,
+`provenance/agents-installed-2026-09-30.md#current-checkpoint`, UTF-8 SHA256 `044f03a96cb80afac13a16a9e81aecb4d666559b77f09073b694f0aa9c5ac29f`.
+Complete preceding action 6 and inherited duties stay at that signed JSON `/next_actions/6`;
+the new alignment receipt retains its exact digest. This batch changes only action 6;
+seven other actions, current facts, recovery rows and other historical values are unchanged.
 
-The current review advances a changed original-native result, not another installation or index run.
-Complete source confirms why a missing snapshot can write and why this retained-snapshot result
-cannot release the old warm MCP boundary. A Root TarFile lifetime error was corrected only for
-its unexecuted suffix; the writer's missing failed stderr remains an explicit custody limit.
-No live private read, controller, vendor edit, protected-session restart or foreground takeover
-follows. Continue changed original-consumer evidence; review after about 60 active minutes
-or before closeout. Every outcome remains open.
+The current review changed the strategy at a real ownership boundary: native `/plan` needs
+an active model turn; there is no Dashboard/Serve process, but there is a separately live Gateway.
+Native update preview and exact official tag/source comparisons found the runtime-version gap
+without treating a Skill, banner or channel string as whole-client currency. Already-current
+Manager/Archify/Humanizer/HTML packages were not upgraded again. The single handoff request
+avoids concurrent runtime writes; no source surgery, service/controller, foreign-log cleanup,
+protected-session restart or foreground takeover follows. Continue changed original-owner
+evidence; review after about 60 active minutes or before closeout. Every outcome remains open.
 
 ## Facts
 

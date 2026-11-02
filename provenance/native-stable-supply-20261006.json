@@ -178,7 +178,12 @@
       "native_Syft_Grype": "Both original commands exit0 at120-second caller deadlines; complete unmodified SBOM and214-match output retained with database built2026-11-02T06:26:52Z.",
       "identified_packages": "Eight App-bundle shells and one ffmpeg binary classifier; not a complete embedded dependency tree.",
       "matches": 214,
-      "severity_counts": { "Critical": 14, "High": 120, "Medium": 79, "Low": 1 },
+      "severity_counts": {
+        "Critical": 14,
+        "High": 120,
+        "Medium": 79,
+        "Low": 1
+      },
       "exact_binding": "All214 IDs bind to ffmpeg1.0.0 from six publisher libraries. Static native strings say FFmpeg version1.0.0-44ce669cfc; otool reports libavcodec61.3.100,libavformat61.1.100,libavutil59.8.100 and related ABI versions.",
       "primary_commit_lookup": "Exact official FFmpeg/FFmpeg lookup for44ce669cfc returnsHTTP422/no commit found; no retry, login, source clone or vendor edit.",
       "decision": "Neither214 exploitable vulnerabilities nor false-positive clearance is proved. Original-source patch state and unrecognized embedded dependencies remain unknown. The human explicitly accepted these exact214 matches,14 Critical and incomplete embedded coverage, then authorized official stable8.4.7; risk remains recorded, not cleared."
@@ -370,8 +375,30 @@
       "complete_predecessor_sha256": "687292f40e7d97b8fa6bd06c7a93aaca9261aea3ca67dfe5e47abb3679b7366d"
     },
     "complete_bottles": [
-      {"formula": "playwright-cli", "version": "0.1.22", "bytes": 4154489, "sha256": "1065ed948f4b420fe5c962f968483bcad98c0e1b65d4073b935a3a05c79418d6", "members": 252, "mode": "0600", "UID": 501, "GID": 20, "official_tap_commit": "7463c543a2bea1d4f48e3cd1ccdf4f11bba22dd9", "official_tap_path": "Formula/p/playwright-cli.rb"},
-      {"formula": "playwright-mcp", "version": "0.0.83", "bytes": 4150211, "sha256": "b53afe54f07847c11344e2e5408a5e30fbc9e3eb82624b0734faa226bf242efa", "members": 240, "mode": "0600", "UID": 501, "GID": 20, "official_tap_commit": "84e25ea443b530364b9a2d50012e4593b44ca858", "official_tap_path": "Formula/p/playwright-mcp.rb"}
+      {
+        "formula": "playwright-cli",
+        "version": "0.1.22",
+        "bytes": 4154489,
+        "sha256": "1065ed948f4b420fe5c962f968483bcad98c0e1b65d4073b935a3a05c79418d6",
+        "members": 252,
+        "mode": "0600",
+        "UID": 501,
+        "GID": 20,
+        "official_tap_commit": "7463c543a2bea1d4f48e3cd1ccdf4f11bba22dd9",
+        "official_tap_path": "Formula/p/playwright-cli.rb"
+      },
+      {
+        "formula": "playwright-mcp",
+        "version": "0.0.83",
+        "bytes": 4150211,
+        "sha256": "b53afe54f07847c11344e2e5408a5e30fbc9e3eb82624b0734faa226bf242efa",
+        "members": 240,
+        "mode": "0600",
+        "UID": 501,
+        "GID": 20,
+        "official_tap_commit": "84e25ea443b530364b9a2d50012e4593b44ca858",
+        "official_tap_path": "Formula/p/playwright-mcp.rb"
+      }
     ],
     "independent_comparison": "All492 native member names, types, modes, UID/GID, literal links and complete regular-file bytes equal the complete archived manifest. Both complete official tap formulas were read back through native GitHub API at their original commits and equal archived source bytes and bottle digests; embedded recipes and native publisher package versions agree.",
     "current_native_installation": "Original brew list --versions still reports playwright-cli0.1.23 and playwright-mcp0.0.84; no downgrade, reinstall, second tap or runtime mutation.",
@@ -531,7 +558,13 @@
       "receipt_sha256": "a64c3943ba8de892d92d53413c9e22e3e6f71508170fd1e554424195ce00f63a",
       "native_operation": "hermes_cli.config_backups.backup_config via installation-bound runtime_command",
       "exact_private_binding": "/Users/yheng/.hermes/backups/config/config.yaml.workstation-preimage.20261102-014253",
-      "current_source_and_preimage_metadata": { "bytes": 21554, "mode": "0600", "uid": 501, "gid": 20, "mtime_ns": 1793546165464743237 },
+      "current_source_and_preimage_metadata": {
+        "bytes": 21554,
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20,
+        "mtime_ns": 1793546165464743237
+      },
       "Root_independent_acceptance": "Complete public receipt hash and both exact current regular-file metadata match; no private body or private hash read/export.",
       "native_writer_acceptance": "Full live preimage equals source bytes/metadata; file and directory fsynced, all seven existing backups preserved, exactly one new entry, zero moves/prunes and live config unchanged.",
       "scope": "Actual bound live configuration preimage is now native-writer-qualified, not merely the earlier public fixture. No live restore, private-history/crash recovery or linked-directory deployment recovery is proved.",
@@ -557,9 +590,21 @@
       "native_commands_exit_zero_without_deadline": true,
       "native_ZIP_members": 10,
       "full_ZIP_and_restored_files_equal": [
-        { "path": "config.yaml", "bytes": 381, "mode": "0600" },
-        { "path": "SOUL.md", "bytes": 82, "mode": "0600" },
-        { "path": "knowledge.md", "bytes": 96, "mode": "0600" }
+        {
+          "path": "config.yaml",
+          "bytes": 381,
+          "mode": "0600"
+        },
+        {
+          "path": "SOUL.md",
+          "bytes": 82,
+          "mode": "0600"
+        },
+        {
+          "path": "knowledge.md",
+          "bytes": 96,
+          "mode": "0600"
+        }
       ],
       "complete_pre_post_bytes_modes_UID_GID_equal": true,
       "inode_and_mtime": "Restoration legitimately replaces these; no unchanged-inode claim.",
@@ -16274,6 +16319,71 @@
     ],
     "next_action": "Sole original RepoWise/MCP writer qualifies a supported selective connection refresh, complete current source/CJK body and full-index completion or native recovery. Root original-index/warm-MCP read hold remains; do not replay unchanged cold full runs, manufacture a seed, patch vendor code or restart shared/protected sessions.",
     "review_date": "2026-11-04 or materially changed original source/consumer evidence",
+    "whole_goal_complete": false
+  },
+  "native_20261103_Hermes_runtime_stable_gap_and_original_service_plan": {
+    "observed_at_utc": "2026-11-02T21:59:45.961516+00:00",
+    "scope": "Exact native runtime/source/channel/liveness gap and supported update preview; no update, install, stash, restart, model call, new session/service or foreign-root write.",
+    "source_preimage": {
+      "commit": "597ccab6c0b7352d306cb98739e74d580d75bd1a",
+      "path": "provenance/native-stable-supply-20261006.json",
+      "full_sha256": "20d9cd52caf95cf96aad7ef45ea0f194840bbe4e41d80eb100577bed54d391f3"
+    },
+    "official_release": {
+      "repository": "NousResearch/hermes-agent",
+      "tag": "v0.22.6",
+      "published_at": "2026-11-02T17:18:36Z",
+      "draft": false,
+      "prerelease": false,
+      "tag_object": "49138a605822a48a0cc4824a7723f09276786861",
+      "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+      "full_primary_tag_and_release_metadata": "Original Root native gh API tool journal, closed stdin, GH_PROMPT_DISABLED=1,25-second caller deadlines.",
+      "annotated_tag_signature": {
+        "verified": false,
+        "reason": "unsigned",
+        "boundary": "Exact primary tag identity and commit are observed; no tag-signature or whole-runtime/dependency security qualification is inferred."
+      }
+    },
+    "current_runtime": {
+      "root": "/Users/yheng/.hermes/hermes-agent",
+      "HEAD": "01f2a05a4eddcaf11ff8db4002fb312646b093a3",
+      "branch": "detached",
+      "origin": "https://github.com/NousResearch/hermes-agent.git",
+      "native_version_banner": "v0.22.5+3.g01f2a05; Python3.14.9; stable channel",
+      "native_dirty_state": "?? semantica.log",
+      "dirty_boundary": "Foreign/unknown untracked log; not hashed, copied, stashed or cleanup-authorized. Current source/runtime owner retains it."
+    },
+    "native_plan": {
+      "command": "/Users/yheng/.local/bin/hermes update --plan",
+      "exit": 0,
+      "complete_public_output": "Update plan:\n  Install: git (v0.22.5 @ 01f2a05a)\n  Profiles: default\n  Running services to restart (1):\n    • gateway [default] pid 5141 — manual @ 01f2a05a\n      restart: hermes gateway restart\n",
+      "exact_process_live": {
+        "pid": 5141,
+        "ppid": 1,
+        "started_local": "Sun Nov 1 21:39:50 2026",
+        "executable": "/Users/yheng/.hermes/tools/python-3.14.9+20261021-darwin-arm64/bin/python3",
+        "scope": "Fresh native ps metadata confirms liveness, not pending-turn absence or message/result safety."
+      },
+      "native_check": {
+        "command": "hermes update --check",
+        "exit": 0,
+        "complete_output": "→ Update channel: stable\n",
+        "qualification": "No current/update-available verdict printed; exit0 and channel metadata are not an installed-latest proof."
+      },
+      "supported_native_options": "Original help documents --check/--plan, stable transient or per-install channel, native backup/stash/config migration and fleet restart. No force/no-backup/yes flags applied."
+    },
+    "skill_runtime_distinction": "The separately accepted same-ID hermes-agent Skill contains officialv0.22.6/Skill3.3.0 at f0d9488 (provenance/hermes-agent/official-stable-20261103.json); that complete package does not upgrade the active runtime01f2a05 or gateway5141.",
+    "plan_successor_boundary": {
+      "source": "Original complete agent/plan_prompt.py plus actual CLI and JSON-RPC handlers in cli_commands_mixin.py/methods_tools.py; read-only native source inspection on01f2a05.",
+      "behavior": "CLI queues build_plan_prompt into the active turn; native command.dispatch plan returns type=send for frontend normal model execution. Prompt construction alone is not a saved plan or actual consumer task.",
+      "actual_GUI_reader": "hermes dashboard --status reports no Dashboard/Serve processes, not no Gateway. Do not start another service or infer useful/warm plan acceptance."
+    },
+    "unchanged_existing_supply": "Current native manage-skills binding and official release are bothv1.43.2. Archifyv3.2.0, Humanizerv3.1.0 and answer-me-with-htmlv0.5.10 still match their selected official latest non-prerelease tags. No duplicate upgrade, new source or data rewrite follows. This does not certify all272 packages or loaded consumers.",
+    "next_action": "Human messaging authorization is requested once for the existing Hermes Agent writer. After authorization, deliver the exact runtime gap and native plan; that sole owner must preserve foreign/in-flight state, native Python/config/model/credentials/choices and complete source/dependency/service recovery before original stable update/cutover. Root independently accepts changed originals and actual current service/version/use; no concurrent root update.",
+    "owner": "Existing Hermes runtime/native update owner; Root handoff and independent acceptance",
+    "review_date": "2026-11-04 or explicit handoff decision/changed native owner evidence",
+    "original_journal_custody": "Complete native help/check/plan/process/source/version/API outputs remain in this existing Root thread journal. No new bulk capture or runtime is created.",
+    "all_other_user_and_foreign_state_preserved": true,
     "whole_goal_complete": false
   }
 }
