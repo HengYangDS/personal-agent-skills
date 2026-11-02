@@ -8,108 +8,69 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-`/next_actions/0` through `/next_actions/7` owns their complete actions, dependencies and
-acceptance. Reuse accepted work; preserve complete sources, IDs, explicit choices, native
-sessions/models, credentials, foreign work and required recovery.
+`/next_actions/0` through `/next_actions/7` retains their complete owner, action, dependency
+and acceptance. Preserve full sources, IDs, explicit choices, native sessions/models,
+credentials, foreign work and required recovery. Accepted work is not a repeated next action.
 
 ### Facts and evidence
 
-- [Current-head MCPorter qualification](mcporter-native-help-recurrence-20261102.json#/native_20261102_current_head_full_original_qualification)
-  closes a genuine changed-source gap: head `abc055ddf18c22fa4cf77308dd63b523c93c0bdd`
-  differs from the earlier tested head in two files. Original pinned `pnpm check` and the
-  257-file test suite now pass: 2,338 tests pass, zero fail, 27 skip; all 41 changed-file
-  tests pass. All 585 complete source objects and modes are unchanged by verification.
-  The full new-head report has exact upstream comment readback. Current CI run 41441478305
-  is `action_required`; successful dispatch is not matrix, merge, release or installed
-  recovery acceptance. Complete original custody retains the caller's pre-cleanup guard
-  failure and its exact admitted metadata correction. The 28,938-object fixture is absent.
-- [RepoWise 0.60.1 original-UV installation acceptance](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261103_Root_RepoWise061_UV_full_publisher_and_original_command_independent_acceptance)
-  closes the actual native installation gap: all 2,469 publisher files agree in bytes and modes,
-  all 135 resolved versions preserve the predecessor except RepoWise, and native Python 3.12.16,
-  three entrypoint links, persisted requirement and the original version command agree.
-  File identity, size and mtime remain stable across full reads and native commands.
-  Ten complete public writer records and all 116 safe archive headers/full digest are verified.
-  Canonical private-state preservation and isolated UV rollback remain writer-qualified, not repeated.
-  The original MCP/container and retained Hermes cutover remain with the sole service writer;
-  exact 85-page/current-source/prose/graph/history/vector and issue 5216 blame parity stay open.
-  Five complete public originals and both qualification caller failures are preserved in custody;
-  all five redundant loose files are absent. No vendor, store, service or user-session write occurs.
-- [RepoWise 0.60.1 original central-MCP qualification](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261103_Root_RepoWise061_central_original_tool_and_current_publisher_modes_independent_acceptance)
-  independently accepts the fixed official wheel and complete original four-tool CLI results.
-  The context, health and path values match; overview differs only in two telemetry fields.
-  The original publisher reader had not checked file modes/types. Both actual 0.60.1 pooled
-  containers now pass all 2,469 type/mode/size checks through their original UV Python, without
-  repeating publisher body hashes. The initial wrong-interpreter failure is retained and corrected
-  only at the caller. All 23 complete public originals are retained; exact loose files are absent.
-  The original Root bridge still lacks warm 0.60.1 acceptance: health explicitly refuses no replay;
-  a distinct README call returns only a preview. Official MCP reload is documented, but its exact
-  original-App calling plane and selective effects are unqualified and no reload is invoked.
-- [Manager pixel-input failure and current-view closeout](skill-stack-doctor/manager-hindsight-native-rendered-20261102.json#/native_20261102_original_Cua_pixel_input_failure_and_current_view_closeout)
-  records the separately advertised background pixel-search form's explicit focus failure;
-  the observed search remains empty and no detail is opened. The current Claude Code 62
-  view, empty search, tags, preset and grid/sidebar are independently restored and inspected.
-  Foreground remains Claude, PID 74976; current Space 580, Manager Space 702 and main-window
-  bounds are preserved. The named Cua run is closed without stopping the shared daemon.
-  All 42 complete captures are preserved in restrictive custody; exact loose files are absent.
-  Neither this failed input nor successful navigation proves new full-character GUI,
-  useful-task or warm consumer acceptance. Do not repeat unchanged failed input routes.
-- [Two current Semantica source editions and incoming references](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261103_Semantica_current_two_source_complete_Root_MCP_and_incoming_references_acceptance)
-  close the exact original Root-reader gap: Home is 2,171 bytes and the CLI source is 907 bytes;
-  both complete bodies, all 11 metadata fields and current source bytes agree. Each incoming
-  one-hop reference runs from the parent/index to its child, and the complete 2,338-byte returned
-  parent source agrees with disk. Historical source roles/dates and unspecified authorship stay
-  qualified. The initial no-replay generation refusal is preserved; four separate later reads
-  succeed without a Root restart, registration or write. General lifecycle and the independent
-  unknown-outcome connection are not proved. All three complete public originals remain in
-  restrictive custody; the three created loose files, totaling 41,730 bytes, are absent.
-- Original Homebrew freshly reports Feishu `8.4.7,3721df38`, installed and not outdated.
-  The accepted [native supply receipt](native-stable-supply-20261006.json) retains source,
-  recovery and the human-accepted scanner limitations. No reinstall, launch, account
-  read or scan replay occurs in this continuation.
+- [Semble 0.7.1 independent native qualification](native-stable-supply-20261006.json#/native_20261103_Semble071_independent_original_source_CLI_and_retained_result_acceptance)
+  closes a changed-source gap through the existing original UV owner. All 51 publisher
+  files match full official bytes, types, modes, owners and wheel modes. All 52 native
+  metadata versions agree; only Semble changes from 0.7.0 to 0.7.1. Fresh original CLI and
+  official stable metadata agree. This is **one query with three result rows**, not three
+  queries: all complete values agree across isolated candidate, downgrade, restoration
+  and live rounds, and all three current source ranges agree at the retained source HEAD.
+  The original 53 exact PyPI advisory pairs have zero matches, not exhaustive security.
+  Complete originals and the independent PASS record have exact custody bindings.
+  No new search, installation, shared restart, integration installer or model inference occurs.
+- The complete accepted RepoWise UV and central-MCP source/mode/CLI qualification,
+  two Semantica bodies/incoming references, MCPorter changed-head tests/upstream report,
+  Manager failed-input/current-view closeout and Feishu native supply remain in the signed
+  [predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/2d39ee695648b88b6e058e827e8540bb65783091/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+  and their exact receipts. They are not rerun or promoted into broader acceptance.
 
 ### Unproved scope and next actions
 
-1. **Sources; action 0 — Root/Fleet:** finish changed official/import sources through their
-   native same-ID source/binding/recovery owners; preserve notices and selections.
-2. **Useful work; action 1 — original consumers:** finish source-faithful tasks and effective
-   permitted selection in original conversations; closed budgets remain closed.
-3. **Consumer lifecycle; action 2 — original owners:** use the qualified quiet AX route
-   where it meets the remaining task; qualify genuinely required input/body and warm
-   withdrawal/refusal/restoration/recovery without repeating failed setters or old views.
-4. **MCP; action 3 — original owners:** finish the exact original warm-client 0.60.1 reconnect,
-   retained-consumer withdrawal/refusal/restoration, issue 5216 and exact 85-page/current-source/
-   prose/graph/Git-health/history/vector recovery. Reuse accepted UV, central-CLI and source/mode
-   qualification and isolated rollback; do not reinstall or rerun them.
-   MCPorter CI authorization, release and retained-consumer recovery remain required.
-   Keep every complete result, consent, GUI, provider/model and context-mode adoption duty.
+1. **Sources; action 0 — Root/Fleet:** complete changed official/import sources through
+   native same-ID source, binding and recovery owners; preserve notices and selections.
+2. **Useful work; action 1 — original consumers:** complete source-faithful tasks and
+   effective permitted selection in original conversations; closed budgets remain closed.
+3. **Consumer lifecycle; action 2 — original owners:** complete required GUI/full-body
+   reading and warm withdrawal/refusal/restoration/recovery through genuinely supported
+   quiet routes; do not repeat unchanged failed inputs or restart protected sessions.
+4. **MCP; action 3 — original owners:** finish the original warm RepoWise 0.60.1 client,
+   retained-consumer lifecycle, issue 5216 and exact 85-page/current-source/prose/graph/
+   Git-health/history/vector recovery. Reuse accepted source/CLI/mode/isolated rollback.
+   MCPorter CI authorization, release and retained recovery remain required; keep every
+   complete result, consent, GUI, provider/model and context-mode adoption obligation.
 5. **ETHOS/OpenSpec/adopters; action 4 — original writers:** finish full proof, unchanged
    95% coverage, Python matrix, Attestation, hosted delivery, landing and authorized retirement.
-6. **MEMORY; action 5 — original owner:** reuse the two accepted current-source bodies and
-   incoming references; close all six Repair2, original unknown-outcome correlation, browser/citations,
-   whole-chain identity/budget, source-version and native replacement/recovery gates.
-7. **Stable supply; action 6 — original owners:** finish loaded-consumer, cold/warm/global
-   and retained-state recovery. Accepted supply is not another installation request.
-8. **Housekeeping; action 7 — each owner:** retain required complete originals, failures
-   and rollback; verify signed remote bytes/modes and exact released-residue absence.
+6. **MEMORY; action 5 — original owner:** close all six Repair2, unknown-outcome correlation,
+   browser/citations, whole-chain identity/budget, source-version and native recovery gates.
+7. **Stable supply; action 6 — original owners:** qualify actual long-lived Semble 0.7.1
+   MCP adoption and withdrawal/refusal/restoration/crash recovery. Preserve all inherited
+   Feishu, Doubao, WeChat, OMX, context-mode, plugin, service, secret, session and cold/warm/
+   global recovery obligations. Accepted installed source and CLI are not warm adoption.
+8. **Housekeeping; action 7 — each owner:** retain complete required originals, failures
+   and rollback; verify signed full remote bytes/modes and exact released-residue absence.
 
 ### Complete predecessor and retrospective
 
-The complete preceding checkpoint and all eight contracts remain at signed
-2f987df153c0b6b30571cc4c894fdeadf4b1748b: `provenance/agents-installed-2026-09-30.md#current-checkpoint`
-(selected checkpoint UTF-8 SHA256 `6554f7ac0380254f860fa5b3aa16a6218cff80c860783e11067b6e394a56c4ce`) and
-`provenance/agents-installed-2026-09-30.json#/next_actions`. Only action 3 changes;
-all other actions and Markdown outside this checkpoint retain exact bytes. No requirement,
-accepted result, caller failure or unique recovery is deleted by this forward update.
+The complete preceding checkpoint is preserved at signed 2d39ee695648b88b6e058e827e8540bb65783091:
+`provenance/agents-installed-2026-09-30.md#current-checkpoint`, checkpoint UTF-8 SHA256
+`e4994a497f7c3f9db967a8aa1ca39186b99e59c7e0ea11a25e948d392c05dea4`. The complete preceding action 6 is at that commit's
+`provenance/agents-installed-2026-09-30.json#/next_actions/6`, action UTF-8 SHA256
+`e398eb33a1a3e3c48e67c76a1982db42836353716f6c1c21ea9a196249dfc0ea`. Only action 6 and this checkpoint change; all other
+actions/fields and Markdown outside this checkpoint preserve their exact values/bytes.
+The supply receipt is appended without round-tripping or reformatting prior entries.
 
-The initial original-bridge refusal is preserved rather than retried. A different call succeeds
-but returns only a README preview, so neither full reading nor warm 0.60.1 is claimed.
-This batch instead closes a real omitted acceptance field: current publisher type/mode/size in
-both existing 0.60.1 containers. The original native interpreter, complete public four-tool values
-and source-wheel hashes are qualified without replaying body hashes or private-store recovery.
-Caller filename and interpreter defects are retained and corrected without vendor changes.
-The next useful write remains with the index owner; the original client needs a scoped supported
-reconnect, not a repeated shared restart. All eight outcomes remain required.
-Next review: after about 60 minutes of further active work or before closeout.
+Early inspection produced unnecessarily broad structured output; subsequent reads select
+the exact required fields before output. No unchanged GUI or acceptance trial is repeated.
+This batch publishes the genuine independent Semble qualification instead of restating it.
+Original long-lived MCP adoption, private-state preservation beyond the writer's evidence,
+extended-attribute restoration and full recovery remain unproved. All eight outcomes remain
+required. Next review: after about 60 minutes of active work or before closeout.
 
 ## Facts
 
