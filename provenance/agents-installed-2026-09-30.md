@@ -31,6 +31,13 @@ protected sessions, foreign work and required recovery. Do not replay accepted u
   acceptance. Their full-source/readback/cleanup evidence remains valid in its declared
   boundaries; actual App use, warm loaded-code adoption and full recovery remain unproved.
 
+- [Two changed native Apps and ScreenshotQA distribution](native-stable-supply-20261006.json#/native_20261103_Two_approved_App_and_ScreenshotQA_current_distribution_closeout)
+  closes current supply publication: CC Switch **4.0.25**, WeChat **4.2.0.16** and
+  ScreenshotQA's Python 3.12 lock with Pillow **13.0.0**. Complete App parity and
+  exact released-cache cleanup retain their original acceptance. All nine Skill files
+  match the central copy; Codex/Hermes choices remain unchanged. No tests are replayed.
+  First-use, warm consumer transactions and native/private-state recovery remain open.
+
 ### Unproved scope and next actions
 
 1. **Sources; action 0 — Root/Fleet:** finish changed complete official/import source,
