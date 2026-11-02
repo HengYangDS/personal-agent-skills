@@ -340,5 +340,81 @@
     ],
     "next_action": "Existing native source/runtime owner qualifies latest stable upgrade under its sole-writer/authorization boundary; preserve the pending exact handoff decision. Use verified official PDF's native existing-Python route for actual source-faithful PDF/scan/reader transactions, then remaining OCR/editing tasks. Keep selected OpenAI PDF and all five imports until a supported role-matched transition is qualified; do not overwrite another publisher, install a duplicate or patch official names.",
     "whole_goal_complete": false
+  },
+  "native_20261103_official_PDF_scanned_page_render_and_Root_visual_handoff": {
+    "observed_at_utc": "2026-11-02T23:53:14.461015+00:00",
+    "scope": "Original public one-page scan rendered through the published OCR reference and fully transcribed by Root; not the exact Hermes vision_analyze consumer",
+    "publisher": "NousResearch/hermes-agent",
+    "stable_version": "v0.22.6",
+    "source_revision": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+    "reference": {
+      "archive": "build/evidence/hermes-pdf-successor-20261103/native-originals.tar.gz",
+      "archive_sha256": "a3efef8e1315ae9cf1f5c8be17b8e1e13705f0b2d3f8fa4c1bbf025c87a51f93",
+      "member": "stage/primary/references/ocr-extraction.md",
+      "bytes": 8739,
+      "sha256": "070921cb4de98207f9bb05e9b29851ee9c080b6d88c556105fe7592bb221d222"
+    },
+    "native_command": {
+      "executable": "/opt/homebrew/bin/pdftoppm",
+      "version": "26.10.0",
+      "arguments": [
+        "-jpeg",
+        "-r",
+        "150",
+        "-f",
+        "1",
+        "-l",
+        "1",
+        "input.pdf",
+        "page"
+      ],
+      "deadline_seconds": 30,
+      "kill_grace_seconds": 5,
+      "exit": 0,
+      "stderr_empty": true
+    },
+    "acceptance": {
+      "source_spec_member": "stage/digital-spec.json",
+      "source_spec_bytes": 668,
+      "source_spec_sha256": "8d3f8a9052b8fcb47b4e570879778885e13791ab8d7109c471322348ea34fe29",
+      "heading_exact": true,
+      "paragraph_exact": true,
+      "table_cells_exact": 6,
+      "image_only_input_text_layer_empty": true,
+      "root_visual_handoff": true,
+      "original_Hermes_vision_analyze": false,
+      "native_render_exit": 0,
+      "native_render_stderr_empty": true,
+      "result_sha256": "a958e42feb032e0f6c5b5979004d5ae7b12185c298e4bad4ed89693cd0a0419d",
+      "rendered_jpeg_sha256": "964e5988f9fb604f5b1f5f15eda51670ff089aefb195b203586606198b9b75e8"
+    },
+    "custody": {
+      "directory": "build/evidence/hermes-pdf-ocr-20261103",
+      "archive_bytes": 51613,
+      "archive_sha256": "17a3f8628ad92f203571aa4f4176a62ea8acd466aa4f47e09fa44fe2f1ff0dd1",
+      "custody_sha256": "4ddc70e6f31e95af2f588394228e525967752c05e02fb04e8747d45c670b948d",
+      "mode": "0600",
+      "native_objects": 9,
+      "native_AppleDouble_metadata_objects": 9,
+      "complete_native_bytes_modes_uid_gid_equal": true,
+      "stage_objects_retired": 9,
+      "stage_absent": true,
+      "no_native_holders": true,
+      "no_follow_inode_device_drift_guard": true,
+      "current_consumer": "Root PDF source/read/scan task qualification and original Hermes successor migration",
+      "release_condition": "Original Hermes PDF source/read/task/withdraw/refuse/restore and retained OCR/editing migration releases this unique task evidence"
+    },
+    "unproved": [
+      "Exact Hermes vision_analyze original consumer and warm session",
+      "marker-pdf/bulk OCR and model editing",
+      "Same-ID migration, full withdrawal/refusal/restoration and natural triggering"
+    ],
+    "preservation": "All272 central IDs/591 choices and five imports unchanged; selected OpenAI PDF remains separate. No dependency install, backend inference, service/client restart or foreground operation.",
+    "whole_goal_complete": false,
+    "complete_predecessor": {
+      "commit": "2334f485575ad68d1eee9cd12c40de1c02c8102b",
+      "path": "provenance/skill-stack-doctor/hermes-import-official-ancestry-20261103.json",
+      "file_sha256": "c05a84bd1d6090ff4cb1c32e98c5464ad4e088d61d46f79e21da7235b5c50416"
+    }
   }
 }

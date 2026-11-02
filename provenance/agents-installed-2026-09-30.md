@@ -29,6 +29,15 @@ next_actions/0 through next_actions/7 preserves the existing owner/action/accept
   271,837-byte archive. Exactly 106 stage objects are absent after full preservation, no-holder
   and no-follow byte/mode/owner/inode checks; only the archive and guard manifest remain.
 
+- [Scanned-page render and visual handoff](skill-stack-doctor/hermes-import-official-ancestry-20261103.json#native_20261103_official_PDF_scanned_page_render_and_Root_visual_handoff)
+  now passes a different real input boundary: the image-only PDF has no text layer, but the
+  original 150-DPI pdftoppm route produces a readable page. Root transcribed the exact heading,
+  full paragraph and six table cells from that image. This is not a Hermes vision_analyze call,
+  marker-pdf OCR, warm-session invocation or same-ID migration.
+- The complete nine-object scan task and nine native AppleDouble members remain in one
+  51,613-byte restrictive archive. All nine stage objects are absent after complete native
+  byte/mode/owner equality, no-holder and no-follow inode/device checks.
+
 ### Unproved scope and next actions
 
 - **Action 0; original Hermes source/runtime owner:** qualify latest stable runtime and actual
@@ -43,16 +52,17 @@ next_actions/0 through next_actions/7 preserves the existing owner/action/accept
 
 ### Complete predecessor and retrospective
 
-Complete preceding checkpoint and action 0: signed db89f7e1f743a37c7178d75c2e18ffa7f4a250a6,
-provenance/agents-installed-2026-09-30.md#current-checkpoint, UTF-8 SHA256 364f1bd27d49e3bbbb3e49d894d332a7157176040ca67e6dcad3d2e7b8ad5908;
-provenance/agents-installed-2026-09-30.json /next_actions/0, raw UTF-8 SHA256 344a9a411a7625b051932df18e54055b875e909213dfc44d4b3153cc462a6762.
+Complete preceding checkpoint and action 0: signed 2334f485575ad68d1eee9cd12c40de1c02c8102b,
+provenance/agents-installed-2026-09-30.md#current-checkpoint, UTF-8 SHA256 5faa2c0a05c57bded3c47160ad10fe32dba0634291f2dcf5dd5800000c926505;
+provenance/agents-installed-2026-09-30.json /next_actions/0, raw UTF-8 SHA256 4a7918755bcf6841cc3187c4d09751564e9f25c9f230308d4207ce457a00e0ac.
 Only action 0, this checkpoint and the existing ancestry receipt change; all seven other actions,
 prior acceptance, complete originals and unresolved duties remain.
 
-Active-work review at 2026-11-02 23:38:00 UTC advances a real official-helper task rather than
-replaying blocked namespace/GUI checks. Preserve the distinction between stable source,
-selected native runtime, linked publisher and actual consumer. Complete signed publication,
-full affected remote bytes/modes and clean postflight; no whole-goal completion follows.
+This batch advances the official one-page scan handoff without repeating the accepted digital
+helper task or blocked namespace/GUI checks. MEMORY's exact six native Repair 2.x actions
+remain unchecked; its dependency refresh is not their acceptance. RepoWise's sole writer
+still owns live-index release. Complete signed publication, full affected remote bytes/modes
+and clean postflight; no whole-goal completion follows.
 
 ## Facts
 
