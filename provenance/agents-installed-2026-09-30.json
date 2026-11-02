@@ -1,4 +1,380 @@
 {
+  "native_20261102_current_local_Skills_reference_and_exact_closeout": {
+    "observed_at_utc": "2026-11-02T13:54:39.457181+00:00",
+    "scope": "Changed local read-only HTML/PDF reference from the existing original renderer, current native catalog and complete physical central entries; not universal runtime or natural-trigger acceptance.",
+    "predecessor": {
+      "commit": "25186d51be07b4ef018a7e42e72b93a5fc2ee81e",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/native_20261029_complete_current_Skills_reference_and_exact_closeout",
+      "archive": "provenance/skill-stack-doctor/skills-reference-current-20261029.zip",
+      "sha256": "acda2b9d7ecd00e8f218be9fc33e0357d6fde7a85e1411577f89afc0bf91f33f"
+    },
+    "native_inputs": {
+      "Manager_version": "1.43.2",
+      "library": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+      "library_HEAD": "36d89c969360ba4086e1029b733470581567d241",
+      "packages": 272,
+      "deployment_pairs": 591,
+      "consumer_classes": 16,
+      "source_types": {
+        "git": 262,
+        "import": 6,
+        "local": 4
+      },
+      "catalog_sha256": "1c9a3e268740250214fd212bc9ad4031cc145e455b840cac12062707b384bf2d",
+      "recovery_map_sha256": "6f7c70a64fbb165292fa1863641cf3c6723dec8efce9dab97058cc288dc960ec",
+      "changed_catalog_rows": [
+        {
+          "name": "answer-me-with-html",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "name": "api-and-interface-design",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "browser-testing-with-devtools",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "ci-cd-and-automation",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "code-simplification",
+          "fields": [
+            "description",
+            "source_ref"
+          ]
+        },
+        {
+          "name": "codebase-design",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "constraint-driven-development",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "context-engineering",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "debugging-and-error-recovery",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "deprecation-and-migration",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "documentation-and-adrs",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "domain-modeling",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "doubt-driven-development",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "frontend-ui-engineering",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "git-workflow-and-versioning",
+          "fields": [
+            "description",
+            "source_ref"
+          ]
+        },
+        {
+          "name": "hermes-agent",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "idea-refine",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "improve-codebase-architecture",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "manage-skills",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "open-code-review",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "open-code-review-delegate",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "performance-optimization",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "security-and-hardening",
+          "fields": [
+            "description",
+            "source_ref"
+          ]
+        },
+        {
+          "name": "shipping-and-launch",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "source-driven-development",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "spec-driven-development",
+          "fields": [
+            "source_ref"
+          ]
+        },
+        {
+          "name": "test-driven-development",
+          "fields": [
+            "source_ref"
+          ]
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/artifacts/skills-usage-reference-20261102/skills-reference.html",
+        "bytes": 262709,
+        "sha256": "69d65f658fe55b0496fbd9f8aef796306b7222a4180ea30bfbb1a5d13a10dfb3"
+      },
+      {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/artifacts/skills-usage-reference-20261102/skills-reference.pdf",
+        "bytes": 469617,
+        "sha256": "fbf8f470cb2af3fa2d562540285704cf09a734b86bdb4ef9db9bbde983f87604"
+      }
+    ],
+    "custody": {
+      "archive": "/Users/yheng/projects/personal-agent-skills/build/evidence/skills-reference-20261102/originals.zip",
+      "bytes": 4573607,
+      "sha256": "adf90889a88e38d8c49288bac89f046cb9db5c79c9e65982f1c61a467f175046",
+      "mode": "0600",
+      "members": 61,
+      "full_member_bytes_modes_crc_safe_paths": true,
+      "consumer": "Current local human/Agent reference, output/source readback, reconstruction and retained predecessor release",
+      "release": "Only after accepted successor source/output custody and explicit original consumer release; date alone is not deletion authority",
+      "review": "2026-11-03 or changed source/consumer acceptance"
+    },
+    "acceptance": {
+      "PDF": {
+        "pdf_sha256": "fbf8f470cb2af3fa2d562540285704cf09a734b86bdb4ef9db9bbde983f87604",
+        "pages": 61,
+        "all272_names_ids_full_descriptions": true,
+        "normalization": "Only Unicode whitespace and original brain image symbol; no substantive removal",
+        "current_date_and_Manager1432": true,
+        "task_heading_first_route_same_page": 2,
+        "complete_native_description_missing": [],
+        "contacts": [
+          "contact-1.png",
+          "contact-2.png",
+          "contact-3.png",
+          "contact-4.png",
+          "contact-5.png",
+          "contact-6.png"
+        ],
+        "scope": "Local dated reference, not warm-agent discovery/trigger/use/withdrawal or universal accessibility"
+      },
+      "HTML": {
+        "target": "/Users/yheng/projects/personal-agent-skills/build/artifacts/skills-usage-reference-20261102/skills-reference.html",
+        "page_errors": [],
+        "failed_requests": [],
+        "browser_version": "156.0.8078.4",
+        "all_272_complete_descriptions_and_selections_equal_native_catalog": true,
+        "changed_management_sources_and_five_consumer_limits_present": true,
+        "current_title": "本机 Skills 使用目录 | 2026-11-02",
+        "initial": {
+          "cards": 272,
+          "status": "显示 272 / 272 个包"
+        },
+        "archive_link_pending_seal": true,
+        "existing_local_links": 274,
+        "table": {
+          "column_headers": 3,
+          "row_headers": 9
+        },
+        "search_combined_with_agent_and_category": [
+          "humanizer",
+          "humanizer-zh"
+        ],
+        "zero_results": true,
+        "undeployed": 111,
+        "search_Tab_goes_to_agent": true,
+        "viewports": [
+          {
+            "width": 1280,
+            "scrollWidth": 1280,
+            "name": "api-and-interface-design",
+            "top": 732.984375,
+            "bottom": 754.984375,
+            "controlsTop": 355.84375,
+            "controlsBottom": 573,
+            "covered": false,
+            "controlsPosition": "sticky"
+          },
+          {
+            "width": 390,
+            "scrollWidth": 390,
+            "name": "api-and-interface-design",
+            "top": 410.703125,
+            "bottom": 432.703125,
+            "controlsTop": -144.609375,
+            "controlsBottom": 250.71875,
+            "covered": false,
+            "controlsPosition": "static"
+          },
+          {
+            "width": 320,
+            "scrollWidth": 320,
+            "name": "api-and-interface-design",
+            "top": 272.515625,
+            "bottom": 294.515625,
+            "controlsTop": -434.15625,
+            "controlsBottom": 85.34375,
+            "covered": false,
+            "controlsPosition": "static"
+          }
+        ],
+        "complete_entry_click": {
+          "uri": "file:///Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/api-and-interface-design/SKILL.md",
+          "source_bytes": 14938,
+          "source_sha256": "cc5e2166c484b2c297e8253f56e7525e5031f81d66101ca4e760ef378ea6bad0",
+          "mode": "native browser text navigation",
+          "complete_body_equal_after_browser_final_newline_normalization": true
+        },
+        "source_archive_link": "file:///Users/yheng/projects/personal-agent-skills/build/evidence/skills-reference-20261102/originals.zip",
+        "expected_download_navigation_aborts": [],
+        "unexpected_failed_requests": [],
+        "passed": true,
+        "limits": "Independent original headless Chromium; not running Manager UI, all-Skill usefulness, screen-reader or universal accessibility acceptance."
+      },
+      "visual": {
+        "at_utc": "2026-11-02T13:51:26.049822+00:00",
+        "pdf_sha256": "fbf8f470cb2af3fa2d562540285704cf09a734b86bdb4ef9db9bbde983f87604",
+        "review": "All61 pages across six contact sheets; detailed pages1/14/25/61",
+        "result": "No obvious clipped content, overlapping blocks or broken glyphs in the reviewed scope. Original small source metadata remains legible in detailed images; HTML is preferred for searching.",
+        "limits": "No fine typographic proof of every character or tagged-PDF/screen-reader qualification; independent headless browser is not user-window acceptance."
+      },
+      "archive_download": {
+        "all274_local_links_exist": true,
+        "native_download_full_bytes_equal": true,
+        "bytes": 4573607,
+        "sha256": "adf90889a88e38d8c49288bac89f046cb9db5c79c9e65982f1c61a467f175046",
+        "suggested_filename": "originals.zip",
+        "temporary_copy_inode": 4324115473,
+        "temporary_copy_mode": "0644",
+        "browser_closed": true,
+        "exact_download_copy_absent": true,
+        "scope": "Original independent headless Chromium, not running Manager or warm-agent acceptance"
+      },
+      "preservation": {
+        "all272_full_entry_lengths_hashes_modes_unchanged": true,
+        "catalog_IDs_sources_tags_presets_choices_unchanged": true,
+        "recovery_map_full_bytes_unchanged": true,
+        "physical_library_git_clean": true,
+        "no_publisher_write_or_consumer_mutation": true,
+        "whole_goal_complete": false
+      },
+      "scans": {
+        "output_exit": 0,
+        "input_exit": 1,
+        "input_matches": 2,
+        "classification": "Only unchanged public native_key_executable_SHA256 binary identity fields, equal to complete predecessor recovery map; not secret values or secret hashes. No suppression or policy changes.",
+        "limits": "Scanner matches/absence are not whole-binary security clearance.",
+        "caller_failure": "Unrecognized archive flag caused refusal before scanning; corrected against exact original help."
+      },
+      "native_operational_checks": {
+        "original_deno_task_fmt_exit": 0,
+        "original_deno_task_check_exit": 0,
+        "changed_inputs": "README.md and consumer inventory Markdown only; source/config/test inputs unchanged",
+        "native20_regression_predecessor": "Unchanged original tests already accepted at25186d51; not rerun or represented as a new test pass."
+      }
+    },
+    "retrospective": "Finished one changed, useful reader deliverable through existing owners. All eight original next_actions remain byte-identical. No new manager, scheduler, vendor patch, Skill rewrite, consumer restart or private-store read. Corrected owned caller archive-close sequencing and native scan argument; complete failed originals retained. This is not the remaining useful-model/natural-selection/warm-client/recovery closure.",
+    "closeout": {
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/skills-reference-20261102",
+      "planned_retirement": "Only manifest/inode/hash/mode/owner-qualified loose originals with full archive custody, regenerable PDF page PNGs, and the two full predecessor-archive-equal dated outputs after no-holder and signed-source-publication checks.",
+      "keep": [
+        "originals.zip",
+        "custody.json",
+        "archive-download-acceptance.json",
+        "publication-readback.json"
+      ],
+      "predecessor_outputs": "/Users/yheng/projects/personal-agent-skills/build/artifacts/skills-usage-reference-20261029",
+      "predecessor_archive_preserved": true,
+      "current_outputs": "Retain until accepted successor or human release; not uploaded or remotely published by this batch.",
+      "post_publication_readback": "build/evidence/skills-reference-20261102/publication-readback.json; exact remote source and cleanup results are recorded only after observation."
+    },
+    "unproved": [
+      "Five requested consumer warm-session coverage and natural selection",
+      "Useful model advantage and original consumer transactions beyond their prior exact accepted scopes",
+      "Universal native latest stable supply/service/recovery",
+      "Full MCP, RepoWise85/current-source/history/blame, MEMORY and ETHOS/adopter duties",
+      "Remote publication of current HTML/PDF and local full-original archive"
+    ],
+    "next_action": "Finish only the eight existing source/consumer/MCP/ETHOS/MEMORY/native-supply obligations on materially changed evidence; do not replay this accepted reference or unchanged failed GUI routes.",
+    "review_date": "2026-11-03 or relevant changed original source/consumer evidence",
+    "eight_outcomes_preserved": true,
+    "whole_goal_complete": false
+  },
   "native_20261102_four_official_updates_and_remaining_selected_source_currency": {
     "observed_at_utc": "2026-11-02T09:53:38.602014+00:00",
     "scope": "253 remaining Git packages at captured selected and latest stable references; ten original local/import checks; four authorized complete official same-ID live upgrades.",

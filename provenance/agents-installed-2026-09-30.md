@@ -15,6 +15,16 @@ loaded-code adoption and recovery remain separate.
 
 ### Facts and evidence
 
+- [Current local Skills reference](agents-installed-2026-09-30.json#/native_20261102_current_local_Skills_reference_and_exact_closeout)
+  refreshes the existing searchable HTML and 61-page PDF from the original Manager 1.43.2.
+  All 272 complete descriptions, IDs and 591 selected relationships match current native
+  inputs; four official updates and the five requested consumer boundaries are explicit.
+  Original headless Chromium qualifies filters, complete-entry navigation, archive download
+  and desktop/mobile keyboard layout; the full PDF text and rendered pages are reviewed.
+  This is a local dated reference, not natural triggering or universal running-Agent coverage.
+  Complete inputs, rendering sources, outputs and caller failures retain ignored native
+  evidence custody; no bulk capture is added to Git. The unchanged eight next actions remain
+  authoritative. No publisher, selection, model, credential or user-window change occurs.
 - [Current WeChat and native Doubao delivery](native-stable-supply-20261006.json#/native_20261102_WeChat_current_loaded_supply_and_Doubao_native_stable_delivery)
   verifies that WeChat already has the current official build; no new installation or restart
   is needed. Its complete source comparison reports only three permission-mode differences,

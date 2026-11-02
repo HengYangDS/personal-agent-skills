@@ -6,14 +6,14 @@ For daily work, [find a selected Skill](#task-selected-capabilities), [inspect i
 
 ## Find the right record
 
-| Need                              | Open                                                                                                                                | Use it for                                                            |
-| --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| Choose a Skill for a task         | [Task-selected capabilities](#task-selected-capabilities)                                                                           | Find a narrow procedure already selected for your Agent               |
-| Browse the installed collection   | [Searchable HTML/PDF reference](provenance/skill-stack-doctor/skills-reference-current-20261029.zip)                                | Read the dated catalog; check live selections in Manager              |
-| Inspect procedure and resources   | `skills/<name>/SKILL.md` and the complete package                                                                                   | Load instructions, references and helper limits                       |
-| Verify publisher and adaptations  | `provenance/<name>/lineage.json`                                                                                                    | Separate original content, maintained changes and unresolved ancestry |
-| Change installation or deployment | [AGENTS.md](AGENTS.md) and original `manage-skills`                                                                                 | Preserve IDs, notices, explicit choices and recovery                  |
-| Check accepted or unfinished work | [Facts](provenance/agents-installed-2026-09-30.md#facts) and [Next actions](provenance/agents-installed-2026-09-30.md#next-actions) | Find the existing owner, evidence and next permitted action           |
+| Need                              | Open                                                                                                                                             | Use it for                                                            |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------- |
+| Choose a Skill for a task         | [Task-selected capabilities](#task-selected-capabilities)                                                                                        | Find a narrow procedure already selected for your Agent               |
+| Browse the installed collection   | [Current local HTML/PDF receipt](provenance/agents-installed-2026-09-30.json#/native_20261102_current_local_Skills_reference_and_exact_closeout) | Read the dated catalog; check live selections in Manager              |
+| Inspect procedure and resources   | `skills/<name>/SKILL.md` and the complete package                                                                                                | Load instructions, references and helper limits                       |
+| Verify publisher and adaptations  | `provenance/<name>/lineage.json`                                                                                                                 | Separate original content, maintained changes and unresolved ancestry |
+| Change installation or deployment | [AGENTS.md](AGENTS.md) and original `manage-skills`                                                                                              | Preserve IDs, notices, explicit choices and recovery                  |
+| Check accepted or unfinished work | [Facts](provenance/agents-installed-2026-09-30.md#facts) and [Next actions](provenance/agents-installed-2026-09-30.md#next-actions)              | Find the existing owner, evidence and next permitted action           |
 
 Library presence, deployment, complete reading, useful task results and natural triggering are different states. A deployment count does not prove a running Agent has loaded a Skill. An import or `local` label does not prove local authorship.
 
