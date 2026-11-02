@@ -29,8 +29,14 @@ loaded-code adoption and recovery remain separate.
   inspected 1440x1000 desktop and 390x844 mobile main-content rendering, complete body equality
   and the source-native delayed resize through a CSP-preserving Locator ready condition.
   The earlier premature captures and refused eval remain preserved; no vendor patch is needed.
-  This explicit report use/render is not natural triggering, toolbar interaction, other-consumer
-  or withdrawal/refusal/restoration acceptance. No new mirror or controller.
+  The original Codex also reads the complete `improve-animations` procedure and both references,
+  then audits this unchanged report. Desktop and reduced-motion mobile each pass seven native
+  control journeys: theme/mode, text-scale restoration, reply keyboard/focus, faithful quoted
+  comment/raw preview and annotation mode reversal. Actual controls have no running animation;
+  generic diagram/outline styles are unused here, so no vendor edit or invented motion is justified.
+  Complete accepted and caller-failed originals stay in named evidence custody. This task-selected
+  use is not natural triggering, other-consumer, clipboard, screen-reader or withdrawal/recovery
+  acceptance. No new mirror or controller.
 - [Nine primary-source currency checks](agents-installed-2026-09-30.json#/native_20261102_nine_primary_source_currency_and_current_lineage_correction)
   find no candidate content update in these nine frequent packages. All 716 stored publisher
   Git blobs/modes match; Agent-Reach's two original generated entries separately match the

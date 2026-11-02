@@ -992,5 +992,111 @@
       "UTF8SHA256": "3314d5d45f27efb1d9064e420bfd2a379e01fbf9a5d4c97082f34cb078ce9b0f"
     },
     "whole_goal_complete": false
+  },
+  "original_Codex_HTML_controls_and_improve_animations_audit_20261102": {
+    "observed_at_utc": "2026-11-02T11:41:04.188861+00:00",
+    "owner": "Root original Codex task-selected improve-animations and independent original offline Playwright",
+    "source": {
+      "path": "/Users/yheng/.answer-me-with-html/pages/四个-Skills-升级交付-20261102-181449.html",
+      "sha256": "a20c74cde0310b1647396b15d4edf4c2f099bb25681c6528cdadca39c74ab267",
+      "bytes": 136190,
+      "unchanged": true
+    },
+    "qualification": {
+      "profiles": [
+        {
+          "profile": "desktop",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "reduced_motion": "no-preference",
+          "checks": [
+            "theme native change and restoration",
+            "mode native change and restoration",
+            "text scale +0.05 then exact effective restoration",
+            "empty reply keyboard Enter, disabled copy, Escape and focus return",
+            "comment full input, preview quoted fidelity, raw disclosure, close, clear and collapse",
+            "annotation mode native on/off and generated focus-target restoration; no mark saved",
+            "actual controls have zero-duration transitions and no animation; generic motion selectors absent"
+          ],
+          "motion_element_count": 22
+        },
+        {
+          "profile": "mobile-reduced-motion",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "reduced_motion": "reduce",
+          "checks": [
+            "theme native change and restoration",
+            "mode native change and restoration",
+            "text scale +0.05 then exact effective restoration",
+            "empty reply keyboard Enter, disabled copy, Escape and focus return",
+            "comment full input, preview quoted fidelity, raw disclosure, close, clear and collapse",
+            "annotation mode native on/off and generated focus-target restoration; no mark saved",
+            "actual controls have zero-duration transitions and no animation; generic motion selectors absent"
+          ],
+          "motion_element_count": 22
+        }
+      ],
+      "complete_comment_quote_equal": true,
+      "vetted_animation_findings": 0,
+      "missed_opportunities": 0,
+      "reason": "Actual control motion duration is zero. Diagram/lightbox/outline/tick motion definitions have no corresponding DOM in this report. Default computed transition-property all with zero seconds is not an active transition-all defect. No invented animation or vendor edit is justified.",
+      "page_errors": [],
+      "offline_file_requests_only": true
+    },
+    "caller_failure": {
+      "file": "caller-failure.json",
+      "reason": "Optional raw scale is absent; first caller did not apply the original default1. Corrected caller, not vendor. Original native finally-close qualified; no source write or security/CSP change."
+    },
+    "custody": {
+      "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/official-source-updates-20261102-html-controls",
+      "complete_files": {
+        "result.json": {
+          "sha256": "a30dc9d3a5deac50ed48e9343cea11abae2f6ea9bd178e6b19612e549e0a5ff8",
+          "bytes": 5706,
+          "mode": 420,
+          "uid": 501,
+          "gid": 20
+        },
+        "caller-failure.json": {
+          "sha256": "5d341a2f825177085a2d743f04cc8ed3e01e52c42a239b01195501882f8f4859",
+          "bytes": 683,
+          "mode": 420,
+          "uid": 501,
+          "gid": 20
+        }
+      },
+      "consumer": "Root four-package original task-use/control acceptance and its inherited original-consumer recovery qualification",
+      "release_condition": "Preserve these complete accepted/failed originals until Root releases the named acceptance/recovery consumer after changed-source qualification; no automatic cleanup.",
+      "review_date": "2026-11-03"
+    },
+    "preservation": {
+      "complete_original_package_files_modes_notices": 15,
+      "selected_literal_links": 21,
+      "four_IDs_and_selections_changed": false,
+      "source_full_bytes_modes_owner_inode_unchanged": true,
+      "contexts_and_browser_finally_closed": true,
+      "foreground_calls": 0,
+      "clipboard_actions": 0,
+      "all_prior_receipt_fields_unchanged": true,
+      "other_seven_actions_unchanged": true
+    },
+    "unproved": [
+      "Task-selected original Codex use, not natural triggering or model advantage.",
+      "No proof of other consumers, deployment withdrawal/refusal/restoration, clipboard functions, screen-reader behavior or pixel/performance regression.",
+      "Annotation editing/saving/removal not exercised; only native mode toggle.",
+      "Independent native temporary-profile paths were not inventoried; only original finally-close and terminal caller are proved."
+    ],
+    "predecessor": {
+      "commit": "34262994a8a5c54a594f3c0803531da7c3dbd4d9",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/0",
+      "UTF8SHA256": "6ec347e7b3b513adb7f847932130b9d36e5430622b1f74ad229898d70d0d9cef"
+    },
+    "whole_goal_complete": false
   }
 }
