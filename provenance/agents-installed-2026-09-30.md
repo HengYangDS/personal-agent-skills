@@ -9,68 +9,56 @@ separate acceptance.
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
 `/next_actions/0` through `/next_actions/7` owns complete current actions and acceptance.
-Keep full sources, IDs, explicit/manual/disabled choices, models, credentials,
+Preserve complete sources, IDs, explicit/manual/disabled choices, models, credentials,
 protected sessions, foreign work and required recovery. Do not replay accepted unchanged work.
 
 ### Facts and evidence
 
-- [Complete official Hermes Skill v3.3.0 / publisher v0.22.6](hermes-agent/official-stable-20261103.json)
-  is now installed under the same central ID. All 24 source/library files and modes match.
-  Original isolated upgrade, full Codex reads, withdrawal refusal, restoration and exact
-  23-file old rollback pass. Signed source and native-library backups have complete remote
-  byte/tree readback. All 272 catalog IDs/rows and 591 deployment pairs are unchanged;
-  the hub still has zero selections. This is not a Hermes runtime upgrade or warm-session task.
-- [Five imports' complete official ancestry](skill-stack-doctor/hermes-import-official-ancestry-20261103.json)
-  qualifies `nano-pdf`, `ocr-and-documents`, `plan`, `petdex` and `session-librarian`.
-  Original entries and preserved full notices match historical native Git and official sources.
-  Petdex was absorbed into the Hermes hub; session-librarian was removed. They are not
-  proved local originals. Source control of native plan prompts passes, not actual handler,
-  model or warm-consumer acceptance. The selected OpenAI PDF is not Hermes's successor.
-- Complete public originals and caller failures are retained in one restrictive 188-member
-  archive; every byte/mode/owner was verified. The exact loose stage and generated native
-  fixture namespace are absent. No bulk evidence was added to Git; no foreign state was removed.
-- The preceding accepted natural Hermes management task, Feishu 8.4.7 and other supply/reader
-  work remain accepted in their recorded scopes. No useful task, installation or scanner is replayed.
-- RepoWise attribution/completion or native rollback still belongs to its sole writer;
-  Root live-index reads stay held. Preserve full public failures and both recovery snapshots.
+- [MLX Audio 0.6.4 complete source and original offline ASR](native-stable-supply-20261006.json#native_20261103_MLXAudio064_original_offline_ASR_and_complete_installed_source_independent_qualification)
+  now has independent acceptance: all 1,009 original files/modes and 1,018 native RECORD
+  entries qualify. In the 58-package Python 3.12.16 environment, only MLX Audio changed.
+  All 57 other constraints, extras and six command links remain. Current official PyPI
+  matches; omitted default-index encoding is a documented limit, not a silent rewrite.
+- The full original English transcript and segment text exactly retain source lineage and
+  decision ownership. Original read-only decoding yields 68,182 samples at 16 kHz:
+  4.261375 seconds, exactly the saved segment endpoint. No inference or playback was replayed.
+  Original ASR/upgrade termination and prior configuration effects remain writer-qualified.
+- All 23 selected original archive members and eight Root public captures match complete
+  bytes/modes/owners. The retired writer stage stays absent. Required originals are retained
+  by their existing consumers. All eight redundant loose Root captures are absent; only the
+  restrictive archive remains. No foreign archive, installation or model was changed.
+- The preceding complete Hermes Skill 24-file upgrade, five import ancestries, natural
+  Hermes management task, Feishu 8.4.7 and other accepted supply/read scopes remain intact.
+  Current native Manager resolves the physical library and 272 IDs; selections are unchanged.
+- RepoWise attribution/completion or native rollback remains with its sole writer.
+  Root live-index reads remain held; preserve full failures and both recovery snapshots.
 
 ### Unproved scope and next actions
 
-1. **Sources; action 0 — Root/Fleet:** qualify official PDF/native plan and retained-import
-   successors before admitted same-ID source or consumer transitions; preserve complete notices.
-2. **Useful work; action 1 — original consumers:** finish remaining original-conversation
-   source-faithful tasks and natural selection without replaying accepted oneshot work.
-3. **Consumer lifecycle; action 2 — original owners:** finish full-body/GUI reads,
-   warm withdrawal/refusal/restoration and recovery through materially supported quiet routes.
-4. **MCP; action 3 — original owners:** attribute RepoWise writes and release the precise
-   held boundary after bounded native completion/rollback; all inherited MCP duties remain.
-5. **ETHOS/OpenSpec/adopters; action 4 — original writers:** finish full proof, unchanged
-   95% coverage, Python matrix, Attestation, hosted delivery, landing and authorized retirement.
-6. **MEMORY; action 5 — original owner:** finish all six Repair2, unknown-outcome
-   correlation, browser/citations, whole-chain identity/budget and native recovery duties.
-7. **Stable supply; action 6 — original owners:** finish permitted first-use, warm adoption
-   and native recovery without repeating accepted installs, source checks or scanners.
-8. **Housekeeping; action 7 — each owner:** preserve unique originals/failures/recovery,
-   verify signed remote bytes and remove only exact released disposable objects.
+- **Action 6; original native consumers:** finish existing useful/current-state, warm adoption
+  and same-owner source/dependency recovery. General ASR/TTS/voice, subtitle alignment,
+  model-weight recovery, future index overrides, private-state/xattrs and global recovery
+  do not follow from this result. Do not repeat the accepted install or ASR.
+- **Actions 0–5 and 7; existing owners:** continue complete-source successors, useful natural
+  tasks, full consumer/GUI/warm lifecycle, exact MCP/RepoWise completion, ETHOS/OpenSpec/adopter
+  proof/publication and all six MEMORY Repair2 duties, then qualified local/remote closeout.
+  Every full immediate/inherited acceptance remains in the native JSON and pinned predecessors.
 
 ### Complete predecessor and retrospective
 
-Complete predecessor: signed `e36d9b81bb369f7079ef1074c1ea5f9884972312`,
-`provenance/agents-installed-2026-09-30.md#current-checkpoint`, UTF-8 SHA256
-`dd0ddeafcb915f6c9ede4b825c32067f40129b0a1c59c381a32740b2a62f7980`.
-The complete preceding JSON action 0 remains at `/next_actions/0`, raw UTF-8 SHA256
-`5087e69246e166653ab68c0ad8127e29b2ac47d9a60c94d88d6bd9d61a1ee246`. Only action 0 and this checkpoint change;
-all seven other actions, other JSON values and Markdown outside the checkpoint are preserved.
+Complete predecessor: signed `83bc0f5c431c17c457fcf425e27ba62e2173c21a`,
+`provenance/agents-installed-2026-09-30.md#current-checkpoint`, UTF-8 SHA256 `56ad5afc344b8e10408fb8298d408e13816cf8a55290d1149e98cb9872263d94`.
+Complete preceding JSON action 6: same commit and path `/next_actions/6`,
+raw UTF-8 SHA256 `26470aa5234756b0e1a722bfa4b8a0907ea5b9db735188c11b04872f669fb100`. Only action 6 and this checkpoint change;
+all seven other actions, other JSON values and Markdown outside this checkpoint remain intact.
 
-The active-work review at 20:43 UTC records substantive source/update/recovery progress,
-not another inventory. Caller scope assumptions were corrected without weakening native
-removal guards: omitted existing notices and an automatic backup already committed the
-source changes. Exact cleanup also preserves directory identity and emptiness rather than
-an unchanged child-dependent size. All failures and completed effects remain with the
-original evidence owner; no retry of an unchanged failed input or vendor modification follows.
-Next: original-consumer/successor qualification, not bulk installs, new controllers,
-unsupported input retries or foreground takeover. Review after about 60 active minutes,
-before closeout or a material evidence change.
+The current review records substantive installed-source and actual-result acceptance,
+not another inventory. The writer retired its stage during Root inspection; Root switched
+once to the preserved archive instead of recreating state. Native decoding resolved the
+raw-clock difference without replaying inference or changing acceptance. No source surgery,
+controller, bulk install, protected-session restart or foreground takeover follows.
+Next: finish this signed publication/readback; exact capture cleanup is verified. Advance only
+changed original-consumer evidence. Review after about 60 active minutes or before closeout.
 
 ## Facts
 
