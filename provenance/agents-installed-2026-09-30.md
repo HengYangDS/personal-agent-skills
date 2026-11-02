@@ -38,6 +38,14 @@ protected sessions, foreign work and required recovery. Do not replay accepted u
   match the central copy; Codex/Hermes choices remain unchanged. No tests are replayed.
   First-use, warm consumer transactions and native/private-state recovery remain open.
 
+- [Current Codex reader and stale recovery-revision repair](skill-stack-doctor/screenshotqa-original-Codex-reader-20261103.json)
+  adds an actual entry/reference read, withdrawal unavailability and full restoration
+  in this original conversation. All 272 rows and 591 selections remain unchanged.
+  Signed library `3ef1d9a` corrects only ScreenshotQA's old-runtime recovery revision;
+  the complete remote map and GitHub signature are verified. All 33 loose originals
+  are retired after full custody. Dynamic catalog/cached-path refusal, useful image
+  tasks, natural triggering and general crash recovery remain unproved.
+
 ### Unproved scope and next actions
 
 1. **Sources; action 0 — Root/Fleet:** finish changed complete official/import source,
