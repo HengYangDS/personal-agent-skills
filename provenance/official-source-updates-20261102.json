@@ -1,0 +1,821 @@
+{
+  "observed_at_utc": "2026-11-02T09:53:38.602014+00:00",
+  "owner": "Original Skills Manager1.43.2",
+  "physical_library": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+  "human_authorization": "2026-11-02: Confirm four official same-ID upgrades; retain licenses, complete rollback and all consumer choices.",
+  "packages": [
+    {
+      "name": "animate",
+      "id": "287f93b2-754f-43e0-8fe8-a895d95efa32",
+      "native_operation": {
+        "skill_id": "287f93b2-754f-43e0-8fe8-a895d95efa32",
+        "name": "animate",
+        "previous_source_type": "git",
+        "previous_source_ref": "https://github.com/emilkowalski/skills.git",
+        "clone_url": "https://github.com/emilkowalski/skills.git",
+        "subpath": "skills/animate",
+        "branch": null,
+        "revision": "f1090bec277140d02ed202440185ad9d02ac1490",
+        "content_changed": true,
+        "dry_run": false
+      },
+      "complete_manifest": {
+        "RECIPES.md": {
+          "sha256": "21ff63d84391db8d96ecdf9170095f55a42c836ccc36fd3269c4772bab031ba2",
+          "mode": 420
+        },
+        "LICENSE": {
+          "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+          "mode": 420
+        },
+        "SKILL.md": {
+          "sha256": "39138996033e0dbe53e73217514116eaeca774bae84a0687c80d445a4e0cc3a6",
+          "mode": 420
+        }
+      },
+      "complete_candidate_equal": true,
+      "preserved_fields": {
+        "id": true,
+        "name": true,
+        "enabled": true,
+        "tags": true,
+        "preset_ids": true,
+        "presets": true,
+        "deployed_to": true,
+        "path": true,
+        "source_type": true,
+        "source_ref": true
+      },
+      "links": [
+        {
+          "agent": "claude_code",
+          "path": "/Users/yheng/.claude/skills/animate",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/animate",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/animate",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "codex",
+          "path": "/Users/yheng/.codex/skills/animate",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/animate",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/animate",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "cursor",
+          "path": "/Users/yheng/.cursor/skills/animate",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/animate",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/animate",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "gemini_cli",
+          "path": "/Users/yheng/.gemini/skills/animate",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/animate",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/animate",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "github_copilot",
+          "path": "/Users/yheng/.copilot/skills/animate",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/animate",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/animate",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "hermes",
+          "path": "/Users/yheng/.hermes/skills/animate",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/animate",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/animate",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "opencode",
+          "path": "/Users/yheng/.config/opencode/skills/animate",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/animate",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/animate",
+          "unchanged": true,
+          "complete_package_equal": true
+        }
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills.git",
+        "subpath": "skills/animate",
+        "branch": null
+      },
+      "license_equal": true
+    },
+    {
+      "name": "answer-me-with-html",
+      "id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
+      "native_operation": {
+        "skill_id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
+        "name": "answer-me-with-html",
+        "previous_source_type": "git",
+        "previous_source_ref": "https://github.com/QingYunA/answer-me-with-html.git",
+        "clone_url": "https://github.com/QingYunA/answer-me-with-html.git",
+        "subpath": "skills/answer-me-with-html",
+        "branch": "v0.5.10",
+        "revision": "f82dd6dce3ca95b0e565f8cffaf5eba23f4c995f",
+        "content_changed": true,
+        "dry_run": false
+      },
+      "complete_manifest": {
+        "LICENSE": {
+          "sha256": "752a1a34b40ae8e64e86f546ec699a691aff573179e1f96997e82757b2ee5d3f",
+          "mode": 420
+        },
+        "SKILL.md": {
+          "sha256": "8d40a5a6ebfc6e07270a89c106dd194982c62b164dfa064b70adc6f4cb68c97a",
+          "mode": 420
+        },
+        "licenses/OFL-Bangers.txt": {
+          "sha256": "09ef36fcae68a2ba21cc319fd44c09ba40f43163076bcafc14fdfe4cc033e7a2",
+          "mode": 420
+        },
+        "references/settings.md": {
+          "sha256": "772110166c54655ed07e6ddff2d93669d744e9da0d30a784672e7a13524440c3",
+          "mode": 420
+        },
+        "references/video.md": {
+          "sha256": "02cd567f901e4bbd8fb2c1c5970bf1fc6ab4eedeac8e82099ced788d4e8d1a94",
+          "mode": 420
+        },
+        "scripts/am.mjs": {
+          "sha256": "5e08fda8e976927b16596624cf605e5aadd77828ee690a412b5a9a96584d4f2c",
+          "mode": 493
+        }
+      },
+      "complete_candidate_equal": true,
+      "preserved_fields": {
+        "id": true,
+        "name": true,
+        "enabled": true,
+        "tags": true,
+        "preset_ids": true,
+        "presets": true,
+        "deployed_to": true,
+        "path": true,
+        "source_type": true,
+        "source_ref": true
+      },
+      "links": [
+        {
+          "agent": "claude_code",
+          "path": "/Users/yheng/.claude/skills/answer-me-with-html",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/answer-me-with-html",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/answer-me-with-html",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "codex",
+          "path": "/Users/yheng/.codex/skills/answer-me-with-html",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/answer-me-with-html",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/answer-me-with-html",
+          "unchanged": true,
+          "complete_package_equal": true
+        }
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/QingYunA/answer-me-with-html.git",
+        "subpath": "skills/answer-me-with-html",
+        "branch": "v0.5.10"
+      },
+      "license_equal": true
+    },
+    {
+      "name": "emil-design-eng",
+      "id": "c4ff7cca-991c-4d9b-9b11-73b525e42279",
+      "native_operation": {
+        "skill_id": "c4ff7cca-991c-4d9b-9b11-73b525e42279",
+        "name": "emil-design-eng",
+        "previous_source_type": "git",
+        "previous_source_ref": "https://github.com/emilkowalski/skills.git",
+        "clone_url": "https://github.com/emilkowalski/skills.git",
+        "subpath": "skills/emil-design-eng",
+        "branch": null,
+        "revision": "f1090bec277140d02ed202440185ad9d02ac1490",
+        "content_changed": true,
+        "dry_run": false
+      },
+      "complete_manifest": {
+        "LICENSE": {
+          "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+          "mode": 420
+        },
+        "SKILL.md": {
+          "sha256": "965cc3108047a1f68e504977ae7816c66115b202a32e7509c0b8305314839c54",
+          "mode": 420
+        }
+      },
+      "complete_candidate_equal": true,
+      "preserved_fields": {
+        "id": true,
+        "name": true,
+        "enabled": true,
+        "tags": true,
+        "preset_ids": true,
+        "presets": true,
+        "deployed_to": true,
+        "path": true,
+        "source_type": true,
+        "source_ref": true
+      },
+      "links": [
+        {
+          "agent": "cursor",
+          "path": "/Users/yheng/.cursor/skills/emil-design-eng",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/emil-design-eng",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/emil-design-eng",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "gemini_cli",
+          "path": "/Users/yheng/.gemini/skills/emil-design-eng",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/emil-design-eng",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/emil-design-eng",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "github_copilot",
+          "path": "/Users/yheng/.copilot/skills/emil-design-eng",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/emil-design-eng",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/emil-design-eng",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "hermes",
+          "path": "/Users/yheng/.hermes/skills/emil-design-eng",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/emil-design-eng",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/emil-design-eng",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "opencode",
+          "path": "/Users/yheng/.config/opencode/skills/emil-design-eng",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/emil-design-eng",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/emil-design-eng",
+          "unchanged": true,
+          "complete_package_equal": true
+        }
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills.git",
+        "subpath": "skills/emil-design-eng",
+        "branch": null
+      },
+      "license_equal": true
+    },
+    {
+      "name": "improve-animations",
+      "id": "1373fef8-317e-4130-835b-b317a06b5f23",
+      "native_operation": {
+        "skill_id": "1373fef8-317e-4130-835b-b317a06b5f23",
+        "name": "improve-animations",
+        "previous_source_type": "git",
+        "previous_source_ref": "https://github.com/emilkowalski/skills.git",
+        "clone_url": "https://github.com/emilkowalski/skills.git",
+        "subpath": "skills/improve-animations",
+        "branch": null,
+        "revision": "f1090bec277140d02ed202440185ad9d02ac1490",
+        "content_changed": true,
+        "dry_run": false
+      },
+      "complete_manifest": {
+        "LICENSE": {
+          "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+          "mode": 420
+        },
+        "AUDIT.md": {
+          "sha256": "63fa8fcf7e7b3a3e252938e55c60e1f399f607e73553163e8dacf9df40f3ebed",
+          "mode": 420
+        },
+        "SKILL.md": {
+          "sha256": "73962447464433476343e2c12cd08ab39cc99a9e5f3c118c5fb54ed897574ef6",
+          "mode": 420
+        },
+        "PLAN-TEMPLATE.md": {
+          "sha256": "0a08ac8e23fd2082d7ffb86aeed7b789de77328c3cf874b16f1a755f2ef0a6ad",
+          "mode": 420
+        }
+      },
+      "complete_candidate_equal": true,
+      "preserved_fields": {
+        "id": true,
+        "name": true,
+        "enabled": true,
+        "tags": true,
+        "preset_ids": true,
+        "presets": true,
+        "deployed_to": true,
+        "path": true,
+        "source_type": true,
+        "source_ref": true
+      },
+      "links": [
+        {
+          "agent": "claude_code",
+          "path": "/Users/yheng/.claude/skills/improve-animations",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/improve-animations",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/improve-animations",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "codex",
+          "path": "/Users/yheng/.codex/skills/improve-animations",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/improve-animations",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/improve-animations",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "cursor",
+          "path": "/Users/yheng/.cursor/skills/improve-animations",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/improve-animations",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/improve-animations",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "gemini_cli",
+          "path": "/Users/yheng/.gemini/skills/improve-animations",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/improve-animations",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/improve-animations",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "github_copilot",
+          "path": "/Users/yheng/.copilot/skills/improve-animations",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/improve-animations",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/improve-animations",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "hermes",
+          "path": "/Users/yheng/.hermes/skills/improve-animations",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/improve-animations",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/improve-animations",
+          "unchanged": true,
+          "complete_package_equal": true
+        },
+        {
+          "agent": "opencode",
+          "path": "/Users/yheng/.config/opencode/skills/improve-animations",
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/improve-animations",
+          "resolved": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/improve-animations",
+          "unchanged": true,
+          "complete_package_equal": true
+        }
+      ],
+      "source": {
+        "type": "git",
+        "ref": "https://github.com/emilkowalski/skills.git",
+        "subpath": "skills/improve-animations",
+        "branch": null
+      },
+      "license_equal": true
+    }
+  ],
+  "package_count_before": 272,
+  "package_count_after": 272,
+  "preserved_pairs": 21,
+  "baseline": "live-preimage.json",
+  "fixture": {
+    "baseline_snapshot": "sm-v-20261102-095127-939080b",
+    "candidate_snapshot": "sm-v-20261102-095108-6670c0f",
+    "complete_file_modes_and_fixture_ID_recovery": true,
+    "scope": "Library-only local-to-Git full file/mode/ID/snapshot rehearsal; no deployed-consumer or source_ref-clearing acceptance. Original Invalid snapshot tag refusal preserved."
+  },
+  "gui": "Original Cua background read reached Settings; one scroll refused with noWindowsAvailable. No foreground, further GUI retry or user-session restart.",
+  "unproved": [
+    "All affected original running-agent reload/use/trigger/withdrawal/refusal/restoration",
+    "Live native rollback; library-only fixture is not production consumer acceptance",
+    "Five requested consumer coverage including ChatGPT and Claude Desktop uploads"
+  ],
+  "whole_goal_complete": false,
+  "deployment_map": {
+    "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/deployment-targets.json",
+    "previous_sha256": "51d9cd1505c92e9a0f1097470892b181b3e244b9c6d5569913a7593ab9f6f26a",
+    "current_sha256": "6f7c70a64fbb165292fa1863641cf3c6723dec8efce9dab97058cc288dc960ec",
+    "changes": [
+      {
+        "id": "287f93b2-754f-43e0-8fe8-a895d95efa32",
+        "before": {
+          "type": "git",
+          "ref": "https://github.com/emilkowalski/skills.git",
+          "subpath": "skills/animate",
+          "branch": null,
+          "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
+        },
+        "after": {
+          "type": "git",
+          "ref": "https://github.com/emilkowalski/skills.git",
+          "subpath": "skills/animate",
+          "branch": null,
+          "selected_revision": "f1090bec277140d02ed202440185ad9d02ac1490"
+        }
+      },
+      {
+        "id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
+        "before": {
+          "type": "git",
+          "ref": "https://github.com/QingYunA/answer-me-with-html.git",
+          "subpath": "skills/answer-me-with-html",
+          "branch": "v0.5.5",
+          "selected_revision": "bc3798a87c5721b296b2d0f464c8fc4a0bcea2a5"
+        },
+        "after": {
+          "type": "git",
+          "ref": "https://github.com/QingYunA/answer-me-with-html.git",
+          "subpath": "skills/answer-me-with-html",
+          "branch": "v0.5.10",
+          "selected_revision": "f82dd6dce3ca95b0e565f8cffaf5eba23f4c995f"
+        }
+      },
+      {
+        "id": "c4ff7cca-991c-4d9b-9b11-73b525e42279",
+        "before": {
+          "type": "git",
+          "ref": "https://github.com/emilkowalski/skills.git",
+          "subpath": "skills/emil-design-eng",
+          "branch": null,
+          "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
+        },
+        "after": {
+          "type": "git",
+          "ref": "https://github.com/emilkowalski/skills.git",
+          "subpath": "skills/emil-design-eng",
+          "branch": null,
+          "selected_revision": "f1090bec277140d02ed202440185ad9d02ac1490"
+        }
+      },
+      {
+        "id": "1373fef8-317e-4130-835b-b317a06b5f23",
+        "before": {
+          "type": "git",
+          "ref": "https://github.com/emilkowalski/skills.git",
+          "subpath": "skills/improve-animations",
+          "branch": null,
+          "selected_revision": "2d228630ba1446365f614a108cb8252f1feda202"
+        },
+        "after": {
+          "type": "git",
+          "ref": "https://github.com/emilkowalski/skills.git",
+          "subpath": "skills/improve-animations",
+          "branch": null,
+          "selected_revision": "f1090bec277140d02ed202440185ad9d02ac1490"
+        }
+      }
+    ],
+    "all_agents_and_other_fields_preserved": true
+  },
+  "fixture_failure": {
+    "input": "eadb4ea1cee219fabbfd6e082c7f0dc963be75e7",
+    "result": {
+      "ok": false,
+      "code": "COMMAND_FAILED",
+      "error": "Invalid snapshot tag"
+    },
+    "effect": "No native restore occurred. Native snapshot tags subsequently qualified file/mode/ID recovery.",
+    "local_source_ref_limit": "Git-to-local fixture reindex retains a stale display source_ref; local source clearing was not accepted. Production changes are Git-to-Git."
+  },
+  "fixture_bundle": {
+    "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/remaining-source-currency-20261102/fixture-recovery.bundle",
+    "sha256": "704252338c3f9895f43b8e79b85148c0231a478418af700e7174811e2f03eef5",
+    "bytes": 366130,
+    "native_git_bundle_verify": "passed",
+    "consumer": "Four-package snapshot recovery evidence",
+    "release": "Keep until next accepted source-recovery batch explicitly releases this predecessor",
+    "active_binding": {
+      "archive": "/Users/yheng/projects/personal-agent-skills/build/evidence/remaining-source-currency-custody-20261102.tar.gz",
+      "member": "fixture-recovery.bundle"
+    },
+    "loose_predecessor_absent": true
+  },
+  "publication": {
+    "repository": "https://github.com/HengYangDS/personal-agent-skills-library",
+    "commit": "36d89c969360ba4086e1029b733470581567d241",
+    "snapshot_tag": "sm-v-20261102-095821-36d89c9",
+    "independent_remote_HEAD_equal": true,
+    "complete_selected_Git_blob_mode_matches": 20,
+    "API_response_sha": "36d89c969360ba4086e1029b733470581567d241",
+    "qualification": "Response SHA is retained as returned, not assumed to be a root-tree object. Independent ls-remote and all20 per-path blobs/modes match."
+  },
+  "custody": {
+    "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/remaining-source-currency-custody-20261102.tar.gz",
+    "bytes": 5400314,
+    "sha256": "dcb6534a77223e4f7845376c5b7a00adc9d24d67003a0dffc184acab0381f83b",
+    "all_original_regular_members_bytes_modes_owners_equal": true,
+    "manifest": {
+      "baseline/emil-design-eng/LICENSE": {
+        "bytes": 1070,
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "baseline/emil-design-eng/SKILL.md": {
+        "bytes": 27123,
+        "sha256": "ffbe68e6007fb42cb8149f089b400a1ca007d59ba23e8948e2be4476f3175939",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "baseline/answer-me-with-html/LICENSE": {
+        "bytes": 1089,
+        "sha256": "752a1a34b40ae8e64e86f546ec699a691aff573179e1f96997e82757b2ee5d3f",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "baseline/answer-me-with-html/SKILL.md": {
+        "bytes": 21493,
+        "sha256": "83db5176b7ed184983a1ce21081cc32628725f99b386352a83fffc9f2955fdfc",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "baseline/answer-me-with-html/scripts/am.mjs": {
+        "bytes": 937071,
+        "sha256": "3f35901810c9c7ba6df80ee6da0a70ed6714db217e5d35c4735701597fc6d900",
+        "mode": 493,
+        "uid": 501,
+        "gid": 20
+      },
+      "baseline/answer-me-with-html/references/settings.md": {
+        "bytes": 3376,
+        "sha256": "2a2194f95a71e5d5094c5f0377b1ad84e7e577a9ae740c62b022631e240c0bfc",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "baseline/answer-me-with-html/references/video.md": {
+        "bytes": 3615,
+        "sha256": "02cd567f901e4bbd8fb2c1c5970bf1fc6ab4eedeac8e82099ced788d4e8d1a94",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "baseline/answer-me-with-html/licenses/OFL-Bangers.txt": {
+        "bytes": 4386,
+        "sha256": "09ef36fcae68a2ba21cc319fd44c09ba40f43163076bcafc14fdfe4cc033e7a2",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "baseline/improve-animations/LICENSE": {
+        "bytes": 1070,
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "baseline/improve-animations/AUDIT.md": {
+        "bytes": 7387,
+        "sha256": "551c8473e20e5f4774680bc24d45e1c68e50992582720905c6b077756b7b5a55",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "baseline/improve-animations/SKILL.md": {
+        "bytes": 8208,
+        "sha256": "73962447464433476343e2c12cd08ab39cc99a9e5f3c118c5fb54ed897574ef6",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "baseline/improve-animations/PLAN-TEMPLATE.md": {
+        "bytes": 3100,
+        "sha256": "0a08ac8e23fd2082d7ffb86aeed7b789de77328c3cf874b16f1a755f2ef0a6ad",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "baseline/animate/RECIPES.md": {
+        "bytes": 7957,
+        "sha256": "21ff63d84391db8d96ecdf9170095f55a42c836ccc36fd3269c4772bab031ba2",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "baseline/animate/LICENSE": {
+        "bytes": 1070,
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "baseline/animate/SKILL.md": {
+        "bytes": 11860,
+        "sha256": "b8ede161270458e6ae2e45e8a1985373515d4c63de5568ddb0f9012d7634356c",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/emil-design-eng/LICENSE": {
+        "bytes": 1070,
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/emil-design-eng/SKILL.md": {
+        "bytes": 27509,
+        "sha256": "965cc3108047a1f68e504977ae7816c66115b202a32e7509c0b8305314839c54",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/answer-me-with-html/LICENSE": {
+        "bytes": 1089,
+        "sha256": "752a1a34b40ae8e64e86f546ec699a691aff573179e1f96997e82757b2ee5d3f",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/answer-me-with-html/SKILL.md": {
+        "bytes": 24598,
+        "sha256": "8d40a5a6ebfc6e07270a89c106dd194982c62b164dfa064b70adc6f4cb68c97a",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/answer-me-with-html/scripts/am.mjs": {
+        "bytes": 981515,
+        "sha256": "5e08fda8e976927b16596624cf605e5aadd77828ee690a412b5a9a96584d4f2c",
+        "mode": 493,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/answer-me-with-html/references/settings.md": {
+        "bytes": 3457,
+        "sha256": "772110166c54655ed07e6ddff2d93669d744e9da0d30a784672e7a13524440c3",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/answer-me-with-html/references/video.md": {
+        "bytes": 3615,
+        "sha256": "02cd567f901e4bbd8fb2c1c5970bf1fc6ab4eedeac8e82099ced788d4e8d1a94",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/answer-me-with-html/licenses/OFL-Bangers.txt": {
+        "bytes": 4386,
+        "sha256": "09ef36fcae68a2ba21cc319fd44c09ba40f43163076bcafc14fdfe4cc033e7a2",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/improve-animations/LICENSE": {
+        "bytes": 1070,
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/improve-animations/AUDIT.md": {
+        "bytes": 7632,
+        "sha256": "63fa8fcf7e7b3a3e252938e55c60e1f399f607e73553163e8dacf9df40f3ebed",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/improve-animations/SKILL.md": {
+        "bytes": 8208,
+        "sha256": "73962447464433476343e2c12cd08ab39cc99a9e5f3c118c5fb54ed897574ef6",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/improve-animations/PLAN-TEMPLATE.md": {
+        "bytes": 3100,
+        "sha256": "0a08ac8e23fd2082d7ffb86aeed7b789de77328c3cf874b16f1a755f2ef0a6ad",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/animate/RECIPES.md": {
+        "bytes": 7957,
+        "sha256": "21ff63d84391db8d96ecdf9170095f55a42c836ccc36fd3269c4772bab031ba2",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/animate/LICENSE": {
+        "bytes": 1070,
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate/animate/SKILL.md": {
+        "bytes": 11910,
+        "sha256": "39138996033e0dbe53e73217514116eaeca774bae84a0687c80d445a4e0cc3a6",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "native-capture.json": {
+        "bytes": 24988161,
+        "sha256": "51413b04bf954778f1c3de785c7069383b90ffff2a00ce34e34035a27539c16d",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "native-local-checks-tool.json": {
+        "bytes": 9104,
+        "sha256": "72dba86af87e5b322945402e859da83932b080aa5e81f7e7297a84ae732068fc",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "answer-helper-link-native-response.json": {
+        "bytes": 1352608,
+        "sha256": "d235dfb2c78244ed8c3f2cc88b244867b89e0d7e84388253c79a7e5a548aa215",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "candidate-contents-caller-failure.json": {
+        "bytes": 3242,
+        "sha256": "4dc2987cc5672229cd4ba4bfcdf67886817e3ed8ec5cf36a4b07b0375922d6d9",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "native-updates-three.json": {
+        "bytes": 4660,
+        "sha256": "085bfc1faa9c0aed0d0f5266ea1bd9e54ca764b82afc0d4f50421fc23d2698e5",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      },
+      "fixture-recovery.bundle": {
+        "bytes": 366130,
+        "sha256": "704252338c3f9895f43b8e79b85148c0231a478418af700e7174811e2f03eef5",
+        "mode": 420,
+        "uid": 501,
+        "gid": 20
+      }
+    },
+    "consumer": "Root four-package source/update and rollback evidence",
+    "release_condition": "Retain until the next accepted source/recovery batch releases complete predecessor inputs and failed evidence; no secret stores included.",
+    "review_date": "2026-11-03"
+  },
+  "native_helper_smoke": {
+    "entry": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/answer-me-with-html/scripts/am.mjs",
+    "input": "Original strict :::callout syntax",
+    "status": "Native render exit0, one callout panel, zero STE warnings; no browser launch",
+    "render": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/remaining-source-currency-20261102/native-render.html",
+      "bytes": 132694,
+      "sha256": "b8104299e0a1dafaddc2763ee83e1cbfc04cb79097354292e084031b21f138d5"
+    },
+    "limit": "CLI/parser/output qualification, not visual or model-trigger acceptance."
+  },
+  "remote_readback_caller_failure": {
+    "result": "AssertionError at line7",
+    "failed_assumption": "Git-tree API response sha equals git rev-parse HEAD^{tree}.",
+    "observed_response_sha": "36d89c969360ba4086e1029b733470581567d241",
+    "recovery": "Compare exact20 per-path Git blobs/modes and independently read remote main HEAD; do not invent an upstream defect.",
+    "partial_effect": "Four undeployed fixture packages were removed natively afterward despite the failed assertion. Their complete preimages already survived in the independently verified Git bundle; original captures and production packages were untouched."
+  },
+  "housekeeping": {
+    "observed_at_utc": "2026-11-02T10:02:06.656043+00:00",
+    "removed_archived_plain_original_files": 36,
+    "archive_preserved_and_digest_equal": true,
+    "removed_fixture": "/Users/yheng/projects/personal-agent-skills/build/runtime/four-official-upgrades-20261102",
+    "removed_native_test_namespace": "/Users/yheng/.skills-manager/external/skills-e2843c89f2",
+    "namespace_private_stores": "Owned newly created test key/DB removed by exact namespace; metadata-only classification, no secret read, hash, export or copy. Production store untouched.",
+    "no_holders_before_removal": true,
+    "fixture_zero_deployments_and_original_remove_preview_apply": true,
+    "exact_absence": true,
+    "retained_active_evidence": "Complete custody archive and small native operation/readback/render/acceptance receipts. No duplicate source tree or new manager remains."
+  },
+  "final_original_checks": {
+    "animate": "up_to_date",
+    "emil-design-eng": "up_to_date",
+    "improve-animations": "up_to_date",
+    "answer-me-with-html": "up_to_date",
+    "qualification": "Original source checks after complete notice restoration; not running-consumer refresh."
+  }
+}

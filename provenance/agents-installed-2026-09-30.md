@@ -15,13 +15,22 @@ loaded-code adoption and recovery remain separate.
 
 ### Facts and evidence
 
+- [Four official updates and remaining source audit](official-source-updates-20261102.json)
+  install the complete current Emil `animate`, `emil-design-eng` and `improve-animations`
+  packages, and official stable `answer-me-with-html` 0.5.10. All 15 files/modes and original
+  licenses match; four IDs and 21 existing selected links are preserved. The remaining
+  253 Git packages were compared at complete selected sources; 88 older release tags
+  have identical latest-stable Skill content and need no reinstallation. Ten native
+  local/import checks pass for their existing directories, not primary-publisher currency.
+  Native snapshot file/mode/ID recovery is library-only; original running-consumer
+  reload/use/trigger/withdrawal/refusal/restoration remains open. No new mirror or controller.
 - [Nine primary-source currency checks](agents-installed-2026-09-30.json#/native_20261102_nine_primary_source_currency_and_current_lineage_correction)
   find no candidate content update in these nine frequent packages. All 716 stored publisher
   Git blobs/modes match; Agent-Reach's two original generated entries separately match the
   complete 1.6.1 generation manifest. Required extra notices remain intact. Correct stale
   manage-skills provenance to the already-selected official 1.43.2 and three existing
-  consumers; no package, binding or deployment changes. Other 263 primary-source currency
-  and running-consumer lifecycle/use/trigger/recovery remain unproved; action 0 retains them.
+  consumers; no package, binding or deployment changes in that earlier checkpoint.
+  The subsequent selected-source audit below qualifies the remaining 263 source checks.
 - [Original Node caller recovery](native-stable-supply-20261006.json#/native_20261102_Node_original_caller_and_formatter_recovery)
   qualifies the canonical Node/Prettier entrances and original formatter on the changed
   official installation. [Independent Node custody and bottle repair](native-stable-supply-20261006.json#/native_20261102_Node_independent_payload_custody_and_bottle_repair)
