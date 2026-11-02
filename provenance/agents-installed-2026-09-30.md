@@ -83,7 +83,10 @@ loaded-code adoption and recovery are independent.
   incorrect nearest-help Skill recipe is replaced, and original Manager isolated
   same-ID update, rollback, forward and removal/refusal are qualified. All five old-recipe
   samples were already safe: the five candidate samples are not proof of a measured
-  reliability improvement. Production projection remains pending signed source publication.
+  reliability improvement. Signed source `383dbf0` and library `5adfeaf` have complete
+  remote blob/mode acceptance. Original same-ID update and actual Codex path full reading,
+  withdrawal refusal and exact restoration preserve all 272 IDs/591 choices. These are
+  actual path-reader results, not automatic catalog/dispatch or every running Agent proof.
   Exact pilot/native namespace cleanup retires 17 objects, preserving its first failed
   directory-size assertion and all required public/recovery originals in bound custody.
 - Root restored its owned background Manager launch to the pre-launch **not-running**
@@ -137,6 +140,15 @@ the locally maintained Skill reference, and the official parser. Correct the ref
 through the original same-ID owner and send the demonstrated native gap upstream;
 neither finite safe choices nor recovered new connections guarantee no recurrence.
 The unknown-outcome connection and all eight outcome obligations remain open.
+
+Root's pre-closeout retrospective records meaningful delivery: official defect submission,
+replacement of the contradicted reference, native same-ID rollback and actual Codex path
+withdrawal/restoration, signed source/library readback, and exact pilot cleanup. The
+unchanged stable-source checks were not progress. The two observed caller failures were
+resolved at their exact boundaries: mutable directory metadata is not regular-file content,
+and native field selection plus size-bound blob reads avoid an oversized child buffer.
+Their first failed evidence remains retained. Continue through the original official
+parser and unknown-outcome owners, not another restart or unchanged validation loop.
 
 ## Facts
 
