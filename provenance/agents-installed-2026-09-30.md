@@ -69,9 +69,23 @@ loaded-code adoption and recovery are independent.
   independently verifies the complete public receipt/archive, restrictive outer metadata,
   all 38 released paths and exactly three retained files. The original writer qualifies
   the two authorization records and private graph/provenance preservation. Root's current
-  original MCP reader still lacks both new source-record fields: warm freshness is not
-  accepted. The archived publication entry proves one fail-closed operation, not a permanent
-  global enforcement hook. Do not repeat this closed publication or cleanup.
+  original MCP reader subsequently returned both new source-record fields after native
+  generation refusal and later independent re-registration. This changed logical-consumer
+  read is accepted; a safe lifecycle and earlier unknown-outcome preservation are not.
+  The archived publication entry proves one fail-closed operation, not a permanent global
+  enforcement hook. Do not repeat this closed publication or cleanup.
+- [MCPorter help recurrence and native recovery](mcporter-native-help-recurrence-20261102.json)
+  records an accidental `daemon restart --help` shared-daemon restart, repeating the
+  earlier October 5 caller mistake. The original current parser still checks only the
+  first argument. Official [issue 483](https://github.com/openclaw/mcporter/issues/483)
+  has complete open-state/body readback; no vendor patch or native parser repair is claimed.
+  The explicit `daemon help` route preserves PID, generation, start and socket. The
+  incorrect nearest-help Skill recipe is replaced, and original Manager isolated
+  same-ID update, rollback, forward and removal/refusal are qualified. All five old-recipe
+  samples were already safe: the five candidate samples are not proof of a measured
+  reliability improvement. Production projection remains pending signed source publication.
+  Exact pilot/native namespace cleanup retires 17 objects, preserving its first failed
+  directory-size assertion and all required public/recovery originals in bound custody.
 - Root restored its owned background Manager launch to the pre-launch **not-running**
   state through the original graceful Quit menu, verified PID/window absence and ended
   both named Cua sessions. No GUI content, source update or deployment occurred. The failed
@@ -117,6 +131,12 @@ consumer rollback or all-goal completion. Preserve complete failed originals; ve
 semantic prerequisites before expensive work and outer metadata before archive success.
 Root does not mutate foreign lanes, private stores, sessions, models or credentials,
 and introduces no controller, scheduler or temporary stage.
+
+The subsequent help-recurrence closure separates three owners: the caller's invocation,
+the locally maintained Skill reference, and the official parser. Correct the reference
+through the original same-ID owner and send the demonstrated native gap upstream;
+neither finite safe choices nor recovered new connections guarantee no recurrence.
+The unknown-outcome connection and all eight outcome obligations remain open.
 
 ## Facts
 
