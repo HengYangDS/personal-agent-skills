@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "observed_UTC": "2026-11-02T02:27:20Z",
+  "scope": "Independent original model-card/licence-source qualification for the existing OpenMontage narration task, not voice replacement, output licensing, model installation or creative/listening acceptance.",
+  "existing_media_scope": "5149dbe4a020b740c061b781c6d87796fc439c3c:provenance/agents-installed-2026-09-30.json#/native_20261026_OpenMontage_complete_existing_export_package_independent_acceptance",
+  "prior_writer_receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/OpenMontage-existing-Piper-sample-20261029/native-lessac-license-source-and-housekeeping-20261102.json",
+  "independent_prior_custody": {
+    "archive_SHA256": "d2508fb86d21ef431f8cf9c17f46c6c8cdc3c01820823900722f3fa4a891c005",
+    "archive_bytes": 1681,
+    "outer_mode_UID_GID": "0600/501/20",
+    "all_six_member_names_complete_bytes_modes_UID_GID_match": true,
+    "two_primary_file_bytes": 2325,
+    "exact_stage_absent": true,
+    "unchanged_accepted_waveform_IINA_and_failed_sample_not_replayed": true
+  },
+  "publisher": {
+    "repository": "https://huggingface.co/rhasspy/piper-voices",
+    "native_public_git_HEAD": "b4e358ffcb232591bf73a540e70f7de528e4174a",
+    "resolver": "Original git ls-remote --exit-code <repo> HEAD, closed stdin and no clone",
+    "complete_publisher_README": "publisher-README.md",
+    "declared_repository_license": "mit",
+    "individual_dataset_terms_not_overridden_by_repository_banner": true,
+    "complete_current_lessac_card_equal_prior351_bytes": true
+  },
+  "lessac_dataset": {
+    "original_URI": "https://www.cstr.ed.ac.uk/projects/blizzard/2013/lessac_blizzard2013/license.html",
+    "captured_primary_URI": "https://web.archive.org/web/20200410060121id_/http://www.cstr.ed.ac.uk:80/projects/blizzard/2013/lessac_blizzard2013/license.html",
+    "capture_timestamp": "20200410060121",
+    "all15_original_contract_clauses_read": true,
+    "source_restrictions": "Research Purposes only; named-person/organisation and manual acceptance procedure; clause3.2 non-exclusive/non-transferable/no sublicence; Research Purposes definition excludes commercial use of Materials.",
+    "qualification": "Historical original terms, not proof of a current licence granted to this user or a legal conclusion about model weights/synthetic outputs. Existing no-promotion hold remains; no material is deleted or voice choice changed."
+  },
+  "ljspeech_source_candidate": {
+    "complete_original_card": "ljspeech-medium-MODEL_CARD",
+    "source_card_declares": "US English female, one speaker, medium; trained from scratch for1000 epochs on LJ Speech; no Lessac ancestry is claimed by the card. Training claim is not an independently audited weight history.",
+    "dataset_author_primary": "https://keithito.com/LJ-Speech-Dataset/",
+    "complete_original_author_page": "original-LJ-Speech-Dataset.html",
+    "source_licence_qualification": "Author declares public domain in the US and most likely other countries; no restrictions on use; optional attribution to Keith Ito/Linda Johnson. Preserve the jurisdiction qualification, not universal worldwide clearance or invented CC0.",
+    "ready_for_production_or_installed": false
+  },
+  "changed_next_action": "Stop repeating the unavailable CSTR DNS route. Original voice owner resolves exact intended use/jurisdiction and any licence/creative approval using these complete sources, then qualifies a permitted existing voice or the source-qualified LJSpeech candidate through its original bounded listening/alignment and narration workflow. No model/voice replacement is authorised by this receipt.",
+  "unproved": [
+    "Actual user licence or separate rights clearance for Lessac",
+    "Production voice/creative approval",
+    "LJSpeech model download, native inference, listening, timing/alignment and exact recovery",
+    "Whole narration or whole eight-outcome goal completion"
+  ],
+  "custody": {
+    "root": "build/artifacts/lessac-primary-license-20261102",
+    "files": [
+      {
+        "file": "alternative-source-observation.json",
+        "bytes": 1343,
+        "SHA256": "7fbf7bf3d9f84cf2e40df7575737f0fddf353553c5c798e49bac20c11b087817",
+        "mode": "0600"
+      },
+      {
+        "file": "lessac-medium-MODEL_CARD",
+        "bytes": 351,
+        "SHA256": "ce49eb457742208166d399a40cdec2c7fa9db77960930031564ab56f12882645",
+        "mode": "0600"
+      },
+      {
+        "file": "ljspeech-medium-MODEL_CARD",
+        "bytes": 517,
+        "SHA256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+        "mode": "0600"
+      },
+      {
+        "file": "original-CSTR-research-licence-20200410.html",
+        "bytes": 31344,
+        "SHA256": "10f81c9cc347f9081c9deaa6532bda57e2f123cfee20c9c24ab5dbbe8beb1a3c",
+        "mode": "0600"
+      },
+      {
+        "file": "original-LJ-Speech-Dataset.html",
+        "bytes": 11321,
+        "SHA256": "e34022ad6170be26b411be34e79c6c44c1524e01c91175feea03d01a26f3643c",
+        "mode": "0600"
+      },
+      {
+        "file": "publisher-README.md",
+        "bytes": 497,
+        "SHA256": "33e93643fce5180886300f9f0070eeeab8af148efb8e84361f8904def80fd9fb",
+        "mode": "0600"
+      },
+      {
+        "file": "source-observation.json",
+        "bytes": 913,
+        "SHA256": "d58144c5b3f1d648fe049a6cb81d0c07ad4eee4acb9bca8561509a4cfe917032",
+        "mode": "0600"
+      }
+    ],
+    "root_mode": "0700",
+    "consumer": "Existing original OpenMontage voice licensing/narration qualification and Root independent source review",
+    "exit_condition": "Retain complete original public contract/cards and prior failures until that original voice/licensing disposition releases them; do not publish bulk in Git."
+  },
+  "retrieval_correction": "Public model-info API exceeded the initially bounded stdout buffer. No raw exception buffers were logged or unchanged query repeated. Replaced that unnecessary whole-repository metadata prerequisite with original native git HEAD selection and exact-directory/immutable-file reads; no SDK/controller installed.",
+  "housekeeping": {
+    "temporary_source_stage_created": false,
+    "retained_public_originals_not_disposable": true,
+    "prior_writer_stage_independently_absent": true,
+    "no_production_or_foreign_evidence_edit_model_download_generation_frontend_service_session_or_configuration_change": true
+  },
+  "messaging": "Additional voice-evidence handoff approval was requested, not inferred from the incident-only authorization; no voice handoff sent.",
+  "whole_goal_complete": false,
+  "review_date": "2026-11-03 or changed source/voice approval"
+}
