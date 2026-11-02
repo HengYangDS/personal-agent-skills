@@ -14,51 +14,52 @@ protected sessions, foreign work and required recovery. Do not replay accepted u
 
 ### Facts and evidence
 
-- [MLX Audio 0.6.4 complete source and original offline ASR](native-stable-supply-20261006.json#native_20261103_MLXAudio064_original_offline_ASR_and_complete_installed_source_independent_qualification)
-  now has independent acceptance: all 1,009 original files/modes and 1,018 native RECORD
-  entries qualify. In the 58-package Python 3.12.16 environment, only MLX Audio changed.
-  All 57 other constraints, extras and six command links remain. Current official PyPI
-  matches; omitted default-index encoding is a documented limit, not a silent rewrite.
-- The full original English transcript and segment text exactly retain source lineage and
-  decision ownership. Original read-only decoding yields 68,182 samples at 16 kHz:
-  4.261375 seconds, exactly the saved segment endpoint. No inference or playback was replayed.
-  Original ASR/upgrade termination and prior configuration effects remain writer-qualified.
-- All 23 selected original archive members and eight Root public captures match complete
-  bytes/modes/owners. The retired writer stage stays absent. Required originals are retained
-  by their existing consumers. All eight redundant loose Root captures are absent; only the
-  restrictive archive remains. No foreign archive, installation or model was changed.
-- The preceding complete Hermes Skill 24-file upgrade, five import ancestries, natural
-  Hermes management task, Feishu 8.4.7 and other accepted supply/read scopes remain intact.
-  Current native Manager resolves the physical library and 272 IDs; selections are unchanged.
-- RepoWise attribution/completion or native rollback remains with its sole writer.
-  Root live-index reads remain held; preserve full failures and both recovery snapshots.
+- [Current Manager metadata and complete native catalog reconciliation](agents-installed-2026-09-30.json#native_20261103_Manager1432_current_catalog_and_recovery_metadata_reconciliation)
+  corrects stale version, library and observation fields. Homebrew, the actual App bundle
+  and published resolver stamp report 1.43.2. The complete native catalog retains 272 IDs,
+  591 explicit selections, 111 undeployed packages, 58 detection entries and one empty preset.
+  Sources remain 262 Git, six imports and four separately maintained local bindings.
+- Every native ID/name/path/source-type/ref/tag/preset/selection agrees with the recovery map.
+  Signed library `d61166451faf4d0eefec727ca86ba59bc8a867ae` is published and fetched back:
+  all 699,771 map bytes and its `100644` mode match. All 3,231 other tracked blobs/modes
+  remain unchanged. The native automatic backup commit and device-local identity are preserved.
+- Only four recovery-map metadata fields change; complete predecessor objects remain in
+  signed `989fa980` with checked canonical digests. Prior UI, cutover and rollback evidence
+  retains its own exact version instead of being promoted to current 1.43.2 acceptance.
+- The current original Cua target is window 20260/PID 34116 on noncurrent Space 702.
+  Both 1,000 ms and the suggested 5,000 ms AX reads stop before Hindsight. No body or absence
+  is proved; no input/navigation was sent. Both named runs ended. Do not repeat this route.
+- Five complete public metadata originals are retained in one 41,728-byte restrictive archive,
+  with full byte/mode/owner readback and no loose captures. No private store, publisher Skill,
+  Agent choice, model, credential, protected session, installation or foreground was changed.
+- [MLX Audio 0.6.4 source and original offline ASR](native-stable-supply-20261006.json#native_20261103_MLXAudio064_original_offline_ASR_and_complete_installed_source_independent_qualification),
+  the complete Hermes Skill upgrade, five dated import ancestries, natural Hermes task,
+  Feishu 8.4.7 and all other accepted scopes remain intact. Do not replay them.
 
 ### Unproved scope and next actions
 
-- **Action 6; original native consumers:** finish existing useful/current-state, warm adoption
-  and same-owner source/dependency recovery. General ASR/TTS/voice, subtitle alignment,
-  model-weight recovery, future index overrides, private-state/xattrs and global recovery
-  do not follow from this result. Do not repeat the accepted install or ASR.
-- **Actions 0–5 and 7; existing owners:** continue complete-source successors, useful natural
-  tasks, full consumer/GUI/warm lifecycle, exact MCP/RepoWise completion, ETHOS/OpenSpec/adopter
-  proof/publication and all six MEMORY Repair2 duties, then qualified local/remote closeout.
-  Every full immediate/inherited acceptance remains in the native JSON and pinned predecessors.
+- **Action 2; original consumer owners:** full body/use/trigger/withdrawal/refusal/restoration
+  and warm/crash recovery remain required. Native detection is not Agent executable,
+  authentication or actual-session proof. Body work resumes only after a materially changed
+  supported original route/prerequisite or exact foreground authority; Humanizer upload stays deferred.
+- **Actions 0–1 and 3–7; existing owners:** finish complete-source successors, useful natural
+  tasks, full consumer lifecycle, MCP/RepoWise completion, ETHOS/OpenSpec/adopter proof/publication,
+  six MEMORY Repair2 duties, stable native use/recovery and qualified local/remote closeout.
+  Root live-index reads remain held until the sole RepoWise writer releases that boundary.
+  All immediate/inherited duties remain in the eight native JSON actions and pinned predecessors.
 
 ### Complete predecessor and retrospective
 
-Complete predecessor: signed `83bc0f5c431c17c457fcf425e27ba62e2173c21a`,
-`provenance/agents-installed-2026-09-30.md#current-checkpoint`, UTF-8 SHA256 `56ad5afc344b8e10408fb8298d408e13816cf8a55290d1149e98cb9872263d94`.
-Complete preceding JSON action 6: same commit and path `/next_actions/6`,
-raw UTF-8 SHA256 `26470aa5234756b0e1a722bfa4b8a0907ea5b9db735188c11b04872f669fb100`. Only action 6 and this checkpoint change;
-all seven other actions, other JSON values and Markdown outside this checkpoint remain intact.
+Complete predecessor: signed `c2da9233fc8d140905e0bac3b68bf1427039ce31`,
+`provenance/agents-installed-2026-09-30.md#current-checkpoint`, UTF-8 SHA256 `65b17815e1de71777ebb8b038e309510ca70a14a6113baade4c396034fc96610`.
+Complete preceding facts and action 2 stay at that signed JSON `/facts` and `/next_actions/2`;
+the new receipt retains their exact digests. Seven other actions and all remaining history
+are unchanged. This scoped timestamp does not freshly verify the entire historical inventory.
 
-The current review records substantive installed-source and actual-result acceptance,
-not another inventory. The writer retired its stage during Root inspection; Root switched
-once to the preserved archive instead of recreating state. Native decoding resolved the
-raw-clock difference without replaying inference or changing acceptance. No source surgery,
-controller, bulk install, protected-session restart or foreground takeover follows.
-Next: finish this signed publication/readback; exact capture cleanup is verified. Advance only
-changed original-consumer evidence. Review after about 60 active minutes or before closeout.
+This review closes a concrete stale-current-state defect rather than another installation.
+Partial off-Space AX output changes the strategy: no repeated input, Space movement, cache
+reset or protected-session restart. Continue only changed original-consumer evidence;
+review after about 60 active minutes or before closeout. Every outcome remains open.
 
 ## Facts
 
