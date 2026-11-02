@@ -8,59 +8,46 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-`/next_actions/0` through `/next_actions/7` owns complete current owner/action/acceptance boundaries.
-Preserve complete sources, IDs, explicit/manual/disabled choices, models, credentials,
-protected sessions, foreign work and required recovery. Do not replay accepted unchanged work.
+`/next_actions/0` through `/next_actions/7` preserves the complete owner/action/acceptance boundaries.
+Preserve full publisher sources, IDs, explicit/manual/disabled choices and protected native state.
 
 ### Facts and evidence
 
-- [Current context-mode fork CI and stable boundary](capability-admission/context-mode-native-index-recovery-20261028.json#native_20261103_Root_current_three_OS_CI_and_original_stable_boundary)
-  independently qualifies original run 41454525916 at signed source `ba468e1`.
-  All actual checkouts use merge `b5f4806`; its complete tree equals the signed head.
-  Full original logs and selected source blobs agree, not merely the green badge.
-
-| Original platform | Server tests | Packaging tests | Full-suite passed | Skipped |
-| ----------------- | -----------: | --------------: | ----------------: | ------: |
-| macOS             |          509 |              14 |             4,735 |      19 |
-| Linux             |          509 |              14 |             4,728 |      26 |
-| Windows           |          509 |              14 |             4,721 |      36 |
-
-- All three native Bash commands retain pipefail and capture actual full-suite exit zero.
-  The static tee-status concern was corrected from these original invocations, without
-  inventing a vendor fix. Native typecheck/build/bundle/invariant steps pass.
-  Platform skips remain; no global coverage, production-use or runtime-history claim follows.
-- Native installed/latest stable remains 1.0.169; 2.0.0-next.29 is not installed. The necessary
-  four-file exception and all indices/clients remain untouched. The author repository still
-  disables issue/PR contributions; fork qualification is not official adoption.
-- Eight full public originals, including six native logZip members, remain in one restrictive
-  102,942-byte archive. All eight duplicate captures and the exact stage are absent.
-  The already-correct open, nondraft fork PR is attached, not rewritten or merged unnecessarily.
-- Earlier supplier, Manager, RepoWise, MLX Audio and other results remain at their original
-  receipts. No accepted CI/test/task, package update or user-session operation was replayed.
+- [Original plan entrypoint prerequisite](skill-stack-doctor/hermes-import-official-ancestry-20261103.json#native_20261103_original_plan_dispatch_isolated_namespace_refusal)
+  now records actual native PM metadata and complete refused controls. The fresh test namespace
+  has no selected test interpreter/dependency generation; the real installation retains its
+  committed runtime. The original launcher refuses before handler/task acceptance. This does
+  not establish a broken production installation or authorize `hermes pm repair`.
+- All five imported publisher entries, IDs and Hermes choices remain. No removed historical
+  source is pinned and the selected OpenAI PDF is not overwritten by a different publisher.
+- Ten complete public originals and ten native AppleDouble members remain in one 3,412-byte
+  restrictive archive. Ten duplicate captures, one generated public default SOUL and twelve
+  empty owned directories are absent. Native source, library and foreign state are preserved.
+- Earlier context-mode three-platform CI and supplier/consumer results remain at their
+  signed original receipts; they were not replayed or expanded into full runtime acceptance.
 
 ### Unproved scope and next actions
 
-- **Action 6; existing native owners:** pending exact Hermes handoff, warm-client refresh,
-  historical recovery, official adoption and next-stable full-package qualification/
-  four-file-exception retirement remain required. Preserve foreign/in-flight state and choices.
-- **Actions 0–7; existing owners:** complete useful sources/triggering, actual body/use/
-  withdrawal/refusal/restoration, MCP/RepoWise warm/CJK completion, ETHOS/OpenSpec/adopter
-  proof/publication, six MEMORY Repair2 duties, stable use/recovery and exact closeout remain.
-  Root live-index and deferred foreground boundaries are unchanged.
+- **Action 0; existing Hermes source/runtime owner:** qualify native dependency/state scope,
+  original plan dispatch and useful task/read/withdraw/refuse/restore. The pending exact
+  handoff decision remains; no message was sent. Do not build a larger dev/test environment,
+  bypass the original runner or patch production merely to make this fixture pass.
+- **Actions 0–7; original owners:** complete official successors/update channels, useful
+  triggering, actual consumer transactions, MCP/85-page RepoWise freshness, ETHOS/OpenSpec
+  source/adopter proof, all six MEMORY Repair2, stable native recovery and exact closeout.
+  Live-index and deferred foreground boundaries remain unchanged.
 
 ### Complete predecessor and retrospective
 
-Complete preceding checkpoint: signed `db2a86988dd7921ff3e5ae4cb9d1dd277125b214`,
-`provenance/agents-installed-2026-09-30.md#current-checkpoint`,
-UTF-8 SHA256 `61e2ed043b4ec8328cc9df009e139e8e8080836ccfa27898e1806554a057260d`. Complete preceding action 6 and every inherited supplier/recovery
-duty remain at that signed `provenance/agents-installed-2026-09-30.json` `/next_actions/6`,
-raw UTF-8 SHA256 `689e1ef592bf86cefa662595d5326b17634c753d5199f7ba9c60d2872f873fc8`. Only action 6 and this checkpoint change;
-the seven other actions, facts, library and historical receipts remain unchanged.
+Complete preceding checkpoint and action 0: signed `0b95532990e93a33264c5260f32c982af546a3fc`,
+`provenance/agents-installed-2026-09-30.md#current-checkpoint`, UTF-8 SHA256 `d11e009fd13618583db4307ef7d49497b29cba940f21d242d4cb137ba7d59d91`;
+`provenance/agents-installed-2026-09-30.json` `/next_actions/0`, raw UTF-8 SHA256 `d8713ac8c0ea9613e8de17c4e32c274d7c093fb9d0d229f17d1f451fc36a83fe`.
+Only action 0 and this checkpoint change; every other action, fact and earlier receipt remains.
 
-Active-work review at 2026-11-02 22:43:04 UTC qualified changed original CI evidence,
-the actual checked tree/native exits, and exact capture retirement after complete custody.
-The next step is original-consumer recovery, not another installation or CI controller.
-Review after about 60 active minutes or before closeout; the full goal remains open.
+Active-work review at 2026-11-02 23:07:25 UTC distinguishes actual namespace refusal from
+production health. Stop these unchanged entries; the next prerequisite is a qualified native
+owner transaction, not more raw-interpreter controls or an automatic dependency install.
+Review after about 60 active minutes or before closeout; no whole-goal completion is claimed.
 
 ## Facts
 
