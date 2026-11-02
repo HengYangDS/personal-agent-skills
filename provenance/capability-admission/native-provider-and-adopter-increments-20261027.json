@@ -1476,5 +1476,128 @@
       "rejected_derived_bundle_SHA256": "6ef829331512eec5afb4ee16f5e38687da48d2690842e8383daa0d7d043b92d5",
       "no_unique_original_or_failed_evidence_loss": true
     }
+  },
+  "native_20261103_Semantica_current_two_source_complete_Root_MCP_and_incoming_references_acceptance": {
+    "observed_at_utc": "2026-11-02T16:36:42.515418+00:00",
+    "scope": "Two retained complete current-source original Root Semantica MCP node reads plus two incoming one-hop reference observations; no MCP replay/write/lifecycle operation",
+    "native_owner": "Original configured Root Semantica MCP query_graph plus original ctx_execute_file derivation; canonical graph/provenance remain with the existing writer",
+    "sources": [
+      {
+        "path": "/Users/yheng/Documents/Obsidian Vault/Home.md",
+        "id": "document:file:///Users/yheng/Documents/Obsidian%20Vault/Home.md#sha256=a1579cb3a85033bbfaf6b1e6897d494bc433d4e4a7dc2717b5559fa4cb57dbe7",
+        "bytes": 2171,
+        "SHA256": "a1579cb3a85033bbfaf6b1e6897d494bc433d4e4a7dc2717b5559fa4cb57dbe7",
+        "complete_native_content_and_metadata_content_equal_source": true,
+        "all_metadata_fields": 11,
+        "all_required_metadata_equal_canonical_public_receipt": true,
+        "complete_line_range": [
+          1,
+          38
+        ],
+        "current_source_bytes_mode_owner_inode_mtime_preserved": true,
+        "historical_source_role_and_unspecified_authorship_not_promoted": true
+      },
+      {
+        "path": "/Users/yheng/Documents/Obsidian Vault/Inbox/Obsidian CLI source.md",
+        "id": "document:file:///Users/yheng/Documents/Obsidian%20Vault/Inbox/Obsidian%20CLI%20source.md#sha256=abb3495c787c75e6fc77999cc3432785f4c037881d732a6758f5d013e8f13d1b",
+        "bytes": 907,
+        "SHA256": "abb3495c787c75e6fc77999cc3432785f4c037881d732a6758f5d013e8f13d1b",
+        "complete_native_content_and_metadata_content_equal_source": true,
+        "all_metadata_fields": 11,
+        "all_required_metadata_equal_canonical_public_receipt": true,
+        "complete_line_range": [
+          1,
+          16
+        ],
+        "current_source_bytes_mode_owner_inode_mtime_preserved": true,
+        "historical_source_role_and_unspecified_authorship_not_promoted": true
+      }
+    ],
+    "references": [
+      {
+        "source_id": "document:file:///Users/yheng/Documents/Obsidian%20Vault/Knowledge/Personal%20knowledge%20architecture.md#sha256=d73a7545b41036b2f8bd25e486b590f86f9b510fe916f81e6afffcfb4b9f66d8",
+        "target_id": "document:file:///Users/yheng/Documents/Obsidian%20Vault/Home.md#sha256=a1579cb3a85033bbfaf6b1e6897d494bc433d4e4a7dc2717b5559fa4cb57dbe7",
+        "relationship": "references",
+        "observed_direction_from_child": "in",
+        "hop": 1,
+        "complete_returned_parent_body_equal_current_source": true,
+        "parent_bytes": 2338,
+        "canonical_edge_id_writer_qualified_only": "references:c195bdf94fa94576a7b3ce7b3d6b7e578a366f6fd5440fbdf8ad3a00104b3909",
+        "edge_ids_weights_properties_not_exposed_by_MCP": true
+      },
+      {
+        "source_id": "document:file:///Users/yheng/Documents/Obsidian%20Vault/Knowledge/Personal%20knowledge%20architecture.md#sha256=d73a7545b41036b2f8bd25e486b590f86f9b510fe916f81e6afffcfb4b9f66d8",
+        "target_id": "document:file:///Users/yheng/Documents/Obsidian%20Vault/Inbox/Obsidian%20CLI%20source.md#sha256=abb3495c787c75e6fc77999cc3432785f4c037881d732a6758f5d013e8f13d1b",
+        "relationship": "references",
+        "observed_direction_from_child": "in",
+        "hop": 1,
+        "complete_returned_parent_body_equal_current_source": true,
+        "parent_bytes": 2338,
+        "canonical_edge_id_writer_qualified_only": "references:c0decfab45feded8442c800f15f055f25cc48712fb430212e779e5a9a79c6f5b",
+        "edge_ids_weights_properties_not_exposed_by_MCP": true
+      }
+    ],
+    "refusal_and_lifecycle_boundary": {
+      "complete_original_preserved": true,
+      "isError": true,
+      "not_replayed_per_native_message": true,
+      "later_separate_operations_succeed": true,
+      "no_general_lifecycle_or_unknown_outcome_recovery_proved": true
+    },
+    "canonical_public_receipt": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Semantica-native-source-lifecycle-20261027T0650Z/vault-map-current-two-20261102-acceptance-and-exact-housekeeping.json",
+      "bytes": 16469,
+      "SHA256": "d24aee392de3089efca7b51d58f1199ebd5e2534e3a00110ff089a5416c628bc",
+      "canonical_store_full_persisted_edges_and_private_recovery_writer_qualified_only": true
+    },
+    "public_original_custody": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/semantica-current-map-root-20261103/originals.zip",
+      "bytes": 10947,
+      "SHA256": "6abed4a4f0896dcd418732263ff147dff7e937eaaed4d765d8d71fd1bd6687d5",
+      "mode": "0o600",
+      "UID_GID": [
+        501,
+        20
+      ],
+      "all3_full_original_bytes_and_encoded_modes_equal": true,
+      "custody_path": "/Users/yheng/projects/personal-agent-skills/build/evidence/semantica-current-map-root-20261103/custody.json",
+      "custody_SHA256": "555c81d1b79d6160baf2bceef295b8d610cf664e628ed625bba9359933891d4a",
+      "complete_original_files": 3,
+      "complete_retained_MCP_results": 5,
+      "exact_housekeeping": {
+        "retired_files": 3,
+        "retired_loose_bytes": 41730,
+        "all_exact_created_loose_paths_lstat_absent": true,
+        "complete_originals_retained_in_zip": true,
+        "foreign_siblings_sources_private_stores_and_archives_preserved": true
+      },
+      "consumer": "Existing Root original Semantica consumer/source-lifecycle and MEMORY qualification, plus required failure/custody evidence",
+      "release_condition": "Retain complete originals and refusal until the existing source-lifecycle/MEMORY consumer accepts source-version/unknown-outcome/recovery and releases the exact original; no age-based deletion",
+      "review_date": "2026-11-03",
+      "private_graph_DB_and_archive_bodies_not_opened": true,
+      "custody_plane": "Existing named ignored build/evidence consumer, not a published bulk or permanent archive"
+    },
+    "historical_host_installation_claims_original_authorship_and_general_freshness_not_promoted": true,
+    "complete_predecessor": {
+      "commit": "66a192ddc1f89f9b7a704793134f555ed22cc54d",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/5",
+      "action_UTF8SHA256": "534d2cb18b95e43006915c3a84f98371fe39a0fbdd3f36c478dbf47dccff85c7"
+    },
+    "complete_predecessor_checkpoint": {
+      "commit": "66a192ddc1f89f9b7a704793134f555ed22cc54d",
+      "path": "provenance/agents-installed-2026-09-30.md",
+      "section": "Current checkpoint",
+      "selected_UTF8SHA256": "cc6a64ea486023b02e99170e4556a5aed300e49d10e66ce013bf23d7f962ab23"
+    },
+    "unproved": [
+      "All six MEMORY Repair2 and original unknown-outcome connection",
+      "Source-version withdrawal/refusal/restoration and future refresh/revocation",
+      "Production crash/full private history/vector recovery and full-corpus usefulness",
+      "Canonical private graph/database/provenance preservation and full persisted edge IDs/weights/properties",
+      "Private archive/recovery contents and whole graph freshness"
+    ],
+    "next_action": "Existing lifecycle/MEMORY writer qualifies exact request/result correlation for the independent unknown-outcome connection and source-version withdrawal/refusal/restoration. Reuse these two full current-source bodies and incoming references; do not replay the canonical publication, successful reads or shared restart.",
+    "whole_goal_complete": false
   }
 }

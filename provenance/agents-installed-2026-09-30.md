@@ -43,6 +43,15 @@ sessions/models, credentials, foreign work and required recovery.
   All 42 complete captures are preserved in restrictive custody; exact loose files are absent.
   Neither this failed input nor successful navigation proves new full-character GUI,
   useful-task or warm consumer acceptance. Do not repeat unchanged failed input routes.
+- [Two current Semantica source editions and incoming references](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261103_Semantica_current_two_source_complete_Root_MCP_and_incoming_references_acceptance)
+  close the exact original Root-reader gap: Home is 2,171 bytes and the CLI source is 907 bytes;
+  both complete bodies, all 11 metadata fields and current source bytes agree. Each incoming
+  one-hop reference runs from the parent/index to its child, and the complete 2,338-byte returned
+  parent source agrees with disk. Historical source roles/dates and unspecified authorship stay
+  qualified. The initial no-replay generation refusal is preserved; four separate later reads
+  succeed without a Root restart, registration or write. General lifecycle and the independent
+  unknown-outcome connection are not proved. All three complete public originals remain in
+  restrictive custody; the three created loose files, totaling 41,730 bytes, are absent.
 - Original Homebrew freshly reports Feishu `8.4.7,3721df38`, installed and not outdated.
   The accepted [native supply receipt](native-stable-supply-20261006.json) retains source,
   recovery and the human-accepted scanner limitations. No reinstall, launch, account
@@ -64,7 +73,8 @@ sessions/models, credentials, foreign work and required recovery.
    Keep every complete result, consent, GUI, provider/model and context-mode adoption duty.
 5. **ETHOS/OpenSpec/adopters; action 4 — original writers:** finish full proof, unchanged
    95% coverage, Python matrix, Attestation, hosted delivery, landing and authorized retirement.
-6. **MEMORY; action 5 — original owner:** close all six Repair2, original browser/citations,
+6. **MEMORY; action 5 — original owner:** reuse the two accepted current-source bodies and
+   incoming references; close all six Repair2, original unknown-outcome correlation, browser/citations,
    whole-chain identity/budget, source-version and native replacement/recovery gates.
 7. **Stable supply; action 6 — original owners:** finish loaded-consumer, cold/warm/global
    and retained-state recovery. Accepted supply is not another installation request.
@@ -74,19 +84,19 @@ sessions/models, credentials, foreign work and required recovery.
 ### Complete predecessor and retrospective
 
 The complete preceding checkpoint and all eight contracts remain at signed
-b9b6534782efb8ce8a34aa3765db5fefb46d3539: `provenance/agents-installed-2026-09-30.md#current-checkpoint`
-(selected checkpoint UTF-8 SHA256 `a1358a76e751f9a822a8444dd7c8da22608b41e681ed8f4f3cdf71a1f66d5dde`) and
-`provenance/agents-installed-2026-09-30.json#/next_actions`. Only action 3 changes;
+66a192ddc1f89f9b7a704793134f555ed22cc54d: `provenance/agents-installed-2026-09-30.md#current-checkpoint`
+(selected checkpoint UTF-8 SHA256 `cc6a64ea486023b02e99170e4556a5aed300e49d10e66ce013bf23d7f962ab23`) and
+`provenance/agents-installed-2026-09-30.json#/next_actions`. Only action 5 changes;
 all other actions and Markdown outside this checkpoint retain exact bytes. No requirement,
 accepted result, caller failure or unique recovery is deleted by this forward update.
 
-The preceding turn rechecked accepted supply without a new cutover. This batch accepts
-a real changed installation through its original writer: complete publisher bytes/modes, native
-Python, versions and entrypoints are independently verified. Diagnosed caller failures are retained
-and corrected without vendor changes. UV acceptance is not original MCP/container, final prose
-freshness or full-history recovery; the next action remains with the sole service writer.
-No accepted model task, rollback or private-store read is replayed. No new manager, controller,
-scheduler, credential or protected lifecycle effect occurs.
+This batch consumes the retained successful original MCP responses instead of repeating them.
+Complete source bodies, metadata and directed references now close the exact current-reader gap;
+private-store preservation and persisted edge properties remain with the canonical writer.
+The first generation refusal and a read-only caller filename error are retained, not concealed.
+Fresh Homebrew metadata confirms the already accepted Feishu installation; it is not reinstalled.
+Two reads and publication do not close MEMORY or the eight-outcome goal. No new manager,
+controller, scheduler, credential, model, foreground or protected lifecycle effect occurs.
 Next review: after about 60 minutes of further active work or before closeout.
 
 ## Facts
