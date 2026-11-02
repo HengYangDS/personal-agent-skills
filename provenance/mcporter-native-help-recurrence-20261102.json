@@ -255,5 +255,200 @@
         "unchanged_refusal_not_replayed": true
       }
     }
+  },
+  "full_original_native_qualification_20261102": {
+    "scope": "Original full local source/check/test qualification and official review readiness; not merged/released/installed parser prevention, complete CI matrix or original unknown-outcome recovery.",
+    "complete_predecessor": "c0fbae06827dae845b8f34c2bd8884228877e775:provenance/mcporter-native-help-recurrence-20261102.json",
+    "candidate_head": "afd5e0bde2cdf59940d8b9a269520b91e0a480ce",
+    "source_base": "8ba0ef967805b8d3fca7a9bc47c725a476e1282b",
+    "source_identity": {
+      "files": 585,
+      "bytes": 4335000,
+      "all585_complete_Git_blobs_bytes_executable_modes_equal": true,
+      "source_archive_SHA256": "f91a684e42fa39e19ac8d15f3f0436340dd3c66ac6291689fb1d5ba344f50031",
+      "source_tests_lock_overrides_and_author_SDK_patch_unmodified": true
+    },
+    "original_runtime": {
+      "platform": "macOS arm64",
+      "Node": "26.13.0_2",
+      "pnpm": "10.34.6",
+      "Vitest": "5.0.5",
+      "frozen_lock_install_exit": 0,
+      "project_pins_preserved": true,
+      "not_a_new_global_installation": true
+    },
+    "native_results": {
+      "check_exit": 0,
+      "format_inputs": 561,
+      "lint_inputs": 481,
+      "lint_warnings_errors": [
+        0,
+        0
+      ],
+      "typecheck_exit": 0,
+      "test_exit": 0,
+      "test_files": 257,
+      "total_tests": 2350,
+      "passed": 2323,
+      "failed": 0,
+      "skipped": 27,
+      "changed_regression_passed": 26,
+      "test_report_SHA256": "1110a79f0fb14ca4a69e0cdb88006078e6539048ad98e4689546c8750cf957be",
+      "complete_operations": [
+        {
+          "operation": "original-check-native-checkout",
+          "command": [
+            "/opt/homebrew/Cellar/node/26.13.0_2/bin/node",
+            "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mcporter-pr484-full-native-qualification-20261102/pnpm-executor/bin/pnpm.cjs",
+            "check"
+          ],
+          "cwd": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mcporter-pr484-full-native-qualification-20261102/source",
+          "PID": 76332,
+          "exit": 0,
+          "timed_out": false,
+          "seconds": 4.914,
+          "child_umask": "022",
+          "extra_sandbox": false,
+          "native_fixture_Git_boundary": true,
+          "original_commands_source_config_and_tests_unmodified": true
+        },
+        {
+          "operation": "original-full-test-native-checkout",
+          "command": [
+            "/opt/homebrew/Cellar/node/26.13.0_2/bin/node",
+            "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mcporter-pr484-full-native-qualification-20261102/pnpm-executor/bin/pnpm.cjs",
+            "test",
+            "--maxWorkers=2",
+            "--reporter=json",
+            "--outputFile=../evidence/original-full-test-native-checkout-report.json"
+          ],
+          "cwd": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mcporter-pr484-full-native-qualification-20261102/source",
+          "PID": 76579,
+          "exit": 0,
+          "timed_out": false,
+          "seconds": 100.042,
+          "child_umask": "022",
+          "extra_sandbox": false,
+          "native_fixture_Git_boundary": true,
+          "original_commands_source_config_and_tests_unmodified": true
+        }
+      ],
+      "whole_remote_CI_or_other_platforms_accepted": false
+    },
+    "caller_failures": {
+      "initial_extra_sandbox_and_umask077": "2350 tests:2272 passed,44 failed,34 pending; native process inspection/retirement refused and six0755 assertions saw0700. This was an invalid caller context, not candidate regression. Complete failed output/report retained.",
+      "archive_without_Git_boundary": "Both default and explicit-ignore formatting selected zero files under the ignored ancestor build directory; neither was accepted.",
+      "corrected_native_context": "Restore the existing unrestricted execution context, original native fixture HOME/XDG/daemon isolation and child umask022; initialize fixture-only native Git metadata matching normal CI discovery. Original pnpm check then selects561 files and passes. No sources, tests, formatter rules, installed policies or credentials changed.",
+      "public_report_mode": "Vitest generated the public report0644 inside0700 evidence; tightened to0600 before custody. Standard streams were created0600. No broad owner-only-before-write claim.",
+      "first_archive_verifier": "Omitted native AppleDouble members. Same archive retained; all55 originals match full bytes/modes/owners and55 native metadata members have original bindings/magic. Full failed verifier record retained."
+    },
+    "unchanged_baseline_security": {
+      "dependency_count": 313,
+      "moderate_DoS": [
+        {
+          "package": "minimatch",
+          "version": "10.2.6",
+          "advisory": "GHSA-g3hv-75wg-m249"
+        },
+        {
+          "package": "glob",
+          "version": "13.0.6",
+          "advisory": "GHSA-3g3m-2fjr-6pw4"
+        }
+      ],
+      "candidate_dependency_changes": false,
+      "official_pnpm_executor_advisory_query_empty": true
+    },
+    "official_review": {
+      "URL": "https://github.com/openclaw/mcporter/pull/484",
+      "state": "open",
+      "draft": false,
+      "ready_readback_UTC": "2026-11-02T05:15:23Z",
+      "original_gh_pr_ready_exit": 0,
+      "head_preserved": "afd5e0bde2cdf59940d8b9a269520b91e0a480ce",
+      "complete_local_results_comment_URL": "https://github.com/openclaw/mcporter/pull/484#issuecomment-6569656724",
+      "complete_remote_comment_body_equal": true,
+      "body_SHA256": "1e054b95dd0125ebfc2d8f42a546a60c6e491143301a659f21b865f4d940f36d",
+      "upstream_native_CI": "action_required at run41375558958; local results do not qualify matrix coverage/release/installed-package jobs",
+      "current_original_CI_workflow_runs": [
+        {
+          "conclusion": "action_required",
+          "event": "pull_request",
+          "head_sha": "afd5e0bde2cdf59940d8b9a269520b91e0a480ce",
+          "html_url": "https://github.com/openclaw/mcporter/actions/runs/41375558958",
+          "id": 41375558958,
+          "name": "CI",
+          "status": "completed"
+        }
+      ],
+      "target_workflow_success_not_build_matrix_acceptance": true
+    },
+    "remote_qualification_attempt": {
+      "fork": "HengYangDS/mcporter",
+      "workflow_dispatch": "Native404:workflow absent from default branch despite complete original ci.yml file; no source workflow/permission changes.",
+      "temporary_same_fork_PR": "https://github.com/HengYangDS/mcporter/pull/1",
+      "state": "closed",
+      "closed_UTC": "2026-11-02T04:47:25Z",
+      "merged": false,
+      "App_attachment_removed": true,
+      "branch_preserved_for_official_PR484": true,
+      "no_native_Actions_run_observed": true,
+      "third_party_check_suites_terminal_status_unproved": true
+    },
+    "custody": {
+      "root": "build/artifacts/mcporter-nested-help-20261102/full-native-qualification-20261102",
+      "archive": "build/artifacts/mcporter-nested-help-20261102/full-native-qualification-20261102/complete-original-source-native-checks-and-failures.tar.gz",
+      "bytes": 6645760,
+      "SHA256": "434200fbf630195594a16821b5ff237e435b10a38ebfff964a41df09e871079c",
+      "mode_UID_GID": "0600/501/20",
+      "original_members": 55,
+      "native_AppleDouble_members": 55,
+      "complete_originals_bytes_modes_owners_equal": true,
+      "complete_native_metadata_read_and_bound": true,
+      "consumer": "Official MCPorter PR484 and released-stable/affected native-consumer qualification",
+      "exit_condition": "Retain complete original source/executor archives, original pinned lock audit, invalid caller failures, original full checks/tests and exact cleanup until official stable and original affected-consumer recovery release them. No HOME, tmp, runtime/auth store or dependency cache body is archived."
+    },
+    "housekeeping": {
+      "five_exact_test_orphans_retired": true,
+      "each_birth_script_cwd_namespace_revalidated": true,
+      "generic_stop_stdout_not_exit_proof": true,
+      "three_plus_two_auth_namespaces_retired_metadata_only": true,
+      "five_exact_empty_skipped_suite_roots_retired_with_rmdir": true,
+      "test_orphan_keys_not_read_hashed_exported": true,
+      "fixture": {
+        "root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/mcporter-pr484-full-native-qualification-20261102",
+        "exact_root_lstat_absent": true,
+        "objects_removed": 28555,
+        "regular_file_bytes": 665709995,
+        "no_follow_symlink_targets_preserved": true,
+        "source_and_all_required_public_originals_preserved_in_verified_archive": "434200fbf630195594a16821b5ff237e435b10a38ebfff964a41df09e871079c",
+        "private_generated_bodies_not_read_hashed_or_exported": true,
+        "temporary_Git_metadata_and_fixture_bin_binding_retired": true,
+        "unchanged_user_host_bindings": true,
+        "metadata_manifest_bytes": 8771443,
+        "metadata_manifest_SHA256": "c3ab37da37e87ce9d09aba2d10411ffaa689de73728c682c32f03c2bf6da145c"
+      },
+      "exact_user_protected_process_starts_preserved": {
+        "79232": "2026-11-02 09:20:07 Asia/Shanghai",
+        "92612": "2026-11-01 20:06:42 Asia/Shanghai",
+        "95789": "2026-11-01 20:09:06 Asia/Shanghai"
+      }
+    },
+    "progress_preimage": {
+      "commit": "c0fbae06827dae845b8f34c2bd8884228877e775",
+      "action_path": "provenance/agents-installed-2026-09-30.json#/next_actions/3",
+      "action_UTF8_SHA256": "c866ba130d9cb844a003898c0949f25e89657c80ec89b7740e51880e11959ccc",
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md#current-checkpoint",
+      "checkpoint_UTF8_SHA256": "c4683ac0b132101b45e69970968a8395a52c4d0d1189ab3f3bdcc3d0cb96e285"
+    },
+    "next_action": "Official maintainer authorizes full original CI and reviews PR484. Qualify the released stable native package plus retained-state affected-consumer lifecycle before installation changes; keep original unknown outcome and source/packaging versus loaded context-mode boundaries open. No rerun of unchanged passing local checks, installed patch, additional contribution fork or protected restart.",
+    "review_date": "2026-11-03 or changed official source/CI/release/consumer evidence",
+    "whole_goal_complete": false,
+    "source_review": {
+      "scope": "Independent current read of the exact two complete candidate source/test files and original no-help dispatch; not a broader platform/release audit.",
+      "blocking_findings": [],
+      "mechanism": "Existing isHelpToken predicate runs before constructing DaemonClient; no-help start/status/stop/restart/migrate branches are unchanged. Full original regression asserts all lifecycle/helper construction/permission effects remain absent on help, while original controls remain passing.",
+      "full_declared_CI_matrices_released_artifact_and_native_package_smokes_unproved": true
+    }
   }
 }

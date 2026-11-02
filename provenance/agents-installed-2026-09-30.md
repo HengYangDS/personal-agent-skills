@@ -9,91 +9,42 @@ separate acceptance.
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
 at `/next_actions/0` through `/next_actions/7` owns their complete actions, dependencies
-and acceptance. Preserve full sources, explicit choices, native sessions/models,
-foreign work and required recovery. Source, useful work, natural selection,
-loaded-code adoption and recovery are independent.
+and acceptance. Preserve complete sources, explicit choices, native sessions/models,
+credentials, foreign work and required recovery. Source, useful work, natural selection,
+loaded-code adoption and recovery remain separate.
 
 ### Facts and evidence
 
-- [Current Duo exports and withdrawn selection](skill-stack-doctor/duo-continuation-correction-20261028.json#/native_20261102_current_export_and_withdrawn_selection)
-  qualify the official v1.3.2 fresh-context update through original no-force full export,
-  exact directory rollback and restoration. Both actual native exports preserve seven
-  complete files/modes/owners; domain-modeling is absent and remains withdrawn. Its
-  historical recovery row no longer instructs ordinary restoration. Signed library
-  `871da8e` has complete changed-map remote acceptance; all 272 rows/591 choices remain
-  unchanged. Twenty-seven public originals remain in bound 0600 custody, and exactly
-  38 stage objects are retired. No cold-loader replay, plugin activation, auth, current
-  plugin-version qualification or original warm-body/invocation acceptance is claimed.
-- [Domain-modeling source recovery](domain-modeling/lineage.json#/native_Git_source_recovery_20261102)
-  reconciles the real native local binding and stale direct-official recovery claim.
-  Latest stable v1.3.2 keeps all four complete publisher files unchanged; original
-  no-force Git delivery preserves the root MIT notice, same ID, all 591 choices and
-  15 full targets. Native removal refuses reading; snapshot restoration retains the
-  Git binding without local rebind, full five files and empty Default. Signed library
-  `afda485` has complete remote blob/mode acceptance. All 51 public originals and the
-  verified snapshot bundle remain in bound 0600 custody; exactly 200 stage/namespace
-  objects are retired. This is not Agent dispatch, warm adoption or update of the
-  separate original Duo consumer duties; its domain-modeling export is withdrawn.
-- [Signed duplicate-owner retirement](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_signed_duplicate_owner_retirement_independent_acceptance)
-  qualifies both signed local savepoints, four complete postimages/deletion/modes,
-  exact AST removals and full profile parity. Original summary/JUnit agree on 23 passes;
-  both real CLI controls pass. Native prove readiness still exits 1 with verdict block,
-  1,181 gaps and 43 oversized files under the mandatory 500-ELOC owner. It did not execute
-  proof. Last whole coverage remains 78.20%, below unchanged 95%; hosted landing,
-  producer migration and exact retirement remain unproved. Do not replay this increment.
-- [Complete Playwright predecessor custody and mode correction](native-stable-supply-20261006.json#/native_20261102_Playwright_complete_predecessors_and_outer_mode_gap_independent_qualification)
-  independently matches both full official bottles, all 492 native members and both
-  complete remote tap formulas. Sixteen complete original/failure bodies remain archived.
-  The original writer corrected outer archive 0644 to 0600; bytes, members and UID/GID
-  are unchanged. Native Brew still lists CLI 0.1.23 and MCP 0.0.84. Distribution custody
-  is not executed native rollback or warm-consumer recovery. The writer qualifies
-  owner-only creation and both outer/member gates; Root verifies the resulting archive,
-  not an OS-wide prevention hook.
-- [Empty retained Git input and official question](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_Root_empty_Git_input_refusal_original_custody_and_official_question)
-  preserves the original public SDK failure: complete stdout starts with zero Git rows
-  and paths, and later reports zero targeted blame files. The writer qualifies four
-  empty Git tables beside 15,305 old metric rows. No current health report or public
-  persistence was produced. All 15 complete archive originals/modes, six released
-  duplicate SQLite paths and the 1,995-byte official PR5207 question have independent
-  readback. Original 67-table/1,810-vector preservation remains writer-qualified.
-  Matching refs and old scores do not establish reusable Git input or current scoring.
-  Do not repeat FULL, unsafe index-only, this empty-input SDK or frontend detours.
-- Context-mode's accepted source/packaging guards and four-file installation remain
-  qualified at [the existing receipt](capability-admission/context-mode-embedded-native-reload-20261102.json).
-  Root's original process predates the repair; current loaded-code adoption remains
-  **unproved**. No protected parent/session restart, safety-refusal bypass or independent
-  global replacement guarantee. Other accepted Skills/native supply remains at its
-  complete predecessor references; Humanizer is still **not uploaded** and foreground-deferred.
-
-- [Typed-source public custody and current Root reader](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_Semantica_typed_source_public_custody_and_Root_cached_reader_independent_acceptance)
-  independently verifies the complete public receipt/archive, restrictive outer metadata,
-  all 38 released paths and exactly three retained files. The original writer qualifies
-  the two authorization records and private graph/provenance preservation. Root's current
-  original MCP reader subsequently returned both new source-record fields after native
-  generation refusal and later independent re-registration. This changed logical-consumer
-  read is accepted; a safe lifecycle and earlier unknown-outcome preservation are not.
-  The archived publication entry proves one fail-closed operation, not a permanent global
-  enforcement hook. Do not repeat this closed publication or cleanup.
-- [MCPorter help recurrence and native recovery](mcporter-native-help-recurrence-20261102.json)
-  records an accidental `daemon restart --help` shared-daemon restart, repeating the
-  earlier October 5 caller mistake. The original current parser still checks only the
-  first argument. Official [issue 483](https://github.com/openclaw/mcporter/issues/483)
-  has complete open-state/body readback; no vendor patch or native parser repair is claimed.
-  The explicit `daemon help` route preserves PID, generation, start and socket. The
-  incorrect nearest-help Skill recipe is replaced, and original Manager isolated
-  same-ID update, rollback, forward and removal/refusal are qualified. All five old-recipe
-  samples were already safe: the five candidate samples are not proof of a measured
-  reliability improvement. Signed source `383dbf0` and library `5adfeaf` have complete
-  remote blob/mode acceptance. Original same-ID update and actual Codex path full reading,
-  withdrawal refusal and exact restoration preserve all 272 IDs/591 choices. These are
-  actual path-reader results, not automatic catalog/dispatch or every running Agent proof.
-  Exact pilot/native namespace cleanup retires 17 objects, preserving its first failed
-  directory-size assertion and all required public/recovery originals in bound custody.
-- Root restored its owned background Manager launch to the pre-launch **not-running**
-  state through the original graceful Quit menu, verified PID/window absence and ended
-  both named Cua sessions. No GUI content, source update or deployment occurred. The failed
-  Git-parent prerequisite did not stop that earlier launch; complete pre/post preservation
-  is **unproved**, so this cleanup does not qualify the Hindsight GUI or the original preflight.
+- [MCPorter original full qualification](mcporter-native-help-recurrence-20261102.json#/full_original_native_qualification_20261102)
+  passes the repository-pinned original `pnpm check` and 257-file test suite on macOS
+  arm64/Node 26.13.0: 2,323 tests pass, zero fail, 27 skip, and all 26 changed regressions
+  pass. All 585 source files retain exact bytes/Git modes; the original lock/overrides/
+  publisher SDK patch remain unchanged. Official [PR484](https://github.com/openclaw/mcporter/pull/484)
+  is open and **ready, not draft**; its complete qualification comment has remote body
+  readback. Native CI still requires maintainer authorization. No merged/released/
+  installed prevention, other-platform/full-CI acceptance or original unknown-outcome
+  recovery is claimed; the two unchanged moderate dependency advisories remain recorded.
+- [RepoWise official merge and complete-Git gap](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_official_merged_defer_docs_and_complete_Git_blame_gap)
+  records merged PR5207 and the complete maintainer reply/issues5216/5217. Stable 0.60.0
+  does not yet ship `--defer-docs`. The official index-only route refills the first three
+  Git tables and file health, but function blame remains 166/519 or 0 rather than fresh-init
+  parity. FULL is not the fix. The existing Hermes owner received the precise official issue #5216
+  handoff; no changed implementation/result is accepted. Production complete scoring,
+  exact 85/current pages and retained original consumers still require their full gates.
+- [Original public custody and exact retirement](mcporter-native-help-recurrence-20261102.json#/full_original_native_qualification_20261102)
+  retain the complete 6,645,760-byte native archive: all 55 original members match full
+  bytes/modes/owners; all 55 AppleDouble metadata members are read and source-bound.
+  Five exact test orphans and their namespaces are retired; five empty skipped-suite
+  roots are removed with `rmdir`. The complete source/dependency/runtime fixture and
+  temporary Git/bin bindings are absent: 28,555 objects/665,709,995 logical regular bytes.
+  This is not measured physical disk recovery. Earlier sandbox, umask, ignored-root and
+  archive-verifier failures remain complete custody, not upstream defects or approvals.
+- [LJSpeech isolated research qualification](capability-admission/openmontage-piper-primary-licence-20261102.json#/messaging/isolated_research_pilot_authorization)
+  already records the separately human-authorized Hermes trial. Current full receipt
+  and retained WAV match their accepted hashes/modes/owners (6,870 and 432,602 bytes).
+  Root does not repeat download, inference or playback. Subjective voice quality,
+  Chinese fitness, alignment, worldwide rights and production promotion remain unproved;
+  the current voice and production configuration stay unchanged.
 
 ### Unproved scope and next actions
 
@@ -103,11 +54,14 @@ loaded-code adoption and recovery are independent.
    effective permitted selection in original conversations; closed budgets stay closed.
 3. **Consumer lifecycle; action 2 — original owners:** finish remaining complete reads,
    references/exports/policies, warm withdrawal/refusal/restoration and crash/window recovery.
-4. **MCP; action 3 — original source/client/index owners:** obtain a supported complete-Git-only
-   bootstrap and health refresh through the existing official maintainer channel. Qualify
-   required inputs before heavy work and a changed original retained-state journey before
-   fresh production preimage. Preserve exact85/current-source/default-query/warm/consent/
-   history/vector/GUI/recovery, context-mode loaded repair and official release obligations.
+4. **MCP; action 3 — original source/client/index owners:** qualify official issue #5216 full-history
+   blame persistence and update/init parity at the existing RepoWise owner; wait for the
+   stable Page-preserving release before the retained-state/fresh-preimage cutover.
+   Official MCPorter PR484 is ready for native CI/review; qualify its released stable
+   package and original affected-consumer recovery, not an installed source patch.
+   Preserve exact 85/current-source/Git/blame/health/page/history/vector/provider/model/
+   consent/GUI/stage2/3/warm/default-query/crash/withdrawal/recovery and context-mode
+   loaded-code adoption; the full predecessor action remains bound below.
 5. **ETHOS/OpenSpec/adopters; action 4 — original source owners:** collapse genuinely redundant
    responsibility families and migrate native producers/consumers before the unchanged
    full 95% gate, Python matrix, whole review, hosted landing and reviewed retirement.
@@ -122,33 +76,21 @@ loaded-code adoption and recovery are independent.
 
 ### Complete predecessor and retrospective
 
-The complete predecessor checkpoint and actions are signed at
-`49e181afce5d4aa23599ecb3041b12eefba51fe8`. Their exact digests and locators are in the
-linked empty-Git qualification. All earlier obligations remain reconstructible there;
-five other actions and Markdown outside this checkpoint remain unchanged.
+The complete predecessor checkpoint and action3 remain at signed `c0fbae06827dae845b8f34c2bd8884228877e775`:
+`provenance/agents-installed-2026-09-30.md#current-checkpoint` and
+`provenance/agents-installed-2026-09-30.json#/next_actions/3`. Their complete digests
+and locators are in both linked current qualifications. All earlier facts, failures,
+full outcome commitments and recovery remain reconstructible there. Seven other
+JSON actions, their identities and Markdown outside this checkpoint are unchanged.
 
-This batch qualifies actual source-owner deduplication, complete official predecessor
-custody, a repeated outer-mode defect and its correction, and a new concrete SDK input
-failure with official upstream handoff. It does not claim current scoring, full proof,
-consumer rollback or all-goal completion. Preserve complete failed originals; verify
-semantic prerequisites before expensive work and outer metadata before archive success.
-Root does not mutate foreign lanes, private stores, sessions, models or credentials,
-and introduces no controller, scheduler or temporary stage.
-
-The subsequent help-recurrence closure separates three owners: the caller's invocation,
-the locally maintained Skill reference, and the official parser. Correct the reference
-through the original same-ID owner and send the demonstrated native gap upstream;
-neither finite safe choices nor recovered new connections guarantee no recurrence.
-The unknown-outcome connection and all eight outcome obligations remain open.
-
-Root's pre-closeout retrospective records meaningful delivery: official defect submission,
-replacement of the contradicted reference, native same-ID rollback and actual Codex path
-withdrawal/restoration, signed source/library readback, and exact pilot cleanup. The
-unchanged stable-source checks were not progress. The two observed caller failures were
-resolved at their exact boundaries: mutable directory metadata is not regular-file content,
-and native field selection plus size-bound blob reads avoid an oversized child buffer.
-Their first failed evidence remains retained. Continue through the original official
-parser and unknown-outcome owners, not another restart or unchanged validation loop.
+This batch closes original local full qualification, official review readiness and
+exact temporary retirement; it advances RepoWise from an unanswered question to a
+specific maintainer-reproduced persistence defect and official repair contract.
+It does not close the eight-outcome goal. Remove accidental caller prerequisites
+rather than provision around them: native test isolation, the original unrestricted
+context, correct umask and a real fixture Git boundary restore the unchanged checks.
+Keep the first failures, verify native archive metadata as well as source bytes, and
+advance only changed original-owner results rather than replay accepted tests.
 
 ## Facts
 
