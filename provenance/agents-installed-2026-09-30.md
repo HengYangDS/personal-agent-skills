@@ -54,6 +54,18 @@ loaded-code adoption and recovery remain separate.
   Root does not repeat download, inference or playback. Subjective voice quality,
   Chinese fitness, alignment, worldwide rights and production promotion remain unproved;
   the current voice and production configuration stay unchanged.
+- [Original Playwright default 1247 cold recovery](native-stable-supply-20261006.json#/native_20261102_Playwright_default 1247_original_cold_recovery_and_exact_closeout)
+  now qualifies the missing original default browser, not the earlier explicit 1248 trial.
+  CLI native task/close/refusal/clean reopen and MCP eight first-task/four restored calls
+  pass; the exact closed stdio sessions refuse with native `Connection closed`.
+  Actual browser executables resolve 1247 and the restored fixture is empty. All 819
+  complete source/config/result/failure archive members match full bytes/modes/owners/links.
+  The exact owned tree is absent: 1,315 objects/631,763,908 logical regular bytes, plus
+  one empty native error file/namespace; observed owned PIDs are absent. Full required
+  browser recovery bytes and originals remain in restrictive custody. SDK 2 caller
+  failures and native link-mode differences remain qualified, not upstream defects.
+  Host stable versions remain 0.1.23/0.0.84; global rollback, warm user connections,
+  comprehensive browser safety and Python 3.12 SDK execution remain unproved.
 
 ### Unproved scope and next actions
 
@@ -77,7 +89,8 @@ loaded-code adoption and recovery remain separate.
    Preserve all 25 scenario/business/evidence, security, recovery and deferred-family duties.
 6. **MEMORY; action 5 — original owner:** complete all six Repair2, original browser/citations,
    whole-chain identity/budget and individual official replacement/recovery gates.
-7. **Stable supply; action 6 — original owners:** qualify required native predecessor rollback
+7. **Stable supply; action 6 — original owners:** reuse accepted default 1247 cold recovery;
+   qualify required native predecessor/global rollback
    and remaining original warm/guest/callback/runtime/service/entitlement/recovery duties.
    No accepted-test replay, nightly promotion or overwrite of the context-mode exception.
 8. **Housekeeping; action 7 — each changed owner:** preserve complete custody, verify signed
@@ -85,23 +98,22 @@ loaded-code adoption and recovery remain separate.
 
 ### Complete predecessor and retrospective
 
-The complete predecessor checkpoint and action4 remain at signed `59ece29ccf3e9bc59a44a851df7476177df957e8`:
+The complete predecessor checkpoint and action6 remain at signed `2e0b5485a61afee6e20abea660a859eb68bbbb08`:
 `provenance/agents-installed-2026-09-30.md#current-checkpoint` and
-`provenance/agents-installed-2026-09-30.json#/next_actions/4` (complete scalar
-UTF-8 SHA256 `c35f74566764fa66a0ca1daa4ffa937b637ae4c31c9efc42590f46e492e799a4`).
-The earlier MCP action3/checkpoint and complete custody remain in that signed predecessor.
-All earlier facts, failures,
-full outcome commitments and recovery remain reconstructible there. Seven other
-JSON actions, their identities and Markdown outside this checkpoint are unchanged.
+`provenance/agents-installed-2026-09-30.json#/next_actions/6` (complete scalar
+UTF-8 SHA256 `48a162a8a61cad10916ac4da7135fb859bedad9b902e8aef76c20addd030e34b`). All prior acceptance,
+failures, full outcome commitments and recovery remain reconstructible there.
+Seven other JSON actions, all prior receipt values and Markdown outside this
+checkpoint remain unchanged.
 
-This batch independently accepts one complete consumerless responsibility-family
-retirement and original focused results without replaying the writer's tests or
-changing its lane. Earlier MCP qualification and custody remain accepted at their
-exact scope; the existing RepoWise writer is repairing the official persistence gap.
-The eight-outcome goal stays open. Compare complete committed bytes and retained
-ASTs rather than treating formatting as behavior change or a capture as final truth.
-Preserve first failures and original custody; advance materially changed native-owner
-results instead of another inventory, controller or unchanged acceptance replay.
+This batch closes the genuinely missing default 1247 cold task/recovery entrance,
+with complete source custody and exact cleanup. It does not replace warm-consumer
+acceptance or narrow the eight-outcome goal. The existing RepoWise writer continues
+its official persistence repair; no new result or full-suite pass is inferred.
+Current native SDK 2 schemas must be read before reusing SDK 1 recipes; preserve
+caller failures and resume only unfinished stages rather than replay accepted work.
+Directory size changes with children and is not file-content identity; full file/link
+bytes, modes, ownership, inodes and native empty-directory gates remain enforced.
 
 ## Facts
 
