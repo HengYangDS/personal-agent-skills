@@ -15,6 +15,15 @@ loaded-code adoption and recovery are independent.
 
 ### Facts and evidence
 
+- [Current Duo exports and withdrawn selection](skill-stack-doctor/duo-continuation-correction-20261028.json#/native_20261102_current_export_and_withdrawn_selection)
+  qualify the official v1.3.2 fresh-context update through original no-force full export,
+  exact directory rollback and restoration. Both actual native exports preserve seven
+  complete files/modes/owners; domain-modeling is absent and remains withdrawn. Its
+  historical recovery row no longer instructs ordinary restoration. Signed library
+  `871da8e` has complete changed-map remote acceptance; all 272 rows/591 choices remain
+  unchanged. Twenty-seven public originals remain in bound 0600 custody, and exactly
+  38 stage objects are retired. No cold-loader replay, plugin activation, auth, current
+  plugin-version qualification or original warm-body/invocation acceptance is claimed.
 - [Domain-modeling source recovery](domain-modeling/lineage.json#/native_Git_source_recovery_20261102)
   reconciles the real native local binding and stale direct-official recovery claim.
   Latest stable v1.3.2 keeps all four complete publisher files unchanged; original
@@ -24,7 +33,7 @@ loaded-code adoption and recovery are independent.
   `afda485` has complete remote blob/mode acceptance. All 51 public originals and the
   verified snapshot bundle remain in bound 0600 custody; exactly 200 stage/namespace
   objects are retired. This is not Agent dispatch, warm adoption or update of the
-  inherited older GitLab Duo export. Preserve that separate original-consumer duty.
+  separate original Duo consumer duties; its domain-modeling export is withdrawn.
 - [Signed duplicate-owner retirement](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_signed_duplicate_owner_retirement_independent_acceptance)
   qualifies both signed local savepoints, four complete postimages/deletion/modes,
   exact AST removals and full profile parity. Original summary/JUnit agree on 23 passes;
