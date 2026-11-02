@@ -1,4 +1,80 @@
 {
+  "native_20261102_Auto_updating_cask_current_package_identity_and_source_scan": {
+    "observed_at_utc": "2026-11-02T12:55:36Z",
+    "scope": "Original native public package/source/advisory qualification, human-approved official Feishu upgrade, full old-App-only restore and exact cleanup; not GUI/account recovery, original-consumer task, complete vulnerability assessment or whole-host currency.",
+    "native_owner": "Existing Homebrew casks and native auto-updaters. Only the accepted Feishu App and its native Caskroom receipt were upgraded; no owner migration, private configuration or service change.",
+    "native_catalog": {
+      "command": "brew outdated --json=v2 --greedy",
+      "formula_entries": 0,
+      "cask_entries": 5,
+      "limit": "Current native catalog only; ordinary outdated omits these auto-updating casks. A stale Brew receipt is not the installed App version."
+    },
+    "actual_package_findings_before_upgrade": {
+      "orbstack": "Actual2.2.5/21124 and original orbctl2.2.5/Running; current stable2.2.5, old receipt2.2.4. Reuse the preceding full native/source-helper acceptance; no reinstall or restart.",
+      "setapp": "Actual3.58.0/163 equals current stable; old receipt3.57.0. Reuse preceding native helper/source identity acceptance; no reinstall or account-use claim.",
+      "doubaoime": "Installed public metadata1.0.2/build1000207; current cask1.0.3/build1000302. Root-owned input-method parent and original authentication/lifecycle boundary remain; no update or bypass.",
+      "wechat": "Installed public build270348, current cask4.2.0.15/build270351. Original App is running; no quit, update, chat-store read or GUI-use claim.",
+      "feishu": "Brew receipt8.3.14 and current stable8.4.7; both Apps'147.0.7727.149 plist values are framework metadata, not proved product versions. Installed/publisher signatures name XY6NLV7YTS, with Oct19/Oct29 signing timestamps. Framework literals8.3.0.57/8.4.0.18 are retained as literals, not a guessed product version."
+    },
+    "official_Feishu_source": {
+      "acquisition": "Original brew fetch --cask feishu, exit0,240-second caller deadline; this exact file was absent in the recorded cache preimage.",
+      "URL": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/3721df38/Feishu-darwin_arm64-8.4.7-signed.dmg",
+      "native_cache_file": "/Users/yheng/Library/Caches/Homebrew/downloads/44afe06007bc1e2dc5d288fca75036b4e07fd36850da0dcb3219de2d724390d9--Feishu-darwin_arm64-8.4.7-signed.dmg",
+      "bytes": 730724006,
+      "SHA256": "ab4c447cdba59e79b83cefa3c30ec7b48a812cbddf761de7f8969d05119130bd",
+      "publisher_deep_strict_and_notary": "Original native deep/strict verifier and spctl both exit0; complete signer metadata is archived. Earlier verbose verifier stream remains original tool-journal evidence, not falsely claimed as an archive member.",
+      "mtree_comparison": "Original type/mode/link/SHA256 manifest versus installed App exits2:987 changed paths/987 SHA mismatches,2917 extra paths,380 missing paths and1 mode difference. Counts include directory entries. This proves inequality, not corruption, authorship or a completed upgrade."
+    },
+    "advisory_boundary": {
+      "native_Syft_Grype": "Both original commands exit0 at120-second caller deadlines; complete unmodified SBOM and214-match output retained with database built2026-11-02T06:26:52Z.",
+      "identified_packages": "Eight App-bundle shells and one ffmpeg binary classifier; not a complete embedded dependency tree.",
+      "matches": 214,
+      "severity_counts": { "Critical": 14, "High": 120, "Medium": 79, "Low": 1 },
+      "exact_binding": "All214 IDs bind to ffmpeg1.0.0 from six publisher libraries. Static native strings say FFmpeg version1.0.0-44ce669cfc; otool reports libavcodec61.3.100,libavformat61.1.100,libavutil59.8.100 and related ABI versions.",
+      "primary_commit_lookup": "Exact official FFmpeg/FFmpeg lookup for44ce669cfc returnsHTTP422/no commit found; no retry, login, source clone or vendor edit.",
+      "decision": "Neither214 exploitable vulnerabilities nor false-positive clearance is proved. Original-source patch state and unrecognized embedded dependencies remain unknown. The human explicitly accepted these exact214 matches,14 Critical and incomplete embedded coverage, then authorized official stable8.4.7; risk remains recorded, not cleared."
+    },
+    "custody_and_housekeeping": {
+      "archive": "build/evidence/native-auto-updated-cask-currency-20261102/originals.tar.gz",
+      "bytes": 612687,
+      "SHA256": "dda6369bb0392ab7ced02467979621181fc59ee8e06e90ea8d7cffa9154b1df5",
+      "manifest": "build/evidence/native-auto-updated-cask-currency-20261102/custody.json",
+      "manifest_SHA256": "c173f9eea375c61e9ed97498528d9d979fa02ba064cdb07a4530e8311dbce064",
+      "complete_preservation": "All23 originals and23 native archive-only AppleDouble records verified for complete bytes/modes/owners. The initial23-member assumption refused before any deletion; the same unchanged archive then qualified46 members. Premature Grype JSON parsing failure remains the original tool journal, not a hidden scanner failure.",
+      "exact_retirement": "All23 redundant loose originals/2982240 bytes are absent. Original hdiutil/diskutil revalidated exact image/device/mount and read-only state, then native detach exited0; exact image attachment and two empty owned work/mount directories are absent. No force, guessed device, App launch, private-store read or foreign-mount change.",
+      "consumer": "Existing Feishu native stable-source/advisory acceptance, original installed-source/App recovery and required failed/cleanup evidence acceptance.",
+      "release_condition": "Retain complete originals and original native source supply until the original consumer accepts useful/current-state recovery and releases required custody. Review date alone is not deletion authority."
+    },
+    "accepted_original_Feishu_upgrade": {
+      "human_authorization": "Direct reply to the exact current214-match/14-Critical/incomplete-coverage question: accept those limits and upgrade official stable; preserve full old App, do not launch/read private stores/occupy foreground, and stop on required authentication.",
+      "native_operation": "Original brew upgrade --cask feishu --no-quit --require-sha --skip-cask-deps --yes, closed stdin,300-second deadline; no auto-update, unrelated installed-dependent check or global cleanup. Native dry-run selected only Feishu; actual upgrade exit0.",
+      "installed_version": "8.4.7,3721df38",
+      "full_installed_acceptance": "Original publisher mtree type/mode/link/SHA256 verification exits0 with empty difference output. Fresh original deep/strict codesign and spctl each exit0; native brew info confirms installed/current8.4.7. Exact App process and source-image attachment lists are empty; no launch or private-store body read.",
+      "old_installed_App_archive": "build/evidence/native-auto-updated-cask-currency-20261102/feishu-installed-preimage.tar.gz",
+      "old_archive_bytes": 721124299,
+      "old_archive_SHA256": "566be4381725a1ece6bd758f4def14455935fae5a812aabd19a5208f49987c05",
+      "old_restore_qualification": "All17824 safe native archive members retain owner501/group80. Original native tar restore exits0; restored App and still-installed preimage each match the complete original type/mode/uid/gid/link/SHA256 manifest before cutover. This is App-only isolated restoration, not old-version Homebrew receipt or live-profile rollback.",
+      "complete_upgrade_originals": "build/evidence/native-auto-updated-cask-currency-20261102/upgrade-originals.tar.gz",
+      "upgrade_archive_bytes": 902482,
+      "upgrade_archive_SHA256": "c32452d29ad1c6c0041618a1c119962db7cb8aaa4a0a5c2f87ca26b91bd5d4e2",
+      "upgrade_manifest": "build/evidence/native-auto-updated-cask-currency-20261102/upgrade-custody.json",
+      "upgrade_manifest_SHA256": "4bed6cba8c3a38b3c72da51539a874bf407839332a361bfd271e7084dacf1a01",
+      "complete_custody": "All16 originals and16 native AppleDouble records match complete bytes/modes/owners. Full native source/restore/upgrade/verifier logs and all8912 shadow cleanup objects remain reconstructible; no bulk archive is added to Git.",
+      "exact_cleanup": "All8912 qualified shadow objects/1856865722 regular-file bytes and exact work root are absent after native full parity, empty holder result and no-follow all-object byte/link/inode/owner/mode checks. All16 redundant loose originals/4857598 bytes are absent after complete custody. Installed App, old archive, native source cache and foreign state remain.",
+      "remaining": "Original Feishu GUI/account/workflow and retained private-state recovery; old-version Homebrew receipt rollback; actual embedded FFmpeg source/patch state and complete dependency coverage. No global currency, natural Skill triggering or full goal completion follows.",
+      "consumer_and_release": "Existing original Feishu useful/current-state recovery and required risk/failed-evidence custody; retain old App and complete originals until that consumer accepts and releases them, not merely until a date."
+    },
+    "progress_preimage": {
+      "commit": "c3b4fb72ae0218f4e6068a4a8924f825f2780aab",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/6",
+      "UTF8_SHA256": "9d3153c238f8bb5f52ad2f3b34aacec423528d65f8e50d3ad13b51b12cd7f082"
+    },
+    "preservation": "Original resolver names the actual physical library and272 packages; physical library Git tree stays clean. No Skills/source-binding/selection, protected session/model/credential, account, whole-machine or vendor-source edit was sent. The sole installed mutation is the explicitly accepted original Feishu cask update.",
+    "next_action": "Original Feishu owner qualifies remaining permitted GUI/account/workflow and native-owner/private-state recovery without repeating accepted package/file/restore checks. Advance actual Doubao/WeChat update and inherited supply/use/recovery duties at their native boundaries; do not reinstall Setapp/OrbStack or clear recorded risks.",
+    "review_date": "2026-11-03 or changed exact source/consumer/human decision",
+    "whole_eight_outcome_goal_complete": false
+  },
   "native_20261102_Node_original_caller_and_formatter_recovery": {
     "observed_at_utc": "2026-11-02T07:36:20Z",
     "scope": "Original Root caller recovered on changed native installation; not full Node supply/rollback/housekeeping, causal prevention or all consumer acceptance.",

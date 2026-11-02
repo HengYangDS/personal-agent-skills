@@ -15,6 +15,24 @@ loaded-code adoption and recovery remain separate.
 
 ### Facts and evidence
 
+- [Original auto-updating cask qualification](native-stable-supply-20261006.json#/native_20261102_Auto_updating_cask_current_package_identity_and_source_scan)
+  separates five old Homebrew receipts from actual packages: Setapp and OrbStack already match
+  their current stable versions and do not need another installation. Doubao and WeChat have
+  public version/build gaps; their native lifecycle boundaries remain open. The official Feishu
+  8.4.7 source passes its declared hash, publisher signature and notary, but its complete native
+  manifest differs from the installed App. Shared Chromium-level plist values do not establish
+  product currency. All 214 scanner matches bind to the publisher's FFmpeg 1.0.0 marker; native
+  library ABI values differ, and the exact source commit cannot be resolved at the primary
+  FFmpeg repository. Neither exploitability nor false-positive clearance is proved. The human
+  explicitly accepts these risks and incomplete embedded coverage. Original Homebrew upgrades
+  only Feishu to 8.4.7; all installed publisher file/type/mode/link/SHA256 bytes match, and fresh
+  native deep/strict signature and notary checks pass. The full old App restores through native
+  tar and matches original bytes/modes/owners/links before cutover; this is not live-profile or
+  Homebrew-receipt rollback. No App was launched or private store read. Complete 23+16 originals
+  and their 23+16 native AppleDouble records have archive custody. The exact owned image, three
+  empty work/mount roots, all 8,912 disposable shadow objects and 39 redundant loose originals
+  are absent. Installed App, old recovery archive, native source cache, library, selections,
+  protected sessions and credentials remain preserved; GUI/account/workflow recovery stays open.
 - [Four official updates and remaining source audit](official-source-updates-20261102.json)
   install the complete current Emil `animate`, `emil-design-eng` and `improve-animations`
   packages, and official stable `answer-me-with-html` 0.5.10. All 15 files/modes and original
