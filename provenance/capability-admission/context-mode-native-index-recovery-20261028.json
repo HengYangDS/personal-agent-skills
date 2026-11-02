@@ -1052,5 +1052,235 @@
       }
     },
     "whole_goal_complete": false
+  },
+  "native_20261103_Root_current_three_OS_CI_and_original_stable_boundary": {
+    "observed_at_utc": "2026-11-02T22:43:04Z",
+    "scope": "Independent complete-original qualification of existing fork source CI and stable-channel metadata. No new CI run, package install, source mutation, official adoption or warm/private-history recovery.",
+    "official_native_boundary": {
+      "npm_installed_global": "1.0.169",
+      "npm_latest": "1.0.169",
+      "npm_next": "2.0.0-next.29",
+      "npm_repository": "https://github.com/mksglu/context-mode",
+      "npm_dist_integrity": "sha512-94JIaFuLjF9SO2BsGTrbGtyT44K95+9OC8BdbaL/UT76xOkanJLfUR5CzmNw+GELXZQqH4nBrKg9wjBnSFkVnQ==",
+      "native_owner": "Existing npm-global owner; native Homebrew formula lookup found no context-mode formula. No migration or parallel install.",
+      "official_has_issues": false,
+      "official_has_pull_requests": false,
+      "decision": "Do not install next/preview or repeat contribution POST. Keep the existing necessary four-file exception until the actual next complete official stable package passes both shipped-entry guards."
+    },
+    "actual_source": {
+      "signed_head": "ba468e130d03159c5299d21591dbb2482b454d1c",
+      "forge_signature": "verified=true/reason=valid in complete original commit JSON; not a new local signature run",
+      "parent": "995f50d2ce77f9fc95af6d713f3d07131a0d6b35",
+      "only_changed_path": "tests/scripts/asymmetric-drift-assert.test.ts",
+      "change": "Native prepack remains enabled. npm_config_foreground_scripts=false keeps lifecycle output out of pack JSON;120-second pack/130-second test bounds cover the actual guarded operation.",
+      "actual_checkout_merge_commit": "b5f4806b164cfacb98583c1b5f0e70106ba492c5",
+      "merge_parents": [
+        "843570277671ae4df0df9137e8a5b9da2d89171b",
+        "ba468e130d03159c5299d21591dbb2482b454d1c"
+      ],
+      "merge_and_head_tree": "fac0f1dd4df7b0260f47941cd192a5136aba48d1",
+      "tree_equal": true,
+      "selected_complete_source_blobs": [
+        {
+          "path": ".github/workflows/ci.yml",
+          "bytes": 3209,
+          "git_blob": "a57e3ef6fd6a49f8233d3f7fca7bc86e8111e90d",
+          "SHA256": "cb69d02049a8af35dcaed40efd6924715e84199818003ef71f404c16d129e811"
+        },
+        {
+          "path": "tests/scripts/asymmetric-drift-assert.test.ts",
+          "bytes": 22834,
+          "git_blob": "3e3e28118cbf6bfca548da91d5ee41eb600cfddd",
+          "SHA256": "979332c0147510c2cc5345b4b3dfdcaf423061b2b5c677101845088731696dbe"
+        }
+      ],
+      "unchanged_core_source": "Remains in preceding complete source custody; no repeated source/build/test qualification."
+    },
+    "actual_original_CI": {
+      "run_id": 41454525916,
+      "url": "https://github.com/HengYangDS/context-mode/actions/runs/41454525916",
+      "event": "pull_request",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "all_job_head_shas_equal": true,
+      "jobs": [
+        {
+          "id": 125307706997,
+          "platform": "macos-latest",
+          "server_pass": 509,
+          "packaging_pass": 14,
+          "suite_files_pass": 210,
+          "suite_pass": 4735,
+          "suite_skipped": 19,
+          "suite_total": 4754,
+          "native_pipeline_exit": 0
+        },
+        {
+          "id": 125307707513,
+          "platform": "windows-latest",
+          "server_pass": 509,
+          "packaging_pass": 14,
+          "suite_files_pass": 210,
+          "suite_pass": 4721,
+          "suite_skipped": 36,
+          "suite_total": 4757,
+          "native_pipeline_exit": 0
+        },
+        {
+          "id": 125307707525,
+          "platform": "ubuntu-latest",
+          "server_pass": 509,
+          "packaging_pass": 14,
+          "suite_files_pass": 210,
+          "suite_pass": 4728,
+          "suite_skipped": 26,
+          "suite_total": 4754,
+          "native_pipeline_exit": 0
+        }
+      ],
+      "gate_steps": "Each original job completes typecheck/build/bundle/invariants/unmasked npm run test:server/full tests. Doctor succeeds, but continue-on-error is not production-client acceptance.",
+      "actual_exit_proof": "All three recorded Bash invocations use --noprofile --norc -e -o pipefail. set+e preserves pipefail; captured VITEST_EXIT=0 therefore qualifies this native successful pipeline. No EPERM acceptance path is invoked in these results.",
+      "limits": "Preserve all platform skips. This is not global95% coverage, zero-risk, general no-race, model/task benefit, production serving or original-history recovery."
+    },
+    "full_original_logs": {
+      "native_zip_members": 6,
+      "full_uncompressed_bytes": 349925,
+      "native_zip_bytes": 77626,
+      "native_zip_SHA256": "f1a96f54818d07e8b550d2aa99e00d714dabcfa2f366ada6b9100e59a0e05452",
+      "all_members_read": true,
+      "scope": "Three full aggregate plus three system logs remain byte-exact; timestamp/ANSI normalization is derivation only. All three checkouts name the recorded merge commit."
+    },
+    "current_fork_review": {
+      "url": "https://github.com/HengYangDS/context-mode/pull/1",
+      "state": "open",
+      "draft": false,
+      "head": "ba468e130d03159c5299d21591dbb2482b454d1c",
+      "body_updated_at": "2026-11-02T14:18:38Z",
+      "complete_body_read": true,
+      "body_already_reports_actual_counts": true,
+      "operation": "Attached existing PR; no unnecessary body/source/merge/branch mutation.",
+      "preserved_workflows": "Only CI is active; Bundle/OpenClaw/Tier2 remain disabled_manually, stats disabled_fork. No enable/dispatch/replay."
+    },
+    "custody": {
+      "archive": "build/evidence/context-mode-ci-20261103/native-originals.tar.gz",
+      "bytes": 102942,
+      "SHA256": "8813f2e6e5e9283de70b333d88dae1b956e9ca3744cae8fdea1f75928d64d6b5",
+      "mode": "0600",
+      "parent_mode": "0700",
+      "original_files": 8,
+      "native_members": 9,
+      "complete_regular_original_bytes": 168702,
+      "all_full_bytes_modes_UID_GID_equal": true,
+      "manifest": [
+        {
+          "path": "checked-source.json",
+          "bytes": 2662,
+          "sha256": "6823f295b00f269027aced57382a0d07ee6216410c2e56b97ef5a31da77165ea",
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "fix-commit.json",
+          "bytes": 5849,
+          "sha256": "ad559df5feabb70f399025529933caed92ec399b3e1aa403c9961a41af21e4e9",
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "jobs.json",
+          "bytes": 12701,
+          "sha256": "1630734d7d86b7c25401947bc4a67915743b815f3f86cc86962549bf4817babe",
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "logs.zip",
+          "bytes": 77626,
+          "sha256": "f1a96f54818d07e8b550d2aa99e00d714dabcfa2f366ada6b9100e59a0e05452",
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "pull-before.json",
+          "bytes": 18360,
+          "sha256": "7b5b21ed10d93442a69ddcec20f1097c3a8bce7a41405bc0cf5338cf750853f4",
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "run.json",
+          "bytes": 13324,
+          "sha256": "248d4808190f57a6e99f796b9cf9549a1ef0cf1165ccda39341e6b7c2c1e8626",
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "test-source.json",
+          "bytes": 32686,
+          "sha256": "12a0120ea4e8b89648f797bb99fa1e12b11a5824b8ef143b31ab09b743641188",
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "workflow-source.json",
+          "bytes": 5494,
+          "sha256": "fa881c27f5942d6fe23a7121af021db7af4915b8152e2704da858b2d3024808d",
+          "mode": 384,
+          "uid": 501,
+          "gid": 20
+        }
+      ],
+      "consumer": "Existing original context-mode fork-source qualification, official successor-package admission and remaining consumer recovery.",
+      "release_condition": "Retain full original results/preimages until the original supplier/consumer qualifies its successor and releases custody; a date or later green badge is insufficient.",
+      "mode_correction": "The newly created native tar inherited0644 under0700 parent; corrected only this owned archive to0600 before acceptance, bytes unchanged."
+    },
+    "exact_housekeeping": {
+      "stage": "build/evidence/context-mode-ci-20261103/stage",
+      "stage_lstat_absent": true,
+      "duplicate_captures_removed": 8,
+      "regular_duplicate_bytes": 168702,
+      "objects_removed_including_empty_stage": 9,
+      "full_hash_mode_owner_inode_device_no_follow": true,
+      "holder_query_exit": 1,
+      "parent_contains_only_complete_archive": true,
+      "preserved": "Vendor source/global package/four-file exception/dependencies/source branches/indices/private stores/credentials/models/sessions/services/foreground."
+    },
+    "superseded_current_interpretation": {
+      "commit": "db2a86988dd7921ff3e5ae4cb9d1dd277125b214",
+      "path": "provenance/capability-admission/context-mode-native-index-recovery-20261028.json",
+      "pointer": "/native_20261102_Root_native_pack_recurrence_gate",
+      "fields": [
+        "/source/head",
+        "/fork_review/new_head_runs",
+        "/fork_review/new_head_checks",
+        "/limits/1"
+      ],
+      "reason": "Complete dated995f50/empty-CI originals remain unchanged. Currentba468e/source-tree/run results are now independently qualified."
+    },
+    "caller_qualifications": "Case-sensitive historical-key lookup and static tee-status concern were corrected from exact source and native invocation. A JavaScript template parse refused before any record write; corrected only caller transport. Full original tool/code/failure output remains in this Root conversation. A dry-run serialization guard rejected unrelated existing inline-JSON reformatting before any write; corrected only the append transport.",
+    "next_action": "Original client/index owners finish safe warm refresh and historical recovery. Admit actual next complete official stable package through both shipped entries/full gates before full replacement and four-file exception retirement. Preserve pending exact Hermes handoff and all eight inherited outcomes.",
+    "active_work_retrospective_utc": "2026-11-02T22:43:04Z",
+    "whole_eight_goal_complete": false,
+    "review_date": "2026-11-04 or materially changed stable/source/client evidence",
+    "progress_preimage": {
+      "signed_source_commit": "db2a86988dd7921ff3e5ae4cb9d1dd277125b214",
+      "inventory_json_path": "provenance/agents-installed-2026-09-30.json",
+      "action_pointer": "/next_actions/6",
+      "complete_action_raw_UTF8_SHA256": "689e1ef592bf86cefa662595d5326b17634c753d5199f7ba9c60d2872f873fc8",
+      "inventory_markdown_path": "provenance/agents-installed-2026-09-30.md",
+      "complete_checkpoint_selector": "## Current checkpoint through immediately before ## Facts",
+      "complete_checkpoint_UTF8_SHA256": "61e2ed043b4ec8328cc9df009e139e8e8080836ccfa27898e1806554a057260d",
+      "unchanged_other_actions": 7,
+      "whole_goal_outcomes": 8,
+      "whole_goal_complete": false
+    }
   }
 }

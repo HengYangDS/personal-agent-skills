@@ -8,54 +8,59 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-`/next_actions/0` through `/next_actions/7` keeps the complete owner/action/acceptance boundaries.
+`/next_actions/0` through `/next_actions/7` owns complete current owner/action/acceptance boundaries.
 Preserve complete sources, IDs, explicit/manual/disabled choices, models, credentials,
 protected sessions, foreign work and required recovery. Do not replay accepted unchanged work.
 
 ### Facts and evidence
 
-- [Changed original supplier evidence](native-stable-supply-20261006.json#native_20261103_Grype1211_AwsCAuth103_original_supplier_independent_qualification)
-  now independently qualifies Grype 0.121.1 and aws-c-auth 1.0.3: current native identities,
-  the exact Grype binary digest, all 31 full originals and one native archive root directory.
-  The original explicit-current-formula tests each exited zero; Root did not rerun them.
-- The complete current Grype test intentionally accepts absent/update-required test databases;
-  its printed error does not establish production DB readiness. Archived advisory findings fall
-  from 51 to 48, unique IDs from nine to eight, with no new ID; remaining risk is not cleared.
-  Empty exact-AWS-commit OSV and native anonymous-credential tests are not full dependency security.
-- Current WeChat Brew/App metadata agrees at build 270352/stable 4.2.0.16; the dated 270348
-  observation no longer calls for reinstall. Full package/GUI/account/recovery acceptance remains
-  with the original writer. Feishu 8.4.7 and the complete prior App/recovery materials remain;
-  its framework plist value is not the product version. No App was upgraded or controlled by Root.
-- Exact old Grype/aws-c-auth kegs and the original stage are absent. Full original custody is
-  preserved without extraction or another archive. Root's first extra-member assumption refused
-  after all 31 regular files passed; only the native root-directory suffix was corrected.
-- Earlier Manager metadata, RepoWise retained-reader, MLX Audio, complete Hermes Skill and
-  other scoped results remain at their original receipts; none was replayed or widened.
+- [Current context-mode fork CI and stable boundary](capability-admission/context-mode-native-index-recovery-20261028.json#native_20261103_Root_current_three_OS_CI_and_original_stable_boundary)
+  independently qualifies original run 41454525916 at signed source `ba468e1`.
+  All actual checkouts use merge `b5f4806`; its complete tree equals the signed head.
+  Full original logs and selected source blobs agree, not merely the green badge.
+
+| Original platform | Server tests | Packaging tests | Full-suite passed | Skipped |
+| ----------------- | -----------: | --------------: | ----------------: | ------: |
+| macOS             |          509 |              14 |             4,735 |      19 |
+| Linux             |          509 |              14 |             4,728 |      26 |
+| Windows           |          509 |              14 |             4,721 |      36 |
+
+- All three native Bash commands retain pipefail and capture actual full-suite exit zero.
+  The static tee-status concern was corrected from these original invocations, without
+  inventing a vendor fix. Native typecheck/build/bundle/invariant steps pass.
+  Platform skips remain; no global coverage, production-use or runtime-history claim follows.
+- Native installed/latest stable remains 1.0.169; 2.0.0-next.29 is not installed. The necessary
+  four-file exception and all indices/clients remain untouched. The author repository still
+  disables issue/PR contributions; fork qualification is not official adoption.
+- Eight full public originals, including six native logZip members, remain in one restrictive
+  102,942-byte archive. All eight duplicate captures and the exact stage are absent.
+  The already-correct open, nondraft fork PR is attached, not rewritten or merged unnecessarily.
+- Earlier supplier, Manager, RepoWise, MLX Audio and other results remain at their original
+  receipts. No accepted CI/test/task, package update or user-session operation was replayed.
 
 ### Unproved scope and next actions
 
-- **Action 6; existing Hermes runtime owner:** after pending exact handoff authorization,
-  qualify the old runtime/live Gateway's original stable update, in-flight preservation,
-  source/dependency recovery, permitted one-service cutover and actual-client use.
-  Preserve foreign semantica.log, models, credentials, policies and all inherited duties.
-- **Actions 0–7; existing owners:** full useful sources/triggering, actual consumer body/use/
+- **Action 6; existing native owners:** pending exact Hermes handoff, warm-client refresh,
+  historical recovery, official adoption and next-stable full-package qualification/
+  four-file-exception retirement remain required. Preserve foreign/in-flight state and choices.
+- **Actions 0–7; existing owners:** complete useful sources/triggering, actual body/use/
   withdrawal/refusal/restoration, MCP/RepoWise warm/CJK completion, ETHOS/OpenSpec/adopter
-  proof/publication, six MEMORY Repair2 duties, stable native use/recovery and exact closeout
-  remain required. Root live-index reads and deferred foreground operations remain held.
+  proof/publication, six MEMORY Repair2 duties, stable use/recovery and exact closeout remain.
+  Root live-index and deferred foreground boundaries are unchanged.
 
 ### Complete predecessor and retrospective
 
-Complete preceding checkpoint: signed `753fc2abbe44f1492fea3d1e2a9f157f2229b8a2`,
+Complete preceding checkpoint: signed `db2a86988dd7921ff3e5ae4cb9d1dd277125b214`,
 `provenance/agents-installed-2026-09-30.md#current-checkpoint`,
-UTF-8 SHA256 `2d977e1458dd76dc6a1bf6848c7df04d4227a4b63b370edb0973b7fd61fe5af9`. Complete preceding action 6 and all inherited
-duties remain at that signed JSON `/next_actions/6`, UTF-8 SHA256 `09c0830697133e8966493840f9e97bf1cbf1fc7b23e7a45129accfb160d74869`.
-Only action 6 and this checkpoint change; the seven other actions, facts, library and historical
-receipts remain unchanged. One new supplier receipt qualifies changed evidence.
+UTF-8 SHA256 `61e2ed043b4ec8328cc9df009e139e8e8080836ccfa27898e1806554a057260d`. Complete preceding action 6 and every inherited supplier/recovery
+duty remain at that signed `provenance/agents-installed-2026-09-30.json` `/next_actions/6`,
+raw UTF-8 SHA256 `689e1ef592bf86cefa662595d5326b17634c753d5199f7ba9c60d2872f873fc8`. Only action 6 and this checkpoint change;
+the seven other actions, facts, library and historical receipts remain unchanged.
 
-The bounded review advanced independent acceptance, not another install or inventory loop:
-it distinguishes current native identities, archived exact test exits, production readiness,
-remaining risk and original-writer recovery. Continue changed original-owner evidence; review
-after about 60 active minutes or before closeout. All eight outcomes remain open.
+Active-work review at 2026-11-02 22:43:04 UTC qualified changed original CI evidence,
+the actual checked tree/native exits, and exact capture retirement after complete custody.
+The next step is original-consumer recovery, not another installation or CI controller.
+Review after about 60 active minutes or before closeout; the full goal remains open.
 
 ## Facts
 
